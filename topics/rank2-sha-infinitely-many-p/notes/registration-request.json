@@ -1,30 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "de3be1a9e43ef34748aeab530e0f15ceab4d3cbd",
+  "reviewed_commit": "52c5118caeda325b2105d38e3446caaa1801668e",
   "supplements": [
     {
-      "number": 1584,
-      "source": "notes/2026-12-10-a-common-denominator-for-weight-shifts-covering-prescribed-cylinders-at-finitely-many-study-primes.md",
-      "source_blob": "15a11f26e944167a6a6eee2e5191ed5ef014e6f7",
-      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
-      "title": "A fixed common denominator for simultaneous depth coverage",
-      "summary": "全实Weil迹以共同二幂分母覆盖任意有限组研究素数的全部指定深筒，每一共轭保局部范一要求。主单位窄化另有范数下界；未消原stride成本。"
+      "number": 1585,
+      "source": "notes/2026-12-10-one-rational-ordinary-lattice-with-an-exact-global-logarithmic-denominator.md",
+      "source_blob": "5bcc71becfebc4068f91b8c965e304b7ac099368",
+      "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
+      "title": "The rational filtered lattice and a simultaneous logarithmic reading",
+      "summary": "真实Ω和connected Euler倒数下二差商无损下降，首项分母精确为B_N M_N。各窗可选单一有理生成元，其H读取在各split分母指数精确为max(0,e_p−v_p(A_p))。仍欠支撑无限。"
     },
     {
-      "number": 1583,
-      "source": "notes/2026-12-10-a-primitive-tame-derivative-of-the-original-inverse-elliptic-unit-at-every-ordinary-study-prime.md",
-      "source_blob": "718d42918f721bf12ae40deeae6be043d3aefd81",
-      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
-      "title": "A primitive auxiliary derivative of the actual W system",
-      "summary": "有限Teich影子与Ohshita理想产生原W系统本原导数，层数由opposite剩余类群给出。全指定严格类可在辅助处同时为零；不需底η本原。"
-    },
-    {
-      "number": 1583,
-      "source": "notes/2026-12-10-actual-auxiliary-derivatives-of-both-robert-systems-detect-the-full-selmer-group-with-an-explicit-index.md",
-      "source_blob": "6be195d5f6abd6bd240b465907f85da0ba4b200c",
-      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
-      "title": "Detecting the full cohomology group by the two actual Robert derivatives",
-      "summary": "用原两个真导数得到p^d倍全H¹(G_S,T_a)对偶，含usual Sha商对偶的p^d倍。真实分离行数尚依未知维数；没有由满射推出秩界。"
+      "number": 1586,
+      "source": "notes/2026-12-10-polynomially-many-exact-index-windows-in-the-large-gcd-part-of-the-original-hankel-majorant.md",
+      "source_blob": "2a696575268df50d7f0f88d5d268c711d8d92de6",
+      "result": "results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md",
+      "title": "Polynomially many exact index windows for the fixed 89 division field",
+      "summary": "用固定89除点域的Chebotarev–Bombieri–Vinogradov，同时结算多项式多个89d变动指数窗；大公因子侧原全尺寸支撑排除给出准确相对权。仍非整体上界降幂。"
     }
   ],
   "entries": []
