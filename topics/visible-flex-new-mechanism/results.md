@@ -545,7 +545,7 @@
 
 - [实际1/4闭环全332段的完整几何](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。新物双幅、去标像动与完整管均严过；同物的任注册H障碍仍在。
 
-- [冻结空间靶的全部三Gram物理方向与九张真实正定比较靶](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。同一严管四分之一母上的两次独立验收均保原物。
+- [冻结全三Gram靶的真实满步、标记能量下降与本体法管核验](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。48457660834独网峰.34390018，48465594291严降140/0标记能量比>.02816546，48466913129后只余625个首段焦胞。
 
 - [抛物边逐阶曲率处方及移动接触正帽实际全谱](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)。
 
