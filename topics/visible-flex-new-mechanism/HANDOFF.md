@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-10 04:10:51 UTC / 9fb90e5fbdd7533e0ee977b5831bcddadea0b15b**。
 私库最近实际终端 pull 为 **2026-12-10 04:10:50 UTC / 51afe2c6aa07ad69ac72ac323c80df8fe602ac87**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/18 UTC实收私/公双partial-pull及三README差异检查；新bootstrap成功后已退旧48394482149，根逐步骤亲核两项成功。同一8ae463c0/2470ecfe每20min双pull、320min，约05:27 UTC到期，04:25前续同源守护；更早实际同步链见上述旧完整归档。
+native现 **48436649078/J148777115158**（触发10c8538d），同源8ae463c0/2470ecfe每20min双partial-pull及三README查差。04:23 UTC已续同源替换：新bootstrap须先真实双pull及发布收据成功，才核旧run/trigger身份退48436649078；源不变、320min有限循环，返回run及首pull待根亲核。更早实际同步链见上述旧完整归档。
 
 无电脑/attach，依根§8小文本connector＋native；App#79末40303:21:44后全组停至03:33:53唯一实读成功，本提交实写核恢复。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原生普通历史清理：a20a7753删49人工输出459403B；19557100删3输出119913B；**48453802004/ee80d726**逐live核run/ZIP/保留源后再删9输出185336B，真实题树**199813572B**（02:07）；03:21第三清理48463467688实pull--rebase推24e55a1d，64报告1153887B，实题树198974864B，清单保留普通父/源/工件。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
 
