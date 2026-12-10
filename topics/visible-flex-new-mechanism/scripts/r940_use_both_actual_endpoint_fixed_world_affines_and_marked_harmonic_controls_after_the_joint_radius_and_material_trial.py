@@ -8,7 +8,7 @@ from flint import arb,ctx
 import numpy as np
 
 import equal_area_full_parallel_family as profile
-from affine_parallel_windows import Slice,transform,harmonic_rows,marked_rows,marked_coordinates,integral_rows,combined_step
+from affine_parallel_windows import Slice,transform,harmonic_rows,marked_rows,marked_coordinates,integral_rows,signed_quadratic_rows,combined_step
 from selected_affine_parallel_input import ID,ZIP
 from joint_period_physical_torus_step import points,unique_rows,report,distances
 from affine_conformal_rows import Periods
@@ -68,9 +68,10 @@ def fit(A,clock):
     H=A.ref.at(q);shape=(33,37);hq=points(shape);Href=A.ref.period(shape)
     W=np.linalg.inv(np.linalg.cholesky(Href)).T
     probes=np.column_stack((W[:,0],(W[:,0]+W[:,1])/np.sqrt(2)))
-    controls=np.zeros((9,len(clock),6),dtype=np.int64);audit=[];rows=[]
+    controls=np.zeros((10,len(clock),6),dtype=np.int64);audit=[];rows=[]
     _,T0,n0,N0=A.frame(0.,hq)
     original,_=integral_rows(T0,n0,N0)
+    moments0,_=signed_quadratic_rows(T0,n0,N0)
     for j,t in enumerate(clock):
         if t==0.:continue
         F,T,n,N=A.frame(t,q,True)
@@ -79,6 +80,7 @@ def fit(A,clock):
         values0,extra=integral_rows(hT,hn,hN)
         M,c0=marked_rows(P);cstar=marked_coordinates(Href)
         fixed,_=harmonic_rows(P,Href,probes)
+        moments,stress=signed_quadratic_rows(hT,hn,hN)
         if not audit or (t>.46 and len(audit)==1) or (t>.91 and len(audit)==2):
             from scipy.linalg import eigh
             _,dirs=eigh(P.H,Href);dx=np.array([.3,-.18,.1,.14,.21,-.09]);h=2**-15;res=[]
@@ -86,8 +88,9 @@ def fit(A,clock):
                 _,U,nn,W=transform(hF,hT,hn,hN,sign*h*dx)
                 HH=Periods(U.reshape(*shape,2,3)).H
                 areas,_=integral_rows(U,nn,W)
-                res.append(np.r_[np.log(np.diag(dirs.T@HH@dirs)),marked_coordinates(HH),np.log(areas)])
-            error=float(abs((res[1]-res[0])/(2*h)-np.vstack((J,M,extra))@dx).max())
+                mom,_=signed_quadratic_rows(U,nn,W)
+                res.append(np.r_[np.log(np.diag(dirs.T@HH@dirs)),marked_coordinates(HH),np.log(areas),np.log(mom)])
+            error=float(abs((res[1]-res[0])/(2*h)-np.vstack((J,M,extra,stress))@dx).max())
             if error>2e-6:raise ArithmeticError(('marked energy affine derivative',t,error))
             audit.append([float(t),error])
         sl=Slice(F,T,n,N,H,A.r,np.vstack((J,M,extra)),np.r_[v,c0-cstar,np.log(values0/original)])
@@ -116,11 +119,23 @@ def fit(A,clock):
                 marks,image=endpoint_bounds(A,trial)
                 if min(marks)>arb('.3') and image>0:
                     controls[8,j]=trial;break
-        record.append(dict(actual_four_integrals=history))
+        six,six_history=combined_step((hF,hT,hn,hN),shape,Href,probes,original,projected,moments0)
+        six_ticks=np.rint(DEN*six).astype(np.int64)
+        if t!=1.:
+            controls[9,j]=six_ticks
+        else:
+            for depth in range(18):
+                trial=np.rint(six_ticks/(2**depth)).astype(np.int64)
+                marks,image=endpoint_bounds(A,trial)
+                if min(marks)>arb('.3') and image>0:
+                    controls[9,j]=trial;break
+        record.append(dict(actual_four_integrals=history,actual_six_integrals=six_history))
         orthonormal=np.array([1.,1.,1.,1/np.sqrt(2),1/np.sqrt(2),1/np.sqrt(2)])
         sigma=float(np.linalg.svd(np.vstack((fixed,extra))*orthonormal,compute_uv=False)[-1])
         rho=min(.125,sigma/(4*np.sqrt(87.25)))
-        rows.append([sigma,rho*sigma/2,record])
+        six_sigma=np.linalg.svd(np.vstack((fixed,extra,stress))*orthonormal,compute_uv=False)[-1]
+        six_rho=min(.125,six_sigma/(4*np.sqrt(87.25+2*32.**2)))
+        rows.append([sigma,rho*sigma/2,record,float(six_sigma),float(six_rho*six_sigma/2)])
     if np.max(abs(controls))/DEN*3>=.2:raise ArithmeticError('affine control diameter escaped positive window')
     return controls,rows,audit
 
@@ -142,7 +157,8 @@ def assess(A,clock,bank,times,q,ids,kind,shape=None):
             F,T,n,N=transform(*raw,pv[i])
             if shape:
                 hh=Periods(T.reshape(*shape,2,3));Aint=profile.integrals(T,N)
-                hrow.append([distances(hh.H[None],href)[0],*Aint,*(marked_coordinates(hh.H)-marked_coordinates(href))]);continue
+                mom,_=signed_quadratic_rows(T,n,N)
+                hrow.append([distances(hh.H[None],href)[0],*Aint,*(marked_coordinates(hh.H)-marked_coordinates(href)),*mom]);continue
             ev=spectrum(T,H)[0];ke,idx=focal(T,N,limit=1)
             jj=np.r_[ev.argmax(0),idx[0]];vv=np.r_[ev[jj[:2],np.arange(2)],A.r*np.sqrt(ke[0])]
             for k in range(3):
@@ -151,7 +167,7 @@ def assess(A,clock,bank,times,q,ids,kind,shape=None):
         if shape:inv.append(hrow)
     if shape:
         x=np.asarray(inv);return np.stack((x[:,:,0].max(0),abs(np.log(x[:,:,1]/x[0,0,1])).max(0),
-            abs(x[:,:,4]-x[0,0,4]).max(0),abs(x[:,:,5]).max(0),abs(x[:,:,6]).max(0)),axis=1)
+            abs(x[:,:,4]-x[0,0,4]).max(0),abs(x[:,:,5]).max(0),abs(x[:,:,6]).max(0),abs(np.log(x[:,:,7]/x[0,0,7])).max(0),abs(np.log(x[:,:,8]/x[0,0,8])).max(0)),axis=1)
     return out,where
 
 
@@ -177,6 +193,7 @@ def main():
     selected=min(valid,key=lambda i:held[i,:2].max()) if valid else 0
     info=dict(parent=ID,world=A.world,target=A.ref.sha,initial_D=str(A.D),signed=[str(z) for z in macro[selected][0]],image=str(macro[selected][1]),
         terminal_marks=[[list(map(str,sign)),str(im)] for sign,im in macro],
+        minimum_six_integral_response_singular_value=min(z[3] for z in models),numerical_six_integral_log_target_radius=min(z[4] for z in models),
         minimum_four_integral_response_singular_value=min(z[0] for z in models),numerical_four_integral_log_target_radius=min(z[1] for z in models),
         selected=selected,independent=held.tolist(),working=work.tolist(),witnesses=wh.tolist(),geometry_indices=eligible,
         geometry=feet.tolist(),period_area_and_positive_mass=modes.tolist(),derivatives=audit,grid=[len(times),len(qh),len(gq)])

@@ -72,6 +72,19 @@ def integral_rows(T,n,N):
     return np.array([area.mean(),mass.mean()]),np.stack((area_row,curvature_row))
 
 
+def signed_quadratic_rows(T,n,N):
+    """Physical second-curvature moments and their log derivatives in each signed region."""
+    G=T@T.swapaxes(1,2)
+    area=np.sqrt(np.linalg.det(G))
+    K=np.linalg.det(-T@N.swapaxes(1,2))/np.linalg.det(G)
+    nn=covector(n);identity=np.array([1.,1.,1.,0.,0.,0.])
+    weights=np.stack((np.maximum(K,0.)**2*area,np.minimum(K,0.)**2*area),axis=1)
+    totals=weights.mean(0)
+    if min(totals)<=0:raise ArithmeticError('positive and negative curvature needed')
+    rows=weights.T@(-1.5*identity+3.5*nn)/len(T)/totals[:,None]
+    return totals,rows
+
+
 def top(rows,k):
     return np.arange(len(rows)) if len(rows)<=k else np.argpartition(rows,-k)[-k:]
 
@@ -139,7 +152,7 @@ class Slice:
             A=np.vstack([A,rows]);b=np.r_[b,rhs]
         return sol.x[:6],dict(status=0,iterations=j+1,estimated_peak=float(sol.x[-1]),separation=float(err))
 
-def combined_step(raw,shape,Href,probes,integral_target,seed):
+def combined_step(raw,shape,Href,probes,integral_target,seed,signed_target=None):
     from affine_conformal_rows import Periods
     orthonormal=np.array([1.,1.,1.,1/np.sqrt(2),1/np.sqrt(2),1/np.sqrt(2)])
     def evaluate(p,load):
@@ -148,6 +161,9 @@ def combined_step(raw,shape,Href,probes,integral_target,seed):
         amounts,extra=integral_rows(T,n,N)
         energy=np.log(np.diag(probes.T@ph.H@probes)/np.diag(probes.T@Href@probes))
         value=np.r_[energy,np.log(amounts/integral_target)]
+        if signed_target is not None:
+            moments,grad=signed_quadratic_rows(T,n,N)
+            value=np.r_[value,np.log(moments/signed_target)];extra=np.vstack((extra,grad))
         if not load:return value,None
         rows,_=harmonic_rows(ph,Href,probes)
         return value,np.vstack((rows,extra))*orthonormal

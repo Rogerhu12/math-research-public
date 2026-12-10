@@ -169,3 +169,19 @@ The physical comparison also takes up to three four-integral corrections from th
 ## A repaired dense focal witness on the third two-window physical torus
 
 The denser source had normalized focal value $1.003992128$ at $(t,u,v)=(2/3,0.8235581395,0.6470851064)$ using the tested radius derived from its initial diameter upper bound. A positive similarity profile reduced the independently evaluated focal value to $0.998500376$ across 443 times and 9,726 material sites. A separate set of 2,718 material sites gave normal-ball ratios $0.991743004$ and $0.995428992$, with envelope-power ratio $0.996027486$. The certified endpoint bounds for this changed movie exceed $0.30347682D_0$ and $0.57411367D_0$ for the two rigid signs, and $0.17477025$ in unmarked distance. All of its spatial slices underwent similarities, so the marked Dirichlet matrices and the positive Gauss mass at each phase are exactly those of the underlying physical torus. The sampled marked discrepancy stayed $0.08964035$. The independently observed log-area spread grew from $0.00004316$ to $0.01099787$. On the same enlarged grid the lower strain improved from $0.33759919$ to $0.33029274$, while the upper strain grew from $0.36214664$ to $0.37717146$. This step restores the sampled geometry. The remaining global reach proof and the common metric still concern the changed movie. The selected profile is number 8 in the integer profile bank of native artifact 16428710236, SHA-256 `e2cce22c4a6b4dcabdd4b09c02d3ca60847a8cee3d0e5c125494589abe36c285`.
+
+
+### Two more intrinsic channels under the same six physical coefficients
+
+Let $K_+=\max(K,0)$ and $K_-=\max(-K,0)$. For every $k>0$, an affine map with $P=LL^\top$ gives the exact integral identity
+$$
+ \int (K'_\pm)^k\,dA'
+ =
+ (\det P)^{1/2-k}
+ \int K_\pm^k (nP^{-1}n^\top)^{1/2-2k}\,dA .
+$$
+Indeed the area factor is $(\det P)^{1/2}(nP^{-1}n^\top)^{1/2}$ and $K'=K/[\det P\,(nP^{-1}n^\top)^2]$. In particular the positive and negative domains do not depend on $P$. For $k=2$, the actual log derivatives at identity are the expectations of $(-3\operatorname{tr}B+7nBn^\top)/2$ against the respective baseline $K_\pm^2dA$ divided by their masses. These are separate coordinate-invariant tests of equality of metrics. At bounded curvature, all signed curvature moments together with total area determine the pushforward of area by $K$, by polynomial approximation on a compact interval. Equality of this scalar distribution leaves other metric information unresolved.
+
+For the four-integral inverse estimate above one may add the two log second-curvature moments. At any positive $P$, their pointwise log-weight derivatives are $-3\operatorname{tr}C/2+7u^\top Cu/2$, of magnitude at most $5b$: in a basis starting with $u$, the three diagonal coefficients are $2,-3/2,-3/2$. The second log derivative is $3\operatorname{tr}(C^2)/2-7u^\top C^2u+7(u^\top Cu)^2/2$, which lies between $-7b^2$ and $4.5b^2$. The variance term is at most $25b^2$, so $32b^2$ is a valid log-Hessian bound for each actual integral. Replace $C_0$ by $\sqrt{87.25+2\cdot32^2}$ and $\sigma$ by the least true singular value of the resulting six rows. The same contraction argument then gives a six-log image ball if this square operator is nonsingular. All four or six proposed scalar corrections use the same physical affine matrix and the same unchanged initial metric. Finite quadrature and a measured singular value alone do not verify the continuum inverse hypothesis.
+
+The actual control comparison measures both signed second moments on its independent grid. It also retains a six-integral nonlinear trial obtained after the four-integral trial. Its world controls are accepted into the tensor comparison using the full registered strain and the actual focal and distant normal tests with the endpoint motion bounds. The scalar invariant residuals are recorded even when that world trial is rejected by geometry.
