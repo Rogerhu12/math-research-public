@@ -154,3 +154,81 @@ In particular when $w$ is bounded its entries belong to one finite set independe
 There is an alternate explanation of qualitative growth which applies to any fixed subdisk, even without the old alphabet. An unbounded sequence of levels having at most $D$ parents with a nonconstant list modulo precisions tending to infinity would express the values of $F$ at primitive roots, up to errors tending to zero, as sums of at most $(p-1)D$ root powers with coefficients in the compact local integer ring. Pass to a subsequence on which these coefficients converge to fixed $c_j$. Apply the torsion-distance theorem to the integral series $F(X-1)-\sum_j c_jY_j$ on the formal multiplicative torus in the coordinates $X-1,Y_j-1$. Its sufficiently close torsion points lie in finitely many torsion translates of formal subtori contained in its zero set. Since the first coordinates have unbounded order, one of these subtori has a nonconstant projection there. A one-parameter subgroup then gives $F(\epsilon_0 X^{b_0}-1)=\sum_j c_j\epsilon_jX^{b_j}$ with $b_i\in\mathbf Z_p$, $b_0\ne0$ and torsion $\epsilon_i$. Translating the parameter by torsion removes $\epsilon_0$. Averaging over the kernel $\mu_{p^{v_p(b_0)}}$ retains only the terms with $b_i/b_0\in\mathbf Z_p$. In characteristic zero, substitution by $X^{b_0}$ is injective, so $F(X-1)$ is a finite sum of $X^a$ with $a\in\mathbf Z_p$. Uniqueness of the measure would give finite support. This contradicts full support. The integral one-variable argument above additionally gives the numerical defect and exceptional-level bounds. [Vlad Serban, *An infinitesimal $p$-adic multiplicative Manin–Mumford conjecture*, Proposition 2.8 and Definition 2.4](https://jtnb.centre-mersenne.org/article/JTNB_2018__30_2_393_0.pdf#page=5).
 
 The determinant (4) uses the undivided original ratio. Dividing each entry by $(b+d(i+j))^2$ makes a different determinant. In particular (5) cannot be transferred to the double-primitive Hankel numerator ideal by replacing entries without accounting for that factor. The estimates establish growth on each fixed disk and a common marked arithmetic bound for every size tested. A positive proportion uniform as the initial disk moves, or an estimate for the global height of (4) strong enough to rule out infinitely many bad primes, remains open.
+
+## 补证：One global raised Heisenberg determinant for every prefix at once
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-one-global-heisenberg-determinant-for-the-missing-children-in-all-physical-prefixes.md)。以下保留全部证明正文。
+
+# One global Heisenberg determinant for the missing children in all physical prefixes
+
+Keep the inert study prime $p$, the old sections $C=s_{225},\,V=a_{5625}/a_{5625}(0)$ and their bounded measure $\mu$ with transform $F_p=D_C/D_V$. Let $K_0$ be a fixed coefficient field over $K=\mathbf Q(\sqrt{-3})$ for the curve, old sections, Néron differential and rigidified line. Retain the good primes unramified in $K_0$. Fix $k\ge1$, put $q=p^k$, and let $w$ be the least odd integer strictly larger than $k$. With $h=(w+1)/2$ put $N=p^h$, fix a primitive $p^w$th root $\zeta$, and write $\eta=\zeta^q$, $\xi=\zeta^{p^{w-k}}$. Thus $\xi$ has order $q$, and $\eta$ has order $p$ or $p^2$. All $\zeta\xi^j$ are primitive of order $p^w$.
+
+## The coefficient field of all the tilted weights
+
+Let $M$ be positive, divisible by $p+1$ and by any desired old stride, and put $x_0=g_p^M$ for the original principal norm-one generator $g_p=(1+p\sqrt{-3})/(1-p\sqrt{-3})$. For every integer $e\ge0$ and $0\le j<q$ there is an exact algebraic value
+$$
+  Z_j(e)=F_p(\zeta\xi^j x_0^e-1)
+         =\frac{H_{Me}(C_{\chi_j})}{H_{Me}(V_{\chi_j})},\qquad
+         \chi_j(g_p)=\zeta\xi^j .                                  \tag{1}
+$$
+Use the tame-trivial character $\chi_j$ and the full degree $90N^2$ line on $E_1$. In the [global raised-section formula, (1)–(2)](../notes/2026-12-10-global-theta-sections-for-every-torsion-translated-weight-of-the-physical-ratio.md), choose for each $\chi_j$ a point $R_j$ of order $N$ with its prescribed half-Weil stabilizer value and a lift $[N]Q_j=R_j$. Each such point exists by the surjective norm on the primitive orbit. For a *single* character the entire proof there applies without a condition involving $k$: the condition $h\ge k+1$ in the simultaneous construction serves to keep one $R$ for all characters. Here the stabilizer characters can differ, and the points $R_j$ may differ accordingly. For each $j$ the source and reference use the same $Q_j$. The cyclic reference and actual eigenfunctional ensure that every denominator in (1) is nonzero.
+
+In fact $Z_0(e)$ belongs to $L=K_0(\zeta)$ and all $Z_j(e)$ are its relative conjugates over $L_0=K_0(\eta)$. To check this descent globally, over $K_0$ the Galois action on $E_1[N^2]$ is multiplication by a unit $u$ of $\mathcal O_K/(p^{2h})$, since all the CM endomorphisms are defined there. Its norm acts on the roots of unity by the Weil pairing. If the automorphism fixes $\zeta$, then $N_Ku\equiv1\bmod p^w$. In the residue ring write $u=c v$, with $v$ of norm one and $c$ rational, $c\equiv1\bmod p^w$, by taking the square root of the norm congruent to one. As $w=2h-1$, $(c-1)Q_0$ lies in $E_1[p]\subset E_1[N]$, which acts by descent on $[N]^*S$. The Weil factor on replacing $Q_0$ by $cQ_0$ is one: the two displacement vectors are rational multiples of the same point. This holds at every term of the norm-one sum. Replacing $Q_0$ by $vQ_0$ reindexes that sum and multiplies its two members by the same scalar $\chi_0(v)$. The symmetric lifts, rigidification and Néron Taylor coefficients are algebraic over the marked base. This proves invariance of their ratio. More generally a lift of $\zeta\mapsto\zeta\xi^j$ takes $Q_0$ to an admissible choice for $\chi_j$, since the stabilizer multiplier is conjugated to the prescribed one. Formula (1) on each choice gives the stated conjugacy. The degree of $L/L_0$ is $q$, since $p$ is unramified in $K_0$ and the cyclotomic tower at $p$ is totally ramified.
+
+For the disk $a+q\mathbf Z_p$ define
+$$
+ E_a(e)=\int_{t\equiv a\ (q)}\zeta^t x_0^{e t}\,d\mu(t)
+       =q^{-1}\sum_{j=0}^{q-1}\xi^{-ja} Z_j(e),\qquad
+ e_a(e)=\zeta^{-a}E_a(e).                                         \tag{2}
+$$
+Fourier inversion and the preceding descent show that the $e_a(e)$ are the coordinates of $Z_0(e)$ in the relative basis $1,\zeta,\ldots,\zeta^{q-1}$ over $L_0$. In particular each $e_a(e)$ lies in $K_0(\mu_p)$ or $K_0(\mu_{p^2})$ regardless of $k$. Their common denominator in $\mathcal O_{L_0}$ is exactly the contraction of the denominator of $Z_0(e)$ in $\mathcal O_L$. Indeed both rings of integers are generated by the corresponding cyclotomic root over $\mathcal O_{K_0}$, by local Eisenstein at $p$ and finite étaleness elsewhere. The relative power basis is therefore integral. For any finite list of $e$ the common denominator of all the coordinates is the intersection of these contractions over that list.
+
+## The simultaneous nonzero block and the full deficiency sum
+
+Fix $b,d>0$ with $p\nmid b$ and $p\mid d$. For an integer $m\ge1$ there are two lists $I,J$ of $m$ distinct nonnegative integers, the *same lists on all $q$ disks*, for which every determinant $\det_{i,j}E_a(b+d(i+j))$ is nonzero. For each $a$ the original [full-support theorem](../notes/2026-12-10-ordinary-euler-separation-algebraic-independence-and-full-support-of-the-physical-inert-ratio.md) gives infinite support also after multiplying the restriction by the locally constant unit $\zeta^t$. The moment proof in [the all-layer deficiency bound, (1)](../notes/2026-12-10-an-all-layer-hankel-bound-for-the-nonconstant-children-of-every-physical-disk.md) gives a nonzero minor for each disk separately. For fixed $a$ the determinant is analytic in all $2m$ integer row and column labels extended to $\mathbf Z_p$, since $v_p(x_0-1)\ge1$ and $t$ is integral. It belongs to a Tate algebra on that polydisk. The product of the $q$ nonzero analytic functions is nonzero. A convergent power series vanishing on the entire nonnegative integer grid vanishes identically, by the one-variable identity principle successively in the variables. This gives a common pair of genuine lists. A repeated label would give zero, so the lists can be sorted.
+
+Form the square array of size $qm$
+$$
+  \mathcal B_{(r,i),(s,j)}
+       =Z_{r-s\bmod q}(b+d(i+j)),
+       \qquad 0\le r,s<q,\quad i\in I,\ j\in J .
+$$
+Finite Fourier transformation of the cyclic indices, using (2), gives, with the same ordering on both sides,
+$$
+                 \det\mathcal B=q^{qm}
+                        \prod_{a=0}^{q-1}\det_{i,j}E_a(b+d(i+j))
+                         \ne0.                                    \tag{3}
+$$
+The Fourier matrix and its inverse cancel in the determinant. The factor $q^{qm}$ is the unnormalized eigenvalue scale and is essential. By (2), $q^{-qm}\zeta^{-m\sum_{a=0}^{q-1}a}\det\mathcal B$ belongs to $L_0$.
+
+At level $n>k$ let $s_{a,n}$ be the number of parents modulo $p^{n-1}$ inside $a+q\mathbf Z_p$ whose child-mass list or child first-moment list is nonconstant. These are actual original endpoints. Write $v=v_p(d)$. At the marked place,
+$$
+ \begin{split}
+    2\sum_{n>\max(w,k+v)}\sum_{a=0}^{q-1}(m-s_{a,n})_+
+     \ \le\ {}&v_p(\det\mathcal B)-kqm\\
+              &-qm(m-1)\big(k+v_p(x_0^d-1)\big).                  \tag{4}
+ \end{split}
+$$
+To verify it replace $x_0$ by $X$ in the integral on each disk and form its $m$-row determinant. Writing $t=a+qu$ takes out the unit row and column factors from $X^{(b+d(i+j))a}$. The remaining factors with labels $i,j$ use $X^{qd}$ in the $u$ coordinate. The integral binomial factorization thus gives the full divisor $(X^{qd}-1)^{m(m-1)}$. On a parent of level $n-1\ge w$, the twist $\zeta^t$ is constant across the entire parent. Hence both endpoint lists of the twisted measure are exactly the original lists times that same unit. Changing from $t$ to $u$ also preserves simultaneous constancy of the two lists. Working directly in $X$, at any primitive $p^n$th root the complementary rows and columns each supply one zero, by the constant and linear Taylor term calculation of the linked deficiency bound. This argument applies over the ramified field of $\zeta$ as well: the same endpoint calculation holds at *every* primitive $p^n$th root. For $n>k+v$ the previously removed $X^{qd}-1$ is nonzero there. Division by the monic product of the required cyclotomic factors is therefore integral. Each factor costs exactly one at $x_0$, which belongs to the unramified base with $v_p(x_0-1)\ge1$. Summing the resulting inequalities over $a$ and using (3) gives (4). Taking the least odd $w>k$ retains every $n>k+2$ when $v=1$.
+
+## Archimedean normalization and a two-endpoint test in the small field
+
+For every complex embedding, Fourier orthogonality gives
+$$
+ \sum_a |E_a(e)|^2=\frac1q\sum_{t=0}^{q-1}|Z_t(e)|^2 .
+$$
+Hadamard's inequality on each disk followed by the arithmetic–geometric mean inequality in $a$, separately on each row, yields
+$$
+ \sum_a \log|\det E_a|
+ \ \le\ \frac q2\sum_{i\in I}
+    \log\!\left(\frac1{q^2}\sum_{a=0}^{q-1}\sum_{j\in J}
+             |Z_a(b+d(i+j))|^2\right).                             \tag{5}
+$$
+This inequality concerns the same product as (3). At each finite place away from $p$, the Fourier map and its inverse are integral, so the maximum norm of each row of coefficients $E_a(e)$ over its cyclic index equals the maximum norm of the relative conjugates $Z_t(e)$ at the chosen extension. These formulas retain the denominators of the true reference jets.
+
+For example let $k$ be even, so $w=k+1$, and assume on a given parent $a\bmod q$ that all $p$ children have both zero mass and zero first moment in characteristic zero. Then, for each positive $e$,
+$$
+                    v_p(e_a(e))\ge
+                       2\big(k+v_p(e\log x_0)\big).                \tag{6}
+$$
+Use $t=a+qu$ in (2). The twist on $u$ is $\eta^u$, constant on its residue classes modulo $p$. Its first two weighted moments vanish by the hypothesis. In the expansion of $\exp(q e\log x_0\cdot u)$ only degrees $l\ge2$ remain. Their valuations are at least $2v_p(qe\log x_0)$ because $p>3$, $v_p(qe\log x_0)\ge1$ and $v_p(l!)\le l-2$ for $l\ge2$. The remaining factor $x_0^{ae}$ is a unit. All the numbers compared in (6) are algebraic in the fixed small field in (2). Equations (3)–(6) give an exact simultaneous arithmetic budget. A bound for its residual valuation uniform per prefix as $k$ grows, or a sufficient all-place estimate after the actual reference divisions, is still needed for a positive-density stopping theorem.
