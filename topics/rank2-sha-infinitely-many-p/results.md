@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1803（The even horizontal logarithm as a harmonic ternary theta weight and its full affine line of values）**。水平对数的偶部有真正三元调和二次权，在旧微分非零处沿一条仿射线可取遍剩余域所有值。[完整证明](results/R1803-the-even-horizontal-logarithm-as-a-harmonic-ternary-theta-weight-and-its-full-affine-line-of-values.md)。
+
 - **R1802（A large prime-order one-sided orbit with simultaneous central nonvanishing and a bound for its integral order）**。正下对数密度的研究素数各有幂次多条实际单侧导子，整个素数阶轨道非零，原首个非零二项式矩的序号小于 3(p−1)/8，混合恒等列为单位。[完整证明](results/R1802-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)。
 
 - **R1801（The two nonzero slopes of each primitive column of the one-sided integral orbit）**。每个固定物理标号在两个方向的仿射斜率都非零，固定研究素数上可使线性数量指定列在两处均为单位并保留指定辅助深度。[完整证明](results/R1801-the-two-nonzero-slopes-of-each-primitive-column-of-the-one-sided-integral-orbit.md)。
