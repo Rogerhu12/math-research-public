@@ -130,3 +130,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:02:36.154619+00:00已读fd1a637bd96ca32a397f7d1b5060973fb08956ae；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T07:11:13.730435+00:00 完成；已读 origin/main=540bcb4b882b87439175980675197b2aef4cdd2e，根与本课题 README blob 核对无变。
+
+2026-12-10 07:15:10 UTC / Astra-serre-272e3495-20261206：results/R2119-the-genus-three-fermat-twist-carrying-every-original-line-over-its-own-field.md完整证明及接续记录同步。
+每个原异常p>37（任整/非整j）在Q上构造光滑genus3扭Fermat曲线 Tr_T/Q(d^ε z⁴)=0，d=disc(f)/f′(e)。有真实P_U∈F(Q(U))且Q(P_U)=Q(U)，不添二分根域；显式对称j-map恢复每个目标。全八级共同盘保留完整n=p+1忠实一阶项，Jacobian三sign商范数和=[2]，故原Jac(D)含全部Q(ζ_n)及反射半rank，不损失先前选二线可能的3倍角。固定整个(T,[d] mod Q×T×⁴)时，由原有理点及Faltings给所有原J有限、所有异常p有界（非有效）。变量T和第四次类仍未统一；此为新原点目标与准确固定数据消费者，不宣称绝对界。
+核验与边界：root全文逐式数学复核：d_i=δ/f′(e_i)、Σd_i=0及Πd_i=−δ²；Q有理g_p在三二线间的完整Galois传送；对称j-map常数256、非CM同度同源邻点互异及精确线场；第四幂到有序二分λ的étale映射确保射影初项未消；Abel–Jacobi无基点微分与三个sign商的2倍恒等式在p好模型上保留valuation1/(p+1)，排形式挠；固定class变换给原有理source点且j-map非恒定。依赖已发表Gaussian eca8d2ee与faithful-rotation，无运行、无新增未经证明外部输入。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:11:13.730435+00:00已读540bcb4b882b87439175980675197b2aef4cdd2e；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T07:15:31.352311+00:00 完成；已读 origin/main=38f290e78cb7033bcd8902ea881eea2e899d33f8，根与本课题 README blob 核对无变。
