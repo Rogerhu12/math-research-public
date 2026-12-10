@@ -317,3 +317,5 @@
 - R940 已证明 [长短端共曲率](results/R940-the-near-saturated-off-axis-spindle-cannot-even-continue-three-tenths-of-a-reach-as-an-exact-radial-collar.md) R=2.25,l=2.37,r=.529,D≤5.29的远点盘连.30r精确径领也不能接，不需补域镜性。
 - R940 已证明 [平卷盘长扇](results/R940-a-long-sector-average-test-at-the-first-tenth-of-a-tube-radius-for-a-rolled-flat-clock-disk.md) l=3.99、D≤10、reach≥1时长端平均k cos²<.49。
 - R940 已证明 [双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
+
+- R940 [空间腰的同极三次数与水平层](results/R940-one-spatial-waist-has-a-common-pole-with-three-positive-boundary-degrees-and-horizontal-geodesic-waists-retain-a-negative-first-jet-area-on-thin-bands.md)。两个必现交点簇的支撑值倒序，排除该口的直接双镜正径填盘。
