@@ -395,3 +395,5 @@
 2026-12-10 00:47:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Finite-difference carries preserve the original derivative and isolate its denominator primes。逐阶Newton carry准确保持原一导而去掉每步i!成本，全高度二次项降至(1/2)Σlogp/(p+1)^2，89只付O(X)。J_n/(nM(n))²的分母prime support恰原通常主部有限素；单p短反角比较的两个主项准确相抵。完整源稿已逐字收录正式证明。
 
 2026-12-10 00:47:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Arbitrary derivative patterns satisfy the reconstructed height and determinant bounds。完整构造任意预设非零prime support：即只89好也能同享改进高度、原89非零反角和所有重构bad差分界。故一般CRT性质不能排除有限support，后续须保原theta有限层质量或其他真正原数据。完整源稿已逐字收录正式证明。
+
+2026-12-10 00:47:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：The first positive Smith layer of the actual degree-ninety theta ratio。原level-p角质量的两次积分给首剩余Hankel；有限平坦范相位严格给Z=c z^(p+1)，矩阵等于两固定真Taylor串先取stride商的指定系数。保真实半Weil/Fermat相位，并给高λ区间精确rank，未改成任意模型质量。完整源稿已逐字收录正式证明。

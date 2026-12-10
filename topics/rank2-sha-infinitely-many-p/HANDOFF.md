@@ -39,3 +39,9 @@ Jha–Majumdar–Sury的cube-sum恒等式与Heath-Brown–Moroz二元三次素�
 完整构造任意预设非零prime support：即只89好也能同享改进高度、原89非零反角和所有重构bad差分界。故一般CRT性质不能排除有限support，后续须保原theta有限层质量或其他真正原数据。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-10 00:47:26 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **625e0a054697b0d3f7cfe216ba66813df22aefda**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1563补证：The first positive Smith layer of the actual degree-ninety theta ratio
+
+原level-p角质量的两次积分给首剩余Hankel；有限平坦范相位严格给Z=c z^(p+1)，矩阵等于两固定真Taylor串先取stride商的指定系数。保真实半Weil/Fermat相位，并给高λ区间精确rank，未改成任意模型质量。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-10 00:47:28 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17f3c3a8f10e31c7f388d0b38f58570ea8dee469**；相对前次已读提交，根 README 与本课题 README diff 均为空。
