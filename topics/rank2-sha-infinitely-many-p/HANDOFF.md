@@ -27,3 +27,9 @@
 以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
 
 实际同步：2026-12-10 09:46:54 UTC，Actions run 48518036055 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fe3aa9a8c8dc8cabc8f96ae53ff2c7b347d314bb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1586补证：The actual dyadic Kato class of negative prime twists
+
+由旧2点的局部参数算负号二次扭曲的一条Selmer线，得到真Kato局部非零。2处坏约化，未把它称为复一阶非零。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
+
+实际同步：2026-12-10 09:53:26 UTC，Actions run 48519201845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5b0ef2cc573d470983c880da980119f863dda54e**；相对前次已读提交，根 README 与本课题 README diff 均为空。

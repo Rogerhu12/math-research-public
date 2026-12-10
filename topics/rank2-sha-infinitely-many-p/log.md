@@ -269,3 +269,5 @@
 2026-12-10 09:46:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1586。以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 09:46:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 09:53:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1586补证：The actual dyadic Kato class of negative prime twists。由旧2点的局部参数算负号二次扭曲的一条Selmer线，得到真Kato局部非零。2处坏约化，未把它称为复一阶非零。完整源稿已逐字收录正式证明。
