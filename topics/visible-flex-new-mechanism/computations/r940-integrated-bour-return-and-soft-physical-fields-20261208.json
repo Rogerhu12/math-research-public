@@ -1,6 +1,7 @@
 {
-  "entry": "correct_material_near_fixed_witnesses.py",
+  "entry": "continue_from_the_accepted_three_sixteenths.py",
   "programs": {
+    "continue_from_the_accepted_three_sixteenths.py": ["topics/visible-flex-new-mechanism/scripts/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py", "b1c6979d327d650f3fbaa8f939283bae90c33b26"],
     "world.py": ["scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py", "c22b34df8cacfe335de954920107c309725ff164"],
     "sections.py": ["scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py", "103cae30a951221b1ed11b45616527655d72bcf6"],
     "free_spine.py": ["scripts/r940_release_the_complete_bour_metric_and_both_physical_screw_pitches_under_full_return_radius_and_genuine_marked_motion.py", "16d31a17932df2737534fdad5bcd174b442d17af"],
@@ -331,28 +332,14 @@
     "actual_released_physical_bridges_and_terminal_periods.py": ["topics/visible-flex-new-mechanism/scripts/r940_release_both_physical_ends_and_the_cartesian_bridges_to_change_the_whole_periodic_world_and_its_marked_endpoint_energies.py", "608f6efadd847e16409796f7afba83c45fd22b21"],
     "full_tensor_harmonic_and_contact_operator.py": ["topics/visible-flex-new-mechanism/scripts/r940_join_the_true_time_centered_harmonic_responses_and_terminal_discrepancy_to_the_complete_gram_and_contact_forward_and_adjoint.py", "d6b36266af743ea0a6c8bcc1303e7545107093a8"],
     "projected_harmonic_tensor_control_space.py": ["topics/visible-flex-new-mechanism/scripts/r940_recover_a_feasible_whole_tensor_and_period_quadratic_step_from_the_actual_singular_modulus_and_physical_responses.py", "7ecb4b60a1126eb773855fdc75be9eefde50ec87"],
-    "joint_period_physical_torus_step.py": ["topics/visible-flex-new-mechanism/scripts/r940_change_the_released_endpoint_torus_and_its_material_map_by_the_complete_time_integrated_gram_harmonic_and_physical_contact_gradients.py", "9cc123d62f29841060a7847ed80d71e6cf28e367"],
-    "actual_integrable_bent_cylinder_torus_step.py": ["topics/visible-flex-new-mechanism/scripts/r940_apply_five_actual_periodic_bent_cylinders_to_the_returned_torus_and_fit_one_fixed_full_metric_while_repricing_the_whole_changed_shape.py", "2aa47c2a42734d0d8c9b5bbadfeb9778a5a74de5"],
-    "integrable_rotating_cylinder_world.py": ["topics/visible-flex-new-mechanism/scripts/r940_build_integrable_local_torus_world_fields_with_nonconstant_cylindrical_rotations_and_identical_incremental_metric_at_every_phase.py", "5b61d047ca870c4a6bffa6bdf8eb9a6bbc574dfb"],
-    "finite_cylindrical_world_cones.py": ["topics/visible-flex-new-mechanism/scripts/r940_solve_the_actual_linear_two_sided_tensor_window_for_a_compatible_family_of_bent_cylindrical_torus_loads.py", "81da47ca69898c8de2b69073c92aef8c472bd1e6"],
-    "common_ruled_auxiliary.py": ["topics/visible-flex-new-mechanism/scripts/r940_build_a_whole_periodic_ruled_auxiliary_world_whose_full_material_gram_is_independent_of_its_moving_spherical_curvature.py", "5ad857f815d12fffbc0fcc96a508f10653d69033"],
-    "exact_mean_gram_window.py": ["topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_complete_temporal_mean_gram_exactly_along_integrable_ruled_world_controls_before_pricing_the_changed_torus.py", "0f5978f5ba2f498e7d5c0c2236e7707a61c98c09"],
-    "actual_whole_ruled_torus_step.py": ["topics/visible-flex-new-mechanism/scripts/r940_realize_complete_ruled_world_updates_on_the_actual_returned_torus_with_a_positive_comparison_metric_taken_from_their_own_physical_sections.py", "1d3ee5ceb0e80a68bf7505532f32b3c7f4dd12aa"],
-    "actual_independent_disk_amplitudes_and_global_periods.py": ["topics/visible-flex-new-mechanism/scripts/r940_choose_independent_linear_and_quadratic_disk_amplitudes_by_additive_harmonic_trial_energies_then_price_the_true_global_tori.py", "f526884849d3724c0ccb7344256877036c746332"],
-    "true_compact_disks_and_initial_diameter.py": ["topics/visible-flex-new-mechanism/scripts/r940_test_every_actual_initial_material_disk_against_all_diametral_partners_after_physical_torus_changes.py", "6ba84ee8c63f17496890db0d4f2267155f9f8bb4"],
-    "common_global_load_rotation.py": ["topics/visible-flex-new-mechanism/scripts/r940_choose_the_whole_time_dependent_rotations_of_one_integrable_torus_world_field_from_its_actual_metric_harmonic_and_focal_loads.py", "31b19668ee1307c5e4507a3ba112b0685d80df93"],
-    "whole_common_field_with_measured_rotations.py": ["topics/visible-flex-new-mechanism/scripts/r940_apply_one_integrable_global_world_field_with_its_phase_rotations_measured_from_physical_stresses_to_the_actual_mixed_torus.py", "061d28ff26f833b6f53b07feaffd18604d486f08"],
-    "true_fixed_tensor_on_compact_contact_material_charts.py": ["topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_fixed_tensor_at_actual_peak_contacts_with_exactly_positive_compact_material_charts_on_the_selected_mixed_torus.py", "78220df4c0ab91fff751572987b6dcb5a3701ece"],
-    "protect_tensor_peaks_and_move_actual_marked_periods.py": ["topics/visible-flex-new-mechanism/scripts/r940_move_marked_harmonic_periods_in_regions_of_tensor_slack_using_the_real_closed_torus_normal_and_contact_responses.py", "483925d46fd47ea1a18b0de5633e0be088cf1b56"],
-    "joint_true_first_metric.py": ["topics/visible-flex-new-mechanism/scripts/r940_correct_the_true_normal_fields_and_positive_material_charts_together_against_the_single_actual_initial_torus_metric.py", "5c5d21b431c6ff81aace8be746c5c7984b706823"],
-    "finite_world_frozen_first_metric.py": ["topics/visible-flex-new-mechanism/scripts/r940_exchange_the_two_finite_world_metric_cones_on_the_frozen_actual_initial_torus_after_its_positive_material_registration.py", "aae4a03a13277364a21a76d5f321dad0034c7359"],
-    "true_scale_gram_windows.py": ["topics/visible-flex-new-mechanism/scripts/r940_bound_the_relative_torus_gram_spectrum_over_the_two_true_area_scale_intervals_of_the_saved_initial_and_moving_fields.py", "5fe96f112371ff71d3c0db943444f1d12f8fe083"],
-    "correct_material_near_fixed_witnesses.py": ["topics/visible-flex-new-mechanism/scripts/r940_correct_the_material_jacobians_near_the_frozen_initial_metric_contacts_while_fixing_each_actual_terminal_witness.py", "619c7587598dc88990595f082ae8573a3aaac92e"],
-    "fixed_true_witness_material_basis.py": ["topics/visible-flex-new-mechanism/scripts/r940_fix_both_the_exact_and_rounded_terminal_motion_witnesses_without_freezing_their_material_neighborhoods.py", "d0c642c20f049e263582fc86c5f457948a0a97a1"]
+    "joint_period_physical_torus_step.py": ["topics/visible-flex-new-mechanism/scripts/r940_change_the_released_endpoint_torus_and_its_material_map_by_the_complete_time_integrated_gram_harmonic_and_physical_contact_gradients.py", "29a59f8dbb353126e9e28131006b23642f72b11e"],
+    "continue_accepted_full_steps.py": ["topics/visible-flex-new-mechanism/scripts/r940_continue_each_accepted_period_informed_torus_at_its_actual_new_world_and_preserve_every_selected_stage.py", "0d75e40f064fd80ade773e668f1a33bc1d58c412"],
+    "recover_saved_third_period_direction.py": ["topics/visible-flex-new-mechanism/scripts/r940_finish_the_saved_period_direction_on_the_two_recovered_physical_steps_at_three_new_dyadic_gains.py", "f62bd2f19c4db9484b477d55f3481a86ac98a915"]
   },
   "previous": [16346630677, "fc569dcaa1f9b11bfdff1e152d25cc15a78e49ab468ce94d95878b1ea550e94c"],
-  "subject": "Move the actual terminal material Jacobians on the same closed world and prove exact witness identities and a uniform positive chart",
+  "subject": "Continue the verified three-sixteenths prefix on its frozen original tensor with knot 328 explicitly active",
   "additional_previous": [
+    [16379388081, "1da95cf5469536e71a2f455a4b2911398d11515b38009ba1b3d9db713242ab82"],
     [16346826366, "f75615eff44d38c55f98117f6f73b252fc4ec243e9b70b85fb1795a19e191c57"],
     [16340882369, "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"],
     [16338869364, "4e22ecb58fb63308824445ce3db1c9924686c68c6681459be88866f02be2ec88"],
@@ -396,30 +383,26 @@
     [16354023219, "dbd4c47b109a59e523158b9401eccf253954e8c5488a83197f394ae2f7039ca0"],
     [16351872863, "be2577f694e1a385aecb3ad242b9dbdffac99c3057a0c9a8ce0472f1f74e25c1"],
     [16358945135, "afbd21341e30e2e714540e4c7423e43af27507883a773e08f5a61dfbe79b046f"],
+    [16359716844, "8c0516d28339146518dbe7a63c7907207e27941ff61ce6b4b898a37a6bf07e71"],
     [16362715615, "3db37791c4095963eadeba41df03eacd8d2b65a19093691af6a45bf86162c392"],
-    [16365475493, "b649065cde60c93ec8f191ec058a15bba0ca3ea23f509dbba9130c323c9545d1"],
-    [16365801678, "0b055f9a77592ee40ef9341c34a103cba92a31bc2120fdfaf067955b88b2253a"],
-    [16366610009, "cb9006b5ae22f045b1ab2e64cfaf8caf5d6d87d3c1d5de014ec7607afe48c25f"],
-    [16367658698, "34850f2176a773a4cc5348b9f5b1aea95fa2d8da66574abc83b1c31996713970"],
-    [16368373824, "bb1ebde294fd57fce2a84773d9506df1ebc5bc916924c8a687faaf6deae781d6"],
-    [16372426958, "8973f4e90eb4df330d5fc1f3cf5a433381b953d43cf148fd603d6cb1705516c7"],
-    [16373723425, "01eddccb1e71b916204aa6293bee6b1e9755e1345a938f53be3caf5f8c496dc4"],
-    [16363198942, "61f2a2f04d858947f766b0a8700afa37185f7426cd3b3adecc7f912a87680155"]
+    [16375823735, "4d90e8b88feecc38b119abeb8869806ab78b3e4d4c20ee7942f7fd45dd619471"]
   ],
   "restore_members": [],
   "named_previous_members": {
+    "16379388081": {"accepted_full_period_step_0004_directions.npz": "accepted_full_period_step_0004_directions.npz", "accepted_full_period_step_0004_receipt.json": "accepted_full_period_step_0004_receipt.json"},
     "16351872863": {
       "directed_harmonic_periods_on_the_selected_successive_ellipsoidal_and_quadratic_world.json": "certified_quarter_marked_harmonic_matrices.json"
     },
-    "16363198942": {
-      "slab_input_bounds_for_the_actual_released_physical_eighty_over_256_conformal_world.npz": "initial_full_step_raw_area_slabs_for_the_same_332_physical_segments.npz",
-      "directed_harmonic_periods_on_the_selected_successive_ellipsoidal_and_quadratic_world.json": "identity_and_endpoint_areas_of_the_certified_full_step_raw_world.json"
+    "16362715615": {
+      "the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json": "accepted_full_period_step_0001_receipt.json",
+      "complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz": "accepted_full_period_step_0001_directions.npz"
+    },
+    "16375823735": {
+      "accepted_full_period_step_0002_directions.npz": "accepted_full_period_step_0002_directions.npz",
+      "accepted_full_period_step_0002_receipt.json": "accepted_full_period_step_0002_receipt.json",
+      "accepted_full_period_step_0003_directions.npz": "accepted_full_period_step_0003_directions.npz",
+      "accepted_full_period_step_0003_receipt.json": "accepted_full_period_step_0003_receipt.json",
+      "partial_period_and_metric_directions_before_physical_line_search.npz": "the_saved_third_finite_period_direction_before_its_physical_line_search.npz"
     }
-  },
-  "actual_finished_parent": {
-    "workflow_id": 445098604,
-    "run_id": 48488461370,
-    "head_sha": "f164c4f7c447c8df16886d7b4dead8adc9b30904",
-    "artifact_name": "integrated-physical-torus-48488461370"
   }
 }

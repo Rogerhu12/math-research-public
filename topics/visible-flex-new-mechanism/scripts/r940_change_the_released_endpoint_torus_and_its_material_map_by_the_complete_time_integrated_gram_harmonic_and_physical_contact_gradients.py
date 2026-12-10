@@ -84,7 +84,7 @@ def restore_selected_steps(p, manifest, K, layers, proof, proj, target, radius):
     return current,proof,radii
 
 
-def main(history=()):
+def main(history=(), continue_frozen=False):
     ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     seed,ts,g,oldt=load_world();old,_,_,_,_=accepted();(half,_,_,_),_,_=load_actual();proj=Projector()
     prior=np.load(p/'integrable_physical_controls_against_the_fixed_affine_embedded_metric_and_its_true_marked_periods.npz')['material_ticks']
@@ -126,7 +126,9 @@ def main(history=()):
         if all(np.linalg.norm((qheld[i]-qheld[k]+.5)%1-.5)>.105 for k in inds):inds.append(int(i))
         if len(inds)==5:break
     centers=qheld[inds];coframe_time=np.unique(np.r_[ts,pre])
-    if history:
+    if continue_frozen:
+        coframes=[]  # This pass consumes only the complete tensor and world derivatives.
+    elif history:
         actual=np.stack([frame(K,ts,t,context_at(g,ts,t,layers),centers,A)[0] for t in coframe_time])
         gtensor=ref.at(centers);coframes=[];probes=dict(time=coframe_time,centers=centers,metric=gtensor,physical_parent=digest(K))
         for j in range(len(inds)):
@@ -158,12 +160,17 @@ def main(history=()):
     peak_times=pre[np.argsort(-hott)[:12]]
     peak_indices=[np.argmin(abs(ts-t)) for t in peak_times]
     required=[0,1,2,3,23,24,139,140,141,144,168,191,192,193,194,195,227,230,235,292,327,-1]
-    nodes=np.unique(np.concatenate((ts[::10],ts[required],ts[peak_indices])))
+    nodes=np.unique(np.concatenate((ts[::10],ts[required],ts[[328]] if continue_frozen else ts[:0],ts[peak_indices])))
     work=np.unique(np.r_[nodes,(np.arange(41)+.537)/41,spots[np.argsort(-spots[:,3])[:10],0],pre[np.asarray(additional,dtype=int)]])
     test=np.unique(np.r_[ts,oldt,(np.arange(93)+.487)/93])
     gt=np.unique(np.r_[work,ts[::3],geo_time,(np.arange(53)+.655)/53]);hg=(39,45);H=ref.period(hg)
     HH=sample_H(K,ts,work,g['BH'],g['hgrid']);Hsmall=ref.period(g['hgrid'])
     vs=class_directions(HH,Hsmall);_,ev=eigh(HH[-1],HH[0]);vs=np.vstack((vs,ev.T));vs/=np.linalg.norm(vs,axis=1)[:,None]
+    if continue_frozen:
+        where=np.flatnonzero(work==ts[328])
+        if len(where)!=1:raise ArithmeticError('missing late marked knot')
+        _,direction=eigh(HH[where[0]],HH[0])
+        vs=np.vstack((vs,direction.T/np.linalg.norm(direction.T,axis=1)[:,None]))
     vref=np.log(np.einsum('ij,jk,ik->i',vs,Hsmall,vs))
     st=[];rows=[];ends=[];audits=[]
     for i,t in enumerate(work):
@@ -199,7 +206,7 @@ def main(history=()):
     trials=[];sel=None;ep=None
     raw=dict(**qp_raw,nodes=nodes,direction=dx,full_integrated_directions=np.stack(dirs),previous_sha=digest(K),target_sha=ref.sha,
         work_material=q,work_time=work,held_material=qheld,held_time=test,geometry_time=gt,base_geometry=workgeo)
-    for gain in (1.,.5,.25,.125,.0625,.03125):
+    for gain in ((.375,.1875,.09375,.046875,.0234375,.01171875) if continue_frozen else (1.,.5,.25,.125,.0625,.03125)):
         if not qp['feasible'] or abs(dx).max()<1e-9:break
         C=ticks(ts,nodes,dx[:,:ND],gain);M=material_ticks(ts,nodes,dx[:,ND:],gain);Y=proj.world(K,C);nextls=layers+[M]
         margins=det_margin(M,g['locks'].radius)
@@ -207,9 +214,9 @@ def main(history=()):
             trials.append(dict(gain=gain,margins=margins,material_regular=False));continue
         quick=stats(Y,ts,g,nextls,pre,qheld,A,Lwide)[0];hh=hscore(Y);u=dict(gain=gain,forecast=quick,period=hh,margins=margins,measured_cumulative_dilation=measured_physical_dilation(certified_quarter,Y,qm,dilation_basis));trials.append(u)
         print('actual candidate and endpoint-class prices',gain,quick,hh,flush=True)
-        if quick['peak']>before['peak']+1e-5 or quick['rms']>before['rms']+.002 or hh[0]>=hb[0] or hh[1]>=hb[1]:continue
+        if quick['peak']>before['peak']+1e-5 or (not continue_frozen and quick['rms']>before['rms']+.002) or hh[0]>=hb[0] or hh[1]>=hb[1]:continue
         val=stats(Y,ts,g,nextls,test,qheld,A,Lwide)[0];u['held']=val
-        if val['peak']>=before['peak']-1e-7 or val['rms']>=before['rms']-1e-7:continue
+        if val['peak']>=before['peak']-1e-7 or (not continue_frozen and val['rms']>=before['rms']-1e-7):continue
         old=stats(Y,ts,g,nextls,test,qheld,A,original_L)[0] if ref is not original else val
         u['original_fixed_tensor']=old
         if old['peak']>old_metric['peak']+1e-7 or hh[-1]>hb[-1]+1e-7:continue
