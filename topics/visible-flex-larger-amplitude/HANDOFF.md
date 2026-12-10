@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 212c7a6faec4e73ef5901509cbb34a629f96a25e
+Latest README comparison: c2d7af0a8734fdb47c33f6828689c175c7e53857
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/995023b0ba3b83892dfba3639e0a0fb42768c31e/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -25,3 +25,5 @@ Latest README comparison: 212c7a6faec4e73ef5901509cbb34a629f96a25e
 [R1665](results/R1665-a-pointwise-area-preserving-movie-and-a-forced-image-excursion.md) preserves the entire material area form, enclosed volume and integrated mean curvature during a thick macroscopic R1600 movie with arbitrarily small positive image excursion. The fixed-metric problem on the two intervening annuli has a strictly positive image-excursion or upper-stretch threshold. [Full-shell trials](notes/2026-12-10-r1665-full-shell-arclength-and-dual-designs.md).
 
 [R1658](results/R1658-a-large-moving-nearly-circular-rim-still-cannot-hide-the-stroke.md) bounds every label on a disk inside a moving nearly horizontal circular rim of radius from one up to strictly below $\sqrt3$ reaches. This excludes arbitrary caps on the smaller R1657 inputs under whole length comparison, without assuming a graph.
+
+[R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md) proves the full two-sided reach $\ge.29814\lambda(h)>.29751>.1D_0$ on the complete R1640 movie. Both normal layers and both focal inequalities are certified over the entire R1646 speed strip. The same closed movie has equal total area, one marked conformal class, material motion $>.411D_0$ and image separation $>.0186D_0$.

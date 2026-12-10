@@ -71,3 +71,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1656](results/R1656-opposite-fans-through-a-simultaneous-geodesic-neck-and-first-contact.md) Use the true post-contact annulus with a different marked arrangement. The two aligned copies give the marked displacement but their outward supports fail at the required diameter. Control the high positive trace on the later strip.
 
 [R1663](results/R1663-three-isometric-frames-on-one-Cayley-line-force-a-rigid-motion.md) requires a second spatially independent rotation control, or a materially varying ratio between finite rotations along one axis. Recover all three Gram entries, the complete normal tube and the marked displacement on that same closed construction.
+
+[R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md) pays the complete two-sided tube on the R1640 marked conformal movie. Vary the physical mother surface to cancel the remaining spatial conformal factor with all three Gram entries on one fixed material body.
