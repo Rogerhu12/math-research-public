@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。635已主线 `529ecd2739c2a0c075555eac29dee0ab9d9f4536`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。636已主线 `4b740ae3beea12342dbdf74e7b68e2e807c57eeb`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 [624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6按原151块续；返310°按原试点续。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
 
@@ -38,7 +38,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 **H6。** 613 run48486598256/job148946979271全成功；ACTUAL35187 B/05df23c1…、RESTORE1440 B/844398d5…、材料1237 B/657a8b94…、timing8560 B/a5070096…全核。真实物理ZIP16371828235/465270666 B/7b10130a…，parent91a3ca…/direction1b8661…同，work69546 B/fc97697e…；10→23/4436、0新接受。当前物理TOTAL702724df…与609同，r=.0772180099723、原尺度unsupported，不能说驻定。
 615 run48492795085/job148967635380阶段成功，原23→151块，0新接受，ZIP16382495691/465279189 B/5ed53b45…，整档由624核。实际配对1827.11s，准备1329.51s。[原签](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
 
-574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。630六姿态行新上估.0000466368，旧4113列仍未核；[原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)登记两实档诊断。[原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。628物理不改，后读回使用562ad49c…与292850d2…模板。
+574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。630六姿态行新上估.0000466368，631实核0.6原M20的A/H0，637极片矩六行5.96638e−6，旧W与1152高阶列仍未恢复。[原始数值和来源](notes/batch637_H060_low_original_matrix_and_discrete_moment_check_4f20805d.json)；[原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)登记两实档诊断。[原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。628物理不改，后读回使用562ad49c…与292850d2…模板。
 
 **两H4。** 617 run48495121243已核601两原档；619只接原未完试点，固定用92ff，软指复用原三角函数表。623正定块只做模型比较。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
 
@@ -56,7 +56,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 下一步
 
-1. 628 run48510694681/job149027960649产H6 [151,159)；核后仅续159起，624续返310。625从622实档续657。636 H2、619两H4、618自由50°正式归档后按原reader逐件核实际步数/余力/游标。
+1. 628 run48510694681/job149027960649产H6 [151,159)；核后仅续159起，624续返310。625从622实档续657。636 run48520667084/job149062312146 H2、619两H4、618自由50°正式归档后按原reader逐件核实际步数/余力/游标。
 2. 返310待实测，不重算M24。H6旧尺度继续以实证为限，不用哈希不等断言物理不一致，也不以同配方推定一致。
 3. 428负责H4/H6，447负责free50/657，root负责绑定、邻点和主线，cloud_recovery负责每小时两仓真pull与规则。未绑源码不是运行。
 

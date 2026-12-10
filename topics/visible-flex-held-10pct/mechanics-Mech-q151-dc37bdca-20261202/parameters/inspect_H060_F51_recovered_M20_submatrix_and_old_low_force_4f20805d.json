@@ -1,0 +1,64 @@
+{
+  "schema": "q151-signed-low-constraint-force-estimate-v1",
+  "case": "read-H060-recovered-M20-and-retained-force-in-2961-directions",
+  "entry": [
+    "scripts/inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d.py",
+    "71cc6158f2888d9481f61f9ef6f05be0384b983cdf88c680c3a514cd19d8cfb9"
+  ],
+  "project": [
+    "scripts/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
+    "f2803b88a1711348be2f4b8862ea2533becf708f058afe283f740fbbace59b23"
+  ],
+  "observed": [
+    "results/runs/48516460140/extension-1-inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments/output/H060_observed_common_M20_and_high_harmonic_budget.json",
+    "b1f84a69493b00da252e789255b96b6685d15b7da9d002218341f275f4a0b0f6"
+  ],
+  "summaries": [
+    [
+      "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/output/ritz_summary.json",
+      "ff58c37d91220d087774ccbbf33eaf40bc4322a0f38ad3c45c31566f637034fe"
+    ],
+    [
+      "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+      "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1"
+    ],
+    [
+      "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+      "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e"
+    ]
+  ],
+  "scaling": [
+    "scripts/contact_F15_nested_ritz_4f20805d.py",
+    "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f"
+  ],
+  "fixed": [
+    {
+      "path": "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/output/ritz_summary.json",
+      "bytes": 66427,
+      "sha256": "ff58c37d91220d087774ccbbf33eaf40bc4322a0f38ad3c45c31566f637034fe",
+      "git_blob": "c3650fd2a1be8a0fbc1489440342f7c09068bdbe",
+      "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "path": "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+      "bytes": 69239,
+      "sha256": "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1",
+      "git_blob": "5d036c2dc2e785aede91302726173e45232d13bf",
+      "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "path": "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+      "bytes": 72515,
+      "sha256": "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e",
+      "git_blob": "35377ee55cdb05d31450065fc0dccf5a44d18bf8",
+      "commit": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "path": "scripts/contact_F15_nested_ritz_4f20805d.py",
+      "bytes": 12136,
+      "sha256": "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f",
+      "git_blob": "15a8caeb844b4cf8aeba3415ce5a29834c9aa3ee",
+      "commit": "1c29cf59878a6d4833d7394d23a1a5803974afc6"
+    }
+  ]
+}

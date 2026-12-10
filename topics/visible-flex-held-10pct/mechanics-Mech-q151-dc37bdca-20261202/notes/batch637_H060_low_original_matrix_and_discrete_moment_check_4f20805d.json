@@ -1,0 +1,167 @@
+{
+  "source": {
+    "attempt": 1,
+    "case": "inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments",
+    "run_id": 48516460140,
+    "source_commit": "02f58c235c7c6ec2381ec5c0c998e8aa72473f74"
+  },
+  "job": 149047780107,
+  "inputs": [
+    {
+      "file": [
+        "results/runs/48516460140/extension-1-inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments/output/H060_low_moments_on_original_M20.json",
+        5018,
+        "73a1c2359e990c476f21c20987bf863dc86128c0050c110889845679793a2606"
+      ],
+      "git_blob": "9036e919eb62f4f36bf75a769c4ec9fb4abbe868",
+      "ref": "c96819bf7bfb8ad194b6bb0b93dbe8b1493522eb"
+    },
+    {
+      "file": [
+        "results/runs/48516460140/extension-1-inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments/output/H060_observed_common_M20_and_high_harmonic_budget.json",
+        12630,
+        "b1f84a69493b00da252e789255b96b6685d15b7da9d002218341f275f4a0b0f6"
+      ],
+      "git_blob": "af4a9622ea615be5db0521830f6395e5a08cb3df",
+      "ref": "c96819bf7bfb8ad194b6bb0b93dbe8b1493522eb"
+    },
+    {
+      "file": [
+        "results/source_receipts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.json",
+        7456,
+        "ee3f26878b9de6cbbc383847d74343018c3d5499f6b39d5609e6220f1b0c0379"
+      ],
+      "git_blob": "d53e6411f46e6674a28856b11de000f7c83df529"
+    },
+    {
+      "file": [
+        "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/output/ritz_summary.json",
+        66427,
+        "ff58c37d91220d087774ccbbf33eaf40bc4322a0f38ad3c45c31566f637034fe"
+      ],
+      "git_blob": "c3650fd2a1be8a0fbc1489440342f7c09068bdbe",
+      "ref": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "file": [
+        "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+        69239,
+        "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1"
+      ],
+      "git_blob": "5d036c2dc2e785aede91302726173e45232d13bf",
+      "ref": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "file": [
+        "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+        72515,
+        "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e"
+      ],
+      "git_blob": "35377ee55cdb05d31450065fc0dccf5a44d18bf8",
+      "ref": "8f5372094832171cf06ffc9a766fb140a5dbba0c"
+    },
+    {
+      "file": [
+        "scripts/contact_F15_nested_ritz_4f20805d.py",
+        12136,
+        "e8477bcf410cdbbe635e498734b6edd1b757bb08d1c20ab30d16d9c2e957115f"
+      ],
+      "git_blob": "15a8caeb844b4cf8aeba3415ce5a29834c9aa3ee",
+      "ref": "1c29cf59878a6d4833d7394d23a1a5803974afc6"
+    }
+  ],
+  "sources_of_comparison": [
+    [
+      "scripts/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.py",
+      14876,
+      "f2803b88a1711348be2f4b8862ea2533becf708f058afe283f740fbbace59b23"
+    ],
+    [
+      "parameters/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d.json",
+      1155,
+      "010f04bf134efafa972794d9913dbf25b90e8cac52a2ccd97e52bb6bf3c25a32"
+    ],
+    [
+      "parameters/compare_H060_measured_M28_with_preserved_H080_M20_and_patch_moments_4f20805d_job.json",
+      461,
+      "10193d37ad49d43e8e2791b40a47d64df77ab465fd7fa37054c8b422dd44146c"
+    ]
+  ],
+  "new_files": [
+    [
+      "scripts/inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d.py",
+      9200,
+      "71cc6158f2888d9481f61f9ef6f05be0384b983cdf88c680c3a514cd19d8cfb9"
+    ],
+    [
+      "parameters/inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d.json",
+      2912,
+      "857a8ea14ead47458798280cc6d7f86439c227e1f623daef1b9bfa8020a1ee50"
+    ],
+    [
+      "parameters/inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d_job.json",
+      443,
+      "333853425541f5fa28c7011a697957ef219e66b9719130e51ad89034f6503cd2"
+    ],
+    [
+      "scripts/H060_discrete_upper_patch_signed_moment_envelopes_4f20805d.mjs",
+      6708,
+      "a0a1675ee2ece255759938679a7d39095bd084b97bbd3d0992d9aae8f369143e"
+    ],
+    [
+      "results/source_receipts/H060_discrete_upper_patch_signed_moment_envelopes_4f20805d.json",
+      9509,
+      "650b64ecc9419cb77047c27e61bdc8701a78b53605cfd19ec589702ae33cf4c1"
+    ]
+  ],
+  "original_2967": {
+    "A_sha256": "2e60a1c55a77b62acff1e46257c33f89f437964fea3900d8733e10c302195d6d",
+    "W_sha256": "1f7ae7ba52bc0cae0ed4722c4b037b823b2db981b5a1a9a9573eee50148a760e",
+    "H0_sha256": "fb98c3d641afd647848334761e71fa5762fa4fc1d1f4db2d330e6c7c7bfe129c"
+  },
+  "comparison": {
+    "dimension": 2961,
+    "extreme_natural_energy_ratios": [
+      {
+        "index": 0,
+        "ratio": 0.4219821902687089,
+        "residual_l2": 3.330202129720911e-13
+      },
+      {
+        "index": 2960,
+        "ratio": 0.7499999997674999,
+        "residual_l2": 5.352516700830223e-13
+      }
+    ],
+    "gram_defect": 3.619402008841385e-15,
+    "records": [
+      {
+        "estimated_low": 0.0022539065136731092,
+        "h": 0.6,
+        "measured_min": {
+          "eigenvalue": 0.0022636021076542327,
+          "empirical_sensitivity": 0.000008616046656088224,
+          "norm_inf": 1638082.0780428818,
+          "residual_l2": 7.466140726715877e-11
+        },
+        "projection_roundoff": 0.000001079547325035322
+      },
+      {
+        "estimated_low": 0.003954270513963957,
+        "h": 0.8,
+        "measured_min": {
+          "eigenvalue": 0.003967176178719285,
+          "empirical_sensitivity": 0.000011468687291940773,
+          "norm_inf": 2180438.9541366277,
+          "residual_l2": 3.0613028726929354e-11
+        },
+        "projection_roundoff": 0.0000014369774633876735
+      }
+    ],
+    "row_residual": 6.28707522992031e-16,
+    "six_row_sha256": "2e60a1c55a77b62acff1e46257c33f89f437964fea3900d8733e10c302195d6d",
+    "sync_yaw_added": false
+  },
+  "pose_norm": 0.0000059663786424229985,
+  "interpretation": "The original 2967 by 2967 H060 M20 metric and its 6 by 2967 patch matrix are recovered as raw arrays. The registered W is not. The new dual test is numerical only, confined to the retained 2961 columns. There are no new equilibrium states here."
+}

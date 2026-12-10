@@ -381,3 +381,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 636 — H020 软指自由295°接受第14步
 
 [原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)。原 c8964ade… 复核607全部原档及母场。新请求只改接收场及其读回来源，0d8500e6… 复用同网格原样条。原 α=6.53781810e−6、3.26890905e−6 与1540个已算块不动。
+
+## Batch 637 — 0.6 mm 原 M20 恢复、六行核与极片矩
+
+[原始数值和来源](notes/batch637_H060_low_original_matrix_and_discrete_moment_check_4f20805d.json)。以工程目录为根运行 node scripts/H060_discrete_upper_patch_signed_moment_envelopes_4f20805d.mjs。再执行本批独立低阶检查。[公式及界限](notes/H060_M20_actual_recovery_and_original_column_budgets_4f20805d.md)。

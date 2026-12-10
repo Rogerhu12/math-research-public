@@ -1,27 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 636,
+  "batch": 637,
   "jobs": [
     {
-      "name": "H020-free295-14steps-after-607-1540tiles",
-      "script": "contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+      "name": "read-H060-recovered-M20-and-retained-force-in-2961-directions",
+      "script": "inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_original_splines_14_steps_after_607_at_1540tiles_4f20805d.json",
+        "{task}/parameters/inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d.json",
         "--plan-sha256",
-        "5b2c4347f239bc73f2a6802b07bc1999586298cc05e110f293f4a525fd74da48",
-        "--cache",
-        "{cache}",
+        "857a8ea14ead47458798280cc6d7f86439c227e1f623daef1b9bfa8020a1ee50",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     }
   ]

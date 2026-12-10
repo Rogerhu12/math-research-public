@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-recovered-M20-and-retained-force-in-2961-directions",
+  "script": "inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_H060_F51_recovered_M20_submatrix_and_old_low_force_4f20805d.json",
+    "--plan-sha256",
+    "857a8ea14ead47458798280cc6d7f86439c227e1f623daef1b9bfa8020a1ee50",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
