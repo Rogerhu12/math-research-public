@@ -183,3 +183,7 @@
 ## R1598 — all terminal saddle poses on one frozen initial metric
 
 [R1598](results/R1598-all-terminal-saddle-placements-on-a-fixed-s4-initial-metric.md) excludes every terminal rigid placement of the saddle on the middle frozen R1591 initial annulus. Four true material paths leave a squared deficit $>.06189819$ under the three 1 ppm allowances. The other two original interval tests do not decide their metrics. Changing the initial physical annulus and terminal saddle trajectory remains available. [Computations](notes/2026-12-10-r1598-true-material-lengths-and-alternative-position-metrics.md).
+
+## R1599 — two finite exact polar caps on the thick sphere
+
+[R1599](results/R1599-two-finite-parabolic-caps-on-the-thick-matched-sphere.md) realizes both complete polar caps of the R1594 sphere through finite independent isometries with disjoint signed tubes of radius $1.174$. The true initial diameter is below $11.74$; a $4.71$ outward pole stroke certifies the material threshold, and the nonumbilic positive-curvature pole forces image change in any embedded completion. The connecting annulus still needs the same metric and reach; [whole-width position fits](notes/2026-12-10-r1599-two-exact-caps-and-the-connecting-annulus.md) have final Gram errors $.6044$ and $.5891$.
