@@ -253,7 +253,7 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406837361/zip" > measured-spatial-centers.zip
           echo "89840bf41c2d6f042c0907c4711ab86d81f9adbf8bd98e5e69c53f0332de895a  measured-spatial-centers.zip" | sha256sum --check
           python -m zipfile -e measured-spatial-centers.zip auxiliary
-      - name: Recover the metric and contact prices of the integrable spatial tangent on the attained cap
+      - name: Recover the literal canonical parent jets and fit the integrable spatial tangent of the complete cap
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
