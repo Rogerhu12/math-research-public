@@ -1,8 +1,8 @@
-name: Choose donor heights from the actual exposed rim before shrinking the reflected hull
+name: Bracket support duals globally on the physically smaller reflected one seat cap
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-reflected-cap-on-one-weak-seat-with-donor-heights-chosen-from-the-actual-rim-exposure-inequalities.json
+      - topics/visible-flex-new-mechanism/computations/20261210-global-dual-spatial-rays-on-the-cap-with-a-donor-chosen-from-the-rim.json
 permissions:
   contents: read
   actions: read
@@ -14,12 +14,13 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_reduce_the_physical_vertical_shift_of_the_single_seat_rolling_cap_and_test_its_reflected_hull_diameter.py
+            /topics/visible-flex-new-mechanism/scripts/r940_invert_actual_spatial_rays_on_the_compact_smooth_maximum_cap_and_measure_the_complete_registered_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_globally_bracket_the_homogeneous_support_inverse_of_the_smaller_reflected_one_seat_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_use_a_compact_convex_maximum_and_a_translated_rolling_support_to_close_the_single_seat_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_contact_matched_rolling_supports_and_material_orbit_columns_to_a_complete_one_seat_beta_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_one_physical_support_and_both_radial_frame_columns_on_a_complete_beta_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-reflected-cap-on-one-weak-seat-with-donor-heights-chosen-from-the-actual-rim-exposure-inequalities.json
+            /topics/visible-flex-new-mechanism/computations/20261210-global-dual-spatial-rays-on-the-cap-with-a-donor-chosen-from-the-rim.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -27,14 +28,21 @@ jobs:
           artifact-ids: 16421335603
           merge-multiple: true
           path: input
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48587430931
+          artifact-ids: 16424152365
+          merge-multiple: true
+          path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_reduce_the_physical_vertical_shift_of_the_single_seat_rolling_cap_and_test_its_reflected_hull_diameter.py topics/visible-flex-new-mechanism/computations/20261210-reflected-cap-on-one-weak-seat-with-donor-heights-chosen-from-the-actual-rim-exposure-inequalities.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_globally_bracket_the_homogeneous_support_inverse_of_the_smaller_reflected_one_seat_cap.py topics/visible-flex-new-mechanism/computations/20261210-global-dual-spatial-rays-on-the-cap-with-a-donor-chosen-from-the-rim.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: small-shift-whole-positive-cap-and-rolling-hull-diameter
+          name: true-spatial-ray-registration-on-the-compact-smooth-maximum-cap
           path: report/
