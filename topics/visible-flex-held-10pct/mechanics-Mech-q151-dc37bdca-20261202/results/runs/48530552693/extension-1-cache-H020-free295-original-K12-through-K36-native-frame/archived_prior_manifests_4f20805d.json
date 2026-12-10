@@ -1,0 +1,8 @@
+{
+  "source_commit": "a0933307e78399435f444279c9060e313f42b7bf",
+  "retained_current_manifest": "results/runs/48530552693/extension-1-cache-H020-free295-original-K12-through-K36-native-frame/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3107,
+  "tracked_directory_before_bytes": 199110272,
+  "registry_sha256": "95eec774a6d5694f795d425871e4e231d0ae6692b7698580ce92f55a295873d5"
+}
