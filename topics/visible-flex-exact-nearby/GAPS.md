@@ -97,3 +97,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R641 真活动口的双向演化](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)，固定盘的出射到实际活动边界还须使两项奇部对所有参数同时消失。
 
 [R634 三个矩形覆盖完整反复作用](results/R634-covering-the-repeated-action-on-49-ordered-blocks.md)，同一外部再消1237，余30540。仍须在同一原场上求逆及解完整强方程。
+
+[R634 跨带分段的反复传播](results/R634-the-repeated-action-inside-the-dynamic-partition.md)，再消409、放回26，余30157，已解弱33.13、四阶263/291。仍须完整余阵逆。

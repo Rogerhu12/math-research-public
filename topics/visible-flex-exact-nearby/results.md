@@ -171,3 +171,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R641 真活动口的双向演化](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)，固定 cosh 度量，四实控制给非平面半转口，整族活动口闭合等价于两条奇部为零。
 
 - **已证明** [R634 三个矩形覆盖完整反复作用](results/R634-covering-the-repeated-action-on-49-ordered-blocks.md)，同八实波再消1237，余30540，已解弱32.01、四阶263/284。
+
+- **已证明** [R634 跨带分段的反复传播](results/R634-the-repeated-action-inside-the-dynamic-partition.md)，再消409、放回26，余30157，已解弱33.13、四阶263/291。
