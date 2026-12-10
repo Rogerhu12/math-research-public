@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1686（Minimal content at every one-dimensional terminal switch）**。双向替换证明预定末端组有一维剩余切换群正好等价于达到最小阶，适用于两套实际导数。[完整证明](results/R1686-minimal-content-at-every-one-dimensional-terminal-switch.md)。
+
 - **R1685（Removing one conductor by the second lift at all precisions）**。纯深迹除以第 n 次差分后，其 Kummer 阶由普通公共阶精确给定。公共阶零时各层都有真点。[完整证明](results/R1685-removing-one-conductor-by-the-second-lift.md)。
 
 - **R1684（The pure field Selmer lattice and the exact rational norm）**。当严格平面由有理点组成，整域可除格多出一个正则模，限制全单，范数指数逐一计数缺层。[完整证明](results/R1684-the-pure-field-selmer-lattice-and-the-exact-rational-norm.md)。
