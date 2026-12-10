@@ -1,6 +1,6 @@
 # Intrinsic curvature, angular forcing and physical polar-disk reach
 
-All sources use the frozen R1600 material and metric. [R1614](../results/R1614-the-true-horizontal-dihedral-polar-disk-has-reach-greater-than-05553.md) proves the quantitative result on the actual horizontal $X=4$ solution. The entire positive cap Dirichlet disk satisfies the intrinsic boundary maximum principle. Interior calculations in polar and Cartesian charts are independent. The combined Cartesian calculation covers the origin. The zero-amplitude R1610 35-entry rational word is included literally in the rim source.
+All sources use the frozen R1600 material and metric. [R1614](../results/R1614-the-true-horizontal-dihedral-polar-disk-has-reach-greater-than-05509.md) proves the quantitative result on the actual horizontal $X=4$ solution. The entire positive cap Dirichlet disk satisfies the intrinsic boundary maximum principle. Interior calculations in polar and Cartesian charts are independent. The combined Cartesian calculation covers the origin. The zero-amplitude R1610 35-entry rational word is included literally in the rim source.
 
 The [source runner](../scripts/r1614/sources.py) verifies each complete Git byte identity with `--verify`, or emits an exact original source with `NAME --emit PATH`. The [literal edits](../scripts/r1614/physical_sources.json) use the retained [first point source](../scripts/r1614/point_first.py) and [R1610 inward source](../scripts/r1610/inward_caps.py). Python 3.12 and python-flint 0.8.0 were used in the native interval jobs. Set `SCIENCE_INPUT` to the listed label and run `python sources.py NAME`. The two waist searches used NumPy 2.2.6 and SciPy 1.15.3, single-threaded. They import the topic's original R1600 `cap_transport.py` and R1604 `physical_normal.py`, Git blobs `df0ac1659438b7f4463295d52cfaddfa0ca21eb8` and `4dc1019c9a4cf98053adc628f9a6421a2b07c03c`.
 
@@ -16,6 +16,7 @@ The [source runner](../scripts/r1614/sources.py) verifies each complete Git byte
 | `angular_points` | 10308 | `33378d95baae1f6c0ae67469e00c34c1ea5536d2` |
 | `angular_disk` | 19674 | `948fc1c861aeabf9e6791ebde10a71cc7e376c5b` |
 | `true_rim` | 11753 | `7de193e2e48cbce75f4aecde6f1f42ac4542d33f` |
+| `outward_true_rim` | 12023 | `7d87adca855221bb917a2c65488f3401dc7173be` |
 
 ## Full intrinsic sign and angular barriers
 
@@ -40,7 +41,10 @@ Each explicit upper test is strict at every accepted point of its stated closed 
 | angular_disk, cart_7_8 | 48590970644 | 149310451747 | Both angular coefficients and negative intrinsic quantity on the entire domain | `f965fbd47a33f56a15a2bc6e9edc373c182dbe2c359ab2e66bfd52cd0d928dc4` |
 | angular_disk, ray | 48590970644 | 149310452006 | Both angular coefficients and negative intrinsic quantity on the entire domain | `c98dd0904a9e97fe090e96a5a61635fcb0831a78c5a0d34ec504449174d69044` |
 | angular_disk, polar_4_5 | 48590970644 | 149310452062 | Both angular coefficients on this entire domain | `cf3ddb5ecc50243b50dea0630aa48bb71b7fdbbfdc45c25280674494c7af72ec` |
-| true_rim, horizontal $X=4$ | 48591384990 | 149311944314 | 64 angular boxes; true trace $<1.800640$ | `5a3fa640289845381925b55d2cd281d18e22bb2130415897dc008ed1586d23e8` |
+| true_rim, horizontal $X=4$ | 48591384990 | 149311944314 | Original signed convention mismatch; its reported trace is not a bound on the true disk | `5a3fa640289845381925b55d2cd281d18e22bb2130415897dc008ed1586d23e8` |
+| outward_true_rim, horizontal $X=4$ | 48594915157 | 149324736225 | All 64 angular boxes and full turning; $T<1.815053$ | `1d9528eff5ae760d7e2b8115ae867925b4d55656a00d914f9f4b5bf06564a07a` |
+
+The first terminal verification combined the positive outward radial derivative with the inward correction. Its original output is retained for reproduction. The corrected source reverses that correction, checks that the total projected turning enclosure contains $2\pi$, and obtains the trace bound used in the theorem.
 
 The point sweep and its guarded corrections used 17 angles between zero and $\pi/4$ and the original 14 cuts $3,3.25,3.5,3.75,4,4.25,4.5,5,5.5,6,7,8,10,12$. The whole-cap certificate uses no fitted point data. In the angular forcing test the conservative thresholds .12 and .22 apply simultaneously to arbitrary allowed gradients. Every auxiliary tangent direction is included. For the horizontal cap all-time R1610 normal comparisons specialize to the exact zero-amplitude word. This gives the trace and normal-cone reach of the true disk. Positive curvature and the chosen gradient make every vertical plane section a convex arc, including limiting tangencies.
 

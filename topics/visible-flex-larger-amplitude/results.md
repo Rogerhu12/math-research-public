@@ -42,4 +42,4 @@
 
 ## R1614 — the true horizontal polar disk and its reach
 
-[R1614](results/R1614-the-true-horizontal-dihedral-polar-disk-has-reach-greater-than-05553.md) bounds both principal curvatures of the true horizontal R1600 polar disk at $X=4$ by $1.800640$ and proves its reach greater than $.5553$, including its boundary. All true strictly convex realizations of the same full cap metric attain their maximum curvature sum on the rim. [Certified boxes and moving-cap developments](notes/2026-12-10-r1614-polar-trace-and-physical-cap-reach.md) leave the nonzero boundary data and the two full-metric annuli open.
+[R1614](results/R1614-the-true-horizontal-dihedral-polar-disk-has-reach-greater-than-05509.md) bounds both principal curvatures of the true horizontal R1600 polar disk at $X=4$ by $1.815053$ and proves its reach greater than $.5509$, including its boundary. All true strictly convex realizations of the same full cap metric attain their maximum curvature sum on the rim. [Certified boxes and moving-cap developments](notes/2026-12-10-r1614-polar-trace-and-physical-cap-reach.md) leave the nonzero boundary data and the two full-metric annuli open.
