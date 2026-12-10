@@ -45,3 +45,9 @@
 实际同步：2026-12-10 07:03:46 UTC，root在原生部分克隆 /tmp/rank2-sha-root-0704 执行 git pull --rebase origin main，已读 **9e59a43f2918fa414e07b99f1c61e69ba32b704d**；根 README（b9484a599d60e395cafa7258690df32bca330fc2）与本课题 README（b886e004cde6a04de19351954aca986d939db3bb）相对已读版本 diff 均为空。
 
 实际同步：2026-12-10 07:04:06 UTC，root在原生部分克隆 /tmp/rank2-sha-root-0704 执行 git pull --rebase origin main，已读 **381e258105acfe753712322b7613733552108ebd**；根 README（b9484a599d60e395cafa7258690df32bca330fc2）与本课题 README（b886e004cde6a04de19351954aca986d939db3bb）相对已读版本 diff 均为空。
+
+### R1578补证：A fixed positive-sign anticyclotomic layer for all sufficiently large study primes
+
+两种rough阈值和截断Euler mollifier在真实primitive平均中给一个绝对固定正号层n，全部充分大研究p的原CM中央值在全部order p^n角色处非零。ordinary原插值的meromorphic [p]函数方程、惯性完整Rubin比较将其传回真实Hankel ratio，故h(p)≤n；惯性唯一p位全局height另给固定深度κ_n=O_n(1)和绝对固定raw读取层。尚未控制active父盘比例或augmentation一阶导数。[完整证明](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md)。
+
+实际同步：2026-12-10 07:04:36 UTC，Actions run 48492529300 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bf18732f5d8fd671877d95e4d8266d4719a9e7ad**；相对前次已读提交，根 README 与本课题 README diff 均为空。
