@@ -357,3 +357,65 @@ still be evaluated on the whole disk. A finite binary matrix used
 in computation must receive its own directed residual and positivity
 check, rather than being identified silently with the exact matrix
 \(L\).
+
+## Three complete actual polar maps and the selected fourth material layer
+
+The general Cartesian construction has now been evaluated on the literal
+2e7b/82e97 image and map chain, with every first and second position
+derivative. Source **65cbc1ed756556ab0cfe6ed0ade0bacacfd68c6f** ran as
+**48477757372 / J148917418122**, trigger
+**295bcb794e85e0340f4c18965fa217e5c6b3e634**.
+Artifact **16369367790** is 8299 bytes, ZIP SHA256
+**8a4616a51b0f8f51defa5395681ce97623cc057b8cb06be307c7c25e71ce9aa8**.
+The source elapsed time was 161.831107852 seconds.
+
+The exact binary matrix used by the position evaluator is
+\[
+ M=\begin{pmatrix}
+ -.010704974896038166&-.0023996144719065035\\
+ -.0023996144719065035&.010826631868007697
+ \end{pmatrix}.
+\]
+A new directed calculation on these binary entries proves
+\[
+\begin{aligned}
+ 1.00000000000000007808
+ &<\det(I+M)<1.00000000000000007809,\\
+ \|D\Phi-I\|&<.019966717676066,\\
+ \varepsilon_{\rm new\ pole}&<1.9479812836730\,10^{-17}.
+\end{aligned}
+\]
+The derivative bound here deliberately uses the Frobenius norm of the
+actual rounded matrix; it is not the sharper bound for the ideal
+unrounded \(L\). The new material map is consequently an orientation
+preserving C² diffeomorphism on the whole disk. It is the identity
+on a full boundary neighborhood and changes no physical image point set.
+
+All three fixed supports \(\eta=.025,.05,.1\) passed the complete
+position-jet difference checks (maximum relative difference
+\(1.5060\,10^{-7}\)) and preserved the full work and guard maxima:
+respectively .20871156170778749 at 7749 points and
+.20957744450706017 at 21733 points. For the selected \(\eta=.025\),
+the near-pole guard ring at \(x=1-10^{-6}\) improved from
+.022074695216825146 to .000021801231792739628.
+The corresponding values for the two larger supports were
+.000020095866387848105 and .000019245437900217155.
+
+The independent 58975-point comparison gives exactly the same complete
+peak .20942309371357393 for the parent and the selected map. Its
+near-pole ring improves from .022074695222155993 to
+.000021801490349915298. This is not an enclosure of the continuous
+whole-disk metric error; the prior denser peak .209640924 remains
+part of the record. The fixed physical image and its full boundary
+Dirichlet energies have not changed.
+
+The selected added layer is
+**actual-polar-map-support-0p025.npz**, 1081 bytes, SHA256
+**bdb9608fabeb6b00dc5d6ab2968fc16ab22df0ef3ff7a008d6452c9cf1922898**.
+It is composed after the three actual 82e97f10 material layers, using
+the displayed matrix and fixed support. The other two actual candidates
+are retained in the same artifact, not silently substituted for it.
+[The complete six-jet source](../scripts/r940_release_the_actual_polar_linear_material_jet_by_a_positive_cartesian_disk_map.py)
+and [its exact input configuration](../computations/20261210-positive-cartesian-polar-material-map.json)
+reproduce the map. Future physical changes must recompute their own
+polar first metric; this matrix is tied to the current 2e7b image.

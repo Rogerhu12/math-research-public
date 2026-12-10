@@ -15,17 +15,17 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：真实积分幅续接与长肩外帽
+## A root：紧凑实场与手性整帽
 
-[本次压缩前完整H](notes/2026-12-10-handoff-before-the-direct-qr-and-full-energy-physical-correction.md)保留全部已登记父/失败/工件；不重旧步。
+[本轮前完整H](notes/2026-12-10-handoff-before-the-exact-polar-map-and-complete-precision-audit.md)保所有旧父/退役/失败，不重旧步。
 
-[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：**f75c20a5/48469747454/art16366526384** 真Boehm N132→260/K20→24后2步得新受理 **0a95a0a7**，q=.076、β=.1095201883081；811×568闭Gram**5.77354e−7**、材弦.0404042。49模态仍极点mode1/y.9999909残7.90070e−5，线残.999922未闭；后.077八步闭Gram7.59313e−5拒，不重这10步。cde301dd为旧备份，3be7998a仅修复祖；canonical36位decimal。**feca2828/48475685595/art16368915249** 完整直接QR三秩阈给同方向eb5995a2，113-bit线残.99908594、零新步；0a95物不变，1327点残7.95382e−5。不重复阈值，续辨完整函数空间与真实高模算术；β仍建设变量，未有冻结g族。
+[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：f75c20a5/48469747454/art16366526384保 **0a95a0a7**，q=.076、β=.1095201883081、K24N260，811×568闭Gram5.77354e−7、弦.0404042，完整PDE残7.90070e−5。后.077八步失败；新feca2828/48475685595/art16368915249直接QR三阈同eb5995a2方向，113-bit线残.99908594、零新步，1327点残7.95382e−5。只从0a95续辨函数空间/真实算术；旧cde为备份，fcb16只是同物新序列化。β仍建设变量。
 
-[长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：**74be9fc1/48442688105/art16356062153** 的 **2e7b42d1** 已23进一步实体步，独Gram.326119、466504足焦.980873、D2.83899495、P.01064875。**35496bbd/48454583201/J148839167799** 同物真嵌套385→1180继续；仅109旧足存件＋全部候选极点可恢复，旧11255工作足未存。不可借理想芯管证。nominal腰标>.8591146804，建设D2.86/rho.286/焦.99/P.005。
+[长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：74be9fc1/48442688105/art16356062153的 **2e7b42d1**，23旧步后独Gram.326119、466504足焦.980873、D2.838995、P.01064875。**35496bbd/48454583201** 真385→1180继续；仅109旧足及全部候选极点可恢复。建设D2.86/rho.286/焦.99/P.005；nominal腰标>.8591146804。
 
-[三正材图与全盘能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：旧12+18+13步真末 **82e97f10/art16362532317**，同2e7像、密独Gram.209640924，各层Lip<.8；旧43步不重。**48467948013/art16365061617** 全盘三网能对flat至[.9567501,1.0453324]、1180形导差分6.40e−10，非连续障碍。新 **39149a16/48472695926** 联立同2e7背景/三图的全材谱＋全能和真实接触，首次48472695926仅恢复语法失败、零科学；已去重复条件，同39149源/输入唯一重启。
+[全材图/能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：原12+18+13步 **82e97f10/art16362532317** 同2e7像，密独Gram.209640924。48467948013/art16365061617三网真能至[.9567501,1.0453324]、1180形导FD6.40e−10。**39149a16/48475047335/J148908438013** 同2e7背景/三图全谱＋非局部能实体继续；首次恢复语法失败零科学已修，不重复。
 
-实均H两密径2.913798/2.912310仍未获D0预算。**fb2108c7/48471902258** 修初511角Gtt门失败，先真实二喷核/角精化后价固定压高参照。完整旋转面reach等于完整正负径截线reach。[真极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)已证Q/t²→Xxx·Xyy−|Xxy|²及Q′/t；正值给原坐标C²极点。**bd12cb09/48476015896/art16367749999** 已用实际binary物控严证c*∈(429.0910074746403,429.0910074746405)，同三正材图的均值C²极点成立，.286|κpole|<.116267619。旧O(r⁵)图在此物极点谱误严>.0220559545264；新真Cartesian正图φ=(I+χM)q可精确解放线性喷，||Dφ−I||<.01536。新65cbc1ed逐固定支持.025/.05/.1以真六喷续全盘材图，Arb核实际binary矩阵和独立全谱。整径管和完整同g全时仍欠。
+均H初径2.91231仍无2.86预算。**fb2108c7/48471902258** 先真实二喷/角精化，再压高参照；整正负经线reach恒等式已证。[真极点及第四材图](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)：bd12cb09/48476015896真c*>429.0910074746403，均值极点C²成立。65cbc1ed/48477757372/art16369367790的 **bdb9608f** 在82e97后接固定η=.025 Cartesian图，||Dφ−I||<.019966718、实际极点谱误<1.948e−17；58975点全峰.209423094不变、近极环降2.181e−5，原密峰仍保。物像/能恒同；新物须重价其极jet。完整g闭族/冻结精化/整径管仍欠。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
