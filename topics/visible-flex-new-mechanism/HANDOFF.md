@@ -12,6 +12,8 @@
 
 [联解两肩真盘](notes/2026-12-10-a-coupled-meridian-update-buys-real-gram-reduction-at-the-cost-of-an-interior-focal-maximum-near-the-outlet.md)。
 
+[两末口实算](notes/2026-12-10-both-actual-multicell-mouths-pay-every-total-level-charge-while-both-tip-windows-still-have-negative-degree.md)：两新口六总量均过，整高极平移仍−1，短镜余−.00662/−.03237。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [薄负带上实际可行极点的切平移绕数](results/R940-an-open-set-of-admissible-pole-positions-carries-large-positive-mean-translation-winding-after-a-thin-saddle.md)。在未保护高曲率处选光滑曲率纹，全圈十五面积高度门对有界可行原点一致通过；可行极点窗的平均绕数线性增长。 这些是负带出射数据。要闭合，还须在首次整圈正曲率前消去保护弧的强制回转区，并由同一出射数据填满径度量正盘，给全闭共同度量、全时管与同相双宏。固定宽负肩与短带的渐近论证分别定价。
