@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：15940e50ab91d0a90ca0d537bf6671551444afb1。
+最近读过 README 的提交：adfbd9794f81aef0a4ced0a602fb768fb69e6318。
 
 ## 近期已证明
+
+- **R2119-the-squareclass-of-the-actual-gaussian-quartic-target-at-small-binary-discriminant**（已证明）：[完整证明](results/R2119-the-squareclass-of-the-actual-gaussian-quartic-target-at-small-binary-discriminant.md)。p≡11 mod 24 且 K=I，二标导子去 p 后 ≤p^{1−ε}，实际高斯四次靶参数 b 的平方类只能是 ±1 或 ±disc F；p 在 F 歧只余后两类。反向二挠差异还钉死普通约化自同态环的二部。
 
 - **R2119-the-three-halves-scale-by-dual-conics-and-two-cosets-at-each-discriminant**（已证明）：[完整证明](results/R2119-the-three-halves-scale-by-dual-conics-and-two-cosets-at-each-discriminant.md)。固定 d,w 的离实双范数方程在所有剩余方向上 N(H)/H ≪ p^ε(p^{-1/3}+(H/p^{3/2})^{2/3})。对偶截面的每个非零判别式只给两个陪集，配合三元锥界达到 H≤p^{3/2−ε}。
 
@@ -20,12 +22,10 @@
 
 - **R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed**（已证明）：[完整证明](results/R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed.md)。二标符号域 F 的绝对判别式为 D。对 F(i) 上任一可实现的同时负号集，全部负号对应的原层深积 ≪D^{1/4+ε}；所有不含于 F(i) 的实际商域对应层深积 ≪D^{1/2+ε}。不限制极点数和高度。
 
-- **R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system**（已证明）：[完整证明](results/R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system.md)。p≡5 mod 8 且 p>37 时，实际二标符号域的基本判别式绝不可能为正奇素数，对全部实际 K 及整、非整 J 均成立。两种约化对称使三判别式的带号 CM 周期除四为二进单位，给出实际 4p 系统同一真扭的非消失。
-
 ## 当前缺口和工作文件
 
-这把非实项推到其绝对值计数的体积门槛，仍需在同一导子范围内支付实项。
+正三次接触活跃时尚需控制原曲线与这个同一四次靶的三次差。
 
-利用平方角在偶次外惯性上的消去，重估中心值平均的实项。
+在高斯小支上合并共轭 CM 投影与高度下界。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。

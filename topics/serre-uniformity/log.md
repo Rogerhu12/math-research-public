@@ -236,3 +236,8 @@ p≡5 mod 8 的实际带号 4p Steinberg 系统，在真极或高斯接触触发
 这把非实项推到其绝对值计数的体积门槛，仍需在同一导子范围内支付实项。
 利用平方角在偶次外惯性上的消去，重估中心值平均的实项。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 21:38:37 UTC / Astra-serre-272e3495-20261206　R2119-the-squareclass-of-the-actual-gaussian-quartic-target-at-small-binary-discriminant
+p≡11 mod 24 且 K=I，二标导子去 p 后 ≤p^{1−ε}，实际高斯四次靶参数 b 的平方类只能是 ±1 或 ±disc F；p 在 F 歧只余后两类。反向二挠差异还钉死普通约化自同态环的二部。
+正三次接触活跃时尚需控制原曲线与这个同一四次靶的三次差。
+在高斯小支上合并共轭 CM 投影与高度下界。
