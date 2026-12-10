@@ -1,4 +1,4 @@
-name: Jointly allocate six positive spindle caps and asymmetric stationary bodies
+name: Check a complete nonumbilic spindle placement with outward integer support widths
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["f234f3b81004daa343270523e1d8757b76f5c083","54842d2548f9c60bfd5659297f3d23d31f994147","c71433386ee1d37d14938934b7272d942726be8b"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","a6eb20dd956a056e68e310bd19ab54019b9ee74b"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,7 +65,7 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile spindle_joint_material_mounts.py
+          python -m py_compile directed_spindle_body.py
       - name: Solve the six new complete cylindrical disk shoulders with physical metric and principal curvature derivatives
         shell: bash
         env:
@@ -77,7 +77,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import ast,pathlib,hashlib,json
-          todo=["spindle_joint_material_mounts"]
+          todo=["directed_spindle_body"]
           manifest={}
           while todo:
               m=todo.pop()
@@ -92,14 +92,14 @@ jobs:
               manifest[m]=[len(b),hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest(),req]
           print("PURE_CLOSURE "+json.dumps(manifest,sort_keys=True))
           PY
-          python spindle_joint_material_mounts.py
+          python directed_spindle_body.py | tee directed_spindle_result.txt
 
 
       - name: Preserve complete fitted position controls
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-joint-spindle-placement-and-phase
+          name: sp-directed-marked-spindle-cap
           path: |
-            ${{ runner.temp }}/sp-snapshot/joint_spindle_mounts.json
+            ${{ runner.temp }}/sp-snapshot/directed_spindle_result.txt
           if-no-files-found: error
