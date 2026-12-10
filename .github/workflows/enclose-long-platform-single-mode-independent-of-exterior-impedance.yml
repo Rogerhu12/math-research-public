@@ -1,8 +1,8 @@
-name: Certify the whole mixed Bour strip and four additional moving collar windows
+name: Check the cropped disk and the new carrier with two rigid boundary arcs
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-nonradial-rounded-material-polygon-with-a-whole-moving-straight-rim.json
+      - topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json
 permissions:
   contents: read
 jobs:
@@ -14,21 +14,31 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json
-            /topics/visible-flex-new-mechanism/computations/20261210-nonradial-rounded-material-polygon-with-a-whole-moving-straight-rim.json
-            /topics/visible-flex-new-mechanism/scripts/r940_build_an_asymmetric_flat_u_disk_with_a_true_open_center_and_two_signed_mark_certificates.py
+            /topics/visible-flex-new-mechanism/computations/20261210-a-cropped-moving-rim-with-a-new-radial-seat-and-all-four-ball-tests.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_reach_radii_in_the_four_ball_bridge_test_for_the_cropped_roll.py
+            /topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_two_true_moving_planar_rim_arcs_and_a_finite_right_return_dent.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_finite_mixed_bour_finger_on_a_complete_thick_moving_surface.py
             /topics/visible-flex-new-mechanism/scripts/r940_check_all_directrix_pairs_and_the_common_moving_planar_sector_of_the_short_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_genuinely_nonround_moving_material_rim_and_its_common_straight_side.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_finite_mixed_bour_finger_on_a_complete_thick_moving_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_an_asymmetric_flat_u_disk_with_a_true_open_center_and_two_signed_mark_certificates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_explicit_convex_parallel_body_behind_two_separately_moving_planar_rim_arcs.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install directed arithmetic
         run: |
           python -m pip install --only-binary=:all: numpy python-flint
-      - name: Enclose the entire mixed strip and close its two-sided normal tube
-        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_finite_mixed_bour_finger_on_a_complete_thick_moving_surface.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-nonradial-rounded-material-polygon-with-a-whole-moving-straight-rim.json report/mixed
+      - name: Check the new closed moving geometry and all conservative radii
+        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_all_reach_radii_in_the_four_ball_bridge_test_for_the_cropped_roll.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-a-cropped-moving-rim-with-a-new-radial-seat-and-all-four-ball-tests.json report/cropped
+      - name: Enclose the new two-arc physical carrier and both saddle graphs
+        if: ${{ !cancelled() }}
+        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_two_true_moving_planar_rim_arcs_and_a_finite_right_return_dent.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json report/two
+      - name: Evaluate the single smooth whole-body reference at independent directions
+        if: ${{ !cancelled() }}
+        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_explicit_convex_parallel_body_behind_two_separately_moving_planar_rim_arcs.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json report/whole
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: wider-nonround-material-rims-with-the-finite-sign-changing-finger
+          name: cropped-and-two-rigid-arc-worlds-with-actual-curved-rim-jets
           path: report/
