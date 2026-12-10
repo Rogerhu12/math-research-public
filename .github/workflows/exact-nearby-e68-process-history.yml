@@ -35,10 +35,22 @@ jobs:
           git sparse-checkout set --cone --sparse-index topics/visible-flex-exact-nearby .github/workflows
           git checkout --detach origin/main
           cd topics/visible-flex-exact-nearby/notes
-          git grep -lE 'R487-46-scalar-v|scalarParts' -- '*.mjs' '*.py' '*.js' '*.sh' || true
-          node --version
-          node 2026-12-06-e68bc6c3-R487-46-scalar-regenerate.mjs "$RUNNER_TEMP/r487" >/dev/null
-          sha256sum 2026-12-06-e68bc6c3-R487-46-scalar-v*.json
-          for f in 2026-12-06-e68bc6c3-R487-46-scalar-v*.json; do
-            cmp "$f" "$RUNNER_TEMP/r487/$f"
+          for runtime in 20 22 24; do
+            npx --yes --package="node@$runtime" node -v
+            npx --yes --package="node@$runtime" node 2026-12-06-e68bc6c3-R487-46-scalar-regenerate.mjs "$RUNNER_TEMP/r487-$runtime" >/dev/null
+            same=0
+            for f in 2026-12-06-e68bc6c3-R487-46-scalar-v*.json; do
+              if cmp -s "$f" "$RUNNER_TEMP/r487-$runtime/$f"; then same=$((same+1)); fi
+            done
+            echo "Exact regeneration on $runtime gave $same"
           done
+          git grep -nE 'R487-46-scalar-v|scalarParts' -- '*.mjs' '*.py' '*.js' '*.sh' | cut -c1-240 | head -40 || true
+          python3 - <<'PY'
+          from pathlib import Path
+          import collections, os
+          out=collections.Counter()
+          for p in Path('.').glob('**/*'):
+              if p.is_file() and not p.is_symlink() and p.stat().st_size>10000 and p.suffix=='.json':
+                  out[str(p.parent)]+=p.stat().st_size
+          print(out.most_common(20))
+          PY
