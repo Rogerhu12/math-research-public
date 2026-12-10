@@ -1,4 +1,4 @@
-name: Resolve original outstanding toroidal chart cells with an exact unit normal and interval center derivatives
+name: Enclose remaining normal-endpoint pairs in the common uncentered Frenet frame
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,40 +12,38 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '0 0', word: remainingNormalChart0x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '0 1', word: remainingNormalChart0x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '1 0', word: remainingNormalChart1x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '1 1', word: remainingNormalChart1x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '2 0', word: remainingNormalChart2x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '2 1', word: remainingNormalChart2x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '3 0', word: remainingNormalChart3x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '3 1', word: remainingNormalChart3x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '4 0', word: remainingNormalChart4x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '4 1', word: remainingNormalChart4x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '5 0', word: remainingNormalChart5x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '5 1', word: remainingNormalChart5x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '6 0', word: remainingNormalChart6x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '6 1', word: remainingNormalChart6x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '7 0', word: remainingNormalChart7x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '7 1', word: remainingNormalChart7x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '8 0', word: remainingNormalChart8x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '8 1', word: remainingNormalChart8x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '9 0', word: remainingNormalChart9x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '9 1', word: remainingNormalChart9x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '10 0', word: remainingNormalChart10x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '10 1', word: remainingNormalChart10x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '11 0', word: remainingNormalChart11x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '11 1', word: remainingNormalChart11x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '13 0', word: remainingNormalChart13x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '13 1', word: remainingNormalChart13x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '16 0', word: remainingNormalChart16x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '16 1', word: remainingNormalChart16x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '17 0', word: remainingNormalChart17x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '17 1', word: remainingNormalChart17x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '18 0', word: remainingNormalChart18x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '18 1', word: remainingNormalChart18x1}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '19 0', word: remainingNormalChart19x0}
-          - {driver: quarter_screw_finish_toroidal_chart_rectangles.py, args: '19 1', word: remainingNormalChart19x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '0 0', word: uncenteredAntipodes0x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '0 1', word: uncenteredAntipodes0x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '1 0', word: uncenteredAntipodes1x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '1 1', word: uncenteredAntipodes1x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '2 0', word: uncenteredAntipodes2x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '2 1', word: uncenteredAntipodes2x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '3 0', word: uncenteredAntipodes3x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '3 1', word: uncenteredAntipodes3x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '4 0', word: uncenteredAntipodes4x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '4 1', word: uncenteredAntipodes4x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '5 0', word: uncenteredAntipodes5x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '5 1', word: uncenteredAntipodes5x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '6 0', word: uncenteredAntipodes6x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '6 1', word: uncenteredAntipodes6x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '7 0', word: uncenteredAntipodes7x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '7 1', word: uncenteredAntipodes7x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '8 0', word: uncenteredAntipodes8x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '8 1', word: uncenteredAntipodes8x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '9 0', word: uncenteredAntipodes9x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '9 1', word: uncenteredAntipodes9x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '10 0', word: uncenteredAntipodes10x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '10 1', word: uncenteredAntipodes10x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '11 0', word: uncenteredAntipodes11x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '11 1', word: uncenteredAntipodes11x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '12 0', word: uncenteredAntipodes12x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '12 1', word: uncenteredAntipodes12x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '13 0', word: uncenteredAntipodes13x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '13 1', word: uncenteredAntipodes13x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '14 0', word: uncenteredAntipodes14x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '14 1', word: uncenteredAntipodes14x1}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '15 0', word: uncenteredAntipodes15x0}
+          - {driver: quarter_screw_uncentered_true_endpoint_antipodes.py, args: '15 1', word: uncenteredAntipodes15x1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -87,7 +85,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('4e6eefcc0147b08cbee4c9b5b9f18961a3f27f40',8900)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
