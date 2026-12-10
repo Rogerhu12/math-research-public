@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：672def602a45fe9a6b5d5c0dd1ea5082927775b0。
+最近读过 README 的提交：a5f44ac258f0e2d1d397ca2dc215e51568a51654。
 
 ## 近期已证明
+
+- **R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp**（已证明）：[完整证明](results/R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp.md)。任意实际域上缺某 m≥p^{1/2+ε} 的允许阶，则 log⁺|J|≪p^{1/2+η}。因而所有整 J 大 p 在每个指定 CM 系统上都出现每个这样的大阶，含本原阶；非整缺大阶则分母占全高的比例趋一。
 
 - **R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system**（已证明）：[完整证明](results/R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system.md)。对每一普通理想类截出的 CM theta 行，任意同一整周链上的归一化周期在 k 上按 Artin 理想平移；一行非零便给所有类周期上界的几何平均下界 exp(−O(log N+√D log²D/h))。对类群满轨可在最优商上直接使用。
 
@@ -20,12 +22,10 @@
 
 - **R2119-a-weight-one-toric-zero-count-at-the-exceptional-twelfth-order**（已证明）：[完整证明](results/R2119-a-weight-one-toric-zero-count-at-the-exceptional-twelfth-order.md)。p≡3 mod 4 且原 p 惯性在旋转群中指数三时，十二阶以 D₈ 降为权一扭的类群族，p 处均未歧。以全部 CM 标记的零点数强制 |D_K|U₀V_C^{[p≡3 mod 8]}≫p^{1/4−ε}。不限制任何极点。另给带二标的互补范围。
 
-- **R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level**（已证明）：[完整证明](results/R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level.md)。任意类数、K 非 Eisenstein 且 J 非有理立方，同域全层积 P 必有 |D_K|∏_{q≥5,3∤v_qJ}q≫P^{4−ε}。删尽所选系数素后的正接触与分母总根积 ≫P^{3−ε}。不限制极点数或判别式。
-
 ## 当前缺口和工作文件
 
-这使不同理想类的消失阶可同时兑现。仍需在原投影确实得到非零积分或排除其解析消失。
+已覆盖全部实际域的整点大阶，无关 D_K 与外导子。尚须排除满大阶，及非整点的分母集中支。
 
-将该几何平均用于原尖点，研究任意较大 p 旋转阶及分母。
+把强制本原阶用于同一个算术环类商，寻找无条件的中心值或 Selmer 矛盾。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
