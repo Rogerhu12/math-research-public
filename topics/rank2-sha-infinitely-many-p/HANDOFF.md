@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：310b84de3a615e5bf0f41b7156728ac748fd9be2
+最近读过的提交：7789f45974545ca8be329041940ed75e6dfb6eab
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1807：The exact ordinary common denominator of the first Euler primitive of the integerized squared Hermite sequence
-
-整化平方 Hermite 序列的首次 Euler 积分公分母恰为分裂素数的最小公倍数部分。一条固定有理序列在平凡角的三阶积分检测原通常有限。[完整证明](results/R1807-the-exact-ordinary-common-denominator-of-the-first-euler-primitive-of-the-integerized-squared-hermite-sequence.md)。
-
 ### R1808：The two oriented ordinary Frobenius operators on every Euler primitive of the original squared Hermite series
 
 两个方向互逆的 CM Frobenius 合成有理算子，在全部普通角对任意阶 Euler 积分控制分母，保留原 Euler 因子代价。[完整证明](results/R1808-the-two-oriented-ordinary-frobenius-operators-on-every-euler-primitive-of-the-original-squared-hermite-series.md)。
@@ -44,3 +40,7 @@
 ### R1811：Arbitrary consecutive full Hilbert class sums on one ray with prescribed tame weights
 
 在任意辅助下降前缀后，可沿一条公共路径指定相邻两层的全部 Hilbert 类加权和，进而在所有更深层同时保持该子树的整和非零。[完整证明](results/R1811-arbitrary-consecutive-full-hilbert-class-sums-on-one-ray-with-prescribed-tame-weights.md)。
+
+### R1812：A single rational heat germ with disjoint native and nonnative inert Frobenius spectra
+
+同一个有理热核的平凡角及其余角在惯性处有互不相交的有号 Frobenius 谱。两个固定次数的因子在全角去除背景，临界分母仅检测原通常主部。[完整证明](results/R1812-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md)。
