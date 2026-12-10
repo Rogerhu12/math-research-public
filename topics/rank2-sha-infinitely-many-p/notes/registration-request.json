@@ -1,22 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "dd2f32421950fc310629dc84d0bb9339670c8241",
+  "reviewed_commit": "fae4675376860c96c8bc8fec2bab02943cdd3221",
   "supplements": [
     {
       "number": 1581,
-      "source": "notes/2026-12-10-the-third-wild-layer-and-all-deeper-positive-layers-uniformly-in-the-tame-character.md",
-      "source_blob": "a3acd4b223c60169ad3eaa7f3b4aefe4207fdabe",
+      "source": "notes/2026-12-10-global-theta-sections-for-every-torsion-translated-weight-of-the-physical-ratio.md",
+      "source_blob": "daa78194481092a22b21fb74e6eccda2e23a0418",
       "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
-      "title": "The third wild layer and all deeper positive layers uniformly in the tame character",
-      "summary": "在固定原225及5625上，充分大p、任意环类tame θ、每个精确order pⁿ的野ξ、所有n≥3同时，正号即L(1,ψθξ)非零。产品方向计入真重数，短箱用P¹⁰和bP²双阈值，中范数取2<kt<6，完整浅层减项仍用同Q权。Abel先消掉随n增长的标量对数。故原两型Hankel首活动h≤3，native全尺寸系数≤p²(1+v_p L)+p+1；未把第三层值当原增广非零。"
+      "title": "Global theta sections for all the torsion translated weights of the original ratio",
+      "summary": "同一个p²ʰ标记轨给出实际代数截面Cχ,Vχ；所有p+1整倍权的Vχ水平jet非零，二者之比严格等于F_p(χ(g)gⁿ−1)。远处分裂迹保留两个不同旧特征和共同χ逆因子。"
     },
     {
-      "number": 1579,
-      "source": "notes/2026-12-10-the-eisenstein-modular-unit-quotient-giving-the-original-elliptic-cup-and-its-complete-hecke-correspondence-at-seven.md",
-      "source_blob": "7dfb0643d700c45096c4edab4742b1b93ff91602",
-      "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
-      "title": "The true modular-unit Hecke quotient and simultaneous seven-isogeny action on the Kato symbol",
-      "summary": "opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W_n)，全好ℓ作用ℓ+Θ_n(ℓ)。181平滑下七处全部八个同核的双标记轴常数逐项抵消，原Kato差真T₇值为350倍，(T₇−14)/336不改原值。匹配的Eisenstein为E_{2,Θ,1}，与临界CM的可配中心det twist仍模p分离。该循环源的cup像在原H²是否生成至有限指数仍未付。"
+      "number": 1581,
+      "source": "notes/2026-12-10-ordinary-euler-separation-algebraic-independence-and-full-support-of-the-physical-inert-ratio.md",
+      "source_blob": "9ea2484718fb54662aec5348c06f2af0451c1578",
+      "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
+      "title": "Algebraic independence of all the physical torsion translates and nonzero restriction to every disk",
+      "summary": "任一充分大惰性p，全部不同p幂扭转F_p(ξX−1)在C_p(X,log X)上代数独立。连通迹剥去一个有向Euler因子；同射线类无穷个辅助素数在同一代数权重点给出有互异极点的切向量。每一筒原测度非零；固定筒在充分深扭转非零，尚无一致深度或原中心导数结论。"
+    },
+    {
+      "number": 1581,
+      "source": "notes/2026-12-10-the-average-first-wild-reference-and-the-innermost-circle-of-the-inert-hankel-ratio.md",
+      "source_blob": "386b92f64f6bfada885d29e660d09e23d79e924d",
+      "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
+      "title": "The small reference degree on a full allowed orbit and the innermost pole bound",
+      "summary": "物理参考V降到K；在每个允许的完整K轨可选实际角使μ为零，Weierstrass次数≤(q−1)(1/2+(log g+O(logloglog q))/(2log q))。所有真极严格在首分圆圈内。原J_m得最近极圈重数乘相应Cauchy系数的上界。"
     }
   ],
   "entries": []
