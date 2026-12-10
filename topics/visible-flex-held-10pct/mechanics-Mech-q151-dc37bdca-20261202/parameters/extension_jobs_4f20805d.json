@@ -1,23 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 683,
+  "batch": 684,
   "jobs": [
     {
-      "name": "H080-free275-after-629-step-0003-and-3858-paired-tiles",
-      "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
+      "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+      "script": "contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free275_after_629_step_0003_and_3858_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_sync657_first_unassigned_shifted_TOTAL_ray_after_625_4f20805d.json",
         "--plan-sha256",
-        "3ddb9c6796695a03a07081cb5c91372a53a56e153a3646f17475e2974753a3c5",
+        "11a4efb936cbf1ad1e8b1123b635c5aa90936996465071a6eefd0f7fe4118ff8",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--tile-rings",
+        "4",
         "--minutes",
-        "270"
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]

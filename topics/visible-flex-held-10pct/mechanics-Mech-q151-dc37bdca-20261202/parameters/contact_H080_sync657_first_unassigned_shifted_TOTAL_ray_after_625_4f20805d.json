@@ -1,0 +1,64 @@
+{
+  "schema": "q151-H080-sync657-uniform-cache-and-one-local-scale-v1",
+  "entry": [
+    "scripts/contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
+    "57819f5c3f71f1fa09fa9201d304031d9c3d4d5d6822f9fa47f12a096c259afd"
+  ],
+  "delegate_worker": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "delegate_request": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33"
+  ],
+  "delegate_reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ],
+  "paired_helper": [
+    "scripts/pair_H080_sync657_in_the_saved_allowed_basis_without_a_natural_reference_4f20805d.py",
+    "b03722ce5302d45b55d29e84ca44ad70f8da9d1be7a8c30d92c1ba003aa4c3d2"
+  ],
+  "coefficient_helper": [
+    "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+    "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  ],
+  "case": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+  "continued": [
+    "results/runs/48568366750/extension-1-read-H080-sync657-measured-search-and-original-dot-product-checks/output/restore_H080_sync657_saved_basis_positive32_epoch.json",
+    "1658142bed75f6ad1e7da2209d6b19f3cc9eec92fbc985b3bd2aea742ade7846"
+  ],
+  "scope": "One original uniform_pair cache; future same-ray extensions preserve original scalar, work and scientific checks",
+  "direction_policy": {
+    "schema": "q151-H080-sync657-first-new-ray-local-scale-v1",
+    "proposal": [
+      "scripts/propose_H080_sync657_along_the_original_shifted_direction_4f20805d.py",
+      "787ec060f8883a700bda5a2d211e9911605cacd55343933786771031792428c0"
+    ],
+    "solver": [
+      "scripts/continue_H080_sync657_in_its_saved_allowed_basis_from_positive32_sources_4f20805d.py",
+      "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc"
+    ],
+    "prior_wrapper": [
+      "scripts/contact_H080_sync657_continue_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
+      "6f6c095a06453a5c1bc705f8a9e77de1198fbb3a44c77d35c3e5584164885be3"
+    ],
+    "supporting_observation": [
+      "results/runs/48508920872/extension-1-inspect-H080-sync657-saved-652-models-and-W-step-scale/output/H080_sync657_actual_622_saved_models_and_same_ray_comparison.json",
+      "96234785d0e7c067ec0d64776e2fe43576bb57d8e96cdf9a8e2dcc6a62a41285"
+    ],
+    "radius_cap_in_original_652_norm": true,
+    "boundary": "Unstored directions only, after every retained direction including any pending trial",
+    "method": "Solve 2bc at incoming R; compare greater model decrease on the same ray within the selected radius",
+    "shift_role": "The recorded shift belongs only to original_shifted_delta, not the rescaled candidate",
+    "actual_acceptance": "Unchanged original paired-work Armijo and pose checks",
+    "rule_if_ineligible": "Retain the original step",
+    "original_radius_feedback_preserved": true,
+    "initialization": [
+      "scripts/initialize_H080_sync657_first_new_ray_from_three_actual_TOTAL_secants_4f20805d.py",
+      "0840c9ac3e08091319804d3d48686f3b716fa3a9285ef946eb150f699c670a4a"
+    ],
+    "local_scale": "Permit a single radius initialization at the first unstored direction from three aligned accepted TOTAL secants"
+  }
+}
