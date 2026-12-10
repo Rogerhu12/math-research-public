@@ -7,7 +7,14 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
-## 最新缩小的缺口与严格区别（R1579–R1581）
+## 最新的原曲线输入：R1582–R1584
+
+- [R1582](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md) 证明两固定曲线的第二野层在正号时一致非零。故原平 tame 的首活动深度在 split 时至多二，在惯性时至多三（该第二层负号）。设 $r_q=q-\chi_K(q)$。对 $6\mid g\mid r_q$，任意固定 $b<1/3$、$g\le q^b$，每个精确阶 $r_q/g$ 的 tame 轨中，split 有中心非零，惯性有一阶导非零。移动分裂素理想消掉了真实导数权的全部短除数对数。第一野层正号则容许任意固定 $b'<2/3$。非平角色不替代平凡槽。
+- 原 $J_m(L)$ 保全部真分母。惯性时原单位类在两种符号交替的同一局部直线上，允许的非平 tame 一阶导非零给真正比值的中心阶 $\le0$。合普通比较与首圈度界，$g_q=(L,r_q)$，任意 $\epsilon>0$，**每个尺寸**的支撑满足 $q\ll_\epsilon g_q^{3+\epsilon}$，原全尺寸上容量 $C_{\rm sup}^S(L)\ll_\epsilon L^{4+\epsilon}$。尚需独立于 native 计数的严格上界：若仅有限多个普通素数的整个通常主部有限，则 Fan–Pollack 序列迫 $\limsup\log(1+C(L))\log\log L/\log L\ge0.6736\log2$。当 $r_q\mid L$ 时无非平 tame 角可选，不能沿用外素排除。
+- [R1583](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md) 给 $p$-only Robert 元的反圆周首除式及全两变量整生成，令 $d=v_p(\bar\pi^{p-1}-1)-1$，其首导在 $[p],[v_0]$ 两列的 Smith 因子皆为 $p^d$。与原逆椭圆单位 $\eta_K$ 的杯才到 $\mathrm{Bar}T$；两行能否控制整个严格群的对偶仍待证。不同权的 Bockstein 非零不解决这个问题。
+- [R1584](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md) 用原测度每筒全支撑，证明任一固定前缀内的非恒子质量父盘数在全层趋无穷，给共同代数子式的全层秩亏和、同时前缀 Heisenberg 块及保留平方分母的原正尾子式。尚缺随前缀变化的足够活跃比例或同一子式的严格高度界。
+
+## 既有比较（R1579–R1581）
 
 - [R1581](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md) 把绝对首活动层压到 $h(p)\le3$：所有充分大的 $p$、全部野层 $n\ge3$、全部允许 tame 角同时，正号给出非平中心值非零。对原 native 理想，故有全尺寸系数上界 $p^2\tau+p+1$。在大惰性 $q$ 的小公因子允许轨还能选角使参考分母所有真极严格在首圈内；最近极圈的总重数仍进入上界。
 - 对任意固定充分大惰性 $p$，R1581 的同轨代数截面与辅助普通素数切向量证明 $\{F_p(\xi X-1):\xi\in\mu_{p^\infty}\}$ 在 $\mathbf C_p(X,\log X)$ 上代数独立。每一盘上的限制非零，但积分零并不意味着限制零。**待证**：对首个活跃父盘即停止的有限截断，给出总活跃电流下界，或直接从原 Hankel 测试除掉比例损失。不能在一个父盘内只保留某个非零后代而丢掉其余有支撑的盘。
@@ -18,9 +25,8 @@ $$
 
 ## 最近推进后仍须付的共同非零
 
-原 $J_m(L)$ 的所有尺寸已经统一：R1575 给首层活跃时 native 精确系数 $\tau=1+v_pL$，一般活动父盘数 $s$ 给 $(p^{h-1}\tau+v_p((p^{h-1})!))/s$。R1578 进一步证明所有充分大研究素数有同一个绝对首活动层上界 $h(p)\le n$，惯型 $\kappa_n=O_n(1)$。该输入使用原 CM 特征、固定正号层的完整 AFE 和真实 theta/Dwork 转移，不能再重复把“存在绝对层界”列为缺口。尚缺活跃占比和全素成本；低阶 base-$p$ 数位能给真实活动父盘数，但仅知 $h,\kappa$ 不保证正比例活跃。
+原 $J_m(L)$ 的所有尺寸已经统一：R1575 给首层活跃时 native 精确系数 $\tau=1+v_pL$，一般活动父盘数 $s$ 给 $(p^{h-1}\tau+v_p((p^{h-1})!))/s$。R1578 进一步证明所有充分大研究素数有同一个绝对首活动层上界 $h(p)\le n$，惯型 $\kappa_n=O_n(1)$。该输入使用原 CM 特征、固定正号层的完整 AFE 和真实 theta/Dwork 转移，不能再重复把“存在绝对层界”列为缺口。现有全素成本仍大，尚缺活跃占比和更小的总成本；低阶 base-$p$ 数位能给真实活动父盘数，但仅知 $h,\kappa$ 不保证正比例活跃。
 
-对 split 外素已有新排除：$q$ 大且 $\gcd(L,q-1)\le q^{10^{-5}}$ 时，全部 $m$ 的 $v_qJ_m(L)=0$。非平 tame 中心非零和 reference 有限阶零产生原反角极点，$e=(q-1)/\gcd(L,q-1)$ 原子网格给 native 比较。因此 split 部分容量有关于 $L$ 的固定幂上界。惯性部分及严格全局界仍待付；固定幂上界尚高于 Fan–Pollack 要求的 $\limsup\log(1+C(L))\log\log L/\log L<0.6736\log2$。
 
 R1576 的原共同角分母满足 $\log D_N\ll N^2P_N\sqrt{\log\log N/\log N}$，并给真实 $CV/VV$ 比的同时近似；未删原 reference 分子。R1578 的单一有限环面有理商保全部 mixed signed 面，去真实 even principal 因子后 $B_0(1)=\pm\prod(p+1)$，bounded $h$ 下系数高度 $O_h(\log N)$；各原 odd face 精确，全部 logarithmic moments 同时模 $p^{h_p-c_p}$。它仍有接近零点的 simple pole、代表元和分母成本，不能直接替换原除以 $n^2$ 的矩阵。原 $\Omega_N$ 的全高度和这些近似的实际行列式仍是继续压界的对象；非平字符非零或复中央二阶不证明原 $F'_p(0)$。
 
