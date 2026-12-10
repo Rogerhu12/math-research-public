@@ -1,0 +1,8 @@
+{
+  "source_commit": "de985dc1168cef05acdb879f13c17feaa59ea9a7",
+  "retained_current_manifest": "results/runs/48644721915/extension-1-a60-release-two-M9-folds-with-retained-reference-and-original-chord/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2101,
+  "tracked_directory_before_bytes": 199403201,
+  "registry_sha256": "3aff7e4f006b17542aa5163d62907d9d03ee66077916af39421ae40c012d0e61"
+}
