@@ -71,12 +71,16 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-eightieth-supplement-two-scalar-averages-short-labels-and-an-absolute-denominator-for-the-third-honda-coefficient.md)：$C_3$ 在微分标尺下等于两组各 $p-1$ 个标量读数的半和，半差是已知非零三次矩的倍数。二重 Cartier 用固定极阶的扭点值读每项；任意两个模 $p$ 相同而模 $p^2$ 不同的整数标号足够。若全部标号整除 $m$，则固定常数乘 $m^8$ 清除全部分母。
 
+## R381：共同扭点群的乘数达最优首项
+
+[全证](results/R57-three-hundred-eighty-first-supplement-an-optimal-common-multiplication-integer-for-all-the-short-honda-labels.md)：区间 $[X,2X]$ 除 $O(X/\log^3 X)$ 个素数外，同一整数 $m$ 的因子覆盖每个模 $p$ 非零类且各有两个不同模 $p^2$ 提升。$\log m\sim\log X\log\log X/\log 2$，首项最优。两原 C₃ 读数共用扭点群，分母与全共轭大小的对数都压到 $O(\log X\log\log X)$。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：压低同一区间内原 C₃ 全部求和项的共同分母，辨认角商共轭障碍。
+下一步：处理同一扭点群内各选位给出的角商和跨素数不同线性组合，不能将一个余域次数当整个域次数。
 
-最近读点：2d08f22442bf812226da335ea6b0709b99abf642
+最近读点：cceafb62ab31c88b443d93e8b7b1adc1be9c31a0
