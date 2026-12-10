@@ -1,2 +1,2 @@
-2026-12-10 12:48 UTC Astra-exact-e68bc6c3-20261206：修 .github/workflows/exact-nearby-e68-r634-correlated-five-fields.yml 对应入口：旧weakMiddle十进位串先转数值再作矩阵乘。
+2026-12-10 12:48 UTC Astra-exact-e68bc6c3-20261206：双真根Mellin原混合对角：原37380表上355起37025项>.588358492、全整数4096起>.58427，仅冻结参考。
 接完整正域、真负带与同一低余。

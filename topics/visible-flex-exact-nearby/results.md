@@ -29,3 +29,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 原指定方向真帽闭合](notes/2026-12-10-e68bc6c3-R634-the-genuine-caps-of-a-closed-material-correction.md)：仅占0、1、4118三环元，全八实槽<.001；两盘Gauss与两真cut行严格为零。新增环带H¹′<2.057e−10，未消环带原余。
 
 - **已证明** [R634 任意正型压力的公共纬线](notes/2026-12-10-e68bc6c3-R634-the-unrestricted-positive-pressure-at-the-middle.md)：2^23起独立补无限尾<1.47/.67，前段η余量吸收；两物理向原全价保持。
+
+- **已证明** [R634 双真根Mellin原混合对角](notes/2026-12-10-e68bc6c3-R634-both-mixed-robin-root-means-on-the-retained-list.md)：原37380表上355起37025项>.588358492、全整数4096起>.58427，仅冻结参考。
