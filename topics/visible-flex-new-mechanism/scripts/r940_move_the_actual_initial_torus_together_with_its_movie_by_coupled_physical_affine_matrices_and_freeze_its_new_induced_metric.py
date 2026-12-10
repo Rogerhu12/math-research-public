@@ -4,7 +4,8 @@ import json
 import numpy as np
 from flint import arb,ctx
 from scipy.optimize import linprog
-from scipy.sparse import csr_matrix
+from scipy.sparse import csr_matrix,hstack
+from affine_gauss_measure import audit as curvature_audit,source as curvature_source,values as curvature_values,spans as curvature_spans
 from coupled_affine_and_local_physical_cones import (
     restore,actual_matrix,columns,groups,period_loads,MATS,bound_rows)
 from mixed_affine_displacement_metric_cones import factors,physical_jets
@@ -90,14 +91,17 @@ def both_rays(T0,T,c0,c,lim,count):
 class LinearWindows:
     def __init__(self,count):
         self.count=count
-        self.rows=[];self.cols=[];self.values=[];self.rhs=[]
-    def add(self,parts,b):
+        self.rows=[];self.cols=[];self.values=[];self.rhs=[];self.penalty=[]
+    def add(self,parts,b,soft=False):
         n=len(b);r=np.arange(n)+len(self.rhs)
         for index,a in parts:
             self.rows.extend(np.repeat(r,6));self.cols.extend(np.tile(6*index+np.arange(6),n));self.values.extend(a.ravel())
-        self.rhs.extend(b)
+        self.rhs.extend(b);self.penalty.extend([float(soft)]*n)
     def solve(self,bounds):
         matrix=csr_matrix((self.values,(self.rows,self.cols)),shape=(len(self.rhs),6*self.count))
+        if any(self.penalty):
+            matrix=hstack((matrix,-csr_matrix(np.asarray(self.penalty)[:,None])),format='csr')
+            return linprog(np.r_[np.zeros(6*self.count),1.],A_ub=matrix,b_ub=self.rhs,bounds=bounds+[(0.,None)],method='highs')
         return linprog(np.zeros(6*self.count),A_ub=matrix,b_ub=self.rhs,bounds=bounds,method='highs')
 
 
@@ -115,7 +119,12 @@ def fit(B,times,q,gq,hq,hg,initial_rows=None,motion=None):
     hcap=max(float(abs(e-eh0).max()) for e,_ in harmonic)
     eye=np.zeros((n,6));base=max(both_rays(T[0],v,eye[0],eye[j],0.,2)[0] for j,v in enumerate(T))
     history=[];best=eye.copy();upper=base;lower=max(0.,base-.17)
-    bounds=[(-(.010 if j in (0,n-1) else .042),(.010 if j in (0,n-1) else .042)) for j in range(n) for _ in range(6)]
+    limits=[.059 if motion is not None else (.010 if j in (0,n-1) else .042) for j in range(n)]
+    bounds=[(-u,u) for u in limits for _ in range(6)]
+    curv=None
+    if motion is not None:
+        curv=[curvature_values(curvature_source(B.jets(t,hq),hq,float(B.cap)/10),np.eye(3),MATS) for t in times]
+    fallback=(base,eye.copy());raw=[];checkpoint=Path('world')/'all_nonzero_affine_world_candidates_before_full_pricing.npz'
     for tune in range(7):
         eps=.5*(lower+upper);bank=LinearWindows(n)
         if initial_rows is None:
@@ -129,6 +138,9 @@ def fit(B,times,q,gq,hq,hg,initial_rows=None,motion=None):
         for j,(f,b) in enumerate(shapes):
             bank.add([(j,f)],b)
             if j:
+                if curv is not None:
+                    a,A=curv[j];b,Q=curv[0];d=a[1:]-b[1:]
+                    bank.add([(j,np.vstack((A[1:],-A[1:]))),(0,np.vstack((-Q[1:],Q[1:])))],np.r_[-d,d],soft=True)
                 e,J=harmonic[j];d=e-eh0
                 local=hcap if times[j]!=B.ts[328] else min(hcap,float(abs(d).max())*.995)
                 bank.add([(j,np.vstack((J,-J))),(0,np.vstack((-dh0,dh0)))],np.r_[local-d,local+d]+1e-6)
@@ -144,15 +156,23 @@ def fit(B,times,q,gq,hq,hg,initial_rows=None,motion=None):
                 for gap,f0,f1,b0 in motion.cuts(chosen[0],chosen[-1]):
                     motion_gap=max(motion_gap,gap)
                     if gap>2e-8 or not it:bank.add([(0,f0[None,:]),(n-1,f1[None,:])],np.array([b0]))
+            if score<fallback[0]-1e-9 and motion_gap<=5e-6:
+                fallback=score,chosen.copy()
             if it and score<=eps+1e-6 and motion_gap<=2e-8:
                 feasible=True;break
             lp=bank.solve(bounds)
             if not lp.success:break
-            chosen=lp.x.reshape(n,6)
+            chosen=lp.x[:6*n].reshape(n,6)
+            if np.any(chosen):raw.append(np.rint(chosen*DEN).astype(np.int64))
+        if raw:
+            np.savez_compressed(checkpoint,clock=times,ticks=np.stack(raw),denominator=DEN)
         history.append([eps,score,feasible,it+1,len(bank.rhs)])
         if feasible and score<upper:
             upper=score;best=chosen.copy()
         else:lower=eps
+    if upper>=base-1e-9 and fallback[0]<base-1e-9:
+        best=fallback[1]
+        history.append(['raw physical candidate sent to the unchanged independent gates',fallback[0]])
     return np.rint(best*DEN).astype(np.int64),history,base
 
 
@@ -247,7 +267,12 @@ def main(expected,gauge_class=None):
         geo[j]={'maxima':maximum.tolist(),'last_time':float(t)}
         if maximum.max()<1:good.append(k)
     pick=ids[min(good,key=lambda k:(wide[k].max(),held[k].max()))] if good else 0
-    rec=dict(parent=B.bound,prior_selected=old['chosen'],whole_static_metric='actual induced metric of the new initial affine world',
+    gaussian={}
+    if gauge is not None and getattr(gauge,'motion',None) is not None:
+        grid=points((51,55))
+        gaussian['six_world_jet_check']=curvature_audit(B.jets(B.ts[328],grid),grid,MATS,float(B.cap)/10)
+        gaussian['absolute_peaks_from_own_initial']=curvature_spans(B,ht,grid,clock,ticks,gains,ids,actual_matrix,curve)
+    rec=dict(curvature_measure_diagnostics=gaussian,parent=B.bound,prior_selected=old['chosen'],whole_static_metric='actual induced metric of the new initial affine world',
              initial_gauge=([None] if gauge is None else gauge.receipts),support_and_period_cuts=history,scalar_initial_diameter_caps=caps,signed=signed,image=image,work_baseline=work0,
              clock=clock.tolist(),gains=gains,working=vals.tolist(),working_grid=[len(qw),len(q)],periods=hrec,
              held_ids=ids,held=held.tolist(),area_windows=wide.tolist(),contacts=contact.tolist(),held_grid=[len(held_time),len(hq)],

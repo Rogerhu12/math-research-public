@@ -130,20 +130,22 @@ def price(A,times,q,md,bank,clock,gains):
     return peaks,at
 
 
-def main():
-    ctx.prec=176;o=Path('world');o.mkdir(exist_ok=True);A=Parent(Path('previous'))
+def main(fitter=fit,parent_builder=Parent):
+    ctx.prec=176;o=Path('world');o.mkdir(exist_ok=True);A=parent_builder(Path('previous'))
     md=modes()[::3];q=unique_rows(np.vstack((points((33,37),.397),A.B.qh[::16])))
+    if hasattr(A,'extra_q'):q=unique_rows(np.vstack((q,A.extra_q)))
     gq=unique_rows(np.vstack((points((43,49),.581),A.B.g['BG'].x[::4],[[.22961830252913165,.5311241889233471]])))
     hg=(29,33);hq=points(hg);clock=np.unique(np.r_[A.ts[::13],A.ts[[0,1,2,3,139,140,144,164,191,193,195,227,229,230,327,328,-1]],(np.arange(13)+.39)/13])
+    if hasattr(A,'extra_t'):clock=np.unique(np.r_[clock,A.extra_t])
     evidence=None
     try:motion=Motion(A,md)
     except ArithmeticError as err:
         evidence=str(err)
         print('directed endpoint unavailable; retain original signed motion bounds with both endpoint losses',evidence,flush=True)
         motion=None
-    ticks,trace,base=fit(A,clock,md,q,gq,hq,hg,motion)
+    ticks,trace,base=fitter(A,clock,md,q,gq,hq,hg,motion)
     np.savez_compressed(o/'shared_initial_and_later_odd_support_controls_on_the_actual_torus.npz',clock=clock,ticks=ticks,denominator=DEN,modes=md)
-    gains=[0.,1.,.5,.25,.125,.0625];L0=endpoint_loss(ticks[0],md);L1=endpoint_loss(ticks[-1],md)
+    gains=getattr(A,'gains',[0.,1.,.5,.25,.125,.0625]);L0=endpoint_loss(ticks[0],md);L1=endpoint_loss(ticks[-1],md)
     signed=[[str((arb(v).lower()-h*(L0+L1)/A.D).lower()) for v in A.signed] for h in gains]
     # The Hausdorff triangle inequality survives any best initial or terminal rigid motion.
     image=[str((arb(A.image).lower()-h*(L0+L1)).lower()) for h in gains]

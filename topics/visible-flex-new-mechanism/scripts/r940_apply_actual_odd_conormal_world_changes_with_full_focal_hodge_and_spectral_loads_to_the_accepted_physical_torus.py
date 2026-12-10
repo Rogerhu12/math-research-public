@@ -22,11 +22,11 @@ def support(n,N,md):
 
 
 class Parent:
-    def __init__(self,p):
+    def __init__(self,p,expected=48508192714):
         self.B=PhysicalParent(p);self.B.index=None;self.ts=self.B.ts
         self.rec=json.loads((p/'odd_normal_supports_on_the_certified_torus_with_one_fixed_induced_metric_and_two_affine_curvature_windows.json').read_text())
         self.bank=np.load(p/'odd_normal_sphere_polynomial_coefficients_on_the_verified_full_step_torus.npz')
-        if (self.B.bound['run']!=48508192714 or self.rec['source_world']!=digest(self.B.K) or
+        if (self.B.bound['run']!=expected or self.rec['source_world']!=digest(self.B.K) or
                 self.rec['source_world']!='eb7f7b728a8820b0d16ac7a28a8aa47087b05d47356af06d8b4ea6f0e2d7e600'):
             raise ArithmeticError('wrong affine/odd physical lineage')
         idx=self.rec['selected'];self.h=self.rec['gain'][idx];self.clock=self.bank['clock'];self.signed=self.rec['signed'][idx];self.image=self.rec['image'][idx]
