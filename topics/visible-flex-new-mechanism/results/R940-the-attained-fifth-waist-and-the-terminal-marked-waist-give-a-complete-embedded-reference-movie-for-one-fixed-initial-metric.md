@@ -259,3 +259,26 @@ $$
 (\cos(tw)-1)P_{n^\perp}F_{0,w}+\sin(tw)\,n\times F_{0,w}.
 $$
 For all times this is independent of $u$. The two vector coefficients are individually independent of $u$. Their cross product is the nonzero vector $|P_{n^\perp}F_{0,w}|^2 n$, by regularity. Therefore $n$ is constant along each connected regular level segment. Such a level is a regular curve mapped to a single spatial line. If $w$ were nonconstant, Sard's theorem on the positive range would give a nonempty positive regular level. On a closed surface each of its components is a circle, which cannot immerse in a line. This proves the claim. The extra $C^2$ assumption on the generator norm is used for the regular-value step. This result concerns the pointwise one-generator rotation interpolation. General time-dependent rotations and the physical Cartesian perturbations used above remain available.
+
+
+### A single analytic position on each cap
+
+Using the positions on the entire attained movie, define a common angular Fourier and radial quintic Hermite position, matching the waist and a regular central patch. This changes the world between knots. At the five transfer times the largest differences in position, radial derivative and second radial derivative were respectively $3.44\cdot10^{-5}$, $3.15\cdot10^{-4}$ and $9.69\cdot10^{-3}$. All three first-form entries and both signed principal curvatures were recalculated from this one position. Fourteen accepted world changes gave an independent finite whole-movie relative spectral error $.701812149405$ and largest focal ratio $1.023714747701$. At the terminal state the focal, ordinary contact and opposite contact ratios were respectively $1.009819679880$, $.998034392292$ and $1.000000000000$ to the shown precision. The shape retains its prescribed waist and both endpoint witnesses. The spectral tolerance and the whole-movie thickness bound remain open. A separate four-time-control interpolation through the earlier short attained prefix gave $.96337939$ on an independent spectral scan, with focal ratio $12.72333$; this interpolation fails the geometric threshold.
+
+The unpublished input coefficients for the next change are the single-position archive $16413712365$, SHA-256 `d32021e630ef03ddb9e8ddc26c991f9414df68484259083936807f1fa79110c2`.
+
+### An initial cap can move without spending the diameter margin of the two waist witnesses
+
+Let $A_j$ be points of the original initial surface, and let nonnegative material weights $\lambda_j$ have sum at most one. They vanish on an open collar of the true waist. The new initial cap
+$$
+F_0'=F_0+V,\qquad V=\sum_j\lambda_j(A_j-F_0)
+$$
+lies in the convex hull of the original initial surface. Reflect the northern prescription on the southern cap. The complete original surface is reflection symmetric by construction, so the southern anchors also belong to it. It follows that $D'_0\le D_0$ for the entire changed initial sphere. This uses no estimate on $\operatorname{osc}V$. The two marked waist chord differences and the terminal long chord are unchanged. Thus the lower material bound $.621272299973$ still exceeds $.3D'_0$, and the lower bound $.314178960724$ from the terminal diameter still separates the two images. These statements concern the actual initial and terminal worlds of the new motion.
+
+A nonnegative periodic tensor-product quintic spline with first and last three active radial columns removed, extended by zero outside a fixed annulus, gives two flat spatial jets at both ends. Each active tensor control is split among seven actual initial anchors. Coefficient row sums bounded by one suffice since the unsplit basis sum is at most one. The code tests the final coefficient sums as exact dyadic rationals. Its defining anchors are the evaluations of the original $F_0$ at specified material labels; numerical evaluations approximate those same points.
+
+For fixed spatially uniform rotations $R_t$ on the northern cap, with $R_0=I$, install $V_t=R_t V$. The field is zero near the waist so its reflected southern extension has a common two-jet there. Writing tangents with spatial columns, the exact finite metric difference becomes
+$$
+G_t'-G_0'=G_t-G_0+2\operatorname{sym}[(DF_t R_t-DF_0)(DV)^T].
+$$
+The quadratic $(DV)(DV)^T$ cancels between the two actual Gram tensors. For a new finite change $dV$ of the shared displacement, the affine matrix $H_\mathrm{lin}=G_0'+2\operatorname{sym}[DF_0'(D dV)^T]$ is a lower bound for the new initial metric. At fixed $\epsilon$ the two inequalities $\epsilon H_\mathrm{lin}\pm(G_{t,\mathrm{new}}-G_{0,\mathrm{new}})\succeq0$ are affine sufficient conditions. The finite implementation exchanges signed directions at the actual time samples and reevaluates the full two eigenvalues on different samples. Actual curvature, ordinary rolling feet and opposite-center distances of the changed initial cap are tested along with the rest of the movie. The new target is its actual induced metric, and every future frozen refinement would refer to that same initial cap.
