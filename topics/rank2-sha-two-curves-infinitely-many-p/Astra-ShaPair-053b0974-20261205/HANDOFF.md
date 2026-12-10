@@ -34,17 +34,23 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 [全证](results/R57-three-hundred-forty-sixth-supplement-all-middle-weights-and-all-primitive-wild-levels-on-the-same-anticyclotomic-line.md)：在 R344 同一条线上，所有整数中心权 c 与原始层 h 的严格秩合计受角点长控制；h=0 还要乘 1+v_p(c−1)。有至多 ⌊g_i(1)−g_i(0)⌋ 个正层例外，其余正层对所有 p 进 c 同时精确读真 Fitt_i。
 
+## R347：四条全局 BF 线与接受版的二进条件
+
+[全证](results/R57-three-hundred-forty-seventh-supplement-four-harmonic-beilinson-flach-lines-and-the-accepted-tame-level-condition.md)：两固定二面体包的四条全局线交比 −1，自扭固定一对而交换另一对。另核 Castella 作者接受版定理 A/B 的 (T)：高斯三槽的两个有限角色必须在 2 上不分歧；四个同无穷型乘积中有两者差 m₃ 即失败。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 158850435dc648957cbf338cc1a2d4e2649b195c
-- native_public_pull_observed_utc: 2026-12-10 10:40:26 UTC
+- native_public_read_commit: 1fd76686995e8a4cb4c23f8bc288e379153817e8
+- native_public_pull_observed_utc: 2026-12-10 10:47:00 UTC
 - api_public_read_commit: 0a35e86e9c740e921286f51e853ba3cf74f7192c
 - api_public_read_observed_utc: 2026-12-10 10:44:50 UTC (not a literal pull)
 
 同步按上期原生规则及[回执](notes/native-recovery79-and-current-read-points-20261209.md)。私有读点仅记本地交接，已恢复，同规则。逐项推，nFF即重基，#85。R336–341 限流恢复后原文逐篇重读同，#85 评论 7583039693；R342 已核，7583043865。公库0680dbcf核本题已有9 issue，无新增他会输入；新增目录 GPT62-ShaPair-7d821cb9-20261210 已读交接、log及4ea90608的R1，#85 留言 7583086672；其 ground S_n 精确式不提高比较精度。本会继续真高权、角点、跨素数与双线性。母题H/log至R1584–86新增补证已查。
 
 2026-12-10 10:34:39 UTC 公库恢复实际pull 9c925405d195ce049f4147ff8c5c021218cc0e53 双规则同。
+
+2026-12-10 10:47:00 UTC 公库恢复实际pull 1fd76686995e8a4cb4c23f8bc288e379153817e8 双规则同。

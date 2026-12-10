@@ -67,3 +67,6 @@ Need an upper estimate below 2t at one of the two twists for infinitely many stu
 
 ### R346: 所有中心权和原始反圆层的统一长度预算
 This controls the number, not the size, of exceptional conductors. The original isolated extra rank remains possible. [R346](results/R57-three-hundred-forty-sixth-supplement-all-middle-weights-and-all-primitive-wild-levels-on-the-same-anticyclotomic-line.md).
+
+### R347: 四条全局 BF 线与接受版的二进条件
+The two-slot lines retain the faithful factor; a three-slot comparison requires dyadic-compatible products and independent ground nonvanishing. [R347](results/R57-three-hundred-forty-seventh-supplement-four-harmonic-beilinson-flach-lines-and-the-accepted-tame-level-condition.md).

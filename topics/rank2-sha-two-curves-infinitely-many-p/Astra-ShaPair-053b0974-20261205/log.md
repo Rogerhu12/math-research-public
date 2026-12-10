@@ -358,3 +358,6 @@ Use one sequence of forms, both quadratic twists, and p interior critical Tate t
 
 ### R346 — 所有中心权和原始反圆层的统一长度预算
 Sum strict ranks over every integral middle weight and every primitive wild order with angular intersection multiplicities. Outside at most floor(g_i(1)−g_i(0)) positive levels the actual normalized Fitting valuation is uniform over all p-adic weights and primitive characters at that level.
+
+### R347 — 四条全局 BF 线与接受版的二进条件
+Prove harmonic cross-ratio and the exact self-twist action on the four actual Beilinson–Flach lines of each fixed dihedral packet. Check the accepted Castella (T) condition and exclude a Gaussian quartic slot at 2.
