@@ -24,6 +24,8 @@
 
 [首张2.26真口正密盘](notes/2026-12-10-the-first-positive-polar-disk-on-the-actual-226-110-entries-drives-the-full-density-onto-two-controls.md)：56+47+34步独谱.112283，焦1.039124、近口高斯差.953210；密度仅余两活列，转同一物形的全径修正。
 
+[十二口供体与相移](notes/2026-12-10-the-two-support-donors-and-the-full-turn-shift-flux-prefer-the-short-taper-on-the-actual-two-cell-shoulders.md)：均有两镜异号数值供体；仅.018三口相移通量全正。改取2.26/.018，转接旧盘内部实层。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。
