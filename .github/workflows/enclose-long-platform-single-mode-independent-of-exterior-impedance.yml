@@ -1,8 +1,8 @@
-name: Check the simultaneous polar degrees and all boundary rolling balls on the first physical rim
+name: Spend an independent real curvature wave on the free flanks of the centered waist
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json
+      - topics/visible-flex-new-mechanism/computations/20261210-a-second-true-waist-wave-on-the-two-free-flanks-of-the-centered-common-pole.json
 permissions:
   contents: read
   actions: read
@@ -14,9 +14,9 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_ordered_rolling_center_contact_of_the_new_periodic_strong_side_mouth_from_one_literal_position.py
-            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_true_high_degree_mouth_into_a_pole_regular_positive_radial_metric_and_measure_its_decaying_trace.py
-            /topics/visible-flex-new-mechanism/scripts/r940_screen_a_common_physical_pole_by_its_two_windings_and_convex_section_length_on_the_periodic_single_seat_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r940_add_an_independent_high_frequency_area_wave_away_from_the_axis_centered_curvature_channel.py
+            /topics/visible-flex-new-mechanism/scripts/r940_place_the_strong_curvature_wave_about_the_same_polar_axis_as_the_four_retained_single_seat_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_open_a_periodic_curvature_channel_on_the_strong_side_of_a_single_swept_seat_before_positive_cap_matching.py
             /topics/visible-flex-new-mechanism/scripts/r940_match_two_incoming_characteristic_phases_to_the_same_full_width_terminal_curvature_wave.py
             /topics/visible-flex-new-mechanism/scripts/r940_carry_seat_preserving_curvature_changes_through_a_fixed_width_saddle_before_pricing_the_actual_final_phase.py
             /topics/visible-flex-new-mechanism/scripts/r940_spend_a_thin_negative_shoulder_on_true_curvature_oscillations_outside_the_protected_swept_seat.py
@@ -27,27 +27,15 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
             /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48612747214
-          artifact-ids: 16437232436
-          merge-multiple: true
-          path: input
+            /topics/visible-flex-new-mechanism/computations/20261210-a-second-true-waist-wave-on-the-two-free-flanks-of-the-centered-common-pole.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-      - run: |
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_screen_a_common_physical_pole_by_its_two_windings_and_convex_section_length_on_the_periodic_single_seat_rim.py topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json report input
-        if: ${{ !cancelled() }}
-      - run: |
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_every_ordered_rolling_center_contact_of_the_new_periodic_strong_side_mouth_from_one_literal_position.py topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json report input
-        if: ${{ !cancelled() }}
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_add_an_independent_high_frequency_area_wave_away_from_the_axis_centered_curvature_channel.py topics/visible-flex-new-mechanism/computations/20261210-a-second-true-waist-wave-on-the-two-free-flanks-of-the-centered-common-pole.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-positive-physical-entry-and-regular-pole-trace
+          name: actual-free-flank-area-wave-and-axis-centered-seated-mouth
           path: report/
