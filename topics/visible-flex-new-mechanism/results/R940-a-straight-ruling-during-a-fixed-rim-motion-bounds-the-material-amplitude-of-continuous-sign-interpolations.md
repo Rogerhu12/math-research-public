@@ -1,0 +1,19 @@
+# A straight ruling at one time bounds the material amplitude throughout a marked movie
+
+## A quantitative test
+
+Let a material curve of length parameter $0\le u\le b$ have the same endpoints $P,Q$ throughout a movie, after one common choice of rigid frame at each time, with $|Q-P|=b$. Suppose at some time (allowed to depend on the curve) its position, with these same material labels, is $P+ue$, where $e=(Q-P)/b$. Suppose every induced metric lies between $(1-\varepsilon)g$ and $(1+\varepsilon)g$ for one positive metric $g$. Then at any two times, including a time before and one after straightening, the same material point has displacement bounded by
+\[
+  2\sqrt{u(b-u)}\sqrt{2\varepsilon/(1-\varepsilon)}.
+\]
+Indeed $|F_t'|^2\le C=(1+\varepsilon)/(1-\varepsilon)$ in the parameter of the straight state. For $v=F_t-P-ue$, the two endpoints vanish and $\int_0^b|v'|^2=\int_0^b|F_t'|^2-b\le(C-1)b$. The integral identity $v(u)=\int_0^b(\mathbf 1_{[0,u]}-u/b)v'\,ds$ gives the pointwise bound at one time by Cauchy–Schwarz; sum it at the two queried times. This uses only pointwise comparison of the first forms. It also works if there are distinct straightening times for different strips.
+
+If every point which moves between the chosen phases belongs to such a curve and every pair of fixed endpoints is present in the initial world, $b\le D_0$ and the material displacement after this real rigid alignment is at most $D_0\sqrt{2\varepsilon/(1-\varepsilon)}$. The same bound holds for the infimum over rigid alignments including both orientation signs. Thus a material lower bound $.3D_0$ requires $\varepsilon\ge 9/209$ for this class. At one ppm the upper ratio is below .001415. A global similarity cannot change this ratio.
+
+## Current closed smooth examples
+
+Ghomi, Qiu, Raffaelli and Zhang give a smooth fixed metric of every positive genus with uncountably many noncongruent tight embeddings. The author's December 4, 2026 typeset revision, Theorem 1.1, equation (1) and Sections 2.1–2.3 give the relevant mechanism. An embedded negatively curved band has straight lines $X(s,u)=\alpha(s)+uN(s)$ with $|N|=1$. A smooth compactly supported infinitesimal bending $Y$ gives two exact endpoint embeddings $X\pm aY$ with the common induced metric $I_X+a^2dY^TdY$. Their different volumes distinguish the images. A countable collection of disjoint supports gives independent choices of signs.
+
+For direct continuous interpolation of the scalar coefficients, every changed sign passes through zero on its support. Each slice in a bounded profile-support interval is contained in a straight ruling with fixed endpoints where that field and the other disjoint fields vanish. Apply the preceding estimate to each changed strip separately; unchanged endpoints elsewhere coincide. This rules out the requested one-ppm, $.3D_0$ combination for this marked sign-interpolation construction for any choices of widths, profiles and signs. The estimate prescribes the straightening event, fixed endpoints and material correspondence. Other embedding paths of the same metric or time-dependent registrations need separate analysis. In particular the theorem about uncountably many fixed-metric embeddings does not provide a path between those embeddings.
+
+The original forms, closing integrals and the 12-fold example's notebook are specified in the [authors' paper](https://ghomi.math.gatech.edu/Papers/tori.pdf) and [companion notebook](https://ghomi.math.gatech.edu/MathematicaNBs/TightSurfaces.nb). As checked on December 10, the [Hu version history](https://hexagonmath.org/2611.00534v1) lists the already studied version 1. Its periodic continuous family uses a nonradial isometric disk and a fixed shell. The ruled-band straightening argument above has different hypotheses. The current source check found no later construction with a simultaneous certified .3 amplitude ratio and .1 reach ratio.

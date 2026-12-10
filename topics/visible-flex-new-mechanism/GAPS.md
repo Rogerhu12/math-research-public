@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[2026年闭曲面的符号构造与真直母线](results/R940-a-straight-ruling-during-a-fixed-rim-motion-bounds-the-material-amplitude-of-continuous-sign-interpolations.md)：12月4日作者稿Thm1.1为正亏格不可数精确等距像。原离散符号的逐条连续振幅插值在各自直母线过零时受共同g约束，$.3D₀$必须ε≥9/209；其余未知等距路径不受这个限定。
+
 [根部新的冻结初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：047f4dc8已对f349新初球严证D₀<2.857591946、reach≥.286且解析硬g逐点匹配；同一g₀上的真实2e7/82e97末帽谱误.32106303。仍需连到能改像的整时共同g路径。
 
 [全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：精确锁住原/第六Beta镜经线及其口，所有正径g的整闭厚度分别须r<.084834/.084395，同非圆初体却需r>.27257890（48511014871）。新物48510424151重选两经线，真极及末K=.025下三窗同一正c(s)两矩/逐弧焦均数值通过；整盘尚需同一g与连续管。旧解析Beta的[整条具体带](results/R940-the-literal-two-ended-reflected-beta-belt-has-a-certified-complete-one-ppm-metric-through-the-positive-exit.md)48517133926已付12288角胞×全深相对谱<.621351ppm；48519105629同一全域r=.294双焦<.99435、支撑>.361449、点半径<1.388449。[新真弱圆座](results/R940-a-protected-circular-sector-on-a-nonround-beta-waist-accommodates-the-entire-quarter-sweep-but-is-no-longer-forced-at-the-positive-exit.md)48517216247已严过完整quarter sweep，保留纵向半宽.01、双侧深.002，强制圆扇在变号前耗尽。非圆自体若有完整共同g、真管及D₀<2.94833，可接小凹片得非恒像；新末圈二导网差.1844，整带/正帽仍欠。
