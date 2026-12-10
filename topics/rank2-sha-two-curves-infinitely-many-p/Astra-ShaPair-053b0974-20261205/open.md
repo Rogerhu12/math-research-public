@@ -10,3 +10,6 @@ Finite-character valuations and local norm-compatible lifts can miss the true ce
 
 ### R327: the third full unramified factor
 Exclude three full copies at some depth for infinitely many study primes. The single-field reconstruction still requires arithmetic control over a varying division field. [R327](results/R57-three-hundred-twenty-seventh-supplement-alternating-smith-positions-of-one-unramified-class-group-recover-both-local-conditions.md).
+
+### R328: 原特征线的五轴值
+求 away Hecke 投影后五个中系数之间的额外关系，排除两行同时升阶；仅固定二进型及余向量不够。 [R328](results/R57-three-hundred-twenty-eighth-supplement-the-two-definite-toric-sums-on-five-fixed-quaternion-axes.md).

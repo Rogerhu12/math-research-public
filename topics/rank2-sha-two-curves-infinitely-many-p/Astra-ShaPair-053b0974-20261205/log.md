@@ -301,3 +301,6 @@ R324三次实际pull双规则同，#85-7581742542已补R319–324，09:40:47 UTC
 ### R327 — 单个无分歧类群真商恢复两侧完整Smith型
 两处循环余商交错；某层第三指数未满即可读整个原主部。G1/G2 OPEN。
 R326 API 05b051e5回读同；#85-7581863799。
+
+### R328 — Actual five-axis sums
+C8 and C4 class values and every character at the original two dyadic compacts. Common type before the away projector preserves independent changes of both divided digits.

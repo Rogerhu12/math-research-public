@@ -24,6 +24,10 @@
 
 [全证](results/R57-three-hundred-twenty-seventh-supplement-alternating-smith-positions-of-one-unramified-class-group-recover-both-local-conditions.md)：R325 A_n真ρ_n商指数e₁=n≥e₂≥…；奇位各两份给通常Sel，去首对给Sha[p^n]；偶位各两份另加O_n给B_n。故某层e₃<n⇔whole有限，命中时本层给出完整群。无限即每层都有Δ_n按真除点标量作用的无分歧O_n³商。未证无穷p排除第三满因子。R326远端六文件同，已登#85。
 
+## R328：两条真环面和的五轴公式
+
+[全证](results/R57-three-hundred-twenty-eighth-supplement-the-two-definite-toric-sums-on-five-fixed-quaternion-axes.md)：p≡7(8) 且两标号皆非剩余时，C8 真向量 (A,0,B,0,A,0,B,0)，C4 为 (U,W,V,W)。除所求及其相同副本外，所有字符的零或单位已定。共同二进型允许两首除位独立移动；要控制的是选定的 Hecke 特征线。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

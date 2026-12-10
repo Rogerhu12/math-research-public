@@ -364,3 +364,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.326.** [Central order and the information retained by wild unit ranks](results/R57-three-hundred-twenty-sixth-supplement-central-order-and-the-information-retained-by-wild-unit-ranks.md). Global integral operations with identical finite-character multiplier valuations, and local lifts with the same initial unit and different orders.
 
 - **R57.327.** [Alternating Smith positions of one unramified class group recover both local conditions](results/R57-three-hundred-twenty-seventh-supplement-alternating-smith-positions-of-one-unramified-class-group-recover-both-local-conditions.md). Odd positions recover the full usual group at depth n and even positions the actual opposite group. One missing third full factor suffices.
+
+- **R57.328.** [Five axes and both complete class vectors](results/R57-three-hundred-twenty-eighth-supplement-the-two-definite-toric-sums-on-five-fixed-quaternion-axes.md). All character sums except the target copies resolved at zero/unit precision; variation before the Hecke projector.
