@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field**（已证明）：[完整证明](results/R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field.md)。任意原 K。二标主系列扭的正号旋转数精确为 0、2(p+1)/3 或 (p+1)/2−2。惰二须三惯且二标未分歧，歧二须 K=Q√−d 的 d 奇且 v₂(J−1728) 偶。两支各迫二次数量的至少二阶中心零，后者已在半次数邻域。
+
+未标主系列与原旋转的符号总负。歧二时四阶旋转与外惯性的交换子排除所有本原正号，只保留半阶群，故不能把半次数结论误作全阶。
+
 **R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels**（已证明）：[完整证明](results/R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels.md)。任意原 K、任意分母，原 p+1 次邻域 F 上 p² 正则主系列商及 4p² 二标符号扭商各有秩和解析阶 ≥(p−3)(p−1)/4−O(1)。每个指定主系列和原旋转逆对除绝对有界个组合外都同时出现。本原部分各 ≥(p−3)φ(p+1)/4。
 
 只计每个惯性型与实际旋转特征对的一份，允许新形式随之改变，计不同复嵌入。没有假定域线性无交。符号决定这些零是否超过函数方程所迫。
