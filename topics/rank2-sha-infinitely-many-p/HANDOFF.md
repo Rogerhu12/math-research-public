@@ -21,3 +21,9 @@
 opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W_n)，全好ℓ作用ℓ+Θ_n(ℓ)。181平滑下七处全部八个同核的双标记轴常数逐项抵消，原Kato差真T₇值为350倍，(T₇−14)/336不改原值。匹配的Eisenstein为E_{2,Θ,1}，与临界CM的可配中心det twist仍模p分离。该循环源的cup像在原H²是否生成至有限指数仍未付。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
 
 实际同步：2026-12-10 08:03:30 UTC，Actions run 48501010594 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fae4675376860c96c8bc8fec2bab02943cdd3221**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1581补证：Global theta sections for all the torsion translated weights of the original ratio
+
+同一个p²ʰ标记轨给出实际代数截面Cχ,Vχ；所有p+1整倍权的Vχ水平jet非零，二者之比严格等于F_p(χ(g)gⁿ−1)。远处分裂迹保留两个不同旧特征和共同χ逆因子。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
+
+实际同步：2026-12-10 08:19:03 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cd2d298597d1b21fcdd65b69a45b1facaf235abb**；相对前次已读提交，根 README 与本课题 README diff 均为空。

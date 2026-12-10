@@ -209,3 +209,5 @@
 2026-12-10 08:03:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：The third wild layer and all deeper positive layers uniformly in the tame character。在固定原225及5625上，充分大p、任意环类tame θ、每个精确order pⁿ的野ξ、所有n≥3同时，正号即L(1,ψθξ)非零。产品方向计入真重数，短箱用P¹⁰和bP²双阈值，中范数取2<kt<6，完整浅层减项仍用同Q权。Abel先消掉随n增长的标量对数。故原两型Hankel首活动h≤3，native全尺寸系数≤p²(1+v_p L)+p+1；未把第三层值当原增广非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:03:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：The true modular-unit Hecke quotient and simultaneous seven-isogeny action on the Kato symbol。opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W_n)，全好ℓ作用ℓ+Θ_n(ℓ)。181平滑下七处全部八个同核的双标记轴常数逐项抵消，原Kato差真T₇值为350倍，(T₇−14)/336不改原值。匹配的Eisenstein为E_{2,Θ,1}，与临界CM的可配中心det twist仍模p分离。该循环源的cup像在原H²是否生成至有限指数仍未付。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:19:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Global theta sections for all the torsion translated weights of the original ratio。同一个p²ʰ标记轨给出实际代数截面Cχ,Vχ；所有p+1整倍权的Vχ水平jet非零，二者之比严格等于F_p(χ(g)gⁿ−1)。远处分裂迹保留两个不同旧特征和共同χ逆因子。完整源稿已逐字收录正式证明。
