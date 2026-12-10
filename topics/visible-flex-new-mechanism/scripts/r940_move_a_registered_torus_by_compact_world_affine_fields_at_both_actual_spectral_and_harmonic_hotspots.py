@@ -114,6 +114,8 @@ def build(A,clock):
         model=Fit(raw,H,A.r,centers,A.radius);ls=[]
         for k,(trust,guard,mix) in enumerate(((.005,.9996,0.),(.011,.9993,1.5),(.017,.9992,3.)),start=1):
             active=Finite(raw,H,A.r,centers,A.radius) if k==3 else model
+            inherited=max(float(vv.max()) for vv,_ in model.rows)
+            guard=min(1.-1e-8,max(guard,inherited+1e-9))
             cp,stat=active.solve(trust,guard,np.log(v/target),J,mix)
             ticks=np.rint(cp*DEN).astype(np.int64)
             if t<1.:bank[k,j]=ticks
@@ -164,12 +166,19 @@ def main():
     if bound>=1.:raise ArithmeticError('compact maps lost their global derivative margin')
     ids=list(range(len(bank)))
     q=unique_rows(np.vstack((points((41,47),.339),A.qh[::8],A.peaks[:,1:])))
-    worked,sites=price(A,clock,bank,np.unique(np.r_[clock,A.ts[::4],(np.arange(57)+.563)/57]),q,ids)
-    # Every candidate that improves the sampled global metric is independently priced on the finer clock and grid.
-    tested=[i for i in ids if not i or worked[i,:2].max()<worked[0,:2].max()+1e-6]
-    tt=np.unique(np.r_[A.ts,clock,(np.arange(97)+.353)/97])
-    hq=unique_rows(np.vstack((A.qh,points((53,59),.613),A.peaks[:,1:],sites.reshape(-1,3)[:,1:])))
-    held,hw=price(A,clock,bank,tt,hq,tested)
+    wt=np.unique(np.r_[clock,A.ts[::4],(np.arange(57)+.563)/57])
+    worked,sites=price(A,clock,bank,wt,q,ids)
+    tt=np.unique(np.r_[wt,A.ts,(np.arange(97)+.353)/97])
+    hq=unique_rows(np.vstack((q,A.qh,points((53,59),.613),A.peaks[:,1:],sites.reshape(-1,3)[:,1:])))
+    baseline,bw=price(A,clock,bank,tt,hq,[0])
+    # Every working point belongs to the independent union. A single measured excess over this
+    # union's baseline already excludes global improvement. A relative rise on the working subset does not.
+    others=[i for i in ids if i and worked[i,:2].max()<baseline[0,:2].max()+1e-7]
+    tested=[0,*others]
+    if others:
+        trial,tw=price(A,clock,bank,tt,hq,others)
+        held=np.concatenate((baseline,trial));hw=np.concatenate((bw,tw))
+    else:held,hw=baseline,bw
     gq=unique_rows(np.vstack((points((45,51),.771),A.g['BG'].x[::5],hw.reshape(-1,3)[:,1:])))
     feasible=[i for j,i in enumerate(tested) if not i or (held[j,2]<1 and held[j,:2].max()<held[0,:2].max())]
     contact,_=price(A,clock,bank,tt,gq,feasible,feet=True)
