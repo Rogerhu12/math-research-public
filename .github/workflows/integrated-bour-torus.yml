@@ -37,7 +37,7 @@ jobs:
               return hashlib.sha1(b'blob '+str(len(data)).encode()+bytes(1)+data).hexdigest()
           config=json.loads(Path('topics/visible-flex-new-mechanism/computations/r940-integrated-bour-return-and-soft-physical-fields-20261208.json').read_text())
           for name,(path,sha) in config['programs'].items():
-              source=Path(path)
+              source=Path(config['common_source_directory'],path[2:]) if path.startswith('@/') else Path(path)
               data=source.read_bytes() if source.is_file() else b''
               if gitblob(data)!=sha:
                   # A concurrent update or sparse path can differ from this scientific configuration.
