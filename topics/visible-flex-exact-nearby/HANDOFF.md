@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：d1c73dcc0ad36b5be33e47ab1d2cfe803b038feb。
+最近读规：77d558b516f2bfdb873a93c0f36d085e153b4cd2。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -44,3 +44,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 四个实际空间轴点和真实倾角](notes/2026-12-10-e68bc6c3-R634-four-axial-spatial-positions-and-the-weak-height-test.md)，给出同一轴的高度、横径和法向，南北两轴要求倾角差(.279,.403)/(.092,.198)，排除两旋转接收。
 
 - **已证明** [R634 真负带法向投影的单叶性与双折缝间距](results/R634-one-gauss-sheet-between-the-two-actual-folds.md)，原闭角、开握小运动和末段双锁三类环带，法向像均是同轴两经度图之间的整带，两折缝球距>.0128。
+
+- **已证明** [R634 真负带每条纬圈的法向经度图](results/R634-every-material-parallel-is-a-longitude-graph-of-the-normal.md)，原闭角体全域 .037<φθ<11.75，轴向高度严格递增；两种延续的同号结论亦成。

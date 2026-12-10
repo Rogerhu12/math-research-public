@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[真负带每条纬圈的法向经度图](results/R634-every-material-parallel-is-a-longitude-graph-of-the-normal.md)正盘仍需全角对应和无挠条件。
+
 [真负带法向投影的单叶性与双折缝间距](results/R634-one-gauss-sheet-between-the-two-actual-folds.md)两条正分支须在各自真实折口共用位置和标架。
 
 [此前各条未闭缺口、假设及替代路线](https://github.com/Rogerhu12/math-research-public/blob/1fa50f4cb8dddd85e4db7d6281369f80cfa80958/topics/visible-flex-exact-nearby/open.md)完整保留。
