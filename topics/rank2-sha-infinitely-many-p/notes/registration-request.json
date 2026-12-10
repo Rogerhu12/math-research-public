@@ -1,48 +1,48 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "4c6d7abc47132958a67984996351093c7dcc87fc",
+  "reviewed_commit": "d63559263df96a3c3e0f8cc0bf199a5576692c93",
   "supplements": [
     {
       "number": 1595,
-      "source": "notes/2026-12-10-the-two-signs-and-local-lines-of-the-conjugate-residual-weight-two-companion.md",
-      "source_blob": "f72a885b270d19f5428a3b4e43e334dda3edb88c",
+      "source": "notes/2026-12-10-the-order-of-the-finite-companion-group-at-the-first-nontorsion-point-of-the-original-signed-ideal.md",
+      "source_blob": "94d8bd93f46af274607dd8eead74b08a64769037",
       "result": "results/R1595-the-conjugate-residual-companions-of-the-original-curve.md",
-      "title": "All large primes in the two progressions and both original local lines",
-      "summary": "去掉除数条件：所有充分大p≡−1 mod360都适用。普通p≡1在非反常条件下伴随恰秩一，换自灭线使原Sha[p]的维数等于伴随有限商p挠维数或少二；参考的有限商为零。"
+      "title": "Exact order of the finite companion at the first nontorsion argument",
+      "summary": "惯性研究素数的权二伴随群整长度等于原有符号理想在ρ处的赋值2+2v_pΔ(y*)，参考群零固定局部格。"
     },
     {
-      "number": 1593,
-      "source": "notes/2026-12-10-the-first-ordinary-logarithmic-digit-as-an-unweighted-trace-on-the-single-opposite-p-isogeny.md",
-      "source_blob": "b258d74f9dcbd1668ff2e102f64ddf338773291c",
-      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
-      "title": "An unweighted trace on just the opposite p-isogeny",
-      "summary": "首阶真实对数位化为单独反向p同源非零核上的无权迹，不用二层点，且同一相对变换给全部0至p−1次矩。"
+      "number": 1596,
+      "source": "notes/2026-12-10-a-power-saving-for-every-cyclic-interval-and-higher-primitive-of-the-original-ordinary-ray.md",
+      "source_blob": "cad4a62b3524e24f3f6c54d6929dc40c580d653e",
+      "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
+      "title": "Initial interval cancellation for all ordinary ray primitives",
+      "summary": "真实原始特征值的复估计给每个循环区间及各阶零均值原函数幂次节省，一阶指数5/12。"
     },
     {
-      "number": 1593,
-      "source": "notes/2026-12-10-the-ordinary-native-digit-from-special-fibre-data-and-two-cm-divisions-of-square-root-degree.md",
-      "source_blob": "52060e122840bd9c72ea46004acf1db9747fbf8d",
-      "result": "results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md",
-      "title": "The native first digit from special-fibre data alone",
-      "summary": "完整首位仅需长度(p−1)/6的特殊纤维代数、两个度O(√p)的CM除法微分与固定原多项式。不再需要Fermat商或Witt提升。"
-    },
-    {
-      "number": 1591,
-      "source": "notes/2026-12-10-the-original-elliptic-motive-in-the-three-weight-two-factors-and-the-projection-of-the-diagonal-cycle.md",
-      "source_blob": "acec88c34e99a1ab87416851aa70039e8954ebb3",
-      "result": "results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md",
-      "title": "The true common elliptic summand and vanishing of the diagonal",
-      "summary": "三权二张量有原曲线为共同直和因子；全局符号和局部三线性条件迫相应不定四元数曲线的对角投影为零。"
+      "number": 1596,
+      "source": "notes/2026-12-10-the-two-dimensional-ordinary-ray-bound-from-the-two-conjugate-translation-lattices.md",
+      "source_blob": "f4bcbaade72970bb6c9de5aeaf7da8d1738a4c45",
+      "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
+      "title": "Two conjugate translation lattices and the improved ray bound",
+      "summary": "保留磁平移及相反格后，固定p的原一阶循环原函数全共轭界改进为N^(1/6)log N；h=2的本原归一值有绝对O(√p)界。"
     }
   ],
   "entries": [
     {
-      "number": 1596,
-      "source": "notes/2026-12-10-finite-ordinary-ray-sums-on-all-linear-subgroups-and-the-exact-two-prime-denominator-of-one-graph-moment.md",
-      "source_blob": "708543871928d8ed52419785af0030a7c3ce73dc",
-      "result": "results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md",
-      "title": "Finite linear ray sums and one simultaneous graph moment",
-      "summary": "任意固定维数、任意普通射线加法子群（含非自由）归一化全和仅取有限个数。原C与V的同一整斜率表一阶矩同时给两个素位的精确分母，逐位不丢归一。"
+      "number": 1597,
+      "source": "notes/2026-12-10-one-fixed-level-higher-weight-form-realizing-whole-usual-selmer-groups-at-arbitrary-simultaneous-depths.md",
+      "source_blob": "59777659c4fb13535556ac67d7832af228b179ea",
+      "result": "results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md",
+      "title": "One fixed-level form at arbitrary simultaneous depths",
+      "summary": "原固定导子无新分歧的单个高权形式可同时实现任意指定有限素数集、各指定深度的全部通常Selmer；模p自灭线通过两维双曲格唯一提升。"
+    },
+    {
+      "number": 1598,
+      "source": "notes/2026-12-10-the-complete-usual-sha-at-every-exponent-in-the-odd-smith-positions-of-the-bare-division-class-groups.md",
+      "source_blob": "eee26a67585a3cda3db4d26d61026c5b6d8ea2d2",
+      "result": "results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md",
+      "title": "The whole usual Sha from the odd positions of bare class groups",
+      "summary": "p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。"
     }
   ]
 }
