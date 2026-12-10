@@ -38,3 +38,17 @@
 原生实际 git pull --rebase 已于 2026-12-10T10:51:01.067378+00:00 完成；已读 origin/main=efd9cedb4f92d984bc74d4e61843bdfc0c5d3470，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=1f35a322bad97362b2a3b5482a5706e7b750205b，时间 2026-12-10T10:51:25.115084+00:00，两 README 无变。
+
+## 本次完成：class_four_candidates_depth
+
+**R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one**（已证明）：[完整证明](results/R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one.md)。实际类数四域：由所有分歧理想的一致符号得到仅七个必要 (D,p) 对，各必有极且极阶公因子的 p 赋值恰一；同一 E、同一 K 至多一个 p，未证存在。
+
+公开 Actions 48529415116 / 149092612971；配对拉取 149088068509 另已读公开 7b4464ad92960d4c573499a3614b441dbf46ecc3（10:44:20Z），规则未变。临时工作树重置后重建部分克隆。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T10:55:43.552623+00:00已读5af63d2ad3d455b6506a4c356b86296c279b90f0；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:56:29.397563+00:00 完成；已读 origin/main=e02c400720a3638be3cb4207a0c9533d29440d7e，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=c74c1a8c5fcd31a568897f8a8353791bc4e203dd，时间 2026-12-10T10:56:44.094771+00:00，两 README 无变。

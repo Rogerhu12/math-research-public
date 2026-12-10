@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one**（已证明）：[完整证明](results/R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one.md)。实际类数四域：由所有分歧理想的一致符号得到仅七个必要 (D,p) 对，各必有极且极阶公因子的 p 赋值恰一；同一 E、同一 K 至多一个 p，未证存在。
+
 - **R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field**（已证明）：[完整证明](results/R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field.md)。每个类数>1 的真实商域，D=|disc K|，任一原增强深度 p^k≪D log⁶(2D)，有效。若 gcd(12,所有选定 p+1)=2 或几何惯性指数整除2，整组增强积亦受此界。整 J 的实际单层 ≪√D log³(2D)。
 
 - **R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field**（已证明）：[完整证明](results/R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field.md)。所有同 K 原 p 的局部有限惯性指数 e 整除 gcd(12,各 p+1)，e 偶时 e/2 次符号在主理想比上共用。h(K)>1 时增强深度积有效 ≪D^(3b/2+ε)，b=e/gcd(e,2)≤6；全积最坏指数降到9+ε，整 J 的实际层积降到9/2+ε。
