@@ -107,3 +107,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R644 两固定缝近旁的相对行列式障碍](results/R644-relative-determinants-at-two-stationary-departures.md)，该宽度依赖阶数，不单独排除变阶接合。
 
 [R645 四次分裂的两端高阶贴合刚性](results/R645-rigidity-of-two-nearby-resonant-departures-in-the-quartic-splitting.md)，局限于两端高阶贴合、同一四次分裂和足够小的高阶邻域。
+
+[R646 两极原函数与平方根角向族](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)，只排除指定根式，原全角问题仍开。

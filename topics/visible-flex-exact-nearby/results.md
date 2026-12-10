@@ -181,3 +181,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R644 两固定缝近旁的相对行列式障碍](results/R644-relative-determinants-at-two-stationary-departures.md)，固定阶与两组变形值时，任意充分近的本质闭口均不能接两盘，含任意刚体放置。
 
 - **已证明** [R645 四次分裂的两端高阶贴合刚性](results/R645-rigidity-of-two-nearby-resonant-departures-in-the-quartic-splitting.md)，精确差方程全角估计排除R643大阶双盘小量接合，独立放置亦不行。
+
+- **已证明** [R646 两极原函数与平方根角向族](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)，双简单变号的旋转球面上，线性分子共用二次根式分母的三曲率只能旋转对称。

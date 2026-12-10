@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 独立新构造的缺口
 
+[R646](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)排除低次根式的无限谐波第二基本形式，须改用更一般的角依赖。
+
 [R644](results/R644-relative-determinants-at-two-stationary-departures.md)排除固定阶两盘任意近缝接合，须处理不同尺度或另造中段。
 
 [R643](results/R643-two-resonant-circles-on-a-single-closed-reference.md)两缝阶数随间距变，参考与两边至中央的实际变形已成，[R645](results/R645-rigidity-of-two-nearby-resonant-departures-in-the-quartic-splitting.md)已排除该四次分裂的大阶双盘小量接合。须换过渡段或边界型。
