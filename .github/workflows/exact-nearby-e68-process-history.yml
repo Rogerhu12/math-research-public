@@ -62,5 +62,5 @@ jobs:
               visit(json.loads(file.read_bytes()))
           print('inside topic',len(links),'digest checks',len(proven),'remainder',len(links-proven))
           for f in sorted(links-proven):print('additional',f,hashlib.sha256(f.read_bytes()).hexdigest())
-          assert len(proven)>=4
+          assert len(proven)>=39
           PY
