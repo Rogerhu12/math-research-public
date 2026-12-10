@@ -1,0 +1,75 @@
+{
+  "schema": "q151-original-H020-staged-exact-operator-inputs-v1",
+  "case": "recover-H020-original-K12-K36-inputs-with-stage-specific-raw-targets",
+  "entry": [
+    "scripts/recover_H020_original_natural_frame_by_separate_verified_stage_executions_4f20805d.py",
+    "b9c737c0fd267f65c3fd34c18498acb36fbd6f143f64b0b22dda460af9dc9326"
+  ],
+  "source": [
+    "scripts/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.py",
+    "48542cb87e8c183e802b716116b9f1ea13d9474b78fc8a73ca006cb4c8589db8"
+  ],
+  "storage": [
+    "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+    "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
+  ],
+  "observed_controls": [
+    "results/runs/48538077440/extension-1-observe-H020-K12-to-K24-control-columns-and-origin-of-raw-differences/output/observed_H020_original_F15_and_phase_control_columns.json",
+    "90e73c2434927012bac9f0e52a77fa304181188a8b71145a2f5eecc1e6938942"
+  ],
+  "metric_request": [
+    "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+    "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830"
+  ],
+  "measured_natural": [
+    "results/runs/48538204851/extension-1-measure-H020-K12-through-K36-independent-admissible-chart/output/observed_H020_independent_natural_frame.json",
+    "b4b7d44c68c709c56557f761d47f973b5bb512f8e80ad1a4a6661c78890456be"
+  ],
+  "profiles": {
+    "K12": [
+      "current"
+    ],
+    "K16": [
+      "current"
+    ],
+    "phase16": [
+      "avx2_both"
+    ],
+    "bulk20": [
+      "avx2_both"
+    ],
+    "K20": [
+      "current"
+    ],
+    "bulk24": [
+      "avx2_both"
+    ],
+    "K24": [
+      "current"
+    ],
+    "K28": [
+      "current",
+      "avx2_both"
+    ],
+    "K32": [
+      "current",
+      "avx2_both"
+    ],
+    "K36": [
+      "current",
+      "avx2_both"
+    ]
+  },
+  "order": [
+    "K12",
+    "K16",
+    "phase16",
+    "bulk20",
+    "K20",
+    "bulk24",
+    "K24",
+    "K28",
+    "K32",
+    "K36"
+  ]
+}

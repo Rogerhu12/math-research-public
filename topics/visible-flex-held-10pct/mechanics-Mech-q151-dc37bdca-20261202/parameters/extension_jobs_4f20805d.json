@@ -1,19 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 655,
+  "batch": 657,
   "jobs": [
     {
-      "name": "read-H060-original-paired-lane-159-872-after-638a",
-      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+      "name": "recover-H020-original-K12-K36-inputs-with-stage-specific-raw-targets",
+      "script": "recover_H020_original_natural_frame_by_separate_verified_stage_executions_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H060_F51_original_material_lane_159_872_after_638a_4f20805d.json",
+        "{task}/parameters/recover_H020_original_natural_frame_by_separate_verified_stage_executions_4f20805d.json",
         "--plan-sha256",
-        "cb27f14123f33a5e442bef06a16c32e1798813a24dbd56fa8f312f9dd1ca5403",
-        "--out",
-        "{out}",
+        "b6c3a4ec713f604878263040b64134288c7fb2a3ca66ec3c58cac2ab4eb09622",
+        "--cache",
+        "{cache}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

@@ -1,0 +1,16 @@
+{
+  "name": "recover-H020-original-K12-K36-inputs-with-stage-specific-raw-targets",
+  "script": "recover_H020_original_natural_frame_by_separate_verified_stage_executions_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/recover_H020_original_natural_frame_by_separate_verified_stage_executions_4f20805d.json",
+    "--plan-sha256",
+    "b6c3a4ec713f604878263040b64134288c7fb2a3ca66ec3c58cac2ab4eb09622",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
