@@ -117,3 +117,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.427.** [An adjoint unit on the diagonal and the mean denominator threshold](results/R57-four-hundred-twenty-seventh-supplement-a-diagonal-ordinary-unit-and-the-mean-denominator-threshold.md). An adjoint unit removes the factorial. A second moment isolates two thresholds for the mean logarithmic denominator on fixed progressions.
 
 - **R57.428.** [Four rational projective coordinates for the diagonal centers](results/R57-four-hundred-twenty-eighth-supplement-four-rational-projective-coordinates-for-the-diagonal-centers.md). Common Hamilton toric vectors give rational projective coordinates. Two are units on matching primes; the original one has exactly half the full BK length.
+
+- **R57.429.** [Prescribing numerator and denominator at the minimal simultaneous half-period](results/R57-four-hundred-twenty-ninth-supplement-prescribing-either-side-of-a-rational-quotient-at-the-minimal-half-period.md). At the minimal half-period, four Chebotarev sets prescribe the full ordinary groups in different coordinates of a single rational point.

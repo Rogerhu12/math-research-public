@@ -44,6 +44,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-twenty-eighth-supplement-four-rational-projective-coordinates-for-the-diagonal-centers.md)：四个对角中心值之间的比都是有理平方。普通匹配处 1、73 两个本原坐标为单位，137 处赋值为两原群所在四维 BK 长度之半。10001 的地面值为零，不当单位。
 
+## R429：在最小半周期同时指定有理比值的分子和分母
+
+[全证](results/R57-four-hundred-twenty-ninth-supplement-prescribing-either-side-of-a-rational-quotient-at-the-minimal-half-period.md)：权重步长降到 40。四种各密度 1/5120 的普通素数，可任取有限批及精度，由同一最小半周期实现全部亏格坐标置换，保持两原全长；加倍消去置换。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -52,6 +56,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：检查 Kummer 类群作用在半周期处是否同时交换四标签，并给出分子分母的相反约束。
+下一步：对角固定椭圆核的非平行系数表示；比较首次半周期的四个与八个强制因子。
 
-最近读点：f0a7be14df1e8ef270336717ce0b50eb521ec8b0
+最近读点：d14cf5e55622c35342db0a988de9677c532cbfeb
