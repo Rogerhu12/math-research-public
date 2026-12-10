@@ -1,4 +1,4 @@
-name: Move the actual initial macro cap in its old convex hull and co-rotate a shared physical displacement throughout the movie
+name: Register the complete physical macro cap against its actual initial metric using two positive disk shears
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_new_convex_hull_initial_metric_to_the_actual_complete_macro_cap_by_two_positive_time_dependent_disk_shears.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_initial_cap_inside_its_original_convex_hull_and_corotate_the_same_integrable_displacement_through_the_entire_movie.py
             /topics/visible-flex-new-mechanism/scripts/r940_freeze_one_quintic_fourier_position_over_the_complete_attained_cap_movie_and_change_its_actual_spatial_control_net.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py
@@ -315,15 +316,23 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16413712365/zip" > attained-single-position-network.zip
           echo "d32021e630ef03ddb9e8ddc26c991f9414df68484259083936807f1fa79110c2  attained-single-position-network.zip" | sha256sum --check
           python -m zipfile -e attained-single-position-network.zip auxiliary
-      - name: Fit the two affine finite relative spectral windows and reprice the newly induced initial cap metric
+      - name: Restore verified complete-initial-metric-convex-cap input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16415061169/zip" > complete-initial-metric-convex-cap.zip
+          echo "b076d8db90f12ceb27387b0830461ae88b7683974b90872a0026c482fa1d2bde  complete-initial-metric-convex-cap.zip" | sha256sum --check
+          python -m zipfile -e complete-initial-metric-convex-cap.zip auxiliary
+      - name: Select the physical source on one identical station bank and fit a positive material disk using the actual initial metric
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_move_the_actual_initial_cap_inside_its_original_convex_hull_and_corotate_the_same_integrable_displacement_through_the_entire_movie.py
-          python r940_move_the_actual_initial_cap_inside_its_original_convex_hull_and_corotate_the_same_integrable_displacement_through_the_entire_movie.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_register_the_new_convex_hull_initial_metric_to_the_actual_complete_macro_cap_by_two_positive_time_dependent_disk_shears.py
+          python r940_register_the_new_convex_hull_initial_metric_to_the_actual_complete_macro_cap_by_two_positive_time_dependent_disk_shears.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: convex-hull-initial-metric-and-corotated-terminal-waist-macro-movie-${{ github.run_id }}
+          name: positive-material-disk-map-and-actual-initial-metric-on-the-complete-macro-cap-${{ github.run_id }}
           path: responses/
           retention-days: 30

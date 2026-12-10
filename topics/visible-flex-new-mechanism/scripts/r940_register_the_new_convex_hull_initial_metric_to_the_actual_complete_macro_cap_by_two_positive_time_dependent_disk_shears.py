@@ -156,7 +156,28 @@ def main(root,aux,out):
     W,rim,table,phi=read_state(root,aux)
     f,=aux.rglob('convex-hull-physical-initial-cap-and-corotated-full-movie-on-its-own-new-tensor.json')
     last=json.loads(f.read_text());hull=np.asarray(last['coeff']);rule=last['rule']
-    target=InitialMetric(W,hull);target.setup()
+    # The earlier two physical changes introduced a new initial metric. Compare them with the untouched
+    # initial surface on exactly the independently sampled native coordinates before selecting the input.
+    from r940_move_the_actual_initial_cap_inside_its_original_convex_hull_and_corotate_the_same_integrable_displacement_through_the_entire_movie import cost
+    yy=np.unique(np.r_[0.,.006,.032,.26,.41,.527,.72,.874,.94,.973,.982,.9999996,(np.arange(63)+.389)/63])
+    measure=Worlds(W,rim,table,phi,yy,197);tt=np.unique(np.r_[np.linspace(0.,1.,25),table['time']])
+    identity=([0.,0.,1.],0.);zero=np.zeros_like(hull)
+    old=cost(measure,zero,identity,tt,True)
+    rr=last['independent'];ng=max(q['gram'] for q in rr);nk=max(q['focal'] for q in rr)
+    new=ng+3*max(0.,nk-.994)+2*max(0.,-min(q['mirror'] for q in rr))+2*max(0.,max(q['ordinary'] for q in rr)-1.,1.-min(q['opposite'] for q in rr))
+    chosen='convex';side=[list(old[:3]),[new,ng,nk]]
+    if old[0]<=new:chosen='original';hull=zero;rule=identity
+    print('BOTH PHYSICAL PARENTS ON THE IDENTICAL INDEPENDENT STATIONS',side,chosen,flush=True)
+    del measure;phi.cache.clear()
+    yprobe=np.unique(np.r_[table['y'],.981,.982,.983,.987,.99,.995,.999,.9997]);yprobe=yprobe[(yprobe<1)&(yprobe>=0)]
+    probe=Worlds(W,rim,table,phi,yprobe,51);probe.set(hull,rule);z=probe.a+probe.du
+    n=np.cross(z[:,1],z[:,2]);n/=np.linalg.norm(n,axis=1)[:,None]
+    knor=(pdot(n,z[:,5])/pdot(z[:,2],z[:,2])).reshape(len(yprobe),-1)
+    cap=z[probe.xy>=.982,0];cap=cap-cap.mean(axis=0);_,_,axes=np.linalg.svd(cap,full_matrices=False)
+    polar=dict(plane_residual=float(abs(cap@axes[-1]).max()),latitude_normal_curvature_extrema=[
+        [float(y),float(a.min()),float(a.max())] for y,a in zip(yprobe,knor)])
+    print('ACTUAL POLAR PATCH AND LATITUDE NORMAL CURVATURE AT ALL TABLE INTERFACES',polar,flush=True)
+    del probe;phi.cache.clear();target=InitialMetric(W,hull);target.setup()
     def grid(n,m,s):
         ys=np.unique(np.r_[0.,.006,.034,.25,.417,.628,.876,.951,.970,.982,.9999996,(np.arange(n)+s)/n])
         return Grid(W,rim,table,phi,hull,rule,target,ys,m)
@@ -165,7 +186,7 @@ def main(root,aux,out):
     audit=check(B);print('MATERIAL DIFFERENTIAL AND DIRECT INITIAL METRIC COMPARISON',audit,flush=True)
     obj,rows=scan(H,ts,c);truth,exact=scan(B,TIMES,c,True)
     out.mkdir(exist_ok=True);file=out/'positive-relative-two-shear-disk-maps-for-the-actual-released-initial-metric.json'
-    rec=dict(hull_nonzero=bool(np.any(hull)),world_rule=rule,initial_exact=exact,baseline_held=rows,checks=audit,
+    rec=dict(hull_nonzero=bool(np.any(hull)),world_rule=rule,chosen=chosen,same_mesh_parents=side,polar=polar,initial_exact=exact,baseline_held=rows,checks=audit,
              time=TIMES.tolist(),coeff=c.tolist(),steps=[],trials=[])
     def save():file.write_text(json.dumps(rec))
     save();print('ACTUAL INDUCED INITIAL CAP METRIC AND IDENTITY MATERIAL MAP',obj,truth,exact[-1],flush=True)
