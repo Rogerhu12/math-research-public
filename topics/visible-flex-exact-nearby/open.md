@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两真实翼的整经线与任意小面积例外集](results/R634-ellipticity-on-all-meridians-and-outside-arbitrarily-small-physical-area.md)缺例外区域导数控制，不能据此断言旋度消失。
+
 [两完整正翼全角正性与整纬对称插值](results/R634-positive-angular-curvature-over-the-entire-actual-gauss-fillings.md)全盘尚余两条有共同标量源的 Codazzi 误差。
 
 [两真折缝的法向高度各恰有六个横穿](results/R634-exactly-six-normal-height-crossings-at-either-physical-turn.md)边界变号需传到整盘极点及全迹控制。

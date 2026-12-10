@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：f14225c688d2a2165b6dcd6c4775ab57e00deabc。
+最近读规：6618a53fbb6081a58911531f0fe56ff93769e59a。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -56,3 +56,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两真折缝的法向高度各恰有六个横穿](results/R634-exactly-six-normal-height-crossings-at-either-physical-turn.md)，原闭角体每扇区唯一过零，南北可能过零元有向导数>.34756/.15110，正领仍横穿。
 
 - **已证明** [R634 两完整正翼全角正性与整纬对称插值](results/R634-positive-angular-curvature-over-the-entire-actual-gauss-fillings.md)，两肩角项分别>.18/.12，任意有限整纬可同时对称，每一纬空间周期已闭。
+
+- **已证明** [R634 两真实翼的整经线与任意小面积例外集](results/R634-ellipticity-on-all-meridians-and-outside-arbitrarily-small-physical-area.md)，能在所有镜线邻域保正并插入有限真实开片，对称部分失正的面积任意小。
