@@ -157,3 +157,5 @@ UTA/M/WRTA及free-Airy首删、正预算Taylor、单根首符号共六份重复�
 - [R634移动实场、双足与锁相](results/R634-moving-material-output-and-the-two-true-foot-equations.md)：固定G每步用DG+L_hG；任点中央det=KW，角损只收上轮残差和系数。sup全体二阶<1918000，双真足相差均值即原phase；零均逆≤5.201/δ²。指定场邻域闭零κ仍必消。尚缺移动全逆与实际全残差。 Wiener体二阶<321100000；角宽逐层缩64的完整二次检验与固定Gevrey7半径见证。供盘仍须固定宽。
 
 九组实跑48519099628/job149056831197，art16390919589 ZIP SHA256 6603442bd195afe0f1f3c2df876b351001f53e2de94e44a86028162815743e03，两分割名单及有向臂哈希与证明一致。低帽48519102790/job149056836533，art16390438065 ZIP SHA256 6308152feea9d84a5598ee92ccb4003ffa591c1ffc2039609ef6eb74283bd7a2，18双向原形输出 SHA256 1913aa4ed86afb0b63304a3d7acb2c3813f7097351fa629c1eae2c4d680e297f。程序参数见2f0c2ba4两workflow；各pull见台账。
+
+- [R634同锁宽标签](results/R634-the-actual-inverse-labels-and-physical-arms-from-30000.md)：原北目标导数沿虚高积分，逐格原物理域不增，真逆共同宽.00141。30000起南北双臂≤1.186785/71.104544；低段压缩≤1/548时可合法再去两向，尚需接全矩阵。
