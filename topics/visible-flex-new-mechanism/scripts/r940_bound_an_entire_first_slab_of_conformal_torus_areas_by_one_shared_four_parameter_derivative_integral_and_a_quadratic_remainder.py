@@ -8,18 +8,19 @@ from endpoint_conformal_proof import DEN
 
 CPP=r'''
 V origin,b_range;
-I local_norm(const V& v){return root(length_sq(v));}
+I local_norm(const V& v){I w=length_sq(v);return I(0,out(0,sqrt(max(0.0,w.h))).h);}
 I h_range, term[7];
 V full_hull(const P&q){V b=q[0][0];for(const auto&row:q)for(const auto&x:row)cover(b,x);return b;}
 void accumulate_jet(const P&X,const P&D,int depth){
-    if(depth<8){
-        P a,b,c,d;divideP(X,a,b,depth%2);divideP(D,c,d,depth%2);
-        accumulate_jet(a,c,depth+1);accumulate_jet(b,d,depth+1);return;
-    }
+    auto subdivide=[&](){P a,b,c,d;divideP(X,a,b,depth%2);divideP(D,c,d,depth%2);
+        accumulate_jet(a,c,depth+1);accumulate_jet(b,d,depth+1);};
+    if(depth<8){subdivide();return;}
     auto v=jets(X),e=jets(D);V x0=full_hull(X),dx=full_hull(D),x=addv(x0,scalev(h_range,dx));
     V J0=cross3(v[0],v[1]),J1=addv(cross3(v[0],e[1]),cross3(e[0],v[1])),J2=cross3(e[0],e[1]);
     V J=addv(J0,addv(scalev(h_range,J1),scalev(sq(h_range),J2)));
-    I a0=root(length_sq(J0)),aj=root(length_sq(J));
+    I q0=length_sq(J0),qj=length_sq(J);
+    if(q0.l<=0||qj.l<=0){if(depth<16){subdivide();return;}throw runtime_error("true Jacobian not separated on area subcell");}
+    I a0=root(q0),aj=root(qj);
     I w0=1-2*dot3(origin,x0)+length_sq(origin)*length_sq(x0);
     I w=1-2*dot3(b_range,x)+length_sq(b_range)*length_sq(x);
     if(!(aj.l>0&&a0.l>0&&w.l>.1&&w0.l>.1))throw runtime_error("rank or pole in area-jet domain");

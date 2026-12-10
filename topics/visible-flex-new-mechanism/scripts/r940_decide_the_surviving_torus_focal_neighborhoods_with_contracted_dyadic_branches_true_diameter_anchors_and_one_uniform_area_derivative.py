@@ -9,6 +9,7 @@ from flint import arb,ctx
 from scipy.optimize import minimize
 from actual_focal_samples import approx,box_value,sample,SH,at,fr,exact_parameter,param_numeric
 from material_area_jet import area_jet,fraction
+from adaptive_raw_diameter import refine
 from finish_only_full_joint_focal_remainder import actual
 from physical_clock_coupled_curvature_replay import DRIVER
 from telescoped_second_curvature_slab import segment_box
@@ -101,6 +102,7 @@ def main():
     last=json.loads((p/'continuous_selected_real_period_informed_full_step_focal_and_chord_remainders_covered_with_their_immediate_physical_gauge.json').read_text())
     cap=arb(last['raw_diameter_cap']).upper();floor,feet=get_diameter(K,maps,proof)
     if not floor<cap:raise ArithmeticError('diameter certificate order')
+    cap,diameter_counts=refine(K,maps,cap,floor,o)
     root={(int(d),int(i)):int(n) for d,i,n,*_ in initial['times']}
     entries=[];data=[];previous=[]
     for i,box in zip(ix,cover):
@@ -145,7 +147,7 @@ def main():
             point.append(dict(time=t,coordinates=raw['coordinates'],direction=raw['ray'],directed_lower=str(value)))
         if max(arb(v['directed_lower']) for v in point)>1 or len(used)>=12:break
     best=max(point,key=lambda v:float(arb(v['directed_lower']).mid()))
-    start=dict(previous=48468659158,ancestors=2050039,rectangles=len(r),bins=len(ix),true_initial_raw_diameter_lower=str(floor),diameter_pair=feet,upper=str(cap),area_jet=list(map(str,der)),point=best)
+    start=dict(previous=48468659158,ancestors=2050039,rectangles=len(r),bins=len(ix),true_initial_raw_diameter_lower=str(floor),diameter_pair=feet,diameter_counts=diameter_counts,upper=str(cap),area_jet=list(map(str,der)),point=best)
     report(o,'focused_true_initial_area_curvature_and_diameter_payments_of_the_full_torus_step.json',start)
     print('selected actual focal direction after the shared area derivative and new diameter lower',best,flush=True)
     if arb(best['directed_lower'])>1:return
