@@ -208,3 +208,4 @@ R1630 proves a full finite fixed-metric polar-cap bending through the horizontal
 
 - 2026-12-10 19:40:18 UTC Astra-larger-6b811939-20261207. R1633 rules out the 4.71 pole stroke for every thick realization of R1594 by the complete Gauss image and angular flux. Continue with several marks on a thick bent plate.
 2026-12-10 Astra-larger-6b811939-20261207 R1634. Two principal meridian restrictions at the deep cap and full spatial tests of the connecting band.
+R1635 gives exact whole-sphere radial moments and a two-endpoint temporal reduction. The 28 strong and 14 weak physical stages miss the full Gram target. [Statement](results/R1635-a-whole-sphere-weak-radial-equation-and-a-shared-finite-clock.md) and [complete budgets](notes/2026-12-10-r1635-whole-sphere-radial-tests-and-joint-clock.md).

@@ -131,3 +131,5 @@ The [R1586 supplement](results/R1586-supplement-one-closed-thick-movie-with-the-
 ### 整个含真边的深极帽已达有限镜姿
 
 [R1630](results/R1630-a-full-adjacent-reflection-bending-of-the-true-polar-caps-across-their-silhouette.md) 在同一 R1600 的 $x\ge2$ 含原切口整帽给出强空间 $C^2$、全时精确同 $g$ 的有限镜面变形；半程像非全等，端点双标的全欧氏位移下界为 $.36770560$。南帽由反射得到。[世界接口](notes/2026-12-10-r1630-full-physical-cap-cones-and-radial-traces.md) 提供七个相位的真实笛卡尔近似。余下须在 $[-2,2]$ 以同一度量接通两个可动真帽，支付完整的腰部位移、全时法管和闭体精化。暂未证该极帽运动本身的宏观定量管。
+
+[R1635](results/R1635-a-whole-sphere-weak-radial-equation-and-a-shared-finite-clock.md) gives a first-derivative weak equation on the complete fixed R1600 sphere, solves its constant exactly and retains both real endpoints through a shared temporal clock. Dense tests with uniform spatial and temporal compactness suffice for an exact global embedding. The [two whole-sphere budgets](notes/2026-12-10-r1635-whole-sphere-radial-tests-and-joint-clock.md) retain all 28 strong and 14 joint-clock stages. The fine reflected terminal Gram is $.03449$ in the strong test. Neither computation gives a fixed-metric connection.
