@@ -35,3 +35,21 @@ The length test uses the largest 916 edge upper bounds on the entire initial pix
 For the actual endpoint pair, the initial 916 mask edges have total length below $73.510573$ before the normal support and below $113.328800$ after a regular support with $\|\nabla_{S^2}^2h+hI\|\le .13$. The raw initial diameter lies strictly between $2.58503851148$ and $2.58641502817$. Take candidate reach at least $.24$ at both ends and restrict to supports preserving their respective Gauss maps. This reach restriction follows from the required tube ratio for the odd supports with the unchanged initial diameter. The upper estimate on initial area is $468.312918$. With $s=9/65536$ the boundary strip has area below $.098004470$. After subtracting its contribution, the measured curvature and ball comparison retains a margin above $.7488821932$. The coefficient of the relative tensor error is below $1.191945\,10^{12}$. With any common positive tensor and any two material registrations, the error is therefore strictly greater than $6.28285\,10^{-13}$. This numerical lower bound excludes refinement to zero on this bounded support class. The one-ppm threshold is larger.
 
 The directed perimeter and final scalar comparison are preserved in run 48562023209, artifact 16413880421, SHA-256 `1ff7830440325faa09b5e7d951472c9d9f6af4cb38e9c429d6814212c48db015`.
+
+
+## How much affine anisotropy can remove the endpoint mass separation
+
+For a compact embedded oriented surface in $\mathbb R^3$ with outward Gauss map $N$, let $\mu=N_\#(K_+dA)$. For almost every $v\in S^2$ the height $v\cdot F$ attains its maximum at a point with outward normal $v$. At a regular value of the Gauss map, that maximum has both principal curvatures of the same sign. The area formula gives $\mu=d\omega+\mu_{\rm exc}$ with $\mu_{\rm exc}\ge0$, where $d\omega$ is round area. Only this excess mass can be redistributed relative to the uniform spherical covering.
+
+For an invertible ambient linear map $L$ of condition number $\kappa=\sigma_{\max}/\sigma_{\min}$ the spherical Jacobian of the normalized inverse-transpose map lies between $\kappa^{-2}$ and $\kappa^2$. In fact the endpoint values are $\sigma_{\min}^3/|\det L|$ and $\sigma_{\max}^3/|\det L|$. The image of the uniform measure under this map need not be uniform, but its Jacobian integrates to $4\pi$. The positive Gauss mass $P_L$ on the transformed surface therefore satisfies
+$$
+\kappa^{-2}(P-4\pi)\ \le\ P_L-4\pi\ \le\ \kappa^2(P-4\pi).
+$$
+A regular material Gauss-support change or a regular signed parallel preserving the normal leaves the entire measure $\mu$ available to this calculation. Changing the normal by a different spatially varying operation requires its own measure.
+
+Use the two numerical endpoints above. For the transformed initial and terminal positive masses to agree, their affine condition numbers must satisfy
+$$
+(\kappa_0\kappa_1)^2\ \ge\
+\frac{20.90977081370302-4\pi}{18.45846389731044-4\pi}>1.4160325.
+$$
+The last rational comparison uses $\pi>3.14159$ and monotonicity of the ratio. Thus $\kappa_0\kappa_1>1.1899716$ and at least one condition number exceeds $1.0908582$. An affine change of the terminal surface alone needs condition number greater than $1.1899716$. This is a necessary amount of affine deformation for exact common first forms on these two specific endpoints under arbitrary material registration. The conclusion uses their given directed positive masses, and supplies no new one-ppm lower bound. A regular support after the affine change also preserves its transformed positive mass.
