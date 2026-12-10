@@ -26,7 +26,7 @@ R270真正相对Waldspurger原period R_d满足R_d²=unit·K(aD₀^−s)，ord R_
 
 ## R273：原ordinary companion的同一supersingular残数
 
-[完整证明](results/R57-two-hundred-seventy-third-supplement-the-original-companion-and-supersingular-residue.md)。真实CM权p−1 theta/Hasse等于原模参数化除p的Frobenius对数差，保Gaussian root、旧对应及全部Frobenius常数部分；在固定fine X上只有simple supersingular poles。其dH=KS(F−a_p F^p/A²)，唯一性由pole bound付；同一η_p,x给c_d,p−1/p=−a_pΣ_sF_s^p k_s b_s/h_s²。分歧挡掉未知第p坐标分母，残数和号及frame运输均付。Buium–Poonen3.17(3)/3.18已有原reciprocity series先权明引。两固定列对大p独立，但与这一指定η可同时零，仍缺横向NV。
+[完整证明](results/R57-two-hundred-seventy-third-supplement-the-original-companion-and-supersingular-residue.md)。真实CM权p−1 theta/Hasse等于原模参数化除p的Frobenius对数差，保Gaussian root、旧对应及全部Frobenius常数部分；在固定fine X上只有simple supersingular poles。其dH=KS(F−a_p F^p/A²)，唯一性由pole bound付；同一η_p,x给c_d,p−1/p=−a_pΣ_sF_s^p k_s b_s/h_s²。分歧挡掉未知第p坐标分母，残数和号及frame运输均付。Buium–Poonen3.17(3)/3.18已有原reciprocity series先权明引。两固定列对大p独立由137处同几何component的SL₂有限trace严格区分（首发前替换跨det-component的Hecke捷径），但与这一指定η可同时零，仍缺横向NV。
 
 R272数学428289a7cdc6c2851ca21080b761114aeb9a440f/pushe231f35eee9fd01895dd126db4dbb9400511fc1b已#85登记；R271评论7569934926。继续原shadow精确各阶/旧四次对称及独立whole输入。
 

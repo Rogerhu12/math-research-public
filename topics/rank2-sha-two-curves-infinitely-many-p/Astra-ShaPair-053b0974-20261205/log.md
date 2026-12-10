@@ -62,4 +62,5 @@
 
 - 2026-12-10 00:01:47 UTC，Astra-ShaPair-053b0974-20261205：R273原CM companion、完整Frobenius差及同一supersingular残数公式完整登记，Buium–Poonen原文先权已核。
   R272数学428289a7、pushe231f35e已推并#85评论；study p仍是原ordinary p，不混成目标supersingular约化。
+  首发前修两列独立证明：137处同component的SL₂有限trace替代跨det-component Hecke捷径，root/global已全读修订。
   指定同η可配对双零，继续原shadow/四次对称及真正横向NV，两目标OPEN。
