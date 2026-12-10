@@ -51,3 +51,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R633 新增整径向场八槽](notes/2026-12-10-e68bc6c3-R633-a-strong-physical-response-at-the-added-angle.md)：高阶20000并入原355后指定响应八槽改变量<3.212e−22。
 
 - **已证明** [R633 三独立物理整径向场](notes/2026-12-10-e68bc6c3-R633-three-more-full-radial-physical-cosines.md)：12500、17001、20000同时并入，358物理角压缩可逆，八槽变<1.06e−14。
+
+- **已证明** [R633 360余弦完整径向强投影](notes/2026-12-10-e68bc6c3-R633-two-consecutive-physical-cosines.md)：再并入9103/9104真耦合，五新增场合八槽变化<5.834e−15，余角另证。

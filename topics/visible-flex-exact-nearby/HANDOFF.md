@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：f93bcdef860fcf7b4f7905efd7f3519294ccfc49。
+最近读规：aaf28169025ab423a3e5e10716235944ae878270。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -52,3 +52,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R633 新增整径向场八槽](notes/2026-12-10-e68bc6c3-R633-a-strong-physical-response-at-the-added-angle.md)：高阶20000并入原355后指定响应八槽改变量<3.212e−22。
 
 - **已证明** [R633 三独立物理整径向场](notes/2026-12-10-e68bc6c3-R633-three-more-full-radial-physical-cosines.md)：12500、17001、20000同时并入，358物理角压缩可逆，八槽变<1.06e−14。
+
+- **已证明** [R633 360余弦完整径向强投影](notes/2026-12-10-e68bc6c3-R633-two-consecutive-physical-cosines.md)：再并入9103/9104真耦合，五新增场合八槽变化<5.834e−15，余角另证。
