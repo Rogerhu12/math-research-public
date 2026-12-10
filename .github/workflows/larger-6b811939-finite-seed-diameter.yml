@@ -1,7 +1,7 @@
-name: Certify the fixed finite S4 initial support-cloud diameter
+name: Certify the selected symmetric S4 physical support cloud
 on:
   push:
-    branches: [larger-root-finite-seed-diameter-20261210]
+    branches: [larger-root-selected-sym-diameter-20261210]
     paths:
       - .github/workflows/larger-6b811939-finite-seed-diameter.yml
 permissions:
@@ -53,10 +53,11 @@ jobs:
           mkdir -p "$RUNNER_TEMP/root-seed-diameter"
           git fetch --quiet --filter=blob:none --depth=1 origin "${{ github.sha }}"
           git show "${{ github.sha }}:topics/visible-flex-larger-amplitude/scripts/r1545/quarter_screw_finite_seed_diameter.py" > "$RUNNER_TEMP/root-seed-diameter/quarter_screw_finite_seed_diameter.py"
+          git show "${{ github.sha }}:topics/visible-flex-larger-amplitude/scripts/r1545/quarter_screw_selected_symmetric_diameter.py" > "$RUNNER_TEMP/root-seed-diameter/quarter_screw_selected_symmetric_diameter.py"
           cd "$RUNNER_TEMP/root-seed-diameter"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          source=[('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('2c842a911f5ead700550bec1d80b5b7e97f68050',7519),('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990)]
+          source=[('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990)]
           for oid,size in source:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
@@ -78,13 +79,12 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/root-seed-diameter"
           mkdir -p runtime
-          python quarter_screw_finite_seed_diameter.py | tee runtime/original-finite-cloud-scalars.log
-          sha256sum runtime/original-finite-cloud-scalars.log
+          python quarter_screw_selected_symmetric_diameter.py | tee runtime/original-selected-symmetric-scalars.log
+          sha256sum runtime/original-selected-symmetric-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: root-finite-seed-diameter-${{ github.run_id }}
+          name: root-selected-symmetric-diameter-${{ github.run_id }}
           path: ${{ runner.temp }}/root-seed-diameter/runtime/
           if-no-files-found: warn
           retention-days: 30
-
