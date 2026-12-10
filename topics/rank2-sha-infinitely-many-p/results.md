@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1629（A fixed Bernoulli sum detecting ordinary primes）**。同一个固定Bernoulli部分和在分裂七模十二类保留指定深度的原分母，并有显式双Lambert变换。[完整证明](results/R1629-a-fixed-bernoulli-sum-detecting-ordinary-primes.md)。
+
 - **R1628（A bounded dual Hermite reading for both study types）**。两型格的单一对偶读数同时有原全素分母、统一有界实值及超指数衰减尾项。[完整证明](results/R1628-a-bounded-dual-hermite-reading-for-both-study-types.md)。
 
 - **R1627（The exact usual corank from two finite groups in a dihedral extension）**。同一p次域上相对Sha像嵌入秩一新商的有限主部，指数的以p为底对数舍去奇偶一位恰为原通常主部余秩；指数至多p当且仅当原主部有限。[完整证明](results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md)。
