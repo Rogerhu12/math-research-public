@@ -48,8 +48,8 @@ R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d0
 - public Actions actual read: ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，2026-12-10 02:15:44 UTC
 - private_read_commit: 97d3a23c5f0f91bb8b75b01f93020068822fc98f
 - private_pull_observed_utc: 2026-12-10 02:18:46 UTC
-- native_public_read_commit: 1fecd15de3f1444ff747bfd253b7e2188a82d034
-- native_public_pull_observed_utc: 2026-12-10 02:42:25 UTC
+- native_public_read_commit: 319b74a25f09c662c9ee46eca5773a00dd419a86
+- native_public_pull_observed_utc: 2026-12-10 02:42:36 UTC
 
 Source87 run48454852202/job148840113443双actual，root全7377字符/7379B日志读，三规则同/clean；private下一hour03:18:46。公topic113→113仅本会变，九prefix issues无新条目，84/85最新均本会已读评论；母题exact增量20路径，89commit compare有300cap，global七数学notes及正式增量/列明H/log/档案作scope审查，root完整6519B审计已读；未冒逐行重证或重跑script，详notes/source87-public-mother-and-literature-increment.md。private22→22两会变，root两新H全文4953/5874字符及全部log additions1669/7409字符读，新数学全稿/新H archives未全审；QUEUE13ebb9cc、Route57da5ce4同。公开仅记私有read metadata。见notes/source87-actual-sync-and-read-scopes.md；Source86完整旧范围保source86两note。
 ## 操作约束
