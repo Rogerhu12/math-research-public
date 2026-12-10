@@ -1,0 +1,54 @@
+name: Compare the whole polar distance with a fixed-curvature scalar barrier
+on:
+  push:
+    branches: [sp-registered-endpoint-physical-transport-20261209]
+    paths:
+      - .github/workflows/sp-polar-chord-comparison.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar_chord:
+    runs-on: ubuntu-latest
+    timeout-minutes: 320
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Pull main and read all current governing instructions
+        run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=1c6fe832825e42c18a717c7c261dc273bbbbeeef
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
+          for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
+            git diff "$base" HEAD -- "$p"
+            cat "$p" >/dev/null
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bound every slab of the exact metric
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/polar_chord_envelope.py" > polar_chord_envelope.py
+          test "$(git hash-object polar_chord_envelope.py)" = e3ae537a2273547925abd5efa949b9e9bc8d2568
+          python -m pip install --only-binary=:all: python-flint==0.8.0
+          python polar_chord_envelope.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sp-fixed-metric-polar-distance-bounds
+          path: ${{ runner.temp }}/polar_chord_native
+          if-no-files-found: error
