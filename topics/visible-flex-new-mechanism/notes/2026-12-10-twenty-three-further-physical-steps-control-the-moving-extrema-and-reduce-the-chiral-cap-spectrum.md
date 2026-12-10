@@ -29,14 +29,14 @@ The actual derivative checks are 7.433e-9 for the full metric, 1.942e-9 for phys
 
 Final member **actual-final-dense-physical-spectral-cap.npz**, 3,684 bytes:
 `2e7b42d1f840cd83f41448782c699876dcb2958ec6c8fe678da4f4bd5d694534`.
-It is also `dense-accepted-0074.npz`. The two retained-contact members are
-`retained-extrema-173-1090.npz` and `retained-extrema-257-1438.npz`.
-Each records its actual last-priced coefficients and original parent, so the next run can check that it belongs to this same returned world. The unchanged artifact ZIP pins these members even before separate member digests are printed by the restorer.
+It is also `dense-accepted-0074.npz`. Restoration exposed an output-name collision: the independent scan was passed the working-grid configuration and overwrote `retained-extrema-173-1090.npz`. Thus the working bank's 11,255 addresses were counted during the run but were **not persisted**; no `retained-extrema-257-1438.npz` exists. The surviving file contains the independent bank's actual 109 addresses, 4,459 bytes, SHA-256 `a62a50500c0a77a37b45bc4bad6000986e807d5f801448b7efc56d011df79138`. Its last-priced coefficients and original parent are checked against the actual returned state. The artifact also preserves `whole-dense-physical-contact-exchange.json`, including the actual worst focal address from every saved trial. The continuation restores only these real saved addresses and trial maxima. Subsequent work and independent banks use their own grid identity in their filenames.
+
+The first attempted nested run **48452080447/J148830580515** failed while restoring the nonexistent second contact member and executed **zero scientific continuation**. Source **b1e8281c0cca5328a1dca38f537a70626bd4efc7** corrects restoration and output naming, preserving the actual 2e7b42d1 surface and all 23 accepted steps. This paragraph supersedes the earlier persistence claim, including its historical HANDOFF copy.
 
 Native run **48442688105**, job **148798221730**, trigger `e8a6e6756c419453e527f7168456bda671c3770a`; configuration blob `e98a3593e95a80d16129cb7a73e7035f147844f2`. Wall time **2929.070652889 seconds**.
 Artifact **16356062153**, 424,913 bytes, ZIP SHA-256
 `2c2ce22f0da0fbd09e250c5dfcaca0271ff7b566948dabce74457c9cc452aba4`.
-All actual candidates, progress and contact addresses remain in native output, not in git.
+All actual candidates, progress, the surviving independent addresses and the recorded trial maxima remain in native output, not in git. The overwritten working address list is not claimed as a saved input.
 
 ## Admissible construction budget for the next actual field
 

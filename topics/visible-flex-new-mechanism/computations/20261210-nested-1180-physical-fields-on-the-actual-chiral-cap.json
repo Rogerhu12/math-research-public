@@ -346,9 +346,11 @@
   "known_focal_addresses": [],
   "new_radial_count": 23,
   "inherited_contact_members": [
-    "retained-extrema-173-1090.npz",
-    "retained-extrema-257-1438.npz"
+    "retained-extrema-173-1090.npz"
   ],
   "inherited_contact_source_parent": "5e97f8534cd26f750818ee164c2105050030f6a552c9f38f19b7664fcb478f61",
-  "budget_basis": "Fixed nominal waist half-chord > .8591146804, D0 <= 2.86, rho=.286; finite 6047883f core and new cap must be repriced and separately certified."
+  "budget_basis": "Fixed nominal waist half-chord > .8591146804, D0 <= 2.86, rho=.286; finite 6047883f core and new cap must be repriced and separately certified.",
+  "inherited_actual_contact_count": 109,
+  "inherited_report_member": "whole-dense-physical-contact-exchange.json",
+  "contact_restore_scope": "The old independent bank overwrote the work suffix. Restore the actual 109-point file and all saved trial maxima; do not claim that the old 11255-point work bank was persisted. New work/independent banks save separate filenames."
 }

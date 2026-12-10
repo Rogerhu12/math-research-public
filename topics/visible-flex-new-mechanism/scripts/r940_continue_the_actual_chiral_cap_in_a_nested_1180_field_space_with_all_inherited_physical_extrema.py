@@ -14,6 +14,11 @@ class RestoredExtrema(moving.MovingExtremaBank):
         added=self.remember(cfg["_inherited_extrema_addresses"])
         self.restored_address_count=len(added)
 
+    def scan(self,z,cfg):
+        local=dict(cfg)
+        local["dense_geometry"]=self.cfg["dense_geometry"]
+        return super().scan(z,local)
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3])
     out.mkdir(exist_ok=True,parents=True);cfg["_physical_contact_output"]=str(out)
@@ -37,15 +42,35 @@ def main():
             raise ArithmeticError(("wrong contact ancestry",name,str(a["source_parent"])))
         q=a["material_addresses"]
         if q.ndim!=2 or q.shape[1]!=2 or not np.isfinite(q).all():raise ArithmeticError("invalid retained addresses")
+        if len(q)!=cfg["inherited_actual_contact_count"]:raise ArithmeticError(("unexpected surviving contact count",len(q)))
         addresses.append(q)
         contact_identity.append({"member":name,"sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"addresses":len(q)})
+    report_path=next(root.rglob(cfg["inherited_report_member"]))
+    report=json.loads(report_path.read_text())
+    if report["final_member"]["sha256"]!=digests[2] or report["identity"]["actual_physical_parent"]!=cfg["inherited_contact_source_parent"]:
+        raise ArithmeticError("the saved candidate report belongs to another world")
+    maxima=[]
+    def keep(row):
+        if not isinstance(row,dict):return
+        if "worst_focal_t_u" in row:maxima.append(row["worst_focal_t_u"])
+        elif "worst_focal_y_u" in row:
+            y,u=row["worst_focal_y_u"];maxima.append([float(np.arccos(y)),u])
+    keep(report["initial"]["dense"]);keep(report["final_geometry"]);keep(report["independent_geometry"])
+    keep(report.get("whole_independent_grid",{}))
+    for trial in report["trials"]:keep(trial.get("geometry",{}))
+    if len(maxima)<20:raise ArithmeticError("the actual saved trial maxima were not recovered")
+    addresses.append(np.asarray(maxima,float))
+    contact_identity.append({"member":report_path.name,"sha256":hashlib.sha256(report_path.read_bytes()).hexdigest(),
+                             "saved_trial_maxima":len(maxima),
+                             "old_working_addresses_reported_but_not_persisted":report["final_geometry"]["extrema_search"]["retained_contacts"],
+                             "reason":"the old independent scan overwrote the same output suffix; new banks use their own grid identity"})
     cfg["_inherited_extrema_addresses"]=np.vstack(addresses)
     directions,z=streamed.nested_refinement(old,oldz,cfg["new_radial_count"],cfg["new_frequency"])
     transfer=streamed.actual_refinement_gate(old,oldz,directions,z)
     identity={"seed_member":digests[0],"original_world":digests[1],"actual_physical_parent":digests[2],
               "new_core":[seed.dev.n,seed.dev.nr],"spectral_parameters":[seed.b,seed.end,seed.g0,seed.rate],
               "spectral_modes":len(seed.k)-1,"nested_transfer":transfer,"inherited_contacts":contact_identity,
-              "new_continuation":"exact nested Cartesian fields, complete mean-metric derivatives, all restored extrema",
+              "new_continuation":"exact nested fields and complete mean-metric derivatives; surviving actual independent contacts and every saved trial maximum",
               "construction_budget":{"radius":cfg["radius"],"diameter_ceiling":cfg["diameter_ceiling"],
                                      "focal_goal":cfg["focal_goal"],"support_floor":cfg["support_floor"]},
               "scope":"every finite physical price is recomputed; no transferred tube or ideal-core certificate"}
