@@ -388,3 +388,6 @@ Two marked finite middle-weight pairings recover the usual elliptic pairing on S
 
 ### R356 — 每条原曲线固定同一个权二形式，遍及全部大分裂素数
 One fixed first slot per curve and one shared pair of finite slots with fixed product suffice at every large ordinary prime, with all six companion groups zero. A fixed finite list suffices for the negative quadratic sign.
+
+### R357 — 惰性素数上的真配对斜率与原严格模的一个单因子
+At each large inert prime the true finite-weight pairings recover a nonzero alternating Mordell–Weil height at every precision. The strict module has a simple augmentation factor unconditionally; its augmentation length is one exactly for a finite original primary.

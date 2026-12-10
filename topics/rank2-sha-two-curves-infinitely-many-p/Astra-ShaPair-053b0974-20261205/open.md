@@ -97,3 +97,6 @@ These forced primary factors are lower bounds. Need to exclude simultaneous N^4 
 
 ### R356: 每条原曲线固定同一个权二形式，遍及全部大分裂素数
 待控制固定第一槽与固定乘积下的两条原投影；六个余项为零不强迫其任一非零。 [R356](results/R57-three-hundred-fifty-sixth-supplement-one-fixed-weight-two-form-for-each-original-curve-at-every-large-ordinary-prime.md).
+
+### R357: 惰性素数上的真配对斜率与原严格模的一个单因子
+A simple elementary divisor is forced but extra ones are not excluded. Need length one at infinitely many study primes. [R357](results/R57-three-hundred-fifty-seventh-supplement-the-inert-anticyclotomic-height-inside-the-actual-finite-middle-weight-pairings.md).

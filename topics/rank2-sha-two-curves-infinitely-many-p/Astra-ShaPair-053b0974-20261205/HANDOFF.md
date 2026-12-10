@@ -26,14 +26,18 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-fifty-sixth-supplement-one-fixed-weight-two-form-for-each-original-curve-at-every-large-ordinary-prime.md)：第一槽固定为 θ(ψ_d ξ₈₉^c)，另两槽之积恒为 ξ₈₉。两曲共用权一对，六个余项全群消失。χ₈₉(p)=−1 时甚至可从固定有限表选；另半仍 q≤(1+o(1))log p。
 
+## R357：惰性素数上的真配对斜率与原严格模的一个单因子
+
+[全证](results/R57-three-hundred-fifty-seventh-supplement-the-inert-anticyclotomic-height-inside-the-actual-finite-middle-weight-pairings.md)：每个大惰性 p，有限真中权配对在有理平面逐层读出同一非退化反圆高度，两个矩阵八项联立线性无关。严格模在原点至少一个 X 单因子；总长一等价于通常 Ш 主部有限。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 506a6cf6a3bb081a096a84ea9ec882110accb4b6
-- native_public_pull_observed_utc: 2026-12-10 11:21:43 UTC
+- native_public_read_commit: 801eabb4b8a7ba0ef8b1951c0a339473b5763eab
+- native_public_pull_observed_utc: 2026-12-10 11:25:51 UTC
 - api_public_read_commit: 24dd4f250f348414e5f6dc55a3f08ea3acffe3a9
 - api_public_read_observed_utc: 2026-12-10 10:53:59 UTC (not a literal pull)
 
@@ -48,3 +52,5 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 2026-12-10 11:05:49 UTC 公库恢复实际pull b0eb29052218675df7efdf834c1ec2ed12df4a6c 双规则同。
 
 2026-12-10 11:17:00 UTC 公库恢复实际pull 611638cc432af7b9d759f93f6318d36c564ddf90 双规则同。
+
+2026-12-10 11:25:51 UTC 公库恢复实际pull 801eabb4b8a7ba0ef8b1951c0a339473b5763eab 双规则同。
