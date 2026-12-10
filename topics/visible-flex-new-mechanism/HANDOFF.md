@@ -8,17 +8,13 @@
 
 ## A root　空间双盖与卷盘
 
-[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/b91e79cc468149c1d30739b7401a99865a53bca5/topics/visible-flex-new-mechanism/HANDOFF.md)。 主线改偶卷盘，四个中点式闭合可展回程，半转后只剩一盘。旧十五边改格2、7的卷盘已由四球排除。另联解真实双腰盘与口部小扇。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/a88f5f10a7fc1665e1b2459023bb8d514538e665/topics/visible-flex-new-mechanism/HANDOFF.md)。 主线改偶卷盘，四个中点式闭合可展回程，半转后只剩一盘。旧十五边改格2、7的卷盘已由四球排除。另联解真实双腰盘与口部小扇。
 
-[换母线回带](results/R940-a-scaled-roll-with-two-large-material-witnesses-and-a-six-condition-developable-return.md) 真改κ×.967保δmat>2.8549。24长带可变母线、消零跳接，只须回位回架和正长度，仍缺全时实根与封盖。
+[实移回带](notes/2026-12-10-the-physical-return-is-moved-to-avoid-forced-four-ball-shortcuts.md) 24长225相回带另查454点76相的捷径比最高.88237；较强四心分离仍缺.00212。
 
-[双刚窗异像](results/R940-a-mixed-difference-of-body-moments-detects-image-motion-on-two-flat-openings-without-assumptions-on-the-lids.md) 双平口另选两.1圆盘，四组双图有一组实异像，无对称条件且δmat>2.8689。
+[双刚口回程](notes/2026-12-10-an-actual-periodic-return-between-two-rigid-openings-and-the-short-path-test.md) 20.5长双平口225相闭合误差<3.15e−14，初相采样内球迫径8.68459，452标四球未见冲突。
 
-[四式单盖](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md) 新偶κ和中心对称材料域保δmat>2.7729；仅需四标量闭合与一盖，另检显式跨盖球式。
-
-[光滑双缘](results/R940-a-fixed-smooth-graph-for-both-full-boundaries-and-the-two-polar-jets-on-the-even-roll.md) 单盖用固定宽图保留全部材料标与刚窗，极处二次笛卡尔喷与口部两喷可直接同解。
-
-[真实标架](results/R940-a-frame-test-in-the-moving-meridian-gauge-recovers-the-whole-position-equations-without-integrating-the-gaussian-curvature.md) 非恒半径的稠密区两联络加横长与整度量等价；平台须另付切向漂移。
+[四式实解](notes/2026-12-10-the-four-midpoint-closing-equations-on-a-real-rolling-annulus-and-the-two-complete-moving-rims.md) 偶卷带337相最大闭合误差1.89e−12，双缘516点法球.96845、初相内球迫径8.74069；补盘未验。
 
 ## B global：卷盘、真实平口与自由补域
 
