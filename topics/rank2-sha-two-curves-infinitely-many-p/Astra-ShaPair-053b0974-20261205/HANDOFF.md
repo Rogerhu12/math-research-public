@@ -67,12 +67,16 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-seventy-ninth-supplement-sharp-common-denominators-of-all-fixed-precision-lifts-of-the-pure-inert-coefficient.md)：取 $p=4m+3$，用与 $p$ 无关的单级数第 $m$ 项模 $p^h$ 读 R280 原纯项。所有固定 $h\ge2$ 及两条曲线，前 $M$ 项最小公分母对数均为 $2M\log M+O_h(M)$。证明用对数平移不变行列式，含能证原主部为零的 $h=4$ 精度。
 
+## R380：两个短标量平均读原第三个 Honda 系数
+
+[全证](results/R57-three-hundred-eightieth-supplement-two-scalar-averages-short-labels-and-an-absolute-denominator-for-the-third-honda-coefficient.md)：$C_3$ 在微分标尺下等于两组各 $p-1$ 个标量读数的半和，半差是已知非零三次矩的倍数。二重 Cartier 用固定极阶的扭点值读每项；任意两个模 $p$ 相同而模 $p^2$ 不同的整数标号足够。若全部标号整除 $m$，则固定常数乘 $m^8$ 清除全部分母。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：在非 CM 同余模内分离强制固定素数与随权素数。惰性端转向保存跨权联系的低分母提升。
+下一步：压低同一区间内原 C₃ 全部求和项的共同分母，辨认角商共轭障碍。
 
-最近读点：d3fdc386f81e9cf7fbb4ca24bfa304c1578a24d9
+最近读点：2d08f22442bf812226da335ea6b0709b99abf642
