@@ -67,3 +67,5 @@
 2026-12-10 16:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜新增并固定 .github/workflows/rank2-sha-minus-1511-derivative.yml 的运行环境，供四条负扭曲的严格积分和有限域独立性计算；首条区间包含零，转入点搜索。已辨别两条强制零行与两条负秩一行，续比较其同域主部。
 
 2026-12-10 16:20:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1631补证：The exact order-p orbit is nontorsion。固定单点的精确p阶迹在保留的配对上非挠，排除无穷阶亏。
+
+2026-12-10 16:20:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1631补证：A nonzero middle derivative and the joint lattice。Gauss和及高度下界把亏损压到半层以下，在同一合成域中保留同时格。
