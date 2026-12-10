@@ -569,3 +569,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [同心整盘](notes/2026-12-10-the-axis-centered-strong-arc-gives-a-positive-pole-in-the-whole-nonmirror-lid-and-reduces-both-peaks.md) 谱.0878454、焦1.01514、极正，内盘仍变号。
 
 - A [角商守恒](results/R940-the-angular-height-quotient-solves-a-weighted-cofactor-equation-with-a-signed-energy-test-on-every-rim-superlevel.md) 同一入口须满足每个正层外通量≥0，签名能量量化负带负担。
+
+- A [十交点实层](notes/2026-12-10-a-ten-crossing-actual-level-has-zero-aggregate-loss-and-strictly-positive-best-pair-loss-in-the-remade-terminal-shoulder.md)
