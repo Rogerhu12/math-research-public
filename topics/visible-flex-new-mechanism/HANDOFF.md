@@ -29,7 +29,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
-[正帽物理、整盘材料及长弦缺口](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)：14物2704做16层全正钟，再接14物理步48457309418/J148848554041/art16359478698。末独网谱[.1834795,3.954571]、焦.991112。原2704整盘P1双能与真实速度分开：边速度积分比真弦短.602299。全覆盖位置/平滑包络及连续能量均待证，不能拿.64排未知极。
+[正帽物理、整盘材料及长弦缺口](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)：14物2704做16层全正钟，再接14物理步48457309418/J148848554041/art16359478698。末独网谱[.1834795,3.954571]、焦.991112。原2704两条长弦漏速已48458169264定位为高纬恒温光滑窄峰28.553/14.609。全覆盖位置/平滑包络及连续能量均待证，不能拿.64排未知极。
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
