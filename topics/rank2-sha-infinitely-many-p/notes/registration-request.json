@@ -1,31 +1,47 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "aff35d1435739f63338ed35ee7ac8674b8474d58",
-  "supplements": [],
-  "entries": [
+  "reviewed_commit": "17b9c4939f70921ec93b1d57dba4223b87433d48",
+  "supplements": [
     {
       "number": 1587,
-      "source": "notes/2026-12-10-the-entire-ordinary-strict-dual-in-the-wild-second-k-group-of-one-cyclic-division-field.md",
-      "source_blob": "52766a1caf075b2ba5cb50931d08e93d3b02f262",
+      "source": "notes/2026-12-10-two-tame-symbol-columns-and-one-local-regulator-for-the-whole-usual-primary-group.md",
+      "source_blob": "dfa44c155e699e529b44ccee5ff4d75a334b50c4",
       "result": "results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md",
-      "title": "The full strict dual over one cyclic field and genuine usual comparisons",
-      "summary": "原普通严格对偶整等于单一φ(p^a)次循环域wild K₂真标量商；Shapiro和完整转移给真实核，原Robert两导数返回同一域。"
+      "title": "Two integral tame columns after one local regulator",
+      "summary": "原单循环域补π处局部K₃平凡化。两真tame列在MW对偶成基，模h及此两列后逐层精确等于整个通常Sha[p^a]对偶。"
+    },
+    {
+      "number": 1587,
+      "source": "notes/2026-12-10-the-full-ordinary-group-in-a-fixed-weight-three-selmer-group-over-the-linear-division-field.md",
+      "source_blob": "80bd1aeb8bf06804467b1875825000109ab085cc",
+      "result": "results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md",
+      "title": "The exact full ordinary group inside a fixed weight-three finite Selmer group",
+      "summary": "同一固定ψ²的BK群在每个线性除点域均有限。原usual群为其精确ψ_a槽，首层p²#Sha[p]等于实际Teich扭曲的p挠阶；未给跨层界。"
     },
     {
       "number": 1588,
-      "source": "notes/2026-12-10-integral-traces-of-the-original-mordell-weil-points-in-the-prime-89-ring-class-fields.md",
-      "source_blob": "95ed2e68577801a1fa8f66aa9c96cde7e37f5357",
+      "source": "notes/2026-12-10-two-inert-conductors-with-independent-mordell-weil-reductions-and-the-mixed-central-values-of-the-original-cm-character.md",
+      "source_blob": "0b324490f99f5a9340b84a85543fde44ad14a144",
       "result": "results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md",
-      "title": "Integral traces and the actual scalar division class groups",
-      "summary": "原89处两符号合格环类塔及反射子域整层Sha[89∞]皆零。惯性层全局迹核为真实约化核，给整轨道基和所有深度Frobenius方向。仍为固定89。"
+      "title": "Two independent inert conductors and the actual mixed central values",
+      "summary": "两个惯性约化方向独立时，双导子原非平混合槽中心全非零，复合域整个89主部为零，整MW为两条轨道格直和。"
+    },
+    {
+      "number": 1588,
+      "source": "notes/2026-12-10-the-scalar-quotient-of-the-bare-cm-division-class-groups-at-every-level-and-its-original-strict-division-field.md",
+      "source_blob": "e8a1d6958633621121f46b71b0e55b6f4001d66b",
+      "result": "results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md",
+      "title": "Exact scalar quotients at all ordinary and inert division levels",
+      "summary": "p>37的原线性除点域普通类群标量商满足C/pⁿ=C_n，无分歧附加条件。C秩精确为1加原通常Sha余秩；89的全商为一枚本原严格点产生。"
     },
     {
       "number": 1589,
-      "source": "notes/2026-12-10-two-rational-first-primitive-corrections-with-exact-native-capacity-in-the-original-field.md",
-      "source_blob": "dff26bca4ce313b7a091122225a16d94e7bc835a",
+      "source": "notes/2026-12-10-a-meromorphic-pole-test-for-the-support-of-the-unmodified-physical-hankel-numerator.md",
+      "source_blob": "d185747328b6ef45060d7a530fc516853b20098a",
       "result": "results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md",
-      "title": "Rational pole corrections and the unchanged physical Hankel support",
-      "summary": "两个有理Cayley校正的分子公因子在非原生处全尺寸为零赋值，原生一导完全保留，原生坏位精确二次系数τ。可取同一不依赖stride的参数族，仍须付Lucas分母。"
+      "title": "The exact integer-pole test on the unchanged physical sequence",
+      "summary": "未改原Hankel每个可达角的任一有理整点极排尽所有尺寸；全无极则同一原分子理想的二次下极限严格正。"
     }
-  ]
+  ],
+  "entries": []
 }
