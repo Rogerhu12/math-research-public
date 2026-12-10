@@ -15,3 +15,9 @@
 同一代数theta群的54态Fourier–shear全式精确返回三个原rank2端点，并保全部非六次角和两old坐标。切old的3×3正矩阵只在平凡角，p>109与目标非平角真整直和；尚需非平加权和的独立非零。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
 
 实际同步：2026-12-10 00:06:58 UTC，Actions run 48436709618 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c1d7cc6c91b6c4e89d97874f1a4fca32f0463521**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1564补证：The full thirteen-translation space on two fixed rank-at-least-two curves
+
+精确Actions模5联合约化证E81289两点独立，与原E37组成固定两曲；degree962完整13平移在μ6投影后恰两条真first labels，整restricted functions显式由原两N_p组成。无rankzero余槽；需实际原平移非零及新标的绝对Selmer比较。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
+
+实际同步：2026-12-10 00:07:02 UTC，Actions run 48436709618 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **23bf0b046987dc892f6c5e95ab7d804798280169**；相对前次已读提交，根 README 与本课题 README diff 均为空。
