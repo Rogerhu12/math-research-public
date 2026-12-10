@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f","3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193","24086c7592d8356a6143ed85797619df45cd97e5","74e5a01fd0dde93f5f042699385f68d4f32c21cc","1efd052cd9afc9a302fb5da30a113399acb5b667","7d9433a1992250614b317c760ad0a958cf3193c7","926a45bb1beb7eb8cf04aa878025c43684cdfd93","3ae68cf2ae313c5feeabe4a083f87ec747c4cbcb","727445130542e730f00fb09bac33029ec339e772","e6e4b9aaf069ec69b2b78e241341e6755e2f1ed6","cf59f1d267be47cdd3eb2a0ee256166b2b6388cb","7ee3c277a149e6644aad2b0a9f625fadb633c281","6e0f80276f24557ed1df70e0c355eaacfc3cfcc1"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,8 +65,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile milder_thick_cylindrical_hardware.py extract_original_six_lowers.py
-      - name: Audit original six lower principal radii and screen milder cylinders on thick receivers
+          python -m py_compile directed_cylindrical_hard_geometry.py
+      - name: Certify complete hard-piece normals, physical diameter allocations, and labeled displacements of three placements
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -76,18 +76,14 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16356646068/zip" > five_old_payload.zip
-          python extract_original_six_lowers.py
-          python milder_thick_cylindrical_hardware.py
-          python two_tangent_geodesic_gate.py
+          python directed_cylindrical_hard_geometry.py
 
 
       - name: Preserve complete fitted position controls
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-milder-five-mark-curved-disks-thick-lower
+          name: sp-cylindrical-hard-geometry-certified
           path: |
-            ${{ runner.temp }}/sp-snapshot/five_cylinders_all.json
-            ${{ runner.temp }}/sp-snapshot/five_cylinders_geodesic_gates.json
+            ${{ runner.temp }}/sp-snapshot/three_certified_cylindrical_assemblies.json
           if-no-files-found: error
