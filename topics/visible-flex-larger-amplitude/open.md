@@ -61,3 +61,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1633](results/R1633-the-full-pole-chord-on-every-thick-isometric-realization-of-the-matched-sphere.md) The R1594 route needs a different material witness. Even with arbitrary glancing and independent polar disks, the two poles alone cannot give the threshold on an exact thick solution.
 
 [R1638](results/R1638-a-thick-bent-plate-with-two-developable-faces-and-six-material-marks.md) The saddle-edged plate needs an actual full-metric extension on the two broad sides. Keep the exact face and end traces and all six material marks, and recheck the tube on any changed body.
+
+[R1645](results/R1645-a-true-isometric-saddle-collar-across-a-moving-zero-of-the-bent-plate.md) Join the four complete common-metric saddle strips on the [extended plate](results/R1645-four-whole-longitudinal-saddle-strips-on-the-thick-plate.md) through both actual returns. The signed glancing solution allows moving simple zeros, but the free upper and lower developments do not automatically meet.
