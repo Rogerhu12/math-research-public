@@ -1,0 +1,53 @@
+{
+  "fixed_source_commit": "4351fe232ced3a4565c6c037ea43aca9bf985dc6",
+  "documents": {
+    "phase_frame": [
+      "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5/output/phase_frame.json",
+      6672,
+      "c77dce6b1fc28bc5861e40cfa02c7f6db51cd463a1ab21a4d16f80bb299e848e"
+    ],
+    "same_field": [
+      "results/runs/47335814193/extension-1-contact-H040-soft-free-out270-M16-actual-G3-to-enriched-G5/output/same_field.json",
+      18524,
+      "197433793a27e1c7923be2d7f2bae15bc04a91820a030d4156bb1fa99abcd20b"
+    ]
+  },
+  "chart_sha256": "4ef0dde8ec7b6b582e642769c8b9f86a1b90a03870fcc0a994bf22da30174e4d",
+  "parent_frame": {
+    "A": "c0c16ad7ac6145879ecdde5c8c67cbacdfe97e55776a82c0e41fb55b8ea3a13b",
+    "W": "2aca6ba443db4265f17e430d4a516dc509e14a3a0ed478e5a44e1bfa8fcc881b",
+    "H0": "5b4e5107d9969b9a80ac8b73592b64b0614a15d5fbb7066cad295ad287a96b64"
+  },
+  "recovered_frame": {
+    "A": "5d0a92ef776a7b6269ddbc8f7bd9171b38087b3b4681bca3eb07c333ca2dfa6d",
+    "W": "1965544dcb36b91eb4cd2e99775a882cb76a80a36b37d133a0144b43d98df69b",
+    "H0": "d1d67588ce2c57783804997de5a1e330ef4d79395810ca9345527d8404d2229d"
+  },
+  "original_frame_matches": true,
+  "origin": "saved locally constructed natural columns",
+  "old_endpoint_arrays_opened": false,
+  "old_loaded_material_integrations": 0,
+  "new_equilibria": 0,
+  "actual_constructor_index_sha256": "c77dce6b1fc28bc5861e40cfa02c7f6db51cd463a1ab21a4d16f80bb299e848e",
+  "actual_parts": {
+    "phase_reference_border": {
+      "path": "reference_arrays/phase_reference_border.npz",
+      "npz_sha256": "0f77c890c253e79b978cc8f0d74a2a06d74d3100ae4d1d7d18ec0b6845c9e34a",
+      "raw_sha256": "9a7a18e682ae52b950f4f0d5f6d6f72057865683c5af27ccc6d2ddf6a85249de",
+      "shape": [
+        2403,
+        12
+      ]
+    },
+    "phase_allowed_columns": {
+      "path": "reference_arrays/phase_allowed_columns.npz",
+      "npz_sha256": "622f6f794728444e3cf74000ca7f8cf60839cb8fd1deb599789a210d6c99e168",
+      "raw_sha256": "76f378385dcc5a0d562937b70e42d49034eabfaf92b61f8ee63157b409b5ef65",
+      "shape": [
+        2403,
+        12
+      ]
+    }
+  },
+  "allowed_rows_residual": 2.343936676696412e-15
+}
