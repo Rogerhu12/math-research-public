@@ -15,3 +15,9 @@
 真实degree90全线系任意整pencil的H_W图给统一大q排除；ordinary Igusa/MST与惯性全dephase低角运输付每个Smith因子同一惯性主项。原U,V以0/6两角给unit第二方向，尚未转回原native首导。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
 
 实际同步：2026-12-10 04:25:42 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **233fbaccfbb4da45f0f597c7d2c87a28214841ca**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1574：The fixed conic and marked Hecke correspondences of the original angular product
+
+原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
+
+实际同步：2026-12-10 04:25:44 UTC，Actions run 48471826777 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8428127e01fb2ab34d28f561ec4db7e9899a85ae**；相对前次已读提交，根 README 与本课题 README diff 均为空。

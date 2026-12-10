@@ -97,3 +97,7 @@
 2026-12-10 04:25:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：The fixed-stride reference gcd and recovery from finitely many filtered derivatives。每一固定6倍stride先归并μ6，再以磁平移分离全部分量并在真实轨迹闭包上有限jets双有理恢复椭圆函数；得到实际同stride参考gcd的惯性主项和小素支撑。Cs、Ss依stride，未断言随研究p增长时统一。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:25:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：Every Smith factor of the actual degree-ninety derivative window。真实degree90全线系任意整pencil的H_W图给统一大q排除；ordinary Igusa/MST与惯性全dephase低角运输付每个Smith因子同一惯性主项。原U,V以0/6两角给unit第二方向，尚未转回原native首导。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:25:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574。原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 04:25:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
