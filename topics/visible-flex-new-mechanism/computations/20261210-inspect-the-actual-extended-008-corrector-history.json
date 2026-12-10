@@ -1,0 +1,13 @@
+{
+  "artifact_id": 16353389359,
+  "artifact_zip_sha256": "c96da8c235e01496d71e0f739b5dfd1debc39e3b80d89bdd71d6dd58025f2d68",
+  "states": {
+    "actual-final-extended-integral.npz": "3a712f691d56bf9e7379f9d0a36178bdc7e8570206590cc7628a44fdedf290be",
+    "amplitude-4-K16-actual-final.npz": "e30de14857fc0a5e02b03a74fa0cf880c4716f268820d62d6419b3be3da2820e"
+  },
+  "histories": [
+    "amplitude-3-K16-result.json",
+    "amplitude-4-K16-result.json"
+  ],
+  "scope": "Read actual failure history; no numerical correction or certificate repeated"
+}

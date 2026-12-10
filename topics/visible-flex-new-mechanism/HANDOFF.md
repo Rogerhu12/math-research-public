@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/18 UTC实收私/公双partial-pull及三README差异检查；新bootstrap成功后已退旧48394482149，根逐步骤亲核两项成功。同一8ae463c0/2470ecfe每20min双pull、320min，约05:27 UTC到期，04:25前续同源守护；更早实际同步链见上述旧完整归档。
 
-无电脑/attach，依根§8小文本connector＋native。App#71–75均已实写恢复；#76末403为12-10 00:13:29，#77根唯一读00:25:49仍403；全组停App≥12min，根00:37:56唯一H读成功，以本批实际非force写确认恢复。期间继续推导/备源，原生科学及每20min真双pull不停；最新00:27:09双pull已亲读。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。旧JSON词法压缩及全部原字节沿旧H归档保留。01:00实际全题已达200298408B；依根§15由原生run 48445747423清理可重算人工输出，来源/哈希/原父详见[清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)，不删真实物形/源/参数/证明。01:00精确树200298408B，已按根§15启动明确人工旧输出清理0d688788，原始/来源/哈希留普通历史及清单，暂缓大源但数学/原生不停。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native。App#71–75均已实写恢复；#76末403为12-10 00:13:29，#77根唯一读00:25:49仍403；全组停App≥12min，根00:37:56唯一H读成功，以本批实际非force写确认恢复。期间继续推导/备源，原生科学及每20min真双pull不停；最新00:27:09双pull已亲读。再403全组退避≥12min根独探，不换身份。更早#57–68及全部真实pull/维护回执见下方完整归档。旧JSON及原字节沿旧H归档保留。根§15清理run **48445747423**已真经两次pull--rebase非force推 **a20a7753**：49人工报告459403B，最终199897972B；[清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)含原父/哈希/来源。真实形、源、参数、证明均留。§15只存源/参数/结论/run/SHA，可重算输出仅原生；不重旧科学。H<10KB/open<30KB。
 
 [此前H全文](notes/2026-12-07-handoff-before-polar-freedom-and-the-whole-waist-rectangle.md)沿链保留全部旧源/工件/退役路线；完整索引新分卷于results/archive-20261209-index/INDEX.md，沿链保留12-08、12-07及此前全部入口。
 
@@ -21,7 +21,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 [正局部P完整回执](notes/2026-12-10-positive-local-radial-integration-preserves-the-input-but-does-not-close-the-corrector.md)48427982760两初转移保存闭Gram约8.42e−8；各24次LSMR下降但平方LU均败，两corrector未闭。K16末a9c097a5闭Gram8.4056e−8，K20末f1bed332为9.6883e−6，未启动幅续接。第一轮联合幅/六控48428715226亦零接收，均不重跑。
 
-新 **0d7dc103**（48441627771/J148794556609）源直接恢复81789f38的原生全局积分系数，以至少113位算术重算定义Gauss积分、完整保留方程Jacobian及真实线性残差修正；完整物理QR备用，仍过1e−9/.003/1ppm原门。实际末态以可移植十进制保存，先原幅再逐小幅续；改变β属于建设g而非等距时间。新源/配置：computations/20261210-extended-defining-integrals-and-full-correction-of-the-fifth-compact-field.json；不得将局部P系数误认全局系数。新物若受理须用90c7b38e接口重算自身质量/全域管，不能迁旧证。 完整径向块/β极幅块的高精度预条件源 **dfeb7133** 已备；全耦合矩阵Krylov仍用113位实残，只在当前原生实返后接其实际末态，不重跑817初校正。
+[113位积分实际推进](notes/2026-12-10-extended-defining-integrals-remove-the-corrector-platform-and-advance-the-actual-compact-cap-to-0075.md)：**0d7dc103**，48441627771/J148794556609/art16353389359，ZIPc96da8c2。相同817母场改以113位定义积分，一实际Newton步将真残6.05e−9→1.62e−18；受理q=.071/.0725/**.075**，末 **3a712f69**，β=.10496297271423，独网闭Gram**5.07226e−7**，物理Gauss缺.000839734，条件材弦.0398538。后续.08十八步失败：真残.000533989、闭Gram.00301243，末 **e30de148**完整保留。现原生提取实际线残/步长后只续真末，不重817。canonical为36位decimal全局积分P，勿读诊断float或局部P。β仍为建设变量，无同g时间族；每新物须自己全域定管。完整高精度块预条件 **dfeb7133**已备尚未用。
 
 [长肩外帽14步及漏峰](notes/2026-12-09-fourteen-physical-corrections-of-the-long-shoulder-spectral-cap-and-the-unseen-focal-peak.md)48434065806/art16347802434，385实际XYZ系数末 **6c732c59**。旧芯独网焦1.899094、Gram .7506661，仍失败；14步及1056种子均不重做。B的新整带1ppm芯 **6047883f** 已与不变14步系数真接（48434994874），新组合焦约1.545..1.562而非沿旧价。
 
