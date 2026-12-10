@@ -125,7 +125,7 @@ def side_extension(nodes, W, i, direction):
     return best*MASS
 
 
-def run(base, out):
+def field_actions(base, field_names, load_fields):
     inc=one(base/'source','signed-seven-window-increment.npz')
     rk=one(base/'rank','retained-cell-squares.npz')
     if digest(inc)!=SIGNED or digest(rk)!=WEIGHTS:
@@ -138,10 +138,10 @@ def run(base, out):
             raise ValueError('different reserve')
         principal, low, high, old_model=(f[k] for k in ('principal','originalQ2','high2','model2'))
     lookup={int(i):j for j,i in enumerate(ids)}; inside=np.isin(np.arange(4119),ids)
-    traces, ports, field=trial_arrays(base,nodes)
+    traces, ports, field=load_fields(base,nodes)
     credit,_,_,keep,_=core_forms(base,nodes,ids)
     true_model=np.sqrt(model)*UP+np.sqrt(stencil)*keep[:,None,None]*UP+np.sqrt(credit[:,0].transpose(0,2,1))*UP
-    z=len(FIELD); e=np.zeros((4119,3,z)); modeval=np.zeros((4119,47,z)); hi=np.zeros_like(e)
+    z=len(field_names); e=np.zeros((4119,3,z)); modeval=np.zeros((4119,47,z)); hi=np.zeros_like(e)
     signed=np.zeros((len(ids),5,z)); arithmetic=np.zeros_like(signed)
     ld=np.longdouble
     if np.finfo(ld).eps > 2e-19:
@@ -190,6 +190,10 @@ def run(base, out):
             fieldUpper=((np.abs(signedSum)+envelope).max(axis=0)*UP).tolist(), gauge=gauge.tolist(),
             halfWidth=envelope.tolist(),wholeWeighted=norm.tolist(),cutExtension=capnorm.tolist(),
             compactExtension=snorm.tolist()))
+    return ids,nodes,signed,arithmetic,e,hi,modeval,ports,signedSum,ar,results
+
+def run(base, out):
+    ids,nodes,signed,arithmetic,e,hi,modeval,ports,signedSum,ar,results = field_actions(base, FIELD, trial_arrays)
     er=np.minimum(*[np.asarray(t['halfWidth']) for t in results])+np.asarray(results[0]['gauge'])[None,:]
     bound=(abs(signedSum)+er).max(axis=0)*UP
     q=bound[2]+.029194208*bound[3]

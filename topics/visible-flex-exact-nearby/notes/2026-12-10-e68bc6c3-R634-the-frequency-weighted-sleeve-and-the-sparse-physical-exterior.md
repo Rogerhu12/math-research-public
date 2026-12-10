@@ -129,3 +129,12 @@ The [exact checker](r508_physical_material_integral/r634_sparse_weighted_sleeves
 |---|---:|---|
 | Newly eliminated | 582 | e6664a9910e7b58105e9f1d483fdf70ce6e176ba98883f990be2fd8422c78a5e |
 | Remaining slow magnitudes | 61385 | 58a70c8c1fb9c919c1af4ddc12451c615f10f332db021cff91823e43f5c45f2b |
+
+
+## Independent complete replay
+
+[Run 48440279300, job 148789825474](https://github.com/Rogerhu12/math-research-public/actions/runs/48440279300/job/148789825474) passed the source fingerprint, all three original ZIP byte hashes, sixteen rational pivots and both complete new lists. The actual partial pull at 2026-12-10T00:30:16.122693+00:00 reached d8ab1e05e21e46ce7474dd3e5acd864109ea49cf. Root and topic README blobs were b9484a599d60e395cafa7258690df32bca330fc2 and 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12. The root reviewer read the complete execution log and frozen-input/output manifest.
+
+The last weak and relative pivots were .04985733771178301 and .079596588096719; the mixed and exceptional normalized prices were .33906117867818064 and .7468374699346026. The checker reproduced 342 ordinary and 240 sparse removals, 61,385 retained slow magnitudes and the three unchanged controls. The JSON SHA-256 is `1cc5d9043eef590a766d0fcfce3387156f15d8e853a0ad38a5b23cb45f163961`.
+
+Artifact 16351097741 contains all three input ZIPs, both full lists, the pull receipt and checker manifest. Its ZIP SHA-256 is `014c65216b029c83e6127d1ab312388212b4d21fbace913bdfa70c5c904396f9`; the source Git blob is `7da40d0e526e5af753fa660c758bb1462e251a1c` and SHA-256 is `d64a97a3d20898655e99d005b2c753f0f9de452372e508ea66d8197f52b9e032`. This verifies the complete exterior reduction. Invertibility of the retained 61,388-coordinate equation remains open.

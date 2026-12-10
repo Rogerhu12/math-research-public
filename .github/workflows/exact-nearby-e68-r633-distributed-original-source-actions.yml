@@ -1,0 +1,236 @@
+name: Certify the four distributed observations of the actual Gauss source
+on:
+  workflow_run:
+    workflows: ['Recover the four adjoints for the distributed material observations']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      reference_run:
+        required: true
+        type: string
+        description: Successful distributed adjoint recovery run ID
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULE_SIDE: joint
+  OPENBLAS_NUM_THREADS: '3'
+  OMP_NUM_THREADS: '1'
+  INSTALL: |
+    cd "$GITHUB_WORKSPACE"
+    test "$(git hash-object "$PHYS/material_terminal_bk_physical_responses.py")" = 11f2b5f9356d50bd874f78c239acfeeea4cd0774
+    test "$(git hash-object "$PHYS/r633_distributed_adjoint_material_responses.py")" = 85818c7fbc3f80102a796d515ad225ef0079559a
+    test "$(git hash-object "$PHYS/r628_complete_original_source_tests.py")" = 477120e29a40909fc3c00bb3be7e6cbacbfdbf6b
+    test "$(git hash-object "$PHYS/r633_distributed_original_source_actions.py")" = 99df259cd36971b421ac6d034be453a45dede500
+    test "$(git hash-object "$PHYS/r633_distributed_adjoint_native_defects.py")" = 2dd2665b63e343cd10ba0948e979e31d22305041
+    cp -a "$PHYS" "$RUNNER_TEMP/science"
+    python -m py_compile "$RUNNER_TEMP/science/r633_distributed_original_source_actions.py"
+    python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+jobs:
+  source:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 52
+    env:
+      REFERENCE_RUN: ${{ inputs.reference_run || github.event.workflow_run.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and read both rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch the four complete transposed fields and their signed input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/observations"
+          mkdir -p "$base"/{north,south,reference,source,rank,trial}
+          gh run download "$REFERENCE_RUN" --repo "$GITHUB_REPOSITORY" -n "distributed-adjoint-responses-$REFERENCE_RUN" -D "$base/reference"
+          for side in south north; do
+            gh run download "$REFERENCE_RUN" --repo "$GITHUB_REPOSITORY" -n "distributed-adjoint-bk-interiors-$side-$REFERENCE_RUN" -D "$base/$side"
+          done
+          open_single() {
+            local id="$1" sum="$2" out="$3"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$out" && echo "$sum  $out" | sha256sum -c -; then
+              return
+            fi
+            if [[ ! -s "$RUNNER_TEMP/original-source.zip" ]]; then
+              gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16291076064/zip" > "$RUNNER_TEMP/original-source.zip"
+              echo "06c459149c6c55926cf9c3a170c997848488cd27c30b7e359184e69623872873  $RUNNER_TEMP/original-source.zip" | sha256sum -c -
+            fi
+            unzip -p "$RUNNER_TEMP/original-source.zip" "$id.zip" > "$out"
+            echo "$sum  $out" | sha256sum -c -
+          }
+          open_single 16281137145 809db9d2b67ce3de9a0daf03b0eb4d0fde4500c9fee9b503b080d358386d274e "$RUNNER_TEMP/signed.zip"
+          open_single 16273054614 572207faeb598f885c81605b2b561a9a33688a263e7cd4829d91eec2adbd4a90 "$RUNNER_TEMP/original-trial.zip"
+          unzip -q "$RUNNER_TEMP/signed.zip" -d "$base/source"
+          unzip -j "$RUNNER_TEMP/original-trial.zip" '*selected-cells.tar.gz' -d "$base/trial"
+          unzip -j "$RUNNER_TEMP/original-trial.zip" '*retained-cell-squares.npz' -d "$base/rank"
+      - name: Contract all five original controls and their full disjoint errors
+        run: |
+          bash -euo pipefail -c "$INSTALL"
+          python "$RUNNER_TEMP/science/r633_distributed_original_source_actions.py" "$RUNNER_TEMP/observations" "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-distributed-original-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          if-no-files-found: error
+          retention-days: 7
+
+  packet:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        side: [south,north]
+        piece: [0,1,2,3]
+    env:
+      REFERENCE_RUN: ${{ inputs.reference_run || github.event.workflow_run.id }}
+      RULE_SIDE: ${{ format('{0}-{1}', matrix.side, matrix.piece) }}
+      SIDE: ${{ matrix.side }}
+      PART: ${{ matrix.piece }}
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and read both rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze the signed meridian observer and check its inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          bash -euo pipefail -c "$INSTALL"
+          base="$RUNNER_TEMP/material"
+          mkdir -p "$base"/{model,weights,geo,controls,traces,bubbles,rules}
+          fetch() {
+            local run="$1" name="$2" dest="$3"
+            gh run download "$run" --repo "$GITHUB_REPOSITORY" -n "$name" -D "$base/$dest"
+          }
+          by_id() {
+            local id="$1" dest="$2"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$id.zip"
+            unzip -q "$RUNNER_TEMP/$id.zip" -d "$base/$dest"
+          }
+          fetch "$REFERENCE_RUN" "distributed-adjoint-bk-traces-$SIDE-$REFERENCE_RUN" traces
+          fetch "$REFERENCE_RUN" "distributed-adjoint-bk-interiors-$SIDE-$REFERENCE_RUN" bubbles
+          by_id 16244027785 model
+          by_id 16198068494 weights
+          by_id 16225684784 geo
+          echo "07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a  $RUNNER_TEMP/16225684784.zip" | sha256sum -c -
+          if [[ "$SIDE" == south ]]; then by_id 16315950126 controls; else by_id 16312604805 controls; fi
+          c++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -shared -fPIC "$RUNNER_TEMP/science/r623_verified_cap_synthesis.cpp" -o "$base/fft.so"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$base/rules/"
+          python -u "$RUNNER_TEMP/science/r633_distributed_adjoint_native_defects.py" packet "$base" "$RUNNER_TEMP/output" "$SIDE" "$PART" 4 "$base/fft.so"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-native-adjoint-actions-${{ matrix.side }}-${{ matrix.piece }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/output/
+          if-no-files-found: error
+          retention-days: 7
+  complete:
+    needs: [source,packet]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      REFERENCE_RUN: ${{ inputs.reference_run || github.event.workflow_run.id }}
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and read both rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: four-native-adjoint-actions-*-${{ github.run_id }}
+          path: ${{ runner.temp }}/material/packets
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: four-distributed-original-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/material/source
+      - name: Certify the complete Riesz residual and the original source observations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          bash -euo pipefail -c "$INSTALL"
+          base="$RUNNER_TEMP/material"
+          mkdir -p "$base"/{weights,gram,loads,extra}
+          gh run download "$REFERENCE_RUN" --repo "$GITHUB_REPOSITORY" -n "distributed-adjoint-loads-$REFERENCE_RUN" -D "$base/loads"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16198068494/zip" > "$RUNNER_TEMP/weights.zip"
+          unzip -q "$RUNNER_TEMP/weights.zip" -d "$base/weights"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16258440697/zip" > "$RUNNER_TEMP/extra.zip"
+          unzip -q "$RUNNER_TEMP/extra.zip" -d "$base/extra"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16347826891/zip" > "$base/gram/domain-lower.zip"
+          python -u "$RUNNER_TEMP/science/r633_distributed_adjoint_native_defects.py" join "$base" "$RUNNER_TEMP/output"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/output/"
+          cp "$base"/source/*.jsonl "$RUNNER_TEMP/output/"
+          jq -sc 'sort_by(.utc)' "$RUNNER_TEMP"/output/*.jsonl | tee "$RUNNER_TEMP/output/source-and-join-pulls.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-locked-source-on-four-distributed-observations-${{ github.run_id }}
+          path: ${{ runner.temp }}/output/
+          if-no-files-found: error
+          retention-days: 7
