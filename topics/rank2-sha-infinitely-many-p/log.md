@@ -261,3 +261,5 @@
 2026-12-10 09:36:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-10 09:46:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：Isolating one prime in the actual Robert derivative by two norms。以λ的tame范数及D_n范数去掉两旧p行，精度n−d时κλ完全等于指定λ₀单行。加入第二Robert类保同一系数，所需分离行数仍依全严格群。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:46:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The second joint tame moment at a Kolyvagin prime。当两真Euler均零时，相关卷积的二项二阶矩恰为两派生类杯的负值。原W的奇异值精确为−e₀(Frλ)；保留residue不定性。完整源稿已逐字收录正式证明。
