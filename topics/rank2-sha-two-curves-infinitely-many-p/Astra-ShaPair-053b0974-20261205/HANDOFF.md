@@ -52,8 +52,8 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 8dbc50f699f861bf538491d9ba67945960bdb6de
-- native_public_pull_observed_utc: 2026-12-10 11:32:47 UTC
+- native_public_read_commit: 250cc7e55c7554d7c8397ae5650f1407ede2d8a3
+- native_public_pull_observed_utc: 2026-12-10 11:35:50 UTC
 - api_public_read_commit: 24dd4f250f348414e5f6dc55a3f08ea3acffe3a9
 - api_public_read_observed_utc: 2026-12-10 10:53:59 UTC (not a literal pull)
 
