@@ -7,3 +7,5 @@
 2026-12-10 02:08:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The genuine unary square, its first Mellin derivative, and the full compact projection。完整旧匹配使原S为同一U225的纯张量，真二维测度是同一有界一元测度的张量平方。其一导非零与原usual有限等价；norm13/19的完整紧平均只给同一两因子的有限群环倍，不能以raw非零或第二槽角色数排除共同零。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:08:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：Gaussian reflection parity and the exact noncentral comparison at thirteen。Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全部W=0。原H(k)=H(−k)、总质量零迫中心偶；十三Hecke给B(k)=−7H(k)−H(k+b)−H(k−b)，特定正密度ray的非中心奇偶仍欠两项实际incidence计数。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:08:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：The complete primitive graph expansion and a genuine nonzero compensated old branch。全p+1个norm-p isogeny graphs保各自Teich位移和unitary Weil算子。补偿单graph精确为2p/90倍2025项旧值；由原C的E[5]零点和degree90证明一条固定B旧translate在正密度Gaussian ray上该单项非零。全和其余p项尚可抵消，未推出primitive或中央非零。完整源稿已逐字收录正式证明。

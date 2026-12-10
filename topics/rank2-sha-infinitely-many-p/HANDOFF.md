@@ -21,3 +21,9 @@
 Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全部W=0。原H(k)=H(−k)、总质量零迫中心偶；十三Hecke给B(k)=−7H(k)−H(k+b)−H(k−b)，特定正密度ray的非中心奇偶仍欠两项实际incidence计数。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
 
 实际同步：2026-12-10 02:08:28 UTC，Actions run 48454051367 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9cfab6ffd1a2144cb4eb969aa4944633c6d1da63**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1566补证：The complete primitive graph expansion and a genuine nonzero compensated old branch
+
+全p+1个norm-p isogeny graphs保各自Teich位移和unitary Weil算子。补偿单graph精确为2p/90倍2025项旧值；由原C的E[5]零点和degree90证明一条固定B旧translate在正密度Gaussian ray上该单项非零。全和其余p项尚可抵消，未推出primitive或中央非零。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+实际同步：2026-12-10 02:08:30 UTC，Actions run 48454051367 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9372b7ae65ea5a2e9f767486c00b969b8386d15f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
