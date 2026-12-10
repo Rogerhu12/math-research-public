@@ -1,0 +1,8 @@
+{
+  "source_commit": "84ac60aca155c8209a7df799749177bb46cde88e",
+  "retained_current_manifest": "results/runs/48473397361/extension-1-H020-free295-13steps-952tiles-original-spline-value-reuse/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2828,
+  "tracked_directory_before_bytes": 198691459,
+  "registry_sha256": "eb7631a95ecf460ecd6e1da009381f8c1674e50cd653b93b1fb1dc4e654fa2c8"
+}
