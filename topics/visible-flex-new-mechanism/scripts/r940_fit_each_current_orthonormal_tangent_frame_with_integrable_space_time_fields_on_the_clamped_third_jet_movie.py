@@ -17,7 +17,9 @@ class Patch:
         self.M=M
         self.y,self.u,self.shape=M.y,M.u,M.shape
         info,=root.rglob('actual-third-waist-jet-collar-on-the-same-initial-metric.json')
-        self.window=json.loads(info.read_text())['chosen']
+        metadata=json.loads(info.read_text())
+        if not metadata.get('held_geometry_pass',False):raise ValueError('no independently admissible whole cap waist transition')
+        self.window=metadata['chosen']
         _,parent=restore(root,M)
         self.parent=parent
         self.old=M.increments(parent)
