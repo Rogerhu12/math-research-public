@@ -1,0 +1,107 @@
+name: Additional true material cap inputs and complete midpoint actions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-additional-physical-cap-heights.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_additional_physical_cap_columns.py'
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+jobs:
+  cap-columns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_cap_trial_forms.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_free_cap_rows.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_additional_physical_cap_columns.py
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > "$RUNNER_TEMP/e68-rule-read.py" <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          changed=False
+          for path,want in [
+              ('README.md','6ca87415936647a893e6ea85735f96498077e27f'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+
+          set -o pipefail
+          python -u "$RUNNER_TEMP/e68-rule-read.py"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the original P4 fields and true 66 end actions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -eu
+          python -m pip install --only-binary=:all: numpy==2.2.6
+          python - <<'PY'
+          import concurrent.futures, os, pathlib, shutil, subprocess, urllib.request
+          base=pathlib.Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
+          for name,identity in [('r634_cap_trial_forms.py','ae031c9a949d18066e65a026a604865724e8f8cb'),
+                                ('r634_free_cap_rows.py','e697170d83d1e62b807997a8b6252ede40221ed8')]:
+              assert subprocess.check_output(['git','hash-object',str(base/name)],text=True).strip()==identity,name
+          class Redirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, url):
+                  child=super().redirect_request(req,fp,code,msg,headers,url)
+                  if child is not None:
+                      child.remove_header('Authorization')
+                  return child
+          data=dict(north=16270050610,south=16274230874,nmom=16269690664,smom=16272817948,
+                    n_nom=16271575954,s_nom=16274575745,n_weak=16272491103,s_weak=16274387284,
+                    banks=16244027785,ends=16322696546)
+          path=pathlib.Path(os.environ['RUNNER_TEMP'])/'extra-cap-inputs'
+          path.mkdir(exist_ok=True)
+          def restore(pair):
+              label,num=pair
+              req=urllib.request.Request(f'https://api.github.com/repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{num}/zip',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+              with urllib.request.build_opener(Redirect).open(req,timeout=180) as f,(path/(label+'.zip')).open('wb') as target:
+                  shutil.copyfileobj(f,target,1024*1024)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              list(pool.map(restore,data.items()))
+          subprocess.run(['python','-u',str(base/'r634_additional_physical_cap_columns.py'),str(path),'work/complete'],check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: additional-true-material-cap-data-${{ github.run_id }}
+          path: work/complete
+          if-no-files-found: error
+          retention-days: 7
