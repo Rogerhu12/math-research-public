@@ -159,3 +159,5 @@
 2026-12-10 17:49:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657。十三双轴乘积为固定实二次单位的负二十四次幂；同权加性算子给回原行的显式倍数。
 
 2026-12-10 17:52:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1656补证：Strict decrease from a higher single-conductor elementary divisor。若单导子最大有限长度至少四，则至少p减二再减原阶个混合斜率的真实指数降至少二。
+
+2026-12-10 17:52:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：Two nonzero logarithmic coefficients on the physical grid。两个实际有权对数均非零，原行与混合整行的一导不能同零，附项仍在伴随成分。
