@@ -1,20 +1,49 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [],
-  "entries": [
-    {
-      "number": 1635,
-      "source": "notes/2026-12-10-prescribing-the-entire-first-bockstein-on-the-strict-selmer-hyperplane-of-the-actual-cm-quotient.md",
-      "result": "results/R1635-prescribing-the-first-lifting-form-of-the-actual-cm-quotient.md",
-      "title": "Arbitrary first lifting forms on the strict Selmer hyperplane",
-      "summary": "在原Selmer群任选非零行，可用正密度导子同时指定其核上任意交替形式为实际CM商的第二层提升障碍。"
-    },
+  "supplements": [
     {
       "number": 1636,
-      "source": "notes/2026-12-10-prescribing-capitulation-modulo-divisibles-and-detecting-the-original-divisible-selmer-space-by-traces.md",
+      "source": "notes/2026-12-10-the-exact-shift-of-every-reduced-elementary-divisor-over-the-prescribed-prime-degree-fields.md",
       "result": "results/R1636-prescribed-capitulation-and-the-exact-selmer-trace.md",
-      "title": "Prescribed capitulation modulo divisibles and the exact Selmer trace",
-      "summary": "对任意剩余线R可预设限制在去可除商上的核，其辅助可除p挠的迹恰为R与原可除部分的交。"
+      "title": "The exact shift of all reduced elementary divisors",
+      "summary": "有限部分每对长度加一，唯指定直线在有限部分非零时一对不变；两域有限层Selmer群阶之比恰为一或p²。"
+    },
+    {
+      "number": 1632,
+      "source": "notes/2026-12-10-the-full-galois-group-of-the-seventh-toda-divisor-and-its-independence-from-the-old-cubic-markings.md",
+      "result": "results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md",
+      "title": "The full Galois group and the old cubic markings",
+      "summary": "第七Toda除子的全单项群与原三次标记独立，得到每种旧标记下的同时单根分布。"
+    },
+    {
+      "number": 1632,
+      "source": "notes/2026-12-10-the-two-schur-complements-of-the-original-ordinary-hankel-array-and-the-fixed-old-residues-of-its-first-return.md",
+      "result": "results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md",
+      "title": "The two Schur complements and the fixed old residues",
+      "summary": "普通Hankel阵两端余子式给出原逆质量读数，并将首回返写到固定旧极点。"
+    },
+    {
+      "number": 1634,
+      "source": "notes/2026-12-10-short-cm-directions-for-the-entire-two-type-fixed-divisor-and-a-convergent-double-difference-expansion.md",
+      "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
+      "title": "Short CM directions and a convergent double difference",
+      "summary": "两型固定除数可用次临界短方向实现，真实二差分解在整平面绝对正常收敛。"
+    }
+  ],
+  "entries": [
+    {
+      "number": 1637,
+      "source": "notes/2026-12-10-the-divided-trace-in-every-mixed-cyclic-field-of-a-two-prime-heegner-conductor.md",
+      "result": "results/R1637-the-integral-divided-trace-in-the-two-prime-mixed-fields.md",
+      "title": "The divided trace on every two-prime mixed field",
+      "summary": "双素每一非轴斜率的真实整商在两处分歧素数有精确交叉约化。"
+    },
+    {
+      "number": 1638,
+      "source": "notes/2026-12-10-the-third-cyclic-digit-and-two-visible-classes-in-the-usual-tate-shafarevich-group.md",
+      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
+      "title": "Two visible original classes from the third cyclic digit",
+      "summary": "第三位在全部斜率上给出原通常Sha的两条实际类组成的二次族，任一非零则至少p减二个斜率非零。"
     }
   ]
 }
