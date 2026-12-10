@@ -567,3 +567,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：容量接近上限，为 R566、R582、R618 的 27 件旧大型请求参数添加无损 gzip 及还原工作流。新树复算这些旧题例前，从仓库根执行 `python topics/visible-flex-new-mechanism/scripts/r940_lossless_gzip_and_exact_worktree_restore_of_historical_large_request_parameters.py --restore`；逐一在原处恢复输入，另有手改时拒绝覆盖。
 
 - A [同心整盘](notes/2026-12-10-the-axis-centered-strong-arc-gives-a-positive-pole-in-the-whole-nonmirror-lid-and-reduces-both-peaks.md) 谱.0878454、焦1.01514、极正，内盘仍变号。
+
+- A [角商守恒](results/R940-the-angular-height-quotient-solves-a-weighted-cofactor-equation-with-a-signed-energy-test-on-every-rim-superlevel.md) 同一入口须满足每个正层外通量≥0，签名能量量化负带负担。
