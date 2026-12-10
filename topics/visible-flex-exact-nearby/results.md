@@ -281,3 +281,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 真实六次横穿强制两极三次项非零](results/R634-six-boundary-signs-control-the-pole-on-the-normal-domain-branches.md)，任一正参数的正则盘及联合极限均有非零极点一阶形张量，参数远离零时有共同严格下界。
 
 - **已证明** [R634 固定全部目标法向圈的极区径向修复](results/R634-preserving-the-entire-normal-curve-at-every-projection-loss.md)，只改任一小解析极环内的径向度量即可同时恢复两个投影，正则时全圈角对应微分稠密，有限独立观测局部精确可控。
+
+- **已证明** [R634 在真实南帽上以角向量投影作固定全局坐标](results/R634-a-fixed-plane-domain-for-the-actual-southern-height.md)，雅可比>.448u，轴高满足固定域上唯一的凸 Monge–Ampère 问题，半径根对梯度 Lipschitz。

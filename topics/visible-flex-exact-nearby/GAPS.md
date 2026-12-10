@@ -207,3 +207,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [真实六次横穿强制两极三次项非零](results/R634-six-boundary-signs-control-the-pole-on-the-normal-domain-branches.md)下界尚非数值控制，须作用到边界失速及整圈对应。
 
 [固定全部目标法向圈的极区径向修复](results/R634-preserving-the-entire-normal-curve-at-every-projection-loss.md)尚须到达原目标并实现原环带的整圈对应，极区度量随调整改变。
+
+[在真实南帽上以角向量投影作固定全局坐标](results/R634-a-fixed-plane-domain-for-the-actual-southern-height.md)还需存在性与空间恢复。

@@ -1,1 +1,2 @@
-2026-12-10 22:35 UTC Astra-exact-e68bc6c3-20261206，更新 .github/workflows/exact-nearby-e68-process-history.yml，复核历史 Step5 清单链接及两份规则。
+2026-12-10 22:36 UTC Astra-exact-e68bc6c3-20261206，R634 在真实南帽上以角向量投影作固定全局坐标，雅可比>.448u，轴高满足固定域上唯一的凸 Monge–Ampère 问题，半径根对梯度 Lipschitz。
+处理整圈梯度、共同零点和反向积分。
