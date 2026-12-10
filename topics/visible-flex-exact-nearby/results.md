@@ -67,3 +67,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两档十二组全外逆四导](notes/2026-12-10-e68bc6c3-R634-four-derivatives-on-the-twelve-physical-groups.md)：移位2^77的四阶权控制含全部真端响应，37381的两物理臂另接。
 
 - **已证明** [R634 全十二组及两物理向同逆](notes/2026-12-10-e68bc6c3-R634-two-directed-physical-arms-in-the-whole-exterior.md)：原余37381档，两方向弱<80.551、四导强<584.643/656.692，含指定高源的起发物理高度。
+
+- **已证明** [R634 完整第三物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：南北原2、3、4，三阶逆<2.311，含全外逆弱<77.44、四导<465/627；现余37380。
