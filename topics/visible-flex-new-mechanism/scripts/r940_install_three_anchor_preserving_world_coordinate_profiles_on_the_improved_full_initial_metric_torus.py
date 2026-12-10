@@ -181,6 +181,7 @@ def main():
     data=[evaluate(A,R,K,b,clock,wt,sq,None,False) for R,K,b in zip(Rs,atlases,banks)]
     q=unique_rows(np.vstack((sq,A.required,*[w.reshape(-1,3)[:,1:] for _,w in data],points((51,57),.643))))
     sites=unique_rows(np.vstack((A.hot,A.A.A.g['BG'].x[::4],points((43,47),.313))))
+    q=unique_rows(np.vstack((q,sites)))
     baseline,bs=evaluate(A,Rs[0],atlases[0],banks[0][:1],clock,ht,q,sites,True)
     budget=float(baseline[0,:2].max());allresults=[];best=None
     for h,(R,K,bank,(vv,ww)) in enumerate(zip(Rs,atlases,banks,data)):

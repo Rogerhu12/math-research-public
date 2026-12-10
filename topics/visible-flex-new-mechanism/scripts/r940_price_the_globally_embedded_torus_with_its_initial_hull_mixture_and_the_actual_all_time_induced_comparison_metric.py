@@ -111,6 +111,7 @@ def main():
     q=unique_rows(np.vstack((hwork,A.required,*[ww.reshape(-1,3)[:,1:] for _,ww in rough],points((51,53),.293))))
     tt=np.unique(np.r_[wt,A.ts,A.clock,(clock[1:]+clock[:-1])/2,(np.arange(89)+.663)/89])
     fg=unique_rows(np.vstack((A.hot,A.A.A.g['BG'].x[::4],points((39,43),.589))))
+    q=unique_rows(np.vstack((q,fg)))
     base,ww=price(W,widths[0],clock,banks[0][:1],tt,q,fg)
     budget=max(base[0,:2]);best=None;measured=[]
     for j,(width,bank,(values,_)) in enumerate(zip(widths,banks,rough)):
