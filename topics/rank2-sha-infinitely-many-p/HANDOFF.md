@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：96e9c1010e09832e572b0b7f352270ea224225f6
+最近读过的提交：432b0df368fb68391e9740083bba4c94cc598b1b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -36,3 +36,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1597补证：All elementary divisors from one global matrix
 
 任一约化类型下全局二阶矩阵的奇数位给出高权群所有初等因子；增长对的数目是原通常余秩的一半。[完整证明](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md)。
+
+### R1597补证：Absolute inert orders and the Smith slopes
+
+惯性处全群长为原有符号商在对应权点赋值的两倍，全部增长对斜率和等于该商在原点的阶。[完整证明](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md)。
