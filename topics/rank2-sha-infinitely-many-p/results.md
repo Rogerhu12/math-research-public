@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1609（Simple Smith pairs and the ordinary anticyclotomic height rank）**。普通处高权群中斜率一的增长对数恰为原反圆周高度秩的一半，至少有一对，无须假设原通常主部有限。[完整证明](results/R1609-simple-smith-pairs-and-the-ordinary-anticyclotomic-height-rank.md)。
+
 - **R1608（One elliptic coordinate for the full conductor-one field）**。所有充分大素数适用同一原点判据；一个真实目标椭圆坐标生成全首层，整数环统一至多损失七位。[完整证明](results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md)。
 
 - **R1607（The common spectral primitive of the actual ordinary cylinders）**。真实测度各剩余类全部负矩的指数变换同时代数独立，无穷尾的预解式满足固定微分方程。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。

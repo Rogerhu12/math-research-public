@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：aae3e4afcc667e8154d57e278332e1cd794b60bb
+最近读过的提交：69f9cc1d8b001a4c7a3a1a00a5402499af93cbc1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1590、R1593–1594、R1596 的原普通一导同时可由积分秩、反向单射线原函数分母、特殊纤维迹和有限值表测出。待在无穷 $p$ 排除平凡角色的精确抵消。R1585–1589 的格、主部和矩阵问题仍见缺口表。
 
 ## 新增数学结论
-
-### R1599补证：A split auxiliary conductor and independent leading factors
-
-同一旧三次CM因子可引入分裂辅助导子，在去除原椭圆因子后得到独立的首系数。[完整证明](results/R1599-the-fourth-derivative-at-every-nontrivial-angle.md)。
 
 ### R1600补证：The ordinary companion, its logarithm and its finite quotient
 
@@ -124,3 +120,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1608：One elliptic coordinate for the full conductor-one field
 
 所有充分大素数适用同一原点判据；一个真实目标椭圆坐标生成全首层，整数环统一至多损失七位。[完整证明](results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md)。
+
+### R1609：Simple Smith pairs and the ordinary anticyclotomic height rank
+
+普通处高权群中斜率一的增长对数恰为原反圆周高度秩的一半，至少有一对，无须假设原通常主部有限。[完整证明](results/R1609-simple-smith-pairs-and-the-ordinary-anticyclotomic-height-rank.md)。
