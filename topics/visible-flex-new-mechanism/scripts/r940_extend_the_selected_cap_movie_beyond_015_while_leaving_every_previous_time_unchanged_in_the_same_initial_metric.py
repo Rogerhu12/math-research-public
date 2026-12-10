@@ -5,7 +5,7 @@ import sys
 import numpy as np
 import clarabel
 from scipy import sparse
-from r940_move_the_terminal_cap_and_every_interior_phase_toward_one_initial_metric_with_the_true_waist_and_an_explicit_time_remainder import Joined,FinalPair,Chart,TAU,metrics,allowed,direction
+from r940_move_the_terminal_cap_and_every_interior_phase_toward_one_initial_metric_with_the_true_waist_and_an_explicit_time_remainder import Joined,FinalPair,Chart,TAU,metrics,allowed,direction,guard
 from r940_continue_the_sixth_short_cap_movie_with_integrable_world_fields_guided_by_the_two_endpoint_orthonormal_tangent_frames import Family
 from r940_join_the_two_attained_worlds_along_the_true_waist_homotopy_and_correct_the_interior_phases_in_one_fixed_material_metric import lift_waist,price,curvature,selection
 
@@ -107,4 +107,57 @@ def main(root,out):
     if geometric:np.savez_compressed(out/'selected-forward-short-waist-interval.npz',coeff=coeff,dt=dt,blend=lam,centers=full.P.centers,m=4,D0=world.D)
     result=dict(original_time=.15,new_time=.15+dt,secant_blend=lam,candidates=choices,base=metrics(base),best=best,accepted=history,held=held,final=final,retained_times=added,new_held_geometry_pass=geometric)
     (out/'actual-extended-short-waist-interval.json').write_text(json.dumps(result));print('INDEPENDENT FORWARD INTERVAL',json.dumps(result),flush=True)
-if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]))
+def recover(root,out):
+    """Independently compare the stored physical fields without repeating the optimization."""
+    import hashlib
+    out.mkdir(exist_ok=True)
+    f,=root.rglob('actual-distributed-global-two-cap-fields.npz')
+    world=FinalPair(root,f)
+    f,=root.rglob('actual-regular-complete-material-disk-on-the-selected-cap-worlds.npz')
+    reg=np.load(f)['chart']
+    files=sorted(root.rglob('accepted-forward-cap-*.npz'))
+    if len(files)!=12:raise ValueError(('expected 12 actual physical fields',len(files)))
+    fields=[]
+    hashes=[]
+    for j,f in enumerate(files):
+        a=np.load(f)
+        if float(a['dt'])!=.0075 or float(a['blend'])!=.35 or int(a['m'])!=4:raise ValueError(f.name)
+        fields.append(a['coeff'])
+        hashes.append(hashlib.sha256(f.read_bytes()).hexdigest())
+    ys=np.unique(np.r_[0.,(np.arange(65)+.591)/65,np.arange(51,512,9)/512,1-4e-7])
+    us=TAU*(np.arange(83)+.679)/83
+    work=Forward(root,world,Chart(),reg,ys,us,np.linspace(0,1,13),4)
+    work.select(.0075,.35)
+    extra=work.exchange(fields[-1])
+    times=np.unique(np.r_[np.linspace(0,1,21),work.s])
+    yy=np.unique(np.r_[0.,(np.arange(123)+.713)/123,np.arange(512)[::4]/512,1-1.8e-7])
+    uu=TAU*(np.arange(131)+.719)/131
+    fine=Forward(root,world,Chart(),reg,yy,uu,times,4)
+    fine.select(.0075,.35)
+    if not np.array_equal(np.load(files[0])['centers'],fine.P.centers):raise ValueError('different achieved spatial basis')
+    checked=[]
+    selected=None
+    best=(np.inf,np.inf)
+    parent=None
+    final=None
+    for j,C in enumerate([np.zeros_like(fields[0])]+fields):
+        rows,_,_=fine.scan(C,True)
+        e,last,g=metrics(rows)
+        excess=max(0.,g[0]-1.,world.D/10-g[1],g[2]-1.00001,.99999-g[3])
+        at=max(rows,key=lambda x:x['peak'])
+        checked.append((j,e,last,g,.15+.0075*at['s'],at['where'],rows[-1]['where']))
+        if j==0:parent=metrics(rows)
+        if (excess,e)<best:
+            best=(excess,e)
+            selected=j
+            final=rows
+            if excess==0:
+                np.savez_compressed(out/'selected-forward-short-waist-interval.npz',coeff=C,dt=.0075,blend=.35,centers=fine.P.centers,m=4,D0=world.D)
+        print('INDEPENDENT STORED CAP',checked[-1],flush=True)
+    data=dict(original_time=.15,new_time=.1575,secant_blend=.35,base=parent,best=selected,held=checked,final=final,retained_times=extra,new_held_geometry_pass=bool(best[0]==0),source_members=hashes)
+    (out/'actual-extended-short-waist-interval.json').write_text(json.dumps(data))
+    print('RECOVERED FORWARD INTERVAL',json.dumps(data),flush=True)
+
+if __name__=='__main__':
+    run=recover if len(sys.argv)==4 and sys.argv[3]=='--held-only' else main
+    run(Path(sys.argv[1]),Path(sys.argv[2]))
