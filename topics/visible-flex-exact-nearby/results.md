@@ -104,3 +104,7 @@ WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、2
 ## 两个真实波的同元配对与紧支角项（2026-12-10，e68）
 
 [新核](notes/r508_physical_material_integral/r633_paired_material_wave_observations.py)只读原4119元/两端节点和五泡，用高阶原函数(Pₖ−Pₖ₋₂)/(2k−1)及其径导数恢复两个真实波。先有号合并再求三槽质量；正频归一正弦的实际乘子为a_|j−k|−a_{j+k}。在20个宿主元内逐943片积七形状矩，测试pθ∈P6故可精确插入时间正交投影；乘子半径、脉冲与浮点费保留。[临时差异](notes/r508_physical_material_integral/r633_paired_material_wave_source.patch)只应用于固定旧源码，保原m qτ、系数漂移、Fb、全部弱值和原bank费；旧R596候选仍独立。由已证3.134679e−10出发，最多六次有理回代。新增改进额以实际逐向检查为准。
+
+## 原指定响应：全部4119元与八个强槽（2026-12-10，e68）
+
+[完整证明](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)，[末八元与全槽峰](notes/r508_physical_material_integral/r633-complete-specified-source-material-jets.json)，[四次读规](notes/r508_physical_material_integral/r633-eight-material-jets-actual-pulls.json)。48502800427/j149002043319成功，原七Hss均<.000630996，4116 Hst<.000221847023。root另按原各表逐项取交，核完整原32952项、新旧八处对应、最终1113622B全表及每槽峰位，SHA256 d7c752bb33a6af11198b558fc1993a228d363768e218bac2d058c57633f33f6e。全实最大.000997624049549808@2658。以原高闭场.00114宽和低场1062阶的奇偶泰勒界，独立有理核实.000021带上平方界<(.000999826)²。该场限于355+原两闭方向、同一指定源，不能转全频强逆；本结论也不等于两侧C²自动匹配。

@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:12:02.627296+00:00。未完成，继续闭题。**
-[截至739ac3a的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/739ac3a3b2a1fc980761005f858b78a402c483da/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至a29ed6a的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/a29ed6a1ab20712fcbe00ade26e1035bc3e72c1a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -30,7 +30,7 @@
 原B4连续逆≤1e8；355全4119/全径Z/两帽mean/16ηκ双gauge；实际四观测、连续角观测及余维四的原价和域见前交接。全域1e−6未证。
 [两真实波与六次向上回代](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)全4119/11906原Fb/943脉冲panel、两真帽、两参数、五控+共同hull、P6+Z全保；仅P354×P354用单header，另留11倍对照。六次无极限代换从原scalar-driven上界得到末unheld<3.134679e−10、held<3.188815e−10，s1/s3<5.443570e−17/5.358776e−17。root核原slab/MEREN和所有有理回代、每轮六组16顶点。此仅固定低响应，原两高波另计，不是1e−10或uniform球。
 
-[原波同元有号P6](notes/r508_physical_material_integral/r633_paired_material_wave_observations.py)同两原真wave/八方向/943panel；保P6+Z、弱值和完整银行余。新CI按已证unheld开始；结果待实测。余8元工步48502800427进行中。
+[原波同元有号P6](notes/r508_physical_material_integral/r633_paired_material_wave_observations.py)同两原真wave/八方向/943panel；保P6+Z、弱值和完整银行余。新CI按已证unheld开始；结果待实测。CI48503271000已成，原八向数待核。
 
 ## 闭C²代表与强域当前范围
 
@@ -39,8 +39,8 @@
 2032/转折/外端/真P5补项全部已证，原失败、参数/gauge/phase与CI见前交接。
 [17真紧支元](notes/2026-12-10-e68bc6c3-R633-the-compact-parameter-in-seven-retained-height-measurements.md)3142..3158全部八槽<.001、max<.000893799465@3147，ξ三导/held/原参数/gauge/phase齐全。完整6035B JSON f7333117…89c6已存；独立CI48493032754成功，38槽仅1 ULP差(max1.085e−19)，所有metric检查相同，不能称逐字复现。
 [原全4119覆盖](notes/r508_physical_material_integral/r633-all-annular-coverage.json)/[54实际pull](notes/r508_physical_material_integral/r633-all-annular-rules.json)原2620，合紧支17为2637；root已读全表。[有号PAP乘子](notes/2026-12-10-e68bc6c3-R633-signed-radial-multipliers-on-the-original-annulus.md)保2E·Hst、D·Htt和全P(JF)，44片实测1480过1473，CI48497757492成功45/45，合4110/4119；原11×header/全残差/8192连续余齐全。
-[北端有号双端差](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)两面±EPS/5泡+7高度，CI48498951687成功，[完整输出](notes/r508_physical_material_integral/r633-two-north-physical-dipoles.json)4117八槽过；4116 Hss<.000972258过，Hst .001104282仍余。**现合4111/4119，余8元：1231/1232及1550..1554仅Hss，4116仅Hst**。root已独核两join及1480/4119表每元、45次pull和北端全数；非uniform强球或全逆。
-[45次实pull](notes/r508_physical_material_integral/r633-joint-radial-hessian-actual-pulls.json)与全表索引已存。仅余8元：新核用同域有限q与PAP相消，4116在整Dirichlet方程加入q和其全端面，保旧响应与增量；三个工步合一join待真实执行，未先计入。
+[北端有号双端差](notes/r508_physical_material_integral/r633_north_two_radial_observations.py)两面±EPS/5泡+7高度，CI48498951687成功，[完整输出](notes/r508_physical_material_integral/r633-two-north-physical-dipoles.json)4117八槽过；4116 Hss<.000972258过，Hst .001104282仍余。此前4111，保[45次pull](notes/r508_physical_material_integral/r633-joint-radial-hessian-actual-pulls.json)。
+[指定响应4119全过](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)同低355+两闭高场，原七元用有限q的PAP整项；4116分开原十三观测及新增量并保q端差。八槽实峰.00099762404955@2658，physical |Imθ|≤.000021全槽<.000999826。root从原始/紧支17/有号1480/北两元到末八逐项独核全部32952槽；[三片+join四次pull](notes/r508_physical_material_integral/r633-eight-material-jets-actual-pulls.json)，48502800427全成。仅指定响应，非uniform逆或强管Wiener。
 
 [整环uniform非线性源](notes/2026-12-10-e68bc6c3-R633-uniform-physical-source-prices-and-the-two-polar-means.md)原4119元六标量+三metric槽各.001，min W>.62573117；SS/SM/MM全角强零端Z<.345729/2.091311/4.823574。独立2^−112整数外包核完全部49428原行系数和86499七形状系数。polar两mean只在指定Wiener管，未给接收逆、全phase、χJF/C及完整强球。
 
@@ -48,4 +48,4 @@
 
 R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
 
-API rule/tree check 2026-12-10 08:17:38 UTC @a3bc2f0019d744ff3657adc742c1d915aba30c54; not a native pull.
+API rule/tree check 2026-12-10 08:23:44 UTC @53e872cf2ddfa17b861ae552b4a61df40bcebc28; not a native pull.
