@@ -12,9 +12,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_changed_physical_frenet_torus.py, args: '0', word: changedPhysicalQuarterRoots0}
-          - {driver: quarter_screw_changed_physical_frenet_torus.py, args: '1', word: changedPhysicalQuarterRoots1}
-          - {driver: quarter_screw_changed_physical_frenet_torus.py, args: '2', word: changedPhysicalQuarterRoots2}
+          - {driver: quarter_screw_true_turn_density_and_shaped_cross_sections.py, args: '0', word: trueTorusTurningRadius0}
+          - {driver: quarter_screw_true_turn_density_and_shaped_cross_sections.py, args: '1', word: trueTorusTurningRadius1}
+          - {driver: quarter_screw_true_turn_density_and_shaped_cross_sections.py, args: '2', word: trueTorusTurningRadius2}
+          - {driver: quarter_screw_true_turn_density_and_shaped_cross_sections.py, args: '3', word: trueTorusTurningRadius3}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -56,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
