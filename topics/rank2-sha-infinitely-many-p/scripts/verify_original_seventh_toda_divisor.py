@@ -1,0 +1,120 @@
+"""Find the simple roots of the physical seventh Toda section in the 7-adic origin disk."""
+
+import hashlib
+import json
+from functools import lru_cache
+
+from flint import fmpz_poly
+
+
+x = fmpz_poly([0, 1])
+one = fmpz_poly([1])
+cube = x**3
+curve = cube + 1
+psi5 = 32 * curve**2 * (cube**2 + 20 * cube - 8) - 27 * cube * (cube + 4)**3
+old = (
+    cube * curve * (cube - 8)**2 * (cube + 4)
+    * (cube**3 - 96 * cube**2 + 48 * cube + 64)
+    * psi5 * (7 * cube**2 - 4 * cube + 16)
+)
+
+
+def exact_quotient(numerator, denominator):
+    quotient, remainder = divmod(numerator, denominator)
+    assert remainder.is_zero()
+    return quotient
+
+
+def primitive(polynomial):
+    factor = int(polynomial.content())
+    if int(polynomial.leading_coefficient()) < 0:
+        factor = -factor
+    return exact_quotient(polynomial, fmpz_poly([factor]))
+
+
+def toda_seventh():
+    previous, current = one, old
+    for index in range(1, 7):
+        derivative = current.derivative()
+        numerator = (
+            4 * curve * (current * derivative.derivative() - derivative**2)
+            + 6 * x**2 * current * derivative - 90 * index * x * current**2
+        )
+        previous, current = current, exact_quotient(numerator, previous)
+    assert current.degree() == 315
+    assert int(current[315]) == -(35 * 720)**7 or int(current[315]) == (35 * 720)**7
+    assert all(current[index] == 0 for index in range(316) if index % 3)
+    return current
+
+
+@lru_cache(maxsize=None)
+def division(index):
+    """The odd division polynomial or the even one divided by 2y."""
+    if index in (1, 2):
+        return one
+    if index == 3:
+        return 3 * x * (cube + 4)
+    if index == 4:
+        return 2 * (cube**2 + 20 * cube - 8)
+    half = index // 2
+    if index % 2:
+        left = division(half + 2) * division(half)**3
+        right = division(half - 1) * division(half + 1)**3
+        if half % 2:
+            right *= 16 * curve**2
+        else:
+            left *= 16 * curve**2
+        return left - right
+    return division(half) * (
+        division(half + 2) * division(half - 1)**2
+        - division(half - 2) * division(half + 1)**2
+    )
+
+
+def valuation7(integer):
+    integer = abs(int(integer))
+    assert integer > 0
+    valuation = 0
+    while integer % 7 == 0:
+        integer //= 7
+        valuation += 1
+    return valuation
+
+
+def origin_data(poly):
+    """Count roots in the formal disk after passing to 1/x^3."""
+    poly = primitive(poly)
+    assert poly.degree() % 3 == 0
+    assert all(poly[index] == 0 for index in range(len(poly)) if index % 3)
+    reverse = [int(poly[index]) for index in range(poly.degree(), -1, -3)]
+    number = next(index for index, value in enumerate(reverse) if value % 7)
+    return {"degree_on_quotient": len(reverse) - 1, "origin_count": number,
+            "constant_valuation": valuation7(reverse[0])}
+
+
+def main():
+    target = toda_seventh()
+    primitive_target = primitive(target)
+    assert valuation7(target.content()) == 0
+    simple_or_higher = primitive(primitive_target.gcd(primitive_target.derivative()))
+    radical = primitive(exact_quotient(primitive_target, simple_or_higher))
+    multiple_radical = primitive(radical.gcd(simple_or_higher))
+    simple = primitive(exact_quotient(radical, multiple_radical))
+    torsion49 = division(49)
+    assert torsion49.degree() == 1200 and torsion49.leading_coefficient() == 49
+    common = primitive(simple.gcd(torsion49))
+    simple_without_torsion49 = primitive(exact_quotient(simple, common))
+    records = {
+        "target": origin_data(target),
+        "multiplicity_one": origin_data(simple),
+        "multiplicity_one_without_49_torsion": origin_data(simple_without_torsion49),
+    }
+    assert records["target"]["origin_count"] == 21
+    assert records["target"]["constant_valuation"] == 7
+    report = json.dumps(records, separators=(",", ":"), sort_keys=True)
+    print(report)
+    print("sha256", hashlib.sha256(report.encode("utf-8")).hexdigest())
+
+
+if __name__ == "__main__":
+    main()
