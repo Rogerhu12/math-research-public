@@ -28,6 +28,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[R634 一条真转折圈完整柯西迹的唯一性](notes/2026-12-10-e68bc6c3-R634-uniqueness-from-one-complete-physical-cauchy-ring-at-a-simple-turn.md)整根不可不动地单改另一侧负带，仍需两端匹配。
+
 [实际等纬点](results/R634-fixing-the-actual-latitude-on-the-two-closed-angle-meridians.md)已有真体空间方向对齐，仍需整个像的距离排除及全帽。
 
 [R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)须证真实来向与接收落入同一分支，仍有全函数条件。

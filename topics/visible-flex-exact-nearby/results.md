@@ -201,3 +201,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)，每张正盘全幅迹的邻域可用扇区迹在未匹配方向中各消一实量。
 
 - **已证明** [R634 闭角真体的同纬度点](results/R634-fixing-the-actual-latitude-on-the-two-closed-angle-meridians.md)，原中线闭角解宽轴指定点经真轴旋转π/3后，方向在窄轴T∈(.55255,.55465)精确取到。
+
+- **已证明** [R634 一条真转折圈完整柯西迹的唯一性](notes/2026-12-10-e68bc6c3-R634-uniqueness-from-one-complete-physical-cauchy-ring-at-a-simple-turn.md)，同一整根的高度和径向导数确定相邻全负带的C²标量，适用于原中线两端。

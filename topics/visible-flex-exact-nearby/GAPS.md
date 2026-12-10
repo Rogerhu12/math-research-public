@@ -127,3 +127,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 两真接收盘各消一条空间周期实约束](results/R634-the-spatial-period-removes-one-real-row-at-each-receiver.md)，须证真实来向与接收落入同一分支，仍有全函数条件。
 
 [R634 闭角真体的同纬度点](results/R634-fixing-the-actual-latitude-on-the-two-closed-angle-meridians.md)，等纬关系已落到闭角真环带；完整几何门仍需全像排除及完整匹配。
+
+[R634 一条真转折圈完整柯西迹的唯一性](notes/2026-12-10-e68bc6c3-R634-uniqueness-from-one-complete-physical-cauchy-ring-at-a-simple-turn.md)，整根不可不动地单改另一侧负带，仍需两端匹配。
