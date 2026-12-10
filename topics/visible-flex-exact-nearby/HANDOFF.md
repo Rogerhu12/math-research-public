@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：4ad2f5d2fc20a37ffe179025e15d9bfd6712f651。
+最近读规：d1e5de942137d79a762e6643fa341b1f5bcb5a8e。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -70,3 +70,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 同一场经线重构](notes/2026-12-10-e68bc6c3-R634-one-sided-frame-recovery-and-the-actual-two-row-correction.md)：固定南端，两守恒修正的三分量影响<4.982e−6，余用逐角积分；尚须Gauss和握片。
 
 - **已证明** [R634 全波正交余量](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)：原真实首次插入<752，全12组再消176，余33120；整已解弱<72.2、四阶363/581。
+
+- **已证明** [R634 负域共同解析宽](notes/2026-12-10-e68bc6c3-R634-a-common-angular-width-for-causal-iteration-across-the-negative-annulus.md)：同一强管双特征实斜率<1.417975/1.457757，因果反复只损一次2.152。返射边界另计。
