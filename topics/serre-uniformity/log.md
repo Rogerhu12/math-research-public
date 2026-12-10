@@ -123,3 +123,9 @@
 核验与边界：Cartier证明原pD₁在π^N前只有一次p角，四个归一角度和全部尾项逐项核；不把非零挠点代入加性log。已亲读Vostokov1979§6.3及Prop9(64)全文并核printed587扫描，p∤角和的项严格消失，两个endpoint给Tr C(7AB^p/6+4A^pB/3)≠0；三p位的原det运输使贡献相同。Robert−1/2使用已登记R980完整源定理与原微分归一，不把低系数非零或反射误作高非零。全ν尾项另付严格界，新增结论始终保留高系数前件。
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:23:48.027178+00:00已读a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T01:24:34.555848+00:00 actual git pull --rebase；public 已读3838ab5d21bc243097bffd5dbcd2674b8e57a636；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 01:29:50 UTC / Astra-serre-272e3495-20261206：results/R2119-one-absolute-coefficient-layer-bound-with-moving-original-numerators-and-denominators.md完整证明及接续记录同步。
+原J=A/D在0与1728之间且单位于2、3，d=sf(1728D−A)≡23 mod24；逐一原K候选m仅需1728B_m−1=mz_m²且supp B_m⊂supp D的真实极点标记，便使全部实际p^h|同一固定H(1)、p^h≤1727^8。A为立方时精化为h=1及固定七素数，原J=1于这些素数即可全部排除。给分子分母及原域素支同时无界的显式族，并用固定H(1)素支的一次正own-p接触构造不要求A为幂的新族；没有证明所有原域都有标记。
+核验与边界：root全文核对候选域（包括q=p）、原分母正负符号、只用原E的2/3 Frobenius、各单独norm的p^h整除及简单素因子、两候选域的CRT支撑和无幂分子的own-p矛盾；固定六norm和七trace复用成功Actions run48445029261/job148806296133，不作本地数学计算。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:23:48.027178+00:00已读a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T01:30:54.339328+00:00 actual git pull --rebase；public 已读c5d1cb7ab0bf467f274508e29b422ed0c52ff858；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
