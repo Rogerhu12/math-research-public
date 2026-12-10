@@ -1,4 +1,4 @@
-name: Enclose every ordered supporting chord of the northern inner rolling centers
+name: Audit all edge supports with positive dyadic component error bounds and finer roots
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -55,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('5382d9a1f9454ec1600d056ffb750d9ad74a86e1',11475)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('4add16ec0d0299e5c0dadbfb9ebe0e69a8d7dd0e',6232)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -76,11 +76,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_rolling_support.py '${{ matrix.block }}' | tee runtime/registered-scalars.log
+          python quarter_screw_positive_errors.py '${{ matrix.block }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-rolling-support-${{ matrix.block }}-${{ github.run_id }}
+          name: osc-s4-positive-vector-errors-${{ matrix.block }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
