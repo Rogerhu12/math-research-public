@@ -1,4 +1,4 @@
-name: Develop two wider exact S4 bands with new ruling collars to a true 57 over 64 endpoint
+name: Develop new S4 shoulders against true off-pole initial material routes
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_wider_ruling_initial.py, args: '40 23 4 12 0', word: wider0}
-          - {driver: quarter_screw_wider_ruling_initial.py, args: '48 27 4 16 1', word: wider1}
-          - {driver: quarter_screw_fiftyseven_marks.py, args: '', word: new57endpoint}
+          - {driver: quarter_screw_diagonal_path_shoulder.py, args: '40 23 16 0', word: bowed0}
+          - {driver: quarter_screw_diagonal_path_shoulder.py, args: '48 27 22 1', word: bowed1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -58,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('71d216c9bb8853d9f50489a4dc5d79da71d4799b',9673)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('6fb30cfe393e333098be22ca47d13940dba257d0',15622)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -95,7 +94,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-enlarged-core-ruling-gauges-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-new-diagonal-material-shoulders-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
