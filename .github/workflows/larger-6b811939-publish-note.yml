@@ -6,8 +6,9 @@ on:
     paths: [.github/workflows/larger-6b811939-publish-note.yml]
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: larger-6b811939-publication
+  group: larger-6b811939-short-publication
   cancel-in-progress: false
 jobs:
   publish:
@@ -22,6 +23,14 @@ jobs:
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
       LARGER_EDIT_BLOB: d0a665d7c35c30e0f1a5b3448ce1e6b61529f1eb
     steps:
+      - name: Retire the two superseded administrative publication attempts
+        run: |
+          for id in 48606155245 48608636245; do
+            state=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq .status)
+            if [ "$state" != completed ]; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/cancel" || test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id" --jq .status)" = completed
+            fi
+          done
       - name: Pull rules and publish the complete small text batch
         shell: bash
         run: |
