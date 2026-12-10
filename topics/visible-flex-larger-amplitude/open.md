@@ -31,3 +31,5 @@ R1545 pays the selected h0=3/16, 49-layer, nq8192, eta1.2e-7 half-turn support w
 [R1546](results/R1546-finite-endpoint-curvature-capacity-on-the-quarter-screw-cap.md) 的真端点矩给充分薄接领后的自由帽物理有符号面积门。有限宽 .0025 的门值尚须验证，长条真内部共度量须经整肩连到硬边，随后在同一闭体核全时三 Gram 和法管。
 
 R1547 gives a strictly nonumbilic K=.36 disk and stationary asymmetric backing with their own full signed hard tubes and seventeen-mark allowance. One fixed radial-metric connecting disk and control of its completed diameter and tube are still needed. [R1547](results/R1547-a-nonumbilic-positive-spindle-and-a-stationary-asymmetric-backing.md).
+
+[R1547 fixed-width continuation](results/R1547-a-fixed-negative-curvature-width-on-the-mounted-spindle.md) extends the same spindle by a smooth curvature-sign change and another 0.035 of exact K=-.30, retaining the same hard initial diameter allocation, all seventeen material marks and the global signed hard tube. The connector to the stationary flat rim still needs its metric and geometric closure.
