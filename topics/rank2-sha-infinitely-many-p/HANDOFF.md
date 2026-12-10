@@ -15,3 +15,5 @@
 Jha–Majumdar–Sury的cube-sum恒等式与Heath-Brown–Moroz二元三次素值定理给u=dℓ，任意预设split ramification及有限Frobenius都可付，且参考真正秩、原bad迫二阶为零。唯一新增ℓ满足(30d/λ)3=1；整moving Godement角仍需保留。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
 
 实际同步：2026-12-10 00:23:10 UTC，Actions run 48439192553 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c9dd286522e516dffaa21c5e53c55b700a75f590**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-10 00:25:32 UTC，本机部分克隆实际 `git pull --rebase --no-stat origin main`；本次已读 origin/main **573010753f4131a45687f657f6f67c95b37fb71b**，根 README 与本课题 README diff 均为空。
