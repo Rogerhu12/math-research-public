@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp**（已证明）：[完整证明](results/R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp.md)。任意实际域上缺某 m≥p^{1/2+ε} 的允许阶，则 log⁺|J|≪p^{1/2+η}。因而所有整 J 大 p 在每个指定 CM 系统上都出现每个这样的大阶，含本原阶；非整缺大阶则分母占全高的比例趋一。
+
 - **R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system**（已证明）：[完整证明](results/R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system.md)。对每一普通理想类截出的 CM theta 行，任意同一整周链上的归一化周期在 k 上按 Artin 理想平移；一行非零便给所有类周期上界的几何平均下界 exp(−O(log N+√D log²D/h))。对类群满轨可在最优商上直接使用。
 
 - **R2119-an-octahedral-positive-series-charges-all-actual-quotients-at-once-for-every-noncube**（已证明）：[完整证明](results/R2119-an-octahedral-positive-series-charges-all-actual-quotients-at-once-for-every-noncube.md)。J 非有理立方时任意选取全部实际商域和层深，合积 P 迫正奇 1728 接触与非三倍零极的总根积 ≫P^{2−ε}；删尽所选系数素后仍 ≫P^{1−ε}。S₄ 的三维单项表示配平凡表示，复共轭使所有层同时付给同一整数。
