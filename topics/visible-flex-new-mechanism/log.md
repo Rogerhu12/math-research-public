@@ -26,3 +26,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - Exact2e7 background and all three82e97 maps stay explicit; 1180 new physical increments use complete six-jet composition and full mean derivatives.
 - Nonlocal energy rows and both metric eigenvalues share one declared maximum objective, while all actual physical constraints are repriced and all candidates persisted.
 - A separate fixed-rim geodesic-curvature diagnostic and final independent grids prevent transferring another branch’s exact metric or tube assertions.
+
+- 04:31 UTC. 48469693882 recovered the twelfth forward world and selected the 11th whole-interval correction. The true $[0,.1575]$ movie of fixed initial world 114 has held full Gram peak .03242702031, focal .99341125 and terminal material lower bound .10034990. All-position coefficients and the two immutable ZIP hashes are in the fifth-sphere result.

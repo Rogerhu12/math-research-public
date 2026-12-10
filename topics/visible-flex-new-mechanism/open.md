@@ -40,7 +40,7 @@
 
 ## C exact jet extension
 
-第五球定周长后冻结真实 $g_*=F_0^*e$；初reach>.24828443、D<2.078080000034，末腰双标/像下界.637142/.294055。真实.15物27步后已严排厚度；只缩内控至9/16所得新闭体3eda42的1,136,498连续胞零未决，reach≥.20781122>.1D₀、整域三Gram误≤.159999683。此时材幅仅>.09557。该像19步正盘独网谱.078575；另71物独网.027659，继15真物材联合步独网谱.0270913/焦.979741。全时腰与统一正宽双领已同g*，两整盖还在求。[完整端态、弧长和全管](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。Γ20整圈经长≥5.37863385；32列原物两收、另材图五拒，细焦1.00180398。[Γ20实物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
+第五球冻结114真初面 $g_*=F_0^*e$、$D_0<2.083491$。同腰可达 $t=.1575$，双宏下界 $.10034990/.0155556$；预定 $t=1$ 为 $.637142/.291349$。48469693882/J148890481403 在原6+10时泡与新12个分段真步上再收12个全时物步，87独立时选第11步，三Gram峰 $.0362741\to.0324271$，端 $.029896$，样本焦 $.993412$。整时空三Gram/管及宏终物待齐。原3eda42另物有全管。 [完整物场和固定初g](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md).[Γ20独立物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
