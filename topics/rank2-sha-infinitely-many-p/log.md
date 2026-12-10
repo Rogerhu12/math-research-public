@@ -43,3 +43,5 @@
 2026-12-10 15:53:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1627补证：The reference over both common dihedral fields。同一批辅助域中参考曲线的整个通常主部为零；两曲线迹零格的局部约化分别满与零。
 
 2026-12-10 15:53:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：The exact product and the ordinary block law。原加性质量的全乘积是显式单位，原Hankel子式的普通分块在密度一研究素数上同时传递。
+
+2026-12-10 15:53:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1628。两型格的单一对偶读数同时有原全素分母、统一有界实值及超指数衰减尾项。
