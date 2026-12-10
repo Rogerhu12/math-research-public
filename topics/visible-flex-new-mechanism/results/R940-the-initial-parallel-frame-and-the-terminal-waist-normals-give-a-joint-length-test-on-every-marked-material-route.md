@@ -75,3 +75,32 @@ $$
 is affine in time. Its entire time range is covered by $\rho_0\ge r$ and $\rho_1\ge r(1+f')$ for all $\theta$. Orientation similarly follows from $1+f'>0$. The terminal inequality is linear in the angular controls and allows turning to be added on arcs where the old curvature radius was large. It does not spend the minimum-radius budget uniformly across the entire circle. A spatial grid in $\theta$ still needs an enclosure to verify the full continuous assertion for the selected numerical coefficients.
 
 There is a convex common radius budget even when $r$ is a construction variable. Put $w_j=r c_j$. Then $r+f_w'\le\rho_1$ and $r+f_w'>0$ are affine in $(r,w)$. For an old signed waist witness $M_0$ and the bound $D_0'\le10r$, the sufficient macro requirement becomes $3r^2-M_0r\le R_1\sum I_jw_j$. This is a convex quadratic inequality. The initial displacement bound is $D_{\rm up}+2U\le10r$. The route angle intervals can be computed at a fixed $r$ in this convex family or imposed using a conservative upper radius. The spatial positions and the cap geometry are then measured on the resulting true shape.
+
+
+## A terminal tangent test that also applies to finite metric error
+
+Let the actual terminal closed surface have absolute principal curvatures at most $1/r$. Suppose its planar waist is intrinsically geodesic with known tangent and arclength. Fix two of its material waist points $p,q$. All distances in the following comparison refer to the whole surface. For one minimizing geodesic from $p$ to $q$, let $L$ be its length and $a_p$ its initial tangent component along the positively oriented waist. For the two waist points an arclength $s$ on either side, one has
+$$
+ \cosh(d(q,p_{\pm s})/r)
+ \le \cosh(L/r)\cosh(s/r)\mp a_p\sinh(L/r)\sinh(s/r).
+$$
+The reverse of this same geodesic supplies $a_q$ at the other end. At a cut point the upper directional comparison is available for the chosen minimizing branch. Indeed the second variation upper support for distance uses the parallel perpendicular field multiplied by $\sinh((L-t)/r)/\sinh(L/r)$, the factor attaining the constant-curvature $-1/r^2$ index bound. It gives $\mathrm{Hess}\,d_q\le r^{-1}\coth(d_q/r)(g-\mathrm d d_q\otimes\mathrm d d_q)$ as an upper support on a smooth surface. Therefore $h=\cosh(d/r)$ satisfies $h''\le h/r^2$ along the geodesic waist in the barrier sense. At its starting point $h'(0+)\le-a_p\sinh(L/r)/r$ and the opposite direction gives the other sign. Comparison with the scalar constant-coefficient equation proves the displayed inequality. This proof does not require the full waist subarcs from $p$ through the selected neighbors to be minimizing.
+
+For a $C^2$ embedded candidate, approximate the position in $C^2$ by smooth immersions on the same compact parameter domain. The metrics are uniformly equivalent, their distances converge uniformly, and their curvatures satisfy $K\ge-r^{-2}-o(1)$. The fixed waist curves in the approximants have intrinsic acceleration $o(1)$ after arclength normalization. This adds at most $o(1)$ to the scalar comparison on each fixed arc because the distances remain bounded. Choose a single minimizing path between the two marked points in each smooth approximation. Its Euclidean speed is one and its ambient acceleration is uniformly bounded by the normal curvature. A subsequence of both paths and their tangent fields converges under normalized arclength, so the two endpoint projections refer to a single limiting minimizing path. This existence statement suffices to exclude a candidate if no pair of endpoint projections works.
+
+Suppose a material length is distorted relative to the known initial immersion by factors in $[\lambda,\Lambda]$. For the initial induced metric compared directly to the terminal tensor with tolerance $\varepsilon$, take $\lambda=\sqrt{1-\varepsilon}$ and $\Lambda=\sqrt{1+\varepsilon}$. For two immersions compared to a third metric, the corresponding factors are $\sqrt{(1-\varepsilon)/(1+\varepsilon)}$ and its reciprocal. An explicit initial path gives $L_+\ge L$ after multiplication by $\Lambda$. Initial Euclidean chords times $\lambda$, initial certified intrinsic lower bounds times $\lambda$, and terminal Euclidean chords all supply lower bounds $D_\pm$ for the two neighboring distances. Let $\ell=L/r$ and $h=s/r$. Each neighbor bounds
+$$
+ \pm a_p\le U(\ell,h,D_\pm)=
+ \frac{\cosh\ell\cosh h-\cosh(D_\pm/r)}{\sinh\ell\sinh h}.
+$$
+On a fixed positive length interval the maximum of $U$ is at an endpoint. Its derivative has the sign of $\cosh(D_\pm/r)\cosh\ell-\cosh h$, an increasing function of $\ell$. Intersecting these upper and lower bounds from all neighboring marks with $[-1,1]$ gives one interval for each endpoint. An empty interval at either endpoint rejects that length interval. The two endpoints can have different tangent components. They must share the same length.
+
+For a horizontal unit world vector $e$, the initial and final tangent projections of this one spatial path are $a_p\,e\cdot\tau_p$ and $-a_q\,e\cdot\tau_q$ because the second tangent direction at both points is vertical. Denote the arc cosines of the largest allowed values by $\alpha_p,\alpha_q$. The spatial tangent has spherical speed at most $1/r$. For an allowed normalized length interval $[\ell_-,\ell_+]$ let $v$ be the truncation of $(\ell_-+\alpha_p-\alpha_q)/2$ to $[0,\ell_-]$ and set
+$$
+ I(a,b)=\min(a,b)-\sin a+\sin(\max(0,a-b)).
+$$
+Then every such minimizing curve must satisfy
+$$
+  e\cdot(q-p)/r\le\ell_+-I(\alpha_p,v)-I(\alpha_q,\ell_--v).
+$$
+Here $q-p$ denotes the actual displacement in three-space. To prove the bound, integrate $1-e\cdot T$ over disjoint initial and final segments of those lengths, using the spherical speed bound from the corresponding endpoint. The displayed split maximizes the sum of the two endpoint penalties. The same unknown length interval has to survive every tested direction. Arbitrary refinement of the one-dimensional length interval strengthens the criterion. Unlike parallel-frame transport at exact equality of the two metrics, the comparison uses only distances, the observed terminal plane and the true radius.

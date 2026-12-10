@@ -173,6 +173,75 @@ def physical_angle_rows(base,rim,path,held,lo,hi):
                 coefficients=sol.x[:d].tolist() if sol.success else [],objective=float(sol.fun) if sol.success else None,
                 model_error=float(sol.x[d]) if sol.success else None,model_focal_excess=float(sol.x[d+1]) if sol.success else None)
 
+
+def boundary_arc_lengths(rim,u,degree):
+    a=np.r_[u,u[0]+TAU];x,w=np.polynomial.legendre.leggauss(degree)
+    arg=(a[:-1,None]+a[1:,None])/2+(a[1:,None]-a[:-1,None])*x/2
+    v=abs(rim.rim(arg.ravel(),0.)[:,1]).reshape(arg.shape)
+    return np.r_[0.,np.cumsum((a[1:]-a[:-1])*(v@w)/2)]
+def tangent_penalty(alpha,beta,length):
+    v=np.minimum(length,np.maximum(0.,(length+alpha-beta)/2))
+    def cost(a,x):return np.minimum(a,x)-np.sin(a)+np.sin(np.maximum(0.,a-x))
+    return cost(alpha,v)+cost(beta,length-v)
+def bare_lengths(X,tau,directions):
+    # Conditional only on the required reach for this actual image.
+    diff=X[None]-X[:,None];low=abs(diff)/bank.RNEW
+    normal=abs(np.angle(tau[None]/tau[:,None]));low=np.maximum(low,normal)
+    project=(diff[:,:,None]*directions.conj()[None,None]).real/bank.RNEW
+    angles=np.arccos(np.minimum(1.,abs((tau[:,None]*directions.conj()[None]).real)))
+    for _ in range(6):
+        p=tangent_penalty(angles[:,None,:],angles[None,:,:],low[:,:,None])
+        low=np.maximum(low,np.max(project+p,axis=2))
+    return bank.RNEW*low
+def neighbor_tangent_test(rim,turn,path,eps,upper_graph=None,bins=28,nr=40):
+    # Every direction must work at the SAME length cell and the four cut-locus derivatives use the same minimizing geodesic.
+    u=np.array(path['ordered_material_angles']);idx=np.array(path['route_indices']);ii,jj=idx.T;n=len(u);r=bank.RNEW
+    base=rim.rim(u,0.);old=rim.rim(u,1.);new=old.copy()
+    if turn is not None:
+        g,z,*_=turn.frames(u,1.);new[:,0]=z[:,0,0]+1j*z[:,0,1];new[:,1]=z[:,1,0]+1j*z[:,1,1]
+    tau_a=base[:,1]/abs(base[:,1]);tau=new[:,1]/abs(new[:,1])
+    axis=np.exp(1j*TAU*np.arange(nr)/nr)
+    a=bare_lengths(base[:,0],tau_a,axis);b=bare_lengths(new[:,0],tau,axis)
+    ar=boundary_arc_lengths(rim,u,24);coarse=boundary_arc_lengths(rim,u,12);circ=ar[-1];s=ar[:-1]
+    h=((s[None]-s[:,None]+circ/2)%circ-circ/2)/r
+    upper=abs(h)*r
+    upper[ii,jj]=np.minimum(upper[ii,jj],path['lengths']);upper[jj,ii]=upper[ii,jj]
+    if upper_graph is not None:upper=np.minimum(upper,upper_graph)
+    from scipy.sparse.csgraph import shortest_path
+    upper=shortest_path(upper,directed=False)
+    need=np.maximum(np.sqrt(1.-eps)*a,b)
+    hi=np.minimum(r*abs(h),np.sqrt(1.+eps)*upper)/r;low=need/r
+    records=[];bad=0;prior=0;orientation=0;chord_delta=0.
+    for p,q in idx:
+        lo=low[p,q];top=hi[p,q]
+        if top<lo-1e-11:
+            prior+=1;continue
+        g=np.linspace(lo,max(lo,top),bins+1);lm=g[:-1];up=g[1:]
+        def box(i,j):
+            k=np.arange(n)!=i;sgn=h[i,k];d=abs(sgn);target=need[j,k]/r
+            def cap(L):return (np.cosh(L[:,None])*np.cosh(d)-np.cosh(target))/(np.sinh(L[:,None])*np.sinh(d))
+            val=np.maximum(cap(lm),cap(up))
+            pos=np.minimum(1.,np.min(val[:,sgn>0],axis=1));neg=np.maximum(-1.,-np.min(val[:,sgn<0],axis=1))
+            return neg,pos
+        pl,ph=box(p,q);ql,qh=box(q,p);wrong=np.maximum(pl-ph,ql-qh)
+        ep=(tau[p]*axis.conj()).real;eq=-(tau[q]*axis.conj()).real
+        ap=np.arccos(np.clip(np.maximum(pl[:,None]*ep,ph[:,None]*ep),-1.,1.))
+        aq=np.arccos(np.clip(np.maximum(ql[:,None]*eq,qh[:,None]*eq),-1.,1.))
+        actual=((new[q,0]-new[p,0])*axis.conj()).real/r
+        gap=(actual[None]-up[:,None]+tangent_penalty(ap,aq,lm[:,None])).max(axis=1)
+        ok=wrong<=1e-10
+        if not np.any(ok):orientation+=1
+        loss=float(np.min(np.where(ok,gap,np.inf)))
+        if loss>1e-9:
+            bad+=1
+            if np.isfinite(loss):chord_delta=max(chord_delta,loss*r)
+        records.append((int(p),int(q),float(np.min(wrong)),loss if np.isfinite(loss) else None,int(np.sum(ok&(gap<=1e-9)))))
+    return dict(epsilon=eps,paths=len(idx),inconsistent_direct_comparison=prior,additional_failures=bad,
+                reversed_or_empty_tangent_intervals=orientation,finite_maximum_additional_chord_excess=chord_delta,
+                worst_finite_examples=sorted([e for e in records if e[3] is not None],key=lambda z:-z[3])[:9],
+                angular_directions=nr,length_subintervals=bins,arc_quadrature_difference=float(max(abs(ar-coarse))),
+                scope='necessary finite-tolerance hinge and chord comparisons on the actual two bodies; path lengths and angles are floating estimates')
+
 def actual_shape_checks(rim,fit):
     c=fit['coefficients'];u=TAU*np.arange(197)/197+.001301
     a=TurningWaist(rim,c);fine=TurningWaist(rim,c,461,10);zero=TurningWaist(rim,0.*np.asarray(c))
@@ -223,6 +292,11 @@ def main(root,aux,out):
     ww=Points(W.F.W.p,y,TAU*v).w
     prices=np.zeros((len(opts),4));prices[:,3]=np.inf
     turns={(j,k):TurningWaist(rim,k*c) for j,c in enumerate(shape_directions) for k in (.25,.5,1.)}
+    hinge={}
+    hinge['old']=neighbor_tangent_test(rim,None,path,1e-6)
+    for (j,k),turn in turns.items():hinge[str((j,k))]=neighbor_tangent_test(rim,turn,path,1e-6)
+    info['finite_metric_neighbor_tangents']=hinge;target.write_text(json.dumps(info))
+    print('FINITE RELATIVE METRIC WAIST TANGENT WINDOWS',[(key,r['inconsistent_direct_comparison'],r['additional_failures'],r['finite_maximum_additional_chord_excess']) for key,r in hinge.items()],flush=True)
     for t in times:
         t=float(t);q=base.any(t,np.c_[y,v])
         for i,(j,f,a,b) in enumerate(opts):
@@ -233,6 +307,8 @@ def main(root,aux,out):
     parent=prev['independent']
     merit=prices[:,0]+3*np.maximum(0.,prices[:,1]-.993)+1.5*np.maximum(0.,-prices[:,3])
     # Keep every reasonable boundary change, then check a genuinely different complete shape.
+    extra=np.array([hinge[str((j,f))]['finite_maximum_additional_chord_excess'] for j,f,a,b in opts])
+    merit+=2.4*extra/bank.RNEW
     ii=int(np.argmin(merit-4e-5*np.array([f for j,f,a,b in opts])))
     j,f,a,b=opts[ii];full=shape_directions[j];T=WholeTurn(base,turns[j,f],a,b)
     d=len(full)-1
@@ -246,6 +322,14 @@ def main(root,aux,out):
     from r940_install_the_equal_arclength_waist_frame_of_the_changed_initial_world_on_the_complete_registered_spatial_chord_movie import Paths
     paths=Paths(curved,data,18);G=SameGraph(T,paths);A=FullAudit(curved,69,199,.271)
     if prev['height_accepted']:A=HeightAudit(base,A)
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import shortest_path
+    v=int(paths.e.max())+1;weight=coo_matrix((paths.L,(paths.i,paths.j)),shape=(v,v)).tocsr()
+    bound=shortest_path(weight,directed=False);bd=data['index'];cent=data['coord'][bd]
+    sort=np.argsort(np.arctan2(cent[:,1],cent[:,0])%TAU);nodes=bd[sort]-1
+    if np.any(nodes<0):raise ValueError('a waist vertex became the deleted pole')
+    info['refined_finite_tolerance_selected_waist']=neighbor_tangent_test(rim,turns[j,f],path,1e-6,bound[np.ix_(nodes,nodes)],79,103)
+    target.write_text(json.dumps(info))
     test=HeightAudit(T,A);E=bank.MatrixEnergy(T,29,75)
     times=np.unique(np.r_[TIMES,np.linspace(0.,1.,33),tab['time']])
     end=test.aggregate(np.zeros_like(co),times,G,E,held,True,22)
