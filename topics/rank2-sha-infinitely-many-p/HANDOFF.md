@@ -35,3 +35,9 @@ opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W
 任一充分大惰性p，全部不同p幂扭转F_p(ξX−1)在C_p(X,log X)上代数独立。连通迹剥去一个有向Euler因子；同射线类无穷个辅助素数在同一代数权重点给出有互异极点的切向量。每一筒原测度非零；固定筒在充分深扭转非零，尚无一致深度或原中心导数结论。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
 
 实际同步：2026-12-10 08:19:15 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5a83119acfc1c4f94f3740d1d8eafec69231517**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1581补证：The small reference degree on a full allowed orbit and the innermost pole bound
+
+物理参考V降到K；在每个允许的完整K轨可选实际角使μ为零，Weierstrass次数≤(q−1)(1/2+(log g+O(logloglog q))/(2log q))。所有真极严格在首分圆圈内。原J_m得最近极圈重数乘相应Cauchy系数的上界。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
+
+实际同步：2026-12-10 08:19:18 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f6745e490f6dd2113a5d51adfd8d43024471eefe**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -213,3 +213,5 @@
 2026-12-10 08:19:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Global theta sections for all the torsion translated weights of the original ratio。同一个p²ʰ标记轨给出实际代数截面Cχ,Vχ；所有p+1整倍权的Vχ水平jet非零，二者之比严格等于F_p(χ(g)gⁿ−1)。远处分裂迹保留两个不同旧特征和共同χ逆因子。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:19:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Algebraic independence of all the physical torsion translates and nonzero restriction to every disk。任一充分大惰性p，全部不同p幂扭转F_p(ξX−1)在C_p(X,log X)上代数独立。连通迹剥去一个有向Euler因子；同射线类无穷个辅助素数在同一代数权重点给出有互异极点的切向量。每一筒原测度非零；固定筒在充分深扭转非零，尚无一致深度或原中心导数结论。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:19:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：The small reference degree on a full allowed orbit and the innermost pole bound。物理参考V降到K；在每个允许的完整K轨可选实际角使μ为零，Weierstrass次数≤(q−1)(1/2+(log g+O(logloglog q))/(2log q))。所有真极严格在首分圆圈内。原J_m得最近极圈重数乘相应Cauchy系数的上界。完整源稿已逐字收录正式证明。
