@@ -1,0 +1,57 @@
+name: Inspect exact topic size after an actual partial pull
+on:
+  push:
+    paths:
+      - '.github/workflows/inspect-the-exact-topic-size-after-an-actual-partial-pull.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual_partial_pull_and_size:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: '${{ github.token }}'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py
+      - name: Perform a real rebase pull, inspect both README differences and count actual tracked bytes
+        run: |
+          python - <<'PY'
+          import json,os,sys,time
+          from pathlib import Path
+          sys.path.insert(0,str(Path('topics/visible-flex-new-mechanism/scripts').resolve()))
+          import r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace as p
+          p.OUT=Path('native-exact-topic-size');p.OUT.mkdir()
+          cfg={"root_readme_blob":"b9484a599d60e395cafa7258690df32bca330fc2","topic_readme_blob":"54ea7190110fd3437ef032ea4d51363d401ac264","exact_size_baseline_commit":"19557100e6ce1282944220d89fc2eee26c3827b1","exact_size_baseline_bytes":199858090}
+          assert p.byte_hash(Path(p.__file__).read_bytes())=="dea75fa0c46cd08665850a80f30c7bdd7f6fa908"
+          p.git(["fetch","--filter=blob:none","origin","main"])
+          p.git(["checkout","-B","main","FETCH_HEAD"])
+          before=p.check_rules(cfg,os.environ["GITHUB_SHA"])
+          for attempt in range(8):
+              q=p.git(["pull","--rebase","origin","main"],allow_failure=True)
+              if q.returncode==0:break
+              time.sleep(min(60,3**attempt))
+          else:raise RuntimeError("native rebase pull has not succeeded")
+          head=p.check_rules(cfg,before)
+          p.initialize_exact_baseline(cfg);size=p.tree_bytes("HEAD")
+          receipt={"run":os.environ["GITHUB_RUN_ID"],"trigger":os.environ["GITHUB_SHA"],"time":time.strftime("%Y-%m-%d %H:%M:%S UTC",time.gmtime()),"actual_public_pull_head":head,"topic_bytes":size,"root_readme_blob":cfg["root_readme_blob"],"topic_readme_blob":cfg["topic_readme_blob"],"scientific_work_repeated":False}
+          (p.OUT/"receipt.json").write_text(json.dumps(receipt,indent=2)+"\n")
+          print("ACTUAL_TOPIC_SIZE_AFTER_PARTIAL_PULL",json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-topic-size-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-exact-topic-size/
+          retention-days: 30
