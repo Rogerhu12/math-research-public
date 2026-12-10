@@ -1,0 +1,16 @@
+{
+  "name": "H060-M28-reference-at-the-registered-natural-six-control-rows",
+  "script": "restore_H060_M28_reference_stiffness_at_the_observed_six_control_rows_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/restore_H060_M28_reference_stiffness_at_the_observed_six_control_rows_4f20805d.json",
+    "--plan-sha256",
+    "77faaa0151e525a750b5b47b68ec677223eca9cb49c195a5a8641e5dfd9c0317",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
