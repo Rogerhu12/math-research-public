@@ -47,3 +47,9 @@
 p>37的原线性除点域普通类群标量商满足C/pⁿ=C_n，无分歧附加条件。C秩精确为1加原通常Sha余秩；89的全商为一枚本原严格点产生。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
 
 实际同步：2026-12-10 10:42:48 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f57bc4c5891a15de4a0c33372b0f950a22afae71**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1589补证：The exact integer-pole test on the unchanged physical sequence
+
+未改原Hankel每个可达角的任一有理整点极排尽所有尺寸；全无极则同一原分子理想的二次下极限严格正。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
+
+实际同步：2026-12-10 10:42:51 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **43c05e762e331e1e848e4e219b09dadf5bd3540b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
