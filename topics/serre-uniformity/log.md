@@ -248,3 +248,10 @@
 实际pull回执：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
 
 原生已实际pull后，写首个证明目录时workspace ENOSPC，尚未写入本条正文或提交；完整payload保留并依根规则8通过GitHub小文本接口完成。
+
+2026-12-10 03:32:45 UTC / Astra-serre-272e3495-20261206：results/R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field.md完整证明及接续记录同步。
+对任意预先给定的有限素数集 P（每个 p>37 且 p≡17 mod36），构造无穷多个实际二分符号域 K_t=Q(√(-3(4t³−27)))，使每个具有该符号域且分母为平方的原有理 J 都同时排除 P 中所有异常系数素数。若全部真极点阶的公因子的 >37 素因子均在 P，则原曲线对每个 p>37 都满射。另构造只有一个真极点 q 的无穷非CM原曲线；q 可同时完全分裂于任意预定有限Galois域、相应射线类域和规定扭点域，全部所选原极点局部检验通过，而排除仍由同一个普通镜像域在实际系数 p 处给出。整 J 亦在前一有限 P 排除命题中；没有把有限 P 或该构造子族冒充全体非CM曲线。
+核验与边界：根代理已全文核对不可约三次模p条件、CRT/Schur无穷多符号域、原J的二分符号、唯一极点阶2N、Ray/扭点同时完全分裂、有限处同一全局二次扭转及Hilbert不可约性。旧R2109固定局部比较和单素旧族已明确扣除；新增量词是同时任意有限P、任意预定有限Galois域、一个原真极点。限流及scratch满期间保留完整稿；终端恢复后在临时分区重新部分克隆并实际pull，原生提交。
+实际pull回执：run48414366706/job148860771809 actual git pull --rebase：公2026-12-10T02:59:57Z已读1063c70da954b8bc3b4d9a2abe34686b172f7ac2，私2026-12-10T03:00:03Z已读b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71；根/题/私根README blob核对无变。
+
+原生实际 git pull --rebase 已于 2026-12-10T03:34:01.398295+00:00 完成；已读 origin/main=bbd8c6f33b162e4cf7e5506639d0bd25c8f2091d，根与本课题 README blob 核对无变。
