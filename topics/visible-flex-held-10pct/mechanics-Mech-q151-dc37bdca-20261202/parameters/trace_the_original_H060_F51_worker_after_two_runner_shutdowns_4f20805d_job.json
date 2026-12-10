@@ -1,0 +1,22 @@
+{
+  "name": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+  "script": "trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+    "--plan-sha256",
+    "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--trace-plan",
+    "{task}/parameters/trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.json",
+    "--trace-plan-sha256",
+    "592b9f10d43a7d5af529c0f674b59eea530bd8493b5f89ed76d5ce3af024901b"
+  ]
+}

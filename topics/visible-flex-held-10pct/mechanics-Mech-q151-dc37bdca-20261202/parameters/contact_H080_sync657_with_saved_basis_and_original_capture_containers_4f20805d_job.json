@@ -1,0 +1,22 @@
+{
+  "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+  "script": "contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "--plan-sha256",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema": "q151-historical-output-capacity-and-original-physical-continuations-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_snapshot": "5cbc27467b71b2686181c34619265b5ed68bc83c",
+  "actual_capacity_inventory": {
+    "path": "results/runs/48444734063/extension-1-inspect-historical-note-and-run-body-capacity/output/historical_note_and_run_body_capacity.json",
+    "bytes": 44873,
+    "sha256": "c5964f1512cab1584564d22a19c376cb3a1b8d7ad2374dfe8bed27f51df73ce4",
+    "git_blob": "152b94761a2dbecb631aa9535fa593f24bc5d3ff",
+    "source_commit": "c277aa62ecc36fc73d1b1b85d98aabc388473181",
+    "run_id": 48444734063,
+    "job_id": 148805367826,
+    "all_steps_succeeded": true,
+    "checkout_census_complete": true,
+    "checkout_bytes": 199087626,
+    "git_tree_bytes": 199087626
+  },
+  "archive_scope": {
+    "kind": "Historical complete output bodies; includes scientific readbacks, spectra and curve summaries.",
+    "exact_files": 85,
+    "original_bytes": 5516630,
+    "pointer_bytes": 55942,
+    "registry_bytes": 43891,
+    "helper_bytes": 13600,
+    "net_released_before_shared_edits_and_other_current_files": 5403197,
+    "cutoff_run_exclusive": 48000000000,
+    "excluded": [
+      "/states/",
+      "/reference_matrices/",
+      "/captured_pad_weights/",
+      "/natural_frame/",
+      "/path_objects/",
+      "/release_source/",
+      "normalized_source_column_samples",
+      "common_material_angles"
+    ],
+    "values_changed": false,
+    "consumer_paths_changed": false,
+    "original_body_recomputed": false,
+    "restore": "Verify the closed registry and all current targets, verify the fixed source tree, retrieve and validate all needed original complete UTF-8 bodies by bytes/SHA256/Git blob, stage all, preflight all again, then atomic replacement. Run before both legacy numerical archive consumers."
+  },
+  "publication_boundary": {
+    "current_publication_script": [
+      "scripts/archive_old_owned_run_manifests_4f20805d.py",
+      "e4f3488802781381581f119eb07ac7846975d50dd962717bd1c79646c48f049f"
+    ],
+    "capacity_measured_from": "git ls-tree of actual HEAD or git write-tree, not dirty restored checkout sizes",
+    "staging_scope": "The workflow adds the current receipt directory and SOURCE_MANIFEST plus explicitly selected archival files; it does not blanket-add restored historical bodies.",
+    "workflow_blob": "afff7586c0c5c7e1a470a31cadd7a0fe8a4a6903",
+    "workflow_changed": false
+  },
+  "actual_H060_second_shutdown": {
+    "path": "results/runs/48444734063/extension-1-read-actual-H060-second-cancellation-context/output/actual_completed_job_failure_context.json",
+    "bytes": 12420,
+    "sha256": "7d5e69051ddf5c214ab2f5eb3a3681f706e2a8862dd9258d17148c78f5e275bc",
+    "git_blob": "0eda5064b9a88cb04fb3b7644b12d06330214d1d",
+    "reader_run_id": 48444734063,
+    "reader_job_id": 148805367669,
+    "actual_job": 148744670264,
+    "native_log_bytes": 55861,
+    "native_log_sha256": "8112c3fd50b6dca3138821d21961ae44eccd549af0cf2192bbb09056d07f5d40",
+    "message": "The runner has received a shutdown signal.",
+    "no_python_numerical_exception_observed": true,
+    "steps10_to12": "skipped",
+    "new_field_or_archive": false,
+    "diagnosis_limit": "This log does not identify the underlying runner shutdown cause."
+  },
+  "H060_runtime_observation": {
+    "delegate": [
+      "scripts/contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+      "afa8bfb617a427c22063792e0adc435882f4398bd14a33018be1af08dae41bfa"
+    ],
+    "numerical_plan": [
+      "parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+      "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2"
+    ],
+    "original_job": [
+      "parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d_job.json",
+      "ad6853deed979c736f0e6a2f4e0f3159fc0fdbf06426f80239fb3a513d83c909"
+    ],
+    "old_numerical_sources_and_plan_changed": false,
+    "observer_only": "30-second process CPU/RSS heartbeat and 240-second Python stack trace. The original profile runs first with HERE set to the wrapper so any required original-environment exec re-enters the observer; the original numerical worker later sees the same matched profile.",
+    "outer_and_inner_execution": "The actual workflow receipt records the observer script; the unchanged inner producer records the original numerical delegate. No new field is inferred before actual readback.",
+    "prior_545_material_tiles": 4436,
+    "complete_natural_batches_reused": 84,
+    "old_scale_certification_open": true
+  },
+  "actual_H080_657_failure": [
+    {
+      "path": "results/runs/48444734063/extension-1-read-H080-sync657-actual-592-failure-context/output/H080_657_actual_failed592_context_delivery.json",
+      "bytes": 3094,
+      "sha256": "f3766e67159eb84ed1b82264787d56e6985a0c228622052de7d9e4cbab2802f2",
+      "git_blob": "451c75cb0127d99b155c455b858c64e7bcf59559"
+    },
+    {
+      "path": "results/runs/48444734063/extension-1-read-H080-sync657-actual-592-failure-context/output/original_592/H080_657_saved_basis_positive32_stop.json",
+      "bytes": 2419,
+      "sha256": "42174cb309b77b3d6de211f02457d9e7b9cf7a9808bc587b1d5b646fcd3b0640",
+      "git_blob": "265a4401971c0c8ada0262a1b08e84997c594878"
+    }
+  ],
+  "H080_657_repair": {
+    "original_run_id": 48433006823,
+    "original_job_id": 148764429152,
+    "actual_stop": "ValueError: Unexpected captured member size",
+    "stopped_before_new_initial_field": true,
+    "original_prefix": 48,
+    "original_members_preserved": 740,
+    "completed_16_32_sources_reused": true,
+    "change": "Read every original NPZ as a complete signed container. Keep large containers only in the already preserved original ZIP in runtime grid/cache or memory; publish small external-source metadata, not body pieces. Preserve the original first geometry-delivery receipt on resume.",
+    "all84_signatures_required": true,
+    "new_large_body_published": false,
+    "byte_or_array_fragmentation": false,
+    "numerical_core_unchanged": "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc",
+    "paired_kernel_unchanged": "b03722ce5302d45b55d29e84ca44ad70f8da9d1be7a8c30d92c1ba003aa4c3d2",
+    "old_worker": "a0c9fee653b732f727cd75ea0ae732f8d0b72cf1141a210a8431cfb234ca3484",
+    "old_pure_reader": "a3613b81b1f84184c12ba2db0390cf68c9227499078bf7ee91dbfedee4963d5c",
+    "old_math_and_acceptance_unchanged": true
+  },
+  "files": [
+    {
+      "path": "results/source_receipts/historical_complete_outputs_capacity_598_4f20805d.json",
+      "bytes": 43891,
+      "sha256": "04ba7f9b1a0311b9c69779649f3f3590cb15478f0b43c4b127252ed7402669ab",
+      "git_blob": "5f8df125d092afdd3ee9b05289ca03937fea58f9"
+    },
+    {
+      "path": "scripts/restore_historical_complete_outputs_capacity_598_4f20805d.py",
+      "bytes": 13600,
+      "sha256": "7a5e5df1cb14fc8b811aec2842555772a9693c92976ad9f094af1dbe900c6756",
+      "git_blob": "e04cb7d949d7ccd5b1307c6b05e90c62d0b07528"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 9636,
+      "sha256": "a10f64ca6172d1185a278459bcc90090616e0707262a67aaf7099767398a8c1d",
+      "git_blob": "dc28698c9ab18967127df2304bdf610accacdeaf"
+    },
+    {
+      "path": "scripts/trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.py",
+      "bytes": 7490,
+      "sha256": "940bd41e083382dd5cda8228abf5681cc318b5fe9f97bb5d2083c96eda36f5fa",
+      "git_blob": "ed3a19c62fc3bc5d17b1dbaf09f43bc56a595810"
+    },
+    {
+      "path": "parameters/trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.json",
+      "bytes": 1940,
+      "sha256": "592b9f10d43a7d5af529c0f674b59eea530bd8493b5f89ed76d5ce3af024901b",
+      "git_blob": "25363430d66a5f2ed6b47af63525e2a45edb469a"
+    },
+    {
+      "path": "parameters/trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d_job.json",
+      "bytes": 735,
+      "sha256": "8a272044da34fa7adbcbff4611e707ff2722be1e8fa1fd1ed42ee9feb2fd11fc",
+      "git_blob": "3a79c1ad1e2c374c7e56926f77d96385dcfaa191"
+    },
+    {
+      "path": "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+      "bytes": 37873,
+      "sha256": "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a",
+      "git_blob": "3d2aaa39d29f1c8b4b9b500094fc3a6bb2cdfd18"
+    },
+    {
+      "path": "scripts/read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d.py",
+      "bytes": 73050,
+      "sha256": "5e4f7d2c838d4fc16f372fdc38be324815bdfc481e49ab8c4354c5ad0e94b846",
+      "git_blob": "7eff6de590c39fe96653c97139634c56b250c76a"
+    },
+    {
+      "path": "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+      "bytes": 17474,
+      "sha256": "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33",
+      "git_blob": "350edd3d80a543c768a18f10bbe332881531544e"
+    },
+    {
+      "path": "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d_job.json",
+      "bytes": 589,
+      "sha256": "0f1ef85d101d8c27692ccd94a259bb3a22a514e09932f5f7bf485e20c66758af",
+      "git_blob": "9231d34032798e5ea617d139d711d03574abde7c"
+    },
+    {
+      "path": "parameters/read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d_template.json",
+      "bytes": 1393,
+      "sha256": "a568d7b196a56373f1685e95697d532281261797426a2e1123f72aa591d94670",
+      "git_blob": "56802e3464f7d5d39db96a699272ff4fa7269e9d"
+    }
+  ],
+  "activated_jobs": [
+    {
+      "name": "read-H080-free265-after-585-exact-parent-replay",
+      "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free265_after_585_exact_parent_force_replay_4f20805d.json",
+        "--plan-sha256",
+        "2c624aed42bce3ae9ccbdc76b952f1ec213f27361037ef1324f87c67bfed190c",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-free275-after-585-exact-parent-replay",
+      "script": "read_H080_neighbours_after_exact_parent_force_replay_recovery_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_free275_after_585_exact_parent_force_replay_4f20805d.json",
+        "--plan-sha256",
+        "17a0870513b02fb5c6c419b5e9267e24a22f497d10f881126a3d50a662e1c004",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H080-free50-58steps-i58-2067tiles-with-measured-K32-native-controls",
+      "script": "contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_free50_continue_58_accepted_steps_and_2067_trial_tiles_4f20805d.json",
+        "--plan-sha256",
+        "e3017cc917f467a50eecd752ccd6f2ce3a1553edcbfde6ba557df77c2ba17597",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+      "script": "trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+        "--plan-sha256",
+        "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--trace-plan",
+        "{task}/parameters/trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.json",
+        "--trace-plan-sha256",
+        "592b9f10d43a7d5af529c0f674b59eea530bd8493b5f89ed76d5ce3af024901b"
+      ]
+    },
+    {
+      "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+      "script": "contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+        "--plan-sha256",
+        "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    }
+  ],
+  "scientific_state": "No new numerical field in this storage and recovery preparation. The seven cases and two neighbours retain original 2e-5 stationarity and adjacent 2% controls. Free50 starts from actual58/i58 2067 tiles; 265/275 read the actual585 archives before any continuation decision.",
+  "validation": "Complete UTF-8 transfer hashes, actual native census identities and whole-source static comparisons checked. No local Python execution or completed new numerical run is claimed.",
+  "rules": {
+    "last_actual": "R53",
+    "receipt": {
+      "path": "results/runs/48435283307/extension-3-rules-refresh/output/rules.json",
+      "bytes": 1548,
+      "sha256": "6e9698935f7d87339da6e6c98123eeed49211c1a232de184a7c192e3ea88590f",
+      "git_blob": "29475e6e98d943b39dafc9b4fdc98eace444d58d",
+      "run_id": 48435283307,
+      "attempt": 3,
+      "job_id": 148814052198
+    },
+    "public_actual_pull_utc": "2026-12-10T01:19:10.300948+00:00",
+    "private_actual_pull_utc": "2026-12-10T01:21:24.083351+00:00",
+    "public_commit": "f9ada13addab28dafa13af4fcea6d06d2f22f3fe",
+    "private_commit": "5253750c4129280bd0510a4a47d058934ac53da2",
+    "readmes_changed": false,
+    "next_request_utc": "2026-12-10T01:59:10Z",
+    "actual_hourly_deadline_utc": "2026-12-10T02:19:10Z",
+    "R53_request": {
+      "run_id": 48435283307,
+      "job_id": 148793972320,
+      "request_observed_utc": "2026-12-10T01:18:15Z",
+      "request_succeeded": true,
+      "actual_pull_unconfirmed": true
+    }
+  },
+  "environment": {
+    "native_terminal_unavailable": true,
+    "connector_rate_limit_observed_utc": "2026-12-10T01:20:30Z",
+    "response": "Backoff and retain complete prepared files; no alternative authentication used to bypass the limit.",
+    "connector_rate_limit_recovered_utc": "2026-12-10T01:35:22Z"
+  }
+}

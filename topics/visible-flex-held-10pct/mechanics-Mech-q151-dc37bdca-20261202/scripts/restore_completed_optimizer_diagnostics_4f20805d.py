@@ -1,6 +1,7 @@
 """Restore original optimizer progress and first-level contact cycle records."""
 import csv
 import hashlib
+import json
 import os
 import re
 from pathlib import Path
@@ -135,4 +136,6 @@ if __name__ == "__main__":
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:
         with record_failure("completed_optimizer_diagnostics"):
+            from restore_historical_complete_outputs_capacity_598_4f20805d import restore as restore_complete_outputs
+            print(json.dumps(restore_complete_outputs(), sort_keys=True))
             main()

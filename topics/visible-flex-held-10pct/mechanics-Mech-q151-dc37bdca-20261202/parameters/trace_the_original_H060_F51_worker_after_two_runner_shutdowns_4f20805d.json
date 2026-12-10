@@ -1,0 +1,38 @@
+{
+  "schema": "q151-original-H060-F51-worker-runtime-observability-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "case": "H060-free80-F51-move-545-field-from-verified-84-batch-M28",
+  "entry": [
+    "scripts/trace_the_original_H060_F51_worker_after_two_runner_shutdowns_4f20805d.py",
+    "940bd41e083382dd5cda8228abf5681cc318b5fe9f97bb5d2083c96eda36f5fa"
+  ],
+  "delegate": [
+    "scripts/contact_H060_F51_mobile_field_in_the_measured_six_pose_rows_4f20805d.py",
+    "afa8bfb617a427c22063792e0adc435882f4398bd14a33018be1af08dae41bfa"
+  ],
+  "numerical_plan": [
+    "parameters/contact_H060_F51_move_the_545_field_from_the_verified_84_batch_M28_matrix_4f20805d.json",
+    "be5827d48d15b2799f045443174f66050d4ac189ff4b73f40818d17156dcf7d2"
+  ],
+  "heartbeat_seconds": 30,
+  "stack_trace_seconds": 240,
+  "changes_numerical_functions": false,
+  "changes_numerical_plan": false,
+  "actual_failure_evidence": {
+    "reader_run_id": 48444734063,
+    "reader_job_id": 148805367669,
+    "source_commit": "c277aa62ecc36fc73d1b1b85d98aabc388473181",
+    "path": "results/runs/48444734063/extension-1-read-actual-H060-second-cancellation-context/output/actual_completed_job_failure_context.json",
+    "bytes": 12420,
+    "sha256": "7d5e69051ddf5c214ab2f5eb3a3681f706e2a8862dd9258d17148c78f5e275bc",
+    "actual_cancelled_job": 148744670264,
+    "native_message": "The runner has received a shutdown signal.",
+    "new_field_or_archive": false
+  },
+  "scope": "Runtime observation of the original delegated worker only. The actual outer job records this wrapper and plan; the original inner producer remains the unchanged numerical execution. No speculative diagnosis or change to scientific gates.",
+  "profile_entry": [
+    "scripts/contact_H060_fixed_free80_finish_the_independent_rules_on_the_committed_8192_field_4f20805d.py",
+    "b1cdb0aa6f95121a0f68495584ec9bb3c408b9a92555bb7f7e0135850113e8e1"
+  ],
+  "profile_before_observation": true
+}
