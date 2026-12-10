@@ -88,8 +88,8 @@ def ruled(alpha,lam,frac,N,data):
         dx=t*(np.sum(weights[None,:]*np.cos(ang),axis=1)/2-1)
         dz=t*np.sum(weights[None,:]*np.sin(ang),axis=1)/2
         end=-.85*(t-.11*np.sqrt(np.pi)*erf(t/.11)/2)
-        N=np.where((t>0)[:,None],np.sin(end)[:,None]*ux+np.cos(end)[:,None]*nx,no)
-        return pos+dx[:,None]*ux-dz[:,None]*nx,N
+        fold_normals=np.where((t>0)[:,None],np.sin(end)[:,None]*ux+np.cos(end)[:,None]*nx,no)
+        return pos+dx[:,None]*ux-dz[:,None]*nx,fold_normals
     Bfold,Nfold=bend_surface(B,ro,x1)
     # Inner rim remains outside either moving fold; finite rows report margin.
     ix=np.arange(0,N,max(1,N//400));X=S[ix];ns=no[ix]
@@ -127,7 +127,10 @@ def main():
             for alpha,lam in ages:
                 data=actual(alpha,lam,N)
                 for frac in (.12,.29):
-                    rows.append(ruled(alpha,lam,frac,N,data))
+                    row=ruled(alpha,lam,frac,N,data)
+                    rows.append(row)
+                    with (OUT/"partial.jsonl").open("a") as stream:
+                        stream.write(json.dumps(row)+"\n")
             endrows=[x for x in rows if x["N"]==N and x["alpha"]==end]
             print("GROWN-CONE-ENDS",json.dumps(endrows),flush=True)
     (OUT/"grown_complete.json").write_text(json.dumps(rows,indent=1))

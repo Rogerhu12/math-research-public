@@ -55,8 +55,8 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP"
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/growing_oblique_cone_folds.py" > growing_oblique_cone_folds.py
-          test "$(git hash-object growing_oblique_cone_folds.py)" = 51a64957bfc12913e1f4096455c385b7f0fa81a7
-          test "$(wc -c < growing_oblique_cone_folds.py)" -eq 6852
+          test "$(git hash-object growing_oblique_cone_folds.py)" = 2be10d2f5b190739c5ababca3d1a9a247d4da88a
+          test "$(wc -c < growing_oblique_cone_folds.py)" -eq 7029
           python -m py_compile growing_oblique_cone_folds.py
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python growing_oblique_cone_folds.py
