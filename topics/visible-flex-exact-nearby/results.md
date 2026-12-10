@@ -138,3 +138,9 @@ UTA/M/WRTA及free-Airy首删、正预算Taylor、单根首符号共六份重复�
 ## 指定响应的闭曲面真二阶余及全角校正（2026-12-10，e68）
 
 [全证](notes/2026-12-10-e68bc6c3-R633-the-specified-raw-material-remainder.md)、[逐项输出](notes/2026-12-10-e68bc6c3-R633-the-specified-raw-material-remainder.json)、[整数核](notes/r508_physical_material_integral/r633_specified_change_in_gauss.py)。两极用已证零高Hermite修正，同一全局C²场，真实内通量相消。原4119元、2579个χ元、两真盘与参数均付；整球Taylor物理H¹′<1.438308e−11，南北分别<1.201856e−12/3.574689e−12。角导改配原始分布，2600以上以真实轮廓余收，平弱H¹′全raw/type差<4.5707e−14。含未投影全部余角线性作用的粗整球raw界为2.944516e−7，不拿二阶价代总残差。root审原公式、完整脚本、2^−100实测摘要及表哈希。
+
+## 两真转折之间全程任时注入的强场（2026-12-10，e68）
+
+[逐项证明](notes/2026-12-10-e68bc6c3-R634-a-strong-receiver-for-distributed-material-forcing.md)及[四档完整价](notes/r508_physical_material_integral/forced-strong-receiver.json)。两方向均用真实全时钟，每次注入均保全角及均值。以D=E₀+6.847∫sup|f|计，物理.00114→.000021八槽≤1.524e22 D，.000021→实轴≤8.216e25 D，Hss另加83倍该时刻强密度。原4式的小冠rℓ/δ保持，宽按64缩小的强价至多逐层乘131072；并非冻结逆足以收敛。两端未知数据及两正面仍需给。全时质量复算48508857657成功，原证书与18件输入保留。
+
+另：TN、AJ、whole root Airy、WECA、R97F、TC六个重复执行报告仅换固定全文索引，净省101345B，独立主证原位；原始完整内容固定于9e972801699f22b2ae3036f7a51ed07a330233bf，全部原始成员分别列出可还原版本、字节、Git blob及SHA256，保持root97中断、重复complete错误等原失败。改正前一篇Hermite代表链接。
