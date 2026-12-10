@@ -52,6 +52,10 @@ $$
 
 **只转端部、不给平移和倾斜支撑时，哪怕要求两侧都碰着，也不保证腰部能留住瓣。** 以下是从原相切位置直接开始的连续平衡支路。全程保持原指距，取零指垫压力；这不是非零力夹紧，不是给定手腕行程或有摩擦时的预测。
 
+![H150、0.6 mm只转端角：两指垫始终相切，壳中心整体横移，未产生夹持力](../results/runs/48598831074/extension-1-plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset/output/q151_H060_yaw_only_two_contacts.png)
+
+十字为初始轴心，蓝点为壳腰中心，红点为无压切点。三个截面同尺度，取 x≤0 支。曲线以表列角度作折线，红点另标0.625°细网峰。由表列法向角和外皮重建球心，六处误差均≤8.67×10⁻⁷ mm。[作图代码](../scripts/H150_yaw_only_scaled_two_pad_geometry_4f20805d.py) · [参数](../parameters/H150_yaw_only_scaled_two_pad_geometry_4f20805d.json) · [图像校核](../results/runs/48598831074/extension-1-plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset/output/H060_yaw_figure_check.json)
+
 ### 把两个球心放在同一条竖直弦上
 
 下文 $b$ 是半球心距（脚本局部变量 C），与 §4.2 的瓣幅无关。$R=10$ mm，$a=h/2$，$q=R+a$。按 [R152 的原场和法管](../../results/R152-q151-material-chord-and-whole-phase-geometry.md)，取 $\lambda=150/H_*$，赤道支撑函数和初始球心为
