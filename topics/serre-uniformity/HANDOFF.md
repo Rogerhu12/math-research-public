@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：8cab2fd7f3c5091289181678e68d51c54b86e011。
+最近读过 README 的提交：da07c12b1041a41057e7b27bf7313f1032c7fc13。
 
 ## 近期已证明
+
+- **R2119-a-quarter-size-denominator-bound-from-the-actual-cubic-cm-row-for-arbitrary-rotation-field**（已证明）：[完整证明](results/R2119-a-quarter-size-denominator-bound-from-the-actual-cubic-cm-row-for-arbitrary-rotation-field.md)。任意实际 K、任意 p±1 分解，正号且 p>cη(1+R_J)^{1+η} 时，4 log den J ≤ p(p−1)log[p(p+1)/(p−1)]。非整时极点阶公因子不含 p²，其余 >37 异常素都小于 p/4。U,V 各自给二分之一界。
 
 - **R2119-the-split-reference-cubic-support-bound-at-every-original-pole**（已证明）：[完整证明](results/R2119-the-split-reference-cubic-support-bound-at-every-original-pole.md)。p≡1 mod 3，m=(p−1)/2，L=2^{1+ω(m)} 且 √p>2^L(L+2) 时，任意旋转域、任一真极点均给原 1/J 的正号支撑界；k₂=M 时另含 1/U,1/V。二次剩余筛隔离唯一非零项，允许 ω(m) 随 p 增长。
 
@@ -26,10 +28,8 @@
 
 - **R2119-all-but-boundedly-many-full-weights-and-the-entire-projective-rotation**（已证明）：[完整证明](results/R2119-all-but-boundedly-many-full-weights-and-the-entire-projective-rotation.md)。完整 Cartan 群的每个阶超过绝对常数的权标，均在同一原标记某个 9p 超尖系统上给出非零对数，包括任意充分高阶的射影旋转。中心阶非二时还能取非 CM；不要求极点。
 
-- **R2119-both-character-orders-on-the-original-integral-or-nonintegral-point**（已证明）：[完整证明](results/R2119-both-character-orders-on-the-original-integral-or-nonintegral-point.md)。整与非整原点统一：可先指定任一奇 Cartan 权（中心阶 h>2，范数一限制阶 d，hd>p^ε）再得某个真实 9p 系统的该块非零局地化。固定原始中心后每个延拓皆可；非立方的同野核负号余支逐个指定权改成正号零。
-
 ## 当前缺口和工作文件
 
-不限制 p±1 的分解，以零秩迫使的单次 Whittaker 系数整除和所有共轭的平方均值控制总分母。
+在 Gaussian 实际旋转域处理四层的真实有号标记，分开原 J−1728 的两个方向；继续对同目标负号轨取得第二个独立点。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
