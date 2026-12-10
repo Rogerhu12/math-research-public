@@ -177,3 +177,13 @@ $$
  =\operatorname{sym}\nabla^t\alpha_t-\eta_t b_t-f_0\frac{b_t-b_0}{t}.
 $$
 At $t=0$ the two normal columns are $-b_0$ and $-\dot b_0$. This removes the parameter factor in $b_0\times b_t$. The coefficient $f_0$ must still be one and the same spatial function for every phase. The current intermediate-phase run holds the initial world fixed.
+
+## Six physical corrections at intermediate times with the same initial pullback
+
+Let $s=t/.15$ and let $A,B$ be the 114th initial world and the 115th registered terminal world. Both live in the same disk coordinates. The initial movie interpolates their positions and adds the waist correction
+$$
+ (1-y^3)^3\{\Gamma_{.15s}(u)-(1-s)\Gamma_0(u)-s\Gamma_{.15}(u)\}.
+$$
+Here the $\Gamma$'s include the actual horizontal scale. The radial cutoff preserves the two prescribed waist jets and vanishes to order six in a Cartesian pole radius. The added physical displacement $4s(1-s)V$ uses one globally defined Cartesian spline field on the cap and vanishes at both temporal endpoints. The south cap is the reflection of the north cap. Every phase is compared with the actual initial pullback on the same material disk. The pole first derivative is evaluated in Cartesian coordinates.
+
+Run `48465683948`, job `148876978111`, restored the selected world and the selected positive disk chart. Nine base phases, scalar time-extremum searches for both focal and Gram peaks, and a later seventeen-phase grid including the three additional times gave twenty final times. The uncorrected interpolation reached $.06592691475$ on the independent stations, although the same grid gave $.02580068881$ at the terminal phase. Six accepted time-bubble updates reduced the worst independent interior error to $.05987859062$. Across the selected held phases, the maximum focal ratio was $.98238412$, minimum support exceeded $.40843026$, largest ordinary-ball ratio was $.97937376$, and the minimum opposite-center ratio equalled one to rounding. These are finite station and time checks. They leave open the continuum tube and the common-metric refinement. The prescribed terminal waist is still at physical time $.15$, giving material motion only $.09557133$ from that witness. Artifact `16363133324` has 6477 bytes and ZIP SHA `85051232a549f3e12c9dc04728f91f56364e920f2a2d4ab2f16a27aef70f94e0`.
