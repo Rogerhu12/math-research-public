@@ -198,3 +198,14 @@ Of 24 new optimization attempts, **13 actual nonlinear steps were accepted**, af
 The third layer's directed decimal displacement-Lipschitz upper bound is **0.799999993027052475549889825240768411924036337780738601680224209920836161354613856191282047**. Together with the two previously proved layer bounds, it certifies another positive complete material disk by composition; it does not assert that the composed displacement has Lipschitz norm below one. The actual image, protected seam two-jet, and inherited waist labels remain the same 2e7b42d1 physical world.
 
 The actual final member **actual-final-positive-material-chiral-cap.npz** has **15,947 bytes**, SHA-256 **82e97f109aada7911d32f3d9b820534a2197bc0458b9fef6e901f73bc03926bf**. Native elapsed time was **642.010156503 seconds**. Artifact **16362532317** has **559,560 bytes**, ZIP SHA-256 **8c95fe6358daab05c41e95f7f8f9c0428e266b5cb06a18181b6ce46282523551**; all new directions and accepted states are retained there. This still varies the complete radial comparison metric H during construction and supplies no frozen-g time family or new physical normal-tube proof.
+
+
+## A new rotational-reference diagnostic for the actual complete mean
+
+The next calculation uses the literal 2e7b42d1 physical surface, first with no material map and then with the actual three-layer 82e97f10 map. It evaluates the full angular mean \(H=E\,dt^2+2F\,dt\,du+G\,du^2\) from one actual position field, including the protected negative shoulder, and obtains \(G_t=2\langle X_u,X_{tu}\rangle\) from that field's second jet. A separate finite-difference comparison checks this defining derivative.
+
+A possible rotational reference has radius \(R=\sqrt G\), twist derivative \(\alpha_t=F/G\), and squared height derivative
+\[
+ Z_t^2=E-\frac{F^2}{G}-\frac{G_t^2}{4G}.
+\]
+The sign of this last expression is a genuine construction constraint and is not replaced by clipping. Two separate radial/angular grids price it and, only when nonnegative at every sampled node, integrate a truncated profile. The saved output labels pole limits, diameter and waist ratio as finite diagnostics. A smooth pole completion, the true closed initial surface, its reach and D0, and a full same-g family would all still have to be established before changing any geometric budget. The previously proved reference-disk bounds for a different H are not transferred.
