@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point**（已证明）：[完整证明](results/R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point.md)。p≡5 mod8，带号 4p 的实际扭根号恰为 −(−1/P)，P 为奇宽奇极乘积。原二降的范数 p 类总存在。R2097 已排除两种野型，先前两套矩阵仅计算辅助扭。全部整 J 为负号，正号必有奇数个 3 mod4 奇宽极且 Selmer 维数≥3。
+
+正号时一阶二降已被真实局部条件强制退化。仍需控制四次提升或高阶实际旋转，孤立大素数尚开。
+
 **R2119-the-actual-binary-sign-in-a-third-power-conductor-window-at-the-conductor-two-gross-factor**（已证明）：[完整证明](results/R2119-the-actual-binary-sign-in-a-third-power-conductor-window-at-the-conductor-two-gross-factor.md)。p≡3 mod8，θ 为原二标号去掉 p 的因子。若 θ(−1)=(−1)^b₂θ，则 cond θ≫p^{1/3−ε}，无实际商域、分母或支撑限制。进程均方经 Poisson 化为已证明的 Type I 估计。
 
 原系数纯二标分支获得更大非消失窗口。相反根号和大导子仍开。
@@ -8,13 +12,13 @@
 
 直接用于改进真实二标号剥 p 导子的四分之一次方窗口，仍不涵盖任意外导子。
 
-**R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point**（已证明）：[完整证明](results/R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point.md)。p≡5 mod8、K 在二分歧、J<1728、所有奇极宽度为偶。若有奇分歧或非整，所有分裂正接触 ℓ=a²+b² 满足 p|b、ℓ≥4p²+1，且其二次剩余矩阵必奇异，含整点和任意支撑大小。
+**R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point**（已证明）：[完整证明](results/R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point.md)。辅助二扭 d=−8RU 在无奇宽极的候选参数上的对称剩余矩阵及 Selmer 判据。真实原点已由 R2097 的二进条件全部排除此支，见实际根号公式。
 
-矩阵奇异时不能仅靠二降排除。整点且 K=Q(√−2) 未由带号投影触发，需另证。
+该矩阵描述辅助模扭。R2097 已从原曲线上排除相应输入。
 
-**R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles**（已证明）：[完整证明](results/R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles.md)。p≡5 mod8、d=−8∏qᵢ、正偶数个 3 mod4 真极，实际 K=Q(√−2)。由 Q(√p) 的正生成元和剩余符号给全交替矩阵 C，Selmer 维数为 1+nullity(C)，实际原点迫 det C=0。任意极号下都能实现非奇异的候选支撑。
+**R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles**（已证明）：[完整证明](results/R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles.md)。辅助二扭 d=−8∏qᵢ 在正偶数个 3 mod4 极参数下的全交替矩阵和 Selmer 维数。真实原点已由 R2097 的二进条件全部排除此支，见实际根号公式。
 
-未排矩阵奇异的原点，或同时有正分歧接触的野型。
+该矩阵描述辅助模扭。R2097 已从原曲线上排除相应输入。
 
 **R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants**（已证明）：[完整证明](results/R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md)。p≡5 mod8 时 K=Q(√(−2^η S_o))，S_o 为二标奇歧中非极者，η 为二赋值奇偶。实际二扭除两种野型外自带另一 Selmer 类。带号投影已触发且正号时，必有奇宽真极或 ≥p²+4 的正奇 1728 接触。
 

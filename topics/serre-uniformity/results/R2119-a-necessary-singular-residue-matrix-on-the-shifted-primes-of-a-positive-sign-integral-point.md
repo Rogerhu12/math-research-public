@@ -1,5 +1,7 @@
 # A necessary singular residue matrix on the shifted primes of a positive-sign integral point
 
+**Scope on the original locus.** By [the actual binary root-number theorem](R2119-the-binary-root-number-is-determined-by-the-odd-true-poles-and-the-norm-p-class-survives-at-every-original-point.md), R2097 already excludes this entire dyadic type for an actual point. The matrix and its realizability statements below concern the indicated modular twists with the displayed subset of local conditions.
+
 **Proved.** Let $p>37,\ p\equiv5\bmod8$ be an actual nonsplit-normalizer prime. Consider an original point $J$ all of whose odd poles have even order. Let $K$ be its Cartan quadratic field and $d$ its binary sign discriminant. Suppose $K$ ramifies at two and $J<1728$. These hypotheses include integral $J<1728$ with dyadically ramified $K$. Then the [original binary identifications](R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md) give
 $$
  d=-8RU,\qquad K=\mathbf Q(\sqrt{-2RU}),
