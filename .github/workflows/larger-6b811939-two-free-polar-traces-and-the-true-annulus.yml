@@ -1,0 +1,310 @@
+name: Fit a two-parameter elliptic cap and its whole common-metric annulus
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-two-free-polar-traces-and-the-true-annulus.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Solvable mirror sphere ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 34b28737d106e7c74c0164c7b66c509ed9e0d860
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=200ee5324252dcd593318eacb80a2c6d968d6453
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48599404737
+          name: larger-boundary-splines-0-48599404737
+          path: ${{ runner.temp }}/exact-discrete
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Optimize the mixed mirror cap and the Cartesian strictly positive-width joining annulus
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          git -C "$RUNNER_TEMP/actual-repo" show "200ee5324252dcd593318eacb80a2c6d968d6453:topics/visible-flex-larger-amplitude/scripts/r1604/physical_normal.py" > physical_normal.py
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """Joint Cartesian annulus and two independent finite polar height amplitudes on the R1600 metric."""
+          from pathlib import Path
+          import os,json,hashlib
+          import numpy as np
+          from scipy.sparse import kron,hstack,csr_matrix,diags,issparse
+          from scipy.sparse.linalg import spsolve
+          from scipy.optimize import least_squares
+          
+          def git_blob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          orig=Path("physical_normal.py").read_bytes()
+          assert git_blob(orig)=="4dc1019c9a4cf98053adc628f9a6421a2b07c03c"
+          common=Path("source.py").read_bytes()
+          assert hashlib.sha256(common).hexdigest()=="c2dd01084cfb88d6388b9470fa00c8b183d59ea5c12f53409750dac82f24dc5a"
+          os.environ["CAP_JET"]="0"
+          ann={}
+          exec(compile(common.decode().split("rows=[];states={}")[0],"previous_annulus.py","exec"),ann)
+          # Retain the true anisotropic geometry and connection. Only the two independent
+          # height traces and the regular zero-boundary scalar trial space are changed.
+          src=orig.decode().split('def main():')[0]
+          a=src.index('        self.iz=z;')
+          src=src[:a]+'''        self.sine=record(-r*k*J*s,-2*r*k*w*c/L,-k*J2*s,-2*k*(J-w/L)*c,-k*(J-4*w/L)*s)
+          '''+src[a:]
+          a=src.index('                self.B.append(record(');b=src.index('        self.B=np.moveaxis',a)
+          block=src[a:b]
+          src=src[:a]+'''                for label in ([0,1] if j else [0]):
+                              if label:cs,sn=np.sin(j*q),-np.cos(j*q)
+          '''+''.join('    '+v+'\n' for v in block.strip('\n').split('\n')).replace('self.labs.append((j,i))','self.labs.append((j,i,label))')+src[b:]
+          src=src.replace('G=self.z+amp*self.b+self.B@v','G=self.z+amp[0]*self.b+amp[1]*self.sine+self.B@v')
+          disk={};exec(compile(src,"two_boundary_disk.py","exec"),disk)
+          f=disk['Frozen']()
+          def cap_stages(alpha,beta):
+              candidates={};out=[]
+              for n,m,nr,nq in [(3,3,13,40),(6,6,22,68),(8,8,29,88)]:
+                  problem=disk['Disk'](f,4.,n,m,nr,nq)
+                  init=np.array([candidates.get(tag,0.) for tag in problem.labs])
+                  amp=(alpha,beta)
+                  sol=least_squares(lambda v:problem.calc(v,amp),init,jac=lambda v:problem.calc(v,amp,True),
+                                    xtol=3e-12,ftol=3e-12,gtol=2e-11,max_nfev=25,x_scale='jac')
+                  candidates=dict(zip(problem.labs,sol.x))
+                  hold=disk['Disk'](f,4.,n,m,nr+12,2*nq,True)
+                  audit=hold.audit(sol.x,amp)
+                  if not audit['min_hessian']>0 or not audit['maxgrad']<1:raise ValueError("nonelliptic cap")
+                  out.append({k:v for k,v in audit.items() if k!='Neumann'})
+              raw=np.array(audit['Neumann'])
+              return raw[:,0]+1j*raw[:,1],out
+          
+          def derivative(v,j):
+              freq=np.fft.fftfreq(len(v),1/len(v))
+              m=1j*freq
+              if j<0:m[0]=1.
+              co=np.fft.fft(v,axis=0)
+              if j<0:co[0]=0.
+              return np.fft.ifft(co*(m**j).reshape((len(v),)+(1,)*(v.ndim-1)),axis=0).real
+          
+          def cart(arr,q,inverse=False):
+              comp=(arr[...,0]+1j*arr[...,1])*np.exp((-1j if inverse else 1j)*q)
+              return np.stack(np.broadcast_arrays(comp.real,comp.imag,arr[...,2]),axis=-1)
+          dot=lambda a,b:np.sum(a*b,axis=-1)
+          qfine=np.arange(512)*2*np.pi/512
+          X=4.;e=.332
+          def base_jet(x,q,alpha,beta):
+              ph=np.arctan2(beta,alpha)/2
+              return ann['src'](x[:,None],q-ph,np.hypot(alpha,beta))
+          
+          def cap_rim(alpha,beta,control=False):
+              if not control:co,diags_=cap_stages(alpha,beta)
+              else:diags_=[]
+              q=qfine
+              ref=cart(ann['src'](np.array([[4.]]),q,e)[:,0],q)
+              model=cart(base_jet(np.array([4.]),q,alpha,beta)[:,0],q)
+              E,F,C=dot(ref[1],ref[1]),dot(ref[1],ref[2]),dot(ref[2],ref[2])
+              det=E*C-F*F;A=np.sqrt(C);H=F/A;D=np.sqrt(det/C)
+              Q=ref[5];Cq=2*dot(Q,ref[2]);gqqx=(C*dot(Q,ref[1])-F*dot(Q,ref[2]))/det
+              kg=gqqx*D/C
+              p=-model[2,:,2]/A
+              ps=(-model[5,:,2]+Cq*model[2,:,2]/(2*C))/C
+              if control:
+                  N=(model[1,:,2]-F*model[2,:,2]/C)/D
+              else:
+                  qq=np.arange(1,len(co))
+                  N=-co[0].real-2*np.real(np.exp(1j*np.outer(q,qq))@co[1:])
+              Z2=1-p*p-N*N
+              if Z2.min()<=0:raise ValueError('normal graph failed')
+              omega=A*(kg+N*ps/(1-p*p))/np.sqrt(Z2)
+              drift=float(np.mean(omega)-1)
+              extra=derivative(omega,-1)
+              # Both the initial axial mirror and the terminal diagonal mirror are
+              # represented with horizontal axes known a priori. A constant yaw is a gauge.
+              ph=np.arctan2(beta,alpha)/2
+              fq=np.fft.fftfreq(len(q),1/len(q))
+              anchor=np.real(np.sum(np.fft.fft(extra)/len(q)*np.exp(1j*fq*ph)))
+              theta=q+np.pi/2+extra-anchor
+              t=np.stack((np.cos(theta),np.sin(theta)),axis=-1);jt=np.stack((-t[:,1],t[:,0]),axis=-1)
+              zt=-p;ct=np.sqrt(1-p*p)
+              T=np.c_[ct[:,None]*t,zt]
+              U=np.c_[(-zt*N/ct)[:,None]*t+(np.sqrt(Z2)/ct)[:,None]*jt,N]
+              Pq=A[:,None]*T;Px=H[:,None]*T+D[:,None]*U
+              P=derivative(Pq,-1);P[:,2]=model[0,:,2]
+              Pqq=derivative(Pq,1);Pxq=derivative(Px,1)
+              normal=np.cross(Pq,Px)/np.sqrt(det)[:,None]
+              n0=np.cross(ref[2],ref[1])/np.sqrt(det)[:,None]
+              curvature_det=dot(ref[3],n0)*dot(ref[5],n0)-dot(ref[4],n0)**2
+              nqq=dot(normal,Pqq)
+              if nqq.max()>-.01:raise ValueError('noncharacteristic edge failed')
+              nxx=(curvature_det+dot(normal,Pxq)**2)/nqq
+              v1,v2=dot(ref[3],ref[1]),dot(ref[3],ref[2])
+              gx=(C*v1-F*v2)/det;gq=(E*v2-F*v1)/det
+              Pxx=gx[:,None]*Px+gq[:,None]*Pq+nxx[:,None]*normal
+              target=np.array([P,Px,Pxx])
+              actual=np.array([model[0],model[1],model[3]])
+              delta=target-actual
+              gram=np.max(abs(dot(T,U)))
+              assert gram<2e-12 and np.isfinite(delta).all()
+              report=dict(alpha=alpha,beta=beta,cap=diags_,turn_drift=drift,closure=float(abs(Pq.mean(0)).max()))
+              if control:
+                  control_error=float(np.max(abs(delta)))
+                  print("ANALYTIC_ORIGINAL_PORT_CONTROL",control_error,drift,flush=True)
+                  if control_error>2e-8 or abs(drift)>2e-9:raise ValueError("analytic original port")
+              else:print("TWO_CAP",alpha,beta,diags_[-1]['res'],drift,flush=True)
+              return np.fft.fft(delta,axis=1)/len(q),report
+          
+          def project(x,q,alpha,beta,co):
+              model=base_jet(x,q,alpha,beta)
+              k=np.fft.fftfreq(len(qfine),1/len(qfine)).astype(int)
+              frequencies=np.flatnonzero(abs(k)<=44);k=k[frequencies];co=co[:,frequencies]
+              expo=np.exp(1j*np.outer(q,k))
+              h=x-4;v=x/4
+              g=[v**4,v**3,.75*v*v]
+              pol=[(1-h+.625*h*h,-1+1.25*h,1.25+0*h),(h-h*h,1-2*h,-2+0*h),(.5*h*h,h,1+0*h)]
+              for idx,(t,u,w) in enumerate(pol):
+                  f0=g[0]*t;f1=g[1]*t+g[0]*u;f2=g[2]*t+2*g[1]*u+g[0]*w
+                  modes=[cart(np.real(expo@(co[idx]*(1j*k[:,None])**j)),q,True) for j in range(3)]
+                  for field,rad,ang in zip(model,[f0,f1,f0,f2,f1,f0],[0,0,1,0,1,2]):
+                      field+=rad[:,None,None]*modes[ang]
+              return model
+          
+          def mixed_basis(x,q,n,J,diag):
+              B=ann['spl'](x,n);ops=[[] for _ in range(6)];tags=[]
+              phase=np.pi/4 if diag else 0
+              for axis in range(3):
+                  for freq in range(0,2*J+1,2):
+                      for sine in ([int(axis==1)] if diag else [0,1]):
+                          if freq==0 and sine:continue
+                          trig=freq*(q-phase)-(np.pi/2 if sine else 0)
+                          arg=[freq**j*np.cos(trig+j*np.pi/2) for j in range(3)]
+                          z=np.zeros((3,len(q),3));z[:,:,axis]=arg
+                          if axis<2:
+                              sign=1 if axis==0 else -1
+                              z[1,:,1-axis]+=sign*arg[0];z[2,:,1-axis]+=2*sign*arg[1];z[2,:,axis]-=arg[0]
+                          jj=np.arange(int(axis==2),B.shape[2]-1)
+                          if axis==2 and freq==0:jj=np.r_[jj,B.shape[2]-1]
+                          tags.extend((axis,freq,sine,int(j)) for j in jj)
+                          for idx,(dx,dq) in enumerate([(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]):
+                              ops[idx].append(kron(csr_matrix(B[dx][:,jj]),csr_matrix(z[dq].reshape(-1,1)),format='csr'))
+              return tags,[hstack(t,format='csr') for t in ops]
+          
+          Join=ann['Join']
+          class Model(Join):
+              def __init__(self,alpha,n,J,delta,ports,audit):
+                  self.amp=alpha
+                  self.x=x=4*np.linspace(0,1,(4 if audit else 2)*n+9)
+                  nq=(8 if audit else 5)*J+17
+                  self.q=q=(np.arange(nq)+(.2417 if audit else 0))*np.pi/nq
+                  self.tags,self.ops=mixed_basis(x,q,n,J,alpha==0)
+                  self.words=np.array([project(x,q,alpha,b,coeff).reshape(6,-1,3) for b,coeff in ports])
+                  A,H,D,*_=ann['known'](x[:,None],q)
+                  self.a,self.b,self.c=(1/D).ravel(),(-H/(A*D)).ravel(),(1/A).ravel()
+                  self.wc=.025;self.ws=.30;self.delta=delta
+              def setbase(self,t):
+                  if len(self.words)==1:self.base=self.words[0];return
+                  m,o,p=self.words
+                  self.base=o+.5*t*(p-m)+.5*t*t*(m-2*o+p)
+              def bilinear(self,y,t):
+                  self.setbase(t)
+                  values,jac=self.ev(y,True)
+                  # All angular and meridional jets are analytic quadratic in t.
+                  # Use directional contraction of the same residual Jacobian with its base
+                  # jet derivatives, including the currently active shape rows.
+                  m,o,p=self.words
+                  deriv=.5*(p-m)+t*(m-2*o+p)
+                  backup=self.ops
+                  self.ops=[hstack((v,csr_matrix(d.reshape(-1,1))),format='csr') for v,d in zip(backup,deriv)]
+                  try:
+                      v,j=self.ev(np.r_[y,0.],True)
+                  finally:self.ops=backup
+                  assert len(v)==len(values)
+                  return v,j
+          
+          def solve_model(model,initial,t,free,iters):
+              y=initial.copy();mu=2e-5
+              for it in range(iters):
+                  model.setbase(t)
+                  v,j=model.bilinear(y,t) if free else model.ev(y,True)
+                  M=(j.T@j).tocsc();d=M.diagonal().clip(1e-6)
+                  g=j.T@v;old=v@v
+                  for step in range(13):
+                      z=spsolve(M+diags(mu*d,format='csc'),-g)
+                      Y=y+(z[:-1] if free else z)
+                      T=float(np.clip(t+z[-1],-1.,1.)) if free else t
+                      model.setbase(T);V=model.ev(Y)
+                      if V@V<old:
+                          y,t=Y,T;mu=max(mu*.34,1e-10);break
+                      mu*=6.
+                  else:break
+              model.setbase(t)
+              return y,t
+          
+          cap_rim(.332,0.,control=True)
+          case=int(os.environ['SCIENCE_INPUT'])
+          alpha,lo,hi=[(.25,.055,.205),(.12,.095,.292),(0.,.075,.332)][case]
+          mid=.5*(lo+hi);delta=.5*(hi-lo)
+          ports=[];records=[]
+          for value in (lo,mid,hi):
+              c,info=cap_rim(alpha,value);ports.append((value,c));records.append(info)
+          summaries=[];saved=None;t=0.;past={}
+          for n,J in [(9,4),(15,7)]:
+              m=Model(alpha,n,J,delta,ports,False)
+              start=np.array([past.get(tag,0.) for tag in m.tags])
+              y,t=solve_model(m,start,t,True,22)
+              beta=mid+delta*t;past=dict(zip(m.tags,y))
+              z=Model(alpha,n,J,delta,ports,True);z.setbase(t)
+              summaries.append(dict(n=n,J=J,beta=beta,interpolated=z.ev(y,audit=True)))
+              print("JOINT_INTERPOLATED",json.dumps(summaries[-1]),flush=True)
+          if abs(t-1)<1.e-12:actual=ports[-1][1]
+          elif abs(t+1)<1.e-12:actual=ports[0][1]
+          else:
+              actual,info=cap_rim(alpha,beta);records.append(info)
+          trueport=[(beta,actual)]
+          m=Model(alpha,n,J,delta,trueport,False)
+          y,_=solve_model(m,y,0.,False,20)
+          aud=Model(alpha,n,J,delta,trueport,True);aud.setbase(0.)
+          answer=dict(case=case,alpha=alpha,beta=beta,interval=[lo,hi],
+                      direct_cap_solve_audit=aud.ev(y,audit=True),iterations=[22,22,20],
+                      all_ports=records,stages=summaries,tags=[list(t) for t in m.tags])
+          print("JOINT_FINITE_POLAR_ANNULUS",json.dumps(answer['direct_cap_solve_audit']),"alpha",alpha,"beta",beta,flush=True)
+          Path('joint.json').write_text(json.dumps(answer,allow_nan=False))
+          np.savez_compressed('joint.npz',coefficients=y,direct_port=actual)
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u d4.py
+          sha256sum joint.json joint.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-free-polar-${{ matrix.input }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/exact-discrete/joint.json
+            ${{ runner.temp }}/exact-discrete/joint.npz
+          retention-days: 90
