@@ -1,0 +1,46 @@
+{
+  "prior": {
+    "outer-regular-numerator-000.npz": "4b1457392161fa6b9d55c0940121112470b368c537ec3e25866d6718efdb5b47",
+    "outer-regular-numerator-001.npz": "7d114224d3bd6e8a6a6691263fb220461ceb8d7ce0cf43f4949797ad4ed0017d",
+    "outer-regular-numerator-002.npz": "1616a0b6f084c569c3e5ca78f0b6bfc459ea889a6f6dd951192003880760349d",
+    "outer-regular-numerator-003.npz": "8f47ebeb97e425d380cd3b3b30710f18200737368f3a5a054700f67ce31e4a87"
+  },
+  "partRows": 7950,
+  "changed": 113,
+  "modelRow": "cff59e55560dddc492f55868a0ebe386ba5b769468985a6d92e376075c7b79a2",
+  "fees": [
+    1.2742725565136793e-07,
+    6.191028776735716e-07
+  ],
+  "coefficientDifference": [
+    1.0000000000000002e-180,
+    6.220864673564352e-13
+  ],
+  "explicitModelTerm": [
+    1.0000000000000002e-180,
+    0.00023049635091491964
+  ],
+  "originalFees": [
+    1.2742725565136793e-07,
+    0.0002310057138424752
+  ],
+  "rootPieces": 182,
+  "rootFees": [
+    6.564272481052593e-10,
+    5.784144684694197e-10
+  ],
+  "rootFaces": [
+    [
+      4.671418214842624,
+      4.67218
+    ],
+    [
+      6.23017,
+      6.230920331080978
+    ]
+  ],
+  "taurange": [
+    4.67218,
+    6.23017
+  ]
+}
