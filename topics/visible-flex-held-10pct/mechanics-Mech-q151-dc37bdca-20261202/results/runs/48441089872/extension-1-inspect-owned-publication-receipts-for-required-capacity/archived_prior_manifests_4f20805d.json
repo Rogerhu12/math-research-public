@@ -1,0 +1,8 @@
+{
+  "source_commit": "b48529ab78409f5d43c83a8c2c6628f28a2b9032",
+  "retained_current_manifest": "results/runs/48441089872/extension-1-inspect-owned-publication-receipts-for-required-capacity/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2236,
+  "tracked_directory_before_bytes": 199860856,
+  "registry_sha256": "2bf8848689c9fb5e809eeedfbe41435bd03f68260814f017ec9a70e6eff9fac3"
+}
