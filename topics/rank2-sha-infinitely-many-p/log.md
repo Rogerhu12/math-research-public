@@ -107,3 +107,5 @@
 2026-12-10 04:40:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：The fixed coefficient-144 quaternionic vector and its noncritical CM boundary integral。完整finite-state球恒等式与正定adjoint给单步A_p w=0；全部split作用钉住24个π144 Dirichlet twists，norm1壳逐项等于24倍同一有理π144旧向量。真树边分布slope1/2及CM中点日志精确积分原F′，研究p之外向量与全部Hecke系统均固定。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:40:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：Growing rank of the actual theta ratios on a short window of a growing stride。已知89简单零给真U/V和U/B的互异低种子；全部素数分母、成对碰撞和原MST/Newton运输给异常权O(τ(s)d√QlogQ)。同s短窗在密度一外素有d个不同原残数，native素仍可在例外中；未混用各素可选子式。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:40:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：One integer ideal of the original Hankel numerators at both native reductions。同一全Hankel最简分子理想在p>2m、r_p|L处被p整除恰当且仅当原whole Sha无限；坏时下界m(m+1)(1+v_pL)。实际89小见证支付惯外素全部指数与普通除每g有限高阶缺陷外的全指数；q|L及余缺陷仍有真实O_m(LlogL)总上界，尚不足严格矛盾。完整源稿已逐字收录正式证明。
