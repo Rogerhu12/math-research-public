@@ -164,3 +164,6 @@ Algebraic independence even on infinite sample sets does not bound the common ex
 
 ### R318: logarithms at a common point
 The genuine negative values rule out algebraic linear dependence there. No upper bound for the valuations or order transfer from −1 to zero has been established. [R318](results/R57-three-hundred-eighteenth-supplement-the-common-negative-point-of-the-two-original-pure-weight-quotients.md).
+
+### R319: archimedean bound and local separation
+The sharp fractional correction at the prescribed place cannot cancel against the unramified term. The norm still controls a sum over an increasing number of embeddings. [R319](results/R57-three-hundred-nineteenth-supplement-exact-local-cancellation-and-a-leading-constant-for-the-unprojected-comparison.md).

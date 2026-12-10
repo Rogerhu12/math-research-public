@@ -40,6 +40,10 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 
 [全证](results/R57-three-hundred-eighteenth-supplement-the-common-negative-point-of-the-two-original-pure-weight-quotients.md)：所有充分大惰p，1、R137(−1)、R219(−1)在Qbar上线性独立。S_G(−1/N)正是同标pX，分子用独立编号R159的真单位指数，两个dyadic参考在E₁的同一ω单位线上非零；合成域内三个不同角色投影经Brumer保线性独立。不推值代数独立或原中心阶。R317 ba7bba19逐字同。
 
+## R319：指定处真相消及全复嵌入首项
+
+[全证](results/R57-three-hundred-nineteenth-supplement-exact-local-cancellation-and-a-leading-constant-for-the-unprojected-comparison.md)：R314的w=−x/y，A=(M₁/M₂)Λ₃+32Λ₂，v₁(Y)=1−1/N+min(vA,vΛ₃+4/N)。其他处两项小数部异；p|u再多一位。全复共轭真cubic Euler和三二挠除式给limsup |Norm Y|^(1/[L:K])/p³≤2f²/(Ω³√(2d))。只控和，不足破指定阈值。09:07:51 actual 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0双规则同。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -50,8 +54,8 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 - public Actions actual read: 399cae3b995dbc91b60a03034f514fdf14f8833c，2026-12-10 08:49:37 UTC
 - private_read_commit: 722683eab2adc3663b1c22d7b2e38aef7468e52e
 - private_pull_observed_utc: 2026-12-10 08:53:05 UTC
-- native_public_read_commit: 00117ec71eb00b7c1ab1960da60c9743ce38ffb3
-- native_public_pull_observed_utc: 2026-12-10 08:59:37 UTC
+- native_public_read_commit: 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0
+- native_public_pull_observed_utc: 2026-12-10 09:07:51 UTC
 - api_public_read_commit: 6ee8281cd29b53920232b9fa26238c7d8c4decbb
 - api_public_read_observed_utc: 2026-12-10 09:06:25 UTC (not a literal pull)
 
