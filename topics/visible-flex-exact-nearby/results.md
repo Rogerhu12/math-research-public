@@ -187,3 +187,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R642 真实活动口的测地曲率积分](results/R642-the-gauss-curvature-budget-and-a-zero-mean-moving-rim.md)，原半转缝接对称口须有正曲率片，微调空间缝后负带可达到精确零积分。
 
 - **已证明** [R634 真实中线两极盘的全幅接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)，取严格正曲率口，南盘消全非恒方向曲率，北盘消全部六频起三倍角项，另有剪切接收与小数据真发射。
+
+- **已证明** [R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)，原锁度量上中线空间标架扇区迹<6e−10，以小于1e−8的一实方向调成精确三旋，跨两转折真单值空间等距浸入。

@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：a9837ddc93cd91343b0f945be9b70045c1e283b6。
+最近读规：a9d4a95806266ccf437cf9109e7bba15848d34cd。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -82,3 +82,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R642 真实活动口的测地曲率积分](results/R642-the-gauss-curvature-budget-and-a-zero-mean-moving-rim.md)，原半转缝接对称口须有正曲率片，微调空间缝后负带可达到精确零积分。
 
 - **已证明** [R634 真实中线两极盘的全幅接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)，取严格正曲率口，南盘消全非恒方向曲率，北盘消全部六频起三倍角项，另有剪切接收与小数据真发射。
+
+- **已证明** [R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)，原锁度量上中线空间标架扇区迹<6e−10，以小于1e−8的一实方向调成精确三旋，跨两转折真单值空间等距浸入。
