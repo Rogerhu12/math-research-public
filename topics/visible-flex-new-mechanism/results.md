@@ -248,7 +248,7 @@
 
 - [Five registered space-time world corrections and the remaining full tensor and chord gaps](results/R940-five-registered-space-time-world-corrections-lower-the-sampled-focal-peak-of-the-macro-waist-cap-while-the-full-tensor-and-chords-remain-separated.md).
 
-- [Whole-disk harmonic extension of the actual changed waist with a regular moving pole and an exact residual trace](results/R940-the-actual-new-waist-displacement-has-a-regular-harmonic-extension-and-an-exact-residual-trace-on-the-entire-fifth-sphere-cap.md).
+- [Whole-disk harmonic extension at the full changed waist amplitude](results/R940-the-actual-new-waist-displacement-has-a-regular-harmonic-extension-and-an-exact-residual-trace-on-the-entire-fifth-sphere-cap.md). Its curvature-radius margin exceeds $.0128951$ on the entire waist. The actual cap has sampled Gram and focal peaks $.647695$ and $1.194960$.
 
 - R940 已证明：[One six-dimensional hull, including the degenerate projected directions](results/R940-the-six-simultaneous-angular-and-translational-coordinates-of-an-infinitesimal-bending-share-one-boundary-convex-combination.md)。
 - R940 已证明：[Recover the horizontal translation at the actual extremizing latitude](results/R940-one-and-the-same-boundary-mixture-must-pay-both-sides-of-each-mirror-extremum-including-a-mandatory-turning-cost.md)。
@@ -266,7 +266,7 @@
 - R940 已证明：[真实边足](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)：无镜也可沿入口每个正曲率正则足做三次接触检验；余弧若避零，净角≥3π。
 
 - R940 已证明：[整个凸柱对帽的两项有向距离](results/R940-the-whole-cylindrical-waist-against-either-cap-is-checked-by-two-planar-support-distances-and-the-height-interval.md)。阴影临界高度足够时全部柱足落在帽接圈。
-- R940 已证明：[同一新初形的高度剖面与直径](results/R940-an-integrated-height-profile-can-lengthen-initial-marked-routes-with-a-shared-new-comparison-metric-and-a-rigorous-reflected-diameter-bound.md)。累计剖面系数保全初径上界，可联动全部时相三Gram与初态路径。
+- R940 已证明：[同一新初形的高度剖面与直径](results/R940-an-integrated-height-profile-can-lengthen-initial-marked-routes-with-a-shared-new-comparison-metric-and-a-rigorous-reflected-diameter-bound.md)。实际竖纤维的凸合保全初径，允许水平切向导变化；初态整腰任相移路径窗可用整数弦图验证。
 
 - [半径与材料同取1/8、再移法向平行层](results/R940-a-registered-radius-eighth-and-a-continuous-parallel-profile-lower-the-metric-error-on-the-same-initially-induced-torus.md)。固定初g在441时的独网上侧误差 .91000600→.88958242；随后同一439时网 .89048951→.88841234，调和误差 .13749799→.13602257，面积对数峰 .00179552→.00086401。末物双材幅>.30087562/.56906821D₀、去标幅>.10882496，几何见证最坏焦比 .99863360。该末物全时法管及同g精化待证。
 

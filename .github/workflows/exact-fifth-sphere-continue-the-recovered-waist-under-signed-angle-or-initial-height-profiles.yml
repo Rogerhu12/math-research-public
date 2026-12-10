@@ -5,6 +5,7 @@ on:
     paths:
       - 'topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angles.json'
       - 'topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-height.json'
+      - 'topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-horizontal-fibers.json'
 permissions:
   contents: read
   actions: read
@@ -24,6 +25,8 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angles.json
             /topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-height.json
+            /topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-horizontal-fibers.json
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint.py
@@ -133,13 +136,13 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,subprocess,zipfile
           from pathlib import Path
-          allowed={'topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angles.json':'angles','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-height.json':'height'}
+          allowed={'topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angles.json':'angles','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-height.json':'height','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-horizontal-fibers.json':'fibers'}
           changed=subprocess.check_output(['git','diff','--name-only','HEAD^','HEAD'],text=True).splitlines()
           inputs=[p for p in changed if p in allowed]
           if len(inputs)!=1:raise ValueError('one explicit attained input is required')
           cfg=json.loads(Path(inputs[0]).read_text())
           if cfg['stage']!=allowed[inputs[0]]:raise ValueError('incorrect physical construction stage')
-          names={'angles':'r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap.py','height':'r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint.py'}
+          names={'angles':'r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap.py','height':'r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint.py','fibers':'r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers.py'}
           Path('physical-program').write_text(names[cfg['stage']])
           programs=['r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances.py',*names.values()]
           subprocess.run(['python','-m','py_compile',*programs],cwd='topics/visible-flex-new-mechanism/scripts',check=True)
@@ -199,7 +202,7 @@ jobs:
           16426989242 1b1336f4a84360496e16c2224a274635471321c83690b78e541ac43b684e1cf1 auxiliary'''.splitlines()
           items=[line.split() for line in manifest]
           items+=[(str(z['id']),z['sha256'],'auxiliary') for z in cfg['additional_physical_archives']]
-          if len(items)!=54+(1 if cfg['stage']=='angles' else 2):raise ValueError('unexpected physical coefficient sets')
+          if len(items)!=54+{'angles':1,'height':2,'fibers':3}[cfg['stage']]:raise ValueError('unexpected physical coefficient sets')
           for u,dest_hash,dest in items:
               if not u.isdecimal() or len(dest_hash)!=64 or any(x not in '0123456789abcdef' for x in dest_hash):
                   raise ValueError('invalid archived physical data')
