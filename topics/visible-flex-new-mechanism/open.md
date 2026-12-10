@@ -10,6 +10,8 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
+[真实变向出口](results/R940-an-exact-weighted-transfer-carries-the-whole-clipped-rim-to-a-flat-material-exit-with-nonparallel-rulings.md)：原截弧现有正宽精确共g局部带，完整保直材出口，出端混曲率三阶非零。下一接新直纹斜率作全期回程；不可借51度近似旧肩的全宽。固定平行切线及正则共主网已排。
+
 [初态量词](results/R940-the-round-protected-reference-cannot-inherit-the-chiral-self-shift-witness-even-on-both-complete-hard-shoulders.md)：f349作固定g靶时不得把非圆604腰自移.85911468转作圆初态宏标；圆初态的中央柱与双完整硬肩在同一对齐下<.8123，门>.81485。若以圆初物出发需另价外帽宏标；若用非圆物作初态，须其自体D₀和全时管，终物3.05搜索限不支付此项。
 
 [完整角均值的C²极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)及48476015896已严证实际2e7b字面二喷c*∈(429.0910074746403,429.0910074746405)>0；同三层O(r⁵)正材图的均值极点C²已付。其余全径Q正性、精确高度积分、整个有号经线法管和同g闭族继续独立付价。

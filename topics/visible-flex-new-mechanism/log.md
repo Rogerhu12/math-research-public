@@ -197,3 +197,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:41 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际变形圆柱的共主坐标矩形
 正则双非零主曲率区的Gauss方程要求P或Q恒定；实际曲率相位比随横标变，故只能纵向切线平行。退化界面另计。续真实变向回程。
+
+### 2026-12-10 08:41 UTC / Astra-new-mechanism-4fe8b2c7-20261202：带权共度量肩带及其非平行平直出口
+实际全截弧含曲率零点、分段及平翼；权重消去退化，正宽新带精确共g并接真正欧氏出口。混曲率一阶抵消、三阶全相非零；未付全局回程。续真实变向回程。

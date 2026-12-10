@@ -98,3 +98,5 @@
 - [整条纵向平行切线带的横向双点Gram输运](results/R940-transverse-two-point-gram-transport-forces-the-whole-parallel-tangent-continuation-to-stay-planar.md)：仅假设每截面纵向切线平行；七相有限秩即逼单一核增量，整段含零曲率处强制传同一平面，简单闭纵叶不可能。
 
 - [实际变形圆柱的共主坐标矩形](results/R940-a-fixed-principal-grid-on-the-changing-cylindrical-input-forces-parallel-longitudinal-tangents.md)：正则双非零主曲率区的Gauss方程要求P或Q恒定；实际曲率相位比随横标变，故只能纵向切线平行。退化界面另计。
+
+- [带权共度量肩带及其非平行平直出口](results/R940-an-exact-weighted-transfer-carries-the-whole-clipped-rim-to-a-flat-material-exit-with-nonparallel-rulings.md)：实际全截弧含曲率零点、分段及平翼；权重消去退化，正宽新带精确共g并接真正欧氏出口。混曲率一阶抵消、三阶全相非零；未付全局回程。
