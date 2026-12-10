@@ -1,6 +1,8 @@
 {
   "entry": "late_compact_period_physics.py",
   "programs": {
+    "finite_cylindrical_world_cones.py": ["topics/visible-flex-new-mechanism/scripts/r940_solve_the_actual_linear_two_sided_tensor_window_for_a_compatible_family_of_bent_cylindrical_torus_loads.py","81da47ca69898c8de2b69073c92aef8c472bd1e6"],
+    "integrable_rotating_cylinder_world.py": ["topics/visible-flex-new-mechanism/scripts/r940_build_integrable_local_torus_world_fields_with_nonconstant_cylindrical_rotations_and_identical_incremental_metric_at_every_phase.py","5b61d047ca870c4a6bffa6bdf8eb9a6bbc574dfb"],
     "late_compact_period_physics.py": ["topics/visible-flex-new-mechanism/scripts/r940_reduce_the_actual_late_marked_harmonic_eigenvalue_of_prefix_0004_by_six_integrable_affine_raw_world_directions_and_reprice_the_registered_tensor.py", "c3861c15aaeb9fb10d6f756d2450a780715efe2b"],
     "continue_from_the_accepted_three_sixteenths.py": ["topics/visible-flex-new-mechanism/scripts/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py", "b1c6979d327d650f3fbaa8f939283bae90c33b26"],
     "world.py": ["scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py", "c22b34df8cacfe335de954920107c309725ff164"],
