@@ -73,12 +73,23 @@ jobs:
               assert hashlib.sha256(archive.read_bytes()).hexdigest()==digest
               dest=Path('runset/previous');dest.mkdir(exist_ok=True)
               with zipfile.ZipFile(archive) as z:
+                  names=c.get('named_previous_members',{}).get(str(i))
+                  seen=set()
                   for name in z.namelist():
-                      if name.endswith(('.json','.npz','.npy')) or Path(name).name in c.get('restore_members',[]):
-                          p=dest/Path(name).name
-                          data=z.read(name)
-                          if p.exists() and p.read_bytes()!=data:raise RuntimeError('conflicting physical source: '+name)
-                          p.write_bytes(data)
+                      base=Path(name).name
+                      if names is not None:
+                          if base not in names:continue
+                          target=names[base]
+                          if not target or Path(target).name!=target or target in ('.','..'):raise RuntimeError('invalid restored label')
+                          seen.add(base)
+                      elif name.endswith(('.json','.npz','.npy')) or base in c.get('restore_members',[]):
+                          target=base
+                      else:continue
+                      p=dest/target
+                      data=z.read(name)
+                      if p.exists() and p.read_bytes()!=data:raise RuntimeError('conflicting physical source: '+name)
+                      p.write_bytes(data)
+                  if names is not None and set(names)!=seen:raise RuntimeError('missing explicitly named physical member')
           PY
       - name: Evaluate actual closed physical fields
         run: |
