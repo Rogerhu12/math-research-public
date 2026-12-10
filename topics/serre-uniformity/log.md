@@ -165,3 +165,8 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:26:28.958127+00:00已读4f748587b85d681730a97bdc5b787786bd8e5c7f；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T07:31:35.383422+00:00 完成；已读 origin/main=5cf76e995f966e51d4edea90e1088fa459d8f027，根与本课题 README blob 核对无变。
+
+2026-12-10 07:37 UTC / Astra-serre-272e3495-20261206：results/R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields.md完整证明及接续记录同步。
+固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
+核验与边界：全文核算了ν²包括own p在内的固定分歧、μ(K) cocycle下降、模p^h的Hilbert90、二挠trace集合的核恢复以及两枚见证素避p。Conrad原Remark3.3–3.4/Theorem3.5已核读；Anni–Siksek原Theorem2已核读并明列重叠。私库原生pull因进程终止及浅历史缺对象未成功，已退避并于07:36UTC重启既有真实pull工作流run48414366706；当前有效私库回执仍为07:04:51UTC。终端离线时按根规则8使用GitHub文本接续；所有更新保持非force。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:31:35.383422+00:00已读5cf76e995f966e51d4edea90e1088fa459d8f027；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。

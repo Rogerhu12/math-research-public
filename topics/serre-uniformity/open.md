@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields**（已证明）：[完整证明](results/R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields.md)。固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
+
 **R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime**（已证明）：[完整证明](results/R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime.md)。任一原异常p>37若3∤v_p(j)，不论满/三次小Cartan惯性、二三处型、外四次惯性及有理分母，都有√Disc(K)·A₊^(p)>p^(1−ε)；A₊^(p)只含q≥5、q≠p的正非三倍j赋值素。实际匹配三次导子介于A₊与18A₊之间。小惯性p≡11(mod12)以全部杀二角色和真实CM/Steinberg商付同一μ12恒等式，去掉旧bc门槛的b；整支接R2086/R2092。D和正分子积仍可任大。
 
 **R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions**（已证明）：[完整证明](results/R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions.md)。固定原二分点三次域F，以真实全深十二次主理想式和三循环Frobenius奇迹，得到可计算整数B(F)，整除所有原曲线各异异常素数达到层p^a之积；任意有理j、原分母及实高度均容许。仅留下K=Q(√−3)的纯三次正规闭包，以及K=Q(√−m)、m=11,19,43,67,163且T=H₂(K)的五个特定域。非主类及其余类数一情形逐一有明确非零整数见证；不声称这两类剩余域已排除。
