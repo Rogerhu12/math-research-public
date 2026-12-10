@@ -48,8 +48,8 @@ R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d0
 - public Actions actual read: 8bc8abbc84e6c7864ff0f040e268e756702778f5，2026-12-10 01:37:01 UTC
 - private_read_commit: 336ff24577e2e7477eaa6ec4ebc5c612a667d01b
 - private_pull_observed_utc: 2026-12-10 01:38:55 UTC
-- native_public_read_commit: 76fba7dfc32457b193b5a2023f24b2e7e36161c1
-- native_public_pull_observed_utc: 2026-12-10 02:04:56 UTC
+- native_public_read_commit: 0210d587b53605cdbc7ceb047f525c0b01ec4051
+- native_public_pull_observed_utc: 2026-12-10 02:14:07 UTC
 
 Source86 run48449744304/job148822589619双actual，root全7384字符/7386B日志读，三规则同/clean；private下一hour02:38:55；02:14准备Source87提前同步，成功须全读实际job日志。公topic113→113仅本会变，九prefix issues84/85增量读、其余timestamp同；母题exact tree19路径，136commit compare有300cap，global完整审数学增量/六notes及列明H/log/index/档案，root读完整审计。private22→22两会改变，root两新H及全部log additions读，新数学全稿/新H档案未全审；QUEUE13ebb9cc、Route57da5ce4同，新详细私有内容仅local。见notes/source86-actual-sync-and-read-scopes.md及source86-public-mother-increment.md。
 
