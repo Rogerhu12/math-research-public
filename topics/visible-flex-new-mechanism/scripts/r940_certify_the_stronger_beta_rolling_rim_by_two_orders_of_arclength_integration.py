@@ -48,14 +48,18 @@ def orientation_floor(D,H):
         last=lower(np.roll(last,-1)+D[(a+1)%n,(b+1)%n])
     return result
 
-def certify(lo,hi):
+def certify(lo,hi,extra=0.):
     n=len(lo);assert lo.shape==(n,19) and n%4==0 and np.isfinite(lo).all() and np.all(lo<=hi)
     Y,Z=lo[:,:3],hi[:,:3];N,N1=lo[:,3:6],hi[:,3:6];T,T1=lo[:,6:9],hi[:,6:9];V,V1=lo[:,9:12],hi[:,9:12]
     C,C1=lo[:,12],hi[:,12];h,h1=lo[:,13],hi[:,13];j,j1=lo[:,18],hi[:,18];assert h.min()>0 and j.min()>0
-    k=lower(1/h1);k1=upper(1/h);rk=lower(.296*k);rk1=upper(.296*k1);m,m1=times(k,k1,C,C1)
+    k=lower(1/h1);k1=upper(1/h);radius=.296+extra;rk=lower(radius*k);rk1=upper(radius*k1);m,m1=times(k,k1,C,C1)
+    radx=times(Y[:,0],Z[:,0],T[:,1],T1[:,1])[0]-times(Y[:,1],Z[:,1],T[:,0],T1[:,0])[1]
+    nst=times(N[:,0],N1[:,0],T[:,1],T1[:,1])[0]-times(N[:,1],N1[:,1],T[:,0],T1[:,0])[1]
+    xaz=float(lower(radx+.296*nst).min())
+    Y=lower(Y-extra*N1);Z=upper(Z-extra*N)
     cV,cV1=interval_vector_times(V,V1,C,C1);d0,d1=interval_vector_times(lower(T+cV),upper(T1+cV1),k,k1)
     ut,ut1=interval_vector_times(T,T1,lower(1-rk1),upper(1-rk))
-    vm,vm1=interval_vector_times(V,V1,lower(-.296*m1),upper(-.296*m))
+    vm,vm1=interval_vector_times(V,V1,lower(-radius*m1),upper(-radius*m))
     dy,dy1=interval_vector_times(lower(ut+vm),upper(ut1+vm1),j,j1)
     dn,dn1=interval_vector_times(d0,d1,j,j1)
     d=dot_table(dy,dy1,dn,dn1);direct=support_table(Y,Z,N,N1)
@@ -85,7 +89,7 @@ def certify(lo,hi):
     Wlo=float(lower((mass_lo/p0)**2+(beta_lo*Rl)**2));Whi=float(upper((mass_hi/p0)**2+(beta_hi*Ru)**2))
     flux=dict(orbit_radius=[Rl,Ru],mean_circumferential_k=avk,mean_meridian_n=avn,
               W=[Wlo,Whi],terminal_ab_minus_K=[float(lower(avk[0]*avn[0])),float(upper(avk[1]*avn[1]))])
-    return dict(bins=n,angular_flux=flux,diagonal_derivative_lower=diag,positive_azimuth_factor=az,normal_vertical_upper=lat,
+    return dict(bins=n,extra=extra,physical_rim_azimuth_factor=xaz,angular_flux=flux,diagonal_derivative_lower=diag,positive_azimuth_factor=az,normal_vertical_upper=lat,
                 far_directed_pairs=nf,derivative_triangle_pairs=nc,remainder=len(un),worst=sorted(un,key=lambda a:a[2])[:12],
                 minimum_direct_slack=min_far,minimum_triangle_slack_after_adjacent=min_local,
                 completed=bool(diag>0 and az>0 and lat<0 and not un))
