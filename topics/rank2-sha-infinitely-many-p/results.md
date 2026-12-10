@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1706（The split excess is the exact terminal inert order）**。每个最小分裂域里，Pfaffian 的额外次数是任意一维末端惯性组的精确整除阶，等于零恰当普通共同阶等于零。[完整证明](results/R1706-the-split-excess-is-the-exact-terminal-inert-order.md)。
+
 - **R1705（A primitive Pfaffian divides the first actual split moment）**。真实分裂首项有原始 Pfaffian 因子，最小阶为原 p 挠维数加非负偶数。此界在 q−1 的无穷多大素因子上成立。[完整证明](results/R1705-a-primitive-pfaffian-divides-the-first-actual-split-moment.md)。
 
 - **R1704（The alternating quadratic obstruction at every geometric split character）**。二次障碍是每个分裂超平面上的交替二次型，在任意非零几何方向其混合变化可指定为任何交替矩阵。[完整证明](results/R1704-the-alternating-quadratic-obstruction-at-every-geometric-split-character.md)。
