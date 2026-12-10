@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-simultaneous-depth-all-cm-rotations-and-one-curve-relative-rank-including-integral-invariants**（已证明）：[完整证明](results/R2119-simultaneous-depth-all-cm-rotations-and-one-curve-relative-rank-including-integral-invariants.md)。任意实达 p 若一个指定 CM 系统缺允许阶，则所有奇非裂深度合积 Λ 满足 Λ/p≪p^ε，包括整 J。每条曲线至多一个充分大 p 可缺阶。满支撑时剔去 T[6] 得只在 p 处分歧的 K 上循环商，类群导子 p，秩下界线性于其次数及 CM 维数之积。
+
+单个大素数的第一层仍可能满支撑，秩下界与负号预测本身相容。p≡1 时仍带三配对域。 寻求同一原低外导子商上的第二个不相关点或可排的正号中心值。
+
 **R2119-the-original-binary-sign-alone-in-a-quarter-power-window-with-no-restriction-on-the-cartan-field**（已证明）：[完整证明](results/R2119-the-original-binary-sign-alone-in-a-quarter-power-window-with-no-restriction-on-the-cartan-field.md)。p≡3 mod 8，θ 为二标号 δ 去掉可能的 χ_{−p} 因子。若 θ(−1)=(−1)^{b₂(θ)}，必有 cond θ≫p^{1/4−ε}。使用二次多项式在外导子上的均方、模 p 平移及四次矩，无预设 K、极点、整性或角阶条件。
 
 新覆盖 p 在 F 歧导致可用行反向且二进导子为 8 的支。未处理任意大导子或负号。 对相反无穷符号及 p≡1 的三配对投影寻求可用的有理非消失因子。
