@@ -1,4 +1,4 @@
-name: Certify the real full broad closed torus curvature tensor over all times and material points
+name: Evolve true transverse normal turns and close both rear jets on three finite common-metric tori
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,14 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '0', word: closedShapeOperator0}
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '1', word: closedShapeOperator1}
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '2', word: closedShapeOperator2}
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '3', word: closedShapeOperator3}
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '4', word: closedShapeOperator4}
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '5', word: closedShapeOperator5}
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '6', word: closedShapeOperator6}
-          - {driver: quarter_screw_broad_torus_curvature_tensor_cover.py, args: '7', word: closedShapeOperator7}
+          - {driver: quarter_screw_normal_turning_in_closed_frenet_meridians.py, args: '0', word: finiteGeodesicTurnRearClosure0}
+          - {driver: quarter_screw_normal_turning_in_closed_frenet_meridians.py, args: '1', word: finiteGeodesicTurnRearClosure1}
+          - {driver: quarter_screw_normal_turning_in_closed_frenet_meridians.py, args: '2', word: finiteGeodesicTurnRearClosure2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -61,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('546799890bd61892433f35171b71cfacd9c5b2be',9426)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -70,7 +65,7 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2 "jax[cpu]==0.5.3"
           python -m py_compile *.py
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
@@ -86,7 +81,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-directed-frozen-turning-torus-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
