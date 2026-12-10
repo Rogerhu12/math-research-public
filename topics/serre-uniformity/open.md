@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side**（已证明）：[完整证明](results/R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side.md)。p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都迫 vℓc≡vℓJ mod3 的指定单侧 A_c 正秩。以实际 CM 微分、椭圆 theta 群和 Wronskian 计数去掉接触素数大小限制，含整 J。
+
 **R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities**（已证明）：[完整证明](results/R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities.md)。每个 p>37 都有只靠 p 的正密禁止分母素数集及两组各自过筛但不能共存的素数。无 Vandiver 或 K 限制，s 个 q≡1 mod p 真极的联合密度上界为 p^d(np^{-L})^s，L≫p/log p。
 
 **R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。

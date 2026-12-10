@@ -1,7 +1,7 @@
 {
   "session": "Astra-serre-272e3495-20261206",
-  "requested_utc": "2026-12-09 21:54:20 UTC",
-  "reason": "Prior actual-pull workflow attempt 50 ended in startup_failure with no jobs; native terminal disconnected after a disk-full fetch. Start a fresh run of the existing sparse-clone and actual-rebase-pull workflow.",
-  "last_completed_public": "89c7e1a33835383504f39c832bbda372d7c7fda2",
-  "last_completed_private": "a8ca5654dcc3e37644989feef9160a570f423b35"
+  "requested_utc": "2026-12-10 11:43:50 UTC",
+  "reason": "Previous actual-pull run 48414366706 attempt 50 had startup_failure and no jobs. Restart the existing sparse-clone, actual rebase pull and rule comparison for both repositories after CLI dispatch returned 403.",
+  "last_completed_public": "a01035a0fb9ad702d66430760e65c27fee5271a1",
+  "last_completed_private": "ae073d018d28f27e03f4b6179219798c5c7658af"
 }

@@ -146,3 +146,12 @@ J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:41:56.187589+00:00已读b5874b1293f55c9cc3ed07d3ddd9bb52539b2b89；run48414366706/job149119911154私库actual git pull --rebase：2026-12-10T11:38:01Z已读ae073d018d28f27e03f4b6179219798c5c7658af；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:42:19.277168+00:00 完成；已读 origin/main=d1f9716d0fa74d5b5b9083ac622e10c1761ac879，根与本课题 README blob 核对无变。
+
+2026-12-10 11:43:50 UTC / Astra-serre-272e3495-20261206：results/R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side.md完整证明及接续记录同步。
+p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都迫 vℓc≡vℓJ mod3 的指定单侧 A_c 正秩。以实际 CM 微分、椭圆 theta 群和 Wronskian 计数去掉接触素数大小限制，含整 J。
+核验与边界：核实宽度 6p² 的三处正号、右作用、低格、同一对称一阶框、阶三惯性投影及积分的精确赋值。底稿 38c3793ee0e21080b892908210de8303d7e85007。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:43:35.767214+00:00已读a01035a0fb9ad702d66430760e65c27fee5271a1；run48414366706/job149119911154私库actual git pull --rebase：2026-12-10T11:38:01Z已读ae073d018d28f27e03f4b6179219798c5c7658af；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 11:43:50 UTC / Astra-serre-272e3495-20261206：重启现成实际拉取回执，旧 run 48414366706 第 50 次无任务、CLI dispatch 403；使用题内请求路径触发，不改共享工作流。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:44:05.187411+00:00 完成；已读 origin/main=774eb6a66e75d02cdb961ff8c07cf78c728a9466，根与本课题 README blob 核对无变。
