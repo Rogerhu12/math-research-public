@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：222e38b34a9d2bdcac2d37dc52acc618f955c653。
+最近读规：9d4fab7a5057f749590de58fffe1d73c83e60e80。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -54,3 +54,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两真实纬口的单侧弱 Darboux 接合判据](results/R634-a-one-sided-weak-darboux-test-on-both-actual-parallels.md)，固定真实高度，W²,² 单侧行列式和向外导数界已足够，自动跨缝光滑；也可用有共同界的弱逼近。
 
 - **已证明** [R634 两圈真实高度在完整球冠度量上精确实现](results/R634-both-real-height-traces-on-embedded-round-metric-disks.md)，两端各有光滑等距嵌入盘，保全材料角的真实轴高，水平投影严格凸，整盘法向高度南>.0223、北>.00247。
+
+- **已证明** [R634 整盘角能量的边缘精确表达](results/R634-an-exact-angular-energy-from-the-measured-spatial-rim.md)，旋转高度差的径向能量抵消，实接合所需的加权全角能量及双边价均由圈上数据给定。

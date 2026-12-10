@@ -239,3 +239,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [两真实纬口的单侧弱 Darboux 接合判据](results/R634-a-one-sided-weak-darboux-test-on-both-actual-parallels.md)所需的同一试高度和单侧边界界仍待构造。
 
 [两圈真实高度在完整球冠度量上精确实现](results/R634-both-real-height-traces-on-embedded-round-metric-disks.md)须使同一两盘的外径向导数等于真实入射，才能接成完整空间球。
+
+[整盘角能量的边缘精确表达](results/R634-an-exact-angular-energy-from-the-measured-spatial-rim.md)能量余量须转为同一圈的逐点导数相等。
