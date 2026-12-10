@@ -32,11 +32,11 @@ jobs:
           research_root="$(git -C serre-public rev-parse HEAD:README.md)"
           research_topic="$(git -C serre-public rev-parse HEAD:topics/serre-uniformity/README.md)"
           printf 'PUBLIC_ACTUAL_PULL_HEAD=%s\nPUBLIC_ROOT_BLOB=%s\nSERRE_README_BLOB=%s\n' "$research_head" "$research_root" "$research_topic"
-          if [ "$research_root" != b9484a599d60e395cafa7258690df32bca330fc2 ] || [ "$research_topic" != ff744c6830a98acbdfad473790b5efdc39abf810 ]; then
-            git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" fetch --filter=blob:none --depth=1 origin e27e78122e673f5108a2e2c38622c53af081839f
-            git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" diff e27e78122e673f5108a2e2c38622c53af081839f "$research_head" -- README.md topics/serre-uniformity/README.md
+          if [ "$research_root" != 6ca87415936647a893e6ea85735f96498077e27f ] || [ "$research_topic" != df59a6bfadb0ae5dd37f24ad9c26f7cb6f9bdbc3 ]; then
+            git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" fetch --filter=blob:none --depth=1 origin 030a0d4ed6209ad4eb4bca7bbe99e01ded3ad2aa
+            git -C serre-public -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" diff 030a0d4ed6209ad4eb4bca7bbe99e01ded3ad2aa "$research_head" -- README.md topics/serre-uniformity/README.md
           else
-            printf 'PUBLIC_RULES_UNCHANGED_FROM=e27e78122e673f5108a2e2c38622c53af081839f\n'
+            printf 'PUBLIC_RULES_UNCHANGED_FROM=030a0d4ed6209ad4eb4bca7bbe99e01ded3ad2aa\n'
           fi
           date -u '+PUBLIC_PULL_FINISHED_UTC=%Y-%m-%dT%H:%M:%SZ'
       - name: Sparse private clone and actual rebase pull
@@ -59,10 +59,10 @@ jobs:
           research_head="$(git -C serre-private rev-parse HEAD)"
           research_root="$(git -C serre-private rev-parse HEAD:README.md)"
           printf 'PRIVATE_ACTUAL_PULL_HEAD=%s\nPRIVATE_ROOT_BLOB=%s\n' "$research_head" "$research_root"
-          if [ "$research_root" != f91824ac60d4bc6180e9920d249caacfde83f714 ]; then
-            git -C serre-private -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" fetch --filter=blob:none --depth=1 origin 6900b7c16963bb699307688f6208aac3816c1d25
-            git -C serre-private -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" diff 6900b7c16963bb699307688f6208aac3816c1d25 "$research_head" -- README.md
+          if [ "$research_root" != 580ce1cce63c5e0d3f6b2b50576fe314806ae0c0 ]; then
+            git -C serre-private -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" fetch --filter=blob:none --depth=1 origin 0de511b1934a13d861f3fd5a30bb8e4c1c41a25e
+            git -C serre-private -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $research_auth" diff --quiet 0de511b1934a13d861f3fd5a30bb8e4c1c41a25e "$research_head" -- README.md
           else
-            printf 'PRIVATE_RULES_UNCHANGED_FROM=6900b7c16963bb699307688f6208aac3816c1d25\n'
+            printf 'PRIVATE_RULES_UNCHANGED_FROM=0de511b1934a13d861f3fd5a30bb8e4c1c41a25e\n'
           fi
           date -u '+PRIVATE_PULL_FINISHED_UTC=%Y-%m-%dT%H:%M:%SZ'
