@@ -201,3 +201,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [真实法向域分支在第二基本形式坐标的光滑紧性](results/R634-what-can-degenerate-on-the-actual-normal-domain-branches.md)两种边界退化尚须排除或修复。
 
 [投影失速处继续解两张联合盘](results/R634-continuation-of-the-joint-disks-through-projection-loss.md)联合延拓可能改变投影方向，尚须两张真实正盘。
+
+[远离退化处的一小段调整同时修复全部投影失速](results/R634-removing-all-projection-losses-from-one-disjoint-arc.md)改变了目标法向圈，真实环带还须相容。
