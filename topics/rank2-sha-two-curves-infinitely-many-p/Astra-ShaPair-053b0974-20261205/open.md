@@ -170,3 +170,6 @@ The sharp fractional correction at the prescribed place cannot cancel against th
 
 ### R320: projections of actual traces
 The common integral line and its primitive period have been fixed. Need independent control of at least one marked projection beyond the eighth-power constraint. [R320](results/R57-three-hundred-twentieth-supplement-two-integral-eisenstein-projections-for-the-original-angular-and-central-positions.md).
+
+### R321: exact rational isolation
+The two rational second differences now test the absolute readings, and the rational quotient of the two norms measures the selected cancellation. Need a horizontal valuation estimate for these variable rational numbers. [R321](results/R57-three-hundred-twenty-first-supplement-the-designated-inert-valuation-in-fixed-rational-norm-products.md).

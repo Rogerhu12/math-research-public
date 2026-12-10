@@ -350,3 +350,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.319.** [Exact local cancellation and a leading constant for the unprojected comparison](results/R57-three-hundred-nineteenth-supplement-exact-local-cancellation-and-a-leading-constant-for-the-unprojected-comparison.md). The R314 distinguished valuation is an exact minimum, and the geometric mean of cubic Euler values tends to one.
 
 - **R57.320.** [Two integral Eisenstein projections for the original angular and central positions](results/R57-three-hundred-twentieth-supplement-two-integral-eisenstein-projections-for-the-original-angular-and-central-positions.md). Rankin–Cohen traces, including the weight-one endpoint and a primitive cup-pairing unit, read the squared statistics.
+
+- **R57.321.** [The designated inert valuation in fixed rational norm products](results/R57-three-hundred-twenty-first-supplement-the-designated-inert-valuation-in-fixed-rational-norm-products.md). Distinct full root valuations and exact second differences isolate either original absolute valuation; a separate rational ratio detects the matching fourth digits.

@@ -108,3 +108,5 @@
 - R318 7af5ae37901de3b2019219cd27fc8685354438c2, six exact files. Proof 11985 B SHA256 f13048f32cdc96530998935e024ddefab3cc910d0c8111a8c82d8b979fcaf94f blob c29d4b392c50be242fb2a5a88ba0a932db834bac. #85 comment 7580889934. API base 6ee8281cd29b53920232b9fa26238c7d8c4decbb at 09:06:25 UTC; subsequent public pull 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0 at 09:07:51 UTC, both rules unchanged.
 
 - R319 math 38c7ede8348efec75feb6a56e5c3ebeaf2d5d7ed, main 72f80c814b2323516d3e2235cc3e8fc712b907ae. Exact 7088 B SHA256 99804eaceaec22ed1a6e46c9e898f48070df848aef1db3dd60d0bfdd781ce6b1 blob 5540f65656de2e124f7fedbf000d870864f6ff33. Native 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0 at 09:07:51 and 0703c60597718960bcd6dc9daa6428166e80a912 at 09:09:20 UTC, both rules unchanged.
+
+- R320 math 85974737a7aa4e9ac5379b5a50bdfa8238c3393f main 48864e4ed9e6aceb66b620078af5c44014b9a783. Remote exact 15513 B SHA256 002b4b0839b81bd480b297daba2592fe5f39fe41231267add445c07b302e3a73 blob 70b4afb24b1430c043438b175ff3d85abd53fad3. Two nFF immediately rebased. Actual pull receipts c37caa97, 3851d8e4 and 77e1f8d4 in native records. Issue #85 from R319 queued for backoff.
