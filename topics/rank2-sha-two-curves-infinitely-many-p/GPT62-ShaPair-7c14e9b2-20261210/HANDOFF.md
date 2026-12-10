@@ -10,3 +10,6 @@ G1/G2 OPEN. No claim of a new successful study prime.
 
 ## New focus
 Use the actual original cycle orders (prime-to-fixed-exceptions part), not models. Analyze the natural, untruncated first moment in a single X-limit, distinct from prior clipped and Abel moments; combine registered polynomial witness window with smooth-divisor prime counting. Search of existing result index and recent issue updates did not identify this precise upper bound; complete priority check remains incomplete. No new claims about original independent nonvanishing until proved.
+
+## Published result and remaining gap
+R1 math commit 34874cce3d0bc43730c863843df327c9213ae256, exact readback blob 408b6d4f242b16e5539bcb801271d4226facf0bc, #84 receipt 7577707964. See [results](results.md), [proof](results/R1-untruncated-natural-first-moment-exponent.md), [open](open.md), [log](log.md). The original untruncated natural first-moment exponent equals the size of the successful set; new finite-support upper bound covers large-modulus tail, while lower from existing polynomial window. Need independent actual super-log-polynomial growth or original full-depth nonvanishing. Peer R302 corrects first-digit direction. G1/G2 remain OPEN; no new p. No native sync or designated subagent audit achieved; continue retrying in subsequent run.
