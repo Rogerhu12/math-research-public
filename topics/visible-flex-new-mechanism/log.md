@@ -33,3 +33,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 48469747454 exactly transfers three radial jets to K24/N260, then retains0a95a0a7 after two new steps; independent811×568 Gram5.77354e−7.
 - The full corrector remains open near the pole, with held residual7.90070e−5; following0.077 eight-step trial fails Gram7.59313e−5 and is not retained.
 - Artifact16366526384 preserves all ten new states/directions; the next solve must address the incomplete linear correction and fixed-parameter convergence.
+
+- 04:49 UTC. The 22-coordinate ruled world on the actual five-disk parent returned all six gains, 714 times and 9,717 sites (48471085696). The original simultaneous rule accepted zero. The first support-diameter run failed before deciding any cells. Its successor certifies the positive integer threshold before using it.

@@ -135,7 +135,10 @@ def main():
     done={};unfinished=set(range(5));reports=[]
     for budget in [bound,current]:
         lim=(floor-2*budget/s0).lower()
-        cut=int((lim*2**23).floor())**2
+        # A binary64 value only proposes the integer. The next Arb comparison certifies it.
+        n=int(float(lim*2**23))-1
+        if n<=0 or not arb(n)/2**23<lim:raise ArithmeticError('initial positive directed integer')
+        cut=n*n
         if cut<=0 or not arb(cut)/2**46<=lim**2:raise ArithmeticError('diameter threshold rounding')
         data={}
         for j in sorted(unfinished):
