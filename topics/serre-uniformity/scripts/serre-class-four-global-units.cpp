@@ -1,6 +1,7 @@
 // Original Cartan field and global cyclotomic-unit coordinates.
 // Compile with g++ -std=c++17 -O3. Pass absolute discriminant and p,
-// or run all seven pairs with no arguments. No external libraries.
+// or run the seven class-four cases with no arguments. The single
+// argument three runs all class-three cases. No external libraries.
 #include <algorithm>
 #include <array>
 #include <cassert>
@@ -102,12 +103,18 @@ void one_model(int a,int b,int tau){
     int tw=q;while(leg[mul(tw,conjf(tw))]!=-1)tw++; // norm detects nonsquares
     A=scale(mul(tw,tw),a);B=scale(mul(tw,mul(tw,tw)),b);
     ll n=ll(q-1)*(q-1)+ll(tau)*tau;
-    check(n%(p*p)==0&&(n/(p*p))%p!=0,"p-primary order");
+    check(n%(p*p)==0,"p-primary order");
+    ll m=n;while(m%p==0)m/=p;
     Point P,Q;vector<Point> lp;set<int> xp;
     ll size=ll(q)*q;
     for(ll j=0;j<size&&Q.x<0;j++){
         int x=(j*(q+1)+17)%size;int y=froot(fcurve(x));if(y<0)continue;
-        Point u=pmul({x,y},n/(p*p));if(u.x<0||xp.count(u.x))continue;
+        Point u=pmul({x,y},m);if(u.x<0)continue;
+        if(m!=n/(p*p)){
+            Point v=pmul(u,p);
+            while(v.x>=0){u=v;v=pmul(u,p);}
+        }
+        if(xp.count(u.x))continue;
         check(pmul(u,p).x<0,"not p-torsion");
         if(P.x<0){P=u;lp=line(P);for(int i=1;i<p;i++)xp.insert(lp[i].x);}
         else Q=u;
@@ -187,6 +194,10 @@ bool run(int disc,int pp){
 }
 int main(int argc,char**argv){
     vector<pair<int,int>> cases={{168,47},{228,71},{372,83},{532,59},{708,47},{708,83},{1012,43}};
+    if(argc==2 && string(argv[1])=="three")
+        cases={{139,59},{283,47},{331,47},{331,59},{379,47},{379,53},{379,59},
+               {499,41},{499,59},{547,59},{547,107},{643,47},{643,59},
+               {883,41},{883,47},{907,47},{907,59}};
     if(argc==3)cases={{atoi(argv[1]),atoi(argv[2])}};
     int left=0;for(auto [d,v]:cases){bool cut=run(d,v);
         cout<<"PAIR "<<d<<" "<<v<<" "<<(cut?"EXCLUDED":"UNRESOLVED")<<endl;if(!cut)left++;}
