@@ -1,0 +1,100 @@
+name: R634 twelve complete angular groups with two common time measures
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-wider-twelve-material-groups.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reactions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_wider_twelve_partition.py
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - name: Recover the exact prior data and both angular axes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir work
+          python - <<'PY'
+          import hashlib,io,pathlib,subprocess,zipfile
+          out=pathlib.Path('work')
+          records=[
+              (16305342573,'d1e50e28ff15121d27d7a162a2e00e8068008174ff47801792e9031c9ec07270',['two-complete-cap-price-tables.json','actual-three-cap-reactions.json']),
+              (16390438065,'6308152feea9d84a5598ee92ccb4003ffa591c1ffc2039609ef6eb74283bd7a2',['lower-complete-cap-forms.json']),
+              (16351097741,'014c65216b029c83e6127d1ab312388212b4d21fbace913bdfa70c5c904396f9',['eight.zip/complete-eight-group-exterior.json']),
+              (16398117919,'f01ded459ee07d3bff5521b7de9741f3ae05b4bef1b0265c9857220a7ac8add1',['eleven-retained.txt','replayed-root-derivatives.json'])]
+          for number,sha,members in records:
+              blob=subprocess.check_output(['gh','api',f'repos/${{ github.repository }}/actions/artifacts/{number}/zip'])
+              assert hashlib.sha256(blob).hexdigest()==sha
+              for rel in members:
+                  data=blob
+                  for name in rel.split('/'):
+                      with zipfile.ZipFile(io.BytesIO(data)) as z:
+                          chosen=[k for k in z.namelist() if pathlib.PurePosixPath(k).name==name]
+                          assert len(chosen)==1,(number,name,chosen)
+                          data=z.read(chosen[0])
+                  (out/name).write_bytes(data)
+          PY
+      - name: Rebuild the ordered rectangles and check every finite partition
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          src="$notes/r508_physical_material_integral"
+          node "$notes/2026-12-10-e68bc6c3-R634-wider-twelve-physical-rectangles.mjs" work/two-complete-cap-price-tables.json work/actual-three-cap-reactions.json work/lower-complete-cap-forms.json work/replayed-root-derivatives.json work/wider-ten-directional-arms.json
+          python "$src/r634_wider_twelve_partition.py" work/wider-ten-directional-arms.json work/complete-eight-group-exterior.json work/eleven-retained.txt work/verified
+          sha256sum work/wider-ten-directional-arms.json work/verified/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wider-twelve-material-groups-${{ github.run_id }}
+          path: |
+            work/wider-ten-directional-arms.json
+            work/verified/
+          retention-days: 7
+          if-no-files-found: error

@@ -4,7 +4,9 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
-[十一组及两物理方向](results/R634-eleven-angular-groups-with-two-physical-pressure-primitives.md)现余**44914=44913迹+3控−2物理方向**，仍待同一全逆或有效替代。证成的是P和连两物理向的逆，未证余矩阵。
+[真十二组](results/R634-twelve-angular-groups-with-both-true-polar-reactions.md)：全余**37383=37380迹+3控**；另版余37548，前五联合逆压缩≤1/548。两版须分用，未证余阵自身逆。
+
+[十一组及两物理方向](results/R634-eleven-angular-groups-with-two-physical-pressure-primitives.md)当时余**44914=44913迹+3控−2物理方向**，仍待同一全逆或有效替代。证成的是P和连两物理向的逆，未证余矩阵。
 
 1. **原44914维Schur的有效逆或同一强域有效的替代求解。** [真稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)将61970减至61388；[两真物理坐标含全P反馈](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)再合法消两维，当时余61383迹及原三控制。其后[完整窄袖八组](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)再消124，保留原双向非坐标物理消元，当时余61262。[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，当时余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。其后[R634九组再去两物理向](results/R634-two-physical-coordinates-in-the-nine-set-exterior.md)：共同带损hS<.168、hN<.100，保全部中间史。40000起四臂封闭，det<−4.59594，二向逆<2.861；**当时余53552=53551迹+三控−两物理方向**。全中间角、两真帽、原双gauge/phase与全部体源耦合仍保；已成外部逆和2×2块都不证明该剩余矩阵可逆。继续全部实际有向作用与完整预条件缺陷，不用模板样本或小minor替全矩阵。
 2. **同原指定源的四观测与低场强恢复。** 原355全连续B4逆≤1e8已成；全98节点的余维四1e−6真下界也已成，旧局部48面失败不与它混淆。四真实伴随的逐元回代及原完整后验已执行，原价和132组有向价均未改善旧whole界；连续零双gauge截面已证，全4119元混合反馈已成但五盒20分量仍未缩，其后原四观测及两真实波同源六次向上回代已将低held压到3.188815e−10以下，保完整五控及共同hull。两闭C²高场在五边框后的逆与原指定源也已成，两完整真极盘八强槽已过.001；[同源环带全4119元八槽](notes/2026-12-10-e68bc6c3-R633-eight-physical-jets-on-every-material-element.md)均已过.001，实峰.00099762404955，物理窄角带.000021也已过；真极盘接收及指定场全法向失配已估；全高模式与非线性接缝仍需闭合。每一实际响应界仍只针对其指定源。

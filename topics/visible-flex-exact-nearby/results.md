@@ -9,3 +9,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - [十一组及原两方向](results/R634-eleven-angular-groups-with-two-physical-pressure-primitives.md)：真两端冲量和双帽的物理/光学分段，44个严格主元。从53551迹再去8638；前四组含中间反馈压缩<1/548，合法消去原两物理向，**现余44914=44913迹+三控−两物理方向**。 原两完整方向det<−10.3209，产品逆<4118300；不表示剩余可逆。
 
 - **已证明** [R634 宽双脚与两共时密度](notes/2026-12-10-e68bc6c3-R634-two-common-time-measures-on-the-wider-feet.md)：原13364真格.00065复脚，全加权质量<15660；完整正翼平移的共同根移乘子<215。
+
+- **已证明** [R634 全十二组两种余系](results/R634-twelve-angular-groups-with-both-true-polar-reactions.md)：24576起两帽/真负带共时，弱逆≤50；余37383=37380迹+3控，另余37548档前五压缩≤1/548。两物理方向须重付。
