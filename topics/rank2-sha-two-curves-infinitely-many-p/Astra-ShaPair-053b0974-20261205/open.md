@@ -95,3 +95,5 @@ R290消去所有充分大good p的2..(2−ε)logp/loglogp类群幂字符，并�
 R259 main 889ab637219fa07c2c50df06455260c61fd37f2b / #85-7567189926；R260数学d8d5c2d9809f4ebb5605791dd0559bce6ddc2d5a、push09e8ea73656fa64a78d03f173c2b7107628be11b / #85-7568256457。Source82双actual pull成功且全日志读，private actual读点22:03:21；精确未读增量见H。22:17起host又offline，secondary backoff后22:40:33评论恢复，依根8/17逐条发表完整R261、R262。Source83 run48423288350/job148730015072双actual成功，root全日志已读，public22:44:56、private22:47:29三规则同；source增量按H明确范围继续。继续完整原群的独立输入，两终点OPEN。
 
 22:55 native恢复、22:56:37实际public pull规则同；完整R263按原生git发表，R264全局Kato线精确长度及惯性来源继续，原两终点不变。
+
+R291把原最低supersingular估值准确化为两Hecke球完整有限对数B_d(q)，包括端点carry及全部class/stabilizer权。真integral order8 projector选择原CM线，但只证明固定p有可用q，仍缺无限不同study p的B137或B219非零。全实平方类note在另一ray只控制parity，不给所选p位小估值。
