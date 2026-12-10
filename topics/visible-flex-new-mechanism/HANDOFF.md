@@ -21,7 +21,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [紧凑链](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：合格基线0a95(q=.076/K24N260，闭Gram5.77354e−7/弦.0404042)，512/768位已证残非算术。6fe4f308/48482833905/art16372367481真K48+6径控线残.33456，三内部步返394f3bab、闭Gram1.09005e−6失败；471b13e4/48489532594/art16376470615从394收四真步返7dc603，闭Gram1.86444e−7过、独PDE2.10772e−5转mode16、连接9.85477e−5未闭；新64ef8c78只接7dc603，三喷分解完整矩阵，48498824445核复步续12步；旧0a95保留，更大幅未跑。
 
-[物理链](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：2e7旧基线独谱.326119/焦.980873；23步207焦1.011895、6步eaa3d60b独焦1.016645；14c07cb2/48491184885/art16381295027逐候选双完整格六新步返51d4a966，工作/第三格留27552/27713足，焦.984181802、P.010628743、D2.842896784，变均值独谱.291748689。后续只接真末物，非全域管。
+[物理链](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：2e7旧基线独谱.326119/焦.980873；23步207焦1.011895、6步eaa3d60b独焦1.016645；14c07cb2/48491184885/art16381295027逐候选双完整格六新步返51d4a966，工作/第三格留27552/27713足，焦.984181802、P.010628743、D2.842896784，变均值独谱.291748689。非全域管。36021578仅接51d4及两库，恒等材图重建12能导，对f349真固定g₀做1180物/364材联合校正；不借2e7三图。
 
 [完整材图/能链](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：82e97三正图同2e7像，密独谱.209640924；1180实际形导FD6.4e−10。39149a16/48475047335/art16371010943八新物步返defda36f，独谱.20680110、能[.96094815,1.04077128]、焦.99494832、D2.85629025；eb9ebecc/48483485279从defda及6952/127足先修焦再6步，终物D限3.05、初D0≤2.86另付。新初球已严证，待实际joint回件后接 **5985b3bd** 的固定g₀物/正材图联合（完整δg₀=0、每步双物理格），不重八步。
 
