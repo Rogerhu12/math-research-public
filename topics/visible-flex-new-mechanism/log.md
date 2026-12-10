@@ -480,3 +480,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[十二口供体与相移](notes/2026-12-10-the-two-support-donors-and-the-full-turn-shift-flux-prefer-the-short-taper-on-the-actual-two-cell-shoulders.md)：均有两镜异号数值供体；仅.018三口相移通量全正。改取2.26/.018，转接旧盘内部实层。
 
 - A：[十二口双供体及移相](notes/2026-12-10-mirror-length-room-and-the-discrete-phase-flux-on-the-twelve-new-terminal-sections.md)：镜长差皆可异号，但仅.018三组全采样通量均正，2.26/.11近零移相为负。取2.26/.018转全径，保留旧实盘空间场。
+
+- A：[两胞与真喷整肩](notes/2026-12-10-the-forced-first-two-cells-on-the-entire-carrier-leave-a-focal-defect-away-from-the-arrival-sector.md)：28+42步实靶已严过弱弧到达，独谱.044883，远处焦1.016371，须实付全角负肩及离弧远焦。
