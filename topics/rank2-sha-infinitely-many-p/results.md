@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1669（Exact order with one deep and several shallow conductors）**。不等深度中逐条斜率的真实迹阶与浅层实际混合导数匹配。[完整证明](results/R1669-the-order-with-one-deep-and-several-shallow-conductors.md)。
+
 - **R1668（One nonzero product stabilizes all depths）**。任意阶数任意一层有一个非零导数即可固定全部更深层的公共阶；单导子总长度等号在所有合格初始素位同步。[完整证明](results/R1668-one-nonzero-product-stabilizes-all-depths.md)。
 
 - **R1667（The exact common mixed order in the initial lattice）**。初始迹阶等于辅助主部总长度一半加真实混合导数公共阶；共同阶为偶数，增加恰好原p挠维数个导子可达。[完整证明](results/R1667-the-exact-common-mixed-order-in-the-initial-lattice.md)。
