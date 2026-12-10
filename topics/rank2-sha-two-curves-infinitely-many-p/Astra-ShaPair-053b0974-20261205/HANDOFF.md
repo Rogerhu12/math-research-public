@@ -58,6 +58,10 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 [全证](results/R57-486.md)。单素数原读数和几何读数都能放进同一个有限群的三次同调，二阶陈类精确检测其阶。取两个完整射影群的直积时，混合读数对应的交叉项必被杀掉。
 
+## R487 — 在同一条紧模曲线上以三重交换子保留混合项
+
+[全证](results/R57-487.md)。给出不依赖生成元的指定闭路字。任取满足三个标记的一阶数据的四阶幺幂提升，同一中心坐标精确等于两倍原混合矩。双素数时表示满射；指定字是否非零仍须独立证明。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -66,6 +70,6 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：保留两个 Borel 标记，在同一条模曲线上寻找混合读数的实现。
+下一步：寻找这个字的算术下降和非零来源，区分整表示的满射与指定字的像。
 
-最近读点：1cb5b384053608c002f177af49e9d8f2f5dd71df
+最近读点：09df4bb2cfa4feebb94d11a04a29a3a5cc6bf5bb

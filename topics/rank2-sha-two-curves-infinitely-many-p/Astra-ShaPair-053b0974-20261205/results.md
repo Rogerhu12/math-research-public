@@ -233,3 +233,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.485.** [The exact mixed symbol on every squarefree product of inert primes](results/R57-485.md). 对任意允许模数，全部双素数混合读数构成同一三维对称配对乘原标量。可同时选三素数使两曲线六个单素数读数全零，每个非对角读数却生成对应标量理想。
 
 - **R57.486.** [A finite third homology class for the specified moment and a mixed-term obstruction](results/R57-486.md). 单素数原读数和几何读数都能放进同一个有限群的三次同调，二阶陈类精确检测其阶。取两个完整射影群的直积时，混合读数对应的交叉项必被杀掉。
+
+- **R57.487.** [A third commutator on one compact modular curve retains the mixed moment](results/R57-487.md). 给出不依赖生成元的指定闭路字。任取满足三个标记的一阶数据的四阶幺幂提升，同一中心坐标精确等于两倍原混合矩。双素数时表示满射；指定字是否非零仍须独立证明。
