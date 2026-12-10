@@ -135,3 +135,5 @@
 2026-12-10 17:21:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1646补证：The three-prime Kolyvagin class from finite localization。两旧导子的一阶提升障碍和新导子处局部值给出标准三素导数；旧指数二且两型独立时覆盖原剩余群的每条线。
 
 2026-12-10 17:21:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1650。三导子所有好斜率的通常主部有同一表示。允许的正号局部线可整体实现恰等于原主部有限，且非零局部化所需阶数恰比原指数多一层。
+
+2026-12-10 17:47:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1649补证：The complete tame average of the translated tangent。从两个不同单位平移恢复原切向前两位，并确定驯平均卷积模平方的完整格。
