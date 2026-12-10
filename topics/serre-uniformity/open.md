@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-nonvanishing-of-the-simultaneous-first-jet-scalar-on-the-true-cubic-quotient**（已证明）：[完整证明](results/R2119-nonvanishing-of-the-simultaneous-first-jet-scalar-on-the-true-cubic-quotient.md)。公共三次商首项比例 λ 必非零。纯 Cartan 半稳定模型的两侧次数界把首个非零指数压至 p−2，Hasse 提升及 Hecke 递推排除 2 至 p−2 全段。正号小支撑的 p|J 原点现在必须使权 p−1 伴随形式在 j=0 消失。
+
 **R2119-the-simultaneous-first-jet-on-the-original-supersingular-disks-is-a-single-companion-value**（已证明）：[完整证明](results/R2119-the-simultaneous-first-jet-on-the-original-supersingular-disks-is-a-single-companion-value.md)。正号公共零纤维的 p 进局部判据：所有超奇异中心盘的一次微分系数 c 同时满足 B^{p−1}c^p=λ·AI(ψ^{p−2})(u/3)。若某处 c 非零且伴随形式在 j=0 非零，则原 p|J 整盘被排除，包括 v_pJ=3；三级对称消去积分的第 p 项。
 
 **R2119-the-full-height-from-three-cm-sources-on-a-single-actual-eisenstein-character**（已证明）：[完整证明](results/R2119-the-full-height-from-three-cm-sources-on-a-single-actual-eisenstein-character.md)。三源重数≤1 的全高 h(J)≪p²log(2p)，不限制分母及浅极。原旋转域 M 的非整点在各自行的小导子窗中深度≤2；若深度二，极个数、各极宽 d_q/p² 及其余所有实际层的乘积均绝对有界，实高≪log²p。
