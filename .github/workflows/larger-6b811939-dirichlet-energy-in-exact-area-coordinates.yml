@@ -61,6 +61,13 @@ jobs:
           Path('d4.py').write_text(dedent(v))
           RESTORE_PARENT
           test "$(git hash-object d4.py)" = 2efffc380c52163412bdde57330cb42f4157ed3e
+          python - <<'PHYSICAL_CORE'
+          from pathlib import Path
+          path=Path('d4.py')
+          s=path.read_text()
+          core=s[:s.index('def disk_basis')]+s[s.index('def safe_rhs'):s.index('def physical')]
+          path.write_text(core)
+          PHYSICAL_CORE
           cat > unif.py <<'EXACT_DISCRETE_SOURCE'
           """Area-coordinate sphere development with a canonical Hamiltonian material map."""
           import json
