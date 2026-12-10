@@ -66,3 +66,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 ## 解放实际极点的材料一喷
 - 同一2e7的AᵀA在旧identity-jet材图类内迫极点相对谱误>.0220559545264；非全配准/物理类否证。
 - φ(q)=(I+(1−|q|²/η)³₊(L−I))q，L=det(G)¼G⁻½；全局导差<.01536、真盘微分同胚、边全喷同、极喷L，像/几何完全不变。全盘实际后继立即核。
+
+## 真Cartesian极点材图的全盘后继
+- 65cbc1ed在同2e7/82e97链后加入真实C²正材图，固定三支持，实际binary矩阵极点残差与全域Lip均Arb192核。
+- 完整链法则六喷、边二喷、61×123/101×211受理组与173×337独立网；物理像精确不变，不能冒报新物或能量下降。
