@@ -18,7 +18,7 @@ jobs:
         input: ["0",".16",".28"]
     env:
       GH_TOKEN: ${{ github.token }}
-      ORIGINAL_BUNDLE: ac354cb670cedf6fe635187a614a904bb2ed4eb8
+      ORIGINAL_BUNDLE: 2398d2302d625edf23a1e0782ef265aec3c6604b
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -300,7 +300,8 @@ jobs:
               for j,fields in groups:
                   vals=[]
                   for i,p in enumerate(fields):
-                      t=horner(p,mid)+dy*horner(deriv(p),y)
+                      dp=[i*p[i] for i in range(1,len(p))] or [A(0)]
+                      t=horner(p,mid)+dy*horner(dp,y)
                       vals.append(rb*t if i<2 else t)
                   rows.append((j,vals))
               return rows
