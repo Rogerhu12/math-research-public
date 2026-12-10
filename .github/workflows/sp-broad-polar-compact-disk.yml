@@ -1,4 +1,4 @@
-name: Fit the whole finite rotation and its true two-sided normal tube
+name: Match both exact finite paraboloid caps and a macroscopic outward pole stroke
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  whole_tube:
+  exact_polar_caps:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -64,28 +64,21 @@ jobs:
           test "$(git hash-object two_pole_finite_support.py)" = 257ac951ddf6c0bd1c6dbf588e741314092bb74f
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_rotation_coframe.py" > finite_rotation_coframe.py
           test "$(git hash-object finite_rotation_coframe.py)" = 2735eda4a00f529b95ee0ddbf07fa0a704b81d25
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_rotation_tube.py" > finite_rotation_tube.py
-          test "$(git hash-object finite_rotation_tube.py)" = c40f0b2f7cd4b6c96c9e677985295077e6961c37
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/parabolic_caps_stroke.py" > parabolic_caps_stroke.py
+          test "$(git hash-object parabolic_caps_stroke.py)" = b75f4f20ecd9af0be862b719a010289b74406f50
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile finite_rotation_coframe.py
-      - name: Recover both actual completed finite-motion coefficients
-        uses: actions/download-artifact@v4
-        with:
-          name: sp-finite-physical-rotation-coframe
-          run-id: 48561545466
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/previous
-      - name: Correct the actual finite movies with local shape fields and full normal-ball constraints
+      - name: Close the full finite annulus between two exact changing parabolic caps
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python finite_rotation_tube.py
+          python parabolic_caps_stroke.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-finite-full-tube
-          path: ${{ runner.temp }}/whole_tube_native
+          name: sp-two-true-finite-parabolic-caps
+          path: ${{ runner.temp }}/exact_parabolic_caps_native
           if-no-files-found: error
