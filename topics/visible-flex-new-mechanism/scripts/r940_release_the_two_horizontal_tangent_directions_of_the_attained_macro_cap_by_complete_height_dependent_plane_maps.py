@@ -105,7 +105,10 @@ class Table:
         self.M=M;self.P=P;self.ts=np.array(ts)
         y,u=np.meshgrid(np.unique(np.r_[0.,(np.arange(n)+shift)/n,np.arange(4,512,17)/512,.029998956703125,.3559217059375,1-4e-7]),
             np.unique(np.r_[(np.arange(m)+shift*.37)*2*np.pi/m,4.377176546121357,1.7989391243709782,4.747598626718759]),indexing='ij')
-        self.y=y.ravel();self.u=u.ravel();data=[[] for t in ts]
+        self.y=y.ravel();self.u=u.ravel()
+        if getattr(M,'hot',None):
+            extra=np.unique(np.asarray(M.hot)[:,2:4],axis=0);self.y=np.r_[self.y,extra[:,0]];self.u=np.r_[self.u,extra[:,1]]
+        data=[[] for t in ts]
         for j in range(0,len(self.y),125):
             for i,t in enumerate(ts):data[i].append(M.evaluate(t,self.y[j:j+125],self.u[j:j+125]))
         self.base=[np.concatenate(v) for v in data];self.L=inverse_frame(self.base[0][:,1:3])
@@ -140,7 +143,7 @@ def deriv(X,L,Q,rate,orientation):
     ds=(np.einsum('nak,na->nk',Q[:,0],n)+np.einsum('na,nka->nk',X[:,0],dn))
     return G,B,dG,dB,E,support-rate,ds
 def step(P,C,tables,trust):
-    n=C.size;dim=n+3;rows=[];right=[];cones=[]
+    n=C.size;extra=any(hasattr(t,"darboux") for t,_ in tables);dim=n+3+int(extra);rows=[];right=[];cones=[]
     def append(matrix,b,cone):
         rows.append(sparse.csc_matrix(matrix));right.extend(np.ravel(b));cones.append(cone)
     def put(matrix,b,cone):append(-matrix,b,cone)
@@ -152,8 +155,15 @@ def step(P,C,tables,trust):
             G,B,dG,dB,E,sm,dsm=deriv(X,tab.L[ids],cols,r,tab.orientation[j])
             def full(v):return (v[...,None,:]*w.reshape((1,)*(v.ndim-1)+(-1,1))).reshape(v.shape[:-1]+(n,))
             def psd(value,derivative,err=0.,fslack=0.,quad=0.):
-                K=np.zeros((3,dim));K[:,:n]=full(pk(derivative.transpose(2,0,1)).T);K[0,n:]=[err,fslack,quad]
+                K=np.zeros((3,dim));K[:,:n]=full(pk(derivative.transpose(2,0,1)).T);K[0,n:n+3]=[err,fslack,quad]
                 put(K,pk(value),clarabel.SecondOrderConeT(3))
+            if extra and hasattr(tab,'darboux'):
+                actual,jac=tab.darboux(j,ids,X,cols)
+                active=np.linalg.norm(jac,axis=1)>1e-8
+                for sign in (-1,1):
+                    if not np.any(active):continue
+                    D=np.zeros((active.sum(),dim));D[:,:n]=-sign*full(jac[active]);D[:,-1]=1.
+                    put(D,-sign*actual[active],clarabel.NonnegativeConeT(int(active.sum())))
             for i in range(len(ids)):
                 diff=G[i]-np.eye(2)
                 psd(diff,dG[i],err=1.);psd(-diff,-dG[i],err=1.,quad=-1.)
@@ -163,12 +173,13 @@ def step(P,C,tables,trust):
                 k=np.zeros((1,dim));k[0,:n]=full(dsm[i]);k[0,n+1]=1.
                 put(k,[sm[i]],clarabel.NonnegativeConeT(1))
     for sg in (-1,1):
-        append(sparse.hstack((sg*sparse.eye(n),sparse.csc_matrix((n,3)))),
+        append(sparse.hstack((sg*sparse.eye(n),sparse.csc_matrix((n,dim-n)))),
             np.minimum(trust,.075-sg*C.ravel()),clarabel.NonnegativeConeT(n))
-    Q=np.zeros((3,dim));Q[:,n:]=np.eye(3);put(Q,np.zeros(3),clarabel.NonnegativeConeT(3))
+    Q=np.zeros((dim-n,dim));Q[:,n:]=np.eye(dim-n);put(Q,np.zeros(dim-n),clarabel.NonnegativeConeT(dim-n))
     S=clarabel.DefaultSettings();S.verbose=False;S.max_iter=100
     obj=np.r_[np.zeros(n),1.,8.,.015]
-    prob=clarabel.DefaultSolver(sparse.diags(np.r_[np.full(n,.0003),0.,0.,0.],format='csc'),obj,
+    if extra:obj=np.r_[obj,P.darboux_weight]
+    prob=clarabel.DefaultSolver(sparse.diags(np.r_[np.full(n,.0003),np.zeros(dim-n)],format='csc'),obj,
         sparse.vstack(rows,format='csc'),np.asarray(right),cones,S)
     sol=prob.solve()
     if str(sol.status) not in ('Solved','AlmostSolved'):return None

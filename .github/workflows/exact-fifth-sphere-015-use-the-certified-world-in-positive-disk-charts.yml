@@ -1,4 +1,4 @@
-name: Reprice the signed entire support and release one acquired initial world through the two attained macro intervals
+name: Change the cap height in both intrinsic directions with its physical Darboux response
 on:
   push:
     paths:
@@ -8,11 +8,6 @@ permissions:
   actions: read
 jobs:
   respond:
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        task: [ring, initial]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
@@ -23,11 +18,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
-            /topics/visible-flex-new-mechanism/scripts/r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py
-            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_attained_nonuniform_macro_waist_with_its_true_support_bias_and_local_world_hessians.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_attained_fixed_metric_cap_by_a_two_dimensional_height_with_its_true_darboux_and_focal_response.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_two_horizontal_tangent_directions_of_the_attained_macro_cap_by_complete_height_dependent_plane_maps.py
-            /topics/visible-flex-new-mechanism/scripts/r940_correct_a_whole_active_curvature_latitude_and_its_material_metric_on_the_saved_second_biased_macro_cap_segment.py
             /topics/visible-flex-new-mechanism/scripts/r940_reprice_the_attained_nonuniform_waist_trajectories_at_the_sharpened_actual_initial_diameter_and_search_the_first_new_contact.py
             /topics/visible-flex-new-mechanism/scripts/r940_recover_new_single_initial_cap_fields_by_shrinking_the_saved_common_rotated_displacements_under_the_true_initial_diameter.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils.py
@@ -176,39 +168,21 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16376555519/zip" > diameter-support.zip
           echo "2627dbd687c80471f5ac27e538384ff041ea20fa0dcf7496c6469a48f02beb98  diameter-support.zip" | sha256sum --check
           python -m zipfile -e diameter-support.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16376678638/zip" > final-height.zip
-          echo "dab4644df095f943b0b7b5935dd3a9fa15d02da9dcd71d1a8a0c2897a990ee6c  final-height.zip" | sha256sum --check
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379335178/zip" > final-height.zip
+          echo "b3a26d87126fffd4f1e416c619e650362254a57107678033cc0888fbbd15223b  final-height.zip" | sha256sum --check
           python -m zipfile -e final-height.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16377444917/zip" > second-bias.zip
-          echo "ad1568eb3fa4dc7ac455dda6175a4d8fb8429bafd7a924c5100510e5bb841861  second-bias.zip" | sha256sum --check
-          python -m zipfile -e second-bias.zip auxiliary
-      - name: Restore the independently admitted changed initial sphere
-        if: matrix.task == 'initial'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380670263/zip" > new-initial.zip
-          echo "4af312d105e9e24e41a10fbfb34416279ae24761051d4e4c5831593090b5825c  new-initial.zip" | sha256sum --check
-          python -m zipfile -e new-initial.zip auxiliary
-      - name: Correct the actual whole curvature ridge under the jointly validated signed support radius
-        if: matrix.task == 'ring'
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379228216/zip" > attained-horizontal.zip
+          echo "f8fec31907b159e416cccc4bd74073e410363b50bbe188cca926d635bb21bafb  attained-horizontal.zip" | sha256sum --check
+          python -m zipfile -e attained-horizontal.zip auxiliary
+      - name: Correct the actual angular height and audit its covariant equation and two real rolling balls
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_correct_a_whole_active_curvature_latitude_and_its_material_metric_on_the_saved_second_biased_macro_cap_segment.py
-          python r940_correct_a_whole_active_curvature_latitude_and_its_material_metric_on_the_saved_second_biased_macro_cap_segment.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
-      - name: Reprice and rotate one physical initial world load through both attained macro waist intervals
-        if: matrix.task == 'initial'
-        run: |
-          set -eu
-          cd topics/visible-flex-new-mechanism/scripts
-          test "$(git hash-object r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py)" = 5a5219e566119d11d93470647c8ef39b51b4ef57
-          python -m py_compile r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
-          python r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_release_the_two_horizontal_tangent_directions_of_the_attained_macro_cap_by_complete_height_dependent_plane_maps.py r940_change_the_entire_attained_fixed_metric_cap_by_a_two_dimensional_height_with_its_true_darboux_and_focal_response.py
+          python r940_change_the_entire_attained_fixed_metric_cap_by_a_two_dimensional_height_with_its_true_darboux_and_focal_response.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: signed-support-and-one-acquired-initial-${{ matrix.task }}-${{ github.run_id }}
+          name: actual-surface-angular-height-${{ github.run_id }}
           path: responses/
           retention-days: 30
