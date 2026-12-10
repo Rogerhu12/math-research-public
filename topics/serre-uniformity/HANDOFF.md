@@ -31,3 +31,10 @@
 原生实际 git pull --rebase 已于 2026-12-10T10:50:09.430948+00:00 完成；已读 origin/main=3e5d60fd0eb9d3347a4ccaca8a88c5f5ee658c40，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=4e6ec99c4522dc1ae0af24636b0cc3c48c90b8ed，时间 2026-12-10T10:50:24.779399+00:00，两 README 无变。
+
+2026-12-10 10:50:43 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-class-four-signs.yml 和 scripts/serre-class-four-signs.py，公开 Actions 检验原类数四商域的分歧符号、Hasse 整迹及剩余素数；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T10:50:24.779399+00:00已读4e6ec99c4522dc1ae0af24636b0cc3c48c90b8ed，私2026-12-10T10:43:08Z已读f8df164c0e3b35108397a8f5fed7a588e43bef33；三个 README 未变；QUEUE 已核；类数二旧结果不重计。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:51:01.067378+00:00 完成；已读 origin/main=efd9cedb4f92d984bc74d4e61843bdfc0c5d3470，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=1f35a322bad97362b2a3b5482a5706e7b750205b，时间 2026-12-10T10:51:25.115084+00:00，两 README 无变。

@@ -1,0 +1,35 @@
+name: Serre class four witnesses
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/serre-class-four-signs.yml'
+      - 'topics/serre-uniformity/scripts/serre-class-four-signs.py'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/serre-uniformity/scripts/serre-class-four-signs.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Class number four and the ramified signs
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/serre-uniformity/scripts/serre-class-four-signs.py
+          sha256sum "$src"
+          python3 --version
+          set +e
+          python3 "$src" > "$RUNNER_TEMP/serre-output.txt"
+          status=$?
+          set -e
+          cat "$RUNNER_TEMP/serre-output.txt"
+          sha256sum "$RUNNER_TEMP/serre-output.txt"
+          grep '^D=1012 ' "$RUNNER_TEMP/serre-output.txt"
+          exit "$status"
