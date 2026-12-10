@@ -1,0 +1,271 @@
+{
+  "schema": "q151-F51-consecutive-paired-material-contributions-and-saved-shift-v1",
+  "verified_615": {
+    "job": [
+      48506522938,
+      149013789629,
+      "e866148533b044c3a0ac62bc3fc882ced82bba19"
+    ],
+    "inputs": [
+      {
+        "file": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/H060_F51_moving_material_0000.json",
+          1238,
+          "61e7c10e7c37c935acc7bca0964a0f40e44e8dae1e1e8ffd2dfbd13b9df76a59"
+        ],
+        "git_blob": "796a408328c683a0261ccbc6899b1f0d9ae13903",
+        "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+      },
+      {
+        "file": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/H060_F51_original_paired_material_timing.json",
+          54787,
+          "10700240dcc2f44ad399ad0b6ac8f2816dc5844b3b29d9ad86bce3297191ba4e"
+        ],
+        "git_blob": "3e711fd9d99f6831e26cbc26ac905e23f29433e0",
+        "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+      },
+      {
+        "file": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+          35157,
+          "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+        ],
+        "git_blob": "4cab37ead2926ccf2d3dfa681405140ebffc90ec",
+        "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+      },
+      {
+        "file": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/restore_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+          1411,
+          "317f1a1053b7a616a05b1cb44263806bed81a1d811f3c9ac3b7030b9a119626e"
+        ],
+        "git_blob": "08e89abb57061bfae949b54de90cd46ffdfe735a",
+        "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+      }
+    ],
+    "physical": {
+      "archive_bytes": 465279189,
+      "archive_id": 16382495691,
+      "archive_name": "q151-extension-48492795085-1-H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
+      "archive_sha256": "5ed53b45c46c5f3d572d4f151f6402300775b0dc082471804c03b534e434ce91",
+      "job_id": 148967635380,
+      "run_id": 48492795085,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add"
+    },
+    "group": {
+      "done": 151,
+      "member": [
+        "search/step_0000/group_000/work.npz",
+        69543,
+        "483342bb7e5f32922c5110d2e4aab83af359fd54ad759adc1e002e613436ec7c"
+      ],
+      "owner": {
+        "alphas": [
+          1,
+          0.5
+        ],
+        "direction": "1b86619e062f609a958babda296f839e2ee17d69ee327179cd7894ac0c630da6",
+        "index": 0,
+        "operator": "91351deb3041dbdacfd48c40281ef4d4a09948978079818120353cba53972393",
+        "parent": "91a3ca0ebe4b0014597a2af31fa68b446ce8aa6a672b2fa68192081c08575cc4",
+        "points": [
+          [
+            "2482283ebb9e4439976448e97f7c4b7f48c168de061db32dbea71b3a00a331e1",
+            "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          ],
+          [
+            "dac95e2ca0759f01847ba9cfc207c5eba9d52d7fd6d2a668c64e37d349cfb63a",
+            "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+          ]
+        ]
+      },
+      "payload": {
+        "G": "4b7143214666f3bc936793e3e767027fa537197531ca9e8b4ce61f7274562648",
+        "U": "eb1029b23a204b139fc284244497af95e6d754492cab42433cde489c66adb504",
+        "area": "67191026c499fb16f4977e51486c65642f04ac92db3ee505bc0862b362429764",
+        "hi": "8d9fb8b8d657ef558c873a649806b081559ff3626f42c9a2350161f5c5e1cc1c",
+        "lo": "4a4c73cd186be0eeede4142567b727aee973ad26d8ffbab690a9b347ac28d5a6",
+        "valid": "9dcf97a184f32623d11a73124ceb99a5709b083721e878a16d78f596718ba7b2",
+        "work": "31ac0535fe3b8004e8bee38ba49611dd38c11e75f691d079824c2eec9af52c91"
+      },
+      "total": 4436
+    },
+    "original_read_complete": true,
+    "original_execution": [
+      48492795085,
+      148967635380,
+      "67a88207cab41c016092e01ce9c245ebffc87add"
+    ]
+  },
+  "request": {
+    "registered": [
+      {
+        "file": [
+          "scripts/preserve_and_fold_independent_H060_F51_paired_material_tiles_in_original_order_4f20805d.py",
+          26500,
+          "e6b2d29c646af544ef89ecc7b0f33031e3258b14ea76526d06daca093d46284e"
+        ],
+        "git_blob": "02de28f7468f381d3ddd692f15fa697372b38ce7",
+        "ref": "cb3a793a74d1829e96f1c579ef6a861487a01202"
+      },
+      {
+        "file": [
+          "scripts/measure_H060_F51_independent_paired_tiles_from_a_verified_physical_cursor_4f20805d.py",
+          9857,
+          "c0f8198452f99fdfc3d2faa34a44e40c59df8ee96cf5f9db9ca6b890ea6ab807"
+        ],
+        "git_blob": "515b315b2fdb50c2ca20c93815ec10763dd85147",
+        "ref": "cb3a793a74d1829e96f1c579ef6a861487a01202"
+      },
+      {
+        "file": [
+          "scripts/read_H060_F51_independent_paired_tiles_and_original_ordered_pending_work_4f20805d.py",
+          10018,
+          "f243ad18fbae4432ff481ef87d3b5a7e62a6f6f4210c5bba896d68de52d6a994"
+        ],
+        "git_blob": "dbf556e8dc273fd677923ec3b881a989bef3880a",
+        "ref": "fe0ded42dc97688d3ab256062e1cc75f9ff88928"
+      },
+      {
+        "file": [
+          "parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+          25176,
+          "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43"
+        ],
+        "git_blob": "d739015d4be17c27231ab010fb416b3f33dc2bc7",
+        "ref": "fe0ded42dc97688d3ab256062e1cc75f9ff88928"
+      },
+      {
+        "file": [
+          "parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d_job.json",
+          509,
+          "d0370412b608d56b877af032ccb8f8682d7d2fe0755c82c07f9a0eefe817c941"
+        ],
+        "git_blob": "064becb73c901eabda414abba625cfc37f4cfb67",
+        "ref": "fe0ded42dc97688d3ab256062e1cc75f9ff88928"
+      },
+      {
+        "file": [
+          "parameters/read_H060_F51_after_the_first_8_independent_paired_tiles_4f20805d_template.json",
+          1433,
+          "3e9bfecc159f8cacf985cb81175227bb9642df3ca28d6f9a7d2adc6765ee10ed"
+        ],
+        "git_blob": "cef379d7b8f45182ca56266c8b1022bf3a650544",
+        "ref": "fe0ded42dc97688d3ab256062e1cc75f9ff88928"
+      }
+    ],
+    "range": {
+      "helper": [
+        "scripts/preserve_and_fold_independent_H060_F51_paired_material_tiles_in_original_order_4f20805d.py",
+        "e6b2d29c646af544ef89ecc7b0f33031e3258b14ea76526d06daca093d46284e"
+      ],
+      "first": 151,
+      "stop": 159,
+      "soft_minutes_from_input_delivery": 28,
+      "fold_from_base": true,
+      "parent": {
+        "readback": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+          35157,
+          "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+        ],
+        "work": [
+          "search/step_0000/group_000/work.npz",
+          69543,
+          "483342bb7e5f32922c5110d2e4aab83af359fd54ad759adc1e002e613436ec7c"
+        ],
+        "done": 151
+      },
+      "physical_inputs": {
+        "current": [
+          "search/current.json",
+          204,
+          "998df24eadbce72324c4a76c8922ddb18145ee22bec2458e0d073ea4c6018c4f"
+        ],
+        "direction": [
+          "search/directions/0.npz",
+          67205,
+          "d107114cc573fb340580111a087ab00ad6a404a8c1caacf0ef0b2ce7d698ab2b"
+        ]
+      }
+    },
+    "scope": "Two signed candidates from the same direction. Reuse [0,151). Record each new physical contribution before folding in the original order. The receipt alone is not a new equilibrium."
+  },
+  "measured_627": {
+    "job": [
+      48508920872,
+      149021907139,
+      "11b5aa0075eb09bbff887f66a7f1b0caa782bcf6"
+    ],
+    "input": {
+      "file": [
+        "results/runs/48508920872/extension-1-inspect-H080-sync657-saved-652-models-and-W-step-scale/output/H080_sync657_actual_622_saved_models_and_same_ray_comparison.json",
+        39206,
+        "96234785d0e7c067ec0d64776e2fe43576bb57d8e96cdf9a8e2dcc6a62a41285"
+      ],
+      "git_blob": "791b561f6dbcffa42ff8f1cfa2a83c6586d567a0",
+      "ref": "dd49f3c81ed64f075e6c8daecb956f71e2bce1ff"
+    },
+    "model_only": true,
+    "material_tiles": 0,
+    "contact_evaluations": 0,
+    "directions": [
+      {
+        "i": 48,
+        "max_diag": 343650690091928700,
+        "peak": 649,
+        "shift": 343650812.94686383,
+        "saved_shift": 343650851.5856091,
+        "cholesky_initial": false,
+        "radius_limited": false,
+        "ratio": 101.1910594389874,
+        "proposed_decrease_Nmm": 3.3957902702466727e-10
+      },
+      {
+        "i": 49,
+        "max_diag": 343628190667568450,
+        "peak": 649,
+        "shift": 343628280.57552433,
+        "saved_shift": 343628319.2485229,
+        "cholesky_initial": false,
+        "radius_limited": false,
+        "ratio": 101.18455058177918,
+        "proposed_decrease_Nmm": 3.395846023963564e-10
+      },
+      {
+        "i": 50,
+        "max_diag": 343628192139161200,
+        "peak": 649,
+        "shift": 343628302.06622416,
+        "saved_shift": 343628381.8312996,
+        "cholesky_initial": false,
+        "radius_limited": false,
+        "ratio": 101.18469436037557,
+        "proposed_decrease_Nmm": 3.3958419807182113e-10
+      },
+      {
+        "i": 51,
+        "max_diag": 343628192142400600,
+        "peak": 649,
+        "shift": 343628336.33019584,
+        "saved_shift": 343628256.43230873,
+        "cholesky_initial": false,
+        "radius_limited": false,
+        "ratio": 101.1847832938715,
+        "proposed_decrease_Nmm": 3.3958376291063493e-10
+      },
+      {
+        "i": 52,
+        "max_diag": 343628192149050560,
+        "peak": 649,
+        "shift": 343628253.4351006,
+        "saved_shift": 343628382.49016255,
+        "cholesky_initial": false,
+        "radius_limited": false,
+        "ratio": 101.18494588510609,
+        "proposed_decrease_Nmm": 3.3958334831118356e-10
+      }
+    ]
+  }
+}

@@ -1,19 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 627,
+  "batch": 628,
   "jobs": [
     {
-      "name": "inspect-H080-sync657-saved-652-models-and-W-step-scale",
-      "script": "inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.py",
+      "name": "H060-F51-measure-original-paired-tiles-151-to-158",
+      "script": "measure_H060_F51_independent_paired_tiles_from_a_verified_physical_cursor_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.json",
+        "{task}/parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
         "--plan-sha256",
-        "c26b1877d8939644823f97fc05303a5b68d96a1aa392461be6dbfe492852b66d",
+        "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

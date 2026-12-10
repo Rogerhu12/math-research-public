@@ -1,0 +1,18 @@
+{
+  "name": "H060-F51-measure-original-paired-tiles-151-to-158",
+  "script": "measure_H060_F51_independent_paired_tiles_from_a_verified_physical_cursor_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+    "--plan-sha256",
+    "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}
