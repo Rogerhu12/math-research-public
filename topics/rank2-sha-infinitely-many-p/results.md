@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1655（The single-conductor finite group and the asymmetric cubic）**。单导子高位配对限制全部有限长度，指数二时给出全群，并判别非对称三阶类消失。[完整证明](results/R1655-the-single-conductor-primary-and-asymmetric-cubic.md)。
+
 - **R1654（The terminal negative Cassels–Tate form is the old local graph）**。末端负号主部上的完美交替配对等于旧局部横向与有限部分的配对和，保留全局余链修正。[完整证明](results/R1654-the-terminal-negative-cassels-tate-form.md)。
 
 - **R1653（The opposite-prime denominator of the original ordinary tangent）**。同一原切向数的对侧分母精确给出全部μ与λ，利用Lucas逐位展开确定首指数。[完整证明](results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md)。

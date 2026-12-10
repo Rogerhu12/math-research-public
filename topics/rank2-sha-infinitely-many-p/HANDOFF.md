@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f197325955d2951c4d958e1e98004184a2be8a47
+最近读过的提交：d50947551e2eabca239932ea96e46ba59b42dc54
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1641补证：The total exterior denominator on each original division layer
-
-第七返回值固定极点的椭圆整除列给出原Schur质量的总外部分母及所有阶数单个子式的同时上界。[完整证明](results/R1641-one-progression-avoiding-all-native-seventh-toda-poles.md)。
 
 ### R1645：Both full primary signs and the reverse rotation
 
@@ -85,3 +81,7 @@
 ### R1654：The terminal negative Cassels–Tate form is the old local graph
 
 末端负号主部上的完美交替配对等于旧局部横向与有限部分的配对和，保留全局余链修正。[完整证明](results/R1654-the-terminal-negative-cassels-tate-form.md)。
+
+### R1655：The single-conductor finite group and the asymmetric cubic
+
+单导子高位配对限制全部有限长度，指数二时给出全群，并判别非对称三阶类消失。[完整证明](results/R1655-the-single-conductor-primary-and-asymmetric-cubic.md)。
