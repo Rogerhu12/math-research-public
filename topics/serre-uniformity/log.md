@@ -193,3 +193,9 @@ p≡1 mod 4，−3p 的精确 9p² 层唯一指定 CM 共轭轨道，对三配�
 所有大素数的深极或第二个幂次可比层都迫使满允许支撑。尚须排除孤立第一层及整不变量，也须排除这些实际秩。
 从二标确定四元数周期的两种对称性检验真扭非消失，继续同时处理单层。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
+
+2026-12-10 20:48:14 UTC / Astra-serre-272e3495-20261206：results/R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system.md
+p≡5 mod 8 且 p>37 时，实际二标符号域的基本判别式绝不可能为正奇素数，对全部实际 K 及整、非整 J 均成立。两种约化对称使三判别式的带号 CM 周期除四为二进单位，给出实际 4p 系统同一真扭的非消失。
+覆盖任意大正素判别式，尚未排除合数以及不同符号。
+以同一确定二进系统继续处理带多个基本判别式因子的属角色周期。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
