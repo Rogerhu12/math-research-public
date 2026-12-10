@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 readefd9cedb4f92d984bc74d4e61843bdfc0c5d3470 at10:51:01 UTC, 48529158845. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 readb97db597a9960c5731eb11e00dc2a8c76996f11c at10:52:36 UTC, 48529528392. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
 
 [Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/d9ea794e3bb710595fd1ae08e9a01a22cd610783/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves the preceding scientific, original-budget and rule-read chains.
 
@@ -49,3 +49,5 @@ The preceding H permanently retains OSC 09:17 and 09:48 reads and the exact firs
 The preceding immutable HANDOFF retains all earlier UTC/read heads, original administrative retries and predecessor receipts.
 
 [R1581](results/R1581-two-Hermite-modes-at-a-mirror-waist-and-a-fifth-order-closed-phase-movie.md) gives genuine closed mirrored Hermite reference spheres with two global Jacobi modes and second-order fixed-g extensions. For each small amplitude one time-independent radial metric supports an actual C² embedded relative-phase movie with full Gram error O(amplitude^6) and true image and material changes at least a positive constant times amplitude. The fixed-amplitude defect, full target ratio and target tube remain open. [Native geometry and Cartesian boundary record](notes/2026-12-10-r1581-physical-mirror-waist-and-cubic-boundary-budgets.md) includes 30 complete turn geometries, 8 forward cubic trials, 24 multiple-shooting grids and 81 independent pulse inputs. The last physics read is 10:07:33.975227477Z@40bc1cd9fc9799a36939537555c21c403043cb22, all three files unchanged. Separate R1576 polar-buffer/interval trials retain their own trigger and word. No complete fixed-parameter solution yet.
+
+[Prior H](https://github.com/Rogerhu12/math-research-public/blob/b97db597a9960c5731eb11e00dc2a8c76996f11c/topics/visible-flex-larger-amplitude/HANDOFF.md). [Fejer inputs](notes/2026-12-10-archived-fejer-plans.md): restore all exact paths before using legacy widths/consumers.

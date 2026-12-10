@@ -1,0 +1,307 @@
+--- fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-ready.json
++++ fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-ready.json
+@@ -1163,9 +1163,9 @@
+     "full_scientific_meshes_not_truncated_to_preview_limit": true[LF]
+   },
+ [LF]
+-  "point_source_mode": "final",
+-[LF]
+-  "scope": "Consume only the genuine complete bhalf-first scientific report and its full thirteen-member final checkpoint; no initial/progress/other-run substitute. Reuse every unchanged runtime source and all137 actual scientific roles. Parse the complete actual new launcher command,
++  "point_source_mode": "packet",
++[LF]
++  "scope": "Consume only a genuine complete required-angle immutable bhalf-first point snapshot from captured scientific report bytes; a trial point is not an accepted or final point. Reuse every unchanged runtime source and all137 actual scientific roles. Parse the complete actual new launcher command,
+  rebuild every original parameter,
+  and compare the full model,
+  fixed reference,
+@@ -1181,13 +1181,14 @@
+ [LF]
+   "steps": [[LF]
+     {[LF]
+-      "id": "complete-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-20261127",
++      "id": "complete-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-20261127",
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_bound_complete_same_field_phase_meshes.py",
+ [LF]
+-      "scope": "Consume only the actually returned complete fixed Fejer scientific report and its genuine full thirteen-member final checkpoint. Reconstruct all original free words,
+- numerical policies and fixed reference,
+- and use this one point for every complete closed mesh and physical time. A complete existing same-point immutable root snapshot is reused when present; missing final is an input failure and never a reset to initial or progress. The repaired producer-bound meridian-batched driver,
++      "scope": "Consume only a genuine complete required-angle immutable point snapshot in captured fixed Fejer scientific report bytes,
++ selected explicitly or as the latest actual complete snapshot. Preserve every point word,
++ every recorded angle and all 32 stage records. It can be a trial/cache point; no acceptance or final success is inferred. Missing snapshot is an input failure,
++ never initial/progress substitution. The repaired producer-bound meridian-batched driver,
+  reader,
+  launcher and all137 scientific source roles are bound to the entire actual bhalf-first command. The complete selected point,
+  its fixed target and all source and input bytes are retained for every mesh and time; mutable progress is not a mesh input.",
+@@ -1209,11 +1210,11 @@
+ [LF]
+         "--point-source",
+ [LF]
+-        "final",
++        "packet",
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1",
++        "{work}/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1",
+ [LF]
+         "--levels",
+ [LF]
+@@ -1269,13 +1270,13 @@
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1/report.json",
+-[LF]
+-        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1/scalar-summary.json"[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1/report.json",
++[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1/scalar-summary.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1/scalar-summary.json": {[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1/scalar-summary.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "complete": "complete",
+@@ -1387,7 +1388,7 @@
+           "optional_evidence_pays_working_mesh_error": "optional_evidence_pays_working_mesh_error"[LF]
+         },
+ [LF]
+-        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1/report.json": {[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1/report.json": {[LF]
+           "preview0_path": "previews.0.file.path",
+ [LF]
+           "preview0_bytes": "previews.0.file.bytes",
+@@ -1503,7 +1504,7 @@
+       "retain_complete_same_field_raw_inputs_and_outputs_on_runner": true,
+ [LF]
+       "progress_summary": {[LF]
+-        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1/scalar-summary.json": {[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1/scalar-summary.json": {[LF]
+           "status": "status",
+ [LF]
+           "point": "actual_full_point_sha256",
+@@ -1515,7 +1516,7 @@
+           "error": "actual_error"[LF]
+         },
+ [LF]
+-        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1/field-reconstruction/actual-normal-evaluation-progress.json": {[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1/field-reconstruction/actual-normal-evaluation-progress.json": {[LF]
+           "phase": "phase",
+ [LF]
+           "at": "recorded_at_utc",
+@@ -1606,7 +1607,7 @@
+     },
+ [LF]
+     {[LF]
+-      "id": "actual-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-20261127",
++      "id": "actual-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-20261127",
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/read_fixed_fejer_meridian_batched_producer_bound_same_field_phase_mesh_report.py",
+ [LF]
+@@ -1625,19 +1626,19 @@
+ [LF]
+         "--report",
+ [LF]
+-        "{work}/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1/report.json",
++        "{work}/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1/report.json",
+ [LF]
+         "--output",
+ [LF]
+-        "{work}/postprocess/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1-readout.json"[LF]
++        "{work}/postprocess/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1-readout.json"[LF]
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "postprocess/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1-readout.json"[LF]
++        "postprocess/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1-readout.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "postprocess/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-v1-readout.json": {[LF]
++        "postprocess/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-v1-readout.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "complete": "complete",
+@@ -1826,7 +1827,7 @@
+     "controller_maximum_scalar_selectors": 48,
+ [LF]
+     "complete_original_50_selector_mapping_preserved": {[LF]
+-      "fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-final-v1/scalar-summary.json": {[LF]
++      "fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-packet-v1/scalar-summary.json": {[LF]
+         "status": "status",
+ [LF]
+         "point": "actual_full_point_sha256",
+@@ -1842,7 +1843,7 @@
+         "error": "actual_error"[LF]
+       },
+ [LF]
+-      "fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-final-v1/field-reconstruction/actual-normal-evaluation-progress.json": {[LF]
++      "fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-packet-v1/field-reconstruction/actual-normal-evaluation-progress.json": {[LF]
+         "phase": "phase",
+ [LF]
+         "at": "recorded_at_utc",
+@@ -1958,33 +1959,33 @@
+     },
+ [LF]
+     "complete_original_parameter_file": {[LF]
+-      "$wf": 109,
++      "$wf": 12,
+ [LF]
+       "$fo": 3,
+ [LF]
+-      "name": "fixed-fejer-stage-observed-same-field-phase-mesh-final-ready.json"[LF]
++      "name": "fixed-fejer-stage-observed-same-field-phase-mesh-packet-ready.json"[LF]
+     },
+ [LF]
+     "entire_earlier_derivation": {[LF]
+       "complete_original_mesh_commit": "244906aebea68c73a74cda79f108df35953c8402",
+ [LF]
+       "complete_original_parameter_file": {[LF]
+-        "$wf": 110,
++        "$wf": 13,
+ [LF]
+         "$fo": 4,
+ [LF]
+-        "name": "fixed-fejer-complete-same-field-phase-mesh-final-ready.json"[LF]
++        "name": "fixed-fejer-complete-same-field-phase-mesh-packet-ready.json"[LF]
+       },
+ [LF]
+       "entire_earlier_derivation": {[LF]
+         "original_mesh_commit": "91213be817889b7006848b4d251dd06cc77c2a50",
+ [LF]
+         "complete_original_parameter_file": {[LF]
+-          "$wf": 111,
++          "$wf": 14,
+ [LF]
+           "$fo": 5,
+ [LF]
+-          "name": "run10-complete-same-field-phase-mesh-final-ready.json"[LF]
++          "name": "run10-complete-same-field-phase-mesh-packet-ready.json"[LF]
+         },
+ [LF]
+         "source_only_text_operations": true,
+@@ -2285,17 +2286,17 @@
+   },
+ [LF]
+   "complete_immediate_parameter_parent": {[LF]
+-    "$wf": 113,
++    "$wf": 49,
+ [LF]
+     "$fo": 7,
+ [LF]
+-    "name": "fixed-fejer-meridian-producer-bound-same-field-phase-mesh-final-ready.json",
++    "name": "fixed-fejer-meridian-producer-bound-same-field-phase-mesh-packet-ready.json",
+ [LF]
+     "fixed_publication_commit": "9356aa12459c861adf4ff9036d97ac5baa45c33e"[LF]
+   },
+ [LF]
+   "complete_parameter_adapter": {[LF]
+-    "kind": "mesh_final",
++    "kind": "mesh_packet",
+ [LF]
+     "source_only_parameter_construction": true,
+ [LF]
+@@ -2312,11 +2313,11 @@
+     "parent_complete_metadata_kept_as_historical": true,
+ [LF]
+     "original_complete_parent_ready": {[LF]
+-      "$wf": 113,
++      "$wf": 49,
+ [LF]
+       "$fo": 7,
+ [LF]
+-      "name": "fixed-fejer-meridian-producer-bound-same-field-phase-mesh-final-ready.json",
++      "name": "fixed-fejer-meridian-producer-bound-same-field-phase-mesh-packet-ready.json",
+ [LF]
+       "fixed_publication_commit": "9356aa12459c861adf4ff9036d97ac5baa45c33e"[LF]
+     },
+@@ -2327,9 +2328,9 @@
+ [LF]
+     "original_step_correspondence": [[LF]
+       {[LF]
+-        "parent_step_id": "complete-fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-final-20261127",
+-[LF]
+-        "current_step_id": "complete-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-20261127",
++        "parent_step_id": "complete-fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-packet-20261127",
++[LF]
++        "current_step_id": "complete-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-20261127",
+ [LF]
+         "counts": {[LF]
+           "argument_words": 32,
+@@ -2345,16 +2346,18 @@
+ [LF]
+         "only_runner_namespace_step_id_and_current_scope_changed": true,
+ [LF]
+-        "current_scope_before": "Consume only the actually returned complete fixed Fejer scientific report and its genuine full thirteen-member final checkpoint. Reconstruct all original free words,
+- numerical policies and fixed reference,
+- and use this one point for every complete closed mesh and physical time. A complete existing same-point immutable root snapshot is reused when present; missing final is an input failure and never a reset to initial or progress. The repaired producer-bound meridian-batched driver,
++        "current_scope_before": "Consume only a genuine complete required-angle immutable point snapshot in captured fixed Fejer scientific report bytes,
++ selected explicitly or as the latest actual complete snapshot. Preserve every point word,
++ every recorded angle and all 32 stage records. It can be a trial/cache point; no acceptance or final success is inferred. Missing snapshot is an input failure,
++ never initial/progress substitution. The repaired producer-bound meridian-batched driver,
+  reader,
+  launcher and all137 scientific source roles are bound to the entire actual run18 command. The complete selected point,
+  its fixed target and all source and input bytes are retained for every mesh and time; mutable progress is not a mesh input.",
+ [LF]
+-        "current_scope_after": "Consume only the actually returned complete fixed Fejer scientific report and its genuine full thirteen-member final checkpoint. Reconstruct all original free words,
+- numerical policies and fixed reference,
+- and use this one point for every complete closed mesh and physical time. A complete existing same-point immutable root snapshot is reused when present; missing final is an input failure and never a reset to initial or progress. The repaired producer-bound meridian-batched driver,
++        "current_scope_after": "Consume only a genuine complete required-angle immutable point snapshot in captured fixed Fejer scientific report bytes,
++ selected explicitly or as the latest actual complete snapshot. Preserve every point word,
++ every recorded angle and all 32 stage records. It can be a trial/cache point; no acceptance or final success is inferred. Missing snapshot is an input failure,
++ never initial/progress substitution. The repaired producer-bound meridian-batched driver,
+  reader,
+  launcher and all137 scientific source roles are bound to the entire actual bhalf-first command. The complete selected point,
+  its fixed target and all source and input bytes are retained for every mesh and time; mutable progress is not a mesh input.",
+@@ -2365,9 +2368,9 @@
+       },
+ [LF]
+       {[LF]
+-        "parent_step_id": "actual-fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-final-20261127",
+-[LF]
+-        "current_step_id": "actual-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-20261127",
++        "parent_step_id": "actual-fixed-fejer-meridian-batched-producer-bound-same-field-phase-mesh-packet-20261127",
++[LF]
++        "current_step_id": "actual-fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-20261127",
+ [LF]
+         "counts": {[LF]
+           "argument_words": 6,
+@@ -3003,11 +3006,11 @@
+     "prepared_reference_is_not_a_field": true,
+ [LF]
+     "previous_run16_parameter_evidence_preserved_in_whole_parent_ready": {[LF]
+-      "$wf": 109,
++      "$wf": 12,
+ [LF]
+       "$fo": 3,
+ [LF]
+-      "name": "fixed-fejer-stage-observed-same-field-phase-mesh-final-ready.json"[LF]
++      "name": "fixed-fejer-stage-observed-same-field-phase-mesh-packet-ready.json"[LF]
+     },
+ [LF]
+     "old_run16_fields_not_relabelled_as_current_run18": true[LF]
+@@ -3015,9 +3018,10 @@
+ [LF]
+   "configured_complete_reference_tail_leaf_count": 2218,
+ [LF]
+-  "historical_parent_scope": "Consume only the actually returned complete fixed Fejer scientific report and its genuine full thirteen-member final checkpoint. Reconstruct all original free words,
+- numerical policies and fixed reference,
+- and use this one point for every complete closed mesh and physical time. A complete existing same-point immutable root snapshot is reused when present; missing final is an input failure and never a reset to initial or progress. The repaired producer-bound meridian-batched driver,
++  "historical_parent_scope": "Consume only a genuine complete required-angle immutable point snapshot in captured fixed Fejer scientific report bytes,
++ selected explicitly or as the latest actual complete snapshot. Preserve every point word,
++ every recorded angle and all 32 stage records. It can be a trial/cache point; no acceptance or final success is inferred. Missing snapshot is an input failure,
++ never initial/progress substitution. The repaired producer-bound meridian-batched driver,
+  reader,
+  launcher and all137 scientific source roles are bound to the entire actual run18 command. The complete selected point,
+  its fixed target and all source and input bytes are retained for every mesh and time; mutable progress is not a mesh input.",
+@@ -3028,7 +3032,7 @@
+   "inline_whole_file_identity_projections": {[LF]
+     "schema": "whole-file-identity-projections-v1",
+ [LF]
+-    "path": "computations/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-ready.json",
++    "path": "computations/fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-ready.json",
+ [LF]
+     "table": {[LF]
+       "inline_shared_identity_columns": "whole-file-reference-records-v1"[LF]

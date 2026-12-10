@@ -1,0 +1,373 @@
+--- fixed-fejer-halfwave-demanded-bhalf-science-complete-ready.json
++++ fixed-fejer-r725-bhalf-science-complete-ready.json
+@@ -1,26 +1,24 @@
+ {[LF]
+-  "schema": "complete-fixed-fejer-halfwave-demanded-bhalf-science-ready-v1",
++  "schema": "complete-fixed-fejer-r725-bhalf-science-ready-v1",
+ [LF]
+   "prepared_date": "2026-11-28",
+ [LF]
+   "executed": false,
+ [LF]
+-  "queued": false,
+-[LF]
+   "scientific_execution_permitted_only_in_public_Actions": true,
+ [LF]
+-  "intended_independent_runner_label": "28",
+-[LF]
+-  "namespace": "fixed-fejer-paired-halfwave-demanded-bhalf-first",
++  "intended_independent_runner_label": "26",
++[LF]
++  "namespace": "fixed-fejer-r725-bhalf-first",
+ [LF]
+   "complete_parameter_binding": {[LF]
+-    "$wf": 94,
++    "$wf": 407,
+ [LF]
+     "$fo": 0,
+ [LF]
+-    "name": "fixed-fejer-halfwave-demanded-bhalf-complete-parameter-binding.json",
+-[LF]
+-    "role": "parameter-binding"[LF]
++    "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
++[LF]
++    "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"[LF]
+   },
+ [LF]
+   "complete_parent_parameter_file": {[LF]
+@@ -30,9 +28,7 @@
+ [LF]
+     "sha": "d125adb6de02b975d29d428886a9230e01731d59",
+ [LF]
+-    "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a",
+-[LF]
+-    "name": "fixed-fejer-paired-halfwave-dk-cache-bhalf-science-complete-ready.json"[LF]
++    "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"[LF]
+   },
+ [LF]
+   "whole_parent_step": {[LF]
+@@ -43,14 +39,10 @@
+ [LF]
+       "sha": "d125adb6de02b975d29d428886a9230e01731d59",
+ [LF]
+-      "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a",
+-[LF]
+-      "name": "fixed-fejer-paired-halfwave-dk-cache-bhalf-science-complete-ready.json"[LF]
++      "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"[LF]
+     },
+ [LF]
+-    "json_pointer": "/steps/0",
+-[LF]
+-    "whole_parent_value_retained": true[LF]
++    "json_pointer": "/steps/0"[LF]
+   },
+ [LF]
+   "all_parent_metadata_preserved_as_historical_full_document": {[LF]
+@@ -61,115 +53,105 @@
+ [LF]
+       "sha": "d125adb6de02b975d29d428886a9230e01731d59",
+ [LF]
+-      "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a",
+-[LF]
+-      "name": "fixed-fejer-paired-halfwave-dk-cache-bhalf-science-complete-ready.json"[LF]
++      "fixed_publication_commit": "037dd5055bf7df6fd2cd6307c1a05a708b3b6e2a"[LF]
+     },
+ [LF]
+-    "json_pointer": "",
+-[LF]
+-    "whole_parent_value_retained": true[LF]
++    "json_pointer": ""[LF]
+   },
+ [LF]
+   "complete_current_source_registry": {[LF]
+     "complete_file": {[LF]
+-      "$wf": 298,
++      "$wf": 408,
+ [LF]
+       "$fo": 2,
+ [LF]
+-      "name": "fixed-fejer-halfwave-demanded-current-runtime-binding.json",
+-[LF]
+-      "fixed_publication_commit": "3fa8f98f08649da12ee5b8b9ba5889276285bc84"[LF]
++      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"[LF]
+     },
+ [LF]
+     "json_pointer": "/complete_source_role_registry",
+ [LF]
+-    "whole_parent_value_retained": true,
+-[LF]
+     "complete_pairs": 137,
+ [LF]
+-    "changed_pairs": 14,
+-[LF]
+-    "unchanged_pairs": 123[LF]
++    "unchanged_pairs": 119,
++[LF]
++    "changed_pairs": 18[LF]
+   },
+ [LF]
+   "complete_current_runtime_records": {[LF]
+     "complete_file": {[LF]
+-      "$wf": 298,
++      "$wf": 408,
+ [LF]
+       "$fo": 2,
+ [LF]
+-      "name": "fixed-fejer-halfwave-demanded-current-runtime-binding.json",
+-[LF]
+-      "fixed_publication_commit": "3fa8f98f08649da12ee5b8b9ba5889276285bc84"[LF]
++      "sha": "a27e6bdc2621d7356a953fd3a1bdd2d2781d3984"[LF]
+     },
+ [LF]
+     "json_pointer": "/current_complete_runtime_sources",
+ [LF]
+-    "whole_parent_value_retained": true,
+-[LF]
+-    "complete_runtime_count": 19,
+-[LF]
+-    "new_runtime_count": 17[LF]
++    "complete_files": 22,
++[LF]
++    "scope": "All original nineteen runtime slots plus complete actual seed/base/Q; twenty derived whole bodies and two previously published shared whole bodies."[LF]
+   },
+ [LF]
+   "complete_peer_responsibilities": {[LF]
+     "complete_file": {[LF]
+-      "$wf": 94,
++      "$wf": 407,
+ [LF]
+       "$fo": 0,
+ [LF]
+-      "name": "fixed-fejer-halfwave-demanded-bhalf-complete-parameter-binding.json",
+-[LF]
+-      "role": "parameter-binding"[LF]
++      "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
++[LF]
++      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"[LF]
+     },
+ [LF]
+     "json_pointer": "/complete_peer_responsibilities",
+ [LF]
+-    "whole_parent_value_retained": true[LF]
++    "external_count": 13,
++[LF]
++    "supported_CLI_count": 5[LF]
+   },
+ [LF]
+   "complete_all64_live_correspondence": {[LF]
+     "complete_file": {[LF]
+-      "$wf": 94,
++      "$wf": 407,
+ [LF]
+       "$fo": 0,
+ [LF]
+-      "name": "fixed-fejer-halfwave-demanded-bhalf-complete-parameter-binding.json",
+-[LF]
+-      "role": "parameter-binding"[LF]
++      "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
++[LF]
++      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"[LF]
+     },
+ [LF]
+-    "json_pointer": "/complete_display_correspondence",
+-[LF]
+-    "whole_parent_value_retained": true[LF]
++    "json_pointer": "/complete_display_correspondence"[LF]
+   },
+ [LF]
+   "explicit_parameter_recipe": {[LF]
+     "complete_file": {[LF]
+-      "$wf": 94,
++      "$wf": 407,
+ [LF]
+       "$fo": 0,
+ [LF]
+-      "name": "fixed-fejer-halfwave-demanded-bhalf-complete-parameter-binding.json",
+-[LF]
+-      "role": "parameter-binding"[LF]
++      "name": "fixed-fejer-r725-bhalf-complete-parameter-binding.json",
++[LF]
++      "sha": "b81215714615e663d537f7d0d8c7341aadb453c9"[LF]
+     },
+ [LF]
+-    "json_pointer": "/explicit_parameter_recipe",
+-[LF]
+-    "whole_parent_value_retained": true[LF]
++    "json_pointer": "/explicit_parameter_recipe"[LF]
+   },
+ [LF]
+-  "scientific_numeric_changes": [],
++  "scientific_numeric_argument_changes": [],
++[LF]
++  "physical_seed_boundary_law_changed": true,
++[LF]
++  "source_fixed_cutoff_epsilon": "1/8",
+ [LF]
+   "all_original_numerical_words_budgets_and_original_fields_preserved": true,
+ [LF]
+-  "all64_existing_live_fields_preserved": true,
+-[LF]
+-  "complete_runtime_source_bytes_changed_only_as_declared_in_actual_whole_source_binding": true,
+-[LF]
+-  "no_current_physical_cutoff_or_seed_mechanism_change": true,
++  "all_original64_live_fields_preserved": true,
++[LF]
++  "additional_existing_scalar_live_fields": 0,
++[LF]
++  "complete_runtime_source_bytes_changed": true,
+ [LF]
+   "new_AST_fixture_replay_scientific_gate_added": false,
+ [LF]
+@@ -215,24 +197,22 @@
+ [LF]
+   "steps": [[LF]
+     {[LF]
+-      "id": "complete-fixed-fejer-paired-halfwave-demanded-bhalf-first-20261128",
+-[LF]
+-      "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/launch_fixed_fejer_halfwave_demanded_actions.py",
+-[LF]
+-      "scope": "Complete paired-halfwave b/S=1/2,
+- delta=1/32 independent science using the complete demanded original rotation expressions and same-branch order-one-to-two frame reuse with full original fallback. The physical S5-boundary R724 seed,
+- fixed metric,
+- all variables,
+- 32 normal stages,
+- all numerical words and budgets,
+- original curvature cache,
+- every formal selector and all 64 existing live scalars are retained from the complete run25 parameter parent. This is a distinct complete source/model-policy binding; no old field,
+- point,
+- roots,
+- final,
+- typed history,
+- actual cache hit or speedup is inferred. R725 cutoff,
+- R726 Slerp and the separate restoration-continuation policy are not used.",
++      "id": "complete-fixed-fejer-r725-bhalf-first-20261128",
++[LF]
++      "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/launch_fixed_fejer_r725_dk_cache_actions.py",
++[LF]
++      "scope": "Complete R725 epsilon=1/8 paired-halfwave b/S=1/2,
++ delta=1/32 science from the entire run25 parameter parent. The physical boundary cutoff,
++ seed integration cuts and exact source/model/calibration family genuinely change; every original numerical argument,
++ free coordinate,
++ domain,
++ normal32 stage,
++ budget,
++ complete output,
++ cleanup,
++ 458/445 formal and 64 original live selectors remain. No old mean root,
++ actual model/point/final,
++ typed history or continuous certificate is inherited.",
+ [LF]
+       "parent_bundle": "fixed-fejer-reference/reference.npz",
+ [LF]
+@@ -379,7 +359,7 @@
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/fixed-fejer-paired-halfwave-demanded-bhalf-first",
++        "{work}/fixed-fejer-r725-bhalf-first",
+ [LF]
+         "--panels",
+ [LF]
+@@ -553,13 +533,13 @@
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "fixed-fejer-paired-halfwave-demanded-bhalf-first/report.json",
+-[LF]
+-        "fixed-fejer-paired-halfwave-demanded-bhalf-first-command.json"[LF]
++        "fixed-fejer-r725-bhalf-first/report.json",
++[LF]
++        "fixed-fejer-r725-bhalf-first-command.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "fixed-fejer-paired-halfwave-demanded-bhalf-first/report.json": {[LF]
++        "fixed-fejer-r725-bhalf-first/report.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "source": "source_sha256",
+@@ -1479,13 +1459,13 @@
+       },
+ [LF]
+       "cleanup_generated_patterns": [[LF]
+-        "fixed-fejer-paired-halfwave-demanded-bhalf-first/rows-*"[LF]
++        "fixed-fejer-r725-bhalf-first/rows-*"[LF]
+       ],
+ [LF]
+       "retain_fixed_reference_cache_for_same_field_diagnostics": true,
+ [LF]
+       "progress_summary": {[LF]
+-        "fixed-fejer-paired-halfwave-demanded-bhalf-first/actual-normal-evaluation-progress.json": {[LF]
++        "fixed-fejer-r725-bhalf-first/actual-normal-evaluation-progress.json": {[LF]
+           "phase": "phase",
+ [LF]
+           "at": "recorded_at_utc",
+@@ -1499,7 +1479,7 @@
+           "closure_logical_failures": "closure_counts.logical_failures"[LF]
+         },
+ [LF]
+-        "fixed-fejer-paired-halfwave-demanded-bhalf-first/actual-mathematical-progress.json": {[LF]
++        "fixed-fejer-r725-bhalf-first/actual-mathematical-progress.json": {[LF]
+           "math_at": "recorded_at_utc",
+ [LF]
+           "math_event": "event",
+@@ -1623,7 +1603,7 @@
+   "inline_whole_file_identity_projections": {[LF]
+     "schema": "whole-file-identity-projections-v1",
+ [LF]
+-    "path": "computations/fixed-fejer-halfwave-demanded-bhalf-science-complete-ready.json",
++    "path": "computations/fixed-fejer-r725-bhalf-science-complete-ready.json",
+ [LF]
+     "table": {[LF]
+       "inline_shared_identity_columns": "whole-file-reference-records-v1"[LF]
+@@ -1635,17 +1615,17 @@
+ [LF]
+     "orders": [[LF]
+       [[LF]
++        "path",
++[LF]
+         "name",
+ [LF]
+-        "path",
+-[LF]
+         "bytes",
+ [LF]
+         "sha256",
+ [LF]
+-        "git_blob_sha",
+-[LF]
+-        "role"[LF]
++        "sha",
++[LF]
++        "git_blob_sha"[LF]
+       ],
+ [LF]
+       [[LF]
+@@ -1659,23 +1639,19 @@
+ [LF]
+         "git_blob_sha",
+ [LF]
+-        "fixed_publication_commit",
+-[LF]
+-        "name"[LF]
++        "fixed_publication_commit"[LF]
+       ],
+ [LF]
+       [[LF]
+-        "name",
+-[LF]
+         "path",
+ [LF]
+         "bytes",
+ [LF]
+         "sha256",
+ [LF]
+-        "git_blob_sha",
+-[LF]
+-        "fixed_publication_commit"[LF]
++        "sha",
++[LF]
++        "git_blob_sha"[LF]
+       ][LF]
+     ][LF]
+   }[LF]

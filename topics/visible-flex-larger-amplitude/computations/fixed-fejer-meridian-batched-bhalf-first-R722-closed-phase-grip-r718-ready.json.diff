@@ -1,0 +1,608 @@
+--- fixed-fejer-meridian-batched-bhalf-mu001-first-R722-closed-phase-grip-r718-ready.json
++++ fixed-fejer-meridian-batched-bhalf-first-R722-closed-phase-grip-r718-ready.json
+@@ -1,5 +1,5 @@
+ {[LF]
+-  "schema": "complete-fixed-fejer-meridian-batched-bhalf-mu001-first-R722-closed-phase-grip-and-r718-ready-v1",
++  "schema": "complete-fixed-fejer-meridian-batched-bhalf-first-R722-closed-phase-grip-and-r718-ready-v1",
+ [LF]
+   "admitted": false,
+ [LF]
+@@ -67,7 +67,7 @@
+ [LF]
+   "fixed_material_chart_identity_sha256": "af8ab672f847163fe02999df70a031cd5e4a495ed89c788ad0dffc8786651103",
+ [LF]
+-  "source_geometry_expected_path": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json",
++  "source_geometry_expected_path": "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1/report.json",
+ [LF]
+   "future_geometry_report_sha256": null,
+ [LF]
+@@ -283,7 +283,7 @@
+ [LF]
+   "steps": [[LF]
+     {[LF]
+-      "id": "actual-fixed-fejer-meridian-batched-bhalf-mu001-first-R722-whole-closed-phase-grip-and-r718-first-20261127",
++      "id": "actual-fixed-fejer-meridian-batched-bhalf-first-R722-whole-closed-phase-grip-and-r718-first-20261127",
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_closed_phase_grip_evidence.py",
+ [LF]
+@@ -305,22 +305,17 @@
+  or local science. The genuine full target,
+  predeclared mathematical recipe 957cf,
+  actual complete current reference and its full scalar definition are bound separately through the complete actual fixed-input validator and all six current files; no previous run16/run10/run09 file,
+- field value or certificate is inherited. The same-leaf full-position norm diameter and complete cap norm supplement the original whole-cylinder bound. The remaining list explicitly keeps the stronger delta_hold >= 0.2D requirement unpaid even if the standard 0.05D bound is paid. Downstream tube evidence must be read through the final complete main report and its exact sidecar file record. The exact source family for run20 is the unchanged producer-bound meridian-batched with all 137 complete current source roles and every original 120 path/SHA pair retained as actual parent provenance. Mutable mathematical observations are never packet or fee inputs. Preserve the original complete target-box distance,
++ field value or certificate is inherited. The same-leaf full-position norm diameter and complete cap norm supplement the original whole-cylinder bound. The remaining list explicitly keeps the stronger delta_hold >= 0.2D requirement unpaid even if the standard 0.05D bound is paid. Downstream tube evidence must be read through the final complete main report and its exact sidecar file record. The exact source family for run19 is the unchanged producer-bound meridian-batched with all 137 complete current source roles and every original 120 path/SHA pair retained as actual parent provenance. Mutable mathematical observations are never packet or fee inputs. Preserve the original complete target-box distance,
+  and only after its same-field complete C2/outward/common positive marked support package is paid,
+- add the R718 flow lower bound using all current core coefficients and exact directed rational arithmetic. Return the maximum of both bounds; R719 7/3 is recorded only under its actual continuous-rho/fixed-first-three hypotheses. No additional field/root/integral or optimization run is performed. The actual run20 seed (boundary total length 1/2,
++ add the R718 flow lower bound using all current core coefficients and exact directed rational arithmetic. Return the maximum of both bounds; R719 7/3 is recorded only under its actual continuous-rho/fixed-first-three hypotheses. No additional field/root/integral or optimization run is performed. The actual run19 seed (boundary total length 1/2,
+  profile delta 1/32) is read from the complete same-point model. Its entire accurate mean domain is paid by the independent source-bound R722 posterior kernel; the original R709 coarse boolean retains its computed true-or-false value. Re-read the entire posterior candidate batch,
+  all exact integral pieces,
+  all three equation residuals,
+  source/theorem/definition records and the explicit R722 periodic-uniqueness attribution. The complete original R710/R711,
+  normal32,
+  physical-stream,
+- Gram/curvature/support and final main/sidecar contracts are retained. Neither the three historical run18 initialization failures nor any partial mathematical observation supplies a complete field or fee input. This is the complete parameter-only run20 successor for the independent b/S=1/2 initial field; the original run18 observations,
+- input returns and all older parameter/source records are retained only as history. Every current field and fee input must come from this new namespace; no prior seed/root/value/certificate or future actual identity is inherited. The upstream run20 scientific command changes only initial --restoration-damping from literal .01 to literal .001 relative to run19; ordinary --damping remains literal .01. This does not change the fixed metric,
+- prescribed b/S=1/2 and delta=1/32 seed definitions,
+- any full variable/domain/budget,
+- or these fee algorithms. Every actual field,
+- packet and accuracy result must nevertheless be read from this run20 namespace; no finite-iteration,
+- nonlinear-improvement or fee-success claim follows from the smaller restoration parameter.",
++ Gram/curvature/support and final main/sidecar contracts are retained. Neither the three historical run18 initialization failures nor any partial mathematical observation supplies a complete field or fee input. This is the complete parameter-only run19 successor for the independent b/S=1/2 initial field; the original run18 observations,
++ input returns and all older parameter/source records are retained only as history. Every current field and fee input must come from this new namespace; no prior seed/root/value/certificate or future actual identity is inherited.",
+ [LF]
+       "args": [[LF]
+         "--repo",
+@@ -329,11 +324,11 @@
+ [LF]
+         "--geometry-report",
+ [LF]
+-        "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json",
++        "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1/report.json",
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1",
++        "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-complete-closed-phase-grip-v1",
+ [LF]
+         "--support-chunk-rows",
+ [LF]
+@@ -341,11 +336,11 @@
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1/report.json"[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-R722-complete-closed-phase-grip-v1/report.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1/report.json": {[LF]
++        "fixed-fejer-meridian-batched-bhalf-first-R722-complete-closed-phase-grip-v1/report.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "source": "source_sha256",
+@@ -564,7 +559,7 @@
+     "old_complete_ready_sha256": "c3176d2475e00612b360638caefa2fcd2e02469285710d6314b14fb5c048404a"[LF]
+   },
+ [LF]
+-  "parameter_parent_run19_complete_parameter_correspondence": {[LF]
++  "complete_parameter_correspondence": {[LF]
+     "complete_direct_parent_ready": {[LF]
+       "role": "parent_closed_ready",
+ [LF]
+@@ -810,7 +805,7 @@
+     "git_blob_sha": "6336418ece54d5e347e5e32df9a87d23d7771c93"[LF]
+   },
+ [LF]
+-  "parameter_parent_run19_current_reproduction_source_path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/reproduce_fixed_fejer_bhalf_R722_post_parameters.mjs",
++  "current_reproduction_source_path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/reproduce_fixed_fejer_bhalf_R722_post_parameters.mjs",
+ [LF]
+   "complete_scientific_source_manifest": {[LF]
+     "role": "science_manifest",
+@@ -1724,7 +1719,7 @@
+ [LF]
+   "no_unpublished_callable_candidate_required_as_runtime_input": true,
+ [LF]
+-"parameter_parent_run19_complete_parameter_contract": {[LF]
++"run19_complete_parameter_contract": {[LF]
+     "schema": "complete-same-source-bhalf-R722-post-parameter-successor-v1",
+ [LF]
+     "new_scientific_run_label": "19",
+@@ -1898,7 +1893,7 @@
+     "choice_observation_is_not_current_fee_input": true[LF]
+   },
+ [LF]
+-  "parameter_parent_run19_complete_parameter_parent": {[LF]
++  "run19_complete_parameter_parent": {[LF]
+     "complete_parameter_parent_file": {[LF]
+       "role": "closed_ready",
+ [LF]
+@@ -2021,7 +2016,7 @@
+     "original_current_labels_inherited_as_source_family_not_experiment_identity": true[LF]
+   },
+ [LF]
+-  "parameter_parent_run19_current_post_plan": {[LF]
++  "run19_current_post_plan": {[LF]
+     "schema": "complete-bhalf-post-step-correspondence-v1",
+ [LF]
+     "all_original_argv_flags_numbers_and_order_preserved": true,
+@@ -2079,7 +2074,7 @@
+     "steps_not_yet_executed": true[LF]
+   },
+ [LF]
+-"parameter_parent_run19_complete_current_fee_ready_files": [[LF]
++"complete_current_fee_ready_files": [[LF]
+     {[LF]
+       "role": "normal_ready",
+ [LF]
+@@ -2109,467 +2104,8 @@
+     }[LF]
+   ],
+ [LF]
+-  "parameter_parent_run19_complete_current_scientific_parameter_files": null,
+-[LF]
+-  "parameter_parent_run19_current_scientific_parameter_file_source_scope": "Root is constructing the entire run19 science/pure plans from the same immutable10fa/8027/f600 source family. No unknown new whole file,
+- run or report identity is invented; the exact scientific output path and seed definition are already fixed.",
+-[LF]
+-  "run20_complete_parameter_contract": {[LF]
+-    "schema": "complete-same-source-bhalf-mu001-R722-post-parameter-successor-v1",
+-[LF]
+-    "new_scientific_run_label": "20",
+-[LF]
+-    "actual_run_id": null,
+-[LF]
+-    "actual_run_attempt": null,
+-[LF]
+-    "actual_launch_record": null,
+-[LF]
+-    "science_namespace": "fixed-fejer-meridian-batched-bhalf-mu001-first",
+-[LF]
+-    "current_science_report": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first/report.json",
+-[LF]
+-    "complete_current_science_and_pure_parameter_files": [[LF]
+-      {[LF]
+-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-bhalf-mu001-science-complete-ready.json",
+-[LF]
+-        "bytes": 97019,
+-[LF]
+-        "sha256": "89b437a4986b3172d281b4928353072d15a15f2cebbb7a1fd8d973880d5166ca",
+-[LF]
+-        "git_blob_sha": "598b4cdf62021a66b54c22b71171722027f1c0b5",
+-[LF]
+-        "role": "science_ready"[LF]
+-      },
+-[LF]
+-      {[LF]
+-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-bhalf-mu001-pure-complete-ready.json",
+-[LF]
+-        "bytes": 86221,
+-[LF]
+-        "sha256": "f627447f7887bdc9d7f257b4d0772173556683501cd5fa9f1e39890ec7ac7f64",
+-[LF]
+-        "git_blob_sha": "53655fce8344040770e02295898a1c4ae9a06ebf",
+-[LF]
+-        "role": "pure_ready"[LF]
+-      }[LF]
+-    ],
+-[LF]
+-    "actual_current_input_file_records": null,
+-[LF]
+-    "actual_complete_report_file_record": null,
+-[LF]
+-    "actual_normal_model_identity_sha256": null,
+-[LF]
+-    "actual_full_point_sha256": null,
+-[LF]
+-    "actual_seed_model_identity_sha256": null,
+-[LF]
+-    "actual_immutable_snapshot_record": null,
+-[LF]
+-    "accurate_fee_or_closed_result": null,
+-[LF]
+-    "exact_upstream_scientific_parameter_delta": {[LF]
+-      "flag": "--restoration-damping",
+-[LF]
+-      "argv_value_index_zero_based": 37,
+-[LF]
+-      "parent_literal": ".01",
+-[LF]
+-      "current_literal": ".001",
+-[LF]
+-      "metric_damping_flag": "--damping",
+-[LF]
+-      "metric_damping_literal_unchanged": ".01",
+-[LF]
+-      "scientific_argv_words": 157,
+-[LF]
+-      "pure_argv_words": 7,
+-[LF]
+-      "scientific_formal_selectors": 458,
+-[LF]
+-      "no_other_scientific_numeric_argument_or_budget_change": true,
+-[LF]
+-      "full_parent_and_current_scientific_argv_in_pinned_whole_files": true,
+-[LF]
+-      "smaller_mu_guarantees_finite_iteration_or_nonlinear_improvement": false[LF]
+-    },
+-[LF]
+-    "prescribed_seed": {[LF]
+-      "relative_boundary_total_length": "1/2",
+-[LF]
+-      "profile_delta": "1/32",
+-[LF]
+-      "exact_relative_supported_intervals": [[LF]
+-        [[LF]
+-          "1/32",
+-[LF]
+-          "15/32"[LF]
+-        ],
+-[LF]
+-        [[LF]
+-          "17/32",
+-[LF]
+-          "31/32"[LF]
+-        ][LF]
+-      ],
+-[LF]
+-      "boundary_each_end_relative_length": "1/8",
+-[LF]
+-      "central_combined_relative_length": "3/8",
+-[LF]
+-      "central_each_relative_length": "3/16",
+-[LF]
+-      "exact_relative_central_intervals": [[LF]
+-        [[LF]
+-          "5/32",
+-[LF]
+-          "11/32"[LF]
+-        ],
+-[LF]
+-        [[LF]
+-          "21/32",
+-[LF]
+-          "27/32"[LF]
+-        ][LF]
+-      ],
+-[LF]
+-      "each_central_profile_ramp_relative_length": "3/512",
+-[LF]
+-      "values_are_exact_definition_not_future_working_carrier_words": true[LF]
+-    },
+-[LF]
+-    "fixed_metric_recipe_identity_sha256": "957cf0fc1ee59835f499b21a2300094ecb8c8a39fe14a1ebd987cef11305faa9",
+-[LF]
+-    "same_fixed_metric_and_prescribed_seed_basis": "Initial restoration damping is an outer QP/restoration search parameter. The original Fejer RN-even chart,
+- R690 scalar definition,
+- frozen reference M160/J923/N2048,
+- b/S=1/2 and profile delta=1/32 formulas and all mathematical field equations are unchanged. Actual runner inputs,
+- candidate words,
+- model and point identities are still read and validated in full; no old actual bytes or numerical values are inferred.",
+-[LF]
+-    "old_seed_point_root_values_or_certificates_inherited": false,
+-[LF]
+-    "runtime_or_scientific_source_modified_by_this_parameter_package": false,
+-[LF]
+-    "runtime_source_family_role_count": 137,
+-[LF]
+-    "original_120_source_pairs_retained": true,
+-[LF]
+-    "all_scientific_solver_budgets_and_variables_retained": true,
+-[LF]
+-    "all_normal32_full_circle1024_radial922_plus_exact_cuts_and_sixjets_retained": true,
+-[LF]
+-    "all_current_and_parent_parameter_fields_preserved": true,
+-[LF]
+-    "parent_run19_and_older_facts_are_historical_parameter_provenance_not_current_inputs": true,
+-[LF]
+-    "all_original_supported_peers_and_external_unknown_history_preserved": true,
+-[LF]
+-    "new_solver_admission_gate_or_reproducer_step": false,
+-[LF]
+-    "raw_arrays_and_all_reports_stay_on_public_Actions_runner": true,
+-[LF]
+-    "complete_parent_ready_files": {[LF]
+-      "normal": {[LF]
+-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-first-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-        "bytes": 49322,
+-[LF]
+-        "sha256": "14e6ac6d8e95721a8fc1ddf983c7d3c67258f9daa41d01fefab955491d74d39a",
+-[LF]
+-        "git_blob_sha": "bae2aeb057b0d1c58d6520038a3467bb4b2548b9",
+-[LF]
+-        "role": "normal_ready"[LF]
+-      },
+-[LF]
+-      "geometry": {[LF]
+-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-first-R722-complete-continuous-gram-curvature-support-ready.json",
+-[LF]
+-        "bytes": 48299,
+-[LF]
+-        "sha256": "d43d408cb4612a8998256e4e0d85085bb4041f0abf7e47dc89e5dd6b3e0874cc",
+-[LF]
+-        "git_blob_sha": "bab97b529ea6e68d19fbd92335bd7064ef283202",
+-[LF]
+-        "role": "geometry_ready"[LF]
+-      },
+-[LF]
+-      "closed": {[LF]
+-        "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-first-R722-closed-phase-grip-r718-ready.json",
+-[LF]
+-        "bytes": 74772,
+-[LF]
+-        "sha256": "6ea0e0482697134be32ef6ff080aea7007297116c2ad679a874087e61e3c972f",
+-[LF]
+-        "git_blob_sha": "f5392f425a12a8b219f517f235c368e29e66f7ff",
+-[LF]
+-        "role": "closed_ready"[LF]
+-      }[LF]
+-    },
+-[LF]
+-    "exact_parent_restore_commit": "6167a8bd8fd01c984095e705874e7516ea3fcb6c",
+-[LF]
+-    "current_reproduction_source_path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/reproduce_fixed_fejer_bhalf_mu001_R722_post_parameters.mjs"[LF]
+-  },
+-[LF]
+-  "run20_complete_parameter_parent": {[LF]
+-    "complete_parameter_parent_file": {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-first-R722-closed-phase-grip-r718-ready.json",
+-[LF]
+-      "bytes": 74772,
+-[LF]
+-      "sha256": "6ea0e0482697134be32ef6ff080aea7007297116c2ad679a874087e61e3c972f",
+-[LF]
+-      "git_blob_sha": "f5392f425a12a8b219f517f235c368e29e66f7ff",
+-[LF]
+-      "role": "closed_ready"[LF]
+-    },
+-[LF]
+-    "original_current_metadata_preserved_under_exact_keys": {[LF]
+-      "run19_complete_parameter_contract": "parameter_parent_run19_complete_parameter_contract",
+-[LF]
+-      "run19_complete_parameter_parent": "parameter_parent_run19_complete_parameter_parent",
+-[LF]
+-      "run19_current_post_plan": "parameter_parent_run19_current_post_plan",
+-[LF]
+-      "complete_parameter_correspondence": "parameter_parent_run19_complete_parameter_correspondence",
+-[LF]
+-      "complete_current_fee_ready_files": "parameter_parent_run19_complete_current_fee_ready_files",
+-[LF]
+-      "complete_current_scientific_parameter_files": "parameter_parent_run19_complete_current_scientific_parameter_files",
+-[LF]
+-      "current_scientific_parameter_file_source_scope": "parameter_parent_run19_current_scientific_parameter_file_source_scope",
+-[LF]
+-      "current_reproduction_source_path": "parameter_parent_run19_current_reproduction_source_path"[LF]
+-    },
+-[LF]
+-    "parent_all_argv_and_selectors_available_in_full_pinned_file": true,
+-[LF]
+-    "complete_parent_step_scope": "Consume the genuine same-point complete 6c57f7/c6b07b geometry report,
+- every complete 32-stage normal-root journal and whole-circle association,
+- all exact radial physical-sixjet leaves and the entire actual source/input closure. Instantiate the source-specific core/lower-reflection/Cartesian-cap C2 sphere,
+- exact fixed-chart R248 physical phase family,
+- and unchanged R661 p4 components. Find one common A_beta support parameter by the original exact branches and re-read every support row; only then use R650 for embedding/outwardness/all-phase reach. Write all eight original beta evidence roles plus the separate lower-reflection extension,
+- all support chunks,
+- and run original e0b44 read_input/consume and c6b07b complete-row/source comparison. Independently derive the unmarked flat-cap reach,
+- strictly check mark height 1/1000 against it,
+- and instantiate R716 section 6 outside-tube/body-additivity interpretation without pretending twelve moment integrals or delta_E are paid. Read all current core coefficients and compare four exact t=1 image points with every upper/lower target box and both entire fixed marked caps; never substitute a same-material displacement or rigid-alignment quotient. Check actual R_lower>=9/20,
+- four affinely independent fixed grip points and true 0.2D grip size. Missing full hypotheses stay null/unpaid; genuine insufficiency is not geometric impossibility. No new F/J/root/accurate-integrand calls,
+- field changes,
+- omitted domains,
+- old certificate migration,
+- or local science. The genuine full target,
+- predeclared mathematical recipe 957cf,
+- actual complete current reference and its full scalar definition are bound separately through the complete actual fixed-input validator and all six current files; no previous run16/run10/run09 file,
+- field value or certificate is inherited. The same-leaf full-position norm diameter and complete cap norm supplement the original whole-cylinder bound. The remaining list explicitly keeps the stronger delta_hold >= 0.2D requirement unpaid even if the standard 0.05D bound is paid. Downstream tube evidence must be read through the final complete main report and its exact sidecar file record. The exact source family for run19 is the unchanged producer-bound meridian-batched with all 137 complete current source roles and every original 120 path/SHA pair retained as actual parent provenance. Mutable mathematical observations are never packet or fee inputs. Preserve the original complete target-box distance,
+- and only after its same-field complete C2/outward/common positive marked support package is paid,
+- add the R718 flow lower bound using all current core coefficients and exact directed rational arithmetic. Return the maximum of both bounds; R719 7/3 is recorded only under its actual continuous-rho/fixed-first-three hypotheses. No additional field/root/integral or optimization run is performed. The actual run19 seed (boundary total length 1/2,
+- profile delta 1/32) is read from the complete same-point model. Its entire accurate mean domain is paid by the independent source-bound R722 posterior kernel; the original R709 coarse boolean retains its computed true-or-false value. Re-read the entire posterior candidate batch,
+- all exact integral pieces,
+- all three equation residuals,
+- source/theorem/definition records and the explicit R722 periodic-uniqueness attribution. The complete original R710/R711,
+- normal32,
+- physical-stream,
+- Gram/curvature/support and final main/sidecar contracts are retained. Neither the three historical run18 initialization failures nor any partial mathematical observation supplies a complete field or fee input. This is the complete parameter-only run19 successor for the independent b/S=1/2 initial field; the original run18 observations,
+- input returns and all older parameter/source records are retained only as history. Every current field and fee input must come from this new namespace; no prior seed/root/value/certificate or future actual identity is inherited.",
+-[LF]
+-    "parent_and_current_runtime_source_sha256_maps_exactly_equal": true,
+-[LF]
+-    "original_run19_actual_values_not_used_as_current": true[LF]
+-  },
+-[LF]
+-  "run20_current_post_plan": {[LF]
+-    "schema": "complete-bhalf-mu001-post-step-correspondence-v1",
+-[LF]
+-    "all_original_argv_flags_numbers_and_order_preserved": true,
+-[LF]
+-    "exact_changed_argv_words": [[LF]
+-      {[LF]
+-        "index": 3,
+-[LF]
+-        "before": "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1/report.json",
+-[LF]
+-        "after": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json"[LF]
+-      },
+-[LF]
+-      {[LF]
+-        "index": 5,
+-[LF]
+-        "before": "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-complete-closed-phase-grip-v1",
+-[LF]
+-        "after": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1"[LF]
+-      }[LF]
+-    ],
+-[LF]
+-    "original_args": [[LF]
+-      "--repo",
+-[LF]
+-      "{repo}",
+-[LF]
+-      "--geometry-report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1/report.json",
+-[LF]
+-      "--outdir",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-complete-closed-phase-grip-v1",
+-[LF]
+-      "--support-chunk-rows",
+-[LF]
+-      "4096"[LF]
+-    ],
+-[LF]
+-    "current_args": [[LF]
+-      "--repo",
+-[LF]
+-      "{repo}",
+-[LF]
+-      "--geometry-report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json",
+-[LF]
+-      "--outdir",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1",
+-[LF]
+-      "--support-chunk-rows",
+-[LF]
+-      "4096"[LF]
+-    ],
+-[LF]
+-    "source_script_unchanged": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_closed_phase_grip_evidence.py",
+-[LF]
+-    "parent_bundle_unchanged": "fixed-fejer-reference/reference.npz",
+-[LF]
+-    "original_scalar_selector_count": 66,
+-[LF]
+-    "current_scalar_selector_count": 66,
+-[LF]
+-    "entire_selector_name_and_expression_maps_unchanged": true,
+-[LF]
+-    "output_roles_and_full_source_records_unchanged": true,
+-[LF]
+-    "steps_not_yet_executed": true[LF]
+-  },
+-[LF]
+-  "complete_parameter_correspondence": {[LF]
+-    "complete_direct_parent_ready": {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-first-R722-closed-phase-grip-r718-ready.json",
+-[LF]
+-      "bytes": 74772,
+-[LF]
+-      "sha256": "6ea0e0482697134be32ef6ff080aea7007297116c2ad679a874087e61e3c972f",
+-[LF]
+-      "git_blob_sha": "f5392f425a12a8b219f517f235c368e29e66f7ff",
+-[LF]
+-      "role": "closed_ready"[LF]
+-    },
+-[LF]
+-    "original_args": [[LF]
+-      "--repo",
+-[LF]
+-      "{repo}",
+-[LF]
+-      "--geometry-report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1/report.json",
+-[LF]
+-      "--outdir",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-complete-closed-phase-grip-v1",
+-[LF]
+-      "--support-chunk-rows",
+-[LF]
+-      "4096"[LF]
+-    ],
+-[LF]
+-    "current_args": [[LF]
+-      "--repo",
+-[LF]
+-      "{repo}",
+-[LF]
+-      "--geometry-report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json",
+-[LF]
+-      "--outdir",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1",
+-[LF]
+-      "--support-chunk-rows",
+-[LF]
+-      "4096"[LF]
+-    ],
+-[LF]
+-    "all_original_summary_selectors_retained": true,
+-[LF]
+-    "original_scalar_selector_count": 66,
+-[LF]
+-    "current_scalar_selector_count": 66,
+-[LF]
+-    "support_chunk_rows_unchanged": "4096",
+-[LF]
+-    "full_mathematical_domains_and_all_source_obligations_retained": true,
+-[LF]
+-    "complete_historical_correspondence_key": "parameter_parent_run19_complete_parameter_correspondence"[LF]
+-  },
+-[LF]
+-  "complete_current_fee_ready_files": [[LF]
+-    {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-      "bytes": 61812,
+-[LF]
+-      "sha256": "e0b3728a65788157abb245058fccbc477714e181ec34da8e9d1459a555a28d3e",
+-[LF]
+-      "git_blob_sha": "d2dfbda375f6dc896d994de865ccd40017066757",
+-[LF]
+-      "role": "normal_ready"[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-continuous-gram-curvature-support-ready.json",
+-[LF]
+-      "bytes": 59207,
+-[LF]
+-      "sha256": "d971eeb39b6c3b40b1531f68b8f10a039161a441ff1f19255b754305a6ab461a",
+-[LF]
+-      "git_blob_sha": "6f1da76a472d17f54512855e71ad946016b87061",
+-[LF]
+-      "role": "geometry_ready"[LF]
+-    }[LF]
+-  ],
+-[LF]
+-  "complete_current_scientific_parameter_files": [[LF]
+-    {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-bhalf-mu001-science-complete-ready.json",
+-[LF]
+-      "bytes": 97019,
+-[LF]
+-      "sha256": "89b437a4986b3172d281b4928353072d15a15f2cebbb7a1fd8d973880d5166ca",
+-[LF]
+-      "git_blob_sha": "598b4cdf62021a66b54c22b71171722027f1c0b5",
+-[LF]
+-      "role": "science_ready"[LF]
+-    },
+-[LF]
+-    {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-bhalf-mu001-pure-complete-ready.json",
+-[LF]
+-      "bytes": 86221,
+-[LF]
+-      "sha256": "f627447f7887bdc9d7f257b4d0772173556683501cd5fa9f1e39890ec7ac7f64",
+-[LF]
+-      "git_blob_sha": "53655fce8344040770e02295898a1c4ae9a06ebf",
+-[LF]
+-      "role": "pure_ready"[LF]
+-    }[LF]
+-  ],
+-[LF]
+-  "current_scientific_parameter_file_source_scope": "The two pinned complete run20 science/pure parameter files specify exactly --restoration-damping .001 and unchanged --damping .01,
+- b/S=1/2 and profile delta=1/32,
+- with the same complete 137-source family. Parameter readiness is not a returned field or certificate; every new actual input/report/point/model/packet remains unassumed.",
+-[LF]
+-  "current_reproduction_source_path": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/reproduce_fixed_fejer_bhalf_mu001_R722_post_parameters.mjs"[LF]
++  "complete_current_scientific_parameter_files": null,
++[LF]
++  "current_scientific_parameter_file_source_scope": "Root is constructing the entire run19 science/pure plans from the same immutable10fa/8027/f600 source family. No unknown new whole file,
++ run or report identity is invented; the exact scientific output path and seed definition are already fixed."[LF]
+ }[LF]

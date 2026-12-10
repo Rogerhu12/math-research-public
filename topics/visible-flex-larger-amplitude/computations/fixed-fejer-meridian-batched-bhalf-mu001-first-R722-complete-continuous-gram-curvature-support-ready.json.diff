@@ -1,0 +1,1078 @@
+--- fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-normal32-full-circle-sixjet-fees-ready.json
++++ fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-continuous-gram-curvature-support-ready.json
+@@ -1,5 +1,5 @@
+ {[LF]
+-  "schema": "complete-fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-32-stage-and-full-angle-sixjet-fees-ready-v1",
++  "schema": "complete-fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-ready-v1",
+ [LF]
+   "executed": false,
+ [LF]
+@@ -25,77 +25,65 @@
+     "accurate_normal_rotation_and_stage_boxes.py": "29eed317796b18c5f7430535ee2f45ee7ce9cb6546bbbd44d0bc97b9839e3f6b"[LF]
+   },
+ [LF]
+-  "source_report_expected_path": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first/report.json",
+-[LF]
+-  "source_report_sha256_not_yet_assumed": null,
+-[LF]
+-  "actual_snapshot_identity_not_yet_assumed": null,
+-[LF]
+-  "actual_field_report_or_packet_success_not_assumed": true,
+-[LF]
+-  "snapshot_selection": "Latest genuine complete required-angle immutable snapshot; every originally cached angle retained; actual accepted outer point not inferred",
+-[LF]
+-  "exact_normal_stage_count": 32,
+-[LF]
+-  "complete_exact_phi_over_pi_domain": [[LF]
++  "source_normal_report_expected_path": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json",
++[LF]
++  "future_source_normal_report_sha256": null,
++[LF]
++  "future_actual_point_or_snapshot": null,
++[LF]
++  "fixed_actual_normal_fee_source_sha256": "c6f6c9726b23ceb25533d5a6a6ac41fd31e8a3c14226895d5fc32e74787c0108",
++[LF]
++  "fixed_actual_radial_source_sha256": "7c66ed0f31323451156c1cd76ae7401eb497f37377393bb66503523ad2aaac54",
++[LF]
++  "exact_phi_over_pi_domain": [[LF]
+     "0",
+ [LF]
+     "2"[LF]
+   ],
+ [LF]
+-  "full_angle_closed_cells": 1024,
+-[LF]
+-  "quarter_orbit_symmetry_not_assumed": true,
+-[LF]
+-  "complete_original_radial_affine_domain_retained": true,
+-[LF]
+-  "complete_reference_mean_and_profile_recomputed_as_accurate_whole_angle_boxes": true,
+-[LF]
+-  "previous_literal_only_fees_relabelled_as_uniform": false,
+-[LF]
+-  "working_field_J_or_root_replayed": false,
+-[LF]
+-  "all_raw_proofs_and_physical_streams_only_on_runner": true,
+-[LF]
+-  "solver_admission_prerequisite": false,
+-[LF]
+-  "scientific_solver_parameters_or_sources_changed": false,
+-[LF]
+-  "saved_high_angular_order_not_upgraded": true,
+-[LF]
+-  "complete_physical_working_word_errors_paid": false,
+-[LF]
+-  "lower_reflection_caps_orientation_embedding_physical_phase_reach_separate": true,
+-[LF]
+-  "historical_unknown_peer_obligations_removed": false,
+-[LF]
+-  "partial_budget_return_is_not_certificate_or_solver_failure": true,
++  "all_original_32_stages_and_literal_associations_checked": true,
++[LF]
++  "all_complete_exact_radial_leaves_and_tail_retained": true,
++[LF]
++  "relative_Gram_uses_symmetric_operator_norm_not_entry_max": true,
++[LF]
++  "complete_physical_sixjets_and_raw_lift_retained": true,
++[LF]
++  "same_target_a_deep_and_fixed_rho0_true_enclosures_required": true,
++[LF]
++  "output_scope": "complete source-bound upper-meridian whole-cell enclosures; closed assembly and all physical phases are separate",
++[LF]
++  "original_solver_admission_gate": false,
++[LF]
++  "original_scientific_sources_or_parameters_changed": false,
++[LF]
++  "raw_support_and_matrix_streams_retained_only_on_runner": true,
++[LF]
++  "partial_budget_is_not_geometric_impossibility": true,
++[LF]
++  "all_preexisting_pending_queue_objects_must_be_kept_without_modification": true,
++[LF]
++  "queue_size_policy": "If adding this entire step exceeds95KB,
++ archive only genuinely returned objects or preserve complete non-step history elsewhere with an exact pointer; do not trim pending argv/selectors/domain.",
+ [LF]
+   "steps": [[LF]
+     {[LF]
+-      "id": "actual-fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-normal32-full-circle-sixjet-fees-20261127",
+-[LF]
+-      "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_complete_normal_root_and_sixjet_fees.py",
++      "id": "actual-fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-continuous-gram-curvature-support-20261127",
++[LF]
++      "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_continuous_gram_curvature_support.py",
+ [LF]
+       "parent_bundle": "fixed-fejer-reference/reference.npz",
+ [LF]
+-      "scope": "Complete accurate R722 posterior-mean and normal fees for the genuine producer-bound repaired meridian-batched field (10fa4e4e/8027ec35),
+- all 137 scientific source roles and all original 120 parent identities. Read the full real report,
+- complete fixed-target six-file input,
+- exact point/model/seed and every required/cached-angle immutable normal packet. Use the actual run20 seed definition (planned boundary measure 1/2 and profile delta 1/32) without inheriting an old root or accuracy result. Recompute complete accurate whole-angle mean integrals,
+- all active leaves and all three total-equation residuals; apply the separate R722 posterior convex-root attribution from every saved candidate word. Preserve the original R709 coarse condition as its actual true-or-false result,
+- never relabel it as proved. Continue the entire original R710 two-angle-jet and R711 twelve-piece profile mathematics. Retain every original literal angle and all 1024 closed full-circle cells,
+- all original 922 radial cells with every exact support/profile/control cut and the complete scalar tail,
+- all 32 stages,
+- all six controls and physical sixjets,
+- and every upstream/raw-lift term. Independently retain directed adjacent,
+- periodic and literal root association using the new explicit R722 uniqueness meaning. Existing stage_J words remain arbitrary rational preconditioner proposals. No working F/J/root or constructor call,
+- no progress-file candidate,
+- no lowered budget and no new scientific admission condition. Unresolved posterior or profile bounds remain unavailable; a successful cell never certifies the whole circle,
+- closed surface,
+- mixed-pair reach or working-word/parameter errors. Future report,
+- point,
+- packet and fee identities remain null. This is the complete parameter-only run20 successor for the independent b/S=1/2 initial field; the original run18 observations,
++      "scope": "Read only the complete source-bound repaired-family R722 normal-fee report and every original same-point stage/physical stream. Re-read original posterior source/theorem paths,
++ complete actual mean batches and all integral leaves,
++ and recompute the full R722 attribution and the retained true-or-false R709 condition. Check all 32-stage journals,
++ 1024 closed full-circle domains,
++ all literal associations and directed periodic branch glue under the explicit R722 uniqueness theorem. Preserve the entire original Gram operator,
++ second-form curvature,
++ candidate Fphi cross Fs support and R717 same-leaf three-dimensional norm mathematics,
++ every original radial cell/cut and complete scalar tail,
++ full physical sixjets and h/hp/hpp raw defects. New source identities do not replace any field or input bytes. The full upper cover/formal reflected-rotated-two-cap union remains distinct from the closed physical phase family; R650 mixed-pair reach and all eight beta plus radial evidence roles are still separate. No working or new accurate root/integrand evaluation. All unchanged original budgets,
++ partial/unproved obligations and final input/output byte rechecks remain. No unavailable scientific point or accuracy success is filled from progress or preparation. This is the complete parameter-only run20 successor for the independent b/S=1/2 initial field; the original run18 observations,
+  input returns and all older parameter/source records are retained only as history. Every current field and fee input must come from this new namespace; no prior seed/root/value/certificate or future actual identity is inherited. The upstream run20 scientific command changes only initial --restoration-damping from literal .01 to literal .001 relative to run19; ordinary --damping remains literal .01. This does not change the fixed metric,
+  prescribed b/S=1/2 and delta=1/32 seed definitions,
+  any full variable/domain/budget,
+@@ -108,85 +96,25 @@
+ [LF]
+         "{repo}",
+ [LF]
+-        "--report",
+-[LF]
+-        "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first/report.json",
++        "--normal-report",
++[LF]
++        "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json",
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1",
++        "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1",
+ [LF]
+         "--seconds",
+ [LF]
+-        "900",
+-[LF]
+-        "--maximum-leaf-evaluations",
+-[LF]
+-        "1000000",
+-[LF]
+-        "--precision-bits",
+-[LF]
+-        "192",
+-[LF]
+-        "--panels",
+-[LF]
+-        "128",
+-[LF]
+-        "--rho-leaf-budget",
+-[LF]
+-        "8192",
+-[LF]
+-        "--inverse-steps",
+-[LF]
+-        "64",
+-[LF]
+-        "--inverse-width",
+-[LF]
+-        "1/1000000000000000000000000",
+-[LF]
+-        "--full-angle-cells",
+-[LF]
+-        "1024",
+-[LF]
+-        "--radial-depth",
+-[LF]
+-        "0",
+-[LF]
+-        "--mean-maximum-splits",
+-[LF]
+-        "8192",
+-[LF]
+-        "--mean-width-goal",
+-[LF]
+-        "1/1000000000",
+-[LF]
+-        "--first-exp-degree",
+-[LF]
+-        "24",
+-[LF]
+-        "--maximum-exp-degree",
+-[LF]
+-        "128",
+-[LF]
+-        "--root-radius",
+-[LF]
+-        "1/100000000",
+-[LF]
+-        "--root-radius",
+-[LF]
+-        "1/1000000",
+-[LF]
+-        "--root-radius",
+-[LF]
+-        "1/10000"[LF]
++        "900"[LF]
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json"[LF]
++        "fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json": {[LF]
++        "fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "source": "source_sha256",
+@@ -195,74 +123,128 @@
+ [LF]
+           "run": "github_run_id",
+ [LF]
+-          "run_attempt": "github_run_attempt",
+-[LF]
+-          "actual_report": "actual_report.sha256",
+-[LF]
+-          "actual_full_point": "actual_current_full_point_sha256",
+-[LF]
+-          "actual_snapshot": "actual_snapshot_identity_sha256",
+-[LF]
+-          "actual_driver": "actual_scientific_driver_sha256",
+-[LF]
+-          "actual_reader": "actual_pure_reader_sha256",
+-[LF]
+-          "input_request": "complete_input_and_request_identity_sha256",
+-[LF]
+-          "complete_execution_binding": "complete_binding_identity_sha256",
+-[LF]
+-          "geometry_setup": "accurate_geometry_setup_complete",
+-[LF]
+-          "complete_all_requested": "complete",
+-[LF]
+-          "all_stages_and_streams": "all_planned_original_stages_and_sixjet_streams_complete",
+-[LF]
+-          "final_byte_recheck": "all_bound_input_and_output_bytes_rechecked_at_final_report",
+-[LF]
+-          "all_recorded_angles": "all_original_recorded_angle_count",
+-[LF]
+-          "all_required_angles": "all_original_required_angle_count",
+-[LF]
+-          "requested_full_circle_cells": "requested_full_circle_cell_count",
+-[LF]
+-          "planned_jobs": "planned_job_count",
+-[LF]
+-          "completed_jobs": "completed_job_count",
+-[LF]
+-          "whole_continuous_branch": "full_same_field_angle_branch.complete_continuous_angle_branch_certified",
+-[LF]
+-          "actual_leaf_evaluations": "actual_work_budget.actual_leaf_evaluations",
+-[LF]
+-          "maximum_leaf_evaluations": "actual_work_budget.maximum_leaf_evaluations",
+-[LF]
+-          "actual_budget_exhausted": "actual_work_budget.exhausted",
++          "attempt": "github_run_attempt",
++[LF]
++          "normal_report": "normal_report.sha256",
++[LF]
++          "geometry_binding": "complete_binding_identity_sha256",
++[LF]
++          "actual_point": "actual_current_full_point_sha256",
++[LF]
++          "model": "complete_original_model_identity_sha256",
++[LF]
++          "snapshot": "actual_snapshot_identity_sha256",
++[LF]
++          "target": "exact_fixed_target_identity_sha256",
++[LF]
++          "scalar": "fixed_scalar_metric_identity_sha256",
++[LF]
++          "setup": "geometry_setup_available",
++[LF]
++          "complete_upper": "complete",
++[LF]
++          "whole_angle_jobs": "expected_whole_angle_jobs",
++[LF]
++          "upstream_whole_jobs": "upstream_complete_whole_angle_jobs",
++[LF]
++          "processed_whole_jobs": "processed_complete_whole_angle_jobs",
++[LF]
++          "exact_radial_leaves": "expected_radial_leaves_per_angle",
++[LF]
++          "expected_all_leaves": "expected_complete_geometry_leaves",
++[LF]
++          "processed_leaves": "processed_geometry_leaves",
++[LF]
++          "complete_cover": "full_upper_cover_processed",
++[LF]
++          "continuous_Gram_complete": "continuous_Gram_bound_complete",
++[LF]
++          "continuous_K_complete": "continuous_curvature_bound_complete",
++[LF]
++          "continuous_support_complete": "continuous_support_numerator_bounds_complete",
++[LF]
++          "positive_upper_immersion_boxes": "complete_upper_immersion_lower_from_boxes",
++[LF]
++          "original_branch": "original_complete_angle_branch.complete",
++[LF]
++          "final_all_bytes": "all_input_and_output_bytes_rechecked",
++[LF]
++          "Gram_operator_upper": "accurate_global_bounds.relative_Gram_error_operator_norm_upper",
++[LF]
++          "curvature_upper": "accurate_global_bounds.principal_curvature_absolute_upper",
++[LF]
++          "normal_norm_lower": "accurate_global_bounds.normal_norm_lower",
++[LF]
++          "upper_only_D": "accurate_global_bounds.upper_base_phase_diameter_upper",
++[LF]
++          "formal_reflected_rotated_D": "accurate_global_bounds.formal_reflection_fixed_caps_all_rotation_set_diameter_upper",
++[LF]
++          "formal_D_actual_phase_proved": "accurate_global_bounds.formal_diameter_is_actual_phase_family_certificate",
++[LF]
++          "full_closed_D": "accurate_global_bounds.full_marked_surface_diameter_upper",
++[LF]
++          "full_closed_reach": "accurate_global_bounds.complete_closed_surface_reach_lower",
++[LF]
++          "Gram_unavailable": "partial_processed_statistics.relative_Gram_unavailable_leaf_count",
++[LF]
++          "K_unavailable": "partial_processed_statistics.curvature_unavailable_leaf_count",
++[LF]
++          "normal_positive_unproved": "partial_processed_statistics.normal_positive_unproved_leaf_count",
++[LF]
++          "lower_horizontal_support": "partial_processed_statistics.minima_over_processed_leaves.horizontal_support_numerator_lower.value",
++[LF]
++          "lower_vertical_support": "partial_processed_statistics.minima_over_processed_leaves.vertical_support_numerator_lower.value",
++[LF]
++          "new_working_F_J_root": "new_working_field_J_or_root_calls",
++[LF]
++          "new_accurate_root_integrands": "new_accurate_root_or_integrand_calls",
++[LF]
++          "closed_geometry": "complete_closed_geometry_certified",
+ [LF]
+           "elapsed_hex": "elapsed_seconds_binary64_hex",
+ [LF]
+-          "working_root_field_calls": "existing_working_root_and_field_calls",
+-[LF]
+-          "working_J_JT_calls": "existing_working_J_or_Jtranspose_calls",
+-[LF]
+-          "actual_words_not_fabricated": "comparison_candidates_were_existing_complete_actual_packet_words",
+-[LF]
+-          "actual_second_order_not_invented": "working_second_order_words_not_invented",
+-[LF]
+-          "working_physical_word_errors_paid": "complete_original_working_physical_sixjet_word_errors_paid",
+-[LF]
+-          "sixjet_scope": "physical_sixjet_output_scope",
+-[LF]
+-          "closed_geometry_certified": "complete_reflected_closed_surface_C2_or_reach_certificate",
+-[LF]
+-          "external_parameter_fees_paid": "external_parameter_J_and_transpose_error_certificate",
+-[LF]
+-          "historical_obligations_removed": "unknown_historical_material_role_obligations_removed",
+-[LF]
+-          "problem_completed": "mathematical_problem_completion_claimed"[LF]
++          "same_leaf_norm_upper": "accurate_global_bounds.formal_diameter_definition.same_leaf_position_norm_upper",
++[LF]
++          "fixed_cap_norm_upper": "accurate_global_bounds.formal_diameter_definition.cap_position_norm_upper",
++[LF]
++          "norm_diameter_upper": "accurate_global_bounds.formal_diameter_definition.same_leaf_norm_diameter_upper",
++[LF]
++          "coordinate_cylinder_D_upper": "accurate_global_bounds.formal_diameter_definition.separate_coordinate_cylinder_diameter_upper"[LF]
+         }[LF]
+       }[LF]
+     }[LF]
+   ],
+ [LF]
++  "optional_beta_bridge": {[LF]
++    "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_complete_geometry_support_beta_bridge.py",
++[LF]
++    "scheduled": false,
++[LF]
++    "reason": "No complete same-field closed/outward/full-phase proof package has returned; no evidence role is synthesized.",
++[LF]
++    "full_cli_required_keys": [[LF]
++      "--repo",
++[LF]
++      "--geometry-report",
++[LF]
++      "--expected-geometry-report-sha256",
++[LF]
++      "--beta-input",
++[LF]
++      "--expected-beta-input-sha256",
++[LF]
++      "--output"[LF]
++    ],
++[LF]
++    "requires_all_original_eight_evidence_roles": true,
++[LF]
++    "additionally_requires_same_field_lower_reflection_and_all_activity_seams": true,
++[LF]
++    "outward_claim_is_external_and_not_inferred_from_an_upper_complete_flag": true,
++[LF]
++    "original_beta_source_sha256": "e0b44e22fa9e41109ccdeb1c3908aeca60c5c4a18f90dca088f8c9e0243b5991"[LF]
++  },
++[LF]
+   "actual_scientific_source_sha256": "10fa4e4e679cbe02b56456f05479c8136bd0481fd16384992a557cefc9a4bf3f",
+ [LF]
+   "actual_complete_reader_sha256": "8027ec35ea8ee74ab38468678683d798530e8c7a229ec3f9e8d5c631c75dde49",
+@@ -271,30 +253,8 @@
+ [LF]
+   "actual_reference_model_identity_sha256": null,
+ [LF]
+-  "historical_carrier_used_as_current_reference_values": false,
+-[LF]
+-  "complete_same_target_scalar_a_b_c_jet_boxes_in_every_physical_leaf": true,
+-[LF]
+   "complete_scientific_runtime_source_role_count": 137,
+ [LF]
+-  "current_normal_source_sha256": "76185c2184bd9b29eaec1177b540d1d549ea8b6b6e57befe3c2840618051407d",
+-[LF]
+-  "current_immutable_packet_source_sha256": "c750d234fc370d3c74da4577bc99f7fca417dbed169bc3a9d1e7222ea99c84b4",
+-[LF]
+-  "complete_reference_mean_source": {[LF]
+-    "name": "fixed_fejer_reference_accurate_mean_residuals.py",
+-[LF]
+-    "sha256": "ae67ecac9f205cdb2378a7f981d5d60fc723e1caadd5281dff54395d358564a0"[LF]
+-  },
+-[LF]
+-  "complete_reference_profile_source": {[LF]
+-    "name": "fixed_fejer_reference_seed_angular_profile_error_bounds.py",
+-[LF]
+-    "sha256": "0471c626b7850fecf19513d68209e090f88830b89ff8ad7cc62c2d1709a75e5b"[LF]
+-  },
+-[LF]
+-  "current_report_snapshot_not_progress_json": true,
+-[LF]
+   "mathematical_target_identity_sha256_not_used_as_actual_target_identity": true,
+ [LF]
+   "actual_target_and_reference_identities_read_from_complete_fixed_input_binding": true,
+@@ -312,6 +272,10 @@
+   "historical_2397_carrier_used_as_current_reference_values": false,
+ [LF]
+   "producer_uses_complete_frozen_dyadic_fejer_chart_and_actual_mesh": true,
++[LF]
++  "R717_same_leaf_full_position_norm_and_complete_formal_union_diameter": true,
++[LF]
++  "R717_diameter_is_actual_closed_phase_certificate": false,
+ [LF]
+   "complete_current_source_family": {[LF]
+     "definition": "The actual producer-bound complete driver SOURCE_PINS and exact full reader; all 137 roles and original 120 parent pairs retained; complete source binding does not assert a field return",
+@@ -510,17 +474,17 @@
+   },
+ [LF]
+   "complete_parameter_parent_file": {[LF]
+-    "role": "normal_ready",
+-[LF]
+-    "name": "fixed-fejer-stage-observed-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-stage-observed-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "bytes": 10975,
+-[LF]
+-    "sha256": "dc5e88a28167b2a06f0821448c07abbae6cc6ff91d3d5bac8547d03398296d2b",
+-[LF]
+-    "git_blob_sha": "46c3ba9503e7b8e42a93bb6cf7ba5b18566de603"[LF]
++    "role": "geometry_ready",
++[LF]
++    "name": "fixed-fejer-stage-observed-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-stage-observed-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "bytes": 11490,
++[LF]
++    "sha256": "049776de848bb0563d1a0ee6438201d2529b470375adb23dd9eb651ebfe751d6",
++[LF]
++    "git_blob_sha": "177b4ca2c3566e84cfacbf0bcdfd10f50b0aa909"[LF]
+   },
+ [LF]
+   "complete_fee_parent_delivery": {[LF]
+@@ -688,15 +652,15 @@
+   },
+ [LF]
+   "direct_complete_parameter_parent_file": {[LF]
+-    "name": "fixed-fejer-meridian-batched-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "bytes": 16723,
+-[LF]
+-    "sha256": "029a12e9a1c0ba2c0bac068caf94743e8cb3521cfb3f31ba21db7ad4c3d7400a",
+-[LF]
+-    "git_blob_sha": "ff6ebfbcb68d5140e44bd54ad163d5b17ab22fe9"[LF]
++    "name": "fixed-fejer-meridian-batched-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "bytes": 17060,
++[LF]
++    "sha256": "949acd57b29bf81944df85c8af5deacdd8ac0dd21774494b62b6f47a680975e5",
++[LF]
++    "git_blob_sha": "65c7cbdcc93cc97d9f342828da592dae963d1b4c"[LF]
+   },
+ [LF]
+   "direct_complete_fee_parent_delivery": {[LF]
+@@ -849,6 +813,10 @@
+ [LF]
+   "complete_original_fee_and_plan_history_preserved": true,
+ [LF]
++  "current_normal_source_sha256": "76185c2184bd9b29eaec1177b540d1d549ea8b6b6e57befe3c2840618051407d",
++[LF]
++  "current_immutable_packet_source_sha256": "c750d234fc370d3c74da4577bc99f7fca417dbed169bc3a9d1e7222ea99c84b4",
++[LF]
+   "complete_first_method_bound_scientific_delivery": {[LF]
+     "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-method-binding-repair-complete-delivery.json",
+ [LF]
+@@ -898,17 +866,17 @@
+   },
+ [LF]
+   "complete_unpublished_method_bound_R722_candidate_ready": {[LF]
+-    "role": "normal_ready",
+-[LF]
+-    "name": "fixed-fejer-meridian-method-bound-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-method-bound-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "bytes": 26195,
+-[LF]
+-    "sha256": "b9a5d54e35c87aeb3b4cfbd568ee5b63c470826b857eed4ea26defab06b8ffe8",
+-[LF]
+-    "git_blob_sha": "80ba4d6a3160a650787b9d2967a9af9b47cc377e",
++    "role": "geometry_ready",
++[LF]
++    "name": "fixed-fejer-meridian-method-bound-R722-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-method-bound-R722-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "bytes": 26630,
++[LF]
++    "sha256": "9fee9e69310052a0d4a269f84690886d16cf53f69a89906682aac8006a609981",
++[LF]
++    "git_blob_sha": "64c6a8a0f3c6d047f5acf7fff878d4c76cf269c9",
+ [LF]
+     "scope": "Complete prior candidate bytes protected; not an executed fee or a current callable-bound field"[LF]
+   },
+@@ -1002,17 +970,17 @@
+   },
+ [LF]
+   "complete_unpublished_callable_R722_candidate_ready": {[LF]
+-    "role": "normal_ready",
+-[LF]
+-    "name": "fixed-fejer-meridian-callable-bound-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-callable-bound-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-    "bytes": 29723,
+-[LF]
+-    "sha256": "b1cb154ad31dc54a29c2ff8769ed5a56577f4d78c0a8ded1f91a75ed9d75edc7",
+-[LF]
+-    "git_blob_sha": "97bc14791d8e7a93552782510c75e2536c0503ea"[LF]
++    "role": "geometry_ready",
++[LF]
++    "name": "fixed-fejer-meridian-callable-bound-R722-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-callable-bound-R722-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++    "bytes": 30350,
++[LF]
++    "sha256": "5b43e5a8cd77074c7526f25aa038027bf6dcad3de63cfef09299b5e2e802069d",
++[LF]
++    "git_blob_sha": "0b66e98424b42660a1e9685193787891fc4c86fa"[LF]
+   },
+ [LF]
+   "complete_callable_source_family": {[LF]
+@@ -1321,36 +1289,29 @@
+ [LF]
+   "parameter_parent_run19_complete_parameter_parent": {[LF]
+     "complete_parameter_parent_file": {[LF]
+-      "role": "normal_ready",
+-[LF]
+-      "name": "fixed-fejer-meridian-producer-bound-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-producer-bound-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-      "bytes": 37257,
+-[LF]
+-      "sha256": "b1058785f0f6ccd0d6a1d2ddd1842fd701e070751593ab8709aff5b2b0ad9a2d",
+-[LF]
+-      "git_blob_sha": "c45d99e2be7f8e6d0b00a989427d33c460ea07b7"[LF]
+-    },
+-[LF]
+-    "complete_parent_step_scope": "Complete accurate R722 posterior-mean and normal fees for the genuine producer-bound repaired meridian-batched field (10fa4e4e/8027ec35),
+- all 137 scientific source roles and all original 120 parent identities. Read the full real report,
+- complete fixed-target six-file input,
+- exact point/model/seed and every required/cached-angle immutable normal packet. Use the actual wide seed definition (planned boundary measure 1/4 and profile delta 1/32) without inheriting an old root or accuracy result. Recompute complete accurate whole-angle mean integrals,
+- all active leaves and all three total-equation residuals; apply the separate R722 posterior convex-root attribution from every saved candidate word. Preserve the original R709 coarse condition as its actual true-or-false result,
+- never relabel it as proved. Continue the entire original R710 two-angle-jet and R711 twelve-piece profile mathematics. Retain every original literal angle and all 1024 closed full-circle cells,
+- all original 922 radial cells with every exact support/profile/control cut and the complete scalar tail,
+- all 32 stages,
+- all six controls and physical sixjets,
+- and every upstream/raw-lift term. Independently retain directed adjacent,
+- periodic and literal root association using the new explicit R722 uniqueness meaning. Existing stage_J words remain arbitrary rational preconditioner proposals. No working F/J/root or constructor call,
+- no progress-file candidate,
+- no lowered budget and no new scientific admission condition. Unresolved posterior or profile bounds remain unavailable; a successful cell never certifies the whole circle,
+- closed surface,
+- mixed-pair reach or working-word/parameter errors. Future report,
+- point,
+- packet and fee identities remain null.",
++      "role": "geometry_ready",
++[LF]
++      "name": "fixed-fejer-meridian-producer-bound-R722-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-producer-bound-R722-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++      "bytes": 37899,
++[LF]
++      "sha256": "0324c6a5ff20b8ea38c51fd9fcde8ce2d813773589787e0ba8de965deaf436ec",
++[LF]
++      "git_blob_sha": "73cb0922ccb972d477f0fb942dc0322df0c15844"[LF]
++    },
++[LF]
++    "complete_parent_step_scope": "Read only the complete source-bound repaired-family R722 normal-fee report and every original same-point stage/physical stream. Re-read original posterior source/theorem paths,
++ complete actual mean batches and all integral leaves,
++ and recompute the full R722 attribution and the retained true-or-false R709 condition. Check all 32-stage journals,
++ 1024 closed full-circle domains,
++ all literal associations and directed periodic branch glue under the explicit R722 uniqueness theorem. Preserve the entire original Gram operator,
++ second-form curvature,
++ candidate Fphi cross Fs support and R717 same-leaf three-dimensional norm mathematics,
++ every original radial cell/cut and complete scalar tail,
++ full physical sixjets and h/hp/hpp raw defects. New source identities do not replace any field or input bytes. The full upper cover/formal reflected-rotated-two-cap union remains distinct from the closed physical phase family; R650 mixed-pair reach and all eight beta plus radial evidence roles are still separate. No working or new accurate root/integrand evaluation. All unchanged original budgets,
++ partial/unproved obligations and final input/output byte rechecks remain. No unavailable scientific point or accuracy success is filled from progress or preparation.",
+ [LF]
+     "planned_parent_seed_parameters": {[LF]
+       "relative_boundary_total_length": "1/4",
+@@ -1409,77 +1370,17 @@
+ [LF]
+       "{repo}",
+ [LF]
+-      "--report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-producer-bound/report.json",
++      "--normal-report",
++[LF]
++      "{work}/fixed-fejer-meridian-batched-producer-bound-R722-normal-root-and-sixjet-fees-v1/report.json",
+ [LF]
+       "--outdir",
+ [LF]
+-      "{work}/fixed-fejer-meridian-batched-producer-bound-R722-normal-root-and-sixjet-fees-v1",
++      "{work}/fixed-fejer-meridian-batched-producer-bound-R722-continuous-gram-curvature-support-v1",
+ [LF]
+       "--seconds",
+ [LF]
+-      "900",
+-[LF]
+-      "--maximum-leaf-evaluations",
+-[LF]
+-      "1000000",
+-[LF]
+-      "--precision-bits",
+-[LF]
+-      "192",
+-[LF]
+-      "--panels",
+-[LF]
+-      "128",
+-[LF]
+-      "--rho-leaf-budget",
+-[LF]
+-      "8192",
+-[LF]
+-      "--inverse-steps",
+-[LF]
+-      "64",
+-[LF]
+-      "--inverse-width",
+-[LF]
+-      "1/1000000000000000000000000",
+-[LF]
+-      "--full-angle-cells",
+-[LF]
+-      "1024",
+-[LF]
+-      "--radial-depth",
+-[LF]
+-      "0",
+-[LF]
+-      "--mean-maximum-splits",
+-[LF]
+-      "8192",
+-[LF]
+-      "--mean-width-goal",
+-[LF]
+-      "1/1000000000",
+-[LF]
+-      "--first-exp-degree",
+-[LF]
+-      "24",
+-[LF]
+-      "--maximum-exp-degree",
+-[LF]
+-      "128",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/100000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/1000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/10000"[LF]
++      "900"[LF]
+     ],
+ [LF]
+     "current_args": [[LF]
+@@ -1487,82 +1388,22 @@
+ [LF]
+       "{repo}",
+ [LF]
+-      "--report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first/report.json",
++      "--normal-report",
++[LF]
++      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-normal-root-and-sixjet-fees-v1/report.json",
+ [LF]
+       "--outdir",
+ [LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-normal-root-and-sixjet-fees-v1",
++      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1",
+ [LF]
+       "--seconds",
+ [LF]
+-      "900",
+-[LF]
+-      "--maximum-leaf-evaluations",
+-[LF]
+-      "1000000",
+-[LF]
+-      "--precision-bits",
+-[LF]
+-      "192",
+-[LF]
+-      "--panels",
+-[LF]
+-      "128",
+-[LF]
+-      "--rho-leaf-budget",
+-[LF]
+-      "8192",
+-[LF]
+-      "--inverse-steps",
+-[LF]
+-      "64",
+-[LF]
+-      "--inverse-width",
+-[LF]
+-      "1/1000000000000000000000000",
+-[LF]
+-      "--full-angle-cells",
+-[LF]
+-      "1024",
+-[LF]
+-      "--radial-depth",
+-[LF]
+-      "0",
+-[LF]
+-      "--mean-maximum-splits",
+-[LF]
+-      "8192",
+-[LF]
+-      "--mean-width-goal",
+-[LF]
+-      "1/1000000000",
+-[LF]
+-      "--first-exp-degree",
+-[LF]
+-      "24",
+-[LF]
+-      "--maximum-exp-degree",
+-[LF]
+-      "128",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/100000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/1000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/10000"[LF]
++      "900"[LF]
+     ],
+ [LF]
+-    "source_script_unchanged": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_complete_normal_root_and_sixjet_fees.py",
+-[LF]
+-    "original_scalar_selector_count": 36,
++    "source_script_unchanged": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_continuous_gram_curvature_support.py",
++[LF]
++    "original_scalar_selector_count": 48,
+ [LF]
+     "entire_selector_name_and_expression_maps_unchanged": true,
+ [LF]
+@@ -1772,15 +1613,15 @@
+ [LF]
+   "run20_complete_parameter_parent": {[LF]
+     "complete_parameter_parent_file": {[LF]
+-      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-first-R722-complete-normal32-full-circle-sixjet-fees-ready.json",
+-[LF]
+-      "bytes": 49322,
+-[LF]
+-      "sha256": "14e6ac6d8e95721a8fc1ddf983c7d3c67258f9daa41d01fefab955491d74d39a",
+-[LF]
+-      "git_blob_sha": "bae2aeb057b0d1c58d6520038a3467bb4b2548b9",
+-[LF]
+-      "role": "normal_ready"[LF]
++      "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bhalf-first-R722-complete-continuous-gram-curvature-support-ready.json",
++[LF]
++      "bytes": 48299,
++[LF]
++      "sha256": "d43d408cb4612a8998256e4e0d85085bb4041f0abf7e47dc89e5dd6b3e0874cc",
++[LF]
++      "git_blob_sha": "bab97b529ea6e68d19fbd92335bd7064ef283202",
++[LF]
++      "role": "geometry_ready"[LF]
+     },
+ [LF]
+     "original_current_metadata_preserved_under_exact_keys": {[LF]
+@@ -1793,23 +1634,16 @@
+ [LF]
+     "parent_all_argv_and_selectors_available_in_full_pinned_file": true,
+ [LF]
+-    "complete_parent_step_scope": "Complete accurate R722 posterior-mean and normal fees for the genuine producer-bound repaired meridian-batched field (10fa4e4e/8027ec35),
+- all 137 scientific source roles and all original 120 parent identities. Read the full real report,
+- complete fixed-target six-file input,
+- exact point/model/seed and every required/cached-angle immutable normal packet. Use the actual run19 seed definition (planned boundary measure 1/2 and profile delta 1/32) without inheriting an old root or accuracy result. Recompute complete accurate whole-angle mean integrals,
+- all active leaves and all three total-equation residuals; apply the separate R722 posterior convex-root attribution from every saved candidate word. Preserve the original R709 coarse condition as its actual true-or-false result,
+- never relabel it as proved. Continue the entire original R710 two-angle-jet and R711 twelve-piece profile mathematics. Retain every original literal angle and all 1024 closed full-circle cells,
+- all original 922 radial cells with every exact support/profile/control cut and the complete scalar tail,
+- all 32 stages,
+- all six controls and physical sixjets,
+- and every upstream/raw-lift term. Independently retain directed adjacent,
+- periodic and literal root association using the new explicit R722 uniqueness meaning. Existing stage_J words remain arbitrary rational preconditioner proposals. No working F/J/root or constructor call,
+- no progress-file candidate,
+- no lowered budget and no new scientific admission condition. Unresolved posterior or profile bounds remain unavailable; a successful cell never certifies the whole circle,
+- closed surface,
+- mixed-pair reach or working-word/parameter errors. Future report,
+- point,
+- packet and fee identities remain null. This is the complete parameter-only run19 successor for the independent b/S=1/2 initial field; the original run18 observations,
++    "complete_parent_step_scope": "Read only the complete source-bound repaired-family R722 normal-fee report and every original same-point stage/physical stream. Re-read original posterior source/theorem paths,
++ complete actual mean batches and all integral leaves,
++ and recompute the full R722 attribution and the retained true-or-false R709 condition. Check all 32-stage journals,
++ 1024 closed full-circle domains,
++ all literal associations and directed periodic branch glue under the explicit R722 uniqueness theorem. Preserve the entire original Gram operator,
++ second-form curvature,
++ candidate Fphi cross Fs support and R717 same-leaf three-dimensional norm mathematics,
++ every original radial cell/cut and complete scalar tail,
++ full physical sixjets and h/hp/hpp raw defects. New source identities do not replace any field or input bytes. The full upper cover/formal reflected-rotated-two-cap union remains distinct from the closed physical phase family; R650 mixed-pair reach and all eight beta plus radial evidence roles are still separate. No working or new accurate root/integrand evaluation. All unchanged original budgets,
++ partial/unproved obligations and final input/output byte rechecks remain. No unavailable scientific point or accuracy success is filled from progress or preparation. This is the complete parameter-only run19 successor for the independent b/S=1/2 initial field; the original run18 observations,
+  input returns and all older parameter/source records are retained only as history. Every current field and fee input must come from this new namespace; no prior seed/root/value/certificate or future actual identity is inherited.",
+ [LF]
+     "parent_and_current_runtime_source_sha256_maps_exactly_equal": true,
+@@ -1826,17 +1660,17 @@
+       {[LF]
+         "index": 3,
+ [LF]
+-        "before": "{work}/fixed-fejer-meridian-batched-bhalf-first/report.json",
+-[LF]
+-        "after": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first/report.json"[LF]
++        "before": "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-normal-root-and-sixjet-fees-v1/report.json",
++[LF]
++        "after": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json"[LF]
+       },
+ [LF]
+       {[LF]
+         "index": 5,
+ [LF]
+-        "before": "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-normal-root-and-sixjet-fees-v1",
+-[LF]
+-        "after": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1"[LF]
++        "before": "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1",
++[LF]
++        "after": "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1"[LF]
+       }[LF]
+     ],
+ [LF]
+@@ -1845,77 +1679,17 @@
+ [LF]
+       "{repo}",
+ [LF]
+-      "--report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first/report.json",
++      "--normal-report",
++[LF]
++      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-normal-root-and-sixjet-fees-v1/report.json",
+ [LF]
+       "--outdir",
+ [LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-normal-root-and-sixjet-fees-v1",
++      "{work}/fixed-fejer-meridian-batched-bhalf-first-R722-continuous-gram-curvature-support-v1",
+ [LF]
+       "--seconds",
+ [LF]
+-      "900",
+-[LF]
+-      "--maximum-leaf-evaluations",
+-[LF]
+-      "1000000",
+-[LF]
+-      "--precision-bits",
+-[LF]
+-      "192",
+-[LF]
+-      "--panels",
+-[LF]
+-      "128",
+-[LF]
+-      "--rho-leaf-budget",
+-[LF]
+-      "8192",
+-[LF]
+-      "--inverse-steps",
+-[LF]
+-      "64",
+-[LF]
+-      "--inverse-width",
+-[LF]
+-      "1/1000000000000000000000000",
+-[LF]
+-      "--full-angle-cells",
+-[LF]
+-      "1024",
+-[LF]
+-      "--radial-depth",
+-[LF]
+-      "0",
+-[LF]
+-      "--mean-maximum-splits",
+-[LF]
+-      "8192",
+-[LF]
+-      "--mean-width-goal",
+-[LF]
+-      "1/1000000000",
+-[LF]
+-      "--first-exp-degree",
+-[LF]
+-      "24",
+-[LF]
+-      "--maximum-exp-degree",
+-[LF]
+-      "128",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/100000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/1000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/10000"[LF]
++      "900"[LF]
+     ],
+ [LF]
+     "current_args": [[LF]
+@@ -1923,86 +1697,26 @@
+ [LF]
+       "{repo}",
+ [LF]
+-      "--report",
+-[LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first/report.json",
++      "--normal-report",
++[LF]
++      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json",
+ [LF]
+       "--outdir",
+ [LF]
+-      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1",
++      "{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1",
+ [LF]
+       "--seconds",
+ [LF]
+-      "900",
+-[LF]
+-      "--maximum-leaf-evaluations",
+-[LF]
+-      "1000000",
+-[LF]
+-      "--precision-bits",
+-[LF]
+-      "192",
+-[LF]
+-      "--panels",
+-[LF]
+-      "128",
+-[LF]
+-      "--rho-leaf-budget",
+-[LF]
+-      "8192",
+-[LF]
+-      "--inverse-steps",
+-[LF]
+-      "64",
+-[LF]
+-      "--inverse-width",
+-[LF]
+-      "1/1000000000000000000000000",
+-[LF]
+-      "--full-angle-cells",
+-[LF]
+-      "1024",
+-[LF]
+-      "--radial-depth",
+-[LF]
+-      "0",
+-[LF]
+-      "--mean-maximum-splits",
+-[LF]
+-      "8192",
+-[LF]
+-      "--mean-width-goal",
+-[LF]
+-      "1/1000000000",
+-[LF]
+-      "--first-exp-degree",
+-[LF]
+-      "24",
+-[LF]
+-      "--maximum-exp-degree",
+-[LF]
+-      "128",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/100000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/1000000",
+-[LF]
+-      "--root-radius",
+-[LF]
+-      "1/10000"[LF]
++      "900"[LF]
+     ],
+ [LF]
+-    "source_script_unchanged": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_complete_normal_root_and_sixjet_fees.py",
++    "source_script_unchanged": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_meridian_batched_producer_R722_continuous_gram_curvature_support.py",
+ [LF]
+     "parent_bundle_unchanged": "fixed-fejer-reference/reference.npz",
+ [LF]
+-    "original_scalar_selector_count": 36,
+-[LF]
+-    "current_scalar_selector_count": 36,
++    "original_scalar_selector_count": 48,
++[LF]
++    "current_scalar_selector_count": 48,
+ [LF]
+     "entire_selector_name_and_expression_maps_unchanged": true,
+ [LF]

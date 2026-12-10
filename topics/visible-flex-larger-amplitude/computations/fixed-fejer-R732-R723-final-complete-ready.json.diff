@@ -1,0 +1,263 @@
+--- fixed-fejer-R732-R723-packet-complete-ready.json
++++ fixed-fejer-R732-R723-final-complete-ready.json
+@@ -1,5 +1,5 @@
+ {[LF]
+-  "schema": "complete-R732-R723-packet-ready-v1",
++  "schema": "complete-R732-R723-final-ready-v1",
+ [LF]
+   "prepared_utc": "2026-11-28",
+ [LF]
+@@ -26,17 +26,17 @@
+   },
+ [LF]
+   "complete_original_ready": {[LF]
+-    "role": "whole original packet parameter ready",
+-[LF]
+-    "name": "fixed-fejer-meridian-batched-bfiveeighths-first-R723-compatible-same-field-phase-mesh-packet-ready.json",
+-[LF]
+-    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bfiveeighths-first-R723-compatible-same-field-phase-mesh-packet-ready.json",
+-[LF]
+-    "bytes": 27890,
+-[LF]
+-    "sha256": "5fb84176c8b1c3a6b97d88932164ec6a5539474e0d5861c275a30b5f8c7f8212",
+-[LF]
+-    "git_blob_sha": "9cdb5e824487a10a508e097588fb8e8a88d4c104"[LF]
++    "role": "whole original final parameter ready",
++[LF]
++    "name": "fixed-fejer-meridian-batched-bfiveeighths-first-R723-compatible-same-field-phase-mesh-final-ready.json",
++[LF]
++    "path": "topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-batched-bfiveeighths-first-R723-compatible-same-field-phase-mesh-final-ready.json",
++[LF]
++    "bytes": 27895,
++[LF]
++    "sha256": "5033551b02fb1e816f0b89a2c78a02c1f9b00217a12d127e03fe9d2948089c13",
++[LF]
++    "git_blob_sha": "77338564a8c4591ba0ffec5a96a6ea805be9d5dd"[LF]
+   },
+ [LF]
+   "whole_parent_preserves_all_nested_metadata_and_original_step_values": true,
+@@ -61,7 +61,7 @@
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/fixed_fejer_R732_R723_same_field_phase_meshes.py",
+ [LF]
+-      "id": "fixed-fejer-r732-R729-first-R732-packet-mesh-20261128",
++      "id": "fixed-fejer-r732-R729-first-R732-final-mesh-20261128",
+ [LF]
+       "args": [[LF]
+         "--repo",
+@@ -78,11 +78,11 @@
+ [LF]
+         "--point-source",
+ [LF]
+-        "packet",
++        "final",
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1",
++        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1",
+ [LF]
+         "--levels",
+ [LF]
+@@ -144,9 +144,9 @@
+       "original_parent_bundle": "fixed-fejer-reference/reference.npz",
+ [LF]
+       "outputs": [[LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/report.json",
+-[LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/scalar-summary.json"[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/report.json",
++[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/scalar-summary.json"[LF]
+       ],
+ [LF]
+       "original_summary_selector_maps": "see this steps array at the identical original output keys",
+@@ -159,7 +159,7 @@
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/read_fixed_fejer_R732_R723_same_field_phase_meshes.py",
+ [LF]
+-      "id": "fixed-fejer-r732-R729-first-R732-packet-mesh_read-20261128",
++      "id": "fixed-fejer-r732-R729-first-R732-final-mesh_read-20261128",
+ [LF]
+       "args": [[LF]
+         "--repo",
+@@ -168,17 +168,17 @@
+ [LF]
+         "--report",
+ [LF]
+-        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/report.json",
++        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/report.json",
+ [LF]
+         "--output",
+ [LF]
+-        "{work}/postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1-readout.json"[LF]
++        "{work}/postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1-readout.json"[LF]
+       ],
+ [LF]
+       "original_parent_bundle": "fixed-fejer-reference/reference.npz",
+ [LF]
+       "outputs": [[LF]
+-        "postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1-readout.json"[LF]
++        "postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1-readout.json"[LF]
+       ],
+ [LF]
+       "original_summary_selector_maps": "see this steps array at the identical original output keys",
+@@ -208,11 +208,11 @@
+ [LF]
+         "--point-source",
+ [LF]
+-        "packet",
++        "final",
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1",
++        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1",
+ [LF]
+         "--levels",
+ [LF]
+@@ -357,7 +357,7 @@
+ [LF]
+   "steps": [[LF]
+     {[LF]
+-      "id": "fixed-fejer-r732-R729-first-R732-packet-mesh-20261128",
++      "id": "fixed-fejer-r732-R729-first-R732-final-mesh-20261128",
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/build_and_launch_R732_closed_moment_mesh_actions.py",
+ [LF]
+@@ -380,7 +380,7 @@
+ [LF]
+         "--build-record",
+ [LF]
+-        "{work}/postprocess/fixed-fejer-r732-R729-first-R732-packet-mesh-source-build.json",
++        "{work}/postprocess/fixed-fejer-r732-R729-first-R732-final-mesh-source-build.json",
+ [LF]
+         "--",
+ [LF]
+@@ -398,11 +398,11 @@
+ [LF]
+         "--point-source",
+ [LF]
+-        "packet",
++        "final",
+ [LF]
+         "--outdir",
+ [LF]
+-        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1",
++        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1",
+ [LF]
+         "--levels",
+ [LF]
+@@ -462,15 +462,15 @@
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/report.json",
+-[LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/scalar-summary.json",
+-[LF]
+-        "postprocess/fixed-fejer-r732-R729-first-R732-packet-mesh-source-build.json"[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/report.json",
++[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/scalar-summary.json",
++[LF]
++        "postprocess/fixed-fejer-r732-R729-first-R732-final-mesh-source-build.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/scalar-summary.json": {[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/scalar-summary.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "complete": "complete",
+@@ -598,7 +598,7 @@
+           "optional_R723_old_eight_role_claimed": "optional_R723_old_eight_role_claimed"[LF]
+         },
+ [LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/report.json": {[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/report.json": {[LF]
+           "preview0_path": "previews.0.file.path",
+ [LF]
+           "preview0_bytes": "previews.0.file.bytes",
+@@ -710,7 +710,7 @@
+           "last_time_port_projection": "time_refinement.1.maximum_port_projection_over_all_actually_tested_times"[LF]
+         },
+ [LF]
+-        "postprocess/fixed-fejer-r732-R729-first-R732-packet-mesh-source-build.json": {[LF]
++        "postprocess/fixed-fejer-r732-R729-first-R732-final-mesh-source-build.json": {[LF]
+           "complete": "complete",
+ [LF]
+           "phase": "phase",
+@@ -788,7 +788,7 @@
+       "retain_complete_same_field_raw_inputs_and_outputs_on_runner": true,
+ [LF]
+       "progress_summary": {[LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/scalar-summary.json": {[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/scalar-summary.json": {[LF]
+           "status": "status",
+ [LF]
+           "point": "actual_full_point_sha256",
+@@ -800,7 +800,7 @@
+           "error": "actual_error"[LF]
+         },
+ [LF]
+-        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/field-reconstruction/actual-normal-evaluation-progress.json": {[LF]
++        "fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/field-reconstruction/actual-normal-evaluation-progress.json": {[LF]
+           "phase": "phase",
+ [LF]
+           "at": "recorded_at_utc",
+@@ -891,7 +891,7 @@
+     },
+ [LF]
+     {[LF]
+-      "id": "fixed-fejer-r732-R729-first-R732-packet-mesh_read-20261128",
++      "id": "fixed-fejer-r732-R729-first-R732-final-mesh_read-20261128",
+ [LF]
+       "script": "topics/visible-flex-larger-amplitude/scripts/resume_20261126/build_and_launch_R732_closed_moment_mesh_actions.py",
+ [LF]
+@@ -910,7 +910,7 @@
+ [LF]
+         "--build-record",
+ [LF]
+-        "{work}/postprocess/fixed-fejer-r732-R729-first-R732-packet-mesh_read-source-build.json",
++        "{work}/postprocess/fixed-fejer-r732-R729-first-R732-final-mesh_read-source-build.json",
+ [LF]
+         "--",
+ [LF]
+@@ -920,21 +920,21 @@
+ [LF]
+         "--report",
+ [LF]
+-        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1/report.json",
++        "{work}/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1/report.json",
+ [LF]
+         "--output",
+ [LF]
+-        "{work}/postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1-readout.json"[LF]
++        "{work}/postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1-readout.json"[LF]
+       ],
+ [LF]
+       "outputs": [[LF]
+-        "postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1-readout.json",
+-[LF]
+-        "postprocess/fixed-fejer-r732-R729-first-R732-packet-mesh_read-source-build.json"[LF]
++        "postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1-readout.json",
++[LF]
++        "postprocess/fixed-fejer-r732-R729-first-R732-final-mesh_read-source-build.json"[LF]
+       ],
+ [LF]
+       "summary": {[LF]
+-        "postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-packet-v1-readout.json": {[LF]
++        "postprocess/fixed-fejer-r732-R729-first-R723-same-field-phase-mesh-final-v1-readout.json": {[LF]
+           "schema": "schema",
+ [LF]
+           "complete": "complete",
+@@ -1068,7 +1068,7 @@
+           "optional_R723_old_eight_role_claimed": "optional_R723_old_eight_role_claimed"[LF]
+         },
+ [LF]
+-        "postprocess/fixed-fejer-r732-R729-first-R732-packet-mesh_read-source-build.json": {[LF]
++        "postprocess/fixed-fejer-r732-R729-first-R732-final-mesh_read-source-build.json": {[LF]
+           "complete": "complete",
+ [LF]
+           "phase": "phase",
