@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1761（The cyclotomic filtration of the minimum orbit index and every cyclic capitulation factor）**。无维数限制给出所有浅层最小轨道指数的截断部分和公式和达到最大限制核的每个循环因子。[完整证明](results/R1761-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md)。
+
 - **R1760（The quadratic marked orbit at an arbitrary admissible split conductor and its simultaneous rational divisors）**。先固定分裂导子的整条单侧轨道，所有原主部无限的准许研究素数幂同时整除其二、三阶矩及各共轭。[完整证明](results/R1760-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md)。
 
 - **R1759（The exact second moment of the marked central values at every slope and the whole usual primary）**。两类研究素数的真实标记中心值在适配导子全部斜率上给出精确二阶矩理想及首个非零阶，分别读出原总长和可除余秩。[完整证明](results/R1759-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md)。

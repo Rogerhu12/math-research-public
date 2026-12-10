@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e09c18b1116ee1dac9e2951962e490b69d572fe1
+最近读过的提交：2cb98b594e3535ca3275982e01007eaf7b4069d7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -33,6 +33,6 @@
 
 ## 新增数学结论
 
-### R1760：The quadratic marked orbit at an arbitrary admissible split conductor and its simultaneous rational divisors
+### R1761：The cyclotomic filtration of the minimum orbit index and every cyclic capitulation factor
 
-先固定分裂导子的整条单侧轨道，所有原主部无限的准许研究素数幂同时整除其二、三阶矩及各共轭。[完整证明](results/R1760-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md)。
+无维数限制给出所有浅层最小轨道指数的截断部分和公式和达到最大限制核的每个循环因子。[完整证明](results/R1761-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md)。
