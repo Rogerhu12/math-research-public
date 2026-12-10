@@ -42,14 +42,18 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-thirty-ninth-supplement-a-simultaneous-lower-bound-on-the-auxiliary-prime-or-on-the-size-of-its-power.md)：保持 R335 同一射线、数量和对数块，对每个额外奇赋值惰素数另得 ℓ≫p^(1+α) 或 ℓ^e≥exp(c log²p)。核 Montgomery–Vaughan Th2。未得矛盾。
 
+## R340：忠实总长与所有精度的一对系数
+
+[全证](results/R57-three-hundred-fortieth-supplement-faithful-inert-lengths-and-one-simultaneous-direction-for-every-order-of-both-curves.md)：惰位忠实类群总长给 2L≤(1+o(1))φ(p²−1)。同一对 F_{p⁴} 系数读两曲全部 G₀、G₁ 的比例≥7/9−o(1)，F_{p⁶} 读所有 i 的比例≥161/162−o(1)。单辅助素数的条件比例≥25/36−o(1)；共同子列均趋1。global_review 提议改进。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: eb9035867b8136e14592929563d6db4329fe4676
-- native_public_pull_observed_utc: 2026-12-10 10:17:59 UTC
+- native_public_read_commit: a2cd1b80b7e51ee877e1295e2dd02a545de69b92
+- native_public_pull_observed_utc: 2026-12-10 10:29:43 UTC
 - api_public_read_commit: b5ae446eb7a4fa1849d3080fc1c2c4bc2acf33d3
 - api_public_read_observed_utc: 2026-12-10 10:03:20 UTC (not a literal pull)
 
@@ -57,3 +61,5 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 2026-12-10 10:04:15 UTC 公库恢复实际pull e37fde531bcdc3c4924527535ce5fae9c5ca6e73 双规则同。
 
 2026-12-10 10:14:54 UTC 公库恢复实际pull 73703e344f926aaf746a6bb3ff9bd745ca21e561 双规则同。R336 离线时 GitHub API 限流未写入，已恢复原生。
+
+2026-12-10 10:29:43 UTC 公库恢复实际pull a2cd1b80b7e51ee877e1295e2dd02a545de69b92 双规则同。原生恢复，#85 API 限流期间待补回执，原生每项已推。

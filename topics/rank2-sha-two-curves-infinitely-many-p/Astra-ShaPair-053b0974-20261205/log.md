@@ -337,3 +337,6 @@ A residual choice suffices at every Gauss radius; one split prime recovers both 
 
 ### R339 — 同步筛掉 p−1 的小奇因子
 Sieve the odd part of p−1 as well, removing a possible exceptional conductor prime by Brun–Titchmarsh.
+
+### R340 — 忠实总长与所有精度的一对系数
+Tame length at inert primes, and one simultaneous pair of coefficients for all valuations of both curves at all radii.

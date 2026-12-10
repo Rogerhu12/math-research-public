@@ -388,3 +388,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.338.** [One residual class for every radius](results/R57-three-hundred-thirty-eighth-supplement-one-residual-frobenius-condition-for-the-whole-newton-profile.md). A residual choice suffices at every Gauss radius; one split prime recovers both actual rank-two Stark profiles throughout an arbitrary finite window.
 
 - **R57.339.** [Large inert prime or superpolynomial prime power](results/R57-three-hundred-thirty-ninth-supplement-a-simultaneous-lower-bound-on-the-auxiliary-prime-or-on-the-size-of-its-power.md). Sieve the odd part of p−1 as well, removing a possible exceptional conductor prime by Brun–Titchmarsh.
+
+- **R57.340.** [Faithful inert lengths and one direction for all radii](results/R57-three-hundred-fortieth-supplement-faithful-inert-lengths-and-one-simultaneous-direction-for-every-order-of-both-curves.md). Tame length at inert primes, and one simultaneous pair of coefficients for all valuations of both curves at all radii.

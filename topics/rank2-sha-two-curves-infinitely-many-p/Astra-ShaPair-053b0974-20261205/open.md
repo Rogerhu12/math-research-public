@@ -46,3 +46,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R339: 同步筛掉 p−1 的小奇因子
 需要对标记范数的外因子作独立上控。 [R339](results/R57-three-hundred-thirty-ninth-supplement-a-simultaneous-lower-bound-on-the-auxiliary-prime-or-on-the-size-of-its-power.md).
+
+### R340: 忠实总长与所有精度的一对系数
+这些是辅助方向或辅助素数的计数；需在研究素数上界定斜率。 [R340](results/R57-three-hundred-fortieth-supplement-faithful-inert-lengths-and-one-simultaneous-direction-for-every-order-of-both-curves.md).
