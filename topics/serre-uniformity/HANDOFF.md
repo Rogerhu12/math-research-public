@@ -25,3 +25,15 @@
 本次实际同步：原生 actual git pull --rebase：公2026-12-10T05:04:03.655068+00:00已读dd7f676fc1f277e553669071295339e12cb86b3e，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：a_single_field_probe_and_an_absolute_trace_criterion_in_every_noncubic_class
+
+**R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class**（已证明）：[完整证明](results/R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class.md)。任意非立方 a 的 F=Q(∛a)，把所有正范数平方且在2/3外估价偶的有限平方类 H 同时加入实根，再用复共轭 Chebotarev 选一个 r(F)≡23 mod24 杀掉 H。所有实际标记主理想、q/r均正及∏π_q符号负的原点统一有 p≤max(37,2√r)，与V的数目/大小、原分母/K无关；小p仅有限例外支撑。每条已实现 W 圆锥都有同一 r 的迹1余盘，真实点在该盘全 p>37 满像；窄射线+互反给任奇数个任大活动素、两对偶立方类真S4实例。固定r0=23还给所有23∤a的指定W整圆锥绝对37判据。余盘中的新点不替代未满足判据的任意原点，未计全局完成。
+
+根全文核对：H含类群2扭并有正实代表；全域复共轭实际兼容cyclotomic与全部平方根；q|a总歧的偶估价不漏；trace1的两局部平方符号同时为负故每条已实现圆锥可弱逼近。Waterhouse1969 Th4.1(1)已开读，任意类群的射线主素与Hilbert单处互反逐项支付；不以点密度或近似替换原点量词。
+
+本次实际同步：原生 actual git pull --rebase：公2026-12-10T05:40:30.233849+00:00已读bfd47ddb8b1a61a5590c33d746224d6407c895e9，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T05:41:51.121565+00:00 完成；已读 origin/main=6ad2322ecd5ddb3a23501eb5b89fc72b519b1f28，根与本课题 README blob 核对无变。
