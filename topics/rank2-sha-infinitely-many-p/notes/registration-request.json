@@ -3,32 +3,53 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1786,
-      "source": "notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md",
-      "result": "results/R1786-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md",
-      "title": "Two explicit cusp loops splitting the integral marked period at all large study primes",
-      "summary": "原 CM 乘积在两个实际尖点环上给固定数域的整截面，有限个素数外原周期映射两个坐标均满。非零常数由一条固定 Hecke 值给出。"
+      "number": 1790,
+      "source": "notes/2026-12-10-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md",
+      "result": "results/R1790-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md",
+      "title": "A wild degree-p trace at moving discriminant minus p and the cubic local test for the entire usual primary",
+      "summary": "让研究素数在辅助二次域分歧，取环类导子中的野次数 p 商，一条真实反号迹在剩余 Selmer 维至少三时必须通过三阶局部检验。"
     },
     {
-      "number": 1787,
-      "source": "notes/2026-12-10-the-exact-quadratic-common-denominator-of-the-cyclotomic-inverse-in-the-original-neron-jet.md",
-      "result": "results/R1787-the-exact-quadratic-common-denominator-of-the-cyclotomic-inverse-in-the-original-neron-jet.md",
-      "title": "The exact quadratic common denominator of the cyclotomic inverse in the original Néron jet",
-      "summary": "原六角系数除有限项外全部非零，整条 Néron 展开的圆分逆差分在变化数域中的归一公共分母有精确二次主项。"
+      "number": 1791,
+      "source": "notes/2026-12-10-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md",
+      "result": "results/R1791-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md",
+      "title": "The three horizontal coefficients of the ramified Heegner trace and every mixed tame slope",
+      "summary": "用水平射影参数输送前三阶系数，在野方向中加驯斜率，精确分出常数、一次和二次矩的必要消失。"
     },
     {
-      "number": 1788,
-      "source": "notes/2026-12-10-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md",
-      "result": "results/R1788-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md",
-      "title": "A fixed Hankel sequence and the indispensable corner at infinity in the original inert test",
-      "summary": "一级惯性配对缩为固定 Hankel 阵的单列替换，分母行列式为端角系数乘有限极点的 Vandermonde 平方。漏掉无穷远点会自动降秩。"
+      "number": 1792,
+      "source": "notes/2026-12-10-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md",
+      "result": "results/R1792-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md",
+      "title": "A rational supersingular fiber and the exact class logarithm of every descending line in the wild test",
+      "summary": "负 p 的二次混矩只用有理二挠齐全的超奇异源和有限域同源。理想类数次幂给每个起点的离散对数修正，Hasse 导数给统一切向量。"
     },
     {
-      "number": 1789,
-      "source": "notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md",
-      "result": "results/R1789-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md",
-      "title": "The marked column from one fixed two-variable array at the actual prime index",
-      "summary": "固定双变量系数表在素数下标处给整个原替换列。只用各旧尖点至四分之一次幂的系数，原行列式的一重素因子自动出现，待排除额外的一重。"
+      "number": 1793,
+      "source": "notes/2026-12-10-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md",
+      "result": "results/R1793-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md",
+      "title": "Nonzero lines over every source and exact horizontal sums in the rational wild test",
+      "summary": "每个有理源上除 O(q/p+√q) 条线外原读数全部非零，惯性辅助素数处沿纤维求和是旧向量的可逆线性变换。仍须在完整标记后排除抵消。"
+    },
+    {
+      "number": 1794,
+      "source": "notes/2026-12-10-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md",
+      "result": "results/R1794-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md",
+      "title": "The second wild local obstruction in degree p plus two and its trace formula",
+      "summary": "反号局部迹零格模两次差分由三次与 p+2 次系数共同检测，两坐标之差等于一枚局部迹的归一值。"
+    },
+    {
+      "number": 1795,
+      "source": "notes/2026-12-10-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md",
+      "result": "results/R1795-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md",
+      "title": "Finite-field and Hasse–Cartier extraction of the second wild coordinate with every class weight",
+      "summary": "用有限域剩余盘和 Hasse–Cartier 公式读出第二野坐标，保留每条类权和有极点项的换参修正。"
+    },
+    {
+      "number": 1796,
+      "source": "notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md",
+      "result": "results/R1796-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md",
+      "title": "One de Rham line controls the entire ramified jet and all three mixed divisibilities",
+      "summary": "一个互补 de Rham 直线即确定所有旧盘直到 2p−1 阶的输送。用同一微分的六维商同时检验所有驯斜率的两枚局部障碍。"
     }
   ]
 }
