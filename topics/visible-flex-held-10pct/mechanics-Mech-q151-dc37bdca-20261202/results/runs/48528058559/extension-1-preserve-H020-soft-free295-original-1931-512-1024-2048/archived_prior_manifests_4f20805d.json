@@ -1,0 +1,8 @@
+{
+  "source_commit": "e5e8657eff1b18876a549a38782dbb67bf57915a",
+  "retained_current_manifest": "results/runs/48528058559/extension-1-preserve-H020-soft-free295-original-1931-512-1024-2048/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1989,
+  "tracked_directory_before_bytes": 199060378,
+  "registry_sha256": "41cdefaba77d011e1ca778432b34bdef07e12947634f6e7510e44d5b5384305d"
+}
