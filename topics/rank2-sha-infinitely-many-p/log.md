@@ -211,3 +211,5 @@
 2026-12-10 08:03:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：The true modular-unit Hecke quotient and simultaneous seven-isogeny action on the Kato symbol。opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W_n)，全好ℓ作用ℓ+Θ_n(ℓ)。181平滑下七处全部八个同核的双标记轴常数逐项抵消，原Kato差真T₇值为350倍，(T₇−14)/336不改原值。匹配的Eisenstein为E_{2,Θ,1}，与临界CM的可配中心det twist仍模p分离。该循环源的cup像在原H²是否生成至有限指数仍未付。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:19:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Global theta sections for all the torsion translated weights of the original ratio。同一个p²ʰ标记轨给出实际代数截面Cχ,Vχ；所有p+1整倍权的Vχ水平jet非零，二者之比严格等于F_p(χ(g)gⁿ−1)。远处分裂迹保留两个不同旧特征和共同χ逆因子。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:19:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：Algebraic independence of all the physical torsion translates and nonzero restriction to every disk。任一充分大惰性p，全部不同p幂扭转F_p(ξX−1)在C_p(X,log X)上代数独立。连通迹剥去一个有向Euler因子；同射线类无穷个辅助素数在同一代数权重点给出有互异极点的切向量。每一筒原测度非零；固定筒在充分深扭转非零，尚无一致深度或原中心导数结论。完整源稿已逐字收录正式证明。

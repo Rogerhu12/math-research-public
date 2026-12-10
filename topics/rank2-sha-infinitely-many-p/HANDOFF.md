@@ -29,3 +29,9 @@ opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W
 实际同步：2026-12-10 08:19:03 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cd2d298597d1b21fcdd65b69a45b1facaf235abb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 08:19:07 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b420e2add271057428b6af16ac03274e87132d46**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1581补证：Algebraic independence of all the physical torsion translates and nonzero restriction to every disk
+
+任一充分大惰性p，全部不同p幂扭转F_p(ξX−1)在C_p(X,log X)上代数独立。连通迹剥去一个有向Euler因子；同射线类无穷个辅助素数在同一代数权重点给出有互异极点的切向量。每一筒原测度非零；固定筒在充分深扭转非零，尚无一致深度或原中心导数结论。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
+
+实际同步：2026-12-10 08:19:15 UTC，Actions run 48503427351 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5a83119acfc1c4f94f3740d1d8eafec69231517**；相对前次已读提交，根 README 与本课题 README diff 均为空。
