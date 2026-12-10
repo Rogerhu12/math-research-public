@@ -17,3 +17,17 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T05:44:43.231433+00:00 完成；已读 origin/main=605e4eb17f845eaa35c7a9ae664498a581bdf906，根与本课题 README blob 核对无变。
+
+## 本次完成：the_detected_131_hecke_weights_miss_the_positive_sign_rankin_factors
+
+**2026-12-10-why-the-three-detected-131-weights-miss-the-positive-sign-rankin-factors**（已证明）：[完整证明](notes/2026-12-10-why-the-three-detected-131-weights-miss-the-positive-sign-rankin-factors.md)。已核失败路线：131的三实际权j=−20,−6650,−800共有square-prime Hecke特征q^{−10}+q^{11}；由实际归一化自伴对应和同点Tate配对得某个承载原有理点的同余Hecke块。其残余惯性比ω^{±21}，Savitt corrected Cor6.15经实际不可裂格给supercuspidal i=22/110，norm-one类型阶6；原upper-cubic旋转角色在同群的阶仅11/22/33/66，局部匹配失败，所检测特征的块为负根数。R166的阶44正号商不能消费这个见证；不声称原点所有其它正号投影都零，不计任何新原p覆盖。
+
+根全文核对Tate cusp的正反scalar、归一化T_{q,u}自伴、实际有理点的3倍关系、从平方Frobenius到全局共同二次扭、不可裂格的End标量及两niveau-one退化端点。Savitt原文Cor6.15(2)/Remark6.17、R166 §§3–7完整局部环面和根数论证已读；仅限制配对所检测的Hecke constituent，严格标为失败路线。原131计算表不重跑、不加覆盖。
+
+本次实际同步：run48414366706/job148932357409 actual git pull --rebase：公2026-12-10T05:47:36Z已读53c559a5419df0f91b9e48a2892d701db231f56c，私2026-12-10T05:47:45Z已读568d948098edf09c29c791fdf556d3e09c720c99；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 正在继续的原点输入
+
+全局代理正在证明固定二分割符号/有限旋转域上全部实际有理参数的任意 X^ε 计数，草稿 blob e8048580a9097a7a0ec0cf3b67673acfab517f5c 待根全文复核。高度代理的原41 Brandt 模3消费者草稿374d757cb86f7fe6bf9a3e9a7d2b3b44afea3280正在扩充一般p混合导子；41手算矩阵已根核，整套尚待根审后发布。辅助代理在五CM原binary-cubic分支核显式S范数高度与稀疏素支单素下界，尚未当作结论。原非立方类trace3精确V稿9343647149b1912ec28c6de76e2d1d36013ec6ba已根全文核，待独立发布；其中cube和n=0仅记录Lemos旧覆盖。每条新增结论均须原量词付清后再计数。

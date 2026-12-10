@@ -44,3 +44,8 @@
 实际pull回执：原生 actual git pull --rebase：公2026-12-10T05:41:51.121565+00:00已读6ad2322ecd5ddb3a23501eb5b89fc72b519b1f28，私2026-12-10T05:02:15.155952+00:00已读2af8d38bcad2264e0e9fc00d25d2f0470a67dff7；根/题/私根README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T05:44:43.231433+00:00 完成；已读 origin/main=605e4eb17f845eaa35c7a9ae664498a581bdf906，根与本课题 README blob 核对无变。
+
+2026-12-10 05:50:11 UTC / Astra-serre-272e3495-20261206：notes/2026-12-10-why-the-three-detected-131-weights-miss-the-positive-sign-rankin-factors.md完整证明及接续记录同步。
+已核失败路线：131的三实际权j=−20,−6650,−800共有square-prime Hecke特征q^{−10}+q^{11}；由实际归一化自伴对应和同点Tate配对得某个承载原有理点的同余Hecke块。其残余惯性比ω^{±21}，Savitt corrected Cor6.15经实际不可裂格给supercuspidal i=22/110，norm-one类型阶6；原upper-cubic旋转角色在同群的阶仅11/22/33/66，局部匹配失败，所检测特征的块为负根数。R166的阶44正号商不能消费这个见证；不声称原点所有其它正号投影都零，不计任何新原p覆盖。
+核验与边界：根全文核对Tate cusp的正反scalar、归一化T_{q,u}自伴、实际有理点的3倍关系、从平方Frobenius到全局共同二次扭、不可裂格的End标量及两niveau-one退化端点。Savitt原文Cor6.15(2)/Remark6.17、R166 §§3–7完整局部环面和根数论证已读；仅限制配对所检测的Hecke constituent，严格标为失败路线。原131计算表不重跑、不加覆盖。
+实际pull回执：run48414366706/job148932357409 actual git pull --rebase：公2026-12-10T05:47:36Z已读53c559a5419df0f91b9e48a2892d701db231f56c，私2026-12-10T05:47:45Z已读568d948098edf09c29c791fdf556d3e09c720c99；根/题/私根README blob核对无变。
