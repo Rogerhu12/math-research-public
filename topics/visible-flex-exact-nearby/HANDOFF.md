@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T11:34:11.935726+00:00。未完成，继续闭题。**
-[截至045a2b1的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/045a2b19e5ae767bf42bac2b320c9a62d31cf715/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至5274f5c的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/5274f5c23cd13a640f03e4ff42d45d722518eb8c/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -46,4 +46,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 较小十二组的两物理向](results/R634-both-physical-directions-on-the-smaller-twelve-group-complement.md)：第一组680接四组20，同时在37380迹档；正反臂行列式<−7.6733，余37381。
 
-API rule/tree check 2026-12-10 11:37:48 UTC @045a2b19e5ae767bf42bac2b320c9a62d31cf715; not a native pull.
+- **已证明** [R634 全355起同向传播](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：任意角掩码、所有自身反馈，原真同向逆<12.978105；转真完整射击还须同号差的负部<.145933439或等价全逆。
+
+API rule/tree check 2026-12-10 11:39:55 UTC @338fe03503c63ea64970e85cc757081540518b46; not a native pull.

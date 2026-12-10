@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[统一同向门](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：355起任意真同向子投影有号实部>.145933439，非全波。须在同一原单位上估计反向、波形、余史与两帽总差的有号负部，或直接闭下述余系。低355物理/光学投影并不相同。
+
 [同一小档再去两物理方向](results/R634-both-physical-directions-on-the-smaller-twelve-group-complement.md)：第一组680、继四组20联合，完整物理行列式<−7.6733；今余**37381=37380迹+3控−2物理方向**。未证该余阵自身及全移动逆。
 
 [真十二组](results/R634-twelve-angular-groups-with-both-true-polar-reactions.md)：全余**37383=37380迹+3控**；另版余37548，前五联合逆压缩≤1/548。两版须分用，未证余阵自身逆。
