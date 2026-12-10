@@ -168,7 +168,10 @@ def main():
              endpoint_bounds=cert,physical_selection=chosen,curvature_and_directed_secants={str(k):v.tolist() for k,v in geometry.items()})
     np.savez_compressed(o/'compact_bent_cylinder_world_and_its_one_per_gain_time_independent_material_tensor.npz',
                         raw_coefficients=coeff,coefficients=ticks,denominator=SCALE,radius=EL,centers=np.stack([z.center for z in patches]),
-                        parent=digest(K),base_reference=ref.sha,held_time=alltime,held_material=q,period_time=times,periods=np.array(HH),target_periods=np.array(refH))
+                        parent=digest(K),base_reference=ref.sha,rotation_times=patches[0].curve.t,integer_rotation_quaternions=np.stack([p.curve.q for p in patches]),
+                        integer_base_quaternions=np.stack([p.base_ticks for p in patches]),integer_material_axes=np.stack([p.axis_ticks for p in patches]),
+                        material_orientation=[p.axis_sign for p in patches],quaternion_denominator=2**40,
+                        held_time=alltime,held_material=q,period_time=times,periods=np.array(HH),target_periods=np.array(refH))
     report(o,'full_world_shape_and_tensor_window_for_rotating_integrable_material_cylinders_on_the_registered_torus.json',rec)
     print('independent torus geometry and actual finite step',geometry,chosen,flush=True)
 

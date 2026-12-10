@@ -1,6 +1,6 @@
 """Integrable local world deformations with identical material Gram increments at every phase."""
 import numpy as np
-from scipy.spatial.transform import Rotation, Slerp
+from scipy.spatial.transform import Rotation
 from scipy.special import hyp1f1
 from selected_embedded_reference import Basis, SH, DEN, mix, time_row, layer, ordered_shear, rational_jets
 
@@ -42,6 +42,27 @@ def window(x,ell):
     for k,(i,j) in enumerate(IJ,3):z[:,k]=48*r*r*x[:,i]*x[:,j]/ell**4-8*(i==j)*r**3/ell**2
     return z
 
+QT=2**40
+
+def quaternion_matrix(q):
+    v=np.asarray(q,dtype=float)/QT
+    x,y,z,w=v;K=np.array([[0.,-z,y],[z,0.,-x],[-y,x,0.]])
+    return np.eye(3)+2*(w*K+K@K)/(v@v)
+
+class RotationTable:
+    """One continuous rational rotation per segment, defined by signed integer quaternions."""
+    def __init__(self,times,matrices):
+        self.t=np.asarray(times)
+        self.q=np.rint(Rotation.from_matrix(matrices).as_quat()*QT).astype(np.int64)
+        for i in range(1,len(self.q)):
+            if sum(int(x)*int(y) for x,y in zip(self.q[i-1],self.q[i]))<0:self.q[i]*=-1
+        if any(sum(int(x)**2 for x in row)<QT*QT*99//100 for row in self.q):
+            raise ArithmeticError('a quantized rotation had small norm')
+    def at(self,t):
+        j=int(np.clip(np.searchsorted(self.t,t,side='right')-1,0,len(self.t)-2))
+        a=(t-self.t[j])/(self.t[j+1]-self.t[j])
+        return quaternion_matrix((1-a)*self.q[j]+a*self.q[j+1])
+
 class BentPatch:
     # Four planar coefficients of w0+w1*phi/ell, and five axial linear/quadratic coefficients.
     count=9
@@ -51,9 +72,14 @@ class BentPatch:
         self.center=np.asarray(center);self.ell=ell
         U,s,V=np.linalg.svd(increments[0],full_matrices=False)
         if s[1]<=1e-10:raise ValueError('initial rank is less than two')
-        self.v=U.T;u1,u2=V;S=np.column_stack((u1,np.cross(u2,u1),u2))
+        self.axis_ticks=np.rint(QT*U[:,0]).astype(np.int64)
+        self.axis_sign=int(np.sign(np.linalg.det(U)))
+        v=self.axis_ticks.astype(float);v/=np.linalg.norm(v)
+        self.v=np.stack((v,self.axis_sign*np.array([-v[1],v[0]])))
+        u1,u2=V;S=np.column_stack((u1,np.cross(u2,u1),u2))
         if abs(np.linalg.det(S)-1)>1e-8:raise ArithmeticError('world orientation')
-        self.S=S;self.curve=Slerp(times,Rotation.from_matrix(rotations));self.numerator=np.array([s[0],0.,0.,0.,0.,s[1],0.,0.,0.])
+        self.base_ticks=np.rint(QT*Rotation.from_matrix(S).as_quat()).astype(np.int64)
+        self.S=quaternion_matrix(self.base_ticks);self.curve=RotationTable(times,rotations);self.numerator=np.array([s[0],0.,0.,0.,0.,s[1],0.,0.,0.])
         self.points=np.asarray(times);self.source_error=float(np.max(np.abs(increments[0]@rotations.transpose(0,2,1)-increments)))
     def local(self,q):
         x=(q-self.center+.5)%1.-.5;ids=np.flatnonzero(np.sum(x*x,axis=1)<self.ell**2)
@@ -63,7 +89,7 @@ class BentPatch:
                     compose(cut,compose(a,b))/self.ell,compose(cut,compose(b,b))/self.ell],axis=-1)
         return ids,p,h
     def design(self,t,local):
-        ids,p,h=local;S=self.curve(float(t)).as_matrix()@self.S
+        ids,p,h=local;S=self.curve.at(float(t))@self.S
         # The spatial angle is nonconstant at every positive phase.
         omega=(1.25*t+.3*np.sin(np.pi*t))/self.ell
         x=p[:,0];theta=1j*omega*x;O=np.exp(theta)
