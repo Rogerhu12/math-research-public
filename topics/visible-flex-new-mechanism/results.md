@@ -522,3 +522,5 @@
 - [真实横截抛物口的全闭径规与严格厚旋转参照](results/R940-the-actual-chiral-parabolic-port-has-a-complete-radial-metric-with-a-positive-disk-and-a-certified-thick-rotational-reference.md)。
 
 - [一个五维凸集和光锥边界价全部空间 Möbius 变换](results/R940-the-entire-relative-gram-and-both-normal-ball-conditions-for-a-spatial-mobius-image-share-one-five-dimensional-linear-feasible-set.md)。固定真实曲面与材图时，新全三Gram、两号法球和任相似尺度同时化为线性不等式，物理变换再取一个精确二次等式。
+
+- [真抛物长轴双弦与新完整正帽参照](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)。

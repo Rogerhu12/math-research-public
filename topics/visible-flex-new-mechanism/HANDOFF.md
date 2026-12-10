@@ -35,6 +35,8 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
+[旧正帽弦门与新完整长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)：真抛物圈半弦>1.354601、端切要求L>1.509239；首正g全族误>.02292727。新半段曲率5/4的实际闭对象整类L>1.600236、参照D<2.575476、reach≥.284，非圆正帽全边仍未成。
+
 [单位置整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)的12288×96共1179648矩形全过，共同径g相对误≤4.398468e−7（48435309257）。新芯重接既得14步385系数，整帽独网Gram .750964、焦1.54469/1.56184，未成整管。 [自由腰横截抛物出口](results/R940-the-open-chiral-shoulder-reaches-a-transverse-parabolic-port-with-a-single-scalar-matching-condition-for-the-positive-disk.md)全带焦/支撑过；真正帽全盘Dirichlet解的整Neumann配对仍欠。原短肩179/171另见先前全H。
 
 ## C exact jet extension

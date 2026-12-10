@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[旧正帽弦门与新完整长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)：真抛物圈半弦>1.354601、端切要求L>1.509239；首正g全族误>.02292727。新半段曲率5/4的实际闭对象整类L>1.600236、参照D<2.575476、reach≥.284，非圆正帽全边仍未成。
+
 [同一横截抛物口的闭径规](results/R940-the-actual-chiral-parabolic-port-has-a-complete-radial-metric-with-a-positive-disk-and-a-certified-thick-rotational-reference.md)现有全正曲率补盘和旋转厚参照，整个D<2.697676、reach≥.284；真实非圆帽仍须在完整盘满足边Neumann。
 
 [单位置整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)的12288×96共1179648矩形全过，共同径g相对误≤4.398468e−7（48435309257）。新芯重接既得14步385系数，整帽独网Gram .750964、焦1.54469/1.56184，未成整管。
