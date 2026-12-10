@@ -1,0 +1,12 @@
+# Actual waist, both shoulder cells and the signed disk in one system
+
+Run 48609041733. [Joint physical solve](../scripts/r940_differentiate_the_two_developed_bands_and_the_whole_physical_disk_in_the_same_step.py) and [parameters](../computations/20261210-twenty-three-moving-inputs-coupled-to-the-actual-remeshed-cap.json). Starting from the [single layer on a fixed mouth](2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md), vary the waist curvature controls and the two physical band profiles (23 scalars in total), recomputing the actual outgoing three traces and both metric moments. Retain the Cartesian corrections on the same turn-adapted disk, free the radial density through its exact nullspace and impose its polar determinant by elimination. No symmetry restoration except the two prescribed reflection parities. Each independent check propagates anew with 4096 angles and evaluates the full disk between the training sites.
+
+|stage|steps|trained Gram|independent Gram|disk focal|front focal|tail focal|disk radius|rim derivative|
+|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+|0|32|0.089966298|0.090054827|1.0554410|0.96728663|0.96794652|1.4684921|3.6482415e-8|
+|1|45|0.088232527|0.088306820|1.0201975|0.96701672|0.96808563|1.4675635|3.5912758e-8|
+
+The same control vector used at the final check gives intercepts 1.4253928663, .5403928663, spare arc .02900408, two cells of length .08791488 and an outgoing segment of length .03727553. Terminal C=1.0722198164 and C'= .1385507380. The maximum Gram defect is at (y,φ)=(.96062991,.10779640); the focal ratio 1.02019752 occurs at (.99592323,.76531459). The independent disk sample has 103487 sites and minimum relative area .93406282. The true physical flow and focal numbers in the table refer to the developed data and lifted disk separately. The [literal seam representation](../results/R940-a-single-literal-C2-closed-reference-from-the-propagated-waist-and-the-signed-polar-lift-without-an-FFT-seam.md) must be priced with its actual derivatives.
+
+The Gram peak has dropped from .09430050, but the missed thickness is unacceptable. Continue on the whole actually changed entrance, adding the missed interior points, allowing more radial freedom. No implication of fixed metric convergence. Artifact 16439380433, joint-physical-disk-1.npz SHA256 2a7ded58f3a1ad27aca8069523e122559857858cb801606a8121019f39d13519.
