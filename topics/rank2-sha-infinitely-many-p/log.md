@@ -369,3 +369,5 @@
 2026-12-09 23:49:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564。三条真rank2曲的四section同到degree2664，端点精确为三个原未知数；同度old mass-log正输入由真Hecke角色隔开。完整3696模型证书列尽小导数8组二次coset，split109两真rank2给square/nonsquare单支；仍须完整study-prime功能的非对角非零返回。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-09 23:49:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 00:06:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1562补证：The exact two-column trace and bounded ordinary projection of the original measure。真实有限原子式D_{M,n}=C_{M,n}+C_{M,n−1}与全M原Hecke递推给有界(1+U)e_ord直接返回Θ_f，常数与wild导数无关。单列真实Fricke含奇偶修正，整球迹准确12P_a g；固定13 raw正输入仍需投后非零。完整源稿已逐字收录正式证明。

@@ -43,3 +43,9 @@ run189（48434020717/job148767887419）四条正式证明全部成功：Fricke�
 实际同步：2026-12-10 00:01:35 UTC，原生push被非快进拒绝后立即git pull --rebase origin main；已读提交 **64fc23f9659b8d46cca25a3a6f60e34ec399e186**，两README diff均为空。继续正常推送。
 
 实际同步：2026-12-10 00:06:25 UTC，原生push被非快进拒绝后立即git pull --rebase origin main；已读提交 **a3283b9105b9afb0180af7f17194fffb4042698c**，两README diff均为空。继续正常推送。
+
+### R1562补证：The exact two-column trace and bounded ordinary projection of the original measure
+
+真实有限原子式D_{M,n}=C_{M,n}+C_{M,n−1}与全M原Hecke递推给有界(1+U)e_ord直接返回Θ_f，常数与wild导数无关。单列真实Fricke含奇偶修正，整球迹准确12P_a g；固定13 raw正输入仍需投后非零。[完整证明](results/R1562-the-global-old-component-and-fixed-flagged-readings-of-the-original-theta-kernel.md)。
+
+实际同步：2026-12-10 00:06:52 UTC，Actions run 48436709618 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0abefe34a4951c8d484b8989428a768e5c9738cd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
