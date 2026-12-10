@@ -1,48 +1,47 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "037f0e710c599fa669eefd0cb6b086ebcafcb725",
+  "reviewed_commit": "8428127e01fb2ab34d28f561ec4db7e9899a85ae",
   "supplements": [
     {
-      "number": 1572,
-      "source": "notes/2026-12-10-the-transverse-diagonal-class-on-the-fixed-beilinson-kato-line-of-the-coefficient-144-curve.md",
-      "source_blob": "afb0750ae2da3dc03093256275818926eaba7f59",
-      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
-      "title": "The transverse diagonal class on the fixed coefficient-144 Beilinson–Kato line",
-      "summary": "异号refinement在X=0整盘有真正恒定V144表示；每个global Taylor系数都落非零zBK,144的一维reversed线。其一阶系数恰原ordinary Hamilton导数乘非零regulator因子，固定生成元本身仍不强制该系数非零。"
+      "number": 1574,
+      "source": "notes/2026-12-10-one-fixed-conic-function-and-the-complete-hecke-recurrence-for-the-marked-cm-shells.md",
+      "source_blob": "6d3cabb03025b7abcdfccdf6b45dd4fa5a592746",
+      "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
+      "title": "One fixed conic function and the complete marked Hecke recurrence",
+      "summary": "固定(X×G)/H上的同一有理torus函数保十二单位、原旧状态与全部primitive shell；Hecke球递推给单一two-step生成函数。det=p²h的实际收缩把原日志极限读到固定代数点z=1，仍需跨p非零。"
     },
-    {
-      "number": 1572,
-      "source": "notes/2026-12-10-an-equality-of-the-two-ordinary-cubic-kernels-at-every-fourier-index.md",
-      "source_blob": "7f2a25da384972d7ff7e20b53fec9095aad70dab",
-      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
-      "title": "Equality of the two ordinary cubic kernels at every Fourier index",
-      "summary": "真实CM ideal共轭逐q补足Hsieh twisting，++ equal线与+- transverse线在V81、U10、ordinary、trace及f投影全过程相等，统一规范b_p=1。U10后q13是固定7-unit非零对数；尚未证其最终f144投影非零。"
-    },
-    {
-      "number": 1573,
-      "source": "notes/2026-12-10-the-fixed-stride-reference-gcd-and-recovery-of-the-elliptic-coordinate-from-finitely-many-filtered-derivatives.md",
-      "source_blob": "4f455a94c769800129a662b944577b2d6d710e77",
-      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
-      "title": "The fixed-stride reference gcd and recovery from finitely many filtered derivatives",
-      "summary": "每一固定6倍stride先归并μ6，再以磁平移分离全部分量并在真实轨迹闭包上有限jets双有理恢复椭圆函数；得到实际同stride参考gcd的惯性主项和小素支撑。Cs、Ss依stride，未断言随研究p增长时统一。"
-    },
-    {
-      "number": 1573,
-      "source": "notes/2026-12-10-the-invariant-factors-of-a-window-of-elliptic-theta-derivatives-in-the-original-degree-ninety-line.md",
-      "source_blob": "a9a839f892879b49defd248bdfafa811734e82a4",
-      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
-      "title": "Every Smith factor of the actual degree-ninety derivative window",
-      "summary": "真实degree90全线系任意整pencil的H_W图给统一大q排除；ordinary Igusa/MST与惯性全dephase低角运输付每个Smith因子同一惯性主项。原U,V以0/6两角给unit第二方向，尚未转回原native首导。"
-    }
-  ],
-  "entries": [
     {
       "number": 1574,
-      "source": "notes/2026-12-10-optimal-embeddings-of-prime-power-conductor-and-the-marked-tangent-values-of-the-original-angular-product.md",
-      "source_blob": "4a15429c64e3d0109c32dfa496d3eaa6b65d488f",
+      "source": "notes/2026-12-10-the-fixed-quaternionic-coefficient-144-vector-and-its-noncritical-cm-boundary-integral.md",
+      "source_blob": "2528c1a73196a062e5e9a73cf5199767c793ac5a",
       "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
-      "title": "The fixed conic and marked Hecke correspondences of the original angular product",
-      "summary": "原全部u_n,c精确等固定B3圆锥、固定二点模数之广义AJ值；native p²h primitive shell与O_{p²h}到同一最大阶的所有optimal embeddings六对一，整数旧权和两切向标记原样保留，给真全局几何输入而非普通cross-ratio替代。"
+      "title": "The fixed coefficient-144 quaternionic vector and its noncritical CM boundary integral",
+      "summary": "完整finite-state球恒等式与正定adjoint给单步A_p w=0；全部split作用钉住24个π144 Dirichlet twists，norm1壳逐项等于24倍同一有理π144旧向量。真树边分布slope1/2及CM中点日志精确积分原F′，研究p之外向量与全部Hecke系统均固定。"
+    },
+    {
+      "number": 1573,
+      "source": "notes/2026-12-10-a-growing-rank-for-the-actual-theta-ratios-on-short-windows-of-any-six-divisible-stride.md",
+      "source_blob": "a27a87eef871f522141b13f933ca325dbf7d591f",
+      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
+      "title": "Growing rank of the actual theta ratios on a short window of a growing stride",
+      "summary": "已知89简单零给真U/V和U/B的互异低种子；全部素数分母、成对碰撞和原MST/Newton运输给异常权O(τ(s)d√QlogQ)。同s短窗在密度一外素有d个不同原残数，native素仍可在例外中；未混用各素可选子式。"
+    },
+    {
+      "number": 1573,
+      "source": "notes/2026-12-10-the-integer-numerator-ideal-of-the-original-hankel-minors-at-all-primes-and-both-native-reductions.md",
+      "source_blob": "81e44fcf54b5c9ced2e05f8921a603f34ee5c2e4",
+      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
+      "title": "One integer ideal of the original Hankel numerators at both native reductions",
+      "summary": "同一全Hankel最简分子理想在p>2m、r_p|L处被p整除恰当且仅当原whole Sha无限；坏时下界m(m+1)(1+v_pL)。实际89小见证支付惯外素全部指数与普通除每g有限高阶缺陷外的全指数；q|L及余缺陷仍有真实O_m(LlogL)总上界，尚不足严格矛盾。"
+    },
+    {
+      "number": 1572,
+      "source": "notes/2026-12-10-the-ordinary-and-signed-traces-of-the-cubic-diagonal-deformation.md",
+      "source_blob": "f8e498ea5ad600191ca6e571131746d6c67960ab",
+      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
+      "title": "The ordinary and signed traces of the actual cubic diagonal deformation",
+      "summary": "全constant slice的id⊗trace和signed trace严格读同一k_p zBK及其CM二次twist；表示的一阶commutator在两diagonal槽为零，真实Selmer Bockstein零。固定7-unit及任有限valuation截断给同π旧测试，中心L225零迫其最终trilinear投影全零，不能逐项通过无限log核。"
     }
-  ]
+  ],
+  "entries": []
 }
