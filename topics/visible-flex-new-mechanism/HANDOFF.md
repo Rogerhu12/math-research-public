@@ -8,21 +8,17 @@
 
 ## A root　空间双盖与卷盘
 
-[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/6d831925320014dd081158c4805d8217cf94fd56/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/3ec8af33b8ff4afa8d778cd981adb59298c345db/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
 
-[偏极通量](notes/2026-12-10-a-spherical-direction-search-on-the-four-off-center-poles-of-the-physical-rim.md) 四个旧偏心极的有限方向筛均无通过项。
+[真卷盘整补](notes/2026-12-10-the-revised-36-cell-flat-disk-joined-to-a-single-pole-with-a-literal-ruled-edge.md) 补域独谱.836，原盘球.2501、跨域.2244、补域.1918，转非径共同g。
 
-[反扭闭图](notes/2026-12-10-direct-physical-extensions-of-the-original-and-reversing-alternating-screw-strips.md) 反扭标差.80343，实盘独格谱.74141，采样法球.1760。
+[负口圆弧扫座](results/R940-a-literal-positive-width-surface-of-revolution-on-the-new-signed-ring-has-its-full-swept-metric-and-an-image-witness.md) |β|≤.026两侧弱弧各余>.0449，二喷真插入及偏心体矩保证同刻宏和去标。余补域、硬管与冻结精化。
 
-[鞍极双径](notes/2026-12-10-a-common-geodesic-length-at-the-mirror-axes-of-the-smooth-reversing-strip-and-a-saddle-pole.md) 共经长1.78274、两终误<6.6e−8，整盘独谱.69766。
+[柱缝换网](results/R940-continuous-translation-patches-have-a-reflection-and-shear-joint-but-their-matched-cylinder-circuit-cannot-close.md) 互垂平移片在柱上可反射剪切真接，但穿非直截面的同族闭路迫每片弯参恒定。
 
-[真肩换序](notes/2026-12-10-a-real-high-slope-shoulder-changes-the-axial-order-and-the-first-jet-energy.md) 实斜率.40655使1.475的能量转正但度0，1.5813与1.6876测得度2。
+[四口整圈真延拓](results/R940-four-negative-curvature-departures-and-one-entire-common-collar-of-the-changing-fifteen-edge-roll.md) 改格2、7的十五边卷盘整圈有某正宽精确同g领，四处真变曲率负K及全盘两号.87球；闭外域仍欠。
 
-[自由径速实盘](notes/2026-12-10-free-meridian-rate-and-angular-shear-with-the-full-coaxial-physical-lid.md) 782336独点谱.079056、焦.99398，实长2.04536，速比.608至2.619，需同时稳定真位置和度量。
-
-[整径联解](notes/2026-12-10-the-two-signed-disks-at-a-spatial-waist-pass-the-diameter-sample-together-and-change-the-short-lift.md) 真倾腰南北盖联解跨径3.06734→2.92675，独谱.07163/.11441，南焦1.09409、球足.29253不合。
-
-[双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
+[单时模开动](results/R940-a-first-moving-time-harmonic-cannot-start-to-any-finite-order-in-the-thin-mirrored-waist-of-the-real-sphere.md) 实际|β|∈[.0228,.0231]、绝对主率≤1/.29时，首.013真经距的镜对称圈均排单时模有限阶启动，转高时频。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
