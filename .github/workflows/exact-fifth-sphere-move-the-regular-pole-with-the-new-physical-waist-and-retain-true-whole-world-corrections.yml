@@ -17,9 +17,10 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: a719327ea59835acf59fedab1533d98d7ae4661e
+          ref: dc203876983ee281ef9637556e323dfb9d694144
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_true_curvature_radius_endpoints_of_a_material_turning_profile_on_the_changed_closed_equal_speed_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_extend_the_attained_changed_closed_waist_harmonically_across_the_entire_five_step_cap_and_repair_the_true_three_dimensional_world.py
             /topics/visible-flex-new-mechanism/scripts/r940_install_a_frame_compatible_terminal_turning_profile_with_no_loss_of_either_material_waist_witness_on_the_whole_attained_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_install_the_equal_arclength_waist_frame_of_the_changed_initial_world_on_the_complete_registered_spatial_chord_movie.py
