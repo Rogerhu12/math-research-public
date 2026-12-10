@@ -293,3 +293,5 @@
 - R940 已证明 [一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 上帽正曲率时极点(0,−1)须正覆盖，双镜至少两重，单号象限须满足指定轴序。
 
 - R940 已证明 [无镜双覆盖](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 极心须有两个距离极小点和两个极大点以同一法向满足相反号。
+
+- R940 已证明 [双径向函数](results/R940-an-interior-meridian-rate-and-shear-can-be-fitted-without-changing-either-seam-or-the-class-of-polar-metrics.md) 自由盘内钟和剪切，与物形同解。
