@@ -253,3 +253,7 @@
 - R940 已证明：[球心二次界](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)：原实口可取系数.275，有限需1.01133。正支撑盘改用此门。
 
 - R940 已证明：[非零竖移层](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)：每层有五个同步有向交点和，需同时负担两截距与轴高，排除跨层抵消。
+
+- R940 已证明：[极点占两层](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)：实改厚度口长轴需.357382，绕二至多.12456，须换覆盖或符号。
+- R940 已证明：[六层入口](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)：两轴跨1则绕数≡2 mod 4。保双标插三穿越，已证正规短负段起绕6。
+- R940 已证明：[真实边足](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)：无镜也可沿入口每个正曲率正则足做三次接触检验；余弧若避零，净角≥3π。
