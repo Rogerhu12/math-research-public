@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: bdfc622cb77482bfe921d65b161028aa70db3709
+Latest README comparison: 028fe5afdeca7978de4c9874dcf7b77c2704ce5b
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/443b50a26b47e6b91aa02604f027668335777e10/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
