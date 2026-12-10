@@ -129,3 +129,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 全波正交余量](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)：原真实首次插入<752，全12组再消176，余33120；整已解弱<72.2、四阶363/581。
 
 - **已证明** [R634 负域共同解析宽](notes/2026-12-10-e68bc6c3-R634-a-common-angular-width-for-causal-iteration-across-the-negative-annulus.md)：同一强管双特征实斜率<1.417975/1.457757，因果反复只损一次2.152。返射边界另计。
+
+- **已证明** [R634 真实分频波形](results/R634-pricing-the-variable-jost-error-by-its-input.md)：全十二组及六物理向再消208，现余32912，整解块原三界保持。
