@@ -24,7 +24,7 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 
 [全证](results/R57-three-hundred-ninth-supplement-the-first-division-orbit-of-the-fixed-sequence-and-its-pure-cubic-specialization.md)：q=p²，n_h=(p^(2h+1)+1)/4，L_h=2p(1+q+…+q^(h−1))。有限整数 e=vΛ₃(R_c)−2≥0，原r≤2+e；v(p^L_h S_(n_h))与e截在2h−1后相同。逐极点减主部，半索引两Hadamard校正全估，完成ζ与BK相位及Gauss和实算。真三次character ψ〈ψ〉²，纯行W=2/(q−1)，原minimal与8d模的比较为unit。先权见source91与母R1082 d4c3fc65。新增是同一S高索引精确比较；绝对收敛非零不控e≤1。
 
-继续核S首层与地面混合位关系、下一精度及level-32真符号向同一weight-two曲线的整转移。当前没有两行无限p估值≤3的独立证明。
+首层与地面位见R312，整转移见R310。
 
 ## R310：同一标量模曲线的四位读数
 
@@ -38,6 +38,10 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 
 [全证](results/R57-three-hundred-twelfth-supplement-the-first-high-coefficient-and-twice-the-ground-mixed-digit.md)：A_h=p^(2m_h)S_(n_h)，B_h=p^m_h j_(n_h)，m_h=L_h/2。A₁≡2S_((p+1)/4) modp；同曲线换dyadic标定相位。vB_h与vΛ₂−1截至2h相同，二次端点在1也非零。若原whole主部无限，纯行ord≥4，Λ₃+32Λ₂入p⁵，故A₂入p²、B₂入p³且A₂/p²≡16uσ B₂/p³ modp。比例失配可证whole有限，容许非平finite。尚无无限p失配。继续查这两固定系数第四与第五精度的算术限制。
 
+## R313：任意正jet的固定核及原中心两系数
+
+[全文](results/R57-three-hundred-thirteenth-supplement-all-positive-jets-of-two-fixed-marked-kernels-and-the-original-central-coefficients.md)：同一曲线原标及dyadic参考两固定二变量核，D_(j,h)=p^{j(m_h+1)}[s^{j n_h}]J_j，r=D/D★。全部j,h≥1有r≡R(j) modp^{2h+1+v(j)}，R(x)=S(x/N)/S★(x/N)。平凡角p倍格点补因子，Gauss与升阶乘成本全消。H+3个阶恢复中心c₂,c₃ modp^H；另取p^a,2p^a两阶读极限。无穷p实际非零仍缺。R312 math3ade93c4/main687f5e19远端全文同，两nFF均即重基，08:34:53恢复pull 00c0ade50c83edcfa0d15e4cd529f5a9920f095f两规则同。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -48,8 +52,8 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 - public Actions actual read: cd2d298597d1b21fcdd65b69a45b1facaf235abb，2026-12-10 08:18:59 UTC
 - private_read_commit: 8d5a246584e72b33d9b2b1975022d72fa25eecfa
 - private_pull_observed_utc: 2026-12-10 08:20:52 UTC
-- native_public_read_commit: 5a01b52054573063214a52f4e88d5696a808d9c2
-- native_public_pull_observed_utc: 2026-12-10 08:25:11 UTC
+- native_public_read_commit: 00c0ade50c83edcfa0d15e4cd529f5a9920f095f
+- native_public_pull_observed_utc: 2026-12-10 08:34:53 UTC
 - api_public_read_commit: 884a160d9c3efccfe9681ce1b585ef92e8309c1e
 - api_public_read_observed_utc: 2026-12-10 07:56:10 UTC (not a literal pull)
 

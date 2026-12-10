@@ -242,3 +242,7 @@ R310已推math0cb79828/main69ab307f，两次nFF均即pull --rebase，三次规�
 ### R312 — 首层恰两倍及whole excess的第五位必要式
 校准首壳相位，A₁≡2S地面；W₁与W₂端点均非零，R309纯行的全部尾极及已注册全深上界对接。whole无限迫同索引A₂/p²≡16uσ B₂/p³；尚无无限p违例。首稿15271B及纯权附录6978B全核。
 Source95两actual08:18:59/08:20:52，native08:19:41两规则同；R311推成5b7277bd/a5bcf56a，完整回读。#85 secondary403退避续补。G1/G2 OPEN。
+
+### R313 — 同一固定二元核全positive jet及原中心
+真分点两包比值全j精确至2h+1+v(j)，含N|j的p倍格点和欧拉校正，升阶乘高位carry与Gauss成本正好抵消。有限插值及两阶极限各读出c₂、c₃。原无限p非零仍未证。
+R312 math3ade93c4/main687f5e19全文回读同，三pull两次nFF重基均核规则。host恢复08:34:53 actual 00c0ade5，无同题peer更新，#85退避中。
