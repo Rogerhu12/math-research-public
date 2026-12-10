@@ -1,0 +1,207 @@
+name: Larger recoverable historical Fejer plans
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-archive-fejer-plans.yml]
+permissions:
+  contents: write
+concurrency:
+  group: larger-6b811939-publication
+  cancel-in-progress: false
+jobs:
+  exact_aliases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+      LARGER_PLAN: ${{ github.sha }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+    steps:
+      - name: Restore and byte-compare historical source plan versions
+        shell: bash
+        run: |
+          set -euo pipefail
+          export LARGER_ALIAS_WORK="$RUNNER_TEMP/larger-exact-source-aliases"
+          mkdir -p "$LARGER_ALIAS_WORK"
+          cat > "$LARGER_ALIAS_WORK/plan.json" <<'ENTRY'
+          {"format":"archival-unified-source-v1","rules":{"README.md":"b9484a599d60e395cafa7258690df32bca330fc2","topics/visible-flex-larger-amplitude/README.md":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"},"baseline":"399122ec09e684825d76d850988b2650ded6e9c2","helper":"\"\"\"Restore historical computation JSON plan versions (standard unified diffs, no research run).\nFrom the topic directory: python3 scripts/restore_fejer_plans.py DESTINATION.\nUse an empty scratch destination; overlay the restored computations on a scratch checkout\nfor any legacy consumer which addresses historical original source paths directly.\n\"\"\"\nimport hashlib,json,pathlib,subprocess,sys\nroot=pathlib.Path(__file__).resolve().parents[1]\nout=pathlib.Path(sys.argv[1]).resolve()\nif out==root or (out.exists() and any(out.iterdir())):raise SystemExit(\"Use an empty scratch tree.\")\n(out/'computations').mkdir(exist_ok=True,parents=True)\nmanifest=json.loads((root/'notes/2026-12-10-archived-fejer-plans.json').read_text())\ndef verify(data,rec):\n    assert len(data)==rec['size'] and hashlib.sha256(data).hexdigest()==rec['sha256']\n    assert hashlib.sha1(b'blob %d\\0'%len(data)+data).hexdigest()==rec['blob']\ndef put(name,data,rec):\n    assert pathlib.Path(name).name==name\n    verify(data,rec)\n    dest=out/'computations'/name\n    dest.write_bytes(data)\n    dest.chmod(int(rec['mode'],8)&0o777)\n    verify(dest.read_bytes(),rec)\nimport re\ndef split(raw):\n    # Each original LF becomes the marker [LF]; each display separator\n    # (a comma, escaped newline, or original LF) gets one virtual line break.\n    assert b'[LF]' not in raw\n    return re.sub(rb'(,|\\\\n|\\[LF\\])',rb'\\1\\n',raw.replace(b'\\n',b'[LF]')).rstrip(b'\\n')+b'\\n'\ndef join(data):\n    return data.replace(b'\\n',b'').replace(b'[LF]',b'\\n')\nfor name,rec in manifest['bases'].items():\n    data=(root/'computations'/name).read_bytes()\n    put(name,data,rec)\nfor name,rec in manifest['variants'].items():\n    base=out/'computations'/rec['base']\n    patch=(root/'computations'/(name+'.diff')).read_bytes()\n    assert hashlib.sha256(patch).hexdigest()==rec['patch_sha256']\n    view=out/\"view.txt\"\n    view.write_bytes(split(base.read_bytes()))\n    data=subprocess.check_output(['patch','-s','--batch','--forward','--fuzz=0','-o','-',str(view)],input=patch)\n    view.unlink()\n    data=join(data)\n    put(name,data,rec)\nprint(\"All archived source bytes verified:\",len(manifest['bases']),\"bases,\",len(manifest['variants']),\"variants.\")\n","selection":{"fixed-fejer-J1845-complete-accurate-normal-geometry-fees-delivery.json":[58672,"1bc38f530f9daa2463d11cfa8e6eea021be3fa55"],"fixed-fejer-J1845-complete-source-and-parameter-delivery.json":[34783,"a2a3509158ccead525cf3f5459053704850a0384"],"fixed-fejer-M320-closed-phase-grip-r718-delivery.json":[41242,"07aceb0b9baffa6d2e38ebe6d2450eb1623e27c5"],"fixed-fejer-N4096-M320-complete-continuous-fee-delivery.json":[21304,"24a104bb3155976ffb38e950d432edfd30e60487"],"fixed-fejer-N4096-base-bound-source-provenance.json":[27139,"0e032989826ecbe8ffa312cd21863457519cf733"],"fixed-fejer-N4096-complete-source-and-parameter-delivery.json":[44736,"3b866434bff48f79f6156074e5c060537873d599"],"fixed-fejer-R723-compatible-complete-same-field-phase-mesh-delivery.json":[29104,"6ac12ddb2d0e549f485583ae5836e58ea5e887ff"],"fixed-fejer-R728-reversed-halfwave-complete-seed-delivery.json":[13466,"d69e728515b6b5924419c5f94739224e361d3a81"],"fixed-fejer-R732-R723-closed-complete-ready.json":[13013,"c983acb3579d6e18e31d3201a2248e4bb0a83a98"],"fixed-fejer-R732-R723-final-complete-ready.json":[34052,"e6426070ed0e8bf819f37fbcd6e1a9546fe5acc4"],"fixed-fejer-R732-R723-moment-complete-ready.json":[19980,"5c059b9981e7f23799990998a6b56f5c9d015aab"],"fixed-fejer-R732-R723-packet-complete-ready.json":[34087,"9c2409dcf536814d4891bd2be2653335d0a40ba2"],"fixed-fejer-bfiveeighths-complete-moment-mesh-parameter-delivery.json":[17707,"7fd929ad7a5cdb636412a1b99e076764fb64ce7a"],"fixed-fejer-bfiveeighths-complete-parameter-delivery.json":[29413,"20ed28b10de001bd1280e7eee2577af244e235df"],"fixed-fejer-bhalf-R722-complete-post-parameter-delivery.json":[23351,"02e5221dd7f512453f5d5879814d6c19da92514c"],"fixed-fejer-bhalf-complete-moment-mesh-parameter-delivery.json":[38838,"ffd4cdf42a472774fcb4b05b2e11070312dbd975"],"fixed-fejer-bhalf-mu001-R722-complete-post-parameter-delivery.json":[16194,"948c559017a2edcdae5dff4c81dcafa72741501d"],"fixed-fejer-bhalf-mu001-complete-launch-delivery.json":[22327,"68d0713966c48ae587732b529104ed76ed25b799"],"fixed-fejer-bhalf-mu001-complete-moment-mesh-parameter-delivery.json":[33310,"110b0db68a0a59bd8d11c014552556cd07905fb6"],"fixed-fejer-bhalf-mu001-complete-parameter-delivery.json":[28203,"46c9198d90f1fee3f6f7a2703b7010da02b3d3c4"],"fixed-fejer-complete-R716-moment-source-delivery.json":[26488,"5f7623a522768ce347f9cef147d956cc8a0953dd"],"fixed-fejer-complete-closed-phase-grip-source-delivery.json":[15482,"6d8bfe0021a405867c4438e25ff0d2f5af8dc188"],"fixed-fejer-complete-normal-sixjet-geometry-fees-delivery.json":[20273,"ccd838689f4145a4a1c62f39785039ff60e14e28"],"fixed-fejer-complete-ready-correspondence.json":[26755,"ee534a59a5c07c6d92db8dec16d4c841dedc8923"],"fixed-fejer-complete-reference-base-source-delivery.json":[64994,"5a451a349df7eabc1a493e00fdce5b2eabb004db"],"fixed-fejer-complete-same-field-phase-mesh-delivery.json":[31192,"6662371da17917a2fb6a70dd6a047c0697542a9f"],"fixed-fejer-detached-meridian-value-lower-complete-delivery.json":[17755,"8ed421ff11868abf422ba57083c77b8695a45967"],"fixed-fejer-detached-meridian-value-lower-source-locks.json":[15077,"17a1396b0990288d36aedcfa36ca5c98a15eb2f6"],"fixed-fejer-frequency-M320-complete-delivery.json":[44152,"ecb60dc8a85f69f4526d028ca776f4d5d0fbdf1e"],"fixed-fejer-halfwave-R729-bhalf-pure-complete-ready.json":[66539,"68abb15c28c8d349f7a6554e80033f5f1c3c4d84"],"fixed-fejer-halfwave-R729-bhalf-science-complete-ready.json":[77388,"cade7fb63536da0b886da8580d618fabfbbd0fef"],"fixed-fejer-halfwave-R729-native-horner-complete-source-delivery.json":[32952,"164a0dcaf19268f67c92e73cf94e4513d1f403c2"],"fixed-fejer-halfwave-R729-native-horner-complete-source-edits.json":[43276,"a9a66f55682e6b0301331047543c1fc82c4935fe"],"fixed-fejer-halfwave-R729-native-horner-pure-complete-ready.json":[77713,"53e38d2d064afcd16bad52ce7c9df255f6cf5150"],"fixed-fejer-halfwave-R729-native-horner-science-complete-ready.json":[93038,"efbfd82b3bb379bc49f1dc24a314e63b2ba8060a"],"fixed-fejer-halfwave-demanded-bhalf-complete-parameter-delivery.json":[14553,"69e66eb69f4477992d16cdaec9e6d617d8220b4a"],"fixed-fejer-halfwave-demanded-bhalf-pure-complete-ready.json":[57729,"72402d00a52e0ca02d6f90f9d520958260837082"],"fixed-fejer-halfwave-demanded-bhalf-science-complete-ready.json":[71913,"738d635a059b03894f88906ff33f1be0ac2234e1"],"fixed-fejer-halfwave-demanded-complete-source-delivery.json":[27259,"81cc4037a04c6458744e2cde3060f85b89817f56"],"fixed-fejer-immutable-normal-lower-complete-delivery.json":[22143,"492967da8dc1123996eaf433d9575102eb74691a"],"fixed-fejer-mathematical-progress-complete-delivery.json":[21850,"2f95aa2e64a9d9d2f5b9314549aea70d4891b19e"],"fixed-fejer-meridian-batched-bfiveeighths-first-R722-complete-R716-closed-flux-centred-moments-ready.json":[16308,"cfd6c6c940b3967c9616f7ebc1e641ebeb1688c0"],"fixed-fejer-meridian-batched-bfiveeighths-first-R723-compatible-same-field-phase-mesh-final-ready.json":[26359,"3647eceb89ccf4d996a1237b086c6fddc93c1051"],"fixed-fejer-meridian-batched-bfiveeighths-first-R723-compatible-same-field-phase-mesh-packet-ready.json":[26354,"309600f6c63a166c18d5f6ad498a5b674ef1550c"],"fixed-fejer-meridian-batched-bfiveeighths-first-R723-complete-R716-moment-ready.json":[17239,"da02f5c73adc188ad6a378e8396f4ad79e1d4b33"],"fixed-fejer-meridian-batched-bfiveeighths-first-same-field-phase-mesh-final-ready.json":[24143,"0a83026933be9d441149406289031e8dd3bdc128"],"fixed-fejer-meridian-batched-bfiveeighths-first-same-field-phase-mesh-packet-ready.json":[24145,"60e64831bdafe6fbd504722ed49968e9eabd3c95"],"fixed-fejer-meridian-batched-bhalf-first-R722-closed-phase-grip-r718-ready.json":[74772,"f5392f425a12a8b219f517f235c368e29e66f7ff"],"fixed-fejer-meridian-batched-bhalf-first-R722-complete-R716-closed-flux-centred-moments-ready.json":[74340,"61b94a9c12dda0a42e9b636dd4d8c6de429bc44c"],"fixed-fejer-meridian-batched-bhalf-first-R722-complete-continuous-gram-curvature-support-ready.json":[48299,"bab97b529ea6e68d19fbd92335bd7064ef283202"],"fixed-fejer-meridian-batched-bhalf-first-R722-complete-normal32-full-circle-sixjet-fees-ready.json":[49322,"bae2aeb057b0d1c58d6520038a3467bb4b2548b9"],"fixed-fejer-meridian-batched-bhalf-first-R723-complete-R716-moment-ready.json":[87876,"e13050fc21bee928f52d963c58329cd46be90f24"],"fixed-fejer-meridian-batched-bhalf-first-R723-directional-closed-phase-grip-ready.json":[69734,"14aa6a22b1f575f9aaa4001c72d3957ca67a7cd7"],"fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-final-ready.json":[73712,"676060fb7f0ef5150fe4abea95bbc4f46b1a111c"],"fixed-fejer-meridian-batched-bhalf-first-same-field-phase-mesh-packet-ready.json":[73650,"e0643262f147df661c79526687d75c8248126b7f"],"fixed-fejer-meridian-batched-bhalf-mu001-first-R722-closed-phase-grip-r718-ready.json":[92335,"e60b4bbcf83f7b9457b40ae4ba40d46ea6c3e34f"],"fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-R716-closed-flux-centred-moments-ready.json":[80617,"46f44c784c15ebf8f850f01030f2fbe64abb398c"],"fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-continuous-gram-curvature-support-ready.json":[59207,"6f1da76a472d17f54512855e71ad946016b87061"],"fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-normal32-full-circle-sixjet-fees-ready.json":[61812,"d2dfbda375f6dc896d994de865ccd40017066757"],"fixed-fejer-meridian-batched-bhalf-mu001-first-R723-complete-R716-moment-ready.json":[15645,"8385a3e2abb4ebd1963ebf26ccdd9db4af65209d"],"fixed-fejer-meridian-batched-bhalf-mu001-first-same-field-phase-mesh-final-ready.json":[73161,"6ddd2e420867c6517bafbb04051ae4192baa9373"],"fixed-fejer-meridian-batched-bhalf-mu001-first-same-field-phase-mesh-packet-ready.json":[73132,"734d1f1b13c0dd28342fe450b270c707f5edd702"],"fixed-fejer-meridian-batched-closed-phase-grip-r718-delivery.json":[24278,"0378a95095d049579789930ec06f8bec92c9b15d"],"fixed-fejer-meridian-batched-complete-R716-moment-delivery.json":[62690,"e06d58a2609dacc686b0e5a8375e9fa73330ff47"],"fixed-fejer-meridian-batched-complete-accurate-fees-delivery.json":[36924,"d84d5222e6cebe271500a6afb45901de430a8a28"],"fixed-fejer-meridian-batched-pure-complete-ready.json":[57725,"4c0122cd99470b5e4e12463fab2a446148049cc0"],"fixed-fejer-meridian-batched-science-complete-ready.json":[68088,"2ba0c43dc6109dbd3c8ba51dfdc53730a4454108"],"fixed-fejer-meridian-method-binding-repair-complete-delivery.json":[24819,"90ce22a59504f9d0c8b8bfb3d9ac3ce38035f109"],"fixed-fejer-meridian-method-source-repair-delivery.json":[16722,"c0dd95068f887108a5c4eabe2014638368593b58"],"fixed-fejer-meridian-producer-R722-complete-R716-moment-delivery.json":[83028,"81a982b08769d6424e06d876983705ddadcb8a35"],"fixed-fejer-meridian-producer-binding-repair-complete-delivery.json":[30116,"0d66ed5b5aa0f9b980533418a539c3982d7a9847"],"fixed-fejer-meridian-producer-bound-R722-closed-phase-grip-r718-delivery.json":[34850,"2a865f9701ccc70d2b32a2cb19b85803eba6e3a4"],"fixed-fejer-meridian-producer-bound-R722-complete-accurate-fees-delivery.json":[40249,"eea2adbf002dd7b78bf3b8a3feef6dd09226c995"],"fixed-fejer-meridian-producer-bound-complete-same-field-phase-mesh-delivery.json":[51131,"11bb482876ee28c56a95ffc4a6981d9f3b85eb00"],"fixed-fejer-missing-angle-root-batching-complete-delivery.json":[25119,"f852bf5c977e0ac47e13d354c8f1a54c22c9cf46"],"fixed-fejer-paired-halfwave-bfiveeighths-complete-launch-delivery.json":[14469,"16e04d03709aeba5b40bc8bfba5b10ca409daf75"],"fixed-fejer-paired-halfwave-bhalf-complete-launch-delivery.json":[17873,"b6e7377e60587ee5546dbdfbddbe745e53e3869a"],"fixed-fejer-paired-halfwave-bhalf-complete-parameter-delivery.json":[16175,"b7e0d0663b4ec46daebd7535b741f6e464e07ce5"],"fixed-fejer-paired-halfwave-curvature-cache-complete-entry-delivery.json":[13411,"5be91b4f8f7cc0ddfa37fcf193ad5f1807182aa8"],"fixed-fejer-paired-halfwave-seed-and-lower-complete-delivery.json":[22123,"f8c0ffa916b13ef74e8492b9bba20cdd0522ac96"],"fixed-fejer-producer-bound-R722-mean-source-delivery.json":[16791,"5d05360d71ce15325dd2c55c54ec41d3329ec39d"],"fixed-fejer-r725-bfiveeighths-complete-parameter-delivery.json":[18194,"45af061a364c7a0d1a6fdc11c28980b6c3159b4a"],"fixed-fejer-r725-bhalf-pure-complete-ready.json":[57123,"a17b78951852d6566b2cf0e93103b4c1a04e3ddf"],"fixed-fejer-r725-bhalf-science-complete-ready.json":[70941,"d6e402ea79e29771a6b068adbb8f6483fbce71c5"],"fixed-fejer-r728-R729-bhalf-pure-complete-ready.json":[64500,"215858118527d9ce8a9e9a2f1908b5d16aa2d2d8"],"fixed-fejer-r728-R729-bhalf-science-complete-ready.json":[75242,"21abd83278eda2cbf7717e95ea009f8cfb482428"],"fixed-fejer-r728-demanded-complete-source-delivery.json":[17525,"382519fdd67a6c9cd9d1ff42dc02d998c1c11b0f"],"fixed-fejer-r730-R729-complete-source-delivery.json":[16023,"f7acc860b163f54a911c5798c2c808ac977fecc7"],"fixed-fejer-r730-R729-pure-complete-ready.json":[68223,"7618bd25cd122642ba3754f2c1a2168d10bf3b16"],"fixed-fejer-r730-R729-run34-complete-launch-delivery.json":[15619,"63ecea087cc76f12fef780e868bbaeca2ffcda9e"],"fixed-fejer-r730-R729-science-complete-ready.json":[78958,"472ac69b03f9ed852ab07dc05df93edcacf4edbe"],"fixed-fejer-r732-R729-complete-source-delivery.json":[19928,"901c5fdad9f094b624a5b9481bd4c08643df7d83"],"fixed-fejer-r732-R729-first-complete-continuous-gram-curvature-support-ready.json":[18811,"2c48289e032c99c0354570a76079233b770605b2"],"fixed-fejer-r732-R729-first-complete-normal32-full-circle-sixjet-fees-ready.json":[19902,"380868f6a6772569cc3bf582c0e23d8d842e0dfc"],"fixed-fejer-r732-R729-pure-complete-ready.json":[76415,"6183aab3c09ae52431f99f78837d3f334cbc7d8a"],"fixed-fejer-r732-R729-run35-complete-launch-delivery.json":[17650,"34f79d05de67f401ef391a79b6e0733626d24ca4"],"fixed-fejer-r732-R729-science-complete-ready.json":[86474,"72c97a3dff868f64fccb8b9f9bc3477166181639"],"fixed-fejer-repaired-meridian-batched-R722-mean-source-delivery.json":[21336,"09c38231c4fbf0030ec36d1b1075fa2731cd7a14"],"fixed-fejer-restoration-continuation-bhalf-complete-launch-delivery.json":[15881,"ad962c81fa55bd9e6a19617fbbca96dd15d6f137"],"fixed-fejer-restoration-continuation-bhalf-complete-parameter-delivery.json":[17707,"a58dc86af07486b947500c6d42f14907889d904c"],"fixed-fejer-stage-observed-closed-phase-grip-r718-delivery.json":[13955,"7cba0afe300c91df3d3c5c2d6a73fa15c409572a"],"fixed-fejer-stage-observed-complete-R716-moment-delivery.json":[32752,"cfadaef1472fd8cc92a911964a98867abd377bd0"],"fixed-fejer-stage-observed-complete-same-field-phase-mesh-delivery.json":[39916,"f1866edc6abcc4cb448eee29087e278b1df14ce6"],"fixed-fejer-stage-point-complete-delivery.json":[36670,"eb0deed3e2f934c58c4192d312adb87e9cb1d6ac"],"fixed-fejer-wide-seed-complete-post-parameter-delivery.json":[16318,"e876af1c55639bbd07f5f1869355b6507b43dab6"]}}
+          ENTRY
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$LARGER_ALIAS_WORK/repo"
+          cd "$LARGER_ALIAS_WORK/repo"
+          until git pull --rebase origin main; do sleep 10; done
+          git fetch --quiet --depth=1 --filter=blob:none origin 399122ec09e684825d76d850988b2650ded6e9c2
+          python3 - <<'PY'
+          import base64,datetime,hashlib,json,os,pathlib,posixpath,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(['git',*a])
+          work=pathlib.Path(os.environ['LARGER_ALIAS_WORK'])
+          raw=(work/'plan.json').read_bytes()
+          plan=json.loads(raw)
+          if plan.get('encoding')=='base64':
+              raw=base64.b64decode(plan['content']);plan=json.loads(raw)
+          assert plan['format']=='archival-unified-source-v1'
+          print('MANIFEST_INPUT',hashlib.sha256(raw).hexdigest())
+          prefix='topics/visible-flex-larger-amplitude/'
+          topic=pathlib.Path(prefix)
+          head=git('rev-parse','origin/main').decode().strip()
+          utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          print('READ_HEAD',head,'READ_UTC',utc,flush=True)
+          print(git('diff',plan['baseline'],'origin/main','--',*plan['rules']).decode(),end='')
+          for p,s in plan['rules'].items():
+              assert git('rev-parse','origin/main:'+p).decode().strip()==s,('RULE_CHANGED',p)
+          stamp={'head':head,'utc':utc,'native_run':os.environ['GITHUB_RUN_ID'],'rules':plan['rules']}
+          import difflib
+          manifest_name='notes/2026-12-10-archived-fejer-plans.json'
+          if subprocess.run(['git','cat-file','-e','origin/main:'+prefix+manifest_name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+              (work/'already-published').write_text(head+'\n')
+              print('BATCH_ALREADY_PUBLISHED',head)
+              raise SystemExit
+          selected=plan['selection']
+          admin='notes/2026-12-10-archived-fejer-plans.md'
+          helper='scripts/restore_fejer_plans.py'
+          extra=[manifest_name,admin,helper,'log.md','HANDOFF.md','notes/2026-12-10-exact-source-aliases.json']
+          paths=[prefix+s for s in extra+['computations/'+n for n in selected]+['computations/'+n+'.diff' for n in selected]]
+          subprocess.run(['git','sparse-checkout','set','--no-cone','/README.md',*['/'+p for p in paths]],check=True)
+          def total(ref):
+              tree=git('rev-parse','origin/main:'+prefix.rstrip('/')).decode().strip()
+              req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+                  headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=90) as response:metadata=json.load(response)
+              assert not metadata.get('truncated')
+              entries=[e for e in metadata['tree'] if e['type']=='blob']
+              assert all('size' in e for e in entries)
+              size=sum(e['size'] for e in entries)
+              if ref!='origin/main':
+                  changed=git('diff','--name-only','origin/main',ref,'--',prefix).decode().splitlines()
+                  for path in changed:
+                      for version,sign in [(ref,1),('origin/main',-1)]:
+                          if subprocess.run(['git','cat-file','-e',version+':'+path],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                              size+=sign*int(git('cat-file','-s',version+':'+path))
+              return size
+          
+          before=total('origin/main')
+          alias=json.loads((topic/'notes/2026-12-10-exact-source-aliases.json').read_text())
+          protected={g['canonical'] for g in alias['groups']}|{s for g in alias['groups'] for s in g['aliases']}
+          import re
+          def split(raw):
+              # Each original LF becomes the marker [LF]; each display separator
+              # (a comma, escaped newline, or original LF) gets one virtual line break.
+              assert b'[LF]' not in raw
+              return re.sub(rb'(,|\\n|\[LF\])',rb'\1\n',raw.replace(b'\n',b'[LF]')).rstrip(b'\n')+b'\n'
+          def join(data):
+              return data.replace(b'\n',b'').replace(b'[LF]',b'\n')
+          sources={}
+          records={}
+          for name,(n,h) in selected.items():
+              assert 'computations/'+name not in protected and name.endswith('.json')
+              path=topic/'computations'/name
+              assert path.is_file() and not path.is_symlink()
+              raw=path.read_bytes()
+              assert len(raw)==n<100000 and hashlib.sha1(b'blob %d\0'%n+raw).hexdigest()==h,name
+              if b'[LF]' in raw or b'\r' in raw or b'\0' in raw:continue
+              sources[name]=split(raw).splitlines(True)
+              assert join(split(raw))==raw
+              records[name]=dict(size=n,blob=h,sha256=hashlib.sha256(raw).hexdigest(),mode='100644')
+          # One ordinary base per family, no patch chains or binary code.
+          bases={}
+          variants={}
+          tokens={n:set(row for row in rows if len(row)>15) for n,rows in sources.items()}
+          for name in sorted(sources,key=lambda n:(-records[n]['size'],n)):
+              rows=sources[name];n=records[name]['size']
+              trials=sorted(bases,key=lambda b:-len(tokens[name]&tokens[b]))[:5]
+              best=(n,None,None)
+              for b in trials:
+                  if len(tokens[name]&tokens[b])<10:continue
+                  diff=b''.join(difflib.diff_bytes(difflib.unified_diff,sources[b],rows,b.encode(),name.encode(),n=3))
+                  if diff and len(diff)<best[0]:best=(len(diff),b,diff)
+              length,b,diff=best
+              if length<.72*n and n-length>4000:
+                  dp=topic/'computations'/(name+'.diff')
+                  assert not dp.exists()
+                  dp.write_bytes(diff)
+                  variants[name]=dict(records[name],base=b,patch_sha256=hashlib.sha256(diff).hexdigest())
+              else:bases[name]=records[name]
+          bases={n:bases[n] for n in sorted({v['base'] for v in variants.values()})}
+          manifest=dict(format=plan['format'],read=stamp,bases=bases,variants=variants)
+          (topic/manifest_name).write_text(json.dumps(manifest,indent=1)+'\n')
+          assert (topic/manifest_name).stat().st_size<100000
+          assert not (topic/helper).exists()
+          (topic/helper).parent.mkdir(parents=True,exist_ok=True)
+          (topic/helper).write_text(plan['helper'])
+          dest=work/'restored'
+          subprocess.run(['python3',str(topic/helper),str(dest)],check=True)
+          for name in list(bases)+list(variants):
+              assert (dest/'computations'/name).read_bytes()==(topic/'computations'/name).read_bytes()
+          assert sum(records[n]['size']-(topic/'computations'/(n+'.diff')).stat().st_size for n in variants)>110000
+          for name in variants:(topic/'computations'/name).unlink()
+          print('BATCH_EXACT_VERIFICATION',len(bases),len(variants),flush=True)
+          (topic/admin).write_text("""# Exact historical source-plan versions
+          
+          Only historical fixed-fejer JSON parameter and source versions in computations are factored. Each original filename plus .diff is a readable unified patch against one complete sibling base. To expose even one-line plans, both sides use the same reversible display: mark original LF with [LF], break after every marker, comma or literal backslash-n, end in LF. Remove these display breaks and undo the markers after applying the patch. No chains. All bases and all variants have exact length, mode, Git blob and SHA-256; the ledger also checks patch SHA-256.
+          
+          From the topic root run python3 scripts/restore_fejer_plans.py /tmp/restored-plans into a fresh scratch directory. Overlay the resulting computations/ on a scratch checkout for any legacy consumer referencing original paths. Publication verified each file against every original byte before factoring. No scientific data, fit, solver, or old checkout is needed for reconstruction. The historical Python version and alias ledgers remain separate.
+          """)
+          hp=topic/'HANDOFF.md'
+          ht=hp.read_text()
+          line=next(l for l in ht.splitlines() if l.startswith('Actual sparse clone/pull--rebase '))
+          ht=ht.replace(line,'Actual sparse clone/pull--rebase '+utc[:10]+' read'+head+' at'+utc[11:19]+' UTC, '+os.environ['GITHUB_RUN_ID']+'. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.',1)
+          ht+='\n[Prior H](https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+prefix+'HANDOFF.md). [Fejer inputs](notes/2026-12-10-archived-fejer-plans.md): restore all exact paths before using legacy widths/consumers.\n'
+          hp.write_text(ht)
+          with (topic/'log.md').open('a') as f:
+              f.write('\n- '+utc+' Astra-larger-6b811939: native '+os.environ['GITHUB_RUN_ID']+' restored and byte-compared '+str(len(variants))+' historical Fejer input variants to their originals from '+str(len(bases))+' full sibling bases. No new scientific run. Three governing files unchanged at '+head+'.\n')
+          for p in extra:assert (topic/p).stat().st_size<(10000 if p=='HANDOFF.md' else 100000)
+          subprocess.run(['git','add','-A','--',prefix],check=True)
+          tree=git('write-tree').decode().strip()
+          after=total(tree)
+          print('TOPIC_BEFORE',before,'TOPIC_AFTER',after,flush=True)
+          assert after<=200000000 and before-after>70000
+          (work/'message.txt').write_text('Verify historical Fejer parameter and source versions against retained sibling bases\n\nPublisher source revision '+os.environ['LARGER_PLAN']+'\n')
+          PY
+          if test -f "$LARGER_ALIAS_WORK/already-published"; then exit 0; fi
+          git commit --file="$LARGER_ALIAS_WORK/message.txt"
+          if test -z "$LARGER_PUSH_TOKEN"; then LARGER_PUSH_TOKEN="$GH_TOKEN"; fi
+          while ! git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$LARGER_PUSH_TOKEN" | base64 -w0)" push origin HEAD:main; do
+            until git pull --rebase origin main; do
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then exit 1; fi
+              sleep 10
+            done
+            python3 - <<'PY'
+          import base64,datetime,json,os,pathlib,subprocess,urllib.request
+          def git(*a):return subprocess.check_output(['git',*a])
+          work=pathlib.Path(os.environ['LARGER_ALIAS_WORK'])
+          plan=json.loads((work/'plan.json').read_bytes())
+          if plan.get('encoding')=='base64':plan=json.loads(base64.b64decode(plan['content']))
+          head=git('rev-parse','origin/main').decode().strip()
+          utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          print('REBASE_READ_HEAD',head,'REBASE_READ_UTC',utc,flush=True)
+          print(git('diff',plan['baseline'],'origin/main','--',*plan['rules']).decode(),end='')
+          for p,s in plan['rules'].items():assert git('rev-parse','origin/main:'+p).decode().strip()==s
+          hp=pathlib.Path('topics/visible-flex-larger-amplitude/HANDOFF.md')
+          ht=hp.read_text()
+          line=next(l for l in ht.splitlines() if l.startswith('Actual sparse clone/pull--rebase '))
+          ht=ht.replace(line,'Actual sparse clone/pull--rebase '+utc.split('T')[0]+' read'+head+' at'+utc.split('T')[1].removesuffix('Z')+',native'+os.environ['GITHUB_RUN_ID']+'. Three README diffs checked against'+plan['baseline']+'. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.',1)
+          ht+='\nNative source-version publication'+os.environ['GITHUB_RUN_ID']+' rebase read '+utc+'@'+head+'; all three READMEs unchanged.\n'
+          assert len(ht.encode())<10000
+          hp.write_text(ht)
+          subprocess.run(['git','add','--',str(hp)],check=True)
+          subprocess.run(['git','commit','--amend','--no-edit'],check=True)
+          tree=git('rev-parse','origin/main:topics/visible-flex-larger-amplitude').decode().strip()
+          req=urllib.request.Request('https://api.github.com/repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1',
+              headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+          with urllib.request.urlopen(req,timeout=90) as r:metadata=json.load(r)
+          assert not metadata.get('truncated')
+          size=sum(e['size'] for e in metadata['tree'] if e['type']=='blob')
+          for name in git('diff','--name-only','origin/main','HEAD','--','topics/visible-flex-larger-amplitude').decode().splitlines():
+              for version,sign in [('HEAD',1),('origin/main',-1)]:
+                  if subprocess.run(['git','cat-file','-e',version+':'+name],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+                      size+=sign*int(git('cat-file','-s',version+':'+name))
+          print('REBASE_TOPIC_BYTES',size);assert size<=200000000
+          PY
+          done
+          printf 'PUBLISHED_HEAD '
+          git rev-parse HEAD
+          git diff-tree --no-commit-id --name-status -r HEAD
