@@ -91,3 +91,7 @@
 ## R1559
 
 [Reconstructing a radial metric disk from its circle turning](results/R1559-projecting-a-radial-metric-disk-by-its-circle-turning.md). Exact turning, position reconstruction and a signed tube under the stated graph hypotheses. [Original finite-word budgets](notes/2026-12-10-r1559-physical-disk-budgets.md).
+
+## R1560
+
+[Two possible finite boundary jets on the clamped quadratic-onset disk](results/R1560-the-clamped-polar-disk-has-only-two-finite-boundary-jet-branches.md). One-sided smooth solutions agree at the rim to every order with one of two embeddings. The different infinitely flat disk admits both endpoint germs and has a macroscopic pole-curvature obstruction.
