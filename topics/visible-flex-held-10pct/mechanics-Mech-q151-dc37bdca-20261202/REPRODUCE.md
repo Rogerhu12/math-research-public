@@ -377,3 +377,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 635 — 265°保留原三步与两次整对观测
 
 [原始数值和来源](notes/batch635_retain_265_original_trial_and_both_finger_records_4f20805d.json)。执行本批唯一请求。先逐位核x2及旧试点，只复原候选几何，不重算旧力；随后用原x3复测两次。原方向、试点、斜率及功的检查不变。后读模板分列原qualified和恢复判别。
+
+## Batch 636 — H020 软指自由295°接受第14步
+
+[原始数值和来源](notes/batch636_H020_fourteen_steps_and_1540_tile_short_group_4f20805d.json)。原 c8964ade… 复核607全部原档及母场。新请求只改接收场及其读回来源，0d8500e6… 复用同网格原样条。原 α=6.53781810e−6、3.26890905e−6 与1540个已算块不动。

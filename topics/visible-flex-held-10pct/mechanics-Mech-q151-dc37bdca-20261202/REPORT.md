@@ -570,7 +570,7 @@ $\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势�
 
 | 腰指/下极、角度 | 方向 | 驻定余力 | 该场响应与比较 |
 | --- | ---: | --- | --- |
-| .2 mm软/自由295° | 1931 | G5/4096为.000208595602未驻 | 13步；每指.301024349 N、上矩−.00786416516 N·m；源、面网与中面空间待核。[实场][q151-12] |
+| .2 mm软/自由295° | 1931 | G5/4096为.000243073588未驻 | 14步；每指.301002714 N、上矩−.00786360455 N·m；源、面网与中面空间待核。[实场][q151-12] |
 | .4 mm固定/自由75° | 1824 | 四正权源均驻，最大1.9910900×10⁻⁵ | 34步，每指2.58216769/2.58215847 N，上矩+.0502569559 N·m；96×512内面峰.61523136%；源／读网／空间内峰差.000069603%／.3140453%／.0000710701%，均过2%，451重放已过。[448实场](results/runs/47967771270/extension-1-read-H040-fixed-free75-completed-441-total-gradient-field/output/current_H040_free75_total_gradient_field_and_search.json) |
 | .4 mm固定/同步返105° | 650 | 正权8/4阶.00141070155/.00141355280，均未驻 | 70步；每指2.84524953/2.84520368 N，上/下/合矩−.0265357524/−.0206873802/−.0472231326 N·m；独立源、面网与外/内空间待核。[实场][q151-15] |
 | .4 mm软/自由270° | 2447 | G5/4096、G3/4096、G5/8192均过（1.508×10⁻⁶、1.499×10⁻⁵、1.471×10⁻⁵） | 每指2.20108 N，主量源差≤.00374052%。48×512→48×1024三绝峰不变，外压/内拉1.26306%/1.25006%。2435→2447两面差17.749%/17.485%未过。 [三源对照](results/runs/47782928082/extension-1-H040-soft-free270-complete-775-material-tiles-at-the-same-2447-field/output/actual_soft_free270_independent_rules_faces_and_same_space_correction.json) |
@@ -719,7 +719,7 @@ H150五厚与D150/.6均从自然A完成0°→180°→0°（5°步73点，2.5°�
 [q151-7]: results/source_receipts/a60_M11_released_signed_barrier_and_separated_checks_4f20805d.json
 [q151-8]: results/source_receipts/two_fixed_amplitude_controls_after_304_original_readback_4f20805d.json
 [q151-11]: notes/batch619_H040_measured_fields_and_continuations_4f20805d.json
-[q151-12]: results/runs/48409837361/extension-1-read-H020-free295-after-the-573-twelve-step-total-secant-continuation/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json
+[q151-12]: results/runs/48516460140/extension-1-read-H020-original-spline-values-after-607/output/actual_H020_soft_free295_scaled_gradient_epoch_field_and_work.json
 [q151-13]: results/source_receipts/H080_sync657_same_48_steps_positive16_32_568_4f20805d.json
 [q151-15]: notes/batch619_H040_measured_fields_and_continuations_4f20805d.json
 [q151-16]: notes/batch601_verified_fields_and_continuations_4f20805d.json

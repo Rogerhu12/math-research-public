@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 635,
+  "batch": 636,
   "jobs": [
     {
-      "name": "H080-free265-1937-tiles-at-the-signed-step-0003-finger-pairs",
-      "script": "contact_H080_free265_resume_exact_recorded_finger_pairs_at_step_0003_4f20805d.py",
+      "name": "H020-free295-14steps-after-607-1540tiles",
+      "script": "contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free265_resume_1937_tiles_with_two_recorded_finger_pairs_4f20805d.json",
+        "{task}/parameters/contact_H020_original_splines_14_steps_after_607_at_1540tiles_4f20805d.json",
         "--plan-sha256",
-        "365422b6e6e58bccda21ec40df315f68104cd2b7076bd94333aec86eed32a516",
+        "5b2c4347f239bc73f2a6802b07bc1999586298cc05e110f293f4a525fd74da48",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -17,7 +17,11 @@
         "--out",
         "{out}",
         "--minutes",
-        "270"
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]
