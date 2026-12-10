@@ -163,3 +163,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 空间与特征同锁真体的整像与双边界管](results/R634-complete-geometric-bounds-on-the-simultaneously-locked-body.md)，改度量所得一个真双锁体；刚体旋转仍未配固定开握。
 
 [R634 实际双根真环带上独立指定多块空间运动](results/R634-independent-rigid-motions-on-open-patches-of-the-true-two-turn-annulus.md)，定量开握和全时reach都属同一真环带小运动，仍缺闭面与该族.05D。
+
+[R634 任一真转折缝的空间曲线均检出弯曲](results/R634-each-turning-rim-detects-noncongruence-of-a-nearby-smooth-band.md)，刚帽不能配任一侧，双活动端仍须全时真接。

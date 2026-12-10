@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：e5511f39872923af6fcba146cdba0169f9d1c6c6。
+最近读规：93880a2e766f77de2f760f72c2d721ceb2900b7f。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -58,3 +58,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 空间与特征同锁真体的整像与双边界管](results/R634-complete-geometric-bounds-on-the-simultaneously-locked-body.md)，同一改变北段后实际双锁体保持径向单叶，含边界reach≥.127，D<4.212，整像刚转位移>.2107588。
 
 - **已证明** [R634 实际双根真环带上独立指定多块空间运动](results/R634-independent-rigid-motions-on-open-patches-of-the-true-two-turn-annulus.md)，同一固定度量真环带已得开握、握径>.883、D<4.212、全时含边界reach≥.127、整像d_H≥|t|及含反射配准后≥c|t|。
+
+- **已证明** [R634 任一真转折缝的空间曲线均检出弯曲](results/R634-each-turning-rim-detects-noncongruence-of-a-nearby-smooth-band.md)，任一端与原缝无标记全等即迫使整带全等，实际开握运动的两个端圈必须都改变。
