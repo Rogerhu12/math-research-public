@@ -1,0 +1,109 @@
+{
+  "schema": "q151-literal-upper-control-column-comparison-v1",
+  "entry": [
+    "scripts/read_H020_original_upper_controls_across_K12_to_K36_and_the_angular_restrictions_4f20805d.py",
+    "af97e9e8ef248c79311b12d40dc7a01eac541cb64c4ef9060a5cba1c6fa79cb0"
+  ],
+  "case": "read-H020-H060-original-upper-control-columns-from-two-measured-frames",
+  "donor_access": [
+    [
+      "scripts/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.py",
+      "be514a055984c4a0f7691b0a97b3a71e93275a030e7f6a23c56404eb3f1c94f7"
+    ],
+    [
+      "scripts/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.py",
+      "1c4b8ac8b6af9eebadd0e8a3315765961158b0bbfbdfe75ba8a2743b0a0a7973"
+    ]
+  ],
+  "H080_request": [
+    "parameters/materialize_H080_return310_original_rows_and_peak_blocks_from_606_4f20805d.json",
+    "0b3a02585ad7e97892840d393ed4888a0fb0fa216fbc3501a757f81964371794"
+  ],
+  "H040_preserved_input": [
+    "parameters/H040_return105_continue_63_steps_and_1261_tiles_with_preserved_inputs_4f20805d.json",
+    "e8fef3632559e65e15eb09f6552ddff4008d266ac72bf734afcc953d6298c9bd"
+  ],
+  "H040_arrays": {
+    "reference_arrays/old_A_sync.npz": {
+      "bytes": 11721,
+      "sha256": "c66900f0ac1cbbc23c056265bc2f3a7f2c00391a8fe5ac2e6d2406e85a2b34e5",
+      "raw": "fd01f19d2163c35d61d76691220195548afbc50170c79499c8551093d87b3699",
+      "shape": [
+        7,
+        627
+      ]
+    },
+    "reference_arrays/A_sync.npz": {
+      "bytes": 12364,
+      "sha256": "46e860650ae7bbffed8761a9cca3d9c5944597b3275ee60add6d57a0cf5e321a",
+      "raw": "47d06edaada032384968fa6abcdb53437d3df6e08c29db3b6a7769bb7261f6c1",
+      "shape": [
+        7,
+        639
+      ]
+    }
+  },
+  "H040_manifest": {
+    "path": "results/runs/47398254849/extension-1-contact-H040-soft-sync-out115-continue-signed-G5-and-two-fingers/run.json",
+    "sha256": "1e6466776c8a53991ce587fded8f271f7859ccd3d32992d8a293b5d0cf95cf19",
+    "bytes": 28518,
+    "git_blob": "fbd3bf3ee071d1b0371653f669b966d4bbbab8eb"
+  },
+  "K36_consumer": [
+    "parameters/contact_H080_fixed_free50_from_measured_K36_membrane_peak_and_opposite_pad_4f20805d.json",
+    "75624b408126bce2120b809deee4b94c8f92c69101cd4c9eab6e348f7be61a07"
+  ],
+  "K36_preserver": [
+    "parameters/preserve_H080_free50_original_K32_K36_4f20805d.json",
+    "5e15642b308838e6b41de40facddd888eb19296040b42dd49a05c62015e4a996"
+  ],
+  "K36_preserved_input": [
+    "parameters/contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.json",
+    "7b843a35e6f0610b463ad9c0a27a199762628e6a61f6aad77f9ecd9146d0b505"
+  ],
+  "K36_matrix": {
+    "bytes": 28655,
+    "sha256": "e3787fada148ea43f7b185d1ea2e0d6ad2189829fc5ec355445644f8f5b5fcf3",
+    "raw": "383974787a1151f9c35263c3aa70e7f9485e70a813414e4f01c8312c06eec878",
+    "shape": [
+      6,
+      1863
+    ]
+  },
+  "K36_manifest": {
+    "path": "results/runs/47565662588/extension-1-contact-H080-fixed-free-out50-actual1653-to1857-K32-K36-fine-kp256/run.json",
+    "bytes": 28338,
+    "sha256": "02a8a630ee6559b1f07b38daccf24c2bd0a83a38f46054b712fb4da6c4bdd549",
+    "git_blob": "93e81bf0da09f1bb1cecb94c7f2e236ef34c1813",
+    "commit": "57970cfc5338b0d6a269397a17388053cb714c09"
+  },
+  "H020_registration": [
+    "parameters/assemble_the_original_H020_free295_K12_to_K36_natural_frame_4f20805d.json",
+    "d89bfe3b36b3741f9ac63ec35878700462bc189a4681e227a5011c6c01d8d830"
+  ],
+  "H060_radial_registration": [
+    "parameters/H060_F15_radial_frame_matrices_at_the_original_source_registrations_4f20805d.json",
+    "258a69c01a61d4bd4d910fe87e02a603f51889505aac9df2204de44ccebc5496"
+  ],
+  "H060_witness": {
+    "source": [
+      "results/runs/48521547449/extension-1-read-H060-recovered-M20-and-retained-force-in-2961-directions/output/H060_signed_low_six_dual_force_at_the_actual_point.json",
+      "6e2bec3a0f2fe046294076d9d189223dbc58a319f9fb3675cf330882e804e6c2"
+    ],
+    "commit": "6d19accd6668fdbbd30e9760ed07252b9d93eac8",
+    "bytes": 4324,
+    "git_blob": "83739683cdc8ec3e1c48a22f19f312ed6ec9bea0",
+    "registered": [
+      {
+        "A_sha256": "2e60a1c55a77b62acff1e46257c33f89f437964fea3900d8733e10c302195d6d",
+        "H0_sha256": "fb98c3d641afd647848334761e71fa5762fa4fc1d1f4db2d330e6c7c7bfe129c",
+        "W_sha256": "1f7ae7ba52bc0cae0ed4722c4b037b823b2db981b5a1a9a9573eee50148a760e"
+      },
+      {
+        "A_sha256": "77bbc6336ed8bdd6f93c7c523bfaa0492a8cacafc4550bfa32d53ddf0f341b9a",
+        "H0_sha256": "60fb1dbb25ea35f1841de4628f0fee067150810beb575b2810f0c78d6c6083d0",
+        "W_sha256": "b9149fccaf3d824cec15f1d924855d7944f572367ce70e76adcd3ec014da1cac"
+      }
+    ]
+  }
+}

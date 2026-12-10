@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-H060-original-upper-control-columns-from-two-measured-frames",
+  "script": "read_H020_original_upper_controls_across_K12_to_K36_and_the_angular_restrictions_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_original_upper_controls_across_K12_to_K36_and_the_angular_restrictions_4f20805d.json",
+    "--plan-sha256",
+    "2382dbf83206aa5a220e1012288c53e7c746987bafa5f6b1655c994012d4140e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

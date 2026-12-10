@@ -103,8 +103,56 @@ def mirror_in_git(path, size, archive_id):
     return not (archive_id.isdigit() and int(archive_id) > 0 and accepted_point_duplicate(path))
 
 
+# Share the identical deferred-key dictionary only when every byte can be restored.
+# The status remains explicitly deferred. New errors or any changes use the full record.
+REPEATED = 'results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/source_manifest_merge_4f20805d.json'
+REPEATED_BYTES = '3d3766c6165461056890b4a7dd192c20929a184a4de1e61753c7bd01ffad9d77'
+REPEATED_REF = '2d08f22442bf812226da335ea6b0709b99abf642'
+SHARED = ('verified_receipt_sha256','deferred_receipts','identical_keys')
+
+
+def expand_deferred(obj, template):
+    if obj.get('shared_unchanged_fields') != [REPEATED_REF, REPEATED, REPEATED_BYTES]:
+        raise ValueError('Different immutable dictionary')
+    if hashlib.sha256(template).hexdigest() != REPEATED_BYTES:
+        raise ValueError('Different original merge document')
+    baseline = json.loads(template)
+    return {k:baseline[k] if k in SHARED else obj[k] for k in baseline}
+
+
+def repeated_fields(path, obj):
+    if not (obj.get('publication') == 'with_deferred_items' and
+            obj.get('original_manifest_sha256') == obj.get('result_manifest_sha256') and
+            obj.get('added_keys') == [] and obj.get('retained_different_keys') == []):
+        return False
+    if len(path.parents) < 5 or path.name != 'source_manifest_merge_4f20805d.json':
+        return False
+    template_path = path.parents[4] / REPEATED
+    if template_path == path or not template_path.is_file() or template_path.is_symlink():
+        return False
+    tmp = path.with_suffix('.repeat.tmp')
+    try:
+        template = template_path.read_bytes()
+        omitted = {k:v for k,v in obj.items() if k not in SHARED}
+        omitted.update(shared_unchanged_fields=[REPEATED_REF,REPEATED,REPEATED_BYTES],
+                       deferred_count=len(obj['deferred_receipts']))
+        restored = expand_deferred(omitted,template)
+        if (restored != obj or
+                (json.dumps(restored,indent=2,ensure_ascii=False)+'\n').encode('utf-8') != path.read_bytes()):
+            return False
+        tmp.write_text(json.dumps(omitted,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
+        tmp.replace(path)
+        return True
+    except (OSError, KeyError, ValueError, TypeError):
+        return False
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
 def compact_unchanged_manifest(path):
     obj = read_object(path)
+    if repeated_fields(path, obj):
+        return
     verified = obj.get('verified_receipt_sha256')
     identical = obj.get('identical_keys')
     before = obj.get('original_manifest_sha256')
