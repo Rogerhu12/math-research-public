@@ -59,3 +59,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 - [R1564](results/R1564-a-thick-closed-initial-s4-surface-with-the-true-sleeves-and-mixed-receiver.md) supplies one complete thick initial $g_0$, genuine negative-curvature receiver and positive-width true sleeves on the same closed body. Continue the actual full connecting tensor at finite times and certify the whole tube. [Exact initial proof and two previous continuous-position attempts](notes/2026-12-10-r1564-continuous-position-and-true-sleeve-records.md).
 
 [R1633](results/R1633-the-full-pole-chord-on-every-thick-isometric-realization-of-the-matched-sphere.md) The R1594 route needs a different material witness. Even with arbitrary glancing and independent polar disks, the two poles alone cannot give the threshold on an exact thick solution.
+
+[R1638](results/R1638-a-thick-bent-plate-with-two-developable-faces-and-six-material-marks.md) The saddle-edged plate needs an actual full-metric extension on the two broad sides. Keep the exact face and end traces and all six material marks, and recheck the tube on any changed body.

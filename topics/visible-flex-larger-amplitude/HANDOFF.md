@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: fe787df900f8704e37d1c2b9684a295f7f8d24f7
+Latest README comparison: b169ab7bb10150a05ed3da071b5988724feb5b8d
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -34,3 +34,5 @@ The fixed full metric between the true R1600 polar caps and the waist, all-time 
 [R1635](results/R1635-a-whole-sphere-weak-radial-equation-and-a-shared-finite-clock.md) gives a first-derivative weak equation on the complete fixed R1600 sphere, solves its constant exactly and retains both real endpoints through a shared temporal clock. Dense tests with uniform spatial and temporal compactness suffice for an exact global embedding. The [two whole-sphere budgets](notes/2026-12-10-r1635-whole-sphere-radial-tests-and-joint-clock.md) retain all 28 strong and 14 joint-clock stages. The fine reflected terminal Gram is $.03449$ in the strong test. Neither computation gives a fixed-metric connection.
 
 [R1636](results/R1636-the-full-two-mirror-metric-from-signed-gaussian-area.md) recovers the entire marked metric from one rectangular modulus, the total area and the signed Gaussian curvature measure. Its Fourier tail gives a global Gram bound. A real mirror point allows physical variation of the modulus throughout the selected branch. [The whole-shape tests](notes/2026-12-10-r1636-gaussian-area-on-the-entire-marked-torus.md) change the measured modulus and area, with terminal Gram errors still above $.60$.
+
+[R1638](results/R1638-a-thick-bent-plate-with-two-developable-faces-and-six-material-marks.md) gives a bent plate with two entire isometric faces and isometric ends. Two explicit side choices fail a path-length or curvature-sign condition. A modified wide saddle side has $D_0<9.95$, reach $\ge.999$, six-label motion $>2$ and image discrepancy $>.42$. A common metric on the two side strips is still open.
