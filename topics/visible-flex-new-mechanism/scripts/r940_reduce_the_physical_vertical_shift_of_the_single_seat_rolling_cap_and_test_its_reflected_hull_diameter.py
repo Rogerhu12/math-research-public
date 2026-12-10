@@ -34,18 +34,26 @@ def main():
         normal=NormalMap(r,*cfg['chart'])
         sv=np.r_[.007,np.linspace(.025,.97,55),.987,.997];u=TAU*(np.arange(237)+.173)/237
         ns=normal.mesh(sv,u)
-        for st,sh,q,delta,donor in cfg['designs']:
+        for st,sh,q,delta,axes in cfg['designs']:
+            rim_N=N[::4];rim_support=dot(Y[::4],rim_N)
+            nz=rim_N[:,2]
+            if np.max(nz)>=-1e-6:raise ValueError(("unsafe normal sign",float(np.max(nz))))
+            # Leave strict donor margin at EVERY input direction, and pay soft-max competition separately.
+            donor_alt=np.max((np.linalg.norm(rim_N*np.array(axes),axis=1)-rim_support+.0008)/(-nz))
+            donor=[float(donor_alt)]+axes
             param=[st,sh,q,delta,1.e-12,donor]
             shape=ConvexJoin(r,cv,param,7,4)
             zb=N[::8];y=Y[::8];d=np.r_[np.array(donor[1:])];o=np.array([0,0,donor[0]])
             top=zb@shape.centers.T;val=np.c_[top,zb@o+np.linalg.norm(zb*d,axis=1)]
             mx=val.max(axis=1);soft=mx+st*np.log(np.exp((val-mx[:,None])/st).sum(axis=1))
             rim=float((dot(y,zb)-soft-sh*(zb[:,2]+q)-delta).min())
-            if rim<=0:continue
+            if rim<=0:
+                runs.append(dict(radius=ro,param=param,rim_dominance=rim));continue
             loc=ns['phi'].ravel();be=ns['beta'].ravel();X0=[];Q0=[]
             for i in range(0,len(loc),270):
                 try:x,y=shape.anchors(loc[i:i+270],be[i:i+270])
-                except ValueError:x=[];break
+                except ValueError as ex:
+                    runs.append(dict(radius=ro,param=param,error=str(ex),rim_dominance=rim));x=[];break
                 X0.extend(x);Q0.extend(y)
             if len(X0)!=len(loc):continue
             xs=np.asarray(X0);qs=np.asarray(Q0);a=qs[:,0];b=qs[:,1];c=qs[:,2]
@@ -56,7 +64,7 @@ def main():
                 continuous_curve_sample_acceleration=float(np.linalg.norm(Ypp,axis=1).max()),contact=shape.track)
             runs.append(row);score=100*np.maximum(0,cfg['required_r']+.0003-mr)+5*np.maximum(0,.004-fl)+ds
             wallet.append((float(score),len(runs)-1))
-    if not wallet:raise ValueError('no full base shape was usable')
+    if not wallet:raise ValueError(str(runs))
     for _,idx in sorted(wallet)[:4]:
         q=runs[idx];ro=q['radius'];cv=Curve(raw,ro);Y=cv.data(u0)[4]
         tau,shift,level,delta,dc,donor=q['param']
