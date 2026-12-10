@@ -7,7 +7,15 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
-## 真实剩余命题与本轮变化：R1585–1589
+## 直接剩余命题：R1590–1595
+
+1. **原曲线的同一有限残群。** 对 $p\equiv-1\bmod360$，令 $\alpha=\psi\bmod p$，$\varepsilon=[\alpha]$，$B_p$ 是 $f_p=\theta(\psi\varepsilon^{p-1})$ 在指定系数素位的整个 divisible-coefficient Bloch–Kato Selmer 群。[R1595](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md) 在此进度相对密度一的素数上证明 $L(f_p,1)\ne0$、$B_p$ 有限且 $B_p[p]=\mathrm{Sel}_p(E_{225}/\mathbf Q)$（选定残同构）。**若无穷多个这样的 $p$ 有 $\#B_p[p]<p^4$ 即完成**，因原群有两个独立点且残维数为偶数。有限伴随本身不能控制其阶。普通方向 [R1592](results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md) 给任意固定 $j=0$ 有限族同时的通常残维数上界 $(e^{-\gamma}/2+\epsilon)p/\log\log p$，计数 $X^{1-o(1)}$；还不是常数界。
+2. **同一射线的分母。** 普通 $p=\pi a$，$E_1[a^h]$ 上取本原 $Q$，$\Delta=\mu_{p-1}$，$D=p^{h-1}$。令 $b_j=\sum_{\epsilon\in\Delta}C_a([\epsilon(1+p)^j]Q)$。由 [R1593](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)，$D^{-1}\sum_{j=0}^{D-1}j b_j$ 在 $(a)$ 总整，在 $(\pi)$ 的分母指数为 $(h-1-v_p(A))_+$，其余只有固定分母。**须证无穷 $p$ 各有某个 $h$ 出现此分母。** 高阶循环原函数从首非零阶起斜率恒一。原截面、参考在足够深层每允许 tame 筒皆为单位，仍不能排除总矩抵消。
+3. **不同读数共用的缺口。** [R1590](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md) 的单小整数表在 $h\ge4$ 的零均值本原部分秩已达 $(p-1)^2p^{h-2}/6$，待证增广再添一维；即上项的同一个 $A\ne0$。[R1594](results/R1594-the-ordinary-hasse-coordinates-of-the-original-section.md) 从单个 Hasse 导数得到各阶可分除点域；非平射线读数与平凡角色的一导不能互换。[R1591](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md) 的各个非平辅助角有真研究素数二阶与局部正规基，平凡角还缺原曲线二阶。原两点的三个 ordinary 高度的**线性**独立本身不推出二次行列式非零。
+
+这轮新增了与原残 Selmer 群整相等的有限比较对象，缩小了局部比较缺口，未消除无穷素数阶数界。其余已付的原式与不同的充分命题保留在下方。
+
+## 其余原命题：R1585–1589
 
 **还没有减少到有限个待验素数。** 以下全用固定的 $E_{225}$，固定 $K=\mathbf Q(\sqrt{-3})$。每条都要求无穷个研究素数；固定辅助素数的角、扩域或同一未知数的不同读数不代替它。
 
