@@ -10,7 +10,7 @@
 
 [前H全链](notes/2026-12-10-before-the-next-belt-after-the-common-turning-bound.md)。2ec7ce73原六标任拓扑已退。真Beta口f42e47ba强制支撑/正帽唯一/径g两镜，b2dd6955共同转角，48541430974原.8845窗精确正径盘已退，45de7136 GC不重跑旧口；另换保护R和非保护ρ；48533193271/J149105634747端圈指标art16399617322与紧凑c515+41fc2771冻g加层，接实回件。另f349两真父fb18bc99独谱27.242与6ffcc094独谱.372021独焦超均仅修复。
 
-[加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；新4.24口真实4096角异号已得，原径向在新物负。
+[加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；[4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md) V8 4096角直接/积分.13179、两镜+.42924/−.12293，普通径向负；新正盘实形求解已触。
 
 ## B global：保留真扫圆腰，改变负径规
 

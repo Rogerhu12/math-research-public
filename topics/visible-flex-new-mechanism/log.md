@@ -406,3 +406,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - 2026-12-10 A：[加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)。负纬由同方位Yz单调，正纬由镜向支撑，统一A流给全管。
 
 - [同腰较强负带与全纬曲率矩](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新恒负段的两供体长度差数值异号。任正径盘W′=2CC′(ab−K)，给周向曲率方差及混合项的整圈预算。
+
+- A 2026-12-10 [4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md)。新ρ、d=.7,a=.31,δ=1/8192，V8实算至4096。转入同刻同圈完整GC及物理射线独检；源r940_balance_the_entire_positive_curvature_disk_on_the_new_424_port_and_develop_its_physical_rays.py。不是旧Beta d=.6或旧d=.5。

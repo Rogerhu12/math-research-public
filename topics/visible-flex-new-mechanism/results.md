@@ -196,3 +196,5 @@
 - [加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)：N·AY在真边正，Yz正、两镜且偏心支持时延到全正帽。A轨道同时排所有内外平行面碰撞，不需普通径向正。
 
 - [两个真实调和峰与一个冻结张量同时下降](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。3/8 物理步使独立峰低于 .330375，较强调和比仍迫使共同误差大于 .05086228。
+
+- [4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md)：新腰V8四档真物，最细的全对与法向积分正，真供体两经长异号；非连续末证。
