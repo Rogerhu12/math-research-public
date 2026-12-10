@@ -31,3 +31,9 @@
 本地重连：2026-12-10 UTC，部分克隆 /tmp/rank2-1118 的初读 11:19:14 6699a602ac0be009da30613cf02fed63c3352799，实际 pull --rebase origin main 11:19:22 1b328035ab8f9ec70968ae3e4e7cade8667f92a9、11:21:15 b25d0037b27514b590311578964b919da3b2cd28。终端断开，GitHub 集成限流。新部分克隆 /tmp/rank2-1125 确认前次请求未到远端，实际拉取 11:26:11 801eabb4b8a7ba0ef8b1951c0a339473b5763eab、11:27:11 3263f3609964fb643bebd2b7a574eaac2455c5e5、11:28:25 f6607a5a4bbb291255681d17e8f8e2a6bcca2416。再次断开，/tmp/rank2-1131 部分克隆重新核对请求，11:32:16 实际拉取 8dbc50f699f861bf538491d9ba67945960bdb6de、11:33:32 77e346fc7c9acc4f352762697bee77da81bebecd、11:34:33 ea1ea6bfa607fb4b861c47409ef611f801568892、11:35:27 6687a2571c9a38bfbb16c2b9ad201c94940c7b94。各次都比较了根 README 与本课题 README，均与已读版本相同。原生在多次非快进重试中再次断线，恢复小文本通道后登记至上述 run，含两次被拒后立即 pull --rebase 重推，均已成功。
 
 R1590 的原始积分平均已给定一组小整数代表的精确局部秩。下一原对象是同一方向的代数除点值：对每层作零均值循环原函数，连通处总整，另一素位的分母指数精确为 (h−1−v_p(A)) 的正部。须排除无穷研究素数的全层整性；不能把非平分量的非零当作零均值条件的失败。完整源见[秩](notes/2026-12-10-the-exact-algebraic-rank-of-the-primitive-connected-trace-values-and-the-one-missing-direction.md)、[相反射线](notes/2026-12-10-the-exact-opposite-ray-fourier-transform-of-every-ordinary-cylinder-of-the-original-section.md)、[两素位](notes/2026-12-10-the-two-local-denominator-ideals-of-the-same-cyclic-primitive-on-one-ordinary-ray.md)。
+
+### R1590补证：Independent period translates and the actual residue transform
+
+原积分的不同周期平移在亚纯标架线性独立。原普通一导的任意精度由真留数重构，首位只需2p−1阶。[完整证明](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md)。
+
+实际同步：2026-12-10 11:40:45 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c03cf2172de6145d0d7aa4f21c9c233c38645637**；相对前次已读提交，根 README 与本课题 README diff 均为空。
