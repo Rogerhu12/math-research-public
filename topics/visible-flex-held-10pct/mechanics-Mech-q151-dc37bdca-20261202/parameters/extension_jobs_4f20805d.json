@@ -1,15 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 628,
+  "batch": 629,
   "jobs": [
     {
-      "name": "H060-F51-measure-original-paired-tiles-151-to-158",
-      "script": "measure_H060_F51_independent_paired_tiles_from_a_verified_physical_cursor_4f20805d.py",
+      "name": "H080-free265-resume-step-0003-and-1937-paired-tiles",
+      "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+        "{task}/parameters/contact_H080_free265_resume_step_0003_and_1937_paired_tiles_4f20805d.json",
         "--plan-sha256",
-        "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43",
+        "c96ee1262795cd69a1355a4f528a06235f2436265e42b4f06648b397ccb408f6",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-free275-resume-step-0003-and-538-paired-tiles",
+      "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_free275_resume_step_0003_and_538_paired_tiles_4f20805d.json",
+        "--plan-sha256",
+        "1848dac594ee8b43531ea09418dabe97bead3cbc1f4019851e8b4f4c3952f14b",
         "--cache",
         "{cache}",
         "--grid-dir",

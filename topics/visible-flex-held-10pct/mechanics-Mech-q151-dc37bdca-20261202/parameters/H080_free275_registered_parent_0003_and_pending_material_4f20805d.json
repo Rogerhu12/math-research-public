@@ -1,0 +1,42 @@
+{
+  "schema": "q151-H080-specific-later-accepted-pair-v1",
+  "degree": 275,
+  "index": 3,
+  "source": {
+    "archive": {
+      "archive_bytes": 232231716,
+      "archive_id": 16383805749,
+      "archive_name": "q151-extension-48466584917-1-H080-free275-resume-second-parent-with-3827-paired-tiles",
+      "archive_sha256": "007b3117dec4b8b0fefaae2cc0caf21f36d136c1a7cfbce86a8d8bdd299399dc",
+      "job_id": 148880140915,
+      "run_id": 48466584917,
+      "source_commit": "01544a5ba2a72b29734a02be9ece9274805c5c46"
+    },
+    "job": [
+      "parameters/contact_H080_free275_resume_the_registered_second_parent_and_3827_paired_tiles_4f20805d_job.json",
+      "ce106b30af8662fa2b025fa2d2546439a5c5394c19b9b30dde822f4cc1dbefc8"
+    ],
+    "plan": [
+      "parameters/contact_H080_free275_resume_the_registered_second_parent_and_3827_paired_tiles_4f20805d.json",
+      "037606aac6ada5c05576236e5a1e9d5b1693a8991f9375badd1447a36b8058af"
+    ],
+    "readback": [
+      "results/runs/48507721446/extension-1-read-H080-free275-after-second-parent-and-3827-paired-tiles/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+      "35bcdd0a29c894df44609cceb8e729a12518177626ae78ca9993371232f158e8"
+    ]
+  },
+  "state": [
+    "search/states/9e0eaf3c43b87af75fd1fa32f0aca90326ae73e8d4d6051d7b01135cba5b886d.npz",
+    100199,
+    "9e0eaf3c43b87af75fd1fa32f0aca90326ae73e8d4d6051d7b01135cba5b886d"
+  ],
+  "material_readback": [
+    "results/runs/48507721446/extension-1-read-H080-free275-after-second-parent-and-3827-paired-tiles/output/H080_new_coordinate_material_0000.json",
+    "291531b8639edee3027d73b85af6a2b6bdbcc33b084cbf3ee1fd55c00ff34c1c"
+  ],
+  "work": [
+    "search/step_0003/group_000/work.npz",
+    50986,
+    "7b7eaa8f65d54f44a9cc8914e719d021d4ecb0b25e429350c5fca4e0cca37f2a"
+  ]
+}

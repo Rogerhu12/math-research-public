@@ -1,0 +1,19 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
+    "a8945f8cef80662faa5a3f349d60460cf2e56f124d468e5b4b595398c0d72540"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free265_resume_step_0003_and_1937_paired_tiles_4f20805d.json",
+    "c96ee1262795cd69a1355a4f528a06235f2436265e42b4f06648b397ccb408f6"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free265_resume_step_0003_and_1937_paired_tiles_4f20805d_job.json",
+    "ed22b612fd71130c5a69cec678d1f7e9feaa3658f0b3b50922c363befe1175b4"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null,
+  "reader_case": "read-H080-free265-resume-step-0003-and-1937-paired-tiles"
+}
