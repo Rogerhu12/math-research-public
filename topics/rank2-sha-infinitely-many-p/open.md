@@ -8,6 +8,17 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。其中保留原 Euler 核、Heegner 塔、全旧标和以前尝试的逐字记录；沿其链接读取更早结论。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。下面只列现在可以推进的原命题和已经支付的输入。
 
+## 当前优先接口：固定几何、普通类和实际分母
+
+真实参考还可取 $R_*=a_{22500}/a_{22500}(0)$，仍有同一个 $F'_p(0)$，固定载体换成秩零 $E_{144}$。R1570 的固定 $T_7,T_{13}$ 算子及有理 winding functional 已精确读出原标量的 $9/20$ 倍；三次域改为 $\mathbf Q(\sqrt[3]{10})$，degree-$27$ isogeny 仍保整个 usual 主部。辅助曲线秩零没有消去原非平三次槽。
+
+- **完整惯性几何输入。** R1571 已以一个固定 Jacobian 的代数对数 $\mathcal Z$ 消掉全部 CM Euler 因子，唯一标量为 $\gamma_p=-48D\log_p(g_p)F'_p(0)/\delta$。在固定正密度惯性集上，真实 angular theta 是严格邻域的过收敛微分，proper CM 上同调投影正好为 $\kappa_pF'_p(0)[f_c\,dq/q]$。仍须证明其原 cup pairing 在无穷 $p$ 非零；普通 wide open 上的原函数不等于可跨 supersingular 中心的全局原函数。
+- **固定圆锥的完整标记。** [R1574](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md) 将所有原 $u_{n,c}$ 写成固定 $B_3$ 圆锥上模数 $\{0,\infty\}$ 的广义 Abel–Jacobi 值；primitive $p^{2h}$ shell 恰为同一最大阶中 $\mathbf Z+p^{2h}\mathcal O_K$ 的全部 optimal embeddings，原整数旧权仍在。完整 [Hecke 递推](notes/2026-12-10-one-fixed-conic-function-and-the-complete-hecke-recurrence-for-the-marked-cm-shells.md) 用同一个有理函数和单一 two-step operator 产生每层，并把原日志读到固定点 $z=1$。继续求固定旧 Hecke 分量的算术周期；不能丢掉有限旧状态，也不能把判别式随 $p$ 变的 Drinfeld 商当固定曲线。
+- **真正普通全局类。** [R1572](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md) 在固定 $S_3$ 三循环素数上使用 $(f_{144},g_{300},g_{300})$，保实际 Hsieh $(d_f,d_g,d_h)=(10,81,1)$、$U_{10}$ 和迹。原同号底层类非零与通常主部有限等价；异号的 $X=0$ slice 是真正恒定的 $V_{144}$，其全局一导等于原未知标量乘非零 Beilinson–Kato 类。两条 scalar 路径在每个 Fourier 指数上相同。$q^{13}$ 的固定 $7$-unit 对数虽非零，仍未传过最终 $f_{144}$ 投影；[全局 trace 检查](notes/2026-12-10-the-ordinary-and-signed-traces-of-the-cubic-diagonal-deformation.md) 已说明两条 trace 共用同一标量、恒定系数的 Bockstein 为零，有限局部 valuation 截断的真实 trilinear 投影也全零。下一输入须是保这条几何类的全局互反，不是再次选择非零生成元。
+- **同一原矩阵的真实分母。** [R1573](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md) 给 $a_{5625}$ 整区间、任意固定六倍 stride 的公因子，以及 degree-$90$ 实际线系整窗的每一个 Smith 因子。惯性主项精确为 $N\sum_{q\ {\rm inert}}\log q/(q^2-1)$，余量 $O(\sqrt N\log N)$；固定 stride 的恢复常数尚非随 stride 统一。[增长秩证明](notes/2026-12-10-a-growing-rank-for-the-actual-theta-ratios-on-short-windows-of-any-six-divisible-stride.md) 更给真实 $U/V,U/B$ 同一短窗在外素的例外权 $\ll\tau(s)d\sqrt Q\log Q$。现在必须把它用于同一个 Hankel 子式或同一个 determinantal ideal，支付全部素数和原始整格指数；各素数可选不同列不能直接乘成同一子式的结论。
+
+以下保留各入口所用的完整原定义和此前已经关闭的替代步骤。
+
 ## 一、固定惯性曲线：保原数据的矩阵
 
 对充分大惯性 $p$，真实原端点满足
