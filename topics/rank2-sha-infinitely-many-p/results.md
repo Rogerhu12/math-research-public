@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1695（Finite and singular localizations of the ring class Robert units）**。实际 Robert 单位取二次环类迹后，分裂单素理想上的有限与奇异比较只在一侧出现奇异量。[完整证明](results/R1695-finite-and-singular-localizations-of-ring-class-robert-units.md)。
+
 - **R1694（The first ordinary moment on the dual Frobenius kernel）**。用对偶 Frobenius 的首层核与固定标记导数给出原普通一阶对数矩的有限域迹。[完整证明](results/R1694-the-first-ordinary-moment-on-the-dual-frobenius-kernel.md)。
 
 - **R1693（The reduced primary groups for an arbitrary free Selmer plane）**。任意自由严格平面上算出完整域两个符号的有限商及循环差分的两向像长。[完整证明](results/R1693-the-reduced-primary-groups-for-an-arbitrary-free-selmer-plane.md)。
