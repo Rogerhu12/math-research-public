@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 707,
+  "batch": 708,
   "jobs": [
     {
-      "name": "H080-free-resume-M20-directions-after-0-complete-restrictions",
-      "script": "H080_free_resume_original_directions_after_0_matched_levels_4f20805d.py",
+      "name": "H080-return310-contact-replay-and-original-pressure-change-at-step-14",
+      "script": "H080_return310_original_pressure_correction_and_contact_dispatch_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_free_resume_original_directions_after_0_matched_levels_4f20805d.json",
+        "{task}/parameters/H080_return310_original_pressure_correction_and_contact_dispatch_4f20805d.json",
         "--plan-sha256",
-        "ee13a84b447c68f0843bfeb366192cbaaad30e90d54c421dc172c6daba2a8083",
+        "41d199140be101293d5949cc548538515e189d998452c1e6c46a136b6c600f3a",
         "--cache",
         "{cache}",
         "--grid-dir",

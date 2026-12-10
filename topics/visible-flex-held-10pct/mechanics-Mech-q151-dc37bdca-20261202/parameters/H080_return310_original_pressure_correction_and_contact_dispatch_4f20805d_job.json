@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-contact-replay-and-original-pressure-change-at-step-14",
+  "script": "H080_return310_original_pressure_correction_and_contact_dispatch_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_return310_original_pressure_correction_and_contact_dispatch_4f20805d.json",
+    "--plan-sha256",
+    "41d199140be101293d5949cc548538515e189d998452c1e6c46a136b6c600f3a",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
