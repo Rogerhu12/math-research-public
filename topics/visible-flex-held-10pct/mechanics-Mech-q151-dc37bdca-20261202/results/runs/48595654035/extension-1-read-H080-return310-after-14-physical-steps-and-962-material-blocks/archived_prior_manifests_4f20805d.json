@@ -1,0 +1,8 @@
+{
+  "source_commit": "4f9f053de1539c373f4a3031557ff799345e3c3c",
+  "retained_current_manifest": "results/runs/48595654035/extension-1-read-H080-return310-after-14-physical-steps-and-962-material-blocks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1815,
+  "tracked_directory_before_bytes": 198705877,
+  "registry_sha256": "049ab7a71e261017dae455a112f79041db67a307e751deb80969a802120a1f9f"
+}
