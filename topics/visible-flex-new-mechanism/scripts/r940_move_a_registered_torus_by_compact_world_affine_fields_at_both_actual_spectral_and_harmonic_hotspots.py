@@ -8,7 +8,8 @@ from flint import arb,ctx
 import actual_affine_world_after_parallel_windows as previous
 import compact_affine_moments as local
 from fit_compact_physical_fields import Fit
-from selected_compact_affine_input import ID,ZIP
+from finite_compact_world_cones import Finite
+from selected_compact_affine_input import ID,ZIP,KIND
 from affine_conformal_rows import Periods
 from finite_cylindrical_world_cones import spectrum
 from physical_conormal_world import focal
@@ -23,33 +24,42 @@ PARAMETERS='the_actual_compact_world_affine_torus_control_tensors_and_material_c
 class Source:
     def __init__(self,p):
         b=json.loads((p/'bound_complete_physical_parent.json').read_text())
-        rec=json.loads((p/previous.OUTPUT).read_text())
-        if b['run']!=ID or b['sha256']!=ZIP or rec['parent']!=previous.ID:
-            raise ArithmeticError('wrong actual affine parent')
-        class ParentFiles:
-            def __truediv__(self,key):
-                if key=='bound_complete_physical_parent.json':
-                    return SimpleNamespace(read_text=lambda:json.dumps({'run':previous.ID,'sha256':previous.ZIP}))
-                return p/key
-            def __fspath__(self):return str(p)
-            def __getattr__(self,key):return getattr(p,key)
-        A=previous.Current(ParentFiles())
-        if A.world!=rec['input_world'] or A.ref.sha!=rec['target']:raise ArithmeticError('changed underlying tensor')
+        if b['run']!=ID or b['sha256']!=ZIP:raise ArithmeticError('wrong physical input archive')
+        if KIND=='signed_profile':
+            if ID!=previous.ID or ZIP!=previous.ZIP:raise ArithmeticError('affine and compact controls have different input profiles')
+            rec=json.loads((p/previous.INPUT).read_text());chosen=rec['selected']
+            A=previous.Current(p);self.clock=A.clock.copy()
+            self.bank=np.zeros((1,len(self.clock),6),dtype=np.int64);self.world=A.world
+            self.mark=[arb(x).lower() for x in A.mark];self.image=arb(A.image).lower()
+            self.peaks=np.array(rec['source_witness'])
+        elif KIND=='affine':
+            rec=json.loads((p/previous.OUTPUT).read_text())
+            if rec['parent']!=previous.ID:raise ArithmeticError('different underlying signed parallel profile')
+            class ParentFiles:
+                def __truediv__(self,key):
+                    if key=='bound_complete_physical_parent.json':
+                        return SimpleNamespace(read_text=lambda:json.dumps({'run':previous.ID,'sha256':previous.ZIP}))
+                    return p/key
+                def __fspath__(self):return str(p)
+                def __getattr__(self,key):return getattr(p,key)
+            A=previous.Current(ParentFiles())
+            if A.world!=rec['input_world'] or A.ref.sha!=rec['target']:raise ArithmeticError('changed underlying tensor')
+            chosen=rec['selected']
+            with np.load(p/'the_full_endpoint_fixed_affine_torus_world_controls.npz') as z:
+                if int(z['selected'])!=chosen or int(z['denominator'])!=previous.DEN:raise ArithmeticError('bad affine controls')
+                self.clock=z['clock'].copy();self.bank=z['ticks'][[chosen]].copy()
+            self.world=hashlib.sha256(A.world.encode()+self.clock.tobytes()+self.bank[0].tobytes()).hexdigest() if chosen else A.world
+            if self.world!=rec['world']:raise ArithmeticError('different affine world')
+            self.mark=[arb(x).lower() for x in rec['signed']];self.image=arb(rec['image']).lower()
+            self.peaks=np.array(rec['witnesses'][chosen])
+        else:raise ValueError('unknown source field')
         self.original=A;self.ref=A.ref;self.D=A.D;self.r=A.r;self.ts=A.ts;self.qh=A.qh;self.g=A.g
-        chosen=rec['selected']
-        with np.load(p/'the_full_endpoint_fixed_affine_torus_world_controls.npz') as z:
-            if int(z['selected'])!=chosen or int(z['denominator'])!=previous.DEN:raise ArithmeticError('bad affine controls')
-            self.clock=z['clock'].copy();self.bank=z['ticks'][[chosen]].copy()
-        self.world=hashlib.sha256(A.world.encode()+self.clock.tobytes()+self.bank[0].tobytes()).hexdigest()
-        if self.world!=rec['world']:raise ArithmeticError('different affine world')
-        self.mark=[arb(x).lower() for x in rec['signed']];self.image=arb(rec['image']).lower()
-        self.peaks=np.array(rec['witnesses'][chosen])
         self.anchors=np.vstack((self.peaks[:,1:],[[.13,.21],[.39,.73],[.71,.34],[.84,.89]]))
         self.radius=float(self.D)*.32
 
     def frame(self,t,q,material=False):
         raw=self.original.frame(t,q,material)
-        return previous.transform(*raw,previous.values(t,self.clock,self.bank)[0])
+        return raw if KIND=='signed_profile' else previous.transform(*raw,previous.values(t,self.clock,self.bank)[0])
 
     def centers(self,t):
         return self.frame(t,self.anchors,True)[0]
@@ -101,7 +111,8 @@ def build(A,clock):
             audits.append([t,err])
         model=Fit(raw,H,A.r,centers,A.radius);ls=[]
         for k,(trust,guard,mix) in enumerate(((.005,.9996,0.),(.011,.9993,1.5),(.017,.9992,3.)),start=1):
-            cp,stat=model.solve(trust,guard,np.log(v/target),J,mix)
+            active=Finite(raw,H,A.r,centers,A.radius) if k==3 else model
+            cp,stat=active.solve(trust,guard,np.log(v/target),J,mix)
             ticks=np.rint(cp*DEN).astype(np.int64)
             if t<1.:bank[k,j]=ticks
             else:

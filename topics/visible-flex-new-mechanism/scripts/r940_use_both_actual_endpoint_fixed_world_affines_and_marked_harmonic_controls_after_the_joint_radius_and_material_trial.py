@@ -191,7 +191,7 @@ def main():
     macro=[endpoint_bounds(A,row[-1]) for row in bank]
     valid=[i for i,v in zip(eligible,feet) if i and v[2:].max()<1. and min(macro[i][0])>arb('.3') and macro[i][1]>0]
     selected=min(valid,key=lambda i:held[i,:2].max()) if valid else 0
-    identity=hashlib.sha256(A.world.encode()+clock.tobytes()+bank[selected].tobytes()).hexdigest()
+    identity=hashlib.sha256(A.world.encode()+clock.tobytes()+bank[selected].tobytes()).hexdigest() if selected else A.world
     num=bank[selected]
     low=min(int(np.min(num[:,i]-abs(num[:,j])-abs(num[:,k]))) for i,j,k in ((0,3,4),(1,3,5),(2,4,5)))
     high=max(int(np.max(num[:,i]+abs(num[:,j])+abs(num[:,k]))) for i,j,k in ((0,3,4),(1,3,5),(2,4,5)))
