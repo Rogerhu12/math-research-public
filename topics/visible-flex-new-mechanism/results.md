@@ -289,3 +289,5 @@
 - [同一固定初度量的两种真实改形](results/R940-a-registered-radius-eighth-and-a-continuous-parallel-profile-lower-the-metric-error-on-the-same-initially-induced-torus.md)。497时的七个紧支世界场把注册上侧误差 .88754086→.88275157，双材幅>.30000114970/.56819373891D₀，像差>.10656440333。独立的445时全仿射把同网基线 .88754086 降至 .88618030，调和差 .13606184→.13442147、面积对数差增至 .01201806，双材幅>.30043848462/.56851476359D₀。各自全时法管和固定初度量精化仍欠。
 
 - R940 已证明 [角商守恒](results/R940-the-angular-height-quotient-solves-a-weighted-cofactor-equation-with-a-signed-energy-test-on-every-rim-superlevel.md) 同一入口须满足每个正层外通量≥0，签名能量量化负带负担。
+
+- R940 已证明 [一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 上帽正曲率时极点(0,−1)须正覆盖，双镜至少两重，单号象限须满足指定轴序。
