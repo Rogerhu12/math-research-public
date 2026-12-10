@@ -494,3 +494,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[六分量同权凸包](results/R940-the-six-simultaneous-angular-and-translational-coordinates-of-an-infinitesimal-bending-share-one-boundary-convex-combination.md)：极对偶加强为所有螺旋方向；整帽每点的旋转和平移同分解，退化方向由成对投影消去。
 
 - A：[同一镜峰](results/R940-one-and-the-same-boundary-mixture-must-pay-both-sides-of-each-mirror-extremum-including-a-mandatory-turning-cost.md)：同一极值点两侧损失共享竖向旋转为一处的旋转、平移，含入口例外及半径代价。
+
+- A：[双投影绕数](results/R940-the-vertical-rotation-and-translation-loop-on-a-true-mouth-can-have-no-negative-winding-and-must-cover-the-pole-twice.md)：竖向旋转与平移绕数非负，极点值离口时至少二，水平对偶四分口相反。
