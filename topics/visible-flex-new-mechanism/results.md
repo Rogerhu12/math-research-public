@@ -1,6 +1,6 @@
 # results：当前结论与完整历史索引
 
-- [第五球的角径变化与薄壳](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：固定初诱导张量时的有限短弧、闭圈与三时共 Hessian 检验；两个球内层保宏腰与初径。
+- [第五球的角径变化、立体角与法弦](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md) 给出固定初诱导张量的短弧、闭纬与三时共 Hessian 检验。平方径层把两端完整谱、双焦和有序远弦化为有限步凸窗；若闭星面的立体角密度比随径比非减，精确共同度量迫使两像刚性全等。
 
 - [第四个平行环面的正尺度与真实法球](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)。同一冻结张量的有限峰为 .34998135，两侧终端材料幅度及去标幅有严格下界；同物的连续厚度尚欠。
 
