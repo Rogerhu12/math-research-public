@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T11:43:19.799039+00:00。未完成，继续闭题。**
-[截至7e0eed1的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/7e0eed1ea1697e1ee0757ba6d5e7bad689f05bf7/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至925a74b的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/925a74b63108144f45f1d674687f9f40e5afde3f/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -62,4 +62,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 逐元正域接收盒](notes/2026-12-10-e68bc6c3-R634-positive-ground-estimates-on-the-complete-measured-correction-box.md)：原4119格中超出原径向余量只南29北1，真零迹损<.000021066和1.883e−8，附加1e−6档另证。
 
-API rule/tree check 2026-12-10 12:03:33 UTC @48e94abf7e3082138bf9a88ae72fddb53f6adafc; not a native pull.
+- **已证明** [R634 原指定方向真帽闭合](notes/2026-12-10-e68bc6c3-R634-the-genuine-caps-of-a-closed-material-correction.md)：仅占0、1、4118三环元，全八实槽<.001；两盘Gauss与两真cut行严格为零。新增环带H¹′<2.057e−10，未消环带原余。
+
+API rule/tree check 2026-12-10 12:03:39 UTC @925a74b63108144f45f1d674687f9f40e5afde3f; not a native pull.
