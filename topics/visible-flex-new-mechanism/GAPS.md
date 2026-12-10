@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[根部新的冻结初球](results/R940-the-first-explicit-compressed-initial-sphere-has-a-complete-normal-tube-but-an-incompatible-waist-clock.md)：047f4dc8已对f349新初球严证D₀<2.857591946、reach≥.286且解析硬g逐点匹配；同一g₀上的真实2e7/82e97末帽谱误.32106303。仍需连到能改像的整时共同g路径。
+[根部新的冻结初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：047f4dc8已对f349新初球严证D₀<2.857591946、reach≥.286且解析硬g逐点匹配；同一g₀上的真实2e7/82e97末帽谱误.32106303。仍需连到能改像的整时共同g路径。
 
 [全口支撑与实际等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真七次.18口已严排D₂凸径帽、reach≥D₀/10且D₀/2≤1769/1200（48498862181，2880箱，长窗<−.00167570）。其余8互暴露经线对生成整软帽，.36新真物两轴长1.69564843、另一阶差1.47e−8，独采曲率半径>.28835、径<2.86997。另3条真Beta腰三网到4096稳定。全角共g、全管及有非恒像的真实时族仍缺。[三扇平盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)的两口与整片不能独证.3D。
 
