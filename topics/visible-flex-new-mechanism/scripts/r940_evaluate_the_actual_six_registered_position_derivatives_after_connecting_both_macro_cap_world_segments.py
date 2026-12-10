@@ -29,6 +29,18 @@ class Registered:
         Z=self.Z
         J=np.eye(2)+Z.ch.d0@(self.scale*Z.coeff(t))
         return J@Z.frame(t,self.strength,self.fade,ep)
+    def preimage(self,t,y,u):
+        r=np.sqrt(1-y);goal=r[:,None]*np.stack((np.cos(u),np.sin(u)),axis=1)
+        z=goal.copy();C=self.scale*self.Z.coeff(t)
+        for _ in range(26):
+            yy=1-np.einsum('ni,ni->n',z,z);uu=np.arctan2(z[:,1],z[:,0])%TAU
+            _,B,_=self.Z.ch.fields(yy,uu)
+            z=goal-B@C
+        yy=1-np.einsum('ni,ni->n',z,z);uu=np.arctan2(z[:,1],z[:,0])%TAU
+        _,B,_=self.Z.ch.fields(yy,uu)
+        if abs(z+B@C-goal).max()>2e-13:raise ArithmeticError('material preimage of physical extremum')
+        return yy,uu
+
     def evaluate(self,t,y,u):
         Z=self.Z;c=self.scale*Z.coeff(t)
         original=Z.S.patch(y,u)

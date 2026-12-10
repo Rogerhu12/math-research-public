@@ -1,4 +1,4 @@
-name: Reprice the single connected real macro-time cap with both improved physical segments
+name: Change the true initial and all macro-time physical caps at their measured curvature obstruction
 on:
   push:
     paths:
@@ -47,6 +47,8 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_fit_positive_time_dependent_complete_material_disks_to_the_true_scattered_cap_worlds_with_one_fixed_initial_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_extended_cap_in_both_finite_tangent_gram_cones_with_local_focal_loads_and_its_whole_area_response.py
             /topics/visible-flex-new-mechanism/scripts/r940_compose_the_two_attained_physical_time_segments_and_the_positive_material_disks_and_track_their_true_full_cap_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -128,15 +130,18 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16370706335/zip" > aux-2.zip
           echo "bc6033ee4bf74b81951964e30c18422601e823089b419f67d3f7b69819c321a4  aux-2.zip" | sha256sum --check
           python -m zipfile -e aux-2.zip auxiliary
-      - name: Measure the actual connected movie and exchange its temporal and spatial extrema
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369673428/zip" > mix.zip
+          echo "95efa9fc8942a7a176df2096d492ff09eeed7f8a15a31227dcb905224329fd98  mix.zip" | sha256sum --check
+          python -m zipfile -e mix.zip auxiliary
+      - name: Change the complete family and measure its actual new initial metric
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_compose_the_two_attained_physical_time_segments_and_the_positive_material_disks_and_track_their_true_full_cap_extrema.py
-          python r940_compose_the_two_attained_physical_time_segments_and_the_positive_material_disks_and_track_their_true_full_cap_extrema.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
+          python r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: entire-connected-macro-cap-and-physical-extrema-${{ github.run_id }}
+          name: moving-initial-and-every-actual-macro-cap-${{ github.run_id }}
           path: responses/
           retention-days: 30

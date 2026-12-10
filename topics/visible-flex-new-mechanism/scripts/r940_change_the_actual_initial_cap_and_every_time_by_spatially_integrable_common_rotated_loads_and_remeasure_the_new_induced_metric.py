@@ -35,6 +35,8 @@ class Bank:
         sel=int(parent['selected'][-1])
         hotspots=[q for j,rr,pk in parent['audited'] if j==sel for k in ('0','1') for q in pk[k]]
         hot=np.asarray(hotspots)
+        for row in hot:
+            yy,uu=reg.preimage(row[1],row[2:3],row[3:4]);row[2:4]=[yy[0],uu[0]]
         self.ts=np.unique(np.r_[0.,np.linspace(0,self.end,more),reg.Z.tc,.15,S.T,np.linspace(S.T,self.end,6),hot[:,1]])
         ys=np.unique(np.r_[0.,(np.arange(n)+.34)/n,np.arange(9,512,19)/512,np.arange(1,9)/128,hot[:,2],1-4e-7]);ys=ys[ys<1]
         us=np.unique(np.r_[2*np.pi*(np.arange(m)+.21)/m,hot[:,3]])
