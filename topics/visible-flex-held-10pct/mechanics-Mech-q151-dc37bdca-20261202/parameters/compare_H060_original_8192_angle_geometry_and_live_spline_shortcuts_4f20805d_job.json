@@ -1,0 +1,14 @@
+{
+  "name": "compare-H060-8192-angle-jets-at-original-F51-order",
+  "script": "compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/compare_H060_original_8192_angle_geometry_and_live_spline_shortcuts_4f20805d.json",
+    "--plan-sha256",
+    "b2e8630c6b9d1412474db7caaa68f9ce6d9d6aadf862ac67091b1516bd5a6138",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}"
+  ]
+}

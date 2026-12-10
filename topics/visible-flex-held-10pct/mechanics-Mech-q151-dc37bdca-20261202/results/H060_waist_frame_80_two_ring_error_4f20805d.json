@@ -1,0 +1,27 @@
+{
+  "source": [
+    "results/source_receipts/H060_80_three_sources_and_same_state_4f20805d.json",
+    "70831eda9623eb46f97b47c68357e7a27a3504960bb18a58d6ba651d89fae688"
+  ],
+  "result": {
+    "theta_deg": 80,
+    "registered_field": "d83ef1e81d1b85f29f07a8bcced6c62e5e06d5624a0c4287d5db08ccb9bd3671",
+    "waist_axes_mm": [
+      7.8209772614,
+      5.8726171688
+    ],
+    "target_mm": [
+      8.9772810295,
+      0
+    ],
+    "offset_deg": 18.451080629,
+    "mismatch_as_fraction_of_initial": 0.66672429904,
+    "harmonic_rms_error_mm": 4.232296706,
+    "magnitude_component_mm2": 0.64492565147,
+    "angle_component_mm2": 35.179745164,
+    "angular_fraction_of_squared_error": 0.98199772289,
+    "shape_fit_rms": null,
+    "energy_partition": null,
+    "new_equilibria": 0
+  }
+}

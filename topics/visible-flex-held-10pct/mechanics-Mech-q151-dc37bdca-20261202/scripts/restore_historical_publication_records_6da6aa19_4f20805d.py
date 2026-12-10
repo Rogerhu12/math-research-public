@@ -28,6 +28,9 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            # Undeformed natural charts use the four frozen material fields.
+            "compare-H060-8192-angle-jets-at-original-F51-order",
+            "recover-H020-original-K12-K36-inputs-with-stage-specific-raw-targets",
             # Self-contained original ZIP preservation; no optimizer diagnostics.
             "preserve-H080-free50-original-K32-K36",
             "preserve-H080-free50-original-1863-1866",
