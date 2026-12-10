@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d6490dc8d19c4dd55624ccb2a710acb042d09780
+最近读过的提交：1332d81867cff51d35b66936d8f90ab31f997a3e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -33,6 +33,6 @@
 
 ## 新增数学结论
 
-### R1756：The density of split conductor primes reading the whole original Selmer dimension
+### R1757：The ordinary coefficient primes and the simultaneous horizontal readings
 
-固定惯性研究素数，分裂辅助素数在所有反分圆深度达到原维数的相对密度为交替满秩概率。[完整证明](results/R1756-the-density-of-split-conductor-primes-reading-the-whole-original-selmer-dimension.md)。
+普通系数素数也可同时判读全部斜率，给出原维数上界和同一辅助素数对两型多个研究素数的读数。[完整证明](results/R1757-the-ordinary-coefficient-primes-and-the-simultaneous-horizontal-readings.md)。

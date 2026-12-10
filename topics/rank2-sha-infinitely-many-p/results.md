@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1757（The ordinary coefficient primes and the simultaneous horizontal readings）**。普通系数素数也可同时判读全部斜率，给出原维数上界和同一辅助素数对两型多个研究素数的读数。[完整证明](results/R1757-the-ordinary-coefficient-primes-and-the-simultaneous-horizontal-readings.md)。
+
 - **R1756（The density of split conductor primes reading the whole original Selmer dimension）**。固定惯性研究素数，分裂辅助素数在所有反分圆深度达到原维数的相对密度为交替满秩概率。[完整证明](results/R1756-the-density-of-split-conductor-primes-reading-the-whole-original-selmer-dimension.md)。
 
 - **R1755（The full split ray pencil and the integral Galois lattice of a single marked value）**。分裂射线的全部斜率读出同一阶数，单个带标记的中心值的完整共轭给出各单侧域的整指数。[完整证明](results/R1755-the-full-split-ray-pencil-and-the-integral-galois-lattice-of-a-single-marked-value.md)。
