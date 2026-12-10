@@ -11,6 +11,8 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 低端口怎样接完整余阵
 
+[两端完全独立](results/R634-releasing-the-graph-on-both-physical-node-loads.md)已恢复第357个正向；714型恰357正357负，不预定两侧配对。下一步接原根元内部、连续余和完整波。
+
 [完整共同惯性](results/R634-the-common-inertia-of-both-complete-terminal-forms.md)已经将以下原八维改进为356维并定出另一负线。原八维算法留作来源。真根元内部、连续余及全波仍未还原。[同阶坐标](notes/2026-12-10-e68bc6c3-R634-physical-meridian-and-optical-high-at-the-same-cutoff.md)允许用原物理355和光学355起直接拼接，须保留两个端点重叠项。
 
 R634 在原 R611 的 357 维共同坐标上保留材料根所在两单元的端节点载荷、四个物理边框、两见证和两极帽。两端终端二次型有**同一个至少八维**的严格正子空间；最大特征值的共同下证大于 14.361，最小特征值的下证为负，未判全空间的符号。计算给出了两个完整 357 阶有号矩阵。原始数值见 [共同节点比较源](notes/r508_physical_material_integral/r634_common_nodal_turns.py) 与 [357 维共同谱数据](https://github.com/Rogerhu12/math-research-public/actions/runs/48569350294/artifacts/16416257609)。

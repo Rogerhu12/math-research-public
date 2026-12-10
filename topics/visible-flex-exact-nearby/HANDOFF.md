@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：590a6980f455888b61e7e94345de701718028569。
+最近读规：eb44077a50b5558052715a7e25577c1996a71a70。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -43,8 +43,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 358物理端口坐标](notes/2026-12-10-e68bc6c3-R634-a-signed-low-physical-port-preconditioner.md)：原P6参考加两实际转折读取、相位和脉冲的奇隙>.001712969，逆<583.782；实体误差仍须双残差。
 
-- **已证明** [R634 十个实际物理压力波](notes/2026-12-10-e68bc6c3-R634-the-ten-complete-physical-pressure-waves.md)：原e₂₋₄整弱强波及两臂，双端十二组全部反馈对九项各<.133；三阶有号内部仍须证明。
-
 - **已证明** [R633 360余弦完整径向强投影](notes/2026-12-10-e68bc6c3-R633-two-consecutive-physical-cosines.md)：再并入9103/9104真耦合，五新增场合八槽变化<5.834e−15，余角另证。
 
 - **已证明** [R634 原匹配路径低头消项](notes/2026-12-10-e68bc6c3-R634-the-full-angular-source-of-the-genuine-cap-path.md)：P354增强弱<7.56e−10；355起同场真弱<3.44588e−8，.000021全增强强<.005741。
@@ -63,8 +61,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 两正域体力的转折压力](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：全平均和物理H⁻¹ᐟ³，增强南<.000917465、北<.000590049；原零转折解及实漂移。
 
-- **已证明** [R634 两真转折格和实际相位子阵](notes/2026-12-10-e68bc6c3-R634-two-true-meridian-turn-loads-and-the-phase-port.md)：原355的两个根载与连续余项，振幅/相位二阶逆<29.52187；共同357门尚待核。
-
 - **已证明** [R634 七组跨带真双向](results/R634-full-transmission-past-the-first-seven-groups.md)：24576至74999对524288起完整Wronskian<1e−8，扣联合首项后各朝向<1e−6。
 
 - **已证明** [R634 同余档六个物理方向](results/R634-six-physical-waves-inside-the-complete-exterior.md)：南2,4,5,6,7,9与北2,3,6,9,8,5，实盒2048端点；已解块弱<72.2、四阶363/581，余33296。
@@ -79,10 +75,10 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R903 相邻R9036的固定握持整像下界](notes/2026-12-10-e68bc6c3-R9036-the-two-fixed-polar-grips-and-the-equatorial-image-distance.md)：以双反射与真reach得Hausdorff>.10059D，握集直径>.2044D；仍非精确等距。
 
-- **已证明** [R634 消见证前整对称球](results/R634-before-eliminating-the-whole-witness-ball.md)：原半径四倍仍共同356正1负，逆<599.239，唯一标量临界在8至16倍。
-
 - **已证明** [R634 十五向逐元盒最小实秩恰六](results/R634-minimum-real-rank-of-the-fifteen-direction-box.md)：225项有理内点余量>.00137；再加方向须恢复相关性或降实际误差。
 
 - **已证明** [R634 强解所需角正则](notes/2026-12-10-e68bc6c3-R634-necessary-angular-derivatives-of-the-physical-strong-source.md)：真负特征片至少损一阶，真根正侧至少2/3阶；raw混合项不能只靠实C²恢复。
 
 - **已证明** [R903 非圆截面的真正限制](notes/2026-12-10-e68bc6c3-R9036-shrinking-the-actual-oval-toward-a-flat-polar-grip.md)：同场另选g仍有正误差；平行截面只延成柱，空间相似缩圈不可能。
+
+- **已证明** [R634 南北读数独立后的节点714型](results/R634-releasing-the-graph-on-both-physical-node-loads.md)：原见证区间内共同357正>.00083534040、357负<−.00087441497。须接内部迹。
