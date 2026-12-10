@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：df3b3495914acf17ced661545a64b40cf0451db2
+最近读过的提交：d63dcd756c0ccbf4e1ede59facd48cb19dae752b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1773：Supersingular tests in one progression and the exact span of all product moments through degree two
-
-在同一进度上比较前两层提升密度，固定超奇异图的平方自由乘积至二次矩只需单素数与双素数混矩，给出隔离顶点的导子代价。[完整证明](results/R1773-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md)。
-
 ### R1774：One rank-two supersingular graph quotient and one conductor at all prescribed prime powers
 
 整图商的每个大素分量就是二次剩余域上的点群。任意有限批指定素数幂可共用一图一导子，生成原标量乘正号线。[完整证明](results/R1774-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md)。
@@ -43,3 +39,7 @@
 ### R1776：One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients
 
 用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。[完整证明](results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md)。
+
+### R1777：An integral rational modular-symbol moment and the size of its common conductor divisor
+
+用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。[完整证明](results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md)。

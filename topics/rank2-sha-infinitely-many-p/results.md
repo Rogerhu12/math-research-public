@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1777（An integral rational modular-symbol moment and the size of its common conductor divisor）**。用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。[完整证明](results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md)。
+
 - **R1776（One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients）**。用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。[完整证明](results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md)。
 
 - **R1775（The full finite-place cokernel and the Fock energy of fixed mixed-order CM differences）**。混阶 CM 差分在整截断上的全部有限位余核有统一上界，原截面的任意有限 Taylor 原像有临界能量下界。[完整证明](results/R1775-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md)。
