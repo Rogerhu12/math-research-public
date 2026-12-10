@@ -1,0 +1,13 @@
+{
+  "stage": "star",
+  "additional_physical_archives": [
+    {
+      "id": 16437530701,
+      "sha256": "2b5c56b93c35e2d4aaad1505678c98dcddf033b51b2cee6bf6c633d4b001c8a4"
+    },
+    {
+      "id": 16452712590,
+      "sha256": "22f5823a60a3a6dbd28667178e6c22f4f1bc735d9076015c8e273f2e130c10bc"
+    }
+  ]
+}
