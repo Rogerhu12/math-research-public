@@ -10,13 +10,14 @@ def position(W,phi,lat,ub,e):
     if np.any(W.coef):
         d=W.C.data(phi,lat,e)@W.coef;h+=d;X=X+d[:,0,None]*N+d[:,1,None]*E+d[:,2,None]*V
     return X,h,N,E,V
-def develop(W,n,m):
+def develop(W,n,m,initial=None):
     u=2*np.pi*np.arange(n)/n;th=start_angle(W,u);F=W.S.co[0](th);N0=np.cross(W.S.co[0](th,1),W.S.co[1](th));N0/=np.linalg.norm(N0,axis=1)[:,None]
     phi=np.arctan2(N0[:,1],N0[:,0]);ub,edge=W.S.rim(phi);b=edge['b'][:,0];mid=(b+np.pi/2)*.5
     _,_,axis=sphere(phi,mid);tip,h,nt,_,_=position(W,np.array([0.]),np.array([np.pi/2]),*W.S.rim(np.array([0.])))
     den=vecdot(np.broadcast_to(tip,F.shape)-F,axis);assert den.min()>0
     frac=np.arange(m)/m;ii=np.tile(np.arange(n),m);q=np.repeat(frac,n)
     low=b[ii].copy();high=np.full(n*m,np.pi/2);ell=low+q*(high-low);active=np.ones(n*m,bool)
+    if initial is not None:ell=np.clip(np.asarray(initial),low,high).copy()
     Xall=np.zeros((len(q),3));Nall=Xall.copy();speed=np.zeros(len(q));res=np.full(len(q),1e100);Rmin=np.full(len(q),1e100)
     for it in range(64):
         ids=np.flatnonzero(active)

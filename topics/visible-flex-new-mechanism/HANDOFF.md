@@ -35,7 +35,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[全口支撑与实际等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真七次.18口已严排D₂凸径帽、reach≥D₀/10且D₀/2≤1769/1200（48498862181，2880箱，长窗<−.00167570）。其余8互暴露经线对生成整软帽，.36新真物两轴长1.69564843、另一阶差1.47e−8，独采曲率半径>.28835、径<2.86997。另3条真Beta腰三网到4096稳定。全角共g、全管及有非恒像的真实时族仍缺。[三扇平盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)的两口与整片不能独证.3D。
+[全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：七次.18口在D₀/2≤1769/1200已严排厚D₂凸径帽。新Beta55/5/.26真物两轴长1.73231，有限正帽D2.79657/曲率半径>.30750；48502343873两网全角实位均0漏，细网其余经线1.73139至2.35046、二谐.25850，12边P1谱.82779至1.25178，自由谐图28倒片。改真实支撑并联正材图，完整共g/全管/同相非恒像仍欠。
 
 ## C exact jet extension
 

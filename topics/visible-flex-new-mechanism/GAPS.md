@@ -2,7 +2,7 @@
 
 [根部新的冻结初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：047f4dc8已对f349新初球严证D₀<2.857591946、reach≥.286且解析硬g逐点匹配；同一g₀上的真实2e7/82e97末帽谱误.32106303。仍需连到能改像的整时共同g路径。
 
-[全口支撑与实际等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真七次.18口已严排D₂凸径帽、reach≥D₀/10且D₀/2≤1769/1200（48498862181，2880箱，长窗<−.00167570）。其余8互暴露经线对生成整软帽，.36新真物两轴长1.69564843、另一阶差1.47e−8，独采曲率半径>.28835、径<2.86997。另3条真Beta腰三网到4096稳定。全角共g、全管及有非恒像的真实时族仍缺。[三扇平盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)的两口与整片不能独证.3D。
+[全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：七次.18口在D₀/2≤1769/1200已严排厚D₂凸径帽。新Beta55/5/.26真物两轴长1.73231，有限正帽D2.79657/曲率半径>.30750；48502343873两网全角实位均0漏，细网其余经线1.73139至2.35046、二谐.25850，12边P1谱.82779至1.25178，自由谐图28倒片。改真实支撑并联正材图，完整共g/全管/同相非恒像仍欠。
 
 [真平极盘与正领刚性](results/R940-a-flat-polar-disk-on-the-higher-chiral-cap-is-thick-but-its-positive-rotational-collar-prevents-an-exact-global-circle-clock.md)：d1720f30在高帽上有半径1/64的真平盘，整帽滚动>.29995007、两帽合集径<2.859981551。紧邻的正K回转开领迫整个正分量刚转，不能接非圆手性口形成该精确钟；平盘加整平环的外缘必有角向零法曲率。
 

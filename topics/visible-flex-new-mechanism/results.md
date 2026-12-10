@@ -90,3 +90,5 @@
 - [固定初相11在第328结点的实际位移预算](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)：若同时满足厚度与一ppm，任同伦重标和刚动后位移须超过0.01282536。[第三个已存方向3/16真受理](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)，原固定靶峰0.33677632。
 
 - [f349圆初态不能借604的自移宏标](results/R940-the-round-protected-reference-cannot-inherit-the-chiral-self-shift-witness-even-on-both-complete-hard-shoulders.md)：在1ppm及要求厚度下一个共同对齐使整个柱和两硬带位移<.8123，而.3D₀>.81485；外帽未排。用非圆自移则其自体D₀与管另付。
+
+- [两张真实等轴长帽的全角经长与十二边能](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)（48502343873）。

@@ -1,8 +1,8 @@
-name: Price the real harmonic disks with a monotone scalar oblique coordinate on each normal meridian
+name: Change the actual whole positive cap by differentiating all harmonic Gram and boundary energy measurements
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-monotone-projected-physical-meridians-for-the-elliptic-and-beta-harmonic-disks.json
+      - topics/visible-flex-new-mechanism/computations/20261210-first-physical-harmonic-and-positive-disk-steps-from-the-obliquely-registered-equal-axis-beta-cap.json
 permissions:
   contents: read
   actions: read
@@ -15,6 +15,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_equal_length_convex_caps_by_one_monotone_oblique_support_projection_per_normal_meridian.py
+            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_complete_harmonic_metric_and_twelve_boundary_energies_of_the_real_rolling_cap_in_all_physical_support_directions.py
             /topics/visible-flex-new-mechanism/scripts/r940_price_all_spatial_meridians_and_the_harmonic_disk_on_the_real_equal_axis_length_convex_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths.py
             /topics/visible-flex-new-mechanism/scripts/r940_register_and_price_the_whole_elliptic_belt_and_rolling_cap_by_one_global_spatial_ray_map.py
@@ -22,39 +23,33 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-monotone-projected-physical-meridians-for-the-elliptic-and-beta-harmonic-disks.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48497840498
-          name: mutually-supported-elliptic-physical-meridian-pairs
-          path: input
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48498680329
-          name: complete-boundary-only-elliptic-caps-and-equal-physical-meridians
-          path: input/controls
+            /topics/visible-flex-new-mechanism/computations/20261210-first-physical-harmonic-and-positive-disk-steps-from-the-obliquely-registered-equal-axis-beta-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
           run-id: 48499179073
           name: completely-forward-supported-and-reverse-exchanged-beta-meridians
-          path: input/beta
+          path: input
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
           run-id: 48499746688
           name: complete-boundary-only-beta-caps-with-equal-physical-meridians
-          path: input/beta-control
+          path: input/controls
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48502343873
+          name: actual-monotone-oblique-and-harmonic-meshes-on-two-complete-caps
+          path: input/registered
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_equal_length_convex_caps_by_one_monotone_oblique_support_projection_per_normal_meridian.py topics/visible-flex-new-mechanism/computations/20261210-monotone-projected-physical-meridians-for-the-elliptic-and-beta-harmonic-disks.json input report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_complete_harmonic_metric_and_twelve_boundary_energies_of_the_real_rolling_cap_in_all_physical_support_directions.py topics/visible-flex-new-mechanism/computations/20261210-first-physical-harmonic-and-positive-disk-steps-from-the-obliquely-registered-equal-axis-beta-cap.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-monotone-oblique-and-harmonic-meshes-on-two-complete-caps
+          name: actual-physically-changed-elliptic-harmonic-disk
           path: report/

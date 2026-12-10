@@ -170,3 +170,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:10 UTC / Astra-new-mechanism-4fe8b2c7-20261202：两种初物量规
 解析腰界.64541和有限1ppm真最短线比较使f349→604柱加双硬同对齐<.8123，门>.81485；外帽未排。自移宏标不能借圆初D₀。继续按非圆自体/圆初外帽分别核实际物。
+
+### 2026-12-10 08:16 UTC / B global
+两真实cap全角斜投影四件无漏；两轴相等仍有显著斜经长角波，Beta细网12边P1谱.82779–1.25178；自由谐图28倒片。接真物边能/正材图联步。
