@@ -32,3 +32,31 @@ $$
 It is a signed linear two-foot constraint in the same coefficients that move the marked harmonic matrix and the three material metric entries. The finite implementation uses low-power pairs for the search, evaluates the exact powers after every proposed gain on a second material grid, and keeps the continuum criterion separate from this finite selection.
 
 Terminal coefficients may be released without losing the exact material displacement witnesses. For the finite set of actual terminal center positions $X_a$ of all their registered landmarks and a bump of center $c_j$ and radius $a_j$, use the scalar multiplier $\theta_j=\operatorname{clip}((\min_a|X_a-c_j|^2-a_j^2)/((a_j+\eta)^2-a_j^2),0,1)$. Every term and its gradient vanish at every mark after multiplication. For each term either its multiplier is zero or every mark lies outside its closed support. This uses the true parent evaluation of the finitely many $X_a$ in the definition. Interpolating these modified terminal coefficients from the preceding time knot preserves time continuity. Thus all signed material witnesses at the two endpoints survive exactly when the initial coefficients vanish. The unmarked image-motion witness can instead use the uniform terminal displacement estimate above.
+
+## A half step from the unchanged induced initial tensor
+
+On the actual two prior position-dependent conormal steps the full-time tubular-radius lower bound is $.0633709009560$, using the recorded parent radius $.1589237820373$, displacement below $.027000000061$ and curvature upper bound $12.506981953$. Thus the centers $X=F-.046875N$ are regular for the whole movie. The next actual radius field accepts gain $1/2$. Against the same explicitly induced initial tensor, independent sampled lower/upper relative errors change from $.478704389/.919835741$ to $.478704389/.910006004$. The maximum marked harmonic distance on the held clock decreases from $.137807549$ to $.137462703$. At the two measured periods the new distances are $.127701110$ and $.137462703$.
+
+The held focal, ordinary-foot, opposite-foot and endpoint-power ratios are below $.999878755$, $.988481966$, $.988732558$ and $.990296353$, respectively. These finite tests concern the new half step. Its directed material motion bounds exceed $.30163895D_0$ and $.56998345D_0$, and its unmarked motion exceeds $.1192205696$. Its sampled maximum log area drift increases from $.000572380$ to $.001733822$, and the sampled maximum positive Gauss mass drift increases from $3.371692$ to $3.373418$. Full-time reach of the half step and precision against the unchanged initial metric remain open. The selected radius coefficients and true material mark factors are stored in run 48566364260, artifact 16417925818, SHA-256 `ebfba7c418de72e8870395a88cc5d7ada0951e08d0ffd3a162b83e0d89b46527`.
+
+## The locally best metric jet under both curvature bounds
+
+Fix a center point and a signed envelope radius $f$. In its orthonormal tangent frame let the prescribed positive metric have ordered eigenvalues $a\le b$, and allow $|w|\le\gamma<1$. Put
+$$
+L=\left(\frac r{r+|f|}\right)^2,\qquad
+U=\begin{cases}(r/(r-|f|))^2,&|f|<r,\\+\infty,&|f|\ge r.\end{cases}
+$$
+On the positive envelope branch the smallest ordinary relative spectral error at that point, with unrestricted scalar Hessian and both signed curvature bounds, is
+$$
+\max\{0,\ L/b-1,\ 1-U/b,\ L(1-\gamma^2)/a-1\}.
+$$
+The term containing $U$ can be dropped if $U=+\infty$. This is a pointwise choice of the radius jet. A single material function across the torus and the distant normal feet impose additional requirements.
+
+For $f\ne0$ diagonalize $P=Q^{-1/2}BQ^{-1/2}\succ0$. Since $fA=Q-B$, the inequalities $B\pm rA\succeq0$ are equivalent to $\sqrt L I\preceq P\preceq\sqrt U I$. The induced metric is $G=Q^{1/2}P^2Q^{1/2}$. At any fixed $Q$, the attainable metrics are therefore exactly $LQ\preceq G\preceq UQ$, by the positive square root. The same characterization holds at $f=0$: $G=Q$, and the scalar Hessian can set $A=0$. The eigenvalues of $Q$ are $1-|w|^2$ and $1$. Eigenvalue monotonicity gives the displayed lower bound. To attain it, choose the first axis of the target for $w$ and set $q=\operatorname{clip}(a/L,1-\gamma^2,1)$. Take $Q=\operatorname{diag}(q,1)$ and clamp $a,b$ separately to $[Lq,Uq]$ and $[L,U]$. If $y_i$ are the two resulting diagonal entries and $q_i=(q,1)$, take $B_{ii}=\sqrt{q_i y_i}$. The scalar Hessian in this frame is $(Q-B)/f-\sqrt q\,S$. Both signs of $w$ attain the same tensor and yield different physical normals when $q<1$.
+
+There is an explicit compact ambient realization of each chosen jet with scalar value zero at the foot. In coordinates $z=(X-X_*)/d$ let $h=(1-|z|^2)_+^4(v\cdot z+z^\top Mz/2)$ with $v$ and $M$ equal to the desired tangential gradient and Hessian multiplied by $d$ and $d^2$. Extend both as tangent vectors or forms at the center. The cutoff has zero gradient at the center, and both the scalar and its ambient normal derivative vanish there, yielding the prescribed center Hessian. The global bounds are
+$$
+\|h\|_\infty\le .209|v|+.041\|M\|,\qquad
+\|\nabla h\|_\infty\le (|v|+.209\|M\|)/d.
+$$
+Writing $y=|z|^2$, the degree-one gradient multiplier has eigenvalues $(1-y)^4$ and $(1-y)^3(1-9y)$, both of absolute value at most one. For the degree-two gradient the two upper envelopes are $\sqrt y(1-y)^4$ and $\sqrt y(1-y)^3|1-5y|$. Their interior extrema occur at $1/9$ and $(11\pm\sqrt{76})/45$, respectively, giving less than $.209$. The scalar bound follows from the maxima of $\sqrt y(1-y)^4$ and $y(1-y)^4/2$. Within each time slice, disjoint supporting balls permit the maximum of their individual bounds. Interpolating entire scalar fields between time knots preserves these bounds by convexity. The [jet construction](../scripts/r940_choose_the_exact_attainable_material_metric_jet_under_both_focal_bounds_for_the_actual_variable_radius_envelope.py) rounds support centers onto a dyadic grid and scales amplitudes for the implemented gradient window. Its resulting error and thickness require evaluation on that actual field.

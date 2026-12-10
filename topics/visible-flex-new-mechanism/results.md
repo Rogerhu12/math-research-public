@@ -228,3 +228,5 @@
 
 - The actual exchanged time and material pairs give a $3/16$ physical step against the same tensor, with two-sided defects $.329097412$ and $.330730045$. [Full step and marked area response](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)
 - [给定球面角作用后正帽的两列线性恢复](results/R940-a-normal-circle-action-reduces-the-free-radial-cap-metric-to-two-linear-frame-columns-and-one-latitude-rank-test.md)。全纬四函数的秩与一条径向标量相容式同时约束自由共同度量。
+
+- [A true half-step normal envelope on the fixed initial tensor and the attainable material jet under both curvature bounds](results/R940-a-variable-normal-envelope-of-a-parallel-center-has-an-exact-full-Gram-and-two-signed-focal-tests.md).
