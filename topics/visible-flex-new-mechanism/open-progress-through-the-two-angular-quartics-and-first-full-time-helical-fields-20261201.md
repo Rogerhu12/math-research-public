@@ -1,36 +1,5 @@
-# Preserved progress through the angular quartics and first full-time helical fields
+# 历史交接与进度快照 · open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201
 
-2026-12-01. 以下逐字保存原 open 的已登记进展、实际状态、费用和未解条件。所有内容继续有效；当前各自真实后继见 [open.md](open.md) 和 [HANDOFF.md](HANDOFF.md)。本次仅迁移文字，没有新增科学计算。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/485a6d11badf6c690785d3b4b29c60cba9045e82/topics/visible-flex-new-mechanism/open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md) · [同目录无损副本](open-progress-through-the-two-angular-quartics-and-first-full-time-helical-fields-20261201.md.gz)（gzip，展开后 10889 B）。
 
-[整转真实严格双幅](results/R938-two-material-chords-certify-both-amplitudes-of-the-corrected-translating-turn.md) run46584257144/job142426141804，05:37:17；源19efbb61f62441a0288e401947042b53f22a9eac，档15456047977/1623B/SHAda7a61cd8e3cfa72c07d2032dd6b9ec034cf7c17a9c05dcba0a4e7a7f25b0e30，1751143205ns。保实际30全部q，6真标签/解析曲线真积分+材料逆+全XYZ包络，δmat≥.2152456>.18>.3D0，两手皆适；独立像差δE>.0842509。固定g和全时reach未过，继续联合空间锥。
-
-[螺旋整时胞真72](notes/2026-12-01-r938-seventy-two-helical-keyframe-updates-with-whole-time-contact-constraints.md) run46580939633/job142415035432/main39933d25040f5393afa2ecea922c71f8011834be，05:29:50；72/445试/1174480843224ns，档15456025974/276085B/SHA0b5d3757110ada3e75b04e71e8948e844ac74735b28de8a57a39857c188e9916，qec17a6013684745fdd894d5061ca476f141bb6043581ebad121ed6d683232069。19整时胞×1463/2769标：η1.2538267、κτ1.9158747、球1.8393914在末；采初D.9339999/.9338416，采末D.6522811/.6524848，整缩.56433576，下.564334，半弦下.282166，未达独立像差应用.58假设。全时有限材不替全空间，真实97节点后继接此全q。
-
-[H63实际三支](computations/r935-two-selected-meridian-widths-and-their-actual-fixed-metric-spatial-returns-20261201.md) run46584931066/main838bfda887877e7cd1f6fa18eab3e6c0e6366592，m2job142428381590/05:45:13，档15456472218/143610B/00b4a51c52e8865c28b522b63fad607be06ae5e19d5a7e53bc09503515adb8bc，新128429319568ns；m3job142428381344/05:43:48，档15455934858/60482B/a4eb6135e1b92475a4aae5685b9bd56e36cb6e4372da6735e958d99919ede6fa，新43957056940ns。两新g各择ℓ1.08，中体全D2.007427/2.008440、reach .13/.15 Dmid已证（m2 .15未决1711胞），真b*第六128胞gap过。m2+4/−16、m3+5；独η.139825/.273659/.192352，严格材比.172978/.238260/.211847、κτ1.019537/1.025973/1.015296及负球，仍无合格。有限宽cubic大根3.13986/6.08758不是连续零，小根源于约1e−11系数；按真实末继续。
-
-螺旋97新七件b51c391e接真实72/官档15456025974全部节点、10局部盘和必要138非线性端；先选逐边proper pose（三真实全实体评估），插97独立空间帧保原几何后联合变形。七全材料姿态场同时进真正短弦矩；R⁴Davenport有理主子式只判实际二进制切数据。新增闭圈二向法曲率共同预算/轴均值、全部横环对含双帽短路的材料距离及整时间胞弦极小；P24 150系数真C¹缝合速度误差另付。97不是机器精度时间完成，有限空间仍待全域。
-
-[H64全阶水平bearing与全宽三次](results/R935-a-linear-horizontal-bearing-equation-and-the-cubic-over-all-meridian-widths.md)：精确 Π=θ+t g sin(mθ)解线性ρΠzz+2ρ′Πz=ρ″Πθθ，全极解析Y,H，欧氏(ℓY,z+ℓ²H)真实度量=gℓ+ℓ⁴dH²。纯水平辅助二次逆/刚性规范给c_-≡0，不把1e−11数值小项的狭根当真零。真b*原符号数据和H63实际splitW作试函数，3新有理宽2/3/4+已付宽1，误差使用完整weak residual/true-ground nuisance不假设其导；所有ℓ紧化Bernstein/唯一正根及中体厚度上界分列。另两真实H63g，全部三真父联合连续材料角/实load/XYZ、全方向支持二阶角插值D；3job独立记账。
-
-B1三空间端架三件3e543e83：接稳定真1官档15453543988与大形0接受档15455129760，保真实坏点/两序接触。三处Gaussian值/梯度/零Hessian匹配，端架不同旋转，中导点独立；8个完整真环境流候选，固定统一RK4十步与其链式六迹，同2工作网/独83×108和13时，真实端/峰20步差分列。可旋方向终弦球投影后接自由全XYZ修形；全g/整厚/全域材比例仍开。不存在以解析ODE目标点覆盖数值端点。
-
-[闭测地纬的整标圆框](results/R938-labelled-circular-frames-and-antipodal-control-on-the-helical-geodesics.md)：真螺旋g在R=.105/τ=.094下每全纬圈距同真实角标的某正交圆框<.047；Fourier高模与反向奇模分别R√(Δ(7/2−π²/3))和R√(Δ(5/2−π²/4))，不假每纬平面。真闭曲线D≤2τ+π(R−τ)、每对真反标弦≥2τsin(πR/(2τ))，约束第一谐波双奇值后连续polar框。真实c′=<HZ>、|c′|≤1及两第一谐的s输运同位形成立；近等距只知三Gram还不控制纬线测地曲率，实数模型须另测真实弧速/kg或同一C²转移，不能直接套真螺旋式。未排整个闭族，未替代帽/全时解。
-
-[H66实际非线性水平实体](results/R935-a-finite-horizontal-bending-and-its-full-euclidean-remainder-on-the-closed-quartic.md)：六件ee3872e6接H63两个已定新g和真4/16/5，纯显式Y,H/保原二次去重/混合种全部真空间。径有理64胞与整load Bernstein先保证正clock；同极盘隐标的真定义，数值两jet只作近似评估，r/μ及一二隐导Lipschitz误差另列。真端点有向根包络给整个初D和两O3幅；三工作/独立网17时实际全Gram/κ/两序球，不借旧多项式全时证，新全时间metric仍开。
-
-[整转联合锥真22](notes/2026-12-01-r938-twenty-two-changes-of-the-translating-sphere-with-simultaneous-curvature-and-contact-constraints.md) run46584143276/job142425767462/main16010131a1f80f012187c638e9d9ce0a75ef677a，05:57:59；22/163试/1294169339284ns，档15457269048/187132B/97ce9e21100e30e8e2a8a5f3622fdae98c4d2fa33d8937109e129bc438d3638b，q096b437de74671290195f77a5f4ea5404b3e1d5ba9bd597abd00888b65578069。新网起κτ6.24591，末5.466889，η1.623589@.799、球3.345693@.781。峰主κ13.82985/91.11482，Gram .935936/1.323451，需实际二型修正；独末半弦binary .216116非连续转移，原30严格两幅不迁新q。继续宽外窗定向核/移动见证/全空间六迹与真端。
-
-[C全环境可逆剪切的真实有限恒等式](results/R940C-exact-second-form-and-ordered-normal-ball-changes-under-a-transverse-spatial-shear.md)：A(x)=x+vf(Πx)有任幅显逆/det1，法向N=n−(n·v)∇f，真实Gram/II及任真点对的两法球精确式都从同一位置导出；法向弦差只含二维Hessian的二阶余项，反序单独读。U(a)L(b)U(−a/k)L(−bk)=diag(k,1/k)使两切奇方向的有限正伸缩由四真实剪切实现，随后零一jet/Hessian法向层可在一个锚同时取任意SPD g/任意II。锚间/全时必须另测，无全reach自动保证；原嵌入保持须有真原嵌入。可变体积版e^{b(w)}s+f另有自己的导数，当前加法版保体积。
-
-螺旋曲时间四件d09da6f0另接同真72/必要138端：原19胞各两个独立内控制与共享端，原全场先按线性子族精确转入，再评四真帧cubic及真多时XYZ。相同六迹/短积分/物理S5钟；Gram真六次Bernstein与实峰4个冻结binary控制的24×4全方向曲率、两序各24次法球，仍不替空间/求积误差。与97纯仿射节点分列，不使用其未返输出，不重做72优化。
-
-[Large material rotations on the complete B sphere and the best single labelled chord](results/R940B11-large-material-rotations-of-the-complete-sphere-and-the-best-single-labelled-chord.md)：B11完整材料球atlas逐肩/盘接口两jet及双极可逆已证；任SO3材料旋动的最佳单弦下界恰等于同p·q两体弦长范围差之半，有限星座必须同一个真实旋转、双方O3共同配准。材料拉回改变g，像/reach单独不变；实际XYZ修正后全g/球重测，不称大标记移动已解完整任务。
-
-[H64真实全宽与三实后态](computations/r935-the-exact-cubic-compatible-width-and-three-angular-spatial-returns-20261201.md) run46587227926/main ddb1e6999fe15012eff830af1f06197699cfd0cd；真根job142435944082/06:02:56/72470287274ns，档15457497568/40857B/f80bfeb7038875fdcb208e63699c7dcca91b6eb05d1d0dc00edced8eadc6f6ca。c_-=0、c0<0<c2，768胞唯一ℓ²根严格正包；中体自身D的曲率厚度失败，但任非圆初D0推论须另做面积。物理m2job142435944178/06:05:36/240201027352ns，档15458265696/103521B/0dec85eb4e4119123f3ea92a4b95773f343a5701848df45aba70fbf2b50a5987；m3job142435943689/06:03:18/101510074413ns，档15457696258/47317B/89c6a31ae8d75fb52cb28b482f704dad48c1e0950d57ad2cc976332f2e09a3db。三实际全D上2.054354/2.003379/2.036062，directed材.224314/.285943/.247613，η.139114/.233631/.180834及曲率/球未过。仅负支样本材>.3；按真后态继续。
-
-[Whole marked ambient translations, unit-speed chord contraction and the area-reach diameter bound](results/R940B11-an-ambient-motion-carrying-labelled-positions-and-preserving-their-spatial-two-jets.md)：全局三fibre剪切精确携带有限真实标点且保持其完整空间二jet；固定轴避两类全时弦方向、初高度异，三层显逆det1，有限宽重叠时仅失插值不失全局可逆。另以Pythagorean速度和单调轴的全R³图使真实末弦收缩、轴线弧长不变，Gram改动只有真实混合项；全球g/κ/球仍需修。完整A≥2πreach·D由内缩连通球心、每投影面积和表面积公式得到，初reach≥.1D时真面积上界可归一材料幅，不能用采样量。
-
-[H65椭圆三重材](results/R935-elliptic-horizontal-sections-and-the-threefold-cubic-of-a-closed-material.md)：七件0ee20c81，真m3根Barta/偶4,6,8 codim1带符号谱独立；P水平无迹迫0/2/4/6/8，k8极点S因子严格相消，全极单位置一二导。三次四系数由实际解全取，不凭小数置c_hh0；新g只π材料半转是等距，不授连续角。先从真实H63 m3+5试一新椭圆g，0.30旧中体cover仅按σmin²/σmax转移并算新精确Dmid；固定后全XYZ/load继续，同真实非圆初D和两手幅。完整三次volume矩严格首变正且centroid项用∫(x+iy)²0消，非c′0；尚无完整近g厚宏族。
-
-[H66实际三非线性返](computations/r935-the-finite-nonlinear-horizontal-bearing-and-three-spatial-returns-20261201.md) run46587761421/main b945ad33e5b1329042ac7997038cf17ca1421a97。m2job142437719380/06:06:55/66108217345ns，档15458426002/134428B/3e02422c3b69d57615a7785702d346e3756ce5fe09bff14d018df7bf5079e491；m3job142437719827/06:06:38/50666920535ns，档15458091802/61835B/5ce8eb468ddb443445060ffcd7a2c0dc91e6e357ff09c4d7e3431cba3ee9e41a。新3/4/8均真实full source+blend−.38+removeSecond；独17loadη.125562/.157366/.178988，完整D上2.896400/2.665270/2.714201，材严格.153627/.166320/.164522，全曲率/球失败。纯辅助binary余量约6.9e−8/6.5e−8/6.0e−14，根残差~1e−16只是标量实读，空间误差另证；H64/H66不同后继不合并费。
-
+解压后 SHA256 73abeb41b9352633bb74dced0c31366a767c20a542609194061acb8f2b8ecb36。

@@ -1,47 +1,5 @@
-# HANDOFF：大振幅新机制
+# 历史交接与进度快照 · handoff-through-R790-real-gaps-before-R793-terminal-20261128
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**，2026-11-28。此前全部原态、费用、失败、结论与同步记录逐字保在[本次忠实交接归档](handoff-through-R780-natural-receipt-and-executor-outage-20261128.md)及其完整祖链，不重已登记科学。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/485a6d11badf6c690785d3b4b29c60cba9045e82/topics/visible-flex-new-mechanism/handoff-through-R790-real-gaps-before-R793-terminal-20261128.md) · [同目录无损副本](handoff-through-R790-real-gaps-before-R793-terminal-20261128.md.gz)（gzip，展开后 9608 B）。
 
-## 规则、同步与环境
-
-公开最近成功的终端 pull／双 README 检查为 **2026-11-28 23:55:38 UTC / 67632d122720e20f131f663feed699bff944206f**。私库最近实际终端 pull 为 **2026-11-28 23:55:39 UTC / 9a344da8929c00d88cd6c6482875e2db1382f3be**；QUEUE 唯一本课题行仍为本会话进行中。此次实际命令为 Actions run46202154336 中的 git pull --rebase --no-autostash origin main，零科学、零仓库写；完整收据见 computations/actual-rules-sync-during-executor-outage-20261128.json。原 artifact15285897494/755B/SHA916bf3eac143882d4146a9682d302635e3c3121400dc587d4f9499a818d7f20e。
-
-公开根 blob **99c5ad8d06e939e6cfbbab1afdeffa5463f15f18**、课题 **d0432faff569c8e9af7ed4809847e12880976c11**、私根 **1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a** 全未变，根16已读。至少每小时实际 pull；每次比双 README，有变只读差异立刻执行。NFF立即实际 pull/rebase 重推；每条结论即推。
-
-23:25 后本地执行环境 unavailable。R765 paid12 本地完整源包未推成功，远端原路径404，未触发；环境恢复后先保留本地源和未推提交，再实际 pull/rebase 处理 H 差异。原代码按原 SHA 恢复；代理只建无 ref blob，根独占 main/H。现用已审查 staging 分支触发公开 Actions 的真实 CLI clone/pull/rebase/push，不把接口读取冒充终端同步；所有恢复稿和费用链仍保留。
-
-三位子代理均 **gpt-6.2-astra / ultra**，已逐一询问，均无下级代理。仅公开 Actions 运行科学；根侧只做纸证、源码/元数据/SHA、自然完成日志解析和纯字节运输。只在自然结束且上传完成后首次取日志，不读进行中日志。根12不重复机械审核；根15可再生大数组不进git。H<10KB/open<30KB/每md<100KB/课题<200MB。
-
-## 完成标准与真实前沿
-
-**完成标准未满足。** 闭连通 M、全t C²嵌入连续族、同一固定g、固定握持开集≥.2D、未对齐整像dH≥.3D、全t reach≥.03D；全点全时metric≤1e−6后同g自然精化至机器/求解容差，给实际多t网格并诚实列严格存在差距，之后追.5D/严格存在。D是原F0的直径。合格单一有限角实体可取材料共轭轨道；整壳刚旋不是见证。子问题完接open，不能因时长/局部结果/缺输入收尾。
-
-**R759原严格厚双谷核仍有效。** 原17775单位/27.359390753壁秒、R745原242732材料单位和全部先失败保留；[原严格盒](notes/2026-11-28-r759-original-thick-two-valley-strict-double-kernel.md)不重。R771原342896有号单位、349.585859944独占秒、五档β均含0及首单0科学失败见[完整自然账](notes/2026-11-28-r771-original-342896-signed-units-and-unresolved-response.md)。
-
-**R760 原40接纳/47全J全谱及准确未付行已装订。** [全部原21192对象、74370列、27类成本及两网真失配](notes/2026-11-28-r760-original-paid40-complete-cost-and-next-relative-row.md)，原40.018GB ZIP/五原元数据/1752q dca00f34…绑定。原31科学源和1800秒保持；从phase .4的relative_value[272,280)原位接续，全十姿/原迁移12件/全部旧费保留。完整恢复器已推93d79f3b…，66绑定/request412401cb…最后head ef646b0dcdf37f32884824d831b81526ab397d54触发实际run46201412836，自23:23:59运行；尚无非零拟合通过。
-
-**R765原paid12下一项未付。** [首失败465事务/原45源/1全439J及全费](notes/2026-11-28-r765-first-natural-complete-cost-and-scope.md)保留。续run46194697764/job141133141828/head6c3782a0873e7544f9bd470badf792c9d70ea6a7于22:46:55success，12接纳/15全增广J与谱，.002两网峰63050.2645仍未fit。artifact15284039889/12466134905B/69fc04c5ec72cb592fe3a124c92dfcaae4a50bbe2be62a698f54713c2886b418；原身份9b2ffd51…不改。phase.008/degree5/iter0真实1832q52ef2226…，next是真U interior_witness_kernel。首次全log和五原metadata在originals/r765-paid12；完整新收据及准确续接正在接。
-
-**R775原714列已转入R779实际续单。** [12205原事务/16接纳/16全J全谱/12810列及全部原费](notes/2026-11-28-r775-original-16-accepts-and-paid714-position-frontier.md)，23.465GB原artifact15284171470/1b358541…已核五原metadata。R779从phase.008/degree5/iter4原1080q98fe415a…嵌零两轴；第17J原714列逐字保留，新付366+2列，原两hull/0姿/16接纳全继承，随后补.002及全十姿。48绑定/request1f34c7c4…，head1549bc05e6b56a0d1bc1b76b62dbcfc8e83a2ad9实际run46199832374自23:05:01运行；未读进行中日志。全壳未解。
-
-**R780 原 206600 单位与完整费用已装订。** [原完整终态、全 ZIP/320MB 原账逐字核、两真行列式及未决第六模](notes/2026-11-28-r780-original-natural-complete-cost-and-unresolved-sixth-mode.md)，263.506158154 独占秒/272.627819391 壁秒；Δ4、Δ5严格离零，Δ6含零；原 theta2含零，Cz2严格正但仅是允许位置响应，完整二阶场尚未输出。原106371761B artifact15284672601/SHA2d55cb17…及全部祖费用保留，不重旧积分。R793相关第六模/两平方项/原7684胞后继已全文首审，源码先推、请求最后，未执行前不冒新数值结论。
-
-**R782 已自然结束且成功上传。** run46198092844/job141143802400，23:24:00；artifact15286190164/572025545B/SHA2a79f830b5682e0699755406bdda80d6671efdb472627d5d5ae9b355bf451f45。根已首次保全日志与 FINAL。四新真向量的相对差8.691142177644958e−10/2.1726516122604283e−10通过原3e−4门；原137对象/89列/529.563625147秒及两旧失败不改。9接纳、8新完整J、9全谱，新1545列；pending s02_i001_model_cols_00180_00182，stage2/iter1/trust.0009686922884657596；完整自然收据及原字节恢复正在接，不能重整轮。未授连续全壳资格。
-
-**R778 已自然结束且成功上传。** run46198932549/job141146469776，23:39:54；artifact15285828846/5829839761B/SHA88691a1f609e3d57f9a7ba467417543003572ec925cd021e691518b9178fea5c。根已首次保全全日志；17新接纳、19完整J、18全谱、9519新列，2340.519048195秒；原63接纳/65全J/16671列/634.859746706秒仍保。准确 next s01_t0_i14_merge_1cda731dbd2697f5，trust.0016714865055211183；原两叶只待合并，不重列。完成资格未授，完整原费与终态正在接。
-
-## 解析和新形状分支
-
-R783真螺旋核心已构造；R787用 C²正曲率唯一延拓和真实端预算排除保该核心的全幅。R789另一明确局部CK核心也被另一硬端方向排除，待首审发表。上述限定种障碍不冒整个g不可能。
-
-R781三周期真实二阶低迹及两倾角斜率、R784固定有限低阶双Jacobi帽表示障碍已经发表。R785受限8姿态列严格保第三Gram，不能清除原.004峰，不跑死门；R792改用完整85/319/859闭圈形状列、全SE3端姿和真正非线性双帽，全部新源正在全文首审。R791换真空间子午、实际Gauss–Darboux端框；R796接同一整环位置和全场Gram，未执行前不称通过。
-
-R788所有整数高模非共振、R790指数定量角隙、R794真高台单光程的多项式角隙均已根数学全文首审、原SHA恢复，逐结论待发布；这些不自动给穿越全正坡障碍的全域Green。R795继续真加权全域逆与非线性闭域，尚未首审。R793源码先发a25fd881…、request f4a96c7b…最后真实推45764e51…，实际run46203318774自23:47:58运行；53绑定/2400秒，未读进行中日志。
-
-R748/R745/R750/R746/R760paid9/23/R754及更早全部原科学、失败、原费用、队列与规则同步逐字保在上引完整归档及祖链。R766/R768/R769/R774/R776/R777等已发表结果不重；样本通过不自动授全点全时资格。
-
-**R793 相关第六模与两真实轴平方项已装成。** [原公共尺度/方向因式、Cz22/Cz33与原7684胞的完整二阶六jet](results/R793-correlated-sixth-mode-and-the-two-real-axial-quadratics.md)根全文核；保R780原206600单位/263.506158154秒与全部祖账，原j4/j5和旧全日程不重。53项原字节绑定全部吻合，2400秒科学范围不缩；先发源码，后发请求。仅在真实第六模严格离零后推进完整受迫场，未冒有限角或README完成。
-
-**R788 一张真双核材料的所有整数高模非共振已证明。** [真实内帽四量保持图及每个高模的开稠密性](results/R788-opening-all-integer-gaps-in-a-true-inner-cap-with-four-prescribed-data.md)根全文核。只在真低台放超快衰减的c0扰动，精确保两低匹配、帽高和子午长；五真胞Vandermonde在每个邻点给高模可开，Baire选同一固定材料对全部j≥4非共振。没有定量谱隙/全域Green或有限角解；后继继续实际非线性支。
-
-**R790 同一真材料上的全部整数物理角隙已有定量界。** [真胞统一高频界、保四量的五窗导与条件小球估计](results/R790-a-quantitative-all-integer-physical-angle-gap-on-one-double-kernel-material.md)根全文核：存在一张固定双核材料使全部j≥4有 |sinθ_j|≥c exp(−Aj)，不留有限例外、不要求模间独立；给出同一材料的可算选择。该结果仅给一次解析宽损的真实端口逆，穿过全径的加权Green和可持续非线性迭代另行处理，不冒有限角壳。
+解压后 SHA256 0704d8e0c4257f17b295c945dd0defdd648c07fbc7bf61db52a58c8782eeed6a。

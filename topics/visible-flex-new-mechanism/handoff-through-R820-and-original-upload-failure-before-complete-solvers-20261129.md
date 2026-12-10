@@ -1,51 +1,5 @@
-# HANDOFF：大振幅新机制
+# 历史交接与进度快照 · handoff-through-R820-and-original-upload-failure-before-complete-solvers-20261129
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。完整旧结论、原件、费用、失败与待办逐字存于[截至 R806 的原交接](handoff-through-R806-before-current-frontiers-index-20261129.md)、[截至 R778 完整终态](handoff-through-R778-terminal-before-extended-controls-20261129.md)、[截至 R809 源与原续点](handoff-through-R809-sources-before-original-warm-repair-20261129.md)、[截至 R814 交接](handoff-through-R814-before-paid23-and-paid79-20261129.md)及原归档链。旧 open 仍有效；不重做已登记科学。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/485a6d11badf6c690785d3b4b29c60cba9045e82/topics/visible-flex-new-mechanism/handoff-through-R820-and-original-upload-failure-before-complete-solvers-20261129.md) · [同目录无损副本](handoff-through-R820-and-original-upload-failure-before-complete-solvers-20261129.md.gz)（gzip，展开后 9251 B）。
 
-## 授权、硬规则与实际同步
-
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 03:15:47 UTC / dd2af0ef1b5955dd0d6c3efc2f6404ee45c09eb9**。私库最近实际终端 pull 为 **2026-11-29 03:15:50 UTC / 9e1366fcad4afba3aa608a0adc27eaaef585dbc9**；QUEUE 唯一本课题行仍为本会话进行中。
-
-根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README blobd0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a未变，根16已读。至少每小时真实pull，随后比双README；有变只读差异立即执行。每结论实际push，NFF立刻pull --rebase循环至成功。API读取不冒充pull；公开CLI publisher真partial clone、两库pull、rebase、push，自动更新上段，QUEUE只本会话进行中。
-
-本地executor23:25后不可用，02:49:57再次确认无环境，实际发布继续走公开Actions。三子均gpt-6.2-astra/ultra，已问无下级；根独占ref/H，子只未挂ref源。全部科学仅公开Actions；根只纸证、源审、哈希、元数据及原字节运输。科学元数据约10分钟查；完整job与上传自然结束才首次读全日志，不重读、不cancel。行政发布一次一个，上次实际成功才挂下一分支；同组新pending会取消旧pending，R789旧取消零运行/同commit重发成功已记录。
-
-H<10KB/open<30KB/单md<100KB/题<200MB（02:20整棵题树4057件/115226136B，未截断），大可再生数组只artifact。续算先接齐原值、全部活跃列/谱/原费及失败，保原退役和不可变父件，随后仅准确未付项。不得把阶段稿、时长或缺输入当停止理由，子问题完继续open。
-
-**完整门未过：** 闭连通M，全t连续C²嵌入族，同一固定g，固定握持开集diam≥.2D，未对齐整像dH≥.3D，全t reach≥.03D，D=diamF0；全点全时metric≤1e−6再同g精化至机器/求解容差，实际多t网格并明确严格存在差距，再追.5D/严格存在。整壳刚转不算。当前没有一张合格非零有限角闭壳。
-
-## 当前原件与准确续点
-
-| 线 | 当前真实状态 |
-| --- | --- |
-| R760 | run46210250786/job141182135893 于02:30:40自然全完；artifact15291618703/64917174851B/de70b62b…，28533成员/65533856131B解包。64接受/74完整J/74谱/121674列；9相位记录、仅0相位fit。phase1 next仅 r760_relative_value/[256,264)，1752q818559fb…。纯metadata run46217101065全完，全部原native/费用hash已核；原续点79绑定源已两审，真实请求4649a297…已实推，run46218359012原续接收中。 |
-| R765 | 原paid23完整27.914GB/16514 saved+1历史failed、1832q20623ff9…。原46科学/1800秒/8迭不变的续算 run46214452780/job141195233112 于02:50元数据为上传中；未首次读log。 |
-| R799→R809 | 原paid79 run46209516638 的934q1cdadb36…、79谱/27496列/90783单位/2347.6537496160304科学秒全保。原续run46214638171于02:59:57自然结束：科学返回109接受/109谱/55455列，但最终上传栈溢出、无新完整档；原stdout/费用报告保留，next=s2_i44_column129尚不可完整恢复，不重付87567新单位。R809真实90绑定run46215449350于03:06:01自然全完，5.806GB原档718e67d6…，27接受/28谱/8060列，准确next=s2零混合候选的work；纯原metadata正接收；内/外真实帽界约1.94e−9/1.41e−8，不授全域1e−9。 |
-| R796→R805→R811 | R796原16接受/16谱/33.151GB全部保，未fit。R805原run46213772494自然接口失败，255 finished/256 started/零接受；426718727B原件与全费已实推。tuple导槽修复仅续原warm项；76绑定实际请求7a45ec10…的run46216107431/job141200490799仍科学执行，完整658/3250列不减。R811十科学源根已全审通过，真父仍不能用空占位。 |
-| R778 | run46213337970于02:21:38自然完整终态：31接受/33J/33谱/17321列/5425.763955426999累计科学秒，next=null。末独立eta=.00277497298715646/宏观余量−.274216，三层都未过；11.202GB/64877对象、全native账已实推b267851a…，原排程不重跑。 |
-| R779 | run46207695853/job141174072759于02:25:40自然failure；原两donor已完整恢复，科学step失败，上传未收尾，artifact空。02:28首次log Azure BlobNotFound，未得新科学原件；不冒称恢复，也不盲重付失联新科学。原12接受/12谱/1082列和未付Householder[305640,306720)保。 |
-| 已终态旧排程 | R791/R792/R782全层失败，R786三阶包围含0且无next，均不重跑；原件、所有祖费、失效或退役对象和结论边界见旧交接与已发原件记录。 |
-
-## 现有论证与未完目标
-
-已实际发表 R794/795/797/798/800/801/802/803/804/805/806/808/810/811纸/812/813/814/815/816及R789硬端补稿。保留各原条件：周向Gram不足三Gram、局部帽不足中央匹配、选材曲线不足固定g运动、有限角压缩不足全无限角逆。仍需真正非零中央根、宏观有限角闭壳和整族连续法管。
-
-R818单真腔高角图域逆已双审发表；R820强权真材料流也已双审发表；R817七源已全审待真推；R822真光学条带与R824新角谱门亦已独审并根读。R819/823/825完整实际设计输入正组装，必须保同一真实实体六迹转入差、全三Gram、真实两帽以及所有物理门。R826半无限单腔逆已terminal审，根待读；全域跨肩仍开。未发表精确blob/源审边界见[可恢复字节索引](notes/2026-11-29-unpublished-source-index.md)。
-
-旧已审R807与R793相位桥均已实际发表；原适用边界不变。完成门仍未过。
-
-R807 [完整向量子午方程与帽绕数](results/R807-integer-meridian-phase-and-complete-vector-isometry-equations.md)及完整残差源已双审发表：保留公因子、整数相位及全部向量分量；帽绕数结论须实际连续自旋提升穿过真帽，不能只凭六迹。尚无合格有限角整壳。
-
-R793 [共反射与三阶相位传递](notes/2026-11-29-r793-common-reflection-and-cubic-phase-transfer.md)已双审发表：指定正弦/余弦变换在真实全六迹及二三阶兼容量上可搬运，保留世界频率与相对频率的区别；四阶共振不沿用此结论。旧三阶包围仍不能证明非零根。
-
-R760 [原paid64完整续点](notes/2026-11-29-r760-original-paid64-and-next-relative-value.md)及全部原native/56974账行的费用索引已登记：64接受/74完整J/74谱/121674列，仅0相位fit，下一项为phase1真实r760_relative_value/[256,264)。原31科学源及全部旧72绑定不变；79项请求源已全哈希复核，保原1800秒/8迭，行政上传上限扩至360分钟。源先实推，真实请求随后单独推。
-
-R760 原paid64的79来源绑定真实请求已提交，完整接收原64.917GB及两donor后仅从phase1 r760_relative_value/[256,264)继续；原科学1800秒/8迭和完整列谱不变，保留原1752q/全部费用/九相位记录。等待完整自然作业与上传结束后首次读新日志，未报任何新数值结果。
-
-R799 原run46214638171于02:59:57自然结束：科学返回109接受/109谱/55455列/178350单位、累计4638.753756959047科学秒，但最终上传栈溢出，无新完整保留包。原stdout/费用报告与唯一旧accepted79产物已逐字登记；报告next=s2_i44_column129不能冒作已恢复续点，不重跑失联新87567单位。R809仍以实际原79独立继续。
-
-R818 [单真腔物理回返与高角图域逆](results/R818-true-physical-monodromy-and-the-high-angular-inverse-of-each-individual-cavity.md)已根与finite全文审并发表：两真转点Maslov负号、实际次主相移和C¹拼缝反射全部保留；在指定图域获得每个真腔的高角逆。各腔阈值尚不一致，不能据此宣称全无穷帽或全域非线性已解。
-
-R820 [真实Volterra材料流与深帽交换](results/R820-an-exact-Volterra-material-flow-and-two-sided-deep-cap-commutator-bounds.md)已根与finite全文审并发表：精确保留正坡流、两低核再解及世界帽高度强权，得到受迫图域的深区双侧界；正肩结论保实际角压缩/源分离条件，未给全域逆。同时R809首轮5.806GB已自然上传完成，27接受/28谱/8060列；仅触发其原metadata/全费用接收，尚未声称拟合。
-
-针对R799大目录上传栈溢出，已核定官方固定pin的三原blob，仅将一次展开全部目录子项改为同序逐件入栈；路径、native字节和ZIP实现不变。独立行政工单真实上传并读回180000件及清单、逐件核名/长度/SHA，含点文件；等待自然完整验证收据。此工单科学评估为零，不能恢复R799失联新数组。
+解压后 SHA256 3c290fbd58156e4605f18dd12bc0622bf02844afca517cdb4e87f05c8c5152f3。

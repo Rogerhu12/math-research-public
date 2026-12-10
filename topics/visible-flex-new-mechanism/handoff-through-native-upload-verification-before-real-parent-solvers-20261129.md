@@ -1,47 +1,5 @@
-# HANDOFF：大振幅新机制
+# 历史交接与进度快照 · handoff-through-native-upload-verification-before-real-parent-solvers-20261129
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。完整旧结论、原件、费用、失败与待办逐字存于[截至 R820 与上传失败的原交接](handoff-through-R820-and-original-upload-failure-before-complete-solvers-20261129.md)、[截至 R806 的原交接](handoff-through-R806-before-current-frontiers-index-20261129.md)、[截至 R778 完整终态](handoff-through-R778-terminal-before-extended-controls-20261129.md)、[截至 R809 源与原续点](handoff-through-R809-sources-before-original-warm-repair-20261129.md)、[截至 R814 交接](handoff-through-R814-before-paid23-and-paid79-20261129.md)及原归档链。旧 open 仍有效；不重做已登记科学。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/485a6d11badf6c690785d3b4b29c60cba9045e82/topics/visible-flex-new-mechanism/handoff-through-native-upload-verification-before-real-parent-solvers-20261129.md) · [同目录无损副本](handoff-through-native-upload-verification-before-real-parent-solvers-20261129.md.gz)（gzip，展开后 9152 B）。
 
-## 授权、硬规则与实际同步
-
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 03:29:52 UTC / 788870836363fc9d73aa34993c26a62a6c95f6f4**。私库最近实际终端 pull 为 **2026-11-29 03:29:54 UTC / dbce1cde5c42724826e164b26d4c7a1fe5b24a45**；QUEUE 唯一本课题行仍为本会话进行中。
-
-根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README blobd0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a未变，根16已读。至少每小时真实pull，随后比双README；有变只读差异立即执行。每结论实际push，NFF立刻pull --rebase循环至成功。API读取不冒充pull；公开CLI publisher真partial clone、两库pull、rebase、push，自动更新上段，QUEUE只本会话进行中。
-
-本地executor23:25后不可用，03:21:47再次确认无环境，实际发布继续走公开Actions。三子均gpt-6.2-astra/ultra，已问无下级；根独占ref/H，子只未挂ref源。全部科学仅公开Actions；根只纸证、源审、哈希、元数据及原字节运输。科学元数据约10分钟查；完整job与上传自然结束才首次读全日志，不重读、不cancel。行政发布一次一个，上次实际成功才挂下一分支；同组新pending会取消旧pending，R789旧取消零运行/同commit重发成功已记录。
-
-H<10KB/open<30KB/单md<100KB/题<200MB（02:20整棵题树4057件/115226136B，未截断），大可再生数组只artifact。续算先接齐原值、全部活跃列/谱/原费及失败，保原退役和不可变父件，随后仅准确未付项。不得把阶段稿、时长或缺输入当停止理由，子问题完继续open。
-
-**完整门未过：** 闭连通M，全t连续C²嵌入族，同一固定g，固定握持开集diam≥.2D，未对齐整像dH≥.3D，全t reach≥.03D，D=diamF0；全点全时metric≤1e−6再同g精化至机器/求解容差，实际多t网格并明确严格存在差距，再追.5D/严格存在。整壳刚转不算。当前没有一张合格非零有限角闭壳。
-
-## 当前原件与准确续点
-
-| 线 | 当前真实状态 |
-| --- | --- |
-| R760 | run46210250786/job141182135893 于02:30:40自然全完；artifact15291618703/64917174851B/de70b62b…，28533成员/65533856131B解包。64接受/74完整J/74谱/121674列；9相位记录、仅0相位fit。phase1 next仅 r760_relative_value/[256,264)，1752q818559fb…。纯metadata run46217101065全完，全部原native/费用hash已核；原续点79绑定源已两审，真实请求4649a297…已实推，run46218359012原续接收中。 |
-| R765 | run46214452780/job141195233112于03:10:54全完，artifact15292104521/43332313788B/0028f5d2…；35接受/40全增广J/40谱，原全文log已首次取得。phase.08/degree5/it7 next为r760_relative_J/[0,8)，原1752q9e0805ae…/全1832q6988fd1a…。原metadata与全账正接，不重已付科学。 |
-| R799→R809 | 原paid79 run46209516638 的934q1cdadb36…、79谱/27496列/90783单位/2347.6537496160304科学秒全保。原续run46214638171于02:59:57自然结束：科学返回109接受/109谱/55455列，但最终上传栈溢出、无新完整档；原stdout/费用报告保留，next=s2_i44_column129尚不可完整恢复，不重付87567新单位。R809真实90绑定run46215449350于03:06:01自然全完，5.806GB原档718e67d6…，27接受/28谱/8060列，准确next=s2零混合候选的work；全部四native/27361单位费已接齐；metadata artifact15293425385/5d875852…，667q a54396df…，原准确续算与R825新设计分别装配；内/外真实帽界约1.94e−9/1.41e−8，不授全域1e−9。 |
-| R796→R805→R811 | R796原16接受/16谱/33.151GB全部保，未fit。R805原run46213772494自然接口失败，255 finished/256 started/零接受；426718727B原件与全费已实推。tuple导槽修复仅续原warm项；76绑定实际请求7a45ec10…的run46216107431/job141200490799于03:20:29自然全完：artifact15292344857/25396964791B/e553659a…，1接受、3250q2ebe881b…、metric约.99998、geometry0；首次全log已取得，原metadata/全费正接，完整658/3250列不减。R811十科学源根已全审并本提交发表，真父仍不能用空占位。 |
-| R778 | run46213337970于02:21:38自然完整终态：31接受/33J/33谱/17321列/5425.763955426999累计科学秒，next=null。末独立eta=.00277497298715646/宏观余量−.274216，三层都未过；11.202GB/64877对象、全native账已实推b267851a…，原排程不重跑。 |
-| R779 | run46207695853/job141174072759于02:25:40自然failure；原两donor已完整恢复，科学step失败，上传未收尾，artifact空。02:28首次log Azure BlobNotFound，未得新科学原件；不冒称恢复，也不盲重付失联新科学。原12接受/12谱/1082列和未付Householder[305640,306720)保。 |
-| 已终态旧排程 | R791/R792/R782全层失败，R786三阶包围含0且无next，均不重跑；原件、所有祖费、失效或退役对象和结论边界见旧交接与已发原件记录。 |
-
-## 现有论证与未完目标
-
-已实际发表 R794/795/797/798/800/801/802/803/804/805/806/808/810/811纸/812/813/814/815/816及R789硬端补稿。保留各原条件：周向Gram不足三Gram、局部帽不足中央匹配、选材曲线不足固定g运动、有限角压缩不足全无限角逆。仍需真正非零中央根、宏观有限角闭壳和整族连续法管。
-
-R818单真腔高角图域逆已双审发表；R820强权真材料流也已双审发表；R817七源已全审待真推；R822真光学条带与R824新角谱门亦已独审并根读。R819/823/825完整实际设计输入正组装，必须保同一真实实体六迹转入差、全三Gram、真实两帽以及所有物理门。R826半无限单腔逆已根+terminal全审；R828全帽先验与有限核/闭值域已terminal审、根待读，余核与硬端经典迹/中央仍开。未发表精确blob/源审边界见[可恢复字节索引](notes/2026-11-29-unpublished-source-index.md)。
-
-旧已审R807与R793相位桥均已实际发表；原适用边界不变。完成门仍未过。
-
-行政上传修复及原三blob校验已实推67efa405…，180000原文件全ZIP逐字往返已自然完整成功，原收据本提交保留；科学对象原路径与字节不变，无第二份庞大容器。R799失联新原件仍不得冒称取回或重付。
-
-R811 [十个完整科学源与真实父件合同](notes/2026-11-29-r811-complete-sources-and-real-parent-contract.md)已完成根全文/哈希及独立审查并发表：同一C²位置全部六迹、两实际位置各两格、659/3251完整列/全谱及真实物理门均保留；τ=0准确继承原q/J，图不可用时不捏造新方向。真实R805自然原件齐备后再触发正式请求。
-
-行政上传[180000 件原字节实际往返](notes/2026-11-29-native-flat-upload-180000-returned-all-original-bytes.md)已自然全成功：180001成员、180000文件及44点文件逐名/长度/SHA和独立原字节全一致，官方ZIP 41791008B/cb9d62e5…；科学评估零。旧R799失联新数组仍未恢复。R765 paid35与R805首接受均已全作业成功返回，原费接收/准确续接继续；完成门未过。
-
-R765 paid35和R805首接受的完整作业/上传均自然结束后，只接其原terminal/continuation/identity、所有祖cost及整个ZIP成员索引。两纯metadata源已根全文/哈希核验，原provider、完成时刻和强ETag均单独检查；不取旧日志、不运行科学、不把provider digest冒作整个ZIP重新哈希。原科学准确续接和R811真实父绑定随后进行。
-
-R819 [真实诱导度量的设计路径](results/R819-fixed-material-design-homotopy-from-the-true-induced-metric.md)及两完整源已根与独立审查并发表：保全部Cholesky系数一阶导、三世界curl、同一位置六迹和两帽实际过渡。λ改变材料，仅用于选材；λ=1之后须固定同一个g再精化，不能把设计曲线当物理等距族。有限角资格仍未过。
-
-R823 [真实子午线上的三世界闭合](results/R823-convex-three-component-world-closure-on-the-true-meridians.md)与两完整源已根/terminal审并发表：真正径权凸势、同一周期三维偏置及唯一物质原函数保全部径/角导和非零位移余项；全圈图失败回到完整未消元空间。已修正冻结非零偏置时随真实X变化的导数，完整新物理列仍保留；未授非零等距根。
+解压后 SHA256 613a462150f1e2c80ae7161ea9bb594ddabb01a802af3298f70ab0db82e8525d。

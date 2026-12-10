@@ -1,47 +1,5 @@
-# HANDOFF：大振幅新机制
+# 历史交接与进度快照 · handoff-through-R872-and-original-differential-request-before-full-material-exterior-20261129
 
-**进行中，未完成。** Session **Astra-new-mechanism-8cdb3418-20261128**. Three active children finite_angle_ultra / fixed_metric_cont / terminal_bvp_cont explicitly gpt-6.2-astra / ultra; each confirmed no child agents in this task or continuations. Root owns refs/H. [Exact previous handoff](handoff-through-three-complete-native-metadata-before-R874-explicit-collar-20261129.md) and linked archives preserve every older full source/native/fee/FIRST pin. Never redo registered conclusions.
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/485a6d11badf6c690785d3b4b29c60cba9045e82/topics/visible-flex-new-mechanism/handoff-through-R872-and-original-differential-request-before-full-material-exterior-20261129.md) · [同目录无损副本](handoff-through-R872-and-original-differential-request-before-full-material-exterior-20261129.md.gz)（gzip，展开后 9636 B）。
 
-## Rules / actual synchronization / completion
-
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 11:12:35 UTC / aa0d2f959af027136714f6673dba12b0cf95ea9f**。
-私库最近实际终端 pull 为 **2026-11-29 11:12:35 UTC / fca0e0a4ee2ed8bff2f29e637249b577481678c5**；QUEUE 本课题仍为本会话进行中。
-
-Read unchanged root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18, topicd0432faff569c8e9af7ed4809847e12880976c11, private1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a. Actual partialclone/pull BOTH≥hourly; EVERYpull compare both READMEs/read only differences/recordcommit. API≠pull. Each conclusion actualCLIpush; NFF immediately pull--rebase/retry until success. Lastactualpublisher08926845420d9f48edff82f39fe56682a8de989e11:05:57.
-Executor unavailable10:14; authorized publicActions performs realCLI. Preserve local detached3eafa33c… unfinishedrebase and activepartialclone; lastlocal09:12/09:14,255MBfree. Science ONLYpublicActions. Wholejob INCLUDINGupload NATURALLYcomplete before FIRST full log; retain literal once, no live/repeatedlogs,cancel,paidreplay. Commonmetadata11:05. H<10KB/open<30KB/md<100KB/topic<200MB(last123.4MB). Sources/parameters/run/hash, no scientific arrays in narrative.
-
-NO qualifying shell. Need closedconnectedM, alltime C²embeddings/C²timecontinuity, ONEg/fixedparams/time, fixedgrip interior/diam≥.2D, wholeimage unalignedδhold≥.3D, alltime reach≥.03D, D=diamF0. Fullspace-time relativeg≤1e−6 THENsameg refinementtomachine/solver; severalmeshes<5MB and honeststrictgap, pursue.5D/strict/maxδE. Partialcollars, smallflexes, obstacles, relabellings not completion. Continue global construction/open.md without phase-final.
-
-## Active exact full science / original costs
-
-NO FIRSTlogs: R852229 run46251923271/job141311847094 restoringR805; all221oldbindings/1670saved+1failed/73rings. R86151 run46253049242/job141315397827 fullnormalgeodesic. R86462 run46253049343/job141315398043 fullphysicalharmonics. R856230 run46253049276/job141315397957 fullR850restore; all225old+5paid, true6jetadapter/numpy2.3.5. Lastthree head6e2bf4d8b3406733dd5566c43ad07d5d7c087516.
-
-R765101 and R811112 sourceactualeac667da6e2c54d30e4364884e53455865cb1e8a10:52:40; requestactual2b6ea86e81c8a95171dbfd94194b3c349e57cedf10:56:22. Allold94/103 scientificbindings unchanged; original1800/8/level1, literal1.0, native failedrows/costs preserved. R765101run46254744174 queued; request18e68c6915074ee8ceed27b4a444b8b1eb69bf34/22927/1ba42b159d8954ccd28da84430e3cecaea934245fc0444d0984401036a46186a. R811112run46254744181 active; request7d241fd53497f79d94647d55e34bc81a87f58606/24321/2536964e3c09a55e32b68873cc8b5b5d8870335ae54e0c140fad1a587b9d9db9. Exact oldnative/provider/wholeZIP/durable49parts in previousH and request files. R76564accepts butcurl178695.9; R8110accept. Neitherqualifies.
-
-R850213 run46247794692/job141298784080/headd58c892913a236c7ddd1b6384c34ca6293d7c168 naturallycompleted10:59:41success. FIRST558845/a4058923ae80fb7aa9efbd2e92b402300867c90183d85276d0504423a999411a alreadyreadONCE. Whole15308105790/20814626372/185f48d7f5f3880fa04792b6c8826e9ee3bd520a62b2d9ad957fdc39a2cf2315. Terminal33932/bb192de204b6d9145d59adcf1081306b3cf455f832de565c509c4eb8da772a2b; identityad4eec76e0ea0b275b75dfdc7f540e118720e56178e514326d9d472717710273.0accept/errornull/exact_next_unpaid_at_clock;203old+115newcompleteleaves. Next r835_all_true_coordinate_derivatives_in_this_control_interval, q3536 63c506b8… row3368:3380, fullkeyinliteral. Allfinitefalse/continuousfalse, notqualifying. Root must receive fullnative metadata and resume unchanged.
-
-## Three naturally complete endpoints now full metadata
-
-R805paid5/R827129/R829140 sharedreaders actual08926845420d9f48edff82f39fe56682a8de989e11:05:57; receiveALLoriginalJSON/JSONL, fulldirectory, eachpaidkey/nativefilename and earlierledgers; zero science. Runs R80546255544558(completed11:08poll,noFIRSTyet), R82746255544613(active), R82946255544650(active). R827/R829 terminalchild prepares138/149restore; rootR805.
-OriginalR80593 run46246018695/141293231383 natural10:33:11, FIRSTalreadyread. Whole15306896741/79766224370/7790b6bb1d498e85ca1ac7835683053e850fea83549a452bf1b9d3ac8cf1ae61.5accept/q3250 1c81db8d…; exactnext entireHouseholderleaf includes literalphase1.0. Actualold93 request71175b90…19968/736b9f1e47e1bef2fe194143e7e3a6a1e95ff2401f42c095087527c35d772047; scientificold84 still09565591…17060/18e48f140ad9f6f36393471b16d609d9d9dc6f22f5259e348a87b9fe7cc681fd.
-OriginalR827129 46230665764/141245502635 whole15305722062/33874986695/75d7dc366fa8f5fc73471cbec31bbbd4a69a0e5ad447267e4a5332bf5fc77327. OriginalR829140 46230994758/141246519692 whole15305847945/13965290928/325e25de4c619d56352d75de87c66401c58afc1889beb88ddc10c4a6bff59e82. BothFIRSTalreadyread, 0accept, exactnativekeys in previousH; never replace fromshortfooter.
-
-## R862 original differential / R873 full spatial image
-
-R86275 original46251612943/141310871173 natural10:21:03;3884paid,810columns/3spectra/6directions/36signedrows,0trials/0accept/errornull/nextnull; all3directionchecksfailed. Reportactual6f3eed2b…. Exactoriginalfirst75metadata run46253989297/141318360214 natural10:47:31, FIRST29387/ca891b83472edab0b0f2ad5fee0822ff397862e703dbfb585fff8b22f7b3fb0b alreadyread. Whole15306794417/555505427/57f79f298a384ab059996f9defde2e924a6670fba8373cb5455432e9f6ea411e; provider5778/6cdc6a5f931103482d9d8a05fa3547bbd87f02d579d88aa1693d7d4a703dd78d. Finite84 package ready, next18truecomponentattributions, no relaxed2e−6gate/no oldJreplay; independentstablefinite± truefield/clockkernels next.
-
-R86582 original46253049251/141315397807 natural10:37:37; whole15306398671/44161167/830d7ec30a72348d2b387ce8f55819df3decf26906ddc7b417be72387ff1da70. FIRST359319/2e471af232a305890b1b4d430feaa8d35ae55b938671f16a26a1f3b2fd99a508 alreadyread.542paid,2actualPLpairs, complete_continuous empty, originalmetricfailed. UnalignedPLlowers.706383/.724623 are NOTsameg qualification. TerminalR87392 consumesALL542 andtruefaces, no paidreplay. Paperfd5f151c…7767 rootfullread: onecommonE3, fullforward/backwardanchorboxes, integerreject, emptyfrontieronlypositive. Final10filemanifest6ed23cf8… readyrootconsumerread/push.
-
-## Genuine new construction / actual proofs
-
-Actual indexed R8637/R8666/R8673/R8684/R869/R870/R871 and all exact kernels in previousH; do not redo. R871four independent smoothlocalbends fix entireharddisk ofEnneperg; onlydisk. R8725 21112216…14321 hasfullnull-line topology/allmarkjets andfirstparaboliccircle regulartrace inequality; pendingrootread. No universalC²obstruction.
-R874first5 actualcb810718b1b15c5312c02dba7d9ec69a6dd6bcf5 givesgenuinefourparameter C²embeddedouterdisk for EXACToriginalR85810frozen g, entireinnerharddiskfixed. Root+bothpeers checked sixVolterra equations, truephysicalside, weakMC, C1SO3frame/C2world. New§6 45aeabfb650af782748acf872e76afd34c22d21f/22118 rootfullread, exactoldprefix, actualradiusT+2^-31 guaranteed, T=.75. This is lowerexistencewidth, NOTuppercontinuation/macrocompletion.
-Two exactoutwardintervalkernels r874_original_shoulder_coefficients.py 0e828c06… and r874_certified_first_parabolic_circle.py 03561df8… rootfullread. Originalsource computations/r851-actual18-complete-natural-field-and-fixed-source-levels-20261129.json b2def5f720a993beed8e21f6d8b11b42be99b8f1/22501/07044fbe391ef381dd971cd07e9e00be3f2ccd2e06de89e35b5a41fa6cd804f2; retain10frozenfloatcoeffs. Fixedchild now SAMEg fullcentral sign/outerrotation/sixtraces andinfiniteoutercap, thentruecrossing/parabolicregularity andglobalmixedreach/macro. Newrequest forthcoming. No wholeclosedclaim yet.
-
-R874§6 proves a full four-parameter C² embedded disk through true radiusT+2^-31 for the original frozen10-coefficient material, with wholeharddisk fixed. Explicit actual coefficient/Volterra/frame bounds use no analytic rim trace. Publish both full interval kernels and R871 actual area density. This local existence width is not a closed or macroscopic solution; continue across the full original shoulder.
-
-R86284 root full-source review complete: all75 original bindings retained, all84 sparse paths present. Three-term signed attribution reads the original810 columns/3 spectra/36 signed rows and all3884 native objects;18 new operations preserve originalfailed checks and costs. Source push precedes the actual request. R827/R829 metadata are now complete, with original24858/26454 saved objects verified.
-
-R86284 source actualCLIpushb4ead707cf887492ebc9afff2759195c37d1019311:09:38. Actual request fills only the two real rule-pull commits; all84 source bindings and original3884 native objects retained. The18 fullsigned diagnostics charge new work and keep both failed original derivative checks unchanged.
-
-R872 fullfive sections root/peer verified: four distinct null tangencies on any negative-curvature disk; nonminimal marked identity and all one-sided smooth jets; at a first transverse K=0 circle, the stated angular traces imply maxκ²≥−Dℓℓℓ/Dℓ and Dℓ>0. These are conditional port budgets, not an obstruction for everyC² extension or a completed shell.
+解压后 SHA256 4581b4bc61736ea959fb99c2a90dd8b72efecfd2e81214f6c9e692e7f7d1b9aa。

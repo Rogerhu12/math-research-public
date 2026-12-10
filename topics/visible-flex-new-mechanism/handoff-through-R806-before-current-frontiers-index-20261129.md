@@ -1,44 +1,5 @@
-# HANDOFF：大振幅新机制
+# 历史交接与进度快照 · handoff-through-R806-before-current-frontiers-index-20261129
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。完整旧结论、原件、费用、失败与待办逐字存于[截至 R778 完整终态](handoff-through-R778-terminal-before-extended-controls-20261129.md)、[截至 R809 源与原续点](handoff-through-R809-sources-before-original-warm-repair-20261129.md)、[截至 R814 交接](handoff-through-R814-before-paid23-and-paid79-20261129.md)及原归档链。旧 open 仍有效；不重做已登记科学。
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/485a6d11badf6c690785d3b4b29c60cba9045e82/topics/visible-flex-new-mechanism/handoff-through-R806-before-current-frontiers-index-20261129.md) · [同目录无损副本](handoff-through-R806-before-current-frontiers-index-20261129.md.gz)（gzip，展开后 9513 B）。
 
-## 授权、硬规则与实际同步
-
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 02:43:08 UTC / a182df60820bc30cf3fd98c992fdd941d6ead541**。私库最近实际终端 pull 为 **2026-11-29 02:43:10 UTC / 77d5e0deee242e99d668538f4c4d5d16fbc952a2**；QUEUE 唯一本课题行仍为本会话进行中。
-
-根README blob99c5ad8d06e939e6cfbbab1afdeffa5463f15f18、题README blobd0432faff569c8e9af7ed4809847e12880976c11、私根1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a未变，根16已读。至少每小时真实pull，随后比双README；有变只读差异立即执行。每结论实际push，NFF立刻pull --rebase循环至成功。API读取不冒充pull；公开CLI publisher真partial clone、两库pull、rebase、push，自动更新上段，QUEUE只本会话进行中。
-
-本地executor23:25后不可用，02:15:25再次确认无环境，实际发布继续走公开Actions。三子均gpt-6.2-astra/ultra，已问无下级；根独占ref/H，子只未挂ref源。全部科学仅公开Actions；根只纸证、源审、哈希、元数据及原字节运输。科学元数据约10分钟查；完整job与上传自然结束才首次读全日志，不重读、不cancel。行政发布一次一个，上次实际成功才挂下一分支；同组新pending会取消旧pending，R789旧取消零运行/同commit重发成功已记录。
-
-H<10KB/open<30KB/单md<100KB/题<200MB（02:20整棵题树4057件/115226136B，未截断），大可再生数组只artifact。续算先接齐原值、全部活跃列/谱/原费及失败，保原退役和不可变父件，随后仅准确未付项。不得把阶段稿、时长或缺输入当停止理由，子问题完继续open。
-
-**完整门未过：** 闭连通M，全t连续C²嵌入族，同一固定g，固定握持开集diam≥.2D，未对齐整像dH≥.3D，全t reach≥.03D，D=diamF0；全点全时metric≤1e−6再同g精化至机器/求解容差，实际多t网格并明确严格存在差距，再追.5D/严格存在。整壳刚转不算。当前没有一张合格非零有限角闭壳。
-
-## 当前原件、任务与准确续点
-
-| 线 | 当前真实状态；详见对应原结果和归档 |
-| --- | --- |
-| R796→R805→R811 | R796 run46209257383/job141179001679 于01:46:21全完，16接受/16谱、三格metric112.2058/111.3614/77.2371，未fit。33.151GB原件、四native/全部105510账行见[原paid16](notes/2026-11-29-r796-natural-paid16-and-complete-cartesian-source.md)。原1623q19d334ad…与未付QR合并保留。R805真实69绑定请求已真推f84718d3…，run46213772494/job141193069381于02:08:52自然全完但接口失败，255 finished/256 started、零接受；原426718727B与失败活跃项保留，tuple导槽修复及全费af8b935a…、真实76绑定request7a45ec10…均已实推；只续未付warm项；新完整658/3250列、328/1624奇列及全部物理门。R811原模型继承+659/3251完整列、两有限实体各两格、零幅fallback源已两审，等真实R805原件，不能零占位运行。 |
-| R799→R809 | run46209516638/job141179812492于01:53:00全完，artifact15290636246/10.524GB/30dafe36…；79接受/27496列/79谱/90783单位，原2347.6537496160304科学秒。934q1cdadb36…，独立eta=.3247178275621999、曲率51.5036未fit；next仅s2_i14_complete_column_190。原79绑定/2400秒纯接收已实推a34827cf…，run46214638171。R809真实90绑定完整源aa9eb34c…、request3c0b9136…均实推，run46215449350；只付缺存六迹并复用原投影/两率，内/外深界约1.94e−9/1.41e−8，不授全域1e−9。 |
-| R760 | run46210250786/job141182135893于02:30:40自然全完，artifact15291618703/64917174851B/de70b62b…；64接受/74完整J/74谱/121674列，9相位记录、仅0相位fit。当前phase1准确next为r760_relative_value/径块[256,264)，1752q818559fb…；原50步以前费用全部保留。新全账纯metadata已触发，随后仅原next续。 |
-| R765 | 原run46208116156/job141175382439自然01:35:54全完，23接受/28增广J/27谱，1832q20623ff9…，phase.02下一tsqr_scale(columns)。全27.914GB/16079成员、16514 saved+1历史failed与两外donor保留；新接收两审通过，原46科学/1800秒/8迭不变，源已实推 e365dc55…，真实request已实推93b55687…；run46214452780原件接收中。 |
-| R778 | [原paid31](notes/2026-11-29-r778-original-paid31-and-stage-two-column-pair.md)31接受/32J/32谱/16164列、原4686.0250021169995秒、59744对象保全。已真推请求8108f003…，run46213337970/job141191723327于02:21:38自然终态，31接受/33J/33谱/17321列、累计5425.763955426999科学秒，next=null；三层全未过，末独立eta=.00277497298715646/宏观余量−.274216，原排程不重跑；全native费已收齐并登记，原11.202GB/64877对象完整。 |
-| R779 | run46207695853/job141174072759已完整恢复原15.887GB与R77523.465GB，02:25:40作业自然failure，上传step元数据仍in_progress但run已completed，产物列表空；02:28首次log请求Azure BlobNotFound，未取得任何新log/原件。新失联科学不可冒为已恢复，原完整Householder[305640,306720)及原已付档保留。原12接受/12谱/1082列/283叶；54绑定/1800秒不改。 |
-| R782 | [原三层自然终态](notes/2026-11-29-r782-natural-terminal-full-schedule-not-qualified.md)已实推9eb0dd50…：13接受/12J/13谱/2637列，原累计4707.809421741001秒，metric .4834715401599633/曲率44.2321，三层均失败。1856 kept/543 retired及R772祖费全部保，原排程不重跑。 |
-| R786 | [真实三阶全完](notes/2026-11-29-r786-original-natural-cubic-complete-and-inconclusive-compatibility.md)：38874单位/1399.0265169500017秒，next=null。Jdet严格负；K2/K3/theta2包围仍含0，不能报非零根或排除。原journal180660919B与原费/行政失败保；旧排程不重跑。 |
-
-## 数学与科学接口
-
-R791九相位、R792三层原排程都终态失败不重跑；R792原母场/859q/16296单位、R793原二阶7684六元组/7695单位/349.19243159100165秒及全部祖账不变。两个轴移同正、theta2未定号，不能升级兼容。
-
-已审实际发表 R794/795/797/798、R800、R805中心必要门/完整奇空间、R789硬端补稿、R802完整注册与实体几何、R808真实纬q[u]、R810两无限帽全频非线性端口、R811八真实弧长和材料反标、R812同一保两核材料流的全轴谱与有限非轴角块、R813真实非线性帽及内倾世界高度随材强运输、R814正J整圈规范和两场局部完备切片。全部保原条件及未解范围：有限压缩不等于无限角逆，局部帽不等于中央匹配，周向Gram不等于三Gram，选材曲线不等于固定g运动。
-
-R815整角真实转型迹/正腔DtN/负腔有号回返已根+finite全文审并实际发表。R816同一材料下无穷真实帽腔的同时Diophantine纯回返共轭已根+finite全文两审并发表；物理回返幅及次主相位、跨腔匹配还开。R817逐纬真实螺旋全六参数/七科学源已根+finite两审；R818每真单腔高角图域逆与R820强权真材料流/深区交换亦两审通过，均待各自真推。R819完整设计同伦已根审，R821非平面闭环、R822真光学条带、R823全角位移根继续。目标仍是真全域非零中央根、宏观有限角及整壳连续法管。
-
-**仍须各自实际推的已审结论：** R807完整向量方程/有条件帽绕数、R793三阶相位桥。各完整blob已备，两审已过，不重证、不遗失。
-
-## 未发表材料的可恢复字节
-
-全部为未挂ref blob，未产生新的科学收据。R811最终11件map793022ee826af578daaea4e47dd7debd09330840，论文已发，十科学源根正全文审；真父必须来自自然R805。R817八件mapc105a722ec1627b83ac6f3f5d38f71ee0ede49da，根+finite七源全文审过，待R811依赖/真父。R818全文c7f930ed13f148939226ea167d97d69c3fb0d061与R820全文9a49b39d369d333969ce00c3b1cec46c20633800均根+finite过审待逐条推。R819纸328cce33084192e60094dfab33e7175f60aa92b0根审过，组件153b8c5247263d8e5736a92f8f2b1673f501c0fa/22a7d8356f885071eacd468c7e86ee875fe14675；全设计实际入口继续。R821八件map2643cdc0459e3137f5b89db7048b36b548b4e863纸已finite独审、源待根。R822纸ec344a38190e0ed0d12ad9e621fe838ce3522a08和R824纸0366eae1cbd3cc367e797a2dd18a35464eee0b0e在terminal独审/根待读。R823统一整圈C²修正版纸51f55ea00da8000445a2c2184157341ee1a8b2e3、两源918e3ba56a2a56902498861ad18aa879a2cc99b8/574fe5dc7c687b152539e1508e5d05d499439dcf已terminal审，根待读；早版逐角fallback不得用。R825真线性帽二次误差端口由finite作、R826高频无上限逆由fixed作，未报通过。
-
-R806[顶两角模与保帽空间升维](results/R806-top-two-angular-modes-and-cap-preserving-spatial-extension.md)旧两审稿及真嵌入源发表：指出指定有限二场输入的最高两频兼容限制，并给保两端原物质六迹的空间扩展。该限制不排除所有输入，扩展也未产生合格非零壳。
+解压后 SHA256 e17d15d58a63b3a46b34439e388c5a02ad5db24724ad84f48a3e4b18988a8d17。

@@ -1,46 +1,5 @@
-# HANDOFF：大振幅新机制
+# 历史交接与进度快照 · handoff-through-R855-final23-sources-before-first-actual-request-20261129
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。Previous H is preserved verbatim in [through R854 sources and actual R847154 terminal](handoff-through-R854-sources-and-R847-terminal-before-R855-final23-20261129.md); all linked H/open ancestors, paid objects, failures and proved conclusions remain binding. [Full immutable source index](notes/2026-11-29-unpublished-source-index.md).
+[直接阅读完整原文](https://github.com/Rogerhu12/math-research-public/blob/485a6d11badf6c690785d3b4b29c60cba9045e82/topics/visible-flex-new-mechanism/handoff-through-R855-final23-sources-before-first-actual-request-20261129.md) · [同目录无损副本](handoff-through-R855-final23-sources-before-first-actual-request-20261129.md.gz)（gzip，展开后 9870 B）。
 
-## 已读规则和实际同步
-
-公开最近成功的终端 pull／双 README 检查为 **2026-11-29 07:14:05 UTC / 1510ce318ebe3dd4d7e509b5a86e3ce8b44486b2**。私库最近实际终端 pull 为 **2026-11-29 07:14:06 UTC / cc7f153e6bcd159dbdf2e73f7810f62792913c4c**；QUEUE 唯一本课题行仍为本会话进行中。
-
-Read root99c5ad8d06e939e6cfbbab1afdeffa5463f15f18 including authorization/ALL rules, topicd0432faff569c8e9af7ed4809847e12880976c11, private root1cc6a1851bf7dc98cfdcee3302d48cf82e6a1c4a; unchanged. BOTH actual partial-clone/pull≥hourly; compare BOTH READMEs after EVERY pull, read only changed diff immediately, record commits. Every conclusion actual push; NFF immediate real pull --rebase/retry to success. API is not pull. Preserve the publisher's two Chinese synchronization sentence formats above.
-Science only public Actions. Whole job incl upload must naturally finish before FIRST complete log; no live/repeated old logs, no cancel. Metadata≈10min. H<10KB/open<30KB/md<100KB/topic<200MB; full tree03:38 117724742B. Executor unavailable since23:25; last real retry06:56:24 failed “No usable execution environment is available”, next≥07:26:24. Three children explicitly gpt-6.2-astra/ultra confirmed no grandchildren. Root alone edits refs/H.
-
-**No qualified finite-angle large shell.** Completion: closed connected M, continuous C² embeddings all t; ONE fixed g/time domain; fixed grip with interior/diam≥.2D; unaligned WHOLE-image dH≥.3D; reach≥.03D all t; D=diamF0. Full space/time metric≤1e−6 then SAME-g refinement to machine/solver tolerance; real multi-t meshes<5MB, strict existence gap, pursue.5D/strict existence and reportδE. Whole-shell rotations/point displacement/finite-grid success/small amplitude do not qualify. No stopping for time/partial reports/missing input: change input, continue open.
-
-## Active runs and exact paid frontier
-
-All historical exact keys/fees/spectra/native providers remain in the archived H and linked receipts. Never replay paid or lost computations. Last full metadata07:10:37; R851 last07:04, R809 paid41 metadata07:10. No repeated old logs.
-
-| Line | Current actual run/job and state |
-| --- | --- |
-| R76587 | 46230233804/141251038220, head0186d7e5…; science06:26:12–06:52:55, now full original upload;35 ranges done. Original44 accepts/50 spectra/24867 members/50572 fees; exact probe_channels1752q1c0e34f3…,retained1832qe63bf5…. |
-| R805paid1 | 46222193173/141219185063; receiving original R79606:44. Full old25.397GB/10458 members/20884 fees+failure retained. |
-| R811103 | 46228171997/141237800372; original R796 receive06:44.3251qefaef…,half1/r108:114/angle110:165/cols2288:2304 exact next;57594saved. |
-| R827129 | 46230665764/141245502635; original R796 receive06:44.3269q94c0…/735QR leaves+blocks,nextvalidation/ref2/1623+6+55,34088 fees. |
-| R829140 | 46230994758/141246519692; original R796 receive06:44. Genuine R827 parent e11d82f0…/request28e6094a…,new678/3270 full columns/four grids/two shells. |
-| R85118 | 46235399877/141260189708; actual source2a5f0dad…/requestda01bafb…, science06:52:57. Frozen18 bindings, true closed Enneper/independentL1.52 material, first2400s/four levels; no finite or continuous success yet. |
-| R850205 | sourceaecccfe2…/actual requeste8ed0b05…; run46235523976/job141260572499, AST passed/complete real cache restored/science07:09:49; real R796 reusable bytes, complete AST closure, four original donors/all old fees. Exact science unchanged from fully audited200 except actual R846 import repair. |
-
-### Natural results and complete saved bytes
-
-R847154 actual6b6f0c06… terminal06:59:40; native6a3f6c0a…577264B/SHA23f39794…, fullreceipt in computations/r847-actual154-complete-natural-byte-receipt-20261129.json.9accepts/19820units/2377cols/19spectra/1284.5040s;10stage/offset trial schedules exhausted,nextnull;229q η=.577463/.569668,κ167.279/157.548,no frozen g/finite shell. FIRST960004B consumed. ZIP15300075984/8521477664/a16fb95f373995b02da77063c1a79935e07f3f50cf24c89617f3075667466985. R854 inherits true last acceptance; metadata receiver b3a5d72c…/WF5f0357d3… fully root+terminal audited, natural-spec0fe09e85…; no old schedule replay.
-
-R76084 terminal actuale72aec16…: complete stdout170db2c8…/receipt48968008…,72accepts/83spectra/137442cols/phase10nextnull; all9nonzero poses failed. FIRST980976B consumed, complete72.945GB artifact15299063096. Do not repeat schedule.
-R809103 actual1662322f…: nativeb89aa017…/receipt1ee22290…,41accepts/17785cols/43spectra/395pairs/59511units. Next new INNER-CAP CENTER9c0d6bbad5268f2ed532e30e18ba1f5fe091fe8dfcc5460ed4e1f390e0739f20 is not667x. FIRST528126B consumed, artifact15299375787/17.155GB. Pure full metadata source7baa5a18… now run46235794255/job141261418657; zero science, wait whole natural completion before original unpaid resume.
-R796 cache actualaecccfe2…: provider946d60ef…/fullreceipt62432326…,run46233173449/job141253294035 success06:34:50.17745files/21payloads/full original33.151GB SHA/501.4066s/0science, FIRST160966B consumed. Artifact15299312031/21533687449B; immutable full hashes in provider.
-R836139 actualfa67c5d1…: native98945419…/689967B/receipt822f3338…, full14309+7996/962prefix/90trials/seveneps, no extra fieldQR. Diagnostic46230423045 FIRST39353B and byte reader46233345066 FIRST710327B consumed. Old134 terminal0accept/nextnull. R8257996/R778/R791/R792/R782/R786 terminal. R799 lost87567 units and missing R779 originals never repay. Every full original SHA/key/fee ledger remains in the exact previous H and durable receipts.
-
-## Continuing genuine new mechanisms
-
-R833–R850/R853 individual actual publications in log/index. R848d6cb646c… proves small nonzero same-g marked closed flex/noncongruent images/reach>.09D, but NO.3D or quantitativeε0. R853 exact core chord andρ3/4=169/640 do not certify unknown shoulder.
-R846 single import repair8f4b8209…/2996e64d… ACTUALed278f25…; corrected source maps R8462a36173f…,R849f6ffe3f3…,R850c045896c…,R852c0006211…. Old hashes and actual R827/R829 unchanged. Publisher failures46234987651(H sentence) and46235220479(uppercase branch) made no main push; corrected format/name succeeded without changing guards.
-R851 root+terminal full source/paper/hash/import audit done. One literal129-node finite material mark, real fixedφ inverse/sixjets, complete3Gram/J/QR/all physical gates. Ideal initial valley fails.068 normalball; retained as measured constraint, NO initial reach claim. Design g chosen once then literal coefficients/full time domain frozen. NEW actual source gap: two logarithmic waves clamp phase at1−t=1e−12 but retain unclamped derivatives; nonzero waves cannot inherit C². Original run/costs unchanged; note notes/2026-11-29-r851-actual-logarithmic-phase-floor-and-continuous-jet-gap.md. q0 has no such wave defect; any corrected same-g successor needs separate identity.
-R852c0006211…/137 sources: paper0571d492… root read, six new sources root pending; preserveX/G and trueξu/returned transverse circulation, not full3Gram solved. Numerical parent must be real R850.
-R8541bf96c56…/10files8sources actual56fe9b15…: root full paper/source/hash/old154 binding and terminal audit passed. Exact all3Gram/cofactor/C∞barrier/QRresponse/cap directions; λ<1 old cap discontinuity treated by valid same-g polarized bound. Actual parent R847154 now terminal; wait complete original metadata then true last accepted229 field, all paid units.
-R855 latest53ca65f0…/17files23bindings (old22 and earlier23 never dispatched): new top−.30/Rb1/bottom−.81, actual3D allσ and fixedφ lengths, intrinsic-chord barriers/full static wall/PLface distances. Root full17 files/23 bindings, all exact changes from R851 and new modules, paper/hash audit now complete; latest worlde99968af… has exact-factor outer jets/no interior log floor; entry0c5256ca… preserves zero failures with finite normalization. Native AST42981ec3… runs before any science. Zero-height impossibility61c642f8… actual9f550ce3…, root+finite complete, original BLW2019 theorem1/lemma3 verified. R85624d517a8… descent and R857c855208d… ideal-shoulder paper await root. R857 literal source33b48519…/e7cfa46f… uses real net exact C0 knot check, rational circle charts/outward whole-position boxes, no new rays. R8585eac2edc…/9178ca79… root pending: original 0/1/2 knot traces must be verified; separately rounded BPoly/FFT never silently granted exact C². Any shared rational-jet reconstruction is a new same-g object and must recheck metric/reach, with explicit C0/C1/C2 error. Preserve finite-representation error gaps. No R299/R302/R309/R317/R319 rigid-arc repeat. Continue open until actual completion.
-
-R855 最终 map53ca65f0…/17文件23绑定已完成 root 全文新源／全部继承差异、哈希和独立复核。新输入 Rb1、top−.30、bottom−.81；145实射线含ρΘ_t长度根、一个129标角函数、完整固定φ长度/J、全纬内距必要弦、竖壁/静盘全角、整PL三角像距、全部近对两号法球。末坡已用真实内点log相位与因式化十阶包络，薄三角保留下/上界，零距离保留失败且试步罚有限。源码先实际发表；原请求仅待本次真pull提交号填入。真实 AST 尚未执行，连续 C² 接缝/reach/全时空固定g收敛仍未获资格，不把离散读数作结论。
+解压后 SHA256 782c68484ab65fc4edcdb1a9a337931b377800e07cf85cb19dbb4f94998ab923。
