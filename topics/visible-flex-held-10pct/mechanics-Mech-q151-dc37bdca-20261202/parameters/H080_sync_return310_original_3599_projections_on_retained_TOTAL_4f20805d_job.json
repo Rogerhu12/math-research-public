@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-all-3599-original-columns-at-accepted-step-14",
+  "script": "H080_sync_return310_original_3599_projections_on_retained_TOTAL_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_sync_return310_original_3599_projections_on_retained_TOTAL_4f20805d.json",
+    "--plan-sha256",
+    "f358fa21dfc5fd2f574260223460839d5816af39b2827e6373ca987747da081d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

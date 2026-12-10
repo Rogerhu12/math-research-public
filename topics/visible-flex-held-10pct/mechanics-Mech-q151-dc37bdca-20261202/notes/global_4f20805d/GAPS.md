@@ -24,6 +24,8 @@
 
 ## 0.8 mm 固定指距同步回程310°
 
+[按原M24矩阵重建36列](../../results/runs/48578184113/extension-1-H080-return310-check-missing-36-at-the-original-material-border/output/actual_H080_return310_original_pressure_border.json)：两片压力窗不变，在原生向量指令环境生成的3555×36交叉块、36×36自身块及两块增列矩阵均与原件逐字节相同。由此恢复了原36方向。现场重新组成的七行控制与原控制有2.22×10⁻¹⁶的最大绝差，后续仍用原实存控制。此步未积分受载壳或推进平衡。第14步原3563个方向的余力已超门，待用保存的壳梯度与同点接触力核对全部3599方向。
+
 [原试点及续算](../../results/runs/48561422063/extension-1-read-H080-return310-after-the-held-trial-and-fresh-pressure-directions/output/actual_H080_return310_measured_trial_and_new_pressure_coordinates.json)：步长因子0.313178352321的试点获接受；新场膜9.940269、弯92.466853、接触罚能0.292480 mJ，幅比1.395924。原3563个已知方向中最大余力3.77942×10⁻⁵，单独已超过2×10⁻⁵；新算36个压力方向最大5.52276×10⁻⁶，不能据此填写原36方向。同步上、下极片力矩分读，两者相加为驱动矩。下一试点完成962/2218块，未作受理判断。
 
 ## 0.6 mm 固定指距 80° 的余力尺度

@@ -1,23 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 698,
+  "batch": 699,
   "jobs": [
     {
-      "name": "H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
-      "script": "contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+      "name": "H080-return310-all-3599-original-columns-at-accepted-step-14",
+      "script": "H080_sync_return310_original_3599_projections_on_retained_TOTAL_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H060_F51_after_128_short_trials_and_complete_full_and_half_work_4f20805d.json",
+        "{task}/parameters/H080_sync_return310_original_3599_projections_on_retained_TOTAL_4f20805d.json",
         "--plan-sha256",
-        "b305e7cd4eb33828ac8764eb7dfda2011287e8e2c4355bd42c3add53a4f9fa57",
+        "f358fa21dfc5fd2f574260223460839d5816af39b2827e6373ca987747da081d",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270"
+        "{out}"
       ]
     }
   ]
