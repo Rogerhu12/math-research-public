@@ -393,3 +393,8 @@ K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:29:36.467469+00:00已读a2cd1b80b7e51ee877e1295e2dd02a545de69b92；run48414366706/job149063252658私库actual git pull --rebase：2026-12-10T10:03:36Z已读ea97b9f0b04a228caa04767a58af931918454580；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:30:31.331131+00:00 完成；已读 origin/main=4cd66daa5d06f756b93ad330779d67f9477e0369，根与本课题 README blob 核对无变。
+
+2026-12-10 10:30:48 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-inert-cubic-witnesses.yml 和 scripts/serre-inert-cubic-witnesses.cpp，公开 Actions 检验Gaussian 余支 p≡35 mod36、37<p≤25000000 的惰素非立方见证，另检验同范围全体 p≡11 mod12 的带三处相位 Gaussian 迹；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T10:30:31.331131+00:00已读4cd66daa5d06f756b93ad330779d67f9477e0369，私2026-12-10T10:30:35.652416+00:00已读4ee2e7d62ad16fba8c63ccf81e95a5ce1da61b7d；三个 README 未变；QUEUE 已核；旧推送中断已核对远端，按实际基线接续。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:31:09.663011+00:00 完成；已读 origin/main=75d6960a4b5654ac82e6d4864e4e54cc72afc580，根与本课题 README blob 核对无变。
