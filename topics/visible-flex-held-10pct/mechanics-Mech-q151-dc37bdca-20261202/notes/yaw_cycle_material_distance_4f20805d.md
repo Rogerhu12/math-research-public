@@ -8,6 +8,16 @@
 
 几何长度按 H150。这里没有全壳再配准，距离也不包含[腰心移位](minimum_horizontal_travel_4f20805d.md)。同一阶段的应变仍为零。$180°$ 再次与目标重合，此后重复一遍，卸载取原路径。
 
+## 只看径向二次谐波能确定多少
+
+记赤道的径向坐标为 $p(u)=X(u)\cdot e_r(u)$。把同材点位移投到 $e_r(u)$，得到 $p(u)-p(u+\theta)$。天然形关于短、长轴对称，$p$ 的二阶项为 $C_0\cos 2u$。平移材料角后，两项系数向量之差的模为 $2 C_0 |\sin\theta|$。利用正交性，丢掉其他谐波只会减小或维持均方值，因此
+
+$$
+ D(\theta)\ge \sqrt2 C_0|\sin\theta|.
+$$
+
+同样的关系在整格移位的均匀角网成立，$C_0$ 取该网的二次谐波。在 90°，细网的下界为 12.6960 mm。三套网格上所有非零角样点的实际值约为下界的 1.1280–1.1440 倍。只要这个谐波非零，除半转整数倍以外，刚转路径与目标等距形的材料点就不能完全重合。
+
 ## 算法与相邻核对
 
 用[运行 48591541087 的赤道支撑系数](../results/runs/48591541087/extension-1-H150-short-axis-tangency-check-the-natural-support-against-material-jets/output/actual_H150_zero_yaw_waist_support.json)。由[法向角到材料角的原式](HAND_YAW_ONLY_BOUNDARY_4f20805d.md#把两个球心放在同一条竖直弦上)反求 $\phi(u)$，令 $X(u)=(S+iS')e^{i\phi}$，其中 $S=S(\phi(u))$，撇号对 $\phi$ 求导。用 $N$ 个等分材料角 $u_k=2\pi k/N$，

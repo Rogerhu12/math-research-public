@@ -68,7 +68,13 @@ def summarize():
     if any(v[0] != 0 or min(v[1:])<=0 for v in D):
         raise ValueError('unexpected zero rotation or period')
     errors = [max(abs(x-y)/y*100 for x,y in zip(a[1:],b[1:])) for a,b in zip(D,D[1:])]
-    print(json.dumps(dict(theta_deg=angles, equator_points=levels, natural_radial_second_harmonic_mm=C,
+    # Project the displacement to e_r(u), then retain just the radial second harmonic.
+    bounds = [[sqrt(2)*abs(c*sin(pi*a/180)) for a in angles] for c in C]
+    ratios = [x/y for dist,limit in zip(D,bounds) for x,y in zip(dist[1:],limit[1:])]
+    if min(ratios)<1:
+        raise ValueError('RMS below radial projection')
+    print(json.dumps(dict(radial_bound_mm_finest=bounds[-1], rms_over_bound_range=[min(ratios),max(ratios)],
+                          theta_deg=angles, equator_points=levels, natural_radial_second_harmonic_mm=C,
                           registered_equator_rms_mm=D, max_adjacent_pct_excluding_zero=errors),
                      allow_nan=False,separators=(',',':')))
 
