@@ -45,3 +45,9 @@
 第一层任一真实质量或一阶矩在特征零非零，就由端点残数的Gauss整Padé左逆、原双primitive全部带及固定精度逼近得到全部m的limsup e_m/m²≤τ=1+v_pL；无须该矩是p单位。native步长与已证下界合成极限τ，解决此情形分别取稀疏子列不能求和的问题。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
 
 实际同步：2026-12-10 06:19:04 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3b1b2705a42fc6501601999e73fabf70a688148f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1575补证：Simultaneous active disks in the original determinantal ideal
+
+首活动层h、d=p^(h−1)个parent中有s个真实active时，固定过收敛Vandermonde多项式同时逼近全部盘idempotents，双边测试都回到同一整数网格，给全部m的limsup e_m/m²≤(dτ+v_p(d!))/s。s=d时native极限τ+v_p(d!)/d；single-support盘亦给全m系数τ+h−1。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
+
+实际同步：2026-12-10 06:19:07 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7d4b5129f6f3299c986b980166edd70ee0c45873**；相对前次已读提交，根 README 与本课题 README diff 均为空。
