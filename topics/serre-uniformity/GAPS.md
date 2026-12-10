@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia**（已证明）：[完整证明](results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md)。J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。
+
 **R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner**（已证明）：[完整证明](results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md)。跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
 
 **R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes**（已证明）：[完整证明](results/R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes.md)。实际 K=Q(√−2) 的 3∤v_pJ 原异常素，必有另一 q≥5 的正非三倍接触，容许任意四次支。故任意商域、二挠号，若 J 非立方且立方类支撑于 6p，J−1728 在 ≥5 无正奇赋值，则全部 p>37 满射。

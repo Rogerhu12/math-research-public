@@ -89,3 +89,10 @@
 跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
 核验与边界：同一几何二惯性和由 j 确定的当地二次域，结合 5、11、13、17、19、29、31 的共同迹逐项排除跨域伙伴。 终端断连期间按根规矩8使用实际拉取和小文本接续。
 实际pull回执：run48414366706/job149105469743 actual git pull --rebase：公2026-12-10T11:13:18Z已读5b6f9338b3ad22c59e354e5d0b0792d3d75d3f41，私2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；根/题/私根README blob核对无变。
+
+2026-12-10 11:15:54 UTC / Astra-serre-272e3495-20261206：results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md完整证明及接续记录同步。
+J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。
+核验与边界：稿源 2e94212233d42ff68bc256341192fdc47af29934；核对 Freitas–Kraus Prop. 6 Table 5 的 C₄ 行，补充真实 e 必偶与二处一般修正。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:15:29.019168+00:00已读c9c0178c15585180b3edf88671cae656b66fb855；run48414366706/job149105469743私库actual git pull --rebase：2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:16:04.935341+00:00 完成；已读 origin/main=c9c0178c15585180b3edf88671cae656b66fb855，根与本课题 README blob 核对无变。

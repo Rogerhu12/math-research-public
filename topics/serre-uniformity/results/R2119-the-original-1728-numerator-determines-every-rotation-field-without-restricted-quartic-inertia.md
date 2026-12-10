@@ -1,0 +1,65 @@
+# The original 1728 numerator determines every rotation field without restricted quartic inertia
+
+**Proved.** Let $E/\mathbf Q$ be non-CM. Write its original invariant in lowest terms as $J=A/B$, $B>0$, and set
+$$
+ s=A-1728B,\qquad d_J=\operatorname{sf}(|s|),\qquad K_J=\mathbf Q(\sqrt{-d_J}),
+$$
+where $\operatorname{sf}$ is the positive squarefree kernel. In particular $s\ne0$. For an actual exceptional $p>37$, let $K$ be its nonsplit Cartan quadratic field. Write $K=\mathbf Q(\sqrt{-d})$ with $d>0$ squarefree. Let $e(E,K)$ be the exponent used in [the common quadratic row](R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field.md). At potentially good places this is the least common multiple of the orders of individual geometric inertia automorphisms **after restriction to inertia over $K$**. At potentially multiplicative places include only the order of the quadratic Tate twist. At the coefficient place use the same geometric inertia on the potential good fiber, equivalently the finite correction to the oriented Lubin–Tate character, as proved in that paper. In particular $e(E,K)\mid\gcd(12,p+1)$.
+
+**Theorem.** For every such original curve, across all its primes and all their actual fields,
+$$
+  4\nmid e(E,K)\quad\Longrightarrow\quad
+       |A-1728B|=d\,u^2\ \ (u\in\mathbf Z_{>0}),\qquad K=K_J.       \tag{1}
+$$
+Thus there is at most one actual field with this inertia condition on a fixed curve. Every exceptional prime with a different field satisfies $p\equiv3\bmod4$ and has an actual restricted inertia automorphism of order four. Formula (1) allows arbitrary original denominators. [R1927](R1927-original-denominator-squareclass-law-and-integral-entanglement.md) proved it for all $p\equiv1\bmod4$; that entire case already follows since $4\nmid p+1$. Here it also applies at primes congruent to $7$ or $11\bmod12$ under the stated condition. In fact $e$ is always even: the imaginary quadratic $K$ ramifies at some finite prime. This is neither the coefficient prime nor a pole. Some inertia element $g$ there lies outside the Cartan with determinant one. Then $g^2$ lies in the restricted inertia and acts as $-I$ modulo $p$, hence has geometric order two. Thus $e\in\{2,4,6,12\}$.
+
+## Odd places and the rational character on the sixth power
+
+Write $\delta$ for the permutation sign on the three nonzero points of $E[2]$ and $\varepsilon$ for the original Cartan quotient. The discriminant of the cubic defining the nonzero two-torsion has the same squareclass as $\Delta_E$. Since $J-1728=c_6^2/\Delta_E$, globally
+$$
+                   \delta=\chi_{J-1728}=\chi_{Bs}.                 \tag{2}
+$$
+At every odd place $v$ of $K$ there is a precise local identification, valid without $4\nmid e$:
+$$
+           u_{p,v}^{\,6}\big|_{I_v}=\chi_s\big|_{I_v},              \tag{3}
+$$
+where $u_{p,v}$ is the actual finite unit character of the common-row theorem (including its correction at own $p$). Indeed, at a potentially good odd prime the action on $E[2]$ of a geometric inertia automorphism is read on the good special fiber by prime-to-residue-characteristic specialization. The action of the restricted inertia is cyclic and the orders of its individual elements are among $1,2,3,4,6$. An order-four element squares to $[-1]$. Its reduction on two-torsion cannot be the identity: a matrix $1+2M$ on $T_2E$ has square $1\bmod4$. Its order modulo two is two and its sign is negative. The odd-order elements have positive sign, $[-1]$ is trivial on $E[2]$, and an order-six element is the product of its odd-order part and the unique involution $[-1]$. Its sign is therefore also positive. By the local order identification in the common-row theorem, $u_{p,v}^6$ gives exactly these signs, including when the residue characteristic is three and at own $p$. Here $B$ is a local unit, so $\chi_B$ is unramified at the odd place. At any genuine pole $s$ is a local unit and $u_{p,v}$ is at most quadratic. This proves (3) in all cases.
+
+If $4\nmid e(E,K)$, the left of (3) is trivial. For an odd rational prime $q$ unramified in $K$, triviality of $\chi_s$ on $I_v$ says $v_q(s)$ is even, since inertia does not change in an unramified extension. Conversely let $q$ be an odd prime ramifying in $K$. The actual quotient is unramified at $p$ and at every potentially multiplicative place. At the remaining prime $q\ne p$ take an element of geometric inertia whose mod-$p$ action lies outside the Cartan. Its determinant is one and its trace is zero, so its square is $-1$ modulo $p$. The prime-to-$p$ finite inertia action is faithful upon reduction and the geometric involution is $[-1]$. The order-four argument on $T_2E$ gives a transposition on the three nonzero two-torsion points. Thus (2) ramifies at $q$, and $q\nmid B$; hence $v_q(s)$ is odd. This is also the odd ramification inclusion of [R1318 §1](R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md). The odd primes of $d$ and the odd primes of odd valuation in $s$ now coincide under $4\nmid e$.
+
+More generally, let $T_4^{\rm odd}(E,K)$ consist of the odd rational primes where the geometric inertia restricted over $K$ has an element of order four (using the corrected own place). At a ramified odd $q$, *every* rational quadratic character becomes unramified upon restriction to $K_q$: on odd local inertia there is only one possible nontrivial quadratic character, and that of $K_q$ is nontrivial. Therefore (3) is trivial there. At an unramified $q$ it is nontrivial precisely when $q\mid d_J$. This proves, without any restriction on $e$,
+$$
+          (d_J)_{\rm odd}=d_{\rm odd}
+                     \prod_{q\in T_4^{\rm odd}(E,K)}q .              \tag{3a}
+$$
+The product is squarefree and is coprime to $d$.
+
+## The valuation at two
+
+Two cannot be a true pole of the original $J$: the [Tate criterion](R2-exact-tate-local-criterion.md) would give $2\equiv\pm1\bmod p$. Thus $E$ is potentially good at two, including the case of good reduction itself, and $2\nmid B$. The full geometric inertia group $I$ on the potential good fiber is cyclic of order $1,2,3,4,6$, or is $Q_8$ or $\mathrm{SL}_2(\mathbf F_3)$. This is the dyadic classification used in [R1927 §3](R1927-original-denominator-squareclass-law-and-integral-entanglement.md) and [R1277 §1](R1277-original-odd-two-division-discriminant-and-dyadic-inducing-field.md). The kernel of its map to the quotient $\{\pm1\}$ embeds in the cyclic Cartan and has index at most two. If $I=Q_8$, such a cyclic kernel has order four. If $I=\mathrm{SL}_2(\mathbf F_3)$, such a kernel would have order at least twelve and would contain an element of order four, since its order is either twelve or twenty-four. Both contradict $4\nmid e(E,K)$.
+
+When $|I|\in\{1,2,3,6\}$, it has no element of order four and no element can be external to the Cartan, since an external inertia element has square $-1$. The quadratic field is consequently unramified at two, including the split case, so $2\nmid d$. If $n=v_2(\Delta_{\min})$, passage from a minimal equation to a good equation over the good-reduction extension of the maximal unramified base gives $12\mid |I|n$: their discriminants differ by a twelfth power, the former equation has discriminant valuation $|I|n$, and the latter valuation zero. This proves $n$ even for each of the four possible orders. Over $\mathbf Q_2$ one has $[s]=[\Delta_{\min}/B]$ as squareclasses by (2). As $B$ is odd, $v_2(s)$ is even.
+
+Suppose $I=C_4$. Its generator must be external since $4\nmid e(E,K)$; the quadratic character $\varepsilon$ restricts to its unique nontrivial quadratic quotient. Nuno Freitas and Alain Kraus, *On the symplectic type of isomorphisms of the p-torsion of elliptic curves* (2016, v5 2022), Proposition 6 and Table 5, row $C_4$, give $n=9$ or $15$ and conductor exponent $8$ for this full two-dimensional Weil representation over $\mathbf Q_2$. The row has no extra hypothesis when the semistability defect is $4$. [Freitas–Kraus, pp. 30–32](https://arxiv.org/pdf/1607.01218#page=31).
+
+Pass if necessary to the unramified quadratic extension $L/\mathbf Q_2$, so its Weil Frobenius centralizes the inertia image $C_4$; conjugation on $C_4$ has order at most two. The two distinct inertia eigenlines are then stable, giving two Weil characters. Their inertia restrictions are inverse faithful characters of $C_4$ because the determinant on inertia is one. Their conductor exponents agree, and the conductor of their sum over $L$ is still eight: the upper inertia filtration is unchanged by this unramified base extension. Thus either character $\theta$ has conductor exponent four. Its square and $\varepsilon|_{W_L}$ agree on inertia. Put $U_i=1+2^i\mathcal O_L$. The character on local units afforded by $\theta$ is nontrivial on $U_3$, trivial on $U_4$. Moreover
+$$
+               U_2^2=U_3,\qquad U_3^2\subseteq U_4 .
+$$
+Indeed squaring $1+4x$ gives $1+8(x+2x^2)$ and $x+2x^2=y$ is soluble in $\mathcal O_L$ for every $y$, by Hensel at $x=y\bmod2$. These are the usual local-unit assertions because $L$ is absolutely unramified. Thus $\theta^2$, and hence the true quadratic quotient, has conductor exponent exactly three. Descending across the unramified extension preserves that exponent. The discriminant exponent of $K$ at two is therefore three and $2\mid d$ by the quadratic discriminant formula. Also $v_2(s)\equiv n\bmod2$ is odd, as required. In particular this step does not assume the reciprocity table specific to $p\equiv1\bmod4$.
+
+The dyadic argument only used absence of a four at places above two. In particular (3a) also holds with the full $d_J,d$ in place of their odd parts whenever that local condition holds, allowing quartic inertia at other places. Under the theorem's global hypothesis we have proved $v_q(s)\equiv v_q(d)\bmod2$ at every finite rational prime. Positivity of $|s|$ and $d$, and squarefreeness of $d$, give (1). Since $4\mid e$ implies $4\mid p+1$, the assertion on all other original fields follows.
+
+For completeness, the remaining dyadic correction in the unrestricted case is also explicit. If $I=C_4$ lies in the Cartan, two is unramified in $K$ and the same table gives $v_2(s)$ odd. If $I=Q_8$ the quotient must ramify, and [R2097 §1](R2097-the-ramified-dyadic-cartan-field-and-the-original-trace-zero-frobenius.md) gives odd $d$. In both cases $2\nmid d$. The group $\mathrm{SL}_2(\mathbf F_3)$ has no cyclic subgroup of index at most two, since no element has order at least twelve. Consequently $2\mid d$ if and only if the full dyadic inertia is $C_4$ with a generator outside the Cartan; this applies regardless of any odd quartic places.
+
+## One common test at a ramified ordinary Gaussian prime
+
+There is a simultaneous consequence on a *single* curve, even when its actual primes in (1) lie in different congruence classes. Write $r=\operatorname{sf}(B)$, $\sigma=-\operatorname{sgn}(s)$. For the field in (1), (2) gives $\delta\,\varepsilon=\chi_{\sigma r}$ globally. Take any $q\mid d_J$ with $q\equiv1\bmod4$. In [R119](R119-ramified-prime-gaussian-frobenius-square-bound.md) and [R1927 §5](R1927-original-denominator-squareclass-law-and-integral-entanglement.md) the actual quartic inertia automorphism is $i$; a fixed Frobenius in its good-reduction extension of residue degree one, lying in $G_{K_J}$, acts by $\pi=a+bi$ with $a^2+b^2=q$, $ab\ne0$. The local lifting and choice of $\pi$ require only that the common $K_J$ ramifies at $q$. They can thus be made once for the entire set in (1). At every attained original normalizer depth $p^{h_p}$ this element lies in the Cartan and commutes with the external order-four inertia generator. In the unramified quadratic coefficient ring the centralizer of that generator inside the Cartan consists exactly of the scalars, because the generator acts on Cartan coefficients by their unramified involution. Consequently the coefficient of $i$ in $\pi$ is zero modulo $p^{h_p}$: $i$ is not scalar modulo $p$, so $1,i$ span a free direct summand over $\mathbf Z/p^{h_p}$ inside the matrix space. On two-torsion, the sign of $\pi$ is $(-1)^b$: if $b$ is odd then $a$ is even and $i$ acts by a transposition, and otherwise $a$ is odd and $\pi$ acts identically. The chosen lift belongs to $G_{K_J}$, so (2) and the global quadratic identity give
+$$
+ \prod_{p\ :\ 4\nmid e(E,K_p)}p^{h_p}\ \mid b,\qquad
+                    (-1)^b=\left(\frac{\sigma r}{q}\right).       \tag{4}
+$$
+The primes in this product are the original exceptional $p>37$, with any fixed choice of attained depths. For $B=1$ the indicated symbol is positive, so $q\ge 1+4(\prod p^{h_p})^2$. At $p\equiv1\bmod4$ the individual test is already in R1927. If the product is empty the displayed divisibility is vacuous and the Frobenius test is asserted only when a field in (1) is actually attained.
+
+There is no absolute upper bound here for $d_J$ or for its least prime factor congruent to one modulo four; there need not be such a factor. Other actual fields may admit restricted quartic inertia. The isolated exceptional prime with varying original discriminant remains open.
+

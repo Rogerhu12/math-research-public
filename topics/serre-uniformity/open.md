@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-original_1728_field-b34d8595db46.md](notes/2026-12-08-open-before-original_1728_field-b34d8595db46.md)；未付量词均保留。
+
+**R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia**（已证明）：[完整证明](results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md)。J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。
+
 **R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner**（已证明）：[完整证明](results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md)。跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
 
 **R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes**（已证明）：[完整证明](results/R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes.md)。实际 K=Q(√−2) 的 3∤v_pJ 原异常素，必有另一 q≥5 的正非三倍接触，容许任意四次支。故任意商域、二挠号，若 J 非立方且立方类支撑于 6p，J−1728 在 ≥5 无正奇赋值，则全部 p>37 满射。
@@ -21,28 +25,6 @@
 **R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one**（已证明）：[完整证明](results/R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one.md)。实际类数四域：由所有分歧理想的一致符号得到仅七个必要 (D,p) 对，各必有极且极阶公因子的 p 赋值恰一；同一 E、同一 K 至多一个 p，未证存在。
 
 **R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field**（已证明）：[完整证明](results/R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field.md)。每个类数>1 的真实商域，D=|disc K|，任一原增强深度 p^k≪D log⁶(2D)，有效。若 gcd(12,所有选定 p+1)=2 或几何惯性指数整除2，整组增强积亦受此界。整 J 的实际单层 ≪√D log³(2D)。
-
-**R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field**（已证明）：[完整证明](results/R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field.md)。所有同 K 原 p 的局部有限惯性指数 e 整除 gcd(12,各 p+1)，e 偶时 e/2 次符号在主理想比上共用。h(K)>1 时增强深度积有效 ≪D^(3b/2+ε)，b=e/gcd(e,2)≤6；全积最坏指数降到9+ε，整 J 的实际层积降到9/2+ε。
-
-**R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime**（已证明）：[完整证明](results/R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime.md)。商域 M=Q(√−3) 的异常 p>37 若 v_p(J−1728) 正奇，必有另一个 q≥5 也使 v_q(J−1728) 正奇。不限二挠号、原分母和 J 的三次接触。
-
-此前完整页面保存在[2026-12-08-open-before-same_class_angles_and_weighted_product-70bf1da6535e.md](notes/2026-12-08-open-before-same_class_angles_and_weighted_product-70bf1da6535e.md)；未付量词均保留。
-
-**R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths**（已证明）：[完整证明](results/R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths.md)。任意 h(K)>1 的原旋转域，同类裂素同层计数给 T/t≪√D log³(2D)。按复角分组，全部增强深度积从 D^(24+o(1)) 降到 D^(18+ε)，以 1/gcd(12,p+1) 加权的积 ≪D^(3/2+ε)，有效；任意原分母。
-
-**R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign**（已证明）：[完整证明](results/R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign.md)。每个原 Gaussian 异常 p>37 若 3∤v_pJ，则必有 q≥5 异于 p 且 v_qJ>0 非三倍，任意二挠号、V、分母。因而二挠号域 M=Q(√−3) 下，J 立方类由 2,3,p 生成则 E[p] 全满，27 类全排，不限商域。
-
-**R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class**（已证明）：[完整证明](results/R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class.md)。二挠号域 M=Q(√−3)，[J]=[2^a3^bp^e]、e=1,2，不设 CM 匹配。全排十六混合类；余者 K=Q(i)、p≡35或71 mod72、原二分域 M(∛p)，J=1728(1−y²) 且 v₂y,v₃y≥2、可令 1−y 为有理立方，二处惯性 Q₈。
-
-**R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign**（已证明）：[完整证明](results/R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign.md)。原 J 非立方、V=1、异常商域 Q(√−3)，二挠号任意。每个实际深度 p^h 满足 p^(2h)<24S 且必有 l∤6p、3∤v_lJ；有共同奇数层 Mordell 比较时同时适用整个 P。S 为 J 全部非三倍赋值素数之积。
-
-**R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match**（已证明）：[完整证明](results/R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match.md)。原 E 的二挠号域与异常 p 的商域同为 Q(√−3)，则必有 l∤6p 且 3∤v_lJ。不另假设任何 CM 模同构。任一共同奇数层 P 的 Mordell 比较亦迫 l∤6P，不需二标或配对。
-
-**R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons**（已证明）：[完整证明](results/R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons.md)。四个满6p CM比较，q=(d+1)/4，p+1=q^a n。ω(n)有界且⟨q⟩包含某有界模数核（如固定素支撑），不限制a。充分大p时全体原有理点在q仅≤4个射影标记；若有非中心标记，则恰一个额外 J，v_q(J−j_A)=1，所有该 J 的标记有同一平方。全中心情形仍未排。
-
-**R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts**（已证明）：[完整证明](results/R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts.md)。非 CM 原 E，J 非立方且 q≥5 时 3|v_qJ、J−1728 的正赋值皆偶，则所有 p>37 满射。二挠号可变、含奇阶极、不需 CM 匹配。若二挠号域为 Q(√−3)，连同 R2005 全部九类均排。
-
-**R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels**（已证明）：[完整证明](results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md)。实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
 
 ## 已核对但不计新增覆盖的结构结果
 
