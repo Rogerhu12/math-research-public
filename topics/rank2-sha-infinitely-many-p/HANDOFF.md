@@ -33,3 +33,9 @@
 三条真rank2曲的四section同到degree2664，端点精确为三个原未知数；同度old mass-log正输入由真Hecke角色隔开。完整3696模型证书列尽小导数8组二次coset，split109两真rank2给square/nonsquare单支；仍须完整study-prime功能的非对角非零返回。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
 
 实际同步：2026-12-09 23:49:22 UTC，Actions run 48434020717 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cc0ec30428408b606c726e93a083edebc3213312**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 本次同步与完整登记回执
+
+2026-12-09 23:52:04 UTC，原生部分克隆实际完成git pull --rebase origin main，已读 **a434dff4fa743ad92fdc13c19848bd6289f352f0**。相对a78716d84c8ea09a49d59917c0457f0b1e7532a5两README diff均为空；根/课题blob仍b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，工作树当时干净。私有QUEUE复核仍为本会话进行中，未改其他课题行。
+
+run189（48434020717/job148767887419）四条正式证明全部成功：Fricke球迹fb4e9ea601a1c46fda06b765b71f0effe55170a6，整数化1be86ca49bd349d1b9fbf2826066c42aef9ea434，精确预算cc0ec30428408b606c726e93a083edebc3213312，真固定族R1564为3a79d8aba583b35354686481ddd4f8d3c5162d60。各次实际pull/read23:49:15/18/20/22，提交依次742f2f0907c82f3306079bb11383c5201185a494、fb4e9ea601a1c46fda06b765b71f0effe55170a6、1be86ca49bd349d1b9fbf2826066c42aef9ea434、cc0ec30428408b606c726e93a083edebc3213312；两README全部无差异。

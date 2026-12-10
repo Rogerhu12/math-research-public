@@ -6,6 +6,18 @@
 
 当前主对象为 $E_{225}:y^2=x^3+225$，有理秩和解析秩准确二；原有限族还含 $E_{-648},E_{-200}$，另有固定非CM秩二曲线 $389a1:y^2+y=x^3+x^2-2x$。有限个已证通常主部、单素数算法及等价判据不替代无穷素数结论。全部旧问题逐字保存在 [本次更新前的完整页](open-through-r1558-first-cartan-comparisons-20261209.md)，沿其中链接保留更早问题；下列只重排目前可继续的具体工作。另读 [GAPS](GAPS.md)、[完整结果索引](results.md) 与 [HANDOFF](HANDOFF.md)。
 
+## 2026-12-09 23:53：完整原测度、整数返回与真固定族
+
+**原惯性功能已有完整整谱。** R1561给原有限图的全部奇导字符、整Cauchy插值及完整Rubin理想 \((\mathscr L_{225})=(Y^2\Delta^2)\)，并付 \(\mu_\Delta=0\)。负整数处 \(N_p(-d)\) 精确等于同一 \(\Delta\) 在主字符点的值乘单位；非零负移及 \(\lambda=2+2\operatorname{ord}(\Delta\bmod p)\) 不等于原 \(\Delta(0)\ne0\)。
+
+**R1563换成固定有理矩阵与整数序列。** 同degree360真实参考给 \(R_{(p+1)i}=F_p(g^{(p+1)i}-1)\)，原功能为 \(F'_p(0)\)。二项返回 \(H_{K,a}\) 的精确Stirling余项、真正正Smith数、指定行窗的共同非零det均已证明。逐素有理Cayley插值又给整数序列：乘单位版保完整原理想，加 \(Z^2\) 版精确保原一导，消掉参考值的乘积分母。全CRT预算除 \(X^2\) 准确趋 \(\frac12\sum p\log p/((p-1)(p+1)^2)\)。其最后native模量与返回阈值的斜率已逐项比较，不能从这个上界本身声称矛盾；须用实际小代表、二项消去或原数据的跨列相关。Pascal标度在共深度时det就是标量返回的乘积，并未新增独立period。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)
+
+**原ordinary功能现在由完整投影读取。** R1562给未加flag的N19反循环log平方 \(-72W(\delta,4)\log_p(\lambda_7/\bar\lambda_7)^2\ne0\)，并以三条真norm-one壳精确回原有限群环；原二阶的径向余项已在每深度消去。四unit weight-two theta的概率球投影准确亏 \(2a-1\) 位，整迹才是原primitive sum乘单位。更直接的真实单列theta满足 \(D_{M,n}=C_{M,n}+C_{M,n-1}\)，有全有界测度身份 \((1+U)e_{\rm ord}\mathcal F=12\alpha^2(\alpha-\beta)^{-1}\Theta_f g_\alpha\)，以及整球迹 \(12P_a(\chi)g\)。所需非零是**原ordinary投影后的二阶**；固定13/19壳的raw非零仍可能落在被投掉的成分。[单列完整源](notes/2026-12-09-the-two-quaternion-columns-and-the-integral-spherical-trace-of-the-native-ordinary-measure.md)
+
+**R1564只采用真实rank2 first characters。** \(E_{37},E_{37^3},E_{-648}\) 的四截面同到degree2664，端点恰三条原未知数；同度的old质量差虽非零，却在独立Hecke角色。小导数完整3696模型证书给split109两条真实rank2的平方类mask。继续支付有限非对角算子对原study-prime功能的完整返回，不能由切到old正值的任意投影证明原族非零。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)
+
+原第一/第六Euler核另有56个有限精确Smith证书，已从原有理系数验证高阶核确有额外负格；尚无同一非零det的全prime渐近账。原Heegner路线的高字符usual上界仍保留，下一接口仍是固定曲线的平凡槽。以上结果均未完成无穷素数目标。
+
 ## 2026-12-09 22:23：原输入的新接口与正在补的传递
 
 **同一原矩阵的首圈和余项。** R1557的整monic根基把加权中心精确保精度地放到整条反对角线；但在$h=n+2$仍有真$p^{-1}$极点。消去该负格后，small Schur模$p$就是原先低阶Hankel，不能由高中心零推其降秩。两Gauss比较det的全部正负赋值已有固定乘积公式，首带的整小块也已算出；这不自动给原marked小块同样结论。
