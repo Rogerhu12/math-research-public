@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
+
+用值域的 Kummer 配对给与 Q(ζ_{p+1}) 线性无交，不能仅以特征域次数代替。若零全部来自负号，分项等式可能由函数方程自动满足。
+
 **R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field**（已证明）：[完整证明](results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md)。p≡3 mod 4，任一真极迫同一 Gross 曲线在 HL/HD 的新增秩与中心阶均 ≥h(−p)(bₙ−2)≫εp^{1−ε}。p≡3 mod 8 的二标扭在导二环类三次层且去掉 HD₂ 部分后至少两倍。正非三接触含整点，得原三次子扩张上的相对下界。
 
 H 是 Q√−p 的 Hilbert 类域，D 是它的基域与原旋转域的合成，L 为原射影域。只计超出基域的真增长。惯性含三时导二合成在 L 上亦未分歧。

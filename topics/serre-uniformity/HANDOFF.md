@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
+
 - **R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field**（已证明）：[完整证明](results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md)。p≡3 mod 4，任一真极迫同一 Gross 曲线在 HL/HD 的新增秩与中心阶均 ≥h(−p)(bₙ−2)≫εp^{1−ε}。p≡3 mod 8 的二标扭在导二环类三次层且去掉 HD₂ 部分后至少两倍。正非三接触含整点，得原三次子扩张上的相对下界。
 
 - **R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type**（已证明）：[完整证明](results/R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type.md)。任一真极和每个指定超尖系统。四阶型旋转差集全满。其余至多缺二次特征，真缺则支撑有 (p+1)/2 项。与主系列、Steinberg 合并，单一邻域 F 上整个 J₀(p²) 新商的秩及解析阶均 ≫p^{5/2}，4p² 二标扭亦有逐因子平方根界。
@@ -24,10 +26,8 @@
 
 - **R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic**（已证明）：[完整证明](results/R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic.md)。高斯域、U=1。实二标符号或二处三次未分歧时有效找到 r≪√D 的奇三循环，故全层 D≫P^{2√e−ε}。虚二次惰二且真三次分歧时有效 r≪D(1+log D)/h(F)。
 
-- **R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels**（已证明）：[完整证明](results/R2119-quadratic-and-cubic-differences-on-the-same-gaussian-levels.md)。高斯域任意实达层合积 P。活跃 U>1 时 UV≫P^{4exp(2/3)/3−ε}。不活跃时二标判别式 D≫P²。剥掉全部系数，正接触与奇极合支撑在所有情形有效 ≫P，活跃时 ≫P^{1.5969−ε}。
-
 ## 当前缺口和工作文件
 
-从 Gross 典范特征值域与圆分域的交切入，把变化的类群扭与同一实际旋转特征分离，提取逐理想类的中心消失。
+利用四阶有限 Weil 表示对多个旋转的差算子，指定同一角的多个素幂部分。以两条理想范数相等估计四次 Hecke 和的非实贡献。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
