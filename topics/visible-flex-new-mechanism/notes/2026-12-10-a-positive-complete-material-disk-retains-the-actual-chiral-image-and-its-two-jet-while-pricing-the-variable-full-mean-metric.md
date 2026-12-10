@@ -293,3 +293,31 @@ The optimization objective is the maximum of the two actual material-spectrum de
 The true protected seam geodesic curvature is also priced directly from the same actual position second jet. Zero-seam physical increments cannot alter it. The output is explicitly a finite diagnostic, and any nonconstant value would need to be addressed before claiming that this fixed seam belongs to an exactly rotational common metric. No boundary obstruction from another physical branch is imported.
 
 Every accepted and rejected physical increment is retained as an explicit coefficient member with the exact old background hash. The final result receives a separate material grid, geometry bank and finer actual whole-disk energy mesh. This does not freeze a full-time common metric or transfer any earlier tube certificate.
+
+## Eight actual joint physical steps with full material metric and boundary energy
+
+Native **48475047335/J148908438013**, trigger **b54eff785aa450a27c96d3c28d347c1f3ee9b3e7**, source **39149a16223fd076b3d1b0d9b469771f34805d40**, completes **eight new physical steps** from the literal 2e7b42d1 background and all three fixed 82e97f10 material layers. This is a different physical branch from the unregistered 20711329 nested endpoint. The true six position jets, both full generalized metric eigenvalues and the twelve-mode boundary-energy operator enter the nonlinear acceptance. The energy operator is re-solved on each new field, not replaced by its old derivative.
+
+| Actual quantity | Literal initial state | New eight-step state |
+| --- | ---: | ---: |
+| Working full Gram peak | .208711561708 | .199242830761 |
+| Guard full Gram peak | .209577444507 | .199498217812 |
+| Medium-grid relative energy spectrum | [.956736046606,1.045726123241] | [.960928198746,1.041186030290] |
+| Work located focal ratio, radius .286 | .987780286824 | .989980097718 |
+| Centered physical diameter price | 2.838994944293 | 2.856290248804 |
+
+The separate final grid finds full Gram peak **.2068010924617112**, spectrum **[.8012320965156491,1.2068010924617112]**, and RMS .12373941681637848. Its energy spectrum is **[.9609481479495071,1.0407712785097536]**. The finite spectrum improves from the old independently priced parent but is still far from one ppm. The independent metric peak exceeds the work/guard prices; none may stand in for a whole-domain maximum.
+
+The independent geometry bank contains **451,567** feet and finds focal **.994948313787164** at (t,u)=(.7529168642246503,1.2866807087052952), equivalently (y,u)=(.7296975113422465,1.2866807087052952). This is below one but above the extra .99 construction reserve. Its search stops with coordinate step .0046819563, so the value is not a global upper bound. The final work bank retains **6,952** located addresses; the independent bank retains **127**. The next correction must restore both banks and reprice their actual endpoint. The independent support is .010479320412934147 and centered diameter 2.8562901503014624. No continuous tube is transferred.
+
+The new true full-material and geometry derivative gates are **8.3198e-9**, **3.1552e-9**, and **1.7185e-9**; the retained independently checked energy-load gate is 6.3929e-10. A separate actual fixed-seam diagnostic finds geodesic curvature between **-.130747491262** and **-.130746049583**, and angular metric between 1.036188912946 and 1.036188913022. This is a finite diagnostic of the protected literal seam; a zero-seam correction does not change those values. It does not certify a continuous obstruction or rule out other physical seams, initial metrics or whole families.
+
+The true final member **actual-final-joint-energy-physical-cap.npz**, **11,949 bytes**, is
+**defda36ff853958aec7d61d1d30d6cb061fefc185294fe9f47e15a5195210633**.
+The independent actual mesh **actual-independent-joint-energy-cap-mesh.npz**, **2,936,414 bytes**, has SHA-256
+**341dd834005f803f332072418cd30d9fca812ec37370afd04965ead22e451f59**.
+All eight steps and the true geometry/energy branches remain in artifact **16371010943**, **2,869,729 bytes**, ZIP
+**df025c0fb3023cd092f1f969034eaf53449b01bb53c6340169fed0de5466733b**.
+Elapsed science time is **2996.156611368 seconds**. The previously certified polar material matrix belongs to 2e7b42d1 and must be recomputed from the new polar first jet before application to this endpoint.
+
+This run still supplies no single frozen initial metric for all times, no whole normal tube, and no fixed-object refinement to the solver limit. The physical terminal-diameter ceiling used here is a construction restriction; the README budget itself constrains only the initial D0. A successor may release the terminal diameter while separately paying the actual initial reference and its radius requirement.

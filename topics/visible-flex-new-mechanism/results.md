@@ -47,3 +47,5 @@
 - [Fifth sphere, attained 0.16125 macro interval and twelve full-cap corrections](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md) — same induced initial metric, independent physical families and their actual full three-Gram and geometry checks.
 
 - [Actual nested 1180-field return and independent focal failure](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md). Run 48454583201 accepts 23 new work/guard steps; the actual 20711329 endpoint has full independent Gram peak .292828077 and independently located focal ratio 1.011895239. It is a repair input, not a radius-.286 accepted world.
+
+- [Eight full-material-metric and nonlocal-energy physical steps](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md). Run 48475047335 retains actual defda36f; independent full Gram peak .20680110, twelve-mode energy [.96094815,1.04077128], located focal ratio .99494832. Its continuous tube and common-g family remain open.

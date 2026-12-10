@@ -102,3 +102,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 2026-12-10 05:47 UTC / root：D真全树审199898865B；新3a0abad6对该快照未变computations JSON仅去字符串外空白，原数字/字符串/次序逐字及Decimal核，普通原父保留。临时运行器替换已核实恢复，不重旧科学。
 
 - 2026-12-10 05:48:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排682份05:44快照中未变的旧computations JSON，回收989153B；完整参数/原字节/源和历史全保，维护run 48482180353，零旧科学重算，继续整域g与法管。
+
+- 2026-12-10 05:49 UTC / root：48475047335真联合8步返defda36f，独Gram .20680110/能[.96094815,1.04077128]，独焦.99494832（超.99余量未超1）、D2.85629025；保存6952/127真足及<5MB实际mesh，不迁旧极jet与全管。
