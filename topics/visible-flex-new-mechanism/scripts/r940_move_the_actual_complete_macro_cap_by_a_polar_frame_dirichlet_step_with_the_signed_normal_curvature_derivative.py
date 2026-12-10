@@ -188,8 +188,15 @@ def main(root,aux,out):
     B=bank(25,121,.375,10,5);H=bank(39,199,.635,13,6)
     out.mkdir(exist_ok=True);file=out/'physical-clamped-full-cap-frame-correction-on-the-fixed-initial-metric.json'
     x=np.zeros((4,N_SH,3));held=np.unique(np.r_[np.linspace(0.,1.,17),KN])
-    best,gmax,kmax,row=cost(H,x,held,True)
-    rec=dict(parent_meridian=me['controls'],controls=x.tolist(),initial=row,steps=[],rejected=[])
+    previous=list(aux.rglob('physical-clamped-full-cap-frame-correction-on-the-fixed-initial-metric.json'))
+    if previous:
+        if len(previous)!=1:raise ValueError('ambiguous frame parent')
+        rec=json.loads(previous[0].read_text());row=rec['initial']
+        if rec['parent_meridian']!=me['controls'] or rec['steps'] or np.any(rec['controls']):raise ValueError('expected the measured zero-displacement starting frame')
+        gmax=max(v['gram'] for v in row);kmax=max(v['focal'] for v in row);best=rates(row)+2*max(0.,max(v['ordinary'] for v in row)-1.,1.-min(v['opposite'] for v in row))
+    else:
+        best,gmax,kmax,row=cost(H,x,held,True)
+        rec=dict(parent_meridian=me['controls'],controls=x.tolist(),initial=row,steps=[],rejected=[])
     def save():file.write_text(json.dumps(rec))
     save();print('WHOLE INITIAL MACRO MOVIE AND FRAME CORRECTION',best,gmax,kmax,row[-1],flush=True)
     extra=[]
@@ -200,7 +207,9 @@ def main(root,aux,out):
         all_dirs=[];transfers=[]
         for t in KN[1:]:
             _,g,k=B.prices(float(t),B.pp,False)
-            inds=np.unique(np.r_[ix,np.argsort(g)[-80:],np.argsort(k)[-80:]])
+            if g.size!=4*y.size or k.size!=y.size:raise ValueError(('signed spectral bank dimensions',g.size,k.size,y.size))
+            spectrum=g.reshape(4,y.size).max(axis=0)
+            inds=np.unique(np.r_[ix,np.argsort(spectrum)[-80:],np.argsort(k)[-80:]])
             a,st=B.direction(t,inds[valid[inds]]);all_dirs.append(a);transfers.append(st)
         dirs=np.stack(all_dirs,axis=1)
         small=[]

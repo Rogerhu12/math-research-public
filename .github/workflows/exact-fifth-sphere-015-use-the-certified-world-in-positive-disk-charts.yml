@@ -1,4 +1,4 @@
-name: Correct the full macro cap by a physical polar frame and both signed curvature and distance responses
+name: Retain the complete signed principal metric rows in the actual spatial Dirichlet correction
 on:
   push:
     paths:
@@ -289,7 +289,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16412625089/zip" > closed-meridian-world.zip
           echo "ea60a1e2584b57d4069a793ae10df192a9c2bf7dba8dc38b8be94fcffde3e7a7  closed-meridian-world.zip" | sha256sum --check
           python -m zipfile -e closed-meridian-world.zip auxiliary
-      - name: Move the same attained cap using its real two-frame and rolling contact derivatives
+      - name: Restore verified measured-meridian-frame input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16412845427/zip" > measured-meridian-frame.zip
+          echo "676e7585c2b0b400689b760dacb46ce1e136410a239c766361050b8bdfaacff2  measured-meridian-frame.zip" | sha256sum --check
+          python -m zipfile -e measured-meridian-frame.zip auxiliary
+      - name: Fit the physical two-frame using both signed spectra at the same material site
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
@@ -298,6 +306,6 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: whole-macro-cap-corrected-by-physical-frames-and-both-signed-contact-responses-${{ github.run_id }}
+          name: true-cartesian-frame-response-with-four-spectral-rows-per-mark-${{ github.run_id }}
           path: responses/
           retention-days: 30
