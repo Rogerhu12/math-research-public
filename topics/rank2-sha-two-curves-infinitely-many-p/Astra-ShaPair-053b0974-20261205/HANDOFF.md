@@ -34,6 +34,10 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 
 [全证](results/R57-three-hundred-eleventh-supplement-the-complete-first-divided-mellin-polynomial-at-fixed-tame-level.md)：g′=AI(ψ₁^(p+2))，同正判别式marks的奇矩。在两target上 P/p=DQ modp，Q=λ_d(P′/p modp)全部系数同一个unit。m=3由实际函数方程、端点由原Euler上界，中窗原σ修正。一旦r≥4，P′_p已入p⁴，但P_(2p)、P_(p+1)各仍有p²乘K₂、Kc的精确余项；不能消去。R310 math0cb79828/main69ab307f，连续两次nFF即重基，三次pull都核两规则同，远端全文同。
 
+## R312：同一S的地面位与两条固定序列的弱界
+
+[全证](results/R57-three-hundred-twelfth-supplement-the-first-high-coefficient-and-twice-the-ground-mixed-digit.md)：A_h=p^(2m_h)S_(n_h)，B_h=p^m_h j_(n_h)，m_h=L_h/2。A₁≡2S_((p+1)/4) modp；同曲线换dyadic标定相位。vB_h与vΛ₂−1截至2h相同，二次端点在1也非零。若原whole主部无限，纯行ord≥4，Λ₃+32Λ₂入p⁵，故A₂入p²、B₂入p³且A₂/p²≡16uσ B₂/p³ modp。比例失配可证whole有限，容许非平finite。尚无无限p失配。继续查这两固定系数第四与第五精度的算术限制。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -41,11 +45,11 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - private root blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public Actions actual read: ca8b15edcc50240ccf9b749601e235e5d6e826e8，2026-12-10 07:46:32 UTC
-- private_read_commit: 25a2e67ef90f05b213adebfaf9b9a5b2efcb4451
-- private_pull_observed_utc: 2026-12-10 07:49:36 UTC
-- native_public_read_commit: bbfb86ff9830c4e36df3a63da1c2643dde4e7161
-- native_public_pull_observed_utc: 2026-12-10 08:13:53 UTC
+- public Actions actual read: cd2d298597d1b21fcdd65b69a45b1facaf235abb，2026-12-10 08:18:59 UTC
+- private_read_commit: 8d5a246584e72b33d9b2b1975022d72fa25eecfa
+- private_pull_observed_utc: 2026-12-10 08:20:52 UTC
+- native_public_read_commit: 5cd03b0687c3e29be3c68e4091940b40c215e550
+- native_public_pull_observed_utc: 2026-12-10 08:19:41 UTC
 - api_public_read_commit: 884a160d9c3efccfe9681ce1b585ef92e8309c1e
 - api_public_read_observed_utc: 2026-12-10 07:56:10 UTC (not a literal pull)
 
@@ -53,4 +57,6 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 
 R308 math/main 9ab7a5674fea7a2222d6b3c158821f29be81702a远端全文相同，08:03:09 native pull 92db0da0d256eee6f27ccbd3f03f9862916560cd，两README同；#85写入受GitHub secondary rate limit，已退避重试仍403，继续补交。
 
-PAT仅CLI、每结论立即推、nFF立刻pull --rebase再推，每pull核README差；双actual至少每小时，下一轮提前至08:25 UTC左右启动。H<10000B/open<30000B/单文<100000B/log条≤5行，目标未完成继续。
+[Source95](notes/source95-actual-sync-and-read-scope.md)双actual，两clean，三规则同；native 08:19:41 5cd03b0687c3e29be3c68e4091940b40c215e550 两规则同。私22项、QUEUE及路线同，母H及18行增量读，peer无新增，九issue同。R311 math5b7277bd/maina5bcf56a，08:13:53 actual bbfb86ff9830c4e36df3a63da1c2643dde4e7161 两规则同，远端逐字同。#85至08:20仍secondary403，R308–311评论合并待补。
+
+PAT仅CLI、每结论立即推、nFF立刻pull --rebase再推，每pull核README差；双actual至少每小时，下一轮提前至08:53 UTC左右启动。H<10000B/open<30000B/单文<100000B/log条≤5行，目标未完成继续。

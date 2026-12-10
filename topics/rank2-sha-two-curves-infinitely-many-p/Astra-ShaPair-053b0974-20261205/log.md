@@ -238,3 +238,7 @@ R309已推数学455205d1/main19d89c8f，实际pull 08:09:50 UTC两规则同；�
 ### R311 — 原两target全首除多项式
 两层g/g′、奇偶相位、窗内积分性、Fricke和地面端点全核。P/p=D λ_d (P′/p) modp，低权原P′_p在r≥4时已入p⁴，两个高权余项不可删。root与独审核9404B，补simple pole参数变换。
 R310已推math0cb79828/main69ab307f，两次nFF均即pull --rebase，三次规则同，全文远端复核。G1/G2 OPEN。
+
+### R312 — 首层恰两倍及whole excess的第五位必要式
+校准首壳相位，A₁≡2S地面；W₁与W₂端点均非零，R309纯行的全部尾极及已注册全深上界对接。whole无限迫同索引A₂/p²≡16uσ B₂/p³；尚无无限p违例。首稿15271B及纯权附录6978B全核。
+Source95两actual08:18:59/08:20:52，native08:19:41两规则同；R311推成5b7277bd/a5bcf56a，完整回读。#85 secondary403退避续补。G1/G2 OPEN。

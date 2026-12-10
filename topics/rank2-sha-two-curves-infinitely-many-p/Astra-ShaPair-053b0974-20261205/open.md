@@ -143,3 +143,6 @@ Produce a nonzero one of the two prescribed second differences modulo p⁴ on on
 
 ### R311: actual low-weight congruence and the two remaining rows
 The lower form supplies the entire first divided symbol polynomial at both targets. When the original residual dimension is at least four its edge is already zero modulo p⁴. What is needed is a bound on a Gaussian-corrected remainder in (4), or a separate argument bounding the usual corank without requiring the first quotient to be a unit. [R311](results/R57-three-hundred-eleventh-supplement-the-complete-first-divided-mellin-polynomial-at-fixed-tame-level.md).
+
+### R312: a congruence necessary even when both moments have valuation four
+Give an independent supply of failures of (B2) for infinitely many study primes. The two coefficients are from the same fixed functions, at the same large index. The factor two at the first level means the high test modulo p merely repeats the ground mixed digit. At the second level the additional comparison with J is needed to detect a mismatch at equal endpoint valuation four; failure proves whole finiteness and may allow finite nontrivial torsion. [R312](results/R57-three-hundred-twelfth-supplement-the-first-high-coefficient-and-twice-the-ground-mixed-digit.md).
