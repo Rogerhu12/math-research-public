@@ -1,0 +1,67 @@
+{
+  "schema": "q151-retained-inputs-for-measured-588-continuations-v1",
+  "cases": [
+    {
+      "case": "H040-return105-continue-588-field-with-preserved-synchronous-frame",
+      "kind": "original_pressure_sources",
+      "worker": [
+        "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+        "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b"
+      ],
+      "request": [
+        "parameters/H040_return105_continue_63_steps_and_1261_tiles_with_preserved_inputs_4f20805d.json",
+        "e8fef3632559e65e15eb09f6552ddff4008d266ac72bf734afcc953d6298c9bd"
+      ],
+      "job": [
+        "parameters/H040_return105_continue_63_steps_and_1261_tiles_with_preserved_inputs_4f20805d_job.json",
+        "8ff60fb0c14c658ea4c2c4cfdb243fc69c7077a84e16950e1499e5113da46a26"
+      ],
+      "materializer": [
+        "scripts/materialize_H040_return105_fine_pad_weights_and_penalty_at_the_original_consumers_4f20805d.py",
+        "18e42c52188e9ff17202f6ce6fdad8f25f081413509c35f546b8e69b0c3f059a"
+      ],
+      "work_folder": "H040_return105_fine_inputs_589"
+    },
+    {
+      "case": "H040-soft-free270-continue-588-field-with-original-spline-cache",
+      "kind": "original_pressure_sources",
+      "worker": [
+        "scripts/contact_H040_soft_free270_continue_the_verified_field_with_original_shoulder_spline_values_4f20805d.py",
+        "7a133c4a7f44442005df9b2806a24821783602ba74cdbb6a37f1e08a1c7859dd"
+      ],
+      "request": [
+        "parameters/H040_soft_free270_continue_9_steps_and_1460_tiles_with_original_shoulder_spline_values_4f20805d.json",
+        "6785dc330f43722598e1f582d585f3865f9f9b1187372a3422bbd6a64baa41be"
+      ],
+      "job": [
+        "parameters/H040_soft_free270_continue_9_steps_and_1460_tiles_with_original_shoulder_spline_values_4f20805d_job.json",
+        "d74796fc56a3349916b75f4736de3e1aaf4ebd06dd0ea7a662abc3cdad3f51ea"
+      ],
+      "materializer": [
+        "scripts/materialize_H040_soft_free270_retained_pressure_ZIPs_at_the_original_consumers_4f20805d.py",
+        "7d3d7dcab44fc82f4e93c46006f69e32b5cd5ffeeadca9ad5703bd123f4dccb3"
+      ],
+      "work_folder": "H040soft_pressure_588"
+    },
+    {
+      "case": "H080-return310-continue-588-field-with-preserved-M20-frame-and-phase",
+      "kind": "original_return310_geometry",
+      "worker": [
+        "scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py",
+        "ca8b2100029d1345f4fc9ffc1014f5e015082059e8d7a5aa92636cf17ddc6d20"
+      ],
+      "request": [
+        "parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_with_preserved_frame_and_phase_4f20805d.json",
+        "4f96c382d6f1335c147ec7f49d1794f9afb70f9f5c36cd434155a3121bb50672"
+      ],
+      "job": [
+        "parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_with_preserved_frame_and_phase_4f20805d_job.json",
+        "64af6fe6f6ef7c8df8be67ad0081ad4845eebb45c7830fa02cc7dd6f2c557f7f"
+      ],
+      "materializer": [
+        "scripts/preload_H080_return310_preserved_geometry_at_the_original_M24_consumer_4f20805d.py",
+        "5216ca07f39d22421a5155d55a7ffcebf2d1056268d4054620305cb9c1859b14"
+      ]
+    }
+  ]
+}

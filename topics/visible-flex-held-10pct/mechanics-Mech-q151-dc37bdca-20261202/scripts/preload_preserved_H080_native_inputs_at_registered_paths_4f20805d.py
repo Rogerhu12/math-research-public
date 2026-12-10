@@ -145,7 +145,26 @@ def sync310_geometry(stage, cache=None):
     return True
 
 
+CONTINUED_588_CASES = [
+    "H040-return105-continue-588-field-with-preserved-synchronous-frame",
+    "H040-soft-free270-continue-588-field-with-original-spline-cache",
+    "H080-return310-continue-588-field-with-preserved-M20-frame-and-phase"
+]
+CONTINUED_588_HELPER = ["scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py","23deb36acfdc068b6a124998fcac5afdab6aab43746e186a6a5bdd27cde409c2"]
+
+
+def continued_588_inputs(stage, cache=None):
+    if os.environ.get('CASE') not in CONTINUED_588_CASES:
+        return False
+    helper = materializer(dict(materializer=CONTINUED_588_HELPER))
+    selector = [str(HERE.relative_to(BASE)), digest(HERE.read_bytes())]
+    helper.run(stage, cache, BASE, selector, local, geometry_capture, save, digest, check, STORAGE)
+    return True
+
+
 def prepare(cache):
+    if continued_588_inputs('prepare', cache):
+        return
     if sync310_geometry('prepare', cache):
         return
     selection = selected()
@@ -184,6 +203,8 @@ def prepare(cache):
 
 
 def install():
+    if continued_588_inputs('install'):
+        return
     if sync310_geometry('install'):
         return
     selection = selected()

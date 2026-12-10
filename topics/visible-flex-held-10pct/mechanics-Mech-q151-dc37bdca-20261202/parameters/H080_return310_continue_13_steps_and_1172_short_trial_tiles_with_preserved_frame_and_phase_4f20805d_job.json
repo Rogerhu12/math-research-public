@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--request",
+    "{task}/parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_with_preserved_frame_and_phase_4f20805d.json",
+    "--request-sha256",
+    "4f96c382d6f1335c147ec7f49d1794f9afb70f9f5c36cd434155a3121bb50672",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ],
+  "name": "H080-return310-continue-588-field-with-preserved-M20-frame-and-phase",
+  "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py"
+}

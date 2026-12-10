@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-continue-588-field-with-original-spline-cache",
+  "script": "contact_H040_soft_free270_continue_the_verified_field_with_original_shoulder_spline_values_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_soft_free270_continue_9_steps_and_1460_tiles_with_original_shoulder_spline_values_4f20805d.json",
+    "--plan-sha256",
+    "6785dc330f43722598e1f582d585f3865f9f9b1187372a3422bbd6a64baa41be",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

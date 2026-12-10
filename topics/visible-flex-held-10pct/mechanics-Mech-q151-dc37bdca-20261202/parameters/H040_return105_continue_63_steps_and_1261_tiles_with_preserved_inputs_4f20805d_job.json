@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-continue-588-field-with-preserved-synchronous-frame",
+  "script": "contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_return105_continue_63_steps_and_1261_tiles_with_preserved_inputs_4f20805d.json",
+    "--plan-sha256",
+    "e8fef3632559e65e15eb09f6552ddff4008d266ac72bf734afcc953d6298c9bd",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

@@ -184,3 +184,11 @@ H4实际589备份绑定及H8原W物化库同时登记，后者未绑定物理job
 H8同步657的新参数仅改变captured_container_storage及对应入口：原84成员完整NPZ的SHA与shape/dtype/raw始终核验，超5MB成员仅从已保全的原几何ZIP在grid/cache或内存读取，小JSON登记其来源；不产生拆分或编码的大文件。原第一份geometry-delivery收据在恢复时保留。新pure从同一完整源档核外部成员，并区分实际输出小件，旧16/32积分不重做。
 
 H6运行观察器直接调用原afa8bfb…数值worker与be5827d…计划。它先应用原b1cdb0…profile并在需要时exec回观察器本身，再启动30s CPU/RSS状态和240s Python栈日志；workflow run.json记录外层script，原producer记录实际内层数值delegate，不能把观察器成功当作驻定。五个真实请求及完整来源见598记录；future pure模板在实际archive产生前仍含空execution/archive。
+
+## 601：从实际588/585未完成工作继续
+
+[601来源](notes/batch601_verified_fields_and_continuations_4f20805d.json)逐件登记599三pure和598的265°pure原JSON、固定提交、物理producer/plan/job、接受场与未完成材料块。当前`parameters/extension_jobs_4f20805d.json`的四job仅启动这些真实接续；275°已600单独继续。未来reader模板的run/job/archive保持null，须在真实归档出现后填入，不可把模板当回执。
+
+原Stage5调用`recover_inputs.py`，在既有preload入口按exactCASE选择新注册表；Stage6完成历史文本恢复后，再把已签完整保存ZIP放回原consumer。新表为`parameters/retained_inputs_for_the_three_measured_588_continuations_4f20805d.json`，helper为`scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py`。两H4原helper采用prepare(work)/install(grid,work)，后者要求同一work已有完整匹配ZIP；H8复用原几何helper函数及原physical worker，只绑定新实际job/plan。大数组均为运行时原件，不从文本接口转移，也不提交到Git。
+
+H4soft新外层保留原bbb7内核及四层原数值计划，只在原scalar材料遍历内复用同一对象、同一q字节和导数阶的原SharedJetQuintic返回。只留两径向组，不改变原Fourier/材料算序；`--kernel-cache-mib 0`仍表示原整材料块缓存关闭，与这个小系数缓存分列。实际缓存计数写入原material_timing遍历回执，独立pure输出`H040_observed_original_shoulder_spline_reuse.json`，只汇总同run/source的最后实际快照。这个计时输出不参与驻定或2%判定，不预设加速倍数。

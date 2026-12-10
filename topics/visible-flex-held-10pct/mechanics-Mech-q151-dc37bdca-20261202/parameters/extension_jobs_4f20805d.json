@@ -1,15 +1,81 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 600,
+  "batch": 601,
   "jobs": [
     {
-      "name": "H080-free275-two-accepted-steps-and-3827-paired-tiles",
+      "name": "H040-soft-free270-continue-588-field-with-original-spline-cache",
+      "script": "contact_H040_soft_free270_continue_the_verified_field_with_original_shoulder_spline_values_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/H040_soft_free270_continue_9_steps_and_1460_tiles_with_original_shoulder_spline_values_4f20805d.json",
+        "--plan-sha256",
+        "6785dc330f43722598e1f582d585f3865f9f9b1187372a3422bbd6a64baa41be",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H040-return105-continue-588-field-with-preserved-synchronous-frame",
+      "script": "contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/H040_return105_continue_63_steps_and_1261_tiles_with_preserved_inputs_4f20805d.json",
+        "--plan-sha256",
+        "e8fef3632559e65e15eb09f6552ddff4008d266ac72bf734afcc953d6298c9bd",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "args": [
+        "--request",
+        "{task}/parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_with_preserved_frame_and_phase_4f20805d.json",
+        "--request-sha256",
+        "4f96c382d6f1335c147ec7f49d1794f9afb70f9f5c36cd434155a3121bb50672",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ],
+      "name": "H080-return310-continue-588-field-with-preserved-M20-frame-and-phase",
+      "script": "contact_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py"
+    },
+    {
+      "name": "H080-free265-two-accepted-steps-and-505-paired-tiles",
       "script": "contact_H080_neighbours_continue_the_exact_parent_after_measured_force_replay_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free275_continue_two_accepted_steps_and_3827_paired_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_free265_continue_two_accepted_steps_and_505_paired_tiles_4f20805d.json",
         "--plan-sha256",
-        "ebc5e622482f35dd527bd29a387e51a0d6d241a4366a93826d2faeeb2e4cab3f",
+        "7905c889a3d932d1cc8d75ff0e5aa65278eb8c03a0f3c9d8153cb9a4a5422025",
         "--cache",
         "{cache}",
         "--grid-dir",

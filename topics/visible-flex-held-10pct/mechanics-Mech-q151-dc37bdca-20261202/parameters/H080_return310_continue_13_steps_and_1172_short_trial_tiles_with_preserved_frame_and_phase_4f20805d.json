@@ -1,0 +1,48 @@
+{
+  "schema": "q151-H080-return310-original-search-with-preserved-M20-frame-v1",
+  "entry": [
+    "scripts/contact_H080_fixed_sync_return310_with_preserved_M20_frame_native_cycle_and_phase_4f20805d.py",
+    "ca8b2100029d1345f4fc9ffc1014f5e015082059e8d7a5aa92636cf17ddc6d20"
+  ],
+  "inner_worker": [
+    "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+    "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+  ],
+  "original_request": [
+    "parameters/contact_H080_fixed_sync_return310_continue_seven_accepted_steps_and_2041_trial_tiles_with_registered_three_column_gram_4f20805d.json",
+    "e9ff2b187eb3b791119ca818345ead2275e93656546c330e9b56f7fb7c26ce6a"
+  ],
+  "native_access": [
+    "scripts/access_H080_fixed_sync310_original_native_cycle_from_fixed_git_4f20805d.py",
+    "a8cc1407bdbd3da6498968b34d0c015e0a5d70c2cf0fd609b6b90b4cff0b9b1a"
+  ],
+  "inner_request": [
+    "parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_inner_4f20805d.json",
+    "dccc49a4acbd16727c319943f1c569e6e728b78351e1db0da615030a9def45ba"
+  ],
+  "received": [
+    "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c"
+  ],
+  "expected_parent_execution": [
+    48399218635,
+    148644062157,
+    "7692afbf9ec9983c474e271a3791457f90bf48c0"
+  ],
+  "frame_access": [
+    "scripts/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.py",
+    "f7f0b7623c4b78a094145adae2010c78982d799e1d2628647bb7f2efe07c1a1e"
+  ],
+  "frame_request": [
+    "parameters/access_H080_fixed_sync310_M20_frame_from_preserved_signed_members_4f20805d.json",
+    "8509d5da8bc96b73ad99aef21c26eda7a67ca74483e830af351294274cc8d8e4"
+  ],
+  "phase_access": [
+    "scripts/materialize_preserved_H080_sync_twelve_phase_border_15850530439_4f20805d.py",
+    "29b63d5221987f31adb2e9483aa76a39eee7cceda738f751727b8264484de3a5"
+  ],
+  "phase_request": [
+    "parameters/materialize_preserved_H080_sync_twelve_phase_border_15850530439_4f20805d.json",
+    "d21e6b4abb5656fb5506aff5f1661509bd70c22fe22c834868b0a34bcf71a555"
+  ]
+}
