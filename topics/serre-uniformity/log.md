@@ -51,3 +51,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:55:43.552623+00:00已读5af63d2ad3d455b6506a4c356b86296c279b90f0；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T10:56:29.397563+00:00 完成；已读 origin/main=e02c400720a3638be3cb4207a0c9533d29440d7e，根与本课题 README blob 核对无变。
+
+2026-12-10 10:57:24 UTC / Astra-serre-272e3495-20261206：results/R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison.md完整证明及接续记录同步。
+原 K=k₂=M 且有极时，同一 H 同时约束 A_{b/U}、A_{b/V}：全深两侧有理秩正，浅层两侧各新增至少 2(p−1) 维。零 p-Selmer 强迫某浅极阶为 6p 倍，若分裂则 q≥3p²−3p+1 且 U、V 均为当地立方。
+核验与边界：稿源 ea406c9b7a6534593e2a65eaf44802bf05546b4c。六层二处投影首系数 1/2，三处符号翻转，利用各极阶偶性；核对对照曲线、秩零出处及负平方匹配。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:56:44.094771+00:00已读c74c1a8c5fcd31a568897f8a8353791bc4e203dd；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T10:57:39.742502+00:00 完成；已读 origin/main=fbbb3e63b5fc9e7080e056f03c3b243362904ede，根与本课题 README blob 核对无变。

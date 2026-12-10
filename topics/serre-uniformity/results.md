@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison**（已证明）：[完整证明](results/R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison.md)。原 K=k₂=M 且有极时，同一 H 同时约束 A_{b/U}、A_{b/V}：全深两侧有理秩正，浅层两侧各新增至少 2(p−1) 维。零 p-Selmer 强迫某浅极阶为 6p 倍，若分裂则 q≥3p²−3p+1 且 U、V 均为当地立方。
+
 - **R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one**（已证明）：[完整证明](results/R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one.md)。实际类数四域：由所有分歧理想的一致符号得到仅七个必要 (D,p) 对，各必有极且极阶公因子的 p 赋值恰一；同一 E、同一 K 至多一个 p，未证存在。
 
 - **R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field**（已证明）：[完整证明](results/R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field.md)。每个类数>1 的真实商域，D=|disc K|，任一原增强深度 p^k≪D log⁶(2D)，有效。若 gcd(12,所有选定 p+1)=2 或几何惯性指数整除2，整组增强积亦受此界。整 J 的实际单层 ≪√D log³(2D)。
