@@ -325,3 +325,5 @@
 - [Full world two-jet approximation with exact terminal marks](results/R940-finitely-many-projected-levels-preserve-terminal-marks-in-a-spatially-complete-search-of-the-closed-torus.md). A finite projection protects the endpoint witnesses in a complete physical displacement space.
 
 - R940 已证明 [双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
+
+- [Material directions for all affine Gauss deformations of two torus sections](results/R940-four-material-directions-can-obstruct-every-parallel-scale-and-twenty-two-can-obstruct-all-affine-Gauss-deformations-of-one-world.md) eliminate both physical transforms and the unknown common metric on a fixed material registration.
