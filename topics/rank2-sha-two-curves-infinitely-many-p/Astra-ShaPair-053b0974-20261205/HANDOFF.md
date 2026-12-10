@@ -60,6 +60,10 @@ R481–483：相容有理函数族由整除子唯一给出，模幂亦能提升�
 
 [全证](results/R57-493.md)。在亏格二曲线的有限基本群商取从固定分支点到 t=13/5 的路径。对其中心位移用 Frobenius 与 Weil 配对收缩，精确得到新乘积的 Kummer 值。
 
+## R494 — 显式正负乘积的阶无界且独立于原来的几何读数
+
+[全证](results/R57-494.md)。对任意固定有限组允许素数幂，即使同时固定两原曲线的扭点、点除法和四个乘法坐标，新乘积的 Kummer 值仍均匀。其阶在相对密度意义下趋于无穷，但这种独立性阻断了直接转移。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -68,6 +72,6 @@ R481–483：相容有理函数族由整除子唯一给出，模幂亦能提升�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：用中心平移同时固定原半阿贝尔群的值，计算新乘积的联合分布。
+下一步：在标记中插入两次 Frobenius 以消去新中心分量，计算留下的精确有理校正。
 
-最近读点：a72793828edd66e62fa82dd0bc263ed0248636a2
+最近读点：5fd07236123c1fcdf3c8539ec714b0bccd3f19f1
