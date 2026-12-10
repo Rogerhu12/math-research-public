@@ -110,3 +110,5 @@
 - R319 math 38c7ede8348efec75feb6a56e5c3ebeaf2d5d7ed, main 72f80c814b2323516d3e2235cc3e8fc712b907ae. Exact 7088 B SHA256 99804eaceaec22ed1a6e46c9e898f48070df848aef1db3dd60d0bfdd781ce6b1 blob 5540f65656de2e124f7fedbf000d870864f6ff33. Native 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0 at 09:07:51 and 0703c60597718960bcd6dc9daa6428166e80a912 at 09:09:20 UTC, both rules unchanged.
 
 - R320 math 85974737a7aa4e9ac5379b5a50bdfa8238c3393f main 48864e4ed9e6aceb66b620078af5c44014b9a783. Remote exact 15513 B SHA256 002b4b0839b81bd480b297daba2592fe5f39fe41231267add445c07b302e3a73 blob 70b4afb24b1430c043438b175ff3d85abd53fad3. Two nFF immediately rebased. Actual pull receipts c37caa97, 3851d8e4 and 77e1f8d4 in native records. Issue #85 from R319 queued for backoff.
+
+- R321 math 3f75fffb8d1bdf708a9d50fcda48d1ffe7a430e0 main f723644e7f1ba1b945ee07e3d63cf2ce197dde40. Git success, local and tracking main matched, 13012 B SHA256 d0d75d888362129de85a44183f4e333bcbe739ec6076c859b8cec60201749492 blob a95038a8ae32bd90aa1b76d56dd8a5f46c97beae. API read at 09:15:17 exceeded primary allowance. Native public recovery 3de5f236 and ccd3fbed, both rules unchanged.

@@ -352,3 +352,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.320.** [Two integral Eisenstein projections for the original angular and central positions](results/R57-three-hundred-twentieth-supplement-two-integral-eisenstein-projections-for-the-original-angular-and-central-positions.md). Rankin–Cohen traces, including the weight-one endpoint and a primitive cup-pairing unit, read the squared statistics.
 
 - **R57.321.** [The designated inert valuation in fixed rational norm products](results/R57-three-hundred-twenty-first-supplement-the-designated-inert-valuation-in-fixed-rational-norm-products.md). Distinct full root valuations and exact second differences isolate either original absolute valuation; a separate rational ratio detects the matching fourth digits.
+
+- **R57.322.** [A signed Eisenstein projection and the two definite quadratic fields](results/R57-three-hundred-twenty-second-supplement-a-signed-eisenstein-projection-and-the-two-definite-quadratic-fields.md). Exact linear statistic relative to the unit reference; central harmonic theta uses all ideal classes and odd ramification is killed by compact averaging.

@@ -173,3 +173,6 @@ The common integral line and its primitive period have been fixed. Need independ
 
 ### R321: exact rational isolation
 The two rational second differences now test the absolute readings, and the rational quotient of the two norms measures the selected cancellation. Need a horizontal valuation estimate for these variable rational numbers. [R321](results/R57-three-hundred-twenty-first-supplement-the-designated-inert-valuation-in-fixed-rational-norm-products.md).
+
+### R322: signed projection and the full class sum
+The Hamilton terms retain the entire old class labels. We need an independent valuation estimate on their signed sum, rather than on a selected class. [R322](results/R57-three-hundred-twenty-second-supplement-a-signed-eisenstein-projection-and-the-two-definite-quadratic-fields.md).
