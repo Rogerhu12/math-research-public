@@ -28,15 +28,21 @@ R291真order8 projector保完整class/stabilizer/endpoint carry，B非零 iff原
 
 真正strict Honda Z有l_H=Σ(−p)^−j Z^(q^j)，dZ=ω modp、Teich线性。H_T=ζ(T+z)−ζT−h z^p/p，h≡u；除导数V=δ^p/p给Vr=x_T^p/u、VZ=−Z^(q−p)，所以Z=r+Φ^p，Φ=−H_T/u+c r^p至2p。真transfer是[Z^(2q−2)]Ba=−u⁻¹(S+M)^p，M=[z^(2p−1)]H_T Bbar；c由Ba(O)=0消。固定S非零不排移动M抵消，原χ1仍未获小估值。
 
+## R300：原完整通常群的 fourth local precision
+
+[完整证明](results/R57-three-hundredth-supplement-the-original-inert-unit-at-fourth-local-precision.md)保原G真unit与全old smoother，eχlogG/t为unit乘 A1/p+p²A2/(2q−1) modp³，A1=b_N exact。任whole local unit的p·eχlog/t modp是第一t digit；Rubin点[-p]P=R给真实q次Kummer扩张，t/P uniformizer与ramification break1，故δ1 kernel正是U2。
+
+原class r≤s≤r+1、r≤ℓ；s>r由实际idele序列迫global units的δ1全零。若原Sha[p]非零，则s≥4；ℓ≥4直接给log/t∈p³，余r=ℓ3/s4由上述多一digit补齐。因此b_N∈p³且b_N/p³≡−u⁻¹(S+M)^p。保study Euler及完整finite residual，不误把whole local component作rank1。root亲读Rubin§6.3全proof、global独立全稿审；没有无穷violation。
+
 ## 尚未登记的已审稿与当前工作
 
-R300 usual bad 情形的 fourth local precision 已审；R301 whole inert local unit component 的两个 integral coordinates 已审，正逐条发表，不冒已登记。原始研究方向是用三真实 Selmer 输入约束 D1,D2，并以 global Cartier/Fay 对照 fixed old torsion 量。原 χ1 的跨 p 小估值仍须独立证明。
+R301 whole inert local unit component 的两个 integral coordinates 已审，正逐条发表，不冒已登记。原始研究方向是用三真实 Selmer 输入约束 D1,D2，并以 global Cartier/Fay 对照 fixed old torsion 量。原 χ1 的跨 p 小估值仍须独立证明。
 
 新 peer 26f4ad91 R1（5289626dfa4ce00b8c8c5f985007b92bf8cfa6b3）及 H/log root 全读：fixed low sideband K_(p−3,1) 非零来自 outer cubic s3 Euler product；它与 R294 central cubic s2、原 critical mixed index不同，沿先权直接用。
 
 ## 提交、规则与实际同步
 
-R298 mathd67da8a382efb7396ee80d25b8e592744a3b72a1/main789453370784bce462ddce0c8f1c35b8ef238d81/#85-7575914034；R297 mathad8305d537cb59025448f0fbdc7756ab3eb18060/mainbb6e92599e6ab4d6fe3a3b090ec664483edff2d8/#85-7575855068；R296 math245c8eda6fe9864499541d3fdf123b3f13e4d021/mainfd6bcb5492042329bb3e78cec1c39ed32c6b951e/#85-7575746792；R295 math54b37104321bfba6a141b33b3d8cdece749bee3c/main1fbe7dfe584783ed30360838851f5958ba32ce44/#85-7574917202。更早回执保归档；从 R296 起另记 [回执](notes/publication-receipts-r296-onward.md)。
+R299 math/maind1b4af34ab3dde3cac1392236e61c919a191b2e1/#85-7576344879；R298 mathd67da8a382efb7396ee80d25b8e592744a3b72a1/main789453370784bce462ddce0c8f1c35b8ef238d81/#85-7575914034；R297 mathad8305d537cb59025448f0fbdc7756ab3eb18060/mainbb6e92599e6ab4d6fe3a3b090ec664483edff2d8/#85-7575855068；R296 math245c8eda6fe9864499541d3fdf123b3f13e4d021/mainfd6bcb5492042329bb3e78cec1c39ed32c6b951e/#85-7575746792；R295 math54b37104321bfba6a141b33b3d8cdece749bee3c/main1fbe7dfe584783ed30360838851f5958ba32ce44/#85-7574917202。更早回执保归档；从 R296 起另记 [回执](notes/publication-receipts-r296-onward.md)。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -44,17 +50,17 @@ R298 mathd67da8a382efb7396ee80d25b8e592744a3b72a1/main789453370784bce462ddce0c8f
 - public Actions actual read: 8e8e54a12b929309fe23b2c17cf5bcc489f47142，2026-12-10 05:03:06 UTC
 - private_read_commit: 0b80ea5899aed3ac6cfc26c1b834d8fbfdd30e9f
 - private_pull_observed_utc: 2026-12-10 05:05:54 UTC
-- native_public_read_commit: b5a60b5a89787b97a507aa2841cad5a16695c2d4
-- native_public_pull_observed_utc: 2026-12-10 05:15:04 UTC
+- native_public_read_commit: eb239c3a447af057ac8fd0715b6a36a351aa3b30
+- native_public_pull_observed_utc: 2026-12-10 05:40:00 UTC
 - api_public_read_commit: 1d7fb7a155ab37b1a8f064e54e5b04502ac6438b
 - api_public_read_observed_utc: 2026-12-10 05:38:58 UTC (not a literal pull)
 
-[Source90 actual](notes/source90-actual-sync-and-read-scope.md)：run48466934693 attempt2/job148912864509 成功，root7387B完整日志读，三 rules 同 clean。此前 private04:50:12 deadline因失败错过；新 actual不追认，next06:05:54。public 5e7f→2639 的14671B exact uncapped两cut audit已全文读，持久副本待恢复；2639→8e8仍处理。私22条目中两会H全文5149/5302字符及log新增1515/5991字符已读，旧log全文前缀同；QUEUE目标行和route同，公开只记metadata。Source89完整audit/读点沿归档。API comment secondary403退避后05:08恢复，R291更正与R296评论已成功。
+[Source90 actual](notes/source90-actual-sync-and-read-scope.md)：run48466934693 attempt2/job148912864509 成功，root7387B完整日志读，三 rules 同 clean。此前 private04:50:12 deadline因失败错过；新 actual不追认，next06:05:54。public 5e7f→2639 的14671B exact uncapped两cut audit已全文读，持久副本14671B/SHA dc0a89c6已核保存；2639→8e8尾稿已完整读，待补文件。私22条目中两会H全文5149/5302字符及log新增1515/5991字符已读，旧log全文前缀同；QUEUE目标行和route同，公开只记metadata。Source89完整audit/读点沿归档。API comment secondary403退避后05:08恢复，R291更正与R296评论已成功。
 
 ## 环境与持续约束
 
 Native93 RAM副本随host重启丢失，未推对象未恢复；R293已按根8/17完整稿从fresh main正常API发表，不冒旧local为remote。Native94持久路径重建，R296两次nFF及中断rebase已原样恢复，normal pull/rebase/push05:07成功，详恢复notes。V8缓存曾全丢，完整证明立即保持久scratch并逐条提交；不依赖volatile cache。
 
-R299原生注册命令在启动前transport断开，未作新pull；按根8/17以完整正文与新独立全orbit证书走正常API，API不冒actual。Source90首cut14671B副本此前已恢复同hash，但本次host离线暂不能读出补交；旧两script亦不冒已上传。
+R299原生注册命令在启动前transport断开，未作新pull；按根8/17以完整正文与新独立全orbit证书走正常API，API不冒actual。05:40:00 native实际pull eb239c3a合入API稿，rules同clean；Source90首cut及旧两script均同hash恢复附上。
 
 被拒R265 private checkpoint绝不推，不公开新增私有数学，不绕approval。PAT仅瞬时CLI。每结论normal pull/rebase/push及issue真SHA；nFF立即循环。每pull核README，至少每小时双actual。H<10KB/open<30KB/单文<100KB/log每条≤5行。G1/G2 OPEN，持续研究。

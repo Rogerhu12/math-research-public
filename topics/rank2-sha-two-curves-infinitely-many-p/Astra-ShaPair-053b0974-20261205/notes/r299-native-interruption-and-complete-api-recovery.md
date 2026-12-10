@@ -11,3 +11,7 @@ The 3,618-byte program, SHA256 76477e19b2c7c1b7ea1b294d75402c3657254093b74900d4f
 - d=219, ell=12278017: [1327104, 12100723, 3668663].
 
 Publication uses the root README sections 8/17 small-text fallback with fresh main, unchanged rule hashes, unchanged own-file baselines, an exact base tree and a non-forced expected-head update. API content/ref operations are not literal git pulls. No newly read private mathematical content is included.
+
+## Successful native recovery
+
+The restored native process completed literal git pull --rebase at 2026-12-10 05:40:00 UTC, reaching eb239c3a447af057ac8fd0715b6a36a351aa3b30. Both README blobs were unchanged and the worktree was clean. The API proof was incorporated without redoing its mathematical work. Both old certificate programs and the Source90 first-cut audit remained on disk and matched their recorded SHA256 values; they are now copied to the own-session tree.
