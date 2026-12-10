@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bbca82a8308392b66fd0f1a6a576d4228e142339
+最近读过的提交：4ade1d3c8730af1712f9570b1b0c8355a6f8c18d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,14 +28,6 @@
 
 ## 新增数学结论
 
-### R1713：The integral point lattice of a split Veronese pencil with constant excess factor
-
-额外次数为零时给出实际点格指数、两个符号的整范数及其在原群上的像。[完整证明](results/R1713-the-entire-integral-point-lattice-and-rational-norm-on-a-minimal-split-veronese-pencil.md)。
-
-### R1714：A compact integral Pfaffian class for every split abelian extension
-
-任意分裂交换 p 扩张的紧 Selmer 群中有整 Pfaffian 类，模 p 保留首项的全部坐标。[完整证明](results/R1714-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md)。
-
 ### R1715：Remove all missing components and recover the point lattice without a constant scalar
 
 逐一消去无点的角色，得到单个真实点在全点格中的精确指数和整个原剩余正号群的同时消失。[完整证明](results/R1715-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md)。
@@ -59,3 +51,7 @@
 ### R1720：One high wild point orbit represents every original Selmer class at each prescribed precision
 
 普通非异常处在任意给定精度，一个向较低野层迹零的真实点的共轭和同时代表全部原 Selmer 类。[完整证明](results/R1720-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)。
+
+### R1721：The exact first moment of the entire relative point lattice and a double derivative test for usual finiteness
+
+在整相对点格上，野一阶与驯一阶的混合矩生成原有理点格乘原有限商阶的平方根，若原主部无限则全零。[完整证明](results/R1721-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md)。
