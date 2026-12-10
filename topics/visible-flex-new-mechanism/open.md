@@ -10,6 +10,13 @@
 
 ## A root　真实一阶入口与全盘同解
 
+### A　两类空间腰的整球问题
+
+1. [反转撓率的空间螺旋](results/R940-reversing-the-helical-torsion-before-both-mirrors-lifts-the-low-meridian-while-keeping-the-sweep-and-all-waist-normal-balls.md)。先解一张腰带到极点的盘，按角平移2与上下反射粘合另一张。所求为真实位置的三系数及一对正径速周长函数，满足带边两喷、极点平面和二次型、全角同g，并有D₀<2.65、reach>.270、H>.46。极点允许鞍形。对小平滑宽度，宏标与偏置扫片真变像已不缺；取定数值宽度仍要重验。初支的端点切向给出长经线约束，换向后在[两镜共径窗](results/R940-two-physical-mirror-geodesics-constrain-one-angular-radius-by-a-linear-curvature-budget-and-a-boundary-moment-test.md)内从实际镜径反解周长初值。度量欠收敛时应允许改变空间腰与极点位置。
+2. B 新双镜非水平入口。朝北的正次数与倾斜首喷使北帽能以实际入口重新起算。北、南两盘不互为水平反射，角钟同一，径速和有号内曲率各自可选。须把端极、口部和上下相互接触放在同一物里验D₀和整管；维持一个弱圆座全程被扫的真实开片。正盘要付所有层和同极；变号盘则直接解两盖，不沿用正性排除。冻结的是同一真实参数物及共同g，不以各网另选物体作收敛。
+
+### 在用条件
+
 只在原参考闭球上有完整的全时几何。改变实际腰线和顶盖后，要把同一物形上的极点、接缝、全域三Gram、真法管和双宏同时付清。
 
 - 正曲率盘上 [一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 和 [任意极法向两重门](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 必须与转动和极平移条件共享同一极点。旧层 [交点总和掩盖严格配对亏损](notes/2026-12-10-a-ten-crossing-actual-level-has-zero-aggregate-loss-and-strictly-positive-best-pair-loss-in-the-remade-terminal-shoulder.md)。在 [移动极值预算](results/R940-the-first-jet-index-can-only-be-won-at-specific-actual-curvatures-and-a-moving-distance-maximum-has-a-radial-cost.md) 下改长、短两轴实支或增加轴外极值，检验真肩每一层。
