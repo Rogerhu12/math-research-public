@@ -1,4 +1,5 @@
 """Finite full-plane physical corrections on a marked cap at one fixed initial metric."""
+from r940_recover_the_radius_forced_by_a_fixed_marked_ray_and_the_complete_metric_of_a_fifth_sphere import radius_trial
 from pathlib import Path
 from fractions import Fraction
 import json
@@ -76,7 +77,7 @@ class Solver(Cones):
         base=B.base[j];org=base[ids];X=P.at(org,t,self.C)
         J=P.pieces(org).reshape(len(ids),6,-1)
         for i,site in enumerate(ids):
-            fv=X[i];T=B.L[i]@fv[1:3];dT=B.L[i]@J[i,1:3];sig=B.orientation[j]
+            fv=X[i];T=B.L[site]@fv[1:3];dT=B.L[site]@J[i,1:3];sig=B.orientation[j]
             normal=sig*np.cross(T[0],T[1]);mag=np.linalg.norm(normal);ell=.99955*mag
             tangent=T@T.T
             def two(x):
@@ -106,17 +107,36 @@ class Solver(Cones):
                     elif row<2:q[:-1]=sf*W0[2*row+col-2]
                     dz.append(q)
             self.put(np.array(dz),vals,clarabel.PSDTriangleConeT(4))
-            # Current principal directions and three material directions are exchanged at every actual update.
-            h=fv[3:]@(normal/mag)
-            II=B.L[i]@np.array([[h[0],h[1]],[h[1],h[2]]])@B.L[i].T
-            A=np.linalg.inv(np.linalg.cholesky(tangent))
-            _,U=np.linalg.eigh(A@II@A.T)
-            rays=[(v/np.linalg.norm(v)) for v in (A.T@U).T]+[np.array([1.,0.]),np.array([0.,1.]),np.array([.6,.8])]
-            for v in rays:
-                x=v@B.L[i];z=np.array([x[0]**2,2*x[0]*x[1],x[1]**2])
-                D=det(z@fv[3:]);E=np.zeros((2,6));E[0,[0,2]]=v;E[1,[1,3]]=v
-                G=tuple(ell*u for u in square(v@T,E,e))
-                for sg in (-1.,1.):self.inner(add_forms(G,D,sg*R),W(z@J[i,3:]))
+            # Each quadratic pencil is paid for all tangent directions at this material, with one block PSD.
+            material=B.L[site];world_h=[];jet_load=[]
+            for ia,ib in ((0,0),(0,1),(1,1)):
+                x,y=material[ia],material[ib];z=np.array((x[0]*y[0],x[0]*y[1]+x[1]*y[0],x[1]*y[1]))
+                world_h.append(z@fv[3:]);jet_load.append(two(z@J[i,3:]))
+            W10=np.vstack([W0]+jet_load);P0=np.eye(10)[:2];P1=np.eye(10)[2:4];extract=[P0,P1]
+            base_h=np.zeros((2,2));dh=np.zeros((2,2,10));qh=np.zeros((2,2,10,10))
+            for isec,(ia,ib) in enumerate(((0,0),(0,1),(1,1))):
+                v,l,Q=det(world_h[isec])
+                take=np.r_[np.arange(4),4+2*isec,5+2*isec]
+                base_h[ia,ib]=base_h[ib,ia]=v;dh[ia,ib,take]=l;dh[ib,ia,take]=l
+                qh[ia,ib][np.ix_(take,take)]=Q;qh[ib,ia][np.ix_(take,take)]=Q
+            for sg in (-1.,1.):
+                Q=np.block([[ell*extract[j].T@extract[k]+sg*R*qh[j,k] for k in (0,1)] for j in (0,1)])
+                lam,O=np.linalg.eigh(Q);select=lam<0.;Fneg=np.sqrt(-lam[select])[:,None]*O[:,select].T
+                # The minus-part of the common 20D matrix gives a single simultaneous Loewner lower pencil.
+                # Bound the numerical splitting discrepancy on the current coefficient trust box.
+                rho=np.linalg.norm(Q-(O*lam)@O.T,np.inf)+128*np.finfo(float).eps*(1+np.linalg.norm(Q,np.inf))
+                debt=rho*(self.trust*np.linalg.norm(abs(W10).sum(axis=1)))**2
+                basep=ell*tangent+sg*R*base_h-debt*np.eye(2)
+                linp=ell*dG+sg*R*dh@W10;U0=Fneg[:,:10]@W10;U1=Fneg[:,10:]@W10
+                nb=2+len(Fneg);nrow=nb*(nb+1)//2;Fmat=np.eye(nb);Fmat[:2,:2]=basep
+                vals=[];dz=sparse.lil_matrix((nrow,self.dim));rr=0
+                for cb in range(nb):
+                    for rb in range(cb+1):
+                        sf=1. if rb==cb else np.sqrt(2.);vals.append(sf*Fmat[rb,cb])
+                        if cb<2:dz[rr,:self.n]=sf*linp[rb,cb]
+                        elif rb<2:dz[rr,:self.n]=sf*(U0 if rb==0 else U1)[cb-2]
+                        rr+=1
+                self.put(dz.tocsc(),vals,clarabel.PSDTriangleConeT(nb))
             # Actual mirror guard and positive support on the two reflected caps.
             dz=det(np.array([0.,0.,1.]));p=J[i,0]
             for sg in (-1.,1.):
@@ -212,4 +232,5 @@ def main(root,aux,out):
             chosen=[i,zz['peak']];np.savez_compressed(out/'attained-finite-two-world-coordinate-correction.npz',coeff=series[i],flat=P.k,time=kt,knots=P.knots,wave=P.wave,phases=P.phase)
         print('ACTUAL TWO-COORDINATE WORLD AT INDEPENDENT MATERIALS AND TIMES',i,zz,P.lower(series[i]),flush=True)
     (out/'two-coordinate-physical-cone-and-independent-whole-time-prices.json').write_text(json.dumps(dict(saved_tilt=M.tilt is not None,coordinate=P.k,floors=limits.tolist(),work=trace,independent=records,chosen=chosen,space=len(F.y),times=len(F.ts))))
+    radius_trial(M,H,F,out,reflected_clearance)
 if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]))
