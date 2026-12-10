@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Restore the frozen d12/f225 ready state from its immutable scientific primary."""
+"""Restore the frozen d12/f225 or accepted q098 ready state from its immutable primary."""
 
 import argparse
 import gzip
@@ -12,7 +12,15 @@ import subprocess
 
 
 SNAPSHOT = "8ef38046e8b04adc6da1093c0730e1fc8747c2c9"
-STEM = "topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-newg-strong-m20-frozen-d12-f225-"
+NOTES = "topics/visible-flex-larger-amplitude/notes/"
+F225 = NOTES + "2026-11-12-closure-newg-strong-m20-frozen-d12-f225-"
+RECOVERIES = {
+    F225 + "ready.json": (F225 + "response.json.gz", ("ready",)),
+    NOTES + "2026-11-13-strong-q098-accepted-ready-extracted.json": (
+        NOTES + "2026-11-13-strong-q098-m28-newjac-actual-r1.json.gz",
+        ("actual_tail", "ready"),
+    ),
+}
 
 
 def git(repo, *args):
@@ -37,14 +45,18 @@ def main():
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     if manifest["format"] != "larger-ready-extraction-recovery-v1" or manifest["snapshot"] != SNAPSHOT:
-        raise ValueError("Expected the frozen d12/f225 recovery manifest")
+        raise ValueError("Expected the immutable ready-state recovery manifest")
     row, = manifest["rows"]
-    if row["primary"] != STEM + "response.json.gz" or row["path"] != STEM + "ready.json":
+    primary_path, member_path = RECOVERIES[row["path"]]
+    if row["primary"] != primary_path:
         raise ValueError("Unexpected source or target path")
     source = git(args.repo, "show", SNAPSHOT + ":" + row["primary"])
     check(source, row["primary_bytes"], row["primary_sha256"], row["primary_git_blob"])
     primary = json.loads(gzip.decompress(source))
-    output = (json.dumps(primary["ready"], indent=2) + "\n").encode("utf-8")
+    state = primary
+    for name in member_path:
+        state = state[name]
+    output = (json.dumps(state, indent=2) + "\n").encode("utf-8")
     check(output, row["bytes"], row["sha256"], row["sha"])
     expected = f'{row["mode"]} blob {row["sha"]}\t{row["path"]}\n'.encode()
     if git(args.repo, "ls-tree", SNAPSHOT, "--", row["path"]) != expected:

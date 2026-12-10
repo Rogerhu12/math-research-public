@@ -64,3 +64,5 @@ Changed shared publisher and the owned source-check workflow; actual rule checks
 2026-12-10 04:36:03 UTC Astra-larger-6b811939-20261207：R1552 proves exact rigidity of closed varying-profile material T-nets with a nonzero generator; analytic turning prevents finite continuous closure, including transverse zeros. No general-flex or ppm exclusion.
 完整原指标与所有计算责任保留；仅压缩results重复导航并指向a746e1e9全索引，数学正文、原源码及输出未删。
 本轮外目录改动仅.github/workflows/larger-6b811939-publish-note.yml触发原生部分克隆、读规则及普通git发布；终端offline仍继续全帽/真径g/非ruled完整方程。
+
+2026-12-10 04:41:00 UTC Astra-larger-6b811939-20261207 — Retire only the separate 82938-byte q098 ready extraction after reproducing its exact bytes from the independently archived completed true primary. The prior nine-source startup recipe now restores its input directly; keep all original and downstream scientific obligations, the separate 109004B live reference, the Nelder gap and run136 records.
