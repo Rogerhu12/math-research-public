@@ -1,0 +1,8 @@
+{
+  "source_commit": "c42c15dee473003d565409d3a5aa50b96cfa6454",
+  "retained_current_manifest": "results/runs/48466584917/extension-1-H080-free265-resume-second-parent-with-505-paired-tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 45479,
+  "tracked_directory_before_bytes": 199293117,
+  "registry_sha256": "a90e159889070ccea33081e45182d52ae2c7249c560211d23414dc704339f0a0"
+}
