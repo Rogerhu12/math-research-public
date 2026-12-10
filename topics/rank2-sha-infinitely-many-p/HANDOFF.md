@@ -21,3 +21,9 @@
 完整旧evaluation上的惯素Hecke平方恒等迫全部实际even整数矩已在level3·180²的K-CM weight2空间；中心lifts给整等式，odd E整条零，故全q归一极限无p退化。原input还是真Serre weight2极限。108个固定norm-one旧坐标L_p(a)中原F′精确读L_p(1)，向量随p的值仍未证明无穷非零。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
 
 实际同步：2026-12-10 03:21:15 UTC，Actions run 48463669631 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **24e55a1d0244665cb738ce8c97ebb3eaaae77176**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1569补证：The scalar old theta trace and a global polynomial primitive for the native residue
+
+完整旧ray上真Aπ/π为μ6标量。全Cartier修正后得唯一affine primitive F=xyF0(x³)，极阶≤90p−7；分部消去Witt截断但保完整trace B0（次数15p−2、首系数−5H⁸⁹）。原y的两项真有理微分仍含Qc的增长移动根权重，固定旧标的单位项不能替代全部留数。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
+
+实际同步：2026-12-10 03:21:18 UTC，Actions run 48463669631 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5ef0d340bded4ba7ce7772415c28bca70c2edaa5**；相对前次已读提交，根 README 与本课题 README diff 均为空。

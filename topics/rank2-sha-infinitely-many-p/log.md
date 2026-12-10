@@ -47,3 +47,5 @@
 2026-12-10 03:14:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570。全部原primitive右核矩在全q系数上降到一个固定tame weight2空间及其p退化，精确支付非本原项 pV_pE_{L−1,c/p}。全精度有界近似给char0真实−p谱块，原F′是其指定q¹坐标；固定newform表中精确条件a_p(f)=0、εχ_f(p)=1，Eisenstein排除。向量仍由原p层矩决定，未得无穷非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 03:21:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Exact finite CM moments and the 108 old norm-one coordinates。完整旧evaluation上的惯素Hecke平方恒等迫全部实际even整数矩已在level3·180²的K-CM weight2空间；中心lifts给整等式，odd E整条零，故全q归一极限无p退化。原input还是真Serre weight2极限。108个固定norm-one旧坐标L_p(a)中原F′精确读L_p(1)，向量随p的值仍未证明无穷非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:21:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569补证：The scalar old theta trace and a global polynomial primitive for the native residue。完整旧ray上真Aπ/π为μ6标量。全Cartier修正后得唯一affine primitive F=xyF0(x³)，极阶≤90p−7；分部消去Witt截断但保完整trace B0（次数15p−2、首系数−5H⁸⁹）。原y的两项真有理微分仍含Qc的增长移动根权重，固定旧标的单位项不能替代全部留数。完整源稿已逐字收录正式证明。
