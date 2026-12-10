@@ -39,7 +39,7 @@ def main():
         check(name, 'mjs', ['--check'])
     for name in ['H150_two_tangencies_error_transfer', 'pressure_needs_opposed_normals',
                  'isometric_scaling_direction', 'zero_ray_signs', 'free_phase_edge_slopes',
-                 'reverse_AB_reference']:
+                 'reverse_AB_reference', 'H060_initial_amplitude_reactions']:
         check(name)
     phase = check('phase_steps_same_space')
     thickness = check('phase_thickness_envelope')
