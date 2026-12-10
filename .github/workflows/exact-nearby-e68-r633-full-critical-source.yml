@@ -1,0 +1,92 @@
+name: Test the complete original scalar source on the shared gauge element
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-full-critical-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the original data and the two completed moment measurements
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/science" "$RUNNER_TEMP/critical/input"
+          cp -a "$PHYS/." "$RUNNER_TEMP/science/"
+          cd "$RUNNER_TEMP/critical/input"
+          while read -r id digest; do
+            mkdir -p "$id"
+            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$id.zip"
+            echo "$digest  $id.zip" | sha256sum -c -
+            case "$id" in
+              16212781065) unzip -qo "$id.zip" '*rows.bin' -d "$id" ;;
+              *) unzip -qo "$id.zip" -d "$id" ;;
+            esac
+            rm "$id.zip"
+          done <<'ARCHIVES'
+          16364050613 0a85038a3d817d9c5b1822c83dd436fc62004a99a532e61c8eeb9ab9d63f6205
+          16225684784 07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+          16354288415 f0191a9dd5a949d835ea4470eb582719fe85647abe4f967434c152ff101da742
+          16212781065 83d4cc596b97e52d71a8a7bd3af39e1a5fd9e1bd2b25ace5933488f2ebd5a987
+          ARCHIVES
+      - name: Enclose the whole original low field and return the actual two high fields
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/science"
+          test "$(git hash-object "$src/r633_full_critical_source.py")" = af7c7248efec241ab86e9c883312e46fd9067e99
+          test "$(git hash-object "$src/r633_positive_kernel_radial_moments.py")" = 90dcbce6bda85954f75e7f13ebfb51d0ebca7cca
+          python -m py_compile "$src/r633_full_critical_source.py" "$src/r633_positive_kernel_radial_moments.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/critical"
+          python -u "$src/r633_full_critical_source.py" input report
+          sha256sum report/*.json
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl report/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-original-critical-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/critical/report
+          if-no-files-found: warn
+          retention-days: 7

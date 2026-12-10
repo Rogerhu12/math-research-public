@@ -1,0 +1,128 @@
+name: Contract the actual Gauss source on the four subtracted material fields
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_source_on_subtracted_material_fields.py'
+      - '.github/workflows/exact-nearby-e68-r633-source-on-subtracted-fields.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  GH_TOKEN: ${{ github.token }}
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      REFERENCE_RUN: '48439114716'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r623_verified_cap_synthesis.cpp
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify the two rule texts
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the four complete field and source definitions
+        run: |
+          set -euo pipefail
+          test "$(git hash-object "$PHYS/r628_complete_original_source_tests.py")" = 477120e29a40909fc3c00bb3be7e6cbacbfdbf6b
+          test "$(git hash-object "$PHYS/r633_distributed_original_source_actions.py")" = 99df259cd36971b421ac6d034be453a45dede500
+          test "$(git hash-object "$PHYS/r633_signed_q_reference_primitives.py")" = 4c5de148f48763cffcdd61fc6717904dfbf2365e
+          test "$(git hash-object "$PHYS/r633_source_on_subtracted_material_fields.py")" = 3131478796ef450d0b5603d47d686a6eca2ca602
+          python -m py_compile "$PHYS/r633_source_on_subtracted_material_fields.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Fetch the four complete transposed fields and their signed input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/observations"
+          mkdir -p "$base"/{north,south,reference,source,rank,trial}
+          gh run download "$REFERENCE_RUN" --repo "$GITHUB_REPOSITORY" -n "distributed-adjoint-responses-$REFERENCE_RUN" -D "$base/reference"
+          for side in south north; do
+            gh run download "$REFERENCE_RUN" --repo "$GITHUB_REPOSITORY" -n "distributed-adjoint-bk-interiors-$side-$REFERENCE_RUN" -D "$base/$side"
+          done
+          open_single() {
+            local id="$1" sum="$2" out="$3"
+            if gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$out" && echo "$sum  $out" | sha256sum -c -; then
+              return
+            fi
+            if [[ ! -s "$RUNNER_TEMP/original-source.zip" ]]; then
+              gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16291076064/zip" > "$RUNNER_TEMP/original-source.zip"
+              echo "06c459149c6c55926cf9c3a170c997848488cd27c30b7e359184e69623872873  $RUNNER_TEMP/original-source.zip" | sha256sum -c -
+            fi
+            unzip -p "$RUNNER_TEMP/original-source.zip" "$id.zip" > "$out"
+            echo "$sum  $out" | sha256sum -c -
+          }
+          open_single 16281137145 809db9d2b67ce3de9a0daf03b0eb4d0fde4500c9fee9b503b080d358386d274e "$RUNNER_TEMP/signed.zip"
+          open_single 16273054614 572207faeb598f885c81605b2b561a9a33688a263e7cd4829d91eec2adbd4a90 "$RUNNER_TEMP/original-trial.zip"
+          unzip -q "$RUNNER_TEMP/signed.zip" -d "$base/source"
+          unzip -j "$RUNNER_TEMP/original-trial.zip" '*selected-cells.tar.gz' -d "$base/trial"
+          unzip -j "$RUNNER_TEMP/original-trial.zip" '*retained-cell-squares.npz' -d "$base/rank"
+      - name: Recover the exact two original P6 fields and their bubbles
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/observations"
+          mkdir -p "$base/waves"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16222497343/zip" > "$base/parent.zip"
+          echo "3e2adb1fb6dc9ab217b124b7f764e81cc9553de374a592db2ed7d3529b620183  $base/parent.zip" | sha256sum -c -
+          cd "$base"
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import shutil,tarfile
+          with ZipFile('parent.zip') as archive:
+              m,=[v for v in archive.infolist() if Path(v.filename).name=='lower.zip']
+              with archive.open(m) as src,open('lower.zip','wb') as dst:shutil.copyfileobj(src,dst)
+          Path('parent.zip').unlink()
+          with ZipFile('lower.zip') as archive:
+              m,=[v for v in archive.infolist() if Path(v.filename).name=='lower.tar']
+              with archive.open(m) as f,tarfile.open(fileobj=f,mode='r|*') as tar:
+                  for entry in tar:
+                      p=Path(entry.name)
+                      if entry.isfile() and len(p.parts)>1 and p.parts[0] in ('trace','interior') and p.name in ('values.npy','summary.json','interiors.npy'):
+                          tar.extract(entry,'waves',filter='data')
+          Path('lower.zip').unlink()
+          PY
+      - name: Apply the complete original source to the four subtracted fields
+        run: |
+          set -euo pipefail
+          python -u "$PHYS/r633_source_on_subtracted_material_fields.py" "$RUNNER_TEMP/observations" "$RUNNER_TEMP/out"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$RUNNER_TEMP/out/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-source-on-four-subtracted-fields-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          if-no-files-found: error
+          retention-days: 7

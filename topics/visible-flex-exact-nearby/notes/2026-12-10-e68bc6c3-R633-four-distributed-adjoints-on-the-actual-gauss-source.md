@@ -169,3 +169,19 @@ Any literal combination of the two zero gauge functionals may be added to the re
 The reference polar rows are exactly those of `material_terminal_design.py::half`: the original coefficients .225620999 and .143429934 times \(3j m_j\), with reference mean zero. These are the same rows assembled by the two original native material-action readers. All differences from the true full caps, including their means, lie in \(\Delta\). The remaining \(\Delta(Vu,\Pi_6z_h)\) is charged by the previously measured complete mixed defect. The term \(A(g,Z)\) has no cap trace; the north homothety contribution is retained in the physical-coordinate term.
 
 The new readers measure the two complete native \(q\) actions on all 4119 elements and all 355 angular modes, preserving the seven original moments, native coefficient errors, the continuous radial complement, both endpoint rows and both physical coordinates. They reuse all eight saved four-adjoint packets. Six signed directions and every accepted literal test give closed strips for \(d^{\mathsf T}t\). For each literal test, its five source intervals are first hulled over the whole parameter interval; only then are tests with the same direction intersected. The original observation and mixed-error boxes are also hulled. The exact six-variable polytope bound on that one uniform section is the valid whole-parameter candidate. Five separate control sections are retained as diagnostics. The original whole-source bound remains in force until the new actual result improves it.
+
+
+### Correlating the source before the four material tests
+
+Keep the same physical state and put \(R=r[V]\), \(s=t+r[Q]\). Since \(Y=V+QC\), the original identity \(\nu=r[Y]+k+C^{\mathsf T}t\) becomes
+\[
+ \nu=R+k+C^{\mathsf T}s.
+\]
+For the same literal test \(g=Qd-Vu\), the preceding equation becomes
+\[
+ d^{\mathsf T}s=R^{\mathsf T}u+P_{\rm phys}(p_z)[g]
+       +B_{709}(g,\Pi_6z_h)+A(g,Z)-\Delta(Vu,\Pi_6z_h).
+\]
+These formulas combine evaluations of the same scalar source before taking radii. They do not set the two signed errors to zero. The original four adjoint reference fields and the two original material waves define \(V\) coefficient by coefficient on every unchanged P6 element. The new source reader applies the original complete source quadrature to these four literal differences, keeping all 512 signed cells, 3607 complementary elements, both source radii, true endpoints and the calibrated pulse. The two gauge entries pair with the original zero gauge right-hand side. Physical coordinates remain in the displayed equation.
+
+Formation of \(Y-QC\) is performed in extended precision. The rounding of both products and subtractions is enclosed in each original P6 value and derivative shape and summed in the original physical principal weight. Its dual charge uses the complete scalar source ceiling \(7.082200\,10^{-14}\). This charge is separate from the original signed quadrature error and pulse price. The new reference packets, true source return and whole-parameter strips are still required for an actual improved posterior; the old valid whole-source bounds remain in force.

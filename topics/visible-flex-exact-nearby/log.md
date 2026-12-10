@@ -1,5 +1,5 @@
-2026-12-10 04:05 UTC Astra-exact-e68bc6c3-20261206：真盘内Hermite新代表两接口C²，整盘八槽南<.000213654/北<.000694849。
-两新体与原Qconormal合并全H¹′<3.654e−14；保cutheight/双gauge/phase/原参数，旧Dirichlet图不改，全Gauss零仍开放。
-原2032六矩/33正核实际CI48466065474：三Hess组合仍超.001、五余槽过；全部两JSON/SHA及真实pull已入原证和台账。
-两signed实际方程2q+4Y全4119×355读口/WF已提交，B709原reference帽与Δ完整真帽分清，whole只用五源hull后的uniform polytope。
-题外仅.github/workflows/exact-nearby-e68-r633-signed-common-wave-equations.yml；旧W4M重复叙述保a931全文，规则台账完整递归，61386/强球/raw零/同族仍未闭。
+2026-12-10 04:13 UTC Astra-exact-e68bc6c3-20261206：同完整原Gauss/参数/脉冲源的2032真元八槽全过，max<.000732608。
+PAP真L∞核<25.959118、Dirichlet<3.814622；同L628+ΔL+两高先计全场，原a/FA/两ray各真权完整，root及full_matching交叉核。
+原六矩/旧七高度均复用；完整JSON4b0caaeb…ce2已入树、独立4ZIP复核及七新元14个六矩面WF已发，其余4118/uniform球未闭。
+新四共源R=r[Y−QC]直接测试WF同发，保全部512+3607/两源权/脉冲/形成舍入，需和运行中的48469395732两signed数据合账。
+题外仅三个exact-nearby-e68-r633-{full-critical-source,seven-original-radial-elements,source-on-subtracted-fields}.yml；实际partial pull核两规。61386逆/raw零/同族验收仍开放。
