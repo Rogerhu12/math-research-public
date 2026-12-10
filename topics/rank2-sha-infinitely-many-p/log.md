@@ -259,3 +259,5 @@
 2026-12-10 09:36:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585。普通原一导在次数N内的二差测试只有一个循环增益，恰D+v_p(D!)位，D=⌊N/(p−1)⌋。给出达到上界的乘法差分多项式，配原参考互补阶严格消周期，无逐项参考分母；短窗另得无Euler的固定二项权。局部总指数主项N log N/2，仍是不同局部行。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 09:36:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 09:46:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：Isolating one prime in the actual Robert derivative by two norms。以λ的tame范数及D_n范数去掉两旧p行，精度n−d时κλ完全等于指定λ₀单行。加入第二Robert类保同一系数，所需分离行数仍依全严格群。完整源稿已逐字收录正式证明。
