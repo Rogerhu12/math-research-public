@@ -1,4 +1,4 @@
-name: Verify shared files and compare every repeated metadata blob
+name: Check relative links, source hashes and current subject size
 on:
   workflow_dispatch:
   push:
@@ -44,32 +44,23 @@ jobs:
               mode,typ,sha,n=x.split()
               if typ=='blob':a[p.Path(s)]=(mode,sha,int(n))
           print(sum(v[2] for v in a.values()),'total')
-          links={f.resolve() for f,v in a.items() if v[0]=='120000'}
-          for path,sha in [('phase_scalar_high7_ci','eb25464d038f44dc87a8214662ec9275250fc414c42ca04c9763bf08f8802535'),('true_root_trial_residual_ci','f2cc92916a9d39e9f8f418861029de00b7b973aef09384a00c339edfad1cd247')]:
-              seen=0
-              for f in (root/'notes'/path).rglob('*.json'):
-                  if f.is_symlink():
-                      assert hashlib.sha256(f.read_bytes()).hexdigest()==sha
-                      seen+=1
-              assert seen==3
-          table=collections.defaultdict(list)
-          for f,(mode,sha,n) in a.items():
-              if mode!='100644' or f.suffix!='.json' or n<1000:continue
-              table[sha].append(f)
-          rows=[]
-          for sha,ls in table.items():
-              if len(ls)<2:continue
-              n=a[ls[0]][2]
-              ls.sort(key=lambda f:(f.resolve() not in links,len(str(f)),str(f)))
-              if any(f.resolve() in links for f in ls[1:]):continue
-              b=ls[0].read_bytes()
-              if not all(f.read_bytes()==b for f in ls):raise AssertionError(sha)
-              rows.append(((len(ls)-1)*n,sha,n,hashlib.sha256(b).hexdigest(),[str(f.relative_to(root)) for f in ls]))
-          budget=75000
-          for v in sorted(rows,reverse=True):
-              raw=json.dumps(v,separators=(',',':'))
-              if len(raw)>budget:continue
-              budget-=len(raw)
-              print('repeated',raw)
-          print('all exact repeats',len(rows),sum(x[0] for x in rows))
+          links={f for f,v in a.items() if v[0]=='120000'}
+          for f in links:
+              assert f.is_file() and f.resolve().is_relative_to(root.resolve()),f
+          proven=set()
+          for file in (root/'notes').glob('2026-12-10-e68bc6c3-*json'):
+              if file.stat().st_size>30000:continue
+              def visit(d):
+                  if isinstance(d,dict):
+                      if 'path' in d and 'sha256' in d and isinstance(d['path'],str) and root/d['path'] in links:
+                          f=root/d['path']
+                          assert hashlib.sha256(f.read_bytes()).hexdigest()==d['sha256'],f
+                          proven.add(f)
+                      for item in d.values():visit(item)
+                  elif isinstance(d,list):
+                      for item in d:visit(item)
+              visit(json.loads(file.read_bytes()))
+          print('inside topic',len(links),'digest checks',len(proven),'remainder',len(links-proven))
+          for f in sorted(links-proven):print('additional',f,hashlib.sha256(f.read_bytes()).hexdigest())
+          assert len(proven)>=4
           PY

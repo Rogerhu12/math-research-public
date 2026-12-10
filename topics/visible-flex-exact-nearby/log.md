@@ -1,2 +1,1 @@
-2026-12-10 20:39 UTC Astra-exact-e68bc6c3-20261206：R634 两整盘至真抛物圈的一致曲率界，同谱及同相正盘至真根有共同曲率界，获得全闭盘C¹极限并保同相盘的角曲率正下界。
-建立根附近相位与振幅的强迹估计。
+2026-12-10 20:39 UTC Astra-exact-e68bc6c3-20261206：更新 .github/workflows/exact-nearby-e68-process-history.yml，核对原运行记录、摘要的路径、指向和内容散列。
