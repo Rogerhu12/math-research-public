@@ -7,14 +7,17 @@ def Q(a,b=1):return arb(a)/b
 def inside(x):return float(x.mid())
 def U(x):return float(x.upper())+2e-13*(1+abs(float(x.upper())))
 def E(x):return U(x.rad())+1e-14*(1+abs(inside(x)))
+def pw(x,n):
+    if n==0:return 1+0*x
+    y=pw(x,n//2);return y*y*x if n%2 else y*y
 def val(x,seg,d=None):
     s=x.sin();c=x.cos();q=(arb.pi()/2-Q(41,200)-x)/Q(1,25)
     if seg==2:f=1+0*x
     else:
-        I=s**110*sum(math.comb(54+j,j)*c**(2*j) for j in range(5))
-        f=I if seg==0 else 1+(I-1)*q**4*(35-84*q+70*q*q-20*q**3)
+        I=pw(s,110)*sum(math.comb(54+j,j)*pw(c,2*j) for j in range(5))
+        f=I if seg==0 else 1+(I-1)*pw(q,4)*(35-84*q+70*q*q-20*q*q*q)
     if d is None:return [f*(s-c)]
-    R=Q(63,200)+d*f;gal=(1+(R/2)**2).sqrt();p=R/(2*gal);q=1/gal
+    R=Q(63,200)+d*f;gal=(1+R*R/4).sqrt();p=R/(2*gal);q=1/gal
     return [gal,R*s,R*c,-p*s,p*c,q]
 def initialize(N,cfg):
     t=arb.pi()/2;knots=[arb(0)];segments=[]
@@ -27,6 +30,7 @@ def initialize(N,cfg):
         integrals=[h*(l+4*m+r)/6+arb(0,U(abs(coeff(v,4))*h**5/120)) for l,m,r,v in zip(left[:n],mid[:n],right[:n],jet[:n])]
         return integrals,jet,left,right
     d=Q(1769,2000)/sum(quad(i)[0][0] for i in range(len(segments)))
+    assert d>3.63 and d<3.64,d
     meta=[];Qx=[arb(0)];Ax=[arb(0)];By=[arb(0)];W1=W2=0.
     for i,j in enumerate(segments):
         inc,jet,left,right=quad(i,d);g=jet[0];AA=jet[3:6]

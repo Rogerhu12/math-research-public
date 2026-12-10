@@ -328,3 +328,5 @@ B: Enclose the true swept constant-negative collar, its transverse parabolic exi
 deb0253f和参数已入，接原41fc2771三加层，512×48与1024×64；实价只沿同一c515，末两格全留，仓20等空槽接workflow。
 
 B: Both bounded characteristic profiles reached their own parabolic circle. New directed unit-asymptotic midpoint transport will independently enclose the actual rolling centers and all cap-generation directions of the constant/transverse ring.
+
+B: At the first angular endpoint the generic real-series exponent made an indeterminate denominator before any transport. Use exact nonnegative integer polynomial products in that certified initialization; no terminal result was emitted.
