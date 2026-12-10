@@ -10,7 +10,7 @@ class FinalPair:
     def __init__(self,root,field):
         self.d=Disk(root);f,=root.rglob('actual-local-world-fields-on-the-registered-cap-pair.npz');old=np.load(f);self.dc=old['coeff'];self.loc=old['centers'];self.width=old['radii'];self.M=old['polar']
         z=np.load(field);self.c=z['coefficients'];self.centers=z['centers'];self.m=int(z['m']);self.D=float(z['D0_upper'])
-    def jets(self,y,u):
+    def jets(self,y,u,positions=False):
         d=self.d
         if np.max(y)>.999:
             y=np.asarray(y,dtype=np.longdouble);u=np.asarray(u,dtype=np.longdouble)
@@ -19,7 +19,9 @@ class FinalPair:
         Ji=np.stack((J[:,[1,0],1]*[1,-1],J[:,[1,0],0]*[-1,1]),axis=1)/det[:,None,None]
         T=Ji@v[:,:,1:3];dd=v[:,:,3:6]-np.stack((xx,xy,yy),axis=1)@T;K=np.stack((dd[:,:,[0,1]],dd[:,:,[1,2]]),axis=2)
         H=np.einsum('nai,tnijk,nbj->tnabk',Ji,K,Ji,optimize=True)
-        return np.asarray(T,float),np.asarray(H,float)
+        pair=(np.asarray(T,float),np.asarray(H,float))
+        if positions:return (np.asarray(v[:,:,0],float),)+pair
+        return pair
     def corner(self):
         d=self.d;p=d.p;u=np.array([0.,np.pi/2]);z=np.exp(1j*u)+np.exp(1j*np.outer(u,p.w.k))@p.w.H[-1,0]
         T=2*np.stack((np.column_stack((z.real*p.scale[0],z.imag*p.scale[1],np.zeros(2))),(np.eye(2)+self.M.sum(axis=0)).T@d.poleT))

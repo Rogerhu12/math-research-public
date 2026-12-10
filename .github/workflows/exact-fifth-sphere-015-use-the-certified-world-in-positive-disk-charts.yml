@@ -1,4 +1,4 @@
-name: Preserve the true small polar radius in the original full Cartesian derivative check
+name: Correct intermediate physical phases with one fixed initial metric
 on:
   push:
     paths:
@@ -33,6 +33,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_cover_the_entire_registered_material_disk_with_two_independent_physical_spline_fields_against_both_finite_gram_pencils.py
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_full_step_hotspots_and_use_the_distributed_free_initial_tensor_derivative_on_the_attained_global_cap_pair.py
             /topics/visible-flex-new-mechanism/scripts/r940_measure_the_actual_two_second_forms_and_move_a_whole_cartesian_material_disk_on_the_selected_cap_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_two_attained_worlds_along_the_true_waist_homotopy_and_correct_the_interior_phases_in_one_fixed_material_metric.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -74,12 +75,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16362030489/zip" > selected.zip
           echo "f54523bc29ba2e5f4ba1aa6fcb4d9f72946ccfe70f1ab52829bed98d4eae4cba  selected.zip" | sha256sum --check
           python -m zipfile -e selected.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16363116528/zip" > registered.zip
+          echo "ecd489f50b857695bc5ed9267afcf30b39f26a85536cf5962a16d8a8b8b62aad  registered.zip" | sha256sum --check
+          python -m zipfile -e registered.zip finite
       - run: |
-          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_measure_the_actual_two_second_forms_and_move_a_whole_cartesian_material_disk_on_the_selected_cap_pair.py
-          python topics/visible-flex-new-mechanism/scripts/r940_measure_the_actual_two_second_forms_and_move_a_whole_cartesian_material_disk_on_the_selected_cap_pair.py finite responses
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_join_the_two_attained_worlds_along_the_true_waist_homotopy_and_correct_the_interior_phases_in_one_fixed_material_metric.py
+          python topics/visible-flex-new-mechanism/scripts/r940_join_the_two_attained_worlds_along_the_true_waist_homotopy_and_correct_the_interior_phases_in_one_fixed_material_metric.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-cartesian-material-and-curvature-rank-${{ github.run_id }}
+          name: actual-fixed-initial-metric-short-movie-${{ github.run_id }}
           path: responses/
           retention-days: 30
