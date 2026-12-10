@@ -1,0 +1,8 @@
+{
+  "source_commit": "9c585194e263e4795f1f7f7432c61b1e61e1cae1",
+  "retained_current_manifest": "results/runs/48562492346/extension-1-H060-free80-F51-continue-the-original-4436-tile-material-pair/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2965,
+  "tracked_directory_before_bytes": 198561439,
+  "registry_sha256": "a3b0b2c499fffb88dd92a46e0f35d7fbb16c177f06be92f74330b77529ca5995"
+}
