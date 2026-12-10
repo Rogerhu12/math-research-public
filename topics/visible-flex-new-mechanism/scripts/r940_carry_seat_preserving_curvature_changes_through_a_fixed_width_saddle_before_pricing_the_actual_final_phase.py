@@ -8,8 +8,9 @@ from scipy.integrate import solve_ivp
 from r940_spend_a_thin_negative_shoulder_on_true_curvature_oscillations_outside_the_protected_swept_seat import Waists,diff,price,dot
 
 def seed(n,nu,par,cfg):
-    W=Waists(32768);a=W.a[:-1];w=np.asarray(par['weights']);g,f,h,j=np.einsum('i,ijn->jn',w,W.bank)
-    dr=f+j;scale=par['amplitude']*min(.75/np.max(abs(dr)/W.rho),np.min(np.where(dr<0,(W.rho-.3005)/np.maximum(1e-40,-dr),1e30)))
+    W=Waists(max(32768,n));a=W.a[:-1];w=np.asarray(par['weights']);g,f,h,j=np.einsum('i,ijn->jn',w,W.bank)
+    dr=f+j;step=max(32768,n)//32768;dr0=dr[::step];r0=W.rho[::step]
+    scale=par['amplitude']*min(.75/np.max(abs(dr0)/r0),np.min(np.where(dr0<0,(r0-.3005)/np.maximum(1e-40,-dr0),1e30)))
     g,f,h,dr=[z[:-1]*scale for z in [g,f,h,dr]];rad=W.rho[:-1]+dr;period=W.ds[-1]
     ix=np.arange(n)*(len(rad)//n);assert len(rad)%n==0
     u=a[ix];sp=rad[ix];T=np.c_[-np.sin(u),np.cos(u),0*u];N=np.c_[np.cos(u),np.sin(u),0*u];V=T*0;V[:,2]=1
@@ -38,9 +39,9 @@ def rhs(v,Z,J,j,K):
     rho,p,a,q=Z[:,:4].T;T,V,N=np.split(Z[:,7:],3,axis=1);ra,pa=diff(Z[:,:2]).T;b=j/J;H=p*p+K*rho*rho
     return np.column_stack([-pa/a+b*rho*(1-H),K*ra/a-b*p*(1+H),b*a*H,-p/J,V-p[:,None]*T,
           (p*b)[:,None]*V,-(p*b)[:,None]*T-(K*rho)[:,None]*N,(K*rho)[:,None]*V])
-def run(n,nu,par,cfg,phases=None):
+def run(n,nu,par,cfg,phases=None,seed_builder=seed):
     h0=cfg['pedestal'];d=cfg['d'];tail=cfg['taper']/nu;tol=cfg['r'];HH=cfg['H']
-    sp,X,T,V,N,sraw,P,meta=seed(n,nu,par,cfg);Z=np.column_stack([sp,sp*0,sp*0+1,sp*0,X,T,V,N]);peak=[0.,0.,0.,1e5]
+    sp,X,T,V,N,sraw,P,meta=seed_builder(n,nu,par,cfg);Z=np.column_stack([sp,sp*0,sp*0+1,sp*0,X,T,V,N]);peak=[0.,0.,0.,1e5]
     if min(sp)<.08:return [],[]
     def jtrue(v):return np.cosh(d*v),d*np.sinh(d*v)
     def note(Z,v,J,j,K,banks):
