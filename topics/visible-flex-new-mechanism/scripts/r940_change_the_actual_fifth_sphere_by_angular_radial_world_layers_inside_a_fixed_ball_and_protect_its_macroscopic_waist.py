@@ -393,6 +393,15 @@ def main(root,aux,out):
     record['final_ray_test'],_=test_rays(V,None);save()
     if 'initial_waist_speed_upper' in h:
         record['conditional_reach_point_cloud']=(f['conditional_reach_point_cloud'] if not np.any(c[0]) and 'conditional_reach_point_cloud' in f else reach_route_cloud(V,h['initial_waist_speed_upper']));save()
+    from r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter import fixed_waist_phase_tests
+    record['protected_height_top']=field.H1
+    inherited=dict(f,anchor_points=anchors.points.tolist(),spatial_normalization_radius=anchors.R)
+    try:
+        record['directed_waist_phase_paths']=fixed_waist_phase_tests(root,aux,rim,h,inherited,record)
+        print('DIRECTIONALLY EXCLUDED WAIST PHASE CELLS FOR EACH ACTUAL INITIAL WORLD',[(x['initial'],x['orientation'],x.get('excluded_cells'),x.get('total_cells')) for x in record['directed_waist_phase_paths']['data']],flush=True)
+    except (ArithmeticError,ValueError) as exc:
+        record['directed_waist_phase_paths']={'unresolved':str(exc)}
+    save()
     print('INDEPENDENT ACTUAL BALL RADIUS AND COMPLETE METRIC',len(record['steps']),end['gram'],end['focus'],end['contact'],end['network_peak'],end['energy_peak'],flush=True)
 
 if __name__=='__main__':main(*(Path(v) for v in sys.argv[1:4]))
