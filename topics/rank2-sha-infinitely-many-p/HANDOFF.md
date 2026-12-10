@@ -49,3 +49,9 @@
 有界紧测度的多项式微分湮灭关系会迫有限support，故原序列无P-recursive关系。任一固定步长、移位、次数的连续Casoratian在所有充分大整数起点非零；起点尚未对形状给统一界。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
 
 实际同步：2026-12-10 00:23:04 UTC，Actions run 48439192553 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **cdf9286d5fb9f187392f11c24c77410fbcd0ee36**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1564补证：Absolute usual Selmer comparison for both curves in the complete thirteen-translation test
+
+真Q13先降K再降Q；Yang真split 37/13环带与全部旧因子、Kp原生成元、rankzero E1参照及k=2p^j逐项给所有充分大惯p上ordΓℒB=2ordXM_B。任一13原端点非零即固定两条rank≥2曲线之一通常主部有限；无穷p非零仍待证。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
+
+实际同步：2026-12-10 00:23:07 UTC，Actions run 48439192553 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **d72c0146c89a97546b57854841e5408b2e3fdbf8**；相对前次已读提交，根 README 与本课题 README diff 均为空。

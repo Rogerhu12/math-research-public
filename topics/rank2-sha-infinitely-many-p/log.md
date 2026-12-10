@@ -385,3 +385,5 @@
 2026-12-10 00:23:00 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Infinite support and infinite Hankel rank for the original rational ratios。真有理theta比值的任一native列不能为有限指数和：相同曲率的磁平移分开不可公度格，整CM旋转再由split有限theta群逐壳分离，迫原C成为B倍数而矛盾。给真实测度有限层support下界，未把无限support误当一导非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 00:23:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：Consecutive nonzero original minors with polynomial weights。有界紧测度的多项式微分湮灭关系会迫有限support，故原序列无P-recursive关系。任一固定步长、移位、次数的连续Casoratian在所有充分大整数起点非零；起点尚未对形状给统一界。完整源稿已逐字收录正式证明。
+
+2026-12-10 00:23:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564补证：Absolute usual Selmer comparison for both curves in the complete thirteen-translation test。真Q13先降K再降Q；Yang真split 37/13环带与全部旧因子、Kp原生成元、rankzero E1参照及k=2p^j逐项给所有充分大惯p上ordΓℒB=2ordXM_B。任一13原端点非零即固定两条rank≥2曲线之一通常主部有限；无穷p非零仍待证。完整源稿已逐字收录正式证明。
