@@ -1,0 +1,21 @@
+name: Three fixed Eisenstein cube classes at split primes
+on:
+  push:
+    branches: [research/astra-serre-20261210-eisenstein-three-cubic-fibers]
+permissions:
+  contents: read
+jobs:
+  fibers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the split fibers and record their digest
+        shell: bash
+        run: |
+          set -euo pipefail
+          g++ -std=c++17 -O2 -Wall -Wextra -pedantic topics/serre-uniformity/scripts/eisenstein_three_fixed_cubic_fibers.cpp -o "$RUNNER_TEMP/fibers"
+          "$RUNNER_TEMP/fibers" > "$RUNNER_TEMP/fibers.txt"
+          sha256sum "$RUNNER_TEMP/fibers.txt"
+          awk 'NR == 1 || $3 == 0 || $4 == 0 {print}' "$RUNNER_TEMP/fibers.txt"
+          awk 'NR>1 {n[$2]++; if ($3+$4==0) both[$2]++; if ($3==0) plus[$2]++; if ($4==0) minus[$2]++} END {for(x in n) print "x",x,"primes",n[x],"empty",both[x]+0,"N-square empty",plus[x]+0,"N-nonsquare empty",minus[x]+0}' "$RUNNER_TEMP/fibers.txt"
