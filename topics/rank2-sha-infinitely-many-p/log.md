@@ -475,3 +475,5 @@
 2026-12-10 14:02:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：Three fixed translates and exact tame depth。同一中环在三个固定单位平移上的最小赋值精确测出截断到半圈长度的真实一导赋值。
 
 2026-12-10 14:02:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1607补证：The full phase in fixed Kloosterman sums。固定Kloosterman和的根单位相位给原普通一导，奇频与二幂筛给任意精度。
+
+2026-12-10 14:02:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1608补证：The same fixed residue in one algebraic coordinate for every prime。原固定代数坐标上第p−1项同时检测两型水平单位；保留原两水平周期分母。
