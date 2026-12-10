@@ -457,3 +457,5 @@
 2026-12-10 13:49:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1606补证：Real old vectors and the single-place comparison。固定真实结构给两原水平微分与两行Hermite导数的逐权交叉平方。
 
 2026-12-10 13:49:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1606补证：The full ordinary Hecke depletion and the integral Mellin square。普通Serre–Tate微分的去Euler测度平方比与原Katz比分歧仅为常单位和一次群元平移。
+
+2026-12-10 13:49:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1606补证：The first Hermite ratio in either reduction type。两型首个Hermite比赋值减一等于目标水平系数赋值；比值赋值为一充分给原主部零。
