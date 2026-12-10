@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7b2039f408d20f392be8cd5556108a5c09d2dcc8
+最近读过的提交：2bd7a7642dc5bcf5b8d5871fc84cfe30dcada223
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,10 +27,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1720：One high wild point orbit represents every original Selmer class at each prescribed precision
-
-普通非异常处在任意给定精度，一个向较低野层迹零的真实点的共轭和同时代表全部原 Selmer 类。[完整证明](results/R1720-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)。
 
 ### R1721：The exact first moment of the entire relative point lattice and a double derivative test for usual finiteness
 
@@ -59,3 +55,7 @@
 ### R1727：Concentration bounds for the true first child digit in ordinary cylinders
 
 普通原测度各野层的子数字有统一集中度上界，首层原对数数字也有幂次节省。[完整证明](results/R1727-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md)。
+
+### R1728：One fixed tensor of Mordell–Weil points for a ring class Robert orbit and its integral augmentation lattice
+
+跨素数固定 Robert 点张量，算出整增广格指数及实际导数至通常限制核的精确商。[完整证明](results/R1728-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md)。
