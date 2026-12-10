@@ -187,3 +187,7 @@
 ## R1599 — two finite exact polar caps on the thick sphere
 
 [R1599](results/R1599-two-finite-parabolic-caps-on-the-thick-matched-sphere.md) realizes both complete polar caps of the R1594 sphere through finite independent isometries with disjoint signed tubes of radius $1.174$. The true initial diameter is below $11.74$; a $4.71$ outward pole stroke certifies the material threshold, and the nonumbilic positive-curvature pole forces image change in any embedded completion. The connecting annulus still needs the same metric and reach; [whole-width position fits](notes/2026-12-10-r1599-two-exact-caps-and-the-connecting-annulus.md) have final Gram errors $.6044$ and $.5891$.
+
+## R1600 — a thick finite-dihedral initial sphere and its reflection criterion
+
+[R1600](results/R1600-a-thick-dihedral-sphere-with-a-macroscopic-material-relabelling.md) fixes a closed embedded sphere with its exact induced dihedral metric, finite intrinsic isometry group, $D_0<3.28$ and reach at least $.329$. Its quarter relabelling has full Euclidean material distance at least $.664>.20243D_0$. The definiteness labels agree under the adjacent material mirror on the whole sphere. An exact continuous isometric segment from the initial world to a realization of this mirror would give a noncongruent image and the full marked motion. [The tested finite cells](notes/2026-12-10-r1600-frozen-dihedral-metric-and-reflection-cell-budgets.md) miss the complete Gram tolerance.
