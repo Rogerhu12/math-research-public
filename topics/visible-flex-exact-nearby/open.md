@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[同谱相位的极区径向控制](results/R634-the-complete-rim-variations-of-the-actual-relative-spectrum-disks.md)有稠密线性像，仍须同一全源上的可达性。
+
 [两帽任意有限点](results/R634-exact-simultaneous-tensor-interpolation-on-both-true-receiving-rims.md)已可同时配全张量，但未得界面的一致相位模。
 
 [两端统一有号观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)若非正则实际同谱盘全接，须在同一体上证非正。

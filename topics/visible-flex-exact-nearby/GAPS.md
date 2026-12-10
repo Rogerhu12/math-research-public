@@ -147,3 +147,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 两真接收盘的单一有号线性观测](results/R634-one-signed-linear-boundary-test-for-both-complete-positive-receivers.md)，单一线性观测的真实上界未证，有限点插值不消该量。
 
 [R634 两真正帽任意有限点全张量同时插值](results/R634-exact-simultaneous-tensor-interpolation-on-both-true-receiving-rims.md)，紧内域收敛不保证边界方向一致；须消去两条全相位。
+
+[R634 两真同谱帽的径向控制稠密性](results/R634-the-complete-rim-variations-of-the-actual-relative-spectrum-disks.md)，径向调节改变小极段的度量，稠密性本身不保证无穷行可达或射击相位误差落在可解半径。
