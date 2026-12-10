@@ -1,4 +1,4 @@
-name: Develop actual S4 cap sections by bounded turning and exact endpoint lengths
+name: Solve physical endpoint moments and both remaining Grams on the same frozen S4 body
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,8 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_arclength_wall.py, args: '32 26 6 0', word: steeperWall}
-          - {driver: quarter_screw_arclength_wall.py, args: '40 30 7 1', word: intermediateWall}
+          - {driver: quarter_screw_same_speed_finite_movie.py, args: '24 15 4 3 1 8 0', word: speed18}
+          - {driver: quarter_screw_same_speed_finite_movie.py, args: '32 21 5 4 2 12 1', word: speed40}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -57,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('6fb30cfe393e333098be22ca47d13940dba257d0',15622),('4df659a87804726ed4e0583307e3154e84074843',10214)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('6fb30cfe393e333098be22ca47d13940dba257d0',15622),('45560f8b138c69c50a0d07fe56893fad81d39e61',9940)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -68,6 +68,29 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16386088121/zip > rolled-parent.zip
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,zipfile
+          raw=Path('rolled-parent.zip').read_bytes()
+          assert len(raw)==7466 and hashlib.sha256(raw).hexdigest()=='c8d1e5d1aa24a344fa18e95738878bf22caadc7839aab207d5e234c7d10134cb'
+          with zipfile.ZipFile('rolled-parent.zip') as z:
+              ns=[n for n in z.namelist() if Path(n).name=='initial-geometry-and-short-map.npz']
+              assert len(ns)==1
+              p=Path('frozen/short1.npz');p.parent.mkdir();p.write_bytes(z.read(ns[0]))
+              print('True original shape and material coefficients',p.stat().st_size,hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16390847695/zip > diagonal-parent.zip
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,zipfile
+          from io import BytesIO
+          raw=Path('diagonal-parent.zip').read_bytes()
+          assert len(raw)==4218 and hashlib.sha256(raw).hexdigest()=='f84ec914ddb59e00840929d3b00c06758ee199515ed4e04ea7926e373206a5c1'
+          with zipfile.ZipFile(BytesIO(raw)) as z:
+              ns=[n for n in z.namelist() if Path(n).name=='diagonal-route-initial-body.npz'];assert len(ns)==1
+              Path('frozen/bow1.npz').write_bytes(z.read(ns[0]))
+          PY
       - name: Fit the fixed initial position metric or evaluate genuine material paths and macroscopic receiver poses
         shell: bash
         env:
@@ -82,7 +105,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-arclength-finite-wall-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-same-speed-rim-moments-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
