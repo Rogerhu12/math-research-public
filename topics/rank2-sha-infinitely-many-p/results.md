@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1736（Eventual units on every wild cylinder after the full trivial tame projection）**。每个固定的充分大普通素数，完整平凡驯投影后，所有充分深野筒的两行质量及一阶行列式均为单位。[完整证明](results/R1736-eventual-units-on-every-wild-cylinder-after-the-full-trivial-tame-projection.md)。
+
 - **R1735（The full lower-field Kummer line and integral point norms between primitive layers）**。各本原层在整个低层上的 Kummer 线相同，相邻实际范数是它和低层点群的交，亏损的增长至多二。[完整证明](results/R1735-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md)。
 
 - **R1734（Simultaneous elliptic point norms on all but a prescribed set of directions）**。同一实际点同时满足指定范数的充要条件是旧点落在相应割平面，两个有理方向可分别恰需一条和 d−1 条例外。[完整证明](results/R1734-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md)。

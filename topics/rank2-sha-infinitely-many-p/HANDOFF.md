@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2958e5672e17265e000936b3585c540dc883271f
+最近读过的提交：2583c86aac95e687f2d2440c6c95b764653f286f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1729：A prescribed original class survives in many minimal fields and dies in their common unramified cyclic extension
-
-给定原类可在许多最小分裂域中保持非零，再同时消失于共同的无分歧循环扩张。[完整证明](results/R1729-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md)。
-
 ### R1730：A rational normal curve of actual split Kummer directions in one bicyclic field
 
 构造单个双循环域，其实际 Kummer 方向沿有理正规曲线分布，控制全部例外。[完整证明](results/R1730-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md)。
@@ -55,3 +51,7 @@
 ### R1735：The full lower-field Kummer line and integral point norms between primitive layers
 
 各本原层在整个低层上的 Kummer 线相同，相邻实际范数是它和低层点群的交，亏损的增长至多二。[完整证明](results/R1735-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md)。
+
+### R1736：Eventual units on every wild cylinder after the full trivial tame projection
+
+每个固定的充分大普通素数，完整平凡驯投影后，所有充分深野筒的两行质量及一阶行列式均为单位。[完整证明](results/R1736-eventual-units-on-every-wild-cylinder-after-the-full-trivial-tame-projection.md)。
