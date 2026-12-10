@@ -197,3 +197,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.467.** [Deterministic attainment at a prime where the two rational points span the local quotient](results/R57-467.md). 若辅助素数处 E[p] 全有理且两点约化张满，乘积阶的 p 赋值必为 max(0,v_p(ℓ−1)−t)，t 是通常主部全长。两条曲线可同时安排，不需事先知道 t。
 
 - **R57.468.** [Two rational norm kernels over a single cyclic field recover both original Sha torsion groups](results/R57-468.md). 任给大素因子组成的 m，单个 m 次循环域让两条曲线的范数核同源 Selmer 群分别精确等于原来的 Ш[m]。同一辅助素数还在各深度给出 R467 等式。
+
+- **R57.469.** [One common scalar in the exact quadratic identity at every completely split auxiliary prime](results/R57-469.md). 原二次矩等于同一个 p 进数乘两点局部 Weil 配对的平方，在每个深度及全部完全分解处成立。标量赋值为通常主部全长，零标量对应无限主部。
