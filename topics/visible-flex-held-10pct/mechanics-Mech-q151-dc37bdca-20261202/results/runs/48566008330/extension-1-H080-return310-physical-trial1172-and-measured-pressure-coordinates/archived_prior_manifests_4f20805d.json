@@ -1,0 +1,8 @@
+{
+  "source_commit": "c2898b4e3277d70279dcb78dd05e7765ba5f445c",
+  "retained_current_manifest": "results/runs/48566008330/extension-1-H080-return310-physical-trial1172-and-measured-pressure-coordinates/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3347,
+  "tracked_directory_before_bytes": 198395399,
+  "registry_sha256": "9e672b8fc79235a2ed5527c1299078cb6296c1a120553fe6a23305f01279912f"
+}
