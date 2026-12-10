@@ -1,0 +1,14 @@
+{
+  "name": "H080-sync657-measure-the-48-plus-13-SHELL-update-scales",
+  "script": "H080_sync657_trace_48_plus_13_inherited_shell_secants_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_sync657_trace_48_plus_13_inherited_shell_secants_4f20805d.json",
+    "--plan-sha256",
+    "d3730840a92342c5648a568ef2865766e5de5832ea795cc8939a84c019a9cdd6",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
