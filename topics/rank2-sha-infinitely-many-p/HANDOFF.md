@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7019fa3dba16943c8dba6a580cc987c0873d64e7
+最近读过的提交：feb6b11d561f16576c3a0acd74b23c8c502fb1c7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1653补证：Archimedean concentration and first exterior divisors
-
-固定普通素数有无穷层的原标记循环原像在正比例共轭处达到大值，首次外素必须全裂于野层。[完整证明](results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md)。
 
 ### R1661：All derivative content at each precision and the normalized length formula
 
@@ -93,3 +89,7 @@
 ### R1673补证：The quadratic ring class trace of the original Robert value
 
 在满标记处理分母，浅三次特征消去第二支。[完整证明](results/R1673-the-ring-class-norm-of-the-robert-class.md)。
+
+### R1664补证：The residue fields of all native logarithmic digits
+
+坏切向时每一个深层一阶对数的残域次数至少线性增长。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
