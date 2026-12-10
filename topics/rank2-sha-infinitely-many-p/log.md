@@ -417,3 +417,5 @@
 2026-12-10 13:01:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1600补证：The ordinary companion, its logarithm and its finite quotient。分裂处对调角色的原Katz赋值精确为有限商长加两倍局部点指数。
 
 2026-12-10 13:01:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1600补证：The opposite companion and the actual toric derivative。反角因子用固定三次CM形式控制，得到两型原曲线真正的环面一导。
+
+2026-12-10 13:01:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601。惯性p≡−1模360，目标与参考的真实Heegner点在同一直线上；两点比的赋值精确为目标伴随群半长。
