@@ -39,7 +39,8 @@ class RayClock:
         maxcol=float(g[:,2].max());self.th=min(1.40,float((PI/2-b).min())-.10)
         self.s0=min(.10,.045/maxcol)
         self.rho_floor=float(np.linalg.norm(S.Y-self.O,axis=1).max()+S.r0)
-        self.ranges=[float(b.min()),float(b.max()),float((S.ph0-a).min()),float((S.ph0-a).max())]
+        normal=S.curve(u)[2][0];difference=np.angle(np.exp(1j*(np.arctan2(normal[:,1],normal[:,0])-a)))
+        self.ranges=[float(b.min()),float(b.max()),float(difference.min()),float(difference.max())]
     def angles(self,s,u):
         t=s/self.L;c,cd=cutoff1(t/.84);cd/=(.84*self.L);f,fd,_=cutoff(s,.7*self.L)
         p,pp=self.az(u).T;pu,ppu=self.az(u,1).T
