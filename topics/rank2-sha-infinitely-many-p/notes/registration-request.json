@@ -1,35 +1,27 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [
-    {
-      "number": 1634,
-      "source": "notes/2026-12-10-the-gaussian-spectrum-on-each-native-congruence-class-of-the-original-hermite-indices.md",
-      "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
-      "title": "The full Gaussian spectrum in each original Hermite progression",
-      "summary": "同一固定整函数在原同余类的完整高斯谱与两类素数的真赋值相接。"
-    },
-    {
-      "number": 1641,
-      "source": "notes/2026-12-10-the-total-exterior-denominator-of-the-original-seventh-schur-masses-on-each-native-division-layer.md",
-      "result": "results/R1641-one-progression-avoiding-all-native-seventh-toda-poles.md",
-      "title": "The total exterior denominator on each original division layer",
-      "summary": "第七返回值固定极点的椭圆整除列给出原Schur质量的总外部分母及所有阶数单个子式的同时上界。"
-    }
-  ],
+  "supplements": [],
   "entries": [
     {
-      "number": 1645,
-      "source": "notes/2026-12-10-the-two-signs-of-the-whole-primary-in-the-nontorsion-mixed-minus-eleven-fields.md",
-      "result": "results/R1645-both-primary-signs-and-the-reverse-rotation.md",
-      "title": "Both full primary signs and the reverse rotation",
-      "summary": "原Selmer维四的真实混合域上，负号主部为两条有限线，正号主部同构于原群；从正号到负号的旋转非零恰当且仅当原群有限。"
+      "number": 1647,
+      "source": "notes/2026-12-10-the-unramified-step-the-common-capitulation-signs-and-the-actual-norm-indices.md",
+      "result": "results/R1647-capitulation-and-norms-in-the-unramified-layer.md",
+      "title": "Capitulation and point norm indices in the common unramified layer",
+      "summary": "原Selmer维四时所有好斜率在共同非分歧层的正负限制核有一致不变维数；点范数余维与新增秩满足精确等式，和达到p加七即给原主部有限。"
     },
     {
-      "number": 1646,
-      "source": "notes/2026-12-10-the-top-cyclic-digit-and-simultaneous-index-preservation-on-mixed-heegner-conductors.md",
-      "result": "results/R1646-the-top-digit-and-a-third-heegner-conductor.md",
-      "title": "Simultaneous index preservation and the third conductor",
-      "summary": "长轨顶位保留原指数上界；指数二时两条三阶类给出原p挠基。再加一导子可以同时取得真非挠迹和迹零簇主部零。"
+      "number": 1648,
+      "source": "notes/2026-12-10-the-fixed-elliptic-difference-extension-and-the-exact-central-spectral-density-of-the-coefficient-225-section.md",
+      "result": "results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md",
+      "title": "A fixed elliptic difference extension and the exact central spectral density",
+      "summary": "范十三差分扩张三列代数独立，原同余类临界中心谱密度为四分之七。"
+    },
+    {
+      "number": 1649,
+      "source": "notes/2026-12-10-the-additive-convolution-of-the-two-original-sections-and-the-spectrum-of-the-translated-ordinary-tangent.md",
+      "result": "results/R1649-the-additive-convolution-and-translated-ordinary-tangent.md",
+      "title": "The additive convolution and the translated ordinary tangent",
+      "summary": "原切向对数的所有非平凡频率赋值与整体外部Smith因子精确可得，并控制中心平移的精度。"
     }
   ]
 }
