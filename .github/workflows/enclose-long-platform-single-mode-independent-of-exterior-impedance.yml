@@ -1,8 +1,8 @@
-name: Enclose both horizontal material rotation components on the true stronger Beta mouth
+name: Change the complete negative curvature on the same Beta waist with a polar-height constraint
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-true-rotation-component-and-required-polar-height-on-the-stronger-beta-rim.json
+      - topics/visible-flex-new-mechanism/computations/20261210-nonconstant-negative-profiles-and-the-angular-velocity-height-budget-on-the-same-beta-waist.json
 permissions:
   contents: read
   actions: read
@@ -14,23 +14,17 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_test_the_two_horizontal_rotation_components_and_pole_height_on_the_true_stronger_beta_mouth.py
-            /topics/visible-flex-new-mechanism/computations/20261210-true-rotation-component-and-required-polar-height-on-the-stronger-beta-rim.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48547602602
-          artifact-ids: 16407172200
-          merge-multiple: true
-          path: input
+            /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
+            /topics/visible-flex-new-mechanism/computations/20261210-nonconstant-negative-profiles-and-the-angular-velocity-height-budget-on-the-same-beta-waist.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy python-flint
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_test_the_two_horizontal_rotation_components_and_pole_height_on_the_true_stronger_beta_mouth.py topics/visible-flex-new-mechanism/computations/20261210-true-rotation-component-and-required-polar-height-on-the-stronger-beta-rim.json report input
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py topics/visible-flex-new-mechanism/computations/20261210-nonconstant-negative-profiles-and-the-angular-velocity-height-budget-on-the-same-beta-waist.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-true-stronger-beta-rotation-components
+          name: new-nonconstant-negative-curvature-beta-rim-and-complete-rotation
           path: report/

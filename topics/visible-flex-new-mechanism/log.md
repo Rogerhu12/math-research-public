@@ -432,3 +432,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - B：在同一较强负带口上用三维凸供体改变整张正帽，独立谐盘三个度量分量RMS由.254385降至.222469，两镜支持积分的真差区间仍跨零。见[空间供体段](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。
 
 - A：[整肩与变号扫座](notes/2026-12-10-a-whole-signed-shoulder-with-a-variable-physical-curvature-distribution-on-the-moving-waist.md)：从第26步续58/46/36步。末独网三Gram .11654，近极焦1.611、加权流负，释放真腰仍未达标。
+
+- B：较强负带的真长口须在正半圈有负角旋转分量，才能通过其径帽极高门。另证共同无穷小背景的一ppm物理修正受到初管与材径联合约束。两结论与适用范围见[较强口](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)及[有限运动界](results/R940-a-thick-one-ppm-movie-of-infinitesimal-bendings-of-one-fixed-immersion-has-material-motion-below-point-two-two-diameters.md)。

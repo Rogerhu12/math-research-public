@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[同腰较强负带与两条严格等长经线](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新真实横截口全滚心曝光、全带.296焦<.942200、正流>.012381。两正供体镜长差分别<−.0443579与>.7729580，支撑凸插值严格配平。所得同一整闭扫座球D₀<2.9361、全时reach≥.294、同相两号≥.8845并非恒像，尚欠完整正盘的同g/1ppm与冻结精化。
+[同腰较强负带与两条严格等长经线](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新真实横截口全滚心曝光、全带.296焦<.942200、正流>.012381。两正供体镜长差分别<−.0443579与>.7729580，支撑凸插值严格配平。所得同一整闭扫座球D₀<2.9361、全时reach≥.294、同相两号≥.8845并非恒像，尚欠完整正盘的同g/1ppm与冻结精化。 其真长口若ω_y在正半圈全非负则极高差>3.729775，超过同标直径预算；现真胞尚不能排一小处为负。继续改变实际负曲率律。
 
 [真Beta旧口全部量规排除](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)：48541430974合并两条有向真轴、所有极高与真D，原−1/4至.42的正帽在所有凭.8845证宏的D₀≤2.948333336均不能实现精确径g。最后42个R窗Lx−Ly>.0119488257；小R另已兼覆。全时管双宏的旧实物仍在，但停止给其固定口添正帽，转同一真扫腰的新负曲率开发。不是ppm下界。
 
@@ -249,3 +249,5 @@ B93修正端图的新闭环面已分别覆盖两个端点的完整真实材域�
 [极盘谐坐标的成对原始/对偶通量证](results/R940-paired-equilibrated-fluxes-localize-the-true-harmonic-coordinates-inside-a-physical-flat-polar-disk.md)把真实极点值的不确定性化为两份能量误差的乘积；对具体物仍需有向积分。
 
 [12月8日的完整静球、历史对象与全局缺口](notes/GAPS-2026-12-08-prior-full-geometry-metrics-and-object-specific-obstructions.md)收存此前各节及原引用。
+
+[同一背景无穷小弯的有限运动界](results/R940-a-thick-one-ppm-movie-of-infinitesimal-bendings-of-one-fixed-immersion-has-material-motion-below-point-two-two-diameters.md)：所有增量皆为同一固定浸入的一阶弯且同g误≤1ppm时，初reach≥.1D便有平移对齐sup<.21706D。近期正亏格的±弯符号群不能按此法达到.3D。

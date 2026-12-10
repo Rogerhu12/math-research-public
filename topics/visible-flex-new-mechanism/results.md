@@ -212,3 +212,5 @@
 - [The selected torus has the required initial reach and a subsequent change of Gauss map](results/R940-the-selected-initial-odd-Gauss-support-has-full-focal-coverage-and-a-position-dependent-conormal-step-changes-its-physical-image.md).
 
 - [The actual endpoint positive Gauss masses differ by more than 2.45130691639259](results/R940-a-periodic-frame-boundary-integral-and-only-the-misclassified-sign-curvature-enclose-the-global-positive-Gauss-mass.md).
+
+- [同一背景无穷小弯的有限运动界](results/R940-a-thick-one-ppm-movie-of-infinitesimal-bendings-of-one-fixed-immersion-has-material-motion-below-point-two-two-diameters.md)：所有增量皆为同一固定浸入的一阶弯且同g误≤1ppm时，初reach≥.1D便有平移对齐sup<.21706D。近期正亏格的±弯符号群不能按此法达到.3D。
