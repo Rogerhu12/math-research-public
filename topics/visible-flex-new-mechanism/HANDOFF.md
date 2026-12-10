@@ -6,19 +6,11 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root　真肩和整盘共度量
+## A root　真入口与同一整盘
 
-[前序计算与证明](https://github.com/Rogerhu12/math-research-public/blob/fc74872bbdcc3fff87a1c2b809bff55903f6cd6c/topics/visible-flex-new-mechanism/HANDOFF.md)。[双镜实肩](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)谱6.75e−9内，帽.088354且焦1.0202，已加局部自由度。[同心单座](notes/2026-12-10-the-axis-centered-strong-arc-gives-a-positive-pole-in-the-whole-nonmirror-lid-and-reduces-both-peaks.md)谱.0878454焦1.01514，允许变号。正盘十交点层总量全过、最优配对欠.01470，用[角商通量](results/R940-the-angular-height-quotient-solves-a-weighted-cofactor-equation-with-a-signed-energy-test-on-every-rim-superlevel.md)改真肩。
+[此前的实物与证明](https://github.com/Rogerhu12/math-research-public/blob/64a538f0121dc5f8b586bf219ddead67a60245bf/topics/visible-flex-new-mechanism/HANDOFF.md)。正盘入口同时验一阶共轭、极平移和竖转动。变号盘同时解三Gram、焦比和实腰。
 
-[十交点实层](notes/2026-12-10-a-ten-crossing-actual-level-has-zero-aggregate-loss-and-strictly-positive-best-pair-loss-in-the-remade-terminal-shoulder.md)。
-
-[一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 上帽正曲率时极点(0,−1)须正覆盖，双镜至少两重，单号象限须满足指定轴序。
-
-[无镜双覆盖](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 极心须有两个距离极小点和两个极大点以同一法向满足相反号。
-
-[双径向函数](results/R940-an-interior-meridian-rate-and-shear-can-be-fitted-without-changing-either-seam-or-the-class-of-polar-metrics.md) 自由盘内钟和剪切，与物形同解。
-
-[极值斜率](results/R940-the-first-jet-index-can-only-be-won-at-specific-actual-curvatures-and-a-moving-distance-maximum-has-a-radial-cost.md) 在所给连续分支上旧联解须 q>.2486，实得.13855，改整个真肩。
+[盘内新焦点](notes/2026-12-10-knot-insertion-preserves-the-actual-lid-before-the-missed-internal-curvature-maximum-moves-away-from-the-outer-collar.md) 双镜实肩不动，独谱.0897503，焦1.01194移至径.2684。另求同心整盘和两轴换序。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
