@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-ramified-binary-cm-periods-for-the-negative-discriminants-minus-four-d-and-minus-eight**（已证明）：[完整证明](results/R2119-ramified-binary-cm-periods-for-the-negative-discriminants-minus-four-d-and-minus-eight.md)。p≡5 mod 8 的实际带号 4p Steinberg 系统，在真极或高斯接触触发降层时排除二标判别式 −8 和 −4d（d 为正素判别式且 (d/p)=−1）。二进局部角色与取向相消。
+
+仍需处理含多个基本判别式因子的符号。
+
 **R2119-a-pole-free-odd-witness-for-a-single-actual-normalizer-coefficient**（已证明）：[完整证明](results/R2119-a-pole-free-odd-witness-for-a-single-actual-normalizer-coefficient.md)。不含于 F(i) 的单个实际商域，若 n 是分母素因子数，层深 W 有效 ≤2²²(1+n)²√D。以高斯整数基在非平凡射线类内同时避开全部极点。
 
 对全部 n 的四次幂界仍是非有效的。
