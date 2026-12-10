@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1700（The complete ordinary tangent on one etale fiber of a fixed connection）**。原普通一阶矩的全部精度降到首层核上的同一个固定函数，给出其有理微分方程与椭圆零纤维。[完整证明](results/R1700-the-complete-ordinary-tangent-on-one-etale-fiber-of-a-fixed-connection.md)。
+
 - **R1699（Nonzero prime-order projections at many acyclic split primes）**。分裂导子的精确次数 p 投影在无穷多个 p 上非挠且中间导数非零，每个 p 保留幂次多条导子。[完整证明](results/R1699-nonzero-prime-order-projections-at-many-acyclic-split-primes.md)。
 
 - **R1698（The full primary capitulation kernel between two deep layers）**。从点群实际出现的分量精确计算两深层间通常限制核及其可除部分的交，并确定相邻层两个符号。[完整证明](results/R1698-the-full-primary-capitulation-kernel-between-two-deep-layers.md)。
