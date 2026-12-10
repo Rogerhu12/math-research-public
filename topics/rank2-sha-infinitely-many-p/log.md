@@ -179,3 +179,5 @@
 2026-12-10 18:16:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1655补证：Exact first integral mixed coefficient。指向最大有限因子的素数给第一非零混合微分的精确阶，长度二时再给局部二位的约束。
 
 2026-12-10 18:16:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1653补证：Archimedean concentration and first exterior divisors。固定普通素数有无穷层的原标记循环原像在正比例共轭处达到大值，首次外素必须全裂于野层。
+
+2026-12-10 18:16:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1661。无需末端非零假设，每层的真实导数赋值等于同层全系统公共量加原长度尾和再截断；除公共量后首个非零阶恰为d减一。
