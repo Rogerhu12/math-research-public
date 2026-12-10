@@ -378,3 +378,5 @@ B：48537138427三次实物步独谱log .235502、谐钟三Gram峰1.45307，但�
 [原固定靶两新实体](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)48501944010收3/8、3/16，峰.33677632→.33251358→.33200886，标记H跨.10731602，末几何.99950186、真D₀<2.593075202、双号>.30606736/.57523185D₀、δE>.18877248。第三向六档无收，补其真实持出峰。
 
 B：分开凸max的正帽独网采样主半径.293033、12能log .218167。接a8ff完整真边盒，做两镜经长支持函数有向积分，并在保整口曝光、D及正滚半径的xz/yz供体中查真实异号。
+
+- 11:49 UTC A：[51d4五步](notes/2026-12-10-the-real-paired-return-with-five-positive-layers-remains-far-from-the-fixed-protected-initial-metric.md) 48504706316独谱27.242，不能继承另一父的材料登记。另取462789ad原口整角在共形深度求同一正径曲率，锁实入口、极点矩阵与主率门，三档自由寻g而非已定g精化。[源](scripts/r940_solve_the_whole_positive_shape_system_from_the_actual_parabolic_port_with_one_common_radial_curvature.py)。

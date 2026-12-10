@@ -19,9 +19,9 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [前H全部真链](notes/2026-12-10-before-the-seven-dimensional-inward-motion-cone-at-the-true-seam.md)。2ec7ce73任拓扑原四端两中点初材路<7.691终>7.81，勿只换补域；994b7b13有限点全相和9215f22c开放桥仍可用。d608a825移差指标、e02c4007反射同二谐、a0933307七维凸包与[真接缝内向锥](results/R940-the-boundary-cone-of-a-positive-radial-disk-must-include-one-prescribed-direction-even-with-only-C2-gluing.md)。
 
-48533193271/J149105634747原Beta 462789ad两种端圈全移角art16399617322，后续c515+41fc2771冻g三层.035568ppm保真加512/1024。f349固定真初g之51d4a966/48504706316待回，48509021156/art16399391440返6ffcc094于y=√.5独焦1.00727943独谱.372021，保21760足续。
+48533193271/J149105634747原Beta 462789ad两种端圈全移角art16399617322，后续c515+41fc2771冻g三层.035568ppm保真加512/1024。f349固定真初g之[51d4/48504706316五层](notes/2026-12-10-the-real-paired-return-with-five-positive-layers-remains-far-from-the-fixed-protected-initial-metric.md)出fb18bc99独谱27.242独焦.984974，48509021156/art16399391440返6ffcc094于y=√.5独焦1.00727943独谱.372021，保21760足续。
 
-[两相同g亦受此限](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)；[真口双迹支撑](notes/2026-12-10-two-traces-of-the-actual-beta-rim-give-no-resolved-forbidden-seven-coordinate-support.md) 48537275109/art16401990801/d9d99678，312/512均无稳反例，保原口。
+[两相同g亦受此限](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)；[真口双迹支撑](notes/2026-12-10-two-traces-of-the-actual-beta-rim-give-no-resolved-forbidden-seven-coordinate-support.md) 48537275109/art16401990801/d9d99678，312/512均无稳反例，保原口。462789ad实口正径GC三档待槽。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
