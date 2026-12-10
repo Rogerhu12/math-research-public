@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1788（A fixed Hankel sequence and the indispensable corner at infinity in the original inert test）**。一级惯性配对缩为固定 Hankel 阵的单列替换，分母行列式为端角系数乘有限极点的 Vandermonde 平方。漏掉无穷远点会自动降秩。[完整证明](results/R1788-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md)。
+
 - **R1787（The exact quadratic common denominator of the cyclotomic inverse in the original Néron jet）**。原六角系数除有限项外全部非零，整条 Néron 展开的圆分逆差分在变化数域中的归一公共分母有精确二次主项。[完整证明](results/R1787-the-exact-quadratic-common-denominator-of-the-cyclotomic-inverse-in-the-original-neron-jet.md)。
 
 - **R1786（Two explicit cusp loops splitting the integral marked period at all large study primes）**。原 CM 乘积在两个实际尖点环上给固定数域的整截面，有限个素数外原周期映射两个坐标均满。非零常数由一条固定 Hecke 值给出。[完整证明](results/R1786-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)。

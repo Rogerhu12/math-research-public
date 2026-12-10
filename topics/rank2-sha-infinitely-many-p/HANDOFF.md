@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：67c394d4e92ef7b540d4b611251e79c7cdea5c5e
+最近读过的提交：2ce11c20cbf8ef4dc9d3960de0de44afcb59d944
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1783：The two marked moments as periods of integral classes at one fixed Bianchi level
-
-同一批 Bianchi 群整同调类上有限个固定泛函读出两枚原标记矩，参考平移项在所需精度消失，单列只需对数次欧氏除法。[完整证明](results/R1783-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)。
-
 ### R1784：Two weights on one pair of conductors extract the same multiple of every supersingular vertex
 
 任意指定有限个大素数幂共用一个超奇异图与两个导子。一次权和二次权在同一图商中生成两符号的原标量倍，可提取每个顶点的同一倍数。[完整证明](results/R1784-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)。
@@ -44,3 +40,7 @@
 ### R1787：The exact quadratic common denominator of the cyclotomic inverse in the original Néron jet
 
 原六角系数除有限项外全部非零，整条 Néron 展开的圆分逆差分在变化数域中的归一公共分母有精确二次主项。[完整证明](results/R1787-the-exact-quadratic-common-denominator-of-the-cyclotomic-inverse-in-the-original-neron-jet.md)。
+
+### R1788：A fixed Hankel sequence and the indispensable corner at infinity in the original inert test
+
+一级惯性配对缩为固定 Hankel 阵的单列替换，分母行列式为端角系数乘有限极点的 Vandermonde 平方。漏掉无穷远点会自动降秩。[完整证明](results/R1788-a-fixed-hankel-sequence-and-the-indispensable-corner-at-infinity-in-the-original-inert-test.md)。
