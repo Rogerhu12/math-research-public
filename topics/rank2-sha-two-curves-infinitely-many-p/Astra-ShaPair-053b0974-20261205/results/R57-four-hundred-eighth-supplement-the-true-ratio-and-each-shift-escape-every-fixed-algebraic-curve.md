@@ -36,7 +36,7 @@ with $C_a=2L(1,\chi_{-4})\prod_{l\mid a}(1-\chi_{-4}(l)/l)>0$. Use the choice of
 By R392 (4) and R395 §“A first moment”, the contribution of a direction before averaging is
 $$
  2 w_a(z)\lambda(z)^{Ln+t}
- \sum_{\substack{k\ge1\$k,a)=1}}\frac{\chi_{-4}(k)}{k}
+ \sum_{\substack{k\ge1,\ (k,a)=1}}\frac{\chi_{-4}(k)}{k}
            W_{4(Ln+t)}(c_a k^2 N z),\qquad
  W_s(y)=\Gamma(s+1,y)/s!,\quad c_a=2\pi/(\sqrt{32}\,a).
 $$

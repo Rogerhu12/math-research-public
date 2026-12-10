@@ -56,12 +56,16 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-ninth-supplement-few-simultaneous-small-values-and-large-reduced-integers.md)：任意固定移位两项同时小高度，在整个无界下标集上的计数是高度的次幂量级 $O_\epsilon(D^\epsilon)$。每个固定等差列上，真分子、分母各以超过任意固定多项式的部分承载相应中心值的几乎全部质量。
 
+## R410：多素数同时匹配时再分离全部原阶与真分母
+
+[全证](results/R57-four-hundred-tenth-supplement-all-matched-prime-powers-and-large-quotients-on-thin-progressions.md)：在 R395 稀疏列上，有 $J^{1-o(1)}$ 项的约分分母超过 R398 所有匹配素数按原阶强迫的整除量再乘 $\exp(c\sqrt{Y}/\log Y)$，$Y\asymp\log(t_1)$。反向的实比亦有同样多大值。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：定量分离原两行与参照的实频率质量，寻找强制整除之外的上界。
+下一步：寻找不可被单个分母增长吸收的联合整除量，转向多点共同消元。
 
-最近读点：3514bb54a0f3f9efb1c78234bb0db55f300b7a94
+最近读点：779e2b9aaf305b0a07a93d835a2f7a3266371da8

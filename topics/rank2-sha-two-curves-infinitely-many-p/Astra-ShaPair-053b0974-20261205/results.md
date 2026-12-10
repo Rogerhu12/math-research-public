@@ -79,3 +79,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.408.** [The true ratio and each shift escape every fixed algebraic curve](results/R57-four-hundred-eighth-supplement-the-true-ratio-and-each-shift-escape-every-fixed-algebraic-curve.md). The full angular spectrum excludes recurrence quotients and proves finiteness of intersection with each algebraic curve for every fixed shift, independently of signs.
 
 - **R57.409.** [Few simultaneous small values and large reduced integers](results/R57-four-hundred-ninth-supplement-few-simultaneous-small-values-and-large-reduced-integers.md). A two-adic determinant yields global subpower counts for bounded-height pairs; the reduced numerator and denominator carry their respective masses at superpolynomial heights.
+
+- **R57.410.** [Separation on progressions carrying all matched primes](results/R57-four-hundred-tenth-supplement-all-matched-prime-powers-and-large-quotients-on-thin-progressions.md). Even the product with the true orders is exceeded by an unbounded factor on many indices.
