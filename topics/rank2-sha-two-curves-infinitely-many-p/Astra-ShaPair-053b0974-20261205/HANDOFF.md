@@ -54,6 +54,10 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 [全证](results/R57-472.md)。利用 Flórez 显式互反律和逐级迹差，证明保留任意未分歧扩张时整导数核仍严格等于 Kummer 格，包括次数被 p 整除的情形。
 
+## R473 — 两类研究素数的共同有理实现
+
+[全证](results/R57-473.md)。用未分歧域上整点范数的满射和扭曲 Kummer 余循环消去惰性处修正。原二次矩在任意允许复合模数下都由同一有理 1-动机的子式乘一个标量给出。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -62,6 +66,6 @@ R459–460：两类研究素数均得到通常主部的完整行列式及有限�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：用乘法群扩张上整点的范数提升消去惰性处的旧修正。
+下一步：在辅助惰素数处把整个公式写成仅含有限域有理点和乘法的等式。
 
-最近读点：f794bb13b8957541633ecf466c771a5682dc244a
+最近读点：389a19d9794eea246d377324ec3988c2faf856c0
