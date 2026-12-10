@@ -1,4 +1,4 @@
-name: Reconcile every directed curvature box and resolve any outstanding full torus cells
+name: Certify the true continuous Frenet frame in both physical coordinates for the two torus offsets
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,14 +12,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '0', word: wholeCurvatureCertificateTree0}
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '1', word: wholeCurvatureCertificateTree1}
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '2', word: wholeCurvatureCertificateTree2}
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '3', word: wholeCurvatureCertificateTree3}
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '4', word: wholeCurvatureCertificateTree4}
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '5', word: wholeCurvatureCertificateTree5}
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '6', word: wholeCurvatureCertificateTree6}
-          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '7', word: wholeCurvatureCertificateTree7}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '0', word: certifiedFrenetAtlas0}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '1', word: certifiedFrenetAtlas1}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '2', word: certifiedFrenetAtlas2}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '3', word: certifiedFrenetAtlas3}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '4', word: certifiedFrenetAtlas4}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '5', word: certifiedFrenetAtlas5}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '6', word: certifiedFrenetAtlas6}
+          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '7', word: certifiedFrenetAtlas7}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -61,7 +61,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('2717eb32dcfbbf783c7bd318af96413fd598a2f0',3345),('e89d653ed188c9e902776d5c002d7e8374578ab5',6709)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('429d33cb5708abf9b80cd9dcc3bfe0eff0c634fe',3452)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -75,7 +75,6 @@ jobs:
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
-          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
