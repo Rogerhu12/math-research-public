@@ -386,3 +386,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.337.** [A simultaneous numerator obstruction](results/R57-three-hundred-thirty-seventh-supplement-common-rational-sampling-two-central-limits-and-a-simultaneous-primorial-obstruction.md). Two fixed rational sequences read both central limits simultaneously; a joint numerator deficit bounds the number of successful inert study primes from below.
 
 - **R57.338.** [One residual class for every radius](results/R57-three-hundred-thirty-eighth-supplement-one-residual-frobenius-condition-for-the-whole-newton-profile.md). A residual choice suffices at every Gauss radius; one split prime recovers both actual rank-two Stark profiles throughout an arbitrary finite window.
+
+- **R57.339.** [Large inert prime or superpolynomial prime power](results/R57-three-hundred-thirty-ninth-supplement-a-simultaneous-lower-bound-on-the-auxiliary-prime-or-on-the-size-of-its-power.md). Sieve the odd part of p−1 as well, removing a possible exceptional conductor prime by Brun–Titchmarsh.

@@ -38,6 +38,10 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-thirty-eighth-supplement-one-residual-frobenius-condition-for-the-whole-newton-profile.md)：避开 C₁/p 的至多 L₁+2 个超平面，同一剩余类下任何提升都给全部 G₁(q)。给定任意有限精度窗，共同分裂素理想中至少 1/4−o(1) 的同一个辅助素数能读两条全窗 Stark 理想；取两素数可达 1−O(p⁻²)。未证平台。
 
+## R339：同步筛掉 p−1 的小奇因子
+
+[全证](results/R57-three-hundred-thirty-ninth-supplement-a-simultaneous-lower-bound-on-the-auxiliary-prime-or-on-the-size-of-its-power.md)：保持 R335 同一射线、数量和对数块，对每个额外奇赋值惰素数另得 ℓ≫p^(1+α) 或 ℓ^e≥exp(c log²p)。核 Montgomery–Vaughan Th2。未得矛盾。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

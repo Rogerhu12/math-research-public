@@ -334,3 +334,6 @@ Two fixed rational sequences read both central limits simultaneously; a joint nu
 
 ### R338 — 同一个剩余类读所有精度
 A residual choice suffices at every Gauss radius; one split prime recovers both actual rank-two Stark profiles throughout an arbitrary finite window.
+
+### R339 — 同步筛掉 p−1 的小奇因子
+Sieve the odd part of p−1 as well, removing a possible exceptional conductor prime by Brun–Titchmarsh.

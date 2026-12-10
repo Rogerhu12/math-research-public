@@ -43,3 +43,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R338: 同一个剩余类读所有精度
 窗口可任长，但一次测量并不提供差分小的上界。 [R338](results/R57-three-hundred-thirty-eighth-supplement-one-residual-frobenius-condition-for-the-whole-newton-profile.md).
+
+### R339: 同步筛掉 p−1 的小奇因子
+需要对标记范数的外因子作独立上控。 [R339](results/R57-three-hundred-thirty-ninth-supplement-a-simultaneous-lower-bound-on-the-auxiliary-prime-or-on-the-size-of-its-power.md).
