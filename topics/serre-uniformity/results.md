@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-simultaneous-depth-all-cm-rotations-and-one-curve-relative-rank-including-integral-invariants**（已证明）：[完整证明](results/R2119-simultaneous-depth-all-cm-rotations-and-one-curve-relative-rank-including-integral-invariants.md)。任意实达 p 若一个指定 CM 系统缺允许阶，则所有奇非裂深度合积 Λ 满足 Λ/p≪p^ε，包括整 J。每条曲线至多一个充分大 p 可缺阶。满支撑时剔去 T[6] 得只在 p 处分歧的 K 上循环商，类群导子 p，秩下界线性于其次数及 CM 维数之积。
+
 - **R2119-the-original-binary-sign-alone-in-a-quarter-power-window-with-no-restriction-on-the-cartan-field**（已证明）：[完整证明](results/R2119-the-original-binary-sign-alone-in-a-quarter-power-window-with-no-restriction-on-the-cartan-field.md)。p≡3 mod 8，θ 为二标号 δ 去掉可能的 χ_{−p} 因子。若 θ(−1)=(−1)^{b₂(θ)}，必有 cond θ≫p^{1/4−ε}。使用二次多项式在外导子上的均方、模 p 平移及四次矩，无预设 K、极点、整性或角阶条件。
 
 - **R2119-both-isogeny-selmer-groups-and-a-rank-zero-test-with-arbitrary-split-binary-support**（已证明）：[完整证明](results/R2119-both-isogeny-selmer-groups-and-a-rank-zero-test-with-arbitrary-split-binary-support.md)。在带号 Steinberg 真极二降中纳入任意多个 ℓ≡1 mod 4 且 (ℓ/p)=1 的二标分裂素，显式确定两侧同源 Selmer 群和 p 行。一极时给出直接可判的秩零排除。
