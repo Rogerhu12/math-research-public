@@ -1,0 +1,50 @@
+name: Certify a fixed positive-width 114 collar at every macro waist time
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-114-entire-macro-waist-open-collar.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  collar:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_positive_fixed_waist_widths_on_the_entire_macro_time_interval_of_the_actual_114_initial_metric.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore four genuine stored worlds and bound normalized Gram differences by exact fractions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          test "$(git hash-object README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git hash-object topics/visible-flex-new-mechanism/README.md)" = 54ea7190110fd3437ef032ea4d51363d401ac264
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
+          echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
+          python -m zipfile -e finite.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16359147302/zip" > both.zip
+          echo "a14e7e36d1ebfc3756eaa44d109d83ec8d3f6e3246088f301b4e4ce925ca925c  both.zip" | sha256sum --check
+          python -m zipfile -e both.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16360193282/zip" > locals.zip
+          echo "78dbd06ac8997b50bddfb712199f2d8398e769f0a195b6fd1ec6909045168b67  locals.zip" | sha256sum --check
+          python -m zipfile -e locals.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16362030489/zip" > selected.zip
+          echo "f54523bc29ba2e5f4ba1aa6fcb4d9f72946ccfe70f1ab52829bed98d4eae4cba  selected.zip" | sha256sum --check
+          python -m zipfile -e selected.zip finite
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_positive_fixed_waist_widths_on_the_entire_macro_time_interval_of_the_actual_114_initial_metric.py finite responses
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: fixed-114-entire-macro-waist-collar-${{ github.run_id }}
+          path: responses/
+          retention-days: 30
