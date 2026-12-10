@@ -1,0 +1,84 @@
+# Smaller actual integral steps reach .076; nested enrichment exposes a new conditioning defect
+
+The computation restores only the actual accepted decimal .075 field
+3a712f691d56bf9e7379f9d0a36178bdc7e8570206590cc7628a44fdedf290be.
+It repeats neither the original 817 baseline correction nor the .070–.075
+continuation. The six radial controls remain fixed; beta is still a
+construction variable, not a common metric time parameter.
+
+Source 73bd6dab94fb93a60bdca8655e6677d4d94ea48e,
+configuration 93b52a210c2cb4654fb35f0e9d76d18762eb6c34;
+native **48450306376/J148824519437**, trigger
+216ed6fa3ba4b5600fc83dfc46f0fb80b744ca11.
+Actual continuation wall time **3158.093206453 seconds**.
+Artifact **16360310599**, 8,800,439 bytes, ZIP SHA-256
+11f9c15ae12841ed4a90a6fec6d33eea47543403ef0fe9453ede0cace45f60d8.
+
+## One further accepted field
+
+K=16, N=256 reaches q=.076 in three full nonlinear Newton steps, with
+complete physical linear residuals 5.92e-13, 2.07e-14 and 6.92e-15.
+The corrector peak is **2.54682970665e-12** and
+
+\[
+\beta=.10954707576450020396274471108868512.
+\]
+
+The independent 799-by-440 literal closed reconstruction gives full relative
+Gram error **7.69259899780e-7**. Its physical Gauss defect is
+.00129876807459, sampled principal curvature maximum 2.97326877799,
+pole height 1.02462534239, sample radius about the origin 1.02868121640
+and conditional reflected material chord .0404101031981.
+These are finite diagnostics of this new field. No prior tube certificate
+is transferred to it.
+
+The true accepted final member is **actual-final-nested-integral.npz**,
+also **K16-N256-q0p076-actual-final.npz**, 273,592 bytes, SHA-256
+**cde301dd8d0325ef2c12b932db22285ddfd21d97b04d64cf876cf762a3373ccb**.
+Its portable decimal integral coefficients remain the canonical definition.
+
+## Why .077 is not accepted
+
+At q=.077 the retained corrector closes to 3.08587409621e-10, again in
+three full steps. Nevertheless the independent closed Gram error is
+**7.16730803770e-6**, and physical Gauss defect .00349190619544.
+It therefore fails the declared geometry and one-ppm construction gates.
+The actual failed member is 9c48bfc24d9c382574569d1388cff894bd1af279abf585679a91d7781e13aec0,
+272,380 bytes. The remaining larger K16 targets are not attempted.
+
+At .076, evaluation of all angular modes at independent radial addresses
+finds retained weighted defining-equation defect .000114742918574 and
+omitted-mode defect **.000740452894132**, with the latter at mode 17,
+y=.884318643754. At .077, a retained mode itself reaches .00283942678481
+between the defining addresses. A small collocation residual alone does
+not resolve those literal spatial defects.
+
+## Exact nested field transfer, followed by a failed new solve
+
+The accepted .076 integral polynomials are zero-padded into K=20, N=288.
+The position-height function and its first two radial derivatives differ
+only by relative roundoff at most **6.916e-32**, **3.145e-32** and **0**.
+Thus the initial transfer changes the equations being resolved, not the
+old field or its coefficients.
+
+The newly retained weighted defect starts at .000738029747299.
+Fourteen nonlinear iterations only reduce the retained peak to
+**.000586209879303**. The best complete physical linear residuals range
+from .000398821 through values as large as .4540306; accepted fractions
+include 1/4096 and 1/131072. Complete physical QR proposals compete but
+none is selected over the refined-LU proposal on the actual merit test.
+
+The returned failed K20 field has independent retained weighted defect
+**.543121893051** at mode 20, y=.532664003524, physical Gauss defect
+**.545169219952** and closed Gram error **.000757424565400**.
+It is **52adcbeeaf0c3eeeb453cb1e3b61e50ebd8985272a701c1f9aba11d5cc5e7f25**,
+377,932 bytes. This failed field does not replace the accepted cde301dd
+parent.
+
+The evidence separates two issues: the .076 K16 continuation succeeds
+with accurate linear solves; the enlarged space develops an inaccurate
+linear correction and a large unresolved between-address radial defect.
+Another repetition of the same fourteen steps is unwarranted. The next
+input retains the exact accepted field while changing the correction
+basis and oversampled physical equations. These finite failures exclude
+neither a larger well-conditioned space nor the requested complete family.
