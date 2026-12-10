@@ -7,7 +7,8 @@ from scipy.linalg import eigh
 from affine_conformal_rows import DEN
 from fixed_spatial_torus_full_Gram_Gauss_Newton import (load_world,load_actual,accepted,Projector,Frozen,digest,Basis,points,SH,quadrature_weights,unique_rows,context_at,stats,Values,mix,SectionDerivative,spectrum_rows,extended,temporal_support,motions,material,price,sample_H,class_directions,period_record,distances,ticks,material_ticks,det_margin,ND,preserved,report)
 from actual_released_physical_bridges_and_terminal_periods import JointTarget
-from full_tensor_harmonic_and_contact_operator import augmented
+from full_tensor_harmonic_and_contact_operator import augmented,optimal_increment_frames
+from selected_embedded_reference import frame
 from projected_harmonic_tensor_control_space import correction
 
 def independent_period_prices(p,quarter):
@@ -89,6 +90,22 @@ def main():
     Lwide=np.linalg.inv(np.linalg.cholesky(ref.at(qheld)))
     pre=np.unique(np.r_[ts[::6],ts[[0,1,2,3,23,140,144,164,168,192,193,194,292,-1]],(np.arange(43)+.43)/43])
     _,hotq,hott=stats(K,ts,g,layers,pre,qheld,A,Lwide)
+    inds=[]
+    for i in np.argsort(-hotq):
+        if all(np.linalg.norm((qheld[i]-qheld[k]+.5)%1-.5)>.105 for k in inds):inds.append(int(i))
+        if len(inds)==5:break
+    centers=qheld[inds];coframe_time=np.unique(np.r_[ts,pre])
+    actual=np.stack([frame(K,ts,t,context_at(g,ts,t,layers),centers,A)[0] for t in coframe_time])
+    gtensor=ref.at(centers);coframes=[];probes=dict(time=coframe_time,centers=centers,metric=gtensor,physical_parent=digest(K))
+    for j in range(len(inds)):
+        try:
+            a,Ds,Rs,quality=optimal_increment_frames(actual[:,j],gtensor[j])
+            probes['increments_'+str(j)]=Ds;probes['rotations_'+str(j)]=Rs
+            coframes.append(dict(station=centers[j].tolist(),norm=a,**quality))
+        except (ArithmeticError,ValueError,np.linalg.LinAlgError) as exc:
+            coframes.append(dict(station=centers[j].tolist(),failed=str(exc)))
+    np.savez_compressed(o/'actual_coframe_initializers_for_local_rank_two_bent_auxiliary_loads.npz',**probes)
+    print('actual full-phase spatial coframe initialization',coframes,flush=True)
     q=unique_rows(np.vstack((points((21,25),.37),qheld[np.argsort(-hotq)[:96]])))
     g['area_quadrature_weights']=quadrature_weights(q,points((21,25),.37))
     g['q']=q;g['Hinv']=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
@@ -160,7 +177,7 @@ def main():
             sel=len(trials)-1;ep=end;raw.update(selected_ticks=C,material_ticks=M,selected_geometry=geom,world_sha=digest(Y));break
     np.savez_compressed(o/'complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz',**raw)
     checkpoint.unlink(missing_ok=True)
-    info=dict(independently_marked_original_pair=im,bridge_selection=br['selected'],parent_dilation_from_certified_quarter=parent_dilation,original_fixed_metric=old_metric,previous_world_sha=digest(K),target_sha=ref.sha,
+    info=dict(local_auxiliary_coframes=coframes,independently_marked_original_pair=im,bridge_selection=br['selected'],parent_dilation_from_certified_quarter=parent_dilation,original_fixed_metric=old_metric,previous_world_sha=digest(K),target_sha=ref.sha,
         audit=audits,least_squares=ls,reduced_program=qp,base=before,geometry=basegeo,baseline_H=hb,
         trials=trials,chosen=sel,endpoint=ep,material_sites=len(qheld),held_times=len(test))
     report(o,'the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json',info)
