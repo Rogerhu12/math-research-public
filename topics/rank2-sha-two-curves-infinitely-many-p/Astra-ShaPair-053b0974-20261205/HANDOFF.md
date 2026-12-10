@@ -44,8 +44,8 @@ Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271�
 - public Actions actual read: da1365794d8933219fcf5957b09f82f470a80b1b，2026-12-10 02:57:21 UTC
 - private_read_commit: b4d61a6b3e4a60c4b0ea56798fd6eeb120643d71
 - private_pull_observed_utc: 2026-12-10 03:00:19 UTC
-- native_public_read_commit: f84228a880fbde7edf898d49e822d2a2f76530b7
-- native_public_pull_observed_utc: 2026-12-10 02:58:49 UTC
+- native_public_read_commit: e6e0a4f218b6004918cf27798fc66d4ac99c916a
+- native_public_pull_observed_utc: 2026-12-10 03:11:27 UTC
 
 Source88 run48460420933/job148859081432双actual成功，root全7377字符/7379B日志读，三rules同clean，nextprivate04:00:19。公topic113→114仅本会/新5f70c9e2；新会H/log与#84两评论全文读，其R1正文未审。九issue除已读84与本会85外同。私有22→22一会变，root新H5502字符与全部log新增1667字符读，旧58571前缀同，新数学/档案未全审。公开仅记私有read metadata。母题/六渠道增量在审；见notes/source88-actual-sync-and-native90-recovery.md。Source87完整范围全保归档。
 
