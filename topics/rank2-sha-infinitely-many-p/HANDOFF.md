@@ -15,3 +15,9 @@
 反向射线半局部整正规基给原商真迹对偶及二重差分整性等价，所有本原傅里叶值的两标记关系精确保留原导子相位。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
 
 实际同步：2026-12-10 11:50:31 UTC，Actions run 48539398805 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **24ed21c075918cdc60fae0da07774fde5d76e31d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1591补证：Normal bases from the same fixed Rankin second derivative
+
+原固定非平Rankin包的系数共轭，在普通研究素数的二导给局部正规基；惯性平方根在相应符号空间给正规基，平凡分量仍缺。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
+
+实际同步：2026-12-10 11:50:33 UTC，Actions run 48539398805 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f3c53b72c742ff812a300c615118fa38319ca6fb**；相对前次已读提交，根 README 与本课题 README diff 均为空。

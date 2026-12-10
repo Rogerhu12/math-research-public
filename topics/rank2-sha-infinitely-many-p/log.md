@@ -361,3 +361,5 @@
 2026-12-10 11:50:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：All higher cyclic primitive denominators on the ordinary ray。非分歧素位从第t阶起斜率恒一，主项为在Zp无根的多项式。连通素位损失至多ceil((r−t_a)₊/(p−1))，与层数无关。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:50:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：An integral normal basis and exact opposite Fourier law。反向射线半局部整正规基给原商真迹对偶及二重差分整性等价，所有本原傅里叶值的两标记关系精确保留原导子相位。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:50:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：Normal bases from the same fixed Rankin second derivative。原固定非平Rankin包的系数共轭，在普通研究素数的二导给局部正规基；惯性平方根在相应符号空间给正规基，平凡分量仍缺。完整源稿已逐字收录正式证明。
