@@ -32,6 +32,8 @@
 
 [三个局部矩阵的原半径比较](../../results/runs/48606761925/extension-1-H080-sync657-compare-the-three-signed-models-from-the-original-direction-pages/output/H080_s657_three_saved_equilibrated_models.json)：在第52、56、61步，对称缩放仅用于方程求解，步长、模型和余力均在原坐标计。在半径10⁻⁸内，重选方向与沿原方向延长预测降能同为约3.396×10⁻¹⁰ N·mm。半径10⁻⁴时，三场预测余力峰约.012，线性系统的原坐标余差仍为.000105–.000165。半径10⁻³时，三组正移位解均未到半径，未通过可信度检查。原近似壳矩阵的最大对角元2.5445，经原48个更新后达3.4364×10¹⁷。这些是局部二次模型比较，无新平衡。
 
+[61个已存壳割线对](../../results/runs/48608058666/extension-1-H080-sync657-measure-the-48-plus-13-SHELL-update-scales/output/H080_657_signed_shell_secants.json)：原提案矩阵最大对角元在第一次更新从2.54450变为1.13071×10¹⁷，第二次变为3.43641×10¹⁷；第48步矩阵逐位复现。每一次壳投影变化绝峰都在原下标649。若更新前矩阵正定，BFGS中扣掉旧方向后余项半正定，故新矩阵最大特征值至少为 ‖y‖²/(sᵀy)。第一次和第二次由此项得到的数值分别为1.18229×10¹⁷和3.59317×10¹⁷。它们是原坐标下提案的尺度，不是壳屈曲谱。
+
 ## 0.8 mm 固定指距同步回程310°
 
 [原续算场](../../results/runs/48566008330/extension-1-H080-return310-physical-trial1172-and-measured-pressure-coordinates/output/return310_current_measured_physical_field.json)：第15个受理场，步长因子 .04736715524。G5/4096膜9.940268、弯92.466854、接触.292480 mJ，幅比1.395924。两指13.270749/13.265612 N；上/下/合矩−.198919098/−.205445311/−.404364410 N·m。积分点中面、外压、内拉绝峰.265794%/1.468174%/1.930048%。提案最大余力1.406377×10⁻⁵（原3563列中），另36提案列4.613293×10⁻⁶。[独立读回](../../results/runs/48603409137/extension-1-read-H080-return310-after-14-physical-steps-and-962-material-blocks/output/actual_H080_return310_measured_trial_and_new_pressure_coordinates.json)核对15步和实存梯度，未据提案判定原空间已驻。 [原验收规则](../../scripts/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py)。

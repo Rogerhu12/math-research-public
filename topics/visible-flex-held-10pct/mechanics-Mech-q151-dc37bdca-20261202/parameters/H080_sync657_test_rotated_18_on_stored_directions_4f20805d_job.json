@@ -1,0 +1,14 @@
+{
+  "name": "H080-sync657-rotate-18-with-exact-small-products-and-original-step-check",
+  "script": "H080_sync657_test_rotated_18_on_stored_directions_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_sync657_test_rotated_18_on_stored_directions_4f20805d.json",
+    "--plan-sha256",
+    "1eaeffc82a3df504a246d5c964110546c7d511e5eed7858b28920db7d7b6b56a",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

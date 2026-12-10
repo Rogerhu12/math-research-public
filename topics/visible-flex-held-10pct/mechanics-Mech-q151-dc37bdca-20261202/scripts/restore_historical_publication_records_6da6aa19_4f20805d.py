@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "H080-sync657-rotate-18-with-exact-small-products-and-original-step-check",
             "H080-sync657-measure-the-48-plus-13-SHELL-update-scales",
             "H080-sync657-compare-the-three-signed-models-from-the-original-direction-pages",
             "H080-sync657-equilibrated-quadratics-in-the-original-ball",
