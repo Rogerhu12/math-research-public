@@ -510,3 +510,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[两个整圈新出口](notes/2026-12-10-two-directly-reshaped-postwave-intervals-reach-new-parabolic-ends-but-a-signed-area-gap-survives.md)：六径控与深度实解两入口，4096角焦.989841/.985232，但面积缺口2.05447/2.83987。转上游腰全角联解。
 
 - A：[负肩面积账](results/R940-the-planar-waist-starts-with-an-exact-area-debt-and-opposite-characteristic-derivatives-alone-change-its-height-budget.md)：平面腰初亏显式正量；在正支撑高度窗内仅相向角梯度能增益，以两端六场计价。
+
+- A：[反求真腰](notes/2026-12-10-changing-the-actual-waist-and-both-waves-together-recovers-most-of-the-polar-height-area-gap.md)：保差.885，4096角前后焦.94837/.96072，末面积极高缺口2.83987→.20820；须续同物。
