@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：93b0f720a706f64427eacfbff18b4480dabeb655
+最近读过的提交：41e42c6ac7b67f0c57ffed579f370aa238ee648b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,9 +15,6 @@
 - R1614 的原 theta 逐项 Taylor 商有非零子式和本素整除，缺同一子式全外素分母。R1616 的几何周期商有共同高度界，缺同一个非零子式足够强的坏素整除。
 
 ## 新增数学结论
-### R1607补证：The middle annulus and unramified samples
-
-同支中环常数项返回原一导，未分歧驯取样随阶给增长的精度。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
 
 ### R1608：One elliptic coordinate for the full conductor-one field
 
@@ -106,3 +103,7 @@
 ### R1617：The wild trace-zero lattice at conductor squared
 
 惯性原系数为单位等价于第二层实际目标对数的指定驯投影及其野共轭生成完整迹零整格；赋值也给任意有限余长。[完整证明](results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md)。
+
+### R1614补证：A signed content sequence and the support of Taylor quotient minors
+
+同一个整数控制全部尺寸的分子理想支撑，增加q深度时其他因子有共同的带分裂符号同余。[完整证明](results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md)。
