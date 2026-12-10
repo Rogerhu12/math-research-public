@@ -1,0 +1,34 @@
+{
+  "centralRows": 13556,
+  "refinedRows": 564,
+  "priorUpperOnUnchanged": 1.6981019822571233e-05,
+  "budgetForChanged": 3.537017742876709e-08,
+  "weightedCentralUpper": 1.0962566703583038e-05,
+  "physicalExteriorUpper": 1.8007966022695697e-07,
+  "inversePrincipal": 15.050585311467959,
+  "wholeMass": 0.00016770334969404057,
+  "fullVolterra": 0.2604269969519146,
+  "inverse": 1.3521315622373824,
+  "trueSourceDWR": 1.2604269969519146,
+  "clockHalfOnlyUnchanged": [
+    [
+      1.6954105603162175e-05,
+      1.0931076111206812e-05
+    ],
+    [
+      2.6914219409056657e-08,
+      8.540778250484231e-09
+    ]
+  ],
+  "halfMassUpper": [
+    0.00016653304662268015,
+    1.181890837874361e-06
+  ],
+  "localCore": [
+    0.013432028407272272,
+    3.13600253342632e-05
+  ],
+  "oppositeCore": 0.04334210289692563,
+  "twoHalfVolterra": 0.0453757442686753,
+  "triangularInverse": 1.0300555205859043
+}
