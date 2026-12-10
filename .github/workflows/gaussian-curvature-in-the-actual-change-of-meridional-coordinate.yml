@@ -1,0 +1,75 @@
+name: Joint intrinsic and physical Gaussian curvature after a meridian change
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261210-physical-and-target-curvature-coupling-after-the-free-shear.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  positive_common_shape_system:
+    runs-on: ubuntu-latest
+    timeout-minutes: 160
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_gauss_equation_in_the_moving_radial_chart_with_the_current_physical_curvature_and_signed_jacobi_law.py
+            /topics/visible-flex-new-mechanism/computations/20261210-physical-and-target-curvature-coupling-after-the-free-shear.json
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_periodic_nonmirror_disk_in_actual_material_with_a_free_spatial_pole_and_signed_jacobi_law.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_signed_radial_density_of_the_full_disk_using_the_018_true_rim_and_all_preserved_layers.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerics
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 
+      - name: Restore physical lift 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16440940009/zip" > original-0.zip
+          echo '5943476c1ce2e49f0764bf44cd11e6095512c4f4c8ef1c3a512ef3f826d1e616  original-0.zip' | sha256sum -c -
+          mkdir -p 'port'
+          unzip -p original-0.zip 'actual-centered-periodic-single-seat-waist-and-full-parabolic-mouth.npz' > 'port/actual-centered-periodic-single-seat-waist-and-full-parabolic-mouth.npz'
+          echo 'f06e13236e5bd92c4c74f7c2b10284f8deb64bbb8f2b7740514ad8c1173daaaf  port/actual-centered-periodic-single-seat-waist-and-full-parabolic-mouth.npz' | sha256sum -c -
+      - name: Restore physical lift 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16442580997/zip" > original-1.zip
+          echo '8a60441c5d066171c1df14b13c42947e809cdedd21f0a175fbe5c21c4c81fdf7  original-1.zip' | sha256sum -c -
+          mkdir -p 'warm'
+          unzip -p original-1.zip 'nonsymmetric-physical-2.npz' > 'warm/nonsymmetric-physical-2.npz'
+          echo 'c8645b47b7984cda066b9af45913de7533ba8e695bfe00f79b2f66d996892736  warm/nonsymmetric-physical-2.npz' | sha256sum -c -
+      - name: Restore physical lift 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16456782153/zip" > original-2.zip
+          echo '8e536ec4d6dac789776fbb315603fc2178af1b6864eb49542ee4ccdf41463f14  original-2.zip' | sha256sum -c -
+          mkdir -p 'saved'
+          unzip -p original-2.zip 'stabilized-meridian-2.npz' > 'saved/stabilized-meridian-2.npz'
+          echo '038b415952acc7aea6e3d0ee4ed4ea9855c6ef1bf0421db3ee745b432302af9e  saved/stabilized-meridian-2.npz' | sha256sum -c -
+      - name: Charge actual Gaussian curvature on the normalized disk with fresh holdouts
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_gauss_equation_in_the_moving_radial_chart_with_the_current_physical_curvature_and_signed_jacobi_law.py' 'topics/visible-flex-new-mechanism/computations/20261210-physical-and-target-curvature-coupling-after-the-free-shear.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: signed-coupled-gauss-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          retention-days: 30
