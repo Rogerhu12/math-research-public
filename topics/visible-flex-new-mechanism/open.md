@@ -105,3 +105,6 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 ### 长肩外帽：续24步的真实末件并追踪网格间焦峰
 
 [完整回执](notes/2026-12-10-twenty-four-physical-contact-steps-reduce-the-complete-cap-metric-but-an-independent-focal-peak-remains.md)48436409888把新6047883f芯与原14步系数组合真收24步，末5e97f853。工作完整Gram .750632→.404825、密焦2.038647→.981994；独立329211足焦1.276632、独网Gram .4058123，仍未通过。只续该已存末件，将实际漏峰及网格间局部极值作为新物理接触，不重14+24步，也不把工作网通过当全域管。新的113位完整积分校正另已触发cdb39a34，直接从81789f38的原生全局积分系数开始，非重做已失败的局部P转移。
+
+### 2026-12-10 A：eaa3d60b的新独立焦反例必须逐步进入修复
+接[六步实际回件](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)的7528 B末场，而非重跑207六步。工作.982233但独立929091足1.01664504，基础独立网也1.00275136；每候选必须对两套库共同非线性复价，保留两套新足/所有拒项峰，并继续至实际全域几何及固定g闭族完成。2e7仍是旧基线，eaa仅修复父。
