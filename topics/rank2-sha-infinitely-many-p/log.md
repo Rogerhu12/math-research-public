@@ -25,3 +25,5 @@
 2026-12-10 15:30:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：A nonzero stride minor with all exterior denominators controlled。有限良素数假设下同一指定主子式非零且外分母可控，尚欠无穷位高度与局部秩亏的严格比较。
 
 2026-12-10 15:31:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1625。真正Cartan同源在局部恰为一致化元。秩一新商的λ挠Sha维数等于原p挠维数加零或二，差值由原Selmer群在辅助素数的像决定。
+
+2026-12-10 15:40:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1623补证：Sharp boundary costs for the actual foreign class polynomials。外素首层类多项式在边界只留单项，结合高度预算得到显式CM乘子可达的精确主项。
