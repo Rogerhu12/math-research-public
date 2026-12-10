@@ -1,0 +1,65 @@
+{
+  "entry": [
+    "scripts/H080_free_neighbours_original_3023_projection_on_saved_5_3_4f20805d.py",
+    "a91d61c99c4c4bdc23e533f3fb259c08a181a659c795fc78124e935861696de1"
+  ],
+  "case": "H080-soft-free-measured-3023-columns-at-265-and-275-after-5-3-accepted-steps",
+  "threshold": 0.00002,
+  "basis": {
+    "report": [
+      "results/runs/48606231236/extension-1-H080-free-keep-K16-and-recover-K20-from-48601438220/output/actual_H080_free_seven_dispatches.json",
+      "adf21cad664ac6a5ad05405aa7531bc5014d91bf9ba918b8c874b4d844702a84"
+    ],
+    "archive": {
+      "run_id": 48606231236,
+      "job_id": 149365894483,
+      "source_commit": "66e0daf7ab353c22ff65884c11430320c5e8aed0",
+      "archive_id": 16435832221,
+      "archive_name": "q151-extension-48606231236-1-H080-free-keep-K16-and-recover-K20-from-48601438220",
+      "archive_bytes": 40224602,
+      "archive_sha256": "2906ce4063caa4dfd8fbdc0302c383dcfceda88946cc072b03b95e44b1669ddb"
+    }
+  },
+  "reader": [
+    "scripts/read_H080_neighbour_equilibrium_in_explicit_physical_coordinates_4f20805d.py",
+    "0e1350b26f25c08f5b9f4267d57ade9a738282ccc459cd4ff3c4d3ff217a6673"
+  ],
+  "storage": [
+    "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+    "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
+  ],
+  "neighbours": [
+    {
+      "degree": 265,
+      "report": [
+        "results/runs/48572950256/extension-1-read-H080-free265-continued-pair-after-the-two-recorded-finger-values/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+        "9cecccbb8ff37806e138818d75420442674c9cd4eb4957e03045bdb9304ac902"
+      ],
+      "archive": {
+        "archive_bytes": 233674315,
+        "archive_id": 16417302582,
+        "archive_name": "q151-extension-48520144653-1-H080-free265-1937-tiles-at-the-signed-step-0003-finger-pairs",
+        "archive_sha256": "7d254ac13c7185dd7d9e3977650da6effa151ac866e1adc4c3f37917b4a349ab",
+        "job_id": 149060545316,
+        "run_id": 48520144653,
+        "source_commit": "529ecd2739c2a0c075555eac29dee0ab9d9f4536"
+      }
+    },
+    {
+      "degree": 275,
+      "report": [
+        "results/runs/48563401793/extension-1-read-H080-free275-resume-step-0003-and-538-paired-tiles/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+        "7ee9c8d73747ebc7758b0f414c30663f1c86a8a7b6002567ffb92cbce2acb8a5"
+      ],
+      "archive": {
+        "archive_bytes": 232740920,
+        "archive_id": 16413477242,
+        "archive_name": "q151-extension-48511871437-1-H080-free275-resume-step-0003-and-538-paired-tiles",
+        "archive_sha256": "752a05f6f4cf81f8112c6d840a3baa0ada8e024729a611260e60566d1a6277dd",
+        "job_id": 149032001555,
+        "run_id": 48511871437,
+        "source_commit": "1c29cf59878a6d4833d7394d23a1a5803974afc6"
+      }
+    }
+  ]
+}

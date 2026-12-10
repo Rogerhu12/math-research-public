@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "H080-soft-free-measured-3023-columns-at-265-and-275-after-5-3-accepted-steps",
             "match-complete-same-name-outputs-of-prior-shell-steps",
             "H080-sync657-rotate-18-with-exact-small-products-and-original-step-check",
             "H080-sync657-measure-the-48-plus-13-SHELL-update-scales",

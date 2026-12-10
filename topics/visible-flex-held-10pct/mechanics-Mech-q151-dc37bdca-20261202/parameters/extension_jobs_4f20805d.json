@@ -1,17 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 731,
+  "batch": 732,
   "jobs": [
     {
-      "name": "H080-return310-replay-the-current-contact-only-in-AVX2",
-      "script": "H080_return310_replay_only_the_fifteenth_contact_on_AVX2_4f20805d.py",
+      "name": "H080-soft-free-measured-3023-columns-at-265-and-275-after-5-3-accepted-steps",
+      "script": "H080_free_neighbours_original_3023_projection_on_saved_5_3_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_return310_replay_only_the_fifteenth_contact_on_AVX2_4f20805d.json",
+        "{task}/parameters/H080_free_neighbours_original_3023_projection_on_saved_5_3_4f20805d.json",
         "--plan-sha256",
-        "f3c59f55e7e4d1d350a1a1d299f9f094ee4d7874ca3a7cc9b46fb18424997a90",
-        "--cache",
-        "{cache}",
+        "8ee6d19d630dd601fc2a014f9bfecd4872ad3f90f9106085d1937b4b25b5df2a",
         "--grid-dir",
         "{grid}",
         "--out",
