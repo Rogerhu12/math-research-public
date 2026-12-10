@@ -646,3 +646,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [双刚窗异像](results/R940-a-mixed-difference-of-body-moments-detects-image-motion-on-two-flat-openings-without-assumptions-on-the-lids.md) 双平口另选两.1圆盘，四组双图有一组实异像，无对称条件且δmat>2.8689。
 - A [四式单盖](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md) 新偶κ和中心对称材料域保δmat>2.7729；仅需四标量闭合与一盖，另检显式跨盖球式。
 - A [光滑双缘](results/R940-a-fixed-smooth-graph-for-both-full-boundaries-and-the-two-polar-jets-on-the-even-roll.md) 单盖用固定宽图保留全部材料标与刚窗，极处二次笛卡尔喷与口部两喷可直接同解。
+
+- A 在 .github/workflows/ 增加 changing-rulings-around-the-full-rolled-material-annulus.yml，用于实解活动卷盘外可展带闭合和双球接触。
