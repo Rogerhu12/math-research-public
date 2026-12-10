@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1771（One fixed harmonic Cauchy matrix for the cubic supersingular trace）**。经 Legendre 线迹和二类多项式的有理积分，把三次超奇异分母精确化为同一调和数 Cauchy 矩阵，给出避开本素除法的公式。[完整证明](results/R1771-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md)。
+
 - **R1770（A weight p plus three supersingular pairing for the original inert logarithm）**。原惯性主部无限迫固定模曲线上一批超奇异配对为零，权为 p+3 的输入由线性范围内的固定数域乘积算出，完整保留原始项扣除。[完整证明](results/R1770-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)。
 
 - **R1769（A geometrically connected split Cartan tower and the exact density of lifts of one rational CM point）**。补回两个水平邻点后给出几何连通的分裂 Cartan 塔。单个有理 CM 点提升至各层检测整格逆差分，前两层提升的有限域密度由两个分母决定。[完整证明](results/R1769-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md)。
