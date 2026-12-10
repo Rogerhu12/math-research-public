@@ -198,3 +198,5 @@
 - [两个真实调和峰与一个冻结张量同时下降](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。3/8 物理步使独立峰低于 .330375，较强调和比仍迫使共同误差大于 .05086228。
 
 - [4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md)：新腰V8四档真物，最细的全对与法向积分正，真供体两经长异号；非连续末证。
+
+- [4.24整真负带](results/R940-the-424-seat-and-its-complete-negative-belt-cross-the-terminal-ramp-with-a-regular-Gauss-graph-and-strict-focal-and-flow-margins.md)：d=.7横截，整真Cauchy带|X|<1.457，r=.295焦<.986且N·AY>.010，真实N出口图。
