@@ -6,7 +6,7 @@
 
 | 工况 | 最新实际接收 | 尚未通过的原门 |
 |---|---|---|
-| H020软/自由295° | 14步，r=.000243073588487；i14短组已核2218/2218，原投影待恢复 | 驻定、源、原中面空间11.99% |
+| H020软/自由295° | 14步，r=.000243073588487；原K36已恢复，i14短组已核2218/2218 | 驻定、源、原中面空间11.99% |
 | H040固定/同步返105° | 74步，r8=.0001297595751，r4=.0001272311822；i74 α1已2132/2218 | 驻定、独立源/面、原外/内空间44.0873%/45.9637% |
 | H040软/自由270° | 13步，r=.0524016745359；i13 α1已1609/2218 | 驻定、源/面、原外/内空间17.75%/17.48% |
 | H060固定/自由80° | 4197原三源已驻；4221新增24方向r=.0772180099723；同点4436/4436；[两个试点4436块按序复核一致](../../results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/output/actual_H060_aggregation_of_saved_paired_material_ranges.json)，待原求解器判步；无新4221接受场 | 原M28六行与刚度已恢复；4221驻定与4197→4221共同中面待核；[旧中面2.0489539%](../H6_80.md) |
@@ -39,6 +39,8 @@
 ## 0.2 mm 软指自由端 295°：极短试步中的抵消
 
 [K12原输入恢复](../../results/runs/48566732984/extension-1-read-H020-K12-original-natural-metric-from-the-preserved-F15-geometry/output/actual_H020_K12_reference_from_preserved_material_inputs.json)：复用相同F15几何和基函数，按0.2 mm重新组装自然刚度。6×627的上极控制行、627阶自然刚度和627×621的允许方向都与原登记一致。原同步夹持的7行中，上极6行也给出同一个控制矩阵。此步未使用0.4 mm的刚度、未重算任何已接受场；从[原高阶矩阵](../../results/runs/48567555360/extension-1-read-H020-exact-intermediate-natural-matrices-from-the-K36-archive/output/actual_H020_historical_matrices_in_the_terminal_K36_archive.json)按原列顺序取子块，phase16、bulk20、bulk24的控制行与自然刚度也与登记相同（843、1035、1239坐标）。[三份原归档的上极控制行](../../results/runs/48564203999/extension-1-read-H020-H060-original-upper-control-columns-from-two-measured-frames/output/actual_upper_control_columns_from_preserved_matrices.json)按原材料坐标排列，另有K16、K20、K24、K28、K32与原登记完全相同；该组K36候选均不同。[K16](../../results/runs/48569903776/extension-1-recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks/output/original_natural_K16_current.json)：同一保存网格在AVX2下重建，现场控制行与已恢复原行的最大相对差8.88×10⁻¹⁷；代回原控制行后，自然刚度仍非原件，不能沿用后续基底。[K36两种补列](../../results/runs/48569903776/extension-1-recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks/output/observed_H020_exact_natural_frame_by_stage.json)也未匹配。
+
+[逐级恢复结果](../../results/runs/48571347196/extension-1-recover-H020-verified-K16-native-configuration-after-the-K12-original/output/observed_H020_exact_natural_frame_by_stage.json)：K12、K16、phase16、bulk20、K20、bulk24、K24、K28、K32、K36十级全部匹配。复用原K12和已保存的两个bulk级，phase16采用原AVX2配置和原控制、刚度，其余在具备AVX512F的机器上按原程序构造。K36最终控制行6×1863、自然刚度1863×1863、允许方向1863×1857，未重算已接受平衡。这些是1931方向计算的输入，不改变第14步的余力。
 
 第14步受理场之后，沿原方向作两次试探。下表以同一受理场为零，单位 J。净功差取逐块补偿和，不能从下表的舍入分项相加还原。
 
