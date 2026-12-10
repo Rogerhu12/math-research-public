@@ -145,3 +145,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真转折局部非线性解](notes/2026-12-10-e68bc6c3-R634-nonlinear-cauchy-collars-crossing-both-physical-turns.md)：保持原真实高度和法斜，每个转折两侧各1e−5、物理复宽.00114内精确解Gauss，八槽差<.000055406。
 
 - **已证明** [R637 变挠率闭缝的单侧真共振](results/R637-variable-torsion-and-one-stationary-side.md)：有符号曲率换号与一拐点非零条件即够，整侧固定、缝C^(m+1)。
+
+- **已证明** [R638 零链接缝真接固定盘](results/R638-a-stationary-disk-and-a-separating-spatial-seam.md)：正矩造非平面图形闭缝，已实现一张度量、整盘固定的精确等距连续族，尚有一条活动边界。

@@ -70,6 +70,8 @@ R634 在原 R611 的 357 维共同坐标上保留材料根所在两单元的端�
 
 ## 其他精确族和数值题的适用范围
 
+[R638](results/R638-a-stationary-disk-and-a-separating-spatial-seam.md)可用零链接缝和真固定盘，握径可接近全径。须将活动端延成同一闭面，在同一族实现可见位移、模全刚体分离及reach。
+
 [R635](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)已在同一负曲率正宽环带得到固定非平面闭缝的光滑等距连续族。核心处横法曲率随参数变化，不能在此缝直接接固定刚片；两侧需真外延到同一闭面，另须固定开握、整像幅度、模刚体分离及reach。
 
 [R9036 的固定握持整像下界](notes/2026-12-10-e68bc6c3-R9036-the-two-fixed-polar-grips-and-the-equatorial-image-distance.md)已过 .10059D，两开握合计直径>.2044D，真reach与反射分离在原标记族上也成立；精确改正须同时保留这些门。相邻 R9036 在自己的材料点配准定义下达到数值目标，同一数值族的材料位移比大于 .10060，reach 比大于 .10221，整面度量相对误差至多 $6.002\times10^{-12}$。本题的位移由固定握持下的整像 Hausdorff 距离定义，且要求同一固定度量下误差为零。[R9036 原结果](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)

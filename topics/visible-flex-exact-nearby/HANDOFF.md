@@ -1,11 +1,11 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：2ae8f6222dc365d994e905174691e2929edd1e1a。
+最近读规：a7c63db4b1925334ff5006af96aee427df85fc34。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
-[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)已接固定开半侧。现需把活动半侧延到同一闭面（允许固定侧另接外壳），并证同族握径、两种位移和reach。下面R607是另一充分路线。
+[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)已接固定开半侧。[R638](results/R638-a-stationary-disk-and-a-separating-spatial-seam.md)可用零链接缝和真固定盘，握径可接近全径。须将活动端延成同一闭面，在同一族实现可见位移、模全刚体分离及reach。 原R607是另一充分路线。
 
 ## 固定对象和四个真正缺口
 
@@ -74,3 +74,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 两真转折局部非线性解](notes/2026-12-10-e68bc6c3-R634-nonlinear-cauchy-collars-crossing-both-physical-turns.md)：保持原真实高度和法斜，每个转折两侧各1e−5、物理复宽.00114内精确解Gauss，八槽差<.000055406。
 
 - **已证明** [R637 变挠率闭缝的单侧真共振](results/R637-variable-torsion-and-one-stationary-side.md)：有符号曲率换号与一拐点非零条件即够，整侧固定、缝C^(m+1)。
+
+- **已证明** [R638 零链接缝真接固定盘](results/R638-a-stationary-disk-and-a-separating-spatial-seam.md)：正矩造非平面图形闭缝，已实现一张度量、整盘固定的精确等距连续族，尚有一条活动边界。
