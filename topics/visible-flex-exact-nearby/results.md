@@ -41,3 +41,5 @@ actualpull18:05:33.448415Z@d46c50a2d0a7c1efed2984ef79b4fc3fa38ec4b5（CAS后pure
 - **R634 已证明：[原全边框光学头](results/R634-original-borders-in-optical-head-feedback.md)**。51808迹+三原输入/两gauge与真phase，整个51811方块双臂去F≥2^20费<1.707e−26；全P内部不截断，原剩10159与近块逆仍开。
 
 - **R633 同完整两试场、全4119元、真实phase后的两符号已得**：第一权p>.00005144214842、n>.00001873352103，skew<.00006772843041，pn−k²下界−3.623448e−9，完整2×2仍待闭；[全部有向原表与输入](notes/2026-12-09-e68bc6c3-R633-a-positive-closed-meridian-direction-with-the-full-phase-row.md)。
+
+- **R633 已证明：[原完整材料算子的余维四下界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)**。run48432631600全97段/四面/原帽均闭，原q1/q3与两全98节点观测的真核上两向≥1e−6；完整负计8773827，原Gram与连续径正余量保。实际源四观测仍待给定源与同算子伴随缺陷计算，不能转作全空间1e−6逆。

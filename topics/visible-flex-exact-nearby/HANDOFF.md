@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T00:02:33.558240+00:00。未完成，继续闭题。**
-[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/7db12c24511f69fcb94f3e250469c8e0b92e9341/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T00:20:56.194279+00:00。未完成，继续闭题。**
+[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/92224bcd7d3714b19da65d077ea47673a6fd86e7/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T00:02:33.558240+00:00@a1be1e10087f30144286301e75171f09d35616df**，两规diff空；下次实际pull不迟于一小时。
-host22:17、23:13、23:35中断均经重试恢复；23:37再重建blob:none sparse并回terminal git，源以原Git对象恢复。pure实际pull23:37:38.038394@dcd9d7fb双规同，完整收据入台账。0c0799a8固定树精确199889228B；0a9031eb将4旧execution按完整Git对象索引净省148050B，后题约199748KB。完整原对象/字节/读法保每索引，科学输入与证明不改。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T00:20:56.194279+00:00@3fbf0048f515700cbb053d6c459f91a8535cc5d6**，两规diff空；下次实际pull不迟于一小时。
+host00:08离线及/tmp清空后，00:18恢复；已重建blob:none sparse并回terminal git。00:19:16.816738@3fbf0048两规同。原闭场55535B全证明转固定92224bcd/Git42d1ad09索引，科学数据与程序保留；已读原始全文。
 
 ## 固定对象与真正缺口
 
@@ -29,7 +29,7 @@ run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对�
 [c=1e−8全原B4](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)c127bb40：原全355/全连续径Z/两帽mean/16ηκ双gauge，24lower+原upper+完整terminal计8773827，逆≤1e8、原source reserve保。产品逆<5.495434e8/held<5.499637e8。
 [同一原状态](notes/2026-12-09-e68bc6c3-R633-the-state-of-the-original-meridian-in-two-material-tests.md)：actual whole held H1<7.158933e−10、unheld<7.104796e−10；q投影<5.078041e−10并非整个高角带。原W/全部P6+Z联合，Γr=6.035906e−14；局部3035/3080无held支持。
 [两面及四物理观测完整失败](notes/2026-12-09-e68bc6c3-R633-two-directed-faces-at-one-millionth.md)：原48面run48370656076，lower50589/upper50584，whole8773831、rank2最佳8773829非8773827。97段内只两处L−U=1，真节点1709/2822；再全97+两帽+旧Q+新T的10×10实测run48420120053仍全部失败、最佳8773829。21个global pivot差异净+3，不能从单局部振型断全局符号。
-新罚是L*G_up^-1 L≤P4的正收缩，Q_Z仅旧两轴全付。真4观测Gram已独立得λmin>.92927671；两C²四元试场H1²<2.981854/1.591156，不是新特征场。整个97段链/旧端口小Schur的全98节点方向已实装，分别以+2/+4/+6真全Gram验证完整门，run48429937849仅selector4/6收敛而退出，四面未跑；有限块Ritz补足literal6候选后续原严格门，不把数值选择当证明。不重复局部计数，旧1e−8证保留。
+[完整97段的余维四真下界](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)：run48432631600全四面及terminal已成；原q1/q3+两全98节点dyadic，真Gram λ>.916324582；两orientation在核上≥1e−6。234/504全门过，s/c=36.927315两整计8773827（低1e−6倍一格均+1）；原两帽/mean/双gauge/16ηκ/全P5⊥保。指定源仍须四真观测y：unheld≤2.259636e−12+sqrt((7.0822e−11)²+36.927315 y²)，未实测y，不把核界当全逆。root独立有理复核；下一4个同原BK伴随及真实源/缺陷。
 
 ## 两原材料测试的完整局部费用
 
