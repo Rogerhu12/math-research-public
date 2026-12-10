@@ -10,7 +10,7 @@
 
 [早先实物、证明与数值](https://github.com/Rogerhu12/math-research-public/blob/c15922e57a48e9e7077b5e945962f15f5720d364/topics/visible-flex-new-mechanism/HANDOFF.md)：六标任拓扑及4.24正径帽已排，首批真腰正、变号整肩独网谱.038716/.048377，前者首胞仍强制焦违例。
 
-[消去波前强制焦](results/undefined)后[三组真两胞](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)均达深.265243，[18个续口](notes/2026-12-10-eighteen-continuations-of-the-three-whole-shoulders-choose-a-new-true-parabolic-port-with-negative-angular-rotation.md)中12个过有限管门。[2.26/.11首真盘](notes/2026-12-10-the-first-positive-polar-disk-on-the-actual-226-110-entries-drives-the-full-density-onto-two-controls.md)137步独谱.112283，焦1.039124，密度仅余两活列。
+[消去波前强制焦](results/R940-a-sharp-first-arrival-bound-and-a-two-cell-radial-profile-that-clears-the-forced-focus-on-both-retained-circular-arcs.md)后[三组真两胞](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)均达深.265243，[18个续口](notes/2026-12-10-eighteen-continuations-of-the-three-whole-shoulders-choose-a-new-true-parabolic-port-with-negative-angular-rotation.md)中12个过有限管门。[2.26/.11首真盘](notes/2026-12-10-the-first-positive-polar-disk-on-the-actual-226-110-entries-drives-the-full-density-onto-two-controls.md)137步独谱.112283，焦1.039124，密度仅余两活列。
 
 [十二口双供体及移相](notes/2026-12-10-mirror-length-room-and-the-discrete-phase-flux-on-the-twelve-new-terminal-sections.md)：镜长差皆可异号，但仅.018三组全采样通量均正，2.26/.11近零移相为负。取2.26/.018转全径，保留旧实盘空间场。
 
