@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：821e90565512d90195c0730383ee10323ecffdd9
+最近读过的提交：15228b518d6b4b27ac67f969879cab65a4a6371c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,3 +16,7 @@
 ### R1595补证：Exact order of the finite companion at the first nontorsion argument
 
 惯性研究素数的权二伴随群整长度等于原有符号理想在ρ处的赋值2+2v_pΔ(y*)，参考群零固定局部格。[完整证明](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md)。
+
+### R1596补证：Initial interval cancellation for all ordinary ray primitives
+
+真实原始特征值的复估计给每个循环区间及各阶零均值原函数幂次节省，一阶指数5/12。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
