@@ -29,3 +29,19 @@ The canonical regular text for each of the following groups is unchanged. Its ot
 | complete_cap_adjoint_Grams_ci/run-43665656138-1-complete-adjoint-Grams-plan/evidence/original-successful-four-quarter-pilot-process.json | 2 | 18714 | ae12b5d49fb68c7419c2c86d34a96b0c49c91771 | 643fd671a175b66c1808a04f3ca1490e8b3856acc2f14f9ecfc734d942f14002 |
 | M32_body_cross_weighted_Green_ci/run-43637596465-1-M32-body-cross-weighted-Green/evidence/original-complete-L2-kernel-artifact-process.json | 3 | 8264 | d87092e4cc4ea68dbbae569d616ff787c6156d46 | 641c0ca655a9f0ac7c49a30c4b5fd44a4b79552d7c8f8f4533f086d6d2f88800 |
 | known_high_Z_tail_source_ci/run-43628921664-1-complete-known-high-Z-tail-source/evidence/original-mixed-process.json | 2 | 16486 | b826a0299268dfa761a3e3a61267c8fd56996992 | 56c84147351d56b262a17ae0cbf96e18c6525083d72bd51e2f590620dc6e5168 |
+
+## Identical archived run inputs and trial summaries
+
+Each group below retains its first regular file. The listed duplicates use a relative symbolic link to that exact byte string within the topic. In a checkout without symbolic links use the named regular file. The input pins, results and numerical content are unchanged. All listed files had regular mode at [this revision](https://github.com/Rogerhu12/math-research-public/tree/9199d8daa1b58893dad052d8f75b549f638c7d05/topics/visible-flex-exact-nearby/notes).
+
+Use [phase_scalar_high7_ci/run-43573003976-1-germs0001-0043/pinned-inputs.json](phase_scalar_high7_ci/run-43573003976-1-germs0001-0043/pinned-inputs.json) for the following identical files, each 9171 bytes, SHA-256 eb25464d038f44dc87a8214662ec9275250fc414c42ca04c9763bf08f8802535.
+
+- `phase_scalar_high7_ci/run-43573003976-1-germs0043-0085/pinned-inputs.json`
+- `phase_scalar_high7_ci/run-43573003976-1-germs0085-0127/pinned-inputs.json`
+- `phase_scalar_high7_ci/run-43573003976-1-germs0127-0169/pinned-inputs.json`
+
+Use [true_root_trial_residual_ci/run-45889161044-1/complete-signed-trial-matrices.json](true_root_trial_residual_ci/run-45889161044-1/complete-signed-trial-matrices.json) for the following identical files, each 13137 bytes, SHA-256 f2cc92916a9d39e9f8f418861029de00b7b973aef09384a00c339edfad1cd247.
+
+- `true_root_trial_residual_ci/run-45926154640-1/complete-signed-trial-matrices.json`
+- `true_root_trial_residual_ci/run-45928452441-1/complete-signed-trial-matrices.json`
+- `true_root_trial_residual_ci/run-46117170011-1/complete-signed-trial-matrices.json`
