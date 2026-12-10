@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1752（The integral Heegner multiplier of the skew Selmer matrix on a fixed nontrivial tame character）**。固定非平凡驯角色的实际 Heegner 乘数整，野增广赋值恰为超额度数，并控制紧秩一而点消失的野轨道数。[完整证明](results/R1752-the-integral-heegner-multiplier-of-the-skew-selmer-matrix-on-a-fixed-nontrivial-tame-character.md)。
+
 - **R1751（Uniform integral point norms along the anticyclotomic tower on saturated tame character spaces）**。在极小方向上实际 Heegner 迹是相容点范数，对多条方向张成的饱和格给一致范数包含。[完整证明](results/R1751-uniform-integral-point-norms-along-the-anticyclotomic-tower-on-saturated-tame-character-spaces.md)。
 
 - **R1750（The original divisible corank from the frequency of one nonzero point norm）**。按允许的最大辅助素数计全部循环子域。单一实际点范数非零的比例，在首层和充分深层分别把原挠维数和可除余秩确定到唯一整数。[完整证明](results/R1750-the-original-divisible-corank-from-the-frequency-of-one-nonzero-point-norm.md)。
