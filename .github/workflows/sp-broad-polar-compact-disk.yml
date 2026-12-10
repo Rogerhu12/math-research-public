@@ -1,4 +1,4 @@
-name: Two-mode reference spheres from matched positive-width drops and a curved terminal turn
+name: Whole mirrored low-mode spheres with released drop placement and direct normal-curvature control
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  true_drop_23:
+  free_normal_23:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -49,19 +49,22 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/two_drop_sphere_23.py" > two_drop_sphere_23.py
           test "$(git hash-object two_drop_sphere_23.py)" = edd05ccaf2c3592e08ad833ee6223ea408c6e572
           test "$(wc -c < two_drop_sphere_23.py)" -eq 9546
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/smooth_normal_drop_controls.py" > smooth_normal_drop_controls.py
+          test "$(git hash-object smooth_normal_drop_controls.py)" = 48bb710849baab2ee736d8b53528fb64f8b913f8
+          test "$(wc -c < smooth_normal_drop_controls.py)" -eq 5461
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile broad_parabolic_meridian_23.py
-      - name: Complete all 60 genuinely rounded drops and finite reflected film geometries
+      - name: Complete six physical seeds through eight curvature and meridian-width stages
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python two_drop_sphere_23.py
+          python smooth_normal_drop_controls.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-rounded-two-drop-low-mode-spheres
-          path: ${{ runner.temp }}/two_drop_native
+          name: sp-smooth-normal-curvature-lowmode-spheres
+          path: ${{ runner.temp }}/smooth_drop_native
           if-no-files-found: error
