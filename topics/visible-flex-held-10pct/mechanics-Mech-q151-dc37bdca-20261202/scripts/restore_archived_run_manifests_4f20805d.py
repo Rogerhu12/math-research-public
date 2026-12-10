@@ -1085,8 +1085,7 @@ def main():
     blob_prefetch = prefetch(root, pending)
     missing = list(sources)
     if sources:
-        # An ordinary cat-file probe may fetch a missing commit in a partial clone.
-        # An older Git without this option uses the explicit shallow fetch for every donor.
+        # Avoid lazy fetch; older Git uses the explicit shallow fetch.
         capability = subprocess.run(["git", "--no-lazy-fetch", "--version"], cwd=root,
                                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         if capability.returncode == 0:
@@ -1156,6 +1155,7 @@ if __name__ == "__main__":
             "read-actual-H060-observed-worker-cancellation-context",
             "read-H080-sync657-actual-592-failure-context",
             "read-H080-sync657-615-reader-failure-context",
+            "read-H080-sync657-615-verified-solver-error",
             "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:

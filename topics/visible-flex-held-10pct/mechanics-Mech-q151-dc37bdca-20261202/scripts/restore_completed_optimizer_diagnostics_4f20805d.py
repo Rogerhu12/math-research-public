@@ -138,10 +138,13 @@ if __name__ == "__main__":
             "read-actual-H060-observed-worker-cancellation-context",
             "read-H080-sync657-actual-592-failure-context",
             "read-H080-sync657-615-reader-failure-context",
+            "read-H080-sync657-615-verified-solver-error",
             "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:
         with record_failure("completed_optimizer_diagnostics"):
             from restore_historical_complete_outputs_capacity_598_4f20805d import restore as restore_complete_outputs
             print(json.dumps(restore_complete_outputs(), sort_keys=True))
+            from restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d import restore as restore_readback_outputs
+            print(json.dumps(restore_readback_outputs(), sort_keys=True))
             main()

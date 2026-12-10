@@ -1,0 +1,89 @@
+{
+  "schema": "q151-H040-return105-total-radius-continuation-v1",
+  "entry": [
+    "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+    "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b"
+  ],
+  "quality_worker": [
+    "scripts/contact_H040_return105_continue_with_model_quality_for_new_directions_4f20805d.py",
+    "9faae73d22bd97a7567bde46cba8cb4265bc758c6287142172366ea8d0ff2be4"
+  ],
+  "quality_reader": [
+    "scripts/read_H040_return105_actual_quality_epoch_and_original_material_sources_4f20805d.py",
+    "6dbfd214867e127c0226489c44c4ddb1e7f307a19a46f1cc815b2b180d055fac"
+  ],
+  "quality_request": [
+    "parameters/contact_H040_return105_quality_after_35_accepted_steps_and_385_short_trial_tiles_4f20805d.json",
+    "853d4cc8ceb46e7415d0c2a2c83bd53cc85b72b8249cf97ca73a2a469cd0a36e"
+  ],
+  "quality_readback": [
+    "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/H040_return105_actual_quality_producer_and_records.json",
+    "a8fd1f86d2751032161ff815f1c76f41f8e9a1188647ee956f9b3dde94e3d891"
+  ],
+  "helper": [
+    "scripts/propose_H040_return105_recent_total_gradients_at_the_unique_new_direction_record_4f20805d.py",
+    "88a6b6a4e537571ab54e554624e44a16044026318cb616839beaf6ce8289cfab"
+  ],
+  "policy": [
+    "parameters/contact_H040_return105_recent_total_gradient_policy_4f20805d.json",
+    "0db517aea70ed17b647af097f2c387f570bbb111b6527d755829408e8de0fce5"
+  ],
+  "native_access": [
+    "scripts/access_H040_fixed_sync105_original_native_cycle_from_fixed_git_4f20805d.py",
+    "840c2c43a9d00c29ef012ea9739542c664b44adbbeade090eb74ef9108df5aed"
+  ],
+  "received": [
+    "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "c12ff9e00e3e30e3b995b2fb0a5eae34d47a6497b32b3bb91d21674b694b975e"
+  ],
+  "root_received": [
+    "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "95828118d4639b02aefb22734429e86053ebb1622def86a361c809be0f6322b9"
+  ],
+  "archive": {
+    "archive_bytes": 9605849,
+    "archive_id": 16376315664,
+    "archive_name": "q151-extension-48455453980-1-H040-return105-continue-588-field-with-preserved-synchronous-frame",
+    "archive_sha256": "48cacb6c3153485552b3290132a8c0bb86ef91d1d81debd830f803efda13acd9",
+    "job_id": 148842339440,
+    "run_id": 48455453980,
+    "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+  },
+  "expected_parent_execution": [
+    48455453980,
+    148842339440,
+    "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+  ],
+  "previous_readback": [
+    "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/H040_return105_actual_total_gradient_producer_and_records.json",
+    "77b353423c688b9ef7a27aca2615233bf278582a6c8a14f8f3bf711ae5b7d142"
+  ],
+  "radius_policy": [
+    "parameters/contact_H040_return105_allow_measured_radius_expansion_after_direction50_policy_4f20805d.json",
+    "b3aa5aef40dbe23330b4789b4f59c8e862e353bc460c7a56fb841b6b8fd4ee8d"
+  ],
+  "frame_reader": [
+    "scripts/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.py",
+    "be514a055984c4a0f7691b0a97b3a71e93275a030e7f6a23c56404eb3f1c94f7"
+  ],
+  "frame_source": [
+    "parameters/access_H040_original_fixed_return105_frame_from_the_verified_synchronous_capture_4f20805d.json",
+    "a43dba06eabb27447a6e976be687a4a30ad29e82a304506796890ff943b3eaa5"
+  ],
+  "preserved_input": {
+    "archive": {
+      "run_id": 48399218635,
+      "job_id": 148644062239,
+      "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+      "archive_id": 16331937437,
+      "archive_name": "q151-extension-48399218635-1-preserve-H040-sync-frame-and-accepted-fixed-return105-field",
+      "archive_bytes": 86807663,
+      "archive_sha256": "7050df9303f467b41294f5d0c0eac748667c999787ffaf284cb3408dd3f062dc"
+    },
+    "receipt": {
+      "member": "preserved_registered_original_archive_byte_chunks.json",
+      "bytes": 11348,
+      "sha256": "520b5ef406c1887d3b01aa0426bb8f3a2679c7d220a0b9d9bdbd3bfb085a6c91"
+    }
+  }
+}

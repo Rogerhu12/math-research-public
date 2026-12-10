@@ -1,0 +1,29 @@
+{
+  "schema": "q151-H040-fine-gram-original-shoulder-values-v1",
+  "entry": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_field_with_original_shoulder_spline_values_4f20805d.py",
+    "7a133c4a7f44442005df9b2806a24821783602ba74cdbb6a37f1e08a1c7859dd"
+  ],
+  "delegate_worker": [
+    "scripts/contact_H040_soft_free270_resume_the_fine_gram_field_with_the_original_M16_phase_frame_4f20805d.py",
+    "bbb7d3336a4669981f513a9cc73d17bbe3a7ca3ee798dadf201a5d01378cd557"
+  ],
+  "delegate_request": [
+    "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_recovered_M16_phase_4f20805d.json",
+    "864d10118d20543b3c8618b7793fef6bd7cabfa63d25d0d733d596dea6518b3d"
+  ],
+  "spline_cache": [
+    "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+    "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  ],
+  "preserved_pressure_inputs": [
+    [
+      "scripts/materialize_H040_soft_free270_retained_pressure_ZIPs_at_the_original_consumers_4f20805d.py",
+      "7d3d7dcab44fc82f4e93c46006f69e32b5cd5ffeeadca9ad5703bd123f4dccb3"
+    ],
+    [
+      "parameters/H040_soft_free270_original_pressure_512_1024_2048_fields_preserved_by_588_4f20805d.json",
+      "144752073777f864e71999db0d6f22efe04c7b7d421d00bed05bc5b445286259"
+    ]
+  ]
+}

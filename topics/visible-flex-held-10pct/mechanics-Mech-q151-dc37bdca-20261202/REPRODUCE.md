@@ -305,3 +305,9 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 618：预载原生输入
 
 [输入、入口和旧签名](notes/batch618_free50_registered_inputs_and_657_readback_diagnostic_4f20805d.json)。free50仍为616原557 B/619e13d1…作业，按新源提交执行；旧提交重跑不会得到新登记。预载请求40113 B/abf9161c…、脚本13762 B/3a5bfddc…将原15722124435与几何15857421710按原位置恢复。未变更物理请求、Armijo或验收。第二项只读615中657已完成作业的有限失败上下文，检查 actual_completed_job_failure_context.json 的 read_complete 与身份后再判断原因；不产生新场。
+
+## Batch 619：从原601两份归档续算
+
+[619 原参数及逐件哈希](notes/batch619_H040_measured_fields_and_continuations_4f20805d.json)。按617固定6c9c5df9…的四主件复原；fixed仅替换received/archive/expected_parent_execution/previous_readback。soft inner只变三个continued键，此后四层每层只替换下层引用，原Git cycle、K20、M16、样条调用保留。新增a03e7a6d…调用1525a47f…在每个肩部角网内复用同一三角表，原物理入口7a133c4a…和纯读eee682e8…保留；未来只读9c0ff0d8…的实际execution/archive留空。两工况仍270分钟/4环，原2e−5与相邻2%门不变。
+
+输入登记720b3330…新两行连接真实worker/plan/job，acef50e8…与f54688b4…分两阶段读取；保留618原17个H080选择项。Step6原598固定历史恢复之后、原消费前调用 scripts/restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d.py；可先用 --check 只核本地状态。清单70feb3bd…的30件均核指针/原件、Git mode/blob、字节数、SHA256和UTF8，写前整体验证并原子还原。第三个作业仅核已有615故障；只有实际匹配原日志及Step7才取限定上下文。

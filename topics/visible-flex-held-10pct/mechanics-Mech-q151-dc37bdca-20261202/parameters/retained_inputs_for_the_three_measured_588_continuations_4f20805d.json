@@ -62,6 +62,48 @@
         "scripts/preload_H080_return310_preserved_geometry_at_the_original_M24_consumer_4f20805d.py",
         "5216ca07f39d22421a5155d55a7ffcebf2d1056268d4054620305cb9c1859b14"
       ]
+    },
+    {
+      "case": "H040-return105-continue-the-601-field-with-preserved-inputs",
+      "kind": "original_pressure_sources",
+      "worker": [
+        "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+        "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b"
+      ],
+      "request": [
+        "parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d.json",
+        "2dd132db09f86f1769b724837138b671a1c5506a432d08c7b72950ac19c0d5b5"
+      ],
+      "job": [
+        "parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d_job.json",
+        "7c27add752b7fe6c34d3e80190f0c65a66b36214d0d340ffd4e35aad1c2ebd92"
+      ],
+      "materializer": [
+        "scripts/materialize_H040_return105_fine_pad_weights_and_penalty_at_the_original_consumers_4f20805d.py",
+        "18e42c52188e9ff17202f6ce6fdad8f25f081413509c35f546b8e69b0c3f059a"
+      ],
+      "work_folder": "H040_return105_fine_inputs_589"
+    },
+    {
+      "case": "H040-soft-free270-continue-with-original-Fourier-tables",
+      "kind": "original_pressure_sources",
+      "worker": [
+        "scripts/contact_H040_soft_free270_continue_with_original_Fourier_tables_for_each_shoulder_grid_4f20805d.py",
+        "a03e7a6d4187240e6907b119fb121617230d56e1feac706a53cf1b05ac3c8b23"
+      ],
+      "request": [
+        "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_the_original_Fourier_tables_4f20805d.json",
+        "ed9aafcbc245d2de59734ffc987d7860ee15a2a78104727bac3955f981a06da0"
+      ],
+      "job": [
+        "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_the_original_Fourier_tables_4f20805d_job.json",
+        "6b077f2e2359c141fc0e4b9f583aeb41c9c6cf81c4553617d7227bc8ce74e789"
+      ],
+      "materializer": [
+        "scripts/materialize_H040_soft_free270_retained_pressure_ZIPs_at_the_original_consumers_4f20805d.py",
+        "7d3d7dcab44fc82f4e93c46006f69e32b5cd5ffeeadca9ad5703bd123f4dccb3"
+      ],
+      "work_folder": "H040soft_pressure_588"
     }
   ]
 }

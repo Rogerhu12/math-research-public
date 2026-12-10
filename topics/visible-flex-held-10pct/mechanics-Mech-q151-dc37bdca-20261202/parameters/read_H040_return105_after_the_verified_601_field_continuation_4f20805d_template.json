@@ -1,0 +1,45 @@
+{
+  "schema": "q151-return105-total-radius-producer-material-readback-v1",
+  "entry": [
+    "scripts/read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+    "7724adae3b4efd8d89bd2f8966a35d07f3b63d89f540aca005ebef8a8b5c5abd"
+  ],
+  "continuation_reader": [
+    "scripts/read_H040_fixed_sync_return105_continued_field_with_in_archive_binary64_evidence_4f20805d.py",
+    "e8b624abe0c03a104759f4df6759c580cb9d255a36bc4d69752c21cbf455c2cc"
+  ],
+  "producer": [
+    "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+    "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b"
+  ],
+  "producer_plan": [
+    "parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d.json",
+    "2dd132db09f86f1769b724837138b671a1c5506a432d08c7b72950ac19c0d5b5"
+  ],
+  "producer_job": [
+    "parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d_job.json",
+    "7c27add752b7fe6c34d3e80190f0c65a66b36214d0d340ffd4e35aad1c2ebd92"
+  ],
+  "previous_reader": [
+    "scripts/read_H040_fixed_sync_return105_actual_stop_and_material_field_changes_after_tile_1722_4f20805d.py",
+    "aab24adb3512f240e1607736c89bd824f920297602906a1f11a03a2e3410e6ba"
+  ],
+  "physical_reader": [
+    "scripts/read_H040_fixed_sync_return105_material_progress_and_saved_650_directions_after_the_measured_restart_4f20805d.py",
+    "07ba59eb4a1a8f57ff356a490d7e879108a5fa67ca4476ac60e9166933e7b0a6"
+  ],
+  "compact_reader": [
+    "scripts/receive_H040_fixed_sync_return105_current_field_and_measured_material_search_after_397_tiles_4f20805d.py",
+    "1e20393309d5b9aa881a6fc2601382eb852b1fc0e99133301c78c7b861e0aa60"
+  ],
+  "previous_measured_run": {
+    "commit": "6c9c5df9204dfad495aae31bdbe1181a81855133",
+    "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+    "bytes": 54137,
+    "sha256": "c12ff9e00e3e30e3b995b2fb0a5eae34d47a6497b32b3bb91d21674b694b975e"
+  },
+  "source_commit": null,
+  "run_id": null,
+  "job_id": null,
+  "archive": null
+}

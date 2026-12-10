@@ -1,0 +1,29 @@
+{
+  "schema": "q151-H040-fine-gram-original-shoulder-Fourier-tables-v1",
+  "entry": [
+    "scripts/contact_H040_soft_free270_continue_with_original_Fourier_tables_for_each_shoulder_grid_4f20805d.py",
+    "a03e7a6d4187240e6907b119fb121617230d56e1feac706a53cf1b05ac3c8b23"
+  ],
+  "spline_worker": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_field_with_original_shoulder_spline_values_4f20805d.py",
+    "7a133c4a7f44442005df9b2806a24821783602ba74cdbb6a37f1e08a1c7859dd"
+  ],
+  "spline_request": [
+    "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_original_shoulder_spline_values_4f20805d.json",
+    "bbbe3507d811d4e6cc178986ddf46a34470850d0bff0bddae42e4a8d4735a7be"
+  ],
+  "fourier_tables": [
+    "scripts/reuse_H040_original_Fourier_tables_within_one_shoulder_angle_grid_4f20805d.py",
+    "1525a47fc8815a3d422b2438c3d2f28523ce2857b815cfaf20009420a75bcbb6"
+  ],
+  "preserved_pressure_inputs": [
+    [
+      "scripts/materialize_H040_soft_free270_retained_pressure_ZIPs_at_the_original_consumers_4f20805d.py",
+      "7d3d7dcab44fc82f4e93c46006f69e32b5cd5ffeeadca9ad5703bd123f4dccb3"
+    ],
+    [
+      "parameters/H040_soft_free270_original_pressure_512_1024_2048_fields_preserved_by_588_4f20805d.json",
+      "144752073777f864e71999db0d6f22efe04c7b7d421d00bed05bc5b445286259"
+    ]
+  ]
+}

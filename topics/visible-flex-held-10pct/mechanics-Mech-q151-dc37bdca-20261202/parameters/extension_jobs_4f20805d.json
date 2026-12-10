@@ -1,15 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 618,
+  "batch": 619,
   "jobs": [
     {
-      "name": "H080-free50-63steps-i63-170tiles-original-spline-value-reuse",
-      "script": "contact_H080_free50_continue_original_uniform_tiles_with_spline_value_reuse_4f20805d.py",
+      "name": "H040-return105-continue-the-601-field-with-preserved-inputs",
+      "script": "contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_free50_63steps_170tiles_with_original_spline_value_reuse_4f20805d.json",
+        "{task}/parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d.json",
         "--plan-sha256",
-        "63e3c80198e242984723bf2f51d16fd1fb55a7cea205ada3afb7ea19b5d448b6",
+        "2dd132db09f86f1769b724837138b671a1c5506a432d08c7b72950ac19c0d5b5",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270",
+        "--tile-rings",
+        "4",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "H040-soft-free270-continue-with-original-Fourier-tables",
+      "script": "contact_H040_soft_free270_continue_with_original_Fourier_tables_for_each_shoulder_grid_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_the_original_Fourier_tables_4f20805d.json",
+        "--plan-sha256",
+        "ed9aafcbc245d2de59734ffc987d7860ee15a2a78104727bac3955f981a06da0",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,17 +41,19 @@
         "--tile-rings",
         "4",
         "--minutes",
-        "270"
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     },
     {
-      "name": "read-H080-sync657-615-reader-failure-context",
-      "script": "read_actual_completed_job_failure_context_4f20805d.py",
+      "name": "read-H080-sync657-615-verified-solver-error",
+      "script": "read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_sync657_original_615_reader_failure_context_4f20805d.json",
+        "{task}/parameters/read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d.json",
         "--plan-sha256",
-        "0113c6f749e70899856b87bdadb88c6098bed071a7e5477ceae9dcd10763e1e0",
+        "5caa0137b0738b7c51b3f28e097a9d6e46fa1c8badd8ed892305500769a109c6",
         "--out",
         "{out}"
       ]

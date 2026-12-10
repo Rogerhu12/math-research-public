@@ -13,7 +13,7 @@ from pathlib import Path, PurePosixPath
 from types import FunctionType
 
 REGISTRY = ["parameters/retained_inputs_for_the_three_measured_588_continuations_4f20805d.json",
-            "58a9661aafd0b2a5af45482ed6978a2ffa8940f460f70489fd0139afe3f005f4"]
+            "720b3330d2efdc5d9f1158c4a218a26c69fc7f50be6c4d38a3e819b53e1e74d2"]
 SCHEMA = "q151-retained-inputs-for-measured-588-continuations-v1"
 
 

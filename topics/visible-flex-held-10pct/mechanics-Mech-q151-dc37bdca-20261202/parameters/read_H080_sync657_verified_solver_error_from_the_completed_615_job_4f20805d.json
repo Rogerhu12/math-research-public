@@ -1,0 +1,20 @@
+{
+  "schema": "q151-sync657-615-verified-solver-error-v1",
+  "entry": [
+    "scripts/read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d.py",
+    "f776dd48553c628ae7f79383a4106fbe77c750bfefed908cd896ef68ce19262a"
+  ],
+  "repository": "Rogerhu12/math-research-public",
+  "jobs": [
+    {
+      "run_id": 48492795085,
+      "job_id": 148967635312,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add",
+      "case": "read-H080-sync657-after-598-positive32-paired-work"
+    }
+  ],
+  "original_context": [
+    "results/runs/48498651100/extension-1-read-H080-sync657-615-reader-failure-context/output/actual_completed_job_failure_context.json",
+    "952e466b9789894171711813e804d4f84dbcb3ebba52191141c15f1b1f334446"
+  ]
+}

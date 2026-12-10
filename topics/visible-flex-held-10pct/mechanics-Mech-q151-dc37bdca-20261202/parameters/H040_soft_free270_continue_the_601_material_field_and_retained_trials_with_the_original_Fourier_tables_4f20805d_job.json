@@ -1,0 +1,22 @@
+{
+  "name": "H040-soft-free270-continue-with-original-Fourier-tables",
+  "script": "contact_H040_soft_free270_continue_with_original_Fourier_tables_for_each_shoulder_grid_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_the_original_Fourier_tables_4f20805d.json",
+    "--plan-sha256",
+    "ed9aafcbc245d2de59734ffc987d7860ee15a2a78104727bac3955f981a06da0",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

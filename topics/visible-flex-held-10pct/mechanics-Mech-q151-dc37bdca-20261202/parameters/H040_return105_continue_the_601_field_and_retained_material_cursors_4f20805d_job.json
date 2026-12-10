@@ -1,0 +1,22 @@
+{
+  "name": "H040-return105-continue-the-601-field-with-preserved-inputs",
+  "script": "contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d.json",
+    "--plan-sha256",
+    "2dd132db09f86f1769b724837138b671a1c5506a432d08c7b72950ac19c0d5b5",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--tile-rings",
+    "4",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}

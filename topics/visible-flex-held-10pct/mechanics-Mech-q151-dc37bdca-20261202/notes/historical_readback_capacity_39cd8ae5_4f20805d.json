@@ -1,0 +1,91 @@
+{
+  "schema": "q151-complete-historical-reader-capacity-retirement-plan-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "39cd8ae504ec8a6217318ee3f61ef0d752f12755",
+  "status": "integrated_before_original_consumers",
+  "purpose": "Reversible storage of 30 old reader JSON bodies in their existing immutable Git source; no numerical calculations or values changed.",
+  "original_files": 30,
+  "original_bytes": 1300606,
+  "pointer_bytes": 20938,
+  "registry": {
+    "path": "results/source_receipts/historical_readback_outputs_capacity_39cd8ae5_4f20805d.json",
+    "bytes": 22373,
+    "sha256": "70feb3bd177c3113018ed259851ca59aa0ec76bee7fd572948433b540d6bd34c",
+    "git_blob": "30f37a5254135d54b63f85069cc38209f1558849"
+  },
+  "helper": {
+    "path": "scripts/restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d.py",
+    "bytes": 14433,
+    "sha256": "709ef9ad5554acef485dd1da9d76c00d449d00a91c153737fae4ee57b2df4e9c",
+    "git_blob": "84be1cf35abf3fa1a4f4f81e30e2d96365b8de4c"
+  },
+  "retirement_net_bytes_excluding_this_note_and_root_hook": 1242862,
+  "restore_entry_integration": "See restore_completed_optimizer_diagnostics_4f20805d.py: invoke restore_readback_outputs() immediately after restore_complete_outputs() and before main(). The default task path is the engineering directory. Two fixed return105 input references in the registry must be restored before the physical entry.",
+  "restoration": "Unchanged598 full-byte restore algorithm with a separate fixed-source closed catalog,30 exact paths in six exact directories, all-target original/pointer preflight, full source mode/blob/size/SHA256/UTF8 checks, full staging, second preflight, atomic replacement and final verification.",
+  "scope_of_helper_diff": "Only docstring, fixed-source/catalog identities, expected count/bytes, exact directory allowlist and excluded capture directory. Mechanical reverse patch reproduces original13600B598 helper exactly.",
+  "original_helper": {
+    "bytes": 13600,
+    "sha256": "7a5e5df1cb14fc8b811aec2842555772a9693c92976ad9f094af1dbe900c6756",
+    "git_blob": "e04cb7d949d7ccd5b1307c6b05e90c62d0b07528"
+  },
+  "verification": {
+    "all30_whole_UTF8_bodies_verified": true,
+    "all30_git_modes_100644_verified": true,
+    "scientific_JSON_values_parsed": false,
+    "REPORT_reference_check": {
+      "source": "parent complete cached REPORT read",
+      "bytes": 99766,
+      "sha256": "050adcf4100c8ffdae40430d5e8925129f13edb63248d5f7357204e2b40c9109",
+      "run_ids_absent": [
+        "48133094082",
+        "48223076918",
+        "48198843510",
+        "48169623466",
+        "48312529361"
+      ],
+      "direct_and_reference_Markdown_links_hits": 0,
+      "report_modified": false
+    },
+    "python_runtime_test_performed": false,
+    "new_diagnostic_or_numerical_job": false,
+    "scope_note": "No artifacts, binary arrays, figures, source frames, other sessions or topic files retired."
+  },
+  "not_double_counted": [
+    "Batch 598: 85 prior archived bodies",
+    "Batch 615: four source archives",
+    "131 earlier exact aliases"
+  ],
+  "metadata_only_followup": "Six additional historical reader directory metadata calls were blocked by 403; they are neither treated as empty nor included.",
+  "directory_summaries": [
+    {
+      "path": "results/runs/48133094082/extension-1-read-H020-free295-480-current-with-signed-six-step-history/output",
+      "files": 2,
+      "bytes": 111327
+    },
+    {
+      "path": "results/runs/48169623466/extension-1-read-H040-return105-after-the-490-quality-continuation/output",
+      "files": 1,
+      "bytes": 81275
+    },
+    {
+      "path": "results/runs/48198843510/extension-1-read-H020-free295-501-current-and-minimum-measured-paired-work/output",
+      "files": 2,
+      "bytes": 107244
+    },
+    {
+      "path": "results/runs/48223076918/extension-1-read-H040-return105-after-the-510-quality-continuation/output",
+      "files": 4,
+      "bytes": 151053
+    },
+    {
+      "path": "results/runs/48223076918/extension-1-read-H080-fixed-free50-after-the-510-recent-total-gradient-continuation/output",
+      "files": 1,
+      "bytes": 88754
+    },
+    {
+      "path": "results/runs/48312529361/extension-1-receive-H080-sync657-original-558-successful-reader-JSON/output/original_558_reader",
+      "files": 20,
+      "bytes": 760953
+    }
+  ]
+}

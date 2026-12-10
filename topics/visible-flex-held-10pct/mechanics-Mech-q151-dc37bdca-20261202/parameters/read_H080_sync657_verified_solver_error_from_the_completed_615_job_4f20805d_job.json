@@ -1,0 +1,12 @@
+{
+  "name": "read-H080-sync657-615-verified-solver-error",
+  "script": "read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d.json",
+    "--plan-sha256",
+    "5caa0137b0738b7c51b3f28e097a9d6e46fa1c8badd8ed892305500769a109c6",
+    "--out",
+    "{out}"
+  ]
+}

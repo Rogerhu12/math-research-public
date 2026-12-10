@@ -148,9 +148,11 @@ def sync310_geometry(stage, cache=None):
 CONTINUED_588_CASES = [
     "H040-return105-continue-588-field-with-preserved-synchronous-frame",
     "H040-soft-free270-continue-588-field-with-original-spline-cache",
-    "H080-return310-continue-588-field-with-preserved-M20-frame-and-phase"
+    "H080-return310-continue-588-field-with-preserved-M20-frame-and-phase",
+    "H040-return105-continue-the-601-field-with-preserved-inputs",
+    "H040-soft-free270-continue-with-original-Fourier-tables"
 ]
-CONTINUED_588_HELPER = ["scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py","23deb36acfdc068b6a124998fcac5afdab6aab43746e186a6a5bdd27cde409c2"]
+CONTINUED_588_HELPER = ["scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py","acef50e86c0146c733cbfe6e56db0334e2cfe90ec04db6cf101252dcb6e94e6b"]
 
 
 def continued_588_inputs(stage, cache=None):

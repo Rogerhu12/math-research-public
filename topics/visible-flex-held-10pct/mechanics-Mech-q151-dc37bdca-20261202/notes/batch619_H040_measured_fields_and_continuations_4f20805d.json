@@ -1,0 +1,615 @@
+{
+  "schema": "q151-batch619-H040-real-fields-restart-and-administrative-context-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 619,
+  "previous": {
+    "commit": "3aa60c068fb882105c10fbb99fe270d1da660c08",
+    "parent": "64a2148c2d16646457da578099e7451e86408696",
+    "root_tree": "7d59d85b5938568ec9d449d909cc8b1598955751",
+    "current_head": "3aa60c068fb882105c10fbb99fe270d1da660c08",
+    "engineering_tree": "a8e8659f1726dfa34bf7c5964975859f3f0ef255",
+    "engineering_bytes": 198909627,
+    "files": 11,
+    "attempts": 1
+  },
+  "source": {
+    "producer_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+    "reader_commit": "229d5496cd11bb7a27d07a851e27d3b1ea346f6f",
+    "reader_run": 48495121243,
+    "reader_jobs": [
+      148975445100,
+      148975445141
+    ],
+    "both_reader_steps_7_10_11_12": "success",
+    "receipts": [
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/actual_H040_fixed_sync_return105_current_field_and_measured_search.json",
+        "bytes": 54137,
+        "sha256": "c12ff9e00e3e30e3b995b2fb0a5eae34d47a6497b32b3bb91d21674b694b975e",
+        "git_blob": "a37dd89f830f4557bd25174970ec4e6b14b7745a",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      },
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-return105-after-601-preserved-synchronous-frame/output/H040_return105_actual_total_gradient_producer_and_records.json",
+        "bytes": 85750,
+        "sha256": "77b353423c688b9ef7a27aca2615233bf278582a6c8a14f8f3bf711ae5b7d142",
+        "git_blob": "f2baef7e6fc9aa4054d2ff84da761b40bfe37eb0",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      },
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-soft-free270-after-601-original-spline-value-continuation/output/actual_held_curvature_field_and_fine_gram_search_registration.json",
+        "bytes": 73438,
+        "sha256": "6538f59cca05adcb1583c3ceff7dd9f4c20de88d9017a0451024ad547b56020a",
+        "git_blob": "6d71baa63c6046ed80b3f494ef30d54e01de97d4",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      },
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-soft-free270-after-601-original-spline-value-continuation/output/restore_2453_measured_field_and_material_sources.json",
+        "bytes": 29288,
+        "sha256": "85fc10606e8980718dcda0023274fb71bdf0ae3d31a3b01781189dba601fe2fc",
+        "git_blob": "acf54d178cce90482d2761623b37b3285c781e84",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      },
+      {
+        "path": "results/runs/48495121243/extension-1-read-H040-soft-free270-after-601-original-spline-value-continuation/output/H040_observed_original_shoulder_spline_reuse.json",
+        "bytes": 1668,
+        "sha256": "58e1f621b2110a8f8e0c835dffd6718560247a8fe478b6b391490c307717d505",
+        "git_blob": "4cdc2a92de91d77389d936c20c7f1209e4d67ec5",
+        "ref": "6c9c5df9204dfad495aae31bdbe1181a81855133"
+      }
+    ]
+  },
+  "fixed_return105": {
+    "archive": {
+      "archive_bytes": 9605849,
+      "archive_id": 16376315664,
+      "archive_name": "q151-extension-48455453980-1-H040-return105-continue-588-field-with-preserved-synchronous-frame",
+      "archive_sha256": "48cacb6c3153485552b3290132a8c0bb86ef91d1d81debd830f803efda13acd9",
+      "job_id": 148842339440,
+      "run_id": 48455453980,
+      "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21"
+    },
+    "accepted_prefix_verified": true,
+    "previous": 63,
+    "current": 70,
+    "current_field": {
+      "C_over_C0": -0.3978829904134133,
+      "amplitude_ratio": 1.1475378353859944,
+      "bending_J": 0.04219831847847577,
+      "constraint_residual": 3.1086244689504383e-15,
+      "contact_J": 0.000031535553129518854,
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "drive_torque_Nm": -0.047223132574707886,
+      "finger_J": 0,
+      "finger_N": [
+        2.8452495323572875,
+        2.845203677898323
+      ],
+      "finger_area_mm2": [
+        1.3697465187273583,
+        1.3697465187273583
+      ],
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "lower_drive_torque_Nm": -0.0206873802140319,
+      "lower_yaw_correlation": 0.9999931284623507,
+      "membrane_J": 0.0004435484498242905,
+      "operator_identity": "2f601c3f551a3710f8c5f17ba6aaf8022473efe9513a031b14d73aa533f87fa5",
+      "projected_C_mm": -3.5719074218112823,
+      "projected_S_mm": 9.662708475960152,
+      "projected_inf": 0.0014107015466697055,
+      "projected_l2": 0.0015113170070091978,
+      "proper_pose": true,
+      "shell_J": 0.04264186692830006,
+      "source_rule": "g5t1024_rect8",
+      "total_potential_J": 0.042673402481429576,
+      "upper_drive_torque_Nm": -0.026535752360675985,
+      "upper_pose_min_correlation": 0.9994777267637523,
+      "x_sha256": "2e47fd51dd4d6a860f392a4eda981db05c2fdea21abaf8272776b28f58e697c5"
+    },
+    "rect4_projected_inf": 0.0014135528020523475,
+    "rect4_to_8_projected_inf": 0.00000804847548865188,
+    "current_direction": {
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "delta": "a802106fd11be46718bcba1a8844c43f594956569ee50496eaf3e55e183e6014",
+      "i": 70,
+      "mode": "recent positive total-gradient L-BFGS with scalar inverse seed",
+      "parent_projected": "85f3fa1e89de88335d8c444d6fcbeedca45215e1b981a640715ffcfa5881baca",
+      "parent_x": "2e47fd51dd4d6a860f392a4eda981db05c2fdea21abaf8272776b28f58e697c5",
+      "slope_Nmm": -2.5866845076662104e-12,
+      "source": {
+        "bytes": 18176,
+        "member": "return105_direction_history/70/direction.npz",
+        "sha256": "f39a1032d89fd707429fe7716fad93553e7380e7063a425c958184b7417c6231"
+      },
+      "trials": [
+        {
+          "alpha": 1,
+          "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "decision": null,
+          "original_replay": false,
+          "projected": null,
+          "rectangle": null,
+          "source": {
+            "bytes": 7103,
+            "member": "return105_direction_history/70/trial_0x1.0000000000000p+0.npz",
+            "sha256": "05aee63e85233d67ec7957f117e9db469b8a56ccb5d765ea12e77606fb602f0c"
+          },
+          "uniform": {
+            "done": 1505,
+            "member": "material_fields/11880ef6598408817dc0ed2dce02a70eb41764f1ef19edd73c25f234932af596_374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb/g5t1024/original_uniform_tiles/current_source_partial.npz",
+            "payload": [
+              "977d996b26975313eb04944e9dfea3193143daaf7b00e75e4a0d8e5ea29440e2",
+              "359e16e709151b46be14a44a0cacdbdabd9e72ba7b7c29f3174a6263334015f3",
+              "e650726d34b5e8f06819b10d09fe15bef75b9f265d2d352157ab7aafebe85bbd"
+            ],
+            "total": 2218
+          },
+          "x": "11880ef6598408817dc0ed2dce02a70eb41764f1ef19edd73c25f234932af596"
+        }
+      ]
+    },
+    "stationary": false,
+    "independent_source_and_face_checks": "pending",
+    "prior_request": {
+      "path": "parameters/H040_return105_continue_63_steps_and_1261_tiles_with_preserved_inputs_4f20805d.json",
+      "bytes": 4299,
+      "sha256": "e8fef3632559e65e15eb09f6552ddff4008d266ac72bf734afcc953d6298c9bd",
+      "git_blob": "c9b2f893145a02be716235e297b01ea9cf6780de",
+      "ref": "3aa60c068fb882105c10fbb99fe270d1da660c08"
+    },
+    "preserved_keys_except": [
+      "received",
+      "archive",
+      "expected_parent_execution",
+      "previous_readback"
+    ]
+  },
+  "soft_free270": {
+    "archive": {
+      "run_id": 48455453980,
+      "job_id": 148842339449,
+      "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+      "archive_id": 16375387015,
+      "archive_name": "q151-extension-48455453980-1-H040-soft-free270-continue-588-field-with-original-spline-cache",
+      "archive_bytes": 3419838,
+      "archive_sha256": "bf4cfd74101f382add4b36a7686159da0097a533968cf6241b79ec20dac15d69"
+    },
+    "comparison": "same accepted prefix, subsequent committed updates",
+    "previous": 9,
+    "current": 10,
+    "last_accepted": {
+      "i": 9,
+      "x": "19e4586fca31b48bf73c2231285cd99c6ba2284e3c9042ecc307cc8f5b14b86a",
+      "d": "3b3ace2f586dd518e59293a7da7c01e1d764e48aca67688fe3c64fe8d0fbe755",
+      "alpha": 0.18118950659201918,
+      "residual": 0.015136132912614233,
+      "shift": 92.36830553753876
+    },
+    "field": {
+      "membrane_J": 0.0008604413363515615,
+      "bending_J": 0.036662490013020056,
+      "shell_J": 0.03752293134937162,
+      "min_area_ratio": 0.9991930259467268,
+      "quadrature_strain_extrema": {
+        "middle_min": -0.0011775723957512733,
+        "middle_max": 0.0016403931901949082,
+        "exterior_min": -0.012630775183794272,
+        "exterior_max": 0.005616573590458417,
+        "interior_min": -0.005206413215275809,
+        "interior_max": 0.012520520478181184
+      },
+      "source_rule": "g5t4096",
+      "x_sha256": "19e4586fca31b48bf73c2231285cd99c6ba2284e3c9042ecc307cc8f5b14b86a",
+      "d_sha256": "3b3ace2f586dd518e59293a7da7c01e1d764e48aca67688fe3c64fe8d0fbe755",
+      "total_potential_J": 0.04239370049285172,
+      "contact_J": 0.00002661987425295738,
+      "finger_J": 0.004844149269227139,
+      "drive_torque_Nm": -0.0000014235863302684558,
+      "upper_drive_torque_Nm": -0.0000014235863302684558,
+      "lower_drive_torque_Nm": 0,
+      "finger_N": [
+        2.2008915217715295,
+        2.199510276066244
+      ],
+      "finger_travel_mm": [
+        2.2008246985342583,
+        2.201060922549821
+      ],
+      "finger_area_mm2": [
+        1.8914925660615656,
+        1.8914925660615656
+      ],
+      "C_over_C0": -0.7401554621415981,
+      "projected_C_mm": -6.644583589187301,
+      "projected_S_mm": 0.000013321766056586936,
+      "amplitude_ratio": 0.7401554621430857,
+      "projected_inf": 0.015136132912614233,
+      "projected_l2": 0.031858086105060184,
+      "constraint_residual": 2.3869795029440866e-15,
+      "operator_identity": "6c098c8e540cb0c62ec41efafba958213e14220748620d229e70275313d7b289",
+      "upper_pose_min_correlation": 0.9997124038536707,
+      "lower_yaw_correlation": 1.0000650468414218,
+      "proper_pose": true
+    },
+    "current_direction": {
+      "i": 10,
+      "parent": [
+        "19e4586fca31b48bf73c2231285cd99c6ba2284e3c9042ecc307cc8f5b14b86a",
+        "3b3ace2f586dd518e59293a7da7c01e1d764e48aca67688fe3c64fe8d0fbe755"
+      ],
+      "gradient": "7d8f80139128ef4ec32f410500f2408aac156ac8fb5ff7ee5ed474e64aee734c",
+      "delta": "9b888b4bd0f6c8961ef10318182d33d562739d4178b19ebb42113f9d58b753ac",
+      "radius": 0.00006467336635867012,
+      "shift": 198.43497037507063,
+      "potential_Nmm": 42.393700492851714,
+      "member": [
+        "surface_search/10/direction.npz",
+        60142,
+        "424629a52b0356dd2dc868e37f27c838dc028d9e860c26376b680f79ab753764"
+      ],
+      "trials": [
+        {
+          "point": [
+            "cabd8a49b61276602b6d61751ae5bf589cec01d9316ff17ceb48fb01fd2fbbbd",
+            "9dcb2180e48686e081d66f190d041140a8bd556057f3679cd45f2ef8e36bca49"
+          ],
+          "alpha": 1,
+          "member": [
+            "surface_search/10/trial_0x1.0000000000000p+0.npz",
+            20376,
+            "5dc1a04ab3796b80e0dfabc8594314c2406adc5ddc3951d0fdc2c944b26db316"
+          ],
+          "observed_residual": null
+        }
+      ]
+    },
+    "current_trial_material": {
+      "x": "cabd8a49b61276602b6d61751ae5bf589cec01d9316ff17ceb48fb01fd2fbbbd",
+      "d": "9dcb2180e48686e081d66f190d041140a8bd556057f3679cd45f2ef8e36bca49",
+      "rule": "g5t4096",
+      "next_tile": 395,
+      "tiles": 2218,
+      "remaining": 1823,
+      "schedule": "c27eee8914efbca88c73886138404593d2fffe6f0b3dcda0ceab2df4688ce9fd",
+      "payload": [
+        "c09c19e870cc5fe8627b92d3625726a5a4063715dc87048f3fae9282ef51f305",
+        "c2926afd70c5f4a6db5c31f254d0c8b8671d7e858353c0acc60a85ac5744ee5d",
+        "290aa017589e8cc16a8e255a9997e35a4b569f5cfe1fc8d6941b20eb4bdc8b64"
+      ],
+      "member": [
+        "fields/cabd8a49b61276602b6d61751ae5bf589cec01d9316ff17ceb48fb01fd2fbbbd_9dcb2180e48686e081d66f190d041140a8bd556057f3679cd45f2ef8e36bca49/g5t4096/original_uniform_tiles/current_source_partial.npz",
+        37260,
+        "eb5616a180f2f17a7cca4fd3d75b49e561d94aaca6112fd659663669c9c5643c"
+      ]
+    },
+    "stationary": false,
+    "independent_sources": {},
+    "face_grids": {},
+    "prior_requests": [
+      {
+        "path": "parameters/H040_soft_free270_continue_9_steps_and_1460_uniform_material_tiles_inner_4f20805d.json",
+        "bytes": 3627,
+        "sha256": "1a16c4b5fc69baf3b298e25ae1718ef2e85328871197be68d866d078918f3946",
+        "git_blob": "37877cee5b523521cbacba0f8d5235e8c88dafda",
+        "ref": "3aa60c068fb882105c10fbb99fe270d1da660c08"
+      },
+      {
+        "path": "parameters/H040_soft_free270_continue_9_steps_and_1460_uniform_material_tiles_with_the_signed_git_cycle_4f20805d.json",
+        "bytes": 2211,
+        "sha256": "a5dcd551c99ecde46f2f3224b03e6b3380713a4112edb89f82b1efc31b820433",
+        "git_blob": "c0c5f1820822c011e4539f3a4ca72a6eef9331ff",
+        "ref": "3aa60c068fb882105c10fbb99fe270d1da660c08"
+      },
+      {
+        "path": "parameters/H040_soft_free270_continue_9_steps_and_1460_uniform_material_tiles_with_K20_ancestry_4f20805d.json",
+        "bytes": 2065,
+        "sha256": "4d6edfbaf9e6e4875fbfdd450475ad2f95f5f195e107eb2f536674ec38fcfd4a",
+        "git_blob": "977b68462ce1f73ca137938f0251ad0545a43eef",
+        "ref": "3aa60c068fb882105c10fbb99fe270d1da660c08"
+      },
+      {
+        "path": "parameters/H040_soft_free270_continue_9_steps_and_1460_uniform_material_tiles_with_recovered_M16_phase_4f20805d.json",
+        "bytes": 1288,
+        "sha256": "2c6611fde14e512127d0df1bde45250fca666b88ef838f03edd1bfc12f706625",
+        "git_blob": "d36cc3b5cda11dbbae36197b5c001c35b2513fec",
+        "ref": "3aa60c068fb882105c10fbb99fe270d1da660c08"
+      },
+      {
+        "path": "parameters/H040_soft_free270_continue_9_steps_and_1460_tiles_with_original_shoulder_spline_values_4f20805d.json",
+        "bytes": 1340,
+        "sha256": "6785dc330f43722598e1f582d585f3865f9f9b1187372a3422bbd6a64baa41be",
+        "git_blob": "9a74977707d4e5525c704b3414cee1d44ee45168",
+        "ref": "3aa60c068fb882105c10fbb99fe270d1da660c08"
+      }
+    ],
+    "changed_keys_by_level": [
+      [
+        "continued_archive",
+        "continued_receipt",
+        "continued_restore"
+      ],
+      [
+        "inner_request"
+      ],
+      [
+        "transport_plan"
+      ],
+      [
+        "earlier_request"
+      ],
+      [
+        "delegate_request"
+      ]
+    ],
+    "spline_observation": {
+      "hits": 17535894,
+      "misses": 19506,
+      "bypassed": 0,
+      "original_miss_time_ns": 3006254191,
+      "lookup_time_ns": 149007112728
+    },
+    "fourier_reuse": {
+      "scope": "Only the unchanged trig calls for the same psi grid, mode object and trig function. Strong identity checks for mode and trig, weak identity for the grid. Previous spline context installed first; the original observer and scientific reader remain authoritative.",
+      "review": [
+        "Original _shoulder obtains shared odd/even mode arrays once and passes them into the six JET_ORDERS _fourier calls.",
+        "key=(id(modes),id(trig),common), with strong mode/ufunc references and identity recheck.",
+        "Weakref identity check prevents an old psi finalizer clearing tables for a newer psi.",
+        "_inverse_phi completes in-place updates before _fourier; subsequent psi use is read-only.",
+        "Original matrix contractions/einsum and resulting z/inlet updates do not write to cached trig tables.",
+        "Return values do not retain psi; scoped instance globals and finally restoration prevent cross-model reuse."
+      ],
+      "measured_gain": null,
+      "gate_change": false
+    }
+  },
+  "original_thresholds": {
+    "stationarity": 0.00002,
+    "adjacent_relative": 0.02
+  },
+  "checks": [
+    "original_5",
+    "original_8",
+    "original_9",
+    "original_10",
+    "original_11",
+    "original_12",
+    "old_reg",
+    "selector_0",
+    "selector_1",
+    "small_helper_original",
+    "dispatcher_original",
+    "fixed_actual",
+    "fixed_inputs",
+    "soft_actual",
+    "soft_inputs"
+  ],
+  "changed_inputs_and_code": [
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 10339,
+      "sha256": "1fc7a49fc30c38787c737de43a1f7af0125a6c8408ff55fd4753e797c24e796a",
+      "git_blob": "dc950758c087e3817da55e44dfb9f45f6ac2a6f1"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 99952,
+      "sha256": "53d3145ec942be9460c46966a132c85f76eb2649203f39c8c4aac941172c8111",
+      "git_blob": "d7f2575c98e27217e9a91686c4370c730cf8e756"
+    },
+    {
+      "path": "parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d.json",
+      "bytes": 4308,
+      "sha256": "2dd132db09f86f1769b724837138b671a1c5506a432d08c7b72950ac19c0d5b5",
+      "git_blob": "9cf870ee32e55f3228735618afa5f3139e12b8ff",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_return105_continue_the_601_field_and_retained_material_cursors_4f20805d_job.json",
+      "bytes": 591,
+      "sha256": "7c27add752b7fe6c34d3e80190f0c65a66b36214d0d340ffd4e35aad1c2ebd92",
+      "git_blob": "0618048dc6d4965075bf235eac9b0ad556ef3421",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/read_H040_return105_after_the_verified_601_field_continuation_4f20805d_template.json",
+      "bytes": 2181,
+      "sha256": "21a3f7108564f8c0c195bfcce2ee2967c7e234ede05a36f54b33cbe4b4ebe160",
+      "git_blob": "5f55a8065643a0622d36a55e089208e3730b3b37",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_inner_4f20805d.json",
+      "bytes": 3626,
+      "sha256": "2a0634607dd0bccaf7abdba4839988ab0cab40c3847d49f9a1ea780198e40524",
+      "git_blob": "0d4985245cb20fd9979827a96c5550a082c224fa",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_the_signed_git_cycle_4f20805d.json",
+      "bytes": 2214,
+      "sha256": "061e58f61120cb8726dd78d2a76b6863d559702e75713423a9bc19b6da05606e",
+      "git_blob": "b1ea88057954b830aa7d568ccb8ca500d06ee64e",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_K20_ancestry_4f20805d.json",
+      "bytes": 2068,
+      "sha256": "421fb67c0b39e1f4b83d73b93045a4921b8f9eab4022d4a6b5031526de5af8cb",
+      "git_blob": "75b8b9f2b140ae01bca2b37a996e595f53718c94",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_recovered_M16_phase_4f20805d.json",
+      "bytes": 1291,
+      "sha256": "864d10118d20543b3c8618b7793fef6bd7cabfa63d25d0d733d596dea6518b3d",
+      "git_blob": "f92a5e66815e7ec00eeee719c421d3580b23b42d",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_original_shoulder_spline_values_4f20805d.json",
+      "bytes": 1343,
+      "sha256": "bbbe3507d811d4e6cc178986ddf46a34470850d0bff0bddae42e4a8d4735a7be",
+      "git_blob": "c265afa9a283ffc1e7d62a8c12b862be397afbf4",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_the_original_Fourier_tables_4f20805d.json",
+      "bytes": 1345,
+      "sha256": "ed9aafcbc245d2de59734ffc987d7860ee15a2a78104727bac3955f981a06da0",
+      "git_blob": "6b5605515d673e6b845fac3e30006aa660f91a0a",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/H040_soft_free270_continue_the_601_material_field_and_retained_trials_with_the_original_Fourier_tables_4f20805d_job.json",
+      "bytes": 631,
+      "sha256": "6b077f2e2359c141fc0e4b9f583aeb41c9c6cf81c4553617d7227bc8ce74e789",
+      "git_blob": "53129009ee9ef92df55b89a436a183d150ea4920",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/read_H040_soft_free270_after_the_601_field_continuation_with_original_Fourier_tables_4f20805d_template.json",
+      "bytes": 3257,
+      "sha256": "e5b7a354b4c4e2066c89fd425f0b1670d9625b102c6cf9b3fb724bdcb35981b9",
+      "git_blob": "0bd4110ab9d4cd5bfe4f71ebb5a40b56eaf316e6",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "scripts/contact_H040_soft_free270_continue_with_original_Fourier_tables_for_each_shoulder_grid_4f20805d.py",
+      "bytes": 4329,
+      "sha256": "a03e7a6d4187240e6907b119fb121617230d56e1feac706a53cf1b05ac3c8b23",
+      "git_blob": "c999981d8e6ac5fa0d78360608206d7fc8c0b01a",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "scripts/read_H040_soft_free270_original_material_field_and_shoulder_Fourier_tables_4f20805d.py",
+      "bytes": 4708,
+      "sha256": "9c0ff0d8060b2f606ceea6bfce953ace3a8a4904fb5905e35870a8eb3bb35cac",
+      "git_blob": "c326d121da1fb9886ed99b80aab8fef2b450ccb0",
+      "ref": "59cfabd0f2143b1707fbe2dde3a71de423c3c151"
+    },
+    {
+      "path": "parameters/retained_inputs_for_the_three_measured_588_continuations_4f20805d.json",
+      "bytes": 5367,
+      "sha256": "720b3330d2efdc5d9f1158c4a218a26c69fc7f50be6c4d38a3e819b53e1e74d2",
+      "git_blob": "ca7a1c305eba19a5f57d811e89c660f72959e1c2",
+      "ref": "dc86a56e20790c23905f792d86d367fcecc683e3"
+    },
+    {
+      "path": "scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py",
+      "bytes": 7077,
+      "sha256": "acef50e86c0146c733cbfe6e56db0334e2cfe90ec04db6cf101252dcb6e94e6b",
+      "git_blob": "30db270259d2396f9b62ece00e2bfc9798815ba9",
+      "ref": "dc86a56e20790c23905f792d86d367fcecc683e3"
+    },
+    {
+      "path": "scripts/preload_preserved_H080_native_inputs_at_registered_paths_4f20805d.py",
+      "bytes": 13892,
+      "sha256": "f54688b4c00c947dde3792767e5acad0bbc3eba1ce4ae54feb0ddb10a5f47ad2",
+      "git_blob": "921127a04377df99a59d3e6858585aea5a21bd38",
+      "ref": "dc86a56e20790c23905f792d86d367fcecc683e3"
+    },
+    {
+      "path": "scripts/reuse_H040_original_Fourier_tables_within_one_shoulder_angle_grid_4f20805d.py",
+      "bytes": 7703,
+      "sha256": "1525a47fc8815a3d422b2438c3d2f28523ce2857b815cfaf20009420a75bcbb6",
+      "git_blob": "746ed9cb8acd195f7b68dacdb4893521647beedc",
+      "ref": "dfb1e1a1dfcac757d7d8eaec8c781ac40a31e763"
+    },
+    {
+      "path": "scripts/read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d.py",
+      "bytes": 8608,
+      "sha256": "f776dd48553c628ae7f79383a4106fbe77c750bfefed908cd896ef68ce19262a",
+      "git_blob": "ed63bce99d5b405922976a39907e196fff01bdb7",
+      "ref": "4002a3ac12c381e838ab1a623c8aef69193218eb"
+    },
+    {
+      "path": "parameters/read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d.json",
+      "bytes": 753,
+      "sha256": "5caa0137b0738b7c51b3f28e097a9d6e46fa1c8badd8ed892305500769a109c6",
+      "git_blob": "07a4c7758a58a7bb4803877bd1b36b1f0d259c46",
+      "ref": "4002a3ac12c381e838ab1a623c8aef69193218eb"
+    },
+    {
+      "path": "parameters/read_H080_sync657_verified_solver_error_from_the_completed_615_job_4f20805d_job.json",
+      "bytes": 409,
+      "sha256": "3f5ab12430d40a9c93500af126a0084ebde9bc168ecf1598df40fe0ff59e52cd",
+      "git_blob": "8947837c0f2c98eea9d24b78bea920eed946483e",
+      "ref": "4002a3ac12c381e838ab1a623c8aef69193218eb"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1937,
+      "sha256": "b96c09f6209a5d7f8a194b71bd15bc225af9e7b25cf82552ee5a6342f5d23127",
+      "git_blob": "9db71b8a25cdfb3707a53e0ca6cc8159c0665ba6"
+    }
+  ],
+  "fixed_git_storage": {
+    "catalog": {
+      "path": "results/source_receipts/historical_readback_outputs_capacity_39cd8ae5_4f20805d.json",
+      "bytes": 22373,
+      "sha256": "70feb3bd177c3113018ed259851ca59aa0ec76bee7fd572948433b540d6bd34c",
+      "git_blob": "30f37a5254135d54b63f85069cc38209f1558849",
+      "ref": "d007675f7123338b667a06d2fc8b2c7486abe415"
+    },
+    "helper": {
+      "path": "scripts/restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d.py",
+      "bytes": 14433,
+      "sha256": "709ef9ad5554acef485dd1da9d76c00d449d00a91c153737fae4ee57b2df4e9c",
+      "git_blob": "84be1cf35abf3fa1a4f4f81e30e2d96365b8de4c",
+      "ref": "d007675f7123338b667a06d2fc8b2c7486abe415"
+    },
+    "note": {
+      "path": "notes/historical_readback_capacity_39cd8ae5_4f20805d.json",
+      "bytes": 4338,
+      "sha256": "6473aeb5cfae19e401e2cffff7f3d6bd1cbafc8723fd1c3acac4f0171f93d175",
+      "git_blob": "e024e5dda946d6a849b8653215f7ea3a6ca7ec0c"
+    },
+    "net_bytes_before_unrelated_edits": 1238327,
+    "unchanged_original_identities": 30,
+    "step_6": "Full registry checks before and after restoration. Signed historical 510 quality and root readback are restored before the return105 worker consumes them."
+  },
+  "sync657": {
+    "observation": {
+      "path": "results/runs/48498651100/extension-1-read-H080-sync657-615-reader-failure-context/output/actual_completed_job_failure_context.json",
+      "bytes": 12134,
+      "sha256": "952e466b9789894171711813e804d4f84dbcb3ebba52191141c15f1b1f334446",
+      "git_blob": "b438e08c947ef263a6ee7a598fd72487fc992689",
+      "ref": "15e071a73ab6aa85dcd4a4da900a1ff27db9ae13"
+    },
+    "execution": {
+      "run_id": 48498651100,
+      "attempt": 1,
+      "source_commit": "3aa60c068fb882105c10fbb99fe270d1da660c08",
+      "case": "read-H080-sync657-615-reader-failure-context"
+    },
+    "job": {
+      "id": 148967635312,
+      "run_id": 48492795085,
+      "head_sha": "67a88207cab41c016092e01ce9c245ebffc87add",
+      "run_attempt": 1,
+      "name": "read-H080-sync657-after-598-positive32-paired-work",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-10T07:06:25Z",
+      "completed_at": "2026-12-10T07:25:25Z"
+    },
+    "failed_step": {
+      "number": 7,
+      "name": "Run the requested shell calculation",
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-10T07:25:01Z",
+      "completed_at": "2026-12-10T07:25:09Z"
+    },
+    "previous_log": {
+      "bytes": 633034,
+      "sha256": "4f9797cdfd3b5e60542310f18c9a37e536a6a32bdd0a108e93a4114fd1ebe6c6",
+      "total_lines": 3183,
+      "matched_in_tail": 0
+    },
+    "new_check": "Only stack and error markers from the verified original step interval after whole-log hash check. No material integrations or scientific recovery claimed."
+  }
+}
