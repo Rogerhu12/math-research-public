@@ -1,0 +1,8 @@
+{
+  "source_commit": "2e194e2425c41a8fc7449f1447886f505e3a70c7",
+  "retained_current_manifest": "results/runs/48618118933/extension-1-H080-return310-same-step-15-supplemental-rule-g5t8192/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 67261,
+  "tracked_directory_before_bytes": 199415176,
+  "registry_sha256": "37cf7edb4cd6d57f3118fe4668d1c2109fd47f42ea6f3dedfa022efe7b5a0405"
+}
