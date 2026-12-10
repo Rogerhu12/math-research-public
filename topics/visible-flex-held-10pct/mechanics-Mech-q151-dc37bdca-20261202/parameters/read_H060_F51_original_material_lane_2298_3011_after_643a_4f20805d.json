@@ -1,0 +1,44 @@
+{
+  "entry": [
+    "scripts/read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+    "00b1c75bd63515c60f3891afe4023281749d733947d316b9e484611d788f6ed3"
+  ],
+  "physical_entry": [
+    "scripts/measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
+    "cfd7d5d4c6f1621c4da945aed7a0d97a0f6d309c6d81f5b43a77a4e02358bb39"
+  ],
+  "physical_plan": [
+    "parameters/measure_H060_F51_original_material_lane_2298_3011_4f20805d.json",
+    "2113eed10e434543ca38438981a85496a9c1836340af42b1d5cac2da0832295a"
+  ],
+  "physical_job": [
+    "parameters/measure_H060_F51_original_material_lane_2298_3011_4f20805d_job.json",
+    "e8cddf0f3640c04536052fa2de46b6302cf10ad130504d64f554fcd0f8222f86"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "original_execution": {
+    "run_id": 48530758942,
+    "job_id": 149097362445,
+    "source_commit": "1a10faa103ca931a720977881e7311c1bbefa75b",
+    "attempt": 1,
+    "case": "H060-F51-preserve-original-paired-material-lane-2298-3011"
+  },
+  "archive": {
+    "run_id": 48530758942,
+    "job_id": 149097362445,
+    "source_commit": "1a10faa103ca931a720977881e7311c1bbefa75b",
+    "archive_id": 16403684132,
+    "archive_name": "q151-extension-48530758942-1-H060-F51-preserve-original-paired-material-lane-2298-3011",
+    "archive_bytes": 49719820,
+    "archive_sha256": "366bdb09bb9430d39e12ea3a7c5f24982ef8c6a84113819437b3beb2b94b8fd1"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  }
+}

@@ -1,21 +1,47 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 657,
+  "batch": 658,
   "jobs": [
     {
-      "name": "recover-H020-original-K12-K36-inputs-with-stage-specific-raw-targets",
-      "script": "recover_H020_original_natural_frame_by_separate_verified_stage_executions_4f20805d.py",
+      "name": "read-H060-original-paired-lane-872-1585-after-638b",
+      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/recover_H020_original_natural_frame_by_separate_verified_stage_executions_4f20805d.json",
+        "{task}/parameters/read_H060_F51_original_material_lane_872_1585_after_638b_4f20805d.json",
         "--plan-sha256",
-        "b6c3a4ec713f604878263040b64134288c7fb2a3ca66ec3c58cac2ab4eb09622",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "4cc0218e920d9e3ab8cd688a9ac7e19df6cae4eaf26e343597a26c92d1bf3988",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H060-original-paired-lane-1585-2298-after-638b",
+      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_F51_original_material_lane_1585_2298_after_638b_4f20805d.json",
+        "--plan-sha256",
+        "d71f9d0174876d9516ad94f4d3a030381027135fa3961d02aee90c593ea7571b",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
+      ]
+    },
+    {
+      "name": "read-H060-original-paired-lane-2298-3011-after-643a",
+      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_F51_original_material_lane_2298_3011_after_643a_4f20805d.json",
+        "--plan-sha256",
+        "66bc34035416d9a8a8a9f2b12a8cc1b6d2013ec6c1829e1615cd4c5fc25b47da",
+        "--out",
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

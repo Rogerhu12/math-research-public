@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-original-paired-lane-2298-3011-after-643a",
+  "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_F51_original_material_lane_2298_3011_after_643a_4f20805d.json",
+    "--plan-sha256",
+    "66bc34035416d9a8a8a9f2b12a8cc1b6d2013ec6c1829e1615cd4c5fc25b47da",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
