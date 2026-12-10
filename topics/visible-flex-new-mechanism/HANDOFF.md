@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-10 12:01:18 UTC / 90af0f3e754058cd828bd1bd74d37da3aa892e6d**。
 私库最近实际终端 pull 为 **2026-12-10 12:01:11 UTC / f8c17549024750eb0084930a169bfb2335db7202**；QUEUE本会话/2026-12-02进行中。
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差发布后核退旧48471465378，已核4/5成功、6在跑。原8ae463c0/2470ecfe每20min，320min约13:41 UTC到期，12:40前续。
+native **48503650007/J149003933777**（6a0a058d，8ae463c0/2470ecfe）20min实拉；13:41 UTC到期，12:40前续。
 
 无电脑/attach，按根§8/13小文本＋native；App#86 11:22:25拒，全组停≥12min，11:34:27根独探6687a257真写恢复。11:03环境重置，已从main和实回件恢复，未重算。§15 8a90a0f9旧日志无损，09:46全题198261661B。
 
@@ -15,13 +15,9 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：原六标已退；换运动，完整正帽与冻g
+## A root：改运动与真帽
 
-[前H全部真链](notes/2026-12-10-before-the-seven-dimensional-inward-motion-cone-at-the-true-seam.md)。2ec7ce73任拓扑原四端两中点初材路<7.691终>7.81，勿只换补域；994b7b13有限点全相和9215f22c开放桥仍可用。移差d608a825、镜e02c4007、凸包a0933307、内向6687a257。[真Beta帽强制支撑与唯一性](results/R940-the-true-beta-rim-forces-global-support-and-uniqueness-of-a-common-positive-filling-and-both-material-mirrors.md)，径g自动两镜等长，[同深度共同转角](results/R940-two-physical-mirror-meridians-must-share-a-positive-turning-measure-at-the-same-material-depth.md)按每顶实帽验。
-
-48533193271/J149105634747原Beta 462789ad两种端圈全移角art16399617322，后续c515+41fc2771冻g三层.035568ppm保真加512/1024。f349固定真初g之[51d4/48504706316五层](notes/2026-12-10-the-real-paired-return-with-five-positive-layers-remains-far-from-the-fixed-protected-initial-metric.md)出fb18bc99独谱27.242独焦.984974，48509021156/art16399391440返6ffcc094于y=√.5独焦1.00727943独谱.372021，保21760足续。
-
-两相da27eef3；双迹54956be3/48537275109/art16401990801/d9d99678，312/512均无稳反例，保原口。462789ad实口正径GC三档待槽。
+[前H全链](notes/2026-12-10-before-the-next-belt-after-the-common-turning-bound.md)。2ec7ce73原六标任拓扑已退。真Beta口f42e47ba强制支撑/正帽唯一/径g两镜，b2dd6955共同转角，45de7136同口GC寻g待槽；48533193271/J149105634747端圈指标art16399617322与紧凑c515+41fc2771冻g加层，接实回件。另f349两真父fb18bc99独谱27.242与6ffcc094独谱.372021独焦超均仅修复。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
