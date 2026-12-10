@@ -391,3 +391,5 @@
 2026-12-10 12:44:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1598。p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。
 
 2026-12-10 12:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜同步修改 .github/workflows/rank2-sha-register-notes.yml 和课题登记脚本，按根规则第 11、20 条仅从交接页读取比较基准，交接保留数学现状和最近一次已读版本。
+
+2026-12-10 12:51:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1597补证：All elementary divisors from one global matrix。任一约化类型下全局二阶矩阵的奇数位给出高权群所有初等因子；增长对的数目是原通常余秩的一半。
