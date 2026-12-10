@@ -1,0 +1,111 @@
+name: Serre serial fast-forward rebase
+on:
+  push:
+    branches: ['serre-272e3495-rebase-20261210-01']
+permissions:
+  contents: write
+concurrency:
+  group: serre-272e3495-only
+  cancel-in-progress: false
+jobs:
+  rebase:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.ref == 'refs/heads/serre-272e3495-rebase-20261210-01'
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - name: Sparse pulls, rule diffs and individual fast-forwards
+        shell: bash
+        env:
+          RESEARCH_TOKEN: ${{ github.token }}
+          SOURCE_HEAD: ${{ github.sha }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0='http.https://github.com/.extraheader'
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$RESEARCH_TOKEN" | base64 -w0)"
+          git clone -q --no-checkout --branch main --filter=blob:none --depth 1 https://github.com/Rogerhu12/math-research-public.git serre
+          cd serre
+          git config user.name 'Astra-serre-272e3495-20261206'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch -q --no-tags --filter=blob:none --depth 15 origin "refs/heads/serre-272e3495-rebase-20261210-01:refs/remotes/origin/source"
+          test "$(git rev-parse origin/source)" = "$SOURCE_HEAD"
+          test "$(git rev-parse origin/source~1)" = '6d342c7c1a85be0c9d4357583d730a686e9cf20e'
+          git sparse-checkout set --no-cone --stdin <<'PATTERNS'
+          /README.md
+          /topics/serre-uniformity/README.md
+          /topics/serre-uniformity/HANDOFF.md
+          /topics/serre-uniformity/open.md
+          /topics/serre-uniformity/GAPS.md
+          /topics/serre-uniformity/results.md
+          /topics/serre-uniformity/log.md
+          /topics/serre-uniformity/results/R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels.md
+          /topics/serre-uniformity/results/R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field.md
+          /topics/serre-uniformity/results/R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine.md
+          /topics/serre-uniformity/results/R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime.md
+          /topics/serre-uniformity/results/R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment.md
+          /topics/serre-uniformity/results/R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole.md
+          /topics/serre-uniformity/results/R2119-rotation-differences-at-every-individual-supercuspidal-form-including-the-quartic-type.md
+          /topics/serre-uniformity/results/R2119-relative-rank-on-a-single-gross-curve-and-its-cubic-ring-class-step-in-the-original-field.md
+          /topics/serre-uniformity/results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md
+          /topics/serre-uniformity/results/R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support.md
+          /topics/serre-uniformity/results/R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction.md
+          /topics/serre-uniformity/results/R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor.md
+          /topics/serre-uniformity/results/R2119-a-moving-rotation-field-and-exact-cancellation-of-positive-odd-shifted-contacts.md
+          PATTERNS
+          git checkout -q main
+          latest_known='4e9c1f7a077675cbdb3b3e57f9d37b62492945dd'
+          files='topics/serre-uniformity'
+          prove_rules() {
+            if [ "$(git rev-parse HEAD:README.md)" != "6ca87415936647a893e6ea85735f96498077e27f" ] || [ "$(git rev-parse HEAD:$files/README.md)" != "df59a6bfadb0ae5dd37f24ad9c26f7cb6f9bdbc3" ]; then
+              git diff "$latest_known" HEAD -- README.md "$files/README.md"
+              exit 53
+            fi
+            git diff --quiet "$latest_known" HEAD -- README.md "$files/README.md"
+            latest_known="$(git rev-parse HEAD)"
+          }
+          pull_checked() {
+            git pull -q --rebase origin main
+            prove_rules
+          }
+          for c in d76b437348b41c37cf7581efb4557d2800e3856c 05d620b18743b56b8ca75a5c8eed32fcec981534 8346a86341beca8fa15b3f687a37e1aa734eb073 ee3fb3b9889a277fefb6b3209de09493d265177b 476f4e3e8874ff28299b458285796140fe347dbd 92aa5f074c578d675ed730826e7b8ab4c448dd3c 7b94453a6bfbc3b0b7e0e3796e1fe0de73ebb030 b4a4986ced9c22653a7a6118a044ec9c370c011e 2dee579c0e31f4ec9db4f342350c0f1102108ea1 81df45236346cf4caa74f9faa54afeafd3c90706 4524a0dfa7c772de5e5e746fb292237878414a2d 62c1a046b3f95ff2f6ec01751b81de69ae084187 6d342c7c1a85be0c9d4357583d730a686e9cf20e; do
+            pull_checked
+            result_path="$(git diff-tree --no-commit-id --diff-filter=A --name-only -r "$c" -- "$files/results/")"
+            [[ "$result_path" =~ ^topics/serre-uniformity/results/R2119-[a-z0-9-]+\.md$ ]]
+            if git cat-file -e "HEAD:$result_path" 2>/dev/null; then
+              test "$(git rev-parse "HEAD:$result_path")" = "$(git rev-parse "$c:$result_path")"
+              continue
+            fi
+            git diff --quiet "$c^" HEAD -- "$files" ":(exclude)$files/HANDOFF.md"
+            diff -q <(git show "$c^:$files/HANDOFF.md" | sed '/最近读过 README 的提交：/d') <(git show "HEAD:$files/HANDOFF.md" | sed '/最近读过 README 的提交：/d')
+            mapfile -t edited < <(git diff --name-only "$c^" "$c" -- "$files")
+            git restore --source="$c" --staged --worktree --ignore-skip-worktree-bits -- "${edited[@]}"
+            if git diff --cached --name-only | grep -qvE '^topics/serre-uniformity/'; then exit 62; fi
+            python3 - "$latest_known" <<'PY'
+          from pathlib import Path
+          import re,sys
+          f=Path('topics/serre-uniformity/HANDOFF.md')
+          data,n=re.subn(r'最近读过 README 的提交：[^\n]*', '最近读过 README 的提交：'+sys.argv[1]+'。', f.read_text())
+          assert n==1 and len(data.encode())<10000
+          f.write_text(data)
+          PY
+            git add -- "$files/HANDOFF.md"
+            git commit -q -C "$c"
+            until git push -q origin HEAD:refs/heads/main; do
+              git pull -q --rebase origin main
+              prove_rules
+              latest_known="$(git rev-parse origin/main)"
+              python3 - "$latest_known" <<'PY'
+          from pathlib import Path
+          import re,sys
+          f=Path('topics/serre-uniformity/HANDOFF.md')
+          data,n=re.subn(r'最近读过 README 的提交：[^\n]*', '最近读过 README 的提交：'+sys.argv[1]+'。', f.read_text())
+          assert n==1
+          f.write_text(data)
+          PY
+              git add -- "$files/HANDOFF.md"
+              git commit --amend -q --no-edit
+            done
+            echo "SERRE_RESULT=$(git rev-parse HEAD) $result_path"
+          done
+          echo "SERRE_LAST_PUSH=$(git rev-parse HEAD)"
