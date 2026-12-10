@@ -27,3 +27,5 @@
 2026-12-10 02:54:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：Order comparison at every good inert prime and three complete first spheres。以非零标尺的阶数比较消去原整归一的有限例外，p>5 惯性时原整数矩非零给完整 usual 主部有限。Actions 精确枚举 p=17,29,41 的整个首圈，二次矩模 p 分别为7、2、15，故这三枚 usual p-primary 均有限；未断言群为零或无穷素数。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:54:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：The all-depth old matrix alphabet and the integral first moment of the single original coordinate。真 nonbacktracking quaternion 分解把所有层 Weil 图放入同一固定整旧 isometry 群；mixed CB 行各系数统一 O(p)。保全部 signed 谱后整除给 F^ι 乘参考单位，故原单 F 一导由 p^{1-h}Σ_j j b_h(j) 模 p^h 精确读取，不再只读平方周期；所有层强整除仍可同时发生。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:54:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：Balanced lifting, the exact first-last-digit increment, and nonrationality。原行绝对值≤(p+1)/3<p/2，使 mod p 的 Θ 唯一恢复所有整层；下一原矩 digit 为首尾 wild digit 的真相关并须保旧 carry。Cornut–Vatsal 的真 norm 纤维与原非恒定表排除任何固定周期，给每个生成元下 mod p Θ 非有理；不由此排除 S² 因子。完整源稿已逐字收录正式证明。
