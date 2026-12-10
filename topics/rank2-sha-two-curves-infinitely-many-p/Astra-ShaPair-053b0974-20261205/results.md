@@ -464,3 +464,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.376.** [A common denominator from the Gaussian adjoint value](results/R57-three-hundred-seventy-sixth-supplement-one-common-denominator-from-the-gaussian-adjoint-value.md). One old adjoint coefficient clears all four actual period denominators up to exponential cost. The joint height is at most 2s log s + O(s).
 
 - **R57.377.** [Actual reduced denominators and the angular second moment](results/R57-three-hundred-seventy-seventh-supplement-actual-target-denominators-and-the-angular-mean-square.md). Pointwise subconvexity and a maximal angular second moment force actual denominator bounds. A larger mandatory binomial term can be removed exactly in the average.
+
+- **R57.378.** [An integral bracket at one level with only the full Hecke projection left](results/R57-three-hundred-seventy-eighth-supplement-an-integral-bracket-at-one-explicit-level-with-only-the-full-hecke-projection-left.md). One pair of integral oldforms works at a specified level for both curves, with the local integral at two evaluated directly. Outside a fixed finite set only non-CM congruences can support the reduced denominator.
