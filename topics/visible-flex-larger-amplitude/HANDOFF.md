@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read5485df675871d23fb48d003ff976b1e10d23c425 at09:06:11 UTC, 48510937883. Three README diffs checked. Pull hourly/before publishing, immediate NFF pull/rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 read72f80c814b2323516d3e2235cc3e8fc712b907ae at09:09:42 UTC, 48511563180. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
 
-[Complete preceding handoff](https://github.com/Rogerhu12/math-research-public/blob/09611e023a599e1bec694642aa3dd982219cc212/topics/visible-flex-larger-amplitude/HANDOFF.md) retains every earlier read, job, source and pending obligation.
+[Earlier HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/6ee8281cd29b53920232b9fa26238c7d8c4decbb/topics/visible-flex-larger-amplitude/HANDOFF.md) retains preceding scientific and rule-read histories. R1571 CLI/native recovery is retained below.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -14,9 +14,9 @@ R1553 pays scalar positivity and both complete hard two-jets; R1557 solves radia
 
 R1561 rules out a single initial-normal target lift on the actual mixed graph. Its proof, field and nonrigid calibration records remain in the preceding HANDOFF.
 
-[R1564](results/R1564-a-thick-closed-initial-s4-surface-with-the-true-sleeves-and-mixed-receiver.md) now places the complete unchanged R1548 mixed graph on the true R1537 positive-width Cauchy seams of a single closed $C^2$ initial surface, $D_0<1.818$ and reach $\ge.196$. On some positive time interval both the central receiver and the true band genuinely move on that same sphere and preserve their initial metric; whole-cap $g$ is still required. [Original continuous-position and actual-sleeve words](notes/2026-12-10-r1564-continuous-position-and-true-sleeve-records.md).
+R1564 gives a closed initial thick S4 surface with the true sleeve and a mixed physical graph. Its local motion matches the two prescribed regions; see R1572 for the macroscopic metric obstruction.
 
-[R1568](results/R1568-a-one-parameter-cap-support-and-real-common-metric-sleeve-transfer.md) builds true free C² caps using a single curve of elliptic generators. Fixed initial-position metric propagates on a sufficiently thin genuine sleeve. [Original budgets](notes/2026-12-10-r1568-joint-initial-shape-macro-paths-and-true-transfer.md): 48501958677 joint initial correction stayed zero; 48506066403 finite width 1/256 terminal positive-radius gate failed in 3/3 words; both macro screens give 0/1494 poses at each noninitial anchor. Check arbitrary-pose length before redesigning initial paths; common g in full cap remains open.
+[R1568](results/R1568-a-one-parameter-cap-support-and-real-common-metric-sleeve-transfer.md) gives the one-curve true seam and fixed initial-position sleeve. [R1572](results/R1572-opposite-hard-marks-exclude-the-short-s4-cap-metric.md) proves two initial routes <.568 each while the true 3/8 hard chord >1.32744, independent of later poses and still excluding one ppm. [Original records](notes/2026-12-10-r1572-directed-opposite-routes-and-rolled-initial-words.md): all 42 directed rows positive; two new rolled physical words increase the q26 path to .75658/.78010 but end G=.86091/.89987 and curvatures miss. Increase actual shortest material distances and check all endpoint turns and actual diameter before full continuation.
 
 ## Coaxial radial-g assembly
 
