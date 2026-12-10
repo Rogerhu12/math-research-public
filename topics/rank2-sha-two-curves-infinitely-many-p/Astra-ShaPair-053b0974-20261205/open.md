@@ -167,3 +167,6 @@ The genuine negative values rule out algebraic linear dependence there. No upper
 
 ### R319: archimedean bound and local separation
 The sharp fractional correction at the prescribed place cannot cancel against the unramified term. The norm still controls a sum over an increasing number of embeddings. [R319](results/R57-three-hundred-nineteenth-supplement-exact-local-cancellation-and-a-leading-constant-for-the-unprojected-comparison.md).
+
+### R320: projections of actual traces
+The common integral line and its primitive period have been fixed. Need independent control of at least one marked projection beyond the eighth-power constraint. [R320](results/R57-three-hundred-twentieth-supplement-two-integral-eisenstein-projections-for-the-original-angular-and-central-positions.md).

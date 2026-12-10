@@ -348,3 +348,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.318.** [The common negative point of the two original pure-weight quotients](results/R57-three-hundred-eighteenth-supplement-the-common-negative-point-of-the-two-original-pure-weight-quotients.md). Algebraic linear independence of 1 and the two values at −1; separate from R317 functional independence.
 
 - **R57.319.** [Exact local cancellation and a leading constant for the unprojected comparison](results/R57-three-hundred-nineteenth-supplement-exact-local-cancellation-and-a-leading-constant-for-the-unprojected-comparison.md). The R314 distinguished valuation is an exact minimum, and the geometric mean of cubic Euler values tends to one.
+
+- **R57.320.** [Two integral Eisenstein projections for the original angular and central positions](results/R57-three-hundred-twentieth-supplement-two-integral-eisenstein-projections-for-the-original-angular-and-central-positions.md). Rankin–Cohen traces, including the weight-one endpoint and a primitive cup-pairing unit, read the squared statistics.

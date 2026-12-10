@@ -44,6 +44,10 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 
 [全证](results/R57-three-hundred-nineteenth-supplement-exact-local-cancellation-and-a-leading-constant-for-the-unprojected-comparison.md)：R314的w=−x/y，A=(M₁/M₂)Λ₃+32Λ₂，v₁(Y)=1−1/N+min(vA,vΛ₃+4/N)。其他处两项小数部异；p|u再多一位。全复共轭真cubic Euler和三二挠除式给limsup |Norm Y|^(1/[L:K])/p³≤2f²/(Ω³√(2d))。只控和，不足破指定阈值。09:07:51 actual 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0双规则同。
 
+## R320：实际两位置的整Eisenstein投影
+
+[全证](results/R57-three-hundred-twentieth-supplement-two-integral-eisenstein-projections-for-the-original-angular-and-central-positions.md)：同level32的g线上，旧χ_s全depletion后取(1,2p−1;2)及(1,1;p+1)括号再迹，vλ=2vP；两个参考标签各位置unit，原residual≥4迫原两投影入p⁸。Ni–Xue已刊(10)–(15)实核，权一端点另全证；Dickson杯积给周期比unit。未给任一原投影跨p非零。R319 38c7ede8/main72f80c81精确回读，09:09:20 actual 0703c60597718960bcd6dc9daa6428166e80a912双规则同。09:09:38 #85评论遇secondary，退避。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

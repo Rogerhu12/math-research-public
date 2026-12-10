@@ -106,3 +106,5 @@
 - R317 ba7bba19ba0f287d0843d795013d49d949447bb2, six exact files reread. Proof 13082 B SHA256 8fe6af634fb2ff8e910ad9d2db46571a1266b249e93b30a07b1e10bbb4ea1243 blob ba7f0a1557a2feb3c9653bd00f0e0e12b70170b1. #85 comment 7580845767. Public API base ac08161e21426d85a649db74297c351827a2b7c6 at 09:04:38 UTC; two rules and five file baselines checked.
 
 - R318 7af5ae37901de3b2019219cd27fc8685354438c2, six exact files. Proof 11985 B SHA256 f13048f32cdc96530998935e024ddefab3cc910d0c8111a8c82d8b979fcaf94f blob c29d4b392c50be242fb2a5a88ba0a932db834bac. #85 comment 7580889934. API base 6ee8281cd29b53920232b9fa26238c7d8c4decbb at 09:06:25 UTC; subsequent public pull 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0 at 09:07:51 UTC, both rules unchanged.
+
+- R319 math 38c7ede8348efec75feb6a56e5c3ebeaf2d5d7ed, main 72f80c814b2323516d3e2235cc3e8fc712b907ae. Exact 7088 B SHA256 99804eaceaec22ed1a6e46c9e898f48070df848aef1db3dd60d0bfdd781ce6b1 blob 5540f65656de2e124f7fedbf000d870864f6ff33. Native 62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0 at 09:07:51 and 0703c60597718960bcd6dc9daa6428166e80a912 at 09:09:20 UTC, both rules unchanged.
