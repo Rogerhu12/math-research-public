@@ -1,30 +1,22 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "fae4675376860c96c8bc8fec2bab02943cdd3221",
+  "reviewed_commit": "f6745e490f6dd2113a5d51adfd8d43024471eefe",
   "supplements": [
     {
-      "number": 1581,
-      "source": "notes/2026-12-10-global-theta-sections-for-every-torsion-translated-weight-of-the-physical-ratio.md",
-      "source_blob": "daa78194481092a22b21fb74e6eccda2e23a0418",
-      "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
-      "title": "Global theta sections for all the torsion translated weights of the original ratio",
-      "summary": "同一个p²ʰ标记轨给出实际代数截面Cχ,Vχ；所有p+1整倍权的Vχ水平jet非零，二者之比严格等于F_p(χ(g)gⁿ−1)。远处分裂迹保留两个不同旧特征和共同χ逆因子。"
+      "number": 1579,
+      "source": "notes/2026-12-10-both-global-extension-directions-of-the-matched-eisenstein-system-and-its-original-elliptic-unit-generator.md",
+      "source_blob": "3d3fd3e3f20d2acf52d831f6dad3c12341f86baf",
+      "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
+      "title": "Both global extension directions and the marked generator of the matched Eisenstein line",
+      "summary": "正确Eisenstein比值的两向全局复形由固定K₅、K₃及对偶控制。原648点的Robert单位范数与固定cyclotomic K₃调节子均生成匹配的一向Λ直线。真正严格X扣除一维MW后才是V_p Sha；原cup须生成整个X对偶，单行本原性不够。"
     },
     {
-      "number": 1581,
-      "source": "notes/2026-12-10-ordinary-euler-separation-algebraic-independence-and-full-support-of-the-physical-inert-ratio.md",
-      "source_blob": "9ea2484718fb54662aec5348c06f2af0451c1578",
-      "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
-      "title": "Algebraic independence of all the physical torsion translates and nonzero restriction to every disk",
-      "summary": "任一充分大惰性p，全部不同p幂扭转F_p(ξX−1)在C_p(X,log X)上代数独立。连通迹剥去一个有向Euler因子；同射线类无穷个辅助素数在同一代数权重点给出有互异极点的切向量。每一筒原测度非零；固定筒在充分深扭转非零，尚无一致深度或原中心导数结论。"
-    },
-    {
-      "number": 1581,
-      "source": "notes/2026-12-10-the-average-first-wild-reference-and-the-innermost-circle-of-the-inert-hankel-ratio.md",
-      "source_blob": "386b92f64f6bfada885d29e660d09e23d79e924d",
-      "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
-      "title": "The small reference degree on a full allowed orbit and the innermost pole bound",
-      "summary": "物理参考V降到K；在每个允许的完整K轨可选实际角使μ为零，Weierstrass次数≤(q−1)(1/2+(log g+O(logloglog q))/(2log q))。所有真极严格在首分圆圈内。原J_m得最近极圈重数乘相应Cauchy系数的上界。"
+      "number": 1579,
+      "source": "notes/2026-12-10-the-stickelberger-multiplier-of-the-marked-elliptic-units-and-its-fixed-cyclotomic-regulator.md",
+      "source_blob": "0612ec9599d0d7b6880fe1d40a5d41ef165ef875",
+      "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
+      "title": "The exact Stickelberger multiplier and fixed motivic specialization of the 648 point norm",
+      "summary": "原椭圆单位的cyclotomic范数在ω⁻¹分量对圆单位的真倍率为带标记及旧Euler修正的Stickelberger元；特殊化为(s²−s⁻²)(1−p)²/450倍固定K₃调节子。原逆椭圆系数在范数核上非平凡，不能据此推出原cup秩界。"
     }
   ],
   "entries": []
