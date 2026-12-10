@@ -85,3 +85,5 @@
 2026-12-10 16:39:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1636补证：The exact shift of all reduced elementary divisors。有限部分每对长度加一，唯指定直线在有限部分非零时一对不变；两域有限层Selmer群阶之比恰为一或p²。
 
 2026-12-10 16:39:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1632补证：The full Galois group and the old cubic markings。第七Toda除子的全单项群与原三次标记独立，得到每种旧标记下的同时单根分布。
+
+2026-12-10 16:41:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1632补证：The two Schur complements and the fixed old residues。普通Hankel阵两端余子式给出原逆质量读数，并将首回返写到固定旧极点。
