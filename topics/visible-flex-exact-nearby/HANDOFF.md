@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：7a8339a1f468c13498c4898c017fe305469f0ff1。
+最近读规：f59e1e039d9cac634c5bc72b1a227f6edf0ff943。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -27,29 +27,15 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 两完整正翼移动强逆](notes/2026-12-10-e68bc6c3-R634-a-uniform-positive-wing-inverse-along-matched-iterates.md)：原匹配4e−7管，三槽最大值乘1e85(.000021/σ)^5；须另证迭代进入。
 
-- **已证明** [R634 逐元正域接收盒](notes/2026-12-10-e68bc6c3-R634-positive-ground-estimates-on-the-complete-measured-correction-box.md)：原4119格中超出原径向余量只南29北1，真零迹损<.000021066和1.883e−8，附加1e−6档另证。
-
 五个物理压力在两端同场的相关作用、真中点和整段残差仍须接入双臂。
 
 - **已证明** [R634 任意正型压力的公共纬线](notes/2026-12-10-e68bc6c3-R634-the-unrestricted-positive-pressure-at-the-middle.md)：2^23起独立补无限尾<1.47/.67，前段η余量吸收；两物理向原全价保持。
 
 - **已证明** [R634 替回有限真波形](results/R634-the-actual-finite-clock-on-both-angular-root-profiles.md)：两端整角根谱用原cosecant高度与精确Wronskian，355起余>.226，逆<7.575；沿时系数差、余史与低控另计。
 
-- **已证明** [R634 真实物理358维双端桥](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)：受限真射击C5可逆；真全波的低低差为两套漏源乘积，混臂各一阶。可用P6试场，未消358向。
-
 - **已证明** [R634 同一真帽路径的物理谱](notes/2026-12-10-e68bc6c3-R634-the-full-angular-source-of-the-genuine-cap-path.md)：按真3600与两196极点，24576起raw与增强体载在.000021均<4.111e−94；完整正翼零入射接收<8.222e−9。光学泄漏另计。
 
-- **已证明** [R634 358物理端口坐标](notes/2026-12-10-e68bc6c3-R634-a-signed-low-physical-port-preconditioner.md)：原P6参考加两实际转折读取、相位和脉冲的奇隙>.001712969，逆<583.782；实体误差仍须双残差。
-
-- **已证明** [R633 360余弦完整径向强投影](notes/2026-12-10-e68bc6c3-R633-two-consecutive-physical-cosines.md)：再并入9103/9104真耦合，五新增场合八槽变化<5.834e−15，余角另证。
-
-- **已证明** [R633 360解全未测高行](notes/2026-12-10-e68bc6c3-R633-all-untested-high-material-rows.md)：物理4096起全弱<4.70e−18，20001起体弱<1.625e−58、双帽<2.394e−64，.0009体强<3.031e−19。
-
 - **已证明** [R634 全角首项共同价1700降至822](results/R634-the-full-first-insertion-on-both-physical-feet.md)：同脚完整积分、异脚合用两导数与真beta读数，原24576起所有掩码；余史分计。
-
-- **已证明** [R634 完整两正域的体力响应](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：指定路径增强源在零转折高度的两翼合计能量范数<3.572e−5；仍须接两界面与全负带。
-
-- **已证明** [R634 两正域体力的转折压力](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：全平均和物理H⁻¹ᐟ³，增强南<.000917465、北<.000590049；原零转折解及实漂移。
 
 - **已证明** [R634 七组跨带真双向](results/R634-full-transmission-past-the-first-seven-groups.md)：24576至74999对524288起完整Wronskian<1e−8，扣联合首项后各朝向<1e−6。
 
@@ -73,9 +59,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 真实负带两脚一阶接收](notes/2026-12-10-e68bc6c3-R634-the-first-angular-derivative-on-both-negative-characteristics.md)：.001管内零场前传14.22322、后传151.10456，含两真根，C²极限不假三阶。
 
-
-- **已证明** [R634 真径向连续357物理读数](results/R634-the-actual-physical-point-matrix-at-both-turns.md)：原R607、两真转折的C=TJ⁻¹B最小奇值>.00015464，逆<6467。仍须phase及全波。
-
 - **已证明** [R634 双向发射与自由反力](results/R634-two-physical-launches-and-the-free-reaction.md)：真连续357域两发射范数<5195000，零南读数强迫逆<4.167e9。
 
 - **已证明** [R634 原相位与脉冲的358真点逆](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)：同一R607两真根C₅最小奇值>5.249e−6、逆<190510；双臂及全波独立。
@@ -83,3 +66,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 真实曲率场与重构](notes/2026-12-10-e68bc6c3-R634-curvature-evolution-and-reconstruction-of-the-same-physical-scalar.md)：同一raw产生三个守恒残差；固定度量Newton余为两异脚增量的乘积，真根处倒密度有2/3阶迹。
 
 - **已证明** [R634 两真极口不动的完整Codazzi右逆](notes/2026-12-10-e68bc6c3-R634-solving-both-codazzi-equations-with-the-two-physical-cuts-fixed.md)：任意同宽Wiener源全频不损导，R607原实三修正<1.609e−7。尚须Gauss行及两端。
+
+- **已证明** [R634 同一场经线重构](notes/2026-12-10-e68bc6c3-R634-one-sided-frame-recovery-and-the-actual-two-row-correction.md)：固定南端，两守恒修正的三分量影响<4.982e−6，余用逐角积分；尚须Gauss和握片。

@@ -123,3 +123,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 真实曲率场与重构](notes/2026-12-10-e68bc6c3-R634-curvature-evolution-and-reconstruction-of-the-same-physical-scalar.md)：同一raw产生三个守恒残差；固定度量Newton余为两异脚增量的乘积，真根处倒密度有2/3阶迹。
 
 - **已证明** [R634 两真极口不动的完整Codazzi右逆](notes/2026-12-10-e68bc6c3-R634-solving-both-codazzi-equations-with-the-two-physical-cuts-fixed.md)：任意同宽Wiener源全频不损导，R607原实三修正<1.609e−7。尚须Gauss行及两端。
+
+- **已证明** [R634 同一场经线重构](notes/2026-12-10-e68bc6c3-R634-one-sided-frame-recovery-and-the-actual-two-row-correction.md)：固定南端，两守恒修正的三分量影响<4.982e−6，余用逐角积分；尚须Gauss和握片。
