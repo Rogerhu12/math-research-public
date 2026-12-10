@@ -33,3 +33,9 @@ Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全
 原正权p−1、2p−2的完整factorial/Igusa/Euler比较消去唯一首位p分母，得到只用Fp算术的固定卷积y_p。原usual无限迫y_p=0；固定完全分裂ray上(y_p+d_kx_p)²=4d_k²x_p²，故y非零等价首测试恰价一。仍未证明无穷p的y非零，不把有限测试必要条件变成全等价。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
 
 实际同步：2026-12-10 02:08:33 UTC，Actions run 48454051367 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f40060c98d3a09b98a8b3736d9c46a3ee6988aa6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 同步补记与当前推进
+
+登记195首条成功后，2026-12-10 02:04:28 UTC，Actions run 48453519033 再实际 pull 至 **9da43c9c5511d11e51ab2617937084c1b877d108**；根及课题 README 差异为空。本次拉取后因 log.md 将超过100KB而未推送第二条。完整99750字节旧日志已归档到 [当前日志的前卷](log/log-through-r1566-normal-basis-20261210-0204.md)，登记196（run 48454051367）四条随后均成功，其回执见上。原生稀疏工作树仍是 `/workspace/scratch/rank2-sha-root-0152`。
+
+新普通判据为真正的固定级数有限域量 $y_p$：通常主部无限迫 $y_p=0$；只需在无穷研究素数上证明它非零。正在将它放进原 Verschiebung/Cartier 几何，不能把单个读数当作完整 p-curvature。惯性方向继续付全 graph 的第二次 norm-$p$ 同源下降及全部相位，并把全深 symmetric wild 行除以精确偶层 cyclotomic 因子；这些仍在原量上推进，尚无无穷非零结论。
