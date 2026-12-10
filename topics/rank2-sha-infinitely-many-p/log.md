@@ -63,3 +63,5 @@
 2026-12-10 16:12:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1628补证：Preserving an entire interval in one small real reading。一个有理实尾同时保留整段局部系数并有逐素精确的低和分母，待控外部代价。
 
 2026-12-10 16:12:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1632。固定第七Toda截面的630个零点皆简单非挠，模旋转后为单一不可约轨道。
+
+2026-12-10 16:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜新增并固定 .github/workflows/rank2-sha-minus-1511-derivative.yml 的运行环境，供四条负扭曲的严格积分和有限域独立性计算；首条区间包含零，转入点搜索。已辨别两条强制零行与两条负秩一行，续比较其同域主部。
