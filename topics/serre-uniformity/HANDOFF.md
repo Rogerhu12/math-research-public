@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3b5d54f320d9660d3b74c987f996be1040544be3。
+最近读过 README 的提交：4e9c1f7a077675cbdb3b3e57f9d37b62492945dd。
 
 ## 近期已证明
+
+- **R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels**（已证明）：[完整证明](results/R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels.md)。任意原 K、任意分母，原 p+1 次邻域 F 上 p² 正则主系列商及 4p² 二标符号扭商各有秩和解析阶 ≥(p−3)(p−1)/4−O(1)。每个指定主系列和原旋转逆对除绝对有界个组合外都同时出现。本原部分各 ≥(p−3)φ(p+1)/4。
 
 - **R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic**（已证明）：[完整证明](results/R2119-effective-binary-witnesses-for-real-sign-and-unramified-dyadic-cubic.md)。高斯域、U=1。实二标符号或二处三次未分歧时有效找到 r≪√D 的奇三循环，故全层 D≫P^{2√e−ε}。虚二次惰二且真三次分歧时有效 r≪D(1+log D)/h(F)。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class**（已证明）：[完整证明](results/R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class.md)。原 K=M 且无正奇阶 1728 接触，任意分母。所有已达层合积 P 同时满足 P²≪∏_{q≥5,3∤v_qJ}(q+1)，移走全部所选素数后仍有 R log log(4R)≫P。若正三次接触 U≤P^2.01，则除绝对有界子积外共用同一三次伴侣。
 
-- **R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists**（已证明）：[完整证明](results/R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists.md)。原 K=M、p≡5 mod 12 的三条真实 p 扭，在二进好且外支撑素 q≡1 mod 3、(q/p)=−1 时给精确三同源维数和未分歧线根基，含三进非单位。镜域 Q√−3p 的三类秩零则解析秩一、三主 Sha 零，整 J 时 S_j≫p^δ。任意类数另给两侧三主群精确计算的条件。
-
 ## 当前缺口和工作文件
 
-继续考察原旋转域不受限时的单邻域同时秩，分开局部根号与纯粹几何秩。
+计算带二标符号的每个上述二面体扭在二处的局部根号，确定能迫使二阶中心零的全族，再追踪对同一模形式的限制。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
