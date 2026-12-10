@@ -1,0 +1,85 @@
+# An independent fourth-descent sign with any odd number of pole primes and a prescribed nonsingular complementary matrix
+
+**Proved.** Fix $p>37,\ p\equiv5\bmod8$. Fix a product $R$ of an odd number of distinct primes $r\ge5,\ r\equiv3\bmod4,\ (r/p)=-1$. Fix $q_0\equiv-1\bmod 8pR$ prime. Let $m\ge3$ be odd, and let $B$ be any nonsingular alternating binary matrix of size $m-1$. There are infinitely many lists of distinct primes
+$$
+         q_i\equiv-1\bmod8pR\quad(1\le i<m),\qquad
+         (q_i/q_j)=+1\quad(i>j)                                  \tag{1}
+$$
+with each of the following two possibilities, independently of $B$.
+
+Put $Q=\prod_{0\le i<m}q_i,\ d=RQ,\ D=pd$. For the signed modular factor $g\otimes\chi_D$, its first isogeny Cassels matrix in the ordered basis $p,-q_0,-q_1,\ldots,-q_{m-1}$ is $\operatorname{diag}(0,0,B)$. In particular the full two-Selmer space has dimension three. It contains the rational kernel class, the explicit class $a=\epsilon\sqrt p\,R$ of norm $p$ and the unique full class $\beta_0$ projecting to $-q_0$. The full connecting pairing for multiplication by four on $a,\beta_0$ has **either prescribed sign**. When it is negative the modular factor has coefficient rank zero and distinguished primary Tate–Shafarevich group $(\mathbf Z/2)^2$. When it is positive all three two-Selmer classes lift to four-Selmer.
+
+In the original problem these data have positive binary root number and meet the actual pole and Cartan signs with prospective $K=\mathbf Q(\sqrt{-R})$: all $q_i$ have $K(q_i)=-1,\ q_i=-1\bmod p$, the shifted $r$ have $(r/p)=(-1/r)$, and both $K$ and the positive binary discriminant $d$ are unramified at two. The Archimedean binary sign is compatible with $J>1728$. Every negative fourth sign excludes an original point of this type because the poles give the signed original positive-rank projection. The result constructs modular twists satisfying these local and lower-descent constraints, and draws that exclusion. It does not assume or construct original exceptional points.
+
+## The common real quartic field
+
+Use $F=\mathbf Q(\sqrt p)$, its norm-$-1$ fundamental unit $\epsilon$ positive at the chosen real embedding, and $L=F(\sqrt a)$, a fixed totally real cyclic quartic field. Write $s$ for a generator of $\operatorname{Gal}(L/\mathbf Q)$, and fix an embedding $L\hookrightarrow\mathbf R$ extending the chosen embedding of $F$. The [single-pole fourth lift](R2119-a-quartic-local-symbol-test-on-the-explicit-selmer-class-at-a-single-genuine-pole.md) uses $w_0\in L^\times$ with norm squareclass $q_0\sqrt p$, even valuations away from $2pRq_0$ and $w_0,s^{-1}w_0$ positive at this real embedding. The same existence argument works on these modular parameters before imposing any original-point hypothesis. Indeed $a$ is unramified in the permitted line at two, belongs to the $\sqrt p$-line at $p$ since $\epsilon R$ is a square unit there, and agrees with the ramified Kummer line at every $r$ by its odd valuation and nonsquare norm. At $q_0$ the residue symbol of $\epsilon\sqrt p$ is $(-1/q_0)(q_0/p)_4=+1$ and $(R/q_0)=1$ by reciprocity, so $a$ is square on both sides. At infinity it is totally positive, and elsewhere unramified. The asserted dyadic membership follows also from the real quartic calculation in the [explicit class proof](R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md): $R\equiv3\bmod4$ cancels the unit restriction of the quartic character of $\epsilon\sqrt p$. Thus $a$ is already an honest full two-Selmer class on this baseline twist. In particular $q_0$ splits completely in $L$.
+
+At each chosen old prime $q_j$, select $\mathfrak Q_j$ of $L$ above the prime $\mathfrak q_j$ of $F$ at which $\sqrt p$ is square modulo $q_j$; that $F$-prime is unique since $q_j\equiv3\bmod4$. The new primes will split completely by construction. At this choice $\epsilon$ is square: both $a$ and $\sqrt p$ are squares and $(R/q_j)=1$. The last assertion follows for every $j$ from $q_j=-1\bmod r$ for every $r\mid R$ and reciprocity for two primes $3\bmod4$.
+
+## Independent residues in the narrow ray class construction
+
+Choose the primes successively as degree-one prime ideals $(\lambda_i)$ of $L$, with the same pattern of four real signs for all the $\lambda_i$. Take signs such that $\mathrm N_{L/F}\lambda_i$ is positive at the standard real embedding of $F$ and negative at the other. Then $\mathrm N_{L/\mathbf Q}\lambda_i=-q_i$. Require $\lambda_i\equiv1\bmod8pR$; it follows that $q_i\equiv-1\bmod8pR$. At the four primes above each preceding $q_j$, prescribe the bits
+$$
+            t_{j,k}=[s^k\lambda_i/\mathfrak Q_j],\qquad
+                       0\le k\le3,\quad 0\le j<i ,
+$$
+using the additive residue symbol. The Chinese remainder theorem and weak approximation give an invertible ray class residue with any prescribed bits and the indicated real signs. The narrow ray class prime ideal theorem gives infinitely many degree-one principal primes generated by elements with precisely these residues and signs: take the narrow ray class of one such element and choose prime ideals in it. Primes of absolute residue degree greater than one have Dirichlet density zero in the prime ideals of $L$. Avoiding finitely many rational primes permits each successive choice. In a cyclic extension an unramified rational prime with one degree-one prime splits completely, as used above.
+
+For each old $q_j$ require
+$$
+                     \sum_{k=0}^3 t_{j,k}=1.                       \tag{2}
+$$
+The sum is $[{-q_i}/q_j]$; since $-1$ is a nonsquare, (2) imposes precisely (1). The element
+$$
+                         \xi_i=\epsilon\,\mathrm N_{L/F}\lambda_i
+$$
+is totally positive in $F$ and generates a prime of $F$ above $q_i$. It may be used in the squareclass formulas of [the absolute pole matrix](R2119-an-absolute-two-selmer-matrix-in-the-real-two-division-field-for-any-number-of-pole-primes.md), which formally uses a generator of the $h$-th power with odd $h$: raise this generator to $h$ without changing its squareclass. If its prime above $q_i$ is the other choice from $\mathfrak q_i$, conjugate $\xi_i$ when using that formula. At an earlier $q_j$ its residue character is unchanged because $\mathrm N_{F/\mathbf Q}\xi_i=q_i$ is square there by (1). Hence
+$$
+                          [\xi_i/\mathfrak q_j]=t_{j,0}+t_{j,2}.
+                                                                    \tag{3}
+$$
+The row of $p$ in the first matrix is zero since $(q_i/p)_4=-1$ and $(-p q_i/r)=-1$ for all $r$: here both $p,q_i$ are nonsquares at $r$ and $-1$ is a nonsquare. For $i>j$ the absolute pole formula gives its $ij$-entry as precisely (3). To check the other factors in that formula, the $q_i$-power is square at $q_j$, each $r$ occurs and their product $R$ is square there, and only later $q_k$, $k>i$, occur in the remaining product by (1) and reciprocity. Those later primes are also square at $q_j$. The denominator involving the local torsion class has exponent zero since $(q_i/q_j)=1$. This proves the formula independently of future prime choices. Alternation gives its transpose.
+
+Specify $t_{0,0}+t_{0,2}=0$ for each $i>0$, and $t_{j,0}+t_{j,2}=B_{ij}$ for $0<j<i$, indexing $B$ by $1,\ldots,m-1$. These prescriptions with (2) give the asserted first matrix. Its kernel in the displayed basis is exactly $\langle p,-q_0\rangle$. The opposite isogeny class $p$ exhausts its source kernel correction, and the rational torsion contributes the third full class. The explicit full lift of $p$ is still $a$: the local twist stayed the same at $2,p,r\mid R$ and $q_0$ after multiplication by $\prod_{i>0}q_i$, a local square at all those places; at the new $q_i$ the class $a$ is square.
+
+## The free fourth sign
+
+Set
+$$
+                   w=w_0\prod_{i=1}^{m-1}\lambda_i\,s\lambda_i.
+$$
+Since $\mathrm N_{L/F}(\lambda_i s\lambda_i)=-q_i$ and $m-1$ is even, its norm has squareclass $Q\sqrt p$, the correct one for $a\,\epsilon D$. New odd valuations occur only above the new primes. All $\lambda_i$ have the same signatures so their even number preserves both prescribed signs of $w_0$. The single-pole proof of the full connecting pairing now gives
+$$
+        (-1)^{\langle a,\beta_0\rangle_4}
+        =
+        \left(\frac{w_0 q_0^{-v_{\mathfrak Q_0}(w_0)}}{\mathfrak Q_0}\right)
+        (-1)^{\sum_{i=1}^{m-1}(t_{0,0}^{(i)}+t_{0,1}^{(i)})}.      \tag{4}
+$$
+The superscript records the step choosing $\lambda_i$. In detail, $\beta_0$ vanishes at the added $q_i$ because its norm $-q_0$ is square there by (1) and reciprocity, and the norm on the full local Kummer plane is injective at every pole of this type. At $2,p,r\mid R$ the same vanishing holds as in the single-pole proof. At $q_0$ its two coordinates are still $(1,-q_0)$ at the chosen embedding, since all added primes are square there, and the local descent reduces to the unit part of $w$. The normalized lift is trivial at infinity and unramified at the remaining good places. This proves (4).
+
+At $q_0$ the three linear forms on the four local residue bits given by
+$$
+         t_0+t_1+t_2+t_3,\qquad t_0+t_2,\qquad t_0+t_1
+$$
+are independent. Thus (2) and (3) leave the last form free, with all other places' bits unchanged. On the final prime in particular it may be chosen to give either sign in (4). The infinitude in the ray class construction proves the assertions for each prescribed sign.
+
+The full connecting pairing is alternating and the globally rational class lies in its radical. When (4) is negative its radical therefore has dimension one and is exactly that rational class. It is the image of the four-Selmer group. The rational coefficient rank is zero since any positive rank would give a second independent class in the image. The two independent nonzero dimensions in the distinguished two-torsion of the Tate–Shafarevich group cannot be divisible by two there: the image of four-Selmer has already been exhausted by rational torsion. Consequently the entire distinguished primary group is $(\mathbf Z/2)^2$. When (4) is positive all pairings on the displayed basis vanish, hence the radical is the full two-Selmer group. This determines the fourth lift independently of every entry of $B$.
+
+## The complete primary groups on the adjacent isogenous factor
+
+Write $B'$ for the adjacent factor in the two-isogeny descent, with isogenies $\phi:A\to B'$ and $\psi:B'\to A$ composing to two on both sides. (The prime on $B'$ distinguishes the abelian variety from the prescribed binary matrix.) The distinguished full two-Selmer dimension on $B'$ is $m+2$. In fact the kernel of projection to $S_\phi$ has dimension $\dim S_\psi-1=m+1$, while $S_\phi=\langle p\rangle$ is entirely the image of the rational kernel point. The rational primary torsion on each side is of order two: its invariant two-torsion has one line, and the kernel points have the nonzero opposite connecting classes $-1,p$, so neither is divisible by two over $\mathbf Q$.
+
+On the negative fourth-sign twists, the precise distinguished primary group on $B'$ is
+$$
+        \Sha(B')[2^\infty]_\lambda
+                \simeq(\mathbf Z/4)^2\oplus(\mathbf Z/2)^{m-1}.
+$$
+Indeed both primary groups are finite by isogeny and the result proved above for $A$. The injection $\Sha(A)\to\Sha(B')$ at this place follows since $S_\phi$ is exhausted by the rational quotient. The dual isogeny $\psi$ on the finite primary groups is therefore surjective by the perfect Cassels–Tate pairings and their adjointness. Hence $2\Sha(B')=\phi\Sha(A)\simeq(\mathbf Z/2)^2$ at the distinguished place, whereas the full two-Selmer calculation gives $\dim\Sha(B')[2]_\lambda=m+1$; this determines the group.
+
+On any actual original point satisfying this three-dimensional source Selmer and the displayed first matrix, positive rank follows from the pole. The finite quotient of the source primary Tate–Shafarevich group by its maximal divisible subgroup is then trivial. Indeed the two-infinite Selmer corank is at least one by the rank, at most two by the full two-Selmer dimension including one torsion dimension, and even because the finite residual Cassels–Tate pairing is perfect alternating. It is therefore exactly two and accounts for both remaining binary dimensions. Isogeny preserves the Selmer corank. The finite quotient on $B'$ has $m-1$ dimensions of two-torsion by its full two-Selmer dimension $m+2$. Since $[2]=\phi\psi$ and the entire source primary group is divisible, the finite quotient on $B'$ is annihilated by two. Thus on such original points
+$$
+            \Sha(B')[2^\infty]_\lambda/\mathrm{div}
+                           \simeq(\mathbf Z/2)^{m-1}.
+$$
+This conclusion does not require finite Tate–Shafarevich groups or an analytic-rank assumption.

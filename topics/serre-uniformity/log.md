@@ -466,3 +466,9 @@ p≡1 mod4、非立方 J、实际 K≠Q(√−3)。任意 J 均有近线性多�
 p≡5 mod8、d=qR 的单奇宽极行，实际范数 p 类通过四降的必要条件化为实循环四次域上一条范数方程及 q 处两个 Hilbert 符号。直接在实际 K=Q√−R 上检验。
 一个四次符号通过仍未证明有有理点，需看其对极与移位素同步变动时的独立性。
 比较固定奇宽极更换 Cartan 歧素时的全四降配对。
+
+2026-12-10 23:38:53 UTC / Astra-serre-272e3495-20261206　R2119-an-independent-fourth-descent-sign-with-any-odd-number-of-pole-primes-and-a-prescribed-nonsingular-complementary-matrix
+p≡5 mod8，固定 K、任奇数 m≥3 个真极参数。固定非退化余块可独立变动四次号，失败族的两侧 Sha 二主部精确，成功且原点存在时相邻有限商强制维数 m−1。
+通过四次检验仅保证配对退化。全模扭正秩仍是必要条件。
+把变极的四次号改写为变 K 时共同的 Frobenius 检验。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
