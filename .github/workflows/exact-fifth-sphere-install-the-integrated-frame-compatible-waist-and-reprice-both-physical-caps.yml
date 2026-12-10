@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: f1c8cbbb1ad4a678b02ed6dd8842a3f248c68125
+          ref: 1a291a1785d04a842d2402dd8e1c0949d316b20f
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_install_a_frame_compatible_terminal_turning_profile_with_no_loss_of_either_material_waist_witness_on_the_whole_attained_cap.py
