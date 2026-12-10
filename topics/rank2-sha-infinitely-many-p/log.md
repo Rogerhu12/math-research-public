@@ -167,3 +167,5 @@
 2026-12-10 06:46:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1578。原measure的任意有限不等深支撑cover上，两低矩各零时，正有理树电流c_i及能量E给全m limsup e_m/m²≤(τ+E)/Σactive c_i。单个全局多项式的双半径Weierstrass/CRT展开将全部盘测试同时拉回原整数格，含p整除分歧次数。全active时native惯性极限τ+E，普通在L≥τ+E时同样；未假定真实活动电流随p统一。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 06:46:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 06:52:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1578补证：The true active children from one integrally corrected theta layer。在原双jet商O[X]/(X^{p^n}−1)^2中，(κ_n,λ_n)在真参考unit与反演下不变，完整质量/一阶矩给首次h及2p^(h−1)≤λ_h。λ_h的低p进数码γ_i强迫至少∏(γ_i+1)个真实active父盘，并有逐prefix下界。原signed theta整除完整Pollack多项式后，单层H≥⌊(n+1)/2⌋+κ_n+1即精确恢复这两个指标，不把raw单系数unit冒充ratio质量。完整源稿已逐字收录正式证明。

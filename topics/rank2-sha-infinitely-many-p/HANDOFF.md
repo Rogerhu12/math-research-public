@@ -47,3 +47,9 @@
 原measure的任意有限不等深支撑cover上，两低矩各零时，正有理树电流c_i及能量E给全m limsup e_m/m²≤(τ+E)/Σactive c_i。单个全局多项式的双半径Weierstrass/CRT展开将全部盘测试同时拉回原整数格，含p整除分歧次数。全active时native惯性极限τ+E，普通在L≥τ+E时同样；未假定真实活动电流随p统一。[完整证明](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md)。
 
 实际同步：2026-12-10 06:46:25 UTC，Actions run 48490035108 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5383a5f5b9aff949209fd4559a18cad8895ea317**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1578补证：The true active children from one integrally corrected theta layer
+
+在原双jet商O[X]/(X^{p^n}−1)^2中，(κ_n,λ_n)在真参考unit与反演下不变，完整质量/一阶矩给首次h及2p^(h−1)≤λ_h。λ_h的低p进数码γ_i强迫至少∏(γ_i+1)个真实active父盘，并有逐prefix下界。原signed theta整除完整Pollack多项式后，单层H≥⌊(n+1)/2⌋+κ_n+1即精确恢复这两个指标，不把raw单系数unit冒充ratio质量。[完整证明](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md)。
+
+实际同步：2026-12-10 06:52:47 UTC，Actions run 48490906967 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7b9b0f720c95fd09ec28d57868bdfd1ec6dc157a**；相对前次已读提交，根 README 与本课题 README diff 均为空。
