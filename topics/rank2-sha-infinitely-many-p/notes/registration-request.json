@@ -1,24 +1,32 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "81458ab19ede1d658956c771b859c76084f7c8db",
+  "reviewed_commit": "3c59561d86611afbe23b3214d10ba0df77666784",
   "supplements": [
     {
+      "number": 1580,
+      "source": "notes/2026-12-10-the-centered-two-prime-dirichlet-sum-and-its-physical-odd-character-lattice.md",
+      "source_blob": "b3b5da3f208379e29b4db177c674af98c6583a9b",
+      "result": "results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md",
+      "title": "The centered two-prime sum and its true odd-character lattice",
+      "summary": "同一两端乘中心相位后，G′(1)/(pq)精确分成两原行的居中余数和。辅助乘法角色特征值为(χ(2)⁻¹−1)B₁,χ；−1∈〈2〉时整奇格恰有一条负指数−1且正Smith总长v_p(h_p⁻)。真正的p分母只读原一导。密窗对每一根按不同乘法剩余给阶乘界，log|G′|≤logN+O(logY+r log(2+Y/r))；仍保临界首项。"
+    },
+    {
       "number": 1579,
-      "source": "notes/2026-12-10-a-primitive-torus-coordinate-of-the-marked-cm-divisors-and-their-exact-central-sign.md",
-      "source_blob": "b87c366881c54dd8ed84346e9c3d55f4f4dc8796",
+      "source": "notes/2026-12-10-the-odd-critical-cm-carrier-of-the-marked-elliptic-cup-and-its-integral-eisenstein-specialization.md",
+      "source_blob": "c840576f80875937ac9f6f4084ceb85cc1d81951",
       "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
-      "title": "The primitive torus coordinate and exact local central sign of the actual CM divisors",
-      "summary": "原同组件CM标记差经真广义Jacobian的f₁坐标，所有t乘积严格为v₀^(91²−1)，在全CM射线域的Kummer阶精确pⁿ；f₂两值相同，原Kato符号的差完整经此torus坐标与原Robert单位的cup实现。weighted Cor只保p-central−I的负部，所有固定旧层mixed循环退化的正部贡献均零；未把本原坐标或不同投影当原cup非零。"
+      "title": "An odd critical CM comparison on induced lattices and its precise Eisenstein congruence length",
+      "summary": "在真θ的整群环CM lattice中，临界斜率一与普通weight-zero原像逐项相联；[u]↦u整特化给θ(1−V_p)e_K，全深保p倍项。归一诱导迹环为Z_p[[U²/(1+U)]]，可约理想(U²)，每个有限阶特化的准确长度二、定向长度一。标记coset去实际扭后恒为原BarT，切向为零；未假设这是原Kato类的Hecke投影或原cup上界。"
     }
   ],
   "entries": [
     {
-      "number": 1580,
-      "source": "notes/2026-12-10-a-short-degree-projective-interpolant-for-all-the-physical-one-prime-faces.md",
-      "source_blob": "fab0f238342c6bdc8ac025bd63055d6a3b5e5021",
-      "result": "results/R1580-short-projective-interpolants-of-the-physical-faces-and-their-actual-global-moments.md",
-      "title": "Short projective interpolants of the physical faces and their actual global moments",
-      "summary": "对各原odd signed face以其真正annihilator整修reference，再由互素resultant的整CRT得degree≤Σ(p^(2h)−1)/(p+1)、A(1)=0、B(1)=1；全部原logarithmic moments同时模p^h，即使cross p|(q+1)亦无损。bounded h短素窗给系数logheight≪logN，并得原导数/N的精确cyclotomic有限和与Dirichlet cross权。该商只保one-prime faces，未声称保mixed值；高度系数和代表元的N倍歧义仍付，未得无穷主部。"
+      "number": 1581,
+      "source": "notes/2026-12-10-the-first-wild-layer-at-a-prescribed-inert-tame-angle-and-the-original-hankel-ideal.md",
+      "source_blob": "02200fd5f052741c6a99cd8db67266eadf2b712b",
+      "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
+      "title": "The first wild layer at prescribed inert angles and the original Hankel ideals",
+      "summary": "充分大惯q、6|i、gcd(q+1,i)≤q^10⁻⁶时，指定tame θ_i配每个order q野χ在原225、5625同时中心非零。完整Galois子轨Ramanujan平均保q²权与浅层负项；w^i整角模与真e子格传回J_m(L)。若可选i<q的h_i(U)单位则各m排除；若h_i(V)单位或原比首闭圆解析，Mahler端点和全尺寸Padé给limsup≤1+v_qL。未声称野非零即中心非零；真极及总容量仍待付。"
     }
   ]
 }
