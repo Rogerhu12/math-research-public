@@ -19,3 +19,9 @@ $$
  G'_t\preceq(1+\epsilon)L_0,\qquad (1-\epsilon)G'_0\preceq L_t
 $$
 are convex Schur complements in the single global initial support and all later supports. Since $L_t\preceq G'_t$, both relative bounds hold for the *same realized metric* $G'_0$. This permits simultaneous changes to the physical initial geometry and to both signed macro margins. Elliptic radius constraints, the nonlocal radius and the first diameter are still priced on the resulting actual body.
+
+## Joint initial and later physical support test
+
+Run 48517547142, job 149051447161, restored the verified 332-slab parent that run 48508192714 retained. The directed endpoint reconstruction and direct quaternion checks ran on both sheets. The six working defect thresholds were .829803065, .884803065, .912303065, .926053065, .932928065 and .936365565. The first stopped after one exchange. The other five used all 18 exchanges. The closest final constraint excess was $1.77723821\times10^{-6}$ at the fifth threshold, against an internal feasibility tolerance $2\times10^{-7}$. The feasibility solver saved its original zero coefficient bank. The independent original lower and upper defects were .477280078 and .951139375, with marked-period log span .138001132. The run supplies no infeasibility certificate at the five exchange limits. The existing continuous geometry belongs to the retained parent.
+
+Source and configuration are pinned by `fe687cd48e77263a888f522129b76420be4fb4af`. Artifact 16392650855 has 2,575 bytes and ZIP SHA-256 `2b14c729f3b7fc30e86a78557e50dea22d4c6bf7779603d9d846a587560f4e2b`.

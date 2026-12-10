@@ -296,3 +296,7 @@ ef34bd8b共法向变换的实际材料切导、法导及400量级时段的全谱
 已证任小六自由度出口全相独立；端片实接，沿长边仍开，继续拼补。859300ad接真件48519064622。
 - 2026-12-10 10:02 UTC / B: 48519105629, eight whole angular classes closed the actual analytic belt geometry at radius .294 with support and centered point bounds; the refined norming argument and all job/artifact references are in the existing belt result. The open rotational-sector belt is a separate input.
 - 2026-12-10 10:04 UTC / B: checked the December 4 author revision on tight positive-genus embeddings. Added a quantitative straight-ruling criterion applicable to its direct marked sign interpolations and the latest primary-source check.
+
+### 2026-12-10 10:07 UTC / Cap　真首末可行性交换
+
+[48517547142](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)完成有向端标与两签锥，六阈保原，最近违反1.77724e−6。原bank和完整工件已留；后继直接最小化全谱最大余量并保存非零物控。
