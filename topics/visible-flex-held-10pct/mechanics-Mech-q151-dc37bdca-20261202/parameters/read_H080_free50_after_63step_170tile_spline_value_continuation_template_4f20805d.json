@@ -1,0 +1,49 @@
+{
+  "entry": [
+    "scripts/read_H080_free50_original_uniform_tiles_and_spline_value_reuse_4f20805d.py",
+    "373b95e17175f44e0af1f596c5080a8d7a49cdf696123e8f5b0053a34c980bb4"
+  ],
+  "producer": [
+    "scripts/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
+    "770647ac97c5eef7782bac9998d6d6fe32aeeca657c2d108d541c9a141d18c1e"
+  ],
+  "producer_request": [
+    "parameters/contact_H080_free50_continue_63_accepted_steps_and_170_trial_tiles_4f20805d.json",
+    "321320a2ce17e3f180b5f0964913e2839ca1cc37022a6e2fbc95082be503e51f"
+  ],
+  "producer_job": [
+    "parameters/contact_H080_free50_63steps_170tiles_with_original_spline_value_reuse_4f20805d_job.json",
+    "619e13d1975e9b8ecbed1e418b54282324285662785fec149a156126ce43b0ba"
+  ],
+  "original_reader": [
+    "scripts/read_H080_fixed_free50_scaled_gradient_epoch_and_retained_441_material_search_4f20805d.py",
+    "c0739b5244f5662c6e1adc08e00c3264b1ea929382a9967c1ae6aa811098817d"
+  ],
+  "baseline_reader": [
+    "scripts/read_fixed_free_total_gradient_material_fields_and_searches_from_their_signed_archives_4f20805d.py",
+    "4e844319fc2df9b090c4a3cbdedfadc9e16eb9a51ce6580db2f624ad81b3fd87"
+  ],
+  "baseline_reader_plan": [
+    "parameters/read_H080_fixed_free50_total_gradient_field_from_the_completed_441_archive_4f20805d.json",
+    "bbfae8fb170be2c7dc8a7daa1d01a96a0284dd3933a539b8c440879c8805bd0c"
+  ],
+  "expected_execution": null,
+  "archive": null,
+  "original_recent_reader": [
+    "scripts/read_H080_fixed_free50_recent_total_gradient_epoch_and_preserved_searches_4f20805d.py",
+    "ed2ba8672b4af3c40bc2bfcc95b4f59a83940f9bb8738462f9fdacf14ce195f2"
+  ],
+  "execution_wrapper": [
+    "scripts/contact_H080_free50_continue_original_uniform_tiles_with_spline_value_reuse_4f20805d.py",
+    "b05d2e931656533071c38332f04a08ae57b4bfb0ec3e3b635b4b7c52b5214ef3"
+  ],
+  "execution_plan": [
+    "parameters/contact_H080_free50_63steps_170tiles_with_original_spline_value_reuse_4f20805d.json",
+    "63e3c80198e242984723bf2f51d16fd1fb55a7cea205ada3afb7ea19b5d448b6"
+  ],
+  "delegate_reader": [
+    "scripts/read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+    "ed4cd18ff3070a11979f1fb59384ab3acf78e7c739883244d1ee51be7bac323c"
+  ],
+  "numerical_producer_role": "770647 owns the unchanged numerical and radius policy; this wrapper records only actual execution and original spline-value reuse."
+}

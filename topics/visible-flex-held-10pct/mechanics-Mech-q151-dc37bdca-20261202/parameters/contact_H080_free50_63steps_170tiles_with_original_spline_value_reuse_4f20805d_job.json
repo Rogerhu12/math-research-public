@@ -1,0 +1,20 @@
+{
+  "name": "H080-free50-63steps-i63-170tiles-original-spline-value-reuse",
+  "script": "contact_H080_free50_continue_original_uniform_tiles_with_spline_value_reuse_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free50_63steps_170tiles_with_original_spline_value_reuse_4f20805d.json",
+    "--plan-sha256",
+    "63e3c80198e242984723bf2f51d16fd1fb55a7cea205ada3afb7ea19b5d448b6",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270"
+  ]
+}

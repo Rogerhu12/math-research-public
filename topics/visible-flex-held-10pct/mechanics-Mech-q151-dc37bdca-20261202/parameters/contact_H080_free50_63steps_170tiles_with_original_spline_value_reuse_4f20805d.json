@@ -1,0 +1,37 @@
+{
+  "schema": "q151-H080-free50-original-uniform-spline-cache-v1",
+  "entry": [
+    "scripts/contact_H080_free50_continue_original_uniform_tiles_with_spline_value_reuse_4f20805d.py",
+    "b05d2e931656533071c38332f04a08ae57b4bfb0ec3e3b635b4b7c52b5214ef3"
+  ],
+  "delegate_worker": [
+    "scripts/contact_H080_free50_continue_the_saved_radius_search_with_the_measured_K32_reference_4f20805d.py",
+    "770647ac97c5eef7782bac9998d6d6fe32aeeca657c2d108d541c9a141d18c1e"
+  ],
+  "delegate_reader": [
+    "scripts/read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+    "ed4cd18ff3070a11979f1fb59384ab3acf78e7c739883244d1ee51be7bac323c"
+  ],
+  "base_numerical_request": [
+    "parameters/contact_H080_free50_continue_58_accepted_steps_and_2067_trial_tiles_4f20805d.json",
+    "e3017cc917f467a50eecd752ccd6f2ce3a1553edcbfde6ba557df77c2ba17597"
+  ],
+  "physical_source": [
+    "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+    "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+  ],
+  "accumulator": [
+    "scripts/contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py",
+    "800cce448e0590644166c9ee758ce953cb2e4b9105f409ce02b7cac0e4516a8f"
+  ],
+  "coefficient_helper": [
+    "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+    "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  ],
+  "scope": "The original resumable uniform scalar evaluate installed by 6cc2 radial and 800c accumulator",
+  "case": "H080-free50-63steps-i63-170tiles-original-spline-value-reuse",
+  "numerical_request": [
+    "parameters/contact_H080_free50_continue_63_accepted_steps_and_170_trial_tiles_4f20805d.json",
+    "321320a2ce17e3f180b5f0964913e2839ca1cc37022a6e2fbc95082be503e51f"
+  ]
+}

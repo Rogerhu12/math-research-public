@@ -288,3 +288,10 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 四tar的原CSV清单保持。新增 `restore_owned_source_tar_archives_from_fixed_git_4f20805d.py`（4881 B/3d7b83ff…）仅处理四登记prefix；本地有原档则核size/blob，无原档则每进程/checkout首次通过已有git_transfer显式取固定374ddd，核commit、tree path/mode/blob及size后读完整原字节到BytesIO。消费者（10023 B/aa2a671d…）仅import和打开归档语句变化；原逐成员路径/类型/长度/SHA256、完整seen及原子写逐字保持。归档不写回工作树或暂存，未知prefix仍原tarfile行为。未作本地编译/数值测试；新Actions的既有恢复步骤验证实际使用。
 
 611实际M24三矩阵raw已经原签一致，75检查点直接复用。36pressure四块原身份检查未过，完整缓存仍不可用，3599物理保持未绑。记录此失败，不将不一致哈希当作数值误差大小或物理不一致的证明。
+
+
+## Batch 616：63步原场和当前唯一试点
+
+[616参数与来源](notes/batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)。入口只派 `H080-free50-63steps-i63-170tiles-original-spline-value-reuse`。数值请求321320a2…沿原770647，仅received、archive、expected_parent_execution、previous_outer_request四键接到实际614 pure和598物理ZIP。外层63e3c801…调用610已审b05d2e93值复用，原future373b95e1读取真实执行身份与原数值owner，不混二者。
+
+原63接受场和第63方向/α.3750357735075112试点不变；active_trial_material_rows=[3]对应170/2218，其他两项partial不是当前试步。原uniform scalar顺序、ordinary势能差、270min/4环与驻定门保持。无新源码；未来纯读参数的execution/archive尚未绑定。只在正式实际归档后填真值，原63步的r8=.000109444777502明确未驻，不能因读回success或accepted点数增加闭门。

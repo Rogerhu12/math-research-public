@@ -1,37 +1,25 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 615,
+  "batch": 616,
   "jobs": [
     {
-      "name": "H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
-      "script": "contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d.py",
+      "name": "H080-free50-63steps-i63-170tiles-original-spline-value-reuse",
+      "script": "contact_H080_free50_continue_original_uniform_tiles_with_spline_value_reuse_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
+        "{task}/parameters/contact_H080_free50_63steps_170tiles_with_original_spline_value_reuse_4f20805d.json",
         "--plan-sha256",
-        "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76",
+        "63e3c80198e242984723bf2f51d16fd1fb55a7cea205ada3afb7ea19b5d448b6",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--tile-rings",
+        "4",
         "--minutes",
         "270"
-      ]
-    },
-    {
-      "name": "read-H080-sync657-after-598-positive32-paired-work",
-      "script": "read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json",
-        "--plan-sha256",
-        "a09b37ad5bbd1f0e0d7c02068bc747c146578dc1ac357808404ab5da07d4f6b0",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
       ]
     }
   ]
