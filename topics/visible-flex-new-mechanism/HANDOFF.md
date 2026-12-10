@@ -12,6 +12,12 @@
 
 [第一版改腰整盘两矩与极律解析消元，独谱.123619，训焦1.01374独焦1.28874，换自适应单层](notes/2026-12-10-an-exact-pole-and-two-moments-still-leave-large-independent-jets-on-the-previously-controlled-mouth.md)。
 
+[极点占两层](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)：实改厚度口长轴需.357382，绕二至多.12456，须换覆盖或符号。
+
+[六层入口](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)：两轴跨1则绕数≡2 mod 4。保双标插三穿越，已证正规短负段起绕6。
+
+[真实边足](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)：无镜也可沿入口每个正曲率正则足做三次接触检验；余弧若避零，净角≥3π。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。
