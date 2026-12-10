@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：08a771fd7c3b8ac7a06eba6242440ac8956121d0。
+最近读过 README 的提交：709f6e7d8e18a4674c1958384e9131c67882fea2。
 
 ## 近期已证明
+
+- **R2119-one-untwisted-zero-fiber-for-the-actual-positive-cubic-orbit**（已证明）：[完整证明](results/R2119-one-untwisted-zero-fiber-for-the-actual-positive-cubic-orbit.md)。p≡2 mod 3 正号小 R_J 的任意原实际 K、任意高度统一到仅依 p 的 Y_p:T³=j 上同一 CM 商零纤维。原点次数≤3。非整皆严格为零；仅整且 p+1=3·2^a、[J]=[2p^r] 的指定 r 允许非零二挠。
 
 - **R2119-two-different-cusp-orders-force-rank-at-least-two-on-the-same-gaussian-target**（已证明）：[完整证明](results/R2119-two-different-cusp-orders-force-rank-at-least-two-on-the-same-gaussian-target.md)。K=Q(i)、原 J=t³ 且 t−12 为正负平方时，整 J 或指定大实尖上，两侧真实 Gaussian 目标的每个指定特征均有至少二维取值。正负根数都推出 p ≪η (1+R_m)^{1+η}，包括此前的偶二导子负号。
 
@@ -26,10 +28,8 @@
 
 - **R2119-both-original-integral-cardano-sides-have-positive-rational-rank**（已证明）：[完整证明](results/R2119-both-original-integral-cardano-sides-have-positive-rational-rank.md)。K=k₂=Q(√−3) 的任意原整点、所有充分大异常 p，两侧 A_{b/U} 与 A_{b/V} 的有理秩都正。最后 (2,9) 对由 U/b=3 立方类上的有界导子正号轨完全排除。四个原支撑分别获得独立近线性导子条件。
 
-- **R2119-four-actual-cm-character-spaces-from-one-archimedean-cusp**（已证明）：[完整证明](results/R2119-four-actual-cm-character-spaces-from-one-archimedean-cusp.md)。K=k₂=Q(√−3) 原整点强制四个实际 CM 特征空间均非零：x=U,V 配 Ξθ，x=U/b,V/b 配 Ξθ⁻¹，指定本原半轨内每一 θ 均成立。通过同一有理同源种子、真实标记方向和共同周期链；非整大实尖亦给原标记公式。
-
 ## 当前缺口和工作文件
 
-检查 Gaussian 实际低位能否把同目标比较推广到其他 t−12 类；对 Eisenstein 负号找同阶各源的有限首项独立性。
+对同一 Y_p 零纤维，分析原 q|R_J 正接触处与唯一 j=0 点对齐时的形式浸入及 CM 值；继续处理负号不同 p 型首项。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
