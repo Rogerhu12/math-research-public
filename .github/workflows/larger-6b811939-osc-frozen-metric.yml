@@ -1,4 +1,4 @@
-name: Certify the true continuous Frenet frame in both physical coordinates for the two torus offsets
+name: Certify the true middle surface chart and both terminal endpoint charts over their full material domains
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,14 +12,26 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '0', word: certifiedFrenetAtlas0}
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '1', word: certifiedFrenetAtlas1}
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '2', word: certifiedFrenetAtlas2}
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '3', word: certifiedFrenetAtlas3}
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '4', word: certifiedFrenetAtlas4}
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '5', word: certifiedFrenetAtlas5}
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '6', word: certifiedFrenetAtlas6}
-          - {driver: quarter_screw_continuous_frenet_atlas.py, args: '7', word: certifiedFrenetAtlas7}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '0', word: middleTerminalChart0}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '1', word: middleTerminalChart1}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '2', word: middleTerminalChart2}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '3', word: middleTerminalChart3}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '4', word: middleTerminalChart4}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '5', word: middleTerminalChart5}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '6', word: middleTerminalChart6}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '7', word: middleTerminalChart7}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '8', word: middleTerminalChart8}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '9', word: middleTerminalChart9}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '10', word: middleTerminalChart10}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '11', word: middleTerminalChart11}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '12', word: middleTerminalChart12}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '13', word: middleTerminalChart13}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '14', word: middleTerminalChart14}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '15', word: middleTerminalChart15}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '16', word: middleTerminalChart16}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '17', word: middleTerminalChart17}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '18', word: middleTerminalChart18}
+          - {driver: quarter_screw_certify_mid_surface_and_terminal_layers.py, args: '19', word: middleTerminalChart19}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -61,7 +73,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('429d33cb5708abf9b80cd9dcc3bfe0eff0c634fe',3452)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -75,6 +87,7 @@ jobs:
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
+          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
