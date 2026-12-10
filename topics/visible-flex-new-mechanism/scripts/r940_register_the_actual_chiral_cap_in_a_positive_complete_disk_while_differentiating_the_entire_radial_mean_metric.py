@@ -1,6 +1,7 @@
 """Positive complete material registration of the actual returned chiral cap.
 
-The image and protected position two-jet are unchanged. The comparison is the
+The image and protected position two-jet are unchanged. Each already accepted
+material layer is restored exactly before adding a new separately positive map. The comparison is the
 complete radial mean of all three pulled-back Gram entries, differentiated
 including its own variation. This is a construction variable, not a frozen-g
 time-family certificate. The clamped material basis and global Lipschitz bound
@@ -30,6 +31,13 @@ class Material:
         e=np.exp(1j*np.outer(u,self.mod))*np.where(self.sine,-1j,1)
         full=lambda a,w:(a[:,:,None]*w[:,None,:]).reshape(len(x),-1)
         return full(a,e.real),full(ap,e.real),full(a,(1j*self.mod*e).real)
+
+    def jets(self,x,u):
+        a=[self.r(x,k)[:,3:-3] for k in range(3)]
+        e=np.exp(1j*np.outer(u,self.mod))*np.where(self.sine,-1j,1)
+        angular=(e.real,(1j*self.mod*e).real,(-self.mod**2*e).real)
+        full=lambda p,q:(p[:,:,None]*q[:,None,:]).reshape(len(x),-1)
+        return tuple(full(a[i],angular[j]) for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)))
 
     def lip(self,z):
         C=np.pad(z.reshape(2,self.nr,len(self.mod)),((0,0),(3,3),(0,0)))
@@ -81,6 +89,32 @@ class ActualWorld:
         sn=np.sin(t);tx=-self.width/sn;txx=-self.width**2*y/sn**3
         return np.stack((F[0],F[1]*tx[:,None],F[2],
             F[3]*tx[:,None]**2+F[1]*txx[:,None],F[4]*tx[:,None],F[5]))
+
+
+class RegisteredWorld:
+    """An actual prior positive map is part of the next literal position field."""
+    def __init__(self,world,material,coefficients):
+        self.world=world;self.m=material;self.c=np.asarray(coefficients)
+        self.z=world.z
+
+    def jets(self,x,u):
+        pieces=[];k=self.m.nk;da=self.c[:k];db=self.c[k:]
+        for start in range(0,len(x),768):
+            xx=np.asarray(x[start:start+768]);uu=np.asarray(u[start:start+768])
+            B,D,E,DD,DE,EE=self.m.jets(xx,uu)
+            X=xx+B@da;U=uu+TAU*(B@db)
+            Xx=1+D@da;Xu=E@da;Ux=TAU*(D@db);Uu=1+TAU*(E@db)
+            Xxx=DD@da;Xxu=DE@da;Xuu=EE@da
+            Uxx=TAU*(DD@db);Uxu=TAU*(DE@db);Uuu=TAU*(EE@db)
+            F=self.world.jets(X,U);a,b,c,d,e=F[1:]
+            scale=lambda q,v:q*v[:,None]
+            out=np.stack((F[0],
+                scale(a,Xx)+scale(b,Ux),scale(a,Xu)+scale(b,Uu),
+                scale(c,Xx**2)+2*scale(d,Xx*Ux)+scale(e,Ux**2)+scale(a,Xxx)+scale(b,Uxx),
+                scale(c,Xx*Xu)+scale(d,Xx*Uu+Xu*Ux)+scale(e,Ux*Uu)+scale(a,Xxu)+scale(b,Uxu),
+                scale(c,Xu**2)+2*scale(d,Xu*Uu)+scale(e,Uu**2)+scale(a,Xuu)+scale(b,Uuu)))
+            pieces.append(out)
+        return np.concatenate(pieces,axis=1)
 
 class Grid:
     def __init__(self,world,material,shape,offset):
@@ -192,18 +226,38 @@ def main():
     seed=parent.inherited.Evaluator(meta,np.load(paths[1]),cfg);saved=np.load(paths[2])
     dirs=parent.Directions(seed.b,int(saved["radial_basis"]),int(saved["frequency"]),int(saved["degree"]))
     world=ActualWorld(seed,dirs,saved["physical_coefficients"])
-    m=Material(*cfg["material_basis"]);z=np.zeros(m.nc);gate=derivative_gate(world,m)
+    m=Material(*cfg["material_basis"]);oldlayers=[];oldcert=[];material_parent=None
+    if cfg.get("inherited_map_member"):
+        f=next(root.rglob(cfg["inherited_map_member"]));material_parent=hashlib.sha256(f.read_bytes()).hexdigest()
+        if material_parent!=cfg["inherited_map_sha256"]:raise ArithmeticError("wrong actual material parent")
+        data=np.load(f,allow_pickle=False)
+        if str(data["actual_physical_parent"])!=cfg["physical_parent_member"]:raise ArithmeticError("another physical image")
+        if not np.array_equal(data["physical_coefficients"],world.z):raise ArithmeticError("physical coefficients changed in the saved map")
+        if not np.array_equal(data["material_basis"],np.asarray(cfg["material_basis"])):raise ArithmeticError("different inherited material basis")
+        layers=data["composed_material_layers"] if "composed_material_layers" in data else data["material_coefficients"][None,:]
+        if layers.ndim!=2 or layers.shape[1]!=m.nc:raise ArithmeticError("invalid actual composed material field")
+        for layer in layers:
+            oldlayers.append(layer.copy());oldcert.append(m.certified_lip(layer))
+            world=RegisteredWorld(world,m,layer)
+        print("ACTUAL_RESTORED_POSITIVE_LAYERS "+json.dumps({"member":material_parent,"layers":len(oldlayers),"certified_layer_bounds":oldcert}),flush=True)
+    z=np.zeros(m.nc);gate=derivative_gate(world,m)
     work=Grid(world,m,cfg["material_work"],(.317,.719))
     guard=Grid(world,m,cfg["material_guard"],(.783,.193))
     previous=[work.price(z),guard.price(z)];initial=previous
+    if material_parent:
+        error=max(abs(v["peak"]-e) for v,e in zip(previous,cfg["inherited_work_guard_peaks"]))
+        if error>5.e-8:raise ArithmeticError(("same actual composed-start price mismatch",error))
     identity={"actual_members":dict(zip(names,digests)),"material_basis":cfg["material_basis"],
               "comparison":"complete radial mean of pulled-back full Gram; not a frozen time-family metric",
-              "scope":"same actual image and protected seam two-jet; no new tube certificate"}
+              "scope":"same actual image and protected seam two-jet; no new tube certificate",
+              "inherited_material_parent":material_parent,"inherited_positive_layers":len(oldlayers),"inherited_layer_bounds":oldcert}
     print("ACTUAL_MATERIAL_START "+json.dumps({"identity":identity,"prices":initial}),flush=True)
     accepted=[];trials=[];trust=cfg["material_trust"]
     def save(name,coeff):
         p=out/(name+".npz")
         np.savez_compressed(p,material_coefficients=coeff,material_basis=cfg["material_basis"],
+            composed_material_layers=np.vstack([*oldlayers,coeff]),
+            state_role="new-layer-direction" if "direction" in name else "actual-composed-map",
             physical_coefficients=world.z,radial_basis=dirs.n,frequency=dirs.frequency,degree=dirs.degree,
             actual_physical_parent=cfg["physical_parent_member"],core=digests[0],original=digests[1])
         return {"name":p.name,"sha256":hashlib.sha256(p.read_bytes()).hexdigest(),"bytes":p.stat().st_size}
@@ -233,11 +287,12 @@ def main():
     refined=Grid(world,m,cfg["material_refined"],(.213,.389)).price(z)
     final=save("actual-final-positive-material-chiral-cap",z)
     report={"identity":identity,"gate":gate,"initial":initial,"final":previous,
-            "independent":independent,"refined":refined,"lip_bound":m.lip(z),
-            "certified_global_lip_upper_decimal":m.certified_lip(z),
+            "independent":independent,"refined":refined,"new_layer_lip_bound":m.lip(z),
+            "certified_layer_lip_upper_decimals":[*oldcert,m.certified_lip(z)],
+            "composed_layers":len(oldlayers)+1,
             "accepted":len(accepted),"final_member":final,"history":accepted,"trials":trials,
             "wall_seconds":time.perf_counter()-started,
-            "diffeomorphism":"global infinity norm below one in (x,u/2pi); identity through two jets at x=0,1; C2 polar extension",
+            "diffeomorphism":"composition of separately certified positive C2 disks, all with the protected second jet fixed; no single displacement-Lip assertion for the composition",
             "scope":"finite complete Gram repricing of the unchanged actual image; variable radial H, not common g or a tube proof"}
     (out/"actual-material-report.json").write_text(json.dumps(report,indent=2)+"\n")
     print("ACTUAL_MATERIAL_FINAL "+json.dumps({k:v for k,v in report.items() if k not in ("history","trials")}),flush=True)

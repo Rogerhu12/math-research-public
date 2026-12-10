@@ -128,3 +128,24 @@ The next material input is this exact saved map. A further individually
 positive map can be composed with it. Composition preserves the entire image
 and protected two-jet and avoids treating the first chart's coefficient
 bound as a restriction on all admissible material coordinates.
+
+## Continuation by literal composition
+
+Source **de4e8ae2e02ea7618ef68cfcad07c980d98948cf** restores the exact
+4e2547f4 map, verifies its unchanged physical coefficients and individual
+global bound, and treats its composed position and entire two-jet as the
+next literal field. A new zero material layer is then corrected. Its start
+must reproduce the saved work and guard peaks within 5e-8 before new steps.
+
+For a prior map (eta), the new physical evaluation is exactly
+(F_{mathrm{old}}circeta). The source includes both chain-rule Hessian
+terms: contraction of the old physical Hessian with the two map tangents,
+and contraction of the old physical gradient with the map Hessian.
+It saves every individual coefficient layer in the actual final NPZ.
+
+Each layer separately has a coefficient-certified Lipschitz displacement
+bound less than one; their composition is therefore a global C2 positive
+diffeomorphism with the protected second jet fixed. No claim is made that
+the displacement of the **composed** map has norm below one. The existing
+twelve accepted updates are restored, not repeated. Actual return of this
+new continuation remains pending.
