@@ -17,16 +17,20 @@ from cover_released_conformal import source, edit
 from conformal_weighted_area import DEN
 from constant_area_parallel_repair import report
 
-def main():
-    ctx.prec=192
-    out=Path('world');out.mkdir(exist_ok=True);p=Path('previous')
+def original_half(p):
     base,ts,maps,_,kind=accepted()
     step=json.loads((p/'independent_physical_torus_step_with_one_frozen_affine_surface_metric_and_both_of_its_marked_harmonic_coordinates.json').read_text())
     if kind!='integrable_periodic_spatial_controls' or step['selected']!=1:raise ArithmeticError('incorrect joint input')
     C=np.load(p/'integrable_physical_controls_against_the_fixed_affine_embedded_metric_and_its_true_marked_periods.npz')['selected_ticks']
     K=Projector().world(base,C);proof=step['physical_endpoint_proof']
+    return K,ts,maps,proof
+
+def main(read=original_half,expected=57277,tag='accepted_frozen_affine_target_joint_half',origin=48431701480,stem='joint_half_step'):
+    ctx.prec=192
+    out=Path('world');out.mkdir(exist_ok=True);p=Path('previous')
+    K,ts,maps,proof=read(p)
     cert=json.loads((p/'directed_harmonic_periods_on_the_selected_successive_ellipsoidal_and_quadratic_world.json').read_text())
-    if cert['physical_branch']!='accepted_frozen_affine_target_joint_half' or any(hashlib.sha256(K[int(k)].astype('<i8').tobytes()).hexdigest()!=v for k,v in cert['physical_hashes'].items()):
+    if cert['physical_branch']!=tag or any(hashlib.sha256(K[int(k)].astype('<i8').tobytes()).hexdigest()!=v for k,v in cert['physical_hashes'].items()):
         raise ArithmeticError('input physical hashes')
     tab=np.load(p/'slab_input_bounds_for_the_actual_released_physical_eighty_over_256_conformal_world.npz')
     with zipfile.ZipFile(Path('..')/'saved.zip') as archive:
@@ -34,7 +38,7 @@ def main():
         if len(names)!=1:raise ArithmeticError('primary physical remainder file')
         with archive.open(names[0]) as stream:roots=np.loadtxt(stream,ndmin=2,dtype=np.int64)
     ph,n=np.unique(roots[:,0],return_counts=True)
-    if len(roots)!=57277 or not np.array_equal(tab['counts'][ph,5],n) or tab['counts'][:,5].sum()!=len(roots):raise ArithmeticError('input cover')
+    if len(roots)!=expected or not np.array_equal(tab['counts'][ph,5],n) or tab['counts'][:,5].sum()!=len(roots):raise ArithmeticError('input cover')
     sep=pair_cover(K,proof,tab,ph,out)
     b=I(maps['centers'][0].astype(float)/int(maps['denominator']))
     rawcap,_=radius_of_cage(K[0],b,DEN,proof['raw_diameter']);rawcap=rawcap.upper()
@@ -96,7 +100,7 @@ def main():
         data['pieces_'+str(slab)]=pieces;data['bins_'+str(slab)]=np.asarray(entries)
         results.append(dict(slab=int(slab),original=int(count[slab]),parents=len(rows),rectangles=len(pieces),time_bins=len(entries),counts=result.tolist()))
         print('physical successor clock-matched focal cluster',results[-1],flush=True)
-    np.savez_compressed(out/'the_true_joint_half_step_material_time_boxes_with_clock_matched_area_bounds.npz',**data)
-    report(out,'continuous_joint_half_step_focal_and_chord_remainders_covered_with_their_immediate_physical_gauge.json',dict(
-        origin=48431701480,remaining_pairs=int(sep[:,-1].sum()),pair_counts=sep.tolist(),raw_diameter_cap=str(rawcap),slabs=results))
+    np.savez_compressed(out/('the_true_'+stem+'_material_time_boxes_with_clock_matched_area_bounds.npz'),**data)
+    report(out,'continuous_'+stem+'_focal_and_chord_remainders_covered_with_their_immediate_physical_gauge.json',dict(
+        origin=origin,physical_branch=tag,remaining_pairs=int(sep[:,-1].sum()),pair_counts=sep.tolist(),raw_diameter_cap=str(rawcap),slabs=results))
 if __name__=='__main__':main()
