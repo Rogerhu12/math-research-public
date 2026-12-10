@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：3142a9bb67d5edec96a576a805ad33abb364b0bb。
+最近读规：590a6980f455888b61e7e94345de701718028569。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -84,3 +84,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 十五向逐元盒最小实秩恰六](results/R634-minimum-real-rank-of-the-fifteen-direction-box.md)：225项有理内点余量>.00137；再加方向须恢复相关性或降实际误差。
 
 - **已证明** [R634 强解所需角正则](notes/2026-12-10-e68bc6c3-R634-necessary-angular-derivatives-of-the-physical-strong-source.md)：真负特征片至少损一阶，真根正侧至少2/3阶；raw混合项不能只靠实C²恢复。
+
+- **已证明** [R903 非圆截面的真正限制](notes/2026-12-10-e68bc6c3-R9036-shrinking-the-actual-oval-toward-a-flat-polar-grip.md)：同场另选g仍有正误差；平行截面只延成柱，空间相似缩圈不可能。

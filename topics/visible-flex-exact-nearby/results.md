@@ -105,3 +105,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 十五向逐元盒最小实秩恰六](results/R634-minimum-real-rank-of-the-fifteen-direction-box.md)：225项有理内点余量>.00137；再加方向须恢复相关性或降实际误差。
 
 - **已证明** [R634 强解所需角正则](notes/2026-12-10-e68bc6c3-R634-necessary-angular-derivatives-of-the-physical-strong-source.md)：真负特征片至少损一阶，真根正侧至少2/3阶；raw混合项不能只靠实C²恢复。
+
+- **已证明** [R903 非圆截面的真正限制](notes/2026-12-10-e68bc6c3-R9036-shrinking-the-actual-oval-toward-a-flat-polar-grip.md)：同场另选g仍有正误差；平行截面只延成柱，空间相似缩圈不可能。
