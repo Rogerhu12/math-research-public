@@ -75,7 +75,7 @@ jobs:
           base=Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
           sources={
             'r634_correlated_five_fields.py':'9b99a60c95e25a6c84cf39b936e12b962a2af0c5',
-            'r634_physical_pressure_head.py':'dfcf29f4096d7d2fdfb81a93479ae30230d6562f',
+            'r634_physical_pressure_head.py':'4fa4782519a1a7719b1300138be0cb214b61af5a',
             'r634_actual_terminal_arms.py':'aa67aaa3f4629d12d97afcda340017c6d8091d29',
             'r634_critical_cap_residuals.py':'295eea87f889bf343895929006da4909f14e9633',
             'r634_joint_cap_pairing.py':'0a9fa6f3ac7997a1c27ad0ea074507e5a1f734a9',

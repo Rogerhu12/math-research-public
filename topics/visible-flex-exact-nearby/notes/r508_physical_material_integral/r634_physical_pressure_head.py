@@ -27,7 +27,7 @@ def cap_prices(work, data, meta):
     high_tent = [[critical.tent(e, j) for j in critical.ENDS[5:]] for e in range(2)]
     bars, head, lin_center, lin_radius, weak_inward = [], [], [], [], []
     old_double = np.asarray(data["midCapCap"])
-    old_weak = np.asarray(meta["weakMiddle"])
+    old_weak = np.asarray(meta["weakMiddle"],dtype=float)
     tiny = Q("1e-15")
     F = Q.from_float
     for e, side in enumerate(critical.SIDES):
