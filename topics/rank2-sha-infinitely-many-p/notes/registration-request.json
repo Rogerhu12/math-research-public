@@ -2,33 +2,27 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1601,
-      "source": "notes/2026-12-10-the-primitive-reference-heegner-point-and-the-first-tangent-of-the-inert-conductor-one-orbit.md",
-      "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
-      "title": "The primitive reference point on the original neighbor orbit",
-      "summary": "惯性进行类的参考Heegner点本原，目标点的实际Mordell–Weil指数为有限伴随群半长。"
+      "number": 1603,
+      "source": "notes/2026-12-10-a-transcendental-logarithmic-component-of-the-native-tangent-at-ordinary-primes.md",
+      "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
+      "title": "A transcendental logarithmic component of the original tangent",
+      "summary": "在至少常数倍X/log²X个分裂素数上，对数项与1、log(1+p)在代数数上线性独立；无穷修正仍待控制。"
     },
     {
-      "number": 1601,
-      "source": "notes/2026-12-10-the-two-fixed-waldspurger-values-in-the-first-differential-of-the-actual-heegner-parametrizations.md",
-      "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
-      "title": "The fixed Waldspurger periods of both old differentials",
-      "summary": "在同一个旧环面和固定角上，参考微分首项非零，目标微分首项严格为零。"
-    },
-    {
-      "number": 1601,
-      "source": "notes/2026-12-10-a-fixed-horizontal-primitive-and-the-divided-heegner-coefficient-at-the-original-rank-two-curve.md",
-      "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
-      "title": "One fixed horizontal primitive and the first divided coefficient",
-      "summary": "固定水平原函数的第p+2系数为单位当且仅当目标点指数为一，对应伴随群长二。"
-    },
-    {
-      "number": 1601,
-      "source": "notes/2026-12-10-the-all-orders-horizontal-reduction-and-a-global-cartier-primitive-for-the-heegner-differential.md",
-      "result": "results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md",
-      "title": "Horizontal congruences and a global Cartier primitive",
-      "summary": "全部水平角的首精度返回同一标量；原微分的整体有理原函数只需固定支持。"
+      "number": 1600,
+      "source": "notes/2026-12-10-the-nonzero-angular-differentials-in-every-progression-and-fixed-clean-conjugates-of-the-inert-companion.md",
+      "result": "results/R1600-the-integral-orders-at-all-inert-companion-places.md",
+      "title": "Fixed clean conjugates and angular differentials in each progression",
+      "summary": "固定微分在每条相容等差数列上有无穷非零角；正密度惯性类上可指定有限多个固定非原角的整群为零。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1604,
+      "source": "notes/2026-12-10-both-local-lines-at-the-exchanged-point-from-the-odd-and-even-positions-of-one-bare-class-group.md",
+      "result": "results/R1604-both-exchanged-local-lines-and-alternating-class-group-positions.md",
+      "title": "Both exchanged local lines and alternating class group positions",
+      "summary": "同一原类群的奇数位给高权趋近的整个有限群，偶数位给另线的有限商；交替和是普通点的局部指数。"
+    }
+  ]
 }
