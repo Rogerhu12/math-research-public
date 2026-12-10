@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：583023ea80035087898a94f9f2b185dbe75e8ce5。
+最近读规：f73eeec205be36bf4478660344a3ca3313aa3db3。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -25,7 +25,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-
 - **已证明** [R634 两完整正翼移动强逆](notes/2026-12-10-e68bc6c3-R634-a-uniform-positive-wing-inverse-along-matched-iterates.md)：原匹配4e−7管，三槽最大值乘1e85(.000021/σ)^5；须另证迭代进入。
 
 - **已证明** [R634 逐元正域接收盒](notes/2026-12-10-e68bc6c3-R634-positive-ground-estimates-on-the-complete-measured-correction-box.md)：原4119格中超出原径向余量只南29北1，真零迹损<.000021066和1.883e−8，附加1e−6档另证。
@@ -46,12 +45,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 十个实际物理压力波](notes/2026-12-10-e68bc6c3-R634-the-ten-complete-physical-pressure-waves.md)：原e₂₋₄整弱强波及两臂，双端十二组全部反馈对九项各<.133；三阶有号内部仍须证明。
 
-- **已证明** [R633 一条新增完整物理径线](notes/2026-12-10-e68bc6c3-R633-the-additional-physical-radial-cosine.md)：原355加整H¹物理20000，真两帽与三控同时，新增径向块逆≤1e6，指定新角范数<4.1e−70。
-
-- **已证明** [R633 新增整径向场八槽](notes/2026-12-10-e68bc6c3-R633-a-strong-physical-response-at-the-added-angle.md)：高阶20000并入原355后指定响应八槽改变量<3.212e−22。
-
-- **已证明** [R633 三独立物理整径向场](notes/2026-12-10-e68bc6c3-R633-three-more-full-radial-physical-cosines.md)：12500、17001、20000同时并入，358物理角压缩可逆，八槽变<1.06e−14。
-
 - **已证明** [R633 360余弦完整径向强投影](notes/2026-12-10-e68bc6c3-R633-two-consecutive-physical-cosines.md)：再并入9103/9104真耦合，五新增场合八槽变化<5.834e−15，余角另证。
 
 - **已证明** [R634 原匹配路径低头消项](notes/2026-12-10-e68bc6c3-R634-the-full-angular-source-of-the-genuine-cap-path.md)：P354增强弱<7.56e−10；355起同场真弱<3.44588e−8，.000021全增强强<.005741。
@@ -63,8 +56,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R633 完整高源至双转折](notes/2026-12-10-e68bc6c3-R633-the-actual-tail-at-both-true-turns.md)：360解物理20001起含帽切口，两真转折余压H⁻¹ᐟ³之和<6.711e−32。
 
 - **已证明** [R633 完整高源至单一射击行](notes/2026-12-10-e68bc6c3-R633-the-complete-one-way-tail-shooting-row.md)：两向起发后余压<5.531e−27/5.124e−27，整正光学行<1.107e−22/1.025e−22。
-
-
 
 - **已证明** [R634 完整第三物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：南北原2、3、4，三阶逆<2.311，含全外逆弱<77.44、四导<465/627；当时余37380。
 
@@ -89,3 +80,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 原节点共同357向](GAPS.md)：原根元节点357共同型：同一八维正子空间，真元内迹与全频余量仍待；余33296。
 
 - **已证明** [R634 两翼任意转折高度的真实作用](notes/2026-12-10-e68bc6c3-R634-the-positive-maps-of-arbitrary-moving-turning-heights.md)：沿原指定场及当前κ，全355起曲率角高高实部南>.684392、北>.070585；已计两真帽，尚须接负带。
+
+- **已证明** [R634 同阶物理与光学拼接](notes/2026-12-10-e68bc6c3-R634-physical-meridian-and-optical-high-at-the-same-cutoff.md)：原真偶域任意K头换标可逆，K=354混合358与全高逆若过则原弱逆≤其225倍。余33296未变。
