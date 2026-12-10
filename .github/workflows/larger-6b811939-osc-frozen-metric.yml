@@ -1,4 +1,4 @@
-name: Develop physical S4 Gauss rotations on independent material sheets
+name: Solve contact-plane and displacement equations at the real finite S4 midpoint
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,10 +12,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {dh: '0.000244140625', degree: 5, axes: 9, word: 0, weight: 65, steps: 5, archive: 16374047405, rank: 16374616510}
-          - {dh: '0.0625', degree: 6, axes: 11, word: 1, weight: 65, steps: 7, archive: 16374303226, rank: 16374771318}
-          - {dh: '0.6875', degree: 6, axes: 11, word: 0, weight: 70, steps: 9, archive: 16374502927, rank: 16374616510}
-          - {dh: '0.6875', degree: 9, axes: 17, word: 3, weight: 100, steps: 9, archive: 16373418047, rank: 16373309102}
+          - {dh: '0.000244140625', count: 112, support: '0.045', weight: 4, steps: 7, word: 0, rank: 16374616510}
+          - {dh: '0.015625', count: 132, support: '0.045', weight: 4, steps: 8, word: 1, rank: 16374771318}
+          - {dh: '0.6875', count: 132, support: '0.065', weight: 4, steps: 9, word: 2, rank: 16373638909}
+          - {dh: '0.6875', count: 176, support: '0.026', weight: 8, steps: 9, word: 3, rank: 16373309102}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -59,7 +59,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('9991aabfa5b32775a81852a1f70e4e544c66b1d2',8501),('1ad354bf768a54d24cde77d50d8ced1cbfde061d',6916),('d1be10381dfed898ad8a538e76741e8330bbf9ff',6498),('5bb50c6551cce40ff8d4b75da8011db340c5c40d',5163),('fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1',12474),('4755df3c7d4eae4f99c19621ff62c2deeabdadb8',12226),('8f72fa65e94991ba60ef7c5920dc0b773ed8d9b8',16136),('0af633f6f56934d06aa3eb13713ba6237c26d9dd',9589),('c45b3896982dfb07d558d0027e91c4aea1d8cb92',20513),('8d39763681dc17b4d7ef20ce1c6b0673b8b26978',13446),('a4616419eb2181385ebbad2a1da17df5e3a49462',6282),('0d42ead2771fc497252cecfff93f7ed20e843ea5',12629)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('1507fe6fd32c4eb6dd873a186e5c3472c692a66e',7938),('bce9b2179296f4f6c7f5c4677cc29d4295079095',3997),('9991aabfa5b32775a81852a1f70e4e544c66b1d2',8501),('1ad354bf768a54d24cde77d50d8ced1cbfde061d',6916),('d1be10381dfed898ad8a538e76741e8330bbf9ff',6498),('5bb50c6551cce40ff8d4b75da8011db340c5c40d',5163),('fd9fb71ffb829b62df639b686e3e97b5d1c8c4f1',12474),('4755df3c7d4eae4f99c19621ff62c2deeabdadb8',12226),('8f72fa65e94991ba60ef7c5920dc0b773ed8d9b8',16136),('0af633f6f56934d06aa3eb13713ba6237c26d9dd',9589),('c45b3896982dfb07d558d0027e91c4aea1d8cb92',20513),('8d39763681dc17b4d7ef20ce1c6b0673b8b26978',13446),('a4616419eb2181385ebbad2a1da17df5e3a49462',6282),('0d42ead2771fc497252cecfff93f7ed20e843ea5',12629),('b58be884ce7430107d4e322b4e04c2136eeacfec',14203)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -112,7 +112,7 @@ jobs:
               d=a.read(n[0]);assert len(d)==208740 and hashlib.sha256(d).hexdigest()=='b33cdc6b83d8265a7e181d8193e579de4e9593762c37a92e9c2d146f6460fdc5'
               Path('frozen/one-reference-controls.npz').write_bytes(d)
           PY
-          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/${{ matrix.archive }}/zip > zonal.zip
+
           gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/${{ matrix.rank }}/zip > rank.zip
           python - <<'PY'
           from pathlib import Path
@@ -127,14 +127,14 @@ jobs:
               16373638909:(3240,'e3a85e93e2995e91d5e8ff4f4bd2991b09f72271f7f10ba3943baba4fd2cea5a'),
               16373309102:(3188,'c1364d1a7b8186910978f04679608e060184908f89f024e28d2222ca1406cc82'),
           }
-          for oid,kind,member,name in [(${{ matrix.archive }},'zonal','zonal-lift-cap.npz','zonal.npz'),(${{ matrix.rank }},'rank','same-normal-rank.json','rank.json')]:
+          for oid,kind,member,name in [(${{ matrix.rank }},'rank','same-normal-rank.json','rank.json')]:
               p=Path(kind+'.zip');b=p.read_bytes();sz,ha=exp[oid]
               assert len(b)==sz and hashlib.sha256(b).hexdigest()==ha
               with zipfile.ZipFile(p) as z:
                   ls=[s for s in z.namelist() if Path(s).name==member];assert len(ls)==1
                   Path('frozen',name).write_bytes(z.read(ls[0]))
           PY
-      - name: Apply directed sheet isolation and finite material lifts, then test the full mesh with a free receiver pose
+      - name: Solve oriented tangent-plane potential and full finite coframe together with the material vertices and free receiver pose
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -144,11 +144,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          R1548_ORIGINAL_ZIP=original.zip python quarter_screw_material_sheet_lifts.py ${{ matrix.dh }} ${{ matrix.degree }} ${{ matrix.axes }} ${{ matrix.word }} ${{ matrix.weight }} ${{ matrix.steps }} | tee runtime/registered-scalars.log
+          R1548_ORIGINAL_ZIP=original.zip python quarter_screw_contact_midpoint.py ${{ matrix.dh }} ${{ matrix.count }} ${{ matrix.support }} ${{ matrix.weight }} ${{ matrix.steps }} ${{ matrix.word }} | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-material-sheets-${{ matrix.degree }}-${{ matrix.dh }}-${{ github.run_id }}
+          name: osc-s4-contact-midpoint-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
