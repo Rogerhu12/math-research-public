@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4791bb9b02d02cd0e6cccd0e16e80536ec842f11
+最近读过的提交：385b1cb40c1dabc13b74e68b04a323532a5ad29f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -68,3 +68,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1600：The integral orders at all inert companion places
 
 充分大p≡−1模360时所有伴随系数位的群长和至多为(1/4+o(1))φ(p+1)，指定位置仍可能超出二。[完整证明](results/R1600-the-integral-orders-at-all-inert-companion-places.md)。
+
+### R1597补证：The exact ordinary order and one common Hermite test
+
+分裂处全群长为原导数赋值的两倍；两型原主部有限均等价于某个允许权的固定两行比赋值严格小于两倍深度。[完整证明](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md)。
