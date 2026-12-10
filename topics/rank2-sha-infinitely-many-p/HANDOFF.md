@@ -33,3 +33,9 @@
 在真θ的整群环CM lattice中，临界斜率一与普通weight-zero原像逐项相联；[u]↦u整特化给θ(1−V_p)e_K，全深保p倍项。归一诱导迹环为Z_p[[U²/(1+U)]]，可约理想(U²)，每个有限阶特化的准确长度二、定向长度一。标记coset去实际扭后恒为原BarT，切向为零；未假设这是原Kato类的Hecke投影或原cup上界。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
 
 实际同步：2026-12-10 07:54:44 UTC，Actions run 48499713590 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9b6f99ed21a5509ed338d61fc8a244c231201f08**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1581：The first wild layer at prescribed inert angles and the original Hankel ideals
+
+充分大惯q、6|i、gcd(q+1,i)≤q^10⁻⁶时，指定tame θ_i配每个order q野χ在原225、5625同时中心非零。完整Galois子轨Ramanujan平均保q²权与浅层负项；w^i整角模与真e子格传回J_m(L)。若可选i<q的h_i(U)单位则各m排除；若h_i(V)单位或原比首闭圆解析，Mahler端点和全尺寸Padé给limsup≤1+v_qL。未声称野非零即中心非零；真极及总容量仍待付。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
+
+实际同步：2026-12-10 07:54:47 UTC，Actions run 48499713590 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dd2f32421950fc310629dc84d0bb9339670c8241**；相对前次已读提交，根 README 与本课题 README diff 均为空。

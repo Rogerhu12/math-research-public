@@ -201,3 +201,7 @@
 2026-12-10 07:54:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1580补证：The centered two-prime sum and its true odd-character lattice。同一两端乘中心相位后，G′(1)/(pq)精确分成两原行的居中余数和。辅助乘法角色特征值为(χ(2)⁻¹−1)B₁,χ；−1∈〈2〉时整奇格恰有一条负指数−1且正Smith总长v_p(h_p⁻)。真正的p分母只读原一导。密窗对每一根按不同乘法剩余给阶乘界，log|G′|≤logN+O(logY+r log(2+Y/r))；仍保临界首项。完整源稿已逐字收录正式证明。
 
 2026-12-10 07:54:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579补证：An odd critical CM comparison on induced lattices and its precise Eisenstein congruence length。在真θ的整群环CM lattice中，临界斜率一与普通weight-zero原像逐项相联；[u]↦u整特化给θ(1−V_p)e_K，全深保p倍项。归一诱导迹环为Z_p[[U²/(1+U)]]，可约理想(U²)，每个有限阶特化的准确长度二、定向长度一。标记coset去实际扭后恒为原BarT，切向为零；未假设这是原Kato类的Hecke投影或原cup上界。完整源稿已逐字收录正式证明。
+
+2026-12-10 07:54:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581。充分大惯q、6|i、gcd(q+1,i)≤q^10⁻⁶时，指定tame θ_i配每个order q野χ在原225、5625同时中心非零。完整Galois子轨Ramanujan平均保q²权与浅层负项；w^i整角模与真e子格传回J_m(L)。若可选i<q的h_i(U)单位则各m排除；若h_i(V)单位或原比首闭圆解析，Mahler端点和全尺寸Padé给limsup≤1+v_qL。未声称野非零即中心非零；真极及总容量仍待付。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 07:54:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
