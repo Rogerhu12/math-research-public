@@ -533,3 +533,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[三段实肩](notes/2026-12-10-three-independent-physical-accelerations-cross-the-ball-center-bound-but-stay-on-the-two-sheet-branch.md)：4096焦.96219/.95519，球心余+.53444；绕2长镜最多.13563，实需.35694。
 
 - A：[真盘重建](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)：新厚度口独谱.094301、焦.998221、径1.470052，领仍变号。
+
+- A：[四组边足：仅第三段独立实肩出现π，邻向跳太大待核](notes/2026-12-10-measure-complementary-angles-at-four-actual-rims-and-flag-underresolved-contact-foot-directions.md)。
