@@ -23,6 +23,20 @@ E = arb(".09")
 KNOTS = [arb(0), E, 1-E, arb(1)]
 
 
+def divide(a, b):
+    # Handle the zero numerator as a regular series too (python-flint 0.8).
+    if not isinstance(b, arb_series):
+        return a / b
+    aa = a if isinstance(a, arb_series) else arb_series([a])
+    q = []
+    for n in range(ctx.cap):
+        residual = aa[n]
+        for k in range(1, n+1):
+            residual -= b[k] * q[n-k]
+        q.append(residual / b[0])
+    return arb_series(q)
+
+
 class Dual:
     """Value and two partial derivatives, with scalar or local series entries."""
     def __init__(self, value, dl=0, dt=0):
@@ -51,21 +65,21 @@ class Dual:
     __rmul__ = __mul__
 
     def inv(self):
-        inv = 1/self.v
+        inv = divide(arb(1), self.v)
         return Dual(inv, -self.l*inv*inv, -self.t*inv*inv)
 
     def __truediv__(self, other):
         o = as_dual(other)
         den = o.v
-        val = self.v / den
-        return Dual(val, (self.l-val*o.l)/den, (self.t-val*o.t)/den)
+        val = divide(self.v,den)
+        return Dual(val, divide(self.l-val*o.l,den), divide(self.t-val*o.t,den))
 
     def __rtruediv__(self, other):
         return as_dual(other) * self.inv()
 
     def sqrt(self):
         val = self.v.sqrt()
-        return Dual(val, self.l/(2*val), self.t/(2*val))
+        return Dual(val, divide(self.l,2*val), divide(self.t,2*val))
 
     def atan(self):
         den = 1 + self.v*self.v
@@ -288,7 +302,8 @@ def certify(center, res, width):
 
 
 if __name__ == "__main__":
-    center = newton_center()
+    # Use the already returned original independent DOP853 center.
+    center = [arb("1.7932809356078756"), arb(".2835615931524743")]
     rows = []
     for res, radius in [((14,12,48),"1e-6"),((18,18,72),"1e-8")]:
         row = certify(center,res,arb(radius))
