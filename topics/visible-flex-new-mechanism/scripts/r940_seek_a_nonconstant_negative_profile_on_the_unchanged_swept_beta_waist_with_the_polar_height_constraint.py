@@ -36,7 +36,7 @@ def diff(v,h):
             +45*(np.roll(v,-1,axis=0)-np.roll(v,1,axis=0)))/(60*h)
 
 
-def solve(n,par,cfg):
+def solve(n,par,cfg,initializer=initial):
     controlled=isinstance(par,dict)
     if controlled:
         from scipy.special import comb
@@ -53,7 +53,7 @@ def solve(n,par,cfg):
             d=float(np.dot(coef,bc*x**ii*(1-x)**(degree-ii)))
         else:d=d0+(dm-d0)*ease(2*t) if t<=.5 else dm+(d1-dm)*ease(2*t-1)
         return d*d*(1-min(max((s-L)/width,0),1)**2)
-    z,P=initial(n)
+    z,P=initializer(n)
     I=solve_ivp(lambda s,v:[v[1],val(s)*v[0]],[0,L+width],[1,0],method='DOP853',
                 rtol=1e-12,atol=3e-14,dense_output=True,max_step=min(.007,L/20))
     def rhs(t,a):
