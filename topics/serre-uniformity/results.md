@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime**（已证明）：[完整证明](results/R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime.md)。实际 K=M、无正奇阶 1728 接触、偶极阶。二标符号为 M 或 Q√3，后者在 7、19 处都迫使自同态环判别式 −12 和局部 [Jb]=[2]。中央外支撑为空则分母对数至少为 p^{1/16−ε}(1+X) 的常数倍。整 J 在两种符号下均须有外素，分裂者 ≥p²/4。
+
 - **R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part**（已证明）：[完整证明](results/R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part.md)。实际 K=M、V>1 的任意已达层合积 P，正接触满足 UV≫εP^{2(√e+e^{2/3})/3−ε}。扣除所有所选系数素仍超一次。若 V≤P^{2√e−ε} 则 U≫εP^{2e^{2/3}/3−ε}。与 V=1 合并对所有 M 层给全支撑平方界。
 
 - **R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class**（已证明）：[完整证明](results/R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class.md)。原 K=M 且无正奇阶 1728 接触，任意分母。所有已达层合积 P 同时满足 P²≪∏_{q≥5,3∤v_qJ}(q+1)，移走全部所选素数后仍有 R log log(4R)≫P。若正三次接触 U≤P^2.01，则除绝对有界子积外共用同一三次伴侣。
