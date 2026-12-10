@@ -4,36 +4,9 @@
 
 Actual sparse clone/pull--rebase 2026-12-10 read3ce18cfa1a450fa0a15e967dad6c4fe1cdc4e089 at11:13:59,native48533133418. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
-[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/4faee65bdcdd65745de521557aa17c0cb19b09d4/topics/visible-flex-larger-amplitude/HANDOFF.md) retains all exact preceding reads, obligations and earlier index links.
+[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/89237ba77fdeaaa11d2fe1cc6d89e0b3cb68c8c0/topics/visible-flex-larger-amplitude/HANDOFF.md) retains all exact preceding reads, obligations and earlier index links.
 
-## Actual S4 hardware and one complete cap metric
-
-R1537/1548/1564/1568 give the thick closed initial body, mixed receiver and true common-metric contact sleeves. R1572 excludes the short original cap by two material routes and remains valid at one ppm. Different physical initial shapes and the missing global metric stay open.
-
-## Coaxial radial-g assembly
-
-R1540/1542/1547/1549 and R1551 retain the wide spindle and backings, five-label displacement, hard signed tubes, finite rim fits and fourth D*=4. R1563 gives smooth terminal lines and arbitrary fixed-order jets. The true shoulder common metric and fourth-order/finite matching remain open. All 8+4+4 and earlier original outcomes remain in the complete predecessor.
-
-## Full-metric continuation
-
-R1538/1541/1543/1552/1556 retain torus, log and T-net restrictions. R1558/1560/1562 give thick endpoints, flat-jet restrictions and balanced signed-annulus endpoints, with the same-g path open. R1511 four words and R1555 pole theorem remain pending at their exact scopes. R1566 gives all-order formal solutions on a two-frequency disk; fixed-amplitude convergence and the physical joins remain open. Every original run and receipt is retained in the preceding H.
-
-[R1567](results/R1567-a-finite-common-metric-strip-on-the-25-core.md) proves exact finite embeddings on the whole new (2,5) core for both |b_j|<=1/40000 with all ordered internal normal balls .24. Physical two-jets are outputs: still match a real pole and exterior. [48500918870](notes/2026-12-10-nonlinear-core25.md): combined +.003, independent grid Gram 5.21e-5 -> 1.84e-7 -> 2.55e-11; +.01 stalled. Single 2 at +.01 reached 7.65e-12. Next: nonlinear tangent curvature and real seams.
-
-## Current records
-
-[R1574](results/R1574-a-free-mirror-equator-for-the-full-star-shaped-sphere.md) gives a complete mirror-Neumann development and reach/marked-chord tests. It has no macroscopic common-g second state.
-
-Previous actual CLI and publisher read chain retained in the preceding complete H.
-
-R1575 lifts the four-label S4 diameter allocation using a genuine outer-rim orbit. The bowed words retained large end curvature and turning failures. All original reads and budgets are in the preceding H.
-
-The preceding H permanently retains OSC 09:17 and 09:48 reads and the exact first noninteractive CLI recovery.
-
-[R1576](results/R1576-compactness-of-finite-dimensional-second-form-searches.md) proves normalized curvature blowup cannot have a nonzero C1 limit, compactness in every fixed finite-dimensional second-form space and analytic sphere exclusion for affine dimension <=2. No general rigidity claim.
-
-R1576's original six Gauss--Codazzi and four Cartesian refinements gave separate static metrics. A continuous same-g change and the material registration remain open.
-[Prior H](https://github.com/Rogerhu12/math-research-public/blob/64d11b330956eaff79fea549f175d317242f5353/topics/visible-flex-larger-amplitude/HANDOFF.md).
+Earlier R1537–R1576 S4, coaxial, core, endpoint and compactness results and all actual budgets retain their complete scopes in the preceding immutable HANDOFF. The active metric and geometric completion remain open.
 
 ## Flexible disk and closed reference follow-up
 
@@ -56,4 +29,7 @@ The preceding immutable HANDOFF retains all earlier UTC/read heads, original adm
 
 [R1583](results/R1583-two-broad-common-metric-saddles-and-the-full-s4-cross-piece-normal-balls.md) places a broad exact common-metric saddle disk and its quarter mate on the true S4 movie. All ordered surface-normal balls of radius .195 on the three pieces clear throughout 3/16..7/8; the two cross orders have directed center distances >.20398985/.19870778. The initial union D<1.922, each long chord gains >.300 and the finite positive shape-difference integral exceeds .35. [Original input and return ledger](notes/2026-12-10-r1583-true-saddle-pose-directed-pair-balls-and-full-connector-budgets.md) covers both physical joining annuli. Their two actual complete fits gave initial D=1.91276/1.95807 but initial C=26.47/21.16 and end Gram errors 1.764/2.592. The complete joining metric and whole closed tube remain open.
 
-Native run48533133418 README reads: 2026-12-10T11:13:50Z@9aee546b65e0850d2153dc43242fe96cf5e8f52b; 2026-12-10T11:13:59Z@3ce18cfa1a450fa0a15e967dad6c4fe1cdc4e089
+
+[R1584](results/R1584-arbitrary-phase-order-on-quantitatively-thick-closed-mirrored-spheres.md) gives each odd m≥3 a thick closed C² phase movie with one chosen radial metric per amplitude, alltime reach≥.7, initial D<2.1, genuine unmarked and material changes ≥c_m δ and relative Gram O_m(δ^{m+1}). Constants depend on m. A fixed positive macroscopic displacement and same-word convergence remain open. [Full numerical return and source ledger](notes/2026-12-10-r1584-finite-amplitude-mirror-movies-and-physical-polar-buffers.md) records separate physical Hermite movies and fourth-mode polar-buffer budgets. All 36 finite movie words returned; the .85/.65 fine word at .003 gave operator Gram .00067691 and C×sample2R 10.0306. Seven of 36 revised R1576 buffer words matched both regular lines; the smallest sampled reference CD still exceeds 125. Reacting to curvature and phase-dependent residuals requires a new physical input.
+
+Current science reads 10:52:28.067301461Z@b97db597a9960c5731eb11e00dc2a8c76996f11c, 11:04:41.614288397Z@5396562ed5b723f94a8845ab4fcbd200733bd86b and 11:07:31.296534774Z@3b617132d1dc105fb5fe32af9309f37f562fb499; all three protected README files unchanged. R1583 last successful native retry read 11:13:59.573982Z@3ce18cfa1a450fa0a15e967dad6c4fe1cdc4e089. Original missing first-line input guards and subsequent receipts are separately documented.
