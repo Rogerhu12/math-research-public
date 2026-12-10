@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1603（The entire original tangent from one opposite isogeny）**。普通指定平凡驯角的原一导在全部精度由一条对侧同源的非零核和固定整微分序列计算。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
+
 - **R1602（Lifting the original point through powers of the study prime）**。辅助分裂导子的研究素数幂阶塔上，原点的整除指数统一控制可能消失的阶数。[完整证明](results/R1602-lifting-the-original-point-through-powers-of-the-study-prime.md)。
 
 - **R1601（Two original Heegner points on a single cubic twist line）**。惯性p≡−1模360，目标与参考的真实Heegner点在同一直线上；两点比的赋值精确为目标伴随群半长。[完整证明](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cf33aa0a9a499c5fce2610530b36f68a91522e2d
+最近读过的提交：77724da051a1c901e502d89c32c194d35258b0e7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -92,3 +92,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1602：Lifting the original point through powers of the study prime
 
 辅助分裂导子的研究素数幂阶塔上，原点的整除指数统一控制可能消失的阶数。[完整证明](results/R1602-lifting-the-original-point-through-powers-of-the-study-prime.md)。
+
+### R1603：The entire original tangent from one opposite isogeny
+
+普通指定平凡驯角的原一导在全部精度由一条对侧同源的非零核和固定整微分序列计算。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
