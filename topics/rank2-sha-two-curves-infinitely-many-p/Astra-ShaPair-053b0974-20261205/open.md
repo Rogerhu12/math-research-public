@@ -1,8 +1,10 @@
 # 原问题仍开放
 
-## 全局缺口（R450，global_review 与本会话）
+## 全局缺口（R451，global_review 与本会话）
 
 令 $S_d(p)=\mathrm{Sha}(E_d/\mathbf Q)[p^\infty]$，$c_d(p)$ 为其余秩，$s_d(p)$ 为通常 $\operatorname{Sel}_p$ 维数。
+
+当前检验：R451 在不除未分歧次数的条件下，把 R450 的所有增广因子转给同一个椭圆函数扭点和。把扭点和写成有理模符号乘积，消去研究素数的选择。
 
 1. G1 等价于：对每个有限素数集 $\Sigma$，存在 $p\notin\Sigma$、$d\in\{137,219\}$，使 $\dim_{\mathbf Q_p}\operatorname{Sel}(\mathbf Q,V_p E_d)=2$，即 $c_d(p)=0$。再用抽屉原理固定一条。
 2. G2 要求同一个 $d$ 和有限 $\Sigma_d$，使集外一律 $s_d(p)=2$，并对集内每个 $p$ 证明 $c_d(p)=0$。秩二 Kummer 列给 $s_d(p)=2+\dim\mathrm{Sha}[p]$；原主部有限准许非零。
@@ -48,3 +50,6 @@
 
 ### R450 — 高斯椭圆单位的整增广理想幂
 用局部对数导数把真实椭圆单位送到同一个辅助导子整系数对象。 [R450](results/R57-four-hundred-fiftieth-supplement-full-tame-augmentation-powers-for-the-localized-gaussian-elliptic-unit.md).
+
+### R451 — 整系数局部导数与射线类群环
+把扭点和写成有理模符号乘积，消去研究素数的选择。 [R451](results/R57-451.md).

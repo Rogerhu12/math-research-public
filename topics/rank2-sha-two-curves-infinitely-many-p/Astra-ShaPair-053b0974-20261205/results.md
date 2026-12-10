@@ -161,3 +161,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.449.** [an exact logarithmic square test on the weight-two tree](results/R57-four-hundred-forty-ninth-supplement-an-exact-logarithmic-square-test-on-the-weight-two-tree.md). Nonvanishing at any precision forces both original primaries finite, with combined length at most twice the normalized moment valuation. The proof takes an interior limit of the integral determinant.
 
 - **R57.450.** [full tame augmentation powers for the localized Gaussian elliptic unit](results/R57-four-hundred-fiftieth-supplement-full-tame-augmentation-powers-for-the-localized-gaussian-elliptic-unit.md). The equivariant determinant gives the full corank power and all finite elementary factors in the integral ray algebra, including its p-torsion, for auxiliary q inert in K and p dividing q−1.
+
+- **R57.451.** [An integral derivative on the tame ray algebra](results/R57-451.md). 在不除未分歧次数的条件下，把 R450 的所有增广因子转给同一个椭圆函数扭点和。

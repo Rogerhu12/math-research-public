@@ -24,61 +24,15 @@ R423–426：两个通常 p^n 群直和在普通匹配处等于一个四维 BK �
 
 R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个固定形式群上做一阶乘变换，八个线性读数三角化。R433：四行任一非零实组合有线性阶真非零 Hankel 行列式及其精确负二次对数主项。R434–435：惰性处分成整的一类及真分母的一类。R436：保留任意对角列的补行法严格消去共同 theta 因子。
 
-## R437 — 四行列式全尾非零与所有匹配素数的额外一阶
-
-[全证](results/R57-four-hundred-thirty-seventh-supplement-nonzero-four-row-determinants-and-simultaneous-ordinary-orders.md)。固定倍数 1、7、13、19 的四个平方坐标构成矩阵，任一方形子式在全尾非零。单位二列的比同余 4，四标签共享行列式赋值至少 7n，全坏至少 11n。
-
-## R438 — 四个真实坐标的精确斜率与倍数极限
-
-[全证](results/R57-four-hundred-thirty-eighth-supplement-exact-ordinary-slopes-and-dilation-limits-of-the-four-coordinates.md)。正赋值欧拉因子修正后扭矩只乘 (1−1/p)²。四个普通解析函数仍独立，任意奇倍数矩阵在深处有同一赋值斜率，正规化矩阵商收敛到显式矩阵。
-
-## R439 — 只动第二个角权时四个解析函数仍独立
-
-[全证](results/R57-four-hundred-thirty-ninth-supplement-a-conductor-25-certificate-for-the-transverse-variable-alone.md)。在 5 处固定第一权为零。导子 25 的 1200 个环类给出三个精确矩阵，行列式模 151 为 76、69、53，覆盖全部剩余分支。
-
-## R440 — 固定第一权的四行矩阵与十二阶、十四阶整除
-
-[全证](results/R57-four-hundred-fortieth-supplement-a-fixed-first-weight-and-the-transverse-orders-twelve-and-fourteen.md)。第二角权取 1、7、13、19 倍，第一角权用同一个较大奇倍数。除有限条射线，所有子式全尾非零；普通匹配处四阶行列式至少 12n，全坏至少 14n。
-
-## R441 — 同一个环类二次矩同时检测两条原曲线
-
-[全证](results/R57-four-hundred-forty-first-supplement-one-ring-class-quadratic-moment-for-both-original-residual-groups.md)。所有充分大普通 p 上，导子 p² 的 40p(p−χ) 项标记二次和若模 p 非零，则两个原 Ш[p] 同时为零。已包含 F 惰性情形和全部导子归一。
-
-## R442 — 四个一次邻点多项式算出全部二次矩
-
-[全证](results/R57-four-hundred-forty-second-supplement-four-first-sphere-polynomials-for-the-whole-ring-class-moment.md)。导子 p² 的真二次和只需四个 p−1 次多项式、它们的前两阶导数和 40(p−χ) 个一次邻点。给出位复杂度准线性的精确算法。
-
-## R443 — 一次邻点多项式就是 p+1 权 CM 向量的原始约化
-
-[全证](results/R57-four-hundred-forty-third-supplement-the-first-neighbor-polynomial-is-the-weight-p-plus-one-cm-vector.md)。消去行列式扭转并排除 p 新形式同余后，所有顶点共用一个非零比例。二次和成为确切局部坐标中高权形式的指定系数和。
-
-## R444 — 固定四十个极大环类上的三个系数取回原二次矩
-
-[全证](results/R57-four-hundred-forty-fourth-supplement-three-coefficients-on-forty-maximal-classes-recover-the-quadratic-test.md)。F 分裂时，权 2p 的同一高斯 CM 形式在三个位置做二次差分，除 p² 后读出原二次和。用球形 Hecke 方程证明两种权的二阶系数相容。
-
-## R445 — 第二域惰性时的四十个极大环类公式
-
-[全证](results/R57-four-hundred-forty-fifth-supplement-forty-maximal-classes-for-the-nonsplit-second-field.md)。在次数 4(p−1) 用 p−3、2p−2、3p−1 三处读数，非分裂坐标的标量模 p 消掉，仍只需原始 p⁴ 精度。
-
-## R446 — 两个带号周期比的差与原二次矩
-
-[全证](results/R57-four-hundred-forty-sixth-supplement-a-difference-of-two-signed-period-ratios-to-third-precision.md)。除二项式后的参照周期在三处都是单位。补水平因子后两端的比值相等，与中点相减恰好二价等价于原二次矩非零。
-
-## R447 — 任意匹配权的整除幂与首个非零矩
-
-[全证](results/R57-four-hundred-forty-seventh-supplement-ordinary-divided-powers-and-the-first-nonzero-moment-at-all-matching-weights.md)。用一次普通 Hecke 方程证明除去全部二项式仍整，真比值的差分可读到 p−2 阶矩，权的 p 进深度不限。
-
-## R448 — 带号周期比到权二树积分的逐层精确同余
-
-[全证](results/R57-four-hundred-forty-eighth-supplement-effective-convergence-of-signed-period-ratios-to-weight-two-tree-integrals.md)。权参数被 (p−1)p^(d−1) 整除且距边界至少 d 时，真周期比模 p^d 就是固定权二树测度的积分比。分裂与惰性均成立。
-
-## R449 — 权二树测度的精确对数平方积分判据
-
-[全证](results/R57-four-hundred-forty-ninth-supplement-an-exact-logarithmic-square-test-on-the-weight-two-tree.md)。归一化积分在任意精度非零，即推出两原主部都有限，总长度至多为积分赋值两倍。未假设高度非退化。
+R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：环类二次矩、一次邻点多项式与四十个极大环类读数。R446–449：带号周期比的整差分与树测度对数平方积分，非零可同时控制两条原曲线。
 
 ## R450 — 高斯椭圆单位的整增广理想幂
 
 [全证](results/R57-four-hundred-fiftieth-supplement-full-tame-augmentation-powers-for-the-localized-gaussian-elliptic-unit.md)。对 q 惰于高斯域、普通 p 整除 q−1 的整射线类群环，局部椭圆单位坐标为通常 Selmer 方阵行列式乘单位。余秩和全部有限因子均保留。
+
+## R451 — 整系数局部导数与射线类群环
+
+[全证](results/R57-451.md)。在不除未分歧次数的条件下，把 R450 的所有增广因子转给同一个椭圆函数扭点和。
 
 ## 文献与同步
 
@@ -88,6 +42,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：用局部对数导数把真实椭圆单位送到同一个辅助导子整系数对象。
+下一步：把扭点和写成有理模符号乘积，消去研究素数的选择。
 
-最近读点：bf744def3a699d1e1aef70197e00734acdc44feb
+最近读点：2c49a2ad7068601424c0fca7d79619669a6c4f2b
