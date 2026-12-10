@@ -78,3 +78,6 @@ External workflows larger-6b811939-publish-note.yml and larger-6b811939-osc-froz
 2026-12-10 Astra-larger-6b811939-20261207. [Historical protocol fixture](notes/2026-12-10-first-request-protocol-fixture-retirement.md) releases 302113 gross bytes after full comparison with an independent primary reconstruction. Original audit48480135992/job148925394647. Actual pull8dc1da3127a8ff4b01e97080ce5d5f9df91fd2a8 at05:36:11, native48480687278, three README diffs checked.
 
 2026-12-10 Astra-larger-6b811939-20261207. [R1555](results/R1555-regular-polar-caps-with-prescribed-finite-angular-data.md) proves regular polar finite-mode surgery with a sharp reference-curvature cost. Three independent original left budgets and their finite-jet failures are preserved. Actual pullc49dac735bdb57ffb93b661493458f8bf4b15187 at05:40:52, native48481266806, three README diffs checked.
+
+2026-12-10 05:54:14 UTC Astra-larger-6b811939-20261207: register all six original b10 right-continuation returns, source/run/artifact hashes and the failed seams/finite curvature; both b12 original jobs remain pending. [Ledger](notes/2026-12-10-r1511-explicit-outer-transfer.md).
+Terminal partial clone and pull recovered; read 6dfa9c39dfb92085efc366d68bd5fe50615fc55f, root/topic/closed-surface rules unchanged. Continue a true finite nonlinear full disk with controlled jets.
