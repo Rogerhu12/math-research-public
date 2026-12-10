@@ -2,20 +2,12 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1613,
-      "source": "notes/2026-12-10-the-independent-igusa-towers-at-the-study-characteristic-of-the-original-seven-heegner-branches.md",
-      "result": "results/R1613-seven-independent-periods-for-the-actual-cartier-test.md",
-      "title": "Independent Igusa towers in the study characteristic",
-      "summary": "密度一的研究素数上每一支有任意固定多个私有超奇异点，真实Igusa塔几何像为全乘积，Hasse对数导数行无有界复杂度关系。"
+      "number": 1611,
+      "source": "notes/2026-12-10-the-horizontal-constant-term-of-all-principal-parts-and-two-coefficients-of-the-first-hecke-polynomial.md",
+      "result": "results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md",
+      "title": "All subcritical horizontal constants as Hecke means",
+      "summary": "首圈邻点平均模p恰为全部低于分歧次数的水平常数项；两型原检验只需代数参数的首圈多项式模p²。"
     }
   ],
-  "entries": [
-    {
-      "number": 1614,
-      "source": "notes/2026-12-10-the-exact-inert-factorial-content-of-the-original-theta-jets-and-the-collective-cost-of-the-six-step-reference.md",
-      "result": "results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md",
-      "title": "Exact inert factorial content and the collective cost of the reference",
-      "summary": "精确提取原theta导数的惯性阶乘因子与各尾段公因数，给出移六阶已知因子的共同清分母代价。"
-    }
-  ]
+  "entries": []
 }
