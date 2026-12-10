@@ -5,6 +5,7 @@ from scipy.linalg import eigh
 from scipy.spatial import cKDTree
 import osqp
 from true_radius_material_rows import rows as material_rows,SIZE,CDEN
+from positive_envelope_coframe import frame_rows
 from flint import arb
 from ambient_quartic_jets import AmbientQuartic,response_columns
 from finite_cylindrical_world_cones import spectrum,period_data
@@ -75,7 +76,10 @@ def node(A,t,q,geo,hq,shape,H,href,area0,mass0,caps):
     N=len(q)
     # The squared Frobenius energy is accumulated in all three entries with a common spatial weight.
     err=np.linalg.norm(res.reshape(3,N),axis=0);weight=1+2*(err/max(.03,err.max()))**4
-    W=np.tile(weight,3)/N;pen=np.array([.32,.32,2.,.008])
+    W=np.tile(weight,3)/N
+    frame,fr,_=frame_rows(A,t,q,H,S)
+    F=vstack((F,frame),format='csr');res=np.r_[res,fr];W=np.r_[W,.6*W]
+    pen=np.array([.32,.32,2.,.008])
     Q=F.T@diags(W)@F+.022*(w.T@w)+.004*eye(dim)
     cost=np.r_[F.T@(W*res),.28,np.zeros(len(pen))]
     # The four integral responses touch most coefficients. Auxiliary residuals keep

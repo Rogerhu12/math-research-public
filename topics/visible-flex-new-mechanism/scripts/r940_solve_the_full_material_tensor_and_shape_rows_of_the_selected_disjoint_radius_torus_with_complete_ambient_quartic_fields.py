@@ -17,6 +17,7 @@ from ambient_quartic_jets import AmbientQuartic,sample
 from full_ambient_radius_operator import node,metric_rows,invariants
 from true_radius_material_rows import move,rows as material_rows,SIZE,CDEN,FixedMarks,det_margin
 from selected_disjoint_parent import ID,ZIP
+from positive_envelope_coframe import check as check_frame
 from attainable_envelope_jets import directed_bounds
 
 NAME='actual_disjoint_two_jet_envelope_on_the_returned_induced_initial_metric.json'
@@ -124,7 +125,7 @@ def validate(A):
         action=F@c+FF@dmat
         err.append(float(np.max(abs((spec[1]-spec[0])/(2*step)-action))/(1+np.max(abs(action)))))
         if max(err)>5e-5:raise ArithmeticError(('true ambient spline action or integral gradient',t,err))
-        out.append([t,*err])
+        out.append([t,*err,check_frame(A,t,q,H)])
     return out
 
 
