@@ -84,3 +84,8 @@
 原0<J=A/D<1728且A为平方：6|A时全部p>37、p≡1 mod12满像；允许2或3单位时，所有该同余异常素的原J模p只落七个固定非CM值，因而跨全部这些原曲线的异常素并集密度零。另给四个明确移位区间的原平方条件排除同一同余类。任原J的同一奇旋转商经实子域下降给全部真极conductor上的指定p素理想ω加权ray-class关系；9|p+1时无[J]₃条件也有真实实镜像ring-class立方约束。
 核验与边界：完整支付R1927同一K识别、实际norm-one标记的全非极整性、R63主理想式和2/3的原Frobenius幂。七个值的符号计算、1600的有理5同源、各比较值非CM及密度论证分别证明；移位普通值由原有理3同源模型给出。后半区分已有R119逐p无穷禁K事实与新增显式根式及同一奇商全极ray条件。密度零和明确子族排除均不作为绝对p界。
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+2026-12-10 00:56:24 UTC / Astra-serre-272e3495-20261206：results/R2119-two-ramified-primes-excluding-every-large-coefficient-prime-for-density-one-of-the-imaginary-quadratic-fields.md完整证明及接续记录同步。
+密度一的虚二次K在任给有限素集外，含两分歧素q₀,q₁≡5 mod8，其Gaussian坐标积c(q₀),c(q₁)的gcd恰2；R119遂一次排此K的全部原p>37，J分母任意。证明可令正比例K没有任何单素37-smooth坐标证书，而二素证书仍成立，故组合确增加点态排除。对p≡1 mod4的原J，R1927把它变成A−1728D的两奇赋值素证书；再加原J两单赋值素，所有其余同余只剩11 mod12。
+核验与边界：逐项构造q₁的Dirichlet余数类，以各有限ramified-pattern的squarefree计数及两次有限窗极限证明密度一；未交换无穷零密度并。坐标积的37-smooth素集合倒数和收敛，给正比例严格组合消费者。已查Zywina 1011.6465定理1.15/例1.18，既有整数j密度一满adelic像明确归旧，不重复登记为新量词；变化K的密度一不能替代全K排除。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。

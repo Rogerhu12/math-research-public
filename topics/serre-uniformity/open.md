@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-two-ramified-primes-excluding-every-large-coefficient-prime-for-density-one-of-the-imaginary-quadratic-fields**（已证明）：[完整证明](results/R2119-two-ramified-primes-excluding-every-large-coefficient-prime-for-density-one-of-the-imaginary-quadratic-fields.md)。密度一的虚二次K在任给有限素集外，含两分歧素q₀,q₁≡5 mod8，其Gaussian坐标积c(q₀),c(q₁)的gcd恰2；R119遂一次排此K的全部原p>37，J分母任意。证明可令正比例K没有任何单素37-smooth坐标证书，而二素证书仍成立，故组合确增加点态排除。对p≡1 mod4的原J，R1927把它变成A−1728D的两奇赋值素证书；再加原J两单赋值素，所有其余同余只剩11 mod12。
+
 **R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient**（已证明）：[完整证明](results/R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient.md)。原0<J=A/D<1728且A为平方：6|A时全部p>37、p≡1 mod12满像；允许2或3单位时，所有该同余异常素的原J模p只落七个固定非CM值，因而跨全部这些原曲线的异常素并集密度零。另给四个明确移位区间的原平方条件排除同一同余类。任原J的同一奇旋转商经实子域下降给全部真极conductor上的指定p素理想ω加权ray-class关系；9|p+1时无[J]₃条件也有真实实镜像ring-class立方约束。
 
 **R2119-complementary-small-torsion-characters-with-primitive-ordinary-units-at-every-nonquadratic-depth**（已证明）：[完整证明](results/R2119-complementary-small-torsion-characters-with-primitive-ordinary-units-at-every-nonquadratic-depth.md)。原整 J 的所有非二次自身 p 类型、每个 ν≥1，在同一 L=Q(E[p]) 的小挠点角色 V_i 中，CM展开系数 w_i 非零即给 primitive 普通单位，迫 r_i≥r_{p+1−i}。精确微分恒等保证至少一对不同互补角色同时非零，从而原普通 p 类群必满足该对等秩；包括三/六型与四型、无需深度或单位指数假设。若原 J 有分母而所有真实极阶皆被 p² 整除，同一交比为虚单位，相同类群约束仍成立。
