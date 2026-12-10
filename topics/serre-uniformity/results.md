@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient**（已证明）：[完整证明](results/R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient.md)。真实非分裂环面相对尖点任意。超尖类型中平凡及 ±2 倍环面权对固定非零加性线的投影，在指定本原半轨上平均为 (1+o(1))/(p+1)；给两种低三方向所需的多项式首项。
+
 - **R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows**（已证明）：[完整证明](results/R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows.md)。对原 6p 层所需的 Eisenstein 二元 CM theta 行，给出同一 Manin 链的逐共轭公式与整周期多项式分母。若实际商给出共同链，所有共轭的指数小尖积分迫零；此步不预设原商与首项已取得。
 
 - **R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field**（已证明）：[完整证明](results/R2119-positive-projective-zeros-including-cubes-with-ramified-common-rotation-field.md)。K≠Q(√−3) 时，每个杀 3 处野惯性的充分高阶射影特征都迫某个平凡中心 9p 新系统中心零。非立方为不可约正号；有理立方且 3 在 K 分歧时，两因子均正，含 K=K₃；3 不分歧的立方仍是两负号。

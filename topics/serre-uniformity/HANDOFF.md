@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：12a60e6082a3efb0ac8b1779efd3e72522c27f0f。
+最近读过 README 的提交：7c4d7d2dd244f3e20d3a61369104c7e9ca383ea9。
 
 ## 近期已证明
+
+- **R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient**（已证明）：[完整证明](results/R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient.md)。真实非分裂环面相对尖点任意。超尖类型中平凡及 ±2 倍环面权对固定非零加性线的投影，在指定本原半轨上平均为 (1+o(1))/(p+1)；给两种低三方向所需的多项式首项。
 
 - **R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows**（已证明）：[完整证明](results/R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows.md)。对原 6p 层所需的 Eisenstein 二元 CM theta 行，给出同一 Manin 链的逐共轭公式与整周期多项式分母。若实际商给出共同链，所有共轭的指数小尖积分迫零；此步不预设原商与首项已取得。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine**（已证明）：[完整证明](results/R2119-a-linear-divisibility-from-the-original-split-numerator-of-the-integral-cardano-pair-two-nine.md)。剩余 (2,9) 对的各实际加深素幂乘积 P 满足 P² 整除原分裂分子给出的非零整数。N=(s²+s+1)/3 无正三倍指数时得到 P²|s+1 或每个 p|P 均有 p³|s−1，依真实二扭而定。
 
-- **R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair**（已证明）：[完整证明](results/R2119-a-fixed-frequency-second-moment-on-the-original-rotation-and-the-remaining-integral-cardano-pair.md)。固定频率二阶矩给出原旋转每个大于 p^(1/2+δ) 的阶及 CM 分轨（真无穷高度 > A p log(2p)，类数一整点自动）。去掉素因数个数约束；K=k₂=Q(√−3) 整点的秩零 Cardano 对只余 (2,9)。
-
 ## 当前缺口和工作文件
 
-在剩余 (2,9) 对上实现正号低标 CM theta 行的实际商，核对 3 方向、p 处矩阵系数和同一周期链，再检验是否对更一般有向接触也有统一消导子。
+将已得周期整性和超尖首项放进同一真实低标 CM 商，分别核对两种三次方向及其导子，目标是消掉最后的整点秩零对。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
