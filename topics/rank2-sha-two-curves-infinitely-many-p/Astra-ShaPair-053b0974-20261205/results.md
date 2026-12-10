@@ -221,3 +221,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.479.** [Full simultaneous integral homology image and exact degree of the weighted modular morphism](results/R57-479.md). 全部分支的同调像就是和为零的整格。加权态射在同调上满射，次数赋值恰为 2v_p(q−1)。至少 q/log q 量级的平移中心在绝大多数平方伸缩下有非零读数。
 
 - **R57.480.** [A fixed auxiliary Hecke norm on the rational lifts and the corresponding trace on symbols](results/R57-480.md). 不同素数的 Hecke 范数在有理函数上精确交换。约化后固定辅助素数的校正来自一个固定有理数的平方。校正一列后，行列式和原二次读数都乘 a_r−2。
+
+- **R57.481.** [Exact integral descent for two Hecke differences on divisors](results/R57-481.md). 任取两个好素数，两个 Hecke 差相容的一对整除子都来自唯一一个整除子。非 CM 用格距离，CM 用乘子环导子深度；两条原曲线的旧标记排除额外自同构，完全无需清分母。

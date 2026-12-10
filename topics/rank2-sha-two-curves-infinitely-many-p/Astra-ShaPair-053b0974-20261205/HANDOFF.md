@@ -56,6 +56,10 @@ R467–468：完全分解处由有理点约化强迫精确取等，范数核同�
 
 [全证](results/R57-480.md)。不同素数的 Hecke 范数在有理函数上精确交换。约化后固定辅助素数的校正来自一个固定有理数的平方。校正一列后，行列式和原二次读数都乘 a_r−2。
 
+## R481 — 两个 Hecke 差在非尖点除子上的整系数正合性
+
+[全证](results/R57-481.md)。任取两个好素数，两个 Hecke 差相容的一对整除子都来自唯一一个整除子。非 CM 用格距离，CM 用乘子环导子深度；两条原曲线的旧标记排除额外自同构，完全无需清分母。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -64,6 +68,6 @@ R467–468：完全分解处由有理点约化强迫精确取等，范数核同�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：检查能否在除子层面消除固定 Hecke 算子的核，并定量区分除子与点类。
+下一步：把整系数下降用于有理函数族，识别其算术参数和模幂版本。
 
-最近读点：11401135da41d6dab6d99e0405e7be1c9e13684b
+最近读点：4e1f9a0fa97957dbd1118da384919450840b9d1b
