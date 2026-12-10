@@ -10,6 +10,8 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
+[初态量词](results/R940-the-round-protected-reference-cannot-inherit-the-chiral-self-shift-witness-even-on-both-complete-hard-shoulders.md)：f349作固定g靶时不得把非圆604腰自移.85911468转作圆初态宏标；圆初态的中央柱与双完整硬肩在同一对齐下<.8123，门>.81485。若以圆初物出发需另价外帽宏标；若用非圆物作初态，须其自体D₀和全时管，终物3.05搜索限不支付此项。
+
 [完整角均值的C²极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)及48476015896已严证实际2e7b字面二喷c*∈(429.0910074746403,429.0910074746405)>0；同三层O(r⁵)正材图的均值极点C²已付。其余全径Q正性、精确高度积分、整个有号经线法管和同g闭族继续独立付价。
 
 **当前根的真实输入**：[紧凑0.076新末](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)为48469747454的 **0a95a0a7**（K24/N260、β=.1095201883081），独闭Gram5.77354e−7；全49模态corrector仍7.90070e−5，宏弦仅.0404042。完整稀疏QR三阈同方向、零新步；512/768位已证真残非算术。6fe4f308真扩K48/97模与六径控后收三内部步394f3bab，完整线残约.335但闭Gram1.09005e−6失败；471b13e4仅接394实收四新步，返7dc603，闭Gram1.86444e−7、独PDE2.10772e−5转mode16，连接峰9.85477e−5未闭。新64ef8c78只恢复此末场，三喷分解完整矩阵接12步；不重四步，更大幅未跑。完整固定g族、冻结精化和宏量仍须另付，低采样Gram不能替代。

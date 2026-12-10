@@ -167,3 +167,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 2026-12-10 08:01 UTC　40040变量的[第三次物材续步](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)收3/16，工件16379388081；另将B11第328结点的[真实位移下界](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)接入新世界时钟。
 
 2026-12-10 08:05 UTC　48498560576在保全部12个真标后，四个材步均未降低终相.949388128203，工件16379114012。新物理算子在第328结点纳入两广义谐谱及实际移量。
+
+### 2026-12-10 08:10 UTC / Astra-new-mechanism-4fe8b2c7-20261202：两种初物量规
+解析腰界.64541和有限1ppm真最短线比较使f349→604柱加双硬同对齐<.8123，门>.81485；外帽未排。自移宏标不能借圆初D₀。继续按非圆自体/圆初外帽分别核实际物。

@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/三README查差及发布成功后核退旧48436649078，根逐步骤亲核成功。原8ae463c0/2470ecfe每20min双pull、320min，约09:43 UTC到期，08:40前续；旧链见归档。
 
-无电脑/attach，依根§8小文本connector＋native。App#82末拒07:23:37，根07:35:40独读、c4885ce8实写恢复；再403全组停≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原64报告清理24e55a1d及纯词法JSON维护02254de0保全部源/参数/普通历史，后者净省987792B至198933564B；实际数据不删、不重科学。完整清单、#80恢复、旧回执和本轮全部原文见[本次完整H归档](notes/2026-12-10-handoff-before-continuous-geometry-of-the-literal-position.md)。题<200MB、H<10KB/open<30KB。
+无电脑/attach，按根§8/13小文本＋native；App#82末拒07:23:37，07:35:40根读、c4885ce8实写恢复；再403全组停≥12min根独探。§15旧报告24e55a1d/JSON紧排02254de0留源参及普通历史；07:42全题199593253B，严守200MB、H10KB/open30KB。
 
 [本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。当前[结果索引](results.md)保最近结论，完整旧索引链接仍保留。
 
@@ -25,7 +25,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [完整材图/能链](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：82e97三正图同2e7像，密独谱.209640924；1180实际形导FD6.4e−10。39149a16/48475047335/art16371010943八新物步返defda36f，独谱.20680110、能[.96094815,1.04077128]、焦.99494832、D2.85629025；eb9ebecc/48483485279从defda及6952/127足先修焦再6步，终物D限3.05、初D0≤2.86另付。新初球已严证，待实际joint回件后接 **5985b3bd** 的固定g₀物/正材图联合（完整δg₀=0、每步双物理格），不重八步。
 
-[初参照记录](notes/2026-12-10-compressed-complete-mean-profiles-give-small-initial-reference-candidates-with-unpaid-fixed-metric-defect.md)：原a=.05角均值细D2.84887386/谱.32313585。[首显式d780](results/R940-the-first-explicit-compressed-initial-sphere-has-a-complete-normal-tube-but-an-incompatible-waist-clock.md)48492773717/art16375930998全783叶证D<2.858407602/reach≥.286，却有单位腰速55744/75625精确谱差，禁作共同g₀。新[f349保护初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)f1687911/48497095494/art16376464588，496外胞全过，加解析硬/柱得D0<2.857591946、reach≥.286；原硬g完全不动。含腰终谱.32106303仍欠；联合只用f349/报告2a9fe789固定g₀。
+[初参照记录](notes/2026-12-10-compressed-complete-mean-profiles-give-small-initial-reference-candidates-with-unpaid-fixed-metric-defect.md)：原a=.05角均值细D2.84887386/谱.32313585。[首显式d780](results/R940-the-first-explicit-compressed-initial-sphere-has-a-complete-normal-tube-but-an-incompatible-waist-clock.md)48492773717/art16375930998全783叶证D<2.858407602/reach≥.286，却有单位腰速55744/75625精确谱差，禁作共同g₀。新[f349保护初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)f1687911/48497095494/art16376464588，496外胞全过，加解析硬/柱得D0<2.857591946、reach≥.286；原硬g不动，含腰终谱.32106303；联合固定f349/报告2a9fe789。[圆初量词](results/R940-the-round-protected-reference-cannot-inherit-the-chiral-self-shift-witness-even-on-both-complete-hard-shoulders.md)全柱双硬同对齐<.8123，门>.81485；圆初要外帽宏标，非圆自移须自体D₀/管。
 
 [604硬区/柱连续证](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)48485968673/art16371034908全1191936胞0余，ρ|κ|<.911833、P>.184234、D<2.794008；外帽及整时族未付。
 

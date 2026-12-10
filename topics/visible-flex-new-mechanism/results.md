@@ -88,3 +88,5 @@
 
 - [真实曲柱拼缝锁轴](results/R940-the-true-curved-cylinder-weld-propagates-one-planar-axis-and-excludes-a-closed-regular-profile-affine-train.md)：允许不同相位参数、改变折角、斜切及有限profile-affine臂，真横曲率迫正仿射相位和一根横轴；闭简单纵叶的全相位转角矛盾。只退该类闭轨。
 - [固定初相11在第328结点的实际位移预算](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)：若同时满足厚度与一ppm，任同伦重标和刚动后位移须超过0.01282536。[第三个已存方向3/16真受理](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)，原固定靶峰0.33677632。
+
+- [f349圆初态不能借604的自移宏标](results/R940-the-round-protected-reference-cannot-inherit-the-chiral-self-shift-witness-even-on-both-complete-hard-shoulders.md)：在1ppm及要求厚度下一个共同对齐使整个柱和两硬带位移<.8123，而.3D₀>.81485；外帽未排。用非圆自移则其自体D₀与管另付。
