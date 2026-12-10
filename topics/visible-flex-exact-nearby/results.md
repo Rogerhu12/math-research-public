@@ -251,3 +251,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 原闭角体两正翼的完整法向与平行切标架](results/R634-the-true-normal-and-parallel-tangent-frames-fill-both-entire-caps.md)，两真实法向圈单叶并围成正确绝对面积；原样保留两个开领把Gauss映射及切标架延至两极，只余盘内法向旋度。
 
 - **已证明** [R634 四个实际空间轴点和真实倾角](notes/2026-12-10-e68bc6c3-R634-four-axial-spatial-positions-and-the-weak-height-test.md)，给出同一轴的高度、横径和法向，南北两轴要求倾角差(.279,.403)/(.092,.198)，排除两旋转接收。
+
+- **已证明** [R634 真负带法向投影的单叶性与双折缝间距](results/R634-one-gauss-sheet-between-the-two-actual-folds.md)，原闭角、开握小运动和末段双锁三类环带，法向像均是同轴两经度图之间的整带，两折缝球距>.0128。

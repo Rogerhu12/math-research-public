@@ -177,3 +177,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 原闭角体两正翼的完整法向与平行切标架](results/R634-the-true-normal-and-parallel-tangent-frames-fill-both-entire-caps.md)，每盘一个紧支标量旋度未消，尚非全局等距浸入。
 
 [四个实际空间轴点和真实倾角](notes/2026-12-10-e68bc6c3-R634-four-axial-spatial-positions-and-the-weak-height-test.md)尚须使真实整盘达到两轴角与中间全部相位。
+
+[真负带法向投影的单叶性与双折缝间距](results/R634-one-gauss-sheet-between-the-two-actual-folds.md)两条正分支须在各自真实折口共用位置和标架。
