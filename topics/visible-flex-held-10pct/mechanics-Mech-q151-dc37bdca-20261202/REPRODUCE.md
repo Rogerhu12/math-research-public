@@ -409,3 +409,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 643 — H060原配对材料后三区间与H020短步差值
 
 [原始数值和来源](notes/batch643_H060_lanes_and_H020_paired_work_4f20805d.json)。从工程根执行 node scripts/H020_295_paired_work_candidate_order_and_curvatures_4f20805d.mjs，整页签名锁定。仅以旧实测功D、初斜率s和求解坐标步长t求射线诊断曲率2(D−st)/t²，t非位移mm。H6三区间逐项按本批plan、job运行，须读回官方ZIP、核实覆盖，再从159的work依序合并。
+
+## Batch 644 — H020原材料坐标与保全档读取；历史发布回执
+
+[原始数值和来源](notes/batch644_original_H020_material_input_checks_and_historical_records_4f20805d.json)。H2的原始归档逐项核官方ZIP、NPZ、payload及全长原签，回填五个原路径；2048仅核档。绑定须等640/641、642真输出。沿0aed同一数值申请及原组功。历史行政记录按[索引](notes/historical_publication_capacity_6da6aa19_4f20805d.json)执行--check，普通入口先还原后全核，原13个独立任务名单同。

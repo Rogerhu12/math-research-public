@@ -129,23 +129,12 @@ def main():
 
 
 if __name__ == "__main__":
-    if os.environ.get("CASE") in (
-            "rules-refresh",
-            "inspect-owned-publication-receipts-for-required-capacity",
-            "inspect-exact-historical-material-body-duplicates-for-capacity",
-            "inspect-historical-note-and-run-body-capacity",
-            "read-actual-H060-second-cancellation-context",
-            "read-actual-H060-observed-worker-cancellation-context",
-            "read-H080-sync657-actual-592-failure-context",
-            "read-H080-sync657-615-reader-failure-context",
-            "read-H080-sync657-615-verified-solver-error",
-            "read-H040-return105-70-real-steps-predict-held-out-gradients",
-            "read-H040-return105-stored-positive-block-model-on-70-steps",
-            "inspect-H080-sync657-saved-652-models-and-W-step-scale",
-            "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
+    import restore_historical_publication_records_6da6aa19_4f20805d as admin
+    if os.environ.get("CASE") in admin.ARCHIVE_INDEPENDENT_CASES:
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:
         with record_failure("completed_optimizer_diagnostics"):
+            admin.restore()
             from restore_historical_complete_outputs_capacity_598_4f20805d import restore as restore_complete_outputs
             print(json.dumps(restore_complete_outputs(), sort_keys=True))
             from restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d import restore as restore_readback_outputs

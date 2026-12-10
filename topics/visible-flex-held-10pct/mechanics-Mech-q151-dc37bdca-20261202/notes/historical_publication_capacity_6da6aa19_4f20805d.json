@@ -1,0 +1,93 @@
+{
+  "schema": "q151-historical-publication-capacity-review-v1",
+  "owner_session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "6da6aa19db0a71a499b2899f1980467bbf0fd39b",
+  "source_tree": "667ad168e305e16d1915837565704150f4144e28",
+  "run_folders_tree": "10bc473cdb9b5182a0ec363d55ac8cce8b338da3",
+  "rules_run_48435283307_tree": "d74082933164414865f135f85fcc5c60cd13709d",
+  "source_receipts_tree": "d4be9553ece7c1f4b4860868773f620c3754150c",
+  "scope": "Only historical bookkeeping. The exact immutable sources remain in Git. No array, numerical output, model input, figure, accepted claim, research file, or earlier session body is replaced.",
+  "administrative_records": {
+    "merge_receipts": 23,
+    "merge_bytes": 505747,
+    "previous_catalogs": 12,
+    "catalog_bytes": 103485,
+    "total_bytes": 609232,
+    "run_48435283307": "Only the publication merge receipts for attempts 2–15. The original rules.json reports are retained. Attempts 1 and 16 onwards are not selected.",
+    "other_merge_runs": [
+      "48461811056",
+      "48463587202",
+      "48466584917",
+      "48469979027",
+      "48485303681",
+      "48485699913",
+      "48486598256",
+      "48489744851",
+      "48499619982"
+    ],
+    "publication": "All 23 are distinct receipts with status with_deferred_items. The same 84 deferred entries remain deferred. Each recorded the same original and resulting manifest digest for its own transaction. No old deferred claim is promoted.",
+    "catalogs": "Only the 12 signed publication, launch and transport indexes checked against the pre-existing digests in restore_archived_run_manifests_4f20805d.py."
+  },
+  "registry": {
+    "path": "results/source_receipts/historical_publication_records_6da6aa19_4f20805d.json",
+    "bytes": 16951,
+    "sha256": "1037fc3847ee7b5c82bab6c208495146690e0f243b7fe78525229188948272a7",
+    "git_blob": "c5afa710f172a1349227056292fc41061a391983"
+  },
+  "restore_program": {
+    "path": "scripts/restore_historical_publication_records_6da6aa19_4f20805d.py",
+    "bytes": 19173,
+    "sha256": "220a24d558b0f35c79959602301a457922d3b0e7a6885423e47d5a9a3515cc6d",
+    "git_blob": "f8ed27255bf8f0ea3b78376106f85ee0e6d31807"
+  },
+  "cli": [
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "before": {
+        "bytes": 99987,
+        "sha256": "cf15bedbfbff4f3e61dc056aef08b2c832daf4bf3d80acd588b7e4559e88106e",
+        "git_blob": "1a6dd2e83a00e2826dd9c3624a5751fd15942b58"
+      },
+      "after": {
+        "bytes": 99269,
+        "sha256": "46d93156feac1fa4126e8e8100e093575f70efede7b240042b2655409fe25b1b",
+        "git_blob": "1ee846572f96168b4cd5f779be650559f94021ee"
+      }
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "before": {
+        "bytes": 10945,
+        "sha256": "55c765797a2b719e728ee8ca28905c6cc8600981a0624dc8513bbd5bc0138a8f",
+        "git_blob": "d96ae12f064b9d4da7c721cebed6f89f425b59e5"
+      },
+      "after": {
+        "bytes": 10227,
+        "sha256": "604731cb9d5a59c99729597f6565acfe6d450d0dc0bab4cd0f209990ba1f0610",
+        "git_blob": "7eb7f23e020d3d3dcbcbf8c734dd6a183831250b"
+      }
+    }
+  ],
+  "verification": {
+    "scope": "Static source and full UTF-8 byte audit before publication; not a claim of an executed Python restoration or a timing measurement.",
+    "original_files_verified_by_full_bytes_sha256_and_git_blob": 35,
+    "deterministic_pointer_roundtrips": 35,
+    "original_cli_sources_recovered_byte_exactly_after_inverse_edit": 2,
+    "unchanged_cli_exemptions": 13,
+    "activation": "The same previous list applies to both CLI scripts. For a normal archival call, the new helper runs before the old consumers. The second call is a local identity check when every file is already original.",
+    "procedure": "Preflight all destinations and fixed registry, verify immutable tree path/mode/blob, optionally prefetch the bounded set of Git bodies together, verify every complete source and staged file, then replace only registered pointers atomically. The previous consumers and digest checks still operate on the original bytes.",
+    "command_from_engineering_root": "python scripts/restore_historical_publication_records_6da6aa19_4f20805d.py --check",
+    "restore_from_engineering_root": "python scripts/restore_historical_publication_records_6da6aa19_4f20805d.py",
+    "new_numerical_integrations": 0,
+    "new_equilibria": 0,
+    "scientific_acceptance_changed": false
+  },
+  "capacity": {
+    "pointer_bytes": 21827,
+    "registry_bytes": 16951,
+    "program_bytes": 19173,
+    "combined_cli_delta_bytes": -1436,
+    "note_bytes": 4688,
+    "net_released_before_other_changes": 548029
+  }
+}
