@@ -17,7 +17,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## A root：精确实装、紧凑与手性两线
 
-[新U初球](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)D₀<9.741/reach≥.975；两盘四侧整外圈及柱全期真同g，双向球.975。若闭补则同端两宏>2.9821382/.0913。接其余材料全期，禁把仅初相外截断用于动相。
+[新U初球](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)D₀<9.741/reach≥.975；两盘四侧整外圈及柱全期真同g，双向球.975。若闭补则同端两宏>2.9821382/.0913。接其余材料全期，禁把仅初相外截断用于动相。[有限相位实控](results/R940-one-common-material-strip-controls-the-real-outlet-frames-and-all-finite-free-jets-at-distinct-phases.md)全相共g下独立调选点位置/标架/M,N任意有限横喷，非统一逆。
 
 [完整前H](notes/2026-12-10-handoff-before-the-actual-four-step-joint-return-and-the-complete-nonparallel-period.md)保源、父件、输入输出及旧结论，旧步勿重算。
 

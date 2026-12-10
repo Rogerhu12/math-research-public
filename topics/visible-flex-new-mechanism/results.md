@@ -115,3 +115,5 @@
 - [完整U初球与两盘四侧真变向整外圈](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)：D₀<9.741、reach≥.975；原两完整盘及固定正宽外环和接收柱全相同g，双向球.975。闭补若成功同端标>2.9821382、像>.0913；非初相补域尚缺。
 
 - [首相固定、末标释放后的一次合格物步](results/R940-releasing-the-terminal-material-witness-positions-allows-a-real-quarter-step-toward-the-fixed-initial-metric-of-torus-eleven.md)：同一冻结g₁₁,₀的上谱由.94938813降到.92009767，两条更大步真实焦超限。
+
+- [同一材料带实现任意有限相位和标记的独立真实出口数据](results/R940-one-common-material-strip-controls-the-real-outlet-frames-and-all-finite-free-jets-at-distinct-phases.md)：真正平直出口处j=M/N非零且各相异，切向演化输入行列式−j⁴。两次Hermite插值和IFT给位置、标架、M/N两分量各阶横喷的局部满射；非统一逆。
