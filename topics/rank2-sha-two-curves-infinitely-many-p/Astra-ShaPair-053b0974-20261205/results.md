@@ -207,3 +207,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.472.** [The derivative kernel over every unramified extension at an inert study prime](results/R57-472.md). 利用 Flórez 显式互反律和逐级迹差，证明保留任意未分歧扩张时整导数核仍严格等于 Kummer 格，包括次数被 p 整除的情形。
 
 - **R57.473.** [One arithmetic Frobenius minor for both kinds of study primes](results/R57-473.md). 用未分歧域上整点范数的满射和扭曲 Kummer 余循环消去惰性处修正。原二次矩在任意允许复合模数下都由同一有理 1-动机的子式乘一个标量给出。
+
+- **R57.474.** [A single congruence of two finite-field determinants on the entire prime-to-exceptional part of q minus one](results/R57-474.md). 几何侧只需把固定半阿贝尔群上的两个有理点约化后乘 q+1，在乘法群取四个坐标。几何乘积的阶趋于无穷，解析乘积等于它的同一剩余类幂。
