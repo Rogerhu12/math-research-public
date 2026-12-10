@@ -429,3 +429,5 @@
 2026-12-10 13:04:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：The fixed Waldspurger periods of both old differentials。在同一个旧环面和固定角上，参考微分首项非零，目标微分首项严格为零。
 
 2026-12-10 13:04:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：One fixed horizontal primitive and the first divided coefficient。固定水平原函数的第p+2系数为单位当且仅当目标点指数为一，对应伴随群长二。
+
+2026-12-10 13:04:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：Horizontal congruences and a global Cartier primitive。全部水平角的首精度返回同一标量；原微分的整体有理原函数只需固定支持。
