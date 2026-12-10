@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-strict-dyadic-descent-and-the-full-local-kummer-planes-for-every-binary-twist**（已证明）：[完整证明](results/R2119-strict-dyadic-descent-and-the-full-local-kummer-planes-for-every-binary-twist.md)。p≡5 mod8 的实际带号 4p 二降覆盖所有基本判别式 d、(d/p)=−1。严格核维数和根号决定全二 Selmer 维数，给出八种二进平方类的真实局部平面。正号且奇支撑全惰并为 3 mod4 时排除。
+
 - **R2119-an-absolute-full-two-descent-for-every-odd-binary-twist-inert-at-the-exceptional-prime**（已证明）：[完整证明](results/R2119-an-absolute-full-two-descent-for-every-odd-binary-twist-inert-at-the-exceptional-prime.md)。p≡5 mod8 的带号 4p 系统，对任意奇基本判别式 d、(d/p)=−1，整个二 Selmer 空间由实二次域 Q(√p) 的平方类绝对确定，允许任意分裂型和素数个数。
 
 - **R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp**（已证明）：[完整证明](results/R2119-every-large-allowed-cm-rotation-at-integral-invariants-and-a-square-root-bound-at-the-real-cusp.md)。任意实际域上缺某 m≥p^{1/2+ε} 的允许阶，则 log⁺|J|≪p^{1/2+η}。因而所有整 J 大 p 在每个指定 CM 系统上都出现每个这样的大阶，含本原阶；非整缺大阶则分母占全高的比例趋一。
