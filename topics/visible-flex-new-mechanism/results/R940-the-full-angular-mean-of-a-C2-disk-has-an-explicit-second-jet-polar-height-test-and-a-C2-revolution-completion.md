@@ -286,3 +286,74 @@ declared fixed height multipliers \(h\), with the stated changed
 curvature. It does not by itself locate a uniform positive-height
 neighborhood, close the rest of the reference meridian, supply a whole
 normal tube or produce the fixed-metric closed movie.
+
+## Free the linear polar material jet without changing the physical image
+
+For this exact physical cap, write \(G_0=A^{\mathsf T}A\).
+Its complete angular mean at the pole is \(a_0 I\).
+A material change with identity Cartesian first derivative leaves \(G_0\)
+unchanged. Hence any chain of the former \(O(r^5)\) maps has the exact
+polar relative error
+\[
+ \varepsilon_{\rm pole}
+ =\sqrt{1-\frac{\det G_0}{a_0^2}},
+ \qquad
+ .0220559545264<\varepsilon_{\rm pole}<.0220559545266.
+\]
+These bounds follow by exact rational comparisons of the widened
+directed \(a_0,\det G_0\) endpoints above. They exclude one ppm for this
+fixed physical image under that restricted material-jet class. They do
+not exclude changing the physical first jet or using the following
+larger material class.
+
+Let \(d=\sqrt{\det G_0}\) and
+\[
+ L=\sqrt d\,G_0^{-1/2},\qquad M=L-I.
+\]
+Then \(\det L=1\) and \(L^{\mathsf T}G_0L=dI\).
+For a fixed \(0<\eta<1\), in the complete Cartesian material disk put
+\[
+ \rho=|q|^2,\qquad
+ \chi(\rho)=(1-\rho/\eta)_+^3,\qquad
+ \Phi(q)=(I+\chi(\rho)M)q .
+\]
+The disk radius here is normalized to one. The same formula, set to
+the identity outside its support, is C² on the entire plane. Its
+differential satisfies
+\[
+ \|D\Phi-I\|
+ \le \|M\|\,(\chi+2\rho|\chi'|)
+ \le\frac{32}{25}\|M\|.
+\]
+Indeed, on \(s=\rho/\eta\in[0,1]\), the middle scalar is
+\((1-s)^2(1+5s)\), with maximum \(32/25\) at \(s=1/5\).
+This bound is independent of the chosen fixed support radius.
+
+For the actual polar error above, the larger eigenvalue of \(L\) is
+\(((1+\varepsilon_{\rm pole})/(1-\varepsilon_{\rm pole}))^{1/4}<1.012\);
+the other is its reciprocal. Therefore \(\|M\|<.012\) and
+\(\|D\Phi-I\|<.01536<1\). Integrating this differential bound on line
+segments proves global injectivity and a uniform lower distance
+bound. The map is the identity off a compact disk, so it is onto the
+plane and preserves orientation. Since it fixes a whole neighborhood
+of the unit circle, it maps the closed material disk onto itself and
+preserves every boundary jet.
+
+At the pole, \(\Phi(q)=Lq+O(|q|^3)\): its first derivative is \(L\) and
+its second derivative is zero. Composing the actual position with
+this genuine positive material map changes the polar first metric to
+\(dI\), while the physical image, all its curvatures and all global
+normal contacts are exactly unchanged. The original latitude chart
+\(q=\sin(t)(\cos u,\sin u)/\sqrt{s_b}\) has the required Cartesian
+first and second radial jets; the same linear \(L\) acts on the
+\(t\)-Cartesian polar jet. The Hessian transforms by the ordinary
+bilinear pullback. Thus \(c_*\) is multiplied by \((\det L)^2=1\),
+and the new mean pole curvature is \(-\sqrt{K_{\rm actual}(0)}\).
+
+This construction removes the particular polar material restriction.
+It does not assert an improvement of the complete angular metric:
+every chosen fixed support and its actual six position jets must
+still be evaluated on the whole disk. A finite binary matrix used
+in computation must receive its own directed residual and positivity
+check, rather than being identified silently with the exact matrix
+\(L\).

@@ -25,7 +25,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [三正材图与全盘能](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：旧12+18+13步真末 **82e97f10/art16362532317**，同2e7像、密独Gram.209640924，各层Lip<.8；旧43步不重。**48467948013/art16365061617** 全盘三网能对flat至[.9567501,1.0453324]、1180形导差分6.40e−10，非连续障碍。新 **39149a16/48472695926** 联立同2e7背景/三图的全材谱＋全能和真实接触，首次48472695926仅恢复语法失败、零科学；已去重复条件，同39149源/输入唯一重启。
 
-实均H两密径2.913798/2.912310仍未获D0预算。**fb2108c7/48471902258** 修初511角Gtt门失败，先真实二喷核/角精化后价固定压高参照。完整旋转面reach等于完整正负径截线reach。[真极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)已证Q/t²→Xxx·Xyy−|Xxy|²及Q′/t；正值给原坐标C²极点。**bd12cb09/48476015896/art16367749999** 已用实际binary物控严证c*∈(429.0910074746403,429.0910074746405)，同三正材图的均值C²极点成立，.286|κpole|<.116267619。整径管和完整同g全时仍欠。
+实均H两密径2.913798/2.912310仍未获D0预算。**fb2108c7/48471902258** 修初511角Gtt门失败，先真实二喷核/角精化后价固定压高参照。完整旋转面reach等于完整正负径截线reach。[真极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)已证Q/t²→Xxx·Xyy−|Xxy|²及Q′/t；正值给原坐标C²极点。**bd12cb09/48476015896/art16367749999** 已用实际binary物控严证c*∈(429.0910074746403,429.0910074746405)，同三正材图的均值C²极点成立，.286|κpole|<.116267619。旧O(r⁵)图在此物极点谱误严>.0220559545264；新真Cartesian正图φ=(I+χM)q可精确解放线性喷，||Dφ−I||<.01536。全盘实价/整径管和完整同g全时仍欠。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
