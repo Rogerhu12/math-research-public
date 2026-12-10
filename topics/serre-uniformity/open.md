@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
+
 此前完整页面保存在[2026-12-08-open-before-original_1728_field-b34d8595db46.md](notes/2026-12-08-open-before-original_1728_field-b34d8595db46.md)；未付量词均保留。
 
 **R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia**（已证明）：[完整证明](results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md)。J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
+
 - **R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia**（已证明）：[完整证明](results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md)。J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。
 
 - **R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner**（已证明）：[完整证明](results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md)。跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。

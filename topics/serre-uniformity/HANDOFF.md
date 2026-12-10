@@ -37,3 +37,15 @@
 原生实际 git pull --rebase 已于 2026-12-10T11:20:38.479653+00:00 完成；已读 origin/main=a0933307e78399435f444279c9060e313f42b7bf，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=40227a9daf7afd7c23134e246d6feb0dce4d306a，时间 2026-12-10T11:20:55.935703+00:00，两 README 无变。
+
+## 本次完成：absolute_units_class_four
+
+**R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
+
+稿源 ab549c687e97d8b49113aff46b5f670d3bac9c8d，改用单位表示及首探针证非零。公开 48534111594 / 149108807328。配对拉取另已读公 89237ba77fdeaaa11d2fe1cc6d89e0b3cb68c8c0（11:14:08Z），两规则无变。 断连后重建部分克隆确认旧稿未入 main，重新提交。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T11:25:55.935381+00:00已读801eabb4b8a7ba0ef8b1951c0a339473b5763eab；run48414366706/job149105973888私库actual git pull --rebase：2026-12-10T11:20:51Z已读1946309a1c76509b4bed98375cb0c3475067d0a6；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:26:14.193505+00:00 完成；已读 origin/main=801eabb4b8a7ba0ef8b1951c0a339473b5763eab，根与本课题 README blob 核对无变。

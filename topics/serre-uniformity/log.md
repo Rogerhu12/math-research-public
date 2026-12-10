@@ -106,3 +106,10 @@ J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余
 公2026-12-10T11:18:32.033589+00:00已读096857c1742fb84c89bc124fa4504f82c0e8d7a1，私2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；三个 README 未变；QUEUE 已核；只把筛查当探索，未把程序判断视为原曲线结论。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:20:38.479653+00:00 完成；已读 origin/main=a0933307e78399435f444279c9060e313f42b7bf，根与本课题 README blob 核对无变。
+
+2026-12-10 11:26:01 UTC / Astra-serre-272e3495-20261206：results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md完整证明及接续记录同步。
+全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
+核验与边界：稿源 ab549c687e97d8b49113aff46b5f670d3bac9c8d，改用单位表示及首探针证非零。公开 48534111594 / 149108807328。配对拉取另已读公 89237ba77fdeaaa11d2fe1cc6d89e0b3cb68c8c0（11:14:08Z），两规则无变。 断连后重建部分克隆确认旧稿未入 main，重新提交。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:25:55.935381+00:00已读801eabb4b8a7ba0ef8b1951c0a339473b5763eab；run48414366706/job149105973888私库actual git pull --rebase：2026-12-10T11:20:51Z已读1946309a1c76509b4bed98375cb0c3475067d0a6；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:26:14.193505+00:00 完成；已读 origin/main=801eabb4b8a7ba0ef8b1951c0a339473b5763eab，根与本课题 README blob 核对无变。
