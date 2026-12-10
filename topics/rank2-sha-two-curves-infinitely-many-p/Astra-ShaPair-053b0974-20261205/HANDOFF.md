@@ -68,12 +68,16 @@ R372–377：大分裂素数处两原反圆阶和 $r_p$ 等于固定 Rankin–Co
 
 [全证](results/R57-three-hundred-ninety-second-supplement-exact-order-two-and-rational-toric-square-roots-on-the-full-dyadic-disk.md)：用 R391 整数重建 31 个权重的四行经典值，Newton 余项控制整个闭圆盘。$B_d/(2^{m_d}J^2)$ 对原曲线分别取 $m_d=12,16$，均系数模 8 为 1。真比值平方根 $R_d(j)$ 可统一选符号，除以 $2^6,2^7$ 后分别是闭圆盘解析等距双射，整数点的值都是有理数。
 
+## R393：惰性倍数的一次项严格消失和全权整数界
+
+[全证](results/R57-three-hundred-ninety-third-supplement-an-exact-zero-of-the-linear-term-on-the-inert-ray-and-a-uniform-test-at-all-multiples.md)：利用 $n=p^t$ 的环面平方强迫线性项严格为零。$s=(p+1)n$ 上两原整数除共同代价后至少 $2+2v_p(n)$ 价，G1 失败时至少 $4+2v_p(n)$ 价，含全部进位；无进位时同一有理根精确读最低阶。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：同一有理根在惰性 p 的所有倍数及跨素数关系。
+下一步：用全部惰性倍数与普通分裂倍数共同约束同一对有理根，找能对任意大素数使用的上界。
 
-最近读点：48738a17d65034978356ed0c4b0ab56e4e774855
+最近读点：7cbb443f1c23c55a8db07ab199e30e57cfb74359
