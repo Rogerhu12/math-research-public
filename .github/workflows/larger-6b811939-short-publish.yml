@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 2c4c52e02c82e08636e3e84eebb5c2a3080801b2
+      LARGER_EDIT_BLOB: 9efe5704e0bd2a68391b3e95bfc547c9135085de
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -36,7 +36,7 @@ jobs:
           export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
           export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
           printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
-          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1628-exact-material-area-form-on-the-thick-broad-quarter-screw.md; then
+          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1632-a-conformal-gap-on-the-thick-torus-with-any-material-registration.md; then
             git diff d9d25799fa46bdc4802a5dc71c4d99108a16818a origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
             echo PRESENT_AT "$LARGER_PULL_HEAD"
             exit 0
