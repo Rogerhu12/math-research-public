@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1802（A large prime-order one-sided orbit with simultaneous central nonvanishing and a bound for its integral order）**。正下对数密度的研究素数各有幂次多条实际单侧导子，整个素数阶轨道非零，原首个非零二项式矩的序号小于 3(p−1)/8，混合恒等列为单位。[完整证明](results/R1802-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)。
+
 - **R1801（The two nonzero slopes of each primitive column of the one-sided integral orbit）**。每个固定物理标号在两个方向的仿射斜率都非零，固定研究素数上可使线性数量指定列在两处均为单位并保留指定辅助深度。[完整证明](results/R1801-the-two-nonzero-slopes-of-each-primitive-column-of-the-one-sided-integral-orbit.md)。
 
 - **R1800（Separate integral cusp tests for every ordered pair of old CM characters at one Bianchi level）**。同一固定 Bianchi 层的尖点环能单独抽取每对有序旧 CM 角色的周期，包括原 225 分量，给出整截面和准确的系数域。[完整证明](results/R1800-separate-integral-cusp-tests-for-each-ordered-pair-of-old-cm-characters-at-one-bianchi-level.md)。

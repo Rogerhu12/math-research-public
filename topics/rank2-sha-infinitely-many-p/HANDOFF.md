@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0f4615575aaf716e74b8fb8dbf40f5e60d095055
+最近读过的提交：9031f0306205fc8714853afa5cfabb5629886674
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1797：The central commutator in degree p plus two on the actual supersingular disks
-
-在真实超奇异盘上算出两个非交换方向的交换子。首次变化在 p+2 次，原微分不分歧时它在三次差分商仍非零。[完整证明](results/R1797-the-central-commutator-in-degree-p-plus-two-on-the-actual-supersingular-disks.md)。
-
 ### R1798：One prime supplies returning lines at every label and every nonrational tangent direction
 
 正密度的单个辅助素数能同时为所有有理旧起点、每个对数标记、每种非有理切向提供真实返回线，高阶修正项还可取满一条仿射线。[完整证明](results/R1798-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md)。
@@ -44,3 +40,7 @@
 ### R1801：The two nonzero slopes of each primitive column of the one-sided integral orbit
 
 每个固定物理标号在两个方向的仿射斜率都非零，固定研究素数上可使线性数量指定列在两处均为单位并保留指定辅助深度。[完整证明](results/R1801-the-two-nonzero-slopes-of-each-primitive-column-of-the-one-sided-integral-orbit.md)。
+
+### R1802：A large prime-order one-sided orbit with simultaneous central nonvanishing and a bound for its integral order
+
+正下对数密度的研究素数各有幂次多条实际单侧导子，整个素数阶轨道非零，原首个非零二项式矩的序号小于 3(p−1)/8，混合恒等列为单位。[完整证明](results/R1802-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)。
