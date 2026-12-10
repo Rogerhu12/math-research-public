@@ -87,3 +87,7 @@
 ## R1558
 
 [Two thick isometric spheres in different components](results/R1558-two-thick-isometric-spheres-in-different-components.md). One fixed metric has two separate embeddings with initial diameter below 2.65, both reaches above .27, full material displacement at least .54 and distinct volumes. Relative signs at two positive-curvature material points forbid a continuous connection. A second, small-amplitude disk has compatible signs everywhere. [Complete four coframe budgets and nine pole words](notes/2026-12-10-broad-coframe-original-returns.md).
+
+## R1559
+
+[Reconstructing a radial metric disk from its circle turning](results/R1559-projecting-a-radial-metric-disk-by-its-circle-turning.md). Exact turning, position reconstruction and a signed tube under the stated graph hypotheses. [Original finite-word budgets](notes/2026-12-10-r1559-physical-disk-budgets.md).

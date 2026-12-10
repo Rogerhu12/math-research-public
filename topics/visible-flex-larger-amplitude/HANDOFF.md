@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read51960f8dfa006d0c8966295e30468b9fc190aaf5 at06:53:41 UTC, native48490961752. Three rule diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Hourly/pre-push pull and immediate NFF pull--rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 07:02:07 UTC at f5e4d181d2466994c3e864df95b0c774bcb4980c. Three rule diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Hourly/pre-push pull and immediate NFF pull--rebase/read/retry.
 
 [Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/7d40e87802cc5c9f14b93ce910c988611b39c60e/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
 
@@ -25,6 +25,8 @@ The [R1548 supplement](results/R1548-frozen-cloud-dominance-on-the-whole-receivi
 R1540/R1542/R1547/R1549 cover the actual wide spindle/backing hard pieces. [R1549 budgets](notes/2026-12-10-r1549-actual-flat-mouth-budgets.md) retain the full direct, fixed and free rim fits; the true Codazzi moment correction still misses the fixed rim by .7028.
 
 [R1551](results/R1551-five-labels-on-a-coaxial-nonumbilic-spindle-with-a-stationary-backing.md) establishes four strong coaxial cap/backings with five-label displacement>.88529745, hard signed tubes and the revised fourth D*=4. Complete the actual common radial metric on a shoulder. [All original words](notes/2026-12-10-r1551-coaxial-physical-budgets.md).
+
+[R1559](results/R1559-projecting-a-radial-metric-disk-by-its-circle-turning.md) recovers the disk by turning, gives the full Gram residual and signed tube for the stated positive graph. [Complete original disk budgets](notes/2026-12-10-r1559-physical-disk-budgets.md) cover the guarded core, 112 disks, 18 calibrations, the changed radius/height fields and 36 planar/spatial position reconstructions. Best fine Hodge G=.3054 on the first fixed-height disk. No complete annulus or all-time g. Four sources installed; two more temporarily retained in science commit 776aebcd9b4480a39d9bba44d1ee14963563add3, pending direct main inclusion. Follow the actual closed spatial latitude forms on the eight pre-existing R1551 shoulders.
 
 ## Global review
 
