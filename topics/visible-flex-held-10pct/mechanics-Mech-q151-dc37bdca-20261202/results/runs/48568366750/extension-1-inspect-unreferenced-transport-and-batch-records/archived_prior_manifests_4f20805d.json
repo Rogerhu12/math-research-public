@@ -1,0 +1,8 @@
+{
+  "source_commit": "2af292326b3ebbf129548de37c9aec4975f35331",
+  "retained_current_manifest": "results/runs/48568366750/extension-1-inspect-unreferenced-transport-and-batch-records/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2133,
+  "tracked_directory_before_bytes": 199547293,
+  "registry_sha256": "87c5ad3181e4a3cb4fc3b2547e39135338ef15aa0fe23416e16a97828f24e9c8"
+}
