@@ -11,7 +11,7 @@ Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递
 
 ## 原完整有限方程仍需证明
 
-[统一同向门](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：355起任意真同向子投影有号实部>.145933439，非全波。须在同一原单位上估计反向、波形、余史与两帽总差的有号负部，或直接闭下述余系。低355物理/光学投影并不相同。
+[两真项分侧](results/R634-separate-the-two-true-faces-on-every-directional-mask.md)：同向任何投影从36起可逆，355起真总差的一侧容许界提高到.45804325。对应的实际全差尚未付清。\n\n[先前同向门](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：355起任意真同向子投影有号实部>.145933439，非全波。须在同一原单位上估计反向、波形、余史与两帽总差的有号负部，或直接闭下述余系。低355物理/光学投影并不相同。
 
 [同一小档再去两物理方向](results/R634-both-physical-directions-on-the-smaller-twelve-group-complement.md)：第一组680、继四组20联合，完整物理行列式<−7.6733；今余**37381=37380迹+3控−2物理方向**。未证该余阵自身及全移动逆。
 

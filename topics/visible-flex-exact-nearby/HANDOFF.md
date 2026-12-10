@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T11:43:19.799039+00:00。未完成，继续闭题。**
-[截至2fd9190的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/2fd9190ecd05747d87380ea752e69904b209d788/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至d4d17b1的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/d4d17b12551b2a067c79580d3e06a232fc64b437/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -50,4 +50,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 11:43恢复原生。十二组48537327123首格前校验失败：两父的旧摘要是完整Git文件去末1B和37B的前缀；已逐字实核，改先验完整再验原前缀。重跑含两向24576。
 
-API rule/tree check 2026-12-10 11:51:18 UTC @05ad900bdefa11980cfe5b3182ff7eac5fbbbe52; not a native pull.
+- **已证明** [R634 两真根项分侧](results/R634-separate-the-two-true-faces-on-every-directional-mask.md)：同向任意掩码起点降至36；355起统一余量>.45804325，原同向逆<4.134849。未计全反射、余史及低的交叉。
+
+API rule/tree check 2026-12-10 11:52:33 UTC @ac8d327987a438edec44584542770ee51c1f228e; not a native pull.
