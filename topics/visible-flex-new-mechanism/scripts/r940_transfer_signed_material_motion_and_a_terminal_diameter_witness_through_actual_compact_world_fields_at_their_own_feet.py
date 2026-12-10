@@ -33,6 +33,24 @@ def displacements(Y,centers,center_den,R,coefs,den):
     return np.array(outputs,object)
 
 
+def signed_support(matrix,sign):
+    """Upper bound the three-dimensional orthogonal support, also at repeated singular values."""
+    C=matrix.copy();C[-1]*=int(sign)
+    tr=C.trace();v=[C[1,2]-C[2,1],C[2,0]-C[0,2],C[0,1]-C[1,0]]
+    K=np.zeros((4,4),object);K[0,0]=tr;K[0,1:]=v;K[1:,0]=v
+    K[1:,1:]=C+C.T-np.eye(3,dtype=object)*tr
+    _,u=np.linalg.eigh(np.array([[float(q.mid()) for q in row] for row in K],dtype=float))
+    U=np.array([[arb(float(q)) for q in row] for row in u],object)
+    H=U.T@K@U;G=U.T@U
+    upper=max((H[i,i]+sum(abs(H[i,j]) for j in range(4) if i!=j)).upper() for i in range(4))
+    lower=min((G[i,i]-sum(abs(G[i,j]) for j in range(4) if i!=j)).lower() for i in range(4))
+    if not lower>0:raise ArithmeticError('singular quaternion coordinate enclosure')
+    return (max(arb(0),upper)/lower).upper()
+
+
+def dot(x,y):return sum((a*b for a,b in zip(x,y)),arb(0))
+
+
 class Anchors:
     def __init__(self,actual,terminal_scales,mark,image,initial_lower,stored_error=0):
         # actual is the retained integer quintic carrier before its terminal positive similarities.
@@ -48,6 +66,11 @@ class Anchors:
         den=[int(chart['denominator'])]*len(chart['layers'])+[int(C['chart_denominator'])]
         if int(maps['denominator'])!=BDEN:raise ArithmeticError('different conformal map denominator')
         b=[arb(int(v))/BDEN for v in maps['centers'][-1]]
+        mats0=[layer[0] for layer in chart['layers']]+[C['chart'][g['ix']][0]]
+        b0=[arb(int(v))/BDEN for v in maps['centers'][0]]
+        self.initial_upper=arb(proof['initial_physical_diameter']).upper()
+        x0=[transformed(mapped_endpoint(actual.K[0],q,mats0,den,g['f']['registered_shift'][0]),b0) for q in labels]
+        sl0,su0=map(arb,proof['physical_s0']);self.X=np.array(x0,object)*enclosure(sl0,su0)
         self.raw=[transformed(mapped_endpoint(K,q,mats,den,g['f']['registered_shift'][-1]),b) for q in labels]
         self.raw.extend(transformed(at(K,q,DEN),b) for q in proof['terminal_chord_labels'])
         low,high=map(arb,proof['physical_s0']);left,right=map(arb,proof['relative_scales'])
@@ -64,7 +87,7 @@ class Anchors:
     def bounds(self,centers,center_den,radius,ticks,den):
         W=displacements(self.Y,centers,center_den,radius,ticks,den)
         costs=[]
-        for rec,l in zip(self.records,self.mark):
+        for sign,rec,l in zip((1,-1),self.records,self.mark):
             weights=np.array([scalar(w) for w in rec['weights']],object)
             if any(not v>0 for v in weights):raise ArithmeticError('the witness weights must be positive')
             weights/=sum(weights)
@@ -74,6 +97,20 @@ class Anchors:
             variance=sum(w*norm_up(y-midpoint)**2 for w,y in zip(weights,rows)).upper()
             pair=sum((weights[i]*weights[j]*norm_up(rows[i]-rows[j])**2 for i in range(len(weights)) for j in range(i)),arb(0)).upper()
             cost=min(variance,pair).sqrt().upper()
-            costs.append((l-cost/self.initial_lower).lower())
+            index=[self.by_id[int(i)] for i in rec['labels']]
+            X=self.X[index];Y=self.Y[index];cov=np.full((3,3),arb(0),dtype=object)
+            energy=arb(0)
+            for i in range(len(index)):
+                for j in range(i):
+                    dw=rows[i]-rows[j];w=weights[i]*weights[j]
+                    energy+=w*(2*dot(Y[i]-Y[j],dw)+dot(dw,dw))
+                    cov+=np.outer(X[i]-X[j],dw)*w
+            gain=(energy-2*signed_support(cov,sign)).lower()
+            scale=self.initial_upper if gain>0 else self.initial_lower
+            improved=(l*l+gain/(scale*scale)).lower()
+            direct=improved.sqrt().lower() if improved>0 else arb(0)
+            costs.append(max((l-cost/self.initial_lower).lower(),direct))
         loss=(norm_up(W[-1]-W[-2])/2).upper()
-        return costs,(self.image-loss).lower()
+        chord=self.Y[-1]+W[-1]-self.Y[-2]-W[-2]
+        direct=(sum((max(arb(0),abs(q).lower())**2 for q in chord),arb(0)).sqrt()-self.initial_upper)/2
+        return costs,max((self.image-loss).lower(),direct.lower())
