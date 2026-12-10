@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "measure-original-shoulder-jets-and-their-angular-tile-products",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.json",
+      "--plan-sha256",
+      "6d2024c676e3418b6a28afeb246a27e5d83cf3f0c1dffe781180c14352c3120f",
+      "--cache",
+      "{cache}",
+      "--out",
+      "{out}"
+    ],
+    "name": "measure-original-shoulder-jets-and-their-angular-tile-products",
+    "script": "measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1768, "sha256": "2b3ab872c3b681b0399e4ad3fe99ff6cdc86703a4174c7f58d098f46b57894ea"},
+    "observed_shoulder_jet_bit_patterns_and_timings.json": {"bytes": 7952, "sha256": "2d7e6ac63885b85e4c1168396f20ac90bb446b98e3143b8a0ea3b8576386f366"},
+    "registered_blob_prefetch.json": {"bytes": 26383, "sha256": "531d81fa24c35dd32da60aa90bdfc709b3de52b81d5e642b682907e5760edb1a"},
+    "registered_blob_prefetch_summary.json": {"bytes": 800, "sha256": "088b0749694c84d5c3d860f8206a9d82289de0008a5450b640d144f512a2c559"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "74870d8d1962114e9aadaae39b1785865f80d70bb7194ab32b3b358988ce39b8",
+  "run_id": "48533269772",
+  "script_sha256": "8341c4176b40fb29db7b9e00e67fd243f9ef6349614810f877c2444798d92486",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "9aee546b65e0850d2153dc43242fe96cf5e8f52b"
+}
