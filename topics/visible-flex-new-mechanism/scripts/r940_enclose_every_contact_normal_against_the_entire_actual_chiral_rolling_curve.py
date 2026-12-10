@@ -70,12 +70,13 @@ def flow_gate(mid,ent,rho,dd,score_slack=0.):
     return dict(rational_required_radius='143/500',P='diag(1,1,1/100)',visited=visited,accepted=accepted,
         below_rim=excluded,certified_minimum=worst,remaining=len(stack),unresolved=unresolved)
 
-def work(S):
+def work(S, eval_field=None):
+    evaluate=vect if eval_field is None else eval_field
     tt,T,rec,_=diff_table(S);keys=list(rec);period=len(keys);rho=ar(S.r0)
     @lru_cache(maxsize=30000)
     def data(i,h,j):
         k=keys[i];a=T[k];d=(T[k+1]-a)/(2**h);lo=a+j*d;hi=lo+d;m=(lo+hi)/2
-        mid=vect(rec[k],m,rho);v=vect(rec[k],box(lo,hi),rho)
+        mid=evaluate(rec[k],m,rho);v=evaluate(rec[k],box(lo,hi),rho)
         if mid is None or v is None:raise ArithmeticError('unresolved local normalization')
         return bounds(mid),bounds(v),sup(float((d/2).upper()))
     refine=16
@@ -89,7 +90,7 @@ def work(S):
     # Enclose each arc and both its represented polygon endpoints in one convex box avoiding the origin.
     polygon=[]
     for k in keys:
-        z=vect(rec[k],T[k],rho)[1][:2];polygon.append([float(v.mid()) for v in z])
+        z=evaluate(rec[k],T[k],rho)[1][:2];polygon.append([float(v.mid()) for v in z])
     polygon=np.array(polygon);nextp=np.roll(polygon,-1,axis=0)
     lo=np.minimum(ent[:,1,:2,0],np.minimum(polygon,nextp))
     hi=np.maximum(ent[:,1,:2,1],np.maximum(polygon,nextp))

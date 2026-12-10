@@ -45,14 +45,15 @@ def jets(rec,I,rho,kp):
     Y=[sub(x,[rho*v for v in n]) for x,n in zip(X,N)];Yp=[deriv(x) for x in Y]
     v=bounds([[p[0] for p in Z] for Z in (Y,N,Yp,nu)])
     return v,[b1[0],b2[0],C0[0],C1[0],C2[0],rt(dot(Yp,Yp))[0]]
-def cap(cfg,S,kp,cut):
+def cap(cfg,S,kp,cut,field=None,radius_bound=None):
+    evaluate=jets if field is None else field
     _,kn,rec,_=diff_table(S);ms=[];es=[];B=[0.]*6;minC=1e10
     for k,rc in rec.items():
-        mid=(kn[k]+kn[k+1])/2;p,_=jets(rc,mid,ar(S.r0),kp);ms.append(p)
+        mid=(kn[k]+kn[k+1])/2;p,_=evaluate(rc,mid,ar(S.r0),kp);ms.append(p)
         parts=[]
         for j in range(16):
             h=(kn[k+1]-kn[k])/16;lo=kn[k]+j*h
-            v,a=jets(rc,box(lo,lo+h),ar(S.r0),kp);parts.append(v)
+            v,a=evaluate(rc,box(lo,lo+h),ar(S.r0),kp);parts.append(v)
             for n,y in enumerate(a):B[n]=max(B[n],np.nextafter(float(abs(y).upper()),np.inf))
             minC=min(minC,np.nextafter(float(a[2].lower()),-np.inf))
         parts=np.array(parts);es.append(np.stack([parts[...,0].min(axis=0),parts[...,1].max(axis=0)],axis=-1))
@@ -87,7 +88,7 @@ def cap(cfg,S,kp,cut):
     cr=h0*(45*C*G**2/cut+arb('3.5')*C*H+7*C1*G/co+cut*(C2/co**2+C1*tv/co))
     slack=arb(1)/50000
     fg=flow_gate(mid,ent,rho,arb(143)/500,score_slack=float(slack.upper())+1e-16)
-    mag=np.maximum(abs(ent[:,0,:,0]),abs(ent[:,0,:,1]));radius=arb('1.409548141')
+    mag=np.maximum(abs(ent[:,0,:,0]),abs(ent[:,0,:,1]));radius=arb('1.409548141') if radius_bound is None else radius_bound
     # The explicitly restored spline hash is the same input as the 1.409548141 global radius certificate.
     logp=1+(ar(2*np.pi)*speed/(2*T)).log()-slack/T;prob=logp.exp()
     minflow=arb(float(fg['certified_minimum'])) if not fg['unresolved'] and not fg['remaining'] else arb(-2)
