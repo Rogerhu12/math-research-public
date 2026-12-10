@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read739ac3a3b2a1fc980761005f858b78a402c483da at08:15:16 UTC, native48502735521. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication; NFF immediate pull--rebase/check/retry.
+Actual sparse clone/pull--rebase 2026-12-10 readcd2d298597d1b21fcdd65b69a45b1facaf235abb at08:19:00 UTC, native48503344510. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
 
 [Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/4a12b9b08f18c168a14f78956f86908d5742679b/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
 
@@ -33,6 +33,8 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 [R1562](results/R1562-balanced-mean-curvature-on-a-signed-two-annulus-disk.md) gives neighboring closed endpoints of a different, signed two-annulus disk with exactly equal half-trace integrals, compatible definite signs, different volumes, D0<2.65 and both endpoint reaches>.27 at sufficiently small parameters. The time-Hölder exponent >1/3 invariant leaves general time continuity open. [Original displaced fields](notes/2026-12-10-balanced-displaced-disk-linear-strain.md) yielded no verified full kernel.
 
 ROOT's [R1511 outer transfer](notes/2026-12-10-r1511-explicit-outer-transfer.md) preserves the actual locked core and outer lobe. Original b10 and all six b12 fits complete. After both b12 report failures, readout-only run48497897778/jobs148984635431,148984634976 recovered accepted NPZ fields and all four phases without repeating any fit or IVP. All six fail (seams, jets, Gram). R1555 supplies the regular left cap for finite data. Hu 10.3 gives a local design interval. Its achievable size, normalized field jets, continuation and whole tube at macroscopic phase remain open on the changed physical 2/5 input.
+
+[R1566](results/R1566-a-regular-two-frequency-disk-with-complete-formal-radial-metric-jets.md) constructs a regular disk, with its open planar collar fixed, having only 2/5 active angular lines and a reflection-symmetric formal Cartesian family with one radial design metric at each parameter. Full fixed-amplitude convergence and the macroscopic motion remain open. [Four original 2/5 joins](notes/2026-12-10-r1566-four-physical-two-five-joins.md) all stopped with true first-cell Gram failure; the finite .025 case with bridge G=.04943 had first-cell curvature 1322.79. ROOT 08:04:49.738779406Z@580786ae69067cb1dac31807bfc864cee09a313d terminal partial clone/pull and all three native jobs 48500918870 at 08:02:46Z@92db0da0d256eee6f27ccbd3f03f9862916560cd read the same three rule texts without changes.
 
 ## Current records
 

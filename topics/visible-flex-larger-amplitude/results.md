@@ -109,3 +109,7 @@
 - [R1564](results/R1564-a-thick-closed-initial-s4-surface-with-the-true-sleeves-and-mixed-receiver.md) fits the actual mixed receiving graph and true Cauchy sleeves on one closed initial surface with $D_0<1.818$, reach at least $.196$ and a short genuine motion of both prescribed metric regions. [Two position words and directed seam certificate](notes/2026-12-10-r1564-continuous-position-and-true-sleeve-records.md).
 
 - [R1565](results/R1565-a-folded-thick-sphere-and-the-tangent-angle-obstruction-at-two-exact-disks.md) verifies the thick folded initial sphere, exact moving disks and the material-meridian obstruction to their final prescribed placement. [Original fixed and joint Gram budgets](notes/2026-12-10-folded-barrel-original-three-gram-budgets.md).
+
+## R1566 — two angular frequencies on a complete regular disk
+
+[Exact angular selection and formal Cartesian continuation](results/R1566-a-regular-two-frequency-disk-with-complete-formal-radial-metric-jets.md). The active disk has a smooth polar center and a fixed open exterior flat collar. Two compact radial controls remove the two resonant scalar obstructions at every finite order. No uniform nonzero amplitude or thick closed material motion follows. [Four original physical right joins](notes/2026-12-10-r1566-four-physical-two-five-joins.md) retain all failures and source identities.
