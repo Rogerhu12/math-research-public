@@ -1,4 +1,4 @@
-name: Transport the broad torus opposite rulings and test true initial material paths
+name: Enclose the transported rear ruling displacement and its initial material path
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,8 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_forced_opposite_strip_and_marker_lengths.py, args: '0', word: forcedOppositeStrip0}
-          - {driver: quarter_screw_forced_opposite_strip_and_marker_lengths.py, args: '1', word: forcedOppositeStrip1}
+          - {driver: quarter_screw_directed_opposite_strip_and_one_initial_path.py, args: '0', word: directedForcedMate0}
+          - {driver: quarter_screw_directed_opposite_strip_and_one_initial_path.py, args: '1', word: directedForcedMate1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -55,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('ba1c9a1078a43bb3fab37dc4de7399dc18423040',5267)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
