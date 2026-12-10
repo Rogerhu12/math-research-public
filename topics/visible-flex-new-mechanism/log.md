@@ -555,3 +555,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[肩内极值](results/R940-the-polar-translation-zero-is-a-critical-point-of-one-angular-scalar-and-negative-index-locates-a-real-saddle.md)：若外绕−1、极绕≥3、其余零点正则，须至少4个真实负曲率极值。
 
 - A：[单峰递减](results/R940-the-upper-pole-projection-has-three-turns-when-the-single-quarter-peak-of-a-position-scalar-is-already-decreasing.md)：在指定支撑及单峰假设下，经向导数由正到负对应绕数−1到3；改真末口。
+
+- A：[联解两肩真盘](notes/2026-12-10-a-coupled-meridian-update-buys-real-gram-reduction-at-the-cost-of-an-interior-focal-maximum-near-the-outlet.md)。
