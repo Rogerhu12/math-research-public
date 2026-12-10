@@ -28,4 +28,17 @@
 
 原生实际 git pull --rebase 已于 2026-12-10T04:43:24.097588+00:00 完成；已读 origin/main=2db81915edb0f8da431ade76eb12592b0e30cede，根与本课题 README blob 核对无变。
 
-非快进后已实际 rebase；已读 origin/main=5289626dfa4ce00b8c8c5f985007b92bf8cfa6b3，时间 2026-12-10T04:44:09.493636+00:00，两 README 无变。
+
+## 本次完成：inverse_cubic_good_contact_and_the_actual_division_points_ordinary_quotient
+
+**R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient**（已证明）：[完整证明](results/R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient.md)。原任K/任sign、p≡2(mod3)、J=a²t³（a2/3）、s=v_p(t)>0、原正规化子已达h：同一c=ap的真实三个CM标记、3处相反取向和p处norm kernel迫s≥h+1。原不变量伴随B:y²=x³−1728Δ、R=(c4,c6)在p同构Y²=X³+a⁴，R−原3挠点的形式深度恰s，故真实p可除指数恰s−1。每l≤s−1普通类群（全部pD处分裂）满射B[p^{(l−b)+}]；真实除点R=p^rQ满足v_p(J_Q)=3(s−r)，把旧固定曲线height成本提高为(n²−C log(2n)^8)(min(3(s−r)logp,n)−C)−C。故足大p且log den J≤(3−ε)p²logp时全部l≤s−1（含h）不缺层。覆盖旧3∤v_pJ之外的逆立方零余类，未假设原E正秩/旋转K等于M；伴随普通商本身可在无异常像的原曲线上实现，不能当绝对矛盾。
+
+根完整核14k稿与原invariant-point §6：实际CM三标记descent、唯一p位norm对共轭、0-digit线性系数、exact rational division坐标及所有pD局部条件；Schertz Theorem2 pp330和Bilu–Luca–Masser Table1已直接查主来源。去重R2060与旧非三倍contact，保留新逆立方强制深度及每除点的3logp因子。不把该普通商存在计为原E矛盾；继续原量词。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T04:44:09.493636+00:00已读5289626dfa4ce00b8c8c5f985007b92bf8cfa6b3；run48414366706/job148897732742私库actual git pull --rebase：2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T04:48:32.128160+00:00 完成；已读 origin/main=66dbc22f5cc6b83dab24c1e5e06a0b42e455fa27，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=58d8556729727724d796f805da495813f6ce95cd，时间 2026-12-10T04:49:24.015150+00:00，两 README 无变。
