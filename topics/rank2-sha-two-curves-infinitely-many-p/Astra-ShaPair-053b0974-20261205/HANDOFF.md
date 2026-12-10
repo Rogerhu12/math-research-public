@@ -48,6 +48,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-twentieth-supplement-a-fixed-rational-rankin-family-with-nonzero-tail-and-universal-integral-transfer.md)：固定全部域、导子和角色，只变 m。所有充分大 m 的两行中心非零；凡 p−χ_D(p) 整除 4m，就同时装入原严格群到深度 1+v_p(m)。
 
+## R421：一对固定域 Heegner 导数点同时检测任意多原主部
+
+[全证](results/R57-four-hundred-twenty-first-supplement-simultaneous-detection-by-a-single-pair-of-heegner-derivative-points.md)：对同分裂研究 p，通常主部有限等价于一处同惰 q 的整点不被 p^v_p(q+1) 整除。任意有限批已有限的 (d,p) 可同时在固定深度见证，在任意更深同余层相对密度至少 ∏(1−3r_p/p)。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -56,6 +60,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端中断期间以小文本同步，已恢复。
 
-下一步：在固定交叉二次域合并两原行，并比较固定域 Heegner 导数点的同时整除。
+下一步：把导数点非整除转到 19 点和的有限域读数，并求跨 p 高度和饱和障碍；推进同一四维张量。
 
-最近读点：aa08cbf3723937ca184125adcc0658d917c567b7
+最近读点：f2113119c3dadd1ea778db0b83c2a0095b9c25bc
