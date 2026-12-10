@@ -21,3 +21,9 @@
 216号登记run 48492529300/job 148966696284的完整日志已由root读取；R1578固定层发布c23ea729584c4b2401856a3cf80def93ddb3cb68，R1579双ordinary类发布fb32f29d9c3b1d0c1cf764f0782dc24222512b2c。07:25 connector限流后退避并切回原生部分克隆；完整推导继续。下列四源已逐段审计：共同分母保真实reference；tame支撑用e子网格转native；原Kato符号的新增旧素检测先Cor到K；joint signed CRT保全部mixed消失与near-pole。主目标仍未完成，继续惯性外素及严格全局容量、原同系数cup上界。
 
 实际同步：2026-12-10 07:28:43 UTC，root在原生部分克隆 /tmp/rank2-sha-root-0730 执行 git pull --rebase origin main，已读 **f7f92dc02c033c44dd0bf6f560a16c57c104b4d5**；根 README 与课题 README 的blob仍分别为b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，相对已读版本diff均为空。
+
+### R1576补证：One common denominator and simultaneous approximants to the actual Hankel entries
+
+原未旋转norm N² shell全部角的最小共同分母满足log D_N≪N²P_N√(loglog N/log N)，3/2密度上筛保全部split外素。原CV/VV两真实旧tensor、角幂−n/2及反演给同一有理比值同时逼h_n(C)/h_n(V)，精度h_p+1+v_p n−Σ_{q≠p}v_p(q+1)。未除的整矩阵有共用行列分母；原entrywise reference分子仍保留，未偷作quadratic容量界。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
+
+实际同步：2026-12-10 07:29:19 UTC，Actions run 48496026533 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3ab98a517a1feed789d32b130d82f28f0ff31264**；相对前次已读提交，根 README 与本课题 README diff 均为空。

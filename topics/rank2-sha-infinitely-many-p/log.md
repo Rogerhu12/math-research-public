@@ -183,3 +183,5 @@
 2026-12-10 07:04:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1579。同一648旧标固定Ξ在31的第二ordinary regulator经connected-kernel真范数下降及W₂Fermat digit全19440项计算为unit；第一处已unit。全部惯性辅助p群层的两行P、Q皆群环unit，实际cup反Brauer行整满并split Kummer localization。底层同系数z_K∪η_K=−Q_K[v0]∪ν_a在每一p^a深本原；仍须控制不同的原BarT系数，未推出通常Sha上界。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 07:04:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 07:29:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1576补证：One common denominator and simultaneous approximants to the actual Hankel entries。原未旋转norm N² shell全部角的最小共同分母满足log D_N≪N²P_N√(loglog N/log N)，3/2密度上筛保全部split外素。原CV/VV两真实旧tensor、角幂−n/2及反演给同一有理比值同时逼h_n(C)/h_n(V)，精度h_p+1+v_p n−Σ_{q≠p}v_p(q+1)。未除的整矩阵有共用行列分母；原entrywise reference分子仍保留，未偷作quadratic容量界。完整源稿已逐字收录正式证明。
