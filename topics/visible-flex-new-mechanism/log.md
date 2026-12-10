@@ -608,3 +608,9 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 charge-both-real-lids-of-the-common-three-degree-mouth.yml、common-physical-inclination-and-both-signed-disks.yml，用于在同一物径约束下实解空间腰的共同倾斜及上、下两盘。
 
 - A 在 .github/workflows/ 增加 complete-the-asymmetric-rolled-euclidean-disk-with-one-mirror.yml，用于验36段真卷曲平盘经一镜的整补盘与原盘间双向球足。
+
+- A [偏极通量](notes/2026-12-10-a-spherical-direction-search-on-the-four-off-center-poles-of-the-physical-rim.md) 四个旧偏心极的有限方向筛均无通过项。
+- A [反扭闭图](notes/2026-12-10-direct-physical-extensions-of-the-original-and-reversing-alternating-screw-strips.md) 反扭标差.80343，实盘独格谱.74141，采样法球.1760。
+- A [鞍极双径](notes/2026-12-10-a-common-geodesic-length-at-the-mirror-axes-of-the-smooth-reversing-strip-and-a-saddle-pole.md) 共经长1.78274、两终误<6.6e−8，整盘独谱.69766。
+- A [真肩换序](notes/2026-12-10-a-real-high-slope-shoulder-changes-the-axial-order-and-the-first-jet-energy.md) 实斜率.40655使1.475的能量转正但度0，1.5813与1.6876测得度2。
+- A [自由径速实盘](notes/2026-12-10-free-meridian-rate-and-angular-shear-with-the-full-coaxial-physical-lid.md) 782336独点谱.079056、焦.99398，实长2.04536，速比.608至2.619，需同时稳定真位置和度量。
