@@ -22,7 +22,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install directed arithmetic
-        run: python -m pip install --only-binary=:all: numpy python-flint
+        run: |
+          python -m pip install --only-binary=:all: numpy python-flint
       - name: Bound both orders of the moving graph and every directrix pair
         run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_check_all_directrix_pairs_and_the_common_moving_planar_sector_of_the_short_disk.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-nonradial-rounded-material-polygon-with-a-whole-moving-straight-rim.json report/pairs
       - name: Enclose every nonround phase and return the true physical rim jets
