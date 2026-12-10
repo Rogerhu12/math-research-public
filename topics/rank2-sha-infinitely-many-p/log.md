@@ -413,3 +413,5 @@
 2026-12-10 01:07:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 - 2026-12-10 01:28 UTC，global。新增专用 Actions workflow，核原 E225 整 Hecke 表上高斯平方及辅助双轴的奇偶性。
+
+2026-12-10 01:44:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565补证：An integral measure on the physical division grid and six genuine quadratic trace sections。全层原Q_n严格push为α²Q_{n−1}，故p²/(Gα²)B是完整整测度。用原N19旧translate校准物理点为étale；n=2真实二阶由V×V推前的rank6阶层上六条指定截面读取，未将小秩当非零。完整源稿已逐字收录正式证明。
