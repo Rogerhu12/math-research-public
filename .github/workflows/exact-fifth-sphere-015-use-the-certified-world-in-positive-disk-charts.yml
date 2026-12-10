@@ -1,4 +1,4 @@
-name: Locate the true directional derivative discrepancy before the first physical chart step
+name: Preserve the true small polar radius in the original full Cartesian derivative check
 on:
   push:
     paths:

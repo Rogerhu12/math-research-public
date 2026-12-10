@@ -11,11 +11,15 @@ class FinalPair:
         self.d=Disk(root);f,=root.rglob('actual-local-world-fields-on-the-registered-cap-pair.npz');old=np.load(f);self.dc=old['coeff'];self.loc=old['centers'];self.width=old['radii'];self.M=old['polar']
         z=np.load(field);self.c=z['coefficients'];self.centers=z['centers'];self.m=int(z['m']);self.D=float(z['D0_upper'])
     def jets(self,y,u):
-        d=self.d;w=Points(d.p,y,u);s=slice(None);v=actual(d,w.y,w.u,self.M);v=previous_change(v,previous_fields(w,s,d,self.loc,self.width),self.dc)
-        B=basis(w,d,s,self.m,self.centers);v+=np.einsum('nks,tsj->tnkj',B,self.c);z,p,q,xx,xy,yy=disk_jets(w,d,s);J=np.stack((p,q),axis=1);Ji=np.linalg.inv(J)
+        d=self.d
+        if np.max(y)>.999:
+            y=np.asarray(y,dtype=np.longdouble);u=np.asarray(u,dtype=np.longdouble)
+        w=Points(d.p,y,u);s=slice(None);v=actual(d,w.y,w.u,self.M);v=previous_change(v,previous_fields(w,s,d,self.loc,self.width),self.dc)
+        B=basis(w,d,s,self.m,self.centers);v+=np.einsum('nks,tsj->tnkj',B,self.c);z,p,q,xx,xy,yy=disk_jets(w,d,s);J=np.stack((p,q),axis=1);det=J[:,0,0]*J[:,1,1]-J[:,0,1]*J[:,1,0]
+        Ji=np.stack((J[:,[1,0],1]*[1,-1],J[:,[1,0],0]*[-1,1]),axis=1)/det[:,None,None]
         T=Ji@v[:,:,1:3];dd=v[:,:,3:6]-np.stack((xx,xy,yy),axis=1)@T;K=np.stack((dd[:,:,[0,1]],dd[:,:,[1,2]]),axis=2)
         H=np.einsum('nai,tnijk,nbj->tnabk',Ji,K,Ji,optimize=True)
-        return T,H
+        return np.asarray(T,float),np.asarray(H,float)
     def corner(self):
         d=self.d;p=d.p;u=np.array([0.,np.pi/2]);z=np.exp(1j*u)+np.exp(1j*np.outer(u,p.w.k))@p.w.H[-1,0]
         T=2*np.stack((np.column_stack((z.real*p.scale[0],z.imag*p.scale[1],np.zeros(2))),(np.eye(2)+self.M.sum(axis=0)).T@d.poleT))
@@ -64,18 +68,21 @@ class Held:
             t,h=world.jets(self.y[j:j+256],self.u[j:j+256]);g=t[0]@t[0].swapaxes(1,2);L.extend(np.linalg.inv(np.linalg.cholesky(g)));b.extend(second(t[0],h[0]))
         self.L=np.array(L);self.b0=np.array(b)
     def evaluated(self,C,ids,der):
-        y=self.y[ids];u=self.u[ids];L=self.L[ids];z,B,G=self.chart.basis(y,u);disp=B@C
+        y=self.y[ids];u=self.u[ids];L=self.L[ids]
+        if np.max(y)>.999:
+            y=y.astype(np.longdouble);u=u.astype(np.longdouble)
+        z,B,G=self.chart.basis(y,u);disp=B@C
         Y=y-2*np.einsum('ni,ni->n',z,disp)-np.einsum('ni,ni->n',disp,disp);U=u+np.arctan2(z[:,0]*disp[:,1]-z[:,1]*disp[:,0],np.einsum('ni,ni->n',z,z+disp))
         if Y.min() < -2e-14 or Y.max()>=1:raise ValueError('charted regular annulus escaped')
         T,H=self.world.jets(np.maximum(Y,0.),U);J=np.eye(2)+G@C;LJ=L@J;E=LJ@T[1];R=E@E.swapaxes(1,2)-np.eye(2)
-        if not der:return R
+        if not der:return np.asarray(R,float)
         b0=L@self.b0[ids]@L.swapaxes(1,2);bt=LJ@second(T[1],H[1])@LJ.swapaxes(1,2)
         scale=np.array([1.,np.sqrt(2),1.]);a=pack(b0)*scale;b=pack(bt)*scale;S=np.cross(a,b);n=np.linalg.norm(S,axis=1);sine=n/np.maximum(1e-20,np.linalg.norm(a,axis=1)*np.linalg.norm(b,axis=1));S/=np.maximum(n,1e-20)[:,None];det=S[:,0]*S[:,2]-.5*S[:,1]**2;cols=[];grad=L@G
         for ax in (0,1):
             W=LJ@H[1,:,:,ax];d=grad[:,:,:,None]*T[1,:,ax,None,:][:,None]+B[:,None,:,None]*W[:,:,None]
             h=np.einsum('nijk,nlk->nilj',d,E);g=h+h.swapaxes(1,2);cols.append(np.stack((g[:,0,0],g[:,0,1],g[:,1,1]),axis=1))
         D=np.stack(cols,axis=-1).reshape(len(y),3,-1)
-        return R,D,S,sine,det
+        return tuple(np.asarray(a,float) for a in (R,D,S,sine,det))
     def score(self,C):
         E=np.concatenate([self.evaluated(C,slice(j,j+256),False) for j in range(0,len(self.y),256)]);return abs(np.linalg.eigvalsh(E)).max(axis=1)
 def exactpole(w,m,C,der):
@@ -110,12 +117,7 @@ def main(root,out):
             v=np.sin(np.arange(C.size)*.51).reshape(C.shape);ix=ids0[::17];rr,dd,*_=w.evaluated(C,ix,True);a=1.e-7;check=(w.evaluated(C+a*v,ix,False)-w.evaluated(C-a*v,ix,False))/(2*a);fd=abs(pack(check)-dd@v.ravel()).max()
             T,Hess=world.jets(np.array([1-1e-10]),np.array([.53]));polegap=float(np.max(abs(T[:,0]-world.corner())))
             print('GENUINE CARTESIAN POLE AND DERIVATIVE',polegap,fd,'RANK SURVEY',len(ids0),int(active.sum()),np.quantile(sin0,[.1,.5,.9]),np.quantile(abs(det0),[.1,.5,.9]),'FIRST',peak,flush=True)
-            if fd>9e-6:
-                for a2 in (6e-5,1e-5,2e-6,3e-7,4e-8):
-                    fd2=pack((w.evaluated(C+a2*v,ix,False)-w.evaluated(C-a2*v,ix,False))/(2*a2));different=np.max(abs(fd2-dd@v.ravel()),axis=1)
-                    print('CARTESIAN DIRECTIONAL DIAGNOSTIC',a2,[(float(w.y[ix[k]]),float(w.u[ix[k]]),float(different[k])) for k in np.argsort(different)[-5:]],flush=True)
-                raise ValueError('genuine source derivative unresolved')
-            if polegap>.0004:raise ValueError('pole mismatch')
+            if fd>9e-6 or polegap>.0004:raise ValueError('regular coordinate or pole mismatch')
         loc=err.reshape(w.shape);ids=set(np.argsort(err)[-55:])|forced
         for a in np.array_split(np.arange(len(ys)),14):
             for b in np.array_split(np.arange(len(us)),10):
