@@ -8,7 +8,7 @@ from flint import arb,ctx
 import numpy as np
 
 import equal_area_full_parallel_family as profile
-from affine_parallel_windows import Slice,transform,harmonic_rows,marked_rows,marked_coordinates,integral_rows
+from affine_parallel_windows import Slice,transform,harmonic_rows,marked_rows,marked_coordinates,integral_rows,combined_step
 from selected_affine_parallel_input import ID,ZIP
 from joint_period_physical_torus_step import points,unique_rows,report,distances
 from affine_conformal_rows import Periods
@@ -68,7 +68,7 @@ def fit(A,clock):
     H=A.ref.at(q);shape=(33,37);hq=points(shape);Href=A.ref.period(shape)
     W=np.linalg.inv(np.linalg.cholesky(Href)).T
     probes=np.column_stack((W[:,0],(W[:,0]+W[:,1])/np.sqrt(2)))
-    controls=np.zeros((7,len(clock),6),dtype=np.int64);audit=[];rows=[]
+    controls=np.zeros((9,len(clock),6),dtype=np.int64);audit=[];rows=[]
     _,T0,n0,N0=A.frame(0.,hq)
     original,_=integral_rows(T0,n0,N0)
     for j,t in enumerate(clock):
@@ -105,6 +105,18 @@ def fit(A,clock):
                         ticks=trial;break
                 else:ticks=np.zeros(6,dtype=np.int64)
             controls[i+3,j]=ticks;record.append(stat)
+        seed=controls[5,j].astype(float)/DEN
+        projected,history=combined_step((hF,hT,hn,hN),shape,Href,probes,original,seed)
+        ticks=np.rint(DEN*projected).astype(np.int64)
+        if t!=1.:
+            controls[7,j]=ticks;controls[8,j]=ticks
+        else:
+            for depth in range(18):
+                trial=np.rint(ticks/(2**depth)).astype(np.int64)
+                marks,image=endpoint_bounds(A,trial)
+                if min(marks)>arb('.3') and image>0:
+                    controls[8,j]=trial;break
+        record.append(dict(actual_four_integrals=history))
         orthonormal=np.array([1.,1.,1.,1/np.sqrt(2),1/np.sqrt(2),1/np.sqrt(2)])
         sigma=float(np.linalg.svd(np.vstack((fixed,extra))*orthonormal,compute_uv=False)[-1])
         rho=min(.125,sigma/(4*np.sqrt(87.25)))

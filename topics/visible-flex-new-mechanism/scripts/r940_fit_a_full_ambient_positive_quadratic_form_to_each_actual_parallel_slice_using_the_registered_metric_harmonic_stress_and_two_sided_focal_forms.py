@@ -138,3 +138,33 @@ class Slice:
             if err<1e-8:break
             A=np.vstack([A,rows]);b=np.r_[b,rhs]
         return sol.x[:6],dict(status=0,iterations=j+1,estimated_peak=float(sol.x[-1]),separation=float(err))
+
+def combined_step(raw,shape,Href,probes,integral_target,seed):
+    from affine_conformal_rows import Periods
+    orthonormal=np.array([1.,1.,1.,1/np.sqrt(2),1/np.sqrt(2),1/np.sqrt(2)])
+    def evaluate(p,load):
+        _,T,n,N=transform(*raw,p)
+        ph=Periods(T.reshape(*shape,2,3))
+        amounts,extra=integral_rows(T,n,N)
+        energy=np.log(np.diag(probes.T@ph.H@probes)/np.diag(probes.T@Href@probes))
+        value=np.r_[energy,np.log(amounts/integral_target)]
+        if not load:return value,None
+        rows,_=harmonic_rows(ph,Href,probes)
+        return value,np.vstack((rows,extra))*orthonormal
+    p=seed.copy();scores=[]
+    for _ in range(3):
+        value,A=evaluate(p,True)
+        old=np.linalg.norm(value);scores.append(float(old))
+        U,w,V=np.linalg.svd(A,full_matrices=False)
+        dz=-V.T@((w/(w*w+1.e-6))*(U.T@value))
+        dz*=min(1.,.022/max(1.e-15,np.linalg.norm(dz)))
+        L=np.linalg.cholesky(unpack(p))
+        for gain in (1.,.5,.25,.125):
+            P=L@unpack(gain*orthonormal*dz)@L.T
+            proposed=np.array([P[0,0]-1,P[1,1]-1,P[2,2]-1,P[0,1],P[0,2],P[1,2]])
+            if np.max(abs(proposed))>.061:continue
+            trial,_=evaluate(proposed,False)
+            if np.linalg.norm(trial)<old-1.e-9:
+                p=proposed;break
+        else:break
+    return p,scores
