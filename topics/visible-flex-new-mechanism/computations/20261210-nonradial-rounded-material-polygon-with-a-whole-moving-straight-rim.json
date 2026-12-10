@@ -795,7 +795,7 @@
     ]
    ],
    "extra_port_depth": 0.15,
-   "mixed_lambda": 0.004
+   "mixed_lambda": 0.002
   }
  }
 }
