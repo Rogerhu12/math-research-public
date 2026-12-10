@@ -35,3 +35,9 @@
 同一个inverse CM全局类η及auxiliary范一单位，在任指定p^a精度以真实compact杯积生成整个H¹(G_S,T/p^a)对偶，含usual Sha商；strict版可一组辅助素贯穿所有a。四tame字符、Heisenberg中央Frobenius、两p位及旧位frames全部支付。辅助行数仍依未知Selmer维数，未给秩上界。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
 
 实际同步：2026-12-10 06:46:20 UTC，Actions run 48490035108 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **31fe063b897cdd53673b124fd89a9a07bbc536ef**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1577补证：The actual Rubin–Stark first higher norm in the elliptic coefficient
+
+无条件MRS把同p-unit动机的真rank1 Rubin–Stark单位首高范数降为u(indℓ(v0)vℓ−indℓ(vℓ)v0)，主系数可选为单位；不是另造局部Kummer读数。opposite单位时同一上层η_L由整Shapiro唯一定位，真实B_j在原椭圆H²满足ΣB_j=0和−ΣjB_j=dℓ∪η，新增vℓ项未被删除。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
+
+实际同步：2026-12-10 06:46:23 UTC，Actions run 48490035108 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ab28f00181375e572a5f51b33a46ae77d6a54cb2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
