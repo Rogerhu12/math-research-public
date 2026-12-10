@@ -523,3 +523,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[实改厚度口](notes/2026-12-10-true-rolling-center-debit-versus-a-fixed-coefficient-on-the-two-band-solve.md)：4096两段焦.96305/.95604，固定.251余+.04339，实取.27565仍亏.04486；已释放前三段。
 
 - A：[两组逐层检验](notes/2026-12-10-the-first-two-changing-physical-mouths-pass-the-affine-crossing-scan-but-not-the-ball-center-charge.md)：两组4096点均无六项负价，但各自球心余−1.15462/−.94796。
+
+- A：[第一版改腰整盘两矩与极律解析消元，独谱.123619，训焦1.01374独焦1.28874，换自适应单层](notes/2026-12-10-an-exact-pole-and-two-moments-still-leave-large-independent-jets-on-the-previously-controlled-mouth.md)。
