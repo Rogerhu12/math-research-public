@@ -48,6 +48,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-second-supplement-four-first-sphere-polynomials-for-the-whole-ring-class-moment.md)。导子 p² 的真二次和只需四个 p−1 次多项式、它们的前两阶导数和 40(p−χ) 个一次邻点。给出位复杂度准线性的精确算法。
 
+## R443 — 一次邻点多项式就是 p+1 权 CM 向量的原始约化
+
+[全证](results/R57-four-hundred-forty-third-supplement-the-first-neighbor-polynomial-is-the-weight-p-plus-one-cm-vector.md)。消去行列式扭转并排除 p 新形式同余后，所有顶点共用一个非零比例。二次和成为确切局部坐标中高权形式的指定系数和。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -56,6 +60,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：识别这些多项式的 Hecke 作用及其与同余权的关系。
+下一步：核对由一次邻点向固定 CM 点回推时缺少的矩阵系数，研究能否通过另一权读出。
 
-最近读点：c7916dd415197123d1183b8be7482d83fd9728cf
+最近读点：af96fc3bf3ac1518bb8021c4ebf4c9bc0309588e
