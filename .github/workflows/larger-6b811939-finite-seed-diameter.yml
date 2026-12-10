@@ -1,0 +1,90 @@
+name: Certify the fixed finite S4 initial support-cloud diameter
+on:
+  push:
+    branches: [larger-root-finite-seed-diameter-20261210]
+    paths:
+      - .github/workflows/larger-6b811939-finite-seed-diameter.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  initial_body:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-larger-amplitude/README.md
+            /topics/visible-flexible-closed-surface/README.md
+      - name: Pull current main and inspect the actual instruction changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git pull --rebase origin main
+          date -u +'%FT%T.%NZ actual-pull'
+          git rev-parse HEAD
+          base=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --filter=blob:none --depth=1 origin "$base"
+          python - <<'PY'
+          import subprocess
+          refs={'README.md':'b9484a599d60e395cafa7258690df32bca330fc2','topics/visible-flex-larger-amplitude/README.md':'ae89a2f979b9505f32f3c8fe44a30b97d63e249e','topics/visible-flexible-closed-surface/README.md':'0fcd0958b4c11d310601a8add083087d6c038b90'}
+          for path,expected in refs.items():
+              now=subprocess.check_output(['git','rev-parse','HEAD:'+path],text=True).strip()
+              if now!=expected:
+                  subprocess.run(['git','diff','399122ec09e684825d76d850988b2650ded6e9c2','HEAD','--',path],check=True)
+                  raise SystemExit('New governing text must be read before this scientific input runs')
+              print('READ-MATCH',path,now)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore literal source and original dependencies
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/root-seed-diameter"
+          git fetch --quiet --filter=blob:none --depth=1 origin "${{ github.sha }}"
+          git show "${{ github.sha }}:topics/visible-flex-larger-amplitude/scripts/r1545/quarter_screw_finite_seed_diameter.py" > "$RUNNER_TEMP/root-seed-diameter/quarter_screw_finite_seed_diameter.py"
+          cd "$RUNNER_TEMP/root-seed-diameter"
+          python - <<'PY'
+          import subprocess,os,pathlib,json,hashlib,base64
+          source=[('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('2c842a911f5ead700550bec1d80b5b7e97f68050',7519),('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990)]
+          for oid,size in source:
+              meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
+              assert meta['size']==size<100000
+              b=base64.b64decode(meta['content'])
+              assert len(b)==size and hashlib.sha1(b'blob '+str(size).encode()+b'\0'+b).hexdigest()==oid
+              for name,text in json.loads(b)['files'].items():
+                  assert pathlib.Path(name).name==name
+                  pathlib.Path(name).write_text(text)
+          PY
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -m py_compile *.py
+      - name: Exact integer cloud covering and the true interval reference rim
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/root-seed-diameter"
+          mkdir -p runtime
+          python quarter_screw_finite_seed_diameter.py | tee runtime/original-finite-cloud-scalars.log
+          sha256sum runtime/original-finite-cloud-scalars.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: root-finite-seed-diameter-${{ github.run_id }}
+          path: ${{ runner.temp }}/root-seed-diameter/runtime/
+          if-no-files-found: warn
+          retention-days: 30
+
