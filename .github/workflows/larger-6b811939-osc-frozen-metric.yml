@@ -1,4 +1,4 @@
-name: Certify both actual opposite-normal endpoint tests and their integer terminal winding
+name: Compare true unlabelled broad endpoint images by curvature and diameter
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,25 +12,17 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '0', word: oppositeBound0}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '1', word: oppositeBound1}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '2', word: oppositeBound2}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '3', word: oppositeBound3}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '4', word: oppositeBound4}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '5', word: oppositeBound5}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '6', word: oppositeBound6}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '7', word: oppositeBound7}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '8', word: oppositeBound8}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '9', word: oppositeBound9}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '10', word: oppositeBound10}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '11', word: oppositeBound11}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '12', word: oppositeBound12}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '13', word: oppositeBound13}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '14', word: oppositeBound14}
-          - {driver: quarter_screw_interval_opposite_normal_endpoint_pairs.py, args: '15', word: oppositeBound15}
-          - {driver: quarter_screw_certified_winding_of_normal_endpoint_charts.py, args: '0', word: windingProof0}
-          - {driver: quarter_screw_certified_winding_of_normal_endpoint_charts.py, args: '1', word: windingProof1}
-          - {driver: quarter_screw_certified_winding_of_normal_endpoint_charts.py, args: '2', word: windingProof2}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '0', word: terminalImageCurvature0}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '1', word: terminalImageCurvature1}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '2', word: terminalImageCurvature2}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '3', word: terminalImageCurvature3}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '4', word: terminalImageCurvature4}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '5', word: terminalImageCurvature5}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '6', word: terminalImageCurvature6}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '7', word: terminalImageCurvature7}
+          - {driver: quarter_screw_unequal_image_curvature_invariants.py, args: '8', word: terminalImageCurvature8}
+          - {driver: quarter_screw_true_two_point_diameter_witness.py, args: '0', word: actualImageDiameter0}
+          - {driver: quarter_screw_true_two_point_diameter_witness.py, args: '1', word: actualImageDiameter1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -72,7 +64,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('67ed4f52f145beafaa76e4420ccd95857a406da8',3394),('e5a068f4600a5b05be977400a49d01cef19aa9ce',1696),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -86,7 +78,6 @@ jobs:
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
-          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
