@@ -5,19 +5,20 @@ on:
       coverage:
         description: Physical material coefficient coverage
         type: choice
-        options: [local, whole]
-        default: local
+        options: [trace, local, whole]
+        default: trace
   push:
     branches: [main]
     paths:
       - '.github/workflows/exact-nearby-e68-r634-resolved-pressure-heads.yml'
       - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_resolved_cap_pressure_heads.py'
       - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_local_pressure_head_radii.py'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_near_trace_pressure_grams.py'
 permissions:
   contents: read
   actions: read
 env:
-  HEAD_COVERAGE: ${{ inputs.coverage || 'local' }}
+  HEAD_COVERAGE: ${{ inputs.coverage || 'trace' }}
   OPENBLAS_NUM_THREADS: 1
   OMP_NUM_THREADS: 1
   MKL_NUM_THREADS: 1
@@ -36,12 +37,13 @@ jobs:
             /README.md
             /topics/visible-flex-exact-nearby/README.md
             /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/*.py
+            /topics/visible-flex-exact-nearby/notes/2026-12-07-e68bc6c3-R539-middle-radial-coefficient-receipt.json
       - name: Actual pull and read changed instruction text
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cat > "$RUNNER_TEMP/e68-rule-read.py" <<'PY'
-          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          import base64, datetime, difflib, json, os, subprocess, urllib.request,urllib.error
           def git(*args):
               return subprocess.check_output(['git',*args],text=True).strip()
           subprocess.run(['git','pull','--rebase','origin','main'],check=True)
@@ -116,6 +118,20 @@ jobs:
           run-id: '48179768720'
           artifact-ids: '16225684784'
           path: work/geo
+      - uses: actions/download-artifact@v4
+        if: env.HEAD_COVERAGE == 'trace'
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48590206687'
+          artifact-ids: '16426845176'
+          path: work/local
+      - uses: actions/download-artifact@v4
+        if: env.HEAD_COVERAGE == 'trace'
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48571009334'
+          name: complete-cap-data-16-63-48571009334
+          path: work/last
       - name: Price the positive cap Gram and its original pressure defects
         env:
           GH_TOKEN: ${{ github.token }}
@@ -128,6 +144,7 @@ jobs:
           sources=pathlib.Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
           script=sources/'r634_resolved_cap_pressure_heads.py'
           if os.environ['HEAD_COVERAGE']=='local':script=sources/'r634_local_pressure_head_radii.py'
+          if os.environ['HEAD_COVERAGE']=='trace':script=sources/'r634_near_trace_pressure_grams.py'
           ast.parse(script.read_text())
           base=pathlib.Path(os.environ['RUNNER_TEMP'])/'positive-original'
           base.mkdir(exist_ok=True)
@@ -140,11 +157,19 @@ jobs:
                       n_nom=16271575954,s_nom=16274575745,n_weak=16272491103,s_weak=16274387284,
                       banks=16244027785,r614=16175171032)
           if os.environ['HEAD_COVERAGE']=='local':inputs={k:inputs[k] for k in ('north','south','banks','r614')}
+          if os.environ['HEAD_COVERAGE']=='trace':
+              inputs={k:inputs[k] for k in ('north','south','banks','n_nom','s_nom','n_weak','s_weak')}
+              inputs['candidate']=16164784020
           def restore(item):
               name,number=item
               req=urllib.request.Request(f'https://api.github.com/repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{number}/zip',
                                          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
-              with urllib.request.build_opener(Redirect).open(req,timeout=180) as src,(base/(name+'.zip')).open('wb') as out:
+              try:
+                  src=urllib.request.build_opener(Redirect).open(req,timeout=180)
+              except urllib.error.HTTPError as exc:
+                  if name=='candidate' and exc.code in (404,410):return
+                  raise
+              with src,(base/(name+'.zip')).open('wb') as out:
                   shutil.copyfileobj(src,out,1024*1024)
           with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
               list(pool.map(restore,inputs.items()))
