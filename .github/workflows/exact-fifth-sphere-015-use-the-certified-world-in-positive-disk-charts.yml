@@ -1,4 +1,4 @@
-name: Advance the saved macro cap with whole active ring dilations and matching local physical tensors
+name: Reprice the signed entire support and release one acquired initial world through the two attained macro intervals
 on:
   push:
     paths:
@@ -8,6 +8,11 @@ permissions:
   actions: read
 jobs:
   respond:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        task: [ring, initial]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
@@ -18,6 +23,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_attained_nonuniform_macro_waist_with_its_true_support_bias_and_local_world_hessians.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_two_horizontal_tangent_directions_of_the_attained_macro_cap_by_complete_height_dependent_plane_maps.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_a_whole_active_curvature_latitude_and_its_material_metric_on_the_saved_second_biased_macro_cap_segment.py
@@ -175,15 +182,33 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16377444917/zip" > second-bias.zip
           echo "ad1568eb3fa4dc7ac455dda6175a4d8fb8429bafd7a924c5100510e5bb841861  second-bias.zip" | sha256sum --check
           python -m zipfile -e second-bias.zip auxiliary
-      - name: Correct the actual whole curvature ridge and full target metric after the saved second macro segment
+      - name: Restore the independently admitted changed initial sphere
+        if: matrix.task == 'initial'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380670263/zip" > new-initial.zip
+          echo "4af312d105e9e24e41a10fbfb34416279ae24761051d4e4c5831593090b5825c  new-initial.zip" | sha256sum --check
+          python -m zipfile -e new-initial.zip auxiliary
+      - name: Correct the actual whole curvature ridge under the jointly validated signed support radius
+        if: matrix.task == 'ring'
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
           python -m py_compile r940_correct_a_whole_active_curvature_latitude_and_its_material_metric_on_the_saved_second_biased_macro_cap_segment.py
           python r940_correct_a_whole_active_curvature_latitude_and_its_material_metric_on_the_saved_second_biased_macro_cap_segment.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Reprice and rotate one physical initial world load through both attained macro waist intervals
+        if: matrix.task == 'initial'
+        run: |
+          set -eu
+          cd topics/visible-flex-new-mechanism/scripts
+          test "$(git hash-object r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py)" = 5a5219e566119d11d93470647c8ef39b51b4ef57
+          python -m py_compile r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
+          python r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: whole-ring-and-local-jet-bias-continuation-${{ github.run_id }}
+          name: signed-support-and-one-acquired-initial-${{ matrix.task }}-${{ github.run_id }}
           path: responses/
           retention-days: 30

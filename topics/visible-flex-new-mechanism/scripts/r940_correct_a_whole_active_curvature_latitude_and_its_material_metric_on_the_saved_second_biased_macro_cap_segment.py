@@ -145,6 +145,39 @@ def local_peaks(M,guard,seed,lo,hi):
             i=int(kappa[-1].argmax())
             if kappa[-1,i]>peak:peak,t,y,u=float(kappa[-1,i]),float(h),float(a[i]),float(b[i])
     return [peak,t,y,u]
+def exact_fraction(x):
+    from fractions import Fraction
+    return Fraction.from_float(float(x))
+def ball(q):
+    from flint import arb
+    return arb(q.numerator)/q.denominator
+def signed_support_window(I,t):
+    from fractions import Fraction
+    from flint import arb,ctx
+    ctx.prec=120
+    span=exact_fraction(t)-exact_fraction(I.end)
+    q=exact_fraction(I.q)+exact_fraction(I.rate)*span
+    if q<0 or q>1:raise ValueError('support baseline outside its convex interpolation')
+    combined={}
+    for j,b,c in zip((1,3,4,5,6,7),I.bias,I._nominal[:6]):
+        h={}
+        for k,v in ((2*j,Fraction(1,2)),(2*(j+2),-Fraction(1,4)),(abs(2*(j-2)),-Fraction(1,4))):h[k]=h.get(k,0)+v
+        weight=exact_fraction(b)+span*exact_fraction(c);norm=sum(abs((1-k*k)*v) for k,v in h.items())
+        for k,v in h.items():combined[k]=combined.get(k,0)+weight*(1-k*k)*v/norm
+    if not hasattr(signed_support_window,'table'):
+        N=256
+        signed_support_window.table=(N,{k:[(arb.pi()*j*k/(2*N)).cos() for j in range(N+1)] for k in range(0,19,2)})
+    N,table=signed_support_window.table
+    low=min(sum(ball(v)*table[k][j] for k,v in combined.items()).lower() for j in range(N+1))
+    curvature=sum(k*k*abs(v) for k,v in combined.items())
+    # All modes are even cosines. Even at an endpoint of the quadrant the derivative vanishes.
+    dam=ball(curvature)*(arb.pi()/(4*N))**2/2
+    baseline=(1-ball(q))/arb('1.035698444')+ball(q)*arb('.225')
+    total=arb('.9999998')*(baseline+low-dam)
+    lower=float(np.nextafter(float(total.lower()),-np.inf))
+    while not ball(exact_fraction(lower))<total:lower=float(np.nextafter(lower,-np.inf))
+    return lower
+
 def main(root,aux,out):
     out.mkdir(exist_ok=True);M=Model(root,aux);active=M.seeds.copy();c0=M.controls[-1]
     anchor=M.anchor;worst=M.state['first_rejection'];t0=worst['t'];focus=sorted(worst['extrema'],reverse=True)[0]
@@ -153,10 +186,16 @@ def main(root,aux,out):
     spots=list(active);W=Bank(M,22,35,.384,sorted(active,reverse=True)[:8])
     _,_,base,e,f=W.rates(t0,M.controls[-1]);i=int(e.argmax());M.add_local(t0,W.y[i],W.u[i],M.controls[-1],'metric')
     print('REAL FIRST BLOCK AND PRESERVED MACRO',M.initial_q,anchor,t0,focus,M.height_center,flush=True)
-    steps=[];attempts=[];gap=.003;work_front=float(M.state['peak'])
+    M.I._nominal=M.c.copy();steps=[];attempts=[];gap=.003;work_front=float(M.state['peak'])
+    birth=signed_support_window(M.I,M.I.end);certs=[]
+    print('SIGNED ENTIRE SUPPORT AT PRESERVED END',birth,signed_support_window(M.I,anchor),flush=True)
     for iteration in range(17):
         at=M.times[-1];tt=at+gap;c0=M.controls[-1];n=len(c0)
-        if M.I.radius_lower(tt-M.I.end,M.c)<=R+.002:break
+        strict=signed_support_window(M.I,tt);certs.append([float(at),float(tt),birth,strict])
+        if min(birth,strict)<=R:
+            (out/'signed-hard-waist-search.json').write_text(json.dumps(certs));gap*=.5
+            if gap<.0001:break
+            continue
         spots=sorted(spots,reverse=True)
         W=Bank(M,25,41,.352,spots[:18]);H=Bank(M,37,53,.586,spots[:22])
         T=[.29,.63,1.]
@@ -229,7 +268,7 @@ def main(root,aux,out):
             M.add_local(t,y,u,M.controls[-1],'curvature')
             y,u=bad['metric'];M.add_local(t,y,u,M.controls[-1],'metric')
         payload=dict(parent=M.state,source_nominal_velocity=M.c.tolist(),center_height=M.height_center,controls=[a.tolist() for a in M.controls],
-            times=M.times,sites=M.definitions,steps=steps,attempts=attempts,macro=M.macro(M.times[-1]),global_peak=work_front)
+            times=M.times,sites=M.definitions,signed_waist=certs,steps=steps,attempts=attempts,macro=M.macro(M.times[-1]),global_peak=work_front)
         (out/'attained-macro-with-band-dilations-and-physical-first-second-jets.json').write_text(json.dumps(payload))
         print('EXACT ANNULAR AND MATERIAL END STEP',iteration,at,tt,M.times[-1],M.macro(M.times[-1]),work_front,len(M.definitions),
               attempts[-1]['geometry'][-1] if attempts else None,flush=True)
