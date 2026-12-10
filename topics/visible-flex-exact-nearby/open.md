@@ -2,6 +2,10 @@
 
 Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f660的完整未解项和递归历史](https://github.com/Rogerhu12/math-research-public/blob/7a55f660750ad9dadb1150dd3420180be427e621/topics/visible-flex-exact-nearby/open.md)逐字保留旧进展、已失败候选与输入。当前按下列实际缺口推进，已证明项不重复。
 
+## 独立新构造的缺口
+
+[R635](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)给非平面闭缝的共同正宽精确连续环带。须在两端同族光滑延伸到闭面，保非空开握和所有量化条件。
+
 ## 当前必须闭合的完整原方程
 
 [完整两脚波形的同源估计](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)再减176，[分频](results/R634-pricing-the-variable-jost-error-by-its-input.md)再消208，[逐格](results/R634-the-actual-jost-deviation-on-each-signed-cell.md)再消170，现余**32742**；当时余**32912**；当时余**33120=33123+3−6**，三控两gauge相位均在位。
