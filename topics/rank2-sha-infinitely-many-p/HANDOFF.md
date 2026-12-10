@@ -45,3 +45,9 @@
 完整首位仅需长度(p−1)/6的特殊纤维代数、两个度O(√p)的CM除法微分与固定原多项式。不再需要Fermat商或Witt提升。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
 
 实际同步：2026-12-10 12:01:07 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5cbdbe649f33bdcaaa41c960cb7dac3e6ed2d44f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1591补证：The true common elliptic summand and vanishing of the diagonal
+
+三权二张量有原曲线为共同直和因子；全局符号和局部三线性条件迫相应不定四元数曲线的对角投影为零。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
+
+实际同步：2026-12-10 12:01:10 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5290873e384fdbf51ca9a4bd8ee99dd003a75405**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -373,3 +373,5 @@
 2026-12-10 12:01:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：An unweighted trace on just the opposite p-isogeny。首阶真实对数位化为单独反向p同源非零核上的无权迹，不用二层点，且同一相对变换给全部0至p−1次矩。完整源稿已逐字收录正式证明。
 
 2026-12-10 12:01:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：The native first digit from special-fibre data alone。完整首位仅需长度(p−1)/6的特殊纤维代数、两个度O(√p)的CM除法微分与固定原多项式。不再需要Fermat商或Witt提升。完整源稿已逐字收录正式证明。
+
+2026-12-10 12:01:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：The true common elliptic summand and vanishing of the diagonal。三权二张量有原曲线为共同直和因子；全局符号和局部三线性条件迫相应不定四元数曲线的对角投影为零。完整源稿已逐字收录正式证明。
