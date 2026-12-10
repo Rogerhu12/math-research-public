@@ -1,17 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 730,
+  "batch": 731,
   "jobs": [
     {
-      "name": "match-complete-same-name-outputs-of-prior-shell-steps",
-      "script": "compare_historical_numerical_JSON_outputs_with_identical_final_names_4f20805d.py",
+      "name": "H080-return310-replay-the-current-contact-only-in-AVX2",
+      "script": "H080_return310_replay_only_the_fifteenth_contact_on_AVX2_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/compare_historical_numerical_JSON_outputs_with_identical_final_names_4f20805d.json",
+        "{task}/parameters/H080_return310_replay_only_the_fifteenth_contact_on_AVX2_4f20805d.json",
         "--plan-sha256",
-        "07f1ac146806606cf21ee15625d81870503b2e7e03c3c9a0d4cb27f04899c978",
+        "f3c59f55e7e4d1d350a1a1d299f9f094ee4d7874ca3a7cc9b46fb18424997a90",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}/same_name_distinct_shell_runs_exact_outputs.json"
+        "{out}"
       ]
     }
   ]

@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-replay-the-current-contact-only-in-AVX2",
+  "script": "H080_return310_replay_only_the_fifteenth_contact_on_AVX2_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_return310_replay_only_the_fifteenth_contact_on_AVX2_4f20805d.json",
+    "--plan-sha256",
+    "f3c59f55e7e4d1d350a1a1d299f9f094ee4d7874ca3a7cc9b46fb18424997a90",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
