@@ -38,6 +38,10 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 [全证](results/R57-three-hundred-forty-seventh-supplement-four-harmonic-beilinson-flach-lines-and-the-accepted-tame-level-condition.md)：两固定二面体包的四条全局线交比 −1，自扭固定一对而交换另一对。另核 Castella 作者接受版定理 A/B 的 (T)：高斯三槽的两个有限角色必须在 2 上不分歧；四个同无穷型乘积中有两者差 m₃ 即失败。
 
+## R348：每个大分裂素数的共用权一族，tame 层级仅对数大
+
+[全证](results/R57-three-hundred-forty-eighth-supplement-shared-weight-one-families-for-both-original-curves-at-every-large-ordinary-prime-with-logarithmic-tame-level.md)：逐项核接受版 Castella (T)。R229 输入给相对 3/4 的固定选择。新 split 轨道平均对几乎全 q 同时证两曲 j=1,2,3,4 真中心非消失。每个大分裂 p 可取一个 q≤(4+o(1))log p，共用两权一族，所有 tame 层最小公倍数 O(log p)。原投影非零等价原通常主部有限，未证无穷次。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -46,8 +50,8 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - native_public_read_commit: fc263370178befe6f021d6e7c3a36d7987a602a6
 - native_public_pull_observed_utc: 2026-12-10 10:48:37 UTC
-- api_public_read_commit: 0a35e86e9c740e921286f51e853ba3cf74f7192c
-- api_public_read_observed_utc: 2026-12-10 10:44:50 UTC (not a literal pull)
+- api_public_read_commit: 24dd4f250f348414e5f6dc55a3f08ea3acffe3a9
+- api_public_read_observed_utc: 2026-12-10 10:53:59 UTC (not a literal pull)
 
 同步按上期原生规则及[回执](notes/native-recovery79-and-current-read-points-20261209.md)。私有读点仅记本地交接，已恢复，同规则。逐项推，nFF即重基，#85。R336–341 限流恢复后原文逐篇重读同，#85 评论 7583039693；R342 已核，7583043865。公库0680dbcf核本题已有9 issue，无新增他会输入；新增目录 GPT62-ShaPair-7d821cb9-20261210 已读交接、log及4ea90608的R1，#85 留言 7583086672；其 ground S_n 精确式不提高比较精度。本会继续真高权、角点、跨素数与双线性。母题H/log至R1584–86新增补证已查。
 

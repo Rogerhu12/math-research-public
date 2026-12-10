@@ -361,3 +361,6 @@ Sum strict ranks over every integral middle weight and every primitive wild orde
 
 ### R347 — 四条全局 BF 线与接受版的二进条件
 Prove harmonic cross-ratio and the exact self-twist action on the four actual Beilinson–Flach lines of each fixed dihedral packet. Check the accepted Castella (T) condition and exclude a Gaussian quartic slot at 2.
+
+### R348 — 每个大分裂素数的共用权一族，tame 层级仅对数大
+Apply the accepted (T) condition. Prove simultaneous auxiliary nonvanishing for four split powers on both curves outside Oε(X^ε) auxiliary primes. For every large split p, one q≤(4+o(1))log p supplies both regular weight-one families, tame lcm O(log p), and the two genuine ground tests.
