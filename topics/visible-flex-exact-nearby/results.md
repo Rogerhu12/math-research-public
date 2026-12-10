@@ -88,3 +88,9 @@ WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、2
 ## 同一原低响应的两波实测试与六次有限后验（2026-12-10，e68）
 
 [原证](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)按真实四观测恒等式，对同一B4标量驱动、全4119元、11906片裸Fb、943紧支panel和双真帽分别定价。仅两测试因子均属P354时用一个完整原operator header；旧11倍全包在同一数据上给held<4.431188e−10。root查原R618 8eb3b770、slab 2d47d28d与MEREN写入d05e4891，原X_b J_b差仅一次−F_b，保完整FFT/alias/discard及另计频尾。八个实际有号方向、五控及共同hull各16顶点、四误差同时枚举；[六轮完整有理历史](notes/r508_physical_material_integral/r633-six-wave-energy-substitutions.json)及[末轮全八方向](notes/r508_physical_material_integral/r633-final-eight-wave-directions.json)已存。root另用整数逐轮核最大/向上回代和held−unheld=5.4136188e−12。最终全低unheld<3.134679e−10、held<3.188815e−10，s1/s3<5.443570e−17/5.358776e−17。40个原中心有理外包核与弱值P6单因子7/√h估计见正文；两高波、全源强球及完整边界逆另证。
+
+## 全环带实强管的二阶源与南北两个极均值（2026-12-10，e68）
+
+[原证](notes/2026-12-10-e68bc6c3-R633-uniform-physical-source-prices-and-the-two-polar-means.md)在原R607的4119个材料闭元上同时允许六标量槽和三个度量槽各变.001。对裸N=w²W^−3/2 F的极化二阶导按SS/SM/MM给[完整系数](notes/r508_physical_material_integral/r633-uniform-material-source-coefficients.json)：W>.62573117，强点值<2427.264/18418.490/39013.590，平弱体<378.614/2567.449/13252.279，强L²<1236.070/8967.298/19686.726，全角强源零端Z<.345729/2.091311/4.823574。弱Z及七形状中使用1062的选择只在0..354；分部时必须保定向通量。两极mean经隐函数的价格仅在所列独立解析管内。[独立整数核](notes/r508_physical_material_integral/r633_check_uniform_source_enclosures.py)对原几何及源程序实际输出逐项外包，见[全量执行](notes/r508_physical_material_integral/r633-directed-uniform-source-check.json)。root审源码、原证及输出，非第二次运行。真实接收、可动根、typed乘子、双真帽与全域逆仍需同时付。
+
+另：六轮原CI48500333029/j148992794426，两成员逐字复现，art16378948201 ZIP SHA256 f1139a5dc44bccdecef74a33a59dbf21b09cbb7ecd2a947b4cf07354b86087cf。root独核48497757492的45次实际pull、1480行及4119行全八槽逐元和原17元/北两元合并：4111通过，8处超限，最大.0014280326279759873@1553。输出三表SHA256 71073a9fffa0703c342dec928bfb4ef564155a70441e0a6d14d83ce189d27694、9b8fcecf90c59eb1f0a7dcb08b0b52f3379ebee9c7438a770084da41e3de02b5、3d51b0a9f718ebc11850321fc55fe064a328128eb30e56f5a6346c3ed3384fee。
