@@ -1,0 +1,12 @@
+{
+  "name": "inspect-unreferenced-transport-and-batch-records",
+  "script": "inspect_unreferenced_transport_and_batch_records_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_unreferenced_transport_and_batch_records_4f20805d.json",
+    "--plan-sha256",
+    "74b353a430602f01e2391b2180655e34662948dbbb8a924c644fae27cabe7f7b",
+    "--out",
+    "{out}"
+  ]
+}

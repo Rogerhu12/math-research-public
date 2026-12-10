@@ -1,0 +1,50 @@
+{
+  "case": "read-H080-sync657-measured-search-and-original-dot-product-checks",
+  "entry": [
+    "scripts/read_H080_sync657_decision_dot_products_from_registered_uniform_archive_4f20805d.py",
+    "1ebbcdbe46fd29804d71d0748699ca0482892424d699c69fb31bbb94e1862375"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "reader": [
+    "scripts/read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.py",
+    "7efcf77cc84e96515eb926f3f204e3c39d31be714d7a199a71b0f7b981c88965"
+  ],
+  "request": [
+    "parameters/read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.json",
+    "e798d261ab122cab0021061294884109f5eb11f0e4475c3bb8880be2a1219354"
+  ],
+  "physical": {
+    "run_id": 48507250296,
+    "job_id": 149016253060,
+    "source_commit": "c0b1dac645221c362bb7656a334942f3f2a932b7",
+    "archive_id": 16409329839,
+    "archive_name": "q151-extension-48507250296-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_bytes": 144748191,
+    "archive_sha256": "8ba3c4196926ae02fa56582922041e2ee75a9d221a8791ae8ba9ed765f8e6b4e"
+  },
+  "original_execution": {
+    "run_id": 48567328795,
+    "job_id": 149225690565,
+    "source_commit": "b98724ad636dccf35fe5f60782b63e4c4769c963",
+    "attempt": 1,
+    "case": "read-H080-sync657-uniform-search-at-recorded-and-live-dot-products"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "archive": {
+    "run_id": 48567328795,
+    "job_id": 149225690565,
+    "source_commit": "b98724ad636dccf35fe5f60782b63e4c4769c963",
+    "archive_id": 16415756800,
+    "archive_name": "q151-extension-48567328795-1-read-H080-sync657-uniform-search-at-recorded-and-live-dot-products",
+    "archive_bytes": 131790,
+    "archive_sha256": "bd451bd5031c1b52501ccf2653b42b5d5580b0541a2da5c352d98a543c1a5f2c"
+  }
+}

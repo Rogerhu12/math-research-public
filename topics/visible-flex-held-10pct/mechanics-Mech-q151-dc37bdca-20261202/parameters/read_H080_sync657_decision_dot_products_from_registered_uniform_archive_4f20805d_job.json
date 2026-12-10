@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-sync657-measured-search-and-original-dot-product-checks",
+  "script": "read_H080_sync657_decision_dot_products_from_registered_uniform_archive_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_decision_dot_products_from_registered_uniform_archive_4f20805d.json",
+    "--plan-sha256",
+    "e9709e7a1707bf72a57c5e326abf902035bdc409cf9a0174f05a775773cdf55c",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

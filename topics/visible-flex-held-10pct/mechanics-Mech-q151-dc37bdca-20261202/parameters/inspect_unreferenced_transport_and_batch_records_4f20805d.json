@@ -1,0 +1,22 @@
+{
+  "schema": "q151-transport-and-batch-candidate-identities-v1",
+  "case": "inspect-unreferenced-transport-and-batch-records",
+  "entry": [
+    "scripts/inspect_unreferenced_transport_and_batch_records_4f20805d.py",
+    "56f17673eb20dc9ff36b0af5b8cbc72176f205291e72b2bd7fef81f5918ab54f"
+  ],
+  "owner": "Mech-q151-4f20805d-20261202",
+  "exclusive_run_cutoff": 48538448940,
+  "report_size_exclusive": 45000,
+  "batch_interval": [
+    584,
+    649
+  ],
+  "families": [
+    "administrative_preload",
+    "administrative_delivery",
+    "old_unreferenced_diagnostic",
+    "old_batch_registration"
+  ],
+  "purpose": "Review older preload, delivery, diagnostic and batch records for exact recovery eligibility"
+}
