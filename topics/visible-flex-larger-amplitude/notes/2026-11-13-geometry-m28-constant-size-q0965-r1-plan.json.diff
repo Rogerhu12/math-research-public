@@ -1,0 +1,89 @@
+--- 2026-11-13-geometry-six-control-preparation-five-combined-regression-plan.json
++++ 2026-11-13-geometry-m28-constant-size-q0965-r1-plan.json
+@@ -1,5 +1,5 @@
+ {[LF]
+-  "scope": "Prepare one complete warm field from an explicit five/six-control choice.\n
++  "scope": "Prepare one full-mean warm field for an explicit current-minimax choice.\n
+ \n
+ All actual response fields are combined by the unchanged production warm\n
+ constructor.  This re-evaluates the geometry of the combined warm candidate,
+@@ -56,9 +56,9 @@
+ [LF]
+     "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/geometry-plan.json": "3da5e44e5b68e902288e1df961ecdabc32afe6045d42d58fff7a53f43a6f40d5",
+ [LF]
+-    "/tmp/vfla-20261113-geometry/variable-controls-five-regression-r1.json": "dc2885bf36dbdc0b70e4d914a74eb0d513b15ab731eacfebc3a45b28a028cf2c",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_geometry_minimax_current_combined_plan.py": "f64e0daad78d1c2b6d44d32d42ba027b1bb3408a5a7b6376b7c2f2a35f57967a"[LF]
++    "/tmp/vfla-20261113-geometry/m28-minimax-r1.json": "77ed66b6101d481aa7c18de8d34231db6674d9c68ba8bf8a73960a1877657f13",
++[LF]
++    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_geometry_minimax_combined_plan.py": "4e7be58bc2d0f8bf0641309aa5f098b360c2d55e23dade989a10d2f8aea74156"[LF]
+   },
+ [LF]
+   "baseline_core": [[LF]
+@@ -118,7 +118,7 @@
+ [LF]
+         "--out",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined-resource.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined-resource.json",
+ [LF]
+         "--",
+ [LF]
+@@ -196,15 +196,15 @@
+ [LF]
+         "--out-prefix",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined",
+ [LF]
+         "--inspect-warm-output",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined-screen.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined-screen.json",
+ [LF]
+         "--geometry-array",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined-field.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined-field.json",
+ [LF]
+         "--response-data",
+ [LF]
+@@ -267,13 +267,13 @@
+         "boost_law": "angle"[LF]
+       },
+ [LF]
+-      "report": "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined-screen.json",
+-[LF]
+-      "field": "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined-field.json",
+-[LF]
+-      "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined-resource.json",
+-[LF]
+-      "log": "/workspace/scratch/d1aa462cfc02/geometry-work/six-control-preparation/five-control-combined-regression-r1-combined-log.txt",
++      "report": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined-screen.json",
++[LF]
++      "field": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined-field.json",
++[LF]
++      "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined-resource.json",
++[LF]
++      "log": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q096-r1/minimax-constant-size-q0965-r1-combined-log.txt",
+ [LF]
+       "complete_mean_angular": 1360,
+ [LF]
+@@ -291,7 +291,7 @@
+     }[LF]
+   ],
+ [LF]
+-  "selected_minimax_candidate_index": 0,
++  "selected_minimax_candidate_index": 1,
+ [LF]
+   "selected_minimax_candidate": {[LF]
+     "success": true,
+@@ -309,8 +309,6 @@
+     ],
+ [LF]
+     "optimized_curvature_cap": 8.396141684410605,
+-[LF]
+-    "control_count": 5,
+ [LF]
+     "all_finite_rows_checked": true,
+ [LF]

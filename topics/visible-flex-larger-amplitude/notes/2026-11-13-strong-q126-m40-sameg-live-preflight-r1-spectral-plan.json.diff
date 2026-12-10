@@ -1,0 +1,57 @@
+--- 2026-11-13-strong-q126-m40-sameg-live-preflight-r2-spectral-plan.json
++++ 2026-11-13-strong-q126-m40-sameg-live-preflight-r1-spectral-plan.json
+@@ -70,9 +70,9 @@
+   },
+ [LF]
+   "new_config": {[LF]
+-    "file": "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r2-config.json",
+-[LF]
+-    "sha256": "45cb1e19d828b6d60688b009bffdf50c8f3a34fb013ca4c8d2e29269ab68b247",
++    "file": "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r1-config.json",
++[LF]
++    "sha256": "151e4d8c2a06657e83f30f8279f5d715375ce6737cebf173edbf2c6b780e04f7",
+ [LF]
+     "changed_fields": [[LF]
+       "initialCheckpoint",
+@@ -704,7 +704,7 @@
+   "node_young_semi_space_MiB": 16,
+ [LF]
+   "new_unsolved_tail_seed": {[LF]
+-    "file": "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r2-spectral-tail-zero-warm.json.gz",
++    "file": "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r1-spectral-tail-zero-warm.json.gz",
+ [LF]
+     "sha256": "b9e43b1f2205c3e71707177e405b2e4d012ed38143bf6c6f3adb86d97a775cdc"[LF]
+   },
+@@ -730,7 +730,7 @@
+ [LF]
+     "--port",
+ [LF]
+-    "computations/alternative-neck-provider-smallcut30-port40-exact-prefix-r4096.json",
++    "computations/alternative-neck-provider-smallcut30-port32-r2048.json",
+ [LF]
+     "--frozen-reference-ready",
+ [LF]
+@@ -742,7 +742,7 @@
+ [LF]
+     "--out-prefix",
+ [LF]
+-    "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r2",
++    "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r1",
+ [LF]
+     "--modes",
+ [LF]
+@@ -764,13 +764,9 @@
+ [LF]
+     "768",
+ [LF]
+-    "--frozen-port",
+-[LF]
+-    "computations/alternative-neck-provider-smallcut30-port32-r2048.json",
+-[LF]
+     "--tail-config",
+ [LF]
+-    "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r2-config.json",
++    "notes/2026-11-13-strong-q126-m40-sameg-live-preflight-r1-config.json",
+ [LF]
+     "--raw-collocation-restart",
+ [LF]

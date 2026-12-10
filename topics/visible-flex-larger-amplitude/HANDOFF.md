@@ -2,19 +2,13 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read8bf85e02bddc283936b2d8b883accba9b764f3ec at09:34:30,native48515790861. Three README diffs checked againste0b4dec2885f180d5a22516164b244e0278183d6. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
+Actual sparse clone/pull--rebase 2026-12-10 read90d71e031a365922a0d932d1689f2e55248b3f0e at09:44:43,native48517660149. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
 [Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/e0b4dec2885f180d5a22516164b244e0278183d6/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all previous read receipts, original runs and scope.
 
 ## Actual S4 hardware and one complete cap metric
 
-R1524/R1529/R1530/R1532/R1534 and [R1537](results/R1537-actual-rolling-caps-on-the-exact-s4-hard-band.md): exact hard band and sleeves in a closed geometric movie, D0<1.818, material>.42682, reach>=.196. R1548 mixed graph and initial support records in preceding H. Free interior g open.
-
-R1553 pays scalar positivity and both complete hard two-jets; R1557 solves radial rotation closure on the actual S4 direction sphere. Two remaining components must use the same material slope and initial metric.
-
-R1561 rules out a single initial-normal target lift on the actual mixed graph. Its proof, field and nonrigid calibration records remain in the preceding HANDOFF.
-
-R1564 gives a closed initial thick S4 surface with the true sleeve and a mixed physical graph. Its local motion matches the two prescribed regions; see R1572 for the macroscopic metric obstruction.
+R1537/1548/1564: exact S4 hardware and thick initial figure; earlier H has all receipts.
 
 [R1568](results/R1568-a-one-parameter-cap-support-and-real-common-metric-sleeve-transfer.md) gives the one-curve true seam and fixed initial-position sleeve. [R1572](results/R1572-opposite-hard-marks-exclude-the-short-s4-cap-metric.md) proves two initial routes <.568 each while the true 3/8 hard chord >1.32744, independent of later poses and still excluding one ppm. [Original records](notes/2026-12-10-r1572-directed-opposite-routes-and-rolled-initial-words.md): all 42 directed rows positive; two new rolled physical words increase the q26 path to .75658/.78010 but end G=.86091/.89987 and curvatures miss. Increase actual shortest material distances and check all endpoint turns and actual diameter before full continuation.
 
@@ -65,3 +59,7 @@ REST primary exhausted 08:27 and scratch resets. R1567 published 08:27:24Z at f2
 First publication attempt 48512444209 read 09:15:00Z@ccd3fbed58bbdf453b6b9a888231c77980567e28 with unchanged rules and stopped before edits on the UTF-8 byte count. The corrected manifest uses 14817 B for the unchanged original proof.
 
 Native run48515790861 README reads: 2026-12-10T09:34:23Z@3c0d23e89ae9181573816917febaa789f52c736c; 2026-12-10T09:34:30Z@8bf85e02bddc283936b2d8b883accba9b764f3ec
+
+[Preceding H](https://github.com/Rogerhu12/math-research-public/blob/05b051e5930bcedd734303ef8f5d7235b9e00422/topics/visible-flex-larger-amplitude/HANDOFF.md). [Exact archived JSON plans](notes/2026-12-10-archived-plans.md): restore before legacy use. First archive attempt 48516590775 read 09:38:26Z@ddca4eae18cc98ce415f27fbf2950262723ce3fc three unchanged; helper parent missing, no publication. Terminal read 09:43:03Z@b797567f7c4b766823d6458acef3095d4076cf5b three unchanged, offline while retrieving sparse checkout. CLI 09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993, three unchanged.
+
+Native source-version publication48517660149 rebase read 2026-12-10T09:44:43Z@90d71e031a365922a0d932d1689f2e55248b3f0e; all three READMEs unchanged.

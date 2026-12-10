@@ -1,0 +1,131 @@
+--- 2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-followup-plan-r3.json
++++ 2026-11-13-strong-q126-fixed-view-fullmean-followup-plan-r1.json
+@@ -4,15 +4,15 @@
+   "scope": "No new J/QR or Node. After original owned0 and full actual acceptance,
+  use original source-verified fixed-view converter and independent fullmean physical-quintic audit of that same fixed view.",
+ [LF]
+-  "created_utc": "2026-11-13T20:21:57.435721+00:00",
++  "created_utc": "2026-11-13T16:16:50.726903+00:00",
+ [LF]
+   "cwd": "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude",
+ [LF]
+   "archive_topic": "/workspace/scratch/d1aa462cfc02/math-research/topics/visible-flex-larger-amplitude",
+ [LF]
+-  "actual_prefix": "notes/2026-11-13-strong-a32-gap-release-size099-actual-r4",
+-[LF]
+-  "status_file": "/workspace/scratch/d1aa462cfc02/strong-work/a32-gap-release-fixed-view-fullmean-followup-status-r3.json",
++  "actual_prefix": "notes/2026-11-13-strong-q126-m32-tail2-actual-r1",
++[LF]
++  "status_file": "/workspace/scratch/d1aa462cfc02/strong-work/q126-fixed-view-fullmean-followup-status-r1.json",
+ [LF]
+   "source_sha256": {[LF]
+     "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude/computations/root_actual_neck_bvp.py": "03bd353875b4a7ca248c938887b706ce6e2d3115e9b82f2cf772ccc4b5ce98b7",
+@@ -132,9 +132,9 @@
+     {[LF]
+       "name": "fixed_view",
+ [LF]
+-      "prefix": "notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-r3",
+-[LF]
+-      "archive_manifest": "notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-archive-r3.json",
++      "prefix": "notes/2026-11-13-strong-q126-m32-fixed-view-r1",
++[LF]
++      "archive_manifest": "notes/2026-11-13-strong-q126-m32-fixed-view-archive-r1.json",
+ [LF]
+       "command": [[LF]
+         "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+@@ -145,7 +145,7 @@
+ [LF]
+         "--design-checkpoint",
+ [LF]
+-        "notes/2026-11-13-strong-a32-gap-release-size099-actual-r4.json.gz",
++        "notes/2026-11-13-strong-q126-m32-tail2-actual-r1.json.gz",
+ [LF]
+         "--design-raw",
+ [LF]
+@@ -157,7 +157,7 @@
+ [LF]
+         "--fixed-view-prefix",
+ [LF]
+-        "notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-r3",
++        "notes/2026-11-13-strong-q126-m32-fixed-view-r1",
+ [LF]
+         "--radial-batch-size",
+ [LF]
+@@ -173,16 +173,16 @@
+ [LF]
+         "--tail-config",
+ [LF]
+-        "notes/2026-11-13-strong-a32-gap-release-size099-actual-r4-config.json"[LF]
++        "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-config.json"[LF]
+       ][LF]
+     },
+ [LF]
+     {[LF]
+       "name": "interior_audit",
+ [LF]
+-      "prefix": "notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-audit-r3",
+-[LF]
+-      "archive_manifest": "notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-audit-archive-r3.json",
++      "prefix": "notes/2026-11-13-strong-q126-m32-fixed-view-fullmean-audit-r1",
++[LF]
++      "archive_manifest": "notes/2026-11-13-strong-q126-m32-fixed-view-fullmean-audit-archive-r1.json",
+ [LF]
+       "command": [[LF]
+         "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+@@ -193,7 +193,7 @@
+ [LF]
+         "--input",
+ [LF]
+-        "notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-r3.json.gz",
++        "notes/2026-11-13-strong-q126-m32-fixed-view-r1.json.gz",
+ [LF]
+         "--source-topic",
+ [LF]
+@@ -205,7 +205,7 @@
+ [LF]
+         "--out",
+ [LF]
+-        "notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-audit-r3.json",
++        "notes/2026-11-13-strong-q126-m32-fixed-view-fullmean-audit-r1.json",
+ [LF]
+         "--angular",
+ [LF]
+@@ -234,37 +234,5 @@
+ [LF]
+   "new_control_response_or_J_started": false,
+ [LF]
+-  "unique_followup_worker": true,
+-[LF]
+-  "parent_actual_launch_plan": {[LF]
+-    "file": "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-a32-gap-release-size099-actual-r4-launch-plan.json",
+-[LF]
+-    "sha256": "43e3409de7bfca9f8f6f4a717a41a9e1370e1170a61c446d9689b0c65c90623f"[LF]
+-  },
+-[LF]
+-  "nonzero_initial_law_scope": "Only after true original acceptance; original anchor583af82 provider retained in physical conversion and fullmean audit at the actual accepted nonzero frontload. No future values assumed.",
+-[LF]
+-  "prior_failed_followup_plan": {[LF]
+-    "file": "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-followup-plan-r1.json",
+-[LF]
+-    "sha256": "5639e72b7a88314f72fb33423db87c73a3c65edca389ad8e3012ef98939a6202",
+-[LF]
+-    "prior_actual_owned_exitcode": 1,
+-[LF]
+-    "original_failure": "ENOSPC while storing final tail Jacobian stage271",
+-[LF]
+-    "prior_followup_did_not_start_fixed_view_or_audit": true[LF]
+-  },
+-[LF]
+-  "prior_unknown_followup_plan": {[LF]
+-    "file": "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-a32-gap-release-size099-fixed-view-fullmean-followup-plan-r2.json",
+-[LF]
+-    "sha256": "5d476a6ad32f5512ddffbebee9ecb887a262ce1fc4b9a33f0c57bb2dbc423fa1",
+-[LF]
+-    "original_solver_and_follower_sessions_lost": true,
+-[LF]
+-    "formal_exit_status_not_observed": true,
+-[LF]
+-    "no_phase_started": true[LF]
+-  }[LF]
++  "unique_followup_worker": true[LF]
+ }[LF]

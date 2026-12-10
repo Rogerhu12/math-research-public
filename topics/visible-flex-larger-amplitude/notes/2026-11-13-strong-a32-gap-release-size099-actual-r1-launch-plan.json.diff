@@ -1,0 +1,89 @@
+--- 2026-11-13-strong-a32-gap-release-size099-actual-r2-launch-plan.json
++++ 2026-11-13-strong-a32-gap-release-size099-actual-r1-launch-plan.json
+@@ -1,7 +1,7 @@
+ {[LF]
+-  "schema": "original-native-actual-candidate-launch-v2",
+-[LF]
+-  "created_utc": "2026-11-13T19:17:31.942451+00:00",
++  "schema": "current-native-nine-actual-BVP-launch-v1",
++[LF]
++  "created_utc": "2026-11-13T19:12:30.482717+00:00",
+ [LF]
+   "cwd": "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude",
+ [LF]
+@@ -56,9 +56,17 @@
+ [LF]
+     "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-tail-response-full-tangent-call0003-manifest.json.gz",
+ [LF]
++    "--initial-audited-tail-packet",
++[LF]
++    "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-tail-response_0003.json.gz",
++[LF]
++    "--initial-audited-tail-ready",
++[LF]
++    "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-accepted-ready-extracted.json",
++[LF]
+     "--out-prefix",
+ [LF]
+-    "notes/2026-11-13-strong-a32-gap-release-size099-actual-r2",
++    "notes/2026-11-13-strong-a32-gap-release-size099-actual-r1",
+ [LF]
+     "--radial-batch-size",
+ [LF]
+@@ -90,7 +98,7 @@
+ [LF]
+     "--prefix-cache-directory",
+ [LF]
+-    "/workspace/scratch/d1aa462cfc02/strong-work/a32-gap-release-size099-prefix-cache-r2",
++    "/workspace/scratch/d1aa462cfc02/strong-work/a32-gap-release-size099-prefix-cache-r1",
+ [LF]
+     "--prefix-cache-budget-MiB",
+ [LF]
+@@ -230,45 +238,11 @@
+ [LF]
+   "own_large_job_count_before_launch": 0,
+ [LF]
+-  "disk_free_before_launch": 3096657920,
++  "disk_free_before_launch": 2906062848,
+ [LF]
+   "expected_same_mesh_original_J_and_factor_bytes": 1299537712,
+ [LF]
+   "future_final_acceptance_not_claimed": true,
+ [LF]
+-  "all_original_same_finite_tail_physical_numerical_parameters_preserved_except_existing_IO_repointing": true,
+-[LF]
+-  "previous_failure_manifest": {[LF]
+-    "file": "/workspace/scratch/d1aa462cfc02/math-research/topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-a32-gap-release-initial-H-guard-failure-manifest-r1.json",
+-[LF]
+-    "sha256": "35e719786bd1a7aab579b74b36501050a7719f0cb149e8ed3ef14bd1f4a8c2c3"[LF]
+-  },
+-[LF]
+-  "invocation_correction": {[LF]
+-    "removed_optional_arguments": [[LF]
+-      [[LF]
+-        "--initial-audited-tail-packet",
+-[LF]
+-        "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-tail-response_0003.json.gz"[LF]
+-      ],
+-[LF]
+-      [[LF]
+-        "--initial-audited-tail-ready",
+-[LF]
+-        "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-accepted-ready-extracted.json"[LF]
+-      ][LF]
+-    ],
+-[LF]
+-    "same_H_recovery_guard_source_unchanged": true,
+-[LF]
+-    "native_actual_reference_tail_is_initial_guess_only": true,
+-[LF]
+-    "source_SHA_unchanged": true,
+-[LF]
+-    "every_new_H_requires_original_live_tail_solve": true,
+-[LF]
+-    "previous_live_work_zero": true,
+-[LF]
+-    "same_successful_dispatch_as_q126_A_launch": true[LF]
+-  }[LF]
++  "all_original_same_finite_tail_physical_numerical_parameters_preserved_except_existing_IO_repointing": true[LF]
+ }[LF]

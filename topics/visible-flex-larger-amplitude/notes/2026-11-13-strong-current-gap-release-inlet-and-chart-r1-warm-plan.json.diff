@@ -1,0 +1,358 @@
+--- 2026-11-13-strong-current-gap-preserving-complete-warm-r1-plan.json
++++ 2026-11-13-strong-current-gap-release-inlet-and-chart-r1-warm-plan.json
+@@ -440,21 +440,7 @@
+ [LF]
+     "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_geometry_anchor_current_combined_plan.py": "d536e36e54635f7aa31fdf21d7d67c51796fdcb7604b037d475f311ee5779978",
+ [LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_geometry_minimax_initial_laws_combined_plan.py": "4de2252d400731c5920f6d6d4a4e3317b3c6d6f258dd00fa7b4898eb79c35b10",
+-[LF]
+-    "m32-q126-r1/gap-release-tail2-size099-warm-r1-plan.json": "307fd75f8f218942e4c8572ae55cf9da6114e75372e80192587760bbffb3fb31",
+-[LF]
+-    "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-screen.json": "ebb021957c5382ac98c4e395cbdbe30bd85f7595f24e51205276567a36ab42a7",
+-[LF]
+-    "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-resource.json": "5b6f78adaa4515a99f657865dc58ec65af5fb81449d6bf687bf9351b6d38379c",
+-[LF]
+-    "m32-q126-r1/gap-release-tail2-size099-chart-probe-r1-chart.json": "4d3117db7eef5669df0257ba30fc119cd6df3e39b7e498e93a1526def3f31975",
+-[LF]
+-    "m32-q126-r1/gap-release-tail2-size099-chart-probe-r1-resource.json": "4f8fecc3068b685a54001f28781c5c667dc8205fc8993b9c96d4a704e1d92717",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_current_combined_exact_chart_plan.py": "7bfd93f58ad99cbac3db462331e2e8e79725e29e88abd9457317ac2308aeaf9b",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_actual_warm_chart_orientation_probe.py": "cd9aedc0edc0b3d13dcc4bd4724c386b0f5ddb847fa0317f9e4b16c559e88868"[LF]
++    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_geometry_minimax_initial_laws_combined_plan.py": "4de2252d400731c5920f6d6d4a4e3317b3c6d6f258dd00fa7b4898eb79c35b10"[LF]
+   },
+ [LF]
+   "baseline_core": [[LF]
+@@ -538,25 +524,25 @@
+ [LF]
+         "--out",
+ [LF]
+-        "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-resource.json",
++        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-resource.json",
+ [LF]
+         "--heartbeat",
+ [LF]
+-        "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-heartbeat.json",
++        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-heartbeat.json",
+ [LF]
+         "--ownership",
+ [LF]
+-        "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-ownership.json",
++        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-ownership.json",
+ [LF]
+         "--task-prefix",
+ [LF]
+-        "current-A-combined-exact-chart-gap-release-tail2-size099-exact-warm-r2",
++        "geometry-current-nine-gap-release-tail2-size099-warm-r1-combined",
+ [LF]
+         "--",
+ [LF]
+         "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_actual_current_geometry_exact_chart_order.py",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_actual_geometry_field_anchor.py",
+ [LF]
+         "--actual-reference",
+ [LF]
+@@ -628,15 +614,15 @@
+ [LF]
+         "--out-prefix",
+ [LF]
+-        "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2",
++        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined",
+ [LF]
+         "--inspect-warm-output",
+ [LF]
+-        "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-screen.json",
++        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-screen.json",
+ [LF]
+         "--geometry-array",
+ [LF]
+-        "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-field.json",
++        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-field.json",
+ [LF]
+         "--response-data",
+ [LF]
+@@ -713,13 +699,13 @@
+         "initial_speed_frontload": 0.064[LF]
+       },
+ [LF]
+-      "report": "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-screen.json",
+-[LF]
+-      "field": "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-field.json",
+-[LF]
+-      "resource": "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-resource.json",
+-[LF]
+-      "log": "m32-q126-r1/gap-release-tail2-size099-exact-warm-r2-log.txt",
++      "report": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-screen.json",
++[LF]
++      "field": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-field.json",
++[LF]
++      "resource": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-resource.json",
++[LF]
++      "log": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-log.txt",
+ [LF]
+       "complete_mean_angular": 1552,
+ [LF]
+@@ -741,9 +727,7 @@
+         "vd": 0.002,
+ [LF]
+         "descending_sync_curvature": -0.5[LF]
+-      },
+-[LF]
+-      "exact_chart_order_entry": true[LF]
++      }[LF]
+     }[LF]
+   ],
+ [LF]
+@@ -1570,249 +1554,5 @@
+     "No continuous curvature,
+  reach,
+  closed-surface diameter or amplitude certificate."[LF]
+-  ],
+-[LF]
+-  "actual_current_combined_exact_chart_plan": {[LF]
+-    "source_sha256": "7bfd93f58ad99cbac3db462331e2e8e79725e29e88abd9457317ac2308aeaf9b",
+-[LF]
+-    "original_plan": "m32-q126-r1/gap-release-tail2-size099-warm-r1-plan.json",
+-[LF]
+-    "original_plan_sha256": "307fd75f8f218942e4c8572ae55cf9da6114e75372e80192587760bbffb3fb31",
+-[LF]
+-    "original_failed_case": {[LF]
+-      "name": "combined",
+-[LF]
+-      "direction": null,
+-[LF]
+-      "step": null,
+-[LF]
+-      "command": [[LF]
+-        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+-[LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/computations/strong_foreground_resource_run.py",
+-[LF]
+-        "--out",
+-[LF]
+-        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-resource.json",
+-[LF]
+-        "--heartbeat",
+-[LF]
+-        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-heartbeat.json",
+-[LF]
+-        "--ownership",
+-[LF]
+-        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-ownership.json",
+-[LF]
+-        "--task-prefix",
+-[LF]
+-        "geometry-current-nine-gap-release-tail2-size099-warm-r1-combined",
+-[LF]
+-        "--",
+-[LF]
+-        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+-[LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_actual_geometry_field_anchor.py",
+-[LF]
+-        "--actual-reference",
+-[LF]
+-        "notes/2026-11-13-strong-q126-m32-fixed-view-r1.json.gz",
+-[LF]
+-        "--actual-reference-raw",
+-[LF]
+-        "notes/2026-11-13-strong-q126-m32-fixed-view-r1-raw-collocation.json.gz",
+-[LF]
+-        "--actual-reference-tail",
+-[LF]
+-        "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-tail-response_0003.json.gz",
+-[LF]
+-        "--source-topic",
+-[LF]
+-        "/workspace/scratch/d1aa462cfc02/strong-work/pinned-source/topics/visible-flexible-closed-surface",
+-[LF]
+-        "--frozen-reference-ready",
+-[LF]
+-        "notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json",
+-[LF]
+-        "--frozen-calibration-ledger",
+-[LF]
+-        "notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json",
+-[LF]
+-        "--port",
+-[LF]
+-        "computations/alternative-neck-provider-smallcut30-port32-r2048.json",
+-[LF]
+-        "--tail-config",
+-[LF]
+-        "notes/2026-11-13-strong-q126-m32-tail2-actual-r1-config.json",
+-[LF]
+-        "--target-core",
+-[LF]
+-        "0.12607986673518667",
+-[LF]
+-        "-0.01081607525214568",
+-[LF]
+-        "-0.0007131189296221398",
+-[LF]
+-        "--max-nodes",
+-[LF]
+-        "2990",
+-[LF]
+-        "--radial-batch-size",
+-[LF]
+-        "8",
+-[LF]
+-        "--collocation-batch-size",
+-[LF]
+-        "12",
+-[LF]
+-        "--geometry-grid",
+-[LF]
+-        "m32-q126-r1/geometry-grid.json",
+-[LF]
+-        "--mean-angular",
+-[LF]
+-        "1552",
+-[LF]
+-        "--geometry-batch",
+-[LF]
+-        "8",
+-[LF]
+-        "--resident-rss-guard-mib",
+-[LF]
+-        "192.0",
+-[LF]
+-        "--out-prefix",
+-[LF]
+-        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined",
+-[LF]
+-        "--inspect-warm-output",
+-[LF]
+-        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-screen.json",
+-[LF]
+-        "--geometry-array",
+-[LF]
+-        "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-field.json",
+-[LF]
+-        "--response-data",
+-[LF]
+-        "notes/2026-11-13-strong-q126-m32-nine-control-response-r1.json",
+-[LF]
+-        "--neutral-control-step",
+-[LF]
+-        "vu=-0.0008734078437981",
+-[LF]
+-        "--neutral-control-step",
+-[LF]
+-        "descending_turn_curvature=0.0011795651192600648",
+-[LF]
+-        "--neutral-control-step",
+-[LF]
+-        "initial_speed_frontload=0.064",
+-[LF]
+-        "--neutral-control-step",
+-[LF]
+-        "vd=0.002",
+-[LF]
+-        "--neutral-control-step",
+-[LF]
+-        "descending_sync_curvature=-0.5"[LF]
+-      ],
+-[LF]
+-      "expected_core": [[LF]
+-        0.12607986673518667,
+-[LF]
+-        -0.01081607525214568,
+-[LF]
+-        -0.0007131189296221398[LF]
+-      ],
+-[LF]
+-      "expected_profile": {[LF]
+-        "direction": "outward",
+-[LF]
+-        "cycles": 1,
+-[LF]
+-        "ramp": 0.4,
+-[LF]
+-        "ramp_law": "hermite_boost_neck",
+-[LF]
+-        "delta": 0.180294389305784,
+-[LF]
+-        "vu": 0.3194989079127436,
+-[LF]
+-        "vd": 0.982,
+-[LF]
+-        "start_acceleration": 0.6179514713986892,
+-[LF]
+-        "boost_speed": 0.821344778311526,
+-[LF]
+-        "boost_length": 0.1381191846456539,
+-[LF]
+-        "coast_outward": 0.0,
+-[LF]
+-        "loop_radius": 0.35,
+-[LF]
+-        "loop_ratio": 1.1,
+-[LF]
+-        "loop_speed": 0.985,
+-[LF]
+-        "loop_curvature": 7.5,
+-[LF]
+-        "descending_turn_curvature": 6.643546494080291,
+-[LF]
+-        "descending_sync_curvature": 1.5,
+-[LF]
+-        "terminal_peak_fraction": 0.1,
+-[LF]
+-        "boost_law": "angle",
+-[LF]
+-        "initial_speed_frontload": 0.064[LF]
+-      },
+-[LF]
+-      "report": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-screen.json",
+-[LF]
+-      "field": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-field.json",
+-[LF]
+-      "resource": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-resource.json",
+-[LF]
+-      "log": "m32-q126-r1/gap-release-tail2-size099-warm-r1-combined-log.txt",
+-[LF]
+-      "complete_mean_angular": 1552,
+-[LF]
+-      "complete_physical_steps": {[LF]
+-        "actual_q1": 7.986869978841203e-05,
+-[LF]
+-        "actual_q4": -0.0015595227894595678,
+-[LF]
+-        "actual_c6": -6.808867965026208e-05,
+-[LF]
+-        "vu": -0.0008734078437981,
+-[LF]
+-        "descending_turn_curvature": 0.0011795651192600648,
+-[LF]
+-        "start_acceleration": 0.0,
+-[LF]
+-        "initial_speed_frontload": 0.064,
+-[LF]
+-        "vd": 0.002,
+-[LF]
+-        "descending_sync_curvature": -0.5[LF]
+-      }[LF]
+-    },
+-[LF]
+-    "actual_probe": "m32-q126-r1/gap-release-tail2-size099-chart-probe-r1-chart.json",
+-[LF]
+-    "actual_probe_sha256": "4d3117db7eef5669df0257ba30fc119cd6df3e39b7e498e93a1526def3f31975",
+-[LF]
+-    "exact_geometry_entry_sha256": "2a5ddc83127566cdf88d3709ec328235379b5083b6c069d51927b3defc0eb1a2",
+-[LF]
+-    "complete_physical_command_preserved": true,
+-[LF]
+-    "samples_and_mean_unchanged": true,
+-[LF]
+-    "actual_raw_float_strict_gate_preserved": true,
+-[LF]
+-    "exact_all_adjacent_sample_order_to_be_verified_by_producer": true,
+-[LF]
+-    "no_new_solution_or_continuous_geometry_claimed": true[LF]
+-  }[LF]
++  ][LF]
+ }[LF]

@@ -1,0 +1,66 @@
+--- 2026-11-13-strong-a32-gap-release-size099-actual-r4-launch-plan.json
++++ 2026-11-13-strong-a32-gap-release-size099-actual-r3-launch-plan.json
+@@ -1,7 +1,7 @@
+ {[LF]
+   "schema": "native-actual-same-H-tail-trial-recovery-launch-v1",
+ [LF]
+-  "created_utc": "2026-11-13T20:21:29.404047+00:00",
++  "created_utc": "2026-11-13T19:48:15.039809+00:00",
+ [LF]
+   "cwd": "/workspace/scratch/d1aa462cfc02/strong-work/full-tangent-runtime/topics/visible-flex-larger-amplitude",
+ [LF]
+@@ -54,7 +54,7 @@
+ [LF]
+     "--out-prefix",
+ [LF]
+-    "notes/2026-11-13-strong-a32-gap-release-size099-actual-r4",
++    "notes/2026-11-13-strong-a32-gap-release-size099-actual-r3",
+ [LF]
+     "--radial-batch-size",
+ [LF]
+@@ -86,7 +86,7 @@
+ [LF]
+     "--prefix-cache-directory",
+ [LF]
+-    "/workspace/scratch/d1aa462cfc02/strong-work/a32-gap-release-size099-prefix-cache-r4",
++    "/workspace/scratch/d1aa462cfc02/strong-work/a32-gap-release-size099-prefix-cache-r3",
+ [LF]
+     "--prefix-cache-budget-MiB",
+ [LF]
+@@ -230,7 +230,7 @@
+ [LF]
+   "own_large_job_count_before_launch": 0,
+ [LF]
+-  "disk_free_before_launch": 2135683072,
++  "disk_free_before_launch": 4725006336,
+ [LF]
+   "expected_same_mesh_original_J_and_factor_bytes": 1299537712,
+ [LF]
+@@ -314,27 +314,5 @@
+     "completed_Newton_steps_not_repeated": true,
+ [LF]
+     "whole_BVP_not_accepted": true[LF]
+-  },
+-[LF]
+-  "recovery_after_unknown_session": {[LF]
+-    "observation": {[LF]
+-      "file": "notes/2026-11-13-strong-a32-gap-release-r3-session-loss-observation-r1.json",
+-[LF]
+-      "sha256": "948900ab97e47bf69b5e86ee6b906827725bb91962c45ac91a82225e760b5be9"[LF]
+-    },
+-[LF]
+-    "previous_launch": {[LF]
+-      "file": "notes/2026-11-13-strong-a32-gap-release-size099-actual-r3-launch-plan.json",
+-[LF]
+-      "sha256": "791e7cf011a9749d4b71fd2fc139c68d273a2e8960b2c81f7af6a944707f002e"[LF]
+-    },
+-[LF]
+-    "checkpoint_same_as_original_r3": true,
+-[LF]
+-    "observed_final_J_stages": 449,
+-[LF]
+-    "observed_missing_final_J_stages": 127,
+-[LF]
+-    "unchanged_original_equations_and_all_final_gates": true[LF]
+   }[LF]
+ }[LF]

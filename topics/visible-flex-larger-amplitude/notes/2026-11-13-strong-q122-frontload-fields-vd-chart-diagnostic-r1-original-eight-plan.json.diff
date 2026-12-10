@@ -1,0 +1,353 @@
+--- 2026-11-13-strong-q122-frontload-fields-vd-chart-diagnostic-r1-vd-half-plan.json
++++ 2026-11-13-strong-q122-frontload-fields-vd-chart-diagnostic-r1-original-eight-plan.json
+@@ -1,11 +1,14 @@
+ {[LF]
+-  "scope": "Use a measured valid symmetric vd step without changing any geometry gate.\n
++  "scope": "Append only four real missing-control fields to the frozen q122 M28 plan.\n
+ \n
+ Author: geometry_audit (GPT-6 Astra Pro; AI-assisted),
+  2026-11-13.\n
+-The old +.002 failure and its exact chart diagnosis are retained. Actual\n
+-zero-ODE probes must show both +.001 and -.001 pass the unchanged chart gate.\n
+-All original thirteen fields and both completed lambda fields are reused.\n
++The baseline and twelve completed fields retain their exact original command,
++\n
++source and metadata identities. The new lambda/vd directions consume the real\n
++supplemental columns and explicitly corrected provider anchor. This is a\n
++finite design plan at the old M28 baseline,
++ not a fine32 response or new BVP.\n
+ ",
+ [LF]
+   "prepared_only": true,
+@@ -83,23 +86,7 @@
+ [LF]
+     "/workspace/scratch/d1aa462cfc02/geometry-work/computations/strong_foreground_resource_run.py": "e683fbbeb1eb579d07799acbdd08b2254917e49209566c28a85628eb9cb72bc6",
+ [LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/strong_actual_three_control_bvp.py": "a84c8587c8ed605fdc0627c1183d79ff0afaa26d21f2b78e00c7091fa5ba6da4",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/root_actual_geometry_vd_symmetric_rescale_plan.py": "daa037e563322308213631351ff50e225b16f0a8087e38921c1deecaf734e4c2",
+-[LF]
+-    "m28-q122-r1/geometry-eight-plan.json": "e223a02f55b1ba337646bf53d67fd5041137d6a17d4c739e2c8556ff3afd4fc6",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus002-probe-r1-chart.json": "4ba04bb886892cb14268e7c11be4372f799dba79839023a8d322043079c48ca6",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus002-probe-r1-resource.json": "8efe989e75bf712d283cfd2e49c9d35c0a0b837eadae2d63da5554f67bbcd044",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus001-probe-r1-chart.json": "30a298c1bd6b910ffe3c956de108123000d7d0ba64986519463816a434c17393",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus001-probe-r1-resource.json": "22428b82c602276145e4e81cd33bcae3b0b047755a8b78f6005b501dee99b2cd",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-minus001-probe-r1-chart.json": "cc70f46b0f10df84f5f1d013fa597f37ae83b336f65920cab3edc21a02c3e565",
+-[LF]
+-    "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-minus001-probe-r1-resource.json": "697d5a90898b3986e431c23a57b4bb88b8ac19e2e188345c96d0289107a08aa8"[LF]
++    "/workspace/scratch/d1aa462cfc02/geometry-work/computations/strong_actual_three_control_bvp.py": "a84c8587c8ed605fdc0627c1183d79ff0afaa26d21f2b78e00c7091fa5ba6da4"[LF]
+   },
+ [LF]
+   "baseline_core": [[LF]
+@@ -158,7 +145,7 @@
+     {[LF]
+       "name": "vd",
+ [LF]
+-      "step": 0.001[LF]
++      "step": 0.002[LF]
+     }[LF]
+   ],
+ [LF]
+@@ -2722,7 +2709,7 @@
+ [LF]
+       "direction": "vd",
+ [LF]
+-      "step": 0.001,
++      "step": 0.002,
+ [LF]
+       "command": [[LF]
+         "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+@@ -2731,19 +2718,19 @@
+ [LF]
+         "--out",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-resource.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-resource.json",
+ [LF]
+         "--heartbeat",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-heartbeat.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-heartbeat.json",
+ [LF]
+         "--ownership",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-ownership.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-ownership.json",
+ [LF]
+         "--task-prefix",
+ [LF]
+-        "q122-actual-missing-control-vd-plus-half",
++        "q122-actual-missing-control-vd-plus",
+ [LF]
+         "--",
+ [LF]
+@@ -2825,19 +2812,19 @@
+ [LF]
+         "--neutral-control-step",
+ [LF]
+-        "vd=0.001",
++        "vd=0.002",
+ [LF]
+         "--out-prefix",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1",
+ [LF]
+         "--inspect-warm-output",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-screen.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-screen.json",
+ [LF]
+         "--geometry-array",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-field.json"[LF]
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-field.json"[LF]
+       ],
+ [LF]
+       "expected_core": [[LF]
+@@ -2857,17 +2844,17 @@
+ [LF]
+         "ramp_law": "hermite_boost_neck",
+ [LF]
+-        "delta": 0.17443176586203046,
++        "delta": 0.17413844607140413,
+ [LF]
+         "vu": 0.32202183767271175,
+ [LF]
+-        "vd": 0.981,
++        "vd": 0.982,
+ [LF]
+         "start_acceleration": 0.642,
+ [LF]
+-        "boost_speed": 0.845797302859614,
+-[LF]
+-        "boost_length": 0.12968722277225242,
++        "boost_speed": 0.8458380080187518,
++[LF]
++        "boost_length": 0.13067379071057,
+ [LF]
+         "coast_outward": 0.0,
+ [LF]
+@@ -2888,21 +2875,19 @@
+         "boost_law": "angle"[LF]
+       },
+ [LF]
+-      "report": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-screen.json",
+-[LF]
+-      "field": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-field.json",
+-[LF]
+-      "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-resource.json",
+-[LF]
+-      "log": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-half-r1-log.txt",
++      "report": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-screen.json",
++[LF]
++      "field": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-field.json",
++[LF]
++      "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-resource.json",
++[LF]
++      "log": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-log.txt",
+ [LF]
+       "complete_mean_angular": 1360,
+ [LF]
+       "actual_new_corrected_anchor_source_sha256": "da6726c130503113a9483da2365cea70e59f22f26e09eb19b08ba57632229a77",
+ [LF]
+-      "baseline_is_M28_not_fine_M32": true,
+-[LF]
+-      "same_original_orientation_gate_prechecked": true[LF]
++      "baseline_is_M28_not_fine_M32": true[LF]
+     },
+ [LF]
+     {[LF]
+@@ -2910,7 +2895,7 @@
+ [LF]
+       "direction": "vd",
+ [LF]
+-      "step": -0.001,
++      "step": -0.002,
+ [LF]
+       "command": [[LF]
+         "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+@@ -2919,19 +2904,19 @@
+ [LF]
+         "--out",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-resource.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-resource.json",
+ [LF]
+         "--heartbeat",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-heartbeat.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-heartbeat.json",
+ [LF]
+         "--ownership",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-ownership.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-ownership.json",
+ [LF]
+         "--task-prefix",
+ [LF]
+-        "q122-actual-missing-control-vd-minus-half",
++        "q122-actual-missing-control-vd-minus",
+ [LF]
+         "--",
+ [LF]
+@@ -3013,19 +2998,19 @@
+ [LF]
+         "--neutral-control-step",
+ [LF]
+-        "vd=-0.001",
++        "vd=-0.002",
+ [LF]
+         "--out-prefix",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1",
+ [LF]
+         "--inspect-warm-output",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-screen.json",
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-screen.json",
+ [LF]
+         "--geometry-array",
+ [LF]
+-        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-field.json"[LF]
++        "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-field.json"[LF]
+       ],
+ [LF]
+       "expected_core": [[LF]
+@@ -3045,17 +3030,17 @@
+ [LF]
+         "ramp_law": "hermite_boost_neck",
+ [LF]
+-        "delta": 0.17501840544328306,
++        "delta": 0.1753117252339094,
+ [LF]
+         "vu": 0.32202183767271175,
+ [LF]
+-        "vd": 0.979,
++        "vd": 0.978,
+ [LF]
+         "start_acceleration": 0.642,
+ [LF]
+-        "boost_speed": 0.8457158925413386,
+-[LF]
+-        "boost_length": 0.12771408689561725,
++        "boost_speed": 0.8456751873822008,
++[LF]
++        "boost_length": 0.12672751895729967,
+ [LF]
+         "coast_outward": 0.0,
+ [LF]
+@@ -3076,21 +3061,19 @@
+         "boost_law": "angle"[LF]
+       },
+ [LF]
+-      "report": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-screen.json",
+-[LF]
+-      "field": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-field.json",
+-[LF]
+-      "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-resource.json",
+-[LF]
+-      "log": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-half-r1-log.txt",
++      "report": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-screen.json",
++[LF]
++      "field": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-field.json",
++[LF]
++      "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-resource.json",
++[LF]
++      "log": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-minus-anchor-r1-log.txt",
+ [LF]
+       "complete_mean_angular": 1360,
+ [LF]
+       "actual_new_corrected_anchor_source_sha256": "da6726c130503113a9483da2365cea70e59f22f26e09eb19b08ba57632229a77",
+ [LF]
+-      "baseline_is_M28_not_fine_M32": true,
+-[LF]
+-      "same_original_orientation_gate_prechecked": true[LF]
++      "baseline_is_M28_not_fine_M32": true[LF]
+     }[LF]
+   ],
+ [LF]
+@@ -3706,72 +3689,12 @@
+   },
+ [LF]
+   "new_fields_only": [[LF]
++    "initial_speed_frontload-plus",
++[LF]
++    "initial_speed_frontload-minus",
++[LF]
+     "vd-plus",
+ [LF]
+     "vd-minus"[LF]
+-  ],
+-[LF]
+-  "rescaled_from_plan": "m28-q122-r1/geometry-eight-plan.json",
+-[LF]
+-  "rescaled_from_plan_sha256": "e223a02f55b1ba337646bf53d67fd5041137d6a17d4c739e2c8556ff3afd4fc6",
+-[LF]
+-  "unchanged_completed_fields_retained": 15,
+-[LF]
+-  "explicit_symmetric_vd_rescale": {[LF]
+-    "original_step": 0.002,
+-[LF]
+-    "new_step": 0.001,
+-[LF]
+-    "reason": "Actual +.002 common-grid binary64 displayed coordinate tie; exact binary chart piece has strictly positive derivative.",
+-[LF]
+-    "original_gate_retained": true,
+-[LF]
+-    "failed_report": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-screen.json",
+-[LF]
+-    "failed_report_sha256": "f4a818500b9d40310ec8a664d80c717532b61233b96c4b74904bed9a8b061cac",
+-[LF]
+-    "failed_resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/geometry-vd-plus-anchor-r1-resource.json",
+-[LF]
+-    "failed_resource_sha256": "faf014621fbcab048f00f0d68b9fec0f8995dc051aff1f14fc1f2940795f51af",
+-[LF]
+-    "actual_zero_ODE_chart_probes": [[LF]
+-      {[LF]
+-        "label": "plus002",
+-[LF]
+-        "chart": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus002-probe-r1-chart.json",
+-[LF]
+-        "chart_sha256": "4ba04bb886892cb14268e7c11be4372f799dba79839023a8d322043079c48ca6",
+-[LF]
+-        "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus002-probe-r1-resource.json",
+-[LF]
+-        "resource_sha256": "8efe989e75bf712d283cfd2e49c9d35c0a0b837eadae2d63da5554f67bbcd044"[LF]
+-      },
+-[LF]
+-      {[LF]
+-        "label": "plus001",
+-[LF]
+-        "chart": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus001-probe-r1-chart.json",
+-[LF]
+-        "chart_sha256": "30a298c1bd6b910ffe3c956de108123000d7d0ba64986519463816a434c17393",
+-[LF]
+-        "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-plus001-probe-r1-resource.json",
+-[LF]
+-        "resource_sha256": "22428b82c602276145e4e81cd33bcae3b0b047755a8b78f6005b501dee99b2cd"[LF]
+-      },
+-[LF]
+-      {[LF]
+-        "label": "minus001",
+-[LF]
+-        "chart": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-minus001-probe-r1-chart.json",
+-[LF]
+-        "chart_sha256": "cc70f46b0f10df84f5f1d013fa597f37ae83b336f65920cab3edc21a02c3e565",
+-[LF]
+-        "resource": "/workspace/scratch/d1aa462cfc02/geometry-work/m28-q122-r1/chart-vd-minus001-probe-r1-resource.json",
+-[LF]
+-        "resource_sha256": "697d5a90898b3986e431c23a57b4bb88b8ac19e2e188345c96d0289107a08aa8"[LF]
+-      }[LF]
+-    ],
+-[LF]
+-    "finite_geometry_not_inferred_from_chart_probes": true[LF]
+-  }[LF]
++  ][LF]
+ }[LF]

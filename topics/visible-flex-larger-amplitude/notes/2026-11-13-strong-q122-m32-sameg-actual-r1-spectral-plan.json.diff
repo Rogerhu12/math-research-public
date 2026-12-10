@@ -1,0 +1,51 @@
+--- 2026-11-13-strong-q122-m32-live-preflight-r2-spectral-plan.json
++++ 2026-11-13-strong-q122-m32-sameg-actual-r1-spectral-plan.json
+@@ -63,9 +63,9 @@
+   },
+ [LF]
+   "new_config": {[LF]
+-    "file": "notes/2026-11-13-strong-q122-m32-live-preflight-r2-config.json",
+-[LF]
+-    "sha256": "27fe6724eeeaf06ea082f08a63a5ecec19863d3437b04c34c4fb9118bbc6270a",
++    "file": "notes/2026-11-13-strong-q122-m32-sameg-actual-r1-config.json",
++[LF]
++    "sha256": "6abad8c130950dc7d9087cb885ce15fb772df1f2a2500c3a9a607b64de6994d7",
+ [LF]
+     "changed_fields": [[LF]
+       "initialCheckpoint",
+@@ -633,7 +633,7 @@
+   "node_young_semi_space_MiB": 16,
+ [LF]
+   "new_unsolved_tail_seed": {[LF]
+-    "file": "notes/2026-11-13-strong-q122-m32-live-preflight-r2-spectral-tail-zero-warm.json.gz",
++    "file": "notes/2026-11-13-strong-q122-m32-sameg-actual-r1-spectral-tail-zero-warm.json.gz",
+ [LF]
+     "sha256": "220193bb91d60fe4ee7b3daa22a70190c53a0528a5fce8b96fe13758114f7d1a"[LF]
+   },
+@@ -644,7 +644,7 @@
+ [LF]
+   "old_M_snapshot_not_transferred": true,
+ [LF]
+-  "live_prefix_preflight_only": true,
++  "live_prefix_preflight_only": false,
+ [LF]
+   "source_MJS_modified": false,
+ [LF]
+@@ -671,7 +671,7 @@
+ [LF]
+     "--out-prefix",
+ [LF]
+-    "notes/2026-11-13-strong-q122-m32-live-preflight-r2",
++    "notes/2026-11-13-strong-q122-m32-sameg-actual-r1",
+ [LF]
+     "--modes",
+ [LF]
+@@ -695,7 +695,7 @@
+ [LF]
+     "--tail-config",
+ [LF]
+-    "notes/2026-11-13-strong-q122-m32-live-preflight-r2-config.json",
++    "notes/2026-11-13-strong-q122-m32-sameg-actual-r1-config.json",
+ [LF]
+     "--raw-collocation-restart",
+ [LF]

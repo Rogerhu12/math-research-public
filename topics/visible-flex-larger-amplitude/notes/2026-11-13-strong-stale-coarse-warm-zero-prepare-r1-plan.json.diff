@@ -1,0 +1,124 @@
+--- 2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1-plan.json
++++ 2026-11-13-strong-stale-coarse-warm-zero-prepare-r1-plan.json
+@@ -62,7 +62,7 @@
+ [LF]
+     "--out-prefix",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1",
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1",
+ [LF]
+     "--radial-batch-size",
+ [LF]
+@@ -104,30 +104,6 @@
+ [LF]
+     "/workspace/scratch/d1aa462cfc02/strong-work",
+ [LF]
+-    "--coarse-control",
+-[LF]
+-    "actual_q1=0.004",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "actual_q4=-0.0006487894593375699",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "actual_c6=-3.535687414003874e-05",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "vu=-0.0016495219161700634",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "descending_turn_curvature=-0.18891611239612574",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "start_acceleration=-0.02404852860131084",
+-[LF]
+     "--current-original-accepted",
+ [LF]
+     "notes/2026-11-13-strong-q122-m32-sameg-actual-r1.json.gz",
+@@ -138,7 +114,7 @@
+ [LF]
+     "--coarse-warm-prepare-report",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1.json"[LF]
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1.json"[LF]
+   ],
+ [LF]
+   "owned_command": [[LF]
+@@ -150,19 +126,19 @@
+ [LF]
+     "--out",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1-resource.json",
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1-resource.json",
+ [LF]
+     "--heartbeat",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1-heartbeat.json",
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1-heartbeat.json",
+ [LF]
+     "--ownership",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1-ownership.json",
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1-ownership.json",
+ [LF]
+     "--task-prefix",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1",
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1",
+ [LF]
+     "--",
+ [LF]
+@@ -226,7 +202,7 @@
+ [LF]
+     "--out-prefix",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1",
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1",
+ [LF]
+     "--radial-batch-size",
+ [LF]
+@@ -268,30 +244,6 @@
+ [LF]
+     "/workspace/scratch/d1aa462cfc02/strong-work",
+ [LF]
+-    "--coarse-control",
+-[LF]
+-    "actual_q1=0.004",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "actual_q4=-0.0006487894593375699",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "actual_c6=-3.535687414003874e-05",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "vu=-0.0016495219161700634",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "descending_turn_curvature=-0.18891611239612574",
+-[LF]
+-    "--coarse-control",
+-[LF]
+-    "start_acceleration=-0.02404852860131084",
+-[LF]
+     "--current-original-accepted",
+ [LF]
+     "notes/2026-11-13-strong-q122-m32-sameg-actual-r1.json.gz",
+@@ -302,7 +254,7 @@
+ [LF]
+     "--coarse-warm-prepare-report",
+ [LF]
+-    "notes/2026-11-13-strong-stale-coarse-warm-old-A-prepare-r1.json"[LF]
++    "notes/2026-11-13-strong-stale-coarse-warm-zero-prepare-r1.json"[LF]
+   ],
+ [LF]
+   "source_sha256": "e21809f94b1b702481ff30181fc936c5ea9e43d9436b4fe69586efadef10bbd0",
