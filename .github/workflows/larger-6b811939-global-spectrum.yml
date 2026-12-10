@@ -14,9 +14,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        input: [spectrum, marks]
+        input: [low, high]
     env:
-      ORIGINAL_BUNDLE: 350227ab580312d37aa4e9782de33334ff270406
+      ORIGINAL_BUNDLE: e335f47a4a933f56db37008551bba11256e6428d
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -40,41 +40,41 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Restore the literal sign-changing tube solver
+      - name: Restore the literal spherical ruled-band source
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/fejer-compat"
-          cd "$RUNNER_TEMP/fejer-compat"
-          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > fejer_periodic.py
+          mkdir -p "$RUNNER_TEMP/gqrz-period"
+          cd "$RUNNER_TEMP/gqrz-period"
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > gqr_periodic.py
           python - <<'PY'
           import base64,hashlib,json,pathlib
-          p=pathlib.Path('fejer_periodic.py')
+          p=pathlib.Path('gqr_periodic.py')
           data=p.read_bytes()
           if data.lstrip().startswith(b'{'):
               wrapper=json.loads(data)
               assert wrapper['encoding']=='base64'
               data=base64.b64decode(wrapper['content'])
               p.write_bytes(data)
-          assert len(data)==8865
-          assert hashlib.sha1(b'blob 8865\0'+data).hexdigest()=='350227ab580312d37aa4e9782de33334ff270406'
+          assert len(data)==4518
+          assert hashlib.sha1(b'blob 4518\0'+data).hexdigest()=='e335f47a4a933f56db37008551bba11256e6428d'
           print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
           PY
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
-      - name: Run the signed-curvature full-period compatibility budgets
+      - name: Evaluate both closure integrals and complete periodic moments
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/fejer-compat"
-          export FEJER_MODE="$SCIENCE_INPUT"
+          cd "$RUNNER_TEMP/gqrz-period"
+          export TEST_MODE="$SCIENCE_INPUT"
           export GLOBAL_RETURN="$SCIENCE_INPUT-return.json"
-          python -u fejer_periodic.py
+          python -u gqr_periodic.py
           wc -c "$GLOBAL_RETURN"
           sha256sum "$GLOBAL_RETURN"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: larger-global-spectrum-${{ matrix.input }}-${{ github.run_id }}
-          path: ${{ runner.temp }}/fejer-compat
+          path: ${{ runner.temp }}/gqrz-period
           retention-days: 90
           if-no-files-found: warn
