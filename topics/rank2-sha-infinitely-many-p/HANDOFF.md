@@ -27,3 +27,9 @@
 同一固定144有向旧向量给真ordinary有界边界；primitive row标记、双Euler、Gauss尺度及Artin逆向保留，整个Θ等unit倍原Hsieh ++系列。AH global localization注入与两真实regulator给augmentation DVR中z_Rob=UΘκ的全局类等式；首导和κ底层非零仍待证。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
 
 实际同步：2026-12-10 04:55:15 UTC，Actions run 48475543881 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a2015b7e69f068cca66306b68f1609c23456fa8e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1573补证：All-size native lower bounds and one fixed prime support for the actual tail ideals
+
+同一tail Hankel分子理想J_m(L)的native下界扩至所有m：whole Sha无限时v≥(1+v_pL)m²−O_p(m logm)，有限时为零。真一角seed与反对角分母证明所有m共用有限素支撑P(L)；外素与全部系数places保留。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
+
+实际同步：2026-12-10 04:55:18 UTC，Actions run 48475543881 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e521f62ffa1d3caf2b8ef4b56f1cfa3d29b1fad1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
