@@ -45,17 +45,16 @@ R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d0
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - private root blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public Actions actual read: 8bc8abbc84e6c7864ff0f040e268e756702778f5，2026-12-10 01:37:01 UTC
-- private_read_commit: 336ff24577e2e7477eaa6ec4ebc5c612a667d01b
-- private_pull_observed_utc: 2026-12-10 01:38:55 UTC
+- public Actions actual read: ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，2026-12-10 02:15:44 UTC
+- private_read_commit: 97d3a23c5f0f91bb8b75b01f93020068822fc98f
+- private_pull_observed_utc: 2026-12-10 02:18:46 UTC
 - native_public_read_commit: 0210d587b53605cdbc7ceb047f525c0b01ec4051
 - native_public_pull_observed_utc: 2026-12-10 02:14:07 UTC
 
-Source86 run48449744304/job148822589619双actual，root全7384字符/7386B日志读，三规则同/clean；private下一hour02:38:55；02:14准备Source87提前同步，成功须全读实际job日志。公topic113→113仅本会变，九prefix issues84/85增量读、其余timestamp同；母题exact tree19路径，136commit compare有300cap，global完整审数学增量/六notes及列明H/log/index/档案，root读完整审计。private22→22两会改变，root两新H及全部log additions读，新数学全稿/新H档案未全审；QUEUE13ebb9cc、Route57da5ce4同，新详细私有内容仅local。见notes/source86-actual-sync-and-read-scopes.md及source86-public-mother-increment.md。
-
+Source87 run48454852202/job148840113443双actual，root全7377字符/7379B日志读，三规则同/clean；private下一hour03:18:46。公topic113→113仅本会变，九prefix issues无新条目，84/85最新均本会已读评论；母题exact增量20路径，89commit compare有300cap，global逐件审计正在完成。private22→22两会变，root两新H全文4953/5874字符及全部log additions1669/7409字符读，新数学全稿/新H archives未全审；QUEUE13ebb9cc、Route57da5ce4同。公开仅记私有read metadata。见notes/source87-actual-sync-and-read-scopes.md；Source86完整旧范围保source86两note。
 ## 操作约束
 
-Native88已在持久workspace原clean副本保留旧branch/checkpoints，fresh depth1/blob:none fetch后新branch astra-sha-pair-053b0974-native88-20261210；literal pull01:55:16/c273487e，双规则同/clean。见notes/native-recovery88-and-current-read-points.md。后续正常rebase/push在此新branch继续，不从旧8a重放未推稿。
+Native88在Source87发表前又literal pull0210d587b53605cdbc7ceb047f525c0b01ec4051@02:14:07，双规则同，push ba1646f9后clean。02:22根exec仍502，API继续保存完整小文本；此API读取不记为actual pull。Native88已在持久workspace原clean副本保留旧branch/checkpoints，fresh depth1/blob:none fetch后新branch astra-sha-pair-053b0974-native88-20261210；literal pull01:55:16/c273487e，双规则同/clean。见notes/native-recovery88-and-current-read-points.md。后续正常rebase/push在此新branch继续，不从旧8a重放未推稿。
 
 原生shallow87从新main成功clone/pull；R284三次nFF自动重拉，最后上述01:47:00，随后host key变且RAM副本消失。核remote2201a1a9无R284、H仍R283后才完整API续发，未留可再推的旧分支。workspace/stale8a与旧local-only checkpoints保留；恢复从最新main，不推重复稿。API完整小UTF8、最新base、expected-head/nonforce，API不冒actual pull。
 
