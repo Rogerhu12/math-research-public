@@ -2,48 +2,48 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1663,
-      "source": "notes/2026-12-10-a-single-auxiliary-ray-with-full-original-robert-derivative-coordinates-through-all-levels.md",
-      "result": "results/R1663-the-original-division-quotient-and-robert-system.md",
-      "title": "Full Robert coordinates along one auxiliary ray",
-      "summary": "同一辅助射线在所有深度保持Robert真双坐标的满Kummer像。"
-    },
-    {
       "number": 1664,
-      "source": "notes/2026-12-10-the-full-primitive-divisor-height-of-the-unshifted-cyclic-reading-at-ordinary-auxiliary-primes.md",
+      "source": "notes/2026-12-10-fixed-stride-unit-digits-of-the-unshifted-logarithmic-directions-on-the-original-native-ray.md",
       "result": "results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md",
-      "title": "The full primitive-divisor height at ordinary auxiliary primes",
-      "summary": "未改循环读数的本原分子高度主项全部由定向全裂的普通辅助素数贡献。"
+      "title": "Logarithmic digits on every fixed native stride",
+      "summary": "原切向零时每条固定步长都以有界间隙出现一阶对数，另一情形各位置线性加深。"
     }
   ],
   "entries": [
     {
-      "number": 1665,
-      "source": "notes/2026-12-10-the-actual-first-mixed-vector-is-the-cassels-tate-dual-of-a-prescribed-local-row.md",
-      "result": "results/R1665-the-first-mixed-vector-as-a-cassels-tate-dual.md",
-      "title": "The first mixed vector as a Cassels–Tate dual",
-      "summary": "单导子最长因子的交替配对使最低阶混合向量精确对偶于可指定的新局部行，因而能实现每条直线。"
+      "number": 1669,
+      "source": "notes/2026-12-10-the-exact-order-of-the-heegner-trace-with-one-deep-cyclic-direction-and-several-shallow-directions.md",
+      "result": "results/R1669-the-order-with-one-deep-and-several-shallow-conductors.md",
+      "title": "Exact order with one deep and several shallow conductors",
+      "summary": "不等深度中逐条斜率的真实迹阶与浅层实际混合导数匹配。"
     },
     {
-      "number": 1666,
-      "source": "notes/2026-12-10-the-sum-of-all-single-conductor-lengths-and-a-terminal-derivative-in-one-fixed-coefficient-ring.md",
-      "result": "results/R1666-the-total-auxiliary-length-in-one-coefficient-ring.md",
-      "title": "A single coefficient ring bounds the total auxiliary length",
-      "summary": "在同一环逐素切换横向条件，单导子辅助主部长度之和不超过初始阶的两倍；取等推出末端导数非零。"
+      "number": 1670,
+      "source": "notes/2026-12-10-a-prescribed-primitive-shafarevich-class-as-the-entire-kernel-over-one-dihedral-ring-class-field-of-minimum-degree.md",
+      "result": "results/R1670-a-prescribed-class-as-the-whole-kernel-at-minimum-degree.md",
+      "title": "A prescribed class as the whole kernel over a minimum-degree field",
+      "summary": "三次原始的维四无限情形下，每个原始向量在一个二面体环类域中给出确切限制核与互补范数。"
     },
     {
-      "number": 1667,
-      "source": "notes/2026-12-10-an-exact-content-identity-for-all-the-mixed-derivatives-of-one-initial-heegner-trace.md",
-      "result": "results/R1667-the-exact-common-mixed-order-in-the-initial-lattice.md",
-      "title": "The exact common mixed order in the initial lattice",
-      "summary": "初始迹阶等于辅助主部总长度一半加真实混合导数公共阶；共同阶为偶数，增加恰好原p挠维数个导子可达。"
+      "number": 1671,
+      "source": "notes/2026-12-10-full-kummer-independence-of-the-ordinary-wild-orbit-after-the-forced-theta-translation.md",
+      "result": "results/R1671-full-kummer-independence-of-the-ordinary-wild-orbit.md",
+      "title": "Full Kummer independence of the ordinary wild orbit",
+      "summary": "普通循环原像归一后真野轨给出全部Kummer坐标和当地迹零对数格。"
     },
     {
-      "number": 1668,
-      "source": "notes/2026-12-10-one-nonzero-derivative-stabilizes-the-content-at-all-depths-and-tests-every-initial-conductor.md",
-      "result": "results/R1668-one-nonzero-product-stabilizes-all-depths.md",
-      "title": "One nonzero product stabilizes all depths",
-      "summary": "任意阶数任意一层有一个非零导数即可固定全部更深层的公共阶；单导子总长度等号在所有合格初始素位同步。"
+      "number": 1672,
+      "source": "notes/2026-12-10-prime-auxiliary-moduli-for-the-full-robert-derivative-coordinates-and-simultaneous-study-primes.md",
+      "result": "results/R1672-prime-auxiliary-moduli-for-the-robert-derivative.md",
+      "title": "Prime auxiliary moduli for the full Robert derivative",
+      "summary": "几乎每个单辅助素数同时对一组增长的研究素数给出满射线坐标。"
+    },
+    {
+      "number": 1673,
+      "source": "notes/2026-12-10-the-ring-class-norm-of-the-robert-class-from-a-full-level-rank-zero-return.md",
+      "result": "results/R1673-the-ring-class-norm-of-the-robert-class.md",
+      "title": "The ring class norm of the Robert class",
+      "summary": "满标记换位回到秩零参考，给出真正环类范数的非零性。"
     }
   ]
 }
