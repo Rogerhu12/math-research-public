@@ -8,6 +8,8 @@
 
 ## 最近入口
 
+- [薄负带上实际可行极点的切平移绕数](results/R940-an-open-set-of-admissible-pole-positions-carries-large-positive-mean-translation-winding-after-a-thin-saddle.md)。在未保护高曲率处选光滑曲率纹，全圈十五面积高度门对有界可行原点一致通过；可行极点窗的平均绕数线性增长。
+
 - [正径帽真极点的切平面平移次数至少三](results/R940-the-tangent-plane-translation-loop-at-any-pole-of-a-positive-radial-disk-has-local-degree-at-least-three-without-a-spatial-mirror.md)。无需空间镜，极点可脐，须用同一个极点位置和法向。
 - [保扫圆弧与四标的整负带曲率纹及面积变分](results/R940-oscillations-away-from-one-swept-seat-change-the-coupled-areas-by-unbounded-amounts-on-an-entire-thin-negative-collar.md)。初物源的有限2048频仍未过高度门。
 
