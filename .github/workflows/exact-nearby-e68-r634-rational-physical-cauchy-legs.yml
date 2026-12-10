@@ -1,4 +1,4 @@
-name: Integer comparisons for both physical Cauchy legs
+name: Spatial frame and curvature of the two-turn annulus
 on:
   workflow_dispatch:
   push:
@@ -27,6 +27,7 @@ jobs:
           expected="$GITHUB_SHA"
           git cat-file -e "$expected^{commit}" || git fetch --filter=blob:none --depth=1 origin "$expected"
           git pull --rebase origin main
+          echo "checked $(git rev-parse origin/main)"
           check() {
             if [ "$(git rev-parse "origin/main:$1")" != "$2" ]; then
               git diff "$2" "origin/main:$1"
@@ -36,7 +37,7 @@ jobs:
           check README.md 6ca87415936647a893e6ea85735f96498077e27f
           check topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
           mkdir -p "$RUNNER_TEMP/physics" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/result"
-          git show "$expected:$PHYS/r634_rational_two_physical_cauchy_legs.py" > "$RUNNER_TEMP/physics/r634_rational_two_physical_cauchy_legs.py"
+          git show "$expected:$PHYS/r634_spatial_curvature_tube.py" > "$RUNNER_TEMP/physics/r634_spatial_curvature_tube.py"
       - name: Read the recorded physical slopes, original clock and six-term Gauss bounds
         env:
           API_TOKEN: ${{ github.token }}
@@ -81,10 +82,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Compare both physical legs with integer outward rounding
+      - name: Compare the exactly closed spatial input in Euclidean frames
         run: |
           set -euo pipefail
           python -m pip install --only-binary=:all: numpy==2.3.5
           d="$RUNNER_TEMP/inputs"
-          python "$RUNNER_TEMP/physics/r634_rational_two_physical_cauchy_legs.py" "$d/physical-slopes.npy" "$d/r607-wave-clock.json" "$d/gauss.zip" | tee "$RUNNER_TEMP/result/comparison.json"
+          python "$RUNNER_TEMP/physics/r634_spatial_curvature_tube.py" "$d/physical-slopes.npy" "$d/r607-wave-clock.json" "$d/gauss.zip" | tee "$RUNNER_TEMP/result/comparison.json"
           sha256sum "$RUNNER_TEMP/result/comparison.json"
