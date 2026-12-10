@@ -441,3 +441,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 651 — 原肩区角向乘积对照的顺序修正
 
 [原始数值和来源](notes/batch651_original_angular_subexpression_order_and_controls_4f20805d.json)。仅交换源表达式匹配次序，先验逆序还原与原几何函数同文；1024/2048/4096三组各10个样点，仍按原组64角。未将候选改动放入材料计算。
+
+## Batch 652 — H060固定自由80°两环方向、两手与三个积分源
+
+[原始数值和来源](notes/H6_80.md)。用三份实读JSON和原始SHA执行 node scripts/H060_midring_orientation_and_work_at_80_from_three_sources_4f20805d.mjs；同点跨档对照材料、接触和总力原签，增量余量不当新的余力。
