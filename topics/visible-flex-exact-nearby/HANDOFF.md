@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T04:36:00+00:00。未完成，继续闭题。**
-[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/0bc6f336ef057dd93d0b3e41d879891497062914/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T04:38:00+00:00。未完成，继续闭题。**
+[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/64c0e0ea41f9f83122cb0b102e3dcba39ebe67fc/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
@@ -30,7 +30,7 @@
 
 [原B4全连续逆](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)≤1e8、计8773827；原355/全径Z/两帽mean/16ηκ双gauge全保。新原Gauss quarter源Γq<6.189063e−14、同解全恢复D*<1.870001e−14，unheld<6.712438e−10、held<6.766574e−10；13精确有理gate root核。旧产品逆5.495434e8/held5.499637e8不变。
 [全97段余维四](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)共同核两向≥1e−6，Gram λ>.916324582，s/c36.927315；不转为全空间1e−6。完整实际伴随/原355全部失败与计数保顶部d622交接。
-[四观测与真实源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)保4119元/五泡/七形/真帽/两物理坐标。97余维四Γ<7.082200e−14与quarter源分别使用；y≤1.1613491e−11才足unheld1e−10。旧mixed/共同t、CI48469395732完整两signed六uniform条带/576角点均未改善，历史全保固定前交接。五源先hull再交条带，不能逐控独立状态。新r[V] CI48472104251成功：R=r[Y−QC]四列全半宽<1.964201e−13/2.463161e−13/4.374225e−14/1.057171e−13，20中心<5.609e−24，pulse与形成舍入均含；ν=R+k+Cᵀs且s=t+r[Q]。全部k、两signed/原P6和Z仍要同时合账；不把R小当ν小。旧48470479643全4119后序列化失败0产物，最小修复及重跑保完整收据。
+[四观测与真实源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)保4119元/五泡/七形/真帽/两物理坐标。97余维四Γ<7.082200e−14与quarter源分别使用；y≤1.1613491e−11才足unheld1e−10。旧mixed/共同t、CI48469395732完整两signed六uniform条带/576角点均未改善，历史全保固定前交接。五源先hull再交条带，不能逐控独立状态。新r[V] CI48472104251成功：R=r[Y−QC]四列全半宽<1.964201e−13/2.463161e−13/4.374225e−14/1.057171e−13，20中心<5.609e−24，pulse与形成舍入均含；ν=R+k+Cᵀs且s=t+r[Q]。完整共同后验新reader/WF已发，只读五个已成小ZIP；same-z E(y)保旧价格归一、实quarter whole及D*，全ξ先hull、六变量全顶点。全部k、原P6/Z/两signed保全；不把R小当ν小。旧48470479643全4119后序列化失败0产物，最小修复及重跑保完整收据。
 
 ## 两原材料测试与完整来源
 

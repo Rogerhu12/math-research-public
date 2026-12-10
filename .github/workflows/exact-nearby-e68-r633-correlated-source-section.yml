@@ -1,0 +1,83 @@
+name: Combine the measured four material sources with both signed equations
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r633-correlated-source-section.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_reprice_common_signed_material_errors.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  SOURCE: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_reprice_common_signed_material_errors.py
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  section:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_reprice_common_signed_material_errors.py
+      - name: Pull main and compare the two instructions
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - name: Read the five complete small material archives
+        run: |
+          set -euo pipefail
+          test "$(git hash-object "$SOURCE")" = cb4029488476acc9f2d19900f0f50912b599e98e
+          python -m py_compile "$SOURCE"
+          mkdir -p "$RUNNER_TEMP/input" "$RUNNER_TEMP/result"
+          cd "$RUNNER_TEMP/input"
+          while read -r id name sha; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$name"
+            echo "$sha  $name" | sha256sum -c -
+          done <<'ARCHIVES'
+          16353299408 original.zip 1eb511eeba9c791c88f9549a3c3e793333414629f7b1012a8c51be7704fcb23f
+          16347826891 domain-lower.zip 1cc3feb0d8e179176d758708a0e8279187cd73c44ebd84452385121cbf180f0e
+          16360084835 mixed.zip d2b60d191cffd70c8dff7849450ebe0b1dca8b89edec97b42d42d53fb3f8f663
+          16365352858 equations.zip bf168054cb4a4ccc356d23b0b9c4a1b18f9637739878e34dc6be468ed5300eb5
+          16365753163 four.zip 384ebec599715ddb76620608cc0bb3fa8ca9c86897e7af086e1ea77d277f7a5d
+          ARCHIVES
+          unzip -p equations.zip two-actual-signed-wave-errors.json > equations.json
+          unzip -p four.zip four-original-correlated-source-actions.json > four.json
+          echo '41f4db2b854bc7b7c3ab1d1cdac41190120728a3d1a17b119b349be5ce86d713  equations.json' | sha256sum -c -
+          echo '444d8808b9c63b582c5c0a626b47bb37f0db02b0cb0b5c0a961190c7c9f30cad  four.json' | sha256sum -c -
+      - name: Enclose the joint section for the original complete material source
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/input"
+          r="$RUNNER_TEMP/result"
+          python "$SOURCE" "$d" --equations "$d/equations.json" --correlated "$d/four.json" > "$r/correlated-material-section.json"
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl "$r/"
+          cat "$r/correlated-material-section.json"
+          sha256sum "$r/correlated-material-section.json"
+          cat "$d/four.json"
+          cat "$d/equations.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: correlated-material-section-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          if-no-files-found: error
+          retention-days: 7
