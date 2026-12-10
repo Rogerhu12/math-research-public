@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1751（Uniform integral point norms along the anticyclotomic tower on saturated tame character spaces）**。在极小方向上实际 Heegner 迹是相容点范数，对多条方向张成的饱和格给一致范数包含。[完整证明](results/R1751-uniform-integral-point-norms-along-the-anticyclotomic-tower-on-saturated-tame-character-spaces.md)。
+
 - **R1750（The original divisible corank from the frequency of one nonzero point norm）**。按允许的最大辅助素数计全部循环子域。单一实际点范数非零的比例，在首层和充分深层分别把原挠维数和可除余秩确定到唯一整数。[完整证明](results/R1750-the-original-divisible-corank-from-the-frequency-of-one-nonzero-point-norm.md)。
 
 - **R1749（A two-prime density gap using four ordinary point norms）**。仅以两条实际分裂辅助素数构成的循环域检验点范数，四个不同斜率通过的上密度受原各层维数控制，原群有限时充分深层几乎全过。[完整证明](results/R1749-a-two-prime-density-gap-using-four-ordinary-point-norms.md)。
