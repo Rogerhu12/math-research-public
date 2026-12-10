@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：709f6e7d8e18a4674c1958384e9131c67882fea2。
+最近读过 README 的提交：50f62cca60746430889dfff5524d099e2acc0c56。
 
 ## 近期已证明
+
+- **R2119-short-split-ideal-directions-in-growing-kernels-of-the-original-coefficient-orbits**（已证明）：[完整证明](results/R2119-short-split-ideal-directions-in-growing-kernels-of-the-original-coefficient-orbits.md)。两种分解的正号中心值和负号导数均扩至增长核 6b≤exp(y·log(3y)^{3/2})，y=loglog(3p)。短分裂素方向用低秩格上的 Poisson 核保正，原极点筛可删掉此窗内任意多完整的≥5素幂。
 
 - **R2119-one-untwisted-zero-fiber-for-the-actual-positive-cubic-orbit**（已证明）：[完整证明](results/R2119-one-untwisted-zero-fiber-for-the-actual-positive-cubic-orbit.md)。p≡2 mod 3 正号小 R_J 的任意原实际 K、任意高度统一到仅依 p 的 Y_p:T³=j 上同一 CM 商零纤维。原点次数≤3。非整皆严格为零；仅整且 p+1=3·2^a、[J]=[2p^r] 的指定 r 允许非零二挠。
 
@@ -26,10 +28,8 @@
 
 - **R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison**（已证明）：[完整证明](results/R2119-removing-the-actual-rotation-field-from-the-large-cusp-cm-comparison.md)。任意实际 K、p 在固定 M=Q(√−3) 分裂或惰性，大实尖均迫 x=J^{−ε} 的整个指定 CM 半轨非零；k₂=M 时另得 U^{−ε},V^{−ε}。点域只需 A[6p],E[6]，不含原 p 标记要求。
 
-- **R2119-both-original-integral-cardano-sides-have-positive-rational-rank**（已证明）：[完整证明](results/R2119-both-original-integral-cardano-sides-have-positive-rational-rank.md)。K=k₂=Q(√−3) 的任意原整点、所有充分大异常 p，两侧 A_{b/U} 与 A_{b/V} 的有理秩都正。最后 (2,9) 对由 U/b=3 立方类上的有界导子正号轨完全排除。四个原支撑分别获得独立近线性导子条件。
-
 ## 当前缺口和工作文件
 
-对同一 Y_p 零纤维，分析原 q|R_J 正接触处与唯一 j=0 点对齐时的形式浸入及 CM 值；继续处理负号不同 p 型首项。
+继续削减真正极点筛的剩余因子数；在共同 Y_p 上找能检验 B₀ 切向量或排除非 CM 低次零点的条件。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
