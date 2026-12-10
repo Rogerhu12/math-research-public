@@ -1,0 +1,8 @@
+{
+  "source_commit": "55a1281abef12bcc712a02f313c07cf33bf33de6",
+  "retained_current_manifest": "results/runs/48596092826/extension-1-H060-free80-saved-gradient-against-the-original-4113-and-108-columns/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 10666,
+  "tracked_directory_before_bytes": 198494289,
+  "registry_sha256": "c199e776bda72b87a1255cdf605d5084844cea9633b40de1323ed96debfe3271"
+}
