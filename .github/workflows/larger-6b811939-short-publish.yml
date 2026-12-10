@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 4d15eec36e68786c19333f6a30c8bc93ecf3076c
+      LARGER_EDIT_BLOB: 056feaf0ea12950de24fbe5e9cf06a6f107773ea
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -36,7 +36,7 @@ jobs:
           export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
           export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
           printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
-          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1623-a-spectral-balance-and-a-minimum-travel-length-for-the-short-waist.md; then
+          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1627-the-entire-strong-waist-needs-delayed-curvature-recovery-even-with-a-free-pole.md; then
             git diff d9d25799fa46bdc4802a5dc71c4d99108a16818a origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
             echo PRESENT_AT "$LARGER_PULL_HEAD"
             exit 0
