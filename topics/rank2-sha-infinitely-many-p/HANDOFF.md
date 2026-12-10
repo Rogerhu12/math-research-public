@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：128e307e40a1cc5bffe954f5fef315222d4b2dee
+最近读过的提交：8f66676e0df0f5dc83c625291c13802dd0ad050e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -49,3 +49,7 @@
 ### R1738：The exact central-value valuation on the two-inert-prime pencil
 
 两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
+
+### R1738补证：A common valuation bound for every prime-to-p character of p-power order
+
+惰性研究素数处，所有避开旧坏位及研究素数的 p 幂阶角色有相同下界，保留各地惯性阶不同的分量群。[完整证明](results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md)。
