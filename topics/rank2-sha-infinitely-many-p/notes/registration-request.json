@@ -1,34 +1,49 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [],
-  "entries": [
+  "supplements": [
     {
-      "number": 1735,
-      "source": "notes/2026-12-10-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md",
-      "result": "results/R1735-the-full-lower-field-kummer-line-and-integral-point-norms-between-different-primitive-layers.md",
-      "title": "The full lower-field Kummer line and integral point norms between primitive layers",
-      "summary": "各本原层在整个低层上的 Kummer 线相同，相邻实际范数是它和低层点群的交，亏损的增长至多二。"
-    },
-    {
-      "number": 1736,
-      "source": "notes/2026-12-10-eventual-units-on-every-wild-cylinder-after-the-full-trivial-tame-projection.md",
-      "result": "results/R1736-eventual-units-on-every-wild-cylinder-after-the-full-trivial-tame-projection.md",
-      "title": "Eventual units on every wild cylinder after the full trivial tame projection",
-      "summary": "每个固定的充分大普通素数，完整平凡驯投影后，所有充分深野筒的两行质量及一阶行列式均为单位。"
-    },
-    {
-      "number": 1737,
-      "source": "notes/2026-12-10-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md",
-      "result": "results/R1737-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md",
-      "title": "A test with one tame cyclic direction and a bound on the original exponent",
-      "summary": "用一条驯循环方向逐次检验双导数。独立通过的泛函给出原主部每层维数和整个指数的上界。"
+      "number": 1738,
+      "source": "notes/2026-12-10-a-common-valuation-bound-for-every-prime-to-p-character-of-p-power-order.md",
+      "result": "results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md",
+      "title": "A common valuation bound for every prime-to-p character of p-power order",
+      "summary": "惰性研究素数处，所有避开旧坏位及研究素数的 p 幂阶角色有相同下界，保留各地惯性阶不同的分量群。"
     },
     {
       "number": 1738,
-      "source": "notes/2026-12-10-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md",
+      "source": "notes/2026-12-10-one-split-prime-attaining-the-full-selmer-order-in-both-tame-directions.md",
       "result": "results/R1738-the-exact-central-value-valuation-on-the-two-inert-prime-pencil.md",
-      "title": "The exact central-value valuation on the two-inert-prime pencil",
-      "summary": "两条惯性导子的真实扭曲中心值在任意深度的最小赋值为原挠维数加二，两个 Tamagawa 项各一。"
+      "title": "One split prime attaining the full Selmer order in both tame directions",
+      "summary": "同一分裂素数的两个独立方向可同时取到完整 Selmer 阶，并在任意指定深度读出原二次及更高矩。"
+    }
+  ],
+  "entries": [
+    {
+      "number": 1739,
+      "source": "notes/2026-12-10-the-ordinary-mellin-quotient-is-outside-the-field-of-finite-translations-in-residue-characteristic.md",
+      "result": "results/R1739-the-ordinary-mellin-quotient-is-outside-the-field-of-finite-translations-in-residue-characteristic.md",
+      "title": "The ordinary Mellin quotient is outside the field of finite translations in residue characteristic",
+      "summary": "原普通 Mellin 商模研究素数不在有限平移代数的分式域里，任何非平凡有限滤波后非零筒数仍趋于无穷。"
+    },
+    {
+      "number": 1740,
+      "source": "notes/2026-12-10-an-elliptic-point-is-a-norm-from-every-cyclic-second-layer-exactly-when-its-first-kummer-class-lifts-over-the-base.md",
+      "result": "results/R1740-an-elliptic-point-is-a-norm-from-every-cyclic-second-layer-exactly-when-its-first-kummer-class-lifts-over-the-base.md",
+      "title": "An elliptic point is a norm from every cyclic second layer exactly when its first Kummer class lifts over the base",
+      "summary": "第一层本原点是任一循环第二层的实际范数，恰当其原 Kummer 线能在基域提升一级，并给出相邻限制核。"
+    },
+    {
+      "number": 1741,
+      "source": "notes/2026-12-10-every-original-elementary-divisor-from-one-actual-relative-point-and-all-its-odd-tame-moments.md",
+      "result": "results/R1741-every-original-elementary-divisor-from-one-actual-relative-point-and-all-its-odd-tame-moments.md",
+      "title": "Every original elementary divisor from one actual relative point and all its odd tame moments",
+      "summary": "单个真实相对点在每个奇数驯次数的最小赋值给原循环因子长度的截断部分和，除去整除度后恢复原提升子空间。"
+    },
+    {
+      "number": 1742,
+      "source": "notes/2026-12-10-the-first-cassels-pairing-determines-every-elementary-divisor-of-the-cyclic-point-norm-on-the-first-primitive-line.md",
+      "result": "results/R1742-the-first-cassels-pairing-determines-every-elementary-divisor-of-the-cyclic-point-norm-on-the-first-primitive-line.md",
+      "title": "The first Cassels pairing determines every elementary divisor of the cyclic point norm on the first primitive line",
+      "summary": "原首个 Cassels 配对行相对于分裂提升行的位置完全区别循环第二层的范数亏损零、一、二。"
     }
   ]
 }
