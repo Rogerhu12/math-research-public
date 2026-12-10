@@ -1,24 +1,56 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "1ecb37be67c35073376e2717a1b093ef8319a746",
+  "reviewed_commit": "6ad2322ecd5ddb3a23501eb5b89fc72b519b1f28",
   "supplements": [
     {
       "number": 1574,
-      "source": "notes/2026-12-10-the-exact-primitive-fourier-energy-and-the-old-state-frequencies-of-the-physical-coefficient-144-periods.md",
-      "source_blob": "195ad94844b37457cc526abfa480a6efebb464ac",
+      "source": "notes/2026-12-10-the-native-tame-projection-on-every-wild-cylinder-and-its-exact-limiting-gram-mass.md",
+      "source_blob": "ce026b6d447f45545d0bb1cc74495ff70ac59003",
       "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
-      "title": "Exact primitive Fourier energy and uniform old-state frequencies on the physical shells",
-      "summary": "固定Brandt全空间的Ramanujan球估计给每个norm1旧态频率=均匀质量+O(hp^-h)，实际非零cylinder质量在各层精确有valuation−h。原toric Fourier全tame能量精确减去p^-2前层能量，故每大惯p、每h有某compatible tame分量的所有primitive wild共轭值非零；native tame=1份额仍未分离。"
+      "title": "The full native tame projection on each wild cylinder",
+      "summary": "CV Th2.9在原principal180级与全部tame/μ6标记上给固定p、任意固定coarse wild cylinder的联合旧态独立均匀分布。原native primitive能量极限精确为6(1−p^-2)A/(p+1)，且每coarse cylinder深处有raw行p-unit；起始深度未统一于p，仍不等同中心一阶矩。"
+    },
+    {
+      "number": 1574,
+      "source": "notes/2026-12-10-the-complete-native-shift-correlations-and-their-split-prime-spherical-density.md",
+      "source_blob": "91353bbafcb776c25a3492701fe1e558bb359829",
+      "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
+      "title": "Every native shift correlation and its split-prime spherical density",
+      "summary": "真实native shift由主torus元转成away-p Hecke矩阵系数，精确C_p(k)=A/m·conjϑ(b)^±k∏Φ_ℓ(|k|e_ℓ)。频率极限密度与Haar的误差O_ε(p^-1+ε)，固定长度方差保全cross项；极限固定p和长度，不据此替换随深度增长的p进中心矩。"
+    },
+    {
+      "number": 1572,
+      "source": "notes/2026-12-10-the-adjoint-beilinson-flach-prime-unit-in-the-anticyclotomic-tower-of-the-coefficient-225-curve.md",
+      "source_blob": "b3a01e9c7e7d1ac0a45e0d6c42dce6e953560f34",
+      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
+      "title": "The actual adjoint Beilinson–Flach prime unit and its anticyclotomic lift",
+      "summary": "RR ThB/Prop5.1将split3-cycle真实adjoint derived BF锁在χK·Kum(π/π̄)非零线上。Chevalley与相对cyclotomic Artin给两ramified素理想差的统一p^s主化及norm-compatible anti p-unit lift；真一步cup目标为opposite严格Selmer的对偶，非零cyclotomic二步Yoneda在原H1上的H3目标为零，不能代替该一步值。"
+    },
+    {
+      "number": 1575,
+      "source": "notes/2026-12-10-smith-invariants-and-a-sharp-lower-limit-from-the-first-cyclotomic-layer-of-the-original-hankel-ratio.md",
+      "source_blob": "c3077adbf2d4a295f1527b1afbd18c4ba8a52874",
+      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
+      "title": "Smith convexity and the sharp first-layer lower limit",
+      "summary": "无限原analytic格的各阶minimum由同一有限矩形实现，Smith凸性把极点清除的D²损耗改为D。若原bounded Amice第一层非零，双primitive的真实Newton反对角子列给liminf e_m/m²≤τ，native下等号；此处各p子列仍不得直接相加。"
+    },
+    {
+      "number": 1575,
+      "source": "notes/2026-12-10-the-residue-disks-of-a-twice-integrated-physical-measure-and-the-two-local-hankel-bounds.md",
+      "source_blob": "63490fab37972c510d684b3190c60a3afcaec662",
+      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
+      "title": "The full residue-disk algebra and the two local Hankel bounds",
+      "summary": "h为原measure首个有disk质量或一阶矩非零的层，d=p^(h−1),b=v_p(d!)。用d个真disk的完整有限自由代数和原整格行列操作得任意stride liminf e_m/m²≤dτ+b；native连同ordinary inner尾得下界τ+b/d。单盘精确τ+h−1仅作校准，未把restriction子列误传全原理想。"
     }
   ],
   "entries": [
     {
-      "number": 1575,
-      "source": "notes/2026-12-10-averaging-the-stride-of-the-original-hankel-numerator-ideal-over-ordinary-primes.md",
-      "source_blob": "daf6a462ab1b0ce99bbb33bbb960710a74f351b0",
-      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
-      "title": "The asymptotic capacity of the original Hankel numerator ideals",
-      "summary": "同一个原J_m(L)定义有限二次系数C(L)。若几乎全部ordinary研究素坏，则固定90|k的区间平均≥[τ(k)−τ(k/3^v3k)/2]logX/[F:Q]，取整成本O(1)；保3|d的Fan–Pollack真实构造还迫limsup log(1+C(L))loglogL/logL≥0.6736log2。严格较小的统一上界即足∞，当前逐L上界尚未达到。"
+      "number": 1576,
+      "source": "notes/2026-12-10-one-fixed-torus-spectrum-at-every-inert-prime-and-its-original-central-euler-product.md",
+      "source_blob": "274929e7aa1ef0ce78e3c2db2dc4d1571fa79116",
+      "result": "results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md",
+      "title": "The fixed torus spectrum and the original central Euler product",
+      "summary": "任意固定有限split素方向上的原primitive频谱，对所有保留惯p有同一product spherical极限，不需非Wieferich。outer factor径向收缩的真Euler乘积在收敛区等于ζ^(30)(2+4u)L(E225,1+u)L(E22500,1+u)/(L(χK,1+2u)L(Adπ144,1+2u))；续拓中心阶保留原复杂rank2，尚无与原p进切线的比较。"
     }
   ]
 }
