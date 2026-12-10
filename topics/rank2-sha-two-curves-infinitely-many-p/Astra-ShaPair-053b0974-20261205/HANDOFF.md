@@ -4,7 +4,7 @@
 
 [至R351完整交接](https://github.com/Rogerhu12/math-research-public/blob/65bad285d6c29fe51944ec028651d3e60e2f3cc5/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/HANDOFF.md)保留此前各次读点、原三停会、来源核查、全部issue与先权。详见[结果索引](results.md)、[缺口](open.md)、[回执](notes/publication-receipts-r296-onward.md)。不重复登记。两目标均开。
 
-R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A_n 的 e₃<n 与整主部有限等价，Fitt₁ 全半径、Stark 单辅助素数、双D₄整下降、有限高权与短整数。R344–346、349：角点整群长控全部中心权与反圆层的秩和；两曲共用真临界序列；中心权按根数精确匹配 Kummer 原线和互补线，负列同时秩零、L 非零。R347：忠实四 BF 线，另核 Castella 接受版 (T) 的二进约束。R348、350、351：分裂p共用两权一族，固定5、单动q及整单位；真整三重张量只余原通常群，先得每区间 O(loglog X) 例外。R344–354 均推并远端逐篇核同，已补 #85 评论 7584194625。
+R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A_n 的 e₃<n 与整主部有限等价，Fitt₁ 全半径、Stark 单辅助素数、双D₄整下降、有限高权与短整数。R344–346、349：角点整群长控全部中心权与反圆层的秩和；两曲共用真临界序列；中心权按根数精确匹配 Kummer 原线和互补线，负列同时秩零、L 非零。R347：忠实四 BF 线，另核 Castella 接受版 (T) 的二进约束。R348、350、351：分裂p共用两权一族，固定5、单动q及整单位；真整三重张量只余原通常群，先得每区间 O(loglog X) 例外。R344–354 均推并远端逐篇核同，已补 #85 评论 7584194625。R355 评论 7584271787。R356 起 git 已推、核对应跟踪树，API 403 额度恢复后补 #85。
 
 ## R352：全部大分裂 p 的整余项消去，无例外
 
@@ -41,6 +41,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 ## R360：两类素数全群的精确稳定公式与高度偏移
 
 [全证](results/R57-three-hundred-sixtieth-supplement-exact-stabilization-of-all-finite-middle-groups-and-the-height-offset.md)：固定大 p，M=m+v_p(j)。若 Ш 主部有限且指数 p^e，高度赋值 ν，则 M>e+ν 时 B_{j,m}=Ш[p∞]⊕(Z/p^{M+ν})²；若无限，除 p^{2M} 后至少按 p^{2M} 增长。
+
+## R361：真反圆线上两个带符号模的全部高一初等因子
+
+[全证](results/R57-three-hundred-sixty-first-supplement-the-odd-and-even-strict-factors-of-both-signed-modules-on-the-actual-rubin-line.md)：每个高一素理想（含 p），严格指数 dᵢ 降序，X₋ 双写奇下标，X₊ 的挠部双写偶下标。两侧特征理想均平方；原点总是至少两个单因子。
 
 ## 文献与同步
 

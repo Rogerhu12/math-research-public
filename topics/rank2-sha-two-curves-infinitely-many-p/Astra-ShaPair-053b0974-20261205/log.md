@@ -400,3 +400,6 @@ A single explicit shared pair covers relative density 87/88 among split primes; 
 
 ### R360 — 两类素数全群的精确稳定公式与高度偏移
 For both prime types and every unit multiplier, the entire actual finite middle group on the finite branch eventually consists of the true finite primary and a hyperbolic pair of length M plus the height valuation. Otherwise its normalized order grows exponentially.
+
+### R361 — 真反圆线上两个带符号模的全部高一初等因子
+At each height-one prime including (p), the minus module repeats the odd-indexed strict exponents twice, and the torsion of the plus module does the same with the even-indexed ones.

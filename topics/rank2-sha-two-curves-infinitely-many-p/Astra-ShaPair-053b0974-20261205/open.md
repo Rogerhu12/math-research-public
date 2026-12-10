@@ -109,3 +109,6 @@ A simple elementary divisor is forced but extra ones are not excluded. Need leng
 
 ### R360: 两类素数全群的精确稳定公式与高度偏移
 Need an independent cross-prime upper bound; the formula itself gives no supply of primes on the finite branch. [R360](results/R57-three-hundred-sixtieth-supplement-exact-stabilization-of-all-finite-middle-groups-and-the-height-offset.md).
+
+### R361: 真反圆线上两个带符号模的全部高一初等因子
+The resulting square ideals still allow the original strict fiber to have additional directions. [R361](results/R57-three-hundred-sixty-first-supplement-the-odd-and-even-strict-factors-of-both-signed-modules-on-the-actual-rubin-line.md).
