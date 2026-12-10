@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1763（The Frobenius trace polynomials and the first Witt coefficient of the ordinary division kernel）**。真实除法多项式内点由固定 Frobenius 迹多项式给出，端点保留有限相位，并确定首个 Witt 位。[完整证明](results/R1763-the-trace-polynomials-and-the-first-witt-coefficient-of-the-ordinary-division-kernel.md)。
+
 - **R1762（The original ordinary tangent digit from one residue-field division polynomial）**。以留数域的一个除法多项式计算完整普通首位，给出精确保留相位和升位项的分部求和。[完整证明](results/R1762-the-original-ordinary-tangent-digit-from-one-residue-field-division-polynomial.md)。
 
 - **R1761（The cyclotomic filtration of the minimum orbit index and every cyclic capitulation factor）**。无维数限制给出所有浅层最小轨道指数的截断部分和公式和达到最大限制核的每个循环因子。[完整证明](results/R1761-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md)。
