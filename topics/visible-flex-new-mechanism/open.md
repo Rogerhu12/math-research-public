@@ -10,7 +10,7 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
-[完整角均值的C²极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)已证，只待实际2e7b字面Cartesian二喷的c*=Xxx·Xyy−|Xxy|²包围；三层O(r⁵)正材图不改该系数。其余全径Q正性、精确高度积分、整个有号经线法管和同g闭族继续独立付价。
+[完整角均值的C²极点判据](results/R940-the-full-angular-mean-of-a-C2-disk-has-an-explicit-second-jet-polar-height-test-and-a-C2-revolution-completion.md)及48476015896已严证实际2e7b字面二喷c*∈(429.0910074746403,429.0910074746405)>0；同三层O(r⁵)正材图的均值极点C²已付。其余全径Q正性、精确高度积分、整个有号经线法管和同g闭族继续独立付价。
 
 **当前根的真实输入**：[紧凑0.076新末](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)为48469747454的 **0a95a0a7**（K24/N260、β=.1095201883081），独闭Gram5.77354e−7；全49模态corrector仍7.90070e−5，宏弦仅.0404042。新完整稀疏QR从这份字面末场继续，处理原LSMR线残.999922；不重其两已收步及随后.077八失败步。完整固定g族、冻结精化和宏量仍须另付，低采样Gram不能替代。
 

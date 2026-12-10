@@ -212,3 +212,77 @@ the pole, the exact full meridian integration, continuous diameter and
 normal-pair bounds, the rest of the closed initial surface, and the
 same fixed metric for the entire motion remain separate obligations.
 
+
+## The literal 2e7b cap now passes the directed polar test
+
+Native run **48476015896**, job **148911661441**, was completed from
+trigger **7dfcacd1b7902e92951e012403926934b61c9619** and source
+**bd12cb09ab17e0b19d0ecf81e2bf0dd19cc8bc50**:
+[the actual coefficient evaluator](../scripts/r940_enclose_the_actual_chiral_polar_second_jet_and_its_full_mean_height_coefficient.py)
+with [its fixed configuration](../computations/20261210-actual-chiral-polar-second-jet-and-mean-height-coefficient.json).
+Artifact **16367749999** is 5304 bytes and has ZIP SHA256
+**191ec5cbe4e541e143fb66af82873d59d7f846a75f49b2e5b60395b11df82fbc**.
+The source run took 5.11081805 seconds; its enclosing runner receipt is
+5.633202126 seconds. This was a new polar calculation, without another
+optimization step or reconstruction of an old nonlinear history.
+
+The immutable members are the actual 6047883f angular primitive, the
+63ec1ad3 original short cap, the **2e7b42d1** physical endpoint, and the
+**82e97f10** three-map chain. The latter three material maps have the
+already certified identity Cartesian two-jet at the pole.
+
+The calculation does not fit a limiting coefficient from nearby samples.
+For every literal paired, trace and physical spline bank it reads only
+the constant, first and second angular harmonics. Every stored binary
+coefficient and the actual binary spline knots is converted exactly to
+a rational before 192-bit Arb arithmetic. The outer spectral replacement
+is identically the original position for \(y\ge .985\); the installed
+waist correction is identically zero there. The remaining higher
+angular terms vanish to at least third Cartesian order. Thus these
+low-order coefficients are the actual Cartesian two-jet.
+
+With \(A(u)=A_x\cos u+A_y\sin u\), the horizontal first-derivative
+matrix is approximately
+\[
+ [A_x\ A_y]_h =
+ \begin{pmatrix}
+ 7.163589681596139& .872325343376797\\
+ -.856939509323813&7.006893013724722
+ \end{pmatrix}.
+\]
+All Hessian vectors are vertical. Their zeroth, cosine and sine
+coefficients \(B_0,B_c,B_s\), in the convention of the theorem, are
+approximately
+\[
+ (-24.481736361741019,\;-12.890708160590837,\;-2.023376121641451).
+\]
+The directed output, with endpoints widened for readability, proves
+\[
+\begin{aligned}
+ 50.95443182969628&<a_0<50.95443182969630,\\
+ 2595.0910873409626&<\det g(0)<2595.0910873409628,\\
+ 429.0910074746403&<c_*<429.0910074746405,\\
+ .16534718552569&<K_{\rm actual}(0)<.16534718552570,\\
+ .4065301340436&<|\kappa_{\rm mean}(0)|<.4065301340438,\\
+ .1162676183364&<.286|\kappa_{\rm mean}(0)|<.1162676183366.
+\end{aligned}
+\]
+
+The actual position interface was also evaluated directly at the pole
+at five angles. Its first-jet and second-jet differences from the
+coefficient formulas were respectively \(1.777\cdot10^{-15}\) and
+\(5.330\cdot10^{-15}\), and the pole position spread was zero. These
+floating-point checks confirm the interface labels; the directed
+inequalities come from the literal coefficients, not these checks.
+Independent nearby values of \(Q/t^2\) at
+\(t=2^{-5},2^{-7},2^{-9},2^{-11}\) were
+\(430.3510504,429.2041363,429.0982216,429.0914589\).
+They remain finite consistency diagnostics.
+
+The theorem therefore proves that the complete mean metric of this
+specific physical cap, including the three accepted material maps,
+has a genuine C² rotational pole. It also proves C² poles for the
+declared fixed height multipliers \(h\), with the stated changed
+curvature. It does not by itself locate a uniform positive-height
+neighborhood, close the rest of the reference meridian, supply a whole
+normal tube or produce the fixed-metric closed movie.
