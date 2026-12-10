@@ -1,0 +1,8 @@
+{
+  "source_commit": "58391fbb76de56a226eb2386c00a57847873494e",
+  "retained_current_manifest": "results/runs/48591541087/extension-1-H150-short-axis-tangency-check-the-natural-support-against-material-jets/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1741,
+  "tracked_directory_before_bytes": 198240850,
+  "registry_sha256": "d72cb80ddf7d6b2764d4afcec78c59e22cef01d701d944e5059c91444064996d"
+}
