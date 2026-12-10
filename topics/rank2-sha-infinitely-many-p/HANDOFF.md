@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4db883cc20b232724debec5a3d9b722b0dd5b985
+最近读过的提交：2966c70a07dbfe343160c5e6c511830ed41a165b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -116,3 +116,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1603补证：A transcendental logarithmic component of the original tangent
 
 在至少常数倍X/log²X个分裂素数上，对数项与1、log(1+p)在代数数上线性独立；无穷修正仍待控制。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
+
+### R1600补证：Fixed clean conjugates and angular differentials in each progression
+
+固定微分在每条相容等差数列上有无穷非零角；正密度惯性类上可指定有限多个固定非原角的整群为零。[完整证明](results/R1600-the-integral-orders-at-all-inert-companion-places.md)。
