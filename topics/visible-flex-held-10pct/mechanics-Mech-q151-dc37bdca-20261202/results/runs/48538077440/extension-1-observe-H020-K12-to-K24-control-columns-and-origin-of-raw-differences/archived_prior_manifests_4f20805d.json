@@ -1,0 +1,8 @@
+{
+  "source_commit": "b03c272df91a54217f8a89c094a3bf6dfbd3d1b7",
+  "retained_current_manifest": "results/runs/48538077440/extension-1-observe-H020-K12-to-K24-control-columns-and-origin-of-raw-differences/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 18186,
+  "tracked_directory_before_bytes": 199581137,
+  "registry_sha256": "6ef7696d9e96b4ccf45c03409add53f2cc583bc21b9aede0b48bf395f9b744ca"
+}
