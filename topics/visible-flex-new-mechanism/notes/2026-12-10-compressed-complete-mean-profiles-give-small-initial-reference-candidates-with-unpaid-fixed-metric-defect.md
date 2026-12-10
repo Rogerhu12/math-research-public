@@ -68,10 +68,10 @@ g_a=(R_t^2+c_a^2Q+F^2/G)\,dt^2+2F\,dt\,du+G\,du^2.
 
 ## 复现与全部成员
 
-源 \`fb2108c7c5f9f3afa9e05a349215712cddef1977\`：
+源 `fb2108c7c5f9f3afa9e05a349215712cddef1977`：
 [scripts/r940_price_complete_C2_initial_reference_profiles_from_the_actual_second_jet.py](../scripts/r940_price_complete_C2_initial_reference_profiles_from_the_actual_second_jet.py)；
-配置 \`8bba5174ceba37f243cda131d30e3041e400fd0c\`。触发
-\`282dbdeafbfe1e4a0e316a4974a615d492ec73d6\`；
+配置 `8bba5174ceba37f243cda131d30e3041e400fd0c`。触发
+`282dbdeafbfe1e4a0e316a4974a615d492ec73d6`；
 [完整原生回件](https://github.com/Rogerhu12/math-research-public/actions/runs/48471902258)，工件 **16374910549**，ZIP SHA-256
 **04f9758f02b188e9cdc1b2d34b1b9a8e60a37722d84689a3b17d0994a44b9216**，1705850 B。
 
