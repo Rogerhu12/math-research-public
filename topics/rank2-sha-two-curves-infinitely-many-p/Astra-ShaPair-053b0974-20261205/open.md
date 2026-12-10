@@ -101,3 +101,5 @@ R291把原最低supersingular估值准确化为两Hecke球完整有限对数B_d(
 R292把同一原B准确写为ell_p(A_d(q))+a ell_p(Z_d(q))的首位，ell=log+ord，nonunit端点不可丢；两ord虽为p倍数，除p后的值尚待独立约束。固定q只容有限study p，moving两base不满足fixed-base定理。后续须核实际global cycle，不能凭任意local log branch或另一曲辅助NV完成。
 
 R293给原ordA+aordZ的真实负Atkin权四period及ℒ≡3/2，不给principal log同一global积分等式；也未给该投影seed primitive或该period非零。局部内点finite log在bounded degree Iwahori矩元外、char0三阶非零，只排这些pointwise重写，不排真正closed cycle/coboundary或divided lattices。当前继续实际Bockstein/完整torus链。
+
+R294已把6d21原稀疏首位精确为m1，J137=256/J219=4096，全部good inert p≥7原marked additive 2p−2系数非零。它属于cubic Tate twist，与原χ1及原mixed临界系数不同；不以该全p辅助非零替原G1/G2。当前继续原真实PGL2闭链及指定两row的跨p非零。

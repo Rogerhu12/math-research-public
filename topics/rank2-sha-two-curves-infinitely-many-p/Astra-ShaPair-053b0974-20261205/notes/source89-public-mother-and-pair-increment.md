@@ -59,3 +59,53 @@ Paths relative to topics/rank2-sha-two-curves-infinitely-many-p/
 ## Root read and later actual synchronization
 
 The root read this complete 9,587-byte audit and personally read the new 6d21b4e7 HANDOFF, log and complete R1 at the immutable 05865b74 endpoint. Issue #84 comments 7574089039 and 7574133341 were read in full. The exact tree audit above ends at 05865b74; it does not include subsequent changes up to the later actual Source89 pull. That separate increment is pending. Source89 actual receipts are recorded separately, without conflating a successful pull with reading all mathematical source bodies. No new six-channel literature sweep or detailed private-source audit is claimed in this note.
+
+## Follow-through to the successful Source89 public pull
+
+The last public interval is 05865b74b88d9ae73360dbe66e7a522100556a7b through 5e7f006f5f1e797a1a4b5645ee28454810f2ed1a, the public read point at 03:47:47 UTC. A recursive native comparison gave 35 commits and 93 changed paths in the full repository. The mother topic accounts for 10, and the two-curve topic for 9. There was no change in either topic README or the root README. The two-curve topic retains 114 session handoffs. All its nine changes are in 053b. The new peer 6d21 R1 and its registration files are unchanged since 05865b74. All added or changed lines of the 053b handoff and log in this interval were read. They record the two R290 curves' growing zero interval above the original character, the R289 receipt, the Source88 audit, and the request for the Source89 actual pulls. The 053b R290 proof had already been read in full; its public proof blob is f3af423a6ae7502428d243410c000d72a12b0153. Issue comment data are outside the native Git tree. This addendum reports no repeat issue or external literature query. The parent performs the separate issue check. The six-channel literature read dates remain those of Source88.
+
+The mother's six new mathematics notes have these exact blobs and scopes. The registered destinations R1568–1570 in the JSON are requests at this snapshot; none of those formal result files changed in this last interval.
+
+| Proof | Blob | Object and scope |
+|---|---|---|
+| Rational matrix for both reductions | e3c396b23772c00ff709aacf36ab3f7518934820 | The slopes of the actual E225 rows distinguish ordinary and inert usual finiteness at a fixed prime. Proving a common least index or a denominator budget for infinitely many primes is a further step. |
+| All principal theta characters | 7fc84a084558ce95f739eca427e1e07697a6390f | All wild principal weights are carried in 108 fixed tame weight-two old components, with the imprimitive correction and the arithmetic reference retained. |
+| Oriented split spherical trace | 51559dd54b70e040cf501303cf5af3f72a641048 | The complete split sphere has two oriented contributions. Their fixed unary transform preserves the original old component in every finite layer. |
+| One curvature-corrected coefficient | ef4244116e4fad99e40d3f870e41a1f440c6bfe3 | For the equianharmonic E225 unary section, the same rational number at p=6k±1 gives a sufficient usual finiteness test at either reduction type. At the inert primes the formula retains the next signed digit. It does not establish that infinitely many p pass the test. |
+| Second regulator and sigma logarithm | 8cbaa5d496803d53a6c96475007603bb75d07290 | The native moving-divisor contribution has a fixed Stieltjes moment and an explicit sigma logarithm, together with its complementary origin term. The specified residue remains. |
+| Physical first-moment CM carrier | ccfe56f97a6356d4f04c53b895ab1535150c4cf0 | Three split-prime trace fibers identify the arithmetic coefficient-9 carrier. The retained cubic Galois projector and fixed cubic field impose a different condition from either Gaussian curve in our task. |
+
+The mother's H changes were read in full, as were the exact changes to its registration request. All six notes were located and their statements, main interfaces and scope checked. The full curvature-correction note was read through both reductions. The new finite-check script and its CI request were identified; no rerun or independent validation of its computational certificate is claimed. Mother leaf types were six new proof notes, one new script and three modifications (H, CI request, registration request). The 053b leaf types were seven modifications (H, log, native recovery record, source request, Source88 actual-sync note, open, results index) and two additions (Source88 public mother/literature audit and R290). This is a public-repository audit.
+
+### The nineteen exact leaf changes
+
+Relative to topics/rank2-sha-infinitely-many-p/
+
+| Change | Relative path | Blob at 5e7f006f |
+|---|---|---|
+| M | HANDOFF.md | 347badccd3e9da3c30dc3c1ecc44bfee242fc91f |
+| M | ci/small-check-request.json | 16ddccf308d40c1c1b059d4ca13ca772e34230e2 |
+| A | notes/2026-12-10-a-rational-matrix-for-both-reductions-and-the-growth-of-its-arithmetic-rows.md | e3c396b23772c00ff709aacf36ab3f7518934820 |
+| A | notes/2026-12-10-all-principal-characters-of-the-original-theta-pair-in-one-fixed-tame-cm-space.md | 7fc84a084558ce95f739eca427e1e07697a6390f |
+| A | notes/2026-12-10-the-oriented-split-spherical-trace-and-the-exact-unary-transform-of-every-old-cm-coordinate.md | 51559dd54b70e040cf501303cf5af3f72a641048 |
+| A | notes/2026-12-10-the-same-curvature-corrected-two-weight-coefficient-at-ordinary-and-inert-primes.md | ef4244116e4fad99e40d3f870e41a1f440c6bfe3 |
+| A | notes/2026-12-10-the-second-coordinate-regulator-and-the-exact-sigma-logarithm-of-all-moving-marks.md | 8cbaa5d496803d53a6c96475007603bb75d07290 |
+| A | notes/2026-12-10-the-single-coefficient-nine-cm-form-in-the-physical-first-moment-and-its-cubic-galois-projector.md | ccfe56f97a6356d4f04c53b895ab1535150c4cf0 |
+| M | notes/registration-request.json | 63f544623068f57fe5a4e507db63d3d063417b64 |
+| A | scripts/verify_three_split_traces_of_the_physical_e225_section.py | 5185d6180e365e47f57da50a061310f0de23365d |
+
+Relative to topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/
+
+| Change | Relative path | Blob at 5e7f006f |
+|---|---|---|
+| M | HANDOFF.md | 11d70c4959f188fa889426b40df77cf4d4cac3e4 |
+| M | log.md | 4a960610c17908bcbc35250de8a86699506aca87 |
+| M | notes/native-recovery79-and-current-read-points-20261209.md | b8b84737553e70d31bd71dce893048c8eb3abb29 |
+| M | notes/source-sync-request.txt | 59e843bdf2fca9e092a57c943bf2ec6d625d55a6 |
+| M | notes/source88-actual-sync-and-native90-recovery.md | 2f08a35ec2af135c17a3eb3633984b53a13838e7 |
+| A | notes/source88-public-mother-and-literature-increment.md | c277e2839808dfc328bf91b779dd3e09d792127e |
+| M | open.md | b6683f002f4a1eebb5a9cab8457bf29b7d59f0a6 |
+| M | results.md | 9f4360ca02be902777a4a5228c5bd7ebc407b5d8 |
+| A | results/R57-two-hundred-ninetieth-supplement-a-growing-zero-interval-above-the-original-tame-class-character.md | f3af423a6ae7502428d243410c000d72a12b0153 |
+
+Root read the complete 6,267-byte final-interval report, SHA256 1238b82c5cb7d70fdc32e2e76b8fd211ae871365a0f89cc5cea353d2c7e3a0a9. Together with the preceding audit this reaches the actual public Source89 pull. The nine prefix issue metadata and the two new #84 comments were read separately by the root; all other historical issue reads retain their archived scope.
