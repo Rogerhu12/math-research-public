@@ -1,4 +1,4 @@
-name: Follow the physical birth of two finite folds with oblique rulings
+name: Follow two actual growing flat sectors with oblique rulings and cylindrical bends
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -38,12 +38,32 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Read the completed prior hardware artifact without rerunning any original word
+      - name: Download original completed 180-row hardware artifact
         uses: actions/download-artifact@v4
         with:
           repository: ${{ github.repository }}
           run-id: 48617647947
           github-token: ${{ github.token }}
+          name: sp-full-r1594-glancing-cap-hardware
+          path: ${{ runner.temp }}/earlier-hardware
+      - name: Recover original scalar rows and evaluate the new 132 physical shapes
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/growing_oblique_cone_folds.py" > growing_oblique_cone_folds.py
+          test "$(git hash-object growing_oblique_cone_folds.py)" = 51a64957bfc12913e1f4096455c385b7f0fa81a7
+          test "$(wc -c < growing_oblique_cone_folds.py)" -eq 6852
+          python -m py_compile growing_oblique_cone_folds.py
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python growing_oblique_cone_folds.py
+      - name: Upload full scientific results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
           name: sp-actual-growing-oblique-folds
           path: ${{ runner.temp }}/growing_glancing_native
           if-no-files-found: error
