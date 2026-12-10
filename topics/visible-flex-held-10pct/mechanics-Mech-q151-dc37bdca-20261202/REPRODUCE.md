@@ -1,5 +1,25 @@
 # q151 工程计算复现
 
+## 第 11 节的数值复核
+
+在本工程目录运行下列命令。需要 Python 3.10 以上标准库和 Node.js（已用 24 验算）。只读已发表的小表及几何参数，不需要运行优化器或恢复所有历史中间量。
+
+```sh
+python -B scripts/section11_readout_4f20805d.py
+```
+
+依次读出四厚双切横移、另加腕支撑的 16 组载荷、四个非零角折点、六条 0° 压缩路径与六件方位往返、零幅相对 B 的节能。程序还调用各原脚本校验表值。结果相同表示这些测量可以复现。2% 判据按原比较项分别报告，见[第 11 节](REPORT.md#11-瓣幅路径与厚度依赖)及[分项表](notes/global_4f20805d/GAPS.md)。
+
+若还要逐场核对 750 个减幅控制的两套积分，按[固定场附注](notes/fixed_C_same_field_checks_4f20805d.md)末尾的 `git show` 命令只取缺少的 55 件原文所在的压缩包，再运行
+
+```sh
+python -B scripts/section11_readout_4f20805d.py --original-tar /tmp/q151-c575.tar.gz
+```
+
+各级形状和能量的生成过程可从[两指接触](notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md)、[定幅路径](notes/amplitude_six_free_paths_4f20805d.md)、[方位往返](notes/actual_phase_history_figures_4f20805d.md)和[厚度比较](notes/phase_thickness_envelope_4f20805d.md)追到对应脚本、参数及原始运行。以下复原命令供需要读取旧求解过程时使用。
+
+## 历史迭代输入
+
 [此前完整原文](https://github.com/Rogerhu12/math-research-public/blob/7dd31db61df872d86b1e2a289563ea642f754c8d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/REPRODUCE.md)。
 
 从工程目录按原参数运行。读取旧迭代中间量前，先执行 `python scripts/restore_inactive_terminal_and_iteration_records_4f20805d.py`。它按固定提交取回完整原件、核对登记的69个路径和内容、再原位还原；已有本地更改时拒绝覆盖。用 `python scripts/restore_completed_optimizer_diagnostics_4f20805d.py` 恢复既有中间量；用 `node scripts/H060_compare_84_original_projections_across_three_force_sources_4f20805d.mjs` 生成固定间距、下端自由80°的84列比较。
