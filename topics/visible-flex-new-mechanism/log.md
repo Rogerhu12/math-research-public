@@ -504,3 +504,5 @@ Astra-new-mechanism-4fe8b2c7-20261202. Source 74be9fc1063bc39b1466c3b75726b5aa83
 ## 2026-12-10 — complete mode-block preconditioner prepared
 
 Source dfeb713365dc240f199d2b854fa9c8b6b34e4a7a provides high-precision inverse midpoints for each complete radial angular-mode block; the amplitude mode is bordered by the actual beta column and pole equation. It then performs right-preconditioned Krylov iteration on the full extended physical Jacobian, retaining every angular coupling and recording the actual complete linear residual. The small inverse computations supply proposals only and do not certify the nonlinear PDE. This helper has not yet produced a scientific result; it will be bound to the actual returned state of the active 113-bit corrector only if that returned linear residual requires it. No repeat of the recorded original transfer or amplitude trials is launched.
+
+C：实际.15整帽27末物由48443993860严格排，reach<.20038634<.1D0，另点真g*谱误>.08051213；实际弧长全65536四分胞已封，唯一后继48443226251。工件16353336636。[正式结果](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。

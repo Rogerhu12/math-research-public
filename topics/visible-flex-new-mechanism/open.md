@@ -31,7 +31,7 @@
 
 ## C exact jet extension
 
-第五球6294025b重新定周长并冻结真实初材 $g_*=F_0^*e$，首态Gram误为零、reach>.24828443、D<2.07808013。凸腰上的同两材标末弦给δmat>.637142、独立长轴给δE>.294055，覆盖两种正交符号。整双帽原.05/.15独网焦比1.03687/1.06027，Gram峰.016606/.079494；48441547033仅接已存.15真实系数，先修焦与法球。全时同g与全管仍欠。[同物弦界、整帽与跨镜球](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。Γ20整圈经长≥5.37863385，48396273519九试两收、独网log峰.145681但焦比1.0006385；另一次夹持流收1/8。[Γ20实物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
+第五球6294025b定周长后冻结真实初材 $g_*=F_0^*e$；初reach>.24828443，D∈(2.01148603,2.07808001)。同一末腰保证δmat>.637142、δE>.294055。固定.15整双帽收27步，但真实两喷有向证明其reach<.20038634<.1D₀，且Gram峰>.08051213。48443226251从27末物交换真实径结/角极值，未增时；全时同g仍欠。[真腰、双宏、弧长反解和实际焦点](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。Γ20经长≥5.37863385；原48396273519九试两收，后一材图五试全拒，真细寻焦1.00180398。[Γ20实物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
