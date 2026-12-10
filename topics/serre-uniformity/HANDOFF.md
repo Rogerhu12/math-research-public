@@ -30,3 +30,14 @@
 
 2026-12-10 00:26 UTC：原生恢复。负J的旧未推90fd4bd6和中断工作树均已备份；只撤销本会话中断rebase及已被f5fe5da4取代的旧提交。实际pull至10580fe421e1db38d9964db01558e39b6e2e9a3e，根/题README无变；f5fe5da4及其完整证明确在主线。改为根目录稀疏索引（589 bytes）后继续原生逐条push。GitHub API当前限流不阻断终端工作。
 终端补充回执：2026-12-10T00:27:57.599633+00:00 actual git pull --rebase；public 已读0686fd5c7ac4246a4eb62b32eb85c15313f64b66；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：exact_cubic_cm_orders
+
+**R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator**（已证明）：[完整证明](results/R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator.md)。原 p 的三/六型有限局部表中，两 faithful 权邻居对数的精确消失阶分别为1、2；四型两者都恰为1。证明用带原 p 标记的 CM 格形变、Kronecker 极限公式和显式 Hecke 角特征；Euler 乘积正性直接给所有单位允许阶的系数非零。故三/六型 R=Y_+/Y_- 的首项是非零 R₁T，普通单位调节子深盘中的 m 恰为1、R₀=0，达到该 p 依赖盘的原整 J 至多一个，且 t=v(A_+/A_-)−v(R₁)。
+
+展开格匹配、面积归一化、纯形变导数、Epstein 延拓及 s=1 非消失；已核 Siegel 1961 Tata 讲义第一章§1定理1及 Δ 与 η²⁴ 的常数转换。所有 T 系数代数，复形变只证非零，未换原 p 或普通单位；全变化 F 的调节子界仍未付。
+
+本次实际同步：run48414366706/job148778968604 actual git pull --rebase：公2026-12-10T00:09:50Z已读2e794242160986ae93026a458b3d3bb8d1805666，私2026-12-10T00:09:58Z已读68dc5e9c7cf1b9404685979b97188538d434b0a8；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+终端补充回执：2026-12-10T00:28:55.266107+00:00 actual git pull --rebase；public 已读b6bccf8bc4ca19f113284f0270eadda7f40a33f9；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。

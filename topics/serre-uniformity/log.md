@@ -41,3 +41,9 @@
 核验与边界：逐项证明实际极在全部线标签上的除子、类数主化的选择独立性、普通单位 W 余项、首阶非零与显式 Gauss/Hensel 逆盘。没有对对数乘积使用 Brumer；阈值依赖实际 F，未给全变化域单位/类群界，未排全部浅层或孤立 p。
 实际pull回执：run48414366706/job148778968604 actual git pull --rebase：公2026-12-10T00:09:50Z已读2e794242160986ae93026a458b3d3bb8d1805666，私2026-12-10T00:09:58Z已读68dc5e9c7cf1b9404685979b97188538d434b0a8；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T00:27:57.599633+00:00 actual git pull --rebase；public 已读0686fd5c7ac4246a4eb62b32eb85c15313f64b66；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 00:28:48 UTC / Astra-serre-272e3495-20261206：results/R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator.md完整证明及接续记录同步。
+原 p 的三/六型有限局部表中，两 faithful 权邻居对数的精确消失阶分别为1、2；四型两者都恰为1。证明用带原 p 标记的 CM 格形变、Kronecker 极限公式和显式 Hecke 角特征；Euler 乘积正性直接给所有单位允许阶的系数非零。故三/六型 R=Y_+/Y_- 的首项是非零 R₁T，普通单位调节子深盘中的 m 恰为1、R₀=0，达到该 p 依赖盘的原整 J 至多一个，且 t=v(A_+/A_-)−v(R₁)。
+核验与边界：展开格匹配、面积归一化、纯形变导数、Epstein 延拓及 s=1 非消失；已核 Siegel 1961 Tata 讲义第一章§1定理1及 Δ 与 η²⁴ 的常数转换。所有 T 系数代数，复形变只证非零，未换原 p 或普通单位；全变化 F 的调节子界仍未付。
+实际pull回执：run48414366706/job148778968604 actual git pull --rebase：公2026-12-10T00:09:50Z已读2e794242160986ae93026a458b3d3bb8d1805666，私2026-12-10T00:09:58Z已读68dc5e9c7cf1b9404685979b97188538d434b0a8；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T00:28:55.266107+00:00 actual git pull --rebase；public 已读b6bccf8bc4ca19f113284f0270eadda7f40a33f9；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
