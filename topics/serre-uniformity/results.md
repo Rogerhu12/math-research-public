@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices**（已证明）：[完整证明](results/R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices.md)。任意模 p 方向、任意变动类代表范数 w，离实生成元双范数方程的点数 ≪p^ε(√w H/√p+wH²/p^{4/3}+dwH²/p^{3/2})。特别把固定域中心权的绝对误差从略高于 p 推到 p^{4/3−ε}。
+
 - **R2119-the-two-available-binary-rows-up-to-the-quadratic-scale-outside-the-gaussian-field**（已证明）：[完整证明](results/R2119-the-two-available-binary-rows-up-to-the-quadratic-scale-outside-the-gaussian-field.md)。R1947 任一可用行对全部 p 强制二标导子去 p 后 D′≫p/log³(2p)。非高斯 K 改为 D′≫p²/log⁶(2p)；小于 c p²/log⁴ 时只余 K=F 或 K 与 F 差高斯号，且 ξ 行不可能。非高斯不包含时，无符号条件已有 D′≫p^{3−ε}。
 
 - **R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed**（已证明）：[完整证明](results/R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed.md)。二标符号域 F 的绝对判别式为 D。对 F(i) 上任一可实现的同时负号集，全部负号对应的原层深积 ≪D^{1/4+ε}；所有不含于 F(i) 的实际商域对应层深积 ≪D^{1/2+ε}。不限制极点数和高度。

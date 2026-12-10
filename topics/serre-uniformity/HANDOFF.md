@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：65861f68c10218bc34e025fdf1c332a29fc1917b。
+最近读过 README 的提交：9b4df520588bf50657ada111703f36816dd138bf。
 
 ## 近期已证明
+
+- **R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices**（已证明）：[完整证明](results/R2119-the-four-thirds-scale-for-two-norms-by-primitive-directions-on-isotropic-slices.md)。任意模 p 方向、任意变动类代表范数 w，离实生成元双范数方程的点数 ≪p^ε(√w H/√p+wH²/p^{4/3}+dwH²/p^{3/2})。特别把固定域中心权的绝对误差从略高于 p 推到 p^{4/3−ε}。
 
 - **R2119-the-two-available-binary-rows-up-to-the-quadratic-scale-outside-the-gaussian-field**（已证明）：[完整证明](results/R2119-the-two-available-binary-rows-up-to-the-quadratic-scale-outside-the-gaussian-field.md)。R1947 任一可用行对全部 p 强制二标导子去 p 后 D′≫p/log³(2p)。非高斯 K 改为 D′≫p²/log⁶(2p)；小于 c p²/log⁴ 时只余 K=F 或 K 与 F 差高斯号，且 ξ 行不可能。非高斯不包含时，无符号条件已有 D′≫p^{3−ε}。
 
@@ -20,12 +22,10 @@
 
 - **R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients**（已证明）：[完整证明](results/R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients.md)。同曲线上有一个足够大的高斯或 Eisenstein 层时，所有不同实际商域的层合积 Q 有效 ≪V^{1/2+ε}。高斯主积 P 时，删掉全部所选商域的系数素，外部根积仍 ≫(PQ)^{1/5−ε}；活跃时有更强幂界。
 
-- **R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield**（已证明）：[完整证明](results/R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield.md)。含虚二次子域的固定四次 CM 域，除固定有界部分外无平方因子的真实理想导子 Q，任意有限阶非主角色在 X≥Q^{1/4+ε} 的光滑理想和有有效幂消去。允许分裂上一侧，给定相对判别式上界时一致。
-
 ## 当前缺口和工作文件
 
-没有覆盖任意大二标导子和无可用行的全部情形。小导子分支的高斯域仍可能有三次接触。
+非零最短值的截线个数仍然造成损失。
 
-转向不经过 R1947 两个符号行的共轭 CM 投影。
+改按短对偶向量截成三元锥，控制小行列式截面的集中。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。连接中断及限流期间改用远端稀疏检出，现已恢复终端推送。
