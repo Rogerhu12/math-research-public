@@ -401,3 +401,5 @@
 2026-12-10 12:51:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：Complex tame values in every small angular coset。有界对数阶子群每个相容陪集均有至少常数倍√p/g个复非零原值。
 
 2026-12-10 12:51:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：Finite-field support on the first ordinary ray。真实首层的剩余域矩阵在小谱假设下给出曲面交点矛盾。
+
+2026-12-10 12:51:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1596补证：The residue-field logarithmic derivative at each tame angle。逐剩余类计算原一阶对数矩，得大量原测度的单位一导。
