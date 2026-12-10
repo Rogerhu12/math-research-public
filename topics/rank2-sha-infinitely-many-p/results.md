@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1805（The common denominator of the original CM inverse at almost all bounded translates in one fixed number field）**。在一个固定圆分域中，几乎全部有界平移上的原逆差分整截断公共分母都有同一精确二次主项。[完整证明](results/R1805-the-common-denominator-of-the-original-cm-inverse-at-almost-all-bounded-translates-in-one-fixed-number-field.md)。
+
 - **R1804（Almost all horizontal terms are nonzero even inside one fixed tame weight and one common conductor）**。固定同一驯权和任意固定下降前缀，延伸到同一高素幂导子后的水平偶部非零比例下极限至少为一减去 O(1/p)。[完整证明](results/R1804-almost-all-horizontal-terms-are-nonzero-even-inside-one-fixed-tame-weight-and-one-common-conductor.md)。
 
 - **R1803（The even horizontal logarithm as a harmonic ternary theta weight and its full affine line of values）**。水平对数的偶部有真正三元调和二次权，在旧微分非零处沿一条仿射线可取遍剩余域所有值。[完整证明](results/R1803-the-even-horizontal-logarithm-as-a-harmonic-ternary-theta-weight-and-its-full-affine-line-of-values.md)。

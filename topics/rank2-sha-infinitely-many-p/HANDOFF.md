@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7272cbb643904cf0553851ff575040c323570be6
+最近读过的提交：e9bb4550c44b8421dd1ff1917e0766092964bddb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1800：Separate integral cusp tests for every ordered pair of old CM characters at one Bianchi level
-
-同一固定 Bianchi 层的尖点环能单独抽取每对有序旧 CM 角色的周期，包括原 225 分量，给出整截面和准确的系数域。[完整证明](results/R1800-separate-integral-cusp-tests-for-each-ordered-pair-of-old-cm-characters-at-one-bianchi-level.md)。
-
 ### R1801：The two nonzero slopes of each primitive column of the one-sided integral orbit
 
 每个固定物理标号在两个方向的仿射斜率都非零，固定研究素数上可使线性数量指定列在两处均为单位并保留指定辅助深度。[完整证明](results/R1801-the-two-nonzero-slopes-of-each-primitive-column-of-the-one-sided-integral-orbit.md)。
@@ -44,3 +40,7 @@
 ### R1804：Almost all horizontal terms are nonzero even inside one fixed tame weight and one common conductor
 
 固定同一驯权和任意固定下降前缀，延伸到同一高素幂导子后的水平偶部非零比例下极限至少为一减去 O(1/p)。[完整证明](results/R1804-almost-all-horizontal-terms-are-nonzero-even-inside-one-fixed-tame-weight-and-one-common-conductor.md)。
+
+### R1805：The common denominator of the original CM inverse at almost all bounded translates in one fixed number field
+
+在一个固定圆分域中，几乎全部有界平移上的原逆差分整截断公共分母都有同一精确二次主项。[完整证明](results/R1805-the-common-denominator-of-the-original-cm-inverse-at-almost-all-bounded-translates-in-one-fixed-number-field.md)。
