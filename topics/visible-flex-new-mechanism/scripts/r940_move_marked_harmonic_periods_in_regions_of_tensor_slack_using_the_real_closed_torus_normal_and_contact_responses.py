@@ -67,15 +67,15 @@ def program(B,t,centers,r,H0,q,phi,H,hq,hp,grid,gq,gp,marks,mode):
     Y=B.jets(t,q);ss,L,U,V=spectrum(Y[:,1:3],H);mask=np.ones(len(centers),bool)
     C=B.jets(t,centers);normal=np.cross(C[:,1],C[:,2]);normal/=np.linalg.norm(normal,axis=1)[:,None]
     peak=ss.max();hot=np.flatnonzero(ss.max(1)>max(.975*peak,.332))
-    if len(hot):mask&=~(phi[hot,0,:]>0).any(0)
+    if mode<2 and len(hot):mask&=~(phi[hot,0,:]>0).any(0)
     if t==0 or t==1:
         for i,z in enumerate(centers):
             c=tuple(Fraction(float(a)) for a in z)
             if any(d2(c,a)<=Fraction(float(r))**2 for a in marks):mask[i]=False
     j=np.flatnonzero(mask);yarea=B.jets(t,hq);mat,area,J=harmonic(yarea,hp,normal,grid)
-    if t==0 or len(j)<4:return np.zeros_like(normal),[len(j),0.,0.,0.]
+    if t==0 or len(j)<4:return np.zeros_like(normal),[len(j),0.,0.,0.,0.,0.]
     goal=hcoord(H0)-hcoord(mat);distance=np.linalg.norm(goal)
-    if distance<1e-9:return np.zeros_like(normal),[len(j),0.,distance,0.]
+    if distance<1e-9:return np.zeros_like(normal),[len(j),0.,distance,0.,0.,0.]
     kg,jg=signed_rows(B.jets(t,gq),gp,normal,B.g['fun'],float(B.cap)/10,80)
     # Each individual contact can improve, and can move as far as its own available gap.
     geo_room=np.maximum(1e-7,np.maximum(.9993,kg+1e-7)-kg)
@@ -84,22 +84,29 @@ def program(B,t,centers,r,H0,q,phi,H,hq,hp,grid,gq,gp,marks,mode):
     jg2=2*(2*aa[:,None]-1)*(a@normal.T)*np.einsum('pi,pij->pj',l,phi[pp,1:3])
     gram_room=np.maximum(1e-7,max(peak,.336)-ss.ravel()[ind])
     amps=(.006 if mode==0 else .016)*np.ones(len(j))
+    normalq=np.cross(Y[:,1],Y[:,2]);normalq/=np.linalg.norm(normalq,axis=1)[:,None]
+    II=(Y[:,3:]@normalq[:,:,None])[:,:,0];ray=np.stack((l[:,0]**2,2*l[:,0]*l[:,1],l[:,1]**2),axis=1)
+    signed=(2*aa-1)*np.sum(ray*II[pp],axis=1)
+    conflict=sum(int(np.min(signed[pp==u])*np.max(signed[pp==u])<=0) for u in np.unique(pp))
+    pressure=np.zeros(len(kg)+len(pp))
+    if mode==2:
+        pressure[len(kg):]=.008*np.exp(28*(ss.ravel()[ind]-peak))
     A=np.vstack((jg[:,j],jg2[:,j]))*amps
     E=np.hstack((J[:,j]*amps,-np.r_[goal,0.][:,None]));c=np.r_[np.zeros(len(j)),-1.]
-    sol=linprog(c,A_ub=np.column_stack((A,np.zeros(len(A)))),b_ub=np.r_[geo_room,gram_room],A_eq=E,b_eq=np.zeros(3),
+    sol=linprog(c,A_ub=np.column_stack((A,pressure)),b_ub=np.r_[geo_room,gram_room],A_eq=E,b_eq=np.zeros(3),
         bounds=[(-1.,1.)]*len(j)+[(0.,1.)],method='highs')
-    if not sol.success:return np.zeros_like(normal),[len(j),0.,distance,float(sol.status)]
+    if not sol.success:return np.zeros_like(normal),[len(j),0.,distance,float(sol.status),0.,0.]
     # Minimum squared perturbation avoids choosing unnecessary saturated null modes.
     from scipy.optimize import minimize
     target=.965*sol.x[-1]
-    if target<1e-9:return np.zeros_like(normal),[len(j),0.,distance,0.]
+    if target<1e-9:return np.zeros_like(normal),[len(j),0.,distance,0.,0.,0.]
     rhs=np.r_[goal,0]*target;eq=J[:,j]*amps
     mini=minimize(lambda x:.5*(x@x),sol.x[:-1]*.965,jac=lambda x:x,method='SLSQP',
-        constraints=[dict(type='eq',fun=lambda x:eq@x-rhs,jac=lambda x:eq),dict(type='ineq',fun=lambda x:np.r_[geo_room,gram_room]-A@x,jac=lambda x:-A)],
+        constraints=[dict(type='eq',fun=lambda x:eq@x-rhs,jac=lambda x:eq),dict(type='ineq',fun=lambda x:np.r_[geo_room,gram_room]-pressure*target-A@x,jac=lambda x:-A)],
         bounds=[(-1.,1.)]*len(j),options=dict(maxiter=100,ftol=4e-14))
     x=mini.x if mini.success else .965*sol.x[:-1]
     v=np.zeros_like(normal);v[j]=(amps*x)[:,None]*normal[j]
-    return v,[len(j),float(target),float(distance),float(np.linalg.norm(eq@x-rhs))]
+    return v,[len(j),float(target),float(distance),float(np.linalg.norm(eq@x-rhs)),float(np.min(abs(signed))),int(conflict)]
 
 def curve(bank,t,clock):
     i=int(np.clip(np.searchsorted(clock,t,side='right')-1,0,len(clock)-2));s=(t-clock[i])/(clock[i+1]-clock[i]);s=s*s*(3-2*s)
@@ -126,7 +133,7 @@ def terminal_budget(bank,centers,radius):
 def main():
     ctx.prec=178;p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     B,parent,saved,prior,cache_error=install(p);marks=required_marks(B)
-    centers=points((8,8),.5);radius=[9/64,13/64]
+    centers=points((8,8),.5);radius=[9/64,13/64,11/64]
     clock=np.unique(np.r_[B.ts[::9],B.ts[[0,1,2,3,23,77,139,140,144,164,168,191,192,193,194,195,291,327,-1]],(np.arange(31)+.549)/31]);q=unique_rows(np.vstack((points((37,43),.519),saved['material_sites'][::5])));hg=(35,39);hq=points(hg)
     gq=unique_rows(np.vstack((points((41,49),.391),B.g['q'][::3],sample_disks(B.patches,25))));H=B.oldref.at(q)
     hc=Periods(B.jets(0.,hq)[:,1:3].reshape(*hg,2,3)).H;bank=[];records=[]
@@ -150,7 +157,7 @@ def main():
     np.savez_compressed(out/'complete_integer_world_fields_in_tensor_slack_and_their_measured_marked_period_controls.npz',
         controls=bank,clock=clock,material_centers=centers,radius=radius,denominator=DEN,static_target=B.oldref.sha)
     print('measured period progress at the actual physical knots',[(np.asarray(z)[:,1].max(),np.median(np.asarray(z)[:,1])) for z in records],flush=True)
-    choices=[(-1,0)]+[(mode,g) for mode in range(2) for g in (1.,.5,.25,.125,.0625)]
+    choices=[(-1,0)]+[(mode,g) for mode in range(len(radius)) for g in (1.,.5,.25,.125,.0625)]
     endpoint=[]
     for k,g in choices:
         loss=arb(0) if k<0 else terminal_budget(bank[k][-1],centers,radius[k])*arb(g)
