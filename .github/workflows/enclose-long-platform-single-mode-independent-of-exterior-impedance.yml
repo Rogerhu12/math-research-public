@@ -1,42 +1,51 @@
-name: Develop backward from the actual zero-period chiral positive cap to stationary radial waists
+name: Raise the actual physical cap under a true cross-chord budget to a separate low opposite cap
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist-after-the-first-saved-1024-angle-departure.json
+      - topics/visible-flex-new-mechanism/computations/20261210-raise-the-chiral-upper-ridge-with-a-true-two-cap-diameter-window.json
 permissions:
   contents: read
   actions: read
 jobs:
-  fit:
+  lift:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_build_complete_pole_regular_spatial_disks_with_four_semi_geodesic_jets_on_the_flux_closed_chiral_rim.py
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_weakly_hyperbolic_negative_collar_outward_from_the_flux_closed_chiral_ridge_to_a_stationary_waist.py
-            /topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist-after-the-first-saved-1024-angle-departure.json
+            /topics/visible-flex-new-mechanism/scripts/r940_raise_actual_convex_ridges_on_the_whole_flux_closed_chiral_cap_by_marked_disk_energy_and_directed_spatial_support.py
+            /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_eight_free_physical_ridge_centers_and_positive_disk_clock_on_the_attained_flux_closed_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_global_jacobian_of_a_local_cubic_harmonic_disk_clock_on_the_attained_physical_ridge.py
+            /topics/visible-flex-new-mechanism/scripts/r940_raise_the_real_lid_using_complete_cross_chords_to_the_low_opposite_cap_and_keep_the_certified_disk_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r940_locate_two_complete_marked_spatial_meshes_on_the_corrected_positive_chiral_cap_by_primal_and_dual_ray_witnesses.py
+            /topics/visible-flex-new-mechanism/computations/20261210-raise-the-chiral-upper-ridge-with-a-true-two-cap-diameter-window.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48474788330
-          name: constant-curvature-chiral-rim-with-the-exact-circular-waist-codazzi-period
-          path: data
+          run-id: 48480017262
+          name: physically-optimized-eight-center-ridge-with-positive-disk-charts
+          path: input
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48480636910
-          name: actual-outward-negative-developments-from-the-flux-closed-chiral-port
-          path: data/previous
+          run-id: 48478770169
+          name: directed-polygon-and-contact-normal-lanes-on-the-exact-flux-closed-rim
+          path: input/poly
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48480526716
+          name: certified-global-positive-harmonic-cubic-disk-clock-on-the-ridge
+          path: input/clock
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_develop_the_weakly_hyperbolic_negative_collar_outward_from_the_flux_closed_chiral_ridge_to_a_stationary_waist.py topics/visible-flex-new-mechanism/computations/20261210-develop-the-negative-collar-from-the-flux-closed-ridge-to-a-flat-waist-after-the-first-saved-1024-angle-departure.json data results
+          python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_raise_the_real_lid_using_complete_cross_chords_to_the_low_opposite_cap_and_keep_the_certified_disk_clock.py topics/visible-flex-new-mechanism/computations/20261210-raise-the-chiral-upper-ridge-with-a-true-two-cap-diameter-window.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: actual-outward-negative-developments-from-the-flux-closed-chiral-port
-          path: results/
+          name: taller-physical-ridge-with-complete-independent-cap-chord-budget
+          path: report/
