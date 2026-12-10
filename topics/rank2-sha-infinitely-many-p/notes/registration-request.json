@@ -3,25 +3,39 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1765,
-      "source": "notes/2026-12-10-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md",
-      "result": "results/R1765-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md",
-      "title": "Independent prime divisors of the same integral Heegner orbit denominator",
-      "summary": "同一整 Heegner 轨道逆差分分母的大素数赋值彼此独立，给出精确联合分布和筛后只检验四倍点的充分条件。"
+      "number": 1768,
+      "source": "notes/2026-12-10-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md",
+      "result": "results/R1768-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md",
+      "title": "Six auxiliary primes and the exact joint denominator table for one actual Heegner orbit",
+      "summary": "六个共同辅助素数的单个 Heegner 点投向模数立方个循环域，两次逆差分的全部分母组合有精确计数。"
     },
     {
-      "number": 1766,
-      "source": "notes/2026-12-10-a-trace-one-test-over-the-fixed-cm-field-for-every-one-sided-marked-orbit.md",
-      "result": "results/R1766-a-trace-one-test-over-the-fixed-cm-field-for-every-one-sided-marked-orbit.md",
-      "title": "A trace-one test over the fixed CM field for every one-sided marked orbit",
-      "summary": "以三条非零参考轨造迹一元，把所有准许研究素数的整群环检验同时降至固定 CM 二次域并保留二阶矩。"
+      "number": 1769,
+      "source": "notes/2026-12-10-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md",
+      "result": "results/R1769-a-geometrically-connected-split-cartan-tower-and-the-exact-density-of-lifts-of-one-rational-cm-point.md",
+      "title": "A geometrically connected split Cartan tower and the exact density of lifts of one rational CM point",
+      "summary": "补回两个水平邻点后给出几何连通的分裂 Cartan 塔。单个有理 CM 点提升至各层检测整格逆差分，前两层提升的有限域密度由两个分母决定。"
     },
     {
-      "number": 1767,
-      "source": "notes/2026-12-10-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md",
-      "result": "results/R1767-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md",
-      "title": "Exact original length in the inert scalar and both split difference denominators",
-      "summary": "负十一指定分裂素数上，惯性与分裂标量赋值均恰为原总长度一半，任意循环域两次逆差分的分母由有理平面上的一次行和二次块给出。"
+      "number": 1770,
+      "source": "notes/2026-12-10-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md",
+      "result": "results/R1770-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md",
+      "title": "A weight p plus three supersingular pairing for the original inert logarithm",
+      "summary": "原惯性主部无限迫固定模曲线上一批超奇异配对为零，权为 p+3 的输入由线性范围内的固定数域乘积算出，完整保留原始项扣除。"
+    },
+    {
+      "number": 1771,
+      "source": "notes/2026-12-10-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md",
+      "result": "results/R1771-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md",
+      "title": "One fixed harmonic Cauchy matrix for the cubic supersingular trace",
+      "summary": "经 Legendre 线迹和二类多项式的有理积分，把三次超奇异分母精确化为同一调和数 Cauchy 矩阵，给出避开本素除法的公式。"
+    },
+    {
+      "number": 1772,
+      "source": "notes/2026-12-10-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md",
+      "result": "results/R1772-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md",
+      "title": "Two fixed binomial prefixes and the complete supersingular trace without a moving harmonic matrix",
+      "summary": "原超奇异配对的整条权向量只需两条固定中央二项式前缀。倒数对称确定共振位置，反对称化后一个端点量也可删去。"
     }
   ]
 }
