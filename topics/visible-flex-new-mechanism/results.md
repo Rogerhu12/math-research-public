@@ -559,3 +559,5 @@
 - [满步环面全时厚度封口](results/R940-a-four-parameter-area-differential-and-an-adaptive-initial-diameter-bound-close-the-entire-period-informed-torus-tube.md)。48470990561对原满步首段2050039余叶收31873矩形，755600次零余，连此前71995830远对全过，整332段法管及同物双宏成立；328/0仍迫任同伦注册ε>.06892295022。
 
 - [Time $.1575$ on the fifth sphere](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md). Run 48469693882 selected the twelfth added-interval world and then the eleventh complete-interval correction at 87 independent times. The actual world-114 relative Gram peak is $.032427021$ and the terminal material displacement exceeds $.10034990$.
+
+- [Fixed positive macro-time collars of initial world 114](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md). Every circle and all $t\in[0,1]$ have full relative Gram error below $5.795\cdot10^{-8}$ on $y\le1/16384$, or below $1.934\cdot10^{-16}$ on the single fixed collar $y\le1/2097152$. Actual rational certificate 48472981986.
