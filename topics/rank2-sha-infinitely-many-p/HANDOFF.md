@@ -33,3 +33,9 @@
 真实R*=a22500/a22500(0)保原F′并将唯一carrier换成rankzero E144。全old平方筛经固定T7,T13与非零绕行积分精确读9/20倍原标量。K(∛10)之level300 Artin给三重积L144²·L22500·L225；degree27 isogeny对全部usual主部精确返回，三非零中心因子已付，原导数仍未知。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
 
 实际同步：2026-12-10 04:03:06 UTC，Actions run 48468965598 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **95d9ef6ef270555f914fd071772cb329e2feade9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 原生工作树恢复与规则复核
+
+2026-12-10 04:09:30 UTC，主会话在 `/tmp/rank2-sha-root-0410` 完成原生部分克隆后的 `git pull --rebase origin main`；实际拉取并读过的提交为 **0c5ddb42dfe157717e280d8c18bac80daea7c423**。相对 **bb323cc5d0240dce0d90450cd0d930288c05af82**，根 README 和本课题 README 的差异均为空。此为终端实际回执，不以连通性探测替代。Actions run 48468965598 的三次登记和实际拉取亦已逐项核读日志，完成提交分别为 `5bc020407dbdb7ba022c99e19f78bb0b4014a7a4`、`95d9ef6ef270555f914fd071772cb329e2feade9`、`48116d443da4473a5ae5099547e43573e409b850`。
+
+继续工作：原第一导数已得到固定 CM Jacobian 对数的精确 Euler 校正和真正严格邻域的上同调投影；普通素数端核清固定 `(f144,g300,g300)` 的四个 refinement 及 Hsieh 的 `(d_f,d_g,d_h)=(10,81,1)`。参考 `a5625` 的连续区间公因子界和固定 stride 公因子界已写成完整源稿，正登记并继续处理同一子式的分母。上述均未证明无穷多个素数的非零。
