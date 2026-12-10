@@ -21,3 +21,11 @@
 同一 π 的整 reciprocal 分子给 Nπ=(1−Fπ)/(2p)=log L 的所需全部 jet；真实有理三挠点定 κ_p=Hq_p(2)/3。以完整分子/分母和通用 Witt 加法、有限指数构成仅0与∞两极的 Ψ_p，p>110 时完整 C_p²Ψ_p=y_p dt/t。仍保原225多项式，输入随 p 变，未宣称固定连接结论。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
 
 实际同步：2026-12-10 02:54:22 UTC，Actions run 48460154712 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **660236ee3f3957678556855929ea935d90d4bef6**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 原生同步、恢复记录与继续入口
+
+2026-12-10 03:00:14 UTC，在原生部分克隆 `/workspace/scratch/rank2-sha-root-0152` 实际执行 `git pull --rebase --no-stat origin main`；已读 **1063c70da954b8bc3b4d9a2abe34686b172f7ac2**。根 README blob **b9484a599d60e395cafa7258690df32bca330fc2**，本课题 README blob **b886e004cde6a04de19351954aca986d939db3bb**，相对前次已读提交差异均为空。
+
+随后原生 `git add --sparse` 因索引展开被执行环境以137中断，commit未创建；发布 helper 的推送非快进后立即尝试 rebase，但未暂存修改使它失败。这不是一次成功的新pull。完整登记数据在会话中保留，终端再次离线后依根规矩的小文本通道补交；恢复时先清理本会话已结束进程遗留的索引锁并处理已远端保存的两份文本，不重做数学结论。
+
+R1568 已付全部惯性 p>5 的原偶球矩与 usual 阶数比较；原225的17、29、41主部已证有限。单 F 的 mixed 行全层首矩、平衡唯一整提升与非有理性均已登记。open 与 GAPS 已同步到这些真判据及 R1567 的同一 CM Frobenius 两坐标/全第二 Cartier 像。当前继续把原除子值串接到固定级全纯形式，并核其实际固定 weight-two 成分；普通分支继续原旧二挠点的完整 trace 与全部高精度 Frobenius germ。两方向的无穷原非零均未证明，不以有限素数或单个已知非零 jet 收尾。
