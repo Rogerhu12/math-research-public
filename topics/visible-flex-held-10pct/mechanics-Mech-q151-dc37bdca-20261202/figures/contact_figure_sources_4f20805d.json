@@ -28,5 +28,22 @@
       "bytes": 781723
     }
   },
-  "input_receipts": "Each case in contact_summary_4f20805d.json records original run/source and verified cycle/receipt hashes."
+  "input_receipts": "Each case in contact_summary_4f20805d.json records original run/source and verified cycle/receipt hashes.",
+  "lossless_png": {
+    "after_producer_command": "node scripts/lossless_contact_charts_4f20805d.cjs",
+    "node": "v24.22.3",
+    "pngjs": "7.0.0",
+    "files": {
+      "figures/q151_contact_loads_L1_4f20805d.png": {
+        "sha256": "8777ae0f299d11e81fd70961bf754cf2441c7b953432cd3005a238c69505929f",
+        "bytes": 619223,
+        "rgba_sha256": "70034c229e43d85dc8b92f15dde523b71c385a488aa3b2e697709b1e5adcd442"
+      },
+      "figures/q151_contact_shell_L1_4f20805d.png": {
+        "sha256": "ef83546f838a44799afce4935023ba0412808fc99c3eba3ad8f1da15b5ce0660",
+        "bytes": 631498,
+        "rgba_sha256": "d9b0a0af70035624904884a098a0f920f5ba46b0657f552681e5e458963788f2"
+      }
+    }
+  }
 }
