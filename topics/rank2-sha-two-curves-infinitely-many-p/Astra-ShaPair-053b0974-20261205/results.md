@@ -153,3 +153,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.445.** [The forty maximal classes when the second field is inert](results/R57-four-hundred-forty-fifth-supplement-forty-maximal-classes-for-the-nonsplit-second-field.md). Degree 4p−4 gives three indices with the same nonsplit scalar. Their second difference reads the actual ordinary moment with no horizontal terms.
 
 - **R57.446.** [a difference of two signed period ratios to third precision](results/R57-four-hundred-forty-sixth-supplement-a-difference-of-two-signed-period-ratios-to-third-precision.md). The normalized donor periods are units. After horizontal corrections the two outer ratios coincide, and subtracting the middle ratio detects the original quadratic moment.
+
+- **R57.447.** [ordinary divided powers and the first nonzero moment at all matching weights](results/R57-four-hundred-forty-seventh-supplement-ordinary-divided-powers-and-the-first-nonzero-moment-at-all-matching-weights.md). A single ordinary Hecke equation proves primitivity after division by every binomial. Signed differences recover all moments through p−2 at unrestricted matching weights.

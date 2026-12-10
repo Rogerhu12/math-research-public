@@ -64,6 +64,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-sixth-supplement-a-difference-of-two-signed-period-ratios-to-third-precision.md)。除二项式后的参照周期在三处都是单位。补水平因子后两端的比值相等，与中点相减恰好二价等价于原二次矩非零。
 
+## R447 — 任意匹配权的整除幂与首个非零矩
+
+[全证](results/R57-four-hundred-forty-seventh-supplement-ordinary-divided-powers-and-the-first-nonzero-moment-at-all-matching-weights.md)。用一次普通 Hecke 方程证明除去全部二项式仍整，真比值的差分可读到 p−2 阶矩，权的 p 进深度不限。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -72,6 +76,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：在任意高的匹配权消去二项式损失，并比较全部低阶矩。
+下一步：把高权在权二处的极限精确识别为权二树测度的积分，控制精度。
 
-最近读点：b1c903d0b6805ee8fcf86244dc5681379bd57623
+最近读点：bbd79133929b5938f683cf1e231108b4be2f7b4c
