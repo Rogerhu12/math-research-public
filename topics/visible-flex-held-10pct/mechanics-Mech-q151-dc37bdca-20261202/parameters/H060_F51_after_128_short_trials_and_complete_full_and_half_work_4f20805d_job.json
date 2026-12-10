@@ -1,0 +1,18 @@
+{
+  "name": "H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
+  "script": "contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H060_F51_after_128_short_trials_and_complete_full_and_half_work_4f20805d.json",
+    "--plan-sha256",
+    "b305e7cd4eb33828ac8764eb7dfda2011287e8e2c4355bd42c3add53a4f9fa57",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

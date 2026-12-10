@@ -21,6 +21,7 @@ old=io.module(ORIGINAL)
 ORIGIN=old.ORIGIN
 RECEIPT=old.RECEIPT
 PRECEDING=["scripts/contact_H060_F51_resume_the_full_physical_search_after_verified_ordered_tile_delivery_4f20805d.py","d022791f517334a4237b6ba55eb0d6a95948c21a259eba68350a975cb4ba2718"]
+ALL_PHASES=["scripts/check_H060_all_48_phase_arguments_during_live_paired_integration_4f20805d.py","285c128a11f8c2ff893d602d7f40b30f5e58b94ca99f792b4a46b0260a6e5a04"]
 ORDERED=["scripts/ordered_local_paired_tiles_at_4096_and_8192_angles_4f20805d.py","484e4db3dfa9809170d210bcadd92ce7ea6e91493f555a54169ef577c45100f9"]
 MATERIALS=["scripts/preserve_and_fold_independent_H060_F51_paired_material_tiles_in_original_order_4f20805d.py","e6b2d29c646af544ef89ecc7b0f33031e3258b14ea76526d06daca093d46284e"]
 JETS4096=["scripts/verify_live_64_angle_shoulder_batches_with_original_chart_guards_4f20805d.py","3cb759251e49d37379ae3ba3a594eba91da4331c935a529ed162950d33a2e93c"]
@@ -122,14 +123,22 @@ def run(a):
     io.require(Path(lanes.jets4096.__file__).resolve()==io.signed(JETS4096) and
                Path(lanes.tiles.__file__).resolve()==io.signed(MATERIALS) and
                Path(lanes.jets.__file__).resolve()==io.signed(JETS),'Different ordinal tile or geometry code')
+    extended=io.module(ALL_PHASES)
+    extended.verify()
     run_group=cached.base.paired_with_stage
     observe=cached.ObservedStage.observe_commit
     def ordered(paired,stage):
-        return lanes.attach(run_group(paired,stage))
+        original=run_group(paired,stage)
+        def apply(high,*args,**kwargs):
+            if lanes.parallel_width()<2:
+                with extended.verified_geometry(high.stream):
+                    return original(high,*args,**kwargs)
+            return lanes.attach(original)(high,*args,**kwargs)
+        return apply
     def prefix(self,name,done,ordinal,atomic):
         if ordinal<=32:
             observe(self,name,done,ordinal,atomic)
-    with (patch.object(cached.ObservedStage,'observe_commit',prefix),
+    with (patch.object(lanes,'jets',extended),patch.object(cached.ObservedStage,'observe_commit',prefix),
           patch.object(cached.base,'paired_with_stage',ordered),
           patch.object(cached,'HERE',HERE),patch.object(cached,'contract',contract),
           patch.object(cached,'restore_inputs',restore_inputs),patch.object(cached.base,'POLICY',POLICY)):

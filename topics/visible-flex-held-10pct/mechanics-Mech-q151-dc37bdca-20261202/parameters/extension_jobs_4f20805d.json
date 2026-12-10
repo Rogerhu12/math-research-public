@@ -1,19 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 697,
+  "batch": 698,
   "jobs": [
     {
-      "name": "compare-H060-8192-geometry-on-all-48-phase-arguments",
-      "script": "compare_H060_8192_48_angles_in_the_material_frame_4f20805d.py",
+      "name": "H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
+      "script": "contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/compare_H060_8192_48_angles_in_the_material_frame_4f20805d.json",
+        "{task}/parameters/H060_F51_after_128_short_trials_and_complete_full_and_half_work_4f20805d.json",
         "--plan-sha256",
-        "f3fdaa4d901893f85895c362f8fb4eee5a525d6b2a5aef5a350d2204b39e70c2",
+        "b305e7cd4eb33828ac8764eb7dfda2011287e8e2c4355bd42c3add53a4f9fa57",
         "--cache",
         "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--minutes",
+        "270"
       ]
     }
   ]

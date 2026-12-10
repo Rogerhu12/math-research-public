@@ -1,0 +1,23 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+    "ba51329774b03bdc412ea4a70a16d5a0e90b0f2b29bd2b6426a0fd8a2e5aca9a"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
+    "fe3568677feff22e5a63ccd327b70c45c19c0589f1f8dc4894fa62ef5c06366a"
+  ],
+  "physical_plan": [
+    "parameters/H060_F51_after_128_short_trials_and_complete_full_and_half_work_4f20805d.json",
+    "b305e7cd4eb33828ac8764eb7dfda2011287e8e2c4355bd42c3add53a4f9fa57"
+  ],
+  "physical_job": [
+    "parameters/H060_F51_after_128_short_trials_and_complete_full_and_half_work_4f20805d_job.json",
+    "7edb9d42779ed9607612b68de38b59c9e526525c6d09cfc46e80a17d52552a1a"
+  ],
+  "reader_case": "read-H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
+  "expected_execution": null,
+  "archive": null,
+  "solver_step": null
+}

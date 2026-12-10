@@ -9,7 +9,7 @@
 | H020软/自由295° | 14步，r=.000243073588487；原K36已恢复，i14短组已核2218/2218 | 驻定、源、原中面空间11.99% |
 | H040固定/同步返105° | 74步，r8=.0001297595751，r4=.0001272311822；i74 α1已2132/2218 | 驻定、独立源/面、原外/内空间44.0873%/45.9637% |
 | H040软/自由270° | 13步，r=.0524016745359；i13 α1已1609/2218 | 驻定、源/面、原外/内空间17.75%/17.48% |
-| H060固定/自由80° | 4197原三源已驻；4221新增24方向r=.0772180099723；同点4436/4436；[两个试点4436块按序复核一致](../../results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/output/actual_H060_aggregation_of_saved_paired_material_ranges.json)，待原求解器判步；无新4221接受场 | 原M28六行与刚度已恢复；4221驻定与4197→4221共同中面待核；[旧中面2.0489539%](../H6_80.md) |
+| H060固定/自由80° | 4197原三源已驻；4221新增24方向r=.0772180099723；同点4436/4436；[两个试点4436块按序复核一致](../../results/runs/48561860356/extension-1-read-H060-original-ordered-paired-material-fold-671/output/actual_H060_aggregation_of_saved_paired_material_ranges.json)，全/半步已拒，短组128/4436；无新4221接受场 | 原M28六行与刚度已恢复；4221驻定与4197→4221共同中面待核；[旧中面2.0489539%](../H6_80.md) |
 | H080固定/自由50° | 67步；四源余力≤5.02247e−6；48×512→1024同场17量最大差.001401% | 旧1866与新1869混合积分中面差3.14514%；须核同规则空间 |
 | H080固定/同步返310° | 14步，旧3563方向r=3.77942398607e−5；i14 α=.0473671552为962/2218 | 驻定、独立源、原三面门 |
 | H080软/同步90°，657 | 48→61步；r32=.0240214510493，52步后降幅极小 | 新场驻定、原654→657共同中面；旧源/外内不重开 |
@@ -27,6 +27,12 @@
 [原试点及续算](../../results/runs/48561422063/extension-1-read-H080-return310-after-the-held-trial-and-fresh-pressure-directions/output/actual_H080_return310_measured_trial_and_new_pressure_coordinates.json)：步长因子0.313178352321的试点获接受；新场膜9.940269、弯92.466853、接触罚能0.292480 mJ，幅比1.395924。原3563个已知方向中最大余力3.77942×10⁻⁵，单独已超过2×10⁻⁵；新算36个压力方向最大5.52276×10⁻⁶，不能据此填写原36方向。同步上、下极片力矩分读，两者相加为驱动矩。下一试点完成962/2218块，未作受理判断。
 
 ## 0.6 mm 固定指距 80° 的余力尺度
+
+[原求解器判步](../../results/runs/48562492346/extension-1-H060-free80-F51-continue-the-original-4436-tile-material-pair/output/search/step_0000/group_000/decision.json)：固定80°，在4221方向空间从同一父场沿已存方向试1、1/2步，总势分别增加687.211511、56.609603 J，膜能分别增686.878453、56.445531 J，均拒绝。这两点远离平衡，不是手持路径上的能垒。[下一对步长](../../results/runs/48579561884/extension-1-read-H060-free80-F51-after-original-4436-ordered-material-input/output/H060_F51_moving_material_0000.json)为10⁻⁷和5×10⁻⁸，已完成128/4436块。[当前场](../../results/runs/48579561884/extension-1-read-H060-free80-F51-after-original-4436-ordered-material-input/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json)仍为原4197方向解嵌入新空间，总势145.604442 mJ。旧求解器所用M28自然矩阵与原件不同，其余力上估不可用。原尺度的独立核对见下。
+
+[原G5角网几何核对](../../results/runs/48583157840/extension-1-compare-H060-8192-geometry-on-all-48-phase-arguments/output/actual_H060_8192_all_48_angular_arguments.json)：8192角点，10组径向样本各取0°至176.25°间隔3.75°的48个相位。原六组位置及导数与两次分组计算全部相同，计时总和分别为143.62、24.50、24.22 s。此为几何抽样，不是平衡或空间收敛试验。正式积分仍逐区域、侧别、角度比对前两次及每512次调用，只在主进程按原序累计。
+
+**原场余力对归一化的敏感性。** 仅考察旧4113列中八次加密依次增添并逐位保留的3492列，K12→16→20→24，M8→12→16→20→24。取原控制分解及误差项，沿用旧列欧氏范数上估675；由控制基逆范数估计<5、原自然矩阵F范数估计<5.1×10⁹和后续限制差，累加列能量长度平方的改变量。在增列当级归一化长度平方≤2这一假设下，八块的投影余力估计均≤2.080 ×10⁻⁶。反解触及2×10⁻⁵的长度平方约299.83–300.86。这不是实测的列范数，也不覆盖最早621列，不改变原4113列上估或赋予新场驻定资格。[脚本](../../scripts/H060_angular_block_sensitivity_at_the_embedded_field_4f20805d.mjs) · [分块表](../../results/H060_angular_block_sensitivity_at_the_embedded_field_4f20805d.csv)。
 
 [六行控制及原自然刚度](../../results/runs/48561860356/extension-1-H060-M28-reference-at-the-registered-natural-six-control-rows/output/H060_original_M28_reference_at_matched_control_rows.json)与登记原件相同，包括全部33个分块。原归一化方向中108列可以直接用于总力投影；4113列的旧基未直接恢复，可用原自然刚度估计其投影上界。[原尺度核对](../../results/runs/48563401793/extension-1-H060-recovered-M28-metric-on-the-embedded-physical-TOTAL/output/actual_H060_original_m28_metric_bounds_on_a_saved_F51_field.json)：仍是4197方向的原场嵌入4221方向。108个直接投影与前次逐一相差至多5.56×10⁻¹⁷；其中新增24方向的第8个为 +0.0772180099723，是门槛2×10⁻⁵的3861倍。单凭这一项就能判此场在新空间未驻定。其余4113列的最大投影绝对值数值上估为3.68278×10⁻⁵；上估超门本身不能判定这些列不合格，也不推翻原4197方向的实测验收。此核对不改变搜索步。
 
