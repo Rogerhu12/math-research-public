@@ -84,6 +84,8 @@ R288真实ordinary全faithful class长度总和≤(1/2+o)φ(p−1)，原usual re
 
 R289同原inert p有实际toric平方比极限，有限w偶，且w=2 iff v(H_(p+2)^natural)=1 iff整progression content2；否则所有scaled系数≥4。首grade平方允许z²(z+1)²等高阶情形，未排w≥4。全j母式是单个depth4条件的可逆重写，完整压缩series微分秩随p增长；仍无无穷study p通过原测试。
 
+R290消去所有充分大good p的2..(2−ε)logp/loglogp类群幂字符，并给density-one更长窗；原k1恒有正长度且不受此论证上界。惯p mirror是k=p的同系数块，split mirror是另一原Gaussian半，固定旧twist也不能改惯性幂。低次旁支零和杯积关系数约束都不能推出原r≤2；仍须原单位指数或原完整usual的独立跨p输入。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。

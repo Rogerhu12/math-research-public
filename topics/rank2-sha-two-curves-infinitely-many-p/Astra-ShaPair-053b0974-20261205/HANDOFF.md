@@ -34,9 +34,15 @@ F=Q(μ_n)的J=nDifferent^−1；各w_k分别以ℓ_{d,k}=len Cl(H_d)^{χ^k}支�
 
 故原有限w为偶数。µ=min_j v(p^jH_(1+jN),d)在µ<p时偶；µ<√p时首grade的binomial多项式归一为Fp平方。µ=2迫J∝z²，因此w=2 iff v(H^natural_(p+2),d)=1 iff µ=2，此时原whole Sha主部零；失败全部j量≥4，仍无无限通过供给。随附ODE note证(9)在actual输入只是一个depth4读数；完整primitive series除R286零例外外需要≥(7/8−o)p阶线性ODE，不能由它构造固定rank全曲率消失。
 
+## R290：原字符以上的增长零区间
+
+[完整证明](results/R57-two-hundred-ninetieth-supplement-a-growing-zero-interval-above-the-original-tame-class-character.md)。两原曲线、所有充分大good p（split/inert及每个𝔭），类群χ^k长度在2≤k≤(2−ε)logp/loglogp全零，允许nonfaithful/even k。真Robert单位的nilpotent log只取degree<p，fixed B_k为正Euler积的非零Gaussian-phase有理整数；supersingular D^l=0付所有小inert l的阶乘因子，剩余log numerator≤½klogk+O(k)。k2另由固定weight3非中心Kato零Selmer付，不冒用中央k1。
+
+[X,2X]窗口2..Y有任一坏项的p数O(Y²log(2Y)/logX)，固定正密度ray上density-one可取o√(p/logp)。原ℓ1≥1仍未界；inert镜像1→p是同Zp块，split镜像仅换另一原半，不能从旁边零窗搬回原usual。独立review及root全文18345B已核，G1/G2 OPEN。
+
 ## 提交、规则和来源同步
 
-Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271。R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d098b0ff8ee4d13e1/#85-7572416040。R287 maineaa614e387a0264dd116d2b2f6ee825bbd29409f/#85-7573272463。R288 main9d8b480fa55ba5aa03b82fb1920b5ce3103d4492/#85-7573305807；更早逐条hash在归档。
+Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271。R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d098b0ff8ee4d13e1/#85-7572416040。R287 maineaa614e387a0264dd116d2b2f6ee825bbd29409f/#85-7573272463。R288 main9d8b480fa55ba5aa03b82fb1920b5ce3103d4492/#85-7573305807。R289数学10b028d3528e3ec86ac77b93cc7e2c630c4dbfcd/main9830518570f29ddc4e98ed74e118faba56bcf78a/#85-7573665323；更早hash在归档。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -47,10 +53,10 @@ Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271�
 - native_public_read_commit: e6e0a4f218b6004918cf27798fc66d4ac99c916a
 - native_public_pull_observed_utc: 2026-12-10 03:11:27 UTC
 
-Source88 run48460420933/job148859081432双actual成功，root全7377字符/7379B日志读，三rules同clean，nextprivate04:00:19。公topic113→114仅本会/新5f70c9e2；新会H/log与#84两评论全文读，其R1正文未审。九issue除已读84与本会85外同。私有22→22一会变，root新H5502字符与全部log新增1667字符读，旧58571前缀同，新数学/档案未全审。公开仅记私有read metadata。母题/六渠道增量在审；见notes/source88-actual-sync-and-native90-recovery.md。Source87完整范围全保归档。
+Source88 run48460420933/job148859081432双actual成功，root全7377字符/7379B日志读，三rules同clean，nextprivate04:00:19。公topic113→114仅本会/新5f70c9e2；新会H/log与#84两评论全文读，其R1全文14816字符已读for priority/scope，不冒全链重审。九issue除已读84与本会85外同。私有22→22一会变，root新H5502字符与全部log新增1667字符读，旧58571前缀同，新数学/档案未全审。公开仅记私有read metadata。母题精确23叶及六渠道增量已完成，完整审计notes/source88-public-mother-and-literature-increment.md；母题新增三finite-p见证不等无穷Gaussian原p。私QUEUE仅无关会日期变，题行同，指定route blob同。Source87完整范围全保归档。
 
 ## 操作约束
 
-Native90恢复同native88持久branch，正常pull f84228a8@02:58:49并入API R287/R288/Source88请求，双rules同，receipt push6b5ed170后clean。后一次R289启动前502无写入；恢复status同clean，继续本批。未重放旧稿，后续normal publication receipt更新实际pull读点。
+Native90恢复同native88持久branch，正常pull f84228a8@02:58:49并入API R287/R288/Source88请求，双rules同，receipt push6b5ed170后clean。后一次R289启动前502无写入；恢复status同clean，继续本批。R289正常原生发表后clean。R290最初ENOSPC留下0B未commit；03:22/03:30 API rate403退避。03:33 native恢复，只将本克隆pack临时复制验证后重打包并移回，99.9MB→16.6MB、所有refs逐字同，腾出空间；五项V8完整baseline与原生逐字同后继续本批，未重放旧稿。
 
 旧stale8a/原生检查点保留不推；R265新增私有详细审计被automatic approval拒绝，被拒checkpoint绝不推、不用API绕过。PAT仅瞬时CLI不进文件。每结论即正常pull/rebase/push并issue附真hash；nFF循环。每次pull核root/topic，变则只读差异立刻遵守，至少每小时双actual同步。API续存只用完整小UTF8、fresh main、expected-head/nonforce。H<10KB、open<30KB、单件<100KB、log每条≤5物理行。原两目标OPEN继续研究。
