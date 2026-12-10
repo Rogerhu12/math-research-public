@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1730（A rational normal curve of actual split Kummer directions in one bicyclic field）**。构造单个双循环域，其实际 Kummer 方向沿有理正规曲线分布，控制全部例外。[完整证明](results/R1730-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md)。
+
 - **R1729（A prescribed original class survives in many minimal fields and dies in their common unramified cyclic extension）**。给定原类可在许多最小分裂域中保持非零，再同时消失于共同的无分歧循环扩张。[完整证明](results/R1729-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md)。
 
 - **R1728（One fixed tensor of Mordell–Weil points for a ring class Robert orbit and its integral augmentation lattice）**。跨素数固定 Robert 点张量，算出整增广格指数及实际导数至通常限制核的精确商。[完整证明](results/R1728-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md)。

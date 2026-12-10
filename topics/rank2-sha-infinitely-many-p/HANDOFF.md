@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e75baefdbc2f9f345673c5f6536af779d423b429
+最近读过的提交：1bda04623797fec0656d93f2e2035457751d92b2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,10 +27,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1722：A fixed Wronskian reads every ordinary cylinder of the original and reference measures
-
-固定 Wronskian 给原和参考两行在各层的矩行列式，所有层合计至多 175 个例外，密度一时无例外。[完整证明](results/R1722-a-fixed-wronskian-reads-every-ordinary-cylinder-of-the-original-and-reference-measures.md)。
 
 ### R1723：The exterior height and short independent families of the actual ordinary division readings
 
@@ -59,3 +55,7 @@
 ### R1729：A prescribed original class survives in many minimal fields and dies in their common unramified cyclic extension
 
 给定原类可在许多最小分裂域中保持非零，再同时消失于共同的无分歧循环扩张。[完整证明](results/R1729-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md)。
+
+### R1730：A rational normal curve of actual split Kummer directions in one bicyclic field
+
+构造单个双循环域，其实际 Kummer 方向沿有理正规曲线分布，控制全部例外。[完整证明](results/R1730-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md)。
