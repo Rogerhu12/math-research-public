@@ -376,3 +376,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.332.** [Actual whole Selmer descent over two unramified quartics](results/R57-three-hundred-thirty-second-supplement-two-explicit-unramified-dihedral-fields-and-whole-selmer-descent.md). The two faithful toric periods and real-quadratic twists eliminate entire dihedral components at every depth for large primes.
 
 - **R57.333.** [Exact coinvariants and discrete slopes](results/R57-three-hundred-thirty-third-supplement-exact-two-variable-class-group-control-and-a-finite-difference-test-away-from-the-tate-point.md). Exact wild coinvariants and a finite two-variable Gauss valuation test, with a prescribed precision from tame data.
+
+- **R57.334.** [All divided characters and a joint prime selection](results/R57-three-hundred-thirty-fourth-supplement-divided-stark-determinants-and-the-joint-original-kummer-cell.md). The actual divided determinant characters span exactly the first Fitting ideal times the primitive strict Kummer character on each curve.

@@ -28,3 +28,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R333: 真点周围的整系数增长
 需在无穷 p 上限制真点周围 Fitt₁ 的最低系数次序，不能只看有限字符的非零。 [R333](results/R57-three-hundred-thirty-third-supplement-exact-two-variable-class-group-control-and-a-finite-difference-test-away-from-the-tate-point.md).
+
+### R334: 每个整收缩都在同一严格点线上
+变辅助素数不降公共因子的赋值；需直接控制原双变量系数。 [R334](results/R57-three-hundred-thirty-fourth-supplement-divided-stark-determinants-and-the-joint-original-kummer-cell.md).

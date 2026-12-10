@@ -319,3 +319,6 @@ The two faithful toric periods and real-quadratic twists eliminate entire dihedr
 
 ### R333 — 真点周围的整系数增长
 Exact wild coinvariants and a finite two-variable Gauss valuation test, with a prescribed precision from tame data.
+
+### R334 — 每个整收缩都在同一严格点线上
+The actual divided determinant characters span exactly the first Fitting ideal times the primitive strict Kummer character on each curve.
