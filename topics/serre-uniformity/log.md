@@ -282,3 +282,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:45:42.294158+00:00已读2941ba1cc25417fe6e4281129de99be4bde8e84f；run48414366706/job149017318814私库actual git pull --rebase：2026-12-10T08:45:23Z已读f2508014bc5064f3b75a4d8245171583c7781f33；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:46:07.639696+00:00 完成；已读 origin/main=da73035a68f3f4ea4bd278f5d873a38bdb0bc34a，根与本课题 README blob 核对无变。
+
+
+2026-12-10 UTC，Astra-serre-272e3495-20261206。为全旋转判据加 scripts/fixed_cm_two_jets_20261210.py 及跨目录 .github/workflows/serre-fixed-cm-two-jets-272e.yml，在同一核上传送全部标记，试四条固定比较的小素数见证。 仅仓库 Actions 做计算，未登记计算结果。上次公库已读 da73035a68f3f4ea4bd278f5d873a38bdb0bc34a，私库已读 f2508014bc5064f3b75a4d8245171583c7781f33，三 README 无变。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:50:14.255331+00:00 完成；已读 origin/main=399cae3b995dbc91b60a03034f514fdf14f8833c，根与本课题 README blob 核对无变。

@@ -1,0 +1,30 @@
+name: Serre fixed CM two jets 272e
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/serre-fixed-cm-two-jets-272e.yml'
+      - 'topics/serre-uniformity/scripts/fixed_cm_two_jets_20261210.py'
+permissions:
+  contents: read
+jobs:
+  jets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/serre-uniformity/scripts/fixed_cm_two_jets_20261210.py
+      - name: Cyclic products in the full residue ring
+        run: |
+          set -euo pipefail
+          python --version
+          sha256sum topics/serre-uniformity/scripts/fixed_cm_two_jets_20261210.py
+          for inputs in "43 7" "67 11" "163 7" "19 13" "43 5" "67 5" "163 5"
+          do
+            python -u topics/serre-uniformity/scripts/fixed_cm_two_jets_20261210.py $inputs | tee -a "$RUNNER_TEMP/jets-out"
+          done
+          sha256sum "$RUNNER_TEMP/jets-out"
