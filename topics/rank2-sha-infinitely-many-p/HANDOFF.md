@@ -25,3 +25,9 @@ even原sphere给整族统一p^(n+1)二阶界；真disk/annulus局部比消掉X�
 保Gauss真Galois作用后X_r在同一至多三次域；connected侧整迹消全深度分母，对侧仅r+e/3。显式b^r·cubert(b)^e缩放使所有l,p,r,n的测试同属固定F_*的S整环；深度比例与有限alphabet均付，仍需原测试非零。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
 
 实际同步：2026-12-10 00:47:57 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bc05e09745945be6e996e275f121dcaf305c173f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1565补证：Two tame Mellin branches at the study prime and their full original theta trace
+
+将唯一新三次分歧移到研究p，保正确α普通向量及上左dual字符；真primitive矩形恢复B_{a,i}=ιB_{a,2a-i}，两Tate Gauss完整支付。原bad使正秩同伴配对二阶消；全旧theta曲面显式扭点和的分母只付两个p位，仍须对无穷prime values证该原二阶非零。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
+
+实际同步：2026-12-10 01:07:13 UTC，Actions run 48445663495 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6de8ac3fd2fc54ccbbc6d16ce9c69d1366623755**；相对前次已读提交，根 README 与本课题 README diff 均为空。

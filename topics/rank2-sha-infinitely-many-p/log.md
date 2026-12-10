@@ -405,3 +405,5 @@
 2026-12-10 00:47:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565补证：A uniform ordinary tail and one genuine cubic elliptic-division trace。even原sphere给整族统一p^(n+1)二阶界；真disk/annulus局部比消掉X横列，仅留一CM方向全部primitive l^h扭点三次加权迹。每深度均保真实向量，且无条件二阶只按显式单位比例变化，不将深度数量当独立输入。完整源稿已逐字收录正式证明。
 
 2026-12-10 00:47:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565补证：A fixed coefficient field and explicit local denominator for the moving cubic trace。保Gauss真Galois作用后X_r在同一至多三次域；connected侧整迹消全深度分母，对侧仅r+e/3。显式b^r·cubert(b)^e缩放使所有l,p,r,n的测试同属固定F_*的S整环；深度比例与有限alphabet均付，仍需原测试非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 01:07:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565补证：Two tame Mellin branches at the study prime and their full original theta trace。将唯一新三次分歧移到研究p，保正确α普通向量及上左dual字符；真primitive矩形恢复B_{a,i}=ιB_{a,2a-i}，两Tate Gauss完整支付。原bad使正秩同伴配对二阶消；全旧theta曲面显式扭点和的分母只付两个p位，仍须对无穷prime values证该原二阶非零。完整源稿已逐字收录正式证明。
