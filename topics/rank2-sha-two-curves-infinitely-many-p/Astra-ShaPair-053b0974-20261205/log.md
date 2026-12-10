@@ -217,3 +217,8 @@ R304数学9a8d4a84/main381e2581/#85-7578154190已发；07:03:44 actual public pu
 ### R306 — faithful 全塔和原 usual 控制
 完整17400B v3根审，原刊JIMJ的投影/ground unit与AHII3.6/4.2/4.3/5.2/5.3原文核；全深度Robert比较给v_n=µ+λ/φ及两深度差消µ，原usual corank≤ord_Tℒ≤φv_n。
 µ仍一般，未采用BHKO预印本µ=0；没有无限p≤3界。R305 math4ca6e88d552ce8c21d855b55e2603dba2dddc2ce/main ec88841a861e779081af4c3413bd872f0409734a/#85-7578387160登记。
+
+### R307 — 完整固定序列的特征零与分母
+root全文核15708B owner v2及6513B lit首项稿、ICM1978 §2A Cor2；完整Abel/Hadamard消双variation、无限period移支证明nonD-finite，all ordinary精确值加inert全upper给log L_N=4NlogN+O(N)。
+实际old orbit非零加CM period/π独立钉主项C_d D^(2n)/√n且C_d≠0。两原序列最终char0非零；未给同p约化非零或中心二阶Taylor非零。
+R306数学ac7c9d87/main4786ba95推成；07:23:31 API限流，远端全文/issue待恢复；G1/G2 OPEN继续。

@@ -70,3 +70,11 @@
 - Actual public pull: 38f290e78cb7033bcd8902ea881eea2e899d33f8 at 2026-12-10 07:15:13 UTC; both rules unchanged.
 - Issue85 comment: 7578387160.
 - Registered proof: 14934 bytes, SHA256 672dc425e0664b2605eb50d620491277ed8e20f7042da865ba5ddfcff8986d29; remote blob 00f001cc33e01ad6f3dd643bebcea270f703245b, complete body exact.
+
+## R306 — native publication; remote full read pending API reset
+
+- Mathematical commit: ac7c9d87ca4048824783d95aa45d95b74f9b888f.
+- Native pushed main: 4786ba956878f221da3ff8c89937743b0c8fc74d.
+- Actual pull: f4b6f9cd8881cc423abcc4b96d61f5c02bff4a00 at 2026-12-10 07:20:34 UTC; both rules unchanged.
+- Proof: 19210 bytes, SHA256 2f0b2b3aae6e8dc3d1c5348411db12cd81a163c02889243d5b737c95ce79cd7a.
+- Push returned success; the subsequent status refresh hit ENOSPC. A read with GIT_OPTIONAL_LOCKS=0 then reported clean status and the two commits above. API remote-file read at 07:23:31 UTC returned primary rate-limit 403. Remote complete-body comparison and issue comment are pending, not claimed complete.

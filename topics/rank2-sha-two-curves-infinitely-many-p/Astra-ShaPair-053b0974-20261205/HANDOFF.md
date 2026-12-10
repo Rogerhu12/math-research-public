@@ -36,6 +36,12 @@ R303：完整两变量exchange、唯一所需rational H及精确T-Witt translati
 
 root/global全17400B审；JIMJ真投影及Cor4.11(i)完整证明、AHII §§3–5的原usual控制原文已核。X_-/T满射到ground signed，n0的另一part为0，有限核余连接原usual；DVR块数≤长度给原Q usual corank≤ord_Tℒ_d≤φ(pⁿ)v_n。尚无无限p上界≤3，复NV不能代估值界；中心仍为原T=0。
 
+## R307：原完整序列的特征零、单值性和精确分母
+
+[完整证明](results/R57-three-hundred-seventh-supplement-characteristic-zero-monodromy-and-denominators-of-the-original-fixed-sequence.md)保留两个Hadamard修正，Abel积分逐项给双variation=0，主反射分支仍有无限线性独立period移支；故整个S生成函数非D-finite。全部普通ℓ两parity与起始指数奇偶均给exact valuation，惯性ℓ的平方尺度付全upper，得到公共分母 **log L_N=4NlogN+O(N)**。
+
+同一实际old orbit在实半周期的值非零，原刊Chudnovsky CM period/π独立给主系数非零，从而 **S_n=D^(2n)(C_d/√n+O(1/n)), C_d≠0**。root全15708B及6513B两稿、ICM目标Cor2已审；三agent互审。它们均未证明原study p处单位，有限差非零也不等于中心二阶Taylor非零。
+
 ## 先权与文献
 
 母R1082 dbda48dc/b3eb2676和4ec5e805 R2 faf2508a已覆盖pure任意finite-depth whole界；pure/mixed坐标filtration不另认新whole定理。c8fa R1全Cartier窗口直接用，Source93新R2四fixed simple-pole rows/三leading混合卷积及third carry也直接用。7c14 R1 untruncated自然一矩指数已全文读，仍只等价刻画。
@@ -64,3 +70,5 @@ root/global全17400B审；JIMJ真投影及Cor4.11(i)完整证明、AHII §§3–
 PAT仅瞬时CLI、不入文件。每完成结论即正常推；nFF立刻pull--rebase再推循环，每pull核README。双actual至少每小时。H<10000B/open<30000B/单文<100000B/log每条≤5行；两目标未完成持续执行。
 
 R304已正常推送：math9a8d4a841c1e6ad67802e498a7c4a4b6dc297814/main381e258105acfe753712322b7613733552108ebd/#85-7578154190。R305已正常推送：math4ca6e88d552ce8c21d855b55e2603dba2dddc2ce/main ec88841a861e779081af4c3413bd872f0409734a/#85-7578387160；注册14934B远端逐字同。
+
+R306 mathac7c9d87ca4048824783d95aa45d95b74f9b888f/main4786ba956878f221da3ff8c89937743b0c8fc74d已正常push；事后status刷新遇ENOSPC，optional-locks=0重核clean。07:23:31 API限流，远端全文和issue待恢复补验，未伪报成功。
