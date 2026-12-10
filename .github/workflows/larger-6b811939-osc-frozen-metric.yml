@@ -1,4 +1,4 @@
-name: Test true signed rolling centers and selected S4 macro material clocks
+name: Check physical annulus Dirichlet energies on the two frozen S4 whole connectors
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,8 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_opposed_centers_true_labeled_search.py, args: '40 8 9 0', word: signedActual1}
-          - {driver: quarter_screw_opposed_centers_true_labeled_search.py, args: '48 9 11 1', word: signedActual2}
+          - {driver: quarter_screw_true_annulus_dual_energies.py, args: '64 6 14 5 0', word: annulusMarkedFlux0}
+          - {driver: quarter_screw_true_annulus_dual_energies.py, args: '80 7 17 7 1', word: annulusMarkedFlux1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -57,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('8022849f9d046ecd8b6df86ca257bf637104b27b',3344)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('15f57678f21a5139e3f622b221c2a9888f019993',7813),('6fb30cfe393e333098be22ca47d13940dba257d0',15622),('f707e73e71004f17796f9553fd1f7fd78a147fcf',11936),('621e2051617302028d09caf69348d3305e7f043d',15333),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('d8572688fd81f4cdb2c72e1b8b120a5fdc01912a',8066),('81ba2ebe17e80066b0e48de1816c9c1fd0b392c9',5458)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -68,6 +68,19 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess,os,hashlib,zipfile
+          from io import BytesIO
+          Path('frozen').mkdir(exist_ok=True)
+          for ix,oid,size,sha in [(0,16398786626,6701,'9e3ef31a709ac73a4eb0768870964da16895dffbe9bd4b02408161e5bae7a5a7'),(1,16399601351,9645,'38a3abde416fe877c937c82961a78b48464b2bbc67c46d971794bcf46217e58f')]:
+              data=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(oid)+'/zip'])
+              assert len(data)==size and hashlib.sha256(data).hexdigest()==sha
+              with zipfile.ZipFile(BytesIO(data)) as z:
+                  names=[n for n in z.namelist() if Path(n).name=='real-saddle-hard-complete-world-connector.npz']
+                  assert len(names)==1
+                  Path('frozen/saddle-connector-'+str(ix)+'.npz').write_bytes(z.read(names[0]))
+          PY
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
@@ -82,7 +95,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-signed-center-real-labels-and-changed-clocks-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-two-frozen-full-annulus-dirichlet-stream-energies-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
