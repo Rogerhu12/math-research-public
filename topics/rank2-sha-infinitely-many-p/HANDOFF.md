@@ -45,3 +45,5 @@ Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全
 保真正指数2−3p与第三factorial，原g3=d_k(d_kx+2y)，完整第三权插值给g3²=9d_k⁴x²。结合第二权排除−3斜率，固定分裂ray上精确y=d_kx，并得第二块A2=d_kCk/p；不产生独立一导或第四权C/V²测试，无穷非零仍缺。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
 
 实际同步：2026-12-10 02:31:06 UTC，Actions run 48457067232 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b959a05ef391a7185485c11e4e7d19fdfd2e2497**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-10 02:35:42 UTC，原生部分克隆 `/workspace/scratch/rank2-sha-root-0152` 执行 `git pull --rebase --no-stat origin main`，已读 origin/main **a8d291545ca0c2318a4641f6a985d6dec64c0827**。相对已读 fdc98a42ea88b3381efe3eea918fd5a62af9fb95 的根 README 与本课题 README diff 均为空；两 blob 仍为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb。登记197已成功；下一批登记全深原整数二次矩、全首层同源图下降和原普通测试的完整 Cartier/旧标 residue。
