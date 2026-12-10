@@ -321,3 +321,5 @@
 - R940 已证明 [双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
 
 - R940 [空间腰的同极三次数与水平层](results/R940-one-spatial-waist-has-a-common-pole-with-three-positive-boundary-degrees-and-horizontal-geodesic-waists-retain-a-negative-first-jet-area-on-thin-bands.md)。两个必现交点簇的支撑值倒序，排除该口的直接双镜正径填盘。
+
+- [Full world two-jet approximation with exact terminal marks](results/R940-finitely-many-projected-levels-preserve-terminal-marks-in-a-spatially-complete-search-of-the-closed-torus.md). A finite projection protects the endpoint witnesses in a complete physical displacement space.
