@@ -21,3 +21,9 @@
 充分大p、任意环类tame、全部order p²野角色，正号即原225和5625各自中心非零。临界范数p²将两个粗糙理想相乘，逐模方向在长格行筛，另付有序分解、平滑例外和双截断。故原split首活动h≤2；惯性平tame第二层负号，仍为h≤3。[完整证明](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)。
 
 实际同步：2026-12-10 08:42:03 UTC，Actions run 48507052542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **89a06b72eb214ee621883b7c4d6946e53134f060**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1583：The anticyclotomic lift and exact cyclotomic Bockstein of the original prime unit
+
+对split p>7，d=v_p(π̄^{p−1}−1)−1，原v₀的p^d倍有实际反圆周全塔范数提升，cup回原barT；圆分无非零倍提升。n>d时j=1+(p−1)p^{n−1}的负H²为阶p^{n+d}循环群，原Bockstein生成pⁿ挠。未由单杯积推出整个严格群维数。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
+
+实际同步：2026-12-10 08:42:06 UTC，Actions run 48507052542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1604dbfc1fa0d616e94b5ba86f3bbe3628dfc5c1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
