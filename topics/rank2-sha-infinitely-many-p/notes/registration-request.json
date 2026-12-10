@@ -1,13 +1,20 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [],
-  "entries": [
+  "supplements": [
     {
-      "number": 1617,
-      "source": "notes/2026-12-10-the-full-wild-trace-zero-lattice-and-the-native-inert-heegner-coefficient-at-conductor-p-squared.md",
-      "result": "results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md",
-      "title": "The wild trace-zero lattice at conductor squared",
-      "summary": "惯性原系数为单位等价于第二层实际目标对数的指定驯投影及其野共轭生成完整迹零整格；赋值也给任意有限余长。"
+      "number": 1614,
+      "source": "notes/2026-12-10-a-single-signed-content-sequence-its-congruence-between-study-primes-and-the-support-of-the-taylor-quotient-minors.md",
+      "result": "results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md",
+      "title": "A signed content sequence and the support of Taylor quotient minors",
+      "summary": "同一个整数控制全部尺寸的分子理想支撑，增加q深度时其他因子有共同的带分裂符号同余。"
+    },
+    {
+      "number": 1615,
+      "source": "notes/2026-12-10-the-sharp-odd-shell-of-the-actual-inert-heegner-logarithm-and-the-extra-unweighted-digit.md",
+      "result": "results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md",
+      "title": "The sharp odd-shell coefficient of the original elliptic logarithm",
+      "summary": "任一偶数导子层的指定无角色和都精确读惯性原单位；固定逆参数权在更深奇数层额外提高一位精度。"
     }
-  ]
+  ],
+  "entries": []
 }
