@@ -541,3 +541,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - B：[薄负带上实际可行极点的切平移绕数](results/R940-an-open-set-of-admissible-pole-positions-carries-large-positive-mean-translation-winding-after-a-thin-saddle.md)。在未保护高曲率处选光滑曲率纹，全圈十五面积高度门对有界可行原点一致通过；可行极点窗的平均绕数线性增长。 共享负带计算工作流改为积分固定宽度的完整非圆肩并扫描终口相位。
 
 - A：[层价端点式](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)：同一正核保六行支撑价，交点出生处可导并可回到非平滑实价。
+
+- A：[四口极心投影中点均−1，须≥3，补全高度距离界](notes/2026-12-10-all-four-polar-translation-polygons-have-negative-midpoint-index-but-some-nearly-stationary-edges-need-a-distance-cover.md)。
