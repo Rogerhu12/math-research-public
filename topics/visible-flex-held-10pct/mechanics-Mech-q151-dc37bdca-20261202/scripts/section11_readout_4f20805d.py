@@ -37,7 +37,7 @@ def main():
                  'six_free_amplitude_sweeps_measured_extrema_and_subgrids',
                  'Q3_six_free_cycles_paired_angles_and_collapse_window']:
         check(name, 'mjs', ['--check'])
-    for name in ['H150_two_tangencies_error_transfer', 'pressure_needs_opposed_normals',
+    for name in ['H150_two_tangencies_error_transfer', 'pressure_needs_opposed_normals', 'minimum_horizontal_travel',
                  'isometric_scaling_direction', 'zero_ray_signs', 'free_phase_edge_slopes',
                  'reverse_AB_reference', 'H060_initial_amplitude_reactions']:
         check(name)
