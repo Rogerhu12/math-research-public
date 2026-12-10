@@ -47,12 +47,16 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-seventy-fourth-supplement-a-prescribed-nonzero-simultaneous-approximation-to-the-two-missing-coefficients.md)：用 $2t,3t,\ldots,(4t+2)t$ 上的真实周期比构成一个必非零数，同时读出所有匹配素数处除权平方后的常数和一次项。若 G1 失败，R354 权列上该数的对数高度至少 $t\exp(0.31\log t/\log\log t)$，插值本身只增 $O(t)$。
 
+## R375：直接外插目标周期，去掉参照分母
+
+[全证](results/R57-three-hundred-seventy-fifth-supplement-absolute-period-bounds-and-nonzero-interpolation-without-a-reference-denominator.md)：全部嵌入下，每个固定最优周期至多 $O_\epsilon(s^{1/2+\epsilon})$。只取目标除以二项式就有 R374 的非零外插和两个缺失阶；复数端指数小，给实际分母、整 Hecke 投影及显式旧迹的联合约束。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：R374 指定窗口读出额外两阶，须在这些真实周期上省去非研究位分母，或直接估计外插数高度。
+下一步：把 R375 的实际分母与固定 CM 中央系数、伴随值比较，核计所有非研究位的消去。
 
-最近读点：9cbb441120a15a2a202a2a895e742a2f7ab82c7c
+最近读点：ad2f23ebdd172f16114e27f176fd26f4eec771c6
