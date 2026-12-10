@@ -8,17 +8,11 @@
 
 ## A root：全周真推进与同一闭盘
 
-[原证明、实物及连续输入](https://github.com/Rogerhu12/math-research-public/blob/0f2a62ade66184bb8f19b5dbedd5cedb9c466a2a/topics/visible-flex-new-mechanism/HANDOFF.md)。[整肩联动](notes/2026-12-10-recomputing-the-actual-closed-wave-in-every-surface-step-cures-the-two-cell-focal-loss-on-both-maps.md)独谱.044779，前两胞真全角焦.967516，须实展到首抛物根并消一喷差.037144。[十二口六场检验](notes/2026-12-10-negative-quarter-loops-and-excessive-area-height-in-all-twelve-physically-developed-parabolic-mouths.md)全见局部反绕与面积超支，2.26/.018整绕虽2但负点距.09256。[该口变号全盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)独谱.074081。
+[原证明、实物及连续输入](https://github.com/Rogerhu12/math-research-public/blob/1a78665d57c9f2768badea875b538b865660cb96/topics/visible-flex-new-mechanism/HANDOFF.md)。[实物闭族](results/R940-the-new-424-noncircular-shoulder-closes-to-a-thick-moving-sphere-with-equal-mirror-lengths-by-weighted-flow.md)几何尚可但共同g未齐；[实口六场面积](results/R940-the-fifteen-coupled-boundary-areas-share-one-positive-weight-without-a-second-form-derivative-at-the-parabolic-edge.md)、[腰到出口账](results/R940-the-planar-waist-starts-with-an-exact-area-debt-and-opposite-characteristic-derivatives-alone-change-its-height-budget.md)。三层真闭盘重接新腰。
 
-[原盘新负段全强度深.00556已失焦，四比例均未到.216824，改后段六控](notes/2026-12-10-restarting-the-real-developed-frame-with-the-released-radial-density-crosses-focus-long-before-the-next-zero.md)。
+[截差.885的真肩越过首门：4096两段焦.962594/.958266，极高面积余+.04782484，两镜长账正；竖四分口残负点距1.45e−8。须将厚度写入高度账](notes/2026-12-10-the-actual-waist-with-the-prescribed-intercept-difference-crosses-the-first-polar-area-test.md)。
 
-[新两胞实末口](notes/2026-12-10-the-corrected-whole-wave-survives-its-true-second-cell-but-fails-off-center-immediately-beyond-it.md)：4096角在深.263322焦.968632，.264888近弱心超焦；按非零入口二阶换后段。
-
-[两个整圈新出口](notes/2026-12-10-two-directly-reshaped-postwave-intervals-reach-new-parabolic-ends-but-a-signed-area-gap-survives.md)：六径控与深度实解两入口，4096角焦.989841/.985232，但面积缺口2.05447/2.83987。转上游腰全角联解。
-
-[负肩面积账](results/R940-the-planar-waist-starts-with-an-exact-area-debt-and-opposite-characteristic-derivatives-alone-change-its-height-budget.md)：平面腰初亏显式正量；在正支撑高度窗内仅相向角梯度能增益，以两端六场计价。
-
-[反求真腰](notes/2026-12-10-changing-the-actual-waist-and-both-waves-together-recovers-most-of-the-polar-height-area-gap.md)：保差.885，4096角前后焦.94837/.96072，末面积极高缺口2.83987→.20820；须续同物。
+[内切球高度账](results/R940-the-interior-rolling-ball-spends-a-positive-amount-of-the-terminal-polar-height-gap-at-every-horizontal-moment.md)：已证须扣水平矩和/L，新实口有限值至少.36775，余仅.06886，继续改输入。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
