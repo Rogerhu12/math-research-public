@@ -1,35 +1,36 @@
-name: Verify every pair of rolling contacts on the true transverse beta rim
+name: Construct a full physical support cap on the swept Beta rim
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-all-ordered-supporting-center-pairs-on-the-genuine-transverse-beta-rim.json
+      - topics/visible-flex-new-mechanism/computations/20261210-full-physical-positive-cap-on-the-actual-swept-transverse-beta-rim.json
 permissions:
   contents: read
   actions: read
 jobs:
-  exposure:
+  cap:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_compare_every_pair_of_inward_rolling_centers_on_the_actual_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-all-ordered-supporting-center-pairs-on-the-genuine-transverse-beta-rim.json
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
+            /topics/visible-flex-new-mechanism/computations/20261210-full-physical-positive-cap-on-the-actual-swept-transverse-beta-rim.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48529915077
-          artifact-ids: 16398404462
+          run-id: 48526952852
+          artifact-ids: 16395566915
           merge-multiple: true
           path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_compare_every_pair_of_inward_rolling_centers_on_the_actual_transverse_beta_rim.py topics/visible-flex-new-mechanism/computations/20261210-all-ordered-supporting-center-pairs-on-the-genuine-transverse-beta-rim.json report input
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py topics/visible-flex-new-mechanism/computations/20261210-full-physical-positive-cap-on-the-actual-swept-transverse-beta-rim.json report input
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: ordered-true-parabolic-rim-pair-exposure
+          name: physical-thermal-cap-on-the-swept-beta-rim
           path: report/
