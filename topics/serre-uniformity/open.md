@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-original-two-division-cubic-in-the-three-isogeny-descent-of-the-width-six-mordell-curves**（已证明）：[完整证明](results/R2119-the-original-two-division-cubic-in-the-three-isogeny-descent-of-the-width-six-mordell-curves.md)。任意原 K、p≡1 mod 3 的真宽六靶，在指定局部条件下双方三同源 Selmer 维数由一个实际类群三秩及 b mod 9 确定。原二标域给出首侧非零线。维数 (1,0) 时秩一等价于在原三次域迹零平面表示 2s/b，且秩一时两曲线的三主 Sha 消失。
+
 **R2119-a-fricke-trace-at-108-for-both-signs-of-the-original-prime-discriminant**（已证明）：[完整证明](results/R2119-a-fricke-trace-at-108-for-both-signs-of-the-original-prime-discriminant.md)。B 为 y²=x³+4。所有 p>37、p≡2 mod 3 都有 B^(p*) 解析秩恰一。实际旋转域 M 的 [zb]=2 因而有 X≪εp^{15/8+ε}log(2p(1+h(J)))，大整点全排，含二标域 M 的两个附加角。
 
 **R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module**（已证明）：[完整证明](results/R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module.md)。实际 K=M，q≥5 无正奇阶 1728 接触。任意已达 m=pʰ 都有 m²≤128∏(q+1)，积只遍历 3∤v_qJ 的 q≥5，各用一次。各原深度积 P 同时满足 P^{2/3}≤128∏(q+1)，同三次伴侣可取 P²。含任意分母。
