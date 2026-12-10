@@ -43,9 +43,10 @@ def metric(T):return T@T.swapaxes(-1,-2)
 class Values:
     def __init__(self,K,t,g,proj):
         self.g=g;self.t=t;self.raw=K/DEN
+        weights=getattr(proj,'weights',Weights)
         j,a=time_row(g['maps']['knots'],t)
         self.b=a@(g['maps']['centers'][j:j+2]/int(g['maps']['denominator']));self.b2=self.b@self.b
-        ba=g['BA'];Z=ba.jets(self.raw);self.wa=Weights(ba,proj)
+        ba=g['BA'];Z=ba.jets(self.raw);self.wa=weights(ba,proj)
         T=Z[:,1:3];G=metric(T);w,_=coordinates(self.b,Z[:,0])
         measure=np.sqrt(np.linalg.det(G))/w**2
         self.s=np.sqrt(g['astar']/measure.mean());self.area_ratio=measure/measure.sum()
@@ -54,10 +55,10 @@ class Values:
               self.area_ratio[:,None]*invT[:,0],self.area_ratio[:,None]*invT[:,1]])
         if 'material_map' in g:y,J=g['material_map'](g['q'],t)
         else:y,J=mapped(g['q'],t,g['f'],g['c'],g['ix'],g['chart'])
-        BM=Basis(y,*SH,1);self.Zm=BM.jets(self.raw);self.bm=Weights(BM,proj);self.J=J
-        BV=g['BG'];self.Z=BV.jets(self.raw);self.bv=Weights(BV,proj)
+        BM=Basis(y,*SH,1);self.Zm=BM.jets(self.raw);self.bm=weights(BM,proj);self.J=J
+        BV=g['BG'];self.Z=BV.jets(self.raw);self.bv=weights(BV,proj)
         bh=g['BH'];self.hT=bh.jets(self.raw)[:,1:3].reshape(*g['hgrid'],2,3)
-        self.bh=Weights(bh,proj);self.ph=Periods(self.hT)
+        self.bh=weights(bh,proj);self.ph=Periods(self.hT)
 
     def spectral(self,indices=None):
         z=self.Zm;T=z[:,1:3];w,_=coordinates(self.b,z[:,0])
@@ -88,7 +89,7 @@ class Values:
         sgn=np.array([-1.,1.,-1.,1.]);eps=g['D']/10
         ratio=eps*(truek*sgn[None]).ravel()
         ids=np.argsort(-ratio)[:66] if indices is None else indices;site=ids//4;side=ids%4
-        out=np.zeros((len(ids),ND));z=np.arange(len(x))
+        out=np.zeros((len(ids),len(self.da)));z=np.arange(len(x))
         invG=np.linalg.inv(G);common=(invG@(T@u[:,:,None]))[:,:,0]
         for mode in range(4):
             take=np.flatnonzero(side==mode);j=site[take]
