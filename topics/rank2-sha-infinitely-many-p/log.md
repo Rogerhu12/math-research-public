@@ -175,3 +175,5 @@
 2026-12-10 06:52:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：Split admissible primes and the actual finite-to-singular cup。全部辅助素可改为E[p^a]真分裂、所有原有限Selmer类及η当地为零，同时保p-unit原primitive singular项和完整compact对偶分离。实际有限—奇异杯积残数是u·indℓ(v0)η(Fℓ)=0；非零分离来自全局二阶中央cochain，未把H²杯积当作原H¹ Kolyvagin类或推出Sha上界。完整源稿已逐字收录正式证明。
 
 2026-12-10 06:53:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1576补证：A logarithmic saving in the total height of the unmodified original product。原中央toric functional为零在两个真实old坐标各自删除χ=χ^c角色；完整signed split-divisor和的有限角色majorant两槽均值指数≤2/3。Henriot判别式一致上界且研究p的primitive项精确为零，给原未改Ω_N的全部地方总height≪|V_N|(log 2N)^(1/3)。保全部外素，仍有N²量级未压过坏研究位整除。完整源稿已逐字收录正式证明。
+
+2026-12-10 06:53:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1576补证：All small split denominators removed while retaining simultaneous marked tangents。固定11偶球上的ordered雙旗Ramanujan估计配真正维二下界筛，用norm成本Y^16的共同rotation池同时消每个原项全部split ℓ≤Y估值，保12标、180旧字母和全部研究p^{2h}右核。新点同原切向但可在11离开integral shell；余外素Y<ℓ≤121N²Y^16，全部height成本显式计入，未冒称原Ω相等或有限全局支撑。完整源稿已逐字收录正式证明。
