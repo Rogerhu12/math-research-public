@@ -42,3 +42,13 @@
 非快进后已实际 rebase；已读 origin/main=158850435dc648957cbf338cc1a2d4e2649b195c，时间 2026-12-10T10:40:34.071829+00:00，两 README 无变。
 
 非快进后已实际 rebase；已读 origin/main=6c37e27b0eb49b6a94e29473f04b8b20164f7c93，时间 2026-12-10T10:40:50.048572+00:00，两 README 无变。
+
+## 本次完成：same_class_angles_and_weighted_product
+
+**R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths**（已证明）：[完整证明](results/R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths.md)。任意 h(K)>1 的原旋转域，同类裂素同层计数给 T/t≪√D log³(2D)。按复角分组，全部增强深度积从 D^(24+o(1)) 降到 D^(18+ε)，以 1/gcd(12,p+1) 加权的积 ≪D^(3/2+ε)，有效；任意原分母。
+
+重读 R2118 同类计数及有限环恒等式；大类数 dyadic 合并改取 Z=√D H³，单对整数先在复嵌入压缩再同时计入。上次工作流提交 f2c7150b 的十次非快进已全部重放并记录。 当前原生重连失败，已核索引未落地，按规则8用小文本接续。
+
+本次实际同步：run48414366706/job149087259453 actual git pull --rebase：公2026-12-10T10:43:00Z已读830390c6b4029a00e99d6cc36026ea3b0aae0bd2，私2026-12-10T10:43:08Z已读f8df164c0e3b35108397a8f5fed7a588e43bef33；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

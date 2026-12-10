@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-same_class_angles_and_weighted_product-70bf1da6535e.md](notes/2026-12-08-open-before-same_class_angles_and_weighted_product-70bf1da6535e.md)；未付量词均保留。
+
+**R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths**（已证明）：[完整证明](results/R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths.md)。任意 h(K)>1 的原旋转域，同类裂素同层计数给 T/t≪√D log³(2D)。按复角分组，全部增强深度积从 D^(24+o(1)) 降到 D^(18+ε)，以 1/gcd(12,p+1) 加权的积 ≪D^(3/2+ε)，有效；任意原分母。
+
 **R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign**（已证明）：[完整证明](results/R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign.md)。每个原 Gaussian 异常 p>37 若 3∤v_pJ，则必有 q≥5 异于 p 且 v_qJ>0 非三倍，任意二挠号、V、分母。因而二挠号域 M=Q(√−3) 下，J 立方类由 2,3,p 生成则 E[p] 全满，27 类全排，不限商域。
 
 **R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class**（已证明）：[完整证明](results/R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class.md)。二挠号域 M=Q(√−3)，[J]=[2^a3^bp^e]、e=1,2，不设 CM 匹配。全排十六混合类；余者 K=Q(i)、p≡35或71 mod72、原二分域 M(∛p)，J=1728(1−y²) 且 v₂y,v₃y≥2、可令 1−y 为有理立方，二处惯性 Q₈。
@@ -21,24 +25,6 @@
 **R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts**（已证明）：[完整证明](results/R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts.md)。非 CM 原 E，J 非立方且 q≥5 时 3|v_qJ、J−1728 的正赋值皆偶，则所有 p>37 满射。二挠号可变、含奇阶极、不需 CM 匹配。若二挠号域为 Q(√−3)，连同 R2005 全部九类均排。
 
 **R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels**（已证明）：[完整证明](results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md)。实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
-
-此前完整页面保存在[2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md](notes/2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md)；未付量词均保留。
-
-**R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison**（已证明）：[完整证明](results/R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison.md)。K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单位平、二处真三次且 p 端差为非平三次时，把 δ_k 加入扭角。种子 a≤p^(1−ε) 上，任加同一正密度类的任意非空有限集作真实导子均排除。新素满足 1 mod p 且在 M 分裂，允许真极；类独立于种子。
-
-**R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes**（已证明）：[完整证明](results/R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes.md)。实际共同 Eisenstein 2P 比较中，非立方 J 的立方类必含 P 外素数；包含任一单独 p 的 p、p² 两类，p≡−1 mod9 也全排。另排 {2,3} 支撑八个非平凡类。S 为立方类素数积时，三处未歧 P²<24S，分歧时用两个互补整元及有理平移给显式 P²≪S^(4/3)。
-
-**R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md)。真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
-
-**R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes**（已证明）：[完整证明](results/R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes.md)。实际 K=Q(√−3)、3∤vₚJ，三处真野分歧的相消角与裸角。3^(e−1)c≤p^(1−ε) 的种子上，可从同一正密度类任加有限多导子素因子，仍 h(J)≪p^(2−ε/4)log²p，Σ_{r≥p}h_r=1 且 log den(J)^(1/p)≫p^(1/3)。全部真极的 p 次根及导子处全部正接触各整除仅依 p 的整数；裸角不需满惯性。
-
-**R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test**（已证明）：[完整证明](results/R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test.md)。三处未分歧的负判别式二阶点三次数域内，固定本原标记理想且 v₃J>0 时至多两个 J（单位检验可降至一），容许任意极深。单坏 q≡19 mod24 必有范数二迹零主生成元，3∤h(−q) 时每 q 至多两值；q≡7 mod24 给实虚两侧指定消类和四次主理想排除。
-
-**R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers**（已证明）：[完整证明](results/R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers.md)。任一已供的真实秩零尖点分量、φ 在 C[t] 非平凡时，全部 q≥5、q≠p 的真正匹配正接触乘积（全赋值）整除一个显式整数。单张 log≪p² log p；遍举所有标准资料的统一整数 log≪p¹¹ log p。未修剪的纯主分裂类适用，含 q|(p²−1)，无互素余部和原分母限制。未排除完全落在容许因子内的输入。
-
-此前完整页面保存在[2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md](notes/2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md)；未付量词均保留。
-
-**R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences**（已证明）：[完整证明](results/R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences.md)。同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
 
 ## 已核对但不计新增覆盖的结构结果
 
