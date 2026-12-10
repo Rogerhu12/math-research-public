@@ -2,20 +2,41 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1646,
-      "source": "notes/2026-12-10-the-three-prime-kolyvagin-class-from-the-mixed-bockstein-and-a-finite-localization.md",
-      "result": "results/R1646-the-top-digit-and-a-third-heegner-conductor.md",
-      "title": "The three-prime Kolyvagin class from finite localization",
-      "summary": "两旧导子的一阶提升障碍和新导子处局部值给出标准三素导数；旧指数二且两型独立时覆盖原剩余群的每条线。"
+      "number": 1649,
+      "source": "notes/2026-12-10-the-complete-tame-average-of-the-additively-translated-logarithmic-tangent-through-its-second-digit.md",
+      "result": "results/R1649-the-additive-convolution-and-translated-ordinary-tangent.md",
+      "title": "The complete tame average of the translated tangent",
+      "summary": "从两个不同单位平移恢复原切向前两位，并确定驯平均卷积模平方的完整格。"
+    },
+    {
+      "number": 1648,
+      "source": "notes/2026-12-10-individual-norm-thirteen-translates-and-two-integral-unit-coordinates-for-the-original-section.md",
+      "result": "results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md",
+      "title": "Individual translates and the two unit coordinates",
+      "summary": "十三同源各平移与逐层相位明确，原导数化为固定二次域两单位坐标的对数导数差。"
     }
   ],
   "entries": [
     {
-      "number": 1650,
-      "source": "notes/2026-12-10-the-whole-primary-in-the-three-conductor-fields-and-one-localization-line.md",
-      "result": "results/R1650-the-three-conductor-primaries-and-the-localization-depth.md",
-      "title": "The full three-conductor primaries and the exact localization depth",
-      "summary": "三导子所有好斜率的通常主部有同一表示。允许的正号局部线可整体实现恰等于原主部有限，且非零局部化所需阶数恰比原指数多一层。"
+      "number": 1651,
+      "source": "notes/2026-12-10-a-no-loss-heegner-flag-in-every-residual-dimension-and-an-upper-bound-from-one-initial-trace.md",
+      "result": "results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md",
+      "title": "A no-loss Heegner flag in every residual dimension",
+      "summary": "任意剩余维数下，真实初始阶给出原Sha[p]维数上界；指数不增的导子旗标逐次给出一组基及末端迹零簇的整个主部消失。"
+    },
+    {
+      "number": 1652,
+      "source": "notes/2026-12-10-the-terminal-heegner-lines-and-the-exact-localization-rank-in-every-residual-dimension.md",
+      "result": "results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md",
+      "title": "Terminal Heegner lines and the exact localization rank",
+      "summary": "原p挠维数为n时至少实现p的n减一次方条末端线；正号的全局可达局部维数为n减原余秩再减该线在有限商的维数。"
+    },
+    {
+      "number": 1653,
+      "source": "notes/2026-12-10-the-exact-opposite-prime-denominator-of-the-single-original-ordinary-tangent-approximation.md",
+      "result": "results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md",
+      "title": "The opposite-prime denominator of the original ordinary tangent",
+      "summary": "同一原切向数的对侧分母精确给出全部μ与λ，利用Lucas逐位展开确定首指数。"
     }
   ]
 }
