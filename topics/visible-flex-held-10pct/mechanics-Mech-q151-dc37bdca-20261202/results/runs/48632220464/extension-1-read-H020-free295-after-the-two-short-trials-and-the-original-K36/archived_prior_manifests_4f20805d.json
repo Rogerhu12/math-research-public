@@ -1,0 +1,8 @@
+{
+  "source_commit": "cfcc309b8d802510561ddf4a3ab26d2d49702809",
+  "retained_current_manifest": "results/runs/48632220464/extension-1-read-H020-free295-after-the-two-short-trials-and-the-original-K36/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2949,
+  "tracked_directory_before_bytes": 199974266,
+  "registry_sha256": "27d71bb357497a341877464db812ffdaf75fcc8a3ec9b3b0bb4896d274f568f8"
+}
