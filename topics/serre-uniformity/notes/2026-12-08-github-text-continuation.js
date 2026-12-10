@@ -41,6 +41,14 @@ function createSerreContinuation(tools,store,load,text){
   }
   files["open.md"]=insert(base["open.md"].content,"## 已付的新消费者",false);
   files["GAPS.md"]=insert(base["GAPS.md"].content,"## 本次严格改进的输入依赖界（非绝对覆盖）",false);
+  if(bytes(files["GAPS.md"])>=95000){
+   const n="GAPS.md",archive="notes/2026-12-10-gaps-before-"+kind+"-"+base[n].sha.slice(0,12)+".md",body=files[n];
+   files[archive]="# 完整缺口接续档\n\n源页：GAPS.md。已证输入界与当时未付量词完整保留；相对链接按目录调整。\n\n"+base[n].content.replace(/\]\((?!https?:|#|mailto:|sandbox:)([^)]+)\)/g,(_,p)=>"](../"+p+")");
+   const start="## 本次严格改进的输入依赖界（非绝对覆盖）",end="## G12固定行的已证特征p结构（外素共同单位未付）";
+   const a=body.indexOf(start)+start.length,b=body.indexOf(end,a);
+   if(a<start.length||b<0)throw Error("Missing GAPS archive sections");
+   files[n]=body.slice(0,a)+"\n\n此前全部已证输入界及各自边界保存在["+archive.split("/").pop()+"]("+archive+")；下方全部全局未付量词和结构缺口原样保留，旧结果不重计。\n\n"+body.slice(a,b).trim().split("\n\n").filter(Boolean).slice(0,10).join("\n\n")+"\n\n"+body.slice(b);
+  }
   for(const [n,start,end] of [["open.md","## 已付的新消费者","## 已核对但不计新增覆盖的结构结果"]]){
    if(bytes(files[n])<40000)continue;
    const archive="notes/2026-12-08-"+n.replace(".md","")+"-before-"+kind+"-"+base[n].sha.slice(0,12)+".md",body=files[n];

@@ -56,3 +56,10 @@
 实际pull回执：run48414366706/job148932357409 actual git pull --rebase：公2026-12-10T05:47:36Z已读53c559a5419df0f91b9e48a2892d701db231f56c，私2026-12-10T05:47:45Z已读568d948098edf09c29c791fdf556d3e09c720c99；根/题/私根README blob核对无变。
 
 原生实际 git pull --rebase 已于 2026-12-10T05:51:44.281068+00:00 完成；已读 origin/main=bfc3ca04b86f5a30190909fd9e3617c37d067b00，根与本课题 README blob 核对无变。
+
+2026-12-10 05:59:40 UTC / Astra-serre-272e3495-20261206：results/R2119-subpolynomial-counts-at-a-fixed-two-division-sign-or-rotation-field.md完整证明及接续记录同步。
+固定任意有符号平方自由d，对全部H(t)≤X的原非CM J=1728+dt²，存在任意p>37异常的参数总数≪d,ε X^ε；亦对任意固定有限旋转域名单内全部H(J)≤X的原j成立，含九个类数一域、任意分母。整数参数/整数j得到exp(C logX log₃X/log₂X)显式增长率。实际两分判别式只允许有限K；原全层有限域扭曲给trace零残类≪q/p，射影行列式筛同时处理分子分母，MW只付log高；有限小p窗口用Faltings。计数常数含非有效有限窗口，不给逐点素界，稀疏无限异常序列及全部移动K仍未排除。
+核验与边界：root全文逐式复核；aux独立全审通过。直接读取Masser–Wüstholz原预印本及期刊首页、Bajolet–Sha Th1.2、Castryck–Hubrechts、Cojocaru–Grant–Jones Definition3/Main Theorem、Zywina Prop7.5；完整写出有限域descent与centralizer基计数、射影larger sieve、固定AP素数权及整数区间。无数值运行；未把密度零冒充绝对覆盖。接续脚本增加GAPS已证界区块归档，全部其余未付量词原样保留。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T05:52:18.287240+00:00已读1c1f3729d0245fa4d5112a24922be2e97e0d85c5；run48414366706/job148932357409私库actual git pull --rebase：2026-12-10T05:47:45Z已读568d948098edf09c29c791fdf556d3e09c720c99；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T06:00:07.063339+00:00 完成；已读 origin/main=56472d069de11ec7474fa9e32eea6694a829ac04，根与本课题 README blob 核对无变。

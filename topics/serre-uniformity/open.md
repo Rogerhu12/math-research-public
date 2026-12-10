@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-subpolynomial-counts-at-a-fixed-two-division-sign-or-rotation-field**（已证明）：[完整证明](results/R2119-subpolynomial-counts-at-a-fixed-two-division-sign-or-rotation-field.md)。固定任意有符号平方自由d，对全部H(t)≤X的原非CM J=1728+dt²，存在任意p>37异常的参数总数≪d,ε X^ε；亦对任意固定有限旋转域名单内全部H(J)≤X的原j成立，含九个类数一域、任意分母。整数参数/整数j得到exp(C logX log₃X/log₂X)显式增长率。实际两分判别式只允许有限K；原全层有限域扭曲给trace零残类≪q/p，射影行列式筛同时处理分子分母，MW只付log高；有限小p窗口用Faltings。计数常数含非有效有限窗口，不给逐点素界，稀疏无限异常序列及全部移动K仍未排除。
+
 **R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class**（已证明）：[完整证明](results/R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class.md)。任意非立方类A、任正整数n（奇偶均可）、任大下界，构造同一精确活动V的两对偶立方类真实圆锥，在任意r≡23 mod24且r∤A的迹3余盘内每个原非CM点全p>37满像。全部新q≡1 modr使真实block局部为平方，配合三次resolvent与Hasse互反实现原点及固定真S4域；几何参数覆盖A4与2/各ℓ≥5全层无共同商，HIT带弱逼近在同圆锥给无穷元每个素ℓ均满。固定V仍有无界分母/移位平方类，但该末段的浅极不冒充全深极。cube和n=0仅记录Lemos旧覆盖；未排任意原J。
 
 **R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family**（已证明）：[完整证明](results/R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family.md)。预先任取精确正分母 D≥1、任一实方向 ε=±、任意 r≡23 mod24且r∤D，给非空整数同余进程 J=1728+ε(m²+r)/D；进程中每个非CM原曲线全p>37满像，并有无穷元在每个素数均满像。δ=(εD/r)正取真实迹3、负取迹2，所有活动1728素由二次norm强制在r为平方，使每个可能K惰；可同时指定任多任大的正奇接触及排除有限其它接触。全部极及其深度是原输入D：含整j、一个奇深极L^{p^h}与其p^h次幂Tate参数。23的两迹给手算表；小素由二次参数覆盖的真实PSL不交及整数HIT。旧norm pencil的整元/双深极不重计；新增任D精确、双实号和同一进程的全素满像，未覆盖任意分子。
