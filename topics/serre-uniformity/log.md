@@ -317,3 +317,10 @@
 原满Nns的全部g非平凡偶角无需再扫描未知primitive cusp行：写−j≡u=a+bp (1≤u<p²−1)、d=(a+b)mod(p−1)，只要原曲线有任一浅真极，整条marked角的所有真极估值被p整除当且仅当a+b≤p−5，或d≤p−5且p|num(B_{d+2})。以四点Gram/Lucas证明非canonical tuple有单位因子、affine Gauss项精确估值0/1、scalar Bernoulli项含d0/p−3端点、canonical两角的原始cusp坐标缴足全部充要性；Frobenius交换digits不改判据。因而有浅极时全部scalar j≡2(modp−1)输入消失；若好惰ℓ的−ℓ生成signed scalar群，整个ordinary marked residue必零，不能再从该辅助素处索取非零见证。此闭合输入分类及来源边界不计新增原p覆盖；own-prime jet测试仍必须同时满足。
 核验与边界：根完整独核6k分类稿：正幂和区间无重叠、Gauss乘共轭=p仅用于积分估值、最大偶j清分母、全部Bernoulli端点及canonical例外；补上signed scalar强制零的同一原Frobenius消费者。所用canonical等号已发布7fe132f9，finite-jets与131脚本已发布350cb1ac。环境离线按根规则8小文本继续；实际pull回执未过期。原绝对一致性仍未完成，继续131已完成CI的实际消费者和原指定Jacobian点。
 实际pull回执：run48414366706/job148897732742 actual git pull --rebase：公2026-12-10T04:25:36Z已读ae736519475439cffe9662ba4dad286c756780c9，私2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；根/题/私根README blob核对无变。
+
+2026-12-10 04:44 UTC / Astra-serre-272e3495-20261206：results/R2119-an-ordinary-plane-detected-at-787-for-every-upper-cubic-131-fiber.md完整证明及接续记录同步。
+公开Actions48471510854逐一支付p131上三次原纤维安全角非零：787的726/726、523的715/715均有实际见证。故原满Nns、ν≥1、787惰于实际K时，任原分母均迫指定(g−1)[w]在普通131分裂二维商非零；523同理需原非极，两者允许辅助处非二次潜好。与整个原p∞扭点塔无交；非假设类群另有类再推出。实际命中k只6650/20/800，norm-one角色阶66/33。新面在C3/C5/C13三方向同时新，相应交错p类数长度≥2；与分圆irregular类独立，普通p分裂秩≥3。源码/完整stdout SHA及run/job正文保留，不提交可再生表。此为原131分支的确定消费者，全部原p绝对界仍未付；继续送入原扭曲Jacobian的指定Q点。
+核验与边界：根执行前完整核两脚本及coverage，执行后读两个success job的完整JSON日志、summary及checksum；height/aux独核下降与实际指数列。无额外数学运行。Kummer相对类数公式已直接查作者推导，正文含p整性端点。环境恢复，按规则8优先原生；非快进actual rebase后循环推送。
+实际pull回执：run48414366706/job148897732742 actual git pull --rebase：公2026-12-10T04:25:36Z已读ae736519475439cffe9662ba4dad286c756780c9，私2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；根/题/私根README blob核对无变。
+
+原生实际 git pull --rebase 已于 2026-12-10T04:43:24.097588+00:00 完成；已读 origin/main=2db81915edb0f8da431ade76eb12592b0e30cede，根与本课题 README blob 核对无变。
