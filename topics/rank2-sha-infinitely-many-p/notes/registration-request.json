@@ -1,31 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "bb323cc5d0240dce0d90450cd0d930288c05af82",
+  "reviewed_commit": "455afadbcb2b2e7350d88f1dbf54f296e57b750d",
   "supplements": [
     {
       "number": 1571,
-      "source": "notes/2026-12-10-positive-density-split-valuations-and-saturated-kummer-blocks-in-the-fixed-multiplicative-eichler-coefficients.md",
-      "source_blob": "745aba1757f9082f172ffe8fb9b8261d46076699",
+      "source": "notes/2026-12-10-removing-the-complete-cm-euler-factor-with-a-single-fixed-jacobian-logarithm.md",
+      "source_blob": "12e903d1532a8dc5992286f0544b3f4ec93d563f",
       "result": "results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md",
-      "title": "Positive-density first split valuations in the actual primitive products",
-      "summary": "由原89非零推出非零split valuation theta，固定ray每新λ在A Nλ+B首次以同一d≠0出现。前X原乘积rank≫X/logX，并在任意指定p^k||n的真primitive quotients保持饱和三角Kummer矩阵；坏p使它们在p全分裂，全局独立尚未排此局部情形。"
+      "title": "Removing the complete CM Euler factor with a fixed Jacobian logarithm",
+      "summary": "固定代数Jacobian对数Z满足真CM二阶Euler恒等式；γ=−48D log(g)F′/δ是唯一消去全部负斜率的标量，完整Dwork指数整性成立。γ仍为各p局部周期，未识别为固定代数点之对数。"
     },
     {
-      "number": 1569,
-      "source": "notes/2026-12-10-one-explicit-rational-minor-at-any-finite-collection-of-study-primes-and-its-denominators-at-the-other-primes.md",
-      "source_blob": "b94ba53a15fad69a465bfccb686368808ce553c6",
-      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
-      "title": "One explicit minor at many study primes and the actual external denominators",
-      "summary": "固定同一nearby-row子式列n_jL在共同深尺度各native p有唯一最小置换，精确去真factorial后好斜率d、坏普通≥2d/惯≥2d+1。Ônishi完整Hurwitz整性付全素清分母；任有限外素的同minor亏有真线性主项，原raw分母无统一e^(CL)界，尚未得全局严格矛盾。"
-    },
-    {
-      "number": 1570,
-      "source": "notes/2026-12-10-the-rank-zero-coefficient-144-form-in-the-physical-moment-and-its-rational-winding-symbol.md",
-      "source_blob": "a553a5254cfca684eb4704d5438a7a7a004354cc",
-      "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
-      "title": "The physical coefficient-144 carrier and a fixed rational winding symbol",
-      "summary": "真实R*=a22500/a22500(0)保原F′并将唯一carrier换成rankzero E144。全old平方筛经固定T7,T13与非零绕行积分精确读9/20倍原标量。K(∛10)之level300 Artin给三重积L144²·L22500·L225；degree27 isogeny对全部usual主部精确返回，三非零中心因子已付，原导数仍未知。"
+      "number": 1571,
+      "source": "notes/2026-12-10-the-overconvergent-angular-differential-and-its-exact-cm-cohomology-component.md",
+      "source_blob": "9b8b7644dd54dcedadceec6a5875f705c8800215",
+      "result": "results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md",
+      "title": "The genuine overconvergent angular differential and its CM cohomology component",
+      "summary": "对固定正密度惯性素数集，原完整角导数是真正严格邻域的过收敛尖形式。全q估计给唯一低斜率CM投影κF′f；余差在普通wide open有真实原函数，cup pairing精确读F′，尚未证明该配对跨p非零。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1572,
+      "source": "notes/2026-12-10-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class-and-its-comparison-with-the-hamilton-first-moment.md",
+      "source_blob": "c5cda4c4c34b639d2b208886007e0b1023e49d5c",
+      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
+      "title": "The four ordinary refinements of the fixed cubic diagonal class",
+      "summary": "固定(f144,g300,g300)在三循环p的Castella类保Hsieh真实(10,81,1)、U10与trace。四refinement仅++之reversed分量达E225，底层类非零等价整个usual Sha有限；primitive Katz交叉乘精确比较原ordinary Hamilton一导，尚无跨p非零。"
+    },
+    {
+      "number": 1573,
+      "source": "notes/2026-12-10-the-common-divisor-in-a-multiplicative-interval-of-the-actual-rank-zero-reference-derivatives.md",
+      "source_blob": "d535fb1ab6d8c8cd8a50598367a615938aed9c83",
+      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
+      "title": "Common divisors of the actual rank-zero reference derivatives",
+      "summary": "真实a5625整数导数的整乘法区间gcd仅支于小惯性素数；椭圆函数V(2z)/V(z)^4排大q，真实Katz与Newton公式付精确惯性线性主项及O(√N logN)余量。仅为同一固定参考整块，未冒充单个或增长stride分母界。"
+    }
+  ]
 }
