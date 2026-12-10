@@ -1,4 +1,4 @@
-name: Correct the attained actual world and its whole positive disk together
+name: Release both attained actual worlds with finite common rotated loads
 on:
   push:
     paths:
@@ -24,6 +24,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_move_a_positive_complete_material_disk_on_the_certified_fifth_sphere_cap_and_differentiate_all_three_gram_entries_against_its_true_initial_world.py
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_true_radial_seams_and_angular_extrema_of_the_last_27_step_macro_waist_cap_against_its_unchanged_physical_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_world_positions_and_a_positive_material_disk_with_full_relative_tensor_cones_on_the_attained_fifth_sphere_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_and_terminal_caps_with_a_common_rotated_finite_material_displacement_on_the_actual_86_step_world.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -41,50 +42,15 @@ jobs:
           gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
           echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
           python -m zipfile -e finite.zip finite
-          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16355745565/zip > positive.zip
-          echo "9508096ae098ec537f9e2a7eabf449c5049b4ef47c8bb6eb8946880f0dd1c615  positive.zip" | sha256sum --check
-          python -m zipfile -e positive.zip finite
-      - name: Restore the actual completed physical continuation
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PARENT_RUN: '48447330581'
-          PARENT_SHA: 'f9ada13addab28dafa13af4fcea6d06d2f22f3fe'
-        run: |
-          set -eu
-          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_correct_world_positions_and_a_positive_material_disk_with_full_relative_tensor_cones_on_the_attained_fifth_sphere_cap.py
-          for attempt in $(seq 1 120); do
-            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PARENT_RUN" > parent-run.json
-            test "$(jq -r .head_sha parent-run.json)" = "$PARENT_SHA"
-            if test "$(jq -r .status parent-run.json)" = completed; then
-              break
-            fi
-            sleep 60
-          done
-          test "$(jq -r .conclusion parent-run.json)" = success
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PARENT_RUN/artifacts" > parent-artifacts.json
-          test "$(jq '.artifacts|length' parent-artifacts.json)" = 1
-          artifact=$(jq -r '.artifacts[0].id' parent-artifacts.json)
-          digest=$(jq -r '.artifacts[0].digest|sub("^sha256:";"")' parent-artifacts.json)
-          test "${#digest}" = 64
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip" > actual-parent.zip
-          echo "$digest  actual-parent.zip" | sha256sum --check
-          python -m zipfile -e actual-parent.zip finite
-          saved=$(find finite -name actual-015-closed-cap-after-focal-exchange.npz -print -quit)
-          if test -z "$saved"; then
-            receipt=$(find finite -name actual-015-focal-exchange.json -print -quit)
-            test "$(jq '.history|length' "$receipt")" = 0
-            echo "The physical continuation accepted zero steps; restoring its actual 47-step parent"
-            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16354107182/zip" > previous.zip
-            echo "2e10fe0cbc5f98ead02488e3acc80f16967ba2390b701acf915ea113583a2c9d  previous.zip" | sha256sum --check
-            python -m zipfile -e previous.zip finite
-          fi
-          saved=$(find finite -name actual-015-closed-cap-after-focal-exchange.npz -print -quit)
-          sha256sum "$saved"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16358623883/zip" > true-joint.zip
+          echo "bb019e02210156e56c04a2fd7206c44adf28b3144086c40817cb47537ff26c03  true-joint.zip" | sha256sum --check
+          python -m zipfile -e true-joint.zip finite
       - run: |
-          python topics/visible-flex-new-mechanism/scripts/r940_correct_world_positions_and_a_positive_material_disk_with_full_relative_tensor_cones_on_the_attained_fifth_sphere_cap.py finite responses
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_and_terminal_caps_with_a_common_rotated_finite_material_displacement_on_the_actual_86_step_world.py
+          python topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_and_terminal_caps_with_a_common_rotated_finite_material_displacement_on_the_actual_86_step_world.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: full-physical-and-positive-material-disk-correction-${{ github.run_id }}
+          name: common-rotated-loads-on-real-two-cap-worlds-${{ github.run_id }}
           path: responses/
           retention-days: 30
