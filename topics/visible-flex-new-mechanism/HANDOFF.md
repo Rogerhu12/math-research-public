@@ -21,7 +21,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [完整前H](notes/2026-12-10-before-the-simultaneous-reflected-polar-curvature-test.md)保数值父、art、源和硬几何。d608a825正帽无零移差与反射≤−2，等号听同一极点二谐；接新端口。
 
-紧凑q=.076单静帽 c515277c+41fc2771/art16392147265→独格.035568ppm，弦.0404；0a35e86e源deb0253f续512/1024两级待仓槽。手性f349初g与真管，51d4a966/48504706316及b6f3da0f/48509021156为两独立联合线，[后者五步](notes/2026-12-10-the-independent-focal-test-rejects-the-five-step-full-g0-joint-return.md)art16399391440返6ffcc094，独焦1.00727943失于y=√.5，独谱.372021，仅21760足修复。
+紧凑q=.076单静帽 c515277c+41fc2771/art16392147265→独格.035568ppm，弦.0404；0a35e86e源deb0253f续512/1024两级与Beta/462789ad两种物理端圈移差在refine-41fc2771串行。手性f349初g与真管，51d4a966/48504706316及b6f3da0f/48509021156为两独立联合线，[后者五步](notes/2026-12-10-the-independent-focal-test-rejects-the-five-step-full-g0-joint-return.md)art16399391440返6ffcc094，独焦1.00727943失于y=√.5，独谱.372021，仅21760足修复。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
