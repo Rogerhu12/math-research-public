@@ -439,3 +439,5 @@
 2026-12-10 13:10:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1604。同一原类群的奇数位给高权趋近的整个有限群，偶数位给另线的有限商；交替和是普通点的局部指数。
 
 2026-12-10 13:43:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1603补证：The original doubling changes of center。同一原一导的真实倍二改中心给一批线性独立的无穷尾差。
+
+2026-12-10 13:43:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1603补证：Faithful energy at every large split prime。普通大素数的全部本原乘法角色块能量有渐近，移去粗整数与筛条件。
