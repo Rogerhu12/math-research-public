@@ -1,1 +1,1 @@
-{"resolutions":[32768,65536],"exposure_bins":1024,"bulk":1536,"blend":384,"flat":384,"rigorous_initial_series":"integer products across zero angular coordinates","derivative_hulls":"finite Cartesian absolute upper endpoints before the Euclidean norm, with an independent curvature-jet check"}
+{"resolutions":[32768,65536],"exposure_bins":1024,"bulk":1536,"blend":384,"flat":384,"rigorous_initial_series":"integer products across zero angular coordinates","derivative_hulls":"explicit centered beta density and its derivative, resolved in the normal and tangent basis"}

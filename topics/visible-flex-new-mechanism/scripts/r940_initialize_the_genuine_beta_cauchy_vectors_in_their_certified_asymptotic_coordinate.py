@@ -39,9 +39,26 @@ def initialize(N,cfg):
         inc,jet,left,right=quad(i,d);g=jet[0];AA=jet[3:6]
         def cf(x,k):return x[k] if k<len(x) else arb(0)
         v=[cf(z,1)/g[0] for z in AA];e=[(2*cf(z,2)-g[1]*f)/g[0]**2 for z,f in zip(AA,v)]
+        # Centered derivative formulas keep the large cancelling beta-CDF and cutoff polynomials out of the absolute hull.
+        ang=knots[i].union(knots[i+1]);si=ang.sin();co=ang.cos();tq=(t-Q(41,200)-ang)/Q(1,25)
+        I=pw(si,110)*sum(math.comb(54+a,a)*pw(co,2*a) for a in range(5))
+        bn=2*math.prod(range(55,60))//math.factorial(4)
+        Ip=bn*pw(si,109)*pw(co,9);Ipp=bn*pw(si,108)*pw(co,8)*(109*co*co-9*si*si)
+        if j==0:S=arb(1);Sp=Spp=arb(0)
+        elif j==2:S=Sp=Spp=arb(0)
+        else:
+            def smooth(q):return pw(q,4)*(35-84*q+70*q*q-20*q*q*q)
+            S=smooth(tq) if tq.mid()<.5 else 1-smooth(1-tq)
+            Sp=-3500*pw(tq,3)*pw(1-tq,3);Spp=262500*pw(tq,2)*pw(1-tq,2)*(1-2*tq)
+        rr=Q(63,200)+d*(1+(I-1)*S);der=d*(Ip*S+(I-1)*Sp);der2=d*(Ipp*S+2*Ip*Sp+(I-1)*Spp)
+        gg=(1+rr*rr/4).sqrt();ggp=rr*der/(4*gg);cs=rr/(2*gg);sn=1/gg
+        cp=der/(2*pw(gg,3));sp=-rr*der/(4*pw(gg,3))
+        cpp=der2/(2*pw(gg,3))-3*cp*ggp/gg;spp=-(der*der+rr*der2)/(4*pw(gg,3))-3*sp*ggp/gg
+        v=[x/gg for x in (cp,-cs,sp)];e=[(e-ggp*f)/pw(gg,2) for e,f in zip((cpp-cs,-2*cp,spp),v)]
         W1=max(W1,U(sum(abs(x).upper()**2 for x in v).sqrt()));W2=max(W2,U(sum(abs(x).upper()**2 for x in e).sqrt()))
         meta.append(left[3:6]);Qx.append(Qx[-1]+inc[0]);Ax.append(Ax[-1]+inc[1]);By.append(By[-1]+inc[2])
-    assert W2>89.640, W2
+    assert 89.640<W2<150 and 5<W1<8,(W1,W2)
+    print("Directed analytic first and second waist-vector bounds",W1,W2,flush=True)
     meta.append(right[3:6]);xq=Qx[-1];L=4*xq;raw=[];width=0.;vrad=0.;xrad=0.;prad=0.;maxstep=0.
     for k in range(4):
         order=range(len(meta)) if k%2==0 else range(len(meta)-1,-1,-1)

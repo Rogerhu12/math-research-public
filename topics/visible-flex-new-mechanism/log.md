@@ -335,3 +335,5 @@ B: An independent exact-waist second-derivative check exceeds the first printed 
 
 ### 2026-12-10 10:53 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际正帽绕数
 以同g Codazzi差计内重合；入帽余法向，任无零边移差绕数≤−2，续整相端迹。
+
+B: The componentwise generic fourth-order Taylor hull passes the birth sanity check but grows beyond the explicit 0.05 error ceiling during propagation. Use the exact beta density, factored cutoff derivatives, and moving orthonormal vectors for the two derivative seminorms. Keep all propagation error conditions.
