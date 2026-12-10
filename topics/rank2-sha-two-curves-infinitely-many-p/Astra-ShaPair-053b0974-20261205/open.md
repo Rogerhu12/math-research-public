@@ -137,3 +137,6 @@ Two original targets and their two donors use the same level-32 positive Betti s
 
 ### R309: valuation of the first division orbit
 The same fixed sequence at the indices (p^(2h+1)+1)/4 measures e, the original cubic value-valuation minus two, up to truncation at 2h−1. Absolute convergence only gives e finite. Prove e≤1 on at least one row for infinitely many inert primes, or bound the usual corank by a different argument. Compare the ground mixed digit with this limit before counting independent constraints. [R309](results/R57-three-hundred-ninth-supplement-the-first-division-orbit-of-the-fixed-sequence-and-its-pure-cubic-specialization.md).
+
+### R310: specified scalar cycles
+Produce a nonzero one of the two prescribed second differences modulo p⁴ on one of the actual target translated divisors for infinitely many p. The reference scalar class is primitive, but the target first fibers are affine and their traces vanish. The determinant-twisted fixed scalar packet already differs modulo p². [R310](results/R57-three-hundred-tenth-supplement-the-scalar-modular-curve-for-both-original-betti-tests.md).

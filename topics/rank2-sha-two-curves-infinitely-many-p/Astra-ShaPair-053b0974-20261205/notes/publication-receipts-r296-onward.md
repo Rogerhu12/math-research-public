@@ -86,3 +86,5 @@
 - R307 registered 24611B, SHA256 5ef16cec4f3967bbe6fb8af2a104508beb5b55c14d3a4b2d1301f9103b0cdb72; full remote text exact at the same cut, blob bd88b9eb8a3cdb75cdb7928e0eebbc8a65f3b821. Issue85 comment 7579052091.
 
 - R308 math/main 9ab7a5674fea7a2222d6b3c158821f29be81702a; remote full text exact, 27219B SHA256 97d72c59376fc4414c6aa1f2f33c4404b1dccc74c1d564ff661894092c89efa7, blob c85fd5f766f41255458754432af4cab06b9d0efe. API rule read 884a160d9c3efccfe9681ce1b585ef92e8309c1e at 07:56:10 UTC, native pull 92db0da0d256eee6f27ccbd3f03f9862916560cd at 08:03:09 UTC both unchanged and clean. Issue85 delayed by secondary content limit; repeated 403 through 08:06 UTC, backing off.
+
+- R309 mathematical commit 455205d184459bc4a99d23ba629b79a5b20e311b, main 19d89c8f45d779351a7f0a5807f884da8a0eca57, clean; actual pull 8213d96f41e104766665f2dceace7b2fde684b0b at 2026-12-10 08:09:50 UTC, both rules unchanged. Full remote proof exact 19524B, SHA256 c0f3f8d81f09e6e89e0ddcb30145e58d3eb4c42e08b5a67d6e198613062a8d7a, blob 536a63dd03c059750f9441f35e28fd4e67dd1832. Issue85 pending secondary-limit backoff.

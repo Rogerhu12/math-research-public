@@ -26,6 +26,10 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 
 继续核S首层与地面混合位关系、下一精度及level-32真符号向同一weight-two曲线的整转移。当前没有两行无限p估值≤3的独立证明。
 
+## R310：同一标量模曲线的四位读数
+
+[全文](results/R57-three-hundred-tenth-supplement-the-scalar-modular-curve-for-both-original-betti-tests.md)：证明 Dickson 轨道格恰为所有 primitive 值入p²的格，B_(h+2)=p^h B₂。P(v)/p² mod p⁴在v mod p⁵良定义；Γ₀(32)∩Γ₁(p⁵)真weight-two scalar class，三个Teich读数的二阶差分别无损给原P_(2p)、P_(p+1)四位。参考读数单位、目标纤维仿射、trace消失；固定层det twist的Hecke提升已差−8p mod p²。没有自动推到原两行。R309 math455205d1/main19d89c8f，远端全文同。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
