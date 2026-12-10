@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/三README查差及发布成功后核退旧48436649078，根逐步骤亲核成功。原8ae463c0/2470ecfe每20min双pull、320min，约09:43 UTC到期，08:40前续；旧链见归档。
 
-无电脑/attach，依根§8小文本connector＋native；App#79末40303:21:44后全组停至03:33:53唯一实读成功，本提交实写核恢复。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15第三清理 **48463467688/24e55a1d** 逐live核源/run/ZIP后实pull--rebase删64可复产报告，实题树198974864B；全部此前清理与普通历史可追清单。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native；App#80末拒以04:35:50保守计，全组停≥12min；根04:48独读成功，本提交实写核恢复。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15第三清理 **48463467688/24e55a1d** 逐live核源/run/ZIP后实pull--rebase删64可复产报告，实题树198974864B；全部此前清理与普通历史可追清单。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
 
 [本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。结果索引在results/archive-20261209-index/INDEX.md。
 
