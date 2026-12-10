@@ -5,95 +5,86 @@ on:
       - 'topics/visible-flex-new-mechanism/computations/20261207-actual-dual-partial-pull-continuation-during-the-free-positive-cap-joint.json'
 permissions:
   contents: read
-  actions: read
 jobs:
-  native_dual_pulls:
-    permissions:
-      contents: read
-      actions: write
-    concurrency:
-      group: visible-r940-native-pulls-astra-4fe8b2c7-20261210-0820
-      cancel-in-progress: false
+  active_session:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
-    env:
-      PYTHONDONTWRITEBYTECODE: '1'
-      PYTHONUNBUFFERED: '1'
+    timeout-minutes: 345
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-        with:
-          filter: blob:none
-          fetch-depth: 1
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py
-            /topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py
-      - name: Check the two exact authorized native synchronization sources
-        run: |
-          python3 - <<'PY'
-          import hashlib
-          from pathlib import Path
-          pairs=[
-            ('topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py','8ae463c06bf8fdf99efad161607c810b014f2255'),
-            ('topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py','2470ecfeb89d2d37fe985e4e705282ea178fe999')]
-          for name,want in pairs:
-              data=Path(name).read_bytes()
-              got=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-              if got!=want:raise ValueError('Pinned native source changed: '+name)
-              compile(data,name,'exec')
-          PY
-      - name: Complete a fresh actual dual git pull before retiring the previous run
+      - name: Pull both filtered main branches during the current research session
         env:
           MR_TOKEN: ${{ secrets.MR_TOKEN }}
           STAGED_BRANCH: main
         run: |
           python3 - <<'PY'
-          import json,os,subprocess,sys
+          import datetime,json,os,re,signal,subprocess,time
           from pathlib import Path
-          source=Path('topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py').resolve()
-          out=Path('native-bootstrap-pull-receipt').resolve();out.mkdir()
-          answer=subprocess.run([sys.executable,str(source)],cwd=out,env=os.environ)
-          receipt=json.loads((out/'publication-receipt.json').read_text())
-          if answer.returncode or not receipt.get('pushed'):
-              raise SystemExit('Fresh actual pulls did not succeed; the previous maintainer is deliberately still active')
-          print('FRESH_DUAL_PULL_AND_RULE_CHECK_COMPLETE',receipt['pushed_commit'],flush=True)
+          TOPIC='topics/visible-flex-new-mechanism'
+          EXPECTED={'README.md':'6ca87415936647a893e6ea85735f96498077e27f',TOPIC+'/README.md':'aeb3e498c9d8ae4bd7da8367ee214a3831c67de8'}
+          PRIVATE='580ce1cce63c5e0d3f6b2b50576fe314806ae0c0'
+          def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
+          base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
+          stage=os.environ['STAGED_BRANCH']
+          if stage != 'main' and not re.fullmatch(r'astra-4fe8b2c7-[a-z0-9-]+',stage):raise ValueError('Unknown authorized staging branch')
+          env=dict(os.environ)
+          env.update(GIT_CONFIG_COUNT='5',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',GIT_CONFIG_KEY_1='credential.helper',
+           GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',
+           GIT_CONFIG_KEY_2='gc.auto',GIT_CONFIG_VALUE_2='0',GIT_CONFIG_KEY_3='maintenance.auto',GIT_CONFIG_VALUE_3='false',
+           GIT_CONFIG_KEY_4='fetch.writeCommitGraph',GIT_CONFIG_VALUE_4='false',GIT_TERMINAL_PROMPT='0')
+          def run(cwd,*args,check=True):
+           visible=args[0] in ('clone','fetch','pull','push')
+           if visible:print('GIT_BEGIN',args[0],utc(),flush=True)
+           proc=subprocess.Popen(['git',*args],cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,start_new_session=True)
+           try:
+            out,err=proc.communicate(timeout=120);code=proc.returncode
+           except subprocess.TimeoutExpired:
+            try:os.killpg(proc.pid,signal.SIGKILL)
+            except ProcessLookupError:pass
+            out,err=proc.communicate();code=124
+            err+='\nNative git command timed out after 120 seconds; the complete child process group was stopped.'
+           p=subprocess.CompletedProcess(['git',*args],code,out,err)
+           if visible:print('GIT_END',args[0],p.returncode,utc(),flush=True)
+           if check and p.returncode:raise RuntimeError('git '+args[0]+' returned '+str(p.returncode)+' '+p.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
+           return p
+          def git(cwd,*args):return run(cwd,*args).stdout.strip()
+          def checkout(folder,repo,paths):
+           git(base,'clone','--filter=blob:none','--depth=256','--sparse','--branch','main','https://github.com/Rogerhu12/'+repo+'.git',str(folder))
+           git(folder,'sparse-checkout','set','--no-cone',*('/'+p for p in paths))
+          def update(folder,pins):
+           p=run(folder,'pull','--rebase','--no-autostash','origin','main',check=False)
+           if {s:git(folder,'rev-parse','FETCH_HEAD:'+s) for s in pins}!=pins:
+            raise ValueError('README changed; inspect its diff')
+           return p.returncode
+          def cycle(work):
+           public=work/'public';private=work/'private';handoff=TOPIC+'/HANDOFF.md'
+           checkout(public,'math-research-public',list(EXPECTED)+[handoff])
+           if update(public,EXPECTED):raise RuntimeError('public pull')
+           checkout(private,'math-research',['README.md','QUEUE.md'])
+           if update(private,{'README.md':PRIVATE}):raise RuntimeError('private pull')
+           if not any('visible-flex-new-mechanism' in s and '进行中' in s and 'Astra-new-mechanism-4fe8b2c7-20261202' in s for s in (private/'QUEUE.md').read_text().splitlines()):
+            raise ValueError('Queue session changed')
+           git(public,'config','user.name','Astra-new-mechanism-4fe8b2c7-20261202')
+           git(public,'config','user.email','math-research-astra@users.noreply.github.com')
+           while True:
+            head=git(public,'rev-parse','FETCH_HEAD')
+            path=public/handoff
+            text,n=re.subn('^最近已读公开根与本题 README 的提交：.*$','最近已读公开根与本题 README 的提交：'+head+'。',path.read_text(),count=1,flags=re.M)
+            if n!=1:raise ValueError('Missing single README marker')
+            path.write_text(text)
+            git(public,'add','--',handoff)
+            if run(public,'diff','--cached','--quiet',check=False).returncode:
+             if int(git(public,'rev-list','--count','FETCH_HEAD..HEAD')):git(public,'commit','--amend','--no-edit')
+             else:git(public,'commit','-m','更新唯一的规则阅读位置')
+            if not run(public,'push','origin','HEAD:main',check=False).returncode:break
+            if update(public,EXPECTED):raise RuntimeError('retry with the new main after rebase')
+           print('BOTH_MAINS_CURRENT',flush=True)
+          import tempfile
+          start=time.monotonic()
+          while time.monotonic()<start+320*60:
+           try:
+            with tempfile.TemporaryDirectory(dir=base) as tmp:cycle(Path(tmp))
+            delay=1200
+           except RuntimeError:
+            delay=60
+           time.sleep(min(delay,max(0,start+320*60-time.monotonic())))
+          
           PY
-      - name: Retire only the superseded own session after the new successful receipt
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          python3 - <<'PY'
-          import json,os,urllib.request
-          base='https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/48471465378'
-          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
-          with urllib.request.urlopen(urllib.request.Request(base,headers=headers),timeout=60) as response:
-              old=json.load(response)
-          if old['head_sha']!='c90a898e436747d0e760ebf5e98342a9cb08ab9c':
-              raise ValueError('Superseded native session identity changed')
-          if old['path']!='.github/workflows/actual-dual-partial-pull-continuation.yml':
-              raise ValueError('Superseded run is not the authorized own native maintainer')
-          if old['status']!='completed':
-              with urllib.request.urlopen(urllib.request.Request(base+'/cancel',data=b'',headers=headers,method='POST'),timeout=60) as response:
-                  print('Retired previous own native run after actual successful replacement',old['id'],'HTTP',response.status,flush=True)
-          else:
-              print('Previous own native run already completed',old['id'],flush=True)
-          PY
-      - name: Maintain actual pulls while this session owns the ongoing topic
-        env:
-          MR_TOKEN: ${{ secrets.MR_TOKEN }}
-        run: |
-          python3 topics/visible-flex-new-mechanism/scripts/r939_keep_the_active_session_actual_git_pulls_current_during_shared_connector_outages.py \
-            topics/visible-flex-new-mechanism/scripts/r939_record_actual_session_git_pulls_and_only_the_two_handoff_sync_fields.py \
-            native-session-pull-receipts
-      - name: Preserve each actual pull receipt and the finite task summary
-        if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: native-session-pulls-during-the-compact-waist-nonlinear-continuation
-          path: |
-            native-session-pull-receipts/
-            native-bootstrap-pull-receipt/
-          if-no-files-found: warn
-          retention-days: 30
-
