@@ -25,3 +25,13 @@
 本次实际同步：run48538412779/job149132626636 actual git pull --rebase：公2026-12-10T11:59:54Z已读686bd9b3734347956686a29850d1d28f92bce800，私2026-12-10T12:00:00Z已读39b5453e472f0a8179a7d997b6c09c632853bec3；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：hecke_rank_orientations
+
+**R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once**（已证明）：[完整证明](results/R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once.md)。所有实际层 N 及任意分母，联合 Cartan 取向与可选二挠符号的每个特征上，原点 Hecke 循环秩 ≫η N^(1−η)，素数幂 ≫ N/log N。N=p 时两种实际 4p² 扭各有 ≫p/log p 个中心消失本征系，含整 J，按嵌入计。
+
+真标记无碰撞、5 处消挠、gonality 阻短关系及整 Hecke 谱格装箱。双号几何谱复用 R330/R1917/R1923；只计原点活跃谱，不推全空间消失。
+
+本次实际同步：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

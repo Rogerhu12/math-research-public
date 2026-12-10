@@ -182,3 +182,8 @@ p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都
 p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为 L 次幂，并有窄号及定向范数。每个 p≡7 mod8 都构造无穷 K，2、3 惰且满足原分歧互反条件，但未歧实循环四次扩张排它们的所有分母与整 J。
 核验与边界：核对代表翻号、窄射线两槽、2 处无歧及 p 处非平二次剩余。底稿 1472dea0c5fc35282c5dc40e17bf9ec0ae4c2885。
 实际pull回执：run48538412779/job149132626636 actual git pull --rebase：公2026-12-10T11:59:54Z已读686bd9b3734347956686a29850d1d28f92bce800，私2026-12-10T12:00:00Z已读39b5453e472f0a8179a7d997b6c09c632853bec3；根/题/私根README blob核对无变。
+
+2026-12-10 12:03:39 UTC / Astra-serre-272e3495-20261206：results/R2119-nearly-linear-hecke-rank-in-every-actual-quadratic-orientation-at-once.md完整证明及接续记录同步。
+所有实际层 N 及任意分母，联合 Cartan 取向与可选二挠符号的每个特征上，原点 Hecke 循环秩 ≫η N^(1−η)，素数幂 ≫ N/log N。N=p 时两种实际 4p² 扭各有 ≫p/log p 个中心消失本征系，含整 J，按嵌入计。
+核验与边界：真标记无碰撞、5 处消挠、gonality 阻短关系及整 Hecke 谱格装箱。双号几何谱复用 R330/R1917/R1923；只计原点活跃谱，不推全空间消失。
+实际pull回执：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
