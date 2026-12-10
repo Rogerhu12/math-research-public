@@ -1,33 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 734,
+  "batch": 735,
   "jobs": [
     {
-      "name": "read-H040-return105-after-74-accepted-steps-and-the-positive-blocks",
-      "script": "read_H040_return105_material_field_and_checked_TOTAL_block_proposals_4f20805d.py",
+      "name": "H080-return310-same-step-15-supplemental-rule-g3t4096",
+      "script": "H080_return310_hold_step15_and_refine_only_material_quadrature_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_return105_after_the_74_step_field_and_TOTAL_direction_4f20805d.json",
+        "{task}/parameters/H080_return310_supplementary_3599_g3t4096_4f20805d.json",
         "--plan-sha256",
-        "d3a389f819fbeefe1bc08e09c853f5d2c5150f99edebf2a2f6971c109ecbb304",
-        "--out",
-        "{out}",
+        "08bf4b07850b1a9a097115f0632beede9ed92d0d8913db4ba339f86a093268bf",
+        "--cache",
+        "{cache}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     },
     {
-      "name": "read-H040-soft-free270-after-the-13-step-field-and-64-angle-checks",
-      "script": "read_H040_soft_free270_original_material_field_with_checked_64_angle_geometry_4f20805d.py",
+      "name": "H080-return310-same-step-15-supplemental-rule-g5t8192",
+      "script": "H080_return310_hold_step15_and_refine_only_material_quadrature_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_soft_free270_after_the_13_step_field_and_64_angle_check_4f20805d.json",
+        "{task}/parameters/H080_return310_supplementary_3599_g5t8192_4f20805d.json",
         "--plan-sha256",
-        "91f4520c072d14278d021bb4a13e86982c901058dfd9a8dff25104d765dd0042",
-        "--out",
-        "{out}",
+        "3564b4a02123ff9466f8c1057019e1b2b983250f69653992270bdfef08180d20",
+        "--cache",
+        "{cache}",
         "--grid-dir",
-        "{grid}"
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-same-step-15-supplemental-rule-g3t4096",
+  "script": "H080_return310_hold_step15_and_refine_only_material_quadrature_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_return310_supplementary_3599_g3t4096_4f20805d.json",
+    "--plan-sha256",
+    "08bf4b07850b1a9a097115f0632beede9ed92d0d8913db4ba339f86a093268bf",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
