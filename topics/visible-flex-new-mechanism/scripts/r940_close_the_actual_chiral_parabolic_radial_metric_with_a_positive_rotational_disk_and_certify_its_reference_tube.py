@@ -26,9 +26,9 @@ def flat_arb(x):
     if x>=1:return arb(1)
     return 1/(1+(1/x-1/(1-x)).exp())
 
-def certificate():
+def certificate(k_num=13,k_den=5,correlated=False):
     # All admitted true J, p, and the cylinder height have the previous bounds.
-    pi=arb.pi();pmax=Q(135,1000);h=Q(3,100);k=Q(13,5);rc=1/k
+    pi=arb.pi();pmax=Q(135,1000);h=Q(3,100);k=Q(k_num,k_den);rc=1/k
     j0=full(arb(1),Q(1019,1000));p=full(arb(0),pmax)
     l=Q(141,500)+Q(1,625000);z0=full(Q(1,40)+l*(1-pmax*pmax).sqrt(),Q(1,40)+l)
     t0=p.acos();ts=full(arb(0),k*h)
@@ -60,8 +60,29 @@ def certificate():
     support3=-zb*endB.cos()
     support=arb(1).min(seed).min(starter).min(support1).min(support2).min(support3)
     rho=Q(71,250)
+    if correlated:
+        rad2=(j1.upper()**2+z1.upper()**2).max(j0.upper()**2+z0.upper()**2)
+        # First sector may include inlet-angle uncertainty. It only enlarges the hull.
+        for i in range(512):
+            v=full(Q(i,512),Q(i+1,512))
+            az=t1.lower()+(a-t1.lower())*v
+            jj=j1+rc*(az.sin()-t1.sin());zz=z1+rc*(t1.cos()-az.cos())
+            rad2=rad2.max((jj*jj+zz*zz).upper())
+        jj=j1+rc*(a.sin()-t1.sin());zz=z1+rc*(t1.cos()-a.cos())
+        for i in range(256):
+            v=full(Q(i,256),Q(i+1,256));az=a+(b-a)*v
+            s=full(flat_arb(Q(i,256)),flat_arb(Q(i+1,256)));R=rc+(rp-rc)*s
+            jstep=R*az.cos()*(b-a)/256;zstep=R*az.sin()*(b-a)/256
+            rad2=rad2.max((jj.upper()**2+(zz+zstep).upper()**2).upper())
+            jj+=jstep;zz+=zstep
+        for i in range(512):
+            v=full(Q(i,512),Q(i+1,512));az=b+(pi-b)*v
+            jj=rp*az.sin();zz=top-rp*(1+az.cos())
+            rad2=rad2.max((jj*jj+zz*zz).upper())
+        diam=2*rad2.sqrt()
+    length=h+rc*((a+b)/2-t1)+rp*(pi-(a+b)/2)
     assert diam<Q(284,100) and support>rho and rho*k<1
-    return dict(D=U(diam),r=.284,ordinary_support=D(support),meridional_kmax=U(k),
+    return dict(length=[D(length),U(length)],D=U(diam),r=.284,ordinary_support=D(support),meridional_kmax=U(k),
                 pole_radius=[D(rp),U(rp)],top=[D(top),U(top)],maxJ=U(jmax),
                 inlet_J=[D(j0),U(j0)],inlet_p=[D(p),U(p)],sectors=[D(x) for x in (seed,starter,support1,support2,support3)])
 
@@ -71,8 +92,8 @@ def solve(fun,end,y):
 
 
 class Reference:
-    def __init__(self):
-        self.L=.282;self.width=1/625000.;self.A=2.78;self.B=2.88;self.h=.03;self.rc=1/2.6
+    def __init__(self,kmer=2.6):
+        self.L=.282;self.width=1/625000.;self.A=2.78;self.B=2.88;self.h=.03;self.rc=1/kmer
         d=lambda ell:.7*(-np.expm1(-125*ell))
         def radial(y,K):return np.array([y[1],-K*y[0],np.sqrt(1-y[1]**2)])
         sc=solve(lambda l,y:radial(y,-d(l)**2),self.L,[1.,0.,.025])
@@ -84,7 +105,7 @@ class Reference:
         self.native=solve(lambda l,y:[y[1],-(d(self.L+self.width+l)**2*l)*y[0]],self.h,[J,p])
         def launch_k(l):
             v=flat((l-.006)/.018);j,pp=self.native(l)
-            return (1-v)*d(self.L+self.width+l)**2*l*j/np.sqrt(1-pp*pp)+2.6*v
+            return (1-v)*d(self.L+self.width+l)**2*l*j/np.sqrt(1-pp*pp)+kmer*v
         self.k0=launch_k
         self.first=solve(lambda l,y:[launch_k(l),np.cos(y[0]),np.sin(y[0]),-1/y[1]],self.h,[np.arccos(p),J,Z,0.])
         t,j,z,ll=self.first(self.h);self.t=t
