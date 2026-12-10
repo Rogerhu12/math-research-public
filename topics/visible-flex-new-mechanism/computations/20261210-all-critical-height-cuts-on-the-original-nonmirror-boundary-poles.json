@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "id": 16437232436,
+      "zip": "f08b067cbb999280e26485c245f2c7b21acde1877a13497cbac6298a131a6e1f",
+      "input": "port/whole-oscillating-strong-arc-and-the-actual-one-seat-polar-boundary.npz",
+      "sha": "114b6d7464d53f52fae10658b8217a70fbe5c943ed19b379d29da421fae9f70e"
+    },
+    {
+      "id": 16449991134,
+      "zip": "30181aa525220d5f970d0ff790c987b97034a77793a2fd9b3f6361af81e4675f",
+      "input": "actual/actual-normal-boxes-0.json",
+      "sha": "ef538d12d3f5759ff1746d6403ab2fe31e061006ec2603c11e28d6023b9b86ea"
+    }
+  ],
+  "r": 0.2948,
+  "diameter": 2.949,
+  "limit": 1500000,
+  "depth": 34,
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_count_first_jet_sheets_at_distance_extrema_and_pay_the_same_normal_on_both_nonmirror_seats.py"
+  ]
+}
