@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：952c502b3026d39971bcbd911be318c766fa8942
+最近读过的提交：b9a2aeef5c813550559c5523d0562bce1d73f0fa
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1590、R1593–1594、R1596 的原普通一导同时可由积分秩、反向单射线原函数分母、特殊纤维迹和有限值表测出。待在无穷 $p$ 排除平凡角色的精确抵消。R1585–1589 的格、主部和矩阵问题仍见缺口表。
 
 ## 新增数学结论
-
-### R1598：The whole usual Sha from the odd positions of bare class groups
-
-p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。[完整证明](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)。
 
 ### R1597补证：All elementary divisors from one global matrix
 
@@ -124,3 +120,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1605：One quaternionic curve and the actual inert Heegner coefficient
 
 以同一判别式十的曲线承载两条旧微分，把指定系数的判据扩至所有充分大的惯性素数。[完整证明](results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md)。
+
+### R1606：The exact split logarithm of the original Heegner point
+
+原指定普通环面点的局部指数为秩一有限商半长加本原点局部指数，第p个水平系数为单位时原通常主部零。[完整证明](results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md)。
