@@ -158,3 +158,5 @@
 - [反射直径与单一极点二次谐波](results/R940-the-same-second-harmonic-at-the-pole-must-fit-every-saturated-reflected-diameter.md)：边差无零且绕数−2时整径混曲率同号，所有该类直径的端号须由同一极点张量实现。
 
 - [The whole transverse Beta rim, complete geometric caps and thick moving-seat sphere](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md).
+
+- [首末奇支撑的十二个真实候选与直径保持](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)。48527411227存全部整系数字段，1/8与1/16降独网谱但扩大径焦筛未过；正则奇支撑保双法弦，逐模范数≤1/d。
