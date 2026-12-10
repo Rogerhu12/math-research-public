@@ -121,3 +121,6 @@ No cross-prime control of either of the two integral quotients, including their 
 
 ### R364: 单个未投影的二层范数剩余系数
 The single coefficient at degree 2p²+p−2 may still vanish at every large prime. Need actual horizontal information. [R364](results/R57-three-hundred-sixty-fourth-supplement-the-first-local-test-as-one-residue-coefficient-of-the-unprojected-robert-unit.md).
+
+### R365: 所有野线的同一二次式与原二阶差分
+尚缺证明三个系数同时为零的素数不可能余有限，并需控制原判别方向的相消。 [R365](results/R57-three-hundred-sixty-fifth-supplement-a-three-coefficient-second-difference-on-the-original-honda-expansion.md).

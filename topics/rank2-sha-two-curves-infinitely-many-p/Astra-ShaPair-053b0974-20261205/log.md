@@ -412,3 +412,6 @@ In one extra degree-p local layer a single weighted Robert product is a p^n-th p
 
 ### R364 — 单个未投影的二层范数剩余系数
 With the wild break and Cartier identity, one residue coefficient of the unprojected norm of the second-division unit detects the first power test. It is nonzero exactly for a unit height and zero original primary.
+
+### R365 — 所有野线的同一二次式与原二阶差分
+All local degree-p lines read one quadratic polynomial of three Honda coefficients. Its second difference at w=1 is nonzero exactly at unit height and zero residual Sha; the coefficient C_{p+1} vanishes unconditionally.
