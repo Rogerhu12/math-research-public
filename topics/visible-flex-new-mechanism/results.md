@@ -87,3 +87,4 @@
 - [不同角四臂交点的真弧长拼接](results/R940-a-curved-four-arm-crossing-welds-to-a-different-angle-by-an-exact-arclength-profile-and-closes-each-flat-face.md)：同一横剖面与有向折参数给整开领真匹配；虚顶点长度随相位变，实面边长严格不动，单面平移闭合已证。整条闭轨和厚度另付。
 
 - [真实曲柱拼缝锁轴](results/R940-the-true-curved-cylinder-weld-propagates-one-planar-axis-and-excludes-a-closed-regular-profile-affine-train.md)：允许不同相位参数、改变折角、斜切及有限profile-affine臂，真横曲率迫正仿射相位和一根横轴；闭简单纵叶的全相位转角矛盾。只退该类闭轨。
+- [固定初相11在第328结点的实际位移预算](./results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)：若同时满足厚度与一ppm，任同伦重标和刚动后位移须超过0.01282536。[第三个已存方向3/16真受理](./results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)，原固定靶峰0.33677632。
