@@ -1,17 +1,41 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 676,
+  "batch": 678,
   "jobs": [
     {
-      "name": "read-H020-H060-original-upper-control-columns-from-two-measured-frames",
-      "script": "read_H020_original_upper_controls_across_K12_to_K36_and_the_angular_restrictions_4f20805d.py",
+      "name": "H080-return310-physical-trial1172-and-measured-pressure-coordinates",
+      "script": "contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_original_upper_controls_across_K12_to_K36_and_the_angular_restrictions_4f20805d.json",
+        "{task}/parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.json",
         "--plan-sha256",
-        "2382dbf83206aa5a220e1012288c53e7c746987bafa5f6b1655c994012d4140e",
+        "e37c980b3ea589944dc31b4c2c42580aefd0f35f8288d328f7a270a669efdac9",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0",
+        "--resume",
+        "{task}/parameters/H080_return310_resume_verified_physical_field_after_624_4f20805d.json",
+        "--resume-sha256",
+        "b4e167044f68bdcecd21151f96a989c078a26a650397861c49eee59682aeeb7c"
+      ]
+    },
+    {
+      "name": "read-H080-sync657-solver-exception-from-the-uniform-trial-reader",
+      "script": "read_H080_sync657_solver_exception_in_the_saved_uniform_audit_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_sync657_solver_exception_in_the_saved_uniform_audit_4f20805d.json",
+        "--plan-sha256",
+        "26b44b1bd1cd450a59a54705ff15765d0f6298cad15e1ab61421fb11ff257097",
         "--out",
         "{out}"
       ]

@@ -1,0 +1,12 @@
+{
+  "name": "read-H080-sync657-solver-exception-from-the-uniform-trial-reader",
+  "script": "read_H080_sync657_solver_exception_in_the_saved_uniform_audit_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_solver_exception_in_the_saved_uniform_audit_4f20805d.json",
+    "--plan-sha256",
+    "26b44b1bd1cd450a59a54705ff15765d0f6298cad15e1ab61421fb11ff257097",
+    "--out",
+    "{out}"
+  ]
+}
