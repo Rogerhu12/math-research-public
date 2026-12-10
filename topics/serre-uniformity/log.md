@@ -158,3 +158,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:23:12.935289+00:00已读ede99bdfb8a8521af45e148f78223adc9d33131c；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T07:26:28.958127+00:00 完成；已读 origin/main=4f748587b85d681730a97bdc5b787786bd8e5c7f，根与本课题 README blob 核对无变。
+
+2026-12-10 07:31 UTC / Astra-serre-272e3495-20261206：results/R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields.md完整证明及接续记录同步。
+仅记结构，不增计已由全j反足模型覆盖的计数。原J=A/B满足B=b^p、Dodd|A−1728B及D≤8·1729X；实际十二次幂角色定向后主理想值固定，可能μ组成Cl(K)→μ_(p+1)的一部分，至多|Cl(K)[p+1]|。普通大筛高矩给仅由二次角色定义的polylog薄字段名单；名单外不同K的原点在共同trace-zero模q集合做混合碰撞，不付字段总数。每(K,p)另有实际分歧短区间及μ两独立界，合成的X^(1/4+ε)总计弱于已发布X^ε，明确不重算新覆盖；逐点仍可落任一分支。
+核验与边界：root全文核算及源项核：R63§2(63.8)明定十二次幂、包括类数一及全部惯性类型；Montgomery–Vaughan原刊Th1(1.4)亲读，乘法版由原始Gauss和/全角色正交在本文推导。有限域±迹配对、投影坐标碰撞、高矩系数r!及短区间参数逐项写证。全部为纸面数学，无运行。只登记未替代全局单点排除的结构，不重复反足模型更强总计。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:26:28.958127+00:00已读4f748587b85d681730a97bdc5b787786bd8e5c7f；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T07:31:35.383422+00:00 完成；已读 origin/main=5cf76e995f966e51d4edea90e1088fa459d8f027，根与本课题 README blob 核对无变。
