@@ -1,0 +1,8 @@
+{
+  "source_commit": "265af60fa25bf7df4114882a5da483bd474f228e",
+  "retained_current_manifest": "results/runs/48630198972/extension-1-read-H080-sync657-after-61-steps-and-the-first-unassigned-ray/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 112901,
+  "tracked_directory_before_bytes": 199916061,
+  "registry_sha256": "90395347631fb3da92c2ffe9a9fbf6059b2898f7da0023b440d5d9862eb87530"
+}
