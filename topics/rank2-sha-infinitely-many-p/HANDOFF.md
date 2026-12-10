@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：22b216c8c06488eea9749cf0070c886c03c263e9
+最近读过的提交：a3e4f1d7b9c7c1740139b9fd304e2b8d3af1b54a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -85,3 +85,7 @@
 ### R1642：Simultaneous exterior Smith factors of one stride array
 
 同一原始矩形在一批外素的全部Smith因子精确，并给出主项。[完整证明](results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md)。
+
+### R1642补证：A single finite column compression for the full exterior denominator
+
+一枚实际代数行列式同时实现所有指定素位的最小赋值，保留完整外部分母。[完整证明](results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md)。
