@@ -1,0 +1,8 @@
+{
+  "source_commit": "8193d190fb0ad4260fc367f02153527142c9991f",
+  "retained_current_manifest": "results/runs/48486598256/extension-1-read-H060-F51-610-committed-paired-material-and-spline-observations/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 198635420,
+  "registry_sha256": "676c8ece1751894d4c3f683310fc3d60ebd2009480b5003883f2bb6add01177d"
+}
