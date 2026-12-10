@@ -430,3 +430,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[反向长端与单极三层](notes/2026-12-10-reversing-the-long-end-and-pricing-the-physical-radial-disk-with-exact-pole-closure.md)：新口ω_y最小−.01938，独立Gram峰新.14345、旧.13078；极闭但焦与尺寸失败，改释全肩与径曲率符号。
 
 - B：在同一较强负带口上用三维凸供体改变整张正帽，独立谐盘三个度量分量RMS由.254385降至.222469，两镜支持积分的真差区间仍跨零。见[空间供体段](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。
+
+- A：[整肩与变号扫座](notes/2026-12-10-a-whole-signed-shoulder-with-a-variable-physical-curvature-distribution-on-the-moving-waist.md)：从第26步续58/46/36步。末独网三Gram .11654，近极焦1.611、加权流负，释放真腰仍未达标。
