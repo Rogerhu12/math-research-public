@@ -486,3 +486,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[整肩强制重展](notes/2026-12-10-the-redeveloped-joint-waist-fails-beside-the-circular-sector-before-either-of-its-two-end-waves-reaches-the-center.md)：同腰在弧旁深.09258先失焦、两胞末1.30692；真实一喷与拟合差.103590。改过渡曲率和出波后的径规。
 
 - A：[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)：同时用旋转水平、竖向的相关性限制两镜跨度，任意斜线有限交另扣真实转弯代价；用于正帽筛选。
+
+- A：[2.26/.018全径盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)：37+37步独谱.074081、焦1.043276。新靶末口后先负.216824，再两度换号，须按新密度实展。
