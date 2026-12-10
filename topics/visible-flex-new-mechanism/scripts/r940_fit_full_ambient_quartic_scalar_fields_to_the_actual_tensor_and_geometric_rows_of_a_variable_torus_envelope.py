@@ -76,8 +76,11 @@ def node(A,t,q,geo,hq,shape,H,href,area0,mass0,caps):
     # The squared Frobenius energy is accumulated in all three entries with a common spatial weight.
     err=np.linalg.norm(res.reshape(3,N),axis=0);weight=1+2*(err/max(.03,err.max()))**4
     W=np.tile(weight,3)/N;pen=np.array([.32,.32,2.,.008])
-    Q=F.T@diags(W)@F+csr_matrix(V.T@(pen[:,None]*V))+.022*(w.T@w)+.004*eye(dim)
-    cost=np.r_[F.T@(W*res)+V.T@(pen*vr),.28];quad=block_diag((Q,csr_matrix((1,1))),format='csc')
+    Q=F.T@diags(W)@F+.022*(w.T@w)+.004*eye(dim)
+    cost=np.r_[F.T@(W*res),.28,np.zeros(len(pen))]
+    # The four integral responses touch most coefficients. Auxiliary residuals keep
+    # their exact squared penalties without filling the whole physical Hessian.
+    quad=block_diag((Q,csr_matrix((1,1)),diags(pen)),format='csc')
     cons=[];lo=[];up=[]
     def add(z,tt,l,u):
         cons.append(hstack((z,csr_matrix(np.broadcast_to(tt,(z.shape[0],1)))),format='csr'))
@@ -95,15 +98,18 @@ def node(A,t,q,geo,hq,shape,H,href,area0,mass0,caps):
     add(eye(dim,format='csr'),0.,-allowed,allowed)
     add(w,0.,-diffcap,diffcap)
     add(csr_matrix((1,dim)),1.,0.,peak.max()+1e-7)
-    M=vstack(cons,format='csc')
+    base=vstack(cons,format='csr');residual=csr_matrix(V)
+    physical=hstack((base,csr_matrix((base.shape[0],len(pen)))),format='csr')
+    equality=hstack((residual,csr_matrix((len(pen),1)),-eye(len(pen))),format='csr')
+    M=vstack((physical,equality),format='csc');lo.extend(-vr);up.extend(-vr)
     solver=osqp.OSQP();solver.setup(P=triu(quad,format='csc'),q=cost,A=M,l=np.array(lo),u=np.array(up),verbose=False,
                                     eps_abs=6e-7,eps_rel=6e-7,max_iter=4500,polishing=True)
     sol=solver.solve();val=sol.x;violation=np.inf
     if val is not None and np.isfinite(val).all():
         a=M@val;violation=float(max(np.max(a-up),np.max(lo-a),0.))
     if violation<8e-5:
-        coeff=np.int64(np.rint(np.clip(val[:-1],-allowed,allowed)*(2**31)))
-        coeff[n:]=2*np.int64(np.rint(np.clip(val[n:-1],-allowed[n:],allowed[n:])*CDEN))
+        coeff=np.int64(np.rint(np.clip(val[:dim],-allowed,allowed)*(2**31)))
+        coeff[n:]=2*np.int64(np.rint(np.clip(val[n:dim],-allowed[n:],allowed[n:])*CDEN))
     else:coeff=np.zeros(dim,dtype=np.int64)
     return coeff,dict(status=int(sol.info.status_val),iters=int(sol.info.iter),violation=violation,
                       peak=float(peak.max()),physical_rows=M.shape[0],variables=dim,upper=float(abs(coeff).max()/(2**31)))
