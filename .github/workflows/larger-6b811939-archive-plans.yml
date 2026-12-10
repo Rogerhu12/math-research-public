@@ -130,6 +130,7 @@ jobs:
           (topic/manifest_name).write_text(json.dumps(manifest,indent=1)+'\n')
           assert (topic/manifest_name).stat().st_size<100000
           assert not (topic/helper).exists()
+          (topic/helper).parent.mkdir(parents=True,exist_ok=True)
           (topic/helper).write_text(plan['helper'])
           dest=work/'restored'
           subprocess.run(['python3',str(topic/helper),str(dest)],check=True)
@@ -152,7 +153,7 @@ jobs:
               st=ht.find('R1524/R1529/')
               en=ht.find('[R1568]',st)
               if st>0 and en-st>400:ht=ht[:st]+'R1537/1548/1564: exact S4 hardware and thick initial figure; earlier H has all receipts.\n\n'+ht[en:]
-          ht+='\n[Preceding H](https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+prefix+'HANDOFF.md). [Exact archived JSON plans](notes/2026-12-10-archived-plans.md): restore before legacy use. CLI 09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993, three unchanged.\n'
+          ht+='\n[Preceding H](https://github.com/Rogerhu12/math-research-public/blob/'+head+'/'+prefix+'HANDOFF.md). [Exact archived JSON plans](notes/2026-12-10-archived-plans.md): restore before legacy use. First archive attempt 48516590775 read 09:38:26Z@ddca4eae18cc98ce415f27fbf2950262723ce3fc three unchanged; helper parent missing, no publication. Terminal read 09:43:03Z@b797567f7c4b766823d6458acef3095d4076cf5b three unchanged, offline while retrieving sparse checkout. CLI 09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993, three unchanged.\n'
           hp.write_text(ht)
           with (topic/'log.md').open('a') as f:
               f.write('\n- '+utc+' Astra-larger-6b811939: native '+os.environ['GITHUB_RUN_ID']+' restored and byte-compared '+str(len(variants))+' historical JSON plan variants to their originals from '+str(len(bases))+' full sibling bases. No new scientific run. Three governing files unchanged at '+head+'.\n')
