@@ -1,0 +1,30 @@
+{
+  "repair_state": "restored-actual-twelve-step/actual-final-factored-continuation-state.npz",
+  "repair_state_sha256": "c515277c1d497814f6dde1618d3bb6aae365cd3c9c68391e0fc6891d12290e7a",
+  "actual_returned_peak": 0.0000020398073190346325,
+  "old_baseline": "7dc6030d6db90f3adde67631617bd7023a7c72b51c117b429041ea3de952372f",
+  "angles": 688,
+  "levels": [
+    [
+      512,
+      48,
+      4
+    ],
+    [
+      1024,
+      64,
+      4
+    ]
+  ],
+  "damping": [
+    1e-7,
+    1e-9,
+    1e-11
+  ],
+  "halvings": 6,
+  "maximum_first_jet_step": 0.00004,
+  "scope": "Extend only the actual three retained additive fields. Freeze all c515 controls, both clocks and powers. Every basis change improves representation only. Old unused grid is now a guard. Last two audit grids do not select a step.",
+  "prior_state": "restored-nested-physical/actual-final-frozen-cartesian-state.npz",
+  "prior_sha256": "41fc27718e69b4c60f7496fc1f34cbd923c82c40bef15bfa7f29dd4e144e24ed",
+  "prior_peak": 3.556750554902699e-8
+}

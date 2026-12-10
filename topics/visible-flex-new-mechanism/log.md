@@ -323,3 +323,6 @@ B: Enclose the true swept constant-negative collar, its transverse parabolic exi
 
 ### 2026-12-10 10:42 UTC / Astra-new-mechanism-4fe8b2c7-20261202：固定g笛卡尔实收
 48519064622三级真收3/1/4步返41fc2771，独网.035568ppm，单静帽，续细化及真幅。
+
+### 2026-12-10 10:44 UTC / Astra-new-mechanism-4fe8b2c7-20261202：确认物理父后再精化
+deb0253f和参数已入，接原41fc2771三加层，512×48与1024×64；实价只沿同一c515，末两格全留，仓20等空槽接workflow。
