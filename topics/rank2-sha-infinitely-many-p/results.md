@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1568（Integral moments on all signed spheres of the original definite table）**。原 B3 定表每一偶半径球经真 j 中心、旧六单位及 signed 整除给 Θ_T∈Z_p[[S]]；a_{p,m}=(-1)^{m−1}p^{1−m}Σ_{k>0}k²h_{p,m}(k) 为整数并模 p^m 逼近 [S]Θ_T。与原 Rubin/Lubin–Tate F 的秩二导数比较后，整 usual p-primary 无限等价所有层原矩被 p^{2m−1} 整除；无限多个 p 的失败仍待证。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
+
 - **R1567（All finite wild characters and the coefficient sections of the original theta surface）**。对p≡7mod12的全部有限θ，保实际αθ=αθ(u²)、两个primitive因子及任意study导子成本。原扭点和经B/u^(2n)平移组成同一有界整二维测度；坏条件迫首变量二重增广。真μ6平均和互异étale点使所有第二槽系数的原首moment均有p^(n−1)整除，质量在特征零全section为零；仍须实际first-slot支持上的独立非零。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
 
 - **R1566（Projective heights and Galois orbits of the original primitive theta quotient）**。两固定度90 sections在同一规范扭点fiber的projective height，真N²-grid Weyl相关与Eisenstein范计数给h(F(α−1))≤(h−1)logp/2+3log(p+1)/4+ηhlogp+Oη(1)。首层值非零时得λ≤(3/4+η)(p−1)并作用于原Smith矩阵；未假定整层非零或把λ=2排除。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。

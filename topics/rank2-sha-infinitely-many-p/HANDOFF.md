@@ -27,3 +27,9 @@
 p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全部极阶小于 p²，原 y_p=0 等价整个第二 Cartier 像零。输入仍随 p 变化，不据此宣称固定连接 p-curvature 消失。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
 
 实际同步：2026-12-10 02:50:36 UTC，Actions run 48459624265 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **46075a83bede15cf168dd84f3fb72c63c3a824d5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1568：Integral moments on all signed spheres of the original definite table
+
+原 B3 定表每一偶半径球经真 j 中心、旧六单位及 signed 整除给 Θ_T∈Z_p[[S]]；a_{p,m}=(-1)^{m−1}p^{1−m}Σ_{k>0}k²h_{p,m}(k) 为整数并模 p^m 逼近 [S]Θ_T。与原 Rubin/Lubin–Tate F 的秩二导数比较后，整 usual p-primary 无限等价所有层原矩被 p^{2m−1} 整除；无限多个 p 的失败仍待证。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
+
+实际同步：2026-12-10 02:50:38 UTC，Actions run 48459624265 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **77e0605e92472eb3c3b2385350e389d95417ed14**；相对前次已读提交，根 README 与本课题 README diff 均为空。

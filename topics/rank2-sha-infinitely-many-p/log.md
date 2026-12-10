@@ -19,3 +19,7 @@
 2026-12-10 02:50:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The native sigma germ on the actual Verschiebung cover and its marked residue。在实际 étale Verschiebung 覆盖上以 ψ 的对数微分实现原 σ 所需有限 jet，把 y_p 写成旧 2-torsion 上一枚带完整 trace 的留数；全 Cartier 映像非零不等于原留数非零，primitive 修正保留其全部额外极点。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:50:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The complete second Cartier image of the native ordinary residue。p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全部极阶小于 p²，原 y_p=0 等价整个第二 Cartier 像零。输入仍随 p 变化，不据此宣称固定连接 p-curvature 消失。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:50:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568。原 B3 定表每一偶半径球经真 j 中心、旧六单位及 signed 整除给 Θ_T∈Z_p[[S]]；a_{p,m}=(-1)^{m−1}p^{1−m}Σ_{k>0}k²h_{p,m}(k) 为整数并模 p^m 逼近 [S]Θ_T。与原 Rubin/Lubin–Tate F 的秩二导数比较后，整 usual p-primary 无限等价所有层原矩被 p^{2m−1} 整除；无限多个 p 的失败仍待证。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 02:50:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
