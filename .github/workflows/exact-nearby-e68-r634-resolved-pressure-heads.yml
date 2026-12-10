@@ -1,15 +1,23 @@
 name: Resolve the shared cap pressure through order fifteen
 on:
   workflow_dispatch:
+    inputs:
+      coverage:
+        description: Physical material coefficient coverage
+        type: choice
+        options: [local, whole]
+        default: local
   push:
     branches: [main]
     paths:
       - '.github/workflows/exact-nearby-e68-r634-resolved-pressure-heads.yml'
       - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_resolved_cap_pressure_heads.py'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_local_pressure_head_radii.py'
 permissions:
   contents: read
   actions: read
 env:
+  HEAD_COVERAGE: ${{ inputs.coverage || 'local' }}
   OPENBLAS_NUM_THREADS: 1
   OMP_NUM_THREADS: 1
   MKL_NUM_THREADS: 1
@@ -94,6 +102,20 @@ jobs:
           run-id: '48561228253'
           artifact-ids: '16411423540'
           path: work/extra
+      - uses: actions/download-artifact@v4
+        if: env.HEAD_COVERAGE == 'local'
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48586280122'
+          artifact-ids: '16423229691'
+          path: work/heads
+      - uses: actions/download-artifact@v4
+        if: env.HEAD_COVERAGE == 'local'
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48179768720'
+          artifact-ids: '16225684784'
+          path: work/geo
       - name: Price the positive cap Gram and its original pressure defects
         env:
           GH_TOKEN: ${{ github.token }}
@@ -105,6 +127,7 @@ jobs:
           import ast,concurrent.futures,os,pathlib,shutil,subprocess,sys,urllib.request
           sources=pathlib.Path('topics/visible-flex-exact-nearby/notes/r508_physical_material_integral')
           script=sources/'r634_resolved_cap_pressure_heads.py'
+          if os.environ['HEAD_COVERAGE']=='local':script=sources/'r634_local_pressure_head_radii.py'
           ast.parse(script.read_text())
           base=pathlib.Path(os.environ['RUNNER_TEMP'])/'positive-original'
           base.mkdir(exist_ok=True)
@@ -116,6 +139,7 @@ jobs:
           inputs=dict(north=16270050610,south=16274230874,nmom=16269690664,smom=16272817948,
                       n_nom=16271575954,s_nom=16274575745,n_weak=16272491103,s_weak=16274387284,
                       banks=16244027785,r614=16175171032)
+          if os.environ['HEAD_COVERAGE']=='local':inputs={k:inputs[k] for k in ('north','south','banks','r614')}
           def restore(item):
               name,number=item
               req=urllib.request.Request(f'https://api.github.com/repos/{os.environ["GITHUB_REPOSITORY"]}/actions/artifacts/{number}/zip',
