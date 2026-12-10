@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 9a384e618debb3d0d7db3652d50842b79bcdf299
+      LARGER_EDIT_BLOB: 042748f9601a0c616dfcc72290fbd0220ca2788f
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -139,8 +139,15 @@ jobs:
               script_change=next((n for p,o,n in changes if p==recovery["script"]),None)
               assert manifest_change is not None and script_change is not None
               manifest=json.loads(manifest_change)
-              assert manifest["format"]=="larger-ready-extraction-recovery-v1"
-              expected=[{k:row[k] for k in ("path","sha","bytes","sha256")} for row in manifest["rows"]]
+              if manifest["format"]=="larger-ready-extraction-recovery-v1":
+                  expected=[{k:row[k] for k in ("path","sha","bytes","sha256")} for row in manifest["rows"]]
+              elif manifest["format"]=="completed-port-norm-recovery-v1":
+                  assert manifest["snapshot"]=="8ef38046e8b04adc6da1093c0730e1fc8747c2c9"
+                  assert manifest["path"]=="topics/visible-flex-larger-amplitude/notes/2026-11-12-tail-outer-strong-m20-port-norms-recovery.json"
+                  identity=manifest["current"]
+                  expected=[{"path":manifest["path"],"sha":identity["gitblob"],"bytes":identity["bytes"],"sha256":identity["sha256"]}]
+              else:
+                  raise ValueError("Unknown historical representation recovery format")
               assert obj["derived_deletions"]==expected
               snapshot=manifest["snapshot"]
               if subprocess.run(["git","cat-file","-e",snapshot+"^{commit}"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode:
