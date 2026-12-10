@@ -42,7 +42,7 @@ All three rule blobs were unchanged and both worktrees clean. The next hourly pr
 
 The exact topic directory at the two actual public source points, `8bc8abbc84e6c7864ff0f040e268e756702778f5` and `ba1646f9aaa2dc3919bf3dd8f518fa721056a03c`, has 113 entries at both ends. Only this session's directory changed; other sessions' HANDOFF and log files are consequently unchanged. All nine title-prefix issues remain present (14, 16, 17, 52, 53, 55, 84, 85, 86). The latest #84 and #85 additions are this session's already-read publications; no new external coordination input was found.
 
-The public mother-topic incremental audit has identified 20 exact changed paths. Its repository-wide compare response reports 89 commits and stops at 300 paths; the truncated file list is not treated as exhaustive. The independent reviewer is reading the mathematical files and will supply a separate complete read-scope note. No unreviewed source claim is being used as a new theorem here.
+The public mother-topic incremental audit has identified 20 exact changed paths. Its repository-wide compare response reports 89 commits and stops at 300 paths; the truncated file list is not treated as exhaustive. The independent reviewer completed the mathematical scope audit, and root read its complete 6519-byte text. The exact 20-path table, all seven mathematical notes and the actual six-channel external search scope are recorded in [the complete public audit](source87-public-mother-and-literature-increment.md). This is not a fresh certification of every proof line or a rerun of the script. No unreviewed source claim is being used as a new theorem here.
 
 ## Private source read metadata
 
@@ -51,3 +51,5 @@ At private `336ff24577e2e7477eaa6ec4ebc5c612a667d01b` → `97d3a23c5f0f91bb8b75b
 ## Native publication and transport
 
 R286 was published natively: mathematical commit `20859fea3f8953477c805503b183c9f53b4e2f33`, main `2998ee6cf3041c92205d4b4d098b0ff8ee4d13e1`, issue #85 comment `7572416040`. Source87's native publication made another literal pull of `0210d587b53605cdbc7ceb047f525c0b01ec4051` at 02:14:07 UTC, with both public rules unchanged, and pushed `ba1646f9aaa2dc3919bf3dd8f518fa721056a03c` with a clean worktree. An ephemeral orchestration cache disappeared; the persistent committed checkout and files were intact and re-read. By 02:22 the execution host was offline and an attempted native status request returned a 502 transport error. Small full-text API publication continues from the actual current main; it will not be replayed from a stale local branch. Old private-audit checkpoints remain local-only. No token is stored in any file.
+
+Native transport subsequently recovered: the clean persistent branch made a normal actual pull of 0e40c3114144d5ee30865fdbd8a4c6cbeb638ce8 at 02:35:10 UTC, with both public rule files unchanged. It incorporated the API receipt without replay. See [Native89](native-recovery89-after-source87-api-receipt.md).

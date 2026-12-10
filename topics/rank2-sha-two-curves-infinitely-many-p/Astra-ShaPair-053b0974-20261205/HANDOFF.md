@@ -30,7 +30,7 @@ R284固定原weight-one EK截面在Frobenius-marked Gaussian中心simple zero，
 
 Thorner–Zaman在fixed intermediate L和cyclotomic新模数用真实conductor bound；另保k₀∤p−1使两原实际点可见，最后k₀对角化得到共同序列上limsup(loglogp/p)max_d2u_d≤e^(−γ)/2。该界仍增长，最大Jordan长度和原finiteSha[p]未受控，无s=0的无穷供给。inert R282与此ordinary结果对象/群槽不同，不能混合抵消。
 
-R166的小Gaussian素数/原角log单位供给已登记更强log²p及old ray符号，直接引用。全野层的T除法可给各有限层真MW完成点，但只在primitive野位赚一次uniformizer，维数却乘φ(p^a)；尚无更强原地面upper。下一继续原u₁的固定PF/真实marked迹及独立whole输入。
+R166的小Gaussian素数/原角log单位供给已登记更强log²p及old ray符号，直接引用。全野层的T除法可给各有限层真MW完成点，但只在primitive野位赚一次uniformizer，维数却乘φ(p^a)；尚无更强原地面upper。指定w·barw类阶可在同ordinary小totient子列被任意固定奇m整除，完整路线边界见notes/ordinary-two-place-ideal-class-boundary.md；它不妨碍R285的Minkowski。下一继续原u₁的固定PF/真实marked迹及独立whole输入。
 
 ## R286：固定PF/Cayley系数与原高精度trace
 
@@ -48,13 +48,13 @@ R286数学20859fea3f8953477c805503b183c9f53b4e2f33/main2998ee6cf3041c92205d4b4d0
 - public Actions actual read: ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，2026-12-10 02:15:44 UTC
 - private_read_commit: 97d3a23c5f0f91bb8b75b01f93020068822fc98f
 - private_pull_observed_utc: 2026-12-10 02:18:46 UTC
-- native_public_read_commit: 0210d587b53605cdbc7ceb047f525c0b01ec4051
-- native_public_pull_observed_utc: 2026-12-10 02:14:07 UTC
+- native_public_read_commit: 0e40c3114144d5ee30865fdbd8a4c6cbeb638ce8
+- native_public_pull_observed_utc: 2026-12-10 02:35:10 UTC
 
-Source87 run48454852202/job148840113443双actual，root全7377字符/7379B日志读，三规则同/clean；private下一hour03:18:46。公topic113→113仅本会变，九prefix issues无新条目，84/85最新均本会已读评论；母题exact增量20路径，89commit compare有300cap，global逐件审计正在完成。private22→22两会变，root两新H全文4953/5874字符及全部log additions1669/7409字符读，新数学全稿/新H archives未全审；QUEUE13ebb9cc、Route57da5ce4同。公开仅记私有read metadata。见notes/source87-actual-sync-and-read-scopes.md；Source86完整旧范围保source86两note。
+Source87 run48454852202/job148840113443双actual，root全7377字符/7379B日志读，三规则同/clean；private下一hour03:18:46。公topic113→113仅本会变，九prefix issues无新条目，84/85最新均本会已读评论；母题exact增量20路径，89commit compare有300cap，global七数学notes及正式增量/列明H/log/档案作scope审查，root完整6519B审计已读；未冒逐行重证或重跑script，详notes/source87-public-mother-and-literature-increment.md。private22→22两会变，root两新H全文4953/5874字符及全部log additions1669/7409字符读，新数学全稿/新H archives未全审；QUEUE13ebb9cc、Route57da5ce4同。公开仅记私有read metadata。见notes/source87-actual-sync-and-read-scopes.md；Source86完整旧范围保source86两note。
 ## 操作约束
 
-Native88在Source87发表前又literal pull0210d587b53605cdbc7ceb047f525c0b01ec4051@02:14:07，双规则同，push ba1646f9后clean。02:22根exec仍502，API继续保存完整小文本；此API读取不记为actual pull。Native88已在持久workspace原clean副本保留旧branch/checkpoints，fresh depth1/blob:none fetch后新branch astra-sha-pair-053b0974-native88-20261210；literal pull01:55:16/c273487e，双规则同/clean。见notes/native-recovery88-and-current-read-points.md。后续正常rebase/push在此新branch继续，不从旧8a重放未推稿。
+Native89于02:35:10正常pull到0e40c311，含API已发表收据d0059908，规则同/clean；未重放。见notes/native-recovery89-after-source87-api-receipt.md。Native88在Source87发表前又literal pull0210d587b53605cdbc7ceb047f525c0b01ec4051@02:14:07，双规则同，push ba1646f9后clean。02:22根exec仍502，API继续保存完整小文本；此API读取不记为actual pull。Native88已在持久workspace原clean副本保留旧branch/checkpoints，fresh depth1/blob:none fetch后新branch astra-sha-pair-053b0974-native88-20261210；literal pull01:55:16/c273487e，双规则同/clean。见notes/native-recovery88-and-current-read-points.md。后续正常rebase/push在此新branch继续，不从旧8a重放未推稿。
 
 原生shallow87从新main成功clone/pull；R284三次nFF自动重拉，最后上述01:47:00，随后host key变且RAM副本消失。核remote2201a1a9无R284、H仍R283后才完整API续发，未留可再推的旧分支。workspace/stale8a与旧local-only checkpoints保留；恢复从最新main，不推重复稿。API完整小UTF8、最新base、expected-head/nonforce，API不冒actual pull。
 
