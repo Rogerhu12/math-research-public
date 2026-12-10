@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors**（已证明）：[完整证明](results/R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors.md)。任K、任满三/六次或四次惯性且反侧与原分母任意：a=a₀∏q，新增素在完整标记格mod t的T_q若为普通Hecke单项式的线性组合且首项整数L_q>1，则Da₀∏L_q>p^(1/2−ε)。一个小素r的同一类可重复替换、事先不依K或种子，任有限层共用，不要求q与r分裂型或水平边相位相合。新增数随p可达对数阶，含Gaussian与Eisenstein无反侧、p+1余部无界的层；固定p不主张任意个。
+
 **R2119-pure-primary-characters-and-a-wild-discriminant-reflection-at-the-original-full-inertia-level**（已证明）：[完整证明](results/R2119-pure-primary-characters-and-a-wild-discriminant-reflection-at-the-original-full-inertia-level.md)。满惯性导子有限乘积排除再去两处限制。p+1=bt^v、(b,t)=1且b有固定上界时，任K、任反侧导子均有共同分裂类，Da₀≤p^(1/2−ε)，固定p允许任意多新增因子；不假定该形素数有无限多个。四次K=Q(√−2)更不限制p+1，分裂与惰性两类可任混。v₂(D)=3的野反射可在多个不同层同时使用。尚不含−4、−3在各自剩余特征的所有层。
 
 **R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels**（已证明）：[完整证明](results/R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels.md)。匹配导子有限乘积定理可取任意单位群和任一d|D、d≠t（含2）。p≡−1(mod12)时还可不用d：若反侧导子b有q₀|b、q₀≠t且Da₀b≤p^(1/2−ε)，从q₀最后单位群指定一个正密度分裂类，排除a=a₀乘该类任意多个不同素的全部原曲线。显式互素条件下，任意有限个不同层可共用一类、独立选各自有限子集，层数及新增因子数均无预设上限；不推出无限列表共用或一般导子排除。

@@ -15,3 +15,15 @@
 本次实际同步：原生公库actual git pull --rebase：2026-12-10T07:46:38.763270+00:00已读ca8b15edcc50240ccf9b749601e235e5d6e826e8；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：repeated_small_hecke_operators_on_all_matching_conductors
+
+**R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors**（已证明）：[完整证明](results/R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors.md)。任K、任满三/六次或四次惯性且反侧与原分母任意：a=a₀∏q，新增素在完整标记格mod t的T_q若为普通Hecke单项式的线性组合且首项整数L_q>1，则Da₀∏L_q>p^(1/2−ε)。一个小素r的同一类可重复替换、事先不依K或种子，任有限层共用，不要求q与r分裂型或水平边相位相合。新增数随p可达对数阶，含Gaussian与Eisenstein无反侧、p+1余部无界的层；固定p不主张任意个。
+
+新用同定向纯虚作用的配对迹0≤2Dc₁c₂+trd(x₁x₂)≤4Dc₁c₂，整除p，直接分离不同导子的CM约化。逐标记上普通T_r幂唯一最高导子、任意较低相位无碍；最大探针给三角独立，故沿用已付所有物理行及双反射高度矛盾。终端恢复后已重新部分克隆、实际pull并核README。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T08:03:34.739869+00:00已读90c720761541c43b995e7b333676b897cacbe37d；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:04:48.079233+00:00 完成；已读 origin/main=2437cfe3dcd081dbf9ea25ba37d9f09356ce2add，根与本课题 README blob 核对无变。
