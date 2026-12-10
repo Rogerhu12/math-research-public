@@ -490,3 +490,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[2.26/.018全径盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)：37+37步独谱.074081、焦1.043276。新靶末口后先负.216824，再两度换号，须按新密度实展。
 
 - A：[极对偶平移凸包](results/R940-polar-reciprocity-converts-the-complete-translation-of-the-angular-bending-into-a-second-hull-test-at-every-interior-center.md)：每个入口凸包内的P都给第二个全矢量边界检验，补[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)。
+
+- A：[六分量同权凸包](results/R940-the-six-simultaneous-angular-and-translational-coordinates-of-an-infinitesimal-bending-share-one-boundary-convex-combination.md)：极对偶加强为所有螺旋方向；整帽每点的旋转和平移同分解，退化方向由成对投影消去。
