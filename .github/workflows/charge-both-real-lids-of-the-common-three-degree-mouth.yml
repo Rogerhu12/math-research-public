@@ -1,0 +1,68 @@
+name: Couple both real lids of the spatial mouth
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261210-common-world-support-of-both-lids-at-the-genuine-spatial-waist.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  positive_common_shape_system:
+    runs-on: ubuntu-latest
+    timeout-minutes: 160
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py
+            /topics/visible-flex-new-mechanism/computations/20261210-common-world-support-of-both-lids-at-the-genuine-spatial-waist.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerics
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 
+      - name: Restore physical lift 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16454366744/zip" > original-0.zip
+          echo '133e47176efc6c9ceae7213603198473d7b2667e260bcec4b5fb77dbe325413a  original-0.zip' | sha256sum -c -
+          mkdir -p 'north'
+          unzip -p original-0.zip 'tilted-physical-chart-1.npz' > 'north/tilted-physical-chart-1.npz'
+          echo 'e16a0261f606c52295364a8cb142239389cad7d7cc8afb9431aaef87de54e90d  north/tilted-physical-chart-1.npz' | sha256sum -c -
+      - name: Restore physical lift 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16456340565/zip" > original-1.zip
+          echo 'fe0160a41ff7311b32d379b9d3d957be4a5f5a392dd2dcca6d51170158ac5524  original-1.zip' | sha256sum -c -
+          mkdir -p 'south'
+          unzip -p original-1.zip 'tilted-physical-chart-1.npz' > 'south/tilted-physical-chart-1.npz'
+          echo 'c0856d4f6dfc415d8d7c8b187b649dcdc5151aab632d85cd9f82cb554583c80b  south/tilted-physical-chart-1.npz' | sha256sum -c -
+      - name: Charge all supports and signed contacts of the combined object
+        run: |
+          python 'topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py' 'topics/visible-flex-new-mechanism/computations/20261210-common-world-support-of-both-lids-at-the-genuine-spatial-waist.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: signed-common-lids-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          retention-days: 30
