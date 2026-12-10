@@ -96,3 +96,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R281两原faithful tame点分量真NV与O(loglogX)窗例外、精确最低位比较完整登记。
   root/global全文已读；root回读GK后明确Gaussian lifting直接证明及fine标记，未无视其graph章standing限制。
   R280 d3cfc5d5/#85-7571369400与#84-7571369788已发布协调；native新partial/sparse浅clone actual pull01:12:18/299bf901两规则同；最小估值与全局p除法继续。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R282实际order-(p+1)权一ES、faithful轨横向中心平均及原whole residual次线性上界完整登记。
+  root/global全稿核；保同一p位各u单独估值、只一因子的原r，Linnik真供给两原共同无穷p；未得固定小界。
+  R281 bb36e1d0/#85-7571493745；native01:13:54 actual af4410eb后断线，完整API续发，RAM临时checkout随后丢失而workspace旧checkpoint保留；Source86随request重触发。

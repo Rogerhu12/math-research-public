@@ -68,6 +68,8 @@ R280对原whole residual给真正独立上界≤p/2+O(p/logp)，且pure临界值
 
 R281两原真实conductor-p faithful tame分量对除O(loglogX)窗内例外的split p同时非零，但原first digit要求它达到精确最低估值1+1/(p−1)。系数Gal只搬tensor精确零，不搬chosen-place估值；全局下降/真p可除性仍需另付，不能把代数点非挠直接当原Sha有限。
 
+R282在除Oη(X^η)inert例外外给两原whole residual r_d≤(1/4+o)φ(p+1)，并真供给共同无穷p上r_d≪p/loglogp。norm中只有u=1可加原r，其余faithful残余type不同；不能把r乘整个orbit数来造常数上界。目标仍缺无穷固定小维数/完整主部有限，而非缺辅助NV。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
