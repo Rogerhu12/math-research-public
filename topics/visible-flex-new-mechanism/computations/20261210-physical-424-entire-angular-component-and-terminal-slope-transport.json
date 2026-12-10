@@ -1,0 +1,31 @@
+{
+  "scale_num": 7,
+  "scale_den": 5,
+  "Tcap": 0.85,
+  "depth": 0.31,
+  "tail_den": 8192,
+  "new_tail": true,
+  "bulk": 32768,
+  "blend": 8192,
+  "flat": 8192,
+  "resolutions": [
+    196608
+  ],
+  "exposure_bins": 1536,
+  "nodes": 2600,
+  "levels": 120,
+  "center_radii": [
+    1.16,
+    1.173
+  ],
+  "heights": [
+    0.93,
+    0.98,
+    1.02,
+    1.04,
+    1.07,
+    1.11
+  ],
+  "support_tol": 0.00001,
+  "gap": 0.002
+}
