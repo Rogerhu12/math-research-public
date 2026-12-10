@@ -1,4 +1,4 @@
-name: Enclose the entire polar graft for the actual S4 support ball
+name: Measure the actual signed-S4 finite endpoint cap flux and physical receiving area
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -8,6 +8,10 @@ permissions:
   actions: read
 jobs:
   continue_physical_movie:
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: ['hard','96','192','384']
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -51,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('07f92e61d3951e96f7624db70c018732f0e1b98e',3582)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('b89547e846ffdc2d9bc25e35f75f23a3df6a3b17',8499),('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('47e59de007ba2661efa3778b36b6b0b53502982c',4369)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -72,11 +76,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_polar_graft_bound.py | tee runtime/registered-scalars.log
+          python quarter_screw_endpoint_charge.py '${{ matrix.kind }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-validated-mixed-polar-graft-${{ github.run_id }}
+          name: osc-s4-true-cap-endpoint-charge-${{ matrix.kind }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
