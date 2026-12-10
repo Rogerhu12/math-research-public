@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-soft-free270-after-619-Fourier-table-continuation",
+  "script": "read_H040_soft_free270_original_material_field_and_shoulder_Fourier_tables_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_soft_free270_after_the_619_Fourier_table_continuation_4f20805d.json",
+    "--plan-sha256",
+    "2e55710fbc8d13a7371c61e4210b9d2644d1a351888ab901e4a609fc80b231c3",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

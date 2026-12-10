@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 659,
+  "batch": 662,
   "jobs": [
     {
-      "name": "read-H080-free50-after-63step-170tile-spline-value-reuse",
-      "script": "read_H080_free50_original_uniform_tiles_and_spline_value_reuse_4f20805d.py",
+      "name": "read-H040-return105-after-619-preserved-input-continuation",
+      "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free50_after_618_63step_170tile_spline_value_continuation_4f20805d.json",
+        "{task}/parameters/read_H040_return105_after_the_619_preserved_input_continuation_4f20805d.json",
         "--plan-sha256",
-        "57e2bdd4da4eee6df656039b139f76477593632464043fdce870e7600bd43c7d",
+        "b433700afca46e6483f7fc91cad18ce0e6235af66e0cf079522662e72944d656",
         "--out",
         "{out}",
         "--grid-dir",
@@ -17,19 +17,17 @@
       ]
     },
     {
-      "name": "measure-H060-original-M20-M24-M28-six-rows-under-two-CPU-profiles",
-      "script": "measure_H060_original_upper_six_rows_at_M20_M24_M28_in_two_calibrated_numeric_profiles_4f20805d.py",
+      "name": "read-H040-soft-free270-after-619-Fourier-table-continuation",
+      "script": "read_H040_soft_free270_original_material_field_and_shoulder_Fourier_tables_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/measure_H060_original_upper_six_rows_at_M20_M24_M28_in_two_calibrated_numeric_profiles_4f20805d.json",
+        "{task}/parameters/read_H040_soft_free270_after_the_619_Fourier_table_continuation_4f20805d.json",
         "--plan-sha256",
-        "30785e89a2f5c90d0e54600b355ab8ea51055a38a45828b56ef4c30db35b1141",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "2e55710fbc8d13a7371c61e4210b9d2644d1a351888ab901e4a609fc80b231c3",
         "--out",
-        "{out}"
+        "{out}",
+        "--grid-dir",
+        "{grid}"
       ]
     }
   ]

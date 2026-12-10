@@ -1,0 +1,14 @@
+{
+  "name": "read-H040-return105-after-619-preserved-input-continuation",
+  "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H040_return105_after_the_619_preserved_input_continuation_4f20805d.json",
+    "--plan-sha256",
+    "b433700afca46e6483f7fc91cad18ce0e6235af66e0cf079522662e72944d656",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}
