@@ -119,3 +119,5 @@
 2026-12-10 04:55:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572补证：The split ordinary boundary and the same global Robert class。同一固定144有向旧向量给真ordinary有界边界；primitive row标记、双Euler、Gauss尺度及Artin逆向保留，整个Θ等unit倍原Hsieh ++系列。AH global localization注入与两真实regulator给augmentation DVR中z_Rob=UΘκ的全局类等式；首导和κ底层非零仍待证。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：All-size native lower bounds and one fixed prime support for the actual tail ideals。同一tail Hankel分子理想J_m(L)的native下界扩至所有m：whole Sha无限时v≥(1+v_pL)m²−O_p(m logm)，有限时为零。真一角seed与反对角分母证明所有m共用有限素支撑P(L)；外素与全部系数places保留。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:55:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：A quadratic upper bound from an actual cyclotomic pole of the native measure。原有界measure/log²在真有限阶非零值处的pole，经固定degree清极、Möbius Cauchy核与全秩Vandermonde，给同一原J_m(L)的logNorm=O_L(m²)。局部二次系数≤D_p²(1+v_pL−v_p(ζ−1)+1/(p−1))；D_p≤2p^k且普通inner-ball和实际分母均支付，尚无O(logL)统一上界。完整源稿已逐字收录正式证明。

@@ -33,3 +33,9 @@
 同一tail Hankel分子理想J_m(L)的native下界扩至所有m：whole Sha无限时v≥(1+v_pL)m²−O_p(m logm)，有限时为零。真一角seed与反对角分母证明所有m共用有限素支撑P(L)；外素与全部系数places保留。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
 
 实际同步：2026-12-10 04:55:18 UTC，Actions run 48475543881 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e521f62ffa1d3caf2b8ef4b56f1cfa3d29b1fad1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1573补证：A quadratic upper bound from an actual cyclotomic pole of the native measure
+
+原有界measure/log²在真有限阶非零值处的pole，经固定degree清极、Möbius Cauchy核与全秩Vandermonde，给同一原J_m(L)的logNorm=O_L(m²)。局部二次系数≤D_p²(1+v_pL−v_p(ζ−1)+1/(p−1))；D_p≤2p^k且普通inner-ball和实际分母均支付，尚无O(logL)统一上界。[完整证明](results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md)。
+
+实际同步：2026-12-10 04:55:20 UTC，Actions run 48475543881 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ecdeea222c47139c337e4a4d41c0f8e1f92ca8e1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
