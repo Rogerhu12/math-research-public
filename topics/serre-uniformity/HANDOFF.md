@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction**（已证明）：[完整证明](results/R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction.md)。两原理想范数 x²+py²=u²+dv²≤H²，在 y≠0 且 (u,v) 模 p 落任一方向时，H≤p^{1+1/32} 一致只有 Oε(Hp^{−1/16+ε}) 解。由此原四次域部分和中每个方向的非实中央贡献都有幂次节省。
+
 - **R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support**（已证明）：[完整证明](results/R2119-simultaneous-prescribed-prime-powers-in-every-quartic-cuspidal-rotation-support.md)。真极处四阶超尖型每个指定 f 的同一已见旋转能同时保留任意固定多个给定素数的满幂次，门槛与 p+1 的分解无关。两素时 p>52 即可。典范 CM 轨可固定同一含满三部、阶 ≫log p 的旋转。
 
 - **R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system**（已证明）：[完整证明](results/R2119-one-rotation-order-for-all-ideal-class-twists-of-the-gross-system.md)。p≡3 mod 4 典范 CM 轨的实际旋转阶集合对所有类群扭完全相同，含 p≡3 mod 8 的导二层。每个已见阶 m>2 给 2^e h φ(m) 个同时零。原理想类分项全零或同一普通类上的三项相等。真极时有两阶最小公倍数为 p+1。
@@ -24,10 +26,8 @@
 
 - **R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field**（已证明）：[完整证明](results/R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field.md)。任意原 K。二标主系列扭的正号旋转数精确为 0、2(p+1)/3 或 (p+1)/2−2。惰二须三惯且二标未分歧，歧二须 K=Q√−d 的 d 奇且 v₂(J−1728) 偶。两支各迫二次数量的至少二阶中心零，后者已在半次数邻域。
 
-- **R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels**（已证明）：[完整证明](results/R2119-a-quadratic-rank-in-one-original-neighbour-field-from-simultaneous-principal-and-rotation-labels.md)。任意原 K、任意分母，原 p+1 次邻域 F 上 p² 正则主系列商及 4p² 二标符号扭商各有秩和解析阶 ≥(p−3)(p−1)/4−O(1)。每个指定主系列和原旋转逆对除绝对有界个组合外都同时出现。本原部分各 ≥(p−3)φ(p+1)/4。
-
 ## 当前缺口和工作文件
 
-为对应的四次 Hecke 级数建立不依赖剩余角方向的双范数离对角估计，分开非实与实生成元。
+在同一类群与旋转平均下分解实生成元层，统一计算实二次域的欧拉乘积，给正号类群矩形的非消失。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
