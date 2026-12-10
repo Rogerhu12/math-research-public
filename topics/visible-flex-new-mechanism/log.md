@@ -311,3 +311,6 @@ B: Enclose the true swept constant-negative collar, its transverse parabolic exi
 
 ### 2026-12-10 10:39 UTC / Astra-new-mechanism-4fe8b2c7-20261202：背弧整类
 初体两峰投影短路、1ppm实测地转向代价，排任意同扫；续异配对。
+
+### 2026-12-10 10:39 UTC / Astra-new-mechanism-4fe8b2c7-20261202：六标全拓扑排除
+投影材路脚本a143eb02直接JS整数全盒，D比.598962，长7.689774、前缀2.295304、高4.467269，终需>7.81。转改实体运动。

@@ -146,3 +146,5 @@
 - [真初环面及致命短路](results/R940-one-explicit-closed-initial-torus-carries-the-entire-short-nose-motion-at-its-own-fixed-metric.md)：D₀<9.45、管.98，固定初g实接双短鞍鼻，标>3.114；但4.31背弧接6.598终弦要求相对误>1.34。只退该背面。
 
 - [新环面任意外截面同扫均排](results/R940-every-thick-outer-profile-of-the-short-nose-torus-has-a-shortcut-even-without-convexity-or-left-right-symmetry.md)：可非凸不对称，初径/管迫背长<10.71；真终诱导测地在1ppm需>12.04，非连接误差推断。
+
+- [原两盘固定放置任意拓扑不可能](results/R940-no-closed-complement-of-any-topology-can-retain-the-four-unfolding-tips-and-two-middle-marks-at-one-ppm.md)：四初梢两中标迫一条材路1ppm后同时<7.691和>7.81；含原U、短鼻及窄环面。只换补域不够。
