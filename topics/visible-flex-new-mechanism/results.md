@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [卷盘的运动非径小片、双足与整管](results/R940-a-short-rolled-disk-carries-a-moving-nonradial-cap-of-finite-positive-and-negative-curvature-with-a-complete-two-sided-tube.md)。早期短盘在任意闭补面下被两足排除；新盘裸体上有真正活动的正负曲率凹片，整时 reach 至少 .9748、初径至多 9.746，终相两号材料幅均超过 .3D₀，外环固定度量仍待接合。
+
 - [第五球的角径变化、立体角与法弦](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md) 给出固定初诱导张量的短弧、闭纬与三时共 Hessian 检验。平方径层把两端完整谱、双焦和有序远弦化为有限步凸窗；若闭星面的立体角密度比随径比非减，精确共同度量迫使两像刚性全等。
 
 - [第四个平行环面的正尺度与真实法球](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)。同一冻结张量的有限峰为 .34998135，两侧终端材料幅度及去标幅有严格下界；同物的连续厚度尚欠。
