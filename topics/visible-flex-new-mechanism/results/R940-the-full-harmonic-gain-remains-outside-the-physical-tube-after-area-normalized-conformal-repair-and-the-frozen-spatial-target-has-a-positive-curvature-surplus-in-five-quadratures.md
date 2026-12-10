@@ -1,0 +1,15 @@
+# The conformal repair of the full physical step and the positive-curvature budget of the selected spatial metric
+
+The two calculations use different fixed comparison tensors. The half-step world, its rigorous all-time tube and motion, and its marked harmonic obstruction are recorded in [the complete half-step result](R940-the-accepted-429-control-torus-has-a-complete-continuous-tube-and-a-new-joint-material-and-physical-half-step.md).
+
+## Changing the full-step world
+
+Run 48434659802, job 148770122533, uses source 797d002e0bcfd37ff003a142a0cd98f2b942f263. Artifact 16349933515 is 639266 bytes, SHA-256 651c299905616d46307f7ee7f34d713c51a1bfd75b533a3e69623ea8dcf9cfa2. The underlying full physical and material increments differ from the accepted half. Its conformal centers may move within the movie, and the original endpoints and area rule are preserved. The endpoint certificate on this input gives initial diameter below 2.585071479, the two signed motions above .30881188024 and .57742282129 times this diameter bound, and image motion above .19863621526.
+
+Against the fourth constant product tensor, the maximum sampled marked harmonic distance falls from .13664120493 on the half to .13223991579 on the full step. The corresponding time span of the harmonic responses falls from .15838298705 to .15201208676. Spatial conformal maps preserve the marked Dirichlet form. Four center schedules were independently checked using the full material endpoint controls. Their largest geometric ratios were 1.03417999023, 1.02212536071, 1.00674669209 and 1.00049625947. Even the smallest still exceeds one. The relative spectral peak remained .48947385414, against .39110215164 on the accepted half in exactly this comparison. Center differential errors in the two tests were below $7.6\times10^{-9}$. The implementation returned no accepted world. The saved third modification after the initial schedule is the best observed trial.
+
+## Fixed 21-section variable-weight tensor
+
+Run 48437507590, job 148780097286, uses source fdcbe4bd5391910676cc0ab312eac25c112252a8. Artifact 16350058843 is 1776 bytes, SHA-256 c10b14dc9d40ebf5d1935436ae3eb41c8041e7ec0478f70021840358331836e8. On five independently shifted grids from $43\times49$ through $337\times389$, the integrals of positive intrinsic Gaussian curvature of the selected target were 18.24883308, 18.23707664, 18.23746597, 18.23767129 and 18.23769534. On the last grid the negative part was 18.23769624 and the signed integral was $-9.014\times10^{-7}$. The five actual embedded comparison sections gave positive integrals between 18.26610 and 21.03274 on that grid. These are converged numerical quadratures, with a surplus of about 5.67 over $4\pi$ on the selected target. A directed total-curvature enclosure, realization of the fixed metric by any single embedded section, and the full common-metric movie remain separate questions.
+
+The fixed 21-section tensor retains the independent .35201710010 finite spectral assessment on the certified half-step. The unaccepted center schedules supply no world or geometry certificate for a subsequent physical update.
