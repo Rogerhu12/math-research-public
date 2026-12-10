@@ -14,6 +14,8 @@
 
 [极高全窗](notes/2026-12-10-all-four-real-pole-translation-polygons-have-index-minus-one-throughout-their-entire-height-window.md)：四组4096口全高段水平平移均−1，必须改真实入射；六层口覆盖余.07962。
 
+[实波到达](notes/2026-12-10-characteristic-arrival-and-both-mirror-payments-sacrifice-the-sixth-turn-on-independent-refinement.md)：时钟.87428、两镜余.16454/.01810；768绕6，固定输入1536/4096重展均绕2。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [薄负带上实际可行极点的切平移绕数](results/R940-an-open-set-of-admissible-pole-positions-carries-large-positive-mean-translation-winding-after-a-thin-saddle.md)。在未保护高曲率处选光滑曲率纹，全圈十五面积高度门对有界可行原点一致通过；可行极点窗的平均绕数线性增长。 这些是负带出射数据。要闭合，还须在首次整圈正曲率前消去保护弧的强制回转区，并由同一出射数据填满径度量正盘，给全闭共同度量、全时管与同相双宏。固定宽负肩与短带的渐近论证分别定价。
