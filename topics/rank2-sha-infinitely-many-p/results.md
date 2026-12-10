@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1755（The full split ray pencil and the integral Galois lattice of a single marked value）**。分裂射线的全部斜率读出同一阶数，单个带标记的中心值的完整共轭给出各单侧域的整指数。[完整证明](results/R1755-the-full-split-ray-pencil-and-the-integral-galois-lattice-of-a-single-marked-value.md)。
+
 - **R1754（A quartic base change and the unit Heegner multiplier for the original discriminant minus eleven）**。以实二次域基变换、乘积整除和实际高度比较得负十一原标记的 Heegner 乘数为单位，适用于指定密度八分之一的研究素数。[完整证明](results/R1754-a-quartic-base-change-and-the-unit-heegner-multiplier-for-the-original-discriminant-minus-eleven.md)。
 
 - **R1753（Reduction of the ordinary Heegner class for discriminant minus eleven and uniform elementary divisors in high wild characters）**。负十一普通相容类模研究素数非零，充分高野层的点指数和离散有限商长度不依赖驯导子。[完整证明](results/R1753-reduction-of-the-ordinary-heegner-class-for-discriminant-minus-eleven-and-uniform-elementary-divisors-in-high-wild-characters.md)。
