@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：64b8f04b26968ae731aeb379d9464134dcc52ff6。
+最近读过 README 的提交：43d2e2641afac4557f5b78503717c2a665cf2bcf。
 
 ## 近期已证明
+
+- **R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients**（已证明）：[完整证明](results/R2119-gaussian-eisenstein-depths-and-all-other-attained-normalizer-quotients.md)。同曲线上有一个足够大的高斯或 Eisenstein 层时，所有不同实际商域的层合积 Q 有效 ≪V^{1/2+ε}。高斯主积 P 时，删掉全部所选商域的系数素，外部根积仍 ≫(PQ)^{1/5−ε}；活跃时有更强幂界。
 
 - **R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield**（已证明）：[完整证明](results/R2119-centered-ideal-character-sums-in-quartic-cm-fields-with-an-imaginary-quadratic-subfield.md)。含虚二次子域的固定四次 CM 域，除固定有界部分外无平方因子的真实理想导子 Q，任意有限阶非主角色在 X≥Q^{1/4+ε} 的光滑理想和有有效幂消去。允许分裂上一侧，给定相对判别式上界时一致。
 
@@ -24,10 +26,8 @@
 
 - **R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor**（已证明）：[完整证明](results/R2119-nonvanishing-on-the-gross-class-and-rotation-family-and-the-actual-conductor.md)。p≡3 mod 8，固定类数一、惰二的原 K。二处三惯、δ 未歧且已见有界指数满三部角时，典范环类与原旋转的正号双平均非零，强制二标乘积特征的 2p 外导子范数 >p^{1/32}。有真极且 ω(p+1) 有界时，正三接触与奇移位外根积 ≫p^{1/64}。
 
-- **R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction**（已证明）：[完整证明](results/R2119-two-norm-equations-off-the-real-generator-uniformly-in-the-residual-direction.md)。两原理想范数 x²+py²=u²+dv²≤H²，在 y≠0 且 (u,v) 模 p 落任一方向时，H≤p^{1+1/32} 一致只有 Oε(Hp^{−1/16+ε}) 解。由此原四次域部分和中每个方向的非实中央贡献都有幂次节省。
-
 ## 当前缺口和工作文件
 
-应用到同曲线不同实际商域的同步迹，删去所有选定系数素。
+转向单个变化商域，在实际曲线上寻求与其外部接触增长不相容的上界。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
