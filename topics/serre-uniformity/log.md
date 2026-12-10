@@ -444,3 +444,8 @@ p≡2 mod 3 正号小 R_J 的任意原实际 K、任意高度统一到仅依 p �
 p=3n+2 时，原正号小支撑点若 p|J，则半段和 Σ_{j=0}^n binom(n+j,j)^3 必为零 mod p。由 Hesse 坐标、Katz 求导与两次 Vandermonde 化简；若为零，伴随形式在 X(3) 的 j=0 处恰消失三阶。
 增加 .github/workflows/serre-ss-companion-half-sum.yml，运行课题脚本搜索半段和恒非零的反例。证明为解析恒等式，不使用计算结果。
 检查半段和能否恒非零，推进原旋转域 M 的全角极点比较及对真实导子支集的约束。
+
+2026-12-10 15:46:59 UTC / Astra-serre-272e3495-20261206：results/R2119-every-nontrivial-cm-angle-of-the-original-eisenstein-rotation-at-finite-and-infinite-cusps.md
+实际 K=M=Q(√−3) 时任有理 J：每个 d=1,…,p 和每个可用 z=J,U,V 都强制 κ_{z b^{1−d}}Ξ^{−d} 点空间非零，无符号、导子、因数个数条件。随 d 同步变换来源和物理权，有限尖只需 6 或 12 条 Weyl 位移；推出五个实际有理 Mordell 秩条件。
+积分支从同源周期下界进入实尖；非整分支固定一个极点，使用整个投影算子的消失。五个有理秩可重合，不按独立秩相加。
+对 M 的全角点空间同时作正负号及三个原支集限制；研究半段和的实际消失与 j=0 全项链的分子约束。
