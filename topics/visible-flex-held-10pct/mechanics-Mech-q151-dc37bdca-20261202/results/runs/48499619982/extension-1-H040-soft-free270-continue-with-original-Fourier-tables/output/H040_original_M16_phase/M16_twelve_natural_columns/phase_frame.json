@@ -1,0 +1,173 @@
+{
+  "owner": {
+    "original_endpoint": "241f350c87f78091bf8400c2641349af47c6661d6e6d33d658eb1ec9b55aaea9",
+    "A": "c0c16ad7ac6145879ecdde5c8c67cbacdfe97e55776a82c0e41fb55b8ea3a13b",
+    "W": "2aca6ba443db4265f17e430d4a516dc509e14a3a0ed478e5a44e1bfa8fcc881b",
+    "H0": "5b4e5107d9969b9a80ac8b73592b64b0614a15d5fbb7066cad295ad287a96b64",
+    "grid": {
+      "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+      "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+      "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+      "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+    },
+    "coefficients": {
+      "phase_7.5": "a67d607d9fad86f27fb6c030784d5ce6167058be313db810a1e151edb0c3aa75",
+      "phase_22.5": "6bbf7008b6dc63b6e0c9bb5839f0e9bccb644f2f314e44723efcb8e15b5929ec",
+      "phase_37.5": "cfed146dfca1cb65c08f5a92fcf4e6f590cd501996d758aece1f8e8698bc7b75",
+      "phase_52.5": "aaab75efa60ff991a3effd583524617fdc50ae9a059b4e226008ce91cdd15f46",
+      "phase_67.5": "e7444cef2643e939dc5d181d985d0e350d6164b7d3331ceca45c9396199fc977",
+      "phase_82.5": "1f93709d4678824cc70ed87a8844fb26b1c6b20993e70c3ab81e40bcd594e2a3",
+      "phase_97.5": "37d25a2770386247dc304cbe6692548dbcd56544e181b9781dc7617ae45a98d8",
+      "phase_112.5": "9ac5e9f6c943e0b046004ab3d0c2622a108172960d2ec072611ee51925a42f80",
+      "phase_127.5": "3bd7661973c1a8fb594ef55cc0fdc54f7754cb6a9f7265dd7a1c336a337b63c0",
+      "phase_142.5": "3ce49452d030231041a71df9b8f74319ebcc346e762c907a366c59caae6dbc76",
+      "phase_157.5": "c3cd657777dac1df467f3360e36ff1044e3eec99a215632d061d5dd9fca42552",
+      "phase_172.5": "381daf88032b4be2899837906e1adb6bd722811834254b1ef15cc70cf5e20eec"
+    },
+    "material_geometry": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "plan": "1c8c82cb4b017f7318a6489c202af6c5a4fcd250b003849dec64423d894ee9d9",
+    "producer": "13df5f19f6b57e65ec0c6b1c199fd8769c0af775045c9e3469bff4699adaf680"
+  },
+  "A": "5d0a92ef776a7b6269ddbc8f7bd9171b38087b3b4681bca3eb07c333ca2dfa6d",
+  "W": "1965544dcb36b91eb4cd2e99775a882cb76a80a36b37d133a0144b43d98df69b",
+  "H0": "d1d67588ce2c57783804997de5a1e330ef4d79395810ca9345527d8404d2229d",
+  "allowed_rows_residual": 2.343936676696412e-15,
+  "checks": {
+    "reference_action_relative": [
+      7.943507704514468e-16,
+      6.664130318888384e-16
+    ],
+    "old_metric_solver": "Cholesky",
+    "border_eigenvalues": [
+      0.0012374319174461841,
+      0.0013786800608442335,
+      0.0015015731591444897,
+      0.1354849830836841,
+      0.13633638975484522,
+      1.263478916004387,
+      1.3653829982407584,
+      2.7902371330697995,
+      3.094677730776079,
+      3.3360671029738618,
+      3.597741903660403,
+      3.6942040469716035
+    ],
+    "denominator_floor": 1e-10,
+    "original_control_row_relative": 0.0,
+    "normalized_native_relative": [
+      1.086770729600968e-13,
+      3.282036618872313e-13,
+      4.604528370437149e-13,
+      5.186737781758776e-13,
+      5.505304836583073e-13,
+      5.7248320955784e-13,
+      5.660453716083571e-13,
+      5.818400723079204e-13,
+      5.745334142361644e-13,
+      6.060722241009995e-13,
+      5.896737204136956e-13,
+      8.031855887163941e-13
+    ],
+    "normalized_column_checks": [
+      {
+        "label": "phase_7.5",
+        "absolute_L2": 9.395094020009246e-13,
+        "reference_L2": 45.29960004588864,
+        "relative_L2": 2.0739905011284838e-14
+      },
+      {
+        "label": "phase_22.5",
+        "absolute_L2": 2.3106578819538002e-12,
+        "reference_L2": 31.093285208297768,
+        "relative_L2": 7.431372614615718e-14
+      },
+      {
+        "label": "phase_37.5",
+        "absolute_L2": 3.435703304120372e-12,
+        "reference_L2": 53.82584270715365,
+        "relative_L2": 6.382999561776958e-14
+      },
+      {
+        "label": "phase_52.5",
+        "absolute_L2": 4.047686757524938e-12,
+        "reference_L2": 33.57458374673735,
+        "relative_L2": 1.2055806225500193e-13
+      },
+      {
+        "label": "phase_67.5",
+        "absolute_L2": 4.368408922524265e-12,
+        "reference_L2": 54.75567329806683,
+        "relative_L2": 7.978002386610216e-14
+      },
+      {
+        "label": "phase_82.5",
+        "absolute_L2": 4.587292724497245e-12,
+        "reference_L2": 35.33608049866428,
+        "relative_L2": 1.298189459544232e-13
+      },
+      {
+        "label": "phase_97.5",
+        "absolute_L2": 4.56212456190088e-12,
+        "reference_L2": 53.80895816684436,
+        "relative_L2": 8.478373708249827e-14
+      },
+      {
+        "label": "phase_112.5",
+        "absolute_L2": 4.8062969671176656e-12,
+        "reference_L2": 35.41016307479649,
+        "relative_L2": 1.357321330874805e-13
+      },
+      {
+        "label": "phase_127.5",
+        "absolute_L2": 4.415319514727656e-12,
+        "reference_L2": 53.91206909665794,
+        "relative_L2": 8.189853568431055e-14
+      },
+      {
+        "label": "phase_142.5",
+        "absolute_L2": 5.278552993141944e-12,
+        "reference_L2": 36.98451599119074,
+        "relative_L2": 1.4272332222488003e-13
+      },
+      {
+        "label": "phase_157.5",
+        "absolute_L2": 3.843917817356662e-12,
+        "reference_L2": 58.293635012150474,
+        "relative_L2": 6.594060940882228e-14
+      },
+      {
+        "label": "phase_172.5",
+        "absolute_L2": 8.842042200344773e-12,
+        "reference_L2": 56.289749990505044,
+        "relative_L2": 1.570808575599687e-13
+      }
+    ],
+    "raw_natural_cross_max": 1.2747874315993904e-11
+  },
+  "arrays": {
+    "phase_reference_border": {
+      "path": "reference_arrays/phase_reference_border.npz",
+      "npz_sha256": "0f77c890c253e79b978cc8f0d74a2a06d74d3100ae4d1d7d18ec0b6845c9e34a",
+      "raw_sha256": "9a7a18e682ae52b950f4f0d5f6d6f72057865683c5af27ccc6d2ddf6a85249de",
+      "shape": [
+        2403,
+        12
+      ]
+    },
+    "phase_allowed_columns": {
+      "path": "reference_arrays/phase_allowed_columns.npz",
+      "npz_sha256": "622f6f794728444e3cf74000ca7f8cf60839cb8fd1deb599789a210d6c99e168",
+      "raw_sha256": "76f378385dcc5a0d562937b70e42d49034eabfaf92b61f8ee63157b409b5ef65",
+      "shape": [
+        2403,
+        12
+      ]
+    }
+  }
+}
