@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1619（One genus-zero Hasse polynomial for both marked reductions）**。两型的真实水平分母落到固定直线的同一Hasse多项式，七变量方程给所需有理原函数及线性对数高度界。[完整证明](results/R1619-one-genus-zero-hasse-polynomial-for-both-marked-reductions.md)。
+
 - **R1618（The integral orbit series of the original signed theta content）**。有号全局内容满足全部Dold同余；89的真实奇偶极限排除奇次幂及其所有固定步长的线性递推。[完整证明](results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md)。
 
 - **R1617（The wild trace-zero lattice at conductor squared）**。惯性原系数为单位等价于第二层实际目标对数的指定驯投影及其野共轭生成完整迹零整格；赋值也给任意有限余长。[完整证明](results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md)。

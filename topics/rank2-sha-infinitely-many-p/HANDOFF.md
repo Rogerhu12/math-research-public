@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a022a3d9e3f363f2513ecb704e963aef109c7ad8
+最近读过的提交：e2d46db78b92b95dbfc3e1481b6a84a8a773da61
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - R1614 的原 theta 逐项 Taylor 商有非零子式和本素整除，缺同一子式全外素分母。R1616 的几何周期商有共同高度界，缺同一个非零子式足够强的坏素整除。
 
 ## 新增数学结论
-
-### R1607补证：Three fixed translates and exact tame depth
-
-同一中环在三个固定单位平移上的最小赋值精确测出截断到半圈长度的真实一导赋值。[完整证明](results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md)。
 
 ### R1607补证：The full phase in fixed Kloosterman sums
 
@@ -107,3 +103,7 @@
 ### R1618：The integral orbit series of the original signed theta content
 
 有号全局内容满足全部Dold同余；89的真实奇偶极限排除奇次幂及其所有固定步长的线性递推。[完整证明](results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md)。
+
+### R1619：One genus-zero Hasse polynomial for both marked reductions
+
+两型的真实水平分母落到固定直线的同一Hasse多项式，七变量方程给所需有理原函数及线性对数高度界。[完整证明](results/R1619-one-genus-zero-hasse-polynomial-for-both-marked-reductions.md)。
