@@ -29,3 +29,5 @@ R1545 pays the selected h0=3/16, 49-layer, nq8192, eta1.2e-7 half-turn support w
 [R1544](results/R1544-whole-period-second-order-conditions-on-a-ruled-band-with-a-genuine-first-bend.md) 的已弯闭体 $X+\epsilon Y_A$ 有真实首弯 $Y_B$。若其完整特征带保留两侧未弯开领，须在同一真带解五标量系统，给出相容的非零紧支首场，接上二阶外部场并控制后续阶与有限幅。其他初场及变领的真输入仍可研究。
 
 [R1546](results/R1546-finite-endpoint-curvature-capacity-on-the-quarter-screw-cap.md) 的真端点矩给充分薄接领后的自由帽物理有符号面积门。有限宽 .0025 的门值尚须验证，长条真内部共度量须经整肩连到硬边，随后在同一闭体核全时三 Gram 和法管。
+
+R1547 gives a strictly nonumbilic K=.36 disk and stationary asymmetric backing with their own full signed hard tubes and seventeen-mark allowance. One fixed radial-metric connecting disk and control of its completed diameter and tube are still needed. [R1547](results/R1547-a-nonumbilic-positive-spindle-and-a-stationary-asymmetric-backing.md).

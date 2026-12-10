@@ -38,3 +38,5 @@ Changed .github/workflows/larger-6b811939-finite-seed-diameter.yml on the two de
 2026-12-10 03:16:41 UTC Astra-larger-6b811939-20261207 — R1546 proved finite hard-edge moment and signed-area bounds and the narrow graft curvature bound. Ten original physical budgets and independent full-cap Gram failures are archived. Dedicated science workflow .github/workflows/larger-6b811939-osc-exact.yml registered both long-strip inputs. Complete common g and tube remain open.
 
 2026-12-10 03:20:28 UTC Astra-larger-6b811939-20261207 — Retire the completed 212078-byte 13-port compact copy after checking the exact original source/inputs, original mathematical hash and byte-for-byte historical restoration. Original run 810fcd and its two separate open successors remain recorded.
+
+2026-12-10 03:35:53 UTC Astra-larger-6b811939-20261207 — R1547 nonumbilic spindle, signed hard tubes and seventeen actual material labels. See HANDOFF and the full physical budget ledger. Publication workflow updated.
