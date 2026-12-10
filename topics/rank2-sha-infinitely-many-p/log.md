@@ -171,3 +171,5 @@
 2026-12-10 18:13:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：A uniform first logarithmic digit on primitive grids。每个惯性研究素数在所有充分大分裂网格中，至多固定倍p平方个点不取对数首位。
 
 2026-12-10 18:14:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1657补证：First digit from the marked root vector to the original evaluation。真实标记算子可由双傅里叶反演在原点逐点提取首位；尚缺纯旧标记回归。
+
+2026-12-10 18:14:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1653补证：The normalized primitive and its prime divisors。真质量商为单位；两向切向同时为零时归一原像在固定缩放下整，并限制外素因子。
