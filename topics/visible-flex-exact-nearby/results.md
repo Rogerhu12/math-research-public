@@ -101,3 +101,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R903 相邻R9036的固定握持整像下界](notes/2026-12-10-e68bc6c3-R9036-the-two-fixed-polar-grips-and-the-equatorial-image-distance.md)：以双反射与真reach得Hausdorff>.10059D，握集直径>.2044D；仍非精确等距。
 
 - **已证明** [R634 消见证前整对称球](results/R634-before-eliminating-the-whole-witness-ball.md)：原半径四倍仍共同356正1负，逆<599.239，唯一标量临界在8至16倍。
+
+- **已证明** [R634 十五向逐元盒最小实秩恰六](results/R634-minimum-real-rank-of-the-fifteen-direction-box.md)：225项有理内点余量>.00137；再加方向须恢复相关性或降实际误差。
