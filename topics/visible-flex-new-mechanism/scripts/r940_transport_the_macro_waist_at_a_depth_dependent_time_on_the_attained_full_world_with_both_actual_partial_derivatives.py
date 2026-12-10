@@ -19,7 +19,19 @@ def compose(v,q1,h1,qh,h2,t,theta):
     return jet(v,q1*Qy+h1*y,q1*Qu+h1*u,q1*Qyy+h1*yy+2*qh*Qy*y+h2*y*y,
         q1*Qyu+h1*yu+qh*(Qy*u+Qu*y)+h2*y*u,q1*Quu+h1*uu+2*qh*Qu*u+h2*u*u)
 
-def cap_slice(p,initial,u,parameter):
+def support_modes(amplitude):
+    """Even, mean-zero terms vanishing at both axis marks, normalized in curvature radius."""
+    out={}
+    for j,beta in zip((1,3,4,5,6,7),amplitude):
+        row={}
+        for k,c in ((2*j,.5),(2*(j+2),-.25),(abs(2*(j-2)),-.25)):
+            row[k]=row.get(k,0.)+c
+        bound=sum(abs((1-k*k)*c) for k,c in row.items())
+        for k,c in row.items():out[k]=out.get(k,0.)+beta*c/bound
+    k=np.array(sorted(out))
+    return k,np.array([out[i] for i in k])
+
+def cap_slice(p,initial,u,parameter,modes=None,anchor=0.):
     t=parameter[:,0]
     W=p.waist;w=p.w
     n,l,ld,b,bd,R0=geometry(w,u)
@@ -31,10 +43,14 @@ def cap_slice(p,initial,u,parameter):
     pt=times(X,T0.conj()).real
     pn=times(X,initialNormal.conj()).real
     arc=W.S0(u%TAU)
+    if modes is not None:
+        fmode,cc=modes;rc=(1-fmode*fmode)*cc
+        def primitive(th):return np.sin(th[:,None]*fmode)@(rc/fmode)
     lo=np.zeros_like(t);hi=np.full_like(t,TAU)
     for _ in range(58):
         th=(lo+hi)/2
         f=(1-t)*W.r0(th)+t*W.r1(th)-arc
+        if modes is not None:f+=(t-anchor)*primitive(th)
         hi=np.where(f>=0,th,hi);lo=np.where(f<0,th,lo)
     if abs(f).max()>2e-10:raise ArithmeticError(('support arc inversion',float(abs(f).max())))
     nt=np.exp(1j*th);T=1j*nt
@@ -50,6 +66,15 @@ def cap_slice(p,initial,u,parameter):
     rho,d1,d2=(1-t)*ra+t*re
     dr,dr1,_=re-ra
     A=W.r1(th)-W.r0(th)
+    G0time=(1-t)*gsrc+t*gtar;Gspeed=gtar-gsrc
+    if modes is not None:
+        phase=th[:,None]*fmode;co=np.cos(phase);si=np.sin(phase)
+        h=co@cc;hp=si@(-fmode*cc);point=(h+1j*hp)*nt
+        rh=co@rc;rh1=si@(-fmode*rc);rh2=co@(-fmode*fmode*rc)
+        rho=rho+(t-anchor)*rh;d1=d1+(t-anchor)*rh1;d2=d2+(t-anchor)*rh2
+        dr=dr+rh;dr1=dr1+rh1;A=A+primitive(th)
+        G0time=G0time+(t-anchor)*point;Gspeed=Gspeed+point
+        if np.any(rho<=0):raise ArithmeticError("loss of the true support curvature radius")
     qy,qu,qyy,qyu,quu=parameter[:,1:].T
     ty=-A*qy/rho
     tu=(l-A*qu)/rho
@@ -60,7 +85,7 @@ def cap_slice(p,initial,u,parameter):
     nr=compose(nt,0,T,0,-nt,parameter,theta)
     rr=compose(rho,dr,d1,dr1,d2,parameter,theta)
     base=jet(R0[0],0,R0[1]*b,0,0,R0[2]*b*b+R0[1]*bd)
-    G=compose((1-t)*gsrc+t*gtar,gtar-gsrc,rho*T,dr*T,d1*T-rho*nt,parameter,theta)
+    G=compose(G0time,Gspeed,rho*T,dr*T,d1*T-rho*nt,parameter,theta)
     cp=G*p.scale[0]+times(pt,1j*nr)+times(times(pn,ratio(rr,base)),nr)
     return np.stack((cp.real,cp.imag,initial[:,:,2]),axis=2)
 

@@ -1,4 +1,4 @@
-name: Correct the attained complete cap at the next physical times in its true fixed terminal chart
+name: Repair the newly located between-grid principal curvature feet on the attained complete cap trajectory
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_real_between_grid_contacts_on_the_attained_full_world_continuation_and_keep_the_longest_repriced_prefix.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_angular_time_cap_with_integrable_registered_world_fields_and_both_curvature_signs_on_the_new_interval.py
             /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_complete_angular_and_depth_dependent_material_time_and_vertical_response_of_the_moving_macro_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_repaired_cap_at_a_true_angular_material_time_with_a_full_vertical_response_and_fixed_initial_metric.py
@@ -143,15 +144,18 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16372596122/zip" > angles.zip
           echo "2bd7c2eccf90de7b62b6a3d2754a10063017a08595d91fcabaa675b4bbe15548  angles.zip" | sha256sum --check
           python -m zipfile -e angles.zip auxiliary
-      - name: Continue only the attained physical cap with two true curvature and metric frame constraints
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16372972976/zip" > actual-world.zip
+          echo "4f3610504240a25825fec01954dcd0e2a52858100a4f5c1842f21e94aae20496  actual-world.zip" | sha256sum --check
+          python -m zipfile -e actual-world.zip auxiliary
+      - name: Retain the true attained time prefix and alter the later physical normal Hessians at the located local maxima
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
           python -m py_compile r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
-          python r940_continue_the_actual_angular_time_cap_with_integrable_registered_world_fields_and_both_curvature_signs_on_the_new_interval.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python r940_repair_the_real_between_grid_contacts_on_the_attained_full_world_continuation_and_keep_the_longest_repriced_prefix.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-registered-physical-time-cap-continuation-${{ github.run_id }}
+          name: actual-extrema-and-curvature-balanced-complete-cap-${{ github.run_id }}
           path: responses/
           retention-days: 30

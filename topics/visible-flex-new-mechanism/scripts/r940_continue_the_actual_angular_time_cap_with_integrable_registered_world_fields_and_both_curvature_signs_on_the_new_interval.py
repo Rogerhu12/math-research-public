@@ -55,6 +55,29 @@ def centers(I):
         if len(result)==7:break
     return result
 
+def local_world_fields(Q,I,location):
+    phi,ep=spatial(Q.sites,I.S,5)
+    # Add true Cartesian quadratic jets of compact physical bumps at the old focal feet.
+    x,dx,dy2,dxx,dxy,dyy=disk_jets(Q.sites,I.S.world.d,slice(None))
+    ds=np.stack((dx,dy2),axis=1);ds2=np.stack((dxx,dxy,dyy),axis=1)
+    extra=[]
+    for center_y,center_u in location:
+        z0=np.sqrt(1-center_y)*np.array([np.cos(center_u),np.sin(center_u)])
+        radius=min(.043,.44*(np.sqrt(1-I.S.window[0])-np.linalg.norm(z0)))
+        if radius<2e-4:continue
+        v=x-z0;A=1/radius**2;r2=np.einsum('ni,ni->n',v,v)
+        cut=np.maximum(0.,1-A*r2);gc=-8*A*cut[:,None]**3*v
+        hc=48*A*A*cut[:,None,None]**2*v[:,:,None]*v[:,None,:]-8*A*cut[:,None,None]**3*np.eye(2)
+        for mat in (np.array([[1.,0.],[0.,0.]]),np.array([[0.,1.],[1.,0.]]),np.array([[0.,0.],[0.,1.]])):
+            grad=v@mat;base=np.sum(grad*v,axis=1)/2
+            dg=cut[:,None]**4*grad+base[:,None]*gc
+            hh=cut[:,None,None]**4*mat+base[:,None,None]*hc+grad[:,:,None]*gc[:,None,:]+gc[:,:,None]*grad[:,None,:]
+            tang=np.einsum('ni,nki->nk',dg,ds);h2=ds@hh@ds.swapaxes(1,2)
+            second=np.stack((h2[:,0,0],h2[:,0,1],h2[:,1,1]),axis=1)+np.einsum('ni,nki->nk',dg,ds2)
+            extra.append(180.*np.column_stack((base*cut**4,tang,second)))
+    if extra:phi=np.concatenate((phi,np.stack(extra,axis=-1)),axis=2)
+    return phi,np.pad(ep,((0,0),(0,len(extra))))
+
 class Mesh(Table):
     def __init__(self,I,sites,nt,start,end,location,hot):
         self.S0=start;self.S1=end;self.r=I.S.world.D/10
@@ -70,27 +93,7 @@ class Mesh(Table):
         for j in range(0,len(self.y),110):
             sl=slice(j,j+110);P=I.patch(self.y[sl],self.u[sl]);Q=P.orig
             left.extend(Q.left)
-            phi,ep=spatial(Q.sites,I.S,5)
-            # Add true Cartesian quadratic jets of compact physical bumps at the old focal feet.
-            x,dx,dy2,dxx,dxy,dyy=disk_jets(Q.sites,I.S.world.d,slice(None))
-            ds=np.stack((dx,dy2),axis=1);ds2=np.stack((dxx,dxy,dyy),axis=1)
-            extra=[]
-            for center_y,center_u in location:
-                z0=np.sqrt(1-center_y)*np.array([np.cos(center_u),np.sin(center_u)])
-                radius=min(.043,.44*(np.sqrt(1-I.S.window[0])-np.linalg.norm(z0)))
-                if radius<2e-4:continue
-                v=x-z0;A=1/radius**2;r2=np.einsum('ni,ni->n',v,v)
-                cut=np.maximum(0.,1-A*r2);gc=-8*A*cut[:,None]**3*v
-                hc=48*A*A*cut[:,None,None]**2*v[:,:,None]*v[:,None,:]-8*A*cut[:,None,None]**3*np.eye(2)
-                for mat in (np.array([[1.,0.],[0.,0.]]),np.array([[0.,1.],[1.,0.]]),np.array([[0.,0.],[0.,1.]])):
-                    grad=v@mat;base=np.sum(grad*v,axis=1)/2
-                    dg=cut[:,None]**4*grad+base[:,None]*gc
-                    hh=cut[:,None,None]**4*mat+base[:,None,None]*hc+grad[:,:,None]*gc[:,None,:]+gc[:,:,None]*grad[:,None,:]
-                    tang=np.einsum('ni,nki->nk',dg,ds);h2=ds@hh@ds.swapaxes(1,2)
-                    second=np.stack((h2[:,0,0],h2[:,0,1],h2[:,1,1]),axis=1)+np.einsum('ni,nki->nk',dg,ds2)
-                    extra.append(180.*np.column_stack((base*cut**4,tang,second)))
-            if extra:phi=np.concatenate((phi,np.stack(extra,axis=-1)),axis=2)
-            self.ep=np.pad(ep,((0,0),(0,len(extra))))
+            phi,self.ep=local_world_fields(Q,I,location)
             for k in range(6):D[k].append(sparse.csr_matrix(phi[:,k]))
             weights.extend(area_grid[sl]*Q.sites.w[0]*Q.sites.w[1])
             for k,t in enumerate(self.times):B[k].extend(P.at(t))
