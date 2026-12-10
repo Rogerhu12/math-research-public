@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1718（All original finite-level Selmer classes in one compact orbit over a deep split field）**。把分裂方向的共同零点余维提升到三，在任意精度用一个紧类同时得到整个原群，含有限部分和负号点线。[完整证明](results/R1718-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md)。
+
 - **R1717（A Sidon bound and one exterior zero divisor for the original first-level division readings）**。原首层除点读数给出 Sidon 型界，并把外部零点条件写成同一除子。[完整证明](results/R1717-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md)。
 
 - **R1716（The first integral split moment and the divisible original Selmer module at arbitrary precision）**。任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。[完整证明](results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md)。
