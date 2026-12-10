@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class**（已证明）：[完整证明](results/R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class.md)。任意非立方类A、任正整数n（奇偶均可）、任大下界，构造同一精确活动V的两对偶立方类真实圆锥，在任意r≡23 mod24且r∤A的迹3余盘内每个原非CM点全p>37满像。全部新q≡1 modr使真实block局部为平方，配合三次resolvent与Hasse互反实现原点及固定真S4域；几何参数覆盖A4与2/各ℓ≥5全层无共同商，HIT带弱逼近在同圆锥给无穷元每个素ℓ均满。固定V仍有无界分母/移位平方类，但该末段的浅极不冒充全深极。cube和n=0仅记录Lemos旧覆盖；未排任意原J。
+
 **R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family**（已证明）：[完整证明](results/R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family.md)。预先任取精确正分母 D≥1、任一实方向 ε=±、任意 r≡23 mod24且r∤D，给非空整数同余进程 J=1728+ε(m²+r)/D；进程中每个非CM原曲线全p>37满像，并有无穷元在每个素数均满像。δ=(εD/r)正取真实迹3、负取迹2，所有活动1728素由二次norm强制在r为平方，使每个可能K惰；可同时指定任多任大的正奇接触及排除有限其它接触。全部极及其深度是原输入D：含整j、一个奇深极L^{p^h}与其p^h次幂Tate参数。23的两迹给手算表；小素由二次参数覆盖的真实PSL不交及整数HIT。旧norm pencil的整元/双深极不重计；新增任D精确、双实号和同一进程的全素满像，未覆盖任意分子。
 
 **R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class**（已证明）：[完整证明](results/R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class.md)。任意非立方 a 的 F=Q(∛a)，把所有正范数平方且在2/3外估价偶的有限平方类 H 同时加入实根，再用复共轭 Chebotarev 选一个 r(F)≡23 mod24 杀掉 H。所有实际标记主理想、q/r均正及∏π_q符号负的原点统一有 p≤max(37,2√r)，与V的数目/大小、原分母/K无关；小p仅有限例外支撑。每条已实现 W 圆锥都有同一 r 的迹1余盘，真实点在该盘全 p>37 满像；窄射线+互反给任奇数个任大活动素、两对偶立方类真S4实例。固定r0=23还给所有23∤a的指定W整圆锥绝对37判据。余盘中的新点不替代未满足判据的任意原点，未计全局完成。

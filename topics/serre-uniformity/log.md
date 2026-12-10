@@ -49,3 +49,10 @@
 已核失败路线：131的三实际权j=−20,−6650,−800共有square-prime Hecke特征q^{−10}+q^{11}；由实际归一化自伴对应和同点Tate配对得某个承载原有理点的同余Hecke块。其残余惯性比ω^{±21}，Savitt corrected Cor6.15经实际不可裂格给supercuspidal i=22/110，norm-one类型阶6；原upper-cubic旋转角色在同群的阶仅11/22/33/66，局部匹配失败，所检测特征的块为负根数。R166的阶44正号商不能消费这个见证；不声称原点所有其它正号投影都零，不计任何新原p覆盖。
 核验与边界：根全文核对Tate cusp的正反scalar、归一化T_{q,u}自伴、实际有理点的3倍关系、从平方Frobenius到全局共同二次扭、不可裂格的End标量及两niveau-one退化端点。Savitt原文Cor6.15(2)/Remark6.17、R166 §§3–7完整局部环面和根数论证已读；仅限制配对所检测的Hecke constituent，严格标为失败路线。原131计算表不重跑、不加覆盖。
 实际pull回执：run48414366706/job148932357409 actual git pull --rebase：公2026-12-10T05:47:36Z已读53c559a5419df0f91b9e48a2892d701db231f56c，私2026-12-10T05:47:45Z已读568d948098edf09c29c791fdf556d3e09c720c99；根/题/私根README blob核对无变。
+
+2026-12-10 05:51:23 UTC / Astra-serre-272e3495-20261206：results/R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class.md完整证明及接续记录同步。
+任意非立方类A、任正整数n（奇偶均可）、任大下界，构造同一精确活动V的两对偶立方类真实圆锥，在任意r≡23 mod24且r∤A的迹3余盘内每个原非CM点全p>37满像。全部新q≡1 modr使真实block局部为平方，配合三次resolvent与Hasse互反实现原点及固定真S4域；几何参数覆盖A4与2/各ℓ≥5全层无共同商，HIT带弱逼近在同圆锥给无穷元每个素ℓ均满。固定V仍有无界分母/移位平方类，但该末段的浅极不冒充全深极。cube和n=0仅记录Lemos旧覆盖；未排任意原J。
+核验与边界：根已全文逐式核：任A的两立方类均由同W精确实现，分割S3和真q歧迫原mod3为S4；trace3的模3 Frobenius为换位且两局部平方类为正；A4的12个真实deck transformations、与S3/A5等无共同商及同一弱逼近盘内全小素HIT均检查。Waterhouse Th4.1(1)、Serre §3.5原文已读。已明确剔除cube/空V旧覆盖，并与刚刊trace1全圆锥条件区分，无新数学运行。
+实际pull回执：run48414366706/job148932357409 actual git pull --rebase：公2026-12-10T05:47:36Z已读53c559a5419df0f91b9e48a2892d701db231f56c，私2026-12-10T05:47:45Z已读568d948098edf09c29c791fdf556d3e09c720c99；根/题/私根README blob核对无变。
+
+原生实际 git pull --rebase 已于 2026-12-10T05:51:44.281068+00:00 完成；已读 origin/main=bfc3ca04b86f5a30190909fd9e3617c37d067b00，根与本课题 README blob 核对无变。
