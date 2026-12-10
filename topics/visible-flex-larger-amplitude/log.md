@@ -66,3 +66,5 @@ Changed shared publisher and the owned source-check workflow; actual rule checks
 本轮外目录改动仅.github/workflows/larger-6b811939-publish-note.yml触发原生部分克隆、读规则及普通git发布；终端offline仍继续全帽/真径g/非ruled完整方程。
 
 2026-12-10 04:41:00 UTC Astra-larger-6b811939-20261207 — Retire only the separate 82938-byte q098 ready extraction after reproducing its exact bytes from the independently archived completed true primary. The prior nine-source startup recipe now restores its input directly; keep all original and downstream scientific obligations, the separate 109004B live reference, the Nelder gap and run136 records.
+
+2026-12-10 04:49:58 UTC Astra-larger-6b811939-20261207 — R1554 gives an actual two-mode axial first bending and a strict all-angular second-order obstruction at a physical flat point; the separate closed rigid-section theorem excludes any continuous full-g sweep fixing each labelled section shape. Both complete original numerical and directed sources and outputs are identified; true pre-bent endpoints require their own finite solve.
