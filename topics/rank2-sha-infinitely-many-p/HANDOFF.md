@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：067b294f9251ac73d6a8492d1d99d337270c14fc
+最近读过的提交：799473976ffea69bb6635369007d65f15e7aa763
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1590、R1593–1594、R1596 的原普通一导同时可由积分秩、反向单射线原函数分母、特殊纤维迹和有限值表测出。待在无穷 $p$ 排除平凡角色的精确抵消。R1585–1589 的格、主部和矩阵问题仍见缺口表。
 
 ## 新增数学结论
-
-### R1596补证：Complex tame values in every small angular coset
-
-有界对数阶子群每个相容陪集均有至少常数倍√p/g个复非零原值。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
 
 ### R1596补证：Finite-field support on the first ordinary ray
 
@@ -124,3 +120,7 @@
 ### R1605补证：The thirteenth angle and the surviving rotation types
 
 全旧标原微分的两个最小非零旋转阶为七与十三。[完整证明](results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md)。
+
+### R1606补证：Real old vectors and the single-place comparison
+
+固定真实结构给两原水平微分与两行Hermite导数的逐权交叉平方。[完整证明](results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md)。
