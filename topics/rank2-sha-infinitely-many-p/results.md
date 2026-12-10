@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1685（Removing one conductor by the second lift at all precisions）**。纯深迹除以第 n 次差分后，其 Kummer 阶由普通公共阶精确给定。公共阶零时各层都有真点。[完整证明](results/R1685-removing-one-conductor-by-the-second-lift.md)。
+
 - **R1684（The pure field Selmer lattice and the exact rational norm）**。当严格平面由有理点组成，整域可除格多出一个正则模，限制全单，范数指数逐一计数缺层。[完整证明](results/R1684-the-pure-field-selmer-lattice-and-the-exact-rational-norm.md)。
 
 - **R1683（A perfect finite plane in the pure deep tower）**。指定深行同时保留一阶障碍，纯深整塔的可除 Selmer 对偶自由秩一，有限商恰为一对满深度因子。[完整证明](results/R1683-a-perfect-finite-plane-in-the-pure-deep-tower.md)。

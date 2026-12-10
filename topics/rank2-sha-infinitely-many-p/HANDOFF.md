@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：dfa7247de89ce03b75c8699ffe198fa8dc52c8a1
+最近读过的提交：c687d56110f7a2de5664d662854539e7bdcbed73
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -69,3 +69,7 @@
 ### R1684：The pure field Selmer lattice and the exact rational norm
 
 当严格平面由有理点组成，整域可除格多出一个正则模，限制全单，范数指数逐一计数缺层。[完整证明](results/R1684-the-pure-field-selmer-lattice-and-the-exact-rational-norm.md)。
+
+### R1685：Removing one conductor by the second lift at all precisions
+
+纯深迹除以第 n 次差分后，其 Kummer 阶由普通公共阶精确给定。公共阶零时各层都有真点。[完整证明](results/R1685-removing-one-conductor-by-the-second-lift.md)。
