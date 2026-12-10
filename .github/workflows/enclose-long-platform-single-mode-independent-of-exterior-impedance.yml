@@ -1,11 +1,10 @@
-name: Certify closed-meridian incompatibility from exact septic terminal jets
+name: Fit two genuinely supported meridians to the full beta front at their true normal angles
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-exact-outer-polygons-for-the-first-strong-elliptic-cap-rim.json
+      - topics/visible-flex-new-mechanism/computations/20261210-all-resolved-beta-waists-with-continuous-forward-rolling-center-exposure.json
 permissions:
   contents: read
-  actions: read
 jobs:
   develop:
     runs-on: ubuntu-latest
@@ -14,22 +13,26 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_reflected_convex_meridian_obstruction_from_the_exact_septic_terminal_jets.py
-            /topics/visible-flex-new-mechanism/computations/20261210-exact-outer-polygons-for-the-first-strong-elliptic-cap-rim.json
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_continuous_forward_supports_for_all_resolved_beta_meridians_and_exchange_the_reverse_support_directions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_design_broader_analytic_curvature_waists_and_fit_two_meridians_to_both_families_of_physical_tangent_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_stronger_finite_saddle_and_two_whole_common_length_convex_elliptic_meridians.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_two_actual_elliptic_exit_meridians_at_one_pole_height_and_one_intrinsic_length.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_noninfinitesimal_analytic_elliptic_waists_to_a_herglotz_admissible_positive_exit.py
+            /topics/visible-flex-new-mechanism/computations/20261210-all-resolved-beta-waists-with-continuous-forward-rolling-center-exposure.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48491378466
-          name: stronger-elliptic-saddles-and-common-length-physical-axis-curves
+          run-id: 48498006209
+          name: speed-limited-complete-beta-physical-waists-and-exposures
           path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy python-flint==0.7.1
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_reflected_convex_meridian_obstruction_from_the_exact_septic_terminal_jets.py topics/visible-flex-new-mechanism/computations/20261210-exact-outer-polygons-for-the-first-strong-elliptic-cap-rim.json input report
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_solve_continuous_forward_supports_for_all_resolved_beta_meridians_and_exchange_the_reverse_support_directions.py topics/visible-flex-new-mechanism/computations/20261210-all-resolved-beta-waists-with-continuous-forward-rolling-center-exposure.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: directed-terminal-convex-meridian-obstruction
+          name: completely-forward-supported-and-reverse-exchanged-beta-meridians
           path: report/
