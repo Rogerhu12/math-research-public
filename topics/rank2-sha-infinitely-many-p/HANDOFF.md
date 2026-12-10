@@ -39,3 +39,9 @@
 充分大惯q、6|i、gcd(q+1,i)≤q^10⁻⁶时，指定tame θ_i配每个order q野χ在原225、5625同时中心非零。完整Galois子轨Ramanujan平均保q²权与浅层负项；w^i整角模与真e子格传回J_m(L)。若可选i<q的h_i(U)单位则各m排除；若h_i(V)单位或原比首闭圆解析，Mahler端点和全尺寸Padé给limsup≤1+v_qL。未声称野非零即中心非零；真极及总容量仍待付。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
 
 实际同步：2026-12-10 07:54:47 UTC，Actions run 48499713590 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dd2f32421950fc310629dc84d0bb9339670c8241**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+## 继续同步与主命题
+
+root 已完整读 run 48496026533 / job 148978414143、48498237269 / 148985784391、48499713590 / 148990700141 的各次拉取与发布日志，最新发布 cafdbbe52f03c2a90d1c57a8a9995be15ccae269。open.md 及 GAPS.md 已分别更新至 6cf53ce701180d15e12a3cf3de81276627025746、4ab6cdcf0dd44532469e77103caa18f60da1e84e。仍缺惯性原标量横向非零、真正总容量或原同系数 Selmer 上界。继续研究惯性指定角的首圆真极、实际活动盘的覆盖率及原杯积的完整 Hecke 商。
+
+07:48–07:50 UTC 原生部分克隆 /tmp/rank2-sha-root-0745 两次拉取分别在 fetch 后超时和更新索引遇锁，均未完成合并；所读 origin/main 分别为 **15e071a73ab6aa85dcd4a4da900a1ff27db9ae13**、**3c59561d86611afbe23b3214d10ba0df77666784**。前者原生 rev-parse、后者精确 ref 核查：根 README 与课题 README 均仍是 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，无差异。终端失联后小文本并发一次 409；随即通过上述第 219 次运行部分克隆及实际 pull --rebase，再基于已发三稿的新 HANDOFF 追加本回执。
