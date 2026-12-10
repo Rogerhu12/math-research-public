@@ -1,8 +1,8 @@
-name: Match two genuine characteristic curvature phases on the entire nonshrinking collar
+name: Open a physical periodic strong-side channel on a revised closed single-seat waist
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-two-registered-characteristic-phases-on-the-complete-single-seat-negative-collar.json
+      - topics/visible-flex-new-mechanism/computations/20261210-a-wider-strong-side-radius-and-a-protected-weak-circle-at-the-same-four-material-marks.json
 permissions:
   contents: read
   actions: read
@@ -14,6 +14,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_open_a_periodic_curvature_channel_on_the_strong_side_of_a_single_swept_seat_before_positive_cap_matching.py
             /topics/visible-flex-new-mechanism/scripts/r940_match_two_incoming_characteristic_phases_to_the_same_full_width_terminal_curvature_wave.py
             /topics/visible-flex-new-mechanism/scripts/r940_carry_seat_preserving_curvature_changes_through_a_fixed_width_saddle_before_pricing_the_actual_final_phase.py
             /topics/visible-flex-new-mechanism/scripts/r940_spend_a_thin_negative_shoulder_on_true_curvature_oscillations_outside_the_protected_swept_seat.py
@@ -24,22 +25,15 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
             /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-two-registered-characteristic-phases-on-the-complete-single-seat-negative-collar.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48578779010
-          artifact-ids: 16421335603
-          merge-multiple: true
-          path: input
+            /topics/visible-flex-new-mechanism/computations/20261210-a-wider-strong-side-radius-and-a-protected-weak-circle-at-the-same-four-material-marks.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_match_two_incoming_characteristic_phases_to_the_same_full_width_terminal_curvature_wave.py topics/visible-flex-new-mechanism/computations/20261210-two-registered-characteristic-phases-on-the-complete-single-seat-negative-collar.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_open_a_periodic_curvature_channel_on_the_strong_side_of_a_single_swept_seat_before_positive_cap_matching.py topics/visible-flex-new-mechanism/computations/20261210-a-wider-strong-side-radius-and-a-protected-weak-circle-at-the-same-four-material-marks.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: two-true-curvature-phases-and-the-actual-full-width-polar-mouth
+          name: whole-strong-periodic-channel-and-the-revised-one-seat-rim
           path: report/
