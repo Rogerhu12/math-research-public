@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three.md)。任意实际 K、整或非整 J、p≡1 mod 3 的每个宽六靶。原二标 S₃ 线都在首侧三同源及满三 Selmer 群中，原三次域迹零范型处处表示 2s/b。秩零则原线进入 Sha[φ]，解析秩零则 Sha[3] 至少二维。
+
+二进未分歧三次域会给 v₂J=8，与 R15 矛盾。三进未分歧三次域在迹零平面 Hensel 提升。无局部域、类数和支撑假设。
+
 **R2119-ordinary-cubic-ideal-classes-detecting-the-actual-rational-kummer-subspaces-at-width-six**（已证明）：[完整证明](results/R2119-ordinary-cubic-ideal-classes-detecting-the-actual-rational-kummer-subspaces-at-width-six.md)。真宽六在此前局部条件下，原二标三次域必在迹零平面表示 2/b。每条三次线的普通理想类给两侧秩上界及 Sha 下界。p≡1 mod 9 时，原域中 p 上线性素理想的类非立方即迫使同一原线同时落入两个靶的 Sha[φ]。
 
 分裂处迹零使最小赋值重复。两侧未分歧空间的每一条线都有普通类检验，且三个 p 指数共享同一类的仿射条件。类商平凡时不计排除。
