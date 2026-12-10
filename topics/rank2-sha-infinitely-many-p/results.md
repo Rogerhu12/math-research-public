@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1766（A trace-one test over the fixed CM field for every one-sided marked orbit）**。以三条非零参考轨造迹一元，把所有准许研究素数的整群环检验同时降至固定 CM 二次域并保留二阶矩。[完整证明](results/R1766-a-trace-one-test-over-the-fixed-cm-field-for-every-one-sided-marked-orbit.md)。
+
 - **R1765（Independent prime divisors of the same integral Heegner orbit denominator）**。同一整 Heegner 轨道逆差分分母的大素数赋值彼此独立，给出精确联合分布和筛后只检验四倍点的充分条件。[完整证明](results/R1765-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md)。
 
 - **R1764（Removing the entire ordinary division orbit from the original tangent digit）**。留数抵消 Fourier 分母，完整普通首位可删除整条新除点轨道，只用固定旧标记与椭圆函数系数。[完整证明](results/R1764-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md)。

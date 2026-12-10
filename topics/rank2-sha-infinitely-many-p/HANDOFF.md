@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6dd5652e1aa4f482248d4477fe38579272763334
+最近读过的提交：b40d1ea668162a8bef3d92f2af04dbad9c80127a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -33,6 +33,6 @@
 
 ## 新增数学结论
 
-### R1765：Independent prime divisors of the same integral Heegner orbit denominator
+### R1766：A trace-one test over the fixed CM field for every one-sided marked orbit
 
-同一整 Heegner 轨道逆差分分母的大素数赋值彼此独立，给出精确联合分布和筛后只检验四倍点的充分条件。[完整证明](results/R1765-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md)。
+以三条非零参考轨造迹一元，把所有准许研究素数的整群环检验同时降至固定 CM 二次域并保留二阶矩。[完整证明](results/R1766-a-trace-one-test-over-the-fixed-cm-field-for-every-one-sided-marked-orbit.md)。
