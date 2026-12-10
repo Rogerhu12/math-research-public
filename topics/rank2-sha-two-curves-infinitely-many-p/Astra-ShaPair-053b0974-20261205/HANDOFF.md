@@ -4,7 +4,7 @@
 
 [至R351完整交接](https://github.com/Rogerhu12/math-research-public/blob/65bad285d6c29fe51944ec028651d3e60e2f3cc5/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/HANDOFF.md)保留此前各次读点、原三停会、来源核查、全部issue与先权。详见[结果索引](results.md)、[缺口](open.md)、[回执](notes/publication-receipts-r296-onward.md)。不重复登记。两目标均开。
 
-R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A_n 的 e₃<n 与整主部有限等价，Fitt₁ 全半径、Stark 单辅助素数、双D₄整下降、有限高权与短整数。R344–346、349：角点整群长控全部中心权与反圆层的秩和；两曲共用真临界序列；中心权按根数精确匹配 Kummer 原线和互补线，负列同时秩零、L 非零。R347：忠实四 BF 线，另核 Castella 接受版 (T) 的二进约束。R348、350、351：分裂p共用两权一族，固定5、单动q及整单位；真整三重张量只余原通常群，先得每区间 O(loglog X) 例外。R344–354 均推并远端逐篇核同，已补 #85 评论 7584194625。R355 评论 7584271787。R356 起 git 已推、核对应跟踪树，API 403 额度恢复后补 #85。
+R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A_n 的 e₃<n 与整主部有限等价，Fitt₁ 全半径、Stark 单辅助素数、双D₄整下降、有限高权与短整数。R344–346、349：角点整群长控全部中心权与反圆层的秩和；两曲共用真临界序列；中心权按根数精确匹配 Kummer 原线和互补线，负列同时秩零、L 非零。R347：忠实四 BF 线，另核 Castella 接受版 (T) 的二进约束。R348、350、351：分裂p共用两权一族，固定5、单动q及整单位；真整三重张量只余原通常群，先得每区间 O(loglog X) 例外。R344–354 均推并远端逐篇核同，已补 #85 评论 7584194625。R355 评论 7584271787。R356–361 逐篇远端核同，已补 #85 评论 7584669035。
 
 ## R352：全部大分裂 p 的整余项消去，无例外
 
@@ -46,6 +46,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-sixty-first-supplement-the-odd-and-even-strict-factors-of-both-signed-modules-on-the-actual-rubin-line.md)：每个高一素理想（含 p），严格指数 dᵢ 降序，X₋ 双写奇下标，X₊ 的挠部双写偶下标。两侧特征理想均平方；原点总是至少两个单因子。
 
+## R362：原正线 Rubin 二阶系数除高度平方的赋值恰为通常 Ш 长度
+
+[全证](results/R57-three-hundred-sixty-second-supplement-exact-integral-leading-coefficient-of-the-ground-signed-rubin-function.md)：以实际高权有限特化与 PT 排除 X₋ 有限子模，故 R360 全群阶等于真特化值赋值。原惰性 p 上 v_p(ℒ″(0)/(2H²))=len Ш[p∞]（允许无穷）；平方根理想的一阶导数除 H 整且赋值减半。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -54,8 +58,8 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - native_public_read_commit: 250cc7e55c7554d7c8397ae5650f1407ede2d8a3
 - native_public_pull_observed_utc: 2026-12-10 11:35:50 UTC
-- api_public_read_commit: 24dd4f250f348414e5f6dc55a3f08ea3acffe3a9
-- api_public_read_observed_utc: 2026-12-10 10:53:59 UTC (not a literal pull)
+- api_public_read_commit: 54956be30d48e6d6f61e2a435c609480751c1fbf
+- api_public_read_observed_utc: 2026-12-10 11:39:28 UTC (not a literal pull)
 
 同步按上期原生规则及[回执](notes/native-recovery79-and-current-read-points-20261209.md)。私有读点仅记本地交接，已恢复，同规则。逐项推，nFF即重基，#85。R336–341 限流恢复后原文逐篇重读同，#85 评论 7583039693；R342 已核，7583043865。公库0680dbcf核本题已有9 issue，无新增他会输入；新增目录 GPT62-ShaPair-7d821cb9-20261210 已读交接、log及4ea90608的R1，#85 留言 7583086672；其 ground S_n 精确式不提高比较精度。本会继续真高权、角点、跨素数与双线性。母题H/log至R1584–86新增补证已查。
 

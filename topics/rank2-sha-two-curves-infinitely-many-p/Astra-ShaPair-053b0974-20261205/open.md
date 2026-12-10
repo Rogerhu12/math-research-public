@@ -112,3 +112,6 @@ Need an independent cross-prime upper bound; the formula itself gives no supply 
 
 ### R361: 真反圆线上两个带符号模的全部高一初等因子
 The resulting square ideals still allow the original strict fiber to have additional directions. [R361](results/R57-three-hundred-sixty-first-supplement-the-odd-and-even-strict-factors-of-both-signed-modules-on-the-actual-rubin-line.md).
+
+### R362: 原正线 Rubin 二阶系数除高度平方的赋值恰为通常 Ш 长度
+No cross-prime control of either of the two integral quotients, including their possible simultaneous zero, has yet been obtained. [R362](results/R57-three-hundred-sixty-second-supplement-exact-integral-leading-coefficient-of-the-ground-signed-rubin-function.md).

@@ -403,3 +403,6 @@ For both prime types and every unit multiplier, the entire actual finite middle 
 
 ### R361 — 真反圆线上两个带符号模的全部高一初等因子
 At each height-one prime including (p), the minus module repeats the odd-indexed strict exponents twice, and the torsion of the plus module does the same with the even-indexed ones.
+
+### R362 — 原正线 Rubin 二阶系数除高度平方的赋值恰为通常 Ш 长度
+At every large inert prime, the valuation of the ground signed Rubin quadratic coefficient divided by the squared anticyclotomic height is the exact length of the original usual primary, allowing infinity. The minus module has no nonzero finite submodule.
