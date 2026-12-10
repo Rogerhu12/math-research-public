@@ -56,6 +56,55 @@ def exact_line(selected, free):
     return result
 
 
+def wild_rows(p, weight):
+    """Evaluate every vertex of the primitive radius-two sphere, in wild order."""
+    n = p * p
+    c = next(i for i in range(n) if (i * i + 1) % n == 0)
+    # In End_Z/p²(O_K/p²), j(z) = c * bar(z).  The columns of q are
+    # q(1), q(omega).  A primitive element of norm p² has cyclic image,
+    # and either column which is a unit generates that image over Z/p².
+    lines = {}
+    for a, b in old.all_generators(n):
+        if all(e % p == 0 for e in a + b):
+            continue
+        cb = old.mul((c, 0), old.conj(b))
+        z = old.add(a, cb)
+        if old.norm(z) % p == 0:
+            z = old.add(old.mul(a, old.OMEGA), old.mul(cb, old.conj(old.OMEGA)))
+        assert old.norm(z) % p
+        pivot = z[0] if z[0] % p else z[1]
+        line = old.red(old.mul((pow(pivot, -1, n), 0), z), n)
+        val = weight(a, b)
+        if line not in lines:
+            lines[line] = [val, 0]
+        assert lines[line][0] == val
+        lines[line][1] += 1
+    assert len(lines) == p * (p + 1)
+    assert all(count == 12 for val, count in lines.values())
+
+    counts, sums = [0] * p, [0] * p
+    for z, (val, _) in lines.items():
+        # Kill tame units, then project (1+p O_K)/(1+p Z_p) to the
+        # coefficient of omega.  This is an additive wild coordinate.
+        t, base, exp = old.ONE, z, n - 1
+        while exp:
+            if exp & 1:
+                t = old.red(old.mul(t, base), n)
+            base = old.red(old.mul(base, base), n)
+            exp //= 2
+        assert (t[0] - 1) % p == t[1] % p == 0
+        k = t[1] // p
+        sums[k] += val
+        counts[k] += 1
+    assert counts == [p + 1] * p
+    assert all(s % 6 == 0 for s in sums)
+    h = [s // 6 for s in sums]
+    assert sum(h) == 0 and all(h[k] == h[-k] for k in range(p))
+    moment = sum(k * k * h[k] for k in range(1, (p+1)//2))
+    print("Full first wild row", p, h, "odd indices",
+          [k for k in range(p) if h[k] % 2], "quadratic moment mod p", moment % p)
+
+
 def main():
     a3, a5 = old.ProjectiveLines(9, 3), old.ProjectiveLines(5, 5)
     reps, where = old.signed_orbits(a3, a5)
@@ -75,10 +124,12 @@ def main():
     assert all(sum(x*y for x, y in zip(row, v)) == 0 for row in allrows)
     print("Primitive compact multiplicities:", sorted(Counter(v).items()))
 
-    def weight(x, y):
-        a, b = (x, 0), (y, 0)
+    def eisenstein_weight(a, b):
         i, s = where[a3.point(old.conj(a), old.neg(b)), a5.point(old.conj(a), old.neg(b))]
-        return s * (1 if x % 2 else -1) * v[i] if s else 0
+        return s * (1 if old.norm(a) % 2 else -1) * v[i] if s else 0
+
+    def weight(x, y):
+        return eisenstein_weight((x, 0), (y, 0))
 
     assert weight(1, 0) == 0
     print("Known integer W(2,3):", weight(2, 3))
@@ -135,6 +186,8 @@ def main():
     for val in sorted(counts):
         print(val, counts[val], witnesses[val])
     print("Odd Gaussian square classes:", sum(c for v0, c in counts.items() if v0 % 2))
+    for p in (17, 29, 41):
+        wild_rows(p, eisenstein_weight)
 
 
 if __name__ == "__main__":
