@@ -111,3 +111,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R646 两极原函数与平方根角向族](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)，只排除指定根式，原全角问题仍开。
 
 [R642 真实活动口的测地曲率积分](results/R642-the-gauss-curvature-budget-and-a-zero-mean-moving-rim.md)，调零积分不保证逐点对称，近缝双盘接合另受R644限制。
+
+[R634 真实中线两极盘的全幅接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)，两种接收须分用，曲率方案仍余两整奇函数和三实量。小发射的非零闭解未证。
