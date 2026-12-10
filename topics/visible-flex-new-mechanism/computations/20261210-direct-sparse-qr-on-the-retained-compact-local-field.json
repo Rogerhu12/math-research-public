@@ -1,0 +1,31 @@
+{
+  "accepted_local_state": "restored-actual-local/actual-final-nested-local.npz",
+  "accepted_local_sha256": "0a95a0a7600f022ace6dba1887404544cc31a1c525ee5c92c75858b8f888099d",
+  "accepted_independent_peak": 0.0000790069985336215,
+  "artifact_id": 16366526384,
+  "artifact_zip_sha256": "e8edee23df39a8afc28f2f9f12b0b95bf0a87c88b4a6c8fe99a91653759b7bf1",
+  "radial_gauss_order": 4,
+  "independent_count": 841,
+  "new_audit_count": 1327,
+  "new_qr_steps": 8,
+  "qr_rank_tolerances": [
+    1e-12,
+    1e-14,
+    1e-10
+  ],
+  "halvings": 23,
+  "held_peak_floor": 0.0001,
+  "targets": [
+    "0.076",
+    "0.0765",
+    "0.077",
+    "0.078"
+  ],
+  "all_mode_tolerance": 1e-9,
+  "connection_tolerance": 1e-8,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "maximum_physical_gauss_defect": 0.003,
+  "sparseqr_version": "1.6.0",
+  "sparseqr_sdist_sha256": "3d3c373fcbe5a067be8862a6535f74d3b514f5a33b313303e08a6ee2c8aeaa2a",
+  "scope": "Continue the actual retained 0a95 field with a direct complete rectangular sparse QR proposal. Preserve all49 product modes and113-bit nonlinear evaluation. No old local or LSMR steps are repeated; no complete PDE or common-g family is asserted."
+}

@@ -10,9 +10,9 @@
 
 ## A root：完整新宽负肩、全帽边值与双模端口
 
-**当前根的真实输入**：[五个完整两主率径控步](notes/2026-12-09-five-actual-radial-minimax-steps-with-the-complete-centered-cartesian-gate.md)48423546263的81789f38，β=.0838538890451812、K16/N256、q=.070，已付新1063×504实际闭三Gram8.40645e−8；宏观仍小。[联合幅/六径控](notes/2026-12-09-the-first-joint-amplitude-and-six-material-control-correctors-have-no-accepted-increase.md)48428715226实际六候选零接收，未报幅度增加。[新正局部积分](notes/2026-12-10-positive-local-radial-integration-preserves-the-input-but-does-not-close-the-corrector.md)两次真实转移保8.42e−8，但48次内部LSMR下降后两corrector仍未闭，K20还使闭Gram升9.69e−6。继续K16实际a9c097a5或改完整线性预条件/扩展精度，消除完整corrector平台后再续真实幅度/径控；不重旧尾或旧双线匹配。另局部样条转移分支保留原d0d4，全失败与后继均在H，任何新表示须重新付真实坐标门。以下旧尾/端口为已登记历史入口，不能当作当前尚待重算的任务。
+**当前根的真实输入**：[紧凑0.076新末](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)为48469747454的 **0a95a0a7**（K24/N260、β=.1095201883081），独闭Gram5.77354e−7；全49模态corrector仍7.90070e−5，宏弦仅.0404042。新完整稀疏QR从这份字面末场继续，处理原LSMR线残.999922；不重其两已收步及随后.077八失败步。完整固定g族、冻结精化和宏量仍须另付，低采样Gram不能替代。
 
-另续[长肩谱帽385真物修正](notes/2026-12-09-fourteen-physical-corrections-of-the-long-shoulder-spectral-cap-and-the-unseen-focal-peak.md)的实际6c732c59：14步后独网焦仍1.899094、全Gram.7506661；直接加入漏峰实际地址与完整guard梯度，继续真实候选，不复跑1056种子。该负肩支的全局径g/自由腰与单位置精化由B并行，禁止移植其证书到当前旧芯。
+[长肩当前真物及三个完整正材图](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：**2e7b42d1**＋**82e97f10**保同像/腰二喷，旧43材步已收密Gram.209640924；新全盘能三网至[.9567501,1.0453324]且1180真形导已核。39149a16联立这三图后的完整度量与非局部能量做新的实体步，另35496bbd同2e7的原材嵌套实体后继尚在原生。直接均值参考D约2.9123不改善预算，改高度的每个固定参考都须自付全域极点、曲率、直径与双足。以下旧尾/端口是已登记历史，不作为当前重算任务。
 
 [旧细尾实际后继已数值匹配](results/R940-two-sided-interior-shooting-matches-the-actual-thin-tail-lines-but-keeps-the-expensive-cut-field.md)：48337819899在三个独立内截面真残差<4.2e−13，h2.5495；完整前射p/f差仍1.83e−7/2.65e−6，未作区间根证。cut幅−1/.853309仍付很高薄尾成本，不再重跑已配的数值问题。实际无穷尾[唯一低模锥](results/R940-the-actual-physical-morse-tail-has-unique-flat-low-mode-lines-with-a-uniform-cone-from-cell-seven.md)、[严格有限前缀线](results/R940-directed-physical-prefix-transfer-encloses-the-actual-infinite-morse-cut-lines.md)及[整尾几何](results/R940-the-whole-physical-morse-tail-fits-inside-the-old-circle-and-preserves-the-thick-closed-reference.md)均保留。
 

@@ -35,3 +35,8 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - Artifact16366526384 preserves all ten new states/directions; the next solve must address the incomplete linear correction and fixed-parameter convergence.
 
 - 04:49 UTC. The 22-coordinate ruled world on the actual five-disk parent returned all six gains, 714 times and 9,717 sites (48471085696). The original simultaneous rule accepted zero. The first support-diameter run failed before deciding any cells. Its successor certifies the positive integer threshold before using it.
+
+### 2026-12-10 04:50:00 UTC — actual direct QR successor after backoff80
+- The verified0a95 local state feeds a new complete49-mode rectangular sparse QR, with the full113-bit nonlinear gate and new independent radii.
+- Old ten local updates are retained history; the live root H/open now point to the actual0.076 and2e7/82e97 inputs, with the full prior H archived.
+- #80 recovery passed the sole actual read and small write66dbc22f; native dual pulls continued through04:43 with unchanged README blobs.
