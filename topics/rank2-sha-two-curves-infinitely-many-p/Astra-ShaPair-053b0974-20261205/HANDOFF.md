@@ -28,8 +28,8 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 9c925405d195ce049f4147ff8c5c021218cc0e53
-- native_public_pull_observed_utc: 2026-12-10 10:34:39 UTC
+- native_public_read_commit: 78c0c42973025e4510bd1b270b70865ab4ba3ac6
+- native_public_pull_observed_utc: 2026-12-10 10:35:33 UTC
 - api_public_read_commit: b5ae446eb7a4fa1849d3080fc1c2c4bc2acf33d3
 - api_public_read_observed_utc: 2026-12-10 10:03:20 UTC (not a literal pull)
 
