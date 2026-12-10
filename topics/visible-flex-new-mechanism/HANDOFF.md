@@ -29,7 +29,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
-[滚动正帽、射线材图与边曲率实价](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)：同一真实位置48450695624的43507独立足，空间射线登记后完整两特征值[.245837,5.189196]，最差在首拟合纬外。3072边点测得首次径K导.49；另137角实验揭出K₂插值偏差214。48450963334对80个不同支撑完整改物，非零候选都失几何；原正帽仍在。新 **92f17da4/48452846940** 同时改变U=1/|X−O|、全盘保向材图与完整径SPD，逐物重价。
+[滚动正帽、射线材图与边曲率实价](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)：同一真实位置48450695624的43507独立足，空间射线登记后完整两特征值[.245837,5.189196]，最差在首拟合纬外。3072边点测得首次径K导.49；另137角实验揭出K₂插值偏差214。48450963334对80个不同支撑完整改物，非零候选都失几何；原正帽仍在。**92f17da4、d26ebe8e/48453534674** 共14真实U/材图/径SPD步，独立26606足谱[.1441693,9.4032153]，焦.998704、最小主率−.005406；现从末件2704f025重建全盘保向椭圆材图。
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
