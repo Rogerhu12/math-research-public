@@ -29,12 +29,11 @@ jobs:
           git pull --ff-only origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=066e5ac81f77066f8e9177adf4face69943d92e0
+          base=6ef877b257ddf9ef7c2784502c87f2c0156c9fd2
           git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             git diff --exit-code "$base" HEAD -- "$p"
-            cat "$p" >/dev/null
-            echo "READ-MATCH $p $(wc -c < "$p") $(git rev-parse HEAD:"$p")"
+            :
           done
       - uses: actions/setup-python@v5
         with:
