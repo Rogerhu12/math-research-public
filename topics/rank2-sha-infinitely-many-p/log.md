@@ -327,3 +327,7 @@
 2026-12-10 11:04:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1588补证：Prescribed traces from actual rank-one Heegner lines。实际反射固定轨道给预设原有理点的精确迹。研究p处两个非分歧次数不同时有真局部二次非零，反向Gram秩精确；仍须接原Kato系数。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:38:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1589补证：A fixed family of genuine references at every stride。固定有理二参真CM参考在任意步长排完非原生处；原生坏位所有尺寸二次率精确为1+v_pL+v_p(d!)/d，其中d为首检测层的子盘数。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:38:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1590。任意整数代表的原始积分和在第h圈真收敛，减去显式代数系数的整数对数和，恰为通常主部判据的非零倍。两组素数代表的校正项线性独立。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 11:38:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

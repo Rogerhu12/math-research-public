@@ -57,3 +57,9 @@ I^j 真平tame投影越过第h圈当且仅当每个模p^h单位类的前j个对�
 固定有理二参真CM参考在任意步长排完非原生处；原生坏位所有尺寸二次率精确为1+v_pL+v_p(d!)/d，其中d为首检测层的子盘数。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
 
 实际同步：2026-12-10 11:38:38 UTC，Actions run 48537416551 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c851260f5b963eaadcb60528d6f52e8b24e8f58c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1590：The connected trace defect of the raw Euler primitive
+
+任意整数代表的原始积分和在第h圈真收敛，减去显式代数系数的整数对数和，恰为通常主部判据的非零倍。两组素数代表的校正项线性独立。[完整证明](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md)。
+
+实际同步：2026-12-10 11:38:41 UTC，Actions run 48537416551 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **30bd252d82a4aeea887e3660c51c4cdc17caaf4c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
