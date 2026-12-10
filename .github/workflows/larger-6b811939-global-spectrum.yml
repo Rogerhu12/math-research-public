@@ -14,9 +14,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        input: [periodic_kernel, strong_fields]
+        input: [spectrum, marks]
     env:
-      ORIGINAL_BUNDLE: d3ca2d9426b38a297d9a9aef0098e038afea08ba
+      ORIGINAL_BUNDLE: 5cd76d97f23a06e04a192440b7dc4044bdc4b410
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -40,44 +40,40 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Restore the complete frozen scientific inputs
+      - name: Restore the literal sign-changing tube solver
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/strong-spectra"
-          cd "$RUNNER_TEMP/strong-spectra"
-          curl --fail --silent --show-error --retry 6 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > original.json
+          mkdir -p "$RUNNER_TEMP/fejer-compat"
+          cd "$RUNNER_TEMP/fejer-compat"
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > fejer_periodic.py
           python - <<'PY'
-          import base64,hashlib,json,os,pathlib
-          p=pathlib.Path('original.json')
+          import base64,hashlib,json,pathlib
+          p=pathlib.Path('fejer_periodic.py')
           data=p.read_bytes()
-          obj=json.loads(data)
-          if obj.get('encoding')=='base64':
-              data=base64.b64decode(obj['content'])
-              obj=json.loads(data)
+          if data.lstrip().startswith(b'{'):
+              wrapper=json.loads(data)
+              assert wrapper['encoding']=='base64'
+              data=base64.b64decode(wrapper['content'])
               p.write_bytes(data)
-          assert len(data)==11711
-          assert hashlib.sha256(data).hexdigest()=='f64e64e19bb47a5aff51902f82252da83199fe498ccd75440444d7cd069f1d47'
-          assert obj['format']=='larger-strong-two-wave-original-v1'
-          assert set(obj['files'])=={'periodic_kernel.py','strong_fields.py'}
-          for name,body in obj['files'].items():pathlib.Path(name).write_text(body)
+          assert len(data)==8894
+          assert hashlib.sha256(data).hexdigest()=='d780b3508cf1b673621336587929d0f693ca386519a14f58d1786a8059039988'
           PY
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
-      - name: Run all original budgets and audit the full physical equations
-        shell: bash
+      - name: Run the signed-curvature full-period compatibility budgets
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/strong-spectra"
+          cd "$RUNNER_TEMP/fejer-compat"
+          export FEJER_MODE="$SCIENCE_INPUT"
           export GLOBAL_RETURN="$SCIENCE_INPUT-return.json"
-          python -u "$SCIENCE_INPUT.py"
+          python -u fejer_periodic.py
           wc -c "$GLOBAL_RETURN"
           sha256sum "$GLOBAL_RETURN"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: larger-global-spectrum-${{ matrix.input }}-${{ github.run_id }}
-          path: ${{ runner.temp }}/strong-spectra
+          path: ${{ runner.temp }}/fejer-compat
           retention-days: 90
           if-no-files-found: warn
