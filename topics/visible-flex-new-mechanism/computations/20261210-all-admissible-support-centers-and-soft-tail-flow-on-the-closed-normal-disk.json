@@ -1,0 +1,24 @@
+{
+  "member": "whole-periodic-rim-intervals-and-exact-exposure-remainders.npz",
+  "sha": "e048a2014ba3b625b59e1ff750555568dde5ac601d9f86ee808b9e4add2c718c",
+  "base_radius": 0.298,
+  "tau": 0.000004,
+  "shift": 0.004,
+  "q": -0.025,
+  "delta": 0.00001,
+  "reach": 0.2948,
+  "gamma": 0.025,
+  "cusp_loss": 0.000285,
+  "donor": [
+    0.2239518369666159,
+    0.04,
+    0.04,
+    0.055
+  ],
+  "hard_nz_upper": 0.042073,
+  "rolling_groups": 1024,
+  "normal_angle_bins": 4096,
+  "na": 64,
+  "nb": 32,
+  "depth": 6
+}
