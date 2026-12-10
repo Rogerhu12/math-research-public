@@ -1,0 +1,8 @@
+{
+  "source_commit": "3fee65040815360575d387a5136361f52c6a17e0",
+  "retained_current_manifest": "results/runs/48621247315/extension-1-inspect-inactive-whole-intermediate-bodies-for-reproducible-outputs/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 28024,
+  "tracked_directory_before_bytes": 199310120,
+  "registry_sha256": "86ca0958995b3140f37d99d0d15c208417e595ea5c14cf962d06c207c68839f5"
+}
