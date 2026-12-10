@@ -12,6 +12,7 @@ from finite_cylindrical_world_cones import spectrum,period_data
 from physical_conormal_world import focal
 from joint_period_physical_torus_step import points,unique_rows,distances,report
 from affine_conformal_rows import Periods
+from actual_parabolic_arc_loads import actual_sites,edge_response
 
 DEN=2**31
 
@@ -146,8 +147,14 @@ def optimize(A,b,t,q,gq,hq,hg,H,href,terms,period_cap,terminal):
     weight=.5*(1+curvature/np.hypot(curvature,.01))
     dmass=(np.einsum('pi,pim->pm',np.cross(U.N[:,1],U.n),ndu[:,0])
            +np.einsum('pi,pim->pm',np.cross(U.n,U.N[:,0]),ndu[:,1]))
-    gauss_load=(mass-A.mass0)*(weight@dmass)/len(U.n);gauss_load*=min(1.,abs(mass-A.mass0)/.25)/(1e-25+np.abs(gauss_load).sum())
-    density_check.append([mass,A.mass0])
+    volume_gradient=(weight@dmass)/len(U.n)
+    contour_gradient,edge_check=edge_response(A,t,b,terms,(33,39))
+    # A true trial contour has a material tangent, and runs counterclockwise about K>0.
+    # Its exact normal variation is measured against the independent regularized area derivative.
+    discrepancy=np.linalg.norm(contour_gradient-volume_gradient)/max(np.linalg.norm(contour_gradient),1e-20)
+    direction=contour_gradient if edge_check[0] else volume_gradient
+    gauss_load=(mass-A.mass0)*direction;gauss_load*=min(1.,abs(mass-A.mass0)/.25)/(1e-25+np.abs(gauss_load).sum())
+    density_check.append([mass,A.mass0,edge_check,discrepancy])
     invariant_load=invariant_rows.T@invariant_res;invariant_load/=1e-25+np.abs(invariant_load).sum()
     z=linprog(np.r_[.015*density_load+.015*invariant_load+.004*gauss_load,np.full(m,1e-7),1.],A_ub=np.vstack(cons),b_ub=rhs,
               bounds=limits+[(0.,.07)]*m+[(0.,2.)],method='highs')
@@ -231,7 +238,7 @@ def run():
     hg=(27,31);hq=points(hg);targetH=A.ref.period(hg);H=A.ref.at(q)
     periods=np.stack([Periods(A.query(t,hq)[1].reshape(*hg,2,3)).H for t in clock]);cap=float(distances(periods,targetH).max())
     first=Center(*A.query(0.,hq),b);A.mass0=positive_mass(first.n,first.N)[0]
-    terms=dictionary(A,b,q);terminal=terminal_factors(A,b,terms);audit=checks(A,b,terms);bank=[];sol=[]
+    terms=actual_sites(A,b,dictionary(A,b,q));terminal=terminal_factors(A,b,terms);audit=checks(A,b,terms);bank=[];sol=[]
     for t in clock:
         c,info=optimize(A,b,t,q,gq,hq,hg,H,targetH,terms,cap,terminal);bank.append(np.rint(DEN*c).astype(np.int64));sol.append(info)
     raw_ticks=np.stack(bank);bank=raw_ticks.astype(float);bank[-1]*=terminal
