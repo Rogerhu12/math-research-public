@@ -52,6 +52,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-thirtieth-supplement-elementary-divisor-profiles-and-signed-lengths-under-doubling.md)：固定 p 纵深时每个初等因子指数最终仿射，正斜率个数恰为通常地面余秩。E10001 有无限阶点，四坐标带号比基线 3n，全坏则至少 5n。
 
+## R431 — 固定双标记椭圆乘积给出整个非平行对角
+
+[全证](results/R57-four-hundred-thirty-first-supplement-fixed-doubly-marked-elliptic-products-for-the-nonparallel-diagonal.md)。每一亏格支同一对变量的 (j,j) 系数为 C/(j!)²。固定域全分裂处在椭圆坐标上整，首次半周期原坐标至少四价，全坏至少八价。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -60,6 +64,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：把非平行 CM 权转成固定标记的椭圆 Kronecker 级数，估第一半周期的主项。
+下一步：把两个普通坐标的乘积推到一个固定形式群，提取四到七阶的模 p 数字。
 
-最近读点：57e79981c951c9c9d70872a709ae1774e2b6c1fb
+最近读点：c46fb1066b7cdd508bf36a798b296b3a80e3a5e0

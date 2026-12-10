@@ -121,3 +121,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.429.** [Prescribing numerator and denominator at the minimal simultaneous half-period](results/R57-four-hundred-twenty-ninth-supplement-prescribing-either-side-of-a-rational-quotient-at-the-minimal-half-period.md). At the minimal half-period, four Chebotarev sets prescribe the full ordinary groups in different coordinates of a single rational point.
 
 - **R57.430.** [Elementary-divisor profiles and signed lengths under doubling](results/R57-four-hundred-thirtieth-supplement-elementary-divisor-profiles-and-signed-lengths-under-doubling.md). Exactly as many elementary divisors grow as the full ground corank. A nontorsion point on the fourth label strengthens the signed bound.
+
+- **R57.431.** [A fixed doubly marked elliptic product formula for the nonparallel diagonal](results/R57-four-hundred-thirty-first-supplement-fixed-doubly-marked-elliptic-products-for-the-nonparallel-diagonal.md). One pair of variables recovers the whole diagonal, with the exact two factorials and integral ordinary coordinates.
