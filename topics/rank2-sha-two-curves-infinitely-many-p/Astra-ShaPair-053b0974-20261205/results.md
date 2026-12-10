@@ -237,3 +237,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.487.** [A third commutator on one compact modular curve retains the mixed moment](results/R57-487.md). 给出不依赖生成元的指定闭路字。任取满足三个标记的一阶数据的四阶幺幂提升，同一中心坐标精确等于两倍原混合矩。双素数时表示满射；指定字是否非零仍须独立证明。
 
 - **R57.488.** [A primitive ramified arithmetic class from the same diamond marking](results/R57-488.md). 用覆盖类与两个退化映射的 Kummer 类作迹。在惰性 q 处剩余为 Frobenius 乘一个基，阶等于完整允许模数。不同 q 得到独立的类。该非零在反交换分量，不能直接替代原配对。
+
+- **R57.489.** [A finite integral extension for the diamond class at the study prime](results/R57-489.md). 取一个辅助惰性 Hecke 算子的可逆部分，把三重杯积实现为良约化雅可比扭子群的子商扩张。按滤过基提升分次 Frobenius，得到任意深度的整有限局部条件。

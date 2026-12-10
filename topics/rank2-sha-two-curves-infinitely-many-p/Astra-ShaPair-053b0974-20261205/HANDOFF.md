@@ -66,6 +66,10 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 [全证](results/R57-488.md)。用覆盖类与两个退化映射的 Kummer 类作迹。在惰性 q 处剩余为 Frobenius 乘一个基，阶等于完整允许模数。不同 q 得到独立的类。该非零在反交换分量，不能直接替代原配对。
 
+## R489 — 菱形覆盖类在研究素数处来自整晶体扩张
+
+[全证](results/R57-489.md)。取一个辅助惰性 Hecke 算子的可逆部分，把三重杯积实现为良约化雅可比扭子群的子商扩张。按滤过基提升分次 Frobenius，得到任意深度的整有限局部条件。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -74,6 +78,6 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：证明两个与复乘交换的分量全局为零，并比较两条曲线给出的同一伴随表示。
+下一步：用固定伴随 Selmer 群与已算出的分歧比较两条曲线，确定共同部分。
 
-最近读点：967d5a0e6f69f5de44685b7458c832e84a481619
+最近读点：9ced9e1d6bb21626cbe8374fd0fe13dc3c9ccc30
