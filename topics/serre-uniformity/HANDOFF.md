@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a3ae244957f4b6ce2878caead3edc8f6dadfed49。
+最近读过 README 的提交：ddf5b0e060eaaad8af0d178128809fda4f9bb106。
 
 ## 近期已证明
+
+- **R2119-a-short-integral-relation-for-the-actual-cm-evaluations-at-full-level**（已证明）：[完整证明](results/R2119-a-short-integral-relation-for-the-actual-cm-evaluations-at-full-level.md)。原 Gaussian 异常层 12p：若真实取值维数至多为 CM 映射空间的一半，则有非零实际整映射，尖点全送零，原点送有界挠且所有边周期受 (p(1+h(J)))^C 控制。从周期格体积、映射次数及同一原点的点高推出。
 
 - **R2119-actual-cubic-cm-points-on-a-pole-for-both-splittings-via-quadratic-convolution**（已证明）：[完整证明](results/R2119-actual-cubic-cm-points-on-a-pole-for-both-splittings-via-quadratic-convolution.md)。任意 K、任一极点，两种分解均得全半轨实际点非零，不限符号。惰性用二次卷积变成可筛的平方条件。若 p 超过支撑窗，正号排除、负号实际点张成一维空间。数值条件遗漏 O(X/log^{1+1/500} X) 个素数层。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient**（已证明）：[完整证明](results/R2119-the-two-true-torus-lines-and-a-uniform-cuspidal-first-coefficient.md)。真实非分裂环面相对尖点任意。超尖类型中平凡及 ±2 倍环面权对固定非零加性线的投影，在指定本原半轨上平均为 (1+o(1))/(p+1)；给两种低三方向所需的多项式首项。
 
-- **R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows**（已证明）：[完整证明](results/R2119-a-simultaneous-integral-period-lattice-for-the-full-level-cm-theta-rows.md)。对原 6p 层所需的 Eisenstein 二元 CM theta 行，给出同一 Manin 链的逐共轭公式与整周期多项式分母。若实际商给出共同链，所有共轭的指数小尖积分迫零；此步不预设原商与首项已取得。
-
 ## 当前缺口和工作文件
 
-利用投影有重数的同一负号目标处理秩一，或用新正号的局部组成处理三次支撑。求去除全部分解条件的真首项限制。
+以四层与十二层实际高斯标记消费该整关系。t−12 为正负平方时两源同特征、首项阶一与三不同；由共轭投影和有限二矩分开。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
