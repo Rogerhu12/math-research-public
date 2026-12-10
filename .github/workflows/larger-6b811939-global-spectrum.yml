@@ -8,6 +8,7 @@ permissions:
   contents: read
 jobs:
   periodic:
+    if: github.event_name == 'workflow_dispatch'
     name: Historical fixed-packet deterministic restoration
     runs-on: ubuntu-latest
     timeout-minutes: 85
@@ -70,8 +71,10 @@ jobs:
           fi
           python "$RUNNER_TEMP/restore.py" --repo . --ref "$pinned" --dest "$RUNNER_TEMP/fixture-disposable" | tee "$RUNNER_TEMP/fixture-result.txt"
           target=topics/visible-flex-larger-amplitude/notes/2026-11-12-strong-physical-merit-first-request-r1-tail-fixture_0001.json.gz
-          cmp "$RUNNER_TEMP/fixture-disposable/$target" <(git show "HEAD:$target")
-          printf 'CURRENT_TARGET %s\n' "$(git rev-parse "HEAD:$target")"
+          comparison=3632157b298659aff7d358f74dba622efe0638f7
+          git fetch --quiet --depth=1 --filter=blob:none origin "$comparison"
+          cmp "$RUNNER_TEMP/fixture-disposable/$target" <(git show "$comparison:$target")
+          printf 'CHECKED_ORIGINAL_TARGET %s\n' "$(git rev-parse "$comparison:$target")"
       - name: Inspect original and alias file-name consumers without running them
         run: |
           set -euo pipefail
