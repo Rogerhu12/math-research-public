@@ -1,4 +1,4 @@
-name: Repair only the unresolved transitions away from the exact third waist jet
+name: Continue the actual macro waist and fit both caps along its saved movie
 on:
   push:
     paths:
@@ -8,11 +8,16 @@ permissions:
   actions: read
 jobs:
   respond:
+    strategy:
+      fail-fast: false
+      matrix:
+        task: [timeframes, advance]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
+      SCIENCE_TASK: ${{ matrix.task }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -40,6 +45,9 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_extend_the_selected_cap_movie_beyond_015_while_leaving_every_previous_time_unchanged_in_the_same_initial_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_whole_extended_cap_movie_against_one_global_metric_error_and_save_every_selected_spatial_field.py
             /topics/visible-flex-new-mechanism/scripts/r940_install_the_actual_initial_third_waist_jet_on_every_phase_of_the_same_frozen_metric_cap_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_each_current_orthonormal_tangent_frame_with_integrable_space_time_fields_on_the_clamped_third_jet_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_macro_waist_at_a_depth_dependent_time_on_the_attained_full_world_with_both_actual_partial_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_extend_the_repaired_full_cap_movie_on_the_actual_depth_controlled_macro_waist_with_a_single_initial_metric.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -103,13 +111,23 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16365308732/zip" > whole.zip
           echo "7334f97417a29d58bdda7ea9964c118f327c570ca1ab58c15fa65b869ee7e446  whole.zip" | sha256sum --check
           python -m zipfile -e whole.zip finite/whole
-      - name: Install literal waist traces on the attained world and remeasure every transition
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369110104/zip" > narrow.zip
+          echo "24db8c71a73f99f4be2b36a413a4c99217ba904d333c0f35c73d39bbc0cb0980  narrow.zip" | sha256sum --check
+          mkdir -p finite/narrow
+          python -m zipfile -e narrow.zip finite/narrow
+      - name: Evaluate the full three Gram entries and actual two-sided geometry
         run: |
-          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_install_the_actual_initial_third_waist_jet_on_every_phase_of_the_same_frozen_metric_cap_movie.py
-          python topics/visible-flex-new-mechanism/scripts/r940_install_the_actual_initial_third_waist_jet_on_every_phase_of_the_same_frozen_metric_cap_movie.py finite responses
+          set -eu
+          cd topics/visible-flex-new-mechanism/scripts
+          python -m py_compile r940_fit_each_current_orthonormal_tangent_frame_with_integrable_space_time_fields_on_the_clamped_third_jet_movie.py r940_transport_the_macro_waist_at_a_depth_dependent_time_on_the_attained_full_world_with_both_actual_partial_derivatives.py r940_extend_the_repaired_full_cap_movie_on_the_actual_depth_controlled_macro_waist_with_a_single_initial_metric.py
+          if [ "$SCIENCE_TASK" = "timeframes" ]; then
+            python r940_fit_each_current_orthonormal_tangent_frame_with_integrable_space_time_fields_on_the_clamped_third_jet_movie.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/responses"
+          else
+            python r940_extend_the_repaired_full_cap_movie_on_the_actual_depth_controlled_macro_waist_with_a_single_initial_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/responses"
+          fi
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: narrow-physical-transition-on-the-actual-global-cap-world-${{ github.run_id }}
+          name: actual-narrow-cap-${{ matrix.task }}-${{ github.run_id }}
           path: responses/
           retention-days: 30
