@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1772（Two fixed binomial prefixes and the complete supersingular trace without a moving harmonic matrix）**。原超奇异配对的整条权向量只需两条固定中央二项式前缀。倒数对称确定共振位置，反对称化后一个端点量也可删去。[完整证明](results/R1772-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md)。
+
 - **R1771（One fixed harmonic Cauchy matrix for the cubic supersingular trace）**。经 Legendre 线迹和二类多项式的有理积分，把三次超奇异分母精确化为同一调和数 Cauchy 矩阵，给出避开本素除法的公式。[完整证明](results/R1771-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md)。
 
 - **R1770（A weight p plus three supersingular pairing for the original inert logarithm）**。原惯性主部无限迫固定模曲线上一批超奇异配对为零，权为 p+3 的输入由线性范围内的固定数域乘积算出，完整保留原始项扣除。[完整证明](results/R1770-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)。
