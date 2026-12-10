@@ -73,7 +73,7 @@ def geometry(p,material,x,y,u,der=False):
         alpha=vp[:,0]/aa;beta=vp[:,1]/r
         curvy=dot(zbar,fyy*(alpha*UY+beta*UU)[:,None]+fyu*(alpha*vY+beta*vU)[:,None]);curvu=dot(zbar,fyu*(alpha*UY+beta*UU)[:,None]+fuu*(alpha*vY+beta*vU)[:,None])
         ddir=alpha[:,None]*D+beta[:,None]*E
-        row=np.column_stack((curvy[:,None]*B+dot(zbar,fy)[:,None]*ddir,TAU*(curvu[:,None]*B+dot(zbar,fu)[:,None]*ddir))*(2*sign)
+        row=np.column_stack((curvy[:,None]*B+dot(zbar,fy)[:,None]*ddir,TAU*(curvu[:,None]*B+dot(zbar,fu)[:,None]*ddir)))*(2*sign)
         data.append((row,sign*eg[:,d0]))
     return peak,data
 

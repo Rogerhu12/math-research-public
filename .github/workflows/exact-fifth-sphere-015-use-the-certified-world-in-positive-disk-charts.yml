@@ -43,6 +43,7 @@ jobs:
           echo "6828bfff0f8d4a4230009d5a7d963bdcc8fe57407e031c64586795d77c299a5b  partial.zip" | sha256sum --check
           python -m zipfile -e partial.zip finite
       - run: |
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_move_a_positive_complete_material_disk_on_the_certified_fifth_sphere_cap_and_differentiate_all_three_gram_entries_against_its_true_initial_world.py
           python topics/visible-flex-new-mechanism/scripts/r940_move_a_positive_complete_material_disk_on_the_certified_fifth_sphere_cap_and_differentiate_all_three_gram_entries_against_its_true_initial_world.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
