@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "H080-sync657-original-652-form-and-radius-round-trip-on-three-matrices",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/H080_sync657_registered_652_form_4f20805d.json",
+      "--plan-sha256",
+      "d25ead7b5c1c5131b1f0b2e5ba489a1c42695a0cd1a887e2fa130751f306c79e",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "H080-sync657-original-652-form-and-radius-round-trip-on-three-matrices",
+    "script": "H080_sync657_test_actual_rotated_direction_and_exact_original_form_4f20805d.py"
+  },
+  "outputs": {
+    "H080_s657_measured_quadratic_forms_for_future_directions.json": {"bytes": 11182, "sha256": "d3910f7a498d99976b1fb0060c60551882372e7fc14af10522e8be8fb34a6d50"},
+    "W1_native_material_capture/capture.json": {"bytes": 1776, "sha256": "0cef33e1d347ca00fdaa094669a035f003b65dfa994ba7215c50c221e74bc6a5"},
+    "registered_blob_prefetch.json": {"bytes": 26938, "sha256": "50dc2ee4502b374cdddaf29aacae920b4b03c91fc173c8bd67c0088054dce9ed"},
+    "registered_blob_prefetch_summary.json": {"bytes": 801, "sha256": "260c1c46902b1ecb7325b2a9a93e6e36195d341b21b4f2b49b0c451d9d2e529a"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "b158a815c6019d8373bf31502fd6cbdcd6095363123ce26cce6045c7d9296b17",
+  "run_id": "48620487444",
+  "script_sha256": "abc876a8e1d70874973f4ea10479eb8b3cf394c5ca5695d1ab9ba84ec9009c34",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "aa6e8fe84aa47f4b8b2ae560b4b86d12b45c23f9"
+}
