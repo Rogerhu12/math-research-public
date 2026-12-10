@@ -183,3 +183,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.460.** [The order deficit as a two-point cup obstruction](results/R57-460.md). 旧素数满足幂剩余条件时，原主部有限的曲线在每个允许深度的亏量等于一个显式对称矩阵行列式的截断赋值。
 
 - **R57.461.** [Simultaneous attainment of the order bound and recovery of the usual primary lengths](results/R57-461.md). 交换子能同时平移各曲线各素数的对称矩阵。有限组研究素数的阶上界同时取等有正密度，各通常主部的长度等于全部辅助素数给出的最小亏量。
+
+- **R57.462.** [Every finite depth of the joint order deficit on the old-place splitting family](results/R57-462.md). Kummer 像和交换子可同时提升到指定深度，取等差额的分布由独立对称二阶矩阵行列式给出。

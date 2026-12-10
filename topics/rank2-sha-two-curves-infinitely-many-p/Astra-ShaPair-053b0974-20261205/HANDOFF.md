@@ -40,6 +40,10 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 [全证](results/R57-461.md)。交换子能同时平移各曲线各素数的对称矩阵。有限组研究素数的阶上界同时取等有正密度，各通常主部的长度等于全部辅助素数给出的最小亏量。
 
+## R462 — 旧素数分裂族中任意有限深度的联合分布
+
+[全证](results/R57-462.md)。Kummer 像和交换子可同时提升到指定深度，取等差额的分布由独立对称二阶矩阵行列式给出。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -48,6 +52,6 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：保留全部高阶数字，并计算联合分布。
+下一步：去掉旧素数的幂剩余条件，处理局部行的一阶变化。
 
-最近读点：f0d10778af7319733ad4025d0bc981e608651903
+最近读点：8930717652891c936b6a8c5880e4a9b48d4dab28
