@@ -60,6 +60,7 @@ def axial(w,coef,side,n):
         z=d[:,0]*v[0]+d[:,1]*v[1];k=int(np.argmax(z));sel=np.where(z>=z[k]-float(temp.mid())*42)[0];max_keep=max(max_keep,len(sel))
         vmax=dot(d[k],(sn,cs));sm=sum(((dot(d[i],(sn,cs))-vmax)/temp).exp() for i in sel)
         tail=len(d)*(-A(42)+2*roundoff/temp+A('1e-7')).exp();err=gridball(upper(tail));assert err.rad()>tail
+        assert sm.is_finite() and sm>0 and sm+err>0,(j,sm,err)
         thermal=r+vmax+temp*((sm+err)/len(d)).log();y=theta-x
         lift=bias*(2*S(clip(y/width))-1);bulk=thermal+lift
         if y<=width:
@@ -73,7 +74,11 @@ def axial(w,coef,side,n):
             q=clip(y/delta);f=delta**2*(q*q/2-q**5/2+q**6/2-q**7/7)
             if y>=delta:f+=(y-delta)*delta/2
             v=clip((y-A(.15))/(A(.45)-A(.15)));h+=kap*f*(1-S(v))
-        h+=spline(F(n-j,n),t,cf);H.append(h+gridball(2**-23))
+        corr=spline(F(n-j,n),t,cf);h+=corr
+        if not h.is_finite():
+            print(json.dumps(dict(bad_index=j,side=side,normalized=j/n,vals=[str(v) for v in [x,y,vmax,sm,err,thermal,bulk,corr,h]],edge_terms={k:str(z) for k,z in locals().items() if k in ('lift','loc','diff','q','v','f','kap')})),flush=True)
+            raise ArithmeticError('nonfinite scalar support')
+        H.append(h+gridball(2**-23))
     # Peano kernel: each partial trapezoid error <=step²/8 integral |h''|,
     # and convexity gives integral |h''|<=L+B theta. L<=|Xrim|+B theta.
     er=step**2/8*(intL+B*theta);bnd=gridball(upper(er));assert bnd.rad()>er
@@ -89,6 +94,7 @@ def axial(w,coef,side,n):
             if j+off<=n:right.append((H[j+off]-H[j]*cs)/sn)
         lo=max(v.lower() for v in left);hi=min(v.upper() for v in right)
         st.append(((I[j]+bnd+lo).lower(),(I[j]+bnd+hi).upper()))
+    assert L.is_finite() and L>0,(L,edge,I[-1],bnd)
     st.append((L.lower(),L.upper()))
     packed=dict(donors=d,edge=edge,center=Y,binary_beta=float(b.mid()),kap=float(kap.mid()),controls=np.array([float(q) for q in cf]),raw_coefficients=coef,knots=w.C.B.t,parameters=[float(z.mid()) for z in (r,temp,bias,width,delta,eta)])
     return L,theta,st,max_keep,packed
