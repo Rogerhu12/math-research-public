@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2c622691110bf81e0e49a5d57cd7cd964291f7ec
+最近读过的提交：62ab383f840f713cadccb8a2bbb724f262b1155a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -95,3 +95,7 @@ Gauss和及高度下界把亏损压到半层以下，在同一合成域中保留
 ### R1632补证：Independent CM directions on one torsion grid
 
 真实第七截面的105个标的相互正交且复乘独立；同一辅助核上有同时简单零。[完整证明](results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md)。
+
+### R1633：Two forced zero rows and two rank-one negative rows
+
+负311、1511扭曲有三个独立点，原交替标量恒零；负71、239扭曲解析秩恰一，保留后一对原非零检验。[完整证明](results/R1633-two-forced-zero-rows-and-two-rank-one-negative-rows.md)。
