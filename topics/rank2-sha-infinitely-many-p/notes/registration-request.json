@@ -3,26 +3,47 @@
   "supplements": [
     {
       "number": 1603,
-      "source": "notes/2026-12-10-a-transcendental-logarithmic-component-of-the-native-tangent-at-ordinary-primes.md",
+      "source": "notes/2026-12-10-independent-changes-of-center-in-the-native-ordinary-hurwitz-series-under-doubling.md",
       "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
-      "title": "A transcendental logarithmic component of the original tangent",
-      "summary": "在至少常数倍X/log²X个分裂素数上，对数项与1、log(1+p)在代数数上线性独立；无穷修正仍待控制。"
+      "title": "The original doubling changes of center",
+      "summary": "同一原一导的真实倍二改中心给一批线性独立的无穷尾差。"
     },
     {
-      "number": 1600,
-      "source": "notes/2026-12-10-the-nonzero-angular-differentials-in-every-progression-and-fixed-clean-conjugates-of-the-inert-companion.md",
-      "result": "results/R1600-the-integral-orders-at-all-inert-companion-places.md",
-      "title": "Fixed clean conjugates and angular differentials in each progression",
-      "summary": "固定微分在每条相容等差数列上有无穷非零角；正密度惯性类上可指定有限多个固定非原角的整群为零。"
+      "number": 1603,
+      "source": "notes/2026-12-10-the-faithful-energy-of-the-actual-division-logarithms-at-every-large-ordinary-prime.md",
+      "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
+      "title": "Faithful energy at every large split prime",
+      "summary": "普通大素数的全部本原乘法角色块能量有渐近，移去粗整数与筛条件。"
+    },
+    {
+      "number": 1603,
+      "source": "notes/2026-12-10-the-least-parameter-field-and-a-linear-torus-dimension-for-one-native-ordinary-period.md",
+      "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
+      "title": "The least field and torus dimension for the actual number",
+      "summary": "单一真实对数项所需参数域包含原对侧六旋转商，乘法维数至少线性增长。"
     }
   ],
   "entries": [
     {
-      "number": 1604,
-      "source": "notes/2026-12-10-both-local-lines-at-the-exchanged-point-from-the-odd-and-even-positions-of-one-bare-class-group.md",
-      "result": "results/R1604-both-exchanged-local-lines-and-alternating-class-group-positions.md",
-      "title": "Both exchanged local lines and alternating class group positions",
-      "summary": "同一原类群的奇数位给高权趋近的整个有限群，偶数位给另线的有限商；交替和是普通点的局部指数。"
+      "number": 1605,
+      "source": "notes/2026-12-10-the-same-divided-heegner-coefficient-at-every-sufficiently-large-inert-prime-on-a-common-quaternionic-curve.md",
+      "result": "results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md",
+      "title": "One quaternionic curve and the actual inert Heegner coefficient",
+      "summary": "以同一判别式十的曲线承载两条旧微分，把指定系数的判据扩至所有充分大的惯性素数。"
+    },
+    {
+      "number": 1606,
+      "source": "notes/2026-12-10-the-split-serre-tate-logarithm-of-the-tame-heegner-point-and-its-exact-local-index-on-the-original-curve.md",
+      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
+      "title": "The exact split logarithm of the original Heegner point",
+      "summary": "原指定普通环面点的局部指数为秩一有限商半长加本原点局部指数，第p个水平系数为单位时原通常主部零。"
+    },
+    {
+      "number": 1607,
+      "source": "notes/2026-12-10-the-common-spectral-primitive-and-independent-antiderivatives-of-the-actual-ordinary-cylinders.md",
+      "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
+      "title": "The common spectral primitive of the actual ordinary cylinders",
+      "summary": "真实测度各剩余类全部负矩的指数变换同时代数独立，无穷尾的预解式满足固定微分方程。"
     }
   ]
 }
