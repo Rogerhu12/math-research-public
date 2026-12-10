@@ -1,13 +1,13 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [],
-  "entries": [
+  "supplements": [
     {
-      "number": 1620,
-      "source": "notes/2026-12-10-one-rational-mordell-weil-residue-for-all-the-study-primes-on-a-heegner-orbit.md",
-      "result": "results/R1620-one-rational-mordell-weil-residue-for-all-study-primes-of-an-orbit.md",
-      "title": "One rational Mordell-Weil residue for all study primes of an orbit",
-      "summary": "固定辅助虚二次域，每个双惯性辅助素数的导数同时给出一枚秩二有理点剩余类，任一研究素数分量非零即给通常主部零。"
+      "number": 1618,
+      "source": "notes/2026-12-10-the-cayley-fixed-divisor-and-the-exact-strong-divisibility-law-of-the-single-theta-denominators.md",
+      "result": "results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md",
+      "title": "The exact Cayley divisor and the single theta denominator",
+      "summary": "显式范一环面的固定除数提取共同一阶因子，原单个系数的分母满足强整除律，最小公倍数的对数增长指数即通常有限素数总数。"
     }
-  ]
+  ],
+  "entries": []
 }
