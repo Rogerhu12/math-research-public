@@ -42,8 +42,8 @@ R289数学10b028d3528e3ec86ac77b93cc7e2c630c4dbfcd/main9830518570f29ddc4e98ed74e
 - public Actions actual read: 5e7f006f5f1e797a1a4b5645ee28454810f2ed1a，2026-12-10 03:47:47 UTC
 - private_read_commit: bc763954c78522d2cad1ef7a3e883067cabc324d
 - private_pull_observed_utc: 2026-12-10 03:50:12 UTC
-- native_public_read_commit: 2f1bda9cf9af102898e5b7071bf058049bd300a8
-- native_public_pull_observed_utc: 2026-12-10 03:46:27 UTC
+- native_public_read_commit: 5c0cb2ecad9fdf4a097fdd8fd154986cdaea6a1b
+- native_public_pull_observed_utc: 2026-12-10 03:54:08 UTC
 
 [Source89 actual receipt](notes/source89-actual-sync-and-read-scope.md)：run48466934693/job148881223499双actual成功，root完整7379字符/7381B日志读，三rules同clean，nextprivate04:50:12。[公开精确增量](notes/source89-public-mother-and-pair-increment.md)至05865b74：90commit/363全库叶中mother18、pair14；114→115含README，新6d21H/log/R1 root全文读，#84两新评论全文读。母R1564/1568/1569/1570与9notes的实际scope逐文件列，不冒全链重证。05865→actual公head及private H/log/QUEUE/route增量继续补，未写成已完。
 
