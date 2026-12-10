@@ -1,0 +1,436 @@
+name: Develop the whole radial Darboux band from the complete free Fourier polar disk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-radial-darboux-with-an-actual-free-fourier-cap.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Fully developed radial band ${{ matrix.phase }} ${{ matrix.mode }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["2"]
+        mode: ["standard","minimax"]
+        phase: ["0",".16",".28"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 93642f7cf7cf3e7d27d634fc41620f0c3dec5ec9
+      SCIENCE_INPUT: ${{ matrix.input }}
+      SAVED_PHASE: ${{ matrix.phase }}
+      RADIAL_MODE: ${{ matrix.mode }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d0bfef7d8a26f729040f2ece7b7e522d0981a91d
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48599404737
+          name: larger-boundary-splines-${{ matrix.input }}-48599404737
+          path: ${{ runner.temp }}/exact-discrete
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48605783101
+          name: interior-traces-${{ matrix.input }}-3.5-48605783101
+          path: ${{ runner.temp }}/exact-discrete/inner
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48607983148
+          name: coupled-inner-cap-2-${{ matrix.phase }}-48607983148
+          path: ${{ runner.temp }}/exact-discrete/current
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate saved spline surfaces on three independent quadrature grids
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          git -C "$RUNNER_TEMP/actual-repo" show "d0bfef7d8a26f729040f2ece7b7e522d0981a91d:topics/visible-flex-larger-amplitude/scripts/r1604/physical_normal.py" > physical_normal.py
+          git -C "$RUNNER_TEMP/actual-repo" show 'd0bfef7d8a26f729040f2ece7b7e522d0981a91d:.github/workflows/larger-6b811939-resolve-the-whole-cap-at-the-true-interior-trace.yml' > earlier.yml
+          python - <<'RESTORE_INNER'
+          from pathlib import Path
+          rows=Path('earlier.yml').read_text().splitlines()
+          a=next(i for i,v in enumerate(rows) if v.endswith("<<'EXACT_DISCRETE_SOURCE'"))
+          b=rows.index('          EXACT_DISCRETE_SOURCE')
+          Path('inner.py').write_text('\n'.join(v[10:] for v in rows[a+1:b])+'\n')
+          RESTORE_INNER
+          git -C "$RUNNER_TEMP/actual-repo" show 'd0bfef7d8a26f729040f2ece7b7e522d0981a91d:.github/workflows/larger-6b811939-nonlinear-feedback-from-the-full-inner-polar-disk.yml' > feedback.yml
+          python - <<'RESTORE_FEEDBACK'
+          from pathlib import Path
+          rows=Path('feedback.yml').read_text().splitlines()
+          a=next(i for i,v in enumerate(rows) if v.endswith("cat > d4.py <<'EXACT_DISCRETE_SOURCE'"))
+          b=rows.index('          EXACT_DISCRETE_SOURCE')
+          Path('feedback.py').write_text('\n'.join(v[10:] for v in rows[a+1:b])+'\n')
+          RESTORE_FEEDBACK
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """R1600 radial Darboux matching on the entire waist band, clamped to a developed nonlinear Fourier cap."""
+          from pathlib import Path
+          import json,os,hashlib
+          from functools import lru_cache
+          import numpy as np
+          from scipy.interpolate import BSpline
+          from scipy.optimize import least_squares
+          from scipy.sparse import csr_matrix,kron,hstack,vstack,diags
+          from scipy.sparse.linalg import spsolve
+          from scipy.spatial.transform import Rotation
+          
+          def oid(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()
+          src=Path('feedback.py').read_bytes()
+          assert oid(src)=='bb46aa805d52dc954484f6bb30bbe5240580b3c9'
+          d={};exec(compile(src.decode().split('report=[];past=None')[0],'fixed_trace_response_model.py','exec'),d)
+          assert d['word']==2
+          alpha=d['alpha'];case=d['case'];ctx=d['ctx'];ann=d['ann'];cut=3.5
+          ann['polar']=lru_cache(maxsize=8)(ann['polar'])
+          exact_sha={'0':'fcabdb9fba7f46773f768c734b9c0b936f9915ae1ad778380aa135d6aedd1898',
+                     '.16':'6efe70d8d9436c9bf32bc6f3c584df4287e49f549e3e31263c00b647c039c19a',
+                     '.28':'764c6a00f0b4b927f55c09804c2eee7e75730951cde3b8d1e53e621fe6a75ade'}
+          path=Path('current/closed_loop.npz')
+          assert hashlib.sha256(path.read_bytes()).hexdigest()==exact_sha[case]
+          saved=np.load(path);dq_list=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
+          oldtags=ann['basis'](np.array([0.]),np.array([0.]),ctx['n'],ctx['J'],alpha)[0]
+          newtags=d['basis'](np.array([0.]),np.array([0.]),18,8)[0]
+          def flat(v):return v.reshape(6,-1)
+          
+          def radial_basis(x,n):
+              xi=np.log(np.cosh(2*x))/np.log(np.cosh(2*cut));xp=2*np.tanh(2*x)/np.log(np.cosh(2*cut))
+              xpp=4*(1-np.tanh(2*x)**2)/np.log(np.cosh(2*cut))
+              bs=BSpline(d['knots'](n),np.eye(n+5),5)
+              y=bs(xi);dy=bs(xi,1)*xp[:,None];ddy=bs(xi,2)*xp[:,None]**2+bs(xi,1)*xpp[:,None]
+              return np.stack((y,dy,ddy))
+          
+          def fast_world(x,q):
+              full=ann['project'](x,q,alpha)
+              for version,tags,y in [('saved',oldtags,d['states']['p%d_2'%d['index']]),('change',newtags,saved['actual_cartesian'])]:
+                  if version=='saved':B=ann['spl'](x,ctx['n'])
+                  else:B=radial_basis(x,18)
+                  for axis in range(3):
+                      radial=B
+                      if axis==2 and version=='change':
+                          radial=np.stack((x[:,None]*B[0],B[0]+x[:,None]*B[1],2*B[1]+x[:,None]*B[2]))
+                      for freq in sorted({k for a,k,j in tags if a==axis}):
+                          coeff=np.zeros(radial.shape[2])
+                          for value,(a,k,j) in zip(y,tags):
+                              if a==axis and k==freq:coeff[j]=value
+                          angle=freq*q-(np.pi/2 if axis==1 else 0)
+                          trig=np.array([freq**i*np.cos(angle+i*np.pi/2) for i in range(3)])
+                          Z=np.zeros((3,len(q),3));Z[:,:,axis]=trig
+                          if axis<2:
+                              sign=1 if axis==0 else -1
+                              Z[1,:,1-axis]+=sign*trig[0];Z[2,:,1-axis]+=2*sign*trig[1];Z[2,:,axis]-=trig[0]
+                          rb=radial@coeff
+                          for i,(ix,iq) in enumerate(dq_list):full[i]+=rb[ix,:,None,None]*Z[iq][None]
+              return full
+          
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def scalar_world(w):
+              X,U,V,S,P,Q=w
+              return np.array([dot(X,X)/2,dot(X,U),dot(X,V),dot(U,U)+dot(X,S),
+                               dot(U,V)+dot(X,P),dot(V,V)+dot(X,Q)])
+          def cart(v,q):
+              h=(v[...,0]+1j*v[...,1])*np.exp(1j*q)
+              return np.stack(np.broadcast_arrays(h.real,h.imag,v[...,2]),axis=-1)
+          def fft_der(v,j):
+              freq=np.fft.fftfreq(len(v),1/len(v));m=1j*freq
+              if j<0:m[0]=1
+              co=np.fft.fft(v,axis=0)
+              if j<0:co[0]=0
+              return np.fft.ifft(co*(m**j).reshape((len(v),)+(1,)*(v.ndim-1)),axis=0).real
+          
+          fine=np.arange(512)*2*np.pi/512
+          basew=fast_world(np.array([cut]),fine)[:,0]
+          # The three Cartesian jets used here are exactly the archived spline evaluators.
+          independent=d['saved_base'](np.array([cut]),fine)
+          _,op=d['basis'](np.array([cut]),fine,18,8)
+          independent=np.array([v+(a@saved['actual_cartesian']).reshape(-1,3) for v,a in zip(independent,op)])
+          assert np.max(abs(independent-basew))<2e-10
+          disk=d['capns']['Disk'];f=d['f'];trace=saved['boundary_delta']
+          def Nstage(n,m,ny,nq,start):
+              p=disk(f,cut,n,m,ny,nq);h=disk(f,cut,n,m,ny+15,nq+36,True)
+              for obj in (p,h):obj.z=obj.original_z+obj.lifts@trace
+              initial=np.array([start.get(tag,0.) for tag in p.labs])
+              sol=least_squares(lambda v:p.calc(v,alpha),initial,jac=lambda v:p.calc(v,alpha,True),max_nfev=32,
+                                xtol=3e-13,ftol=3e-13,gtol=5e-12,x_scale='jac')
+              report=h.audit(sol.x,alpha);v=np.array(report['Neumann']);co=v[:,0]+1j*v[:,1]
+              H=-co[0].real-2*np.real(np.exp(1j*np.outer(fine,np.arange(1,len(co))))@co[1:])
+              return H,{k:report[k] for k in ('res','capC','maxgrad','min_hessian')},dict(zip(p.labs,sol.x))
+          old_labs=[(j,i) for j in range(0,21,2) for i in range(12)]
+          oldco=dict(zip(old_labs,saved['cap_response']))
+          N0,cap0,c0=Nstage(12,10,43,104,oldco)
+          N1,cap1,c1=Nstage(16,15,59,150,c0)
+          
+          def port_from_normal(world,N):
+              ref=cart(ann['src'](np.array([[cut]]),fine,.332)[:,0],fine)
+              E,F,C=dot(ref[1],ref[1]),dot(ref[1],ref[2]),dot(ref[2],ref[2]);det=E*C-F*F
+              A=np.sqrt(C);D=np.sqrt(det/C);H=F/A
+              Cq=2*dot(ref[2],ref[5]);gx=(C*dot(ref[5],ref[1])-F*dot(ref[5],ref[2]))/det
+              k=D*gx/C;p=-world[2,:,2]/A;ps=(-world[5,:,2]+Cq*world[2,:,2]/(2*C))/C
+              Z=np.sqrt(1-p*p-N*N)
+              tp=A*(k+N*ps/(1-p*p))/Z;drift=tp.mean()-1
+              th=fine+np.pi/2+fft_der(tp,-1)-fft_der(tp,-1)[0]
+              t=np.c_[np.cos(th),np.sin(th)];jt=np.c_[-t[:,1],t[:,0]];ct=np.sqrt(1-p*p)
+              T=np.c_[ct[:,None]*t,-p];U=np.c_[(p*N/ct)[:,None]*t+(Z/ct)[:,None]*jt,N]
+              V=A[:,None]*T;X=fft_der(V,-1);X[:,2]=world[0,:,2]
+              U=H[:,None]*T+D[:,None]*U;P=fft_der(U,1);Q=fft_der(V,1)
+              normal=np.cross(V,U)/np.sqrt(det)[:,None];n0=np.cross(ref[2],ref[1])/np.sqrt(det)[:,None]
+              gd=dot(ref[3],n0)*dot(ref[5],n0)-dot(ref[4],n0)**2
+              nqq=dot(normal,Q)
+              if nqq.max()>-.01:raise ValueError("cap edge loses transverse shape")
+              nxx=(gd+dot(normal,P)**2)/nqq
+              v1,v2=dot(ref[3],ref[1]),dot(ref[3],ref[2])
+              gx=(C*v1-F*v2)/det;gq=(E*v2-F*v1)/det
+              S=gx[:,None]*U+gq[:,None]*V+nxx[:,None]*normal
+              return np.array([X,U,V,S,P,Q]),float(drift)
+          cap,turn=port_from_normal(basew,N1)
+          edge=scalar_world(cap)-scalar_world(basew)
+          print("DIRECT_POLAR_PORT",case,cap0,cap1,float(np.max(abs(N1-N0))),turn,flush=True)
+          
+          def evaluate_periodic(data,q,j=0):
+              k=np.fft.fftfreq(len(fine),1/len(fine)).astype(int)
+              co=np.fft.fft(data,axis=0)/len(k)
+              return np.real(np.exp(1j*np.outer(q,k))@(co*((1j*k)**j).reshape((len(k),)+(1,)*(co.ndim-1))))
+          def lift(x,q,data):
+              # Three polynomials in x^2 vanish to high order at the mirror waist.
+              powers=np.array([6,8,10]);prod=lambda v,i:np.prod([v-l for l in range(i)],axis=0) if i else np.ones_like(v)
+              M=np.stack([prod(powers,i)/cut**i for i in range(3)])
+              C=np.linalg.inv(M)
+              vals=np.array([np.asarray((x[:,None]/cut)**(powers-i))*prod(powers,i)/cut**i@C for i in range(3)])
+              out=np.zeros((6,len(x),len(q)))
+              for l,(ix,iq) in enumerate(dq_list):
+                  F=np.array([evaluate_periodic(data[j],q,iq) for j in (0,1,3)])
+                  out[l]=vals[ix]@F
+              return out
+          def central_base(x,q):
+              return scalar_world(fast_world(x,q))+lift(x,q,edge)
+          def shiftfield(x,q):
+              row=cap[:,:,2]
+              return lift(x,q,row)
+          def shift2field(x,q):
+              row=np.zeros_like(edge);row[0]=.5
+              return lift(x,q,row)
+          
+          def spec_basis(x,q,n,J):
+              B=radial_basis(x,n)[:,:,:-3];tags=[];ops=[[] for z in dq_list]
+              for k in range(0,2*J+1,4 if alpha==0 else 2):
+                  tags.extend((k,j) for j in range(B.shape[2]))
+                  for i,(ix,iq) in enumerate(dq_list):
+                      arg=k**iq*np.cos(k*q+iq*np.pi/2)
+                      ops[i].append(kron(csr_matrix(B[ix]),csr_matrix(arg[:,None]),format='csr'))
+              return tags,[hstack(a,format='csr') for a in ops]
+          
+          def geometry(x,q):
+              w=ann['src'](x[:,None],q,.332)
+              U,V=w[1:3];G=np.array([dot(U,U),dot(U,V),dot(V,V)]);E,F,C=G
+              det=E*C-F*F;N=np.cross(U,V)/np.sqrt(det)[:,:,None]
+              ss=dot(w[3:],N[None]);K=(ss[0]*ss[2]-ss[1]**2)/det
+              Gamma=[]
+              for v in w[3:]:
+                  a,b=dot(v,U),dot(v,V);Gamma.append([(C*a-F*b)/det,(E*b-F*a)/det])
+              gx=np.array([2*dot(U,w[3]),dot(V,w[3])+dot(U,w[4]),2*dot(V,w[4])])
+              gq=np.array([2*dot(U,w[4]),dot(V,w[4])+dot(U,w[5]),2*dot(V,w[5])])
+              return G,det,K,np.array(Gamma),gx,gq
+          
+          class Radial:
+              def __init__(self,n,J,audit=False):
+                  self.n=n;self.J=J;self.x=x=cut*np.linspace(0,1,(4 if audit else 2)*n+9)
+                  self.q=q=(np.arange((8 if audit else 4)*J+21)+(.193 if audit else 0))*np.pi/((8 if audit else 4)*J+21)
+                  self.tags,self.ops=spec_basis(x,q,n,J)
+                  self.b=flat(central_base(x,q));self.s=flat(shiftfield(x,q));self.t=flat(shift2field(x,q))
+                  G,D,K,Gamma,_,_=geometry(x,q)
+                  self.g=G.reshape(3,-1);self.det=D.ravel();self.K=K.ravel();self.ch=Gamma.reshape(3,2,-1)
+              def evaluate(self,y,jac=False,audit=False):
+                  w=y[-1];sc=self.b+w*self.s+w*w*self.t+np.array([p@y[:-1] for p in self.ops])
+                  S,U,V,*second=sc;E,F,C=self.g;det=self.det;K=self.K
+                  du=(C*U-F*V)/det;dv=(E*V-F*U)/det
+                  p2=2*S-du*U-dv*V
+                  if p2.min()<=.0001 or S.min()<=.0001:raise ValueError("radial projection")
+                  p=np.sqrt(p2)
+                  A=self.g-np.array(second)+self.ch[:,0]*U+self.ch[:,1]*V
+                  l,m,j=A;R=(l*j-m*m)/det-K*p2
+                  sq=np.sqrt(C/det);r=-F*sq/C;s=1/np.sqrt(C)
+                  aa=(l*sq**2+2*m*sq*r+j*r**2)/p;bb=s*(m*sq+j*r)/p;cc=j*s*s/p
+                  center=.5*(aa+cc);ag=.5*np.arctan2(2*bb,aa-cc)+np.where(center<0,np.pi/2,0)
+                  tx,tt=sq*np.cos(ag),r*np.cos(ag)+s*np.sin(ag)
+                  cur=(l*tx*tx+2*m*tx*tt+j*tt*tt)/p
+                  nq=len(self.q);nC=C[:nq];s0=S[:nq];v0=V[:nq];rad=2*s0*nC-v0*v0
+                  if rad.min()<=0:raise ValueError("waist radial winding")
+                  winding=np.mean(np.sqrt(rad)/(2*s0))-1
+                  hot=abs(cur)>3.02;cold=p<.335
+                  wR=1/(1+abs(K));val=np.r_[wR*R,40*winding,.08*(abs(cur[hot])-3.02),.3*(p[cold]-.335),.0002*w]
+                  if audit:
+                      idx=int(np.argmax(abs(R)));return dict(eq=float(abs(R).max()),weighted=float(abs(wR*R).max()),rms=float(np.sqrt(np.mean(R*R))),
+                          x=float(self.x[idx//nq]),q=float(self.q[idx%nq]),curvature=float(abs(cur).max()),support=float(p.min()),
+                          winding=float(winding),shift=float(w),waist=float(abs(R[:nq]).max()),rim=float(abs(R[-nq:]).max()))
+                  if not jac:return val
+                  ops=[hstack((a,csr_matrix((b+2*w*c)[:,None])),format='csr') for a,b,c in zip(self.ops,self.s,self.t)]
+                  O,X,Q,XX,XQ,QQ=ops
+                  H=[d-diags(g[0])@X-diags(g[1])@Q for d,g in zip([XX,XQ,QQ],self.ch)]
+                  dS=O-diags(du)@X-diags(dv)@Q
+                  D=(-diags(j)@H[0]+diags(2*m)@H[1]-diags(l)@H[2])
+                  MJ=diags(wR/det)@D-diags(wR*2*K)@dS
+                  dW=(csr_matrix(((nC/(2*s0*np.sqrt(rad))-np.sqrt(rad)/(2*s0*s0))/nq)[None,:])@O[:nq]+
+                      csr_matrix((-v0/(2*s0*np.sqrt(rad))/nq)[None,:])@Q[:nq])
+                  blocks=[MJ,40*dW]
+                  if hot.any():
+                      dA=-diags(tx[hot]**2)@H[0][hot]-diags(2*tx[hot]*tt[hot])@H[1][hot]-diags(tt[hot]**2)@H[2][hot]
+                      blocks.append(diags(.08*np.sign(cur[hot])/p[hot])@dA-diags(.08*abs(cur[hot])/p2[hot])@dS[hot])
+                  if cold.any():blocks.append(diags(.3/p[cold])@dS[cold])
+                  blocks.append(csr_matrix(([.0002],([0],[len(y)-1])),shape=(1,len(y))))
+                  return val,vstack(blocks,format='csr')
+          
+          def transfer(prev,y,cur):
+              maps={}
+              old=dict(zip(prev.tags,y[:-1]))
+              for k in {k for k,j in prev.tags}:
+                  c=np.array([old.get((k,i),0.) for i in range(prev.n+5)])
+                  bs=BSpline(d['knots'](prev.n),c,5)
+                  for x in (np.arange(prev.n)+.5)/prev.n:bs=bs.insert_knot(x)
+                  maps[k]=bs.c
+              return np.r_[[maps[k][j] if k in maps else 0. for k,j in cur.tags],y[-1]]
+          
+          stages=[];old=None;word_mode=os.environ['RADIAL_MODE']
+          for n,J in [(9,5),(18,9),(36,14)]:
+              m=Radial(n,J);test=Radial(n,J,True)
+              y=np.zeros(len(m.tags)+1) if old is None else transfer(*old,m)
+              mu=1.e-5
+              for it in range(42):
+                  v,j=m.evaluate(y,True);s=float(v@v)
+                  if word_mode=='minimax' and it>=12:
+                      # Iteratively emphasize the worst balanced scalar equation cells.
+                      ng=m.K.size;power=2 if it<25 else 4
+                      ww=np.ones(len(v));ww[:ng]=np.sqrt(1+12*(abs(v[:ng])/(max(abs(v[:ng]))+1e-14))**power)
+                  else:ww=np.ones(len(v))
+                  M=(diags(ww)@j).tocsr();z=ww*v;A=(M.T@M).tocsc();dst=A.diagonal().clip(1e-8)
+                  grad=M.T@z
+                  for trial in range(15):
+                      move=spsolve(A+diags(mu*dst,format='csc'),-grad)
+                      yy=y+move;yy[-1]=np.clip(yy[-1],-.45,.45)
+                      try:v1=m.evaluate(yy)
+                      except ValueError:mu*=7;continue
+                      n0=m.K.size;score=np.sum((ww[:n0]*v1[:n0])**2)+np.sum(v1[n0:]**2)
+                      if score<z@z:y=yy;mu=max(mu*.4,1e-12);break
+                      mu*=6
+                  else:break
+              result=test.evaluate(y,audit=True);stages.append(dict(n=n,J=J,**result));old=m,y
+              print("RADIAL_BAND",case,word_mode,n,json.dumps(result),flush=True)
+              Path('radial_band.json').write_text(json.dumps(dict(stages=stages,cap=[cap0,cap1],capN_shift=float(np.max(abs(N1-N0))),drift=turn)))
+              np.savez_compressed("radial_band.npz",sol=y,cap_normal=N1,cap_world=cap,cap_coeff=np.array(list(c1.values())))
+          
+          def phi_eval(x,q,original=False):
+              if original:
+                  return scalar_world(ann['src'](x[:,None],q,.332))
+              out=central_base(x,q)+y[-1]*shiftfield(x,q)+y[-1]**2*shift2field(x,q)
+              B=radial_basis(x,n)[:,:,:-3]
+              coeff=dict(zip(m.tags,y[:-1]))
+              for k in {k for k,j in m.tags}:
+                  c=np.array([coeff[(k,j)] for j in range(B.shape[2])])
+                  z=B@c
+                  for row,(dx,dq_) in enumerate(dq_list):out[row]+=z[dx,:,None]*k**dq_*np.cos(k*q+dq_*np.pi/2)
+              return out
+          
+          def local_frame(x,q,original):
+              u=phi_eval(x,q,original);S,sx,sq,sxx,sxq,sqq=u
+              rho=np.sqrt(2*S);G,det,K,cn,gx,gq=geometry(x,q)
+              E,F,C=G
+              h=(G-np.array([sx*sx,sx*sq,sq*sq])/(2*S))/(2*S)
+              hx,hf,hq=h;hd=hx*hq-hf*hf
+              if min(hd.min(),hq.min())<=0:raise ValueError('spherical metric determinant')
+              def diffmetric(index,ij,z,ds,dt,dz):
+                  return (z/(2*S)-G[index]*dz/(2*S*S)-
+                          (ds*ij[1]+ij[0]*dt)/(4*S*S)+ij[0]*ij[1]*dz/(2*S**3))
+              xxq=diffmetric(0,(sx,sx),gq[0],sxq,sxq,sq)
+              qqx=diffmetric(2,(sq,sq),gx[2],sxq,sxq,sx)
+              A=np.sqrt(hq);H=hf/A;D=np.sqrt(hd/hq)
+              eta=D*(hq*xxq-hf*qqx)/(2*hd*A)
+              return np.stack([eta,-D,H],axis=-1),rho,sx/rho,sq/rho,A
+          
+          def develop(nstep,nq,original=False):
+              q=np.arange(nq)*2*np.pi/nq
+              grid=np.linspace(cut,0,nstep+1);dt=-cut/nstep;mid=(grid[:-1]+grid[1:])/2
+              def batch(xx):
+                  ans=[]
+                  for i in range(0,len(xx),32):ans.append(local_frame(xx[i:i+32],q,original))
+                  return [np.concatenate([row[i] for row in ans],axis=0) for i in range(5)]
+              ang,rho,rx,rq,A=batch(grid)
+              early=batch(mid-dt*np.sqrt(3)/6)[0];late=batch(mid+dt*np.sqrt(3)/6)[0]
+              rot=dt*(early+late)/2+np.sqrt(3)*dt*dt*np.cross(early,late)/12
+              if original:
+                  port=cart(ann['src'](np.array([[cut]]),q,.332)[:,0],q)
+              else:
+                  port=np.array([evaluate_periodic(row,q) for row in cap]);port[0,:,2]+=y[-1]
+              W=port[0]/rho[0,:,None]
+              T=(port[2]-rq[0,:,None]*W)/(rho[0]*A[0])[:,None]
+              T-=np.sum(T*W,axis=-1)[:,None]*W;T/=np.linalg.norm(T,axis=1)[:,None]
+              W=W/np.linalg.norm(W,axis=1)[:,None];U=np.cross(W,T)
+              support_orientation=dot(port[1],U)
+              if support_orientation.min()<=0:raise ValueError("cap radial development points inward")
+              frame=np.stack([W,T,U],axis=-1)
+              gram=0.;frame_error=0.;worst=(0.,0.);rim=0.;waist=0.
+              k=np.fft.fftfreq(nq,1/nq)
+              for i,xx in enumerate(grid):
+                  W,T,U=frame[:,:,0],frame[:,:,1],frame[:,:,2];H=ang[i,:,2];D=-ang[i,:,1]
+                  Y=rho[i,:,None]*W
+                  X=rx[i,:,None]*W+rho[i,:,None]*(H[:,None]*T+D[:,None]*U)
+                  Q=np.fft.ifft(np.fft.fft(Y,axis=0)*(1j*k)[:,None],axis=0).real
+                  target=rq[i,:,None]*W+(rho[i]*A[i])[:,None]*T
+                  frame_error=max(frame_error,float(np.linalg.norm(Q-target,axis=1).max()))
+                  a0,h0,d0,*_=ann['known'](np.array([[xx]]),q)
+                  aa,hh,dd=a0[0],h0[0],d0[0]
+                  e0=(X-hh[:,None]*Q/aa[:,None])/dd[:,None];e1=Q/aa[:,None]
+                  g0=dot(e0,e0)-1;g1=dot(e0,e1);g2=dot(e1,e1)-1
+                  defect=.5*abs(g0+g2)+np.hypot(.5*(g0-g2),g1)
+                  if defect.max()>gram:gram=float(defect.max());worst=(float(xx),float(q[np.argmax(defect)]))
+                  if i==0:rim=float(defect.max())
+                  if i==nstep:waist=float(defect.max())
+                  if i<nstep:frame=frame@Rotation.from_rotvec(rot[i]).as_matrix()
+              evals,evec=np.linalg.eigh(Y.T@Y);nn=evec[:,0]
+              zero=float(np.max(abs(Y@nn)))
+              normal=float(np.max(np.linalg.norm(X-(X@nn)[:,None]*nn[None],axis=1)/np.linalg.norm(X,axis=1)))
+              return dict(nstep=nstep,nq=nq,gram=gram,worst=worst,rim=rim,waist=waist,
+                          max_cartesian_angular_mismatch=frame_error,waist_plane=zero,waist_transverse_tangent=normal)
+          
+          resdoc=json.loads(Path('radial_band.json').read_text());resdoc['development']=[]
+          for nstep,nq,orig in [(100,96,True),(180,128,False),(360,256,False)]:
+              try:out=develop(nstep,nq,orig)
+              except (ValueError,FloatingPointError) as exc:out=dict(nstep=nstep,nq=nq,guard=str(exc))
+              out['original']=orig;resdoc['development'].append(out)
+              print("REAL_SPHERICAL_CARTESIAN_WORLD",case,word_mode,json.dumps(out),flush=True)
+              Path('radial_band.json').write_text(json.dumps(resdoc,allow_nan=False))
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u d4.py
+          sha256sum radial_band.json radial_band.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inner-radial-${{ matrix.input }}-${{ matrix.phase }}-${{ matrix.mode }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/exact-discrete/radial_band.json
+            ${{ runner.temp }}/exact-discrete/radial_band.npz
+          retention-days: 90
