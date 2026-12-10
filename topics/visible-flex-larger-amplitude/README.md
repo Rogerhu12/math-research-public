@@ -38,6 +38,12 @@
 - 只靠层数、尺度比等渐近参数把固有缺陷压小的构造；
 - 不可能性或障碍类结果。
 
+## 工作范围（作者要求，2026-12-10 起）
+
+作者原话：“不要做一些对完成整个课题没可能有作用的事情”。
+
+若各阶分别更换参考球面或度量、缩小运动幅度，所得极帽等距 Taylor 展开在固定宏观幅度下没有共同的余项控制，也没有把这些展开接到同一全幅运动的联系，不再把逐阶多算一项或只加密这些系数作为独立任务。
+
 ## 来源
 
 - `topics/visible-flexible-closed-surface`（flat17 的参数、脚本和数据）、`topics/large-amplitude-twist-flex`、`topics/smooth-unrippled-twist-flex`、`topics/explicit-flexible-closed-surface`、`topics/flexible-surface-model`、`topics/continuous-flexibility-swarm`。
