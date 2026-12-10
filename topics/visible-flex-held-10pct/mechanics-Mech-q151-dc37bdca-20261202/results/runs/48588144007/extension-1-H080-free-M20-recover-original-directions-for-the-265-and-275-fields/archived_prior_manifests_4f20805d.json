@@ -1,0 +1,8 @@
+{
+  "source_commit": "79b17aa2fc0797330ba29af5b5e7ea59156ba9a5",
+  "retained_current_manifest": "results/runs/48588144007/extension-1-H080-free-M20-recover-original-directions-for-the-265-and-275-fields/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2097,
+  "tracked_directory_before_bytes": 198256518,
+  "registry_sha256": "5d138e01027574f7242db3fc0603197286817d15c34aaed2682e536dfb5b7181"
+}
