@@ -67,3 +67,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.402.** [Signed fourth-power moments and exact Euler corrections](results/R57-four-hundred-second-supplement-signed-fourth-power-moments-and-exact-euler-corrections.md). One common period, integral fourth-power support and the signed Euler identity at all weights identify the original order at split primes.
 
 - **R57.403.** [Primitive ramified specializations recover the original Kummer groups](results/R57-four-hundred-third-supplement-primitive-ramified-specializations-recover-the-original-kummer-groups.md). The actual ramified Bloch–Kato conditions coincide at every congruence depth; the eventually finite groups retain the elementary divisors of the original Selmer groups.
+
+- **R57.404.** [Signed supersingular functions and cancellation at negative half-integers](results/R57-four-hundred-fourth-supplement-signed-supersingular-functions-and-cancellation-at-negative-half-integers.md). The full-weight integer bound eliminates all dense half-integer principal parts of the true signed roots.

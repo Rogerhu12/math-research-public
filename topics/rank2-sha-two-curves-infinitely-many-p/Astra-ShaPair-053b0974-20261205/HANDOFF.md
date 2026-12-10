@@ -70,6 +70,10 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-four-hundred-third-supplement-primitive-ramified-specializations-recover-the-original-kummer-groups.md)：R400 各中心特化的 Bloch–Kato 群在同余深度内恰为原 Selmer 群。参照群全零；沿深度 h 充分大时目标高权群有限，恰有 $2+c_d(p)$ 个长度至少 h 的初等因子。
 
+## R404：惰性带号整根全支超收敛
+
+[全证](results/R57-four-hundred-fourth-supplement-signed-supersingular-functions-and-cancellation-at-negative-half-integers.md)：半权半整数极点由满权整数除数强制消失。两中心支在 0 与 −1/2 的原阶均为 $m_{d,p}$；所有支的带号根除显式共同因子后有高阶行列式整除。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -78,4 +82,4 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 下一步：比较全部高权群的不变因子，找跨素数的上界；带号矩的全局整除。
 
-最近读点：f151fa4d3fbccab78f6e558c7e086a2ffa6d6283
+最近读点：a76eb4fe89b4f37d415e8a8a63d013ede8bf1965
