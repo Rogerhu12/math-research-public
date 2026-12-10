@@ -167,3 +167,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 任一真转折缝的空间曲线均检出弯曲](results/R634-each-turning-rim-detects-noncongruence-of-a-nearby-smooth-band.md)，刚帽不能配任一侧，双活动端仍须全时真接。
 
 [R634 两个实际活动端的同度量平坦外领](results/R634-common-flat-continuations-of-both-moving-rims-of-the-smooth-pinned-annuli.md)，仍须接正曲率外盖，纯平盘不够；末端位移.05D未取得。
+
+[R634 同谱与同向两帽在一个真实极点一阶系数上的严格次序](results/R634-ordered-receivers-are-strictly-separated-by-one-real-pole-jet.md)，两个非负极点差尚未证零；这是全盘测试，非任意独立的两个低模式。

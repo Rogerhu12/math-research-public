@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：4f3b480f1d899bca022f4b9cac8452d0286a2838。
+最近读规：88c5a151361625b33e484aa166db137edc9ae69d。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -62,3 +62,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 任一真转折缝的空间曲线均检出弯曲](results/R634-each-turning-rim-detects-noncongruence-of-a-nearby-smooth-band.md)，任一端与原缝无标记全等即迫使整带全等，实际开握运动的两个端圈必须都改变。
 
 - **已证明** [R634 两个实际活动端的同度量平坦外领](results/R634-common-flat-continuations-of-both-moving-rims-of-the-smooth-pinned-annuli.md)，已将开握弯曲族的两头都延长固定正宽，保开握、正常层与含反射分离，两新外口仍须变形。
+
+- **已证明** [R634 同谱与同向两帽在一个真实极点一阶系数上的严格次序](results/R634-ordered-receivers-are-strictly-separated-by-one-real-pole-jet.md)，每侧两盘完全相等当且仅当一个有号极点差为零，或任选一轴内点曲率一致。
