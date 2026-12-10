@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","48ed443fe8a4da60b9490542e4aa44589d8d6e2b","f234f3b81004daa343270523e1d8757b76f5c083","dc15f1e425082d87a28635f1f06e7fc50f99afa3","8510a830f8a023de0771cbf4419f3b22a819e186","b190b5b73f5dbb8c51bd55cfb24210df7565ac40","d5c0d20f64456209100f303589f28c3268be0889"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","48ed443fe8a4da60b9490542e4aa44589d8d6e2b","f234f3b81004daa343270523e1d8757b76f5c083","dc15f1e425082d87a28635f1f06e7fc50f99afa3","8510a830f8a023de0771cbf4419f3b22a819e186","b190b5b73f5dbb8c51bd55cfb24210df7565ac40","04b6af372be09d08381fc0c0799ae711da4e1572"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
