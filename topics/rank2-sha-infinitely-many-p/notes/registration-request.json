@@ -2,12 +2,20 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1613,
-      "source": "notes/2026-12-10-a-quadratic-cartier-differential-with-the-native-inert-heegner-value-and-separate-supersingular-poles.md",
-      "result": "results/R1613-seven-independent-periods-for-the-actual-cartier-test.md",
-      "title": "The original quadratic Cartier values and private double poles",
-      "summary": "七支二次微分在原点的值精确读惯性目标平方；密度一各支有任意固定多个私有双极，尚缺原点非零。"
+      "number": 1614,
+      "source": "notes/2026-12-10-one-quotient-of-two-original-theta-taylor-coefficients-at-split-and-inert-primes.md",
+      "result": "results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md",
+      "title": "A common quotient of two original Taylor coefficients",
+      "summary": "原theta相差六阶的Taylor系数商在两型同时保有原有限性判据，已有必非零子式和本素整除，仍缺该子式的其余分母界。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1616,
+      "source": "notes/2026-12-10-the-two-horizontal-cartier-tests-as-independent-quotients-of-geometric-periods-and-their-common-minor-denominators.md",
+      "result": "results/R1616-independent-horizontal-tests-and-common-minor-denominators.md",
+      "title": "Independent horizontal tests and common minor denominators",
+      "summary": "两型原水平检验是代数无关的固定几何周期商；全部联合小行列式有共同分母界，并有有限满秩窗。"
+    }
+  ]
 }
