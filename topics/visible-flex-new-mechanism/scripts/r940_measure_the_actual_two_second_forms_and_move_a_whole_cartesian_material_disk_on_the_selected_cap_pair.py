@@ -110,7 +110,12 @@ def main(root,out):
             v=np.sin(np.arange(C.size)*.51).reshape(C.shape);ix=ids0[::17];rr,dd,*_=w.evaluated(C,ix,True);a=1.e-7;check=(w.evaluated(C+a*v,ix,False)-w.evaluated(C-a*v,ix,False))/(2*a);fd=abs(pack(check)-dd@v.ravel()).max()
             T,Hess=world.jets(np.array([1-1e-10]),np.array([.53]));polegap=float(np.max(abs(T[:,0]-world.corner())))
             print('GENUINE CARTESIAN POLE AND DERIVATIVE',polegap,fd,'RANK SURVEY',len(ids0),int(active.sum()),np.quantile(sin0,[.1,.5,.9]),np.quantile(abs(det0),[.1,.5,.9]),'FIRST',peak,flush=True)
-            if fd>9e-6 or polegap>.0004:raise ValueError('regular coordinate or pole mismatch')
+            if fd>9e-6:
+                for a2 in (6e-5,1e-5,2e-6,3e-7,4e-8):
+                    fd2=pack((w.evaluated(C+a2*v,ix,False)-w.evaluated(C-a2*v,ix,False))/(2*a2));different=np.max(abs(fd2-dd@v.ravel()),axis=1)
+                    print('CARTESIAN DIRECTIONAL DIAGNOSTIC',a2,[(float(w.y[ix[k]]),float(w.u[ix[k]]),float(different[k])) for k in np.argsort(different)[-5:]],flush=True)
+                raise ValueError('genuine source derivative unresolved')
+            if polegap>.0004:raise ValueError('pole mismatch')
         loc=err.reshape(w.shape);ids=set(np.argsort(err)[-55:])|forced
         for a in np.array_split(np.arange(len(ys)),14):
             for b in np.array_split(np.arange(len(us)),10):

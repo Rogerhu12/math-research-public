@@ -1,4 +1,4 @@
-name: Price both shape tensors and move the true Cartesian material disk
+name: Locate the true directional derivative discrepancy before the first physical chart step
 on:
   push:
     paths:
