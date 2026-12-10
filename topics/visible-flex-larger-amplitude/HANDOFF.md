@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: c16598dc817d4654fb441394d50f6fefb403bc98
+Latest README comparison: 0accac238c3b825a0d3a2848004a3a1d603f14e9
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -29,3 +29,5 @@ The fixed full metric between the true R1600 polar caps and the waist, all-time 
 
 
 [Prior full handoff at R1638](https://github.com/Rogerhu12/math-research-public/blob/265af60fa25bf7df4114882a5da483bd474f228e/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves the older cap, cone and torus branches. [R1639](results/R1639-a-closed-conformal-radius-path-and-the-true-free-waist-of-the-dihedral-sphere.md) constructs a closed star-shaped path with both real endpoints, a noncongruent middle surface and the full marked stroke on R1600. The Cartesian error is exactly $da^2-du^2$. A free convex waist fixes the true fourth meridional derivative. The [whole-sphere calculations](notes/2026-12-10-r1639-global-green-maps-and-the-physical-waist.md) retain the direct and anchored Cartesian trials and both free-waist guards at the first changed phase. The fixed point for the full metric and the all-time target tube remain open.
+
+[R1640](results/R1640-one-marked-conformal-class-for-the-whole-broad-torus-motion.md) changes the spatial centerline and gives a closed embedded motion in **one marked conformal class** with total area fixed, material motion $>.411D_0$ and unmarked separation $>.0186D_0$. [All-time integral and chart checks](notes/2026-12-10-r1640-continuous-energy-level-and-material-harmonic-charts.md) leave the quantitative reach and pointwise scalar open. The unchanged ramp law with only this center correction cannot preserve the full metric.
