@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime**（已证明）：[完整证明](results/R2119-every-binary-cusp-and-gaussian-lift-and-complementary-root-numbers-at-a-ramified-original-prime.md)。二标符号扭中，真极点激活每个奇部非平凡的主系列惯性提升。实际 K 在 q≥5 歧时，高斯分支激活每个指定剩余诱导对的全部相容提升，含整 J。两接触并存、p≡3 mod 4 且原二标号在 p 分歧时，根号互补，含 p+1 为二幂。
+
+按嵌入区分实际剩余表示，未假定每个局部类型的全体新形式都有相同的投影。高斯分支来自原 K 的真实分歧。
+
 **R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine**（已证明）：[完整证明](results/R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine.md)。高斯域且 U=1，原二标三次扩张在 2 分歧当且仅当 v₂J=9。此前用类数的有效上界只在虚二标符号且 v₂J=9 时需要，其余输入均有有效三循环 r≪√D。
 
 直接用 R2097 的三个赋值与二根交比给等价，剩下的虚二标九阶仍可有大判别式。
