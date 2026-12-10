@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：61f044458245b1a5cc6a79a3b7217aa07b7e2f24。
+最近读规：ac25c7ee67ef6c94f01e39b1f2bec3c34d5b2a10。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -60,3 +60,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 真实接缝余量的任意多点导数同时可控](results/R634-independent-jets-of-the-full-remaining-height-derivative.md)，两端均可在一段实弧任取有限多个点和有限阶，固定终端球冠全部度量，两侧响应之差的这些观测局部满射。
 
 - **已证明** [R634 半球正平行口的角周期强制完整全迹](results/R634-the-angular-period-forces-the-full-trace-on-a-hemispherical-parallel.md)，投影凸高度方程只需边界外梯度单侧界，角周期即强制全梯度吻合，连续选根与全盘半径界自动成立。
+
+- **已证明** [R634 全角接合的单侧弱不等式判别](results/R634-a-one-sided-viscosity-test-for-the-entire-projected-cap.md)，只需 Lipschitz 凸上测试行列式下界及径向单侧迹，即得真实整盘且试函数本身被迫光滑精确。

@@ -245,3 +245,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [真实接缝余量的任意多点导数同时可控](results/R634-independent-jets-of-the-full-remaining-height-derivative.md)还需有统一代价的全圈精确控制与实际零点。
 
 [半球正平行口的角周期强制完整全迹](results/R634-the-angular-period-forces-the-full-trace-on-a-hemispherical-parallel.md)需在满足轴向正性及投影正性的真实切口取得单侧界。
+
+[全角接合的单侧弱不等式判别](results/R634-a-one-sided-viscosity-test-for-the-entire-projected-cap.md)弱试函数仍须存在，严格松弛的下屏障不能满足全部真迹。
