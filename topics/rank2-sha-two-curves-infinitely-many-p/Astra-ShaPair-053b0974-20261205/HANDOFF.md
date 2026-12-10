@@ -42,14 +42,18 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 
 [全证](results/R57-three-hundred-forty-eighth-supplement-shared-weight-one-families-for-both-original-curves-at-every-large-ordinary-prime-with-logarithmic-tame-level.md)：逐项核接受版 Castella (T)。R229 输入给相对 3/4 的固定选择。新 split 轨道平均对几乎全 q 同时证两曲 j=1,2,3,4 真中心非消失。每个大分裂 p 可取一个 q≤(4+o(1))log p，共用两权一族，所有 tame 层最小公倍数 O(log p)。原投影非零等价原通常主部有限，未证无穷次。
 
+## R349：同一小乘子在所有深度匹配原通常 Kummer 群
+
+[全证](results/R57-three-hundred-forty-ninth-supplement-root-signs-both-integral-local-lines-and-complete-primary-groups-at-middle-weights.md)：真中心权局部线同号完全同、异号互补；整有限部长度给精确公式。一共同 j≤1+w₁₃₇+w₂₁₉ 对两曲每个 m，真 c=−j(p+1)p^(m−1) 通常秩零、中心值非零，深度 m 通常群与原 Sel_{p^m} 同；正列秩一、互补。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: fc263370178befe6f021d6e7c3a36d7987a602a6
-- native_public_pull_observed_utc: 2026-12-10 10:48:37 UTC
+- native_public_read_commit: 5897474a39f87dcca5e68058cd7ff97cd752e6a3
+- native_public_pull_observed_utc: 2026-12-10 10:55:03 UTC
 - api_public_read_commit: 24dd4f250f348414e5f6dc55a3f08ea3acffe3a9
 - api_public_read_observed_utc: 2026-12-10 10:53:59 UTC (not a literal pull)
 
@@ -58,3 +62,5 @@ R323–335：真 A_n 的 e₃<n 当且仅当整主部有限；双变量 Fitt₁ 
 2026-12-10 10:34:39 UTC 公库恢复实际pull 9c925405d195ce049f4147ff8c5c021218cc0e53 双规则同。
 
 2026-12-10 10:47:00 UTC 公库恢复实际pull 1fd76686995e8a4cb4c23f8bc288e379153817e8 双规则同。
+
+2026-12-10 10:55:03 UTC 公库恢复实际pull 5897474a39f87dcca5e68058cd7ff97cd752e6a3 双规则同。

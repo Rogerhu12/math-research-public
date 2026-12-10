@@ -164,3 +164,5 @@
 - R346 proof 2dd66c9a54aa4682138624561e13c1ea53c52c30, main 2dd66c9a54aa4682138624561e13c1ea53c52c30 (remote proof exact).
 
 - R347 proof 203f31a6895ee9b5fb158a341d1c9a66cbdd1d0f, main 678f19098dd5b2362440afd1bd11816fc1bd6135 (remote proof exact).
+
+- R348 proof da1cccaf482357b77ac953b246ae3ab32e9bf346, main da1cccaf482357b77ac953b246ae3ab32e9bf346 (remote proof exact).

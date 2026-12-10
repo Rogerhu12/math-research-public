@@ -73,3 +73,6 @@ The two-slot lines retain the faithful factor; a three-slot comparison requires 
 
 ### R348: 每个大分裂素数的共用权一族，tame 层级仅对数大
 Nonzero auxiliary central values and nontorsion big classes leave both specified ground projections possibly zero. [R348](results/R57-three-hundred-forty-eighth-supplement-shared-weight-one-families-for-both-original-curves-at-every-large-ordinary-prime-with-logarithmic-tame-level.md).
+
+### R349: 同一小乘子在所有深度匹配原通常 Kummer 群
+The rank-zero groups matching the original p^m layers are finite but may grow with m. An independent integral upper bound is required. [R349](results/R57-three-hundred-forty-ninth-supplement-root-signs-both-integral-local-lines-and-complete-primary-groups-at-middle-weights.md).
