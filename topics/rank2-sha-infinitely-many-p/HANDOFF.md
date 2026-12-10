@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cc552b4a80b9d97dc64c7b345398d3f1a562987f
+最近读过的提交：8b5a733d4e53fa4e83ec091860a9820a58ed2a21
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1809：The even and odd slopes of the two-step inert Frobenius on the full squared Hermite series
-
-惯性处两步 Frobenius 在各角有精确单位返回，非平凡角斜率均奇，唯一偶斜率是原平凡角阶数的两倍。[完整证明](results/R1809-the-even-and-odd-slopes-of-the-two-step-inert-frobenius-on-the-full-squared-hermite-series.md)。
-
 ### R1810：The study-prime Frobenius and two trace tests in the marked ray residue field
 
 正下对数密度的研究素数在许多原单侧射线域中有满剩余次数。原迹生成未分歧整环，共轭剩余张成维数大于 5p/8，两个指定 Artin–Schreier 幂迹读出原二、三阶矩。[完整证明](results/R1810-the-study-prime-frobenius-and-two-trace-tests-in-the-marked-ray-residue-field.md)。
@@ -44,3 +40,7 @@
 ### R1813：Primitive slopes at many one-sided primes for one study prime
 
 同一研究素数下任意多至幂次个单侧导子的完整乘积，在超过八分之五的本原斜率上得到同一有界阶且可指定非平凡 Frobenius 值。两个原值的相对迹另有精确秩。[完整证明](results/R1813-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md)。
+
+### R1814：Integral Hecke–Witt coefficients of the original squared Hermite sequence and an entire error
+
+对原平方 Hermite 序列施以固定 CM 特征的 Möbius 反演，除以指标后所有好素位皆整，其指数型母函数与原首次积分只差一个整函数。[完整证明](results/R1814-integral-hecke-witt-coefficients-of-the-original-squared-hermite-sequence-and-an-entire-error.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1814（Integral Hecke–Witt coefficients of the original squared Hermite sequence and an entire error）**。对原平方 Hermite 序列施以固定 CM 特征的 Möbius 反演，除以指标后所有好素位皆整，其指数型母函数与原首次积分只差一个整函数。[完整证明](results/R1814-integral-hecke-witt-coefficients-of-the-original-squared-hermite-sequence-and-an-entire-error.md)。
+
 - **R1813（Primitive slopes at many one-sided primes for one study prime）**。同一研究素数下任意多至幂次个单侧导子的完整乘积，在超过八分之五的本原斜率上得到同一有界阶且可指定非平凡 Frobenius 值。两个原值的相对迹另有精确秩。[完整证明](results/R1813-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md)。
 
 - **R1812（A single rational heat germ with disjoint native and nonnative inert Frobenius spectra）**。同一个有理热核的平凡角及其余角在惯性处有互不相交的有号 Frobenius 谱。两个固定次数的因子在全角去除背景，临界分母仅检测原通常主部。[完整证明](results/R1812-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md)。
