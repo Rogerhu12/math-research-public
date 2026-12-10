@@ -1,0 +1,16 @@
+{
+  "name": "recover-H020-verified-K16-native-configuration-after-the-K12-original",
+  "script": "recover_H020_staged_reference_on_the_native_K12_dispatch_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/recover_H020_staged_reference_on_the_native_K12_dispatch_4f20805d.json",
+    "--plan-sha256",
+    "9e9fcc97dfa75df059fee48a569201904dd7fc9a70639ba6686d6cedb99ea943",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

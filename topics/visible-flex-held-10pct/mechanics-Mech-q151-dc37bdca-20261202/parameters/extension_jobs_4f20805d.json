@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 685,
+  "batch": 686,
   "jobs": [
     {
-      "name": "recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks",
-      "script": "recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.py",
+      "name": "recover-H020-verified-K16-native-configuration-after-the-K12-original",
+      "script": "recover_H020_staged_reference_on_the_native_K12_dispatch_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.json",
+        "{task}/parameters/recover_H020_staged_reference_on_the_native_K12_dispatch_4f20805d.json",
         "--plan-sha256",
-        "d6c9967a68a7295dca79b8502519a70d28eec9ab9698d1fb8dcf487b3ab9411f",
+        "9e9fcc97dfa75df059fee48a569201904dd7fc9a70639ba6686d6cedb99ea943",
         "--cache",
         "{cache}",
         "--grid-dir",
