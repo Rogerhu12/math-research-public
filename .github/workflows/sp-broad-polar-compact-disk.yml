@@ -48,8 +48,8 @@ jobs:
           test "$(wc -c <r1576_inner_height_buffer.py)" = 11559
           test "$(git hash-object r1576_inner_height_buffer.py)" = 92dc5bfa6d3a7a24ef891acf21714600858bfaa4
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/r1576_two_sided_polar_phase.py" > r1576_two_sided_polar_phase.py
-          test "$(wc -c <r1576_two_sided_polar_phase.py)" = 4042
-          test "$(git hash-object r1576_two_sided_polar_phase.py)" = ca7576b1126ec6e25d8fc189fa131d130326f303
+          test "$(wc -c <r1576_two_sided_polar_phase.py)" = 4045
+          test "$(git hash-object r1576_two_sided_polar_phase.py)" = abd9209b4f885c373d948c733adb9ec32526b2d7
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           python -m py_compile r1576_inner_height_buffer.py
       - name: Complete 36 unwrapped two-sided shooting, genuine frozen-height and position budgets
