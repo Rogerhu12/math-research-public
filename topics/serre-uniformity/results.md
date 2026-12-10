@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-sparse-nonrational-traces-across-all-attained-levels-of-a-class-number-one-normalizer-field**（已证明）：[完整证明](results/R2119-sparse-nonrational-traces-across-all-attained-levels-of-a-class-number-one-normalizer-field.md)。类数一域全部实达层合积 P 的同时迹稀疏界。相应差角色均非主时，高斯及其余非 Eisenstein 域 U≫P^{4exp(2/3)−ε}，Eisenstein 及其余非高斯域 V≫P^{4√e−ε}。高斯 U>1 和 Eisenstein V>1 自动激活。
+
 - **R2119-binary-descent-at-a-single-true-pole-and-the-parity-of-the-split-shifted-contacts**（已证明）：[完整证明](results/R2119-binary-descent-at-a-single-true-pole-and-the-parity-of-the-split-shifted-contacts.md)。p≡5 mod 8 的带号 4p 系统，真极 r₀≡7 mod 8，正判别式 d=r₀R，R 是奇数个满足文中条件的正接触。若辅助域分裂数 s 满足 (−1)^s=(r₀/p)₄，则同源提升失败迫实际因子秩零，排除原点。
 
 - **R2119-simultaneous-period-separation-for-varying-cm-newforms-on-an-arbitrary-integral-cycle**（已证明）：[完整证明](results/R2119-simultaneous-period-separation-for-varying-cm-newforms-on-an-arbitrary-integral-cycle.md)。任意变化虚二次域 k 诱导的二重、平凡中心 CM 新形式，在同一整周链上的全部系数嵌入周期要么全零，要么最大值 ≥exp(−C(log(2N)+√D log²(2D)/h(k)))。常数不依赖链长度、系数域次数及导子。
