@@ -1,0 +1,8 @@
+{
+  "source_commit": "44a0dca02e29ee44437078fb6c204c0dd5685a40",
+  "retained_current_manifest": "results/runs/48538204851/extension-1-measure-H020-K12-through-K36-independent-admissible-chart/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1681,
+  "tracked_directory_before_bytes": 199521521,
+  "registry_sha256": "899729c0fdb6f92431f49d19bcfc044f6dc41558640997eb12fb15519f3ab0bc"
+}
