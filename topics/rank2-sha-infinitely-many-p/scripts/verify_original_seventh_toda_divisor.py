@@ -144,6 +144,33 @@ def orbit_records(target):
     return sorted(output, key=lambda row: (row["degree"], row["origin_count"]))
 
 
+def permutation_certificates(target):
+    """Record one long prime cycle and one isolated transposition, if present."""
+    polynomial = primitive(fmpz_poly([int(target[3 * j]) for j in range(106)]))
+    from math import isqrt
+
+    def is_prime(value):
+        return value >= 2 and all(value % d for d in range(2, isqrt(value) + 1))
+
+    output = {}
+    for prime in range(11, 1182):
+        if not is_prime(prime):
+            continue
+        reduced = nmod_poly([int(c) % prime for c in polynomial], prime)
+        if reduced.degree() != 105 or reduced.gcd(reduced.derivative()).degree() > 0:
+            continue
+        factors = reduced.factor()[1]
+        degrees = sorted(factor.degree() for factor, _ in factors)
+        row = {"prime": prime, "degrees": degrees}
+        if "long_prime" not in output and any(53 <= d < 104 and is_prime(d) for d in degrees):
+            output["long_prime"] = row
+        if "single_two" not in output and [d for d in degrees if d % 2 == 0] == [2]:
+            output["single_two"] = row
+        if len(output) == 2:
+            break
+    return output
+
+
 def main():
     target = toda_seventh()
     primitive_target = primitive(target)
@@ -159,6 +186,7 @@ def main():
     records = {
         "target": origin_data(target),
         "rational_orbits": orbit_records(target),
+        "permutation_certificates": permutation_certificates(target),
         "multiplicity_one": origin_data(simple),
         "multiplicity_one_without_49_torsion": origin_data(simple_without_torsion49),
     }
