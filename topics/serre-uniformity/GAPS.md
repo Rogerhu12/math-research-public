@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels**（已证明）：[完整证明](results/R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels.md)。任一原非 CM E、任意奇 n 和任意 m，存在无穷多真好素 q 满足整数迹零、−q 模 m 为单位平方，且 Frobenius 在真实模 n 像内共轭于 t·复共轭，tI 本身属于该像。全部原异常层可同时取；无最小 q 上界。
+
 **R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product**（已证明）：[完整证明](results/R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product.md)。所有同一实际 K、h(K)>1 的增强层乘积 P 满足有效 h(K)P≪_ε D^{1+ε}。因此 P≪_ε D^{1/2+ε}；整 j 或全部极阶含实际层积平方时，实际层积 ≪_ε D^{1/4+ε}，后二者用 Siegel 不保证有效。
 
 **R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
