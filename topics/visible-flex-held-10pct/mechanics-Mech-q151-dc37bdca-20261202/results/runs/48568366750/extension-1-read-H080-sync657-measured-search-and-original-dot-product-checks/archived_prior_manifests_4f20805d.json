@@ -1,0 +1,8 @@
+{
+  "source_commit": "4b614e3b88d06b7fde3fcee9acc3b02658bfcb20",
+  "retained_current_manifest": "results/runs/48568366750/extension-1-read-H080-sync657-measured-search-and-original-dot-product-checks/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3811,
+  "tracked_directory_before_bytes": 199528383,
+  "registry_sha256": "0dc33e412f9d0d863532c81a861a394a0ad3ecba0d42ff75b3654d18e4e18691"
+}
