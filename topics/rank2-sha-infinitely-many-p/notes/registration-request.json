@@ -3,32 +3,26 @@
   "supplements": [
     {
       "number": 1623,
-      "source": "notes/2026-12-10-one-integral-correction-restoring-the-original-study-window-at-every-marked-prime-in-an-interval.md",
+      "source": "notes/2026-12-10-the-sharp-degree-cost-for-reducing-the-common-denominator-of-the-marked-horizontal-window.md",
       "result": "results/R1623-class-polynomials-removing-first-horizontal-poles.md",
-      "title": "Integral correction over an entire study window",
-      "summary": "由类多项式自身构造共同整修正，在研究区间内逐位保留三条原读数。"
-    },
-    {
-      "number": 1623,
-      "source": "notes/2026-12-10-exponential-coefficient-windows-with-the-original-horizontal-study-residues.md",
-      "result": "results/R1623-class-polynomials-removing-first-horizontal-poles.md",
-      "title": "Exponential windows preserving the actual horizontal residues",
-      "summary": "真实几何周期的有限逆给三核同一指数高度窗，并保持指定原系数的模p值。"
+      "title": "Sharp cost of the degree of a common horizontal multiplier",
+      "summary": "在给定次数d和指数高度下，原核共同分母最小对数的主项为cN log(N/d)，上下界同时成立。"
     },
     {
       "number": 1624,
-      "source": "notes/2026-12-10-an-exact-inert-valuation-for-a-nonzero-principal-hankel-minor-of-the-original-theta-derivatives.md",
+      "source": "notes/2026-12-10-an-explicit-nonzero-stride-minor-with-all-exterior-denominators-controlled-under-the-finite-prime-hypothesis.md",
       "result": "results/R1624-integral-toda-sections-and-inert-frobenius-return.md",
-      "title": "The original principal Hankel minor at inert square size",
-      "summary": "一个逐惯性素数指定的原中央Hankel子式非零、赋值恰为q；明确五个平移块额外Smith亏的条件。"
-    },
-    {
-      "number": 1622,
-      "source": "notes/2026-12-10-the-cartan-residue-factors-through-the-primitive-cm-quotients-of-auxiliary-conductor.md",
-      "result": "results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md",
-      "title": "The actual Cartan row through every order-p CM new quotient",
-      "summary": "Cartan行在每个精确p阶复乘新商上均有满射分解，指定CM除子剩余等价于实际次数p²同源的Kummer类。"
+      "title": "A nonzero stride minor with all exterior denominators controlled",
+      "summary": "有限良素数假设下同一指定主子式非零且外分母可控，尚欠无穷位高度与局部秩亏的严格比较。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1625,
+      "source": "notes/2026-12-10-the-full-local-hecke-order-and-the-exact-selmer-defect-of-the-auxiliary-cm-quotient.md",
+      "result": "results/R1625-the-integral-hecke-order-and-residual-defect-of-the-auxiliary-cm-quotient.md",
+      "title": "The integral Hecke order and residual defect of the auxiliary CM quotient",
+      "summary": "真正Cartan同源在局部恰为一致化元。秩一新商的λ挠Sha维数等于原p挠维数加零或二，差值由原Selmer群在辅助素数的像决定。"
+    }
+  ]
 }
