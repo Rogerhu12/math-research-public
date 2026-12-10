@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1600（The integral orders at all inert companion places）**。充分大p≡−1模360时所有伴随系数位的群长和至多为(1/4+o(1))φ(p+1)，指定位置仍可能超出二。[完整证明](results/R1600-the-integral-orders-at-all-inert-companion-places.md)。
+
 - **R1599（The fourth derivative at every nontrivial angle）**。含原曲线的真正张量在每一非平角复阶四，四因子p进阶为原曲线阶加二。[完整证明](results/R1599-the-fourth-derivative-at-every-nontrivial-angle.md)。
 
 - **R1598（The whole usual Sha from the odd positions of bare class groups）**。p>37时原普通类群标量商的第三、五等奇数位各取两份，精确恢复原Sha[p^b]。有某层第三指数小于b，当且仅当整个通常主部有限。[完整证明](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)。
