@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import eigh
 import r940_continue_the_returned_joint_energy_field_with_all_persisted_contacts_and_a_true_geometry_repair_phase as prior
-import r940_define_a_fixed_C2_rotational_initial_sphere_and_certify_its_entire_normal_tube as initial
+import r940_protect_the_exact_hard_metric_and_join_its_true_two_jet_to_the_saved_fixed_initial_cap as initial
 import r940_continue_the_actual_repaired_cap_with_both_complete_geometry_lattices_in_every_trial as paired
 parent=prior.parent
 material=prior.material
@@ -34,9 +34,11 @@ def restore_fixed_reference(root,cfg):
         raise ArithmeticError("the new fixed initial geometry has no complete passed certificate")
     a=np.load(path,allow_pickle=False)
     if not np.array_equal(a["waist_height_rational"],[1,40]):raise ArithmeticError("the initial cylinder changed")
-    s=a["meridian_s"]
-    _,polynomials,pole=initial.pieces(s,a["radius_two_jets"],a["height_first_two_jets"],a["twist_first_two_jets"])
-    ref=initial.FixedReference(s,polynomials)
+    if not bool(a["first_node_from_exact_analytic_hard_end"]):
+        raise ArithmeticError("the protected original hard metric is missing")
+    ref,_,hard,pole=initial.build_reference(a)
+    if "hard_sector" not in report["geometry"]:
+        raise ArithmeticError("the complete certificate omits the exact protected hard sector")
     return ref,dict(member=digest,certificate_sha256=cfg["fixed_reference_report_sha"],
         initial_continuous_geometry=report["geometry"]["whole_meridian_bounds"],
         defining_source=cfg["fixed_reference_defining_source"],pole=pole,
