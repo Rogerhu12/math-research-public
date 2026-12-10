@@ -1,0 +1,21 @@
+{
+  "repair_state": "restored-actual-three-step/K48-N260-q0p076-final.npz",
+  "repair_state_sha256": "394f3babddf91f44f5352eaa8480bab0148110422ed2c81614af3d0e375f146a",
+  "retained_good_baseline": "0a95a0a7600f022ace6dba1887404544cc31a1c525ee5c92c75858b8f888099d",
+  "radial_gauss_order": 4,
+  "held_count": 841,
+  "independent_count": 1327,
+  "new_steps": 4,
+  "qr_tolerance": 1e-12,
+  "halvings": 10,
+  "maximum_regularized_proposals": 4,
+  "initial_damping": 0.003,
+  "maximum_profile_step": 0.03,
+  "maximum_beta_step": 0.008,
+  "held_peak_floor": 0.0001,
+  "all_mode_tolerance": 1e-9,
+  "connection_tolerance": 1e-8,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "maximum_physical_gauss_defect": 0.003,
+  "scope": "Continue only the literal failed three-step K48 endpoint. All97 modes and both nonlinear banks remain. A normalized-coordinate ridge changes the step calculation, never the defining residual. Keep the actual final internally accepted field even if the Cartesian gate fails; the original0a95 good baseline stays separate."
+}
