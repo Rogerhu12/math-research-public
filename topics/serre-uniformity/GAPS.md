@@ -64,9 +64,13 @@
 
 **普通 mirror 重数与精确 class-lift 读数。** [普通 mirror 定理](results/R2119-ordinary-mirror-class-ranks-giving-a-nonzero-virtual-type-value.md)给原 $F$ 与 $L=\mathbf Q(E[p])$ 的重数 $r,r'$ 满足 $\operatorname{mult}_W\operatorname{loc}_pV=1+r-r'$；$r>r'$ 已保证一个真实理想类生成元读数非零，孤立自身首层强 $r=r'$。读数现可由同一标记的有限 jet 系数逐 p 位相加计算。仍未证明所有原对象都落在不等秩或非零总读数情形；等秩零读数不是已排情形。
 
+**非二次原首层的普通调节子必要条件已可直接使用。** [所有深度的不等式](results/R2119-bounds-at-every-nonquadratic-own-prime-depth-from-two-ordinary-unit-logarithms.md)使原整J的三/六型必须1≤ν≤b_F，四型必须2≤2ν≤b_F⁽⁴⁾，两统计均为指定同一普通单位线的非零对数比/代数切线差。无需假设更高已达层。任意分母在超出相应统计时由全部真实极的唯一对数和确定至多一个J；这些是实际F依赖消费者，尚无全部变化F统计的统一限制。
+
 **全局统一增长的等价缺口。** 在全奇异模数域H上令T(d)统计所有非CM有理源的任意几何同源目标、相对次数≤d的挠点最大基数；已证T(d)≪εd^{2+ε}，且上增长指数只能为1/2或2。完成G1足且必须把该指数严格压到2以下；目前没有这个改进。此处d是相对无限域H的次数，有限绝对数域上的挠点定理不能直接替换。 有限绝对次数现已证明全有理几何同源类基数≪εd^{1+ε}、非CM增长指数为1/2或1；其原good惯性费用在H中已部分被吸收，不能据此写成H上次二次。 有限绝对度的单点阶已加强至d^{2/3+ε}，其最优上指数二择为1/2或2/3；排除后者仍等价于原G1，平方自由阶的1/2界在两种情形下都成立。 H相对次数的近二次量现已迫集中于目标实际µ_mR，非阿贝尔剩余degree有D^δ即节省δ；固定根单位素支撑已有无条件√D界。尚未排的H(µ_p)允许随孤立原p增长，故这些节省仍非全量词次二次。
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
+
+**R2119-bounds-at-every-nonquadratic-own-prime-depth-from-two-ordinary-unit-logarithms**（已证明）：[完整证明](results/R2119-bounds-at-every-nonquadratic-own-prime-depth-from-two-ordinary-unit-logarithms.md)。固定同一实际 F 和非二次 own-p 表项，在整个原 ν≥1 而不等待未知深盘：三/六型普通单位比的 b_F=v(A_+/A_-)−θ+2/(p+1) 必为整数且 ν≤b_F；四型显式代数切线 λ₀ 下 b_F⁽⁴⁾=v(λ_F−λ₀)+2/(p+1) 必为整数且 2ν≤b_F⁽⁴⁾。因此 b_F≤0 或 b_F⁽⁴⁾<2 分别排全部原整 J，包括孤立ν=1。全真分母也有直接消费者：ν>b_F 或 2ν>b_F⁽⁴⁾时，同一全极和的 Z/Z′(0) 已在明示整盘双射等距，固定全分母与Tate标记至多一J。三型可计算有限整数 L_p≥0 在3(ν−1+θ)>L_p时进一步给精确 ν=b_F−L_p 和唯一J。
 
 **R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator**（已证明）：[完整证明](results/R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator.md)。原 p 的三/六型有限局部表中，两 faithful 权邻居对数的精确消失阶分别为1、2；四型两者都恰为1。证明用带原 p 标记的 CM 格形变、Kronecker 极限公式和显式 Hecke 角特征；Euler 乘积正性直接给所有单位允许阶的系数非零。故三/六型 R=Y_+/Y_- 的首项是非零 R₁T，普通单位调节子深盘中的 m 恰为1、R₀=0，达到该 p 依赖盘的原整 J 至多一个，且 t=v(A_+/A_-)−v(R₁)。
 

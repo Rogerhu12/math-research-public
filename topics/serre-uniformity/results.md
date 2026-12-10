@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-bounds-at-every-nonquadratic-own-prime-depth-from-two-ordinary-unit-logarithms**（已证明）：[完整证明](results/R2119-bounds-at-every-nonquadratic-own-prime-depth-from-two-ordinary-unit-logarithms.md)。固定同一实际 F 和非二次 own-p 表项，在整个原 ν≥1 而不等待未知深盘：三/六型普通单位比的 b_F=v(A_+/A_-)−θ+2/(p+1) 必为整数且 ν≤b_F；四型显式代数切线 λ₀ 下 b_F⁽⁴⁾=v(λ_F−λ₀)+2/(p+1) 必为整数且 2ν≤b_F⁽⁴⁾。因此 b_F≤0 或 b_F⁽⁴⁾<2 分别排全部原整 J，包括孤立ν=1。全真分母也有直接消费者：ν>b_F 或 2ν>b_F⁽⁴⁾时，同一全极和的 Z/Z′(0) 已在明示整盘双射等距，固定全分母与Tate标记至多一J。三型可计算有限整数 L_p≥0 在3(ν−1+θ)>L_p时进一步给精确 ν=b_F−L_p 和唯一J。
+
 - **R2119-the-least-dimension-of-a-geometric-power-carrying-rational-torsion-at-the-original-prime**（已证明）：[完整证明](results/R2119-the-least-dimension-of-a-geometric-power-carrying-rational-torsion-at-the-original-prime.md)。对同一原 full-N_ns 椭圆曲线 E，任意 A/Q 几何同源 E^n 且含有理 p 点的最小维数恰 φ(p²−1)，包括 p 整除同源次数的全部格。下界由 Hom(E,A) 的有限整 Galois 作用、逐元特征多项式及 cyclotomic 度数；显式 Z[ζ_{p²−1}] 正规化子下降构造达到界，并在实际 p 挠上嵌入 E[p] 的对偶给真有理点。对L给 n≥φ(|ρ(G_L)∩C|)、(p²−1)/|ρ(G_L)∩C|≤[L:Q]。原所有范数−1斜率的Res图曲面整轨道维数≤4(p+1)，故大p连整积及其Q子商也无有理p挠。
 
 - **R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator**（已证明）：[完整证明](results/R2119-the-two-exact-cm-vanishing-orders-for-the-cubic-own-prime-regulator.md)。原 p 的三/六型有限局部表中，两 faithful 权邻居对数的精确消失阶分别为1、2；四型两者都恰为1。证明用带原 p 标记的 CM 格形变、Kronecker 极限公式和显式 Hecke 角特征；Euler 乘积正性直接给所有单位允许阶的系数非零。故三/六型 R=Y_+/Y_- 的首项是非零 R₁T，普通单位调节子深盘中的 m 恰为1、R₀=0，达到该 p 依赖盘的原整 J 至多一个，且 t=v(A_+/A_-)−v(R₁)。
