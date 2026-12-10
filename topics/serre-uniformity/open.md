@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level**（已证明）：[完整证明](results/R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level.md)。每个充分大、满Cartan的三/六次或四次惯性原层p，K单位±1且有奇d|D、d≠t，Da₀≤p^(1/2−ε)时，指定一正密度split类，排除匹配导子a=a₀乘该类任意有限个不同新素的全部原有理点。固定p素因子个数亦无界；四次可同一证明任意混入指定inert类。p≡−1(mod60)的split类可独立于a₀。以真实标记格单位子式、共同残余块、同尖反演、整算子和双反射消挠完成，未删除p-only候选点；任意其他导子仍未全排。
+
 此前完整页面保存在[2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md](notes/2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md)；未付量词均保留。
 
 **R2119-positive-shifted-contact-at-every-original-quartic-own-prime**（已证明）：[完整证明](results/R2119-positive-shifted-contact-at-every-original-quartic-own-prime.md)。任一原异常p>37若v_p(j−1728)为奇数，则V_ext/√Disc(K)>p^(1−ε)，V_ext只含q≥5、q≠p的正奇1728接触。真实匹配四次导子满足Disc(K)c≈V_ext；非整支用单匹配界，非高斯整支用旧二分点判别式界。新高斯整支在原复尖选同一物理角色，以带权下降Gram的多Hecke系统、整有理分量压缩、两枚反射Frobenius及原高度下界完成排除。任意极、三次支与所有K均容许；V_ext仍可能增大。
@@ -71,6 +73,8 @@
 **R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth**（已证明）：[完整证明](results/R2119-a-virtual-unit-test-for-one-further-literal-own-prime-depth.md)。在真实投影域F，V_S取所有finite价为p倍且每S位为local p次幂的virtual units。own-p单位idele映射的核精确loc_pV_S；实际弱τ切线的独立局部行ℓ由每p至多12条明确参考曲线的p²扭点给出，非零且只差scalar。新τ-ray比strict商多一个W当且仅当ℓ杀全部V_S。若一个原virtual unit读数非零，真实Φ即p-split，迫v_pJ≥3(h+1)或v_p(J−1728)≥2(h+1)。证明不假定总有这样的unit，变化普通类群/单位仍未控。
 
 ## 正在处理的原余支
+
+**固定判别式六次类仍欠的四个 CM 目标。** 仅凭二、三分点域有限性不能完成排除。在固定二分点剩余比较中，−11在3分裂，爱森斯坦比较曲线有有理三同源；但−19、−43、−67、−163在3均惰，故三挠四循环的平方迹可能与比较曲线一致。需控制这四个固定CM目标上、同一原曲线的全部实际P比较及其匹配二、三挠模；未证固定判别式六次类的全界，更不能视为绝对一致性。
 
 **2026-12-09-direct-j-hypergeometric-replacements-and-the-original-dihedral-line**（已证明）：[完整证明](notes/2026-12-09-direct-j-hypergeometric-replacements-and-the-original-dihedral-line.md)。直接原t=1728/J的normalized hypergeometric替代已完整定界：lower全1、不可约且M∞³/M1²皆scalar时，Levelt循环矩阵minpoly迫rank≤3；rank3唯一α={1/6,1/2,5/6}，整套ODE为原椭圆系统Sym²的quadratic twist。原nonsplit-normalizer E[p]的Sym²有实际det·ε_K一维线，任何arith character twist/稳定格约化皆不能给绝对不可约rank3。Jaswal(1/9,4/9,7/9)在1为order3反射，直接J替换不能消一般even1728接触。只登记有完整证明的路线范围，不用新预印本主定理，不新增原p排除；变参数/新增奇点/额外分歧路线仍可研究。 新附段去掉hypergeometric假设：任三点几何不可约H¹对象若0/1728处三次/二次monodromy为scalar、cusp单scalar semisimple且N²0，则三个centralizer下界之和≥4n²/3，而自足Scott/End线代≤n²+2，迫n≤2；rank2的projective triple直接矩阵唯一，几何上只是原universal E乘finite scalar character。有限性仅几何且用quasi-unipotence，算术常数角色/重数不偷除；多cusp特征值、额外branch、改base和高weight仍保留。不新增原p排除。 又付同原源曲线的椭圆替代边界：单极点genus1源上good off O迫度6、passport(3²,2³,6)，唯一j=x³/Δ，仍保三种非恒定étale二扭；变化二分域的P¹上三个Galois传递尖点，good off三点迫度6、passport(3²,2³,2³)，唯一Legendre j。真实r_i(s)=θ_i−sθ_i²族经q(s)=∏(1+sθ_i)二扭在∞好，两good-off-three族仅差常数二扭；在同一原点专门化皆保原E[p]射影像。额外坏点、多尖点cover、高维/高weight等不在此边界。
 

@@ -15,3 +15,15 @@
 本次实际同步：run48414366706/job148982356214 actual git pull --rebase：公2026-12-10T07:37:27Z已读cd40de31e91f82b5d22ec6f3ed6fd5b21fa856f7，私2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：arbitrarily_many_conductor_primes_excluded_at_every_full_inertia_level
+
+**R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level**（已证明）：[完整证明](results/R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level.md)。每个充分大、满Cartan的三/六次或四次惯性原层p，K单位±1且有奇d|D、d≠t，Da₀≤p^(1/2−ε)时，指定一正密度split类，排除匹配导子a=a₀乘该类任意有限个不同新素的全部原有理点。固定p素因子个数亦无界；四次可同一证明任意混入指定inert类。p≡−1(mod60)的split类可独立于a₀。以真实标记格单位子式、共同残余块、同尖反演、整算子和双反射消挠完成，未删除p-only候选点；任意其他导子仍未全排。
+
+全文核对Gross源和真下行的唯一标记，未在特征t除p+1；d处反射与p处交换子在同一有限域实现。小权在粗格以独立坐标行赋权取共同g，非半单块只要求唯一谱差可逆；GHS原刊、Mazur II.14及Tate/Dieulefait–Pacetti残余输入已核。真实分支的正算子压缩、两反射素及整高度共同排点。终端中断后07:45恢复稀疏克隆并实际pull；期间公私实际读取记录在上次HANDOFF。另：固定Δ六次类全界候选已撤回，−19,−43,−67,−163在3均惰，不能与−11同用split迹；此前只发布同2P比较，无错误全界入库。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T07:45:41.979886+00:00已读3b5de31545b5ec8f9eea527c7c0c51b0703df74a；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T07:46:38.763270+00:00 完成；已读 origin/main=ca8b15edcc50240ccf9b749601e235e5d6e826e8，根与本课题 README blob 核对无变。
