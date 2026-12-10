@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels**（已证明）：[完整证明](results/R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels.md)。原small-inertia C³分支：模3 Brandt局部单位门保留实际CM packet，对任意有限允许层集合及同一K（vK在各层非零）构造一对共同正密split/inert素集合，任意非空平方自由混合导子积、每个实际primitive cubic η都使真Gross period非零。K=−7给41/47/59/83共同集合，所有此类原非CM点（含整j、任意分母）由R92+R109排除；K=−11另有41的显式F27谱，所有导子真可实现且无素因子数量/大小上限。任固定p的非零实际period经真三色除子映射及degree≤6 torsion界给p-only有效有限原j表，故该导子族充分大成员亦在任固定p排除。层的惯性幺幂正规闭包独立构造共同素类，不声称无限p共同集合或绝对覆盖。
+
 此前完整页面保存在[2026-12-08-open-before-effective_original_heights_and_single_large_primes_in_marked_contacts-f29ea1a1bd0f.md](notes/2026-12-08-open-before-effective_original_heights_and_single_large_primes_in_marked_contacts-f29ea1a1bd0f.md)；未付量词均保留。
 
 **R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support**（已证明）：[完整证明](results/R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support.md)。五个原CM比较d=11,19,43,67,163中，任一个固定有理方向或六个实际标记接触方向，只要其允许素数支撑固定，即给原(X:Z)与j的有效高度界、可枚举有限候选表及全部原极点/极阶界；支撑内赋值、其余接触、分母根平方类及Y任意。以原F(X,Z)=WY^(N/2)作坐标变换，b=W/L³为S单位，BBGMOS范数型定理消去其无界高；Y为单位时改用m=3。各新增接触素在自身系数字段只有一个度一位，故若支撑数ω=o(logN/loglogN)，每组件最大单素q≥N^(1/9−o(1))；三不交轨道支撑同时稀疏给三个不同此量级原素。旧固定支撑N界与rad乘积界不重计；无支撑稀疏假设的全部原量词仍未排除。

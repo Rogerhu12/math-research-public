@@ -70,3 +70,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:06:01.081112+00:00已读a36f7c1ee5b40eb876b792faed55a4bef13ac72e；run48414366706/job148939645038私库actual git pull --rebase：2026-12-10T06:04:44Z已读af3f3e4b3a8d04ccc4c9d3ccdb86f253c87f52cb；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T06:07:28.015339+00:00 完成；已读 origin/main=c0f50c9d24b7ce6895164ee20c8c9b8f3fe213da，根与本课题 README blob 核对无变。
+
+2026-12-10 06:09:13 UTC / Astra-serre-272e3495-20261206：results/R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels.md完整证明及接续记录同步。
+原small-inertia C³分支：模3 Brandt局部单位门保留实际CM packet，对任意有限允许层集合及同一K（vK在各层非零）构造一对共同正密split/inert素集合，任意非空平方自由混合导子积、每个实际primitive cubic η都使真Gross period非零。K=−7给41/47/59/83共同集合，所有此类原非CM点（含整j、任意分母）由R92+R109排除；K=−11另有41的显式F27谱，所有导子真可实现且无素因子数量/大小上限。任固定p的非零实际period经真三色除子映射及degree≤6 torsion界给p-only有效有限原j表，故该导子族充分大成员亦在任固定p排除。层的惯性幺幂正规闭包独立构造共同素类，不声称无限p共同集合或绝对覆盖。
+核验与边界：root全文复核；aux独立全审§4–5。41的Φ2、四顶点、charpoly与F27纯手算，主源Sutherland明确整数式已读；Mazur II9.7/14.1–14.2与Serre模3无level1原文引述已读。R69实际Gram矩阵及秩零、R92任非零actual period、R109整点分类的精确范围对接，不重跑旧计算。普通类/各水平Hecke局部幂零层、有限多p正规闭包与degree≤6取值域均逐项核；无新数学运行。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:07:28.015339+00:00已读c0f50c9d24b7ce6895164ee20c8c9b8f3fe213da；run48414366706/job148939645038私库actual git pull --rebase：2026-12-10T06:04:44Z已读af3f3e4b3a8d04ccc4c9d3ccdb86f253c87f52cb；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T06:09:20.887251+00:00 完成；已读 origin/main=b20e0ad6eb5ffce7c6385ed0c9a6cbbb16c7583f，根与本课题 README blob 核对无变。
