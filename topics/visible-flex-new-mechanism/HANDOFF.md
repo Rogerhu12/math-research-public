@@ -12,6 +12,8 @@
 
 [四组边足：仅第三段独立实肩出现π，邻向跳太大待核](notes/2026-12-10-measure-complementary-angles-at-four-actual-rims-and-flag-underresolved-contact-foot-directions.md)。
 
+[六重实口](notes/2026-12-10-a-real-shoulder-with-six-polar-sheets-ample-center-surplus-and-a-missing-short-mirror.md)：4096真末绕6、离极点值.07205，球心余5.8713，短镜切片差.0620；须加长特征传播并清反绕。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。
