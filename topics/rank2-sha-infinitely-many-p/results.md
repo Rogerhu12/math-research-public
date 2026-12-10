@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1729（A prescribed original class survives in many minimal fields and dies in their common unramified cyclic extension）**。给定原类可在许多最小分裂域中保持非零，再同时消失于共同的无分歧循环扩张。[完整证明](results/R1729-a-prescribed-original-class-survives-in-many-minimal-fields-and-dies-in-their-common-unramified-cyclic-extension.md)。
+
 - **R1728（One fixed tensor of Mordell–Weil points for a ring class Robert orbit and its integral augmentation lattice）**。跨素数固定 Robert 点张量，算出整增广格指数及实际导数至通常限制核的精确商。[完整证明](results/R1728-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md)。
 
 - **R1727（Concentration bounds for the true first child digit in ordinary cylinders）**。普通原测度各野层的子数字有统一集中度上界，首层原对数数字也有幂次节省。[完整证明](results/R1727-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md)。
