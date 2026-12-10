@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=4573b185e46ba7d53a4b8d07a8afae13db949ac0
+          baseline=d6490dc8d19c4dd55624ccb2a710acb042d09780
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -35,8 +35,8 @@ jobs:
           // Four alternating sectors of one physical annulus. A floating point experiment.
           #include <bits/stdc++.h>
           using namespace std;
-          constexpr double pi=3.141592653589793, W=pi/4; double Amax=2.0479336569662214;
-          double par[]={2.5243227863579345,2.5713699566042716,2.6355373825070463,3.269001105655815,4.131050192435909,4.791798512470405,5.856785369853901,6.93916366118488,7.537264094742575,8.545082596029486,9.97885908601406,11.576321860965468,10.61038338670956,10.6,10.6};
+          constexpr double pi=3.141592653589793, W=pi/4; double Amax=2.2568432223725354;
+          double par[]={3.7707072446339414,3.5592795032878199,3.4649405005080696,3.757691485756816,4.4427601509527319,5.1857312309156711,6.1875848203021615,7.0480268757976523,7.5896953387148454,8.4368471099572524,9.9905319112572109,11.590193774575576,13.705139736776642,10.6,10.6};
           struct V{
            double x=0,y=0,z=0;
            V operator+(V b)const{return{x+b.x,y+b.y,z+b.z};}
@@ -199,7 +199,7 @@ jobs:
                double s=1+x*w;
                Curv b{-2*r.b*x/s,r.k*(x*w-1)/s,2*r.nu*w/r.r/s};
                double k=(abs(b.l+b.n)+hypot(b.l+b.n,2*r.k))/2;
-               if(k>3.76)lp+=pow(k-3.76,4); if(!isfinite(k))throw runtime_error("invalid row");
+               if(k>3.76)lp+=pow(k-3.76,4); if(i==M&&j%(U/16)==0)cout<<setprecision(14)<<"rim "<<N<<" "<<j<<" "<<u<<" "<<b.l<<" "<<b.m<<" "<<b.n<<" "<<r.k<<endl;if(!isfinite(k))throw runtime_error("invalid row");
                if(k>maxprincipal){maxprincipal=k;where[0]=u;where[1]=r.v;where[2]=b.l;where[3]=b.m;where[4]=b.n;where[5]=r.p;}
                Frame&F=point(i,j);F=point(i-1,j);double ds=r.v-ring[i-1].v;
                F.step(V{.5*(old[j].m+b.m),-.5*(old[j].l+b.l),0}*ds,{ds,0,0});
@@ -241,12 +241,12 @@ jobs:
               double t=pi/2*j/32;
               for(int s:{-1,1}){
                V n=e*sin(t)+z*(s*cos(t));
-               V p=e*1.001+z*(-.49+s*(.49-.259))+n*.259;
+               V p=e*1.001+z*(-.51+s*(.51-.259))+n*.259;
                shell.push_back({p,n,{},j,s,l});
               }
              }
-             for(int j=1;j<12;j++)shell.push_back({e*1.260+z*(-.259-(.98-.518)*j/12),e,{},j,0,l});
-             for(int j=0;j<24;j++)shell.push_back({e*(1.001*j/24)+z*(-.98),z*(-1),{},j,-2,l});
+             for(int j=1;j<12;j++)shell.push_back({e*1.260+z*(-.259-(1.02-.518)*j/12),e,{},j,0,l});
+             for(int j=0;j<24;j++)shell.push_back({e*(1.001*j/24)+z*(-1.02),z*(-1),{},j,-2,l});
             }
             auto check=[&](string label,vector<Sample>&second,bool flip){
              double best[4]={5,5,5,5};Sample a[4],b[4];double dd[4]={.02,.08,.16,.32};
@@ -264,41 +264,74 @@ jobs:
            }
            void run(){metric();fan();develop();pairs();}
           };
-          using H=array<double,14>;
-          void setup(H p){for(int i=0;i<13;i++)par[i]=p[i];Amax=p[13];}
-          double eval(H p,int n,bool report=false){
-           setup(p);
-           try{
-             Run r(n);r.quiet=!report;r.metric();r.fan();r.develop();auto &pt=r.point(r.M,r.U);
-             double Z=-pt.P.z,err=r.maxprincipal+.75*pow(r.lp/(r.M*r.U),.25)+60*max(0.,.2594-Z)+35*max(0.,r.ring.back().v-.521);
-             if(!isfinite(err)||r.minjac<.05)return 100;
-             return err;
-           }catch(...){return 100;}
+          
+          constexpr double rho=.258;
+          struct S{V P,E,T;};
+          using Input=array<double,11>;
+          S at(Run& r,double u){
+            double t=fmod(u+10*pi,2*pi)/(pi/2);
+            int k=int(t);t-=k;
+            if(t>.5){k=4+(k+1)%4;t=1-t;}
+            t*=2*r.U;
+            int j=min(int(t),r.U-1);t-=j;
+            auto&A=r.point(r.M,j);auto&B=r.point(r.M,j+1);
+            V p=r.act(A.P*(1-t)+B.P*t,k);
+            V e=r.act(A.E*(1-t)+B.E*t,k);
+            V f=r.act(A.T*(1-t)+B.T*t,k)*(k<4?1:-1);
+            return {p*(1/rho),e,f};
+          }
+          double error(double t,double L){
+           return hypot(L-sin(t),1-cos(t));
+          }
+          double test(Run&r,const Input&v,bool show=false){
+           auto P=at(r,v[0]),Q=at(r,v[0]+v[1]),M=at(r,v[0]+v[2]),O=at(r,v[0]+v[1]+v[2]);
+           V p1=P.E*cos(v[3])+P.T*sin(v[3]),p2=Q.E*cos(v[4])+Q.T*sin(v[4]);
+           V m1=M.E*cos(v[3])+M.T*sin(v[3]),m2=O.E*cos(v[4])+O.T*sin(v[4]);
+           double t=v[5],u=v[6];if(min(t,u)<0||max(t,u)>2.4)return -10;
+           double pmin=tan(t/2),qmin=tan(u/2);
+           double l=max(pmin,v[7]),k=max(qmin,v[8]),j=max(pmin,v[9]),h=max(qmin,v[10]);
+           double d=((P.P-Q.P+p1*l-p2*k).norm()+error(t,l)+error(u,k))/2;
+           double b=((M.P-O.P+m1*j-m2*h).norm()-error(t,j)-error(u,h))/2;
+           if(show){
+             cout<<"trial "<<r.N<<" "<<d<<" "<<b<<" "<<b-asin(min(1.,d));
+             for(auto w:v)cout<<" "<<w;cout<<endl;
+           }
+           return b-asin(min(1.,d))-4*max(0.,d-1)-max(0.,.2-t-u)-max(0.,.2-d);
+          }
+          void sweep(Run&r){
+           mt19937_64 gen(583833751);
+           auto unif=[&](){return uniform_real_distribution<double>(0,1)(gen);};
+           Input best{};double score=-100;
+           for(int i=0;i<30000;i++){
+             Input x{};x[0]=W*unif();x[1]=.2+unif()*(pi-.2);x[2]=(unif()-.5)*pi;
+             x[3]=unif()*2*pi;x[4]=unif()*2*pi;x[5]=unif()*1.15;x[6]=unif()*1.15;
+             if(i%3==0){x[0]=0;x[1]=pi/2;x[2]=pi/4;}
+             if(i%2==0){
+              auto P=at(r,x[0]),Q=at(r,x[0]+x[1]);auto D=Q.P-P.P;
+              x[3]=atan2(P.T.dot(D),P.E.dot(D));x[4]=atan2(-Q.T.dot(D),-Q.E.dot(D));
+             }
+             x[9]=x[7]=tan(x[5]);x[10]=x[8]=tan(x[6]);
+             double z=test(r,x);
+             for(int step=0;step<350;step++){
+               Input y=x;
+               double scl=.36*exp(-step/84.),q=(unif()-.5)*scl;
+               int a=int(unif()*14);
+               if(a<11)y[a]+=q;
+               else if(a<13){
+                  int b=a-11;y[5+b]+=q;y[7+b]+=q;y[9+b]+=q;
+               }else{y[3]+=q;y[4]-=q;}
+               if(abs(y[1])<.22||abs(y[1])>pi+.05)continue;
+               double w=test(r,y);
+               if(w>z){x=y;z=w;}
+             }
+             if(z>score){score=z;best=x;}
+           }
+           test(r,best,true);
           }
           int main(){
-           H p;for(int j=0;j<13;j++)p[j]=par[j];p[13]=Amax;
-           for(int n:{96,256,512})eval(p,n,true);
-           mt19937_64 gen(99932267);
-           auto toss=[&](){return uniform_real_distribution<double>(0,1)(gen);};
-           for(auto [n,k]:vector<pair<int,int>>{{80,4700},{128,2700},{196,1250},{256,660}}){
-             double c=eval(p,n),best=c;H keep=p;
-             for(int i=0;i<k;i++){
-               double cool=1.-double(i)/k;
-               int j=toss()<.125?13:int(toss()*13),span=1+int(toss()*2.4);
-               double amp=(toss()-.5)*(.8*cool+.045)*sqrt(70./n);
-               H w=p;
-               if(j==13) w[13]=clamp(p[13]+amp*.1,1.72,2.32);
-               else for(int t=j;t<min(13,j+span);t++)w[t]=clamp(p[t]+amp,1.7,14.);
-               double z=eval(w,n);
-               if(z<c || toss()<exp((c-z)/(.009*cool*70./n))){p=w;c=z;if(c<best){best=c;keep=p;}}
-             }
-             p=keep;
-             cout<<setprecision(17)<<"candidate "<<n<<" "<<best;
-             for(auto z:p)cout<<" "<<z;cout<<endl;
-             eval(p,n*2,true);
+           for(int n:{1024,2048,3072}){
+             Run r(n);r.run();if(n==3072)sweep(r);
            }
-           setup(p);
-           for(int n:{384,768,1536,2304})Run(n).run();
           }
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
