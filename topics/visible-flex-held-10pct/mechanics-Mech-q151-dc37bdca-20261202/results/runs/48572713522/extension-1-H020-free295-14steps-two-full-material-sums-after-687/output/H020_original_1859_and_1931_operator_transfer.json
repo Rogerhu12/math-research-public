@@ -1,0 +1,107 @@
+{
+  "input": {
+    "archive": {
+      "run_id": 48571347196,
+      "job_id": 149240020181,
+      "source_commit": "f54549b9b0e57bd1aef7425d8e707443964e6a37",
+      "archive_id": 16417207537,
+      "archive_name": "q151-extension-48571347196-1-recover-H020-verified-K16-native-configuration-after-the-K12-original",
+      "archive_bytes": 151625883,
+      "archive_sha256": "9cbf028dd40cb5dd37bfe226eabc8439a61422ac423d88da12e818d639db0e74"
+    },
+    "report": [
+      "results/runs/48571347196/extension-1-recover-H020-verified-K16-native-configuration-after-the-K12-original/output/observed_H020_exact_natural_frame_by_stage.json",
+      "914d8ad326d1d6a5be63fb9a10b74901b04d0b5fff4115a4c855381ad66ecdb3"
+    ],
+    "plan": [
+      "parameters/recover_H020_staged_reference_on_the_native_K12_dispatch_4f20805d.json",
+      "9e9fcc97dfa75df059fee48a569201904dd7fc9a70639ba6686d6cedb99ea943"
+    ],
+    "job": [
+      "parameters/recover_H020_staged_reference_on_the_native_K12_dispatch_4f20805d_job.json",
+      "3ffcdb0eab32a3d62c9a07bd6445947f054cb96e27a3a516f3835055e67ba30f"
+    ]
+  },
+  "field": [
+    "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/output/progress.json",
+    "290e20b6f63db56d2d7888c8e65b94012b03356b19325e53f8ed92f8ed6090a8"
+  ],
+  "source": {
+    "helper": [
+      "scripts/rejoin_H020_verified_K36_frame_at_the_original_four_material_windows_4f20805d.py",
+      "2ca2ba49cea79fdac7f1b46f1552ac48d84390f2fc76f47968391ed37e182c8b"
+    ],
+    "originals": {
+      "assembly": [
+        "scripts/contact_H020_K36_membrane_extrema_72_4f20805d.py",
+        "dec3be968fb652f4466e4a0fbe8f11f09c488b8619545acad011d6cccb708b13"
+      ],
+      "assembly_plan": [
+        "parameters/contact_H020_out295_K36_membrane_peak_windows_4f20805d.json",
+        "7b1519b3dd33aac7cc5b0a55a5ac0b7832bfe5dec64bea4ab4050c3c632c300b"
+      ],
+      "windows": [
+        "scripts/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.py",
+        "623d8a7171fb24d369b98fa16d693ccbe43c8e8aba779db26a973e9f8e0b3dcf"
+      ],
+      "windows_plan": [
+        "parameters/contact_H020_soft_free295_same_signed_membrane_windows_and_4096_correction_4f20805d.json",
+        "f05ed15e70c1c6bfe688a2d5ec0c4a4427e91f4b747e12410c2726f2fa514fde"
+      ],
+      "progress": [
+        "results/runs/47498768423/extension-1-contact-H020-soft-free-out295-actual-K32-to-K36-phase-fine-1859/output/progress.json",
+        "290e20b6f63db56d2d7888c8e65b94012b03356b19325e53f8ed92f8ed6090a8"
+      ],
+      "appended": [
+        "results/runs/47509241740/extension-1-contact-H020-soft-free-out295-K36-actual-membrane-hotspots-1931/output/field/progress.json",
+        "31b59e409c322b86d25d39248db2816ba1910e67add5f7604815f2138f7604d2"
+      ],
+      "angles": [
+        "scripts/contact_H020_K36_membrane_window_measured_source2048_4f20805d.py",
+        "5b10fd5047e2b0bc521b14a8a5b5b186b22506c05bcd9f03fe38a0701a7bfad5"
+      ]
+    },
+    "transfer": "original K36 load_field call to the signed 1931 operator"
+  },
+  "original_zip_available": false,
+  "raw_1859": {
+    "A": "1fec109d712ad834e04b347161885771708ff18c8a231de12561e84b22c08458",
+    "W": "fed0d04d7b33a1d2e14c8d5ca4bc7773a4d435944b160f398b189dc2b57bc57f",
+    "H0": "6db8d8ed23fdda4fe8da963208bbf7456c750d6a52e794664f9d7b7e65600ae4"
+  },
+  "prior_endpoint_used_for_controls_only": "987fe1f4b39a85540b757a747b7cdd1c00efe3b71d855f2c31b58252a461a0b4",
+  "earlier_equilibrium_repeated": false,
+  "raw_1931": {
+    "A": "89456b0056fc440e7926f7517a21e6b4585ca086eb154b228552a08366e845bc",
+    "W": "ca9569b9800730b625c4a38ba3dc4e69919d0f0ad1994266df3c7eaec419def7",
+    "H0": "585755b4a0f760cd6e8a5548680f0243807a1c2dacf347496eae51ca89083194"
+  },
+  "window_errors": [
+    {
+      "label": "compressive",
+      "relative_metric": 0.0,
+      "radius_delta_mm": 0.0
+    },
+    {
+      "label": "compressive_opposite",
+      "relative_metric": 0.0,
+      "radius_delta_mm": 0.0
+    },
+    {
+      "label": "tensile",
+      "relative_metric": 0.0,
+      "radius_delta_mm": 0.0
+    },
+    {
+      "label": "tensile_opposite",
+      "relative_metric": 0.0,
+      "radius_delta_mm": 0.0
+    }
+  ],
+  "expected_1931": {
+    "A": "89456b0056fc440e7926f7517a21e6b4585ca086eb154b228552a08366e845bc",
+    "W": "ca9569b9800730b625c4a38ba3dc4e69919d0f0ad1994266df3c7eaec419def7",
+    "H0": "585755b4a0f760cd6e8a5548680f0243807a1c2dacf347496eae51ca89083194"
+  },
+  "contract_matches": true
+}
