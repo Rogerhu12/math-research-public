@@ -1,23 +1,32 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "91bf71c0c54d677f45d4882084c3092a28912551",
+  "reviewed_commit": "625617cca083973f35ff11cbff6181bdabec043b",
   "supplements": [
     {
-      "number": 1584,
-      "source": "notes/2026-12-10-all-place-exterior-bounds-for-the-physical-prefix-coordinates-and-their-first-horizontal-weight.md",
-      "source_blob": "7b0ce9af7b6c572c0b3ed76153bc53e0e239dae6",
-      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
-      "title": "All place exterior bounds and actual first horizontal weight",
-      "summary": "补偿tame相位使原F(ζg−1)由一阶真jet读出。权0/1比值高度的k log p主项分别≤1/4、3/4（固定p）。相对幂基乘法格每一非零外幂子式只付q倍原高度；固定前缀范数子式最终非零且有精确Weierstrass赋值。第一阶须保μ_{p+1}数域。"
+      "number": 1583,
+      "source": "notes/2026-12-10-the-finite-to-singular-comparison-for-a-divided-robert-unit-at-a-split-tame-prime.md",
+      "source_blob": "f7f8977574616f7d4789de5955bd7aaff20a0c7f",
+      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
+      "title": "The true divided Robert system at a split tame conductor",
+      "summary": "π在λ为M次幂迫旧Euler零，故真系统整除t。残域范数塔上除式单射，Hilbert 90给出原Dλ的下降与确切奇异赋值；在同一CM/Kummer指定点损失恰d，原杯先模掉两条旧单位行。"
     },
     {
-      "number": 1583,
-      "source": "notes/2026-12-10-the-oppositely-twisted-product-of-the-two-specified-robert-systems-and-its-compact-dual.md",
-      "source_blob": "625668df95c994a5844e232ecdf1239e0b15922a",
-      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
-      "title": "The opposite twists of the two Robert systems and their exact compact dual",
-      "summary": "真双Robert反向杯保同一barT，各有限层系数有不除次数的Corestriction公式。在Σ上紧H²整嵌入两变量行理想，扩S时只丢旧局部torsion。对严格x的全χ值共同消失等价dΣ(x)=0；仍缺该核和像的维数控制。"
+      "number": 1582,
+      "source": "notes/2026-12-10-the-cassels-tate-pairing-on-the-order-three-frobenius-classes-of-the-coefficient-225-curve.md",
+      "source_blob": "cdca0410397898e2930c9803559eeb522408b87e",
+      "result": "results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md",
+      "title": "Cassels–Tate for both surviving classes on the order-three Frobenius locus",
+      "summary": "三循环半数central lifts给原两Selmer类配对1/2，扭曲的2主部恰(ℤ/2)²，中心值非零。旧2、3、5处修正保留在每个模120类；与identity族合并，指数二排除在1 mod 12每个固定进度相对密度11/24。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1585,
+      "source": "notes/2026-12-10-the-exact-second-difference-lattice-and-its-factorial-index-for-the-original-ordinary-jets.md",
+      "source_blob": "cf89e04b2197ad10313f854cc7bde9a6ff463294",
+      "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
+      "title": "The exact second difference lattice of the original ordinary logarithm",
+      "summary": "普通原一导在次数N内的二差测试只有一个循环增益，恰D+v_p(D!)位，D=⌊N/(p−1)⌋。给出达到上界的乘法差分多项式，配原参考互补阶严格消周期，无逐项参考分母；短窗另得无Euler的固定二项权。局部总指数主项N log N/2，仍是不同局部行。"
+    }
+  ]
 }
