@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1642（Simultaneous exterior Smith factors of one stride array）**。同一原始矩形在一批外素的全部Smith因子精确，并给出主项。[完整证明](results/R1642-simultaneous-exterior-smith-factors-of-an-original-stride-array.md)。
+
 - **R1641（One progression avoiding the seventh Toda poles at every depth）**。普通素数的一个固定同余类上第七商所有本素层避极；给出奇异和非奇异小块放大后的秩。[完整证明](results/R1641-one-progression-avoiding-all-native-seventh-toda-poles.md)。
 
 - **R1640（All prescribed depths of the mixed pencil）**。同一有限组研究素数可同时任取深度；每层新商主部被一致化元消去，原有限部分各循环因子逐层加长一位。[完整证明](results/R1640-all-prescribed-depths-of-the-mixed-pencil.md)。
