@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=d6490dc8d19c4dd55624ccb2a710acb042d09780
+          baseline=2f1eac29a0bbf67d96f29798e92cb5a4e828e2b1
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -204,11 +204,6 @@ jobs:
                Frame&F=point(i,j);F=point(i-1,j);double ds=r.v-ring[i-1].v;
                F.step(V{.5*(old[j].m+b.m),-.5*(old[j].l+b.l),0}*ds,{ds,0,0});
                old[j]=b;
-               if(i==M){
-                 auto vec=[](V a){cout<<" "<<a.x<<" "<<a.y<<" "<<a.z;};
-                 cout<<setprecision(17)<<"sector "<<N<<" "<<j<<" "<<W-u;
-                 vec(F.P);vec(F.E);vec(F.T);vec(F.N);cout<<" "<<b.l<<" "<<b.m<<" "<<b.n<<endl;
-               }
                if(j)Y.step(V{r.r*(last.n+b.n)/2,-r.r*(last.m+b.m)/2,r.p}*(W/U),{0,W*r.r/U,0});
                last=b;
                dx=max(dx,(Y.P-F.P).norm());de=max(de,max({(Y.E-F.E).norm(),(Y.T-F.T).norm(),(Y.N-F.N).norm()}));
@@ -220,6 +215,18 @@ jobs:
               }
             }
             if(quiet)return;auto &p=point(M,U);auto &r=ring[M];
+            auto w=V{-sqrt((1-.16*.16)/2),-sqrt((1-.16*.16)/2),.16};
+            for(int j=U;j>=0;j--){
+              auto&F=point(M,j);
+              double theta=W-W*j/U;
+              if(theta>.451)break;
+              cout<<setprecision(13)<<"trace "<<N<<" "<<j<<" "<<theta<<" "<<F.P.z<<" "<<F.E.z<<" "<<F.N.z<<" "<<w.dot(F.T)<<" "<<w.dot(F.E)<<" "<<w.dot(F.N)<<" "<<w.dot(F.P-p.P)<<" "<<r.r*old[j].n<<endl;
+            }
+            for(double theta:{0.,.05,.075,.09,.10,.11,.13,.15,.16,.18,.2,.25,.3,.35,.4}){
+              int j=U-int(round(theta*U/W));
+              auto&F=point(M,j);
+              cout<<setprecision(9)<<"want "<<N<<" "<<j<<" "<<W-W*j/U<<" "<<F.P.z<<" "<<F.E.z<<" "<<F.N.z<<" "<<w.dot(F.T)<<" "<<w.dot(F.E)<<" "<<w.dot(F.N)<<" "<<w.dot(F.P-p.P)<<" "<<r.r*old[j].n<<endl;
+            }
             cout<<setprecision(12)<<"physical "<<N<<" V "<<r.v<<" X "<<r.X<<" p "<<r.p<<" r "<<r.r<<" tau "<<r.sigma<<" Z "<<-p.P.z<<" A "<<hypot(p.P.x,p.P.y)<<" Et "<<p.E.z<<" Nz "<<p.N.z<<endl;
             cout<<"fields "<<N<<" rjac "<<minjac<<" maxk "<<maxprincipal<<" at";for(double y:where)cout<<" "<<y;cout<<" minNz "<<nz<<" orient "<<dotmin<<" low "<<lowest<<" polar "<<maxpolar<<endl;
             cout<<"errors "<<N<<" dX "<<dx<<" dframe "<<de<<" diag "<<seam<<" du "<<terr<<" align "<<mt<<" edge "<<div<<" missed "<<lost<<endl;
@@ -270,14 +277,14 @@ jobs:
            void run(){metric();fan();develop();pairs();}
           };
           
-          int main(){for(int n:{1408,2816,3520}){Run r(n);r.metric();r.fan();r.develop();}}
+          int main(){for(int n:{2000,3200,4000}){Run r(n);r.metric();r.fan();r.develop();}}
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
-          ./four > four.txt
-          awk '$1!="sector" || ($2==3520 && ($3%56==0 || $3==1760))' four.txt
+          ./four | tee four.txt
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-four-full-lip
-          path: ${{ runner.temp }}/four.txt
-          retention-days: 45
+          name: spatial-four-tilted-trace
+          path: |
+            ${{ runner.temp }}/four.cpp
+            ${{ runner.temp }}/four.txt
