@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：db9f3c8eebe773866555fb1bc5088bd635ea3f92。
+最近读规：1f9208a781bc8ddd1477fa4d7843d44ac54e695f。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -72,3 +72,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 完整第三物理方向](results/R634-three-physical-cosines-and-their-complete-exterior-feedback.md)：南北原2、3、4，三阶逆<2.311，含全外逆弱<77.44、四导<465/627；现余37380。
 
 - **已证明** [R634 全角首项共同价1700降至822](results/R634-the-full-first-insertion-on-both-physical-feet.md)：同脚完整积分、异脚合用两导数与真beta读数，原24576起所有掩码；余史分计。
+
+- **已证明** [R634 完整两正域的体力响应](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：指定路径增强源在零转折高度的两翼合计能量范数<3.572e−5；仍须接两界面与全负带。
