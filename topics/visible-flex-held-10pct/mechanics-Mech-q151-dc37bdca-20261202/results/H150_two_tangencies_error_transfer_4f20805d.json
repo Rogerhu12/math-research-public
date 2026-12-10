@@ -1,0 +1,117 @@
+{
+  "kp_N_per_mm3": 256,
+  "area_mm2": [
+    85842.52355679084,
+    85842.52356074266
+  ],
+  "profiles": [
+    {
+      "h_mm": 0.2,
+      "peak_difference_opposite_paths_mm": [
+        77.6078589940064,
+        77.62096682463142,
+        77.62096682463142
+      ],
+      "relative_peak_change": [
+        0.000168869716021856,
+        0.0
+      ],
+      "relative_start_secant_change": 7.762705388400209e-05,
+      "34": {
+        "measured_center_error_mm": 1.905847015848917e-09,
+        "pressure_MPa": 4.878968360573227e-07,
+        "force_per_pad_N": 0.041882295644462525,
+        "pad_energy_sum_J": 7.9821248170901e-14,
+        "moment_about_shell_axis_Nm": 0.008435437322180817
+      },
+      "50": {
+        "measured_center_error_mm": 3.623071274882353e-14,
+        "pressure_MPa": 9.275062463698824e-12,
+        "force_per_pad_N": 7.961947680674261e-07,
+        "pad_energy_sum_J": 2.884670393396709e-23,
+        "moment_about_shell_axis_Nm": 1.6036014642786314e-07
+      }
+    },
+    {
+      "h_mm": 0.4,
+      "peak_difference_opposite_paths_mm": [
+        77.68152790814149,
+        77.69593569004797,
+        77.69593569004797
+      ],
+      "relative_peak_change": [
+        0.00018543803840604514,
+        0.0
+      ],
+      "relative_start_secant_change": 7.759365529839035e-05,
+      "34": {
+        "measured_center_error_mm": 1.7272947293761333e-09,
+        "pressure_MPa": 4.421874507202901e-07,
+        "force_per_pad_N": 0.03795848665672124,
+        "pad_energy_sum_J": 6.556549393724887e-14,
+        "moment_about_shell_axis_Nm": 0.007655587461493399
+      },
+      "50": {
+        "measured_center_error_mm": 4.4938668397781776e-14,
+        "pressure_MPa": 1.1504299109832135e-11,
+        "force_per_pad_N": 9.875580673855958e-07,
+        "pad_energy_sum_J": 4.437954451379552e-23,
+        "moment_about_shell_axis_Nm": 1.9917382972998808e-07
+      }
+    },
+    {
+      "h_mm": 0.6,
+      "peak_difference_opposite_paths_mm": [
+        77.75514714319542,
+        77.77085269657078,
+        77.77085269657078
+      ],
+      "relative_peak_change": [
+        0.0002019465240614712,
+        0.0
+      ],
+      "relative_start_secant_change": 7.756033702204654e-05,
+      "34": {
+        "measured_center_error_mm": 1.8548564729518181e-09,
+        "pressure_MPa": 4.7484325707566544e-07,
+        "force_per_pad_N": 0.04076174348317759,
+        "pad_energy_sum_J": 7.560718374857354e-14,
+        "moment_about_shell_axis_Nm": 0.00823216324741248
+      },
+      "50": {
+        "measured_center_error_mm": 4.4938668397781776e-14,
+        "pressure_MPa": 1.1504299109832135e-11,
+        "force_per_pad_N": 9.875580673855958e-07,
+        "pad_energy_sum_J": 4.437954451379552e-23,
+        "moment_about_shell_axis_Nm": 1.9944532623764117e-07
+      }
+    },
+    {
+      "h_mm": 0.8,
+      "peak_difference_opposite_paths_mm": [
+        77.83077392973502,
+        77.84571793333207,
+        77.84571793333207
+      ],
+      "relative_peak_change": [
+        0.00019196950061979776,
+        0.0
+      ],
+      "relative_start_secant_change": 7.752711210896736e-05,
+      "34": {
+        "measured_center_error_mm": 1.857181130778107e-09,
+        "pressure_MPa": 4.754383694791954e-07,
+        "force_per_pad_N": 0.040812829433698905,
+        "pad_energy_sum_J": 7.579681671793093e-14,
+        "moment_about_shell_axis_Nm": 0.008253698495664385
+      },
+      "50": {
+        "measured_center_error_mm": 3.623071274882353e-14,
+        "pressure_MPa": 9.275062463698824e-12,
+        "force_per_pad_N": 7.961947680674261e-07,
+        "pad_energy_sum_J": 2.884670393396709e-23,
+        "moment_about_shell_axis_Nm": 1.610168089455684e-07
+      }
+    }
+  ]
+}

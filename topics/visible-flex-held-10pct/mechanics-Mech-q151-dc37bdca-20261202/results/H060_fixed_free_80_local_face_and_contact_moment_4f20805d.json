@@ -1,0 +1,445 @@
+{
+  "input_sha256": {
+    "results/runs/47271945242/extension-1-contact-H060-fixed-out80-pressure36-G5-1024-to-2048/output/actual_contact_indentation.json": "899bac065d7e1cd842cf059d6a8168d282261fd9b5d42ab25259584143c5f6c4",
+    "results/runs/47284809603/extension-1-contact-H060-fixed-out80-pressure36-actual-G5-2048-to-4096/output/actual_contact_indentation.json": "27bc755bec14ce9dea492bfe303e4eb7c4d6051b650f5f6cdde434545470afbc",
+    "results/runs/47360470464/extension-1-contact-H060-fixed-out80-two-radii-resume-4185-G5-gradient/output/actual_contact_indentation.json": "45edc0ad3c1715a9377fcf93606648c4d3bac851256ac7bf26e07ae6e6149a81",
+    "results/contact_H060_pressure36_actual_4096_endpoint_4f20805d.json": "4268b8c354a1a8a513c39163b4e1077922338934ba8495d7808bff083fd68b29",
+    "results/contact_H060_80_two_radii_G5_4096_terminal_4f20805d.json": "031ed0337c5c9ca3dde058a8b418e21a5bd3467386cbf944d48c8f66757002e8",
+    "results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json": "fb551faa6aa98425ae04f16f264f2333a25982dc871448e5c21ad89a68cbd249",
+    "results/contact_H060_fixed_free_out80_completed_4197_source8192_and_actual_face_peaks_4f20805d.json": "e34eb53218a90c221ea0b62633b60b3052460a468c79d460b96e91b76c1dc479",
+    "results/runs/48021038067/extension-1-read-H060-fixed-free80-after-the-461-signed-replay-and-independent-sources/output/actual_H060_replayed_8192_field_independent_sources_and_original_face.json": "4059ef706768fb6db1fd3180255ee6a8bae83b507e4bde1e569b634f0fe4e9a5"
+  },
+  "fixture": "H150, h=0.6 mm, fixed gap, free lower pole, outgoing 80 degrees",
+  "scope": "Original stationary fields and fixed-pad geometry only. Neither a full cycle nor a life prediction.",
+  "indentation_4149": {
+    "g5t2048": {
+      "x": "36b9b5a170f6c64796e3bab1f6544c83b330e0c0434044ea95464920fb1e05a8",
+      "plus": {
+        "active_area_mm2": 2.6622730101358236,
+        "chord_and_fit_64": [
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.04456447451143171
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.040518682686281046
+          },
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.08355281547288164
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.0749692213732418
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.3501439584907473,
+              1.620172750188897
+            ],
+            "increase_mm": 0.003349674880041317
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.8902015418870464,
+              2.160230333585196
+            ],
+            "increase_mm": 0.011097711084184468
+          }
+        ],
+        "max_fit_relative_32_to_64": 6.260821156044758e-06
+      },
+      "minus": {
+        "active_area_mm2": 2.6622730101358236,
+        "chord_and_fit_64": [
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.04456447451124103
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.04051868268609796
+          },
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.08355281547275609
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.07496922137308834
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.3501439584907473,
+              1.620172750188897
+            ],
+            "increase_mm": 0.00334967487987247
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.8902015418870464,
+              2.160230333585196
+            ],
+            "increase_mm": 0.011097711084115969
+          }
+        ],
+        "max_fit_relative_32_to_64": 6.260822278415248e-06
+      }
+    },
+    "g5t4096": {
+      "x": "9d3e35aa7af5eb7d41887ec33fe7b41dbdb6c9d71d6670edf3d34cac3cf11fa6",
+      "plus": {
+        "active_area_mm2": 2.6622730101358236,
+        "chord_and_fit_64": [
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.044564449156890305
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.040518807335212695
+          },
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.08355276750660551
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.07496935679456951
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.3501439584907473,
+              1.620172750188897
+            ],
+            "increase_mm": 0.003349720014981434
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.8902015418870464,
+              2.160230333585196
+            ],
+            "increase_mm": 0.011097812679547542
+          }
+        ],
+        "max_fit_relative_32_to_64": 6.2607616477382686e-06
+      },
+      "minus": {
+        "active_area_mm2": 2.6622730101358236,
+        "chord_and_fit_64": [
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.044564449156696224
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.3501439584907473
+            ],
+            "increase_mm": 0.04051880733502306
+          },
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.08355276750647304
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.8902015418870464
+            ],
+            "increase_mm": 0.07496935679441287
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.3501439584907473,
+              1.620172750188897
+            ],
+            "increase_mm": 0.003349720014803329
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.8902015418870464,
+              2.160230333585196
+            ],
+            "increase_mm": 0.011097812679487283
+          }
+        ],
+        "max_fit_relative_32_to_64": 6.260762137654687e-06
+      }
+    },
+    "max_relative_all_12_source_comparisons": 1.347424259792136e-05
+  },
+  "indentation_4185": {
+    "g5t4096": {
+      "x": "dfa3bf006196fb6d6e248468caa7786ca1f35a75140809bcf9810bbecd3f5f70",
+      "plus": {
+        "active_area_mm2": 2.793105589165852,
+        "chord_and_fit_64": [
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.4325553716324042
+            ],
+            "increase_mm": 0.054089049788977654
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.4325553716324042
+            ],
+            "increase_mm": 0.049661883894289896
+          },
+          {
+            "method": "meridional",
+            "radii_mm": [
+              2.0055775202853656
+            ],
+            "increase_mm": 0.09725784248273414
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              2.0055775202853656
+            ],
+            "increase_mm": 0.08709722908363295
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.4325553716324042,
+              1.719066445958885
+            ],
+            "increase_mm": 0.00814973505483019
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              2.0055775202853656,
+              2.2920885946118466
+            ],
+            "increase_mm": 0.01962750391337472
+          }
+        ],
+        "max_fit_relative_32_to_64": 3.7810949039287525e-06
+      },
+      "minus": {
+        "active_area_mm2": 2.793105589165852,
+        "chord_and_fit_64": [
+          {
+            "method": "meridional",
+            "radii_mm": [
+              1.4325553716324042
+            ],
+            "increase_mm": 0.054089049788792545
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              1.4325553716324042
+            ],
+            "increase_mm": 0.04966188389420033
+          },
+          {
+            "method": "meridional",
+            "radii_mm": [
+              2.0055775202853656
+            ],
+            "increase_mm": 0.09725784248261954
+          },
+          {
+            "method": "orthogonal",
+            "radii_mm": [
+              2.0055775202853656
+            ],
+            "increase_mm": 0.08709722908351732
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              1.4325553716324042,
+              1.719066445958885
+            ],
+            "increase_mm": 0.008149735054693871
+          },
+          {
+            "method": "quadratic",
+            "radii_mm": [
+              2.0055775202853656,
+              2.2920885946118466
+            ],
+            "increase_mm": 0.019627503913199364
+          }
+        ],
+        "max_fit_relative_32_to_64": 3.781092736829116e-06
+      }
+    },
+    "projected_inf": 1.151131504122143e-05,
+    "spectrum": null,
+    "producer_step": "failure",
+    "spatial_convergence_at_common_radius": null
+  },
+  "field_4197_before_8192_correction": {
+    "x": "430aab47690209a3962868719d75f93bd8eba1f50299933e3d3e71d03a5066f8",
+    "force_on_finger_N": {
+      "plus": [
+        -1.0387806364600156,
+        8.333782523988697,
+        0.03773040127267904
+      ],
+      "minus": [
+        1.0387806364611918,
+        -8.333782523988235,
+        0.03773040127317766
+      ]
+    },
+    "sphere_centers_mm": [
+      [
+        5.326432419931566e-15,
+        62.09361115056326,
+        0.0
+      ],
+      [
+        -1.5991534686222224e-14,
+        -62.09361115056326,
+        0.0
+      ]
+    ],
+    "moment_from_pads_Nm": 0.12900328182223889,
+    "upper_Nm": 0.12900328182223894,
+    "difference_Nm": -5.551115123125783e-17,
+    "r10_each_tip_tangential_N": 6.450164091111947,
+    "plus_inplane_deflection_deg": 7.105098839200969,
+    "reference_tangent_offsets": {
+      "middle": {
+        "strain": 0.00318862876262718,
+        "material": {
+          "strain": 0.00318862876262718,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0006237663690545081,
+          "u_rad": 3.3461234253078787,
+          "sample": "hotspot zoom 2"
+        },
+        "nearest_pressure_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0018712991071635238,
+          "u": 3.3461234253078787
+        },
+        "natural_tangent_distance_mm": 0.07595063803054727
+      },
+      "exterior": {
+        "strain": -0.01833891155212992,
+        "material": {
+          "strain": -0.01833891155212992,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0018712991071635238,
+          "u_rad": 3.3453564349139358,
+          "sample": "hotspot zoom 2"
+        },
+        "nearest_pressure_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0018712991071635238,
+          "u": 3.3461234253078787
+        },
+        "natural_tangent_distance_mm": 0.04669489776384271
+      },
+      "interior": {
+        "strain": 0.021298618131344687,
+        "material": {
+          "strain": 0.021298618131344687,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.004366364583381556,
+          "u_rad": 3.3461234253078787,
+          "sample": "hotspot zoom 2"
+        },
+        "nearest_pressure_peak": {
+          "chart": "shoulder",
+          "side": -1,
+          "q": 0.0018712991071635238,
+          "u": 3.3461234253078787
+        },
+        "natural_tangent_distance_mm": 0.15190127606109463
+      }
+    },
+    "g5t4096_inf": 1.8683937450602758e-05,
+    "g5t8192_inf": 2.0013935238865992e-05,
+    "measurements": {
+      "interior_max": 0.021298618131344687,
+      "exterior_min": -0.01833891155212992,
+      "vm_lower_at_interior_tensile_peak_MPa": 27.42616420324653,
+      "independently_maximized_inner_vm_MPa": 38.766303103248205
+    }
+  },
+  "field_4197_after_8192_correction": {
+    "x": "d83ef1e81d1b85f29f07a8bcced6c62e5e06d5624a0c4287d5db08ccb9bd3671",
+    "g5t8192_inf": 8.124101155847779e-06,
+    "independent_inf": {
+      "g5t4096": 7.272113126606226e-06,
+      "g3t4096": 1.1751504041691746e-05
+    },
+    "measurements": {
+      "interior_max": 0.02129861871423487,
+      "exterior_min": -0.018338912543829227,
+      "vm_lower_at_interior_tensile_peak_MPa": 27.426164953832405,
+      "independently_maximized_inner_vm_MPa": 38.76630354620465
+    },
+    "matching_pressure_centers_measured_here": false
+  },
+  "new_equilibrium_solves": 0,
+  "new_shell_integrations": 0
+}
