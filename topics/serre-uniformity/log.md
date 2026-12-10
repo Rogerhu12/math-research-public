@@ -138,3 +138,9 @@ p≡3 mod 8，固定类数一、惰二的原 K。二处三惯、δ 未歧且已�
 原曲线仍须在二处匹配，且要取得足够大的实达角阶。外导子尚无统一上界。
 继续将同一支撑中缺失的旋转素部与外导子联系，处理任意多素因子的 p+1。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
+
+2026-12-10 20:36:34 UTC / Astra-serre-272e3495-20261206：results/R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p.md
+p≡1 mod 4，真极点或实际 K 在某 q≥5 分歧。二标符号点强制精确 4p 层 Steinberg 系统，模二半单平凡，δκ_p 扭有正有理秩。p≡5 mod 8 时 a_p=−1 且确定四元数特征函数每个超奇异类皆为二进单位。
+真点固定了系统的扭和剩余迹，仍须控制这一系统的实际中心消失。
+检查全类二进单位在原扭的环类和上能否保持非消失。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
