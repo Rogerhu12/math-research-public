@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[有限钟双端整角根谱](results/R634-the-actual-finite-clock-on-both-angular-root-profiles.md)：两端完整角谱作切出根项，替回原真波后355起余>.226，尚需时变余密度、全传播史、帽及低控；[物理358双端桥](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)给低低双残差式，仍须两侧实算，不将物理低频当光学低频。
+
 [两真项分侧](results/R634-separate-the-two-true-faces-on-every-directional-mask.md)：同向任何投影从36起可逆，355起真总差的一侧容许界提高到.45804325。对应的实际全差尚未付清。
 
 [先前同向门](notes/2026-12-10-e68bc6c3-R634-all-masks-of-the-true-directional-return.md)：355起任意真同向子投影有号实部>.145933439，非全波。须在同一原单位上估计反向、波形、余史与两帽总差的有号负部，或直接闭下述余系。低355物理/光学投影并不相同。

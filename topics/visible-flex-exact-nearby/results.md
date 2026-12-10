@@ -37,3 +37,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 双真根全角混合参考逆](results/R634-the-two-root-all-angle-signed-reference-inverse.md)：任意355起掩码、异尺度和反射叠加原真同向，全反馈相对余>.241，原逆<7.103。尚须真时钟/余史/两帽及低控。
 
 - **已证明** [R634 替回有限真波形](results/R634-the-actual-finite-clock-on-both-angular-root-profiles.md)：两端整角根谱用原cosecant高度与精确Wronskian，355起余>.226，逆<7.575；沿时系数差、余史与低控另计。
+
+- **已证明** [R634 真实物理358维双端桥](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)：受限真射击C5可逆；真全波的低低差为两套漏源乘积，混臂各一阶。可用P6试场，未消358向。
