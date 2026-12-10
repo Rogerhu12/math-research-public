@@ -3,11 +3,11 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1681,
-      "source": "notes/2026-12-10-nonzero-primitive-heegner-layers-at-every-depth-from-a-single-shallow-initial-conductor.md",
-      "result": "results/R1681-nonzero-primitive-heegner-layers-at-every-depth.md",
-      "title": "Nonzero primitive Heegner layers at every depth from one shallow conductor",
-      "summary": "用一条浅导子和任意深的其余导子，在每条深斜率上至少有 p−1−ρ 个混合方向给真非挠迹、本原秩一及整个本原主部零。"
+      "number": 1682,
+      "source": "notes/2026-12-10-simultaneous-deep-conductors-preserving-the-original-weil-chatelet-group-and-all-its-finite-factors.md",
+      "result": "results/R1682-common-deep-conductors-preserving-the-original-finite-factors.md",
+      "title": "Common deep conductors preserving the original finite factors",
+      "summary": "同一组指定深行可配多个初始素位。消去有理点平面后，所有深斜率和混合域保留整个正号限制单射及全部原有限因子。"
     }
   ]
 }
