@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner**（已证明）：[完整证明](results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md)。跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
+
 - **R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes**（已证明）：[完整证明](results/R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes.md)。实际 K=Q(√−2) 的 3∤v_pJ 原异常素，必有另一 q≥5 的正非三倍接触，容许任意四次支。故任意商域、二挠号，若 J 非立方且立方类支撑于 6p，J−1728 在 ≥5 无正奇赋值，则全部 p>37 满射。
 
 - **R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side**（已证明）：[完整证明](results/R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side.md)。原 K=k₂=M 且 j 整时，任一真实 Cardano 比较曲线秩零即落在只依 p 的固定非恒定映射的 18 点原像；除立方类 1、4 外仅需三点。给出终止构造，不要求先求秩或给定比较类，尚无统一排空。

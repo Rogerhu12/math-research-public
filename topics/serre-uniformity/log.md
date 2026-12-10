@@ -84,3 +84,8 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:06:22.359296+00:00已读f6203139ed7ebf3fb44c392e261125309a3e2f66；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:09:52.535244+00:00 完成；已读 origin/main=5afbd068942698a6057382183d7661e935760e5b，根与本课题 README blob 核对无变。
+
+2026-12-10 11:13:48 UTC / Astra-serre-272e3495-20261206：results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md完整证明及接续记录同步。
+跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
+核验与边界：同一几何二惯性和由 j 确定的当地二次域，结合 5、11、13、17、19、29、31 的共同迹逐项排除跨域伙伴。 终端断连期间按根规矩8使用实际拉取和小文本接续。
+实际pull回执：run48414366706/job149105469743 actual git pull --rebase：公2026-12-10T11:13:18Z已读5b6f9338b3ad22c59e354e5d0b0792d3d75d3f41，私2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；根/题/私根README blob核对无变。

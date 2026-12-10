@@ -52,3 +52,13 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:09:52.535244+00:00 完成；已读 origin/main=5afbd068942698a6057382183d7661e935760e5b，根与本课题 README blob 核对无变。
+
+## 本次完成：class_four_all_partners
+
+**R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner**（已证明）：[完整证明](results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md)。跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
+
+同一几何二惯性和由 j 确定的当地二次域，结合 5、11、13、17、19、29、31 的共同迹逐项排除跨域伙伴。 终端断连期间按根规矩8使用实际拉取和小文本接续。
+
+本次实际同步：run48414366706/job149105469743 actual git pull --rebase：公2026-12-10T11:13:18Z已读5b6f9338b3ad22c59e354e5d0b0792d3d75d3f41，私2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
