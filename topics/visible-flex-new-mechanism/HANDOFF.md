@@ -20,6 +20,8 @@
 
 [螺旋换向](results/R940-reversing-the-helical-torsion-before-both-mirrors-lifts-the-low-meridian-while-keeping-the-sweep-and-all-waist-normal-balls.md) 轴V_z>.687，扫长1.354强迫标差>.801，带滚球.270；闭物需D₀<2.65、H>.46。
 
+[实扫螺旋](notes/2026-12-10-the-actual-smooth-space-helix-strip-with-a-1-68-screw-shift-and-the-two-mirror-launch-directions.md) 宽.12频1.61标差.90182、起步竖分量.0130；π/2用入整盘的标差为.86973。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [同一候选极的两个绕数与经长](results/R940-a-common-pole-of-a-supported-positive-radial-disk-obeys-two-projection-degrees-and-an-upper-bound-on-its-meridian-length.md)。单扫圆座的固定宽负肩已有一组全角末口，32768角的实际三Gram误约5×10⁻⁹，全部边界滚动球的高度面积余约23.007，某个偏心极平移绕数187。正径帽还须由同一个极点同时通过第二绕数和真经长窗。正在改变强曲率区以把两端曲率中心移到同一轴，保留四标差.8845与完整扫弧。整正帽存在、同一非圆初物的闭管及冻结共同g仍待证明。
