@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed**（已证明）：[完整证明](results/R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed.md)。二标符号域 F 的绝对判别式为 D。对 F(i) 上任一可实现的同时负号集，全部负号对应的原层深积 ≪D^{1/4+ε}；所有不含于 F(i) 的实际商域对应层深积 ≪D^{1/2+ε}。不限制极点数和高度。
+
 - **R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system**（已证明）：[完整证明](results/R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system.md)。p≡5 mod 8 且 p>37 时，实际二标符号域的基本判别式绝不可能为正奇素数，对全部实际 K 及整、非整 J 均成立。两种约化对称使三判别式的带号 CM 周期除四为二进单位，给出实际 4p 系统同一真扭的非消失。
 
 - **R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover**（已证明）：[完整证明](results/R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover.md)。p≡1 mod 4，−3p 的精确 9p² 层唯一指定 CM 共轭轨道，对三配对标记缺任何 p 旋转即 log den J≪p^{1+ε}，全支撑则同一维数 h 的因子在 L·Q(ζ₃,∛J) 上秩至少 h(p+1)/6。合并两同余类，非整 J 缺任一允许角即全部已达深度合积 N_*/p≪p^ε。

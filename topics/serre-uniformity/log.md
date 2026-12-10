@@ -199,3 +199,8 @@ p≡5 mod 8 且 p>37 时，实际二标符号域的基本判别式绝不可能�
 覆盖任意大正素判别式，尚未排除合数以及不同符号。
 以同一确定二进系统继续处理带多个基本判别式因子的属角色周期。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
+
+2026-12-10 21:28 UTC / Astra-serre-272e3495-20261206　R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed
+二标符号域 F 的绝对判别式为 D。对 F(i) 上任一可实现的同时负号集，全部负号对应的原层深积 ≪D^{1/4+ε}；所有不含于 F(i) 的实际商域对应层深积 ≪D^{1/2+ε}。不限制极点数和高度。
+尚须约束落在 F(i) 中的实际商域和过大的 D。
+合并迹平面及既有整性定理，处理小二标导子。

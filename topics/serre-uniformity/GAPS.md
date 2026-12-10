@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed**（已证明）：[完整证明](results/R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed.md)。二标符号域 F 的绝对判别式为 D。对 F(i) 上任一可实现的同时负号集，全部负号对应的原层深积 ≪D^{1/4+ε}；所有不含于 F(i) 的实际商域对应层深积 ≪D^{1/2+ε}。不限制极点数和高度。
+
+尚须约束落在 F(i) 中的实际商域和过大的 D。
+
 **R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system**（已证明）：[完整证明](results/R2119-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime-binary-discriminant-at-the-actual-4p-system.md)。p≡5 mod 8 且 p>37 时，实际二标符号域的基本判别式绝不可能为正奇素数，对全部实际 K 及整、非整 J 均成立。两种约化对称使三判别式的带号 CM 周期除四为二进单位，给出实际 4p 系统同一真扭的非消失。
 
 覆盖任意大正素判别式，尚未排除合数以及不同符号。

@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed**（已证明）：[完整证明](results/R2119-a-four-character-burgess-witness-for-the-actual-binary-field-with-all-poles-removed.md)。二标符号域 F 的绝对判别式为 D。对 F(i) 上任一可实现的同时负号集，全部负号对应的原层深积 ≪D^{1/4+ε}；所有不含于 F(i) 的实际商域对应层深积 ≪D^{1/2+ε}。不限制极点数和高度。
+
+尚须约束落在 F(i) 中的实际商域和过大的 D。 合并迹平面及既有整性定理，处理小二标导子。
+
 [此前完整记录和归档链](open-archive-2026-12-10-before-two-symmetries-of-a-signed-cm-period-exclude-every-positive-prime.md)。所有原结论与未决量词保留。
 
 ## 已付的新消费者
