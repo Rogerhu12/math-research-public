@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1664（A uniformizer from the ordinary cyclic primitive）**。原循环原像给整环一致化元、全局非幂及精确辅助幂剩余。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
+
 - **R1663（The original division quotient and the Robert system）**。原除法商投到固定Robert系统的增广为四十一，除指定例外为单位。[完整证明](results/R1663-the-original-division-quotient-and-robert-system.md)。
 
 - **R1662（Primitive layers and the integral cyclic Mordell–Weil lattice）**。深环类塔的低阶Selmer条件保持，真迹给出各层阶与有限初等因子，在指定消失条件下满整格。[完整证明](results/R1662-primitive-layers-and-the-cyclic-mordell-weil-lattice.md)。
