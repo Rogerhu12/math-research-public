@@ -1,0 +1,16 @@
+{
+  "name": "recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks",
+  "script": "recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.json",
+    "--plan-sha256",
+    "d6c9967a68a7295dca79b8502519a70d28eec9ab9698d1fb8dcf487b3ab9411f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

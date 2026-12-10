@@ -1,27 +1,21 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 684,
+  "batch": 685,
   "jobs": [
     {
-      "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
-      "script": "contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
+      "name": "recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks",
+      "script": "recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_sync657_first_unassigned_shifted_TOTAL_ray_after_625_4f20805d.json",
+        "{task}/parameters/recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.json",
         "--plan-sha256",
-        "11a4efb936cbf1ad1e8b1123b635c5aa90936996465071a6eefd0f7fe4118ff8",
+        "d6c9967a68a7295dca79b8502519a70d28eec9ab9698d1fb8dcf487b3ab9411f",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     }
   ]

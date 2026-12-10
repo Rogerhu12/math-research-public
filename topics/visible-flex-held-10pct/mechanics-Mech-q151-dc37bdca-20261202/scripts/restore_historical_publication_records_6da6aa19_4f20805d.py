@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks",
             "read-H080-sync657-measured-search-and-original-dot-product-checks",
             "inspect-unreferenced-transport-and-batch-records",
             "read-H020-exact-intermediate-natural-matrices-from-the-K36-archive",
