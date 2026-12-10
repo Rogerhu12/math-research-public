@@ -21,3 +21,9 @@
 原12左单位轨乘积Ω_N∈K保完整w及全部旧标，同一C_N归一后同时逼近各研究p的原F′；每tame边指数和精确0，无须lcm(p+1)或取根。最简整分子给同一m_N∈Z，坏p迫p^{2h_p}|m_N，89真见证可保非零。逐split-place完整旗格Ramanujan界为O(|C_N|∏(2h_p+1)logN/logℓ)，全部外素仍须纳入总height。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
 
 实际同步：2026-12-10 05:55:18 UTC，Actions run 48483193685 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ccea90664d082aaaaf8c568c6909f5b6375265de**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1577：The marked prime-unit obstruction and the opposite Selmer group
+
+对实际v=π/π̄扩张给同一个h同时主化norm ideal并满足每个π局部frame的精确cup=0判据。degree(p−1)域的inverse tame分量是class order乘单局部unit index，Baker–Brumer给有限但非单位。每a的原opposite target精确识别为k=j(p−1)p^{a−1}−1的非中央离散Selmer[p^a]，逐k有限未冒充a一致上界。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
+
+实际同步：2026-12-10 05:55:20 UTC，Actions run 48483193685 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **98e3b9512e4f836024f1df66ce21ecf1bc250c71**；相对前次已读提交，根 README 与本课题 README diff 均为空。

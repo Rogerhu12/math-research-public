@@ -145,3 +145,7 @@
 2026-12-10 05:55:16 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：A logarithmic average at one common matrix size。真disk双primitive的全指数衰减展开给每个p、每个足够大H都有Newton见证m_H=u_*p^H+O(1)，不是任意稀疏子列。Smith弦在同一m上的log平均给limsupΣ_{m≤X}e_m/m³/logX≤(dτ+b)(p−p^-1)/(2logp)，在同一S-depleted有限支撑相加得到真全局C(L)上界；素数和首活动深度依赖仍未低于统一阈值。完整源稿已逐字收录正式证明。
 
 2026-12-10 05:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1576补证：One global marked torus point with simultaneous original local tangents。原12左单位轨乘积Ω_N∈K保完整w及全部旧标，同一C_N归一后同时逼近各研究p的原F′；每tame边指数和精确0，无须lcm(p+1)或取根。最简整分子给同一m_N∈Z，坏p迫p^{2h_p}|m_N，89真见证可保非零。逐split-place完整旗格Ramanujan界为O(|C_N|∏(2h_p+1)logN/logℓ)，全部外素仍须纳入总height。完整源稿已逐字收录正式证明。
+
+2026-12-10 05:55:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577。对实际v=π/π̄扩张给同一个h同时主化norm ideal并满足每个π局部frame的精确cup=0判据。degree(p−1)域的inverse tame分量是class order乘单局部unit index，Baker–Brumer给有限但非单位。每a的原opposite target精确识别为k=j(p−1)p^{a−1}−1的非中央离散Selmer[p^a]，逐k有限未冒充a一致上界。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 05:55:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
