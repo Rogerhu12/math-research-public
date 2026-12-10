@@ -78,3 +78,40 @@ For each cell, strip and slot, read the respective bounds \(a_F,a_R\) of the two
 These estimates apply to \(y_FH_F+y_RH_R\). Its eight slots are below .001 at widths zero and .0009. At .00114 the angular Hessian upper bound exceeds the budget. The strong slots of the full new low response also require evaluation.
 
 [Run 48444579303](https://github.com/Rogerhu12/math-research-public/actions/runs/48444579303), job 148804776138, pulled at 00:59:59.175711568Z on December 10 at `80941733ff523fa43e9c317fe36ac008981f9e91`. It read rule blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. Artifact 16352499823 has ZIP SHA-256 `96940fb6b4b625ef3833604c0dc0755cc91a029a7af73ccd415dc5690358e29b`. The lift JSON has SHA-256 `d0f5a3b9ded19166787f4f7441842910b81394f35183305bb1dd4a42220ccc08` and the strong-jet JSON `47ac8e198be5678cf9e699e18edda2da961be8b42cdec76e520e2c64c2c35deb`. Both use the prescribed-source hash above. The earlier archive-path reader stopped before the two calculations, on job 148802023851, after the actual pull at 00:54:18.878026050Z on commit `1a794af790a67396e55aefa9a0c26231ab27234a` with the same two rule blobs.
+
+## Angular Cauchy bounds for the prescribed source
+
+On the original R497 material, let \(c_l\) be the 195 coefficientwise whole-radial bounds of R487 and let \(s=.07158\) in the angular coordinate \(3\theta\). Pull the upper and lower contour back by the same R567 physical Möbius map. With \(a=.43\), \(r=e^{-s}\), the larger absolute radius of the two transformed points is
+\[
+ q(x)=\sqrt{\frac{1+a^2r^2-2ar\cos x}{r^2+a^2-2ar\cos x}}.
+\]
+On \(0\le x\le\pi\), \(q\) decreases and \(1\le q<e^{.18}\). Thus the left sums on 2048 equal intervals bound both the integral of \(L(x)=\sum_l c_l(q^l+q^{-l})/2\) and the integral of \(L^2\), with normalized angular measure. The directed calculation includes the coefficients' conversion guard and bounds the cosine at every endpoint by its even Taylor polynomial through degree 24. R567 gives \(\Re W_b\ge.63157-.25473=.37684\). On an individual cell one may replace this denominator by \(\max(.37684,W_{b,\min}-.25473)\), since the same complex increment is bounded relative to the real value there. After multiplying by \((.37684)^{-3/2}\) the two integral norms are below .002584546 and .008854006. Cauchy displacement of the first omitted order \(j=355\) and the real orthonormal cosine factor cost \(\sqrt2e^{-355s}<1.30228\,10^{-11}\). The resulting bounds are \(3.366\,10^{-14}\) per mode and \(1.1540\,10^{-13}\) for the square sum. The material radial factor \(w_b^2\) is integrated on each actual cell. The independent whole integral \(\int w_b^4<10.438858742\) also applies.
+
+For each of 64 rational combinations \(H\) of the two raw rays, restrict its **signed** two-field Legendre Gram to \(355\le j\le512\). Use \(e^{-2s(j-355)}\le .867^{j-355}\) in the radial, angular and value slots. The two projection storage radii stay in the polynomial space, the measured time remainder is orthogonal to that space, and the remaining angular tail begins at 513. All three enter the estimate. The bound on the value slot can also use its angular derivative divided by 1065 and, in the tail, by 1539. Apply the per-mode bound on each signed Legendre center, summing the storage and two complementary errors by Cauchy–Schwarz. Apply the square-sum bound to the whole weighted value slot. The smaller of these two complete prices enters the frozen reference term.
+
+For the finite-field part on the same contours the material norm is bounded by
+\[
+ e^{46s}2.431\,10^{-11}+e^{3s}2.171001\,10^{-7}\sqrt{.0142}
+ \sqrt{(2.32\ell)^2+\ell^4(2.32^2+.789^2)}<9.1\,10^{-10},
+ \qquad \ell=7/2048 .
+\]
+The coefficient, potential, metric and scalar-coordinate estimates are \(170,135,.000037467,66\), respectively, in the original R596/R606 forms. With the same Fourier displacement these give \(2.02\,10^{-18}\) on the weighted joint gradient norm and \(4.92\,10^{-16}\) on its value norm. The remaining unweighted physical fee is \(9.19\,10^{-17}\|QH\|_{H^1}\) plus \(2.925\,10^{-17}\|QH\|_{H^1(\text{two outer }2^{-16}\text{ collars})}\). The former includes \(4.163944\,10^{-17}\) for the full Taylor remainder, \(1.851\,10^{-17}\) for the admitted family extension, \(3.107659\,10^{-17}\) for the narrow trial, and the metric, exterior, potential, trial-polar and frozen scalar terms. The latter retains the polar lift on its actual support. The two cut trace rows vanish because both literal closed test fields have zero outer-cut traces. Their low projections have that property as well. None of these contour estimates alters the meridian operator.
+
+Adding the original comparison trial, low-source pairing, residual reaction and compact pulse to every tested direction produces 64 pairs of rational half-planes for the same prescribed source. Their intersection has 128 vertices. The two axial raw high-source prices are \(1.606837\,10^{-16},\,2.264628\,10^{-16}\) before those additions. After all original rows the axial bounds are \(1.084536\,10^{-15},\,2.531243\,10^{-15}\). Apply the preceding Schur support formula to every vertex including the unconstrained symmetric mixed entry. The four physical observations, the phase elimination and both independent gauges retain their signed prices. In the original forward/reverse coordinates this yields
+\[
+ |y_F|<1.907613\,10^{-11},\quad |y_R|<2.973623\,10^{-11},\quad
+ \|y\|_2<3.070240\,10^{-11},\quad
+ |\delta\xi|<1.879753\,10^{-8},\quad |\xi_*+\delta\xi|<1.887840\,10^{-7}.
+\]
+
+| Physical \(\theta\)-width | Maximum over all eight slots of \(y_FH_F+y_RH_R\) | Maximizing cell and slot |
+|---:|---:|---|
+| 0 | .000061819328 | 1216, \(H_{ss}\) |
+| .0009 | .000232706901 | 1765, \(H_{\theta\theta}\) |
+| .00114 | .000791964410 | 1753, \(H_{\theta\theta}\) |
+| .0012 | .001083427140 | 1748, \(H_{\theta\theta}\) |
+| .005 | \(8.236380\,10^8\) | 1956, \(H_{ss}\) |
+
+All eight slots of the added high field now satisfy .001 also at width .00114. The full strong estimate still requires the change of low response on the material and the two caps.
+
+[Run 48446437750](https://github.com/Rogerhu12/math-research-public/actions/runs/48446437750), job 148811186802, pulled `7a55f660750ad9dadb1150dd3420180be427e621` at 01:12:46.959077287Z on December 10. It read root and topic rule blobs `b9484a599d60e395cafa7258690df32bca330fc2` and `7e2b93d66ee7dc61b0962cd6f2545dceb01daf12`. Artifact 16355176544 has ZIP SHA-256 `89ecf07b8164c387159be729cc42073932f7b91eb89368b0fc69d74a5dbc80b8`. Its JSON with the rational vertices, all directional prices and five sets of eight slot bounds has SHA-256 `7d6a7050494f1fd55352d5d6b6bf6ab11fbea3d3469b2b4d5f2c56e555f91012`.

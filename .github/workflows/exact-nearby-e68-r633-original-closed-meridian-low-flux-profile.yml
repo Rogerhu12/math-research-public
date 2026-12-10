@@ -1,0 +1,124 @@
+name: Recover the prescribed low meridian change on all real material cells
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-original-closed-meridian-low-flux-profile.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48446437750
+          artifact-ids: '16355176544'
+          path: ${{ runner.temp }}/low-response/contour
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48440777138
+          artifact-ids: '16351601424'
+          path: ${{ runner.temp }}/low-response/source
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48444579303
+          artifact-ids: '16352499823'
+          path: ${{ runner.temp }}/low-response/lift
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48367757083
+          artifact-ids: '16314294889'
+          path: ${{ runner.temp }}/low-response/reserve
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48179768720
+          artifact-ids: '16225684784'
+          path: ${{ runner.temp }}/low-response/geom
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48344700133
+          artifact-ids: '16305902435'
+          path: ${{ runner.temp }}/low-response/jets
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48244898832
+          artifact-ids: '16256655921'
+          path: ${{ runner.temp }}/low-response/original
+      - name: Retrieve the two original installed weights
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/low-response"
+          for id in 16198068494 16258440697; do
+            mkdir -p "$id"
+            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$id.zip"
+            unzip -q "$id.zip" -d "$id"
+          done
+      - name: Enclose the change of low solution and its complete annular eight slots
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/source/physical"
+          mkdir -p "$src"
+          cp -a "$PHYS/." "$src/"
+          test "$(git hash-object "$src/r633_original_closed_low_flux_profile.py")" = da8727b8034ac09e2c04a5bf468dbf829864c039
+          test "$(git hash-object "$src/r633_original_source_angular_contours.py")" = 091c8a05ac6ca022e68cb6c68c8f97ec08a48122
+          python -m py_compile "$src/r633_original_closed_low_flux_profile.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/low-response"
+          python -u "$src/r633_original_closed_low_flux_profile.py" . report
+          sha256sum report/*
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl report/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-closed-material-low-response-${{ github.run_id }}
+          path: ${{ runner.temp }}/low-response/report
+          if-no-files-found: warn
+          retention-days: 7

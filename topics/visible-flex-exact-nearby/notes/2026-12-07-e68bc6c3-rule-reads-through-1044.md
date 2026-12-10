@@ -92,3 +92,11 @@ Astra-exact-e68bc6c3-20261206。下列固定原文完整保留此前每次实际
 - 2026-12-10T01:15:04.052239+00:00；pure148812337553实际partial pull @7dae84bf578e036822e4a85b460e7785e71d2fbc；两规 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 同，root亲读diff空；失败即重实际pull，无force。
 
 - 2026-12-10T01:18:01.501603+00:00；pure148813814687实际partial pull @9ad114f439cafd622b9f7d0ccfbec9e1a5daf08e；两规 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 同，root亲读diff空；失败即重实际pull，无force。
+
+- 2026-12-10T01:23:02.358901+00:00；root新原生blob:none sparse后实际pull --rebase @a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 同，亲读diff空；不重复原结论。
+
+- 2026-12-10T01:24:16.169939+00:00；原生blob:none sparse实际pull --rebase @a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T01:24:34.054549+00:00；原生blob:none sparse实际pull --rebase @3838ab5d21bc243097bffd5dbcd2674b8e57a636；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T01:24:49.429595+00:00；原生blob:none sparse实际pull --rebase @befe45630a6310819bb22a3ff61f99ae3ef82d19；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
