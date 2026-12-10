@@ -1,18 +1,1 @@
-{
-  "source": {
-    "run_id": 46265413665,
-    "job_id": 141354170655,
-    "head_sha": "c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8",
-    "naturally_completed_at": "2026-11-29T13:05:11Z",
-    "expected_conclusion": "success",
-    "artifact_id": 15312130828,
-    "artifact_bytes": 49292848,
-    "artifact_sha256": "fc9ecc58bc7f95ae7b99319fd0b54b1839e437f6988f9045c483fcaa401bd7f9"
-  },
-  "original_request": "topics/visible-flex-new-mechanism/computations/request-r879-two-completed-worlds-and-full-new-material-20261129.json",
-  "source_request_bytes": 35956,
-  "source_request_sha256": "655446ef1af04bbe498fdb336105cdf5c47f9efdb14374ae37eb0905e42fae4b",
-  "original_ancestor_provider": "topics/visible-flex-new-mechanism/computations/r879-completed-R861-R864-and-R877-true-material-provider-20261129.json",
-  "scientific_terminal_without_lf_sha256": "85f1d13ec0d4709636f0ad008ed85c6b845e56f19f89f2cfbb0960ee7aee4eb6",
-  "scientific_terminal_without_lf": "{\"accepted\":0,\"completed\":false,\"continuous_whole_shell_proved\":false,\"current_q\":null,\"current_stage\":0,\"error\":\"ArithmeticError('positive material speed is unresolved')\",\"first_unstarted\":null,\"identity\":\"75cd4d93e024df3ac8a1d389ee8e5bc1ec9732f9dcf8f283f6e252fa3a3a4f1c\",\"independent_physical\":null,\"new_exclusive_seconds\":0.0,\"new_units\":0,\"next\":[\"measure both retained actual shapes on the new material\"],\"parents\":[52170,129203],\"physical\":null,\"validation\":null,\"warm_candidates\":[],\"work\":null}"
-}
+{"source":{"run_id":46265413665,"job_id":141354170655,"head_sha":"c828e7f7f8c27ddede0ac5ba948bdcb0650d71d8","naturally_completed_at":"2026-11-29T13:05:11Z","expected_conclusion":"success","artifact_id":15312130828,"artifact_bytes":49292848,"artifact_sha256":"fc9ecc58bc7f95ae7b99319fd0b54b1839e437f6988f9045c483fcaa401bd7f9"},"original_request":"topics/visible-flex-new-mechanism/computations/request-r879-two-completed-worlds-and-full-new-material-20261129.json","source_request_bytes":35956,"source_request_sha256":"655446ef1af04bbe498fdb336105cdf5c47f9efdb14374ae37eb0905e42fae4b","original_ancestor_provider":"topics/visible-flex-new-mechanism/computations/r879-completed-R861-R864-and-R877-true-material-provider-20261129.json","scientific_terminal_without_lf_sha256":"85f1d13ec0d4709636f0ad008ed85c6b845e56f19f89f2cfbb0960ee7aee4eb6","scientific_terminal_without_lf":"{\"accepted\":0,\"completed\":false,\"continuous_whole_shell_proved\":false,\"current_q\":null,\"current_stage\":0,\"error\":\"ArithmeticError('positive material speed is unresolved')\",\"first_unstarted\":null,\"identity\":\"75cd4d93e024df3ac8a1d389ee8e5bc1ec9732f9dcf8f283f6e252fa3a3a4f1c\",\"independent_physical\":null,\"new_exclusive_seconds\":0.0,\"new_units\":0,\"next\":[\"measure both retained actual shapes on the new material\"],\"parents\":[52170,129203],\"physical\":null,\"validation\":null,\"warm_candidates\":[],\"work\":null}"}

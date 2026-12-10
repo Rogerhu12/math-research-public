@@ -1,16 +1,1 @@
-{
-  "source_script": "scripts/r939_enclose_the_actual_cap_to_body_mismatch_on_both_spindle_rims_and_prove_two_complete_open_mixed_collar_strips.py",
-  "source_git_blob": "9086b8605961fd06c81d94b4895ae9e62851210d",
-  "dependency_blobs": {
-    "scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py": "0bb6afea5aef7fc9a10a942f587cac18fa263fe3",
-    "scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py": "760bf4210a60f982f381d41ec85fb7b80ccc34cd",
-    "scripts/r939_refine_only_the_unresolved_spindle_curvature_boxes_and_include_the_exact_compact_normal_fields.py": "0e6325dfa1d48671249cf3ce9d4e31d13ca3f51b"
-  },
-  "source_run": 47495688726,
-  "target_reach": 0.716,
-  "curvature_threshold": 1.3875,
-  "time_level": 3,
-  "angles": 192,
-  "scope": "Two entire analytic cap rims, every true angular material mark, and all intervening times. Compare the explicit Fourier body jets with the true spindle elliptic integral, then certify positive-width parts of the previously untested blend using the spherical metric and both connection terms. Include every compact physical correction with directed bounds on all five perturbation derivatives when the proposed radial strip enters a support.",
-  "interrupted_run": 47504740961
-}
+{"source_script":"scripts/r939_enclose_the_actual_cap_to_body_mismatch_on_both_spindle_rims_and_prove_two_complete_open_mixed_collar_strips.py","source_git_blob":"9086b8605961fd06c81d94b4895ae9e62851210d","dependency_blobs":{"scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py":"0bb6afea5aef7fc9a10a942f587cac18fa263fe3","scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py":"760bf4210a60f982f381d41ec85fb7b80ccc34cd","scripts/r939_refine_only_the_unresolved_spindle_curvature_boxes_and_include_the_exact_compact_normal_fields.py":"0e6325dfa1d48671249cf3ce9d4e31d13ca3f51b"},"source_run":47495688726,"target_reach":0.716,"curvature_threshold":1.3875,"time_level":3,"angles":192,"scope":"Two entire analytic cap rims, every true angular material mark, and all intervening times. Compare the explicit Fourier body jets with the true spindle elliptic integral, then certify positive-width parts of the previously untested blend using the spherical metric and both connection terms. Include every compact physical correction with directed bounds on all five perturbation derivatives when the proposed radial strip enters a support.","interrupted_run":47504740961}

@@ -100,3 +100,5 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - 2026-12-10 05:41 UTC / root：48480769461补完同0a95的512/768-bit真49模，113差范<1.083e−26、高精差<4.167e−65，峰残7.9538e−5不是求值精度损失；保实际系数，继续方程/空间方向，不重QR阈值。
 
 - 2026-12-10 05:47 UTC / root：D真全树审199898865B；新3a0abad6对该快照未变computations JSON仅去字符串外空白，原数字/字符串/次序逐字及Decimal核，普通原父保留。临时运行器替换已核实恢复，不重旧科学。
+
+- 2026-12-10 05:48:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际partial pull并核双README后，只紧排682份05:44快照中未变的旧computations JSON，回收989153B；完整参数/原字节/源和历史全保，维护run 48482180353，零旧科学重算，继续整域g与法管。

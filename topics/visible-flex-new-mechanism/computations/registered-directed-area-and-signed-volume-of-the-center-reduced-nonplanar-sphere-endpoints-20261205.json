@@ -1,13 +1,1 @@
-{
-  "source_script": "scripts/r939_bound_the_full_endpoint_areas_and_spatial_volumes_of_the_actual_nonplanar_spheres_from_rectangular_vector_moments.py",
-  "source_git_blob": "ef5eccbc24506b84cedd9d8808c18c3d88ecd659",
-  "dependency_blobs": {},
-  "previous_run": 47476173460,
-  "previous_artifact": 15913304398,
-  "previous_archive_sha256": "aca1de615bef2bb2dfb1421c773cec1953d6904aa4601864f7a0f544524f3611",
-  "previous_summary_sha256": "c52500b571c7245ba30306d6792549f6b52e372c5206eb4392a5f02f73763a9c",
-  "angular_bins": 160,
-  "radial_bins_per_piece": 18,
-  "analytic_normalized_target": ".000022",
-  "scope": "Restore the final 171 dyadic shape coefficients from the complete center-reduced family. For the mathematically defined analytic phase use its exact piecewise-polynomial derivative and normalized primitive. Eight positive Newton-Cotes nodes per radial panel enclose the vector area and its squared norm and the cubic signed volume using a Cauchy disk ten times the panel half-width. Each angular cell average is exact in 57 moment values. Jensen on each space rectangle bounds the true area from both directions. The two congruent round caps have equal areas and signed volumes and cancel from both differences. No old geometry mesh, SE3 integration, or optimization is repeated. Test the actual same-end absolute volume difference and the complete area obstruction to one common metric at every material registration."
-}
+{"source_script":"scripts/r939_bound_the_full_endpoint_areas_and_spatial_volumes_of_the_actual_nonplanar_spheres_from_rectangular_vector_moments.py","source_git_blob":"ef5eccbc24506b84cedd9d8808c18c3d88ecd659","dependency_blobs":{},"previous_run":47476173460,"previous_artifact":15913304398,"previous_archive_sha256":"aca1de615bef2bb2dfb1421c773cec1953d6904aa4601864f7a0f544524f3611","previous_summary_sha256":"c52500b571c7245ba30306d6792549f6b52e372c5206eb4392a5f02f73763a9c","angular_bins":160,"radial_bins_per_piece":18,"analytic_normalized_target":".000022","scope":"Restore the final 171 dyadic shape coefficients from the complete center-reduced family. For the mathematically defined analytic phase use its exact piecewise-polynomial derivative and normalized primitive. Eight positive Newton-Cotes nodes per radial panel enclose the vector area and its squared norm and the cubic signed volume using a Cauchy disk ten times the panel half-width. Each angular cell average is exact in 57 moment values. Jensen on each space rectangle bounds the true area from both directions. The two congruent round caps have equal areas and signed volumes and cancel from both differences. No old geometry mesh, SE3 integration, or optimization is repeated. Test the actual same-end absolute volume difference and the complete area obstruction to one common metric at every material registration."}

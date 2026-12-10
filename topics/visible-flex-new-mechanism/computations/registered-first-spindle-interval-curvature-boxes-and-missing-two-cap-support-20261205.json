@@ -1,17 +1,1 @@
-{
-  "source_script": "scripts/r939_complete_the_missing_opposing_cap_support_and_classify_the_first_continuous_curvature_boxes_of_the_spindle_movie.py",
-  "source_git_blob": "7215b4e13d996eba14e544cb3ce1d77aab20920b",
-  "dependency_blobs": {
-    "scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py": "0bb6afea5aef7fc9a10a942f587cac18fa263fe3",
-    "scripts/r939_bound_every_opposite_spindle_cap_chord_by_the_round_disk_support_and_its_certified_nonround_error.py": "ea9794c1f436cd63241649f6de1de7131bd7e47d",
-    "scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py": "760bf4210a60f982f381d41ec85fb7b80ccc34cd"
-  },
-  "source_run": 47497992349,
-  "source_archive": 15923392138,
-  "source_sha256": "e8caf504b8dd4254fbf54a0ecaa58cd38732069351b3c839e8524b184ee9115a",
-  "angles": 96,
-  "max_level": 7,
-  "curvature_threshold": 1.3875,
-  "target_reach": 0.716,
-  "scope": "Retain all prior directed controls. Compare the true nonround caps to their matching round disks on the only time interval without a sufficient cross-distance bound. Then enclose all six native jets needed for both curvature signs on space-time boxes of the pure Cartesian core that avoid compact corrections. Export the unresolved address list. The mixed collars and boxes intersecting a correction keep their own outstanding curvature proof."
-}
+{"source_script":"scripts/r939_complete_the_missing_opposing_cap_support_and_classify_the_first_continuous_curvature_boxes_of_the_spindle_movie.py","source_git_blob":"7215b4e13d996eba14e544cb3ce1d77aab20920b","dependency_blobs":{"scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py":"0bb6afea5aef7fc9a10a942f587cac18fa263fe3","scripts/r939_bound_every_opposite_spindle_cap_chord_by_the_round_disk_support_and_its_certified_nonround_error.py":"ea9794c1f436cd63241649f6de1de7131bd7e47d","scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py":"760bf4210a60f982f381d41ec85fb7b80ccc34cd"},"source_run":47497992349,"source_archive":15923392138,"source_sha256":"e8caf504b8dd4254fbf54a0ecaa58cd38732069351b3c839e8524b184ee9115a","angles":96,"max_level":7,"curvature_threshold":1.3875,"target_reach":0.716,"scope":"Retain all prior directed controls. Compare the true nonround caps to their matching round disks on the only time interval without a sufficient cross-distance bound. Then enclose all six native jets needed for both curvature signs on space-time boxes of the pure Cartesian core that avoid compact corrections. Export the unresolved address list. The mixed collars and boxes intersecting a correction keep their own outstanding curvature proof."}

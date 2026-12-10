@@ -1,17 +1,1 @@
-{
-  "source_script": "scripts/r939_inspect_and_enclose_only_the_remaining_deep_spindle_curvature_cells_in_an_adapted_tangent_basis.py",
-  "source_git_blob": "7220c01f02c661cdb1a0a9c45fd229cbfbc1ca83",
-  "dependency_blobs": {
-    "scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py": "0bb6afea5aef7fc9a10a942f587cac18fa263fe3",
-    "scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py": "760bf4210a60f982f381d41ec85fb7b80ccc34cd",
-    "scripts/r939_refine_only_the_unresolved_spindle_curvature_boxes_and_include_the_exact_compact_normal_fields.py": "0e6325dfa1d48671249cf3ce9d4e31d13ca3f51b"
-  },
-  "source_run": 47500453867,
-  "source_boxes_artifact": 15923554137,
-  "source_boxes_hash": "73b47ba0023ac8e5a2c8796ad780398dcc25f425ea6dbcdc82689ed7e810f5f2",
-  "target_reach": 0.716,
-  "curvature_threshold": 1.3875,
-  "depth": 5,
-  "scope": "Use a new exact dyadic tangent basis to examine only the existing depth-five undecided cells. Independently read each actual midpoint, locate the largest observed principal curvature, and save all remaining cells unchanged for possible further refinement.",
-  "completed_level": 5
-}
+{"source_script":"scripts/r939_inspect_and_enclose_only_the_remaining_deep_spindle_curvature_cells_in_an_adapted_tangent_basis.py","source_git_blob":"7220c01f02c661cdb1a0a9c45fd229cbfbc1ca83","dependency_blobs":{"scripts/r939_check_both_signs_of_the_principal_curvature_tensor_on_whole_spindle_parameter_boxes.py":"0bb6afea5aef7fc9a10a942f587cac18fa263fe3","scripts/r939_enclose_every_time_control_and_all_three_meridional_jets_of_the_complete_fourier_spindle_body.py":"760bf4210a60f982f381d41ec85fb7b80ccc34cd","scripts/r939_refine_only_the_unresolved_spindle_curvature_boxes_and_include_the_exact_compact_normal_fields.py":"0e6325dfa1d48671249cf3ce9d4e31d13ca3f51b"},"source_run":47500453867,"source_boxes_artifact":15923554137,"source_boxes_hash":"73b47ba0023ac8e5a2c8796ad780398dcc25f425ea6dbcdc82689ed7e810f5f2","target_reach":0.716,"curvature_threshold":1.3875,"depth":5,"scope":"Use a new exact dyadic tangent basis to examine only the existing depth-five undecided cells. Independently read each actual midpoint, locate the largest observed principal curvature, and save all remaining cells unchanged for possible further refinement.","completed_level":5}
