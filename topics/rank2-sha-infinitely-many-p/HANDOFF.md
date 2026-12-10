@@ -27,3 +27,9 @@
 原未旋转norm N² shell全部角的最小共同分母满足log D_N≪N²P_N√(loglog N/log N)，3/2密度上筛保全部split外素。原CV/VV两真实旧tensor、角幂−n/2及反演给同一有理比值同时逼h_n(C)/h_n(V)，精度h_p+1+v_p n−Σ_{q≠p}v_p(q+1)。未除的整矩阵有共用行列分母；原entrywise reference分子仍保留，未偷作quadratic容量界。[完整证明](results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md)。
 
 实际同步：2026-12-10 07:29:19 UTC，Actions run 48496026533 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3ab98a517a1feed789d32b130d82f28f0ff31264**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1578补证：Tame central values exclude large split primes from every original Hankel ideal
+
+存在绝对ε=10^−5，充分大split q若gcd(L,q−1)≤q^ε，则真实J_m(L)在q对全部m均为零。完整tame子群folded AFE配截断mollifier得实际目标非零中心，物理reference只需branch非恒零；原anti-diagonal可连同其中心零所致更强pole及inner-ball误差一并处理。以e=(q−1)/g的原子网格转回native Le，合固定h给split容量对L的固定幂上界。惯性部分及更小全局界未付。[完整证明](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md)。
+
+实际同步：2026-12-10 07:29:22 UTC，Actions run 48496026533 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7745b8f4976cc7ef466856a5f540e0ce178903be**；相对前次已读提交，根 README 与本课题 README diff 均为空。
