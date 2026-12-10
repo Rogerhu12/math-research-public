@@ -1,0 +1,10 @@
+{
+  "true": [
+    "certified-true-terminal-normal-center-cauchy-boxes-65536.npz",
+    "063cf7762e783af592c0e89014385fb186cb714d0975418a03cf19c39faedab5"
+  ],
+  "finite": [
+    "finite-fixed-material-terminal-position-frame-and-curvatures-on-the-new-stronger-beta-rim.npz",
+    "25200fe11f33a90b494721e4864a54b837fd42ca0204e48b4d106a430e13cbab"
+  ]
+}

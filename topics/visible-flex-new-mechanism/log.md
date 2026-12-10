@@ -428,3 +428,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[新极高必要式](results/R940-a-horizontal-sign-on-the-rim-alone-forces-a-diameter-violating-polar-height-on-the-424-positive-disk.md)：若上半口ω_y≥0，4.24需极高差>3.17，超原标窗；实口符号待证。
 
 - A：[反向长端与单极三层](notes/2026-12-10-reversing-the-long-end-and-pricing-the-physical-radial-disk-with-exact-pole-closure.md)：新口ω_y最小−.01938，独立Gram峰新.14345、旧.13078；极闭但焦与尺寸失败，改释全肩与径曲率符号。
+
+- B：在同一较强负带口上用三维凸供体改变整张正帽，独立谐盘三个度量分量RMS由.254385降至.222469，两镜支持积分的真差区间仍跨零。见[空间供体段](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。

@@ -1,8 +1,8 @@
-name: Move spatial convex donors with the true Beta rim metric and equal meridians
+name: Enclose both horizontal material rotation components on the true stronger Beta mouth
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-three-dimensional-donor-variation-with-the-true-beta-rim-metric-and-meridians.json
+      - topics/visible-flex-new-mechanism/computations/20261210-true-rotation-component-and-required-polar-height-on-the-stronger-beta-rim.json
 permissions:
   contents: read
   actions: read
@@ -14,14 +14,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_complete_equal_meridian_beta_cap_in_its_actual_harmonic_disk_with_both_axes_preserved.py
-            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_stronger_beta_rolling_rim_by_two_orders_of_arclength_integration.py
-            /topics/visible-flex-new-mechanism/scripts/r940_move_spatial_convex_donors_with_equal_mirror_meridians_on_the_stronger_beta_disk.py
-            /topics/visible-flex-new-mechanism/scripts/r940_construct_the_full_equal_meridian_beta_cap_with_recessed_balls_and_bracket_its_spatial_rays.py
-            /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_transverse_beta_cap_by_harmonic_boundary_energy_shape_derivatives.py
-            /topics/visible-flex-new-mechanism/scripts/r940_separate_the_actual_rolling_rim_smoothing_from_the_convex_interior_donor_on_the_beta_disk.py
-            /topics/visible-flex-new-mechanism/computations/20261210-three-dimensional-donor-variation-with-the-true-beta-rim-metric-and-meridians.json
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_two_horizontal_rotation_components_and_pole_height_on_the_true_stronger_beta_mouth.py
+            /topics/visible-flex-new-mechanism/computations/20261210-true-rotation-component-and-required-polar-height-on-the-stronger-beta-rim.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -29,21 +23,14 @@ jobs:
           artifact-ids: 16407172200
           merge-multiple: true
           path: input
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48551837156
-          artifact-ids: 16407374481
-          merge-multiple: true
-          path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy python-flint
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_move_spatial_convex_donors_with_equal_mirror_meridians_on_the_stronger_beta_disk.py topics/visible-flex-new-mechanism/computations/20261210-three-dimensional-donor-variation-with-the-true-beta-rim-metric-and-meridians.json report input
+          python -m pip install --only-binary=:all: numpy python-flint
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_test_the_two_horizontal_rotation_components_and_pole_height_on_the_true_stronger_beta_mouth.py topics/visible-flex-new-mechanism/computations/20261210-true-rotation-component-and-required-polar-height-on-the-stronger-beta-rim.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-stronger-beta-spatial-donor-movement
+          name: actual-true-stronger-beta-rotation-components
           path: report/
