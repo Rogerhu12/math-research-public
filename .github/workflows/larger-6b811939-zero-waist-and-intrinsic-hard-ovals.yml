@@ -17,7 +17,7 @@ jobs:
         input: ["analytic"]
     env:
       GH_TOKEN: ${{ github.token }}
-      ORIGINAL_BUNDLE: 1766ce441f2e96c3b144484ebe5ba2a9b2425e06
+      ORIGINAL_BUNDLE: 10a1983822f03b1701b8261e7148bc5642e5b33c
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "1"
       OMP_NUM_THREADS: "1"
@@ -112,7 +112,7 @@ jobs:
                   D=big(D,2*rootupper(hi(r2)+hi(abs(zbox))**2))
                   C=big(C,big(ub.sqrt()/ed,abs(dp)/(ub.sqrt()*ed)))
                   z=finite(z+h*dz)
-              pi=I.pi();w=pi/(2*N)
+              pi=Z.pi();w=pi/(2*N)
               length=I(0)
               for j in range(N):
                   theta=hull(j*w,(j+1)*w)
@@ -123,7 +123,7 @@ jobs:
           
           
           def oval(C,b,M):
-              C,b=I(C),I(b);pi=I.pi()
+              C,b=I(C),I(b);pi=Z.pi()
               eta=(1-b)/(C-b);modes=[]
               for j in range(1,M+1):
                   aj=(C-b)*(1-I(j)/(M+1))*(pi*j*eta).sin()/(pi*j*j)
