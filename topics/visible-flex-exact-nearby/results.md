@@ -295,3 +295,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真盘混合曲率的标量 Dirichlet 方程](results/R634-a-scalar-dirichlet-potential-and-rim-barriers-for-the-actual-mixed-data.md)，全盘有比较，两端实际混合行径向曲率有正下界，南盘满足积分差时还有上界。
 
 - **已证明** [R634 原锁度量南盘全幅接收真实混合曲率](results/R634-the-whole-actual-southern-mixed-coefficient-at-full-size.md)，旋转积分>.618，实际振幅<.606，真实混合函数在完整正盘上已精确实现。
+
+- **已证明** [R634 北真根外的快速正弯和球盘全幅接收](results/R634-crossing-the-meridian-maximum-outside-the-actual-northern-turn.md)，仅改北外度量，越过半径极大仍保完整空间周期，新口全部混合行可在真球冠度量上实现。
