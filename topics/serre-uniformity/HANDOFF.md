@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2d7d19d003344e9a2af38fdc07bab72b6a5b26c6。
+最近读过 README 的提交：9d5c754daff3ae81412570ef7bf481c3c9b86efc。
 
 ## 近期已证明
+
+- **R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels**（已证明）：[完整证明](results/R2119-separating-two-cubic-kernels-on-slowly-growing-gaussian-levels.md)。任意两大高斯层三次核不同则两互补导子各 ≫P^{4exp(2/3)/9−ε}，不要求两层相对 P 的幂次下界。对全体 U>1 得 U≫P^{2exp(2/3)/3−ε}，剥掉全部系数后仍有效增长。
 
 - **R2119-the-whole-gaussian-level-at-nontriple-positive-contact**（已证明）：[完整证明](results/R2119-the-whole-gaussian-level-at-nontriple-positive-contact.md)。实际高斯域、正三次接触 U>1。任意已达层合积 P 给有效 U≫P^{4exp(2/3)/9−ε}。同四次部、同三次核、两者均同的子积分别有更强指数。正接触合支撑剥掉全部所选系数仍有效增长。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent**（已证明）：[完整证明](results/R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent.md)。任意原 K、整或非整 J、p≡1 mod 3。原三次域上三同源 Selmer 线可提升到对偶满三 Selmer 群，当且仅当有限个迹零对角三次式之一处处可解。普通理想类检验失败即迫原线在 Cassels–Tate 根基外，三同源 Sha 至少二维，满三 Selmer 上界省二。两侧所有线皆可检验。
 
-- **R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three.md)。任意实际 K、整或非整 J、p≡1 mod 3 的每个宽六靶。原二标 S₃ 线都在首侧三同源及满三 Selmer 群中，原三次域迹零范型处处表示 2s/b。秩零则原线进入 Sha[φ]，解析秩零则 Sha[3] 至少二维。
-
 ## 当前缺口和工作文件
 
-分开比较任意两大层的三次部之积与商，使导子下界在互补支撑上同时起作用。
+用同一素理想筛比较四次部的二次差，合并各大层共同或不同的两类核，再处理 U=1。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
