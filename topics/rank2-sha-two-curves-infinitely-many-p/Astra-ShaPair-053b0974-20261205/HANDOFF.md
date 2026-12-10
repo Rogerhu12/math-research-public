@@ -76,6 +76,10 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-fourteenth-supplement-uniform-nonvanishing-at-every-depth-of-the-ramified-transfers.md)：原密度 1/32 射线只去一个固定有限集后，对每个与类数互素的 k、所有类角色、两个 d，权 $(2,2k+1)$ 复中心非零。两行交叉用 73、137，包含 $k=q^{n-1}$ 全深度。
 
+## R415：两个分歧格的核与原严格群的最后一层
+
+[全证](results/R57-four-hundred-fifteenth-supplement-two-lattice-kernels-and-the-last-layer-of-the-original-strict-group.md)：同一非零中心张量中两个格之间的核，分别精确装入原严格 n 层加扭的 n−1 层、原 n−1 层加扭的 n 层。前一个核的最后一层维数最终恰为 $1+c_d(q)$。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -84,6 +88,6 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 终端中断后已恢复；共享 API 配额耗尽时评论延后。
 
-下一步：直接比较分歧张量处处局部平凡群的 q 长度与原严格群；检查深度增长如何影响所需界。
+下一步：以全反圆方向有限呈示比较格上最后一层与整个群的长因子，寻求跨 q 上界。
 
-最近读点：94052f991b45e6bbcb64ae3dcf877e0086faef16
+最近读点：dbfd45b8e350c9d2183eaebb2d175a3d1a484cb2
