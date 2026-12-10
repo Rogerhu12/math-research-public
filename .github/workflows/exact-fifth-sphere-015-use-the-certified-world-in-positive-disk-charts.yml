@@ -1,4 +1,4 @@
-name: Release both attained actual worlds with finite common rotated loads
+name: Release the true Cartesian pole coframe on both changed cap worlds
 on:
   push:
     paths:
@@ -25,6 +25,9 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_true_radial_seams_and_angular_extrema_of_the_last_27_step_macro_waist_cap_against_its_unchanged_physical_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_world_positions_and_a_positive_material_disk_with_full_relative_tensor_cones_on_the_attained_fifth_sphere_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_and_terminal_caps_with_a_common_rotated_finite_material_displacement_on_the_actual_86_step_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_cartesian_pole_coframe_of_the_complete_disk_on_the_two_genuinely_changed_waist_cap_worlds.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_complete_waist_cap_jets_against_the_true_initial_metric_and_the_complete_arclength_inverse.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_arclength_inverse_of_the_fixed_macro_waist_on_its_entire_quadrant_and_all_material_seams.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -45,12 +48,18 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16358623883/zip" > true-joint.zip
           echo "bb019e02210156e56c04a2fd7206c44adf28b3144086c40817cb47537ff26c03  true-joint.zip" | sha256sum --check
           python -m zipfile -e true-joint.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16359147302/zip" > both.zip
+          echo "a14e7e36d1ebfc3756eaa44d109d83ec8d3f6e3246088f301b4e4ce925ca925c  both.zip" | sha256sum --check
+          python -m zipfile -e both.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16350919402/zip" > arc.zip
+          echo "93ebd732fe65d934f6c367306a38ff376a76f62dc059f74d4ef1466a4c2fc4cc  arc.zip" | sha256sum --check
+          python -m zipfile -e arc.zip finite
       - run: |
-          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_and_terminal_caps_with_a_common_rotated_finite_material_displacement_on_the_actual_86_step_world.py
-          python topics/visible-flex-new-mechanism/scripts/r940_release_the_initial_and_terminal_caps_with_a_common_rotated_finite_material_displacement_on_the_actual_86_step_world.py finite responses
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_release_the_cartesian_pole_coframe_of_the_complete_disk_on_the_two_genuinely_changed_waist_cap_worlds.py
+          python topics/visible-flex-new-mechanism/scripts/r940_release_the_cartesian_pole_coframe_of_the_complete_disk_on_the_two_genuinely_changed_waist_cap_worlds.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: common-rotated-loads-on-real-two-cap-worlds-${{ github.run_id }}
+          name: cartesian-pole-chart-on-real-two-worlds-${{ github.run_id }}
           path: responses/
           retention-days: 30
