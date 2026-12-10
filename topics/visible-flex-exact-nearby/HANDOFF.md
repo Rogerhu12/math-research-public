@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T08:35:03.651380+00:00。未完成，继续闭题。**
-[截至00c0ade的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/00c0ade50c83edcfa0d15e4cd529f5a9920f095f/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T08:45:14.180068+00:00。未完成，继续闭题。**
+[截至4aef722的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/4aef7226bc5797bece8cb0725983e5d46e784c6a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T08:35:03.651380+00:00@00c0ade50c83edcfa0d15e4cd529f5a9920f095f**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T08:45:14.180068+00:00@487bf2d4d5f6994e7b3304a270c8a711b9a47365**，两规diff空；下次实际pull不迟于一小时。
 原生ENOSPC/重连及接口403历史见固定交接；现原生已续。逐次比较与CI读规均在台账。
 
 ## 固定对象和四个真正缺口
@@ -44,7 +44,7 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 
 [裸源同宽全频](notes/2026-12-10-e68bc6c3-R633-the-complete-Gauss-density-at-fixed-angular-width.md)物理A_.00114的六标量+三metric各.001；强二阶SS/SM/MM<197420/1006524/2007295。弱体三行见表；边通量单保。未把指定响应的窄带sup当A范数。
 
-[原中心同宽有界输出](notes/2026-12-10-e68bc6c3-R633-a-bounded-output-with-the-exact-physical-derivative.md)在R607 κ_A=0用Π=P2100+(I−P2100)J_A P708 J_A⁻¹，令T=(I+Q+∂θ M_XΠ)R。完整一阶与原type-fixed逐项相同，真八槽与三metric各.001上实L²输出逆<84，等价裸增强零；同宽A_.00114有SS/SM/MM/Sκ/Mκ全价及无6366的弱角测试。**84仅为输出**，其余全逆及强球未付。
+[原中心同宽有界输出](notes/2026-12-10-e68bc6c3-R633-a-bounded-output-with-the-exact-physical-derivative.md)在R607 κ_A=0用Π=P3600+(I−P3600)J_A U J_A⁻¹，U保708及两侧196维原Möbius极点空间（纠正00c0ade中物理阶数），令T=(I+Q+∂θ M_XΠ)R。完整一阶与原type-fixed逐项相同，真八槽与三metric各.001上实L²输出逆<64，等价裸增强零；同宽A_.00114有SS/SM/MM/Sκ/Mκ全价及无10866的弱角测试。**64仅为输出**，其余全逆及强球未付。
 
 ## 同零族与几何
 
@@ -52,4 +52,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 08:36:29 UTC @7a6ebf8e685cec76bb972f390549ae7e8ff1d05c; not a native pull.
+API rule/tree check 2026-12-10 08:45:19 UTC @487bf2d4d5f6994e7b3304a270c8a711b9a47365; not a native pull.
