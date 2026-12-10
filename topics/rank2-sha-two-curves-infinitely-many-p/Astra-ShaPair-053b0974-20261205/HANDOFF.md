@@ -52,8 +52,8 @@ R320另两次实际pull：c37caa974a0bdab4ef610f13d3844e2008b3616c 09:11:51、38
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 54af5f90f21249c2d46eacc9537ad605d386c2a4
-- native_public_pull_observed_utc: 2026-12-10 09:39:57 UTC
+- native_public_read_commit: 535fdb7632a59a0fd8ebfbbcb5b62ba039dde00b
+- native_public_pull_observed_utc: 2026-12-10 09:40:12 UTC
 
 之前逐次规则读点和双库实际同步完整记录见[上期交接](https://github.com/Rogerhu12/math-research-public/blob/48864e4ed9e6aceb66b620078af5c44014b9a783/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/HANDOFF.md)，近次公库Actions 399cae3b995dbc91b60a03034f514fdf14f8833c 08:49:37 UTC，私库08:53:05 UTC后，09:20:26 UTC已重新用稀疏索引实际拉取，私有读点另在本地交接，根规则同，干净。每次pull只读README变更，双库每小时至少一次，计划09:48提前再同步。H<10000B、open<30000B、单文<100000B、log条≤5行，逐结论推，nFF即重基再推。仍在工作。
 
