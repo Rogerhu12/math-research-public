@@ -28,7 +28,7 @@
 
 ## C exact jet extension
 
-第五球以第114初形诱导度量为靶，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标排除任意共同靶 $\epsilon\le .01520826875$。新终腰严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$。两步转角/中心后末三Gram误差 $2.42199$。八步空间切向使独网末焦比降至 $1.44291$、普通足 $1.42326$，三Gram误差反升至 $2.93060$；角向误差 $1.34\times10^{-15}$。沿同一真腰继续校正径向与混合项。[新终腰与闭帽](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。另一个收缩初形的完整帽续到宏参 $.17336831917$；途中物理时 $.18623376$ 的实格谱误差 $.0647780$、焦比 $.998866$。尚缺全宏同一度量与连续管。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
+第五球以第114初形诱导度量为靶，$2.05084207789<D_0<2.06212707232$。旧终腰离轴双标排除任意共同靶 $\epsilon\le .01520826875$。新终腰严格 $\delta_{mat}>.62127229997>.3D_0$、$\delta_E>.31417896072$。两步转角/中心后末三Gram误差 $2.42199$。八步闭合纬切向后，完整子午线与同一极帽平移将独网末三Gram谱误差从 $2.93097$ 降至 $2.55218$；角向误差 $.032534$，焦比 $1.50698$、普通足 $1.42028$，仍欠厚度。[新终腰与闭帽](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。另一个收缩初形的完整帽续到宏参 $.17336831917$；途中物理时 $.18623376$ 的实格谱误差 $.0647780$、焦比 $.998866$。尚缺全宏同一度量与连续管。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。
 
 ## D cap　Bour闭环的全局共同度量
 

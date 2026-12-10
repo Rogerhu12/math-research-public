@@ -184,6 +184,7 @@ def initial_state(root,aux):
 
 def main(root,aux,out):
     bank,me=initial_state(root,aux)
+    print('SAVED MERIDIAN POSITION AND BOTH DERIVATIVE AUDITS',me['mixed_Hessian_check'],me['independent_y_differences'],me['angular_position_differences'],flush=True)
     B=bank(25,121,.375,10,5);H=bank(39,199,.635,13,6)
     out.mkdir(exist_ok=True);file=out/'physical-clamped-full-cap-frame-correction-on-the-fixed-initial-metric.json'
     x=np.zeros((4,N_SH,3));held=np.unique(np.r_[np.linspace(0.,1.,17),KN])

@@ -1,4 +1,4 @@
-name: Integrate full spatial meridians with a common polar patch on the attained marked cap
+name: Correct the full macro cap by a physical polar frame and both signed curvature and distance responses
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_full_spatial_meridians_with_prescribed_radial_speed_and_one_common_polar_patch_on_the_attained_macro_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_delay_the_actual_marked_cap_at_each_material_depth_and_restore_its_full_closed_spatial_angular_tangent.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py
@@ -280,15 +281,23 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16409690407/zip" > attained-depth-clock.zip
           echo "cfe4604a34bca5e414f44adfc0db9897fdf30536e48ce8807944f1f93921ccf3  attained-depth-clock.zip" | sha256sum --check
           python -m zipfile -e attained-depth-clock.zip auxiliary
-      - name: Match the actual meridian endpoints and reprice all metric and curvature entries
+      - name: Restore verified closed-meridian-world input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16412625089/zip" > closed-meridian-world.zip
+          echo "ea60a1e2584b57d4069a793ae10df192a9c2bf7dba8dc38b8be94fcffde3e7a7  closed-meridian-world.zip" | sha256sum --check
+          python -m zipfile -e closed-meridian-world.zip auxiliary
+      - name: Move the same attained cap using its real two-frame and rolling contact derivatives
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_integrate_the_full_spatial_meridians_with_prescribed_radial_speed_and_one_common_polar_patch_on_the_attained_macro_cap.py
-          python r940_integrate_the_full_spatial_meridians_with_prescribed_radial_speed_and_one_common_polar_patch_on_the_attained_macro_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py
+          python r940_move_the_actual_complete_macro_cap_by_a_polar_frame_dirichlet_step_with_the_signed_normal_curvature_derivative.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: common-polar-patch-and-inhomogeneous-spatial-meridians-of-the-actual-cap-${{ github.run_id }}
+          name: whole-macro-cap-corrected-by-physical-frames-and-both-signed-contact-responses-${{ github.run_id }}
           path: responses/
           retention-days: 30
