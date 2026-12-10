@@ -1,0 +1,141 @@
+name: R634 eleven complete material groups and two impulse multipliers
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-eleven-material-groups.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reactions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 29
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_actual_turn_impulse_derivatives.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_eleven_group_partition.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_scalar.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_inner.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_taylor.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r508_material_field.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/root_density_derivatives.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_positive_poisson.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/nonlinear_optical_exterior_mass.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/nonlinear_optical_root_mass.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/p24_turning_shoulders.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/p24_wave_exterior.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r518_pointwise_root_body.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r518_continuous_body_defect.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/verified_finite_cap_trial.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/verified_material_wave_panels.py
+
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - name: Verify and unpack the four original receipts and the root archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p work
+          python - <<'PY'
+          from pathlib import Path
+          import subprocess,hashlib,zipfile,io
+          root=Path('work')
+          pins={
+              16274223312:'fcbc5e8f216686ef5726bab573c31e71e134ef3aed68591a1a2de18e9b5b0650',
+              16305342573:'d1e50e28ff15121d27d7a162a2e00e8068008174ff47801792e9031c9ec07270',
+              16390438065:'6308152feea9d84a5598ee92ccb4003ffa591c1ffc2039609ef6eb74283bd7a2',
+              16390919589:'6603442bd195afe0f1f3c2df876b351001f53e2de94e44a86028162815743e03',
+              16351097741:'014c65216b029c83e6127d1ab312388212b4d21fbace913bdfa70c5c904396f9'}
+          save={'actual-r607-bivariate-jets.npz','r607-wave-clock.json','meta.json','jets.bin',
+                'two-complete-cap-price-tables.json','actual-three-cap-reactions.json','lower-complete-cap-forms.json',
+                'correlated-nine-keep.txt','complete-eight-group-exterior.json'}
+          def collect(buf):
+              with zipfile.ZipFile(io.BytesIO(buf)) as z:
+                  for n in z.namelist():
+                      name=Path(n).name
+                      if name in save:
+                          dest=root/name
+                          assert not dest.exists(),name
+                          dest.write_bytes(z.read(n))
+                      elif name in {'16189166166.zip','16202371315.zip','eight.zip'}:
+                          collect(z.read(n))
+          for number,sha in pins.items():
+              data=subprocess.check_output(['gh','api',f'repos/${{ github.repository }}/actions/artifacts/{number}/zip'])
+              assert hashlib.sha256(data).hexdigest()==sha,(number,sha)
+              collect(data)
+          assert all((root/s).is_file() for s in save)
+          PY
+      - name: Measure the real multiplier and restore both directions of the complete comparison
+        env:
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          set -euo pipefail
+          notes=topics/visible-flex-exact-nearby/notes
+          src="$notes/r508_physical_material_integral"
+          python -c 'import numpy' || python -m pip install numpy
+          python "$src/r634_actual_turn_impulse_derivatives.py" work > work/replayed-root-derivatives.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          g=json.loads(Path('work/replayed-root-derivatives.json').read_bytes())
+          print('R634_REAL_IMPULSE_REPLAY',json.dumps(g,sort_keys=True))
+          for row,(a,b) in zip(g['endpoints'],[(5.485,4257),(.604,893)],strict=True):
+              assert row['m1']<a and row['m2']<b
+          PY
+          node "$notes/2026-12-10-e68bc6c3-R634-eleven-physical-rectangles.mjs" work work/lower-complete-cap-forms.json work/replayed-root-derivatives.json work/eleven-arms.json
+          python "$src/r634_eleven_group_partition.py" work/eleven-arms.json work/complete-eight-group-exterior.json work/correlated-nine-keep.txt work > work/comparison.json
+          cat work/comparison.json
+          sha256sum work/eleven-arms.json work/eleven-add.txt work/eleven-retained.txt work/comparison.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eleven-material-groups-${{ github.run_id }}
+          path: |
+            work/eleven-arms.json
+            work/comparison.json
+            work/eleven-retained.txt
+            work/eleven-add.txt
+            work/replayed-root-derivatives.json
+          retention-days: 7
+          if-no-files-found: error

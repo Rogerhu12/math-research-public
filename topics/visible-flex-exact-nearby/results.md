@@ -5,3 +5,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 ## 新增结论
 
 - [R634真复脚质量](results/R634-the-correlated-complex-potential-on-a-wide-material-foot.md)：5696物理子行和两真脚的.00042复域，单脚<19112，展平<39600。两端全帽反应与余系统另接。
+
+- [十一组及原两方向](results/R634-eleven-angular-groups-with-two-physical-pressure-primitives.md)：真两端冲量和双帽的物理/光学分段，44个严格主元。从53551迹再去8638；前四组含中间反馈压缩<1/548，合法消去原两物理向，**现余44914=44913迹+三控−两物理方向**。 原两完整方向det<−10.3209，产品逆<4118300；不表示剩余可逆。

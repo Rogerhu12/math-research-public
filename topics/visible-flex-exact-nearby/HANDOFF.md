@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T10:38:19.386131+00:00。未完成，继续闭题。**
-[截至67bd5cf的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/67bd5cfed05dfbf655568b99042e42c346847279/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至5fd63bd的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/5fd63bdbdea23e5577e341d54cdd1dcf77d98734/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -13,7 +13,7 @@
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**53552真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**44914真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 全有限边界与完整物理传播
@@ -23,10 +23,10 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 [有号压力](notes/2026-12-10-e68bc6c3-R634-the-signed-physical-pressure-and-its-ordered-response.md)−B(V_A)≥.00004420I，全λ高Galerkin与λ1导数见前交接；非边界逆。
 R634非齐强接收1.524e22 D+瞬时Hss项见前交接。
 原窄袖与八组24主元及另两方向见前交接。共同时间CI48508857657成功。
-[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，当时余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。
-[R634九组再去两物理向](results/R634-two-physical-coordinates-in-the-nine-set-exterior.md)：共同带损hS<.168、hN<.100，保全部中间史。40000起四臂封闭，det<−4.59594，二向逆<2.861；**余53552=53551迹+三控−两物理方向**。
+九组与原双向见前交接。
+[十一组及原两方向](results/R634-eleven-angular-groups-with-two-physical-pressure-primitives.md)：真两端冲量和双帽的物理/光学分段，44个严格主元。从53551迹再去8638；前四组含中间反馈压缩<1/548，合法消去原两物理向，**现余44914=44913迹+三控−两物理方向**。
 
-[R634同锁宽标签](results/R634-the-actual-inverse-labels-and-physical-arms-from-30000.md)：原北目标导数沿虚高积分，逐格原物理域不增，真逆共同宽.00141。30000起南北双臂≤1.186785/71.104544；低段压缩≤1/548时可合法再去两向，尚需接全矩阵。
+[R634同锁宽标签](results/R634-the-actual-inverse-labels-and-physical-arms-from-30000.md)：原北目标导数沿虚高积分，逐格原物理域不增，真逆共同宽.00141。30000起南北双臂≤1.186785/71.104544；低段压缩≤1/548时可合法再去两向，已接十一组。
 
 [R634真复脚质量](results/R634-the-correlated-complex-potential-on-a-wide-material-foot.md)：5696物理子行和两真脚的.00042复域，单脚<19112，展平<39600。两端全帽反应与余系统另接。
 
@@ -63,4 +63,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 10:45:24 UTC @a57ce00f7b343965d3a136194348d5ecc3de32c7; not a native pull.
+API rule/tree check 2026-12-10 10:45:33 UTC @5fd63bdbdea23e5577e341d54cdd1dcf77d98734; not a native pull.
