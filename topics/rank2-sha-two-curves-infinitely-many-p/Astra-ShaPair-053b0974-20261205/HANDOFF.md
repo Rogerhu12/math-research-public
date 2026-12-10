@@ -16,45 +16,9 @@ R399–402：两行及参照都取固定一元 theta 的整根；普通处四次
 
 R407–410：真比值与任一固定移位逃出所有代数曲线；高度计数为次幂。角频率的定量分离给出多素数同时匹配时真分母超过全部原阶乘积的权。R411：固定椭圆极点及全体普通差分，原整根 Hankel 行列式首项饱和。R412：高斯固定除子选出全体匹配素数，非零有理外推共同逼近两类原导数。
 
-## R413：固定权三伴随与原严格 Kummer 类
+R413–415：分歧研究素数同一非零 Rankin 张量两格核分离原严格群最后一层。R416–417：分歧圆盘反射迫双零及二次数字。R418–420：任意多指定素数同时装入权 (2,5) 非零系统，另可固定域变权全深转移；两原行中心比为 30003 乘平方。
 
-[全证](results/R57-four-hundred-thirteenth-supplement-fixed-weight-rankin-companions-and-actual-strict-kummer-classes.md)：密度 1/32 的 q 上，两行同一权三 CM 伴随的 (2,3) 卷积中心非零。两原严格 Selmer 模 q 真注入各自分歧 Rankin 格的处处局部平凡子群；高深度有权 $2q^{n-1}+1$ 的注入。
-
-## R414：原严格群全深度的统一中心非零
-
-[全证](results/R57-four-hundred-fourteenth-supplement-uniform-nonvanishing-at-every-depth-of-the-ramified-transfers.md)：原密度 1/32 射线只去一个固定有限集后，对每个与类数互素的 k、所有类角色、两个 d，权 $(2,2k+1)$ 复中心非零。两行交叉用 73、137，包含 $k=q^{n-1}$ 全深度。
-
-## R415：两个分歧格的核与原严格群的最后一层
-
-[全证](results/R57-four-hundred-fifteenth-supplement-two-lattice-kernels-and-the-last-layer-of-the-original-strict-group.md)：同一非零中心张量中两个格之间的核，分别精确装入原严格 n 层加扭的 n−1 层、原 n−1 层加扭的 n 层。前一个核的最后一层维数最终恰为 $1+c_d(q)$。
-
-## R416：在分歧研究素数直接插值转移后的真 Rankin 周期
-
-[全证](results/R57-four-hundred-sixteenth-supplement-direct-ramified-interpolation-of-the-transferred-rankin-periods.md)：用同一剩余圆盘的共轭 CM 提升直接构造全权级数。零点值为 Heegner 迹差的对数，恰为零；全级数属 $qW O\langle W\rangle$。给出一阶项的首个可用数字和所有深度的最终赋值斜率。
-
-## R417：分歧整圆盘的反射与首个可能的二次项
-
-[全证](results/R57-four-hundred-seventeenth-supplement-exact-reflection-and-the-quadratic-digit-at-the-ramified-prime.md)：共轭端点与 Fricke 对合给归一化后的偶函数，必有双零，R416 一阶测试永不命中。按两个端点统一标尺，在 $k=q^{n-1}u$ 处至少有 $2(n-1)+3/2$ 价；一条二次数字决定所有深度是否等号。
-
-## R418：任意预指定多素数的同一非零 Rankin 系统
-
-[全证](results/R57-four-hundred-eighteenth-supplement-one-rankin-system-for-arbitrarily-many-prescribed-original-primes.md)：任意有限批充分大素数（含两型），每行一个共同权 (2,5) 非零中心张量处处含指定原严格模 p 类。任取各自深度，同域同角色的共同高权可取有理系数并全深注入，中心非零。
-
-## R419：多素数共同系统的精确平方类
-
-[全证](results/R57-four-hundred-nineteenth-supplement-exact-square-classes-across-the-simultaneous-systems.md)：两原行的中心值比恰为 30003 乘实奇次域中的平方，高权有理时为 30003 乘有理平方。全部亏格扭的范数平方类恰组成一个显式超平面。
-
-## R420：固定域固定导子的有理权族全尾非零与同时深层转移
-
-[全证](results/R57-four-hundred-twentieth-supplement-a-fixed-rational-rankin-family-with-nonzero-tail-and-universal-integral-transfer.md)：固定全部域、导子和角色，只变 m。所有充分大 m 的两行中心非零；凡 p−χ_D(p) 整除 4m，就同时装入原严格群到深度 1+v_p(m)。
-
-## R421：一对固定域 Heegner 导数点同时检测任意多原主部
-
-[全证](results/R57-four-hundred-twenty-first-supplement-simultaneous-detection-by-a-single-pair-of-heegner-derivative-points.md)：对同分裂研究 p，通常主部有限等价于一处同惰 q 的整点不被 p^v_p(q+1) 整除。任意有限批已有限的 (d,p) 可同时在固定深度见证，在任意更深同余层相对密度至少 ∏(1−3r_p/p)。
-
-## R422：单个 CM 点的约化阶联合分布
-
-[全证](results/R57-four-hundred-twenty-second-supplement-exact-simultaneous-orders-from-one-unweighted-cm-point-per-row.md)：选遍历全部 19(q+1) 个共轭的约化 Frobenius。导数类阶为 p^t 时，单点约化阶 p 价 ≤j 的相对密度为 p^{-2(t−j)}，两行、多 p 精确独立。
+R421–422：在 −311 环类域上一对导数点有限深同时检测原主部，单点约化阶有精确联合分布。缺同惰导子的无界见证。
 
 ## R423：两原通常群同时等于一个不可约中央张量的有限层
 
@@ -76,6 +40,10 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-twenty-seventh-supplement-a-diagonal-ordinary-unit-and-the-mean-denominator-threshold.md)：T=2L/(√30003 L_ad,K) 有理，普通匹配处赋值为 BK 全长度加 v_p(2s+1)。二阶矩给平均正对数 o(log X)；t=2^b j 上平均对数分母下限系数为 4(b+4)，G1 失败则 8(b+4)。
 
+## R428：四个亏格标签的同一有理射影坐标
+
+[全证](results/R57-four-hundred-twenty-eighth-supplement-four-rational-projective-coordinates-for-the-diagonal-centers.md)：四个对角中心值之间的比都是有理平方。普通匹配处 1、73 两个本原坐标为单位，137 处赋值为两原群所在四维 BK 长度之半。10001 的地面值为零，不当单位。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -84,6 +52,6 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：求单个有理投影在同一权重的其他亏格坐标及共同公因子，比较全进程分母。
+下一步：检查 Kummer 类群作用在半周期处是否同时交换四标签，并给出分子分母的相反约束。
 
-最近读点：93820e0835eea5565b3bbd7cc9439a315b11e5f2
+最近读点：f0a7be14df1e8ef270336717ce0b50eb521ec8b0
