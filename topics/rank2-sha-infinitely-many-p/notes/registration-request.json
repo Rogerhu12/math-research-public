@@ -2,12 +2,34 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1638,
-      "source": "notes/2026-12-10-long-kummer-orbits-and-nonzero-heegner-traces-in-many-mixed-prime-degree-fields.md",
-      "result": "results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md",
-      "title": "Many true mixed traces and the original residual group",
-      "summary": "长Kummer轨使许多斜率的真实Heegner迹非挠并限制其指数。原Selmer维四时，指定混合商的主部为两条剩余线，原p挠在一个共同合成域消失。"
+      "number": 1634,
+      "source": "notes/2026-12-10-the-gaussian-spectrum-on-each-native-congruence-class-of-the-original-hermite-indices.md",
+      "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
+      "title": "The full Gaussian spectrum in each original Hermite progression",
+      "summary": "同一固定整函数在原同余类的完整高斯谱与两类素数的真赋值相接。"
+    },
+    {
+      "number": 1641,
+      "source": "notes/2026-12-10-the-total-exterior-denominator-of-the-original-seventh-schur-masses-on-each-native-division-layer.md",
+      "result": "results/R1641-one-progression-avoiding-all-native-seventh-toda-poles.md",
+      "title": "The total exterior denominator on each original division layer",
+      "summary": "第七返回值固定极点的椭圆整除列给出原Schur质量的总外部分母及所有阶数单个子式的同时上界。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1645,
+      "source": "notes/2026-12-10-the-two-signs-of-the-whole-primary-in-the-nontorsion-mixed-minus-eleven-fields.md",
+      "result": "results/R1645-both-primary-signs-and-the-reverse-rotation.md",
+      "title": "Both full primary signs and the reverse rotation",
+      "summary": "原Selmer维四的真实混合域上，负号主部为两条有限线，正号主部同构于原群；从正号到负号的旋转非零恰当且仅当原群有限。"
+    },
+    {
+      "number": 1646,
+      "source": "notes/2026-12-10-the-top-cyclic-digit-and-simultaneous-index-preservation-on-mixed-heegner-conductors.md",
+      "result": "results/R1646-the-top-digit-and-a-third-heegner-conductor.md",
+      "title": "Simultaneous index preservation and the third conductor",
+      "summary": "长轨顶位保留原指数上界；指数二时两条三阶类给出原p挠基。再加一导子可以同时取得真非挠迹和迹零簇主部零。"
+    }
+  ]
 }
