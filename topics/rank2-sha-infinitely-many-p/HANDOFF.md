@@ -15,3 +15,9 @@
 在固定原225及5625上，充分大p、任意环类tame θ、每个精确order pⁿ的野ξ、所有n≥3同时，正号即L(1,ψθξ)非零。产品方向计入真重数，短箱用P¹⁰和bP²双阈值，中范数取2<kt<6，完整浅层减项仍用同Q权。Abel先消掉随n增长的标量对数。故原两型Hankel首活动h≤3，native全尺寸系数≤p²(1+v_p L)+p+1；未把第三层值当原增广非零。[完整证明](results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md)。
 
 实际同步：2026-12-10 08:03:28 UTC，Actions run 48501010594 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **90c720761541c43b995e7b333676b897cacbe37d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1579补证：The true modular-unit Hecke quotient and simultaneous seven-isogeny action on the Kato symbol
+
+opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W_n)，全好ℓ作用ℓ+Θ_n(ℓ)。181平滑下七处全部八个同核的双标记轴常数逐项抵消，原Kato差真T₇值为350倍，(T₇−14)/336不改原值。匹配的Eisenstein为E_{2,Θ,1}，与临界CM的可配中心det twist仍模p分离。该循环源的cup像在原H²是否生成至有限指数仍未付。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
+
+实际同步：2026-12-10 08:03:30 UTC，Actions run 48501010594 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **fae4675376860c96c8bc8fec2bab02943cdd3221**；相对前次已读提交，根 README 与本课题 README diff 均为空。
