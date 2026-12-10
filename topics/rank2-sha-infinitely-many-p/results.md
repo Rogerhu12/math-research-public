@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1716（The first integral split moment and the divisible original Selmer module at arbitrary precision）**。任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。[完整证明](results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md)。
+
 - **R1715（Remove all missing components and recover the point lattice without a constant scalar）**。逐一消去无点的角色，得到单个真实点在全点格中的精确指数和整个原剩余正号群的同时消失。[完整证明](results/R1715-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md)。
 
 - **R1714（A compact integral Pfaffian class for every split abelian extension）**。任意分裂交换 p 扩张的紧 Selmer 群中有整 Pfaffian 类，模 p 保留首项的全部坐标。[完整证明](results/R1714-a-compact-pfaffian-class-with-the-full-residual-vector-on-every-split-abelian-p-extension.md)。

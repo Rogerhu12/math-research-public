@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8d05f2e4ed1861a76a11cd687d4f6039f02bf52d
+最近读过的提交：dab896b93d8b4fe6f6339edf2f6bf49b8b8a55c4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,10 +27,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1708：The point lattice of the ring class Robert orbit and the original capitulation class
-
-即使研究素数整除环类数，原 Robert 类也在整点格内，一阶下降的通常群像由固定循环上同调精确给出。[完整证明](results/R1708-the-point-lattice-of-the-ring-class-robert-orbit-and-the-original-capitulation-class.md)。
 
 ### R1709：One common set of slopes for simultaneous nonzero primitive split traces at every depth
 
@@ -59,3 +55,7 @@
 ### R1715：Remove all missing components and recover the point lattice without a constant scalar
 
 逐一消去无点的角色，得到单个真实点在全点格中的精确指数和整个原剩余正号群的同时消失。[完整证明](results/R1715-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md)。
+
+### R1716：The first integral split moment and the divisible original Selmer module at arbitrary precision
+
+任意精度的首个整矩次数由原余秩决定，系数生成原可除 Selmer 群乘以原有限商阶的平方根。[完整证明](results/R1716-the-first-integral-split-moment-and-the-divisible-original-selmer-module-at-arbitrary-precision.md)。
