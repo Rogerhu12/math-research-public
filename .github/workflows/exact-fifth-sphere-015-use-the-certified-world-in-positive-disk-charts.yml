@@ -1,4 +1,4 @@
-name: Repair the true inter-time physical curvature peak of the connected forward cap
+name: Recover the complete prior polar frame and change one initial metric on the whole cap family
 on:
   push:
     paths:
@@ -49,7 +49,6 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_compose_the_two_attained_physical_time_segments_and_the_positive_material_disks_and_track_their_true_full_cap_extrema.py
             /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
-            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_between_time_curvature_extremum_of_the_actual_forward_cap_with_compact_gauss_product_balanced_normal_hessians.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -134,15 +133,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369673428/zip" > mix.zip
           echo "95efa9fc8942a7a176df2096d492ff09eeed7f8a15a31227dcb905224329fd98  mix.zip" | sha256sum --check
           python -m zipfile -e mix.zip auxiliary
-      - name: Repair the physical focal peak and independently search its compact support and time
+      - name: Change the complete family and measure its actual new initial metric
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
           python -m py_compile r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
-          python r940_repair_the_between_time_curvature_extremum_of_the_actual_forward_cap_with_compact_gauss_product_balanced_normal_hessians.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: true-normal-hessian-repair-of-the-inter-time-cap-${{ github.run_id }}
+          name: moving-initial-and-every-actual-macro-cap-${{ github.run_id }}
           path: responses/
           retention-days: 30

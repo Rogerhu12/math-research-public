@@ -52,7 +52,7 @@ class Bank:
             for k in range(6):D[k].append(sparse.csr_matrix(phi[:,k,:self.n]))
             for j,t in enumerate(self.ts):self.base[j].extend(reg.evaluate(t,Y,U))
         self.base=np.asarray(self.base);self.D=[sparse.vstack(d,format='csr') for d in D]
-        self.pole=np.stack([reg.pole(t,self.ep) for t in self.ts])
+        self.pole=np.stack([reg.pole(t,ep) for t in self.ts])
     def zero(self):return np.zeros((self.n,3))
     def jets(self,C):return np.stack([q@C for q in self.D],axis=1)
     def fields(self,hist):
