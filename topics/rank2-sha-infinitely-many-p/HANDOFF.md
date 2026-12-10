@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a4b92beceea3bb633127680acdcedd29ab4b13dd
+最近读过的提交：ff8d8d9f323349c09705c56870ab2e7095763913
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1790：A wild degree-p trace at moving discriminant minus p and the cubic local test for the entire usual primary
-
-让研究素数在辅助二次域分歧，取环类导子中的野次数 p 商，一条真实反号迹在剩余 Selmer 维至少三时必须通过三阶局部检验。[完整证明](results/R1790-a-wild-degree-p-trace-at-moving-discriminant-minus-p-and-the-cubic-local-test-for-the-entire-usual-primary.md)。
-
 ### R1791：The three horizontal coefficients of the ramified Heegner trace and every mixed tame slope
 
 用水平射影参数输送前三阶系数，在野方向中加驯斜率，精确分出常数、一次和二次矩的必要消失。[完整证明](results/R1791-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md)。
@@ -44,3 +40,7 @@
 ### R1794：The second wild local obstruction in degree p plus two and its trace formula
 
 反号局部迹零格模两次差分由三次与 p+2 次系数共同检测，两坐标之差等于一枚局部迹的归一值。[完整证明](results/R1794-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md)。
+
+### R1795：Finite-field and Hasse–Cartier extraction of the second wild coordinate with every class weight
+
+用有限域剩余盘和 Hasse–Cartier 公式读出第二野坐标，保留每条类权和有极点项的换参修正。[完整证明](results/R1795-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md)。
