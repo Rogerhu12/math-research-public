@@ -35,3 +35,13 @@
 本次实际同步：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：square_numerators_and_coefficient_rotation
+
+**R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient**（已证明）：[完整证明](results/R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient.md)。原0<J=A/D<1728且A为平方：6|A时全部p>37、p≡1 mod12满像；允许2或3单位时，所有该同余异常素的原J模p只落七个固定非CM值，因而跨全部这些原曲线的异常素并集密度零。另给四个明确移位区间的原平方条件排除同一同余类。任原J的同一奇旋转商经实子域下降给全部真极conductor上的指定p素理想ω加权ray-class关系；9|p+1时无[J]₃条件也有真实实镜像ring-class立方约束。
+
+完整支付R1927同一K识别、实际norm-one标记的全非极整性、R63主理想式和2/3的原Frobenius幂。七个值的符号计算、1600的有理5同源、各比较值非CM及密度论证分别证明；移位普通值由原有理3同源模型给出。后半区分已有R119逐p无穷禁K事实与新增显式根式及同一奇商全极ray条件。密度零和明确子族排除均不作为绝对p界。
+
+本次实际同步：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

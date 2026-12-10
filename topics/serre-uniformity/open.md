@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient**（已证明）：[完整证明](results/R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient.md)。原0<J=A/D<1728且A为平方：6|A时全部p>37、p≡1 mod12满像；允许2或3单位时，所有该同余异常素的原J模p只落七个固定非CM值，因而跨全部这些原曲线的异常素并集密度零。另给四个明确移位区间的原平方条件排除同一同余类。任原J的同一奇旋转商经实子域下降给全部真极conductor上的指定p素理想ω加权ray-class关系；9|p+1时无[J]₃条件也有真实实镜像ring-class立方约束。
+
 **R2119-complementary-small-torsion-characters-with-primitive-ordinary-units-at-every-nonquadratic-depth**（已证明）：[完整证明](results/R2119-complementary-small-torsion-characters-with-primitive-ordinary-units-at-every-nonquadratic-depth.md)。原整 J 的所有非二次自身 p 类型、每个 ν≥1，在同一 L=Q(E[p]) 的小挠点角色 V_i 中，CM展开系数 w_i 非零即给 primitive 普通单位，迫 r_i≥r_{p+1−i}。精确微分恒等保证至少一对不同互补角色同时非零，从而原普通 p 类群必满足该对等秩；包括三/六型与四型、无需深度或单位指数假设。若原 J 有分母而所有真实极阶皆被 p² 整除，同一交比为虚单位，相同类群约束仍成立。
 
 **R2119-the-second-projective-character-its-ordinary-mirror-and-the-cubic-own-prime-depth**（已证明）：[完整证明](results/R2119-the-second-projective-character-its-ordinary-mirror-and-the-cubic-own-prime-depth.md)。原整 J 的三/六型自身 p，第二项目角色 W₂ 的同一 F₂ 普通单位给下界 a₂,F=2−θ−4/(p+1)−v(A₂,−/A₂,+)≤ν，与已付 faithful 角色 ν≤b_F 同时成立。完整二阶 p 挠变分给两角度 2(p−1)、3p−1 的首项非零；θ=1/3、ν=1 时 W₂ 与其普通镜像均有 primitive 本位单位，迫同一原域 r₂=r₂′。不是另选域或独立调节子。
