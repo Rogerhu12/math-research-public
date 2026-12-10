@@ -44,6 +44,10 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 [全证](results/R57-462.md)。Kummer 像和交换子可同时提升到指定深度，取等差额的分布由独立对称二阶矩阵行列式给出。
 
+## R463 — 固定素数的修正为有理线性映射
+
+[全证](results/R57-463.md)。利用复合模数的混合系数消去公共单位，证明局部修正矩阵对称且定义在原剩余环上。所有旧素数的影响仅通过其离散对数线性进入。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -52,6 +56,6 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：去掉旧素数的幂剩余条件，处理局部行的一阶变化。
+下一步：在全部辅助惰素数上给出两曲线联合阶分布。
 
-最近读点：8930717652891c936b6a8c5880e4a9b48d4dab28
+最近读点：2468412005cccc5b0944a61db3d2b4254c88f411
