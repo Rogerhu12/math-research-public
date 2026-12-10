@@ -151,3 +151,5 @@
 2026-12-10 05:55:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-10 06:19:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：The first-layer Hankel pencil on the original grid。真实第一层质量及一阶矩给有限Hankel pencil，非零行列式经完整Toeplitz带、wrap有限秩与Smith秩在每个q=p^H产生m=aq+O(1)的原网格大子式；包含实际首项阶δ对应的两个normal indices，未把抽象盘矩冒充原测度。完整源稿已逐字收录正式证明。
+
+2026-12-10 06:19:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：The full quadratic limit at an active first layer。第一层任一真实质量或一阶矩在特征零非零，就由端点残数的Gauss整Padé左逆、原双primitive全部带及固定精度逼近得到全部m的limsup e_m/m²≤τ=1+v_pL；无须该矩是p单位。native步长与已证下界合成极限τ，解决此情形分别取稀疏子列不能求和的问题。完整源稿已逐字收录正式证明。

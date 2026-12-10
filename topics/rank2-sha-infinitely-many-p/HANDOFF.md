@@ -39,3 +39,9 @@
 真实第一层质量及一阶矩给有限Hankel pencil，非零行列式经完整Toeplitz带、wrap有限秩与Smith秩在每个q=p^H产生m=aq+O(1)的原网格大子式；包含实际首项阶δ对应的两个normal indices，未把抽象盘矩冒充原测度。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
 
 实际同步：2026-12-10 06:19:01 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3d4f9568f0edd9b935f5d24288d9d12ac84e64e5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1575补证：The full quadratic limit at an active first layer
+
+第一层任一真实质量或一阶矩在特征零非零，就由端点残数的Gauss整Padé左逆、原双primitive全部带及固定精度逼近得到全部m的limsup e_m/m²≤τ=1+v_pL；无须该矩是p单位。native步长与已证下界合成极限τ，解决此情形分别取稀疏子列不能求和的问题。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
+
+实际同步：2026-12-10 06:19:04 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3b1b2705a42fc6501601999e73fabf70a688148f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
