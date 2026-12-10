@@ -143,6 +143,15 @@ def joint_run(root,out):
             more=ex.refine(ss,z[:n]);ss.extend(more);f=max(f,max(a[3] for a in more))
         return f,support,ss
     yy=np.unique(np.r_[0.,(np.arange(107)+.486)/107,np.arange(ns)/ns,1-1e-7]);uu=TAU*(np.arange(161)+.197)/161
+    other=list(root.rglob('actual-015-positive-two-coordinate-map.npz'))
+    if other:
+        cold=z.copy();ref=np.load(other[0]);chart=ref['map'];assert len(chart)==m.nc and int(ref['radial'])==m.n and int(ref['angular'])==7
+        candidates=[]
+        for fraction in (0.,.125,.25,.5,1.):
+            candidate=np.r_[cold[:n],fraction*chart];lip=m.lip(candidate[n:])
+            if lip<.7:
+                value,_=sampled(p,m,candidate,yy,uu,20,True);candidates.append((value,fraction));print('SAME CURRENT WORLD REPRICED MATERIAL SEED',fraction,value,lip,flush=True)
+        _,portion=min(candidates);z=np.r_[cold[:n],portion*chart]
     prev,rr=sampled(p,m,z,yy,uu,32,True);geo,sup,gg=physical(z)
     print('ORIGINAL ATTAINED PHYSICAL AND MATERIAL PEAKS',prev,geo,sup,flush=True)
     sites=set();stepdata=[];trust=.058
