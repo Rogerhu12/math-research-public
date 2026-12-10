@@ -84,3 +84,7 @@ WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、2
 [上Gram与14条实观测](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)中保同源、共同五控、原连续补项、真两参数/两帽和四真实观测。实际384顶点多面体y<6.444206e−10，联合Gram更强y<4.779531e−10，精确比较14实条带冗余；原scalar-driven<5.812770e−10、unheld<5.812957e−10、held<5.867093e−10。完整原355 flat H¹上[独立连续角估计](notes/2026-12-10-e68bc6c3-R633-continuous-angular-observations-in-four-material-energies.md)用同一Robin双端，负带1216..3159对应.0009 strip角二导<.000254501，weighted三组按各自已付P6+Z直和假设，不代完整physical二阶或全角强逆。
 
 五份重复执行报告ASD、ER、WOB、WRPA、WX改固定原文索引，净省113942B。root逐读五份短索引与原facts，五份独立解析主证仍原位，原science/exec/worker逐一有完整字节、哈希、固定路径，历史版本含3732b419和b464d74c；旧失败、保留项和未证小性未删。
+
+## 同一原低响应的两波实测试与六次有限后验（2026-12-10，e68）
+
+[原证](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)按真实四观测恒等式，对同一B4标量驱动、全4119元、11906片裸Fb、943紧支panel和双真帽分别定价。仅两测试因子均属P354时用一个完整原operator header；旧11倍全包在同一数据上给held<4.431188e−10。root查原R618 8eb3b770、slab 2d47d28d与MEREN写入d05e4891，原X_b J_b差仅一次−F_b，保完整FFT/alias/discard及另计频尾。八个实际有号方向、五控及共同hull各16顶点、四误差同时枚举；[六轮完整有理历史](notes/r508_physical_material_integral/r633-six-wave-energy-substitutions.json)及[末轮全八方向](notes/r508_physical_material_integral/r633-final-eight-wave-directions.json)已存。root另用整数逐轮核最大/向上回代和held−unheld=5.4136188e−12。最终全低unheld<3.134679e−10、held<3.188815e−10，s1/s3<5.443570e−17/5.358776e−17。40个原中心有理外包核与弱值P6单因子7/√h估计见正文；两高波、全源强球及完整边界逆另证。

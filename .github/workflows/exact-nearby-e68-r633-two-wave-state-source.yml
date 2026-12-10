@@ -1,0 +1,158 @@
+name: Price the two ordered observations on the original material response
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_direct_wave_source_inputs.py'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_direct_wave_loads_on_the_original_state.py'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_wave_vertices_on_the_original_state.py'
+      - '.github/workflows/exact-nearby-e68-r633-two-wave-state-source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  GH_TOKEN: ${{ github.token }}
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+jobs:
+  prices:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-10-e68bc6c3-R633-correlated-material-section.json
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_direct_wave_source_inputs.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_direct_wave_loads_on_the_original_state.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_wave_vertices_on_the_original_state.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_continuous_angular_state_prices.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/material_terminal_all_radial_recovery.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_matched_plateau_components.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_new_meridian_native_actions.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633_local_bare_force_on_closed_fields.py
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r633-two-northern-cubic-radii.json
+      - name: Pull main and read the rules
+        run: |
+          bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pin the original sources and select their literal functions
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/wave-state"
+          mkdir -p "$d/science" "$d/bareleaves"
+          test "$(git hash-object "$PHYS/../2026-12-10-e68bc6c3-R633-correlated-material-section.json")" = a79774047cd402507413b764ff0868ff803eda2f
+          cp "$PHYS/../2026-12-10-e68bc6c3-R633-correlated-material-section.json" "$d/correlated-material-section.json"
+          while read -r sha file; do test "$(git hash-object "$PHYS/$file")" = "$sha"; done <<'PINS'
+          67165c71c0671787f2f9039c46e86e10010b5709 r633_direct_wave_source_inputs.py
+          9c2bf371c74b9ec66b6932d3761acaa75c7ed052 r633_direct_wave_loads_on_the_original_state.py
+          81ec62c88fd970d2bd2acbca9ca198be1cc96445 r633_wave_vertices_on_the_original_state.py
+          715d9d300c9807dbef9b05d66e8f6efd4563afa2 r633_continuous_angular_state_prices.py
+          2836334b638b8b1f127d444191107614d661ce81 material_terminal_all_radial_recovery.py
+          cca79c13031dd814c46f2a4dc21a5038d299c35d r633_matched_plateau_components.py
+          385f13d74e534d927ba79b6495bcd8a36b2c9434 r633_new_meridian_native_actions.py
+          8d4066591bcf701fbf6efe7433d511f9d806a654 r633_local_bare_force_on_closed_fields.py
+          558ae9f8dea10e164f1e44d40d061327b95d64ec r633-two-northern-cubic-radii.json
+          PINS
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+          cp "$PHYS"/r633_direct_wave_{source_inputs,loads_on_the_original_state}.py "$PHYS"/r633_wave_vertices_on_the_original_state.py "$PHYS"/r633_continuous_angular_state_prices.py "$PHYS"/r633-two-northern-cubic-radii.json "$d/science/"
+          python - "$PHYS" "$d/science" <<'PY'
+          import ast, sys
+          from pathlib import Path
+          src,dst=map(Path,sys.argv[1:])
+          modules={
+              'material_terminal_all_radial_recovery': ('import numpy as np', {'UP','LAMBDA','STEP_XI','held_jets'}),
+              'r633_new_meridian_native_actions': ('import gzip,json\nimport numpy as np\nfrom material_terminal_all_radial_recovery import held_jets', {'LD','UP','TINY','full_rates'}),
+              'r633_matched_plateau_components': ('import numpy as np\nfrom material_terminal_all_radial_recovery import held_jets', {'D','UP','QUAD','rates'}),
+              'r633_local_bare_force_on_closed_fields': ('import hashlib,json\nimport numpy as np', {'STATE','CLOCK','RULES','original_force'})}
+          for name,(head,needed) in modules.items():
+              text=(src/(name+'.py')).read_text()
+              body=[];seen=set()
+              for node in ast.parse(text).body:
+                  if isinstance(node,ast.FunctionDef): keys={node.name}
+                  elif isinstance(node,ast.Assign): keys={t.id for t in node.targets if isinstance(t,ast.Name)}
+                  else: continue
+                  if keys & needed:
+                      body.append(ast.get_source_segment(text,node));seen.update(keys)
+              if seen!=needed:raise ValueError((name,needed,seen))
+              target=dst/(name+'.py')
+              target.write_text(head+'\n'+'\n'.join(body)+'\n')
+              compile(target.read_text(),str(target),'exec')
+          PY
+      - name: Read the archived leaf packets, controls, weights and two real cubics
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/wave-state"
+          while read -r id sha name; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$d/$name.zip"
+            echo "$sha  $d/$name.zip" | sha256sum -c -
+            if [[ "$name" == bare-* ]]; then
+              mkdir -p "$d/bareleaves/$id"
+              unzip -q "$d/$name.zip" -d "$d/bareleaves/$id"
+            fi
+          done <<'PACKETS'
+          16372265030 c9acd5d0f844143a4d67b0f068d5a2643c68fe710aecefbddb1112462a1a4c70 original-four
+          16335650357 a7bac275ae1c84553ecbf12b61e071287ff4aff0e81cd6eafe23c61643aa6aec compact-profile
+          16375390022 80a80acb6e9fe892cf2ce78919b55d3d71db882d973c72a6f45898c070178b3c group9
+          16198068494 2949ec86fc791502fb1495fa5ff79986f5f39c8de72c1be281b953c76fcdc99e weights
+          16258440697 85659e63d161c94b60099cd9e262dd67e85786c03ec4602c84c7a5edbd00c63c extra
+          16347826891 1cc3feb0d8e179176d758708a0e8279187cd73c44ebd84452385121cbf180f0e domain-lower
+          16365753163 384ebec599715ddb76620608cc0bb3fa8ca9c86897e7af086e1ea77d277f7a5d old-actions
+          16347330785 dd02e99eecef4dda7a6e4c301f0d10ff31f02570a40e21e49278f3ffb2f2e488 bare-16347330785
+          16347300580 30c3cd3fa95fdf3471138631335a51cda8025fad7e53531873f32ea180c21479 bare-16347300580
+          16346421392 660eb0cb31c704de0e9f65263559df6876d9886435bf0f11943376e6efa438c3 bare-16346421392
+          16346177481 b829032d2fcf80a83b101378ce1b654ea167d1342d9f80b527b6ca6f72be7e21 bare-16346177481
+          16345777703 6dbced8f18e2cbf9796dd2ea3d3d07f74ad654222d78904000a30682d7cacad1 bare-16345777703
+          16345422318 32d445bda53717ea53ee1c42adfda146245255841d70834990a1c1b62771b3f3 bare-16345422318
+          16345082695 a18ec6f92e8a4c5f3d92f9ebb3b0aba1cb00688398c8d3088f3b04fa44a416bd bare-16345082695
+          16344523224 1dfd38157ce26162ee7d544291683787ba776c5b6b2fb62980c8a1e1bdcc6668 bare-16344523224
+          PACKETS
+          python - "$d" <<'PY'
+          import sys
+          from pathlib import Path
+          from zipfile import ZipFile
+          d=Path(sys.argv[1])
+          with ZipFile(d/'old-actions.zip') as z:
+              name,=[f for f in z.namelist() if Path(f).name=='four-original-correlated-source-actions.json']
+              (d/Path(name).name).write_bytes(z.read(name))
+          PY
+      - name: Reproduce the eight directions and six finite substitutions
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/wave-state"
+          python -u "$d/science/r633_direct_wave_source_inputs.py" "$d" "$d"
+          python -u "$d/science/r633_wave_vertices_on_the_original_state.py" "$d" "$d" "$RUNNER_TEMP/out"
+          cd "$RUNNER_TEMP/out"
+          sha256sum full-price-history.json final-source.json
+          cp "$RUNNER_TEMP"/bk-rules/*.jsonl .
+          cat *.jsonl
+          cat full-price-history.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-two-wave-source-${{ github.run_id }}
+          path: ${{ runner.temp }}/out/
+          retention-days: 7
+          if-no-files-found: error
