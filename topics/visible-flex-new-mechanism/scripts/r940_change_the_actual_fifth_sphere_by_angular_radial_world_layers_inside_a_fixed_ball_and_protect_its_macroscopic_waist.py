@@ -9,7 +9,7 @@ import numpy as np
 from scipy.optimize import linprog, lsq_linear
 from r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers import (
     restore, make_fields, DiskWorld, DiskAudit, PhysicalHeight, HeightProfile, bank, at, TIMES, TAU, Points, tensor,
-    WaistContacts, boundary_path_envelope, reach_route_cloud, AnchorField, FiberWorld, FiberRoutes, joint_direction)
+    WaistContacts, boundary_path_envelope, reach_route_cloud, AnchorField, FiberWorld, FiberRoutes, ReturnedPaths, joint_direction)
 from r940_install_the_equal_arclength_waist_frame_of_the_changed_initial_world_on_the_complete_registered_spatial_chord_movie import raw
 from r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap import InitialPosition
 
@@ -360,7 +360,9 @@ def main(root,aux,out):
             for w in (V,parent,physical,core):w.cache.clear()
         old=val['contact'];val['contact']=max(old,peak);val['score']+=1.5*(val['contact']-old)
         val['all_cylinder']=worst;val['sampled_support_centers']=centers
+        route.returned_paths.record(val,coeff[0])
         return V,P,val
+    parent.returned_paths=ReturnedPaths(parent,field,aux)
     route=FiberRoutes(parent,field,data,10);V,P,cur=audit(c,route,15,31,93,(16,39),7);record['first']=cur;save()
     print('REAL ANGULAR RADIUS PARENT AND SIGNED GEOMETRY',err,cur['gram'],cur['focus'],cur['contact'],flush=True)
     def search(candidate,it):
