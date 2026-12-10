@@ -8,6 +8,20 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 分裂导子的二阶矩和点范数
+
+固定 $E=E_{225}$。令 $q$ 在 $K=\mathbf Q(\sqrt{-3})$ 分裂，$m=(q-1)/6$。取模单侧素理想的整条带标记射线轨道 $b_l$，先固定循环生成元，记 $V_i(q)=\sum_l\binom li b_l$。[同时整除](notes/2026-12-10-the-quadratic-marked-orbit-at-an-arbitrary-admissible-split-conductor-and-its-simultaneous-rational-divisors.md)给出所有充分大的 $p^j\parallel m$、$p\nmid\#E(\mathbf F_q)$ 中原通常主部无限者的乘积整除 $V_2,V_3$ 及其共轭，适用于普通和超奇异两型。[适配的正密度导子](notes/2026-12-10-the-exact-second-moment-of-the-marked-central-values-at-every-slope-and-the-whole-usual-primary.md)上二阶矩在模 $p^j$ 的赋值恰为原群总长度截至 $j$。
+
+**待证命题。** 无穷多个不同 $p$ 各有一个上述 $q$ 和一个 $p$ 上方位置使 $V_2(q)$ 或 $V_3(q)$ 不被 $p^j$ 整除。适配导子对每个 $p$ 存在，尚缺足以排除无穷长度的上界。仅在非平凡角色上非零不够。
+
+另取 $F=\mathbf Q(\sqrt{-71})$ 或 $\mathbf Q(\sqrt{-239})$，$p$ 充分大并在 $K,F$ 分裂。令 $T=\Sha(E/\mathbf Q)[p^\infty]$，$\delta$ 为其余秩，$s_i$ 为其模可除商的成对长度从小到大的部分和。在 $F$ 的平方自由环类导子上只用好素数 $q$，要求在 $F$ 分裂，$p^B\mid q-1$ 且 $p\nmid a_q-2$。[真实 Heegner 迹等式](notes/2026-12-10-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)适用于全群环。取次数 $p^B$ 的循环子域 $D/F$，$N$ 是全迹，$M_D=E(D)^\wedge_p$。以下各项在一个这样的 $p$ 上均与 $T$ 有限等价。
+
+1. 某深度某条满轨有 $[\ker(N|M_D):\mathbf Z_p[G]P_D]<p^{2B}$。满轨指导子迹 $P_D$ 的有理轨道维数为 $p^B-1$。[最小指数](notes/2026-12-10-the-minimum-index-of-one-actual-heegner-orbit-in-the-entire-cyclic-trace-kernel.md)的赋值在[每个深度](notes/2026-12-10-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md)为 $B\delta+2\sum_i\min(B,s_i)$。
+2. 某深度的所有满轨域都有 $NE(D)\not\subset p^B E(F)$。[最大通常限制核](notes/2026-12-10-exact-largest-cyclic-capitulation-and-smallest-point-norm-at-every-depth.md)长度为 $B$ 和原总长度一半的较小值。
+3. 对某个 $B$，在导子只用 $q\le X$ 的全部相异次数 $p^B$ 循环域中，不要求满轨，满足上述点范数条件的[比例上极限](notes/2026-12-10-the-original-divisible-corank-from-the-frequency-of-one-nonzero-point-norm.md)大于 $1/2$。原群无限时每层至多 $(1+p^{-1}+p^{-2})/p^2$。[两导子四斜率](notes/2026-12-10-a-two-prime-density-gap-using-four-ordinary-point-norms.md)也有单独的密度间隔。
+
+**待证命题。** 对无穷多个研究素数实现其中任一项。[固定驯域的紧普遍范数](notes/2026-12-10-the-universal-compact-norm-and-the-entire-divisible-capitulation-kernel-in-a-fixed-wild-tower.md)及[野一阶矩](notes/2026-12-10-the-full-wild-first-moment-of-relative-points-at-linear-depth.md)能在反分圆塔中描述原可除限制核，还需在原点群控制迹。
+
 ## 整个相对点格的双导数
 
 在 $F=\mathbf Q(\sqrt{-11})$，原曲线 $E=E_{225}$，取普通且各 $v\mid p$ 约化无 $p$ 挠的充分大素数，含在 $F$ 与 $\mathbf Q(\sqrt{-3})$ 全分裂的充分大素数。写 $T=\Sha(E/\mathbf Q)[p^\infty]$，$d=2+\dim T[p]$，原余秩 $\delta$，$w=\ell(T/T_{\rm div})/2$。若 $d=2$ 则该处已过。取精度 $b$，用[余维三构造](notes/2026-12-10-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md)的分裂域 $D$ 及反分圆层 $F_m$，令 $L_m=DF_m$。任意足够大 $a$ 和 $m\ge a+b$，[一个实际点](notes/2026-12-10-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)的共轭模 $p^b$ 同时表示整个原 Selmer 群，包含有限项和可除项。域随精度变。
