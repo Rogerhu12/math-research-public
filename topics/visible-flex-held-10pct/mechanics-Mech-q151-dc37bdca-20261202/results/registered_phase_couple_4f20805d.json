@@ -1,0 +1,166 @@
+{
+  "inputs": {
+    "input_phase_run": 46709564962,
+    "reference_h_mm": 0.6,
+    "h_mm": [
+      0.2,
+      0.4,
+      0.6,
+      0.8
+    ],
+    "pinch_radius_mm": 10,
+    "sampled_grip_controls": 604
+  },
+  "sampled_free_lower": [
+    [
+      {
+        "h_mm": 0.2,
+        "spacing": "fixed",
+        "opening_N": 0.41456,
+        "upper_Nm": 0.0073146,
+        "per_tip_N": 0.36573,
+        "peak_ratio": 1.1785410089645618,
+        "complete_604_path": false
+      },
+      {
+        "h_mm": 0.2,
+        "spacing": "spring",
+        "opening_N": 0.38038,
+        "upper_Nm": 0.0072022,
+        "per_tip_N": 0.36011,
+        "peak_ratio": 1.1604309264709713,
+        "complete_604_path": false
+      }
+    ],
+    [
+      {
+        "h_mm": 0.4,
+        "spacing": "fixed",
+        "opening_N": 2.8857,
+        "upper_Nm": 0.060987,
+        "per_tip_N": 3.04935,
+        "peak_ratio": 1.2282913712595651,
+        "complete_604_path": false
+      },
+      {
+        "h_mm": 0.4,
+        "spacing": "spring",
+        "opening_N": 2.24737,
+        "upper_Nm": 0.0563417,
+        "per_tip_N": 2.817085,
+        "peak_ratio": 1.1347340244985824,
+        "complete_604_path": false
+      }
+    ],
+    [
+      {
+        "h_mm": 0.6,
+        "spacing": "fixed",
+        "opening_N": 8.38531,
+        "upper_Nm": 0.2109552,
+        "per_tip_N": 10.54776,
+        "peak_ratio": 1.2588691427612608,
+        "complete_604_path": false
+      },
+      {
+        "h_mm": 0.6,
+        "spacing": "spring",
+        "opening_N": 5.96282,
+        "upper_Nm": 0.1609546,
+        "per_tip_N": 8.04773,
+        "peak_ratio": 0.9604919875190638,
+        "complete_604_path": false
+      }
+    ],
+    [
+      {
+        "h_mm": 0.8,
+        "spacing": "fixed",
+        "opening_N": 21.39266,
+        "upper_Nm": 0.5181173,
+        "per_tip_N": 25.905865,
+        "peak_ratio": 1.304374311103808,
+        "complete_604_path": false
+      },
+      {
+        "h_mm": 0.8,
+        "spacing": "spring",
+        "opening_N": 9.98628,
+        "upper_Nm": 0.2822066,
+        "per_tip_N": 14.11033,
+        "peak_ratio": 0.7104627455287594,
+        "complete_604_path": true
+      }
+    ]
+  ],
+  "frozen_isometry_only": true,
+  "pressure_solve": false,
+  "relative_energy": 8.658028072261459e-9,
+  "relative_torque_and_tip_force": 8.563321607368835e-9,
+  "both": [
+    {
+      "h_mm": 0.2,
+      "energy_peak_J": [
+        0.006249819359370372,
+        0.006249819305259262
+      ],
+      "torque_peak_Nm": [
+        0.006206487518888891,
+        0.006206487465740742
+      ],
+      "one_driven_end_per_tip_N": [
+        0.31032437594444456,
+        0.3103243732870371
+      ],
+      "initial_phase_stiffness_Nm_per_rad": 0.017163183818518522
+    },
+    {
+      "h_mm": 0.4,
+      "energy_peak_J": [
+        0.04999855487496298,
+        0.04999855444207409
+      ],
+      "torque_peak_Nm": [
+        0.04965190015111113,
+        0.04965189972592594
+      ],
+      "one_driven_end_per_tip_N": [
+        2.4825950075555565,
+        2.482594986296297
+      ],
+      "initial_phase_stiffness_Nm_per_rad": 0.13730547054814818
+    },
+    {
+      "h_mm": 0.6,
+      "energy_peak_J": [
+        0.168745122703,
+        0.168745121242
+      ],
+      "torque_peak_Nm": [
+        0.16757516301,
+        0.167575161575
+      ],
+      "one_driven_end_per_tip_N": [
+        8.378758150500001,
+        8.37875807875
+      ],
+      "initial_phase_stiffness_Nm_per_rad": 0.4634059631
+    },
+    {
+      "h_mm": 0.8,
+      "energy_peak_J": [
+        0.3999884389997038,
+        0.39998843553659275
+      ],
+      "torque_peak_Nm": [
+        0.39721520120888903,
+        0.3972151978074075
+      ],
+      "one_driven_end_per_tip_N": [
+        19.860760060444452,
+        19.860759890370375
+      ],
+      "initial_phase_stiffness_Nm_per_rad": 1.0984437643851854
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "input_phase_run": 46709564962,
+  "reference_h_mm": 0.6,
+  "h_mm": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "pinch_radius_mm": 10,
+  "sampled_grip_controls": 604
+}
