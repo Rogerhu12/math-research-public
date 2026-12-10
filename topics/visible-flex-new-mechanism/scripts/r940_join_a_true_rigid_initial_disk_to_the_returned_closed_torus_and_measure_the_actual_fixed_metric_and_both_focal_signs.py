@@ -104,6 +104,7 @@ def check(A):
 def evaluate(A,times,q,opts,kind,shape=None):
     out=np.zeros((len(opts),5));site=np.zeros((len(opts),3,3));det=np.full(len(opts),np.inf);data=[]
     target=A.ref.period(shape) if shape else None
+    initial=A.ref.at(q) if shape is None else None
     for t in times:
         raw,S,R=A.section(t,q);row=[]
         for j,opt in enumerate(opts):
@@ -116,7 +117,10 @@ def evaluate(A,times,q,opts,kind,shape=None):
             if shape:
                 P=Periods(U.reshape(*shape,2,3));row.append([distances(P.H[None],target)[0],P.density.mean()])
                 continue
-            H=J@A.ref.at(Q)@J.swapaxes(1,2)
+            changed=np.max(abs((Q-q+.5)%1.-.5),axis=1)>0.
+            static=initial.copy() if changed.any() else initial
+            if changed.any():static[changed]=A.ref.at(Q[changed])
+            H=J@static@J.swapaxes(1,2)
             err=spectrum(U,H)[0];k,ind=focal(U,N,limit=1);idx=np.r_[err.argmax(0),ind[0]]
             vv=np.r_[err[idx[:2],np.arange(2)],A.r*np.sqrt(k[0])]
             for a in range(3):
