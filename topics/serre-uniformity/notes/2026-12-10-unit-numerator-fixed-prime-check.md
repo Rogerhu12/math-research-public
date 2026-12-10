@@ -6,4 +6,23 @@ The script computes the exact quadratic norm of each of these six factors and it
 
 Script SHA-256: 0c3a3b11544c323f7858036257c76f42c9aae301a0ea6e065bde8c51bef15d9d. Original frozen source blob before the Actions-only guard: 9fa0dbbbcddeeda1c8ab8ff13940f898aa3b9c1a.
 
-Execution is requested on the existing public workflow serre-current-exact-research.yml; results and precise run/job pins will be recorded after actual completion. No numerical conclusion is asserted in this request.
+Completed successfully on the existing public workflow serre-current-exact-research.yml: [run 48445029261, job 148806296133](https://github.com/Rogerhu12/math-research-public/actions/runs/48445029261/job/148806296133), source commit 469dec82bed6dfe89ae6cebfcf2ee933cc11fc37. The exact extracted stdout below has SHA-256 1c96cc2907fd1ece6c89cc435dd12f34937248cbe31e951bdfb60d11932fde46. The complete original-curve proof is [the reciprocal-integer theorem](../results/R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound.md).
+
+```text
+SOURCE_COMMIT=469dec82bed6dfe89ae6cebfcf2ee933cc11fc37
+BEGIN_COMPUTATION=unit-numerator-six-norms-and-seven-traces
+norm 77 991972 [2, 247993]
+norm 77 456912 [2, 3, 19, 167]
+norm 77 179995300 [2, 5, 31, 1873]
+norm 14 2471176 [2, 103, 2999]
+norm 14 9900 [2, 3, 5, 11]
+norm 14 243990456964 [2, 103, 2351, 251897]
+trace 103 -6
+trace 167 -18
+trace 1873 -54
+trace 2351 42
+trace 2999 6
+trace 247993 -505
+trace 251897 -443
+END_COMPUTATION={"name": "unit-numerator-six-norms-and-seven-traces", "exit_code": 0}
+```

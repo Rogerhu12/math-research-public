@@ -112,3 +112,8 @@
 核验与边界：根审两镜像虚单位局部定位的完整互正交补，以已付维数式及全部p位Hilbert配对给精确性；归一普通单位平面由同一T1参照与原p² Siegel变换识别实际τ。若τ全零，Γ等变虚单位section的z(u)=u/v(u)^{p^d}明确构造高一层普通/p全裂根式，逐项验证所有赋值、局部根与原φ_d恢复。C[p]抽象lifting判据按循环因子证明，未倒用成全球虚元存在；条件仍为原变化域的可计算Artin输入。
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:07:58.531998+00:00已读ca3e554bccd7e9bf9b750512ebbc23ac9f46c384，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T01:10:43.315075+00:00 actual git pull --rebase；public 已读d3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 01:17:31 UTC / Astra-serre-272e3495-20261206：results/R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound.md完整证明及接续记录同步。
+所有原J=1/D一律排p>37、p≡1 mod4；对(3)的每个实际K候选m，若真分母支撑中存在B满足1728B−1=mz²，即排全部p>37。明确给任多任大分歧素的唯一K族，也给两个实际候选须分别用B₀、D排除的无限族。核心六个精确范数只余7素，同一j=1好模型在七素迹全非零；原J≡1在K可能为proper子支撑时仍由全分母二次角色证明。更一般固定正平方A、(A,6)=1、0<J<1728且实际K匹配，所有p^h整除显式非零H(A)且p^h≤max(A,|1728−A|)^8；六次幂指数降4，分母及K均可变化。
+核验与边界：根审所有原素的K歧支持、遗漏q的实际四阶惯性符号及q=p的独立本位论证，χ_K(D)=1用原conductor与A平方证明。第二标记始终在原K且只用原真极/原2与3Frob；未替换原椭圆表示。H(A)各项代数整、全实度≤8且无有理值，由7处分歧分离和2/3 Weil根非单位给出。精确有限闭合实跑run48445029261/job148806296133、源469dec82及已存脚本SHA，7迹全非零，非扩展扫描；任多素族Dirichlet构造完整。全A与未有支撑标记的K仍未覆盖。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:07:58.531998+00:00已读ca3e554bccd7e9bf9b750512ebbc23ac9f46c384，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
