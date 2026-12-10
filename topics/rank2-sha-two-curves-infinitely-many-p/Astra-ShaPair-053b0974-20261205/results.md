@@ -452,3 +452,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.370.** [Four additional constraints on the original functions](results/R57-three-hundred-seventieth-supplement-four-further-arithmetic-constraints-on-the-two-original-robert-functions.md). Nonzero residual Sha kills four additional original readings on a second independent local coordinate, with a sharper integral bound from the strict cyclotomic cup.
 
 - **R57.371.** [Simultaneous Smith layers for the original corrected coefficients](results/R57-three-hundred-seventy-first-supplement-simultaneous-smith-layers-for-the-original-corrected-coefficients.md). One matrix with the actual corrected entries has an exact two-layer Smith descent over an interval, a sharp height scale, and at most one possible prime of first variation for each size.
+
+- **R57.372.** [Fixed marked Rankin–Cohen periods at all sufficiently large ordinary primes](results/R57-three-hundred-seventy-second-supplement-fixed-marked-rankin-cohen-periods-at-all-ordinary-primes.md). One joint test has a nonzero target, an exact binomial reference valuation, and simultaneous restrictions from both original groups, also at scalar Artin Frobenius.
