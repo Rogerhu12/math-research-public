@@ -1,35 +1,29 @@
-name: Integrate the actual swept beta angular frame as one new position
+name: Develop the complete waist-split beta belt with a genuine rotating open seat
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-literal-angularly-integrated-position-on-the-real-circular-sweep-beta-waist.json
+      - topics/visible-flex-new-mechanism/computations/20261210-integrate-shared-full-time-jets-about-the-literal-beta-waist-and-enforce-the-true-swept-rotation.json
 permissions:
   contents: read
-  actions: read
 jobs:
-  develop:
+  full-position:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_one_complete_analytic_waist_split_position_with_a_literal_swept_rotation_on_the_beta_belt.py
             /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_genuine_swept_beta_belt_by_integrating_the_angular_frame_and_differentiating_the_same_position.py
-            /topics/visible-flex-new-mechanism/computations/20261210-literal-angularly-integrated-position-on-the-real-circular-sweep-beta-waist.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48517216247
-          name: actual-circular-seat-beta-and-parabolic-fronts
-          path: input
+            /topics/visible-flex-new-mechanism/computations/20261210-integrate-shared-full-time-jets-about-the-literal-beta-waist-and-enforce-the-true-swept-rotation.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_genuine_swept_beta_belt_by_integrating_the_angular_frame_and_differentiating_the_same_position.py topics/visible-flex-new-mechanism/computations/20261210-literal-angularly-integrated-position-on-the-real-circular-sweep-beta-waist.json input report
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_develop_one_complete_analytic_waist_split_position_with_a_literal_swept_rotation_on_the_beta_belt.py topics/visible-flex-new-mechanism/computations/20261210-integrate-shared-full-time-jets-about-the-literal-beta-waist-and-enforce-the-true-swept-rotation.json report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: literal-angularly-integrated-genuine-swept-beta-position
+          name: complete-waist-split-beta-position-with-exact-rotational-sweep
           path: report/
