@@ -125,3 +125,5 @@
 - [负截面整材窗×整相位的联合线性稠密](results/R940-the-two-analytic-propagation-fronts-control-a-whole-window-of-transverse-labels-and-all-phases.md)：两真实解析特征前沿有互异观测协向，耦合余核低一阶，双行椭圆性加解析支撑延拓消去整个对偶零空间；不含统一有界逆。
 
 - [整窗纯相振荡的指数代价与有限变化](results/R940-a-pure-phase-oscillation-on-a-whole-material-window-costs-exponentially-even-with-three-metric-inputs.md)：允许三分量共度量扰动仍需指数代价；有限幅另付材导平方与实误。
+
+- [全相位真非线性控制](results/R940-one-common-smooth-metric-exactly-controls-finite-moving-frames-and-curvature-jets-over-the-entire-phase-interval.md)：负带口有限多点的完整位置、标架、自由曲率任意有限横喷可各自给定邻近光滑相位函数；唯一共用的度量扰动仅在内部，三侧真接。

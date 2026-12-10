@@ -15,13 +15,9 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：精确实装、紧凑与手性两线
+## A root：全相真控与两条数值线
 
-[新U初球](results/R940-a-closed-thick-initial-U-sphere-carries-exact-moving-exterior-collars-on-all-four-sides-of-both-unchanged-disks.md)D₀<9.741/reach≥.975；两盘四侧整外圈及柱全期真同g，双向球.975。若闭补则同端两宏>2.9821382/.0913。接其余材料全期，禁把仅初相外截断用于动相。[有限相位实控](results/R940-one-common-material-strip-controls-the-real-outlet-frames-and-all-finite-free-jets-at-distinct-phases.md)全相共g下独立调选点位置/标架/M,N任意有限横喷，非统一逆。[全相射线](results/R940-the-full-phase-outlet-response-is-one-scalar-ray-transform-with-an-exact-finite-quadratic-defect.md)平直基带线性αⱼ=jβⱼ，相容对局部稠密；[负带已解有限点整相线性](results/R940-two-actual-negative-curvature-characteristic-families-control-entire-phase-functions-at-finitely-many-stations.md)两真实速度支给有界右逆，实度量方向稠密。[全相整段](results/R940-the-two-analytic-propagation-fronts-control-a-whole-window-of-transverse-labels-and-all-phases.md)双解析前沿给Cᵏ线响稠密；[纯相高频](results/R940-a-pure-phase-oscillation-on-a-whole-material-window-costs-exponentially-even-with-three-metric-inputs.md)全三项逆代价指数，真幅另含材导平方。续全相真控与闭合。
-
-[完整前H](notes/2026-12-10-handoff-before-the-actual-four-step-joint-return-and-the-complete-nonparallel-period.md)保源、父件、输入输出及旧结论，旧步勿重算。
-
-[精确实装](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：421399ce带权截弧共g，平直出口混曲率三阶非零；fa4f8577接W=.15全螺旋周期，初径<9.906、双向球.9908、标>2.982138、像>.5726，尚开边；旧向内球径反例原点/法向不动，H=5.89闭合已排。仅保新变向接口另接U球/新回程。纵平行及正则共主路已排。
+[前H](notes/2026-12-10-handoff-before-the-smooth-nonlinear-control-of-the-complete-phase-interval.md)保源与前结。74783d44初U球D₀<9.741/reach≥.975，全盘+整外圈+柱全期共g、双向球.975，若补闭则同端两宏>2.9821382/.0913；H5.89闭合反例不再用。平出口αⱼ=jβⱼ；负带整窗双前沿线响Cᵏ稠密但整段纯相高频指数代价。[全相真控](results/R940-one-common-smooth-metric-exactly-controls-finite-moving-frames-and-curvature-jets-over-the-entire-phase-interval.md)负带自由口有限点位置/标架/曲率任意有限阶独立光滑相位函数，邻近真非线性、内部共g、三侧真接。续整边与补域全时，不能外截断动相。
 
 [紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复；f8183c24只取c515固定全g、3级嵌套XYZ实价，811×952守卫，第四网1369×1424不参与选步。
 
