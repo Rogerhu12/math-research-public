@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7a553e0897a15c6b61bc38286a4992310834b920。
+最近读过 README 的提交：f41ece0ae1307a5f4b2e726e6e702db7bd7e6153。
 
 ## 近期已证明
+
+- **R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant**（已证明）：[完整证明](results/R2119-three-fixed-pairs-for-a-rank-zero-cardano-side-of-the-original-integral-invariant.md)。整 J 且 K=k₂=Q(√−3) 时，任一实际 A_{b/U} 秩零迫 ([V],[b/U]) 仅为 (2,9)、(4,2)、(12,18) 三对之一，且 3|v_p J。适用于所有充分大的原 p 和任意 U 的外素支撑。
 
 - **R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking**（已证明）：[完整证明](results/R2119-every-specified-hecke-system-on-a-bounded-solvable-attachment-of-the-original-marking.md)。所有充分大的实际 p、任意分母，每一个指定的平凡特征 p² 新形式在固定附加 2 和 3 幂的原射影挠点域上有真非挠点。实际分量维数被四整除且复共轭迹零；主系列的自对偶分量根号全正。
 
@@ -25,8 +27,6 @@
 - **R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions**（已证明）：[完整证明](results/R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions.md)。p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为 L 次幂，并有窄号及定向范数。每个 p≡7 mod8 都构造无穷 K，2、3 惰且满足原分歧互反条件，但未歧实循环四次扩张排它们的所有分母与整 J。
 
 - **R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant**（已证明）：[完整证明](results/R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant.md)。每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
-
-- **R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
 
 ## 当前缺口和工作文件
 
