@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: 214a3ef2f3cd9c09f9225203681f47244cf48790
+      LARGER_EDIT_BLOB: 26ef9da7ab487391196f7462abe7d2f6695f966c
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -35,10 +35,6 @@ jobs:
           export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
           export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
           printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
-          if test -n "$(git log --all --fixed-strings --grep="Larger batch $LARGER_EDIT_BLOB" --format=%H -1)"; then
-            printf 'BATCH_ALREADY_PUBLISHED\n'
-            exit 0
-          fi
           python3 - <<'PY'
           import base64,hashlib,json,os,pathlib,subprocess,urllib.request
           def git(*args):
@@ -267,7 +263,7 @@ jobs:
               command=["python3",script,str(output)]
               if assembly.get("include_calibration"):command.append("--include-calibration")
               subprocess.run(command,check=True)
-          pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n\nLarger batch "+os.environ["LARGER_EDIT_BLOB"]+"\n")
+          pathlib.Path(os.environ["LARGER_WORK"],"message.txt").write_text(obj["message"]+"\n")
           subprocess.run(["git","add","--",*paths],check=True)
           PY
           git -c user.name='Astra larger research' -c user.email='research@users.noreply.github.com' commit --file="$LARGER_WORK/message.txt"
@@ -289,15 +285,9 @@ jobs:
           for p,s in d["rules"].items():assert git("rev-parse","origin/main:"+p).decode().strip()==s
           hp=pathlib.Path("topics/visible-flex-larger-amplitude/HANDOFF.md")
           text=hp.read_text()
-          matches=[v for v in text.splitlines() if v.startswith("Actual sparse clone/pull--rebase ")]
+          matches=[v for v in text.splitlines() if v.startswith("Latest README comparison: ")]
           assert len(matches)==1
-          text=text.replace(matches[0],"Actual sparse clone/pull--rebase "+now.strftime("%Y-%m-%d")+" read"+head+" at"+now.strftime("%H:%M:%S")+",native"+os.environ["GITHUB_RUN_ID"]+". Three README diffs checked against"+d["baseline"]+". Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.",1)
-          tag="Native run"+os.environ["GITHUB_RUN_ID"]+" README reads: "
-          prior=next((line for line in text.splitlines() if line.startswith(tag)),None)
-          trail=prior or tag+os.environ["LARGER_PULL_UTC"]+"@"+os.environ["LARGER_PULL_HEAD"]
-          if "@"+head not in trail:trail+="; "+now.strftime("%Y-%m-%dT%H:%M:%SZ")+"@"+head
-          if prior:text=text.replace(prior,trail)
-          else:text+="\n"+trail+"\n"
+          text=text.replace(matches[0],"Latest README comparison: "+head,1)
           assert len(text.encode("utf-8"))<10000
           hp.write_text(text)
           subprocess.run(["git","add","--",str(hp)],check=True)
