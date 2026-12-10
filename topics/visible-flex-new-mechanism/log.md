@@ -452,3 +452,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[修径后真实八镜](notes/2026-12-10-the-physical-radial-mean-recovers-at-the-increased-chord-but-larger-orbits-cost-curvature.md)：同弦径比.999999至1.000063、独谱5.566e−7。增至八镜.12430时谱3.15e−4、焦曲率9.598。
 
 - A：[折点强制外行](results/R940-the-opposite-characteristic-turns-away-from-each-new-simple-fold-and-forces-a-signed-growth-budget-on-the-whole-moving-lobe.md)：反向特征的双迹比较固定两端符号。负转角质量至少为初值加2∫d减ΛW(J−1)，支端碰合及转正须付此价。
+
+- A：[两端三次项](results/R940-the-signed-waist-forces-vanishing-smooth-radial-jets-and-the-actual-long-shoulder-has-incompatible-cubic-terms-at-both-ends.md)：原整肩两端为−89.60872、−.731995；与变号腰及极喷不合。光滑变号腰还强制径K全喷零。
