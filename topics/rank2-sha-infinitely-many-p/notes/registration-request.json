@@ -2,27 +2,33 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1621,
-      "source": "notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md",
-      "result": "results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md",
-      "title": "Six cross reductions of three actual Heegner orbits",
-      "summary": "三条轨道的六次交叉约化同时恢复任意模数的交替标量理想；达到整个理想的比例有与模数无关的正下界。"
-    }
-  ],
-  "entries": [
+      "number": 1623,
+      "source": "notes/2026-12-10-one-integral-correction-restoring-the-original-study-window-at-every-marked-prime-in-an-interval.md",
+      "result": "results/R1623-class-polynomials-removing-first-horizontal-poles.md",
+      "title": "Integral correction over an entire study window",
+      "summary": "由类多项式自身构造共同整修正，在研究区间内逐位保留三条原读数。"
+    },
     {
       "number": 1623,
-      "source": "notes/2026-12-10-class-polynomials-removing-the-first-horizontal-poles-and-their-transfer-at-a-different-study-prime.md",
+      "source": "notes/2026-12-10-exponential-coefficient-windows-with-the-original-horizontal-study-residues.md",
       "result": "results/R1623-class-polynomials-removing-first-horizontal-poles.md",
-      "title": "Class polynomials removing first horizontal poles",
-      "summary": "真实CM类多项式消去小素首极圈，降低全窗分母，且与不同研究素数处的原位读数相容。"
+      "title": "Exponential windows preserving the actual horizontal residues",
+      "summary": "真实几何周期的有限逆给三核同一指数高度窗，并保持指定原系数的模p值。"
     },
     {
       "number": 1624,
-      "source": "notes/2026-12-10-the-integral-toda-sections-their-full-inert-frobenius-return-and-the-centered-smith-form.md",
+      "source": "notes/2026-12-10-an-exact-inert-valuation-for-a-nonzero-principal-hankel-minor-of-the-original-theta-derivatives.md",
       "result": "results/R1624-integral-toda-sections-and-inert-frobenius-return.md",
-      "title": "Integral Toda sections and inert Frobenius return",
-      "summary": "原theta Hankel截面满足Toda递推；给出整个惯性Frobenius回返及原点处特纤维Smith形。"
+      "title": "The original principal Hankel minor at inert square size",
+      "summary": "一个逐惯性素数指定的原中央Hankel子式非零、赋值恰为q；明确五个平移块额外Smith亏的条件。"
+    },
+    {
+      "number": 1622,
+      "source": "notes/2026-12-10-the-cartan-residue-factors-through-the-primitive-cm-quotients-of-auxiliary-conductor.md",
+      "result": "results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md",
+      "title": "The actual Cartan row through every order-p CM new quotient",
+      "summary": "Cartan行在每个精确p阶复乘新商上均有满射分解，指定CM除子剩余等价于实际次数p²同源的Kummer类。"
     }
-  ]
+  ],
+  "entries": []
 }
