@@ -21,3 +21,9 @@
 原生恢复同步：2026-12-10 05:41:27 UTC 在新部分克隆实际 `git pull --rebase origin main` 至 **6ad2322ecd5ddb3a23501eb5b89fc72b519b1f28**；根 README 与本课题 README 的 blob 与此前完整已读版本均相同，差异为空。
 
 原生非快进同步：2026-12-10 05:42:53 UTC 实际 `git pull --rebase origin main` 至 **b8609df551bff972387e0ac0bff8295873e2be35**；相对 **6ad2322ecd5ddb3a23501eb5b89fc72b519b1f28**，根 README 与本课题 README 差异均为空。
+
+### R1574补证：The full native tame projection on each wild cylinder
+
+CV Th2.9在原principal180级与全部tame/μ6标记上给固定p、任意固定coarse wild cylinder的联合旧态独立均匀分布。原native primitive能量极限精确为6(1−p^-2)A/(p+1)，且每coarse cylinder深处有raw行p-unit；起始深度未统一于p，仍不等同中心一阶矩。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
+
+实际同步：2026-12-10 05:43:19 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **58f526a8f384af8cb35f887ba7053e602a8f5daf**；相对前次已读提交，根 README 与本课题 README diff 均为空。

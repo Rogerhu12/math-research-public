@@ -127,3 +127,5 @@
 2026-12-10 05:05:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575。同一个原J_m(L)定义有限二次系数C(L)。若几乎全部ordinary研究素坏，则固定90|k的区间平均≥[τ(k)−τ(k/3^v3k)/2]logX/[F:Q]，取整成本O(1)；保3|d的Fan–Pollack真实构造还迫limsup log(1+C(L))loglogL/logL≥0.6736log2。严格较小的统一上界即足∞，当前逐L上界尚未达到。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 05:05:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 05:43:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：The full native tame projection on each wild cylinder。CV Th2.9在原principal180级与全部tame/μ6标记上给固定p、任意固定coarse wild cylinder的联合旧态独立均匀分布。原native primitive能量极限精确为6(1−p^-2)A/(p+1)，且每coarse cylinder深处有raw行p-unit；起始深度未统一于p，仍不等同中心一阶矩。完整源稿已逐字收录正式证明。
