@@ -1,0 +1,8 @@
+{
+  "source_commit": "6406fe8491867c3a154ffa951d661b62130c1723",
+  "retained_current_manifest": "results/runs/48610810184/extension-1-H080-return310-replay-the-current-contact-only-in-AVX2/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1833,
+  "tracked_directory_before_bytes": 198590011,
+  "registry_sha256": "e8f0127fb97a113ef065783641b476bafc6b21779a651be460b8d424ab669172"
+}
