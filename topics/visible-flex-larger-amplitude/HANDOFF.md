@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 929c35bee229fcd5f2f3fcd341d0e6fded374f8a
+Latest README comparison: 0e51f381ad496cfa43cd29f9165d6dc16fbe2910
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/73f9c3cefbadeeeb51fb8f00563ffcb24b39e8c0/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -34,3 +34,5 @@ The two new exact angular modes on a common meridian have regular polar tails. I
 [R1675](results/R1675-four-steered-normal-sections-exclude-the-short-straight-entrance.md) excludes every closure of the shorter four-axis entrance for $2.375\le a\le2.430$ at transverse angles $.810$ to $.815$ and the stated far frames. Steering the four geodesics into their normal sections and using four opposite-side balls together resolves the alternating case. [Tests](notes/2026-12-10-r1675-steered-sections-and-oriented-normal-tests.md).
 
 [R1676](results/R1676-single-circle-rigidity-from-finite-angular-height.md) proves rotational rigidity from one registered circular first jet if just the vertical height has locally finite angular bandwidth. It propagates across arbitrarily degenerate stationary radii. On a two-pole rotational metric any finite height or half squared distance of top order $j\ge2$ requires $\sup(r_s^2+r r_{ss})\ge j^2$, including complex phases.
+
+[R1677](results/R1677-unequal-sectors-at-one-aperture-and-the-cost-of-radial-drift.md) allows unequal heights and radii in a common single-disk swap, with a smaller exterior and a directional upper bound on every compensated displacement. [Physical tests](notes/2026-12-10-r1677-unequal-apertures.md) steer the two sides separately and continue through unit radial derivative.

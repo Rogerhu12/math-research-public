@@ -83,3 +83,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1668](results/R1668-spherical-patches-and-harmonic-area-moments-on-the-full-marked-torus.md) gives finite low-mode and complete folded-density linear control on the physically grafted mother. Match the original low-mode discrepancies through the whole stroke, control the omitted lattice frequencies in the same metric and verify the full Gram tolerance on one fixed family.
 
 [R1674](results/R1674-the-radial-derivative-must-exceed-one.md) The characteristic coordinates now continue across unit radial speed, but the sampled extension loses the normal tube before that level. Use the moment and far-distance constraints on changed entrances.
+
+[R1677](results/R1677-unequal-sectors-at-one-aperture-and-the-cost-of-radial-drift.md) Registration now allows unequal sector amplitudes. Full compensation still costs a strict meridian length even at nonzero radial drift. The interactions and eventual pole need joint control.
