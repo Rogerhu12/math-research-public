@@ -8,17 +8,17 @@
 
 ## A root　空间双盖与卷盘
 
-[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/aed260aae1c4351e3b19464472561544ac2da859/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
-
-[柱缝换网](results/R940-continuous-translation-patches-have-a-reflection-and-shear-joint-but-their-matched-cylinder-circuit-cannot-close.md) 互垂平移片在柱上可反射剪切真接，但穿非直截面的同族闭路迫每片弯参恒定。
-
-[四口整圈真延拓](results/R940-four-negative-curvature-departures-and-one-entire-common-collar-of-the-changing-fifteen-edge-roll.md) 改格2、7的十五边卷盘整圈有某正宽精确同g领，四处真变曲率负K及全盘两号.87球；闭外域仍欠。
-
-[单时模开动](results/R940-a-first-moving-time-harmonic-cannot-start-to-any-finite-order-in-the-thin-mirrored-waist-of-the-real-sphere.md) 实际|β|∈[.0228,.0231]、绝对主率≤1/.29时，首.013真经距的镜对称圈均排单时模有限阶启动，转高时频。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/9fd86e241dc8b2029136c5d4ca7861e3650c9412/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
 
 [变径实K](notes/2026-12-10-changing-the-physical-coupling-to-the-gaussian-curvature-of-the-new-meridian-gauge-exposes-a-real-focal-peak.md) 真K差1.369降至.68034，独谱.08391、焦1.001497，径速比.467至4.191，均未受理。
 
 [短窗误差](notes/2026-12-10-the-first-analytic-two-jet-run-keeps-an-undersized-sector-and-fails-the-literal-mark-sweep.md) 首轮座少半象限，整扫迹实误差>.0002，不作真座；两盖末独谱.06612/.06483。
+
+[真时模靶](results/R940-moving-the-two-complete-lids-in-a-rotating-chart-forces-a-finite-nonradial-material-spectrum-and-a-time-enclosure.md) 真形一时频使共同g必仅0、2、4角频，五相精确等价并可价全时谱峰。
+
+[整时管价](results/R940-a-full-time-estimate-for-every-direction-of-the-shape-operator-and-both-chord-orders-on-the-moving-two-lid-sphere.md) 一时模真位置的曲率与球足平方比在移动坐标逐点有整时上界，空间另需包络。
+
+[双置偏凹](results/R940-two-placements-on-the-open-circular-sector-separate-the-images-even-when-the-entire-carrier-changes-with-time.md) 外物也随时变时两种偏心插入至少一种末像不全等，仍须同g和严格管余量。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
