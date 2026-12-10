@@ -1,4 +1,4 @@
-name: Solve one original closed surface against three actual finite displacement movies and live normal balls
+name: Measure opposite-normal endpoint contact on each quarter of the frozen broad torus movie
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_one_world_initial_shape_and_live_normal_balls.py, args: '0', word: singleWorldInitialFiniteGram0}
-          - {driver: quarter_screw_one_world_initial_shape_and_live_normal_balls.py, args: '1', word: singleWorldInitialFiniteGram1}
-          - {driver: quarter_screw_one_world_initial_shape_and_live_normal_balls.py, args: '2', word: singleWorldInitialFiniteGram2}
+          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '0', word: opposingNormalSheets0}
+          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '1', word: opposingNormalSheets1}
+          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '2', word: opposingNormalSheets2}
+          - {driver: quarter_screw_extremal_offset_opposite_normal_contact.py, args: '3', word: opposingNormalSheets3}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -35,7 +36,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=56e604304876c825c2cb9e627ad44b657e830315
+          base=b743fccd10bfdeae106b1e4a211364ef223d7cb3
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -56,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('2d27b9b9b0f77e27bb60546547bd20122ae4d6f7',9453)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('392ce3e84df480469451408a07aad958c740ffda',3258)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -65,7 +66,7 @@ jobs:
                   assert pathlib.Path(name).name==name and name.endswith(('.py','.js','.md'))
                   pathlib.Path(name).write_text(text)
           PY
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2 "jax[cpu]==0.5.3"
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0 numba==0.61.2
           python -m py_compile *.py
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
