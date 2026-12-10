@@ -1,0 +1,8 @@
+{
+  "source_commit": "687f5e1978fac7a712c1ed478a093cd4ac8f726a",
+  "retained_current_manifest": "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 25581,
+  "tracked_directory_before_bytes": 198932843,
+  "registry_sha256": "78f260e2be1ffa37f266a3f26965242231fedf44670d29d7f6e78c921ecd9530"
+}
