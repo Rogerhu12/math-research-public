@@ -186,3 +186,5 @@
 - R357 proof bd1e3fb776682c97a3ea096f47f091bb0b5c8986, main f6607a5a4bbb291255681d17e8f8e2a6bcca2416 (remote proof exact).
 
 - R358 proof ca21fe1e5d4ddf11f96ad442222c8694ac35abb3, main 15a95d5f7d1941d1a4befe6f0bc09396d09ccf98 (remote proof exact).
+
+- R359 proof ea9790c7e81eec9d8d7c2ff99846ded615c7042b, main 78ac00facdfa85de42a9ae11535f52046ca259b4 (remote proof exact).

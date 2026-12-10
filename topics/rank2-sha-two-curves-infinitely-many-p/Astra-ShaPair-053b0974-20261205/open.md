@@ -106,3 +106,6 @@ A simple elementary divisor is forced but extra ones are not excluded. Need leng
 
 ### R359: 单个显式固定对覆盖分裂素数的 87/88
 固定双槽上的几何原投影仍未知；87/88 只计辅助区分和余项消去。 [R359](results/R57-three-hundred-fifty-ninth-supplement-one-explicit-shared-pair-for-a-relative-87-of-88-split-primes.md).
+
+### R360: 两类素数全群的精确稳定公式与高度偏移
+Need an independent cross-prime upper bound; the formula itself gives no supply of primes on the finite branch. [R360](results/R57-three-hundred-sixtieth-supplement-exact-stabilization-of-all-finite-middle-groups-and-the-height-offset.md).

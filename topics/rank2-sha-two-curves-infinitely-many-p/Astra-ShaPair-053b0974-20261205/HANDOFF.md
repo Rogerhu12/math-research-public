@@ -38,6 +38,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-fifty-ninth-supplement-one-explicit-shared-pair-for-a-relative-87-of-88-split-primes.md)：取 89,5 锚定 η，(η,η⁴³) 固定且两曲共用，区分条件恰 γ(π)≠1。28 个中心以整数误差证书核验，七个显式对还能保证局部非异常。密度只指辅助条件。
 
+## R360：两类素数全群的精确稳定公式与高度偏移
+
+[全证](results/R57-three-hundred-sixtieth-supplement-exact-stabilization-of-all-finite-middle-groups-and-the-height-offset.md)：固定大 p，M=m+v_p(j)。若 Ш 主部有限且指数 p^e，高度赋值 ν，则 M>e+ν 时 B_{j,m}=Ш[p∞]⊕(Z/p^{M+ν})²；若无限，除 p^{2M} 后至少按 p^{2M} 增长。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

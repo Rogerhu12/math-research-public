@@ -397,3 +397,6 @@ For every large inert prime, finiteness of the original usual primary is equival
 
 ### R359 — 单个显式固定对覆盖分裂素数的 87/88
 A single explicit shared pair covers relative density 87/88 among split primes; seven choices also give both local nonanomaly tests. Includes the complete integer certificate for 28 auxiliary central values.
+
+### R360 — 两类素数全群的精确稳定公式与高度偏移
+For both prime types and every unit multiplier, the entire actual finite middle group on the finite branch eventually consists of the true finite primary and a hyperbolic pair of length M plus the height valuation. Otherwise its normalized order grows exponentially.
