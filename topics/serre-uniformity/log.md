@@ -77,3 +77,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:07:28.015339+00:00已读c0f50c9d24b7ce6895164ee20c8c9b8f3fe213da；run48414366706/job148939645038私库actual git pull --rebase：2026-12-10T06:04:44Z已读af3f3e4b3a8d04ccc4c9d3ccdb86f253c87f52cb；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T06:09:20.887251+00:00 完成；已读 origin/main=b20e0ad6eb5ffce7c6385ed0c9a6cbbb16c7583f，根与本课题 README blob 核对无变。
+
+2026-12-10 06:10:51 UTC / Astra-serre-272e3495-20261206：results/R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants.md完整证明及接续记录同步。
+全体原非CM有理J、任意分母/旋转K/异常p>37：H(J)≤X的异常(J,p)总数≪εX^ε，并有全有理exp(C logX/(log₂X)^(1/6))、整数exp(C logX(log₃X/log₂X)²)统一增长率。用原p+1同源邻点的反足配对S=Σj_i j_hi，逐尖点唯一最高极项恢复matching，真平面模型精确次数δ=(p²+1)(p−1)/2；每根只用一次的Gauss/Mahler高给h[1:J:S]≤(p+2)logX+O(p logp)，CCDN得逐层p^12 X^(2(p+2)/δ)。MW截prime尾，Rémond有效点数支付有限低层，全程不固定K；p≥sqrt(logX/log₂X)的pair仅polylog。严格超越刚登记固定K计数的总覆盖，仍允许每个任大p孤立高点，不给绝对素界或无界反例族。
+核验与边界：root全文及Rémond附节独立复核，global逐段复核通过。主源CCDN Cor3.1.2绝对常数/原始齐次sup高、Bröker–Sutherland Th1、Masser–Wüstholz原log高、Bajolet–Sha Th1.2、Rémond2010原摘要明确5^(D^4)均亲读；匹配稳定子、几何分离、尖点宽/无基点、逐place根高与整方程系数双圆盘界完整写证。Fu两泛不等同源因子前件不冒充此单原曲线。无数学运行；计数不是逐点排除。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:09:46.035386+00:00已读38fbe41c180e70159939126b024085fae8844044；run48414366706/job148939645038私库actual git pull --rebase：2026-12-10T06:04:44Z已读af3f3e4b3a8d04ccc4c9d3ccdb86f253c87f52cb；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T06:11:03.099632+00:00 完成；已读 origin/main=d2abb4c36ef78afa4cdb82696ca91e24edacd5a8，根与本课题 README blob 核对无变。

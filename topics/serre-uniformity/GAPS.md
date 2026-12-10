@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants**（已证明）：[完整证明](results/R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants.md)。全体原非CM有理J、任意分母/旋转K/异常p>37：H(J)≤X的异常(J,p)总数≪εX^ε，并有全有理exp(C logX/(log₂X)^(1/6))、整数exp(C logX(log₃X/log₂X)²)统一增长率。用原p+1同源邻点的反足配对S=Σj_i j_hi，逐尖点唯一最高极项恢复matching，真平面模型精确次数δ=(p²+1)(p−1)/2；每根只用一次的Gauss/Mahler高给h[1:J:S]≤(p+2)logX+O(p logp)，CCDN得逐层p^12 X^(2(p+2)/δ)。MW截prime尾，Rémond有效点数支付有限低层，全程不固定K；p≥sqrt(logX/log₂X)的pair仅polylog。严格超越刚登记固定K计数的总覆盖，仍允许每个任大p孤立高点，不给绝对素界或无界反例族。
+
 此前全部已证输入界及各自边界保存在[2026-12-10-gaps-before-simultaneous_residual_brandt_operators_for_original_cubic_conductors-8381f4f330f3.md](notes/2026-12-10-gaps-before-simultaneous_residual_brandt_operators_for_original_cubic_conductors-8381f4f330f3.md)；下方全部全局未付量词和结构缺口原样保留，旧结果不重计。
 
 **R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels**（已证明）：[完整证明](results/R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels.md)。原small-inertia C³分支：模3 Brandt局部单位门保留实际CM packet，对任意有限允许层集合及同一K（vK在各层非零）构造一对共同正密split/inert素集合，任意非空平方自由混合导子积、每个实际primitive cubic η都使真Gross period非零。K=−7给41/47/59/83共同集合，所有此类原非CM点（含整j、任意分母）由R92+R109排除；K=−11另有41的显式F27谱，所有导子真可实现且无素因子数量/大小上限。任固定p的非零实际period经真三色除子映射及degree≤6 torsion界给p-only有效有限原j表，故该导子族充分大成员亦在任固定p排除。层的惯性幺幂正规闭包独立构造共同素类，不声称无限p共同集合或绝对覆盖。
