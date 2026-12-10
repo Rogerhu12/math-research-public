@@ -235,3 +235,5 @@
 2026-12-10 08:53:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：A shifted prime average for the actual negative tame derivative and both positive orbits。任意固定b<1/3，g|r且6|g、g≤q^b，各阶r/g的tame轨：split有中心非零，惯性有一阶导非零。移动分裂素理想消去E₁权中log除数；未配对的全是共轭素理想乘原始方向。合负号及普通比较，两型小公因子处所有尺寸皆排除。首野正号非零范围另扩至任意b′<2/3。完整源稿已逐字收录正式证明。
 
 2026-12-10 08:53:49 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The canonical anticyclotomic Robert derivative in the original obstruction。用Bullach–Hofer的反圆周公式和真正p-only Robert值，a=t k，k₀=−(91²−1)ℓγ(π̄)[v₀]/6。结合旧648标第二因子得指定除元的原barT杯、共同CM标记双Siegel符号。未由标量非零推杯生成。完整源稿已逐字收录正式证明。
+
+2026-12-10 08:53:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：The all layer deficiency sum in every physical disk。对每个固定真盘，子质量不恒的父数逐层趋无穷，任给m可固定精度B。扣除共同Vandermonde后，同一代数Hankel行列式界所有层2Σ(m−s_n)₊，并给定精度异常层数。不是随深度的正比例。完整源稿已逐字收录正式证明。
