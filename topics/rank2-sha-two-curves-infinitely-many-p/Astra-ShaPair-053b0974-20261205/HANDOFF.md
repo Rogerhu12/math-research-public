@@ -24,6 +24,10 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 
 [全证](results/R57-three-hundred-fourteenth-supplement-the-global-algebraic-quadratic-cubic-comparison-and-its-conjugate-places.md)：固定simple-pole投影的Ξ、Ξ′₁、Ξ′₂在F=Q(μ_N)，原whole无限迫指定u=1处各v≥6。未投影点的Y=w(P)N X₂+32 N X₁∈F(E[p])无条件非零，原处须v≥5+3/N。n=φ(N)/2，其他处真指数首项与Parseval给Σ(v_uY−b_u)≤(21/8+o(1))n。原处并未获得固定upper。R313远端全文逐字同，08:40 API读已恢复。继续指定素位和共同Manin余项的算术约束。
 
+## R315：同一dyadic积分边的整余项
+
+[全文](results/R57-three-hundred-fifteenth-supplement-the-common-dyadic-edge-and-the-two-original-fourth-digits.md)：四个正判别式的完整双parity边满足P_s−μDγ P′_s+νc00Dγ²入p²V；1/4平移真交换两primitive符号，参考平方和中心carry全保。τ=4z的固定T,S词将两原四精度归到同一真R=R₁/p²的两个求值，算术约束仍待供给。R314 981d30f2七文件完整回读同，08:45:14 native 487bf2d4d5f6994e7b3304a270c8a711b9a47365两规则同。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -34,8 +38,8 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 - public Actions actual read: cd2d298597d1b21fcdd65b69a45b1facaf235abb，2026-12-10 08:18:59 UTC
 - private_read_commit: 8d5a246584e72b33d9b2b1975022d72fa25eecfa
 - private_pull_observed_utc: 2026-12-10 08:20:52 UTC
-- native_public_read_commit: 1c5d7f77e71cd5b848e25fe0cf6bdafe0269ce28
-- native_public_pull_observed_utc: 2026-12-10 08:36:23 UTC
+- native_public_read_commit: 487bf2d4d5f6994e7b3304a270c8a711b9a47365
+- native_public_pull_observed_utc: 2026-12-10 08:45:14 UTC
 - api_public_read_commit: 2e07ba9172bd938ed824b8df393dd48326ec7f48
 - api_public_read_observed_utc: 2026-12-10 08:41:25 UTC (not a literal pull)
 

@@ -152,3 +152,6 @@ For every positive j the complete coefficient ratio at spatial index j n_h reads
 
 ### R314: the actual local place of the algebraic comparison
 The globally nonzero element Y from (10) has a one-projection norm estimate and computable compulsory local valuations. Its original place is the single u=1 common angle. The total excess above the compulsory local valuations is bounded by (21/8+o(1)) times the degree n; prove that at u=1 it fails the necessary bound for infinite usual primary Sha on an infinite set of study primes. [R314](results/R57-three-hundred-fourteenth-supplement-the-global-algebraic-quadratic-cubic-comparison-and-its-conjugate-places.md).
+
+### R315: the arithmetic of the common edge
+Both full target remainders come from the same genuine integral polynomial R, with a lower-weight term and a ground-square correction. Determine the two specified fourth digits using the actual Hecke constraints on this edge. Formal changes of the underlying polynomial need not preserve them. [R315](results/R57-three-hundred-fifteenth-supplement-the-common-dyadic-edge-and-the-two-original-fourth-digits.md).
