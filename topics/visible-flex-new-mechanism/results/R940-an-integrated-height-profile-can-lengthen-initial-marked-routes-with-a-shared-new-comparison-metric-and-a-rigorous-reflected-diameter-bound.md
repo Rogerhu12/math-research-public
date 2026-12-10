@@ -22,3 +22,5 @@ $$
 \varepsilon\ge\frac{2\xi}{\sqrt{4+\xi^2}+\xi}.
 $$
 Indeed, the singular values of $(g')^{-1/2}(G'_t-g')(G'_t)^{-1/2}$ in their respective normalized frames are $|\lambda_i-1|/\sqrt{\lambda_i}$ for generalized eigenvalues $\lambda_i$. Their maximum is at most $\varepsilon/\sqrt{1-\varepsilon}$. The two lengths used in $\xi$ are unchanged for the chosen test vectors. A large invariant at a real site identifies a horizontal world or material direction that still has to move.
+
+The [physical profile and full-world comparison](../scripts/r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint.py) retain the initial material first derivatives and include the separate whole-cap contact and path checks.
