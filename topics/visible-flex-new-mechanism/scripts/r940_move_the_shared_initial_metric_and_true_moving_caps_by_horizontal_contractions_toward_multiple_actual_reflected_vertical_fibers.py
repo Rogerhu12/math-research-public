@@ -126,9 +126,10 @@ class FiberRoutes:
         Z,_=P.native(0.);P.lower=2*bank.RNEW*np.sin(np.minimum(np.pi/2,bank.mag(Z[P.i]-Z[P.j])/(2*bank.RNEW)))
         return P
 
-def joint_direction(world,field,c,route,data,kept,eps,trust):
+def joint_direction(world,field,c,route,data,kept,eps,trust,coefficient_window=None,support_centers=None):
     from scipy.optimize import linprog
     from scipy import sparse
+    centers={} if support_centers is None else {float(r['time']):r for r in support_centers if r.get('valid') and r['minimum']>.6*bank.RNEW}
     V=FiberWorld(world,field,c);nt,p=c.shape;n=nt*p;nr=n+4;rows=[];rhs=[];cuts=[]
     def time_weights(t):
         j=int(np.clip(np.searchsorted(TIMES,t,'right')-1,0,nt-2));a=(t-TIMES[j])/(TIMES[j+1]-TIMES[j])
@@ -173,18 +174,30 @@ def joint_direction(world,field,c,route,data,kept,eps,trust):
                 add(linear,-residual[h],0);cuts.append((linear,residual[h],J,jt))
         _,_,kv,K=price_jets(Z,inv,Dt)
         both(kv.ravel(),K.reshape(-1,p),t,1,.993,100)
+        if float(t) in centers:
+            row=centers[float(t)];origin=np.r_[row['center_xy'],0.]
+            normal=row['outward_orientation']*tensor(Z)[2];offset=Z[:,0]-origin
+            h=np.einsum('ni,ni->n',offset,normal);T=Z[:,1:3]
+            b=np.linalg.solve(G,np.einsum('ni,nji->nj',offset,T)[:,:,None])[:,:,0]
+            dh=np.einsum('ni,nik->nk',normal,Dt[:,0])-np.einsum('ni,nj,njik->nk',normal,b,Dt[:,1:3])
+            ids=np.argsort(h)[:48]
+            add(lift(-dh[ids]/bank.RNEW,t),h[ids]/bank.RNEW-1.,2)
         val,grad=contact_jac(Z,Dt,bank.RNEW);idx=np.argsort(val)[-120:];add(lift(grad[idx],t),-val[idx],2)
         S=WaistContacts(V,t,[],V.sigma,163,tensor,bank.RNEW)
         S.dvertices=np.zeros((*S.vertices.shape,p));S.dnormals=np.zeros((*S.normals.shape,p))
         v,_,g,*_=S.price(Z,Dt);idx=np.argsort(v.ravel())[-100:];add(lift(g.reshape(-1,p)[idx],t),-v.ravel()[idx],2)
         V.cache.clear();world.cache.clear();world.base.cache.clear()
     cap=.84
-    for i in range(0,p,3):
-        for sx in (-1.,1.):
-            for sy in (-1.,1.):
-                A=np.zeros((1,n));A[0,i:i+3]=[-1.,sx,sy]
-                add(A,np.array([-(A[0,:p]@c[0])]),None)
-    bounds=[(max(-trust,(0. if j==0 and k%3==0 else -cap)-c[j,k]),min(trust,cap-c[j,k])) for j in range(nt) for k in range(p)]
+    if coefficient_window is None:
+        for i in range(0,p,3):
+            for sx in (-1.,1.):
+                for sy in (-1.,1.):
+                    A=np.zeros((1,n));A[0,i:i+3]=[-1.,sx,sy]
+                    add(A,np.array([-(A[0,:p]@c[0])]),None)
+        bounds=[(max(-trust,(0. if j==0 and k%3==0 else -cap)-c[j,k]),min(trust,cap-c[j,k])) for j in range(nt) for k in range(p)]
+    else:
+        lo,hi=coefficient_window;lower=np.broadcast_to(lo,c.shape);upper=np.broadcast_to(hi,c.shape)
+        bounds=[(max(-trust,lower[j,k]-c[j,k]),min(trust,upper[j,k]-c[j,k])) for j in range(nt) for k in range(p)]
     history=[]
     for _ in range(14):
         sol=linprog(np.r_[np.zeros(n),1.,3.,1.5,2.4],A_ub=sparse.vstack(rows),b_ub=np.array(rhs),
@@ -200,7 +213,7 @@ def joint_direction(world,field,c,route,data,kept,eps,trust):
             T=linear[bad]+lift(2*np.einsum('ij,ijk->ik',z[bad],J[bad]),t)
             add(T,-base[bad]+squared[bad],0)
         proposed=c+d.reshape(nt,p)
-        for j in range(nt):
+        for j in range(nt if coefficient_window is None else 0):
             values=proposed[j].reshape(-1,3);length=np.sum(abs(values[:,1:]),axis=1)
             active=(values[:,0]+length)>0.;cost=np.maximum(0.,values[:,0]+length).sum()+1.5*length.sum()
             excess=float(cost-cap);peak=max(peak,excess)
@@ -211,9 +224,10 @@ def joint_direction(world,field,c,route,data,kept,eps,trust):
         history.append((peak,added))
         if not added:break
     ans=c+d.reshape(nt,p)
-    initial=ans[0].reshape(-1,3);initial[:,0]=np.maximum(initial[:,0],np.nextafter(np.sum(abs(initial[:,1:]),axis=1),np.inf))
-    for row in initial:
-        if np.max(abs(row))<1.e-14:row[:]=0.
+    if coefficient_window is None:
+        initial=ans[0].reshape(-1,3);initial[:,0]=np.maximum(initial[:,0],np.nextafter(np.sum(abs(initial[:,1:]),axis=1),np.inf))
+        for row in initial:
+            if np.max(abs(row))<1.e-14:row[:]=0.
     return ans,dict(cut_history=history,remaining_finite_quadratic_model_violation=peak,guide_epigraphs=sol.x[n:].tolist(),rows=len(rhs))
 
 def main(root,aux,out):
