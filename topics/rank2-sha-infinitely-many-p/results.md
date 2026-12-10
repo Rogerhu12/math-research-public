@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1676（The exact local norm over a two-prime Heegner field）**。旧双锚条件下，浅位的轨长完整决定新层全局范数和限制核，原域以上的通常核恒为一维。[完整证明](results/R1676-the-exact-local-norm-over-a-two-prime-heegner-field.md)。
+
 - **R1675（A free cyclic Selmer lattice and its entire divisible defect）**。一维切换时，反射交替配对给纯自由整塔，缺失的点群特征层恰为通常主部的全部可除层。[完整证明](results/R1675-a-free-cyclic-selmer-lattice-and-its-entire-divisible-defect.md)。
 
 - **R1674（Prescribed Selmer lines and exact cyclic character support）**。在任意剩余维数以任意精度指定所有正号行；真实循环域缺层数、限制核与范数指数均受同一公共阶控制。[完整证明](results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md)。
