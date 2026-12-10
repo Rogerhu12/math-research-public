@@ -293,3 +293,7 @@
 2026-12-10 10:37:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：Uniqueness of the actual polynomial among all first-lattice solutions。由有限个选定split处全截断条件，反推真实迹等式。极点迫次数≤15；2、3、5轨道数乘积90及交换代数维数迫原线重数一。完整源稿已逐字收录正式证明。
 
 2026-12-10 10:37:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：Every algebraic germ of the first lattice and the two original derivatives。分支点与极点的拉回计数迫无分歧覆盖。所有升层旧特征空间由Norm=M²的CM映射完整生成。因此所有合格代数芽皆为原C的范数一变换有限和；两型一导只乘系数和。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:40:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1587。原普通严格对偶整等于单一φ(p^a)次循环域wild K₂真标量商；Shapiro和完整转移给真实核，原Robert两导数返回同一域。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 10:40:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。

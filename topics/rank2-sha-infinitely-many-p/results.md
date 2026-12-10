@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1587（The full strict dual over one cyclic field and genuine usual comparisons）**。原普通严格对偶整等于单一φ(p^a)次循环域wild K₂真标量商；Shapiro和完整转移给真实核，原Robert两导数返回同一域。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
+
 - **R1586（Both signs of all tame ring class characters of 89-power order）**。以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
 
 - **R1585（The exact second difference lattice of the original ordinary logarithm）**。普通原一导在次数N内的二差测试只有一个循环增益，恰D+v_p(D!)位，D=⌊N/(p−1)⌋。给出达到上界的乘法差分多项式，配原参考互补阶严格消周期，无逐项参考分母；短窗另得无Euler的固定二项权。局部总指数主项N log N/2，仍是不同局部行。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。

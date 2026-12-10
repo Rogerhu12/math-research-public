@@ -51,3 +51,9 @@
 分支点与极点的拉回计数迫无分歧覆盖。所有升层旧特征空间由Norm=M²的CM映射完整生成。因此所有合格代数芽皆为原C的范数一变换有限和；两型一导只乘系数和。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
 
 实际同步：2026-12-10 10:37:42 UTC，Actions run 48526917038 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **aff35d1435739f63338ed35ee7ac8674b8474d58**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1587：The full strict dual over one cyclic field and genuine usual comparisons
+
+原普通严格对偶整等于单一φ(p^a)次循环域wild K₂真标量商；Shapiro和完整转移给真实核，原Robert两导数返回同一域。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
+
+实际同步：2026-12-10 10:40:35 UTC，Actions run 48527429442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **310f47b1c71220e3b6b9fb4570d853b42bd6093b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
