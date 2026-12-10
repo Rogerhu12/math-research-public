@@ -454,3 +454,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[折点强制外行](results/R940-the-opposite-characteristic-turns-away-from-each-new-simple-fold-and-forces-a-signed-growth-budget-on-the-whole-moving-lobe.md)：反向特征的双迹比较固定两端符号。负转角质量至少为初值加2∫d减ΛW(J−1)，支端碰合及转正须付此价。
 
 - A：[两端三次项](results/R940-the-signed-waist-forces-vanishing-smooth-radial-jets-and-the-actual-long-shoulder-has-incompatible-cubic-terms-at-both-ends.md)：原整肩两端为−89.60872、−.731995；与变号腰及极喷不合。光滑变号腰还强制径K全喷零。
+
+- A：[内八镜释放轴端](notes/2026-12-10-the-released-intercepts-support-an-interior-eight-point-orbit-with-sampled-focal-room-but-fail-the-cubic-tests.md)：61步后内标.885188、腰.916481，独焦.981821、半径1.46445、谱.075501，仍欠两端三次项和全域共同g。

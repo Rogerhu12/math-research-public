@@ -28,6 +28,8 @@
 
 [两端三次项](results/R940-the-signed-waist-forces-vanishing-smooth-radial-jets-and-the-actual-long-shoulder-has-incompatible-cubic-terms-at-both-ends.md)：原整肩两端为−89.60872、−.731995；与变号腰及极喷不合。光滑变号腰还强制径K全喷零。
 
+[内八镜释放轴端](notes/2026-12-10-the-released-intercepts-support-an-interior-eight-point-orbit-with-sampled-focal-room-but-fail-the-cubic-tests.md)：61步后内标.885188、腰.916481，独焦.981821、半径1.46445、谱.075501，仍欠两端三次项和全域共同g。
+
 ## B global：保留真扫圆腰，改变负径规
 
 [原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。
