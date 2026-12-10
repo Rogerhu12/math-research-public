@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1656（One determinant for the three-prime classes）**。正号维四时同一行列式标定三素类；共同非零时单导子有限长度达到上界。[完整证明](results/R1656-one-determinant-for-the-three-prime-classes.md)。
+
 - **R1655（The single-conductor finite group and the asymmetric cubic）**。单导子高位配对限制全部有限长度，指数二时给出全群，并判别非对称三阶类消失。[完整证明](results/R1655-the-single-conductor-primary-and-asymmetric-cubic.md)。
 
 - **R1654（The terminal negative Cassels–Tate form is the old local graph）**。末端负号主部上的完美交替配对等于旧局部横向与有限部分的配对和，保留全局余链修正。[完整证明](results/R1654-the-terminal-negative-cassels-tate-form.md)。
