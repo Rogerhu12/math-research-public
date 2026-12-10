@@ -8,10 +8,10 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。其中保留原 Euler 核、Heegner 塔、全旧标和以前尝试的逐字记录；沿其链接读取更早结论。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。下面只列现在可以推进的原命题和已经支付的输入。
 
-## 可直接检验的原命题：R1595–1604
+## 可直接检验的原命题：R1595–1615
 
 1. [R1597](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md) 与 [R1598](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)。令 $r=p-\chi_K(p)$。待证无穷多个 $p$ 各存在一个 $L,r\mid n$ 的正权，原两行的导数比满足 $v_p(u_{225,n}/u_{5625,n})<2(1+v_p n)$。这与原主部有限等价；亦等价于原类群某个 $b$ 层的第三大指数小于 $b$。同时逼近无穷多素数需要随选取改变权，不能从单一固定权的例外集有限直接推出。
-2. [R1600](results/R1600-the-integral-orders-at-all-inert-companion-places.md)、[R1601](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md)。惯性 $p\equiv-1\bmod360$ 取原物理角 $j=1$。待证无穷多处真实目标 Heegner 点恰被 $p$ 除一次；等价于固定水平原函数 $H_{p+2}$ 在指定位置为单位，足以给原主部零。已知的总长度上界和固定非原角的群零仍允许原角长度至少四。分裂、惯性对调点均可从原除点域按 [R1604](notes/2026-12-10-both-local-lines-at-the-exchanged-point-from-the-odd-and-even-positions-of-one-bare-class-group.md) 同时恢复两条局部线。
+2. [R1605–08](notes/2026-12-10-one-horizontal-residue-in-an-algebraic-parameter-for-all-primes-on-the-original-heegner-curve.md) 已去掉两型同余限制。写 $e=p-\chi_K(p)=6m$，固定原对数 $G=H_7Z^7+H_{13}Z^{13}+\cdots$。无穷多个 $p$ 上 $H_{1+e}$ 为单位足以给原通常主部零。它等价于真实点局部指数一、原首权 Hermite 比赋值一。[R1611](results/R1611-unweighted-algebraic-traces-of-the-actual-neighbors.md) 令 $T$ 是六旋转整参数，$\prod_y(t-T(y))=t^e+pD(t)$。分裂处要 $\operatorname{tr}(T^{-p}G_{\le p})$ 模 $p$ 非零，惯性处要 $[t^{p+1}]G'D^2$ 模 $p$ 非零。只需此无标号多项式模 $p^2$。R1610 的七次根参数给同一两检验的固定系数。R1612–13 给真 Hasse 与七支独立；尚缺指定点的 Cartier 非零。[R1615](results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md) 给各层有号 CM 和与水平常数项之差的精确格，须对指定原对数行而非任意主部取到所需精度。
 3. [R1603](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md) 将原普通平凡驯角的全部一导写成一条对侧同源上的对数项和无穷微分修正。无穷多个素数上每次有限截断都超越；须控制同一极限，排除全精度抵消。R1596 的真一导单位角数量未指定平凡角。
 
 ## 真实剩余命题与本轮变化：R1585–1589
