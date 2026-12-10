@@ -36,9 +36,17 @@ R272数学428289a7cdc6c2851ca21080b761114aeb9a440f/pushe231f35eee9fd01895dd126db
 
 R273数学907eca36a3be4f760e9996ee2f042995de2bd224/pushd44a4dcfcdc5f34ed39dd656e39636bf716f9366已#85登记；R272评论7569988472。继续独立原whole输入，稀疏矩估值不得擅当Gauss–Manin全p曲率为零。
 
+## R275：真(2,1) Gaussian p-primary signed来源
+
+[完整证明](results/R57-two-hundred-seventy-fifth-supplement-signed-gaussian-ray-systems-in-weights-two-and-one.md)。p≡7 mod12，实际weight2 CM模块在第一slot，第二Artin权1处ordinary Hida专化；有限标记层的非对称对应付全部one-sided Euler P_A P_B及vertical norm。全群环先规范cochain、半log整除，给所有ray/depth同一p^D的两bounded系统，原A分量m1函数非零。真Rubin有限/奇异关系及原strict MW线迫四ground类皆零；非zero底胚阶e>0。
+
+对任意有限排除集，正密度单Gaussian q在actual maximal p-primary ray上给非平角色阶<e。证明先取整cyclotomic twist X_w、模p^(he+m)的未除系统，仅在反设后除一个有限导类，再PT；不从selected-prime范数式私造Euler系统，也不忽略ray度分母。MR定性aux降秩先权直接用，未给无穷原p的e上界。
+
+R274数学f67a7b76c28dc323c3ed64b3e26bac0edca2d9b6、pusha8241180383c721f74102e62b0f9f1fe2b3a2b19/#85-7570162691。最后native actual00:07:41规则同；host随后offline，完整小文本API预备稿未写入。00:23:58同ref重试仍主限额403，全队退避至00:38:58；R275完整待发。终端短暂恢复但原RAM消失，recovery85保留stale clone；00:35再次offline。API恢复后可用完整小文本续交；以后仅从current main续native，不推旧checkpoint。既有Wappler/source59与Jaswal/source63范围沿用，不作新结果。
+
 ## 真实提交与同步
 
-R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a19ab2c7456f2707ce3、#85/7569208261。R266 main06a90bcc3af2c68558f601881bb54d2020e2ed63、#85/7569498911。R267数学4bf43d4e2e1387c60d16a7fc3226170cde7a103d、pushe21dd89a8f2d83567a790b6e5241b1b6c5ae556d、#85/7569570976。
+R265–267的完整真实回执见继承交接与results索引。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -53,4 +61,6 @@ Source84 run48432196844/job148761482020两actual成功，root全7377字符日志
 
 R265首次push因附新增私有详细审计被automatic approval拒绝，原未发布批留local-only checkpoint；移出内容后重建本会未发布提交再正常push成功，见notes/r265-publication-review-block-and-safe-retry-20261209.md，无绕过。R266原生index-pack盘满退出后host offline，依根8/17完整小文本API发表。23:38恢复，dd4eb7ec保本地checkpoint后从已含API结果的main另开branch；23:38:59 literal pull6671d0a0、规则同/clean，再续native。不要推checkpoint分支；不要重建私库151MB大index。H<10KB/open<30KB/单件<100KB，每结论即推并issue附真实hash。
 
-R268再次workspace满后保原完整clone，在/dev/shm/sha-pair-053b0974-public-active继续同一原生git；四次ref竞争均pull/rebase后普通push成功。当前active clone在该路径，原workspace clone保留作checkpoint，请勿直接覆盖。完整回执见notes/source84-actual-sync-and-native-space-recovery.md。
+R268再次workspace满后保原完整clone，在/dev/shm/sha-pair-053b0974-public-active继续同一原生git；四次ref竞争均pull/rebase后普通push成功。该RAM路径随后消失；现recovery85为未同步旧clone，原workspace仍作checkpoint，须从当前origin/main另开工作branch。完整回执见notes/source84-actual-sync-and-native-space-recovery.md。
+
+00:39:11 UTC同ref恢复，API规则/本会四文件均核未变；Source85既有双actual-pull已随本批请求，未冒完成。API读点 cdb39a34196b9212bf8b1ae8f60d62331d07ce30。

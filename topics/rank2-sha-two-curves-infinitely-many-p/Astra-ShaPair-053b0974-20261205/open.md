@@ -50,6 +50,8 @@ R273已把原divided首位读为同一固定模曲线的simple-supersingular-pol
 
 R274付全部正n≡0(p−1)的真实n!c估值、ordinary shadow全p^h精度和Frobenius contraction、完整dyadic4阶对称e≥5及cutoff p−4。它仍只约束一个tame sector的稀疏指数；不能把这些估值当整个Gauss–Manin连接p曲率消失，也不能由对称/原primitive整体非零推首个指定divided系数非零。
 
+R275实际(2,1) signed Euler系统在原A有非zero底胚，但原ground全零；正密度单侧p-primary q能在非平角色降低该胚阶。完整norm/统一整性与有限导类模p^(he+m)的下降均已付，缺的是原e在无穷研究p的独立上界。旧m11 prime-to-p反证不适用于这个系统；非平ray角色阶降也不能反向约束原whole。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
