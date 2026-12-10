@@ -35,6 +35,8 @@ class Actual:
             def __fspath__(self):return str(path)
         A=old.Source(Files());self.A=A;sel=prev['selected']
         self.index=[0,4,5].index(prev['selected_original_parallel_index'])
+        self.peak_budget=(max(prev['returned']['lower'],prev['returned']['upper']) if sel is not None else
+                          max(prev['actual_unscaled_held'][0][:2]))
         with np.load(path/old.COEFF) as z:
             if int(z['selection'])!=(-1 if sel is None else sel) or int(z['denominator'])!=old.DEN:
                 raise ArithmeticError('wrong positive-scale return')
@@ -90,8 +92,33 @@ def held(A,times,q,feet,clock,bank,need_period=False):
     return answer,at,period
 
 
+
+def audit(A):
+    from joint_parallel_singular_support import whiten,singular_support,principal
+    q=points((7,9),.337);H=A.ref.at(q);logs=[]
+    for t in (0.,.487,1.):
+        _,T,_,N=A.frame(t,q);C,E=whiten(T,N,H)
+        s=1.006;y=.0023;h=2**-18
+        v,g=singular_support(C,E,s,y)
+        good=v[:,1]-v[:,0]>1e-5
+        if good.sum()<3:raise ArithmeticError('no simple eigenvalue for the independent derivative audit')
+        def sv(s,y):return np.linalg.svd(s*C+y*E,compute_uv=False)[:,::-1]
+        deriv=np.stack(((sv(s+h,y)-sv(s-h,y))/(2*h),(sv(s,y+h)-sv(s,y-h))/(2*h)),axis=-1)
+        error=float(abs(deriv[good]-g[good]).max())
+        gap=0.
+        for ds,dy in ((.013,-.005),(-.011,.006),(.009,.004)):
+            actual=sv(s+ds,y+dy);plane=v+g@np.array([ds,dy])
+            gap=max(gap,float((actual[:,0]-plane[:,0]).max()),float((plane[:,1]-actual[:,1]).max()))
+        k=principal(T,N)
+        kk=principal(s*T+y*N,N)
+        curv=float(abs(kk-k/(s-y*k)).max())
+        if error>3e-6 or gap>3e-10 or curv>1e-7:
+            raise ArithmeticError(('two physical coordinates, both spectral supports or true parallel focus',t,error,gap,curv))
+        logs.append([t,error,gap,curv])
+    return logs
+
 def main():
-    ctx.prec=192;path=Path('previous');out=Path('world');out.mkdir(exist_ok=True);A=Actual(path)
+    ctx.prec=192;path=Path('previous');out=Path('world');out.mkdir(exist_ok=True);A=Actual(path);derivative_checks=audit(A)
     raw=A.A.raw;old_sites=A.A.source
     q=unique_rows(np.vstack((old_sites[:,1:],raw.qh[::6],points((41,47),.661))))
     feet=unique_rows(np.vstack((old_sites[:,1:],raw.g['BG'].x[::5],points((31,37),.493))))
@@ -111,7 +138,7 @@ def main():
     distance=max(0.,min(.018,.42*terminal*float(A.Dlo),.42*image))
     ranges=[(-scale,scale),(-distance,distance)]
     zero=np.zeros((len(nodes),2),np.int64)
-    options=[zero];models=[];source_budget=float(A.A.old[0,:2].max())
+    options=[zero];models=[];source_budget=float(A.peak_budget)
     for goal,hold in ((source_budget-.011,False),(source_budget-.025,True),(source_budget-.043,False)):
         cuts=[(t,p-pmax,np.array([0.,g])) for t,p,g in pstat] if hold else []
         field,log=solve(times,slices,nodes,goal,ranges,period_rows=cuts)
@@ -138,11 +165,11 @@ def main():
     data=dict(parent=ID,source=A.world,world=sha,target=A.ref.sha,initial_diameter=str(A.D),initial_diameter_lower=str(A.Dlo),
               selected=sel,objective=values[tested.index(sel)].tolist(),baseline=baseline[0].tolist(),
               selected_signed=marks[sel][0],selected_image=marks[sel][1],grid=[len(ht),len(hq),len(hfeet)],
-              models=models,working=base.tolist(),independent_indices=tested,independent=values.tolist(),witnesses=where.tolist(),
+              models=models,actual_world_differentials=derivative_checks,working=base.tolist(),independent_indices=tested,independent=values.tolist(),witnesses=where.tolist(),
               period_indices=keep,period_area=period.tolist(),terminal_scale_offset_box=ranges)
     report(out,OUTPUT,data);np.savez_compressed(out/COEFF,clock=nodes,denominator=DEN,ticks=bank,selected=sel)
     print('true jointly convex physical parallel profile',dict(selected=sel,world=sha,grid=data['grid'],baseline=data['baseline'],
-              objective=data['objective'],period=period.tolist(),signed=marks[sel][0],image=marks[sel][1],models=models),flush=True)
+              objective=data['objective'],actual_jet_audit=derivative_checks,period=period.tolist(),signed=marks[sel][0],image=marks[sel][1],models=models),flush=True)
 
 
 if __name__=='__main__':main()
