@@ -1,0 +1,12 @@
+{
+  "name": "inspect-historical-note-and-run-body-capacity",
+  "script": "inspect_historical_note_and_run_body_capacity_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_historical_note_and_run_body_capacity_4f20805d.json",
+    "--plan-sha256",
+    "1a1eb1055f19401f5281d0a008b5b6a4e176c9f3ba6fe5c7f31d6e8b98f3f973",
+    "--out",
+    "{out}/historical_note_and_run_body_capacity.json"
+  ]
+}

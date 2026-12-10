@@ -1,0 +1,146 @@
+{
+  "schema": "q151-exact-historical-alias-capacity-and-actual-failure-readers-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_snapshot": "62c99e3eb3b6c7144ab23b551437f19b65b6971e",
+  "actual_census": {
+    "path": "results/runs/48443275186/extension-1-inspect-exact-historical-material-body-duplicates-for-capacity/output/exact_historical_material_body_duplicate_candidates.json",
+    "bytes": 42826,
+    "sha256": "c528dbbf6e646cf2cef5f8119b6812f181a084952ab10b815c3d3ed34081a2fb",
+    "git_blob": "6f5b7c4ed7849230c54975add2e0b40b908b8ef4",
+    "source_commit": "3eb3eeaa65083b51e164a5c297f3da6588d32a3a",
+    "run_id": 48443275186,
+    "job_id": 148800335354,
+    "all_steps_succeeded": true,
+    "verified_groups": 109,
+    "verified_aliases": 131,
+    "original_alias_body_bytes": 677038
+  },
+  "storage": {
+    "canonical_files_retained": 109,
+    "canonical_bytes_retained": 562173,
+    "pointer_files": 131,
+    "pointer_bytes": 30942,
+    "registry_bytes": 42209,
+    "restore_helper_bytes": 9578,
+    "net_release_before_shared_edits_and_new_census": 594309,
+    "net_two_megabyte_goal_met": false,
+    "pointer_metadata_vector_sha256": "4879ab0636caa5a4030142759a88b55ef30072432ac16070291e83ca9e319b79"
+  },
+  "restore_contract": "Retain every canonical complete body. Verify all canonical bytes/SHA256/Git blob and preflight every old target before any write. Restore exact bytes to each original alias path; original consumer paths do not change. No numerical JSON parsing or body transformation. The CLI calls restoration before the existing numerical archive reader. Read-only administrative jobs skip it.",
+  "prepublication": {
+    "source_commit": "3eb3eeaa65083b51e164a5c297f3da6588d32a3a",
+    "checked_commit": "62c99e3eb3b6c7144ab23b551437f19b65b6971e",
+    "canonical_count": 109,
+    "alias_count": 131,
+    "source_tree_delta": 67714,
+    "protected_path_changes": []
+  },
+  "native_validation": "The original 596 census verified complete bytes. The new restoration helper and invocation received static source review; no local Python execution or new native restoration is claimed.",
+  "new_files": [
+    {
+      "path": "parameters/registered_exact_historical_material_body_aliases_4f20805d.json",
+      "bytes": 42209,
+      "sha256": "1509befc9d94c8b535a634639a37d50527712edf5001b800a56a418098842c62",
+      "git_blob": "99153a9d47b786dfcdd6c38fcdedc9a6310b0b79"
+    },
+    {
+      "path": "scripts/restore_exact_historical_material_body_aliases_4f20805d.py",
+      "bytes": 9578,
+      "sha256": "191f86abfb64ae9852177c2a95f5404bdc1bca4e0884f5eda353dc6756ef1dc3",
+      "git_blob": "b134000e8c4febfffd5ac7a60fe5bf5a88078323"
+    },
+    {
+      "path": "scripts/inspect_historical_note_and_run_body_capacity_4f20805d.py",
+      "bytes": 11918,
+      "sha256": "e44f27245077e36f0650a1d9d4eba9c1568823b57fd5420d196f72eeff3cb2ce",
+      "git_blob": "f4af95327f7190d70b3ddf1aa3c6868f6c5ed650"
+    },
+    {
+      "path": "parameters/inspect_historical_note_and_run_body_capacity_4f20805d.json",
+      "bytes": 829,
+      "sha256": "1a1eb1055f19401f5281d0a008b5b6a4e176c9f3ba6fe5c7f31d6e8b98f3f973",
+      "git_blob": "691350787a93b002a4790783b414616a031d371b"
+    },
+    {
+      "path": "parameters/inspect_historical_note_and_run_body_capacity_4f20805d_job.json",
+      "bytes": 412,
+      "sha256": "83ef87b422b004610e35b7a7a3f973ba39220f5a86f2d1aa248987dc7ec83ab0",
+      "git_blob": "2a192cbcb3d74d4354ffe5d697344a798ff98342"
+    }
+  ],
+  "shared_scripts": [
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "bytes": 9432,
+      "sha256": "6b997c0618f3ce5520ca129ed3ee9f55bf265ffed9d6e20a60d539abe72594dd",
+      "git_blob": "a8579e293fd6347c625abbae6ce45f781a1cb46e"
+    },
+    {
+      "path": "scripts/restore_archived_run_manifests_4f20805d.py",
+      "bytes": 99660,
+      "sha256": "1d557cc5dbbe7f83b06511f0ce9af20c7481f729c83455119fb95e119671f55a",
+      "git_blob": "9e31b6ad3d9526d7ccfe2c04cda8237f6f70bc52"
+    }
+  ],
+  "activated_jobs": [
+    {
+      "name": "inspect-historical-note-and-run-body-capacity",
+      "script": "inspect_historical_note_and_run_body_capacity_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/inspect_historical_note_and_run_body_capacity_4f20805d.json",
+        "--plan-sha256",
+        "1a1eb1055f19401f5281d0a008b5b6a4e176c9f3ba6fe5c7f31d6e8b98f3f973",
+        "--out",
+        "{out}/historical_note_and_run_body_capacity.json"
+      ]
+    },
+    {
+      "name": "read-H080-sync657-actual-592-failure-context",
+      "script": "read_actual_failed592_H080_sync657_saved_basis_context_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_actual_failed592_H080_sync657_saved_basis_context_4f20805d.json",
+        "--plan-sha256",
+        "9146fd1a17a1d3bbf4219e5d5b9263e5b0d69be3c27ebe4fa1c0892f6259a6b0",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-actual-H060-second-cancellation-context",
+      "script": "read_actual_completed_job_failure_context_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_actual_H060_second_cancellation_context_4f20805d.json",
+        "--plan-sha256",
+        "86b984320f64a531b103181e473ead5315f0a51fa388beb5ef7213853653ca8a",
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "pending_physics": "The seven contact cases and two neighbouring points retain the original 2e-5 stationarity and adjacent 2% gates. H080 free50 resumes from actual58/i58 2067 tiles after adequate publication room is created. H080 free265/275 pure readers retain actual585 archives. No numerical field is invented or marked converged.",
+  "H060_second_cancel": {
+    "run_id": 48371563198,
+    "job_id": 148744670264,
+    "step7_start_utc": "2026-12-09T23:23:10Z",
+    "step7_cancelled_utc": "2026-12-09T23:52:04Z",
+    "steps10_to12": "skipped",
+    "new_field_or_archive": false,
+    "cause": "Not inferred; literal native job log requested."
+  },
+  "rules": {
+    "logical_receipt": "R52",
+    "run_id": 48435283307,
+    "attempt": 2,
+    "job_id": 148793972320,
+    "actual_public_pull_utc": "2026-12-10T00:38:45.371272+00:00",
+    "actual_private_pull_utc": "2026-12-10T00:38:50.945621+00:00",
+    "root_topic_private_readmes_changed": false,
+    "next_request_utc": "2026-12-10T01:18:45+00:00"
+  },
+  "scope": "Storage and read-only failure evidence only. No new material integration, equilibrium, scientific acceptance, imposed support or physical gate."
+}

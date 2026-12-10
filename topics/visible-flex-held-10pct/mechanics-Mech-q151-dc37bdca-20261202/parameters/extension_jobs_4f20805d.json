@@ -1,17 +1,43 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 596,
+  "batch": 597,
   "jobs": [
     {
-      "name": "inspect-exact-historical-material-body-duplicates-for-capacity",
-      "script": "inspect_exact_historical_material_body_duplicates_for_capacity_4f20805d.py",
+      "name": "inspect-historical-note-and-run-body-capacity",
+      "script": "inspect_historical_note_and_run_body_capacity_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_exact_historical_material_body_duplicates_for_capacity_4f20805d.json",
+        "{task}/parameters/inspect_historical_note_and_run_body_capacity_4f20805d.json",
         "--plan-sha256",
-        "97030101070c5a6c658241af938b0e993eec52dc46723ec630ad78f03420ecd0",
+        "1a1eb1055f19401f5281d0a008b5b6a4e176c9f3ba6fe5c7f31d6e8b98f3f973",
         "--out",
-        "{out}/exact_historical_material_body_duplicate_candidates.json"
+        "{out}/historical_note_and_run_body_capacity.json"
+      ]
+    },
+    {
+      "name": "read-H080-sync657-actual-592-failure-context",
+      "script": "read_actual_failed592_H080_sync657_saved_basis_context_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_actual_failed592_H080_sync657_saved_basis_context_4f20805d.json",
+        "--plan-sha256",
+        "9146fd1a17a1d3bbf4219e5d5b9263e5b0d69be3c27ebe4fa1c0892f6259a6b0",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-actual-H060-second-cancellation-context",
+      "script": "read_actual_completed_job_failure_context_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_actual_H060_second_cancellation_context_4f20805d.json",
+        "--plan-sha256",
+        "86b984320f64a531b103181e473ead5315f0a51fa388beb5ef7213853653ca8a",
+        "--out",
+        "{out}"
       ]
     }
   ]

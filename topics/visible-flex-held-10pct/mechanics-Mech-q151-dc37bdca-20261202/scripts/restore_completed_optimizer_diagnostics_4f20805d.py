@@ -129,6 +129,7 @@ if __name__ == "__main__":
             "rules-refresh",
             "inspect-owned-publication-receipts-for-required-capacity",
             "inspect-exact-historical-material-body-duplicates-for-capacity",
+            "inspect-historical-note-and-run-body-capacity",
             "read-actual-H060-second-cancellation-context",
             "read-H080-sync657-actual-592-failure-context"):
         print("This read-only administrative job does not consume numerical archive bodies.")

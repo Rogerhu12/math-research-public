@@ -1,0 +1,18 @@
+{
+  "schema": "q151-historical-note-and-run-body-capacity-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "case": "inspect-historical-note-and-run-body-capacity",
+  "entry": [
+    "scripts/inspect_historical_note_and_run_body_capacity_4f20805d.py",
+    "e44f27245077e36f0650a1d9d4eba9c1568823b57fd5420d196f72eeff3cb2ce"
+  ],
+  "maximum_note_batch_inclusive": 590,
+  "maximum_run_id_inclusive": 48319388235,
+  "minimum_body_bytes_exclusive": 2000,
+  "maximum_body_bytes_exclusive": 100000,
+  "target_bytes_per_family": 8000000,
+  "maximum_files_per_family": 200,
+  "report_maximum_bytes_exclusive": 95000,
+  "note_pattern": "notes/batch([1-9][0-9]*)[A-Za-z0-9_.-]*_4f20805d\\.(?:json|md)",
+  "run_pattern": "results/runs/([1-9][0-9]*)/extension-[1-9][0-9]*-[A-Za-z0-9._-]+/output/(?:[A-Za-z0-9_.-]+/)*[A-Za-z0-9_.-]+\\.json"
+}
