@@ -381,7 +381,7 @@ def signed_height_coordinate(height,primitive):
         return prefix[i]+segment(mesh[i],z)
     return coordinate
 
-def certified_transformed_paths(height,parse_fiber,radial,primitive,R):
+def certified_transformed_paths(height,parse_fiber,radial,primitive,R,squared=None):
     from functools import lru_cache
     H=signed_height_coordinate(height,primitive)
     def clipped(x):
@@ -399,22 +399,36 @@ def certified_transformed_paths(height,parse_fiber,radial,primitive,R):
             weight=window((abs(z)-h)/(ar(d)-h))*(ar(v)+(ar(w)*x+ar(l)*y)/base)
             dx+=weight*(ar(a)-x);dy+=weight*(ar(b)-y)
         x+=dx;y+=dy;fiber=[x,y,z];rr=x*x+y*y+z*z
-        L=[ar(v) for v in radial['support_radii']];h=ar(radial['protected_height']);h1=ar(radial['protected_height_top'])
-        if abs(z).upper()<=h or rr.lower()>=max(L)**2:return initial,fiber,fiber
+        L=[ar(v) for v in radial['support_radii']]
+        windows=[tuple(map(ar,q)) for q in radial.get('physical_height_windows',[(radial['protected_height'],radial['protected_height_top'])]*len(L))]
+        rates=radial.get('angular_rates',[4.]*len(L));amplitudes=radial.get('amplitudes',[1.]*len(L))
+        if len(windows)!=len(L) or len(rates)!=len(L) or len(amplitudes)!=len(L):raise ValueError('inconsistent radial layers')
+        if abs(z).upper()<=min(a for a,b in windows) or rr.lower()>=max(L)**2:return (initial,fiber,fiber,fiber) if squared else (initial,fiber,fiber)
         if not rr>0:raise ArithmeticError('the active angular ball contains the world origin')
-        weights=[(4*(ar(a)*x+ar(b)*y+ar(d)*z)/rr.sqrt()).exp() for a,b,d in radial['angular_directions']]
-        wsum=sum(weights);u=clipped((z*z-h*h)/(h1*h1-h*h))
-        # Monotonicity of the quintic transition includes both clamped regions.
+        angles=[(ar(a)*x+ar(b)*y+ar(d)*abs(z))/rr.sqrt() for a,b,d in radial['angular_directions']]
         def smoother(v):return v**3*(10-15*v+6*v*v)
-        gate=hull(smoother(u.lower()),smoother(u.upper()));amp=arb(1)
-        for ll,co in zip(L,np.asarray(radial['coef'][0]).reshape(2,-1)):
-            f=clipped(1-rr/ll**2)**3
-            amp+=gate*f*sum(ar(v)*p for v,p in zip(co,weights))/wsum
-        return initial,fiber,[amp*x,amp*y,amp*z]
+        amp=arb(1);correction=arb(0);weights={}
+        controls=np.asarray(radial['coef'][0]).reshape(len(L),-1)
+        directions=np.zeros_like(controls) if squared is None else np.asarray(squared['direction'][0]).reshape(controls.shape)
+        for ll,(h,h1),rate,scale,co,d in zip(L,windows,rates,amplitudes,controls,directions):
+            if not np.any(co) and not np.any(d):continue
+            if rate not in weights:
+                t=[(ar(rate)*v).exp() for v in angles];total=sum(t)
+                weights[rate]=[v/total for v in t]
+            u=clipped((z*z-h*h)/(h1*h1-h*h));gate=hull(smoother(u.lower()),smoother(u.upper()))
+            factor=ar(scale)*gate*clipped(1-rr/ll**2)**3
+            amp+=factor*sum(ar(v)*p for v,p in zip(co,weights[rate]))
+            if squared is not None:
+                correction+=factor*ar(squared['time_amplitudes'][0])*sum(ar(v)*p for v,p in zip(d,weights[rate]))
+        if squared is None:return initial,fiber,[amp*x,amp*y,amp*z]
+        u=amp*amp+2*correction
+        if not u>0:raise ArithmeticError('the corrected literal world box reached a nonpositive squared radius')
+        rate=u.sqrt()
+        return initial,fiber,[amp*x,amp*y,amp*z],[rate*x,rate*y,rate*z]
     def lengths(row):
         seq=[points(tuple(p),int(e),int(row['coordinate_unit'])) for p,e in row['integer_world_boxes']]
         ans=[]
-        for j in (1,2):
+        for j in ((3,) if squared is not None else (1,2)):
             val=arb(0)
             for p,q in zip(seq,seq[1:]):
                 chord=sum((abs(v-w).upper()**2 for v,w in zip(p[j],q[j])),arb(0)).sqrt()
@@ -424,7 +438,7 @@ def certified_transformed_paths(height,parse_fiber,radial,primitive,R):
         return ans
     return lengths
 
-def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,panels=4096,quarters=256,ndirs=48):
+def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=None,table_output=None,panels=4096,quarters=256,ndirs=48):
     # Values for the signed full-movie initial image and its actual attained height replacement.
     ctx.prec=160
     af=next(root.rglob('true-015-material-waist-angular-brackets.npz'))
@@ -439,18 +453,38 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,panels=40
     if not 0<R<ar(graph['initial_diameter_lower'][0])/10:raise ArithmeticError('invalid conditional reach radius')
     # Both worlds have exactly the same initial waist and thus keep the original diameter lower witness.
     primitive=exact_height_primitive(height['height_breaks'],height['coef'][0],height['degree'])
-    probe=certified_transformed_paths(height,fiber,radial,primitive,R) if fiber is not None and radial is not None else None
+    probe=certified_transformed_paths(height,fiber,radial,primitive,R,squared) if fiber is not None and radial is not None else None
     labels=('signed_initial','attained_height_initial')+(('attained_fiber_initial','attained_radial_initial') if probe else ())
+    if squared is not None:labels=('attained_squared_radius_initial',)
     paths={}
     for stage in graph['stages']:
         for row in stage.get('supporting_paths',[]):
             points=row['material_points'];key=tuple(sorted((Fraction(points[0][1])%1,Fraction(points[-1][1])%1)))
-            signed_length=ar(Fraction(row['integer_cost'],row['cost_unit']));changed=height_path_upper(row,primitive,R)
             prev=paths.setdefault(key,[None]*len(labels))
-            for j,l in enumerate([signed_length,changed]+(probe(row) if probe else [])):
+            if squared is not None:costs=probe(row)
+            else:costs=[ar(Fraction(row['integer_cost'],row['cost_unit'])),height_path_upper(row,primitive,R)]+(probe(row) if probe else [])
+            for j,l in enumerate(costs):
                 if l is not None and (prev[j] is None or l.upper()<prev[j].upper()):prev[j]=l
     unit=1<<36;P=4*quarters;nb=2*P
-    Q,term,initial,lower,upper=terminal_projection_tables(rim,aux,arc,signed['controls'][-1],R,panels,quarters,ndirs,unit)
+    def lower(x):
+        a=int(np.floor(float(x.lower())))
+        while not ar(a)<=x.lower():a-=1
+        return a
+    def upper(x):return -lower(-x)
+    if squared is None:
+        Q,term,initial,_,_=terminal_projection_tables(rim,aux,arc,signed['controls'][-1],R,panels,quarters,ndirs,unit)
+        if table_output is not None:
+            np.savez_compressed(table_output,coordinate_lower=Q,terminal=out(term),initial=out(initial),panels=panels,
+                                quarters=quarters,directions=ndirs,unit=unit,terminal_turn=signed['controls'][-1],
+                                reach_lower=graph['required_reach'][0])
+    else:
+        table=next(aux.rglob('actual_signed_terminal_waist_phase_projection_intervals.npz'))
+        digest=hashlib.sha256(table.read_bytes()).hexdigest()
+        if digest!=radial.get('terminal_projection_table_sha256'):raise ArithmeticError('the saved signed support intervals have a different identity')
+        a=np.load(table)
+        if tuple(int(a[k]) for k in ('panels','quarters','directions','unit'))!=(panels,quarters,ndirs,unit) or not np.array_equal(a['terminal_turn'],signed['controls'][-1]) or ar(float(a['reach_lower']))!=R:
+            raise ArithmeticError('different signed waist or conditional reach')
+        Q=a['coordinate_lower'];term=hull(*map(ar,a['terminal']));initial=hull(*map(ar,a['initial']))
     eps=ar(Fraction(1,1000000));K=((1+eps)/(1-eps)).sqrt()
     Kcircle=K*max((initial/term).upper(),(term/initial).upper())
     drift=((Kcircle-1)/(2*(Kcircle+1))).upper()
