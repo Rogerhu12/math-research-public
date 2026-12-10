@@ -599,3 +599,8 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [实扫螺旋](notes/2026-12-10-the-actual-smooth-space-helix-strip-with-a-1-68-screw-shift-and-the-two-mirror-launch-directions.md) 宽.12频1.61标差.90182、起步竖分量.0130；π/2用入整盘的标差为.86973。
 
 - A [真倾腰双盘](notes/2026-12-10-the-same-tilted-waist-has-a-low-error-tall-signed-north-lid-and-a-short-southern-deficit.md) 北盖独格.02306172焦.97953，南盖.757焦1.273，两极距2.95839超宏预算。需在同一实物上联解。
+
+- A [双端外续](results/R940-continuing-both-ends-of-a-short-chord-gives-a-sharp-oblique-gap-for-a-moving-off-axis-spindle-disk.md) 轴外盘远距时sin l≥2r/(1+r)，排R2.7,l2.44,r.608。
+- A [长短端共曲率](results/R940-the-near-saturated-off-axis-spindle-cannot-even-continue-three-tenths-of-a-reach-as-an-exact-radial-collar.md) R=2.25,l=2.37,r=.529,D≤5.29的远点盘连.30r精确径领也不能接，不需补域镜性。
+- A [平卷盘长扇](results/R940-a-long-sector-average-test-at-the-first-tenth-of-a-tube-radius-for-a-rolled-flat-clock-disk.md) l=3.99、D≤10、reach≥1时长端平均k cos²<.49。
+- A [双扇通量](results/R940-paying-once-for-the-mixed-flux-and-negative-curvature-excludes-the-shifted-bend-of-the-rolled-disk.md) l=3.97、中央两平格的非对称卷盘连.23宽精确径领也不能接，两法向皆排。
