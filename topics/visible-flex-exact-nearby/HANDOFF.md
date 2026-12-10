@@ -1,19 +1,19 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T09:21:00.471410+00:00。未完成，继续闭题。**
-[截至cd48e4e的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/cd48e4e0cbe0efb1d45b06e782125f70dc168741/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至8bf85e0的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/8bf85e02bddc283936b2d8b883accba9b764f3ec/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
 两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T09:21:00.471410+00:00@3f519e682d19e62d7700fc894d7b96eedb4d5712**，两规diff空；下次实际pull不迟于一小时。
-09:11磁盘满后恢复原生；另建临时稀疏部分克隆。09:21原生已拉，写时宿主中断；09:33接口恢复核整题未变，补发。逐次比较与CI读规均在台账。
+09:11磁盘满后恢复原生；另建临时稀疏部分克隆。09:21主机中断，接口已补发；09:43重获原生部分克隆后再断，接口续。
 
 ## 固定对象和四个真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；原|ξ*|<1.699863e−7、raw<1.220e−15仅是approx。
-**53554真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
+**53552真实有限Schur自身逆或有效同域替代；uniform强Gauss球；完整增强零及落入消列管；同零上的精确族和全部几何门，四项仍未闭。**
 原355、两新增方向、几个实际源/局部元或全角因果逆均不替全边值逆；七真帽右逆不能直接减维。
 
 ## 全有限边界与完整物理传播
@@ -23,12 +23,13 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 [有号压力](notes/2026-12-10-e68bc6c3-R634-the-signed-physical-pressure-and-its-ordered-response.md)−B(V_A)≥.00004420I，全λ高Galerkin与λ1导数见前交接；非边界逆。
 [全阴带受迫强接收](notes/2026-12-10-e68bc6c3-R634-a-strong-receiver-for-distributed-material-forcing.md)两turn含端点；全角物理.00114→.000021八槽≤1.524e22 D，Hss另+83|f|，D含E₀及6.847∫sup|f|；另有任意小宽的64缩宽。完整两端数据仍待。
 原窄袖与八组24主元及另两方向见前交接。共同时间CI48508857657成功。
-[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，现余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。原另两物理方向尚未给40000起的足够双臂，不减。
+[R634全九组](results/R634-nine-angular-sets-from-the-correlated-physical-wave.md)：两真足同一时间的完整质量<1717.138391/3975.395911，南加权<520.993480。原61261慢迹再消7710，当时余**53554=53551迹+三控制**。弱逆≤50，前两组连全反馈<.002489。
+[R634九组再去两物理向](results/R634-two-physical-coordinates-in-the-nine-set-exterior.md)：共同带损hS<.168、hN<.100，保全部中间史。40000起四臂封闭，det<−4.59594，二向逆<2.861；**余53552=53551迹+三控−两物理方向**。
 
 ## 原355完整域与同一源
 
 原B4连续逆≤1e8；355全4119/全径Z/两帽mean/16ηκ双gauge；实际四观测、连续角观测及余维四的原价和域见前交接。全域1e−6未证。
-[原两波](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)六轮旧held<3.188815e−10，11906裸Fb、943脉冲、两真帽及五控hull全部在内。
+原两波及全体同域支出保前交接。
 [原波同元有号P6](notes/2026-12-10-e68bc6c3-R633-the-signed-compact-source-on-the-two-material-waves.md)原真两wave/943panel、4119×8×3、16顶点，全36组实核。CI48503271000成功，root复核原五件/能量递推/八向，末两q<4.148066e−17/3.999612e−17，低unheld<2.521410e−10、held<2.575546e−10。
 
 ## 闭C²代表与强域当前范围
@@ -57,4 +58,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 09:34:14 UTC @3c0d23e89ae9181573816917febaa789f52c736c; not a native pull.
+API rule/tree check 2026-12-10 09:45:41 UTC @2044d5d23ba9aec5a19326fa1ee4af473e879707; not a native pull.

@@ -1,0 +1,123 @@
+name: R634 both regular cap graphs below order 16384
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-lower-real-cap-forms.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reactions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 29
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-*-e68bc6c3-*.mjs
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          print('E68_ACTUAL_RULE_PULL',datetime.datetime.now(datetime.timezone.utc).isoformat(),head,flush=True)
+          changed=False
+          for path,want in [
+              ('README.md','b9484a599d60e395cafa7258690df32bca330fc2'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              print('E68_RULE_BLOB',path,got,flush=True)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+      - name: Read the three original bounded inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for item in 16176081441:c9b9e8b86388e967f61149e4b7436851a9f8eddb1e1c0a75a924eedba44b22e4 16174101216:92bbb1d0405cd72fa00f450fa7aedf0caa149ebee45f2c1730af9bef842904e6 16305342573:d1e50e28ff15121d27d7a162a2e00e8068008174ff47801792e9031c9ec07270; do
+            no=$(cut -d: -f1 <<<"$item")
+            sha=$(cut -d: -f2 <<<"$item")
+            mkdir -p work/input/"$no"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$no/zip" > "$RUNNER_TEMP/$no.zip"
+            echo "$sha  $RUNNER_TEMP/$no.zip" | sha256sum -c -
+            unzip -q "$RUNNER_TEMP/$no.zip" -d work/input/"$no"
+          done
+      - name: Evaluate the original five whole-cap forms at nine new lower orders
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,shutil,subprocess
+          root=pathlib.Path('topics/visible-flex-exact-nearby/notes')
+          out=pathlib.Path('work/new')
+          out.mkdir(parents=True,exist_ok=True)
+          def one(folder,pattern):
+              paths=list(pathlib.Path(folder).rglob(pattern))
+              if len(paths)!=1: raise ValueError((folder,pattern,paths))
+              return paths[0]
+          positive=one('work/input/16176081441','r607-positive-form.json')
+          def symbol():
+              for f in pathlib.Path('work/input/16174101216').rglob('*'):
+                  if not f.is_file(): continue
+                  t=f.read_text()
+                  if any('R607_TWO_ACTUAL_SYMBOLS ' in x for x in t.splitlines()):return f
+                  try:
+                      r=json.loads(t)
+                      if isinstance(r,list) and len(r)==2 and 'principalQ128' in r[0]:return f
+                  except ValueError: pass
+              raise ValueError('original two turning symbols')
+          turns=symbol()
+          boxes=one('work/input/16305342573','signed-radial-boxes.json')
+          assert hashlib.sha256(boxes.read_bytes()).hexdigest()=='aa21e896c6870e899d484327f452a15f1d7878f0d8aaccda780c3dacbf5cd2c8'
+          src=one(root,'*-R616-complete-local-conformal-caps.mjs')
+          assert subprocess.check_output(['git','hash-object',str(src)],text=True).strip()=='7d4ad7c49f18ea4a3cd7e75c9d3812da4829745c'
+          t=src.read_text()
+          order=[1024,2048,4096,6144,8192,10240,12288,14336,15360]
+          lo='const orders=[16384,20480,24576,28672,32768,49152,65536,131072,262144,524288,1048576,2097152,4194304,8388608,16777216,67108864,1073741824,4294967296,68719476736,1099511627776,4398046511104,70368744177664,281474976710656];'
+          assert t.count(lo)==1
+          prog=src.with_name('run-lower-real-cap-forms.mjs')
+          prog.write_text(t.replace(lo,'const orders='+json.dumps(order)+';'))
+          result=out/'lower-complete-cap-forms.json'
+          with result.open('wb') as f:
+              subprocess.run(['node',str(prog),str(positive),str(turns),str(boxes)],stdout=f,check=True)
+          raw=json.loads(result.read_bytes())
+          assert raw['orders']==order and len(raw['single'])==18
+          assert {(r['side'],r['h'],r['l']) for r in raw['single']}=={(s,j,j) for s in ('south','north') for j in order}
+          rows=[[r['side'],r['h'],r['parts'],r['totalQ160']] for r in raw['single']]
+          print('R634_LOWER_WHOLE_CAP_ROWS',json.dumps(rows,separators=(',',':')))
+          summary={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in [positive,turns,boxes,src,prog,result]}
+          print('R634_LOWER_CAP_GUARDS',json.dumps(summary,sort_keys=True))
+          shutil.copyfile(turns,out/'actual-turning-symbols.txt')
+          shutil.copyfile(positive,out/'r607-positive-form.json')
+          (out/'original-sources.json').write_text(json.dumps(summary,sort_keys=True)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lower-whole-cap-forms-${{ github.run_id }}
+          path: work/new
+          if-no-files-found: error
+          retention-days: 7
