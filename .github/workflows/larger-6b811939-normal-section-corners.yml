@@ -1,0 +1,134 @@
+name: Larger separate normal section corners before averaging over four continued rays
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-normal-section-corners.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2","3","4","5","6","7","8","9"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RAY_ANGLE: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Endpoint boxes of four actual normal sections. Shift the initial radius to
+          2.430 using the direction test, then operate with one equal-weight dual."""
+          from flint import arb,ctx
+          import os,numpy as np,itertools,json,hashlib
+          from pathlib import Path
+          ctx.prec=128
+          def up(q):return int(q.upper().ceil().unique_fmpz())
+          def down(q):return int(q.lower().floor().unique_fmpz())
+          F=10**6
+          J=1000
+          e=np.array([[1,0,0],[0,1,0],[-1,0,0],[0,-1,0]],dtype=np.int64)
+          a=np.array([1,-1,1,-1])
+          words=np.array(list(itertools.product([0,1],repeat=8)))
+          signs=np.array([[-1,-1,-1,-1],[1,-1,-1,-1],[1,1,-1,-1],[1,-1,1,-1],[1,1,1,-1],[1,1,1,1]],dtype=np.int64)
+          def corners(s,angles):
+              t=arb(s)/1000
+              r0=2430000-1000*s
+              r1=2430000-down(t.sin()*F)
+              rad=F-down(t.cos()*F)
+              R=r0+(r1-r0)*words[:,:4]
+              pts=[]
+              for th in angles:
+                  q=arb(th)/1000
+                  N=np.roll(e,-1,axis=0)*down(rad*q.sin())
+                  N[:,2]=a*down(rad*q.cos())
+                  p=R[:,:,None]*e[None,:,:]+(2*words[:,4:,None]-1)*N[None,:,:]
+                  pts.append(p-np.roll(p,-1,axis=1))
+              return np.stack(pts),r1,rad
+          def grad(z,sig):
+              return sig*np.roll(z,1,axis=-2)+np.roll(sig*z,-1,axis=-2)
+          def score(d,sig,k):
+              # k is in units of .001, z in .001 and D in .000001.
+              sig=np.array(sig)[:,None]
+              D=d/F
+              z=D/np.linalg.norm(D,axis=-1,keepdims=True)
+              for loop in range(22):
+                  g=D+(k/J)*grad(z,sig)
+                  z=g/np.maximum(.01,np.linalg.norm(g,axis=-1,keepdims=True))
+              z=np.rint(z*J).astype(np.int64)
+              assert np.max(abs(z))<=J
+              g=d+k*grad(z,sig)
+              w=np.rint(np.linalg.norm(g,axis=-1)/2000).astype(np.int64)
+              w=np.maximum(w,k+50)
+              assert w.max()<=3000 and abs(g).max()<5000000
+              delta=g-2*w[...,None]*z
+              assert np.max(abs(delta))<=11000000
+              # 4(M+k/1000) <= sum d.z + k sum sig z.zprev + w(1-z^2)
+              #                   + 5 sum |g-2wz|^2 . Numerator on scale 10**12.
+              value=(d*z).sum(axis=(-1,-2))+k*(sig*z*np.roll(z,1,axis=-2)).sum(axis=(-1,-2))
+              value+=(w*(J**2-(z*z).sum(axis=-1))).sum(axis=-1)
+              upper=1000*value+5*(delta*delta).sum(axis=(-1,-2))-4*k*10**9
+              return upper
+          sel=int(os.environ["RAY_ANGLE"])
+          s,k=[(875,540),(950,540),(1000,540),(1040,540),(1040,580),(1040,630),(1100,540),(1150,540),(1200,540),(1250,540)][sel]
+          angles=list(range(0,1051,10))
+          D,r1,rad=corners(s,angles)
+          L=[]
+          for j,sig in enumerate(signs):
+              table=score(D,sig,k)
+              assert table.shape==(len(angles),256)
+              m=table.max(axis=1)
+              ix=table.argmax(axis=1)
+              L.append([m.tolist(),ix.tolist()])
+              for lo,hi in [(0,50),(50,75),(75,85),(85,105)]:
+                  row=m[lo:hi+1]
+                  pos=lo+int(row.argmax())
+                  print("BOX",s,k,j,angles[lo],angles[hi],round(int(m[pos])/4.e12,8),angles[pos],words[ix[pos]].tolist(),flush=True)
+          raw=json.dumps([s,k,r1,rad,L],separators=(',',':')).encode()
+          Path("boxes.json").write_bytes(raw)
+          print("DIGEST","boxes.json",len(raw),hashlib.sha256(raw).hexdigest())
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: python-flint==0.8.0 numpy==2.2.6 scipy==1.15.3 cvxpy==1.6.5 clarabel==0.10.0 scs==3.2.7.post2 osqp==1.0.4
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-normal-section-corners-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
