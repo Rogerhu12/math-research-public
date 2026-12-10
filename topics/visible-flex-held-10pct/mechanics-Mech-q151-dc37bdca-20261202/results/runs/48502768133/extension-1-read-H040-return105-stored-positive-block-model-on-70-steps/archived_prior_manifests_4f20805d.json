@@ -1,0 +1,8 @@
+{
+  "source_commit": "ed0c52fa9924539175c63e2b42714ab22cfd5b8f",
+  "retained_current_manifest": "results/runs/48502768133/extension-1-read-H040-return105-stored-positive-block-model-on-70-steps/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1808,
+  "tracked_directory_before_bytes": 198197635,
+  "registry_sha256": "6751b7ab56960a00771726150ef71ce3b7930afe84c729cb2ec96f375c0362d7"
+}
