@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差发布后核退旧48471465378，已核4/5成功、6在跑。原8ae463c0/2470ecfe每20min，320min约13:41 UTC到期，12:40前续。
 
-无电脑/attach，按根§8/13小文本＋native；App#86 11:22:25拒，全组停≥12min，根独探。11:03环境重置，已从main和实回件恢复，未重算。§15 8a90a0f9旧日志无损，09:46全题198261661B。
+无电脑/attach，按根§8/13小文本＋native；App#86 11:22:25拒，全组停≥12min，11:34:27根独探6687a257真写恢复。11:03环境重置，已从main和实回件恢复，未重算。§15 8a90a0f9旧日志无损，09:46全题198261661B。
 
 早期结论、旧父、文献沿下列归档与[结果索引](results.md)追溯。
 
@@ -21,7 +21,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 48533193271/J149105634747原Beta 462789ad两种端圈全移角art16399617322，后续c515+41fc2771冻g三层.035568ppm保真加512/1024。f349固定真初g之51d4a966/48504706316待回，48509021156/art16399391440返6ffcc094于y=√.5独焦1.00727943独谱.372021，保21760足续。
 
-[两相同g亦受此限](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)；462789ad双口七维整圈实算已触。
+[两相同g亦受此限](results/R940-nearby-equal-metric-positive-caps-obey-the-seven-coordinate-boundary-cone-without-an-intrinsic-circle-action-or-time-derivative.md)；462789ad双口七维da27eef3安装YAML零job，改块后重触。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
