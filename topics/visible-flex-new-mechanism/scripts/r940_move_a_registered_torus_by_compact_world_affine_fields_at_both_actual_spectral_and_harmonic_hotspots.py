@@ -168,19 +168,20 @@ def main():
     q=unique_rows(np.vstack((points((41,47),.339),A.qh[::8],A.peaks[:,1:])))
     wt=np.unique(np.r_[clock,A.ts[::4],(np.arange(57)+.563)/57])
     worked,sites=price(A,clock,bank,wt,q,ids)
-    tt=np.unique(np.r_[wt,A.ts,(np.arange(97)+.353)/97])
-    hq=unique_rows(np.vstack((q,A.qh,points((53,59),.613),A.peaks[:,1:],sites.reshape(-1,3)[:,1:])))
+    tt=np.unique(np.r_[wt,A.ts,(np.arange(97)+.353)/97,getattr(A,'required_times',[])])
+    hq=unique_rows(np.vstack((q,A.qh,points((53,59),.613),A.peaks[:,1:],sites.reshape(-1,3)[:,1:],getattr(A,'required_material',np.empty((0,2))))))
     baseline,bw=price(A,clock,bank,tt,hq,[0])
     # Every working point belongs to the independent union. A single measured excess over this
     # union's baseline already excludes global improvement. A relative rise on the working subset does not.
-    others=[i for i in ids if i and worked[i,:2].max()<baseline[0,:2].max()+1e-7]
+    budget=getattr(A,'peak_budget',baseline[0,:2].max())
+    others=[i for i in ids if i and worked[i,:2].max()<budget+1e-7]
     tested=[0,*others]
     if others:
         trial,tw=price(A,clock,bank,tt,hq,others)
         held=np.concatenate((baseline,trial));hw=np.concatenate((bw,tw))
     else:held,hw=baseline,bw
     gq=unique_rows(np.vstack((points((45,51),.771),A.g['BG'].x[::5],hw.reshape(-1,3)[:,1:])))
-    feasible=[i for j,i in enumerate(tested) if not i or (held[j,2]<1 and held[j,:2].max()<held[0,:2].max())]
+    feasible=[i for j,i in enumerate(tested) if not i or (held[j,2]<1 and held[j,:2].max()<budget)]
     contact,_=price(A,clock,bank,tt,gq,feasible,feet=True)
     marks=[endpoint(A,v[-1]) for v in bank]
     good=[i for j,i in enumerate(feasible) if i and max(contact[j,2:])<1 and min(marks[i][0])>arb('.3') and marks[i][1]>0]
@@ -189,17 +190,22 @@ def main():
     hshape=(43,47)
     values=price(A,clock,bank,np.unique(np.r_[clock,A.ts[::4]]),points(hshape),harmonic_ids,shape=hshape)
     world=hashlib.sha256(A.world.encode()+A.anchors.tobytes()+np.float64(A.radius).tobytes()+clock.tobytes()+bank[sel].tobytes()).hexdigest()
-    if not sel:world=A.world
-    data=dict(parent=ID,previous_world=A.world,world=world,target=A.ref.sha,selected=sel,grid=[len(tt),len(hq),len(gq)],
-        initial_D=str(A.D),initial_diameter_lower=str(A.Dlo),diameter_lower_pair=getattr(A,'lower_labels',None),terminal_signed=[str(x) for x in marks[sel][0]],image=str(marks[sel][1]),
+    if not sel:world=getattr(A,'incumbent',A.world)
+    data=dict(parent=ID,previous_world=A.world,world=world,target=A.ref.sha,selected=sel if (sel or not getattr(A,'phase_one',False)) else None,seed_focal_witness=getattr(A,'seed_witness',None),retained_input=getattr(A,'incumbent',A.world),grid=[len(tt),len(hq),len(gq)],
+        inherited_endpoint_witnesses=getattr(A,'original_endpoint_witnesses',None),initial_D=str(A.D),initial_diameter_lower=str(A.Dlo),diameter_lower_pair=getattr(A,'lower_labels',None),terminal_signed=[str(x) for x in marks[sel][0]],image=str(marks[sel][1]),
         globally_invertible_derivative_norm_upper=bound,models=models,actual_derivative_audits=audit,working=worked.tolist(),
         independent_indices=tested,independent=held.tolist(),witnesses=hw.tolist(),geometric_indices=feasible,
         geometry=contact.tolist(),integral_indices=harmonic_ids,integral_log_errors=values.tolist())
+    if data['selected'] is None:
+        data['terminal_signed']=A.incumbent_marks;data['image']=A.incumbent_image
     report(o,OUTPUT,data)
-    np.savez_compressed(o/PARAMETERS,clock=clock,ticks=bank,denominator=DEN,anchors=A.anchors,radius=A.radius,selected=sel)
+    np.savez_compressed(o/PARAMETERS,clock=clock,ticks=bank,denominator=DEN,anchors=A.anchors,radius=A.radius,selected=sel if data['selected'] is not None else -1)
     j=tested.index(sel);i=feasible.index(sel)
-    print('compact physical tensor result',{'selected':sel,'world':world,'target':A.ref.sha,'grid':data['grid'],
-        'baseline':held[0].tolist(),'independent':held[j].tolist(),'geometry':contact[i].tolist(),'integrals':values[harmonic_ids.index(sel)].tolist(),
+    print('compact physical tensor result',{'selected':data['selected'],'world':world,'target':A.ref.sha,'grid':data['grid'],
+        'seed_world':A.world,'seed_independent':held[0].tolist(),'seed_geometry':contact[0].tolist(),
+        'selected_independent':None if data['selected'] is None else held[j].tolist(),
+        'selected_geometry':None if data['selected'] is None else contact[i].tolist(),
+        'evaluated_integrals':values[harmonic_ids.index(sel)].tolist(),
         'terminal_signed':data['terminal_signed'],'image':data['image'],'response':audit},flush=True)
 
 
