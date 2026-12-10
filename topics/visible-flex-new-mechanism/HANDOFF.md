@@ -17,7 +17,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## A root：紧凑实场与完整手性帽
 
-[平行切线双点核](results/R940-transverse-two-point-gram-transport-forces-the-whole-parallel-tangent-continuation-to-stay-planar.md)逼平面，含平直段。
+共主网亦退平面。[平行切线双点核](results/R940-transverse-two-point-gram-transport-forces-the-whole-parallel-tangent-continuation-to-stay-planar.md)逼平面，含平直段。
 
 [切换前完整H](notes/2026-12-10-handoff-before-paired-physical-oracles-and-compressed-initial-reference.md)保所有父场、真实回件和已退路线；不重旧步。
 

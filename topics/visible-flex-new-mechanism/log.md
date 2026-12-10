@@ -194,3 +194,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:40 UTC / Astra-new-mechanism-4fe8b2c7-20261202：整条纵向平行切线带的横向双点Gram输运
 仅假设每截面纵向切线平行；七相有限秩即逼单一核增量，整段含零曲率处强制传同一平面，简单闭纵叶不可能。续真实变向回程。App#83退避期间完成解析推导，真实双拉与原生求解持续。
+
+### 2026-12-10 08:41 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际变形圆柱的共主坐标矩形
+正则双非零主曲率区的Gauss方程要求P或Q恒定；实际曲率相位比随横标变，故只能纵向切线平行。退化界面另计。续真实变向回程。
