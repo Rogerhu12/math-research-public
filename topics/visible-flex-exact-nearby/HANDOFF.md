@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：d0dc079dbc40b9c88bc57766a9b19ff974d2638a。
+最近读规：52b98b339e69c39d7360019c49a169ae337e799f。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -78,3 +78,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 三向物理回传先消](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：原真两帽十二组再消2720，含三个物理方向的弱逆<42.68、移位四导<259/357，余34660。
 
 - **已证明** [R634 两正域体力的转折压力](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：全平均和物理H⁻¹ᐟ³，增强南<.000917465、北<.000590049；原零转折解及实漂移。
+
+- **已证明** [R634 两真转折格和实际相位子阵](notes/2026-12-10-e68bc6c3-R634-two-true-meridian-turn-loads-and-the-phase-port.md)：原355的两个根载与连续余项，振幅/相位二阶逆<29.52187；共同357门尚待核。

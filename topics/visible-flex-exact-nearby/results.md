@@ -77,3 +77,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 三向物理回传先消](results/R634-the-three-wave-return-inside-the-twelve-group-estimate.md)：原真两帽十二组再消2720，含三个物理方向的弱逆<42.68、移位四导<259/357，余34660。
 
 - **已证明** [R634 两正域体力的转折压力](notes/2026-12-10-e68bc6c3-R634-the-energy-of-the-two-positive-body-forces.md)：全平均和物理H⁻¹ᐟ³，增强南<.000917465、北<.000590049；原零转折解及实漂移。
+
+- **已证明** [R634 两真转折格和实际相位子阵](notes/2026-12-10-e68bc6c3-R634-two-true-meridian-turn-loads-and-the-phase-port.md)：原355的两个根载与连续余项，振幅/相位二阶逆<29.52187；共同357门尚待核。
