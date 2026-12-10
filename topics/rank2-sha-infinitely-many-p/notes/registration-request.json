@@ -2,12 +2,27 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1618,
-      "source": "notes/2026-12-10-the-cayley-fixed-divisor-and-the-exact-strong-divisibility-law-of-the-single-theta-denominators.md",
-      "result": "results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md",
-      "title": "The exact Cayley divisor and the single theta denominator",
-      "summary": "显式范一环面的固定除数提取共同一阶因子，原单个系数的分母满足强整除律，最小公倍数的对数增长指数即通常有限素数总数。"
+      "number": 1616,
+      "source": "notes/2026-12-10-the-exact-half-factorial-cost-of-the-opposite-horizontal-denominators-at-the-original-cm-point.md",
+      "result": "results/R1616-independent-horizontal-tests-and-common-minor-denominators.md",
+      "title": "Sharp half-factorial costs of the opposite denominators",
+      "summary": "真实水平原核有精确的全阶乘或半阶乘分母主项，常系数多项式消不去半阶乘主项。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1621,
+      "source": "notes/2026-12-10-all-prime-powers-of-the-rational-heegner-residue-and-one-alternating-scalar-through-the-entire-selmer-tower.md",
+      "result": "results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md",
+      "title": "All prime powers and the alternating Heegner scalar",
+      "summary": "所有导数类下降到完整素数幂的有理点。每个研究素数的单一交替标量精确控制所有深度的坐标理想，非零即给通常有限。"
+    },
+    {
+      "number": 1622,
+      "source": "notes/2026-12-10-a-connected-cartan-cover-and-the-rational-cm-divisors-detecting-the-simultaneous-heegner-residues.md",
+      "result": "results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md",
+      "title": "A connected Cartan cover testing the rational CM divisors",
+      "summary": "非分裂Cartan曲线上的连通有限étale覆盖给有理CM除子真实导数类，几何行满射但不来自有理椭圆商。"
+    }
+  ]
 }
