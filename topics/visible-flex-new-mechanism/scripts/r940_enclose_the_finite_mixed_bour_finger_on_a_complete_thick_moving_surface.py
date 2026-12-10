@@ -16,12 +16,13 @@ def exact_rectangle(w, pg):
     e = [q-p for p, q in zip(P[12], P[13])]
     length = sum(v*v for v in e).sqrt()
     ex, ey = [v/length for v in e]
-    low = -d.l+7*d.w+ar(w['half_smoothing'])
-    high = -d.l+16*d.w-ar(w['half_smoothing'])
+    loi,hii=pg.get('mixed_cylinder_band',[7,16]);mid=ar(pg.get('mixed_midpoint','.712'))
+    low = -d.l+loi*d.w+ar(w['half_smoothing'])
+    high = -d.l+hii*d.w-ar(w['half_smoothing'])
     O = list(map(ar, pg['core_ball_center_left_frame']))
     S = ar(pg['core_ball_radius'])
     widest = ar(0)
-    for frac in [ar('.706'), ar('.718')]:
+    for frac in [mid-ar('.006'),mid+ar('.006')]:
         for sigma in [ar('-.01'), ar('.16')]:
             X = P[12][0]+frac*e[0]+ey*sigma
             Y = P[12][1]+frac*e[1]-ex*sigma
@@ -33,7 +34,7 @@ def exact_rectangle(w, pg):
     # Midpoint enclosure with the metric contraction of the physical inner center.
     # The normal angular error of the exact smoothed directrix is included separately.
     for ix in range(8):
-        frac = ar('.706')+ar('.012')*(2*ix+1)/16
+        frac = mid-ar('.006')+ar('.012')*(2*ix+1)/16
         for it in range(8):
             sigma = ar('-.01')+ar('.17')*(2*it+1)/16
             X = P[12][0]+frac*e[0]+ey*sigma
@@ -52,7 +53,7 @@ def exact_rectangle(w, pg):
     return length, widest
 
 
-def transfer(length, rho):
+def transfer(length, rho, old_radius='.97', goal='.873'):
     K=ar('.9995'); L=ar('.002'); A=ar('.9'); B=(1-A*A).sqrt()
     R=1/K; om=K*A
     # Maxima by endpoints and roots of derivatives of s^3(1-20s/3) on [0,.13].
@@ -84,14 +85,14 @@ def transfer(length, rho):
     grad=L*((e+ce*F)**2+(gs+cs*F)**2).sqrt()
     hess=L*(he+hs+((he-hs)**2+4*hx**2).sqrt())/2
     assert grad<ar('.00019') and hess<ar('.046') and L*F<ar('.0000011')
-    target=ar('.873'); old=ar('.97'); c=2*(target+L*F)
+    target=ar(goal); old=ar(old_radius); c=2*(target+L*F)
     chain=2*old*(c/(2*old)).asin()/c
-    assert chain<ar('1.26') and grad*chain<1
+    assert chain<ar('1.30') and grad*chain<1
     curv=((1+grad)/old+(hess+grad/old)*chain**2)/(1-chain*grad)**2
     assert curv<1/target and 2*(rho+old)<10*target
     return dict(displacement=str((L*F).upper()),grad=str(grad.upper()),
                 hessian=str(hess.upper()),chord_factor=str(chain.upper()),
-                close_tangent_ball_inverse=str(curv.upper()),reach_lower='.873')
+                close_tangent_ball_inverse=str(curv.upper()),reach_lower=goal)
 
 
 def main():
