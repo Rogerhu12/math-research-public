@@ -56,7 +56,7 @@ def index(field):
     n=len(field);tests=[]
     for i in sorted(set(np.round(np.linspace(1,n//2,97)).astype(int))):
         diff=field-np.roll(field,-i);s=np.maximum(abs(diff),1e-16);ang=np.angle(np.roll(diff,-1)*np.conj(diff))
-        tests.append([i,float(s.min()),float(abs(ang).max()),int(np.rint(ang.sum()/(2*np.pi)))])
+        tests.append([int(i),float(s.min()),float(abs(ang).max()),int(np.rint(ang.sum()/(2*np.pi)))])
     good=[v for v in tests if v[1]>.00005 and v[2]<.8]
     bad=[v for v in good if v[3]>(-3 if v[0]*2==n else -2)]
     return dict(robust_tests=len(good),violations=len(bad),worst_margin=max([v[1] for v in bad]+[0]),half=tests[-1],worst=max(bad,key=lambda v:v[1]) if bad else None)

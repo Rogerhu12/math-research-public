@@ -227,3 +227,4 @@
 - [保材料弧长与扫圆座的反心空间腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。原新冻结的.46负径律极高仍过预算，空间腰从同一圆座以真实扭率改变上口并反心接另一半。
 
 - The actual exchanged time and material pairs give a $3/16$ physical step against the same tensor, with two-sided defects $.329097412$ and $.330730045$. [Full step and marked area response](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)
+- [给定球面角作用后正帽的两列线性恢复](results/R940-a-normal-circle-action-reduces-the-free-radial-cap-metric-to-two-linear-frame-columns-and-one-latitude-rank-test.md)。全纬四函数的秩与一条径向标量相容式同时约束自由共同度量。

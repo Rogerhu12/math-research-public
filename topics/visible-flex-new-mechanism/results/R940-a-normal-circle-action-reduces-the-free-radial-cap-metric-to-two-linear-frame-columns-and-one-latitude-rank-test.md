@@ -1,0 +1,30 @@
+# Reconstructing a free radial cap metric from a circle action on its normals
+
+Let a normal disk in the unit sphere carry an oriented smooth Hamiltonian circle action of period \(2\pi\) with one fixed point. Normalize its Hamiltonian \(h\) to 1 there, with generator \(L=-J\nabla h\), \(Jv=n\times v\). The area between the pole and a regular orbit is \(2\pi(1-h)\). On the positive interior a support \(H\) reconstructs \(X=Hn+\nabla H\), \(dX=Q_H=\nabla^2H+H I\). For this prescribed normal action, the exact isometry equations for the unknown physical support are **linear**:
+\[
+                 \nabla_v(Q_H L)=h J Q_H v\qquad(v\in T_nS^2).
+\]
+Indeed the angular velocity \(W=Q_H L\) is tangent. Write \(\omega=hn+\nabla h\). The normal component of \(dW(v)=\omega\times Q_Hv\) already agrees, since \(-W\cdot v=(J\nabla h)\cdot Q_Hv\). The displayed condition equates its tangent components. Integrability of \(dW=\omega\times dX\) implies the flow of \(W\) is an intrinsic isometry, because its metric derivative vanishes. Conversely for any isometric action of the prescribed orientation on an actual positive cap, \(dW=\omega\times dX\) defines its infinitesimal rotation. Differentiation gives \(d\omega\) tangent, so \(\omega=\nabla h+hn\) with \(h=\omega\cdot n\). Tangency of \(W\) now forces its normal-coordinate velocity to equal \(L\). At the regular pole the positive choice of angle gives \(h=1\). In particular \(Q_H\succeq rI\) and a constant diameter ball can be imposed as convex constraints in this linear support problem. Boundary contacts and global gluing retain their own conditions.
+
+## Eliminate the unknown radial metric on the full orbit
+
+Prescribe a regular foliation \(n(s,u)\), with \(u\) of period \(2\pi\), \(s\) increasing towards the mouth, and oriented area \(n\cdot(n_s\times n_u)=t'(s)>0\), \(t(0)=0\). Set \(h=1-t\). Choose an oriented tangent frame with connection form \(h\,du\). One can obtain it by parallel transport along a base meridian, followed around each orbit by rotation at tangential rate \(h\). Its holonomy is trivial: parallel transport accumulates the enclosed spherical area \(2\pi t\) modulo \(2\pi\), and the additional angle is \(2\pi(1-t)\). The \(s\)-component of the connection is zero on the base meridian and is independent of \(u\) by the curvature equation. Write the resulting \(3\times 2\) frame \(E\), let \(J_0\) be the positive two-dimensional quarter turn, and set \(n_i^E=E^\top n_i\).
+
+An orientation-preserving positive cap with precisely this normal action has two vectors \(a(s),b(s)\in\mathbb R^2\) such that \(F_u=Ea,\ F_s=Eb\). Indeed differentiation in \(u\) of either physical column is its cross product on the left with \(\omega=n\times n_u+hn\), and \(E_u=[\omega]_\times E\). These conditions reduce to
+\[
+ a'=hJ_0b,\qquad n_s^E(s,u)\cdot a(s)-n_u^E(s,u)\cdot b(s)=0
+ \quad\text{for every }u .
+\]
+The first equality cancels the two tangential components of the exterior derivative. The second cancels its normal component. Conversely their full solution yields a closed physical differential, with an invariant angular-independent positive first form when \(a,b\) are independent. Check the orientation and that \(dN/dF\) is positive on the intended disk. The angular periods are independent of \(s\) by closedness. A matched closed rim sets them to zero, or one can use a regular pole extension. The plane at the pole, full boundary jets, and global embedding and tube must be verified.
+
+At each regular latitude stack the four scalar functions \(((n_s^E)_1,(n_s^E)_2,-(n_u^E)_1,-(n_u^E)_2)\) as rows. Their entire span must have rank at most three for this prescribed normal grid to admit a radial metric. In rank three choose a smooth null vector \((a_0,b_0)\) with \(a_0\ne0\). The additional scalar condition is
+\[
+ \det(a_0,hJ_0b_0-a'_0)=0.
+\]
+When it holds, the remaining multiplier solves \(\lambda'/\lambda=a_0\cdot(hJ_0b_0-a'_0)/|a_0|^2\); set \((a,b)=\lambda(a_0,b_0)\). This formula uses no division by \(h\) at the radial turning circle. Lower-rank latitudes retain the whole kernel. The rank condition here concerns a fixed full normal foliation. Changing that foliation changes the four functions.
+
+## Actual regular coordinates and a physical field for a residual
+
+In a longitude chart write \(p=1-n_z,\ \phi=\arg(n_x+i n_y)\). A generating function with \(p=S_\phi,\ u=S_t,\ S(t,\phi+2\pi)=S(t,\phi)+2\pi t,\ S_{t\phi}>0\) gives the required area. Relative to \(B=(-\sin\phi,\cos\phi,0)\) and \(n\times B\), take the frame angle \(\alpha=(1-t)u-\phi+S\), up to one constant. Then \(d\alpha=(1-t)du-(1-p)d\phi\), as in the [branchwise generating function](R940-a-branchwise-generating-function-for-the-sphere-of-normals-reduces-an-entire-rotational-metric-to-one-scalar-closure-equation.md). The additional elimination above keeps both physical columns free and permits any radial cross term. At a transverse parabolic rim choose \(t_*-t\) quadratic in distance from that rim. To retain the true \(m/k\) shear, the first \(s\)-derivative of \(u(t(s),\phi)\) at fixed longitude is \(\ell' (m/k)/C\) for inward longitudinal curvature data, outward increasing physical arclength scale \(\ell'\), and rim radius \(C\). Indeed \(n_s=-\ell'(mT+(m^2/k)V)=-\ell'(m/k)n_u/C\). This is an actual first normal jet.
+
+For an imperfect field with the tangential equation satisfied, integrate \(F_s=Eb\) from the actual rim. The error in \(F_u=Ea\) has radial derivative given by the signed normal residual times \(n\), up to the convention for the exterior derivative. Its integral determines the actual position error of the angular differential. An end correction that vanishes through order two at the rim can concentrate a scattered integrated pole to one point. If an entire tiny center is initialized as a spherical patch, a correction that is constant there in \(s\) restores that patch after subtracting the angular scatter. The cap must then be priced by differentiating the resulting single physical position. The period residual and the target two columns alone do not bound its entire physical second form.

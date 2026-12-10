@@ -1,8 +1,8 @@
-name: Develop an exactly arclength preserving spatial Beta waist with protected circular arcs
+name: Recover the spatial Beta rim and solve for a complete world disk in normal coordinates
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-spatial-protected-beta-waists-and-free-pole-convex-hull.json
+      - topics/visible-flex-new-mechanism/computations/20261210-actual-spatial-beta-positive-disk-from-linear-orbit-frame-columns.json
 permissions:
   contents: read
   actions: read
@@ -14,18 +14,26 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_radial_frame_columns_on_complete_area_registered_normal_foliations_of_the_spatial_beta_mouth.py
             /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
             /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-spatial-protected-beta-waists-and-free-pole-convex-hull.json
+            /topics/visible-flex-new-mechanism/computations/20261210-actual-spatial-beta-positive-disk-from-linear-orbit-frame-columns.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48568046937
+          artifact-ids: 16416680164
+          merge-multiple: true
+          path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py topics/visible-flex-new-mechanism/computations/20261210-spatial-protected-beta-waists-and-free-pole-convex-hull.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_solve_the_radial_frame_columns_on_complete_area_registered_normal_foliations_of_the_spatial_beta_mouth.py topics/visible-flex-new-mechanism/computations/20261210-actual-spatial-beta-positive-disk-from-linear-orbit-frame-columns.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: central-spatial-beta-waist-and-true-terminal-frame
+          name: normal-area-foliation-and-actual-equal-orbit-world
           path: report/
