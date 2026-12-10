@@ -1,0 +1,8 @@
+{
+  "source_commit": "0e7a9c29e7cd8d1e16b5fb6afc914ec242888582",
+  "retained_current_manifest": "results/runs/48609275551/extension-1-H080-sync657-rotate-18-with-exact-small-products-and-original-step-check/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1745,
+  "tracked_directory_before_bytes": 199194039,
+  "registry_sha256": "90f64b68c72db410fe6c21bcfc3318da6365a60cc46ec9c5be77cc1c9408fa9c"
+}
