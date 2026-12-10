@@ -31,7 +31,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[真平极盘与正领刚性](results/R940-a-flat-polar-disk-on-the-higher-chiral-cap-is-thick-but-its-positive-rotational-collar-prevents-an-exact-global-circle-clock.md)：d1720f30在高帽上有半径1/64的真平盘，整帽滚动>.29995007、两帽合集径<2.859981551。紧邻的正K回转开领迫整个正分量刚转，不能接非圆手性口形成该精确钟；平盘加整平环的外缘必有角向零法曲率。
+[全边界旋转通量](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真正凸径帽的全部平移Herglotz通量须非负；从解析宏腰出发的K=γ(z²−ε²)薄带在L>√3时不可能接凸径g帽。b3实价中。[三扇非平行直母盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)：完整B=.125欧氏片，平心.0625，无开非平弧刚转/反射二迹；全帽管>.29916793、两帽合集径<2.85999343。两口＋全片所有相标移可用同刚动压到.801648，余软帽/全闭g仍欠。
 
 ## C exact jet extension
 

@@ -1,65 +1,62 @@
-name: Turn the actual polar rulings and prepare an intrinsically flat exit
+name: Price the full rotation Herglotz boundary flux on the actual zero-period chiral port
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-turn-three-developable-bows-with-a-flat-to-all-orders-exit.json
+      - topics/visible-flex-new-mechanism/computations/20261210-actual-zero-period-port-finite-rotation-herglotz-and-directed-boundary-checks.json
 permissions:
   contents: read
   actions: read
 jobs:
-  lift:
+  integral:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_raise_actual_convex_ridges_on_the_whole_flux_closed_chiral_cap_by_marked_disk_energy_and_directed_spatial_support.py
-            /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_eight_free_physical_ridge_centers_and_positive_disk_clock_on_the_attained_flux_closed_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_global_jacobian_of_a_local_cubic_harmonic_disk_clock_on_the_attained_physical_ridge.py
-            /topics/visible-flex-new-mechanism/scripts/r940_install_a_c2_flat_circular_polar_seat_on_the_taller_zero_period_chiral_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_install_an_exact_developable_polygonal_isolator_and_price_the_strictly_thick_complete_chiral_disk.py
-            /topics/visible-flex-new-mechanism/scripts/r940_turn_the_material_rulings_and_remove_all_finite_intrinsic_exit_jets_on_the_complete_chiral_disk.py
-            /topics/visible-flex-new-mechanism/scripts/r940_locate_two_complete_marked_spatial_meshes_on_the_corrected_positive_chiral_cap_by_primal_and_dual_ray_witnesses.py
-            /topics/visible-flex-new-mechanism/computations/20261210-turn-three-developable-bows-with-a-flat-to-all-orders-exit.json
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_signed_herglotz_boundary_flux_of_the_actual_zero_period_chiral_port_against_all_sampled_marked_rotations.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_horizontal_rolling_centers_and_test_the_actual_chiral_support_for_two_separated_maximizers.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_real_rolling_contact_and_the_complete_thermal_cap_on_the_constant_geodesic_curvature_port.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_smooth_positive_cap_from_the_actual_chiral_parabolic_support_cauchy_data.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_the_long_chiral_terminal_curve_and_its_free_waist_variations_before_filling_the_complete_polar_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_protect_the_entire_developed_chiral_shoulder_in_a_global_material_clock_and_reduce_both_metric_eigenvalues.py
+            /topics/visible-flex-new-mechanism/scripts/r940_develop_a_whole_negative_periodic_cauchy_strip_on_the_repaired_nonharmonic_chiral_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reduce_the_entire_three_entry_metric_on_the_corrected_chiral_cap_by_trace_preserving_physical_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_the_full_nonharmonic_fourth_waist_trace_on_the_actual_restored_chiral_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_chiral_cap_focal_spectrum_by_exchanging_the_true_cartesian_radius_and_diameter_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_attained_three_dimensional_chiral_cap_by_two_complete_periodic_cubic_shears.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_chiral_terminal_waist_cap_in_cartesian_space_with_free_polar_paths.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/scripts/r940_prescribe_the_second_intrinsic_curvature_jet_by_a_true_angular_support_change_on_the_corrected_chiral_orbit.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_flux_closed_spatial_center_polygon_and_all_its_normal_lanes_for_physical_donor_prices.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_fixed_eighth_order_thermal_support_of_the_actual_chiral_rolling_centers_on_its_entire_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_contact_normal_against_the_entire_actual_chiral_rolling_curve.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_chiral_spatial_reciprocal_radius_and_positive_material_clock_with_the_complete_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_same_positive_chiral_support_cap_by_spatial_rays_from_its_rolling_center.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fill_the_actual_chiral_gauss_domain_from_its_moving_spherical_contact_point_and_an_ordered_material_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_one_continuous_spatial_curve_to_the_entire_positive_support_cap_and_price_its_material_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
+            /topics/visible-flex-new-mechanism/computations/20261210-actual-zero-period-port-finite-rotation-herglotz-and-directed-boundary-checks.json
       - uses: actions/download-artifact@v4
         with:
+          run-id: 48474788330
           github-token: ${{ github.token }}
-          run-id: 48481141435
-          name: taller-physical-ridge-with-complete-independent-cap-chord-budget
-          path: input
+          path: input/port
       - uses: actions/download-artifact@v4
         with:
-          github-token: ${{ github.token }}
           run-id: 48478770169
-          name: directed-polygon-and-contact-normal-lanes-on-the-exact-flux-closed-rim
+          github-token: ${{ github.token }}
           path: input/poly
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48480017262
-          name: physically-optimized-eight-center-ridge-with-positive-disk-charts
-          path: input/old
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48480526716
-          name: certified-global-positive-harmonic-cubic-disk-clock-on-the-ridge
-          path: input/clock
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48484331143
-          name: complete-developable-polar-isolator-on-the-flux-closed-cap
-          path: input/seat
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_turn_the_material_rulings_and_remove_all_finite_intrinsic_exit_jets_on_the_complete_chiral_disk.py topics/visible-flex-new-mechanism/computations/20261210-turn-three-developable-bows-with-a-flat-to-all-orders-exit.json input report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_price_the_signed_herglotz_boundary_flux_of_the_actual_zero_period_chiral_port_against_all_sampled_marked_rotations.py topics/visible-flex-new-mechanism/computations/20261210-actual-zero-period-port-finite-rotation-herglotz-and-directed-boundary-checks.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: turning-bows-and-flat-exit-on-the-higher-chiral-cap
+          name: true-port-all-phase-herglotz-boundary-flux
           path: report/
