@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1719（Every high wild character over a fixed tame split field has an actual point）**。在固定的分裂辅助域上，每个足够高的反分圆角色与每个辅助角色的组合都出现真实点。[完整证明](results/R1719-every-high-wild-character-over-a-fixed-tame-split-field-has-an-actual-point.md)。
+
 - **R1718（All original finite-level Selmer classes in one compact orbit over a deep split field）**。把分裂方向的共同零点余维提升到三，在任意精度用一个紧类同时得到整个原群，含有限部分和负号点线。[完整证明](results/R1718-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md)。
 
 - **R1717（A Sidon bound and one exterior zero divisor for the original first-level division readings）**。原首层除点读数给出 Sidon 型界，并把外部零点条件写成同一除子。[完整证明](results/R1717-a-sidon-bound-and-one-exterior-zero-divisor-for-the-original-first-level-division-readings.md)。
