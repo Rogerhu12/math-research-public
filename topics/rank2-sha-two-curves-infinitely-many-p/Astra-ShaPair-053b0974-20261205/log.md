@@ -313,3 +313,6 @@ Exact nearest-place formula for both designated thresholds and a growing prime d
 
 ### R331 — 一个由有理点选出的分裂辅助素数
 A specified split prime works for the integral rank-two Rubin–Stark formula, including wild layers, with no choice using unknown Sha.
+
+### R332 — 两个固定二面体域的整层下降
+The two faithful toric periods and real-quadratic twists eliminate entire dihedral components at every depth for large primes.

@@ -40,6 +40,10 @@
 
 [全证](results/R57-three-hundred-thirty-first-supplement-one-split-auxiliary-and-the-unramified-original-elementary-divisors.md)：真 A_n 的首个在某层非零的 Fitt 下标=1+corank Sha。按已知两点的严格组合择 q（在完全分裂素理想中占 1−p⁻²），每个这样的 q 上 Fitt₁ 正是单个二阶 Rubin–Stark 元全体整收缩的真特化理想。核 Bullach–Hofer Th5.8(b) 与 BKS Th1.5(ii)。未证无穷研究 p 的非零。
 
+## R332：两个固定二面体域的整层下降
+
+[全证](results/R57-three-hundred-thirty-second-supplement-two-explicit-unramified-dihedral-fields-and-whole-selmer-descent.md)：R328 低权忠实周期 4,−4 给实二次域的秩零椭圆扭；核 Zhang Th4.3.2(2)(3)、DRZ Th1.2。所有充分大 p 的任意层，E₁ 在 M137 只剩两份原 E137，在 M219 只剩一份原 E219；通常 Sha 同。尚不控幸存分量。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

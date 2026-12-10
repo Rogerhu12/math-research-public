@@ -22,3 +22,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R331: 一个由有理点选出的分裂辅助素数
 需在真 ψ_n 上证明某个整行列式非零；m 可被 p 整除，必须先整除再特化。 [R331](results/R57-three-hundred-thirty-first-supplement-one-split-auxiliary-and-the-unramified-original-elementary-divisors.md).
+
+### R332: 两个固定二面体域的整层下降
+需控制旋转群中幸存的原分量；忠实周期的非零只消去互补分量。 [R332](results/R57-three-hundred-thirty-second-supplement-two-explicit-unramified-dihedral-fields-and-whole-selmer-descent.md).

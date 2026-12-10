@@ -372,3 +372,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.330.** [Joint threshold norm](results/R57-three-hundred-thirtieth-supplement-prime-divisors-of-the-simultaneous-cubic-norm-at-the-original-two-thresholds.md). Exact nearest-place formula for both designated thresholds and a growing prime divisor outside the moving conductor via Matveev.
 
 - **R57.331.** [One split auxiliary selected by rational points](results/R57-three-hundred-thirty-first-supplement-one-split-auxiliary-and-the-unramified-original-elementary-divisors.md). A specified split prime works for the integral rank-two Rubin–Stark formula, including wild layers, with no choice using unknown Sha.
+
+- **R57.332.** [Actual whole Selmer descent over two unramified quartics](results/R57-three-hundred-thirty-second-supplement-two-explicit-unramified-dihedral-fields-and-whole-selmer-descent.md). The two faithful toric periods and real-quadratic twists eliminate entire dihedral components at every depth for large primes.
