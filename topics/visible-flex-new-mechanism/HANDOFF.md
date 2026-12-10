@@ -38,4 +38,4 @@
 
 [另一路直接同时改变两个调和峰](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。再取 3/8 物理与材料步后，对同一固定张量的独立两侧误差为 .32961294 和 .33037431。新初径小于 2.591855424，两号位移大于 .30636767 和 .57546092 倍初径，去标号位移大于 .18992614。相对新初相，两个调和谱比严格低于 1.10435057 和 1.10720190；后一比仍迫使任何同伦材料配准的共同误差大于 .05086228。新世界的全时法管与整个固定张量仍须求解。
 
-以另一真实初环面的第一基本形式为靶，末段释放再取 1/8 后独立上误差 .90887639，调和跨度 .12783794。独立的[奇支撑 1/8](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)全时嵌入，法管半径大于 .2433621，目标半径约 .25866514；初相已有 900934 个叶胞过两焦门，余 4837 个；两端正曲率质量在细网上约为 21.03813 与 18.18296，连续分离待证。分片支撑降低同一初靶的有限峰至 .93374785，其材料全域分片间隙仍待证。
+[奇支撑1/8的新初环面](results/R940-the-selected-initial-odd-Gauss-support-has-full-focal-coverage-and-a-position-dependent-conormal-step-changes-its-physical-image.md)现已严证整初相 reach≥D₀/10。其后取位置依赖的1/4共法向修正，初物与初g相同，独网度量峰 .93644369→.93000048，标记调和跨度 .13803797→.13796731；全时嵌入、两号材料位移>.30260545/.57094995D₀、去标号位移>.18172056。新全时法管与完整共同g尚待解。另一联动仿射1/16的几何峰1.000049042越界，保其原1/8物。

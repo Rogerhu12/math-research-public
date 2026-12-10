@@ -208,3 +208,5 @@
 
 - [Two endpoint powers test the normal tube of a variable spherical envelope](results/R940-a-variable-normal-envelope-of-a-parallel-center-has-an-exact-full-Gram-and-two-signed-focal-tests.md).
 - [A nonresonant physical envelope prescribes an entire nearby registered area density](results/R940-a-single-physical-normal-envelope-at-a-nonresonant-parallel-depth-can-prescribe-the-entire-nearby-registered-area-density.md).
+
+- [The selected torus has the required initial reach and a subsequent change of Gauss map](results/R940-the-selected-initial-odd-Gauss-support-has-full-focal-coverage-and-a-position-dependent-conormal-step-changes-its-physical-image.md).
