@@ -59,10 +59,10 @@ Under the original infinite-primary hypothesis the specified valuation at $p$ of
 ## One fixed field after an explicit cubic scaling
 
 The new prime can also be removed from the *field* and from the denominator at once. Enlarge $S$ by the primes over $3$ and all the fixed ramified primes of $F$. There is a finite extension $F_*/F$, independent of the auxiliary prime, the study prime and the shells, such that for any choice of a cube root of the generator $b$ above,
-$
+$$
                           Y_r=b^r(\sqrt[3]b)^e X_r
                                   \in\mathcal O_{F_*}[S^{-1}].       \tag{6}
-$
+$$
 Moreover $v_p(Y_r)\ge n+1$ under the hypothesis in (2). This gives a single fixed coefficient field for the integral test even before cubing.
 
 To prove this, let $\chi_b(\sigma)=\sigma(\sqrt[3]b)/\sqrt[3]b$. At a place $w\mid\mathfrak d^c$ the tower on that CM Tate direction is the connected one, so its reduction on inertia is $\kappa_l\bmod l$. In a maximal unramified extension of $F_w$, the elements $\sqrt[3]b$ and $(\zeta_l-1)^{(l-1)/3}$ differ by a unit fixed by tame inertia up to its action on the residue. More precisely their ratio is a unit, every inertia element acts trivially on its reduction, and $\mu_3$ injects into the residue field. Thus $\chi_b$ on inertia reduces to $\bar\kappa_l^{(l-1)/3}$. The character of $X_r$ reduces there to $\bar\kappa_l^{-a_w}$. As $e(l-1)/3=a_w$, the product $\chi_b^e\chi_l$ is unramified at $w$. At $w\mid\mathfrak d$ both characters are unramified; for $\chi_b$ this follows from its being a Kummer character of a unit in residue characteristic different from three. At every other prime outside $S$, the unramifiedness of the CM Tate module of the good elliptic curve and the same unit calculation apply. Therefore the order-dividing-three character $\chi_b^e\chi_l$ is unramified outside the fixed $S$.
@@ -75,14 +75,14 @@ There is a separate exact calculation of the cost as $r$ grows, using the homoge
 $$
             v_{D_r}=z_*^{\,r}\,R(d_r)v_{D_0},
               \qquad z_*=\frac{\alpha_l(l)}{\sqrt l}.                 \tag{7}
-$
+$$
 Here $R(d_r)v(g)=v(gd_r)$, and the other inducing character is $\alpha_l^{-1}$. To check (7), substitute $(0,t)gd_r$ in the same integral defining $v_{D_0}(gd_r)$ and take its determinant factor outside. The ratio is $\alpha_l(\det d_r)^{-1}|\det d_r|^{-1/2}=\alpha_l(l)^r l^{-r/2}$.
 
 For $u=l$, $\theta(l)=1$: under local reciprocity a norm from $\mathbf Q_l(\sqrt[3]l)$ acts trivially on this extension, and the norm of $\sqrt[3]l$ is $l$. Thus $z_*=\mu_1(l)/\sqrt l$ is the marked arithmetic CM Euler root divided by $l$ and lies in $K$. In the disk toric ratio (3) of the one-direction trace the unramified variable at the augmentation equals this same $z_*$. With numerator and denominator cleared as in that comparison, the ratio between depth $r$ and depth zero is $z_*^r$ at the augmentation. Both the mass and first moment of the native measure are zero for all companions considered, unconditionally. The product rule therefore gives a ratio $z_*^r$ for the quadratic moments as an equality allowing zeros. Applying the even-sphere approximation in the algebraic normalization gives
 $$
                         X_r-z_*^r X_0\ \in\ p^{n+1}\mathcal O_{\mathbf C_p}.
                                                                          \tag{8}
-$
+$$
 Both terms use the same fixed truncations $b_q$. The scalar $z_*$ is a study unit.
 
 For fixed $l$ the numbers $z_*^{-r}X_r$, as $r$ runs, form a finite set for each fixed study shell pair and fixed integer weights. Indeed use (7) in the globally normalized tensor with the other local factors fixed. The contribution at each generator is a value of the *one* automorphic function with local vector $v_{D_0}$ at a right-translated argument. This is a weight-two definite quaternionic function with trivial central character, invariant by an open compact subgroup at finite level and trivial on the derived real compact group. Its values form a finite set by finiteness of the definite ideal class set at that fixed level. A finite sum with the prescribed weights still ranges over a finite set. The character descent above applies term by term to (1), and $z_*\in K$. This explains why unbounded depth at a single auxiliary prime does not on its own produce infinitely many independent quadratic readings.
