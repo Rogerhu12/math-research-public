@@ -354,3 +354,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.321.** [The designated inert valuation in fixed rational norm products](results/R57-three-hundred-twenty-first-supplement-the-designated-inert-valuation-in-fixed-rational-norm-products.md). Distinct full root valuations and exact second differences isolate either original absolute valuation; a separate rational ratio detects the matching fourth digits.
 
 - **R57.322.** [A signed Eisenstein projection and the two definite quadratic fields](results/R57-three-hundred-twenty-second-supplement-a-signed-eisenstein-projection-and-the-two-definite-quadratic-fields.md). Exact linear statistic relative to the unit reference; central harmonic theta uses all ideal classes and odd ramification is killed by compact averaging.
+
+- **R57.323.** [Two projected Robert units span the inert local unit space on at least one original curve](results/R57-three-hundred-twenty-third-supplement-two-projected-robert-units-span-the-inert-local-unit-space-on-at-least-one-original-curve.md). Strong six exponentials, simultaneous descent of the two reference columns and an exact class-field length formula. This is not whole usual finiteness.

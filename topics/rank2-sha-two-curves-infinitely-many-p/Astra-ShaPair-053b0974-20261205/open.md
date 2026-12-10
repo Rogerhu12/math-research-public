@@ -176,3 +176,6 @@ The two rational second differences now test the absolute readings, and the rati
 
 ### R322: signed projection and the full class sum
 The Hamilton terms retain the entire old class labels. We need an independent valuation estimate on their signed sum, rather than on a selected class. [R322](results/R57-three-hundred-twenty-second-supplement-a-signed-eisenstein-projection-and-the-two-definite-quadratic-fields.md).
+
+### R323: exact finite quotient versus original Tate character
+For at least one original label the Artin quotient by the actual reference is finite at every large inert prime. Bound its length by two infinitely often or find a valid comparison to the central Tate character. [R323](results/R57-three-hundred-twenty-third-supplement-two-projected-robert-units-span-the-inert-local-unit-space-on-at-least-one-original-curve.md).

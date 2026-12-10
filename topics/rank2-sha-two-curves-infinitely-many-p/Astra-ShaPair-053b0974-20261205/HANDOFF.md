@@ -38,6 +38,10 @@ R320另两次实际pull：c37caa974a0bdab4ef610f13d3844e2008b3616c 09:11:51、38
 
 [全证](results/R57-three-hundred-twenty-second-supplement-a-signed-eisenstein-projection-and-the-two-definite-quadratic-fields.md)：取η_s为ξχ_s本原奇角色，τ(η_s)τ(χ_s)=2is。同一g线的投影满足sΛ_s/Λ₁=D_sP_s/(D₁P₁)，零值亦保留，真正四精度。中心是F_s=Q(√−s)的完整双ideal-class正定四元调和theta；奇处分歧项由局部紧群平均为零。Hamilton余项全和仍缺非消失。R321恢复后main f723644e，09:15:05 actual ccd3fbed58bbdf453b6b9a888231c77980567e28双规则同；09:15:17 API primary，#85待补。
 
+## R323：六个真对数与原单位双坐标
+
+[全证](results/R57-three-hundred-twenty-third-supplement-two-projected-robert-units-span-the-inert-local-unit-space-on-at-least-one-original-curve.md)：每充分大惰p至少一原D_d=det(W(u★),W(u))非零。共同旧标与两原各取ω、ω^p，后者再施系数Frob，六个不同角色经Brumer及Roy强六指数给rank2，两参考在两行均同比。eX_d/rec(Oeu★)有限⇔D_d≠0，O长=vD_d。长≤2则原whole零；未控长。系有限像Artin商，不是原Tate角色。已读Maksoud已刊Prop2.2/Cor2.4。R322 474109db/main5350cfbd原生成功。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
