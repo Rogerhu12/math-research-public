@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6f2bd60a73c64421f5324aeb9a65e2ab58ef2e5d。
+最近读过 README 的提交：9884d153ad6e23b651ad26b7bad6953967210c09。
 
 ## 近期已证明
+
+- **R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound**（已证明）：[完整证明](results/R2119-the-deeper-original-cardano-side-at-two-and-its-own-conductor-bound.md)。实际双符号域均为 M 的整 J：按原 Weil 符号定向，四标 halving 和局部互反确定 r_U=0、r_V=2，v₂J≥13 且 v₂U=4、v₂V=v₂J−4；3∤v₂J 时仅深因子的立方支撑就给 p≪η(1+R_V)^{1+η}。D 或 e 退化时两侧还各有单独的三进单位与负符号检验。
 
 - **R2119-a-regulator-lower-bound-at-every-rational-low-angle-of-the-actual-eisenstein-rotation**（已证明）：[完整证明](results/R2119-a-regulator-lower-bound-at-every-rational-low-angle-of-the-actual-eisenstein-rotation.md)。实际 K=M 的五种低阶有理靶 B 各有 log⁺|J|≪ᵣp log(2p(1+h(J))) Reg B。整 J 时 Reg B≫ᵣp/log p。9∣p+1 且某个 zb∼4 时，Y²=X³+p²/4、Y²=X³+p⁴/4 均恰秩一，所有非挠有理点标准高度都 ≫p/log p。
 
@@ -26,10 +28,8 @@
 
 - **R2119-the-equianharmonic-fiber-and-the-actual-positive-cubic-numerator**（已证明）：[完整证明](results/R2119-the-equianharmonic-fiber-and-the-actual-positive-cubic-numerator.md)。公共三次商在 j=0 的全部几何点中，只有 B₀ 映到挠点，且像为零。错位项链的环面矩阵系数估计同时选中两种所需阶数。正号小支撑原 J 的整个 6p 外分子整除 B₀ 首系数与其余非挠 Heegner 值所得固定整数。
 
-- **R2119-both-parity-orbits-and-all-three-cubic-targets-at-every-original-eisenstein-prime**（已证明）：[完整证明](results/R2119-both-parity-orbits-and-all-three-cubic-targets-at-every-original-eisenstein-prime.md)。原 K=M 的任意有理 J，对每个可用 z=J,U,V 独立检验 (k,x)=(1,z),(−1,z/b),(3,zb)。若 e₃(A_x) 偶或 W₂(A_{4^k x})W₃(A_x)(−3/R_x)=+1，即有 p≪η(1+R_x)^{1+η}，无素因子数、整性或实高限制。
-
 ## 当前缺口和工作文件
 
-尝试从低阶指定靶的高度上界消去退化支，拓展到高斯有理扭曲与任意实际 K；继续用三维周期图限制可变 K。
+用约分后分母确定无共同二标的奇 CM 比较的 Weil 乘子；从原 Cartan 图的满射比较同时压缩旋转域和高度范围。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
