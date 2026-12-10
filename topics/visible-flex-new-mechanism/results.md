@@ -136,3 +136,5 @@
 - [真实首末两仿射的两签凸位移窗](results/R940-two-independently-affine-surface-endpoints-have-a-six-dimensional-convex-lower-motion-window-for-each-orthogonal-sign.md)。固定协方差的迹上界与一项六阶块约束处理小奇值，真实初末材料点另用有向四元数矩阵复核。
 
 - [原U球固定g的六自由度连接带](results/R940-an-exact-six-degree-bridge-matches-two-moving-open-end-patches-without-changing-the-installed-U-metric.md)：有法曲率中心线的两类旋量满秩，横向负带方程给统一正宽；可任调多个出口小位姿，接两端整开片。
+
+- [The squared radius on the actual fixed sphere, finite Gauss polynomial and exact convex two-sided focal windows](results/R940-the-squared-radius-of-the-fixed-fifth-sphere-cap-has-an-exact-convex-focal-window-and-a-quadratic-Gauss-equation.md).
