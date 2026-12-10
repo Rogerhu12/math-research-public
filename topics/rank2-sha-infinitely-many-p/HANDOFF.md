@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0524bf0d3877dbbfabdae13b369649e8ae578c27
+最近读过的提交：99cba9143454fcd1a89e12f4559cd26f0b5b6091
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -93,3 +93,7 @@
 ### R1622：A connected Cartan cover testing the rational CM divisors
 
 非分裂Cartan曲线上的连通有限étale覆盖给有理CM除子真实导数类，几何行满射但不来自有理椭圆商。[完整证明](results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md)。
+
+### R1621补证：Six cross reductions of three actual Heegner orbits
+
+三条轨道的六次交叉约化同时恢复任意模数的交替标量理想；达到整个理想的比例有与模数无关的正下界。[完整证明](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。
