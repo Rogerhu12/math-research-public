@@ -6,23 +6,11 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：实重展与全盘
+## A root：全周真推进与同一闭盘
 
-[此前的构造、排除与实输入](https://github.com/Rogerhu12/math-research-public/blob/208e2717f45d5b8d45e9a0d99b65a3740543fff3/topics/visible-flex-new-mechanism/HANDOFF.md)。[两胞整肩](notes/2026-12-10-the-forced-first-two-cells-on-the-entire-carrier-leave-a-focal-defect-away-from-the-arrival-sector.md)独谱.044883，实重展在弧旁深.09258先失焦，须在试步内重展整圈。另一[2.26/.018真口全径盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)独谱.074081、焦1.043276，首个新负段深.216824。
+[原证明、实物及连续输入](https://github.com/Rogerhu12/math-research-public/blob/0f2a62ade66184bb8f19b5dbedd5cedb9c466a2a/topics/visible-flex-new-mechanism/HANDOFF.md)。[整肩联动](notes/2026-12-10-recomputing-the-actual-closed-wave-in-every-surface-step-cures-the-two-cell-focal-loss-on-both-maps.md)独谱.044779，前两胞真全角焦.967516，须实展到首抛物根并消一喷差.037144。[十二口六场检验](notes/2026-12-10-negative-quarter-loops-and-excessive-area-height-in-all-twelve-physically-developed-parabolic-mouths.md)全见局部反绕与面积超支，2.26/.018整绕虽2但负点距.09256。[该口变号全盘](notes/2026-12-10-the-rotation-selected-rim-opens-a-new-saddle-when-all-three-physical-layers-and-the-density-are-released.md)独谱.074081。
 
-[极对偶平移凸包](results/R940-polar-reciprocity-converts-the-complete-translation-of-the-angular-bending-into-a-second-hull-test-at-every-interior-center.md)：每个入口凸包内的P都给第二个全矢量边界检验，补[两镜单位切片](results/R940-the-unit-height-section-of-the-rotation-hull-controls-both-horizontal-spans-and-the-entire-mirror-defect.md)。
-
-[六分量同权凸包](results/R940-the-six-simultaneous-angular-and-translational-coordinates-of-an-infinitesimal-bending-share-one-boundary-convex-combination.md)：极对偶加强为所有螺旋方向；整帽每点的旋转和平移同分解，退化方向由成对投影消去。
-
-[同一镜峰](results/R940-one-and-the-same-boundary-mixture-must-pay-both-sides-of-each-mirror-extremum-including-a-mandatory-turning-cost.md)：同一极值点两侧损失共享竖向旋转为一处的旋转、平移，含入口例外及半径代价。
-
-[双投影绕数](results/R940-the-vertical-rotation-and-translation-loop-on-a-true-mouth-can-have-no-negative-winding-and-must-cover-the-pole-twice.md)：竖向旋转与平移绕数非负，极点值离口时至少二，水平对偶四分口相反。
-
-[十五面积](results/R940-the-fifteen-coupled-boundary-areas-share-one-positive-weight-without-a-second-form-derivative-at-the-parabolic-edge.md)：同一非负权可由真口有向面积测；全物支撑与高度给新双边界。
-
-[每步双胞全角](notes/2026-12-10-recomputing-the-actual-closed-wave-in-every-surface-step-cures-the-two-cell-focal-loss-on-both-maps.md)：22+25步后实展焦.967516、全盘独焦.968515、独谱.044779，两图一喷差仍.037144。
-
-[十二口局部反绕](notes/2026-12-10-negative-quarter-loops-and-excessive-area-height-in-all-twelve-physically-developed-parabolic-mouths.md)：12组角网都见负绕、面积极高超支；2.26/.018整绕2而四分负点距.09256。
+[原盘新负段全强度深.00556已失焦，四比例均未到.216824，改后段六控](notes/2026-12-10-restarting-the-real-developed-frame-with-the-released-radial-density-crosses-focus-long-before-the-next-zero.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
