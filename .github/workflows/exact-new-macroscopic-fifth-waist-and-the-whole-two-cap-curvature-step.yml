@@ -1,4 +1,4 @@
-name: Continue the whole closed fifth sphere on its macroscopic equal-perimeter waist with true focal derivatives
+name: Repair the restored fifth sphere at time 0.15 under its true initial spatial Gram and convex waist
 on:
   push:
     paths:
@@ -9,7 +9,7 @@ permissions:
 jobs:
   respond:
     runs-on: ubuntu-24.04-arm
-    timeout-minutes: 140
+    timeout-minutes: 185
     env:
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
@@ -38,11 +38,14 @@ jobs:
           gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16343934179/zip > finite.zip
           echo "b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2  finite.zip" | sha256sum --check
           python -m zipfile -e finite.zip finite
+          gh api repos/"$GITHUB_REPOSITORY"/actions/artifacts/16350121798/zip > partial.zip
+          echo "4def72676c407c00404be93da35740dd5ab9e09d7593f0e85ed1fd4d51231e0c  partial.zip" | sha256sum --check
+          python -m zipfile -e partial.zip finite
       - run: |
           python topics/visible-flex-new-mechanism/scripts/r940_move_both_entire_caps_on_the_macro_preserving_convex_space_waist_using_actual_principal_curvature_rows.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: whole-spatial-caps-on-the-guaranteed-macro-waist-${{ github.run_id }}
+          name: true-initial-metric-and-cap-geometry-at-015-${{ github.run_id }}
           path: responses/
           retention-days: 30

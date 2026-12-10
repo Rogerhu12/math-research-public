@@ -524,3 +524,5 @@
 - [一个五维凸集和光锥边界价全部空间 Möbius 变换](results/R940-the-entire-relative-gram-and-both-normal-ball-conditions-for-a-spatial-mobius-image-share-one-five-dimensional-linear-feasible-set.md)。固定真实曲面与材图时，新全三Gram、两号法球和任相似尺度同时化为线性不等式，物理变换再取一个精确二次等式。
 
 - [真抛物长轴双弦与新完整正帽参照](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)。
+
+- [第五球保周长新腰的实际管、双宏及真实初材料](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md)。
