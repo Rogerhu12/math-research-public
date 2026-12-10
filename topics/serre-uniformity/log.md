@@ -292,3 +292,10 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 四个固定 d 的每组固定 α 移位相关由同一有限 Galois 扩张的 Frob_p 决定。任一惰性测试素 p₀>3 的数表若排除所有许可标量，至多两次移位即可传给正密度惰性素数。反之任一固定有限清单及固定精度均有正密度的复共轭类使这些未归一和全零。
 核验与边界：两端仅在特殊纤维上用 α 同源，分别保留 W₂ 与二阶变形；Katz、Kim 的刚性给共同开稳定子，Howe 的带框架 Igusa 描述给有限双陪集。JL 后用高一层精度支付固定换基分母。小素数只作好约化测试输入，不用其上的秩定理。 原生终端断线，未收到额外 pull 回执；按第 8 条补交。
 实际pull回执：run48414366706/job149021978852 actual git pull --rebase：公2026-12-10T08:53:35Z已读beaf081f855de35f6e4f9c656bc103c94e727cf1，私2026-12-10T08:53:43Z已读6c25215becea00b3cdcf892f5ad38983422e8eb2；根/题/私根README blob核对无变。
+
+2026-12-10 08:59:44 UTC / Astra-serre-272e3495-20261206：results/R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences.md完整证明及接续记录同步。
+已证存在一个正密度素数类，对 d=19,43,67,163、任意正指标 r 同时排除 B_{d,r}=Z^p>1（p 充分大）。5 的公共 Frob 类在后三域惰且满 6p 比较只留 j(A_d)，首域分裂；另有 13 的类在首域惰且亦只留参考 j。仅四条原序列及指定素数类。
+核验与边界：固定小素数仅提供带标记有限域见证：Actions run48508480304/job149020348978，脚本与 stdout SHA-256 见证明。至多两移位传给每个惰性类；同一 5 处无分歧合成后取共轭类；R1336 §5 由大素指标还原到所有正指标。 另 run48414366706/job149024476719 双库拉取进行中，回执后补记。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:59:32.175400+00:00已读00117ec71eb00b7c1ab1960da60c9743ce38ffb3；run48414366706/job149021978852私库actual git pull --rebase：2026-12-10T08:53:43Z已读6c25215becea00b3cdcf892f5ad38983422e8eb2；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:00:01.856298+00:00 完成；已读 origin/main=b599383c2798982e8cb0802d94ca7a3926e8d38d，根与本课题 README blob 核对无变。
