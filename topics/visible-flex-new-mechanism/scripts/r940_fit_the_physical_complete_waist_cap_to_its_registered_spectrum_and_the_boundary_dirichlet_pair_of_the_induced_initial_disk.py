@@ -7,6 +7,7 @@ from scipy import sparse
 from scipy.linalg import eigh,svd,solve_triangular
 from scipy.sparse.linalg import splu
 from scipy.optimize import linprog
+from r940_freeze_one_quintic_fourier_position_over_the_complete_attained_cap_movie_and_change_its_actual_spatial_control_net import time_row
 from r940_release_the_whole_polar_patch_and_both_spatial_jets_through_the_registered_analytic_cap_movie_in_regular_cartesian_coordinates import (
     read_state,InitialMetric,Physical,TIMES,at,assess,NC,NM,NK,TAU,ETA,M,CENTERS,POLE)
 def dot(a,b):return np.einsum('...i,...i->...',a,b)
@@ -73,11 +74,11 @@ class Quadrature:
             deriv.append(mul*load)
         return ans,deriv
 
-def flux_proposal(P,t,c,measurement,trust):
+def flux_proposal(P,t,c,measurement,trust,focal):
     from r940_release_the_whole_polar_patch_and_both_spatial_jets_through_the_registered_analytic_cap_movie_in_regular_cartesian_coordinates import direction
     ans,D=measurement
     rows=[(D[0],abs(np.log(ans['energy_ratio']))),(2*D[1],2*(ans['stokes']-1))]
-    return direction(P,t,c,trust,extra=(.95,rows))
+    return direction(P,t,c,trust,extra=(.95,rows),focal=focal)
 
 def validate(Q,t,c):
     H=Q.initial;E=Q.solve(t,c)[0];data,grad=Q.measure(t,c,True)
@@ -108,30 +109,63 @@ def main(root,aux,out):
     def bank(n,m,s):
         ys=np.unique(np.r_[0.,.006,.032,.134,.244,.41,.527,.72,.874,.94,.973,.982,.995,.9999996,(np.arange(n)+s)/n])
         return physical(ys,m)
+    from r940_evaluate_arbitrary_true_material_points_and_retain_between_grid_curvature_extrema_of_the_complete_physical_polar_cap import Oracle
+    oracle=Oracle(W,rim,table,phi,ac,rule)
+    retained={};newsites={}
+    def keep(t,xy):
+        a,b=map(float,xy);retained.setdefault(float(t),set()).add((a,b))
+    for q in state['independent']:keep(q['t'],q['focal_site'])
+    def gate(c,rows,refine):
+        order=sorted(rows,key=lambda q:-q['focus'])
+        for q in rows:keep(q['t'],q['focal_site'])
+        for q in order[:refine]:
+            t=q['t'];best=sorted(retained[t],key=lambda xy:abs(xy[0]-q['focal_site'][0]))[:2]
+            seeds=[q['focal_site']]+best
+            for y,v,rr0 in oracle.search(t,at(t,c),seeds,4):keep(t,(y,v))
+        out=[]
+        for t,pts in retained.items():
+            xy=np.array(sorted(pts));r0=oracle.rates(t,xy,at(t,c));i=r0.argmax()
+            out.append([t,*xy[i],r0[i]])
+        return max(q[3] for q in out),out
+    def hard_rows(j,c):
+        rows=[];vals=[]
+        for t,pts in retained.items():
+            i,v=time_row(t,TIMES);w=(1-v if i==j else v if i+1==j else 0.)
+            if w<=0.:continue
+            J,q=oracle.restrictions(t,at(t,c),np.array(sorted(pts)));rows.extend(w*J);vals.extend(q)
+        return np.array(rows),np.array(vals)
     Q=Quadrature(physical,22,53,2);Q.initialize()
     check=validate(Q,1.,c[-1]);print('TWO FULL DISK ENERGY LOADS AT THE ACTUAL TERMINAL WORLD',check,flush=True)
     H=bank(52,177,.543);B=bank(30,97,.421)
     held=np.unique(np.r_[np.linspace(0.,1.,17),TIMES,table['time']]);bt=np.linspace(0.,1.,13)
     sc,g,k,rr=assess(H,held,c,True);v,energies=boundary(Q,bt,c)
+    ids=np.arange(0,len(B.y),max(1,len(B.y)//26));test_t=float(TIMES[4])
+    B.load(test_t);oa,ob=oracle.points(test_t,B.y[ids],B.v[ids])
+    od=float(np.max(abs(oa-B.Z[test_t][ids])/(1+abs(B.Z[test_t][ids]))));bd=float(np.max(abs(ob-B.B[ids])/(1+abs(B.B[ids]))))
+    if od>3e-6 or bd>2e-9:raise ArithmeticError(('arbitrary point six-jet versus the saved canonical world',od,bd))
+    rk,sites=gate(c,rr,10);sc+=4*max(0.,rk-max(.993,k));k=max(rk,k)
     joint=sc+.95*v;g0=g;k0=k
+    print('ALL PRIOR AND NEW GENUINE BETWEEN-GRID FOCAL STATIONS',od,bd,k0,max(sites,key=lambda w:w[-1]),flush=True)
     out.mkdir(exist_ok=True);file=out/'boundary_energy_and_full_metric_steps_of_the_cartesian_polar_macro_cap.json'
-    rec=dict(physical_parent_steps=len(state['steps']),validation=check,initial_geometry=rr,initial_energies=energies,steps=[],
+    rec=dict(physical_parent_steps=len(state['steps']),validation=check,initial_geometry=rr,initial_energies=energies,initial_retained=sites,steps=[],
              m=M,centers=CENTERS.tolist(),time=TIMES.tolist(),coeff=c.tolist(),trials=[])
     def save():file.write_text(json.dumps(rec))
     save();print('FULL WAIST ENERGY SUBSPACE ON THE ACTUALLY CHANGED CAP',joint,sc,g,k,v,energies[-1],flush=True)
     trust=.025
     for it in range(12):
         d=np.zeros_like(c);search=H if it%3==2 else B
-        for j,t in enumerate(TIMES[1:],start=1):d[j]=flux_proposal(search,float(t),c[j],Q.measure(float(t),c[j],True),trust)
+        for j,t in enumerate(TIMES[1:],start=1):d[j]=flux_proposal(search,float(t),c[j],Q.measure(float(t),c[j],True),trust,hard_rows(j,c))
         ls=[]
         for a in (1.,.5,.25,.125,.0625):
             z=c+a*d;s,_,_,_=assess(B,TIMES,z,False);e,_=boundary(Q,TIMES,z);ls.append((s+.95*e,a))
         ok=False
         for _,a in sorted(ls)[:3]:
-            z=c+a*d;s,g1,k1,p=assess(H,held,z,True);v,energy=boundary(Q,bt,z);total=s+.95*v
-            rec['trials'].append([it,a,total,g1,k1,v])
-            if total>=joint-2e-6 or g1>g0+.004 or k1>max(k0,1.)+.001:continue
-            c=z;joint=total;g=g1;k=k1;ok=True;rec['coeff']=c.tolist()
+            z=c+a*d;s,g1,k1,p=assess(H,held,z,True);v,energy=boundary(Q,bt,z)
+            rz,new_sites=gate(z,p,4);rb,_=gate(c,rr,0)
+            old_joint=joint+4*max(0.,rb-max(.993,k));total=s+4*max(0.,rz-max(.993,k1))+.95*v
+            k1=max(k1,rz);rec['trials'].append([it,a,total,g1,k1,v,max(new_sites,key=lambda w:w[-1])])
+            if total>=old_joint-2e-6 or g1>g0+.004 or k1>max(k,rb,1.)+.00005:continue
+            c=z;joint=total;g=g1;k=k1;rr=p;ok=True;rec['coeff']=c.tolist()
             rec['steps'].append(dict(it=it,alpha=a,three_gram=g,focus=k,energy=energy,geometry=p,coeff=c.tolist()))
             save();print('ACCEPTED PHYSICAL BOUNDARY ENERGY AND FULL REGISTERED TENSOR CHANGE',it,a,joint,g,k,v,flush=True);break
         if ok:trust=min(.048,trust*1.2)
@@ -139,6 +173,8 @@ def main(root,aux,out):
         if trust<.0004:break
     del Q,H,B;phi.cache.clear();F=bank(67,211,.403);times=np.unique(np.r_[np.linspace(0.,1.,27),TIMES,table['time']])
     s,g,k,rr=assess(F,times,c,True);del F;phi.cache.clear();FQ=Quadrature(physical,42,101,3);FQ.initialize();v,ee=boundary(FQ,times,c)
-    rec.update(independent_geometry=rr,independent_boundary_energies=ee);save()
+    rf,sites=gate(c,rr,len(rr));s+=4*max(0.,rf-max(.993,k));k=max(rf,k)
+    rec.update(independent_geometry=rr,independent_boundary_energies=ee,final_arbitrary_points=sites,
+               kept_native_focal=[[t,*xy] for t,pts in retained.items() for xy in sorted(pts)]);save()
     print('INDEPENDENT COMPLETE MACRO CAP SPECTRA FOCAL AND BOUNDARY ENERGIES',s,g,k,v,ee[-1],rr[-1],flush=True)
 if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]))

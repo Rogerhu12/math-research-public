@@ -85,7 +85,7 @@ def assess(B,times,c,feet):
     e=max(x['gram'] for x in rr);k=max(x['focus'] for x in rr);o=max((x.get('ordinary',1.) for x in rr));b=min(x.get('opposite',1.) for x in rr)
     return e+4*max(0.,k-.993)+2*max(0.,-min(q['low'] for q in rr))+2*max(0.,o-1.,1-b),e,k,rr
 
-def direction(B,t,c,trust,extra=None):
+def direction(B,t,c,trust,extra=None,focal=None):
     z,n,k,V,e,E=B.field(t,c);T=z[:,1:3];G=T@T.swapaxes(-1,-2);inv=np.linalg.inv(G);h=z[:,3:];s=B.B
     pk=np.max(abs(e-1),axis=1);fc=R*np.max(abs(k),axis=1);ny,na=B.rows
     def perrow(a):return np.arange(ny)*na+a.reshape(ny,na).argmax(axis=1)
@@ -129,6 +129,9 @@ def direction(B,t,c,trust,extra=None):
             return s[k,0,:,None]*src[:,None,:]-o*R*pn[:,:,None]*n[k,None,:]
         J=(dis(i,vec,o1)-dis(j,w,o2))/rr
         rows(-J,d0[good]/rr-2.,1)
+    if focal is not None:
+        fj,fb=focal
+        if len(fb):rows(fj,fb,1)
     A=np.vstack(mats);rhs=np.array(rhs)
     obj=np.r_[np.zeros(3*NC),1.,3.,2.];bounds=[(-trust,trust)]*(3*NC)+[(0,None),(.989,None),(0,None)]
     if extra is not None:
