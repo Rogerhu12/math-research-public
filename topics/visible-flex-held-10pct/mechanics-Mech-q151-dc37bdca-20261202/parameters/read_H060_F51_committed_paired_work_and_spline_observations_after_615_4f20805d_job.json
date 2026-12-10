@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-F51-615-committed-paired-work-and-spline-observations",
+  "script": "read_H060_F51_committed_paired_work_after_a_sixty_minute_stage_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_F51_committed_paired_work_and_spline_observations_after_615_4f20805d.json",
+    "--plan-sha256",
+    "0d7f03985fb696a1a4cc68f788df61e3fa0f8155d82ea102869695949a6f99f5",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

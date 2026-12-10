@@ -1,0 +1,76 @@
+{
+  "schema": "q151-return310-saved-trial-and-independent-proposal-v1",
+  "entry": [
+    "scripts/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.py",
+    "7e61503df107bb0ca35a1c4e1a35eb891900dcf7c3b1419331331912a0418ad6"
+  ],
+  "case": "H080-return310-physical-trial1172-and-measured-pressure-coordinates",
+  "input_observation": [
+    "parameters/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.json",
+    "6e0265601ca06537d47523781d8119c516beb7209ff654489354b56f0e1af313"
+  ],
+  "initial_field": [
+    "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c"
+  ],
+  "sources": {
+    "frame": [
+      "scripts/restore_H080_return310_measured_windows_and_proposal_coordinates_4f20805d.py",
+      "50e1a03c63e529b54d4b51b571ea023daa4473555c117b82da1724a08b3e509c"
+    ],
+    "carry": [
+      "scripts/carry_H080_return310_original_saved_trial_across_the_pressure_coordinate_change_4f20805d.py",
+      "d60c7b3c303cdefeeba297c170514cca3d93dda04acc243c14beb8c337499180"
+    ],
+    "correction": [
+      "scripts/contact_H080_fixed_sync_return310_correct_the_actual_4096_material_residual_4f20805d.py",
+      "235b4abcd9e688f15ed918947957f23cf55fce538522da67af5319407e4750cc"
+    ],
+    "gram": [
+      "scripts/contact_H080_fixed_sync_return310_registered_three_column_gram_after_the_measured_4096_search_4f20805d.py",
+      "11c966f9b37e7aab13749e50cca52866da9d2963a8beccd2466b410c208e190b"
+    ],
+    "common": [
+      "scripts/contact_measured_material_sources_over_positive_shoulder_subdomains_4f20805d.py",
+      "6cc2e81bc3e4a28fa5b027f74afabf45edda4943aa60c63ef7e60ef69f73dfed"
+    ],
+    "search": [
+      "scripts/contact_continue_measured_295_and_return310_material_searches_in_their_held_spaces_4f20805d.py",
+      "ab27f4b180111cee50eedac8d433f72e7fbb514bcb7505b89fbeb3fd784884f4"
+    ],
+    "scalar": [
+      "scripts/contact_H040_soft_free_actual_4096_source_8192_partial_4f20805d.py",
+      "800cce448e0590644166c9ee758ce953cb2e4b9105f409ce02b7cac0e4516a8f"
+    ],
+    "stream": [
+      "scripts/contact_parent_stream_rule_4f20805d.py",
+      "20f6f365554c5360b4ee05ef6de8e1f6ef405e4f075c240bdc77de9bc9c8bd4e"
+    ],
+    "direction": [
+      "scripts/contact_phase_fine_trust_4f20805d.py",
+      "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+    ],
+    "contact": [
+      "scripts/contact_loaded_tangent_4f20805d.py",
+      "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f"
+    ]
+  },
+  "measured_archive": {
+    "archive": {
+      "run_id": 48500080169,
+      "job_id": 148991988513,
+      "source_commit": "01596b34c47a47a72ee40bd909e8397a136569fd",
+      "archive_id": 16382730828,
+      "archive_name": "q151-extension-48500080169-1-inspect-H080-return310-original-pressure36-scale",
+      "archive_bytes": 34140488,
+      "archive_sha256": "a0912e344aab427feb293ac4c157042e6ab6e1051a8639d03a698f6345699a65"
+    },
+    "attempt": 1,
+    "report": [
+      "H080_return310_saved_TOTAL_and_original_pressure36_scale_observations.json",
+      28479,
+      "4440d095820d20e7094852297525f3a2c1bba44f7e4cc70459d00c6db5ecd15e"
+    ]
+  },
+  "scope": "Complete the saved 13th-index trial at its stored physical x/d, starting from the verified 1172/2218 original scalar tiles. The signed old slope fixes its ordinary Armijo check. All later proposals use new reduced coordinates with zero old secants reused and the separately identified 620 pressure blocks. The 3548 and 12+3 original projections are retained; the original 36-coordinate projection is unknown at new points. No original-scale stationarity, source convergence or case acceptance follows from the proposal coordinates."
+}

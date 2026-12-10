@@ -1,0 +1,401 @@
+{
+  "schema": "q151-actual-H080-return310-620-and-H040-return105-623-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "accepted_new_fields": 0,
+  "H080_return310": {
+    "execution": [
+      48500080169,
+      148991988513,
+      "01596b34c47a47a72ee40bd909e8397a136569fd"
+    ],
+    "job": "inspect-H080-return310-original-pressure36-scale",
+    "archive": [
+      16382730828,
+      34140488,
+      "a0912e344aab427feb293ac4c157042e6ab6e1051a8639d03a698f6345699a65"
+    ],
+    "documents": [
+      {
+        "ref": "5a01b52054573063214a52f4e88d5696a808d9c2",
+        "path": "results/runs/48500080169/extension-1-inspect-H080-return310-original-pressure36-scale/output/H080_return310_saved_TOTAL_and_original_pressure36_scale_observations.json",
+        "bytes": 28479,
+        "sha256": "4440d095820d20e7094852297525f3a2c1bba44f7e4cc70459d00c6db5ecd15e",
+        "git_blob": "421f20bc8681d9fb496a270e070b4fc92c753dfd"
+      },
+      {
+        "ref": "5a01b52054573063214a52f4e88d5696a808d9c2",
+        "path": "results/runs/48500080169/extension-1-inspect-H080-return310-original-pressure36-scale/output/original_pressure36_scale_diagnostics.json",
+        "bytes": 5522,
+        "sha256": "7d4f17693417bab76621d00b71c678a4ec68ac1fc81c014c213e7348633f9c78",
+        "git_blob": "13479413454c0ab0f02229bf31f84faaca7de2fb"
+      },
+      {
+        "ref": "5a01b52054573063214a52f4e88d5696a808d9c2",
+        "path": "results/runs/48500080169/extension-1-inspect-H080-return310-original-pressure36-scale/output/unsupported_pressure36/identity.json",
+        "bytes": 4987,
+        "sha256": "9a783e0e6f2dfb15a316f59d89e989a0d2f04e571af43bd2d0744a3756df9eae",
+        "git_blob": "e83d6fd4789189f9529f6ce6e147a666bac6586e"
+      },
+      {
+        "ref": "5a01b52054573063214a52f4e88d5696a808d9c2",
+        "path": "results/runs/48500080169/extension-1-inspect-H080-return310-original-pressure36-scale/run.json",
+        "bytes": 25581,
+        "sha256": "ad71bc5977f459c1cf6b2ad3777de81df8fdf278917f0e9f7f3868b5fdd7f0d6",
+        "git_blob": "6acc3b965656c093058a5106480381d731d19df7"
+      }
+    ],
+    "current": [
+      "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+      "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c"
+    ],
+    "observation": {
+      "C_over_C0": 1.1248054784823276,
+      "amplitude_ratio": 1.3959243384151405,
+      "bending_J": 0.09246685151490762,
+      "constraint_residual": 1.942890293094024e-16,
+      "contact_J": 0.0002924797553374596,
+      "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "drive_torque_Nm": -0.404364555840296,
+      "finger_J": 0,
+      "finger_N": [
+        13.270748130410578,
+        13.265617975622272
+      ],
+      "finger_area_mm2": [
+        3.3071364816920927,
+        3.3150176483324123
+      ],
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "lower_drive_torque_Nm": -0.20544543050064862,
+      "lower_yaw_correlation": 0.9999843707013446,
+      "membrane_J": 0.009940270603385103,
+      "operator_identity": "e19fc69de84694252aade51b21a7fead392a82246216e594695b6c8fd12b102e",
+      "projected_C_mm": 10.097694883891606,
+      "projected_S_mm": 7.421434090584725,
+      "projected_inf": 0.000179553540920252,
+      "projected_l2": 0.0003033080225963433,
+      "proper_pose": true,
+      "quadrature_strain_extrema": {
+        "exterior_max": 0.0075810144355108276,
+        "exterior_min": -0.01468171044949251,
+        "interior_max": 0.019300361792017925,
+        "interior_min": -0.008667066507500588,
+        "middle_max": 0.0026579067626247197,
+        "middle_min": -0.0013750023960953294
+      },
+      "shell_J": 0.10240712211829271,
+      "source_rule": "g5t4096",
+      "total_potential_J": 0.10269960187363017,
+      "upper_drive_torque_Nm": -0.1989191253396474,
+      "upper_pose_min_correlation": 0.9998934278279177,
+      "x_sha256": "368c11f235ae866ab506bab0eaf1838a637d091e9bbd2ee0f09ee61752bd8fb4"
+    },
+    "force_delta_N": [
+      2.3991475472939783e-11,
+      2.445688096486265e-11
+    ],
+    "original": {
+      "base_inf": 0.00006777300751551255,
+      "current_base_difference_inf": 1.4468944271872619e-11,
+      "known_three_inf": 0.000005044819511459474,
+      "known_twelve_inf": 0.00004978826150457756,
+      "pressure_inf": 0.000019791114615300328,
+      "raw": "57805656e958e7265cfdc3187717360d2c3173cf3cdd3abcc0faf2f379733abd",
+      "whole_inf": 0.00006777300751551255
+    },
+    "replayed_base_inf": 0.00006777300802559931,
+    "physical_unit_pressure_inf": 0.000179553540920252,
+    "raw_equal": {
+      "cross": false,
+      "local": false,
+      "small": false,
+      "top": false
+    },
+    "new_M24_natural_actions": 0,
+    "accepted_deformed_field_integrations": 0,
+    "supports_original_normalization": false,
+    "old_36_replayed": null,
+    "stationarity_decision": null,
+    "reason": "A known original component still exceeds 2e-5. The new unit-pressure components do not measure the old 36; no stationarity claim."
+  },
+  "H040_return105": {
+    "execution": [
+      48502768133,
+      149001015098,
+      "cc84bde8e30a629bb4267df50911cce4019f7568"
+    ],
+    "actual": {
+      "ref": "2f89792e841cb4477fc25b0dc8ba6672393dc282",
+      "path": "results/runs/48502768133/extension-1-read-H040-return105-stored-positive-block-model-on-70-steps/output/H040_positive_block_total_secants_held_out_actual_audit.json",
+      "bytes": 34327,
+      "sha256": "9acbe6d6d7b1b496358b3d9d1c12f5880385c75fef7e946d377e0ade7ab173a7",
+      "git_blob": "2d4446d078135cafe4e54446456ee0836778d293"
+    },
+    "models": 12,
+    "all_checks": true,
+    "candidate": {
+      "key": "40/16",
+      "width": 40,
+      "seed": 16,
+      "held_out_completed": 14,
+      "rejected_numerical_models": [],
+      "relative_gradient_change_error": {
+        "min": 6.820986721879938e-8,
+        "median": 0.0000041784913957577295,
+        "max": 0.00001215312860100476
+      },
+      "prediction_better_than_constant": 14,
+      "absolute_work_error_Nmm": {
+        "min": 1.6779344528898468e-15,
+        "median": 9.091864529782457e-14,
+        "max": 1.88445912087008e-13
+      },
+      "candidate_cosine_with_actual_step": {
+        "min": -0.003941409612594716,
+        "median": 0.020322331181691577,
+        "max": 0.4108357222281047
+      },
+      "symmetry_correction_relative": {
+        "min": 3.3787401985962517e-7,
+        "median": 0.0000018234672176859175,
+        "max": 0.000006994728868743317
+      },
+      "candidate_step_outside_observed_fraction": {
+        "min": 0.027522136780444042,
+        "median": 0.14910561535653777,
+        "max": 0.21818796808968127
+      },
+      "terminal_model": {
+        "width": 40,
+        "retained_step_rank": 19,
+        "retained_positive_rank": 19,
+        "rel_cut": 0.000001,
+        "seed": 16,
+        "positive_cut": 1e-9,
+        "positive_floor": 0.0022397353831485967,
+        "compressed_spectrum": [
+          0.12091091748523462,
+          0.3015689102487185,
+          0.6352518502357665,
+          2.680815523469521,
+          3.327798694127243,
+          4.077816570771579,
+          4.610643311657432,
+          5.672914643340523,
+          6.04614657083929,
+          9.176655974112217,
+          9.88527108666358,
+          10.02304556769067,
+          12.158123696279079,
+          38.39032376862101,
+          484.3432199384176,
+          1637.6736014662158,
+          3254.5329711667446,
+          1175081.9979354367,
+          2239735.3831485966
+        ],
+        "skew_relative": 8.305413660268387e-7,
+        "transverse_ratio": 0.01043991294367908,
+        "step_condition": 79420.46847753906,
+        "discarded_nonpositive": 0,
+        "projected_completion_error": 4.416905900568882e-16,
+        "symmetry_correction_relative": 8.305413631752533e-7,
+        "symmetry_correction_max_column": 0.05478368004166326,
+        "fit_error": 8.893945453132013e-7,
+        "steps": "901c89780c6715df75916c0de92a735b3536ad2139fed4bc1d8c53b14524365b",
+        "total_changes": "bc64d928666e5b40b7701dbd701cad17cbcef6e06b235e23d2f1b1667fa9346b"
+      },
+      "terminal_candidate": {
+        "step_unobserved_fraction": 0.17441123503378622,
+        "accepted_weight_l1": 86290.34990910556,
+        "scaled_weight_l1_over_length": 16448.87412804004,
+        "reduced_dimension": 39,
+        "normalized_span_error": 2.0915934890044732e-15,
+        "orthogonality": 3.8670850734296576e-15,
+        "reduced_min": 0.10767801498237545,
+        "reduced_max": 2239735.388419437,
+        "full_min": 0.10767801498237545,
+        "full_max": 2239735.388419437,
+        "radius": 0.000004581793541831194,
+        "norm": 0.000004581793541831193,
+        "relative_stationarity_of_quadratic": 1.954182509861891e-12,
+        "shift": 25.704091374456933,
+        "complementarity": 4.354442454680019e-20,
+        "slope_Nmm": -6.70957755441966e-10,
+        "curvature_Nmm": 1.313560819693227e-10,
+        "predicted_decrease_Nmm": 6.052797144573047e-10,
+        "predicted_gradient_inf": 0.00005495697774479744,
+        "predicted_gradient_l2": 0.00011777083985695748,
+        "step": "8495e3d1c7b72a0e83f1fa2193d9995a9d7e7664193d73c26a9bb14798a8cbed"
+      },
+      "other_models": {
+        "count": 11,
+        "positive_predicted_decrease": 11,
+        "predicted_gradient_inf": {
+          "min": 0.000056217654560572215,
+          "median": 0.00006522830333717904,
+          "max": 0.00006945128084372293
+        },
+        "predicted_gain_Nmm": {
+          "min": 6.091112353380595e-10,
+          "median": 6.334450367725182e-10,
+          "max": 6.611274950687007e-10
+        }
+      }
+    },
+    "interpretation": "Lowest largest cross-model endpoint infinity norm among the 12 candidates. Prediction on a stored field only. 17.44% of step outside selected modes; large displacement reconstruction coefficients. No trial taken. Retain i70 and later physical work, apply only to genuinely new directions."
+  },
+  "H060_fixed_free80": {
+    "execution": [
+      48492795085,
+      148967635380,
+      "67a88207cab41c016092e01ce9c245ebffc87add"
+    ],
+    "archive": {
+      "run_id": 48492795085,
+      "job_id": 148967635380,
+      "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add",
+      "archive_id": 16382495691,
+      "archive_name": "q151-extension-48492795085-1-H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
+      "archive_bytes": 465279189,
+      "archive_sha256": "5ed53b45c46c5f3d572d4f151f6402300775b0dc082471804c03b534e434ce91"
+    },
+    "solver_step": "success",
+    "preliminary_documents": [
+      {
+        "path": "results/runs/48492795085/extension-1-H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages/output/H060_F51_committed_material_stage.json",
+        "bytes": 3405,
+        "sha256": "e9c5edf7f3801db82dc0d0e70096423ff0c689a3ac449bc83566f350580568c8",
+        "git_blob": "f262503a0a7f7427154e8920eb57d47aa6f8e1c5",
+        "ref": "981cb5549339752772f63dc13244a37454f6ec44"
+      },
+      {
+        "path": "results/runs/48492795085/extension-1-H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages/output/H060_F51_original_paired_material_timing.json",
+        "bytes": 54787,
+        "sha256": "10700240dcc2f44ad399ad0b6ac8f2816dc5844b3b29d9ad86bce3297191ba4e",
+        "git_blob": "3e711fd9d99f6831e26cbc26ac905e23f29433e0",
+        "ref": "981cb5549339752772f63dc13244a37454f6ec44"
+      }
+    ],
+    "scope": "Only stage cursor and resource timings pending full archive audit. No stationary F51 point inferred.",
+    "paired_cursor_before": 23,
+    "paired_cursor_after": 151,
+    "total": 4436,
+    "physical_updates_this_stage": 0,
+    "first_group_not_complete": true,
+    "goal": "Verify full ZIP and inherit the actual preceding work including the 151 committed tiles."
+  },
+  "scheduled": {
+    "master": {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1328,
+      "sha256": "4e50da57535e59e2107787e298a75ad1850fd2871ddec4fecf4251083c2f7ed9",
+      "git_blob": "ce994b72ddfa68c8cc5d1926186bac687dc461df"
+    },
+    "H060_readback": [
+      {
+        "path": "parameters/read_H060_F51_committed_paired_work_and_spline_observations_after_615_4f20805d.json",
+        "bytes": 1488,
+        "sha256": "0d7f03985fb696a1a4cc68f788df61e3fa0f8155d82ea102869695949a6f99f5",
+        "git_blob": "d614eed51472f355f4c7d5739a2f6541c5878046"
+      },
+      {
+        "path": "parameters/read_H060_F51_committed_paired_work_and_spline_observations_after_615_4f20805d_job.json",
+        "bytes": 460,
+        "sha256": "fad4c0c5a323e12c7fef355648edd03da038885963769b9ef7cd27e947c52ed2",
+        "git_blob": "00ea8219a91f9e3a758df9ace94c00ea5c096f23"
+      }
+    ],
+    "H080_return310": [
+      {
+        "path": "scripts/carry_H080_return310_original_saved_trial_across_the_pressure_coordinate_change_4f20805d.py",
+        "bytes": 16557,
+        "sha256": "d60c7b3c303cdefeeba297c170514cca3d93dda04acc243c14beb8c337499180",
+        "git_blob": "b4bfd22c0dbd3ccf2267b9c6e2e16b51145eb23a"
+      },
+      {
+        "path": "scripts/restore_H080_return310_measured_windows_and_proposal_coordinates_4f20805d.py",
+        "bytes": 18899,
+        "sha256": "50e1a03c63e529b54d4b51b571ea023daa4473555c117b82da1724a08b3e509c",
+        "git_blob": "0e3095f62ea9d2d85e72b08076455a621543fd96"
+      },
+      {
+        "path": "scripts/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.py",
+        "bytes": 23552,
+        "sha256": "7e61503df107bb0ca35a1c4e1a35eb891900dcf7c3b1419331331912a0418ad6",
+        "git_blob": "59476514f3fb68a85c1bcadab50174d414687393"
+      },
+      {
+        "path": "parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.json",
+        "bytes": 3931,
+        "sha256": "e37c980b3ea589944dc31b4c2c42580aefd0f35f8288d328f7a270a669efdac9",
+        "git_blob": "40db182c7de33fb321f06e4e668f941834f1fd61"
+      },
+      {
+        "path": "parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d_job.json",
+        "bytes": 643,
+        "sha256": "e2296e60e55970749e5b32a2f7f8588a6806ee50136475877e9c56591fd32ca8",
+        "git_blob": "07d5f41a10028b3956decd770daca5f05feb8bdd"
+      }
+    ],
+    "return310_rules": [
+      "Read all 75 original M24 entries and the four unsupported pressure blocks from the measured 620 archive. Do not rebuild the M24 natural actions.",
+      "Read the two stored physical trial arrays from 588. Copy the 1172/2218 checkpoint, checking identity except the recorded W/operator projection registration. Compare all unprojected sums bitwise. Finish that trial before generating another proposed point.",
+      "For this trial use its stored ordinary Armijo slope and 13-step potential. The projection change does not remap a saved physical trial. Record the actual decision, not an assumed fourteenth step.",
+      "After the pending decision start new coordinates with zero inherited secants, using the new pressure blocks and the original three-column measured Gram only as search information. The 3563 retained projections are separate from the new 36. Do not issue a scientific stationarity or case-wide decision."
+    ],
+    "shared_limits": {
+      "h_mm": [
+        0.6,
+        0.8
+      ],
+      "E_MPa": 1300,
+      "nu": 0.38,
+      "physical_stationarity": 0.00002,
+      "adjacent_relative": 0.02
+    }
+  },
+  "H060_pose_diagnostic": {
+    "reproduction": [
+      "scripts/check_H060_original_pose_harmonic_blocks_and_nested_normalizations_4f20805d.py",
+      "3bed2906ab9371941a96b41d67eb74c54612caa09130d9140d7fecea5f644c96"
+    ],
+    "calculation": "Direct sums, log n! by sum log j; Python reproduction uses lgamma. The original m=21..28 positive polar-row bound is checked against run 48486598256.",
+    "cap_angle_upper": 0.21169035628397856,
+    "original_21_28": 0.0000034055924388885544,
+    "checked_sum": 0.0000034055924388885345,
+    "groups": [
+      {
+        "path": "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/output/ritz_summary.json",
+        "new_metric_min": 898.4329364987707,
+        "inverse_sqrt_min": 0.03336239097929159,
+        "old_columns_retained_exact": true,
+        "fine_W": "1f7ae7ba52bc0cae0ed4722c4b037b823b2db981b5a1a9a9573eee50148a760e",
+        "old_W": "c21409dc70bbd0f6f0169c94d6aadf8eeec0c901c8950db19902d78a91ea520a",
+        "translation_row_norm_estimate": null
+      },
+      {
+        "path": "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+        "new_metric_min": 1904.780896939685,
+        "inverse_sqrt_min": 0.0229127642446998,
+        "old_columns_retained_exact": true,
+        "fine_W": "b9149fccaf3d824cec15f1d924855d7944f572367ce70e76adcd3ec014da1cac",
+        "old_W": "1f7ae7ba52bc0cae0ed4722c4b037b823b2db981b5a1a9a9573eee50148a760e",
+        "translation_row_norm_estimate": 0.0000034054406573133535
+      },
+      {
+        "path": "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+        "new_metric_min": 3041.895353859309,
+        "inverse_sqrt_min": 0.01813125497161044,
+        "old_columns_retained_exact": true,
+        "fine_W": "d90a3a57986e8e3f41cb9fb598c3fcbc465db3bacb07a302bb701ac30f41d42b",
+        "old_W": "b9149fccaf3d824cec15f1d924855d7944f572367ce70e76adcd3ec014da1cac",
+        "translation_row_norm_estimate": 3.21525944823778e-8
+      }
+    ],
+    "limits": "For M24 to M28 the added rows of the newly normalized columns are V diag(1/sqrt(lambda)). This only controls that subblock. Retained-coordinate lifts and unknown old metric errors are not bounded by these scalars. The translation row envelopes are not force components. No conclusion on stationarity or original 4113-column support."
+  }
+}

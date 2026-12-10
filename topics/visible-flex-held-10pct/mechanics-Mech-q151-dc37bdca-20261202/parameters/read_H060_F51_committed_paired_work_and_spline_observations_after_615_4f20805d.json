@@ -1,0 +1,35 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_F51_committed_paired_work_after_a_sixty_minute_stage_4f20805d.py",
+    "55ac4a3139a7c67388a8034a56520ce030c93a498dffd9352e7639312585eb28"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d.py",
+    "14b42aac4e0e3590475823864b7195632b3ecb9f28648811eff0eb25ab686077"
+  ],
+  "physical_plan": [
+    "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
+    "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76"
+  ],
+  "physical_job": [
+    "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d_job.json",
+    "5f5b3ab8df030f24b6cee27d7b9af25a159f2a27b6439431f62d3f95543ac3a5"
+  ],
+  "reader_case": "read-H060-F51-615-committed-paired-work-and-spline-observations",
+  "expected_execution": [
+    48492795085,
+    148967635380,
+    "67a88207cab41c016092e01ce9c245ebffc87add"
+  ],
+  "archive": {
+    "run_id": 48492795085,
+    "job_id": 148967635380,
+    "source_commit": "67a88207cab41c016092e01ce9c245ebffc87add",
+    "archive_id": 16382495691,
+    "archive_name": "q151-extension-48492795085-1-H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
+    "archive_bytes": 465279189,
+    "archive_sha256": "5ed53b45c46c5f3d572d4f151f6402300775b0dc082471804c03b534e434ce91"
+  },
+  "solver_step": "success"
+}

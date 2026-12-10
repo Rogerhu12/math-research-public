@@ -1,15 +1,37 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 623,
+  "batch": 624,
   "jobs": [
     {
-      "name": "read-H040-return105-stored-positive-block-model-on-70-steps",
-      "script": "inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.py",
+      "name": "H080-return310-physical-trial1172-and-measured-pressure-coordinates",
+      "script": "contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/inspect_H040_return105_block_candidates_across_stored_total_gradients_4f20805d.json",
+        "{task}/parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.json",
         "--plan-sha256",
-        "39f21990487f53881bee3cf21075dce3dcf019c30615343bdfcb865a5937422e",
+        "e37c980b3ea589944dc31b4c2c42580aefd0f35f8288d328f7a270a669efdac9",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
+      ]
+    },
+    {
+      "name": "read-H060-F51-615-committed-paired-work-and-spline-observations",
+      "script": "read_H060_F51_committed_paired_work_after_a_sixty_minute_stage_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H060_F51_committed_paired_work_and_spline_observations_after_615_4f20805d.json",
+        "--plan-sha256",
+        "0d7f03985fb696a1a4cc68f788df61e3fa0f8155d82ea102869695949a6f99f5",
         "--out",
         "{out}",
         "--grid-dir",
