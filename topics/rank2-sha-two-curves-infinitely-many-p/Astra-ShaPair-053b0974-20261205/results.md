@@ -83,3 +83,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.410.** [Separation on progressions carrying all matched primes](results/R57-four-hundred-tenth-supplement-all-matched-prime-powers-and-large-quotients-on-thin-progressions.md). Even the product with the true orders is exceeded by an unbounded factor on many indices.
 
 - **R57.411.** [One old elliptic pole and the full signed moment constraints](results/R57-four-hundred-eleventh-supplement-one-elliptic-pole-and-simultaneous-fourth-power-moments.md). One pole multiplier detects exactly the split list and yields full integral fourth-power measures, including nonunits, under the original vanishing assumption.
+
+- **R57.412.** [One Gaussian fixed divisor and both original ground derivatives](results/R57-four-hundred-twelfth-supplement-one-gaussian-fixed-divisor-and-both-true-ground-derivatives.md). A Gaussian fixed divisor captures both types and nonzero rational extrapolations amplify their joint primary obstruction.

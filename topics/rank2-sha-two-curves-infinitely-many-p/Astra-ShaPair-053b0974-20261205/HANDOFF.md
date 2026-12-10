@@ -64,6 +64,10 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 [全证](results/R57-four-hundred-eleventh-supplement-one-elliptic-pole-and-simultaneous-fourth-power-moments.md)：固定 $-y/x$ 的正规 Laurent 导数恰提取全体匹配分裂素数。若 G1 失败，两行乘其平方后同时是所有大分裂处的四次幂整测度矩（含全部欧拉修正）。原整数根非零 Hankel 主行列式的主项恰为 $2H^2\log H$。
 
+## R412：高斯格固定除子及两类原导数共同外推
+
+[全证](results/R57-four-hundred-twelfth-supplement-one-gaussian-fixed-divisor-and-both-true-ground-derivatives.md)：一个整值多项式格的固定除子 $D_{4t}$ 同时选出两类素数。固定高斯相位消去两类的符号，连续 k 项有理外推均非零；若 G1 失败两分子同时被 $D_{4t}$ 的大素部的线性于 k 次幂整除。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -72,6 +76,6 @@ R389–392：原始标记的共同整系数、两原有理平方根及整个二�
 
 终端中断后暂用小文本同步，issue 写入限流中。
 
-下一步：用固定高斯格的整值多项式基理想同时处理惰性与分裂素数。
+下一步：在另一个固定权重 (2,3) 张量上传递原严格群并证明对应复中心非零。
 
-最近读点：de12d131d1ccab7354eff3c3f3a0aeed9e404b8a
+最近读点：aa324ad398acb4ebb98c873ddef444821c4b6a80
