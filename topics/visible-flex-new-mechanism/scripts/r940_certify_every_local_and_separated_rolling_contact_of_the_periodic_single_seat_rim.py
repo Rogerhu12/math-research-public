@@ -47,7 +47,10 @@ def main():
         for j in range(cfg['subdivisions']):pieces=[y for a in pieces for y in split(a)]
         for a in pieces:
             ww=h/len(pieces);boxes.append(fields(local(a,ww,3),r));mid.append(fields(midjet(a,ww),r)[:2])
-    Y,N,Yt,Nt=np.moveaxis(np.array(boxes),1,0);ym,nm=np.moveaxis(np.array(mid),1,0);n=len(Y);cell=float(src['period'])/n
+    certify(boxes,mid,float(src['period']),cfg,out)
+
+def certify(boxes,mid,period,cfg,out):
+    Y,N,Yt,Nt=np.moveaxis(np.array(boxes),1,0);ym,nm=np.moveaxis(np.array(mid),1,0);n=len(Y);cell=period/n
     assert np.isfinite(Y).all() and np.isfinite(Nt).all() and n&(n-1)==0
     # f=(Y_s-Y_t)·N_s. The identities Y'·N=0 give
     # f_s=(Y_s-Y_t)·N'_s and f_t=Y'_t·(N_t-N_s).

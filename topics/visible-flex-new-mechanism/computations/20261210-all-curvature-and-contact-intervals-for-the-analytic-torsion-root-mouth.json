@@ -1,0 +1,18 @@
+{
+  "member": "one-seat-analytic-mouth-and-one-physical-torsion-border.npz",
+  "sha": "e57dfff39472c78fb14033c83c7830516831ab3d02dc721ea6749eabaf2f2531",
+  "nodes": 32768,
+  "radius": 0.298,
+  "negative_strength": 0.68,
+  "donor": [
+    0.2239518369666159,
+    0.04,
+    0.04,
+    0.055
+  ],
+  "shift": 0.004,
+  "q": -0.025,
+  "tau": 0.000004,
+  "delta": 0.00001,
+  "cusp": 1e-12
+}
