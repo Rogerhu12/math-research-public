@@ -67,7 +67,7 @@ $$
       =\sum_{A\in\mathcal A_n}\sum_{t\in(\mathbf Z/m)^\times}
        \big((P^+_{A,t})^*-(P^-_{A,t})^*\big)z^{s,s}_{m,N}.           \tag{3}
 $$
-Indeed the two products in (2) pair bilinearly with the product defining $u_n$. This also proves (3) on the integer base with $6Ns$ inverted, where the universal units and CM sections extend. The restriction from $L_n$ has prime-to-$p$ degree 648. The extra primes $7,13$ used for this integral model preserve detection of (1): the possible new kernel at $w$ is a quotient of $H^0(k_w,\bar T_n(-1))=H^0(k_w,W_n)$. This vanishes since $\#E(\mathbf F_7)=12$ and $\#E(\mathbf F_{13})=21$, prime to the study primes here. [Kato, §§1–2, especially the definition in §2.2](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=11).
+Indeed the two products in (2) pair bilinearly with the product defining $u_n$. This also proves (3) on the integer base with $6Ns$ inverted, where the universal units and CM sections extend. To use (3) for (1), first corestrict over $M_n/L_n$ in the enlarged $S$-integer group and divide by $[M_n:L_n]=648$, a $p$-unit. Tensor by $w_n$ and corestrict from $L_n$ to $K$. It is over $K$, with the resulting coefficient $\bar T_n$, that adding $7,13$ preserves detection of (1). The kernel on enlargement is a quotient of the sum of $H^0(k_w,\bar T_n(-1))=H^0(k_w,W_n)$ over these places of $K$. These groups vanish since $\#E(\mathbf F_7)=12$ and $\#E(\mathbf F_{13})=21$, prime to the study primes here. This descent does not require injectivity on the Picard contribution over $M_n$. [Kato, §§1–2, especially the definition in §2.2](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=11).
 
 ## The degree-one pairing and the fixed old level
 
