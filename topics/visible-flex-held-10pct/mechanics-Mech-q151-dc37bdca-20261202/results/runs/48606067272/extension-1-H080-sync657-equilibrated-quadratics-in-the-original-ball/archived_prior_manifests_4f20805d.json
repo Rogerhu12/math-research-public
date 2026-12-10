@@ -1,0 +1,8 @@
+{
+  "source_commit": "66e0daf7ab353c22ff65884c11430320c5e8aed0",
+  "retained_current_manifest": "results/runs/48606067272/extension-1-H080-sync657-equilibrated-quadratics-in-the-original-ball/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 5762,
+  "tracked_directory_before_bytes": 198950280,
+  "registry_sha256": "4bb22126fd9badb32a00c8c89af3cc6245c23afd049b061b451c24160ae0de01"
+}
