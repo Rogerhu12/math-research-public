@@ -18,3 +18,27 @@ The independent check used 443 times and 9,722 material sites. Each of the five 
 All five terminal estimates exceed $.30153067D_0$ and $.57164633D_0$ for the two rigid-motion signs and $.16943752$ for the unmarked motion. The measured maximum marked-period discrepancy is $.08964035$ for each. The maximum logarithmic area discrepancy rises from $.01099786$ to $.04591378$ for profile 4. Profile 4 supplies a changed world for localized focal repair while preserving a measured fixed-tensor improvement. Full-time thickness and a common metric to the requested tolerance remain open.
 
 The saved integer control profiles and their phase knots are in the artifact of run 48596280413, at commit b1dddf615a061830488792ed8da254d5597ebe2d. Artifact 16432570922 has SHA-256 `27390b50ccce46cbc4efa0e61f4f8a350cd875109ef03a6f6835962a76b8a82b`. The predecessor is run 48587317996. The coefficient file distinguishes the retained profile, indexed zero, from the five changed trials.
+
+### Physical scale windows on the fourth and fifth changed parallel profiles
+
+For fixed material tensor eigenvalues $m_t\le M_t$ relative to the target, a further spatial similarity $\sigma_t$ gives the two ordinary sides $1-\sigma_t^2m_t$ and $\sigma_t^2M_t-1$. Every focal ratio and every individual ordinary or opposite ordered-foot ratio is divided by $\sigma_t$. On the previously measured points the original fourth profile admits a uniform additional scale between $1.0097468970$ and $1.0102527769$ for which the interior focal checks and the earlier fixed-tensor budget are compatible. At the lower edge the upper error is $.37579258$, below the incumbent $.37717146$. For the fifth profile the analogous endpoints are $1.0105226958$ and $1.0108824295$ and the price is $.37619147$. These numerical windows concern the returned finite measurements; the endpoint-fixed continuous movie and its independent ordinary and opposite feet are checked on the new curve.
+
+On any one finite spatial slice write $d=F_j-F_i$ and $r=D_0/10$. Its two ordinary ordered-foot ratios have maximum $2r\max(|d\cdot n_i|,|d\cdot n_j|)/|d|^2$. The opposite-normal ratio equals
+$$
+ r\frac{|d\cdot(n_i+n_j)|+\sqrt{(d\cdot(n_i+n_j))^2+|d|^2|n_i-n_j|^2}}{|d|^2}.
+$$
+Both formulas apply to each true pair. For a current upper value $v\ge0$, the opposite ratio exceeds $v$ precisely when $2vr|d\cdot(n_i+n_j)|+r^2|n_i-n_j|^2>v^2|d|^2$. The machine evaluates every unordered pair of each finite physical slice. The frozen tensor is also compared on independent registered sites. The balancing scale for the matrix extremes alone is $\sqrt{2/(m_t+M_t)}$; the two signed chord and focal inequalities may raise it. Changing only this final scale preserves the marked two-dimensional harmonic energies of its own parallel profile.
+
+
+### Simultaneous parallel and scale controls on the full material tensor
+
+Use $Y_t=s_t F_t+y_t n_t$ and fix the sign convention $dn=-S\,dF$. In a principal frame define $l_i=s_t-y_t\kappa_i$ and work on the branch $l_i>0$. If $C$ is the nonsingular matrix of the old two material tangent vectors in this orthonormal frame, whitened by the fixed comparison tensor, then
+$$
+ G_{\rm rel}=C\,\operatorname{diag}(l_i^2)C^T,\qquad
+ G_{\rm rel}^{-1}=C^{-T}\operatorname{diag}(l_i^{-2})C^{-1}.
+$$
+Each expression is a sum of fixed positive semidefinite rank-one matrices times convex scalar functions of $(s_t,y_t)$. For fixed $0\le\epsilon<1$, the *exact* two-sided registered tensor window is therefore convex: its two matrix upper bounds are $(1+\epsilon)I$ and $(1-\epsilon)^{-1}I$. Jointly affine dependence of $s_t,y_t$ on any shared time coefficients preserves this statement at every time. The focal window is the linear inequality $l_i\ge r|\kappa_i|$ on each principal curvature. If the original complete positive and negative normal reaches $R_\pm(t)$ have been proved, the two tube windows are $s_t R_+(t)-y_t\ge r$ and $s_t R_-(t)+y_t\ge r$ throughout the regular parallel branch.
+
+Equivalently, the largest new relative singular value is convex and the smallest is concave in $(s,y)$. For the latter write it as the infimum over unit $v$ of $(\sum a_i(v)/l_i^2)^{-1/2}$ with $a_i(v)=((C^{-1}v)_i)^2$. Twice differentiating each scalar function along a line gives the sign of $(\sum a_i l_i^{-3}\dot l_i)^2-(\sum a_i l_i^{-2})(\sum a_i l_i^{-4}\dot l_i^2)$, which is nonpositive. Hence tangent planes supply lower support for each violated upper constraint and upper support for each violated lower constraint at a fixed tolerance. A decreasing sequence of feasible tolerances prices the ordinary relative Gram peak.
+
+When only sampled signed chords are available their radii cannot replace $R_\pm(t)$ in a proof. For a finite pair let $d=F(q)-F(p)$, $e=n_q-n_p$ and $z=sd+ye$. Around a current field one can impose the sufficient linear condition $v\!\cdot(z\pm r n_p)\ge r$ with $v$ the unit vector of that center-to-point chord in the current field. Opposite centers use $w\!\cdot(z\pm r(n_q+n_p))\ge2r$ with the corresponding current direction $w$. They are exact at an active current contact. New fields still require a complete search for missed feet and fresh endpoint motion bounds.
