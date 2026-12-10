@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9c43b6313643e65b3d90e11af1f3801135c79698
+最近读过的提交：cd924561de7d20ee2fba4b38a16890291359034a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -48,3 +48,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1596补证：Complex tame values in every small angular coset
 
 有界对数阶子群每个相容陪集均有至少常数倍√p/g个复非零原值。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
+
+### R1596补证：Finite-field support on the first ordinary ray
+
+真实首层的剩余域矩阵在小谱假设下给出曲面交点矛盾。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
