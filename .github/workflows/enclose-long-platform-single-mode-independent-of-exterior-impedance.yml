@@ -1,8 +1,8 @@
-name: Enclose the complete common turning of both exact convex support pairs
+name: Price actual full supported caps with both curvature-compatible beta mirror arcs
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-exact-zero-rim-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json
+      - topics/visible-flex-new-mechanism/computations/20261210-whole-beta-supports-with-both-actual-curvature-compatible-meridians.json
 permissions:
   contents: read
   actions: read
@@ -14,43 +14,26 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_register_the_actual_equal_length_convex_caps_by_one_monotone_oblique_support_projection_per_normal_meridian.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_common_turning_of_both_frozen_supported_beta_meridians_from_their_actual_support_values.py
-            /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_complete_harmonic_metric_and_twelve_boundary_energies_of_the_real_rolling_cap_in_all_physical_support_directions.py
-            /topics/visible-flex-new-mechanism/scripts/r940_price_all_spatial_meridians_and_the_harmonic_disk_on_the_real_equal_axis_length_convex_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths.py
-            /topics/visible-flex-new-mechanism/scripts/r940_register_and_price_the_whole_elliptic_belt_and_rolling_cap_by_one_global_spatial_ray_map.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_both_actual_turning_meridians_and_their_joint_polar_curvature_on_one_angular_support_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_full_convex_meridian_lengths_by_global_support_controls_on_the_new_reflected_elliptic_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-exact-zero-rim-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json
+            /topics/visible-flex-new-mechanism/computations/20261210-whole-beta-supports-with-both-actual-curvature-compatible-meridians.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48499179073
-          name: completely-forward-supported-and-reverse-exchanged-beta-meridians
+          run-id: 48510424151
+          name: complete-smooth-positive-axial-metrics-on-the-new-physical-beta-cap-meridians
           path: input
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48499746688
-          name: complete-boundary-only-beta-caps-with-equal-physical-meridians
-          path: input/controls
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48503945400
-          name: actual-mean-value-and-harmonic-coordinate-physical-cap-changes
-          path: input/registered
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy python-flint
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_common_turning_of_both_frozen_supported_beta_meridians_from_their_actual_support_values.py topics/visible-flex-new-mechanism/computations/20261210-exact-zero-rim-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json input report
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_install_both_actual_turning_meridians_and_their_joint_polar_curvature_on_one_angular_support_cap.py topics/visible-flex-new-mechanism/computations/20261210-whole-beta-supports-with-both-actual-curvature-compatible-meridians.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: directed-common-turning-of-actual-beta-meridian-supports
+          name: complete-one-support-beta-caps-with-the-new-shared-axial-curvature
           path: report/
