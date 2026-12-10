@@ -147,11 +147,40 @@ def covector_witness(f,g):
     xi=np.divide(v,den,out=np.zeros_like(v),where=den>1e-17)
     return 2*xi/(np.hypot(2.,xi)+xi)
 
+def local_two_slope_floor(T0,T1,limits):
+    """Exact closed two-slope Loewner test on nonparallel height covectors, evaluated numerically."""
+    w0=T0[:,:,2];w1=T1[:,:,2]
+    a=np.stack((-w0[:,1],w0[:,0]),axis=1);b=np.stack((-w1[:,1],w1[:,0]),axis=1)
+    m=np.linalg.norm(a,axis=1);n=np.linalg.norm(b,axis=1);a/=np.maximum(m[:,None],1e-280);b/=np.maximum(n[:,None],1e-280)
+    regular=(m>0.)&(n>0.)&(abs(a[:,0]*b[:,1]-a[:,1]*b[:,0])>2e-6)
+    apply=lambda v,T:np.einsum('ni,nij->nj',v,T)
+    a0=apply(a,T0);b0=apply(b,T0);a1=apply(a,T1);b1=apply(b,T1)
+    dot=lambda x,y:np.einsum('ni,ni->n',x,y)
+    A=dot(a0[:,:2],a0[:,:2]);E=dot(b1[:,:2],b1[:,:2]);C=dot(a0[:,:2],b0[:,:2]);D=dot(a1[:,:2],b1[:,:2])
+    xl=dot(a1[:,:2],a1[:,:2])+limits[0]*a1[:,2]**2;xu=xl+(limits[1]-limits[0])*a1[:,2]**2
+    yl=dot(b0[:,:2],b0[:,:2])+limits[0]*b0[:,2]**2;yu=yl+(limits[1]-limits[0])*b0[:,2]**2
+    def ratio(p,d):
+        # Zero off-diagonal requires only nonnegative diagonal pivots.
+        v=np.divide(p*p,d,out=np.full_like(d,np.inf),where=d>0.);return np.where(p==0.,0.,v)
+    def feasible(e):
+        low=1.-e;up=1.+e;minus=D-low*C;plus=D-up*C
+        dl=xu-low*A;du=up*A-xl
+        lo=np.maximum(yl,(E+ratio(plus,du))/up);hi=np.minimum(yu,(E-ratio(minus,dl))/low)
+        pa=abs(minus)*np.sqrt(low);pb=abs(plus)*np.sqrt(up);den=up*pa+low*pb
+        y=np.divide(E*(pa+pb),den,out=E.copy(),where=den>0.)
+        y=np.maximum(lo,np.minimum(hi,y))
+        return (dl>=0.)&(du>=0.)&(lo<=hi)&(ratio(minus,E-low*y)+ratio(plus,up*y-E)<=2.*e*A)
+    lo=np.zeros(len(A));hi=np.full(len(A),1.-1e-12)
+    with np.errstate(invalid='ignore',divide='ignore',over='ignore'):
+        for k in range(32):
+            e=(lo+hi)/2;ok=feasible(e);lo=np.where(ok,lo,e);hi=np.where(ok,e,hi)
+    return np.where(regular,lo,0.),regular
+
 def direction(body,profile,c,route,data,kept,eps,trust,limits):
     from scipy.optimize import linprog
     from scipy import sparse
     V=PhysicalHeight(body,profile,c);P=route.graph(V,data);p=profile.n;nt=len(TIMES);nv=p*nt
-    rows=[];bounds=[];witness=[]
+    rows=[];bounds=[];witness=[];local=[]
     def append(A,b):
         rows.append(sparse.csr_matrix(A));bounds.extend(np.broadcast_to(b,(len(A),)).tolist())
     def spread(A,t,Q):
@@ -165,6 +194,7 @@ def direction(body,profile,c,route,data,kept,eps,trust,limits):
         t=float(t);extra=np.array(sorted(kept.get(t,[]))).reshape(-1,2);xy=np.vstack((M,extra[extra[:,0]<1.]))
         q,T,Z0=V.jets(t,xy[:,0],xy[:,1]);F=q.z[:,1:3];Z=q.z[:,0,2];B,D=profile.basis(Z);B0,_=profile.basis(Z0)
         floor=covector_witness(T,F);j=np.argmax(floor);witness.append([float(floor[j]),t,xy[j].tolist()])
+        ef,mask=local_two_slope_floor(T,F,limits);j=np.argmax(ef);local.append([float(ef[j]),t,xy[j].tolist(),int(mask.sum())])
         G,_,N,K,principal=tensor(q.z);s0=np.einsum('ni,ni->n',N[:,:2],N[:,:2]);b=N[:,2]**2
         H0=T@T.swapaxes(-1,-2)
         for a in dirs:
@@ -202,7 +232,7 @@ def direction(body,profile,c,route,data,kept,eps,trust,limits):
     for j in range(2,p-2):
         if not profile.primitive_certificate(cc[0])['diameter_comparison']:
             cc[0,j]=max(l-1.,cc[0,j]-2e-10)
-    return cc,dict(rows=len(bounds),bounds=sol.x[-3:].tolist(),height_only_invariant=max(witness),all_phase_witnesses=witness)
+    return cc,dict(rows=len(bounds),bounds=sol.x[-3:].tolist(),height_only_invariant=max(witness),all_phase_witnesses=witness,independent_positive_slope_floor=max(local),all_local_slope_tests=local)
 
 
 def main(root,aux,out):

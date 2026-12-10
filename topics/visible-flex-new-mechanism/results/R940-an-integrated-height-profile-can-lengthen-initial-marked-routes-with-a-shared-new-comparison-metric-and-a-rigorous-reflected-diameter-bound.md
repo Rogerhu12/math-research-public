@@ -39,3 +39,18 @@ P\,dx\cdot dx+\tfrac12P'[(u\cdot dx)\otimes dz+dz\otimes(u\cdot dx)]
 +\left(v+\frac{(P')^2}{4P}|u|^2\right)dz^2.
 $$
 The last coefficient has an exact convex quadratic-over-linear epigraph when $P>0$. For a fixed reference ratio $c=P'_{\rm ref}/(2P_{\rm ref})$, replacing $(P')^2/(4P)$ by $cP'-c^2P$ gives an affine Loewner lower tangent. Upper epigraph and lower tangent can be used on both the new initial form and each new moving form. Full finite geometry, embedding, and both material witnesses are assessed on each chosen world.
+
+### Eliminating both positive vertical slopes at an individual material point
+
+Suppose $dz_0,dz_t$ are independent. Choose nonzero $a\in\ker dz_0$, $b\in\ker dz_t$ as a material basis. In this basis the initial Gram is $\begin{pmatrix}A&C\\C&y\end{pmatrix}$ and the moving Gram is $\begin{pmatrix}x&D\\D&E\end{pmatrix}$. The four entries $A,C,D,E$ depend only on the fixed horizontal configurations. The allowed height slopes give independent intervals $x\in[x_l,x_u]$, $y\in[y_l,y_u]$ by $x=G_{t,h}(a,a)+v_t dz_t(a)^2$ and $y=G_{0,h}(b,b)+v_0dz_0(b)^2$.
+
+At $0<\varepsilon<1$, set $l=1-\varepsilon$, $u=1+\varepsilon$, $p=D-lC$, $q=D-uC$. Require $d_l=x_u-lA\ge0$ and $d_u=uA-x_l\ge0$. Restrict $y$ to
+$$
+ [y_l,y_u]\cap\left[(E+q^2/d_u)/u,\ (E-p^2/d_l)/l\right].
+$$
+At a zero pivot, zero numerator contributes zero and nonzero numerator forbids that endpoint. On this interval feasibility is equivalent to
+$$
+ \min_y\left(\frac{p^2}{E-ly}+\frac{q^2}{uy-E}\right)\le 2\varepsilon A.
+$$
+Indeed Schur complementation of the two Loewner pencils gives
+$lA+p^2/(E-ly)\le x\le uA-q^2/(uy-E)$. Intersecting these endpoints with the permitted $x$ interval gives precisely the preceding tests. The objective is convex. With $s=|p|\sqrt l$ and $t=|q|\sqrt u$, its minimizer is the projection of $E(s+t)/(us+lt)$ onto the allowed interval. When $s=t=0$ any point of the interval minimizes. At zero tolerance it is enough and necessary that $C=D$, $A\in[x_l,x_u]$ and $E\in[y_l,y_u]$. The implementation reports the independently adjustable pointwise slope test separately from the physical single functions, diameter, and focal constraints. Nearly parallel numerical covectors are excluded from this calculation.
