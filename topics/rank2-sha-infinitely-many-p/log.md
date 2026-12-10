@@ -95,3 +95,5 @@
 2026-12-10 16:42:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1638。第三位在全部斜率上给出原通常Sha的两条实际类组成的二次族，任一非零则至少p减二个斜率非零。
 
 2026-12-10 16:53:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1634补证：Small CM directions of Gaussian order。短方向的二差实现高斯阶，额外分母与本素固定除数互素。
+
+2026-12-10 16:53:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1634补证：Concentrating the critical type in one fixed CM direction。固定范十三方向承载唯一临界型原像；真实二差及低阶余项给出临界盘均方下界。
