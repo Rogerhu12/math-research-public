@@ -69,3 +69,5 @@
 - [完整压高初参照的两网实际回件](notes/2026-12-10-compressed-complete-mean-profiles-give-small-initial-reference-candidates-with-unpaid-fixed-metric-defect.md)：a=.05给有限D2.84887386、焦.764853、全符号经线弦.766366，但相对新g终物谱峰.32313585；没有连续reach或共同g路径。
 
 - The two depth-13 addresses complete the initial embedding and the positive lower bound for the fixed initial metric of state 11. [Certificate](results/R940-the-actual-initial-torus-metric-lets-one-physical-and-material-step-control-the-two-spectral-ends-and-the-marked-periods.md)
+
+- All five stored quaternion paths pass their complete 570-time physical sample at the corrected initial diameter, including the full gain against the same six-section metric. [Result](results/R940-one-global-rotation-of-an-entire-material-field-has-quaternion-quadratic-metric-and-focal-constraints.md)
