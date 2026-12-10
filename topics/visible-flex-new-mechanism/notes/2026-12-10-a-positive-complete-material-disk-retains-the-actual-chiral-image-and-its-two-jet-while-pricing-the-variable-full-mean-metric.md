@@ -187,3 +187,14 @@ The third-layer continuation uses the unchanged de4e8ae2 source and restores
 both layers of the exact 2e12f85a member. Its zero-layer work/guard gate is
 .226914997417764/.22704958364121852. Only new updates are executed; the
 already accepted twelve plus eighteen steps remain fixed input history.
+
+
+## Third literal positive layer: thirteen additional accepted steps
+
+Native run **48461511278**, job **148862763739**, trigger **81d5c9493125e5a7693432f2d8d730892d29ef02**, used the unchanged full-composition source **de4e8ae2e02ea7618ef68cfcad07c980d98948cf** and configuration **e1ce260b05681b5a762f707510d18f079a3c4c99**. It restored exactly the two-layer 2e12f85a endpoint. The zero third layer reproduced the old work/guard peaks 0.22691499741776466 and 0.2270495836412183. The complete pulled-back two-eigenvalue and angular-mean derivative check was **6.454148795503813e-7**.
+
+Of 24 new optimization attempts, **13 actual nonlinear steps were accepted**, after the previously registered 12+18 steps. The work peak became **0.20871156170778815** and the guard peak **0.20957744450705995**. The independent 52,305-point peak was **0.209556623800355**; the denser 96,789-point peak was **0.20964092360624376**, with spectrum **[0.7943875793390276, 1.2096409236062438]** and worst material coordinates **[0.17560262008733624, 4.3545773225932525]**. These are finite re-evaluations, not continuous upper bounds.
+
+The third layer's directed decimal displacement-Lipschitz upper bound is **0.799999993027052475549889825240768411924036337780738601680224209920836161354613856191282047**. Together with the two previously proved layer bounds, it certifies another positive complete material disk by composition; it does not assert that the composed displacement has Lipschitz norm below one. The actual image, protected seam two-jet, and inherited waist labels remain the same 2e7b42d1 physical world.
+
+The actual final member **actual-final-positive-material-chiral-cap.npz** has **15,947 bytes**, SHA-256 **82e97f109aada7911d32f3d9b820534a2197bc0458b9fef6e901f73bc03926bf**. Native elapsed time was **642.010156503 seconds**. Artifact **16362532317** has **559,560 bytes**, ZIP SHA-256 **8c95fe6358daab05c41e95f7f8f9c0428e266b5cb06a18181b6ce46282523551**; all new directions and accepted states are retained there. This still varies the complete radial comparison metric H during construction and supplies no frozen-g time family or new physical normal-tube proof.

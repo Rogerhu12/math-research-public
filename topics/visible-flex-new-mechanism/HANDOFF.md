@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/18 UTC实收私/公双partial-pull及三README差异检查；新bootstrap成功后已退旧48394482149，根逐步骤亲核两项成功。同一8ae463c0/2470ecfe每20min双pull、320min，约05:27 UTC到期，04:25前续同源守护；更早实际同步链见上述旧完整归档。
 
-无电脑/attach，依根§8小文本connector＋native；App#79末40303:21:44后全组停至03:33:53唯一实读成功，本提交实写核恢复。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原生普通历史清理：a20a7753删49人工输出459403B；19557100删3输出119913B；**48453802004/ee80d726**逐live核run/ZIP/保留源后再删9输出185336B，真实题树**199813572B**（02:07）；03:05实pull审计48461635859报200044624B，正清理可复现旧输出恢复容量。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
+无电脑/attach，依根§8小文本connector＋native；App#79末40303:21:44后全组停至03:33:53唯一实读成功，本提交实写核恢复。再403全组停App≥12min、根独探实写后续，不换身份；原生科学/20min双pull继续。根§15原生普通历史清理：a20a7753删49人工输出459403B；19557100删3输出119913B；**48453802004/ee80d726**逐live核run/ZIP/保留源后再删9输出185336B，真实题树**199813572B**（02:07）；03:21第三清理48463467688实pull--rebase推24e55a1d，64报告1153887B，实题树198974864B，清单保留普通父/源/工件。[人工清单](notes/2026-12-10-reproducible-artificial-output-removal-manifest.md)、[首原生清单](notes/2026-12-10-reproducible-native-output-removal-manifest.md)、[第二原生清单](notes/2026-12-10-second-reproducible-native-output-removal-manifest.md)保全普通父/路径/哈希。只存源、参数、结论、run/SHA；不删实际输入/证明，不重旧科学。题<200MB、H<10KB/open<30KB。
 
 [本轮切换前完整H](notes/2026-12-10-handoff-before-the-actual-forty-seven-step-sphere-and-nested-compact-continuation.md)保留全部已登记旧父/源/工件/退役路线，并沿链接早前H。结果索引在results/archive-20261209-index/INDEX.md。
 
@@ -23,7 +23,7 @@ native新 **48436649078/J148777115158**（触发10c8538d）已于12-10 00:07:17/
 
 [长肩23个进一步实体步](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：**74be9fc1/48442688105/art16356062153**，末 **2e7b42d1**（3684B），独Gram .326119，独立466504足焦 **.980873**，D2.83899495、P支撑.01064875。仅实际109点与每候选极大点持久化，工作11255点未存；不能搬理想GC芯管证。新 **35496bbd/48454583201/J148839167799** 续2e7精确嵌套385→1180（n14→23,m11→19），用a5b257e6完整环均导数及全部真实接触。先前恢复文件/原body频7被覆盖两次失败均零物步，已修复。真实nominal腰标>.8591146804，当前建设D2.86/rho.286、焦目标.99、P底.005；非八腰控整类预算。
 
-[完整正材图及实返](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：09287389/48455712816从2e7收12步至4e2547f4，独峰.265587385；**de4e8ae2/48458909048/art16360952049** 再收18步，两层真末 **2e12f85a**（13141B），独峰 **.227071453**，逐层向上Lip .799999210375327/.799998490146493。当前 **48461511278** 从2e12同源加第三层，不重30步。六喷链则/起点同谱已过，物像、腰二喷不变，H仍建设变量。完整固定g帽/全时族未成。
+[完整正材图及实返](notes/2026-12-10-a-positive-complete-material-disk-retains-the-actual-chiral-image-and-its-two-jet-while-pricing-the-variable-full-mean-metric.md)：09287389/48455712816从2e7收12步至4e2547f4，独峰.265587385；**de4e8ae2/48458909048/art16360952049** 再收18步，两层真末 **2e12f85a**（13141B），独峰 **.227071453**，逐层向上Lip .799999210375327/.799998490146493。**48461511278/art16362532317** 从2e12又收13步，三层末 **82e97f10**（15947B），密独峰 **.209640924**、新层Lip<.799999994；旧43步不重。六喷链则/起点同谱已过，物像、腰二喷不变，H仍建设变量。完整固定g帽/全时族未成。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
