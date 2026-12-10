@@ -1,0 +1,44 @@
+{
+  "H": 150,
+  "R": 10,
+  "E": 1300,
+  "nu": 0.38,
+  "kf": 1,
+  "kp": 256,
+  "h": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "deg": [
+    0.25,
+    0.5,
+    1,
+    2,
+    5,
+    15
+  ],
+  "iter": [
+    34,
+    50
+  ],
+  "sources": [
+    [
+      "results/runs/48591541087/extension-1-H150-short-axis-tangency-check-the-natural-support-against-material-jets/output/actual_H150_zero_yaw_waist_support.json",
+      "bf6d2f2ade95ecf196d5b566c667beafaab2e61a1a885d2f34038d32b69273f1"
+    ],
+    [
+      "results/runs/46709564962/phase-coarse/phase_summary_n256_g2.json",
+      "28a9a24c1f09d5417706c68838522a5adac3c0ba82ed57599d11f90d9334da34"
+    ],
+    [
+      "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+      "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071"
+    ],
+    [
+      "results/H150_soft_rigid_rotation_energy_bound_4f20805d.json",
+      "5b0c3adc07048b25c60df30162f7e46305db4173c5ef85913f2801ac9bcab901"
+    ]
+  ]
+}
