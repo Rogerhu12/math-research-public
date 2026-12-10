@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：9ada09e7c5db673cb1b95e8bf3e195b259beca13。
+最近读规：349bf656b38b9fcde04155c42feaddeae10076d7。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -51,13 +51,13 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 异脚平面波逐段原函数](results/R634-integrating-the-opposite-planes-on-every-material-slab.md)：全首次作用<385，同八物理向与十二组再消690，余32015。
 
-- **已证明** [R634 全负域中线到两真根的非线性曲率演化](notes/2026-12-10-e68bc6c3-R634-the-nonlinear-curvature-evolution-from-the-physical-middle-to-both-roots.md)：无先验强管，双脚上界5.769/1.900、共同正解析宽；物理角和支持正性未闭。
+- **已证明** [R634 全负域中线到两真根的非线性曲率演化](notes/2026-12-10-e68bc6c3-R634-the-nonlinear-curvature-evolution-from-the-physical-middle-to-both-roots.md)：无先验强管，双脚上界5.769/1.900、共同正解析宽；物理投影见后续双根证明。
 
 - **已证明** [R634 两真输入各半阶](results/R634-half-a-derivative-on-each-input-of-the-true-step-pair.md)：异脚原函数双向分频，完整十二组再消97，余31918。
 
 - **已证明** [R634 真频率同时换入换出](results/R634-exchanging-actual-magnitudes-in-the-signed-return.md)：放回210、新解349，现余31779，已解弱32.89、四阶263/290。
 
-- **已证明** [R634 原场中线北行全物理真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)：d>.05619、ρ>.759，实际开初值亦过北转折。原斜率表已复现。南北共同真解的逐元有理界正在计算。
+- **已证明** [R634 原场中线北行全物理真解](notes/2026-12-10-e68bc6c3-R634-a-physical-zero-gauss-graph-from-the-middle-through-the-actual-northern-turn.md)：d>.05619、ρ>.759，实际开初值亦过北转折。
 
 - **已证明** [R640 正挠率反参半转缝](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)：构造真零框架和拐点标量，给非渐近活动口的二阶对接条件。
 
@@ -68,3 +68,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 三个矩形覆盖完整反复作用](results/R634-covering-the-repeated-action-on-49-ordered-blocks.md)，同八实波再消1237，余30540，已解弱32.01、四阶263/284。
 
 - **已证明** [R634 跨带分段的反复传播](results/R634-the-repeated-action-inside-the-dynamic-partition.md)，再消409、放回26，余30157，已解弱33.13、四阶263/291。
+
+- **已证明** [R634 原中线贯穿两真根的物理非线性解](notes/2026-12-10-e68bc6c3-R634-one-physical-zero-gauss-graph-between-the-two-actual-turns.md)，原锁两侧倒密度>.188413/.191314，标架误差<.00084456/.00011235，开初值亦过双根。

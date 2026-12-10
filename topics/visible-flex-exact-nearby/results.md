@@ -173,3 +173,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 三个矩形覆盖完整反复作用](results/R634-covering-the-repeated-action-on-49-ordered-blocks.md)，同八实波再消1237，余30540，已解弱32.01、四阶263/284。
 
 - **已证明** [R634 跨带分段的反复传播](results/R634-the-repeated-action-inside-the-dynamic-partition.md)，再消409、放回26，余30157，已解弱33.13、四阶263/291。
+
+- **已证明** [R634 原中线贯穿两真根的物理非线性解](notes/2026-12-10-e68bc6c3-R634-one-physical-zero-gauss-graph-between-the-two-actual-turns.md)，原锁两侧倒密度>.188413/.191314，标架误差<.00084456/.00011235，开初值亦过双根。
