@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes**（已证明）：[完整证明](results/R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes.md)。原曲线非整有理j、满Cartan三次/四次/六次own惯性时，仅以匹配阶的真实外导子c即得显式Pi界及p≪ε(Disc(K)c²)^(1/2+ε)，另一阶外导子完全任大。p≡11(mod12)选择同一μ12限制的全部实际行；十二项关系的定量Weyl独立性给绝对门槛P*=(2000·145^5·259^3+1)^4。常数移动K时可无效，仍非全曲线绝对界。
+
 - **R2119-the-genus-three-fermat-twist-carrying-every-original-line-over-its-own-field**（已证明）：[完整证明](results/R2119-the-genus-three-fermat-twist-carrying-every-original-line-over-its-own-field.md)。每个原异常p>37（任整/非整j）在Q上构造光滑genus3扭Fermat曲线 Tr_T/Q(d^ε z⁴)=0，d=disc(f)/f′(e)。有真实P_U∈F(Q(U))且Q(P_U)=Q(U)，不添二分根域；显式对称j-map恢复每个目标。全八级共同盘保留完整n=p+1忠实一阶项，Jacobian三sign商范数和=[2]，故原Jac(D)含全部Q(ζ_n)及反射半rank，不损失先前选二线可能的3倍角。固定整个(T,[d] mod Q×T×⁴)时，由原有理点及Faltings给所有原J有限、所有异常p有界（非有效）。变量T和第四次类仍未统一；此为新原点目标与准确固定数据消费者，不宣称绝对界。
 
 - **R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets**（已证明）：[完整证明](results/R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets.md)。每个原非CM异常p>37（含整j、孤立p）：在原二线三次域L上，用Q-有理eta形式g_p给真四次根 a_U，不扩张LQ(U)，构造同一Gaussian G_H上的全部p同源邻点。满八级共同标记、源差分与Hasse一阶项给v=1/(p+1)的忠实旋转初项，固定好模型形式挠值排挠；其C_L循环span含Q(ζ_d)，d=n除且仅除原S₃二分闭包⊂D时d=n/3，真实反射域rank≥φ(d)/2。并行固定Q椭圆目标X₀(11)（非CM）与X₀(32)，d_m≥n/12或n/48，亦强制primitive rank。新目标结构，无绝对p或全部域秩上界，按结构登记，不重计成新增原点排除。

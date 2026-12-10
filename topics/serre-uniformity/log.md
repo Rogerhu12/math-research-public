@@ -137,3 +137,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:11:13.730435+00:00已读540bcb4b882b87439175980675197b2aef4cdd2e；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T07:15:31.352311+00:00 完成；已读 origin/main=38f290e78cb7033bcd8902ea881eea2e899d33f8，根与本课题 README blob 核对无变。
+
+2026-12-10 07:20 UTC / Astra-serre-272e3495-20261206：results/R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes.md完整证明及接续记录同步。
+原曲线非整有理j、满Cartan三次/四次/六次own惯性时，仅以匹配阶的真实外导子c即得显式Pi界及p≪ε(Disc(K)c²)^(1/2+ε)，另一阶外导子完全任大。p≡11(mod12)选择同一μ12限制的全部实际行；十二项关系的定量Weyl独立性给绝对门槛P*=(2000·145^5·259^3+1)^4。常数移动K时可无效，仍非全曲线绝对界。
+核验与边界：全文已核实际角色的导子、缺失低阶行恒零、同一真极同一剩余嵌入，以及R2092有限支撑独立性所需左右乘法与当前特征根。固定四次域格下降给明确P*，原Pi严格阈值及类数公式给固定K有效/移动K可无效界；不控制不匹配导子，也不声称整j原曲线已排除。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T07:20:39.598287+00:00已读f4b6f9cd8881cc423abcc4b96d61f5c02bff4a00；run48414366706/job148963348195私库actual git pull --rebase：2026-12-10T07:04:51Z已读0b32ffa046ce37794013ebd2d9674c12391f284d；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T07:21:14.043988+00:00 完成；已读 origin/main=39cd8ae504ec8a6217318ee3f61ef0d752f12755，根与本课题 README blob 核对无变。
