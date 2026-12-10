@@ -1,0 +1,8 @@
+{
+  "source_commit": "18bce0e2059082166ed89a8ab901a669fcdc1e4f",
+  "retained_current_manifest": "results/runs/48567555360/extension-1-read-H020-exact-intermediate-natural-matrices-from-the-K36-archive/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2547,
+  "tracked_directory_before_bytes": 199287668,
+  "registry_sha256": "cc23d3df7308ec44a81a0cd0e9cf40b39958b2256eeef1d4af7c88dd3df20fb8"
+}
