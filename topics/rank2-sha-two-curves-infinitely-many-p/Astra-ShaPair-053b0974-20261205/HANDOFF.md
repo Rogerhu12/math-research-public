@@ -56,6 +56,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-fourth-supplement-three-coefficients-on-forty-maximal-classes-recover-the-quadratic-test.md)。F 分裂时，权 2p 的同一高斯 CM 形式在三个位置做二次差分，除 p² 后读出原二次和。用球形 Hecke 方程证明两种权的二阶系数相容。
 
+## R445 — 第二域惰性时的四十个极大环类公式
+
+[全证](results/R57-four-hundred-forty-fifth-supplement-forty-maximal-classes-for-the-nonsplit-second-field.md)。在次数 4(p−1) 用 p−3、2p−2、3p−1 三处读数，非分裂坐标的标量模 p 消掉，仍只需原始 p⁴ 精度。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -64,6 +68,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：处理 F 惰性处非分裂坐标的标量，并认出三个系数对应的真实环类周期。
+下一步：把三处读数化为同一定标的环类周期，并处理两端与中央的符号和欧拉修正。
 
-最近读点：e14bc95e9d888c474e847ee145d751a633baf664
+最近读点：30e78b95a45a399d325cd42be646b5f23f8610ef

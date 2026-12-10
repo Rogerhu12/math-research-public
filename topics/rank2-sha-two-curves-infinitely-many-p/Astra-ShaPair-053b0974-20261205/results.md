@@ -149,3 +149,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.443.** [The first-neighbor polynomial is the weight p plus one CM vector](results/R57-four-hundred-forty-third-supplement-the-first-neighbor-polynomial-is-the-weight-p-plus-one-cm-vector.md). The entire neighbor family is a single common scalar times the primitive reduction of the higher CM vector. The actual second moment is a specific coefficient sum in the logarithm frames.
 
 - **R57.444.** [Three coefficients on forty maximal classes recover the quadratic test](results/R57-four-hundred-forty-fourth-supplement-three-coefficients-on-forty-maximal-classes-recover-the-quadratic-test.md). For split F the actual quadratic moment is a centered second difference of three coefficients in degree 2p−2. Spherical ordinarity gives coherence across weights directly.
+
+- **R57.445.** [The forty maximal classes when the second field is inert](results/R57-four-hundred-forty-fifth-supplement-forty-maximal-classes-for-the-nonsplit-second-field.md). Degree 4p−4 gives three indices with the same nonsplit scalar. Their second difference reads the actual ordinary moment with no horizontal terms.
