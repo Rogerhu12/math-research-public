@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side**（已证明）：[完整证明](results/R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side.md)。原 K=k₂=M 且 j 整时，任一真实 Cardano 比较曲线秩零即落在只依 p 的固定非恒定映射的 18 点原像；除立方类 1、4 外仅需三点。给出终止构造，不要求先求秩或给定比较类，尚无统一排空。
+
 - **R2119-a-homogeneous-determinant-for-all-actual-levels-over-a-moving-rotation-field**（已证明）：[完整证明](results/R2119-a-homogeneous-determinant-for-all-actual-levels-over-a-moving-rotation-field.md)。同一变动商域 h(K)>1 的全体原增强层积 P≪_ε D^{b+ε}，b=e/gcd(2,e)≤6；最坏从 9 降到 6，整 j 的实际层积从 9/2 降到 3（均带 ε）。不限制分母，D 仍可增长。
 
 - **R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison**（已证明）：[完整证明](results/R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison.md)。原 K=k₂=M 且有极时，同一 H 同时约束 A_{b/U}、A_{b/V}：全深两侧有理秩正，浅层两侧各新增至少 2(p−1) 维。零 p-Selmer 强迫某浅极阶为 6p 倍，若分裂则 q≥3p²−3p+1 且 U、V 均为当地立方。

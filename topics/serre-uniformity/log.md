@@ -65,3 +65,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T10:57:39.742502+00:00已读fbbb3e63b5fc9e7080e056f03c3b243362904ede；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:01:42.681788+00:00 完成；已读 origin/main=bf0ec8c0ac7ea14bdb230d2d9d22d204592819f0，根与本课题 README blob 核对无变。
+
+2026-12-10 11:02:12 UTC / Astra-serre-272e3495-20261206：results/R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side.md完整证明及接续记录同步。
+原 K=k₂=M 且 j 整时，任一真实 Cardano 比较曲线秩零即落在只依 p 的固定非恒定映射的 18 点原像；除立方类 1、4 外仅需三点。给出终止构造，不要求先求秩或给定比较类，尚无统一排空。
+核验与边界：稿源 4060e8ac9051b3af88ff63c902dd4f21b54adb11。Q₈ 商上三循环差、独立系数拆成整同态，精确等变；由 5、11 的剩余域消挠，显式核对 A₁[3] 的 κ₄。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:01:42.681788+00:00已读bf0ec8c0ac7ea14bdb230d2d9d22d204592819f0；run48414366706/job149088068509私库actual git pull --rebase：2026-12-10T10:51:29Z已读2566e560e62d23dc366ef06cb4c9145cfab241a7；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:02:41.514957+00:00 完成；已读 origin/main=222cfb57b6f9e8d4441e6c892cf5809d33728dd2，根与本课题 README blob 核对无变。
