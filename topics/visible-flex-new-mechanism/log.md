@@ -506,3 +506,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[原盘新负段全强度深.00556已失焦，四比例均未到.216824，改后段六控](notes/2026-12-10-restarting-the-real-developed-frame-with-the-released-radial-density-crosses-focus-long-before-the-next-zero.md)。
 
 - A：[新两胞实末口](notes/2026-12-10-the-corrected-whole-wave-survives-its-true-second-cell-but-fails-off-center-immediately-beyond-it.md)：4096角在深.263322焦.968632，.264888近弱心超焦；按非零入口二阶换后段。
+
+- A：[两个整圈新出口](notes/2026-12-10-two-directly-reshaped-postwave-intervals-reach-new-parabolic-ends-but-a-signed-area-gap-survives.md)：六径控与深度实解两入口，4096角焦.989841/.985232，但面积缺口2.05447/2.83987。转上游腰全角联解。
