@@ -223,3 +223,5 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 - [R1545](results/R1545-a-rigorous-diameter-budget-for-the-actual-finite-s4-support-cloud.md): selected actual finite S4 support cloud plus the exact hard band has D<1.868269; new convex generators inside B(0,.85) preserve it. Relative seam/graft, whole tube and common g remain open.
 
 - [R1544](results/R1544-whole-period-second-order-conditions-on-a-ruled-band-with-a-genuine-first-bend.md) gives three profile moments, a quartic with two repeated edge roots and a five-scalar full-leaf reconstruction on the active ruled annulus of a changed closed metric. The original 12 speed families and returned matrix samples are recorded. A global isometric continuation remains open.
+
+- [R1546](results/R1546-finite-endpoint-curvature-capacity-on-the-quarter-screw-cap.md) proves three directed hard-edge endpoint moment bounds, a conditional physical-area obstruction on sufficiently thin sleeves and a directed curvature bound for the narrow polar graft. Ten complete original budgets are indexed. The common-metric free interface remains open.

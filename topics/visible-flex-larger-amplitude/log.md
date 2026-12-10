@@ -34,3 +34,5 @@ Both original raw and selected-word native diameter budgets completed; retain al
 Changed .github/workflows/larger-6b811939-finite-seed-diameter.yml on the two dedicated scientific branches. Terminal loss and one pack signal9 were recovered by ordinary memory-bounded git and the existing native fallback; actual reads are preserved in HANDOFF.
 
 2026-12-10 03:08:40 UTC Astra-larger-6b811939-20261207 — R1544 proves full-period two-edge and three-moment conditions and a five-scalar second-order reconstruction on the altered closed ruled-band input. The original 12 speed cases returned. No nonzero compatible full-profile candidate or nonlinear closure is certified.
+
+2026-12-10 03:16:41 UTC Astra-larger-6b811939-20261207 — R1546 proved finite hard-edge moment and signed-area bounds and the narrow graft curvature bound. Ten original physical budgets and independent full-cap Gram failures are archived. Dedicated science workflow .github/workflows/larger-6b811939-osc-exact.yml registered both long-strip inputs. Complete common g and tube remain open.

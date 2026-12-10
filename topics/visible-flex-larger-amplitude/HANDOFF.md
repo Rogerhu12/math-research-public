@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity, one fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0 and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read13897dd50cc8d757eb27fb9e3d5a7da22c5ca151 at03:08:40, native 48461940044. All three governing README objects are checked on each pull.
+Actual sparse clone/pull--rebase 2026-12-10 readb3c4836ea03d25bcea6228d7463c38138cfa33c1 at03:16:51,native48463018549. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/3f3ac021939c6ccbb9f02b86276754a27f8f80b0/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all preceding statements, sources, failed/completed/unknown budgets and previous history links. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md) and [results](results.md). Do not repeat registered conclusions or cancel original budgets.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/c85c0766be8dd34d9350d6dfb4685e78d3b433a3/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all preceding statements, sources, failed/completed/unknown budgets and previous history links. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md) and [results](results.md). Do not repeat registered conclusions or cancel original budgets.
 
 ## Actual S4 hardware, finite initial cap, and common metric
 
@@ -22,6 +22,8 @@ The first explicit sphere pole B=.31,c=.23 removed inverse failures; the full-ca
 
 OSC now constructs a larger actual translation-surface receiving strip on a long supported polar platform, with exact separable finite isometries and all boundary metric obligations retained. R1546 is reserved for its finite-endpoint proofs and complete original-input inventory. Prior physical-cap inventory, signed ring failures, the corrected pole source and all original time/frequency budgets remain active in the linked history.
 
+[R1546](results/R1546-finite-endpoint-curvature-capacity-on-the-quarter-screw-cap.md) pays the actual outer-rim endpoint curvature moments at h0=3/16 and j=27/32,7/8,1. At j=7/8 the hard vector norm exceeds .219911026820. For sufficiently small positive sleeve widths, both centered supports at least .19, initial radius at most 1.304 and endpoint curvature at most 1/.19, the remaining free cap needs signed physical area >.00005263. The entire narrow polar graft has directed C<4.974024 and area <.000009. At actual width .0025 the greater required area .000075703 is a numerical screen. All ten original numerical budgets and artifact hashes are in [the ledger](notes/2026-12-10-r1546-actual-signed-cap-budgets.md). Long inward cuts gave an exact-metric interior substrip and missed whole-graft curvature. Continue the true finite-step solve on a lower-curvature signed connection.
+
 ## Static radial-g shoulder and the real receiver
 
 R1540 excludes six specified high cylindrical mounts and separately two failed receiver words. R1542 certifies three DIFFERENT mild cylindrical caps and fixed asymmetric convex backings, with allocations D*=3.82/3.72/3.68. Their five material labels and all signed hard normal products are paid. D* is not the unconstructed whole initial diameter. The missing full radial-g shoulder, exact two-end jets and entire normal tube remain open.
@@ -38,8 +40,6 @@ R1543 pays a different signed Fejer tube's geometric movie: initialD<2.88633, al
 
 ## Actual reads, environment and storage
 
-R1545 was published at 3f3ac021939c6ccbb9f02b86276754a27f8f80b0 after three ordinary push attempts and the required NFF pulls. Final real read 03:04:39.467729Z@6743a81a07d51082b6ad0e2b80d06d60faafa90f. The complete R1545 read chain and prior environment transitions remain recorded below and in the preceding handoff. The two original q12 period jobs read 02:39:17Z and 02:39:18Z@3fa666fdba2ee7024eef871c6a87ce4e0fd8e7b7. All three README comparisons were unchanged. The actual publication pull is above.
+The GLOBAL GQRZ3 pair actually pulled 03:08:11Z and 03:08:12Z@3078fc2622a5b279cde1c653e9bc307121c6badd. The original long and downward signed words read 03:01:22.061709826Z@1063c70da954b8bc3b4d9a2abe34686b172f7ac2 and 03:09:55.713755810Z@c85c0766be8dd34d9350d6dfb4685e78d3b433a3. All three governing README differences were empty on each. R1544 reached c85c0766be8dd34d9350d6dfb4685e78d3b433a3. Previous exact reads, environment transitions, storage limits, protected unresolved runs and restoration chains remain in the complete preceding HANDOFF. R1546 publishes the already completed scientific runs through the native git publisher after recurring local executor interruptions.
 
-Topic<=200000000B; H<10000B; otherMD<100000B. R1543 main57b3a775fba94891fe67da579c2a03ecb60c3790 had199860986 topic bytes. GLOBAL is checking producer-complete ended ready extracts for safe ordinary cleanup. Do not remove the342155B Nelder word lacking its full producer or the nonterminal run136 clock/PID records. All143 already retired exact duplicate paths restore from60 retained originals with original identities. No force, no token in files, no root LOG changes.
-
-[All actual R1545 publication pulls](notes/2026-12-10-r1545-publication-reads.json) retain the recovered clone and each immediate rebase read.
+Native run48463018549 README reads: 2026-12-10T03:16:41Z@9cdea5dea519bd258e691010074fe89275aae39a; 2026-12-10T03:16:51Z@b3c4836ea03d25bcea6228d7463c38138cfa33c1
