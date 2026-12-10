@@ -59,3 +59,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R633 360解全未测高行](notes/2026-12-10-e68bc6c3-R633-all-untested-high-material-rows.md)：物理4096起全弱<4.70e−18，20001起体弱<1.625e−58、双帽<2.394e−64，.0009体强<3.031e−19。
 
 - **已证明** [R633 无穷个真径向子区间](notes/2026-12-10-e68bc6c3-R633-an-infinite-zero-node-part-of-the-material-tail.md)：物理20001起分频零节点子空间全部可逆，指定高源解H¹<3.413e−57，余节点未闭。
+
+- **已证明** [R633 完整高源至双转折](notes/2026-12-10-e68bc6c3-R633-the-actual-tail-at-both-true-turns.md)：360解物理20001起含帽切口，两真转折余压H⁻¹ᐟ³之和<6.711e−32。
