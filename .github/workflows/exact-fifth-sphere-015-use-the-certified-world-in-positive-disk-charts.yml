@@ -1,4 +1,4 @@
-name: Continue the independently repriced cap from the first repaired time contact
+name: Correct the full attained sphere by monotone height changes in true finite metric and focal cones
 on:
   push:
     paths:
@@ -8,11 +8,6 @@ permissions:
   actions: read
 jobs:
   respond:
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        task: [support, common]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
@@ -23,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_near_rolling_chord_once_and_reuse_its_exact_linear_world_response_in_a_common_rotated_cap_displacement.py
@@ -165,29 +161,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16374951499/zip" > fresh.zip
           echo "b632a9f583151284d7b1d0ff505219dda8e05df815cf238b58cc36ab4eb45c0b  fresh.zip" | sha256sum --check
           python -m zipfile -e fresh.zip auxiliary
-      - name: Check the complete cap continuations and initial diameter interface
+      - name: Fit the complete metric and both signs of actual curvature on the repaired one-initial-metric cap
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py r940_bound_the_actual_initial_diameter_for_the_repaired_macro_cap_from_signed_radius_squares_and_its_recorded_world_displacements.py
-      - name: Reprice the same initial diameter using all original continuous radial cells
-        if: matrix.task == 'support'
-        run: |
-          cd topics/visible-flex-new-mechanism/scripts
-          python r940_bound_the_actual_initial_diameter_for_the_repaired_macro_cap_from_signed_radius_squares_and_its_recorded_world_displacements.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/responses"
-      - name: Change the actual physical waist and correct the fixed-metric complete cap
-        if: matrix.task == 'support'
-        run: |
-          cd topics/visible-flex-new-mechanism/scripts
-          python r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
-      - name: Select one new physical initial surface and all its repaired material times together
-        if: matrix.task == 'common'
-        run: |
-          cd topics/visible-flex-new-mechanism/scripts
-          python r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils.py
+          python r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: complete-cap-after-the-first-physical-contact-${{ matrix.task }}-${{ github.run_id }}
+          name: exact-finite-vertical-cap-with-its-original-initial-metric-${{ github.run_id }}
           path: responses/
           retention-days: 30

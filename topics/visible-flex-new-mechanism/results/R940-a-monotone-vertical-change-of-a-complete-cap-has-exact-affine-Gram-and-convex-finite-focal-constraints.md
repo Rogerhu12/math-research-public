@@ -14,3 +14,7 @@ $$
 s(v)G_v-\{l(v)G_w+l(w)(v-w)P\}=(s(v)-l(v))G_v+l'(v-w)^2P\succeq0 .
 $$
 Replacing $s(v)G_v$ by the braces in both pencils gives an affine sufficient condition for the actual finite curvature bound. For coefficient-linear $v$, the metric constraints are exact and the two sufficient curvature constraints are affine $2\times2$ positive-semidefinite inequalities. When $v_-=v_+$, evaluate the exact coefficient there. Finite sites and times impose finite constraints. A continuous reach assertion requires a whole-domain argument with the actual integrated positions, or an applicable whole-sphere support and curvature certificate.
+
+## Actual complete cap
+
+The [physical implementation](../scripts/r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils.py) restores the repaired world through $.1635$. It uses positive squared stretches from a clamped cubic height basis and time interpolation with the initial coefficients fixed to zero. It prices both full Gram eigenvalues, both finite curvature pencils, the integrated positions, the pole coframe, support and the two rolling-ball signs. At a material point with $dz\ne0$, the Gram value on $\ker dz$ is unchanged by all these stretches and gives an independent numerical floor for this shape class.
