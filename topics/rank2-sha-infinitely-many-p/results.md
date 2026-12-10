@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1631（A single class-number-one Heegner orbit and its paired cyclic derivatives）**。固定负十一扭曲的解析秩一与局部原始性给出单个轨道的奇偶导数成对消失，第一对任一非零即给原主部零。[完整证明](results/R1631-one-class-number-one-orbit-and-paired-cyclic-derivatives.md)。
+
 - **R1630（Simultaneous small quadratic fields and many conductors at each study prime）**。固定负点与小判别式域族在幂次多个导子上一同读取交替标量；每一行的剩余零性相同。[完整证明](results/R1630-many-small-quadratic-fields-and-many-independent-conductors.md)。
 
 - **R1629（A fixed Bernoulli sum detecting ordinary primes）**。同一个固定Bernoulli部分和在分裂七模十二类保留指定深度的原分母，并有显式双Lambert变换。[完整证明](results/R1629-a-fixed-bernoulli-sum-detecting-ordinary-primes.md)。
