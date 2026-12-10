@@ -28,6 +28,10 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 
 [全文](results/R57-three-hundred-fifteenth-supplement-the-common-dyadic-edge-and-the-two-original-fourth-digits.md)：四个正判别式的完整双parity边满足P_s−μDγ P′_s+νc00Dγ²入p²V；1/4平移真交换两primitive符号，参考平方和中心carry全保。τ=4z的固定T,S词将两原四精度归到同一真R=R₁/p²的两个求值，算术约束仍待供给。R314 981d30f2七文件完整回读同，08:45:14 native 487bf2d4d5f6994e7b3304a270c8a711b9a47365两规则同。
 
+## R316：全n同权全纯整差
+
+[全文](results/R57-three-hundred-sixteenth-supplement-a-holomorphic-divided-family-on-the-actual-tame-level-and-its-frobenius-relations.md)：用A=E_(p−1)与完整θA修正对齐 CM f_i 权2+i(p+1)，p^−n交错和在level 32整q格。特征p的T_(n+p)=x^pT_n−b^p L T_n，T_(n+p^e)=x^(p^e)T_n(e≥2)，不能删carry。n=2的真高权e₂投影给同一整标量，尚无两target独立上界。R315 math96447b91/main42ce10a8全文同；#85已补R308–315。继续带χ的投影及原R_d族的实际算术限制。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -35,14 +39,16 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
 - private root blob: f91824ac60d4bc6180e9920d249caacfde83f714
-- public Actions actual read: cd2d298597d1b21fcdd65b69a45b1facaf235abb，2026-12-10 08:18:59 UTC
-- private_read_commit: 8d5a246584e72b33d9b2b1975022d72fa25eecfa
-- private_pull_observed_utc: 2026-12-10 08:20:52 UTC
+- public Actions actual read: 399cae3b995dbc91b60a03034f514fdf14f8833c，2026-12-10 08:49:37 UTC
+- private_read_commit: 722683eab2adc3663b1c22d7b2e38aef7468e52e
+- private_pull_observed_utc: 2026-12-10 08:53:05 UTC
 - native_public_read_commit: b947efb54fdd588285b7545d8aaee67729bdfdf8
 - native_public_pull_observed_utc: 2026-12-10 08:46:36 UTC
-- api_public_read_commit: 2e07ba9172bd938ed824b8df393dd48326ec7f48
-- api_public_read_observed_utc: 2026-12-10 08:41:25 UTC (not a literal pull)
+- api_public_read_commit: 76af3d39245ab69b69dc04dca6022f5675f1b19e
+- api_public_read_observed_utc: 2026-12-10 08:54:18 UTC (not a literal pull)
 
-[Source95](notes/source95-actual-sync-and-read-scope.md)双actual，三规则同。R313 math fddb96cc675fd733cf57eecdce399e258699a19f/main 7a6ebf8e685cec76bb972f390549ae7e8ff1d05c，08:36:23 actual 1c5d7f77e71cd5b848e25fe0cf6bdafe0269ce28两规则同。#85 R308以后待补，GitHub secondary 403至08:20，08:28读端随即primary限流，继续退避，同时native推进。
+[Source95](notes/source95-actual-sync-and-read-scope.md)双actual，三规则同。R313 math fddb96cc675fd733cf57eecdce399e258699a19f/main 7a6ebf8e685cec76bb972f390549ae7e8ff1d05c，08:36:23 actual 1c5d7f77e71cd5b848e25fe0cf6bdafe0269ce28两规则同。#85-7580458521 已于08:48:32恢复后补齐R308–315的提交号及范围。
 
-PAT仅CLI、每结论立即推、nFF立刻pull --rebase再推，每pull核README差；双actual至少每小时，下一轮提前至08:53 UTC左右启动。H<10000B/open<30000B/单文<100000B/log条≤5行，目标未完成继续。
+Source96 run48466934693 attempt7 job149018895913成功，两actual时间见上，两clean、三规则同。完整job log 7379B SHA256 e4f70ade49794af60b7e11265589d96797252cd797d352dff8237ff0e1c8841e，45行脚本与Source95逐行同，已核两receipt。增量H/log及issue继续核。host再断，按根8/17完整小文本提交，API不作pull。
+
+PAT仅CLI、每结论立即推、nFF立刻pull --rebase再推，每pull核README差；双actual至少每小时，下一轮提前至09:25 UTC左右启动。H<10000B/open<30000B/单文<100000B/log条≤5行，目标未完成继续。

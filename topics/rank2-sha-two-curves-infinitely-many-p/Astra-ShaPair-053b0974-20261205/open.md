@@ -155,3 +155,6 @@ The globally nonzero element Y from (10) has a one-projection norm estimate and 
 
 ### R315: the arithmetic of the common edge
 Both full target remainders come from the same genuine integral polynomial R, with a lower-weight term and a ground-square correction. Determine the two specified fourth digits using the actual Hecke constraints on this edge. Formal changes of the underlying polynomial need not preserve them. [R315](results/R57-three-hundred-fifteenth-supplement-the-common-dyadic-edge-and-the-two-original-fourth-digits.md).
+
+### R316: test before the common projection
+All the aligned holomorphic differences are integral on level 32. The two low lifts in (7) return only a common scalar on the higher eigenspace. Find a genuinely marked operation retaining the two original characters in the projection, or determine the remaining Eisenstein-weighted periods before projection, with their primitive scales. [R316](results/R57-three-hundred-sixteenth-supplement-a-holomorphic-divided-family-on-the-actual-tame-level-and-its-frobenius-relations.md).
