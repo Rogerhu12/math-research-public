@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：800268d4acb2ec532257531342077efd331177c9。
+最近读过 README 的提交：524720596c216a3b689d85f8604dfa8712a69173。
 
 ## 近期已证明
+
+- **R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field**（已证明）：[完整证明](results/R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field.md)。p≡1 mod4、非立方 J、原 K≠Q(√−3)。每个杀 T[6] 的大阶角与两种三次取向，在八次 CM 域上同全部 h(−3p) 个类扭的根号恒正。实高度占比有正下界时（含整 J）中心阶均≥2。另算其余两支的精确符号。
 
 - **R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension**（已证明）：[完整证明](results/R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension.md)。实高度占比有正下界时（含整 J），每个大旋转同时出现两种三次取向与对换符号，含 3|m。在每个 d|[L₀:K]、d≥p^{1/2+ε} 的环类子域上得近 d 倍维数的秩，三标域包含于 L 时无需另扩域，否则合成后双倍。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants**（已证明）：[完整证明](results/R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md)。p≡5 mod8 时 K=Q(√(−2^η S_o))，S_o 为二标奇歧中非极者，η 为二赋值奇偶。实际二扭除两种野型外自带另一 Selmer 类。带号投影已触发且正号时，必有奇宽真极或 ≥p²+4 的正奇 1728 接触。
 
-- **R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms**（已证明）：[完整证明](results/R2119-all-principal-polarisations-on-the-original-cartan-graph-quotient-and-its-rational-forms.md)。同一图商曲面的几何主极化精确为 (p−(−1/p))/4 个，遍历判别式 −16p² 的非平方类模反演。Weil 限制给同一有理四维簇等量不同主极化；另有 (p−1)/2 个在 K 同构、整 Tate 模全同的有理曲面。
-
 ## 当前缺口和工作文件
 
-含整 J 的强制大秩覆盖所有实际域。仍缺对这些特定角色的无条件秩上限或非消失。
+原非立方独立支需要真正的高阶消失，并非函数方程所迫。尚缺对这些移动 CM 角色的统一非消失。
 
-比较同一 p 层中两种三次取向及其中心符号，另攻实高度占比趋零的极点。
+利用三标与旋转的两种取向，在同一八次域上平均理想类及旋转；寻找不要求外导子有界的消失阶上限。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
