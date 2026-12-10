@@ -1,8 +1,8 @@
-name: Continue the saved positive-degree polar mouth into a complete pole-regular intrinsic disk
+name: Check the simultaneous polar degrees and all boundary rolling balls on the first physical rim
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-the-full-periodic-rim-and-an-actual-positive-profile-with-a-regular-intrinsic-pole.json
+      - topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json
 permissions:
   contents: read
   actions: read
@@ -27,7 +27,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
             /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-the-full-periodic-rim-and-an-actual-positive-profile-with-a-regular-intrinsic-pole.json
+            /topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -40,12 +40,11 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_continue_the_true_high_degree_mouth_into_a_pole_regular_positive_radial_metric_and_measure_its_decaying_trace.py topics/visible-flex-new-mechanism/computations/20261210-the-full-periodic-rim-and-an-actual-positive-profile-with-a-regular-intrinsic-pole.json report input
       - run: |
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_every_ordered_rolling_center_contact_of_the_new_periodic_strong_side_mouth_from_one_literal_position.py topics/visible-flex-new-mechanism/computations/20261210-the-full-periodic-rim-and-an-actual-positive-profile-with-a-regular-intrinsic-pole.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_screen_a_common_physical_pole_by_its_two_windings_and_convex_section_length_on_the_periodic_single_seat_rim.py topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json report input
         if: ${{ !cancelled() }}
       - run: |
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_screen_a_common_physical_pole_by_its_two_windings_and_convex_section_length_on_the_periodic_single_seat_rim.py topics/visible-flex-new-mechanism/computations/20261210-the-full-periodic-rim-and-an-actual-positive-profile-with-a-regular-intrinsic-pole.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_every_ordered_rolling_center_contact_of_the_new_periodic_strong_side_mouth_from_one_literal_position.py topics/visible-flex-new-mechanism/computations/20261210-both-polar-degrees-and-the-pairwise-rolling-center-inequality-on-the-physical-periodic-mouth.json report input
         if: ${{ !cancelled() }}
       - uses: actions/upload-artifact@v4
         if: always()
