@@ -25,6 +25,10 @@ for v in q['profiles']:
     row = dict(h_mm=v['h'], peak_difference_opposite_paths_mm=[2*x for x in peaks],
                relative_peak_change=[abs(x-y)/y for x,y in zip(peaks,peaks[1:])],
                relative_start_secant_change=abs(t-s)/s)
+    b = v['C']
+    fine, coarse = [-b/(b*b+u*u) for u in (s,t)]
+    row['slip_per_mm'] = dict(exact=-1/v['D'], secant_1p25deg=coarse, secant_0p625deg=fine,
+                              relative_secant=abs(coarse/fine-1), relative_to_formula=abs(fine*v['D']+1))
     for n, key in [(34,'coarse_mismatch_mm'),(50,'max_mismatch_mm')]:
         eps = v[key]
         pressure = p['kp']*eps

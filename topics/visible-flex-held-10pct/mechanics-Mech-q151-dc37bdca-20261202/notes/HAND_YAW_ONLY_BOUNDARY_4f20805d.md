@@ -120,6 +120,48 @@ $$
 
 **腕部稳轴带来的实测差别。** 在 0.6 mm 固定指距、下端自由的[去程 80° 原 4197 方向场](../results/contact_H060_fixed_free_out80_4197_stationary_on_actual_4096_sources_4f20805d.json)，两垫合力的轴向分量为 +0.0754608 N。允许壳沿轴平移时，这个分量就是总势对位移的导数，远离零。该腕稳场需要上极片提供支撑，不能直接套给仅规定端角的边界。此例采用原 G5/4096 场，精度及独立后继场分列于[局部反力表](H060_fixed_free_80_local_face_and_contact_moment_4f20805d.md)。
 
+### 无腕部支撑，能否从原位稳定地压住再起转
+
+前面的结论取逐角全局最低能量。若改问局部极小，有一个更强的起步判断。**在下列光滑条件下，从初始双切位置连续出发的微小正压力平衡，会沿横向滑动失稳。** 只要放开这个方向，单靠两指无摩擦轻触就留不住短轴。
+
+假定两处最近点均在接触片内部、孤立且非退化，外皮在最近点的正交切平面图以 $C^2$ 趋于自然外皮，自然面积对切平面的密度一致趋于连续的正密度，其他部位不接触。两极只限定所给去质心转角，壳可以整体平移。取平移参数 $s$ 为 mm，本段势能用 N·mm。软指在试变分中保持其当下位移，弹簧势不变，固定指距也适用。
+
+**连续面积罚。** 设每侧 $r=|P-c|$，$\eta=R-\min r>0$，$g=(R-r)_+$，$n=(P-c)/r$。在最近点切坐标 $z$ 内有
+
+$$
+ r=R-\eta+\tfrac12 z^\top H z+o(|z|^2),\qquad
+ H\longrightarrow H_0=R^{-1}I+\operatorname{diag}\bigl((p+\delta+h/2)^{-1},0\bigr).
+$$
+
+两个切轴依次趋于横向、轴向。前者曲率半径来自上面的赤道支撑函数，后者及混合曲率为零。令 $W=\int g\,dA_0$。将 $z=\sqrt{2\eta}\,H^{-1/2}y$ 代入，接触区趋于单位圆盘。圆盘内 $\int y_i^2\,dy=\pi/4$、$\int(1-|y|^2)\,dy=\pi/2$，一阶奇矩为零，因而
+
+$$
+ \frac{\int_{r<R} zz^\top dA_0}{W}\longrightarrow H_0^{-1},
+ \qquad \frac{\int gz\,dA_0}{W}=o(\sqrt{\eta}).
+$$
+
+平移平衡要求两指合力等大反向。把横向单位向量投影到这两力的公共正交平面再归一化，得 $v\to e_x$。每侧都满足 $v\cdot\int gn\,dA_0=0$。利用 $n(z)=n(0)+z/(R-\eta)+O(|z|^2)$，得 $v\cdot n(0)=o(\sqrt{\eta})$。直接固定 $v=e_x$ 可能遗漏这个条件。各指合力模为 $k_pW(1+o(1))$。在上节的平移 Hessian 中，首项用接触区的面积二阶矩，末项用 $W$。得到
+
+$$
+ \frac{D^2_v\Pi}{|F_+|+|F_-|}
+ \longrightarrow \frac{e_x^\top H_0^{-1}e_x}{R^2}-\frac1R
+ =-\frac1{b+\delta}<0.
+$$
+
+这里 $e_x$ 在极限切平面内取第一分量。近原位的受压平衡因而有负二阶方向。完全无压时分母为零，不能代入这个比值。
+
+**理想单边接触。** 设两个单位接触法向为 $n_i$，反力模为 $\lambda_i>0$，故可取同一个公共切向 $v$。平移 $sv$ 后，切面中的二次增量为 $z^\top H_i z/2+s\,v_{T,i}^\top z/R+s^2/(2R)$。对 $z$ 取极小，真实净隙打开 $a_i s^2/2+o(s^2)$，其中
+
+$$
+ a_i=1/R-v_{T,i}^\top H_i^{-1}v_{T,i}/R^2\longrightarrow 1/(b+\delta).
+$$
+
+要得到降能，另取两个支集不交、远离极片且在相应切点邻域恒为 1 的光滑材料函数 $\chi_i$。对中面取 $Y_s=Y+sv-s^2\sum_i\gamma_i\chi_i n_i$，$0<\gamma_i<a_i/2$。每个切点邻域的外皮也作同一常量平移，余隙为 $(a_i/2-\gamma_i)s^2+o(s^2)>0$，其余面由紧致性和严格净隙保持可行。整体平移不改变壳能，两处向球心的局部位移按原平衡虚功给出 $\Delta\Pi=-s^2\sum_i\lambda_i\gamma_i+o(s^2)<0$。
+
+四厚按 0.2 至 0.8 mm 排列，罚能极限系数为 −0.010332、−0.010321、−0.010311、−0.010300 mm⁻¹。由起步斜率 $L^2=b\delta$，也可用 $-b/(b^2+L^2)$ 求取。1.25° 至 0.625° 的割线代入后最大相邻差 0.00560%，细级与解析系数最大差 0.00187%。这些数字核对几何系数，未对受压平衡作数值延拓。[计算脚本](../scripts/H150_two_tangencies_error_transfer_4f20805d.py) · [四厚对照](../results/H150_two_tangencies_error_transfer_4f20805d.json)
+
+这是原位附近的条件性判断。已出现压窝、多个接触区、受摩擦或受横向支撑的壳须另算。有限个罚节点不具备面积矩的连续极限，受限位移空间也可能无法实现硬接触的局部变分。
+
 ### 几何数值与复算
 
 [原材料几何核对](../results/runs/48591541087/extension-1-H150-short-axis-tangency-check-the-natural-support-against-material-jets/output/actual_H150_zero_yaw_waist_support.json)（[运行 48591541087](https://github.com/Rogerhu12/math-research-public/actions/runs/48591541087)，提交 c32d029f69ffd341b24db47e6e6d9870819e60a7，[入口与几何哈希](../parameters/H150_zero_yaw_contact_equator_and_normal_radius_4f20805d.json)）给出20项支撑系数及 H*。用64/128/256个法向角反算材料角，与原肩位置、材料切向、二阶项及赤道高度的最大无量纲分量差为 4.0523e-15。H150 下短半宽 p=51.7936112 mm，δ=34.8936276 mm。

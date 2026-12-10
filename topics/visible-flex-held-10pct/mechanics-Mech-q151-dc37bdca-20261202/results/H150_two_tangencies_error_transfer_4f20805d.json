@@ -17,6 +17,13 @@
         0.0
       ],
       "relative_start_secant_change": 7.762705388400209e-05,
+      "slip_per_mm": {
+        "exact": -0.010331940585647731,
+        "secant_1p25deg": -0.010332711646184987,
+        "secant_0p625deg": -0.0103321333448405,
+        "relative_secant": 5.597114605326858e-05,
+        "relative_to_formula": 1.8656630007773956e-05
+      },
       "34": {
         "measured_center_error_mm": 1.905847015848917e-09,
         "pressure_MPa": 4.878968360573227e-07,
@@ -44,6 +51,13 @@
         0.0
       ],
       "relative_start_secant_change": 7.759365529839035e-05,
+      "slip_per_mm": {
+        "exact": -0.01032127670388048,
+        "secant_1p25deg": -0.010322045842411394,
+        "secant_0p625deg": -0.010321468982566103,
+        "relative_secant": 5.588931636224537e-05,
+        "relative_to_formula": 1.8629350916565812e-05
+      },
       "34": {
         "measured_center_error_mm": 1.7272947293761333e-09,
         "pressure_MPa": 4.421874507202901e-07,
@@ -71,6 +85,13 @@
         0.0
       ],
       "relative_start_secant_change": 7.756033702204654e-05,
+      "slip_per_mm": {
+        "exact": -0.010310634812391346,
+        "secant_1p25deg": -0.010311402036032678,
+        "secant_0p625deg": -0.010310826612378086,
+        "relative_secant": 5.580771321489486e-05,
+        "relative_to_formula": 1.8602151102387054e-05
+      },
       "34": {
         "measured_center_error_mm": 1.8548564729518181e-09,
         "pressure_MPa": 4.7484325707566544e-07,
@@ -98,6 +119,13 @@
         0.0
       ],
       "relative_start_secant_change": 7.752711210896736e-05,
+      "slip_per_mm": {
+        "exact": -0.01030001484323027,
+        "secant_1p25deg": -0.010300780159093347,
+        "secant_0p625deg": -0.01030020616624792,
+        "relative_secant": 5.572634529471543e-05,
+        "relative_to_formula": 1.8575023488898168e-05
+      },
       "34": {
         "measured_center_error_mm": 1.857181130778107e-09,
         "pressure_MPa": 4.754383694791954e-07,
