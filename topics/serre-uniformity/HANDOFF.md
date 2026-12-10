@@ -15,3 +15,13 @@
 本次实际同步：原生公库actual git pull --rebase：2026-12-10T04:49:24.015150+00:00已读58d8556729727724d796f805da495813f6ce95cd；run48414366706/job148897732742私库actual git pull --rebase：2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；三README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：cuspidal_tate_pairing_detects_actual_rational_and_quadratic_twist_ranks
+
+**R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist**（已证明）：[完整证明](results/R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist.md)。在原X_E(p)的真点P上，普适角cusp除子p整除及一次原单位非零残差给div(u)=pB、α=u(gP)/u(P)。Weil reciprocity和K的歧惯性证明Z=[gP]−[P]、其指定有理因子Z_m在加入标准Jac全部p挠点后仍非挠且模p本原；非标准角在原E全p塔与Q^(p)共同扩域中也保持。实际Q因子A_m和K二扭各rank≥φ(m)/2，原项目扭曲Jac rank≥(p−1)φ(m)。已完成131全纤维输出仅k=6650/20/800，故逐原曲线指定因子两侧Q秩各≥10、项目域秩≥2600，无需未知原E秩或类数前件。局部潜好比较为次数整除12的全分歧扩张，非误称必为二扭；这是几何必要条件，尚无相反秩上界。
+
+完整证明已由根与独立代理核对：普适div与专门化严格区分、成对角投影防迹抵消、F而非L上的标记下降、标准Jac在2/3也好、两符号与右H作用及Φ_p不可约均逐步证明。Cais–Conrad Theorem2.2/2.3原文已核；131数值只读既有两job输出，没有重跑。未用标准ns遗忘商的零点虚报秩矛盾。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T04:49:24.015150+00:00已读58d8556729727724d796f805da495813f6ce95cd；run48414366706/job148897732742私库actual git pull --rebase：2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

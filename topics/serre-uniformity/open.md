@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist**（已证明）：[完整证明](results/R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist.md)。在原X_E(p)的真点P上，普适角cusp除子p整除及一次原单位非零残差给div(u)=pB、α=u(gP)/u(P)。Weil reciprocity和K的歧惯性证明Z=[gP]−[P]、其指定有理因子Z_m在加入标准Jac全部p挠点后仍非挠且模p本原；非标准角在原E全p塔与Q^(p)共同扩域中也保持。实际Q因子A_m和K二扭各rank≥φ(m)/2，原项目扭曲Jac rank≥(p−1)φ(m)。已完成131全纤维输出仅k=6650/20/800，故逐原曲线指定因子两侧Q秩各≥10、项目域秩≥2600，无需未知原E秩或类数前件。局部潜好比较为次数整除12的全分歧扩张，非误称必为二扭；这是几何必要条件，尚无相反秩上界。
+
 此前完整页面保存在[2026-12-08-open-before-inverse_cubic_good_contact_and_the_actual_division_points_ordinary_quotient-7555ae2998c0.md](notes/2026-12-08-open-before-inverse_cubic_good_contact_and_the_actual_division_points_ordinary_quotient-7555ae2998c0.md)；未付量词均保留。
 
 **R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient**（已证明）：[完整证明](results/R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient.md)。原任K/任sign、p≡2(mod3)、J=a²t³（a2/3）、s=v_p(t)>0、原正规化子已达h：同一c=ap的真实三个CM标记、3处相反取向和p处norm kernel迫s≥h+1。原不变量伴随B:y²=x³−1728Δ、R=(c4,c6)在p同构Y²=X³+a⁴，R−原3挠点的形式深度恰s，故真实p可除指数恰s−1。每l≤s−1普通类群（全部pD处分裂）满射B[p^{(l−b)+}]；真实除点R=p^rQ满足v_p(J_Q)=3(s−r)，把旧固定曲线height成本提高为(n²−C log(2n)^8)(min(3(s−r)logp,n)−C)−C。故足大p且log den J≤(3−ε)p²logp时全部l≤s−1（含h）不缺层。覆盖旧3∤v_pJ之外的逆立方零余类，未假设原E正秩/旋转K等于M；伴随普通商本身可在无异常像的原曲线上实现，不能当绝对矛盾。

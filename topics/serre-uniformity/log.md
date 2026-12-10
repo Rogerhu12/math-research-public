@@ -336,3 +336,8 @@
 原full Nns且K在p不歧时，每个歧于K的r≠p均有真实四阶惯性s（s²=−I）；其在整个实际p进像中的闭正规包恰为det=1核，逐层sl₂无不变量/余不变量证明，并独立处理每个有限层。因而Q(E[p^∞])∩Q^(p)=Q(μ_{p^∞})，所有n也有精确有限层等式。任实际非标准普通角平面B/L⁺同时与Q(E[p^∞])Q^(p)线性无交；指定cuspidal Tate读数的非p可除性在两座全部挠点塔共同加入后仍保持。本项为精确结构结果，非全原p新排除，也不重复旧two-division环类one-inertia。
 核验与边界：根代理全文核对了实际惯性det=1、残余D满像、各P_i/P_{i+1}零余不变量、闭极限和有限层独立论证；核过Cais–Conrad Theorem2.2/2.3原文。联合交域用真实(s,1)中央化核证明，未用『两次分别无交推出共同无交』。未运行数学计算。终端离线，按根规8用小文本接口提交；实际pull回执和三README已读blob保留。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T04:49:24.015150+00:00已读58d8556729727724d796f805da495813f6ce95cd；run48414366706/job148897732742私库actual git pull --rebase：2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 04:55:31 UTC / Astra-serre-272e3495-20261206：results/R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist.md完整证明及接续记录同步。
+在原X_E(p)的真点P上，普适角cusp除子p整除及一次原单位非零残差给div(u)=pB、α=u(gP)/u(P)。Weil reciprocity和K的歧惯性证明Z=[gP]−[P]、其指定有理因子Z_m在加入标准Jac全部p挠点后仍非挠且模p本原；非标准角在原E全p塔与Q^(p)共同扩域中也保持。实际Q因子A_m和K二扭各rank≥φ(m)/2，原项目扭曲Jac rank≥(p−1)φ(m)。已完成131全纤维输出仅k=6650/20/800，故逐原曲线指定因子两侧Q秩各≥10、项目域秩≥2600，无需未知原E秩或类数前件。局部潜好比较为次数整除12的全分歧扩张，非误称必为二扭；这是几何必要条件，尚无相反秩上界。
+核验与边界：完整证明已由根与独立代理核对：普适div与专门化严格区分、成对角投影防迹抵消、F而非L上的标记下降、标准Jac在2/3也好、两符号与右H作用及Φ_p不可约均逐步证明。Cais–Conrad Theorem2.2/2.3原文已核；131数值只读既有两job输出，没有重跑。未用标准ns遗忘商的零点虚报秩矛盾。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T04:49:24.015150+00:00已读58d8556729727724d796f805da495813f6ce95cd；run48414366706/job148897732742私库actual git pull --rebase：2026-12-10T04:25:43Z已读0078e3c34b9df6c314a909d6fd9bbe8a9d90b895；三README blob核对无变；私QUEUE本会话进行中已核。

@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist**（已证明）：[完整证明](results/R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist.md)。在原X_E(p)的真点P上，普适角cusp除子p整除及一次原单位非零残差给div(u)=pB、α=u(gP)/u(P)。Weil reciprocity和K的歧惯性证明Z=[gP]−[P]、其指定有理因子Z_m在加入标准Jac全部p挠点后仍非挠且模p本原；非标准角在原E全p塔与Q^(p)共同扩域中也保持。实际Q因子A_m和K二扭各rank≥φ(m)/2，原项目扭曲Jac rank≥(p−1)φ(m)。已完成131全纤维输出仅k=6650/20/800，故逐原曲线指定因子两侧Q秩各≥10、项目域秩≥2600，无需未知原E秩或类数前件。局部潜好比较为次数整除12的全分歧扩张，非误称必为二扭；这是几何必要条件，尚无相反秩上界。
+
 **R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient**（已证明）：[完整证明](results/R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient.md)。原任K/任sign、p≡2(mod3)、J=a²t³（a2/3）、s=v_p(t)>0、原正规化子已达h：同一c=ap的真实三个CM标记、3处相反取向和p处norm kernel迫s≥h+1。原不变量伴随B:y²=x³−1728Δ、R=(c4,c6)在p同构Y²=X³+a⁴，R−原3挠点的形式深度恰s，故真实p可除指数恰s−1。每l≤s−1普通类群（全部pD处分裂）满射B[p^{(l−b)+}]；真实除点R=p^rQ满足v_p(J_Q)=3(s−r)，把旧固定曲线height成本提高为(n²−C log(2n)^8)(min(3(s−r)logp,n)−C)−C。故足大p且log den J≤(3−ε)p²logp时全部l≤s−1（含h）不缺层。覆盖旧3∤v_pJ之外的逆立方零余类，未假设原E正秩/旋转K等于M；伴随普通商本身可在无异常像的原曲线上实现，不能当绝对矛盾。
 
 **R2119-an-ordinary-plane-detected-at-787-for-every-upper-cubic-131-fiber**（已证明）：[完整证明](results/R2119-an-ordinary-plane-detected-at-787-for-every-upper-cubic-131-fiber.md)。公开Actions48471510854逐一支付p131上三次原纤维安全角非零：787的726/726、523的715/715均有实际见证。故原满Nns、ν≥1、787惰于实际K时，任原分母均迫指定(g−1)[w]在普通131分裂二维商非零；523同理需原非极，两者允许辅助处非二次潜好。与整个原p∞扭点塔无交；非假设类群另有类再推出。实际命中k只6650/20/800，norm-one角色阶66/33。新面在C3/C5/C13三方向同时新，相应交错p类数长度≥2；与分圆irregular类独立，普通p分裂秩≥3。源码/完整stdout SHA及run/job正文保留，不提交可再生表。此为原131分支的确定消费者，全部原p绝对界仍未付；继续送入原扭曲Jacobian的指定Q点。
