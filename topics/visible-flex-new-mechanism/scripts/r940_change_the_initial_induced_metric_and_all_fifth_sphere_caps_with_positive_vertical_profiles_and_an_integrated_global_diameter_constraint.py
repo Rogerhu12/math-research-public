@@ -6,7 +6,7 @@ from scipy.interpolate import BSpline
 from pathlib import Path
 from copy import copy
 from r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap import (
-    make_fields,boundary_path_envelope,DiskWorld,DiskAudit,Extension,TIMES,TAU,bank,at,tensor,Points,restore,Paths)
+    make_fields,boundary_path_envelope,reach_route_cloud,DiskWorld,DiskAudit,Extension,TIMES,TAU,bank,at,tensor,Points,restore,Paths)
 from r940_install_the_equal_arclength_waist_frame_of_the_changed_initial_world_on_the_complete_registered_spatial_chord_movie import CommonLengths
 from r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances import WaistContacts
 class HeightProfile:
@@ -311,8 +311,13 @@ def main(root,aux,out):
         trust=min(.34,1.15*trust) if good else .38*trust
         if trust<.015:break
     route=RouteTable(body,profile,data,19,limits);final=audit(c,route,33,62,181,(27,67),21)
+    record.update(independent=final,initial_diameter_certificate=profile.primitive_certificate(c[0]),kept=[[t,*p] for t,a in kept.items() for p in sorted(a)]);stamp()
     last=PhysicalHeight(body,profile,c);envelope=boundary_path_envelope(route.graph(last,data),rim,last)
     record['terminal_rim_registration']=envelope
+    if stages and 'initial_waist_speed_upper' in prev['moment_enclosures']:
+        speed=prev['moment_enclosures']['initial_waist_speed_upper'];record['initial_waist_speed_upper']=speed
+        record['conditional_reach_point_cloud']=(prev['conditional_reach_point_cloud'] if not np.any(c[0]) and 'conditional_reach_point_cloud' in prev else reach_route_cloud(last,speed))
+        print('CONDITIONAL REACH ROUTES OF THE NEW INITIAL HEIGHT WORLD',[(r['allowed_euclidean_position_error'],r['initial_rim_distance_upper'],r['common_free_metric_epsilon_lower']) for r in record['conditional_reach_point_cloud']['point_box_cases']],flush=True)
     print('FREE INITIAL INDUCED METRIC PATH ENVELOPE FOR ALL TERMINAL WAIST CLOCKS',envelope['initial_rim_intrinsic_upper_from_quadrature_paths'],envelope['complete_arclength_registration'],flush=True)
     record.update(independent=final,initial_diameter_certificate=profile.primitive_certificate(c[0]),
                   kept=[[t,*p] for t,a in kept.items() for p in sorted(a)]);stamp()

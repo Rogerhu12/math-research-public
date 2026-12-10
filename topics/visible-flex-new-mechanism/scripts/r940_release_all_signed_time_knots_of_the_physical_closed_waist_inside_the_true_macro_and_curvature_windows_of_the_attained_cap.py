@@ -94,6 +94,35 @@ def contact_jac(z,DD,r):
     for m,same in ((np.ones(3),True),(mirror,False)):
         nearest(X+r*n,b*m,dX+r*dn,db*m[None,:,None],2*r,same)
     return np.array(vals),np.array(jac).reshape(-1,DD.shape[-1])
+def initial_radial_radius(root,scale):
+    """A directed disk about the half-turn center contained in the actual initial waist."""
+    import hashlib
+    import numpy as np
+    from flint import arb
+    from r940_enclose_the_two_true_curvature_radius_endpoints_of_a_material_turning_profile_on_the_changed_closed_equal_speed_waist import ar,bounds,out
+    file=next(root.rglob('frozen-closed-polynomial-cap-and-mass.npz'))
+    if hashlib.sha256(file.read_bytes()).hexdigest()!='6294025bcd79e5f60379490a225512f5602a152249345c412e8a860c510470ae':
+        raise ValueError('wrong actual Fourier waist')
+    q=np.load(file);m=q['horizontal_modes'];entries=q['H'][0,0]
+    if np.any(m%2!=1) or np.any(entries.imag):raise ValueError('the real centered odd-mode class is required')
+    c={1:arb(1)}
+    for k,v in zip(m,entries.real):c[int(k)]=c.get(int(k),arb(0))+ar(float(v))
+    d={}
+    for j,x in c.items():
+        for k,y in c.items():
+            if j>=k:d[j-k]=d.get(j-k,arb(0))+x*y
+    # Half turn and reflection reduce the absolute-square radius to a cosine series on a quadrant.
+    n=512;bottom=None
+    for i in range(n):
+        th=arb.pi()*bounds(ar(i),ar(i+1))/(2*n)
+        b=d[0]+2*sum((v*(k*th).cos() for k,v in d.items() if k),arb(0))
+        b=b.lower()
+        if bottom is None or b<bottom:bottom=b
+    if not bottom>0:raise ArithmeticError('initial centered squared radius not bounded away from zero')
+    short_axis=abs(sum((((-1)**((k-1)%4//2))*v for k,v in c.items()),arb(0)))
+    vmax=scale*sum((abs(k)*abs(v) for k,v in c.items()),arb(0))
+    return out(scale*bottom.sqrt())[0],out(scale*short_axis)[1],out(vmax)[1]
+
 def signed_angular_data(root,aux,rim,c):
     from flint import arb,ctx
     from r940_enclose_the_two_true_curvature_radius_endpoints_of_a_material_turning_profile_on_the_changed_closed_equal_speed_waist import terminal_box,initial_lower,ar,bounds,two_versions,out
@@ -110,7 +139,10 @@ def signed_angular_data(root,aux,rim,c):
             S[j]+=h*rho*th.sin()*v*B[j];C[j]+=h*rho*th.cos()*v*B[j];Q[j]+=h*rho*v*v*B[j]
         local.append([out(rho)[0]]+[out(v) for v in dp])
     # Inputs to the finite optimizer are outward-rounded binary numbers; certification below recomputes the inequalities in exact rationals.
-    return dict(initial_radius_lower=out(R0)[0],required_radius=out(R)[1],waist_support_cells=local,
+    ins,axis,vmax=initial_radial_radius(root,scale);eps=ar(Fraction(1,1000000));K=((1+eps)/(1-eps)).sqrt()
+    drift=out((P*scale)*(K-1)/(2*(K+1)))[1]
+    return dict(initial_waist_speed_upper=vmax,initial_centered_inradius_lower=ins,initial_short_axis_upper=axis,one_foot_half_turn_error_upper=drift,
+                initial_radius_lower=out(R0)[0],required_radius=out(R)[1],waist_support_cells=local,
                 short_weights=[out(x) for x in S],long_weights=[out(x) for x in C],long_quadratic=[out(x)[1] for x in Q])
 def confirm(c,d,budget):
     Q=Fraction.from_float;r=Q(d['required_radius']);r0=Q(d['initial_radius_lower']);rmin=None;orient=None
@@ -125,7 +157,10 @@ def confirm(c,d,budget):
     def lin(k):return sum(z*Q(q[0 if z>=0 else 1]) for z,q in zip(v,d[k]))
     marked=Fraction('0.62127229997')+lin('short_weights')-Fraction(3,10)*Fraction(budget['diameter_upper'])
     unmarked=Fraction('0.31017')+lin('long_weights')-sum(z*z*Q(w)/2 for z,w in zip(v,d['long_quadratic']))
+    every_shift=marked+Q(d['initial_centered_inradius_lower'])-Q(d['initial_short_axis_upper'])
+    every_clock=every_shift-Q(d['one_foot_half_turn_error_upper'])
     return dict(certified=bool(min(rmin,orient,marked,unmarked)>0),radius_margin=str(rmin),orientation=str(orient),
+                every_equal_arclength_phase_marked_margin=str(every_shift),every_one_ppm_waist_clock_marked_margin=str(every_clock),
                 marked_margin=str(marked),unmarked_margin=str(unmarked))
 
 def derivative_check(W,rim,c,m,sigma,co):
@@ -248,6 +283,99 @@ def periodic_shift_envelope(D,arcs,terminal,inflation):
     return dict(free_initial_and_terminal_relative_metric_budget=1e-6,endpoint_pair_drift_allowance=drift,
                 permitted_intrinsic_distortion=inflation,orientations=ans,
                 numerical_margin_after_arbitrary_waist_clock=min(v['least_worst_additive_route_defect'] for v in ans)-drift)
+def reach_route_cloud(world,speed_upper,radius=Fraction(9,50),n=96):
+    """Conditional reach and point-box test with integer weights on the entire initial reflected surface."""
+    from math import ceil,comb
+    from scipy.spatial import cKDTree
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import dijkstra
+    step=1<<16;unit=1<<28
+    # These fixed material nodes and their reflected partners are on the same complete closed surface.
+    boundary=np.c_[np.zeros(n),np.arange(n)/n];pieces=[boundary]
+    for j in range(22):
+        rr=np.sqrt((j+.45)/22.);count=max(11,round(n*rr));pieces.append(np.c_[np.full(count,1.-rr**2),(np.arange(count)+(.21+.137*j)%1)/count])
+    sample=np.vstack(pieces)
+    def coords(t,points):
+        parts=[]
+        for j in range(0,len(points),217):parts.append(world.any(t,points[j:j+217]).z[:,0].copy())
+        return np.vstack(parts)
+    upper=coords(0.,sample);mid=upper[:n].copy();mid[:,2]=0.
+    if np.max(abs(upper[:n,2]-upper[0,2]))>1.e-8 or upper[0,2]<=0:raise ValueError('missing centered cylindrical waist')
+    cloud=np.vstack((upper,upper*[1.,1.,-1.],mid))
+    term=coords(1.,boundary);X=np.rint(step*cloud).astype(np.int64);Y=np.rint(step*term).astype(np.int64)
+    if np.max(abs(X))>=step*100 or np.max(abs(Y))>=step*100:raise ValueError('integer point range is unexpected')
+    def rootint(q,up):
+        a=np.floor(np.sqrt(q)).astype(np.int64)
+        a-=a*a>q;a+=(a+1)*(a+1)<=q
+        if np.any(a*a>q) or np.any((a+1)*(a+1)<=q):raise ArithmeticError('integer square root failed')
+        return a+(up&(a*a<q))
+    pairs=cKDTree(X/step).query_pairs(float(1.87*radius),output_type='ndarray')
+    d=X[pairs[:,0]]-X[pairs[:,1]];chord=rootint(np.sum(d*d,axis=1),True)
+    ii,jj=np.triu_indices(n,1)
+    def best_chord(A):
+        d=A[ii]-A[jj];length=rootint(np.sum(d*d,axis=1),False);m=np.argmax(length)
+        return int(length[m]),(int(ii[m]),int(jj[m]))
+    j0,p0=best_chord(X[:n]);jt,pt=best_chord(Y)
+    # The first sixteen Taylor coefficients and a rational geometric tail dominate arcsin on [0,1).
+    limit=int(Fraction(19,10)*radius*step)
+    table=np.ones(limit+1,dtype=np.int64)
+    coef=[Fraction(comb(2*k,k),4**k*(2*k+1)) for k in range(17)]
+    for k in np.unique(np.concatenate([chord+2*d for d in (2,8,32,128,512,1024,2048)])):
+        if k>limit:continue
+        a=Fraction(int(k),step)/(2*radius);a2=a*a
+        s=coef[-1]/(1-a2)
+        for q in reversed(coef[:-1]):s=q+a2*s
+        table[k]=max(1,ceil(2*radius*a*s*unit))
+    # Direct adjacent arcs use the true frozen trigonometric speed bound and pi<355/113.
+    h=ceil(unit*2*Fraction(355,113)*Fraction.from_float(float(speed_upper))/n)
+    ids=np.arange(n);clockwise=np.abs(ids[:,None]-ids[None,:]);seam=h*np.minimum(clockwise,n-clockwise)
+    rows=[]
+    for err in (2,8,32,128,512,1024,2048):
+        k=chord+2*err;mask=k<=limit;p=pairs[mask];w=table[k[mask]]
+        if len(X)*int(np.max(w,initial=0))>=2**52:raise ArithmeticError('integer graph range exceeds exact floating point addition')
+        graph=coo_matrix((np.r_[w,w],(np.r_[p[:,0],p[:,1]],np.r_[p[:,1],p[:,0]])),shape=(len(X),len(X))).tocsr()
+        lengths,pred=dijkstra(graph,directed=False,indices=ids,return_predecessors=True)
+        for j in range(n):
+            dest=np.flatnonzero(np.isfinite(lengths[j])&(np.arange(len(X))!=j));src=pred[j,dest]
+            if np.any(src<0) or lengths[j,j]!=0:raise ArithmeticError('invalid finite predecessor tree')
+            paid=np.asarray(graph[src,dest]).ravel().astype(np.int64)
+            if np.any(paid<=0) or np.any(lengths[j,src]+paid!=lengths[j,dest]):
+                raise ArithmeticError('an initial upper distance has no verified integer route')
+        D=np.minimum(lengths[:,:n],seam).astype(np.int64)
+        for i in range(n):D=np.minimum(D,D[:,i,None]+D[None,i,:])
+        d10=np.roll(D,-1,axis=0);d01=np.roll(D,-1,axis=1)
+        twice=2*h+np.minimum(D+np.roll(d10,-1,axis=1),d10+d01);imax=np.unravel_index(np.argmax(twice),twice.shape)
+        U=Fraction(int(twice[imax]),2*unit);l0=Fraction(j0-2*err,step);lt=Fraction(jt-2*err,step)
+        ratio=lt/U;needed=(ratio**2-1)/(ratio**2+1)
+        star=None
+        for stride in (12,8,6,4,3,2,1):
+            sub=ids[::stride];a=lengths[sub];finite=np.all(np.isfinite(a),axis=0)
+            if not np.any(finite):continue
+            maximum=np.full(len(X),np.inf);maximum[finite]=np.max(a[:,finite]+np.roll(a[:,finite],-1,axis=0),axis=0)+stride*h
+            for center in np.argsort(maximum)[:12]:
+                if not np.isfinite(maximum[center]):break
+                bound=Fraction(int(maximum[center]),unit)
+                if l0<10*radius or lt**2*999999<=bound**2*1000001:continue
+                paths=[];needed_ids=set(p0)
+                for j in sub:
+                    point=int(center);chain=[point]
+                    while point!=j:
+                        point=int(pred[j,point])
+                        if point<0 or len(chain)>len(X):raise ArithmeticError('the short center route did not reach its boundary foot')
+                        chain.append(point)
+                    paths.append(chain);needed_ids.update(chain)
+                witness=dict(center_node=int(center),boundary_stride=stride,pair_diameter_upper=str(bound),
+                             physical_initial_points_to_enclose=sorted(map(int,needed_ids)),routes=paths)
+                if star is None or len(needed_ids)<len(star['physical_initial_points_to_enclose']):star=witness
+        rows.append(dict(allowed_euclidean_position_error=str(Fraction(err,step)),initial_marked_chord_lower=str(l0),
+                         terminal_marked_chord_lower=str(lt),initial_rim_distance_upper=str(U),
+                         common_free_metric_epsilon_lower=str(max(needed,0)),tight_arc_pair=list(map(int,imax)),
+                         exact_one_ppm_conditional_exclusion=bool(l0>=10*radius and needed>Fraction(1,1000000)),
+                         used_edges=len(w),one_center_witness=star))
+    return dict(conditional_initial_reach=str(radius),dyadic_point_units=step,integer_length_units=unit,
+                actual_parameter_nodes=sample.tolist(),rounded_points=X.tolist(),rounded_terminal_waist=Y.tolist(),
+                initial_chord_nodes=list(p0),terminal_chord_nodes=list(pt),arc_integer_upper=h,point_box_cases=rows)
+
 def boundary_path_envelope(graph,rim,world):
     """Largest initial rim distance allowed by actual cap routes for any onto rim registration."""
     from scipy.sparse.csgraph import shortest_path
@@ -373,7 +501,11 @@ def main(root,aux,out):
                 print('TRUE SIGNED MACRO WAIST AND WHOLE POLAR WORLD ACCEPTED AT ALL THE MATERIAL TIME KNOTS',row,flush=True);break
         trust=min(.037,trust*1.16) if accepted else .42*trust
         if trust<.001:break
-    final=audit(V,37,68,203,(29,77),24);record['terminal_rim_registration']=boundary_path_envelope(P0,rim,V);record.update(independent=final,kept=[[t,*p] for t,q in kept.items() for p in sorted(q)]);stamp()
+    final=audit(V,37,68,203,(29,77),24);record.update(independent=final,kept=[[t,*p] for t,q in kept.items() for p in sorted(q)]);stamp()
+    record['terminal_rim_registration']=(record['initial_rim_registration'] if np.array_equal(c[-1],np.array(record['base_angular_controls'])[-1]) else boundary_path_envelope(P0,rim,V))
+    physical_cloud=reach_route_cloud(V,directed['initial_waist_speed_upper']);record['conditional_reach_point_cloud']=physical_cloud
+    print('INITIAL REACH AND EVERY ONTO WAIST CLOCK FROM VERIFIED INTEGER PATHS THROUGH ROUNDED ACTUAL POINTS',[(r['allowed_euclidean_position_error'],r['initial_rim_distance_upper'],r['common_free_metric_epsilon_lower'],None if r['one_center_witness'] is None else len(r['one_center_witness']['physical_initial_points_to_enclose'])) for r in physical_cloud['point_box_cases']],flush=True)
+    stamp()
     print('INDEPENDENT SIGNED WHOLE-TIME ANGLE CONTROL AND EVERY REAL WORLD TEST',len(record['steps']),final['gram'],final['focus'],
           final['contact'],final['network_peak'],final['energy_peak'],final['worst_focal'],flush=True)
 if __name__=='__main__':main(*(Path(p) for p in __import__('sys').argv[1:4]))
