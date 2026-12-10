@@ -341,3 +341,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 626 — 软指自由端两个邻点的归档回读
 
 [626输入](notes/batch626_H080_two_neighbour_state_pointers_and_archive_checks_4f20805d.json)。按604的两个原模板只填expected_execution、archive、solver_step三个实际字段。计划7c8f2105…/d1b15feb…，先核原始归档、此前两步的同点重放和所有新增决定，再读新场。两个stop均3659 B/c16922b5…；状态指针分别ffba45c5…、9e0eaf3c…，不能由指针推断源或应变。
+
+## Batch 627 — 已存模型的步长尺度
+
+[627原记录和方法](notes/batch627_H080_sync657_shift_and_future_H040_block_directions_4f20805d.json)。代数只读a370f622…用原598档及622实件，量纲按‖Wδ‖为壳场系数、末两位为手指行程mm，物理点仍须用实际变形场求出。另附H4返105°尚未绑定的40步块近似：原619真实前缀、已存方向、材料接续、原Armijo不变，只在全新方向记录处提议。独立回读核每个总梯度、实际步、半径与决策。仅静态检查，不是新的壳体数值实测。

@@ -1,0 +1,14 @@
+{
+  "name": "inspect-H080-sync657-saved-652-models-and-W-step-scale",
+  "script": "inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.json",
+    "--plan-sha256",
+    "c26b1877d8939644823f97fc05303a5b68d96a1aa392461be6dbfe492852b66d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

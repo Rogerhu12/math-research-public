@@ -1,29 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 626,
+  "batch": 627,
   "jobs": [
     {
-      "name": "read-H080-free265-after-second-parent-and-505-paired-tiles",
-      "script": "read_H080_neighbours_after_the_registered_second_parent_replay_4f20805d.py",
+      "name": "inspect-H080-sync657-saved-652-models-and-W-step-scale",
+      "script": "inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free265_after_the_registered_second_parent_and_505_paired_tiles_4f20805d.json",
+        "{task}/parameters/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.json",
         "--plan-sha256",
-        "7c8f2105dea7d6f816c6786d0aca88431a8b00f157fd6e929e23c1da5f73095e",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-free275-after-second-parent-and-3827-paired-tiles",
-      "script": "read_H080_neighbours_after_the_registered_second_parent_replay_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_free275_after_the_registered_second_parent_and_3827_paired_tiles_4f20805d.json",
-        "--plan-sha256",
-        "d1b15feb9fbb3abb60702407cb6bc013422fa8150f05b0dfde0d40ed6aa2e8e2",
+        "c26b1877d8939644823f97fc05303a5b68d96a1aa392461be6dbfe492852b66d",
         "--grid-dir",
         "{grid}",
         "--out",

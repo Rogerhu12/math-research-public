@@ -1058,7 +1058,7 @@ def main():
                 raise ValueError("Changed original payload or location record: " + item["path"])
             if "sha256" in item and hashlib.sha256(raw).hexdigest() != item["sha256"]:
                 raise ValueError("Changed original export SHA-256: " + item["path"])
-            # The producer member SHA is checked for every existing or restored result before sealing.
+            # Verify all digests before sealing.
             return True
         if len(raw) != item["bytes"] or hashlib.sha256(raw).hexdigest() != item["sha256"] or blob != item["git_blob"]:
             raise ValueError("Existing local body differs from the archived original: " + item["path"])
@@ -1158,6 +1158,7 @@ if __name__ == "__main__":
             "read-H080-sync657-615-verified-solver-error",
             "read-H040-return105-70-real-steps-predict-held-out-gradients",
             "read-H040-return105-stored-positive-block-model-on-70-steps",
+            "inspect-H080-sync657-saved-652-models-and-W-step-scale",
             "read-H060-original-M28-recorded-runtime-and-frozen-source-identities"):
         print("This read-only administrative job does not consume numerical archive bodies.")
     else:

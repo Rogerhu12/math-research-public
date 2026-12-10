@@ -1,0 +1,241 @@
+{
+  "schema": "q151-H080-same-ray-measurement-design-and-unbound-H040-blocks-v1",
+  "physical_job": [
+    48449894208,
+    148823173966,
+    "eef1a7c87f99e83700774e97b8b7230296946455"
+  ],
+  "actual_readback": [
+    48501675991,
+    148997301220,
+    "c688586eb0f808db3684b1cf4fcf654ca686f589"
+  ],
+  "source": {
+    "path": "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_directions_001.json",
+    "bytes": 39896,
+    "sha256": "8ccbea5d54a9a340639835f6fb23edd4b2adc301322deec5f68fd30041c595b4",
+    "git_blob": "8f62ffe314ada3f7aabe3878ecc4c83a8ba467ef",
+    "ref": "c0b1dac645221c362bb7656a334942f3f2a932b7"
+  },
+  "observations": [
+    {
+      "i": 48,
+      "norm": 9.882295980930456e-11,
+      "delta": "9bbddcf2ee2bfd1dd3ed28abd825629fc4541efc40c56c222bba653f49711e30",
+      "shift": 343650851.5856091,
+      "radius": 1e-8,
+      "norm_over_radius": 0.009882295980930456,
+      "slope_Nmm": -3.356091806442467e-12,
+      "curvature_Nmm": 5.362619289328951e-18,
+      "shift_fraction": 0.9999984024991804,
+      "directional_curvature": 549.1124009059013
+    },
+    {
+      "i": 49,
+      "norm": 9.882931675342887e-11,
+      "delta": "7680d803e8f64cec0defb738381c94e7f462b15d8aa248f1a25fbc3a6c5a484d",
+      "shift": 343628319.2485229,
+      "radius": 1e-8,
+      "norm_over_radius": 0.009882931675342887,
+      "slope_Nmm": -3.3563023265639423e-12,
+      "curvature_Nmm": 4.172666918062461e-18,
+      "shift_fraction": 0.9999987560719852,
+      "directional_curvature": 427.21071105346806
+    },
+    {
+      "i": 50,
+      "norm": 9.882917632171106e-11,
+      "delta": "50e44193f3acbd31054112b3c0f639a3ea9a754df0884e26ab9e2d80c76c6e0d",
+      "shift": 343628381.8312996,
+      "radius": 1e-8,
+      "norm_over_radius": 0.009882917632171107,
+      "slope_Nmm": -3.356293388748774e-12,
+      "curvature_Nmm": 4.1678032975618205e-18,
+      "shift_fraction": 0.9999987592875542,
+      "directional_curvature": 426.7139710293367
+    },
+    {
+      "i": 51,
+      "norm": 9.882908945860908e-11,
+      "delta": "c984d962565bbc68f32dde4fbab78cd7822096fb91864fe56a5e6983811fcf12",
+      "shift": 343628256.43230873,
+      "radius": 1e-8,
+      "norm_over_radius": 0.009882908945860908,
+      "slope_Nmm": -3.3562862701935082e-12,
+      "curvature_Nmm": 4.1684596798397085e-18,
+      "shift_fraction": 0.9999987574768968,
+      "directional_curvature": 426.78192390963073
+    },
+    {
+      "i": 52,
+      "norm": 9.882893065293372e-11,
+      "delta": "dc75e8c38f72b64205e0e26877029a70679662682cf6d71e5576ae100aca9d2e",
+      "shift": 343628382.49016255,
+      "radius": 1e-8,
+      "norm_over_radius": 0.009882893065293372,
+      "slope_Nmm": -3.356276708684516e-12,
+      "curvature_Nmm": 4.167945734891864e-18,
+      "shift_fraction": 0.9999987594143649,
+      "directional_curvature": 426.73067577562915
+    }
+  ],
+  "identity": "For the untruncated shifted equation (H+lambda I)delta=-g, delta^T H delta+lambda||delta||^2=-delta^Tg. Compare the two contributions separately. No assumption of an exact solve.",
+  "proposal": "On the unchanged ray, the quadratic minimum uses t=min(R/||delta||,-slope/curvature) for positive curvature. For nonpositive curvature use the boundary. Require inward rounding, descent and a predicted improvement. A candidate is not a measured step.",
+  "scheduled": [
+    {
+      "path": "scripts/propose_H080_sync657_along_the_original_shifted_direction_4f20805d.py",
+      "bytes": 3938,
+      "sha256": "787ec060f8883a700bda5a2d211e9911605cacd55343933786771031792428c0",
+      "git_blob": "994e3e86430d500cd06e83e7852b42a3d79551e6",
+      "ref": "96273aa99e91033bb73f0f612adabf84d80e60cd"
+    },
+    {
+      "path": "scripts/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.py",
+      "bytes": 16925,
+      "sha256": "a370f6223dfcf7879347bc99db80f38238d0f91c3c1a7dd7afccd533173fd98a",
+      "git_blob": "5b3cac7cb6e9c35c4924c571e48ce338f83b9303",
+      "ref": "96273aa99e91033bb73f0f612adabf84d80e60cd"
+    },
+    {
+      "path": "parameters/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.json",
+      "bytes": 2751,
+      "sha256": "c26b1877d8939644823f97fc05303a5b68d96a1aa392461be6dbfe492852b66d",
+      "git_blob": "8bb846e29e2e0f8612223bf4cab956c9675512a6",
+      "ref": "96273aa99e91033bb73f0f612adabf84d80e60cd"
+    },
+    {
+      "path": "parameters/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d_job.json",
+      "bytes": 444,
+      "sha256": "40cb28d9d8891557c183f549d248b4bb8f9bcdf6225908db3f12297322aff1cd",
+      "git_blob": "2a6ba278577e53f6aaf1ad68e17e5a1da0d3c65b",
+      "ref": "96273aa99e91033bb73f0f612adabf84d80e60cd"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 580,
+    "sha256": "d94d493b75626b053124158a79d6f4e7900c8d4bb0e69477e3ef29313357ca0e",
+    "git_blob": "c53c06b9da165fba4ecc6cf925f8bd2f0d865744"
+  },
+  "physical_status": "No new iterate is scheduled by this inspection. Retain the current i52 trial, original paired-work test, active coordinates and shell material. A coefficient-space norm is not a physical pad displacement.",
+  "unbound_H040": {
+    "schema": "q151-unbound-H040-return105-after-recorded-619-replay-v1",
+    "scope": "Proposals only, no new measured material states",
+    "physical_source": [
+      48499619982,
+      148990442649,
+      "f5f1e3a63001f78505355693b1a4147a00527ebe"
+    ],
+    "policy_source": {
+      "ref": "2f89792e841cb4477fc25b0dc8ba6672393dc282",
+      "path": "results/runs/48502768133/extension-1-read-H040-return105-stored-positive-block-model-on-70-steps/output/H040_positive_block_total_secants_held_out_actual_audit.json",
+      "bytes": 34327,
+      "sha256": "9acbe6d6d7b1b496358b3d9d1c12f5880385c75fef7e946d377e0ade7ab173a7",
+      "git_blob": "2d4446d078135cafe4e54446456ee0836778d293"
+    },
+    "files": [
+      {
+        "path": "scripts/use_H040_return105_positive_TOTAL_blocks_only_for_new_directions_4f20805d.py",
+        "bytes": 9862,
+        "sha256": "4fc0b39f73cb91b25d0262eb3525c124079f9c8b9f5adcf215c5ff2e9809a094",
+        "git_blob": "1aa561669c9e56ca73b2c8bfdec0c61f697bb8c6"
+      },
+      {
+        "path": "scripts/contact_H040_return105_use_positive_measured_blocks_after_the_619_archive_4f20805d.py",
+        "bytes": 5277,
+        "sha256": "cd07161edfae0a40fd461f54034a969c1180b15e5d0fc8293e95575ec51e7b09",
+        "git_blob": "7055bac6029fe7805e5088ce99d326910ae308da"
+      },
+      {
+        "path": "scripts/read_H040_return105_after_new_positive_TOTAL_block_directions_4f20805d.py",
+        "bytes": 8826,
+        "sha256": "13daa3a218955f11ca8d5d641e6675acb18b4283bd778eff8cd2cc93f5eb3956",
+        "git_blob": "05cb6a1efb6c8b1cb2ca4ca0b0a0b6f00b128940"
+      },
+      {
+        "path": "parameters/contact_H040_return105_use_positive_measured_blocks_after_the_619_archive_4f20805d_template.json",
+        "bytes": 3546,
+        "sha256": "938e014234554f25db97dfb4367108dc0ac16db6dd98b6ef13be633678d30eb7",
+        "git_blob": "ff247b995a2cf63b2ee1016fb26a729e1ab843dc"
+      },
+      {
+        "path": "parameters/read_H040_return105_after_new_positive_TOTAL_block_directions_4f20805d_template.json",
+        "bytes": 1477,
+        "sha256": "ed15a91831a10243b03b7510700b1fa65fab2e41eba6dc9b6efdace5c9f345eb",
+        "git_blob": "ed3e09af415301e4cc703d76c01c552de8a2d55a"
+      }
+    ],
+    "prior_helpers": [
+      {
+        "path": "scripts/contact_H040_return105_positive_material_search_after_the_measured_direction_mismatch_4f20805d.py",
+        "bytes": 14586,
+        "sha256": "43df6036e512a8caae16ee80115024f6333529a6c0e916ad04428e6fa74e8132",
+        "git_blob": "e0591efb2680fc44a27441deae200e78c4a99d59"
+      },
+      {
+        "path": "scripts/propose_H040_return105_recent_total_gradients_at_the_unique_new_direction_record_4f20805d.py",
+        "bytes": 21109,
+        "sha256": "88a6b6a4e537571ab54e554624e44a16044026318cb616839beaf6ce8289cfab",
+        "git_blob": "997922d02a66aca300cea643f53fcc6bcb32bdfc"
+      },
+      {
+        "path": "scripts/contact_H040_return105_resume_recent_total_gradients_with_the_unique_direction_record_4f20805d.py",
+        "bytes": 14413,
+        "sha256": "bc996027687b5737a867a1059a10b4f8f6dafce0dd4f6bd92dca2e5d53dd030d",
+        "git_blob": "4374873a1c2fdd6674caf6c04f6f957e5ba4c83e"
+      },
+      {
+        "path": "scripts/contact_H040_return105_expand_only_new_total_direction_radii_after50_4f20805d.py",
+        "bytes": 11145,
+        "sha256": "cbd2ed6225da7288c5c901f0e2af47e73ccbcfbf4c3de4e95da53005503cec33",
+        "git_blob": "994103c0ed7396df9f6a07701136c3257b724f88"
+      },
+      {
+        "path": "scripts/contact_H040_return105_continue_with_the_verified_identical_synchronous_frame_4f20805d.py",
+        "bytes": 4639,
+        "sha256": "92ff30a8977a450d9c481db1144af7ba5d00fde57b9853ba10dc6c55fae2876b",
+        "git_blob": "11fd36233ad4badcb7a3469e6eed1c35a532ab42"
+      },
+      {
+        "path": "scripts/read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+        "bytes": 4511,
+        "sha256": "7724adae3b4efd8d89bd2f8966a35d07f3b63d89f540aca005ebef8a8b5c5abd",
+        "git_blob": "e4d51db55916e12af7c6b43fc6c16ff56c381c7f"
+      },
+      {
+        "path": "scripts/contact_H040_return105_measured_model_quality_radius_4f20805d.py",
+        "bytes": 10916,
+        "sha256": "be5a44fa9dc1a4c91d97f971148afdc6f2789293cce3fddb684ac1d323163441",
+        "git_blob": "f1192bc51cb90237f9abe46de79ec0e253ed1109"
+      },
+      {
+        "path": "scripts/read_H040_return105_recent_total_gradients_after_the_unique_direction_record_fix_4f20805d.py",
+        "bytes": 26185,
+        "sha256": "05106875f342a64fa8677d6c88cc00e9b7fb8950a6c6f6329ee25cc3e855d785",
+        "git_blob": "2ccbaf5cd56024c9dbb9d5aa7edc2036cf58e9b9"
+      },
+      {
+        "path": "scripts/read_H040_return105_actual_future_radius_policy_and_original_total_models_4f20805d.py",
+        "bytes": 8244,
+        "sha256": "69a1e5bfda7ee448febe018e28608b76d38e6dca92092a2fb77449af6e45add0",
+        "git_blob": "90a4b68d200595d33690cc6fd77467d7696cd5c2"
+      }
+    ],
+    "checks": {
+      "writer": true,
+      "writer_record": true,
+      "history_anchor": true,
+      "old_radius_owner": true,
+      "past_epoch": true,
+      "reader_matches_material_record": true,
+      "master_h4_fixed": true
+    },
+    "design": [
+      "Continue the accepted field exactly, including any committed direction and its unfinished trial. Next unrecorded directions may use the new method; if history or a proposed model is unavailable, call the original method. No line-search change.",
+      "The direction model uses the most recent 40 accepted reduced displacement steps and 41 registered gradients including contact. The last pair uses the current TOTAL, never an archived shell-only difference. SVD relative cut 1e-6, positive cut 1e-9, complement 16. Use the original radius and original model-quality feedback on true Armijo trials.",
+      "Archive the 40 actual steps and changes, Q, B, gradient, direction and a signed model with its measured parent identity. Retain old record names for earlier directions only. Independently check historical gradients, model equation, radius, stored decisions and updates at readback. No claim of a bitwise repeated factorization."
+    ],
+    "validation": "Static source and registration checks only. Binding requires a real 619 receipt, previous model audit, matching ZIP, matching first source, plan and job, and the exact retained pressure-source registration. No solver job is launched by this registration."
+  },
+  "scope_of_dispatch": "One algebra-only job; two administrative recovery paths add only its exact CASE. Prior restore procedure unchanged for all physical calculations."
+}

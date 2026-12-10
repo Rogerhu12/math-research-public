@@ -1,0 +1,57 @@
+{
+  "schema": "q151-H080-sync657-622-model-and-original-W-scale-v1",
+  "case": "inspect-H080-sync657-saved-652-models-and-W-step-scale",
+  "entry": [
+    "scripts/inspect_H080_sync657_saved_coupled_models_and_original_W_steps_4f20805d.py",
+    "a370f6223dfcf7879347bc99db80f38238d0f91c3c1a7dd7afccd533173fd98a"
+  ],
+  "reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ],
+  "physical": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33"
+  ],
+  "core": [
+    "scripts/continue_H080_sync657_in_its_saved_allowed_basis_from_positive32_sources_4f20805d.py",
+    "7a990c7c80e4d2ebdbf015869854705f402d55bc3aa297ebd14ff6269a073abc"
+  ],
+  "direction": [
+    "scripts/contact_phase_fine_trust_4f20805d.py",
+    "2bc104bf1ad538264fac8eb68cf0803c2d363c541fc61e753a72257dca464a6a"
+  ],
+  "proposal": [
+    "scripts/propose_H080_sync657_along_the_original_shifted_direction_4f20805d.py",
+    "787ec060f8883a700bda5a2d211e9911605cacd55343933786771031792428c0"
+  ],
+  "readback": [
+    "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/actual_H080_sync657_saved_basis_positive32_epoch.json",
+    "ef1198bc1d8ea6bad93731f50b61cc1e0650d9325cc4f2236b37605e4df74bf9"
+  ],
+  "restore": [
+    "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/restore_H080_sync657_saved_basis_positive32_epoch.json",
+    "4e4ad34b0ad91b06a64599d52f412249d7c1a89e2679e84b1177cb7e5556f331"
+  ],
+  "directions": [
+    "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_directions_001.json",
+    "8ccbea5d54a9a340639835f6fb23edd4b2adc301322deec5f68fd30041c595b4"
+  ],
+  "reader_plan": [
+    "parameters/read_H080_sync657_after_598_with_verified_reduction_replay_4f20805d.json",
+    "2d55fe09aca364450ef4dd7cb05b9ff0ec6918e81d75d0f4e9367f8217f536ce"
+  ],
+  "archive": {
+    "archive_bytes": 113818650,
+    "archive_id": 16374860089,
+    "archive_name": "q151-extension-48449894208-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_sha256": "a63a97e1fb8f6704fc56f3b5d7e8eeab59b6d8b323aea6f80c88dd0d4c819390",
+    "job_id": 148823173966,
+    "run_id": 48449894208,
+    "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455"
+  }
+}
