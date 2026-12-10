@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1627（The exact usual corank from two finite groups in a dihedral extension）**。同一p次域上相对Sha像嵌入秩一新商的有限主部，指数的以p为底对数舍去奇偶一位恰为原通常主部余秩；指数至多p当且仅当原主部有限。[完整证明](results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md)。
+
 - **R1626（A prime-degree trace on the original curve for the Cartan residue）**。实际有理CM除子在具体p次二面体子域中有提升；在原曲线上取迹即得有理剩余类，并分离全体辅助域的共同局部指数。[完整证明](results/R1626-a-prime-degree-trace-on-the-original-curve-for-the-cartan-residue.md)。
 
 - **R1625（The integral Hecke order and residual defect of the auxiliary CM quotient）**。真正Cartan同源在局部恰为一致化元。秩一新商的λ挠Sha维数等于原p挠维数加零或二，差值由原Selmer群在辅助素数的像决定。[完整证明](results/R1625-the-integral-hecke-order-and-residual-defect-of-the-auxiliary-cm-quotient.md)。

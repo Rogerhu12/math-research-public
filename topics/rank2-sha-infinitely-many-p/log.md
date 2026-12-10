@@ -37,3 +37,5 @@
 2026-12-10 15:48:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1626补证：A quadratic discriminant window for the common Heegner index。辅助Cartan商上所有实际有理CM除子的共同λ指数由判别式为O(ℓ²)的有限窗精确取得。
 
 2026-12-10 15:48:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：The ordinary spectral curve and exact factorial content at all depths。普通原theta的谱覆盖与各层质量确定Mahler主子式的精确阶乘赋值。
+
+2026-12-10 15:48:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1627。同一p次域上相对Sha像嵌入秩一新商的有限主部，指数的以p为底对数舍去奇偶一位恰为原通常主部余秩；指数至多p当且仅当原主部有限。

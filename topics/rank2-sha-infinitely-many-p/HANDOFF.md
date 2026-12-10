@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cff8abc2229efc2a8fd7ee195cc93515cde1ef97
+最近读过的提交：f4f52845954e553a5f1e5f6e9f72ec7b35f8085f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,14 +17,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1620：One rational Mordell-Weil residue for all study primes of an orbit
-
-固定辅助虚二次域，每个双惯性辅助素数的导数同时给出一枚秩二有理点剩余类，任一研究素数分量非零即给通常主部零。[完整证明](results/R1620-one-rational-mordell-weil-residue-for-all-study-primes-of-an-orbit.md)。
-
-### R1618补证：The exact Cayley divisor and the single theta denominator
-
-显式范一环面的固定除数提取共同一阶因子，原单个系数的分母满足强整除律，最小公倍数的对数增长指数即通常有限素数总数。[完整证明](results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md)。
 
 ### R1616补证：Sharp half-factorial costs of the opposite denominators
 
@@ -101,3 +93,7 @@ Cartan行在每个精确p阶复乘新商上均有满射分解，指定CM除子�
 ### R1624补证：The ordinary spectral curve and exact factorial content at all depths
 
 普通原theta的谱覆盖与各层质量确定Mahler主子式的精确阶乘赋值。[完整证明](results/R1624-integral-toda-sections-and-inert-frobenius-return.md)。
+
+### R1627：The exact usual corank from two finite groups in a dihedral extension
+
+同一p次域上相对Sha像嵌入秩一新商的有限主部，指数的以p为底对数舍去奇偶一位恰为原通常主部余秩；指数至多p当且仅当原主部有限。[完整证明](results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md)。
