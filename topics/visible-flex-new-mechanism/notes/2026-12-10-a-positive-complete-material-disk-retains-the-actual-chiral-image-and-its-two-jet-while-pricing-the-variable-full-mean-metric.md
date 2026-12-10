@@ -182,3 +182,8 @@ history. Continuing this route must restore both actual coefficient layers.
 The physical image remains exactly 2e7b42d1, so this result changes neither
 its reach nor its macroscopic image. The complete comparison tensor H
 remains a construction variable; no fixed-g time family is claimed.
+
+The third-layer continuation uses the unchanged de4e8ae2 source and restores
+both layers of the exact 2e12f85a member. Its zero-layer work/guard gate is
+.226914997417764/.22704958364121852. Only new updates are executed; the
+already accepted twelve plus eighteen steps remain fixed input history.

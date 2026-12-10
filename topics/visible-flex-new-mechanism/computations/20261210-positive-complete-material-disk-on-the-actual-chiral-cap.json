@@ -315,7 +315,7 @@
   "seed_run": 48431743326,
   "seed_artifact": 16346384599,
   "seed_zip_sha": "f4732c0b8e8d4954a5664bef8c5c6eed62972ff6546e115c10d1e33cce89d48f",
-  "stage": "compose-a-new-positive-material-layer-with-the-actual-twelve-step-chiral-map",
+  "stage": "compose-a-third-positive-layer-with-the-actual-two-layer-thirty-step-chiral-registration",
   "seed_member_sha": "735bfcd22564cb4e3785e0faeac0af2fce83cdf75dac95e663265fd5688b2e66",
   "dense_geometry": [
     193,
@@ -378,12 +378,12 @@
   "material_trust": 0.009,
   "material_lip_ceiling": 0.8,
   "inherited_map_member": "actual-final-positive-material-chiral-cap.npz",
-  "inherited_map_sha256": "4e2547f49adf255b0d42e15571192d2f0b45d6d218e0f99f553e67ff1aa770f6",
-  "inherited_map_run": 48455712816,
-  "inherited_map_artifact": 16360410287,
-  "inherited_map_zip_sha256": "691e560ef9b93cc8718b27fde32f16380f16bcc6a8804f0a27057d1a049c6056",
+  "inherited_map_sha256": "2e12f85ab968bfe5afd3df2880b609c5d75abd90b00f9893c7795e1779d32778",
+  "inherited_map_run": 48458909048,
+  "inherited_map_artifact": 16360952049,
+  "inherited_map_zip_sha256": "dd349f7afa37709c87c43f2ffab7fb83ef2181a69a655775cab0381920cc0889",
   "inherited_work_guard_peaks": [
-    0.265323583740241,
-    0.2655253566580047
+    0.226914997417764,
+    0.22704958364121852
   ]
 }

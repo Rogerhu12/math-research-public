@@ -1,4 +1,4 @@
-name: Compose a new positive material disk with the actual twelve-step chiral registration
+name: Compose a third positive material disk with the actual thirty-step chiral registration
 on:
   push:
     paths:
@@ -50,14 +50,14 @@ jobs:
       - name: Install the pinned numerical runtime
         run: |
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 clarabel==0.11.1
-      - name: Restore the actual surface and exactly the accepted twelve-step material map
+      - name: Restore the actual surface and both accepted material layers
         env:
           GH_TOKEN: '${{ github.token }}'
         run: |
           python - <<'PY'
           import hashlib,io,os,time,urllib.request,zipfile
           from pathlib import Path
-          items=[[16341584666,"8360e39240698a6d8f74b62042b533383ab281107828f7ec45b82568ca49f1f8","chiral-closed-cap-with-a-developed-periodic-negative-strip.npz","63ec1ad346fa6e698728ba3aca266441604c005b64d1c3ec1f2403fa9928c8a3"],[16348082076,"367582aaf2d76b83cdcec8e656464659e3b23b942256852470e80719fa8e9ed4","angular-primitive-single-position-chiral-shoulder.npz","6047883fbb4a351256aacd25f6f429eca1841bfe4a18a35b98bded1aa2ecc91b"],[16356062153,"2c2ce22f0da0fbd09e250c5dfcaca0271ff7b566948dabce74457c9cc452aba4","actual-final-dense-physical-spectral-cap.npz","2e7b42d1f840cd83f41448782c699876dcb2958ec6c8fe678da4f4bd5d694534"],[16360410287,"691e560ef9b93cc8718b27fde32f16380f16bcc6a8804f0a27057d1a049c6056","actual-final-positive-material-chiral-cap.npz","4e2547f49adf255b0d42e15571192d2f0b45d6d218e0f99f553e67ff1aa770f6"]]
+          items=[[16341584666,"8360e39240698a6d8f74b62042b533383ab281107828f7ec45b82568ca49f1f8","chiral-closed-cap-with-a-developed-periodic-negative-strip.npz","63ec1ad346fa6e698728ba3aca266441604c005b64d1c3ec1f2403fa9928c8a3"],[16348082076,"367582aaf2d76b83cdcec8e656464659e3b23b942256852470e80719fa8e9ed4","angular-primitive-single-position-chiral-shoulder.npz","6047883fbb4a351256aacd25f6f429eca1841bfe4a18a35b98bded1aa2ecc91b"],[16356062153,"2c2ce22f0da0fbd09e250c5dfcaca0271ff7b566948dabce74457c9cc452aba4","actual-final-dense-physical-spectral-cap.npz","2e7b42d1f840cd83f41448782c699876dcb2958ec6c8fe678da4f4bd5d694534"],[16360952049,"dd349f7afa37709c87c43f2ffab7fb83ef2181a69a655775cab0381920cc0889","actual-final-positive-material-chiral-cap.npz","2e12f85ab968bfe5afd3df2880b609c5d75abd90b00f9893c7795e1779d32778"]]
           target=Path('actual-chiral-parent');target.mkdir()
           for art,zipsha,member,sha in items:
               for attempt in range(4):
