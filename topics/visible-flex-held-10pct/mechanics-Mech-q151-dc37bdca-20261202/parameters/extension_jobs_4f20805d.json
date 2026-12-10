@@ -1,45 +1,23 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 745,
+  "batch": 746,
   "jobs": [
     {
-      "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
-      "script": "contact_H080_sync657_preserve_67_and_rotate_only_after_pending_work_4f20805d.py",
+      "name": "H080-free275-step-6-after-1238-of-4436-paired-blocks",
+      "script": "contact_H080_neighbours_resume_the_specific_registered_later_trial_group_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_sync657_from_67_with_its_issued_trial_and_rotated_new_directions_4f20805d.json",
+        "{task}/parameters/H080_free275_step_6_after_1238_of_4436_paired_blocks_4f20805d.json",
         "--plan-sha256",
-        "8ecf32d28639aea29936c3363908adc267af402de346001a3a103075769b38ee",
+        "34916c7d4915bf1129f548cf8f2c36f696e6752551f84854334bc4823409dc36",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--tile-rings",
-        "4",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
-      ]
-    },
-    {
-      "name": "a60-M9-release-original-chord-at-its-two-measured-fold-states",
-      "script": "fold_a60_M9_release_the_original_chord_at_the_two_measured_fold_states_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_a60_M9_release_the_original_chord_at_the_two_measured_fold_states_4f20805d.json",
-        "--request-sha",
-        "faea087c51ffd9889593dbd4f5c9b0087560a61bfebacc44025bbef086eef353",
-        "--minutes",
-        "265"
+        "270"
       ]
     }
   ]
