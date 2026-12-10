@@ -70,6 +70,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-a-high-hurwitz-coefficient-forcing-a-nonzero-ordinary-class-at-the-isolated-upper-cubic-orientation**（已证明）：[完整证明](results/R2119-a-high-hurwitz-coefficient-forcing-a-nonzero-ordinary-class-at-the-isolated-upper-cubic-orientation.md)。若明确高Hurwitz系数S_(p−2)(p−1)在原p为单位，则整J、θ=2/3、ν=h=1的同一第二角色/镜像普通类群不能同时为零：r₂+r₂′≥1，得到真实ordinary/p全裂Kummer平面。完整原交比两线性高角与两二阶低角的Hilbert互易给非零配对，而不再只得等秩。同一高系数条件还使两三次方向θ=1/3或2/3、全部ν的第二普通单位下界取等，ν=a₂,F。高系数全p非消失仍未证明。
+
 **R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound**（已证明）：[完整证明](results/R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound.md)。所有原J=1/D一律排p>37、p≡1 mod4；对(3)的每个实际K候选m，若真分母支撑中存在B满足1728B−1=mz²，即排全部p>37。明确给任多任大分歧素的唯一K族，也给两个实际候选须分别用B₀、D排除的无限族。核心六个精确范数只余7素，同一j=1好模型在七素迹全非零；原J≡1在K可能为proper子支撑时仍由全分母二次角色证明。更一般固定正平方A、(A,6)=1、0<J<1728且实际K匹配，所有p^h整除显式非零H(A)且p^h≤max(A,|1728−A|)^8；六次幂指数降4，分母及K均可变化。
 
 **R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value**（已证明）：[完整证明](results/R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value.md)。原整J非二次自身p，令d=d_V(L)≥1，原普通镜像单位的真实p^d根式在K=L(μ_{p^{d+1}})给指定普通p全裂类群商φ_d:C→(Z/p^d)²。若φ_d(C[p])非零，便存在原项目域F的真实普通p理想类a、a^p=(x)，其实际类型读数τ(x)非零，强ν≥h+1；即使两镜像普通类群等秩也能用。ν=h反而迫同一φ_d兼容提升到(Z/p^{d+1})²；K的实际W块指数≤p^d即足以触发非零读数。

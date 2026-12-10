@@ -4,7 +4,7 @@
 
 ## 规则与同步
 
-公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生01:07再次恢复、01:10完成终端推送后又离线；当前按根规则8继续小文本，真实pull回执保留。接续脚本见notes/2026-12-08-github-text-continuation.js。
+公根/题/私根README已读blob依次 b9484a599d60e395cafa7258690df32bca330fc2、ff744c6830a98acbdfad473790b5efdc39abf810、f91824ac60d4bc6180e9920d249caacfde83f714。每次实际pull后检查，有变只读差异立即执行；至少每小时实际pull --rebase。无force；令牌仅CLI/env。私QUEUE本会话进行中已核。原生01:23再次恢复；当前继续终端实际git pull --rebase及git push，已发布小文本提交均保留。接续脚本见notes/2026-12-08-github-text-continuation.js。
 
 ## 本次完成：next_cyclotomic_p_torsion_artin
 
@@ -30,3 +30,14 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 固定验算已实际完成：public Actions run48445029261/job148806296133 success，SOURCE_COMMIT=469dec82bed6dfe89ae6cebfcf2ee933cc11fc37。脚本SHA256 0c3a3b11544c323f7858036257c76f42c9aae301a0ea6e065bde8c51bef15d9d；六范数给出的七素103,167,1873,2351,2999,247993,251897上的同一j=1模型迹为−6,−18,−54,42,6,−505,−443。正文完整证明其对所有原系数的必要性。
+
+## 本次完成：high_hurwitz_true_class_and_exact_depth
+
+**R2119-a-high-hurwitz-coefficient-forcing-a-nonzero-ordinary-class-at-the-isolated-upper-cubic-orientation**（已证明）：[完整证明](results/R2119-a-high-hurwitz-coefficient-forcing-a-nonzero-ordinary-class-at-the-isolated-upper-cubic-orientation.md)。若明确高Hurwitz系数S_(p−2)(p−1)在原p为单位，则整J、θ=2/3、ν=h=1的同一第二角色/镜像普通类群不能同时为零：r₂+r₂′≥1，得到真实ordinary/p全裂Kummer平面。完整原交比两线性高角与两二阶低角的Hilbert互易给非零配对，而不再只得等秩。同一高系数条件还使两三次方向θ=1/3或2/3、全部ν的第二普通单位下界取等，ν=a₂,F。高系数全p非消失仍未证明。
+
+Cartier证明原pD₁在π^N前只有一次p角，四个归一角度和全部尾项逐项核；不把非零挠点代入加性log。已亲读Vostokov1979§6.3及Prop9(64)全文并核printed587扫描，p∤角和的项严格消失，两个endpoint给Tr C(7AB^p/6+4A^pB/3)≠0；三p位的原det运输使贡献相同。Robert−1/2使用已登记R980完整源定理与原微分归一，不把低系数非零或反射误作高非零。全ν尾项另付严格界，新增结论始终保留高系数前件。
+
+本次实际同步：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:23:48.027178+00:00已读a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+终端补充回执：2026-12-10T01:24:34.555848+00:00 actual git pull --rebase；public 已读3838ab5d21bc243097bffd5dbcd2674b8e57a636；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
