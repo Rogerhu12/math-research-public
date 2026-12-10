@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c58335876b660656e1098ec21745b6112b88aa18
+最近读过的提交：6a6c41ef0750d74bf17d3f13387e4be55337d72f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1775：The full finite-place cokernel and the Fock energy of fixed mixed-order CM differences
-
-混阶 CM 差分在整截断上的全部有限位余核有统一上界，原截面的任意有限 Taylor 原像有临界能量下界。[完整证明](results/R1775-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md)。
-
 ### R1776：One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients
 
 用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。[完整证明](results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md)。
@@ -43,3 +39,7 @@
 ### R1778：The one-sided functional equation and a rational polynomial for the whole marked primary orbit
 
 单侧原轨的 Gauss 函数方程确定第一可见矩的共轭号，整数 Cayley 多项式保留全部合格局部理想并给出整行平方和上界。[完整证明](results/R1778-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md)。
+
+### R1779：Tame Fourier reconstruction and fixed-index columns of the one-sided integral orbit
+
+一处辅助素理想上的有限 Fourier 变换居中提升后恢复全条 Hermitian 整轨，输入为固定有理函数的 Taylor 系数。固定物理标号的列有分段仿射公式。[完整证明](results/R1779-the-tame-fourier-reconstruction-and-the-fixed-index-columns-of-the-one-sided-integral-orbit.md)。

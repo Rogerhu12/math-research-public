@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1779（Tame Fourier reconstruction and fixed-index columns of the one-sided integral orbit）**。一处辅助素理想上的有限 Fourier 变换居中提升后恢复全条 Hermitian 整轨，输入为固定有理函数的 Taylor 系数。固定物理标号的列有分段仿射公式。[完整证明](results/R1779-the-tame-fourier-reconstruction-and-the-fixed-index-columns-of-the-one-sided-integral-orbit.md)。
+
 - **R1778（The one-sided functional equation and a rational polynomial for the whole marked primary orbit）**。单侧原轨的 Gauss 函数方程确定第一可见矩的共轭号，整数 Cayley 多项式保留全部合格局部理想并给出整行平方和上界。[完整证明](results/R1778-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md)。
 
 - **R1777（An integral rational modular-symbol moment and the size of its common conductor divisor）**。用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。[完整证明](results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md)。
