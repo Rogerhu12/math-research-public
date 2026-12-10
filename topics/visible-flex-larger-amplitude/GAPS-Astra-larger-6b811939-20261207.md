@@ -10,13 +10,13 @@ Astra-larger-6b811939-20261207，2026-12-10。任务未完成。[截至 R1521 �
 
 ## 2. 同一 S4 闭嵌入的两帽共度量和整身定量法管
 
-R1524 的材料带为 \(F_h(s,q)=\Gamma_h(q)-O_h+sB_h(q)\)，\(\tau(q)=1.6\cos2q+.55\sin2q-.45\cos6q\)，共同度量为 \(ds^2+(1+s^2\tau^2)dq^2\)。真实四分之一架给出整个 \(h\in[0,1]\) 的光滑闭合中心线。在原 \(|s|\le.08\) 的整个开带上，四标全 \(E(3)\) 商 \(>.56\)，原始开带初径 \(<1.487400\)，全参数主曲率绝对值 \(<5.138\)。这些是原开带的量。
+R1524 的材料带为 $F_h(s,q)=\Gamma_h(q)-O_h+sB_h(q)$，$\tau(q)=1.6\cos2q+.55\sin2q-.45\cos6q$，共同度量为 $ds^2+(1+s^2\tau^2)dq^2$。真实四分之一架给出整个 $h\in[0,1]$ 的光滑闭合中心线。在原 $|s|\le.08$ 的整个开带上，四标全 $E(3)$ 商 $>.56$，原始开带初径 $<1.487400$，全参数主曲率绝对值 $<5.138$。这些是原开带的量。
 
 从 $h_0=1/8$ 起，原斜切核心四标商 $>.46$，核心初径 $<1.620502$。R1530 在该核心上给出两个真共度量薄领。449 根、末端正性和全部 172032 个基形箱均已核验，30 个旧不定箱已改用非负点上界并强制有限，形算子界恢复为 $C<4.545198385571$。R1532 支付整个时间的硬核心及充分薄真领的 $.21$ 双侧法管。R1534 的径向初径复核已通过；同一真实材料二球的自由帽经早时窗凸包压缩可取 $D_0<1.624502$、材料比 $>.283$，且确有像变。该自由帽物体有统一正 reach。[R1532](results/R1532-entire-time-normal-tube-for-the-exact-core-and-signed-collars.md) [R1534](results/R1534-a-closed-embedded-movie-retaining-the-exact-s4-hard-component.md)
 
 另一个确定的 R1537 滚动两帽闭球在整个 $h\in[3/16,1]$ 支付 $D_0<1.818$、材料 $>.426825761795$、同一时刻的像变及整身 reach $\ge.196>.1078D_0$，包括帽内及跨帽、跨缝的法弦。它的两帽内部仍欠一张全时共同度量。R1539 的边界旋转面积和有限 Cayley 行列式排除充分薄有号领后全时弱凸的修补，须在同一材料上改变帽内曲率或领输入。更换帽后仍须重付其实际几何，并在相同物体、度量及时钟上加密至目标精度。[R1537](results/R1537-actual-rolling-caps-on-the-exact-s4-hard-band.md)
 
-旧 \(h=0\) 的两个 \(.009\) 有号领虽有完整细网格 Gram 约 \(10^{-10}\)，原完整正盘 Dirichlet 同伦与正心参考均未回传完整目标盘。R1527 的有向负高斯覆盖给目标球帽负曲率质量 \(>.002827221337\)，原两种领在该厚度下只可提供 \(<.000439372557\)，因此后继全非负曲率帽无法修复这两个原输入。后来的 28 个控制量共同帽度量全预算也已失败于真实 Dirichlet、负支持及全世界 Gram；单凭加密该失败字不能支付共同帽。旧 R1519 真闭屋面有宏观几何、厚度和像变，R1520 的整表面积差已排除其任意再标记后的共同度量。半宽 \(.12\) 极测地正盘、Neumann、非圆截口及世界两端射击的各自失败预算仍属各自输入。
+旧 $h=0$ 的两个 $.009$ 有号领虽有完整细网格 Gram 约 $10^{-10}$，原完整正盘 Dirichlet 同伦与正心参考均未回传完整目标盘。R1527 的有向负高斯覆盖给目标球帽负曲率质量 $>.002827221337$，原两种领在该厚度下只可提供 $<.000439372557$，因此后继全非负曲率帽无法修复这两个原输入。后来的 28 个控制量共同帽度量全预算也已失败于真实 Dirichlet、负支持及全世界 Gram；单凭加密该失败字不能支付共同帽。旧 R1519 真闭屋面有宏观几何、厚度和像变，R1520 的整表面积差已排除其任意再标记后的共同度量。半宽 $.12$ 极测地正盘、Neumann、非圆截口及世界两端射击的各自失败预算仍属各自输入。
 
 ## 3. 强解析盘的静态外肩
 
@@ -38,9 +38,9 @@ R1513 排除有限真实角谱的某类径向度量接合；解析盘本身有�
 
 R1528 对 R1285 的同一初始物面与四条实际标签路径，给出标准 Bohr–Favard 高频二阶导数界的完整应用。若两个横向度量行精确、整个空间时间的纵速低模满足原投影方程，则 N=3350 配全时 reach≥.317，或 N=3750 配全时 reach≥.2801，已足以将三行相对 Gram 算子误差压到1ppm内。精确四标全E(3)最大误差商为 C4²=.32x+.1458x²/(2−x)，x=1−cosα；原物理相位 cosα=4/17 已有材料> .2D0，且 R1286 给像不全等，无需为定性像差额外假设末时 reach≥.30。这些把真实有限续接目标减小，但没有给到该相位的整域空间解。必须继续产生实际闭电影、全时管与同固定输入精化。第一阶段的共同平移可精确保持g，后续固定N的局部小相位区间不保证N趋大时保留同一个正区间。旧N12000及其他原预算没有被缩短或替换。
 
-R1535 另给真正有限横角谱字段的等价纵速测验。若世界导数 \(F_s\) 次数至多 6，真实非负目标 \(p\) 仅有一阶谐波，检验 \(\Pi_{12}(|F_s|-p)\) 的规范化 \(L^2\) 范数即可；每纵站任意 25 个以上等距真角点也可用离散正性测验。在原 \(\eta\ge1-10^{-8}\) 处，该范数 \(\le2.3\times10^{-8}\) 会给纵向相对误差 \(<.970\) ppm，另两行和全 \(s,t\) 仍须同件支付。真实终端 \(\alpha_*=\arccos(4/17)\) 的全部25系数有限谱同伦已跑完整宏观 \(\eta\) 预算；末时独立 107 角审计整 Gram 峰值约 .93337，未达到容差。
+R1535 另给真正有限横角谱字段的等价纵速测验。若世界导数 $F_s$ 次数至多 6，真实非负目标 $p$ 仅有一阶谐波，检验 $\Pi_{12}(|F_s|-p)$ 的规范化 $L^2$ 范数即可；每纵站任意 25 个以上等距真角点也可用离散正性测验。在原 $\eta\ge1-10^{-8}$ 处，该范数 $\le2.3\times10^{-8}$ 会给纵向相对误差 $<.970$ ppm，另两行和全 $s,t$ 仍须同件支付。真实终端 $\alpha_*=\arccos(4/17)$ 的全部25系数有限谱同伦已跑完整宏观 $\eta$ 预算；末时独立 107 角审计整 Gram 峰值约 .93337，未达到容差。
 
-R1536 证明对任一固定有限横角次数 \(d\)，原圆管在相同三行精确度量的真实世界场中局部刚性。即使时间只要求强空间 \(C^2\) 连续，固定 \(d\) 的整条精确电影也只能作刚体运动；固定宏观相位 \(\alpha_*\) 后按 \(H_\eta=(1-\eta)H_*+\eta H_0\) 保留两行并支付全部精确纵速的固定 \(d\) 同伦同样不能到达 \(\eta=1\) 的原四标。对固定 \(d\)、固定正 reach 和正材料幅还有正应变下界，但没有数值，不能据此排除 \(1\) ppm 或 \(10^{-11}\)。这些结论不约束世界场真正具有无限角谱的 R1285 投影右逆，也不约束次数随加密无界的不同候选。剩余核心是无限谱或有误差但可定量控制的同一闭体，完成真实有限续接、全时定量法管与固定物理输入精化。
+R1536 证明对任一固定有限横角次数 $d$，原圆管在相同三行精确度量的真实世界场中局部刚性。即使时间只要求强空间 $C^2$ 连续，固定 $d$ 的整条精确电影也只能作刚体运动；固定宏观相位 $\alpha_*$ 后按 $H_\eta=(1-\eta)H_*+\eta H_0$ 保留两行并支付全部精确纵速的固定 $d$ 同伦同样不能到达 $\eta=1$ 的原四标。对固定 $d$、固定正 reach 和正材料幅还有正应变下界，但没有数值，不能据此排除 $1$ ppm 或 $10^{-11}$。这些结论不约束世界场真正具有无限角谱的 R1285 投影右逆，也不约束次数随加密无界的不同候选。剩余核心是无限谱或有误差但可定量控制的同一闭体，完成真实有限续接、全时定量法管与固定物理输入精化。
 
 静态盘路线现在另用真实Cartesian图面及旋转势共同求解，要求 tracefree Hess_g U=0。它移除了预设纬线形状，仍必须从实际空间高度、势和流中支付完整共同g、标记、边界二jets及全局法管；写出Killing方程并未构造其强幅解。
 
@@ -65,3 +65,5 @@ R1549 three wide receivers share a low-slope strongly tilted hard spindle with d
 [R1550](results/R1550-a-closed-smooth-surface-with-two-rigid-receivers-and-a-prescribed-relative-screw-first-bend.md) now supplies a closed embedded smooth torus with an actual relative receiver screw first field, two exact isometric endpoints, and an optional image-distinguishing stationary marker. The entire metric on a finite intervening path reduces to one global [Darboux height boundary problem](results/R1550-exact-height-and-rigid-pose-for-the-pre-bent-annulus.md); no such path has yet been obtained. The two receiver endpoints and their positive unquantified reach do not pay the ratio .1, material .2, ppm or independent same-input refinement. The original [moderate two-lobed audit](notes/2026-12-10-r1550-original-two-lobed-budget.md) has severe normal-chord and smooth-onset diagnostics on its center-retaining input. Pursue a truly different physical strip with both endpoint traces and quantitative room.
 
 R1551 hard cap/backings: the same centered spindle has five-point displacement >.88529745 at a compensated quarter turn. The actual inward-heading geodesics impose a global necessary reach constraint; use the reduced fourth D*=4.00 when targeting tau=.4. Complete the radial-g annulus and certify every whole-body pair. [Proof and original scope](results/R1551-five-labels-on-a-coaxial-nonumbilic-spindle-with-a-stationary-backing.md).
+
+[R1552](results/R1552-closed-varying-profile-t-nets-are-class-rigid.md) is an exact class restriction on the newly checked T-surface formulas: one nonconstant material profile, a nowhere-zero generator and a simple closed trajectory leave no continuous nonrigid branch preserving that net. The proof is independent of temporal derivatives and includes transverse-determinant zeros. It does not supply a tolerance floor or a complete replacement. Zero-generator cylindrical strips or changing the material net require their own full closures; none inherits another body's reach or displacement.
