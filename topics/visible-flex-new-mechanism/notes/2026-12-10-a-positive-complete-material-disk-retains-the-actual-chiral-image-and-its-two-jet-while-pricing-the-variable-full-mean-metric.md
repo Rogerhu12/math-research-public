@@ -218,3 +218,29 @@ No boundary-energy computation was previously registered for the complete 604788
 For any smooth rotational disk metric, the boundary traces \(\cos(ju)/\sqrt{\pi j}\), \(\sin(ju)/\sqrt{\pi j}\) have identity Dirichlet energy matrix: a radial isothermal coordinate and a radial twist leave the boundary angle fixed. Hence these energies test a constraint that an interior material diffeomorphism fixing the boundary cannot change. The program reports both the continuum identity normalization and a same-mesh flat reference; the latter is a discretization comparison, not a proof about the smooth metric.
 
 The discrete harmonic solutions provide exact finite vertex forces for all twelve modes. Those forces are contracted with the 1,180 actual C² Cartesian position fields vanishing with their two jets at the protected shoulder, and a separate full finite-difference solve checks the resulting shape derivative. Each actual mesh is saved below five megabytes. These new nonlocal rows may guide a subsequent physical correction; P1 prices alone are not asserted to be continuous Dirichlet bounds or a full common-g family.
+
+
+## Actual angular-mean references: real sampled profiles, but no improved diameter budget
+
+Native **48466153353 / J148878585132**, trigger **26bc25ed1e816d068fdd9222289a4c8f9b8a2589**, source **32a531652975152774555e45c677ae1cbe2a1cae**, configuration **772d1cd4d5c46be4790b972715610266c61fbea7** evaluated the full actual mean, including the negative shoulder. The independently differenced G derivative errors were **2.6885909465729245e-10** without a material map and **2.03936423075956e-10** with all three maps.
+
+Both **269 by 384** and **525 by 768** grids had no negative squared-height nodes. The minimum ratio to E was about **1.254838867e-7** at t=2^-13, as expected for a polar vanishing height derivative; the one-sided squared-height/t² values approached **429.0910**. This is finite data, not a continuous sign certificate.
+
+| Actual registration | Coarse sampled reflected diameter | Denser sampled reflected diameter | Denser truncated pole height | Denser nominal waist ratio |
+| --- | ---: | ---: | ---: | ---: |
+| no material layer | 2.9137265394669702 | 2.913797734563657 | 1.405338972680949 | 0.29484362288058846 |
+| three saved positive layers | 2.9122450184504043 | 2.912309532525456 | 1.4043949286452908 | 0.29499428917330944 |
+
+Thus neither direct mean reference is adopted as a new initial diameter budget. Their finite diameters do not improve the 2.86 construction target, and the nominal marked waist ratio is still below 0.3. This does not exclude changing the initial reference metric or the physical cap jointly. The denser profile members have SHA-256 **326726e3d2069f35c8dbd32ff9bfea08fa61f3f36adbe80c08b4914c9a859eb8** and **1f599d95a3f2b1b47a9bffeefc12a307bd85fca56226c5b53d077df49ba478fc**, respectively.
+
+Artifact **16364650092**, **317,630 bytes**, ZIP SHA-256 **5375b25a293a929c673c1dde3ff23d517a9ee1fa05459aa8b183a2e43c7c71e5** retains all four profiles and the exact input identities. Native elapsed time was **494.987747084 seconds**. No pole-completion, full reference reach, or common-g movie is asserted by this diagnostic.
+
+### The average admits a second derivative using only the actual second jet
+
+For a C² periodic position field X(t,u), write angular mean as brackets. The identities
+\[
+ G_{tt}=2\langle |X_{tu}|^2-X_{uu}\mathbin{\cdot}X_{tt}\rangle,\qquad
+ F_t=\langle X_{tt}\mathbin{\cdot}X_u\rangle,\qquad
+ E_t=2\langle X_t\mathbin{\cdot}X_{tt}\rangle
+\]
+follow by periodic integration by parts. In particular no third position derivative is required. For merely C² X, the first identity follows first in the distribution sense and its right side is continuous, so G is C². Where G and the squared-height quantity are strictly positive, R=sqrt(G), the twist integral, and the height integral therefore give a C² rotational reference. The polar completion still requires its own limiting calculation. This supplies a direct route to the reference's actual meridian and parallel curvatures; it does not import the old reference's curvature or reach.
