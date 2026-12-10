@@ -19,3 +19,9 @@ even原sphere给整族统一p^(n+1)二阶界；真disk/annulus局部比消掉X�
 实际同步：2026-12-10 00:47:37 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a56fda75b48aba91256ffd8593345f3e2f0b394e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 00:47:45 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **49b71b751ed4060b50ea6c206bb8d81c32749707**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1565补证：A fixed coefficient field and explicit local denominator for the moving cubic trace
+
+保Gauss真Galois作用后X_r在同一至多三次域；connected侧整迹消全深度分母，对侧仅r+e/3。显式b^r·cubert(b)^e缩放使所有l,p,r,n的测试同属固定F_*的S整环；深度比例与有限alphabet均付，仍需原测试非零。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
+
+实际同步：2026-12-10 00:47:57 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **bc05e09745945be6e996e275f121dcaf305c173f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
