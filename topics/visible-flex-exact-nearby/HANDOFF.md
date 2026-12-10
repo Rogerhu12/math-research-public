@@ -1,13 +1,13 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T11:11:23.301145+00:00。未完成，继续闭题。**
-[截至2c4ebf6的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/2c4ebf683da334789259b38709a19957ed25c464/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T11:16:18.530773+00:00。未完成，继续闭题。**
+[截至9ee9b80的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/9ee9b80d72cf9df58127b785d46d64de9d6ee1b5/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T11:11:23.301145+00:00@0d58b71de7c3ab5e94fecf9c834c6f12e7b891c0**，两规diff空；下次实际pull不迟于一小时。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T11:16:18.530773+00:00@611638cc432af7b9d759f93f6318d36c564ddf90**，两规diff空；下次实际pull不迟于一小时。
 10:38原生拉后host断，接口补推，10:48重拉；11:01重拉后终端断，11:05从检查点恢复，连续四次推遇并发均即重拉，11:11重拉后host断；退回接口按整题核并补推。按根15清本会话八份可重算终端输出，保原全文Git/脚本/参数/摘要；源查名和哈希未见消费。十一组CI48528381367成功（见台账）。
 
 ## 固定对象和四个真正缺口
@@ -63,4 +63,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 11:13:20 UTC @01deae8bd799d12868802d1417c5597381e1a7c1; not a native pull.
+- **已证明** [R634 宽双脚与两共时密度](notes/2026-12-10-e68bc6c3-R634-two-common-time-measures-on-the-wider-feet.md)：原13364真格.00065复脚，全加权质量<15660；完整正翼平移的共同根移乘子<215。
