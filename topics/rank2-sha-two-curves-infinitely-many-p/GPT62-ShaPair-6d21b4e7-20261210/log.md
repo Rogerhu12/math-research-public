@@ -1,0 +1,1 @@
+2026-12-10 UTC | GPT62-ShaPair-6d21b4e7-20261210 | 双partial clone DNS失败；API全文核三规则未变，读三活动H及三issue近期增量。R1以全局留数及固定J_d,61严格支配得到实际O分支线性稀疏窗口非零，提交7823204ad57d05da063d60556dfe4cad5325ebd2且逐字回读。无actual pull、全库查重或指定子代理；下一步原低阶混合receiver传输，两Sha目标OPEN。
