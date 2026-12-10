@@ -1,8 +1,8 @@
-name: Change the eight attained ridge centers by physical energy gradients and integrate positive disk clocks
+name: Enclose the positive global Jacobian of a physical harmonic disk correction
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-eight-free-physical-ridge-centers-and-true-positive-clock-on-the-flux-closed-cap.json
+      - topics/visible-flex-new-mechanism/computations/20261210-directed-local-cubic-disk-clock-on-the-attained-chiral-ridge.json
 permissions:
   contents: read
   actions: read
@@ -16,28 +16,23 @@ jobs:
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_raise_actual_convex_ridges_on_the_whole_flux_closed_chiral_cap_by_marked_disk_energy_and_directed_spatial_support.py
             /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_eight_free_physical_ridge_centers_and_positive_disk_clock_on_the_attained_flux_closed_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_global_jacobian_of_a_local_cubic_harmonic_disk_clock_on_the_attained_physical_ridge.py
             /topics/visible-flex-new-mechanism/scripts/r940_locate_two_complete_marked_spatial_meshes_on_the_corrected_positive_chiral_cap_by_primal_and_dual_ray_witnesses.py
-            /topics/visible-flex-new-mechanism/computations/20261210-eight-free-physical-ridge-centers-and-true-positive-clock-on-the-flux-closed-cap.json
+            /topics/visible-flex-new-mechanism/computations/20261210-directed-local-cubic-disk-clock-on-the-attained-chiral-ridge.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48478770169
-          name: directed-polygon-and-contact-normal-lanes-on-the-exact-flux-closed-rim
+          run-id: 48480017262
+          name: physically-optimized-eight-center-ridge-with-positive-disk-charts
           path: input
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48479075911
-          name: attained-physical-convex-ridge-on-the-whole-zero-codazzi-period-cap
-          path: input/prior
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_optimize_the_eight_free_physical_ridge_centers_and_positive_disk_clock_on_the_attained_flux_closed_cap.py topics/visible-flex-new-mechanism/computations/20261210-eight-free-physical-ridge-centers-and-true-positive-clock-on-the-flux-closed-cap.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_global_jacobian_of_a_local_cubic_harmonic_disk_clock_on_the_attained_physical_ridge.py topics/visible-flex-new-mechanism/computations/20261210-directed-local-cubic-disk-clock-on-the-attained-chiral-ridge.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: physically-optimized-eight-center-ridge-with-positive-disk-charts
+          name: certified-global-positive-harmonic-cubic-disk-clock-on-the-ridge
           path: report/
