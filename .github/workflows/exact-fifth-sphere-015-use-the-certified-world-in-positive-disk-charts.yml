@@ -1,4 +1,4 @@
-name: Continue the actual waist beyond 0.15 while retaining the selected earlier interval
+name: Correct the saved 0.1575 waist predictor on the next physical interval
 on:
   push:
     paths:

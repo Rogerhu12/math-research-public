@@ -21,7 +21,7 @@ class Forward:
             a,=root.rglob('terminal-and-interior-fixed-metric-field.npz');z=np.load(a);U=z['coeff']
             if not np.array_equal(z['centers'],old.P.centers):raise ValueError('different true terminal controls')
         for key in ('y','u','s','P','w','r','us','p','waist','left','poleL','pole_basis','shape'):setattr(self,key,getattr(old,key))
-        self.s=np.array(qv);extra=old.increments(U);self.start=old.base[-1]+old.varying(extra,1.);self.prev=old.base[0]+old.varying(extra,s0)
+        self.s=np.array(qv);extra=old.increments(U);self.original=old;self.original_fields=extra;self.original_coefficients=U;self.start=old.base[-1]+old.varying(extra,1.);self.prev=old.base[0]+old.varying(extra,s0)
         self.startpole=old.pole(U,1.);self.prevpole=old.pole(U,s0);self.end_priority=1.
         self.w0=self.waist.jets(us,.15)[:3];self.wprev=self.waist.jets(us,.15*s0)[:3]
         self.select(.015,0.)
@@ -56,7 +56,7 @@ def geometry_step(M,Z,F,trust):
             rows.append(-gradient[small].reshape(-1,n));rhs.append((support-M.r-.012)[small])
     if not rows:return None
     A=np.concatenate(rows);b=np.concatenate(rhs);I=sparse.eye(n,format='csc')
-    Q=sparse.diags(np.r_[np.full(n,.75),.001],format='csc');mat=sparse.vstack((sparse.hstack((A,-np.ones((len(b),1)))),sparse.hstack((I,sparse.csc_matrix((n,1)))),sparse.hstack((-I,sparse.csc_matrix((n,1)))),sparse.csc_matrix(([ -1.],([0],[n])),shape=(1,n+1))),format='csc')
+    Q=sparse.diags(np.r_[np.full(n,.75),.001],format='csc');mat=sparse.vstack((sparse.csc_matrix(np.column_stack((A,-np.ones(len(b))))),sparse.hstack((I,sparse.csc_matrix((n,1)))),sparse.hstack((-I,sparse.csc_matrix((n,1)))),sparse.csc_matrix(([ -1.],([0],[n])),shape=(1,n+1))),format='csc')
     lim=np.r_[b,np.full(2*n,trust),0.];st=clarabel.DefaultSettings();st.verbose=False;ans=clarabel.DefaultSolver(Q,np.r_[np.zeros(n),1.],mat,lim,[clarabel.NonnegativeConeT(len(lim))],st).solve()
     if str(ans.status) not in ('Solved','AlmostSolved'):return None
     return np.asarray(ans.x[:-1]).reshape(Z.shape)
@@ -70,14 +70,12 @@ def main(root,out):
     ys=np.unique(np.r_[0.,(np.arange(81)+.397)/81,np.arange(57,512,6)/512,1-2.5e-7]);us=TAU*(np.arange(101)+.419)/101;ts=np.linspace(0,1,7)
     f,=root.rglob('actual-moving-terminal-full-short-movie.json');saved_meta=json.loads(f.read_text());retained=[q['where'] for q in saved_meta['final'] if q['where'][0]<1]
     ys=np.unique(np.r_[ys,[v[0] for v in retained]]);us=np.unique(np.r_[us,[v[1] for v in retained]])
-    M=Forward(root,world,chart,C,ys,us,ts,4);Z=np.zeros((2,len(M.P.centers),3));choices=[];best=None
-    for dt in (.015,.01125,.0075,.00375):
-        attempts=[]
-        for lam in (0.,.35,.7,1.,1.3):
-            info,*_=candidate(M,Z,dt,lam);attempts.append((info,lam));choices.append((dt,lam,info))
-        job=min(attempts);best=(dt,job[1])
-        if job[0][0]<3e-7:break
-    dt,lam=best;_,rows,E,F=candidate(M,Z,dt,lam);start=metrics(rows);print('GENUINE FORWARD WAIST CHOICES',json.dumps(choices),'SELECTED',dt,lam,start,flush=True)
+    M=Forward(root,world,chart,C,ys,us,ts,4);Z=np.zeros((2,len(M.P.centers),3));choices=[]
+    # Run 48468552334 selected this physical predictor before the first correction solve.
+    dt,lam=.0075,.35;_,rows,E,F=candidate(M,Z,dt,lam);start=metrics(rows)
+    if abs(start[0]-.032290198453493124)>2e-8 or abs(start[2][0]-.9977920041175397)>2e-8:raise ValueError(('saved predictor mismatch',start))
+    np.savez_compressed(out/'restored-zero-field-forward-predictor.npz',coeff=Z,dt=dt,blend=lam,centers=M.P.centers,m=4,D0=world.D)
+    print('RESTORED THE ACTUAL SELECTED FORWARD PREDICTOR',dt,lam,start,flush=True)
     trust=.0018;stack=[];history=[];added=[]
     for j in range(12):
         if j in (0,5,9):
@@ -89,12 +87,12 @@ def main(root,out):
                 v=Z+2.**-k*d;rr,ee,ff=M.scan(v,False);p=max(x['peak'] for x in rr[1:]);t=rr[-1]['peak']
                 if phase1:
                     if p>max(.06,1.18*start[0]):continue
-                elif p>=max(x['peak'] for x in rows[1:])-1e-7 or t>tip+2e-7 or max(max(x['focal']) for x in rr)>max(.993,bg[0])+1e-9:continue
+                elif p>=max(x['peak'] for x in rows[1:])-1e-7 or max(max(x['focal']) for x in rr)>max(.993,bg[0])+1e-9:continue
                 rr,ee,ff=M.scan(v,True);_p,t,g=metrics(rr)
                 if phase1:
                     if debt(g,M.r)>=debt(bg,M.r)-1e-7:continue
                 elif not allowed(g,bg):continue
-                Z,rows,E,F=v,rr,ee,ff;stack.append(Z.copy());history.append((j,k,p,t,g));yes=True;print('FORWARD CAP STEP',history[-1],flush=True);break
+                Z,rows,E,F=v,rr,ee,ff;stack.append(Z.copy());np.savez_compressed(out/('accepted-forward-cap-%02d.npz'%len(stack)),coeff=Z,dt=dt,blend=lam,centers=M.P.centers,m=4,D0=world.D);history.append((j,k,p,t,g));yes=True;print('FORWARD CAP STEP',history[-1],flush=True);break
         trust=np.clip(trust*(1.15 if yes else .47),.00002,.0026)
     yy=np.unique(np.r_[0.,(np.arange(123)+.713)/123,np.arange(512)[::4]/512,1-1.8e-7]);uu=TAU*(np.arange(131)+.719)/131
     full=Forward(root,world,chart,C,yy,uu,np.unique(np.r_[np.linspace(0,1,15),M.s]),4);full.select(dt,lam)
@@ -103,7 +101,7 @@ def main(root,out):
         rr,_,_=full.scan(D,True);p,t,g1=metrics(rr);inside=max(x['peak'] for x in rr[1:]);held.append((j,p,t,g1,max(rr,key=lambda x:x['peak'])['where'],rr[-1]['where']))
         if debt(guard(final),world.D/10)>1e-7:
             take=debt(g1,world.D/10)<debt(guard(final),world.D/10)-1e-7
-        else:take=inside<best_interior and t<=tip+2e-7 and allowed(g1,guard(final),.995)
+        else:take=inside<best_interior and allowed(g1,guard(final),.995)
         if take:best_interior,tip,best,final,coeff=inside,t,j,rr,D
     p,t,g=metrics(final);geometric=(g[0]<1 and g[1]>world.D/10 and g[2]<1.00001 and g[3]>.99999)
     if geometric:np.savez_compressed(out/'selected-forward-short-waist-interval.npz',coeff=coeff,dt=dt,blend=lam,centers=full.P.centers,m=4,D0=world.D)
