@@ -1,0 +1,71 @@
+--- a/r633_direct_wave_loads_on_the_original_state.py
++++ b/r633_direct_wave_loads_on_the_original_state.py
+@@ -87,5 +87,5 @@
+ 
+ 
+-def angular_plateau(rows,nodes,clock,profile,fb):
++def angular_plateau(rows,nodes,clock,profile,fb,omit_signed=False):
+     # Compare J_A (M_A^2 + K_A W_A)/C_A with the reference J_b X_b.
+     # J_A W_b is bounded through J_A W_A = 1/sqrt(W_A) for the same angle.
+@@ -117,5 +117,6 @@
+         # The determinant identity therefore leaves one -F_b in the numerator.
+         ref=D(0)
+-        price[e]=(X*dj+J*I*((2*M+dm)*dm+(K+dK)*dw+X*dc+fb[e])+I*jw*dK+ref)*UP+EPS
++        if not omit_signed:
++            price[e]=(X*dj+J*I*((2*M+dm)*dm+(K+dK)*dw+X*dc+fb[e])+I*jw*dK+ref)*UP+EPS
+         edges=profile['edges'];m=(edges[:-1]<r)&(edges[1:]>l)
+         if np.any(m) or G['shell']:
+@@ -129,4 +130,5 @@
+             # The physical centre may have either sign. Its absolute angular
+             # series controls the complete multiplier on the actual shell.
++            if omit_signed:pk=D(0)
+             regular=X*dj+J*I*((2*M+dm)*dm+(K+dK)*dw+X*dc+fb[e])+I*jw*dkreg+ref
+             price[e]=min(price[e],(regular+D('1.715475e-7')*(drift+pk))*UP+EPS)
+@@ -142,5 +144,5 @@
+ 
+ 
+-def calc(inputs,weight_archive,extra_archive,energy='5.812770e-10',header_multiple=1):
++def calc(inputs,weight_archive,extra_archive,energy='5.812770e-10',header_multiple=1,paired=None):
+     if header_multiple not in (1,11):raise ValueError('unknown native operator convention')
+     if np.finfo(D).nmant<63:raise ArithmeticError('extended precision required')
+@@ -207,4 +209,17 @@
+         changed.append(e)
+     if changed!=list(range(3167,3177)):raise ValueError(('native identities changed',changed))
++    joint_norm=compact_cost=regular=None
++    if paired is not None:
++        header=json.loads((paired/'paired-wave-material-observations.json').read_text())
++        with np.load(BytesIO(checked(paired/'paired-wave-material-observations.npz',header['npz']))) as field:
++            if (not np.array_equal(field['nodes'],nodes) or not np.array_equal(field['directions'],directions)
++                or header['cells']!=[3141,3161] or header['trace']!='7a79be04eac725c993d56b7f459c6248565dcc6e5306f30a65c758922519eaad'):
++                raise ValueError('different signed material basis')
++            joint_norm=field['cellNorm'].astype(D)
++            compact_cost=field['compactProjection'].astype(D)
++            if joint_norm.shape!=(4119,8,3) or compact_cost.shape!=(20,8):raise ValueError('missing joint price')
++            if not all(np.all(np.isfinite(x)&(x>=0)) for x in (joint_norm,compact_cost)):
++                raise ValueError('invalid joint price')
++        regular=angular_plateau(rows,nodes,clock,profile,fb,omit_signed=True)[3141:3161]+bankfee[3141:3161,2]
+     direct=(phys+bankfee)*UP+EPS
+     split=direct.copy()
+@@ -222,9 +237,10 @@
+     tz=ez/np.sqrt(np.tanh(D(nodes[-1])-D(nodes[0])))*UP
+     out=[]
+-    for direction in directions:
++    for di,direction in enumerate(directions):
+         u=np.asarray(direction,dtype=D)
+         # Both terms are norms of the same signed wave combination.
+         # Taking the triangle here needs no sign hypothesis on their local cross integrals.
+         q=T@abs(u)
++        if joint_norm is not None:q=np.minimum(q,joint_norm[:,di])*UP+EPS
+         load=(abs(cent@u)+rad@abs(u)+abs(cent)@abs(u)*D('1e-12'))*UP+EPS
+         qcut=sum(abs(u))*D('7.51e-10')
+@@ -233,4 +249,10 @@
+             a,m,g,v=coef.T
+             flux=np.column_stack((a*q[:,0]+m*q[:,1],m*q[:,0]+g*q[:,1],v*q[:,2]))*UP+EPS
++            if compact_cost is not None and not kind.startswith('R596'):
++                # Price only the signed angular term in the same retained P6
++                # angular derivative. The native cross and all regular terms stay.
++                sl=slice(3141,3161)
++                candidate=(m[sl]*q[sl,0]+regular*q[sl,1]+D('1.715475e-7')*compact_cost[:,di])*UP+EPS
++                flux[sl,1]=np.minimum(flux[sl,1],candidate)
+             ordered=kind.startswith('R596')
+             gaugeWeak=D(0)

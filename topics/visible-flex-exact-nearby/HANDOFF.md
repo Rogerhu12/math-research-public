@@ -1,11 +1,11 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:12:02.627296+00:00。未完成，继续闭题。**
-[截至2bbb091的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/2bbb09124c792ffa6da7c24328acf76a871fe337/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至739ac3a的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/739ac3a3b2a1fc980761005f858b78a402c483da/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
-同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
+同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
 两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T08:12:02.627296+00:00@60d4dcdc7c6d3950dcd97e90157ec4a13187745a**，两规diff空；下次实际pull不迟于一小时。
 原生反复ENOSPC/host掉线；保原工作、每次nonff立即pull/rebase。07:48:59原生已推3c5956，远端成功后本地tracking ref因磁盘满未写；已核HEAD/parent/整题/四文档并恢复receipt，后续接口接fresh main；08:10遇并发立即原生pull --rebase，08:12前进至60d4dcdc7，两规不变。
@@ -27,10 +27,10 @@
 
 ## 原355完整域与同一源
 
-[原B4连续逆](notes/2026-12-09-e68bc6c3-R633-a-larger-gap-for-the-original-complete-meridian-operator.md)≤1e8、全4119元/355/全径Z/两帽mean/16ηκ/双gauge保；σ<5.850262e−14、unheld<5.850449e−10、held<5.904585e−10。[97段余维四](notes/2026-12-09-e68bc6c3-R633-a-codimension-four-bound-for-the-complete-material-operator.md)共同核两向≥1e−6，Gram λ>.916324582，不能转全空间1e−6。
-[实际四观测](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)同源五控先hull，P6实际14方向384顶点y<6.444206e−10；上Gram/两真trace和原wave shift给y<4.779531e−10，unheld<5.812957e−10、held<5.867093e−10，14条全冗余。双Riesz/参数/帽/双gauge保。新[全连续角观测](notes/2026-12-10-e68bc6c3-R633-continuous-angular-observations-in-four-material-energies.md)flat整H¹直接Robin；weighted才用P6+Z合球，原355负带.0009 strip二角导<.000254501，非physical全Hess。
-
+原B4连续逆≤1e8；355全4119/全径Z/两帽mean/16ηκ双gauge；实际四观测、连续角观测及余维四的原价和域见前交接。全域1e−6未证。
 [两真实波与六次向上回代](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)全4119/11906原Fb/943脉冲panel、两真帽、两参数、五控+共同hull、P6+Z全保；仅P354×P354用单header，另留11倍对照。六次无极限代换从原scalar-driven上界得到末unheld<3.134679e−10、held<3.188815e−10，s1/s3<5.443570e−17/5.358776e−17。root核原slab/MEREN和所有有理回代、每轮六组16顶点。此仅固定低响应，原两高波另计，不是1e−10或uniform球。
+
+[原波同元有号P6](notes/r508_physical_material_integral/r633_paired_material_wave_observations.py)同两原真wave/八方向/943panel；保P6+Z、弱值和完整银行余。新CI按已证unheld开始；结果待实测。余8元工步48502800427进行中。
 
 ## 闭C²代表与强域当前范围
 
@@ -46,6 +46,6 @@
 
 ## 同零族与几何
 
-R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
+R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片合计diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后须完整raw零、aux消除后同一个固定g全时精确族，不能拼接不同近似或输入的结论。
 
-API rule/tree check 2026-12-10 08:14:35 UTC @cc84bde8e30a629bb4267df50911cce4019f7568; not a native pull.
+API rule/tree check 2026-12-10 08:17:38 UTC @a3bc2f0019d744ff3657adc742c1d915aba30c54; not a native pull.

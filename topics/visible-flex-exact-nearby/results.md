@@ -100,3 +100,7 @@ WADA/RR两份重复执行说明改固定可还原索引，分别28365→2932、2
 [原表与回执索引](notes/r508_physical_material_integral/r633-joint-radial-hessian-coverage.json)和[全部45次pull](notes/r508_physical_material_integral/r633-joint-radial-hessian-actual-pulls.json)现已落盘。前七元非平台/紧支，q只取已知的R607背景差，P Hss(q)=Hss(q)。在全Gauss负载分出C_A Hss(q)，对同点的A=−J C_A有(PAP)⁻¹P(J C_A Hss(q))=−Hss(q)。[七元实核](notes/r508_physical_material_integral/r633_finite_gauss_forcing.py)把其范数移到末项，保余项及change分支。4116的[混合Hessian核](notes/r508_physical_material_integral/r633_northern_original_mixed_hessian.py)在局部原方程整幅平移，保其余二阶项、低阶项、两面高度和端差，再加回q自身的真实混合项；仅从旧和中拿掉字面相同的原场数，保其余完整增量。三个section及一次合并检查每个旧失败槽恰好覆盖一次。价格以执行和独立审核为准。
 
 三个重复执行报告HP/SCA/NPK改为固定726a4327完整原报告索引，净省63654B；独立证明原位，原worker/exec/科学对象各按精确版本、字节与哈希保存，HP的exec在6bc5dc53，SCA的在b464d74c。原未付门、原费及全部实证仍可追溯。
+
+## 两个真实波的同元配对与紧支角项（2026-12-10，e68）
+
+[新核](notes/r508_physical_material_integral/r633_paired_material_wave_observations.py)只读原4119元/两端节点和五泡，用高阶原函数(Pₖ−Pₖ₋₂)/(2k−1)及其径导数恢复两个真实波。先有号合并再求三槽质量；正频归一正弦的实际乘子为a_|j−k|−a_{j+k}。在20个宿主元内逐943片积七形状矩，测试pθ∈P6故可精确插入时间正交投影；乘子半径、脉冲与浮点费保留。[临时差异](notes/r508_physical_material_integral/r633_paired_material_wave_source.patch)只应用于固定旧源码，保原m qτ、系数漂移、Fb、全部弱值和原bank费；旧R596候选仍独立。由已证3.134679e−10出发，最多六次有理回代。新增改进额以实际逐向检查为准。
