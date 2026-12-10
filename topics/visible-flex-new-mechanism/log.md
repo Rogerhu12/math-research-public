@@ -619,3 +619,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 
 - A [整径联解](notes/2026-12-10-the-two-signed-disks-at-a-spatial-waist-pass-the-diameter-sample-together-and-change-the-short-lift.md) 真倾腰南北盖联解跨径3.06734→2.92675，独谱.07163/.11441，南焦1.09409、球足.29253不合。
 - A [双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
+
+- A 在 .github/workflows/ 增加 literal-sweep-of-the-negative-curvature-tilted-lids.yml，用于实接有宽度的圆弧扫座，检查整角解析接缝与两盖共径。
