@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "read-H060-free80-F51-after-original-4436-ordered-material-input",
             "compare-H060-8192-geometry-on-all-48-phase-arguments",
             "inspect-repeated-unmodified-material-input-and-search-bodies",
             "recover-H020-verified-K16-native-configuration-after-the-K12-original",

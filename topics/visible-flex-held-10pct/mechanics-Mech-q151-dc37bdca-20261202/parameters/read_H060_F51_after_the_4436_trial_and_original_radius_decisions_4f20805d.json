@@ -1,0 +1,35 @@
+{
+  "schema": "q151-H060-mobile-F51-readback-v1",
+  "entry": [
+    "scripts/read_H060_F51_full_search_after_verified_ordered_material_delivery_4f20805d.py",
+    "3ebad33116803317038b2b3cd345adc93fe67658d4e6c32f3f2357d71bfdb745"
+  ],
+  "physical_entry": [
+    "scripts/contact_H060_F51_resume_the_full_physical_search_after_verified_ordered_tile_delivery_4f20805d.py",
+    "d022791f517334a4237b6ba55eb0d6a95948c21a259eba68350a975cb4ba2718"
+  ],
+  "physical_plan": [
+    "parameters/continue_H060_F51_with_both_physical_trials_at_the_full_4436_ordered_sum_4f20805d.json",
+    "982c4d9103fd256fd14a1f70139b856b13c34a033e810ccba3943e64f678cb72"
+  ],
+  "physical_job": [
+    "parameters/continue_H060_F51_with_both_physical_trials_at_the_full_4436_ordered_sum_4f20805d_job.json",
+    "b054466fcbf3438d709516b3ba9d550093df8fc52c8e0aeb3ec0c8d20d64c93c"
+  ],
+  "reader_case": "read-H060-free80-F51-after-original-4436-ordered-material-input",
+  "expected_execution": [
+    48562492346,
+    149208413921,
+    "d3fdc386f81e9cf7fbb4ca24bfa304c1578a24d9"
+  ],
+  "archive": {
+    "run_id": 48562492346,
+    "job_id": 149208413921,
+    "source_commit": "d3fdc386f81e9cf7fbb4ca24bfa304c1578a24d9",
+    "archive_id": 16419913850,
+    "archive_name": "q151-extension-48562492346-1-H060-free80-F51-continue-the-original-4436-tile-material-pair",
+    "archive_bytes": 479609945,
+    "archive_sha256": "7a64b21f200654d8187ab15508d77cf21b58e3e305c86e3ac6e8c6d61828f82b"
+  },
+  "solver_step": "success"
+}
