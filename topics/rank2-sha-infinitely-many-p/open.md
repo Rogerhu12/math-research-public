@@ -65,7 +65,9 @@ $$
 $$
 正的或无穷的 Smith 指数个数恰为 $m-\operatorname{rank}\overline S$。这使用真实 $C,B$，不是任意有限质量模型。见 [原 degree-90 的首 Smith 层](notes/2026-12-10-the-first-positive-smith-layer-as-a-finite-weil-trace-of-the-original-degree-ninety-sections.md)。
 
-**待证。** 在一个已知非零的原有理子式上，证明坏素带来的额外正 Smith 因子与其全部真分母、同一行窗的高度比较足以矛盾；或者由原 $H_p$ 的特殊结构直接排除无穷多 $p$ 的精确中心零。$\lambda=2$ 的坏情形并不由一般矩条件自动排除。正在研究原 torsion 值的全地方高度和同一原值矩阵，未将待付的参考分母当单位。
+R1566 已对原两条截面共同 fiber 的 primitive 扭点值付出全地方 projective height：精确阶 $p^{2h-1}$ 的值之高度至多 $(h-1)\log p/2+3\log(p+1)/4+\eta h\log p+O_\eta(1)$，参考分母一并估计。首层值非零时，$\lambda_p\le(3/4+\eta)(p-1)$；当 $m\le\lambda_p-1$，原剩余矩阵秩恰为 $\max(0,2m+1-\lambda_p)$。见 [R1566](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+**待证。** 在一个已知非零的原有理子式上，证明坏素带来的额外正 Smith 因子与其全部真分母、同一行窗的高度比较足以矛盾；或者由原 $H_p$ 的特殊结构直接排除无穷多 $p$ 的精确中心零。首层整层为零尚未排除，$\lambda=2$ 的坏情形也不由已证高度上界排除。继续处理原 tame projector 的真正 Weil 相位与同一原值矩阵。
 
 ### 整数化的作用及已证明的边界
 
@@ -112,7 +114,20 @@ $$
 
 **待证。** 对无穷多原研究素数，选一个合格辅助 $\ell$、偶 $n$ 和深度 $r$，证明同一个真实 $Y_r$ 不被 $p^{n+1}$ 整除。允许辅助输入随 $p$ 变，因为第一因子始终是固定 $E_{225}$。单个 $\ell$ 的深度读取无条件只按显式单位比例变化，归一化右平移只有有限字母，故这些深度不是独立的非零输入。
 
-另在研究把 $\ell$ 直接取成研究素数 $p=x^3+30y^3$ 的输入。此时当地是有一支分歧的真实 ordinary newvector；必须保其两个不同 tame Mellin 分支及各自 Gauss 因子，不能沿用原球向量的平方公式。**这部分尚在推导，未作为已证通常 Sha 判据登记。**
+### 研究素数自身作为唯一新分歧
+
+R1565 已完成无穷素值 $p=x^3+30y^3$ 上的 ordinary newvector 与双 tame Mellin 比较。若 $d_i$ 是 primitive Katz 分支 $\varphi\nu^i$ 的增广阶，则真测度满足
+$$
+ B_{a,i}=\iota B_{a,2a-i},\qquad
+ 2\operatorname{ord}_0B_{a,i}=d_i+d_{2a-i}.
+$$
+实际正秩同伴是 $E_p:y^2=x^3+225p^2$，给 $d_2\ge2$，不假定 $E_{p^2}$ 正秩。原坏条件给 $d_0\ge4$，故 $B_{1,0},B_{1,2}$ 二阶均为零。对偶导子 $p^n$ 的完整原曲面公式为
+$$
+ B_{a,i}(\chi)=\frac{G_1(\theta^a)}{p^2}\alpha^{2-2n}
+ \sum_{A,B\in(\mathbf Z/p^n)^\times}
+ \theta^i(A)\theta^{2a-i}(B)\chi(A/B)S([A]P_n,[B]P_n).
+$$
+正确 dual 的上左字符、两 Tate Gauss 和旧 theta 曲面均保留，所有深度只付两个研究素数位。见 [完整双分支证明](notes/2026-12-10-a-pair-of-tame-ordinary-mellin-branches-and-a-uniform-two-digit-trace-on-the-original-theta-surface.md)。**仍待证**无穷多个合格 $p$ 的同一配对二阶非零；首层整格、两平行 CM 坐标和低秩推前继续推导。
 
 ## 三、固定两曲线：完整十三平移
 
