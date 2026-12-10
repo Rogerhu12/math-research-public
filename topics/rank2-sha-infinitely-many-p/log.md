@@ -413,3 +413,5 @@
 2026-12-10 13:00:22 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1597补证：The exact ordinary order and one common Hermite test。分裂处全群长为原导数赋值的两倍；两型原主部有限均等价于某个允许权的固定两行比赋值严格小于两倍深度。
 
 2026-12-10 13:01:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1599补证：A split auxiliary conductor and independent leading factors。同一旧三次CM因子可引入分裂辅助导子，在去除原椭圆因子后得到独立的首系数。
+
+2026-12-10 13:01:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1600补证：The ordinary companion, its logarithm and its finite quotient。分裂处对调角色的原Katz赋值精确为有限商长加两倍局部点指数。
