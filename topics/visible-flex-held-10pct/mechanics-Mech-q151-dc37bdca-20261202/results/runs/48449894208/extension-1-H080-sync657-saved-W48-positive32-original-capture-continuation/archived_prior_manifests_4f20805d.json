@@ -1,0 +1,8 @@
+{
+  "source_commit": "926678c0e26f2fd1af7aa8edd2e5ce05aaf0c03b",
+  "retained_current_manifest": "results/runs/48449894208/extension-1-H080-sync657-saved-W48-positive32-original-capture-continuation/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2577,
+  "tracked_directory_before_bytes": 199915131,
+  "registry_sha256": "3fe1c7db269f5b6afd063e6d60c29b75f28223439177d5141dde90916b6bc932"
+}
