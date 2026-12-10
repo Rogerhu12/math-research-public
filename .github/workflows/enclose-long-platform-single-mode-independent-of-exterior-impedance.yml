@@ -1,8 +1,8 @@
-name: Enclose support donors preserving the complete chiral contact and rolling radius
+name: Change the complete physical cap within the certified convex support family
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-certified-support-donor-family-for-the-same-thermal-parabolic-cap.json
+      - topics/visible-flex-new-mechanism/computations/20261210-change-the-complete-chiral-thermal-cap-with-certified-support-weights.json
 permissions:
   contents: read
   actions: read
@@ -26,15 +26,19 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_family_of_convex_support_changes_that_keep_the_exact_chiral_rim_and_the_required_rolling_radius.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_contact_normal_against_the_entire_actual_chiral_rolling_curve.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_horizontal_rolling_centers_and_test_the_actual_chiral_support_for_two_separated_maximizers.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_thermal_chiral_cap_inside_its_certified_convex_support_family_using_true_boundary_energy_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r940_locate_every_actual_material_ray_of_the_chiral_thermal_cap_between_a_convex_contact_hull_and_all_its_supporting_planes.py
+            /topics/visible-flex-new-mechanism/scripts/r940_invert_the_actual_spherical_normal_donors_on_independent_regular_spatial_polar_disks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_continuum_thermal_rolling_body_on_the_complete_chiral_parabolic_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_raise_the_actual_inner_chiral_cap_with_a_convex_smooth_support_donor_and_restore_the_narrow_velocity_extrema.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_real_fourteenth_spatial_cap_by_the_complete_marked_dirichlet_spectrum_and_price_its_unknown_poles.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_a_smooth_positive_material_chart_from_two_full_disk_elliptic_maps_of_the_attained_fourteenth_polar_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_chiral_spatial_reciprocal_radius_and_positive_material_clock_with_the_complete_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_register_the_same_positive_chiral_support_cap_by_spatial_rays_from_its_rolling_center.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_the_actual_chiral_gauss_domain_from_its_moving_spherical_contact_point_and_an_ordered_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_join_one_continuous_spatial_curve_to_the_entire_positive_support_cap_and_price_its_material_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
-            /topics/visible-flex-new-mechanism/computations/20261210-certified-support-donor-family-for-the-same-thermal-parabolic-cap.json
+            /topics/visible-flex-new-mechanism/computations/20261210-change-the-complete-chiral-thermal-cap-with-certified-support-weights.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -50,17 +54,35 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
+          run-id: 48457309418
+          name: actual-boundary-spectrum-physical-chiral-world-and-free-pole-prices
+          path: input/attained
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
           run-id: 48461405928
           name: directed-horizontal-maximum-separation-for-the-chiral-rolling-center-curve
           path: input/frozen
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48468503438
+          name: actual-spatial-ray-prices-and-world-meshes-on-the-thermal-chiral-caps
+          path: input/spatial
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48468781704
+          name: directed-smooth-support-donors-for-the-same-chiral-parabolic-contact
+          path: input/allowed
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_a_family_of_convex_support_changes_that_keep_the_exact_chiral_rim_and_the_required_rolling_radius.py topics/visible-flex-new-mechanism/computations/20261210-certified-support-donor-family-for-the-same-thermal-parabolic-cap.json input report
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_the_thermal_chiral_cap_inside_its_certified_convex_support_family_using_true_boundary_energy_loads.py topics/visible-flex-new-mechanism/computations/20261210-change-the-complete-chiral-thermal-cap-with-certified-support-weights.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: directed-smooth-support-donors-for-the-same-chiral-parabolic-contact
+          name: actual-attained-chiral-cap-inside-the-certified-convex-support-family
           path: report/
