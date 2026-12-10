@@ -1,41 +1,49 @@
-name: Develop the complete unit polar geodesics on the actual restrained Beta cap
+name: Enclose all physical tube and point geometry on the complete beta belt
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-actual-polar-geodesics-over-the-entire-curvature-compatible-ellipsoidal-beta-cap.json
+      - topics/visible-flex-new-mechanism/computations/20261210-enclose-the-complete-two-ended-beta-belt-focal-tube-support-and-point-radius.json
 permissions:
   contents: read
   actions: read
 jobs:
-  develop:
+  reconstruct:
+    strategy:
+      fail-fast: true
+      max-parallel: 2
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_install_both_actual_turning_meridians_and_their_joint_polar_curvature_on_one_angular_support_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_shoot_actual_polar_geodesics_and_jacobi_fields_on_the_two_sided_beta_ellipsoid_support_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_fill_the_new_meridian_pair_by_actual_ellipsoidal_rolling_centers_with_the_shared_axial_curvature.py
-            /topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_full_convex_meridian_lengths_by_global_support_controls_on_the_new_reflected_elliptic_cap.py
-            /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
-            /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
+            /topics/visible-flex-new-mechanism/computations/20261210-enclose-the-complete-two-ended-beta-belt-focal-tube-support-and-point-radius.json
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_complete_nonelliptic_negative_belt_from_its_true_two_ends_with_one_metric_corrected_position.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_full_focal_support_and_point_radius_on_the_actual_certified_analytic_beta_belt.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_full_analytic_beta_belt_metric_by_local_chebyshev_norming_of_the_literal_tensor_position.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-actual-polar-geodesics-over-the-entire-curvature-compatible-ellipsoidal-beta-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48510424151
-          name: complete-smooth-positive-axial-metrics-on-the-new-physical-beta-cap-meridians
+          run-id: 48499179073
+          name: completely-forward-supported-and-reverse-exchanged-beta-meridians
           path: input
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48508590126
+          name: refined-actual-beta-belt-position-and-common-metric
+          path: input/coefficients
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_shoot_actual_polar_geodesics_and_jacobi_fields_on_the_two_sided_beta_ellipsoid_support_cap.py topics/visible-flex-new-mechanism/computations/20261210-actual-polar-geodesics-over-the-entire-curvature-compatible-ellipsoidal-beta-cap.json input report
+          python -m pip install --only-binary=:all: numpy python-flint==0.8.0
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_full_focal_support_and_point_radius_on_the_actual_certified_analytic_beta_belt.py topics/visible-flex-new-mechanism/computations/20261210-enclose-the-complete-two-ended-beta-belt-focal-tube-support-and-point-radius.json input report ${{ matrix.shard }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: measured-actual-beta-cap-polar-geodesics-and-jacobi-fields
+          name: enclosed-beta-geometry-class-${{ matrix.shard }}
           path: report/
