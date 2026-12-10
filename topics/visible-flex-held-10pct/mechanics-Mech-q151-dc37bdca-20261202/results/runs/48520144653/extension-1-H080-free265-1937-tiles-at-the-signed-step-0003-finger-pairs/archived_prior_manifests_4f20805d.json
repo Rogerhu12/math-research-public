@@ -1,0 +1,8 @@
+{
+  "source_commit": "789bfbea4a26fa2a551604817cfab289d5931425",
+  "retained_current_manifest": "results/runs/48520144653/extension-1-H080-free265-1937-tiles-at-the-signed-step-0003-finger-pairs/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 71465,
+  "tracked_directory_before_bytes": 199756993,
+  "registry_sha256": "b7132ffe5ab666d516d694b1f359d64083120183ac055b9d24ee82c9cda3ee6f"
+}
