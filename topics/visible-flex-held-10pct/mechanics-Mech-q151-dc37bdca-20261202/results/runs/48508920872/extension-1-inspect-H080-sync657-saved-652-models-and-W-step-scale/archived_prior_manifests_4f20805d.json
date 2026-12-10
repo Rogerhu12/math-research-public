@@ -1,0 +1,8 @@
+{
+  "source_commit": "8dfb37284327ea92bb4702668e98d306b6c978f7",
+  "retained_current_manifest": "results/runs/48508920872/extension-1-inspect-H080-sync657-saved-652-models-and-W-step-scale/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1429,
+  "tracked_directory_before_bytes": 197873429,
+  "registry_sha256": "c4ebee04cac8ee26ec4352fed41047eb3f61addfd9624bcbf189c5e54a85ed1a"
+}
