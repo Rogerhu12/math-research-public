@@ -1,0 +1,16 @@
+{
+  "name": "inspect-H080-return310-original-pressure36-scale",
+  "script": "inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.json",
+    "--plan-sha256",
+    "6e0265601ca06537d47523781d8119c516beb7209ff654489354b56f0e1af313",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

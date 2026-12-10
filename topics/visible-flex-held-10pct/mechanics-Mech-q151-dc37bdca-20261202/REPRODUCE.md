@@ -311,3 +311,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 [619 原参数及逐件哈希](notes/batch619_H040_measured_fields_and_continuations_4f20805d.json)。按617固定6c9c5df9…的四主件复原；fixed仅替换received/archive/expected_parent_execution/previous_readback。soft inner只变三个continued键，此后四层每层只替换下层引用，原Git cycle、K20、M16、样条调用保留。新增a03e7a6d…调用1525a47f…在每个肩部角网内复用同一三角表，原物理入口7a133c4a…和纯读eee682e8…保留；未来只读9c0ff0d8…的实际execution/archive留空。两工况仍270分钟/4环，原2e−5与相邻2%门不变。
 
 输入登记720b3330…新两行连接真实worker/plan/job，acef50e8…与f54688b4…分两阶段读取；保留618原17个H080选择项。Step6原598固定历史恢复之后、原消费前调用 scripts/restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d.py；可先用 --check 只核本地状态。清单70feb3bd…的30件均核指针/原件、Git mode/blob、字节数、SHA256和UTF8，写前整体验证并原子还原。第三个作业仅核已有615故障；只有实际匹配原日志及Step7才取限定上下文。
+
+## Batch 620：压力方向原尺度与同点接触
+
+[登记与哈希](notes/batch620_H080_return310_pressure36_saved_field_observation_4f20805d.json)。仅 inspect-H080-return310-original-pressure36-scale，0fb9eb9b…调用a8e03eab…，请求6e026560…，job0b473d3f…。检查 H080_return310_saved_TOTAL_and_original_pressure36_scale_observations.json 的实际输入、材料遍历数与重复接触差。再看 original_pressure36_scale_diagnostics.json 的已存原投影和当前Gram求解；当前求解残差不替代历史lift残差。unsupported_pressure36/identity.json 分开记录新旧原始签名。保留原位移、试点及已积块，不在本入口重做壳场平衡或积分。40分钟为输入检查预算。

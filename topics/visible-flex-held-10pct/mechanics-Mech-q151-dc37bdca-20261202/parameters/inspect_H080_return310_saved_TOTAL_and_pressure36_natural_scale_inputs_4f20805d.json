@@ -1,0 +1,69 @@
+{
+  "schema": "q151-H080-return310-saved-TOTAL-pressure36-input-observation-v1",
+  "entry": [
+    "scripts/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.py",
+    "0fb9eb9b42ff56fb6f29fea925f9a8009e1855e3fdf5ad879d4ed06fd3c5e847"
+  ],
+  "case": "inspect-H080-return310-original-pressure36-scale",
+  "implementations": {
+    "provider": [
+      "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+      "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
+    ],
+    "direct": [
+      "scripts/contact_H080_return310_continue_in_the_original_3599_frame_from_preserved_blocks_4f20805d.py",
+      "03f66533044e8692758ea2a167359476a83010eaed27f0f01fefaa7b7c129c7f"
+    ],
+    "control": [
+      "scripts/contact_source_predict_correct_4f20805d.py",
+      "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+    ],
+    "mathematics": [
+      "scripts/diagnose_H080_return310_original_pressure36_scale_on_saved_TOTAL_4f20805d.py",
+      "a8e03eabbc9d6f411f6cab64d8669e0314c8e3b9266d3776f7aeadfc4e5cc49f"
+    ],
+    "peaks": [
+      "scripts/contact_H040_strain_peak_material_windows_4f20805d.py",
+      "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b"
+    ]
+  },
+  "provider_request": [
+    "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+    "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd"
+  ],
+  "inner_request": [
+    "parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_inner_4f20805d.json",
+    "dccc49a4acbd16727c319943f1c569e6e728b78351e1db0da615030a9def45ba"
+  ],
+  "current": [
+    "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+    "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c"
+  ],
+  "cache": {
+    "constructor_request": [
+      "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd"
+    ],
+    "archive": {
+      "run_id": 48485303681,
+      "job_id": 148942636613,
+      "source_commit": "d2abb4c36ef78afa4cdb82696ca91e24edacd5a8",
+      "archive_id": 16374290535,
+      "archive_name": "q151-extension-48485303681-1-cache-H080-M24-36-natural",
+      "archive_bytes": 31929303,
+      "archive_sha256": "1b0b0bdef760494a620563a1b2e2902d332db41fd479fae9b12e3389806899d8"
+    },
+    "report_member": "H080_M24_and_36_actual_natural_reference_cache.json",
+    "report_bytes": 9580,
+    "report_sha256": "b3e013e47abf9bfb0398b2c444173036509bf2e6236caba7af10a4146f481bba"
+  },
+  "original_reference": {
+    "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+    "path": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/reference/identity.json",
+    "bytes": 4255,
+    "sha256": "803b00cc115fcf333dcb3a3b5e8770468fd0b4ffe3ec570ae264d8bc9ad55d9b",
+    "git_blob": "92d5f0014ecc81ee7fff0c68f31c5082c2c2286b"
+  },
+  "resource_minutes": 40,
+  "scope": "Read the exact 13-step field and already saved shell/projected TOTAL arrays. Reuse the completed 75-file M24 input cache without new M24 natural actions. Read identical contact twice with the original LoadedControl. Report actual rE and pressure-force terms; old lift and eigenvector errors remain unmeasured. Save any newly computed 36-column natural blocks as unsupported before comparing their original identities. Do not integrate or optimize any accepted shell field, replace any original frame or decide scientific acceptance."
+}

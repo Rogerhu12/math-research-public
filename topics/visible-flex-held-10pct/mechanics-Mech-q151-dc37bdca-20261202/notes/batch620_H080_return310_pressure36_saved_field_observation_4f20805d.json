@@ -1,0 +1,248 @@
+{
+  "schema": "q151-620-saved-field-and-pressure36-independent-input-observer-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 620,
+  "prior": {
+    "commit": "f5f1e3a63001f78505355693b1a4147a00527ebe",
+    "parent": "fdb8ac3cb04b54965ed9aca78e03e093a0f7a4e8",
+    "root_tree": "adb2548b4dde8a1f8946452deef70f6503aca06a",
+    "current_head": "f5f1e3a63001f78505355693b1a4147a00527ebe",
+    "engineering_tree": "5308634c9ec463255998cd41d2b2f1389e1dffc1",
+    "engineering_bytes": 197788492,
+    "files": 61,
+    "attempts": 1
+  },
+  "inputs": [
+    {
+      "path": "scripts/contact_source_predict_correct_4f20805d.py",
+      "bytes": 14818,
+      "sha256": "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63",
+      "git_blob": "cdbcd7da8877e4e0f8617b3f0a55a1c66fa60349",
+      "ref": "f5f1e3a63001f78505355693b1a4147a00527ebe"
+    },
+    {
+      "path": "scripts/contact_H040_strain_peak_material_windows_4f20805d.py",
+      "bytes": 5718,
+      "sha256": "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b",
+      "git_blob": "b1bb24c155c6978d5e12f5807b286cbba17b9ce0",
+      "ref": "f5f1e3a63001f78505355693b1a4147a00527ebe"
+    },
+    {
+      "path": "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+      "bytes": 48779,
+      "sha256": "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c",
+      "git_blob": "5927bd0c56013fc93e650f18a103912b100dc648",
+      "ref": "f5f1e3a63001f78505355693b1a4147a00527ebe"
+    },
+    {
+      "path": "parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_inner_4f20805d.json",
+      "bytes": 3058,
+      "sha256": "dccc49a4acbd16727c319943f1c569e6e728b78351e1db0da615030a9def45ba",
+      "git_blob": "e80bc2cf59a519058fbb6ec915c506eaaf44e9a8",
+      "ref": "f5f1e3a63001f78505355693b1a4147a00527ebe"
+    }
+  ],
+  "actual_M24_cache": {
+    "path": "results/runs/48485303681/extension-1-cache-H080-M24-36-natural/output/H080_M24_and_36_actual_natural_reference_cache.json",
+    "bytes": 9580,
+    "sha256": "b3e013e47abf9bfb0398b2c444173036509bf2e6236caba7af10a4146f481bba",
+    "git_blob": "941c7b5cb3e5ece01a1624f14d023e14b80836a9",
+    "ref": "e8836eb427d9b9a492e2c7b60a42ea965f321629"
+  },
+  "request": {
+    "schema": "q151-H080-return310-saved-TOTAL-pressure36-input-observation-v1",
+    "entry": [
+      "scripts/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.py",
+      "0fb9eb9b42ff56fb6f29fea925f9a8009e1855e3fdf5ad879d4ed06fd3c5e847"
+    ],
+    "case": "inspect-H080-return310-original-pressure36-scale",
+    "implementations": {
+      "provider": [
+        "scripts/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.py",
+        "c108b4ea3036a13426e6498afbe529e1f9388a0896fcf1c0b8042f6897ce6183"
+      ],
+      "direct": [
+        "scripts/contact_H080_return310_continue_in_the_original_3599_frame_from_preserved_blocks_4f20805d.py",
+        "03f66533044e8692758ea2a167359476a83010eaed27f0f01fefaa7b7c129c7f"
+      ],
+      "control": [
+        "scripts/contact_source_predict_correct_4f20805d.py",
+        "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+      ],
+      "mathematics": [
+        "scripts/diagnose_H080_return310_original_pressure36_scale_on_saved_TOTAL_4f20805d.py",
+        "a8e03eabbc9d6f411f6cab64d8669e0314c8e3b9266d3776f7aeadfc4e5cc49f"
+      ],
+      "peaks": [
+        "scripts/contact_H040_strain_peak_material_windows_4f20805d.py",
+        "c1ded65f5cfba3b6f9b5711f0cc39a274ad3abb16de72e0d963072e49b9c422b"
+      ]
+    },
+    "provider_request": [
+      "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+      "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd"
+    ],
+    "inner_request": [
+      "parameters/H080_return310_continue_13_steps_and_1172_short_trial_tiles_inner_4f20805d.json",
+      "dccc49a4acbd16727c319943f1c569e6e728b78351e1db0da615030a9def45ba"
+    ],
+    "current": [
+      "results/runs/48451114590/extension-1-read-H080-return310-after-588-preserved-M20-frame-phase-and-geometry/output/current_H080_fixed_sync_return310_measured_field_and_three_column_proposals.json",
+      "ec03a596200d6426b4cd8d39a404ba353a6088f91f387bbff63735573557724c"
+    ],
+    "cache": {
+      "constructor_request": [
+        "parameters/assemble_missing_H080_M24_and_36_natural_reference_inputs_4f20805d.json",
+        "f4b25eac3585567bfc2757f658c35170c12fdc1239ac0eac38b3e19152c885cd"
+      ],
+      "archive": {
+        "run_id": 48485303681,
+        "job_id": 148942636613,
+        "source_commit": "d2abb4c36ef78afa4cdb82696ca91e24edacd5a8",
+        "archive_id": 16374290535,
+        "archive_name": "q151-extension-48485303681-1-cache-H080-M24-36-natural",
+        "archive_bytes": 31929303,
+        "archive_sha256": "1b0b0bdef760494a620563a1b2e2902d332db41fd479fae9b12e3389806899d8"
+      },
+      "report_member": "H080_M24_and_36_actual_natural_reference_cache.json",
+      "report_bytes": 9580,
+      "report_sha256": "b3e013e47abf9bfb0398b2c444173036509bf2e6236caba7af10a4146f481bba"
+    },
+    "original_reference": {
+      "ref": "75f010e4ce3e5fdaf44f3a8cdf0782006c31e76d",
+      "path": "results/runs/47455070554/extension-1-contact-H080-sync-return310-actual3584-current-Newton-after-pressure-screen/output/reference/identity.json",
+      "bytes": 4255,
+      "sha256": "803b00cc115fcf333dcb3a3b5e8770468fd0b4ffe3ec570ae264d8bc9ad55d9b",
+      "git_blob": "92d5f0014ecc81ee7fff0c68f31c5082c2c2286b"
+    },
+    "resource_minutes": 40,
+    "scope": "Read the exact 13-step field and already saved shell/projected TOTAL arrays. Reuse the completed 75-file M24 input cache without new M24 natural actions. Read identical contact twice with the original LoadedControl. Report actual rE and pressure-force terms; old lift and eigenvector errors remain unmeasured. Save any newly computed 36-column natural blocks as unsupported before comparing their original identities. Do not integrate or optimize any accepted shell field, replace any original frame or decide scientific acceptance."
+  },
+  "inventory": [
+    {
+      "path": "scripts/diagnose_H080_return310_original_pressure36_scale_on_saved_TOTAL_4f20805d.py",
+      "bytes": 11245,
+      "sha256": "a8e03eabbc9d6f411f6cab64d8669e0314c8e3b9266d3776f7aeadfc4e5cc49f",
+      "git_blob": "4452d28d9cc6919489c6e072044352ed85155e30",
+      "ref": "c748ec502a2e885df40e4046049f6a08b0f936f6"
+    },
+    {
+      "path": "scripts/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.py",
+      "bytes": 33185,
+      "sha256": "0fb9eb9b42ff56fb6f29fea925f9a8009e1855e3fdf5ad879d4ed06fd3c5e847",
+      "git_blob": "4dc32c897c19390f9c7228f301c09c6ea810458b",
+      "ref": "c748ec502a2e885df40e4046049f6a08b0f936f6"
+    },
+    {
+      "path": "parameters/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d.json",
+      "bytes": 3718,
+      "sha256": "6e0265601ca06537d47523781d8119c516beb7209ff654489354b56f0e1af313",
+      "git_blob": "b08fe3dd80f0cc2cba327bf8a7c4ed06f6851a99",
+      "ref": "c748ec502a2e885df40e4046049f6a08b0f936f6"
+    },
+    {
+      "path": "parameters/inspect_H080_return310_saved_TOTAL_and_pressure36_natural_scale_inputs_4f20805d_job.json",
+      "bytes": 484,
+      "sha256": "0b473d3fb99fc67086ed9f4ef92a84b1e6741d70b08a6f6b8a59bfb0b363f1db",
+      "git_blob": "6a1c3d6d1e5fe07d0e6c643f3307e7601bdc92ec",
+      "ref": "c748ec502a2e885df40e4046049f6a08b0f936f6"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 628,
+      "sha256": "bc1eae93a4d6f5bed760640c4fe54907b38c2e1228d4622c6cc532b45230ec33",
+      "git_blob": "af2dc8fa08abe3f1e6e63ed290fbdbc61374f7e8"
+    }
+  ],
+  "static_checks": {
+    "job": true,
+    "script": true,
+    "current": true,
+    "marker": true,
+    "pressure": true,
+    "trial": true,
+    "M24": true
+  },
+  "retained": {
+    "archive": {
+      "run_id": 48399218635,
+      "job_id": 148644062157,
+      "source_commit": "7692afbf9ec9983c474e271a3791457f90bf48c0",
+      "archive_id": 16355183208,
+      "archive_name": "q151-extension-48399218635-1-H080-return310-twelve-steps-781-tiles-preserved-M20-frame-and-phase",
+      "archive_bytes": 5102928,
+      "archive_sha256": "1f3077ee711263db908c94ca795463425d62df49b248aac944f957c2ead374cd"
+    },
+    "x_d": [
+      "368c11f235ae866ab506bab0eaf1838a637d091e9bbd2ee0f09ee61752bd8fb4",
+      "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+    ],
+    "accepted": 13,
+    "original_projected_inf": 0.00006777300751551255,
+    "forces": [
+      [
+        "shell_gradient.npz",
+        28078,
+        "bfeca15a4bb10a2417ab74d384591295118eae19f8f8333f184e66e4bcb67a10",
+        "4e3e8250ed210ec1d61a60e0fe58ea0ebe114bf092a24409b43ebfaa8df568bf"
+      ],
+      [
+        "projected_total.npz",
+        27709,
+        "1c25e73650ce5bf37cd73ba4a9c2130ce238b3d9d1957c8a2f976158a7ee03f6",
+        "57805656e958e7265cfdc3187717360d2c3173cf3cdd3abcc0faf2f379733abd"
+      ]
+    ],
+    "trial": {
+      "x": "384a162a25c17e6bfaf7da166b6b973b6c0b2d16d641f471906e7d18a8b6454d",
+      "d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "rule": "g5t4096",
+      "role": "trial",
+      "uniform": {
+        "source": [
+          "original_uniform_tiles/current_source_partial.npz",
+          50740,
+          "66fd7f3a091dc670aa04af0da4caae6c7490d88f1b4eab286f319fbc35920501"
+        ],
+        "done": 1172,
+        "total": 2218,
+        "remaining": 1046,
+        "array_sha256": [
+          "e37a52505ead91919c5a370ebdf82bca9a06ff9d83fe55340b064bc3155feb40",
+          "9db266f711e4c1590f557f9fc5221fff727eafe8fb16e4dd197f2fce67220c3a",
+          "6fb5f565712e9e788b2e59f60f93cc0c093150d7a052864c1e81b901703fa897"
+        ]
+      }
+    },
+    "M24_actual": {
+      "A": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+      "W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+      "H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+    },
+    "M24_expected": {
+      "A": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+      "W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+      "H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+    },
+    "previous_pressure_raw": {
+      "cross": "b063426d70b1c04822b19269024ff754bcf7ee0070efeb32d57e5ea5e439c098",
+      "small": "e12ff0dad65ff54da1954842c98215a11c6c8f53bd91fcecf9bd289585384b68",
+      "local": "6ed71990f22a0e0bb1dd47bc385256697be3272c97d13d20bb5e07a7f02d8b49",
+      "top": "3e2088fdc7665fc1b2f685fa2ea5f0b82f876980748a83d5e0fa9e9f65cd5366"
+    },
+    "previous_cache_ready": false
+  },
+  "scope": [
+    "The original physical state, signed shell gradient and original projected TOTAL vector are retained. There is no separately saved old physical contact gradient.",
+    "Reassemble the completed M24 inputs from the 75 checked files without repeating the 576 natural columns. Evaluate only the original unilateral contact twice at the same state. Compare forces and energy against the signed record as well as projections onto the known 3548+12+3 original columns.",
+    "The physical unit pressure directions are diagnostic only. Original normalization is unavailable. Supposing old G, eigenvector and solve assumptions are exact gives a conditional expression, not a measured upper bound. Historical lift residuals, old dot errors and local vector norm bounds are unknown.",
+    "Keep all newly generated pressure inputs in the numerical artifact before comparing raw signatures. Preserve the original 13th trial and do not bind a replacement solver, equilibrium or source acceptance in this observation."
+  ],
+  "original_thresholds": {
+    "projected_inf": 0.00002,
+    "adjacent_relative": 0.02
+  },
+  "new_equilibria": 0,
+  "original_scale_supported": false,
+  "stationarity_decision": null
+}

@@ -2,9 +2,9 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。618已主线 `3aa60c068fb882105c10fbb99fe270d1da660c08`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。619已主线 `f5f1e3a63001f78505355693b1a4147a00527ebe`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
-615 H6 job148967635380运行。618 run48498651100的free50 job148987225363已过预载prepare，657诊断job148987225424完整读日志但末尾未命中，619只查原失败时段。[两H4实场与619](notes/batch619_H040_measured_fields_and_continuations_4f20805d.json)。
+615 H6 job148967635380运行。618 run48498651100的free50 job148987225363已过预载prepare，657诊断job148987225424完整读日志但末尾未命中，619 run48499619982仅job148990442718查原失败时段；H4固定/软指jobs148990442649/148990443143。[两H4实场与619](notes/batch619_H040_measured_fields_and_continuations_4f20805d.json)。
 
 ## 原验收与已接受范围
 
@@ -48,7 +48,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 **657。** 同598 run/job148823173966正式触原时限，ZIP16374860089/113818650 B/a63a97e1…已核。6151731 B/a09b37ad…只填原a568模板四实际键；原5e4f纯读、W及48前缀和16/32源保持，实际新步数未知。天然H0=null；方向/割线不改原paired Armijo。只补原654→657中面，已过源/外内不重开。
 
-**返310°。** 原13步/1172块直接保留。611实际9580 B/b3e013e4…：literal A原始值及M24 A/W/H0全部raw同原，18natural+56allowed+frame共75检查点、ZIP16374290535/31929303 B/1b0b0bde…。fresh控制行相对差最大7.0701e−25、末576列同，原2e−10检查过。随后36pressure common_native_metric=true，但cross/small/local/top raw不等原，cache_ready=false，在原check退出。复用完整M24，查原15904055674的返310保存块；15823038465属soft270/M20，不替代；不得重算已完成M24或提前绑定3599。末3扩展列仍原G5/2048 Gram，非自然列。
+**返310°。** 原13步/1172块直接保留。611实际9580 B/b3e013e4…：literal A原始值及M24 A/W/H0全部raw同原，18natural+56allowed+frame共75检查点、ZIP16374290535/31929303 B/1b0b0bde…。fresh控制行相对差最大7.0701e−25、末576列同，原2e−10检查过。随后36pressure common_native_metric=true，但cross/small/local/top raw不等原，cache_ready=false，在原check退出。[620](notes/batch620_H080_return310_pressure36_saved_field_observation_4f20805d.json)复用75件和原13步gs/pp，原点两次接触，核3563已知列，保留新36为unsupported。旧15904055674未获；15823038465属soft270/M20。不得重算M24或冒认旧尺度。末3扩展列仍原G5/2048 Gram，非自然列。
 
 ## 下一步
 
