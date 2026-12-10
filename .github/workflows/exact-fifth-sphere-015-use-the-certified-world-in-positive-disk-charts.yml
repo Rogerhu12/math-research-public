@@ -1,4 +1,4 @@
-name: Apply a true finite tilted height and separately solve one shared initial profile on the attained macro sphere
+name: Regain focal clearance at the actually attained macro waist with a continuous physical preparation
 on:
   push:
     paths:
@@ -8,11 +8,6 @@ permissions:
   actions: read
 jobs:
   respond:
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        task: [tilted, initial]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
@@ -23,9 +18,10 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_focal_margin_on_the_attained_macro_waist_by_finite_local_physical_jets_before_advancing_its_support_time.py
             /topics/visible-flex-new-mechanism/scripts/r940_choose_the_real_world_height_direction_by_its_exact_gram_floor_and_guard_the_finite_surface_with_its_affine_raw_normals.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_attained_fixed_metric_cap_by_a_two_dimensional_height_with_its_true_darboux_and_focal_response.py
-            /topics/visible-flex-new-mechanism/scripts/r940_correct_one_actual_initial_vertical_metric_and_every_macro_waist_phase_simultaneously_by_two_affine_loewner_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_entire_attained_cap_by_its_actual_waist_frame_and_return_its_signed_support_bias_to_the_final_macro_curve.py
             /topics/visible-flex-new-mechanism/scripts/r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_attained_nonuniform_macro_waist_with_its_true_support_bias_and_local_world_hessians.py
@@ -185,56 +181,26 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16377444917/zip" > second-bias.zip
           echo "ad1568eb3fa4dc7ac455dda6175a4d8fb8429bafd7a924c5100510e5bb841861  second-bias.zip" | sha256sum --check
           python -m zipfile -e second-bias.zip auxiliary
-      - name: Restore the independently admitted changed initial sphere
-        if: matrix.task == 'initial'
+      - name: Restore the actual annular field and all its rejected contact regions
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380670263/zip" > new-initial.zip
-          echo "4af312d105e9e24e41a10fbfb34416279ae24761051d4e4c5831593090b5825c  new-initial.zip" | sha256sum --check
-          python -m zipfile -e new-initial.zip auxiliary
-      - name: Restore the actual two-step changed-initial prefix under its own metric
-        if: matrix.task == 'initial'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379948144/zip" > changed-macro-prefix.zip
-          echo "0eae5a9ba822854a13da96ad9b999c0daccf4fc620b7501e3359b8cfda0ecd5a  changed-macro-prefix.zip" | sha256sum --check
-          python -m zipfile -e changed-macro-prefix.zip auxiliary
-      - name: Restore the three successive true section and height worlds
-        if: matrix.task == 'tilted'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379335178/zip" > vertical.zip
-          echo "b3a26d87126fffd4f1e416c619e650362254a57107678033cc0888fbbd15223b  vertical.zip" | sha256sum --check
-          python -m zipfile -e vertical.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379228216/zip" > horizontal.zip
-          echo "f8fec31907b159e416cccc4bd74073e410363b50bbe188cca926d635bb21bafb  horizontal.zip" | sha256sum --check
-          python -m zipfile -e horizontal.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380889980/zip" > attained-angular.zip
-          echo "ab8878a7320b50e020dacc3f633b045f8b63ab44e41dbd9049d84abf1c04c6ee  attained-angular.zip" | sha256sum --check
-          python -m zipfile -e attained-angular.zip auxiliary
-      - name: Choose a physically attainable height direction and apply its actual finite focal and chord matrices
-        if: matrix.task == 'tilted'
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380183838/zip" > actual-band.zip
+          echo "afb4616de427a663d7819fa105d17f523e4b8941da3f154877eac19ef5925d6e  actual-band.zip" | sha256sum --check
+          python -m zipfile -e actual-band.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16385120658/zip" > reattached-cap.zip
+          echo "9cfe8dc2919da4732d864ab772df3cd30bd01e4a793e695362715b9d7872a88b  reattached-cap.zip" | sha256sum --check
+          python -m zipfile -e reattached-cap.zip auxiliary
+      - name: Regain actual curvature margin on the whole fixed macro waist while checking its entire finite physical transition
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_choose_the_real_world_height_direction_by_its_exact_gram_floor_and_guard_the_finite_surface_with_its_affine_raw_normals.py
-          python r940_choose_the_real_world_height_direction_by_its_exact_gram_floor_and_guard_the_finite_surface_with_its_affine_raw_normals.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
-      - name: Solve one actual initial and all true physical height sections in the same finite metric windows
-        if: matrix.task == 'initial'
-        run: |
-          set -eu
-          cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_correct_one_actual_initial_vertical_metric_and_every_macro_waist_phase_simultaneously_by_two_affine_loewner_windows.py
-          python r940_correct_one_actual_initial_vertical_metric_and_every_macro_waist_phase_simultaneously_by_two_affine_loewner_windows.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_restore_focal_margin_on_the_attained_macro_waist_by_finite_local_physical_jets_before_advancing_its_support_time.py
+          python r940_restore_focal_margin_on_the_attained_macro_waist_by_finite_local_physical_jets_before_advancing_its_support_time.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-initial-profile-or-tilted-height-${{ matrix.task }}-${{ github.run_id }}
+          name: stationary-macro-cap-focal-reserve-${{ github.run_id }}
           path: responses/
           retention-days: 30
