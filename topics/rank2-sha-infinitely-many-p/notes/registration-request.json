@@ -3,25 +3,25 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1797,
-      "source": "notes/2026-12-10-the-central-commutator-in-degree-p-plus-two-on-the-actual-supersingular-disks.md",
-      "result": "results/R1797-the-central-commutator-in-degree-p-plus-two-on-the-actual-supersingular-disks.md",
-      "title": "The central commutator in degree p plus two on the actual supersingular disks",
-      "summary": "在真实超奇异盘上算出两个非交换方向的交换子。首次变化在 p+2 次，原微分不分歧时它在三次差分商仍非零。"
+      "number": 1800,
+      "source": "notes/2026-12-10-separate-integral-cusp-tests-for-each-ordered-pair-of-old-cm-characters-at-one-bianchi-level.md",
+      "result": "results/R1800-separate-integral-cusp-tests-for-each-ordered-pair-of-old-cm-characters-at-one-bianchi-level.md",
+      "title": "Separate integral cusp tests for every ordered pair of old CM characters at one Bianchi level",
+      "summary": "同一固定 Bianchi 层的尖点环能单独抽取每对有序旧 CM 角色的周期，包括原 225 分量，给出整截面和准确的系数域。"
     },
     {
-      "number": 1798,
-      "source": "notes/2026-12-10-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md",
-      "result": "results/R1798-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md",
-      "title": "One prime supplies returning lines at every label and every nonrational tangent direction",
-      "summary": "正密度的单个辅助素数能同时为所有有理旧起点、每个对数标记、每种非有理切向提供真实返回线，高阶修正项还可取满一条仿射线。"
+      "number": 1801,
+      "source": "notes/2026-12-10-the-two-nonzero-slopes-of-each-primitive-column-of-the-one-sided-integral-orbit.md",
+      "result": "results/R1801-the-two-nonzero-slopes-of-each-primitive-column-of-the-one-sided-integral-orbit.md",
+      "title": "The two nonzero slopes of each primitive column of the one-sided integral orbit",
+      "summary": "每个固定物理标号在两个方向的仿射斜率都非零，固定研究素数上可使线性数量指定列在两处均为单位并保留指定辅助深度。"
     },
     {
-      "number": 1799,
-      "source": "notes/2026-12-10-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md",
-      "result": "results/R1799-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md",
-      "title": "The full six-dimensional wild quotient at every single label of one prime conductor",
-      "summary": "原微分非零的每个有理起点，即使限制在单个指定标记，单一素导子的真实返回线仍张成完整六维野商。须在原定系数的全和上证明非消失。"
+      "number": 1802,
+      "source": "notes/2026-12-10-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md",
+      "result": "results/R1802-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md",
+      "title": "A large prime-order one-sided orbit with simultaneous central nonvanishing and a bound for its integral order",
+      "summary": "正下对数密度的研究素数各有幂次多条实际单侧导子，整个素数阶轨道非零，原首个非零二项式矩的序号小于 3(p−1)/8，混合恒等列为单位。"
     }
   ]
 }
