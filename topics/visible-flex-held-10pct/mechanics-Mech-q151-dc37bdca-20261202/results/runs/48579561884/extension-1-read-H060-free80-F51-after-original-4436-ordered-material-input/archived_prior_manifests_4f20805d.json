@@ -1,0 +1,8 @@
+{
+  "source_commit": "6f7cb72bdc9e7fa2284d2ea77bc224a12ce92c08",
+  "retained_current_manifest": "results/runs/48579561884/extension-1-read-H060-free80-F51-after-original-4436-ordered-material-input/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1740,
+  "tracked_directory_before_bytes": 198598885,
+  "registry_sha256": "12e814ee4677470b135ae3185e1ec0ee54f291f0da663584f535cb4633cd481e"
+}
