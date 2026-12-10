@@ -1,28 +1,26 @@
 {
   "readme_sha256": {
-    "root": "539f1ea02feb8a63c5aa734ed560ab6ecbf3ff7f570212e46788413bb072f444",
-    "topic": "6ce1403bd2d2587bb9cca70bd0095a1264b1167fe2c4b62f0652ae671e6277a5"
+    "root": "e147fb4fecde9c69405834255277afe40bb547e958ecb7f6194f8fa847c6a497",
+    "topic": "729e2294b0795358c23a23033b328f3575186831446b213f79ba2a7e86e52f3f"
   },
-  "rules_last_read_commit": "49cf5aa4530e621aaa6e209948876fc4d6cc7923",
-  "execution_attempt": "NEW R1565 actual two-isogeny four-row pencil at nine fixed primes; do not rerun prior Gaussian systems or Frobenius windows.",
+  "rules_last_read_commit": "61cfa49c75f7548366df1f620f329a01038deb9a",
+  "execution_attempt": "2026-12-10: exact seven-prime closure of the original j=1/D norm identity; one fixed justified list, no expanding prime scan.",
   "computations": [
     {
-      "name": "original-two-isogeny-four-row-pencil",
-      "script": "original_miller_two_isogeny_four_rows_probe.py",
-      "script_sha256": "820299b46c146846c5339fd2444a369d926dc92b8f95a63aea66a2f1fec496cf",
+      "name": "unit-numerator-six-norms-and-seven-traces",
+      "script": "R2119_unit_numerator_fixed_seven.py",
+      "script_sha256": "0c3a3b11544c323f7858036257c76f42c9aae301a0ea6e065bde8c51bef15d9d",
       "arguments": [],
-      "wrapper_timeout_seconds": 600
+      "wrapper_timeout_seconds": 180
     }
   ],
-  "source_sha256": {
-    "scripts/original_cartier_fixed_rows_probe.py": "b790eb7b480952b89e640b9f9f5821ea0d801f6062740c621df298299834d7b4"
-  },
+  "source_sha256": {},
   "mathematical_sources": [
-    "results/R1565-original-three-two-isogenies-and-positive-Miller-mother-descent.md",
-    "notes/2026-11-30-original-two-isogeny-four-row-probe-method.md"
+    "results/R2119-original-square-shifts-at-every-coefficient-prime-congruent-to-one-modulo-four.md",
+    "notes/2026-12-10-unit-numerator-fixed-prime-check.md"
   ],
-  "runtime": "Standard CPython exact finite-field operations; public GitHub Actions only; refusing execution unless GITHUB_ACTIONS=true.",
-  "acceptance": "Return every original affine row, prefix rank, normalized inconsistency combination or actual solution, and separate mother-three-row rank; preserve compatible and degenerate cases.",
-  "storage": "No arrays, artifacts or Releases; preserve script, fixed parameters, run/job/source pins, exact-summary SHA-256 and necessary small witnesses.",
-  "mathematical_boundary": "Nine-prime diagnostic of four new necessary conditions only. Mother-only rank must not be inferred from a rank relying on P2. No all-prime or Serre conclusion."
+  "runtime": "Python standard library exact integer factorization and point counting; public GitHub Actions only.",
+  "acceptance": "Six exact quadratic norms, their complete prime factors, and the exact trace at every derived prime greater than 37. A trace of zero is preserved as a surviving case.",
+  "storage": "Only source, request, small stdout receipt, source commit and run/job IDs; no arrays or binary artifacts.",
+  "mathematical_boundary": "The norms arise from the same original small Frobenius constraints for j=1/D with the actual K forced to Q(sqrt(1-1728D)). They are not a global Serre bound. Formal exclusion requires the complete written field-identification and norm-identity proof."
 }
