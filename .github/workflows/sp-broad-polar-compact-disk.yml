@@ -72,9 +72,16 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/mixed_finite_polar_disks.py" > mixed_finite_polar_disks.py
           test "$(git hash-object mixed_finite_polar_disks.py)" = acb26f915603113f302fdc2d7b083a78132f3a88
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/first_drop_cauchy_stability.py" > first_drop_cauchy_stability.py
-          test "$(git hash-object first_drop_cauchy_stability.py)" = b84eb9c3833686af521675d116eab8812c6e5320
-          test "$(wc -c < first_drop_cauchy_stability.py)" -eq 8481
+          test "$(git hash-object first_drop_cauchy_stability.py)" = 46c3c0a01ff27c9a56dbd03d4487cff7ba9c4552
+          test "$(wc -c < first_drop_cauchy_stability.py)" -eq 8757
           python -m py_compile first_drop_cauchy_stability.py
+      - name: Recover the original completed lower disk polynomial
+        uses: actions/download-artifact@v4
+        with:
+          name: sp-finite-polar-drop-characteristics
+          run-id: 48586619840
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/first_drop_previous
       - name: Evaluate two temporal and angular models at each true finite hard cap
         env:
           OPENBLAS_NUM_THREADS: '1'
