@@ -10,7 +10,7 @@
 
 原六标任拓扑已退。原.8845证下旧口径正帽已由两镜等长排除。紧凑静帽同一g四层独网峰3.01e−8、弦变.040435，幅不足。另手性两父独谱27.242与.372021，后者独焦仍超。
 
-[加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；[4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md) V8 4096角直接/积分.13179、两镜+.42924/−.12293，普通径向负；新正盘实形求解已触。
+[加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；[4.24全新腰及真末圈](notes/2026-12-10-a-new-radius-424-seat-through-the-complete-ramp-and-opposite-signed-full-rim-donors.md) V8 4096角直接/积分.13179、两镜+.42924/−.12293，普通径向负；[4.24角均网失效](notes/2026-12-10-the-uniform-angle-424-positive-disk-correction-folds-its-integrated-spatial-rays.md)，实际射线极散.540、翻折。
 
 [4.24整真负带](results/R940-the-424-seat-and-its-complete-negative-belt-cross-the-terminal-ramp-with-a-regular-Gauss-graph-and-strict-focal-and-flow-margins.md) 到.31+1/8192，|X|<1.457、焦<.986、A正>.010，整图C²，近弧≤.21已证；余远对及全帽。
 
