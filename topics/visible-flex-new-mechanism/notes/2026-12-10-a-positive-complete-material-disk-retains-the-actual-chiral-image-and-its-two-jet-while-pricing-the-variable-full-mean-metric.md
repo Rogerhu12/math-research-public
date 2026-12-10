@@ -244,3 +244,22 @@ For a C² periodic position field X(t,u), write angular mean as brackets. The id
  E_t=2\langle X_t\mathbin{\cdot}X_{tt}\rangle
 \]
 follow by periodic integration by parts. In particular no third position derivative is required. For merely C² X, the first identity follows first in the distribution sense and its right side is continuous, so G is C². Where G and the squared-height quantity are strictly positive, R=sqrt(G), the twist integral, and the height integral therefore give a C² rotational reference. The polar completion still requires its own limiting calculation. This supplies a direct route to the reference's actual meridian and parallel curvatures; it does not import the old reference's curvature or reach.
+
+
+## Complete meridian reduction and fixed new height profiles
+
+Let Gamma be the complete signed meridian section of a closed surface of revolution S: both positive and negative radial branches are included. Then
+\[
+ \operatorname{reach}_{\mathbb R^3}(S)=\operatorname{reach}_{\mathbb R^2}(\Gamma).
+\]
+Indeed, rotate an arbitrary spatial point Q into the meridian plane, q=(a,z) with a>=0. Minimizing over the angle on a circle of radius r gives squared distance \((a-r)^2+(z-z')^2\), exactly the distance to Gamma. If a>0 and r>0, the minimizing angular position is unique and a negative radial foot is strictly farther than its positive reflection. Axis feet are single physical points. If a=0, any nonaxis nearest circle corresponds to the two opposite signed feet of Gamma and is nonunique in both spaces; nearest axis points have the same multiplicity in both. Thus the distance and nearest-point uniqueness agree at every distance level, which proves the reach equality. The assertion concerns the complete section as a set, with no extra tails or omitted reflected branch.
+
+The next actual calculation uses the proved second-jet identity for Gtt to evaluate Rtt and the new reference's two principal curvatures. It also prices all sampled normal-chord pairs in the complete reflected meridian, including the true cylindrical waist. These finite calculations do not by themselves prove the continuous reach equality's hypothesis or a positive lower reach bound for a new profile.
+
+For each declared compression a, set \(c(t)=1-a\chi((\cos t-b)/(1-b))\), with the clamped quintic smoothstep chi. Keep R=sqrt(G) and the twist derivative F/G, and define
+\[
+ Z_t=-c\sqrt Q,\qquad
+ Q=E-F^2/G-G_t^2/(4G),\qquad
+ E_{\rm new}=R_t^2+c^2Q+F^2/G.
+\]
+The exact reference is defined by this integral, not by its sampled polyline. The multiplier is identically one on the protected negative shoulder and matches its first two cutoff derivatives at b. The resulting fixed positive reference metric is priced against the actual three-layer physical cap; its diameter and curvature are also independently priced. This is a joint choice of a new initial metric, not a change in a supposedly frozen family. Pole completion and continuous two-foot enclosures remain required before adopting any D0 or reach budget.
