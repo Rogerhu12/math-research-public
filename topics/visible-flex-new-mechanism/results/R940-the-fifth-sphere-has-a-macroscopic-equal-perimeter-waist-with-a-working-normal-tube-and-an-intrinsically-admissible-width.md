@@ -151,3 +151,29 @@ The distributed three-Gram derivative includes the change of the initial Cholesk
 Run `48463136989`, job `148868289670`, restored the two actual physical cap fields. The unchanged finite-difference test at step $10^{-7}$ gave a maximum error of $3.073\times10^{-8}$ after retaining extended precision through the old polar change. The original float evaluation failed this test near $y=1$. Six chart steps passed the search grid. Independent tests of steps one, four and six returned $.0257506486843$, $.0260321284956$ and $.0261359329766$, versus $.0257538613674$ on the parent. Only the first was selected. Its whole-disk displacement has Lipschitz constant below $.002658$. Its exact pole coframe error is $.01892822720$ and the largest held error occurs at $y=.857421875$, $u=2.5272697159$. The initial diameter bound stays $2.0834905769$. Artifact `16363116528`, 3154 bytes, ZIP SHA `ecd489f50b857695bc5ed9267afcf30b39f26a85536cf5962a16d8a8b8b62aad`.
 
 At 999 of 1022 sampled sites the two second forms were independent to the specified sine tolerance and their common annihilator was invertible. No curl estimate follows from these two tests. For example, in a nonflat minimal associate pair with independent second forms each has zero trace, so one can take the annihilator $S=g^{-1}$ and its covariant divergence vanishes identically. The selected pair has a single initial pullback metric. Its intermediate physical phases must meet that same tensor.
+
+## The missing normal-variation direction on a smooth cap patch
+
+Write $b_0,b_t$ for the two second forms and use the convention $\delta G_t=2\operatorname{sym}\nabla^t\beta_t-2f_t b_t$, where $f_t$ is a normal velocity and $\beta_t$ is the lowered tangential velocity. On a patch where $b_0,b_t$ are linearly independent, let $S$ annihilate both by contraction. Suppose $S$ is invertible. The scalar equation $S:\nabla^t\beta=q$ is equivalent to $\operatorname{div}v-\gamma_i v^i=q$, with $v^i=S^{ij}\beta_j$ and $\gamma_i=(S^{-1})_{ik}\nabla_jS^{jk}$. Set $\mu=\sqrt{\det G_t}$, $D_i=\partial_i-\gamma_i$, and $\omega=\partial_2\gamma_1-\partial_1\gamma_2$. On a smooth patch with $|\omega|$ bounded below, any smooth compactly supported $q$ is attained by
+$$
+h=\mu q/\omega,\qquad \mu(v^1,v^2)=(D_2h,-D_1h).
+$$
+Indeed $[D_1,D_2]h=\omega h$. The other two tensor components determine the two normal amplitudes by a two-column linear solve. This construction uses derivatives beyond the two spatial jets in the numerical survey. It applies inside smooth cells where all three nondegeneracy hypotheses hold.
+
+Both possibilities for the curvature $\omega$ occur on exact isometric patches. Two nonparallel members of a nonflat minimal associate family have independent trace-free second forms, so $S=g^{-1}$ gives $\gamma=0$. For an example with nonzero $\omega$, take $g=e^{2\lambda}(dx^2+dy^2)$ with $\lambda=\ell(x+y)$, $2\ell''+4e^{2\ell}-e^{-2\ell}=0$ and $\ell(0)=\ell'(0)=0$. Put $A=2e^{2\lambda}$ and $c=1/2$. The forms
+$$
+ b_\pm=A I+\begin{pmatrix}c&\pm\sqrt3/2\\ \pm\sqrt3/2&-c\end{pmatrix}
+$$
+satisfy Codazzi because the mean curvature is constant and their trace-free coordinate parts are constant. Their Gauss equation is precisely the ODE for $\ell$. On a sufficiently small simply connected patch both are realized by immersions. For $S=\operatorname{diag}(A-c,-A-c)$ the divergence calculation gives
+$$
+ \gamma_1=\frac{6A-2c}{A-c}\lambda_x,\qquad
+ \gamma_2=\frac{6A+2c}{A+c}\lambda_y .
+$$
+At the origin $\omega=8Ac\,\ell''(0)/(A^2-c^2)=-16/5$. A uniform inverse on actual cap patches therefore needs a separate curvature estimate.
+
+A smooth movie starting at the same initial immersion necessarily has $b_t-b_0=O(t)$. If the initial normal amplitude is allowed to move, write $f_t=f_0+t\eta_t$ and $\beta_t=t\alpha_t$ in a gauge with $\beta_0=0$. Then
+$$
+ \frac{\delta(G_t-G_0)}{2t}
+ =\operatorname{sym}\nabla^t\alpha_t-\eta_t b_t-f_0\frac{b_t-b_0}{t}.
+$$
+At $t=0$ the two normal columns are $-b_0$ and $-\dot b_0$. This removes the parameter factor in $b_0\times b_t$. The coefficient $f_0$ must still be one and the same spatial function for every phase. The current intermediate-phase run holds the initial world fixed.
