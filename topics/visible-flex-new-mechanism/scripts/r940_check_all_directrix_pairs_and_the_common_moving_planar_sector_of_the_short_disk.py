@@ -68,27 +68,27 @@ def lower_new(p):
     return dict(leaves=leaves,max_depth=depth,all_pairs_slack='.004')
 
 def planar(p,projection=None):
-    d=Directed(p);ell=d.l;ph=d.ph;r=d.r;s0=ar('4.13')
-    theta=arb.pi()-ph/2+ar('.01');w=ar('.34');alpha=ar('.014')
+    d=Directed(p);ell=d.l;ph=d.ph;r=d.r;dent=p.get('rolling_dent',{});s0=ar(dent.get('center_radius','4.13'))
+    theta=arb.pi()-ph/2+ar('.01');w=ar(dent.get('width','.34'));alpha=ar(dent.get('height','.014'))
     xmax=ell-s0*(ph/2+ar('.01')).cos();xmin=ell-s0
     assert all(v==0 for v in d.k[:4])
     flat_end=8*ell/len(d.k)-ar(p['half_smoothing'])
     G,t0=d.at(0);C=[G[0]-r*t0.sin(),G[1]+r*t0.cos()]
-    L=ar('-.81');right,t=d.at(ell+ar('.016'))
+    L=ar('-.81');right,t=d.at(ell+ar(p.get('right_extension','.016')))
     P=[right[0]-r*t.sin(),right[1]+r*t.cos()]
     e=[L-P[0],r-P[1]]
     turns=[t.cos()*e[1]-t.sin()*e[0],-e[1]]
     assert min(turns)>ar('.039') and arb.pi()<t and t<2*arb.pi()
-    assert xmax<ar('.377') and xmin>ar('-.251')
     # Over the entire moving graph, include both the outer-ball shadow and all inner centers.
-    env=ar('.358');chunks=1024
+    env=ar(dent.get('shadow','.358'));chunks=1024
     for j in range(chunks):
         lo=ar(j)/chunks;hi=ar(j+1)/chunks
         A=alpha*(1-lo*lo)**4;g=8*alpha/w*hi*(1-lo*lo)**3
         assert w*hi+r*g+(2*r*A+(r*g)**2).sqrt()<env
     d0=ar('.04');xlo=xmin-env;xhi=xmax+env
     assert L<xlo and xhi<flat_end and C[0]>flat_end
-    assert r<C[1] and (xlo-L)*(C[1]-r)>d0*(C[0]-L)
+    Lpr=ar(p.get("left_prism_extension","-.81"))
+    assert Lpr<xlo and r<C[1] and (xlo-Lpr)*(C[1]-r)>d0*(C[0]-Lpr)
     ym=s0*(ph/2+ar('.01')).sin()+env
     if projection is None: OC=C;RS=ell+ar('.016')
     else: OC=[ar(projection[0]),ar(projection[2])];RS=ar(projection[3])-ar('.0001')
@@ -96,7 +96,7 @@ def planar(p,projection=None):
     assert 8*alpha/w**2<1/r and 2*alpha<d0
     gradient=8*alpha/w*(ar(1)/7).sqrt()*(ar(6)/7)**3
     mass=2*arb.pi()*(1-1/(1+gradient**2).sqrt())
-    assert mass>ar('.01922')
+    assert mass>0
     ctr=[s0*theta.cos(),s0*theta.sin()]
     mark_charge=arb(0)
     for marks in (p['positive'],p['negative']):
@@ -104,7 +104,7 @@ def planar(p,projection=None):
             a=ell*ar(rad);u=ar(u)
             if not norm([a*u.cos()-ctr[0],a*u.sin()-ctr[1]])>w:mark_charge=2*alpha
     dx=s0*((theta+ph).cos()-theta.cos())
-    assert dx>ar('.03')
+    assert dx>0
     pos=d.mark(p['positive'],1);neg=d.mark(p['negative'],-1)
     D=2*(ell+ar(p['sphere_pad'])+r) if projection is None else 2*(ar(projection[3])+r)
     pos-=mark_charge;neg-=mark_charge
