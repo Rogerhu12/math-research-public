@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 独立新构造的缺口
 
+[R639](results/R639-quantitative-reach-for-the-exact-moving-disk.md)在同一带边盘族已过reach、握径、真开握、精确等距、连续及含反射正分离，仍须使活动端闭合并在该闭族兑现.05D和全部原门。
+
 [R638](results/R638-a-stationary-disk-and-a-separating-spatial-seam.md)可用零链接缝和真固定盘，握径可接近全径。须将活动端延成同一闭面，在同一族实现可见位移、模全刚体分离及reach。
 
 [R635](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)给非平面闭缝的共同正宽精确连续环带。[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)已接固定开半侧。现需把活动半侧延到同一闭面（允许固定侧另接外壳），并证同族握径、两种位移和reach。下面R607是另一充分路线。
