@@ -1,8 +1,8 @@
-name: Advance the actual swept-rim Beta disk using physical boundary energy gradients
+name: Resolve the rolling rim and convex donor as distinct physical supports
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-boundary-fixed-physical-support-directions-on-the-actual-transverse-beta-cap.json
+      - topics/visible-flex-new-mechanism/computations/20261210-separate-rolling-rim-smoothing-and-compact-interior-donors-on-the-beta-cap.json
 permissions:
   contents: read
   actions: read
@@ -14,9 +14,10 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_separate_the_actual_rolling_rim_smoothing_from_the_convex_interior_donor_on_the_beta_disk.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_transverse_beta_cap_by_harmonic_boundary_energy_shape_derivatives.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-boundary-fixed-physical-support-directions-on-the-actual-transverse-beta-cap.json
+            /topics/visible-flex-new-mechanism/computations/20261210-separate-rolling-rim-smoothing-and-compact-interior-donors-on-the-beta-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -27,8 +28,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48533970575
-          artifact-ids: 16401120177
+          run-id: 48537138427
+          artifact-ids: 16401820912
           merge-multiple: true
           path: input/disk
       - uses: actions/setup-python@v5
@@ -36,9 +37,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_transverse_beta_cap_by_harmonic_boundary_energy_shape_derivatives.py topics/visible-flex-new-mechanism/computations/20261210-boundary-fixed-physical-support-directions-on-the-actual-transverse-beta-cap.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_separate_the_actual_rolling_rim_smoothing_from_the_convex_interior_donor_on_the_beta_disk.py topics/visible-flex-new-mechanism/computations/20261210-separate-rolling-rim-smoothing-and-compact-interior-donors-on-the-beta-cap.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: harmonic-shape-corrected-actual-beta-cap
+          name: rolling-rim-with-compact-convex-interior-donors
           path: report/
