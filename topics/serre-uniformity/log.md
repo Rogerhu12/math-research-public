@@ -379,3 +379,8 @@ p≡5 mod8 时 K=Q(√(−2^η S_o))，S_o 为二标奇歧中非极者，η 为�
 实际 K 迫使正奇 d 的指定 Cassels 行恒零，不能靠全体辅助矩阵的一般非退化性排除。余下两种野型和高阶提升仍开。
 将两个野二型中的奇极与正接触分别传入全配对。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 22:38:20 UTC / Astra-serre-272e3495-20261206　R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles
+p≡5 mod8、d=−8∏qᵢ、正偶数个 3 mod4 真极，实际 K=Q(√−2)。由 Q(√p) 的正生成元和剩余符号给全交替矩阵 C，Selmer 维数为 1+nullity(C)，实际原点迫 det C=0。任意极号下都能实现非奇异的候选支撑。
+未排矩阵奇异的原点，或同时有正分歧接触的野型。
+在无奇极时检验真实高斯剩余约束下的局部矩阵。

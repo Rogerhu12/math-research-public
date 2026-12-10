@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：cfc0ddc22428683b45846fb5a59ab85e3f743e45。
+最近读过 README 的提交：737e8086e173c97ff90f62d20c6c117072909685。
 
 ## 近期已证明
+
+- **R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles**（已证明）：[完整证明](results/R2119-an-absolute-wild-cassels-matrix-and-simultaneous-quartic-exclusion-for-any-even-number-of-true-poles.md)。p≡5 mod8、d=−8∏qᵢ、正偶数个 3 mod4 真极，实际 K=Q(√−2)。由 Q(√p) 的正生成元和剩余符号给全交替矩阵 C，Selmer 维数为 1+nullity(C)，实际原点迫 det C=0。任意极号下都能实现非奇异的候选支撑。
 
 - **R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants**（已证明）：[完整证明](results/R2119-the-distinguished-cassels-row-on-the-actual-cartan-and-binary-discriminants.md)。p≡5 mod8 时 K=Q(√(−2^η S_o))，S_o 为二标奇歧中非极者，η 为二赋值奇偶。实际二扭除两种野型外自带另一 Selmer 类。带号投影已触发且正号时，必有奇宽真极或 ≥p²+4 的正奇 1728 接触。
 
@@ -20,12 +22,10 @@
 
 - **R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system**（已证明）：[完整证明](results/R2119-class-by-class-reciprocity-for-integral-periods-of-a-varying-cm-system.md)。对每一普通理想类截出的 CM theta 行，任意同一整周链上的归一化周期在 k 上按 Artin 理想平移；一行非零便给所有类周期上界的几何平均下界 exp(−O(log N+√D log²D/h))。对类群满轨可在最优商上直接使用。
 
-- **R2119-an-octahedral-positive-series-charges-all-actual-quotients-at-once-for-every-noncube**（已证明）：[完整证明](results/R2119-an-octahedral-positive-series-charges-all-actual-quotients-at-once-for-every-noncube.md)。J 非有理立方时任意选取全部实际商域和层深，合积 P 迫正奇 1728 接触与非三倍零极的总根积 ≫P^{2−ε}；删尽所选系数素后仍 ≫P^{1−ε}。S₄ 的三维单项表示配平凡表示，复共轭使所有层同时付给同一整数。
-
 ## 当前缺口和工作文件
 
-实际 K 迫使正奇 d 的指定 Cassels 行恒零，不能靠全体辅助矩阵的一般非退化性排除。余下两种野型和高阶提升仍开。
+未排矩阵奇异的原点，或同时有正分歧接触的野型。
 
-将两个野二型中的奇极与正接触分别传入全配对。
+在无奇极时检验真实高斯剩余约束下的局部矩阵。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
