@@ -103,3 +103,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [R634 原中线贯穿两真根的物理非线性解](notes/2026-12-10-e68bc6c3-R634-one-physical-zero-gauss-graph-between-the-two-actual-turns.md)，固定原度量真解，接两正翼及相位尚待。
 
 [R643 同一闭球面两共振缝和非特征活动口](results/R643-two-resonant-circles-on-a-single-closed-reference.md)，非零参数下的同族接合与几何门仍需另证。
+
+[R644 两固定缝近旁的相对行列式障碍](results/R644-relative-determinants-at-two-stationary-departures.md)，该宽度依赖阶数，不单独排除变阶接合。

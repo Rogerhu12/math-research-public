@@ -177,3 +177,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 原中线贯穿两真根的物理非线性解](notes/2026-12-10-e68bc6c3-R634-one-physical-zero-gauss-graph-between-the-two-actual-turns.md)，原锁两侧倒密度>.188413/.191314，标架误差<.00084456/.00011235，开初值亦过双根。
 
 - **已证明** [R643 同一闭球面两共振缝和非特征活动口](results/R643-two-resonant-circles-on-a-single-closed-reference.md)，同一对称闭基面上两固定盘各自的真等距族均延过中央整圈，初始接合已成。
+
+- **已证明** [R644 两固定缝近旁的相对行列式障碍](results/R644-relative-determinants-at-two-stationary-departures.md)，固定阶与两组变形值时，任意充分近的本质闭口均不能接两盘，含任意刚体放置。

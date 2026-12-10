@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 独立新构造的缺口
 
+[R644](results/R644-relative-determinants-at-two-stationary-departures.md)排除固定阶两盘任意近缝接合，须处理不同尺度或另造中段。
+
 [R643](results/R643-two-resonant-circles-on-a-single-closed-reference.md)两缝阶数随间距变，参考与两边至中央的实际变形已成，须检验运动时接合。
 
 [R641](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)在非特征口得到真双向演化。固定盘的一参数出射须在同一度量下整段满足两奇行，还须全局分离、振幅和 reach。
