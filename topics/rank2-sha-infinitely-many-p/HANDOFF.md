@@ -59,3 +59,5 @@
 2026-12-10 04:42:20 UTC，主会话在 `/tmp/rank2-sha-root-0440` 重新完成部分克隆后的实际 `git pull --rebase origin main`；已读提交 **2db81915edb0f8da431ade76eb12592b0e30cede**。相对 **8428127e01fb2ab34d28f561ec4db7e9899a85ae**，根 README 与本课题 README 差异均为空。先前 exec-server 中断没有被计作拉取，本次为恢复后的终端真实记录。
 
 R1574 已把完整旧 Brandt 向量切到固定的有理 π144 分量，原惯性一导精确为其 slope-1/2 树边界对数积分；完整有向 toric/Mellin 源稿现也已推送，正核入正式结果。R1573 已将两型 native 主部条件放入同一固定 stride 全 Hankel 分子理想，所有外素高阶缺陷、q|L 和单一89见证成本均保留。下一项继续比较同一个整格的全局二次增长率；尚无无穷素数结论。
+
+原生非快进恢复同步：2026-12-10 04:43:53 UTC 实际 `git pull --rebase origin main` 至 **28e4eea701b8036a8106829b7b7fd194208e6a9e**；相对 2db81915edb0f8da431ade76eb12592b0e30cede，两份 README 差异均为空。
