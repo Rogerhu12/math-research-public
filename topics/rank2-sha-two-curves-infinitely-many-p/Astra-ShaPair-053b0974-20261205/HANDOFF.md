@@ -74,6 +74,10 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 [全证](results/R57-490.md)。利用 Diamond–Flach–Guo 消去旧伴随群。按二次扭符号归一后，两条曲线的覆盖类在每个深度相同，并按辅助素数逐项生成完整放宽伴随群。这个群与通常椭圆 Selmer 群不同。
 
+## R491 — E219 上两个独立点的显式有理等价
+
+[全证](results/R57-491.md)。一条固定亏格二曲线以二次映射同时覆盖 E219 两次。其有理点 t=13/5 给出独立的一对点，函数 t−13/5 在原曲线平方上证明两点外积的两倍为零。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -82,6 +86,6 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：用共同方向作用在原有理点上，计算一阶交替配对能否提供跨素数比较。
+下一步：把这个有理等价与惰性 q 的 Frobenius 图相交，写出标记值的显式公式。
 
-最近读点：c17a0c0868aaaa81faa0882cd6a2a11473a90de5
+最近读点：dbca059e7a87a22516398d7eb3ae0c4d19c5190e

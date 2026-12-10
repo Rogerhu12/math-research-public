@@ -241,3 +241,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.489.** [A finite integral extension for the diamond class at the study prime](results/R57-489.md). 取一个辅助惰性 Hecke 算子的可逆部分，把三重杯积实现为良约化雅可比扭子群的子商扩张。按滤过基提升分次 Frobenius，得到任意深度的整有限局部条件。
 
 - **R57.490.** [The two arithmetic diamond constructions generate the same relaxed adjoint group](results/R57-490.md). 利用 Diamond–Flach–Guo 消去旧伴随群。按二次扭符号归一后，两条曲线的覆盖类在每个深度相同，并按辅助素数逐项生成完整放宽伴随群。这个群与通常椭圆 Selmer 群不同。
+
+- **R57.491.** [An explicit rational equivalence for the two independent points of E219](results/R57-491.md). 一条固定亏格二曲线以二次映射同时覆盖 E219 两次。其有理点 t=13/5 给出独立的一对点，函数 t−13/5 在原曲线平方上证明两点外积的两倍为零。
