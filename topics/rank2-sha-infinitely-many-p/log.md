@@ -273,3 +273,5 @@
 2026-12-10 09:53:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1586补证：The actual dyadic Kato class of negative prime twists。由旧2点的局部参数算负号二次扭曲的一条Selmer线，得到真Kato局部非零。2处坏约化，未把它称为复一阶非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:53:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1586补证：Both cubic characters and their joint distribution with the quadratic angle。三次Kummer两扭共享真交换子位。正号在1 mod18各固定子进度选52/81；与二次联合1 mod36选521/648。负号保留3处的实际Selmer线和局部化，不称负号解析秩一。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:55:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：A fixed common denominator for simultaneous depth coverage。全实Weil迹以共同二幂分母覆盖任意有限组研究素数的全部指定深筒，每一共轭保局部范一要求。主单位窄化另有范数下界；未消原stride成本。完整源稿已逐字收录正式证明。

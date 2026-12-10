@@ -39,3 +39,9 @@
 三次Kummer两扭共享真交换子位。正号在1 mod18各固定子进度选52/81；与二次联合1 mod36选521/648。负号保留3处的实际Selmer线和局部化，不称负号解析秩一。[完整证明](results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md)。
 
 实际同步：2026-12-10 09:53:29 UTC，Actions run 48519201845 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **de3be1a9e43ef34748aeab530e0f15ceab4d3cbd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1584补证：A fixed common denominator for simultaneous depth coverage
+
+全实Weil迹以共同二幂分母覆盖任意有限组研究素数的全部指定深筒，每一共轭保局部范一要求。主单位窄化另有范数下界；未消原stride成本。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
+
+实际同步：2026-12-10 09:55:33 UTC，Actions run 48519560970 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **23f27f930e79a75474ddd2968f726ffbcca3cf89**；相对前次已读提交，根 README 与本课题 README diff 均为空。
