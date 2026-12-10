@@ -1,4 +1,4 @@
-name: Noncircular Gauss-area loops between two actual flat crown and side ports
+name: Develop both sides of a noncircular cone and release the registered crown placement
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f","3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193","24086c7592d8356a6143ed85797619df45cd97e5","74e5a01fd0dde93f5f042699385f68d4f32c21cc","1efd052cd9afc9a302fb5da30a113399acb5b667","7d9433a1992250614b317c760ad0a958cf3193c7","926a45bb1beb7eb8cf04aa878025c43684cdfd93","3ae68cf2ae313c5feeabe4a083f87ec747c4cbcb","727445130542e730f00fb09bac33029ec339e772","d3ed3dbe21a40d93365435f386eff367836adb3d","6e0f80276f24557ed1df70e0c355eaacfc3cfcc1"]:
+          for oid in ["6a89b15b6de9d8fb32c6b4a1d4e53e03f3eb6be9","24c0df6f7da2c440fab3eac29edf9df6da423e6b","cf0e4564038d8aca7f9e19e842645450b558be25","2a7008967e3fe7618ea7e8cc5f9fdfcbe5c6fc7f","3aa1ceb3877a4f6e34b0f6cf19230c1b09dfa193","24086c7592d8356a6143ed85797619df45cd97e5","74e5a01fd0dde93f5f042699385f68d4f32c21cc","1efd052cd9afc9a302fb5da30a113399acb5b667","7d9433a1992250614b317c760ad0a958cf3193c7","926a45bb1beb7eb8cf04aa878025c43684cdfd93","3ae68cf2ae313c5feeabe4a083f87ec747c4cbcb","727445130542e730f00fb09bac33029ec339e772","5f7b95ee93f7184074dc0431720f0b698536f04b","6e0f80276f24557ed1df70e0c355eaacfc3cfcc1"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
@@ -65,8 +65,8 @@ jobs:
                       pathlib.Path(name).write_text(text)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile noncircular_gauss.py
-      - name: Develop the oriented frame, fit its normal curl, and audit the corrected actual immersion
+          python -m py_compile new_two_sided_cone.py
+      - name: Fit both normal developments to the same exact cone and reprice the new placed cap and all-phase metric
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -75,13 +75,13 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python noncircular_gauss.py
+          python new_two_sided_cone.py
 
 
       - name: Preserve complete fitted position controls
         uses: actions/upload-artifact@v4
         with:
-          name: sp-noncircular-gauss-loops
+          name: sp-released-cone-interface
           path: |
-            ${{ runner.temp }}/sp-snapshot/gauss_area_modal_*.npy
+            ${{ runner.temp }}/sp-snapshot/two_sided_cone_*.npy
           if-no-files-found: error
