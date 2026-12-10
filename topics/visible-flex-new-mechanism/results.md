@@ -6,7 +6,7 @@
 
 ## 最近入口
 
-- [全边界旋转通量](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真正凸径帽的全部平移Herglotz通量须非负；从解析宏腰出发的K=γ(z²−ε²)薄带在L>√3时不可能接凸径g帽。b3实价中。[三扇非平行直母盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)：完整B=.125欧氏片，平心.0625，无开非平弧刚转/反射二迹；全帽管>.29916793、两帽合集径<2.85999343。两口＋全片所有相标移可用同刚动压到.801648，余软帽/全闭g仍欠。
+- [凸口全圈支撑与经长](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：8宏椭圆负带到K=.025，21对同长轴线；全口投影后6凸软帽有采样焦余，物理支撑改形仅补两轴长差1.1%左右。48495075129两实帽四态全射线逆零漏，完整相对Gram仍约[.25,2.18]。75a6e86b按真全口滚心给对称凸补帽的周长/等长门；半转Herglotz严负未证。共同g、全域管与非恒像活动座仍欠。[三扇平盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)的两口与整片不能独证.3D。
 
 - [零矩脊帽与真负肩](results/R940-a-new-thick-ridge-cap-on-the-zero-period-chiral-port-admits-a-periodic-negative-shoulder-born-at-its-transverse-parabolic-rim.md)：新911c503c原8个实际中心距全口>.00280487，完整帽滚动半径>.29998059；5249点十二模谱[.71314,1.40278]→[.83401,1.20047]，全Gram仍[.21514,3.48643]。同口从K=0向外K=−.49z全周期C²真生、可与帽二阶拼并保r=.286短法管。平柱接口/整个帽径g未付。
 

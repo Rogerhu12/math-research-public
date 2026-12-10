@@ -33,7 +33,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[全边界旋转通量](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：真正凸径帽的全部平移Herglotz通量须非负；从解析宏腰出发的K=γ(z²−ε²)薄带在L>√3时不可能接凸径g帽。b3原点1703全相平均>.214205，四分相/点5800>1.12176；半转未决。真弦>2.7233288迫.3D₀>.8169986。8新强负带三网全到K=.025，24窗真造21对同极高/同经长正轴线；.30/.49/p6为H1.08570/L1.64705，真轴中心移入全口支撑半空间后，6张新整软帽独采最小曲率半径>.3040或.3109、两喷匹配；同g和全域证明未付。b3半转未严负。[三扇非平行直母盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)：完整B=.125欧氏片，平心.0625，无开非平弧刚转/反射二迹；全帽管>.29916793、两帽合集径<2.85999343。两口＋全片所有相标移可用同刚动压到.801648，余软帽/全闭g仍欠。
+[凸口全圈支撑与经长](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：8宏椭圆负带到K=.025，21对同长轴线；全口投影后6凸软帽有采样焦余，物理支撑改形仅补两轴长差1.1%左右。48495075129两实帽四态全射线逆零漏，完整相对Gram仍约[.25,2.18]。75a6e86b按真全口滚心给对称凸补帽的周长/等长门；半转Herglotz严负未证。共同g、全域管与非恒像活动座仍欠。[三扇平盘](results/R940-three-turning-developable-sectors-give-the-chiral-cap-an-exact-flat-disk-and-a-flat-to-all-orders-exit.md)的两口与整片不能独证.3D。
 
 ## C exact jet extension
 
