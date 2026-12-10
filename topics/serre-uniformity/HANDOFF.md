@@ -25,3 +25,13 @@ root全文实质数学复核，aux已独核CM主类j≠1728的原Q_p模型、全
 本次实际同步：原生公库actual git pull --rebase：2026-12-10T06:42:46.863397+00:00已读34874cce3d0bc43730c863843df327c9213ae256；run48414366706/job148946610965私库actual git pull --rebase：2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；三README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：full_inertia_actual_hecke_replacement_of_all_conductor_primes
+
+**R2119-replacing-every-prime-of-a-fixed-cm-order-by-arbitrarily-large-primes-at-full-cartan-inertia**（已证明）：[完整证明](results/R2119-replacing-every-prime-of-a-fixed-cm-order-by-arbitrarily-large-primes-at-full-cartan-inertia.md)。先固定任意无额外单位K、导子因子数k和t-admissible参考a*；除显式B*=6D a*|disc(H)H(0)H(1728)|的有限p外，每个允许inert满惯性层p（含浅三次p≡2,5 mod9及浅四次p≡3 mod8），各位置都有正密度Chebotarev素集，任意替换为其中任大素数后准确原周期仍非零，给真秩零商与有效p-only有限原j名单。实际Ω的prime-to-t角色χ完整保留；清除特征零特征基及逆矩阵分母，以足够高t-adic有限Galois商保证整个可能非半单Brandt格算子同余。删有限例外导子素数后全部组合原曲线（整/非整j）排除。K=−7实际原始角色全存在；量词是先k后p，再任大各导子素数，并非单一p上任意k。
+
+root全文实质复核：Hilbert类多项式判别式与0/1728值排掉准确有限层；每普通CM顶点的一类、每p标记的一项、带χ水平权的全packet递推、Deligne模Λ^m及两侧换基分母、反映到真实Ω而非替代χ、每原配对分支的已发表秩零商/有效p名单、类群与局部r-primary延拓均核准。使用已发表精细周期准则bb5c0f3f和一般Waldspurger；不假定mod-t Hecke半单，不从同余特征值直接推格算子同余。无数学运行；其p-only例外删除不构成绝对uniformity。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T06:42:46.863397+00:00已读34874cce3d0bc43730c863843df327c9213ae256；run48414366706/job148946610965私库actual git pull --rebase：2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
