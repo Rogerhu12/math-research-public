@@ -52,12 +52,16 @@ R372–377：大分裂素数处两原反圆阶和 $r_p$ 等于固定 Rankin–Co
 
 [全证](results/R57-three-hundred-eighty-eighth-supplement-independent-reductions-over-all-places-versus-the-controlled-rectangle.md)：同一实际域、同一例外界下，大组共轭模 p 在全体素位上线性无关，生成局部整格直和因子。指定方阵秩恰为真 C₃ 是否非零；即使全零，全部行中仍有单位。
 
+## R389：两个原投影在 2 处的精确公式
+
+[全证](results/R57-three-hundred-eighty-ninth-supplement-the-exact-dyadic-law-for-both-actual-full-old-coefficients.md)：固定进程上 $v_2 Q_b=-s+2s_2(s)+w_bv_2(s)+A_b$，参照 $w_1=0$、目标 $w_{137}\ge1$ 均为整数。2 一处已迫 CM 对非 CM 同余模指数至少 $2^{s-O(\log s)}$；比值完全消去共同线性项和数位和。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：固定素位的低秩不能推出全域格指数；改查能读原类的共轭是否能覆盖更大子集，及固定 2 位对普通成对周期的精确代价。
+下一步：转到实际比值及两个惰性旧素数；惰性原 C₃ 仍须把全域单位拉回指定素位。
 
-最近读点：3871aa874efa3f74b5e19c900f58a0d2dc502d5a
+最近读点：e4d94f3ef5d392401588a8b3a5edc60f2d908bb3
