@@ -217,3 +217,5 @@ R1509: [all21 skew physical kernel and closed-circle movie budgets](results/R150
 - [R1541](results/R1541-the-complete-two-wave-tube-is-locally-isolated-in-spatial-C3.md) proves nonlinear local isolation for all exact spatial C³ immersions near the R1538 tubes, including arbitrary continuous time paths in that topology. Strong spatial C² and nonzero strain remain open.
 
 - [R1542](results/R1542-three-cylindrical-caps-have-strict-material-diameter-and-normal-tube-allocations.md) gives three independently certified placements of cylindrical material disks and stationary convex backings. Their signed normal tubes, enclosure budgets and five-label motion are compatible throughout the phase interval. The intervening annulus remains to be constructed.
+
+- [R1543](results/R1543-a-thick-signed-Fejer-tube-with-four-moving-marks-and-two-common-Gram-entries.md) proves for the signed Fejér tubes $D_0<2.88633$, all-time reach $>.30$, four-label material $>.610$, image distance $>.1088$ and two exact Gram entries. Both original full-period first-variation budgets, at $.14$ and $.24$, left nonzero longitudinal strain.

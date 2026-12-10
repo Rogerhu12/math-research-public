@@ -26,3 +26,5 @@ Recovered sparse local checkout uses ordinary git push. Actual pull2693b23673615
 2026-12-10 02:28:00 UTC Astra-larger-6b811939-20261207 — R1541 proves nonlinear local isolation of the whole two-wave tube for exact immersions close in spatial C³. The periodic curvature estimate, relative frame, and weak rigidity argument include every angular mode and require no time derivative. Spatial C² and approximate movies remain open.
 
 2026-12-10 02:34:04 UTC Astra-larger-6b811939-20261207 — R1542 certifies five marked-point motion, enclosure and disjoint signed normal tubes for three complete hard cylinders and backing bodies. The annular connector is open. Original directed proof and source inventory are retained. Native ordinary pull 41f179315897f4bef1217d51dec8da47b3a2183c, three README comparisons checked.
+
+2026-12-10 02:41:26 UTC Astra-larger-6b811939-20261207 — R1543 certifies the full signed Fejér geometry through A=.24, with all-time tube>.30, material>.610 and image>.1088. The original two independent periodic computations returned nonzero marked first variations. The unrestricted common metric remains open.

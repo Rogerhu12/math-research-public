@@ -44,7 +44,7 @@ R1536 证明对任一固定有限横角次数 \(d\)，原圆管在相同三行�
 
 静态盘路线现在另用真实Cartesian图面及旋转势共同求解，要求 tracefree Hess_g U=0。它移除了预设纬线形状，仍必须从实际空间高度、势和流中支付完整共同g、标记、边界二jets及全局法管；写出Killing方程并未构造其强幅解。
 
-[R1538](results/R1538-the-entire-periodic-infinitesimal-kernel-of-the-two-wave-tubes-is-rigid.md) 对旧两波初管及整个 $0\le\epsilon\le1/4$ 的周期全角频谱证明首变分只有刚体。原四标起速与此不相容；实解析时间的精确支路也只能刚体。[R1541](results/R1541-the-complete-two-wave-tube-is-locally-isolated-in-spatial-C3.md) 进一步证明该初管在空间 $C^3$ 中局部非线性刚性，故也排强空间 $C^3$ 连续的同度量路径。空间强 $C^2$ 连续的不定阶离开及有误差的数值电影未排。变号平面 Fejér 中心线是真正不同的厚初管，要再证其无限谱周期相容及有限幅闭族。姊妹 R9037 真倾盘双面闭球虽有 $\delta_{\rm mat}>cD|\sin\Theta|$（任 $c<.8$），实际角的可达范围仍无数值下界。
+[R1538](results/R1538-the-entire-periodic-infinitesimal-kernel-of-the-two-wave-tubes-is-rigid.md) 对旧两波初管及整个 $0\le\epsilon\le1/4$ 的周期全角频谱证明首变分只有刚体。原四标起速与此不相容；实解析时间的精确支路也只能刚体。[R1541](results/R1541-the-complete-two-wave-tube-is-locally-isolated-in-spatial-C3.md) 进一步证明该初管在空间 $C^3$ 中局部非线性刚性，故也排强空间 $C^3$ 连续的同度量路径。空间强 $C^2$ 连续的不定阶离开及有误差的数值电影未排。[R1543](results/R1543-a-thick-signed-Fejer-tube-with-four-moving-marks-and-two-common-Gram-entries.md) 的变号平面 Fejér 闭管对全部 $0\le A\le .24$ 给出 $D_0<2.88633$、全时 reach $>.30$、四标位移 $>.610$、像距 $>.1088$ 和两项共同 Gram。两个真实初态 $A=.14,.24$ 的全周期有理谱及四标首变分均已按原预算返回，未给出全度量。无截断的闭周期核与有限延拓仍待解决。姊妹 R9037 真倾盘双面闭球虽有 $\delta_{\rm mat}>cD|\sin\Theta|$（任 $c<.8$），实际角的可达范围仍无数值下界。
 
 ## R1539 and the actual S4 cap
 
