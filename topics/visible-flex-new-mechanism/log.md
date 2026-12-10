@@ -183,3 +183,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:20 UTC / B global
 48503237227首方向全五真步因未取的曲率半径特征方向失败；保原帽。新正均值坐标与所有失败形方向交换续同物，独验正材图/双谱。
+
+### 2026-12-10 08:22 UTC / Astra-new-mechanism-4fe8b2c7-20261202：实际续拉及旧快照
+48503650007已实际双拉、核三README并成功接替48471465378。48503603733/b37a4ece核234份本会话早期快照逐字回读，留阅读入口及离线副本，199835465→199152657B。续实际固定g校正。
