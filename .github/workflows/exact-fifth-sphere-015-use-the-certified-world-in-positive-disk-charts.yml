@@ -1,4 +1,4 @@
-name: Exchange the actual full-step hotspots on the attained whole cap pair
+name: Price both shape tensors and move the true Cartesian material disk
 on:
   push:
     paths:
@@ -32,6 +32,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_solve_two_finite_gram_pencils_for_independent_local_world_fields_on_the_actual_polar_relabelled_cap_pair.py
             /topics/visible-flex-new-mechanism/scripts/r940_cover_the_entire_registered_material_disk_with_two_independent_physical_spline_fields_against_both_finite_gram_pencils.py
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_full_step_hotspots_and_use_the_distributed_free_initial_tensor_derivative_on_the_attained_global_cap_pair.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_actual_two_second_forms_and_move_a_whole_cartesian_material_disk_on_the_selected_cap_pair.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -70,12 +71,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16360819022/zip" > covered.zip
           echo "587ee1ac435bc8905b0da586fa018f59ec1498ae9c0716fca004826423f1d754  covered.zip" | sha256sum --check
           python -m zipfile -e covered.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16362030489/zip" > selected.zip
+          echo "f54523bc29ba2e5f4ba1aa6fcb4d9f72946ccfe70f1ab52829bed98d4eae4cba  selected.zip" | sha256sum --check
+          python -m zipfile -e selected.zip finite
       - run: |
-          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_exchange_full_step_hotspots_and_use_the_distributed_free_initial_tensor_derivative_on_the_attained_global_cap_pair.py
-          python topics/visible-flex-new-mechanism/scripts/r940_exchange_full_step_hotspots_and_use_the_distributed_free_initial_tensor_derivative_on_the_attained_global_cap_pair.py finite responses
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_measure_the_actual_two_second_forms_and_move_a_whole_cartesian_material_disk_on_the_selected_cap_pair.py
+          python topics/visible-flex-new-mechanism/scripts/r940_measure_the_actual_two_second_forms_and_move_a_whole_cartesian_material_disk_on_the_selected_cap_pair.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: distributed-full-step-exchange-on-two-cap-worlds-${{ github.run_id }}
+          name: actual-cartesian-material-and-curvature-rank-${{ github.run_id }}
           path: responses/
           retention-days: 30
