@@ -390,3 +390,9 @@ p≡5 mod8、K 在二分歧、J<1728、所有奇极宽度为偶。若有奇分�
 矩阵奇异时不能仅靠二降排除。整点且 K=Q(√−2) 未由带号投影触发，需另证。
 在高斯剩余条件和原符号的共同限制下研究更深提升。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 22:44:25 UTC / Astra-serre-272e3495-20261206　R2119-a-type-i-bound-for-the-fourier-transform-of-the-split-quadratic-character
+完成二标 Gross 平均需要的双线性估计。对 K 为 χ(x(x+1)) 归一傅里叶变换，在 MN²≥p^{1+δ} 的指定 Type I 范围有幂次节省。通过两族整数方程和所有扩域矩直接证明分层。
+直接用于改进真实二标号剥 p 导子的四分之一次方窗口，仍不涵盖任意外导子。
+把双线性估计代入光滑进程平方均值，取得真实三分之一次方界。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。

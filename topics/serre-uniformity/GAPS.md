@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-type-i-bound-for-the-fourier-transform-of-the-split-quadratic-character**（已证明）：[完整证明](results/R2119-a-type-i-bound-for-the-fourier-transform-of-the-split-quadratic-character.md)。完成二标 Gross 平均需要的双线性估计。对 K 为 χ(x(x+1)) 归一傅里叶变换，在 MN²≥p^{1+δ} 的指定 Type I 范围有幂次节省。通过两族整数方程和所有扩域矩直接证明分层。
+
+直接用于改进真实二标号剥 p 导子的四分之一次方窗口，仍不涵盖任意外导子。
+
 **R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point**（已证明）：[完整证明](results/R2119-a-necessary-singular-residue-matrix-on-the-shifted-primes-of-a-positive-sign-integral-point.md)。p≡5 mod8、K 在二分歧、J<1728、所有奇极宽度为偶。若有奇分歧或非整，所有分裂正接触 ℓ=a²+b² 满足 p|b、ℓ≥4p²+1，且其二次剩余矩阵必奇异，含整点和任意支撑大小。
 
 矩阵奇异时不能仅靠二降排除。整点且 K=Q(√−2) 未由带号投影触发，需另证。
