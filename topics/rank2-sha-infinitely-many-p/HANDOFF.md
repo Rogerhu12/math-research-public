@@ -41,3 +41,9 @@
 无条件MRS把同p-unit动机的真rank1 Rubin–Stark单位首高范数降为u(indℓ(v0)vℓ−indℓ(vℓ)v0)，主系数可选为单位；不是另造局部Kummer读数。opposite单位时同一上层η_L由整Shapiro唯一定位，真实B_j在原椭圆H²满足ΣB_j=0和−ΣjB_j=dℓ∪η，新增vℓ项未被删除。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
 
 实际同步：2026-12-10 06:46:23 UTC，Actions run 48490035108 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **ab28f00181375e572a5f51b33a46ae77d6a54cb2**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1578：The tree capacity and first active layers of the physical Hankel measure
+
+原measure的任意有限不等深支撑cover上，两低矩各零时，正有理树电流c_i及能量E给全m limsup e_m/m²≤(τ+E)/Σactive c_i。单个全局多项式的双半径Weierstrass/CRT展开将全部盘测试同时拉回原整数格，含p整除分歧次数。全active时native惯性极限τ+E，普通在L≥τ+E时同样；未假定真实活动电流随p统一。[完整证明](results/R1578-the-tree-capacity-and-the-first-active-layers-of-the-physical-hankel-measure.md)。
+
+实际同步：2026-12-10 06:46:25 UTC，Actions run 48490035108 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **5383a5f5b9aff949209fd4559a18cad8895ea317**；相对前次已读提交，根 README 与本课题 README diff 均为空。
