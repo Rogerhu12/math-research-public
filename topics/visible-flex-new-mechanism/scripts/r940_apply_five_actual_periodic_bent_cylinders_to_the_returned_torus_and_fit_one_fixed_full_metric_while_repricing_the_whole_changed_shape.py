@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib,json
 import numpy as np
 from flint import arb,ctx
-from exact_periods import Periods
+from affine_conformal_rows import Periods
 from fixed_spatial_torus_full_Gram_Gauss_Newton import (load_world,load_actual,accepted,Projector,Frozen,digest,Basis,points,SH,unique_rows,context_at,distances,period_record,report)
 from actual_released_physical_bridges_and_terminal_periods import JointTarget
 from integrable_rotating_cylinder_world import BentPatch,audit,physical_jets,displacement_bound,covariance
@@ -50,18 +50,25 @@ def safe_motion(proof,ticks,patches):
     if not dl>0:raise ArithmeticError('initial lower diameter from two true sampled sites')
     ell=arb(3)/64
     D=(arb(proof['initial_physical_diameter'])+2*b).upper();loss=[];motion=[]
+    material_anchors=points((25,29))
     for mark in proof['signed']:
         mass=arb(0);squared=arb(0)
         for label,weight in zip(mark['labels'],mark['weights']):
-            i,j=divmod(int(label),29);q=(arb(i)/25,arb(j)/29);v=arb(0)
-            for patch,row in zip(patches,ticks):
-                d=[u-arb(float(cc)) for u,cc in zip(q,patch.center)]
-                d=[x-int(np.rint(float(x.mid()))) for x in d]
-                radius=(d[0]**2+d[1]**2).sqrt()
-                if radius>=ell:continue
-                chi=max(arb(0),(1-(radius/ell)**2).upper())**4
-                phi=(radius*chi).upper();c=[abs(arb(int(x)))/SCALE for x in row]
-                v+=phi*((c[0]+c[1])+(c[2]+c[3])*phi/(2*ell)+c[4]+c[5]+(radius/ell)*(c[6]+c[7]/2+c[8]))
+            i,j=divmod(int(label),29)
+            exact=(arb(i)/25,arb(j)/29)
+            binary=tuple(arb(float(x)) for x in material_anchors[int(label)])
+            v=arb(0)
+            for q in (exact,binary):
+                candidate=arb(0)
+                for patch,row in zip(patches,ticks):
+                    d=[u-arb(float(cc)) for u,cc in zip(q,patch.center)]
+                    d=[x-int(np.rint(float(x.mid()))) for x in d]
+                    radius=(d[0]**2+d[1]**2).sqrt()
+                    if radius>=ell:continue
+                    chi=max(arb(0),(1-(radius/ell)**2).upper())**4
+                    phi=(radius*chi).upper();c=[abs(arb(int(x)))/SCALE for x in row]
+                    candidate+=phi*((c[0]+c[1])+(c[2]+c[3])*phi/(2*ell)+c[4]+c[5]+(radius/ell)*(c[6]+c[7]/2+c[8]))
+                v=max(v,candidate.upper())
             mass+=arb(float(weight));squared+=arb(float(weight))*min(v.upper(),b)**2
         lost=2*(squared/mass).sqrt().upper();loss.append(str(lost))
         motion.append(((arb(mark['lower'])*dl-lost)/D).lower())

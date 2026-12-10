@@ -3,7 +3,7 @@ import numpy as np
 from scipy.linalg import eigh
 from scipy.optimize import linprog
 from scipy.sparse import csc_matrix
-from exact_periods import Periods
+from affine_conformal_rows import Periods
 from integrable_rotating_cylinder_world import covariance,displacement_bound
 
 def apply(W,design,c):
