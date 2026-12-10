@@ -496,3 +496,8 @@ p=3n+2 时，原正号小支撑点若 p|J，则半段和 Σ_{j=0}^n binom(n+j,j)
 原 K=k₂=M 整 J：D=Jb/4 与 L=4ⁿp·(J/(4b))^{−n} 在对侧支撑逐素为立方，n=(p+1)/3。9∣p+1 时所有反向 U 素数使 −p 成六次幂；D 非立方则两个实际靶 F=Dp^{±1} 的三同源 Selmer 同含平面 ⟨D,p⟩。
 三同源精确列给两源的完整三 Selmer 非零，未将 Selmer 元素当作独立有理点。
 消去 D 为有理立方的退化支，处理二次扭曲的反向 Cardano 条件及 Gaussian 角支撑。
+
+2026-12-10 16:39:03 UTC / Astra-serre-272e3495-20261206：results/R2119-a-reciprocal-cardano-character-with-the-quadratic-twist-by-minus-one-at-an-original-eisenstein-prime.md
+实际 K=k₂=M、整 J，取 Z=U,V 及 x=Zb^h（h=0,±1）。存在统一分配 {r_U,r_V}={0,2}；除 e₃(A_x) 奇、W₃(A_x)(−3/R_x)=+ 且 v₂(4^{1−h}x)≡2r_Z 三者同时成立，皆有 p≪η(1+R_x)^{1+η}。v₂b≢2 时每侧至少两行。
+用有符号四级的两种非平凡二挠三次特征；逐行约束原来的移动导子，不重复计入两侧已有正秩。
+处理 D=Jb/4 为有理立方时两侧的导子和三次局部类；继续消费 Gaussian 实际二次特征和四次秩。
