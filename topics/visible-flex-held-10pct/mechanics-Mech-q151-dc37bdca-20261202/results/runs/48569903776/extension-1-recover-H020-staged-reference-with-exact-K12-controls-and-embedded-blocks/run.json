@@ -1,0 +1,38 @@
+{
+  "attempt": "1",
+  "case": "recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.json",
+      "--plan-sha256",
+      "d6c9967a68a7295dca79b8502519a70d28eec9ab9698d1fb8dcf487b3ab9411f",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}"
+    ],
+    "name": "recover-H020-staged-reference-with-exact-K12-controls-and-embedded-blocks",
+    "script": "recover_H020_held_reference_from_measured_K12_and_embedded_H0_blocks_4f20805d.py"
+  },
+  "outputs": {
+    "W1_native_material_capture/capture.json": {"bytes": 1452, "sha256": "f8ba8be76f0e7cfc57378f272383fb59e2879404af7cb8ff201555933a4a5590"},
+    "observed_H020_exact_natural_frame_by_stage.json": {"bytes": 11939, "sha256": "bc8be214a42e694b7a06f219d91bcabc93c3d07f46dc77b9f46a8788027616b8"},
+    "original_natural_K16_current.json": {"bytes": 8868, "sha256": "053e64a6452ffb3f4b1a025179714d171d1fab71d8777f68c85a92db44b5e6a0"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "b1cf15f314c20e0724bfcc5db7a4b27edd6e464832f87d7421e2dc1032af35ff",
+  "run_id": "48569903776",
+  "script_sha256": "538af1aec378e7581274efebfd7b540006235a5f021c4ddb4f7fd6aca140012d",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "cbf10ca126d89384ebaf745559e6a45248120795"
+}
