@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：131e9acee912a42e905f4c571651beaf3e045708。
+最近读过 README 的提交：4fe70044672042dcdae81d40b527219454b2067b。
 
 ## 近期已证明
+
+- **R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole**（已证明）：[完整证明](results/R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole.md)。真极点现迫出所有已达层的每个正则主系列，包括模三自逆者。p≡1 mod 3 另必有精确层 9p、a_p=1、模三半单 1⊕χ₋₃ 的非 CM 新形式 g，在实际实号 ω 与原三标扭曲上中心消失；J 在 Q₃ 为立方时至少二阶。
 
 - **R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist**（已证明）：[完整证明](results/R2119-a-ramified-orientation-forces-the-full-gaussian-half-of-local-types-on-the-original-cubic-twist.md)。任意 J，原 K 在 q≥5 分歧：p≡1 mod 4 时每个负号主系列、p≡3 时每个负号超尖型都必须有原 ε 三标扭曲的正秩新形式，含二幂阶。δ 的相反半至多缺四阶型。逐型中心值消失，精确根数含 2、3、p，CM 可能性另行处理。
 
@@ -25,8 +27,6 @@
 - **R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles**（已证明）：[完整证明](results/R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles.md)。任意实际 K 与全部已达层：在原判别式扭曲，真分歧与极点的分支点差由同一个 Hecke 理想消灭，给线性秩和每个指定奇阶模二剩余系统的正秩升举。单素层若两轨兼有，原点的 Hecke 秩至少 (p−1)/2 或 (p−3)/2，并同时约束旋转扭及两号乘积扭。
 
 - **R2119-one-odd-congruence-determines-the-entire-cm-level-in-the-five-fields**（已证明）：[完整证明](results/R2119-one-odd-congruence-determines-the-entire-cm-level-in-the-five-fields.md)。五个固定奇 CM 域仅一条 E[p]≅B[p] 即迫有真极；不预设共同二标也有 E[m]≅B[m] 当且仅当 m∣N（全部极阶 gcd），原大异常素和深度恰为 N 的大素因子及其指数。若 J=t³ 则 d=11 全排，其余四域 t²+12t+144=3dz²，负号奇阶极另受模 12 限制。
-
-- **R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve**（已证明）：[完整证明](results/R2119-an-actual-gaussian-half-contact-from-the-integral-analytic-derivative-of-a-congruent-number-curve.md)。实际 K=Q(i)，平方分母、指定高斯侧二进指数为 2。若该侧 R 的素因子均 1 mod 8、pR 的二次非剩余图有奇数棵生成树，则整点有 R≫εp^{1/7−ε}，尤其排除 R=1。用同余数曲线的解析导数整性消去调节子；任意解析秩一的相应目标也有实尖估计。
 
 ## 当前缺口和工作文件
 
