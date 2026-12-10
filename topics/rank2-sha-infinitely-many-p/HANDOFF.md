@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：efe62ea10f70b451f3a2c7721e217dfe6451d642
+最近读过的提交：b75b360337266261af0b7e55bb6c8ed2cda3955a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,3 +31,7 @@
 ### R1767：Exact original length in the inert scalar and both split difference denominators
 
 负十一指定分裂素数上，惯性与分裂标量赋值均恰为原总长度一半，任意循环域两次逆差分的分母由有理平面上的一次行和二次块给出。[完整证明](results/R1767-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md)。
+
+### R1768：Six auxiliary primes and the exact joint denominator table for one actual Heegner orbit
+
+六个共同辅助素数的单个 Heegner 点投向模数立方个循环域，两次逆差分的全部分母组合有精确计数。[完整证明](results/R1768-six-auxiliary-primes-and-the-exact-joint-denominator-table-for-one-actual-heegner-orbit.md)。
