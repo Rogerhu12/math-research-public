@@ -1,14 +1,14 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T08:45:14.180068+00:00。未完成，继续闭题。**
-[截至5b76bb5的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/5b76bb5a72d524f3599988d2d44f398981989b5a/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至483e5b7的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/483e5b72f9510621d9f0d5445c6229aa5c685e43/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 每结论即推；至少每小时原生partial pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff立即pull/rebase核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行，root串行main，不因故障/时长收尾。
 两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T08:45:14.180068+00:00@487bf2d4d5f6994e7b3304a270c8a711b9a47365**，两规diff空；下次实际pull不迟于一小时。
-原生ENOSPC/重连及接口403历史见固定交接；现原生已续。逐次比较与CI读规均在台账。
+原生故障时保全内容，恢复即续。逐次比较与CI读规均在台账。
 
 ## 固定对象和四个真正缺口
 
@@ -30,7 +30,7 @@ R634全材料波、两真脚、两根冠、完整压力Schur与全bordered体展
 原B4连续逆≤1e8；355全4119/全径Z/两帽mean/16ηκ双gauge；实际四观测、连续角观测及余维四的原价和域见前交接。全域1e−6未证。
 [两真实波与六次向上回代](notes/2026-12-10-e68bc6c3-R633-the-two-wave-observations-on-the-original-material-source.md)全4119/11906原Fb/943脉冲panel、两真帽、两参数、五控+共同hull、P6+Z全保；仅P354×P354用单header，另留11倍对照。六次无极限代换从原scalar-driven上界得到末unheld<3.134679e−10、held<3.188815e−10，s1/s3<5.443570e−17/5.358776e−17。root核原slab/MEREN和所有有理回代、每轮六组16顶点。此仅固定低响应，原两高波另计，不是1e−10或uniform球。
 
-[原波同元有号P6](notes/r508_physical_material_integral/r633_paired_material_wave_observations.py)同两原真wave/八方向/943panel；保P6+Z、弱值和完整银行余。新CI按已证unheld开始；结果待实测。CI48503271000已成，原八向数待核。
+[原波同元有号P6](notes/2026-12-10-e68bc6c3-R633-the-signed-compact-source-on-the-two-material-waves.md)原真两wave/943panel、4119×8×3、16顶点，全36组实核。CI48503271000成功，root复核原五件/能量递推/八向，末两q<4.148066e−17/3.999612e−17，低unheld<2.521410e−10、held<2.575546e−10。
 
 ## 闭C²代表与强域当前范围
 
@@ -54,4 +54,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 08:52:40 UTC @03e3d5ef231e703e2b65d437785b101f85fb0a97; not a native pull.
+API rule/tree check 2026-12-10 08:56:24 UTC @ef34bd8b75a5e7d4e3292ad208d922af09f0d6c7; not a native pull.

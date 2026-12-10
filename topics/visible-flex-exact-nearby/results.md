@@ -130,3 +130,7 @@ R497含196阶以内的两侧极点（乘积后），高于708的两侧分别属�
 [全证](notes/2026-12-10-e68bc6c3-R634-the-narrow-hermite-reflection-in-the-physical-measure.md)：1943真接面按同一Hermite系数精确计纯三阶，真加权总<.561284。R518原raw时间支各1/6；异空间号另用双足共同轮廓。E整体与2^42以上压缩的Hermitian部分同一谱弦上界.486052，小于.514309932；相对下界.10。两有向臂和全部中间传播、两真帽保持。root从原49个Q160上端另以60位十进制向上平方根和Fraction独核24个pivot：末三.041693701038/.075015633747/.065526032642。首dual<.000534，原两非坐标向仍在原臂域内。[列表哈希与全门](notes/r508_physical_material_integral/full-hermite-exterior.json)；增消124，现61261迹+3控−2向=61262，最高270173958946。另备同足时间矩只从原16表、复系数和clock直接重价，待实测。
 
 UTA/M/WRTA及free-Airy首删、正预算Taylor、单根首符号共六份重复执行报告固定至726a4327或a29ed6a1的完整原文，合省119812B。每份独立解析主证原位，完整输入及科学/执行文件保原版哈希、字节和固定路径，各自原未付项不变。
+
+## 原低响应的有号P6配对实测（2026-12-10，e68）
+
+[全申明及数据](notes/2026-12-10-e68bc6c3-R633-the-signed-compact-source-on-the-two-material-waves.md)和[原分数门](notes/r508_physical_material_integral/r633-paired-wave-fraction-gates.json)：run48503271000/j149002653668/art16382680221成功；root独立核原ZIP及五个成员SHA，逐轮BigInt核36组16顶点的组上界、每轮最大及下一轮向上取值，核held增加恰为5.4136188e−12。八向48次均选weak Gauss，最终两实测<4.148066e−17/3.999612e−17，原单源unheld<2.521410e−10、held<2.575546e−10。完整P6+Z/双gauge/参数和两帽；它不代任意源逆。
