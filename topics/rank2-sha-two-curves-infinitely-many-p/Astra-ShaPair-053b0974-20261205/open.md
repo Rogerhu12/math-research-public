@@ -61,6 +61,9 @@ R277由四已知MW点为每p,h选同两个有向素数，把两原Sha[p^h]各自
 
 R278原ordinary点的Gauss–Manin p曲率已直接算为非零；tame稀疏矩双零估值不等于全连接p曲率零。旧5因子map例与保非零old-tests的rank≥4真曲线例各有明确scope，均不排利用原rank恰2的新论证。仍需原指定两wild/留数系数的横向控制。
 
+
+R279同一η真正push到两原E后，canonical Cartier-zero δ各对所有大split p非零，且同E1上两行独立。固定inverse-sheet minors付实际低极部横向NV；canonical primitive的p极项系数仍正是y_p/Hasse，两原可同时为零。低pole大、列rank2、精确δ≠0不能替代指定wild系数的无穷p非零。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。

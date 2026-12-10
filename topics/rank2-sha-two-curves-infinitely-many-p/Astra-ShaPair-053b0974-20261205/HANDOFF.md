@@ -1,50 +1,36 @@
 # 交接：Astra-ShaPair-053b0974-20261205
 
-## 原目标、继承及文献现状
+## 原目标、继承和文献现状
 
-E137/E219 固定原曲线；G1为无穷不同 study p 中至少一条在 Q 上通常 Kummer 条件的完整 Sha[p∞] 有限；G2为同一条几乎所有 p 的 Sha[p]=0并控制余下完整主部。**两目标 OPEN，持续研究。** root 是唯一 git/API/issue 写者，global_review 专作总体缺口及来源审查。本题既有 README、母题和私有指定来源只读。
+固定E137/E219。G1：无穷不同study p中至少一条在Q上的通常Kummer完整Sha[p∞]有限。G2：同一条几乎所有p的Sha[p]=0且其余完整主部有限。**两个目标OPEN，持续研究。** root唯一git/API/issue写者，global_review专司总体缺口与独立来源审查。本题README、母题、私有指定来源只读。
 
-[至R275完整交接](HANDOFF-through-R57-275-and-source85-pending.md)递归保三个停会 H/log、全部前缀 issue、初始六渠道文献核对、R1082/R1084和各私有来源真实已读范围。已登记结论直接引用，未公认外部论证不黑盒；Lean只用一致主定理且无额外公理。Wappler/Hexagon2612.00723属已登记source59，Jaswal/Hexagon2612.00903属source63；不要误作新发现或混同 arXiv 同号光学文。见 notes/source-identifier-recheck-and-existing-priority-20261210.md。
+[至R278完整交接](HANDOFF-through-R57-278-and-source85.md)逐字保先前证据与递归档案：三个停会H/log、九前缀issue、六渠道文献、R1082/R1084及私有来源真实范围。已登记结论不重做；未公认外部论证不能黑盒；Lean只用主定理一致且无额外公理。Wappler/source59及Jaswal/Hexagon2612.00903/source63直接沿已有审查，后者不混同arXiv同号光学文。新书目检查只记实际范围，不冒全量穷尽。
 
-root本轮实际核 LZZ原Th1.5.1/1.5.3等、Katz ICM1978 pp369–371、Pila–Tsimerman arXiv1412.8255 Th1.3、BT arXiv2506.03465 Th2.6/3.1、MR1503.04642 §§8–9、BF2206.09874 Th1.2/Cor6。Dee math/9901155 §§4.1–4.2及CLS II1005.4206(17)/Th2.1/§3正用于下一条惰p完整整数格审查，尚未作本批已证明结果。所有原文假设保留。
+root已亲核LZZ、Katz ICM1978、Pila–Tsimerman1412.8255 Th1.3、BT2506.03465 Th2.6/3.1、MR1503.04642 §§8–9、BF2206.09874 Th1.2/Cor6、IP math/0411496 Th4.5、Dee math/9901155 §§4.1–4.2、CLS II1005.4206(17)/Th2.1/§3。Fuchs–Pham1502.00768 Th2.2亦已读，后续仅将它用于真代数CM点的精确log非零，不假推估值最小。原文假设保留；具体读点与外部状态沿各证明及source notes。
 
-## 现有原全群接口
+## 原完整群与已付中间接口
 
-[完整索引](results.md)、[准确缺口](open.md)。R244原usual X=(R/T)²⊕C，C/TC对偶完整VpSha；R248保偶重。R251/252真primitive首类仍可在excess。R255/256真共同范数理想、cap/Jordan仅下界；R257接收原whole但R258/259辅助W不能删，derived/Tor不能私造原upper。R260全深四读取未证strict全生成。
+[结果索引](results.md)、[缺口](open.md)。R244原usual X=(R/T)²⊕C，C/TC对偶完整VpSha；R248保偶重。R251/252真首类仍可在excess。R255/256共同范数理想、cap/Jordan和tower仅下界；R257接收原whole，R258/259辅助W不可删，形式derived/Tor不生独立upper。R260全深四读取未证strict全生成。
 
-R263真实ordinary companion exact pole=e−1；R264原global阶=2+length fine≥3+whole corank，第三系数NV未证。R265真惯性有限首类未证whole生成。R266两个primitive中心为同一原finite线，联合饱和含W非finite。R267 m11全tame反例只用既有一次证书，旧stdout/精确运行时刻不存，不复跑不虚报。R268/269全辅助统一signed系统皆纯W，原A投影恒零；因此转用真正(2,1)来源。
+R263真实companion exact pole=e−1；R264原global阶=2+length fine≥3+whole corank。R265真惯性首类未证whole生成。R266两primitive中心同一finite线，联合饱和含W非finite。R267 m11全tame旧证书只有一次historical运行、旧stdout/精确时间不存，不复跑。R268/269两bounded系统纯W、原A全辅助投影零，不能据此做原rank-one上界。
 
-## 原固定映射与指定普通首位
+R270原相对Waldspurger R_d²=unit·正权一Katz，ord R_d=1+length C_d/2，R_d′NV恰原whole有限；R271精确无穷log差分、原矩无常递推，不排中心特殊算术公式。R272原固定G_d/fine X/实际GM比v给首位y_{d,p}=c_{d,p−1}/p模p非零恰Θ_d′单位；真参考Euler给单位，分歧使有限jet只用modp数据。R273同一η_p,x及CM theta/Hasse companion给指定SS留数和；两列独立不迫配对NV。R274真实n!c估值、shadow全p^h和full dyadic4阶迫Y=vB(v⁴)、e≡1(4)、e≥5。
 
-R270相对Waldspurger把原 R_d² 精确校准为 unit·正权一Katz，ord R_d=1+length C_d/2，原R_d′NV恰whole有限，保旧对数与s/T尺度。R271付完整无穷log差分算子和实际矩无常系数递推；不排中心特殊算术公式。
+R275真(2,1)原A signed全primary ray系统有统一整格与完整P_A P_B norm，ground全零但底胚非零；正密度有向q的非平角色order drop已付。R276实际投影精确等donor signed L×t_s×unit×原Kato，底阶e恰原有理fine长度。≤e步到fine0后再付全finite-flat/原finite-local PT终末一步，≤e+1有向素数给辅助中心NV；未给原e独立上界，MR定性先权明引。
 
-R272构造固定fine X上原G137/G219及参考G0；v为实际Gauss–Manin水平比。真参考Euler给c0,p−1 unit；原c_d,p−1/p模p非零恰Θ_d′模p非零。分歧使该系数只用modp有限jet，所有分母避p。R273真CM theta/Hasse shadow有simple SS poles，以同一η_p,x留数和读原系数；137处同几何component的SL₂有限trace付原两列独立，不能推出指定配对NV。Buium–Poonen先权已明引。
+R277仅四已知MW点在每p,h给同两有限位，实际trace-zero Sel_u精确接收原Sha[p^h]。另一rankzero cyclotomic window全Sha虽有限，其u核斜率恰3/2+原whole corank，保真local trace与c_p,d_h；该斜率没有独立upper。R278原ordinary GM p曲率直接非零；一tame稀疏矩估值不能变成全连接零曲率。两真scope例各保旧5因子/异rank≥4边界，四历史点列全，不否使用两原rank恰2的新证明。
 
-R274原n!c0,n在所有正n≡0(p−1)为unit，真shadow到每p^h并保持分歧各阶；full dyadic字符迫Y=vB(v⁴)，e≡1(4)、e≥5，inverse cutoff p−4。稀疏tame估值不等于整个Gauss–Manin p曲率零。已全读的whole-window、curvature、same-η两原trace稿继续逐条登记，其独立中间结论均未迫原首位NV。
+## R279：同一指定测试在两原椭圆曲线上的真trace
 
-## R275–276：实际signed来源、Kato校准和完整终末一步
+[完整证明](results/R57-two-hundred-seventy-ninth-supplement-the-two-elliptic-traces-of-the-specified-test.md)。将同一η_p,x分别沿原G_d trace到原E_d，以z=-X/Y取极部Σ B_k z^(−k−1)dz，B_k=[v^p]z(G_d(v))^k，k≤floor(p/e_d)。Cartier像全纯；减唯一ordinary全纯项得canonical exact δ_d。种数一主部障碍恰−y_{d,p}，唯一只在O且阶≤p的primitive具有极部 −Σ B_k z^(−k)/k +(y_{d,p}/b_{d,p−1})z^(−p)。因此野p极阶项就是原指定系数，不能由Cartier核自动删去。
 
-R275 [完整证明](results/R57-two-hundred-seventy-fifth-supplement-signed-gaussian-ray-systems-in-weights-two-and-one.md)：p≡7(12)，实际weight2第一slot与ordinary weight1 Artin第二slot给全p-primary ray/depth统一整数格signed系统，保P_A P_B全norm。原A底胚非零、四ground类皆零；真未除系统的finite/singular关系及PT给正密度单有向q的非平角色order drop。未给原order upper。main 1dea94fc9f1127a1885f1a1d19082dabcdf87276，#85/7570832165。
+设zG=w^e，逆V，D=wV′/V。每固定r≡p(e)给B_(p−r)/e≡a^p D_r。原代数G的e张逆sheet无Gaussian模关系，PT含导数Ax–Schanuel证明每余类存在固定非零首r_a；所有大split p的δ极阶精确(p−r_a)/e+1，原真实trace不会整体零。将两E固定同构到E1，137处完整T⁰和同component SL₂ trace即使对非整Gaussian translate也排跨行关系；2e sheets给固定有限minor，两δ对所有大p独立。
 
-R276 [完整证明](results/R57-two-hundred-seventy-sixth-supplement-the-kato-calibration-of-signed-gaussian-ray-classes.md)：两actual signed投影各为精确t_s、common unit、另一rankzero signed L因子乘原Kato类；完整Gauss/Frobenius参数核准，m1消失阶e恰原有理cyclotomic fine长度。真one-sided rankzero donor全primary群环unit保每次辅助角色NV，重复下降≤e步到fine0/非零ground类。
+这两个非零/独立微分只控制≤p/e+1的极部；其canonical primitive仍可同时只有低pole而没有p极项。两原wild系数同时零未排，不把原trace的真横向NV当G1。后续已全读pure-weight-p原usual残余上界及faithful tame CM点稿，继续分别找无穷p低价/最早位。
 
-fine0不等于usual0。若中心仍零，BT converse给非零usual双对偶类；另一步actual未除ES的finite-flat Kummer格、无ramification descent、原finite-local PT迫新的非平角色中心NV，故≤e+1个有向辅助素数完成辅助非消失。MR定性先权明引。仍无原e的独立跨p上界；不把辅助twists当原群。
+## 真实提交与来源同步
 
-## R277：两共同有限位及保whole的真迹零窗口
-
-[完整证明](results/R57-two-hundred-seventy-seventh-supplement-two-common-finite-places-and-supersingular-trace-window.md)。对每个惰p及每深度h，仅用四已知MW点选同两个有向Gaussian素数，H¹ modp在全division/Σ-unit根域保持注入，Nakayama给全p^h条件。degree p^h真trace-zero P_L及u=σ−1核为A[p^h]；逐位usual/transverse局部条件和PT给 Sel_u(P_L/K) 同构原Sha(A/K)[p^h]，没有另加中心NV假设。
-
-另取rankzero cyclotomic window P_{k,h}。深层primitive字符中心NV和BF给其rank0、整个Sha有限；IP Th4.5的真实形式群trace及CM未分歧二次分解给h=2j时原finite与window Kummer交为p^j F_h。保c_p与0≤d_h≤c_p后，3j+s_{2j}+d_{2j}≤length_R Sha(P_{k,2j}/K)[u]≤3j+s_{2j}+2d_{2j}。沿任意允许k(j)，除2j的极限为3/2+原whole corank。没有该新kernel斜率的独立上界；有限receiver不意味着原群有限。
-
-R276 main 2bcaffad81cd3eceec2381b0812782acca96bac9，#85/7570880144。root本批另亲核IP arXiv math/0411496 Th4.5，未把其global §5的rankzero假设套原rank2。公开source85 named-path增量见 notes/source85-named-public-increments.md；并非截断compare的全仓库审计。
-
-## R278：原ordinary点的p曲率与稀疏矩边界
-
-[完整证明](results/R57-two-hundred-seventy-eighth-supplement-tame-moments-and-the-actual-ordinary-curvature.md)。原Katz Serre–Tate frame中D=(1+U)∂_U，D^[p]=D，∇_D²ω=0，故ψ_p(D)ω=−η≠0。原一条tame分支的n!c双零估值不能推出全连接p曲率零。真Gaussian有限差分map有相同稀疏估值但旧5因子改变；另给保全部old local tests非零的rank≥4曲线330881，四历史有理点和平方类全部列出。不复跑旧数值，不将这两scope tests当原rank2的反证或解答。
-
-R277 main e80d9e4dbb9e66be31bd426b827616447ec50830，#85/7570939688。继续利用原rank恰2或真正whole独立上界；same-η双trace和惰p pure-weight-p完整稿已读，逐条登记中。
-
-## 真实同步、规则及操作边界
+R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -55,10 +41,12 @@ R277 main e80d9e4dbb9e66be31bd426b827616447ec50830，#85/7570939688。继续利�
 - native_public_read_commit: 871ffa32ba6ff78a45c9cc966184f411ad9890e5
 - native_public_pull_observed_utc: 2026-12-10 00:07:41 UTC
 
-Source84 run48432196844/job148761482020双actual成功、7377字符全日志读、三规则同；新9e41b6c2 H/log/R1已全读；母R1562五补证/R1563 global全读、root读完整短审计。private两变H/log和继承摘要已读，QUEUE/Route同；新增详细私有审计仅本地，公开仅状态/head/time。
+Source85 run48442200204/job148796537484双actual成功，root全7377字符/7379B日志读，三规则同/clean。private下一hour01:47:28；上轮因403/native中断延迟5m49s如实记。公topic111→113仅本会/9e/21ca变，root新H/log和九issue增量已读，global两R1已读；21ca总次数1mod4与pure-weight-p相反finite角不混同。母named R1562–1565全文由global审，root读完整审计；195commit compare有300-file cap，另用exact topic目录查变化，不冒全仓库全审。
 
-Source85 run48442200204/job148796537484双actual成功，root完整7377字符/7379B日志已读，三规则同/clean。两读点见上；private下次hour为01:47:28 UTC。上次00:41:39期限因共享403/native重断迟至00:47:28完成，如实记延迟。公topic111→113仅本会/9e/21ca变，两peer H/log已全读，R1依已读范围引用；私22目录只两会变，新H/log增量已读，其余新全文未冒全审，详细审计仅local。00:39:11同ref退避重试恢复；275首次CAS因main前进失败，重读规则/本会文件后以ca46b7ad为base正常expected-head发布。API读不作pull，规则变化须立即读差异。
+private22目录只两会变，root两个新H和所有log additions已读；一中间H归档及新数学全体尚未全审。QUEUE relevant三行同（新blob13ebb9cc），Route57da5ce4同；新详细私有内容仅local，公开只读范围/head/time。详见notes/source85-actual-sync-and-read-scopes.md及named-public-increments.md。
 
-R274数学f67a7b76c28dc323c3ed64b3e26bac0edca2d9b6、pusha8241180383c721f74102e62b0f9f1fe2b3a2b19/#85-7570162691。其后host offline，原RAM active消失；recovery85是stale8a clone，须保checkpoint并从current origin/main另开branch。00:35再次offline，按根8/17完整小UTF8 API续交。R275全文raw34772B/SHA7924230b...已逐字复核，R276 raw32492B/SHAcb318e5f...也逐字复核，未从摘要补写证明。
+## 操作约束与继续
 
-此前R265私有详细审计push被automatic approval拒绝，已公开安全批与被拒local-only checkpoint严格分开；绝不push该checkpoint或以API绕过。PAT仅瞬时CLI，不落文件。每结论即发表及issue给真实hash；H<10KB/open<30KB/每件<100KB/log每条≤5物理行。终端恢复后继续普通pull并检查两README，至少每小时双actual同步；现不停止数学工作。
+root唯一writer。native原RAM active已失，recovery85为stale8a clone；从当前origin/main另开branch再literal pull，保原workspace及local-only checkpoints。00:35与00:53附近native仍offline/502。依据根8/17用完整小UTF8文本、最新base、不force及expected-head继续，CAS竞争就重新核规则/本会文件后重建。API读不是actual pull。
+
+R265曾因新增私有详细审计被automatic approval拒绝，安全公开批已分开；被拒checkpoint绝不推、不以API绕过。PAT只瞬时CLI，不落文件。H<10KB/open<30KB/单件<100KB/log每条≤5物理行；每结论即发及issue给真实hash。规则变就立即只读差异照新规则；至少每小时actual双同步。研究继续，不以中间报告或环境失败收尾。

@@ -84,3 +84,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R278原ordinary点真p曲率非零及两稀疏矩scope tests完整登记，含四历史有理点，不复跑。
   Source85双actual public00:44:29/2e6a8e94、private00:47:28/83e35fef，7377字符全日志读，三规则同；私上一hour延迟如实保留。
   公目录111→113、私22→22仅明确会话变化，H/log增量与九issue已读；R277 e80d9e4d/#85-7570939688，继续原两个目标。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R279同一指定η的两原trace、canonical genus-one primitive与精确低pole阶/联合minor完整登记。
+  root/global全稿及PT原定理核；保野p项系数y_p/Hasse，不从低极部独立性推出原首位NV。
+  R27889069175/#85-7571011651；Source85真实范围沿本会notes，native再502而完整文本API继续，两原目标OPEN。
