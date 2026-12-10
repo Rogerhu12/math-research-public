@@ -630,6 +630,21 @@ def main(root,aux,out):
     q,P=audit(parent,63,195,35,18,(27,71),21);rec['independent']=q;save()
     rec['independent_successor']=bool(q['score']<reference['score']-2e-6 and q['gram']<reference['gram']-1e-7 and q['focus']<=reference['focus']+.0003 and q['contact']<=reference['contact']+.0003)
     rec['all_waist_paths']=boundary_path_envelope(P,rim,parent)
+    save()
+    if r.get('terminal_projection_table_sha256'):
+        sq=s if s.get('independent_successor') else None
+        inherited=dict(f,anchor_points=anchors.points.tolist(),spatial_normalization_radius=anchors.R)
+        if all(not np.any(np.asarray(q['coef'][0])) for q in rec['layers']):
+            prior=(sq if sq is not None else r).get('directed_waist_phase_paths',{})
+            source='attained_squared_radius_initial' if sq is not None else 'attained_radial_initial'
+            if prior.get('data'):
+                rec['directed_waist_phase_paths']=dict(exact_same_initial_and_terminal_waist=True,material_paths=prior.get('fixed_material_paths',prior.get('material_paths')),
+                    data=[dict(t,initial='attained_horizontal_circle_initial') for t in prior['data'] if t['initial']==source])
+        if 'directed_waist_phase_paths' not in rec:
+            from r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter import fixed_waist_phase_tests
+            try:rec['directed_waist_phase_paths']=fixed_waist_phase_tests(root,aux,rim,h,inherited,r,squared=sq,circles=rec)
+            except (ValueError,ArithmeticError) as exc:rec['directed_waist_phase_paths']={'unresolved':str(exc)}
+        save()
     if any(q['changing_horizontal_radius'] for q in rec['layers']):
         from r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist import common,five_phase_meridian_circuits
         Y,U=np.meshgrid(np.linspace(.12,.88,9),(np.arange(17)+.283)/17,indexing='ij');Y=Y.ravel();U=U.ravel()
