@@ -1,0 +1,48 @@
+name: Preserve previous archived session handoffs with their readable originals
+on:
+  push:
+    paths:
+      - '.github/workflows/preserve-older-session-handoffs-losslessly-with-readable-original-links.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  preserve_actual_computation_tokens:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 100
+    env:
+      GH_TOKEN: '${{ github.token }}'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_every_computation_json_token_while_recovering_layout_space_in_the_exact_current_tree.py
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_earlier_session_handoffs_with_readable_links_and_verbatim_offline_copies.py
+            /topics/visible-flex-new-mechanism/computations/20261210-preserve-older-session-handoffs-losslessly-with-readable-original-links.json
+      - name: Keep readable historical originals and verify every offline copy
+        run: |
+          python - <<'PY'
+          import hashlib,subprocess,sys
+          from pathlib import Path
+          source=Path('topics/visible-flex-new-mechanism/scripts/r940_preserve_earlier_session_handoffs_with_readable_links_and_verbatim_offline_copies.py')
+          data=source.read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='080875cb1046ac8cf56ecf2614a000e71772ef36'
+          compile(data,str(source),'exec')
+          helper=Path('topics/visible-flex-new-mechanism/scripts/r940_preserve_every_computation_json_token_while_recovering_layout_space_in_the_exact_current_tree.py').read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(helper)).encode()+b'\0'+helper).hexdigest()=='3a0abad61e8c4c3961647f8986521b2a9829c091'
+          raise SystemExit(subprocess.run([sys.executable,str(source),'topics/visible-flex-new-mechanism/computations/20261210-preserve-older-session-handoffs-losslessly-with-readable-original-links.json']).returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: archived-handoff-verbatim-offline-copies-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-computation-json-layout-receipt/
+          retention-days: 30

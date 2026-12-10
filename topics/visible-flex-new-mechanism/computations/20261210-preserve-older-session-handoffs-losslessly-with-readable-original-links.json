@@ -1,0 +1,11 @@
+{
+  "source_script": "topics/visible-flex-new-mechanism/scripts/r940_preserve_earlier_session_handoffs_with_readable_links_and_verbatim_offline_copies.py",
+  "configuration_path": "topics/visible-flex-new-mechanism/computations/20261210-preserve-older-session-handoffs-losslessly-with-readable-original-links.json",
+  "helper": "topics/visible-flex-new-mechanism/scripts/r940_preserve_every_computation_json_token_while_recovering_layout_space_in_the_exact_current_tree.py",
+  "exact_size_baseline_commit": "3869244df565f9ac21e301bc94c2d38ea0311e16",
+  "exact_size_baseline_bytes": 199593253,
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+  "topic_readme_blob": "54ea7190110fd3437ef032ea4d51363d401ac264",
+  "minimum_gain_bytes": 80000,
+  "maximum_topic_bytes": 200000000
+}
