@@ -399,3 +399,5 @@
 2026-12-10 00:47:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1563补证：The first positive Smith layer of the actual degree-ninety theta ratio。原level-p角质量的两次积分给首剩余Hankel；有限平坦范相位严格给Z=c z^(p+1)，矩阵等于两固定真Taylor串先取stride商的指定系数。保真实半Weil/Fermat相位，并给高λ区间精确rank，未改成任意模型质量。完整源稿已逐字收录正式证明。
 
 2026-12-10 00:47:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564补证：A genuine balanced CM triple retaining both fixed rational target curves。真实13平移简单一阶零和Galois给两非零权四primitive中心；固定三weight2的全Euler张量恰含E37、E81289，余伴随sign−，总解析阶至少五。完整因子匹配已付，未将非零donor当原signed端点。完整源稿已逐字收录正式证明。
+
+2026-12-10 00:47:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564补证：The actual quartic Artin contraction and fixed Chow-Heegner point projections。两辅助槽的混合Hodge块精确为N·AI(κ)，13环类C4；真实Poincaré缩并七项对角给固定有理MW点。两目标联合p-adic代数对数独立，固定代数AJ若strict必零；仍需随p派生互反律，未偷用低rank定理。完整源稿已逐字收录正式证明。

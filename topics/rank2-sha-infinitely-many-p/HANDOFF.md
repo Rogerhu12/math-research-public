@@ -51,3 +51,9 @@ Jha–Majumdar–Sury的cube-sum恒等式与Heath-Brown–Moroz二元三次素�
 真实13平移简单一阶零和Galois给两非零权四primitive中心；固定三weight2的全Euler张量恰含E37、E81289，余伴随sign−，总解析阶至少五。完整因子匹配已付，未将非零donor当原signed端点。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
 
 实际同步：2026-12-10 00:47:30 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0ea8464e9b6a138d17edf6a45cf30b9558c192ec**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1564补证：The actual quartic Artin contraction and fixed Chow-Heegner point projections
+
+两辅助槽的混合Hodge块精确为N·AI(κ)，13环类C4；真实Poincaré缩并七项对角给固定有理MW点。两目标联合p-adic代数对数独立，固定代数AJ若strict必零；仍需随p派生互反律，未偷用低rank定理。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
+
+实际同步：2026-12-10 00:47:32 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **55b0e51d69cc3b9bbaa43c0a6ff0ab97e83c1446**；相对前次已读提交，根 README 与本课题 README diff 均为空。
