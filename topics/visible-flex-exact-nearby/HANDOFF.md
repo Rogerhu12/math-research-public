@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：4eb70e06de6d9c7b8bed058140121e3d1b633fb6。
+最近读规：6f85cf16021267fa14c5bfa2b1d34d2be6ad6c56。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -62,3 +62,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 原锁度量南盘的混合曲率屏障实价](results/R634-the-whole-actual-southern-mixed-coefficient-at-full-size.md)，旋转积分>.618，实际振幅<.606，给出[原全剪切接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)所用数据的直接标量余量。
 
 - **已证明** [R634 北真根外的快速正弯和球盘全幅接收](results/R634-crossing-the-meridian-maximum-outside-the-actual-northern-turn.md)，仅改北外度量，越过半径极大仍保完整空间周期，新口全部混合行可在真球冠度量上实现。
+
+- **已证明** [R634 原 R607 全角弱力在任意物理经线上的有符号原函数](results/R634-the-full-weak-gauss-force-has-small-primitives-on-every-meridian.md)，长不超过5.76的任意真子区间，原函数<4.2e−9，角导原函数<6.8e−6。

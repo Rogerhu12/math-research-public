@@ -223,3 +223,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [原锁度量南盘的混合曲率屏障实价](results/R634-the-whole-actual-southern-mixed-coefficient-at-full-size.md)尚须同一盘的角向曲率逐点吻合。
 
 [北真根外的快速正弯和球盘全幅接收](results/R634-crossing-the-meridian-maximum-outside-the-actual-northern-turn.md)新口角曲率还须相等，薄领无统一 reach。
+
+[原 R607 全角弱力在任意物理经线上的有符号原函数](results/R634-the-full-weak-gauss-force-has-small-primitives-on-every-meridian.md)单经线原函数仍需转成空间闭合和首形式控制。
