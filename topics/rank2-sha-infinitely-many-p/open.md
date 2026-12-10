@@ -65,9 +65,13 @@ $$
 $$
 正的或无穷的 Smith 指数个数恰为 $m-\operatorname{rank}\overline S$。这使用真实 $C,B$，不是任意有限质量模型。见 [原 degree-90 的首 Smith 层](notes/2026-12-10-the-first-positive-smith-layer-as-a-finite-weil-trace-of-the-original-degree-ninety-sections.md)。
 
-R1566 已对原两条截面共同 fiber 的 primitive 扭点值付出全地方 projective height：精确阶 $p^{2h-1}$ 的值之高度至多 $(h-1)\log p/2+3\log(p+1)/4+\eta h\log p+O_\eta(1)$，参考分母一并估计。首层值非零时，$\lambda_p\le(3/4+\eta)(p-1)$；当 $m\le\lambda_p-1$，原剩余矩阵秩恰为 $\max(0,2m+1-\lambda_p)$。见 [R1566](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+R1566 已对原两条截面共同 fiber 的 primitive 扭点值付出全地方 projective height：精确阶 $p^{2h-1}$ 的值之高度至多 $(h-1)\log p/2+3\log(p+1)/4+\eta h\log p+O_\eta(1)$，参考分母一并估计。首层的精确 Cayley 相位和两积短 Teichmüller 斜率计数已把高度系数降到 $5/8$：首层值非零时，$\lambda_p\le(5/8+\eta)(p-1)$；当 $m\le\lambda_p-1$，原剩余矩阵秩恰为 $\max(0,2m+1-\lambda_p)$。见 [R1566](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
 
 **待证。** 在一个已知非零的原有理子式上，证明坏素带来的额外正 Smith 因子与其全部真分母、同一行窗的高度比较足以矛盾；或者由原 $H_p$ 的特殊结构直接排除无穷多 $p$ 的精确中心零。首层整层为零尚未排除，$\lambda=2$ 的坏情形也不由已证高度上界排除。继续处理原 tame projector 的真正 Weil 相位与同一原值矩阵。
+
+首反分圆扩张的真参考分子 $X_B$ 给极大理想的正规整基，原零迹分子 $X_C=F(\tau-1)X_B$ 的群环余商恰为 $\pi\mathcal O_\zeta/F(\pi)\mathcal O_\zeta$，长度 $v_\pi F(\pi)-1$。这是同一有限层的精确指数；它尚未排除 $X_C=0$。首层全 wild 测试另已写成所有 $p+1$ 个 norm-$p$ isogeny graph 的和，保留各自 Teichmüller 位移。原 $C$ 的 degree-$90$ 除子给一固定旧 $B$ 平移，使正密度 Gaussian ray 上一条补偿 graph 的值为固定非零常数乘 $p$；其余 $p$ 项仍可能抵消。
+
+原积分 wild 行还满足 $H(k)=H(-k)$、$\sum H(k)=0$，所以反射中心 $H(0)$ 必为偶数。Actions 完整整数表验证 4608 条合格 Gaussian square ray 的固定值全为零，中心奇偶路线已关闭。十三 Hecke 真比较为 $B(k)=-7H(k)-H(k+b)-H(k-b)$；正密度 ray 的非中心奇偶现在准确剩下两项实际配对计数，而不是未投影单项的奇偶。完整证明均在 R1566，后续不能重提中心奇测试。
 
 ### 整数化的作用及已证明的边界
 
@@ -128,6 +132,16 @@ $$
  \theta^i(A)\theta^{2a-i}(B)\chi(A/B)S([A]P_n,[B]P_n).
 $$
 正确 dual 的上左字符、两 Tate Gauss 和旧 theta 曲面均保留，所有深度只付两个研究素数位。见 [完整双分支证明](notes/2026-12-10-a-pair-of-tame-ordinary-mellin-branches-and-a-uniform-two-digit-trace-on-the-original-theta-surface.md)。**仍待证**无穷多个合格 $p$ 的同一配对二阶非零；首层整格、两平行 CM 坐标和低秩推前继续推导。
+
+### 全有限角色及原一元分布
+
+R1567 已把研究素数条件放宽到充分大 $p\equiv7\pmod {12}$，无须再假定其为二元三次素值。对全部有限 tame/wild 角色 $\theta$，真实单位根为 $\alpha_\theta=\alpha\theta(u^2)$；全部单位扭点经第二坐标 $B/u^{2n}$ 平移组成一个有界整二维测度。原坏条件迫其首变量二重增广，且完整第二槽系数的原一导均为零。
+
+现已算出这些系数的实际空间：完整旧局部匹配使 $S(P,Q)=C_0U_{225}(P)U_{225}(Q)$，故独立两主坐标的测度恰为 $C_0\mathscr U_p\otimes\mathscr U_p$。原 ratio 测度为 $C_0\mathscr U_p\iota\mathscr U_p$，二阶是 $-C_0\mathscr U'_p(0)^2$。原混合高度非退化的完整比较已给 $\mathscr U'_p(0)\ne0$ 与整个通常主部有限等价。第二槽角色变化没有提供新的独立一导。
+
+固定 norm-$13,19$ 返回的两个完整紧平均也已算出：在非轴 index-$\ell$ 格上，平均为 $1_{\ell O}\boxtimes1_{\ell O}+(1_O-1_{\ell O})\boxtimes(1_O-1_{\ell O})/(\ell-1)$。付真实球伸缩后，它只是上述同一张量的有限群环倍，不能降低任一一元因子的零阶。因此下一原命题是无穷 $p$ 的 $\mathscr U'_p(0)\ne0$，而非增加第二槽角色或再次读取 raw norm-$19$。
+
+R1565 的完整 ratio 回绕权还给对侧损失至多两位；显式缩放落固定数域。按实际旧 automorphic 值压组后同一读数的全复高度为 $O_p(p^{n/2})$。其临界有界格恰与该系数零等价，不能从有界性推出矛盾。完整原整测度在 level two 的六条迹截面亦已给出，秩六本身不保证非零。
 
 ## 三、固定两曲线：完整十三平移
 
