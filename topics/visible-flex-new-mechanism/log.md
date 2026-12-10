@@ -628,3 +628,6 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [柱缝换网](results/R940-continuous-translation-patches-have-a-reflection-and-shear-joint-but-their-matched-cylinder-circuit-cannot-close.md) 互垂平移片在柱上可反射剪切真接，但穿非直截面的同族闭路迫每片弯参恒定。
 - A [四口整圈真延拓](results/R940-four-negative-curvature-departures-and-one-entire-common-collar-of-the-changing-fifteen-edge-roll.md) 改格2、7的十五边卷盘整圈有某正宽精确同g领，四处真变曲率负K及全盘两号.87球；闭外域仍欠。
 - A [单时模开动](results/R940-a-first-moving-time-harmonic-cannot-start-to-any-finite-order-in-the-thin-mirrored-waist-of-the-real-sphere.md) 实际|β|∈[.0228,.0231]、绝对主率≤1/.29时，首.013真经距的镜对称圈均排单时模有限阶启动，转高时频。
+
+- A [变径实K](notes/2026-12-10-changing-the-physical-coupling-to-the-gaussian-curvature-of-the-new-meridian-gauge-exposes-a-real-focal-peak.md) 真K差1.369降至.68034，独谱.08391、焦1.001497，径速比.467至4.191，均未受理。
+- A [短窗误差](notes/2026-12-10-the-first-analytic-two-jet-run-keeps-an-undersized-sector-and-fails-the-literal-mark-sweep.md) 首轮座少半象限，整扫迹实误差>.0002，不作真座；两盖末独谱.06612/.06483。
