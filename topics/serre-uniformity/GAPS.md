@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole**（已证明）：[完整证明](results/R2119-a-full-rotation-difference-set-for-each-individual-principal-or-steinberg-form-at-one-original-pole.md)。任意真极、每个指定的主系列或 Steinberg 新形式及单一嵌入。原点旋转支撑 S 满足 SS⁻¹=T^，在 d 阶子群上 r(r+1)≥2d。单一原邻域的每因子秩及解析阶 ≥维数×(√(8p+9)−5)/4，亦适用于 J₀(p)。二标号型、二次扭 Steinberg 均含。
+
+取同一微分空间尖点首项在两互逆诱导模型的像，反射并点乘得到除一个位置外恒一的函数。未证明每个指定旋转处处出现。整 J 尚无该尖点首项。
+
 **R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment**（已证明）：[完整证明](results/R2119-every-individual-form-over-the-original-projective-field-with-inertia-forcing-and-no-auxiliary-attachment.md)。全部原 p>37、任意 K 与分母。每个具体平凡特征 p 或 p² 新形式、每个 4p 或 4p² 二标号型的 δ 扭，都在原射影域有非挠点。J₀(p) 在同一 p+1 次邻域秩至少其维数。外正非三接触迫每个 f 有满三部分原旋转零，含 CM。惰二三惯且 δ 未歧时每个上述正则主系列 4p² 系统都有二阶零。
 
 真实 K 在 q≥5 歧时另给指定反射号的非二次旋转。原射影域未加任何辅助扩张。每个 f 的旋转允许变化，仍需统一排除该族必同时消失。
