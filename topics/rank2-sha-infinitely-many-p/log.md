@@ -437,3 +437,5 @@
 2026-12-10 13:10:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1600补证：Fixed clean conjugates and angular differentials in each progression。固定微分在每条相容等差数列上有无穷非零角；正密度惯性类上可指定有限多个固定非原角的整群为零。
 
 2026-12-10 13:10:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1604。同一原类群的奇数位给高权趋近的整个有限群，偶数位给另线的有限商；交替和是普通点的局部指数。
+
+2026-12-10 13:43:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1603补证：The original doubling changes of center。同一原一导的真实倍二改中心给一批线性独立的无穷尾差。
