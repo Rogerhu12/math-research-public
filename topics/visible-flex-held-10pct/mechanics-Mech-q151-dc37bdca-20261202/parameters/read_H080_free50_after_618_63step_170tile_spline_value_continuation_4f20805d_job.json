@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free50-after-63step-170tile-spline-value-reuse",
+  "script": "read_H080_free50_original_uniform_tiles_and_spline_value_reuse_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free50_after_618_63step_170tile_spline_value_continuation_4f20805d.json",
+    "--plan-sha256",
+    "57e2bdd4da4eee6df656039b139f76477593632464043fdce870e7600bd43c7d",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

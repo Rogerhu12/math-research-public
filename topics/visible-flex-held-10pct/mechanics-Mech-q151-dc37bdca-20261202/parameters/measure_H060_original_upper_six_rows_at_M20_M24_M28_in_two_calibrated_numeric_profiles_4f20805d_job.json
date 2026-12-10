@@ -1,0 +1,16 @@
+{
+  "name": "measure-H060-original-M20-M24-M28-six-rows-under-two-CPU-profiles",
+  "script": "measure_H060_original_upper_six_rows_at_M20_M24_M28_in_two_calibrated_numeric_profiles_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/measure_H060_original_upper_six_rows_at_M20_M24_M28_in_two_calibrated_numeric_profiles_4f20805d.json",
+    "--plan-sha256",
+    "30785e89a2f5c90d0e54600b355ab8ea51055a38a45828b56ef4c30db35b1141",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
