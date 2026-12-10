@@ -25,3 +25,27 @@
 本次实际同步：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：all_even_moments_at_original_split_poles
+
+**R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles**（已证明）：[完整证明](results/R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles.md)。任意原有理J、满Nns、任变K、全部三种非二次own-p型及ν≥h≥1，若原L=Q(E[p])普通类数不被p除，则每个K裂真极q（必q≡1 modp）的全部内部偶圆单位矩∑s^d f(s)=0，d=2,4,…,p−5；因此f=A+ns/2+Cs²，q≥p(p+3)+1。任一原split pole一矩失败即迫同一L的指定高镜面普通p类，且p处全裂。每矩取同一原高角j=−a−bp与Frob伴角；严格Gauss盘及角同余给所有p处真p可除，Tate仿射矩与标量矩各贡献一p，杀整ρ与universal ζ相位，余下恰原分裂极的(1−ζ^s)矩。未界普通类数，无split pole（包括整J）此结论不产生排除。
+
+根审完整源与新稿：亲读all-depth Gauss盘和angular congruence来源，核下三型b区间长≥3、k两阈值严格超过p+1、所有高阶尾项>1+1/(p−1)，并从严格exp盘推出真local p次幂。手推theta shift的ρ指数和ζ项；B²/AB按同一整数lift消去，teich lift误差因标量次数d+2<p−1消失，仿射多项式次数d,d+1给两个必要p整除。每个d都有真正四标签非零tuple，d=2/4的有理函数极点与次数均核。全局用原S-unit的modp注入及虚单位valuation p倍，得到everywhere unram/p-split Kummer商，不把S-unit误作ordinary unit。有限域界已在9bcb304独立完整证明，此处首次补全其原曲线前件。
+
+本次实际同步：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T02:38:51.518750+00:00 完成；已读 origin/main=4f033738258d56a2e38bbcf61a1853948f537ad1，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=a798d344d1e523030f3aa5c261474295ca96a45f，时间 2026-12-10T02:39:07.486224+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=3fa666fdba2ee7024eef871c6a87ce4e0fd8e7b7，时间 2026-12-10T02:39:21.370636+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=d2c593eb1839b82db138be2f3993615c9852a4f7，时间 2026-12-10T02:39:35.287293+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=97468d0006c7e1c7208b3c054f9b878ae8ab523b，时间 2026-12-10T02:39:49.590700+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=0a86a145c532cd201f4afd87842ee7802ccb5c8a，时间 2026-12-10T02:40:02.858647+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=e2ddaf6a49910bda47955896f10e16cda624ebfd，时间 2026-12-10T02:40:16.846801+00:00，两 README 无变。

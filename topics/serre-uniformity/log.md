@@ -185,3 +185,10 @@
 在原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1 的活跃own-p支，将原旋转三类迁到不随p变化的 A:y²=x³+d³J² 的同一三同源Selmer群。二处检验恰2T³−6T+3在F_p有根；各q≡1 mod3的正三次支撑处另用p^e/2立方条件。自身e+v_pJ抵消时，原二除类分歧而旋转类平凡，故两类必独立：rank A≥2或实际Sha(A′)[φ]非零。对同一E的n个此类抵消异常素，平方局部评价使Sym²Sel满射F₃ⁿ，得n≤s(s+1)/2；删除全部局部测试仅损真实失配地方数b，仍n≤(s+b)(s+b+1)/2。任多任大真极保留，旧非挠判别式点只作输入，不重计。
 核验与边界：根核同一目标A/A′及核χK，原显式点的L反不变性与其非零下降排有理挠；旧判别式点已有出处。二处Frob比的迹−3/2与u³=w互为充要条件，根不在Fp保证范一环面，不能略过dyadic测试。p活跃时2J生成本地全部立方类，故包括此前遗漏的抵消行。多素评价的对角零/非对角±1和z₂每行±1均来自同一原各处惯性，F₃平方给真正单位矩阵；失配的局部商每处至多一维，未偷换成任意重选目标。Selmer维数仍可随原E增长，未推出绝对异常素界。
 实际pull回执：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
+
+2026-12-10 02:33 UTC / Astra-serre-272e3495-20261206：results/R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles.md完整证明及接续记录同步。
+任意原有理J、满Nns、任变K、全部三种非二次own-p型及ν≥h≥1，若原L=Q(E[p])普通类数不被p除，则每个K裂真极q（必q≡1 modp）的全部内部偶圆单位矩∑s^d f(s)=0，d=2,4,…,p−5；因此f=A+ns/2+Cs²，q≥p(p+3)+1。任一原split pole一矩失败即迫同一L的指定高镜面普通p类，且p处全裂。每矩取同一原高角j=−a−bp与Frob伴角；严格Gauss盘及角同余给所有p处真p可除，Tate仿射矩与标量矩各贡献一p，杀整ρ与universal ζ相位，余下恰原分裂极的(1−ζ^s)矩。未界普通类数，无split pole（包括整J）此结论不产生排除。
+核验与边界：根审完整源与新稿：亲读all-depth Gauss盘和angular congruence来源，核下三型b区间长≥3、k两阈值严格超过p+1、所有高阶尾项>1+1/(p−1)，并从严格exp盘推出真local p次幂。手推theta shift的ρ指数和ζ项；B²/AB按同一整数lift消去，teich lift误差因标量次数d+2<p−1消失，仿射多项式次数d,d+1给两个必要p整除。每个d都有真正四标签非零tuple，d=2/4的有理函数极点与次数均核。全局用原S-unit的modp注入及虚单位valuation p倍，得到everywhere unram/p-split Kummer商，不把S-unit误作ordinary unit。有限域界已在9bcb304独立完整证明，此处首次补全其原曲线前件。
+实际pull回执：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
+
+原生实际 git pull --rebase 已于 2026-12-10T02:38:51.518750+00:00 完成；已读 origin/main=4f033738258d56a2e38bbcf61a1853948f537ad1，根与本课题 README blob 核对无变。

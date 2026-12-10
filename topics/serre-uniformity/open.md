@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-all_even_moments_at_original_split_poles-98e6db4120af.md](notes/2026-12-08-open-before-all_even_moments_at_original_split_poles-98e6db4120af.md)；未付量词均保留。
+
+**R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles**（已证明）：[完整证明](results/R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles.md)。任意原有理J、满Nns、任变K、全部三种非二次own-p型及ν≥h≥1，若原L=Q(E[p])普通类数不被p除，则每个K裂真极q（必q≡1 modp）的全部内部偶圆单位矩∑s^d f(s)=0，d=2,4,…,p−5；因此f=A+ns/2+Cs²，q≥p(p+3)+1。任一原split pole一矩失败即迫同一L的指定高镜面普通p类，且p处全裂。每矩取同一原高角j=−a−bp与Frob伴角；严格Gauss盘及角同余给所有p处真p可除，Tate仿射矩与标量矩各贡献一p，杀整ρ与universal ζ相位，余下恰原分裂极的(1−ζ^s)矩。未界普通类数，无split pole（包括整J）此结论不产生排除。
+
 **R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation**（已证明）：[完整证明](results/R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation.md)。在原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1 的活跃own-p支，将原旋转三类迁到不随p变化的 A:y²=x³+d³J² 的同一三同源Selmer群。二处检验恰2T³−6T+3在F_p有根；各q≡1 mod3的正三次支撑处另用p^e/2立方条件。自身e+v_pJ抵消时，原二除类分歧而旋转类平凡，故两类必独立：rank A≥2或实际Sha(A′)[φ]非零。对同一E的n个此类抵消异常素，平方局部评价使Sym²Sel满射F₃ⁿ，得n≤s(s+1)/2；删除全部局部测试仅损真实失配地方数b，仍n≤(s+b)(s+b+1)/2。任多任大真极保留，旧非挠判别式点只作输入，不重计。
 
 **R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target**（已证明）：[完整证明](results/R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target.md)。原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1、H₂/K非平凡。对原固定 D=p^eJ，若每个q≠p、q≡1 mod3的正三次惯性素处p^e/2为立方，且自身p非活跃或e+v_pJ不抵消，则原旋转三商与原二除三商同时进入同一有理二扭三同源Selmer群。显式γ=(1−√(1−J/1728))/(1+√(1−J/1728))是第二原类；所有真极及2处为零，3处未歧线逐项验证。两实际S₃域不同便线性独立；p不活跃时自动不同，故维数≥2。其余同域分支已有p<8,000,000，因而充分大p时算得该同一群或其完整3-Selmer维数≤1即排原例。允许任多正支撑与真分母，不把Selmer类写成未证明的MW点。
@@ -21,18 +25,6 @@
 **R2119-the-original-two-division-cubic-character-and-the-full-ring-class-retraction-at-one-inertia-prime**（已证明）：[完整证明](results/R2119-the-original-two-division-cubic-character-and-the-full-ring-class-retraction-at-one-inertia-prime.md)。对原 K=Q√(J−1728)、v₂J=v₃J=0、p≡2 mod3 和任一已达 P=p^h，若正 J 赋值不被3整除的 q≥5 至多一个，则用原 E[2]|G_K 的同一个 τ 及唯一共同 e∈{0,±1}，使 λ_h²τ^e 的原主理想值恰 α²，完整普通环类序列导子 P 分裂。该 q 可等于 p；允许全部真实分母。原2处 τ 在整个分解群平凡，故 P|T_{r₂}(−1,2)±Trα₂≠0，得到 P<4·2^{r₂/2}；在指定原3相位下亦有 P<4·3^{r₃/2}。特别覆盖任意 −q^a t³ 且与6互素的负整 J 在 p≡5 mod12 的实际表示。任多支撑时两完整字符的 p 外导子互素、乘积为原三次支撑，保留旧分割方法的准确归属。r₂可无界，未给绝对覆盖。
 
 **R2119-the-quartic-class-or-shallow-pole-alternative-at-the-actual-depth**（已证明）：[完整证明](results/R2119-the-quartic-class-or-shallow-pole-alternative-at-the-actual-depth.md)。原任有理J、四型own-p且ν=h：若每个真实浅极（v_p m_q=h）都在实际K惰且q≡−1 mod p^{h+1}，则无Bernoulli前件必p|h(L(i))，i∈L时p|h(L)。regular高斯Bernoulli支更给原Cl(L)/p的V_{p+3}或V_{−2}普通p全裂商，h=1指定前者；缺该类就必有真实split浅极或v_p(q+1)=h的浅惰极。任多任大深极完全保留。高包Tate valuation多一整p且惰极μ_p相位恒零；两规范root在共振浅极同属valuation线，互易与非零own-p配对给真实ordinary、非仅ray类。
-
-**R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative**（已证明）：[完整证明](results/R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative.md)。原整J、满Nns、四型own-p、任ν≥h≥1：若B_{1,ε₄ω⁻²}为p单位，原Cl(L)/p有V_{p+3}或V_{−2}普通p全裂商，ν=h=1时指定V_{p+3}。若该Bernoulli被p整除，Q(i,μp)的ε₄ω²普通分量真非零。故所有p及全深度无条件p|h(L(i))；i∈L时（特别K=Q(i)）p|h(L)。四角实际cross-ratio的不同全局可除次数与Hilbert端点5/3迫类群，非单纯镜像等秩；变化类群仍未界。
-
-**R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime**（已证明）：[完整证明](results/R2119-a-cubic-invariant-and-curves-with-one-varying-additive-prime.md)。原J=t³的B=t²+12t+144若在ℓ≥5均有偶赋值，则任何原异常p>37只可能p≡3 mod4、K₂=Q₂(i)、二处Q8；好二次扭或v₂t∉{1,2,3}立即全排。整J及好二次扭的对应立方支实际只有CM，不虚记非CM族。只允许一个加性素q≥5、其余任多乘性素时，q≡1 mod4或非III/III*型即全排；q≡11 mod12且各真极阶3整除时也全排。q≡7 mod12缺陷4分支仍保留。
-
-**R2119-one-absolute-coefficient-layer-bound-with-moving-original-numerators-and-denominators**（已证明）：[完整证明](results/R2119-one-absolute-coefficient-layer-bound-with-moving-original-numerators-and-denominators.md)。原J=A/D在0与1728之间且单位于2、3，d=sf(1728D−A)≡23 mod24；逐一原K候选m仅需1728B_m−1=mz_m²且supp B_m⊂supp D的真实极点标记，便使全部实际p^h|同一固定H(1)、p^h≤1727^8。A为立方时精化为h=1及固定七素数，原J=1于这些素数即可全部排除。给分子分母及原域素支同时无界的显式族，并用固定H(1)素支的一次正own-p接触构造不要求A为幂的新族；没有证明所有原域都有标记。
-
-**R2119-a-high-hurwitz-coefficient-forcing-a-nonzero-ordinary-class-at-the-isolated-upper-cubic-orientation**（已证明）：[完整证明](results/R2119-a-high-hurwitz-coefficient-forcing-a-nonzero-ordinary-class-at-the-isolated-upper-cubic-orientation.md)。若明确高Hurwitz系数S_(p−2)(p−1)在原p为单位，则整J、θ=2/3、ν=h=1的同一第二角色/镜像普通类群不能同时为零：r₂+r₂′≥1，得到真实ordinary/p全裂Kummer平面。完整原交比两线性高角与两二阶低角的Hilbert互易给非零配对，而不再只得等秩。同一高系数条件还使两三次方向θ=1/3或2/3、全部ν的第二普通单位下界取等，ν=a₂,F。高系数全p非消失仍未证明。
-
-**R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound**（已证明）：[完整证明](results/R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound.md)。所有原J=1/D一律排p>37、p≡1 mod4；对(3)的每个实际K候选m，若真分母支撑中存在B满足1728B−1=mz²，即排全部p>37。明确给任多任大分歧素的唯一K族，也给两个实际候选须分别用B₀、D排除的无限族。核心六个精确范数只余7素，同一j=1好模型在七素迹全非零；原J≡1在K可能为proper子支撑时仍由全分母二次角色证明。更一般固定正平方A、(A,6)=1、0<J<1728且实际K匹配，所有p^h整除显式非零H(A)且p^h≤max(A,|1728−A|)^8；六次幂指数降4，分母及K均可变化。
-
-**R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value**（已证明）：[完整证明](results/R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value.md)。原整J非二次自身p，令d=d_V(L)≥1，原普通镜像单位的真实p^d根式在K=L(μ_{p^{d+1}})给指定普通p全裂类群商φ_d:C→(Z/p^d)²。若φ_d(C[p])非零，便存在原项目域F的真实普通p理想类a、a^p=(x)，其实际类型读数τ(x)非零，强ν≥h+1；即使两镜像普通类群等秩也能用。ν=h反而迫同一φ_d兼容提升到(Z/p^{d+1})²；K的实际W块指数≤p^d即足以触发非零读数。
 
 ## 已核对但不计新增覆盖的结构结果
 
