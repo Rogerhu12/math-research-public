@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-sync657-uniform-search-at-recorded-and-live-dot-products",
+  "script": "read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.json",
+    "--plan-sha256",
+    "e798d261ab122cab0021061294884109f5eb11f0e4475c3bb8880be2a1219354",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

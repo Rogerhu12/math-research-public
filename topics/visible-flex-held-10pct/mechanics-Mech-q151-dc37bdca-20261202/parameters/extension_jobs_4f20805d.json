@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 679,
+  "batch": 680,
   "jobs": [
     {
-      "name": "read-H020-K12-original-natural-metric-from-the-preserved-F15-geometry",
-      "script": "recover_H020_K12_natural_metric_and_allowed_basis_from_archived_F15_geometry_4f20805d.py",
+      "name": "read-H080-sync657-uniform-search-at-recorded-and-live-dot-products",
+      "script": "read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/recover_H020_K12_natural_metric_and_allowed_basis_from_archived_F15_geometry_4f20805d.json",
+        "{task}/parameters/read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.json",
         "--plan-sha256",
-        "28a083a14abe90234853d8d1d933bf1641af169faa6fc0b834dc5ad24182a224",
+        "e798d261ab122cab0021061294884109f5eb11f0e4475c3bb8880be2a1219354",
         "--grid-dir",
         "{grid}",
         "--out",
