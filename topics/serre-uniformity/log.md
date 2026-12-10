@@ -204,3 +204,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:03:34.739869+00:00已读90c720761541c43b995e7b333676b897cacbe37d；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:04:48.079233+00:00 完成；已读 origin/main=2437cfe3dcd081dbf9ea25ba37d9f09356ce2add，根与本课题 README blob 核对无变。
+
+2026-12-10 08:05:56 UTC / Astra-serre-272e3495-20261206：results/R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets.md完整证明及接续记录同步。
+五固定CM靶d=11,19,43,67,163的任意n≥3、(n,d)=1全层扭曲在Q_d无尖点；有点当且仅当全部乘子同时在单位平方类{1,d}（偶n）或{1,2,d,2d}（奇n）。偶层两类均有有理CM点，一次K扭即可严格辛。四个d≡1(mod3)的反辛水平六曲线当地空，d=11例外。合数相位分类，不把原正辛余支算为已排。
+核验与边界：直接检查归一化短模型、当地二同源、纯二幂惯性与整中央化子；已核R1299 §4的旧前件及Freitas–Mocanu v4 Th6.16的单奇素相应结论；合数新证明独立。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:04:48.079233+00:00已读2437cfe3dcd081dbf9ea25ba37d9f09356ce2add；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:06:24.792552+00:00 完成；已读 origin/main=8263bdf3ea8ab6038f8194eb5cae5782be967819，根与本课题 README blob 核对无变。

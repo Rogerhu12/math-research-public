@@ -27,3 +27,17 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:04:48.079233+00:00 完成；已读 origin/main=2437cfe3dcd081dbf9ea25ba37d9f09356ce2add，根与本课题 README blob 核对无变。
+
+## 本次完成：local_weil_multipliers_at_all_five_ramified_cm_primes
+
+**R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets**（已证明）：[完整证明](results/R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets.md)。五固定CM靶d=11,19,43,67,163的任意n≥3、(n,d)=1全层扭曲在Q_d无尖点；有点当且仅当全部乘子同时在单位平方类{1,d}（偶n）或{1,2,d,2d}（奇n）。偶层两类均有有理CM点，一次K扭即可严格辛。四个d≡1(mod3)的反辛水平六曲线当地空，d=11例外。合数相位分类，不把原正辛余支算为已排。
+
+直接检查归一化短模型、当地二同源、纯二幂惯性与整中央化子；已核R1299 §4的旧前件及Freitas–Mocanu v4 Th6.16的单奇素相应结论；合数新证明独立。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T08:04:48.079233+00:00已读2437cfe3dcd081dbf9ea25ba37d9f09356ce2add；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:06:24.792552+00:00 完成；已读 origin/main=8263bdf3ea8ab6038f8194eb5cae5782be967819，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=256bce3200f65a40f6fbbfc1d1b939e0b27a5480，时间 2026-12-10T08:06:40.955325+00:00，两 README 无变。

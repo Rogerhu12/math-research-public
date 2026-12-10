@@ -38,6 +38,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets**（已证明）：[完整证明](results/R2119-the-exact-local-weil-multipliers-at-the-ramified-prime-of-the-five-fixed-cm-targets.md)。五固定CM靶d=11,19,43,67,163的任意n≥3、(n,d)=1全层扭曲在Q_d无尖点；有点当且仅当全部乘子同时在单位平方类{1,d}（偶n）或{1,2,d,2d}（奇n）。偶层两类均有有理CM点，一次K扭即可严格辛。四个d≡1(mod3)的反辛水平六曲线当地空，d=11例外。合数相位分类，不把原正辛余支算为已排。
+
 **R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields**（已证明）：[完整证明](results/R2119-actual-twelfth-power-characters-and-the-small-list-of-moving-rotation-fields.md)。仅记结构，不增计已由全j反足模型覆盖的计数。原J=A/B满足B=b^p、Dodd|A−1728B及D≤8·1729X；实际十二次幂角色定向后主理想值固定，可能μ组成Cl(K)→μ_(p+1)的一部分，至多|Cl(K)[p+1]|。普通大筛高矩给仅由二次角色定义的polylog薄字段名单；名单外不同K的原点在共同trace-zero模q集合做混合碰撞，不付字段总数。每(K,p)另有实际分歧短区间及μ两独立界，合成的X^(1/4+ε)总计弱于已发布X^ε，明确不重算新覆盖；逐点仍可落任一分支。
 
 **R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets**（已证明）：[完整证明](results/R2119-a-gaussian-quartic-orbit-over-one-original-two-line-and-fixed-modular-elliptic-targets.md)。每个原非CM异常p>37（含整j、孤立p）：在原二线三次域L上，用Q-有理eta形式g_p给真四次根 a_U，不扩张LQ(U)，构造同一Gaussian G_H上的全部p同源邻点。满八级共同标记、源差分与Hasse一阶项给v=1/(p+1)的忠实旋转初项，固定好模型形式挠值排挠；其C_L循环span含Q(ζ_d)，d=n除且仅除原S₃二分闭包⊂D时d=n/3，真实反射域rank≥φ(d)/2。并行固定Q椭圆目标X₀(11)（非CM）与X₀(32)，d_m≥n/12或n/48，亦强制primitive rank。新目标结构，无绝对p或全部域秩上界，按结构登记，不重计成新增原点排除。
