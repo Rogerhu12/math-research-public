@@ -273,3 +273,5 @@
 - R940 已证明：[层价端点式](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)：同一正核保六行支撑价，交点出生处可导并可回到非平滑实价。
 
 - [同一冻结张量的第九个真实物理场](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)取3/64，独网上侧峰 .33064633→.32938294；调和面积模(1,−1)差 .12569177→.12419509，两个七字符谱差也降。结点315与初相的真实能量比>1.10771966，任同伦配准仍要求误差>.05110720。初径<2.592533144，双材幅>.30573416/.57503318D₀，去标幅>.18623062，有限几何峰 .99877382。
+
+- [整块移入真实初始材料盘](results/R940-a-rigid-initial-disk-can-be-set-inside-a-moving-torus-with-the-true-registered-metric-and-only-two-geometric-jets.md)。在峰点切平面逆解同一初面，整盘的材料位置、第一及第二基本形式精确复位。接环的两喷只需原法向导数，完整新材图、焦点与远足须在该物重新验证。[同一真实环面的点伸缩](results/R940-compact-positive-world-maps-impose-the-complete-induced-metric-and-both-focal-signs-at-moving-torus-points.md)用紧支正Jac环境映射精确给定若干材料点的三Gram与双侧主率。
