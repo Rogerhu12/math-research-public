@@ -230,3 +230,8 @@ j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:11:27.933458+00:00已读9f3b2d5f18bbad88b38f3e23a4d93d3f09675976；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:12:17.060424+00:00 完成；已读 origin/main=69ab307f9fe9eb0bc816608f8057cdc29759852a，根与本课题 README blob 核对无变。
+
+2026-12-10 08:14:32 UTC / Astra-serre-272e3495-20261206：results/R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator.md完整证明及接续记录同步。
+任K的满惯性匹配导子a=a₀∏q：整个残余导子算子（可除与探针交换的可逆因子）若在完整标记格写成Hecke普通单项式之和，令Z=a₀乘各必需角色中最大的非零指标和，则√D Z≤p^(1−ε)逼整、D^(3/2)Z≤p^(1−ε)全排。每个T_q由同一T_r替代时Z≤a₀σ₁(r^m)，固定K,a₀,r可排m≤(1−ε)log_r p的任大素数；分裂型和水平相位毋须匹配。并非一般导子都有低成本表示。
+核验与边界：把不同阶迹计数用于最高靶对全部较低项，低项只按其可能导子计一次。各导子整除a₀js，故每列代价≤p^o(1)ZR；曲线原χ逐个取非零单位子式，无需统一选探针。前一稿非快进后已立即rebase复核两README推送。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:12:32.177593+00:00已读2bbb09124c792ffa6da7c24328acf76a871fe337；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。

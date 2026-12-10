@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-10-open-before-whole_conductor_operator_and_sparse_substitution_cost-2d18f6695abb.md](notes/2026-12-10-open-before-whole_conductor_operator_and_sparse_substitution_cost-2d18f6695abb.md)；未付量词均保留。
+
+**R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator**（已证明）：[完整证明](results/R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator.md)。任K的满惯性匹配导子a=a₀∏q：整个残余导子算子（可除与探针交换的可逆因子）若在完整标记格写成Hecke普通单项式之和，令Z=a₀乘各必需角色中最大的非零指标和，则√D Z≤p^(1−ε)逼整、D^(3/2)Z≤p^(1−ε)全排。每个T_q由同一T_r替代时Z≤a₀σ₁(r^m)，固定K,a₀,r可排m≤(1−ε)log_r p的任大素数；分裂型和水平相位毋须匹配。并非一般导子都有低成本表示。
+
 **R2119-clean-residual-hecke-columns-at-larger-initial-conductors-and-arbitrary-final-conductors**（已证明）：[完整证明](results/R2119-clean-residual-hecke-columns-at-larger-initial-conductors-and-arbitrary-final-conductors.md)。满惯性有限乘积排除的初始导子c（反侧锚时含b）范围扩到√D c≤p^(1−ε)逼整，D^(3/2)c≤p^(1−ε)排所有原J。固定K时c可近线性增长，固定p仍可任加指定类中任意有限多个素数；原混合分裂/惰性、反侧锚、纯t角、野二反射和多层共类的前件各自保留。移动D用Siegel；未排任意新增类。
 
 **R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime**（已证明）：[完整证明](results/R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime.md)。j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层积P<2√q；q可不在接触支撑，含分歧三循环，不假设W在三处非立方。q≡1(mod12)直接消未知号，13处给全p排除；两个7(mod12)给联立行。N非平方时第一类合格测试素密度1/12，但其最小素随两类变化，未付绝对界。
@@ -21,26 +25,6 @@
 **R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels**（已证明）：[完整证明](results/R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels.md)。匹配导子有限乘积定理可取任意单位群和任一d|D、d≠t（含2）。p≡−1(mod12)时还可不用d：若反侧导子b有q₀|b、q₀≠t且Da₀b≤p^(1/2−ε)，从q₀最后单位群指定一个正密度分裂类，排除a=a₀乘该类任意多个不同素的全部原曲线。显式互素条件下，任意有限个不同层可共用一类、独立选各自有限子集，层数及新增因子数均无预设上限；不推出无限列表共用或一般导子排除。
 
 **R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels**（已证明）：[完整证明](results/R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels.md)。实际商域M=Q(ζ₃)的满惯性层p必有p外可见三次单位贡献。可见集W有一/二元时，其中实际M系数素的惯性指标分别为三/一。|W|=3时两枚满惯性系数必对应不同实际扭；以U₀计q≥5、q≡±1(mod9)的正非三倍接触，κ=(4/3)e^(2/3)（θ=1则加倍），得p₁p₂U₀≫min(m₁,m₂)^(κ−ε)，三枚满层m₁≥m₂≥m₃则p₁p₂p₃U₀≫(m₂m₃²)^((κ−ε)/2)。可再删小分裂素；不限制原分母，不覆盖一般孤立大层。
-
-**R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level**（已证明）：[完整证明](results/R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level.md)。每个充分大、满Cartan的三/六次或四次惯性原层p，K单位±1且有奇d|D、d≠t，Da₀≤p^(1/2−ε)时，指定一正密度split类，排除匹配导子a=a₀乘该类任意有限个不同新素的全部原有理点。固定p素因子个数亦无界；四次可同一证明任意混入指定inert类。p≡−1(mod60)的split类可独立于a₀。以真实标记格单位子式、共同残余块、同尖反演、整算子和双反射消挠完成，未删除p-only候选点；任意其他导子仍未全排。
-
-此前完整页面保存在[2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md](notes/2026-12-08-open-before-positive_shifted_contact_at_every_original_quartic_own_prime-7e59c0307fcf.md)；未付量词均保留。
-
-**R2119-positive-shifted-contact-at-every-original-quartic-own-prime**（已证明）：[完整证明](results/R2119-positive-shifted-contact-at-every-original-quartic-own-prime.md)。任一原异常p>37若v_p(j−1728)为奇数，则V_ext/√Disc(K)>p^(1−ε)，V_ext只含q≥5、q≠p的正奇1728接触。真实匹配四次导子满足Disc(K)c≈V_ext；非整支用单匹配界，非高斯整支用旧二分点判别式界。新高斯整支在原复尖选同一物理角色，以带权下降Gram的多Hecke系统、整有理分量压缩、两枚反射Frobenius及原高度下界完成排除。任意极、三次支与所有K均容许；V_ext仍可能增大。
-
-**R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields**（已证明）：[完整证明](results/R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields.md)。固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
-
-**R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime**（已证明）：[完整证明](results/R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime.md)。任一原异常p>37若3∤v_p(j)，不论满/三次小Cartan惯性、二三处型、外四次惯性及有理分母，都有√Disc(K)·A₊^(p)>p^(1−ε)；A₊^(p)只含q≥5、q≠p的正非三倍j赋值素。实际匹配三次导子介于A₊与18A₊之间。小惯性p≡11(mod12)以全部杀二角色和真实CM/Steinberg商付同一μ12恒等式，去掉旧bc门槛的b；整支接R2086/R2092。D和正分子积仍可任大。
-
-**R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions**（已证明）：[完整证明](results/R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions.md)。固定原二分点三次域F，以真实全深十二次主理想式和三循环Frobenius奇迹，得到可计算整数B(F)，整除所有原曲线各异异常素数达到层p^a之积；任意有理j、原分母及实高度均容许。仅留下K=Q(√−3)的纯三次正规闭包，以及K=Q(√−m)、m=11,19,43,67,163且T=H₂(K)的五个特定域。非主类及其余类数一情形逐一有明确非零整数见证；不声称这两类剩余域已排除。
-
-**R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes**（已证明）：[完整证明](results/R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes.md)。原曲线非整有理j、满Cartan三次/四次/六次own惯性时，仅以匹配阶的真实外导子c即得显式Pi界及p≪ε(Disc(K)c²)^(1/2+ε)，另一阶外导子完全任大。p≡11(mod12)选择同一μ12限制的全部实际行；十二项关系的定量Weyl独立性给绝对门槛P*=(2000·145^5·259^3+1)^4。常数移动K时可无效，仍非全曲线绝对界。
-
-**R2119-the-genus-three-fermat-twist-carrying-every-original-line-over-its-own-field**（已证明）：[完整证明](results/R2119-the-genus-three-fermat-twist-carrying-every-original-line-over-its-own-field.md)。每个原异常p>37（任整/非整j）在Q上构造光滑genus3扭Fermat曲线 Tr_T/Q(d^ε z⁴)=0，d=disc(f)/f′(e)。有真实P_U∈F(Q(U))且Q(P_U)=Q(U)，不添二分根域；显式对称j-map恢复每个目标。全八级共同盘保留完整n=p+1忠实一阶项，Jacobian三sign商范数和=[2]，故原Jac(D)含全部Q(ζ_n)及反射半rank，不损失先前选二线可能的3倍角。固定整个(T,[d] mod Q×T×⁴)时，由原有理点及Faltings给所有原J有限、所有异常p有界（非有效）。变量T和第四次类仍未统一；此为新原点目标与准确固定数据消费者，不宣称绝对界。
-
-**R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes**（已证明）：[完整证明](results/R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes.md)。原满normalizer、满Cartan惯性、own-p缺陷3/6：全部p>37，完整实际三次角色族只要逐一满足Pi准确稳定/误差门或另有真秩零商，则原j必整数。p≡5(mod12)只需匹配c₃；p≡11(mod12)至多c₃和c₂c₃。两个固定六项旋转的Newton斜率互不相交，30列右乘adjugate造非零Laurent C、次数宽≤56；真q处torus特征行须support≤56却≥ceil(2p/3)，故p>83矛盾。53/71由已付9|n维数论证，41/47/59/83由单次公库Actions全圆整数norm-gcd证书排全部q>p+1；无选频率或换剩余嵌入。覆盖浅三次3∥n并合并此前9|n整性，不把两者重计为不同原点覆盖。仍未排整j或全部导子范围。
-
-此前完整页面保存在[2026-12-08-open-before-full_cubic_character_family_integrality_when_n_is_divisible_by_nine-376357dd560f.md](notes/2026-12-08-open-before-full_cubic_character_family_integrality_when_n_is_divisible_by_nine-376357dd560f.md)；未付量词均保留。
 
 ## 已核对但不计新增覆盖的结构结果
 

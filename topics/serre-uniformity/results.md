@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator**（已证明）：[完整证明](results/R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator.md)。任K的满惯性匹配导子a=a₀∏q：整个残余导子算子（可除与探针交换的可逆因子）若在完整标记格写成Hecke普通单项式之和，令Z=a₀乘各必需角色中最大的非零指标和，则√D Z≤p^(1−ε)逼整、D^(3/2)Z≤p^(1−ε)全排。每个T_q由同一T_r替代时Z≤a₀σ₁(r^m)，固定K,a₀,r可排m≤(1−ε)log_r p的任大素数；分裂型和水平相位毋须匹配。并非一般导子都有低成本表示。
+
 - **R2119-clean-residual-hecke-columns-at-larger-initial-conductors-and-arbitrary-final-conductors**（已证明）：[完整证明](results/R2119-clean-residual-hecke-columns-at-larger-initial-conductors-and-arbitrary-final-conductors.md)。满惯性有限乘积排除的初始导子c（反侧锚时含b）范围扩到√D c≤p^(1−ε)逼整，D^(3/2)c≤p^(1−ε)排所有原J。固定K时c可近线性增长，固定p仍可任加指定类中任意有限多个素数；原混合分裂/惰性、反侧锚、纯t角、野二反射和多层共类的前件各自保留。移动D用Siegel；未排任意新增类。
 
 - **R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime**（已证明）：[完整证明](results/R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime.md)。j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层积P<2√q；q可不在接触支撑，含分歧三循环，不假设W在三处非立方。q≡1(mod12)直接消未知号，13处给全p排除；两个7(mod12)给联立行。N非平方时第一类合格测试素密度1/12，但其最小素随两类变化，未付绝对界。

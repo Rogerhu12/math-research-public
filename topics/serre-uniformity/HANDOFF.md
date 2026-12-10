@@ -29,3 +29,15 @@
 原生实际 git pull --rebase 已于 2026-12-10T08:12:17.060424+00:00 完成；已读 origin/main=69ab307f9fe9eb0bc816608f8057cdc29759852a，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=2bbb09124c792ffa6da7c24328acf76a871fe337，时间 2026-12-10T08:12:32.177593+00:00，两 README 无变。
+
+## 本次完成：whole_conductor_operator_and_sparse_substitution_cost
+
+**R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator**（已证明）：[完整证明](results/R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator.md)。任K的满惯性匹配导子a=a₀∏q：整个残余导子算子（可除与探针交换的可逆因子）若在完整标记格写成Hecke普通单项式之和，令Z=a₀乘各必需角色中最大的非零指标和，则√D Z≤p^(1−ε)逼整、D^(3/2)Z≤p^(1−ε)全排。每个T_q由同一T_r替代时Z≤a₀σ₁(r^m)，固定K,a₀,r可排m≤(1−ε)log_r p的任大素数；分裂型和水平相位毋须匹配。并非一般导子都有低成本表示。
+
+把不同阶迹计数用于最高靶对全部较低项，低项只按其可能导子计一次。各导子整除a₀js，故每列代价≤p^o(1)ZR；曲线原χ逐个取非零单位子式，无需统一选探针。前一稿非快进后已立即rebase复核两README推送。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T08:12:32.177593+00:00已读2bbb09124c792ffa6da7c24328acf76a871fe337；run48414366706/job148998231128私库actual git pull --rebase：2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+08:14–08:16 UTC 原生提交推送途中终端失联，未取得该次额外pull的完成回执，远端索引无本次改动，按根规则8从无变两README的2f89792e841cb4477fc25b0dc8ba6672393dc282续推已保存全文。
