@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-every-fixed-rotation-subgroup-character-at-one-cusp-heading-in-every-principal-series**（已证明）：[完整证明](results/R2119-every-fixed-rotation-subgroup-character-at-one-cusp-heading-in-every-principal-series.md)。对每个固定 h 和充分大的 p，在真极点，任意指定主系列或 Steinberg 型对 T[h] 每个指定角色均有支撑，诱导角色的阶完全不限。界原则上有效。T[6] 的平凡角色可同时消去外部二、三旋转惯性。
+
+获得的是指定子群限制，尚未迫使满阶，也未消去 K 自身的判别式。
+
 **R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p**（已证明）：[完整证明](results/R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p.md)。p≡3 mod 4 且 K 在某 q≥5 歧。三配对点强制精确 9p 层、模二半单平凡的 Steinberg 系统。非立方 J 时实际三次诱导中心零的正号等价于 J 在 Q₃ 为立方。立方 J 时有正有理秩，正号等价于 3|D_K。
 
 积分及有极点的原 J 均允许。该分支未排除正号高阶消失。

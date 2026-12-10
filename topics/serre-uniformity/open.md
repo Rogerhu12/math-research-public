@@ -4,6 +4,8 @@
 
 ## 已付的新消费者
 
+**R2119-every-fixed-rotation-subgroup-character-at-one-cusp-heading-in-every-principal-series**（已证明）：[完整证明](results/R2119-every-fixed-rotation-subgroup-character-at-one-cusp-heading-in-every-principal-series.md)。对每个固定 h 和充分大的 p，在真极点，任意指定主系列或 Steinberg 型对 T[h] 每个指定角色均有支撑，诱导角色的阶完全不限。界原则上有效。T[6] 的平凡角色可同时消去外部二、三旋转惯性。
+
 **R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p**（已证明）：[完整证明](results/R2119-a-gaussian-contact-forces-a-steinberg-system-of-exact-level-9p.md)。p≡3 mod 4 且 K 在某 q≥5 歧。三配对点强制精确 9p 层、模二半单平凡的 Steinberg 系统。非立方 J 时实际三次诱导中心零的正号等价于 J 在 Q₃ 为立方。立方 J 时有正有理秩，正号等价于 3|D_K。
 
 **R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p**（已证明）：[完整证明](results/R2119-a-binary-cusp-or-gaussian-specialization-forces-a-steinberg-system-of-level-4p.md)。p≡1 mod 4，真极点或实际 K 在某 q≥5 分歧。二标符号点强制精确 4p 层 Steinberg 系统，模二半单平凡，δκ_p 扭有正有理秩。p≡5 mod 8 时 a_p=−1 且确定四元数特征函数每个超奇异类皆为二进单位。
