@@ -573,3 +573,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [十交点实层](notes/2026-12-10-a-ten-crossing-actual-level-has-zero-aggregate-loss-and-strictly-positive-best-pair-loss-in-the-remade-terminal-shoulder.md)
 
 - A [一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 上帽正曲率时极点(0,−1)须正覆盖，双镜至少两重，单号象限须满足指定轴序。
+
+- A [无镜双覆盖](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 极心须有两个距离极小点和两个极大点以同一法向满足相反号。
