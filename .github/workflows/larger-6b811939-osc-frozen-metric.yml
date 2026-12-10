@@ -1,4 +1,4 @@
-name: Enclose the transported rear ruling displacement and its initial material path
+name: Fit a freely turning second ruled strip to true closed nonrigid material meridians
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,7 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_directed_opposite_strip_and_one_initial_path.py, args: '1', word: exactAffineRadiusDomain}
+          - {driver: quarter_screw_independent_opposite_rulings_and_free_faces.py, args: '0', word: independentlyTurningRearStrip0}
+          - {driver: quarter_screw_independent_opposite_rulings_and_free_faces.py, args: '1', word: independentlyTurningRearStrip1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -54,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('b30ad69172c25b523b8e3df433725a244aa7012c',5481)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('4bf58aa233708d818dc8e1cd668a9e1cb21ce450',11239)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
