@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-original_two_division_full_ring_retraction-8e4a3af17e86.md](notes/2026-12-08-open-before-original_two_division_full_ring_retraction-8e4a3af17e86.md)；未付量词均保留。
+
+**R2119-the-original-two-division-cubic-character-and-the-full-ring-class-retraction-at-one-inertia-prime**（已证明）：[完整证明](results/R2119-the-original-two-division-cubic-character-and-the-full-ring-class-retraction-at-one-inertia-prime.md)。对原 K=Q√(J−1728)、v₂J=v₃J=0、p≡2 mod3 和任一已达 P=p^h，若正 J 赋值不被3整除的 q≥5 至多一个，则用原 E[2]|G_K 的同一个 τ 及唯一共同 e∈{0,±1}，使 λ_h²τ^e 的原主理想值恰 α²，完整普通环类序列导子 P 分裂。该 q 可等于 p；允许全部真实分母。原2处 τ 在整个分解群平凡，故 P|T_{r₂}(−1,2)±Trα₂≠0，得到 P<4·2^{r₂/2}；在指定原3相位下亦有 P<4·3^{r₃/2}。特别覆盖任意 −q^a t³ 且与6互素的负整 J 在 p≡5 mod12 的实际表示。任多支撑时两完整字符的 p 外导子互素、乘积为原三次支撑，保留旧分割方法的准确归属。r₂可无界，未给绝对覆盖。
+
 **R2119-the-quartic-class-or-shallow-pole-alternative-at-the-actual-depth**（已证明）：[完整证明](results/R2119-the-quartic-class-or-shallow-pole-alternative-at-the-actual-depth.md)。原任有理J、四型own-p且ν=h：若每个真实浅极（v_p m_q=h）都在实际K惰且q≡−1 mod p^{h+1}，则无Bernoulli前件必p|h(L(i))，i∈L时p|h(L)。regular高斯Bernoulli支更给原Cl(L)/p的V_{p+3}或V_{−2}普通p全裂商，h=1指定前者；缺该类就必有真实split浅极或v_p(q+1)=h的浅惰极。任多任大深极完全保留。高包Tate valuation多一整p且惰极μ_p相位恒零；两规范root在共振浅极同属valuation线，互易与非零own-p配对给真实ordinary、非仅ray类。
 
 **R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative**（已证明）：[完整证明](results/R2119-ordinary-classes-at-every-quartic-depth-and-the-gaussian-bernoulli-alternative.md)。原整J、满Nns、四型own-p、任ν≥h≥1：若B_{1,ε₄ω⁻²}为p单位，原Cl(L)/p有V_{p+3}或V_{−2}普通p全裂商，ν=h=1时指定V_{p+3}。若该Bernoulli被p整除，Q(i,μp)的ε₄ω²普通分量真非零。故所有p及全深度无条件p|h(L(i))；i∈L时（特别K=Q(i)）p|h(L)。四角实际cross-ratio的不同全局可除次数与Hilbert端点5/3迫类群，非单纯镜像等秩；变化类群仍未界。
@@ -21,24 +25,6 @@
 **R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound**（已证明）：[完整证明](results/R2119-all-coefficient-classes-on-the-original-reciprocal-integers-and-a-fixed-numerator-bound.md)。所有原J=1/D一律排p>37、p≡1 mod4；对(3)的每个实际K候选m，若真分母支撑中存在B满足1728B−1=mz²，即排全部p>37。明确给任多任大分歧素的唯一K族，也给两个实际候选须分别用B₀、D排除的无限族。核心六个精确范数只余7素，同一j=1好模型在七素迹全非零；原J≡1在K可能为proper子支撑时仍由全分母二次角色证明。更一般固定正平方A、(A,6)=1、0<J<1728且实际K匹配，所有p^h整除显式非零H(A)且p^h≤max(A,|1728−A|)^8；六次幂指数降4，分母及K均可变化。
 
 **R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value**（已证明）：[完整证明](results/R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value.md)。原整J非二次自身p，令d=d_V(L)≥1，原普通镜像单位的真实p^d根式在K=L(μ_{p^{d+1}})给指定普通p全裂类群商φ_d:C→(Z/p^d)²。若φ_d(C[p])非零，便存在原项目域F的真实普通p理想类a、a^p=(x)，其实际类型读数τ(x)非零，强ν≥h+1；即使两镜像普通类群等秩也能用。ν=h反而迫同一φ_d兼容提升到(Z/p^{d+1})²；K的实际W块指数≤p^d即足以触发非零读数。
-
-此前完整页面保存在[2026-12-08-open-before-first_exit_kummer_at_all_true_poles-121092928ce6.md](notes/2026-12-08-open-before-first_exit_kummer_at_all_true_poles-121092928ce6.md)；未付量词均保留。
-
-**R2119-the-kummer-extension-at-the-first-global-exit-and-its-exact-tame-inertia-at-every-original-pole**（已证明）：[完整证明](results/R2119-the-kummer-extension-at-the-first-global-exit-and-its-exact-tame-inertia-at-every-original-pole.md)。任意有理J、满Nns与非二次自身p型，原Siegel平面在实际S-unit格的饱和为S=p^αT，α≤min(ν,min_q v_p(m_q))−1且α=0恰h=1。原p^b根式真扩张在全部p位全裂，各真实极q的惯性阶精确p^{max(0,b−v_p(m_q)+1+α)}，该扩张内最大普通商恰(Z/p^c)²、c=min(b,min_q(v_p(m_q)−1−α))。若原Cl(F)[p]的W部为零，则任h皆α=h−1且h=min(ν,min_qv_p(m_q))，几何格指数不再未知。
-
-**R2119-original-square-shifts-at-every-coefficient-prime-congruent-to-one-modulo-four**（已证明）：[完整证明](results/R2119-original-square-shifts-at-every-coefficient-prime-congruent-to-one-modulo-four.md)。同一原有理J的移位平方标记若Norm常数c为平方，则主理想去尽非真极因子后，所有p≡1 mod12立即排除，p≡5 mod12只容J≡(3a+1728)/4。以有理4同源比较值保证后者普通，得明确3008/9<J<1728且9A−3008D=(56n)²、以及1728<J<557248/9且557248D−9A=(368n)²两族，分母任意，排全部p>37、p≡1 mod4。另完整降低原理想角色到四次/二次，并给3处三次惯性的精确同余表及六次方分子消费者。
-
-**R2119-the-exact-own-prime-depth-from-all-ordinary-mirror-units-at-the-first-global-exit**（已证明）：[完整证明](results/R2119-the-exact-own-prime-depth-from-all-ordinary-mirror-units-at-the-first-global-exit.md)。原整J、全部三/四/六型、自身深度任意时，真实Siegel镜像普通单位格非零且恰 S_V=p^α U_V，精确 α+d_V(L)=ν−1；首个全局退出h=1时α=0，故ν=1+d_V(L)。d_V用同一实际L的全部普通单位在全部p位的局部可除性定义。ν>1的首退出于是给L(μ_{p^{ν−1}})的普通且p全裂(Z/p^{ν−1})²商，原Cl(F)[p]的W部非零。
-
-**R2119-two-ramified-primes-excluding-every-large-coefficient-prime-for-density-one-of-the-imaginary-quadratic-fields**（已证明）：[完整证明](results/R2119-two-ramified-primes-excluding-every-large-coefficient-prime-for-density-one-of-the-imaginary-quadratic-fields.md)。密度一的虚二次K在任给有限素集外，含两分歧素q₀,q₁≡5 mod8，其Gaussian坐标积c(q₀),c(q₁)的gcd恰2；R119遂一次排此K的全部原p>37，J分母任意。证明可令正比例K没有任何单素37-smooth坐标证书，而二素证书仍成立，故组合确增加点态排除。对p≡1 mod4的原J，R1927把它变成A−1728D的两奇赋值素证书；再加原J两单赋值素，所有其余同余只剩11 mod12。
-
-**R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient**（已证明）：[完整证明](results/R2119-square-numerators-between-zero-and-1728-and-the-coefficient-prime-rotation-quotient.md)。原0<J=A/D<1728且A为平方：6|A时全部p>37、p≡1 mod12满像；允许2或3单位时，所有该同余异常素的原J模p只落七个固定非CM值，因而跨全部这些原曲线的异常素并集密度零。另给四个明确移位区间的原平方条件排除同一同余类。任原J的同一奇旋转商经实子域下降给全部真极conductor上的指定p素理想ω加权ray-class关系；9|p+1时无[J]₃条件也有真实实镜像ring-class立方约束。
-
-**R2119-complementary-small-torsion-characters-with-primitive-ordinary-units-at-every-nonquadratic-depth**（已证明）：[完整证明](results/R2119-complementary-small-torsion-characters-with-primitive-ordinary-units-at-every-nonquadratic-depth.md)。原整 J 的所有非二次自身 p 类型、每个 ν≥1，在同一 L=Q(E[p]) 的小挠点角色 V_i 中，CM展开系数 w_i 非零即给 primitive 普通单位，迫 r_i≥r_{p+1−i}。精确微分恒等保证至少一对不同互补角色同时非零，从而原普通 p 类群必满足该对等秩；包括三/六型与四型、无需深度或单位指数假设。若原 J 有分母而所有真实极阶皆被 p² 整除，同一交比为虚单位，相同类群约束仍成立。
-
-**R2119-the-second-projective-character-its-ordinary-mirror-and-the-cubic-own-prime-depth**（已证明）：[完整证明](results/R2119-the-second-projective-character-its-ordinary-mirror-and-the-cubic-own-prime-depth.md)。原整 J 的三/六型自身 p，第二项目角色 W₂ 的同一 F₂ 普通单位给下界 a₂,F=2−θ−4/(p+1)−v(A₂,−/A₂,+)≤ν，与已付 faithful 角色 ν≤b_F 同时成立。完整二阶 p 挠变分给两角度 2(p−1)、3p−1 的首项非零；θ=1/3、ν=1 时 W₂ 与其普通镜像均有 primitive 本位单位，迫同一原域 r₂=r₂′。不是另选域或独立调节子。
-
-**R2119-two-small-frobenius-tests-for-the-same-cubic-rotation-radical-at-its-coefficient-prime**（已证明）：[完整证明](results/R2119-two-small-frobenius-tests-for-the-same-cubic-rotation-radical-at-its-coefficient-prime.md)。原3∥p+1同一三次旋转实镜像radical，在v₂J=0或v₃J=0处的local cube与原Fp上的三固定多项式有根严格等价：2X³−6X+3，以及J mod3对应的3X³−9X+5/2。空估值支集且3∤h(F)时radical为唯一真实fundamental-unit线，2处化为F₄剩余1，3处取η=x+y√D的Pell系数得必须3|y且9|y恰等价对应Fp三次有根。原固定K,p和J mod3即可测试，不需任何分母。
 
 ## 已核对但不计新增覆盖的结构结果
 

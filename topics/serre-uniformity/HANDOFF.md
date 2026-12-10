@@ -31,3 +31,15 @@ root全文手核Bernoulli Tate指数及signed二次抵消、两独立p整除因�
 
 原生环境轮换曾丢失 /tmp Git 数据，01:54 已重新部分克隆并实际 pull；共享磁盘随后满，已将本会话的小工作区完整迁到 /tmp 并保留原路径链接。已推提交及证明缓存完整，当前继续终端逐条推送。最新完整公私 actual pull 为 run48414366706/job148829371339：公 2026-12-10T01:51:00Z 已读512353a493da4bce564c6c108943382c5c4bb57a，私 2026-12-10T01:51:07Z 已读d570f8bb462979b21d649e809bb0fd79ba1734de；三 README 无变，QUEUE 状态无变。
 终端补充回执：2026-12-10T01:55:13.835273+00:00 actual git pull --rebase；public 已读c273487e8fa08894e3ae02bb61ce4808f7378feb；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+## 本次完成：original_two_division_full_ring_retraction
+
+**R2119-the-original-two-division-cubic-character-and-the-full-ring-class-retraction-at-one-inertia-prime**（已证明）：[完整证明](results/R2119-the-original-two-division-cubic-character-and-the-full-ring-class-retraction-at-one-inertia-prime.md)。对原 K=Q√(J−1728)、v₂J=v₃J=0、p≡2 mod3 和任一已达 P=p^h，若正 J 赋值不被3整除的 q≥5 至多一个，则用原 E[2]|G_K 的同一个 τ 及唯一共同 e∈{0,±1}，使 λ_h²τ^e 的原主理想值恰 α²，完整普通环类序列导子 P 分裂。该 q 可等于 p；允许全部真实分母。原2处 τ 在整个分解群平凡，故 P|T_{r₂}(−1,2)±Trα₂≠0，得到 P<4·2^{r₂/2}；在指定原3相位下亦有 P<4·3^{r₃/2}。特别覆盖任意 −q^a t³ 且与6互素的负整 J 在 p≡5 mod12 的实际表示。任多支撑时两完整字符的 p 外导子互素、乘积为原三次支撑，保留旧分割方法的准确归属。r₂可无界，未给绝对覆盖。
+
+根审全部4节并核 R20 的同 j 好扭曲、2/3分裂、原 Frobenius 迹及 K 与二除符号域的区别；核 R2118/R294 自有 p 的同一方向修正，单 active q 不能在不同地方独立选 e。普通环类核排除额外全局单位；有理主理想的对角转移、真极 E[2] 惯性、2处普通稳定线均写出。迹相等仅能产生 Q√−7，而实际3分裂排除它。已比对旧 varying-two-division/两实际三次方向稿，只新增本原输入上的完整回缩和小原 Frobenius 界。
+
+本次实际同步：run48414366706/job148829371339 actual git pull --rebase：公2026-12-10T01:51:00Z已读512353a493da4bce564c6c108943382c5c4bb57a，私2026-12-10T01:51:07Z已读d570f8bb462979b21d649e809bb0fd79ba1734de；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+执行接续：2026-12-10 01:58:39 UTC 环境再次轮换，/tmp 工作区与原生脚本暂失；已完成的实际 pull 回执和全部待提交文本均保留。本条按根规则8经小文本接口推送，同时继续数学研究；不以环境故障停题。
