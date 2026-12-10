@@ -56,6 +56,10 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 [全证](results/R57-four-hundred-thirty-first-supplement-fixed-doubly-marked-elliptic-products-for-the-nonparallel-diagonal.md)。每一亏格支同一对变量的 (j,j) 系数为 C/(j!)²。固定域全分裂处在椭圆坐标上整，首次半周期原坐标至少四价，全坏至少八价。
 
+## R432 — 一个固定形式群上的八个三角形读数
+
+[全证](results/R57-four-hundred-thirty-second-supplement-one-fixed-formal-group-and-eight-triangular-residue-tests.md)。原对角经一次阶乘变换后在同一形式群坐标上整。第 k 个模 p 线性式只读到 (k+1)(p−1)，末系数为单位；若非零，两原 Ш[p] 维数和至多 k−4。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -64,6 +68,6 @@ R421–422：在 −311 环类域上一对导数点有限深同时检测原主�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：把两个普通坐标的乘积推到一个固定形式群，提取四到七阶的模 p 数字。
+下一步：检查同一形式群的模参数、解析延拓及惰性分母，寻找能迫使额外条件破裂的整体约束。
 
-最近读点：c46fb1066b7cdd508bf36a798b296b3a80e3a5e0
+最近读点：c2dff3a72bdfeafd1eadc1891288cd6d50467777
