@@ -470,3 +470,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[正腰两胞全周](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)：三径规三网均达深.265243，焦<.968875；2.26末位置角残4.40e−7、标架6.344e−5，须接真末圈。
 
 - A：[正腰双尾](notes/2026-12-10-a-lower-gram-peak-on-the-positive-waist-still-leads-to-the-wrong-circular-radius.md)：两次38/48步后独谱.038716、焦.97203，但首胞实靶仍强制曲率>4.05。
+
+- A：[实修圆弧严过](results/R940-an-optimized-weak-arc-overcomes-the-focal-test-even-though-the-last-full-cell-coefficient-test-fails.md)：第二组69步独谱.048377，全三胞系数试验虽超，真到达前弧内焦<.951。
