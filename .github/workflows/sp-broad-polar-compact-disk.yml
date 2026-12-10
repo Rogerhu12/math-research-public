@@ -1,4 +1,4 @@
-name: Global multi-element physical polarization jets on twelve mirrored reference geometries
+name: Retune physical shoulder metrics and measure two cubic resonant boundary rows
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  multiple_jets:
+  detuning:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -52,11 +52,12 @@ jobs:
           git show "$GITHUB_SHA:$t/hermite_mirror_waist.py" > "$RUNNER_TEMP/impedance/hermite_mirror_waist.py"
           git show "$GITHUB_SHA:$t/hermite_mirror_cubic_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_cubic_jets.py"
           git show "$GITHUB_SHA:$t/hermite_mirror_multiple_jets.py" > "$RUNNER_TEMP/impedance/hermite_mirror_multiple_jets.py"
+          git show "$GITHUB_SHA:$t/hermite_physical_detuning.py" > "$RUNNER_TEMP/impedance/hermite_physical_detuning.py"
           cd "$RUNNER_TEMP/impedance"
           python - <<'PY'
           import ast,hashlib
           from pathlib import Path
-          for fn,b,h in [('hermite_mirror_multiple_jets.py',7875,'7445a066d96d53b4ae26faf1fb4d59646b99def9'),('hermite_mirror_cubic_jets.py',10236,'40958d731fdb01d37543a8e6a60a057627353d39'),('hermite_mirror_waist.py',8940,'031f6873c46fe63e8996dd761b40957fcb1fdfa4'),('hermite_nojump_finite_pole.py',5639,'d41d162e092bfffec25ca431bdf084740e3a56cc'),('physical_primary_phase.py',13837,'95c8ddfc01d4e790760f06c6f4b50ab752fdf494'),('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
+          for fn,b,h in [('hermite_physical_detuning.py',7718,'b403ebcc7b27e66a5ccedc21bce6f9d6ce7c1d11'),('hermite_mirror_multiple_jets.py',7875,'7445a066d96d53b4ae26faf1fb4d59646b99def9'),('hermite_mirror_cubic_jets.py',10236,'40958d731fdb01d37543a8e6a60a057627353d39'),('hermite_mirror_waist.py',8940,'031f6873c46fe63e8996dd761b40957fcb1fdfa4'),('hermite_nojump_finite_pole.py',5639,'d41d162e092bfffec25ca431bdf084740e3a56cc'),('physical_primary_phase.py',13837,'95c8ddfc01d4e790760f06c6f4b50ab752fdf494'),('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
               v=Path(fn).read_bytes()
               assert len(v)==b and hashlib.sha1(b'blob '+str(b).encode()+b'\0'+v).hexdigest()==h
           t=Path('old.py').read_text()
@@ -80,17 +81,17 @@ jobs:
               key=next(n for n in z.namelist() if n.split('/')[-1]=='records.json')
               pathlib.Path('mirror_parent/records.json').write_bytes(z.read(key))
           PY
-      - name: Complete every second and third tensor row at two element counts
+      - name: Scan 81 changed physical metrics and complete every selected cubic boundary solve
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP/impedance"
-          python hermite_mirror_multiple_jets.py
+          python hermite_physical_detuning.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-multiple-shooting-mirror-sphere-polarizations
-          path: ${{ runner.temp }}/impedance/mirror_multiple_native
+          name: sp-physical-annulus-secondary-mode-detuning
+          path: ${{ runner.temp }}/impedance/detuning_native
           if-no-files-found: error
