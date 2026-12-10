@@ -31,3 +31,13 @@
 原生实际 git pull --rebase 已于 2026-12-10T11:31:20.523388+00:00 完成；已读 origin/main=15a95d5f7d1941d1a4befe6f0bc09396d09ccf98，根与本课题 README blob 核对无变。
 
 非快进后已实际 rebase；已读 origin/main=78ac00facdfa85de42a9ae11535f52046ca259b4，时间 2026-12-10T11:31:37.191285+00:00，两 README 无变。
+
+## 本次完成：absolute_units_class_three
+
+**R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
+
+公开 48534514758 / 149110220243，three 全空，3 41 正对照留三轨。 原生非快进立即 rebase 期间终端断连，核对远端未入后用配对实际拉取及小文本恢复。
+
+本次实际同步：run48414366706/job149119911154 actual git pull --rebase：公2026-12-10T11:37:54Z已读5274f5c23cd13a640f03e4ff42d45d722518eb8c，私2026-12-10T11:38:01Z已读ae073d018d28f27e03f4b6179219798c5c7658af；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

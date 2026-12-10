@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
+
 - **R2119-uniform-absolute-unit-characters-without-vandiver-and-the-limit-of-unramified-orientation-probes**（已证明）：[完整证明](results/R2119-uniform-absolute-unit-characters-without-vandiver-and-the-limit-of-unramified-orientation-probes.md)。任意 p 无 Vandiver 前件，至少 ≫p/log p 个绝对除法多项式圆单位坐标有一维比较。固定有非堆叠 CM 点的 p 时，即使检遍所有未分歧 q≡1 mod p，此层 CM 标签和取向也允许无穷多 K；不产生非 CM 有理点。
 
 - **R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels**（已证明）：[完整证明](results/R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels.md)。任一原非 CM E、任意奇 n 和任意 m，存在无穷多真好素 q 满足整数迹零、−q 模 m 为单位平方，且 Frobenius 在真实模 n 像内共轭于 t·复共轭，tI 本身属于该像。全部原异常层可同时取；无最小 q 上界。

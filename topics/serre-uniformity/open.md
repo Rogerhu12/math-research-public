@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
+
 **R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels**（已证明）：[完整证明](results/R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels.md)。任一原非 CM E、任意奇 n 和任意 m，存在无穷多真好素 q 满足整数迹零、−q 模 m 为单位平方，且 Frobenius 在真实模 n 像内共轭于 t·复共轭，tI 本身属于该像。全部原异常层可同时取；无最小 q 上界。
 
 **R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product**（已证明）：[完整证明](results/R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product.md)。所有同一实际 K、h(K)>1 的增强层乘积 P 满足有效 h(K)P≪_ε D^{1+ε}。因此 P≪_ε D^{1/2+ε}；整 j 或全部极阶含实际层积平方时，实际层积 ≪_ε D^{1/4+ε}，后二者用 Siegel 不保证有效。
