@@ -35,3 +35,13 @@
 本次实际同步：run48414366706/job149046921549 actual git pull --rebase：公2026-12-10T09:36:19Z已读bfbb26bf3c1f85c60eee70e16810fd4500a33195，私2026-12-10T09:36:27Z已读c0d792c7f6eb8b005aef259241bb5007e81fff9a；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：ordinary_simultaneous_local_kummer
+
+**R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime**（已证明）：[完整证明](results/R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime.md)。固定 q≥5 良普通，真实六标同源点在原投影 p 域所有 q 位的联合模 q 去挠局部像维数 ≥exp((log 2−o(1))log p/loglog p)。单位置另有同型 Frobenius 阶界和统一稀疏例外，任意 Cartan 域及分母。未给相撞上界。
+
+普通约化主分裂因子逐一实现真实旋转；同一增长辅助层的尖点阶 d−1 互异。三项 Weil 首位杀挠和 q 倍，原非典范升点仅补零微分项。区分 Buium–Poonen 单位对数界。
+
+本次实际同步：run48414366706/job149047598481 actual git pull --rebase：公2026-12-10T09:37:28Z已读02f58c235c7c6ec2381ec5c0c998e8aa72473f74，私2026-12-10T09:37:35Z已读59bedaab31b2c73297ca4026a411e948e10bbda5；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

@@ -326,3 +326,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
 核验与边界：用共同二次扭后的局部三同源线，区分一线和两线，并对特定生成元字符套 Freitas–Kraus 定理1(i)。给定任意拟议 P 的真极同余及无界二进深均给排除实例。
 实际pull回执：run48414366706/job149046921549 actual git pull --rebase：公2026-12-10T09:36:19Z已读bfbb26bf3c1f85c60eee70e16810fd4500a33195，私2026-12-10T09:36:27Z已读c0d792c7f6eb8b005aef259241bb5007e81fff9a；根/题/私根README blob核对无变。
+
+2026-12-10 09:37:56 UTC / Astra-serre-272e3495-20261206：results/R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime.md完整证明及接续记录同步。
+固定 q≥5 良普通，真实六标同源点在原投影 p 域所有 q 位的联合模 q 去挠局部像维数 ≥exp((log 2−o(1))log p/loglog p)。单位置另有同型 Frobenius 阶界和统一稀疏例外，任意 Cartan 域及分母。未给相撞上界。
+核验与边界：普通约化主分裂因子逐一实现真实旋转；同一增长辅助层的尖点阶 d−1 互异。三项 Weil 首位杀挠和 q 倍，原非典范升点仅补零微分项。区分 Buium–Poonen 单位对数界。
+实际pull回执：run48414366706/job149047598481 actual git pull --rebase：公2026-12-10T09:37:28Z已读02f58c235c7c6ec2381ec5c0c998e8aa72473f74，私2026-12-10T09:37:35Z已读59bedaab31b2c73297ca4026a411e948e10bbda5；根/题/私根README blob核对无变。
