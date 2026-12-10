@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：24735fd6ad03f5fb612896e43f0da9e8bf384aeb。
+最近读规：919fa6eced15311fad9868b47f1718aaa4233fc0。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -48,3 +48,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 固定全部目标法向圈的极区径向修复](results/R634-preserving-the-entire-normal-curve-at-every-projection-loss.md)，只改任一小解析极环内的径向度量即可同时恢复两个投影，正则时全圈角对应微分稠密，有限独立观测局部精确可控。
 
 - **已证明** [R634 在真实南帽上以角向量投影作固定全局坐标](results/R634-a-fixed-plane-domain-for-the-actual-southern-height.md)，雅可比>.448u，轴高满足固定域上唯一的凸 Monge–Ampère 问题，半径根对梯度 Lipschitz。
+
+- **已证明** [R634 从南帽高度恢复整个空间盘](results/R634-reconstruction-from-the-southern-height-including-common-zeros.md)，附加一个非负边界积分为零和连续选根即充要，自动光滑且浸入无退化，全圈恢复二阶迹。
