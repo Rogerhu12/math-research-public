@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-full-original-rotation-support-at-almost-every-squarefree-auxiliary-level-below-the-original-prime**（已证明）：[完整证明](results/R2119-full-original-rotation-support-at-almost-every-squarefree-auxiliary-level-below-the-original-prime.md)。对任意固定 δ>0，所有 d≤p^{1−δ} 的奇无平方辅助层，(d,p+1)=1、pd≡3 mod4。除 p^{o(1)} 个 d，Q√−pd 上导子 √−pd 的全部类扭同时有每个允许的 p 旋转。分母有公因子时仍能控制首项标签相撞。
+
+辅助层已能逼近 p。缺口是将广泛支撑变为原点上的排除，尤其当辅助素数的射影像都满时。 在原标记域上的多个辅助表示中比较不同旋转商的秩，利用辅助层可预先指定若干因子这一点。
+
 **R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed**（已证明）：[完整证明](results/R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed.md)。固定原 K 与一个负极号，仅添一枚 1 mod4 分裂真极参数就能保持低层不变并使四次号取两值。任意多个同型附加极也可保持全二降维数三。
 
 正号真实候选仍有四次退化，必须进一步利用其来自同一个原点的条件。 把不同实达层的标记、旋转与原点约束联立。

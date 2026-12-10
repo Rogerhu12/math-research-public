@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：62b927cf2ced11336fee885c909a676fc78b3139。
+最近读过 README 的提交：bf02363909df7587b0cd997444d09ebc73942187。
 
 ## 近期已证明
+
+- **R2119-full-original-rotation-support-at-almost-every-squarefree-auxiliary-level-below-the-original-prime**（已证明）：[完整证明](results/R2119-full-original-rotation-support-at-almost-every-squarefree-auxiliary-level-below-the-original-prime.md)。对任意固定 δ>0，所有 d≤p^{1−δ} 的奇无平方辅助层，(d,p+1)=1、pd≡3 mod4。除 p^{o(1)} 个 d，Q√−pd 上导子 √−pd 的全部类扭同时有每个允许的 p 旋转。分母有公因子时仍能控制首项标签相撞。
 
 - **R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed**（已证明）：[完整证明](results/R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed.md)。固定原 K 与一个负极号，仅添一枚 1 mod4 分裂真极参数就能保持低层不变并使四次号取两值。任意多个同型附加极也可保持全二降维数三。
 
@@ -20,12 +22,10 @@
 
 - **R2119-uniform-level-eight-openness-and-a-hasse-principle-at-every-two-power-level-of-the-actual-signed-twist**（已证明）：[完整证明](results/R2119-uniform-level-eight-openness-and-a-hasse-principle-at-every-two-power-level-of-the-actual-signed-twist.md)。真实带号二扭的二进像包含模八主同余子群，指数 6 或 12。每个二幂层 H¹、H² 满足 Hasse 原理，Sha 类在全局 Weil–Châtelet 群逐层可除。
 
-- **R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist**（已证明）：[完整证明](results/R2119-a-hasse-principle-for-the-full-four-torsion-module-of-every-signed-quadratic-twist.md)。带号 4p 系统的任意二扭四挠域次数 16，全局到全体局部在一、二次上同调中单射。四降类可再提升两层，暂不加局部 Kummer 条件。
-
 ## 当前缺口和工作文件
 
-正号真实候选仍有四次退化，必须进一步利用其来自同一个原点的条件。
+辅助层已能逼近 p。缺口是将广泛支撑变为原点上的排除，尤其当辅助素数的射影像都满时。
 
-把不同实达层的标记、旋转与原点约束联立。
+在原标记域上的多个辅助表示中比较不同旋转商的秩，利用辅助层可预先指定若干因子这一点。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
