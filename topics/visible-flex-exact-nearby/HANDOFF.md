@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：29d9695335d5a264694186c78ceccf728da14470。
+最近读规：31e55a5139dc5dd05e297e2db9e418c2e8af15a5。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -68,3 +68,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 替回有限真波形](results/R634-the-actual-finite-clock-on-both-angular-root-profiles.md)：两端整角根谱用原cosecant高度与精确Wronskian，355起余>.226，逆<7.575；沿时系数差、余史与低控另计。
 
 - **已证明** [R634 真实物理358维双端桥](notes/2026-12-10-e68bc6c3-R634-the-actual-material-trace-correction-in-the-finite-weak-row.md)：受限真射击C5可逆；真全波的低低差为两套漏源乘积，混臂各一阶。可用P6试场，未消358向。
+
+- **已证明** [R634 同一真帽路径的物理谱](notes/2026-12-10-e68bc6c3-R634-the-full-angular-source-of-the-genuine-cap-path.md)：按真3600与两196极点，24576起raw与增强体载在.000021均<4.111e−94；完整正翼零入射接收<8.222e−9。光学泄漏另计。
