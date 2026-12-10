@@ -199,3 +199,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.468.** [Two rational norm kernels over a single cyclic field recover both original Sha torsion groups](results/R57-468.md). 任给大素因子组成的 m，单个 m 次循环域让两条曲线的范数核同源 Selmer 群分别精确等于原来的 Ш[m]。同一辅助素数还在各深度给出 R467 等式。
 
 - **R57.469.** [One common scalar in the exact quadratic identity at every completely split auxiliary prime](results/R57-469.md). 原二次矩等于同一个 p 进数乘两点局部 Weil 配对的平方，在每个深度及全部完全分解处成立。标量赋值为通常主部全长，零标量对应无限主部。
+
+- **R57.470.** [A common four by four Frobenius determinant for the quadratic coefficient at all good tame primes](results/R57-470.md). 用带局部零化的对偶点检验两列，在 F−1 不可逆时也给出精确公式。旧素数修正能整体吸收到固定全局原函数中。

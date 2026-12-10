@@ -72,6 +72,10 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 [全证](results/R57-469.md)。原二次矩等于同一个 p 进数乘两点局部 Weil 配对的平方，在每个深度及全部完全分解处成立。标量赋值为通常主部全长，零标量对应无限主部。
 
+## R470 — 所有好辅助素数共用一个四阶 Frobenius 行列式
+
+[全证](results/R57-470.md)。用带局部零化的对偶点检验两列，在 F−1 不可逆时也给出精确公式。旧素数修正能整体吸收到固定全局原函数中。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -80,6 +84,6 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：把全部模数的配对平方拼成一个剩余类，研究此标量有无共同的有理提升。
+下一步：把各深度取为同一个有限扩张塔中的 Frobenius 迹，研究跨 p 的整性。
 
-最近读点：926dd552ea54f30909010c5bcbef08a3e7159f03
+最近读点：927b3d0c1b764d918b41978d76b31ed3f7e55f40
