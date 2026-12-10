@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两翼所有真实反射经线共用实际空间极点](results/R634-common-spatial-poles-for-all-reflection-meridians-of-the-two-true-fillings.md)六线与领上已有空间二阶数据，扇区内部仍须点态无挠。
+
 [两真开领与原极片同在的径向单叶闭嵌入](results/R634-two-embedded-convex-crowns-with-the-actual-collars-and-the-original-curvature-form.md)两肩的第一基本形式仍须校正，还缺同度量开握族与全时几何界。
 
 [真负带每条纬圈的法向经度图](results/R634-every-material-parallel-is-a-longitude-graph-of-the-normal.md)正盘仍需全角对应和无挠条件。

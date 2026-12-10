@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：a7f9f47a2ae9dd9d25d5a15b165125909d3efa53。
+最近读规：ed9455af4bd30b9899d17624d8d86c4c1695ea25。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -48,3 +48,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 真负带每条纬圈的法向经度图](results/R634-every-material-parallel-is-a-longitude-graph-of-the-normal.md)，原闭角体全域 .037<φθ<11.75，轴向高度严格递增；两种延续的同号结论亦成。
 
 - **已证明** [R634 两真开领与原极片同在的径向单叶闭嵌入](results/R634-two-embedded-convex-crowns-with-the-actual-collars-and-the-original-curvature-form.md)，原闭角体已补成闭嵌入球面，两极附近保原旋转度量，全表面保原高斯曲率面积形式。
+
+- **已证明** [R634 两翼所有真实反射经线共用实际空间极点](results/R634-common-spatial-poles-for-all-reflection-meridians-of-the-two-true-fillings.md)，每张完整平行填充的六条镜线空间积分可到同一点，逐扇区三向旋度矩为零，南北严格余量>.273/.102。
