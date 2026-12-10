@@ -21,3 +21,9 @@
 精确Actions模5联合约化证E81289两点独立，与原E37组成固定两曲；degree962完整13平移在μ6投影后恰两条真first labels，整restricted functions显式由原两N_p组成。无rankzero余槽；需实际原平移非零及新标的绝对Selmer比较。[完整证明](results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md)。
 
 实际同步：2026-12-10 00:07:02 UTC，Actions run 48436709618 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **23bf0b046987dc892f6c5e95ab7d804798280169**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1565：Cubic companion families and quadratic conditions on the original ordinary period
+
+显式E225u²非挠点给每个参考中央值零，全部旧2/3/5、真三次角色方向与新split Godement conductor1因子均付，bad原E225迫整个变参考族二阶为零。可独立预置有限三次Frobenius与ramification；无限period的统一尾界仍需证明。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
+
+实际同步：2026-12-10 00:07:05 UTC，Actions run 48436709618 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **64ab0d6166177d9a8844e2b261e161929e0a75ea**；相对前次已读提交，根 README 与本课题 README diff 均为空。

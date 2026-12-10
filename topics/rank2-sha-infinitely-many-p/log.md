@@ -377,3 +377,7 @@
 2026-12-10 00:06:58 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564补证：Every angular term in the genuine nonscalar return at 109。同一代数theta群的54态Fourier–shear全式精确返回三个原rank2端点，并保全部非六次角和两old坐标。切old的3×3正矩阵只在平凡角，p>109与目标非平角真整直和；尚需非平加权和的独立非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 00:07:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564补证：The full thirteen-translation space on two fixed rank-at-least-two curves。精确Actions模5联合约化证E81289两点独立，与原E37组成固定两曲；degree962完整13平移在μ6投影后恰两条真first labels，整restricted functions显式由原两N_p组成。无rankzero余槽；需实际原平移非零及新标的绝对Selmer比较。完整源稿已逐字收录正式证明。
+
+2026-12-10 00:07:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565。显式E225u²非挠点给每个参考中央值零，全部旧2/3/5、真三次角色方向与新split Godement conductor1因子均付，bad原E225迫整个变参考族二阶为零。可独立预置有限三次Frobenius与ramification；无限period的统一尾界仍需证明。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 00:07:05 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
