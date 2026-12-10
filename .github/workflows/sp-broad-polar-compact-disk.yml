@@ -1,4 +1,4 @@
-name: Price the genuine wide two-impedance right shoulder and its first actual cells
+name: Match both normalized amplitudes and Cauchy directions of the true Hermite 2/5 core
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -8,9 +8,9 @@ on:
 permissions:
   contents: read
 jobs:
-  wide_tail:
+  four_physical_joins:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 320
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,18 +38,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Recover the exact two pure modules
+      - name: Recover all three exact pure modules
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/impedance"
           t=topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer
           git show "HEAD:$t/actual_r1511_outer.py" > "$RUNNER_TEMP/impedance/old.py"
           git show "$GITHUB_SHA:$t/alternating_physical_tail.py" > "$RUNNER_TEMP/impedance/alternating_physical_tail.py"
+          git show "$GITHUB_SHA:$t/hermite25_right_bridge.py" > "$RUNNER_TEMP/impedance/hermite25_right_bridge.py"
           cd "$RUNNER_TEMP/impedance"
           python - <<'PY'
           import ast,hashlib
           from pathlib import Path
-          for fn,b,h in [('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
+          for fn,b,h in [('hermite25_right_bridge.py',15410,'a7f68a922f2f48c17cabc6bfd361a9cfbfd1bc7c'),('old.py',14032,'0a70e12a293c8ae62aef4a8cd343c671a1e160f9'),('alternating_physical_tail.py',13993,'7a2f723189fb57c4bde31957d7a3fdb306a22611')]:
               v=Path(fn).read_bytes()
               assert len(v)==b and hashlib.sha1(b'blob '+str(b).encode()+b'\0'+v).hexdigest()==h
           t=Path('old.py').read_text()
@@ -57,18 +58,18 @@ jobs:
           Path('finite_price.py').write_text('import numpy as np\n'+ast.get_source_segment(t,fn)+'\n')
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile finite_price.py alternating_physical_tail.py
-      - name: Price both actual core normals on two new physical ends
+          python -m py_compile finite_price.py alternating_physical_tail.py hermite25_right_bridge.py
+      - name: Fit the four frozen 2/5 ends and independently develop the genuine first cells
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP/impedance"
-          python alternating_physical_tail.py
+          python hermite25_right_bridge.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-wide-impedance-real-cells-and-bridge
-          path: ${{ runner.temp }}/impedance/impedance_native
+          name: sp-unscaled-hermite-25-and-four-tapered-tails
+          path: ${{ runner.temp }}/impedance/hermite25_native
           if-no-files-found: error
