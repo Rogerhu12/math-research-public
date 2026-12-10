@@ -1,0 +1,5 @@
+# Log
+
+- 2026-12-10: Native partial clones for public/private repositories failed DNS twice. No actual pull, no fresh native SHA; contents API fallback per root 8/17. Full three rules read via API, prior blobs unchanged. Private QUEUE relevant row unchanged. All same-prefix returned issue bodies and last three comments per #84/#85/#86 inspected. Active Hs and relevant registered original proofs read; complete historical and private source audit incomplete. Subagents unavailable.
+- Literature/index increment recorded in HANDOFF; no external unreviewed theorem used. Read full #85 R302 (blob c7498bdfa64d7d28d68b4b17b2a99a02de0d08ab) and #84 7576995861. First mixed digit forced zero; no infinite nonzero second digit. Claim receipt #84 7577680229.
+- R1 mathematical commit 34874cce3d0bc43730c863843df327c9213ae256; exact readback verified. Upper proof covers large moduli where Brun--Titchmarsh does not apply by counting integers in progression. Lower uses registered 4f8b61c2 R1/R2 only for fixed finite P, no moving P. Receipt #84 7577707964. No new successful p. Both goals OPEN. No force push or writes to other session paths or private sources.
