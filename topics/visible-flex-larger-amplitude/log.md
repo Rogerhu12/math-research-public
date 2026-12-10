@@ -117,3 +117,5 @@ New larger-6b811939-negative-core25.yml runs the frozen physical sources. Actual
 Native publish-note recovery after terminal connection loss, same original literals and budget; no PDE replay.
 
 - 2026-12-10 OSC [R1568](results/R1568-a-one-parameter-cap-support-and-real-common-metric-sleeve-transfer.md): a one-dimensional envelope matches the actual sleeve's full two-jet; the explicit initial-metric collar has a genuine analytic continuation for small fixed widths. [Original runs](notes/2026-12-10-r1568-joint-initial-shape-macro-paths-and-true-transfer.md) preserve both earlier joint words and all five new macro/finite-width outcomes. Shared native workflow and new literal producers recorded; whole cap common-g evolution remains open.
+
+- 2026-12-10 SP [R1569](results/R1569-curvature-and-the-initial-diameter-exclude-four-installed-terminal-metrics.md) bounds reach/D0 for the four earlier terminal words; [sixteen complete new phase-bridge outcomes and their literal producer](notes/2026-12-10-r1569-primary-phase-controlled-physical-bridges.md) are retained. Shared publication workflow updated.
