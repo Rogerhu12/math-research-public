@@ -1,0 +1,8 @@
+{
+  "source_commit": "37fefef81c4ac803cd5f48586544aee24fccf100",
+  "retained_current_manifest": "results/runs/48594991472/extension-1-H080-free-resume-M20-directions-after-0-complete-restrictions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2071,
+  "tracked_directory_before_bytes": 198718741,
+  "registry_sha256": "cfe5cb40ab87731fcc4f22419f67aaae42e5cbb4db71da48e2cbd2fc83c64fa7"
+}
