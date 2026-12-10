@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=11401135da41d6dab6d99e0405e7be1c9e13684b
+          baseline=fc719ac44a91d4229d6371a41afef164c0dcffbe
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -339,30 +339,40 @@ jobs:
            }
            void run(){metric();fan();develop();pairs();}
           };
-          using H=array<double,9>;
-          void setup(H p){for(int j=0;j<9;j++)post[1+j]=p[j];}
+          using H=array<double,23>;
+          void setup(H p){
+           for(int j=0;j<13;j++)par[j]=p[j];Amax=p[13];
+           for(int j=0;j<9;j++)post[1+j]=p[j+14];
+          }
           double eval(H p,int n,bool report=false){
            setup(p);
            try{
              Run r(n);r.quiet=!report;r.metric();r.fan();r.develop();
-             double z=r.maxprincipal+1.50*pow(r.lp/(r.M*r.U),.25)+27*max(0.,-r.wall)+.9*max(0.,.107-r.ring.back().v+.39778);
-             if(!isfinite(z)||r.minjac<.002)return 300;
+             int c=3*r.M/4;
+             double z=r.maxprincipal+.92*pow(r.lp/(r.M*r.U),.25)+27*max(0.,.001-r.wall);
+             z+=42*max(0.,.251+r.point(c,r.U/2).P.z)+16*max(0.,r.ring[c].v-.4015)+3*max(0.,1.02-r.ring.back().p);
+             if(!isfinite(z)||r.minjac<.01)return 300;
+             if(report)cout<<"marker "<<n<<" "<<r.ring[c].v<<" "<<-r.point(c,r.U/2).P.z<<" "<<r.point(c,r.U/2).N.z<<" "<<r.ring[c].r<<" "<<r.ring[c].p<<endl;
              return z;
            }catch(...){return 300;}
           }
           int main(){
-           H p;for(int j=0;j<9;j++)p[j]=post[j+1];
-           mt19937_64 gen(10608743);
+           H p;for(int j=0;j<13;j++)p[j]=par[j];p[13]=Amax;
+           for(int j=0;j<9;j++)p[j+14]=post[j+1];p[14]=3.53;p[15]=3.46;p[16]=3.41;
+           mt19937_64 gen(711877913);
            auto toss=[&](){return uniform_real_distribution<double>(0,1)(gen);};
-           for(auto [n,k,e]:vector<tuple<int,int,double>>{{96,1300,.28},{96,1600,.43},{120,1700,.54},{192,840,.61}}){
+           for(auto [n,k,e]:vector<tuple<int,int,double>>{{88,6500,.24},{128,4200,.27},{176,2200,.33},{216,1800,.39}}){
              extra=e;double c=eval(p,n,true),best=c;H keep=p;
              for(int i=0;i<k;i++){
                double cool=1.-double(i)/k;
-               int j=int(toss()*min(9,int(12*e)+2)),span=1+int(toss()*4.2);
-               double amp=(toss()-.5)*(.4*cool+.016)*sqrt(95./n);
-               H w=p;for(int t=j;t<min(9,j+span);t++)w[t]=clamp(p[t]+amp,.75,3.984);
+               int j=int(toss()*(15+int(12*e))),span=1+int(toss()*3.3);
+               double amp=(toss()-.5)*(.64*cool+.014)*sqrt(95./n);
+               H w=p;
+               if(j<13)for(int t=j;t<min(13,j+span);t++)w[t]=clamp(p[t]+amp,1.9,17.);
+               else if(j==13)w[j]=clamp(p[j]+amp*.11,1.85,2.46);
+               else for(int t=j;t<min(23,j+span);t++)w[t]=clamp(p[t]+amp*.55,.75,3.99);
                double z=eval(w,n);
-               if(z<c || toss()<exp((c-z)/(.012*cool*95./n))){p=w;c=z;if(c<best){best=c;keep=p;}}
+               if(z<c || toss()<exp((c-z)/(.018*cool*95./n))){p=w;c=z;if(c<best){best=c;keep=p;}}
              }
              p=keep;
              cout<<setprecision(17)<<"candidate "<<n<<" "<<e<<" "<<best;
@@ -370,7 +380,7 @@ jobs:
              eval(p,n*2,true);
            }
            setup(p);
-           for(int n:{672,1344,2688}){try{Run(n).run();}catch(exception&e){cout<<"failed "<<e.what()<<endl;}}
+           for(int n:{672,1344,2688}){try{Run r(n);r.run(); int j=3*r.M/4;cout<<"marker "<<n<<" "<<r.ring[j].v<<" "<<-r.point(j,r.U/2).P.z<<" "<<r.point(j,r.U/2).N.z<<" "<<r.ring[j].r<<" "<<r.ring[j].p<<endl;}catch(exception&e){cout<<"failed "<<e.what()<<endl;}}
           }
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
@@ -378,7 +388,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-four-superunit
+          name: spatial-four-coupled-return
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
