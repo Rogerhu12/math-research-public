@@ -529,3 +529,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[极点占两层](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)：实改厚度口长轴需.357382，绕二至多.12456，须换覆盖或符号。
 - A：[六层入口](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)：两轴跨1则绕数≡2 mod 4。保双标插三穿越，已证正规短负段起绕6。
 - A：[真实边足](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)：无镜也可沿入口每个正曲率正则足做三次接触检验；余弧若避零，净角≥3π。
+
+- A：[三段实肩](notes/2026-12-10-three-independent-physical-accelerations-cross-the-ball-center-bound-but-stay-on-the-two-sheet-branch.md)：4096焦.96219/.95519，球心余+.53444；绕2长镜最多.13563，实需.35694。
