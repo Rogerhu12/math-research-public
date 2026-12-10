@@ -151,3 +151,21 @@
 [原文第478–494行][original-full] · SHA-256 `bfaae2f51c1f406b1eb40e495846ae27b0047e41224b645ff36df8c4d9fa25bd`。
 
 [original-full]: https://github.com/Rogerhu12/math-research-public/blob/27398df2202ee722f802f2ffcf6bbb94e663281d/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/notes/section11_measured_comparisons_4f20805d.md
+
+## 两级均放开原弦的六十度折点
+
+H150、60°，两级都只保留三个平移、三个转动规范和两个材料谐波控制。把原弦方向修正到这八行的零空间，再连同原定幅截面一起松弛。寻找幅向反力和松弛幅向切线同时为零的位置。两级比较均沿用原 48×128 材料环。M9 的物理坐标数为 3745，M11 为 4525。
+
+| 量 | M9，G5 | M11，G5 | M9→M11，G5 | M9→M11，G3 |
+|---|---:|---:|---:|---:|
+| 临界厚度/mm | .00253730096710 | .00256258684232 | .986732% | .986685% |
+| 瓣幅/mm | 7.496603936 | 7.334641909 | 2.208179% | 2.208296% |
+| 膜能/nJ | 1.161156313 | 1.247670016 | 6.934021% | 6.934323% |
+| 弯能/nJ | 8.464922157 | 8.554501273 | 1.047158% | 1.046915% |
+| 总能/nJ | 9.626078470 | 9.802171289 | 1.796467% | 1.796293% |
+
+差取绝对差除以细级绝对值。两源的厚度、弯能和总能都过 2%，瓣幅和膜能都超差。固定空间只换 G3→G5，五项最大差在 M9 为 .000906% 以内，在 M11 为 .000582% 以内。G3 的厚度为 .00253729761237 和 .00256258222950 mm。固定原弦的旧图仍反映该额外约束，不能用它测放开原弦的空间差。
+
+G5 两级局部厚度分辨尺度分别为 $4.664\times10^{-7}$ 和 $4.683\times10^{-7}$ mm。令 $d_i$ 是该尺度，取 $(|h_9-h_{11}|+d_9+d_{11})/(h_{11}-d_{11})$ 做灵敏度核对，得 1.0234%（G3 为 .9876%）。这是本地线性化下的试算，不能包住连续壳误差。表内能量分别取两级各自折点，不用于同厚井鞍相减。
+
+**复算。** [运行 48644721915](https://github.com/Rogerhu12/math-research-public/actions/runs/48644721915)使用[入口](../scripts/fold_a60_release_the_two_measured_M9_folds_with_their_original_retained_reference_4f20805d.py)和[参数](../parameters/fold_a60_release_the_two_measured_M9_folds_with_their_original_retained_reference_4f20805d.json)。在[原比较](../results/runs/48644721915/extension-1-a60-release-two-M9-folds-with-retained-reference-and-original-chord/output/M9_released_chord_fold_and_same_boundary_M11.json)的 `comparison.by_rule` 逐源读数。[G3](../results/runs/48644721915/extension-1-a60-release-two-M9-folds-with-retained-reference-and-original-chord/output/M9_released_G3_history.json)与[G5](../results/runs/48644721915/extension-1-a60-release-two-M9-folds-with-retained-reference-and-original-chord/output/M9_released_G5_history.json)均通过定幅驻定、径向切线分辨和局部折点横截检查。[M9 恢复](../results/runs/48644721915/extension-1-a60-release-two-M9-folds-with-retained-reference-and-original-chord/output/M9_retained_natural_material_frame.json)用原自然刚度和允许方向，从 M11 新增行反解的单位增幅方向与旧数组有末位差异，八行约束最大偏差约 $3.80\times10^{-11}$。两个原折点的力、刚度与厚度导数另经回放。M11 原数沿用[运行 47717105722](../results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json)。
