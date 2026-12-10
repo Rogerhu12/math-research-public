@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value**（已证明）：[完整证明](results/R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value.md)。原整J非二次自身p，令d=d_V(L)≥1，原普通镜像单位的真实p^d根式在K=L(μ_{p^{d+1}})给指定普通p全裂类群商φ_d:C→(Z/p^d)²。若φ_d(C[p])非零，便存在原项目域F的真实普通p理想类a、a^p=(x)，其实际类型读数τ(x)非零，强ν≥h+1；即使两镜像普通类群等秩也能用。ν=h反而迫同一φ_d兼容提升到(Z/p^{d+1})²；K的实际W块指数≤p^d即足以触发非零读数。
+
 - **R2119-the-kummer-extension-at-the-first-global-exit-and-its-exact-tame-inertia-at-every-original-pole**（已证明）：[完整证明](results/R2119-the-kummer-extension-at-the-first-global-exit-and-its-exact-tame-inertia-at-every-original-pole.md)。任意有理J、满Nns与非二次自身p型，原Siegel平面在实际S-unit格的饱和为S=p^αT，α≤min(ν,min_q v_p(m_q))−1且α=0恰h=1。原p^b根式真扩张在全部p位全裂，各真实极q的惯性阶精确p^{max(0,b−v_p(m_q)+1+α)}，该扩张内最大普通商恰(Z/p^c)²、c=min(b,min_q(v_p(m_q)−1−α))。若原Cl(F)[p]的W部为零，则任h皆α=h−1且h=min(ν,min_qv_p(m_q))，几何格指数不再未知。
 
 - **R2119-original-square-shifts-at-every-coefficient-prime-congruent-to-one-modulo-four**（已证明）：[完整证明](results/R2119-original-square-shifts-at-every-coefficient-prime-congruent-to-one-modulo-four.md)。同一原有理J的移位平方标记若Norm常数c为平方，则主理想去尽非真极因子后，所有p≡1 mod12立即排除，p≡5 mod12只容J≡(3a+1728)/4。以有理4同源比较值保证后者普通，得明确3008/9<J<1728且9A−3008D=(56n)²、以及1728<J<557248/9且557248D−9A=(368n)²两族，分母任意，排全部p>37、p≡1 mod4。另完整降低原理想角色到四次/二次，并给3处三次惯性的精确同余表及六次方分子消费者。

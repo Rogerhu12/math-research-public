@@ -106,3 +106,9 @@
 任意有理J、满Nns与非二次自身p型，原Siegel平面在实际S-unit格的饱和为S=p^αT，α≤min(ν,min_q v_p(m_q))−1且α=0恰h=1。原p^b根式真扩张在全部p位全裂，各真实极q的惯性阶精确p^{max(0,b−v_p(m_q)+1+α)}，该扩张内最大普通商恰(Z/p^c)²、c=min(b,min_q(v_p(m_q)−1−α))。若原Cl(F)[p]的W部为零，则任h皆α=h−1且h=min(ν,min_qv_p(m_q))，几何格指数不再未知。
 核验与边界：完整支付每一真极的原Tate B₂除子行、同一标签V投影非零与整数赋值理想，S饱和只在实际几何二维span内取、不把整个S-unit块错写成二维。cyclotomic底上的根式独立性、逐极精确惯性及全共轭生成最大普通商均证明。最后用真正p^{h+1}首退出cocycle在残余项目核的非零限制，按每类原坏素给全未歧/p全裂，而非重用h=1特化；变化类群仍未被统一消去。
 实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T00:42:03Z已读61cfa49c75f7548366df1f620f329a01038deb9a，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+
+2026-12-10 01:10:06 UTC / Astra-serre-272e3495-20261206：results/R2119-a-p-torsion-artin-value-in-the-next-cyclotomic-class-group-that-forces-a-true-virtual-type-value.md完整证明及接续记录同步。
+原整J非二次自身p，令d=d_V(L)≥1，原普通镜像单位的真实p^d根式在K=L(μ_{p^{d+1}})给指定普通p全裂类群商φ_d:C→(Z/p^d)²。若φ_d(C[p])非零，便存在原项目域F的真实普通p理想类a、a^p=(x)，其实际类型读数τ(x)非零，强ν≥h+1；即使两镜像普通类群等秩也能用。ν=h反而迫同一φ_d兼容提升到(Z/p^{d+1})²；K的实际W块指数≤p^d即足以触发非零读数。
+核验与边界：根审两镜像虚单位局部定位的完整互正交补，以已付维数式及全部p位Hilbert配对给精确性；归一普通单位平面由同一T1参照与原p² Siegel变换识别实际τ。若τ全零，Γ等变虚单位section的z(u)=u/v(u)^{p^d}明确构造高一层普通/p全裂根式，逐项验证所有赋值、局部根与原φ_d恢复。C[p]抽象lifting判据按循环因子证明，未倒用成全球虚元存在；条件仍为原变化域的可计算Artin输入。
+实际pull回执：run48414366706/job148795966026 actual git pull --rebase：公2026-12-10T01:07:58.531998+00:00已读ca3e554bccd7e9bf9b750512ebbc23ac9f46c384，私2026-12-10T00:48:47Z已读ac66f130ce2fad5747d92c31bdfb6bb54d90b012；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T01:10:43.315075+00:00 actual git pull --rebase；public 已读d3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
