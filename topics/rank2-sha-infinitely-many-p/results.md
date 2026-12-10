@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1698（The full primary capitulation kernel between two deep layers）**。从点群实际出现的分量精确计算两深层间通常限制核及其可除部分的交，并确定相邻层两个符号。[完整证明](results/R1698-the-full-primary-capitulation-kernel-between-two-deep-layers.md)。
+
 - **R1697（Restriction and norm between any two pure deep layers）**。任两层间的约化限制核恰来自原循环子群，范数像恰为该核的正交补。[完整证明](results/R1697-restriction-and-norm-between-any-two-pure-deep-layers.md)。
 
 - **R1696（Independent localizations of one Robert orbit and rank-one ring class characters）**。同一环类 Robert 轨道的局部维数趋于无穷，在非模特征情形下给出越来越多秩一且主部零的非平凡分量。[完整证明](results/R1696-independent-localizations-of-one-robert-orbit-and-rank-one-ring-class-characters.md)。
