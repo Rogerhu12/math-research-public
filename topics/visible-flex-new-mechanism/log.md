@@ -337,3 +337,5 @@ B: An independent exact-waist second-derivative check exceeds the first printed 
 以同g Codazzi差计内重合；入帽余法向，任无零边移差绕数≤−2，续整相端迹。
 
 B: The componentwise generic fourth-order Taylor hull passes the birth sanity check but grows beyond the explicit 0.05 error ceiling during propagation. Use the exact beta density, factored cutoff derivatives, and moving orthonormal vectors for the two derivative seminorms. Keep all propagation error conditions.
+
+B: The stable exact beta density gives directed first/second asymptotic-waist derivative bounds 5.638964 and 94.560521. Keep actual 65536-field terminal support/shape boxes for the independent ordered-pair exposure check; only this new last state is used.
