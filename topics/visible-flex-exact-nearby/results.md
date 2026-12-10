@@ -157,3 +157,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 异脚平面波逐段原函数](results/R634-integrating-the-opposite-planes-on-every-material-slab.md)：全首次作用<385，同八物理向与十二组再消690，余32015。
 
 - **已证明** [R634 全负域中线到两真根的非线性曲率演化](notes/2026-12-10-e68bc6c3-R634-the-nonlinear-curvature-evolution-from-the-physical-middle-to-both-roots.md)：无先验强管，双脚上界5.769/1.900、共同正解析宽；物理角和支持正性未闭。
+
+- **已证明** [R634 两真输入各半阶](results/R634-half-a-derivative-on-each-input-of-the-true-step-pair.md)：异脚原函数双向分频，完整十二组再消97，余31918。
