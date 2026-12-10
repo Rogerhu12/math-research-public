@@ -29,3 +29,9 @@
 实际同步：2026-12-10 06:45:26 UTC，本会话在 /tmp/rank2-sha-root-0645 原生部分克隆实际 git pull --rebase origin main；已读 origin/main **cbd691eb1a981e92672aef47e62b4b2ba92d481f**。根 README blob b9484a599d60e395cafa7258690df32bca330fc2、课题 README blob b886e004cde6a04de19351954aca986d939db3bb 与前次已读相同，diff 均为空。
 
 实际同步：2026-12-10 06:45:49 UTC，本会话在 /tmp/rank2-sha-root-0645 原生部分克隆实际 git pull --rebase origin main；已读 origin/main **f1e48fd75a79d6d7c450b8f892213fb329a0c8cd**。根 README blob b9484a599d60e395cafa7258690df32bca330fc2、课题 README blob b886e004cde6a04de19351954aca986d939db3bb 与前次已读相同，diff 均为空。
+
+### R1577补证：Auxiliary prime units separate the entire finite Selmer quotient
+
+同一个inverse CM全局类η及auxiliary范一单位，在任指定p^a精度以真实compact杯积生成整个H¹(G_S,T/p^a)对偶，含usual Sha商；strict版可一组辅助素贯穿所有a。四tame字符、Heisenberg中央Frobenius、两p位及旧位frames全部支付。辅助行数仍依未知Selmer维数，未给秩上界。[完整证明](results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md)。
+
+实际同步：2026-12-10 06:46:20 UTC，Actions run 48490035108 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **31fe063b897cdd53673b124fd89a9a07bbc536ef**；相对前次已读提交，根 README 与本课题 README diff 均为空。

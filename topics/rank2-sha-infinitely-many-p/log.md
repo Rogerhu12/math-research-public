@@ -159,3 +159,5 @@
 2026-12-10 06:19:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：The inverse-character Robert unit and the opposite obstruction。原648旧轨的Robert unit U91在inverse tame整局部对数坐标中，以k=p−2的同一CM Eisenstein trace检测opposite H²_rev(T/p(1))。有限层Gras、完整椭圆单位生成与marked局部index共同给精确unit等价，且unit时所有p^a target消失；这不是原CLS的k=p矩。完整源稿已逐字收录正式证明。
 
 2026-12-10 06:19:13 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：A fixed motivic K2 class and the exact opposite Fitting ideal。固定Xi=Eis_M^1(Tr[Ω/90])的真实p-regulator给Fitt0 H²_rev(K,T(1))=(locπ z_p)，含零理想；两变量整perfect复形的cofactor向量保留全global index，Kings比较付清所有Euler/旧因子。Actions 48483150377直接原648轨核p=31、67的逆矩为unit，故两处opposite全层acyclic；未把它当原Sha的非零证书。完整源稿已逐字收录正式证明。
+
+2026-12-10 06:46:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1577补证：Auxiliary prime units separate the entire finite Selmer quotient。同一个inverse CM全局类η及auxiliary范一单位，在任指定p^a精度以真实compact杯积生成整个H¹(G_S,T/p^a)对偶，含usual Sha商；strict版可一组辅助素贯穿所有a。四tame字符、Heisenberg中央Frobenius、两p位及旧位frames全部支付。辅助行数仍依未知Selmer维数，未给秩上界。完整源稿已逐字收录正式证明。
