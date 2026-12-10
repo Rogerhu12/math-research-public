@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: e89ab491630ff6d8929c10b11abb24ad3184060a
+Latest README comparison: 36260162b18fad1ae22f60927743e5a32068662a
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/73f9c3cefbadeeeb51fb8f00563ffcb24b39e8c0/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -26,3 +26,5 @@ Latest README comparison: e89ab491630ff6d8929c10b11abb24ad3184060a
 The two new exact angular modes on a common meridian have regular polar tails. Initial shoulder experiments 48664370219 and 48665163099 have returned. Their same-object continuous fixed-metric branch, full macroscopic curvature margin and source ledger remain open. Runs 48655311019 and 48655888532 have also returned, with complete source and accounting reserved for the scalar area test.
 
 [R1674](results/R1674-the-radial-derivative-must-exceed-one.md) forces $r_v>1$ by distance $.15r_0$ from either measured rim under explicit moment bounds. A positive independent scale keeps the characteristic equations regular there. [Steering and continuation trials](notes/2026-12-10-r1674-steered-fans-and-unit-speed.md) still fail the full cap test.
+
+[R1671](results/R1671-a-scalar-material-area-test-for-a-conformally-developed-radial-sphere.md) reduces the complete Gram tensor of the radial conformal development to one material area equation under the finite-critical-set or analytic hypotheses. A Morse estimate bounds the full strain from the scalar error when the candidate has uniform derivative and critical-point controls. Two seven-phase developments still have moving strain, and 105 independent two-ended mode pairs lack sufficient focal and material scales. [Inputs and checks](notes/2026-12-10-r1671-physical-area-and-two-ended-carriers.md).
