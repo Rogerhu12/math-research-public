@@ -35,7 +35,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：七次.18口在D₀/2≤1769/1200已严排厚D₂凸径帽。新Beta55/5/.26真物两轴长1.73231，有限正帽D2.79657/曲率半径>.30750；48502343873两网全角实位均0漏，细网其余经线1.73139至2.35046、二谐.25850，12边P1谱.82779至1.25178，自由谐图28倒片。改真实支撑并联正材图，完整共g/全管/同相非恒像仍欠。
+[全口支撑与等长帽](results/R940-a-rotation-flux-on-the-entire-marked-boundary-tests-every-convex-radial-cap-and-fixes-the-negative-strip-exit-scale.md)：精确锁住原/第六Beta镜经线及其口，所有正径g的整闭厚度分别须r<.084834/.084395，同非圆初体却需r>.27257890（48511014871）。新物48510424151重选两经线，真极及末K=.025下三窗同一正c(s)两矩/逐弧焦均数值通过；整盘尚需同一g与连续管。反射腰带48508590126独网完整误.213ppm、焦.920635，未作整胞证。非圆自移需其自身D₀及非恒像构造。
 
 ## C exact jet extension
 
