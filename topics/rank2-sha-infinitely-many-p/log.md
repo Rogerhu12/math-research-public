@@ -431,3 +431,5 @@
 2026-12-10 13:04:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：One fixed horizontal primitive and the first divided coefficient。固定水平原函数的第p+2系数为单位当且仅当目标点指数为一，对应伴随群长二。
 
 2026-12-10 13:04:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：Horizontal congruences and a global Cartier primitive。全部水平角的首精度返回同一标量；原微分的整体有理原函数只需固定支持。
+
+2026-12-10 13:09:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1603补证：A transcendental logarithmic component of the original tangent。在至少常数倍X/log²X个分裂素数上，对数项与1、log(1+p)在代数数上线性独立；无穷修正仍待控制。
