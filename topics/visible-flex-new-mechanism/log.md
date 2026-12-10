@@ -581,3 +581,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [极值斜率](results/R940-the-first-jet-index-can-only-be-won-at-specific-actual-curvatures-and-a-moving-distance-maximum-has-a-radial-cost.md) 在所给连续分支上旧联解须 q>.2486，实得.13855，改整个真肩。
 
 - A [盘内新焦点](notes/2026-12-10-knot-insertion-preserves-the-actual-lid-before-the-missed-internal-curvature-maximum-moves-away-from-the-outer-collar.md) 双镜实肩不动，独谱.0897503，焦1.01194移至径.2684。另求同心整盘和两轴换序。
+
+- A [一阶实筛](notes/2026-12-10-first-jet-degree-and-energy-at-both-real-one-seat-mouths-including-the-eighteen-sheet-centered-rotation-pole.md) 两网各1449点，轴向能量均负。同心七高各30极小，一阶次数−2。
