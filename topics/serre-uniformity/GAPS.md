@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family**（已证明）：[完整证明](results/R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family.md)。预先任取精确正分母 D≥1、任一实方向 ε=±、任意 r≡23 mod24且r∤D，给非空整数同余进程 J=1728+ε(m²+r)/D；进程中每个非CM原曲线全p>37满像，并有无穷元在每个素数均满像。δ=(εD/r)正取真实迹3、负取迹2，所有活动1728素由二次norm强制在r为平方，使每个可能K惰；可同时指定任多任大的正奇接触及排除有限其它接触。全部极及其深度是原输入D：含整j、一个奇深极L^{p^h}与其p^h次幂Tate参数。23的两迹给手算表；小素由二次参数覆盖的真实PSL不交及整数HIT。旧norm pencil的整元/双深极不重计；新增任D精确、双实号和同一进程的全素满像，未覆盖任意分子。
+
 **R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class**（已证明）：[完整证明](results/R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class.md)。任意非立方 a 的 F=Q(∛a)，把所有正范数平方且在2/3外估价偶的有限平方类 H 同时加入实根，再用复共轭 Chebotarev 选一个 r(F)≡23 mod24 杀掉 H。所有实际标记主理想、q/r均正及∏π_q符号负的原点统一有 p≤max(37,2√r)，与V的数目/大小、原分母/K无关；小p仅有限例外支撑。每条已实现 W 圆锥都有同一 r 的迹1余盘，真实点在该盘全 p>37 满像；窄射线+互反给任奇数个任大活动素、两对偶立方类真S4实例。固定r0=23还给所有23∤a的指定W整圆锥绝对37判据。余盘中的新点不替代未满足判据的任意原点，未计全局完成。
 
 **R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class**（已证明）：[完整证明](results/R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class.md)。固定任意非立方类 a、S⊃{q:q|6a}及任意 n≥1，所有大小 n、max≤X 的移位正奇支撑 V 中，能容纳任一原非CM E、任一异常 p>37 的支撑比例趋零；每个好支撑同时覆盖其上全部原曲线/分母/K/p。用真实度一素标记、窄理想类及有限 S′平方类 H，射线商上的生成元单位作用先整体吸收，再对每个 β/I 联合探针得上密度≤|H|2^n(3/4)^m；先X极限后m极限，有限小p窗由gonality+Faltings支付。每个固定a有正密度 singleton 支撑真实承载无穷原 j，避免空计数。固定a/n及孤立剩余支撑仍未逐点解决，不是全局完成。
