@@ -241,3 +241,30 @@ Indeed $dA_h=\det(I-C_h S)dA$. Its linear integral is the ordinary closed-surfac
 Since $h$ vanishes on the equator, the Dirichlet Poincaré inequality on each unit hemisphere gives $\int|\nabla h|^2\ge2\int h^2$. The first Dirichlet mode is the restriction of $n_z$ up to sign. Its boundary normal derivative excludes equality for a nonzero smooth $h$ also satisfying $dh=0$ on that equator. Consequently every nonzero such physical direction has a *strictly negative* quadratic area term. On any finite independent basis of these functions the area is a strictly concave quadratic in the coefficients. A lower area window is a convex constraint. A target total mean curvature is one linear moment. If the same $h$ is installed on two closed spherical images, the identical quadratic coefficient cancels in their area difference. Area equality follows from an exact common metric. Mean-curvature constancy is a variational invariant along a sufficiently time-regular isometric bending; the displayed offset identity itself requires no time derivative. Either integral leaves the complete material metric to be checked independently. For finite signed principal-radius and immersion conditions on these normal supports see [the exact semidefinite curvature tests](R940-anisotropic-affine-world-changes-and-odd-normal-supports-preserve-a-global-separation-of-all-opposite-normal-sheets.md).
 
 The fixed metric also has a [single squared-radius equation with convex focal constraints](R940-the-squared-radius-of-the-fixed-fifth-sphere-cap-has-an-exact-convex-focal-window-and-a-quadratic-Gauss-equation.md).
+
+### Two coordinates and the exact marked rays on the recovered physical movie
+
+Run 48517534228, job 149051403559, inherited the physical angular-height field after the independently rejected tilted trials. At the tested stations, fixing one Cartesian component gave rank lower values $0.03140933$, $0.02931249$ and $0.03333802$ for the three choices. The solver kept the second coordinate fixed. Its orientation check on general determinants and on the true physical jets gave maximum differences $4.22\times10^{-15}$ and $4.93\times10^{-16}$. No finite two-coordinate correction passed the acceptance rule. The independently retested original field on this grid had Gram peak $0.03629517575$, focal $0.99451862453$, ordinary ball $0.97703777251$ and support $0.40636231450$.
+
+At all 2,113 tested initial points the marked-ray inverse recovered $\log(\rho_*/|F|)$ within $4.45\times10^{-16}$ and the original coframe Gram within $1.23\times10^{-15}$. At $t=0.1575$ the forced-radius derivative instead gave a relative Gram error $0.45831426494$ at $(y,u)=(0.02809090909,0.04104894721)$. At $t=0.1635$ the discrepancy at the same location was $0.42936020130$ while the maximal required log-radius correction over the grid was $0.01695949004$. The smooth finite world fitted to these scalar values and first derivatives had focal price $3.79137$ at full amplitude and $1.02166673$ at $1/32$; none of six fractions improved the Gram. These diagnostics apply to the fixed given rays. The initial full-cap Gauss field keeps the angular world frame free. Artifact 16392390317 has ZIP SHA-256 `8dd32127d56ab5ce684a974488abda409dcc23a387870bcbb7056a81f57bb884`.
+
+### A finite-error ray test that uses only two-jets and a true curvature bound
+
+Let $c$ be any regular material curve, $m=m(c(s))$ its given unit ray, $b=dm^\top dm$, and $\lambda_1\le\lambda_2$ the eigenvalues of $(g,b)$. Suppose a candidate radial graph $Y=\rho m$ has $(1-\epsilon)g\preceq G_Y\preceq(1+\epsilon)g$ and both principal curvatures bounded by $1/r$. Its actual relative-to-$b$ eigenvalues are exactly $\rho^2$ and $W^2=\rho^2+|d\rho|_b^2$. Its radial unit normal satisfies $|N\cdot m|=\rho/W$. Define
+$$
+p=\sqrt{(1-\epsilon)\lambda_1},\quad q=\sqrt{(1+\epsilon)\lambda_1},\quad
+\gamma=p/\sqrt{(1+\epsilon)\lambda_2},\quad
+D^2=(1+\epsilon)g(\dot c,\dot c)-p^2|m'|^2 .
+$$
+Then $\rho\in[p,q]$, $|\rho'|\le D$ and $|N\cdot m|\ge\gamma$. Taking the normal component of $Y''=\rho''m+2\rho'm'+\rho m''$ yields
+$$
+|\rho''|\le \gamma^{-1}\left[(1+\epsilon) g(\dot c,\dot c)/r+2D|m'|+q|m''|\right]=B(s).
+$$
+Here $c$ need not be a geodesic. The normal component $\mathrm{II}_Y(\dot c,\dot c)$ is independent of its tangential acceleration. This test does not differentiate the eigenvalues or the metric error.
+
+Take a material segment parametrized on $[-h,h]$, and any verified $\bar B\ge\sup B$. Its endpoint radius windows imply that $\rho'(0)$ belongs to the interval
+$$
+I=\left[\frac{p(h)-q(-h)}{2h}-\frac{h\bar B}{2},\,
+          \frac{q(h)-p(-h)}{2h}+\frac{h\bar B}{2}\right].
+$$
+The competing bounds on $\rho'(0)^2$ from $G_Y(\dot c,\dot c)$ are $L=\max(0,(1-\epsilon)g(\dot c,\dot c)-q^2|m'|^2)$ and $U=(1+\epsilon)g(\dot c,\dot c)-p^2|m'|^2$. If $I^2\cap[L,U]$ is empty, the given full metric window and curvature bound exclude every $C^2$ surface on these fixed rays, even if the exact forced radius has a repeated eigenvalue. Along $b$-unit great circles the stronger formula $\rho''=\rho+2(\rho')^2/\rho+[W/\rho]\mathrm{II}_Y(\dot c,\dot c)$ holds with outward radial orientation. A finite station estimate of $\bar B$ still requires a uniform enclosure before this becomes a numerical exclusion certificate.
