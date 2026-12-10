@@ -25,15 +25,18 @@ The earlier Chebotarev construction realizes these matrices simultaneously. The 
 
 ## A single actual algebraic value
 
-Write $D$ for the ray field corresponding to $G$. With the marked Eisenstein–Kronecker sum in [the split-prime proof](2026-12-10-one-split-prime-attaining-the-full-selmer-order-in-both-tame-directions.md), group terms by $g=\rho((c))\in G$. Thus $b_g$ is the fixed old factor divided by $6N$ times
+Write $D$ for the ray field corresponding to $G$. Use the Kronecker zeta $E_1^*(z,\Omega_E\mathcal O_K)$ with $E_1^*(uz)=u^{-1}E_1^*(z)$ for $u\in\mu_6$. Let $N$ be a positive rational integer divisible by the fixed old conductor and by $q$, using no further primes, and let $\psi_E((c))=\epsilon(c)c$. For the quotient map $\rho$ on ideals put
 $$
- \sum_{\substack{c\in(\mathcal O_K/N)^\times\\ \rho((c))=g}}
-                 \epsilon(c) E_1^*(P_c),\qquad P_c=[c]P_1,
-       \qquad \psi_E((c))=\epsilon(c)c .
+ b_g=\frac1{6N}
+ \sum_{\substack{c\in(\mathcal O_K/N)^\times\\\rho((c))=g}}
+       \overline{\epsilon(c)}\,
+       E_1^*\!\left(c\Omega_E/N,\Omega_E\mathcal O_K\right).
 $$
-Use the original old modulus with both primes of $q$ included and its primitive $N$-torsion generator. Grouping the marked Hecke ideal sum before character evaluation gives these coefficients and the imprimitive values. Their integrality at $p$ and algebraic Galois action follow from the logarithmic derivative of the division function on prime-to-$p$ torsion. For an arithmetic Frobenius at $(u)$ its CM action sends $P_c$ to $P_{tc}$ for $t=\epsilon(u)u$. The identity $\epsilon(e)=e^{-1}$ on units gives $\epsilon(t)=1$, whereas $\rho((t))=\rho((u))$. The fixed normalization belongs to $K$. Consequently
+Here the primitive CM period and primitive torsion generator are taken together; a fixed old normalization multiplies every entry by the same nonzero fixed scalar. Since $\overline{\epsilon(u)}=u$, each unit orbit contributes six equal terms. Grouping $\overline{\psi_E((c))}/N(c)=\overline{\epsilon(c)}/c$ by residue classes, first in the convergent half plane and then by continuation, gives exactly $L^{(N)}(\overline{\psi_E}\theta,1)/\Omega_E$ upon evaluating at $\theta$. This equals $L^{(N)}(\psi_E\theta^c,1)/\Omega_E$ for $\theta^c(I)=\theta(\bar I)$. Thus to label the value by the character in (1), evaluate the displayed orbit at its conjugate-ideal character. On the two-sided quotient this exchanges the two ray axes. On a single-sided quotient the geometric field is the ray field of the displayed $\theta$; the analytic character for $\psi_E$ is on the opposite ideal. Both axes occur and all their exact orders are included. At a split study prime changing the CM Tate marking uses the conjugate ordinary coefficient place, with the same rational Selmer invariant.
+
+The division-function logarithmic derivative on prime-to-$p$ torsion gives integrality at $p$ and the algebraic Galois action on these values as in [the split-prime proof](2026-12-10-one-split-prime-attaining-the-full-selmer-order-in-both-tame-directions.md). For an arithmetic Frobenius at $(u)$ the point indexed by $c$ is sent to the point indexed by $tc$, $t=\epsilon(u)u$. Since $\epsilon(t)=1$ and $\rho((t))=\rho((u))$, one obtains
 $$
-                         b_g^{\operatorname{Fr}_{(u)}}=b_{\rho((u))g}.
+                        b_g^{\operatorname{Fr}_{(u)}}=b_{\rho((u))g}.
 $$
 Inverting every Artin convention reverses the indices. Thus $B=b_1$ belongs to $D$ and the original coefficients are exactly its conjugates. Its trace is zero by the original untwisted central zero. Each nontrivial Fourier component is nonzero by (1); the Euler at a prime over $q$ omitted when the character is unramified there reduces to $2$ and is a unit. The character kernels have trivial intersection, so $K(B)=D$. The same proof applies to its actual relative trace $B_H$ in every cyclic quotient field $D_H$ for $H$, since all nontrivial character evaluations there survive.
 
