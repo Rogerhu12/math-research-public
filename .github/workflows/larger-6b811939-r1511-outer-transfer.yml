@@ -1,0 +1,80 @@
+name: Larger actual R1511 outer transfer
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-r1511-outer-transfer.yml]
+permissions:
+  contents: read
+jobs:
+  physical_outer:
+    name: Locked core and explicit tail ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: [n3-b10, n3-b12, n4-b10, n4-b12]
+    env:
+      ORIGINAL_BUNDLE: 0a70e12a293c8ae62aef4a8cd343c671a1e160f9
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "4"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the new literal locked-core and explicit-tail source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/actual-r1511-outer"
+          cd "$RUNNER_TEMP/actual-r1511-outer"
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > actual_r1511_outer.py
+          python - <<'PY'
+          import base64,hashlib,json,pathlib
+          p=pathlib.Path('actual_r1511_outer.py')
+          data=p.read_bytes()
+          if data.lstrip().startswith(b'{'):
+              wrapper=json.loads(data)
+              assert wrapper['encoding']=='base64'
+              data=base64.b64decode(wrapper['content'])
+              p.write_bytes(data)
+          assert len(data)==14032
+          assert hashlib.sha1(b'blob 14032\0'+data).hexdigest()=='0a70e12a293c8ae62aef4a8cd343c671a1e160f9'
+          compile(data.decode(),str(p),'exec')
+          print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
+          PY
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Complete all three original control words on this one explicit physical profile
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/actual-r1511-outer"
+          export LARGER_RESULT_DIR="$RUNNER_TEMP/actual-r1511-outer/result"
+          python -u actual_r1511_outer.py
+          wc -c "$LARGER_RESULT_DIR/complete-original-return.json"
+          sha256sum "$LARGER_RESULT_DIR/complete-original-return.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-actual-r1511-outer-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/actual-r1511-outer
+          retention-days: 90
+          if-no-files-found: warn
