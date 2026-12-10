@@ -1,0 +1,41 @@
+{
+  "schema": "q151-H040-fine-gram-verified-64-angle-geometry-v1",
+  "entry": [
+    "scripts/contact_H040_soft_free270_continue_the_original_trials_with_checked_64_angle_geometry_4f20805d.py",
+    "b0df92ad4f64a5eeb26d862b3aeea8438dcb405705b0ddf0ab1ba4cd684bc8e7"
+  ],
+  "spline_worker": [
+    "scripts/contact_H040_soft_free270_continue_the_verified_field_with_original_shoulder_spline_values_4f20805d.py",
+    "7a133c4a7f44442005df9b2806a24821783602ba74cdbb6a37f1e08a1c7859dd"
+  ],
+  "spline_request": [
+    "parameters/H040_soft270_16_steps_1689_material_tiles_original_splines_4f20805d.json",
+    "feabec003d854f1f8c2fdd912ce5d5c04beef3f59f149708b95b95f19f665ed3"
+  ],
+  "previous_execution_worker": [
+    "scripts/contact_H040_soft_free270_continue_with_original_Fourier_tables_for_each_shoulder_grid_4f20805d.py",
+    "a03e7a6d4187240e6907b119fb121617230d56e1feac706a53cf1b05ac3c8b23"
+  ],
+  "geometry_guard": [
+    "scripts/verify_live_64_angle_shoulder_batches_with_original_chart_guards_4f20805d.py",
+    "3cb759251e49d37379ae3ba3a594eba91da4331c935a529ed162950d33a2e93c"
+  ],
+  "fallback_tables": [
+    "scripts/reuse_H040_original_Fourier_tables_within_one_shoulder_angle_grid_4f20805d.py",
+    "1525a47fc8815a3d422b2438c3d2f28523ce2857b815cfaf20009420a75bcbb6"
+  ],
+  "preserved_pressure_inputs": [
+    [
+      "scripts/materialize_H040_soft_free270_retained_pressure_ZIPs_at_the_original_consumers_4f20805d.py",
+      "7d3d7dcab44fc82f4e93c46006f69e32b5cd5ffeeadca9ad5703bd123f4dccb3"
+    ],
+    [
+      "parameters/H040_soft_free270_original_pressure_512_1024_2048_fields_preserved_by_588_4f20805d.json",
+      "144752073777f864e71999db0d6f22efe04c7b7d421d00bed05bc5b445286259"
+    ]
+  ],
+  "saved_force_reader": [
+    "scripts/read_H040_soft_free270_saved_projected_force_blocks_and_recent_TOTAL_secants_4f20805d.py",
+    "c0d17e5675bdeb21335906b238b5ff8f8c64e17098560ad222eb3be08300fc72"
+  ]
+}
