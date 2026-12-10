@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1699（Nonzero prime-order projections at many acyclic split primes）**。分裂导子的精确次数 p 投影在无穷多个 p 上非挠且中间导数非零，每个 p 保留幂次多条导子。[完整证明](results/R1699-nonzero-prime-order-projections-at-many-acyclic-split-primes.md)。
+
 - **R1698（The full primary capitulation kernel between two deep layers）**。从点群实际出现的分量精确计算两深层间通常限制核及其可除部分的交，并确定相邻层两个符号。[完整证明](results/R1698-the-full-primary-capitulation-kernel-between-two-deep-layers.md)。
 
 - **R1697（Restriction and norm between any two pure deep layers）**。任两层间的约化限制核恰来自原循环子群，范数像恰为该核的正交补。[完整证明](results/R1697-restriction-and-norm-between-any-two-pure-deep-layers.md)。
