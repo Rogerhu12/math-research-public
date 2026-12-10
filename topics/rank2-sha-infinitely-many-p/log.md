@@ -53,3 +53,5 @@
 2026-12-10 03:21:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1564补证：Split-axis divisors and rank-zero members of complete translation families。付完整原compact角色和旧位比较：E225在13的quadratic completion有固定rankzero E494325；E225及E37各自19的两个cubic completion至少一条中心非零rankzero。原轴除子计数还给分别7/13/19全正秩需degree≥78、完整13×19联合需≥930；已知非零旧jet不能无证转为全秩二有限族端点。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:47:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：The arithmetic reference and the unit frame in the complete convolution。纠正全谱的B/R0混同：F=UF0且U(0)=1，算术卷积须用R0或保UU^iota。原源及R1568全文已经回写；一导、通常主部阶、17/29/41完整球验证均保留。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:48:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Every principal character in a fixed tame CM space。任意wild权的全q primitive矩有精确M=E−V E^Tr，所有odd E为零；整条signed Φ除法在固定CM整格收敛。108坐标的Λ族包括原CB/BB完整F，参考改变只按真实各角色作用。完整源稿已逐字收录正式证明。
