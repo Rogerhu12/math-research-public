@@ -423,3 +423,5 @@
 2026-12-10 13:01:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1602。辅助分裂导子的研究素数幂阶塔上，原点的整除指数统一控制可能消失的阶数。
 
 2026-12-10 13:01:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1603。普通指定平凡驯角的原一导在全部精度由一条对侧同源的非零核和固定整微分序列计算。
+
+2026-12-10 13:04:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：The primitive reference point on the original neighbor orbit。惯性进行类的参考Heegner点本原，目标点的实际Mordell–Weil指数为有限伴随群半长。
