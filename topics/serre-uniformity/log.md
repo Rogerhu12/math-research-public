@@ -534,3 +534,8 @@ d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一�
 尚须将真实二次扭的非消失与下界匹配；不满足平衡的孤立层亦须覆盖。
 转到满像辅助素的实际域秩和正号，并比较有理秩障碍能否浓缩实达层集合。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 23:48:54 UTC / Astra-serre-272e3495-20261206　R2119-a-two-primary-hasse-principle-on-the-adjacent-isogenous-factor-for-all-the-moving-shift-and-integral-dyadic-families
+带号相邻同源因子的二幂挠点，在 v₂d 偶、含惰性 3 mod4 歧素或无奇支撑时各层 H¹ 与 H² 满足 Hasse 原理。其余层至多一维，涵盖前述所有四降密度族的两侧。
+野二余支的候选二次类须再判精确存在性；原点的消去仍需局部 Kummer。
+进一步刻画二进像与相邻模 Hasse 核的实际候选。
