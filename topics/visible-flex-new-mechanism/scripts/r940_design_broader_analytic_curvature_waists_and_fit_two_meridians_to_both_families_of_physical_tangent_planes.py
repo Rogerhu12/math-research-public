@@ -27,7 +27,7 @@ def init(a,b,c,macro,n):
 def build_planes(Y,ds,r,B,na=64):
     F=Y[:,2:5];v=Y[:,8:11];fu=dth(F)
     N=np.cross(fu,v);N/=np.linalg.norm(N,axis=1)[:,None]
-    ii=np.arange(na)*len(F)//na;fc=F[ii];nc=N[ii];cen=fc-r*nc;h=(cen*nc).sum(axis=1)
+    ii=np.arange(na)*len(F)//na if np.ndim(na)==0 else np.asarray(na,dtype=int);fc=F[ii];nc=N[ii];cen=fc-r*nc;h=(cen*nc).sum(axis=1)
     q=np.unique(np.r_[0,.00001,.0001,.001,.004,np.linspace(.014,1,37)]);nn=len(q);nv=2*nn+2
     gx,gw=leggauss(10);theta=2*np.pi*np.arange(64)/64;circle=np.stack((np.cos(theta),np.sin(theta)),axis=1)
     eq=[];rr=[];ub=[];ur=[];pack=[]
@@ -64,7 +64,7 @@ def build_planes(Y,ds,r,B,na=64):
         Z=edges@co[i*nn:(i+1)*nn]+offset;X=Z+r*norm
         ov=(Z@N[:,[i,2]].T-trueh).max();back=(truecen[:,[i,2]]@norm.T-(Z*norm).sum(axis=1)).max()
         stats.append([float(ov),float(back),float(np.linalg.norm(Z,axis=1).max()+r)])
-        mem['R'+str(i)]=co[i*nn:(i+1)*nn];mem['az'+str(i)]=X
+        mem['R'+str(i)]=co[i*nn:(i+1)*nn];mem['az'+str(i)]=X;mem['centers'+str(i)]=Z
     return dict(ok=True,height=co[-2],length=co[-1],actual_planes=stats),mem
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
