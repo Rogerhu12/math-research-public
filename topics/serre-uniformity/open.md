@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed**（已证明）：[完整证明](results/R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed.md)。固定原 K 与一个负极号，仅添一枚 1 mod4 分裂真极参数就能保持低层不变并使四次号取两值。任意多个同型附加极也可保持全二降维数三。
+
+正号真实候选仍有四次退化，必须进一步利用其来自同一个原点的条件。 把不同实达层的标记、旋转与原点约束联立。
+
 **R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed**（已证明）：[完整证明](results/R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed.md)。移动 ℓ=A²+B²、p|B、(A/p)=−1 的真实高斯移位分裂素。在保原二降与局部零类的指定 Frobenius 条件下，全部四次交替矩阵等分布。
 
 该定向条件不迫矩阵非退化，故现有一级分裂限制不能单独关闭此支。 比较特定原扭的更高下降及支撑限制。
