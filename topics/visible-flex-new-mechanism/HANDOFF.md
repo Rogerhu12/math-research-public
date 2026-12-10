@@ -2,22 +2,15 @@
 
 **进行中，未完成。Astra-new-mechanism-4fe8b2c7-20261202。** 完整固定g闭族仍欠。每条结论即推，只续真实末场；不能以阶段报告停止。
 
-## 同步、规则、验收
-
-公开最近成功的终端 pull／双 README 检查为 **2026-12-10 12:01:18 UTC / 90af0f3e754058cd828bd1bd74d37da3aa892e6d**。
-私库最近实际终端 pull 为 **2026-12-10 12:01:11 UTC / f8c17549024750eb0084930a169bfb2335db7202**；QUEUE本会话/2026-12-02进行中。
-已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
-native **48503650007/J149003933777**（6a0a058d，8ae463c0/2470ecfe）20min实拉；13:41 UTC到期，12:40前续。
-
-无电脑/attach，按根§8/13小文本＋native；App#86 11:22:25拒，全组停≥12min，11:34:27根独探6687a257真写恢复。11:03环境重置，已从main和实回件恢复，未重算。§15 8a90a0f9旧日志无损，09:46全题198261661B。
-
-早期结论、旧父、文献沿下列归档与[结果索引](results.md)追溯。
+最近已读公开根与本题 README 的提交：e89ab1b349df6560c39bd3ba36df86e02f4d6e91。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root：改运动与真帽
 
 [前H全链](notes/2026-12-10-before-the-next-belt-after-the-common-turning-bound.md)。2ec7ce73原六标任拓扑已退。真Beta口f42e47ba强制支撑/正帽唯一/径g两镜，b2dd6955共同转角，48541430974原.8845窗精确正径盘已退，45de7136 GC不重跑旧口；另换保护R和非保护ρ；48533193271/J149105634747端圈指标art16399617322与紧凑c515+41fc2771冻g加层，接实回件。另f349两真父fb18bc99独谱27.242与6ffcc094独谱.372021独焦超均仅修复。
+
+[加权轴流延续](results/R940-the-anisotropic-belt-flow-continues-through-every-mirror-supported-cap-even-when-the-inner-centres-face-away-from-the-origin.md)已证；新4.24口真实4096角异号已得，原径向在新物负。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
