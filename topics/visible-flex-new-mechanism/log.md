@@ -537,3 +537,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[四组边足：仅第三段独立实肩出现π，邻向跳太大待核](notes/2026-12-10-measure-complementary-angles-at-four-actual-rims-and-flag-underresolved-contact-foot-directions.md)。
 
 - A：[六重实口](notes/2026-12-10-a-real-shoulder-with-six-polar-sheets-ample-center-surplus-and-a-missing-short-mirror.md)：4096真末绕6、离极点值.07205，球心余5.8713，短镜切片差.0620；须加长特征传播并清反绕。
+
+- B：[薄负带上实际可行极点的切平移绕数](results/R940-an-open-set-of-admissible-pole-positions-carries-large-positive-mean-translation-winding-after-a-thin-saddle.md)。在未保护高曲率处选光滑曲率纹，全圈十五面积高度门对有界可行原点一致通过；可行极点窗的平均绕数线性增长。 共享负带计算工作流改为积分固定宽度的完整非圆肩并扫描终口相位。
