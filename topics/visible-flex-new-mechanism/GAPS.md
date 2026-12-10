@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[同一受保护腰换−9/25真带](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新恒负段的真实供体两镜差已数值异号。目标是在该物的抛物端构造全正帽，保同一受保护座、真实滚动管与径向共同g。即使可精确调等两镜长，整盘仍须旋转等距；W′=2CC′(ab−K)给各纬方差的必要预算。原−1/4末口不再继续。
+[同腰较强负带与两条严格等长经线](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新真实横截口全滚心曝光、全带.296焦<.942200、正流>.012381。两正供体镜长差分别<−.0443579与>.7729580，支撑凸插值严格配平。所得同一整闭扫座球D₀<2.9361、全时reach≥.294、同相两号≥.8845并非恒像，尚欠完整正盘的同g/1ppm与冻结精化。
 
 [真Beta旧口全部量规排除](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)：48541430974合并两条有向真轴、所有极高与真D，原−1/4至.42的正帽在所有凭.8845证宏的D₀≤2.948333336均不能实现精确径g。最后42个R窗Lx−Ly>.0119488257；小R另已兼覆。全时管双宏的旧实物仍在，但停止给其固定口添正帽，转同一真扫腰的新负曲率开发。不是ppm下界。
 

@@ -1,5 +1,5 @@
 """Directed ordered pairs for a true parabolic rim; partial endpoint cells retain both orders of the derivative integral."""
-import json,math
+import hashlib,json,math
 from pathlib import Path
 import numpy as np
 from flint import arb
