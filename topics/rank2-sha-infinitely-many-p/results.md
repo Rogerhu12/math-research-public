@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1796（One de Rham line controls the entire ramified jet and all three mixed divisibilities）**。一个互补 de Rham 直线即确定所有旧盘直到 2p−1 阶的输送。用同一微分的六维商同时检验所有驯斜率的两枚局部障碍。[完整证明](results/R1796-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。
+
 - **R1795（Finite-field and Hasse–Cartier extraction of the second wild coordinate with every class weight）**。用有限域剩余盘和 Hasse–Cartier 公式读出第二野坐标，保留每条类权和有极点项的换参修正。[完整证明](results/R1795-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md)。
 
 - **R1794（The second wild local obstruction in degree p plus two and its trace formula）**。反号局部迹零格模两次差分由三次与 p+2 次系数共同检测，两坐标之差等于一枚局部迹的归一值。[完整证明](results/R1794-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ff8d8d9f323349c09705c56870ab2e7095763913
+最近读过的提交：989d1c269e940a24a499869f4f07e550d1d92025
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1791：The three horizontal coefficients of the ramified Heegner trace and every mixed tame slope
-
-用水平射影参数输送前三阶系数，在野方向中加驯斜率，精确分出常数、一次和二次矩的必要消失。[完整证明](results/R1791-the-three-horizontal-coefficients-of-the-ramified-heegner-trace-and-every-mixed-tame-slope.md)。
-
 ### R1792：A rational supersingular fiber and the exact class logarithm of every descending line in the wild test
 
 负 p 的二次混矩只用有理二挠齐全的超奇异源和有限域同源。理想类数次幂给每个起点的离散对数修正，Hasse 导数给统一切向量。[完整证明](results/R1792-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md)。
@@ -44,3 +40,7 @@
 ### R1795：Finite-field and Hasse–Cartier extraction of the second wild coordinate with every class weight
 
 用有限域剩余盘和 Hasse–Cartier 公式读出第二野坐标，保留每条类权和有极点项的换参修正。[完整证明](results/R1795-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md)。
+
+### R1796：One de Rham line controls the entire ramified jet and all three mixed divisibilities
+
+一个互补 de Rham 直线即确定所有旧盘直到 2p−1 阶的输送。用同一微分的六维商同时检验所有驯斜率的两枚局部障碍。[完整证明](results/R1796-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。
