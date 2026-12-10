@@ -79,3 +79,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1672](results/R1672-the-two-far-normal-balls-and-an-oblique-geodesic-projection.md) For the four-mark arrangement pay the far intrinsic lower bound simultaneously on all edges. Test shorter or steered fans within the same diameter budget.
 
 [R1669](results/R1669-an-angular-integral-forces-a-wide-collar-before-a-radial-cap-can-turn-elliptic.md) Keep the full integrated Codazzi constraint when altering the four moving sectors. The necessary test tolerates intermediate flat latitudes and does not require symmetry beyond the rim.
+
+[R1668](results/R1668-spherical-patches-and-harmonic-area-moments-on-the-full-marked-torus.md) gives finite low-mode and complete folded-density linear control on the physically grafted mother. Match the original low-mode discrepancies through the whole stroke, control the omitted lattice frequencies in the same metric and verify the full Gram tolerance on one fixed family.
