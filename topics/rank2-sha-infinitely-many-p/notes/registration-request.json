@@ -2,48 +2,76 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1603,
-      "source": "notes/2026-12-10-independent-changes-of-center-in-the-native-ordinary-hurwitz-series-under-doubling.md",
-      "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
-      "title": "The original doubling changes of center",
-      "summary": "同一原一导的真实倍二改中心给一批线性独立的无穷尾差。"
+      "number": 1605,
+      "source": "notes/2026-12-10-the-seventh-angular-differential-and-the-primitive-seventh-power-heegner-point-of-the-original-curve.md",
+      "result": "results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md",
+      "title": "The primitive seventh-power point",
+      "summary": "共同第七角的两个高权中心都非零，原七次投影点在所有大惯性素数局部本原。"
     },
     {
-      "number": 1603,
-      "source": "notes/2026-12-10-the-faithful-energy-of-the-actual-division-logarithms-at-every-large-ordinary-prime.md",
-      "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
-      "title": "Faithful energy at every large split prime",
-      "summary": "普通大素数的全部本原乘法角色块能量有渐近，移去粗整数与筛条件。"
+      "number": 1605,
+      "source": "notes/2026-12-10-the-thirteenth-angular-differential-of-the-original-heegner-map-and-the-two-smallest-rotation-types.md",
+      "result": "results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md",
+      "title": "The thirteenth angle and the surviving rotation types",
+      "summary": "全旧标原微分的两个最小非零旋转阶为七与十三。"
     },
     {
-      "number": 1603,
-      "source": "notes/2026-12-10-the-least-parameter-field-and-a-linear-torus-dimension-for-one-native-ordinary-period.md",
-      "result": "results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md",
-      "title": "The least field and torus dimension for the actual number",
-      "summary": "单一真实对数项所需参数域包含原对侧六旋转商，乘法维数至少线性增长。"
+      "number": 1606,
+      "source": "notes/2026-12-10-the-real-structure-on-the-two-heegner-differentials-and-their-single-place-katz-comparison.md",
+      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
+      "title": "Real old vectors and the single-place comparison",
+      "summary": "固定真实结构给两原水平微分与两行Hermite导数的逐权交叉平方。"
+    },
+    {
+      "number": 1606,
+      "source": "notes/2026-12-10-the-serre-tate-hecke-depletion-and-the-integral-mellin-square-of-the-original-ordinary-katz-branch.md",
+      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
+      "title": "The full ordinary Hecke depletion and the integral Mellin square",
+      "summary": "普通Serre–Tate微分的去Euler测度平方比与原Katz比分歧仅为常单位和一次群元平移。"
+    },
+    {
+      "number": 1606,
+      "source": "notes/2026-12-10-one-primitive-hermite-ratio-at-the-first-weight-above-either-study-prime-and-the-complete-ordinary-horizontal-row.md",
+      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
+      "title": "The first Hermite ratio in either reduction type",
+      "summary": "两型首个Hermite比赋值减一等于目标水平系数赋值；比值赋值为一充分给原主部零。"
+    },
+    {
+      "number": 1607,
+      "source": "notes/2026-12-10-the-actual-cauchy-singularities-and-their-distance-from-the-algebraic-division-logarithms.md",
+      "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
+      "title": "The actual Cauchy singularities",
+      "summary": "Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代数对数极点的距离由真实同源给出。"
+    },
+    {
+      "number": 1607,
+      "source": "notes/2026-12-10-the-exterior-euler-formula-and-the-radial-sequences-of-one-fixed-theta-germ.md",
+      "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
+      "title": "One fixed theta germ and its exterior Euler formula",
+      "summary": "同一有理未除阶乘的形式芽给真实外域差，固定非零参数的径向收敛测出原一导消失。"
+    },
+    {
+      "number": 1607,
+      "source": "notes/2026-12-10-the-middle-annulus-trace-of-the-native-tangent-in-unramified-tame-samples.md",
+      "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
+      "title": "The middle annulus and unramified samples",
+      "summary": "同支中环常数项返回原一导，未分歧驯取样随阶给增长的精度。"
     }
   ],
   "entries": [
     {
-      "number": 1605,
-      "source": "notes/2026-12-10-the-same-divided-heegner-coefficient-at-every-sufficiently-large-inert-prime-on-a-common-quaternionic-curve.md",
-      "result": "results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md",
-      "title": "One quaternionic curve and the actual inert Heegner coefficient",
-      "summary": "以同一判别式十的曲线承载两条旧微分，把指定系数的判据扩至所有充分大的惯性素数。"
+      "number": 1608,
+      "source": "notes/2026-12-10-the-full-inert-and-split-conductor-one-field-in-one-elliptic-coordinate-and-its-integral-index.md",
+      "result": "results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md",
+      "title": "One elliptic coordinate for the full conductor-one field",
+      "summary": "所有充分大素数适用同一原点判据；一个真实目标椭圆坐标生成全首层，整数环统一至多损失七位。"
     },
     {
-      "number": 1606,
-      "source": "notes/2026-12-10-the-split-serre-tate-logarithm-of-the-tame-heegner-point-and-its-exact-local-index-on-the-original-curve.md",
-      "result": "results/R1606-the-exact-split-logarithm-of-the-original-heegner-point.md",
-      "title": "The exact split logarithm of the original Heegner point",
-      "summary": "原指定普通环面点的局部指数为秩一有限商半长加本原点局部指数，第p个水平系数为单位时原通常主部零。"
-    },
-    {
-      "number": 1607,
-      "source": "notes/2026-12-10-the-common-spectral-primitive-and-independent-antiderivatives-of-the-actual-ordinary-cylinders.md",
-      "result": "results/R1607-the-common-spectral-primitive-of-the-actual-ordinary-cylinders.md",
-      "title": "The common spectral primitive of the actual ordinary cylinders",
-      "summary": "真实测度各剩余类全部负矩的指数变换同时代数独立，无穷尾的预解式满足固定微分方程。"
+      "number": 1609,
+      "source": "notes/2026-12-10-the-ordinary-height-rank-counts-the-simple-growing-pairs-in-the-full-higher-weight-groups.md",
+      "result": "results/R1609-simple-smith-pairs-and-the-ordinary-anticyclotomic-height-rank.md",
+      "title": "Simple Smith pairs and the ordinary anticyclotomic height rank",
+      "summary": "普通处高权群中斜率一的增长对数恰为原反圆周高度秩的一半，至少有一对，无须假设原通常主部有限。"
     }
   ]
 }
