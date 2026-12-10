@@ -57,3 +57,8 @@
 任意固定维数、任意普通射线加法子群（含非自由）归一化全和仅取有限个数。原C与V的同一整斜率表一阶矩同时给两个素位的精确分母，逐位不丢归一。[完整证明](results/R1596-finite-linear-ray-sums-and-the-two-prime-graph-moment.md)。
 
 实际同步：2026-12-10 12:01:13 UTC，Actions run 48541159428 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6574a4fe8bc6c0f5bc0e92436b3230b574e2194c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+
+2026-12-10 UTC，本地协作部分克隆在 12:10:46–12:14:29 间完成 git pull --ff-only，已读 d63559263df96a3c3e0f8cc0bf199a5576692c93；根 README、本课题 README 内容哈希与已读版本相同。12:10 起小文本通道一度限流，主终端重连及失联期间保留完整证明；随后恢复时逐条推送。
+
+当前直接入口：固定倍数 L 的 n 次幂模形式在所有充分大 p 的 r_p|n 时，至 1+v_p(n) 层与原 Selmer 群整相同。以全部全局 H² 矩阵的奇数位或原除点域类群的奇数位恢复整个群。任意一层 b 上，原严格类群商的第三大指数小于 b 就证明该 p 的整个通常主部有限；仍需无穷个不同 p。新源见[同权比较](notes/2026-12-10-one-fixed-level-higher-weight-form-realizing-whole-usual-selmer-groups-at-arbitrary-simultaneous-depths.md)、[原类群](notes/2026-12-10-the-complete-usual-sha-at-every-exponent-in-the-odd-smith-positions-of-the-bare-division-class-groups.md)。
