@@ -21,3 +21,9 @@
 两个有理Cayley校正的分子公因子在非原生处全尺寸为零赋值，原生一导完全保留，原生坏位精确二次系数τ。可取同一不依赖stride的参数族，仍须付Lucas分母。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
 
 实际同步：2026-12-10 10:40:40 UTC，Actions run 48527429442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17b9c4939f70921ec93b1d57dba4223b87433d48**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1587补证：Two integral tame columns after one local regulator
+
+原单循环域补π处局部K₃平凡化。两真tame列在MW对偶成基，模h及此两列后逐层精确等于整个通常Sha[p^a]对偶。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
+
+实际同步：2026-12-10 10:42:36 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3cda0fad3cb255f7f6d75efcb8a5963e097cba27**；相对前次已读提交，根 README 与本课题 README diff 均为空。
