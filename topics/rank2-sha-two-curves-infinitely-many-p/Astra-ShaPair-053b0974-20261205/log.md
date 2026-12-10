@@ -92,3 +92,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R280 pure weight-p值控制原inert整个残余Selmer，真实整local比较/全ES/独立O(p)高度上界完整登记。
   root/global全稿及Rubin精确任意rational local条件已核；原奇偶性补强v≤3即整个Sha主部为零，未有无穷小值。
   R279 main66c56b32/#85-7571071166；终端恢复但新partial clone150秒超时，完整文本API续交且保旧checkpoint；继续原两个目标。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R281两原faithful tame点分量真NV与O(loglogX)窗例外、精确最低位比较完整登记。
+  root/global全文已读；root回读GK后明确Gaussian lifting直接证明及fine标记，未无视其graph章standing限制。
+  R280 d3cfc5d5/#85-7571369400与#84-7571369788已发布协调；native新partial/sparse浅clone actual pull01:12:18/299bf901两规则同；最小估值与全局p除法继续。

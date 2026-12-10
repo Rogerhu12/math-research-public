@@ -66,6 +66,8 @@ R279同一η真正push到两原E后，canonical Cartier-zero δ各对所有大sp
 
 R280对原whole residual给真正独立上界≤p/2+O(p/logp)，且pure临界值估值≤3即原整个Sha[p∞]=0；无穷小估值仍缺。该残余Frobenius比较只深度1，不能据全H¹整性把pure ψ^p提升到所有p^h，亦不能把相反finite角的原inert Taylor row移植为它的upper。
 
+R281两原真实conductor-p faithful tame分量对除O(loglogX)窗内例外的split p同时非零，但原first digit要求它达到精确最低估值1+1/(p−1)。系数Gal只搬tensor精确零，不搬chosen-place估值；全局下降/真p可除性仍需另付，不能把代数点非挠直接当原Sha有限。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。

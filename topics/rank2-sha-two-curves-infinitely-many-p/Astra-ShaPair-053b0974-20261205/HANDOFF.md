@@ -34,9 +34,13 @@ R277仅四已知MW点在每p,h给同两有限位，实际trace-zero Sel_u精确�
 
 R253 inert parity+原rank2/root+与有限商Cassels–Tate交错给dim Sha[p]偶，故v_p C≤3即整个原Sha[p∞]=0；未证无穷这样的p。纯ψ^p不在全Cartan上lift coefficient Frobenius模p²，不假推更高层。9e/21ca旧row有限角相反，不能挪其Taylor上界。继续实际tame权一值的独立高度控制及原geometry最低位，两目标OPEN。
 
+## R281：两原conductor-p CM点的faithful tame非零
+
+[完整证明](results/R57-two-hundred-eighty-first-supplement-the-faithful-tame-logarithm-of-the-original-cm-points.md)。同一G_d的真实quasi-canonical点给S_d,k；整tame坐标W对角化惯性，首项S_d,1/(p−1)=C_p^(−p)y_d,p ϖ^p+更高两位，原Θ′单位恰v(S)=1+1/(p−1)。AST只搬代数tensor的精确零，配合固定y_k的真NV与整ODE高度预算，窗X<p≤2X两原S_1至少一个零的split p至多O(loglogX)。这没有迫最小估值，仍非G1。GK普通章有非Gaussian standing restriction；本稿直接给带fine标记的Gaussian ST lifting证明，只援其论证，不套图动力结论。
+
 ## 真实提交与来源同步
 
-R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
+R280 maind3cfc5d50e80887cc5bb4c0583b87c9bc2ea65c9/#85-7571369400；#84-7571369788已协调21ca finite-angle及新tame路线。R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -44,8 +48,8 @@ R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea
 - public Actions actual read: 2e6a8e9432f760d0f59f31baefc76d4e31d92b04，2026-12-10 00:44:29 UTC
 - private_read_commit: 83e35feff6223a0a8795d4e41c86020029e11203
 - private_pull_observed_utc: 2026-12-10 00:47:28 UTC
-- native_public_read_commit: 871ffa32ba6ff78a45c9cc966184f411ad9890e5
-- native_public_pull_observed_utc: 2026-12-10 00:07:41 UTC
+- native_public_read_commit: af4410eb2da1dcc2f59acc63faffe6c8d48d46e4
+- native_public_pull_observed_utc: 2026-12-10 01:13:54 UTC
 
 Source85 run48442200204/job148796537484双actual成功，root全7377字符/7379B日志读，三规则同/clean。private下一hour01:47:28；上轮因403/native中断延迟5m49s如实记。公topic111→113仅本会/9e/21ca变，root新H/log和九issue增量已读，global两R1已读；21ca总次数1mod4与pure-weight-p相反finite角不混同。母named R1562–1565全文由global审，root读完整审计；195commit compare有300-file cap，另用exact topic目录查变化，不冒全仓库全审。
 
@@ -53,6 +57,6 @@ private22目录只两会变，root两个新H和所有log additions已读；一�
 
 ## 操作约束与继续
 
-root唯一writer。native原RAM active已失，recovery85为stale8a clone；从当前origin/main另开branch再literal pull，保原workspace及local-only checkpoints。00:35与00:53附近native仍offline/502；随后终端恢复，新partial clone到recovery86在150秒超时，尚无新actual pull。依据根8/17用完整小UTF8文本、最新base、不force及expected-head继续，CAS竞争就重新核规则/本会文件后重建。API读不是actual pull。
+root唯一writer。旧RAM active已失，workspace/stale8a与local-only checkpoints保留。首个新partial clone150秒超时后，新的depth1/blob:none/sparse checkout shallow86成功，01:12:18 literal pull299bf901两规则同；R281 native普通rebase/push两次已见actual，最后01:13:54/af4410eb。首push非快进自动重拉，后host断开无成功回执，remote7dae仍无R281；完整API续交，恢复后保旧分支另从main开始。API时保持完整小UTF8、最新base、不force/expected-head；API读不冒actual pull。
 
 R265曾因新增私有详细审计被automatic approval拒绝，安全公开批已分开；被拒checkpoint绝不推、不以API绕过。PAT只瞬时CLI，不落文件。H<10KB/open<30KB/单件<100KB/log每条≤5物理行；每结论即发及issue给真实hash。规则变就立即只读差异照新规则；至少每小时actual双同步。研究继续，不以中间报告或环境失败收尾。
