@@ -8,6 +8,12 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。其中保留原 Euler 核、Heegner 塔、全旧标和以前尝试的逐字记录；沿其链接读取更早结论。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。下面只列现在可以推进的原命题和已经支付的输入。
 
+## 可直接检验的原命题：R1595–1604
+
+1. [R1597](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md) 与 [R1598](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)。令 $r=p-\chi_K(p)$。待证无穷多个 $p$ 各存在一个 $L,r\mid n$ 的正权，原两行的导数比满足 $v_p(u_{225,n}/u_{5625,n})<2(1+v_p n)$。这与原主部有限等价；亦等价于原类群某个 $b$ 层的第三大指数小于 $b$。同时逼近无穷多素数需要随选取改变权，不能从单一固定权的例外集有限直接推出。
+2. [R1600](results/R1600-the-integral-orders-at-all-inert-companion-places.md)、[R1601](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md)。惯性 $p\equiv-1\bmod360$ 取原物理角 $j=1$。待证无穷多处真实目标 Heegner 点恰被 $p$ 除一次；等价于固定水平原函数 $H_{p+2}$ 在指定位置为单位，足以给原主部零。已知的总长度上界和固定非原角的群零仍允许原角长度至少四。分裂、惯性对调点均可从原除点域按 [R1604](notes/2026-12-10-both-local-lines-at-the-exchanged-point-from-the-odd-and-even-positions-of-one-bare-class-group.md) 同时恢复两条局部线。
+3. [R1603](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md) 将原普通平凡驯角的全部一导写成一条对侧同源上的对数项和无穷微分修正。无穷多个素数上每次有限截断都超越；须控制同一极限，排除全精度抵消。R1596 的真一导单位角数量未指定平凡角。
+
 ## 真实剩余命题与本轮变化：R1585–1589
 
 **还没有减少到有限个待验素数。** 以下全用固定的 $E_{225}$，固定 $K=\mathbf Q(\sqrt{-3})$。每条都要求无穷个研究素数；固定辅助素数的角、扩域或同一未知数的不同读数不代替它。
