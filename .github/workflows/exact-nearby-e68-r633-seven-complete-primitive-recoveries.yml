@@ -1,0 +1,158 @@
+name: Recover the full physical source by its two projected radial primitives
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exact-nearby-e68-r633-seven-complete-primitive-recoveries.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: '2'
+  OMP_NUM_THREADS: '1'
+  PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+  RULECHECK: |
+    cd "$GITHUB_WORKSPACE"
+    git pull --no-stat --rebase origin main
+    stamp="$(date -u +%FT%T.%NZ)"
+    head="$(git rev-parse HEAD)"
+    root="$(git hash-object README.md)"
+    topic="$(git hash-object topics/visible-flex-exact-nearby/README.md)"
+    printf '%s\n%s\n%s\n%s\n' "$stamp" "$head" "$root" "$topic"
+    mkdir -p "$RUNNER_TEMP/bk-rules"
+    file="$RUNNER_TEMP/bk-rules/$GITHUB_JOB.${RULE_SIDE:-joint}.$GITHUB_RUN_ATTEMPT.rules.jsonl"
+    jq -cn --arg t "$stamp" --arg h "$head" --arg r "$root" --arg d "$topic" --arg j "$GITHUB_JOB" --arg s "${RULE_SIDE:-joint}" --arg a "$GITHUB_RUN_ATTEMPT" '{utc:$t,head:$h,rootReadme:$r,topicReadme:$d,job:$j,side:$s,attempt:$a}' >> "$file"
+    test "$root" = b9484a599d60e395cafa7258690df32bca330fc2 || { git diff b9484a599d60e395cafa7258690df32bca330fc2 "HEAD:README.md"; exit 1; }
+    test "$topic" = 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 || { git diff 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12 "HEAD:topics/visible-flex-exact-nearby/README.md"; exit 1; }
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs
+            /topics/visible-flex-exact-nearby/notes/2026-12-06-e68bc6c3-R487-continuous-physical-residual-receipt.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-frozen-conformal-metric-data.json
+            /topics/visible-flex-exact-nearby/notes/*-amplitude-anchored-physical-foot-receipt.json
+      - name: Pull main and verify both rule texts
+        run: bash -euo pipefail -c "$RULECHECK"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify seven paired covariances, both true normal trials and their fitted supplements
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/science" "$RUNNER_TEMP/critical/input"
+          cp -a "$PHYS/." "$RUNNER_TEMP/science/"
+          cd "$RUNNER_TEMP/critical/input"
+          while read -r id digest; do
+            mkdir -p "$id"
+            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$id.zip"
+            echo "$digest  $id.zip" | sha256sum -c -
+            case "$id" in
+              16212781065) unzip -qo "$id.zip" '*rows.bin' -d "$id" ;;
+              16225684784) unzip -qo "$id.zip" '*full-material-coefficient-budgets.json.gz' -d "$id" ;;
+              16226792050) unzip -qo "$id.zip" '*actual-seven-shape-trial.npz' -d "$id" ;;
+              16312344737|16313022656) unzip -qo "$id.zip" '*interiors.npy' -d "$id" ;;
+              16313362212|16314485072) unzip -qo "$id.zip" '*values.npy' '*part.json' -d "$id" ;;
+              16346103792) unzip -qo "$id.zip" '*two-turn-complete-material-responses.json' -d "$id" ;;
+              16351601424) unzip -qo "$id.zip" 'read/corrected-bare-force-and-material-reactions.json' -d "$id" ;;
+              16354288415) unzip -qo "$id.zip" '*closed-material-low-flux-profile.npz' -d "$id" ;;
+              16365418586) unzip -qo "$id.zip" 'six-full-*.npz' 'actual-rule-pulls.jsonl' -d "$id" ;;
+              *) exit 1 ;;
+            esac
+            rm "$id.zip"
+          done <<'ARCHIVES'
+          16212781065 83d4cc596b97e52d71a8a7bd3af39e1a5fd9e1bd2b25ace5933488f2ebd5a987
+          16225684784 07ea4a7f76edb0ab2154ac2ba458e7f3323970a2c7c6c32bb33d0658258bae2a
+          16354288415 f0191a9dd5a949d835ea4470eb582719fe85647abe4f967434c152ff101da742
+          16226792050 07c678d4c123970020b0ba9bd9c60995a4913824bee782effb4f6334f3d58d7b
+          16312344737 a855ba9cab48977dd47cbd39296482f169c43a0daecb266d6734e1fcfd8c5b25
+          16313022656 ae3b4fb183637775a33c23bd2b7843841768908cd1bc4e2fb1725980525d7ceb
+          16313362212 f9046825469e514a6f7f56f69f24a3f3c8918ecfcc4bbf1c7bf8463af3835439
+          16314485072 0e6e567f8b5e91ae2010fff6d9ae253bdfdfdb388b60f19c31deeae03aabdebb
+          16346103792 d51abbe49dd6849bbfc6a3a5014e8868ab6d7121dbb0eaedbe2fc17a4791b3a7
+          16351601424 2cef1ef30b8343708c26c5e63d02038d035480b1cff626c1c97904ace0ad0347
+          16365418586 367893a2e213c13af52e1563247250f752f951bc44dc496cb138e5f18f079ae5
+          ARCHIVES
+      - name: Apply both complete source decompositions and the exact primitive bound
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/science"
+          while read -r digest name; do
+            test "$(git hash-object "$src/$name")" = "$digest"
+          done <<'PYTHON_OBJECTS'
+          2836334b638b8b1f127d444191107614d661ce81 material_terminal_all_radial_recovery.py
+          5112a18c30cfc272e68ad9c9f2ccb132dd09cd8b material_terminal_centered_scalar.py
+          d9166743a82fb24ba6fbbcb534c136121d0181ca material_terminal_complete_angular_sweep.py
+          fca5d07df8a6b778405e3afef10bf7bdb12335bc material_terminal_complete_dilation.py
+          bb87de8647bdf6e10e4dc6ef4e20fe806d6dc42c material_terminal_complete_element_observations.py
+          da228f02d993403c215cf056d8a242673f07b1cf material_terminal_critical_radial_flux.py
+          dc5716643dd4ced870c003d4b7b8b7e911e8db2f material_terminal_design.py
+          68f45f9bc5c09210dfb8d04c5aedcae1531a40c8 material_terminal_dyadic_blocks.py
+          9294e16e4fd467685041240e4bc79369bbc1d4fc material_terminal_envelope_inertia.py
+          7839ef79b944fb997abeee04131d7b2053c790c1 material_terminal_form_change.py
+          1a2e73737e8e80dc8efbaf8739199080d348713a material_terminal_full.py
+          be35538d5df46cc14ceb3e780df6f8242880abff material_terminal_joint_radial_border.py
+          2726127712dd1c5dcdf5a3e865b4b3aaed13e3af material_terminal_lift_residual.py
+          ea1deb1586b24dfd19626b03fb5be68013f3e35b material_terminal_load_budget.py
+          de8976f43aaf55c5580838669b9f8512a013432b material_terminal_matched_endpoint.py
+          52f3e3e889a3e1bc67c1783d76e9d3a4fa034b30 material_terminal_matched_segment.py
+          749521ecdc544b9fb434a70b53eb2d740ca44911 material_terminal_matched_source_merge.py
+          ebf14ea8e2e48d16e0d827a92a393bd8fca30a88 material_terminal_merge_backward.py
+          de852eea7fe6730356d4e0c68b87a2feff682e8d material_terminal_moments.py
+          ee3e75da0d372e2c26dd59bed1fffc6b578c061d material_terminal_p.py
+          182c47afa862409881b549dbda42bfbdde4377d9 material_terminal_panel_grid.py
+          ee759e37484250725fc98fb3f09be51e64e56af1 material_terminal_radial_complement.py
+          ebdb16988b2957ebab1c605a33b3832a35d0c4d4 material_terminal_segment_backward.py
+          9fe824d09532058e96dcf95a254e1b48713f93af material_terminal_selected_interface_gram.py
+          81efbf67356eab1bf6fb06b3f671b8b619f60d0f material_terminal_selected_segment_exteriors.py
+          00dfe8542c9801cd6f0b775611380b432db44ec7 material_terminal_signed_subspace.py
+          7c38c576d8d973dc72eec2783287661d781bee0d material_terminal_small_interiors.py
+          de80af73cf82c370332b997f8202ff843b918cbd material_terminal_wave_energy.py
+          47b791f39d0330fb21dec4616d222f3241dc5cdc r508_material_scalar.py
+          86e187b0b8e8927456aad890191a6957d1dea7cd r607_south_physical_dtn.py
+          8f1b9ac634d43ee78a0d10126b3c29b69efafea7 r623_joint_material_reaction.py
+          3aac8ee528d8310af8f3740701d851460bd0ba10 r623_parameter_and_field_skew.py
+          71e4b1efcad1fe6131d437e4fd664fe412817d47 r633_actual_two_regular_cap_responses.py
+          1b50c906c7c34e43c11dbdb208b1448d4328077d r633_closed_active_diagnostic.py
+          4972ae13af7c6d09bea5c5b6129f960666063ac0 r633_critical_six_radial_moments.py
+          af7c7248efec241ab86e9c883312e46fd9067e99 r633_full_critical_source.py
+          cca79c13031dd814c46f2a4dc21a5038d299c35d r633_matched_plateau_components.py
+          b0814492ed24262d1d9da7f2da67d5c7d41c0624 r633_material_radial_source_observations.py
+          da8727b8034ac09e2c04a5bf468dbf829864c039 r633_original_closed_low_flux_profile.py
+          78770e4d792a59fe3743bc1f65725398127e72f1 r633_original_material_moment_data.py
+          091c8a05ac6ca022e68cb6c68c8f97ec08a48122 r633_original_source_angular_contours.py
+          5aa1efa85c5c3ddac4feecb9371aa6f6c7c0ee86 r633_original_source_on_closed_meridians.py
+          8730a06f1a9015feee2fbb27af76f02d59c11bae r633_polar_collar_covariances.py
+          90dcbce6bda85954f75e7f13ebfb51d0ebca7cca r633_positive_kernel_radial_moments.py
+          804b54913a07efb5620cf3b94ae7052b2a369689 r633_projected_primitive_cells.py
+          e9d155c6bc016dbaf47bffd527e0d7498a6a681b r633_radial_primitive_bernstein.py
+          PYTHON_OBJECTS
+          python -m py_compile "$src/r633_projected_primitive_cells.py" "$src/r633_original_material_moment_data.py" "$src/r633_radial_primitive_bernstein.py"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          cd "$RUNNER_TEMP/critical"
+          python -u "$src/r633_projected_primitive_cells.py" input report
+          cp input/16365418586/actual-rule-pulls.jsonl report/preceding-13-original-pulls.jsonl
+          sha256sum report/*.json
+          cat report/primitive-recovery-on-seven-complete-source-elements.json
+          cp "$RUNNER_TEMP/bk-rules/"*.jsonl report/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: seven-complete-material-primitive-recoveries-${{ github.run_id }}
+          path: ${{ runner.temp }}/critical/report
+          if-no-files-found: warn
+          retention-days: 7
+

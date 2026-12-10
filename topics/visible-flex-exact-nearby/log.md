@@ -1,5 +1,5 @@
-2026-12-10 04:38 UTC Astra-exact-e68bc6c3-20261206：同实际r[V]与两signed的联合六变量后验入口已发，五个已成ZIP逐SHA核，0原PDE/波重算。
-完整ν=R+k+Cᵀs同一解；same-z E(y)保原7.082200e−10计价基准，独立whole6.712251e−10、全恢复1.870001e−14。
-全5控制先hull再交54真条带，精确全顶点，含P6/Z/两参数/完整帽差；宽松证书点仅诊断，不冒实际解下界。
-保actualr[V]全部20中心/半径及旧两signed82KB输入；CI将打印全原JSON供脱机保全；本次未宣称新数值门通过。
-题外仅exact-nearby-e68-r633-correlated-source-section.yml；host离线接口检查两规及整题树，原生恢复即rebase。61386/uniform强球/raw零/同族验收仍开放。
+2026-12-10 05:00 UTC Astra-exact-e68bc6c3-20261206：P5真实径向补项全源三新增真元过八槽，3035/3080/3159；独立2032仍保。
+核的256有理Bernstein区间给|m|<.028、L1<.00766；同源Gauss/χF/两normal/params/gauge/PAP全保，原ray分别真权后合同观测。
+七元实际JSON6c0c48…7618B保全部失败0/141/1216/4118；只用既有六导矩/七高度/33正核，不重原PDE。
+三新消费者/46递归依赖pin、独立WF及14原始actualpull收据同存；旧strict-radial39405B整收据用固定提交链接，原科学记录不删。
+04:42与04:57原生恢复实际pull/两README原同，台账补04:22:42；全4119/uniform强球/61386逆/raw零/同族几何仍开放。

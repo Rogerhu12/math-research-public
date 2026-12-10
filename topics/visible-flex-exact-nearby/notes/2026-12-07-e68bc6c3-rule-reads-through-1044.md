@@ -32,3 +32,13 @@
 04:23 host离线前，原生修复提交push非快进、随即rebase未取得完成收据。离线期间改用可用仓库接口，逐head检查相同两规则和整题tree，API检查不记作原生pull；恢复后继续实际pull并核规。
 
 - 2026-12-10T04:27:51.021734229Z；CI48472104251/148898627437实际partial pull --rebase @0bc6f336ef057dd93d0b3e41d879891497062914；两规b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，diff空，root亲读成功stdout。
+
+- 2026-12-10T04:22:42.450197+00:00；root原生actual partial pull --rebase @c90a898e436747d0e760ebf5e98342a9cb08ab9c；根/题b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，diff空。
+
+- 2026-12-10T04:42:30.269128+00:00；root原生actual partial pull --rebase @2db81915edb0f8da431ade76eb12592b0e30cede；根/题b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，diff空。
+
+- 2026-12-10T04:57:48.863263+00:00；root原生actual partial pull --rebase @4e5b3394796e772eec68e43c2dc497ca88feef2d；根/题b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12，diff空。
+
+七元原生13次与独立2032的actual pull逐项见[原始14收据](2026-12-10-e68bc6c3-R633-original-material-pulls-48470479.json)：原3521B/SHA256 85c0b89500b32c4d6a465f7371162a4f1d4bc1e0b9a5a0dc4f27147b99e82055；root已逐项读完整stdout，两规均同。独立2032项此前台账亦已登记。
+
+- 2026-12-10T05:00:05.477954+00:00；原生blob:none sparse实际pull --rebase @7dfcacd1b7902e92951e012403926934b61c9619；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。

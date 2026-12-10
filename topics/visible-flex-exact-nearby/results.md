@@ -40,3 +40,5 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - 共源四测试R=r[Y−QC]新消费者已提交，先原有号场相减再作用真实源；形成舍入、全部512+3607/两权/脉冲/原帽边界均保，须同新两signed实际读数合账，仍保旧whole上界。
 
 - R633 原完整B4源：[quarter权、纯双gauge恢复和实际四共源](notes/2026-12-10-e68bc6c3-R633-four-distributed-adjoints-on-the-actual-gauss-source.md)给held<6.766574e−10；r[V]实际五控已成，完整共同后验仍续。
+
+- [P5径向补项与七元整源](notes/2026-12-10-e68bc6c3-R633-the-radial-complement-of-the-complete-material-response.md)：原真6导矩/7高度/33正核，不重解旧PDE；精确核|m|<.028、L1<.00766。3035/3080/3159八槽均<.001，含北真turn；0/141/1216/4118仍超界。连独立2032共四处通过，全4119和uniform球仍待闭。三源及46传递依赖锁定、实际七元JSON与14原生读规收据随附；旧strict-radial整报告改固定提交索引，全部原JSON/执行/源不动。
