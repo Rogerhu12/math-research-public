@@ -1,0 +1,110 @@
+name: Original scalar comparison for both closed physical legs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-original-comparison-legs.yml'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PHYS: topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+    steps:
+      - name: Sparse pull and both rule comparisons
+        run: |
+          set -euo pipefail
+          git clone --depth 24 --no-checkout --filter=blob:none --single-branch --branch main "https://github.com/$GITHUB_REPOSITORY.git" work
+          cd work
+          git sparse-checkout set --cone --sparse-index
+          git read-tree -mu HEAD
+          expected="$GITHUB_SHA"
+          git cat-file -e "$expected^{commit}" || git fetch --filter=blob:none --depth=1 origin "$expected"
+          git pull --rebase origin main
+          echo "checked $(git rev-parse origin/main)"
+          check() {
+            if [ "$(git rev-parse "origin/main:$1")" != "$2" ]; then
+              git diff "$2" "origin/main:$1"
+              exit 1
+            fi
+          }
+          check README.md 6ca87415936647a893e6ea85735f96498077e27f
+          check topics/visible-flex-exact-nearby/README.md 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12
+          mkdir -p "$RUNNER_TEMP/physics" "$RUNNER_TEMP/inputs" "$RUNNER_TEMP/result"
+          for f in r634_rational_two_physical_cauchy_legs.py r634_original_comparison_legs.py r634_northern_phase_cut.py; do
+            git show "$expected:$PHYS/$f" > "$RUNNER_TEMP/physics/$f"
+          done
+      - name: Read the retained original force and physical intervals
+        env:
+          API_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,io,os,tarfile,urllib.request,urllib.parse,zipfile
+          from pathlib import Path
+          out=Path(os.environ['RUNNER_TEMP'])/'inputs'
+          pins={'physical-slopes.npy':'ff832e0317f504dbe70be15e72a8cfee4f73340f649110204bb67a5406d7586c','r607-wave-clock.json':'c6eb28248e8b582c2bbd546b21d5eede6c5f9ac228fc6a8135ea1b2e409ca599','negative-gauss-time-budgets.npz':'2108bec3c8b78f75db7dc8752d241a73500ddc6a8ff1c4a7482c33875f6afe9a'}
+          def scan(name,data,needed):
+              if not needed:return
+              if Path(name).name in needed:
+                  k=Path(name).name
+                  if hashlib.sha256(data).hexdigest()==pins[k]:
+                      (out/k).write_bytes(data);needed.remove(k)
+                  return
+              def wanted(n):return Path(n).name in needed or n.lower().endswith(('.zip','.tar','.tar.gz','.tgz'))
+              if name.lower().endswith('.zip'):
+                  with zipfile.ZipFile(io.BytesIO(data)) as z:
+                      for n in sorted(z.namelist(),key=lambda n:Path(n).name not in needed):
+                          if needed and wanted(n):scan(n,z.read(n),needed)
+              elif name.lower().endswith(('.tar','.tar.gz','.tgz')):
+                  with tarfile.open(fileobj=io.BytesIO(data),mode='r:*') as z:
+                      for h in z:
+                          if h.isfile() and needed and wanted(h.name):scan(h.name,z.extractfile(h).read(),needed)
+          class Redirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  ret=super().redirect_request(req,fp,code,msg,headers,newurl)
+                  if ret and urllib.parse.urlsplit(newurl).hostname!=urllib.parse.urlsplit(req.full_url).hostname:ret.remove_header('Authorization')
+                  return ret
+          op=urllib.request.build_opener(Redirect())
+          inputs=[(16441217131,'2c6e35c68f06fbb34b0799a57126fb974e7e7d29bf20089a42d63154c5bbe910',{'physical-slopes.npy'}),(16237197415,'c12b247ee93e6e59ed758408bba9dc12d53283a681308a06e0da8a8457b719e5',{'r607-wave-clock.json'}),(16244027785,'c70c196d604d6be3ad15b8b0e8b71164a986b8ede85ec9a5ff47f1dcf251c3af',{'negative-gauss-time-budgets.npz'})]
+          bare=[[16347330785,"dd02e99eecef4dda7a6e4c301f0d10ff31f02570a40e21e49278f3ffb2f2e488"],[16347300580,"30c3cd3fa95fdf3471138631335a51cda8025fad7e53531873f32ea180c21479"],[16346421392,"660eb0cb31c704de0e9f65263559df6876d9886435bf0f11943376e6efa438c3"],[16346177481,"b829032d2fcf80a83b101378ce1b654ea167d1342d9f80b527b6ca6f72be7e21"],[16345777703,"6dbced8f18e2cbf9796dd2ea3d3d07f74ad654222d78904000a30682d7cacad1"],[16345422318,"32d445bda53717ea53ee1c42adfda146245255841d70834990a1c1b62771b3f3"],[16345082695,"a18ec6f92e8a4c5f3d92f9ebb3b0aba1cb00688398c8d3088f3b04fa44a416bd"],[16344523224,"1dfd38157ce26162ee7d544291683787ba776c5b6b2fb62980c8a1e1bdcc6668"]]
+          for ident,digest,needed in inputs+[(i,d,None) for i,d in bare]:
+              url=f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{ident}/zip"
+              req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['API_TOKEN'],'Accept':'application/vnd.github+json'})
+              with op.open(req,timeout=150) as fd:b=fd.read()
+              assert hashlib.sha256(b).hexdigest()==digest
+              if needed is not None:
+                  scan('inputs.zip',b,needed)
+                  assert not needed
+              else:
+                  with zipfile.ZipFile(io.BytesIO(b)) as z:
+                      for name in z.namelist():
+                          n=Path(name).name
+                          if n.startswith(('bare-r497-material-','bare-r497-signed-head-')):(out/n).write_bytes(z.read(name))
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Price the whole actual closed immersion against the fixed original scalar
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.3.5
+          python "$RUNNER_TEMP/physics/r634_original_comparison_legs.py" "$RUNNER_TEMP/inputs" | tee "$RUNNER_TEMP/result/legs.json"
+      - name: Integrate remaining characteristic masses and real upper rates
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          python -m pip install --only-binary=:all: numpy==2.3.5
+          python "$RUNNER_TEMP/physics/r634_northern_phase_cut.py" "$RUNNER_TEMP/inputs" | tee "$RUNNER_TEMP/result/phase-port.txt"
+          sha256sum "$RUNNER_TEMP"/result/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-scalar-frame-legs-${{ github.run_id }}
+          path: ${{ runner.temp }}/result/
+          retention-days: 7
