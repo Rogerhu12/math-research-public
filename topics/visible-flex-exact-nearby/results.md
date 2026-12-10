@@ -89,3 +89,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两移动真实曲率角的入射压力](notes/2026-12-10-e68bc6c3-R634-the-two-incident-curvature-pressures-of-the-genuine-body.md)：增强源全正域实尾24576起南<9.74448e−9、北<5.11924e−10；须同图接负带。
 
 - **已证明** [R634 原节点共同357向](GAPS.md)：原根元节点357共同型：同一八维正子空间，真元内迹与全频余量仍待；余33296。
+
+- **已证明** [R634 两翼任意转折高度的真实作用](notes/2026-12-10-e68bc6c3-R634-the-positive-maps-of-arbitrary-moving-turning-heights.md)：沿原指定场及当前κ，全355起曲率角高高实部南>.684392、北>.070585；已计两真帽，尚须接负带。

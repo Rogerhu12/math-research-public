@@ -1,3 +1,4 @@
+import { pathToFileURL } from 'node:url';
 import { readFileSync } from 'node:fs';
 import { positiveReferenceCurvature } from '../2026-12-06-e68bc6c3-R487-positive-tail-supersolution.mjs';
 import { I,U,Z,add,sub,mul,div,log,exp,sqrt,sq,toFloat } from '../2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
@@ -45,7 +46,7 @@ const ut=D(M(86,exp(S(M(196,log(I(2))),M(-742,log(I('1.3'))),M(4353,h)))),minus(
 const remainder=M('19.64',S(M(jt,uh),M('2.09',ut)));
 lt(remainder,'1.56e-7');
 function evaluation(g){return root(D(4,minus(1,exp(M(-6,g)))));}
-function price(north,s) {
+export function price(north,s,chartOnly=false) {
   const pair=(a,b)=>I(north?b:a), wl=pair('.994','1.57'),wm=pair('1.013','1.612'),W=pair('.644','1.124'),g=pair('1.276','3.043');
   const kmin=pair(17,2),kmax=pair(25,28);
   const realF=pair('.004680','.001938'), phys0=M(2,wm,'1.62',S(D(M(80,L),sq(wl)),D(realF,W)));
@@ -80,6 +81,7 @@ function price(north,s) {
   const gap=minus(h,cutoff),head=S(1,log(I(7201))),x=I('.000007349'),xt=D('.000009877',gap);
   const outer=M(evaluation(D(gap,2)),remainder,rawTop),e0=M(rawTop,S('1.00000001',M(xt,head),M(x,10800,head)));
   lt(S(e0,M(xt,outer),D(M(2,x,outer),gap)),eTop);
+  if(chartOnly)return {north,s,L,wl,wm,W,g,kmin,kmax,jp,rx,az,ap,dz,dp,V,z,zb,xu,tu,Bx,nu,gam,ua,c,realF,qhi,wr};
   const jr=D(M(qhi,exp(M(realH,L)),root(wr)),M('.47',wl));
   function result(start,wide,body,real){
     const theta=D(minus(d,tiny),minus(cutoff,tiny)),f=M(start,exp(M(theta,log(D(wide,start)))));
@@ -94,5 +96,7 @@ function price(north,s) {
   const realGain=exp(D(S(M(2,log(D(1,m))),log(sup)),6));
   return {width:toFloat(s)[0],physicalDisplacement:above(d),coercivity:below(c),curvatureToPhysicalHeight:above(realGain),scaleCorrection:correction,raw:result('.004146',rawTop,pair('.00001952656','.00002472622'),'.003608'),enhanced:result('.005741',eTop,pair('.00001932713','.00002431834'),'.005741')};
 }
+if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
 const data=[false,true].map(north=>({end:north?'north':'south',curvaturePanels:curvatureBounds(north),rows:(north?['.00005','.00010','.00022','.00027','.000275']:['.00005','.00010','.00018','.00022']).map(s=>price(north,I(s)))}));
 console.log(JSON.stringify(data));
+}
