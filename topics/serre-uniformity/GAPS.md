@@ -81,6 +81,10 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+此前全部已证输入界及各自边界保存在[2026-12-10-gaps-before-minimal_quadratic_shell_and_first_jet.md](notes/2026-12-10-gaps-before-minimal_quadratic_shell_and_first_jet.md)；下方全部全局未付量词和结构缺口原样保留，旧结果不重计。
+
+**R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole**（已证明）：[完整证明](results/R2119-a-simultaneous-division-root-and-a-first-kloosterman-coefficient-at-every-pole.md)。全部二次范数权 ψ_m 同出一个显式根 Y，真极阶降至 D=(p²−1)/12；中心化后第一项是实 Kloosterman 和，原有理数给出模 b 的整多项式检验。3|D 时覆盖 q≡4,7 mod9 的禁极类。
+
 **R2119-every-large-order-principal-type-on-the-original-marking**（已证明）：[完整证明](results/R2119-every-large-order-principal-type-on-the-original-marking.md)。每个充分大阶的 F_p^× 角色 α，在 p² 惯性对 α,α⁻¹ 中均有实际正秩系统；非立方 J 的三邻、满模四的四邻各迫该型至少一个正号双中心乘积零。含整 J，低层在 p 处分歧亦可。
 
 **R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies**（已证明）：[完整证明](results/R2119-many-positive-sign-octahedral-zeros-from-original-three-or-four-isogenies.md)。非立方 J 的三邻、满模四的四邻分别迫 ≫p/log p 个非 CM 活跃 p² 系统，整 J 同样适用。三维表示在 p 未歧时各得正号双中心乘积零；四固定 CM 比较的四邻无须另假设。
@@ -98,152 +102,6 @@
 **R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant**（已证明）：[完整证明](results/R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant.md)。每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
 
 **R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。
-
-**R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole**（已证明）：[完整证明](results/R2119-the-quadratic-norm-shell-unit-at-both-signs-of-an-original-pole.md)。二次范数权 ψ₂ 的实二次范数一值，所有真极上的阶精确为 ±L m_q，L=(p²−1)/4。惰极也有实际禁素类；固定值在相容进位中比例≤96/(p²−1)，无第二异常层。统一有理量 C 读出全分母同余。
-
-**R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side**（已证明）：[完整证明](results/R2119-a-first-differential-at-every-genuine-cubic-contact-on-one-original-cardano-side.md)。p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都迫 vℓc≡vℓJ mod3 的指定单侧 A_c 正秩。以实际 CM 微分、椭圆 theta 群和 Wronskian 计数去掉接触素数大小限制，含整 J。
-
-**R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities**（已证明）：[完整证明](results/R2119-curve-independent-forbidden-split-poles-and-global-denominator-tuple-densities.md)。每个 p>37 都有只靠 p 的正密禁止分母素数集及两组各自过筛但不能共存的素数。无 Vandiver 或 K 限制，s 个 q≡1 mod p 真极的联合密度上界为 p^d(np^{-L})^s，L≫p/log p。
-
-**R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields**（已证明）：[完整证明](results/R2119-no-class-three-field-and-mandatory-splitting-sets-for-arbitrary-rotation-fields.md)。商域类数三的 17 对全部排除，合并类数二、四知 h=1 或 h≥5。对任意类数给出必有分裂素数的探针组，允许分歧；41、53 的高阶 p 主部也覆盖。
-
-**R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels**（已证明）：[完整证明](results/R2119-genuine-supersingular-frobenius-in-the-joint-complex-conjugation-class-of-the-original-levels.md)。任一原非 CM E、任意奇 n 和任意 m，存在无穷多真好素 q 满足整数迹零、−q 模 m 为单位平方，且 Frobenius 在真实模 n 像内共轭于 t·复共轭，tI 本身属于该像。全部原异常层可同时取；无最小 q 上界。
-
-**R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product**（已证明）：[完整证明](results/R2119-many-trace-planes-and-the-class-number-divisor-in-the-whole-enhanced-product.md)。所有同一实际 K、h(K)>1 的增强层乘积 P 满足有效 h(K)P≪_ε D^{1+ε}。因此 P≪_ε D^{1/2+ε}；整 j 或全部极阶含实际层积平方时，实际层积 ≪_ε D^{1/4+ε}，后二者用 Siegel 不保证有效。
-
-**R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units**（已证明）：[完整证明](results/R2119-all-class-number-four-cartan-quotient-fields-are-excluded-by-global-cyclotomic-units.md)。全部原 p>37 的商域类数四无条件排空。由 ψ₃ 真值构造绝对圆单位坐标，真极处同余保证赋值可除；惰性 q≡1 mod p 的外反射穷举使七对的公共向量全空，不限分母。
-
-**R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia**（已证明）：[完整证明](results/R2119-the-original-1728-numerator-determines-every-rotation-field-without-restricted-quartic-inertia.md)。J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余类的实际商域统一为 Q(√−sf|s|)；一般情形精确确定奇素差集和二处条件。共同分歧 q≡1 mod4 还给全部这类层积的同一高斯坐标整除。
-
-**R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner**（已证明）：[完整证明](results/R2119-one-prime-across-class-numbers-two-through-four-and-no-class-one-partner.md)。跨所有实际商域，类数 2 至 4 的原 p>37 合计至多一枚。一旦出现，其他原 p 的商域类数全都至少五。整 j 仅余类数一或至少五。
-
-**R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes**（已证明）：[完整证明](results/R2119-the-mixed-trace-lattice-for-discriminant-minus-eight-and-all-unshifted-moving-cube-classes.md)。实际 K=Q(√−2) 的 3∤v_pJ 原异常素，必有另一 q≥5 的正非三倍接触，容许任意四次支。故任意商域、二挠号，若 J 非立方且立方类支撑于 6p，J−1728 在 ≥5 无正奇赋值，则全部 p>37 满射。
-
-**R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side**（已证明）：[完整证明](results/R2119-an-effective-three-point-fiber-for-integral-invariants-on-either-original-cardano-side.md)。原 K=k₂=M 且 j 整时，任一真实 Cardano 比较曲线秩零即落在只依 p 的固定非恒定映射的 18 点原像；除立方类 1、4 外仅需三点。给出终止构造，不要求先求秩或给定比较类，尚无统一排空。
-
-**R2119-a-homogeneous-determinant-for-all-actual-levels-over-a-moving-rotation-field**（已证明）：[完整证明](results/R2119-a-homogeneous-determinant-for-all-actual-levels-over-a-moving-rotation-field.md)。同一变动商域 h(K)>1 的全体原增强层积 P≪_ε D^{b+ε}，b=e/gcd(2,e)≤6；最坏从 9 降到 6，整 j 的实际层积从 9/2 降到 3（均带 ε）。不限制分母，D 仍可增长。
-
-**R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison**（已证明）：[完整证明](results/R2119-both-cardano-sides-in-the-original-double-depth-cm-comparison.md)。原 K=k₂=M 且有极时，同一 H 同时约束 A_{b/U}、A_{b/V}：全深两侧有理秩正，浅层两侧各新增至少 2(p−1) 维。零 p-Selmer 强迫某浅极阶为 6p 倍，若分裂则 q≥3p²−3p+1 且 U、V 均为当地立方。
-
-**R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one**（已证明）：[完整证明](results/R2119-common-ramified-signs-and-the-seven-class-number-four-candidates-at-depth-one.md)。实际类数四域：由所有分歧理想的一致符号得到仅七个必要 (D,p) 对，各必有极且极阶公因子的 p 赋值恰一；同一 E、同一 K 至多一个 p，未证存在。
-
-**R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field**（已证明）：[完整证明](results/R2119-a-trace-plane-and-a-near-linear-discriminant-bound-for-every-nonprincipal-rotation-field.md)。每个类数>1 的真实商域，D=|disc K|，任一原增强深度 p^k≪D log⁶(2D)，有效。若 gcd(12,所有选定 p+1)=2 或几何惯性指数整除2，整组增强积亦受此界。整 J 的实际单层 ≪√D log³(2D)。
-
-**R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field**（已证明）：[完整证明](results/R2119-one-common-quadratic-row-on-all-actual-cartans-with-the-same-moving-field.md)。所有同 K 原 p 的局部有限惯性指数 e 整除 gcd(12,各 p+1)，e 偶时 e/2 次符号在主理想比上共用。h(K)>1 时增强深度积有效 ≪D^(3b/2+ε)，b=e/gcd(e,2)≤6；全积最坏指数降到9+ε，整 J 的实际层积降到9/2+ε。
-
-**R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime**（已证明）：[完整证明](results/R2119-a-second-positive-odd-contact-at-every-original-eisenstein-quartic-prime.md)。商域 M=Q(√−3) 的异常 p>37 若 v_p(J−1728) 正奇，必有另一个 q≥5 也使 v_q(J−1728) 正奇。不限二挠号、原分母和 J 的三次接触。
-
-**R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths**（已证明）：[完整证明](results/R2119-archimedean-grouping-of-same-class-primes-at-all-actual-depths.md)。任意 h(K)>1 的原旋转域，同类裂素同层计数给 T/t≪√D log³(2D)。按复角分组，全部增强深度积从 D^(24+o(1)) 降到 D^(18+ε)，以 1/gcd(12,p+1) 加权的积 ≪D^(3/2+ε)，有效；任意原分母。
-
-**R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign**（已证明）：[完整证明](results/R2119-another-positive-cubic-contact-at-every-gaussian-own-prime-and-all-moving-classes-for-eisenstein-sign.md)。每个原 Gaussian 异常 p>37 若 3∤v_pJ，则必有 q≥5 异于 p 且 v_qJ>0 非三倍，任意二挠号、V、分母。因而二挠号域 M=Q(√−3) 下，J 立方类由 2,3,p 生成则 E[p] 全满，27 类全排，不限商域。
-
-**R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class**（已证明）：[完整证明](results/R2119-quaternion-inertia-and-the-only-remaining-gaussian-case-in-an-unmarked-moving-prime-class.md)。二挠号域 M=Q(√−3)，[J]=[2^a3^bp^e]、e=1,2，不设 CM 匹配。全排十六混合类；余者 K=Q(i)、p≡35或71 mod72、原二分域 M(∛p)，J=1728(1−y²) 且 v₂y,v₃y≥2、可令 1−y 为有理立方，二处惯性 Q₈。
-
-**R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign**（已证明）：[完整证明](results/R2119-a-short-norm-for-the-original-eisenstein-quotient-with-moving-binary-sign.md)。原 J 非立方、V=1、异常商域 Q(√−3)，二挠号任意。每个实际深度 p^h 满足 p^(2h)<24S 且必有 l∤6p、3∤v_lJ；有共同奇数层 Mordell 比较时同时适用整个 P。S 为 J 全部非三倍赋值素数之积。
-
-**R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match**（已证明）：[完整证明](results/R2119-an-outside-nontriple-valuation-for-each-eisenstein-level-without-a-binary-match.md)。原 E 的二挠号域与异常 p 的商域同为 Q(√−3)，则必有 l∤6p 且 3∤v_lJ。不另假设任何 CM 模同构。任一共同奇数层 P 的 Mordell 比较亦迫 l∤6P，不需二标或配对。
-
-**R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons**（已证明）：[完整证明](results/R2119-noncentral-ordinary-marks-force-a-unique-extra-invariant-in-the-four-full-comparisons.md)。四个满6p CM比较，q=(d+1)/4，p+1=q^a n。ω(n)有界且⟨q⟩包含某有界模数核（如固定素支撑），不限制a。充分大p时全体原有理点在q仅≤4个射影标记；若有非中心标记，则恰一个额外 J，v_q(J−j_A)=1，所有该 J 的标记有同一平方。全中心情形仍未排。
-
-**R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts**（已证明）：[完整证明](results/R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts.md)。非 CM 原 E，J 非立方且 q≥5 时 3|v_qJ、J−1728 的正赋值皆偶，则所有 p>37 满射。二挠号可变、含奇阶极、不需 CM 匹配。若二挠号域为 Q(√−3)，连同 R2005 全部九类均排。
-
-**R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels**（已证明）：[完整证明](results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md)。实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
-
-**R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison**（已证明）：[完整证明](results/R2119-arbitrarily-many-original-denominator-primes-in-the-unramified-at-three-eisenstein-comparison.md)。K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单位平、二处真三次且 p 端差为非平三次时，把 δ_k 加入扭角。种子 a≤p^(1−ε) 上，任加同一正密度类的任意非空有限集作真实导子均排除。新素满足 1 mod p 且在 M 分裂，允许真极；类独立于种子。
-
-**R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes**（已证明）：[完整证明](results/R2119-the-actual-three-line-character-excludes-all-coefficient-supported-noncube-classes.md)。实际共同 Eisenstein 2P 比较中，非立方 J 的立方类必含 P 外素数；包含任一单独 p 的 p、p² 两类，p≡−1 mod9 也全排。另排 {2,3} 支撑八个非平凡类。S 为立方类素数积时，三处未歧 P²<24S，分歧时用两个互补整元及有理平移给显式 P²≪S^(4/3)。
-
-**R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison**（已证明）：[完整证明](results/R2119-a-dyadic-three-isogeny-fixes-the-numerator-disk-and-the-signed-side-of-the-original-eisenstein-comparison.md)。真实 Eisenstein 2P 比较必有 M≡±24N mod512 且 v₂J≥13。r=v₂W，三处野时 s=χ₁₂(N)sgn(r)；即使三处不野，3∤r 时 s=sgn(r)，确定同一六次类。由此排整组，另在 p≡5 mod12 的真缺陷三情形加模八限制。
-
-**R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes**（已证明）：[完整证明](results/R2119-both-original-wild-cubic-marks-and-arbitrarily-many-eisenstein-conductor-primes.md)。实际 K=Q(√−3)、3∤vₚJ，三处真野分歧的相消角与裸角。3^(e−1)c≤p^(1−ε) 的种子上，可从同一正密度类任加有限多导子素因子，仍 h(J)≪p^(2−ε/4)log²p，Σ_{r≥p}h_r=1 且 log den(J)^(1/p)≫p^(1/3)。全部真极的 p 次根及导子处全部正接触各整除仅依 p 的整数；裸角不需满惯性。
-
-**R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test**（已证明）：[完整证明](results/R2119-at-most-two-invariants-per-marked-ideal-and-the-one-bad-prime-test.md)。三处未分歧的负判别式二阶点三次数域内，固定本原标记理想且 v₃J>0 时至多两个 J（单位检验可降至一），容许任意极深。单坏 q≡19 mod24 必有范数二迹零主生成元，3∤h(−q) 时每 q 至多两值；q≡7 mod24 给实虚两侧指定消类和四次主理想排除。
-
-**R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers**（已证明）：[完整证明](results/R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers.md)。任一已供的真实秩零尖点分量、φ 在 C[t] 非平凡时，全部 q≥5、q≠p 的真正匹配正接触乘积（全赋值）整除一个显式整数。单张 log≪p² log p；遍举所有标准资料的统一整数 log≪p¹¹ log p。未修剪的纯主分裂类适用，含 q|(p²−1)，无互素余部和原分母限制。未排除完全落在容许因子内的输入。
-
-**R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences**（已证明）：[完整证明](results/R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences.md)。同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
-
-**R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences**（已证明）：[完整证明](results/R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences.md)。已证存在一个正密度素数类，对 d=19,43,67,163、任意正指标 r 同时排除 B_{d,r}=Z^p>1（p 充分大）。5 的公共 Frob 类在后三域惰且满 6p 比较只留 j(A_d)，首域分裂；另有 13 的类在首域惰且亦只留参考 j。仅四条原序列及指定素数类。
-
-**R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks.md)。四条固定 CM 比较满足全旋转对数卷积恒等式，含非本原角且不除 p+1。单盘上的 U₁,V₀,W₂ 由模 d 二阶导数和模 d² 常数得到；P=U₁V₀、Q=U₁W₂。P∉F_d Q 则仅参考 j；Q≠0 至多一个额外有理 j 和一个大素指标。实际 B_r=Z^p>1 必有 P=λQ、λ∈F_d^×、λ²=b_A⁴(r/n₀)²。未证所有 p 非退化。
-
-**R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells**（已证明）：[完整证明](results/R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells.md)。原满惯性四次 8|p+1 或三次 9|p+1，K 任意，实际匹配导子为种子 c 乘指定分裂类任意有限积。√D c≤p^(1−ε) 时不限制互素余部 b，整与非整均 h(J)≪p^(2−ε/4)log²p；同 E 的 r≥p 全部异常深度恰为一。D^(3/2)c≤p^(1−ε) 时整支全排；m=4b 或 3b 满足 C m²φ(m)²log(2m)<log p 时弱界迫整、强界全排。
-
-**R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md)。同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。
-
-**R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three**（已证明）：[完整证明](results/R2119-one-normalized-eisenstein-companion-for-all-matched-levels-at-a-wild-three.md)。同一原E上不同p^h逐个有共二标的j=0比较时，若W在三处非立方，归一后全部参考为同一Q同构类，真严格辛合至2∏p^h，无U或极支上限。一般W至多两类c、1/c；任分裂q上W非立方时较小整组积<2√q。M≡N≡1(mod7)先定真实方向，单端M+24N有一分裂接触ℓ使(N/ℓ)=−即全部此比较排除。余下同一参考正标记尚未绝对排。
-
-**R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator**（已证明）：[完整证明](results/R2119-a-weighted-support-bound-for-the-whole-residual-conductor-operator.md)。任K的满惯性匹配导子a=a₀∏q：整个残余导子算子（可除与探针交换的可逆因子）若在完整标记格写成Hecke普通单项式之和，令Z=a₀乘各必需角色中最大的非零指标和，则√D Z≤p^(1−ε)逼整、D^(3/2)Z≤p^(1−ε)全排。每个T_q由同一T_r替代时Z≤a₀σ₁(r^m)，固定K,a₀,r可排m≤(1−ε)log_r p的任大素数；分裂型和水平相位毋须匹配。并非一般导子都有低成本表示。
-
-**R2119-clean-residual-hecke-columns-at-larger-initial-conductors-and-arbitrary-final-conductors**（已证明）：[完整证明](results/R2119-clean-residual-hecke-columns-at-larger-initial-conductors-and-arbitrary-final-conductors.md)。满惯性有限乘积排除的初始导子c（反侧锚时含b）范围扩到√D c≤p^(1−ε)逼整，D^(3/2)c≤p^(1−ε)排所有原J。固定K时c可近线性增长，固定p仍可任加指定类中任意有限多个素数；原混合分裂/惰性、反侧锚、纯t角、野二反射和多层共类的前件各自保留。移动D用Siegel；未排任意新增类。
-
-**R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime**（已证明）：[完整证明](results/R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime.md)。j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层积P<2√q；q可不在接触支撑，含分歧三循环，不假设W在三处非立方。q≡1(mod12)直接消未知号，13处给全p排除；两个7(mod12)给联立行。N非平方时第一类合格测试素密度1/12，但其最小素随两类变化，未付绝对界。
-
-**R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison**（已证明）：[完整证明](results/R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison.md)。原E₀[2P]与同一j=0参考比较，J=1728−3(M/N)²：一次3同源选择使[D*]=[±N]，全2P严格保配对；W=(24N+M)/(24N−M)在Q₃非立方时强[D*]=[(N/3)N]。两端各有一个分裂正接触q使((N/3)N/q)=−1即排全部此类原p；若有p≡1(mod4)，两端亦可用惰素。无全局四挠同标及极阶四整除前件，允许任大极与接触；其余输入未排。
-
-**R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors**（已证明）：[完整证明](results/R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors.md)。任K、任满三/六次或四次惯性且反侧与原分母任意：a=a₀∏q，新增素在完整标记格mod t的T_q若为普通Hecke单项式的线性组合且首项整数L_q>1，则Da₀∏L_q>p^(1/2−ε)。一个小素r的同一类可重复替换、事先不依K或种子，任有限层共用，不要求q与r分裂型或水平边相位相合。新增数随p可达对数阶，含Gaussian与Eisenstein无反侧、p+1余部无界的层；固定p不主张任意个。
-
-**R2119-pure-primary-characters-and-a-wild-discriminant-reflection-at-the-original-full-inertia-level**（已证明）：[完整证明](results/R2119-pure-primary-characters-and-a-wild-discriminant-reflection-at-the-original-full-inertia-level.md)。满惯性导子有限乘积排除再去两处限制。p+1=bt^v、(b,t)=1且b有固定上界时，任K、任反侧导子均有共同分裂类，Da₀≤p^(1/2−ε)，固定p允许任意多新增因子；不假定该形素数有无限多个。四次K=Q(√−2)更不限制p+1，分裂与惰性两类可任混。v₂(D)=3的野反射可在多个不同层同时使用。尚不含−4、−3在各自剩余特征的所有层。
-
-**R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels**（已证明）：[完整证明](results/R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels.md)。匹配导子有限乘积定理可取任意单位群和任一d|D、d≠t（含2）。p≡−1(mod12)时还可不用d：若反侧导子b有q₀|b、q₀≠t且Da₀b≤p^(1/2−ε)，从q₀最后单位群指定一个正密度分裂类，排除a=a₀乘该类任意多个不同素的全部原曲线。显式互素条件下，任意有限个不同层可共用一类、独立选各自有限子集，层数及新增因子数均无预设上限；不推出无限列表共用或一般导子排除。
-
-**R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels**（已证明）：[完整证明](results/R2119-the-external-eisenstein-unit-and-the-separation-of-full-original-cartan-levels.md)。实际商域M=Q(ζ₃)的满惯性层p必有p外可见三次单位贡献。可见集W有一/二元时，其中实际M系数素的惯性指标分别为三/一。|W|=3时两枚满惯性系数必对应不同实际扭；以U₀计q≥5、q≡±1(mod9)的正非三倍接触，κ=(4/3)e^(2/3)（θ=1则加倍），得p₁p₂U₀≫min(m₁,m₂)^(κ−ε)，三枚满层m₁≥m₂≥m₃则p₁p₂p₃U₀≫(m₂m₃²)^((κ−ε)/2)。可再删小分裂素；不限制原分母，不覆盖一般孤立大层。
-
-**R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level**（已证明）：[完整证明](results/R2119-excluding-arbitrarily-many-split-conductor-primes-from-one-frobenius-class-at-every-full-inertia-level.md)。每个充分大、满Cartan的三/六次或四次惯性原层p，K单位±1且有奇d|D、d≠t，Da₀≤p^(1/2−ε)时，指定一正密度split类，排除匹配导子a=a₀乘该类任意有限个不同新素的全部原有理点。固定p素因子个数亦无界；四次可同一证明任意混入指定inert类。p≡−1(mod60)的split类可独立于a₀。以真实标记格单位子式、共同残余块、同尖反演、整算子和双反射消挠完成，未删除p-only候选点；任意其他导子仍未全排。
-
-**R2119-positive-shifted-contact-at-every-original-quartic-own-prime**（已证明）：[完整证明](results/R2119-positive-shifted-contact-at-every-original-quartic-own-prime.md)。任一原异常p>37若v_p(j−1728)为奇数，则V_ext/√Disc(K)>p^(1−ε)，V_ext只含q≥5、q≠p的正奇1728接触。真实匹配四次导子满足Disc(K)c≈V_ext；非整支用单匹配界，非高斯整支用旧二分点判别式界。新高斯整支在原复尖选同一物理角色，以带权下降Gram的多Hecke系统、整有理分量压缩、两枚反射Frobenius及原高度下界完成排除。任意极、三次支与所有K均容许；V_ext仍可能增大。
-
-**R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields**（已证明）：[完整证明](results/R2119-simultaneous-comparison-with-fixed-cm-curves-on-the-remaining-two-division-fields.md)。固定二分点域的两类剩余情形在每个充分大的真实层P=p^h，都迫原E的某个有理二扭满足E′[2P]≅A[2P]：五个类数一域各一个固定maximal-CM A，纯三次域仅A_b/A_b²。ν=λ/ψ的十二次幂为1，ν²只在固定有限S分歧，有限非单位相位由split素的非零整迹范数剔除；再以二挠奇偶迫同2P。固定二挠号域的p≡1(mod3)整层积有效界仅余这五个比较。已有Anni–Siksek的首层有限CM列表不重计；固定CM比较本身不作排除。
-
-**R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime**（已证明）：[完整证明](results/R2119-a-positive-cubic-numerator-bound-at-every-original-cubic-own-prime.md)。任一原异常p>37若3∤v_p(j)，不论满/三次小Cartan惯性、二三处型、外四次惯性及有理分母，都有√Disc(K)·A₊^(p)>p^(1−ε)；A₊^(p)只含q≥5、q≠p的正非三倍j赋值素。实际匹配三次导子介于A₊与18A₊之间。小惯性p≡11(mod12)以全部杀二角色和真实CM/Steinberg商付同一μ12恒等式，去掉旧bc门槛的b；整支接R2086/R2092。D和正分子积仍可任大。
-
-**R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions**（已证明）：[完整证明](results/R2119-all-original-cartan-levels-at-a-fixed-two-division-field-outside-the-eisenstein-and-conductor-two-exceptions.md)。固定原二分点三次域F，以真实全深十二次主理想式和三循环Frobenius奇迹，得到可计算整数B(F)，整除所有原曲线各异异常素数达到层p^a之积；任意有理j、原分母及实高度均容许。仅留下K=Q(√−3)的纯三次正规闭包，以及K=Q(√−m)、m=11,19,43,67,163且T=H₂(K)的五个特定域。非主类及其余类数一情形逐一有明确非零整数见证；不声称这两类剩余域已排除。
-
-**R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes**（已证明）：[完整证明](results/R2119-only-the-matching-external-inertia-bounds-a-nonintegral-original-curve-at-large-full-additive-primes.md)。原曲线非整有理j、满Cartan三次/四次/六次own惯性时，仅以匹配阶的真实外导子c即得显式Pi界及p≪ε(Disc(K)c²)^(1/2+ε)，另一阶外导子完全任大。p≡11(mod12)选择同一μ12限制的全部实际行；十二项关系的定量Weyl独立性给绝对门槛P*=(2000·145^5·259^3+1)^4。常数移动K时可无效，仍非全曲线绝对界。
-
-**R2119-the-genus-three-fermat-twist-carrying-every-original-line-over-its-own-field**（已证明）：[完整证明](results/R2119-the-genus-three-fermat-twist-carrying-every-original-line-over-its-own-field.md)。每个原异常p>37（任整/非整j）在Q上构造光滑genus3扭Fermat曲线 Tr_T/Q(d^ε z⁴)=0，d=disc(f)/f′(e)。有真实P_U∈F(Q(U))且Q(P_U)=Q(U)，不添二分根域；显式对称j-map恢复每个目标。全八级共同盘保留完整n=p+1忠实一阶项，Jacobian三sign商范数和=[2]，故原Jac(D)含全部Q(ζ_n)及反射半rank，不损失先前选二线可能的3倍角。固定整个(T,[d] mod Q×T×⁴)时，由原有理点及Faltings给所有原J有限、所有异常p有界（非有效）。变量T和第四次类仍未统一；此为新原点目标与准确固定数据消费者，不宣称绝对界。
-
-**R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes**（已证明）：[完整证明](results/R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes.md)。原满normalizer、满Cartan惯性、own-p缺陷3/6：全部p>37，完整实际三次角色族只要逐一满足Pi准确稳定/误差门或另有真秩零商，则原j必整数。p≡5(mod12)只需匹配c₃；p≡11(mod12)至多c₃和c₂c₃。两个固定六项旋转的Newton斜率互不相交，30列右乘adjugate造非零Laurent C、次数宽≤56；真q处torus特征行须support≤56却≥ceil(2p/3)，故p>83矛盾。53/71由已付9|n维数论证，41/47/59/83由单次公库Actions全圆整数norm-gcd证书排全部q>p+1；无选频率或换剩余嵌入。覆盖浅三次3∥n并合并此前9|n整性，不把两者重计为不同原点覆盖。仍未排整j或全部导子范围。
-
-**R2119-integrality-from-the-matched-cubic-eigenspaces-of-the-original-full-inertia-twist**（已证明）：[完整证明](results/R2119-integrality-from-the-matched-cubic-eigenspaces-of-the-original-full-inertia-twist.md)。满三次/六次own惯性且p≡8(mod9)：对每个实际s≡1(mod3)匹配cuspidal类型有真非零中央值，即原j为整数；每真导子通过已付Pi稳定/误差门即可。p≡17(mod36)仅需匹配a₃、另一类a₂任大；p≡35(mod36)至多a₃与a₂a₃。固定原CM-order的整Brandt算子替换给全族角色同时非零，故单一a₃情形的任大替换素数组合在删除有限例外之前即整。全Mellin投影Πη秩一位于阶3旋转平凡奇块，而六项算子奇左核唯一可能线在非平凡块，得同一原分母剩余域矛盾。无局部depth、类数或原分母限制；整j与任大全部匹配导子仍未排除。
-
-**R2119-replacing-every-prime-of-a-fixed-cm-order-by-arbitrarily-large-primes-at-full-cartan-inertia**（已证明）：[完整证明](results/R2119-replacing-every-prime-of-a-fixed-cm-order-by-arbitrarily-large-primes-at-full-cartan-inertia.md)。先固定任意无额外单位K、导子因子数k和t-admissible参考a*；除显式B*=6D a*|disc(H)H(0)H(1728)|的有限p外，每个允许inert满惯性层p（含浅三次p≡2,5 mod9及浅四次p≡3 mod8），各位置都有正密度Chebotarev素集，任意替换为其中任大素数后准确原周期仍非零，给真秩零商与有效p-only有限原j名单。实际Ω的prime-to-t角色χ完整保留；清除特征零特征基及逆矩阵分母，以足够高t-adic有限Galois商保证整个可能非半单Brandt格算子同余。删有限例外导子素数后全部组合原曲线（整/非整j）排除。K=−7实际原始角色全存在；量词是先k后p，再任大各导子素数，并非单一p上任意k。
-
-**R2119-full-quartic-inertia-with-unbounded-cartan-discriminants-and-matching-conductors-at-every-level-seven-mod-eight**（已证明）：[完整证明](results/R2119-full-quartic-inertia-with-unbounded-cartan-discriminants-and-matching-conductors-at-every-level-seven-mod-eight.md)。每个p>37、p≡7(mod8)满四次own惯性：原CM包在j≠1728有奇坐标即给其准确2-primary深度零周期非零、真非CM秩零商和有效p-only有限j名单，无D a²上界。对每个p构造正密度无界prime-discriminant K，允许其他任意有限奇素局部符号；每K有两正密度split/inert素集，任意多个混合squarefree导子均保留此非零，所有指定原始p局部角色和各真二次导子均可延拓。删有效有限K名单即全部这些原曲线（整/非整j）不存在。精细p标记每点重数w_j/u_a，未除t|p+1；Mazur模2+Tate+Chebotarev给真实全Hecke模消费者。另付K=−7、p≡8(mod9)满三次的无界导子族。仍非全部K或绝对p界。
-
-**R2119-the-full-odd-cartan-character-family-forces-an-integral-j-at-a-quartic-own-prime**（已证明）：[完整证明](results/R2119-the-full-odd-cartan-character-family-forces-an-integral-j-at-a-quartic-own-prime.md)。原满normalizer、own-p缺陷4满惯性，全部p≡3(mod4)：若每个实际奇Cartan角色ord>4满足本篇准确Pi稳定门/带u_a误差门（或另法逐一有非CM真秩零商），则原j必为整数。p≡7(mod12)只需真a₂；p≡11(mod12)至多a₂和a₂a₃，共同p≥D(a₂a₃)²即足。全奇角色Mellin给Πδ(D_a+D_−a−D_ia−D_−ia)=0；二断点递推、旋转特征基和完整等差根多项式矛盾在每个真分母剩余域成立。order4缺角色是字面零行，可补Mellin而不假造商。取消此前p≡7(mod8)限制；没有排除整j或任大D a²。
-
-**R2119-a-rank-zero-quotient-on-the-full-cartan-inertia-twist-using-only-the-matching-additive-primes**（已证明）：[完整证明](results/R2119-a-rank-zero-quotient-on-the-full-cartan-inertia-twist-using-only-the-matching-additive-primes.md)。原p>37潜好超奇异加性e=3,4,6且I_p=C的满惯性分支：由实际Honda指数B取ψ=ψ0^(6/t)、θ=ψ^B，θ≠ψ±；准确Ξ仅保留与own-p同型的射影惯性t=3或2，异型接触及所有极全部消去。仅其真prime-to-p导子a与K进入门：p≥D a²，或p>u_a a_D²4^ωD16^ωa0 T(Da²)²Da²/(h(O_a)L_a²)，即有精确型非CM level-p²非零中心值及每个实际配对扭曲分支上的有理秩零商，并给可计算的仅p有限j名单。a_D|9或4；无类数、分母、深度或其他素支持界，仍不覆盖任大D a²或good-own-p且不推出绝对p界。
-
-**R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level**（已证明）：[完整证明](results/R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level.md)。每一原小惯性p>37、p≡2,5 mod9及任意有限指定奇素局部条件，构造无界极大整环二次域K且v_K≠0 mod3；对每个K有分裂/惰性两正密度素集，任意非空混合平方自由导子积的每组本原局部三次角色都可扩成真全局角色，且每个实际Gross周期非零。删去前条秩零商有效给出的仅p有限候选字段后，全部这些原非CM E（任意分母）不存在。已付超出固定K/小D：无界D、c及因子数可随各p变化；不声称单一K集同时覆盖无穷p，不重计单层Faltings的定性有限性。
-
-**R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants**（已证明）：[完整证明](results/R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants.md)。全体原非CM有理J、任意分母/旋转K/异常p>37：H(J)≤X的异常(J,p)总数≪εX^ε，并有全有理exp(C logX/(log₂X)^(1/6))、整数exp(C logX(log₃X/log₂X)²)统一增长率。用原p+1同源邻点的反足配对S=Σj_i j_hi，逐尖点唯一最高极项恢复matching，真平面模型精确次数δ=(p²+1)(p−1)/2；每根只用一次的Gauss/Mahler高给h[1:J:S]≤(p+2)logX+O(p logp)，CCDN得逐层p^12 X^(2(p+2)/δ)。MW截prime尾，Rémond有效点数支付有限低层，全程不固定K；p≥sqrt(logX/log₂X)的pair仅polylog。严格超越刚登记固定K计数的总覆盖，仍允许每个任大p孤立高点，不给绝对素界或无界反例族。
-
-此前全部已证输入界及各自边界保存在[2026-12-10-gaps-before-simultaneous_residual_brandt_operators_for_original_cubic_conductors-8381f4f330f3.md](notes/2026-12-10-gaps-before-simultaneous_residual_brandt_operators_for_original_cubic_conductors-8381f4f330f3.md)；下方全部全局未付量词和结构缺口原样保留，旧结果不重计。
-
-**R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels**（已证明）：[完整证明](results/R2119-simultaneous-residual-brandt-operators-and-unbounded-cubic-conductors-at-original-exceptional-levels.md)。原small-inertia C³分支：模3 Brandt局部单位门保留实际CM packet，对任意有限允许层集合及同一K（vK在各层非零）构造一对共同正密split/inert素集合，任意非空平方自由混合导子积、每个实际primitive cubic η都使真Gross period非零。K=−7给41/47/59/83共同集合，所有此类原非CM点（含整j、任意分母）由R92+R109排除；K=−11另有41的显式F27谱，所有导子真可实现且无素因子数量/大小上限。任固定p的非零实际period经真三色除子映射及degree≤6 torsion界给p-only有效有限原j表，故该导子族充分大成员亦在任固定p排除。层的惯性幺幂正规闭包独立构造共同素类，不声称无限p共同集合或绝对覆盖。
-
-**R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support**（已证明）：[完整证明](results/R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support.md)。五个原CM比较d=11,19,43,67,163中，任一个固定有理方向或六个实际标记接触方向，只要其允许素数支撑固定，即给原(X:Z)与j的有效高度界、可枚举有限候选表及全部原极点/极阶界；支撑内赋值、其余接触、分母根平方类及Y任意。以原F(X,Z)=WY^(N/2)作坐标变换，b=W/L³为S单位，BBGMOS范数型定理消去其无界高；Y为单位时改用m=3。各新增接触素在自身系数字段只有一个度一位，故若支撑数ω=o(logN/loglogN)，每组件最大单素q≥N^(1/9−o(1))；三不交轨道支撑同时稀疏给三个不同此量级原素。旧固定支撑N界与rad乘积界不重计；无支撑稀疏假设的全部原量词仍未排除。
-
-**R2119-subpolynomial-counts-at-a-fixed-two-division-sign-or-rotation-field**（已证明）：[完整证明](results/R2119-subpolynomial-counts-at-a-fixed-two-division-sign-or-rotation-field.md)。固定任意有符号平方自由d，对全部H(t)≤X的原非CM J=1728+dt²，存在任意p>37异常的参数总数≪d,ε X^ε；亦对任意固定有限旋转域名单内全部H(J)≤X的原j成立，含九个类数一域、任意分母。整数参数/整数j得到exp(C logX log₃X/log₂X)显式增长率。实际两分判别式只允许有限K；原全层有限域扭曲给trace零残类≪q/p，射影行列式筛同时处理分子分母，MW只付log高；有限小p窗口用Faltings。计数常数含非有效有限窗口，不给逐点素界，稀疏无限异常序列及全部移动K仍未排除。
-
-**R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class**（已证明）：[完整证明](results/R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class.md)。任意非立方类A、任正整数n（奇偶均可）、任大下界，构造同一精确活动V的两对偶立方类真实圆锥，在任意r≡23 mod24且r∤A的迹3余盘内每个原非CM点全p>37满像。全部新q≡1 modr使真实block局部为平方，配合三次resolvent与Hasse互反实现原点及固定真S4域；几何参数覆盖A4与2/各ℓ≥5全层无共同商，HIT带弱逼近在同圆锥给无穷元每个素ℓ均满。固定V仍有无界分母/移位平方类，但该末段的浅极不冒充全深极。cube和n=0仅记录Lemos旧覆盖；未排任意原J。
-
-**R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family**（已证明）：[完整证明](results/R2119-every-exact-denominator-and-either-real-direction-in-one-traced-quadratic-norm-family.md)。预先任取精确正分母 D≥1、任一实方向 ε=±、任意 r≡23 mod24且r∤D，给非空整数同余进程 J=1728+ε(m²+r)/D；进程中每个非CM原曲线全p>37满像，并有无穷元在每个素数均满像。δ=(εD/r)正取真实迹3、负取迹2，所有活动1728素由二次norm强制在r为平方，使每个可能K惰；可同时指定任多任大的正奇接触及排除有限其它接触。全部极及其深度是原输入D：含整j、一个奇深极L^{p^h}与其p^h次幂Tate参数。23的两迹给手算表；小素由二次参数覆盖的真实PSL不交及整数HIT。旧norm pencil的整元/双深极不重计；新增任D精确、双实号和同一进程的全素满像，未覆盖任意分子。
-
-**R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class**（已证明）：[完整证明](results/R2119-a-four-cycle-test-and-an-absolute-37-criterion-in-every-noncubic-class.md)。任意非立方 a 的 F=Q(∛a)，把所有正范数平方且在2/3外估价偶的有限平方类 H 同时加入实根，再用复共轭 Chebotarev 选一个 r(F)≡23 mod24 杀掉 H。所有实际标记主理想、q/r均正及∏π_q符号负的原点统一有 p≤max(37,2√r)，与V的数目/大小、原分母/K无关；小p仅有限例外支撑。每条已实现 W 圆锥都有同一 r 的迹1余盘，真实点在该盘全 p>37 满像；窄射线+互反给任奇数个任大活动素、两对偶立方类真S4实例。固定r0=23还给所有23∤a的指定W整圆锥绝对37判据。余盘中的新点不替代未满足判据的任意原点，未计全局完成。
-
-**R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class**（已证明）：[完整证明](results/R2119-density-of-moving-odd-shifted-prime-supports-in-every-fixed-noncubic-class.md)。固定任意非立方类 a、S⊃{q:q|6a}及任意 n≥1，所有大小 n、max≤X 的移位正奇支撑 V 中，能容纳任一原非CM E、任一异常 p>37 的支撑比例趋零；每个好支撑同时覆盖其上全部原曲线/分母/K/p。用真实度一素标记、窄理想类及有限 S′平方类 H，射线商上的生成元单位作用先整体吸收，再对每个 β/I 联合探针得上密度≤|H|2^n(3/4)^m；先X极限后m极限，有限小p窗由gonality+Faltings支付。每个固定a有正密度 singleton 支撑真实承载无穷原 j，避免空计数。固定a/n及孤立剩余支撑仍未逐点解决，不是全局完成。
-
-**R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three**（已证明）：[完整证明](results/R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three.md)。把移动正奇 v_q(j−1728) 的两探针输入推广到〈2,3〉内全部8个非立方类：2/4 用71、3/9 用239、6/36与12/18 用47。逐域证明 h_F=1、正单位及3域的2处额外类在指定探针均为平方；真实标记 π_q 的乘积符号为负且所有 q 为探针平方即使真实 E[3] Frobenius 为四圈，排除该原曲线每个 p>37，任 K、任分母。窄射线+逐新素Hilbert互反给任意奇数个任大活动素，并同时实现每行两立方类的精确 V；原分母和移位平方类无界。存在性末段的浅极样本不声称满足指定 p 的全部深极条件，表外类及不满足符号判据的原点仍未付。
-
-**R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field**（已证明）：[完整证明](results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md)。固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。
-
-**R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728**（已证明）：[完整证明](results/R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728.md)。对原J=2t³或4t³，V={q≥5:正奇v_q(J−1728)}任意移动；若V每q在23/47均平方且实际一次标记素π_q的两个Legendre积之总积为−，则全部原p>37满射，任K及原分母。F=Q(∛2)中真3-division block类w=d(s−12)的奇价恰在q除标记一次因子外部分，ClF=1及正单位平方商将其精确还原为ε^i∏q/π_q；两探针消单位歧义并强制一处真实四循环、所有可能K同惰、0<|a_r|<37。完整非空：任正奇n、任B可用窄ray素和逐次Hilbert互反构造n个>B活动q，两种J类各无穷非CM曲线且真V恰等指定集；每固定V内原分母和J−1728平方类仍无界。本结论新增实际原曲线分支，互补符号/一般三次类未排。
-
-## 真实低挠比较的缺口
-
-**固定判别式六次类仍欠的四个 CM 目标。** 仅凭二、三分点域有限性不能完成排除。在固定二分点剩余比较中，−11在3分裂，爱森斯坦比较曲线有有理三同源；但−19、−43、−67、−163在3均惰，故三挠四循环的平方迹可能与比较曲线一致。需控制这四个固定CM目标上、同一原曲线的全部实际P比较及其匹配二、三挠模；未证固定判别式六次类的全界，更不能视为绝对一致性。
 
 ## G12固定行的已证特征p结构（外素共同单位未付）
 
