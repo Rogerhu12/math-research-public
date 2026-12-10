@@ -257,3 +257,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.497.** [One puncture and a common rational normalization supply both diagonal entries](results/R57-497.md). 同一亏格二曲线上两个对角截面的除子都是 −32 倍的 t=−1 分支点。以同一个二阶局部函数归一后，在 t=13/5 的值都处处紧。与非对角项合用得到整张通常几何矩阵。
 
 - **R57.498.** [One punctured surface group with the symmetric and adjoint readings in complementary central summands](results/R57-498.md). 用 h 的相容奇次根定义有理基点。二步中心恰为三个 Tate 坐标与一个对称平方。前三个给原高度全矩阵，后者给独立的单次 Frobenius 读数，填回穿孔恰好杀掉迹方向。
+
+- **R57.499.** [A closed logarithmic cycle from the two base points, with Frobenius boundary at 3](results/R57-499.md). 分支点差函数推出的闭循环在 3 的交替边界为带符号的 Frobenius。E219 的矩形函数乘上它后，两支竖直阶都归零，指定切向首系数之比为 73²。

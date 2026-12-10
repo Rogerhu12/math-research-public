@@ -70,6 +70,10 @@ R488–490：双退化映射和菱形覆盖的算术杯积在 q 处分歧原始�
 
 [全证](results/R57-498.md)。用 h 的相容奇次根定义有理基点。二步中心恰为三个 Tate 坐标与一个对称平方。前三个给原高度全矩阵，后者给独立的单次 Frobenius 读数，填回穿孔恰好杀掉迹方向。
 
+## R499 — 两个分支点给出在 3 有 Frobenius 边界的闭高阶循环
+
+[全证](results/R57-499.md)。分支点差函数推出的闭循环在 3 的交替边界为带符号的 Frobenius。E219 的矩形函数乘上它后，两支竖直阶都归零，指定切向首系数之比为 73²。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -78,6 +82,6 @@ R488–490：双退化映射和菱形覆盖的算术杯积在 q 处分歧原始�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：比较两个分支点间的函数及其在 3 的分歧，寻找跨素数的算术约束。
+下一步：计算闭循环的各惰性 q 处有限域读数与两种标记的独立性，寻找二阶比较。
 
-最近读点：aec89f54754b33b64cdf6aac8da6266e4af3773c
+最近读点：5072025c7741354b6dd228962dd0a6c78a592ef8
