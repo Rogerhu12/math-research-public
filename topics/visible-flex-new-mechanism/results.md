@@ -8,6 +8,9 @@
 
 ## 最近入口
 
+- [正径帽真极点的切平面平移次数至少三](results/R940-the-tangent-plane-translation-loop-at-any-pole-of-a-positive-radial-disk-has-local-degree-at-least-three-without-a-spatial-mirror.md)。无需空间镜，极点可脐，须用同一个极点位置和法向。
+- [保扫圆弧与四标的整负带曲率纹及面积变分](results/R940-oscillations-away-from-one-swept-seat-change-the-coupled-areas-by-unbounded-amounts-on-an-entire-thin-negative-collar.md)。初物源的有限2048频仍未过高度门。
+
 - [积分曲面同时释放平行距离及尺度](results/R940-freeing-both-parallel-distance-and-scale-lowers-the-fixed-metric-peak-on-five-actual-product-tori-but-exposes-five-focal-violations.md)。443时的五个真实剖面将固定张量峰降至 .34768–.35117，独网焦比均超工作阈值；最小超量的第四形转入实际局部世界修复。
 
 - [解析单座口的支撑、跨型短领与十五面积高度门](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)。零总挠率真口的完整正帽可保镜径<2.920、半径张量>.29780；若整帽为正径度量，则H>2.32。
