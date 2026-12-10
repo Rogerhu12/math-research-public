@@ -561,3 +561,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[两末口实算](notes/2026-12-10-both-actual-multicell-mouths-pay-every-total-level-charge-while-both-tip-windows-still-have-negative-degree.md)：两新口六总量均过，整高极平移仍−1，短镜余−.00662/−.03237。
 
 - A：[实际拼接](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)：肩带谱6.75e−9内，帽谱.0883543且漏焦，改盘内位置。
+
+- A：[无镜整帽](notes/2026-12-10-the-single-seat-whole-disk-with-free-center-and-tilt-ends-up-near-the-axis-with-a-negative-polar-determinant.md)：497664点谱.119711、焦1.07795，极点负曲率，试新同心强弧。
