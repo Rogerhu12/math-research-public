@@ -15,3 +15,9 @@
 原F′=0等价全部c的整q Eichler原函数在p⁻¹整格；好时原p²ʰ系数给sharp负线性斜率。固定K×乘积u_n,c保p²去primitive；固定L=K(E1[180])全places正常基把所有惯p统一为真Dwork指数整性判据。系数log_p u依p实现，尚未得单一代数形式芽或无穷非零。[完整证明](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md)。
 
 实际同步：2026-12-10 03:55:54 UTC，Actions run 48468068773 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f320489591141d79c6cb23c5714bac7d4ed88dda**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1571补证：Positive-density first split valuations in the actual primitive products
+
+由原89非零推出非零split valuation theta，固定ray每新λ在A Nλ+B首次以同一d≠0出现。前X原乘积rank≫X/logX，并在任意指定p^k||n的真primitive quotients保持饱和三角Kummer矩阵；坏p使它们在p全分裂，全局独立尚未排此局部情形。[完整证明](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md)。
+
+实际同步：2026-12-10 04:03:02 UTC，Actions run 48468965598 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e7a701c10700307ae271760e39ebc111547f417f**；相对前次已读提交，根 README 与本课题 README diff 均为空。

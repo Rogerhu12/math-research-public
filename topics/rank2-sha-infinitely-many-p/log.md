@@ -73,3 +73,5 @@
 2026-12-10 03:55:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1571。原F′=0等价全部c的整q Eichler原函数在p⁻¹整格；好时原p²ʰ系数给sharp负线性斜率。固定K×乘积u_n,c保p²去primitive；固定L=K(E1[180])全places正常基把所有惯p统一为真Dwork指数整性判据。系数log_p u依p实现，尚未得单一代数形式芽或无穷非零。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 03:55:54 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 04:03:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1571补证：Positive-density first split valuations in the actual primitive products。由原89非零推出非零split valuation theta，固定ray每新λ在A Nλ+B首次以同一d≠0出现。前X原乘积rank≫X/logX，并在任意指定p^k||n的真primitive quotients保持饱和三角Kummer矩阵；坏p使它们在p全分裂，全局独立尚未排此局部情形。完整源稿已逐字收录正式证明。
