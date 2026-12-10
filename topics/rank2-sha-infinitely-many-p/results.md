@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1692（One split scalar and simultaneous square divisibility of all tame traces）**。用两条分裂导子极化得到精确公共系数，所有分裂迹同时二重可整除与原标量在该层消失等价。[完整证明](results/R1692-one-split-scalar-and-square-divisibility-of-all-tame-traces.md)。
+
 - **R1691（Split tame traces read the original inert scalar）**。分裂导子的一次 Heegner 导数均来自原有理点，精确坐标理想由原惯性标量给出。[完整证明](results/R1691-split-tame-traces-read-the-original-inert-scalar.md)。
 
 - **R1690（The original primary as an intersection of two rotated Selmer groups）**。同一双循环域两条旋转像之交精确给出原通常群的全部指定层。[完整证明](results/R1690-the-original-primary-as-an-intersection-of-two-rotated-selmer-groups.md)。
