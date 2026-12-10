@@ -1,4 +1,4 @@
-name: Continue the actually repaired physical cap with a two dimensional material time and vertical velocity
+name: Resolve the located subpixel chord on the actual registered cap at every retained candidate foot
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_locate_the_actual_registered_spherical_ball_feet_and_integrate_their_second_order_normal_chord_without_position_subtraction.py
             /topics/visible-flex-new-mechanism/scripts/r940_differentiate_the_complete_angular_and_depth_dependent_material_time_and_vertical_response_of_the_moving_macro_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_repaired_cap_at_a_true_angular_material_time_with_a_full_vertical_response_and_fixed_initial_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_solve_the_complete_two_cap_linearized_three_Gram_problem_with_nonplanar_material_waist_loads_on_the_actual_fifth_sphere.py
@@ -139,15 +140,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16370644917/zip" > normal.zip
           echo "1634724b9db7b6586a4f1fb3da06cb08f3d1e4e319a5089164e987dd65b37eb0  normal.zip" | sha256sum --check
           python -m zipfile -e normal.zip auxiliary
-      - name: Advance from the actual repaired outer cap and verify the new intermediate extrema
+      - name: Locate every original extreme and integrate the true second derivative of the selected chord
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
           python -m py_compile r940_evaluate_the_actual_six_registered_position_derivatives_after_connecting_both_macro_cap_world_segments.py r940_change_the_actual_initial_cap_and_every_time_by_spatially_integrable_common_rotated_loads_and_remeasure_the_new_induced_metric.py
-          python r940_continue_the_repaired_cap_at_a_true_angular_material_time_with_a_full_vertical_response_and_fixed_initial_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python r940_locate_the_actual_registered_spherical_ball_feet_and_integrate_their_second_order_normal_chord_without_position_subtraction.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-angular-material-time-and-physical-vertical-cap-${{ github.run_id }}
+          name: actual-registered-cap-rolling-chords-and-integrated-normal-surpluses-${{ github.run_id }}
           path: responses/
           retention-days: 30
