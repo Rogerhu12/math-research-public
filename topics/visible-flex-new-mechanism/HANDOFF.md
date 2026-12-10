@@ -8,13 +8,9 @@
 
 ## A root：真推进和整盘共度量
 
-[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/23f2d3d8fb017e1cfbe515be1601c6bc643bb8fb/topics/visible-flex-new-mechanism/HANDOFF.md)。[极点计层](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)、[三穿越改腰](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)。[三独立负段](notes/2026-12-10-three-independent-physical-accelerations-cross-the-ball-center-bound-but-stay-on-the-two-sheet-branch.md)保截差.885、球心余.53444却绕2，长轴.13563<.35694。改求绕6。[改口真盘](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)独谱.094301，焦.998221；转联解真实入射和自由变号整盘。
+[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/f3373dc8713c05f8613905a6aa4edb7343fecbdf/topics/visible-flex-new-mechanism/HANDOFF.md)。[三穿越真末绕6](notes/2026-12-10-a-real-shoulder-with-six-polar-sheets-ample-center-surplus-and-a-missing-short-mirror.md)，球心余5.8713；短镜与局部层不足，延长实波、并付[平滑层](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)。另以[整盘同物](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)独谱.094301、焦.998221接[二十三入射同解](scripts/r940_differentiate_the_two_developed_bands_and_the_whole_physical_disk_in_the_same_step.py)，允许内变号。
 
-[四组边足：仅第三段独立实肩出现π，邻向跳太大待核](notes/2026-12-10-measure-complementary-angles-at-four-actual-rims-and-flag-underresolved-contact-foot-directions.md)。
-
-[六重实口](notes/2026-12-10-a-real-shoulder-with-six-polar-sheets-ample-center-surplus-and-a-missing-short-mirror.md)：4096真末绕6、离极点值.07205，球心余5.8713，短镜切片差.0620；须加长特征传播并清反绕。
-
-[层价端点式](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)：同一正核保六行支撑价，交点出生处可导并可回到非平滑实价。
+[四口极心投影中点均−1，须≥3，补全高度距离界](notes/2026-12-10-all-four-polar-translation-polygons-have-negative-midpoint-index-but-some-nearly-stationary-edges-need-a-distance-cover.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
