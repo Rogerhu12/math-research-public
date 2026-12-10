@@ -1,0 +1,8 @@
+{
+  "source_commit": "17b39905cec30251379cf970c821925fbeb64ecf",
+  "retained_current_manifest": "results/runs/48553117325/extension-1-preserve-H080-free50-original-K32-K36/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2265,
+  "tracked_directory_before_bytes": 198830830,
+  "registry_sha256": "d011d042ab6f7bec1a011b2ad3a4ba41905e7be10402f8dcbb44756587f22b89"
+}
