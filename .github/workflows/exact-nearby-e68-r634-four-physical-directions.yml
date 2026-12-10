@@ -1,0 +1,88 @@
+name: Price the complete exterior of four crossed physical cap directions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-nearby-e68-r634-four-physical-directions.yml'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_additional_complete_exterior_arms.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_four_physical_directions.mjs'
+      - 'topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_complete_interval_cap_subblocks.mjs'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  intervals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-exact-nearby/README.md
+            /topics/visible-flex-exact-nearby/notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_two_physical_rows_at_24576.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_additional_complete_exterior_arms.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_four_physical_directions.mjs
+            /topics/visible-flex-exact-nearby/notes/r508_physical_material_integral/r634_complete_interval_cap_subblocks.mjs
+      - name: Actual pull and read changed instruction text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > "$RUNNER_TEMP/e68-rule-read.py" <<'PY'
+          import base64, datetime, difflib, json, os, subprocess, urllib.request
+          def git(*args):
+              return subprocess.check_output(['git',*args],text=True).strip()
+          subprocess.run(['git','pull','--rebase','origin','main'],check=True)
+          head=git('rev-parse','HEAD')
+          changed=False
+          for path,want in [
+              ('README.md','6ca87415936647a893e6ea85735f96498077e27f'),
+              ('topics/visible-flex-exact-nearby/README.md','7e2b93d66ee7dc61b0962cd6f2545dceb01daf12')]:
+              got=git('rev-parse','HEAD:'+path)
+              if got!=want:
+                  changed=True
+                  req=urllib.request.Request(
+                      'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/'+want,
+                      headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                               'Accept':'application/vnd.github+json'})
+                  with urllib.request.urlopen(req) as response:
+                      data=json.load(response)
+                  before=base64.b64decode(data['content']).decode()
+                  after=subprocess.check_output(['git','show','HEAD:'+path],text=True)
+                  print(''.join(difflib.unified_diff(before.splitlines(True),after.splitlines(True),
+                      fromfile=path+'@'+want,tofile=path+'@'+got)),flush=True)
+          if changed:
+              raise SystemExit('Changed rules must be read and applied before scientific execution')
+          PY
+
+          set -o pipefail
+          python -u "$RUNNER_TEMP/e68-rule-read.py"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '48565494592'
+          name: complete-additional-cap-crossings-48565494592
+          path: work
+      - name: Complete true arms and all sixteen possible fourth pivots
+        run: |
+          set -eu
+          base=topics/visible-flex-exact-nearby/notes/r508_physical_material_integral
+          data=work/full-additional-physical-entries.json
+          mkdir -p result
+          node "$base/r634_additional_complete_exterior_arms.mjs" "$data" > result/all-exterior-arms.json
+          node "$base/r634_four_physical_directions.mjs" "$data" result/all-exterior-arms.json > result/four-direction-enclosures.json
+          cat result/all-exterior-arms.json result/four-direction-enclosures.json
+          node "$base/r634_complete_interval_cap_subblocks.mjs" "$data" result/all-exterior-arms.json > result/full-rank-subblocks.json
+          cat result/full-rank-subblocks.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-physical-inverse-prices-${{ github.run_id }}
+          path: result
+          if-no-files-found: error
+          retention-days: 7
