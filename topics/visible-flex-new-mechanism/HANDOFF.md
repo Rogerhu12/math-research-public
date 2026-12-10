@@ -19,7 +19,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 **[六标全拓扑排除](results/R940-no-closed-complement-of-any-topology-can-retain-the-four-unfolding-tips-and-two-middle-marks-at-one-ppm.md)** a143eb02整数全盒：原盘四端两中点初法向与位置、终四点迫材路<7.691且>7.81。含74783d44初U、真双短鼻、窄初环面；禁再仅换补域，换运动或标位。994b7b13全相有限点真控与9215f22c固定g桥仍可用。[全前H](notes/2026-12-10-full-handoff-before-the-topology-independent-six-mark-exclusion.md)保各父及旧证。
 
-[紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复；48517100839首日志longdouble失败、零步；d8f13b7e/48519064622续取c515固定全g、3级嵌套XYZ实价，811×952守卫，第四网1369×1424不参与选步。
+[紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复；48517100839首日志longdouble失败、零步；d8f13b7e/48519064622续取c515固定全g、3级嵌套XYZ实价，811×952守卫，[实收八步](notes/2026-12-10-three-nested-Cartesian-corrections-of-the-exact-same-c515-target-pass-the-unseen-gram-grid.md)art16392147265返41fc2771加到c515；第四网2.0361e−6→3.55676e−8，弦仅.04043，续固定g精化与大幅。
 
 初球[真硬g₀](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)48497095494/art16376464588 f349/报告2a9fe789全证D₀<2.857591946、reach≥.286。误钟d780退。604硬与柱过；圆初量规一个对齐下双硬柱<.8123，需外帽宏标；非圆自移须其自体D₀与管。
 
