@@ -1,0 +1,8 @@
+{
+  "source_commit": "21aa85d9117ee352f4fd367e9be3e00e5489cf73",
+  "retained_current_manifest": "results/runs/48478027632/extension-1-cache-H080-M24-36-natural/run.json",
+  "selected_count": 4,
+  "removed_original_bytes": 78871,
+  "tracked_directory_before_bytes": 197055516,
+  "registry_sha256": "b91892363e0b6811edb007ac8b83f0016bd69d22c31c90294788ea1194aaf8e5"
+}
