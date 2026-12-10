@@ -1,4 +1,4 @@
-name: Check relative links, source hashes and current subject size
+name: Verify regeneration of the historical scalar samples before retiring their copies
 on:
   workflow_dispatch:
   push:
@@ -34,33 +34,11 @@ jobs:
           echo "checked $(git rev-parse origin/main)"
           git sparse-checkout set --cone --sparse-index topics/visible-flex-exact-nearby .github/workflows
           git checkout --detach origin/main
-          python3 - <<'PY'
-          import pathlib as p, subprocess as sp, hashlib, json, re, collections
-          root=p.Path('topics/visible-flex-exact-nearby')
-          rows=sp.check_output(['git','ls-tree','-r','-l','HEAD','--',str(root)]).decode().splitlines()
-          a={}
-          for v in rows:
-              x,s=v.split('\t',1)
-              mode,typ,sha,n=x.split()
-              if typ=='blob':a[p.Path(s)]=(mode,sha,int(n))
-          print(sum(v[2] for v in a.values()),'total')
-          links={f for f,v in a.items() if v[0]=='120000'}
-          for f in links:
-              assert f.is_file() and f.resolve().is_relative_to(root.resolve()),f
-          proven=set()
-          for file in (root/'notes').glob('2026-12-10-e68bc6c3-*json'):
-              if file.stat().st_size>30000:continue
-              def visit(d):
-                  if isinstance(d,dict):
-                      if 'path' in d and 'sha256' in d and isinstance(d['path'],str) and root/d['path'] in links:
-                          f=root/d['path']
-                          assert hashlib.sha256(f.read_bytes()).hexdigest()==d['sha256'],f
-                          proven.add(f)
-                      for item in d.values():visit(item)
-                  elif isinstance(d,list):
-                      for item in d:visit(item)
-              visit(json.loads(file.read_bytes()))
-          print('inside topic',len(links),'digest checks',len(proven),'remainder',len(links-proven))
-          for f in sorted(links-proven):print('additional',f,hashlib.sha256(f.read_bytes()).hexdigest())
-          assert len(proven)>=39
-          PY
+          cd topics/visible-flex-exact-nearby/notes
+          git grep -lE 'R487-46-scalar-v|scalarParts' -- '*.mjs' '*.py' '*.js' '*.sh' || true
+          node --version
+          node 2026-12-06-e68bc6c3-R487-46-scalar-regenerate.mjs "$RUNNER_TEMP/r487" >/dev/null
+          sha256sum 2026-12-06-e68bc6c3-R487-46-scalar-v*.json
+          for f in 2026-12-06-e68bc6c3-R487-46-scalar-v*.json; do
+            cmp "$f" "$RUNNER_TEMP/r487/$f"
+          done
