@@ -12,7 +12,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: s4_external_source_inventory.py, args: '', word: olderActualSourceLocations}
+          - {driver: s4_external_source_inventory.py, args: '', word: sizeCheckedSparseSourceLocations}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -54,7 +54,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3bd81dbf841b37a196f0ca2435b244222e2e9444',5881),('a5a8aa6cce998a198d6370509e1ab0e51fbbf563',4544)]:
+          for oid,size in [('3bd81dbf841b37a196f0ca2435b244222e2e9444',5881),('b195494c10d4d8a5b7fd21fa7236272ba90d791e',4589)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
