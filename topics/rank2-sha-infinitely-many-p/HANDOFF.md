@@ -21,3 +21,9 @@
 原固定非平Rankin包的系数共轭，在普通研究素数的二导给局部正规基；惯性平方根在相应符号空间给正规基，平凡分量仍缺。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
 
 实际同步：2026-12-10 11:50:33 UTC，Actions run 48539398805 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f3c53b72c742ff812a300c615118fa38319ca6fb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1595：The rank-zero companion with the full original residual Selmer group
+
+在p≡−1 mod360的相对密度一素数上，权二共轭残表示的指定伴随中心非零。以两条自灭线和奇偶性得原Sel_p等于其有限BK群的p挠，尚需在无穷p把该维数压至二。[完整证明](results/R1595-the-conjugate-residual-companions-of-the-original-curve.md)。
+
+实际同步：2026-12-10 11:50:36 UTC，Actions run 48539398805 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **4c6d7abc47132958a67984996351093c7dcc87fc**；相对前次已读提交，根 README 与本课题 README diff 均为空。

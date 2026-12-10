@@ -363,3 +363,7 @@
 2026-12-10 11:50:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：An integral normal basis and exact opposite Fourier law。反向射线半局部整正规基给原商真迹对偶及二重差分整性等价，所有本原傅里叶值的两标记关系精确保留原导子相位。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:50:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：Normal bases from the same fixed Rankin second derivative。原固定非平Rankin包的系数共轭，在普通研究素数的二导给局部正规基；惯性平方根在相应符号空间给正规基，平凡分量仍缺。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:50:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1595。在p≡−1 mod360的相对密度一素数上，权二共轭残表示的指定伴随中心非零。以两条自灭线和奇偶性得原Sel_p等于其有限BK群的p挠，尚需在无穷p把该维数压至二。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 11:50:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
