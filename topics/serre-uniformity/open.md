@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-rank-zero-quotient-on-the-full-cartan-inertia-twist-using-only-the-matching-additive-primes**（已证明）：[完整证明](results/R2119-a-rank-zero-quotient-on-the-full-cartan-inertia-twist-using-only-the-matching-additive-primes.md)。原p>37潜好超奇异加性e=3,4,6且I_p=C的满惯性分支：由实际Honda指数B取ψ=ψ0^(6/t)、θ=ψ^B，θ≠ψ±；准确Ξ仅保留与own-p同型的射影惯性t=3或2，异型接触及所有极全部消去。仅其真prime-to-p导子a与K进入门：p≥D a²，或p>u_a a_D²4^ωD16^ωa0 T(Da²)²Da²/(h(O_a)L_a²)，即有精确型非CM level-p²非零中心值及每个实际配对扭曲分支上的有理秩零商，并给可计算的仅p有限j名单。a_D|9或4；无类数、分母、深度或其他素支持界，仍不覆盖任大D a²或good-own-p且不推出绝对p界。
+
 **R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level**（已证明）：[完整证明](results/R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level.md)。每一原小惯性p>37、p≡2,5 mod9及任意有限指定奇素局部条件，构造无界极大整环二次域K且v_K≠0 mod3；对每个K有分裂/惰性两正密度素集，任意非空混合平方自由导子积的每组本原局部三次角色都可扩成真全局角色，且每个实际Gross周期非零。删去前条秩零商有效给出的仅p有限候选字段后，全部这些原非CM E（任意分母）不存在。已付超出固定K/小D：无界D、c及因子数可随各p变化；不声称单一K集同时覆盖无穷p，不重计单层Faltings的定性有限性。
 
 **R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants**（已证明）：[完整证明](results/R2119-the-antipodal-plane-model-and-sparsity-of-all-original-exceptional-invariants.md)。全体原非CM有理J、任意分母/旋转K/异常p>37：H(J)≤X的异常(J,p)总数≪εX^ε，并有全有理exp(C logX/(log₂X)^(1/6))、整数exp(C logX(log₃X/log₂X)²)统一增长率。用原p+1同源邻点的反足配对S=Σj_i j_hi，逐尖点唯一最高极项恢复matching，真平面模型精确次数δ=(p²+1)(p−1)/2；每根只用一次的Gauss/Mahler高给h[1:J:S]≤(p+2)logX+O(p logp)，CCDN得逐层p^12 X^(2(p+2)/δ)。MW截prime尾，Rémond有效点数支付有限低层，全程不固定K；p≥sqrt(logX/log₂X)的pair仅polylog。严格超越刚登记固定K计数的总覆盖，仍允许每个任大p孤立高点，不给绝对素界或无界反例族。

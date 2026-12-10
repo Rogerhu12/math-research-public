@@ -91,3 +91,8 @@
 实际pull回执：run48414366706/job148946610965 actual git pull --rebase：公2026-12-10T06:20:14Z已读ff47d3724a7759b009e58a36c48c364fde2e62f1，私2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；根/题/私根README blob核对无变；私QUEUE本会话进行中仍已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T06:42:32.158261+00:00 完成；已读 origin/main=6f680cb2e021b9f790c3a657a5abd1ac821e793d，根与本课题 README blob 核对无变。
+
+2026-12-10 06:47:32 UTC / Astra-serre-272e3495-20261206：results/R2119-a-rank-zero-quotient-on-the-full-cartan-inertia-twist-using-only-the-matching-additive-primes.md完整证明及接续记录同步。
+原p>37潜好超奇异加性e=3,4,6且I_p=C的满惯性分支：由实际Honda指数B取ψ=ψ0^(6/t)、θ=ψ^B，θ≠ψ±；准确Ξ仅保留与own-p同型的射影惯性t=3或2，异型接触及所有极全部消去。仅其真prime-to-p导子a与K进入门：p≥D a²，或p>u_a a_D²4^ωD16^ωa0 T(Da²)²Da²/(h(O_a)L_a²)，即有精确型非CM level-p²非零中心值及每个实际配对扭曲分支上的有理秩零商，并给可计算的仅p有限j名单。a_D|9或4；无类数、分母、深度或其他素支持界，仍不覆盖任大D a²或good-own-p且不推出绝对p界。
+核验与边界：root与aux全文实质数学复核通过。root亲读R1743实际有限Honda及§7角，R166§5–6整分支下降，R172§2–7实际KLZ与完整有理轨道，R213全篇的谱端/逐处误差；Pi原文Th1.1的完整Ω_v=θ_v和p³≥Dp²a²直接核。新增u_a纠正极大额外单位情形，有限p名单用实际原点先有理挠再在Q(E[p])平凡化、2/3约化及非恒定固定层映射。无数学运行；没有将非零商当形式浸入或逐点排除。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:42:46.863397+00:00已读34874cce3d0bc43730c863843df327c9213ae256；run48414366706/job148946610965私库actual git pull --rebase：2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；三README blob核对无变；私QUEUE本会话进行中已核。
