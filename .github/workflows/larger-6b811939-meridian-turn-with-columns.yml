@@ -1,0 +1,209 @@
+name: Larger planar turn at the deep cap with vector columns
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-meridian-turn-with-columns.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PLANAR_PORT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Shared physical positions through x=4 to a free smooth polar disk."""
+          from pathlib import Path
+          import os, json, hashlib
+          import numpy as np
+          from scipy.integrate import solve_ivp
+          from scipy.linalg import null_space,solve
+          from scipy.optimize import least_squares
+          from numpy.polynomial.chebyshev import chebvander, chebder
+          import math
+          
+          word=int(os.environ['PLANAR_PORT'])
+          B,L,e=.5704,.2415,.332
+          K=np.array([1.4375,.546,.502,.565,1.])
+          def pot(x):
+              t=np.tanh(x);w=t*t
+              def b(c):
+                  n=len(c)-1
+                  return sum(math.comb(n,j)*a*w**j*(1-w)**(n-j) for j,a in enumerate(c))
+              P=B*t*w*b(K)
+              Q=B*(1-w)*(1.5*w*b(K)+w*w*b(4*np.diff(K)))-P*P
+              return P,Q
+          def rhs(x,y):
+              P,Q=pot(x)
+              return (y[1],-Q*y[0],-2*P,L/y[0]**2)
+          ode=solve_ivp(rhs,[0,55],[1.,0.,0.,0.],method='DOP853',rtol=5.e-14,atol=5.e-15,dense_output=True)
+          assert ode.success
+          
+          
+          def shape(x):
+              x=np.asarray(x);g,gp,lh=ode.sol(x.ravel())[:3].reshape((3,)+x.shape)
+              P,Q=pot(x);r=1/g;u=gp/g;h=np.exp(lh)
+              l=L*r*r;rp=-r*u;ap=-r*h*(u+2*P);eta=ap/l
+              b=h*(u+P/2)/L;bp=-eta*rp
+              return r,rp,l,h,r*h,ap,b,bp
+          
+          def known(x,q):
+              r,rp,zp,h,a,ap,b,bp=shape(x)
+              C=np.cos(2*q);S=np.sin(2*q)
+              def vec(*xs):return np.stack(np.broadcast_arrays(*xs),axis=-1)
+              U=vec(rp+e*ap*C,-e*.5*ap*S,zp+e*bp*C)
+              V=vec(-e*1.5*a*S,r,-e*2*b*S)
+              R=vec(-e*1.5*ap*S,rp,-e*2*bp*S)
+              Q=vec(-r-3*e*a*C,-e*1.5*a*S,-4*e*b*C)
+              dot=lambda f,g:np.sum(f*g,axis=-1)
+              gxx=dot(U,U);gxq=dot(U,V);Q2=dot(V,V)
+              A=np.sqrt(Q2);Ac=dot(V,Q)/A;Ax=dot(V,R)/A
+              H=gxq/A;Hq=(dot(U,Q)+dot(R,V)-H*Ac)/A
+              D=np.sqrt(gxx-H*H);Dq=(dot(U,R)-H*Hq)/D
+              return A,H,D,Ax,Hq,Dq
+          from scipy.interpolate import BSpline
+          from scipy.sparse import csr_matrix, vstack, eye, diags
+          from scipy.sparse.linalg import spsolve
+          def dot(a,b):return np.sum(a*b,-1)
+          def vec(*x):return np.stack(np.broadcast_arrays(*x),axis=-1)
+          def src(x,q,m):
+              r,rp,zp,h,a,ap,b,bp=shape(x);P,Q=pot(x)
+              z=ode.sol(x.ravel())[3].reshape(x.shape)
+              u=-rp/r;up=-Q-u*u;t=2*(Q+P*P)
+              rpp=r*(u*u-up);app=a*((u+2*P)**2-up-2*t)
+              bpp=h/L*(2*P*u*(u+2*P)-up*(u+2*P)-u*(up+2*t))
+              C=np.cos(2*q);S=np.sin(2*q)
+              def V(r,a,z,b):return vec(r+m*a*C,-.5*m*a*S,z+m*b*C)
+              def W(r,a,b):return vec(-1.5*m*a*S,r,-2*m*b*S)
+              return np.stack((V(r,a,z,b),V(rp,ap,zp,bp),W(r,a,b),
+                  V(rpp,app,-2*u*zp,bpp),W(rp,ap,bp),vec(-r-3*m*a*C,-1.5*m*a*S,-4*m*b*C)))
+          
+          from scipy.sparse import kron,hstack
+          from scipy.optimize import brentq
+          from numpy.polynomial import Polynomial as Poly
+          
+          import zipfile,io
+          with zipfile.ZipFile('world.zip') as f:z=f.read('positive_world.npz')
+          assert hashlib.sha256(z).hexdigest()=='5a76b949ac271943ce51af4c3ef58e1b59befc83539216830a58f272361bcb94'
+          ports=np.load(io.BytesIO(z))
+          def a(x):return x[:,None]
+          def rim(amp):
+              P,X,V,N=ports["port_"+str(amp)+"_300"]
+              w=np.arange(192)*2*np.pi/192
+              k=np.fft.fftfreq(192,1/192);k[96]=0
+              def der(t):return np.fft.ifft(np.fft.fft(t,axis=0)*(1j*k[:,None]),axis=0).real
+              R=der(X);Q=der(V)
+              def body(x):
+                  c=np.cos(w);s=np.sin(w)
+                  return vec(x[:,0]*c+x[:,1]*s,x[:,1]*c-x[:,0]*s,x[:,2])
+              F,A,T,D,H,J=src(np.array([2.]),w,e)
+              M=np.cross(T,A);M/=a(np.linalg.norm(M,axis=-1))
+              den=dot(A,A)*dot(T,T)-dot(A,T)**2
+              m=(dot(D,A)*dot(T,T)-dot(D,T)*dot(A,T))/den
+              r=(dot(D,T)*dot(A,A)-dot(D,A)*dot(A,T))/den
+              K=dot(D,M)*dot(J,M)-dot(H,M)**2
+              assert min(abs(dot(N,Q)))>.001
+              U=a(m)*X+a(r)*V+a((K+dot(R,N)**2)/dot(N,Q))*N
+              b=src(np.array([2.]),w,amp)
+              target=np.stack([body(P),body(X),body(U)])-b[[0,1,3]]
+              return body(P),body(X),body(V),body(N),body(Q),body(R),body(U)
+          
+          
+          
+          from scipy.integrate import cumulative_simpson
+          N=4800
+          j=int(os.environ["PLANAR_PORT"])
+          cut=2
+          steps=np.linspace(0.,cut,N+1)
+          def ray(a0,q,k):
+              f,A,T,D,H,J=src(steps,q,e)
+              M=np.cross(T,A);M/=np.linalg.norm(M,axis=1)[:,None]
+              U=np.linalg.norm(A,axis=1);g=dot(T,T)
+              h=dot(A,T)
+              det=g*U**2-h*h
+              kk=(dot(D,M)*dot(J,M)-dot(H,M)**2)/det
+              dist=cumulative_simpson(U,x=steps,initial=0)
+              V=dist[-1]
+              neg=cumulative_simpson(np.minimum(kk,0)*U,x=steps,initial=0)
+              pos=cumulative_simpson(np.maximum(kk,0)*U,x=steps,initial=0)
+              rc=np.flatnonzero(np.diff(np.sign(kk)))
+              t=rim(a0)
+              P,X,L,S,B,Z,Y=[z[k] for z in t]
+              angle=np.arctan2(X[0],X[2])
+              km=Y@S/U[-1]**2
+              kg=B@S/g[-1]
+              elem=dict(amp=a0,index=k,length=V,start=steps[rc].tolist(),negative=neg[-1],positive=pos[-1],rad=P[0],Pz=P[2],beta=angle,normal=S[2],kxx=km,kqq=kg,gmax=max(abs(h)),radialQ=abs(P[1]))
+              C=3.10
+              switch=dist[rc[-1]] if len(rc) else 0.
+              lpos=np.maximum(dist-switch,0.)
+              nneg=np.minimum(dist,switch)
+              high=C*nneg-pos/C
+              low=-neg/C-C*lpos
+              L=np.maximum(low,angle-high[-1]+high)
+              H=np.minimum(high,angle-low[-1]+low)
+              def integ(v):return np.trapezoid(v,dist)
+              cut=np.maximum(np.abs(H),np.abs(L))
+              elem.update(turnBand=[low[-1],high[-1]],cross=max(L-H),top=max(cut),
+                     rho=[P[0]-integ(np.sin(H)),P[0]-integ(np.sin(L))],
+                     height=[integ(np.cos(cut))-P[2],integ(np.cos(np.maximum(0,np.maximum(L,-H))))-P[2]])
+              return elem
+          
+          rows=[]
+          for amp in [e,.32,.28,.20,.12,.04,0.]:
+              for idx in ([0,24,48] if amp==0 else [0,48]):
+                  v=ray(amp,idx*2*np.pi/192,idx);rows.append(v)
+                  print("RAY",json.dumps(v),flush=True)
+          b=json.dumps(rows).encode()
+          Path("rays.json").write_bytes(b)
+          print("DIGEST","rays.json",len(b),hashlib.sha256(b).hexdigest())
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+
+          gh api repos/Rogerhu12/math-research-public/actions/artifacts/16438653064/zip > world.zip
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-meridian-turn-with-columns-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
