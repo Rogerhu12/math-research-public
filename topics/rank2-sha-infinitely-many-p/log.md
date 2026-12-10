@@ -243,3 +243,5 @@
 2026-12-10 08:53:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：Cyclotomic defects of an actual double primitive numerator minor。完整保a_ij⁻²，原正尾非零子式有首项因子及混合理想强制成本，原ζ_n值有两侧2v_p(d)Σfloor(j/s)增益。该具体子式的界不换成全J上界。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:03:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：Cubic support and fourth power upper capacity in all sizes。对每个ε>0，原J_m(L)任意尺寸的支撑q满足q≪g_q^{3+ε}（g_q=gcd(L,q−χ_K(q))），两型原局部全尺寸系数≪τ_q g_q^{3+ε}。首野正号范围把中间惯性区的真极压进首圈，合共同支撑得原C_sup^S(L)≪L^{4+ε}。native中心仍未排。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:03:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The primitive two variable Robert generator and both original prime unit rows。同一p-only Robert元生成两变量整H¹，极大pro-p射线的行理想余商伪零，真I/I²首导在[p]和[v₀]两列Smith均为p^d。再杯原η才入原barT，两个像的生成性仍未证。完整源稿已逐字收录正式证明。
