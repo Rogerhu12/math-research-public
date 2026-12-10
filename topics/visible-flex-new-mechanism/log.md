@@ -442,3 +442,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[4.24真口严格排除](results/R940-the-horizontal-rotation-over-the-entire-424-parabolic-rim-by-a-local-pair-of-weighted-characteristic-derivatives.md)：全半口ω_y>−.000760，与正径帽必需<−.0025矛盾；只排原镜映精确窗。
 
 - A：[八镜轨精确三维位移](results/R940-one-octant-orbit-certifies-the-entire-three-coordinate-quarter-displacement-for-both-rigid-components.md)：同号标组三坐标合价，两个刚体分支都有下界，支持释放固定轴差。
+
+- A：[整肩第二漏焦](notes/2026-12-10-smooth-two-sided-penalties-on-the-complete-long-shoulder-improve-the-area-but-miss-a-second-waist-focus.md)：真步30+40，独谱.080601、半径1.46393、焦工作.98212而独立1.02425。
