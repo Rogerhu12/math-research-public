@@ -36,6 +36,8 @@
 
 ## 已核对但不计新增覆盖的结构结果
 
+**R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit**（已证明）：[完整证明](results/R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit.md)。固定 q≥5 良普通且约化自同态域非高斯及 Eisenstein，p+1=q^a n，q∤n，ω(n) 有界。原六标邻点所有 q 位联合去挠模 q 像中，对每个固定 h|n，精确阶 n/h 至少一轨 Jordan 长度≥(1−o(1))q^a；⟨q,−1⟩在单位群指数≤D 时维数≥(1−o(1))(p+1)/D。
+
 **R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime**（已证明）：[完整证明](results/R2119-many-independent-local-images-on-the-original-projective-field-at-an-ordinary-prime.md)。固定 q≥5 良普通，真实六标同源点在原投影 p 域所有 q 位的联合模 q 去挠局部像维数 ≥exp((log 2−o(1))log p/loglog p)。单位置另有同型 Frobenius 阶界和统一稀疏例外，任意 Cartan 域及分母。未给相撞上界。
 
 **R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks.md)。四个固定 d 的每组固定 α 移位相关由同一有限 Galois 扩张的 Frob_p 决定。任一惰性测试素 p₀>3 的数表若排除所有许可标量，至多两次移位即可传给正密度惰性素数。反之任一固定有限清单及固定精度均有正密度的复共轭类使这些未归一和全零。

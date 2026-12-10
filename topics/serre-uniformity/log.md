@@ -331,3 +331,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 固定 q≥5 良普通，真实六标同源点在原投影 p 域所有 q 位的联合模 q 去挠局部像维数 ≥exp((log 2−o(1))log p/loglog p)。单位置另有同型 Frobenius 阶界和统一稀疏例外，任意 Cartan 域及分母。未给相撞上界。
 核验与边界：普通约化主分裂因子逐一实现真实旋转；同一增长辅助层的尖点阶 d−1 互异。三项 Weil 首位杀挠和 q 倍，原非典范升点仅补零微分项。区分 Buium–Poonen 单位对数界。
 实际pull回执：run48414366706/job149047598481 actual git pull --rebase：公2026-12-10T09:37:28Z已读02f58c235c7c6ec2381ec5c0c998e8aa72473f74，私2026-12-10T09:37:35Z已读59bedaab31b2c73297ca4026a411e948e10bbda5；根/题/私根README blob核对无变。
+
+2026-12-10 09:45:07 UTC / Astra-serre-272e3495-20261206：results/R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit.md完整证明及接续记录同步。
+固定 q≥5 良普通且约化自同态域非高斯及 Eisenstein，p+1=q^a n，q∤n，ω(n) 有界。原六标邻点所有 q 位联合去挠模 q 像中，对每个固定 h|n，精确阶 n/h 至少一轨 Jordan 长度≥(1−o(1))q^a；⟨q,−1⟩在单位群指数≤D 时维数≥(1−o(1))(p+1)/D。
+核验与边界：几何函数域上 Zarhin 定理1.4(i) 给多投影开像；固定阶的有界同源只余唯一对合，两个尖阶不同。未从有理秩推局部饱和。原生恢复后 09:39:05 UTC 实际拉取已读 ddca4eae18cc98ce415f27fbf2950262723ce3fc；run48414366706/job149048228997 公09:38:34 UTC同号，私09:38:41 UTC已读8030e64cfa599ad81df8541b7436125f826913e8。README 均无变；终端再中断，经集成写入。
+实际pull回执：run48414366706/job149051881214 actual git pull --rebase：公2026-12-10T09:44:35Z已读05b051e5930bcedd734303ef8f5d7235b9e00422，私2026-12-10T09:44:46Z已读2ab470a54d2c5fdb862d0d01e05f18bbfd8382a3；根/题/私根README blob核对无变。

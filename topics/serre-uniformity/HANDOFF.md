@@ -45,3 +45,13 @@
 本次实际同步：run48414366706/job149047598481 actual git pull --rebase：公2026-12-10T09:37:28Z已读02f58c235c7c6ec2381ec5c0c998e8aa72473f74，私2026-12-10T09:37:35Z已读59bedaab31b2c73297ca4026a411e948e10bbda5；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：exact_order_local_jordan_lengths
+
+**R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit**（已证明）：[完整证明](results/R2119-exact-order-local-images-and-long-jordan-blocks-on-the-ordinary-original-orbit.md)。固定 q≥5 良普通且约化自同态域非高斯及 Eisenstein，p+1=q^a n，q∤n，ω(n) 有界。原六标邻点所有 q 位联合去挠模 q 像中，对每个固定 h|n，精确阶 n/h 至少一轨 Jordan 长度≥(1−o(1))q^a；⟨q,−1⟩在单位群指数≤D 时维数≥(1−o(1))(p+1)/D。
+
+几何函数域上 Zarhin 定理1.4(i) 给多投影开像；固定阶的有界同源只余唯一对合，两个尖阶不同。未从有理秩推局部饱和。原生恢复后 09:39:05 UTC 实际拉取已读 ddca4eae18cc98ce415f27fbf2950262723ce3fc；run48414366706/job149048228997 公09:38:34 UTC同号，私09:38:41 UTC已读8030e64cfa599ad81df8541b7436125f826913e8。README 均无变；终端再中断，经集成写入。
+
+本次实际同步：run48414366706/job149051881214 actual git pull --rebase：公2026-12-10T09:44:35Z已读05b051e5930bcedd734303ef8f5d7235b9e00422，私2026-12-10T09:44:46Z已读2ab470a54d2c5fdb862d0d01e05f18bbfd8382a3；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
