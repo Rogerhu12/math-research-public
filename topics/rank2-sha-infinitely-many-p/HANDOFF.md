@@ -57,3 +57,9 @@
 用原两个真导数得到p^d倍全H¹(G_S,T_a)对偶，含usual Sha商对偶的p^d倍。真实分离行数尚依未知维数；没有由满射推出秩界。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
 
 实际同步：2026-12-10 09:55:39 UTC，Actions run 48519560970 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **52c5118caeda325b2105d38e3446caaa1801668e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### 2026-12-10 09:58 UTC 直接同步与原线
+
+原生部分克隆、git pull --rebase origin main：09:42:09 已读 **b797567f7c4b766823d6458acef3095d4076cf5b**，09:55:09 重连后已读 **f15a7f574dc5c61f711b604317710acf25476d75**；根及本题 README 均仍为 b9484a599d60e395cafa7258690df32bca330fc2、b886e004cde6a04de19351954aca986d939db3bb，两次差异均空。#229–231 各自拉取已另记。两次409后均重拉；09:57 原生提交尝试再断线无回执，确认源仍404后由小文本成功接续 **b724d93b84028a64e83f0b53fbaec4472c1f518f**。R1586首登记后已在 **657319ce9380cd75d5769fe57c35f2348b5feaa0** 补齐与89互素的参考步长，使负角不丢exact 89。
+
+[R1585有理下降](notes/2026-12-10-one-rational-ordinary-lattice-with-an-exact-global-logarithmic-denominator.md) 已补同一个线性有理读数的完整分裂素分母。下一步：保生成元压低复高度、全处估计；R1583两Robert检测已有p^d倍全对偶但仍无维数界。主结论未成。
