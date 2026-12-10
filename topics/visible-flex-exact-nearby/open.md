@@ -10,25 +10,11 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 [R647 谐振子闭球固定度量和开片至二阶](results/R647-a-harmonic-oscillator-sphere-with-a-fixed-open-patch-through-degree-two.md)只到二阶；须过全奇频三阶共振再做非线性精确族。
 
-[R642 真实活动口的测地曲率积分](results/R642-the-gauss-curvature-budget-and-a-zero-mean-moving-rim.md)调零积分不保证逐点对称，近缝双盘接合另受R644限制。
-
-[R646](results/R646-two-polar-primitives-for-a-square-root-angular-family.md)排除低次根式的无限谐波第二基本形式，须改用更一般的角依赖。
-
-[R644](results/R644-relative-determinants-at-two-stationary-departures.md)排除固定阶两盘任意近缝接合，须处理不同尺度或另造中段。
-
-[R643](results/R643-two-resonant-circles-on-a-single-closed-reference.md)两缝阶数随间距变，参考与两边至中央的实际变形已成，[R645](results/R645-rigidity-of-two-nearby-resonant-departures-in-the-quartic-splitting.md)已排除该四次分裂的大阶双盘小量接合。须换过渡段或边界型。
-
-[R641](results/R641-a-reversible-cauchy-chart-for-a-moving-rim.md)在非特征口得到真双向演化。固定盘的一参数出射须在同一度量下整段满足两奇行，还须全局分离、振幅和 reach。
-
-[R640](results/R640-a-zero-framed-reversing-half-turn-and-a-moving-rim.md)给有反参半转的真初缝与非渐近活动口的二阶接合条件。还须使活动端在全族满足实际对称、两侧分离与同一几何量。
-
-[R639](results/R639-quantitative-reach-for-the-exact-moving-disk.md)在同一带边盘族已过reach、握径、真开握、精确等距、连续及含反射正分离，仍须使活动端闭合并在该闭族兑现.05D和全部原门。
-
-[R638](results/R638-a-stationary-disk-and-a-separating-spatial-seam.md)可用零链接缝和真固定盘，握径可接近全径。须将活动端延成同一闭面，在同一族实现可见位移、模全刚体分离及reach。
-
-[R635](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)给非平面闭缝的共同正宽精确连续环带。[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)已接固定开半侧。现需把活动半侧延到同一闭面（允许固定侧另接外壳），并证同族握径、两种位移和reach。下面R607是另一充分路线。
+[R635至646各独立构造的原始缺口与接合条件](https://github.com/Rogerhu12/math-research-public/blob/53534b94da2d11e5ab7f3fcf9e013daeb52c00fd/topics/visible-flex-exact-nearby/open.md)逐项保留。
 
 ## 当前必须闭合的完整原方程
+
+[R634 同一闭角真体在原标量的完整负带几何管内](notes/2026-12-10-e68bc6c3-R634-a-bare-reference-comparison-for-the-closed-physical-middle.md)负带过管，正翼原标量比较只对试场，真盘仍须全匹配。
 
 [闭角体整像位移](results/R634-visible-rotation-of-the-actual-closed-angle-band.md)为同一物体的旋转，固定开片与模Euclid正分离还需另做。
 

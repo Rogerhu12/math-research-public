@@ -213,3 +213,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 闭角真实双根环带含边界的完整最近点管](results/R634-all-proximal-normals-of-the-physical-two-turn-annulus.md)，径向投影单叶，计入两个边界的完整外法锥后reach≥.127。
 
 - **已证明** [R634 真实环带完整像的可见位移](results/R634-visible-rotation-of-the-actual-closed-angle-band.md)，同一精确嵌入环带绕轴π/3的整像Hausdorff>.2107588，含任意径向单叶补面。
+
+- **已证明** [R634 同一闭角真体在原标量的完整负带几何管内](notes/2026-12-10-e68bc6c3-R634-a-bare-reference-comparison-for-the-closed-physical-middle.md)，全负带对R494原标量，南北归一梯度<.000024419/.000002271，Hessian<.175/.013，全过其数值门。
