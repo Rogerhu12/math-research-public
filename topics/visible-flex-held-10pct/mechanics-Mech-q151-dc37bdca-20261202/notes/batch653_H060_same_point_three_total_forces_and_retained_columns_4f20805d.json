@@ -1,0 +1,69 @@
+{
+  "from_652": [
+    "results/source_receipts/H060_80_three_sources_and_same_state_4f20805d.json",
+    4813,
+    "70831eda9623eb46f97b47c68357e7a27a3504960bb18a58d6ba651d89fae688"
+  ],
+  "run": 47999128853,
+  "physical": [
+    "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+    35157,
+    "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+  ],
+  "primary": [
+    "results/runs/48281265843/extension-1-read-H060-F51-complete-primary-material-work-and-projected-forces-after-545/output/actual_H060_F51_original_allowed_forces_at_the_embedded_point.json",
+    19986,
+    "a1001f4612b938a49eb133a0d9d201ac2936700f7b659323362dd3101df40b9f"
+  ],
+  "three_rules": [
+    "results/runs/48021038067/extension-1-read-H060-fixed-free80-after-the-461-signed-replay-and-independent-sources/output/actual_H060_replayed_8192_field_independent_sources_and_original_face.json",
+    23345,
+    "4059ef706768fb6db1fd3180255ee6a8bae83b507e4bde1e569b634f0fe4e9a5"
+  ],
+  "given_measured_4197_r": [
+    [
+      "g5t8192",
+      0.000008124101155847779
+    ],
+    [
+      "g5t4096",
+      0.000007272113126606226
+    ],
+    [
+      "g3t4096",
+      0.000011751504041691746
+    ]
+  ],
+  "original_retained": "1d4cbf174c3ead4fb9419bdd151afdf3260093c92767c06559ffa1dae5f174da",
+  "full": "702724dfc3c5824512daec74a872d8ba2ec429256850f2070123d7c3936f9224",
+  "known_contact": {
+    "expanded_x": "abe4f143d0440b19fb037562e964a27876e8b50c6c9f2068b993351c4c420218",
+    "original_contact_raw": "99648dab368b796a3735a88c8ed7b29cbf7b3646d06f73183a8dcf9227880a73",
+    "point": "x1",
+    "retained_contact_raw": "99648dab368b796a3735a88c8ed7b29cbf7b3646d06f73183a8dcf9227880a73",
+    "retained_x": "d83ef1e81d1b85f29f07a8bcced6c62e5e06d5624a0c4287d5db08ccb9bd3671"
+  },
+  "unknown_independent_contact_vector_hashes": [
+    null,
+    null
+  ],
+  "proposed": [
+    [
+      "scripts/read_H060_three_original_4197_force_witnesses_and_84_saved_columns_4f20805d.py",
+      20588,
+      "02ab9b323f2e21405fc089a741924f3d8d80eec1200ca133dc5bc0a88161f587"
+    ],
+    [
+      "parameters/read_H060_three_original_4197_force_witnesses_and_84_saved_columns_4f20805d.json",
+      9989,
+      "7497c9862e795813fcea7aa0b63bc314dca0036f84b1321f246bfd8edd2f3bff"
+    ],
+    [
+      "parameters/read_H060_three_original_4197_force_witnesses_and_84_saved_columns_4f20805d_job.json",
+      455,
+      "5c7960e975129b9f3189bdf3d999be32b7aaac4d65a55bdb88f38c55deab963d"
+    ]
+  ],
+  "new_projection": null,
+  "new_equilibrium": null
+}

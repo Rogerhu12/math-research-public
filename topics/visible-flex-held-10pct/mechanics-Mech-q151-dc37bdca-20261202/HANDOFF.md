@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。651已主线 `25577edcb26c4a78d8cc56817087e7a5c131ec56`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。652已主线 `612ecd973283eadb5d7173ffb804cf8454ab5ebd`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 
 ## 原验收与已接受范围
@@ -41,6 +41,8 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 574的84批/33块H0直接复用，raw0067751b…≠历史2f452338…。108真列直接测，4113旧bulk原尺度缺实际δA/H0误差界。614纯读旧M28 runtime成功：23331 B/b39458d6…，实际Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1；当前574 runtime仍null，实际旧行/旧矩阵仍未恢复。原9源同不能替代矩阵误差界，不把新Q余力改名旧尺度。630六姿态行新上估.0000466368，631实核0.6原M20的A/H0，637极片矩六行5.96638e−6，637实读2961列低阶上估2.27102e−5；旧W与1152高阶列仍未恢复。[原始数值和来源](notes/batch639_H060_original_low_projection_and_H020_restore_4f20805d.json)[原始数值和来源](notes/batch637_H060_low_original_matrix_and_discrete_moment_check_4f20805d.json)；[原始数值和来源](notes/batch631_H060_common_normalization_observation_4f20805d.json)登记两实档诊断。[原始数值和来源](notes/batch630_H060_discrete_jets_and_independent_fold_reader_4f20805d.json)。628物理不改，后读回使用562ad49c…与292850d2…模板。
 
+653三源84列[原始数值和来源](notes/batch653_H060_same_point_three_total_forces_and_retained_columns_4f20805d.json)。
+
 **两H4。** 617 run48495121243已核601两原档；619只接原未完试点，固定用92ff，软指复用原三角函数表。623正定块只做模型比较。[617](notes/batch617_two_completed_H040_archives_and_original_readers_4f20805d.json)。
 
 **两邻点。** 626 run48507721446已实核局卸265°、加载275°；[原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。629 run48511871437的265°同点两项手指梯度精确比较失败、未动原材料，275°仍算。635 run48520144653/job149060545316按完整两指已测整对从原626档的1937块恢复，原exact=false留存。[原始数值和来源](notes/batch635_retain_265_original_trial_and_both_finger_records_4f20805d.json)[原始数值和来源](notes/batch633_first_eight_H060_and_unqualified_265_replay_4f20805d.json)
@@ -54,7 +56,6 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 633两job核628和265°，629恢复合格数0。634五软指实测余量均未过；H6直读模板未绑。[原始数值和来源](notes/batch634_five_finger_balance_checks_and_paired_bounds_4f20805d.json)
 
-646仅试几何速度与逐位差，未接生产。[原始数值和来源](notes/batch646_sampled_two_derivative_angular_groups_4f20805d.json)
 
 648同角腰/端力换算及负功[原始数值和来源](notes/hand120_4f20805d.md)。
 
@@ -68,7 +69,7 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 ## 规则与容量
 
-R68 48435283307/18，11:04:18/25 UTC双pull规则不变，R69截止12:04:18。[原始数值和来源](notes/batch644_original_H020_material_input_checks_and_historical_records_4f20805d.json)
+R69 48435283307/19，11:45:04/11 UTC双pull规则不变。R70截止12:45:04。
 
 [628实签](notes/batch628_H060_verified_parent_and_H080_matrix_observations_4f20805d.json)。615将四个本会话tar从当前树移至固定374ddd历史读取，总2898788 B，源码接线后净省2893849 B。每档固定path/size/Gitblob，显式fetch一次后整字节BytesIO；原CSV逐成员SHA256、路径/类型、seen及原子恢复逐字保留，不生成或暂存新tar。消费者仅一import/一入口替换；源代码及其逆改根已核，615 H6原恢复步骤已过。619另将30个历史读回整件固定在39cd8ae5…，Step6在消费前按原签名全复原。
 

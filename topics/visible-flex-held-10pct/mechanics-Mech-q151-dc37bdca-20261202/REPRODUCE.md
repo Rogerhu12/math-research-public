@@ -445,3 +445,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 652 — H060固定自由80°两环方向、两手与三个积分源
 
 [原始数值和来源](notes/H6_80.md)。用三份实读JSON和原始SHA执行 node scripts/H060_midring_orientation_and_work_at_80_from_three_sources_4f20805d.mjs；同点跨档对照材料、接触和总力原签，增量余量不当新的余力。
+
+## Batch 653 — H060三源同点总力与留存84列
+
+[原始数值和来源](notes/batch653_H060_same_point_three_total_forces_and_retained_columns_4f20805d.json)。取545整档中的4197原ZIP，验三份实际材料力和实接触切片；同一点同控制器且候选更新后界归零或保留原锚，按原顺序另组两总力，投影至真实72压力+12相位列。非新积分，不把另组总力充作历史向量签名。

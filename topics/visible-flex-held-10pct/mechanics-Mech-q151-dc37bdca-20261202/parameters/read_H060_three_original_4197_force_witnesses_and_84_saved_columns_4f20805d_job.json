@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-three-original-4197-forces-and-84-saved-columns",
+  "script": "read_H060_three_original_4197_force_witnesses_and_84_saved_columns_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H060_three_original_4197_force_witnesses_and_84_saved_columns_4f20805d.json",
+    "--plan-sha256",
+    "7497c9862e795813fcea7aa0b63bc314dca0036f84b1321f246bfd8edd2f3bff",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
