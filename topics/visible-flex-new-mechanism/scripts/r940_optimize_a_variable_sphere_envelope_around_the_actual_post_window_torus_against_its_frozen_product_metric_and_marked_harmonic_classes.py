@@ -233,7 +233,7 @@ def checks(A,b,terms):
 
 def run():
     ctx.prec=192;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);A=Actual(p)
-    b=.125;clock=np.unique(np.r_[A.ts[::12],A.ts[[0,1,2,3,23,140,144,164,168,191,192,193,194,195,230,292,327,328,-1]],(np.arange(19)+.39)/19])
+    b=getattr(A,"center_depth",.125);clock=np.unique(np.r_[A.ts[::12],A.ts[[0,1,2,3,23,140,144,164,168,191,192,193,194,195,230,292,327,328,-1]],(np.arange(19)+.39)/19])
     q=unique_rows(np.vstack((points((33,37),.313),A.qh[::7])));gq=unique_rows(np.vstack((points((43,47),.413),A.g['BG'].x[::4])))
     hg=(27,31);hq=points(hg);targetH=A.ref.period(hg);H=A.ref.at(q)
     periods=np.stack([Periods(A.query(t,hq)[1].reshape(*hg,2,3)).H for t in clock]);cap=float(distances(periods,targetH).max())

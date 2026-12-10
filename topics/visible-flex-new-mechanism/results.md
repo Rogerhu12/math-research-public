@@ -220,3 +220,5 @@
 - Every closed embedded exact solution in one fixed finite-dimensional $C^2$ material space is isolated up to rigid motion, with arbitrary time dependence of its coefficients. [Proof and scope for refinement](results/R940-the-exact-closed-embeddings-in-one-fixed-finite-dimensional-material-space-are-isolated-up-to-rigid-motion.md)
 
 - On a transverse regular parabolic arc, total positive Gauss curvature has an independent physical response even while ordinary integral constraints are fixed. [World direction](results/R940-a-transverse-parabolic-arc-supplies-an-independent-world-control-of-total-positive-gauss-curvature.md)
+
+- On the actual half-step after the conormal quarter, the frozen initial metric's expansion defect falls from $.930000480$ to $.920026437$. [Two physical normal changes](results/R940-the-selected-initial-odd-Gauss-support-has-full-focal-coverage-and-a-position-dependent-conormal-step-changes-its-physical-image.md)
