@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：df26cc5ccde0b8c21beedb6f2367d653b8d3967b
+最近读过的提交：8cab2fd7f3c5091289181678e68d51c54b86e011
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -12,10 +12,6 @@
 - R1603、R1606–07。普通原一导等价检验包括原固定权二 Serre–Tate 微分的对数矩、反向单射线的对数和加无穷尾、固定有理 theta 芽的中环常数。有限对数项的超越性及非平角的非零不控制完整抵消。其他未付原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 新增数学结论
-
-### R1605补证：The primitive seventh-power point
-
-共同第七角的两个高权中心都非零，原七次投影点在所有大惯性素数局部本原。[完整证明](results/R1605-one-quaternionic-curve-and-the-actual-inert-heegner-coefficient.md)。
 
 ### R1605补证：The thirteenth angle and the surviving rotation types
 
@@ -116,3 +112,7 @@ Cauchy导数在原单位集的每个缩放点上有不可移奇性，至各代�
 ### R1615：Exact pole lattices for signed CM traces at every depth
 
 在固定原曲线上，水平常数项加上至第h层的有号CM和，在所有单极点全局函数上的值理想恰有指数h−⌊(N+S_h)/e_{h+1}⌋。[完整证明](results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md)。
+
+### R1613补证：The original quadratic Cartier values and private double poles
+
+七支二次微分在原点的值精确读惯性目标平方；密度一各支有任意固定多个私有双极，尚缺原点非零。[完整证明](results/R1613-seven-independent-periods-for-the-actual-cartier-test.md)。
