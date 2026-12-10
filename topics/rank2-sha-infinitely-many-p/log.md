@@ -35,3 +35,5 @@
 2026-12-10 15:40:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1626。实际有理CM除子在具体p次二面体子域中有提升；在原曲线上取迹即得有理剩余类，并分离全体辅助域的共同局部指数。
 
 2026-12-10 15:48:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1626补证：A quadratic discriminant window for the common Heegner index。辅助Cartan商上所有实际有理CM除子的共同λ指数由判别式为O(ℓ²)的有限窗精确取得。
+
+2026-12-10 15:48:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：The ordinary spectral curve and exact factorial content at all depths。普通原theta的谱覆盖与各层质量确定Mahler主子式的精确阶乘赋值。
