@@ -1,4 +1,4 @@
-name: Certify four completely coaxial strongly nonumbilic spindle receivers
+name: Restore all four original untilted spindle certifications with the marker weight preserved
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","292c8b80ffd29319827cb3ba968a63064f5c1f51"]:
+          for oid in ["3e5123f845687b8a56100e2c2ecbc97200b0690d","29330df0d08c9596c68956065dcf91b5f6a17783"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
