@@ -1,0 +1,42 @@
+# Prescribing the finite radial curvature data at a chiral parabolic rim
+
+This result uses the positive disk and the incoming physical frame of [the spherical-domain construction](R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md). The fixed material label is on the physical rim before geodesic development. Each variation below changes the spatial support of the positive cap while retaining its boundary position and second fundamental form.
+
+## Prescribing the next radial curvature traces by changing the physical support
+
+Use spherical arclength a on the normal loop and inward spherical normal distance t=w². The spherical metric is dt²+B(a,t)²da² with B(a,0)=1. Write the shape-radius matrix of X=h n+∇h in the orthonormal normal and tangential frame as (Rνν,Rντ,Rττ). For the rank-one contact constructed above Rνν=A/w+O(1), Rντ=b+O(w), Rττ=r+O(w), A=3c₃/4>0, r>0. For the actual unit-speed entering geodesic with velocity V put U=rVν−bVτ>0 and v=U/(2rA). Then w=v s+O(s²) where s is physical arclength from the rim.
+
+For any integer k≥4, add a smooth function C_k(a)w^k to the support near the boundary. At fixed normal arguments Rνν changes by k(k−2)C_k w^(k−4)/4+O(w^(k−2)) and the other two entries change by O(w^(k−2)). Thus the change of K=1/det R at fixed w is −k(k−2)C_k w^(k−2)/(4rA²)+O(w^(k−1)). To keep the physical point label correct, use the genuine geodesic equations with w as independent variable. With U(w)=Rττ Vν−Rντ Vτ they read
+
+    ds/dw = 2w det(R)/U(w)
+    da/dw = 2w (Rνν Vτ−Rντ Vν)/(B U(w))
+    dV/dw = −(V·dn/dw)n.
+
+The three right-hand sides are regular up to w=0. On a finite common boundary neighborhood their difference is O(w^(k−3)), hence the two solutions for a,V differ by O(w^(k−2)). Their contribution to s_w starts at that higher order. Integration gives Δs at fixed w equal to k C_k w^(k−2)/(2(U/r))+O(w^(k−1)). At fixed s, Δw=−k C_k w^(k−2)/(4A)+O(w^(k−1)). The shift in a affects K by one further power because K_a=O(w). Combining both changes gives
+
+    ΔK(s,a₀) = −k(k−1) v^(k−2) C_k(a₀) s^(k−2)/(4 r A²) + O(s^(k−1)).
+
+This is a finite-change coefficient. For k=4, even the square of the change in the leading inverse-radius expansion first appears at order w³. Higher k increase that separation. The coefficient never vanishes on a regular incident ring, so prescribed angularly constant curvature coefficients can be enforced successively to any fixed order for smooth data. Surface Jacobi then fixes the corresponding circumferential metric jets two orders higher once boundary speed and its normal derivative are fixed. A formal jet argument alone supplies neither an open exact collar nor a whole disk.
+
+For an actual positive support disk the intrinsic scalar A_K=|R^{-1}∇_S K|² gives a separate whole-shape test. It is constant along each connected regular curvature latitude of a rotational metric. Conversely, on a disk foliated from the rim to a single regular pole by connected levels with strictly monotone K, suppose A_K is a positive function solely of K off the pole. Then s=∫dK/√A_K has unit intrinsic gradient and its gradient curves are geodesics. Their length coefficient J solves J_ss+K(s)J=0. Marked rim speed and normal speed derivative independent of angle give identical Jacobi initial data on every ray, and therefore the entire intrinsic metric is ds²+J(s)²du². More general level sets or critical rings require their own continuation arguments. A numerical variation of A_K involves derivatives beyond the C⁰ Gram norm and by itself gives no finite-ppm bound.
+
+## Computing the coefficient of s² directly from an actual rim
+
+Let k be the normal curvature in the marked tangent direction, q the mixed curvature divided by k, and M=1+q². For the rank-one contact, r=1/(kM), b=−qr, Vν=1/√M and Vτ=q/√M. Write κ for the signed geodesic curvature of the spherical normal loop, so the spherical length coefficient is B=cos t−κ sin t. Write d for the finite constant term of Rνν=A/w+d+O(w). Expanding the spherical Hessian gives Rττ=r+r₁w+O(w²), Rντ=b+b₁w+O(w²), with r₁=−2Aκ and b₁=2A_a. Define
+
+    D₀=rd+r₁A−b²,  H=1/(rA),  p=2A Vτ/U,
+    T₁=2[D₀+p(rA)_a]/U−2rA[r₁Vν−b₁Vτ+p(r_aVν−b_aVτ)]/U².
+
+In the general rotating frame the last bracket has an additional term −pκ(rVτ+bVν), which vanishes for these incident data. The coefficient of s² is
+
+    K₂=v²[p H_a−D₀ H²]−H v³ T₁/2.
+
+Indeed a=a₀+pw+O(w²), s_w=1/v+T₁w+O(w²), and K=wH−D₀H²w²+O(w³) at fixed a. A term c₄t² changes d by 2c₄ and K₂ by −3v²c₄/(rA²). In the latitude implementation y=latitude−boundary_latitude, the spherical gradient length S=|∇y| gives y=S t+O(t²), so the coefficient multiplying y² is c₄/S².
+
+## What the complete material experiment currently realizes
+
+Run 48449330735, job 148821156717, resumed the saved coarse normal grid from 48447205585. It evaluated the position-dependent contact point maximizing (X(u)−.30N(u))·n, a C⁴ cutoff to a smooth convex average, and a periodic ninth-degree boundary interpolant. For a unique nondegenerate maximum of Y·n the regular support has radius matrix .30 I+Y′ᵀY′/(−Y″·n) on the tangent plane (the second term is the outer product of the two tangent components). Two complete normal grids gave minimum radii .28327643 and .28331704, centered diameters below 2.818792, and weighted inner support above .00469370. On the fine grid the least stationary denominator was .02795454 and the least advantage over a separate sampled maximum was .0000037376. These are numerical checks. A switch between exact competing maxima remains a regularity condition.
+
+The ordered material chart had a positive sampled Jacobian on both grids. On the fine grid, its maximal relative metric error against the full angular mean on each ring was 335.60. An interior meridional arclength redistribution gave 161.28. Piecewise-linear harmonic coordinates gave 390 reversed triangles among 66,389. The normal-coordinate meridian quadrature changed substantially under refinement. These chart prices do not establish the least intrinsic registration error. For the upper disk one can choose O=mean Y. Every convex log-average of the additive supports satisfies h−O·n≥.30 by Jensen and so does their true maximum. Their convex blend and the nonnegative added contact term share this property. Spatial rays ω=(X−O)/|X−O| then have no radial tangency, and their metric derivatives require only X and n through d|X−O|=−|X−O|(n·dω)/(n·ω). A globally single ray chart also needs the marked rim winding and image coverage. The 385-field exterior is a different physical object.
+
+Run source ff3e24d60a92d34b9e84bec74f099489e489d2ab, artifact 16355217898, ZIP SHA256 f0bf185c85da9dbceca78ce824e9513aae95a6a42714059a46dc3d20502a7b38.

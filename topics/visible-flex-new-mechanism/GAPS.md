@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[抛物边的实际支撑修正](results/R940-physical-support-variations-at-a-transverse-parabolic-rim-prescribe-each-finite-meridional-curvature-trace.md)可逐阶处方同一入射测地的径K数据，整帽仍须付。48449330735新角度九次边与移动接触支撑两网最小半径约.2833，正序材图细网全谱误335.60。正试O=mean Y的真实射线材图，独立价整纬SPD。
+
 [连续抛物边迹与实物诊断](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)已经匹配同一条空间边的位置、法向、横向速度及加速度。48444701085整帽细网材料图仍翻折、环均谱误222.257，原独立支撑扫描的正余不能搬入。现改真正接触点包络及正序坐标。
 
 [正帽辛生成函数与真实全盘原函数](results/R940-one-spherical-generating-function-integrates-a-positive-chiral-disk-with-a-free-radial-metric-and-all-parabolic-boundary-traces.md)将Gauss面积和连接精确消去，剩一个椭圆标量以及原标架的周期/极点条件。物理生成器10真步仍有极散布.42535、独验三Gram约3053，未得新合格体。
