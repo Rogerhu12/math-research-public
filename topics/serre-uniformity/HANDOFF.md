@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：78b06bcb69e83438acbf8e996ac9c834f88951fc。
+最近读过 README 的提交：d3e8b7430323f496ab42f0c09fd02ed63a05fadb。
 
 ## 近期已证明
+
+- **R2119-a-cubic-support-bound-at-one-actual-pole-without-an-archimedean-threshold**（已证明）：[完整证明](results/R2119-a-cubic-support-bound-at-one-actual-pole-without-an-archimedean-threshold.md)。任意 K、有任一极点、p≡2 mod 3 且 ω(p+1)≤3 时，正号原 J（k₂=M 时另含 U,V）均迫 p ≪η (1+R_x)^{1+η}，无实值或额外深度门槛。真环面首项分解为范数圆 Fourier 和的平方，五的例外以 n/5 轨消除。
 
 - **R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field**（已证明）：[完整证明](results/R2119-a-cubic-support-bound-for-the-actual-invariant-independent-of-the-rotation-field.md)。任意实际 K，大实尖时原 J^{−ε} 的正号迫 p ≪η (1+R_J)^{1+η}；k₂=M 的 U,V 也各自成立。分裂 p 只平均单位直线，保留真实二、三处和指定半轨。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five**（已证明）：[完整证明](results/R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five.md)。任意非 CM 原异常层，X₁(p) 联全三标记上每个逐分支零次、正部次数 < 7(p²−1)/800 的原标记非零整数除子均非挠。用 T₅ 同余在原域制造零约化，再以上述次数同 gonality 矛盾，整 j 也适用。
 
-- **R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters**（已证明）：[完整证明](results/R2119-every-prescribed-rotation-at-a-pole-and-many-common-central-characters.md)。在原极点上可先指定任意旋转方向，再得至少 ⌈√((p−1)/2)⌉−4 个范数扭，各对该中心整族形式同时给出非零对数。两张平移矩阵的逐项积为单位阵；可预先指定忠实权。
-
 ## 当前缺口和工作文件
 
-改用未抵消的二处尖型，计算真实二分点符号扭后的互补号和支撑，特别是原 J 的立方情形。
+扩大真实素因子余地，处理一般 p+1 的真首项和实际三次方向。另用不同有限型匹配同一负号目标，避免三处自扭造成的假重数。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
