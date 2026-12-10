@@ -1,23 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "reviewed_commit": "1063c70da954b8bc3b4d9a2abe34686b172f7ac2",
-  "supplements": [
+  "supplements": [],
+  "entries": [
     {
-      "number": 1568,
-      "source": "notes/2026-12-10-a-fixed-split-prime-divisor-series-and-holomorphic-theta-coefficients-for-the-original-first-derivative.md",
-      "source_blob": "ff281145e39431fb30f2c89ef031d02e7075cb5f",
-      "result": "results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md",
-      "title": "A fixed split-divisor series and holomorphic coefficients for the original derivative",
-      "summary": "全旧有限相位给固定split-ideal除子值theta串，原各层矩为其真实primitive shell在log_p上的读取；同一固定级的全纯harmonic theta积 T_{c,n} 在 n=(p²−1)p^{2h−2} 时给精确 v_p(a(p^{2h}))≥4h−2 的全h坏条件，h=1为weight2p²原系数。保全部非本原减项，不声称该加强整除在无穷p失败。"
+      "number": 1569,
+      "source": "notes/2026-12-10-the-two-torsion-trace-of-the-native-degree-ninety-section-and-its-full-frobenius-germs.md",
+      "source_blob": "a840bfac5bf7b972ef7a77bdfa146b86c20e1102",
+      "result": "results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md",
+      "title": "Old torsion traces and full Frobenius germs of the native theta section",
+      "summary": "原degree90截面的三枚真实二挠translate满足全section恒等Σ_eU_e=−3²³U，故全部六fold权仍读同一原端点。两真实旧标记的所有Frobenius幂leading常数由log35/log3确定；标记处normalized log的四阶系数−315给真单位余项，但完整投影把它送回原z⁶项35，不能以单jet代高极留数非零。"
     },
     {
-      "number": 1568,
-      "source": "notes/2026-12-10-a-fixed-rational-scalar-in-the-complete-convolution-of-the-original-quaternionic-and-theta-rows.md",
-      "source_blob": "bf3d9d2c5a6fdf1b82d6e0a2178d6d215e8f70ab",
-      "result": "results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md",
-      "title": "A fixed rational scalar in the full definite and theta convolution",
-      "summary": "在复Waldspurger/Yang原比较中先消共同相位，得 Θ_T=κ_pΘ_R F F^ι，κ_p只取固定非零有理数的正负两值。全部原循环群环满足 P_T*b_BB=κ_p P_R*b_CC，并给各层二次矩与纯虚首矩的固定平方同余；不把已确定square class当非零。"
+      "number": 1570,
+      "source": "notes/2026-12-10-the-full-weight-two-hecke-descent-and-the-exact-minus-p-component-of-the-primitive-first-moment.md",
+      "source_blob": "ebf8d402ec90e8d82d99ecbbf6e2e65a94c26498",
+      "result": "results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md",
+      "title": "The fixed tame weight-two Hecke component of the original first derivative",
+      "summary": "全部原primitive右核矩在全q系数上降到一个固定tame weight2空间及其p退化，精确支付非本原项 pV_pE_{L−1,c/p}。全精度有界近似给char0真实−p谱块，原F′是其指定q¹坐标；固定newform表中精确条件a_p(f)=0、εχ_f(p)=1，Eisenstein排除。向量仍由原p层矩决定，未得无穷非零。"
     }
-  ],
-  "entries": []
+  ]
 }
