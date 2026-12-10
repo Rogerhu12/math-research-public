@@ -205,3 +205,5 @@
 2026-12-10 07:54:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581。充分大惯q、6|i、gcd(q+1,i)≤q^10⁻⁶时，指定tame θ_i配每个order q野χ在原225、5625同时中心非零。完整Galois子轨Ramanujan平均保q²权与浅层负项；w^i整角模与真e子格传回J_m(L)。若可选i<q的h_i(U)单位则各m排除；若h_i(V)单位或原比首闭圆解析，Mahler端点和全尺寸Padé给limsup≤1+v_qL。未声称野非零即中心非零；真极及总容量仍待付。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 07:54:47 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
+
+2026-12-10 08:03:28 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1581补证：The third wild layer and all deeper positive layers uniformly in the tame character。在固定原225及5625上，充分大p、任意环类tame θ、每个精确order pⁿ的野ξ、所有n≥3同时，正号即L(1,ψθξ)非零。产品方向计入真重数，短箱用P¹⁰和bP²双阈值，中范数取2<kt<6，完整浅层减项仍用同Q权。Abel先消掉随n增长的标量对数。故原两型Hankel首活动h≤3，native全尺寸系数≤p²(1+v_p L)+p+1；未把第三层值当原增广非零。完整源稿已逐字收录正式证明。
