@@ -123,7 +123,7 @@ def prices(B,times,q,bank,clock,ticks,gains,robust=False):
 def main():
     ctx.prec=180;out=Path('world');out.mkdir(exist_ok=True);p=Path('previous')
     expected=json.loads((p/'bound_complete_physical_parent.json').read_text())['run']
-    if expected!=48509993186:raise ArithmeticError('this gradient chart is bound to the actual released terminal quarter and its affine/local successor')
+    if expected!=48527364493:raise ArithmeticError('this registration is bound to the actual three-gain supplement')
     B,data,parent,_,_=actual_parent(p,expected)
     bank=Potential(B)
     old=np.asarray(parent['worst']).reshape(-1,3)
@@ -143,7 +143,7 @@ def main():
     gains=[0.,1.,.5,.25,.125,.0625]
     wt=np.unique(np.r_[clock,B.ts[::5],(np.arange(47)+.573)/47])
     work,wa,_=prices(B,wt,q,bank,clock,ticks,gains)
-    ids=[0]+sorted([j for j in range(1,len(gains)) if work[j].max()<work[0].max()-1e-8],key=lambda j:work[j].max())[:2]
+    ids=[0]+sorted([j for j in range(1,len(gains)) if work[j].max()<work[0].max()-1e-8],key=lambda j:work[j].max())
     if len(ids)==1:
         peak=work[:1];at=wa[:1];window=None;tg=[]
     else:

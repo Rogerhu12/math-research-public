@@ -248,7 +248,7 @@ def main(expected,gauge_class=None):
         mats=allH[:,k];idx=int(np.flatnonzero(ht==B.ts[328])[0])
         hrec[j]=[float(distances(mats,mats[0]).max()),*period_record(mats,ht,B.ts),float(distances(mats[idx:idx+1],mats[0])[0])]
     selected=[j for j in candidates if j==0 or hrec[j][0]<=hrec[0][0]+1e-7]
-    chosen=sorted(selected[1:],key=lambda j:vals[j].max())[:2];ids=[0,*chosen]
+    ids=[0,*sorted(selected[1:],key=lambda j:vals[j].max())]
     hq=unique_rows(np.vstack((q,data['material_sites'],points((53,63),.423))))
     held_time=np.unique(np.r_[data['reference_times'],clock,(np.arange(87)+.257)/87])
     held,wide,contact=prices(B,held_time,hq,clock,ticks,[gains[j] for j in ids],True)

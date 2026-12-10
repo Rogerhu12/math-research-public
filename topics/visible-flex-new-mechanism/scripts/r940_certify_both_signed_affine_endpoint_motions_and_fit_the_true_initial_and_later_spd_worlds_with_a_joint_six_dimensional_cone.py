@@ -81,6 +81,11 @@ def contractions(M):
     return np.einsum('ij,kij->k',M,MATS)
 
 
+def positive_root(P):
+    e,V=np.linalg.eigh(P)
+    return (V*np.sqrt(e))@V.T
+
+
 class SignedAffine:
     def __init__(self,B,saved,root):
         self.records=[];self.exact_data=[];self.fail=[];self.audit=[];self.width=[];self.charge=float(B.cap)*1.00025*.3
@@ -99,10 +104,7 @@ class SignedAffine:
             tests=[]
             for P0,P1 in [(np.eye(3),np.eye(3)),(actual_matrix(np.array([.011,-.008,.014,.003,-.006,.004])),
                                                   actual_matrix(np.array([-.014,.019,.006,-.007,.005,.003])))]:
-                def root(P):
-                    e,V=np.linalg.eigh(P)
-                    return (V*np.sqrt(e))@V.T
-                sv=np.linalg.svd(root(P1)@C@root(P0),compute_uv=False)
+                sv=np.linalg.svd(positive_root(P1)@C@positive_root(P0),compute_uv=False)
                 true=np.trace(P0@S0+P1@S1)-2*sv.sum()+(4*sv[-1] if sign*np.linalg.det(C)<0 else 0.)
                 low=np.trace(P0@L0+P1@L1)+(4*sv[-1] if reverse else 0.)
                 v=np.linalg.eigvalsh(np.block([[P1,sv[-1]*np.eye(3)],[sv[-1]*np.eye(3),C@P0@C.T]]))[0]
