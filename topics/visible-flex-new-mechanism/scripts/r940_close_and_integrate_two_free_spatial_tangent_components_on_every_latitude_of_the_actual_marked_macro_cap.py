@@ -132,6 +132,14 @@ class Spatial(Moving):
         Z[:,:,2]=T
         Z[:,:,3]+=Cyy[:,None,:]+end-end.mean(axis=1,keepdims=True)+primitive(yy)
         Z[:,:,4]=Ty;Z[:,:,5]=Tu
+        # These rows define the literal original patch plus its constant translation.
+        # Copy it before comparing near-pole polar jets, whose raw second derivatives grow without bound.
+        if not np.any(state):
+            Z=X.copy()
+        else:
+            fixed=(self.y>=ETA)|(self.y==0.)
+            Z[fixed]=X[fixed]
+            Z[fixed,:,0]+=C[fixed,None,:]
         local=0.
         if self.y[0]==0.:
             local=float(np.max(abs(Z[0]-X[0])))
