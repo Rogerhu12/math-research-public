@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions**（已证明）：[完整证明](results/R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions.md)。p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为 L 次幂，并有窄号及定向范数。每个 p≡7 mod8 都构造无穷 K，2、3 惰且满足原分歧互反条件，但未歧实循环四次扩张排它们的所有分母与整 J。
+
 **R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant**（已证明）：[完整证明](results/R2119-at-least-one-positive-rank-cardano-side-for-every-integral-common-eisenstein-invariant.md)。每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
 
 **R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime**（已证明）：[完整证明](results/R2119-the-specified-cardano-contact-for-every-inert-coefficient-prime.md)。指定 Cardano 侧的真三次接触正秩推广到全部原 p（含 p≡11 mod12），仍要求 K=k₂=M、H=M、ℓ≥5 且 ℓ≠p。已有 V₄=1 的六次比较保证变动全部温和角色时物理目标不变。

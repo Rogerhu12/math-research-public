@@ -177,3 +177,8 @@ p≡5 mod12、K=k₂=M、H=M 时，任一 ℓ≥5 异于 p 的真三次接触都
 每个整 J 且 K=k₂=M 的原输入都存在 q∤6p 真三次接触并至少一条实际 Cardano 侧正秩。若 A_{b/U} 秩零则 b=(U/V)t，t 只支 2,3,p；对侧为 tJ 且正秩。
 核验与边界：以混合迹格和 A₁(Q) 六点穷尽无接触支，再按实际惯性逐素核对。底稿 59ee130470a3a87a86716434ffa1f716add77930。
 实际pull回执：run48538412779/job149132223465 actual git pull --rebase：公2026-12-10T11:58:59Z已读bb379a7b8a6e77ebc546bdfc7c109ca0cbbf9865，私2026-12-10T11:59:06Z已读5289f2bfca22342324fef9d0380c901a2173e12c；根/题/私根README blob核对无变。
+
+2026-12-10 12:00:43 UTC / Astra-serre-272e3495-20261206：results/R2119-the-half-product-negative-norm-ideal-and-unbounded-quartic-obstructions.md完整证明及接续记录同步。
+p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为 L 次幂，并有窄号及定向范数。每个 p≡7 mod8 都构造无穷 K，2、3 惰且满足原分歧互反条件，但未歧实循环四次扩张排它们的所有分母与整 J。
+核验与边界：核对代表翻号、窄射线两槽、2 处无歧及 p 处非平二次剩余。底稿 1472dea0c5fc35282c5dc40e17bf9ec0ae4c2885。
+实际pull回执：run48538412779/job149132626636 actual git pull --rebase：公2026-12-10T11:59:54Z已读686bd9b3734347956686a29850d1d28f92bce800，私2026-12-10T12:00:00Z已读39b5453e472f0a8179a7d997b6c09c632853bec3；根/题/私根README blob核对无变。
