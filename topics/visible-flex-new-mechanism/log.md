@@ -631,3 +631,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 
 - A [变径实K](notes/2026-12-10-changing-the-physical-coupling-to-the-gaussian-curvature-of-the-new-meridian-gauge-exposes-a-real-focal-peak.md) 真K差1.369降至.68034，独谱.08391、焦1.001497，径速比.467至4.191，均未受理。
 - A [短窗误差](notes/2026-12-10-the-first-analytic-two-jet-run-keeps-an-undersized-sector-and-fails-the-literal-mark-sweep.md) 首轮座少半象限，整扫迹实误差>.0002，不作真座；两盖末独谱.06612/.06483。
+
+- A 在 .github/workflows/ 增加 physical-time-modes-with-a-common-nonradial-coordinate-metric.yml，用于在共移动角图求两真实盖的时变位置与固定非径靶，测全时离散球足。
