@@ -33,3 +33,9 @@
 三循环半数central lifts给原两Selmer类配对1/2，扭曲的2主部恰(ℤ/2)²，中心值非零。旧2、3、5处修正保留在每个模120类；与identity族合并，指数二排除在1 mod 12每个固定进度相对密度11/24。[完整证明](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)。
 
 实际同步：2026-12-10 09:36:42 UTC，Actions run 48516270363 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e34074e351edf0e3f817cff71956f1d378f8c761**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1585：The exact second difference lattice of the original ordinary logarithm
+
+普通原一导在次数N内的二差测试只有一个循环增益，恰D+v_p(D!)位，D=⌊N/(p−1)⌋。给出达到上界的乘法差分多项式，配原参考互补阶严格消周期，无逐项参考分母；短窗另得无Euler的固定二项权。局部总指数主项N log N/2，仍是不同局部行。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
+
+实际同步：2026-12-10 09:36:45 UTC，Actions run 48516270363 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b3189ddacc1d5ba08deededd242b6813558b3d9b**；相对前次已读提交，根 README 与本课题 README diff 均为空。

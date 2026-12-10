@@ -255,3 +255,7 @@
 2026-12-10 09:36:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583补证：The true divided Robert system at a split tame conductor。π在λ为M次幂迫旧Euler零，故真系统整除t。残域范数塔上除式单射，Hilbert 90给出原Dλ的下降与确切奇异赋值；在同一CM/Kummer指定点损失恰d，原杯先模掉两条旧单位行。完整源稿已逐字收录正式证明。
 
 2026-12-10 09:36:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：Cassels–Tate for both surviving classes on the order-three Frobenius locus。三循环半数central lifts给原两Selmer类配对1/2，扭曲的2主部恰(ℤ/2)²，中心值非零。旧2、3、5处修正保留在每个模120类；与identity族合并，指数二排除在1 mod 12每个固定进度相对密度11/24。完整源稿已逐字收录正式证明。
+
+2026-12-10 09:36:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585。普通原一导在次数N内的二差测试只有一个循环增益，恰D+v_p(D!)位，D=⌊N/(p−1)⌋。给出达到上界的乘法差分多项式，配原参考互补阶严格消周期，无逐项参考分母；短窗另得无Euler的固定二项权。局部总指数主项N log N/2，仍是不同局部行。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 09:36:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
