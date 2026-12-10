@@ -39,3 +39,9 @@
 每个合格普通p，原两点的三个高度模代数对数空间独立，固定Heegner包的各方向也独立；非平包两秩一圆分一导非零去掉本原根限制，未证原行列式非零。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
 
 实际同步：2026-12-10 11:41:59 UTC，Actions run 48537956620 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8af5e49309a1bcba4f56238e7628337ea3e952cd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1591补证：Integral inversion for both signs and fixed Heegner reductions
+
+惯性p用真有界组合同其反演整恢复两有符号芽；非平因子零点读数的赋值等于固定Heegner点归一化形式对数赋值的两倍。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
+
+实际同步：2026-12-10 11:42:01 UTC，Actions run 48537956620 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **c3c7f86e93b665016754fac0bea8275220f7daac**；相对前次已读提交，根 README 与本课题 README diff 均为空。

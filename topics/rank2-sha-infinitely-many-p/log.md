@@ -355,3 +355,5 @@
 2026-12-10 11:41:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：Every sufficiently deep tame cylinder of the actual section。固定充分大普通p时，每个允许的tame投影在所有充分深的单位乘法筒都是单位。原截面及参考分别适用，不能自动传至卷积商或原矩。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:41:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：All ordinary height directions of the original plane and Heegner packets。每个合格普通p，原两点的三个高度模代数对数空间独立，固定Heegner包的各方向也独立；非平包两秩一圆分一导非零去掉本原根限制，未证原行列式非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:42:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：Integral inversion for both signs and fixed Heegner reductions。惯性p用真有界组合同其反演整恢复两有符号芽；非平因子零点读数的赋值等于固定Heegner点归一化形式对数赋值的两倍。完整源稿已逐字收录正式证明。
