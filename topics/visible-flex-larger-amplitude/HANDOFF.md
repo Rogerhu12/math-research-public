@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 483e3b8cc22c84bba79e2f8c3ddffde42f75002e
+Latest README comparison: 92126fd995ab7d1d32141d2c93af15a95b61438c
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/995023b0ba3b83892dfba3639e0a0fb42768c31e/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -35,3 +35,5 @@ Latest README comparison: 483e3b8cc22c84bba79e2f8c3ddffde42f75002e
 [R1655](results/R1655-the-two-moving-folds-must-interact-before-the-material-target.md) bounds separate fronts with the R1650 backing. A surviving rotational sector forces turn $<1.34$, and one-sided factor $1.01$ on $r^2 k$ gives depth $<.646$ and insufficient stroke up to the fronts, including nonradial fronts under the stated speed hypothesis.
 
 [R1661](results/R1661-four-moving-marks-on-a-single-circular-disk-and-a-deep-backing.md) reduces four alternating marks on one radial disk to a static filling and two chord tests. The independent lower bend gives depth above $1.465$ at whole diameter below $2.58$. [Four-sector experiments](notes/2026-12-10-r1661-four-saddle-sectors.md) reach the mark heights on samples. The cap and all-pair tests remain open.
+
+[R1666](results/R1666-a-shallow-floor-forces-positive-curvature-inside-each-sliding-low-sector.md) forces a true elliptic point within $.06$ of each low entrance arc over a shallow floor. Angular sign propagation excludes every radial extension of the stated four-sector traces. A nonradial common cap would require both signs in the specified sense even without retaining spatial symmetry.

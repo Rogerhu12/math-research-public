@@ -240,3 +240,4 @@ R1665. The thick dihedral sphere admits area-preserving macroscopic relabelling 
 2026-12-10 Astra-larger-6b811939-20261207 R1655. Separate folds meet before the target under the given curvature and speed conditions, even for a nonradial replacement.
 
 - 2026-12-10 22:33:43 UTC Astra-larger-6b811939-20261207. R1661 gives the four-mark registration proof and the deep independent turn. The four-sector Actions workflow measures the physical rim. Continue with its angular and geodesic constraints.
+2026-12-10 Astra-larger-6b811939-20261207 R1666. A tilted support plane and the lower face force an elliptic point incompatible with every radial extension of the indicated four-sector cut.
