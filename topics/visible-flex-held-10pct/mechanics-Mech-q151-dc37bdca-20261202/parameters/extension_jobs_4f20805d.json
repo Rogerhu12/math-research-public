@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 748,
+  "batch": 749,
   "jobs": [
     {
-      "name": "H080-free265-step-8-after-4291-of-4436-paired-blocks",
-      "script": "contact_H080_free265_from_the_accepted_fifth_field_with_ordered_material_work_4f20805d.py",
+      "name": "H080-free265-resume-ordered-pair-at-8-and-4291-committed-tiles",
+      "script": "contact_H080_free265_ordered_worker_stop_at_4291_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_free265_step_8_after_4291_of_4436_paired_blocks_4f20805d.json",
+        "{task}/parameters/H080_free265_worker_8_at_4291_on_the_ordered_pair_4f20805d.json",
         "--plan-sha256",
-        "9a234906024905786074d7693a0fdaee8f500cfb249a8e1d50235354d628f105",
+        "c1096ee2999a64ed7e9b8f581a1727f87302e3daf19400d23a9f611d5427e510",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -18,40 +18,6 @@
         "{out}",
         "--minutes",
         "270"
-      ]
-    },
-    {
-      "name": "H060-free80-F51-after-698-step1-pair0-at-643",
-      "script": "contact_H060_F51_ordered_local_parallelism_after_the_stored_4436_pair_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H060_F51_after_698_step1_pair0_at_643_4f20805d.json",
-        "--plan-sha256",
-        "b4203b34629d2c6e1a3f2535d78e28400cb9017bdccff43b4d53545b6cd3466f",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "H080-return310-original-lower-3596-at-G5-4096",
-      "script": "H080_return310_check_the_saved_3596_field_on_G5_4096_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H080_return310_check_the_saved_3596_field_on_G5_4096_4f20805d.json",
-        "--plan-sha256",
-        "d5a41c6bc0b812df3341ca29afbfac47aa6068ce38616a59f0c9aff09975aa50",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
       ]
     }
   ]
