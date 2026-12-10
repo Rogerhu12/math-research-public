@@ -96,3 +96,8 @@
 原p>37潜好超奇异加性e=3,4,6且I_p=C的满惯性分支：由实际Honda指数B取ψ=ψ0^(6/t)、θ=ψ^B，θ≠ψ±；准确Ξ仅保留与own-p同型的射影惯性t=3或2，异型接触及所有极全部消去。仅其真prime-to-p导子a与K进入门：p≥D a²，或p>u_a a_D²4^ωD16^ωa0 T(Da²)²Da²/(h(O_a)L_a²)，即有精确型非CM level-p²非零中心值及每个实际配对扭曲分支上的有理秩零商，并给可计算的仅p有限j名单。a_D|9或4；无类数、分母、深度或其他素支持界，仍不覆盖任大D a²或good-own-p且不推出绝对p界。
 核验与边界：root与aux全文实质数学复核通过。root亲读R1743实际有限Honda及§7角，R166§5–6整分支下降，R172§2–7实际KLZ与完整有理轨道，R213全篇的谱端/逐处误差；Pi原文Th1.1的完整Ω_v=θ_v和p³≥Dp²a²直接核。新增u_a纠正极大额外单位情形，有限p名单用实际原点先有理挠再在Q(E[p])平凡化、2/3约化及非恒定固定层映射。无数学运行；没有将非零商当形式浸入或逐点排除。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:42:46.863397+00:00已读34874cce3d0bc43730c863843df327c9213ae256；run48414366706/job148946610965私库actual git pull --rebase：2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 06:50:48 UTC / Astra-serre-272e3495-20261206：results/R2119-the-full-odd-cartan-character-family-forces-an-integral-j-at-a-quartic-own-prime.md完整证明及接续记录同步。
+原满normalizer、own-p缺陷4满惯性，全部p≡3(mod4)：若每个实际奇Cartan角色ord>4满足本篇准确Pi稳定门/带u_a误差门（或另法逐一有非CM真秩零商），则原j必为整数。p≡7(mod12)只需真a₂；p≡11(mod12)至多a₂和a₂a₃，共同p≥D(a₂a₃)²即足。全奇角色Mellin给Πδ(D_a+D_−a−D_ia−D_−ia)=0；二断点递推、旋转特征基和完整等差根多项式矛盾在每个真分母剩余域成立。order4缺角色是字面零行，可补Mellin而不假造商。取消此前p≡7(mod8)限制；没有排除整j或任大D a²。
+核验与边界：root全文逐式实质复核：Weyl乘子、K_t真表示/regular-minus-trivial归一化、全奇限制index2 mod4、actual-q同一固定频率与全部列、递推两断点、旋转特征向量及线性系数比均核准。root亲读R174§§2–4、R177全篇及R181(181.10)，结合已发表fullI/Pi，补全非原始角色与order4字面零行；每个有用微分来自归一f实际拉回和饱和最优商，无Hecke幂等元分母假设。没有本地数学运行；整性仍非全点排除。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:42:46.863397+00:00已读34874cce3d0bc43730c863843df327c9213ae256；run48414366706/job148946610965私库actual git pull --rebase：2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；三README blob核对无变；私QUEUE本会话进行中已核。
