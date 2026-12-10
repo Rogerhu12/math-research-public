@@ -209,3 +209,12 @@ A possible rotational reference has radius \(R=\sqrt G\), twist derivative \(\al
  Z_t^2=E-\frac{F^2}{G}-\frac{G_t^2}{4G}.
 \]
 The sign of this last expression is a genuine construction constraint and is not replaced by clipping. Two separate radial/angular grids price it and, only when nonnegative at every sampled node, integrate a truncated profile. The saved output labels pole limits, diameter and waist ratio as finite diagnostics. A smooth pole completion, the true closed initial surface, its reach and D0, and a full same-g family would all still have to be established before changing any geometric budget. The previously proved reference-disk bounds for a different H are not transferred.
+
+
+## New whole-disk boundary energy on the actual physical parent
+
+No boundary-energy computation was previously registered for the complete 6047883f negative shoulder joined to the actual 2e7b42d1 cap. The next source therefore prices this frozen material disk on three genuine actual-vertex triangulations. Its P1 energy and exact vertex-load algebra is taken from a820e543771e07fd000057c8307ccec8ec9b14d2, but none of that branch's retired support-position formula is used. All positions, including the unique pole and true waist, come from the current literal physical evaluator.
+
+For any smooth rotational disk metric, the boundary traces \(\cos(ju)/\sqrt{\pi j}\), \(\sin(ju)/\sqrt{\pi j}\) have identity Dirichlet energy matrix: a radial isothermal coordinate and a radial twist leave the boundary angle fixed. Hence these energies test a constraint that an interior material diffeomorphism fixing the boundary cannot change. The program reports both the continuum identity normalization and a same-mesh flat reference; the latter is a discretization comparison, not a proof about the smooth metric.
+
+The discrete harmonic solutions provide exact finite vertex forces for all twelve modes. Those forces are contracted with the 1,180 actual C² Cartesian position fields vanishing with their two jets at the protected shoulder, and a separate full finite-difference solve checks the resulting shape derivative. Each actual mesh is saved below five megabytes. These new nonlocal rows may guide a subsequent physical correction; P1 prices alone are not asserted to be continuous Dirichlet bounds or a full common-g family.
