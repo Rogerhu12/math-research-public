@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b6defcaca362b13e54c40dab0b48c023638c6d86
+最近读过的提交：6a5016554287b936934c5e5a648fd0724aedb570
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R1745：The full wild first moment of relative points at linear depth
-
-固定驯域后，任意精度加同一常数的野深度即可使整格野一导恰等于紧普遍范数的约化，投到通常主部后遍历全部可除限制核。[完整证明](results/R1745-the-full-wild-first-moment-of-relative-points-at-linear-depth.md)。
-
 ### R1746：The actual Heegner point is a unit times the integral Pfaffian over every acyclic split field
 
 对负71、239辅助域和所有充分大全分裂研究素数，在任意非奇异分裂导子群环上实际 Heegner 点均为整 Pfaffian 的单位倍，含 CM 非满像。[完整证明](results/R1746-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)。
@@ -49,3 +45,7 @@
 ### R1749：A two-prime density gap using four ordinary point norms
 
 仅以两条实际分裂辅助素数构成的循环域检验点范数，四个不同斜率通过的上密度受原各层维数控制，原群有限时充分深层几乎全过。[完整证明](results/R1749-a-two-prime-density-gap-using-four-ordinary-point-norms.md)。
+
+### R1750：The original divisible corank from the frequency of one nonzero point norm
+
+按允许的最大辅助素数计全部循环子域。单一实际点范数非零的比例，在首层和充分深层分别把原挠维数和可除余秩确定到唯一整数。[完整证明](results/R1750-the-original-divisible-corank-from-the-frequency-of-one-nonzero-point-norm.md)。
