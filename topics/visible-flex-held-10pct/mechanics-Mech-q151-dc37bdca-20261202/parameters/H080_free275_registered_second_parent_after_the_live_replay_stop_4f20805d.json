@@ -1,0 +1,50 @@
+{
+  "schema": "q151-H080-registered-accepted-parent-replay-v2",
+  "degree": 275,
+  "failed_request": [
+    "parameters/contact_H080_free275_continue_two_accepted_steps_and_3827_paired_tiles_4f20805d.json",
+    "ebc5e622482f35dd527bd29a387e51a0d6d241a4366a93826d2faeeb2e4cab3f"
+  ],
+  "failed_manifest": [
+    "results/runs/48453119715/extension-1-H080-free275-two-accepted-steps-and-3827-paired-tiles/run.json",
+    "0d7b1ffe17e39e2b91e90a7fad13c8672cab349ae7eaeeec6c144459243396a7"
+  ],
+  "failed_stop": [
+    "results/runs/48453119715/extension-1-H080-free275-two-accepted-steps-and-3827-paired-tiles/output/H080_neighbour_coordinates_stop.json",
+    "95fc8b9f79fd972586d1f784397f4ed686fe287f62671f7c72c28546b94b3cc4"
+  ],
+  "accepted_readback": [
+    "results/runs/48449894208/extension-1-read-H080-free275-after-585-exact-parent-replay/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+    "3bfd6599811d276f748e30a6bc803f424304b9008ae0a8917f37fe60626ae18a"
+  ],
+  "material_readback": [
+    "results/runs/48449894208/extension-1-read-H080-free275-after-585-exact-parent-replay/output/H080_new_coordinate_material_0000.json",
+    "d62848e9b51a03d99244f61fcbc78edc22dfbb575cf4d5ed75c8540e1971c498"
+  ],
+  "failed_archive": {
+    "run_id": 48453119715,
+    "job_id": 148834172903,
+    "source_commit": "6b58ae4dd2819ee2cec182003eb886f0ae9133cf",
+    "archive_id": 16358338853,
+    "archive_name": "q151-extension-48453119715-1-H080-free275-two-accepted-steps-and-3827-paired-tiles",
+    "archive_bytes": 231472507,
+    "archive_sha256": "ab3d2aaf6ef5c509d2a7144cc18c7bb89a1cf7da64235ed525078a76121adcbd"
+  },
+  "state": [
+    "search/states/68d6bf08cbea3ee7d3aa8bdce5388aef2300eca21c02ef4d75ddb25c777f3727.npz",
+    100339,
+    "68d6bf08cbea3ee7d3aa8bdce5388aef2300eca21c02ef4d75ddb25c777f3727"
+  ],
+  "direction": [
+    "search/directions/2.npz",
+    48594,
+    "b373ab1b62891cd548751edf708590f861dcf7086ce3d2f6199a9698c7a230b1"
+  ],
+  "work": [
+    "search/step_0002/group_000/work.npz",
+    50829,
+    "9b0a3753ffbacb753693e9049c2b45b98aab8a21a8780d924349d8744434adc4"
+  ],
+  "done": 3827,
+  "index": 2
+}

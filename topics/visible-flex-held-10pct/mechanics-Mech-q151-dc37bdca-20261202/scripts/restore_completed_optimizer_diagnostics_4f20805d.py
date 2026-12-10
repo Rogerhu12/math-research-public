@@ -70,6 +70,7 @@ def main():
                                   "preserve-H080-sync-M20-original-15826895782-and-signed-H0",
                                   "receive-H020-free295-original-542-successful-reader-JSON",
                                   "read-H080-free-M20-A-H0-from-preserved-sync-bytes",
+                                  "preserve-H080-return310-original-1024-source-before-expiry",
                                   "preserve-H080-native-phase-border-and-geometry-capture"):
         print(os.environ["CASE"] + ": no numerical archive restoration requested")
         return

@@ -272,3 +272,9 @@ R55双仓实际pull与三README无差已核；公开本地02:45:48也pull成功�
 590 H2原job148718044349已结束数值步骤，原TimeoutError保留工作；10/11/12成功，正式ZIP16361701783/3917664 B/SHA6fbfca1b…实际存在。603只绑定原dc424 pure的真实执行和归档字段，来源run.json92366 B/SHA796b3040…；新的接受步、当前场和游标须待pure实读，不先推断。
 
 602 H6日志读取输出1046 B/SHA9232ff3c…，实际没有读取日志：Step7取消、全部步骤completed，但job顶层仍in_progress。新独立日志入口6ddb490f…仅允许原completed状态，或全部步骤关闭且Step7 cancelled、Complete job success；原身份/日志长度/脱敏/上下文选择保持，逆改恢复原6967字节代码。它不执行物理worker，不增加任何科学门。R56在03:12:18/03:12:25完成两仓真实pull，三README无差。原七工况和两邻点仍待原门，REPORT数值不改。[实际来源与完整签名](notes/batch603_actual_H020_archive_and_closed_H060_step_logs_4f20805d.json)。
+
+## 604 — 两个真实state2重放接续及本次运行器证据
+
+602两邻点原pure均完整成功：265°actual30392 B/0c0b6623…、275°32735 B/2b2e74ea…，均仍原state2。原方向和配对功分别505/4436、3827/4436，与598原材料页逐字同。604两计划continued直接复制真实restore，其他物理字段与旧计划不变。新969f09 worker在精确登记当前场做两次原contact/pose读取、0新材料，逐项记录真实force/energy差；仅原8eps分量尺度，无历史经验放大量。通过后仍用原方向、原Armijo斜率和原试点，其他状态原exact分支保持。新42c8 pure独立核两代重放、原数组、部分材料推进及接受证据；root/447完整审阅，原生Python编译和有限合成恢复分支检查均不当作物理计算或收敛。
+
+603真实H6日志证实02:36:17 runner shutdown；此前已进入afa8.search配对block，CPU工作持续，最后max_rss15386268 KiB只是高水位。10–12仍跳过，没有新的真实归档；不猜OOM。返310°原512与M24精确artifact列表为空；原1024档15923148036仍可取至08:12:36。604第三job用既有原字节保全脚本复制这个283892 B完整档；只在两个行政skip中加入exact CASE，数值恢复正文逆改完全同。R56规则和原验收保持。[完整签名、来源与审查](notes/batch604_second_parent_replays_and_actual_runtime_evidence_4f20805d.json)。

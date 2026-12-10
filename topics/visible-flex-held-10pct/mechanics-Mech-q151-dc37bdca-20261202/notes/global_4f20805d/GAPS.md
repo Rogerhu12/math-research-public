@@ -2,7 +2,7 @@
 
 ## 当前已核增量
 
-603实际执行更新：590 H2预算保存并成功上传正式归档16361701783，STOP为原TimeoutError；原dc424 pure待核，未先记新步数。H6全部步骤已关闭且Step7 cancelled，但job顶层仍in_progress，602原reader没有读到日志；603只增加独立日志入口对这一实际关闭状态的识别，不改物理脚本或门槛。602两邻点纯读仍在接收。R56双仓真实pull与三README无差已核。[全部来源](../batch603_actual_H020_archive_and_closed_H060_step_logs_4f20805d.json)。
+604实际更新：602两邻点原pure完整成功，原state2、方向和505/3827配对材料块原样；只在这个实际保存场双次重放通过原8eps尺度后续原功积分，不把旧state1证明移用。H6本次日志明确runner shutdown，实际已进入材料遍历，仍无上传；未将高RSS当成OOM结论。H2原603 pure仍待读。返310°缺512及M24旧档，604先保仍可取得的原1024源，不关任何物理缺口。[全部来源](../batch604_second_parent_replays_and_actual_runtime_evidence_4f20805d.json)。
 
 599三个原pure已完整接收588：H4固定63步、H4软九步、H8固定同步返310°13步；598两个邻点均两步。以下余力均未过原2e−5，因此源/面/空间缺口不关闭，604整圈峰不改。601只沿这些实场、原方向和已经保存的部分材料块续算；H4软有限原值缓存不改数值算序或门槛。[601完整实际来源](../batch601_verified_fields_and_continuations_4f20805d.json)。
 

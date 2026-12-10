@@ -1,0 +1,14 @@
+{
+  "name": "preserve-H080-return310-original-1024-source-before-expiry",
+  "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/preserve_H080_return310_original_1024_source_before_expiry_4f20805d.json",
+    "--plan-sha256",
+    "13381dfa13a46fe6132b3282d02ccd96f95ee59d884c50f45c84b00cbafe6d54",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -1,31 +1,55 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 603,
+  "batch": 604,
   "jobs": [
     {
-      "name": "read-H020-free295-after-590-thirteen-steps-and-432-paired-material-tiles",
-      "script": "read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+      "name": "H080-free265-resume-second-parent-with-505-paired-tiles",
+      "script": "contact_H080_neighbours_resume_the_registered_second_parent_and_its_paired_work_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H020_free295_after_590_thirteen_steps_and_432_paired_material_tiles_4f20805d.json",
+        "{task}/parameters/contact_H080_free265_resume_the_registered_second_parent_and_505_paired_tiles_4f20805d.json",
         "--plan-sha256",
-        "286a3c072829d10fb7c8292c89e2438cfdb038d972d1891036d56ed21606459f",
+        "a9156b0197ed5c2a04627dffab630caf32dd18591721999ce86e5cbaaa76ffb1",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H080-free275-resume-second-parent-with-3827-paired-tiles",
+      "script": "contact_H080_neighbours_resume_the_registered_second_parent_and_its_paired_work_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H080_free275_resume_the_registered_second_parent_and_3827_paired_tiles_4f20805d.json",
+        "--plan-sha256",
+        "037606aac6ada5c05576236e5a1e9d5b1693a8991f9375badd1447a36b8058af",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "preserve-H080-return310-original-1024-source-before-expiry",
+      "script": "preserve_registered_original_archives_as_signed_byte_chunks_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/preserve_H080_return310_original_1024_source_before_expiry_4f20805d.json",
+        "--plan-sha256",
+        "13381dfa13a46fe6132b3282d02ccd96f95ee59d884c50f45c84b00cbafe6d54",
         "--out",
         "{out}",
         "--grid-dir",
         "{grid}"
-      ]
-    },
-    {
-      "name": "read-actual-H060-observed-worker-cancellation-context",
-      "script": "read_actual_closed_job_or_cancelled_step_failure_context_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_actual_H060_closed_steps_and_observer_log_4f20805d.json",
-        "--plan-sha256",
-        "296a12fd55819d665759d1f5fa3c72a2a338e32d9eb5b77065a046400445e548",
-        "--out",
-        "{out}"
       ]
     }
   ]

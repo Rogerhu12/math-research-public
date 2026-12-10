@@ -1,0 +1,18 @@
+{
+  "name": "H080-free275-resume-second-parent-with-3827-paired-tiles",
+  "script": "contact_H080_neighbours_resume_the_registered_second_parent_and_its_paired_work_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_free275_resume_the_registered_second_parent_and_3827_paired_tiles_4f20805d.json",
+    "--plan-sha256",
+    "037606aac6ada5c05576236e5a1e9d5b1693a8991f9375badd1447a36b8058af",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

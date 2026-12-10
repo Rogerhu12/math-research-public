@@ -1,0 +1,50 @@
+{
+  "schema": "q151-H080-registered-accepted-parent-replay-v2",
+  "degree": 265,
+  "failed_request": [
+    "parameters/contact_H080_free265_continue_two_accepted_steps_and_505_paired_tiles_4f20805d.json",
+    "7905c889a3d932d1cc8d75ff0e5aa65278eb8c03a0f3c9d8153cb9a4a5422025"
+  ],
+  "failed_manifest": [
+    "results/runs/48455453980/extension-1-H080-free265-two-accepted-steps-and-505-paired-tiles/run.json",
+    "1736e353f8659634b3744d5a2fac04882df61829f168365aa253789057747727"
+  ],
+  "failed_stop": [
+    "results/runs/48455453980/extension-1-H080-free265-two-accepted-steps-and-505-paired-tiles/output/H080_neighbour_coordinates_stop.json",
+    "95fc8b9f79fd972586d1f784397f4ed686fe287f62671f7c72c28546b94b3cc4"
+  ],
+  "accepted_readback": [
+    "results/runs/48449894208/extension-1-read-H080-free265-after-585-exact-parent-replay/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+    "463d49addfc0b99e77a43dd15ca93c3085dbc2eaf523fa4378577199edf196b3"
+  ],
+  "material_readback": [
+    "results/runs/48449894208/extension-1-read-H080-free265-after-585-exact-parent-replay/output/H080_new_coordinate_material_0000.json",
+    "8a03c790ec095b126dd8bdc1df6518e717267e14b802e1f5d3009531d615aa0d"
+  ],
+  "failed_archive": {
+    "run_id": 48455453980,
+    "job_id": 148842339448,
+    "source_commit": "a7244fe53f62f35a2d982fc795d287b67fd4bb21",
+    "archive_id": 16360172450,
+    "archive_name": "q151-extension-48455453980-1-H080-free265-two-accepted-steps-and-505-paired-tiles",
+    "archive_bytes": 232015769,
+    "archive_sha256": "584d51a4852fec7b5e6ef39daa5b1e92558a296775244a8c4c5b5369d9e5c808"
+  },
+  "state": [
+    "search/states/d142cd2ab92ea2d2bb5468492cea10e4bf14b621e39b8e57dce3af74c129df2e.npz",
+    100454,
+    "d142cd2ab92ea2d2bb5468492cea10e4bf14b621e39b8e57dce3af74c129df2e"
+  ],
+  "direction": [
+    "search/directions/2.npz",
+    48355,
+    "ea6b400ccc359f7a4976ac2b8d45b144281203f7de3810e88c80ceb9258fcd42"
+  ],
+  "work": [
+    "search/step_0002/group_000/work.npz",
+    51046,
+    "ed48b09351fef26e6d8aca554c28efe06a3ea430d24748140690eb118325caf1"
+  ],
+  "done": 505,
+  "index": 2
+}
