@@ -1,0 +1,52 @@
+{
+  "sources": [
+    [
+      "results/runs/48591541087/extension-1-H150-short-axis-tangency-check-the-natural-support-against-material-jets/output/actual_H150_zero_yaw_waist_support.json",
+      "bf6d2f2ade95ecf196d5b566c667beafaab2e61a1a885d2f34038d32b69273f1"
+    ],
+    [
+      "results/runs/46709564962/phase-coarse/harmonics_q151_n256_g2.csv",
+      "4ab3fa3c82ea7455daaff52132933f7e26daa0322cb612fdcd5d191f8c2bba76"
+    ],
+    [
+      "results/runs/46709564962/phase-fine/harmonics_q151_n512_g4.csv",
+      "96cf0f6f9a1a7a4681ed7478f80e65bd190a93deb49d524743578c6480aa8081"
+    ],
+    [
+      "results/phase_spectrum_audit.json",
+      "3e95fa31ebe7f0c15e7707c0c8b99b0bc5048096f646b32cd1a016ac030f7e34"
+    ]
+  ],
+  "H_mm": 150,
+  "radius_mm": 10,
+  "k_N_per_mm": 1,
+  "h_mm": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "grid": [
+    [
+      1.25,
+      34
+    ],
+    [
+      0.625,
+      50
+    ]
+  ],
+  "root_iterations": [
+    19,
+    35
+  ],
+  "output_angles": [
+    5,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90
+  ]
+}
