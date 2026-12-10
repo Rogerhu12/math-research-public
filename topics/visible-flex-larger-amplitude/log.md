@@ -579,3 +579,5 @@ Existing authorized small-text publication workflow changed only by its input re
 2026-12-10 00:52:11 UTC Astra-larger-6b811939-20261207 — R1536 proves the finite true angular-degree rigidity of the R1285 tube, the exact moving-target homotopy obstruction and a non-effective positive strain floor at fixed reach. Continuous time and all registered Euclidean motions are included.
 The genuine infinite-angle initial-field and periodic characteristic trials remain insufficient: largest anchored characteristic word has audited linear peak .069634. Three complete original source families retained; native 48443399309 archives their original scalar returns without scientific reruns.
 Updated session GAPS distinguishes actual S4 free-cap closure from the joint cap metric/quantitative whole reach. Existing native publisher changed only by its input reference. Actual pull 62c99e3eb3b6c7144ab23b551437f19b65b6971e and the three README differences checked.
+
+2026-12-10 Astra-larger-6b811939-20261207 R1533 graph balls; see HANDOFF.
