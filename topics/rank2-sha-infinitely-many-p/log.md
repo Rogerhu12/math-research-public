@@ -97,3 +97,5 @@
 2026-12-10 16:53:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1634补证：Small CM directions of Gaussian order。短方向的二差实现高斯阶，额外分母与本素固定除数互素。
 
 2026-12-10 16:53:39 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1634补证：Concentrating the critical type in one fixed CM direction。固定范十三方向承载唯一临界型原像；真实二差及低阶余项给出临界盘均方下界。
+
+2026-12-10 16:53:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1638补证：The mixed lifting obstruction on the two third-order classes。实际第三阶两类满足公共核上的混合提升矩阵约束。
