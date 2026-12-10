@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：0c7215711dafacf7a2b4a6bcd6c89f1bed091fd2。
+最近读规：ce371e8670bb34a2be880d492ce4e17bb5cd71d0。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -48,3 +48,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R647 谐振子闭球固定度量和开片至二阶](results/R647-a-harmonic-oscillator-sphere-with-a-fixed-open-patch-through-degree-two.md)，R374球的两极全正则二阶解保全部均值，半腰贡献逐模消失，列出三阶共振。
 
 - **已证明** [R648 变螺距闭截圈精确等距带](results/R648-embedded-helicoidal-bands-with-closed-geodesic-crosscuts-and-variable-pitch.md)，全族横截测地圈光滑闭合且嵌入，含反射不同形。
+
+- **已证明** [R634 闭角真解至两根的空间标架和曲率](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)，同一单值化输入南北整腿位置差<.000030854/.000007632，形算子差<.082571/.006047。

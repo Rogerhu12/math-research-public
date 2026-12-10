@@ -28,6 +28,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[闭角真解的逐元标架与形算子](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)相对展开参考已有空间管，尚须证嵌入与两翼全匹配。
+
 [R634 原幅度中线的空间闭角](results/R634-closing-the-spatial-period-on-the-physical-two-turn-annulus.md)空间闭合不代替特征锁相；两帽未全匹配，尚须全局嵌入和原几何门。
 
 [R634 真实中线两极盘的全幅接收](results/R634-complete-threefold-positive-disks-for-the-nonlinear-middle-traces.md)两种接收须分用，曲率方案仍余两整奇函数和三实量。小发射的非零闭解未证。

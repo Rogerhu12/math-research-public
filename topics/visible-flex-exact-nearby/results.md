@@ -193,3 +193,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R647 谐振子闭球固定度量和开片至二阶](results/R647-a-harmonic-oscillator-sphere-with-a-fixed-open-patch-through-degree-two.md)，R374球的两极全正则二阶解保全部均值，半腰贡献逐模消失，列出三阶共振。
 
 - **已证明** [R648 变螺距闭截圈精确等距带](results/R648-embedded-helicoidal-bands-with-closed-geodesic-crosscuts-and-variable-pitch.md)，全族横截测地圈光滑闭合且嵌入，含反射不同形。
+
+- **已证明** [R634 闭角真解至两根的空间标架和曲率](results/R634-the-spatial-frames-and-curvatures-of-one-closed-angle-annulus.md)，同一单值化输入南北整腿位置差<.000030854/.000007632，形算子差<.082571/.006047。
