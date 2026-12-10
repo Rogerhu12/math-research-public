@@ -1,4 +1,4 @@
-name: Search complete graphical spindle hardware for a globally developable horizontal projection
+name: Restore complete graphical spindle hardware returns after final NumPy scalar encoding error
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -48,7 +48,7 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ["b190b5b73f5dbb8c51bd55cfb24210df7565ac40","e64f35d0c1e5561d9a42d61d3e5eb5541c5e55fe","82d82f0dd5e1835fa5a4992ac45b8f5f49bde655"]:
+          for oid in ["b190b5b73f5dbb8c51bd55cfb24210df7565ac40","e64f35d0c1e5561d9a42d61d3e5eb5541c5e55fe","062d599cebbb33669adc6c4ec2d7aae1b7c23b7f"]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
