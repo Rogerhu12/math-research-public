@@ -179,3 +179,6 @@ The Hamilton terms retain the entire old class labels. We need an independent va
 
 ### R323: exact finite quotient versus original Tate character
 For at least one original label the Artin quotient by the actual reference is finite at every large inert prime. Bound its length by two infinitely often or find a valid comparison to the central Tate character. [R323](results/R57-three-hundred-twenty-third-supplement-two-projected-robert-units-span-the-inert-local-unit-space-on-at-least-one-original-curve.md).
+
+### R324: cyclicity of the reference quotient
+Find infinitely many study primes with a cyclic O-module on either label, or control r when y=3. Rational nonzero determinants alone do not bound this generator count. [R324](results/R57-three-hundred-twenty-fourth-supplement-the-reference-quotient-is-exactly-the-other-residual-line.md).
