@@ -15,3 +15,9 @@
 任意wild权的全q primitive矩有精确M=E−V E^Tr，所有odd E为零；整条signed Φ除法在固定CM整格收敛。108坐标的Λ族包括原CB/BB完整F，参考改变只按真实各角色作用。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
 
 实际同步：2026-12-10 03:48:01 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b4c4d99fa0c378890807a28e9597f703b7acd347**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1570补证：Oriented split spheres and all unary transforms
+
+用一维Lefschetz Gauss trace固定W(b)绝对相位；分裂球完整ℓ核相位和恰留两有向轴。每旧坐标精确等于同一个W(b)逆作用于两slot后的原坐标，保所有有限层及Λ族。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
+
+实际同步：2026-12-10 03:48:04 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1a81bba48a58e86fc5c9467e65c139b283640e53**；相对前次已读提交，根 README 与本课题 README diff 均为空。

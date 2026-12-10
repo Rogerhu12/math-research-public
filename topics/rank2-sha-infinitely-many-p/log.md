@@ -55,3 +55,5 @@
 2026-12-10 03:47:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1568补证：The arithmetic reference and the unit frame in the complete convolution。纠正全谱的B/R0混同：F=UF0且U(0)=1，算术卷积须用R0或保UU^iota。原源及R1568全文已经回写；一导、通常主部阶、17/29/41完整球验证均保留。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:48:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Every principal character in a fixed tame CM space。任意wild权的全q primitive矩有精确M=E−V E^Tr，所有odd E为零；整条signed Φ除法在固定CM整格收敛。108坐标的Λ族包括原CB/BB完整F，参考改变只按真实各角色作用。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:48:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：Oriented split spheres and all unary transforms。用一维Lefschetz Gauss trace固定W(b)绝对相位；分裂球完整ℓ核相位和恰留两有向轴。每旧坐标精确等于同一个W(b)逆作用于两slot后的原坐标，保所有有限层及Λ族。完整源稿已逐字收录正式证明。
