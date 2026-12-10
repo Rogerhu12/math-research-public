@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: c16ba264b86976212e0503454bb5b6904e580869
+Latest README comparison: 5419a1be0fd69e76748e066a813cde94514d41ca
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -33,3 +33,5 @@ The fixed full metric between the true R1600 polar caps and the waist, all-time 
 [R1640](results/R1640-one-marked-conformal-class-for-the-whole-broad-torus-motion.md) changes the spatial centerline and gives a closed embedded motion in **one marked conformal class** with total area fixed, material motion $>.411D_0$ and unmarked separation $>.0186D_0$. [All-time integral and chart checks](notes/2026-12-10-r1640-continuous-energy-level-and-material-harmonic-charts.md) leave the quantitative reach and pointwise scalar open. The unchanged ramp law with only this center correction cannot preserve the full metric.
 
 [R1641](results/R1641-six-mirror-orbits-for-a-full-orthogonal-material-witness.md) reduces the strongest full-orthogonal weighted material witness for two material mirrors to six actual orbits. The three original harmonic registrations yield sampled lower ratios $.17203,.16873,.17633$. Four new analytic whole closed shapes co-designed from both ends reach weighted terminal samples up to $.28004D_0$; all four still require substantially different whole metrics and curvature. [Physical inputs and actual orbits](notes/2026-12-10-r1641-original-and-analytic-mirror-material-orbits.md).
+
+[R1642](results/R1642-two-intrinsic-edge-signatures-recover-the-broad-torus.md) recovers the actual broad center curvature, ramp lengths, radii and turning multiplier from the intrinsic metric at the two front edges, allowing continuous changes of registration. [Full physical and eight-control tests](notes/2026-12-10-r1642-full-space-and-curvature-continuations.md) miss common $g$. Changing the ramp law or releasing the straight face remains possible.
