@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts**（已证明）：[完整证明](results/R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts.md)。非 CM 原 E，J 非立方且 q≥5 时 3|v_qJ、J−1728 的正赋值皆偶，则所有 p>37 满射。二挠号可变、含奇阶极、不需 CM 匹配。若二挠号域为 Q(√−3)，连同 R2005 全部九类均排。
+
 **R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels**（已证明）：[完整证明](results/R2119-a-nontriple-valuation-away-from-six-and-all-matched-eisenstein-levels.md)。实际共同 Eisenstein 2P 标记、J 非立方时，必有 l∤6P 且 3∤v_lJ。去掉两枚额外小素的剩余情形先压到单个 p<216，实际三线特征的普通及射线类群经公开 Actions 认证全部排除，任意分母和接触深度。
 
 此前完整页面保存在[2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md](notes/2026-12-08-open-before-added_pole_primes_for_unramified_three_eisenstein-92e81abde228.md)；未付量词均保留。

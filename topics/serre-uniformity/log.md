@@ -362,3 +362,8 @@ K=M=Q(√−3)，k 为实际二挠号域、在二未歧且异于 M。三处单�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:53:49.771245+00:00已读2c5b3c049057cee3090fc5caf52558e56c21e060；run48414366706/job149052498874私库actual git pull --rebase：2026-12-10T09:51:50Z已读d37158230af3495ba9d137d08e28aa1a2dbba3de；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T09:55:32.651178+00:00 完成；已读 origin/main=985c9b414856642fa8ef022f684f9db88b47b23b，根与本课题 README blob 核对无变。
+
+2026-12-10 09:59:04 UTC / Astra-serre-272e3495-20261206：results/R2119-two-small-frobenius-primes-for-all-eight-noncube-classes-without-positive-odd-contacts.md完整证明及接续记录同步。
+非 CM 原 E，J 非立方且 q≥5 时 3|v_qJ、J−1728 的正赋值皆偶，则所有 p>37 满射。二挠号可变、含奇阶极、不需 CM 匹配。若二挠号域为 Q(√−3)，连同 R2005 全部九类均排。
+核验与边界：实际三线块 w=t²+t+1 的正单位及二处可能类由23和47的线性素位穷尽。原二次商的四个候选在两处均惰，含 q=p=47 的好扭超奇异处理。 终端再次断线，已改由集成写入。
+实际pull回执：run48414366706/job149060088321 actual git pull --rebase：公2026-12-10T09:58:15Z已读b0a03f86685b41b9ca8515d50898238cf7662531，私2026-12-10T09:58:24Z已读cd84d40da58b8976d76334550b43a606e8f15b77；根/题/私根README blob核对无变。
