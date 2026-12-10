@@ -251,3 +251,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.494.** [The unbounded order of the explicit signed product is independent of the old determinant](results/R57-494.md). 对任意固定有限组允许素数幂，即使同时固定两原曲线的扭点、点除法和四个乘法坐标，新乘积的 Kummer 值仍均匀。其阶在相对密度意义下趋于无穷，但这种独立性阻断了直接转移。
 
 - **R57.495.** [A rational branch point gives exactly the everywhere compact symmetric lift](results/R57-495.md). 在 t=−1 归一化后，倍点截面的校正因子恰为 −105524/129。逐一检查 2、3、73 及全部好素数，证明得到的有理向量处处紧。两个变量同时插入 Frobenius 后精确读出原对称配对的一个坐标。
+
+- **R57.496.** [A second compact lift on the same curve and the exact missing direction](results/R57-496.md). 改用两映射之和、差，校正因子为 −6393860239/2563240873，恢复两对角高度的差。紧曲线上张量线丛的次数条件恰好缺去迹方向。
