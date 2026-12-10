@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：f64725642e0b5171a72540142a8d2f5ec799d8eb。
+最近读规：2bc391af36361b624d10b29b2a6d22dd451ca157。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -52,3 +52,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 从南帽高度恢复整个空间盘](results/R634-reconstruction-from-the-southern-height-including-common-zeros.md)，附加一个非负边界积分为零和连续选根即充要，自动光滑且浸入无退化，全圈恢复二阶迹。
 
 - **已证明** [R634 南帽选根的实绕数与唯一可能障碍](results/R634-three-double-zeros-or-six-simple-branches-in-the-southern-height.md)，满足边缘积分时恰在半径平方可微时可还原，成功时三个镜线上各一简单共同零，否则六个分支点。
+
+- **已证明** [R634 两张形算子球面映射与实际南帽的额外覆盖](results/R634-two-spherical-maps-and-the-forced-extra-southern-sheets.md)，共用正源恰给一张球面映射的重数面积，真实南帽被迫有额外覆盖。

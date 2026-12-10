@@ -213,3 +213,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [从南帽高度恢复整个空间盘](results/R634-reconstruction-from-the-southern-height-including-common-zeros.md)凸解存在、非负积分消失和符号检验仍待落实。
 
 [南帽选根的实绕数与唯一可能障碍](results/R634-three-double-zeros-or-six-simple-branches-in-the-southern-height.md)还须实际凸解及通量为零，并排除六个分支点。
+
+[两张形算子球面映射与实际南帽的额外覆盖](results/R634-two-spherical-maps-and-the-forced-extra-southern-sheets.md)度数约束仍需转成完整边界匹配。
