@@ -50,3 +50,7 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 ## C²角均值的极点二阶判据
 - 同一实际二喷给c*=Xxx·Xyy−|Xxy|²、Q/t²→c*及Q′/t→2c*，正值保证原材料Cartesian坐标的C²旋转极点。
 - 完整F交项、固定压高与O(r⁵)材图均显式处理；只用C²，根/D独验。实际2e7系数和全径管继续核，不报完整闭族。
+
+## 直接稀疏QR的实际构建依赖
+- 48474963379/J148908165978在安装sparseqr1.6.0时报缺setuptools，尚未恢复输入/求线性方向，零科学步。
+- 补钉setuptools80.9.0、wheel.45.1和已实取pycparser3.12；原feca2828源、0a95真实输入及校验门不变，唯一重启。

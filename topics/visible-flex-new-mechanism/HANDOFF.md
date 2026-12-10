@@ -19,7 +19,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [本次压缩前完整H](notes/2026-12-10-handoff-before-the-direct-qr-and-full-energy-physical-correction.md)保留全部已登记父/失败/工件；不重旧步。
 
-[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：**f75c20a5/48469747454/art16366526384** 真Boehm N132→260/K20→24后2步得新受理 **0a95a0a7**，q=.076、β=.1095201883081；811×568闭Gram**5.77354e−7**、材弦.0404042。49模态仍极点mode1/y.9999909残7.90070e−5，线残.999922未闭；后.077八步闭Gram7.59313e−5拒，不重这10步。cde301dd为旧备份，3be7998a仅修复祖；canonical36位decimal。新 **feca2828** 固定同局部场做完整直接稀疏QR，独立真残差/闭Gram照旧门；β仍建设变量，未有冻结g族。
+[紧凑实返](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：**f75c20a5/48469747454/art16366526384** 真Boehm N132→260/K20→24后2步得新受理 **0a95a0a7**，q=.076、β=.1095201883081；811×568闭Gram**5.77354e−7**、材弦.0404042。49模态仍极点mode1/y.9999909残7.90070e−5，线残.999922未闭；后.077八步闭Gram7.59313e−5拒，不重这10步。cde301dd为旧备份，3be7998a仅修复祖；canonical36位decimal。新 **feca2828** 固定同局部场做完整直接稀疏QR；48474963379仅安装缺setuptools、零科学，补钉后唯一重启，独立真残差/闭Gram照旧门；β仍建设变量，未有冻结g族。
 
 [长肩真物](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)：**74be9fc1/48442688105/art16356062153** 的 **2e7b42d1** 已23进一步实体步，独Gram.326119、466504足焦.980873、D2.83899495、P.01064875。**35496bbd/48454583201/J148839167799** 同物真嵌套385→1180继续；仅109旧足存件＋全部候选极点可恢复，旧11255工作足未存。不可借理想芯管证。nominal腰标>.8591146804，建设D2.86/rho.286/焦.99/P.005。
 
