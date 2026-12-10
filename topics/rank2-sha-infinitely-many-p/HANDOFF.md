@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b07fb17e7296259190f1ec8bcce95caaf88008ae
+最近读过的提交：df51b7f290a00d43be3d751143cbd4cdcf1359a8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,14 +25,6 @@
 
 ## 新增数学结论
 
-### R1794：The second wild local obstruction in degree p plus two and its trace formula
-
-反号局部迹零格模两次差分由三次与 p+2 次系数共同检测，两坐标之差等于一枚局部迹的归一值。[完整证明](results/R1794-the-second-wild-local-obstruction-in-degree-p-plus-two-and-its-trace-formula.md)。
-
-### R1795：Finite-field and Hasse–Cartier extraction of the second wild coordinate with every class weight
-
-用有限域剩余盘和 Hasse–Cartier 公式读出第二野坐标，保留每条类权和有极点项的换参修正。[完整证明](results/R1795-finite-field-and-hasse-cartier-extraction-of-the-second-wild-coordinate-with-every-class-weight.md)。
-
 ### R1796：One de Rham line controls the entire ramified jet and all three mixed divisibilities
 
 一个互补 de Rham 直线即确定所有旧盘直到 2p−1 阶的输送。用同一微分的六维商同时检验所有驯斜率的两枚局部障碍。[完整证明](results/R1796-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。
@@ -48,3 +40,7 @@
 ### R1799：The full six-dimensional wild quotient at every single label of one prime conductor
 
 原微分非零的每个有理起点，即使限制在单个指定标记，单一素导子的真实返回线仍张成完整六维野商。须在原定系数的全和上证明非消失。[完整证明](results/R1799-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md)。
+
+### R1800：Separate integral cusp tests for every ordered pair of old CM characters at one Bianchi level
+
+同一固定 Bianchi 层的尖点环能单独抽取每对有序旧 CM 角色的周期，包括原 225 分量，给出整截面和准确的系数域。[完整证明](results/R1800-separate-integral-cusp-tests-for-each-ordered-pair-of-old-cm-characters-at-one-bianchi-level.md)。

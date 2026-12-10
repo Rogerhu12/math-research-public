@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1800（Separate integral cusp tests for every ordered pair of old CM characters at one Bianchi level）**。同一固定 Bianchi 层的尖点环能单独抽取每对有序旧 CM 角色的周期，包括原 225 分量，给出整截面和准确的系数域。[完整证明](results/R1800-separate-integral-cusp-tests-for-each-ordered-pair-of-old-cm-characters-at-one-bianchi-level.md)。
+
 - **R1799（The full six-dimensional wild quotient at every single label of one prime conductor）**。原微分非零的每个有理起点，即使限制在单个指定标记，单一素导子的真实返回线仍张成完整六维野商。须在原定系数的全和上证明非消失。[完整证明](results/R1799-the-full-six-dimensional-wild-quotient-at-every-single-label-of-one-prime-conductor.md)。
 
 - **R1798（One prime supplies returning lines at every label and every nonrational tangent direction）**。正密度的单个辅助素数能同时为所有有理旧起点、每个对数标记、每种非有理切向提供真实返回线，高阶修正项还可取满一条仿射线。[完整证明](results/R1798-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md)。
