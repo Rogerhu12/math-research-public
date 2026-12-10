@@ -1,0 +1,8 @@
+{
+  "source_commit": "74783d44827117a3e28c73660708f207d5e75944",
+  "retained_current_manifest": "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1792,
+  "tracked_directory_before_bytes": 197971208,
+  "registry_sha256": "28d88a04d7d999ac1192a7b0eab254c29d5352d87c4e0698a162f3337378f9e0"
+}
