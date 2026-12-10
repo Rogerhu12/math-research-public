@@ -52,6 +52,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-third-supplement-the-first-neighbor-polynomial-is-the-weight-p-plus-one-cm-vector.md)。消去行列式扭转并排除 p 新形式同余后，所有顶点共用一个非零比例。二次和成为确切局部坐标中高权形式的指定系数和。
 
+## R444 — 固定四十个极大环类上的三个系数取回原二次矩
+
+[全证](results/R57-four-hundred-forty-fourth-supplement-three-coefficients-on-forty-maximal-classes-recover-the-quadratic-test.md)。F 分裂时，权 2p 的同一高斯 CM 形式在三个位置做二次差分，除 p² 后读出原二次和。用球形 Hecke 方程证明两种权的二阶系数相容。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -60,6 +64,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：核对由一次邻点向固定 CM 点回推时缺少的矩阵系数，研究能否通过另一权读出。
+下一步：处理 F 惰性处非分裂坐标的标量，并认出三个系数对应的真实环类周期。
 
-最近读点：af96fc3bf3ac1518bb8021c4ebf4c9bc0309588e
+最近读点：e14bc95e9d888c474e847ee145d751a633baf664
