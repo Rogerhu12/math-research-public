@@ -15,3 +15,9 @@
 原η=ψ²/[α]的BK阶精确读作原W=D²logΛ的S₁/G₁赋值，至少2加原Sha[p]维数。primitive共轭平均深度≤3/2+o(1)，尚不能指定j=1。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
 
 实际同步：2026-12-10 10:54:37 UTC，Actions run 48529866619 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **235cb6a53df049a5a6254463796c26a8b9b764a3**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1588补证：Three inert conductors and a true second-order Rankin family
+
+选择第三个惯性素数避开前两约化行并控固定socle后，指定89幂阶三非平项在实际Galois包全为简单零；Rankin配对一直到平凡角色皆二阶。仍是固定89的辅助族。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
+
+实际同步：2026-12-10 10:54:40 UTC，Actions run 48529866619 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **79d9d18747fd91be37f21d0d8b6e6bbfdf166b37**；相对前次已读提交，根 README 与本课题 README diff 均为空。
