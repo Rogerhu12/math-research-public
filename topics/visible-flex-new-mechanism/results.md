@@ -230,3 +230,5 @@
 - [给定球面角作用后正帽的两列线性恢复](results/R940-a-normal-circle-action-reduces-the-free-radial-cap-metric-to-two-linear-frame-columns-and-one-latitude-rank-test.md)。全纬四函数的秩与一条径向标量相容式同时约束自由共同度量。
 
 - [A true half-step normal envelope on the fixed initial tensor and the attainable material jet under both curvature bounds](results/R940-a-variable-normal-envelope-of-a-parallel-center-has-an-exact-full-Gram-and-two-signed-focal-tests.md).
+
+- [任三维世界位移的有限焦距与双足凸约束](results/R940-projecting-on-the-original-tangent-plane-gives-finite-convex-curvature-and-two-point-tests-for-an-arbitrary-world-displacement.md)。
