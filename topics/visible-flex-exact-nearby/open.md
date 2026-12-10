@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[两圈真实高度在完整球冠度量上精确实现](results/R634-both-real-height-traces-on-embedded-round-metric-disks.md)须使同一两盘的外径向导数等于真实入射，才能接成完整空间球。
+
 [两真实纬口的单侧弱 Darboux 接合判据](results/R634-a-one-sided-weak-darboux-test-on-both-actual-parallels.md)所需的同一试高度和单侧边界界仍待构造。
 
 [真外延两条固定材料纬圈同时进开半球](results/R634-two-actual-parallel-cuts-with-hemispherical-normal-data.md)球冠空间匹配与短层 reach 尚待。

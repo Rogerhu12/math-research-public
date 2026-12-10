@@ -237,3 +237,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [真外延两条固定材料纬圈同时进开半球](results/R634-two-actual-parallel-cuts-with-hemispherical-normal-data.md)球冠空间匹配与短层 reach 尚待。
 
 [两真实纬口的单侧弱 Darboux 接合判据](results/R634-a-one-sided-weak-darboux-test-on-both-actual-parallels.md)所需的同一试高度和单侧边界界仍待构造。
+
+[两圈真实高度在完整球冠度量上精确实现](results/R634-both-real-height-traces-on-embedded-round-metric-disks.md)须使同一两盘的外径向导数等于真实入射，才能接成完整空间球。
