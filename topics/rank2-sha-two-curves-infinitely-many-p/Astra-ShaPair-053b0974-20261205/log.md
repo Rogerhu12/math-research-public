@@ -226,3 +226,7 @@ R306数学ac7c9d87/main4786ba95推成；07:23:31 API限流，远端全文/issue�
 ### R308 — 同一正号Betti整符号的两临界位
 四个正discriminants共用g的一条primitive plus line，CM在2自扭完整，Mellin尺度vC=−2，低权修正与原finite Euler kernel全付。r≥4迫真P_(2p)、P_(p+1)、ℒ在p⁴；普遍仅p²，K₁裸换标有明确三次误差。root核20640B及原刊，独立复核通过。G1/G2 OPEN。
 R306/307远端全文相同，#85-7579051819/7579052091；Source94双actual 07:46:32/07:49:36两clean三规则同，私超时晚3:35如实记；新增H/log与issue原件见scope。断连按根8/17继续。
+
+### R309 — 同一固定序列高指标和原纯三次泛函
+首分点主部及余项、BK完成相位、两旧模、primitive kernel、W=2/N residue全付。r≤2+e，h层读e截至2h−1；尚无无限p上界。root/独审全核17253B稿，注册补模数与series定义。
+R308已推9ab7a567全文同，08:03:09 actual 92db0da0两规则同；#85二级限流退避重试中。G1/G2 OPEN继续。

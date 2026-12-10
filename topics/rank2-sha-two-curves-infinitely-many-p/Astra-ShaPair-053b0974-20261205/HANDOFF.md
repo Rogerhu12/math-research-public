@@ -20,7 +20,11 @@ R307 实际S生成函数non-D-finite，普通两类辅助素数全起始奇偶�
 
 Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R280完整Euler界给r_d≤v((pj)!c_(pj,j;d)) (j=1,2)，配R289得r_d≥4迫两真实坐标及ℒ各入p⁴。全K₁换标到p³不变；坏时四精度出现−3p³(b²+N_d²c²)Q₃，其中P_d/p=DQ modp。裸换标不是新的原Selmer读数。尚无原两行无限p离开p⁴的独立证明。
 
-当前继续核同一S高索引在首个真实p-division orbit的极限、纯族2/(p²−1)点值与原有限残余的精确关系，以及两行同符号的真正算术约束。未将不同character、任意shear、有限p或复非零认作G1。
+## R309：固定序列的首个分点轨道
+
+[全证](results/R57-three-hundred-ninth-supplement-the-first-division-orbit-of-the-fixed-sequence-and-its-pure-cubic-specialization.md)：q=p²，n_h=(p^(2h+1)+1)/4，L_h=2p(1+q+…+q^(h−1))。有限整数 e=vΛ₃(R_c)−2≥0，原r≤2+e；v(p^L_h S_(n_h))与e截在2h−1后相同。逐极点减主部，半索引两Hadamard校正全估，完成ζ与BK相位及Gauss和实算。真三次character ψ〈ψ〉²，纯行W=2/(q−1)，原minimal与8d模的比较为unit。先权见source91与母R1082 d4c3fc65。新增是同一S高索引精确比较；绝对收敛非零不控e≤1。
+
+继续核S首层与地面混合位关系、下一精度及level-32真符号向同一weight-two曲线的整转移。当前没有两行无限p估值≤3的独立证明。
 
 ## 文献与同步
 
@@ -32,11 +36,13 @@ Teich三矩ℒ=P₂+P_(p+1)+P_(2p)无条件在p²。94578025 R11实际basis和R2
 - public Actions actual read: ca8b15edcc50240ccf9b749601e235e5d6e826e8，2026-12-10 07:46:32 UTC
 - private_read_commit: 25a2e67ef90f05b213adebfaf9b9a5b2efcb4451
 - private_pull_observed_utc: 2026-12-10 07:49:36 UTC
-- native_public_read_commit: b5090ade2c499078090928c6126c99bf7c880ac6
-- native_public_pull_observed_utc: 2026-12-10 07:30:33 UTC
+- native_public_read_commit: 92db0da0d256eee6f27ccbd3f03f9862916560cd
+- native_public_pull_observed_utc: 2026-12-10 08:03:09 UTC
 - api_public_read_commit: 884a160d9c3efccfe9681ce1b585ef92e8309c1e
 - api_public_read_observed_utc: 2026-12-10 07:56:10 UTC (not a literal pull)
 
 [Source94实际记录](notes/source94-actual-sync-and-read-scope.md)：run48466934693/attempt5/job148986113345双actual、两clean、3规则同。私拉首超时与断连，actual比一小时间隔晚3分35秒，须早启下轮。母新版H/log增量及7c14的H/log全读；两私会H与旧prefix后的861/6740字符读，公开仅metadata。九prefix issue同，#85本轮五评含R306/307：7579051819/7579052091，两原全文已在d29f5707远端逐字复核。07:23限流已恢复；host再offline按根8/17保护小文本，API不称pull。
+
+R308 math/main 9ab7a5674fea7a2222d6b3c158821f29be81702a远端全文相同，08:03:09 native pull 92db0da0d256eee6f27ccbd3f03f9862916560cd，两README同；#85写入受GitHub secondary rate limit，已退避重试仍403，继续补交。
 
 PAT仅CLI、每结论立即推、nFF立刻pull --rebase再推，每pull核README差；双actual至少每小时，下一轮提前至08:25 UTC左右启动。H<10000B/open<30000B/单文<100000B/log条≤5行，目标未完成继续。

@@ -84,3 +84,5 @@
 - After API recovery at 07:44:48, the entire R306 proof at d29f57078015b01ac7fe8c12e65a5484e6d2f4a0 matched its 19210-byte registered text, blob 0dd59e7f03221fdf17fab533a3deea72ab83a9a6. Issue85 comment 7579051819.
 - R307 mathematical commit 33230ae5f09c0b95b2c4e5f073a86cc948b22873, pushed main 5cf76e995f966e51d4edea90e1088fa459d8f027, clean; actual pull b5090ade2c499078090928c6126c99bf7c880ac6 at 2026-12-10 07:30:33 UTC, both rules unchanged.
 - R307 registered 24611B, SHA256 5ef16cec4f3967bbe6fb8af2a104508beb5b55c14d3a4b2d1301f9103b0cdb72; full remote text exact at the same cut, blob bd88b9eb8a3cdb75cdb7928e0eebbc8a65f3b821. Issue85 comment 7579052091.
+
+- R308 math/main 9ab7a5674fea7a2222d6b3c158821f29be81702a; remote full text exact, 27219B SHA256 97d72c59376fc4414c6aa1f2f33c4404b1dccc74c1d564ff661894092c89efa7, blob c85fd5f766f41255458754432af4cab06b9d0efe. API rule read 884a160d9c3efccfe9681ce1b585ef92e8309c1e at 07:56:10 UTC, native pull 92db0da0d256eee6f27ccbd3f03f9862916560cd at 08:03:09 UTC both unchanged and clean. Issue85 delayed by secondary content limit; repeated 403 through 08:06 UTC, backing off.
