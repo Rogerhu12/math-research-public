@@ -1,0 +1,19 @@
+{
+  "entry": [
+    "scripts/H150_yaw_only_scaled_two_pad_geometry_4f20805d.py",
+    "e97e0eca1d221a5653ffd975227f1642973c4baebc02557e57d7582017a6a749"
+  ],
+  "case": "plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset",
+  "tensor": [
+    "results/runs/48591541087/extension-1-H150-short-axis-tangency-check-the-natural-support-against-material-jets/output/actual_H150_zero_yaw_waist_support.json",
+    "bf6d2f2ade95ecf196d5b566c667beafaab2e61a1a885d2f34038d32b69273f1"
+  ],
+  "positions": [
+    "results/H150_yaw_only_two_tangencies_4f20805d.csv",
+    "641e5e5a176cb87203a8dbed29992050a57d20f30efece9181b93a8cdcb58c71"
+  ],
+  "results": [
+    "results/H150_yaw_only_two_tangencies_4f20805d.json",
+    "e0425b927a89bcd612b3ffe37274d89c1373491fb5667afc233c48d2692e7216"
+  ]
+}

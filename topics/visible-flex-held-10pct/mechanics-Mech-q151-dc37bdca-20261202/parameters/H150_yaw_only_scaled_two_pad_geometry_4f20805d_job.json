@@ -1,0 +1,12 @@
+{
+  "name": "plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset",
+  "script": "H150_yaw_only_scaled_two_pad_geometry_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H150_yaw_only_scaled_two_pad_geometry_4f20805d.json",
+    "--plan-sha256",
+    "adc8bce8c6a045a6bee1146eaa662bd672a096b0596ada7e2aa69a02f960910e",
+    "--out",
+    "{out}"
+  ]
+}

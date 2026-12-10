@@ -1,51 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 711,
+  "batch": 713,
   "jobs": [
     {
-      "name": "H080-return310-step15-matched-original-columns-and-g5t4096",
-      "script": "H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d.py",
+      "name": "plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset",
+      "script": "H150_yaw_only_scaled_two_pad_geometry_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d_g5t4096.json",
+        "{task}/parameters/H150_yaw_only_scaled_two_pad_geometry_4f20805d.json",
         "--plan-sha256",
-        "32b04af503f4b2922a80595b1c46a466b0c0765bb0e1b79f0e8bbf12e83bde60",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H080-return310-step15-matched-original-columns-and-g3t2048",
-      "script": "H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d_g3t2048.json",
-        "--plan-sha256",
-        "122b54ff21c3b986e2b6fe8e5141c5f85c7939fec641f07aadb981f63fa6dbd6",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "H080-return310-step15-matched-original-columns-and-g5t2048",
-      "script": "H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d_g5t2048.json",
-        "--plan-sha256",
-        "65e686144983249ee32301774ab96d6fa58bbb9e426f53564e41b36b28156e47",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
+        "adc8bce8c6a045a6bee1146eaa662bd672a096b0596ada7e2aa69a02f960910e",
         "--out",
         "{out}"
       ]
