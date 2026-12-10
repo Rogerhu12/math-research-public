@@ -74,6 +74,8 @@ R283在固定old ray对真faithful点付全局p^(r−k)整除，r=1+Σm、k≤ma
 
 R284已付原固定weight-one截面simple zero与所有大inert p的v(V₂)=2/(p+1)，实际λ和marked displacement各一阶。原u=1系数是同一uniformizer的trace y₀，仍可高整除；不可把u₂的精确值当原whole上界，也不可从Y生成tame整数环或position product价2推出trace最小。继续指定规范微分下的真实trace。
 
+R285同一真P_d的两Gaussian完成分别付p^u整除，u=1+Σ非最大m；同F两位理想J(wbarw)^−u及真实点高度给2s≤2u≤(1/2+o)φ(p−1)，共同ordinary序列有limsup(loglogp/p)max2u≤e^(−γ)/2。原finite quotient不受控，最大paired长度未限，仍无s=0的无穷p；不得扩到其余φ(p−1)−2系数位。R166更强小角log供给直接沿旧证，全野层单uniformizer收益被dimension/真实分母成本抵消，未取得固定地面upper。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。

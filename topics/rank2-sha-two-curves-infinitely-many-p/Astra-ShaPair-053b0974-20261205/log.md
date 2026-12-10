@@ -108,3 +108,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R284原inert第二tame系数的全大p精确估值、真norm坐标与fixed cubic derivative完整登记。
   root/global全文及Gross5.1/5.3原页已核；原u₁仍为独立trace，不从uniformizer或u₂非零推完成。
   R283 b11f457c/#85-7571900661；Source86双actual01:37:01/8bc8abbc、01:38:55/336ff245，三规则同，全日志已读；native新clone01:41:46后普通重拉至01:47:00/4d82f159，nFF自动重拉；host key变后确认main无R284，完整API续交，继续原两目标。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R285同一真old trace两Gaussian完成、支持导子理想与Baker–Silverman/Minkowski原whole corank次线性上界完整登记。
+  root/global单w及双w完整核，root亲读三primary定理；同一graph重跑两embedding，未复制到其他系数位。R166已有更强小素数供给直接引用。
+  R284 a0db7fe3/#85-7572119654、#84-7572119931已发布协调；Source86实际读点/准确范围已归档，原G1/G2仍OPEN，继续指定trace和独立whole输入。
