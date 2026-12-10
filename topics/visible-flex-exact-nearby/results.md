@@ -255,3 +255,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 真负带法向投影的单叶性与双折缝间距](results/R634-one-gauss-sheet-between-the-two-actual-folds.md)，原闭角、开握小运动和末段双锁三类环带，法向像均是同轴两经度图之间的整带，两折缝球距>.0128。
 
 - **已证明** [R634 真负带每条纬圈的法向经度图](results/R634-every-material-parallel-is-a-longitude-graph-of-the-normal.md)，原闭角体全域 .037<φθ<11.75，轴向高度严格递增；两种延续的同号结论亦成。
+
+- **已证明** [R634 两真开领与原极片同在的径向单叶闭嵌入](results/R634-two-embedded-convex-crowns-with-the-actual-collars-and-the-original-curvature-form.md)，原闭角体已补成闭嵌入球面，两极附近保原旋转度量，全表面保原高斯曲率面积形式。

@@ -181,3 +181,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [真负带法向投影的单叶性与双折缝间距](results/R634-one-gauss-sheet-between-the-two-actual-folds.md)两条正分支须在各自真实折口共用位置和标架。
 
 [真负带每条纬圈的法向经度图](results/R634-every-material-parallel-is-a-longitude-graph-of-the-normal.md)正盘仍需全角对应和无挠条件。
+
+[两真开领与原极片同在的径向单叶闭嵌入](results/R634-two-embedded-convex-crowns-with-the-actual-collars-and-the-original-curvature-form.md)两肩的第一基本形式仍须校正，还缺同度量开握族与全时几何界。
