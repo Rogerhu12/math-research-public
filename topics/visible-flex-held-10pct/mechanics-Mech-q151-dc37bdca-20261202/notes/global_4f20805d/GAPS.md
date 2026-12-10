@@ -32,6 +32,8 @@
 
 ## 0.2 mm 软指自由端 295°：极短试步中的抵消
 
+[K12原输入恢复](../../results/runs/48566732984/extension-1-read-H020-K12-original-natural-metric-from-the-preserved-F15-geometry/output/actual_H020_K12_reference_from_preserved_material_inputs.json)：复用相同F15几何和基函数，按0.2 mm重新组装自然刚度。6×627的上极控制行、627阶自然刚度和627×621的允许方向都与原登记一致。原同步夹持的7行中，上极6行也给出同一个控制矩阵。此步未使用0.4 mm的刚度、未重算任何已接受场；高阶基底还要分别恢复。
+
 第14步受理场之后，沿原方向作两次试探。下表以同一受理场为零，单位 J。净功差取逐块补偿和，不能从下表的舍入分项相加还原。
 
 | 步长因子 | 膜 | 弯曲 | 接触罚能 | 指簧 | 总势差 |

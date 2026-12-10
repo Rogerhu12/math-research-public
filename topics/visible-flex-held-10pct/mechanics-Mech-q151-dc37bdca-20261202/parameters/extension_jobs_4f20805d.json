@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 680,
+  "batch": 681,
   "jobs": [
     {
-      "name": "read-H080-sync657-uniform-search-at-recorded-and-live-dot-products",
-      "script": "read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.py",
+      "name": "read-H020-exact-intermediate-natural-matrices-from-the-K36-archive",
+      "script": "read_H020_original_intermediate_reference_matrices_from_the_saved_K36_coordinates_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_sync657_distinct_model_and_live_trial_derivatives_in_the_uniform_run_4f20805d.json",
+        "{task}/parameters/read_H020_original_intermediate_reference_matrices_from_the_saved_K36_coordinates_4f20805d.json",
         "--plan-sha256",
-        "e798d261ab122cab0021061294884109f5eb11f0e4475c3bb8880be2a1219354",
+        "1802cd3835bebfa85cf674761b722f9a4499cb0a5dbd8ce657ed41fd48ffe233",
         "--grid-dir",
         "{grid}",
         "--out",

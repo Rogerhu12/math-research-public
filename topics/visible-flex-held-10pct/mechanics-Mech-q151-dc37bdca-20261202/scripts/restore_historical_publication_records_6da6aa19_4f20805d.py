@@ -28,6 +28,7 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            "read-H020-exact-intermediate-natural-matrices-from-the-K36-archive",
             "read-H080-sync657-uniform-search-at-recorded-and-live-dot-products",
             "read-H020-K12-original-natural-metric-from-the-preserved-F15-geometry",
             "read-H080-sync657-solver-exception-from-the-uniform-trial-reader",
