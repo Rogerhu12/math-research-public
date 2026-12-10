@@ -1,0 +1,22 @@
+{
+  "repair_state": "restored-actual-four-step/actual-final-damped-repair-state.npz",
+  "repair_state_sha256": "7dc6030d6db90f3adde67631617bd7023a7c72b51c117b429041ea3de952372f",
+  "retained_good_baseline": "7dc6030d6db90f3adde67631617bd7023a7c72b51c117b429041ea3de952372f",
+  "radial_gauss_order": 4,
+  "held_count": 841,
+  "independent_count": 1601,
+  "new_steps": 12,
+  "qr_tolerance": 1e-12,
+  "halvings": 10,
+  "maximum_regularized_proposals": 4,
+  "initial_damping": 0.00003703703703703704,
+  "maximum_profile_step": 0.03,
+  "maximum_beta_step": 0.008,
+  "held_peak_floor": 0.0001,
+  "all_mode_tolerance": 1e-9,
+  "connection_tolerance": 1e-8,
+  "maximum_sample_cartesian_gram": 0.000001,
+  "maximum_physical_gauss_defect": 0.003,
+  "scope": "Restore precisely the sampled-gate-passing 7dc603 field. Continue the last adaptive damping with twelve new steps, factor the full Jacobian through three genuine radial jets, compare the complete action to the unchanged complex-step equation, keep all 97 modes and both nonlinear banks. Only the additional independent audit is enlarged. No old solve is repeated.",
+  "previous_external_baseline": "0a95a0a7600f022ace6dba1887404544cc31a1c525ee5c92c75858b8f888099d"
+}
