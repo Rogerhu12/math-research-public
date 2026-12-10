@@ -1,4 +1,4 @@
-name: Enclose three-sixteenths marked displacement and rolling radii by direct axial projection
+name: Enclose every ordered supporting chord of the northern inner rolling centers
 on:
   push:
     branches: [osc-s4-signed-physical-lengths-20261209]
@@ -8,6 +8,10 @@ permissions:
   actions: read
 jobs:
   continue_physical_movie:
+    strategy:
+      fail-fast: false
+      matrix:
+        block: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -51,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('af3f326d6befd4ebd37d76f18aa1e0cb93a16992',2191)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('5382d9a1f9454ec1600d056ffb750d9ad74a86e1',11475)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -62,7 +66,7 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
-      - name: Evaluate the distinct direct-axis certificate at both actual endpoint roots
+      - name: Enclose true inner-center support throughout this full time block
         shell: bash
         env:
           OPENBLAS_NUM_THREADS: '1'
@@ -72,11 +76,11 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/osc-frenet"
           mkdir -p runtime
-          python quarter_screw_three16_axis.py | tee runtime/registered-scalars.log
+          python quarter_screw_rolling_support.py '${{ matrix.block }}' | tee runtime/registered-scalars.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-direct-three16-${{ github.run_id }}
+          name: osc-s4-rolling-support-${{ matrix.block }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
