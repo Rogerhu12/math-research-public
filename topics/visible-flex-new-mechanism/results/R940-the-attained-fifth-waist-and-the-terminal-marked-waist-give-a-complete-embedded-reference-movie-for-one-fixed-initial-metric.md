@@ -105,7 +105,7 @@ where $B=(\xi_{0,yy},z_{0,yy},h_{yy})$. Thus only two physical derivatives enter
 
 ### Integrating the changed angular tangent and the complete height
 
-The seven-parameter cap with the new marked waist took three steps of sizes $1/4,1/10,1/2$. On the independent terminal grid the angular Gram residual was $6.67\times10^{-16}$, the full relative Gram error was $3.07786570222$ and the focal ratio was $2.72766769358$. The ordinary-foot ratio reached $2.31974368770$ and the opposite-center ratio fell to $0.64443518106$. The full endpoint is outside the geometric and metric windows. Its retained coefficients are an input for the two-component connection and the softened positive terminal radius.
+The seven-parameter cap with the new marked waist took three steps of sizes $1/4,1/10,1/2$. On the independent terminal grid the starting full Gram error, focal ratio, ordinary-foot ratio and opposite-center ratio were $(3.07786570222,2.72766769358,2.31974368770,0.64443518106)$. The third accepted world has angular Gram residual $8.89\times10^{-16}$, full relative Gram error $2.95594619762$, focal ratio $1.80274941034$, ordinary-foot ratio $1.66265969893$ and opposite-center ratio $0.80774517096$. Its signed reflection clearance is $-0.00374782016$. The full endpoint is outside the geometric and metric windows. Its retained coefficients are an input for the two-component connection and the softened positive terminal radius.
 
 ### A two-component test for the whole metric of a closed angular primitive
 
