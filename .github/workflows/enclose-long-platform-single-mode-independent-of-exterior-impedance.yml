@@ -1,8 +1,8 @@
-name: Enclose every true contact and the thermal cap on its exact constant-curvature orbit
+name: Enclose the true second intrinsic curvature load along the new chiral orbit
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-directed-rolling-exposure-and-thermal-geometry-for-the-new-constant-curvature-orbit.json
+      - topics/visible-flex-new-mechanism/computations/20261210-prescribe-the-second-intrinsic-curvature-jet-on-the-true-constant-curvature-port.json
 permissions:
   contents: read
   actions: read
@@ -26,6 +26,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_exchange_actual_chiral_focal_contacts_including_all_cartesian_knots_and_the_true_waist_arcs.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_chiral_world_with_a_free_rotational_metric_and_true_generalized_curvature.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_chiral_cap_with_the_exact_rotational_curvature_and_angular_waist_flux.py
+            /topics/visible-flex-new-mechanism/scripts/r940_prescribe_the_second_intrinsic_curvature_jet_by_a_true_angular_support_change_on_the_corrected_chiral_orbit.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_real_rolling_contact_and_the_complete_thermal_cap_on_the_constant_geodesic_curvature_port.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_the_fixed_eighth_order_thermal_support_of_the_actual_chiral_rolling_centers_on_its_entire_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_contact_normal_against_the_entire_actual_chiral_rolling_curve.py
@@ -35,7 +36,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_fill_the_actual_chiral_gauss_domain_from_its_moving_spherical_contact_point_and_an_ordered_material_chart.py
             /topics/visible-flex-new-mechanism/scripts/r940_join_one_continuous_spatial_curve_to_the_entire_positive_support_cap_and_price_its_material_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_chiral_parabolic_radial_metric_with_a_positive_rotational_disk_and_certify_its_reference_tube.py
-            /topics/visible-flex-new-mechanism/computations/20261210-directed-rolling-exposure-and-thermal-geometry-for-the-new-constant-curvature-orbit.json
+            /topics/visible-flex-new-mechanism/computations/20261210-prescribe-the-second-intrinsic-curvature-jet-on-the-true-constant-curvature-port.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -53,9 +54,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_every_real_rolling_contact_and_the_complete_thermal_cap_on_the_constant_geodesic_curvature_port.py topics/visible-flex-new-mechanism/computations/20261210-directed-rolling-exposure-and-thermal-geometry-for-the-new-constant-curvature-orbit.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_prescribe_the_second_intrinsic_curvature_jet_by_a_true_angular_support_change_on_the_corrected_chiral_orbit.py topics/visible-flex-new-mechanism/computations/20261210-prescribe-the-second-intrinsic-curvature-jet-on-the-true-constant-curvature-port.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: directed-exposure-and-positive-cap-on-the-constant-orbit-port
+          name: second-intrinsic-curvature-jet-of-the-real-constant-orbit-port
           path: report/
