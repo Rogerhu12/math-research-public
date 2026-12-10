@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_NAME: Astra larger research
       GIT_COMMITTER_EMAIL: research@users.noreply.github.com
       LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
-      LARGER_EDIT_BLOB: aa63b6e7d3dade034323a515a4664c631c9cc882
+      LARGER_EDIT_BLOB: 8277ed0646f37f8c1cde1181193904a686199764
     steps:
       - name: Pull rules and publish the complete small text batch
         shell: bash
@@ -36,7 +36,7 @@ jobs:
           export LARGER_PULL_HEAD="$(git rev-parse origin/main)"
           export LARGER_PULL_UTC="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
           printf 'ACTUAL_PULL_RETURN 0\nREAD_HEAD %s\nREAD_UTC %s\n' "$LARGER_PULL_HEAD" "$LARGER_PULL_UTC"
-          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1675-four-steered-normal-sections-exclude-the-short-straight-entrance.md; then
+          if git rev-parse --verify --quiet origin/main:topics/visible-flex-larger-amplitude/results/R1676-single-circle-rigidity-from-finite-angular-height.md; then
             git diff d9d25799fa46bdc4802a5dc71c4d99108a16818a origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
             echo PRESENT_AT "$LARGER_PULL_HEAD"
             exit 0
