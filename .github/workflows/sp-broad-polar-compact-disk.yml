@@ -1,4 +1,4 @@
-name: Solve the true regular polar completion of the locked analytic two-mode core
+name: Select actual regular polar caps with two finite elliptic steering layers and exact core normalization
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -47,17 +47,24 @@ jobs:
           cd "$RUNNER_TEMP/sp-snapshot"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid in ['0a70e12a293c8ae62aef4a8cd343c671a1e160f9','80dd0aa803984a7b3d0f669afd6a7345d750e1c9']:
+          for oid in ['0a70e12a293c8ae62aef4a8cd343c671a1e160f9','80dd0aa803984a7b3d0f669afd6a7345d750e1c9','9ee24369273eef24ca23a51ef6b18a2e5b0ed49c']:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert 0<meta['size']<100000
               b=base64.b64decode(meta['content'])
               assert len(b)==meta['size'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==oid
               if oid=='0a70e12a293c8ae62aef4a8cd343c671a1e160f9':pathlib.Path('actual_r1511_outer.py').write_bytes(b)
-              else:pathlib.Path('regular_left_core.py').write_text(json.loads(b)['files']['regular_left_core.py'])
+              else:
+                  for name,src in json.loads(b)['files'].items():
+                      assert pathlib.Path(name).name==name and name.endswith('.py');pathlib.Path(name).write_text(src)
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -m py_compile regular_left_core.py actual_r1511_outer.py
-      - name: Solve twelve smooth left caps and independently propagate the physical matched modes
+          python -m py_compile elliptic_left_core.py regular_left_core.py actual_r1511_outer.py
+          cd "$GITHUB_WORKSPACE"
+          for topic in visible-flex-larger-amplitude visible-flexible-closed-surface visible-flex-held-10pct; do
+            dir=$(git rev-parse "HEAD:topics/$topic/results") || continue
+            gh api "repos/$GITHUB_REPOSITORY/git/trees/$dir" --jq '.tree[]|select(.path|test("projective.*(line|transfer)|simultaneous.*(mode|frequenc)|regular.*(polar|pole).*cap|finite.*(mode|spectr).*(control|steer)|locked.*(two|mode)|compact.*linear.*transfer";"i"))|["RELATED_TITLE",.path,.sha,.size]|@tsv'
+          done
+      - name: Search the two real projective lengths and independently evaluate the physical poles
         env:
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
@@ -65,11 +72,11 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/sp-snapshot"
-          python regular_left_core.py
+          python elliptic_left_core.py
       - name: Preserve complete scalar returns and full matched left fields
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: sp-regular-left-polar-completion-and-matched-two-modes
-          path: ${{ runner.temp }}/sp-snapshot/left_native
+          name: sp-elliptic-left-real-pole-and-normalized-locked-core
+          path: ${{ runner.temp }}/sp-snapshot/elliptic_left_native
           if-no-files-found: error
