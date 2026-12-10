@@ -1,47 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "35df92e87384cd2d17dd1d0d3a41c849c5e2431c",
+  "reviewed_commit": "1ecb37be67c35073376e2717a1b093ef8319a746",
   "supplements": [
     {
       "number": 1574,
-      "source": "notes/2026-12-10-the-two-oriented-toric-old-lines-and-the-complete-mellin-transform-of-the-fixed-coefficient-144-vector.md",
-      "source_blob": "453fabddcca37314bf9166c37b70b78484a6aeb6",
+      "source": "notes/2026-12-10-the-exact-primitive-fourier-energy-and-the-old-state-frequencies-of-the-physical-coefficient-144-periods.md",
+      "source_blob": "195ad94844b37457cc526abfa480a6efebb464ac",
       "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
-      "title": "The two fully marked toric old lines and their complete Mellin transforms",
-      "summary": "固定π144的两个有向旧向量具有完整ξ10与逆角色，7/13两实际Hecke值排除norm二次歧义，3处uniformizer亦已补齐。全signed分布除以偶层log后等真实F与reference unit；所有有限wild角色给原225/22500两因子的global toric period，未用rank-zero144替代。"
-    },
-    {
-      "number": 1574,
-      "source": "notes/2026-12-10-the-away-prime-hecke-equations-for-the-full-boundary-cauchy-kernel-and-its-fixed-cm-pole-divisors.md",
-      "source_blob": "4f46010aa1d4a7eab92ae0f0a21f00a0f07c8dfa",
-      "result": "results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md",
-      "title": "The full Cauchy differential and its marked away-prime Hecke equations",
-      "summary": "原全边界Cauchy微分的每个annulus residue等真实cylinder质量；away-Hecke方程保留每old state的mass修正。原F′精确读固定CM端点(∞,0)积分；各split辅助素给互异CM divisor的固定有理函数tuple，但其period仍服从同一Hecke标量。"
-    },
-    {
-      "number": 1572,
-      "source": "notes/2026-12-10-the-split-ordinary-boundary-of-the-fixed-coefficient-144-vector-and-the-global-robert-class.md",
-      "source_blob": "94129df18bebbcab7d10f7d1312b21b9c922e6d3",
-      "result": "results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md",
-      "title": "The split ordinary boundary and the same global Robert class",
-      "summary": "同一固定144有向旧向量给真ordinary有界边界；primitive row标记、双Euler、Gauss尺度及Artin逆向保留，整个Θ等unit倍原Hsieh ++系列。AH global localization注入与两真实regulator给augmentation DVR中z_Rob=UΘκ的全局类等式；首导和κ底层非零仍待证。"
-    },
-    {
-      "number": 1573,
-      "source": "notes/2026-12-10-a-fixed-prime-support-and-an-all-size-quadratic-bound-for-the-numerator-ideals-of-the-original-hankel-matrices.md",
-      "source_blob": "b1835a75d7541f5f8e1c10accdf57e347547f9e9",
-      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
-      "title": "All-size native lower bounds and one fixed prime support for the actual tail ideals",
-      "summary": "同一tail Hankel分子理想J_m(L)的native下界扩至所有m：whole Sha无限时v≥(1+v_pL)m²−O_p(m logm)，有限时为零。真一角seed与反对角分母证明所有m共用有限素支撑P(L)；外素与全部系数places保留。"
-    },
-    {
-      "number": 1573,
-      "source": "notes/2026-12-10-a-quadratic-upper-bound-for-the-actual-hankel-numerator-ideals-from-a-cyclotomic-pole-of-the-native-measure.md",
-      "source_blob": "901d7485770c5b36fa799f511ec3989c5711670a",
-      "result": "results/R1573-common-divisors-of-the-actual-rank-zero-reference-derivatives.md",
-      "title": "A quadratic upper bound from an actual cyclotomic pole of the native measure",
-      "summary": "原有界measure/log²在真有限阶非零值处的pole，经固定degree清极、Möbius Cauchy核与全秩Vandermonde，给同一原J_m(L)的logNorm=O_L(m²)。局部二次系数≤D_p²(1+v_pL−v_p(ζ−1)+1/(p−1))；D_p≤2p^k且普通inner-ball和实际分母均支付，尚无O(logL)统一上界。"
+      "title": "Exact primitive Fourier energy and uniform old-state frequencies on the physical shells",
+      "summary": "固定Brandt全空间的Ramanujan球估计给每个norm1旧态频率=均匀质量+O(hp^-h)，实际非零cylinder质量在各层精确有valuation−h。原toric Fourier全tame能量精确减去p^-2前层能量，故每大惯p、每h有某compatible tame分量的所有primitive wild共轭值非零；native tame=1份额仍未分离。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1575,
+      "source": "notes/2026-12-10-averaging-the-stride-of-the-original-hankel-numerator-ideal-over-ordinary-primes.md",
+      "source_blob": "daf6a462ab1b0ce99bbb33bbb960710a74f351b0",
+      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
+      "title": "The asymptotic capacity of the original Hankel numerator ideals",
+      "summary": "同一个原J_m(L)定义有限二次系数C(L)。若几乎全部ordinary研究素坏，则固定90|k的区间平均≥[τ(k)−τ(k/3^v3k)/2]logX/[F:Q]，取整成本O(1)；保3|d的Fan–Pollack真实构造还迫limsup log(1+C(L))loglogL/logL≥0.6736log2。严格较小的统一上界即足∞，当前逐L上界尚未达到。"
+    }
+  ]
 }
