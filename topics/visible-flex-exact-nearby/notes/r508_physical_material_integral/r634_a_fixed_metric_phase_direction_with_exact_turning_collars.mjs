@@ -1,0 +1,30 @@
+import {I,U,Z,add,sub,mul,div,sq,sqrt,exp,toFloat} from '../2026-12-06-e68bc6c3-R487-directed-time-algebra.mjs';
+const S=(...xs)=>xs.map(I).reduce(add,Z),M=(...xs)=>xs.map(I).reduce(mul,U);
+const D=(x,y)=>div(I(x),I(y)),subt=(x,y)=>sub(I(x),I(y));
+const s=I('.0446682937'),n=I('.3895506601'),h=I('1e-5'),beta=I('1e-6'),w=I('.994');
+const den=M('1.975133','1.000230',sqrt(S(1,D(M(2,beta),'.630'))));
+const q=D(M('5.224934','1.000230'),sqrt(subt(1,D(M(2,beta),'.630'))));
+const force=S('3.121527e-8',D(M(2,beta,subt(n,s)),sq(w)));
+const bad=S(D(M(sq(den),subt(sq(n),sq(s))),2),M(force,S(D('.391',sq(I('.385'))),D('2.65',M('.385',subt('.630',M(2,beta)))))));
+const b=D(subt('.3895506598','.0446682939'),M(4,q,S('4.426',M(2,beta)),exp(bad)));
+const ell=exp(M('.4',h)),kt=I('3.75'),ktt=D(40,sqrt(I(3)));
+const ss=S(1,M(2,ell,kt),M('.5',sq(ell),S(ktt,M('.4',h,kt))));
+const st=S(1,M(kt,ell)),ttPlus=M('.5',sq(ell),'.4',h,kt);
+const overall=S(M(ss,'.000044497'));if(overall[1]>=I('.000893')[0]||b[0]<=I('.0027828')[1])throw Error('witness');
+const tight=I('.001'),bw=S(M(2,tight),M(2,tight,S('1.530','.708')),M(2,sq(tight)),M(2,beta));
+const CF=subt('.385',tight),WF=subt('.630',bw),Wmax=S('4.426',bw),cm=D(S('1.142',tight),CF);
+const derw=M(2,S(1,'1.531','.709')),T=I('1.561'),du=subt(n,s),imK=D(du,sq(w));
+const dtop=D(M('1.975133','1.000230',sqrt(S(1,D(bw,'.630')))),subt(1,D(tight,'.385')));
+const qtop=D(M('5.224934','1.000230',S(1,D(tight,'.385'))),sqrt(subt(1,D(bw,'.630'))));
+const um=I('.484'),A=sq(D(S(sqrt(I('.300998')),D(M(tight,sqrt(um)),'.385')),subt(1,D(tight,'.385'))));
+const B=D(M(sq(dtop),subt(sq(n),sq(s))),2);
+const ferr=S('3.121527e-8',M(T,S(M(tight,S('12.252','8.217',M(2,'1.476'))),M(2,sq(tight)))),M(bw,imK));
+const fee=M(ferr,S(D('.391',sq(CF)),D('2.652',M(CF,WF))));
+const margin=D(subt('.3895506598','.0446682939'),4),J=exp(S(A[1]>=B[1]?A:B,fee));
+const minSlope=D(margin,M(qtop,Wmax,exp(S(B,fee))));
+const active=S(M(T,D(M('1.612',S(1,cm)),sqrt(WF))),
+ M(sqrt(M(T,du)),S(D(1,CF),D(derw,M(2,WF)))));
+const ratio=D(M(J,Wmax,active),margin);
+if(minSlope[0]<=I('.00159')[1]||ratio[1]>=I(2210)[0])throw Error('uniform physical sheet '+toFloat(minSlope)+' '+toFloat(ratio));
+console.log(JSON.stringify({tubeOneFoot:toFloat(minSlope)[0],tubeMatching:toFloat(ratio)[1],oneFoot:toFloat(b)[0],maxClockLoss:toFloat(bad)[1],radialMultiplier:toFloat(ss)[1],
+ radial:toFloat(overall)[1],mixed:toFloat(M(st,'.000027653'))[1],angular:toFloat(S('.000055406',M(ttPlus,'.000044497')))[1]}));

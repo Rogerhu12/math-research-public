@@ -10,6 +10,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[同锁两真转折均精确](notes/2026-12-10-e68bc6c3-R634-both-zero-gauss-collars-at-the-original-metric-and-phase.md)仅在两条开领使Gauss恒零；全局同度量试场保原两帽和相位，余体仍须解。
+
 [完整两脚波形的同源估计](results/R634-using-the-amplitude-deficit-on-each-true-material-leaf.md)再减176，[分频](results/R634-pricing-the-variable-jost-error-by-its-input.md)再消208，[逐格](results/R634-the-actual-jost-deviation-on-each-signed-cell.md)再消170，[七向](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)再消16，现余**32726**；当时余**32742**；当时余**32912**；当时余**33120=33123+3−6**，三控两gauge相位均在位。
 
 [358真物理点值](results/R634-the-original-phase-on-the-true-continuous-point-matrix.md)已入相位与三控，受限逆<190510，未入全波。[压力低头重价](notes/2026-12-10-e68bc6c3-R634-repricing-the-low-cap-pressure-observations.md)缩小低头半径，但未改变十五向区间，继续处理两翼非零转折读数和全波。

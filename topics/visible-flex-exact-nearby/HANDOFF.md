@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：a259104e7314e7685ecb81501d106f3afdd4a6e9。
+最近读规：baaa91a4d0d0c32a1e3b0fc88438ce7ea407ddb1。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -76,3 +76,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R637 变挠率闭缝的单侧真共振](results/R637-variable-torsion-and-one-stationary-side.md)：有符号曲率换号与一拐点非零条件即够，整侧固定、缝C^(m+1)。
 
 - **已证明** [R638 零链接缝真接固定盘](results/R638-a-stationary-disk-and-a-separating-spatial-seam.md)：正矩造非平面图形闭缝，已实现一张度量、整盘固定的精确等距连续族，尚有一条活动边界。
+
+- **已证明** [R634 同原度量两真转折均精确](notes/2026-12-10-e68bc6c3-R634-both-zero-gauss-collars-at-the-original-metric-and-phase.md)：全闭C²试场保两真帽、双规范、原精确无理旋转及raw<1.220e−15；两开领Gauss为零，全体未零。
