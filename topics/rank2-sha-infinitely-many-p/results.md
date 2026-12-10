@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1665（The first mixed vector as a Cassels–Tate dual）**。单导子最长因子的交替配对使最低阶混合向量精确对偶于可指定的新局部行，因而能实现每条直线。[完整证明](results/R1665-the-first-mixed-vector-as-a-cassels-tate-dual.md)。
+
 - **R1664（A uniformizer from the ordinary cyclic primitive）**。原循环原像给整环一致化元、全局非幂及精确辅助幂剩余。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
 
 - **R1663（The original division quotient and the Robert system）**。原除法商投到固定Robert系统的增广为四十一，除指定例外为单位。[完整证明](results/R1663-the-original-division-quotient-and-robert-system.md)。

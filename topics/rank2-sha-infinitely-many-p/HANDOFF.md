@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：876e06d273251a6edb0cea3342a93c99fbbe1b90
+最近读过的提交：7e00452f881024481e4dc526141b8c14f9eda793
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1656补证：Strict decrease from a higher single-conductor elementary divisor
-
-若单导子最大有限长度至少四，则至少p减二再减原阶个混合斜率的真实指数降至少二。[完整证明](results/R1656-one-determinant-for-the-three-prime-classes.md)。
 
 ### R1657补证：Two nonzero logarithmic coefficients on the physical grid
 
@@ -89,3 +85,7 @@
 ### R1664补证：The full primitive-divisor height at ordinary auxiliary primes
 
 未改循环读数的本原分子高度主项全部由定向全裂的普通辅助素数贡献。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
+
+### R1665：The first mixed vector as a Cassels–Tate dual
+
+单导子最长因子的交替配对使最低阶混合向量精确对偶于可指定的新局部行，因而能实现每条直线。[完整证明](results/R1665-the-first-mixed-vector-as-a-cassels-tate-dual.md)。
