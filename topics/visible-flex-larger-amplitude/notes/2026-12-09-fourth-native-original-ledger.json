@@ -291,7 +291,69 @@
     }
   },
   "sp": {
-    "signed_hardware_and_registered_crowns": {"r1533":{"original_kernels":[["6b020b86282dc7c1f6d409fa419ba5f3936e0efa",4507,"local Python fractions.Fraction"],["9cf8edd480afa25c418215bbfc74a73c03dce422",1977,"V8 DataView and BigInt"]],"hardware_inputs":["64c86635ec120b6b0229a75202261b7a3f4c155c",2573],"dual_recipe_reader":["ad88069481cb250ea947cf1a6eaa763e4078707f",2025],"scope":"Four old and five new hardware words exclude any graph shoulder. The proof does not exclude overhangs; scoped aperture and loaded-height statements are analytic."},"post_crown":[["Developable or overhanging native spatial trials",48437165429,148778910559,"fd40237b6e699e73c5e6a8fb000b62f68f86a5ff","a0fefea2ed74191381d4b63efc74925bb0ea173f","2026-12-10T00:09:44.587872504Z","2e794242160986ae93026a458b3d3bb8d1805666"],["Three-vector moment whole spatial field",48440465683,148790458260,"d8106ee89a125006fb8e9d2416c318a0b8601c41","f3b2919971cda1fbc13859a991f98d2405c51f62","2026-12-10T00:31:28.111550844Z","bc3e3bff9abe69e4b36b682bfaa4def6f19084ac"],["Noncircular Gauss area loops",48440974973,148792262157,"d3ed3dbe21a40d93365435f386eff367836adb3d","9e8c88ca815e6bd533179c68067a9494ac477efb","2026-12-10T00:34:57.263004269Z","a579d45c62c30684fb8908defe1529b0b460bcde"],["Released cap and true two-sided cone",48443045361,148799470257,"5f7b95ee93f7184074dc0431720f0b698536f04b","bb33087ad06a66c2f243c85caaad62aa0190565b","2026-12-10T00:49:01.890059734Z","853fb066455496105e658d1a6ddf79b9f6ed2e1b"]]},
+    "signed_hardware_and_registered_crowns": {
+      "r1533": {
+        "original_kernels": [
+          [
+            "6b020b86282dc7c1f6d409fa419ba5f3936e0efa",
+            4507,
+            "local Python fractions.Fraction"
+          ],
+          [
+            "9cf8edd480afa25c418215bbfc74a73c03dce422",
+            1977,
+            "V8 DataView and BigInt"
+          ]
+        ],
+        "hardware_inputs": [
+          "64c86635ec120b6b0229a75202261b7a3f4c155c",
+          2573
+        ],
+        "dual_recipe_reader": [
+          "ad88069481cb250ea947cf1a6eaa763e4078707f",
+          2025
+        ],
+        "scope": "Four old and five new hardware words exclude any graph shoulder. The proof does not exclude overhangs; scoped aperture and loaded-height statements are analytic."
+      },
+      "post_crown": [
+        [
+          "Developable or overhanging native spatial trials",
+          48437165429,
+          148778910559,
+          "fd40237b6e699e73c5e6a8fb000b62f68f86a5ff",
+          "a0fefea2ed74191381d4b63efc74925bb0ea173f",
+          "2026-12-10T00:09:44.587872504Z",
+          "2e794242160986ae93026a458b3d3bb8d1805666"
+        ],
+        [
+          "Three-vector moment whole spatial field",
+          48440465683,
+          148790458260,
+          "d8106ee89a125006fb8e9d2416c318a0b8601c41",
+          "f3b2919971cda1fbc13859a991f98d2405c51f62",
+          "2026-12-10T00:31:28.111550844Z",
+          "bc3e3bff9abe69e4b36b682bfaa4def6f19084ac"
+        ],
+        [
+          "Noncircular Gauss area loops",
+          48440974973,
+          148792262157,
+          "d3ed3dbe21a40d93365435f386eff367836adb3d",
+          "9e8c88ca815e6bd533179c68067a9494ac477efb",
+          "2026-12-10T00:34:57.263004269Z",
+          "a579d45c62c30684fb8908defe1529b0b460bcde"
+        ],
+        [
+          "Released cap and true two-sided cone",
+          48443045361,
+          148799470257,
+          "5f7b95ee93f7184074dc0431720f0b698536f04b",
+          "bb33087ad06a66c2f243c85caaad62aa0190565b",
+          "2026-12-10T00:49:01.890059734Z",
+          "853fb066455496105e658d1a6ddf79b9f6ed2e1b"
+        ]
+      ]
+    },
     "tilted_flat_hardware": {
       "source": [
         "1efd052cd9afc9a302fb5da30a113399acb5b667",
@@ -570,6 +632,50 @@
       "three_readme_blobs_unchanged_both": true,
       "scope": "Terminal recovered using explicit/tmp. Isolated shallow blob-filtered sparse checkout; local publication reached capacity calculation199490097->199520865 then exec transport disconnected. Main lackedR1532 at00:35:33. Original native publisher resumes publication only;no science rerun.",
       "quota_reset_utc": "2026-12-10T00:30:54Z"
+    },
+    "R1532_publication": {
+      "run": 48441299902,
+      "job": 148793400477,
+      "head": "4adf93f0b0eb33ea5725fe0cfab23bdbf503c015",
+      "read": [
+        "2026-12-10T00:37:40Z",
+        "1f45236a1da152b9925e32c3605cf71caa148909"
+      ],
+      "three_diffs_empty": true,
+      "topic_bytes": 199521960,
+      "science_reruns": 0
+    },
+    "R1530_interval_audit": {
+      "source": [
+        "9ca9ebac20795fd63ee0f042a8f5b3589b5b5283",
+        11244
+      ],
+      "trigger": "a38e4ef707ac235cf741f2437667c45d7cedb79a",
+      "run": 48442844330,
+      "job": 148798766393,
+      "read": [
+        "2026-12-10T00:47:35.679206408Z",
+        "b0f54a5b4514e39ea0960f7a477d3f30a407d12d"
+      ],
+      "three_diffs_empty": true,
+      "boxes": 172032,
+      "old_indeterminate": 30,
+      "corrected_curvature_upper": "4.545198385571",
+      "outward_root_tube": "0.00019489548335",
+      "artifact": {
+        "id": 16351229157,
+        "bytes": 680,
+        "sha256": "6747ceca66c7d751fa66e46ed558827dbc47b1ad85b9eaf2e379137a5c46af53"
+      },
+      "scope": "Necessary audit of an actual omitted-box bug; corrected bound covers every original box. Root signs and winding unchanged. No scientific rerun for publication."
+    },
+    "log_rollover": {
+      "original": [
+        "f76a08f8ccf791e8a967d095fbfe6f9dd63defa2",
+        99994
+      ],
+      "archive": "log/2026-12-10-through-r1533.md",
+      "scope": "Verbatim ordinary-commit file move retained as archived copy; no deleted history or altered old entries."
     }
   }
 }

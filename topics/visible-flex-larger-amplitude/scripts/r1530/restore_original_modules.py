@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Restore the literal all-pair certificate and its already registered root source; no science."""
+"""Restore original all-pair and corrected endpoint audit sources; copy only, no science."""
 import hashlib,json,pathlib,sys
 here=pathlib.Path(__file__).resolve().parent;out=pathlib.Path(sys.argv[1]).resolve()
 packages=[
 (here.parent/"r1524"/"root-and-marks-original.json",9551,"3cfc8486532e14e269a2ab4260d34d2a52c8ef6a"),
-(here/"uniform-pair-original.json",10373,"35b3e6b0eb2179dbd70712f803e9826c23b82553")]
+(here/"uniform-pair-original.json",10373,"35b3e6b0eb2179dbd70712f803e9826c23b82553"),
+(here.parent/"r1534"/"radial-completion-original.json",9990,"2f5a872c79a954910140f8e2569702f8cdb1cdab"),
+(here.parent/"r1537"/"three-sixteenths-axis-original.json",2191,"af3f326d6befd4ebd37d76f18aa1e0cb93a16992"),
+(here/"interval-audit-original.json",11244,"9ca9ebac20795fd63ee0f042a8f5b3589b5b5283")]
 files={}
 for path,size,sha in packages:
     raw=path.read_bytes()
