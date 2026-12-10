@@ -33,3 +33,9 @@
 在单个数域以有限个一阶原函数修正原R/k²，原生首导不变。非原生各位全尺寸无分子，付过原比较的原生坏位二次极限恰τ，简单零各尺寸均排。新矩阵依L，主项恰等已知必要成本。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
 
 实际同步：2026-12-10 10:05:44 UTC，Actions run 48521334118 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **989e5e11f03bdfce6104b20e4886589613e0ac99**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1585补证：One fixed polynomial for both types with an exact factorial comparison
+
+两型原测试放进同一个系数格。ordinary单位矩成本逐阶e−v(n!)，inert的伴随多项式导数给同一精度。第二商每处循环，整体阶与N!比较误差O(√N log N)，原P的阶精确保留。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
+
+实际同步：2026-12-10 10:37:36 UTC，Actions run 48526917038 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e074b2970c0a12db7665078a35fdd6bbb1b0449e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
