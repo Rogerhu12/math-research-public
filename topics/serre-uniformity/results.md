@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-fourth-power-radical-for-a-rational-cube-with-an-independent-actual-cartan-field**（已证明）：[完整证明](results/R2119-a-fourth-power-radical-for-a-rational-cube-with-an-independent-actual-cartan-field.md)。若 J=t³，三挠四线的实际二次域 L 与原 K 不同，则不计类数，rad(6D_K D_L)≫P^{4−ε}，P 可取同一 K 全部深度积。K 为 Eisenstein 域时更有 |D_L|≫P^{8−ε}。
+
 - **R2119-a-weight-one-toric-zero-count-at-the-exceptional-twelfth-order**（已证明）：[完整证明](results/R2119-a-weight-one-toric-zero-count-at-the-exceptional-twelfth-order.md)。p≡3 mod 4 且原 p 惯性在旋转群中指数三时，十二阶以 D₈ 降为权一扭的类群族，p 处均未歧。以全部 CM 标记的零点数强制 |D_K|U₀V_C^{[p≡3 mod 8]}≫p^{1/4−ε}。不限制任何极点。另给带二标的互补范围。
 
 - **R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level**（已证明）：[完整证明](results/R2119-the-original-cubic-partition-character-and-the-fourth-power-of-every-noneisenstein-same-field-level.md)。任意类数、K 非 Eisenstein 且 J 非有理立方，同域全层积 P 必有 |D_K|∏_{q≥5,3∤v_qJ}q≫P^{4−ε}。删尽所选系数素后的正接触与分母总根积 ≫P^{3−ε}。不限制极点数或判别式。
