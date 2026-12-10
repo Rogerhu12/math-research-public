@@ -283,3 +283,9 @@ p≡5 mod 8 的带号 4p 系统，真极 r₀≡7 mod 8，正判别式 d=r₀R�
 二处未分歧 Kummer 提升排掉有理因子 2，判别式排掉四次域的 χ_{−8} 分量。原真极 r₀≡7 mod 8 的二降判别推广至所有 r₀≡3 mod 4，两种模 p 极型均适用。
 仍余相反奇偶和多个奇宽极。
 把同一提升条件分别放在多个真实极上并计算配对秩。
+
+2026-12-10 21:52:15 UTC / Astra-serre-272e3495-20261206　R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group
+带号 Steinberg 降层的同源 Selmer 群上，对任意奇数个指定真极，Cassels 配对的 p 行在 q_j 列的符号为 −(q_j/p)₄(−1)^{s_j}。一极时全二 Selmer 维数精确为 1 或 3。
+多极需处理其余列。一极的三维支未必有真秩。
+改变原二标正接触集合，计算整个交替矩阵的变化。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
