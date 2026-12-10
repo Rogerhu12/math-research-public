@@ -343,3 +343,7 @@
 2026-12-10 11:40:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1592补证：Simultaneous sublinear ranks for many study primes。固定j零有限族在同一批不少于X^(1−o(1))个普通研究素数上同时满足原次线性界，常数可任意接近e^(−γ)/2。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:40:53 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：Two bounded signed factors at every inert study prime。每个好惯性研究素数非平分量的两个真有界有符号组合给出Heegner对数平方乘积非零；平凡分量仍含原曲线零点。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:40:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593。原C,V各加法筒恰为反向单一射线的原截面代数值乘η^h/ā^h，所有复嵌入平方根界，研究位各层最多90个非单位。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 11:40:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
