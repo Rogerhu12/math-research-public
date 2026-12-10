@@ -70,6 +70,10 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 [全证](results/R57-489.md)。取一个辅助惰性 Hecke 算子的可逆部分，把三重杯积实现为良约化雅可比扭子群的子商扩张。按滤过基提升分次 Frobenius，得到任意深度的整有限局部条件。
 
+## R490 — 两条曲线产生同一伴随类并生成整个放宽群
+
+[全证](results/R57-490.md)。利用 Diamond–Flach–Guo 消去旧伴随群。按二次扭符号归一后，两条曲线的覆盖类在每个深度相同，并按辅助素数逐项生成完整放宽伴随群。这个群与通常椭圆 Selmer 群不同。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -78,6 +82,6 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：用固定伴随 Selmer 群与已算出的分歧比较两条曲线，确定共同部分。
+下一步：用共同方向作用在原有理点上，计算一阶交替配对能否提供跨素数比较。
 
-最近读点：9ced9e1d6bb21626cbe8374fd0fe13dc3c9ccc30
+最近读点：c17a0c0868aaaa81faa0882cd6a2a11473a90de5

@@ -239,3 +239,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.488.** [A primitive ramified arithmetic class from the same diamond marking](results/R57-488.md). 用覆盖类与两个退化映射的 Kummer 类作迹。在惰性 q 处剩余为 Frobenius 乘一个基，阶等于完整允许模数。不同 q 得到独立的类。该非零在反交换分量，不能直接替代原配对。
 
 - **R57.489.** [A finite integral extension for the diamond class at the study prime](results/R57-489.md). 取一个辅助惰性 Hecke 算子的可逆部分，把三重杯积实现为良约化雅可比扭子群的子商扩张。按滤过基提升分次 Frobenius，得到任意深度的整有限局部条件。
+
+- **R57.490.** [The two arithmetic diamond constructions generate the same relaxed adjoint group](results/R57-490.md). 利用 Diamond–Flach–Guo 消去旧伴随群。按二次扭符号归一后，两条曲线的覆盖类在每个深度相同，并按辅助素数逐项生成完整放宽伴随群。这个群与通常椭圆 Selmer 群不同。
