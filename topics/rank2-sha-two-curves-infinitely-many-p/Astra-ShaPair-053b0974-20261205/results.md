@@ -201,3 +201,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.469.** [One common scalar in the exact quadratic identity at every completely split auxiliary prime](results/R57-469.md). 原二次矩等于同一个 p 进数乘两点局部 Weil 配对的平方，在每个深度及全部完全分解处成立。标量赋值为通常主部全长，零标量对应无限主部。
 
 - **R57.470.** [A common four by four Frobenius determinant for the quadratic coefficient at all good tame primes](results/R57-470.md). 用带局部零化的对偶点检验两列，在 F−1 不可逆时也给出精确公式。旧素数修正能整体吸收到固定全局原函数中。
+
+- **R57.471.** [A single rational 1-motive for the varying ordinary Frobenius determinants](results/R57-471.md). 用有理点定义两个乘法群扩张，并同时选择整提升。普通处以有限平坦 Kummer 证明旧位置项消失，四阶行列式是固定六维实现的 Frobenius 子式。
