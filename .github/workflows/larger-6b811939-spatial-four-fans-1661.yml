@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=2f1eac29a0bbf67d96f29798e92cb5a4e828e2b1
+          baseline=622d3699fa0376178c928b906f577f1058e7085e
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -216,16 +216,17 @@ jobs:
             }
             if(quiet)return;auto &p=point(M,U);auto &r=ring[M];
             auto w=V{-sqrt((1-.16*.16)/2),-sqrt((1-.16*.16)/2),.16};
+            array<double,4> ext{-5,-5,5,5};
             for(int j=U;j>=0;j--){
-              auto&F=point(M,j);
-              double theta=W-W*j/U;
-              if(theta>.451)break;
-              cout<<setprecision(13)<<"trace "<<N<<" "<<j<<" "<<theta<<" "<<F.P.z<<" "<<F.E.z<<" "<<F.N.z<<" "<<w.dot(F.T)<<" "<<w.dot(F.E)<<" "<<w.dot(F.N)<<" "<<w.dot(F.P-p.P)<<" "<<r.r*old[j].n<<endl;
-            }
-            for(double theta:{0.,.05,.075,.09,.10,.11,.13,.15,.16,.18,.2,.25,.3,.35,.4}){
-              int j=U-int(round(theta*U/W));
-              auto&F=point(M,j);
-              cout<<setprecision(9)<<"want "<<N<<" "<<j<<" "<<W-W*j/U<<" "<<F.P.z<<" "<<F.E.z<<" "<<F.N.z<<" "<<w.dot(F.T)<<" "<<w.dot(F.E)<<" "<<w.dot(F.N)<<" "<<w.dot(F.P-p.P)<<" "<<r.r*old[j].n<<endl;
+              auto&F=point(M,j);double theta=W-W*j/U;
+              ext[0]=max(ext[0],F.P.z);ext[1]=max(ext[1],F.E.z);
+              ext[2]=min(ext[2],w.dot(F.N));ext[3]=min(ext[3],old[j].n);
+              if(theta>=.16){
+               auto &A=point(M,j+1);double t=(theta-.16)*U/W;
+               cout<<setprecision(12)<<"support "<<N<<" "<<theta;for(auto q:ext)cout<<" "<<q;
+               cout<<" "<<w.dot(F.E*(1-t)+A.E*t)<<" "<<w.dot(F.P*(1-t)+A.P*t-p.P)<<endl;
+               break;
+              }
             }
             cout<<setprecision(12)<<"physical "<<N<<" V "<<r.v<<" X "<<r.X<<" p "<<r.p<<" r "<<r.r<<" tau "<<r.sigma<<" Z "<<-p.P.z<<" A "<<hypot(p.P.x,p.P.y)<<" Et "<<p.E.z<<" Nz "<<p.N.z<<endl;
             cout<<"fields "<<N<<" rjac "<<minjac<<" maxk "<<maxprincipal<<" at";for(double y:where)cout<<" "<<y;cout<<" minNz "<<nz<<" orient "<<dotmin<<" low "<<lowest<<" polar "<<maxpolar<<endl;
@@ -246,19 +247,19 @@ jobs:
              front.push_back({F.P,F.N,i==M?F.E:V{},i,j,0});
              for(int k=0;k<8;k++)rest.push_back({act(F.P,k),act(F.N,k)*((k%2==0)==(k<4)?1.:-1.),i==M?act(F.E,k):V{},i,j,k});
             }
-            // The comparison shell uses the limit circular elbow, no capping of the moving hole.
+            // The comparison shell uses the deeper independent lower elbow, no capping of the moving hole.
             for(int l=0;l<192;l++){
              double u=2*pi*l/192;V e{cos(u),sin(u),0},z{0,0,1};
              for(int j=0;j<=32;j++){
               double t=pi/2*j/32;
               for(int s:{-1,1}){
                V n=e*sin(t)+z*(s*cos(t));
-               V p=e*1.001+z*(-.51+s*(.51-.259))+n*.259;
+               V p=e*(s==1?1.001:.460)+z*(s==1?-.259:-.665)+n*(s==1?.259:.8);
                shell.push_back({p,n,{},j,s,l});
               }
              }
-             for(int j=1;j<12;j++)shell.push_back({e*1.260+z*(-.259-(1.02-.518)*j/12),e,{},j,0,l});
-             for(int j=0;j<24;j++)shell.push_back({e*(1.001*j/24)+z*(-1.02),z*(-1),{},j,-2,l});
+             for(int j=1;j<12;j++)shell.push_back({e*1.260+z*(-.259-(.665-.259)*j/12),e,{},j,0,l});
+             for(int j=0;j<24;j++)shell.push_back({e*(.46*j/24)+z*(-1.465),z*(-1),{},j,-2,l});
             }
             auto check=[&](string label,vector<Sample>&second,bool flip){
              double best[4]={5,5,5,5};Sample a[4],b[4];double dd[4]={.02,.08,.16,.32};
@@ -277,14 +278,81 @@ jobs:
            void run(){metric();fan();develop();pairs();}
           };
           
-          int main(){for(int n:{2000,3200,4000}){Run r(n);r.metric();r.fan();r.develop();}}
+          constexpr double rho=.2582;
+          struct S{V P,E,T;};
+          using Input=array<double,11>;
+          S at(Run& r,double u){
+            double t=fmod(u+10*pi,2*pi)/(pi/2);
+            int k=int(t);t-=k;
+            if(t>.5){k=4+(k+1)%4;t=1-t;}
+            t*=2*r.U;
+            int j=min(int(t),r.U-1);t-=j;
+            auto&A=r.point(r.M,j);auto&B=r.point(r.M,j+1);
+            V p=r.act(A.P*(1-t)+B.P*t,k);
+            V e=r.act(A.E*(1-t)+B.E*t,k);
+            V f=r.act(A.T*(1-t)+B.T*t,k)*(k<4?1:-1);
+            return {p*(1/rho),e,f};
+          }
+          double error(double t,double L){
+           return hypot(L-sin(t),1-cos(t));
+          }
+          double test(Run&r,const Input&v,bool show=false){
+           auto P=at(r,v[0]),Q=at(r,v[0]+v[1]),M=at(r,v[0]+v[2]),O=at(r,v[0]+v[1]+v[2]);
+           V p1=P.E*cos(v[3])+P.T*sin(v[3]),p2=Q.E*cos(v[4])+Q.T*sin(v[4]);
+           V m1=M.E*cos(v[3])+M.T*sin(v[3]),m2=O.E*cos(v[4])+O.T*sin(v[4]);
+           double t=v[5],u=v[6];if(min(t,u)<0||max(t,u)>2.4)return -10;
+           double pmin=tan(t/2),qmin=tan(u/2);
+           double l=max(pmin,v[7]),k=max(qmin,v[8]),j=max(pmin,v[9]),h=max(qmin,v[10]);
+           double d=((P.P-Q.P+p1*l-p2*k).norm()+error(t,l)+error(u,k))/2;
+           double b=((M.P-O.P+m1*j-m2*h).norm()-error(t,j)-error(u,h))/2;
+           if(show){
+             cout<<"trial "<<r.N<<" "<<d<<" "<<b<<" "<<b-asin(min(1.,d));
+             for(auto w:v)cout<<" "<<w;cout<<endl;
+           }
+           return b-asin(min(1.,d))-70*max(0.,d-.9999)-max(0.,.2-t-u)-max(0.,.2-d);
+          }
+          void sweep(Run&r){
+           mt19937_64 gen(64872123);
+           auto unif=[&](){return uniform_real_distribution<double>(0,1)(gen);};
+           Input best{};double score=-100;
+           for(int i=0;i<45000;i++){
+             Input x{};x[0]=W*unif();x[1]=.2+unif()*(pi-.2);x[2]=(unif()-.5)*pi;
+             x[3]=unif()*2*pi;x[4]=unif()*2*pi;x[5]=unif()*1.15;x[6]=unif()*1.15;
+             if(i%3==0){x[0]=0;x[1]=pi/2;x[2]=pi/4;}
+             if(i%2==0){
+              auto P=at(r,x[0]),Q=at(r,x[0]+x[1]);auto D=Q.P-P.P;
+              x[3]=atan2(P.T.dot(D),P.E.dot(D));x[4]=atan2(-Q.T.dot(D),-Q.E.dot(D));
+             }
+             x[9]=x[7]=tan(x[5]);x[10]=x[8]=tan(x[6]);
+             double z=test(r,x);
+             for(int step=0;step<350;step++){
+               Input y=x;
+               double scl=.36*exp(-step/84.),q=(unif()-.5)*scl;
+               int a=int(unif()*14);
+               if(a<11)y[a]+=q;
+               else if(a<13){
+                  int b=a-11;y[5+b]+=q;y[7+b]+=q;y[9+b]+=q;
+               }else{y[3]+=q;y[4]-=q;}
+               if(abs(y[1])<.22||abs(y[1])>pi+.05)continue;
+               double w=test(r,y);
+               if(w>z){x=y;z=w;}
+             }
+             if(z>score){score=z;best=x;}
+           }
+           test(r,best,true);
+          }
+          int main(){
+           for(int n:{2400,3600,4800}){
+             Run r(n);r.run();if(n==3600)sweep(r);
+           }
+          }
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
           ./four | tee four.txt
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-four-tilted-trace
+          name: spatial-four-deep-backing
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
