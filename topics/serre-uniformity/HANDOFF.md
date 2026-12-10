@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：54725af68739c0e32b1b22d0888070eb5322dc3d。
+最近读过 README 的提交：b49a12ae57ce088c8075c23bef140d209d3ead33。
 
 ## 近期已证明
+
+- **R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class**（已证明）：[完整证明](results/R2119-a-simultaneous-square-bound-for-all-eisenstein-depths-and-concentration-in-a-single-cubic-class.md)。原 K=M 且无正奇阶 1728 接触，任意分母。所有已达层合积 P 同时满足 P²≪∏_{q≥5,3∤v_qJ}(q+1)，移走全部所选素数后仍有 R log log(4R)≫P。若正三次接触 U≤P^2.01，则除绝对有界子积外共用同一三次伴侣。
 
 - **R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists**（已证明）：[完整证明](results/R2119-the-intrinsic-imaginary-three-class-obstruction-and-the-exact-radical-on-the-positive-prime-twists.md)。原 K=M、p≡5 mod 12 的三条真实 p 扭，在二进好且外支撑素 q≡1 mod 3、(q/p)=−1 时给精确三同源维数和未分歧线根基，含三进非单位。镜域 Q√−3p 的三类秩零则解析秩一、三主 Sha 零，整 J 时 S_j≫p^δ。任意类数另给两侧三主群精确计算的条件。
 
@@ -24,10 +26,8 @@
 
 - **R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module**（已证明）：[完整证明](results/R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module.md)。实际 K=M，q≥5 无正奇阶 1728 接触。任意已达 m=pʰ 都有 m²≤128∏(q+1)，积只遍历 3∤v_qJ 的 q≥5，各用一次。各原深度积 P 同时满足 P^{2/3}≤128∏(q+1)，同三次伴侣可取 P²。含任意分母。
 
-- **R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level**（已证明）：[完整证明](results/R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level.md)。原 K=k₂=M、9∣p+1 的整点：三条二扭共用两个 Selmer 空间，两侧 Cassels–Tate 配对各为 j 的仿射函数；两维均偶时 Pfaffian 积被 t³−t 整除。未扭两条由下层一次下降控制，原两侧总维一即同时秩一。另给任意分母的局部判据。
-
 ## 当前缺口和工作文件
 
-改用好普通素数的单个复乘等分核域，控制同一真扭的各阶未分歧商。
+将同一短素分歧法用于非平凡四次部分，并比较高斯情形的外支撑增长。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
