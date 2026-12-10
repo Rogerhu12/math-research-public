@@ -2,41 +2,12 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1631,
-      "source": "notes/2026-12-10-the-exact-order-p-heegner-trace-of-a-fixed-class-number-one-cm-point-on-the-shifted-prime-pairs.md",
-      "result": "results/R1631-one-class-number-one-orbit-and-paired-cyclic-derivatives.md",
-      "title": "The exact order-p orbit is nontorsion",
-      "summary": "固定单点的精确p阶迹在保留的配对上非挠，排除无穷阶亏。"
-    },
-    {
-      "number": 1631,
-      "source": "notes/2026-12-10-a-nonzero-middle-cyclic-derivative-and-the-simultaneous-lattice-of-the-prime-order-heegner-traces.md",
-      "result": "results/R1631-one-class-number-one-orbit-and-paired-cyclic-derivatives.md",
-      "title": "A nonzero middle derivative and the joint lattice",
-      "summary": "Gauss和及高度下界把亏损压到半层以下，在同一合成域中保留同时格。"
-    },
-    {
-      "number": 1632,
-      "source": "notes/2026-12-10-independent-cm-directions-in-the-seventh-toda-divisor-and-simultaneous-simple-zeros-on-one-cm-torsion-grid.md",
-      "result": "results/R1632-the-simple-nontorsion-points-of-the-fixed-seventh-toda-divisor.md",
-      "title": "Independent CM directions on one torsion grid",
-      "summary": "真实第七截面的105个标的相互正交且复乘独立；同一辅助核上有同时简单零。"
+      "number": 1633,
+      "source": "notes/2026-12-10-the-negative-rank-correction-and-the-entire-quadratic-primary-over-the-same-dihedral-fields.md",
+      "result": "results/R1633-two-forced-zero-rows-and-two-rank-one-negative-rows.md",
+      "title": "The exact negative index and full quadratic primaries",
+      "summary": "负商的缺维恰等于扭曲有理秩减一加原主部余秩；负71、239在同一批二面体域上的主部全部为零。"
     }
   ],
-  "entries": [
-    {
-      "number": 1633,
-      "source": "notes/2026-12-10-separating-the-rank-one-and-higher-rank-negative-heegner-rows-by-exact-intervals-and-small-reductions.md",
-      "result": "results/R1633-two-forced-zero-rows-and-two-rank-one-negative-rows.md",
-      "title": "Two forced zero rows and two rank-one negative rows",
-      "summary": "负311、1511扭曲有三个独立点，原交替标量恒零；负71、239扭曲解析秩恰一，保留后一对原非零检验。"
-    },
-    {
-      "number": 1634,
-      "source": "notes/2026-12-10-two-integer-fixed-divisors-and-one-strongly-divisible-denominator-sequence-for-both-study-prime-types.md",
-      "result": "results/R1634-a-strongly-divisible-sequence-from-two-fixed-divisors.md",
-      "title": "One strongly divisible denominator sequence from two fixed divisors",
-      "summary": "整数取值的两个固定除数给两型统一强整除列；最小公倍数的对数增长指数恰为通常有限的素数总数。"
-    }
-  ]
+  "entries": []
 }
