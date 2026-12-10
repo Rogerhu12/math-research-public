@@ -379,3 +379,6 @@ Remove all study-prime exceptions from R351 using a uniform moving-exponent aver
 
 ### R353 — 所有大惰性 p 的乘子一与逐层映射
 One fixed multiplier realizes every original layer at every sufficiently large inert prime. Prove explicit maps between the finite companions, identify the decreasing subspaces and recover the whole paired elementary-divisor list at all middle slots.
+
+### R354 — 同一对有理有限群同时装入两类原素数
+Use a canonical rational integral CM generator to recover arbitrary prime-to-S moduli, both ordinary and inert, from one globally finite group. A two-sign Prachar argument gives exp(.32 log t/loglog t) primes of each kind at once on a common unbounded sequence.

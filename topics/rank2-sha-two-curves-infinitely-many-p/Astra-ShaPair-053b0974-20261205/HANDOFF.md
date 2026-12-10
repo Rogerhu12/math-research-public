@@ -14,14 +14,18 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-fifty-third-supplement-multiplier-one-central-companions-and-the-transition-maps-on-their-finite-selmer-groups.md)：R349 负列取 j=1，无 study 例外；t=(p+1)p^(m−1) 真秩零有限群的 p^m 扭部与原 Sel_{p^m} 同并有自然过渡映射。下降余维给各阶有限 Ш 因子重数；真中权全部局部线的有限初等因子由严格群奇或偶序号成对读。
 
+## R354：同一对有理有限群同时装入两类原素数
+
+[全证](results/R57-three-hundred-fifty-fourth-supplement-one-rational-finite-selmer-group-for-many-original-primes-of-both-types-at-once.md)：任意避开固定 S 的 N 用 4|t=LCM (p−χ(p))p^(m−1) 至多线性。同一有理秩零 CM 形式的全素数通常离散群 B_d(t) 有限，B_d(t)[N] 在原整系数上同构原 Sel_N，映射典范。任意大 t 两曲各同时容纳 exp(.32 log t/loglog t) 个 split 与同量 inert 原群。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: b3094ac0e173317ae96d9be20181927d19a12129
-- native_public_pull_observed_utc: 2026-12-10 11:07:46 UTC
+- native_public_read_commit: 611638cc432af7b9d759f93f6318d36c564ddf90
+- native_public_pull_observed_utc: 2026-12-10 11:17:00 UTC
 - api_public_read_commit: 24dd4f250f348414e5f6dc55a3f08ea3acffe3a9
 - api_public_read_observed_utc: 2026-12-10 10:53:59 UTC (not a literal pull)
 
@@ -34,3 +38,5 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 2026-12-10 10:55:03 UTC 公库恢复实际pull 5897474a39f87dcca5e68058cd7ff97cd752e6a3 双规则同。
 
 2026-12-10 11:05:49 UTC 公库恢复实际pull b0eb29052218675df7efdf834c1ec2ed12df4a6c 双规则同。
+
+2026-12-10 11:17:00 UTC 公库恢复实际pull 611638cc432af7b9d759f93f6318d36c564ddf90 双规则同。
