@@ -1,4 +1,4 @@
-name: Solve the complete physical R1594 polar disk against the moving glancing rim
+name: Follow the physical birth of two finite folds with oblique rulings
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -11,10 +11,6 @@ permissions:
 jobs:
   free_polar_development:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        form: [gram, balanced, thick, narrow, medium, hardware]
     timeout-minutes: 320
     steps:
       - uses: actions/checkout@v4
@@ -42,37 +38,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Read the complete original source and develop both sides of the waist
-        env:
-          OPENBLAS_NUM_THREADS: '1'
-          OMP_NUM_THREADS: '1'
-          MKL_NUM_THREADS: '1'
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP"
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/full_polar_reaches_glancing_rim.py" > full_polar_reaches_glancing_rim.py
-          test "$(git hash-object full_polar_reaches_glancing_rim.py)" = cca08afb87d01dbac178f095a406c6ddddf1d4e9
-          test "$(wc -c < full_polar_reaches_glancing_rim.py)" -eq 11633
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/moving_oblique_rulings.py" > moving_oblique_rulings.py
-          test "$(git hash-object moving_oblique_rulings.py)" = 68fdf6b2d92210fe20274868f323ab40ee3111c5
-          test "$(wc -c < moving_oblique_rulings.py)" -eq 4355
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/oblique_full_polar_disk.py" > oblique_full_polar_disk.py
-          test "$(git hash-object oblique_full_polar_disk.py)" = b07667b9fed447002e0b715e52a43d8f28b8fdcb
-          test "$(wc -c < oblique_full_polar_disk.py)" -eq 4261
-          python -m py_compile full_polar_reaches_glancing_rim.py moving_oblique_rulings.py oblique_full_polar_disk.py
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          case "${{ matrix.form }}" in
-            hardware) python moving_oblique_rulings.py ;;
-            narrow|medium) python oblique_full_polar_disk.py "${{ matrix.form }}" ;;
-            *) python full_polar_reaches_glancing_rim.py "${{ matrix.form }}" ;;
-          esac
-      - uses: actions/upload-artifact@v4
-        if: always()
+      - name: Read the completed prior hardware artifact without rerunning any original word
+        uses: actions/download-artifact@v4
         with:
-          name: sp-full-r1594-glancing-cap-${{ matrix.form }}
-          path: |
-            ${{ runner.temp }}/glancing_polar_disk_native
-            ${{ runner.temp }}/oblique_full_polar_narrow
-            ${{ runner.temp }}/oblique_full_polar_medium
-            ${{ runner.temp }}/moving_oblique_rulings_native
+          repository: ${{ github.repository }}
+          run-id: 48617647947
+          github-token: ${{ github.token }}
+          name: sp-actual-growing-oblique-folds
+          path: ${{ runner.temp }}/growing_glancing_native
           if-no-files-found: error
