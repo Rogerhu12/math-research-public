@@ -1,22 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "a867bdde7bdfd8dfe3899bb46224d5f1ade021ca",
+  "reviewed_commit": "989e5e11f03bdfce6104b20e4886589613e0ac99",
   "supplements": [
     {
       "number": 1585,
-      "source": "notes/2026-12-10-coherent-rational-generators-with-small-coordinates-and-the-ordinary-hermite-character.md",
-      "source_blob": "ae94486daba20b2fe0cd3cc956a4c93f742b5e90",
+      "source": "notes/2026-12-10-one-rational-polynomial-and-the-two-local-jet-lattices-with-an-exact-factorial-quotient.md",
+      "source_blob": "307e22383c43ec7633b8e1f10508c0f1aaa52020",
       "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
-      "title": "Compatible generators and the ordinary Hermite character at every place",
-      "summary": "积分归一后得到J/I到分裂主部的规范同构。各窗唯一短代表P_N，cH(P_N)全分母精确、分子余数在模B_N下兼容。复逐项绝对和仅指数增长。尚缺分数部分的额外估计。"
+      "title": "One fixed polynomial for both types with an exact factorial comparison",
+      "summary": "两型原测试放进同一个系数格。ordinary单位矩成本逐阶e−v(n!)，inert的伴随多项式导数给同一精度。第二商每处循环，整体阶与N!比较误差O(√N log N)，原P的阶精确保留。"
     },
     {
-      "number": 1584,
-      "source": "notes/2026-12-10-an-exact-local-capacity-test-for-the-physical-ratio-with-a-finite-sum-of-first-primitives.md",
-      "source_blob": "25094e7fafb15481c2b14c0c17231a4e8e44e583",
-      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
-      "title": "An exact capacity for the finite sum of first primitives preserving the native first term",
-      "summary": "在单个数域以有限个一阶原函数修正原R/k²，原生首导不变。非原生各位全尺寸无分子，付过原比较的原生坏位二次极限恰τ，简单零各尺寸均排。新矩阵依L，主项恰等已知必要成本。"
+      "number": 1585,
+      "source": "notes/2026-12-10-the-only-polynomial-in-the-common-ordinary-moment-lattice-is-the-original-section.md",
+      "source_blob": "197de5601e7740472919c77bfdaa6d71548bbc34",
+      "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
+      "title": "Uniqueness of the actual polynomial among all first-lattice solutions",
+      "summary": "由有限个选定split处全截断条件，反推真实迹等式。极点迫次数≤15；2、3、5轨道数乘积90及交换代数维数迫原线重数一。"
+    },
+    {
+      "number": 1585,
+      "source": "notes/2026-12-10-classification-of-all-algebraic-germs-in-the-first-jet-lattice-and-their-actual-two-type-derivatives.md",
+      "source_blob": "f33099df21c53ba355dc4412d19cd2c31a75ed31",
+      "result": "results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md",
+      "title": "Every algebraic germ of the first lattice and the two original derivatives",
+      "summary": "分支点与极点的拉回计数迫无分歧覆盖。所有升层旧特征空间由Norm=M²的CM映射完整生成。因此所有合格代数芽皆为原C的范数一变换有限和；两型一导只乘系数和。"
     }
   ],
   "entries": []
