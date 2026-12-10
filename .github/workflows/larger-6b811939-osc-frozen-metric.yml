@@ -1,4 +1,4 @@
-name: Test whole-film intrinsic paths and both endpoint normal cones
+name: Test all rigid receiver poses and mixed-time material lengths on changed physical saddles
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_new_annulus_intrinsic_path_and_normal_cones.py, args: '0', word: actualPathCone0}
-          - {driver: quarter_screw_new_annulus_intrinsic_path_and_normal_cones.py, args: '1', word: actualPathCone1}
-          - {driver: quarter_screw_new_annulus_intrinsic_path_and_normal_cones.py, args: '2', word: actualPathCone2}
+          - {driver: quarter_screw_changed_all_pose_annulus_lengths.py, args: '0', word: anyPose0}
+          - {driver: quarter_screw_changed_all_pose_annulus_lengths.py, args: '1', word: anyPose1}
+          - {driver: quarter_screw_changed_all_pose_annulus_lengths.py, args: '2', word: anyPose2}
+          - {driver: quarter_screw_across_time_short_chains.py, args: '0', word: timeChain0}
+          - {driver: quarter_screw_across_time_short_chains.py, args: '1', word: timeChain1}
+          - {driver: quarter_screw_across_time_short_chains.py, args: '2', word: timeChain2}
+          - {driver: quarter_screw_across_time_short_chains.py, args: '3', word: timeChain3}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -35,7 +39,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=64246350ac002e9e5778d3e16bab492468b7cdcc
+          base=bd8d4d5f41298ff002ae2003f27bbd45aa73199a
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -56,7 +60,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('19f4d770064bc00148bc2810cc3fc53a76a47fd9',8047),('a363cb4ce11b827de248e0c6220ac7b52f6d25b6',8870),('76edebdd0739f7d9eeec71e7905147ce642d3936',4655)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('19f4d770064bc00148bc2810cc3fc53a76a47fd9',8047),('a363cb4ce11b827de248e0c6220ac7b52f6d25b6',8870),('76edebdd0739f7d9eeec71e7905147ce642d3936',4655),('d0867e4a65cbc28e0245098c8902cf23cb1eab3e',4970),('72e3afd1c4d3023efd7f4fddd54249f78276a238',6553)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -68,6 +72,7 @@ jobs:
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
       - name: Restore this unique physical annulus control net from the original run
+        if: startsWith(matrix.word, 'anyPose')
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -99,7 +104,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-actual-fixed-path-lengths-and-polar-tangent-cones-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-changing-poses-and-mixed-time-short-material-chains-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
