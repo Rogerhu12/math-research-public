@@ -353,3 +353,5 @@
 2026-12-10 11:41:55 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：The two local denominator ideals on a single ordinary ray。同一列反向代数除点值的零均值循环原函数，在连通素位总整，非分歧素位分母指数精确为(h−1−v_p(A))的正部，所有非p处分母固定。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:41:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：Every sufficiently deep tame cylinder of the actual section。固定充分大普通p时，每个允许的tame投影在所有充分深的单位乘法筒都是单位。原截面及参考分别适用，不能自动传至卷积商或原矩。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:41:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1591补证：All ordinary height directions of the original plane and Heegner packets。每个合格普通p，原两点的三个高度模代数对数空间独立，固定Heegner包的各方向也独立；非平包两秩一圆分一导非零去掉本原根限制，未证原行列式非零。完整源稿已逐字收录正式证明。

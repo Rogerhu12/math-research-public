@@ -33,3 +33,9 @@
 固定充分大普通p时，每个允许的tame投影在所有充分深的单位乘法筒都是单位。原截面及参考分别适用，不能自动传至卷积商或原矩。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
 
 实际同步：2026-12-10 11:41:57 UTC，Actions run 48537956620 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6a433c7fd25462b5612eb3fe973876f3fa32cf53**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1591补证：All ordinary height directions of the original plane and Heegner packets
+
+每个合格普通p，原两点的三个高度模代数对数空间独立，固定Heegner包的各方向也独立；非平包两秩一圆分一导非零去掉本原根限制，未证原行列式非零。[完整证明](results/R1591-the-cyclotomic-derivatives-of-the-fixed-rankin-product.md)。
+
+实际同步：2026-12-10 11:41:59 UTC，Actions run 48537956620 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8af5e49309a1bcba4f56238e7628337ea3e952cd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
