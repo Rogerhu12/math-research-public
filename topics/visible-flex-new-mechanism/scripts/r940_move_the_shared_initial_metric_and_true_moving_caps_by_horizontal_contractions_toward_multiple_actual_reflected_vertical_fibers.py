@@ -3,7 +3,7 @@ import json
 from copy import copy
 from pathlib import Path
 import numpy as np
-from r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint import (restore,make_fields,DiskWorld,DiskAudit,PhysicalHeight,HeightProfile,bank,at,TIMES,TAU,Points,tensor,WaistContacts,boundary_path_envelope,reach_route_cloud)
+from r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint import (restore,make_fields,DiskWorld,DiskAudit,PhysicalHeight,HeightProfile,regular_polar_path_quadrature,bank,at,TIMES,TAU,Points,tensor,WaistContacts,boundary_path_envelope,reach_route_cloud)
 from r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap import price_jets,contact_jac
 class AnchorField:
     """Horizontal convex combinations of vertical fibers through real initial material points."""
@@ -144,8 +144,7 @@ class FiberRoutes:
     def __init__(self,world,field,data,order):
         self.returned_paths=getattr(world,'returned_paths',None)
         ids=data['edges'];edge=ids[np.all(ids>0,axis=1)];p=data['coord']
-        nodes,weights=np.polynomial.legendre.leggauss(order)
-        s=np.concatenate([(j+(1+nodes)/2)/4 for j in range(4)]);self.w=np.tile(weights/8,4)
+        s,self.w,self.order=regular_polar_path_quadrature(p,edge,order)
         self.blocks=[]
         for j in range(0,len(edge),24):
             e=edge[j:j+24];a=p[e[:,0]];dv=p[e[:,1]]-a
@@ -284,6 +283,9 @@ def joint_direction(world,field,c,route,data,kept,eps,trust,coefficient_window=N
 def main(root,aux,out):
     initial,rim,first,tab,five=restore(root,aux)
     case=json.loads(next(aux.rglob('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json')).read_text())
+    if 'independent' not in case:
+        from r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint import main as finish_attained_height
+        case=finish_attained_height(root,aux,out,case)
     if 'independent' not in case or not case['initial_diameter_certificate']['diameter_comparison']:
         raise ValueError('a completed shared initial height field with its diameter certificate is required')
     co=np.array(case['world_coefficients']);angles=np.array(case['angular_controls'])
