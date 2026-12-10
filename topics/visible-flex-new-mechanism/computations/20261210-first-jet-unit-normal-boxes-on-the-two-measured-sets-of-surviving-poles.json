@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "id": 16437232436,
+      "zip": "f08b067cbb999280e26485c245f2c7b21acde1877a13497cbac6298a131a6e1f",
+      "input": "port/whole-oscillating-strong-arc-and-the-actual-one-seat-polar-boundary.npz",
+      "sha": "114b6d7464d53f52fae10658b8217a70fbe5c943ed19b379d29da421fae9f70e"
+    },
+    {
+      "id": 16440940009,
+      "zip": "5943476c1ce2e49f0764bf44cd11e6095512c4f4c8ef1c3a512ef3f826d1e616",
+      "input": "port/actual-centered-periodic-single-seat-waist-and-full-parabolic-mouth.npz",
+      "sha": "f06e13236e5bd92c4c74f7c2b10284f8deb64bbb8f2b7740514ad8c1173daaaf"
+    },
+    {
+      "id": 16447981807,
+      "zip": "4d4a069c2d7c4749ae161eef08338cda95822c7d5db4e7433816c5ad8a407007",
+      "sha": "31bec43457536eded0a3465ad8bac13a67cd0fba1ccdc5b21e73559c56dc0169",
+      "input": "results/charged-normals-0.json"
+    },
+    {
+      "id": 16447981807,
+      "zip": "4d4a069c2d7c4749ae161eef08338cda95822c7d5db4e7433816c5ad8a407007",
+      "sha": "d4a6abe44ec07cebdc2a7b3ec76c3223b2012cd0c0c6b55c7f0eb27035d6d61f",
+      "input": "results/charged-normals-1.json"
+    }
+  ],
+  "r": 0.2948,
+  "diameter": 2.949,
+  "limit": 450000,
+  "depth": 27,
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_count_first_jet_sheets_at_distance_extrema_and_pay_the_same_normal_on_both_nonmirror_seats.py"
+  ]
+}
