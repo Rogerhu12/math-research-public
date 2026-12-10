@@ -32,14 +32,18 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-sixteenth-supplement-direct-ramified-interpolation-of-the-transferred-rankin-periods.md)：用同一剩余圆盘的共轭 CM 提升直接构造全权级数。零点值为 Heegner 迹差的对数，恰为零；全级数属 $qW O\langle W\rangle$。给出一阶项的首个可用数字和所有深度的最终赋值斜率。
 
+## R417：分歧整圆盘的反射与首个可能的二次项
+
+[全证](results/R57-four-hundred-seventeenth-supplement-exact-reflection-and-the-quadratic-digit-at-the-ramified-prime.md)：共轭端点与 Fricke 对合给归一化后的偶函数，必有双零，R416 一阶测试永不命中。按两个端点统一标尺，在 $k=q^{n-1}u$ 处至少有 $2(n-1)+3/2$ 价；一条二次数字决定所有深度是否等号。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-终端中断后已恢复；共享 API 配额耗尽时评论延后。
+终端再中断后暂以小文本同步。
 
-下一步：消去共同变动标尺，研究真首项与严格群的关系及多研究素数共同 CM 张量。
+下一步：比较原严格群与反射后二阶系数；继续多素数同时作用于同一个秩四张量。
 
-最近读点：b2b608db2f3627ff18e0c44a8e88e55374ca4ba7
+最近读点：87050df3d03917257ca52b40cefb5ac3e76e2093

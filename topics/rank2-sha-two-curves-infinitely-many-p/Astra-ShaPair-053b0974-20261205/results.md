@@ -93,3 +93,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.415.** [The two lattice kernels and the original last layer](results/R57-four-hundred-fifteenth-supplement-two-lattice-kernels-and-the-last-layer-of-the-original-strict-group.md). The full locally trivial length at exponent n has bounded error and the last layer of one kernel isolates the original curve exactly.
 
 - **R57.416.** [Direct ramified interpolation of the transferred Rankin periods](results/R57-four-hundred-sixteenth-supplement-direct-ramified-interpolation-of-the-transferred-rankin-periods.md). Conjugate CM lifts in one disk give a direct analytic series and its first ramified digits on the actual transfers.
+
+- **R57.417.** [Reflection on the ramified disk and the first possible quadratic digit](results/R57-four-hundred-seventeenth-supplement-exact-reflection-and-the-quadratic-digit-at-the-ramified-prime.md). The twisted analytic function is even and anti-invariant. One quadratic residue tests simultaneous sharpness at every depth.
