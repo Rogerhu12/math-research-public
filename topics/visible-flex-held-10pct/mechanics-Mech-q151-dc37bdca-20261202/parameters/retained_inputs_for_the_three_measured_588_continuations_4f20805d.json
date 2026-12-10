@@ -146,6 +146,27 @@
         "7d3d7dcab44fc82f4e93c46006f69e32b5cd5ffeeadca9ad5703bd123f4dccb3"
       ],
       "work_folder": "H040soft_pressure_588"
+    },
+    {
+      "case": "H040-soft-free270-after-16-accepted-and-1689-retained-material-tiles",
+      "kind": "original_pressure_sources",
+      "worker": [
+        "scripts/contact_H040_soft_free270_continue_the_original_trials_with_checked_64_angle_geometry_4f20805d.py",
+        "b0df92ad4f64a5eeb26d862b3aeea8438dcb405705b0ddf0ab1ba4cd684bc8e7"
+      ],
+      "request": [
+        "parameters/H040_soft270_16_steps_1689_material_tiles_checked_geometry_4f20805d.json",
+        "b1b4d353e6830b330a62444a1ff0a6a6f46ece62ab3eefbd7d3bfb416675d29a"
+      ],
+      "job": [
+        "parameters/H040_soft270_16_steps_1689_material_tiles_checked_geometry_4f20805d_job.json",
+        "791278702df08688cb36b7f3179c4d40f00b3bd22eb5741ccb0b50f28ed56bc0"
+      ],
+      "materializer": [
+        "scripts/materialize_H040_soft_free270_retained_pressure_ZIPs_at_the_original_consumers_4f20805d.py",
+        "7d3d7dcab44fc82f4e93c46006f69e32b5cd5ffeeadca9ad5703bd123f4dccb3"
+      ],
+      "work_folder": "H040soft_pressure_588"
     }
   ]
 }

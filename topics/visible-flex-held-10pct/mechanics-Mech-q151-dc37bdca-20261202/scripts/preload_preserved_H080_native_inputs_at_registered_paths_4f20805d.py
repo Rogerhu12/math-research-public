@@ -152,9 +152,10 @@ CONTINUED_588_CASES = [
     "H040-return105-continue-the-601-field-with-preserved-inputs",
     "H040-soft-free270-continue-with-original-Fourier-tables",
     "H040-return105-keep-the-74-step-field-then-positive-TOTAL-blocks",
-    "H040-soft-free270-continue-619-field-with-verified-64-angle-geometry"
+    "H040-soft-free270-continue-619-field-with-verified-64-angle-geometry",
+    "H040-soft-free270-after-16-accepted-and-1689-retained-material-tiles"
 ]
-CONTINUED_588_HELPER = ["scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py","e60a242b555edefd1216e9eae3d9ddd7b82b81d9a4b79cc96f5786f65228e59c"]
+CONTINUED_588_HELPER = ["scripts/preload_the_retained_inputs_for_the_three_588_continuations_4f20805d.py","1cca8dc5d14c1c67c0d72e6323fc3773b672775d93bb99110c9b23fd436dc160"]
 
 
 def continued_588_inputs(stage, cache=None):

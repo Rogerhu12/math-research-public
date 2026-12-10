@@ -1,33 +1,27 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 742,
+  "batch": 743,
   "jobs": [
     {
-      "name": "read-H080-free275-after-629-step-0003-and-3858-paired-tiles",
-      "script": "read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
+      "name": "H040-soft-free270-after-16-accepted-and-1689-retained-material-tiles",
+      "script": "contact_H040_soft_free270_continue_the_original_trials_with_checked_64_angle_geometry_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free275_after_the_3858_blocks_and_first_three_steps_4f20805d.json",
+        "{task}/parameters/H040_soft270_16_steps_1689_material_tiles_checked_geometry_4f20805d.json",
         "--plan-sha256",
-        "8f51f9aa590fee0737bf8f540dcc4ed2934b11306910b7ca9199f03376c7ec8e",
+        "b1b4d353e6830b330a62444a1ff0a6a6f46ece62ab3eefbd7d3bfb416675d29a",
+        "--cache",
+        "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "read-H080-sync657-after-61-steps-and-the-first-unassigned-ray",
-      "script": "read_contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H080_sync657_after_61_steps_and_the_first_unassigned_ray_4f20805d.json",
-        "--plan-sha256",
-        "6a77be60f5bade612193004cfae37cbe90acacbaff116b0966da71331aa2d759",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "{out}",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "0"
       ]
     }
   ]
