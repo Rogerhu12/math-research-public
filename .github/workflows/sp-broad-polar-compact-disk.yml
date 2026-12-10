@@ -1,4 +1,4 @@
-name: Audit the registered finite latitude centers against the imposed pole stroke
+name: Bound the possible pole stroke from the whole meridian shape budget
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -49,33 +49,15 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_cartesian_polar_disk.py" > free_cartesian_polar_disk.py
           test "$(git hash-object free_cartesian_polar_disk.py)" = ab5c98f59dc23bca85f9133432d121ef6867a9f2
           test "$(wc -c < free_cartesian_polar_disk.py)" -eq 11913
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/registered_polar_ring_centers.py" > registered_polar_ring_centers.py
-          test "$(git hash-object registered_polar_ring_centers.py)" = 42c181de6e220dbc7af13ad1fcff37dbf33ae168
-          test "$(wc -c < registered_polar_ring_centers.py)" -eq 4177
-          python -m py_compile free_cartesian_polar_disk.py registered_polar_ring_centers.py
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/mean_pole_speed_envelope.py" > mean_pole_speed_envelope.py
+          test "$(git hash-object mean_pole_speed_envelope.py)" = 89067fb900efa5ffd3ea107158c2ca6a80aae0eb
+          test "$(wc -c < mean_pole_speed_envelope.py)" -eq 2649
+          python -m py_compile free_cartesian_polar_disk.py mean_pole_speed_envelope.py
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-      - uses: actions/download-artifact@v4
-        with:
-          name: sp-free-cartesian-polar-development
-          run-id: 48594204048
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/first
-      - uses: actions/download-artifact@v4
-        with:
-          name: sp-goursat-radial-polar-disks
-          run-id: 48595988625
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/second
-      - name: Evaluate the whole finite registered sets
-        env:
-          OPENBLAS_NUM_THREADS: '1'
-          OMP_NUM_THREADS: '1'
-        run: |
-          cd "$RUNNER_TEMP"
-          python registered_polar_ring_centers.py
+          python mean_pole_speed_envelope.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-complete-polar-remaining-meridian
-          path: ${{ runner.temp }}/polar_center_native
+          name: sp-mean-pole-stroke-envelope
+          path: ${{ runner.temp }}/centroid_envelope_native
           if-no-files-found: error
