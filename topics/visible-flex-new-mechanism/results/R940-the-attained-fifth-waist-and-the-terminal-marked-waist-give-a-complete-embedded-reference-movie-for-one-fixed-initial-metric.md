@@ -59,3 +59,22 @@ The original marked terminal waist is incompatible with a common metric at 1 ppm
 The replacement terminal shape has disk radius $.225$, ellipse aspect ratio $.016$ and two short generators tilted by $.3$ about the old short axis. At the same state-114 initial diameter $D_0<2.06212707232$, directed evaluation gives semiwidth in $[.372999999974,.373000000027]$, long semiaxis above $1.345242496884$, material separation above $.621272299973>.3D_0$, and image displacement above $.314178960724$. The physical contribution of the disk to every curvature radius exceeds $.224999999996$. The previous losing pair has new required length $2.76468270$ against $2.81006796$. All 18,336 pairs of the 192-mark table satisfy the tested directional inequalities, the largest required length minus its budget is $-3.33529\times 10^{-5}$. The worst of 24 interior shared-position and shared-normal relaxation values is $-.00538999667$. These finite necessary tests leave the construction of the complete caps, their common metric and the full tube open. The final stored weights equal the selected grid candidate, the optional weight LP accepted zero additional updates.
 
 Sources and both returns are in [run 48536960447](https://github.com/Rogerhu12/math-research-public/actions/runs/48536960447), job `149118712619`, artifact `16402530325`, ZIP SHA-256 `10ef183760bd152b7dd4c1770e7ca044fb72f510735cce5dbe8f89018728a08b`. The artifact contains the directed original path, selected new support coefficients, and a full new initial-distance table for fresh terminal proposals.
+
+
+## One exact circumferential metric entry on a positive-width annulus
+
+Start this separate full-interval construction at the actual state-114 initial sphere with the newly selected terminal support. The angle and radial extension gives a reference world $F_t$ and keeps the same material labels at the waist. On any fixed regular latitude set $v_t=|\partial_uF_t|$, $T_t=F_{t,u}/v_t$, $A_t(y,b)=\int_0^b v_t(y,u)\,du$ and $L_t=A_t(y,2\pi)$. Define the unique increasing periodic lift $\psi_t$ by $A_t(y,\psi_t)/L_t=A_0(y,u)/L_0$. Take the unweighted latitude mean $C_t(y)$ of $F_t$. The entire corrected latitude is
+$$
+Y_t=C_t+\frac{L_0}{L_t}\bigl(F_t(y,\psi_t)-C_t\bigr).
+$$
+Consequently $|Y_{t,u}|=|F_{0,u}|$ exactly. At time zero this operation is the identity. It changes actual world positions whenever the circumference changes.
+
+Spatial $C^2$ regularity suffices on a compact annulus with $v_t>0$. With the upper limit fixed, two differentiations and one integration by parts yield
+$$
+A_{t,yy}(y,b)=[T_t\cdot F_{t,yy}]_{0}^{b}
++\int_0^b\left(\frac{|\left(I-T_tT_t^\top\right)F_{t,yu}|^2}{v_t}
+-\partial_uT_t\cdot F_{t,yy}\right)\,du .
+$$
+For $C^2$ inputs one may first smooth in both variables on a slightly larger annulus and then pass to the uniform $C^2$ limit. The whole-circle endpoint term vanishes by periodicity. The normalized primitive therefore has two continuous derivatives and a positive angular derivative, so its inverse has the same regularity. All calculations use the position and its first two derivatives.
+
+In the implemented family a fixed smooth radial mask equals one for $.055\le y\le .89$ and zero for $y\le .012$ or $y\ge .965$. It interpolates the angle between $u$ and $\psi_t$ and the positive scale between one and $L_0/L_t$. The waist and pole retain their complete original spatial jets. Full amplitude enforces the circumferential identity throughout the designated annulus. The fractional amplitudes are separate genuine world candidates. Scaling individual rings does not settle embedding or the other two metric entries. The independent calculation differentiates the actual complete positions, reprices the two full cap metrics and both signed focal and ordinary-ball tests, and preserves every fixed time phase in one family.
