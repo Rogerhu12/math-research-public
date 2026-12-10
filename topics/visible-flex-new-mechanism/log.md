@@ -416,3 +416,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - [同腰较强负带与两条严格等长经线](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)：新真实横截口全滚心曝光、全带.296焦<.942200、正流>.012381。两正供体镜长差分别<−.0443579与>.7729580，支撑凸插值严格配平。所得同一整闭扫座球D₀<2.9361、全时reach≥.294、同相两号≥.8845并非恒像，尚欠完整正盘的同g/1ppm与冻结精化。
 
 - [同g单静帽实续](notes/2026-12-10-cumulative-cap-refinement-and-the-separate-parabolic-shift-prices.md)：只新收第四层，持出峰约3.01e−8、反射弦.040435，离宏动尚远。另旧口有限非零移差均−2，不改变该口长度排除。
+
+- A：新4.24腰另由区间单调参数和归一特征网推进，横截取原来1/8192。用近核≥.00026与有序三角积分合并全对；普通支持可负，不加原点球，供体单独核真边间隙。[方程与运行入口](scripts/r940_enclose_the_424_terminal_ring_with_directed_characteristic_transport.py)。

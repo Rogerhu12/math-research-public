@@ -1,0 +1,31 @@
+name: Enclose all 424 contacts by directed characteristic transport and test two supports
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261210-enclose-the-actual-424-terminal-inward-centres-and-mirror-constraints.json
+permissions:
+  contents: read
+jobs:
+  axes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_424_terminal_contacts_and_both_signed_donor_budget_families.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_424_terminal_ring_with_directed_characteristic_transport.py
+            /topics/visible-flex-new-mechanism/scripts/r940_initialize_the_actual_424_seat_in_unit_asymptotic_coordinates.py
+            /topics/visible-flex-new-mechanism/computations/20261210-enclose-the-actual-424-terminal-inward-centres-and-mirror-constraints.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m compileall -q topics/visible-flex-new-mechanism/scripts
+          python -m pip install --only-binary=:all: numpy python-flint==0.8.0
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_424_terminal_ring_with_directed_characteristic_transport.py topics/visible-flex-new-mechanism/computations/20261210-enclose-the-actual-424-terminal-inward-centres-and-mirror-constraints.json report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-424-directed-terminal-ring-and-supports
+          path: report/
