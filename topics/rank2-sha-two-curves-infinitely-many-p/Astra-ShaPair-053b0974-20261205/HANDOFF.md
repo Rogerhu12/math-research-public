@@ -64,6 +64,10 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 [全证](results/R57-467.md)。若辅助素数处 E[p] 全有理且两点约化张满，乘积阶的 p 赋值必为 max(0,v_p(ℓ−1)−t)，t 是通常主部全长。两条曲线可同时安排，不需事先知道 t。
 
+## R468 — 同一循环域上范数核的同源 Selmer 群
+
+[全证](results/R57-468.md)。任给大素因子组成的 m，单个 m 次循环域让两条曲线的范数核同源 Selmer 群分别精确等于原来的 Ш[m]。同一辅助素数还在各深度给出 R467 等式。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -72,6 +76,6 @@ R450–453：在普通素数的整群环上把局部椭圆单位行列式转到�
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：利用范数核把地面有理点消去，在任意深度直接保留原 Ш 的全部扭元。
+下一步：在另一类完全分解素数处改变辅助域，算清新增局部类如何与原主部区别。
 
-最近读点：74432b9914733bc3a3fca61bde3e137d4a942309
+最近读点：fc51f9f486f5952a7682498978e3f66274e2124b
