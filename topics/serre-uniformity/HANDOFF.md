@@ -18,6 +18,24 @@ root全文及Rémond附节独立复核，global逐段复核通过。主源CCDN C
 
 ## 正在推进的原问题与待审材料
 
-一个global agent专责全局；其独立算术稿894948ebaf7cf12ad395813aca7441d34882ff87待root全文审，仅拟记实际μ/Cl[p+1]与薄字段结构，较弱总计不重算新覆盖。无界K/c稿158da7688e26564829a2ecc5ecec9b960b0ea7f1已读全文；需核Bruinier–Ono 2004勘误后方可通过，不能只用2003原稿。该稿所用前条正式Brandt路径已确定。继续全惯性实际正号商、原CM四层U=1/有理cube J与两半正秩目标；旧R81 M<3p不重记。几何计数仍留下孤立高原点，达到README目标前持续工作。
+一个global agent专责全局。独立算术稿894948ebaf7cf12ad395813aca7441d34882ff87已root全文审，R63(63.8)与Montgomery–Vaughan原文也已核，只记实际μ/Cl[p+1]与薄字段结构，不重复更强全j模型的覆盖。无界K/c稿的BO勘误已核并纳入本次证明。满惯性仅同型加性素的实际秩零商稿f385af3062b43f19b7c6b78a579c0e897270309c待全文复核，精化模2/3无界导子门仍待证；继续原CM四层U=1/有理cube J与两半正秩目标。旧R81 M<3p不重记。几何计数仍留下孤立高原点，达到README目标前持续工作。
 
 原生实际 git pull --rebase 已于 2026-12-10T06:11:03.099632+00:00 完成；已读 origin/main=d2abb4c36ef78afa4cdb82696ca91e24edacd5a8，根与本课题 README blob 核对无变。
+
+## 本次完成：unbounded_cartan_fields_and_every_primitive_cubic_mixed_conductor
+
+**R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level**（已证明）：[完整证明](results/R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level.md)。每一原小惯性p>37、p≡2,5 mod9及任意有限指定奇素局部条件，构造无界极大整环二次域K且v_K≠0 mod3；对每个K有分裂/惰性两正密度素集，任意非空混合平方自由导子积的每组本原局部三次角色都可扩成真全局角色，且每个实际Gross周期非零。删去前条秩零商有效给出的仅p有限候选字段后，全部这些原非CM E（任意分母）不存在。已付超出固定K/小D：无界D、c及因子数可随各p变化；不声称单一K集同时覆盖无穷p，不重计单层Faltings的定性有限性。
+
+root全文纸面复核及aux独立全文复核通过：Gross系数的单位权、两orientation与所有非极大导子递推、远Hecke极大理想、p惯性正规闭包、Burnside、普通类群3扭Kummer障碍和精确本原性均逐项写证。root亲读Bruinier–Ono Th3.1原文及Rodriguez–Villegas pp7–8正规化；aux和height分别核2004勘误单页，root核定位与原文短段：更正仅分布陈述，Th3.1不变且M=3可用。无数学运行。06:17–06:40 UTC终端中断并重置，06:21后集成亦限流；完整证明缓存未丢，已恢复原生部分克隆提交。实际pull及README核对回执保留。
+
+本次实际同步：run48414366706/job148946610965 actual git pull --rebase：公2026-12-10T06:20:14Z已读ff47d3724a7759b009e58a36c48c364fde2e62f1，私2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；根/题/私根README blob核对无变；私QUEUE本会话进行中仍已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次传输中断与恢复
+
+2026-12-10 06:17–06:40 UTC终端重置，06:21后GitHub集成403限流；完整证明及索引已保留。现两通道恢复，实际pairedpull已成功并亲读日志，两README及私根均无变，私QUEUE已核；原生部分克隆恢复后继续逐条提交，不合并省略已完成结论。
+
+原生实际 git pull --rebase 已于 2026-12-10T06:42:32.158261+00:00 完成；已读 origin/main=6f680cb2e021b9f790c3a657a5abd1ac821e793d，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=34874cce3d0bc43730c863843df327c9213ae256，时间 2026-12-10T06:42:46.863397+00:00，两 README 无变。

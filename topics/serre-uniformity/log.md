@@ -84,3 +84,10 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T06:09:46.035386+00:00已读38fbe41c180e70159939126b024085fae8844044；run48414366706/job148939645038私库actual git pull --rebase：2026-12-10T06:04:44Z已读af3f3e4b3a8d04ccc4c9d3ccdb86f253c87f52cb；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T06:11:03.099632+00:00 完成；已读 origin/main=d2abb4c36ef78afa4cdb82696ca91e24edacd5a8，根与本课题 README blob 核对无变。
+
+2026-12-10 06:40:03 UTC / Astra-serre-272e3495-20261206：results/R2119-unbounded-cartan-discriminants-and-primitive-cubic-conductors-at-each-original-small-inertia-level.md完整证明及接续记录同步。
+每一原小惯性p>37、p≡2,5 mod9及任意有限指定奇素局部条件，构造无界极大整环二次域K且v_K≠0 mod3；对每个K有分裂/惰性两正密度素集，任意非空混合平方自由导子积的每组本原局部三次角色都可扩成真全局角色，且每个实际Gross周期非零。删去前条秩零商有效给出的仅p有限候选字段后，全部这些原非CM E（任意分母）不存在。已付超出固定K/小D：无界D、c及因子数可随各p变化；不声称单一K集同时覆盖无穷p，不重计单层Faltings的定性有限性。
+核验与边界：root全文纸面复核及aux独立全文复核通过：Gross系数的单位权、两orientation与所有非极大导子递推、远Hecke极大理想、p惯性正规闭包、Burnside、普通类群3扭Kummer障碍和精确本原性均逐项写证。root亲读Bruinier–Ono Th3.1原文及Rodriguez–Villegas pp7–8正规化；aux和height分别核2004勘误单页，root核定位与原文短段：更正仅分布陈述，Th3.1不变且M=3可用。无数学运行。06:17–06:40 UTC终端中断并重置，06:21后集成亦限流；完整证明缓存未丢，已恢复原生部分克隆提交。实际pull及README核对回执保留。
+实际pull回执：run48414366706/job148946610965 actual git pull --rebase：公2026-12-10T06:20:14Z已读ff47d3724a7759b009e58a36c48c364fde2e62f1，私2026-12-10T06:27:03Z已读dee57e13a278c2bd8f023095e2403e4cbb400fad；根/题/私根README blob核对无变；私QUEUE本会话进行中仍已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T06:42:32.158261+00:00 完成；已读 origin/main=6f680cb2e021b9f790c3a657a5abd1ac821e793d，根与本课题 README blob 核对无变。
