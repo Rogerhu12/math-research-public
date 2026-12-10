@@ -1,4 +1,4 @@
-name: Enclose the true finite-amplitude glancing cone length and both physical marks
+name: Solve the complete physical R1594 polar disk against the moving glancing rim
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -11,6 +11,10 @@ permissions:
 jobs:
   free_polar_development:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        form: [gram, balanced, thick, narrow, medium, hardware]
     timeout-minutes: 320
     steps:
       - uses: actions/checkout@v4
@@ -29,7 +33,7 @@ jobs:
           git pull --ff-only origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=21ac7f4dddcf98825fcfa3a5cf01d27ce9b570fb
+          base=39acc8f3b0b0a88b7f3d2b7694426da3fa859c2e
           git fetch --quiet --filter=blob:none --depth=1 origin "$base" "$GITHUB_SHA"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             git diff "$base" HEAD -- "$p"
@@ -46,15 +50,29 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/directed_glancing_annulus.py" > directed_glancing_annulus.py
-          test "$(git hash-object directed_glancing_annulus.py)" = f6b9075e470bc96c24a08b01cb368b9e8b02766d
-          test "$(wc -c < directed_glancing_annulus.py)" -eq 3562
-          python -m py_compile directed_glancing_annulus.py
-          python -m pip install --only-binary=:all: --disable-pip-version-check mpmath==1.3.0
-          python directed_glancing_annulus.py
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/full_polar_reaches_glancing_rim.py" > full_polar_reaches_glancing_rim.py
+          test "$(git hash-object full_polar_reaches_glancing_rim.py)" = cca08afb87d01dbac178f095a406c6ddddf1d4e9
+          test "$(wc -c < full_polar_reaches_glancing_rim.py)" -eq 11633
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/moving_oblique_rulings.py" > moving_oblique_rulings.py
+          test "$(git hash-object moving_oblique_rulings.py)" = 68fdf6b2d92210fe20274868f323ab40ee3111c5
+          test "$(wc -c < moving_oblique_rulings.py)" -eq 4355
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/oblique_full_polar_disk.py" > oblique_full_polar_disk.py
+          test "$(git hash-object oblique_full_polar_disk.py)" = b07667b9fed447002e0b715e52a43d8f28b8fdcb
+          test "$(wc -c < oblique_full_polar_disk.py)" -eq 4261
+          python -m py_compile full_polar_reaches_glancing_rim.py moving_oblique_rulings.py oblique_full_polar_disk.py
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          case "${{ matrix.form }}" in
+            hardware) python moving_oblique_rulings.py ;;
+            narrow|medium) python oblique_full_polar_disk.py "${{ matrix.form }}" ;;
+            *) python full_polar_reaches_glancing_rim.py "${{ matrix.form }}" ;;
+          esac
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-certified-glancing-cone
-          path: ${{ runner.temp }}/directed_glancing_cone_native
+          name: sp-full-r1594-glancing-cap-${{ matrix.form }}
+          path: |
+            ${{ runner.temp }}/glancing_polar_disk_native
+            ${{ runner.temp }}/oblique_full_polar_narrow
+            ${{ runner.temp }}/oblique_full_polar_medium
+            ${{ runner.temp }}/moving_oblique_rulings_native
           if-no-files-found: error
