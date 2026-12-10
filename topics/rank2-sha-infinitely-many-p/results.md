@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1704（The alternating quadratic obstruction at every geometric split character）**。二次障碍是每个分裂超平面上的交替二次型，在任意非零几何方向其混合变化可指定为任何交替矩阵。[完整证明](results/R1704-the-alternating-quadratic-obstruction-at-every-geometric-split-character.md)。
+
 - **R1703（The integral module of all relative elliptic cocycles between deep layers）**。两纯深层之间全部相对椭圆上同调均处处局部平凡，给出其整循环模、全部 Smith 指数和相邻层的单一 Jordan 块。[完整证明](results/R1703-the-integral-module-of-all-relative-elliptic-cocycles-between-deep-layers.md)。
 
 - **R1702（The split differential and the full new primary at every minimum）**。在每个分裂迹最小阶处，微分满射到整个原 Selmer 群，辅助通常主部恰有两个长度一因子和原挠维数个长度二因子。[完整证明](results/R1702-the-split-differential-and-the-full-new-primary-at-every-minimum.md)。
