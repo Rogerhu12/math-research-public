@@ -1,4 +1,4 @@
-name: Restore the circumferential metric on the full new terminal-waist movie and reprice both full caps
+name: Rebuild the changed-waist cap from closed tangents and continue the distinct repaired physical endpoint
 on:
   push:
     paths:
@@ -18,6 +18,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_close_every_material_latitude_after_rotating_its_true_horizontal_tangent_and_changing_its_physical_height_on_the_new_waist_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_repaired_contracted_waist_with_its_nonzero_curvature_fields_and_stable_double_foot_contacts.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_a_complete_embedded_cartesian_macro_movie_from_the_attained_convex_waist_and_the_true_final_marked_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_replace_the_obstructed_terminal_waist_by_a_positive_rotated_ellipse_support_while_keeping_the_actual_initial_sphere_and_macro_marks.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap.py
@@ -30,9 +32,13 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_apply_a_true_parallel_cap_with_the_waist_perimeter_restored_and_reconstruct_its_cartesian_material_two_jets_on_star_rays.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_actual_macro_clock_from_a_saved_partial_waist_preparation_with_every_rejected_curvature_foot_in_the_next_cone.py
             /topics/visible-flex-new-mechanism/scripts/r940_restore_focal_margin_on_the_attained_macro_waist_by_finite_local_physical_jets_before_advancing_its_support_time.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_entire_attained_cap_by_its_actual_waist_frame_and_return_its_signed_support_bias_to_the_final_macro_curve.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_true_normal_and_world_tangent_together_on_every_suspect_chord_of_the_repaired_contracted_initial_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_newly_measured_focal_hotspot_through_the_entire_last_interval_of_the_actual_contracted_initial_world.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_contracted_true_initial_sphere_by_rotating_its_saved_full_world_load_and_correcting_all_height_sections.py
             /topics/visible-flex-new-mechanism/scripts/r940_choose_the_real_world_height_direction_by_its_exact_gram_floor_and_guard_the_finite_surface_with_its_affine_raw_normals.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_entire_attained_fixed_metric_cap_by_a_two_dimensional_height_with_its_true_darboux_and_focal_response.py
-            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_entire_attained_cap_by_its_actual_waist_frame_and_return_its_signed_support_bias_to_the_final_macro_curve.py
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_one_actual_initial_vertical_metric_and_every_macro_waist_phase_simultaneously_by_two_affine_loewner_windows.py
             /topics/visible-flex-new-mechanism/scripts/r940_transport_the_actual_recovered_initial_world_field_through_two_nonuniform_support_segments_under_its_own_true_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_minimize_the_actual_finite_full_metric_peak_in_quaternion_orientation_with_true_focal_and_chord_contacts.py
             /topics/visible-flex-new-mechanism/scripts/r940_advance_the_attained_nonuniform_macro_waist_with_its_true_support_bias_and_local_world_hessians.py
@@ -192,48 +198,98 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16377444917/zip" > second-bias.zip
           echo "ad1568eb3fa4dc7ac455dda6175a4d8fb8429bafd7a924c5100510e5bb841861  second-bias.zip" | sha256sum --check
           python -m zipfile -e second-bias.zip auxiliary
-      - name: Restore the actual annular field and all its rejected contact regions
+      - name: Restore the independently admitted changed initial sphere
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380183838/zip" > actual-band.zip
-          echo "afb4616de427a663d7819fa105d17f523e4b8941da3f154877eac19ef5925d6e  actual-band.zip" | sha256sum --check
-          python -m zipfile -e actual-band.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16385120658/zip" > reattached-cap.zip
-          echo "9cfe8dc2919da4732d864ab772df3cd30bd01e4a793e695362715b9d7872a88b  reattached-cap.zip" | sha256sum --check
-          python -m zipfile -e reattached-cap.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16384008839/zip" > stationary.zip
-          echo "8ff84318d00ac26905489eeb66e96bb55cfc2b73a18224e60b683c9399916320  stationary.zip" | sha256sum --check
-          python -m zipfile -e stationary.zip auxiliary
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16387095890/zip" > acquired-macro.zip
-          echo "5cca678edb7dca07aabeca2ef14ceb8fbab44619141dedcdad04ce9929b4b034  acquired-macro.zip" | sha256sum --check
-          python -m zipfile -e acquired-macro.zip auxiliary
-      - name: Recover the attained parent under its independently tested signed offset
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16380670263/zip" > new-initial.zip
+          echo "4af312d105e9e24e41a10fbfb34416279ae24761051d4e4c5831593090b5825c  new-initial.zip" | sha256sum --check
+          python -m zipfile -e new-initial.zip auxiliary
+      - name: Restore the actual two-step changed-initial prefix under its own metric
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16386496985/zip" > signed-parallel.zip
-          echo "2616c072a24aa1225eadf43cc5df2d36ef38f55033fbfbcf2f9488a01c4c7bab  signed-parallel.zip" | sha256sum --check
-          python -m zipfile -e signed-parallel.zip auxiliary
-      - name: Restore verified changed-waist input
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16379948144/zip" > changed-macro-prefix.zip
+          echo "0eae5a9ba822854a13da96ad9b999c0daccf4fc620b7501e3359b8cfda0ecd5a  changed-macro-prefix.zip" | sha256sum --check
+          python -m zipfile -e changed-macro-prefix.zip auxiliary
+      - name: Recover the admitted new initial profile and the attained complete end cap
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16402530325/zip" > changed-waist.zip
-          echo "10ef183760bd152b7dd4c1770e7ca044fb72f510735cce5dbe8f89018728a08b  changed-waist.zip" | sha256sum --check
-          python -m zipfile -e changed-waist.zip auxiliary
-      - name: Match complete soft ring lengths and material speeds on the actual unit interval
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16387102223/zip" > attained-height.zip
+          echo "23935d36547e4a7ce0e74d29e16a47ef5352802e2395bff88ddabb1e6b38a2b9  attained-height.zip" | sha256sum --check
+          python -m zipfile -e attained-height.zip auxiliary
+      - name: Restore verified rejected-focal input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16393765256/zip" > rejected-focal.zip
+          echo "17aa9261150779428ae6cc3a70b96522457982b035e70d958b4ab8b0d1f422bf  rejected-focal.zip" | sha256sum --check
+          python -m zipfile -e rejected-focal.zip auxiliary
+      - name: Restore verified contracted-hessian-actual input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16398683087/zip" > contracted-hessian-actual.zip
+          echo "23c01f67604d6a25010c0c28fc3d53d09b102ad626f22db6fe54338da25fcbab  contracted-hessian-actual.zip" | sha256sum --check
+          python -m zipfile -e contracted-hessian-actual.zip auxiliary
+      - name: Restore verified new-waist input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16402530325/zip" > new-waist.zip
+          echo "10ef183760bd152b7dd4c1770e7ca044fb72f510735cce5dbe8f89018728a08b  new-waist.zip" | sha256sum --check
+          python -m zipfile -e new-waist.zip auxiliary
+      - name: Restore verified ring-prices input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16403198631/zip" > ring-prices.zip
+          echo "0b65a0f25d81186ce5c0103ff1d9b71065c0408a798d5725385c2dc2bc94270c  ring-prices.zip" | sha256sum --check
+          python -m zipfile -e ring-prices.zip auxiliary
+      - name: Restore verified attained-local-foot input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16402537013/zip" > attained-local-foot.zip
+          echo "af629a88adaa03e50c8c94d417314ba08c1b95699bd4e004c973af74da13e9cd  attained-local-foot.zip" | sha256sum --check
+          python -m zipfile -e attained-local-foot.zip auxiliary
+      - name: Verify both received physical parent reports
+        id: parents
+        run: |
+          set -eu
+          test -n "$(find auxiliary -name whole-last-arc-repaired-ordinary-and-physical-curvature-summary.json -print -quit)"
+          test -n "$(find auxiliary -name true-latitude-length-and-clock-on-the-full-new-waist-sphere.json -print -quit)"
+      - name: Construct whole closed physical tangents and jointly move the actual free height
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_match_the_actual_circumference_and_material_speed_of_every_soft_cap_latitude_in_the_changed_full_waist_movie.py
-          python r940_match_the_actual_circumference_and_material_speed_of_every_soft_cap_latitude_in_the_changed_full_waist_movie.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_close_every_material_latitude_after_rotating_its_true_horizontal_tangent_and_changing_its_physical_height_on_the_new_waist_movie.py
+          python r940_close_every_material_latitude_after_rotating_its_true_horizontal_tangent_and_changing_its_physical_height_on_the_new_waist_movie.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-initial-114-full-macro-physical-ring-length-and-material-clock-${{ github.run_id }}
+          name: new-waist-closed-physical-angular-tangents-and-free-height-${{ github.run_id }}
           path: responses/
+          retention-days: 30
+      - name: Advance the distinct contracted initial sphere past its certified rolling contact
+        if: ${{ !cancelled() && steps.parents.outcome == 'success' }}
+        run: |
+          set -eu
+          cd topics/visible-flex-new-mechanism/scripts
+          python -m py_compile r940_continue_the_actual_repaired_contracted_waist_with_its_nonzero_curvature_fields_and_stable_double_foot_contacts.py
+          python r940_continue_the_actual_repaired_contracted_waist_with_its_nonzero_curvature_fields_and_stable_double_foot_contacts.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/contracted"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: nonzero-local-world-and-stable-both-signed-feet-on-the-contracted-extension-${{ github.run_id }}
+          path: contracted/
           retention-days: 30

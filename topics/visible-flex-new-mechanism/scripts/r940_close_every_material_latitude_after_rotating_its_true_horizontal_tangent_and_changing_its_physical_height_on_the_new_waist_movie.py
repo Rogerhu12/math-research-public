@@ -52,7 +52,11 @@ class Disk:
     def physical(self,t,p):
         if t==0:return self.initial,dict(closure=0.,min_jac=1.,seam=0.,max_b=0.)
         rim,delta,delta_u=self.waist(t);Y=self.Y;U=self.U;q=self.x[:,:,2];z=self.z[:,:,2]
-        sy,ky=S(Y),K(Y);sy1,ky1=S.deriv()(Y),K.deriv()(Y);sy2,ky2=S.deriv(2)(Y),K.deriv(2)(Y)
+        # Flat polar collar: the original disk is translated by only a constant vertical vector there.
+        # This defines the actual Cartesian center without taking a polar inverse at a zero tangent.
+        eta=.982;rr=np.minimum(Y/eta,1.);on=Y<eta
+        sy=S(rr);ky=K(rr)*on;sy1=S.deriv()(rr)*on/eta;ky1=K.deriv()(rr)*on/eta
+        sy2=S.deriv(2)(rr)*on/eta**2;ky2=K.deriv(2)(rr)*on/eta**2
         f=1-sy+p[0]*ky;fy=-sy1+p[0]*ky1;fyy=-sy2+p[0]*ky2
         a=p[1]*np.sin(2*U)+p[2]*np.sin(4*U);au=2*p[1]*np.cos(2*U)+4*p[2]*np.cos(4*U)
         theta=f*delta+t*ky*a;ty=fy*delta+t*ky1*a;tyy=fyy*delta+t*ky2*a;tu=f*delta_u+t*ky*au
@@ -98,6 +102,9 @@ class Disk:
                     refYY+boundary-avg(boundary)+primitive(yy),Ty,Tu),axis=2)
         zz=self.z+np.stack((hz,hy,hu,hyy,hyu,huu),axis=2)
         xyz=np.stack((horizontal.real,horizontal.imag,zz),axis=-1)
+        north=self.y>=eta
+        if north.any():
+            xyz[north]=self.base[north].copy();xyz[north,:,0,2]+=t*p[3]
         if self.y[0]==0.:
             expect=self.base[0].copy();expect[:,[0,2,5],0]+=rim.real;expect[:,[0,2,5],1]+=rim.imag
             seam=float(abs(xyz[0]-expect).max())
@@ -145,6 +152,10 @@ def independent(W,rim,p,n):
 def main(root,aux,out):
     W=Initial(root);f,=aux.rglob('changed-true-terminal-waist-on-the-same-114-initial-sphere.json')
     accepted=json.loads(f.read_text())['selected'];rim=FromInitialWaist(W,accepted['params'])
+    base_run,=aux.rglob('true-latitude-length-and-clock-on-the-full-new-waist-sphere.json')
+    old=json.loads(base_run.read_text())
+    if old['selected_waist']['params']!=accepted['params'] or old['independent'][-1]['1.0']['focus']<6.8:
+        raise ValueError('wrong physical changed-waist parent')
     active=rim.terminal.weights>0;rim.terminal.angles=rim.terminal.angles[active];rim.terminal.weights=rim.terminal.weights[active]
     out.mkdir(exist_ok=True);name=out/'closed-physical-angular-tangents-and-free-height-on-the-actual-changed-macro-waist.json'
     info=dict(input=accepted['params'],steps=[],trials=[])

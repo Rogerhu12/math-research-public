@@ -95,7 +95,7 @@ Write the actual initial disk as $(\xi_0,z_0)$ with complex horizontal coordinat
 $$
 q=e^{i[\theta(y,u)+b_1(y)\cos u+b_2(y)\sin u]}\frac{\xi_{0,u}}{|\xi_{0,u}|}\sqrt{v_0^2-z_u^2}.
 $$
-The two real conditions $\int_0^{2\pi}q\,du=0$ produce one closed latitude. Their matrix in $b$ has columns $\int iq\cos u\,du$ and $\int iq\sin u\,du$. On a branch where this matrix is invertible, integrating $q$ with the chosen horizontal centroid yields one actual world position and $G_{uu}=g_{0,uu}$. The true waist tangent angle sets the edge value of $\theta$. At the polar limit the height, the turning angle and the reference primitive must give a regular Cartesian jet. The full remaining spectral error includes both $G_{yu}$ and $G_{yy}$.
+The two real conditions $\int_0^{2\pi}q\,du=0$ produce one closed latitude. Their matrix in $b$ has columns $\int iq\cos u\,du$ and $\int iq\sin u\,du$. On a branch where this matrix is invertible, integrating $q$ with the chosen horizontal centroid yields one actual world position and $G_{uu}=g_{0,uu}$. The true waist tangent angle sets the edge value of $\theta$. On the open collar $y>.982$ the source uses the original Cartesian surface plus a constant vertical translation. The depth cutoffs reach that collar with two zero derivatives, which supplies the polar jet without division by a vanishing tangent. The full remaining spectral error includes both $G_{yu}$ and $G_{yy}$.
 
 For the second depth jet write $q=e^{i\phi}f(D)$ with $D=(\xi_{0,u},z_{0,u},h_u)$. The only apparent third derivative is integrated as
 $$
