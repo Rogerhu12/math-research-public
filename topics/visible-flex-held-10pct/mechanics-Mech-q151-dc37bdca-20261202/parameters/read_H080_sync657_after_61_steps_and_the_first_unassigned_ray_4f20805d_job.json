@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-sync657-after-61-steps-and-the-first-unassigned-ray",
+  "script": "read_contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_after_61_steps_and_the_first_unassigned_ray_4f20805d.json",
+    "--plan-sha256",
+    "6a77be60f5bade612193004cfae37cbe90acacbaff116b0966da71331aa2d759",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

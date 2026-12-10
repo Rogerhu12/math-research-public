@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free275-after-629-step-0003-and-3858-paired-tiles",
+  "script": "read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free275_after_the_3858_blocks_and_first_three_steps_4f20805d.json",
+    "--plan-sha256",
+    "8f51f9aa590fee0737bf8f540dcc4ed2934b11306910b7ca9199f03376c7ec8e",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

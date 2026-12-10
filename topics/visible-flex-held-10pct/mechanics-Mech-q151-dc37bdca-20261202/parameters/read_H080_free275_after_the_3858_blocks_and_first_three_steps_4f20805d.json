@@ -1,0 +1,31 @@
+{
+  "schema": "q151-H080-neighbour-coordinate-readback-v1",
+  "entry": [
+    "scripts/read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
+    "a8945f8cef80662faa5a3f349d60460cf2e56f124d468e5b4b595398c0d72540"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free275_after_629_step_0003_and_3858_tiles_4f20805d.json",
+    "3ddb9c6796695a03a07081cb5c91372a53a56e153a3646f17475e2974753a3c5"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free275_after_629_step_0003_and_3858_tiles_4f20805d_job.json",
+    "32a7b436ad17cdfdfa0eee627d4c93d5573f1a7f7d9e32e5eb8adfa42eb91f8e"
+  ],
+  "expected_execution": [
+    48568599335,
+    149230223598,
+    "b44fc1bdaac883d089d9a14a01b203d9f4d84e27"
+  ],
+  "archive": {
+    "run_id": 48568599335,
+    "job_id": 149230223598,
+    "source_commit": "b44fc1bdaac883d089d9a14a01b203d9f4d84e27",
+    "archive_id": 16444638269,
+    "archive_name": "q151-extension-48568599335-1-H080-free275-after-629-step-0003-and-3858-paired-tiles",
+    "archive_bytes": 233799509,
+    "archive_sha256": "ff64341d32bc9eac363e076f7fdc3c37920ea3849f8ea55bd28899c87d0b8e32"
+  },
+  "solver_step": "failure",
+  "reader_case": "read-H080-free275-after-629-step-0003-and-3858-paired-tiles"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "q151-H080-sync657-saved-basis-positive32-readback-v1",
+  "entry": [
+    "scripts/read_contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
+    "1bdc2afe1d3f7cc8603e342393c5ccc8562518fcbcab056f5c44556cba0b9d4a"
+  ],
+  "producer": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_sync657_first_unassigned_shifted_TOTAL_ray_after_625_4f20805d_job.json",
+    "f0f1147909a76ae1a511b1274a9bf824ef31d4eef22e2b2be6da1e1883cca3cd"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "expected_execution": [
+    48569400177,
+    149233084584,
+    "23ba42d51e43d01e48f5ff46067c3ee3eba32f45"
+  ],
+  "archive": {
+    "run_id": 48569400177,
+    "job_id": 149233084584,
+    "source_commit": "23ba42d51e43d01e48f5ff46067c3ee3eba32f45",
+    "archive_id": 16446002698,
+    "archive_name": "q151-extension-48569400177-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_bytes": 165463040,
+    "archive_sha256": "4c4b9ed65e914b171dc03a67c0f164b569499d5909fc8247ad4651410c22c224"
+  },
+  "original_step_conclusions": {
+    "7": "failure",
+    "10": "success",
+    "11": "success",
+    "12": "failure"
+  },
+  "reader_case": "read-H080-sync657-after-61-steps-and-the-first-unassigned-ray",
+  "execution_bridge_schema": "q151-read-H080-sync657-local-scale-and-same-ray-audit-v1",
+  "execution_wrapper": [
+    "scripts/contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
+    "57819f5c3f71f1fa09fa9201d304031d9c3d4d5d6822f9fa47f12a096c259afd"
+  ],
+  "execution_plan": [
+    "parameters/contact_H080_sync657_first_unassigned_shifted_TOTAL_ray_after_625_4f20805d.json",
+    "11a4efb936cbf1ad1e8b1123b635c5aa90936996465071a6eefd0f7fe4118ff8"
+  ],
+  "delegate_reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ]
+}

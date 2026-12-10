@@ -1,25 +1,33 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 741,
+  "batch": 742,
   "jobs": [
     {
-      "name": "H040-return105-644-coordinates-on-six-positive-material-windows",
-      "script": "compare_H040_fixed_sync_return105_original_644_field_with_650_on_six_positive_material_windows_4f20805d.py",
+      "name": "read-H080-free275-after-629-step-0003-and-3858-paired-tiles",
+      "script": "read_H080_neighbours_and_verify_each_registered_later_parent_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/compare_H040_fixed_sync_return105_original_644_field_with_650_on_six_positive_material_windows_4f20805d.json",
+        "{task}/parameters/read_H080_free275_after_the_3858_blocks_and_first_three_steps_4f20805d.json",
         "--plan-sha256",
-        "f66a02f13249c6d192c9dd62f8669617c63a281a24fa346db3162d0894fc7d90",
-        "--cache",
-        "{cache}",
+        "8f51f9aa590fee0737bf8f540dcc4ed2934b11306910b7ca9199f03376c7ec8e",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-sync657-after-61-steps-and-the-first-unassigned-ray",
+      "script": "read_contact_H080_sync657_resume_61_steps_and_initialize_the_first_unstored_ray_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_sync657_after_61_steps_and_the_first_unassigned_ray_4f20805d.json",
+        "--plan-sha256",
+        "6a77be60f5bade612193004cfae37cbe90acacbaff116b0966da71331aa2d759",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]
