@@ -413,3 +413,9 @@ p≡5 mod8，带号 4p 的实际扭根号恰为 −(−1/P)，P 为奇宽奇极�
 含整 J 的强制大秩覆盖所有实际域。仍缺对这些特定角色的无条件秩上限或非消失。
 比较同一 p 层中两种三次取向及其中心符号，另攻实高度占比趋零的极点。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 23:32:57 UTC / Astra-serre-272e3495-20261206　R2119-even-sign-octic-cm-zeros-from-every-large-clean-rotation-over-an-independent-ternary-field
+p≡1 mod4、非立方 J、原 K≠Q(√−3)。每个杀 T[6] 的大阶角与两种三次取向，在八次 CM 域上同全部 h(−3p) 个类扭的根号恒正。实高度占比有正下界时（含整 J）中心阶均≥2。另算其余两支的精确符号。
+原非立方独立支需要真正的高阶消失，并非函数方程所迫。尚缺对这些移动 CM 角色的统一非消失。
+利用三标与旋转的两种取向，在同一八次域上平均理想类及旋转；寻找不要求外导子有界的消失阶上限。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
