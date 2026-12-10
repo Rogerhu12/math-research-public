@@ -235,3 +235,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [真北外延上的法向纬圆与完整正盘](results/R634-a-round-normal-cut-and-a-whole-receiver-beyond-the-northern-turn.md)同一法向圆的角对应尚须吻合，窄层仍须验 reach。
 
 [真外延两条固定材料纬圈同时进开半球](results/R634-two-actual-parallel-cuts-with-hemispherical-normal-data.md)球冠空间匹配与短层 reach 尚待。
+
+[两真实纬口的单侧弱 Darboux 接合判据](results/R634-a-one-sided-weak-darboux-test-on-both-actual-parallels.md)所需的同一试高度和单侧边界界仍待构造。

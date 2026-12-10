@@ -309,3 +309,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 真北外延上的法向纬圆与完整正盘](results/R634-a-round-normal-cut-and-a-whole-receiver-beyond-the-northern-turn.md)，新径向正翼沿非平行截线恰到法向高度.52，材料边界严格凸，同一度量整盘实现该圆域。
 
 - **已证明** [R634 真外延两条固定材料纬圈同时进开半球](results/R634-two-actual-parallel-cuts-with-hemispherical-normal-data.md)，从原带和两真领出发改外度量，新纬圈坡率.46/.59，法向高度分别>.299/.021，可接完整球冠度量。
+
+- **已证明** [R634 两真实纬口的单侧弱 Darboux 接合判据](results/R634-a-one-sided-weak-darboux-test-on-both-actual-parallels.md)，固定真实高度，W²,² 单侧行列式和向外导数界已足够，自动跨缝光滑；也可用有共同界的弱逼近。
