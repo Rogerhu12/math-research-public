@@ -208,7 +208,7 @@ jobs:
           16426989242 1b1336f4a84360496e16c2224a274635471321c83690b78e541ac43b684e1cf1 auxiliary'''.splitlines()
           items=[line.split() for line in manifest]
           items+=[(str(z['id']),z['sha256'],'auxiliary') for z in cfg['additional_physical_archives']]
-          if len(items)!=54+{'angles':1,'height':2,'fibers':3,'star':2,'radial':4}[cfg['stage']]:raise ValueError('unexpected physical coefficient sets')
+          if len(items)!=54+{'angles':1,'height':2,'fibers':4,'star':2,'radial':5}[cfg['stage']]:raise ValueError('unexpected physical coefficient sets')
           for u,dest_hash,dest in items:
               if not u.isdecimal() or len(dest_hash)!=64 or any(x not in '0123456789abcdef' for x in dest_hash):
                   raise ValueError('invalid archived physical data')
