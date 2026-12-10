@@ -323,3 +323,5 @@
 - R940 [空间腰的同极三次数与水平层](results/R940-one-spatial-waist-has-a-common-pole-with-three-positive-boundary-degrees-and-horizontal-geodesic-waists-retain-a-negative-first-jet-area-on-thin-bands.md)。两个必现交点簇的支撑值倒序，排除该口的直接双镜正径填盘。
 
 - [Full world two-jet approximation with exact terminal marks](results/R940-finitely-many-projected-levels-preserve-terminal-marks-in-a-spatially-complete-search-of-the-closed-torus.md). A finite projection protects the endpoint witnesses in a complete physical displacement space.
+
+- R940 已证明 [双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
