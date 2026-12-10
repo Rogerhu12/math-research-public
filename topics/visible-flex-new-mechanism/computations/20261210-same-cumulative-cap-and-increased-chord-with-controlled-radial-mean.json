@@ -1,0 +1,36 @@
+{
+  "repair_state": "restored-actual-twelve-step/actual-final-factored-continuation-state.npz",
+  "repair_state_sha256": "c515277c1d497814f6dde1618d3bb6aae365cd3c9c68391e0fc6891d12290e7a",
+  "prior_state": "restored-four/actual-next-nested-cartesian-state.npz",
+  "prior_sha256": "ccb7da7df540721e7678081971e200f30a70309b5994a867134b92327751d523",
+  "basis": [
+    80,
+    12
+  ],
+  "steps": 8,
+  "damp": [
+    1e-10,
+    1e-8,
+    0.000001
+  ],
+  "gains": [
+    0.00015,
+    0.0005,
+    0.001,
+    0.002,
+    0.005,
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.52,
+    0.7
+  ],
+  "columns": 192,
+  "rows": 373,
+  "trial": "before-radial-fix/reflected-physical-positions.npz",
+  "trial_sha256": "33ed23532bd7eda276189fb65d74f3eaa9fe0eb8418a3ad81e91fa543c402101",
+  "gamma": 0.0007
+}
