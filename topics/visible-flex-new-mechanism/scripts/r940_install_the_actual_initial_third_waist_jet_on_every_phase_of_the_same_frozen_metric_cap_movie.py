@@ -162,8 +162,8 @@ def main(root,out):
     report,=root.rglob('actual-complete-selected-global-cap-movie.json')
     hist=json.loads(report.read_text())
     phases=np.unique(np.r_[np.linspace(0,1,17),phases,join,[r['s'] for r in hist['final']]])
-    windows=[(.002,.025),(.007,.06),(.015,.10),(.025,.16),(.04,.21)]
-    yy=np.unique(np.r_[0.,2.**-np.arange(11,19),np.arange(77)/77,
+    windows=[(2.**-14,2.**-11),(2.**-13,2.**-10),(2.**-12,2.**-9),(2.**-11,2.**-8),(2.**-10,2.**-7),(.001,2.**-6)]
+    yy=np.unique(np.r_[0.,2.**-np.arange(11,20),np.arange(77)/77,
         (np.arange(81)+.371)/81,1-3.5e-7,sites[:,0],
         np.concatenate([np.linspace(0,b,45) for a,b in windows]),[q[0] for q in windows]])
     yy=yy[np.r_[True,np.diff(yy)>2e-11]]
@@ -177,8 +177,9 @@ def main(root,out):
     rows=[[] for q in range(1+len(windows))]
     us=us.astype(float)
     X0=M.left
-    trace0=[trace(M,X0,2.**-i) for i in (13,14,15,16,17)]
+    trace0=[trace(M,X0,2.**-i) for i in (15,16,17,18,19)]
     rimtest={}
+    # All finite differences for the narrowest literal plateau must lie in its constant part.
     independent=[]
     waist_two=0.
     for p,s in enumerate(phases):
@@ -201,7 +202,7 @@ def main(root,out):
             if p==len(phases)-1 and k==1:
                 g0,gt,A,_,_=rim(M.previous.p,us,M.end)
                 expected=[np.einsum('nij,nj->ni',A,q) for q in trace0]
-                diff=[float(abs(trace(M,W,2.**-i)-val).max()) for i,val in zip((13,14,15,16,17),expected)]
+                diff=[float(abs(trace(M,W,2.**-i)-val).max()) for i,val in zip((15,16,17,18,19),expected)]
                 rimtest=dict(initial_abs_each_world_component=np.abs(trace0[-1]).max(axis=0).tolist(),initial_reference_consecutive_changes=[float(abs(a-b).max()) for a,b in zip(trace0,trace0[1:])],installed_third_jet_residuals=diff)
     ranked=[]
     for k,r in enumerate(rows):
@@ -209,14 +210,15 @@ def main(root,out):
         ranking=(max(0.,guards[0]-1.,guards[2]-1.00001,.99999-guards[3],-guards[1]),peak)
         if k:ranked.append((ranking,k))
         print('ACTUAL THIRD WAIST COLLAR',k,metrics(r),flush=True)
-    _,best=min(ranked)
-    result=dict(parent=meta['best'],end=M.end,genuine_initial_D_bound=world.D,
+    eligible=[k for (violation,peak),k in ranked if violation<1e-9]
+    best=min(eligible,key=lambda k:(metrics(rows[k])[0],-windows[k-1][0])) if eligible else min(ranked)[1]
+    result=dict(parent=meta['best'],held_geometry_pass=bool(eligible),end=M.end,genuine_initial_D_bound=world.D,
         radius=M.r,windows=windows,chosen=windows[best-1],geometry_and_metric=[metrics(r) for r in rows],
         phases=phases.tolist(),spatial_shape=M.shape,waist=rimtest,maximum_existing_two_jet_change=waist_two,
         collar_metric_identity=np.max(independent,axis=0).tolist(),
         worst=max(rows[best],key=lambda q:q['peak']),terminal=rows[best][-1])
     (out/'actual-third-waist-jet-collar-on-the-same-initial-metric.json').write_text(json.dumps(result))
-    np.savez_compressed(out/'selected-literal-third-waist-jet-movie.npz',window=windows[best-1],parent=C,centers=M.P.centers,tstop=M.end,D0=world.D)
+    np.savez_compressed(out/('selected-literal-third-waist-jet-movie.npz' if eligible else 'narrow-candidate-requiring-geometric-repair.npz'),window=windows[best-1],parent=C,centers=M.P.centers,tstop=M.end,D0=world.D)
     print('SELECTED LITERAL COLLAR',json.dumps(result),flush=True)
 
 if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]))

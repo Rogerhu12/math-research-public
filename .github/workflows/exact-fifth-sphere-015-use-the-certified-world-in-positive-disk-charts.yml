@@ -1,4 +1,4 @@
-name: Install and price the third waist jet of the true retained cap movie
+name: Repair only the unresolved transitions away from the exact third waist jet
 on:
   push:
     paths:
@@ -110,6 +110,6 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-literal-third-waist-jet-and-full-cap-price-${{ github.run_id }}
+          name: narrow-physical-transition-on-the-actual-global-cap-world-${{ github.run_id }}
           path: responses/
           retention-days: 30
