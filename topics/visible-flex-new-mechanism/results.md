@@ -279,3 +279,5 @@
 - R940 已证明：[字面闭球接缝](results/R940-a-single-literal-C2-closed-reference-from-the-propagated-waist-and-the-signed-polar-lift-without-an-FFT-seam.md)：未精化也可保真圆弧和全部二喷；新实际Gram与全时管须重价。
 
 - R940 已证明：[多层配对](results/R940-every-regular-nonzero-translation-level-requires-one-noncrossing-matching-paying-all-supports-on-each-pair.md)。
+
+- R940 已证明：[肩内极值](results/R940-the-polar-translation-zero-is-a-critical-point-of-one-angular-scalar-and-negative-index-locates-a-real-saddle.md)：若外绕−1、极绕≥3、其余零点正则，须至少4个真实负曲率极值。
