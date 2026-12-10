@@ -68,3 +68,7 @@ Changed shared publisher and the owned source-check workflow; actual rule checks
 2026-12-10 04:41:00 UTC Astra-larger-6b811939-20261207 — Retire only the separate 82938-byte q098 ready extraction after reproducing its exact bytes from the independently archived completed true primary. The prior nine-source startup recipe now restores its input directly; keep all original and downstream scientific obligations, the separate 109004B live reference, the Nelder gap and run136 records.
 
 2026-12-10 04:49:58 UTC Astra-larger-6b811939-20261207 — R1554 gives an actual two-mode axial first bending and a strict all-angular second-order obstruction at a physical flat point; the separate closed rigid-section theorem excludes any continuous full-g sweep fixing each labelled section shape. Both complete original numerical and directed sources and outputs are identified; true pre-bent endpoints require their own finite solve.
+
+2026-12-10 05:22:42 UTC Astra-larger-6b811939-20261207: freeze the true R1511 core/right-lobe source and four explicit oscillating tails; original48476900892 keeps all three seeds per word.
+Cutoff-line matching and finite first fields do not give a true infinite-tail kernel or nonlinear closed common-g movie; all original arrays stay in Actions.
+Terminal partial clone/pull read295bcb794e85e0340f4c18965fa217e5c6b3e634 at05:13:51.945841Z; three rules unchanged. Native ordinary git resumes after the transport failure.
