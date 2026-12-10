@@ -21,3 +21,9 @@
 原全边界Cauchy微分的每个annulus residue等真实cylinder质量；away-Hecke方程保留每old state的mass修正。原F′精确读固定CM端点(∞,0)积分；各split辅助素给互异CM divisor的固定有理函数tuple，但其period仍服从同一Hecke标量。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
 
 实际同步：2026-12-10 04:55:12 UTC，Actions run 48475543881 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **8665944c02f8d7d8fcba6ad01e8fedc6b56dc030**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1572补证：The split ordinary boundary and the same global Robert class
+
+同一固定144有向旧向量给真ordinary有界边界；primitive row标记、双Euler、Gauss尺度及Artin逆向保留，整个Θ等unit倍原Hsieh ++系列。AH global localization注入与两真实regulator给augmentation DVR中z_Rob=UΘκ的全局类等式；首导和κ底层非零仍待证。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
+
+实际同步：2026-12-10 04:55:15 UTC，Actions run 48475543881 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a2015b7e69f068cca66306b68f1609c23456fa8e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
