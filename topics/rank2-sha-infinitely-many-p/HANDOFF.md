@@ -47,3 +47,9 @@ opposite单位时，真648标记的diamond Θ_n(d)=χ_K(d)d³整商同构H¹(K,W
 正确Eisenstein比值的两向全局复形由固定K₅、K₃及对偶控制。原648点的Robert单位范数与固定cyclotomic K₃调节子均生成匹配的一向Λ直线。真正严格X扣除一维MW后才是V_p Sha；原cup须生成整个X对偶，单行本原性不够。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
 
 实际同步：2026-12-10 08:21:39 UTC，Actions run 48503833203 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9ad9cd7b9a0aea82743ca8a17782d6bedf4b3f2e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1579补证：The exact Stickelberger multiplier and fixed motivic specialization of the 648 point norm
+
+原椭圆单位的cyclotomic范数在ω⁻¹分量对圆单位的真倍率为带标记及旧Euler修正的Stickelberger元；特殊化为(s²−s⁻²)(1−p)²/450倍固定K₃调节子。原逆椭圆系数在范数核上非平凡，不能据此推出原cup秩界。[完整证明](results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md)。
+
+实际同步：2026-12-10 08:21:42 UTC，Actions run 48503833203 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f63ef5c7a6eb01d4d72290d7edc69ec7fd092f6b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
