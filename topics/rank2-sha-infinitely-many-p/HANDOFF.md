@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9ddb76986f137218da0e325e3c77a8e7f972cd1a
+最近读过的提交：4b5e2d304928e051d56c05bfe2bded0d3e709d12
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1780：The second moment in every fixed angular progression and a common denominator of the original CM inverse jet
-
-固定可取角进度内原 Fock 质量的二阶矩给真非零系数计数，同一 CM 逆差分在 Néron 坐标的公共分母有二次除以对数的高度下界。[完整证明](results/R1780-the-second-moment-in-every-fixed-angular-progression-and-a-common-denominator-of-the-original-cm-inverse-jet.md)。
-
 ### R1781：The third matrix equation and both inverse difference denominators at every large prime
 
 实际点矩阵的三阶方程和添行插值给所有大素数上的两个分母公式。当一次行在点面上为零时，二矩精确读出旧负号中的含量。[完整证明](results/R1781-the-third-matrix-equation-and-both-inverse-difference-denominators-at-every-large-prime.md)。
@@ -43,3 +39,7 @@
 ### R1783：The two marked moments as periods of integral classes at one fixed Bianchi level
 
 同一批 Bianchi 群整同调类上有限个固定泛函读出两枚原标记矩，参考平移项在所需精度消失，单列只需对数次欧氏除法。[完整证明](results/R1783-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)。
+
+### R1784：Two weights on one pair of conductors extract the same multiple of every supersingular vertex
+
+任意指定有限个大素数幂共用一个超奇异图与两个导子。一次权和二次权在同一图商中生成两符号的原标量倍，可提取每个顶点的同一倍数。[完整证明](results/R1784-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)。

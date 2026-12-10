@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1784（Two weights on one pair of conductors extract the same multiple of every supersingular vertex）**。任意指定有限个大素数幂共用一个超奇异图与两个导子。一次权和二次权在同一图商中生成两符号的原标量倍，可提取每个顶点的同一倍数。[完整证明](results/R1784-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)。
+
 - **R1783（The two marked moments as periods of integral classes at one fixed Bianchi level）**。同一批 Bianchi 群整同调类上有限个固定泛函读出两枚原标记矩，参考平移项在所需精度消失，单列只需对数次欧氏除法。[完整证明](results/R1783-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)。
 
 - **R1782（Finite Fock Gram bounds on simultaneously growing native progressions of the original theta moments）**。原 theta 各旋转的 Gram 矩在同时增长的进度上有双边估计，可在多个研究素数的共同行上选出真非零子式。[完整证明](results/R1782-finite-fock-gram-bounds-on-simultaneously-growing-native-progressions-of-the-original-theta-moments.md)。
