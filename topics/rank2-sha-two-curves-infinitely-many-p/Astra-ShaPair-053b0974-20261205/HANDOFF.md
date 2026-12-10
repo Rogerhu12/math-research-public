@@ -38,14 +38,18 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 [全证](results/R57-452.md)。辅助惰素数 q 给出与 p 无关的有理模符号乘积。其阶中每个充分大的普通素因子都证明原主部有限，且得到长度上界。
 
+## R453 — 移位二次型筛给出的共同恒等式
+
+[全证](results/R57-453.md)。若只有有限个普通 p 成功，两乘积在一族每量级至少 X/(log X)^(3/2) 个的辅助素数上都等于 1，还能附加固定的相容同余。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-终端恢复后再次中断，暂用小文本同步。
+两次中断后已恢复终端，同步至新工作区。
 
-下一步：用移位二次型筛把所有未知普通素数的约束同时施于同一族 q。
+下一步：去掉分裂限制，先证惰性研究素数处的二变量原始性。
 
-最近读点：678513c1b1b8265f7bd9ce4b801df496d7342b67
+最近读点：31b76ad9d47d351ad8ffdcc5229b1675581e0dd5
