@@ -1,4 +1,4 @@
-name: Correct the full attained sphere by monotone height changes in true finite metric and focal cones
+name: Reprice the saved complete cap worlds at their actual input diameter and solve the finite height pencils
 on:
   push:
     paths:
@@ -8,6 +8,11 @@ permissions:
   actions: read
 jobs:
   respond:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        task: [waist, initial, height]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
@@ -18,6 +23,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_reprice_the_attained_nonuniform_waist_trajectories_at_the_sharpened_actual_initial_diameter_and_search_the_first_new_contact.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_new_single_initial_cap_fields_by_shrinking_the_saved_common_rotated_displacements_under_the_true_initial_diameter.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_repaired_cap_with_positive_vertical_stretches_in_exact_gram_and_convex_finite_focal_pencils.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_true_macro_waist_support_velocity_without_moving_its_four_axis_marks_and_continue_the_complete_clamped_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards.py
@@ -161,7 +168,28 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16374951499/zip" > fresh.zip
           echo "b632a9f583151284d7b1d0ff505219dda8e05df815cf238b58cc36ab4eb45c0b  fresh.zip" | sha256sum --check
           python -m zipfile -e fresh.zip auxiliary
-      - name: Fit the complete metric and both signs of actual curvature on the repaired one-initial-metric cap
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16376555519/zip" > diameter-support.zip
+          echo "2627dbd687c80471f5ac27e538384ff041ea20fa0dcf7496c6469a48f02beb98  diameter-support.zip" | sha256sum --check
+          python -m zipfile -e diameter-support.zip auxiliary
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16376425695/zip" > common-fields.zip
+          echo "b0ca607fd49947d6f73265f548a424591668cb7d0640e312527e0d6b3c409dba  common-fields.zip" | sha256sum --check
+          python -m zipfile -e common-fields.zip auxiliary
+      - name: Measure the saved physical support directions against new diameter and true contacts
+        if: matrix.task == 'waist'
+        run: |
+          set -eu
+          cd topics/visible-flex-new-mechanism/scripts
+          python -m py_compile r940_reprice_the_attained_nonuniform_waist_trajectories_at_the_sharpened_actual_initial_diameter_and_search_the_first_new_contact.py
+          python r940_reprice_the_attained_nonuniform_waist_trajectories_at_the_sharpened_actual_initial_diameter_and_search_the_first_new_contact.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Recover admissible finite initial and whole-movie fields on the original saved directions
+        if: matrix.task == 'initial'
+        run: |
+          set -eu
+          cd topics/visible-flex-new-mechanism/scripts
+          python -m py_compile r940_recover_new_single_initial_cap_fields_by_shrinking_the_saved_common_rotated_displacements_under_the_true_initial_diameter.py
+          python r940_recover_new_single_initial_cap_fields_by_shrinking_the_saved_common_rotated_displacements_under_the_true_initial_diameter.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Solve the finite corrected Gram curvature and support cones on the real closed movie
+        if: matrix.task == 'height'
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
@@ -170,6 +198,6 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: exact-finite-vertical-cap-with-its-original-initial-metric-${{ github.run_id }}
+          name: sharp-diameter-whole-sphere-${{ matrix.task }}-${{ github.run_id }}
           path: responses/
           retention-days: 30

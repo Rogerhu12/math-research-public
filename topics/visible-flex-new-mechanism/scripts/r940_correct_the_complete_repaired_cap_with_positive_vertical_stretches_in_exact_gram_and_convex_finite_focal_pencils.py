@@ -17,10 +17,13 @@ class Profile:
         n=len(self.knots)-4
         coeff=np.eye(n)[:,3:-2];coeff[-2:,-1]=1
         self.B=BSpline(self.knots,coeff,3);self.Bd=self.B.derivative()
-        self.n=coeff.shape[1]
+        self.n=coeff.shape[1];self.anti=self.B.antiderivative()
     def basis(self,z):
         q=np.clip(abs(z),self.knots[3],self.knots[-4])
         return self.B(q),self.Bd(q)*np.sign(z)[...,None]
+    def integral_basis(self,z):
+        z=np.abs(z);q=np.clip(z,self.knots[3],self.knots[-4])
+        return self.anti(q)-self.anti(self.knots[3])+np.maximum(z-self.knots[-4],0)[...,None]*self.B(self.knots[-4])
     def time(self,t):
         j=int(np.clip(np.searchsorted(self.t,t,side='right')-1,0,len(self.t)-2))
         a=np.clip((t-self.t[j])/(self.t[j+1]-self.t[j]),0.,1.)
@@ -61,7 +64,7 @@ class Slice:
         H=np.einsum('nij,nj->ni',X[:,3:],N)
         II=np.stack((H[:,0],H[:,1],H[:,1],H[:,2]),axis=-1).reshape(-1,2,2)
         E=L@T;self.A=E@E.swapaxes(-1,-2);self.P=outer(E[:,:,2]);self.B=L@II@L.swapaxes(-1,-2)
-        self.nz=N[:,2];self.z=X[:,0,2]
+        self.nz=N[:,2];self.z=X[:,0,2];self.b=(X[:,0,:2]*N[:,:2]).sum(axis=1)
     def evaluate(self,prof,c,r):
         w,g=prof.basis(self.z);v=1+w@c;d=g@c
         G=self.A+(v-1)[:,None,None]*self.P;L=inverse_frame_from_gram(G)
@@ -72,7 +75,7 @@ def inverse_frame_from_gram(G):return np.linalg.inv(np.linalg.cholesky(G))
 
 class Table:
     def __init__(self,M,P,n,m,times,shift):
-        self.M=M;self.prof=P;self.ts=np.asarray(times);self.r=M.S.world.D/10
+        self.M=M;self.prof=P;self.ts=np.asarray(times);self.r=M.working_radius
         y,u=np.meshgrid(np.unique(np.r_[0.,(np.arange(n)+shift)/n,np.arange(4,512,17)/512,.029998956703125,.3559217059375,1-4e-7]),
             np.unique(np.r_[(np.arange(m)+shift*.39)*2*np.pi/m,4.377176546121357,1.7989391243709782,4.747598626718759]),indexing='ij')
         self.y=y.ravel();self.u=u.ravel();data=[[] for t in self.ts]
@@ -104,10 +107,14 @@ def propose(P,C,worksets,radius):
     for table,indices in worksets:
         for j,(t,inds) in enumerate(zip(table.ts,indices)):
             if t==0:continue
+            inds=np.asarray(sorted(inds),dtype=int)
             o=table.rows[j];wt=P.time(t);c=wt@C
             w,d=P.basis(o.z[inds]);cur=1+w@c;der=d@c
             vv=wt[None,:,None]*w[:,None,:];vd=wt[None,:,None]*d[:,None,:]
             A,B,z,nz=o.A[inds],o.B[inds],o.P[inds],o.nz[inds]
+            integrated=P.integral_basis(o.z[inds])
+            gl=max(.42,1+min(0.,c.min())-radius);gu=min(1.6,1+max(0.,c.max())+radius)
+            hs=1/(np.sqrt(gl)+np.sqrt(gu));intercept=np.sqrt(gl)-hs*gl
             for i in range(len(inds)):
                 H=A[i]+(cur[i]-1)*z[i];R=H-np.eye(2)
                 vals=vv[i].ravel();dv=vd[i].ravel()
@@ -118,9 +125,19 @@ def propose(P,C,worksets,radius):
                 slope=(s(hi)-s(lo))/(hi-lo);ell=s(lo)+slope*(v-lo)
                 for sign in (-1,1):
                     rr=sign*table.r
-                    m=ell*H+rr*(v*B[i]+.5*der[i]*nz[i]*z[i])
-                    D=slope*H+ell*z[i]+rr*B[i]
+                    m=ell*(A[i]-z[i])+v*s(v)*z[i]+rr*(v*B[i]+.5*der[i]*nz[i]*z[i])
+                    ds=(2*(1-a)*v+a)/(2*s(v))
+                    D=slope*(A[i]-z[i])+(s(v)+v*ds)*z[i]+rr*B[i]
                     cone(m,np.stack((D,.5*rr*nz[i]*z[i])),np.stack((vals,dv)),kg)
+                height=o.z[inds[i]];horizontal=o.b[inds[i]]
+                zn=np.sign(height)*nz[i];L=abs(height)
+                bi,bs=(intercept,hs) if horizontal>=0 else (.5,.5)
+                zi,zs=(intercept,hs) if zn>=0 else (.5,.5)
+                den=np.sqrt((1-a)*v+a);rate=(1-a)/(2*den)
+                Iz=L+integrated[i]@c
+                sup=horizontal*(bi+bs*v)+zn*(zi*L+zs*Iz)-table.r*den
+                dSup=(horizontal*bs-table.r*rate)*vals+zn*zs*(wt[:,None]*integrated[i]).ravel()
+                put(np.r_[-dSup,0.,0.][None],[sup],clarabel.NonnegativeConeT(1))
             A,Z=table.poles[j]
             for k in range(P.n):
                 vals=np.zeros_like(C);vals[:,k]=wt
@@ -175,14 +192,17 @@ def independent(M,P,T,C,takeballs):
             if raw>=1.000003:
                 if initball is None:initball=scan(guard,0.,T.left,T.y,T.u,guard.seam(0.),True)
                 fixed=scan(guard,float(t),Y,T.y,T.u,guard.seam(t),True)
-                row['corrected_ordinary']=max(fixed['stable'],initball['stable'])
+                row['corrected_ordinary']=max(fixed['stable'],initball['stable'])*T.r/(M.S.world.D/10)
             else:row['corrected_ordinary']=raw
         rows.append(row)
     if highest>4e-8 or checked>8e-10:raise ArithmeticError(('independent world versus finite pencils or height integral',highest,checked))
     return rows,checked,highest
 
 def main(root,aux,out):
-    out.mkdir(exist_ok=True);M=Movie(root,aux);P=Profile(input_controls(M))
+    out.mkdir(exist_ok=True);M=Movie(root,aux);M.working_radius=.206213
+    from r940_release_one_actual_initial_metric_on_the_repaired_whole_forward_cap_movie_with_integral_rolling_chord_guards import report
+    if report(aux,'directed-initial-diameter-and-two-measured-focal-thresholds.json')['physical_initial_upper']>=10*M.working_radius:raise ArithmeticError('initial diameter gate')
+    P=Profile(input_controls(M))
     C=np.zeros((len(P.t)-1,P.n));W=Table(M,P,19,31,P.t,.257)
     ht=np.unique(np.r_[P.t,(P.t[1:]+P.t[:-1])/2,.15975,.160194809375])
     H=Table(M,P,25,37,ht,.649)
