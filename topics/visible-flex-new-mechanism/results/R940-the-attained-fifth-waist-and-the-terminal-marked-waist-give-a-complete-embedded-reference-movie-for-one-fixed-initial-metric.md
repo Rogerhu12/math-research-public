@@ -88,3 +88,17 @@ $$
 This identity also holds at $C^2$ regularity by local smoothing with $v$ bounded away from zero. In the continuum the circumferential Gram entry equals the initial value on the full-amplitude annulus. At thirteen independent times its relative discrepancy on the material grid was at most $1.34\times10^{-15}$. The independently differentiated physical position at 513 angles gave relative first-depth error below $4.72\times10^{-9}$ and second-depth error below $1.13\times10^{-4}$.
 
 At the terminal time the full-amplitude world had relative three-entry spectral error $1.1358071$, focus $6.858578$, ordinary-ball price $2.462227$ and opposite-center ratio $.566122$. The original uncorrected movie gave spectral error $1.1041904$ and the same limiting geometric prices. At $t=5/12$ the focal price was already $1.146371$. Of the five tested amplitudes $0,1/4,1/2,3/4,1$, the full-interval objective selected zero. This rules out advancing by this single circumferential correction and identifies the remaining radial speed and shear on the actual changed-waist world.
+
+### Closed horizontal tangent primitives with a free physical height
+
+Write the actual initial disk as $(\xi_0,z_0)$ with complex horizontal coordinate. Prescribe a $C^2$ height $z=z_0+h(y,u)$ and let $v_0^2=|\xi_{0,u}|^2+z_{0,u}^2$. For $v_0^2-z_u^2>0$ and $\xi_{0,u}\ne0$, set
+$$
+q=e^{i[\theta(y,u)+b_1(y)\cos u+b_2(y)\sin u]}\frac{\xi_{0,u}}{|\xi_{0,u}|}\sqrt{v_0^2-z_u^2}.
+$$
+The two real conditions $\int_0^{2\pi}q\,du=0$ produce one closed latitude. Their matrix in $b$ has columns $\int iq\cos u\,du$ and $\int iq\sin u\,du$. On a branch where this matrix is invertible, integrating $q$ with the chosen horizontal centroid yields one actual world position and $G_{uu}=g_{0,uu}$. The true waist tangent angle sets the edge value of $\theta$. At the polar limit the height, the turning angle and the reference primitive must give a regular Cartesian jet. The full remaining spectral error includes both $G_{yu}$ and $G_{yy}$.
+
+For the second depth jet write $q=e^{i\phi}f(D)$ with $D=(\xi_{0,u},z_{0,u},h_u)$. The only apparent third derivative is integrated as
+$$
+\int_0^u e^{i\phi} f'(D)\,\partial_v B\,dv=[e^{i\phi}f'(D)B]_0^u-\int_0^u e^{i\phi}\{i\phi_v f'(D)B+f''(D)[D_v,B]\}\,dv,
+$$
+where $B=(\xi_{0,yy},z_{0,yy},h_{yy})$. Thus only two physical derivatives enter both closure differentiations and the independent world-jet reconstruction. The implementation restores the exact initial and selected terminal waist primitives before integrating the residual, and checks both seam jets and the real closure Jacobian at every sampled latitude.
