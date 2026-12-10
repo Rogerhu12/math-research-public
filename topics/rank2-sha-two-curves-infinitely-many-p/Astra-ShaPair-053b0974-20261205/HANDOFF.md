@@ -44,14 +44,18 @@ R407–410：真比值与任一固定移位逃出所有代数曲线；高度计�
 
 [全证](results/R57-four-hundred-nineteenth-supplement-exact-square-classes-across-the-simultaneous-systems.md)：两原行的中心值比恰为 30003 乘实奇次域中的平方，高权有理时为 30003 乘有理平方。全部亏格扭的范数平方类恰组成一个显式超平面。
 
+## R420：固定域固定导子的有理权族全尾非零与同时深层转移
+
+[全证](results/R57-four-hundred-twentieth-supplement-a-fixed-rational-rankin-family-with-nonzero-tail-and-universal-integral-transfer.md)：固定全部域、导子和角色，只变 m。所有充分大 m 的两行中心非零；凡 p−χ_D(p) 整除 4m，就同时装入原严格群到深度 1+v_p(m)。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-终端再中断后暂以小文本同步。
+终端中断期间以小文本同步，已恢复。
 
-下一步：把辅助域、导子、角色全固定，证明同一有理权族的全尾非消失，再作横向整比较。
+下一步：在固定交叉二次域合并两原行，并比较固定域 Heegner 导数点的同时整除。
 
-最近读点：d168e95a387392cfd0d4134e93f847d5d691b8aa
+最近读点：aa08cbf3723937ca184125adcc0658d917c567b7
