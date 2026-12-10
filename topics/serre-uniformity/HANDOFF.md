@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d3e8b7430323f496ab42f0c09fd02ed63a05fadb。
+最近读过 README 的提交：8cab2fd7f3c5091289181678e68d51c54b86e011。
 
 ## 近期已证明
+
+- **R2119-the-split-reference-cubic-support-bound-at-every-original-pole**（已证明）：[完整证明](results/R2119-the-split-reference-cubic-support-bound-at-every-original-pole.md)。p≡1 mod 3，m=(p−1)/2，L=2^{1+ω(m)} 且 √p>2^L(L+2) 时，任意旋转域、任一真极点均给原 1/J 的正号支撑界；k₂=M 时另含 1/U,1/V。二次剩余筛隔离唯一非零项，允许 ω(m) 随 p 增长。
 
 - **R2119-a-cubic-support-bound-at-one-actual-pole-without-an-archimedean-threshold**（已证明）：[完整证明](results/R2119-a-cubic-support-bound-at-one-actual-pole-without-an-archimedean-threshold.md)。任意 K、有任一极点、p≡2 mod 3 且 ω(p+1)≤3 时，正号原 J（k₂=M 时另含 U,V）均迫 p ≪η (1+R_x)^{1+η}，无实值或额外深度门槛。真环面首项分解为范数圆 Fourier 和的平方，五的例外以 n/5 轨消除。
 
@@ -26,10 +28,8 @@
 
 - **R2119-both-character-orders-on-the-original-integral-or-nonintegral-point**（已证明）：[完整证明](results/R2119-both-character-orders-on-the-original-integral-or-nonintegral-point.md)。整与非整原点统一：可先指定任一奇 Cartan 权（中心阶 h>2，范数一限制阶 d，hd>p^ε）再得某个真实 9p 系统的该块非零局地化。固定原始中心后每个延拓皆可；非立方的同野核负号余支逐个指定权改成正号零。
 
-- **R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five**（已证明）：[完整证明](results/R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five.md)。任意非 CM 原异常层，X₁(p) 联全三标记上每个逐分支零次、正部次数 < 7(p²−1)/800 的原标记非零整数除子均非挠。用 T₅ 同余在原域制造零约化，再以上述次数同 gonality 矛盾，整 j 也适用。
-
 ## 当前缺口和工作文件
 
-扩大真实素因子余地，处理一般 p+1 的真首项和实际三次方向。另用不同有限型匹配同一负号目标，避免三处自扭造成的假重数。
+不限制 p±1 的分解，以零秩迫使的单次 Whittaker 系数整除和所有共轭的平方均值控制总分母。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
