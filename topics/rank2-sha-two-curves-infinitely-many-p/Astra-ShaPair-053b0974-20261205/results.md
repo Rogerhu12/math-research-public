@@ -179,3 +179,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.458.** [The imprimitive correction for the Gaussian and modular-symbol sums](results/R57-458.md). 写出群环单位消去各本原导子，导出复合模数的混合二阶检验，并允许研究素数本身出现在模数中。
 
 - **R57.459.** [The usual local condition and all finite elementary divisors in the tame augmentation bound](results/R57-459.md). 惰性处的局部行是原始的，核恰为通常 Kummer 条件。两类研究素数和无平方因子辅助模数均保留原余秩及所有初等因子。
+
+- **R57.460.** [The order deficit as a two-point cup obstruction](results/R57-460.md). 旧素数满足幂剩余条件时，原主部有限的曲线在每个允许深度的亏量等于一个显式对称矩阵行列式的截断赋值。

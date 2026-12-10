@@ -66,6 +66,10 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 [全证](results/R57-459.md)。惰性处的局部行是原始的，核恰为通常 Kummer 条件。两类研究素数和无平方因子辅助模数均保留原余秩及所有初等因子。
 
+## R460 — 两点杯积障碍精确读阶的亏量
+
+[全证](results/R57-460.md)。旧素数满足幂剩余条件时，原主部有限的曲线在每个允许深度的亏量等于一个显式对称矩阵行列式的截断赋值。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -74,6 +78,6 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：在有限原主部时精确计算二次首项，检验阶的上界能否达到。
+下一步：用 Kummer 像和交换子同时控制两条曲线及多个研究素数。
 
-最近读点：fb12db6b7b7772bd69c4663860177ee024bc324f
+最近读点：e3c30d619d2d6d4df75fff7599ba53c828b5671d
