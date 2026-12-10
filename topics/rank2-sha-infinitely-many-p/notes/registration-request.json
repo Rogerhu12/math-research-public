@@ -1,32 +1,47 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "1bb0e015bc7c8ad5a1b5043bc4498a7f4b48e6cc",
+  "reviewed_commit": "68992f065cc3a79f789b6b83e6f15dcfdfd57a20",
   "supplements": [
     {
       "number": 1575,
-      "source": "notes/2026-12-10-a-logarithmic-average-in-the-common-matrix-size-for-the-original-hankel-numerator-ideals.md",
-      "source_blob": "76be496c224eefbf713549eff9176e977854de42",
+      "source": "notes/2026-12-10-the-finite-first-layer-hankel-pencil-and-recurring-large-minors-of-the-original-physical-ratio.md",
+      "source_blob": "cfb7852a5db07f6eafeef61bc71e190ed509cd73",
       "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
-      "title": "A logarithmic average at one common matrix size",
-      "summary": "真disk双primitive的全指数衰减展开给每个p、每个足够大H都有Newton见证m_H=u_*p^H+O(1)，不是任意稀疏子列。Smith弦在同一m上的log平均给limsupΣ_{m≤X}e_m/m³/logX≤(dτ+b)(p−p^-1)/(2logp)，在同一S-depleted有限支撑相加得到真全局C(L)上界；素数和首活动深度依赖仍未低于统一阈值。"
+      "title": "The first-layer Hankel pencil on the original grid",
+      "summary": "真实第一层质量及一阶矩给有限Hankel pencil，非零行列式经完整Toeplitz带、wrap有限秩与Smith秩在每个q=p^H产生m=aq+O(1)的原网格大子式；包含实际首项阶δ对应的两个normal indices，未把抽象盘矩冒充原测度。"
     },
     {
-      "number": 1576,
-      "source": "notes/2026-12-10-simultaneous-local-tangents-of-one-global-marked-conic-point-and-the-split-place-height-bound.md",
-      "source_blob": "99eddb5527cdd3f5fc073e0dfb12f28c3a45318a",
-      "result": "results/R1576-the-fixed-torus-spectrum-and-the-original-central-euler-product.md",
-      "title": "One global marked torus point with simultaneous original local tangents",
-      "summary": "原12左单位轨乘积Ω_N∈K保完整w及全部旧标，同一C_N归一后同时逼近各研究p的原F′；每tame边指数和精确0，无须lcm(p+1)或取根。最简整分子给同一m_N∈Z，坏p迫p^{2h_p}|m_N，89真见证可保非零。逐split-place完整旗格Ramanujan界为O(|C_N|∏(2h_p+1)logN/logℓ)，全部外素仍须纳入总height。"
-    }
-  ],
-  "entries": [
+      "number": 1575,
+      "source": "notes/2026-12-10-the-residues-of-the-hankel-pade-matrices-and-the-full-quadratic-limit-at-an-active-first-layer.md",
+      "source_blob": "9745ef2dcb318535a1c1440768b1833ca1eee89a",
+      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
+      "title": "The full quadratic limit at an active first layer",
+      "summary": "第一层任一真实质量或一阶矩在特征零非零，就由端点残数的Gauss整Padé左逆、原双primitive全部带及固定精度逼近得到全部m的limsup e_m/m²≤τ=1+v_pL；无须该矩是p单位。native步长与已证下界合成极限τ，解决此情形分别取稀疏子列不能求和的问题。"
+    },
+    {
+      "number": 1575,
+      "source": "notes/2026-12-10-simultaneous-active-disks-in-the-full-determinantal-ideal-of-the-ordinary-and-signed-hankel-ratios.md",
+      "source_blob": "99a08bf3fb994814851de537312ed3e9a904843d",
+      "result": "results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md",
+      "title": "Simultaneous active disks in the original determinantal ideal",
+      "summary": "首活动层h、d=p^(h−1)个parent中有s个真实active时，固定过收敛Vandermonde多项式同时逼近全部盘idempotents，双边测试都回到同一整数网格，给全部m的limsup e_m/m²≤(dτ+v_p(d!))/s。s=d时native极限τ+v_p(d!)/d；single-support盘亦给全m系数τ+h−1。"
+    },
     {
       "number": 1577,
-      "source": "notes/2026-12-10-the-marked-ideal-norm-and-the-opposite-selmer-group-of-the-prime-unit-extension.md",
-      "source_blob": "4f8f986cfda4fee026c36efbc8b81b882c615f4f",
+      "source": "notes/2026-12-10-the-inverse-character-robert-unit-and-the-opposite-selmer-obstruction.md",
+      "source_blob": "f3fd7ef975e05bf2768ac4b2b8e4a66a65de7fdc",
       "result": "results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md",
-      "title": "The marked prime-unit obstruction and the opposite Selmer group",
-      "summary": "对实际v=π/π̄扩张给同一个h同时主化norm ideal并满足每个π局部frame的精确cup=0判据。degree(p−1)域的inverse tame分量是class order乘单局部unit index，Baker–Brumer给有限但非单位。每a的原opposite target精确识别为k=j(p−1)p^{a−1}−1的非中央离散Selmer[p^a]，逐k有限未冒充a一致上界。"
+      "title": "The inverse-character Robert unit and the opposite obstruction",
+      "summary": "原648旧轨的Robert unit U91在inverse tame整局部对数坐标中，以k=p−2的同一CM Eisenstein trace检测opposite H²_rev(T/p(1))。有限层Gras、完整椭圆单位生成与marked局部index共同给精确unit等价，且unit时所有p^a target消失；这不是原CLS的k=p矩。"
+    },
+    {
+      "number": 1577,
+      "source": "notes/2026-12-10-a-fixed-motivic-class-for-the-opposite-selmer-ideal-and-two-nonzero-local-regulators.md",
+      "source_blob": "a6c243d19adba5b141b9bdc1c55d604587cdf80c",
+      "result": "results/R1577-the-marked-prime-unit-obstruction-and-the-opposite-selmer-group.md",
+      "title": "A fixed motivic K2 class and the exact opposite Fitting ideal",
+      "summary": "固定Xi=Eis_M^1(Tr[Ω/90])的真实p-regulator给Fitt0 H²_rev(K,T(1))=(locπ z_p)，含零理想；两变量整perfect复形的cofactor向量保留全global index，Kings比较付清所有Euler/旧因子。Actions 48483150377直接原648轨核p=31、67的逆矩为unit，故两处opposite全层acyclic；未把它当原Sha的非零证书。"
     }
-  ]
+  ],
+  "entries": []
 }
