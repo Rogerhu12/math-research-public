@@ -105,6 +105,24 @@ def curve(bank,t,clock):
     i=int(np.clip(np.searchsorted(clock,t,side='right')-1,0,len(clock)-2));s=(t-clock[i])/(clock[i+1]-clock[i]);s=s*s*(3-2*s)
     return ((1-s)*bank[i]+s*bank[i+1])/DEN
 
+def terminal_budget(bank,centers,radius):
+    # Integer square-grid support cover. Each point belongs to at least one of these closed cells.
+    from math import isqrt
+    scale=128;sub=32
+    c=np.rint(centers*scale).astype(np.int64);r=int(radius*scale)
+    if not np.array_equal(c/scale,centers) or r/scale!=radius:raise ArithmeticError('support grid')
+    mid=np.stack(np.meshgrid(2+4*np.arange(sub),2+4*np.arange(sub),indexing='ij'),axis=-1).reshape(-1,2)
+    d=abs((mid[:,None]-c[None]+scale//2)%scale-scale//2)
+    d=np.maximum(0,d-2);a=np.maximum(0,r*r-(d*d).sum(2))
+    # Each scalar bump supremum is rounded up to a dyadic weight before the exact amplitude sum.
+    weights=np.asarray((a.astype(object)**4*(2**22)+r**8-1)//(r**8),np.int64)
+    n=[]
+    for row in bank:
+        h=sum(int(x)**2 for x in row);k=isqrt(h);n.append(k+int(k*k<h))
+    v=weights.astype(object)@np.asarray(n,dtype=object)
+    return (arb(int(max(v)))/(DEN*2**22)).upper()
+
+
 def main():
     ctx.prec=178;p=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     B,parent,saved,prior,cache_error=install(p);marks=required_marks(B)
@@ -135,7 +153,7 @@ def main():
     choices=[(-1,0)]+[(mode,g) for mode in range(2) for g in (1.,.5,.25,.125,.0625)]
     endpoint=[]
     for k,g in choices:
-        loss=arb(0) if k<0 else sum(sum((arb(int(x))/DEN)**2 for x in row).sqrt() for row in bank[k][-1])*arb(g)
+        loss=arb(0) if k<0 else terminal_budget(bank[k][-1],centers,radius[k])*arb(g)
         endpoint.append(str((arb(B.endpoint['image'])-loss).lower()))
     def physical(B,t,x,shell):
         V=B.jets(t,x)
