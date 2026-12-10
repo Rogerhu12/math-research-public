@@ -62,12 +62,16 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-four-hundred-first-supplement-fixed-unary-theta-series-for-the-two-original-signed-integer-roots.md)：73、137 两处的有限 Fourier 核都精确分解为实向量自乘。Mehler 和 Poisson 给 137、219 两原行带全局符号的整数根，完整中心级数只有偶次，逐阶与原主部相接。
 
+## R402：普通素数处全带号四次幂矩及逐权欧拉项
+
+[全证](results/R57-four-hundred-second-supplement-signed-fourth-power-moments-and-exact-euler-corrections.md)：四行整根共用一个单位标尺，真测度仅支撑四次幂。单位部分在步长 $(p-1)/4$ 插值，有精确同号欧拉修正，参照为单位；原两行阶恰读通常主部。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：在真一元 theta 的平方支撑上研究跨素数同余和低高度整体量。
+下一步：研究带号四次幂支撑的跨素数强迫整除与高权有限群的原层控制。
 
-最近读点：a4c4a1ffc4b1fc099d9e4bb88999032de697513e
+最近读点：ec31f43ad787f5848313e0111a3d46d42a29a473
