@@ -1,0 +1,150 @@
+name: Larger exclude remote orbit roots by signs and enclose the selected continuous root
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-simple-selected-closure.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MEAN_AREA: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Directed root family, macroscopic material orbit and whole initial diameter on
+          the actual selected nonrigid closed torus. All turning and centering calculations use
+          the same exact binary coefficients, independent of the screening quadrature."""
+          import sys,math,json
+          import numpy as np
+          from flint import arb,ctx
+          import os,hashlib
+          from pathlib import Path
+          ctx.prec=128
+          vp=np.array([1.6352470111022877,0.914222060971791,-0.2320870607474939,-0.15341138918710653,0.9878768741037031,1.0405746525377746,0.0279666884158205,5.212008817013445,2.855208641428336,0.19998150013571186,0.34487165696918964,-0.0806102210681115,-0.034286973109827784,0.04939262481508607,6,0.005236458234369279,-0.5585982496875705,-0.03414464955079331,0.027617311787509837,0.012]);v=[arb(float(z)) for z in vp]
+          T,pt,b6,dp,aa,bb,cc,pp,off,jit,rad,gain,sw,turn,m,rq,rphase,camb,free2,d=v
+          M=int(vp[14]);PI=arb.pi();L=PI/2;ONE=arb(1);Z=arb(0)
+          def scale(a,x):return [a*y for y in x]
+          def add(a,b):return [x+y for x,y in zip(a,b)]
+          def sub(a,b):return [x-y for x,y in zip(a,b)]
+          def dot(a,b):return sum(x*y for x,y in zip(a,b))
+          def normU(a):
+              z=sum(abs(x).upper()**2 for x in a).sqrt().upper()
+              assert z.is_finite();return z
+          def mul(A,B):return [[sum(a*b for a,b in zip(r,col)) for col in zip(*B)] for r in A]
+          def mv(A,x):return [dot(r,x) for r in A]
+          def matadd(A,B):return [add(a,b) for a,b in zip(A,B)]
+          def matscale(c,A):return [scale(c,r) for r in A]
+          I=[[arb(int(i==j)) for j in range(3)] for i in range(3)]
+          def qrot(z):
+              w,x,y,t=z
+              return [[1-2*(y*y+t*t),2*(x*y-w*t),2*(x*t+w*y)],[2*(x*y+w*t),1-2*(x*x+t*t),2*(y*t-w*x)],[2*(x*t-w*y),2*(y*t+w*x),1-2*(x*x+y*y)]]
+          def qm(r,s):
+              w,x,y,z=r;a,b,c,d=s
+              return [w*a-x*b-y*c-z*d,w*b+x*a+y*d-z*c,w*c-x*d+y*a+z*b,w*d+x*c-y*b+z*a]
+          def vals(q):
+              u=4*q-pp;w=u-off
+              return (T*((2*q-pt).cos()+b6*(6*q-3*pt+dp).cos()),aa*(u.cos()+cc*(2*u+arb(.2)).cos()),bb*(w.cos()+cc*(2*w-arb(.2)).cos()),jit*(4*q-arb(.7)).cos())
+          def table(n):
+              ds=L/n
+              return [(ds,)+vals((arb(i)+arb(1)/2)*ds) for i in range(n)]
+          def run(h,c,tb,take=()):
+              z=[ONE,Z,Z,Z];p=[Z,Z,Z];saved={0:(p.copy(),z.copy())} if 0 in take else {};sn=(PI*h).sin()
+              for n,(ds,t,a,b,k) in enumerate(tb):
+                  f=c+(1-h)*a+h*b+sn*k
+                  mag=(t*t+f*f).sqrt();assert mag.is_finite() and mag>0
+                  th=mag*ds/2;sk=th.sin()/mag
+                  if take:
+                      hh=th/2;s=hh.sin()/mag;mid=qm(z,[hh.cos(),s*t,Z,s*f])
+                      col=[row[0] for row in qrot(mid)];p=add(p,scale(ds,col))
+                  z=qm(z,[th.cos(),sk*t,Z,sk*f])
+                  if n+1 in take:saved[n+1]=p.copy(),z.copy()
+              return z[3]-(ONE/2).sqrt(),saved
+          def mid_error(n):return 10*L**3/n**2
+          
+          C=list(map(arb,[1.5309182463509257,1.4945212349839745,1.459682475483663,1.4263656669038334,1.3945582973792816,1.3642524247067147,1.335432644215506,1.3080691008958178,1.2821142226978515,1.2575022207155182,1.2341505903830636,1.211962973106107,1.1908328472814598,1.1706476254525866,1.1512928393685051,1.1326561906664674,1.1146313254311315]))
+          N=2048
+          tb=table(N);E=arb(0,mid_error(N))
+          rho=ONE/400
+          def sign(h,c):return run(h,c,tb)[0]+E
+          for j in range(16):assert abs(C[j+1]-C[j])*16<arb('.6')
+          for j,z in enumerate(C):assert z<arb('1.531')-arb('.4')*j/16 and z>arb('1.114')
+          # Exclude remote roots by signs; use monotonicity only near a possible crossing.
+          l=arb('.845')
+          f=sign(Z,l)
+          for i in range(1,37):
+              t=arb('.845')+arb('.03')*i
+              g=sign(Z,t)
+              loss=L**2*arb('.03')**2/32
+              if not ((f>loss and g>loss) or (f< -loss and g< -loss)):
+                  assert (g-f)/arb('.03')-L**2*arb('.03')/4>0,(i,str(f),str(g))
+              l,f=t,g
+          low=arb('1.53086');high=arb('1.53099')
+          assert sign(Z,low)<0 and sign(Z,high)>0
+          N1=128
+          for j in range(N1+1):
+              h=ONE*j/N1
+              a=min(j//8,15);w=(j-a*8)*ONE/8
+              if j%8==0 and j>0:assert abs(C[a]-C[a-1])*16<arb('.6')
+              c=C[a]*(1-w)+C[a+1]*w
+              l=sign(h,c-rho);u=sign(h,c+rho)
+              loss=arb(11)/(8*N1**2)
+              assert l+loss<0 and u-loss>0,(j,str(l),str(u))
+              assert (u-l)/(2*rho)-L**2/4*(2*rho+4/N1)>arb('.1')
+              print('C_WALL',j,l,u,flush=True)
+          
+          out={'time':128,'lower':str(low),'upper':str(high),'wall':str(rho)}
+          data=json.dumps(out).encode()
+          Path('wall.json').write_bytes(data)
+          print('PROOF',json.dumps(out))
+          print('DIGEST','wall.json',len(data),hashlib.sha256(data).hexdigest())
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 python-flint==0.8.0
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-simple-selected-closure-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
