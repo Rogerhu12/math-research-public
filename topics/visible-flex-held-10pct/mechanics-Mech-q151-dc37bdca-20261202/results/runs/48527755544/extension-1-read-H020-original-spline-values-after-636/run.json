@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "read-H020-original-spline-values-after-636",
+  "job": {
+    "args": [
+      "--plan",
+      "{task}/parameters/read_H020_original_spline_values_after_636_4f20805d.json",
+      "--plan-sha256",
+      "ab413dc76641a3bcad63fd54048a7917cd39b569dbf296e3e5e4149108cefc02",
+      "--out",
+      "{out}",
+      "--grid-dir",
+      "{grid}"
+    ],
+    "name": "read-H020-original-spline-values-after-636",
+    "script": "read_H020_original_material_work_and_spline_value_reuse_4f20805d.py"
+  },
+  "outputs": {
+    "H020_full_shifted_direction_readback.json": {"bytes": 19700, "sha256": "0c0c61402825ea6afc3f927e0a6ab021c1071f1fae30952e6da03f47d5452d47"},
+    "W1_native_material_capture/capture.json": {"bytes": 1421, "sha256": "927ee9fe36681618d0c8c285063d999994e53723a330728679bfc2f5753b4e02"},
+    "registered_blob_prefetch.json": {"bytes": 26376, "sha256": "7cba3862b8a6465e506b46ebc7e311cf6395fc6c01b849b0c25d420919eee6fb"},
+    "registered_blob_prefetch_summary.json": {"bytes": 799, "sha256": "0ba9275937e2545daca4a8f3f3994f31c74f89c21b7e0762864459fbe6305a5d"}
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "5258e2bf46d28b19c419660d656cd4f09932ceb4039c1f92f52e41b3bbd704f8",
+  "run_id": "48527755544",
+  "script_sha256": "c8964ade94e0c3f95bf3e2f8007fc35a8a315571d5769fcd4fe47f4c0e81579e",
+  "solver_step": "failure",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "450a6826d0542c1daef13d4d05e44e6eab693bad"
+}
