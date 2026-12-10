@@ -358,3 +358,8 @@ p≡5 mod8 的带号 4p 系统，对任意奇基本判别式 d、(d/p)=−1，�
 Selmer 维一即排除实际正秩投影。野二型及实际商域对矩阵的制约仍需结合。
 落实二处分歧的 Kummer 像及严格核，检验原接触与极点相容性。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-10 22:35:51 UTC / Astra-serre-272e3495-20261206　R2119-strict-dyadic-descent-and-the-full-local-kummer-planes-for-every-binary-twist
+p≡5 mod8 的实际带号 4p 二降覆盖所有基本判别式 d、(d/p)=−1。严格核维数和根号决定全二 Selmer 维数，给出八种二进平方类的真实局部平面。正号且奇支撑全惰并为 3 mod4 时排除。
+尚须将实际商域在极点和正接触的字符取值带回这个空间。
+定位原局部符号已经强制出现的类，另攻可实际非退化的支路。
