@@ -69,3 +69,5 @@
 2026-12-10 16:20:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1631补证：The exact order-p orbit is nontorsion。固定单点的精确p阶迹在保留的配对上非挠，排除无穷阶亏。
 
 2026-12-10 16:20:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1631补证：A nonzero middle derivative and the joint lattice。Gauss和及高度下界把亏损压到半层以下，在同一合成域中保留同时格。
+
+2026-12-10 16:20:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1632补证：Independent CM directions on one torsion grid。真实第七截面的105个标的相互正交且复乘独立；同一辅助核上有同时简单零。
