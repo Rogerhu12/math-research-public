@@ -61,7 +61,7 @@ def axial(w,coef,side,n):
         vmax=dot(d[k],(sn,cs));sm=sum(((dot(d[i],(sn,cs))-vmax)/temp).exp() for i in sel)
         tail=len(d)*(-A(42)+2*roundoff/temp+A('1e-7')).exp();err=gridball(upper(tail));assert err.rad()>tail
         assert sm.is_finite() and sm>0 and sm+err>0,(j,sm,err)
-        thermal=r+vmax+temp*((sm+err)/len(d)).log();y=theta-x
+        thermal=r+vmax+temp*((sm+err)/len(d)).log();y=(n-j)*step
         lift=bias*(2*S(clip(y/width))-1);bulk=thermal+lift
         if y<=width:
             loc=r+dot(Y,(sn,cs));diff=bulk-loc

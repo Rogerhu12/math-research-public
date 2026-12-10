@@ -2,7 +2,7 @@ name: Enclose the complete common turning of both exact convex support pairs
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-finite-range-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json
+      - topics/visible-flex-new-mechanism/computations/20261210-exact-zero-rim-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json
 permissions:
   contents: read
   actions: read
@@ -24,7 +24,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
             /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
-            /topics/visible-flex-new-mechanism/computations/20261210-finite-range-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json
+            /topics/visible-flex-new-mechanism/computations/20261210-exact-zero-rim-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -48,7 +48,7 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_common_turning_of_both_frozen_supported_beta_meridians_from_their_actual_support_values.py topics/visible-flex-new-mechanism/computations/20261210-finite-range-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json input report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_common_turning_of_both_frozen_supported_beta_meridians_from_their_actual_support_values.py topics/visible-flex-new-mechanism/computations/20261210-exact-zero-rim-directed-common-turn-for-the-original-and-sixth-actual-beta-axis-pairs.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
