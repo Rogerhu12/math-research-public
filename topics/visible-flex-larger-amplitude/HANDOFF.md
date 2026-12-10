@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 2f58690b30e8564f0863772f43b3cbdc027eaa7a
+Latest README comparison: 483e3b8cc22c84bba79e2f8c3ddffde42f75002e
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/995023b0ba3b83892dfba3639e0a0fb42768c31e/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -33,3 +33,5 @@ Latest README comparison: 2f58690b30e8564f0863772f43b3cbdc027eaa7a
 [R1654](results/R1654-all-eight-frozen-spline-waists-fail-the-initial-reach.md) excludes all three outstanding R1643 fixed waists by actual initial curvature and diameter. Words 0 and 1 fail even with both caps removed if the opposed band points remain. [Physical tests](notes/2026-12-10-r1654-fixed-point-tests-on-the-three-remaining-spline-bands.md).
 
 [R1655](results/R1655-the-two-moving-folds-must-interact-before-the-material-target.md) bounds separate fronts with the R1650 backing. A surviving rotational sector forces turn $<1.34$, and one-sided factor $1.01$ on $r^2 k$ gives depth $<.646$ and insufficient stroke up to the fronts, including nonradial fronts under the stated speed hypothesis.
+
+[R1661](results/R1661-four-moving-marks-on-a-single-circular-disk-and-a-deep-backing.md) reduces four alternating marks on one radial disk to a static filling and two chord tests. The independent lower bend gives depth above $1.465$ at whole diameter below $2.58$. [Four-sector experiments](notes/2026-12-10-r1661-four-saddle-sectors.md) reach the mark heights on samples. The cap and all-pair tests remain open.

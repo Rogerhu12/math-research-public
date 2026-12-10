@@ -73,3 +73,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1663](results/R1663-three-isometric-frames-on-one-Cayley-line-force-a-rigid-motion.md) requires a second spatially independent rotation control, or a materially varying ratio between finite rotations along one axis. Recover all three Gram entries, the complete normal tube and the marked displacement on that same closed construction.
 
 [R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md) pays the complete two-sided tube on the R1640 marked conformal movie. Vary the physical mother surface to cancel the remaining spatial conformal factor with all three Gram entries on one fixed material body.
+
+[R1661](results/R1661-four-moving-marks-on-a-single-circular-disk-and-a-deep-backing.md) The four marks pay registration but the physical annulus is numerical and its interior is missing. Change the axis controls or the entry width and pay both static chord tests all the way to a pole.

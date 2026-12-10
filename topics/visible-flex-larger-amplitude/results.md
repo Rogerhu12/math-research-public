@@ -141,3 +141,5 @@
 - [R1654](results/R1654-all-eight-frozen-spline-waists-fail-the-initial-reach.md) excludes all three outstanding R1643 fixed waists by actual initial curvature and diameter. Words 0 and 1 fail even with both caps removed if the opposed band points remain. [Physical tests](notes/2026-12-10-r1654-fixed-point-tests-on-the-three-remaining-spline-bands.md).
 
 - [R1655](results/R1655-the-two-moving-folds-must-interact-before-the-material-target.md) bounds separate fronts with the R1650 backing. A surviving rotational sector forces turn $<1.34$, and one-sided factor $1.01$ on $r^2 k$ gives depth $<.646$ and insufficient stroke up to the fronts, including nonradial fronts under the stated speed hypothesis.
+
+- [R1661](results/R1661-four-moving-marks-on-a-single-circular-disk-and-a-deep-backing.md) reduces four alternating marks on one radial disk to a static filling and two chord tests. The independent lower bend gives depth above $1.465$ at whole diameter below $2.58$. [Four-sector experiments](notes/2026-12-10-r1661-four-saddle-sectors.md) reach the mark heights on samples. The cap and all-pair tests remain open.
