@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 reada9e95f1bd79d144bc1bb269a4b69c65508e2d017 at10:00:57 UTC, 48520392992. Three README diffs checked. Pull hourly/before publication; NFF immediate pull--rebase/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 readb6e2f3a481be1059d750d8d31314e10a866ac869 at10:09:25 UTC, native48521904796. Three README diffs checked; pull hourly and before publication, NFF immediate pull--rebase/read/retry.
 
-[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/b0a03f86685b41b9ca8515d50898238cf7662531/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all prior reads, budgets, scripts, recoveries and open obligations.
+[Preceding complete HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/3d733424cce9092f9b574d99bd8ceb2fc26eba2a/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves all original read records, runs, remaining obligations and sources.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -38,7 +38,7 @@ R1558 gives thick macroscopic isometric endpoints in different definite-sign com
 
 [R1574](results/R1574-a-free-mirror-equator-for-the-full-star-shaped-sphere.md) gives the exact one-hemisphere free-Neumann realization, scalar two-sided reach and marked-chord tests, and a full axial two-mode equation. Its separate nonradial physical example has initial D0=43/20, reach>=8/27 and mixed K; it has no established second state. SP's broad 2/5 mirror geometry budget48516949005 has a separate fixed input, initial modes and its own pending full-metric continuation.
 
-ROOT CLI reads09:18:06Z@5350cfbdee034aa7257d00188a5d875c46d22993 and09:43:03Z@b797567f7c4b766823d6458acef3095d4076cf5b, publisher48517660149 read09:44:33Z@05b051e5930bcedd734303ef8f5d7235b9e00422 and after NFF immediately09:44:43Z@90d71e031a365922a0d932d1689f2e55248b3f0e; three README diffs empty on each.
+Previous actual CLI and publisher read chain retained in the preceding complete H.
 
 [R1575](results/R1575-an-outer-hard-rim-orbit-enlarges-the-macroscopic-diameter-budget.md) gives an actual outer-rim four-label full-E(3) displacement >.39430891927 at 7/8 and >.40099438843 at 57/64; D0 limits 1.97154459635 and 2.00497194219. [Nine original budget returns](notes/2026-12-10-r1575-outer-rim-orbit-and-new-complete-initial-path-budgets.md) include failed short-map, non-polar paths, enlarged exact bands and new diagonal shoulders. Bow 1 passed all 37680 tested 7/8 chords but had 24 turning failures and C=75.33 at r=.989. Next change the true meridian using arclength/tangent angles, then solve all three Grams on that one initial body.
 
@@ -52,3 +52,5 @@ OSC actual local partial pull09:17:29.772655Z@5350cfbdee034aa7257d00188a5d875c46
 ## Flexible disk and closed reference follow-up
 
 [R1577](results/R1577-a-complete-finite-Hermite-disk-with-a-regular-flexible-pole.md) gives two exact finite, fixed-g isometry parameters on a compact Hermite disk through X=.75, with a genuine flexible pole and quantitative tube allocation. The boundary remains free. [Twelve physical transitions, two slope scales, 192 finite position audits](notes/2026-12-10-r1577-no-jump-polar-core-words.md) returned on native 48515896324. Separate mirrored-polar inputs 48516949005 completed 30 reference spheres, first two modes only; best sampled CD=4.8611. Second/third-order native 48519236034 completed 4 polarizations at 2 resolutions, large cubic residuals. Full finite closed movie remains open. Latest science pull 09:53:33Z@2c5b3c049057cee3090fc5caf52558e56c21e060, three rules unchanged.
+
+[R1578](results/R1578-changing-the-closed-mirror-meridian-without-losing-the-first-angular-bend.md) constructs two complete physical mirror spheres with exact global m=2 first bend and initial reaches .794/.939 >.1 of their own D0. No finite same-g movie is proved. All 2 explicit-mother, 2 mixed-Hermite, 3 physical co-design and 2 directed budgets, original sources/returns, a pre-scientific identity-check failure, and every actual README read remain in the [budget ledger](notes/2026-12-10-r1578-free-mirror-original-budgets.md). The two surviving shape words reached all seven finite amplitudes and failed at macroscopic amplitude. Their small scalar residual alone supplies no world Gram. Last certificate read 10:06:19Z@47e86cb2dccd491d2818de387d027f4cfc100076, all three governing files unchanged.
