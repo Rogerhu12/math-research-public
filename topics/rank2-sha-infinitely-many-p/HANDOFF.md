@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a4b2a47fa8cb8128dff19303bc1a4eb35c8130dd
+最近读过的提交：9ef5f8f8754efafdb984474c5a5a67727e5bb16e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -97,3 +97,7 @@
 ### R1624补证：The original principal Hankel minor at inert square size
 
 一个逐惯性素数指定的原中央Hankel子式非零、赋值恰为q；明确五个平移块额外Smith亏的条件。[完整证明](results/R1624-integral-toda-sections-and-inert-frobenius-return.md)。
+
+### R1622补证：The actual Cartan row through every order-p CM new quotient
+
+Cartan行在每个精确p阶复乘新商上均有满射分解，指定CM除子剩余等价于实际次数p²同源的Kummer类。[完整证明](results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md)。
