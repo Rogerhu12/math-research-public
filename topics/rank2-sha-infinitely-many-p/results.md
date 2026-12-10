@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1711（An alternating presentation over the full split group algebra）**。整个初等交换分裂域的剩余 Selmer 群是群环上的交替矩阵核，首两个区块就是线性行和二次障碍。[完整证明](results/R1711-an-alternating-matrix-over-the-full-split-group-algebra-with-the-prescribed-first-two-blocks.md)。
+
 - **R1710（The actual and reduced negative fixed groups in a minimum split field）**。最小分裂域的全部负号通常主部和约化前后的不动子群分别可算，可除部分的影响由原余秩给出。[完整证明](results/R1710-the-entire-negative-primary-of-a-minimum-split-field-and-the-two-different-fixed-groups.md)。
 
 - **R1709（One common set of slopes for simultaneous nonzero primitive split traces at every depth）**。一浅多深分裂域中仅须排除同一组至多 e 条非零斜率，任意指定深度的本原迹均给实际秩一和完整有限主部。[完整证明](results/R1709-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md)。
