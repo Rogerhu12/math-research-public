@@ -8,19 +8,19 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root　真实一阶入口与全盘同解
+## A root　双盖的时模与十五边卷盘的整个外域
 
-### A　两类空间腰的整球问题
+### 保留真实扫迹的运动双盖
 
-1. [反转撓率的空间螺旋](results/R940-reversing-the-helical-torsion-before-both-mirrors-lifts-the-low-meridian-while-keeping-the-sweep-and-all-waist-normal-balls.md)。先解一张腰带到极点的盘，按角平移2与上下反射粘合另一张。所求为真实位置的三系数及一对正径速周长函数，满足带边两喷、极点平面和二次型、全角同g，并有D₀<2.65、reach>.270、H>.46。极点允许鞍形。对小平滑宽度，宏标与偏置扫片真变像已不缺；取定数值宽度仍要重验。初支的端点切向给出长经线约束，换向后在[两镜共径窗](results/R940-two-physical-mirror-geodesics-constrain-one-angular-radius-by-a-linear-curvature-budget-and-a-boundary-moment-test.md)内从实际镜径反解周长初值。度量欠收敛时应允许改变空间腰与极点位置。
-2. B 新双镜非水平入口。朝北的正次数与倾斜首喷使北帽能以实际入口重新起算。北、南两盘不互为水平反射，角钟同一，径速和有号内曲率各自可选。须把端极、口部和上下相互接触放在同一物里验D₀和整管；维持一个弱圆座全程被扫的真实开片。正盘要付所有层和同极；变号盘则直接解两盖，不沿用正性排除。冻结的是同一真实参数物及共同g，不以各网另选物体作收敛。
+对同一负口空间腰求两侧全部位置 $F_\psi=P+\sum_{j=1}^H (A_j\cos j\psi+B_j\sin j\psi)$，移动角 $u=\theta+\psi/2$，$\psi=\pi t$。保两极、全部圈及真圆座，长短轴差 .8845，须初径 <2.94833、整管≥.1D₀。[角谱与时域界](results/R940-moving-the-two-complete-lids-in-a-rotating-chart-forces-a-finite-nonradial-material-spectrum-and-a-time-enclosure.md)给固定 $H$ 的精确有限等式和全时剩余量，[法球与曲率](results/R940-a-full-time-estimate-for-every-direction-of-the-shape-operator-and-both-chord-orders-on-the-moving-two-lid-sphere.md)给固定空间足的全时估计。先于精化须解同一完整物上全角位置和固定非径靶；在 $H$ 及空间阶数增加时只能精化同一个解，不能再换参数。两盖同时过几何门且有严格余后，[两个偏心放置](results/R940-two-placements-on-the-open-circular-sector-separate-the-images-even-when-the-entire-carrier-changes-with-time.md)可处理末像。
 
-### 在用条件
+[单时模开动](results/R940-a-first-moving-time-harmonic-cannot-start-to-any-finite-order-in-the-thin-mirrored-waist-of-the-real-sphere.md) 实际|β|∈[.0228,.0231]、绝对主率≤1/.29时，首.013真经距的镜对称圈均排单时模有限阶启动，转高时频。
 
-只在原参考闭球上有完整的全时几何。改变实际腰线和顶盖后，要把同一物形上的极点、接缝、全域三Gram、真法管和双宏同时付清。
+[短窗误差](notes/2026-12-10-the-first-analytic-two-jet-run-keeps-an-undersized-sector-and-fails-the-literal-mark-sweep.md) 首轮座少半象限，整扫迹实误差>.0002，不作真座；两盖末独谱.06612/.06483。 取更正后位置窗 $((1-x)J-.011)/.032$。现一支从变倾的真径初值按此窗重解，另一支将首轮末系数置入更正后的同一真实窗，同时释放第二时模。单个径靶的双镜整盘仍可作静态载体。[变径实K](notes/2026-12-10-changing-the-physical-coupling-to-the-gaussian-curvature-of-the-new-meridian-gauge-exposes-a-real-focal-peak.md) 真K差1.369降至.68034，独谱.08391、焦1.001497，径速比.467至4.191，均未受理。
 
-- 正曲率盘上 [一阶共轭量](results/R940-a-conjugate-observable-on-the-actual-collar-gives-the-polar-degree-and-a-complete-order-test-from-only-the-first-jet.md) 和 [任意极法向两重门](results/R940-the-conjugate-pole-value-needs-two-sheets-with-no-mirror-and-every-distance-critical-point-gives-an-affine-test-in-the-polar-normal.md) 必须与转动和极平移条件共享同一极点。旧层 [交点总和掩盖严格配对亏损](notes/2026-12-10-a-ten-crossing-actual-level-has-zero-aggregate-loss-and-strictly-positive-best-pair-loss-in-the-remade-terminal-shoulder.md)。在 [移动极值预算](results/R940-the-first-jet-index-can-only-be-won-at-specific-actual-curvatures-and-a-moving-distance-maximum-has-a-radial-cost.md) 下改长、短两轴实支或增加轴外极值，检验真肩每一层。
-- [双镜整面](notes/2026-12-10-the-literal-closed-meridian-has-sub-7e-9-shoulder-error-but-the-physical-cap-alone-misses-the-metric-and-focus.md)肩误差已小于7e−9，误差主因在变号盘内。[同心自由极](notes/2026-12-10-the-axis-centered-strong-arc-gives-a-positive-pole-in-the-whole-nonmirror-lid-and-reduces-both-peaks.md)独格峰.087846且焦超，继续整盘位置与内部两项自由度联解。两条路线都缺冻结度量/全部参数/时间窗后的收敛。
+### 非圆物质域
+
+[四口整圈真延拓](results/R940-four-negative-curvature-departures-and-one-entire-common-collar-of-the-changing-fifteen-edge-roll.md) 改格2、7的十五边卷盘整圈有某正宽精确同g领，四处真变曲率负K及全盘两号.87球；闭外域仍欠。 保原材料标签，直接闭合滚动直纹面之外的圆盘。可选择外域度量、投影极位置与整条曲率转接线，须对所有相位在同一原边上接合两喷并实现共同度量。改变了真实折线、直接线曲率或截球的构造须用它自己的几何和幅度余量。[修订圆盘两扇通量](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md)排的是指定圆盘的径领，不覆盖新域。四个窗口朝外延长时需控制主率、特征相交、与其余出口接合以及整闭物上的重合和远足。旧反扭腰和鞍极整盘的失败支见[反扭物](notes/2026-12-10-direct-physical-extensions-of-the-original-and-reversing-alternating-screw-strips.md)及[镜径](notes/2026-12-10-a-common-geodesic-length-at-the-mirror-axes-of-the-smooth-reversing-strip-and-a-saddle-pole.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
