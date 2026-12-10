@@ -1,0 +1,8 @@
+{
+  "source_commit": "700be71518d966c90f364b8be69fcaca676765d2",
+  "retained_current_manifest": "results/runs/48559098170/extension-1-compare-H060-8192-angle-jets-at-original-F51-order/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1993,
+  "tracked_directory_before_bytes": 199697715,
+  "registry_sha256": "9f364c7b7a3cd303415398719e2771e4d10c6ceff847983bd46dc6a675c05b91"
+}
