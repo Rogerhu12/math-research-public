@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1624（Integral Toda sections and inert Frobenius return）**。原theta Hankel截面满足Toda递推；给出整个惯性Frobenius回返及原点处特纤维Smith形。[完整证明](results/R1624-integral-toda-sections-and-inert-frobenius-return.md)。
+
 - **R1623（Class polynomials removing first horizontal poles）**。真实CM类多项式消去小素首极圈，降低全窗分母，且与不同研究素数处的原位读数相容。[完整证明](results/R1623-class-polynomials-removing-first-horizontal-poles.md)。
 
 - **R1622（A connected Cartan cover testing the rational CM divisors）**。非分裂Cartan曲线上的连通有限étale覆盖给有理CM除子真实导数类，几何行满射但不来自有理椭圆商。[完整证明](results/R1622-a-connected-cartan-cover-testing-the-rational-cm-divisors.md)。
