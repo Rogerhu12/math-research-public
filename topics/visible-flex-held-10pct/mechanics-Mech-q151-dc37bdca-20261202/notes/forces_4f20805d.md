@@ -28,3 +28,20 @@ H150 首圈，四种厚度和四种握法。单位 N/指。每格为各自的绝
 此表只作量纲换算。沿用已接受控制，未改变角步、源、空间或独立细场的收敛结论。
 
 [原始峰值和场标识](../results/held_loads_604_4f20805d/sixteen_grip_paths_opening_and_upper_torque_604_controls.csv) · [604 点覆盖范围](../results/source_receipts/sixteen_grip_load_bounds_with_actual_604_controls_4f20805d.json) · [计算脚本](../scripts/hand_forces_from_the_604_sampled_controls_4f20805d.mjs) · [未取两位小数的分项表](../results/hand_forces_from_the_604_sampled_controls_4f20805d.csv)
+
+## 手指要让开多少
+
+在上极片平均姿态受腕支撑、每侧指垫 1 N/mm 的模型里，0.6 mm 软指下端自由去 90°，原短轴处两垫的净间距约从 **104.19 mm 增到 116.11 mm**，一边约让开 5.96 mm。若握持时手指几乎不能让开，就不宜用这条曲线估算手力。
+
+|H150 壁厚 / mm|初始净距 / mm|最大增量估计 / mm|增幅|此时角度|指簧储能估计 / mJ|
+|---:|---:|---:|---:|---:|---:|
+|0.2|103.79|0.761|0.73%|65°|0.145|
+|0.4|103.99|4.495|4.32%|90°|5.051|
+|0.6|104.19|11.926|11.45%|90°|35.555|
+|0.8|104.39|19.973|19.13%|270°|99.726|
+
+表列下端自由。下端同步的四个间距增量按表中精度相同，0.8 mm 在 90°、270° 的结果相近。0.2 至 0.6 mm 仅给高阶前缀中的采样峰，0.8 mm 给原先完整 145 点的采样峰，不并入另行加密的 270°。较薄三件两侧峰在同一记录，0.8 mm 在[同步](work_H080_4f20805d.md)和自由两条完整路径上逐点求和再取峰。刚性指垫间距增量始终为零。
+
+半径 10 mm 球垫的初始净距按两球心距减 20 mm，即中面短径加壳厚。令每侧沿开合方向的反力为 $F_+,F_-$，指簧刚度为 $k_f$。软指平衡给间距增量 $(F_++F_-)/k_f$，两簧合能 $(F_+^2+F_-^2)/(2k_f)$（N·mm 即 mJ）。若两侧开合自由度的力残差分别不超过 $r$，该换算的间距绝对误差至多 $2r/k_f$，不包括空间、角步与接触离散误差。指垫间距不等于局部压痕深度，指簧储能也不含接触罚能。
+
+[八种握法](../results/H150_compliant_grip_clearance_on_shared_controls_4f20805d.csv) · [换算脚本](../scripts/H150_compliant_grip_clearance_on_shared_controls_4f20805d.mjs)（工程目录执行 `node scripts/H150_compliant_grip_clearance_on_shared_controls_4f20805d.mjs --check`）· [初始几何](../results/H150_yaw_only_two_tangencies_4f20805d.json)。全部来源按原文件 SHA-256 核对。
