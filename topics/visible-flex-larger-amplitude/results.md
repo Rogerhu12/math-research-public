@@ -83,3 +83,7 @@
 ## R1557
 
 [Full-disk finite rotation with the radial closure component zero](results/R1557-a-relative-finite-rotation-field-on-the-entire-s4-direction-sphere.md). Genuine all-time S4 hard relative frame and both material rim germs, one uniformly valid half-angle chart, and an exact smooth relative trace correction over both disks. The two normal components with one common reciprocal initial radius remain open.
+
+## R1558
+
+[Two thick isometric spheres in different components](results/R1558-two-thick-isometric-spheres-in-different-components.md). One fixed metric has two separate embeddings with initial diameter below 2.65, both reaches above .27, full material displacement at least .54 and distinct volumes. Relative signs at two positive-curvature material points forbid a continuous connection. A second, small-amplitude disk has compatible signs everywhere. [Complete four coframe budgets and nine pole words](notes/2026-12-10-broad-coframe-original-returns.md).
