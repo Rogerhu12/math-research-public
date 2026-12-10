@@ -187,3 +187,9 @@ p≡3 mod 4，同一 Gross 类群族只要缺少任一允许的阶 m≠4，即 l
 在二处正号、外导子与实际判别式满足正幂范围时，原曲线无条件有此分母界。小分母与整点仍在。
 考察 p≡1 mod 4 的三标 CM 系统，并把分母上界与实际 K 的局部裂极条件相交。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
+
+2026-12-10 20:47:14 UTC / Astra-serre-272e3495-20261206：results/R2119-the-other-congruence-class-via-a-single-cm-orbit-on-the-three-pairing-cover.md
+p≡1 mod 4，−3p 的精确 9p² 层唯一指定 CM 共轭轨道，对三配对标记缺任何 p 旋转即 log den J≪p^{1+ε}，全支撑则同一维数 h 的因子在 L·Q(ζ₃,∛J) 上秩至少 h(p+1)/6。合并两同余类，非整 J 缺任一允许角即全部已达深度合积 N_*/p≪p^ε。
+所有大素数的深极或第二个幂次可比层都迫使满允许支撑。尚须排除孤立第一层及整不变量，也须排除这些实际秩。
+从二标确定四元数周期的两种对称性检验真扭非消失，继续同时处理单层。
+本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基并推送，避免并发覆盖。
