@@ -16,6 +16,8 @@
 
 ## B global：保留一段真扫圆弧，改变整帽
 
+[薄负带上实际可行极点的切平移绕数](results/R940-an-open-set-of-admissible-pole-positions-carries-large-positive-mean-translation-winding-after-a-thin-saddle.md)。在未保护高曲率处选光滑曲率纹，全圈十五面积高度门对有界可行原点一致通过；可行极点窗的平均绕数线性增长。 这些是负带出射数据。要闭合，还须在首次整圈正曲率前消去保护弧的强制回转区，并由同一出射数据填满径度量正盘，给全闭共同度量、全时管与同相双宏。固定宽负肩与短带的渐近论证分别定价。
+
 [单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。
 
 [原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。
