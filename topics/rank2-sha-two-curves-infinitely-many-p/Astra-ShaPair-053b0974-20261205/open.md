@@ -4,3 +4,6 @@
 
 ### R325: the last elementary layer
 Obtain a one-dimensional last layer of the true quotient at some depth for infinitely many distinct p. No uniform depth is required. Artin determinant finiteness does not guarantee this. [R325](results/R57-three-hundred-twenty-fifth-supplement-the-reference-condition-in-the-true-tate-tower-and-the-integral-size-of-its-excess.md).
+
+### R326: preserving the original integral action
+Finite-character valuations and local norm-compatible lifts can miss the true central order. Use the unmodified global generator or the actual coefficient action. [R326](results/R57-three-hundred-twenty-sixth-supplement-central-order-and-the-information-retained-by-wild-unit-ranks.md).

@@ -16,14 +16,20 @@
 
 [全证](results/R57-three-hundred-twenty-fifth-supplement-the-reference-condition-in-the-true-tate-tower-and-the-integral-size-of-its-excess.md)：F_n=K(E[p^n])，真ρ_n类群商A_n、允许p分歧再除同标单位的B_n。h_n=len Sha[p^n]，a_n=通常Sel局部像在Kummer中的余长。r_n=n+h_n+a_n，b_n=n+h_n+2a_n，降模无误差；a_n最终恒t。B∞秩1+corank Sha，有限初等因子成对。whole有限⇔某层dim p^(n−1)B_n=1⇔某层b_n<3n。未证无穷p。核Hiranouchi–Ohshita已刊Th6.16。R324远端全文同；#85已补R319–324。
 
+## R326：全部有限角色赋值仍缺真正作用
+
+[全证](results/R57-three-hundred-twenty-sixth-supplement-central-order-and-the-information-retained-by-wild-unit-ranks.md)：同标两个整体算子逐个有限角色乘子赋值完全同，真中心阶却可不同；改造会改变原始R159指数。局部真norm相容还可保整个一级输入而令中心阶恰2/3/4；不宣称保留原全局生成元。已核Schneider–Venjakob Th2.2。R325 dccdd18f远端同，#85已登记。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
-- native_public_read_commit: 6ce84c538fef69e7192ef953ba6066928151cb0d
-- native_public_pull_observed_utc: 2026-12-10 09:41:28 UTC
+- native_public_read_commit: a8404b63543f90e189432e59f90f1178afc8db80
+- native_public_pull_observed_utc: 2026-12-10 09:42:52 UTC
+- api_public_read_commit: 99be22d2e0a5ab6a1b5e16f188c0f778e7d17334
+- api_public_read_observed_utc: 2026-12-10 09:44:24 UTC (not a literal pull)
 
 之前逐次规则读点和双库实际同步完整记录见[上期交接](https://github.com/Rogerhu12/math-research-public/blob/48864e4ed9e6aceb66b620078af5c44014b9a783/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/HANDOFF.md)，近次公库Actions 399cae3b995dbc91b60a03034f514fdf14f8833c 08:49:37 UTC，私库08:53:05 UTC后，09:20:26 UTC已重新用稀疏索引实际拉取，私有读点另在本地交接，根规则同，干净。每次pull只读README变更，双库每小时至少一次，计划09:48提前再同步。H<10000B、open<30000B、单文<100000B、log条≤5行，逐结论推，nFF即重基再推。仍在工作。
 
@@ -32,3 +38,5 @@
 09:34 API读取恢复，R321–323远端证明逐字同；09:35:14 #85仍secondary。09:36 API快照 bfbb26bf3c1f85c60eee70e16810fd4500a33195，公库本题仅本会目录变，9题issue无新增输入；母题H及log新增R1582–84已读，未见解决本题。原生离线，按根8/17保留完整小文本。
 
 2026-12-10 09:39:18 UTC 公库恢复实际pull ddca4eae18cc98ce415f27fbf2950262723ce3fc 双规则同。两次API写ref未成功，核最新main未含R324，改回正常git。
+
+2026-12-10 09:42:52 UTC 公库恢复实际pull a8404b63543f90e189432e59f90f1178afc8db80 双规则同。前次同为实际pull c000bb44ee6e70358bd54124be85654bfd43088d 09:42:42 UTC，规则同。两次nFF均立即重基，第三次过程断开且未获结果，核main d29ed3b4未合，按根8/17继续。
