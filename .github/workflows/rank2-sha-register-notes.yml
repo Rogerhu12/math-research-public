@@ -26,7 +26,4 @@ jobs:
           git clone --filter=blob:none --sparse --depth=1 --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RANK2_REGISTER_DIR"
           cd "$RANK2_REGISTER_DIR"
           git sparse-checkout set topics/rank2-sha-infinitely-many-p
-          RANK2_LAST_REVIEWED="$(python3 -c 'import json; print(json.load(open("topics/rank2-sha-infinitely-many-p/notes/registration-request.json"))["reviewed_commit"])')"
-          [[ "$RANK2_LAST_REVIEWED" =~ ^[0-9a-f]{40}$ ]]
-          git fetch --filter=blob:none --depth=1 origin "$RANK2_LAST_REVIEWED"
           python3 topics/rank2-sha-infinitely-many-p/scripts/register_completed_notes.py
