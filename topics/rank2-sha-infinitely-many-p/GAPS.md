@@ -7,7 +7,7 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
-## 当前缺口：R1596–1604
+## 当前缺口：R1596–1617
 
 **同一原曲线与同一素数的判定。** 记 $r=p-\chi_K(p)$，令 $\lambda_i(b)$ 为原 Tate 标量类群第 $b$ 层的降序指数。充分大 $p$ 处以下任一条件成立，当且仅当原主部有限：
 
@@ -15,7 +15,9 @@ $$
 - [R1598](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)：有 $b$ 满足 $\lambda_3(b)<b$。对调 $u=-1$ 处同一类群的奇数位与偶数位分别给两条局部线的全部有限商；该处奇数位有界不控制 $u=0$ 处第三位。
 - [R1603](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)（只在普通处）：原平凡驯角的对数项与整微分无穷尾之和非零。有限截断的超越性不给极限非零。R1596 非平角的一导和 R1599 去原因子后的首系数也不单独控制这个极限。
 
-**真正的惯性点。** [R1601](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md) 的参考点本原。待证无穷多个所述惯性素数上目标点的整除指数恰为一，足以给整个原主部零。这是原固定水平微分在 $p+2$ 位置的单位问题。R1600 的所有伴随位总长度至多 $(1/4+o(1))\varphi(p+1)$ 仍允许指定位置超出二。R1602 的辅助导子提升保留原点指数。
+**原点与两型。** R1605–08 把原指数一的充分判据扩到两型全部充分大素数，即固定原系数 $H_{1+p-\chi_K(p)}$ 为单位。普通处 R1609 给增长斜率一的对数，未排除额外增长。R1610–12 给整块分母、无标号首圈多项式和 Hasse 线；R1613 的七个二次微分真实共读 $H_{p+2}^2$，密度一的私有双极只证全局独立。R1614 的固定两 Taylor 系数商有同时两型的必非零行列式，缺该式全外素清分母界。R1616 的固定几何周期商有共同分母界，尚不能转给前一逐项商。
+
+**惯性原角的新等价。** [R1615](results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md) 给每层有号 CM 和的精确全局极格；[R1617](results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md) 把原处单位等价于导子 $p^2$ 的真实目标对数在指定驯角生成完整野迹零整格。须在无穷多惯性素数证明这一生成性；仅有非零或其他角生成仍不够。R1600 的伴随位总长度上界仍允许指定位置超出二。
 
 ## 直接剩余命题：R1590–1595
 
