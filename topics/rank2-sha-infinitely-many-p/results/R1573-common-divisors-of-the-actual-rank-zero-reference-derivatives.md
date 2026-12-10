@@ -193,3 +193,95 @@ $$
 leaves only primes $q\le\sqrt{C_sN}+2$ with exponents at most $O_s(1+\log_q(C_sN))$. Summation of the logarithms and comparison of the omitted quadratic tail with the sum over all integers prove (2), with the same field-normalized convention at all coefficient places as in the interval proof.
 
 For $a\ne0$, the local choice $n\equiv a\bmod s$, $r\mid n$ requires $\gcd(s,r)\mid a$. The large-prime gap proof above does not impose this extra condition, but the rank-zero unit argument at a small ordinary prime and the exact inert formula (6) are used only when this condition holds. Finally the proof of (5) fixes its stride before choosing $J$, the recovery functions, and their primes of good reduction. The constants and the set $S_s$ here are not asserted to be uniform in a stride growing with a study prime.
+
+
+## 补证：Every Smith factor of the actual degree-ninety derivative window
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-the-invariant-factors-of-a-window-of-elliptic-theta-derivatives-in-the-original-degree-ninety-line.md)。以下保留全部证明正文。
+
+# The invariant factors of a window of elliptic theta derivatives in the original degree-ninety line
+
+Put $E_1:y^2=x^3+1$, $dz=dx/(2y)$, $x=\wp(z)$, $\sigma'(0)=1$ and $d=90$. Fix the reduced Néron frame in which the scalar-five sections for $E_{225}$ and its individual reference $E_{5625}$ are
+$$
+ U=s_{225}=35z^6+O(z^{12}),\qquad
+ V=a_{5625}/a_{5625}(0)=1+O(z^6).
+$$
+The two sections have degree $d$ on $E_1$. On the degree-360 cover both are evaluated at $2z$. We keep the complete old vectors, including the opposite quinary cubic and the high ternary character of the reference, as in [the scalar-five comparison in all six-divisible weights](../notes/2026-12-08-the-same-scalar-five-theta-rows-in-all-angular-weights-divisible-by-six.md). Write $h_n(W)=W^{(n)}(0)$.
+
+Let $W_1,\ldots,W_e$ be any fixed independent algebraic sections in the six-invariant part $\mathcal L$ of $H^0(E_1,\mathcal O(d[O]))$, including, in particular, the actual pair $U,V$. Use a number field $F$ of definition. There are an integer $C$, a fixed finite set of primes $S$, and a starting index $N_0$ such that the matrix
+$$
+      D_N=(h_n(W_i))_{1\le i\le e,\ N\le n\le CN,\ 6\mid n}
+                                                                        \tag{1}
+$$
+has full rank for every $N\ge N_0$. All its local Smith factors in $\mathcal O_F[1/S]$ are units at split primes and above inert primes $q>\sqrt{CN}+4d+10$. At each remaining inert prime and each coefficient place the exponent of **each** Smith factor is
+$$
+                 \frac{N}{q^2-1}+O_{W_1,\ldots,W_e}(1+\log_q(CN)).
+                                                                        \tag{2}
+$$
+The estimate holds for every factor, including the smallest and the largest. Thus the ideal of minors of size $b$, $1\le b\le e$, with the factors at $S$ omitted, has field-normalized log norm
+$$
+        bN\sum_{\substack{q\notin S\\q\ {\rm inert\ in}\ K}}
+                    \frac{\log q}{q^2-1}+O_{F,W,C}(\sqrt N\log(2N)).
+                                                                        \tag{3}
+$$
+Here $K=\mathbf Q(\sqrt{-3})$. The constants for the window length can be chosen using only $d$. No statement of unit rank on a single varying angular residue class is needed in (1).
+
+## Uniform reduction of the whole linear system
+
+The sixteen sections
+$$
+             S_j=\sigma^{6j}(x\sigma^2)^{45-3j},\qquad 0\le j\le15
+$$
+give a basis. Indeed $S_j/\sigma^d=x^{45-3j}$, and an invariant function with sole allowed pole $d[O]$ is a polynomial of degree at most fifteen in $x^3$. Their leading terms are $z^{6j}$. The Hurwitz derivatives are integral outside a fixed set by the integral sigma theorem and $x\sigma^2=(\sigma')^2-\sigma\sigma''$, as in [the reference-ideal proof](../notes/2026-12-10-the-common-divisor-in-a-multiplicative-interval-of-the-actual-rank-zero-reference-derivatives.md). Enlarge $S$ so the basis coordinates of all $W_i$ are integral, one of their nonzero maximal coordinate minors is a unit at every remaining place, and $F$ is unramified there.
+
+In each characteristic outside $S$ and larger than $8d+6$, consider any nonzero linear combination $W$ of the reduced basis sections, allowing the coefficients to depend on the characteristic. Its zero divisor has degree $d$. Use the elliptic function
+$$
+                    H_W(P)=W(P)^4/W([2]P).
+$$
+The quotient is taken in the symmetric rigidified line. Equivalently the factor $W/\sigma^d$ is the polynomial described above and $\sigma(2z)/\sigma(z)^4$ is the normalized division function for $[2]$. This expression makes $H_W$ a rational function in every indicated characteristic. Its pole degree is at most $4d$, and it is regular at $O$, including when $W$ vanishes there. It is nonconstant. Otherwise the finite, nonempty support of the zero divisor of $W$ would equal its full preimage by $[2]$, although every point has four distinct preimages.
+
+With $\partial$ the invariant derivation, $\partial H_W$ is nonzero and has degree at most $8d$: differentiation increases each pole order by at most one. Let $D_W$ denote the smooth projective normalization of the image of $(H_W,\partial H_W)$. The extensions from the rational field generated by $H_W$ to the elliptic function field, here understood over the algebraic closure of the residue field, have degrees at most $4d$. They are separable and tame. On $D_W$ the differential $dX/Y$ pulls back to $dz$; a pole would therefore pull back to a pole, also in positive characteristic by tameness. Thus $D_W$ has positive genus, and Riemann–Hurwitz gives genus one. An irreducible affine plane equation $P_W(X,Y)$ has total degree at most $12d$, by bounding the degrees of the two coordinate projections by $4d$ and $8d$.
+
+Set $I=4d+6$. The positive columns $h_i$, $6\mid i$, $0<i\le I$, separate the entire reduced pencil whenever $q>I+8d$. To see this, lift the coefficients of any nonzero pencil member, and take its expansion up to degree $I$, whose factorials are units. If its constant is zero, its order at the origin is at most $d$, also seen from the leading terms of the basis. If its constant is $a\ne0$ and all its positive columns through $I$ vanish, $H_W=a^3+O(z^{I+1})$. This contradicts $\deg H_W\le4d$. The additive parameter here is only needed through $I$ where its integral change of coordinate has unit tangent. We may and do exclude the finitely many smaller primes.
+
+Take $K_0=100d+100$, and $N>I+2d$. For a prime $q>K_0N$, suppose the columns through $K_0N$ in (1) fail to have full rank. There is a nonzero member $W$ of the reduced pencil for which they all vanish. Let $T(z)$ be the Taylor polynomial below degree $N$ of a lift. Its reduction is nonzero since $\operatorname{ord}_O(W)\le d$. All coefficients through $K_0N$ can be reduced, and the non-six degrees vanish. Thus $W=T+O(z^{K_0N+1})$ to this precision, and
+$$
+        H_W=R+O(z^{K_0N+1-2d}),\qquad R=T(z)^4/T(2z).
+$$
+This safe precision allows the leading $d$ zeros in the denominator. This identity and its derivative hold in the truncated additive parameter: conversion from $t=-x/y$ uses the integral formal point through order $K_0N<q$. Equivalently one may first truncate in the integral parameter and convert with the available precision loss. The orders of the rational function $H_W-\mathrm{constant}$ in the two parameters agree. After substitution into $P_W(R,R')$, a common denominator for $R,R'$ is $T(2z)^2$, with both numerator degrees at most $5N$. The cleared polynomial has degree at most $60dN$ and vanishes to order at least $K_0N-2d$. It vanishes identically. The rational function $R$ cannot be constant, since a nonconstant rational function of degree at most $4d$ on $E_1$ cannot have contact with a constant beyond degree $4d$. Thus the substitution gives a nonconstant rational map from $\mathbf P^1$ to $D_W$, impossible by Lüroth. This proves full rank modulo every $q>K_0N$ with a bound uniform in the reducing pencil. In this argument the genus-one equation is chosen anew for the actual reduced section; its coefficients need no height bound.
+
+## Integral transport on the other primes
+
+For a split prime $q$ use an integral height-one isomorphism $\iota:\widehat{\mathbf G}_m\longrightarrow\widehat E_1$ over the completed unramified integer ring. Write $\log_{E_1}\iota(T)=\Omega_q\log(1+T)$ with $\Omega_q$ a unit. In the ordinary parameter the Néron sigma is integral, with simple leading term, by [Mazur–Stein–Tate, Theorem 1.3](https://doi.org/10.4171/dms/4/17). Here its correction constant is zero: the automorphism $z\mapsto\zeta_3 z$ and uniqueness send the weight-two constant to $\zeta_3^{-2}$ times itself. Thus the formal sigma of that theorem is precisely the normalized $\sigma(z)$ used in $S_j$. Also $x\sigma^2$ is integral in the same parameter: the double pole of $x$ is cancelled by the two simple zeros. Consequently each $W_i(\Omega_q\log(1+T))$ is integral and is the Amice transform of a bounded measure $\mu_i$ on $\mathbf Z_q$. For every positive $i$ and $m\ge0$ this gives the simultaneous column congruence
+$$
+    \Omega_q^{i+m(q-1)}h_{i+m(q-1)}(W)
+            \equiv\Omega_q^i h_i(W)\pmod q .                         \tag{4}
+$$
+Indeed both columns are moments of the same measure on the full $\mathbf Z_q$ and the two monomials agree modulo $q$ there. Positivity of $i$ handles the nonunits. The unramified coefficient extension is faithfully flat, and all column scalars are units.
+
+At an inert prime put $r=q+1$, $c=d[z^r]\log(\sigma(z)/z)$ and $\widetilde W=e^{-cz^r}W$. Then $v_q(c)=-1$ and
+$$
+          v_q([z^b]\widetilde W)\ge-\lfloor b/(5(q-1))\rfloor.
+$$
+The [integral curvature estimate, (3)](../notes/2026-12-09-the-curvature-recurrences-of-the-original-unary-theta-section-and-all-multiples-of-its-supersingular-angle.md) applies to each basis member: its proof takes $t^dW/\sigma^d$ integral in $t=-x/y$, which follows directly from the displayed polynomials in $x$. It therefore applies to arbitrary integral pencil coefficients. For $0\le i\le I$, $r>I$, expand the exponential to obtain
+$$
+ \frac{m!c^{-m}}{((q+1)m+i)!}\,h_{(q+1)m+i}(W)
+   =\sum_{a=0}^m(m)_a c^{-a}[z^{ar+i}]\widetilde W
+   \equiv \frac{h_i(W)}{i!}\pmod q.                                 \tag{5}
+$$
+Here $(m)_a$ is the falling factorial. For $q>2I+10$, $a-\lfloor(ar+i)/(5(q-1))\rfloor\ge1$ for all $a\ge1$. This proves integrality and the congruence even when $m!$ has many factors of $q$.
+
+Fix $C>K_0+I+10$. For $q\le K_0N$ use a set of $e$ independent positive columns $i\le I$ obtained above. For each take the least $m\ge0$ with $n_i=i+(q-1)m\ge N$ at split $q$, or with $n_i=i+(q+1)m\ge N$ at inert $q$. These indices are in $[N,CN]$, are multiples of six, and are distinct as their residues $i$ are distinct. At a split prime (4) yields a unit maximal minor of the actual matrix. At an inert prime, (5) gives a unit maximal minor after each column is divided by its scalar
+$$
+       D_{q,m,i}=((q+1)m+i)!\,c^m/m!,\qquad
+       v_qD_{q,m,i}=\frac{m+i+s_q(m)-s_q((q+1)m+i)}{q-1}.           \tag{6}
+$$
+All large primes in this argument are outside the fixed $S$, which also absorbs $q\le2I+10$ and $q\le I+8d$.
+
+If $q>\sqrt{CN}+I+2$, then $m+i<q$ and $v_q(((q+1)m+i)!)=m$, so these columns already have a unit determinant. At smaller inert primes the right side of (6) is at most $N/(q^2-1)+O_I(1+\log_q(CN))$. Every entry of (1) has valuation at least $N/(q^2-1)-1-\log_q(CN)$ by the same exponential estimate and Legendre's formula, as in the [reference ideal, (5)](../notes/2026-12-10-the-common-divisor-in-a-multiplicative-interval-of-the-actual-rank-zero-reference-derivatives.md). Taking the selected maximal minor bounds the sum of the Smith exponents above, while each exponent separately is at least this entrywise lower bound. This proves (2) for every exponent. Summing their first $b$ valuations and the quadratic tail of the convergent prime sum gives (3).
+
+## The two original rows at angles zero and six
+
+For $U,V$ the two inert reduced columns in (5) at $i=0,6$, in that order, give the exact determinant $-35$ with rows $U,V$. The first column is $(0,1)$ and the second is $(35,[z^6]V)$. At a split $q$, take one **positive** index divisible by $q-1$, and one index congruent to $6$ modulo $q-1$. In the first column the target is zero modulo $q$ and the reference is a unit outside a fixed set. This uses the original ordinary primitive central interpolation with its two Euler factors: at positive weight both are units, the target has zero central value at weight zero, and the reference has a unit zero-weight value, including the factors from its rational three-torsion and the Hasse bound as in the reference proof. For the target one can equivalently use the [ordinary unary square, (5)](../notes/2026-12-09-two-integral-unary-theta-measures-and-the-first-logarithmic-moment-of-the-original-coefficient-225-section.md). In the second column (4) gives the target $35\cdot6!$ multiplied by the explicit unit $\Omega_q^{6-n}$. The resulting determinant is again a unit. The same construction works in the window by choosing each index as above.
+
+Thus the first positive Taylor term of the target gives an explicit second direction in the window matrix at either reduction type. It has angular residue six. To obtain nonvanishing of a logarithmic derivative of the original rank-two branch one would still have to transfer this column back to residue zero while controlling the native analytic derivative. Neither (4) nor (5) changes the angular residue, and (1) also contains all the intervening columns.
