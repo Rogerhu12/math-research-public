@@ -1,0 +1,50 @@
+{
+  "frames": [
+    {
+      "file": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "function": "registered",
+      "line": 119
+    },
+    {
+      "file": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "function": "read",
+      "line": 97
+    },
+    {
+      "file": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "function": "commit",
+      "line": 87
+    },
+    {
+      "file": "subprocess.py",
+      "function": "run",
+      "line": 550
+    },
+    {
+      "file": "subprocess.py",
+      "function": "communicate",
+      "line": 1209
+    },
+    {
+      "file": "subprocess.py",
+      "function": "_communicate",
+      "line": 2141
+    },
+    {
+      "file": "subprocess.py",
+      "function": "wait",
+      "line": 1264
+    },
+    {
+      "file": "subprocess.py",
+      "function": "_wait",
+      "line": 2045
+    }
+  ],
+  "materials_traversed": 0,
+  "message": "Command '['git', '-C', '/home/runner/work/math-research-public/math-research-public', 'cat-file', '-e', '3b8bcf382124cbcbe0dd6e6d4e6f4d5f23183b94^{commit}']' timed out after 59.99999558100001 seconds",
+  "new_equilibria": 0,
+  "schema": "q151-H060-original-M28-recorded-runtime-readback-v1",
+  "semantic_readback_complete": false,
+  "type": "TimeoutExpired"
+}
