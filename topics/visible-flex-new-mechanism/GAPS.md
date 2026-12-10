@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[正帽辛生成函数与真实全盘原函数](results/R940-one-spherical-generating-function-integrates-a-positive-chiral-disk-with-a-free-radial-metric-and-all-parabolic-boundary-traces.md)将Gauss面积和连接精确消去，剩一个椭圆标量以及原标架的周期/极点条件。物理生成器10真步仍有极散布.42535、独验三Gram约3053，未得新合格体。
+
 [完整Gauss域、滚动支撑与三迹实算](results/R940-the-parabolic-chiral-normal-loop-determines-the-entire-spherical-domain-of-any-positive-complementary-cap.md)：真抛物法圈方位导>.125154、低于赤道，任正帽需一重盖北域；3072点全对最小滚半径.34343，.30包偏层采样D2.81908。长g竖直投影面积2.482755在可行窗；16真径规步使三迹Darboux残差RMS .65931→.55375，末形矩阵/正K仍失败。
 
 [旧正帽弦门与新完整长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)：真抛物圈半弦>1.354601、端切要求L>1.509239；首正g全族误>.02292727。新半段曲率5/4的实际闭对象整类L>1.600236、参照D<2.575476、reach≥.284，非圆正帽全边仍未成。
