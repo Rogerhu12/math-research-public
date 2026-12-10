@@ -427,3 +427,5 @@
 2026-12-10 13:04:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：The primitive reference point on the original neighbor orbit。惯性进行类的参考Heegner点本原，目标点的实际Mordell–Weil指数为有限伴随群半长。
 
 2026-12-10 13:04:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：The fixed Waldspurger periods of both old differentials。在同一个旧环面和固定角上，参考微分首项非零，目标微分首项严格为零。
+
+2026-12-10 13:04:52 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：One fixed horizontal primitive and the first divided coefficient。固定水平原函数的第p+2系数为单位当且仅当目标点指数为一，对应伴随群长二。
