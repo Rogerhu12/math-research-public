@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b37ad3ce226096597615e23630574bc237293887。
+最近读过 README 的提交：107a9922f5492cac564438b8174dc9bec1019c37。
 
 ## 近期已证明
+
+- **R2119-both-isogeny-selmer-groups-and-a-rank-zero-test-with-arbitrary-split-binary-support**（已证明）：[完整证明](results/R2119-both-isogeny-selmer-groups-and-a-rank-zero-test-with-arbitrary-split-binary-support.md)。在带号 Steinberg 真极二降中纳入任意多个 ℓ≡1 mod 4 且 (ℓ/p)=1 的二标分裂素，显式确定两侧同源 Selmer 群和 p 行。一极时给出直接可判的秩零排除。
 
 - **R2119-a-fourth-power-radical-for-a-rational-cube-with-an-independent-actual-cartan-field**（已证明）：[完整证明](results/R2119-a-fourth-power-radical-for-a-rational-cube-with-an-independent-actual-cartan-field.md)。若 J=t³，三挠四线的实际二次域 L 与原 K 不同，则不计类数，rad(6D_K D_L)≫P^{4−ε}，P 可取同一 K 全部深度积。K 为 Eisenstein 域时更有 |D_L|≫P^{8−ε}。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group**（已证明）：[完整证明](results/R2119-the-pole-columns-of-the-distinguished-cassels-row-and-the-exact-one-pole-two-selmer-group.md)。带号 Steinberg 降层的同源 Selmer 群上，对任意奇数个指定真极，Cassels 配对的 p 行在 q_j 列的符号为 −(q_j/p)₄(−1)^{s_j}。一极时全二 Selmer 维数精确为 1 或 3。
 
-- **R2119-the-dyadic-condition-removes-the-residue-modulo-eight-of-the-true-odd-pole**（已证明）：[完整证明](results/R2119-the-dyadic-condition-removes-the-residue-modulo-eight-of-the-true-odd-pole.md)。二处未分歧 Kummer 提升排掉有理因子 2，判别式排掉四次域的 χ_{−8} 分量。原真极 r₀≡7 mod 8 的二降判别推广至所有 r₀≡3 mod 4，两种模 p 极型均适用。
-
 ## 当前缺口和工作文件
 
-仅余两域相同及外支撑无界。非立方 J 的对应目标是 K 为 Eisenstein 域。
+高维核仍需完整局部提升及配对。
 
-把二、三挠的实际支撑比较用于同一外导子的非消失。
+统一求出源模四扩张与所有分裂素的局部 Kummer 像。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端恢复后再次离线，使用远端稀疏检出续推。
