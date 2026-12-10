@@ -1,0 +1,8 @@
+{
+  "source_commit": "b3856430927d1e1cf8b0d9f8f1aad23bb9eba6e4",
+  "retained_current_manifest": "results/runs/48520667084/extension-1-H020-free295-14steps-after-607-1540tiles/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2226,
+  "tracked_directory_before_bytes": 199353441,
+  "registry_sha256": "8ed8d98e30e51fd24182c3371ee1ad6388aab7b5ebb4365cb4de4f87d54bf4b2"
+}
