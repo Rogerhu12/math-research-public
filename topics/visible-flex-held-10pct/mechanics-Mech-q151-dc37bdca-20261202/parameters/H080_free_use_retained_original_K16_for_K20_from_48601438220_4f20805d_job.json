@@ -1,0 +1,16 @@
+{
+  "name": "H080-free-keep-K16-and-recover-K20-from-48601438220",
+  "script": "H080_free_keep_K16_until_a_distinct_K20_vector_profile_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_free_use_retained_original_K16_for_K20_from_48601438220_4f20805d.json",
+    "--plan-sha256",
+    "a4a60f49215810996a263b35500635eea6a85282fa11ad24ea382c84e067938d",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
