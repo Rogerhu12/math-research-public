@@ -1,0 +1,18 @@
+{
+  "schema": "q151-read-held-field-after-original-archive-closure-v1",
+  "entry": [
+    "scripts/read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+    "9461a72862dffa24ae7421a571208ab697a31c6e77f2c25e0d8757ce4db470c7"
+  ],
+  "case": "read-H020-free295-after-the-two-short-trials-and-the-original-K36",
+  "source_case": "H020-free295-14steps-two-full-material-sums-after-687",
+  "reader_template": [
+    "parameters/contact_H020_verified_K36_and_the_current_14_step_trial_pair_4f20805d_read_template.json",
+    "de65c9391c42ab477e78643ef93284b290cc1f18bf46b673031c8ee9b2e54ead"
+  ],
+  "execution": [
+    48572713522,
+    149244904237,
+    "97f97e3b9e10a7d907bbc8785b01ee34efcd61a3"
+  ]
+}

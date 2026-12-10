@@ -1,0 +1,18 @@
+{
+  "schema": "q151-read-held-field-after-original-archive-closure-v1",
+  "entry": [
+    "scripts/read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+    "9461a72862dffa24ae7421a571208ab697a31c6e77f2c25e0d8757ce4db470c7"
+  ],
+  "case": "read-H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
+  "source_case": "H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
+  "reader_template": [
+    "parameters/H060_F51_after_128_short_trials_and_complete_full_and_half_work_4f20805d_reader_template.json",
+    "2d14e99225d862955a9ab6577415733ed52be9586ffc664a230648fa72e40d84"
+  ],
+  "execution": [
+    48584528354,
+    149287214722,
+    "ac6b679ba31ed4d1d12b8016dcd4bf371d7ef80b"
+  ]
+}

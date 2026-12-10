@@ -1,0 +1,14 @@
+{
+  "name": "read-H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
+  "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/observe_H060_free80_F51_after_the_first_128_short_pair_blocks_4f20805d.json",
+    "--plan-sha256",
+    "e57505a85c237571484183c8a017f2a350e1ac4d4239debe1222ef6ed2ee8e8d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,27 +1,47 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 743,
+  "batch": 744,
   "jobs": [
     {
-      "name": "H040-soft-free270-after-16-accepted-and-1689-retained-material-tiles",
-      "script": "contact_H040_soft_free270_continue_the_original_trials_with_checked_64_angle_geometry_4f20805d.py",
+      "name": "read-H020-free295-after-the-two-short-trials-and-the-original-K36",
+      "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_soft270_16_steps_1689_material_tiles_checked_geometry_4f20805d.json",
+        "{task}/parameters/observe_H020_soft295_after_the_two_original_short_trials_and_K36_4f20805d.json",
         "--plan-sha256",
-        "b1b4d353e6830b330a62444a1ff0a6a6f46ece62ab3eefbd7d3bfb416675d29a",
-        "--cache",
-        "{cache}",
+        "69d44161e0eae9d511f5aa2440d0e6eee53171969299e7e270b8ec0e11fa46fc",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H080-free265-after-635-step-0005-and-1988-paired-tiles",
+      "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/observe_H080_free265_after_1988_blocks_and_five_accepted_points_4f20805d.json",
+        "--plan-sha256",
+        "474965797083a48c734f10145b0b689fbc659ec91e977c47658967030361bc46",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "read-H060-free80-F51-after-the-128-short-pair-tiles-with-all-48-angles",
+      "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/observe_H060_free80_F51_after_the_first_128_short_pair_blocks_4f20805d.json",
+        "--plan-sha256",
+        "e57505a85c237571484183c8a017f2a350e1ac4d4239debe1222ef6ed2ee8e8d",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

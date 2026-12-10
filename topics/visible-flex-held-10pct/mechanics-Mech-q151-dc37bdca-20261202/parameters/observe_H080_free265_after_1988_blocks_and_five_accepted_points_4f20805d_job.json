@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free265-after-635-step-0005-and-1988-paired-tiles",
+  "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/observe_H080_free265_after_1988_blocks_and_five_accepted_points_4f20805d.json",
+    "--plan-sha256",
+    "474965797083a48c734f10145b0b689fbc659ec91e977c47658967030361bc46",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

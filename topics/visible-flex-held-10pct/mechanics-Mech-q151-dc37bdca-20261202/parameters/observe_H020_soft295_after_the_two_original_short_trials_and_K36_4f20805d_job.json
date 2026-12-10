@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-free295-after-the-two-short-trials-and-the-original-K36",
+  "script": "read_actual_held_field_after_closure_of_the_registered_physical_run_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/observe_H020_soft295_after_the_two_original_short_trials_and_K36_4f20805d.json",
+    "--plan-sha256",
+    "69d44161e0eae9d511f5aa2440d0e6eee53171969299e7e270b8ec0e11fa46fc",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
