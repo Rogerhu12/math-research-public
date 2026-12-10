@@ -1,0 +1,767 @@
+{
+  "schema": "q151-process-local-fixed-sample-cache-v1",
+  "context": {
+    "contract": "a7592b8871031a4851185330cce7306f5585caf14e0eb7eee72d8e04ac406180",
+    "frame": "71856f11da7a0a43dcc2e327d4b7675ac819b64a82c1948f5d71926762d2d386",
+    "h_mm": 0.002537558809979872
+  },
+  "context_sha256": "41d4a1c4c40a579a31f24c8a7db77ccfc5a6050fe61c5de6010ccdf3dc87844f",
+  "implementation_sha256": "f68d1d2c7a76ec5911a9a0f537b7586d754cea77183a5e247e2df61b46af20c2",
+  "cached_sample_count": 562,
+  "sample_manifest_sha256": "578464d12cb0a8bbc4c6f71506be0779215ab5cfc842359caebda0133e806b51",
+  "cache_closed": true,
+  "stats": {
+    "calls": 2236,
+    "original_sample_calls": 562,
+    "cache_hits": 1674,
+    "writes": 562,
+    "raw_bytes_written": 7003577328,
+    "stored_bytes": 7004248656,
+    "written_array_count": 32034,
+    "original_sample_seconds": 615.9142312659942,
+    "write_seconds": 9.563487593002264,
+    "read_seconds": 0.560306467990813,
+    "io_fallbacks": 0,
+    "layout_fallbacks": 0,
+    "space_fallbacks": 0,
+    "cache_corruption_fallbacks": 0,
+    "failures": []
+  },
+  "model_coefficients": 3745,
+  "material_h_mm": 0.002537558809979872,
+  "scale": 1.0,
+  "old_sample_operator_changed": false,
+  "cached_equilibrium_or_force_arrays": 0,
+  "owner_sampler_replaced": false,
+  "copied_model_cannot_share_bound_sampler": true,
+  "full_raw_payload_digest_verified_on_every_load": false,
+  "restored_cross_process_cache_members": 0,
+  "numerical_acceptance_gates_changed": false,
+  "cache_disposable_not_an_official_array_artifact": true,
+  "stride_preserving_source_sha256": "1eb28f898e016cf2a272f23c5921defbfc8fbfe2f2b3153032bc17950c016f38",
+  "layout_check": "Shape/dtype/payload SHA256, byte strides, address modulo 64, alignment and writeability.",
+  "mapped_transport_sha256": "1058c357336a7624dbde3932ab1dbc07bbfa6f883f5831df8f2ade1fdab0358a",
+  "storage": "private_unlinked_raw_file_readonly_handle_private_writable_mapping",
+  "full_raw_payload_and_layout_verified_before_first_reuse": true,
+  "private_backing_identity_checked_on_every_load": true,
+  "backing_descriptors_per_tile": 1,
+  "backing_descriptors_current": 562,
+  "measured_array_examples": {
+    "shoulder_1": {
+      "request": {
+        "context_sha256": "41d4a1c4c40a579a31f24c8a7db77ccfc5a6050fe61c5de6010ccdf3dc87844f",
+        "chart": "shoulder",
+        "side": 1,
+        "q": {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "sha256": "a9c8ce6afea5ee6a636a144a4b01df341e6150e865a71eb77aa6b8e7c905d39e"
+        },
+        "u": {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+        }
+      },
+      "logical_payload_sha256": "7bfdbd9812ca8238e704002cefe57498aadf0f616bc2c060f6e06fb30752f12f",
+      "array_groups": [
+        {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_q",
+            "grid_d",
+            "grid_dq",
+            "grid_dqq",
+            "grid_side",
+            "grid_polar",
+            "grid_polq",
+            "grid_polqq"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_u"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            49152,
+            3072,
+            24,
+            8
+          ],
+          "names": [
+            "grid_y0",
+            "extra_00",
+            "extra_01",
+            "extra_02",
+            "extra_03",
+            "extra_15",
+            "extra_16",
+            "extra_17",
+            "extra_18",
+            "extra_19",
+            "extra_20",
+            "extra_21",
+            "extra_22",
+            "extra_23",
+            "extra_24",
+            "extra_25",
+            "extra_26",
+            "extra_27",
+            "extra_28",
+            "extra_29",
+            "extra_30",
+            "extra_31",
+            "extra_32",
+            "extra_33",
+            "extra_34",
+            "extra_35",
+            "extra_36",
+            "extra_37",
+            "extra_38",
+            "extra_39"
+          ]
+        },
+        {
+          "dtype": "<i8",
+          "shape": [
+            19
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "basis_m"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128,
+            19
+          ],
+          "strides": [
+            152,
+            8
+          ],
+          "names": [
+            "H_00",
+            "H_01",
+            "H_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            16,
+            19,
+            65
+          ],
+          "strides": [
+            9880,
+            520,
+            8
+          ],
+          "names": [
+            "B_00",
+            "B_01",
+            "B_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            384,
+            24,
+            2304,
+            8
+          ],
+          "names": [
+            "extra_04",
+            "extra_05",
+            "extra_06",
+            "extra_07",
+            "extra_08",
+            "extra_09",
+            "extra_10",
+            "extra_11",
+            "extra_12",
+            "extra_13",
+            "extra_14"
+          ]
+        }
+      ],
+      "array_count": 57,
+      "logical_bytes": 12626200,
+      "mapped_bytes": 12627664
+    },
+    "cap_1": {
+      "request": {
+        "context_sha256": "41d4a1c4c40a579a31f24c8a7db77ccfc5a6050fe61c5de6010ccdf3dc87844f",
+        "chart": "cap",
+        "side": 1,
+        "q": {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "sha256": "d4158e2abc9d1cda3bd3fd288c472436bfdfacc20ba4bf78a20c32d62e267425"
+        },
+        "u": {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+        }
+      },
+      "logical_payload_sha256": "e638c0ebe2ebe8ad76b4f841e0ca7145ec2eebf81e3eb986b357b707914976c9",
+      "array_groups": [
+        {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_q",
+            "grid_d",
+            "grid_dq",
+            "grid_dqq",
+            "grid_side",
+            "grid_polar",
+            "grid_polq",
+            "grid_polqq"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_u"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            49152,
+            3072,
+            24,
+            8
+          ],
+          "names": [
+            "grid_y0",
+            "extra_00",
+            "extra_01",
+            "extra_02",
+            "extra_03",
+            "extra_15",
+            "extra_16",
+            "extra_17",
+            "extra_18",
+            "extra_19",
+            "extra_20",
+            "extra_21",
+            "extra_22",
+            "extra_23",
+            "extra_24",
+            "extra_25",
+            "extra_26",
+            "extra_27",
+            "extra_28",
+            "extra_29",
+            "extra_30",
+            "extra_31",
+            "extra_32",
+            "extra_33",
+            "extra_34",
+            "extra_35",
+            "extra_36",
+            "extra_37",
+            "extra_38",
+            "extra_39"
+          ]
+        },
+        {
+          "dtype": "<i8",
+          "shape": [
+            19
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "basis_m"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128,
+            19
+          ],
+          "strides": [
+            152,
+            8
+          ],
+          "names": [
+            "H_00",
+            "H_01",
+            "H_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            16,
+            19,
+            65
+          ],
+          "strides": [
+            9880,
+            520,
+            8
+          ],
+          "names": [
+            "B_00",
+            "B_01",
+            "B_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            384,
+            24,
+            2304,
+            8
+          ],
+          "names": [
+            "extra_04",
+            "extra_05",
+            "extra_06",
+            "extra_07",
+            "extra_08",
+            "extra_09",
+            "extra_10",
+            "extra_11",
+            "extra_12",
+            "extra_13",
+            "extra_14"
+          ]
+        }
+      ],
+      "array_count": 57,
+      "logical_bytes": 12626200,
+      "mapped_bytes": 12627488
+    },
+    "shoulder_-1": {
+      "request": {
+        "context_sha256": "41d4a1c4c40a579a31f24c8a7db77ccfc5a6050fe61c5de6010ccdf3dc87844f",
+        "chart": "shoulder",
+        "side": -1,
+        "q": {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "sha256": "a9c8ce6afea5ee6a636a144a4b01df341e6150e865a71eb77aa6b8e7c905d39e"
+        },
+        "u": {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+        }
+      },
+      "logical_payload_sha256": "b5bd813102f6a8bccacf563579a77e131a8492a694bdd35ffc652345e1871c61",
+      "array_groups": [
+        {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_q",
+            "grid_d",
+            "grid_dq",
+            "grid_dqq",
+            "grid_side",
+            "grid_polar",
+            "grid_polq",
+            "grid_polqq"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_u"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            49152,
+            3072,
+            24,
+            8
+          ],
+          "names": [
+            "grid_y0",
+            "extra_00",
+            "extra_01",
+            "extra_02",
+            "extra_03",
+            "extra_15",
+            "extra_16",
+            "extra_17",
+            "extra_18",
+            "extra_19",
+            "extra_20",
+            "extra_21",
+            "extra_22",
+            "extra_23",
+            "extra_24",
+            "extra_25",
+            "extra_26",
+            "extra_27",
+            "extra_28",
+            "extra_29",
+            "extra_30",
+            "extra_31",
+            "extra_32",
+            "extra_33",
+            "extra_34",
+            "extra_35",
+            "extra_36",
+            "extra_37",
+            "extra_38",
+            "extra_39"
+          ]
+        },
+        {
+          "dtype": "<i8",
+          "shape": [
+            19
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "basis_m"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128,
+            19
+          ],
+          "strides": [
+            152,
+            8
+          ],
+          "names": [
+            "H_00",
+            "H_01",
+            "H_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            16,
+            19,
+            65
+          ],
+          "strides": [
+            9880,
+            520,
+            8
+          ],
+          "names": [
+            "B_00",
+            "B_01",
+            "B_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            384,
+            24,
+            2304,
+            8
+          ],
+          "names": [
+            "extra_04",
+            "extra_05",
+            "extra_06",
+            "extra_07",
+            "extra_08",
+            "extra_09",
+            "extra_10",
+            "extra_11",
+            "extra_12",
+            "extra_13",
+            "extra_14"
+          ]
+        }
+      ],
+      "array_count": 57,
+      "logical_bytes": 12626200,
+      "mapped_bytes": 12627264
+    },
+    "cap_-1": {
+      "request": {
+        "context_sha256": "41d4a1c4c40a579a31f24c8a7db77ccfc5a6050fe61c5de6010ccdf3dc87844f",
+        "chart": "cap",
+        "side": -1,
+        "q": {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "sha256": "d4158e2abc9d1cda3bd3fd288c472436bfdfacc20ba4bf78a20c32d62e267425"
+        },
+        "u": {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+        }
+      },
+      "logical_payload_sha256": "f90db6b7fe3a9a536398d92a244ae23a29ba91d64775290a85ebda45cbf3163b",
+      "array_groups": [
+        {
+          "dtype": "<f8",
+          "shape": [
+            16
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_q",
+            "grid_d",
+            "grid_dq",
+            "grid_dqq",
+            "grid_side",
+            "grid_polar",
+            "grid_polq",
+            "grid_polqq"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "grid_u"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            49152,
+            3072,
+            24,
+            8
+          ],
+          "names": [
+            "grid_y0",
+            "extra_00",
+            "extra_01",
+            "extra_02",
+            "extra_03",
+            "extra_15",
+            "extra_16",
+            "extra_17",
+            "extra_18",
+            "extra_19",
+            "extra_20",
+            "extra_21",
+            "extra_22",
+            "extra_23",
+            "extra_24",
+            "extra_25",
+            "extra_26",
+            "extra_27",
+            "extra_28",
+            "extra_29",
+            "extra_30",
+            "extra_31",
+            "extra_32",
+            "extra_33",
+            "extra_34",
+            "extra_35",
+            "extra_36",
+            "extra_37",
+            "extra_38",
+            "extra_39"
+          ]
+        },
+        {
+          "dtype": "<i8",
+          "shape": [
+            19
+          ],
+          "strides": [
+            8
+          ],
+          "names": [
+            "basis_m"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            128,
+            19
+          ],
+          "strides": [
+            152,
+            8
+          ],
+          "names": [
+            "H_00",
+            "H_01",
+            "H_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            16,
+            19,
+            65
+          ],
+          "strides": [
+            9880,
+            520,
+            8
+          ],
+          "names": [
+            "B_00",
+            "B_01",
+            "B_02"
+          ]
+        },
+        {
+          "dtype": "<f8",
+          "shape": [
+            6,
+            16,
+            128,
+            3
+          ],
+          "strides": [
+            384,
+            24,
+            2304,
+            8
+          ],
+          "names": [
+            "extra_04",
+            "extra_05",
+            "extra_06",
+            "extra_07",
+            "extra_08",
+            "extra_09",
+            "extra_10",
+            "extra_11",
+            "extra_12",
+            "extra_13",
+            "extra_14"
+          ]
+        }
+      ],
+      "array_count": 57,
+      "logical_bytes": 12626200,
+      "mapped_bytes": 12627328
+    }
+  }
+}

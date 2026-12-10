@@ -1,0 +1,139 @@
+{
+  "completed": 556,
+  "contract_sha256": "45ccffa302d531bf57af4538cde6532a01f41b70e54f9c7f43853fa0064a8364",
+  "members": {
+    "HW": [
+      {
+        "file": "7cadcba948fd0a08fbff6598a3a46442a53936c8edc5f1d055e4897f5228625c.npz",
+        "sha256": "7cadcba948fd0a08fbff6598a3a46442a53936c8edc5f1d055e4897f5228625c",
+        "start": 0,
+        "stop": 3747
+      }
+    ],
+    "HZ": [
+      {
+        "file": "1f980a040f0887f4680194d0e5d2a1d42f28ef466d29c19a43142582219edbb1.npz",
+        "sha256": "1f980a040f0887f4680194d0e5d2a1d42f28ef466d29c19a43142582219edbb1",
+        "start": 0,
+        "stop": 3747
+      }
+    ],
+    "energy": [
+      {
+        "file": "ad58ea299480fe8587cd48541a47650aeecbf9cdf5a57513ce39610a4e6e7284.npz",
+        "sha256": "ad58ea299480fe8587cd48541a47650aeecbf9cdf5a57513ce39610a4e6e7284",
+        "start": 0,
+        "stop": 2
+      }
+    ],
+    "g": [
+      {
+        "file": "440d9d7e01d161ba0d2091048d8e026d7fd0cc828538144f62ef1ca8fdbb0305.npz",
+        "sha256": "440d9d7e01d161ba0d2091048d8e026d7fd0cc828538144f62ef1ca8fdbb0305",
+        "start": 0,
+        "stop": 3747
+      }
+    ],
+    "membrane_force": [
+      {
+        "file": "6afd92104952c17d04a0fcd490b7461e6cb20b3081669ab3ed5c47e1b6fd7bcf.npz",
+        "sha256": "6afd92104952c17d04a0fcd490b7461e6cb20b3081669ab3ed5c47e1b6fd7bcf",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "minarea": [
+      {
+        "file": "2f43c6d9c9c7128b3dc1aea03a229c980849b4d4449577e31652d1da45cc059a.npz",
+        "sha256": "2f43c6d9c9c7128b3dc1aea03a229c980849b4d4449577e31652d1da45cc059a",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "nearby_k": [
+      {
+        "file": "f2882ccf5ecde043e647b53c4871849936f02782924986d768acea7b06deac8f.npz",
+        "sha256": "f2882ccf5ecde043e647b53c4871849936f02782924986d768acea7b06deac8f",
+        "start": 0,
+        "stop": 4
+      }
+    ],
+    "shape": [
+      {
+        "file": "43560d6806ded5ed9a2e6d9e452905d460801120dd86135c0e9bb1d10f62d5fd.npz",
+        "sha256": "43560d6806ded5ed9a2e6d9e452905d460801120dd86135c0e9bb1d10f62d5fd",
+        "start": 0,
+        "stop": 2
+      }
+    ]
+  },
+  "phase": "release_03",
+  "previous_members": {
+    "HW": [
+      {
+        "file": "29b1838a8151a32d985762157bb3e4933a4d53b64b8d542ba8763e1ab17e6a65.npz",
+        "sha256": "29b1838a8151a32d985762157bb3e4933a4d53b64b8d542ba8763e1ab17e6a65",
+        "start": 0,
+        "stop": 3747
+      }
+    ],
+    "HZ": [
+      {
+        "file": "78e164d86f6c4814b6e1e11bfd5b2e68ee8e742bb104051d3aa7f709c8a63c51.npz",
+        "sha256": "78e164d86f6c4814b6e1e11bfd5b2e68ee8e742bb104051d3aa7f709c8a63c51",
+        "start": 0,
+        "stop": 3747
+      }
+    ],
+    "energy": [
+      {
+        "file": "c10cdf1e1fad83324ce63d98144d38a2e29ac57e3ba315bbc77e79f80457be84.npz",
+        "sha256": "c10cdf1e1fad83324ce63d98144d38a2e29ac57e3ba315bbc77e79f80457be84",
+        "start": 0,
+        "stop": 2
+      }
+    ],
+    "g": [
+      {
+        "file": "4ff6fefa65c06990d4c66bd503be93ac6affa03ae6f9d973ee6d26d0966bdc6e.npz",
+        "sha256": "4ff6fefa65c06990d4c66bd503be93ac6affa03ae6f9d973ee6d26d0966bdc6e",
+        "start": 0,
+        "stop": 3747
+      }
+    ],
+    "membrane_force": [
+      {
+        "file": "5ab6d0f40d7fc2fd37907adc78d68c6d8bc0b9c78a1628b43a2257db5b6f718c.npz",
+        "sha256": "5ab6d0f40d7fc2fd37907adc78d68c6d8bc0b9c78a1628b43a2257db5b6f718c",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "minarea": [
+      {
+        "file": "2f43c6d9c9c7128b3dc1aea03a229c980849b4d4449577e31652d1da45cc059a.npz",
+        "sha256": "2f43c6d9c9c7128b3dc1aea03a229c980849b4d4449577e31652d1da45cc059a",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "nearby_k": [
+      {
+        "file": "c830174e301c5783f9dd62c35abd6f175ef034366756773ea6d3d77d7cfaf544.npz",
+        "sha256": "c830174e301c5783f9dd62c35abd6f175ef034366756773ea6d3d77d7cfaf544",
+        "start": 0,
+        "stop": 4
+      }
+    ],
+    "shape": [
+      {
+        "file": "866d070a6bb901c77d4e0887f50313fef4afffa0a3d10bcb92458ad199d0b5d7.npz",
+        "sha256": "866d070a6bb901c77d4e0887f50313fef4afffa0a3d10bcb92458ad199d0b5d7",
+        "start": 0,
+        "stop": 2
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 556
+}

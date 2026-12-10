@@ -1,0 +1,156 @@
+{
+  "angle_deg": 60,
+  "physical_coordinates": 3745,
+  "affine_fixed_CS": 3736,
+  "controls": [
+    "translation_x",
+    "translation_y",
+    "translation_z",
+    "rotation_x",
+    "rotation_y",
+    "rotation_z",
+    "C",
+    "S"
+  ],
+  "M9_parent": {
+    "run_id": 47571135896,
+    "job_id": 145834018409,
+    "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+    "archive_id": 15966524030,
+    "archive_sha256": "930da522ee57c0239f63edd71580bdc9d746372a145e8028c68080cc3c9be051",
+    "archive_bytes": 2529091108,
+    "archive_name": "q151-extension-47571135896-1-a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192",
+    "case": "a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192"
+  },
+  "comparison_source": [
+    "results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json",
+    "030ebc33b7e5531419f35b721b9113e92c39b293cceeec0b1d9416b1c8ba84a4"
+  ],
+  "by_rule": {
+    "G3": {
+      "stage": "finite free-chord local fold",
+      "history": "M9_released_G3_history.json",
+      "history_sha256": "899e70dd2c2e881a40e6f3d2398e9693efcc7122e6a40b98970cca4251440e67",
+      "accepted": true
+    },
+    "G5": {
+      "stage": "finite free-chord local fold",
+      "history": "M9_released_G5_history.json",
+      "history_sha256": "4a4f2eaaa31e0e6639f9c0fc8505b801672f9d5d0333cdb23e719bbbec7ad75a",
+      "accepted": true
+    }
+  },
+  "comparison": {
+    "by_rule": {
+      "G3": {
+        "h_mm": {
+          "M9": 0.002537297612371923,
+          "M11": 0.0025625822294978763,
+          "relative_to_M11": 0.009866851035998781
+        },
+        "C_mm": {
+          "M9": 7.496613375984078,
+          "M11": 7.334642742714261,
+          "relative_to_M11": 0.022082961495392125
+        },
+        "membrane_J": {
+          "M9": 1.1611457961636945e-09,
+          "M11": 1.247662766910919e-09,
+          "relative_to_M11": 0.06934323363790951
+        },
+        "bending_J": {
+          "M9": 8.464897892009155e-09,
+          "M11": 8.554455736634155e-09,
+          "relative_to_M11": 0.010469145832559739
+        },
+        "energy_J": {
+          "M9": 9.62604368817285e-09,
+          "M11": 9.802118503545075e-09,
+          "relative_to_M11": 0.017962934778695584
+        },
+        "local_h_resolution_mm": {
+          "M9": 2.130455573968115e-08,
+          "M11": 1.1892798064933068e-09
+        }
+      },
+      "G5": {
+        "h_mm": {
+          "M9": 0.0025373009670971204,
+          "M11": 0.002562586842320279,
+          "relative_to_M11": 0.009867324223152434
+        },
+        "C_mm": {
+          "M9": 7.4966039361837185,
+          "M11": 7.334641909140607,
+          "relative_to_M11": 0.022081790638104736
+        },
+        "membrane_J": {
+          "M9": 1.1611563127687857e-09,
+          "M11": 1.2476700159404862e-09,
+          "relative_to_M11": 0.069340211807917
+        },
+        "bending_J": {
+          "M9": 8.464922156983766e-09,
+          "M11": 8.55450127257632e-09,
+          "relative_to_M11": 0.010471576628286117
+        },
+        "energy_J": {
+          "M9": 9.626078469752553e-09,
+          "M11": 9.802171288516806e-09,
+          "relative_to_M11": 0.01796467472166557
+        },
+        "local_h_resolution_mm": {
+          "M9": 4.6639397567490146e-07,
+          "M11": 4.682824511802461e-07
+        }
+      }
+    },
+    "M9_relative_source_h": 1.3221628970276508e-06,
+    "within_two_percent": {
+      "M9_G3_G5": true,
+      "released_M9_M11": {
+        "G3": true,
+        "G5": true
+      }
+    }
+  },
+  "stage": "both released folds measured",
+  "original_chord": {
+    "coefficient": 0.16821778205495375,
+    "raw": "0d563b669eace5f83e755c923d8851ac4772f4b35939c510df488e86461064a7",
+    "formula": {
+      "chord_norm": 0.703445970847181,
+      "raw_coefficient_norm": 3.042840228507857,
+      "raw_rows": [
+        -5.623509088025929e-15,
+        -3.902838572565872e-15,
+        6.3142542466577666e-18,
+        2.7995130167994752e-15,
+        -1.5670229072551199e-15,
+        -4.344059834071601e-13,
+        2.6367796834847468e-15,
+        1.1620058507666293e-14
+      ],
+      "feasible_rows": [
+        0.0,
+        7.888609052210118e-31,
+        1.4328918786241035e-31,
+        -3.1107331572250975e-29,
+        1.1064301419046967e-28,
+        -1.599491033297968e-16,
+        1.1102230246251565e-16,
+        4.139542888028874e-17
+      ],
+      "correction_coefficient_l2": 2.902046003253755e-14,
+      "field_units": "One unit of the original final chord coefficient",
+      "formula": "(F55/2+F65/2-F60)/norm minus its representation using actual 55/65 and the legacy 60 seed"
+    },
+    "natural_reference_h_mm": 0.028
+  },
+  "direct_quadratic_Nmm": {
+    "G3": 9.77073068645023e-25,
+    "G5": 9.76950754389514e-25,
+    "spread": 1.2231949489204143e-28,
+    "positive_above_spread": true
+  }
+}
