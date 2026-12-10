@@ -1,44 +1,28 @@
-name: Cover the remaining Beta diameter window with the two directed axis traces
+name: Develop new complete negative-curvature Beta shoulders on the retained movable waist
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-all-remaining-beta-cap-diameters-with-directed-true-axis-traces.json
+      - topics/visible-flex-new-mechanism/computations/20261210-new-stronger-negative-curvature-profiles-on-the-same-swept-beta-waist.json
 permissions:
   contents: read
-  actions: read
 jobs:
-  length:
+  stronger:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_refine_the_complete_beta_cap_diameter_window_with_both_enclosed_axis_traces.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_two_complete_convex_meridian_lengths_using_true_beta_terminal_support_and_strictly_separated_point_donors.py
-            /topics/visible-flex-new-mechanism/computations/20261210-all-remaining-beta-cap-diameters-with-directed-true-axis-traces.json
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48529915077
-          artifact-ids: 16398404462
-          merge-multiple: true
-          path: input
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48540910302
-          artifact-ids: 16402833709
-          merge-multiple: true
-          path: input/axes
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
+            /topics/visible-flex-new-mechanism/computations/20261210-new-stronger-negative-curvature-profiles-on-the-same-swept-beta-waist.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy python-flint
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_refine_the_complete_beta_cap_diameter_window_with_both_enclosed_axis_traces.py topics/visible-flex-new-mechanism/computations/20261210-all-remaining-beta-cap-diameters-with-directed-true-axis-traces.json report input
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py topics/visible-flex-new-mechanism/computations/20261210-new-stronger-negative-curvature-profiles-on-the-same-swept-beta-waist.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: remaining-beta-cap-radii-with-true-axis-traces
+          name: complete-new-negative-profile-beta-port-and-physical-lengths
           path: report/

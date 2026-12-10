@@ -396,3 +396,5 @@ B：48540004489所有可行极高、所有凸供体真外包严排D0≤2.9087194
 B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降至.000573/.000703；在未排直径窗加全口支持面、真镜半平面和两端切线/长弦，并令南北帽只在必要检验取平均。
 
 - 12:04 UTC A：[所有竖截线](results/R940-every-oblique-vertical-section-of-the-true-rim-obeys-a-common-length-bound-with-optimal-tilt-of-the-support-direction.md)。B 48541430974实物已在原.8845证量规窗用两镜排精确正径盘。45de7136的共形形算子源保留移接新口，不在已退目标消耗原生；A换保护弧R和非保护密度，B另改负带参数。
+
+[真Beta旧口全部量规排除](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)：48541430974合并两条有向真轴、所有极高与真D，原−1/4至.42的正帽在所有凭.8845证宏的D₀≤2.948333336均不能实现精确径g。最后42个R窗Lx−Ly>.0119488257；小R另已兼覆。全时管双宏的旧实物仍在，但停止给其固定口添正帽，转同一真扫腰的新负曲率开发。不是ppm下界。

@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[真Beta旧口全部量规排除](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)：48541430974合并两条有向真轴、所有极高与真D，原−1/4至.42的正帽在所有凭.8845证宏的D₀≤2.948333336均不能实现精确径g。最后42个R窗Lx−Ly>.0119488257；小R另已兼覆。全时管双宏的旧实物仍在，但停止给其固定口添正帽，转同一真扫腰的新负曲率开发。不是ppm下界。
+
 B：[真实横截Beta口完整正帽](results/R940-a-complete-physical-cap-on-the-actual-transverse-beta-rim-has-a-reproducible-boundary-energy-defect.md)的24组全盘实测以48533970575原件1c89e273收尾。独立96×320、12迹P1能谱[.78577683,1.28031236]，原Gauss材料三Gram峰75.20，均无连续误差界。48518147713旧另一帽的射线中批失正、积分位置偏差达1.32，不能用作全盘内距证。全闭几何与双宏另由f5e86e28严格支付。当前同时改真实正帽物形、边迹能量和谐坐标推前面积；根所排旧原两盘/U/长短鼻的六标固定放置须换运动。
 
 [整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。
