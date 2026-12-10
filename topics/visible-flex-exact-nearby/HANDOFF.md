@@ -1,19 +1,19 @@
 # 交接：同一可见精确闭等距族
 
-**Astra-exact-e68bc6c3-20261206；2026-12-10T01:12:19.880495+00:00。未完成，继续闭题。**
-[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/4a91849d750b4781226221a041df6dbd452dd1ac/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+**Astra-exact-e68bc6c3-20261206；2026-12-10T01:18:01.501603+00:00。未完成，继续闭题。**
+[完整前证与递归交接](https://github.com/Rogerhu12/math-research-public/blob/7a55f660750ad9dadb1150dd3420180be427e621/topics/visible-flex-exact-nearby/HANDOFF.md)保此前全部定量、失败、输入、源与历史。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收、规则与实际同步
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；两实质真开握逐点全时固定且各diam≥.2D；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族，不以局部块/近零代替。
 每结论即推；至少每小时actual partial checkout/pull --rebase；每pull核根/题README，有变只读diff立即遵循；nonff/CAS立即实际pull核规再推。H<10000B、md<100KB、题≤200000000B、log≤5非空行；串行main，不因故障/时长收尾。
-两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root实际原生blob:none sparse pull --rebase **2026-12-10T01:12:19.880495+00:00@299bf901a77583d3d6439a21c18751affa32c8d5**，两规diff空；下次实际pull不迟于一小时。
-host00:34失联后依根8小文本fallback；01:06终端恢复但磁盘重置，重新blob:none sparse并回terminal Git。全部已成源均存Git，失败和完整旧证/读规索引保留。
+两规原blob **b9484a599d60e395cafa7258690df32bca330fc2 / 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12**。root亲读pure实际blob:none partial pull --rebase **2026-12-10T01:18:01.501603+00:00@9ad114f439cafd622b9f7d0ccfbec9e1a5daf08e**，两规diff空；下次实际pull不迟于一小时。
+00:34失联依根8小文本fallback；01:06重建原生partial并推7a55f660，01:14终端再次offline，续pure实际pull与小文本；恢复即回Git，源和历史均已保存。
 
 ## 固定对象与真正缺口
 
 始终原R607场、固定ηκ/双gauge/两真帽及α=(3√3−1114)/1693；|ξ*|<1.699863e−7，raw<1.220e−15只是近似。
-**61388真实有限Schur自身逆或有效同域替代、uniform强Gauss球、完整raw零及aux消除、同零上的精确族和全部几何门仍未闭。**
+**61386真实有限Schur自身逆或有效同域替代、uniform强Gauss球、完整raw零及aux消除、同零上的精确族和全部几何门仍未闭。**
 原355或局部块不替全有限逆；七真帽右逆不能直接减维。
 
 ## 全物理传播、外部与真帽
@@ -22,7 +22,9 @@ host00:34失联后依根8小文本fallback；01:06终端恢复但磁盘重置，
 [真中纬作用](notes/2026-12-09-e68bc6c3-R634-the-signed-physical-midpoint-action.md)57808a0a与[全Q32尾/单臂](notes/2026-12-09-e68bc6c3-R634-the-whole-angular-midpoint-remainder-and-the-two-single-arms.md)0f30d00b保130真种子/双半3930格/原χF/C/根pad/全∞尾。SS/SN/NN误<.127987065/.083951754/.013509240，B<.009268311。原实际匹配外臂继续。
 [双mean与Γ](notes/2026-12-09-e68bc6c3-R634-both-original-mean-frobenius-rows.md)保6个joint18×18；同端detS(.51405806,1.60544218)、N(−1.35927270,−.63067954)。[完整帽高度](notes/2026-12-09-e68bc6c3-R634-both-complete-physical-cap-height-forms.md)两0..4真块均4+/1−、σmin S>.649291/N>.768770。
 [全真自由行](notes/2026-12-09-e68bc6c3-R634-true-cap-defects-on-the-physical-midpoint-waves.md)同130种子上S2/4与N0..4七行右逆<9.83149，真H⅓∞尾和freeL²都保。
-run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对与临界压力](notes/2026-12-09-e68bc6c3-R634-ten-true-cap-incidences-and-all-critical-pressure-errors.md)现补全双轮廓∞压力尾<1.394e−18、实际端臂和七二次项合价，程序已提交启动；run48427805294/art16346161275已成，原25项有8项隔零；[两真小块](results/R634-two-true-physical-cap-minors.md)det<−11.805/−6.701，全部外Schur/控制仍另付。[同材料钟全传播](results/R634-two-contour-material-clock-propagation.md)已证双向/双角号/mean，输入(rY,P,Mu)带.0023749到末端(P,Mu)带.0018024，范<1.30e7；有理核实际通过。[物理355全远臂](results/R634-distant-physical-cap-feedback.md)已证去两外腿≥2^19费<2.021e−12，内部保全P逆；明确A=L B左行/两半权。[完整标准光学头](results/R634-complete-optical-head-feedback.md)前74999含51808迹，J2^20双臂费<4.277e−59且保全P逆；[同三控/双gauge/真phase](results/R634-original-borders-in-optical-head-feedback.md)的51811×51811双臂误<1.707e−26；L逆/两半权/任时起点28m均已付。[新真加权外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)再消342 ordinary+240 sparse，现61385慢迹+3控制=61388，最大29985342918350；同原双帽/全history/两向臂/真实半权，弱<50、图<51.091535。完整近块逆仍开；独立CI48440279300全过，原3ZIP/两8×8/两名单一致。
+[十真帽/两bare小块](notes/2026-12-09-e68bc6c3-R634-ten-true-cap-incidences-and-all-critical-pressure-errors.md)已保3933段/62有号块/全部25配对与临界压力；[同材料钟传播](results/R634-two-contour-material-clock-propagation.md)双向/双角号/mean保全，输入带.0023749至.0018024范<1.30e7。[远物理355](results/R634-distant-physical-cap-feedback.md)、[全51808光学头](results/R634-complete-optical-head-feedback.md)及[同三控/双gauge/phase](results/R634-original-borders-in-optical-head-feedback.md)双臂尾已全付，L逆及任时28m保；完整数值与各SHA在前交接。
+[完整稀疏外部](notes/2026-12-10-e68bc6c3-R634-the-frequency-weighted-sleeve-and-the-sparse-physical-exterior.md)原两脚真权再消582=342 ordinary+240 sparse，61388=61385慢迹+3控制，最大29985342918350；弱<50/图<51.091535，CI48440279300全过。
+[完整P反馈后的两物理坐标](notes/2026-12-10-e68bc6c3-R634-two-physical-coordinates-through-all-exterior-histories.md)新增已证：南2/3×北2/3的整Schur四号+2.20565,+1.39642;+3.19168,−.79138，det<−6.2025、两模逆<2.0493；连原整个P的product逆<5.7460e7，故真实余**61386=61383迹+三控制**。同一ρφ先合真帽与到达压力再插值；KD为实Gershgorin共同majorant，复共轭真实换元与Jacob仅一次。全49有理ceil和79门root独立核同；非自伴完整P首组压缩<.000533316，其余内部历史/控制/两gauge/phase均保，未认余61386可逆。
 
 ## 原355全连续逆与完整失败记录
 
@@ -43,5 +45,5 @@ run48417218118真10个cap incidence各3933段/62块已经成功；[完整配对�
 ## 新闭C²高场后验及同族几何
 
 [同闭场全账](notes/2026-12-09-e68bc6c3-R633-closed-directions-on-the-original-meridian-tests.md)保两高/四低/六真行/四BK/全节点/phase/ηκξ。旧弱S/source/y不能转给新C²场。
-[两闭C²场全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)保4119元/25整weak/六真行/phase；旧sh=1不经强再降价，六held jets严格零。第一权p>.000052563921781、n>.00042621959296、skew<.000056614280391；原F/R det<−1.9329958132e−8、σmin>.00004411823764、逆<22667，第二权亦过。仅原355加两C²方向，低ζ仍H¹ form-domain。[同原指定源/完整lift](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)run48440777138、48444579303均成：|δξ|<2.916566e−8、总|ξ|<1.991521e−7<2.171e−7，‖yFR‖<4.958640e−11。selected全Hilbert逆<1.219307e11，held全场/16ηκ产品<8.839206e−8；只在该选定子系统。4119元64ratio强八槽实/.0009/.00114分别<.000099634661/.000375479386/.001277285801，.00114未过且仍需全低强lift。旧路径失败已记，修复与输入均核；同原源两轮廓/64组合计算已投，未预认新界。完整61388/强uniform零解继续。
+[两闭C²场全五边框](notes/2026-12-10-e68bc6c3-R633-two-closed-meridians-after-the-physical-phase-elimination.md)保4119元/25整weak/六真行/phase；旧sh=1不经强再降价，六held jets严格零。第一权p>.000052563921781、n>.00042621959296、skew<.000056614280391；原F/R det<−1.9329958132e−8、σmin>.00004411823764、逆<22667，第二权亦过。仅原355加两C²方向，低ζ仍H¹ form-domain。[同原指定源/完整lift](notes/2026-12-10-e68bc6c3-R633-the-prescribed-source-on-the-two-closed-material-meridians.md)run48440777138、48444579303均成：|δξ|<2.916566e−8、总|ξ|<1.991521e−7<2.171e−7，‖yFR‖<4.958640e−11。selected全Hilbert逆<1.219307e11，held全场/16ηκ产品<8.839206e−8；只在该选定子系统。4119元64ratio强八槽实/.0009/.00114分别<.000099634661/.000375479386/.001277285801，.00114未过且仍需全低强lift。旧路径失败已记，修复与输入均核；同原源两轮廓/64组合计算已投，未预认新界。完整61386/强uniform零解继续。
 R628原全512+3607/33043叶/八槽<.000999135335已成；R494 D<4.212、真握diam>4、未配准Hausdorff>.21080102。R576含反射分离、δ<.00009572、reach≥1/7.5>.03D。R632 selector只在原强域。最后仍必须同一完整raw零和固定g全时精确族。
