@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1809（The even and odd slopes of the two-step inert Frobenius on the full squared Hermite series）**。惯性处两步 Frobenius 在各角有精确单位返回，非平凡角斜率均奇，唯一偶斜率是原平凡角阶数的两倍。[完整证明](results/R1809-the-even-and-odd-slopes-of-the-two-step-inert-frobenius-on-the-full-squared-hermite-series.md)。
+
 - **R1808（The two oriented ordinary Frobenius operators on every Euler primitive of the original squared Hermite series）**。两个方向互逆的 CM Frobenius 合成有理算子，在全部普通角对任意阶 Euler 积分控制分母，保留原 Euler 因子代价。[完整证明](results/R1808-the-two-oriented-ordinary-frobenius-operators-on-every-euler-primitive-of-the-original-squared-hermite-series.md)。
 
 - **R1807（The exact ordinary common denominator of the first Euler primitive of the integerized squared Hermite sequence）**。整化平方 Hermite 序列的首次 Euler 积分公分母恰为分裂素数的最小公倍数部分。一条固定有理序列在平凡角的三阶积分检测原通常有限。[完整证明](results/R1807-the-exact-ordinary-common-denominator-of-the-first-euler-primitive-of-the-integerized-squared-hermite-sequence.md)。
