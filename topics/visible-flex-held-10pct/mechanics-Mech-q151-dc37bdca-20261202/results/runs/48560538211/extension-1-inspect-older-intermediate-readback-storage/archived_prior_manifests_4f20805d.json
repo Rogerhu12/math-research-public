@@ -1,0 +1,8 @@
+{
+  "source_commit": "018eea3785762ded3052cadee83bc0cd61e1d4da",
+  "retained_current_manifest": "results/runs/48560538211/extension-1-inspect-older-intermediate-readback-storage/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1943,
+  "tracked_directory_before_bytes": 199948428,
+  "registry_sha256": "a70306b10e7a5c14c06687c4ee2ed42d421b91395d39cb05a89a2ccbc0c9f658"
+}
