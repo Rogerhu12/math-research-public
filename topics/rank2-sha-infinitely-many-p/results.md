@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1774（One rank-two supersingular graph quotient and one conductor at all prescribed prime powers）**。整图商的每个大素分量就是二次剩余域上的点群。任意有限批指定素数幂可共用一图一导子，生成原标量乘正号线。[完整证明](results/R1774-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md)。
+
 - **R1773（Supersingular tests in one progression and the exact span of all product moments through degree two）**。在同一进度上比较前两层提升密度，固定超奇异图的平方自由乘积至二次矩只需单素数与双素数混矩，给出隔离顶点的导子代价。[完整证明](results/R1773-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md)。
 
 - **R1772（Two fixed binomial prefixes and the complete supersingular trace without a moving harmonic matrix）**。原超奇异配对的整条权向量只需两条固定中央二项式前缀。倒数对称确定共振位置，反对称化后一个端点量也可删去。[完整证明](results/R1772-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md)。

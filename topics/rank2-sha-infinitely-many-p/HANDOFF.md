@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：052ee781ea2ca0d83ca91b386d7e0d51f3e00aae
+最近读过的提交：3d76705bb00f5e533517b9988e1b224068b14dfe
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1770：A weight p plus three supersingular pairing for the original inert logarithm
-
-原惯性主部无限迫固定模曲线上一批超奇异配对为零，权为 p+3 的输入由线性范围内的固定数域乘积算出，完整保留原始项扣除。[完整证明](results/R1770-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)。
-
 ### R1771：One fixed harmonic Cauchy matrix for the cubic supersingular trace
 
 经 Legendre 线迹和二类多项式的有理积分，把三次超奇异分母精确化为同一调和数 Cauchy 矩阵，给出避开本素除法的公式。[完整证明](results/R1771-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md)。
@@ -43,3 +39,7 @@
 ### R1773：Supersingular tests in one progression and the exact span of all product moments through degree two
 
 在同一进度上比较前两层提升密度，固定超奇异图的平方自由乘积至二次矩只需单素数与双素数混矩，给出隔离顶点的导子代价。[完整证明](results/R1773-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md)。
+
+### R1774：One rank-two supersingular graph quotient and one conductor at all prescribed prime powers
+
+整图商的每个大素分量就是二次剩余域上的点群。任意有限批指定素数幂可共用一图一导子，生成原标量乘正号线。[完整证明](results/R1774-one-rank-two-supersingular-graph-quotient-and-one-conductor-at-all-prescribed-prime-powers.md)。
