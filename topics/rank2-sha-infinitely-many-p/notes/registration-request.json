@@ -1,71 +1,24 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "324e588b1c25f60af2d43c30d04126db3f4fa811",
+  "reviewed_commit": "bc05e09745945be6e996e275f121dcaf305c173f",
   "supplements": [
     {
-      "number": 1563,
-      "source": "notes/2026-12-10-a-linear-window-and-an-exact-anti-diagonal-valuation-for-the-original-divided-angular-moments.md",
-      "source_blob": "65a1e7631b185254469a026f11f933155b7ceaf2",
-      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
-      "title": "An effective linear window and exact 89 Smith exponents for the original ratios",
-      "summary": "原89简单极点给所有90倍数列的线性行窗，逐列归一后模89恰可逆反对角，已知c只需有限原比值即可求。保此非零仅需每项浅一阶精度，89的CRT二次成本真消失；同一原矩阵的bad研究p短差分下界也付。"
-    },
-    {
-      "number": 1563,
-      "source": "notes/2026-12-10-integerizing-the-first-angular-derivative-by-finite-differences-and-isolating-its-exact-denominator-primes.md",
-      "source_blob": "e0fcfc9a28554ee2759b83f41c4084e92ff3869b",
-      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
-      "title": "Finite-difference carries preserve the original derivative and isolate its denominator primes",
-      "summary": "逐阶Newton carry准确保持原一导而去掉每步i!成本，全高度二次项降至(1/2)Σlogp/(p+1)^2，89只付O(X)。J_n/(nM(n))²的分母prime support恰原通常主部有限素；单p短反角比较的两个主项准确相抵。"
-    },
-    {
-      "number": 1563,
-      "source": "notes/2026-12-10-prescribed-derivative-patterns-in-the-finite-difference-reconstruction.md",
-      "source_blob": "8d4c7d97f843f9e44c554c2b0e31584d93735957",
-      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
-      "title": "Arbitrary derivative patterns satisfy the reconstructed height and determinant bounds",
-      "summary": "完整构造任意预设非零prime support：即只89好也能同享改进高度、原89非零反角和所有重构bad差分界。故一般CRT性质不能排除有限support，后续须保原theta有限层质量或其他真正原数据。"
-    },
-    {
-      "number": 1563,
-      "source": "notes/2026-12-10-the-first-positive-smith-layer-as-a-finite-weil-trace-of-the-original-degree-ninety-sections.md",
-      "source_blob": "4f00cfed4acd6eef321377fe9f85686e7c89cfcd",
-      "result": "results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md",
-      "title": "The first positive Smith layer of the actual degree-ninety theta ratio",
-      "summary": "原level-p角质量的两次积分给首剩余Hankel；有限平坦范相位严格给Z=c z^(p+1)，矩阵等于两固定真Taylor串先取stride商的指定系数。保真实半Weil/Fermat相位，并给高λ区间精确rank，未改成任意模型质量。"
-    },
-    {
-      "number": 1564,
-      "source": "notes/2026-12-10-a-balanced-triple-with-both-original-thirteen-test-curves-and-two-nonzero-weight-four-central-values.md",
-      "source_blob": "f5cb78ed855aee3fcef2a4caaaef6bb864f2b9f1",
-      "result": "results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md",
-      "title": "A genuine balanced CM triple retaining both fixed rational target curves",
-      "summary": "真实13平移简单一阶零和Galois给两非零权四primitive中心；固定三weight2的全Euler张量恰含E37、E81289，余伴随sign−，总解析阶至少五。完整因子匹配已付，未将非零donor当原signed端点。"
-    },
-    {
-      "number": 1564,
-      "source": "notes/2026-12-10-the-quartic-artin-contraction-and-the-fixed-chow-heegner-points-of-the-thirteen-test-triple.md",
-      "source_blob": "929801d52236c5b04dccfcbab7579511cd8981f2",
-      "result": "results/R1564-fixed-rank-two-first-character-families-and-their-genuine-local-transfers.md",
-      "title": "The actual quartic Artin contraction and fixed Chow-Heegner point projections",
-      "summary": "两辅助槽的混合Hodge块精确为N·AI(κ)，13环类C4；真实Poincaré缩并七项对角给固定有理MW点。两目标联合p-adic代数对数独立，固定代数AJ若strict必零；仍需随p派生互反律，未偷用低rank定理。"
-    },
-    {
       "number": 1565,
-      "source": "notes/2026-12-10-a-uniform-ordinary-tail-and-one-cubic-division-trace-for-the-positive-rank-companion.md",
-      "source_blob": "e7787912fff77bba70729c229cf02c5c9a62fdf8",
+      "source": "notes/2026-12-10-a-pair-of-tame-ordinary-mellin-branches-and-a-uniform-two-digit-trace-on-the-original-theta-surface.md",
+      "source_blob": "ebc384b05fbd5abd8ae234c1f8ff12088e5b6e4e",
       "result": "results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md",
-      "title": "A uniform ordinary tail and one genuine cubic elliptic-division trace",
-      "summary": "even原sphere给整族统一p^(n+1)二阶界；真disk/annulus局部比消掉X横列，仅留一CM方向全部primitive l^h扭点三次加权迹。每深度均保真实向量，且无条件二阶只按显式单位比例变化，不将深度数量当独立输入。"
-    },
-    {
-      "number": 1565,
-      "source": "notes/2026-12-10-the-cubic-field-and-the-two-local-denominators-of-the-moving-division-trace.md",
-      "source_blob": "cab873138ae4e01288e20d5b61d011e78fa1da4d",
-      "result": "results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md",
-      "title": "A fixed coefficient field and explicit local denominator for the moving cubic trace",
-      "summary": "保Gauss真Galois作用后X_r在同一至多三次域；connected侧整迹消全深度分母，对侧仅r+e/3。显式b^r·cubert(b)^e缩放使所有l,p,r,n的测试同属固定F_*的S整环；深度比例与有限alphabet均付，仍需原测试非零。"
+      "title": "Two tame Mellin branches at the study prime and their full original theta trace",
+      "summary": "将唯一新三次分歧移到研究p，保正确α普通向量及上左dual字符；真primitive矩形恢复B_{a,i}=ιB_{a,2a-i}，两Tate Gauss完整支付。原bad使正秩同伴配对二阶消；全旧theta曲面显式扭点和的分母只付两个p位，仍须对无穷prime values证该原二阶非零。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1566,
+      "source": "notes/2026-12-10-heights-of-the-primitive-torsion-values-of-the-original-theta-quotient.md",
+      "source_blob": "7c5822972b926c0cfcc7713a76334ebb6e1b206e",
+      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
+      "title": "Projective heights and Galois orbits of the original primitive theta quotient",
+      "summary": "两固定度90 sections在同一规范扭点fiber的projective height，真N²-grid Weyl相关与Eisenstein范计数给h(F(α−1))≤(h−1)logp/2+3log(p+1)/4+ηhlogp+Oη(1)。首层值非零时得λ≤(3/4+η)(p−1)并作用于原Smith矩阵；未假定整层非零或把λ=2排除。"
+    }
+  ]
 }
