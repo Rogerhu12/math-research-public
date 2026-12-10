@@ -133,3 +133,5 @@
 2026-12-10 05:43:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：Every native shift correlation and its split-prime spherical density。真实native shift由主torus元转成away-p Hecke矩阵系数，精确C_p(k)=A/m·conjϑ(b)^±k∏Φ_ℓ(|k|e_ℓ)。频率极限密度与Haar的误差O_ε(p^-1+ε)，固定长度方差保全cross项；极限固定p和长度，不据此替换随深度增长的p进中心矩。完整源稿已逐字收录正式证明。
 
 2026-12-10 05:43:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1572补证：The actual adjoint Beilinson–Flach prime unit and its anticyclotomic lift。RR ThB/Prop5.1将split3-cycle真实adjoint derived BF锁在χK·Kum(π/π̄)非零线上。Chevalley与相对cyclotomic Artin给两ramified素理想差的统一p^s主化及norm-compatible anti p-unit lift；真一步cup目标为opposite严格Selmer的对偶，非零cyclotomic二步Yoneda在原H1上的H3目标为零，不能代替该一步值。完整源稿已逐字收录正式证明。
+
+2026-12-10 05:43:26 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1575补证：Smith convexity and the sharp first-layer lower limit。无限原analytic格的各阶minimum由同一有限矩形实现，Smith凸性把极点清除的D²损耗改为D。若原bounded Amice第一层非零，双primitive的真实Newton反对角子列给liminf e_m/m²≤τ，native下等号；此处各p子列仍不得直接相加。完整源稿已逐字收录正式证明。

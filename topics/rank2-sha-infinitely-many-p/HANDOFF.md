@@ -39,3 +39,9 @@ CV Th2.9在原principal180级与全部tame/μ6标记上给固定p、任意固定
 RR ThB/Prop5.1将split3-cycle真实adjoint derived BF锁在χK·Kum(π/π̄)非零线上。Chevalley与相对cyclotomic Artin给两ramified素理想差的统一p^s主化及norm-compatible anti p-unit lift；真一步cup目标为opposite严格Selmer的对偶，非零cyclotomic二步Yoneda在原H1上的H3目标为零，不能代替该一步值。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
 
 实际同步：2026-12-10 05:43:24 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f78512f19db393a1297a731e96ce538de5f74a04**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1575补证：Smith convexity and the sharp first-layer lower limit
+
+无限原analytic格的各阶minimum由同一有限矩形实现，Smith凸性把极点清除的D²损耗改为D。若原bounded Amice第一层非零，双primitive的真实Newton反对角子列给liminf e_m/m²≤τ，native下等号；此处各p子列仍不得直接相加。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
+
+实际同步：2026-12-10 05:43:26 UTC，Actions run 48481660669 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3fa03103a0ca4d36de59c9feb3eb02662cb073f9**；相对前次已读提交，根 README 与本课题 README diff 均为空。
