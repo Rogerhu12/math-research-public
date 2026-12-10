@@ -344,3 +344,5 @@ B: The stable exact beta density gives directed first/second asymptotic-waist de
 绕数−2反射径须共享极点同一二次谐波符号。接真实末圈。
 
 B: Complete true parabolic rolling-center bounds and all ordered exposure pairs passed. Full connected cap construction is recorded in the next section of the same proof.
+
+[整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。

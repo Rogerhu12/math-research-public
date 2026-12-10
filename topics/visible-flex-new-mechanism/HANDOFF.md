@@ -25,6 +25,8 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 
+[整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。
+
 48526952852/J149084090026 严付新Beta整负带到横截K=0末圈的C⁴位置、双焦<.957895、正流>.0379391、D<2.888022及真正quarter扫座。两个正帽共同g和全闭管仍欠。[证明与真实末圈](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)。
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。

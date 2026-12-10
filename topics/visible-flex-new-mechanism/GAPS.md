@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。
+
 [真扫圆座到整横截抛物口](results/R940-a-genuine-swept-circular-sector-on-a-thick-beta-belt-reaches-a-complete-transverse-parabolic-rim-with-two-continuous-shape-derivatives.md)：同一真实非圆Beta腰，新常负曲率段+.0001220703125横截带已获整个反射带的C⁴位置，r=.294双焦<.957895、正流>.0379391、D<2.888022。扫座余>.017649、原强制弧耗尽。末圈还需同一完全径g正帽及整闭全时管/幅度/冻结精化；不能把原解析Beta的1ppm有限位置或另一初球的D迁入。根已报固定两盘原六标摆放1ppm有内球路径障碍，须改运动或摆放，后续以其正式证为准。
 
 [2026年闭曲面的符号构造与真直母线](results/R940-a-straight-ruling-during-a-fixed-rim-motion-bounds-the-material-amplitude-of-continuous-sign-interpolations.md)：12月4日作者稿Thm1.1为正亏格不可数精确等距像。原离散符号的逐条连续振幅插值在各自直母线过零时受共同g约束，$.3D₀$必须ε≥9/209；其余未知等距路径不受这个限定。

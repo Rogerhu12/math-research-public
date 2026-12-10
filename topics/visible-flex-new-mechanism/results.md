@@ -156,3 +156,5 @@
 - [正帽有限移角绕数](results/R940-every-nonvanishing-shifted-curvature-pair-on-a-radial-positive-cap-winds-at-most-minus-two.md)：入帽余法向，边差无零则绕数=−2−内重合总重；含抛物齐次边，半周非零差至多−3。
 
 - [反射直径与单一极点二次谐波](results/R940-the-same-second-harmonic-at-the-pole-must-fit-every-saturated-reflected-diameter.md)：边差无零且绕数−2时整径混曲率同号，所有该类直径的端号须由同一极点张量实现。
+
+- [The whole transverse Beta rim, complete geometric caps and thick moving-seat sphere](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md).
