@@ -616,3 +616,6 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [自由径速实盘](notes/2026-12-10-free-meridian-rate-and-angular-shear-with-the-full-coaxial-physical-lid.md) 782336独点谱.079056、焦.99398，实长2.04536，速比.608至2.619，需同时稳定真位置和度量。
 
 - A 在 .github/workflows/ 增加 gaussian-curvature-in-the-actual-change-of-meridional-coordinate.yml，用于将真曲率同时纳入径速和全盘变化。
+
+- A [整径联解](notes/2026-12-10-the-two-signed-disks-at-a-spatial-waist-pass-the-diameter-sample-together-and-change-the-short-lift.md) 真倾腰南北盖联解跨径3.06734→2.92675，独谱.07163/.11441，南焦1.09409、球足.29253不合。
+- A [双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
