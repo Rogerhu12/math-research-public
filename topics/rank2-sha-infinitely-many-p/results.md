@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1734（Simultaneous elliptic point norms on all but a prescribed set of directions）**。同一实际点同时满足指定范数的充要条件是旧点落在相应割平面，两个有理方向可分别恰需一条和 d−1 条例外。[完整证明](results/R1734-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md)。
+
 - **R1733（The exact order of the full elementary primary group of the relative norm variety on a closed link）**。每条相对范数簇的整个通常主部均为初等群，维数 d(d−1)，并确定中间域的余限制核。[完整证明](results/R1733-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md)。
 
 - **R1732（The actual common Heegner trace gives the sharp elementary divisors of the points in every direction of the closed pencil）**。同一真实迹给每条相对方向的点格初等因子、椭圆限制核和精确范数。[完整证明](results/R1732-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md)。

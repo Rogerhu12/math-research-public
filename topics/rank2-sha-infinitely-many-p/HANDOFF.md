@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：676baf8b84f8652a97977f3053e1d3e6e1dcd30f
+最近读过的提交：f599ecf5a24675581551a99d96ddcc82d759278b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1727：Concentration bounds for the true first child digit in ordinary cylinders
-
-普通原测度各野层的子数字有统一集中度上界，首层原对数数字也有幂次节省。[完整证明](results/R1727-concentration-bounds-for-the-true-first-child-digit-in-ordinary-cylinders.md)。
-
 ### R1728：One fixed tensor of Mordell–Weil points for a ring class Robert orbit and its integral augmentation lattice
 
 跨素数固定 Robert 点张量，算出整增广格指数及实际导数至通常限制核的精确商。[完整证明](results/R1728-one-fixed-tensor-of-mordell-weil-points-for-the-ring-class-robert-orbit-and-the-integral-augmentation-lattice.md)。
@@ -55,3 +51,7 @@
 ### R1733：The exact order of the full elementary primary group of the relative norm variety on a closed link
 
 每条相对范数簇的整个通常主部均为初等群，维数 d(d−1)，并确定中间域的余限制核。[完整证明](results/R1733-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md)。
+
+### R1734：Simultaneous elliptic point norms on all but a prescribed set of directions
+
+同一实际点同时满足指定范数的充要条件是旧点落在相应割平面，两个有理方向可分别恰需一条和 d−1 条例外。[完整证明](results/R1734-simultaneous-elliptic-point-norms-on-all-but-a-prescribed-set-of-directions.md)。
