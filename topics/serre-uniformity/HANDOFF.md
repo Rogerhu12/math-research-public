@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：23e8c20a70997725eb55b6caee2b72ae1c0c48a9。
+最近读过 README 的提交：5b0c83d71afa7af4a8e900359881bb4f925efe55。
 
 ## 近期已证明
+
+- **R2119-both-character-orders-on-the-original-integral-or-nonintegral-point**（已证明）：[完整证明](results/R2119-both-character-orders-on-the-original-integral-or-nonintegral-point.md)。整与非整原点统一：可先指定任一奇 Cartan 权（中心阶 h>2，范数一限制阶 d，hd>p^ε）再得某个真实 9p 系统的该块非零局地化。固定原始中心后每个延拓皆可；非立方的同野核负号余支逐个指定权改成正号零。
 
 - **R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five**（已证明）：[完整证明](results/R2119-a-uniform-small-divisor-theorem-for-the-original-marking-by-hecke-at-five.md)。任意非 CM 原异常层，X₁(p) 联全三标记上每个逐分支零次、正部次数 < 7(p²−1)/800 的原标记非零整数除子均非挠。用 T₅ 同余在原域制造零约化，再以上述次数同 gonality 矛盾，整 j 也适用。
 
@@ -26,10 +28,8 @@
 
 - **R2119-an-unavoidable-elliptic-contact-on-the-original-curve-without-neighbors**（已证明）：[完整证明](results/R2119-an-unavoidable-elliptic-contact-on-the-original-curve-without-neighbors.md)。任意原异常层均有 q≥5 异于 p 在原曲线上接触 0 或 1728。逐系统非挠与严格局地化可去掉所有二邻附件；全部 9p 奇中心系统的原二乘二 Kummer 非零无好扭要求。
 
-- **R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact**（已证明）：[完整证明](results/R2119-signed-frobenius-on-the-three-cardano-pairs-and-an-unavoidable-large-split-contact.md)。三个固定 Cardano 对给指定侧秩零的充要条件。真实全局二扭使加深的对角特征含符号相等；(2,9) 必有 q|s²+s+1 在 Q(√−3) 分裂、指数非三倍且 q≥p⁴/4。
-
 ## 当前缺口和工作文件
 
-用新的任意小除子定理同时指定 p 旋转阶和中心阶，配合三旋量切出原曲线同野核时也有效的正号零。
+推进固定原权的 Hecke 谱非零密度与局地正号消失的冲突；有理立方同域仍需打破自动负号，负号情形不能计作解析矛盾。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
