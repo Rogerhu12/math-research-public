@@ -1,0 +1,8 @@
+{
+  "source_commit": "fc928f76ab82013ab115e12533efb0054e9fe979",
+  "retained_current_manifest": "results/runs/48559098170/extension-1-recover-H020-original-K12-K36-inputs-with-stage-specific-raw-targets/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 14973,
+  "tracked_directory_before_bytes": 199578739,
+  "registry_sha256": "e8670df30388b1edb626800f7d549001a02618c9531a3bb862749762d0663057"
+}
