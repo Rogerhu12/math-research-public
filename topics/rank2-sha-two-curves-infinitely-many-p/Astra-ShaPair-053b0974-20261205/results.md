@@ -231,3 +231,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.484.** [Rigidity from agreement on a positive upper density of auxiliary primes](results/R57-484.md). 固定有理二次式只要在正上密度的惰性 q 上按完整允许模数符合原符号，就必恒为有理倍的本曲线行列式。该倍数非零时，通常 Ш[p] 非零的素数倒数和收敛。尚未构造这样的非零比较。
 
 - **R57.485.** [The exact mixed symbol on every squarefree product of inert primes](results/R57-485.md). 对任意允许模数，全部双素数混合读数构成同一三维对称配对乘原标量。可同时选三素数使两曲线六个单素数读数全零，每个非对角读数却生成对应标量理想。
+
+- **R57.486.** [A finite third homology class for the specified moment and a mixed-term obstruction](results/R57-486.md). 单素数原读数和几何读数都能放进同一个有限群的三次同调，二阶陈类精确检测其阶。取两个完整射影群的直积时，混合读数对应的交叉项必被杀掉。
