@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f705667b3f724609abc651cbb2e4864c6697268d
+最近读过的提交：9d33d93e13e2c40a602f18a6b7f511a6c8888650
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1623补证：Sharp cost of the degree of a common horizontal multiplier
-
-在给定次数d和指数高度下，原核共同分母最小对数的主项为cN log(N/d)，上下界同时成立。[完整证明](results/R1623-class-polynomials-removing-first-horizontal-poles.md)。
 
 ### R1624补证：A nonzero stride minor with all exterior denominators controlled
 
@@ -95,3 +91,7 @@
 ### R1631：A single class-number-one Heegner orbit and its paired cyclic derivatives
 
 固定负十一扭曲的解析秩一与局部原始性给出单个轨道的奇偶导数成对消失，第一对任一非零即给原主部零。[完整证明](results/R1631-one-class-number-one-orbit-and-paired-cyclic-derivatives.md)。
+
+### R1630补证：Every Cartan trace is nontorsion up to the cube-root discriminant bound
+
+变判别式正号平均证明整个立方根窗口内指定Cartan迹全部非挠；待排除同一素处全部可除。[完整证明](results/R1630-many-small-quadratic-fields-and-many-independent-conductors.md)。

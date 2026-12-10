@@ -57,3 +57,5 @@
 2026-12-10 16:08:19 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1630。固定负点与小判别式域族在幂次多个导子上一同读取交替标量；每一行的剩余零性相同。
 
 2026-12-10 16:08:38 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1631。固定负十一扭曲的解析秩一与局部原始性给出单个轨道的奇偶导数成对消失，第一对任一非零即给原主部零。
+
+2026-12-10 16:12:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1630补证：Every Cartan trace is nontorsion up to the cube-root discriminant bound。变判别式正号平均证明整个立方根窗口内指定Cartan迹全部非挠；待排除同一素处全部可除。
