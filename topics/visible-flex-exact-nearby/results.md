@@ -141,3 +141,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 七物理向与完整十二组](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)：实盒8192端点、共同反馈248，整已解弱<35.1、四阶288/308，余32726。
 
 - **已证明** [R634 两完整移动负脚与实际首个曲率步](notes/2026-12-10-e68bc6c3-R634-both-moving-clock-legs-and-the-first-curvature-iterate.md)：同一强管实斜率倍率10.601/2.226，真中线起两脚改动<.00050339/.00020200；此步不解边值。
+
+- **已证明** [R634 两真转折局部非线性解](notes/2026-12-10-e68bc6c3-R634-nonlinear-cauchy-collars-crossing-both-physical-turns.md)：保持原真实高度和法斜，每个转折两侧各1e−5、物理复宽.00114内精确解Gauss，八槽差<.000055406。

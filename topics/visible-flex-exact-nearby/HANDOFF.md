@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：3a423f41bf521714911b79c6c2a434a41e883fc4。
+最近读规：734c8d4a53e35569751dd97f7314d2633c071c3d。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -70,3 +70,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 七物理向与完整十二组](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)：实盒8192端点、已含129阶起压力尾，共同反馈248，整已解弱<35.1、四阶288/308，余32726。
 
 - **已证明** [R634 两完整移动负脚与实际首个曲率步](notes/2026-12-10-e68bc6c3-R634-both-moving-clock-legs-and-the-first-curvature-iterate.md)：同一强管实斜率倍率10.601/2.226，真中线起两脚改动<.00050339/.00020200；此步不解边值。
+
+- **已证明** [R634 两真转折局部非线性解](notes/2026-12-10-e68bc6c3-R634-nonlinear-cauchy-collars-crossing-both-physical-turns.md)：保持原真实高度和法斜，每个转折两侧各1e−5、物理复宽.00114内精确解Gauss，八槽差<.000055406。
