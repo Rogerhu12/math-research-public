@@ -1,5 +1,5 @@
 {
-  "entry": "finite_world_frozen_first_metric.py",
+  "entry": "correct_material_near_fixed_witnesses.py",
   "programs": {
     "world.py": ["scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py", "c22b34df8cacfe335de954920107c309725ff164"],
     "sections.py": ["scripts/r940_change_the_true_curvature_distribution_of_every_soft_meridian_and_both_endpoint_shapes_on_a_complete_bour_torus.py", "103cae30a951221b1ed11b45616527655d72bcf6"],
@@ -346,10 +346,12 @@
     "protect_tensor_peaks_and_move_actual_marked_periods.py": ["topics/visible-flex-new-mechanism/scripts/r940_move_marked_harmonic_periods_in_regions_of_tensor_slack_using_the_real_closed_torus_normal_and_contact_responses.py", "483925d46fd47ea1a18b0de5633e0be088cf1b56"],
     "joint_true_first_metric.py": ["topics/visible-flex-new-mechanism/scripts/r940_correct_the_true_normal_fields_and_positive_material_charts_together_against_the_single_actual_initial_torus_metric.py", "5c5d21b431c6ff81aace8be746c5c7984b706823"],
     "finite_world_frozen_first_metric.py": ["topics/visible-flex-new-mechanism/scripts/r940_exchange_the_two_finite_world_metric_cones_on_the_frozen_actual_initial_torus_after_its_positive_material_registration.py", "aae4a03a13277364a21a76d5f321dad0034c7359"],
-    "true_scale_gram_windows.py": ["topics/visible-flex-new-mechanism/scripts/r940_bound_the_relative_torus_gram_spectrum_over_the_two_true_area_scale_intervals_of_the_saved_initial_and_moving_fields.py", "5fe96f112371ff71d3c0db943444f1d12f8fe083"]
+    "true_scale_gram_windows.py": ["topics/visible-flex-new-mechanism/scripts/r940_bound_the_relative_torus_gram_spectrum_over_the_two_true_area_scale_intervals_of_the_saved_initial_and_moving_fields.py", "5fe96f112371ff71d3c0db943444f1d12f8fe083"],
+    "correct_material_near_fixed_witnesses.py": ["topics/visible-flex-new-mechanism/scripts/r940_correct_the_material_jacobians_near_the_frozen_initial_metric_contacts_while_fixing_each_actual_terminal_witness.py", "619c7587598dc88990595f082ae8573a3aaac92e"],
+    "fixed_true_witness_material_basis.py": ["topics/visible-flex-new-mechanism/scripts/r940_fix_both_the_exact_and_rounded_terminal_motion_witnesses_without_freezing_their_material_neighborhoods.py", "d0c642c20f049e263582fc86c5f457948a0a97a1"]
   },
   "previous": [16346630677, "fc569dcaa1f9b11bfdff1e152d25cc15a78e49ab468ce94d95878b1ea550e94c"],
-  "subject": "Correct the measured immutable first-metric terminal peaks with moving physical witnesses and a directed centered displacement budget",
+  "subject": "Move the actual terminal material Jacobians on the same closed world and prove exact witness identities and a uniform positive chart",
   "additional_previous": [
     [16346826366, "f75615eff44d38c55f98117f6f73b252fc4ec243e9b70b85fb1795a19e191c57"],
     [16340882369, "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"],
