@@ -7,7 +7,7 @@
   "maximum_physical_gauss_defect": 0.003,
   "maximum_sample_cartesian_gram": 0.000001,
   "minimum_mantissa_bits": 113,
-  "scope": "The exact cde301dd global field is kept as canonical background. Local C6 degree-seven increments add genuine freedom without fitting it. All 2K+1 nonlinear angular-product equations enter an oversampled least-squares proposal; all true nonlinear rows and separate closed Cartesian geometry are recomputed. A finite geometry candidate is explicitly distinguished from a closed all-mode corrector and does not satisfy README completion by itself.",
+  "scope": "Continue the exact saved unaccepted ead3d749 trial using a genuinely new waist-connection scaling (physical rows divided by y^3). All angular rows and independent nonlinear prices remain. The retained fallback is cde301dd; the saved failed trial is explicitly not promoted. Independent literal closed Gram is still the construction gate.",
   "held_peak_floor": 0.0001,
   "K": 20,
   "N": 132,
@@ -23,8 +23,14 @@
     0.0001
   ],
   "linear_tolerance": 1e-11,
-  "linear_iterations": 1200,
+  "linear_iterations": 1800,
   "halvings": 23,
   "all_mode_tolerance": 1e-9,
-  "linear_condition_limit": 1000000000000000
+  "linear_condition_limit": 1000000000000000,
+  "unaccepted_repair_state": "restored-local-trial/K20-N132-q0p076-actual-final.npz",
+  "unaccepted_repair_sha256": "ead3d7498d129ff8a30a0aa5363c00d7caf106b4eb5c43bdc0907570845ebc68",
+  "unaccepted_independent_physical_peak": 0.00011496743445252712,
+  "repair_artifact_id": 16363986503,
+  "repair_artifact_zip_sha256": "7362aceaa318c5a7dc462a7eda34bd34af2bc0cb8b92d1ff102f7358520bfe45",
+  "connection_tolerance": 1e-8
 }

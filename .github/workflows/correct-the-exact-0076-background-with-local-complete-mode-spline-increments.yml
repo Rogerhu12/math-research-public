@@ -1,4 +1,4 @@
-name: Correct the exact 0.076 background with local complete-mode spline increments
+name: Repair the saved local compact trial with complete waist-connection-scaled equations
 on:
   push:
     paths:
@@ -78,13 +78,40 @@ jobs:
           target.parent.mkdir(exist_ok=True);target.write_bytes(restored)
           print('RESTORED_ACTUAL_FROZEN_FIELD',len(restored),hashlib.sha256(restored).hexdigest())
           PY
-      - name: Correct the literal accepted background with new local C6 increments
+      - name: Restore the literal unaccepted local field only as a repair input
+        env:
+          GH_TOKEN: '${{ github.token }}'
+        run: |
+          python - <<'PY'
+          import hashlib,io,os,time,urllib.request,zipfile
+          from pathlib import Path
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/16363986503/zip'
+          for attempt in range(4):
+              try:
+                  req=urllib.request.Request(url,headers={'Accept':'application/vnd.github+json','User-Agent':'actual-waist-connection-repair'})
+                  req.add_unredirected_header('Authorization','Bearer '+os.environ['GH_TOKEN'])
+                  with urllib.request.urlopen(req,timeout=120) as response:data=response.read()
+                  break
+              except Exception:
+                  if attempt==3:raise
+                  time.sleep(3**attempt)
+          assert hashlib.sha256(data).hexdigest()=='7362aceaa318c5a7dc462a7eda34bd34af2bc0cb8b92d1ff102f7358520bfe45'
+          target=Path('restored-local-trial/K20-N132-q0p076-actual-final.npz')
+          with zipfile.ZipFile(io.BytesIO(data)) as archive:
+              names=[n for n in archive.namelist() if Path(n).name==target.name]
+              assert len(names)==1
+              restored=archive.read(names[0])
+          assert hashlib.sha256(restored).hexdigest()=='ead3d7498d129ff8a30a0aa5363c00d7caf106b4eb5c43bdc0907570845ebc68'
+          target.parent.mkdir(exist_ok=True);target.write_bytes(restored)
+          print('RESTORED_UNACCEPTED_REPAIR_INPUT',len(restored),hashlib.sha256(restored).hexdigest(),flush=True)
+          PY
+      - name: Repair the saved unaccepted local field while retaining the actual global fallback
         run: |
           python - <<'PY'
           import hashlib,json,os,subprocess,sys,time
           from pathlib import Path
           source=Path('topics/visible-flex-new-mechanism/scripts/r940_correct_the_exact_0076_integral_background_with_local_complete_mode_spline_increments.py');config=Path('topics/visible-flex-new-mechanism/computations/20261210-correct-the-exact-0076-background-with-local-complete-mode-spline-increments.json')
-          expected={'topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_compact_integral_field_with_extended_defining_quadrature_and_full_linear_refinement.py':'0d7dc10329ce94a49af0e360f8430e91bcfd6baa','topics/visible-flex-new-mechanism/scripts/r940_correct_the_exact_0076_integral_background_with_local_complete_mode_spline_increments.py':'b89fd011be58f72383c39f987ec915098b3e7068','topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_compact_Darboux_carrier_in_local_clamped_radial_splines.py':'6b00bb5fddfaf23175f68fb57c1d847409ddfc92','topics/visible-flex-new-mechanism/scripts/r940_use_positive_local_integral_weights_to_continue_the_actual_compact_darboux_equation.py':'0093a27c776829448ad4a9397b16032fe1c45325','topics/visible-flex-new-mechanism/scripts/r940_use_a_local_clamped_radial_spline_chart_for_the_actual_compact_Darboux_equation.py':'6a9aab96a53186ecab787f55327e25ae3aeaae42','topics/visible-flex-new-mechanism/scripts/r940_supply_the_integrated_waist_radial_chart_with_a_free_metric_beta_and_six_true_profile_and_physical_weight_derivatives.py':'630d792e61e1203b23a29fa79a9cf9de3fe1a15f','topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py':'f1b085376479f64f4201d628f12656ecfb9097e2','topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_developed_frozen_waist_by_a_half_turn_and_match_both_cartesian_radial_jets_to_its_cylinder.py':'aaa6c3b2aed05743b95f0a432152c655bb7c732d','topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_compact_darboux_metric_with_six_implicit_radial_controls.py':'c3edcef07a9e5d0c4144b4050b49118c338613a7','topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_without_projecting_the_returns.py':'68df7411400fb836edcbb912c63088e78183ae80','topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py':'e2ab8cfc8aea039175fd10612238a08c474413df','topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_second_response_of_the_free_cylindrical_waist.py':'1bdf5c06339d2cd7f0ab1c32f9aafcda11b9cbb0','topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py':'f18d0d005e375490bf1d16809b191d80a9dacf5e','README.md':'b9484a599d60e395cafa7258690df32bca330fc2','topics/visible-flex-new-mechanism/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
+          expected={'topics/visible-flex-new-mechanism/scripts/r940_correct_the_actual_compact_integral_field_with_extended_defining_quadrature_and_full_linear_refinement.py':'0d7dc10329ce94a49af0e360f8430e91bcfd6baa','topics/visible-flex-new-mechanism/scripts/r940_correct_the_exact_0076_integral_background_with_local_complete_mode_spline_increments.py':'d5679441e97bc3ba40242ebde3b6b295d1854e09','topics/visible-flex-new-mechanism/scripts/r940_continue_the_actual_compact_Darboux_carrier_in_local_clamped_radial_splines.py':'6b00bb5fddfaf23175f68fb57c1d847409ddfc92','topics/visible-flex-new-mechanism/scripts/r940_use_positive_local_integral_weights_to_continue_the_actual_compact_darboux_equation.py':'0093a27c776829448ad4a9397b16032fe1c45325','topics/visible-flex-new-mechanism/scripts/r940_use_a_local_clamped_radial_spline_chart_for_the_actual_compact_Darboux_equation.py':'6a9aab96a53186ecab787f55327e25ae3aeaae42','topics/visible-flex-new-mechanism/scripts/r940_supply_the_integrated_waist_radial_chart_with_a_free_metric_beta_and_six_true_profile_and_physical_weight_derivatives.py':'630d792e61e1203b23a29fa79a9cf9de3fe1a15f','topics/visible-flex-new-mechanism/scripts/r940_refine_the_frozen_compact_Darboux_cap_in_an_integrated_basis_with_three_exact_vanishing_waist_derivatives.py':'f1b085376479f64f4201d628f12656ecfb9097e2','topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_developed_frozen_waist_by_a_half_turn_and_match_both_cartesian_radial_jets_to_its_cylinder.py':'aaa6c3b2aed05743b95f0a432152c655bb7c732d','topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_compact_darboux_metric_with_six_implicit_radial_controls.py':'c3edcef07a9e5d0c4144b4050b49118c338613a7','topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_frozen_compact_Darboux_waist_in_Cartesian_coordinates_without_projecting_the_returns.py':'68df7411400fb836edcbb912c63088e78183ae80','topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_retained_darboux_equation_on_the_compact_free_waist.py':'e2ab8cfc8aea039175fd10612238a08c474413df','topics/visible-flex-new-mechanism/scripts/r940_compute_the_complete_second_response_of_the_free_cylindrical_waist.py':'1bdf5c06339d2cd7f0ab1c32f9aafcda11b9cbb0','topics/visible-flex-new-mechanism/scripts/r940_enclose_a_free_cylindrical_waist_and_its_inverse_designed_polar_height_mode.py':'f18d0d005e375490bf1d16809b191d80a9dacf5e','README.md':'b9484a599d60e395cafa7258690df32bca330fc2','topics/visible-flex-new-mechanism/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
           pins={}
           for path in [source,config]+[Path(name) for name in expected]:
               data=path.read_bytes()
@@ -93,7 +120,7 @@ jobs:
               if str(path) in expected:assert actual==expected[str(path)],(str(path),actual,expected[str(path)])
               pins[str(path)]=actual
           compile(source.read_bytes(),str(source),'exec')
-          out=Path('hybrid-actual-compact-integrals');out.mkdir()
+          out=Path('connection-actual-compact-integrals');out.mkdir()
           identity=dict(run=os.environ['GITHUB_RUN_ID'],trigger=os.environ['GITHUB_SHA'],pins=pins)
           (out/'input-identity.json').write_text(json.dumps(identity,indent=2)+'\n')
           began=time.perf_counter_ns()
@@ -106,6 +133,6 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: hybrid-actual-compact-integrals-${{ github.run_id }}-${{ github.run_attempt }}
-          path: hybrid-actual-compact-integrals/
+          name: connection-actual-compact-integrals-${{ github.run_id }}-${{ github.run_attempt }}
+          path: connection-actual-compact-integrals/
           retention-days: 30
