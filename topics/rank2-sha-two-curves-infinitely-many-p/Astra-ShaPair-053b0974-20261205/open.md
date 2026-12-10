@@ -1,12 +1,12 @@
 # 原问题仍开放
 
-## 全局缺口（R370，global_review 与本会话）
+## 全局缺口（R371，global_review 与本会话）
 
 令 $S_d(p)=\mathrm{Sha}(E_d/\mathbf Q)[p^\infty]$，$c_d(p)$ 为其余秩，$s_d(p)$ 为通常 $\operatorname{Sel}_p$ 维数。
 
 1. G1 等价于：对每个有限素数集 $\Sigma$，存在 $p\notin\Sigma$、$d\in\{137,219\}$，使 $\dim_{\mathbf Q_p}\operatorname{Sel}(\mathbf Q,V_p E_d)=2$，即 $c_d(p)=0$。再用抽屉原理固定一条。
 2. G2 要求同一个 $d$ 和有限 $\Sigma_d$，使集外一律 $s_d(p)=2$，并对集内每个 $p$ 证明 $c_d(p)=0$。秩二 Kummer 列给 $s_d(p)=2+\dim\mathrm{Sha}[p]$；原主部有限准许非零。
-3. 大惰性素数处，R210、R357–363 给真导数或有限深度乘幂见证；R366–370 允许读两变量任意方向，失败一次即可，不要求反圆高度单位。R367 的多线计数和 R368 的固定旧支撑仍系于同一随 $p$ 变的对象。未减少无界研究素数这项量词。
+3. 大惰性素数处，R210、R357–363 给真导数或有限深度乘幂见证；R366–370 允许读两变量任意方向，失败一次即可，不要求反圆高度单位。R367 的多线计数和 R368 的固定旧支撑仍系于同一随 $p$ 变的对象。R371 给全区间同一修正矩阵的极块和精度界；除一个可能例外，两项同时置零也不改变规范行列式头两位。仍须使无界素数的原消失条件迫使足量额外整除。
 4. 大分裂素数的三乘积辅助条件已支付（R356、359）；固定选择覆盖分裂素数中相对密度 87/88。仍缺无界 $p$ 下指定地面权 $(2,1,1)$ 的实际原类非零。上述两种素数只须一支有无界见证即足 G1。
 
 [至R324完整未解项](https://github.com/Rogerhu12/math-research-public/blob/51639053497bb7be9a6237204063653e181885f0/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/open.md)保留R258–324及更早归档的所有准确缺口。G1：两原曲线中一条对无穷多个不同p的整个通常主部有限，G2：同一条余有限主部零且剩余主部都有限。R323的有限商仅为Artin参考，R324的另一残余线精确互补，仍缺跨p循环性或对原Tate商的秩上界。
@@ -148,3 +148,6 @@ The number of detecting lines at a fixed prime does not ensure any prime has its
 
 ### R370: 第二局部坐标给四个额外算术约束
 对两原函数在无界 p 上排除七个读数同时为零，或无界 p 上证明 R369 任意精度失败。 [R370](results/R57-three-hundred-seventieth-supplement-four-further-arithmetic-constraints-on-the-two-original-robert-functions.md).
+
+### R371: 同一原修正矩阵的极块与唯一可能的首变素数
+寻找保留离散极点且让原消失条件传播到整条反对角的构造。 [R371](results/R57-three-hundred-seventy-first-supplement-simultaneous-smith-layers-for-the-original-corrected-coefficients.md).

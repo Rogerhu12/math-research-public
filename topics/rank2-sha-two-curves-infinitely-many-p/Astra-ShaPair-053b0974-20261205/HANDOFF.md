@@ -31,12 +31,16 @@ R357–358、361–362：大惰性p真高权配对在原MW面读非退化反圆�
 
 [全证](results/R57-three-hundred-seventieth-supplement-four-further-arithmetic-constraints-on-the-two-original-robert-functions.md)：除 R366 三项外，原 Ш[p] 非零还迫 𝒟、L₂₀、L₁₁、L₀₂ 同时为零；第二坐标经两项边界修正恢复。圆分一次项有限支精确赋值 h+2ρ+v(D_p)，给更强阶界。
 
+## R371：同一原修正矩阵的极块与唯一可能的首变素数
+
+[全证](results/R57-three-hundred-seventy-first-supplement-simultaneous-smith-layers-for-the-original-corrected-coefficients.md)：在 $p=4u+3$，$u+2\le m\le 2u+1$ 全区间，给出两负层、首个整块降至固定小矩阵和总超额界。局部置零 R308 两个原值，规范行列式模 $p^2$ 仍不变，唯一可能例外为 $8m=3(p+1)$，例外项有精确余子式。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：R308 (6) 的原两行高整除性可直接用于跨素数行列式；须从一个指定位置得到成片秩损失。另查 R368 旧点投影在同一 Frobenius 类的完整和。
+下一步：R371 排除了两位整除直接给出成片秩损失。考察把高整除放入整条反对角且保留离散极点的构造。
 
-最近读点：ebc3a73c5cb74a8506f86b731f7226106b2f2183
+最近读点：522cfb04be8f311ceccb5f7bc936d8bf368ff8f0
