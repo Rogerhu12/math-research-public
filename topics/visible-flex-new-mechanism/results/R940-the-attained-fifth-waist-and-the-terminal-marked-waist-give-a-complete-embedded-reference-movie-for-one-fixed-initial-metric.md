@@ -282,3 +282,14 @@ $$
 G_t'-G_0'=G_t-G_0+2\operatorname{sym}[(DF_t R_t-DF_0)(DV)^T].
 $$
 The quadratic $(DV)(DV)^T$ cancels between the two actual Gram tensors. For a new finite change $dV$ of the shared displacement, the affine matrix $H_\mathrm{lin}=G_0'+2\operatorname{sym}[DF_0'(D dV)^T]$ is a lower bound for the new initial metric. At fixed $\epsilon$ the two inequalities $\epsilon H_\mathrm{lin}\pm(G_{t,\mathrm{new}}-G_{0,\mathrm{new}})\succeq0$ are affine sufficient conditions. The finite implementation exchanges signed directions at the actual time samples and reevaluates the full two eigenvalues on different samples. Actual curvature, ordinary rolling feet and opposite-center distances of the changed initial cap are tested along with the rest of the movie. The new target is its actual induced metric, and every future frozen refinement would refer to that same initial cap.
+
+
+### Two positive material shears on the complete moved cap
+
+Write $v=u/(2\pi)$. In native coordinates of one physical time slice, place the material label at
+$$
+Y=y+a_t(y,v),\qquad V=v+b_t(Y,v).
+$$
+Both fields vanish on open collars of the waist and pole, and both are zero at the initial time. Each field is a periodic angular quintic and clamped radial quintic spline with three zero boundary controls on both sides of the active annulus. Nonnegative derivative basis functions give lower bounds on $1+a_y$ and $1+b_v$ from adjacent control differences. Positive rational lower bounds at both endpoints of every affine time interval give positive lower bounds throughout. The first map is increasing on each radial fiber and the second on each angular fiber. Their composition $\Phi_t$ therefore defines a global material disk diffeomorphism. The reflected second cap uses the same material map; all three pieces still agree in the waist collar.
+
+The new immersion is $F_t\circ\Phi_t^{-1}$. Comparing its full metric at $\Phi_t(q)$ with the fixed induced initial metric $H$ amounts to comparing the original $G_t(q)$ with $J^T H(\Phi_t(q))J$ at the native point $q$, where $J=D\Phi_t(q)$. This moves the metric calculation to known physical locations and preserves the actual images, focal radii, diameter and endpoint waist witnesses. For a simple generalized eigenvalue $\lambda$ with direction $e$ normalized in $J^THJ$, its material derivative is $-\lambda[(Je)^T(DH[\delta\Phi_t])(Je)+2(HJe)\cdot D\delta\Phi_t\,e]$. Both $DH$ and $H$ use the spatial two-jet of the very same initial immersion. Coarse positive-definite metric interpolation is only used for proposing maps. The acceptance calculation evaluates the original initial immersion after the map and the physical Gram matrix at its native point. This construction can reduce the registration part of the error. Any previously measured defect of geometric thickness belongs to the same unchanged images.
