@@ -1,0 +1,16 @@
+{
+  "name": "H080-return310-step15-matched-original-columns-and-g5t2048",
+  "script": "H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/H080_return310_original_three_rules_on_one_physical_15th_field_4f20805d_g5t2048.json",
+    "--plan-sha256",
+    "65e686144983249ee32301774ab96d6fa58bbb9e426f53564e41b36b28156e47",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
