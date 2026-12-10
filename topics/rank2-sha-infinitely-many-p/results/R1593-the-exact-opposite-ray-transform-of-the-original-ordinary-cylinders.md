@@ -106,3 +106,62 @@ at every complex embedding, with $C_S$ independent of $p,h,j$. For conjugates ov
 Here are finite-place details of the last assertions. On a good integral model with unit invariant differential, rigidify $\mathcal O([O])$ at the zero section using that differential. For every positive integer $m$ the unique rigidified isomorphism $[m]^*\mathcal O([O])\simeq\mathcal O(m^2[O])$ is defined integrally by the theorem of the cube. On the generic fibre its ratio of canonical sections is $\psi_m$ with leading coefficient $m$. The associated model norms therefore satisfy the exact multiplication identity at all geometric points, including at places dividing $m$. At a torsion point $P\ne O$ fixed by $m$, taking absolute values in $\sigma_{\bar\pi}(P)^{m^2-1}=\psi_m(P)^{-1}$ identifies $|\sigma_{\bar\pi}(P)|$ with the model norm of the canonical section of $\mathcal O([O])$ at $P$. Multiplying by $R_S(P)$ gives the norm of the holomorphic section, extending across any removable zero or pole. In particular it is bounded by one at all places of good integral data and is a unit where the reduced section is nonzero. At the finitely many other primes of the fixed model, $E_1$ has potential good reduction. Make a fixed local extension to acquire good reduction, compare the Néron differentials by their fixed scalar, and clear a fixed denominator of the section in its model line. The change in the rigidification is solely this fixed scalar to degree $d$, independent of the torsion order. This bounds the local norms there as well. These model norms and (10) give the height assertion. [The theorem of the cube and rigidified line bundles, Mumford, Abelian Varieties](https://bookstore.ams.org/tifr-5).
 
 At the study place $(\pi)$, $\bar\rho$ is a unit and $E_1[\bar\rho]$ is finite étale. Its $N$ geometric points have distinct reductions. The reduction of the nonzero holomorphic section has a zero divisor of degree $d$. Thus among the $N$ actual additive cylinder masses in (2), **at most $90$ are nonunits** at any fixed good study place, for every $h$. This holds separately for the target and the reference. For the target at least one exceptional cylinder is forced by $C(0)=0$. All cylinders indexed by units are also true cylinders of the unit restriction $\nu_C$. Summing their values with the weights of a multiplicative tame projector or of the native logarithm can still cancel; none of (2), (9) or (10) asserts nonvanishing of that projected tangent. [Original unit measure and tangent](../notes/2026-12-10-the-independent-period-translates-of-the-original-euler-primitive-and-its-exact-ordinary-residue-transform.md).
+
+
+## 补证：The two local denominator ideals on a single ordinary ray
+
+完整补证原稿见 [来源笔记](../notes/2026-12-10-the-two-local-denominator-ideals-of-the-same-cyclic-primitive-on-one-ordinary-ray.md)。以下保留全部证明正文。
+
+# The two local denominator ideals of the same cyclic primitive on one ordinary ray
+
+**Proved.** Work with $C=s_{225}$ on $E_1$, and use the [ordinary opposite-ray transform](../notes/2026-12-10-the-exact-opposite-ray-fourier-transform-of-every-ordinary-cylinder-of-the-original-section.md) for this section, including its actual unit and its choice of pairing. Write $p=\pi a$ for a sufficiently large split study prime. At the marked place $(\pi)$ the $\pi$ direction is connected. We use only points of the **other** ray $E_1[a^h]$ for the following algebraic numbers. Put
+$$
+ D=p^{h-1},\qquad g=1+p,\qquad
+ b_{h,j}=\sum_{\epsilon\in\mu_{p-1}} C_a([\epsilon g^j]Q_h),
+ \qquad x_{h,j}=\frac1D\sum_{k=0}^{D-1}k\,b_{h,j+k} .              \tag{1}
+$$
+Here $Q_h$ is any primitive generator of that ray, $C_a$ is the actual rigidified value for the $a$ direction, the tame indices are reduced modulo $p^h$, and $j$ is taken modulo $D$. These are algebraic numbers over $K$, without a choice of a radical extension. The $x_{h,j}$ are the unique zero-mean cyclic primitive
+$$
+                 x_{h,j+1}-x_{h,j}=b_{h,j}.
+$$
+
+Let $A=\int_{\mathbf Z_p^\times}\log_p(u)/\log_p(g)\,d\nu_\pi(u)$ be the ordinary tangent of the original section, with $s=v_p(A)$, allowing infinity. At **every** place over the indicated prime ideal, normalized by $v(p)=1$,
+$$
+       v_{a}(x_{h,j})\ge0,\qquad
+       \max(0,-v_\pi(x_{h,j}))=(h-1-s)_+.                         \tag{2}
+$$
+
+In particular the original whole usual primary group is **infinite** precisely if all these algebraic primitives are integral at both primes in every layer. When it is finite the first denominator occurs in layer $s+2$; after that the denominator grows by exactly one power of $\pi$ per layer, for every $j$. There is no growing denominator elsewhere: a fixed rational integer coprime to all sufficiently large study primes clears the prime-to-$p$ denominators simultaneously, by the integral model bound for the original division values.
+
+## The unramified side
+
+At $(\pi)$ write
+$$
+  m_{h,j}=\nu_\pi\Big(\coprod_{\epsilon\in\mu_{p-1}}
+                      (\epsilon g^j+p^h\mathbf Z_p)\Big).
+$$
+The opposite-ray identity says $m_{h,j}=\eta_C^h b_{h,j}/a^h$ when $Q_h$ is the generator corresponding to frequency $1$. The scalar is a unit here. Any other generator shifts the index, and applying an embedding over $K$ likewise changes only the generator by the algebraic formula for $C_a$. In particular $\sum_j b_{h,j}=0$. Subtract the two consecutive sums in (1) to get the difference equation; its kernel consists of constants and its displayed solution has mean zero. Finally
+$$
+        \sum_{k=0}^{D-1} k\,m_{h,j+k}
+                   \equiv A-j\!\int d\nu_\pi=A\pmod {D\mathcal O}.
+$$
+Indeed the discrete logarithm of the unit in the indicated class is $j+k$ modulo $D$. Division by $D$ proves the second formula of (2) with equality even for the exact fractional ideal when $s<h-1$.
+
+## The connected side
+
+Here identify $Q_h$ with $\xi-1$ by the local Igusa parameter for $a$. Decompose the actual Amice measure of $C$ into shells using the [connected trace identity](../notes/2026-12-10-ordinary-euler-separation-algebraic-independence-and-full-support-of-the-physical-inert-ratio.md) for this marking. Each shell has mass zero and is integral. For each valuation $l<h$, push its unit part to the exponent $t$ of $g$ after taking out the tame part, modulo $D$. Call this vector $n_l(t)$; its sum is zero. The inner ball of valuation at least $h$ has zero mass as well. Thus
+$$
+ b_{h,j}=\sum_{0\le l<h}\sum_{t\bmod D} n_l(t) B_l(j+t),\qquad
+ B_l(i)=\sum_{\epsilon\in\mu_{p-1}}\xi^{p^l\epsilon g^i}.
+$$
+Since $\sum_t n_l(t)=0$ we may choose integral vectors $u_l$ with $n_l(t)=u_l(t-1)-u_l(t)$ by successive summation. It follows by uniqueness that
+$$
+ x_{h,j}=\sum_{0\le l<h}\sum_t u_l(t)
+                        (B_l(j+t)-\operatorname{av} B_l).
+$$
+The subtracted mean is $-1$ when $l=h-1$ and zero otherwise, by the sum of the primitive roots, with multiplicity. Thus no denominator remains. This is precisely where connectedness is used. No first moment has been set to zero in the argument.
+
+
+The equivalence with the full usual primary group follows from the [ordinary comparison](../notes/2026-12-10-one-rational-ordinary-lattice-with-an-exact-global-logarithmic-denominator.md), whose reading is $(p-1)A$. Finally (1) introduces no non-$p$ denominator beyond the fixed one from the opposite-ray theorem. This proves all assertions.
+
+A useful geometric distinction is that a denominator in (2) is supported at the **unramified** side of the field generated by the single ray. Indeed at $(\pi)$ the kernels $E_1[a^h]$ extend to finite étale groups over the good local model. No height growth from the different at $(a)$ has to be included in the denominator formula.

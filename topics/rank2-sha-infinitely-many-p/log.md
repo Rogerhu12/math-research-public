@@ -349,3 +349,5 @@
 2026-12-10 11:40:56 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-10 11:40:59 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1594。第p^(N−1)阶单个归一Hasse导数精确生成p^N阶非分离对偶的可分除点域，原截面芽模p超越，有限精度由真除法函数控制。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 11:41:55 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1593补证：The two local denominator ideals on a single ordinary ray。同一列反向代数除点值的零均值循环原函数，在连通素位总整，非分歧素位分母指数精确为(h−1−v_p(A))的正部，所有非p处分母固定。完整源稿已逐字收录正式证明。

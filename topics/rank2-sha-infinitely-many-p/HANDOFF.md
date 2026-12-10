@@ -21,3 +21,9 @@
 第p^(N−1)阶单个归一Hasse导数精确生成p^N阶非分离对偶的可分除点域，原截面芽模p超越，有限精度由真除法函数控制。[完整证明](results/R1594-the-ordinary-hasse-coordinates-of-the-original-section.md)。
 
 实际同步：2026-12-10 11:40:59 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3201dc5f8e78eddddd09c7ceb64d9cf2cf540934**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1593补证：The two local denominator ideals on a single ordinary ray
+
+同一列反向代数除点值的零均值循环原函数，在连通素位总整，非分歧素位分母指数精确为(h−1−v_p(A))的正部，所有非p处分母固定。[完整证明](results/R1593-the-exact-opposite-ray-transform-of-the-original-ordinary-cylinders.md)。
+
+实际同步：2026-12-10 11:41:55 UTC，Actions run 48537956620 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b5874b1293f55c9cc3ed07d3ddd9bb52539b2b89**；相对前次已读提交，根 README 与本课题 README diff 均为空。
