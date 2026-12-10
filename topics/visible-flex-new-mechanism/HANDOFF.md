@@ -14,6 +14,8 @@
 
 [肩内极值](results/R940-the-polar-translation-zero-is-a-critical-point-of-one-angular-scalar-and-negative-index-locates-a-real-saddle.md)：若外绕−1、极绕≥3、其余零点正则，须至少4个真实负曲率极值。
 
+[单峰递减](results/R940-the-upper-pole-projection-has-three-turns-when-the-single-quarter-peak-of-a-position-scalar-is-already-decreasing.md)：在指定支撑及单峰假设下，经向导数由正到负对应绕数−1到3；改真末口。
+
 ## B global：保留一段真扫圆弧，改变整帽
 
 [薄负带上实际可行极点的切平移绕数](results/R940-an-open-set-of-admissible-pole-positions-carries-large-positive-mean-translation-winding-after-a-thin-saddle.md)。在未保护高曲率处选光滑曲率纹，全圈十五面积高度门对有界可行原点一致通过；可行极点窗的平均绕数线性增长。 这些是负带出射数据。要闭合，还须在首次整圈正曲率前消去保护弧的强制回转区，并由同一出射数据填满径度量正盘，给全闭共同度量、全时管与同相双宏。固定宽负肩与短带的渐近论证分别定价。
