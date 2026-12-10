@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 739,
+  "batch": 740,
   "jobs": [
     {
-      "name": "H040-soft-free270-after-16-accepted-and-1689-retained-material-tiles",
-      "script": "contact_H040_soft_free270_continue_the_original_trials_with_checked_64_angle_geometry_4f20805d.py",
+      "name": "H080-free50-1866-one-eighth-trial-with-recovered-original-decisions",
+      "script": "contact_H080_free50_resume_the_1866_trial_with_verified_positive_source_decisions_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H040_soft270_16_steps_1689_material_tiles_checked_geometry_4f20805d.json",
+        "{task}/parameters/contact_H080_free50_resume_the_1866_trial_with_verified_positive_source_decisions_4f20805d.json",
         "--plan-sha256",
-        "b1b4d353e6830b330a62444a1ff0a6a6f46ece62ab3eefbd7d3bfb416675d29a",
+        "798ef3e2fa1fbfcfa6cf16cf3ec97288c0405adc52bb0c8f7ae88b667619b4ed",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -19,9 +19,7 @@
         "--tile-rings",
         "4",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "0"
+        "270"
       ]
     }
   ]

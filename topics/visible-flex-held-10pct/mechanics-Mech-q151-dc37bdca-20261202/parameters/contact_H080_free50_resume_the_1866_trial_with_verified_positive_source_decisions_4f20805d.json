@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H080-free50-resume-1866-on-matched-windows-v1",
+  "case": "H080-free50-1866-one-eighth-trial-with-recovered-original-decisions",
+  "physical_entry": [
+    "scripts/contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.py",
+    "5ba0b04174537a5405300f1ce7d786be3152041a073ef18794c46576a9f7803b"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d.json",
+    "7b843a35e6f0610b463ad9c0a27a199762628e6a61f6aad77f9ecd9146d0b505"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_free50_original_1866_space_on_the_four_positive_integration_windows_4f20805d_job.json",
+    "679d3467cbc58e14f51d554a0c192b2089cc810ed57023e68fc15b58be021347"
+  ],
+  "archive": {
+    "run_id": 48559669367,
+    "job_id": 149198383735,
+    "source_commit": "ee052a06fbf27c9f17595566e99c54f2280314a3",
+    "archive_id": 16438803417,
+    "archive_name": "q151-extension-48559669367-1-H080-free50-1866-on-four-matched-positive-material-windows",
+    "archive_bytes": 1010609,
+    "archive_sha256": "4cab829c89bd3b140fe8bb1113250dc523fb21bc276d78e2bbb6f643fdd44454"
+  },
+  "resume": {
+    "files": 56,
+    "sorted_file_size_sha256": "24e450a1f651472b21b4b5c6a4cd7d339fcca62e74c5d0f735919928e12fa76d",
+    "old": "11712443c65a030050e2f02c737c054fe086c36857787854bc8c3a12804adf39",
+    "truncated": "4de7d366ff48ccd1b95339101370a45f94634d31c8c4851164436924af33a550",
+    "accepted": "afb9ccb83d59c0988f3125ef9d697dbd82f1b3a0f6a44f790d0b57c2a673f400",
+    "travel": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "trials": [
+      "5b751cb06a3fb8905db11bfa2996f0ef8305e06035cc8a641e28212db350eee2",
+      "f2cef276b5a3e2bf130450a132fc24876673594c0844f68b6255448c38426af3",
+      "32bb18a35ae93b2da7ece3afcb901d301fc6bcb5092511db92eeeee5b12544bf",
+      "7dda82e42bc199db9cb0d7081bb635a8183c11b7f3e44d04cbc03cd7cb79c45d"
+    ],
+    "completed_at_index_1": 3
+  },
+  "entry": [
+    "scripts/contact_H080_free50_resume_the_1866_trial_with_verified_positive_source_decisions_4f20805d.py",
+    "0809b2dd93998ee9bc2fff123647ce8d3597f91bb97d6177905850769d6b1a32"
+  ]
+}
