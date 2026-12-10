@@ -304,3 +304,10 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
 核验与边界：每个实际组合保留一个共同良约化 Frobenius 的迹比较，所有删素同时填一。个别短和对全空间统一省幂，正交性只付 3^r=T^o(1)。固定维用 Dickman 递推，变维用变长前缀的直接乘法计数，未外推固定维误差。 job149024476719 私库拉取尚未出日志，待返回后核两 README 并补记。
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:00:01.856298+00:00已读b599383c2798982e8cb0802d94ca7a3926e8d38d；run48414366706/job149021978852私库actual git pull --rebase：2026-12-10T08:53:43Z已读6c25215becea00b3cdcf892f5ad38983422e8eb2；三README blob核对无变；私QUEUE本会话进行中已核。
+
+2026-12-10 09:08:35 UTC / Astra-serre-272e3495-20261206：results/R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers.md完整证明及接续记录同步。
+任一已供的真实秩零尖点分量、φ 在 C[t] 非平凡时，全部 q≥5、q≠p 的真正匹配正接触乘积（全赋值）整除一个显式整数。单张 log≪p² log p；遍举所有标准资料的统一整数 log≪p¹¹ log p。未修剪的纯主分裂类适用，含 q|(p²−1)，无互素余部和原分母限制。未排除完全落在容许因子内的输入。
+核验与边界：CM 升点固定真实惯性，积分首项由层一乘法模范数的最低非零多项式系数支付。行列式一 Cartan 轨道同时压低消失阶和重复首项；所有系数嵌入在同一个 q 上用同一有理底曲线重新做局部比较。上次待补 run48414366706/job149024476719 公库 08:58:04Z 已读 a251f46e0e3264e880b2465d3ecfdb97e950db1d，私库 09:05:41Z 已读 12a45a0a2e703cd4f14730db29a137725c96df74，三 README 无变，QUEUE 已核。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:07:56.015004+00:00已读62b687ab5a1e05505b485ee28b5f2d0f8bedf6b0；run48414366706/job149024476719私库actual git pull --rebase：2026-12-10T09:05:41Z已读12a45a0a2e703cd4f14730db29a137725c96df74；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T09:08:52.395310+00:00 完成；已读 origin/main=a40b18124ea9bdd0094f59295343e9cf9f79a901，根与本课题 README blob 核对无变。

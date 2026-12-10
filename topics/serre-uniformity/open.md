@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers**（已证明）：[完整证明](results/R2119-a-level-one-modular-norm-for-the-complete-matching-contact-at-the-elliptic-fibers.md)。任一已供的真实秩零尖点分量、φ 在 C[t] 非平凡时，全部 q≥5、q≠p 的真正匹配正接触乘积（全赋值）整除一个显式整数。单张 log≪p² log p；遍举所有标准资料的统一整数 log≪p¹¹ log p。未修剪的纯主分裂类适用，含 q|(p²−1)，无互素余部和原分母限制。未排除完全落在容许因子内的输入。
+
 此前完整页面保存在[2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md](notes/2026-12-08-open-before-rank_dependent_distance_for_every_actual_eisenstein_subspace-5b00a7e75d5d.md)；未付量词均保留。
 
 **R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences**（已证明）：[完整证明](results/R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences.md)。同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
