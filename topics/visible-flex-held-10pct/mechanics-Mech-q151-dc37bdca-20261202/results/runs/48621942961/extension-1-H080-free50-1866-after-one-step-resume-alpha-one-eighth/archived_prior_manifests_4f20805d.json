@@ -1,0 +1,8 @@
+{
+  "source_commit": "bd7299b47655ef6ba9344c7d9197fa18d6241207",
+  "retained_current_manifest": "results/runs/48621942961/extension-1-H080-free50-1866-after-one-step-resume-alpha-one-eighth/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 61903,
+  "tracked_directory_before_bytes": 198102617,
+  "registry_sha256": "6c46a3ccd800dfe09857a82c90fcf0efb2a33f6b535dcf0b9658b39cf7f1cf44"
+}
