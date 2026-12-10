@@ -1,10 +1,11 @@
-name: Resolve the complete active frame and characteristic speeds on the new analytic beta waists
+name: Close actual physical meridian lengths on a whole elliptic support cap with boundary-only contact
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-speed-limited-complete-frame-reconstruction-for-the-broader-exposed-waists.json
+      - topics/visible-flex-new-mechanism/computations/20261210-boundary-only-rolling-cap-with-the-two-actual-elliptic-meridian-lengths-closed.json
 permissions:
   contents: read
+  actions: read
 jobs:
   develop:
     runs-on: ubuntu-latest
@@ -13,20 +14,26 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_advance_the_broader_closed_analytic_waists_with_one_resolved_frame_band_and_the_actual_characteristic_speed.py
-            /topics/visible-flex-new-mechanism/scripts/r940_design_broader_analytic_curvature_waists_and_fit_two_meridians_to_both_families_of_physical_tangent_planes.py
-            /topics/visible-flex-new-mechanism/scripts/r940_build_a_stronger_finite_saddle_and_two_whole_common_length_convex_elliptic_meridians.py
-            /topics/visible-flex-new-mechanism/scripts/r940_close_the_two_actual_elliptic_exit_meridians_at_one_pole_height_and_one_intrinsic_length.py
-            /topics/visible-flex-new-mechanism/scripts/r940_develop_noninfinitesimal_analytic_elliptic_waists_to_a_herglotz_admissible_positive_exit.py
-            /topics/visible-flex-new-mechanism/computations/20261210-speed-limited-complete-frame-reconstruction-for-the-broader-exposed-waists.json
+            /topics/visible-flex-new-mechanism/scripts/r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_the_actual_two_full_convex_meridian_lengths_by_global_support_controls_on_the_new_reflected_elliptic_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_project_the_true_elliptic_meridian_generators_behind_the_entire_exposed_rim_and_join_two_convex_supports_by_a_regularized_maximum.py
+            /topics/visible-flex-new-mechanism/scripts/r940_complete_the_stronger_elliptic_waist_by_rolling_the_actual_two_meridians_and_matching_all_normal_radii_at_the_positive_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fill_all_angles_of_the_stronger_elliptic_cap_from_both_physical_meridians_and_the_complete_terminal_two_jet.py
+            /topics/visible-flex-new-mechanism/computations/20261210-boundary-only-rolling-cap-with-the-two-actual-elliptic-meridian-lengths-closed.json
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48497840498
+          name: mutually-supported-elliptic-physical-meridian-pairs
+          path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_advance_the_broader_closed_analytic_waists_with_one_resolved_frame_band_and_the_actual_characteristic_speed.py topics/visible-flex-new-mechanism/computations/20261210-speed-limited-complete-frame-reconstruction-for-the-broader-exposed-waists.json report
+          OPENBLAS_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_complete_mutually_supported_elliptic_meridians_with_boundary_only_contact_and_close_their_actual_lengths.py topics/visible-flex-new-mechanism/computations/20261210-boundary-only-rolling-cap-with-the-two-actual-elliptic-meridian-lengths-closed.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: speed-limited-complete-beta-physical-waists-and-exposures
+          name: complete-boundary-only-elliptic-caps-and-equal-physical-meridians
           path: report/
