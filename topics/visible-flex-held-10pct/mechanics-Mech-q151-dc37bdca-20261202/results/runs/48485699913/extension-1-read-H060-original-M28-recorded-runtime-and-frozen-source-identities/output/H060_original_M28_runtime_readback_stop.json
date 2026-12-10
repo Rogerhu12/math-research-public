@@ -1,0 +1,30 @@
+{
+  "frames": [
+    {
+      "file": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "function": "cli",
+      "line": 300
+    },
+    {
+      "file": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "function": "run",
+      "line": 213
+    },
+    {
+      "file": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "function": "__init__",
+      "line": 74
+    },
+    {
+      "file": "pathlib.py",
+      "function": "relative_to",
+      "line": 682
+    }
+  ],
+  "materials_traversed": 0,
+  "message": "'/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202' is not in the subpath of '/home/runner/work/math-research-public/math-research-public\\n'",
+  "new_equilibria": 0,
+  "schema": "q151-H060-original-M28-recorded-runtime-readback-v1",
+  "semantic_readback_complete": false,
+  "type": "ValueError"
+}
