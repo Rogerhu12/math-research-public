@@ -8,7 +8,9 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root：完整新宽负肩、全帽边值与双模端口
+## A root：两胞真腰与全盘同一径规
+
+[十二口双供体及移相](notes/2026-12-10-mirror-length-room-and-the-discrete-phase-flux-on-the-twelve-new-terminal-sections.md)：镜长差皆可异号，但仅.018三组全采样通量均正，2.26/.11近零移相为负。取2.26/.018转全径，保留旧实盘空间场。 目标在该两胞物形上同付全盘、真实极二喷、管与冻结精化；放开径密度符号、联调内层及角场。另一整肩用真波到达前强制喷替代仅凭首胞上界的试价。
 
 [新闭4.24球](results/R940-the-new-424-noncircular-shoulder-closes-to-a-thick-moving-sphere-with-equal-mirror-lengths-by-weighted-flow.md)：[4.24真口严格排除](results/R940-the-horizontal-rotation-over-the-entire-424-parabolic-rim-by-a-local-pair-of-weighted-characteristic-derivatives.md)：全半口ω_y>−.000760，与正径帽必需<−.0025矛盾；只排原镜映精确窗。[极高式](results/R940-a-horizontal-sign-on-the-rim-alone-forces-a-diameter-violating-polar-height-on-the-424-positive-disk.md)逼半口旋转分量变号，.044长端修正有限已过此必要门。[整肩与变号扫座](notes/2026-12-10-a-whole-signed-shoulder-with-a-variable-physical-curvature-distribution-on-the-moving-waist.md)：从第26步续58/46/36步。末独网三Gram .11654，近极焦1.611、加权流负，释放真腰仍未达标。 [整肩第二漏焦](notes/2026-12-10-smooth-two-sided-penalties-on-the-complete-long-shoulder-improve-the-area-but-miss-a-second-waist-focus.md)：真步30+40，独谱.080601、半径1.46393、焦工作.98212而独立1.02425。[有拐点整肩逆转角方程](results/R940-a-folded-turning-coordinate-carries-both-signs-of-the-actual-radial-Codazzi-system-with-one-integrated-null-product.md)：全径Codazzi化为两定速加同一积分漂移；折点沿特征线走，异号导数积可积，变号腰不能直接释放二喷。需实修肩区三分量、近极焦与整片管，并在同一冻结解检验独立精化。
 

@@ -478,3 +478,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A：[首张2.26真口正密盘](notes/2026-12-10-the-first-positive-polar-disk-on-the-actual-226-110-entries-drives-the-full-density-onto-two-controls.md)：56+47+34步独谱.112283，焦1.039124、近口高斯差.953210；密度仅余两活列，转同一物形的全径修正。
 
 - A：[十二口供体与相移](notes/2026-12-10-the-two-support-donors-and-the-full-turn-shift-flux-prefer-the-short-taper-on-the-actual-two-cell-shoulders.md)：均有两镜异号数值供体；仅.018三口相移通量全正。改取2.26/.018，转接旧盘内部实层。
+
+- A：[十二口双供体及移相](notes/2026-12-10-mirror-length-room-and-the-discrete-phase-flux-on-the-twelve-new-terminal-sections.md)：镜长差皆可异号，但仅.018三组全采样通量均正，2.26/.11近零移相为负。取2.26/.018转全径，保留旧实盘空间场。

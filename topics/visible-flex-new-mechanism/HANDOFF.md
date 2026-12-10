@@ -6,25 +6,13 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：整肩与真帽
+## A root：真两胞与全盘
 
-[早先实物及证明](https://github.com/Rogerhu12/math-research-public/blob/14a9b292f827925d0eaf639a13d3cea529559e6e/topics/visible-flex-new-mechanism/HANDOFF.md)：原六标任拓扑、4.24正径帽已排，紧凑帽实修仍短幅。变号腰[折点外行](results/R940-the-opposite-characteristic-turns-away-from-each-new-simple-fold-and-forces-a-signed-growth-budget-on-the-whole-moving-lobe.md)与[初段深度](results/R940-the-protected-weak-negative-arc-on-the-actual-eight-mark-waist-requires-a-first-saddle-longer-than-point-136.md)。
+[早先实物、证明与数值](https://github.com/Rogerhu12/math-research-public/blob/c15922e57a48e9e7077b5e945962f15f5720d364/topics/visible-flex-new-mechanism/HANDOFF.md)：六标任拓扑及4.24正径帽已排，首批真腰正、变号整肩独网谱.038716/.048377，前者首胞仍强制焦违例。
 
-[正腰双端与实Gauss](notes/2026-12-10-the-physical-positive-waist-with-two-cubic-ends-improves-the-entire-shoulder-but-the-actual-gauss-map-still-misses.md)独谱.055043、焦.975135、腰.884998，但[深.12严格强制焦违例](results/R940-the-actual-tied-positive-waist-forces-a-focal-failure-inside-its-first-spline-cell-before-either-end-wave-arrives.md)。[变号另一实物](notes/2026-12-10-the-signed-shoulder-escapes-the-tiny-saddle-but-its-actual-center-also-forces-focal-failure.md)：独谱.051112、首肩.46283；深.12强制曲率>3.85。 改同一实物的目标径规及圆弧，联动特征传播、焦与全域度量。
+[消去波前强制焦](results/undefined)后[三组真两胞](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)均达深.265243，[18个续口](notes/2026-12-10-eighteen-continuations-of-the-three-whole-shoulders-choose-a-new-true-parabolic-port-with-negative-angular-rotation.md)中12个过有限管门。[2.26/.11首真盘](notes/2026-12-10-the-first-positive-polar-disk-on-the-actual-226-110-entries-drives-the-full-density-onto-two-controls.md)137步独谱.112283，焦1.039124，密度仅余两活列。
 
-[最早波前与真两胞替代](results/R940-a-sharp-first-arrival-bound-and-a-two-cell-radial-profile-that-clears-the-forced-focus-on-both-retained-circular-arcs.md)：保两腰/L，新两胞m=2.26到波>.8045/.9033、焦<.784；旋转比较片含反射与柱所有点对已付。
-
-[正腰两胞全周](notes/2026-12-10-the-full-closed-positive-waist-develops-through-both-quintic-cells-on-three-independent-angular-grids.md)：三径规三网均达深.265243，焦<.968875；2.26末位置角残4.40e−7、标架6.344e−5，须接真末圈。
-
-[正腰双尾](notes/2026-12-10-a-lower-gram-peak-on-the-positive-waist-still-leads-to-the-wrong-circular-radius.md)：两次38/48步后独谱.038716、焦.97203，但首胞实靶仍强制曲率>4.05。
-
-[实修圆弧严过](results/R940-an-optimized-weak-arc-overcomes-the-focal-test-even-though-the-last-full-cell-coefficient-test-fails.md)：第二组69步独谱.048377，全三胞系数试验虽超，真到达前弧内焦<.951。
-
-[18个实抛物口](notes/2026-12-10-eighteen-continuations-of-the-three-whole-shoulders-choose-a-new-true-parabolic-port-with-negative-angular-rotation.md)：12个采样焦与滚心通过。取2.26/.11，末圈曝光.07837、半圈旋转−.03639，按真末二喷接帽。
-
-[首张2.26真口正密盘](notes/2026-12-10-the-first-positive-polar-disk-on-the-actual-226-110-entries-drives-the-full-density-onto-two-controls.md)：56+47+34步独谱.112283，焦1.039124、近口高斯差.953210；密度仅余两活列，转同一物形的全径修正。
-
-[十二口供体与相移](notes/2026-12-10-the-two-support-donors-and-the-full-turn-shift-flux-prefer-the-short-taper-on-the-actual-two-cell-shoulders.md)：均有两镜异号数值供体；仅.018三口相移通量全正。改取2.26/.018，转接旧盘内部实层。
+[十二口双供体及移相](notes/2026-12-10-mirror-length-room-and-the-discrete-phase-flux-on-the-twelve-new-terminal-sections.md)：镜长差皆可异号，但仅.018三组全采样通量均正，2.26/.11近零移相为负。取2.26/.018转全径，保留旧实盘空间场。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
