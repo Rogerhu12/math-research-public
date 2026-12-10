@@ -68,6 +68,8 @@ def candidate(M,Z,dt,lam):
 def main(root,out):
     out.mkdir(exist_ok=True);f,=root.rglob('actual-distributed-global-two-cap-fields.npz');world=FinalPair(root,f);f,=root.rglob('actual-regular-complete-material-disk-on-the-selected-cap-worlds.npz');C=np.load(f)['chart'];chart=Chart()
     ys=np.unique(np.r_[0.,(np.arange(81)+.397)/81,np.arange(57,512,6)/512,1-2.5e-7]);us=TAU*(np.arange(101)+.419)/101;ts=np.linspace(0,1,7)
+    f,=root.rglob('actual-moving-terminal-full-short-movie.json');saved_meta=json.loads(f.read_text());retained=[q['where'] for q in saved_meta['final'] if q['where'][0]<1]
+    ys=np.unique(np.r_[ys,[v[0] for v in retained]]);us=np.unique(np.r_[us,[v[1] for v in retained]])
     M=Forward(root,world,chart,C,ys,us,ts,4);Z=np.zeros((2,len(M.P.centers),3));choices=[];best=None
     for dt in (.015,.01125,.0075,.00375):
         attempts=[]
@@ -98,7 +100,7 @@ def main(root,out):
     full=Forward(root,world,chart,C,yy,uu,np.unique(np.r_[np.linspace(0,1,15),M.s]),4);full.select(dt,lam)
     base,_,_=full.scan(np.zeros_like(Z),True);p,tip,g=metrics(base);best=None;held=[];final=base;coeff=np.zeros_like(Z);best_interior=max(x['peak'] for x in base[1:])
     for j,D in enumerate(stack):
-        rr,_,_=full.scan(D,True);p,t,g1=metrics(rr);inside=max(x['peak'] for x in rr[1:]);held.append((j,p,t,g1))
+        rr,_,_=full.scan(D,True);p,t,g1=metrics(rr);inside=max(x['peak'] for x in rr[1:]);held.append((j,p,t,g1,max(rr,key=lambda x:x['peak'])['where'],rr[-1]['where']))
         if debt(guard(final),world.D/10)>1e-7:
             take=debt(g1,world.D/10)<debt(guard(final),world.D/10)-1e-7
         else:take=inside<best_interior and t<=tip+2e-7 and allowed(g1,guard(final),.995)

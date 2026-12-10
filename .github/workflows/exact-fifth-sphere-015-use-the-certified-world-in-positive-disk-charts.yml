@@ -1,4 +1,4 @@
-name: Move the terminal cap together with all intermediate physical phases
+name: Continue the actual waist beyond 0.15 while retaining the selected earlier interval
 on:
   push:
     paths:
@@ -37,6 +37,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_sixth_short_cap_movie_with_integrable_world_fields_guided_by_the_two_endpoint_orthonormal_tangent_frames.py
             /topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_waist_time_acceleration_and_the_interpolation_error_between_saved_time_extrema.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_terminal_cap_and_every_interior_phase_toward_one_initial_metric_with_the_true_waist_and_an_explicit_time_remainder.py
+            /topics/visible-flex-new-mechanism/scripts/r940_extend_the_selected_cap_movie_beyond_015_while_leaving_every_previous_time_unchanged_in_the_same_initial_metric.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -87,12 +88,15 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16364103497/zip" > time16.zip
           echo "2163222c03c5d5cf8f8ba69a999467d3f217921ad5bc5aa2925ffe8c15831856  time16.zip" | sha256sum --check
           python -m zipfile -e time16.zip finite
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16363104477/zip" > tip.zip
+          echo "bb9cfd61ad69536450c4c1be95c76dd073874fa88a6360fe7ac9aae2b420e1da  tip.zip" | sha256sum --check
+          python -m zipfile -e tip.zip finite
       - run: |
-          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_move_the_terminal_cap_and_every_interior_phase_toward_one_initial_metric_with_the_true_waist_and_an_explicit_time_remainder.py
-          python topics/visible-flex-new-mechanism/scripts/r940_move_the_terminal_cap_and_every_interior_phase_toward_one_initial_metric_with_the_true_waist_and_an_explicit_time_remainder.py finite responses
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_extend_the_selected_cap_movie_beyond_015_while_leaving_every_previous_time_unchanged_in_the_same_initial_metric.py
+          python topics/visible-flex-new-mechanism/scripts/r940_extend_the_selected_cap_movie_beyond_015_while_leaving_every_previous_time_unchanged_in_the_same_initial_metric.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-moving-terminal-and-interior-cap-${{ github.run_id }}
+          name: actual-small-forward-interval-from-the-verified-short-movie-${{ github.run_id }}
           path: responses/
           retention-days: 30
