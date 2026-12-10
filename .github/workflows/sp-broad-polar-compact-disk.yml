@@ -1,4 +1,4 @@
-name: Measure nonlinear polar Cauchy stability on each side of the actual change of curvature type
+name: Certify the fixed outer polar disk across the genuine change of curvature type
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -42,57 +42,32 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/broad_parabolic_meridian_23.py" > broad_parabolic_meridian_23.py
-          test "$(git hash-object broad_parabolic_meridian_23.py)" = 2d66c5185d5579feccc32026e3e92006649cc8f2
-          test "$(wc -c < broad_parabolic_meridian_23.py)" -eq 10410
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/two_drop_sphere_23.py" > two_drop_sphere_23.py
-          test "$(git hash-object two_drop_sphere_23.py)" = edd05ccaf2c3592e08ad833ee6223ea408c6e572
-          test "$(wc -c < two_drop_sphere_23.py)" -eq 9546
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/smooth_normal_drop_controls.py" > smooth_normal_drop_controls.py
-          test "$(git hash-object smooth_normal_drop_controls.py)" = 48bb710849baab2ee736d8b53528fb64f8b913f8
-          test "$(wc -c < smooth_normal_drop_controls.py)" -eq 5461
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/hard_chord_full_movie.py" > hard_chord_full_movie.py
-          test "$(git hash-object hard_chord_full_movie.py)" = 9236b5655f1cea361e5e9eff7f2ba0d368256779
-          test "$(wc -c < hard_chord_full_movie.py)" -eq 11548
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/full_opposite_ring_movie.py" > full_opposite_ring_movie.py
-          test "$(git hash-object full_opposite_ring_movie.py)" = f28c7a93f17353c9911ff5f8e3a28094ad2d2539
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/regular_twist_movie.py" > regular_twist_movie.py
-          test "$(git hash-object regular_twist_movie.py)" = 9b3866c82bb8b97d3400d4fd2def6aa926df02ca
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/free_material_movie.py" > free_material_movie.py
-          test "$(git hash-object free_material_movie.py)" = 37752abe763c2ab605858331da556ed8b51e3e08
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/two_pole_finite_support.py" > two_pole_finite_support.py
-          test "$(git hash-object two_pole_finite_support.py)" = 257ac951ddf6c0bd1c6dbf588e741314092bb74f
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_rotation_coframe.py" > finite_rotation_coframe.py
-          test "$(git hash-object finite_rotation_coframe.py)" = 2735eda4a00f529b95ee0ddbf07fa0a704b81d25
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/parabolic_caps_stroke.py" > parabolic_caps_stroke.py
-          test "$(git hash-object parabolic_caps_stroke.py)" = b75f4f20ecd9af0be862b719a010289b74406f50
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_polar_cauchy.py" > finite_polar_cauchy.py
-          test "$(git hash-object finite_polar_cauchy.py)" = 8acb945ed7ae1c2a8287e0997486bc0008323437
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/mixed_finite_polar_disks.py" > mixed_finite_polar_disks.py
-          test "$(git hash-object mixed_finite_polar_disks.py)" = acb26f915603113f302fdc2d7b083a78132f3a88
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/first_drop_cauchy_stability.py" > first_drop_cauchy_stability.py
-          test "$(git hash-object first_drop_cauchy_stability.py)" = 46c3c0a01ff27c9a56dbd03d4487cff7ba9c4552
-          test "$(wc -c < first_drop_cauchy_stability.py)" -eq 8757
-          python -m py_compile first_drop_cauchy_stability.py
-      - name: Recover the original completed lower disk polynomial
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/polar_polynomial_certificate.py" > polar_polynomial_certificate.py
+          test "$(git hash-object polar_polynomial_certificate.py)" = e2d984180e00814757fcae008614a1885a4f9648
+          test "$(wc -c < polar_polynomial_certificate.py)" -eq 8944
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/directed_first_drop.py" > directed_first_drop.py
+          test "$(git hash-object directed_first_drop.py)" = e4e32352072cbb05e6b586c530b08a167b2d455c
+          test "$(wc -c < directed_first_drop.py)" -eq 7845
+          python -m py_compile polar_polynomial_certificate.py directed_first_drop.py
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
+      - name: Download original frozen time and angle polynomials
         uses: actions/download-artifact@v4
         with:
           name: sp-finite-polar-drop-characteristics
-          run-id: 48586619840
+          run-id: 48586977877
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/first_drop_previous
-      - name: Evaluate two temporal and angular models at each true finite hard cap
+          path: ${{ runner.temp }}/first_drop_fields
+      - name: Run all three complete directed certificates
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python first_drop_cauchy_stability.py
+          python directed_first_drop.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-finite-polar-drop-characteristics
-          path: ${{ runner.temp }}/first_drop_native
+          name: sp-directed-polar-stability
+          path: ${{ runner.temp }}/directed_polar_native
           if-no-files-found: error
