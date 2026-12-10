@@ -1,4 +1,4 @@
-name: Continue the actual macro waist and fit both caps along its saved movie
+name: Fit the entire material disk after the genuine cap movie reaches 0.16125
 on:
   push:
     paths:
@@ -8,16 +8,11 @@ permissions:
   actions: read
 jobs:
   respond:
-    strategy:
-      fail-fast: false
-      matrix:
-        task: [timeframes, advance]
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 250
     env:
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
-      SCIENCE_TASK: ${{ matrix.task }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -48,6 +43,8 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_fit_each_current_orthonormal_tangent_frame_with_integrable_space_time_fields_on_the_clamped_third_jet_movie.py
             /topics/visible-flex-new-mechanism/scripts/r940_transport_the_macro_waist_at_a_depth_dependent_time_on_the_attained_full_world_with_both_actual_partial_derivatives.py
             /topics/visible-flex-new-mechanism/scripts/r940_extend_the_repaired_full_cap_movie_on_the_actual_depth_controlled_macro_waist_with_a_single_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_all_six_physical_jets_of_the_attained_fifth_cap_movie_at_paired_material_sites_and_on_its_saved_depth_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_positive_time_dependent_complete_material_disks_to_the_true_scattered_cap_worlds_with_one_fixed_initial_metric.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -115,19 +112,19 @@ jobs:
           echo "24db8c71a73f99f4be2b36a413a4c99217ba904d333c0f35c73d39bbc0cb0980  narrow.zip" | sha256sum --check
           mkdir -p finite/narrow
           python -m zipfile -e narrow.zip finite/narrow
-      - name: Evaluate the full three Gram entries and actual two-sided geometry
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16369029149/zip" > advance.zip
+          echo "be1ad380c141adf60cbd453c59394e2a013f38fc68e11b085611f43c17f7cc6c  advance.zip" | sha256sum --check
+          mkdir -p finite/advance
+          python -m zipfile -e advance.zip finite/advance
+      - name: Test the two analytic world evaluators and optimize the positive material disk
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_fit_each_current_orthonormal_tangent_frame_with_integrable_space_time_fields_on_the_clamped_third_jet_movie.py r940_transport_the_macro_waist_at_a_depth_dependent_time_on_the_attained_full_world_with_both_actual_partial_derivatives.py r940_extend_the_repaired_full_cap_movie_on_the_actual_depth_controlled_macro_waist_with_a_single_initial_metric.py
-          if [ "$SCIENCE_TASK" = "timeframes" ]; then
-            python r940_fit_each_current_orthonormal_tangent_frame_with_integrable_space_time_fields_on_the_clamped_third_jet_movie.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/responses"
-          else
-            python r940_extend_the_repaired_full_cap_movie_on_the_actual_depth_controlled_macro_waist_with_a_single_initial_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/responses"
-          fi
+          python -m py_compile r940_fit_positive_time_dependent_complete_material_disks_to_the_true_scattered_cap_worlds_with_one_fixed_initial_metric.py r940_evaluate_all_six_physical_jets_of_the_attained_fifth_cap_movie_at_paired_material_sites_and_on_its_saved_depth_continuation.py
+          python r940_fit_positive_time_dependent_complete_material_disks_to_the_true_scattered_cap_worlds_with_one_fixed_initial_metric.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: actual-narrow-cap-${{ matrix.task }}-${{ github.run_id }}
+          name: complete-positive-material-disks-on-the-true-016125-world-${{ github.run_id }}
           path: responses/
           retention-days: 30
