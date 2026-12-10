@@ -8,19 +8,9 @@
 
 ## A root：真推进和整盘共度量
 
-[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/ebc3a7f1466d3b9f07b48f3f1b76e5b1c8bce533/topics/visible-flex-new-mechanism/HANDOFF.md)。[球心支撑高度](results/R940-the-horizontal-moment-debit-is-sharpened-by-the-center-of-the-interior-tangent-ball.md)、[逐竖移层检验](results/R940-each-vertical-translation-level-must-pay-both-intercept-supports-and-the-axis-height-from-its-own-crossings.md)。[真腰改两负段](notes/2026-12-10-true-rolling-center-debit-versus-a-fixed-coefficient-on-the-two-band-solve.md)保截差.885，4096焦.96305/.95604，扣本口水平系数.275648仍差.044862；已独立释放前段14径控及10个新腰结。
+[前序证明及原族](https://github.com/Rogerhu12/math-research-public/blob/23f2d3d8fb017e1cfbe515be1601c6bc643bb8fb/topics/visible-flex-new-mechanism/HANDOFF.md)。[极点计层](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)、[三穿越改腰](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)。[三独立负段](notes/2026-12-10-three-independent-physical-accelerations-cross-the-ball-center-bound-but-stay-on-the-two-sheet-branch.md)保截差.885、球心余.53444却绕2，长轴.13563<.35694。改求绕6。[改口真盘](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)独谱.094301，焦.998221；转联解真实入射和自由变号整盘。
 
-[第一版改腰整盘两矩与极律解析消元，独谱.123619，训焦1.01374独焦1.28874，换自适应单层](notes/2026-12-10-an-exact-pole-and-two-moments-still-leave-large-independent-jets-on-the-previously-controlled-mouth.md)。
-
-[极点占两层](results/R940-the-pole-uses-two-sheets-so-each-mirror-that-needs-an-interior-unit-crossing-costs-another-pair.md)：实改厚度口长轴需.357382，绕二至多.12456，须换覆盖或符号。
-
-[六层入口](results/R940-three-transverse-mean-turn-crossings-force-six-sheets-on-a-small-genuine-shoulder-and-preserve-the-planar-marks.md)：两轴跨1则绕数≡2 mod 4。保双标插三穿越，已证正规短负段起绕6。
-
-[真实边足](results/R940-contact-projection-at-every-regular-rim-foot-requires-at-least-three-pi-of-argument-on-the-complement.md)：无镜也可沿入口每个正曲率正则足做三次接触检验；余弧若避零，净角≥3π。
-
-[三段实肩](notes/2026-12-10-three-independent-physical-accelerations-cross-the-ball-center-bound-but-stay-on-the-two-sheet-branch.md)：4096焦.96219/.95519，球心余+.53444；绕2长镜最多.13563，实需.35694。
-
-[真盘重建](notes/2026-12-10-one-turn-adapted-physical-cap-on-the-rolling-mouth-removes-the-missed-focal-excess.md)：新厚度口独谱.094301、焦.998221、径1.470052，领仍变号。
+[四组边足：仅第三段独立实肩出现π，邻向跳太大待核](notes/2026-12-10-measure-complementary-angles-at-four-actual-rims-and-flag-underresolved-contact-foot-directions.md)。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
