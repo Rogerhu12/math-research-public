@@ -1,4 +1,4 @@
-name: Close the real S4 torus with nonrigid constant-speed meridians and solve all metric entries
+name: Transport the broad torus opposite rulings and test true initial material paths
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,12 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_directed_new_torus_positions.py, args: '0', word: directedTruePositions0}
-          - {driver: quarter_screw_directed_new_torus_positions.py, args: '1', word: directedTruePositions1}
-          - {driver: quarter_screw_directed_new_torus_positions.py, args: '2', word: directedTruePositions2}
-          - {driver: quarter_screw_directed_new_torus_positions.py, args: '3', word: directedTruePositions3}
-          - {driver: quarter_screw_directed_new_torus_positions.py, args: '4', word: directedTruePositions4}
-          - {driver: quarter_screw_directed_new_torus_positions.py, args: '5', word: directedTruePositions5}
+          - {driver: quarter_screw_forced_opposite_strip_and_marker_lengths.py, args: '0', word: forcedOppositeStrip0}
+          - {driver: quarter_screw_forced_opposite_strip_and_marker_lengths.py, args: '1', word: forcedOppositeStrip1}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -38,7 +34,7 @@ jobs:
           git pull --rebase origin main
           date -u +'%FT%T.%NZ actual-pull'
           git rev-parse HEAD
-          base=b2af9e56779303e7faa5ff809497dfa26a04f32c
+          base=56e604304876c825c2cb9e627ad44b657e830315
           git fetch --quiet --filter=blob:none --depth=1 origin "$base"
           for p in README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md; do
             old=$(git rev-parse "$base:$p")
@@ -59,7 +55,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -84,38 +80,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-directed-frozen-turning-torus-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
-          retention-days: 30
-  assemble_directed_supports:
-    needs: continue_physical_movie
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: osc-s4-directed-frozen-turning-torus-*
-          path: torus-material-parts
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
-          python - <<'PY'
-          import pathlib,json,subprocess,base64,hashlib,os
-          sha='bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e'
-          raw=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+sha]));b=base64.b64decode(raw['content'])
-          assert len(b)==10704 and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==sha
-          nm='quarter_screw_collect_new_torus_directed_support.py'
-          pathlib.Path(nm).write_text(json.loads(b)['files'][nm])
-          PY
-          python quarter_screw_collect_new_torus_directed_support.py torus-material-parts | tee directed-combined-material.log
-      - uses: actions/upload-artifact@v4
-        with:
-          name: osc-s4-combined-true-initial-diameter-${{ github.run_id }}
-          path: directed-combined-material.log
           retention-days: 30
