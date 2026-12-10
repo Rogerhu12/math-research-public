@@ -33,3 +33,9 @@
 完整7/13/19核纤维Actions固定绝对角色，唯一carrier E140625≃E9。每finite row及signed族真为同一mask f9乘原标量；degree27 Q-isogeny给Q(∛5)的通常Sha精确直和。P9落triv，原两点的所有线性log行秩≤1，仍须真高阶非消失。[完整证明](results/R1570-the-fixed-tame-weight-two-hecke-component-of-the-original-first-derivative.md)。
 
 实际同步：2026-12-10 03:48:09 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f3330f0061667fdf565fff1f6a2d24a44331efbe**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1569补证：Persistent Frobenius marks and complete primitive traces
+
+canonical torsion lifts上全深度persist的x-regulator零点恰三非零2-torsion；m>e_p≤k的全部primitive étale点避Qc。完整两中心无权trace精确为(p−1)log(barπ)/p非零，保留其与原非恒B0权重的区别。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
+
+实际同步：2026-12-10 03:48:12 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6f98a26de861fe55c55e82b25843556c7715b4cd**；相对前次已读提交，根 README 与本课题 README diff 均为空。

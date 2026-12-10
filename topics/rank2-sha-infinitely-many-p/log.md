@@ -61,3 +61,5 @@
 2026-12-10 03:48:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：The physical reference and the twenty-seven rational cubic twists。用真实R0的old partial signs将108坐标降到C3³的27条固定有理cubic twists；原F′读27个系数之和。完整old角色、Qp下降及每finite row均已支付，单系数尚非通常Selmer端点。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:48:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：The single coefficient-nine carrier and the retained cubic projector。完整7/13/19核纤维Actions固定绝对角色，唯一carrier E140625≃E9。每finite row及signed族真为同一mask f9乘原标量；degree27 Q-isogeny给Q(∛5)的通常Sha精确直和。P9落triv，原两点的所有线性log行秩≤1，仍须真高阶非消失。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:48:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569补证：Persistent Frobenius marks and complete primitive traces。canonical torsion lifts上全深度persist的x-regulator零点恰三非零2-torsion；m>e_p≤k的全部primitive étale点避Qc。完整两中心无权trace精确为(p−1)log(barπ)/p非零，保留其与原非恒B0权重的区别。完整源稿已逐字收录正式证明。
