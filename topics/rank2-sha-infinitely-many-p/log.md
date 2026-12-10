@@ -303,3 +303,5 @@
 2026-12-10 10:40:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1589。两个有理Cayley校正的分子公因子在非原生处全尺寸为零赋值，原生一导完全保留，原生坏位精确二次系数τ。可取同一不依赖stride的参数族，仍须付Lucas分母。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 10:42:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1587补证：Two integral tame columns after one local regulator。原单循环域补π处局部K₃平凡化。两真tame列在MW对偶成基，模h及此两列后逐层精确等于整个通常Sha[p^a]对偶。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:42:42 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1587补证：The exact full ordinary group inside a fixed weight-three finite Selmer group。同一固定ψ²的BK群在每个线性除点域均有限。原usual群为其精确ψ_a槽，首层p²#Sha[p]等于实际Teich扭曲的p挠阶；未给跨层界。完整源稿已逐字收录正式证明。

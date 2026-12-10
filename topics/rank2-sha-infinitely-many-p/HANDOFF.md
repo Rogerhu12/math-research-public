@@ -29,3 +29,9 @@
 实际同步：2026-12-10 10:42:36 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3cda0fad3cb255f7f6d75efcb8a5963e097cba27**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 10:42:39 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **38c15d80f6a7efc188865a190a685af2a157e9a8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1587补证：The exact full ordinary group inside a fixed weight-three finite Selmer group
+
+同一固定ψ²的BK群在每个线性除点域均有限。原usual群为其精确ψ_a槽，首层p²#Sha[p]等于实际Teich扭曲的p挠阶；未给跨层界。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
+
+实际同步：2026-12-10 10:42:42 UTC，Actions run 48527783793 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **dc8d402a2bf0374ba06104e84371c32945069aff**；相对前次已读提交，根 README 与本课题 README diff 均为空。
