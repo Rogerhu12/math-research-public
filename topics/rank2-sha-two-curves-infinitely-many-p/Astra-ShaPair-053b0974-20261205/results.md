@@ -384,3 +384,5 @@ R57.1–213的完整索引、所有证明链接和来源范围逐字在[此前�
 - **R57.336.** [Positive integral CM powers only](results/R57-three-hundred-thirty-sixth-supplement-a-finite-difference-test-using-only-positive-integral-cm-powers-away-from-the-tate-point.md). Only positive integral tensor powers on one fixed arc, with a common sampling block, explicit cap and factorial loss.
 
 - **R57.337.** [A simultaneous numerator obstruction](results/R57-three-hundred-thirty-seventh-supplement-common-rational-sampling-two-central-limits-and-a-simultaneous-primorial-obstruction.md). Two fixed rational sequences read both central limits simultaneously; a joint numerator deficit bounds the number of successful inert study primes from below.
+
+- **R57.338.** [One residual class for every radius](results/R57-three-hundred-thirty-eighth-supplement-one-residual-frobenius-condition-for-the-whole-newton-profile.md). A residual choice suffices at every Gauss radius; one split prime recovers both actual rank-two Stark profiles throughout an arbitrary finite window.

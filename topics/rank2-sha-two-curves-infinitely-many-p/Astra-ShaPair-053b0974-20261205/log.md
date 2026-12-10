@@ -331,3 +331,6 @@ Only positive integral tensor powers on one fixed arc, with a common sampling bl
 
 ### R337 — 同两列有理数跨全部惰素数
 Two fixed rational sequences read both central limits simultaneously; a joint numerator deficit bounds the number of successful inert study primes from below.
+
+### R338 — 同一个剩余类读所有精度
+A residual choice suffices at every Gauss radius; one split prime recovers both actual rank-two Stark profiles throughout an arbitrary finite window.

@@ -40,3 +40,6 @@ Exclude three full copies at some depth for infinitely many study primes. The si
 
 ### R337: 同两列有理数跨全部惰素数
 须将同时整除缺额除 log b 后证无界；单独实收敛不足。 [R337](results/R57-three-hundred-thirty-seventh-supplement-common-rational-sampling-two-central-limits-and-a-simultaneous-primorial-obstruction.md).
+
+### R338: 同一个剩余类读所有精度
+窗口可任长，但一次测量并不提供差分小的上界。 [R338](results/R57-three-hundred-thirty-eighth-supplement-one-residual-frobenius-condition-for-the-whole-newton-profile.md).

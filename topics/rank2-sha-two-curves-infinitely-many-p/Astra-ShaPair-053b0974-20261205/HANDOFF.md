@@ -34,6 +34,10 @@ R323–327：Artin 行列式非零只付有限角色。真除点类群商 A_n �
 
 [全证](results/R57-three-hundred-thirty-seventh-supplement-common-rational-sampling-two-central-limits-and-a-simultaneous-primorial-obstruction.md)：固定阶挠点上的归一化给 A_d(n)∈Q，取 m_b=2lcm(1,…,b+1) 同时读出所有惰位二、三次系数。两原分子与 A(2m)−16A(m) 分子共同整除缺额 D_b 满足 0≤D_b≤2T(b)log(b+1)，T 为原结论实际计数。缺无界下界。
 
+## R338：同一个剩余类读所有精度
+
+[全证](results/R57-three-hundred-thirty-eighth-supplement-one-residual-frobenius-condition-for-the-whole-newton-profile.md)：避开 C₁/p 的至多 L₁+2 个超平面，同一剩余类下任何提升都给全部 G₁(q)。给定任意有限精度窗，共同分裂素理想中至少 1/4−o(1) 的同一个辅助素数能读两条全窗 Stark 理想；取两素数可达 1−O(p⁻²)。未证平台。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
