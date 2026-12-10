@@ -1,8 +1,8 @@
-name: Enclose flow for every exposed hard and thermally significant center on the closed Gauss disk
+name: Fit true constant geodesic curvature and zero total torsion on an analytic single-seat descendant mouth
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-all-admissible-support-centers-and-soft-tail-flow-on-the-closed-normal-disk.json
+      - topics/visible-flex-new-mechanism/computations/20261210-analytic-single-seat-descendant-mouth-with-an-entire-geodesic-curvature-and-torsion-control.json
 permissions:
   contents: read
   actions: read
@@ -14,30 +14,27 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_invert_actual_spatial_rays_on_the_compact_smooth_maximum_cap_and_measure_the_complete_registered_metric.py
-            /topics/visible-flex-new-mechanism/scripts/r940_enclose_a_single_periodic_five_jet_rim_and_the_entire_binormal_caustic_of_its_rolling_centers.py
-            /topics/visible-flex-new-mechanism/scripts/r940_certify_every_local_and_separated_rolling_contact_of_the_periodic_single_seat_rim.py
-            /topics/visible-flex-new-mechanism/scripts/r940_price_the_entire_anisotropic_flow_of_every_supporting_point_on_the_single_seat_positive_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_complete_one_seat_cap_mouth_to_a_constant_geodesic_curvature_analytic_curve_with_zero_total_torsion.py
             /topics/visible-flex-new-mechanism/scripts/r940_use_a_compact_convex_maximum_and_a_translated_rolling_support_to_close_the_single_seat_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_contact_matched_rolling_supports_and_material_orbit_columns_to_a_complete_one_seat_beta_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_one_physical_support_and_both_radial_frame_columns_on_a_complete_beta_positive_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_construct_and_price_complete_thermal_caps_on_the_actual_exposed_transverse_beta_rim.py
-            /topics/visible-flex-new-mechanism/computations/20261210-all-admissible-support-centers-and-soft-tail-flow-on-the-closed-normal-disk.json
+            /topics/visible-flex-new-mechanism/computations/20261210-analytic-single-seat-descendant-mouth-with-an-entire-geodesic-curvature-and-torsion-control.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48591967206
-          artifact-ids: 16427236867
+          run-id: 48578779010
+          artifact-ids: 16421335603
           merge-multiple: true
           path: input
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python -m pip install --only-binary=:all: numpy scipy python-flint
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_price_the_entire_anisotropic_flow_of_every_supporting_point_on_the_single_seat_positive_cap.py topics/visible-flex-new-mechanism/computations/20261210-all-admissible-support-centers-and-soft-tail-flow-on-the-closed-normal-disk.json report input
+          python -m pip install --only-binary=:all: numpy scipy
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_the_complete_one_seat_cap_mouth_to_a_constant_geodesic_curvature_analytic_curve_with_zero_total_torsion.py topics/visible-flex-new-mechanism/computations/20261210-analytic-single-seat-descendant-mouth-with-an-entire-geodesic-curvature-and-torsion-control.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: entire-positive-flow-of-the-closed-shared-rim-single-seat-cap
+          name: analytic-single-seat-mouth-with-a-real-torsion-border
           path: report/
