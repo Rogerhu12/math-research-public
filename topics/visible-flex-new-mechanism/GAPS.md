@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，整帽/负腰须重验。原口5249点边谱[.71314,1.40278]仅P1。
+[真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，其自身全正帽滚动半径>.2999958552，点球半径<1.409475032，P余>4.5199985e−6；负腰/径g待付。原口5249点边谱[.71314,1.40278]仅P1。
 
 [真恒轨二阶正帽](results/R940-one-complete-thick-chiral-cap-has-constant-orbit-curvature-and-two-prescribed-intrinsic-curvature-jets-on-its-entire-parabolic-edge.md)：新26962c54真整口kg≡−.13，完整正帽全边K=0/Kℓ=.49/Kℓℓ=0；新1035264远足+16384局胞全封，整帽滚动半径>.29999584、球半径<1.409475041、P余>4.51978e−6。原热帽ζ两点−209/119已由有向真角函数改正。内盘径g、负带与闭族仍欠。
 

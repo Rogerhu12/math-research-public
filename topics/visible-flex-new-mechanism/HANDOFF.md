@@ -31,7 +31,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，整帽/负腰须重验。原口5249点边谱[.71314,1.40278]仅P1。
+[真整圈Codazzi矩与修正口](results/R940-the-actual-constant-curvature-chiral-rim-has-a-nonzero-global-codazzi-period-and-one-physical-height-control-closes-it-exactly.md)：26962c54两曲率边喷、滚动半径>.29999584仍有效，但∫m ds>5.31427057e−9，严排以此真口为轨道的精确径g正盘。唯一物理高度根λ∈[6.2849910280,6.2849932356]e−10给新口b3facff9，其自身全正帽滚动半径>.2999958552，点球半径<1.409475032，P余>4.5199985e−6；负腰/径g待付。原口5249点边谱[.71314,1.40278]仅P1。
 
 ## C exact jet extension
 
