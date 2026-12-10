@@ -78,3 +78,31 @@ For the height-only change $z\mapsto\psi(z)$, the two unknowns $w,w'$ are shared
 A new finite update takes $z'=z+v_t(x,y,z)$ with cubic longitudinal splines and bounded horizontal sine/cosine factors, after the actual ninth horizontal field. The vertical derivative has a global lower bound from the sum of the absolute horizontal-mode coefficients of the derivative B-spline. The endpoint splines vanish through order two, their supports avoid both poles and an open waist neighborhood, and the southern height is the odd reflection. At each material point, write $H=\nabla^2_{g_*}z'$ and $J=\det_{g_*}H+K_{g_*}(|dz'|^2_{g_*}-1)$. Its exact first variation at fixed $g_*$ is $\operatorname{cof}(H):\nabla^2_{g_*}\dot v+2K_{g_*}\langle dz',d\dot v\rangle_{g_*}$ in an orthonormal frame. Both terms use derivatives of the physical Cartesian height and the connection of the true initial surface. The three induced-metric components and finite rolling tests are evaluated on the resulting Cartesian positions.
 
 The different single initial field scaled by $.4$ used its own area metric and $D_0\le 2.0655444602$. A continuous physical orientation and amplitude for its common field extended the checked waist to material parameter $.1653$, at physical time $.1671$, with held spectral peak $.04082065556$. At time $.1673$ the tracked focal cost rose to $1.000168835$ near $(y,u)=(.042421705,4.48526982)$. Native 48500795542/J148994307793 saved its actual prefix in artifact 16379948144, ZIP SHA-256 `0eae5a9ba822854a13da96ad9b999c0daccf4fc620b7501e3359b8cfda0ecd5a`. This changed-initial calculation has its own rolling radius and fixed metric.
+
+## The fixed in-plane positions give an exact pointwise spectral floor
+
+Choose a constant unit vector $e$ in the northern world and reflect the construction on the southern cap. In a material frame orthonormal for the fixed first metric, let $B=(d\Pi_{e^\perp}F)^T d\Pi_{e^\perp}F$. The smallest possible value of $\|B+pp^T-I\|_{\rm op}$ over an arbitrary height differential $p$ is
+$$
+|\lambda_{\max}(B)-1|.
+$$
+When $\lambda_{\max}\ge1$, no positive update reduces the largest eigenvalue. When $\lambda_{\max}\le1$, every update leaves a direction orthogonal to $p$ whose quadratic value is at most $\lambda_{\max}$. For the reverse bound choose the smaller-eigenvalue direction and raise its eigenvalue to $1$ whenever it is at most $1$; when both eigenvalues exceed $1$, choose $p=0$. The supremum of these pointwise quantities is a necessary lower bound for any smooth height on these particular in-plane positions. A height attaining every pointwise optimum also needs to be a single gradient.
+
+## Finite two-sided curvature and ordinary rolling-ball constraints for a general height
+
+Fix local oriented material coordinates and a real surface $X$. A finite world change $X'=X+e v$ gives $T_i'=T_i+e v_i$. Write $N=T_1\times T_2$ with the desired orientation. Then
+$$
+N'=N+v_1(e\times T_2)+v_2(T_1\times e),\qquad (N'-N)\cdot e=0.
+$$
+Consequently $N'\cdot X'_{ij}$ is affine in the value and first two derivatives of $v$. For a second material point $q$, the ordinary rolling numerator $N'(p)\cdot(X'(q)-X'(p))$ is affine in the same coefficients, even if $v$ has unrestricted dependence on both material coordinates. The additional quadratic term always has the factor $(N'-N)\cdot e=0$. Denote by $G_{\rm lin}$ the old Gram plus its linear change. Then $G'=G_{\rm lin}+dv\otimes dv$. Its upper bound $G'\preceq(1+\epsilon)g_*$ is the exact Schur complement with bottom entry one and off-diagonal column $dv$. Its lower bound follows from $G_{\rm lin}\succeq(1-\epsilon)g_*$.
+
+At a tested foot choose a fixed $\ell>0$ and impose $\widehat N_{\rm old}\cdot N'\ge\ell$. The two finite focal requirements follow from the affine inequalities
+$$
+\ell G_{\rm lin}\pm r (N'\cdot X'_{ij})_{ij}\succeq0.
+$$
+Indeed, $|N'|G'-\ell G_{\rm lin}=(|N'|-\ell)G'+\ell\,dv\otimes dv\succeq0$. For a second foot put $d=X(q)-X(p)$, $a=v(q)-v(p)$. The two affine inequalities
+$$
+\ell(|d|^2+2a(d\cdot e))\pm2r\,N'(p)\cdot[d+ae]\ge0
+$$
+suffice for the corresponding two ordinary balls because $|d+ae|^2$ is at least its linearization. At an upper reflected cap, $\ell X'_z\pm rN'_z\ge0$ also puts both true centers above the symmetry plane. Opposite-center distances on the actual physical world remain part of acceptance. Each sufficient inequality covers the feet at which it is imposed.
+
+For a cubic height spline times bounded trigonometric functions in the horizontal coordinates, $1+e\cdot\nabla v>0$ can be proved over space from coefficient differences for the vertical derivative and exact mode wavevectors for the horizontal derivatives. A uniform positive lower bound gives a diffeomorphism along every line parallel to $e$ because the displacement is bounded. The northern update can be extended as the identity below its open clamped waist first and then reflected. This yields the same physical image construction on both halves without requiring the direction $e$ itself to lie in the symmetry plane.
