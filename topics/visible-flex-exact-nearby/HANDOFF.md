@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T11:43:19.799039+00:00。未完成，继续闭题。**
-[截至edfa085的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/edfa0851c945d033a645bfee0224b98667bf2f6f/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至7d94251的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/7d942513ec4ecdd5aa44262124f251f176ca7c68/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -58,4 +58,6 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 - **已证明** [R634 两完整正翼移动强逆](notes/2026-12-10-e68bc6c3-R634-a-uniform-positive-wing-inverse-along-matched-iterates.md)：原匹配4e−7管，三槽最大值乘1e85(.000021/σ)^5；须另证迭代进入。
 
-API rule/tree check 2026-12-10 11:55:59 UTC @edfa0851c945d033a645bfee0224b98667bf2f6f; not a native pull.
+11:43原生重建，随后断线、接口重试。十二组两父修已推d4d17b1。按原[执行副本索引](notes/2026-12-08-e68bc6c3-execution-transcript-archive.md)，56个相同旧过程副本保原路径及原唯一字节，留主轴空间。
+
+API rule/tree check 2026-12-10 12:02:45 UTC @0a0c7d79e14f03ca7dcee5fee4d89e08b34e1255; not a native pull.
