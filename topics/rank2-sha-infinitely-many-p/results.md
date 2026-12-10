@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1732（The actual common Heegner trace gives the sharp elementary divisors of the points in every direction of the closed pencil）**。同一真实迹给每条相对方向的点格初等因子、椭圆限制核和精确范数。[完整证明](results/R1732-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md)。
+
 - **R1731（The relative norm primary group in the closed pencil is annihilated by every line norm）**。额外次数为零的双循环域中，相对范数簇整个通常主部被每个方向的范数杀掉。[完整证明](results/R1731-the-relative-norm-primary-group-in-the-closed-pencil-is-annihilated-by-every-line-norm.md)。
 
 - **R1730（A rational normal curve of actual split Kummer directions in one bicyclic field）**。构造单个双循环域，其实际 Kummer 方向沿有理正规曲线分布，控制全部例外。[完整证明](results/R1730-a-rational-normal-curve-of-actual-split-kummer-directions-in-one-bicyclic-field.md)。
