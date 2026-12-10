@@ -17,3 +17,9 @@
 对固定正密度惯性素数集，原完整角导数是真正严格邻域的过收敛尖形式。全q估计给唯一低斜率CM投影κF′f；余差在普通wide open有真实原函数，cup pairing精确读F′，尚未证明该配对跨p非零。[完整证明](results/R1571-fixed-multiplicative-eichler-coefficients-and-the-original-global-dwork-class.md)。
 
 实际同步：2026-12-10 04:19:30 UTC，Actions run 48471043426 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b9a4451dc2f2dcf0646506b8801d38a4ef9dd3eb**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1572：The four ordinary refinements of the fixed cubic diagonal class
+
+固定(f144,g300,g300)在三循环p的Castella类保Hsieh真实(10,81,1)、U10与trace。四refinement仅++之reversed分量达E225，底层类非零等价整个usual Sha有限；primitive Katz交叉乘精确比较原ordinary Hamilton一导，尚无跨p非零。[完整证明](results/R1572-the-four-ordinary-refinements-of-the-fixed-cubic-diagonal-class.md)。
+
+实际同步：2026-12-10 04:19:32 UTC，Actions run 48471043426 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **010c5f1d4994233a30fdb8d65a0dbdb5ff773bfc**；相对前次已读提交，根 README 与本课题 README diff 均为空。
