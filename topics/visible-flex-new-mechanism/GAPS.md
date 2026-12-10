@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[旧热口严退与真恒κg新口](results/R940-the-frozen-chiral-rim-has-varying-geodesic-curvature-and-is-replaced-by-one-exactly-constant-curvature-orbit.md)：0975d1ef两已指真点kg差>.00411925，任何钟均非一个精确径g的整轨道；同物20正图细网谱[.63066,1.58766]，原管仍有效。新26962c54用dyadic周期X和Frenet法，弧长钟后kg≡binary −.13，须自己重付全域曝光、负带及闭g。
+
 [同抛物口可动正帽](results/R940-the-thermal-chiral-cap-has-a-thick-family-of-real-support-changes-including-directions-touching-the-whole-parabolic-rim.md)：40个真可行支持体的凸组合再加34个可触及边的真Fourier物控，完整正帽半径>.29440012458、点球半径<1.412675730、P余>.00004708855；显式补偿材图全正且二迹真同。11物步后空间细网12模能[.83046,1.20547]，全Gram[.21742,2.97306]。完整闭g仍欠。
 
 [固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。

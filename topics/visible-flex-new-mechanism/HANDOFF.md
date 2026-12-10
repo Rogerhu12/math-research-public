@@ -31,7 +31,7 @@ native现 **48436649078/J148777115158**（触发10c8538d），同源8ae463c0/247
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[同抛物口可动正帽](results/R940-the-thermal-chiral-cap-has-a-thick-family-of-real-support-changes-including-directions-touching-the-whole-parabolic-rim.md)：40个真可行支持体的凸组合再加34个可触及边的真Fourier物控，完整正帽半径>.29440012458、点球半径<1.412675730、P余>.00004708855；显式补偿材图全正且二迹真同。11物步后空间细网12模能[.83046,1.20547]，全Gram[.21742,2.97306]。完整闭g仍欠。
+[旧热口严退与真恒κg新口](results/R940-the-frozen-chiral-rim-has-varying-geodesic-curvature-and-is-replaced-by-one-exactly-constant-curvature-orbit.md)：0975d1ef两已指真点kg差>.00411925，任何钟均非一个精确径g的整轨道；同物20正图细网谱[.63066,1.58766]，原管仍有效。新26962c54用dyadic周期X和Frenet法，弧长钟后kg≡binary −.13，须自己重付全域曝光、负带及闭g。
 
 ## C exact jet extension
 
