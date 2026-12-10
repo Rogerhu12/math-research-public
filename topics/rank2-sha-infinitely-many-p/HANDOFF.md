@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0dec38eeed8f24a5a2c26646114a99c10757d2c9
+最近读过的提交：d4ef39b0d4f607584688c28a52b2518e2c8d01a8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1638补证：Prescribed absolute and relative mixed lifting forms
-
-同一新导子可同时指定各绝对配对及另一配对的差，在正群维四时压到一维。[完整证明](results/R1638-the-third-cyclic-digit-and-two-visible-original-classes.md)。
 
 ### R1639：All original residual classes on a pencil of elementary finite Sha groups
 
@@ -85,3 +81,7 @@
 ### R1649：The additive convolution and the translated ordinary tangent
 
 原切向对数的所有非平凡频率赋值与整体外部Smith因子精确可得，并控制中心平移的精度。[完整证明](results/R1649-the-additive-convolution-and-translated-ordinary-tangent.md)。
+
+### R1646补证：The three-prime Kolyvagin class from finite localization
+
+两旧导子的一阶提升障碍和新导子处局部值给出标准三素导数；旧指数二且两型独立时覆盖原剩余群的每条线。[完整证明](results/R1646-the-top-digit-and-a-third-heegner-conductor.md)。
