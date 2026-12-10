@@ -81,6 +81,8 @@
 
 ## 本次严格改进的输入依赖界（非绝对覆盖）
 
+**R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences**（已证明）：[完整证明](results/R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences.md)。同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
+
 **R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences**（已证明）：[完整证明](results/R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences.md)。已证存在一个正密度素数类，对 d=19,43,67,163、任意正指标 r 同时排除 B_{d,r}=Z^p>1（p 充分大）。5 的公共 Frob 类在后三域惰且满 6p 比较只留 j(A_d)，首域分裂；另有 13 的类在首域惰且亦只留参考 j。仅四条原序列及指定素数类。
 
 **R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks.md)。四条固定 CM 比较满足全旋转对数卷积恒等式，含非本原角且不除 p+1。单盘上的 U₁,V₀,W₂ 由模 d 二阶导数和模 d² 常数得到；P=U₁V₀、Q=U₁W₂。P∉F_d Q 则仅参考 j；Q≠0 至多一个额外有理 j 和一个大素指标。实际 B_r=Z^p>1 必有 P=λQ、λ∈F_d^×、λ²=b_A⁴(r/n₀)²。未证所有 p 非退化。

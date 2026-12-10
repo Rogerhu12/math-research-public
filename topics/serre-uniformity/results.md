@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences**（已证明）：[完整证明](results/R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences.md)。同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
+
 - **R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences**（已证明）：[完整证明](results/R2119-one-positive-density-class-excluding-all-four-original-mordell-perfect-power-sequences.md)。已证存在一个正密度素数类，对 d=19,43,67,163、任意正指标 r 同时排除 B_{d,r}=Z^p>1（p 充分大）。5 的公共 Frob 类在后三域惰且满 6p 比较只留 j(A_d)，首域分裂；另有 13 的类在首域惰且亦只留参考 j。仅四条原序列及指定素数类。
 
 - **R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-fixed-shift-frobenius-transfer-for-the-two-jet-test-on-the-four-original-comparison-disks.md)。四个固定 d 的每组固定 α 移位相关由同一有限 Galois 扩张的 Frob_p 决定。任一惰性测试素 p₀>3 的数表若排除所有许可标量，至多两次移位即可传给正密度惰性素数。反之任一固定有限清单及固定精度均有正密度的复共轭类使这些未归一和全零。

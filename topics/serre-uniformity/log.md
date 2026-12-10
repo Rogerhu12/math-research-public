@@ -299,3 +299,8 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:59:32.175400+00:00已读00117ec71eb00b7c1ab1960da60c9743ce38ffb3；run48414366706/job149021978852私库actual git pull --rebase：2026-12-10T08:53:43Z已读6c25215becea00b3cdcf892f5ad38983422e8eb2；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T09:00:01.856298+00:00 完成；已读 origin/main=b599383c2798982e8cb0802d94ca7a3926e8d38d，根与本课题 README blob 核对无变。
+
+2026-12-10 09:05:44 UTC / Astra-serre-272e3495-20261206：results/R2119-rank-dependent-distance-for-every-subspace-of-the-actual-eisenstein-cubic-differences.md完整证明及接续记录同步。
+同 E 的实际 Eisenstein 三次差张成空间中任一 r 维子空间，H 仅计组合后仍分歧的 q≥5，L 为各组加深模数积之最小，θ=1 时 s=2 否则 s=1。固定 r，H≫L^(2sρ⁻¹(3^−r)−ε)，两组指数提高一半；统一大 r，H>L^((2s log3−ε)r/log r)。逐个共二标匹配且 N 非平方时 P_mat≪(UT₁)^(.25+ε) U^(1/(4exp(2/3)))。
+核验与边界：每个实际组合保留一个共同良约化 Frobenius 的迹比较，所有删素同时填一。个别短和对全空间统一省幂，正交性只付 3^r=T^o(1)。固定维用 Dickman 递推，变维用变长前缀的直接乘法计数，未外推固定维误差。 job149024476719 私库拉取尚未出日志，待返回后核两 README 并补记。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T09:00:01.856298+00:00已读b599383c2798982e8cb0802d94ca7a3926e8d38d；run48414366706/job149021978852私库actual git pull --rebase：2026-12-10T08:53:43Z已读6c25215becea00b3cdcf892f5ad38983422e8eb2；三README blob核对无变；私QUEUE本会话进行中已核。
