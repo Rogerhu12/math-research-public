@@ -229,3 +229,5 @@
 2026-12-10 08:42:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1583。对split p>7，d=v_p(π̄^{p−1}−1)−1，原v₀的p^d倍有实际反圆周全塔范数提升，cup回原barT；圆分无非零倍提升。n>d时j=1+(p−1)p^{n−1}的负H²为阶p^{n+d}循环群，原Bockstein生成pⁿ挠。未由单杯积推出整个严格群维数。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 08:42:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584。原奇层每个父盘的子质量差属于固定旧域，全数组的精确共同分母是原商分母的收缩。相对分母范数任一正外素指数e给s≥ceil(p^{n−1}/e)，单一一次极即全父活跃。尚不知有界指数是否出现。由稀疏 Git 工作流登记完整源稿。
+
+2026-12-10 08:53:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1582补证：The negative tame elliptic unit line and exclusion in every original Hankel size。大惯性q的允许非平tame θ若目标L′非零，特征零二变量CM主猜想及strict零给本地原单位类非零。负号奇层外积为零，正号偶层Kato与Yang比较给同一真F_i²倍，故原比中心阶≤0，原J_m(L)每个尺寸排除此素。完整源稿已逐字收录正式证明。
