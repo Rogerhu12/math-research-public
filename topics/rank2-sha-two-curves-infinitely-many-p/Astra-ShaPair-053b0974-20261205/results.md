@@ -203,3 +203,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.470.** [A common four by four Frobenius determinant for the quadratic coefficient at all good tame primes](results/R57-470.md). 用带局部零化的对偶点检验两列，在 F−1 不可逆时也给出精确公式。旧素数修正能整体吸收到固定全局原函数中。
 
 - **R57.471.** [A single rational 1-motive for the varying ordinary Frobenius determinants](results/R57-471.md). 用有理点定义两个乘法群扩张，并同时选择整提升。普通处以有限平坦 Kummer 证明旧位置项消失，四阶行列式是固定六维实现的 Frobenius 子式。
+
+- **R57.472.** [The derivative kernel over every unramified extension at an inert study prime](results/R57-472.md). 利用 Flórez 显式互反律和逐级迹差，证明保留任意未分歧扩张时整导数核仍严格等于 Kummer 格，包括次数被 p 整除的情形。
