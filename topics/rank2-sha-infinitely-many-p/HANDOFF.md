@@ -15,3 +15,9 @@
 原89处两符号合格环类塔及反射子域整层Sha[89∞]皆零。惯性层全局迹核为真实约化核，给整轨道基和所有深度Frobenius方向。仍为固定89。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
 
 实际同步：2026-12-10 10:40:38 UTC，Actions run 48527429442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **233cad7e08b97f1e6d49aeaece533076ee79ff0c**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1589：Rational pole corrections and the unchanged physical Hankel support
+
+两个有理Cayley校正的分子公因子在非原生处全尺寸为零赋值，原生一导完全保留，原生坏位精确二次系数τ。可取同一不依赖stride的参数族，仍须付Lucas分母。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
+
+实际同步：2026-12-10 10:40:40 UTC，Actions run 48527429442 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **17b9c4939f70921ec93b1d57dba4223b87433d48**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1589（Rational pole corrections and the unchanged physical Hankel support）**。两个有理Cayley校正的分子公因子在非原生处全尺寸为零赋值，原生一导完全保留，原生坏位精确二次系数τ。可取同一不依赖stride的参数族，仍须付Lucas分母。[完整证明](results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md)。
+
 - **R1588（Integral traces and the actual scalar division class groups）**。原89处两符号合格环类塔及反射子域整层Sha[89∞]皆零。惯性层全局迹核为真实约化核，给整轨道基和所有深度Frobenius方向。仍为固定89。[完整证明](results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md)。
 
 - **R1587（The full strict dual over one cyclic field and genuine usual comparisons）**。原普通严格对偶整等于单一φ(p^a)次循环域wild K₂真标量商；Shapiro和完整转移给真实核，原Robert两导数返回同一域。[完整证明](results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md)。
