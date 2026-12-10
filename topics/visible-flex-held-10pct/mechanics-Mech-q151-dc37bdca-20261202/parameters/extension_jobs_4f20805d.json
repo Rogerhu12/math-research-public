@@ -1,27 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 688,
+  "batch": 689,
   "jobs": [
     {
-      "name": "H020-free295-14steps-two-full-material-sums-after-687",
-      "script": "contact_H020_continue_both_physical_trials_with_the_recovered_original_K36_reference_4f20805d.py",
+      "name": "read-H080-free265-continued-pair-after-the-two-recorded-finger-values",
+      "script": "read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H020_verified_K36_and_the_current_14_step_trial_pair_4f20805d.json",
+        "{task}/parameters/read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.json",
         "--plan-sha256",
-        "ce0f547b95e616281b4f49fab24a11d4d67bdbc3f803848cf4b4a8173a5567bc",
-        "--cache",
-        "{cache}",
+        "4d3fee5b76ef9d06f365a934c2c1d57c9c39ca855c3e2d9858e118a1c90cc50d",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     }
   ]

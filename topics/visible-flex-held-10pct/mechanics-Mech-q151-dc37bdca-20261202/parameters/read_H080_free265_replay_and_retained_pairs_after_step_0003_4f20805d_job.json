@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-free265-continued-pair-after-the-two-recorded-finger-values",
+  "script": "read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_free265_replay_and_retained_pairs_after_step_0003_4f20805d.json",
+    "--plan-sha256",
+    "4d3fee5b76ef9d06f365a934c2c1d57c9c39ca855c3e2d9858e118a1c90cc50d",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}
