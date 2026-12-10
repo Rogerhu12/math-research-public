@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 at 08:01:19 UTC, main e54b9d125943c8b4be538a41f1d2026068b35539, native 48500587847. All three governing README diffs checked. Pull hourly/before publication and after NFF. Full previous H and exact checks below.
+Actual sparse clone/pull--rebase 2026-12-10 readd52f0085f6b07f790fd8d2f1ce58c2dee5097af4 at08:04:58,native48501150304. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
 [Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/c036104b3a0c8c1f290d658b4ade2ba91daf8e4f/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
 
@@ -13,6 +13,8 @@ R1524/R1529/R1530/R1532/R1534 give the actual isometric hard band, its signed sl
 [R1553](results/R1553-positive-radial-data-with-the-true-s4-rim-jets.md) pays the scalar positivity and both true hard two-jets for its actual registered interval. [R1557](results/R1557-a-relative-finite-rotation-field-on-the-entire-s4-direction-sphere.md) solves the radial rotation-closure component on the entire actual S4 direction sphere while retaining both hard germs. Solve the remaining two components with one common material slope, on the same initial metric. All physical rotation and control-ring inputs, original failures, calibrations, and six inward/twelve earlier words are linked in the preceding H.
 
 [R1561](results/R1561-twelve-material-sheets-obstruct-a-single-target-sphere-lift.md) proves four true R1548 receiver normals each have eleven further preimages. Three shape forms span Sym², excluding a single initial-normal-dependent tangent rotation for any genuine receiver λ>1. [Four full native matrices](notes/2026-12-10-r1561-normal-sheets-and-finite-midpoint-budgets.md) retain target lifts, material-sheet lifts and coupled finite-midpoint cap fits. Plane supports separate all twelve sheets at each tested normal. Macro Gram still failed. Actual original-array audit 48497054417 locates both short-step maxima on one collinear pinned triangle; both macro peaks are outside the receiver. Use derivatives of one continuous position. ROOT CLI 07:31:42.751242Z@5cf76e995f966e51d4edea90e1088fa459d8f027 and OSC 07:30:17.538449023Z@b5090ade2c499078090928c6126c99bf7c880ac6, three READMEs unchanged. Root 07:34 terminal push did not start (502).
+
+[R1564](results/R1564-a-thick-closed-initial-s4-surface-with-the-true-sleeves-and-mixed-receiver.md) now places the complete unchanged R1548 mixed graph on the true R1537 positive-width Cauchy seams of a single closed $C^2$ initial surface, $D_0<1.818$ and reach $\ge.196$. On some positive time interval both the central receiver and the true band genuinely move on that same sphere and preserve their initial metric; whole-cap $g$ is still required. [Original continuous-position and actual-sleeve words](notes/2026-12-10-r1564-continuous-position-and-true-sleeve-records.md).
 
 ## Coaxial radial-g assembly
 
@@ -37,3 +39,5 @@ ROOT's [R1511 outer transfer](notes/2026-12-10-r1511-explicit-outer-transfer.md)
 [Source-alias manifest](notes/2026-12-10-exact-source-aliases.json) retains all originals/consumers in this topic. Keep the live 109004B reference, 342155B Nelder source gap and Run136 obligations. Capacity<=200000000B, HANDOFF<10000B, no scientific body above 100000B read. Full prior rule-read history, original failures, publications and live duties remain in the immutable predecessor above. The original GLOBAL and OSC checks and all terminal-return identities remain in their linked notes and predecessor HANDOFF.
 
 [Historical source versions](notes/2026-12-10-archived-source-versions.md) are recoverable byte-for-byte; restore old paths before legacy use. [Preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/6f8c17bee76b974b738a9333ed839ea940e7a104/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves the complete preceding budgets and pull/NFF history.
+
+Native run48501150304 README reads: 2026-12-10T08:04:51Z@2437cfe3dcd081dbf9ea25ba37d9f09356ce2add; 2026-12-10T08:04:58Z@d52f0085f6b07f790fd8d2f1ce58c2dee5097af4

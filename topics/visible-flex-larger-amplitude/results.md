@@ -105,3 +105,5 @@
 ## R1563 — smooth two-plateau terminal annulus
 
 [Complete end theorem and Cartesian isometry jets](results/R1563-a-smooth-flat-end-supports-every-finite-Cartesian-isometric-jet.md). A unique natural flat line exists at every fixed frequency at least two. Under the stronger impedance inequality any finite initial mode combination extends to arbitrary finite order on this end. Fixed nonzero amplitude and a whole closed movie remain open. [All three native budgets and sources](notes/2026-12-10-r1563-spatial-annuli-and-terminal-budgets.md).
+
+- [R1564](results/R1564-a-thick-closed-initial-s4-surface-with-the-true-sleeves-and-mixed-receiver.md) fits the actual mixed receiving graph and true Cauchy sleeves on one closed initial surface with $D_0<1.818$, reach at least $.196$ and a short genuine motion of both prescribed metric regions. [Two position words and directed seam certificate](notes/2026-12-10-r1564-continuous-position-and-true-sleeve-records.md).
