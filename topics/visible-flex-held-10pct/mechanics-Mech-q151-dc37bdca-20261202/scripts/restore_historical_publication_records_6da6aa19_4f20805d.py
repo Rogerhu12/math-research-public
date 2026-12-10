@@ -28,6 +28,8 @@ POINTER_SCHEMA = "q151-immutable-completed-publication-record-location-v1"
 EXPECTED_FILES = 35
 EXPECTED_BYTES = 609232
 ARCHIVE_INDEPENDENT_CASES = (
+            # These read-only reductions open their own original job archives.
+            "read-H060-original-paired-lane-3011-3724-after-643b",
             "inspect-historical-intermediate-receipt-usage",
             "rules-refresh",
             "inspect-owned-publication-receipts-for-required-capacity",

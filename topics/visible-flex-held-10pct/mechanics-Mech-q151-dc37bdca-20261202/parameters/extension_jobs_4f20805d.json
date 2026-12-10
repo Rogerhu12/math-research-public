@@ -1,29 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 662,
+  "batch": 663,
   "jobs": [
     {
-      "name": "read-H040-return105-after-619-preserved-input-continuation",
-      "script": "read_H040_return105_recovered_frame_and_original_material_models_4f20805d.py",
+      "name": "read-H060-original-paired-lane-3011-3724-after-643b",
+      "script": "read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H040_return105_after_the_619_preserved_input_continuation_4f20805d.json",
+        "{task}/parameters/read_H060_F51_original_material_lane_3011_3724_after_643b_4f20805d.json",
         "--plan-sha256",
-        "b433700afca46e6483f7fc91cad18ce0e6235af66e0cf079522662e72944d656",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
-      ]
-    },
-    {
-      "name": "read-H040-soft-free270-after-619-Fourier-table-continuation",
-      "script": "read_H040_soft_free270_original_material_field_and_shoulder_Fourier_tables_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H040_soft_free270_after_the_619_Fourier_table_continuation_4f20805d.json",
-        "--plan-sha256",
-        "2e55710fbc8d13a7371c61e4210b9d2644d1a351888ab901e4a609fc80b231c3",
+        "ed0efda66a66068ff26dff3ed0e723231bfcf46c4ca32cc63dd4a7aa964c9f3c",
         "--out",
         "{out}",
         "--grid-dir",
