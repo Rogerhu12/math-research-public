@@ -58,11 +58,11 @@
 
 已证一族闭环面在整段时间的双侧法管半径达到初径的十分之一，两种正交刚动类的材料位移均过门，像也实际改变。对这族的已定材料同伦类，两个真实时刻的标记调和度量不同，故仅重标达不到百万分之一。保留这族的几何构造，直接改变世界坐标和材料图。
 
-[固定张量的两个物理步](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)把独立网格上的最大三Gram相对误差由 .33677632 降到 .33200886，标记调和跨度降至 .10731602，初径小于 2.593075202，两号材料位移分别大于 .30606736 和 .57523185 倍初径。第三方向漏掉的另一材料点与时刻已找到。
+[同一固定张量下的物材步](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)纳入20个漏掉的带符号约束后，接受3/16。独网两侧误差 .32909742/.33073005，标记调和跨度 .10389677，初径<2.593980073；材幅>.30570654/.57498340D₀，去标号幅>.18780632。下一物步加入真实调和面积模(1,−1)的法向与位置反馈。
 
 [另一路直接同时改变两个调和峰](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。再取 3/8 物理与材料步后，对同一固定张量的独立两侧误差为 .32961294 和 .33037431。新初径小于 2.591855424，两号位移大于 .30636767 和 .57546092 倍初径，去标号位移大于 .18992614。相对新初相，两个调和谱比严格低于 1.10435057 和 1.10720190；后一比仍迫使任何同伦材料配准的共同误差大于 .05086228。新世界的全时法管与整个固定张量仍须求解。
 
-以另一真实初环面的第一基本形式为靶，末段释放再取 1/8 后独立上误差 .90887639，调和跨度 .12783794。独立的[奇支撑 1/8](results/R940-two-signed-quaternion-cones-price-physical-displacements-at-both-ends-of-a-moving-closed-surface.md)全时嵌入，法管半径大于 .2433621，目标半径约 .25866514；实际初始曲率全门仍待定。分片支撑降低同一初靶的有限峰至 .93374785，其材料全域分片间隙仍待证。
+[奇支撑1/8的新初环面](results/R940-the-selected-initial-odd-Gauss-support-has-full-focal-coverage-and-a-position-dependent-conormal-step-changes-its-physical-image.md)现已严证整初相 reach≥D₀/10。[首末正Gauss总质量严差>2.45130691](results/R940-a-periodic-frame-boundary-integral-and-only-the-misclassified-sign-curvature-enclose-the-global-positive-Gauss-mass.md)，有统一支撑Hessian上界与正厚度的保Gauss图子族在任意材料配准下不能误趋零。两次位置依赖的共法向修正取1/4、1/2，初物与初g均固定，独网度量峰 .93644369→.93000048→.92002644，标记调和跨度 .13803797→.13796731→.13783088。首层全时reach>.15892378；第二层两号材幅>.30163895/.56998345D₀，去标号幅>.17922056。用[抛物弧的物理法变](results/R940-a-transverse-parabolic-arc-supplies-an-independent-world-control-of-total-positive-gauss-curvature.md)与完整法包络续调全张量、两调和类和面积。第二层题设全时法管与共同g尚待解。另一联动仿射1/16的几何峰1.000049042越界，保其原1/8物。
 
 ## 共同完成门
 
