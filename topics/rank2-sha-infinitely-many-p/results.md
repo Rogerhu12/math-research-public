@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1746（The actual Heegner point is a unit times the integral Pfaffian over every acyclic split field）**。对负71、239辅助域和所有充分大全分裂研究素数，在任意非奇异分裂导子群环上实际 Heegner 点均为整 Pfaffian 的单位倍，含 CM 非满像。[完整证明](results/R1746-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)。
+
 - **R1745（The full wild first moment of relative points at linear depth）**。固定驯域后，任意精度加同一常数的野深度即可使整格野一导恰等于紧普遍范数的约化，投到通常主部后遍历全部可除限制核。[完整证明](results/R1745-the-full-wild-first-moment-of-relative-points-at-linear-depth.md)。
 
 - **R1744（The universal compact norm and the entire divisible capitulation kernel in a fixed wild tower）**。固定驯域上的紧普遍范数是正则表示，其在原通常主部的像给出全部可除限制核，并给出有限层指数的增长公式。[完整证明](results/R1744-the-universal-compact-norm-and-the-entire-divisible-capitulation-kernel-in-a-fixed-wild-tower.md)。

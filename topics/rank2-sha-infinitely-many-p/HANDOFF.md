@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3aca66268959ff9becc27cb6b0cbba22f0e9cce9
+最近读过的提交：e65749346ea4181a2e52512cd67c5068f132726a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R1741：Every original elementary divisor from one actual relative point and all its odd tame moments
-
-单个真实相对点在每个奇数驯次数的最小赋值给原循环因子长度的截断部分和，除去整除度后恢复原提升子空间。[完整证明](results/R1741-every-original-elementary-divisor-from-one-actual-relative-point-and-all-its-odd-tame-moments.md)。
-
 ### R1742：The first Cassels pairing determines every elementary divisor of the cyclic point norm on the first primitive line
 
 原首个 Cassels 配对行相对于分裂提升行的位置完全区别循环第二层的范数亏损零、一、二。[完整证明](results/R1742-the-first-cassels-pairing-determines-every-elementary-divisor-of-the-cyclic-point-norm-on-the-first-primitive-line.md)。
@@ -49,3 +45,7 @@
 ### R1745：The full wild first moment of relative points at linear depth
 
 固定驯域后，任意精度加同一常数的野深度即可使整格野一导恰等于紧普遍范数的约化，投到通常主部后遍历全部可除限制核。[完整证明](results/R1745-the-full-wild-first-moment-of-relative-points-at-linear-depth.md)。
+
+### R1746：The actual Heegner point is a unit times the integral Pfaffian over every acyclic split field
+
+对负71、239辅助域和所有充分大全分裂研究素数，在任意非奇异分裂导子群环上实际 Heegner 点均为整 Pfaffian 的单位倍，含 CM 非满像。[完整证明](results/R1746-the-actual-heegner-point-is-a-unit-times-the-integral-pfaffian-over-every-acyclic-split-field.md)。
