@@ -1,46 +1,30 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "17b9c4939f70921ec93b1d57dba4223b87433d48",
+  "reviewed_commit": "43c05e762e331e1e848e4e219b09dadf5bd3540b",
   "supplements": [
     {
       "number": 1587,
-      "source": "notes/2026-12-10-two-tame-symbol-columns-and-one-local-regulator-for-the-whole-usual-primary-group.md",
-      "source_blob": "dfa44c155e699e529b44ccee5ff4d75a334b50c4",
+      "source": "notes/2026-12-10-the-tame-gauss-sum-of-a-fixed-rational-function-and-the-order-of-the-weight-three-companion.md",
+      "source_blob": "5ccc8a29e5239a5cb1065bcb53e47f5aacaf5590",
       "result": "results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md",
-      "title": "Two integral tame columns after one local regulator",
-      "summary": "原单循环域补π处局部K₃平凡化。两真tame列在MW对偶成基，模h及此两列后逐层精确等于整个通常Sha[p^a]对偶。"
-    },
-    {
-      "number": 1587,
-      "source": "notes/2026-12-10-the-full-ordinary-group-in-a-fixed-weight-three-selmer-group-over-the-linear-division-field.md",
-      "source_blob": "80bd1aeb8bf06804467b1875825000109ab085cc",
-      "result": "results/R1587-the-full-strict-dual-over-one-cyclic-field-and-genuine-usual-comparisons.md",
-      "title": "The exact full ordinary group inside a fixed weight-three finite Selmer group",
-      "summary": "同一固定ψ²的BK群在每个线性除点域均有限。原usual群为其精确ψ_a槽，首层p²#Sha[p]等于实际Teich扭曲的p挠阶；未给跨层界。"
+      "title": "The actual tame sum of one fixed elliptic function in weight three",
+      "summary": "原η=ψ²/[α]的BK阶精确读作原W=D²logΛ的S₁/G₁赋值，至少2加原Sha[p]维数。primitive共轭平均深度≤3/2+o(1)，尚不能指定j=1。"
     },
     {
       "number": 1588,
-      "source": "notes/2026-12-10-two-inert-conductors-with-independent-mordell-weil-reductions-and-the-mixed-central-values-of-the-original-cm-character.md",
-      "source_blob": "0b324490f99f5a9340b84a85543fde44ad14a144",
+      "source": "notes/2026-12-10-three-inert-conductors-and-a-fixed-rankin-function-of-exact-order-two-through-the-trivial-character.md",
+      "source_blob": "bb7d5a90a7581355add318f4342412478a9905a4",
       "result": "results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md",
-      "title": "Two independent inert conductors and the actual mixed central values",
-      "summary": "两个惯性约化方向独立时，双导子原非平混合槽中心全非零，复合域整个89主部为零，整MW为两条轨道格直和。"
-    },
-    {
-      "number": 1588,
-      "source": "notes/2026-12-10-the-scalar-quotient-of-the-bare-cm-division-class-groups-at-every-level-and-its-original-strict-division-field.md",
-      "source_blob": "e8a1d6958633621121f46b71b0e55b6f4001d66b",
-      "result": "results/R1588-integral-traces-and-the-actual-scalar-division-class-groups.md",
-      "title": "Exact scalar quotients at all ordinary and inert division levels",
-      "summary": "p>37的原线性除点域普通类群标量商满足C/pⁿ=C_n，无分歧附加条件。C秩精确为1加原通常Sha余秩；89的全商为一枚本原严格点产生。"
+      "title": "Three inert conductors and a true second-order Rankin family",
+      "summary": "选择第三个惯性素数避开前两约化行并控固定socle后，指定89幂阶三非平项在实际Galois包全为简单零；Rankin配对一直到平凡角色皆二阶。仍是固定89的辅助族。"
     },
     {
       "number": 1589,
-      "source": "notes/2026-12-10-a-meromorphic-pole-test-for-the-support-of-the-unmodified-physical-hankel-numerator.md",
-      "source_blob": "d185747328b6ef45060d7a530fc516853b20098a",
+      "source": "notes/2026-12-10-the-exact-tame-fourier-blocks-of-the-original-hankel-numerator-at-a-pole-free-place.md",
+      "source_blob": "3ff0ce53c1acaacdb89eb97c4e739dab980e87b6",
       "result": "results/R1589-rational-pole-corrections-and-the-unchanged-physical-hankel-support.md",
-      "title": "The exact integer-pole test on the unchanged physical sequence",
-      "summary": "未改原Hankel每个可达角的任一有理整点极排尽所有尺寸；全无极则同一原分子理想的二次下极限严格正。"
+      "title": "Exact tame Fourier blocks of the unchanged physical matrices",
+      "summary": "无整点极时原未改理想在惯性处全尺寸恰为tame Fourier各标量块最小卷积分配的正部，普通同状态充分大代表步长及尺寸也成立；原生仅一块。"
     }
   ],
   "entries": []
