@@ -1,0 +1,138 @@
+{
+  "schema": "q151-H060-conditional-nested-stiffness-sensitivity-v1",
+  "source_field": [
+    "search/states/91a3ca0ebe4b0014597a2af31fa68b446ce8aa6a672b2fa68192081c08575cc4.npz",
+    132545,
+    "91a3ca0ebe4b0014597a2af31fa68b446ce8aa6a672b2fa68192081c08575cc4"
+  ],
+  "original_TOTAL": "702724dfc3c5824512daec74a872d8ba2ec429256850f2070123d7c3936f9224",
+  "known108": {
+    "F51_added": 0.07721800997247363,
+    "base": null,
+    "phase": 0.0000022064572349462756,
+    "pressure": 0.00000812410139723904
+  },
+  "low_observation": 0.00002271020174545061,
+  "historical": {
+    "e1": 0.0229127642446998,
+    "e2": 0.01813125497161044,
+    "retained_gram_min": 0.9999999999422644,
+    "retained_trace_assumptions": [
+      608053107.0594878,
+      1323212200.3983665
+    ],
+    "lowMetricDrift": 4.328402583560665e-9,
+    "normalized_high_row_estimates": [
+      0.0000059661070190033615,
+      5.648352141193587e-8
+    ]
+  },
+  "assumptions": {
+    "low_spectral_allowance": 0.000004318189300141288,
+    "mu": 0.0022495839959703846,
+    "s": 0.9911024682046331,
+    "C": 207.28188694631933,
+    "q": 5.3493813950492485e-12,
+    "err": 1.121273929125427e-12,
+    "historicalLeak": 2.8583093604786597e-15,
+    "appended_metric_length": 1.0001,
+    "retained_weighted_columns": 3537,
+    "old_gram_upper": 1024,
+    "old_gram_lower_allowance": 0.000001
+  },
+  "coupled_past_chart": {
+    "allW": 326079.0758809837,
+    "omega": 3.6562413660998483e-7,
+    "intercept": 1.0344711904212322e-9,
+    "slope": 3.689064938686989e-7,
+    "gramRoot": 0.9999994999710071,
+    "c": 660.7251075887094
+  },
+  "m21_24": {
+    "row": {
+      "v": 0.02291505552112427,
+      "zeta": 0,
+      "b": 2.0250138304849773e-7,
+      "t": 11935.810896134972,
+      "low_metric_norm": 566.6565051807682
+    },
+    "terms": {
+      "retained_tangent": 0.0004009705835056653,
+      "retained_normal": 0.000003307729599028271,
+      "force_m21_24": 8.754040605898286e-7,
+      "force_m25_28": 0,
+      "dot_sensitivity": 1.8298960033721264e-7
+    },
+    "conditional_sum": 0.0004053367067656206,
+    "single_term_targets_if_other_terms_zero": {
+      "retained_dual": 3.52947505537236e-8,
+      "retained_normal_l2": 98.76475754839727,
+      "force_m21_24": 0.0008727886337243643,
+      "force_m25_28": null
+    }
+  },
+  "m25_28": {
+    "row": {
+      "v": 15.140552524596082,
+      "zeta": 0.018133068097107602,
+      "b": 0.00013379876736122618,
+      "t": 7886287.473242149,
+      "low_metric_norm": 374404.0633121416
+    },
+    "terms": {
+      "retained_tangent": 0.26493124910878824,
+      "retained_normal": 0.0021855166441417983,
+      "force_m21_24": 0.0005784014421168076,
+      "force_m25_28": 9.604940675354175e-7,
+      "dot_sensitivity": 0.00012090578557509337
+    },
+    "conditional_sum": 0.2678170334746895,
+    "single_term_targets_if_other_terms_zero": {
+      "retained_dual": 5.34182236781067e-11,
+      "retained_normal_l2": 0.14947820816618257,
+      "force_m21_24": 0.0000013209557555782502,
+      "force_m25_28": 0.0011029573094246633
+    }
+  },
+  "old_W_available": false,
+  "interpretation": "Sensitivity under the recorded numerical envelopes, positive natural Gram and common jet hypotheses. Not a certified upper bound or a recovered W. Not used for acceptance.",
+  "new_integrations": 0,
+  "stationarity_decision": null,
+  "files": [
+    [
+      "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/output/ritz_summary.json",
+      66427,
+      "ff58c37d91220d087774ccbbf33eaf40bc4322a0f38ad3c45c31566f637034fe"
+    ],
+    [
+      "results/runs/47200813531/extension-1-contact-H060-fixed-free-80-K24-M20-to-M24/output/ritz_summary.json",
+      69239,
+      "3539ebf525833918e04798f3d8e84bccb50ebb340b0209e8c044d652b4602af1"
+    ],
+    [
+      "results/runs/47213375578/extension-1-contact-H060-fixed-free-80-K24-M24-to-M28/output/ritz_summary.json",
+      72515,
+      "d3835f8e6703f3e4db3ab60a1b1fd89f6f401de5b96d2726f66a61dbaa1bd36e"
+    ],
+    [
+      "results/runs/48516460140/extension-1-inspect-H060-M28-H080-M20-common-matrix-and-low-patch-moments/output/H060_observed_common_M20_and_high_harmonic_budget.json",
+      12630,
+      "b1f84a69493b00da252e789255b96b6685d15b7da9d002218341f275f4a0b0f6"
+    ],
+    [
+      "results/source_receipts/H060_nested_harmonic_derivative_and_cap_row_envelopes_4f20805d.json",
+      7456,
+      "ee3f26878b9de6cbbc383847d74343018c3d5499f6b39d5609e6220f1b0c0379"
+    ],
+    [
+      "results/source_receipts/H060_discrete_upper_patch_signed_moment_envelopes_4f20805d.json",
+      9509,
+      "650b64ecc9419cb77047c27e61bdc8701a78b53605cfd19ec589702ae33cf4c1"
+    ],
+    [
+      "results/runs/48521547449/extension-1-read-H060-recovered-M20-and-retained-force-in-2961-directions/output/H060_signed_low_six_dual_force_at_the_actual_point.json",
+      4324,
+      "6e2bec3a0f2fe046294076d9d189223dbc58a319f9fb3675cf330882e804e6c2"
+    ]
+  ]
+}

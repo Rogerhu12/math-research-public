@@ -1,0 +1,52 @@
+{
+  "schema": "q151-H020-full-shifted-direction-readback-v1",
+  "entry": [
+    "scripts/read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
+    "c8964ade94e0c3f95bf3e2f8007fc35a8a315571d5769fcd4fe47f4c0e81579e"
+  ],
+  "execution_wrapper": [
+    "scripts/contact_H020_continue_original_material_work_with_spline_value_reuse_4f20805d.py",
+    "0d8500e6036f1626a0e5c0c74b441743c832f7a36528de3515a0358a04eed8ea"
+  ],
+  "execution_plan": [
+    "parameters/contact_H020_original_splines_14_steps_after_607_at_1540tiles_4f20805d.json",
+    "5b2c4347f239bc73f2a6802b07bc1999586298cc05e110f293f4a525fd74da48"
+  ],
+  "delegate_reader": [
+    "scripts/read_H020_soft_free295_total_secants_after_verified_native_restore_4f20805d.py",
+    "dc424cd9d8cf2069f971b5ed49cf45fd1b5e3c1c895cfabf7e87894f40e4dd5f"
+  ],
+  "producer": [
+    "scripts/contact_H020_soft_free295_total_secants_with_verified_native_restore_context_4f20805d.py",
+    "0aed8add10f2c63fd179d677e26f1dbc3b77a81139a97841e6e289776a4733f5"
+  ],
+  "numerical_producer_role": "The original 0aed numeric entry owns the model, candidates and source audits; the execution wrapper is registered separately.",
+  "original_reader": [
+    "scripts/read_H020_soft_free295_scaled_gradient_epoch_field_and_paired_work_4f20805d.py",
+    "78324ab110ffbbb1fd6268295456279ed6f19c22f1fa627a0e08efdd57d7fe27"
+  ],
+  "physical_request": [
+    "parameters/contact_H020_original_total_secants_14_steps_after_607_at_1540tiles_4f20805d.json",
+    "aff6b3af4ea708f770dedce239cf85776d904825e5e602d942b453bf322c2edc"
+  ],
+  "physical_job": [
+    "parameters/contact_H020_original_splines_14_steps_after_607_at_1540tiles_4f20805d_job.json",
+    "eb5239458b70b58404d798d41d2905afc9fe2553fee4bb953b102d6461fa2f6c"
+  ],
+  "expected_execution": [
+    48520667084,
+    149062312146,
+    "4b740ae3beea12342dbdf74e7b68e2e807c57eeb"
+  ],
+  "archive": {
+    "run_id": 48520667084,
+    "job_id": 149062312146,
+    "source_commit": "4b740ae3beea12342dbdf74e7b68e2e807c57eeb",
+    "archive_id": 16394037928,
+    "archive_name": "q151-extension-48520667084-1-H020-free295-14steps-after-607-1540tiles",
+    "archive_bytes": 4401965,
+    "archive_sha256": "d130fba245b5fe5208f579dc4d44e04a5c8e2a5f2f20dfd4cfd09058e30d2f8d"
+  },
+  "original_manifest": null,
+  "solver_step": "failure"
+}

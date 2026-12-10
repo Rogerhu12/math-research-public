@@ -1,0 +1,14 @@
+{
+  "name": "read-H020-original-spline-values-after-636",
+  "script": "read_H020_original_material_work_and_spline_value_reuse_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H020_original_spline_values_after_636_4f20805d.json",
+    "--plan-sha256",
+    "ab413dc76641a3bcad63fd54048a7917cd39b569dbf296e3e5e4149108cefc02",
+    "--out",
+    "{out}",
+    "--grid-dir",
+    "{grid}"
+  ]
+}

@@ -389,3 +389,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 638 — H060 原八块实核至159；续三个互斥区间
 
 [原始数值和来源](notes/batch638_verified_159_H060_first_three_material_lanes_4f20805d.json)。读取633原完整回执；按实签使用同一对试点及4436行次序。首三项区间[159,872)、[872,1585)、[1585,2298)，每小段≤128块，第一段自交付、其余自本段计60分钟；240分钟停开新块，原物理270。只按实际完整成员验收，区间末累加值不可相加。 原1525a47f…仅于相同肩角ψ内复用三角函数值；几何或函数不符走原算法。计时section_ns包含block_ns；组退出清表。 以工程目录为根执行 node scripts/H060_verified_material_span_costs_before_table_reuse_4f20805d.mjs，615实测块23–64/65–150的均值23.1072/9.96036 s，分点按连续两段时间残差平方和选择；写入占.1360%。628另八块7.26041 s/块，位置与作业不同，不作加速比。
+
+## Batch 639 — H060原M20低阶力实测；H020原参考场恢复中断
+
+[原始数值和来源](notes/batch639_H060_original_low_projection_and_H020_restore_4f20805d.json)。从工程根执行 node scripts/H060_missing_harmonics_conditional_mixed_force_sensitivity_4f20805d.mjs，见[混合力灵敏度](notes/H060_missing_band_sensitivity_4f20805d.md)，条件迹上估不参与驻定。对636的失败ZIP16394037928按原缓存阅读器核实，原run清单按可空分支，求解失败记录保留。
