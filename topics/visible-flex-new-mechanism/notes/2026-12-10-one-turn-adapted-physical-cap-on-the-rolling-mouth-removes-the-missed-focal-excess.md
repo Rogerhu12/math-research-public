@@ -1,0 +1,10 @@
+# One surface layer adapted to the changed second fundamental form
+
+Run 48606552629, [full solve](../scripts/r940_rebuild_the_regular_pole_lid_on_one_turn_adapted_grid_with_all_interior_knots_active.py) and [settings](../computations/20261210-single-adapted-cap-from-the-rolling-controlled-mouth.json). Replace the earlier physical mouth by [the one with fixed-debit surplus](2026-12-10-true-rolling-center-debit-versus-a-fixed-coefficient-on-the-two-band-solve.md). The signed cap is allowed to change curvature sign beyond its prescribed second jet. Transfer only the free zero-jet displacement from [the three layers](2026-12-10-an-exact-pole-and-two-moments-still-leave-large-independent-jets-on-the-previously-controlled-mouth.md) by a pair of one-dimensional least-squares operators. Maximum residual over transfer sites in the three components .00008527, .00020496, .00015891. Angular placement uses the total variation of $(k,2m,m^2/k)$ mixed with uniform measure. One layer of 30 by 54 cells, all interior knots included in training, 4755 variables. The actual boundary derivative residual is 3.525e−8 before the fit. The two moments and pole determinant remain eliminated.
+
+|steps|trained Gram peak|independent peak|trained focal ratio|independent ratio|radius|
+|--:|--:|--:|--:|--:|--:|
+|32|.09514609|.09569222|.99153645|.99731610|1.469716|
+|+41|.09392030|.09430050|.99221179|.99822093|1.470052|
+
+103487 independent sites. Peak spectral discrepancy near (.927583,.107796); peak focal ratio near (.890824,.546790). Final minimum area ratio .933866, weighted flow .136799, pole height 1.454573, length 2.06468032. Intrinsic target curvature extends to −1.14226, normalized Gauss defect .833470 near (.992643,0), soft collar minimum −.016947. Numerical improvement is for a different mouth and basis together. There is no common metric certificate, no all-pairs rolling certificate and no fixed-parameter convergence inference. Artifact 16435116119, physical-turn-adapted-1.npz SHA256 da869facbd62e02fb84755b2a7cd680ecdda4d5d69174e90768a72b028965ff6.
