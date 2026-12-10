@@ -1,4 +1,4 @@
-name: Larger global periodic spectrum
+name: Larger global research and administrative audit
 on:
   workflow_dispatch:
   push:
@@ -8,15 +8,15 @@ permissions:
   contents: read
 jobs:
   periodic:
-    name: True periodic ${{ matrix.input }}
+    name: Whole table identity audit
     runs-on: ubuntu-latest
     timeout-minutes: 85
     strategy:
       fail-fast: false
       matrix:
-        input: [polar-prebent-checked]
+        input: [admin-identity-audit]
     env:
-      ORIGINAL_BUNDLE: c161f8653fddd2a717c2d6ca5bbcb851d8883d9c
+      ORIGINAL_BUNDLE: e6ee4da04d4a5cec32c83fbcb14b048530d84347
       SCIENCE_INPUT: ${{ matrix.input }}
       OPENBLAS_NUM_THREADS: "4"
       OMP_NUM_THREADS: "4"
@@ -37,54 +37,25 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Restore the exact fixed pre-bent finite Darboux and developing-map source
+      - name: Audit repeated identities in administrative tables against their linked ledgers
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mkdir -p "$RUNNER_TEMP/gqrz-period"
-          cd "$RUNNER_TEMP/gqrz-period"
-          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > polar_prebent_finite.py
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/$ORIGINAL_BUNDLE" > admin.py
           python - <<'PY'
           import base64,hashlib,json,pathlib
-          p=pathlib.Path('polar_prebent_finite.py')
-          data=p.read_bytes()
-          if data.lstrip().startswith(b'{'):
-              wrapper=json.loads(data)
-              assert wrapper['encoding']=='base64'
-              data=base64.b64decode(wrapper['content'])
-              p.write_bytes(data)
-          assert len(data)==8232
-          assert hashlib.sha1(b'blob 8232\0'+data).hexdigest()=='c161f8653fddd2a717c2d6ca5bbcb851d8883d9c'
-          print('FROZEN_SOURCE_SHA256',hashlib.sha256(data).hexdigest())
-          PY
-          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
-      - name: Solve seven complete intermediate boundary heights on the actual pre-bent material
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/gqrz-period"
-          export TEST_MODE="$SCIENCE_INPUT"
-          export GLOBAL_RETURN="$SCIENCE_INPUT-return.json"
-          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' 'https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/4e776e0a657ed42cd43f32b61bba65f8a08c323c' > polar_resonance.py
-          python - <<'PY'
-          import base64,hashlib,json,pathlib
-          p=pathlib.Path('polar_resonance.py');b=p.read_bytes()
+          p=pathlib.Path('admin.py');b=p.read_bytes()
           if b.lstrip().startswith(b'{'):
               b=base64.b64decode(json.loads(b)['content']);p.write_bytes(b)
-          assert len(b)==6648 and hashlib.sha256(b).hexdigest()=='90f5cc95243df3b790d085a1f6a52ce3e0d537962a78f4bcf9aaa4c383b7c5cd'
+          assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()=='e6ee4da04d4a5cec32c83fbcb14b048530d84347'
           PY
-          python -u polar_prebent_finite.py
-          wc -c "$GLOBAL_RETURN"
-          sha256sum "$GLOBAL_RETURN"
+          python -u admin.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: larger-global-spectrum-${{ matrix.input }}-${{ github.run_id }}
-          path: ${{ runner.temp }}/gqrz-period
+          name: larger-admin-matching-${{ github.run_id }}
+          path: ${{ runner.temp }}/admin-audit
           retention-days: 90
           if-no-files-found: warn
