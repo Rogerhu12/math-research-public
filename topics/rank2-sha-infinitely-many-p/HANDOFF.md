@@ -39,3 +39,9 @@
 canonical torsion lifts上全深度persist的x-regulator零点恰三非零2-torsion；m>e_p≤k的全部primitive étale点避Qc。完整两中心无权trace精确为(p−1)log(barπ)/p非零，保留其与原非恒B0权重的区别。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
 
 实际同步：2026-12-10 03:48:12 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6f98a26de861fe55c55e82b25843556c7715b4cd**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1569补证：A second regulator and the exact sigma logarithm of all moving marks
+
+canonical全局primitive自身微分系数亦exact，原y=H Res G dlogR=−H Res ΛR2。完整移动除子moments化固定正Stieltjes μ，sigma addition算出非原点全贡献H[z^(p−1)]U log(σ/z)，原点给互补高半；仍未证明无穷非零。[完整证明](results/R1569-old-torsion-traces-and-full-frobenius-germs-of-the-native-theta-section.md)。
+
+实际同步：2026-12-10 03:48:15 UTC，Actions run 48467076949 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **a426d023b02ee6d597f8632d8d75e0d29a5a6ed7**；相对前次已读提交，根 README 与本课题 README diff 均为空。

@@ -63,3 +63,5 @@
 2026-12-10 03:48:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1570补证：The single coefficient-nine carrier and the retained cubic projector。完整7/13/19核纤维Actions固定绝对角色，唯一carrier E140625≃E9。每finite row及signed族真为同一mask f9乘原标量；degree27 Q-isogeny给Q(∛5)的通常Sha精确直和。P9落triv，原两点的所有线性log行秩≤1，仍须真高阶非消失。完整源稿已逐字收录正式证明。
 
 2026-12-10 03:48:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569补证：Persistent Frobenius marks and complete primitive traces。canonical torsion lifts上全深度persist的x-regulator零点恰三非零2-torsion；m>e_p≤k的全部primitive étale点避Qc。完整两中心无权trace精确为(p−1)log(barπ)/p非零，保留其与原非恒B0权重的区别。完整源稿已逐字收录正式证明。
+
+2026-12-10 03:48:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1569补证：A second regulator and the exact sigma logarithm of all moving marks。canonical全局primitive自身微分系数亦exact，原y=H Res G dlogR=−H Res ΛR2。完整移动除子moments化固定正Stieltjes μ，sigma addition算出非原点全贡献H[z^(p−1)]U log(σ/z)，原点给互补高半；仍未证明无穷非零。完整源稿已逐字收录正式证明。
