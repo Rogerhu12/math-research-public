@@ -1,0 +1,287 @@
+name: Solve the normalized conformal radius on the complete material sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-closed-sphere-uniformization-fixed-point.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Global conformal-radius solve ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["direct","resolved"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 94d29af255004e32dee90de8a89ecbe70a9a9eb2
+      SCIENCE_INPUT: prior
+      UNIFORM_WORD: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=30b2e3a527527f289e0869bfef8aa80decddd57c
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48618968849
+          name: developed-deep-cap-2-48618968849
+          path: ${{ runner.temp }}/exact-discrete/prior
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Uniformize the same full hemisphere and audit the spatially closed Cartesian positions
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          git -C "$RUNNER_TEMP/actual-repo" fetch --quiet --depth=1 --filter=blob:none origin a5780616b4a4af4807f8f5c527ce3571f3aab957
+          git -C "$RUNNER_TEMP/actual-repo" show "a5780616b4a4af4807f8f5c527ce3571f3aab957:.github/workflows/larger-6b811939-radial-darboux-on-the-whole-reflected-sphere.yml" > parent-workflow.yml
+          test "$(git hash-object parent-workflow.yml)" = 0c016896f7903b14433810a37df75fbc97a67882
+          python - <<'RESTORE_PARENT'
+          from pathlib import Path
+          from textwrap import dedent
+          s=Path('parent-workflow.yml').read_text()
+          v=s.split("cat > d4.py <<'EXACT_DISCRETE_SOURCE'\n",1)[1].split("          EXACT_DISCRETE_SOURCE\n",1)[0]
+          Path('d4.py').write_text(dedent(v))
+          RESTORE_PARENT
+          test "$(git hash-object d4.py)" = 2efffc380c52163412bdde57330cb42f4157ed3e
+          cat > unif.py <<'EXACT_DISCRETE_SOURCE'
+          """Global uniformization fixed-point test on the frozen R1600 sphere; all material rings are free."""
+          import os,json
+          from pathlib import Path
+          import numpy as np
+          from numpy.polynomial import Chebyshev
+          import d4 as phys
+          
+          B=phys.B
+          e=phys.e
+          
+          def angular(rows,q,odd):
+              z=None
+              a=[];b=[];c=[]
+              for k,h,hx,hxx in rows:
+                  co=np.cos(k*q);sn=-k*np.sin(k*q)
+                  a.append(h[:,None]*co);b.append(hx[:,None]*co);c.append(h[:,None]*sn)
+              return [np.array(a0).reshape(len(a0),-1).T.copy() for a0 in (a,b,c)]
+          
+          def green_rows(y,ng,mg):
+              u=2*y/(1+y*y);z=(1-y*y)/(1+y*y);t=u*u
+              rows=[]
+              for j in range(mg+1):
+                  k=2*j
+                  for i in range(ng):
+                      f=Chebyshev.basis(i);p=f(2*t-1);pt=2*f.deriv()(2*t-1)
+                      val=z*u**k*p
+                      vx=B*u**k*(t*p-z*z*(k*p+2*t*pt))
+                      rows.append((k,val,vx,0))
+              return rows
+          
+          def radialgrid(n):
+              s,w=np.polynomial.legendre.leggauss(n)
+              edges=np.sort(np.r_[0.,np.exp(-B*np.array([.4,.85,1.3,1.8,2.3,3.,4.,5.5,8.])),1.])
+              y=np.concatenate([((b-a)*s+b+a)/2 for a,b in zip(edges[:-1],edges[1:])])
+              dy=np.concatenate([(b-a)*w/2 for a,b in zip(edges[:-1],edges[1:])])
+              return y,dy
+          
+          class Chart:
+              def __init__(self,y,q,ns,ms,ng,mg,dy=None):
+                  self.y,self.q=y,q
+                  x=-np.log(y)/B;self.x=np.broadcast_to(x[:,None],(len(x),len(q))).ravel()
+                  K,ch,(p,m),(u,v,w)=phys.geometry(x,q)
+                  self.r0,self.rx0,self.rq0=self.endpoint(p,u,v,w)
+                  self.r1,self.rx1,self.rq1=self.endpoint(m,u,v,w)
+                  self.u,self.v,self.w=u.ravel(),v.ravel(),w.ravel()
+                  self.G=1/self.w**2;self.F=-self.v*self.G/self.u
+                  self.E=1/self.u**2+self.F*self.F/self.G
+                  self.dA=1/(self.u*self.w)
+                  self.O,self.U,self.V=angular(phys.basis(y,ns,ms),q,False)
+                  self.H,self.X,self.Q=angular(green_rows(y,ng,mg),q,True)
+                  if dy is not None:
+                      self.quad=np.repeat(dy/(B*y),len(q))*np.pi/(2*len(q))
+                      self.gweight=self.quad*self.dA;self.gweight/=self.gweight.sum()
+              @staticmethod
+              def endpoint(d,u,v,w):
+                  r=np.sqrt(2*d[0]);rq=d[1][1]/(r*w);rx=(d[1][0]/r-v*rq)/u
+                  return r.ravel(),rx.ravel(),rq.ravel()
+              def metric(self,c,z):
+                  l=(1-z)/2
+                  r=(1-l)*self.r0+l*self.r1+self.O@c
+                  rx=(1-l)*self.rx0+l*self.rx1+self.U@c
+                  rq=(1-l)*self.rq0+l*self.rq1+self.V@c
+                  gx=self.u*rx+self.v*rq;gq=self.w*rq
+                  pos=1-gx*gx-gq*gq
+                  if min(pos)<=.002:raise ValueError('radial gradient reached the metric boundary')
+                  D=self.dA*np.sqrt(pos)
+                  A=(self.G-rq*rq)/D;C=(rx*rq-self.F)/D;E=(self.E-rx*rx)/D
+                  return r,rx,rq,gx,gq,pos,D,A,C,E
+              def solve(self,c,z,jac=False):
+                  data=self.metric(c,z)
+                  r,rx,rq,gx,gq,pos,D,A,C,E=data;ww=self.quad
+                  hess=self.X.T@(ww[:,None]*(A[:,None]*self.X+C[:,None]*self.Q))
+                  hess+=self.Q.T@(ww[:,None]*(C[:,None]*self.X+E[:,None]*self.Q))
+                  hess=(hess+hess.T)/2
+                  size=np.sqrt(np.maximum(np.diag(hess),1e-300))
+                  ev,V=np.linalg.eigh(hess/(size[:,None]*size[None,:]))
+                  good=ev>1e-13*ev[-1]
+                  inv=(V[:,good]/ev[good])@V[:,good].T
+                  inv=inv/(size[:,None]*size[None,:])
+                  rhs=-(self.X.T@(ww*(B*A-1))+self.Q.T@(ww*B*C))
+                  w=inv@rhs
+                  h,vx,vq,ax,aq,val,lam=self.conformal(w,data)
+                  defect=lam-r;dif=defect-np.dot(self.gweight,defect)
+                  residual=np.sqrt(self.gweight)*dif
+                  if not jac:return residual,w,float(pos.min())
+                  lgD=-(gx[:,None]*(self.u[:,None]*self.U+self.v[:,None]*self.V)+gq[:,None]*self.w[:,None]*self.V)/pos[:,None]
+                  dA=-2*(rq/D)[:,None]*self.V-A[:,None]*lgD
+                  dC=(rx/D)[:,None]*self.V+(rq/D)[:,None]*self.U-C[:,None]*lgD
+                  dE=-2*(rx/D)[:,None]*self.U-E[:,None]*lgD
+                  rhs=-self.X.T@(ww[:,None]*(vx[:,None]*dA+vq[:,None]*dC))-self.Q.T@(ww[:,None]*(vx[:,None]*dC+vq[:,None]*dE))
+                  dw=inv@rhs
+                  dl=vx[:,None]**2*dA+2*(vx*vq)[:,None]*dC+vq[:,None]**2*dE
+                  dl+=2*(ax[:,None]*(self.X@dw)+aq[:,None]*(self.Q@dw))
+                  deriv=lam[:,None]*(np.tanh(h)[:,None]*(self.H@dw)-.5*(dl/val[:,None]-lgD))-self.O
+                  deriv-=self.gweight@deriv
+                  return residual,np.sqrt(self.gweight)[:,None]*deriv,w,float(pos.min())
+              def conformal(self,w,data):
+                  r,rx,rq,gx,gq,pos,D,A,C,E=data
+                  h=B*self.x+self.H@w;vx=B+self.X@w;vq=self.Q@w
+                  ax=A*vx+C*vq;aq=C*vx+E*vq;val=vx*ax+vq*aq
+                  if val.min()<=0:raise ValueError('Green coordinate critical point')
+                  return h,vx,vq,ax,aq,val,np.cosh(h)*np.sqrt(D/val)
+              def world(self,c,z,w):
+                  data=self.metric(c,z)
+                  h,vx,vq,ax,aq,val,lam=self.conformal(w,data)
+                  shape=(len(self.y),len(self.q));h=h.reshape(shape);lam=lam.reshape(shape)
+                  f=ax.reshape(shape);means=f.mean(axis=1)
+                  if means.min()<=0:raise ValueError('nonpositive ring period')
+                  f=f/means[:,None];nt=len(self.q);freq=np.fft.fftfreq(nt,1/nt)
+                  cp=np.fft.fft(f,axis=1);cp[:,0]=0;freq[0]=1
+                  ang=np.fft.ifft(cp/(1j*freq[None,:]),axis=1).real
+                  ang=ang-ang[:,:1]+self.q[None,:]
+                  sech=1/np.cosh(h);u=np.stack([sech*np.cos(ang),sech*np.sin(ang),np.tanh(h)],axis=-1)
+                  return lam[...,None]*u,means,float(data[5].min()),lam
+          def audit(c,z,w,ns,m,ng,mg,ny,nq):
+              # Five actual latitude evaluations per location retain independent physical derivatives.
+              ys=np.r_[np.linspace(.001,.95,ny,endpoint=False),np.linspace(.95,1.,10)]
+              x=-np.log(ys)/B;q=np.arange(nq)*2*np.pi/nq
+              step=2e-4
+              fields=[];Y=None
+              for j in [-2,-1,0,1,2]:
+                  xx=x+j*step
+                  # Reflection in the waist gives signed north/south positions.
+                  yy=np.exp(-B*np.abs(xx));grid=Chart(yy,q,ns,m,ng,mg)
+                  pos,period,ps,lam=grid.world(c,z,w)
+                  pos[:,:,2]*=np.sign(xx)[:,None]
+                  fields.append(pos)
+                  if j==0:
+                      Y=pos;gap=float(np.max(abs(period-1)));pmin=ps
+                      a=grid.metric(c,z)[0].reshape(ny+10,nq)
+                      d=lam-a;drange=float(np.ptp(d))
+                      E,F,G=grid.E.reshape(ny+10,nq),grid.F.reshape(ny+10,nq),grid.G.reshape(ny+10,nq)
+                      density=grid.dA.reshape(ny+10,nq)
+              X=(fields[0]-8*fields[1]+8*fields[3]-fields[4])/(12*step)
+              freq=np.fft.fftfreq(nq,1/nq)
+              Q=np.fft.ifft((1j*freq)[None,:,None]*np.fft.fft(Y,axis=1),axis=1).real
+              u=np.sqrt(G)/density;v=-F*u/G
+              tx=u[...,None]*X+v[...,None]*Q;tq=Q/np.sqrt(G)[...,None]
+              A=phys.dot(tx,tx)-1;C=phys.dot(tx,tq);E2=phys.dot(tq,tq)-1
+              eig=.5*abs(A+E2)+np.hypot(.5*(A-E2),C)
+              idx=np.unravel_index(np.argmax(eig),eig.shape)
+              cr=np.cross(Q,X);orient=phys.dot(cr,Y)
+              speed=np.linalg.norm(cr,axis=2)
+              ex=phys.dot(X,X);fx=phys.dot(X,Q);gx=phys.dot(Q,Q)
+              N=cr/np.maximum(speed,1e-100)[...,None]
+              XX=(-fields[0]+16*fields[1]-30*Y+16*fields[3]-fields[4])/(12*step*step)
+              XQ=np.fft.ifft((1j*freq)[None,:,None]*np.fft.fft(X,axis=1),axis=1).real
+              QQ=np.fft.ifft((-freq*freq)[None,:,None]*np.fft.fft(Y,axis=1),axis=1).real
+              b0=-phys.dot(XX,N);b1=-phys.dot(XQ,N);b2=-phys.dot(QQ,N)
+              det=np.maximum(speed**2,1e-200);tr=(b0*gx-2*b1*fx+b2*ex)/det
+              kk=(b0*b2-b1*b1)/det;curv=.5*abs(tr)+np.sqrt(np.maximum(0.,.25*tr*tr-kk))
+              radius=np.linalg.norm(Y[-1],axis=1);waist=np.array([Y[-1,a] for a in [0,nq//4,nq//2,3*nq//4]])
+              reach_support=phys.dot(Y,N)
+              return dict(gram=float(eig.max()),row=[float(np.max(abs(k))) for k in (A,C,E2)],where=[float(x[idx[0]]),float(q[idx[1]])],
+                  fixedpoint_range=drange,positive_metric=pmin,period=gap,positive_jacobian=float(np.min(orient/density)),
+                  curvature_max=float(np.max(curv)),curvature_x_le_8=float(np.max(curv[x<=8])),
+                  support_min=float(np.min(reach_support)),waist_span=(np.ptp(waist,axis=0)).tolist(),
+                  waist_radial_range=[float(radius.min()),float(radius.max())])
+          def fit(chart,z,co,active,limit):
+              prev=None;history=[]
+              for it in range(limit):
+                  f,J,w,p=chart.solve(co,z,True)
+                  norm=np.linalg.norm(f);history.append(float(norm))
+                  if norm<1e-10:break
+                  JJ=J[:,active];size=np.maximum(np.linalg.norm(JJ,axis=0),1e-6)
+                  ds=np.linalg.lstsq(JJ/size,-f,rcond=1e-7)[0]/size
+                  accepted=False
+                  for j in range(12):
+                      trial=co.copy();trial[active]+=ds*.5**j
+                      try:f1,_,_=chart.solve(trial,z)
+                      except (ValueError,np.linalg.LinAlgError):continue
+                      if np.linalg.norm(f1)<norm*(1-1e-7):
+                          co=trial;accepted=True;break
+                  if not accepted:break
+              f,w,p=chart.solve(co,z)
+              return co,w,dict(evaluations=len(history),first=history[0],last=float(np.linalg.norm(f)),positive_metric=p)
+          def main():
+              ns,m,ng,mg,order,budget={'direct':(8,5,13,8,5,14),'resolved':(13,7,19,11,7,22)}[os.environ['UNIFORM_WORD']]
+              y,dy=radialgrid(order);q=(np.arange(3*mg+4)+.5)*np.pi/(2*(3*mg+4))
+              ch=Chart(y,q,ns,m,ng,mg,dy)
+              prev=np.zeros(ns*(m+1));doc=[];saved={}
+              for alpha in [e,.32,.28,.20,.12,.04,0.]:
+                  z=alpha/e
+                  active=[i for i in range(len(prev)) if i!=0 and (alpha!=0 or (i//ns)%2==0)]
+                  co=prev.copy();co[~np.isin(np.arange(len(co)),active)]=0
+                  if alpha==e:
+                      co[:]=0;f,w,p=ch.solve(co,z);info=dict(evaluations=0,last=float(np.linalg.norm(f)),positive_metric=p)
+                  else:
+                      # Start at the actual parity-restricted phase with the better fixed-point residual.
+                      zero=np.zeros_like(co)
+                      try:warm=np.linalg.norm(ch.solve(co,z)[0])
+                      except (ValueError,np.linalg.LinAlgError):warm=np.inf
+                      if np.linalg.norm(ch.solve(zero,z)[0])<warm:co=zero
+                      co,w,info=fit(ch,z,co,active,budget)
+                  prev=co;record=dict(alpha=alpha,order=[ns,m,ng,mg],fit=info,world=[])
+                  for ny,nq in [(40,72),(74,112)]:
+                      try:rr=audit(co,z,w,ns,m,ng,mg,ny,nq)
+                      except (ValueError,np.linalg.LinAlgError) as ex:rr={'guard':str(ex)}
+                      record['world'].append(rr)
+                  saved['field_'+str(alpha)]=co;saved['green_'+str(alpha)]=w
+                  print('FULL_UNIFORMIZATION_FIXED_POINT',json.dumps(record,allow_nan=False),flush=True)
+                  doc.append(record);Path('uniform_sphere.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
+                  np.savez_compressed('uniform_sphere.npz',**saved)
+          if __name__=='__main__':main()
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object unif.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u unif.py
+          sha256sum uniform_sphere.json uniform_sphere.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uniformized-whole-sphere-${{ matrix.input }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/exact-discrete/uniform_sphere.json
+            ${{ runner.temp }}/exact-discrete/uniform_sphere.npz
+          retention-days: 90
