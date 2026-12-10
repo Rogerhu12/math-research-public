@@ -1,0 +1,33 @@
+{
+  "schema": "q151-H080-sync657-original-uniform-spline-cache-v1",
+  "entry": [
+    "scripts/contact_H080_sync657_continue_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
+    "6f6c095a06453a5c1bc705f8a9e77de1198fbb3a44c77d35c3e5584164885be3"
+  ],
+  "delegate_worker": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "delegate_request": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33"
+  ],
+  "delegate_reader": [
+    "scripts/read_H080_sync657_saved_positive32_with_verified_reduction_replay_4f20805d.py",
+    "6e085064aa710315c3ef344bb52f3e6dcf2c47cede8e2117a7b1c59715482423"
+  ],
+  "paired_helper": [
+    "scripts/pair_H080_sync657_in_the_saved_allowed_basis_without_a_natural_reference_4f20805d.py",
+    "b03722ce5302d45b55d29e84ca44ad70f8da9d1be7a8c30d92c1ba003aa4c3d2"
+  ],
+  "coefficient_helper": [
+    "scripts/reuse_original_H040_shoulder_spline_coefficients_in_the_existing_scalar_traversal_4f20805d.py",
+    "07d0593563780e9ccbc213a4eb0d1e5e71724adf78c124a2c12c891fa20a7e64"
+  ],
+  "case": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+  "continued": [
+    "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/restore_H080_sync657_saved_basis_positive32_epoch.json",
+    "4e4ad34b0ad91b06a64599d52f412249d7c1a89e2679e84b1177cb7e5556f331"
+  ],
+  "scope": "one original uniform_pair call; original scalar evaluate and numerical owner unchanged"
+}

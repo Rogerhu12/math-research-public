@@ -1,0 +1,52 @@
+{
+  "schema": "q151-complete-historical-reader-capacity-retirement-plan-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_commit": "bbfb86ff9830c4e36df3a63da1c2643dde4e7161",
+  "purpose": "历史完整读回原文归档。不可变提交保留原始小 JSON；只更换已登记的旧读回正文，不解析数值，不改动计算、验收或报告。",
+  "original_files": 56,
+  "original_bytes": 1729528,
+  "pointer_bytes": 39317,
+  "registry": {
+    "path": "results/source_receipts/historical_readback_outputs_capacity_bbfb86ff_4f20805d.json",
+    "bytes": 35712,
+    "sha256": "3f38ee89d39a076652f23ed0a94ff3c25156252993f20ddb6d7b4ec601f60fb9",
+    "git_blob": "a7cd8cb366400f911cca61909fcc91e09c9541a6"
+  },
+  "helper": {
+    "path": "scripts/restore_historical_readback_outputs_capacity_bbfb86ff_4f20805d.py",
+    "bytes": 16862,
+    "sha256": "ab8688394d93ab5e881f10cd82eaef56e811995a0f9b35a3f8fe3d720d43eed3",
+    "git_blob": "3e773844aed9d15de03b1fcd675a49a03bc015cd"
+  },
+  "retirement_net_bytes_excluding_this_note_and_caller": 1637637,
+  "retirement_net_bytes_including_this_note_excluding_caller": 1634189,
+  "proposed_caller_growth_if_exact_hook_used": 195,
+  "retirement_net_bytes_including_note_and_proposed_caller": 1633994,
+  "integration": {
+    "caller": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+    "location": "Immediately after the 39cd8ae5 reader restoration, before main(), for the same consumer branch.",
+    "hook": "            from restore_historical_readback_outputs_capacity_bbfb86ff_4f20805d import restore as restore_older_readbacks\n            print(json.dumps(restore_older_readbacks(), sort_keys=True))\n"
+  },
+  "verification": {
+    "git_tree_100644": 56,
+    "complete_original_utf8_size_sha256_git_blob_checked": 56,
+    "original_bytes_in_this_selection_not_previously_retired_by_598_or_39cd8ae5": 1729528,
+    "distinct_reader_directories": 26,
+    "distinct_runs": 21,
+    "latest_selected_run": "48295360203",
+    "reader_inputs_preserved": "原 REPORT、618 预载请求与入口、588 注册/预载、619 历史表及两主恢复入口由主会话核查，未见这 21 个 run 的字面引用。旧 598 登记的同 run 47630955029 文件为不同扩展作业、不同路径。",
+    "excluded": "No figures, source frames, material-input banks, aliases, scripts, manifests, large arrays, TARs, source/capture directories, topic files, other sessions or newer runs are retired.",
+    "runtime_test_in_this_preparation": false,
+    "scientific_values_parsed": false,
+    "new_integrations": 0,
+    "new_equilibria": 0
+  },
+  "predecessor": {
+    "path": "scripts/restore_historical_readback_outputs_capacity_39cd8ae5_4f20805d.py",
+    "bytes": 14433,
+    "sha256": "709ef9ad5554acef485dd1da9d76c00d449d00a91c153737fae4ee57b2df4e9c",
+    "git_blob": "84be1cf35abf3fa1a4f4f81e30e2d96365b8de4c",
+    "changes": "Only the scope docstring, closed directory allowlist, source, registry, helper path and expected identities/counts. Reversing those edits gives the predecessor exactly. The restoration algorithm from PATH_PATTERN onward is byte-identical."
+  },
+  "restoration": "All targets must be an exact original or exact pointer before staging. A fixed-source Git tree check, full body signatures and UTF-8 checks precede staging. A second full preflight precedes per-file atomic replacements. Unknown or linked destinations fail; mixed valid states are restartable."
+}

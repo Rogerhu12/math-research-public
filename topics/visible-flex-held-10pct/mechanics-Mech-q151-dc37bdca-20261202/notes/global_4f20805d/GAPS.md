@@ -2,6 +2,8 @@
 
 ## 当前已核增量
 
+[625实收](../batch625_H080_sync657_52_steps_4f20805d.json)：657由48→52步，r₃₂=.0240216606963，i52原α1的2218块齐且正权矩形22/95。此场未驻，尚无新16阶终源；旧源和外内通过项不重开。
+
 [624实际记录](../notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：返310°原13步同点重放与已知3563列已核，原36仍不支持；615 H6分段至151/4436，未加接受点；623仅是历史梯度检验。七项和两邻点仍开放。
 
 截至620：H4两实场见[619](../batch619_H040_measured_fields_and_continuations_4f20805d.json)；free50见[616](../batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)与[618](../batch618_free50_registered_inputs_and_657_readback_diagnostic_4f20805d.json)；H6见[615](../batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。更新下面的最后已核数据。较早的运行状态只作历史。

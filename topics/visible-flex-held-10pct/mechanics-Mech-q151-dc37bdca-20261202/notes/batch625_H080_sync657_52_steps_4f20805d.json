@@ -1,0 +1,317 @@
+{
+  "schema": "q151-625-H080-sync657-current-field-and-resume",
+  "source_622": [
+    48501675991,
+    148997301220,
+    "c688586eb0f808db3684b1cf4fcf654ca686f589"
+  ],
+  "original_physical_archive": {
+    "archive_bytes": 113818650,
+    "archive_id": 16374860089,
+    "archive_name": "q151-extension-48449894208-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_sha256": "a63a97e1fb8f6704fc56f3b5d7e8eeab59b6d8b323aea6f80c88dd0d4c819390",
+    "job_id": 148823173966,
+    "run_id": 48449894208,
+    "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455"
+  },
+  "actual_evidence": [
+    {
+      "path": "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/actual_H080_sync657_saved_basis_positive32_epoch.json",
+      "bytes": 31211,
+      "sha256": "ef1198bc1d8ea6bad93731f50b61cc1e0650d9325cc4f2236b37605e4df74bf9",
+      "git_blob": "81f7b4f680fdac1940bb81ff272e1a249563264d",
+      "ref": "49cd6d12a93580d7609dfaabc0b28cf28d956c10"
+    },
+    {
+      "path": "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/restore_H080_sync657_saved_basis_positive32_epoch.json",
+      "bytes": 13531,
+      "sha256": "4e4ad34b0ad91b06a64599d52f412249d7c1a89e2679e84b1177cb7e5556f331",
+      "git_blob": "bf2b65f3e347d878999efb409940ec45d3de8aed",
+      "ref": "49cd6d12a93580d7609dfaabc0b28cf28d956c10"
+    },
+    {
+      "path": "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_material_progress_001.json",
+      "bytes": 66656,
+      "sha256": "dc13702ddb5d3cf542e7859d1303eef36afd8399d3b379097d2706c18801349f",
+      "git_blob": "9f7f15476038b55ef1c09ba67e308eb42575b843",
+      "ref": "49cd6d12a93580d7609dfaabc0b28cf28d956c10"
+    },
+    {
+      "path": "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_accepted_001.json",
+      "bytes": 4601,
+      "sha256": "512c6b3869e800d7ab2c39e88b3764765d99e53bd3dad47da31a53901b6d0e8c",
+      "git_blob": "f1bda2ccee0481ef997f9f526d9afff3f87159a8",
+      "ref": "49cd6d12a93580d7609dfaabc0b28cf28d956c10"
+    },
+    {
+      "path": "results/runs/48501675991/extension-1-read-H080-sync657-after-598-with-verified-reduction-replay/output/H080_657_saved_basis32_readback_arithmetic_001.json",
+      "bytes": 10283,
+      "sha256": "86d875c8aeff874acb06418f09913c2b0a84aa22a0a62b5cad188fc4f344e9a4",
+      "git_blob": "2e529f8bcd9c702aba05cfcdc92af1c13c2d69fc",
+      "ref": "49cd6d12a93580d7609dfaabc0b28cf28d956c10"
+    }
+  ],
+  "original_members": 740,
+  "unchanged": true,
+  "retained_inventory": "bb10535bd4de1ba4c37885a7521e2d8f9c2dc3c46a0b929a9142addad341e27d",
+  "inventory": [
+    936,
+    "6b850a5574eccbf0f6fcec2c722cd8b9948ceb8b7293b99a722b1fff02dc8743"
+  ],
+  "new_accepted": [
+    {
+      "alpha": 1,
+      "i": 48,
+      "new_total_curvature": 5.365476487966782e-18,
+      "next_radius": 1e-8,
+      "old_total_pairs_used": 0,
+      "parent": [
+        "5852964fccdb4a206627a842bc3dc6b43447a96b5dc1a052001160076ba09f9c",
+        "53eb2fbdc4fabc65be53dbee3538e079584563b59c53444f2530d1bdc7234b03"
+      ],
+      "schema": "q151-H080-sync657-saved-basis-positive32-v1/accepted-update",
+      "shell_update_role": "Original 1e-9 positive-curvature SHELL update in the same650 coordinates",
+      "source_record": [
+        "paired_trials/48/trial_0x1.0000000000000p+0.json",
+        28419,
+        "0d5b26b16dfc51cf47eec9bae828a4e57e7e5708201bc56c0c0f97ce314d2f10"
+      ],
+      "total_history_role": "New32 TOTAL endpoints recorded separately; not mixed into the shell seed",
+      "total_pair": [
+        "new_total_pairs/81389696b5a98e3a93c9bb107504333cebdf8f0be8ebb9580cd6c89c18e6beb5.npz",
+        32486,
+        "81389696b5a98e3a93c9bb107504333cebdf8f0be8ebb9580cd6c89c18e6beb5"
+      ],
+      "trial": [
+        "97e14ccda529a50cbd47fc65faf1cd2a0a76f30052539d25a3b02175c696838d",
+        "ab1d4e27647eec807b73bf8d9f85f18648c4d43b4688c25959c09318dc2067b7"
+      ]
+    },
+    {
+      "alpha": 1,
+      "i": 49,
+      "new_total_curvature": 4.168674344192409e-18,
+      "next_radius": 1e-8,
+      "old_total_pairs_used": 0,
+      "parent": [
+        "97e14ccda529a50cbd47fc65faf1cd2a0a76f30052539d25a3b02175c696838d",
+        "ab1d4e27647eec807b73bf8d9f85f18648c4d43b4688c25959c09318dc2067b7"
+      ],
+      "schema": "q151-H080-sync657-saved-basis-positive32-v1/accepted-update",
+      "shell_update_role": "Original 1e-9 positive-curvature SHELL update in the same650 coordinates",
+      "source_record": [
+        "paired_trials/49/trial_0x1.0000000000000p+0.json",
+        28420,
+        "c3d02c91b5a1f908cf0d7f767c5bf43d07a2e12212607775d841c2bbb6c95370"
+      ],
+      "total_history_role": "New32 TOTAL endpoints recorded separately; not mixed into the shell seed",
+      "total_pair": [
+        "new_total_pairs/d88c9e17d085ed962ec7fd48b2a90c1c27da9d5963ec6252ca0acf879dbc7d5c.npz",
+        32541,
+        "d88c9e17d085ed962ec7fd48b2a90c1c27da9d5963ec6252ca0acf879dbc7d5c"
+      ],
+      "trial": [
+        "6a63aa2de05a9f896af7e631c45cb87ae394cf815993fe05bb5294471cd9c8fa",
+        "5b2b18f8101137d8331be05fb45e5d3e1c944e23da87f7bb0aa32f77431e5b29"
+      ]
+    },
+    {
+      "alpha": 1,
+      "i": 50,
+      "new_total_curvature": 4.168637851948206e-18,
+      "next_radius": 1e-8,
+      "old_total_pairs_used": 0,
+      "parent": [
+        "6a63aa2de05a9f896af7e631c45cb87ae394cf815993fe05bb5294471cd9c8fa",
+        "5b2b18f8101137d8331be05fb45e5d3e1c944e23da87f7bb0aa32f77431e5b29"
+      ],
+      "schema": "q151-H080-sync657-saved-basis-positive32-v1/accepted-update",
+      "shell_update_role": "Original 1e-9 positive-curvature SHELL update in the same650 coordinates",
+      "source_record": [
+        "paired_trials/50/trial_0x1.0000000000000p+0.json",
+        28415,
+        "7e2e9a26a58e60e215d19a98a0d2458df65b77e9187900ab8ee42a0f21e3ba1b"
+      ],
+      "total_history_role": "New32 TOTAL endpoints recorded separately; not mixed into the shell seed",
+      "total_pair": [
+        "new_total_pairs/f45b32ccb42bf2ec30abd917ac1b5edf738f1f2b72bb9e9d6ef52612d61072fb.npz",
+        32554,
+        "f45b32ccb42bf2ec30abd917ac1b5edf738f1f2b72bb9e9d6ef52612d61072fb"
+      ],
+      "trial": [
+        "afb37ecce1aaba23d2161fa6be861f9d9b340d61011184931caee8243d0de3da",
+        "518aa3da8ee97d2e4f0fb99474c3f8ab4c923e46f2e7376b8de66eb8d3e97bfe"
+      ]
+    },
+    {
+      "alpha": 1,
+      "i": 51,
+      "new_total_curvature": 4.1683918126930124e-18,
+      "next_radius": 1e-8,
+      "old_total_pairs_used": 0,
+      "parent": [
+        "afb37ecce1aaba23d2161fa6be861f9d9b340d61011184931caee8243d0de3da",
+        "518aa3da8ee97d2e4f0fb99474c3f8ab4c923e46f2e7376b8de66eb8d3e97bfe"
+      ],
+      "schema": "q151-H080-sync657-saved-basis-positive32-v1/accepted-update",
+      "shell_update_role": "Original 1e-9 positive-curvature SHELL update in the same650 coordinates",
+      "source_record": [
+        "paired_trials/51/trial_0x1.0000000000000p+0.json",
+        28408,
+        "2fac55920713350509c3f44373243fd1f0889b97f25438cba87699b239ce77b1"
+      ],
+      "total_history_role": "New32 TOTAL endpoints recorded separately; not mixed into the shell seed",
+      "total_pair": [
+        "new_total_pairs/6ec1a62f05541f0386c378285ca8b8db517525773c0f5b9d00620fdd19261806.npz",
+        32566,
+        "6ec1a62f05541f0386c378285ca8b8db517525773c0f5b9d00620fdd19261806"
+      ],
+      "trial": [
+        "07273e87e4c7eb2163c45dc80cc2b3e5299ac3370a35d9aa5dca244033080264",
+        "2ba2d344deafa7acb25053a5fb596e3c5999d76ba922226241862e94c12c6b58"
+      ]
+    }
+  ],
+  "accepted_count": 52,
+  "current": {
+    "C_over_C0": 0.11075793238423015,
+    "amplitude_ratio": 0.11075793252004523,
+    "bending_J": 0.08972798285553175,
+    "constraint_residual": 7.93809462606987e-15,
+    "contact_J": 0.0003144338338577515,
+    "d_sha256": "2ba2d344deafa7acb25053a5fb596e3c5999d76ba922226241862e94c12c6b58",
+    "drive_torque_Nm": 0.000011630358558945342,
+    "finger_J": 0.09961913904002742,
+    "finger_N": [
+      9.983076173770991,
+      9.983290740997827
+    ],
+    "finger_area_mm2": [
+      3.318105874748176,
+      3.318105874748176
+    ],
+    "finger_travel_mm": [
+      9.98088593204982,
+      9.980991638683244
+    ],
+    "lower_drive_torque_Nm": 0.000012626853507073923,
+    "lower_yaw_correlation": 1.0000786829257178,
+    "membrane_J": 0.0010434834144386475,
+    "operator_identity": "74106fe232f31b60ccc1d469c69935cb69a687fedc26d14005e4d86bc0912884",
+    "projected_C_mm": 0.9943050852629938,
+    "projected_S_mm": -0.00004924036498404026,
+    "projected_inf": 0.02402166069631575,
+    "projected_l2": 0.03396046771624006,
+    "proper_pose": true,
+    "shell_J": 0.0907714662699704,
+    "source_rule": "g5t512_rect32",
+    "total_potential_J": 0.19070503914385556,
+    "upper_drive_torque_Nm": -9.964949481285809e-7,
+    "upper_pose_min_correlation": 0.9997867424286552,
+    "x_sha256": "07273e87e4c7eb2163c45dc80cc2b3e5299ac3370a35d9aa5dca244033080264"
+  },
+  "source_final": null,
+  "natural_reference": null,
+  "radius": 1e-8,
+  "paired_progress": [
+    {
+      "kind": "positive16_32",
+      "done": 22,
+      "total": 95,
+      "source": [
+        "saved_basis_positive32_epoch/paired_material_source/c46f9330d2d3543445324f9ea4ec5f032b55ea005b2e51d7c97a1def3e444833/orders_16_32/g5t512/material_rectangles.npz",
+        58378,
+        "635fe922069b3ba6ba9fdd436a90e7521ca442ed76fbc0f6486ee09de6c071d2"
+      ],
+      "trial": [
+        52,
+        1,
+        [
+          "saved_basis_positive32_epoch/surface_search/52/trial_0x1.0000000000000p+0.npz",
+          6285,
+          "ad5580d427649fcec1045e19dfe284059304b49a0144fe4419331de49b35d0ed"
+        ]
+      ]
+    },
+    {
+      "kind": "uniform",
+      "done": 2218,
+      "total": 2218,
+      "source": [
+        "saved_basis_positive32_epoch/paired_material_source/c46f9330d2d3543445324f9ea4ec5f032b55ea005b2e51d7c97a1def3e444833/uniform_paired_tiles.npz",
+        31396,
+        "090fb14d6c64ba40c6a66f9fa052875e0dbc24690e1ed244e9722a1575f3f24f"
+      ],
+      "trial": [
+        52,
+        1,
+        [
+          "saved_basis_positive32_epoch/surface_search/52/trial_0x1.0000000000000p+0.npz",
+          6285,
+          "ad5580d427649fcec1045e19dfe284059304b49a0144fe4419331de49b35d0ed"
+        ]
+      ]
+    }
+  ],
+  "observed_reductions": {
+    "count": 32,
+    "verified": true,
+    "all_exact_this_read": true,
+    "old_failure_identified": false
+  },
+  "stationarity_limit": 0.00002,
+  "stationary": false,
+  "settled_654_to_657_middle_space": false,
+  "earlier_source_and_outer_inner_retained": true,
+  "scheduled": [
+    {
+      "path": "scripts/contact_H080_sync657_continue_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
+      "bytes": 13560,
+      "sha256": "6f6c095a06453a5c1bc705f8a9e77de1198fbb3a44c77d35c3e5584164885be3",
+      "git_blob": "bedd1cc1fb2b87bc897c8b6f2b8672b9ffaf3c6b",
+      "ref": "94d665abc52e647730140ef1f6400123076c5d1c"
+    },
+    {
+      "path": "scripts/read_H080_sync657_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
+      "bytes": 12808,
+      "sha256": "6f5b5f07e91c7a7eb28e122eead68f3d50555fb9c1f7bb332669f44e4dcd2fb6",
+      "git_blob": "dc7b62d4eea600f5a3abd59561b50ab4613abc0b",
+      "ref": "94d665abc52e647730140ef1f6400123076c5d1c"
+    },
+    {
+      "path": "parameters/contact_H080_sync657_continue_from_622_with_verified_original_spline_values_4f20805d.json",
+      "bytes": 1709,
+      "sha256": "1e636618f26ef400230b31b0d3af7604d9a029ff73de6ae4da1181473bd47dd7",
+      "git_blob": "627afb82309432595f60645a60146436ef53a8b6",
+      "ref": "94d665abc52e647730140ef1f6400123076c5d1c"
+    },
+    {
+      "path": "parameters/contact_H080_sync657_continue_from_622_with_verified_original_spline_values_4f20805d_job.json",
+      "bytes": 615,
+      "sha256": "7778e53e872445289d5246fc7b50f343b1921eb385a562a06968f19ed70eb6bb",
+      "git_blob": "718483a7e98ddbf525e99c72199cb9f091da75ab",
+      "ref": "94d665abc52e647730140ef1f6400123076c5d1c"
+    },
+    {
+      "path": "parameters/read_H080_sync657_after_622_with_verified_original_spline_values_4f20805d_template.json",
+      "bytes": 2118,
+      "sha256": "fd35c1e33438d9e726c091b8a93e9410d872599fcc0f5281944a16a567cbc11c",
+      "git_blob": "6b0e407cae2d2ae0915ce96b3c29ed52caaed172",
+      "ref": "94d665abc52e647730140ef1f6400123076c5d1c"
+    }
+  ],
+  "master": {
+    "path": "parameters/extension_jobs_4f20805d.json",
+    "bytes": 783,
+    "sha256": "d74cbe5e91885ffa970a6e5965d6796f02b19c63b2433933651bf31e58515160",
+    "git_blob": "a70f8c1be728b938e535cbe9b1ad41856a6aad88"
+  },
+  "rules": {
+    "path": "results/runs/48435283307/extension-14-rules-refresh/output/rules.json",
+    "bytes": 1548,
+    "sha256": "06cce6999127360ee543d2010190df5b8175da75120ddd2404138afd83954d0e",
+    "git_blob": "6bc528e7287e49bc1c5ae57df5719412fd613958",
+    "ref": "6f5731ee32818190d534cc98a7fb1cf3ecc8a71c"
+  },
+  "limits": "Keep 52 actual accepted updates, i52 alpha=1 uniform 2218/2218 and positive rectangles 22/95. No 16-order result inferred for the latest field. The inherited W48 case string is a numerical source identity, not the accepted count."
+}

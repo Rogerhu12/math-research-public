@@ -1,15 +1,15 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 624,
+  "batch": 625,
   "jobs": [
     {
-      "name": "H080-return310-physical-trial1172-and-measured-pressure-coordinates",
-      "script": "contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.py",
+      "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+      "script": "contact_H080_sync657_continue_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.json",
+        "{task}/parameters/contact_H080_sync657_continue_from_622_with_verified_original_spline_values_4f20805d.json",
         "--plan-sha256",
-        "e37c980b3ea589944dc31b4c2c42580aefd0f35f8288d328f7a270a669efdac9",
+        "1e636618f26ef400230b31b0d3af7604d9a029ff73de6ae4da1181473bd47dd7",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -22,20 +22,6 @@
         "270",
         "--kernel-cache-mib",
         "0"
-      ]
-    },
-    {
-      "name": "read-H060-F51-615-committed-paired-work-and-spline-observations",
-      "script": "read_H060_F51_committed_paired_work_after_a_sixty_minute_stage_4f20805d.py",
-      "args": [
-        "--plan",
-        "{task}/parameters/read_H060_F51_committed_paired_work_and_spline_observations_after_615_4f20805d.json",
-        "--plan-sha256",
-        "0d7f03985fb696a1a4cc68f788df61e3fa0f8155d82ea102869695949a6f99f5",
-        "--out",
-        "{out}",
-        "--grid-dir",
-        "{grid}"
       ]
     }
   ]

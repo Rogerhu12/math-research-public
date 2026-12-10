@@ -1,0 +1,22 @@
+{
+  "name": "H080-sync657-saved-W48-positive32-original-capture-continuation",
+  "script": "contact_H080_sync657_continue_original_uniform_work_with_spline_reuse_and_reduction_audit_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/contact_H080_sync657_continue_from_622_with_verified_original_spline_values_4f20805d.json",
+    "--plan-sha256",
+    "1e636618f26ef400230b31b0d3af7604d9a029ff73de6ae4da1181473bd47dd7",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--tile-rings",
+    "4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "0"
+  ]
+}
