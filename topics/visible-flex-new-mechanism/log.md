@@ -621,3 +621,10 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [双扇相减](results/R940-subtracting-the-two-circle-equations-before-integration-rules-out-the-revised-short-rolled-disk.md) 修订36段ℓ3.88、管.9748、径≤9.748的盘两法向均不能接.33管半径的精确径领。
 
 - A 在 .github/workflows/ 增加 literal-sweep-of-the-negative-curvature-tilted-lids.yml，用于实接有宽度的圆弧扫座，检查整角解析接缝与两盖共径。
+
+- A [变倾双盖](notes/2026-12-10-two-lids-of-a-single-negatively-curved-tilted-rim-pass-the-finite-whole-body-geometry.md) 真负口K=−.24，采径2.92652、焦.99285、球.30182同过；独格上/下谱.10556/.10499，需真座和整面同g。
+- A [真卷盘整补](notes/2026-12-10-the-revised-36-cell-flat-disk-joined-to-a-single-pole-with-a-literal-ruled-edge.md) 补域独谱.836，原盘球.2501、跨域.2244、补域.1918，转非径共同g。
+- A [负口圆弧扫座](results/R940-a-literal-positive-width-surface-of-revolution-on-the-new-signed-ring-has-its-full-swept-metric-and-an-image-witness.md) |β|≤.026两侧弱弧各余>.0449，二喷真插入及偏心体矩保证同刻宏和去标。余补域、硬管与冻结精化。
+- A [柱缝换网](results/R940-continuous-translation-patches-have-a-reflection-and-shear-joint-but-their-matched-cylinder-circuit-cannot-close.md) 互垂平移片在柱上可反射剪切真接，但穿非直截面的同族闭路迫每片弯参恒定。
+- A [四口整圈真延拓](results/R940-four-negative-curvature-departures-and-one-entire-common-collar-of-the-changing-fifteen-edge-roll.md) 改格2、7的十五边卷盘整圈有某正宽精确同g领，四处真变曲率负K及全盘两号.87球；闭外域仍欠。
+- A [单时模开动](results/R940-a-first-moving-time-harmonic-cannot-start-to-any-finite-order-in-the-thin-mirrored-waist-of-the-real-sphere.md) 实际|β|∈[.0228,.0231]、绝对主率≤1/.29时，首.013真经距的镜对称圈均排单时模有限阶启动，转高时频。
