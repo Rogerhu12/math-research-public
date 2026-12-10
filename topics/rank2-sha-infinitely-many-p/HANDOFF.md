@@ -29,3 +29,9 @@
 实际同步：2026-12-10 04:40:18 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **15a2129141f98d7f110fc5ae5e1a3663005500e0**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 04:40:22 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f2192f02a6726780e5a73c0465d1d858b3982f18**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1574补证：The fixed coefficient-144 quaternionic vector and its noncritical CM boundary integral
+
+完整finite-state球恒等式与正定adjoint给单步A_p w=0；全部split作用钉住24个π144 Dirichlet twists，norm1壳逐项等于24倍同一有理π144旧向量。真树边分布slope1/2及CM中点日志精确积分原F′，研究p之外向量与全部Hecke系统均固定。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
+
+实际同步：2026-12-10 04:40:29 UTC，Actions run 48473669915 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **2c23195894c406a95629e2532ad7954aaa360584**；相对前次已读提交，根 README 与本课题 README diff 均为空。

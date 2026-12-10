@@ -103,3 +103,5 @@
 2026-12-10 04:25:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜使用 .github/workflows/rank2-sha-register-notes.yml，以实际部分克隆与正常推送接续终端中断期间的已证结论登记。
 
 2026-12-10 04:40:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：One fixed conic function and the complete marked Hecke recurrence。固定(X×G)/H上的同一有理torus函数保十二单位、原旧状态与全部primitive shell；Hecke球递推给单一two-step生成函数。det=p²h的实际收缩把原日志极限读到固定代数点z=1，仍需跨p非零。完整源稿已逐字收录正式证明。
+
+2026-12-10 04:40:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：The fixed coefficient-144 quaternionic vector and its noncritical CM boundary integral。完整finite-state球恒等式与正定adjoint给单步A_p w=0；全部split作用钉住24个π144 Dirichlet twists，norm1壳逐项等于24倍同一有理π144旧向量。真树边分布slope1/2及CM中点日志精确积分原F′，研究p之外向量与全部Hecke系统均固定。完整源稿已逐字收录正式证明。
