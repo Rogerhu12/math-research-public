@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。649已主线 `0709e00b29fc428d7f872caef8985855562772d5`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。650已主线 `3a8b6053b03f31328b2a734e543de767992d4cfd`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 
 ## 原验收与已接受范围
@@ -57,6 +57,8 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 646仅试几何速度与逐位差，未接生产。[原始数值和来源](notes/batch646_sampled_two_derivative_angular_groups_4f20805d.json)
 
 648同角腰/端力换算及负功[原始数值和来源](notes/hand120_4f20805d.md)。
+
+651角表对照[原始数值和来源](notes/batch651_original_angular_subexpression_order_and_controls_4f20805d.json)。
 
 ## 下一步
 

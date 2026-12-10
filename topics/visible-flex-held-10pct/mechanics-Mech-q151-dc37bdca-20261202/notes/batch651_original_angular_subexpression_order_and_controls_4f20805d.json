@@ -1,0 +1,51 @@
+{
+  "first_attempt": {
+    "file": [
+      "results/runs/48533269772/extension-1-measure-original-shoulder-jets-and-their-angular-tile-products/output/observed_shoulder_jet_bit_patterns_and_timings.json",
+      7952,
+      "2d7e6ac63885b85e4c1168396f20ac90bb446b98e3143b8a0ea3b8576386f366"
+    ],
+    "git_blob": "7bcf40d237549d0febc8a027e4c247c7d8c1764d",
+    "ref": "d1f9716d0fa74d5b5b9083ac622e10c1761ac879"
+  },
+  "archive": {
+    "run_id": 48533269772,
+    "job_id": 149105980659,
+    "source_commit": "9aee546b65e0850d2153dc43242fe96cf5e8f52b",
+    "archive_id": 16400963942,
+    "archive_name": "q151-extension-48533269772-1-measure-original-shoulder-jets-and-their-angular-tile-products",
+    "archive_bytes": 5616,
+    "archive_sha256": "613c5d8b35b56171a7d15267fb6c89b591cff8f3be2c62f59b819f68178308a7"
+  },
+  "input_entry": [
+    "scripts/measure_original_shoulder_two_jets_with_the_same_64_angle_products_4f20805d.py",
+    10379,
+    "8341c4176b40fb29db7b9e00e67fd243f9ef6349614810f877c2444798d92486"
+  ],
+  "error": "Unknown Fourier expression",
+  "read_count": 0,
+  "reason": "The longer replacement contained the new shorter substring. Replace the short substring first; inverse edits must restore the full original function exactly.",
+  "original": [
+    "scripts/q151_geometry.py",
+    15510,
+    "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+  ],
+  "proposed": [
+    [
+      "scripts/compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d.py",
+      10459,
+      "8518c3706b0ec87745bfcb1c7e226bfa862a2f43df0b24002bc7c59d2c5d0953"
+    ],
+    [
+      "parameters/compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d.json",
+      1385,
+      "9afa13355f49fba28d0ffaa75e8e2bb6e1b279f5e24458834f050e9084482aa9"
+    ],
+    [
+      "parameters/compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d_job.json",
+      463,
+      "088cb1e207aa20d9b92a96905abfa336c33cbc35bb2fe78ea83479c25862c854"
+    ]
+  ],
+  "numerical_results": null
+}

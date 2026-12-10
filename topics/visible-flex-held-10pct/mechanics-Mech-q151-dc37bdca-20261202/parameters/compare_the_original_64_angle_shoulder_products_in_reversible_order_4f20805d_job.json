@@ -1,0 +1,14 @@
+{
+  "name": "measure-two-jet-angular-products-with-reversible-expression-order",
+  "script": "compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d.json",
+    "--plan-sha256",
+    "9afa13355f49fba28d0ffaa75e8e2bb6e1b279f5e24458834f050e9084482aa9",
+    "--cache",
+    "{cache}",
+    "--out",
+    "{out}"
+  ]
+}

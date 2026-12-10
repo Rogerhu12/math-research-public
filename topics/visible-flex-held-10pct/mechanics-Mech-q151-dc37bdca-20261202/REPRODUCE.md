@@ -437,3 +437,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 650 — H020软指自由295°两原试点续余678块
 
 [原始数值和来源](notes/batch650_resume_the_same_H020_two_material_points_at_1540_4f20805d.json)。参数绑定原两点、原逐块累加和四个应变窗，复查13/01选择、14/00两拒及14/01补偿和。只测两试点膜功、弯功、接触、弹簧和总功不等式；记录重建相位列，未判原投影、驻定或新接受步。
+
+## Batch 651 — 原肩区角向乘积对照的顺序修正
+
+[原始数值和来源](notes/batch651_original_angular_subexpression_order_and_controls_4f20805d.json)。仅交换源表达式匹配次序，先验逆序还原与原几何函数同文；1024/2048/4096三组各10个样点，仍按原组64角。未将候选改动放入材料计算。

@@ -548,3 +548,7 @@ R62真实公开/私有pull07:16:40.981204/07:16:45.124257 UTC，全成功，三R
 ## Batch 650 — H020软指自由295°两原试点续余678块
 
 [原始数值和来源](notes/batch650_resume_the_same_H020_two_material_points_at_1540_4f20805d.json)。631签607的14/01，两点位置、补偿功和材料梯度载自原档；只接1540/2218余段。649另测自然空间，不将它放进原14步。
+
+## Batch 651 — 原肩区角向乘积对照的顺序修正
+
+[原始数值和来源](notes/batch651_original_angular_subexpression_order_and_controls_4f20805d.json)。646 run48533269772/job149105980659 在变换前置检查退出，完成0组；已离线复现长替换含短替换导致次项拒绝。

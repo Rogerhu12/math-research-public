@@ -1,27 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 650,
+  "batch": 651,
   "jobs": [
     {
-      "name": "H020-free295-i14-group01-two-saved-points-1540-to-2218",
-      "script": "continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.py",
+      "name": "measure-two-jet-angular-products-with-reversible-expression-order",
+      "script": "compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/continue_H020_free295_two_original_physical_material_points_at_1540_of_2218_tiles_4f20805d.json",
+        "{task}/parameters/compare_the_original_64_angle_shoulder_products_in_reversible_order_4f20805d.json",
         "--plan-sha256",
-        "f72e821a845af9b8fa19910a1cec2f6c52a409c265f245306a58788e6b592f2f",
+        "9afa13355f49fba28d0ffaa75e8e2bb6e1b279f5e24458834f050e9084482aa9",
         "--cache",
         "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
-        "{out}",
-        "--minutes",
-        "270",
-        "--tile-rings",
-        "4",
-        "--kernel-cache-mib",
-        "0"
+        "{out}"
       ]
     }
   ]
