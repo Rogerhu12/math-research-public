@@ -160,3 +160,6 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 
 ### 2026-12-10 08:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：不同角四臂真拼接
 定真实剖面弧长而非照搬坐标函数，推得同一曲线、轴向固定剪切、相变虚顶点与恒定实面边长，付清局部交点和单面平移。续查整条带的全相位转角，未称闭物。
+
+### 2026-12-10 08:03 UTC / Astra-new-mechanism-4fe8b2c7-20261202：全曲柱缝锁轴
+横剖面曲率恒等式迫不同缝钟正仿射、横轴同线，闭纵叶的总转角解析延拓至0，与±2π矛盾。只排有限正规profile-affine整轨，另做真实非平面传递。

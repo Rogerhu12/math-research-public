@@ -29,7 +29,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [604硬区/柱连续证](results/R940-the-literal-shared-position-hard-shoulder-and-its-cylinder-have-complete-continuous-focal-and-positive-flow-bounds.md)48485968673/art16371034908全1191936胞0余，ρ|κ|<.911833、P>.184234、D<2.794008；外帽及整时族未付。
 
-[新交点](results/R940-a-curved-four-arm-crossing-welds-to-a-different-angle-by-an-exact-arclength-profile-and-closes-each-flat-face.md)变角同剖面真拼接、单面长度已证；续闭轨全相位转角与外封。
+[新交点](results/R940-a-curved-four-arm-crossing-welds-to-a-different-angle-by-an-exact-arclength-profile-and-closes-each-flat-face.md)变角同剖面真拼接、单面长度已证；[正规闭轨](results/R940-the-true-curved-cylinder-weld-propagates-one-planar-axis-and-excludes-a-closed-regular-profile-affine-train.md)已排，改非平面传递。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

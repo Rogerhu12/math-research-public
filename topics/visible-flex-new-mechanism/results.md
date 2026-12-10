@@ -85,3 +85,5 @@
 - [受保护硬g的固定C²初球](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)：f349全496外胞加解析硬/柱证明D0<2.857591946、reach≥.286；终帽对固定g₀谱峰.32106303仍未闭。
 
 - [不同角四臂交点的真弧长拼接](results/R940-a-curved-four-arm-crossing-welds-to-a-different-angle-by-an-exact-arclength-profile-and-closes-each-flat-face.md)：同一横剖面与有向折参数给整开领真匹配；虚顶点长度随相位变，实面边长严格不动，单面平移闭合已证。整条闭轨和厚度另付。
+
+- [真实曲柱拼缝锁轴](results/R940-the-true-curved-cylinder-weld-propagates-one-planar-axis-and-excludes-a-closed-regular-profile-affine-train.md)：允许不同相位参数、改变折角、斜切及有限profile-affine臂，真横曲率迫正仿射相位和一根横轴；闭简单纵叶的全相位转角矛盾。只退该类闭轨。
