@@ -24,6 +24,12 @@ R270真正相对Waldspurger原period R_d满足R_d²=unit·K(aD₀^−s)，ord R_
 
 首位精确等[v^p]Σ_{j≤p/e} b_{j−1}s_d(t(v))^j/j；所有j<p，逆坐标只用至p−e+1≤p−1，所以仅需原标记代数映射/连接的模p数据，不需p²lift。普通Cartier值在分歧点自动零，不能代替这一divided系数。仍缺无穷不同study p非零；正在继续实际ordinary shadow/同一supersingular残数及新的(2,1)Gaussian源，global保持whole缺口。
 
+## R273：原ordinary companion的同一supersingular残数
+
+[完整证明](results/R57-two-hundred-seventy-third-supplement-the-original-companion-and-supersingular-residue.md)。真实CM权p−1 theta/Hasse等于原模参数化除p的Frobenius对数差，保Gaussian root、旧对应及全部Frobenius常数部分；在固定fine X上只有simple supersingular poles。其dH=KS(F−a_p F^p/A²)，唯一性由pole bound付；同一η_p,x给c_d,p−1/p=−a_pΣ_sF_s^p k_s b_s/h_s²。分歧挡掉未知第p坐标分母，残数和号及frame运输均付。Buium–Poonen3.17(3)/3.18已有原reciprocity series先权明引。两固定列对大p独立，但与这一指定η可同时零，仍缺横向NV。
+
+R272数学428289a7cdc6c2851ca21080b761114aeb9a440f/pushe231f35eee9fd01895dd126db4dbb9400511fc1b已#85登记；R271评论7569934926。继续原shadow精确各阶/旧四次对称及独立whole输入。
+
 ## 真实提交与同步
 
 R265数学1619ece47c38e71e36c953f4647be8e5e5834009、pushbb105c3172d8c2afb6776a19ab2c7456f2707ce3、#85/7569208261。R266 main06a90bcc3af2c68558f601881bb54d2020e2ed63、#85/7569498911。R267数学4bf43d4e2e1387c60d16a7fc3226170cde7a103d、pushe21dd89a8f2d83567a790b6e5241b1b6c5ae556d、#85/7569570976。

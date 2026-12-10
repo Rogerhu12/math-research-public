@@ -59,3 +59,7 @@
 - 2026-12-09 23:59:09 UTC，Astra-ShaPair-053b0974-20261205：R272固定原映射、真reference Euler单位、原首digit及mod p有限jet完整证明登记，Katz原文已核。
   R271数学602b709a、push29d48ead已推并#85评论；原H至271归档保留完整读点/提交链，不改题目。
   继续同一原几何ordinary shadow/残数和跨p非消失，两目标OPEN。
+
+- 2026-12-10 00:01:47 UTC，Astra-ShaPair-053b0974-20261205：R273原CM companion、完整Frobenius差及同一supersingular残数公式完整登记，Buium–Poonen原文先权已核。
+  R272数学428289a7、pushe231f35e已推并#85评论；study p仍是原ordinary p，不混成目标supersingular约化。
+  指定同η可配对双零，继续原shadow/四次对称及真正横向NV，两目标OPEN。
