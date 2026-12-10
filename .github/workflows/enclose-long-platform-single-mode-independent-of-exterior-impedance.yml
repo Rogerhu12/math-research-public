@@ -1,8 +1,8 @@
-name: Advance true angular curvature changes through an asymptotically thin entire negative shoulder
+name: Test the projected translation degree of actual candidate pole positions
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-curvature-oscillations-at-an-untouched-circular-seat-and-their-exact-material-characteristics.json
+      - topics/visible-flex-new-mechanism/computations/20261210-tangent-plane-translation-degrees-for-actual-oscillating-single-seat-candidates.json
 permissions:
   contents: read
   actions: read
@@ -14,7 +14,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_spend_a_thin_negative_shoulder_on_true_curvature_oscillations_outside_the_protected_swept_seat.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_true_tangent_plane_translation_windings_at_admissible_unknown_poles_of_the_new_oscillating_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_preserve_one_complete_swept_circle_and_all_four_marks_while_changing_the_opposite_beta_waist_with_two_sided_support_derivatives.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_negative_profile_of_a_closed_odd_support_waist_with_a_full_equal_curvature_ordering_test.py
             /topics/visible-flex-new-mechanism/scripts/r940_design_the_antisymmetric_shape_quotient_on_two_types_of_closed_swept_beta_waist.py
@@ -22,12 +22,12 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
             /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-curvature-oscillations-at-an-untouched-circular-seat-and-their-exact-material-characteristics.json
+            /topics/visible-flex-new-mechanism/computations/20261210-tangent-plane-translation-degrees-for-actual-oscillating-single-seat-candidates.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48578779010
-          artifact-ids: 16421335603
+          run-id: 48603005671
+          artifact-ids: 16433145892
           merge-multiple: true
           path: input
       - uses: actions/setup-python@v5
@@ -35,9 +35,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_spend_a_thin_negative_shoulder_on_true_curvature_oscillations_outside_the_protected_swept_seat.py topics/visible-flex-new-mechanism/computations/20261210-curvature-oscillations-at-an-untouched-circular-seat-and-their-exact-material-characteristics.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_test_true_tangent_plane_translation_windings_at_admissible_unknown_poles_of_the_new_oscillating_waist.py topics/visible-flex-new-mechanism/computations/20261210-tangent-plane-translation-degrees-for-actual-oscillating-single-seat-candidates.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-thin-mixed-cap-mouth-and-a-preserved-single-swept-seat
+          name: unknown-pole-tests-on-a-physical-oscillating-single-seat-mouth
           path: report/
