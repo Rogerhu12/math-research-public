@@ -3,26 +3,33 @@
   "supplements": [
     {
       "number": 1623,
-      "source": "notes/2026-12-10-the-sharp-degree-cost-for-reducing-the-common-denominator-of-the-marked-horizontal-window.md",
+      "source": "notes/2026-12-10-the-boundary-effect-of-every-foreign-first-orbit-class-polynomial.md",
       "result": "results/R1623-class-polynomials-removing-first-horizontal-poles.md",
-      "title": "Sharp cost of the degree of a common horizontal multiplier",
-      "summary": "在给定次数d和指数高度下，原核共同分母最小对数的主项为cN log(N/d)，上下界同时成立。"
+      "title": "Sharp boundary costs for the actual foreign class polynomials",
+      "summary": "外素首层类多项式在边界只留单项，结合高度预算得到显式CM乘子可达的精确主项。"
     },
     {
       "number": 1624,
-      "source": "notes/2026-12-10-an-explicit-nonzero-stride-minor-with-all-exterior-denominators-controlled-under-the-finite-prime-hypothesis.md",
+      "source": "notes/2026-12-10-a-marked-affine-stride-with-no-exterior-denominators-and-all-prescribed-native-places.md",
       "result": "results/R1624-integral-toda-sections-and-inert-frobenius-return.md",
-      "title": "A nonzero stride minor with all exterior denominators controlled",
-      "summary": "有限良素数假设下同一指定主子式非零且外分母可控，尚欠无穷位高度与局部秩亏的严格比较。"
+      "title": "All prescribed native places with an integral affine stride",
+      "summary": "有限良素假设下保住指定本素集合的同一仿射进度可逐项整化，仍有已知非零主子式。"
+    },
+    {
+      "number": 1625,
+      "source": "notes/2026-12-10-many-rank-one-cartan-quotients-with-distinct-large-study-primes-and-no-short-rational-local-relation.md",
+      "result": "results/R1625-the-integral-hecke-order-and-residual-defect-of-the-auxiliary-cm-quotient.md",
+      "title": "Many distinct large study primes with exact residual comparison",
+      "summary": "按文中一般模数平均上界，大素因子及倍点高度给无界研究素数上的真实秩一新商；辅助群λ挠维数恰等于原p挠维数。"
     }
   ],
   "entries": [
     {
-      "number": 1625,
-      "source": "notes/2026-12-10-the-full-local-hecke-order-and-the-exact-selmer-defect-of-the-auxiliary-cm-quotient.md",
-      "result": "results/R1625-the-integral-hecke-order-and-residual-defect-of-the-auxiliary-cm-quotient.md",
-      "title": "The integral Hecke order and residual defect of the auxiliary CM quotient",
-      "summary": "真正Cartan同源在局部恰为一致化元。秩一新商的λ挠Sha维数等于原p挠维数加零或二，差值由原Selmer群在辅助素数的像决定。"
+      "number": 1626,
+      "source": "notes/2026-12-10-the-prime-degree-dihedral-trace-of-the-rational-heegner-residue-on-the-original-curve.md",
+      "result": "results/R1626-a-prime-degree-trace-on-the-original-curve-for-the-cartan-residue.md",
+      "title": "A prime-degree trace on the original curve for the Cartan residue",
+      "summary": "实际有理CM除子在具体p次二面体子域中有提升；在原曲线上取迹即得有理剩余类，并分离全体辅助域的共同局部指数。"
     }
   ]
 }
