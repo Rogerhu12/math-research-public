@@ -358,6 +358,56 @@ def angular_check(world,kept,field=None):
     return dict(full_sites=len(y),jet_fd_error=jet_error,regular_test_sites=len(best),angular_shell=shell,
                 symmetric_hessian=best[:10],four_phase_ball=circle,fixed_initial_metric=angles,solid_angle_extremum_samples=solid_angle,quadrature_is_directed=False),np.array(guide) if field else None
 
+def sphere_angle_integrals(world,nr=17,nu=59):
+    """Finite quadrature on both caps and the cylindrical waist, in fixed material coordinates."""
+    roots,w=np.polynomial.legendre.leggauss(nr);y,v=np.meshgrid((roots+1)/2.,(np.arange(nu)+.317)/nu,indexing='ij')
+    nodes,wc=np.polynomial.legendre.leggauss(9);v0=(np.arange(nu)+.317)/nu
+    def sample(t):
+        z,_=common(world,t,y.ravel(),v.ravel());rim,_=common(world,t,np.zeros(nu),v0)
+        C=np.zeros((len(nodes),nu,6,3))
+        for j,s in enumerate(nodes):
+            for out,old in ((0,0),(2,2),(5,5)):
+                C[j,:,out]=rim[:,old];C[j,:,out,2]*=s
+            C[j,:,1,2]=rim[:,0,2];C[j,:,4,2]=rim[:,2,2]
+        return np.vstack((z,C.reshape(-1,6,3)))
+    weight=np.r_[np.repeat(w/nu,nu),np.repeat(wc/nu,nu)]
+    Z=sample(0.);R,B,dB=rays(Z);rho=R[:,0];dr=R[:,1:3]
+    if np.min(np.linalg.eigvalsh(B)[:,0])<=0.:raise ArithmeticError('singular sampled initial spherical projection')
+    inv=np.linalg.inv(B);mass=weight*np.sqrt(np.linalg.det(B));degree0=float(sum(mass)/(4*np.pi))
+    gradient=np.einsum('ni,nij,nj->n',dr,inv,dr)
+    second=R[:,[3,4,4,5]].reshape(-1,2,2).copy()
+    vel=np.einsum('nij,nj->ni',inv,dr)
+    for i in (0,1):
+        for j in (0,1):
+            dc=.5*(dB[:,i,j,:]+dB[:,j,i,:]-dB[:,:,i,j])
+            second[:,i,j]-=np.sum(dc*vel,axis=1)
+    lap=np.einsum('nij,nij->n',inv,second)
+    wavg=lambda f:float(mass@f/(4*np.pi))
+    m=float(min(rho));M=float(max(rho));D=float(max(np.sqrt(rho*rho+gradient)))
+    A=wavg(rho*rho);E0=2*A+wavg(gradient);V=wavg(abs(lap))
+    rows=[];k=(1+1e-6)/(1-1e-6)
+    for t in TIMES[1:]:
+        W=sample(float(t));rt,bt,_=rays(W)
+        if np.min(np.linalg.eigvalsh(bt)[:,0])<=0.:rows.append(dict(time=float(t),singular=True));continue
+        J=np.sqrt(np.linalg.det(bt)/np.linalg.det(B));eta=wavg(abs(J-1.))
+        low=1./(k*max(1.,max(J)));high=k/min(1.,min(J))
+        delta=M*max(1.-np.sqrt(low),np.sqrt(high)-1.)
+        energy=((k-1)*E0+2*(1-low)*A+high*M*M*eta+2*delta*V)/(low*m*m)
+        energy=max(0.,energy);W2=(energy+2*eta*eta)/4;D2=min(3.,9*(eta+eta*eta+W2)**2)
+        avg=eta*eta+W2+D2/3;grad=1.5*(energy+2*eta*eta)+2*D2/3
+        L=np.sqrt(k)*D/(np.sqrt(low)*m);scales=np.geomspace(1e-6,.82,48)
+        nerr=min(2.,float(np.min((L+1)*scales+np.sqrt(2*avg)+np.sqrt(2*grad*np.log(np.sqrt(3)/np.tan(scales/2.))))))
+        test=wavg(np.einsum('nij,nji->n',inv,bt)-2*J)
+        signed=np.sum(W[:,0]*np.cross(W[:,1],W[:,2]),axis=1)*np.sum(Z[:,0]*np.cross(Z[:,1],Z[:,2]),axis=1)
+        rows.append(dict(time=float(t),preserved_ray_orientation_at_all_sampled_points=bool(np.all(signed>0)),sampled_angular_area=wavg(J),solid_angle_ratio=[float(min(J)),float(max(J))],
+                         mean_absolute_jacobian_deviation=eta,actual_angular_conformal_excess=test,
+                         conditional_one_ppm_angular_energy_bound=energy,conditional_marked_displacement_scale=delta+M*nerr,
+                         actual_radius_ratio=[float(min(rt[:,0]/rho)),float(max(rt[:,0]/rho))]))
+        world.cache.clear();world.parent.cache.clear()
+    return dict(cubature_only=True,cap_nodes=nr*nu,cylinder_nodes=len(nodes)*nu,initial_solid_angle_area=degree0,
+                angular_initial_radius=[m,M],initial_radial_slope_scale=D,initial_rho_squared_mean=A,
+                initial_angular_dirichlet_energy=E0,initial_absolute_radial_laplacian_mean=V,times=rows)
+
 def main(root,aux,out):
     initial,rim,_,tab,_=restore(root,aux)
     def read(path):return json.loads(next(aux.rglob(path)).read_text())
@@ -464,6 +514,9 @@ def main(root,aux,out):
     minimum_factor=1+sum(Q(float(a))*min(Fraction(),min(map(Q,row.tolist()))) for a,row in zip(field.amplitude,c[0].reshape(-1,field.m)))
     record['actual_initial_radius_lower']=str(inner*max(Fraction(),minimum_factor))
     record['final_ray_test'],_=test_rays(V,None);save()
+    try:record['entire_two_caps_and_cylinder_angular_integrals']=sphere_angle_integrals(V)
+    except (ArithmeticError,ValueError,np.linalg.LinAlgError) as exc:record['entire_two_caps_and_cylinder_angular_integrals']={'unresolved':str(exc)}
+    save()
     if 'initial_waist_speed_upper' in h:
         record['conditional_reach_point_cloud']=(f['conditional_reach_point_cloud'] if not np.any(c[0]) and 'conditional_reach_point_cloud' in f else reach_route_cloud(V,h['initial_waist_speed_upper']));save()
     from r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter import fixed_waist_phase_tests
