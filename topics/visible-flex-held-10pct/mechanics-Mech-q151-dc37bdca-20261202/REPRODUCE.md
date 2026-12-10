@@ -10,6 +10,12 @@ python -B scripts/section11_readout_4f20805d.py
 
 依次读出四厚双切横移、另加腕支撑的 16 组载荷、四个非零角的折点表及尺寸换算、六条 0° 压缩路径与六件方位往返、零幅相对 B 的节能。程序还调用各原脚本校验表值。结果相同表示这些测量可以复现。2% 判据按原比较项分别报告，见[第 11 节](REPORT.md#11-瓣幅路径与厚度依赖)及[分项表](notes/global_4f20805d/GAPS.md)。
 
+只给端角时，以下命令导出 16 案各 145 点的[双侧切触零压支](notes/yaw_cycle_material_distance_4f20805d.md)，含位姿、相对目标的材料点距离、分能、应变、力和力矩。另加腕支撑的[有载历程](notes/grip_two_levels_4f20805d.md)单列。
+
+```sh
+python -B scripts/yaw_cycle_material_distance_4f20805d.py --cycle > /tmp/q151-yaw.csv
+```
+
 若还要逐场核对 750 个减幅控制的两套积分，按[固定场附注](notes/fixed_C_same_field_checks_4f20805d.md)末尾的 `git show` 命令只取缺少的 55 件原文所在的压缩包，再运行
 
 ```sh

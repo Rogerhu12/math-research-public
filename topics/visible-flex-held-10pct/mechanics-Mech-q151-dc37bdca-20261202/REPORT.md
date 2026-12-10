@@ -511,13 +511,13 @@ K144 的差分诊断保留失败曲线和原阈值；扩大预设步长区间须
 
 居中球垫在规定族上不给轴矩，弯能却在变，[不能全程跟随](notes/phase_couple_4f20805d.md)。腕稳轴、零预压，严格接触起步最小势为 $O(\theta^4)$，有限罚刚度下为 $O(\theta^6)$。均为上界。
 
-**只转端角。** 若上极片可以相对指垫平移、倾斜，自然A刚转并横移即可从原位保持双侧无压相切，往返360°。16案全局极小均为A，姿态不唯一，幅比1、体内相位0，无压痕或跳变，膜弯能、力、矩及应变皆零。松腰可保留端角，松极也可无功脱开。0.6 mm不倾斜、不轴移，起步横移约0.812 mm/度。即使允许两指脱开，维持零能的[最小水平偏移](notes/minimum_horizontal_travel_4f20805d.md)在5°、30°、90°分别为4.06、23.27、38.41 mm，细角网在71.25°采到峰值38.89 mm。在赤道附近起压须满足[反力和侧滑条件](notes/pressure_needs_opposed_normals_4f20805d.md)。以下另有腕支撑。[三维几何与分级核对](notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md#两垫全程都切触的零能运动) · [四厚位姿](results/H150_yaw_only_two_tangencies_4f20805d.csv)
+**只转端角。** 若上极片可以相对指垫平移、倾斜，自然A刚转并横移即可从原位保持双侧无压相切，往返360°。16案全局极小均为A，姿态不唯一，幅比1、体内相位0，无压痕或跳变，膜弯能、力、矩及应变皆零。松腰可保留端角，松极也可无功脱开。0.6 mm不倾斜、不轴移，起步横移约0.812 mm/度。即使允许两指脱开，维持零能的[最小水平偏移](notes/minimum_horizontal_travel_4f20805d.md)在5°、30°、90°分别为4.06、23.27、38.41 mm，细角网在71.25°采到峰值38.89 mm。在赤道附近起压须满足[反力和侧滑条件](notes/pressure_needs_opposed_normals_4f20805d.md)。[去掉刚转和平移](notes/yaw_cycle_material_distance_4f20805d.md)后，90°赤道同材点与目标 $F_{-90^\circ}$ 的RMS距离14.32 mm。以下另有腕支撑。[三维几何与分级核对](notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md#两垫全程都切触的零能运动) · [四厚位姿](results/H150_yaw_only_two_tangencies_4f20805d.csv)
 
 ![H150、0.6 mm双切无压横移](results/runs/48598831074/extension-1-plot-H060-yaw-only-two-fixed-pad-equator-and-lateral-offset/output/q151_H060_yaw_only_two_contacts.png)
 
 腕支撑循环的上极片 $d\le0.1D$（自然弧长），固定平均位置、倾角、轴转角，片内可变形。腕承三向力、两向倾矩。下极轴转自由或同步。腰短轴两侧半径10 mm球垫零预压，法向单边接触、切向可滑动。固定指距时球心不动。软指每侧1 N/mm、间距刚度.5 N/mm（手部1–6 N实测约.2–7.7 N/mm，随载变硬）。 [指垫依据](notes/section11_sources_4f20805d.md#手持边界与数值对照原注)
 
-$\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势角导数。开力取径向反力，软指平衡时为 $k_fd_\pm$。另存压力积分与合力模。去返360°，负曲率处双向扰动。 [读场脚本](scripts/contact_readback_4f20805d.py)
+$\Pi=U_m+U_b+U_{\rm contact}+\tfrac12 k_f(d_+^2+d_-^2)$。总矩取平衡总势角导数。开力取径向反力，软指平衡时为 $k_fd_\pm$。另存压力积分与合力模。去返360°，负曲率处双向扰动。 [读场脚本原件](https://github.com/Rogerhu12/math-research-public/blob/de90998d5c5f67f8eaebc627ba095501d972a193/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_readback_4f20805d.py)
 
 端部两相向接触点各距轴 $r=.010$ m，每侧切向力 $|T_{\rm upper}|/(2r)$，与腰部开合分力分列。捏紧力另取决于摩擦和位置。0.6 mm软指去90°净距从104.19增到116.11 mm（[八案](notes/forces_4f20805d.md#手指要让开多少)）。0.6 mm固定/自由去120°，腰/端每指7.37/10.55 N，端施反向矩。两腰指中较大合力的界约7.558–9.825 N。[同角手力](notes/hand120_4f20805d.md)
 
@@ -621,7 +621,11 @@ H150/.6 mm、90°满幅总/膜/弯能.1568164103/.0047967366/.1520196737 J，中
 
 ![四角折点厚度和级差，60°固定原弦](results/runs/47704104686/extension-1-plot-four-measured-critical-thicknesses-after-the-K81-M13-fold/output/local_fold_thickness_at_four_nonzero_angles.png)
 
-60°放弦后为.00256258684232 mm（见图）。 [旧图来源](notes/fields_4f20805d.md#f17)
+[上图来源](notes/fields_4f20805d.md#f17)。60°放弦后为.00256258684232 mm。下图仍为 H150，左列取 M11 放弦中心，右列保留固定原弦的邻级差。
+
+![四角临界厚度与误差，60°放弦](results/runs/47730851445/extension-1-plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release/output/measured_fold_thickness_with_released_chord_at_60_degrees.png)
+
+[图源](notes/fields_4f20805d.md#f25)
 
 M9四角均测两侧（60°固定弦）。M11的45°、90°减薄1%见负谷与两正翼，增厚1%谷转正。30°双源厚、幅、三能三面M11→M13最大差1.76085%，同 $(h,C)$ 六量源差≤.0346713%，厚度区间.004233643–.004235026 mm。60°原弦比六刚体与C/S多限一维。放弦满足八行，折点及同厚井鞍均双源受理。同M11厚度变化.01204%，源差.000180%，G5局部分辨±4.68×10⁻⁷ mm。G5井幅8.49020158 mm、刚度+7.38419×10⁻⁷ N/mm、能量4.18654118×10⁻⁹ J。 [双源井端](results/source_receipts/a60_M11_actual_finite_release_minimum_and_source_comparisons_4f20805d.json) · [30°折点][q151-2] · [60°放弦][q151-1] · [分项比较][q151-6]
 
@@ -638,7 +642,12 @@ M9四角均测两侧（60°固定弦）。M11的45°、90°减薄1%见负谷与�
 
 60°原弦固定.1682177821，M9→M11鞍减井膜/弯/净差1.32883%/2.18405%/.270905%，弯项超2%，井鞍幅均过。井膜能/刚度/外峰差18.76%/19.54%/2.499%，鞍刚度差6.780%，折点膜能与中/外峰超差。同M11放弦的膜/弯/净垒变化.08469%/.10388%/.04882%，净垒源差.00104046%。固定M9→放弦M11的弯项差2.29020%，含空间与释放两效应。 [放弦][q151-7] · [分能](results/source_receipts/positive_material_stationarity_and_signed_a60_component_comparisons_4f20805d.json) · [逐项误差][q151-6]
 
+<details>
+<summary>早期 K21–49 的17个未收敛中心。现行临界厚度见上表。</summary>
+
 ![冻结17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
+
+</details>
 
 **定幅选控。** 双源均驻，三能三面均过2%（空间3009→3045），近零谐波列绝差。
 
@@ -667,10 +676,6 @@ M9四角均测两侧（60°固定弦）。M11的45°、90°减薄1%见负谷与�
 **D150/.6 mm。** 自然幅7.422534 mm，共同零端.04330798 J。F15采样，0°升能，30°半幅谷.03368850 J，其余三角采样随减幅降能。0/90°半幅原超差峰过3009→3045。四非零角满幅三能三峰跨源24/24过，30/60°中面相邻差.00663%/.00303%。 [三层对照][q151-4]
 
 ![D150、0.6 mm减幅三能](results/runs/47325759696/extension-1-D150-draw-five-measured-125-amplitude-control-energies/output/D150_h060_L2_125_own_zero_endpoints_4f20805d.png)
-
-![四角临界厚度与误差，60°放弦](results/runs/47730851445/extension-1-plot-four-measured-fold-centers-with-the-60-degree-finite-chord-release/output/measured_fold_thickness_with_released_chord_at_60_degrees.png)
-
-[图源](notes/fields_4f20805d.md#f25)
 
 ### 11.4 厚度缩放、方位循环与薄壳极限的判据
 

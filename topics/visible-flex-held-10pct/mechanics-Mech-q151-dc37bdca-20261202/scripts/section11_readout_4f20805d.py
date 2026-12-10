@@ -38,6 +38,7 @@ def main():
                  'Q3_six_free_cycles_paired_angles_and_collapse_window']:
         check(name, 'mjs', ['--check'])
     for name in ['H150_two_tangencies_error_transfer', 'pressure_needs_opposed_normals', 'minimum_horizontal_travel',
+                 'yaw_cycle_material_distance',
                  'isometric_scaling_direction', 'zero_ray_signs', 'free_phase_edge_slopes',
                  'reverse_AB_reference', 'H060_initial_amplitude_reactions']:
         check(name)
