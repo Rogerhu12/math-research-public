@@ -1,15 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "f40060c98d3a09b98a8b3736d9c46a3ee6988aa6",
+  "reviewed_commit": "9908be341e9441226ef3b61f9093e50919912a92",
   "supplements": [
     {
+      "number": 1566,
+      "source": "notes/2026-12-10-descent-of-all-first-layer-weil-graphs-to-the-fixed-old-theta-lattice-and-their-marked-depth-two-kernels.md",
+      "source_blob": "cd91f7a771146b4a134575c708d7838ddd1ca410",
+      "result": "results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md",
+      "title": "All first-layer Weil graphs descend to a fixed integral old theta group",
+      "summary": "全 p+1 原 Weil 图以真刚化下降到固定旧整 theta 格上的有限 isometry 群；逐图核斜率在 p² 层精确为 θ 的同一原 wild 标记，保留矩阵相位和旧 2、3、5。单图/中心非零仍不能代替全部图原和非零。"
+    },
+    {
       "number": 1567,
-      "source": "notes/2026-12-10-the-third-ordinary-weight-and-the-exact-sign-of-the-original-residue-test.md",
-      "source_blob": "bc9e12327c4e5e7956e4445e5826a0392f130fc5",
+      "source": "notes/2026-12-10-the-etale-cover-for-the-native-sigma-germ-and-one-marked-residue-for-the-ordinary-test.md",
+      "source_blob": "a7e7c02a1d344243426f785396f07480bb6731da",
       "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
-      "title": "The third native weight fixes the sign of the ordinary residue test",
-      "summary": "保真正指数2−3p与第三factorial，原g3=d_k(d_kx+2y)，完整第三权插值给g3²=9d_k⁴x²。结合第二权排除−3斜率，固定分裂ray上精确y=d_kx，并得第二块A2=d_kCk/p；不产生独立一导或第四权C/V²测试，无穷非零仍缺。"
+      "title": "The native sigma germ on the actual Verschiebung cover and its marked residue",
+      "summary": "在实际 étale Verschiebung 覆盖上以 ψ 的对数微分实现原 σ 所需有限 jet，把 y_p 写成旧 2-torsion 上一枚带完整 trace 的留数；全 Cartier 映像非零不等于原留数非零，primitive 修正保留其全部额外极点。"
+    },
+    {
+      "number": 1567,
+      "source": "notes/2026-12-10-the-complete-second-cartier-image-on-the-rational-quotient-of-the-native-ordinary-residue.md",
+      "source_blob": "8d566ec11112b6a01dea88f1ac4c36aeecc16a17",
+      "result": "results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md",
+      "title": "The complete second Cartier image of the native ordinary residue",
+      "summary": "p>110 时在有理商 P¹_Y 上精确 C_p²η_p=(y_p/6)dlog((Y−1)/Y)，因全部极阶小于 p²，原 y_p=0 等价整个第二 Cartier 像零。输入仍随 p 变化，不据此宣称固定连接 p-curvature 消失。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1568,
+      "source": "notes/2026-12-10-an-integral-quadratic-moment-on-every-even-sphere-of-the-original-definite-table.md",
+      "source_blob": "c073d212ab9c53967d392b1d58a699898ef4f417",
+      "result": "results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md",
+      "title": "Integral moments on all signed spheres of the original definite table",
+      "summary": "原 B3 定表每一偶半径球经真 j 中心、旧六单位及 signed 整除给 Θ_T∈Z_p[[S]]；a_{p,m}=(-1)^{m−1}p^{1−m}Σ_{k>0}k²h_{p,m}(k) 为整数并模 p^m 逼近 [S]Θ_T。与原 Rubin/Lubin–Tate F 的秩二导数比较后，整 usual p-primary 无限等价所有层原矩被 p^{2m−1} 整除；无限多个 p 的失败仍待证。"
+    }
+  ]
 }
