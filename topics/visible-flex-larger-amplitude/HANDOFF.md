@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: a6ad11e67f7ceb18d3642d8f0f51f2a6f7294508
+Latest README comparison: c5487471b58c926390214ba276b6ce321629b390
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -10,7 +10,7 @@ Latest README comparison: a6ad11e67f7ceb18d3642d8f0f51f2a6f7294508
 
 [R1626](results/R1626-a-full-fourier-neighborhood-of-isometric-polar-caps-at-the-inner-latitude.md) gives genuine isometric disks on the entire R1600 cap $x\ge3.5$ for an explicit neighborhood of smooth Fourier boundary heights. All nine original higher-mode traces and their convex interpolations belong to it. [Whole-disk feedback and independent spatial development](notes/2026-12-10-r1626-whole-polar-cap-dirichlet-response.md) give a best sampled Cartesian band Gram error of $.00092112$, with a directly recomputed numerical normal gap of $4.06\times10^{-7}$. Six independent radial-band trials miss the spatial metric after development, with terminal Gram error at least $.030816$.
 
-The fixed full metric between the true R1600 polar caps and the waist, all-time global normal injectivity after gluing, and same-input mesh convergence remain open. The broad R1607 torus has its complete normal tube by R1625 and still needs the two pointwise Gram entries. The free R1594 caps still need a matching thick middle at the same stroke.
+The fixed full metric between the true R1600 polar caps and the waist, all-time global normal injectivity after gluing, and same-input mesh convergence remain open. The broad R1607 torus has its complete normal tube by R1625 and still needs the two pointwise Gram entries. The free R1594 caps require a different material witness.
 
 [R1627](results/R1627-the-entire-strong-waist-needs-delayed-curvature-recovery-even-with-a-free-pole.md) requires delayed curvature recovery on the complete R1383 long waist, even for a free regular pole. A circular realization of the excluded metric has a full .44 tube. [Entire polar fields and two-axis developments](notes/2026-12-10-r1627-static-stresses-and-whole-position-fields.md) miss the same-metric test and high-amplitude closure.
 
@@ -26,3 +26,5 @@ The fixed full metric between the true R1600 polar caps and the waist, all-time 
 [R1637](results/R1637-a-returning-characteristic-forbids-any-C2-extension-of-the-moving-front.md) rules out **any** local $C^2$ isometric continuation of the prescribed broad R1607 front through the original lower edge at some $3/4<h<7/8$. The [strict sign check](notes/2026-12-10-r1637-directed-tangency-and-changed-front-developments.md) produces a returning characteristic at $q=31/25$. The opposite side is free. A changed strip motion or changed transition metric is needed.
 
 [R1631](results/R1631-strict-meridian-bending-and-the-two-quarter-screw-periods.md) keeps full-stroke reach $\ge.298>.1D_0$ and both displacement margins after a small true meridian change. Its initial meridional bending is strictly negative everywhere. For this fixed metric, two nonlinear Codazzi fields, one signed axial period and the improper quarter trace determine closure. The original near-broad terminal conformal class still must change. [Two actual mirror boundaries and eight labeled points](notes/2026-12-10-r1631-strict-meridians-and-two-actual-mirror-clocks.md) provide a separate closed input and its whole-metric trials.
+
+[R1633](results/R1633-the-full-pole-chord-on-every-thick-isometric-realization-of-the-matched-sphere.md) bounds the two-pole chord of every exact R1594 embedding with reach $\ge .1D_0$ by $2.276\le d<9.998$, giving $|d-d_0|<4.51<.4D_0$. The full Gauss map and an angular flux apply to arbitrary polar disks and all glancing windows. The prescribed $4.71$ stroke is excluded. A different material witness or physical input is needed.
