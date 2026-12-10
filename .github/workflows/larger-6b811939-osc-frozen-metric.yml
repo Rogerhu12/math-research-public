@@ -1,4 +1,4 @@
-name: Construct time-affine toroidal meridian centers shared by each whole physical time band
+name: Reconcile every directed curvature box and resolve any outstanding full torus cells
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,14 +12,14 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '0', word: timeBandTorusSpine0}
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '1', word: timeBandTorusSpine1}
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '2', word: timeBandTorusSpine2}
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '3', word: timeBandTorusSpine3}
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '4', word: timeBandTorusSpine4}
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '5', word: timeBandTorusSpine5}
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '6', word: timeBandTorusSpine6}
-          - {driver: quarter_screw_one_normal_spine_per_time_band.py, args: '7', word: timeBandTorusSpine7}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '0', word: wholeCurvatureCertificateTree0}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '1', word: wholeCurvatureCertificateTree1}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '2', word: wholeCurvatureCertificateTree2}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '3', word: wholeCurvatureCertificateTree3}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '4', word: wholeCurvatureCertificateTree4}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '5', word: wholeCurvatureCertificateTree5}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '6', word: wholeCurvatureCertificateTree6}
+          - {driver: quarter_screw_collect_and_complete_full_torus_curvature.py, args: '7', word: wholeCurvatureCertificateTree7}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -61,7 +61,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('6cb17faf0072d7fb396050525b9135e0458a4eff',3656)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('2717eb32dcfbbf783c7bd318af96413fd598a2f0',3345),('e89d653ed188c9e902776d5c002d7e8374578ab5',6709)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -75,6 +75,7 @@ jobs:
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
+          GH_TOKEN: ${{ github.token }}
           OPENBLAS_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
@@ -86,7 +87,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-actual-azimuth-atlas-all-position-material-metric-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-directed-frozen-turning-torus-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
