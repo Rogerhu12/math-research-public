@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: c5487471b58c926390214ba276b6ce321629b390
+Latest README comparison: db490d5e5b20eb28a65012533e99f13a93d175da
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/bb47c7360e0035cf0e0a5b5d0c524f70e843672f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current results](results.md). R1600 has the fixed material sphere, initial $D_0<3.28$, initial reach and the four-mark $.664$ stroke upon reaching its adjacent mirror. R1601 gives global reconstruction bounds. R1618 gives whole-disk tube bounds at the different physical cut $x=4$.
 
@@ -28,3 +28,5 @@ The fixed full metric between the true R1600 polar caps and the waist, all-time 
 [R1631](results/R1631-strict-meridian-bending-and-the-two-quarter-screw-periods.md) keeps full-stroke reach $\ge.298>.1D_0$ and both displacement margins after a small true meridian change. Its initial meridional bending is strictly negative everywhere. For this fixed metric, two nonlinear Codazzi fields, one signed axial period and the improper quarter trace determine closure. The original near-broad terminal conformal class still must change. [Two actual mirror boundaries and eight labeled points](notes/2026-12-10-r1631-strict-meridians-and-two-actual-mirror-clocks.md) provide a separate closed input and its whole-metric trials.
 
 [R1633](results/R1633-the-full-pole-chord-on-every-thick-isometric-realization-of-the-matched-sphere.md) bounds the two-pole chord of every exact R1594 embedding with reach $\ge .1D_0$ by $2.276\le d<9.998$, giving $|d-d_0|<4.51<.4D_0$. The full Gauss map and an angular flux apply to arbitrary polar disks and all glancing windows. The prescribed $4.71$ stroke is excluded. A different material witness or physical input is needed.
+
+[R1634](results/R1634-two-principal-meridian-tests-on-the-whole-entrance-to-the-deep-cap.md) requires $|b|<.25$ somewhere on an axial ray and $|b|>1.084$ somewhere on a diagonal for symmetric completions through the tested tangent ranges at $x=2$. [Fixed and jointly designed spatial bands](notes/2026-12-10-r1634-signed-turns-and-physical-two-jet-joins.md) miss the common-metric tolerance, including a two-state redesign with sampled Gram error $.0003801$.
