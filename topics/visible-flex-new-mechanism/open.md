@@ -81,3 +81,8 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 [物理权续至.070](results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。
 
 [真.070坐标及高阶失败](results/R940-the-actual-changed-compact-carrier-has-a-measured-Cartesian-error-and-an-unresolved-higher-order-corrector.md)：48415005754/J148700568772/art16339237440实得699×376三Gram峰1.92950e−6；原闭缝仍测出。K16真试态物理残2.41890e−10未过3e−12，K20/24亦失败，全部保存。下步只从K16真末态3aef6bf5换已验腰三导积分基；两处曲率峰竞争需同时入有限选步。
+
+
+### 长肩外帽：续24步的真实末件并追踪网格间焦峰
+
+[完整回执](notes/2026-12-10-twenty-four-physical-contact-steps-reduce-the-complete-cap-metric-but-an-independent-focal-peak-remains.md)48436409888把新6047883f芯与原14步系数组合真收24步，末5e97f853。工作完整Gram .750632→.404825、密焦2.038647→.981994；独立329211足焦1.276632、独网Gram .4058123，仍未通过。只续该已存末件，将实际漏峰及网格间局部极值作为新物理接触，不重14+24步，也不把工作网通过当全域管。新的113位完整积分校正另已触发cdb39a34，直接从81789f38的原生全局积分系数开始，非重做已失败的局部P转移。
