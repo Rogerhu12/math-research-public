@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1675（A free cyclic Selmer lattice and its entire divisible defect）**。一维切换时，反射交替配对给纯自由整塔，缺失的点群特征层恰为通常主部的全部可除层。[完整证明](results/R1675-a-free-cyclic-selmer-lattice-and-its-entire-divisible-defect.md)。
+
 - **R1674（Prescribed Selmer lines and exact cyclic character support）**。在任意剩余维数以任意精度指定所有正号行；真实循环域缺层数、限制核与范数指数均受同一公共阶控制。[完整证明](results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md)。
 
 - **R1673（The ring class norm of the Robert class）**。满标记换位回到秩零参考，给出真正环类范数的非零性。[完整证明](results/R1673-the-ring-class-norm-of-the-robert-class.md)。
