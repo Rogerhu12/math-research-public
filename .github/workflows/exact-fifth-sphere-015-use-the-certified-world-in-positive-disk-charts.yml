@@ -1,4 +1,4 @@
-name: Evaluate the positive full material disk on the true 0.16125 cap movie
+name: Fit the positive material disk with every saved spatial frequency restored
 on:
   push:
     paths:

@@ -33,8 +33,10 @@ class ScatteredWorld:
             if m in self.centers and not np.array_equal(c,self.centers[m]):raise ValueError(('inconsistent space controls',name))
             self.centers[m]=c
             return z
-        self.six=read('selected-fixed-initial-metric-time-bubble.npz',4)['coeff']
-        self.ten=np.zeros((2,*self.six.shape))
+        six_name='selected-fixed-initial-metric-time-bubble.npz'
+        self.six_m=int(np.load(unique(root,six_name))['m'])
+        self.six=read(six_name,self.six_m)['coeff']
+        self.ten=np.zeros((2,len(self.parent.M.previous.P.centers),3))
         if report(root,'actual-two-time-cap-fields.json')['best'] is not None:
             self.ten=read('selected-two-time-frame-guided-cap-fields.npz',4)['coeff']
         self.sixteen=np.zeros_like(self.ten)
@@ -61,12 +63,14 @@ class ScatteredWorld:
     def fourth(self,t):
         def interval(z):
             b=4*z*(1-z)
-            return b*(self.six+self.ten[0]+(2*z-1)*self.ten[1])+z*self.sixteen[0]+b*self.sixteen[1]
-        if t<=.15:return t/.15,interval(t/.15)
+            return b*(self.ten[0]+(2*z-1)*self.ten[1])+z*self.sixteen[0]+b*self.sixteen[1]
+        if t<=.15:
+            z=t/.15
+            return z,4*z*(1-z),interval(z)
         q=(t-.15)/self.dt
         d=self.carry*q*self.dt/.0075
         C=(1+d)*interval(1.)-d*interval(.95)+q*self.forward[0]+4*q*(1-q)*self.forward[1]
-        return 1+.05*d,C
+        return 1+.05*d,-d*4*.95*(1-.95),C
 
     def patch(self,y,u):
         return Samples(self,np.asarray(y),np.asarray(u))
@@ -88,10 +92,10 @@ class Samples:
     def old(self,t):
         S=self.state;M=self.sites
         if t==0:return self.left
-        a,c=S.fourth(t);z=t/S.T
+        a,six_weight,c=S.fourth(t);z=t/S.T
         delta=[(v-a*r)*S.p.scale for v,r in zip(S.p.waist.jets(self.ua,t)[:3],self.ref)]
         X=(1-a)*self.left+a*self.right+lift_waist(S.p,self.ya,M.w,delta)
-        X+=self.rows[4]@c+self.rows[5]@(z*S.whole[0]+4*z*(1-z)*S.whole[1])
+        X+=self.rows[S.six_m]@(six_weight*S.six)+self.rows[4]@c+self.rows[5]@(z*S.whole[0]+4*z*(1-z)*S.whole[1])
         if len(self.coll):
             hard=transported(M,self.left,z,self.coll)
             X=blend(M,X,hard,self.coll,*S.window,z)
