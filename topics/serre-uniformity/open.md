@@ -4,6 +4,8 @@
 
 ## 已付的新消费者
 
+**R2119-the-whole-gaussian-level-at-nontriple-positive-contact**（已证明）：[完整证明](results/R2119-the-whole-gaussian-level-at-nontriple-positive-contact.md)。实际高斯域、正三次接触 U>1。任意已达层合积 P 给有效 U≫P^{4exp(2/3)/9−ε}。同四次部、同三次核、两者均同的子积分别有更强指数。正接触合支撑剥掉全部所选系数仍有效增长。
+
 **R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field**（已证明）：[完整证明](results/R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field.md)。任意原始 K、任意分母。原射影域内每个本原超尖惯性型都给 ≫log(p+1) 个本原旋转逆对的真点及中心零。反过来每个指定本原旋转也得到这么多不同本原超尖型。单个 p+1 次原邻域的本原新秩与解析阶均 ≫φ(p+1)log(p+1)。
 
 **R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets**（已证明）：[完整证明](results/R2119-ordinary-division-fields-and-the-cm-l-functions-of-the-original-eisenstein-targets.md)。K=M、p≡5 mod 12 的实际低角靶在所有好 ℓ≡13 mod 15 给普通类群范数塔的秩 sℓ−1 特征商，指定单变量 CM 函数消失阶至少 sℓ。小支撑整 J 迫 sℓ≥2，负号至少三。中央靶始终可取 13，首层是固定四次域上的六次根扩张。

@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-the-whole-gaussian-level-at-nontriple-positive-contact**（已证明）：[完整证明](results/R2119-the-whole-gaussian-level-at-nontriple-positive-contact.md)。实际高斯域、正三次接触 U>1。任意已达层合积 P 给有效 U≫P^{4exp(2/3)/9−ε}。同四次部、同三次核、两者均同的子积分别有更强指数。正接触合支撑剥掉全部所选系数仍有效增长。
+
+不预设二标符号、二分点像或分母。单独 U 的全层指数还小于一，需要比较不同层的三次核。
+
 **R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field**（已证明）：[完整证明](results/R2119-supercuspidal-types-and-primitive-ring-class-characters-over-the-original-projective-field.md)。任意原始 K、任意分母。原射影域内每个本原超尖惯性型都给 ≫log(p+1) 个本原旋转逆对的真点及中心零。反过来每个指定本原旋转也得到这么多不同本原超尖型。单个 p+1 次原邻域的本原新秩与解析阶均 ≫φ(p+1)log(p+1)。
 
 本原超尖块在旋转群上恰缺两个权，不能据此推出匹配权的正号零。仍需对有真点的系统或其秩有统一上限。
