@@ -1,4 +1,4 @@
-name: Inspect actual generated report provenance and current topic size
+name: Inspect actual output-only report provenance after excluding all recipes
 on:
   push:
     paths:
@@ -55,11 +55,12 @@ jobs:
           rows=[]
           for path in ordered:
               size=p.SIZE_BY_SHA[choices[path]]
-              if size<25000:break
+              if size<8000:break
               if any(word in Path(path).name.lower() for word in ("request","configuration","parameter","input","manifest","controls","coefficients")):continue
               try:value=json.loads(p.outgit(["show","HEAD:"+path]))
               except Exception:continue
               if not isinstance(value,dict):continue
+              if any(k in value for k in ("source_script","configuration_path","parameters","params","controls","physical_coefficients","state_decimal","integral_parameters","basis_config","original_config","hard_inputs","restore","common_parameters","lanes","files","commands","solver_settings")):continue
               metadata=[]
               def meta(q,prefix="",depth=0):
                   if depth>5 or not isinstance(q,dict):return
@@ -73,9 +74,9 @@ jobs:
                           for i,r in enumerate(v):
                               if isinstance(r,dict):meta(r,name+"["+str(i)+"]",depth+1)
               meta(value)
-              row={"path":path,"blob":choices[path],"bytes":size,"top_keys":list(value)[:70],"metadata":metadata[:90]}
+              row={"path":path,"blob":choices[path],"bytes":size,"top_keys":list(value)[:70],"metadata":metadata[:30]}
               rows.append(row)
-              if len(rows)>=65:break
+              if len(rows)>=100:break
           (p.OUT/"old-generated-report-candidate-metadata.json").write_text(json.dumps(rows,indent=2)+"\n")
           for row in rows:print("EXISTING_REPORT_CANDIDATE",json.dumps(row),flush=True)
           PY
