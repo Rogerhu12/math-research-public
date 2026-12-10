@@ -33,3 +33,9 @@ even原sphere给整族统一p^(n+1)二阶界；真disk/annulus局部比消掉X�
 实际同步：2026-12-10 01:07:13 UTC，Actions run 48445663495 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6de8ac3fd2fc54ccbbc6d16ce9c69d1366623755**；相对前次已读提交，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 01:07:16 UTC，Actions run 48445663495 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b736fad8921aec636a5fcc56e155315059e7c84e**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1566：Projective heights and Galois orbits of the original primitive theta quotient
+
+两固定度90 sections在同一规范扭点fiber的projective height，真N²-grid Weyl相关与Eisenstein范计数给h(F(α−1))≤(h−1)logp/2+3log(p+1)/4+ηhlogp+Oη(1)。首层值非零时得λ≤(3/4+η)(p−1)并作用于原Smith矩阵；未假定整层非零或把λ=2排除。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+实际同步：2026-12-10 01:07:19 UTC，Actions run 48445663495 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **abfe10a9f296ffadaf1814d1a0a9289e21bf8aaa**；相对前次已读提交，根 README 与本课题 README diff 均为空。
