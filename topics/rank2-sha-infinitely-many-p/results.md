@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1778（The one-sided functional equation and a rational polynomial for the whole marked primary orbit）**。单侧原轨的 Gauss 函数方程确定第一可见矩的共轭号，整数 Cayley 多项式保留全部合格局部理想并给出整行平方和上界。[完整证明](results/R1778-the-one-sided-functional-equation-and-a-rational-polynomial-for-the-whole-marked-primary-orbit.md)。
+
 - **R1777（An integral rational modular-symbol moment and the size of its common conductor divisor）**。用整 Manin 正号符号比较范数轴二阶矩。若好研究素数只有有限多个，正密度的分裂导子上整个循环阶同时整除二、三阶矩。[完整证明](results/R1777-an-integral-rational-modular-symbol-moment-and-the-size-of-its-common-conductor-divisor.md)。
 
 - **R1776（One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients）**。用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。[完整证明](results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md)。
