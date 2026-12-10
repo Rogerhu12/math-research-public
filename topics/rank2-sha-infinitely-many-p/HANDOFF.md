@@ -39,3 +39,9 @@ Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全
 登记195首条成功后，2026-12-10 02:04:28 UTC，Actions run 48453519033 再实际 pull 至 **9da43c9c5511d11e51ab2617937084c1b877d108**；根及课题 README 差异为空。本次拉取后因 log.md 将超过100KB而未推送第二条。完整99750字节旧日志已归档到 [当前日志的前卷](log/log-through-r1566-normal-basis-20261210-0204.md)，登记196（run 48454051367）四条随后均成功，其回执见上。原生稀疏工作树仍是 `/workspace/scratch/rank2-sha-root-0152`。
 
 新普通判据为真正的固定级数有限域量 $y_p$：通常主部无限迫 $y_p=0$；只需在无穷研究素数上证明它非零。正在将它放进原 Verschiebung/Cartier 几何，不能把单个读数当作完整 p-curvature。惯性方向继续付全 graph 的第二次 norm-$p$ 同源下降及全部相位，并把全深 symmetric wild 行除以精确偶层 cyclotomic 因子；这些仍在原量上推进，尚无无穷非零结论。
+
+### R1567补证：The third native weight fixes the sign of the ordinary residue test
+
+保真正指数2−3p与第三factorial，原g3=d_k(d_kx+2y)，完整第三权插值给g3²=9d_k⁴x²。结合第二权排除−3斜率，固定分裂ray上精确y=d_kx，并得第二块A2=d_kCk/p；不产生独立一导或第四权C/V²测试，无穷非零仍缺。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
+
+实际同步：2026-12-10 02:31:06 UTC，Actions run 48457067232 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b959a05ef391a7185485c11e4e7d19fdfd2e2497**；相对前次已读提交，根 README 与本课题 README diff 均为空。
