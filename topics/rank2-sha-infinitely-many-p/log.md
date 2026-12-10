@@ -337,3 +337,5 @@
 2026-12-10 11:38:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1592。在一列无界普通研究素数上，原Sel_p维数乘loglog p/p的下极限至多e^(−γ)/2。包含通常Sha可除贡献，未给绝对常数。由稀疏 Git 工作流登记完整源稿。
 
 2026-12-10 11:40:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1590补证：Independent period translates and the actual residue transform。原积分的不同周期平移在亚纯标架线性独立。原普通一导的任意精度由真留数重构，首位只需2p−1阶。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:40:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1590补证：The exact primitive orbit rank for one bounded lift system。每层h≥4，一组小于p^(h+1)的整代表使本原及平凡投影的迹矩阵秩为(p−1)²p^(h−2)/6加通常主部有限指示量；双素数表另给代数数域秩。完整源稿已逐字收录正式证明。
