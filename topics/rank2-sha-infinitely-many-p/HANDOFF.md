@@ -29,3 +29,9 @@
 随后原生 `git add --sparse` 因索引展开被执行环境以137中断，commit未创建；发布 helper 的推送非快进后立即尝试 rebase，但未暂存修改使它失败。这不是一次成功的新pull。完整登记数据在会话中保留，终端再次离线后依根规矩的小文本通道补交；恢复时先清理本会话已结束进程遗留的索引锁并处理已远端保存的两份文本，不重做数学结论。
 
 R1568 已付全部惯性 p>5 的原偶球矩与 usual 阶数比较；原225的17、29、41主部已证有限。单 F 的 mixed 行全层首矩、平衡唯一整提升与非有理性均已登记。open 与 GAPS 已同步到这些真判据及 R1567 的同一 CM Frobenius 两坐标/全第二 Cartier 像。当前继续把原除子值串接到固定级全纯形式，并核其实际固定 weight-two 成分；普通分支继续原旧二挠点的完整 trace 与全部高精度 Frobenius germ。两方向的无穷原非零均未证明，不以有限素数或单个已知非零 jet 收尾。
+
+### R1568补证：A fixed split-divisor series and holomorphic coefficients for the original derivative
+
+全旧有限相位给固定split-ideal除子值theta串，原各层矩为其真实primitive shell在log_p上的读取；同一固定级的全纯harmonic theta积 T_{c,n} 在 n=(p²−1)p^{2h−2} 时给精确 v_p(a(p^{2h}))≥4h−2 的全h坏条件，h=1为weight2p²原系数。保全部非本原减项，不声称该加强整除在无穷p失败。[完整证明](results/R1568-integral-moments-on-all-signed-spheres-of-the-original-definite-table.md)。
+
+实际同步：2026-12-10 03:07:24 UTC，Actions run 48461860032 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7ec4897d227214efabd094d3bbac1408743a07b4**；相对前次已读提交，根 README 与本课题 README diff 均为空。
