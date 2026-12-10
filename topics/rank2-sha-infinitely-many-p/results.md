@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1720（One high wild point orbit represents every original Selmer class at each prescribed precision）**。普通非异常处在任意给定精度，一个向较低野层迹零的真实点的共轭和同时代表全部原 Selmer 类。[完整证明](results/R1720-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)。
+
 - **R1719（Every high wild character over a fixed tame split field has an actual point）**。在固定的分裂辅助域上，每个足够高的反分圆角色与每个辅助角色的组合都出现真实点。[完整证明](results/R1719-every-high-wild-character-over-a-fixed-tame-split-field-has-an-actual-point.md)。
 
 - **R1718（All original finite-level Selmer classes in one compact orbit over a deep split field）**。把分裂方向的共同零点余维提升到三，在任意精度用一个紧类同时得到整个原群，含有限部分和负号点线。[完整证明](results/R1718-all-original-finite-level-selmer-classes-in-one-compact-orbit-over-a-deep-split-field.md)。
