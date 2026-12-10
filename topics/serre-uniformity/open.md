@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime**（已证明）：[完整证明](results/R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime.md)。j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层积P<2√q；q可不在接触支撑，含分歧三循环，不假设W在三处非立方。q≡1(mod12)直接消未知号，13处给全p排除；两个7(mod12)给联立行。N非平方时第一类合格测试素密度1/12，但其最小素随两类变化，未付绝对界。
+
 **R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison**（已证明）：[完整证明](results/R2119-the-denominator-determines-the-oriented-square-class-on-a-wild-eisenstein-comparison.md)。原E₀[2P]与同一j=0参考比较，J=1728−3(M/N)²：一次3同源选择使[D*]=[±N]，全2P严格保配对；W=(24N+M)/(24N−M)在Q₃非立方时强[D*]=[(N/3)N]。两端各有一个分裂正接触q使((N/3)N/q)=−1即排全部此类原p；若有p≡1(mod4)，两端亦可用惰素。无全局四挠同标及极阶四整除前件，允许任大极与接触；其余输入未排。
 
 **R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors**（已证明）：[完整证明](results/R2119-repeated-small-hecke-operators-at-arbitrary-actual-full-inertia-conductors.md)。任K、任满三/六次或四次惯性且反侧与原分母任意：a=a₀∏q，新增素在完整标记格mod t的T_q若为普通Hecke单项式的线性组合且首项整数L_q>1，则Da₀∏L_q>p^(1/2−ε)。一个小素r的同一类可重复替换、事先不依K或种子，任有限层共用，不要求q与r分裂型或水平边相位相合。新增数随p可达对数阶，含Gaussian与Eisenstein无反侧、p+1余部无界的层；固定p不主张任意个。

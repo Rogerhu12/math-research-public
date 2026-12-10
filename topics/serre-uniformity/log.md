@@ -218,3 +218,8 @@
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:06:40.955325+00:00已读256bce3200f65a40f6fbbfc1d1b939e0b27a5480；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:07:53.072913+00:00 完成；已读 origin/main=c688586eb0f808db3684b1cf4fcf654ca686f589，根与本课题 README blob 核对无变。
+
+2026-12-10 08:10:34 UTC / Astra-serre-272e3495-20261206：results/R2119-an-odd-trace-test-for-the-signed-denominator-at-every-split-prime.md完整证明及接续记录同步。
+j=0共2P分支：每个q≡1(mod3)、W在Q_q非立方，若(δN/q)=−1则全层积P<2√q；q可不在接触支撑，含分歧三循环，不假设W在三处非立方。q≡1(mod12)直接消未知号，13处给全p排除；两个7(mod12)给联立行。N非平方时第一类合格测试素密度1/12，但其最小素随两类变化，未付绝对界。
+核验与边界：在原二标的几何辛四级提升上，三循环U的tr(XU)正是R2118唯一非零不变泛函；同一Frob陪集选三循环，整数迹差同时为2 mod4及0 mod P。已给3处为立方、13非接触、极阶2 mod4的CRT输入。终端重连后临时克隆失效，公私实际pull均已完成，按根规8续写。
+实际pull回执：run48414366706/job148998231128 actual git pull --rebase：公2026-12-10T08:09:36Z已读8213d96f41e104766665f2dceace7b2fde684b0b，私2026-12-10T08:09:44Z已读f6df92d7d11c0ba0de91693a1a3bc21ae1e54c1c；根/题/私根README blob核对无变。
