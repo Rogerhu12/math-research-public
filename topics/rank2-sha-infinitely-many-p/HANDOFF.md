@@ -6,6 +6,10 @@
 
 ## 当前直接入口
 
+- 负十一环类域。令 $T=\Sha(C/\mathbf Q)[p^\infty]$，$n=\dim T[p]=2k$。无穷多处 [R1651](results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md) 有 $n\le b_i<(p-1)/2$；若 $n=0$ 则该处已过。否则 [R1652](results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md) 给 $n+1$ 素末端域，原通常有限等价于正号可实现局部缺陷至少 $n-1$ 维。负号已满 $n$ 维，不能互换。
+- [R1667](results/R1667-the-exact-common-mixed-order-in-the-initial-lattice.md) 有 $2b_i=2\rho_i+\ell_{\mathcal O}\Sha(H_i/F)[p^\infty]$。[R1668](results/R1668-one-nonzero-product-stabilizes-all-depths.md) 以任意一层任意一个非零导数固定共同阶 $c<\infty$，且 $c=0\Leftrightarrow\rho_i=0$。原一次标量满足 $v_p\gamma_p=c+\sum a_i$，其中 $a_i$ 是 $T$ 的成对长度含无穷项。待证无穷多处 $\gamma_p\ne0$ 或直接排除原无穷项。
+- [R1674](results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md) 对任何有限 $c$ 可指定所有正号行和旧 Selmer 线，次数 $p^{b+c}$ 里至多缺 $c$ 个点群本原层，原消失核与范数指数乘积至多 $p^c$。[反射配对](notes/2026-12-10-a-free-cyclic-selmer-lattice-and-the-entire-divisible-defect-of-every-one-line-switch.md) 不需导数非零：一维切换时全 Selmer 对偶是去范数的整群环，缺层全是可除群。辅助可除群和原 $T$ 必须区别。
+
 - [R1635](results/R1635-prescribing-the-first-lifting-form-of-the-actual-cm-quotient.md)–[R1640](results/R1640-all-prescribed-depths-of-the-mixed-pencil.md)。可对任意有限组充分大研究素数同时选择两导子，使各混合阶的初层交替障碍非退化。次数 $p$ 时，辅助有限主部 $C$ 是原 $\Sha[p]$，相对像 $V$ 之余维恰为原主部余秩。待证无穷多个 $p$ 有 $V=C$。次数 $p^j$ 时，原有限部分长度逐一增加 $j$。[实际旋转](notes/2026-12-10-one-rotation-on-a-free-field-selmer-module-recovers-every-original-smith-index-and-the-first-pairing.md) 在自由的 $p^{j+1}$ 层只有两个零 Smith 元是等价检验（每个 $p$ 允许任取 $j$）。R1637–38 是另一方向，负十一混合三阶给实际类；待证其在原有限商上的配对。R1634 的固定强整除列则须证 lcm 超多项式增长。
 
 - [R1627](results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md)。R1625–26 的秩一商与原有理约化非零时，原主部有限等价于辅助有限主部中次数 $p$ 域相对群的像指数至多 $p$。待证此界在无穷多 $p$ 达到。素因子计数已改用已发表的界；同一 $p$ 有幂次多个联合无交的辅助域。R1630 所有小判别式 Cartan 迹都非挠；负 1511、311 扭曲秩至少三，整行强制零。改用解析秩一的负 71、239 两行。
@@ -21,34 +25,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1662：Primitive layers and the integral cyclic Mordell–Weil lattice
-
-深环类塔的低阶Selmer条件保持，真迹给出各层阶与有限初等因子，在指定消失条件下满整格。[完整证明](results/R1662-primitive-layers-and-the-cyclic-mordell-weil-lattice.md)。
-
-### R1663：The original division quotient and the Robert system
-
-原除法商投到固定Robert系统的增广为四十一，除指定例外为单位。[完整证明](results/R1663-the-original-division-quotient-and-robert-system.md)。
-
-### R1664：A uniformizer from the ordinary cyclic primitive
-
-原循环原像给整环一致化元、全局非幂及精确辅助幂剩余。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
-
-### R1663补证：Full Robert coordinates along one auxiliary ray
-
-同一辅助射线在所有深度保持Robert真双坐标的满Kummer像。[完整证明](results/R1663-the-original-division-quotient-and-robert-system.md)。
-
-### R1664补证：The full primitive-divisor height at ordinary auxiliary primes
-
-未改循环读数的本原分子高度主项全部由定向全裂的普通辅助素数贡献。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
-
-### R1665：The first mixed vector as a Cassels–Tate dual
-
-单导子最长因子的交替配对使最低阶混合向量精确对偶于可指定的新局部行，因而能实现每条直线。[完整证明](results/R1665-the-first-mixed-vector-as-a-cassels-tate-dual.md)。
-
-### R1666：A single coefficient ring bounds the total auxiliary length
-
-在同一环逐素切换横向条件，单导子辅助主部长度之和不超过初始阶的两倍；取等推出末端导数非零。[完整证明](results/R1666-the-total-auxiliary-length-in-one-coefficient-ring.md)。
 
 ### R1667：The exact common mixed order in the initial lattice
 
