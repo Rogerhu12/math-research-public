@@ -1,4 +1,4 @@
-name: Continue actual latitude shapes at fixed pole stroke and exact circumferential metric
+name: Propagate the finite cap second forms and true closed spatial frames
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -67,32 +67,20 @@ jobs:
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/parabolic_caps_stroke.py" > parabolic_caps_stroke.py
           test "$(git hash-object parabolic_caps_stroke.py)" = b75f4f20ecd9af0be862b719a010289b74406f50
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/arclength_positive_caps.py" > arclength_positive_caps.py
-          test "$(git hash-object arclength_positive_caps.py)" = f2f7141de74e7f72b9a61cab2211782f44157110
-          python -m py_compile arclength_positive_caps.py
-      - uses: actions/download-artifact@v4
-        with:
-          name: sp-two-true-finite-parabolic-caps
-          run-id: 48565999048
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/previous
-      - uses: actions/download-artifact@v4
-        with:
-          name: sp-true-arclength-and-second-stroke
-          run-id: 48570364331
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/finished
-      - name: Audit the completed 56 directions and finish the 84-direction physical input
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/finite_polar_cauchy.py" > finite_polar_cauchy.py
+          test "$(git hash-object finite_polar_cauchy.py)" = 8acb945ed7ae1c2a8287e0997486bc0008323437
+          python -m py_compile finite_polar_cauchy.py
+      - name: Propagate fifteen true finite cap inputs and resolutions to the full meridian or first guard
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python arclength_positive_caps.py
+          python finite_polar_cauchy.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-true-arclength-and-second-stroke
-          path: ${{ runner.temp }}/arclength_positive_caps_native
+          name: sp-fixed-g-cap-cauchy-and-xyz
+          path: ${{ runner.temp }}/cap_cauchy_native
           if-no-files-found: error
