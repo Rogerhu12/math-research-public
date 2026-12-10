@@ -41,7 +41,7 @@ def jac(B,h,js,vt,resG,bundle):
     return vstack(gm,format='csr'),vstack(L,format='csr')
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());inp=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
-    files={hashlib.sha256(f.read_bytes()).hexdigest():f for f in inp.rglob('*.npz')};src=np.load(files[cfg['parent']]);parent=np.load(next(f for f in files.values() if f.name=='one-position-beta-waist-and-resolved-terminal-belt.npz'));W=Belt(src);old=parent['controls'];nc,nr=cfg['controls'];co=elevate(parent['coefficients'],old,[nc,nr]);rows=[];extent=src['parameters'][2]
+    files={hashlib.sha256(f.read_bytes()).hexdigest():f for f in inp.rglob('*.npz')};src=np.load(files[cfg['parent']]);parent=np.load(next(f for f in files.values() if f.name==cfg.get('previous','one-position-beta-waist-and-resolved-terminal-belt.npz')));W=Belt(src);old=parent['controls'];nc,nr=cfg['controls'];co=elevate(parent['coefficients'],old,[nc,nr]);rows=[];extent=src['parameters'][2]
     for n,ns,nsteps,off in cfg['grids']:
         s=np.r_[0,(np.arange(ns-1)+.5)/(ns-1),1];t=(np.arange(n)+off)*2*np.pi/n;base,js=W.data(s,t);B=mats(s,t,nc,nr);K=np.repeat(W.mu*((s*extent)**W.p-1),n)
         def evaluate(z):
