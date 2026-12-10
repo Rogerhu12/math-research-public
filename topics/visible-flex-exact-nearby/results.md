@@ -293,3 +293,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 常系数负带的两球曲线与正盘全纯二次曲面](results/R634-two-spherical-curves-and-a-holomorphic-quadric.md)，负带两条任意球曲线可积，正盘可用一条全纯曲线验证，负带无闭渐近线。
 
 - **已证明** [R634 两真盘混合曲率的标量 Dirichlet 方程](results/R634-a-scalar-dirichlet-potential-and-rim-barriers-for-the-actual-mixed-data.md)，全盘有比较，两端实际混合行径向曲率有正下界，南盘满足积分差时还有上界。
+
+- **已证明** [R634 原锁度量南盘全幅接收真实混合曲率](results/R634-the-whole-actual-southern-mixed-coefficient-at-full-size.md)，旋转积分>.618，实际振幅<.606，真实混合函数在完整正盘上已精确实现。
