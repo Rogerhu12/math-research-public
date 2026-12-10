@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f4f52845954e553a5f1e5f6e9f72ec7b35f8085f
+最近读过的提交：8d381731f02733e99bee8a9640ab4dcb8d796f6c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -97,3 +97,7 @@ Cartan行在每个精确p阶复乘新商上均有满射分解，指定CM除子�
 ### R1627：The exact usual corank from two finite groups in a dihedral extension
 
 同一p次域上相对Sha像嵌入秩一新商的有限主部，指数的以p为底对数舍去奇偶一位恰为原通常主部余秩；指数至多p当且仅当原主部有限。[完整证明](results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md)。
+
+### R1627补证：The reference over both common dihedral fields
+
+同一批辅助域中参考曲线的整个通常主部为零；两曲线迹零格的局部约化分别满与零。[完整证明](results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md)。
