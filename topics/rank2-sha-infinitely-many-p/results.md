@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1709（One common set of slopes for simultaneous nonzero primitive split traces at every depth）**。一浅多深分裂域中仅须排除同一组至多 e 条非零斜率，任意指定深度的本原迹均给实际秩一和完整有限主部。[完整证明](results/R1709-simultaneous-primitive-split-traces-at-all-depths-with-one-common-exceptional-set-of-slopes.md)。
+
 - **R1708（The point lattice of the ring class Robert orbit and the original capitulation class）**。即使研究素数整除环类数，原 Robert 类也在整点格内，一阶下降的通常群像由固定循环上同调精确给出。[完整证明](results/R1708-the-point-lattice-of-the-ring-class-robert-orbit-and-the-original-capitulation-class.md)。
 
 - **R1707（Algebraic integer expansions of the complete ordinary tangent）**。沿原首层标记给出全共轭整展开和小复增长展开，逐项消去可变外素分母。[完整证明](results/R1707-algebraic-integer-expansions-of-the-complete-ordinary-tangent.md)。
