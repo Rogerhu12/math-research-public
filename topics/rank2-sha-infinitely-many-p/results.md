@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1604（Both exchanged local lines and alternating class group positions）**。同一原类群的奇数位给高权趋近的整个有限群，偶数位给另线的有限商；交替和是普通点的局部指数。[完整证明](results/R1604-both-exchanged-local-lines-and-alternating-class-group-positions.md)。
+
 - **R1603（The entire original tangent from one opposite isogeny）**。普通指定平凡驯角的原一导在全部精度由一条对侧同源的非零核和固定整微分序列计算。[完整证明](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)。
 
 - **R1602（Lifting the original point through powers of the study prime）**。辅助分裂导子的研究素数幂阶塔上，原点的整除指数统一控制可能消失的阶数。[完整证明](results/R1602-lifting-the-original-point-through-powers-of-the-study-prime.md)。
