@@ -1,0 +1,17 @@
+h_mm,gap,end,n,outgoing_deg,loop_completed,waist_max_per_side_N,waist_side,waist_deg,waist_leg,upper_per_tip_N,upper_deg,upper_leg,lower_per_tip_N,lower_deg,lower_leg,total_equivalent_per_tip_N,total_deg,total_leg,total_first_signed_Nm,adding_separate_maxima_excess_pct
+0.2,fixed,free_yaw,19,90,False,0.414556947,minus,60,outgoing,0.365730914,60,outgoing,0.000000000,,,0.365730914,60,outgoing,0.007314618,0.000000000
+0.2,fixed,synchronous,17,80,False,0.414235428,minus,60,outgoing,0.264860289,55,outgoing,0.100207265,60,outgoing,0.364863934,60,outgoing,0.007297279,0.055807167
+0.2,compliant,free_yaw,20,95,False,0.380376426,minus,65,outgoing,0.360111414,55,outgoing,0.000000000,,,0.360111414,55,outgoing,0.007202228,0.000000000
+0.2,compliant,synchronous,18,85,False,0.380373526,plus,65,outgoing,0.255027656,55,outgoing,0.105082386,55,outgoing,0.360110041,55,outgoing,0.007202201,0.000000000
+0.4,fixed,free_yaw,22,105,False,2.885701563,minus,70,outgoing,3.049349816,60,outgoing,0.000000000,,,3.049349816,60,outgoing,0.060986996,0.000000000
+0.4,fixed,synchronous,20,95,False,2.882817711,plus,70,outgoing,1.802030071,60,outgoing,1.249509806,60,outgoing,3.051539877,60,outgoing,0.061030798,0.000000000
+0.4,compliant,free_yaw,22,105,False,2.247365580,minus,90,outgoing,2.817085335,65,outgoing,0.000000000,,,2.817085335,65,outgoing,0.056341707,0.000000000
+0.4,compliant,synchronous,25,120,False,2.247365611,minus,90,outgoing,1.546199963,65,outgoing,1.270683400,65,outgoing,2.816883363,65,outgoing,0.056337667,0.000000000
+0.6,fixed,free_yaw,26,125,False,8.385308948,minus,85,outgoing,10.547757721,60,outgoing,0.000000000,,,10.547757721,60,outgoing,0.210955154,0.000000000
+0.6,fixed,synchronous,26,125,False,9.227582044,plus,75,outgoing,5.888956822,60,outgoing,4.886486630,60,outgoing,10.775443452,60,outgoing,0.215508869,0.000000000
+0.6,compliant,free_yaw,25,120,False,5.962824138,minus,90,outgoing,8.047731443,70,outgoing,0.000000000,,,8.047731443,70,outgoing,0.160954629,0.000000000
+0.6,compliant,synchronous,31,150,False,5.962824170,minus,90,outgoing,4.110668233,115,outgoing,3.995018693,110,outgoing,8.047845042,70,outgoing,0.160956901,0.718725128
+0.8,fixed,free_yaw,17,80,False,21.392655513,plus,75,outgoing,25.905865108,60,outgoing,0.000000000,,,25.905865108,60,outgoing,0.518117302,0.000000000
+0.8,fixed,synchronous,26,125,False,21.392422928,plus,105,outgoing,13.691579793,120,outgoing,12.215115987,120,outgoing,25.906695780,120,outgoing,-0.518133916,0.000000000
+0.8,compliant,free_yaw,145,360,True,9.986279447,minus,90,return,14.110327682,70,outgoing,0.000000000,,,14.110327682,70,outgoing,0.282206554,0.000000000
+0.8,compliant,synchronous,145,360,True,9.986279441,minus,270,outgoing,7.034083318,110,return,7.074847919,110,outgoing,14.108931237,110,outgoing,-0.282178625,0.000000000
