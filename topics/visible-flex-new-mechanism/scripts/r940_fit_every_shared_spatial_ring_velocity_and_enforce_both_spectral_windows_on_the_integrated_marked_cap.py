@@ -140,6 +140,7 @@ def main(root,aux,out):
     held=np.unique(np.r_[np.linspace(0.,1.,17),TIMES]);x=np.zeros(DIM)
     out.mkdir(exist_ok=True);fname=out/'fitted-common-spatial-ring-velocity-windows-on-the-current-closed-cap.json'
     score,rows=prices(H,x,held,True)
+    best_metric=max(v['gram'] for v in rows)
     rec=dict(parent_spatial_controls=sp.tolist(),controls=x.tolist(),steps=[],trials=[],parent=rows)
     def save():fname.write_text(json.dumps(rec))
     save()
@@ -172,8 +173,9 @@ def main(root,aux,out):
             rec['trials'].append(dict(iteration=k,which=j,step=lam,score=c,terminal=rr[-1]));save()
             for m in sorted(rr,key=lambda w:max(w['focal'],w['gram']),reverse=True)[:3]:
                 hot.extend([m['gram_hot'][0],m['focal_hot'][0]])
-            if c>=score-1e-7:continue
-            x=f;score=c;rec['controls']=x.tolist();rec['steps'].append(dict(iteration=k,which=j,step=lam,rows=rr));save()
+            metric=max(z['gram'] for z in rr)
+            if c>=score-1e-7 or metric>=best_metric-1e-7:continue
+            x=f;score=c;best_metric=metric;rec['controls']=x.tolist();rec['steps'].append(dict(iteration=k,which=j,step=lam,rows=rr));save()
             print('INTEGRATED TWO SIDED RING CENTER FIT ON THE ACTUAL COMPLETE CAP',k,score,rr[-1],flush=True);accepted=True;break
         if not accepted:break
         B=discrete(20,87,.419,np.unique(hot))
