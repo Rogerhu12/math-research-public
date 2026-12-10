@@ -1,4 +1,4 @@
-name: Fit the finite conormal turning of four actual waist curves and develop both halves
+name: Measure nonlinear polar Cauchy stability on each side of the actual change of curvature type
 on:
   push:
     branches: [sp-registered-endpoint-physical-transport-20261209]
@@ -9,7 +9,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  waist_sweeps:
+  finite_polar_validation:
     runs-on: ubuntu-latest
     timeout-minutes: 320
     steps:
@@ -71,21 +71,21 @@ jobs:
           test "$(git hash-object finite_polar_cauchy.py)" = 8acb945ed7ae1c2a8287e0997486bc0008323437
           git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/mixed_finite_polar_disks.py" > mixed_finite_polar_disks.py
           test "$(git hash-object mixed_finite_polar_disks.py)" = acb26f915603113f302fdc2d7b083a78132f3a88
-          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/waist_mixed_curvature_shoot.py" > waist_mixed_curvature_shoot.py
-          test "$(git hash-object waist_mixed_curvature_shoot.py)" = cbb770a3809635eaa6fc16940402bcb8ce6ca86d
-          test "$(wc -c < waist_mixed_curvature_shoot.py)" -eq 10754
-          python -m py_compile waist_mixed_curvature_shoot.py
-      - name: Solve four finite waist designs and all forty-eight separate polar developments
+          git -C "$GITHUB_WORKSPACE" show "$GITHUB_SHA:topics/visible-flex-larger-amplitude/scripts/r1511-explicit-outer/first_drop_cauchy_stability.py" > first_drop_cauchy_stability.py
+          test "$(git hash-object first_drop_cauchy_stability.py)" = b84eb9c3833686af521675d116eab8812c6e5320
+          test "$(wc -c < first_drop_cauchy_stability.py)" -eq 8481
+          python -m py_compile first_drop_cauchy_stability.py
+      - name: Evaluate two temporal and angular models at each true finite hard cap
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: |
           cd "$RUNNER_TEMP"
-          python waist_mixed_curvature_shoot.py
+          python first_drop_cauchy_stability.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: sp-nonplanar-waists-and-two-true-polar-caps
-          path: ${{ runner.temp }}/waist_cauchy_native
+          name: sp-finite-polar-drop-characteristics
+          path: ${{ runner.temp }}/first_drop_native
           if-no-files-found: error
