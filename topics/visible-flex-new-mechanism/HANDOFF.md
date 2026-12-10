@@ -9,21 +9,17 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差发布后核退旧48471465378，已核4/5成功、6在跑。原8ae463c0/2470ecfe每20min，320min约13:41 UTC到期，12:40前续。
 
-无电脑/attach，按根§8/13小文本＋native；App#85拒10:09:23/10:22:15，10:36根独探真写恢复；再拒全组停≥12min。11:03环境重置，已从main和实回件恢复，未重算。§15 8a90a0f9旧日志无损，09:46全题198261661B。
+无电脑/attach，按根§8/13小文本＋native；App#86 11:22:25拒，全组停≥12min，根独探。11:03环境重置，已从main和实回件恢复，未重算。§15 8a90a0f9旧日志无损，09:46全题198261661B。
 
 早期结论、旧父、文献沿下列归档与[结果索引](results.md)追溯。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root：固定双盘已否，换运动；两条数值线
+## A root：原六标已退；换运动，完整正帽与冻g
 
-**[六标全拓扑排除](results/R940-no-closed-complement-of-any-topology-can-retain-the-four-unfolding-tips-and-two-middle-marks-at-one-ppm.md)** a143eb02整数全盒：原盘四端两中点初法向与位置、终四点迫材路<7.691且>7.81。含74783d44初U、真双短鼻、窄初环面；禁再仅换补域，换运动或标位。正帽移位绕数≤−2，续验真实端圈。994b7b13全相有限点真控与9215f22c固定g桥仍可用。[全前H](notes/2026-12-10-full-handoff-before-the-topology-independent-six-mark-exclusion.md)保各父及旧证。
+[前H全部真链](notes/2026-12-10-before-the-seven-dimensional-inward-motion-cone-at-the-true-seam.md)。2ec7ce73任拓扑原四端两中点初材路<7.691终>7.81，勿只换补域；994b7b13有限点全相和9215f22c开放桥仍可用。d608a825移差指标、e02c4007反射同二谐、a0933307七维凸包与[真接缝内向锥](results/R940-the-boundary-cone-of-a-positive-radial-disk-must-include-one-prescribed-direction-even-with-only-C2-gluing.md)。
 
-[完整前H](notes/2026-12-10-before-the-simultaneous-reflected-polar-curvature-test.md)保数值父、art、源和硬几何。d608a825正帽无零移差与反射≤−2，等号听同一极点二谐；接新端口。
-
-紧凑q=.076单静帽 c515277c+41fc2771/art16392147265→独格.035568ppm，弦.0404；0a35e86e源deb0253f续512/1024两级与Beta/462789ad两种物理端圈移差在refine-41fc2771串行。手性f349初g与真管，51d4a966/48504706316及b6f3da0f/48509021156为两独立联合线，[后者五步](notes/2026-12-10-the-independent-focal-test-rejects-the-five-step-full-g0-joint-return.md)art16399391440返6ffcc094，独焦1.00727943失于y=√.5，独谱.372021，仅21760足修复。
-
-[整盘七分量同一边权](results/R940-a-single-boundary-mixture-must-reproduce-all-seven-infinitesimal-motions-of-every-interior-cap-point.md)；48533193271/J149105634747已存端圈指标art16399617322，另续实际位置加层。
+48533193271/J149105634747原Beta 462789ad两种端圈全移角art16399617322，后续c515+41fc2771冻g三层.035568ppm保真加512/1024。f349固定真初g之51d4a966/48504706316待回，48509021156/art16399391440返6ffcc094于y=√.5独焦1.00727943独谱.372021，保21760足续。
 
 ## B global：真负肩、圆座耗尽与剩余整帽
 

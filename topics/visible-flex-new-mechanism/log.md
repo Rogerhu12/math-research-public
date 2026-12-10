@@ -357,3 +357,5 @@ B：同一横截Beta口462789ad的全正盘实物搜索，只读原件。比较�
 - C，2026-12-10 11:14 UTC。48532799382已收，192标18,336对首得两离轴标超距1.53%；同一初物实际路径正单独有向核。[完整记录](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。
 
 - 2026-12-10 11:19 UTC A：[整盘七分量同一边权](results/R940-a-single-boundary-mixture-must-reproduce-all-seven-infinitesimal-motions-of-every-interior-cap-point.md)。dY=R(ℒ_W S)，cof S消去欧氏与内在两个Killing导数项，Codazzi给所有七元组合统一内域椭圆不等式。可在抛物齐边取严格相对凸包。需精确等距，不能由C⁰ Gram直接退1ppm。另48533193271已完成原物两类端圈全移角并产art16399617322，余同一g的XYZ精化在跑。
+
+- 2026-12-10 A：[仅C²的内向弱迹](results/R940-the-boundary-cone-of-a-positive-radial-disk-must-include-one-prescribed-direction-even-with-only-C2-gluing.md)；App#86最后403 11:22:25 UTC，全组暂停12分钟后根独验。

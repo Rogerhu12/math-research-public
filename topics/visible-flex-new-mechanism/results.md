@@ -166,3 +166,5 @@
 - [第五球整宏腰的真实位置路径、共同度量必要内距和有向复核](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。
 
 - [整盘七分量同一边权](results/R940-a-single-boundary-mixture-must-reproduce-all-seven-infinitesimal-motions-of-every-interior-cap-point.md)：正帽内任一点的瞬时转向量Y、平移C与Y·C须由同一组全支撑边界权重平均，极点为(N,−N×X,0)。
+
+- [真实接缝七维向内锥](results/R940-the-boundary-cone-of-a-positive-radial-disk-must-include-one-prescribed-direction-even-with-only-C2-gluing.md)：仅全域C²粘接时用分布向内迹，抛物端口上严格二次暴露的方向必须指向规定侧，转斜率孤零也可判。
