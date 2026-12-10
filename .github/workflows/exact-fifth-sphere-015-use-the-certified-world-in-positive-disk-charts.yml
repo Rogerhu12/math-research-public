@@ -1,4 +1,4 @@
-name: Integrate both free spatial tangent components and fit the complete attained macro cap
+name: Fit shared radial ring velocities in both metric windows on the corrected marked cap
 on:
   push:
     paths:
@@ -18,6 +18,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_release_the_entire_positive_terminal_waist_curvature_radius_at_fixed_width_perimeter_and_two_true_macro_marks.py
             /topics/visible-flex-new-mechanism/scripts/r940_close_every_material_latitude_after_rotating_its_true_horizontal_tangent_and_changing_its_physical_height_on_the_new_waist_movie.py
@@ -253,15 +254,23 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406837361/zip" > measured-spatial-centers.zip
           echo "89840bf41c2d6f042c0907c4711ab86d81f9adbf8bd98e5e69c53f0332de895a  measured-spatial-centers.zip" | sha256sum --check
           python -m zipfile -e measured-spatial-centers.zip auxiliary
-      - name: Recover the literal canonical parent jets and fit the integrable spatial tangent of the complete cap
+      - name: Restore verified full-spatial-closure input
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16406499559/zip" > full-spatial-closure.zip
+          echo "d44c49e5aecce42ca43818748c2289d78d6b5aabc88e0c0cc59d0e9b4bae0041  full-spatial-closure.zip" | sha256sum --check
+          python -m zipfile -e full-spatial-closure.zip auxiliary
+      - name: Integrate nonlinear ring center corrections and reprice all three metric entries and contacts
         run: |
           set -eu
           cd topics/visible-flex-new-mechanism/scripts
-          python -m py_compile r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py
-          python r940_close_and_integrate_two_free_spatial_tangent_components_on_every_latitude_of_the_actual_marked_macro_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          python -m py_compile r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py
+          python r940_fit_every_shared_spatial_ring_velocity_and_enforce_both_spectral_windows_on_the_integrated_marked_cap.py "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: whole-sphere-integrable-two-component-spatial-tangent-and-registered-centers-${{ github.run_id }}
+          name: two-sided-center-velocity-and-actual-full-cap-metric-${{ github.run_id }}
           path: responses/
           retention-days: 30
