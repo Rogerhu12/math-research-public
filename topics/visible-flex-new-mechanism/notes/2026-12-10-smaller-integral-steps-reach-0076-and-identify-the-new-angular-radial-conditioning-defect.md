@@ -82,3 +82,26 @@ Another repetition of the same fourteen steps is unwarranted. The next
 input retains the exact accepted field while changing the correction
 basis and oversampled physical equations. These finite failures exclude
 neither a larger well-conditioned space nor the requested complete family.
+
+## New correction from the accepted parent, with complete mode blocks
+
+Source **07d7b8ae3371c41e17447361100fa11a3a1b323d** restores only cde301dd,
+zero-pads the same exact field to K=20, N=288, and calls the already recorded
+complete-block source **dfeb713365dc240f199d2b854fa9c8b6b34e4a7a**. The old
+fourteen-step failed K20 state is not an input.
+
+Each angular mode has its own high-precision inverse block. Mode one also
+contains the beta column and pole row. Arb inversion supplies a numerical
+preconditioner; every Krylov product and complete physical linear residual
+is evaluated on the full 113-bit matrix. The preconditioner is not an
+inverse-function certificate and cannot by itself accept a new cap.
+
+For every nonlinear proposal, the merit includes both the complete retained
+equations and all angular modes at 2N+43 independent radial addresses.
+The latter peak cannot exceed max(.003, twice its current value).
+Thus the former .543 between-address defect cannot be accepted merely
+because the defining-address residual decreases. Final acceptance still
+requires the separate literal closed Cartesian Gram gate of 1e-6 and
+physical Gauss gate .003. Beta remains a construction variable.
+This is a new arithmetic and nonlinear-control experiment; its result
+will be recorded only after the native computation returns.

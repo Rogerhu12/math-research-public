@@ -137,8 +137,8 @@ global bound, and treats its composed position and entire two-jet as the
 next literal field. A new zero material layer is then corrected. Its start
 must reproduce the saved work and guard peaks within 5e-8 before new steps.
 
-For a prior map (eta), the new physical evaluation is exactly
-(F_{mathrm{old}}circeta). The source includes both chain-rule Hessian
+For a new map \(\eta\), the new physical evaluation is exactly
+\(F_{\mathrm{old}}\circ\eta\). The source includes both chain-rule Hessian
 terms: contraction of the old physical Hessian with the two map tangents,
 and contraction of the old physical gradient with the map Hessian.
 It saves every individual coefficient layer in the actual final NPZ.
