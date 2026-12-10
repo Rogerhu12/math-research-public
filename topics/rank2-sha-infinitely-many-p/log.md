@@ -115,3 +115,5 @@
 2026-12-10 17:01:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1643。次数p的第一旋转矩阵由原Cassels–Tate配对确定；更深实际算子读出原全部截断Smith指数。
 
 2026-12-10 17:01:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1644。整座塔的辅助迹零商主部是自由有限模；实际交替型Pfaffian非零恰等于原主部有限且长度小于深度的两倍。
+
+2026-12-10 17:04:15 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1638补证：Many true mixed traces and the original residual group。长Kummer轨使许多斜率的真实Heegner迹非挠并限制其指数。原Selmer维四时，指定混合商的主部为两条剩余线，原p挠在一个共同合成域消失。
