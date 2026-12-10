@@ -223,3 +223,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两真正帽任意有限点全张量同时插值](results/R634-exact-simultaneous-tensor-interpolation-on-both-true-receiving-rims.md)，任意有限点及全部镜轴精确匹配，全环相对谱对数误差任意小；曲率界与点数无关，帽内回到原接收盘。
 
 - **已证明** [R634 两真同谱帽的径向控制稠密性](results/R634-the-complete-rim-variations-of-the-actual-relative-spectrum-disks.md)，任一解析小极段的径向度量调节在定谱相位上稠密至空间闭角的唯一可能一行；有限独立观测局部实达。
+
+- **已证明** [R634 实际接收盘非零临界误差下界](results/R634-a-uniform-quantitative-alternative-at-a-stationary-receiving-disk.md)，在可变全谱及解析极区径向调节下，任何未配准的驻点框架两项均方根误差>.01837；0<D≤.009有定量下降方向。
