@@ -1,0 +1,366 @@
+{
+  "schema": "q151-H080-free50-measured-K32-parent-control-access-v1",
+  "registration": [
+    "parameters/access_H080_free50_native_controls_from_the_measured_K32_reference_4f20805d.json",
+    "d16b7172245b84867f9efb0104f17600721aa67032e896f78595dc04e83ddd0b"
+  ],
+  "run_id": 48449894208,
+  "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+  "run_attempt": 1,
+  "verified_reference": true,
+  "measured_sample": {
+    "parent": "cfd95b65becadb8b38053829aae1f26b3987ff527aaa6977263ed308f0bb4dec",
+    "native_capture": "800623b57c056e7a8238c6802e3b61c43e2a3956d338da25d266685fa4fd4442",
+    "native_array_count": 84,
+    "shell_size": 639,
+    "allowed": 633,
+    "native_coordinate_hashes": {
+      "q": "097373f84f8073772f69eaad678e98a64fd40612fd5f850135e9528aa19b17e0",
+      "u": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+      "side": "bf082a8dd4228fae480016812bfffa12d4bbe3aa63afdf2d60dbc30042366088",
+      "w": "31a0d35aeb5be5057fa39ff0d6a42181e65bb0e4dc05ded65c3b37de2c68d825",
+      "y0": "88d8099f89f64196117dd4d34168d3b812d27db7da0b45ed5b1da3b620f22368"
+    },
+    "historical_x": "12baef9eb878e9dabc0f0c9f262d4fe57b03a538f5b9ffb013e068294a2eb998",
+    "historical_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "upper_rows_relative_estimate": [
+      1.880984034631613e-15,
+      1.881181493382905e-15,
+      1.883760019233248e-15,
+      1.7998576183515573e-15,
+      1.7998420659571187e-15,
+      1.7929525863554847e-15
+    ],
+    "upper_times_W_inf": 9.43689570931383e-16,
+    "independent_native_jet_samples": [
+      {
+        "chart": "shoulder",
+        "side": 1,
+        "q": [
+          0.0395229722832211,
+          1.915334196399327
+        ],
+        "indices_u": [
+          3,
+          39,
+          64,
+          94,
+          123
+        ],
+        "normalized_27_relative_L2": [
+          2.2251720407602435e-16,
+          2.8766600623190854e-16,
+          2.9984868860356086e-16,
+          1.0764042030904473e-15,
+          4.7338302494094364e-15,
+          9.778834808382812e-15,
+          1.576655367434347e-14,
+          3.269067086658784e-14,
+          2.7064166234640086e-14,
+          2.83336170770582e-14,
+          1.78958121365394e-14,
+          1.284709060581379e-14,
+          2.9112788909226607e-14,
+          2.523391204536948e-14,
+          1.9788314906780992e-14,
+          3.268135503170933e-14,
+          2.912982500022084e-13,
+          8.910921389710937e-13,
+          7.441599124962132e-13,
+          3.064582601094823e-13,
+          1.3914117238041624e-13,
+          2.0453520815067588e-13,
+          4.443887927342669e-13,
+          3.5414550321019217e-13,
+          3.499985323431989e-13,
+          2.1969618593239798e-13,
+          1.8396114657739286e-13
+        ]
+      },
+      {
+        "chart": "shoulder",
+        "side": -1,
+        "q": [
+          0.0395229722832211,
+          1.915334196399327
+        ],
+        "indices_u": [
+          3,
+          39,
+          64,
+          94,
+          123
+        ],
+        "normalized_27_relative_L2": [
+          2.186839214096594e-16,
+          2.8766600623190883e-16,
+          2.998319143238497e-16,
+          1.0764019807712694e-15,
+          4.733858388315445e-15,
+          9.779240635289626e-15,
+          1.5766743182130655e-14,
+          3.2690178754080176e-14,
+          2.7064742853072377e-14,
+          2.8332603040189348e-14,
+          1.789334409008288e-14,
+          1.2845394666524395e-14,
+          2.910504135202941e-14,
+          2.5220460551025396e-14,
+          1.9785299669385442e-14,
+          3.268086801260772e-14,
+          2.912920294402248e-13,
+          8.910507364147645e-13,
+          7.441280601927961e-13,
+          3.0641733963259213e-13,
+          1.391386195214687e-13,
+          2.0455226661009665e-13,
+          4.443534595627333e-13,
+          3.5414047883966135e-13,
+          3.5009117270952517e-13,
+          2.1969164410998572e-13,
+          1.8395815482362182e-13
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": 1,
+        "q": [
+          0.032450932023744564,
+          0.26254906797625543
+        ],
+        "indices_u": [
+          3,
+          39,
+          64,
+          94,
+          123
+        ],
+        "normalized_27_relative_L2": [
+          1.095860349711061e-16,
+          1.0843661987294608e-16,
+          8.116922035039653e-17,
+          7.38481973486359e-15,
+          3.152483162144291e-14,
+          1.9489934960900286e-13,
+          2.305115444080461e-13,
+          2.4271505056250354e-13,
+          2.1580260069691906e-13,
+          2.035527031448427e-13,
+          2.5669299144748243e-13,
+          2.882738412187911e-13,
+          5.477545708449287e-13,
+          9.882885011126399e-13,
+          3.999770124726815e-12,
+          3.12144723549045e-11,
+          4.801504689826331e-10,
+          1.6840906855535077e-09,
+          2.7354725630148344e-09,
+          2.7569656964946477e-09,
+          1.956266048454822e-09,
+          2.3703078738594524e-09,
+          3.738986714575939e-09,
+          3.083348243463345e-09,
+          2.171902669970773e-09,
+          9.41209574687807e-10,
+          1.462271449718819e-09
+        ]
+      },
+      {
+        "chart": "cap",
+        "side": -1,
+        "q": [
+          0.032450932023744564,
+          0.26254906797625543
+        ],
+        "indices_u": [
+          3,
+          39,
+          64,
+          94,
+          123
+        ],
+        "normalized_27_relative_L2": [
+          9.755145901175661e-17,
+          1.0843661987294638e-16,
+          8.114801762650152e-17,
+          7.384827541697644e-15,
+          3.152544656582919e-14,
+          1.9490083968597866e-13,
+          2.305461658171728e-13,
+          2.427243564874443e-13,
+          2.158205570521108e-13,
+          2.0353086131259514e-13,
+          2.56702766864616e-13,
+          2.8872614697581634e-13,
+          5.48076934463554e-13,
+          9.882083717258717e-13,
+          3.9983111084206736e-12,
+          3.121569667226836e-11,
+          4.800796947327438e-10,
+          1.6840858213173847e-09,
+          2.736676216979258e-09,
+          2.7595077426982445e-09,
+          1.9578125401194685e-09,
+          2.372760438650785e-09,
+          3.743188630244173e-09,
+          3.087442507959926e-09,
+          2.172024298555893e-09,
+          9.414218663930474e-10,
+          1.4624397085747255e-09
+        ]
+      }
+    ]
+  },
+  "physical_parent": "034ca6092a633f7bf39920fa2a5013cdd6858bc0538185ecb4076cd602d43d08",
+  "source_matrix": [
+    "d1fe39eaa71d2fff7071c745004244f961941027d20b45c93a59210788b45c51",
+    "3e2b43df9bcba29aa984f29e245d52fd4f3d1bc62913515e6d550610f403c3c9",
+    "091c07b72db5470b20feb9d1fa8915fe7204f496238a59b591a81424f92287cd"
+  ],
+  "historical_frame": [
+    "results/runs/47299891983/extension-1-contact-H080-fixed-free-three-real-fields-material-phase-source-and-force/output/frames.json",
+    "265b67e5d250974676385f84bd961fc25c19777baede3e55a4e2c7f1be690c65"
+  ],
+  "original_A_registration": "6a3dbc071206fb3f6cdaa52d5263750d46807f2afc47bb2fd8be5aa6d4ae18c4",
+  "K32_to_native_rows": "33e5d636de6b59f1bad9d653a65c3eedb6e2d34cfff72498b62fd2d50d1e7de2",
+  "true_native_W": "5a24d483187b4b735cc638bc2ef8ffafb80bac2296db0417a4e5aa1952b83b41",
+  "true_native_H0": "4f6e3f47a398ecb597ced5bba7dec98628cd097eb054f4a22b81eb1ff6cefddd",
+  "measured_restrictions": [
+    {
+      "source": [
+        "results/runs/47533966593/extension-1-contact-H080-fixed-free-out50-actual1449-to1653-K28-K32-fine-kp256/output/natural_radial_frame.json",
+        "02320c9046564ecd3673d3fc6693268f1717fae4f895bdb289533df44912c48b"
+      ],
+      "coordinate_map": [
+        "scripts/contact_H080_fixed_free50_phase_K32_chart_4f20805d.py",
+        "93d8f5c3d3a900e4a6e124b17129f59095df2fd40a0ca3ce071ab45e1345ef64"
+      ],
+      "dimensions": [
+        1455,
+        1659
+      ],
+      "measured_relative_Frobenius": 0.0,
+      "restricted_norm_Frobenius": 30.430819782382706,
+      "accumulated_absolute_Frobenius": 1.4882333549670311e-152
+    },
+    {
+      "source": [
+        "results/runs/47515027741/extension-1-contact-H080-fixed-free-out50-actual1245-to1449-K24-K28-fine-kp256/output/natural_radial_frame.json",
+        "e0f7efeac094770e7a27a15a18097d813cc2d3acf80b353fc049e883ffa6fffe"
+      ],
+      "coordinate_map": [
+        "scripts/contact_H080_fixed_free50_phase_K28_chart_4f20805d.py",
+        "989c0eeb0409ae68a8f636404c240c19857e061c6ef7435ccc0db8d8f5a8fa7a"
+      ],
+      "dimensions": [
+        1251,
+        1455
+      ],
+      "measured_relative_Frobenius": 0.0,
+      "restricted_norm_Frobenius": 30.04441152396599,
+      "accumulated_absolute_Frobenius": 2.881965566907841e-152
+    },
+    {
+      "source": [
+        "results/runs/47501539093/extension-1-contact-H080-fixed-free-out50-actual1041-to1245-K20-K24-fine-kp256/output/natural_radial_frame.json",
+        "91b9b0651ca77e2b83ad2c850c482420f8c176e99639cff36d6542e4ecd65e3a"
+      ],
+      "coordinate_map": [
+        "scripts/contact_H080_fixed_free50_phase_K24_chart_4f20805d.py",
+        "d8823ddfa8f81112be900a8b3d1455251205cf06c46ac062326bbb169f811c0d"
+      ],
+      "dimensions": [
+        1047,
+        1251
+      ],
+      "measured_relative_Frobenius": 0.0,
+      "restricted_norm_Frobenius": 29.81528312540106,
+      "accumulated_absolute_Frobenius": 4.174304701322427e-152
+    },
+    {
+      "source": [
+        "results/runs/47491015309/extension-1-contact-H080-fixed-free-out50-actual837-to1041-K16-K20-fine-kp256/output/natural_radial_frame.json",
+        "9bd40c9dab986d8b1bbaca5f5bafcb3c2be538f0dbe32d5a950d7d2356191eb3"
+      ],
+      "coordinate_map": [
+        "scripts/contact_H080_fixed_free50_phase_K20_chart_4f20805d.py",
+        "f3d70d1e96a1f5dddaa4c03897e2002b5435ebb576adf7d976188ccc658a16e0"
+      ],
+      "dimensions": [
+        843,
+        1047
+      ],
+      "measured_relative_Frobenius": 0.0,
+      "restricted_norm_Frobenius": 27.551960472266835,
+      "accumulated_absolute_Frobenius": 5.356586984897571e-152
+    },
+    {
+      "source": [
+        "results/runs/47469652850/extension-1-contact-H080-fixed-free-out50-actual633-to837-same-phase-finer-pads-kp256/output/natural_radial_frame.json",
+        "93133ea64cc2948e3a327cf1fea8ffbacedcbbbd668d1d7a637d2a87d5ed75af"
+      ],
+      "coordinate_map": [
+        "scripts/contact_H080_fixed_free50_phase_K16_chart_4f20805d.py",
+        "600d0d6ae81eba6929baf479f35bc0e1b92875815e7a45fe3aef973001728d2d"
+      ],
+      "dimensions": [
+        639,
+        843
+      ],
+      "measured_relative_Frobenius": 1.1528890437736327e-17,
+      "restricted_norm_Frobenius": 21.692617799518764,
+      "accumulated_absolute_Frobenius": 2.5009181392508724e-16
+    }
+  ],
+  "K32_restricted_A": "e2217471028ddd3dd6460c5b49062485d714e6df085ebdd4a43174cca05de616",
+  "historical_endpoint": [
+    "results/runs/47344338146/extension-1-contact-H080-fixed-free50-true-phase-G5-force-continuation/output/fields/h080-fixed-free-10/terminal.json",
+    "fd7962d1856b657c5b7367d8eea5719e63dfa7f4b1b4f3f1918f13d4dd39175a"
+  ],
+  "historical_sample": [
+    "results/runs/47398014025/extension-1-contact-H080-fixed-free-out50-true-material-633-finer-fingertips/output/captured_native_replay.json",
+    "99b18446c7b8d44159f9640a6858fd8ad669887bd502b0deb216c212aa24f1af"
+  ],
+  "historical_x_d": [
+    "12baef9eb878e9dabc0f0c9f262d4fe57b03a538f5b9ffb013e068294a2eb998",
+    "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb"
+  ],
+  "historical_x_d_arrays_read": false,
+  "historical_gradients_reread": false,
+  "actual_native_control": "e2217471028ddd3dd6460c5b49062485d714e6df085ebdd4a43174cca05de616",
+  "actual_row_norms": [
+    2.3903136597246886,
+    2.3858110133286345,
+    2.328532677791306,
+    10.64185210663113,
+    10.648899357427625,
+    15.069632881966234
+  ],
+  "actual_row_difference_from_K32": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "arithmetic_allowance": [
+    4.2460500177637935e-15,
+    4.238051711042762e-15,
+    4.136304947961566e-15,
+    1.8903726773500172e-14,
+    1.8916245205651495e-14,
+    2.6769045437131627e-14
+  ],
+  "original_row_relative_upper_estimates": [
+    1.880984034631613e-15,
+    1.881181493382905e-15,
+    1.883760019233248e-15,
+    1.7998576183515573e-15,
+    1.7998420659571187e-15,
+    1.7929525863554847e-15
+  ],
+  "historical_A_array_read": false,
+  "historical_A_raw_matches_actual": false,
+  "estimate_scope": "Finite-arithmetic control-row consistency budget in the original 2e-10 check"
+}
