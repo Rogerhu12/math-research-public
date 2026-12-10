@@ -35,3 +35,13 @@
 本次实际同步：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：cardano_inverse_second_jet
+
+**R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact**（已证明）：[完整证明](results/R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact.md)。K=k₂=M 的每个原整 J：任一 q∤6p 真三次接触若 v_q b≡−v_q J 则两侧均正秩。任一秩零的实际 c 本身必在 27 个 2^i3^jp^k 立方类内。以二阶微分、Frobenius 饱和子束和 5 处 Cartier 清掉小特征例外。
+
+核对右标记与 CM 切向、Welters (2.12)、行列式次数同余和同分量消五次系数。底稿 cd8eb507a3f87bdd07bf70b6f1e4152c6600b508。 终端离线，job 149135279393 公库实际拉取和规则检查步骤已成功，私库步骤日志开放后补录精确提交。最新 main 两 README 已核。
+
+本次实际同步：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

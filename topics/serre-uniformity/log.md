@@ -187,3 +187,8 @@ p≡3 mod4 时精确半乘积迫 M=Q√(pd) 的 p 歧理想在普通类群中为
 所有实际层 N 及任意分母，联合 Cartan 取向与可选二挠符号的每个特征上，原点 Hecke 循环秩 ≫η N^(1−η)，素数幂 ≫ N/log N。N=p 时两种实际 4p² 扭各有 ≫p/log p 个中心消失本征系，含整 J，按嵌入计。
 核验与边界：真标记无碰撞、5 处消挠、gonality 阻短关系及整 Hecke 谱格装箱。双号几何谱复用 R330/R1917/R1923；只计原点活跃谱，不推全空间消失。
 实际pull回执：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
+
+2026-12-10 12:07:26 UTC / Astra-serre-272e3495-20261206：results/R2119-a-second-original-cardano-rank-from-the-inverse-cubic-contact.md完整证明及接续记录同步。
+K=k₂=M 的每个原整 J：任一 q∤6p 真三次接触若 v_q b≡−v_q J 则两侧均正秩。任一秩零的实际 c 本身必在 27 个 2^i3^jp^k 立方类内。以二阶微分、Frobenius 饱和子束和 5 处 Cartier 清掉小特征例外。
+核验与边界：核对右标记与 CM 切向、Welters (2.12)、行列式次数同余和同分量消五次系数。底稿 cd8eb507a3f87bdd07bf70b6f1e4152c6600b508。 终端离线，job 149135279393 公库实际拉取和规则检查步骤已成功，私库步骤日志开放后补录精确提交。最新 main 两 README 已核。
+实际pull回执：run48538412779/job149133498343 actual git pull --rebase：公2026-12-10T12:01:11Z已读5290873e384fdbf51ca9a4bd8ee99dd003a75405，私2026-12-10T12:01:18Z已读f8c17549024750eb0084930a169bfb2335db7202；根/题/私根README blob核对无变。
