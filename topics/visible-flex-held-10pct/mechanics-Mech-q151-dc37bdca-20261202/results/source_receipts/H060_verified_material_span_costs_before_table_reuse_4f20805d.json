@@ -1,0 +1,70 @@
+{
+  "files": [
+    [
+      "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/H060_F51_original_paired_material_timing.json",
+      54787,
+      "10700240dcc2f44ad399ad0b6ac8f2816dc5844b3b29d9ad86bce3297191ba4e"
+    ],
+    [
+      "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+      35157,
+      "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+    ],
+    [
+      "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/actual_H060_original_paired_tile_contributions_and_pending_work.json",
+      8571,
+      "7e4b3984368245ca956c21904792a41117786ab206b9f73a20078ee84765d138"
+    ]
+  ],
+  "old_ordinal_range": [
+    23,
+    151
+  ],
+  "group_seconds": 1827.1119249870003,
+  "packed_seconds": 0.5507367160030299,
+  "to_save_after_packing_seconds": 1.9345613900013632,
+  "write_share": 0.0013602330935594301,
+  "rep_per_tile": [
+    9597,
+    3
+  ],
+  "actual_means_per_16": [
+    23.2483111399375,
+    23.020823209125012,
+    18.238389996812487,
+    10.304711834937507,
+    9.937459000062518,
+    9.833555909499978,
+    9.802036362625017,
+    9.808192283874973
+  ],
+  "least_squares_single_split": {
+    "first_new_index": 65,
+    "before": {
+      "count": 42,
+      "min": 22.90091805300017,
+      "mean": 23.107245687904772,
+      "median": 23.090368064999893,
+      "max": 23.40508075400021,
+      "SSE": 0.9021830359987171
+    },
+    "after": {
+      "count": 86,
+      "min": 9.759456386000238,
+      "mean": 9.960364615093017,
+      "median": 9.841543469999579,
+      "max": 10.41512269399982,
+      "SSE": 4.334211578884954
+    },
+    "sse": 5.236394614883671
+  },
+  "later_eight_different_run": {
+    "count": 8,
+    "min": 7.201758894999784,
+    "mean": 7.2604111312500095,
+    "median": 7.227634498000043,
+    "max": 7.434387135000179,
+    "SSE": 0.04708282976057474
+  },
+  "caution": "Different runs / locations. Not a speed-up estimate. No shell integration."
+}

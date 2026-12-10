@@ -1,0 +1,18 @@
+{
+  "name": "H060-F51-preserve-original-paired-material-lane-159-872",
+  "script": "measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/measure_H060_F51_original_material_lane_159_872_4f20805d.json",
+    "--plan-sha256",
+    "2f696c00c9d2a0ee3164561d235c4c10633d8aeb4ffc5efe3de15634b8b8ec6f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270"
+  ]
+}

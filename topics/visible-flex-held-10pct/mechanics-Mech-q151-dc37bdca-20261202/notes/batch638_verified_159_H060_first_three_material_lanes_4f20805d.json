@@ -1,0 +1,435 @@
+{
+  "R66": {
+    "source": {
+      "file": [
+        "results/runs/48435283307/extension-16-rules-refresh/output/rules.json",
+        1548,
+        "2edf261ef2a5ef729363721b6df91af9d23bfdd1905d9de7460f961d960cf7a3"
+      ],
+      "git_blob": "34499298ef1f6afdd86e2ec7484e902a0177432c",
+      "ref": "6da6aa19db0a71a499b2899f1980467bbf0fd39b"
+    },
+    "run": 48435283307,
+    "job": 149065159639,
+    "attempt": 16,
+    "pulls": [
+      [
+        "Rogerhu12/math-research-public",
+        "2026-12-10T10:07:13.284359+00:00",
+        "9c0e9f14fb2cc5997f973c9ae5a2ff0a3492a501",
+        "b9484a599d60e395cafa7258690df32bca330fc2"
+      ],
+      [
+        "Rogerhu12/math-research",
+        "2026-12-10T10:07:17.284138+00:00",
+        "4845f2a138d7878174c3cb4cbf5e4037ca916263",
+        "f91824ac60d4bc6180e9920d249caacfde83f714"
+      ]
+    ],
+    "rules_changed": false
+  },
+  "readers": [
+    [
+      48517873136,
+      149052726323,
+      "read-H060-original-paired-measurements-after-628"
+    ],
+    [
+      48517873136,
+      149052726361,
+      "read-H080-free265-resume-step-0003-and-1937-paired-tiles"
+    ]
+  ],
+  "H080_free265": {
+    "readback": [
+      {
+        "file": [
+          "results/runs/48517873136/extension-1-read-H080-free265-resume-step-0003-and-1937-paired-tiles/output/H080_later_parent_0003_0000.json",
+          4229,
+          "df44f062e0b7630861da8299ba96ed281dd66202a89ff51225852b68041c14fd"
+        ],
+        "git_blob": "473f2492463e6834e71aff8bf6cfea07e09e8b91",
+        "ref": "6da6aa19db0a71a499b2899f1980467bbf0fd39b"
+      },
+      {
+        "file": [
+          "results/runs/48517873136/extension-1-read-H080-free265-resume-step-0003-and-1937-paired-tiles/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+          37418,
+          "d77ad3f63c326e62a7cf1891cf49783cdd1ce1fc19bc61c86e41dc03a1fce029"
+        ],
+        "git_blob": "4a3479dde4298d20d26d7c574004929c8541e5c9",
+        "ref": "6da6aa19db0a71a499b2899f1980467bbf0fd39b"
+      },
+      {
+        "file": [
+          "results/runs/48517873136/extension-1-read-H080-free265-resume-step-0003-and-1937-paired-tiles/output/restore_H080_neighbour_new_coordinates_field_and_material_searches.json",
+          2065,
+          "a901298ac7af5ecb8e3025951eaea7263d8e95969b6fdd63141f8b1bf936a1dc"
+        ],
+        "git_blob": "01c95dcfe19d79d1e5b505d0dc6579c6163a2ff1",
+        "ref": "6da6aa19db0a71a499b2899f1980467bbf0fd39b"
+      }
+    ],
+    "anchor": [
+      "search/states/ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95.npz",
+      100500,
+      "ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95"
+    ],
+    "retained": {
+      "available": true,
+      "index": 3,
+      "original_decisions_retained": true,
+      "original_state": [
+        "search/states/ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95.npz",
+        100500,
+        "ffba45c5eaaffa29600ff6729999d80b331445ccb653b9147de73e8ac3295b95"
+      ],
+      "qualified_replays": 0,
+      "records": [
+        [
+          "H080_later_parent_0003_0000.json",
+          4229,
+          "df44f062e0b7630861da8299ba96ed281dd66202a89ff51225852b68041c14fd"
+        ]
+      ],
+      "registration": [
+        "parameters/H080_free265_registered_parent_0003_and_pending_material_4f20805d.json",
+        "d57f7675d237d9c64a3c136e4a29cf041a42a8dd0a5c7dbd0baccbe3d1c6a72a"
+      ],
+      "work": [
+        "search/step_0003/group_000/work.npz",
+        50950,
+        "d45ce2c923e135111a4ba3685f9217ce825ba9dd7bbf29afbe45ceba969b1261"
+      ]
+    },
+    "recovery": "No accepted replay from 629. The retained actual trial was used by 635 under its separately recorded recovery policy."
+  },
+  "H060": {
+    "readback": [
+      {
+        "file": [
+          "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/actual_H060_original_paired_tile_contributions_and_pending_work.json",
+          8571,
+          "7e4b3984368245ca956c21904792a41117786ab206b9f73a20078ee84765d138"
+        ],
+        "git_blob": "6358b8c37b28e197dccf191143fcbb341355fc03",
+        "ref": "13fca46a776be111d11461865d051fbe24e0c9f0"
+      },
+      {
+        "file": [
+          "results/runs/48517873136/extension-1-read-H060-original-paired-measurements-after-628/output/restore_H060_original_ordered_pending_material_contributions.json",
+          4096,
+          "4de3bbeb3c2999e0b2f70e4ca12e4a955445ca011f2cdfc03e04b39e88abbd1e"
+        ],
+        "git_blob": "e6d32b101155d8d0ff52b16525468e29710ced3c",
+        "ref": "13fca46a776be111d11461865d051fbe24e0c9f0"
+      }
+    ],
+    "physical_archive": {
+      "archive_bytes": 766505,
+      "archive_id": 16390601213,
+      "archive_name": "q151-extension-48510694681-1-H060-F51-measure-original-paired-tiles-151-to-158",
+      "archive_sha256": "39a47742d1b81e5b9d2f7aea8c874369f10ac7e6a6f3767340409f92b6168a9c",
+      "job_id": 149027960649,
+      "run_id": 48510694681,
+      "source_commit": "be91673e8f4db234273c314d51e53313f31e99c0"
+    },
+    "actual_coverage": [
+      151,
+      159
+    ],
+    "verified_pending": [
+      "ordered_work/work.npz",
+      69584,
+      "feb98bb7131bcd95dade026b284096f74e596c26d48904e396fc356a50f887e6"
+    ],
+    "physical_manifest": {
+      "file": [
+        "results/runs/48510694681/extension-1-H060-F51-measure-original-paired-tiles-151-to-158/output/H060_paired_contributions.json",
+        2487,
+        "8799e1f13453c510fd18c3950e33a8d827351f45cbd66fb2b80f64e32380d64a"
+      ],
+      "git_blob": "21164628af555715adb9b7fcbf96587a9f1433ba",
+      "ref": "a8404b63543f90e189432e59f90f1178afc8db80"
+    },
+    "physical_integrations_by_reader": 0,
+    "ordered_replay": {
+      "accepted_steps_added": 0,
+      "contribution_archives": [
+        {
+          "archive": {
+            "archive_bytes": 766505,
+            "archive_id": 16390601213,
+            "archive_name": "q151-extension-48510694681-1-H060-F51-measure-original-paired-tiles-151-to-158",
+            "archive_sha256": "39a47742d1b81e5b9d2f7aea8c874369f10ac7e6a6f3767340409f92b6168a9c",
+            "job_id": 149027960649,
+            "run_id": 48510694681,
+            "source_commit": "be91673e8f4db234273c314d51e53313f31e99c0"
+          },
+          "covered_stop": 159,
+          "execution": {
+            "attempt": 1,
+            "case": "H060-F51-measure-original-paired-tiles-151-to-158",
+            "request": [
+              "parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+              "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43"
+            ],
+            "run_id": 48510694681,
+            "source_commit": "be91673e8f4db234273c314d51e53313f31e99c0"
+          },
+          "first": 151,
+          "manifest": [
+            "H060_paired_contributions.json",
+            2487,
+            "8799e1f13453c510fd18c3950e33a8d827351f45cbd66fb2b80f64e32380d64a"
+          ]
+        }
+      ],
+      "current_and_direction": {
+        "current": [
+          "search/current.json",
+          204,
+          "998df24eadbce72324c4a76c8922ddb18145ee22bec2458e0d073ea4c6018c4f"
+        ],
+        "direction": [
+          "search/directions/0.npz",
+          67205,
+          "d107114cc573fb340580111a087ab00ad6a404a8c1caacf0ef0b2ce7d698ab2b"
+        ]
+      },
+      "done": 159,
+      "folded": 8,
+      "group_identity_sha256": "8880da15c4405623dd913c918a87bbfb4f4326c6e4194f1efed2204b138727b4",
+      "initial_work": [
+        "search/step_0000/group_000/work.npz",
+        69543,
+        "483342bb7e5f32922c5110d2e4aab83af359fd54ad759adc1e002e613436ec7c"
+      ],
+      "new_material_integrations": 0,
+      "output_work": [
+        "work.npz",
+        69584,
+        "feb98bb7131bcd95dade026b284096f74e596c26d48904e396fc356a50f887e6"
+      ],
+      "parent": {
+        "done": 151,
+        "readback": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+          35157,
+          "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+        ],
+        "work": [
+          "search/step_0000/group_000/work.npz",
+          69543,
+          "483342bb7e5f32922c5110d2e4aab83af359fd54ad759adc1e002e613436ec7c"
+        ]
+      },
+      "physical_decision": null,
+      "schedule": {
+        "angular": {
+          "dtype": "<f8",
+          "sha256": "113076239e12821681e885465c32eda9219f0dadf09e5bd8a122ea8876f23c80",
+          "shape": [
+            8192
+          ]
+        },
+        "count": 4436,
+        "rows_sha256": "fa47ced6d30b2278fc0ac369dfb0c136383b925b85cc2b3272d5b9e7bd32f2f4",
+        "size": 4227
+      },
+      "schema": "q151-H060-ordered-paired-tile-contributions-v1/ordered-fold",
+      "start": 151
+    },
+    "accepted": 0,
+    "policy": "Independently registered disjoint lanes. Within a lane, save original tile data in sections of at most 128. Neither sections nor lanes decide a trial. Use the original ordinal order for each contribution when reassembling.",
+    "planned": {
+      "range": [
+        [
+          159,
+          872
+        ],
+        [
+          872,
+          1585
+        ],
+        [
+          1585,
+          2298
+        ],
+        [
+          2298,
+          3011
+        ],
+        [
+          3011,
+          3724
+        ],
+        [
+          3724,
+          4436
+        ]
+      ],
+      "expected_sections": 36,
+      "remaining": 4277
+    },
+    "scheduled_this_batch": [
+      [
+        159,
+        872
+      ],
+      [
+        872,
+        1585
+      ],
+      [
+        1585,
+        2298
+      ]
+    ],
+    "plans": [
+      [
+        "parameters/measure_H060_F51_original_material_lane_159_872_4f20805d.json",
+        3080,
+        "2f696c00c9d2a0ee3164561d235c4c10633d8aeb4ffc5efe3de15634b8b8ec6f"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_159_872_4f20805d_job.json",
+        499,
+        "e29417dfd03b6115bfb158b3ea0c61d6c290896dcd0e3a911426bc2aa6c789a6"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_872_1585_4f20805d.json",
+        3092,
+        "eee9e11f643f3ab31e60eaf959ab1156b9e14c08e8dca9d0c0aa81f2dcc44e53"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_872_1585_4f20805d_job.json",
+        501,
+        "153b3fdd8b1ac802f0526f365e52a90934e3681e97eb56e4ef21712259e145de"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_1585_2298_4f20805d.json",
+        3094,
+        "bc6cd2f616821fe9e567d3f85c1d5e368efcbf2d17130a3e5ada3c741eac0753"
+      ],
+      [
+        "parameters/measure_H060_F51_original_material_lane_1585_2298_4f20805d_job.json",
+        503,
+        "a0075b3972904724463279ad8af390b3d9714245813796680e0604b7d74a0436"
+      ]
+    ],
+    "code": [
+      [
+        "scripts/store_and_verify_H060_original_paired_tile_spans_in_single_execution_banks_4f20805d.py",
+        8419,
+        "874201ff55c032e65c38a3b6193086bd52f62713c75ee0a6557f4225c3b5b58a"
+      ],
+      [
+        "scripts/measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
+        17688,
+        "cfd7d5d4c6f1621c4da945aed7a0d97a0f6d309c6d81f5b43a77a4e02358bb39"
+      ],
+      [
+        "scripts/read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+        13327,
+        "00b1c75bd63515c60f3891afe4023281749d733947d316b9e484611d788f6ed3"
+      ]
+    ],
+    "bridges": [
+      [
+        "scripts/measure_registered_H060_F51_paired_tile_ranges_from_the_complete_saved_request_4f20805d.py",
+        5046,
+        "667032551010a10dc5cb69131047d6dc81248d084694c20bbde4c50bbe7ab37e"
+      ],
+      [
+        "scripts/measure_H060_F51_paired_ranges_in_the_original_stream_at_the_two_signed_points_4f20805d.py",
+        13354,
+        "ea60f4a743e90b30f16673f08ffc8139f5c6328949411966060b7f812f173318"
+      ],
+      [
+        "scripts/read_H060_F51_independent_paired_tiles_and_original_ordered_pending_work_4f20805d.py",
+        11459,
+        "562ad49c9dc576e860c53f943372b1466330df1e7918996453dfe2168480f990"
+      ]
+    ],
+    "first3_range": [
+      159,
+      2298
+    ],
+    "all_physical_acceptance_pending": true,
+    "original_registered_sources": [
+      {
+        "file": [
+          "scripts/store_and_verify_H060_original_paired_tile_spans_in_single_execution_banks_4f20805d.py",
+          8419,
+          "874201ff55c032e65c38a3b6193086bd52f62713c75ee0a6557f4225c3b5b58a"
+        ],
+        "git_blob": "019f5594696c431fe51afbc6808371c4fcf65f87",
+        "ref": "93325189811b1619dc50608e8a8f10d51a698317"
+      },
+      {
+        "file": [
+          "scripts/measure_H060_F51_consecutive_paired_material_spans_in_one_original_stream_4f20805d.py",
+          16110,
+          "dfc89b924126276b8b94efd5168f0010d0d322bc788ef2ebdc76d7cfa1cfb57a"
+        ],
+        "git_blob": "e8eed8f6321499b8dd04e6c369c2ce0cfa02bec1",
+        "ref": "93325189811b1619dc50608e8a8f10d51a698317"
+      },
+      {
+        "file": [
+          "scripts/read_H060_F51_sparse_measured_spans_and_original_tile_banks_4f20805d.py",
+          13327,
+          "fcd8512d2768d8fe69ed98d7c975b6f22e5e1af302de96c7c7dabd4ad79abadd"
+        ],
+        "git_blob": "cdbea00cab4128838f49d855194f0bd3c8de3583",
+        "ref": "93325189811b1619dc50608e8a8f10d51a698317"
+      }
+    ],
+    "reuse": {
+      "prior": {
+        "file": [
+          "results/runs/48506522938/extension-1-read-H060-F51-615-committed-paired-work-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+          35157,
+          "5162be1947c4e136f9b5fc3b5f352d9431eaa285a8d0e96da162b0e28c52e2cf"
+        ],
+        "git_blob": "4cab37ead2926ccf2d3dfa681405140ebffc90ec",
+        "ref": "09611e023a599e1bec694642aa3dd982219cc212"
+      },
+      "observations": {
+        "hits": 1228416,
+        "misses": 384,
+        "group_seconds": 1827.1119249870003
+      },
+      "source": {
+        "file": [
+          "scripts/reuse_H040_original_Fourier_tables_within_one_shoulder_angle_grid_4f20805d.py",
+          7703,
+          "1525a47fc8815a3d422b2438c3d2f28523ce2857b815cfaf20009420a75bcbb6"
+        ],
+        "git_blob": "746ed9cb8acd195f7b68dacdb4893521647beedc",
+        "ref": "dfb1e1a1dfcac757d7d8eaec8c781ac40a31e763"
+      },
+      "geometry_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "scope": "Per live psi only. Identical original Fourier terms, at most four arrays. Values discarded when psi changes. The signed spline cache remains in force.",
+      "instrumentation": "Per-section wall time and original stream.block duration are nested, not additive. Any impact on measured throughput is still unknown.",
+      "checks": {
+        "reversible_entry_replacement": true,
+        "reversible_request_replacement": 36
+      },
+      "measured_baseline": [
+        [
+          "scripts/H060_verified_material_span_costs_before_table_reuse_4f20805d.mjs",
+          3212,
+          "e892d4195973821e2264d9d1e82bfed5f6e0b6ff5244b6589f97385f961c8ce6"
+        ],
+        [
+          "results/source_receipts/H060_verified_material_span_costs_before_table_reuse_4f20805d.json",
+          2127,
+          "fe8132b370f8602e226534064b1af2c7077e7daafe34e90efc01d3650635100d"
+        ]
+      ]
+    }
+  },
+  "low_chart_observation_run": 48521547449
+}
