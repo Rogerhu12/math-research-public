@@ -1,0 +1,32 @@
+{
+  "angle_deg": 60,
+  "physical_coordinates": 3745,
+  "affine_fixed_CS": 3736,
+  "controls": [
+    "translation_x",
+    "translation_y",
+    "translation_z",
+    "rotation_x",
+    "rotation_y",
+    "rotation_z",
+    "C",
+    "S"
+  ],
+  "M9_parent": {
+    "run_id": 47571135896,
+    "job_id": 145834018409,
+    "source_commit": "bf3ae46435997eaf1b64cb89988b46279e819738",
+    "archive_id": 15966524030,
+    "archive_sha256": "930da522ee57c0239f63edd71580bdc9d746372a145e8028c68080cc3c9be051",
+    "archive_bytes": 2529091108,
+    "archive_name": "q151-extension-47571135896-1-a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192",
+    "case": "a60-coupled-affine-fold-from-six-accepted-centers-and-G3-section7-block192"
+  },
+  "comparison_source": [
+    "results/source_receipts/a60_M11_actual_finite_release_fold_and_separated_convergence_checks_4f20805d.json",
+    "030ebc33b7e5531419f35b721b9113e92c39b293cceeec0b1d9416b1c8ba84a4"
+  ],
+  "by_rule": {},
+  "comparison": null,
+  "stage": "original material frame"
+}
