@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1798（One prime supplies returning lines at every label and every nonrational tangent direction）**。正密度的单个辅助素数能同时为所有有理旧起点、每个对数标记、每种非有理切向提供真实返回线，高阶修正项还可取满一条仿射线。[完整证明](results/R1798-one-prime-supplies-returning-lines-at-every-label-and-every-nonrational-tangent-direction.md)。
+
 - **R1797（The central commutator in degree p plus two on the actual supersingular disks）**。在真实超奇异盘上算出两个非交换方向的交换子。首次变化在 p+2 次，原微分不分歧时它在三次差分商仍非零。[完整证明](results/R1797-the-central-commutator-in-degree-p-plus-two-on-the-actual-supersingular-disks.md)。
 
 - **R1796（One de Rham line controls the entire ramified jet and all three mixed divisibilities）**。一个互补 de Rham 直线即确定所有旧盘直到 2p−1 阶的输送。用同一微分的六维商同时检验所有驯斜率的两枚局部障碍。[完整证明](results/R1796-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。
