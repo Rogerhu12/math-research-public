@@ -12,3 +12,18 @@ The preceding private actual pull was 03:50:12. The 04:50:12 hourly deadline was
 The public increment 5e7f006f to 2639cbd5 was read in an exact uncapped two-cut comparison. Root has read the complete 14,671-byte audit in messages, and the new peer 26f4ad91 HANDOFF, log, and R1 in full. Its persistent audit copy and the further 2639cbd5 to 8e8e54a1 increment are being recovered/prepared. The new private content increment is not yet fully read; this paragraph records only pull metadata. Source90 does not claim a fresh six-channel external-literature audit: the last complete one remains Source88. These scope statements will be updated after the corresponding reads.
 
 The next private actual-pull deadline is 2026-12-10 06:05:54 UTC. Native public pull 19e17d18d2b3fd4caac46950392e0057ea2818de at 05:07:31 read unchanged rules and was followed by successful normal push of R296.
+
+## Completed private metadata comparison and reads
+
+At the fixed Source90 private actual commit, the topic directory has the same 22 entries as at the preceding actual commit. Only session directories 484698d4 and d05e1c1f changed. Root fetched both preceding and current HANDOFF and log files, read the complete new HANDOFFs (5,149 and 5,302 characters), and verified that the old logs are exact full prefixes before reading all additions (1,515 and 5,991 characters).
+
+| Session | New HANDOFF blob | New log blob |
+|---|---|---|
+| Astra-Sha2-484698d4-20261201 | b1fdbdbfb0e6310d085e7b5d77d47d8f39d2a6a0 | 194e32c374e2335e649f628ab3c1ea651aff1f60 |
+| Astra-Sha2-d05e1c1f-20261129 | ee4162dc2eb1a1a9e6dec905c51001f9c84c91c4 | 24cb4586e003dafed5fc94de77a263f4fa557d14 |
+
+QUEUE changed globally from e056528d3f31008a465e3fd632bdbef02489068e to ef9d733f7d3b4399893c7c4004a6a60b5a1fddae; the complete target-topic row is byte-identical and retains the multi-session public-repository status. The designated route audit remains blob 57da5ce49308df184a46661a834c6eb26964ad98. No newly mentioned private mathematical proof or archive is claimed fully read. Only read metadata is recorded publicly here.
+
+## Native publication index recovery
+
+The first R297 publication helper stopped before any pull because the shared filesystem could not write the 30MB ordinary Git index. The clean local mathematical commit remained intact. No research files were removed. Enabling the cone sparse index for the already committed own session reduced the public index to 311,464 bytes; the worktree remained clean. Only the regenerable index of the separate read-only failed private clone was removed. The subsequent literal public pull at 05:11:55 reached a1bdbcd51623478db26ee1eddbbbc65f38127bba, read unchanged rules, and the normal R297 push succeeded.

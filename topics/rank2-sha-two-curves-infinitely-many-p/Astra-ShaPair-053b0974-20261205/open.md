@@ -109,3 +109,5 @@ R295现在确有原C闭链与H¹(PGL₂(Fp),V/J)的一维c，pair=−2B且[C]=�
 R296消掉全good inert p≥7的移动cubic χ^(2p−1)完整类群块（包括nonfaithful）及其系数共轭；原χ1仍不同。此处unit原始及finite Gras是真结论，但不替原首B或两真toric全平均的primitive。继续真正整关系/原几何除p操作，不能只重述A⊕W或镜像。
 
 R297原 P(1) 整格、faithful weight-two 真 eigenline 和 primitive k 已构造，P_d(k)/p=2B_d/Δ modp。away-Hecke order 的 exact p congruence 独立证成，但 residual nilpotent image Qv 被两原 target 杀；不能从其非分裂推出原两 target quotient 非零。待原两真实 divided periods 在无限 study p 至少一者 primitive。
+
+R298真primitive weight2 toric线完整等式 w_d=2vP_d(k)=2+2vP_d(y)，包括∞，所有bilinear/local/global factors均付。仍须同一原period的独立小估值或共同无穷p至少一个quotient primitive；归一化等式本身不提供upper。

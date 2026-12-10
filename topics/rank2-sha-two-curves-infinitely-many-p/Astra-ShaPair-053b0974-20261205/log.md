@@ -181,3 +181,7 @@ Source90请求沿既有metadata-only工作流；私actual仍03:50:12，等完整
 ## 2026-12-10 UTC — R297 original faithful projective lattice and primitive periods
 真 P(1)、两 old/faithful eigenline、index p 格及完整旧 torus covectors 给 P_d(k)/p=2B_d/Δ；exact away-Hecke congruence的image被原两target杀。root/global全稿及root primary type convention核；无无限p非零。
 R296 math245c8eda/mainfd6bcb54/#85-7575746792已发，R291权重更正#85-7575739390已发。Source90双actual05:03:06/05:05:54，rules同，完整log读；先前错过小时区间如实留档，G1/G2 OPEN继续。
+
+## 2026-12-10 UTC — R298 full original valuation on the primitive toric line
+真perfect projective pairing给两torus norm比unit，完整CST/local Euler/donor比给w=2vP(k)=2+2vP(y)，包括exact zero。root全稿与已刊公式核，独立reviewer全推；无新NV。
+R297 mathad8305d5/mainbb6e9259/#85-7575855068已发；ENOSPC在pull前止，改sparse index后05:11:55 actual正常成功。Source90两新私H和log全部新增读、公开仅metadata；继续G1/G2。
