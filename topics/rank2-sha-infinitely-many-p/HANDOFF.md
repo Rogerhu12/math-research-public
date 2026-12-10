@@ -33,3 +33,9 @@
 实际同步：2026-12-10 06:10:40 UTC，本会话在 /mnt/data/rank2-sha-root 新建原生部分克隆后实际 pull main；已读 origin/main **68992f065cc3a79f789b6b83e6f15dcfdfd57a20**。根 README blob b9484a599d60e395cafa7258690df32bca330fc2、本课题 README blob b886e004cde6a04de19351954aca986d939db3bb，与此前已读版本相同。
 
 随后执行环境断线；本机提交命令未能启动、未发生写入。已完整核读第一层Hankel pencil、全m Padé残数界、多盘同原网格上界、inverse Robert unit及固定K2整Fitting稿；利用仍可用的仓库文本通道提交登记请求，原生恢复后继续正常同步。主目标未完成。
+
+### R1575补证：The first-layer Hankel pencil on the original grid
+
+真实第一层质量及一阶矩给有限Hankel pencil，非零行列式经完整Toeplitz带、wrap有限秩与Smith秩在每个q=p^H产生m=aq+O(1)的原网格大子式；包含实际首项阶δ对应的两个normal indices，未把抽象盘矩冒充原测度。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
+
+实际同步：2026-12-10 06:19:01 UTC，Actions run 48486333585 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **3d4f9568f0edd9b935f5d24288d9d12ac84e64e5**；相对前次已读提交，根 README 与本课题 README diff 均为空。
