@@ -83,3 +83,17 @@ $$\frac1{\kappa\max(1,\sup J)}\le q^2\le\frac{\kappa}{\min(1,\inf J)}.$$
 等立体角还可以放宽为 $J$ 是 $q$ 的非减函数。两个球图都是一层，因而 $\int J\,dA_{b_0}=4\pi$；在半径比的最大处有 $J\ge1$，最小处有 $J\le1$。同一极值论证得到 $\kappa^{-1}\le q^2\le\kappa$，精确同度量时仍逐层刚性。
 
 实际物理改形可以改变 $J$。当前程序在相同材料点复价 $J$ 与 $q$；若需保留某真实大半径比 $q_*^2>\kappa$，整个闭面至少一处须有 $J\le\kappa/q_*^2$。低比 $q_*^2<1/\kappa$ 同样要求某处 $J\ge1/(\kappa q_*^2)$。有限网所得的范围只用于找实体方向和必须复核的区域。
+
+### 近立体角守恒给出所有材料点的刚姿位移上界
+
+在初角图上用正则球面平均 $\langle\cdot\rangle$。记 $l=[\kappa\max(1,\sup J)]^{-1}$、$u=\kappa/\min(1,\inf J)$，设初径函数的上下界为 $m,M$，置 $d=M\max(1-\sqrt l,\sqrt u-1)$、$\eta=\langle|J-1|\rangle$ 及 $E_0=\langle2\rho_0^2+|\nabla\rho_0|^2\rangle$。对球映射 $f=n_t\circ n_0^{-1}$ 有
+$$e=\langle|df|^2-2J\rangle\le
+\frac{(\kappa-1)E_0+2(1-l)\langle\rho_0^2\rangle+uM^2\eta+2d\langle|\Delta\rho_0|\rangle}{l m^2}.$$
+确实 $|df|^2-2J\ge0$，把它乘 $\rho_t^2$ 后代入两第一形的全迹。径向梯度项 $\langle|\nabla\rho_0|^2-|\nabla\rho_t|^2\rangle\le2d\langle|\Delta\rho_0|\rangle$ 由闭球分部积分得到，且 $\langle(1-J)_+\rangle=\eta/2$。全式只用一张初面二喷与角面积之比。
+
+将 $f$ 的三坐标分解为 $c+Ax+w$，其中 $w$ 与球常数及一次谐函数正交。换元中 $J$ 为真实球 Jacobian，故 $|c|\le\eta$、$\|\langle ff^\top\rangle-I/3\|_F\le\eta$。由二次谐特征值 $6$ 及 $\langle J\rangle=1$ 得 $W=\langle|w|^2\rangle\le(e+2\eta^2)/4$、$\langle|\nabla w|^2\rangle\le3(e+2\eta^2)/2$。选 $A$ 的一个正交极因子 $Q$。二阶矩给 $\|A-Q\|_F\le\|AA^\top-I\|_F\le3(\eta+\eta^2+W)$；另有 $\|A\|_F^2\le3$，所以 $\|A-Q\|_F^2\le3$。设所得平方上界为 $D$。于是 $v=f-Qx$ 满足
+$$L_2=\langle|v|^2\rangle\le\eta^2+W+D/3,\qquad E_2=\langle|\nabla v|^2\rangle\le3(e+2\eta^2)/2+2D/3.$$
+
+令 $L=\sqrt\kappa\,\sup\sqrt{\rho_0^2+|\nabla\rho_0|^2}/(m\sqrt l)$，这是 $f$ 的 Lipschitz 常数上界。关于任一点，在 $[\pi/3,2\pi/3]$ 中可选一纬使 $v$ 的圆均值范不超过 $\sqrt{2L_2}$，因为该环区面积为半球。积分圆均值的径导并用 Cauchy–Schwarz 后，每个 $0<s<\pi/3$ 给出
+$$\|v\|_\infty\le (L+1)s+\sqrt{2L_2}+\sqrt{2E_2\log(\sqrt3/\tan(s/2))}.$$
+因而同一个刚姿对整相材料的误差不超过 $d+M\|v\|_\infty$。此界可直接比较所需材料宏量。若恰 $J=1$，固定初面并令相对谱误差 $\epsilon\downarrow0$，取 $s=\sqrt\epsilon$ 得 $O(\sqrt{\epsilon\log(1/\epsilon)})$。计算的两半帽与整柱角积分是数值估计；要排给定母物，仍须有向外包 $m,M,J,E_0,\langle|\Delta\rho_0|\rangle$ 与初径。
