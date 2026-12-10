@@ -9,6 +9,23 @@ from pathlib import Path
 import sys, json, hashlib, time
 from r940_solve_the_424_disk_in_cartesian_positions_with_common_closed_pole_and_positive_density import Layer, outer, samples, pairs, dot, length, mul, out, dens, solve, radial
 pi=np.pi
+class SavedLayer(Layer):
+    def __init__(self,rows,nr,na):
+        self.r,self.a=rows
+        assert len(self.r)==nr+1 and len(self.a)==na+1
+        assert np.all(np.diff(self.r)>0) and np.all(np.diff(self.a)>0)
+        self.rad=BSpline(np.r_[[0.]*5,self.r,[1.]*5],np.eye(nr+5)[:,3:-3],5)
+        self.ang=[];self.sizes=[]
+        for left,right in [(1,-1),(-1,1),(1,1)]:
+            z=self.a
+            t=np.r_[-z[3:0:-1],z,pi-z[-2:-5:-1]]
+            W=np.eye(na+1)
+            E=np.vstack([left*W[1],W,right*W[-2]])
+            E=E[:,int(left<0):na+1-int(right<0)]
+            self.ang.append(BSpline(t,E,3))
+            self.sizes.append((nr-1)*E.shape[1])
+        self.coef=np.zeros(sum(self.sizes))
+
 class Waist:
     def __init__(self,cfg):
         z=np.asarray(cfg["turn_knots"]);cut=z[-1];m=len(z)-1
@@ -339,7 +356,7 @@ def main():
     rows=np.zeros((4096,2));rows[:1025,0]=kn
     layers=[];records=[];saved={}
     for level,(nr,na,_) in enumerate(cfg['grids']):
-        b=Layer(rows,nr,na);layers.append(b)
+        b=SavedLayer((old[f'radial{level}'],old[f'angular{level}']),nr,na);layers.append(b)
         assert np.array_equal(b.r,old[f'radial{level}']) and np.array_equal(b.a,old[f'angular{level}'])
         b.coef=old[f'level{level}'][len(rho.start)-1:].copy()
     family=Family(layers);base=old['level2'][:len(rho.start)-1]
