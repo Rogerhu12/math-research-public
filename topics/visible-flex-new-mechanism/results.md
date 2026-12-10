@@ -281,3 +281,5 @@
 - R940 已证明：[多层配对](results/R940-every-regular-nonzero-translation-level-requires-one-noncrossing-matching-paying-all-supports-on-each-pair.md)。
 
 - R940 已证明：[肩内极值](results/R940-the-polar-translation-zero-is-a-critical-point-of-one-angular-scalar-and-negative-index-locates-a-real-saddle.md)：若外绕−1、极绕≥3、其余零点正则，须至少4个真实负曲率极值。
+
+- R940 已证明：[单峰递减](results/R940-the-upper-pole-projection-has-three-turns-when-the-single-quarter-peak-of-a-position-scalar-is-already-decreasing.md)：在指定支撑及单峰假设下，经向导数由正到负对应绕数−1到3；改真末口。
