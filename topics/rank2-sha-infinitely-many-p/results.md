@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1602（Lifting the original point through powers of the study prime）**。辅助分裂导子的研究素数幂阶塔上，原点的整除指数统一控制可能消失的阶数。[完整证明](results/R1602-lifting-the-original-point-through-powers-of-the-study-prime.md)。
+
 - **R1601（Two original Heegner points on a single cubic twist line）**。惯性p≡−1模360，目标与参考的真实Heegner点在同一直线上；两点比的赋值精确为目标伴随群半长。[完整证明](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md)。
 
 - **R1600（The integral orders at all inert companion places）**。充分大p≡−1模360时所有伴随系数位的群长和至多为(1/4+o(1))φ(p+1)，指定位置仍可能超出二。[完整证明](results/R1600-the-integral-orders-at-all-inert-companion-places.md)。

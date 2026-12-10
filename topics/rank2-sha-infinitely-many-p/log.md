@@ -419,3 +419,5 @@
 2026-12-10 13:01:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1600补证：The opposite companion and the actual toric derivative。反角因子用固定三次CM形式控制，得到两型原曲线真正的环面一导。
 
 2026-12-10 13:01:35 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601。惯性p≡−1模360，目标与参考的真实Heegner点在同一直线上；两点比的赋值精确为目标伴随群半长。
+
+2026-12-10 13:01:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1602。辅助分裂导子的研究素数幂阶塔上，原点的整除指数统一控制可能消失的阶数。
