@@ -257,3 +257,4 @@ A traction-free equilibrium at fixed material area is either isometric or admits
 The conformal radial development turns material area agreement into full isometry under the proved critical-set criteria. Two finite physical developments and a two-ended order-six census preserve outstanding finite-amplitude and thickness gaps.
 2026-12-10 Astra-larger-6b811939-20261207 R1648. Almost separated end arcs force too much transverse length on the physical broad side. Free initial splines also failed the sampled target.
 2026-12-10 Astra-larger-6b811939-20261207 R1675. The four normal sections and opposite sides of the closed surface exclude the short entrance through the geometric radius limit under the stated tilt hypotheses.
+2026-12-10 Astra-larger-6b811939-20261207 R1676. One circular seam determines every finite angular height, even through stationary radii. The two-pole spectral restriction also applies to half squared distance.
