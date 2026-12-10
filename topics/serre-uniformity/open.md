@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks**（已证明）：[完整证明](results/R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks.md)。四条固定 CM 比较满足全旋转对数卷积恒等式，含非本原角且不除 p+1。单盘上的 U₁,V₀,W₂ 由模 d 二阶导数和模 d² 常数得到；P=U₁V₀、Q=U₁W₂。P∉F_d Q 则仅参考 j；Q≠0 至多一个额外有理 j 和一个大素指标。实际 B_r=Z^p>1 必有 P=λQ、λ∈F_d^×、λ²=b_A⁴(r/n₀)²。未证所有 p 非退化。
+
 **R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells**（已证明）：[完整证明](results/R2119-the-entire-remaining-cartan-depth-and-growing-pure-primary-norm-shells.md)。原满惯性四次 8|p+1 或三次 9|p+1，K 任意，实际匹配导子为种子 c 乘指定分裂类任意有限积。√D c≤p^(1−ε) 时不限制互素余部 b，整与非整均 h(J)≪p^(2−ε/4)log²p；同 E 的 r≥p 全部异常深度恰为一。D^(3/2)c≤p^(1−ε) 时整支全排；m=4b 或 3b 满足 C m²φ(m)²log(2m)<log p 时弱界迫整、强界全排。
 
 **R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion**（已证明）：[完整证明](results/R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md)。同一j=0参考和真实2P标记、N非平方时，正三接触U与原极阶恰2 mod4的支撑T₁=sf(N)同时任变，仍有效UT₁≫P^(4−ε)。W在三处非cube时覆盖所有逐个共二标匹配的整层积；一般至多两组，多付U^(3/(8exp(2/3)))。更深首层b若同参考有真2^b同模，也有UT_b≫P^(4−ε)，不计更深极。未由极阶整除推出深层标记，未界两种支撑。

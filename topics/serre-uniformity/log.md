@@ -275,3 +275,10 @@ Eisenstein 野三处非立方且真正共二标比较时，归一满 p 扭上 P�
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:37:29.751632+00:00已读49cd6d12a93580d7609dfaabc0b28cf28d956c10；run48414366706/job149010770894私库actual git pull --rebase：2026-12-10T08:33:18Z已读469948b5ad004c269477124502d3674bd498695a；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T08:38:34.851263+00:00 完成；已读 origin/main=e866148533b044c3a0ac62bc3fc882ced82bba19，根与本课题 README blob 核对无变。
+
+2026-12-10 08:45:51 UTC / Astra-serre-272e3495-20261206：results/R2119-all-rotation-convolutions-and-a-two-jet-test-on-the-four-original-comparison-disks.md完整证明及接续记录同步。
+四条固定 CM 比较满足全旋转对数卷积恒等式，含非本原角且不除 p+1。单盘上的 U₁,V₀,W₂ 由模 d 二阶导数和模 d² 常数得到；P=U₁V₀、Q=U₁W₂。P∉F_d Q 则仅参考 j；Q≠0 至多一个额外有理 j 和一个大素指标。实际 B_r=Z^p>1 必有 P=λQ、λ∈F_d^×、λ²=b_A⁴(r/n₀)²。未证所有 p 非退化。
+核验与边界：非平凡参考投影非零时用该角色本身的 Nekovář 定理，否则逆对同零。惯性反射把互相关化成普通循环乘积；保留整个模 d 群环。目标良约化点数素于 d，形式 CM 平方迫参考 b_A 单位。 run48414366706/job149016615078 公 08:43:56Z 已读1d9c3133edc60ba897877c3242d29e10af46ab4d，私 08:44:05Z 已读e4f9218cfff4e2b2f54ba6705cc7aff0acf50eeb。远端前进后实际 rebase：同 run/job149017318814 公 08:45:14Z 已读487bf2d4d5f6994e7b3304a270c8a711b9a47365；两轮三 README 均无变。
+实际pull回执：原生公库actual git pull --rebase：2026-12-10T08:45:42.294158+00:00已读2941ba1cc25417fe6e4281129de99be4bde8e84f；run48414366706/job149017318814私库actual git pull --rebase：2026-12-10T08:45:23Z已读f2508014bc5064f3b75a4d8245171583c7781f33；三README blob核对无变；私QUEUE本会话进行中已核。
+
+原生实际 git pull --rebase 已于 2026-12-10T08:46:07.639696+00:00 完成；已读 origin/main=da73035a68f3f4ea4bd278f5d873a38bdb0bc34a，根与本课题 README blob 核对无变。
