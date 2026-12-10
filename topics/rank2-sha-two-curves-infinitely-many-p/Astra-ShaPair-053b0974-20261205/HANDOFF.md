@@ -54,6 +54,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 
 [全证](results/R57-three-hundred-sixty-third-supplement-a-single-quadratic-robert-product-in-one-extra-degree-p-local-layer.md)：L_n=F_nD_n，额外次数 p。实部权 ψ⁻¹ binom(−a,2) 的 Robert 积是 p^n 次幂 iff n≤2ν+len Ш[p∞]，两曲同域。首次失败若有必为奇数，n=1 失败即原主部零。
 
+## R364：单个未投影的二层范数剩余系数
+
+[全证](results/R57-three-hundred-sixty-fourth-supplement-the-first-local-test-as-one-residue-coefficient-of-the-unprojected-robert-unit.md)：首层积失败恰为 L₁ 中未投影的模 p 对数微分第 2p²+p−2 项非零。两次野差分系数 2c²，三次必零。参照一阶项非零，故靶项非零 iff 原 Ш[p]=0 且高度单位。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。

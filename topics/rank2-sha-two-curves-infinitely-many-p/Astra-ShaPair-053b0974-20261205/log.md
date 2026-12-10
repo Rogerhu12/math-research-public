@@ -409,3 +409,6 @@ At every large inert prime, the valuation of the ground signed Rubin quadratic c
 
 ### R363 — 再加一个 p 次局部层，单个椭圆单位积精确读原 Ш
 In one extra degree-p local layer a single weighted Robert product is a p^n-th power exactly through degree twice the height valuation plus the original primary length. No division by wild group orders.
+
+### R364 — 单个未投影的二层范数剩余系数
+With the wild break and Cartier identity, one residue coefficient of the unprojected norm of the second-division unit detects the first power test. It is nonzero exactly for a unit height and zero original primary.

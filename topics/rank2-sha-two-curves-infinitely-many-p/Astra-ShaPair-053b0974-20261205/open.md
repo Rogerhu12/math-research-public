@@ -118,3 +118,6 @@ No cross-prime control of either of the two integral quotients, including their 
 
 ### R363: 再加一个 p 次局部层，单个椭圆单位积精确读原 Ш
 缺跨素数证明加权积在某层会失败；即使首层总成功也可能只是高度非单位。 [R363](results/R57-three-hundred-sixty-third-supplement-a-single-quadratic-robert-product-in-one-extra-degree-p-local-layer.md).
+
+### R364: 单个未投影的二层范数剩余系数
+The single coefficient at degree 2p²+p−2 may still vanish at every large prime. Need actual horizontal information. [R364](results/R57-three-hundred-sixty-fourth-supplement-the-first-local-test-as-one-residue-coefficient-of-the-unprojected-robert-unit.md).
