@@ -1,0 +1,105 @@
+name: Larger inspect shared text in historical independent readers
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-independent-reader-text.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CHECK_READERS: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Measure text sharing in historic independent readers only."""
+          import os,subprocess,json,sys,collections,hashlib,pathlib
+          p="topics/visible-flex-larger-amplitude/"
+          os.chdir(os.environ["RUNNER_TEMP"]+"/readout-repo")
+          def git(*a):return subprocess.check_output(["git",*a])
+          tree=git("rev-parse","origin/main:"+p[:-1]).decode().strip()
+          entries=json.loads(subprocess.check_output(["gh","api","repos/Rogerhu12/math-research-public/git/trees/"+tree+"?recursive=1"]))
+          assert not entries["truncated"]
+          L=entries["tree"]
+          print("TOPIC",sum(z["size"] for z in L if z["type"]=="blob"))
+          for z in git("ls-tree","--name-only","origin/main:.github/workflows").decode().splitlines():
+              if z.startswith("larger-6b811939") and any(s in z for s in ("factor","reader","source","reader","size","share","inventory")):print("PREVIOUS",z)
+          files={z["path"]:z["size"] for z in L if z["type"]=="blob" and z["path"].endswith(".py") and 7000<=z["size"]<100000}
+          for tag in ("read","all"):
+              stats=collections.Counter()
+              for path,n in files.items():
+                  f=path.split("/")[-1]
+                  if tag=="read" and not f.startswith(("read","report","audit","summar","collect")):continue
+                  stats["/".join(path.split("/")[:-1])+"/"+f.split("_")[0]]+=n
+              print("STATS",tag,stats.most_common(18))
+          fs=[x for x,n in files.items() if pathlib.Path(x).name.startswith(("read_","report_","summar","collect_")) and x.startswith(("scripts/resume_","computations/")) and 12000<=n<100000]
+          fs=sorted(fs,key=lambda x:(x.rsplit("/",1)[0],-files[x]))
+          print("COUNT",len(fs),sum(files[k] for k in fs))
+          if fs:
+              subprocess.run(["git","sparse-checkout","set","--no-cone","--stdin"],input="".join("/"+p+x+"\n" for x in fs).encode(),check=True)
+              for k in fs:assert pathlib.Path(p+k).stat().st_size==files[k]
+              groups={}
+              for k in fs:
+                  s=pathlib.Path(p+k).read_text()
+                  lines=set(s.splitlines())
+                  if any(w in s for w in ("restore-standalone","__file__).resolve().parents","__file__).parents","__file__).resolve().parent.parent")):continue
+                  tab=groups.setdefault(k.rsplit("/",1)[0],{})
+                  tab[k]=set(l for l in lines if len(l)>27)
+              for d,t in groups.items():
+                  for k in list(t):
+                      if k not in t:continue
+                      ne=len(t[k])
+                      choice=[v for v in t if v!=k and len(t[v]&t[k])>.8*max(1,ne)]
+                      if choice:
+                          print("LINKS",k,files[k],len(choice),sum(files[z] for z in choice),choice[:3])
+                          for v in choice:t.pop(v,None)
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-independent-reader-text-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
