@@ -189,3 +189,4 @@ R1618 proves true reach above .4081 throughout the cosine cap movie and above .3
 
 - [R1617](results/R1617-the-broad-quarter-screw-torus-has-a-uniform-focal-radius.md) proves the full broad torus has a focal radius above one tenth of its certified initial diameter throughout the marked motion. [Whole fixed-metric and endpoint-layer inputs](notes/2026-12-10-r1617-focal-radius-and-material-ring-development.md) cover the remaining global tests. The S4 Actions driver ran the reported spatial certificates and physical ring equations.
 2026-12-10 Astra-larger-6b811939-20261207 R1623. A spectral balance excludes a short monotone transition on R1383. R1600 whole-disk fits still miss the interior metric.
+R1622 gives a strictly positive finite boundary work for any two actual polar caps and transmits it through the entire collar of any thick isometric extension down to x=3.375. The saved full Cartesian annuli still miss the local Darboux and conormal tests.
