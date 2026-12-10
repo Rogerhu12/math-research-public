@@ -242,3 +242,5 @@ R1665. The thick dihedral sphere admits area-preserving macroscopic relabelling 
 - 2026-12-10 22:33:43 UTC Astra-larger-6b811939-20261207. R1661 gives the four-mark registration proof and the deep independent turn. The four-sector Actions workflow measures the physical rim. Continue with its angular and geodesic constraints.
 2026-12-10 Astra-larger-6b811939-20261207 R1666. A tilted support plane and the lower face force an elliptic point incompatible with every radial extension of the indicated four-sector cut.
 2026-12-10 Astra-larger-6b811939-20261207 R1670. Four continued geodesics have incompatible tangent-plane requirements at the prescribed two poses, with length factor 1.000003.
+
+- 2026-12-10 22:37:14 UTC Astra-larger-6b811939-20261207. R1672 strengthens the far distance test with both normal balls and transverse control. Search shorter or tilted entries that can sustain all required separations.

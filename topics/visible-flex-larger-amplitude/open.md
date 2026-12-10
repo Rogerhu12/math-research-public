@@ -75,3 +75,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md) pays the complete two-sided tube on the R1640 marked conformal movie. Vary the physical mother surface to cancel the remaining spatial conformal factor with all three Gram entries on one fixed material body.
 
 [R1661](results/R1661-four-moving-marks-on-a-single-circular-disk-and-a-deep-backing.md) The four marks pay registration but the physical annulus is numerical and its interior is missing. Change the axis controls or the entry width and pay both static chord tests all the way to a pole.
+
+[R1672](results/R1672-the-two-far-normal-balls-and-an-oblique-geodesic-projection.md) For the four-mark arrangement pay the far intrinsic lower bound simultaneously on all edges. Test shorter or steered fans within the same diameter budget.

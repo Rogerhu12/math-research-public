@@ -147,3 +147,5 @@
 - [R1666](results/R1666-a-shallow-floor-forces-positive-curvature-inside-each-sliding-low-sector.md) forces a true elliptic point within $.06$ of each low entrance arc over a shallow floor. Angular sign propagation excludes every radial extension of the stated four-sector traces. A nonradial common cap would require both signs in the specified sense even without retaining spatial symmetry.
 
 - [R1670](results/R1670-four-short-rays-and-the-cost-of-four-simultaneous-tangent-planes.md) excludes every closure of a four-ray aperture at $2.20\le a/\rho\le2.255$ with the specified alternating far directions and positions, independently of floor depth or metric symmetry. The key is simultaneous separation of four entire geodesic disks.
+
+- [R1672](results/R1672-the-two-far-normal-balls-and-an-oblique-geodesic-projection.md) forces intrinsic distance above $4.53\rho$ after two arbitrary meridian continuations of length $.75\rho$ to $1.04\rho$ under the far-mark assumptions. It uses the two original empty balls and the actual transverse geodesic displacement.
