@@ -65,12 +65,16 @@ R365–370：原 Honda 系数 C₁=C₂=C_{p+1}=0，三系数野线差分 $C_{2p
 
 [全证](results/R57-three-hundred-eighty-fifth-supplement-simultaneous-divisibility-at-a-growing-family-of-places-with-the-optimal-common-multiplier.md)：取 $s=\lfloor2\sqrt{\log x}/\log\log x\rfloor$。在 R381 同一例外界和最优首项下，同一个代数数在指定角商域中 $3^s$ 个不同素位的约化都是真 C₃ 乘显式单位。用三个提升消掉有权二次误差。原 Ш[p] 非零迫这些地方同时整除。
 
+## R386：原 C₃ 的多素位提升在特征零非零
+
+[全证](results/R57-three-hundred-eighty-sixth-supplement-a-nonzero-lift-of-the-third-honda-coefficient-at-all-the-controlled-places.md)：只用标量 1 方向，固定辅助 Frobenius 的 11 次多项式在全部受控素位提取 C₃。六个频率中另一个有非零三次矩；第二滤子排除不变性，故第一滤子在特征零必非零。R385 的范数下界不再需要额外非零假设。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：多处同时式已有，须进一步将整除覆盖扩张的足够部分，或降低同一个和的域次数，并证特征零非零。
+下一步：原 C₃ 的多处特征零非零已证；仍须在同一计数域提升整除比例或压低清分母后的平均高度，并结合不同研究素数。
 
-最近读点：84b48449c90824a8f353c1078c92c2fdbd889a78
+最近读点：f54549b9b0e57bd1aef7425d8e707443964e6a37
