@@ -505,3 +505,5 @@
 2026-12-10 14:34:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1613补证：The original quadratic Cartier values and private double poles。七支二次微分在原点的值精确读惯性目标平方；密度一各支有任意固定多个私有双极，尚缺原点非零。
 
 2026-12-10 14:37:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1614补证：A common quotient of two original Taylor coefficients。原theta相差六阶的Taylor系数商在两型同时保有原有限性判据，已有必非零子式和本素整除，仍缺该子式的其余分母界。
+
+2026-12-10 14:37:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1616。两型原水平检验是代数无关的固定几何周期商；全部联合小行列式有共同分母界，并有有限满秩窗。
