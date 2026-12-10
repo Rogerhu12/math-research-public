@@ -1,0 +1,8 @@
+{
+  "source_commit": "eca8d2ee7943cbe26e0e2e3b4b5e3faad2bba574",
+  "retained_current_manifest": "results/runs/48455453980/extension-1-H040-soft-free270-continue-588-field-with-original-spline-cache/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2225,
+  "tracked_directory_before_bytes": 197213617,
+  "registry_sha256": "62ac0b521ea82e5e8f8bd1fda1528f769d3a45b7ff4ab006e34979672ed098d5"
+}
