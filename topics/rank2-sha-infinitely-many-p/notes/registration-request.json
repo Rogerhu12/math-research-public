@@ -1,40 +1,23 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "b797567f7c4b766823d6458acef3095d4076cf5b",
+  "reviewed_commit": "fe3aa9a8c8dc8cabc8f96ae53ff2c7b347d314bb",
   "supplements": [
     {
-      "number": 1583,
-      "source": "notes/2026-12-10-two-norm-conditions-isolate-a-single-prime-in-the-actual-robert-derivative.md",
-      "source_blob": "1c8bfa023842364c177ab2e7f4467852bb4223ae",
-      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
-      "title": "Isolating one prime in the actual Robert derivative by two norms",
-      "summary": "以λ的tame范数及D_n范数去掉两旧p行，精度n−d时κλ完全等于指定λ₀单行。加入第二Robert类保同一系数，所需分离行数仍依全严格群。"
+      "number": 1586,
+      "source": "notes/2026-12-10-the-dyadic-localization-of-negative-prime-twists-and-their-beilinson-kato-class.md",
+      "source_blob": "7a3a347dc724945eb9c0c19658fbc19d1c35c071",
+      "result": "results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md",
+      "title": "The actual dyadic Kato class of negative prime twists",
+      "summary": "由旧2点的局部参数算负号二次扭曲的一条Selmer线，得到真Kato局部非零。2处坏约化，未把它称为复一阶非零。"
     },
-    {
-      "number": 1583,
-      "source": "notes/2026-12-10-the-second-tame-moment-of-the-two-actual-robert-units-at-a-kolyvagin-prime.md",
-      "source_blob": "9f6b10c1f920252452411dc80b0b2ddacb95f269",
-      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
-      "title": "The second joint tame moment at a Kolyvagin prime",
-      "summary": "当两真Euler均零时，相关卷积的二项二阶矩恰为两派生类杯的负值。原W的奇异值精确为−e₀(Frλ)；保留residue不定性。"
-    },
-    {
-      "number": 1584,
-      "source": "notes/2026-12-10-the-reduction-of-the-physical-signed-ratio-has-infinitely-many-unit-cylinders.md",
-      "source_blob": "76ed5e5b4c9da40be07b546e99047bc50d83f141",
-      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
-      "title": "Infinitely many unit cylinders for the unmodified ratio modulo p",
-      "summary": "强逼近和5处旧角色分离排除模p真实比值为有限离散平移分式。每个非零有限滤波在所有充分深层有任意多个单位父筒，尚非正比例。"
-    }
-  ],
-  "entries": [
     {
       "number": 1586,
-      "source": "notes/2026-12-10-the-prime-89-division-field-and-both-signs-of-all-its-tame-ring-class-characters.md",
-      "source_blob": "c9fe053a47a00e866db7f3f9dceb0c68e9fe63de",
+      "source": "notes/2026-12-10-the-two-cubic-tame-characters-and-their-prime-twist-cassels-tate-pairings.md",
+      "source_blob": "09922d2825498b746408786307ffbc50a0b6fe83",
       "result": "results/R1586-the-tame-ring-class-characters-of-89-power-order-and-other-small-index-angles.md",
-      "title": "Both signs of all tame ring class characters of 89-power order",
-      "summary": "以真89处主部为零、3P+Q局部本原及89除点域，1、−1 mod534任固定进度分别相对88²/89³、88/89比例的q，所有非平89幂环类角中心阶恰0、1。负号用良好非普通89处BKO附录B.3。有效指数含89即排原所有尺寸。"
+      "title": "Both cubic characters and their joint distribution with the quadratic angle",
+      "summary": "三次Kummer两扭共享真交换子位。正号在1 mod18各固定子进度选52/81；与二次联合1 mod36选521/648。负号保留3处的实际Selmer线和局部化，不称负号解析秩一。"
     }
-  ]
+  ],
+  "entries": []
 }
