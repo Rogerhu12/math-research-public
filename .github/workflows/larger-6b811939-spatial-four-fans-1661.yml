@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=7232b095e9cf37f2c5cc501bd7326cdcf938a343
+          baseline=643c0ea7bf20e5884b33eb31201e68f7246b47af
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -310,7 +310,7 @@ jobs:
            setup(p);
            try{
              Run r(n);r.quiet=!report;r.metric();r.fan();r.develop();auto &pt=r.point(r.M,r.mark);
-             double Z=-pt.P.z,err=200*(.60-r.minaxis+2.1*max(0.,.25094-Z))+6*max(0.,r.maxprincipal-3.94)+.42*pow(r.lp/(r.M*r.U),.25)+2*max(0.,.01-r.minzero);
+             double Z=-pt.P.z,err=140*(.60-r.minaxis+3.2*max(0.,.2508-Z))+40*max(0.,r.maxprincipal-3.970)+.20*pow(r.lp/(r.M*r.U),.25)+2*max(0.,.01-r.minzero);
              if(!isfinite(err)||r.minjac<.05)return 100;
              return err;
            }catch(...){return 100;}
@@ -318,22 +318,22 @@ jobs:
           int main(){
            H p{};for(int j=0;j<13;j++)p[j]=par[j];p[13]=Amax;
            eval(p,720,true);
-           p[14]=.1;p[15]=.18;p[16]=.15;p[17]=.11;p[18]=.06;p[19]=.025;
+           p[14]=-.03;p[15]=-.04;p[16]=.05;p[17]=.06;p[18]=.04;p[19]=.025;
            for(int n:{480,960})eval(p,n,true);
-           mt19937_64 gen(13992179);
+           mt19937_64 gen(7749912511);
            auto toss=[&](){return uniform_real_distribution<double>(0,1)(gen);};
-           for(auto [n,k]:vector<pair<int,int>>{{84,3500},{124,2000},{180,900},{256,450}}){
+           for(auto [n,k]:vector<pair<int,int>>{{88,3600},{120,2800},{192,1450},{264,600}}){
              double c=eval(p,n),best=c;H keep=p;
              for(int i=0;i<k;i++){
                double cool=1.-double(i)/k;
                int j=toss()<.14?13:int(toss()*21),span=1+int(toss()*2.4);
-               double amp=(toss()-.5)*(.65*cool+.032)*sqrt(95./n);
+               double amp=(toss()-.5)*(.35*cool+.023)*sqrt(95./n);
                H w=p;
                if(j==13) w[13]=clamp(p[13]+amp*.1,1.72,2.36);
-               else if(j>13)for(int t=j;t<min(21,j+span);t++)w[t]=clamp(p[t]+amp*.24,-.48,.48);
+               else if(j>13)for(int t=j;t<min(21,j+span);t++)w[t]=clamp(p[t]+amp*.32,-.48,.48);
                else for(int t=j;t<min(13,j+span);t++)w[t]=clamp(p[t]+amp,1.7,14.);
                double z=eval(w,n);
-               if(z<c || toss()<exp((c-z)/(.026*cool*95./n))){p=w;c=z;if(c<best){best=c;keep=p;}}
+               if(z<c || toss()<exp((c-z)/(.018*cool*95./n))){p=w;c=z;if(c<best){best=c;keep=p;}}
              }
              p=keep;
              cout<<setprecision(17)<<"candidate "<<n<<" "<<best;
@@ -341,7 +341,7 @@ jobs:
              eval(p,n*2,true);
            }
            setup(p);
-           for(int n:{672,1344,2688})Run(n).run();
+           for(int n:{672,1344,2688,3456})Run(n).run();
           }
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
@@ -349,7 +349,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-four-steered-fans
+          name: spatial-four-constrained-turns
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
