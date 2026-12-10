@@ -117,3 +117,5 @@
 - [首相固定、末标释放后的一次合格物步](results/R940-releasing-the-terminal-material-witness-positions-allows-a-real-quarter-step-toward-the-fixed-initial-metric-of-torus-eleven.md)：同一冻结g₁₁,₀的上谱由.94938813降到.92009767，两条更大步真实焦超限。
 
 - [同一材料带实现任意有限相位和标记的独立真实出口数据](results/R940-one-common-material-strip-controls-the-real-outlet-frames-and-all-finite-free-jets-at-distinct-phases.md)：真正平直出口处j=M/N非零且各相异，切向演化输入行列式−j⁴。两次Hermite插值和IFT给位置、标架、M/N两分量各阶横喷的局部满射；非统一逆。
+
+- [完整相位横向响应的单标量射线公式](results/R940-the-full-phase-outlet-response-is-one-scalar-ray-transform-with-an-exact-finite-quadratic-defect.md)：固定入口平直基带线性响应满足αⱼ=jβⱼ；相容光滑对在任意有限阶范数中局部可逼近，有限变化有精确二次偏差。
