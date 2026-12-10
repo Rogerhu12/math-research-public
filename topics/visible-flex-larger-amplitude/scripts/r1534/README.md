@@ -1,0 +1,7 @@
+# R1534 original radial closure and topology producers
+
+Run `python3 restore_original_modules.py /path/to/scratch` to copy the literal original sources and proof supplements. This verifies source identities and performs zero scientific calculations. The root/star/axis/interval-audit parents are shared with the R1530 corrected audit; they are not duplicated.
+
+The actual radial computation is `python3 quarter_screw_star_enclose.py`. Its original run48435774615 used225time nodes,257quarter-angle nodes,8192quarter steps and four real ruling cells. The necessary initial-norm audit is `python3 quarter_screw_interval_audit.py`, original run48442844330. Both use the literal validated root module with112-bit Arb, NumPy2.2.6, SciPy1.15.3 and python-flint0.8.0. The explicit cap/material-flow and convex-compression arguments are complete in the main result; no finalized numeric admissible sleeve width or common cap metric is claimed.
+
+`quarter_screw_c_wall.js` is the exact original V8 BigInt wall certificate, also providing its Node entry point. It first ran in cellg8:87, with125-byte original scalar blob a91b99e32dc6fe7b1a310aa7c472b299263cdcf9, SHA-256fbfbf60291c5a0def6921a8488168b6235fe1d3c3dfa6fc145bfecaf70aff24d. Only its literal producer, parameters and original output hash enter main. Its literal source has Gitblob c99e6b48ce18984021224de174c8e557d81aab1f and SHA-2560d3b1ca97ce391c0548da06a9c84724eb18a3c00512e691923b66e7967adc35a. No original scientific budget is rerun for publication.

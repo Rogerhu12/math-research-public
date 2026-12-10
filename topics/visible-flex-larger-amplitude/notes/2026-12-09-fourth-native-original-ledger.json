@@ -676,6 +676,62 @@
       ],
       "archive": "log/2026-12-10-through-r1533.md",
       "scope": "Verbatim ordinary-commit file move retained as archived copy; no deleted history or altered old entries."
+    },
+    "R1530_audit_publication": {
+      "head": "ab31ee8279644d23a711de0a2a0226dcf81301a6",
+      "run": 48445073487,
+      "job": 148806453739,
+      "read": [
+        "2026-12-10T01:03:38Z",
+        "3f8a3b9592955d60f0e580f4c59efc698d17a70b"
+      ],
+      "three_diffs_empty": true,
+      "topic_before": 199633482,
+      "topic_after": 199663073,
+      "log_archive": [
+        "log/2026-12-10-through-r1533.md",
+        "f76a08f8ccf791e8a967d095fbfe6f9dd63defa2",
+        99994
+      ],
+      "science_reruns": 0
+    },
+    "local_recovery_20261210_0109": {
+      "actual_pull": [
+        "2026-12-10T01:09:48.052868Z",
+        "a20a77539f4ead7bbae20004b7c782aaf8bdca23"
+      ],
+      "previous": "6de8ac3fd2fc54ccbbc6d16ce9c69d1366623755",
+      "three_readme_diffs_empty": true,
+      "scope": "Fresh shallow blob-filtered sparse checkout after prior /tmp state disappeared. Public read/pull succeeded. Continue authorized publication with local terminal git."
+    },
+    "R1534_sources": {
+      "radial": [
+        "2f5a872c79a954910140f8e2569702f8cdb1cdab",
+        9990
+      ],
+      "explicit": [
+        "7b9aedda2b0f6e686ca4a07e7ffaf250cde4b18b",
+        3974
+      ],
+      "topology": [
+        "5657c44dbab6bf7910c97fd4b0bd5491eb90a52a",
+        9601
+      ],
+      "c_wall": [
+        "c99e6b48ce18984021224de174c8e557d81aab1f",
+        3605,
+        "0d3b1ca97ce391c0548da06a9c84724eb18a3c00512e691923b66e7967adc35a"
+      ],
+      "c_wall_original_return": [
+        "a91b99e32dc6fe7b1a310aa7c472b299263cdcf9",
+        125,
+        "fbfbf60291c5a0def6921a8488168b6235fe1d3c3dfa6fc145bfecaf70aff24d"
+      ],
+      "c_wall_original_execution": "V8g8:87, no native run invented",
+      "radial_run": 48435774615,
+      "radial_job": 148774043129,
+      "audited_initial_norms_run": 48442844330,
+      "scope": "Exact same hard component, free whole cap geometry; no common cap metric or quantitative compressed reach. No scientific execution to register."
     }
   }
 }
