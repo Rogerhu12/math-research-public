@@ -1,0 +1,8 @@
+{
+  "source_commit": "25e2ff0fa542a0cb932ac2cd29e68ab4552aa25b",
+  "retained_current_manifest": "results/runs/48444734063/extension-1-inspect-historical-note-and-run-body-capacity/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1820,
+  "tracked_directory_before_bytes": 199158000,
+  "registry_sha256": "eb174d0917230abfa2e9699111fdb0669ea811e054e34b1b480a04569b7910e9"
+}
