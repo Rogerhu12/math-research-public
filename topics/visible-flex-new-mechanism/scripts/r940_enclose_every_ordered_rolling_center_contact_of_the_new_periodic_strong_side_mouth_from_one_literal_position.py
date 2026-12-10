@@ -65,35 +65,54 @@ def levels(x):
     return out[::-1]
 def visit(bb):
     N=levels(bb['N']);Y=levels(bb['Y']);D=levels(bb['dN']);E=levels(bb['dY']);m=len(N)-1;M=2**m
-    i=np.array([0],int);j=i.copy();used=0;near=0;far=0;bound=np.inf
-    for l in range(m+1):
-        sz=2**l;used+=len(i)
+    used=near=far=unresolved=0;bound=np.inf;first=None;bad=None
+    pending=[(0,np.array([0],int),np.array([0],int))]
+    while pending:
+        l,i,j=pending.pop();sz=2**l;used+=len(i)
         d=np.minimum((i-j)%sz,(j-i)%sz)
-        skip=np.zeros(len(i),bool)
-        sh=np.ceil(np.log2(d+1)).astype(int)
+        skip=np.zeros(len(i),bool);sh=np.ceil(np.log2(d+1)).astype(int)
         for t in np.unique(sh):
             ids=np.flatnonzero((sh==t)&(d<=sz//4))
-            if not len(ids):continue
+            if len(ids)==0:continue
             ai=i[ids]>>t;aj=j[ids]>>t
-            # Along the shorter arc the two ancestors coincide or are adjacent.
-            n1=hull(at(D[l-t],ai),at(D[l-t],aj));y1=hull(at(E[l-t],ai),at(E[l-t],aj));lo=dot(n1,y1)[0]
-            good=lo>0;skip[ids[good]]=True;near+=int(good.sum())
+            n1=hull(at(D[l-t],ai),at(D[l-t],aj));y1=hull(at(E[l-t],ai),at(E[l-t],aj))
+            lo=dot(n1,y1)[0];good=lo>0;skip[ids[good]]=True
+            near+=int(good.sum())
             if np.any(good):bound=min(bound,float(dn(dn(dn(lo[good].min()*M)*M)/49)))
         i=i[~skip];j=j[~skip]
-        if not len(i):return dict(success=True,boxes=used,near=near,far=far,angular_lower=bound)
+        if len(i)==0:continue
         v=dot(at(N[l],i),sub(at(Y[l],i),at(Y[l],j)))
-        bad=np.flatnonzero(v[1]<0)
-        if len(bad):
-            k=bad[0]
-            return dict(success=False,boxes=used,negative=[l,int(i[k]),int(j[k]),float(v[1][k])])
+        failed=np.flatnonzero(v[1]<0)
+        if len(failed):
+            k=failed[0];bad=[l,int(i[k]),int(j[k]),float(v[1][k])];break
         good=v[0]>0;far+=int(good.sum())
         if np.any(good):bound=min(bound,float(dn(.5*v[0][good].min())))
         i=i[~good];j=j[~good]
-        if not len(i):return dict(success=True,boxes=used,near=near,far=far,angular_lower=bound)
-        if l==m:break
-        i=(2*i[:,None]+np.array([0,0,1,1])).ravel()
-        j=(2*j[:,None]+np.array([0,1,0,1])).ravel()
-    return dict(success=False,boxes=used,unresolved=int(len(i)),first=[int(i[0]),int(j[0])])
+        if not len(i):continue
+        if l==m:
+            unresolved+=len(i)
+            if first is None:first=[int(i[0]),int(j[0])]
+            continue
+        ii=(2*i[:,None]+np.array([0,0,1,1])).ravel()
+        jj=(2*j[:,None]+np.array([0,1,0,1])).ravel()
+        for h in range(0,len(ii),8192):
+            pending.append((l+1,ii[h:h+8192].copy(),jj[h:h+8192].copy()))
+    if bad is not None:return dict(success=False,boxes=used,negative=bad)
+    return dict(success=unresolved==0,boxes=used,near=near,far=far,angular_lower=bound,unresolved=unresolved,first=first)
+
+def find_certified_node_witness(x,z,r):
+    X=at(x,(slice(None),0));Z=at(z,(slice(None),0))
+    D=at(deriv_coeff(x),(slice(None),0))
+    H=cross(D,Z);N=div(H,expand(norm(H)))
+    Y=sub(X,mul(lit(r),N));M=len(X[0])
+    ids=np.arange(M);shifts=sorted(set([1,2,3,4,5,6,7,8,12,16,24,32,48]+list(map(int,np.rint(np.geomspace(64,M//2,110))))))
+    for shift in shifts:
+        for j in [(ids+shift)%M,(ids-shift)%M]:
+            v=dot(N,sub(Y,at(Y,j)))
+            k=int(np.argmin(v[1]))
+            if v[1][k]<0:return [k,int(j[k]),float(v[1][k])]
+    return None
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True,parents=True)
     f=next(Path(sys.argv[3]).rglob(cfg['member']));assert hashlib.sha256(f.read_bytes()).hexdigest()==cfg['sha']
@@ -106,7 +125,9 @@ def main():
     for rr in cfg['radii']:
         r=float(np.nextafter(rr,np.inf));xx=x;zz=z
         for k in range(cfg['max_subdivisions']+1):
-            bb=price_cells(xx,zz,r);test=visit(bb);N=bb['N'];D=bb['dN']
+            bb=price_cells(xx,zz,r);witness=find_certified_node_witness(xx,zz,r)
+            test=dict(success=False,negative_nodes=witness,negative=True) if witness is not None else visit(bb)
+            N=bb['N'];D=bb['dN']
             azi=sub(mul(comp(N,0),comp(D,1)),mul(comp(N,1),comp(D,0)))
             h=norm(bb['Y'])[1].max()
             nd=comp(N,2);donor=cfg['donor_height'];X0=sub(bb['Y'],lit(np.array([0.,0.,donor])))
