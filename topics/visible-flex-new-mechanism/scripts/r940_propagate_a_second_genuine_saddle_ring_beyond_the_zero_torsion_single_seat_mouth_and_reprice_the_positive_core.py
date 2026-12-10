@@ -31,7 +31,10 @@ def price(z,sp,J,j,K,r):
     tau=C*T-np.cross(omega,X);six=np.column_stack([omega,tau])/C
     mat=(np.pi/len(z))*(six.T@FD(six)-FD(six).T@six);S=.5*np.trace(mat[:3,3:]);A=-mat[3,4]
     yy=(X-r*N)*np.array([1,1,.025]);support=dot(yy,N)
-    return dict(S=float(S),A=float(A),height=float(A/S) if S>0 else 1e5,area_room=float(1.474*S-A),
+    W=np.array([-mat[1,2],mat[0,2],-mat[0,1]])
+    foot=X[np.argmin(X[:,2])];at=1.474
+    translated=A-at*S+foot@(at*W+mat[2,3:]-np.array([0,0,S]))
+    return dict(lowest_foot_room=float(-translated),lowest_foot=foot.tolist(),S=float(S),A=float(A),height=float(A/S) if S>0 else 1e5,area_room=float(1.474*S-A),
                 rim_diameter=float(2*np.linalg.norm(X,axis=1).max()),focal=float(r*kap.max()),flow=float(support.min()),
                 gram=float(np.max(.5*(abs(err0+err2)+np.hypot(err0-err2,2*err1)))),
                 derivative=float(np.max(np.linalg.norm(U-J*sp[:,None]*T,axis=1))),kmin=float(k.min()),
@@ -70,7 +73,7 @@ def advance(q,n,L,d,cfg):
 def score(q):
     if not q['complete']:return 1e7
     p=q['peak'];e=q['end']
-    return e['height']+30*max(0,p['focal']-.99)+18*max(0,p['rim_diameter']-2.941)+20*max(0,-q['minimum_flow'])+10*p['gram']
+    return max(0,-e['lowest_foot_room'])+max(0,.02-e['S'])+16*max(0,p['focal']-.99)+15*max(0,p['rim_diameter']-2.941)+20*max(0,-q['minimum_flow'])+10*p['gram']
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
     f=next(Path(sys.argv[3]).rglob(cfg['member']));assert hashlib.sha256(f.read_bytes()).hexdigest()==cfg['sha']
