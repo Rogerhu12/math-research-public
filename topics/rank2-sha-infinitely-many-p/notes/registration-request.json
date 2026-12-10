@@ -3,32 +3,25 @@
   "supplements": [],
   "entries": [
     {
-      "number": 1761,
-      "source": "notes/2026-12-10-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md",
-      "result": "results/R1761-the-cyclotomic-filtration-of-the-minimum-orbit-index-and-every-cyclic-capitulation-factor.md",
-      "title": "The cyclotomic filtration of the minimum orbit index and every cyclic capitulation factor",
-      "summary": "无维数限制给出所有浅层最小轨道指数的截断部分和公式和达到最大限制核的每个循环因子。"
+      "number": 1765,
+      "source": "notes/2026-12-10-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md",
+      "result": "results/R1765-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md",
+      "title": "Independent prime divisors of the same integral Heegner orbit denominator",
+      "summary": "同一整 Heegner 轨道逆差分分母的大素数赋值彼此独立，给出精确联合分布和筛后只检验四倍点的充分条件。"
     },
     {
-      "number": 1762,
-      "source": "notes/2026-12-10-the-original-ordinary-tangent-digit-from-one-residue-field-division-polynomial.md",
-      "result": "results/R1762-the-original-ordinary-tangent-digit-from-one-residue-field-division-polynomial.md",
-      "title": "The original ordinary tangent digit from one residue-field division polynomial",
-      "summary": "以留数域的一个除法多项式计算完整普通首位，给出精确保留相位和升位项的分部求和。"
+      "number": 1766,
+      "source": "notes/2026-12-10-a-trace-one-test-over-the-fixed-cm-field-for-every-one-sided-marked-orbit.md",
+      "result": "results/R1766-a-trace-one-test-over-the-fixed-cm-field-for-every-one-sided-marked-orbit.md",
+      "title": "A trace-one test over the fixed CM field for every one-sided marked orbit",
+      "summary": "以三条非零参考轨造迹一元，把所有准许研究素数的整群环检验同时降至固定 CM 二次域并保留二阶矩。"
     },
     {
-      "number": 1763,
-      "source": "notes/2026-12-10-the-trace-polynomials-and-the-first-witt-coefficient-of-the-ordinary-division-kernel.md",
-      "result": "results/R1763-the-trace-polynomials-and-the-first-witt-coefficient-of-the-ordinary-division-kernel.md",
-      "title": "The Frobenius trace polynomials and the first Witt coefficient of the ordinary division kernel",
-      "summary": "真实除法多项式内点由固定 Frobenius 迹多项式给出，端点保留有限相位，并确定首个 Witt 位。"
-    },
-    {
-      "number": 1764,
-      "source": "notes/2026-12-10-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md",
-      "result": "results/R1764-removing-the-entire-ordinary-division-orbit-from-the-original-tangent-digit.md",
-      "title": "Removing the entire ordinary division orbit from the original tangent digit",
-      "summary": "留数抵消 Fourier 分母，完整普通首位可删除整条新除点轨道，只用固定旧标记与椭圆函数系数。"
+      "number": 1767,
+      "source": "notes/2026-12-10-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md",
+      "result": "results/R1767-exact-original-length-in-the-inert-scalar-and-both-split-difference-denominators.md",
+      "title": "Exact original length in the inert scalar and both split difference denominators",
+      "summary": "负十一指定分裂素数上，惯性与分裂标量赋值均恰为原总长度一半，任意循环域两次逆差分的分母由有理平面上的一次行和二次块给出。"
     }
   ]
 }
