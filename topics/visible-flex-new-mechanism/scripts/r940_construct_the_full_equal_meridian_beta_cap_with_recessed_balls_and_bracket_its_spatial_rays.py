@@ -46,7 +46,7 @@ class Body(Cap):
                 hd,Xd=soft(n,donor,.00009,.001)
                 _,Xd=compact(h0,hd,X0,Xd,n,.0003);branches.append(Xd+common)
             res.append(np.stack(branches,axis=1));normal.append(n)
-        return np.vstack(res).reshape((*shape,2,3)),np.vstack(normal).reshape((*shape,3))
+        return np.vstack(res).reshape((*shape,len(self.clouds),3)),np.vstack(normal).reshape((*shape,3))
     def point(self,p,b):
         X,N=self.component(p,b);return (1-self.t)*X[...,0,:]+self.t*X[...,1,:],N
     def fit(self):

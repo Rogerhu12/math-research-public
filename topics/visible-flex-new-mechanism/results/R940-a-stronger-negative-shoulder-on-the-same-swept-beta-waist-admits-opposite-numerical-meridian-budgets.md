@@ -95,3 +95,46 @@ The difference of its restrictions to the two normal meridians is \(2\frac{d}{d\
 The additional exposure is now quantitative on this same rim. The complete ordered-pair integral test, applied directly to the saved interval cover with \(Y\) replaced by \(Y-eN\), closes for each \(e=.002,.004,\ldots,.018\). At .018 the smallest same-cell derivative bound is still greater than .15877019; the number of unresolved ordered pairs is zero. At .012 the same bound is greater than .5001629. The actual boundary also satisfies \((X\times T)_3>.5533210\), so its spatial azimuth goes monotonically once around the vertical axis. These calculations use the external true rim cover specified above, with the parameters in `20261210-additional-inward-offset-on-the-true-stronger-beta-rim.json`.
 
 For a smooth strictly convex realization, spatial rays permit a finite bracket without differentiating a very stiff Gauss chart. Samples \(X_i\) and their outward normals \(n_i\) give the outer bound \(\min_{v\cdot n_i>0}(X_i\cdot n_i)/(v\cdot n_i)\) on the radial distance along a unit ray \(v\). The radial extent of the convex hull of the sampled positions and known interior rolling-ball points gives the lower bound. The actual harmonic-disk stiffness and its full three-entry metric can thus be evaluated on successive spatial meshes with independently refined normal samples. The positive-diameter result above still concerns the exact support, and estimates on a finite spatial mesh are reported separately.
+
+## Spatial ray geometry and smooth interior variations
+
+For the finite terminal position on this mouth, take \(e=.012,\gamma=.002\) in the recessed-ball construction and smooth the two opposite interior support functions. Directly integrating the two full axis supports gives length differences \(-.0457789010\) and \(+.7715634628\). Their convex combination at \(0.05600945584\) gives both lengths \(1.7420626893\). On 60 radial by 192 angular material points, 136 by 544 supporting directions bound the spatial ray radii from above. The convex hull of the actual supporting points and inward rolling-ball points bounds the same radii from below. The largest computed interior difference is .004605, with median .000297. The midpoint mesh has no flipped harmonic triangle, has least outward face cosine .37998, and has twelve boundary energy eigenvalues between .82835 and 1.20714. Its largest three-entry metric error against the fitted radial density is 1.38022. These are finite prices for the explicitly sampled terminal field. The full true-belt construction and its two signed length margins are the independently proved statements above. In particular, the spatial ray estimates do not assume that a sampled owner proves uniqueness on the continuous true collar. The numerical seed is the member `convex-recessed-ball-equal-meridian-beta-cap-and-spatial-ray-sandwich.npz`, SHA-256 `776def30cc2bf72b639feb49a0e1d389acce4095f072ba003bfb13bb509ecb46`, in the archived construction data.
+
+An interior rolling radius gives a first-derivative version of a radial bracket. Suppose the true contact \(Rv\) of a unit spatial ray has outer unit normal \(n\), \(L\le R\le U\), and some supporting halfspace of normal \(n_i\) gives \(U=h_i/(v\cdot n_i)\) with positive denominator. Supporting the interior ball centered at \(Rv-rn\) by the same plane gives
+\[
+  1-n\cdot n_i \le (U-L)(v\cdot n_i)/r.
+\]
+Every known interior point \(P\) also implies
+\[
+  s\cdot(P-(v\cdot P)v)\le U-v\cdot P,\qquad
+  s=\frac{n-(n\cdot v)v}{n\cdot v}.
+\]
+Where \(n\cdot v>0\), the exact spatial ray metric is \(R^2(\sigma+s^\flat\otimes s^\flat)\) in unit angular directions. Thus true position and normal enclosures on a continuum of rays suffice for its three components even if the Gauss-coordinate speeds have narrow peaks. A discrete set of brackets alone only tests the sampled rays.
+
+To vary the physical surface, each additional interior point cloud can be placed strictly behind every rim contact plane using the continuous terminal boxes. The four sign copies of each horizontal point preserve both mirrors. Convex combinations of the resulting whole supports preserve the common rolling radius and the boundary data. For each choice of the other cloud coefficients, solve the two linear equations for the original positive/negative cloud coefficients to impose total weight one and equality of the two meridians. Strictly positive reserves on both anchors persist under small errors in the length integrals. Each physical variation then changes the harmonic Dirichlet solution on its own disk.
+
+In the harmonic disk write the trial radial comparison as \(e^{f(t)}(dr^2+r^2d\theta^2)\), \(t=r^2\), increasing from pole to mouth. Let \(C_*\) be the mouth radius and \(p_*\) its intrinsic derivative towards the pole from the incoming belt. Then the matching conditions are
+\[
+ f(1)=2\log C_*,\quad f'(1)=-1-p_*,\quad
+ f''(1)=-f'(1),\quad f'''(1)=K'_* C_*^3/4-2f''(1).
+\]
+Indeed \(C=e^{f/2}r\), \(\partial_\ell=-e^{-f/2}\partial_r\), and \(K=-2e^{-f}(f'+t f'')\). An outer cubic bubble equal to \((t-1)^3/6\) near the mouth imposes the last derivative without constraining the inner radial knots. Matching these radial quantities alone leaves the full spatial metric to be solved.
+
+The spatial donor solver also encloses both whole axial support integrals for every cloud using the actual terminal boxes. The finite satellite spacing contributes at most half one rim mesh step times the bound on the derivative of the recessed centers. The compact maxima and donor temperatures contribute explicit one-sided support errors. These bounds price the support formula even before the chosen numerical transition has a whole-cap regularity certificate. If the true residual has either sign, convex interpolation with the certified anchor of opposite sign restores the equal-length condition. This last correction can change the metric and must be repriced on the corrected surface.
+
+## A continuous smoothing on all normal directions
+
+There is also a construction on the true rim that does not require a numerical choice of the width where a single sampled owner remains active. Let \(Y\) be its rolling-center curve, in a period-one parameter with Lipschitz constant \(A\), and write \(H(n)=\max_\xi Y(\xi)\cdot n\). Choose a nonnegative smooth function \(\eta\) on the sphere. It is positive off the rim normal curve and equals the eighth power of signed spherical distance on a collar. For \(\tau=\epsilon\eta>0\) put
+\[
+ H_\epsilon(n)=\tau\log\int_0^1 e^{Y(\xi)\cdot n/\tau}\,d\xi .
+\]
+Set \(H_\epsilon=H\) on the normal curve. The normalized period measure matters for the following sign. Denote the tilted probability density by \(p\) and its relative entropy by \(D=\int p\log p\). For \(Q_f=\nabla^2 f+f\sigma\),
+\[
+ Q_{H_\epsilon}\succeq-D Q_\tau,\qquad
+ \nabla H_\epsilon+H_\epsilon n=\int Yp\,d\xi-D(\nabla\tau+\tau n).
+\]
+Indeed the perspective \(B(x,v)=v\log\int \exp(Y\cdot x/v)\) is convex and positively one-homogeneous. Its partial derivatives are \(\int Yp\) and \(-D\). Composing its Hessian with \((dn,d\tau)\) leaves a nonnegative quadratic form. The remaining covariant terms give exactly \(-D Q_\tau\) by Euler's identity.
+
+The Lipschitz bound gives an interval of measure at least \(\min(1,\tau/A)\) on which \(Y\cdot n\ge H-\tau\), with \(A=0\) interpreted separately. Hence \(0\le D\le1+\log^+(A/\tau)\) and \(0\le H-H_\epsilon\le\tau[1+\log^+(A/\tau)]\). Both \((1+|\log\eta|)\|Q_\eta\|\) and \((1+|\log\eta|)(|\nabla\eta|+\eta)\) are bounded. The possible loss of rolling radius, and the displacement of the new center from the convex hull of the old centers, are therefore bounded by \(C\epsilon(1+|\log\epsilon|)\) uniformly on the sphere. Any strict prior radius, diameter and donor-separation margins absorb this explicit type of perturbation for sufficiently small \(\epsilon\).
+
+The exposed rim has a unique nondegenerate maximizer on some collar, by the strict contact and \(Y'\cdot N'>0\) proved above. With the differentiability needed for three support derivatives there, the parameter-dependent Morse change of variable \(q^2=H-Y\cdot n\) gives \(\int e^{(Y\cdot n-H)/\tau}=\sqrt{\tau}\,J(n,\sqrt{\tau})\). Here \(J\) and its first three derivatives extend continuously and \(J(n,0)>0\). This follows by applying the change on a cutoff neighborhood of the maximum, scaling \(q=\sqrt{\tau}\,u\) and differentiating the smooth bounded amplitude under \(e^{-u^2}\). The complementary integral and its derivatives are exponentially small. Consequently \(H_\epsilon-H=\tau[\tfrac12\log\tau+\log J]\) has zero derivatives through order three on the rim. The contact position and the two derivatives of its regularized physical parametrization are preserved, including the prescribed common \(3/2\) support term when it is added. This supplies a smooth alternative over the whole sphere. The finite spatial-ray figures above use their separately specified recessed-ball support.

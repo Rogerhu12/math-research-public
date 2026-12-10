@@ -1,0 +1,160 @@
+{
+  "member": "finite-fixed-material-terminal-position-frame-and-curvatures-on-the-new-stronger-beta-rim.npz",
+  "sha": "25200fe11f33a90b494721e4864a54b837fd42ca0204e48b4d106a430e13cbab",
+  "e": 0.012,
+  "gamma": 0.002,
+  "bank": 8192,
+  "box_member": "certified-true-terminal-normal-center-cauchy-boxes-65536.npz",
+  "box_sha": "063cf7762e783af592c0e89014385fb186cb714d0975418a03cf19c39faedab5",
+  "previous_member": "convex-recessed-ball-equal-meridian-beta-cap-and-spatial-ray-sandwich.npz",
+  "previous_sha": "776def30cc2bf72b639feb49a0e1d389acce4095f072ba003bfb13bb509ecb46",
+  "center_radius": 1.171998,
+  "gap": 0.002,
+  "length_nodes": 3072,
+  "width": 0.0002,
+  "shapes": [
+    [
+      0.66,
+      1,
+      0.52
+    ],
+    [
+      0.66,
+      1,
+      0.8
+    ],
+    [
+      0.66,
+      1,
+      1
+    ],
+    [
+      0.66,
+      0.68,
+      1
+    ],
+    [
+      0.66,
+      0.33,
+      1
+    ],
+    [
+      0.66,
+      0.13,
+      1
+    ],
+    [
+      0.86,
+      1,
+      0.52
+    ],
+    [
+      0.86,
+      1,
+      0.8
+    ],
+    [
+      0.86,
+      1,
+      1
+    ],
+    [
+      0.86,
+      0.68,
+      1
+    ],
+    [
+      0.86,
+      0.33,
+      1
+    ],
+    [
+      0.86,
+      0.13,
+      1
+    ],
+    [
+      1.04,
+      1,
+      0.52
+    ],
+    [
+      1.04,
+      1,
+      0.8
+    ],
+    [
+      1.04,
+      1,
+      1
+    ],
+    [
+      1.04,
+      0.68,
+      1
+    ],
+    [
+      1.04,
+      0.33,
+      1
+    ],
+    [
+      1.04,
+      0.13,
+      1
+    ],
+    [
+      1.132,
+      1,
+      0.52
+    ],
+    [
+      1.132,
+      1,
+      0.8
+    ],
+    [
+      1.132,
+      1,
+      1
+    ],
+    [
+      1.132,
+      0.68,
+      1
+    ],
+    [
+      1.132,
+      0.33,
+      1
+    ],
+    [
+      1.132,
+      0.13,
+      1
+    ]
+  ],
+  "stages": [
+    [
+      50,
+      188,
+      27,
+      92,
+      8
+    ],
+    [
+      74,
+      280,
+      36,
+      120,
+      7
+    ]
+  ],
+  "test": [
+    120,
+    448,
+    53,
+    172
+  ],
+  "energy_weight": 0.13
+}

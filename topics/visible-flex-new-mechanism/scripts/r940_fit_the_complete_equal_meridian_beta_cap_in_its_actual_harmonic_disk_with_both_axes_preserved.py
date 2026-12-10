@@ -54,7 +54,33 @@ def radial_basis(t):
     knots=np.r_[np.zeros(4),np.arange(1,15)/15,np.ones(4)];spl=BSpline(knots,np.eye(len(knots)-4),3)
     return spl(t),spl(t,1)
 
-def full_disk(X,N,tri,na,dirs=None,reference=None):
+def metric_basis(t, boundary):
+    B, Bp = radial_basis(t)
+    if boundary is None:
+        return B, Bp, np.zeros_like(t), np.zeros_like(t)
+    from scipy.linalg import null_space
+    C, Cp, Kp, width = boundary
+    knots = np.r_[np.zeros(4), np.arange(1, 15) / 15, np.ones(4)]
+    spline = BSpline(knots, np.eye(len(knots) - 4), 3)
+    A = np.array([spline(1, k) for k in range(3)])
+    target = np.array([2*np.log(C), -1-Cp, 1+Cp])
+    third = Kp*C**3/4 - 2*target[-1]
+    norm = np.linalg.norm(A, axis=1)
+    part = np.linalg.lstsq(A/norm[:, None], target/norm, rcond=None)[0]
+    Z = null_space(A/norm[:, None])
+    v = t-1
+    # Compactly support the imposed third derivative in the outermost collar.
+    x = np.clip(2+2*v/width, 0, 1)
+    h = x**3*(10+x*(-15+6*x))
+    hp = (60/width)*x*x*(1-x)**2
+    b = v**3*h/6
+    bp = v**2*h/2 + v**3*hp/6
+    D = spline(1, 3)
+    F = B - b[:, None]*D
+    Fp = Bp - bp[:, None]*D
+    return F@Z, Fp@Z, F@part+b*third, Fp@part+bp*third
+
+def full_disk(X,N,tri,na,dirs=None,reference=None,rim_metric=None,energy_weight=0.):
     M,G,A,area,d=stiffness(X,tri);factor=splu(M[na:,na:])
     theta=2*np.pi*np.arange(na)/na;F=np.column_stack([fun(k*theta)/np.sqrt(np.pi*k) for k in range(1,7) for fun in [np.cos,np.sin]])
     U=np.empty((len(X),12));U[:na]=F;U[na:]=factor.solve(-M[na:,:na]@F)
@@ -64,27 +90,37 @@ def full_disk(X,N,tri,na,dirs=None,reference=None):
     # Work with det(J) before its square to preserve tiny positive determinants.
     logden=np.log(2*area/np.abs(det));pol=H[tri].mean(axis=1);t=np.einsum('ni,ni->n',pol,pol)
     if min(t)<-1e-6 or max(t)>1.01:raise ValueError('Harmonic centroid lies outside the finite disk')
-    S,Sp=radial_basis(t);w=np.sqrt(np.maximum(abs(det),1e-14)/sum(abs(det)))
+    S,Sp,base,basep=metric_basis(t,rim_metric);w=np.sqrt(np.maximum(abs(det),1e-14)/sum(abs(det)))
     if reference is None:
-        reference=np.linalg.lstsq(S*w[:,None],w*logden,rcond=1e-11)[0]
-    zz=S@reference;v=np.column_stack([U0,U1,logden-zz]);res=(w[:,None]*v).ravel()
+        reference=np.linalg.lstsq(S*w[:,None],w*(logden-base),rcond=1e-11)[0]
+    zz=base+S@reference;v=np.column_stack([U0,U1,logden-zz]);res=(w[:,None]*v).ravel()
     rho=np.exp(np.clip(zz,-40,40));gval=np.linalg.eigvalsh(g)/rho[:,None]
     signed=dot(np.cross(d[:,:,0],d[:,:,1])/(2*area[:,None]),N[tri[:,0]])
     rec=dict(full_three_channel_rms=float(np.linalg.norm(res)),true_three_entry_discrete_peak=float(np.max(abs(gval-1))),
              true_three_entry_discrete_quantile=np.quantile(np.max(abs(gval-1),axis=1),[.5,.95,.995]).tolist(),
              twelve_energy=[float(spec[0]),float(spec[-1])],harmonic_fold_fraction=float(np.mean(det<=0)),minimum_oriented_face=float(signed.min()),
              max_radius=float(np.linalg.norm(X,axis=1).max()),min_radial_factor=float(rho.min()),max_radial_factor=float(rho.max()))
+    mask=np.triu_indices(12)
+    ew=energy_weight*np.where(mask[0]==mask[1],1.,np.sqrt(2.))
+    energy_res=ew*(en-np.eye(12))[mask]
+    rec['metric_energy_objective']=float(np.hypot(np.linalg.norm(res),np.linalg.norm(energy_res)))
     if dirs is None:return rec,reference,H,en
+    energy_grad=[]
+    if energy_weight:
+        edgeU=np.stack([U[tri[:,1]]-U[tri[:,0]],U[tri[:,2]]-U[tri[:,0]]],axis=1)
     grad=[];dHbank=[];B=np.array([[-1.,1.,0.],[-1.,0.,1.]])
     hpar=J.swapaxes(1,2);count=dirs.shape[-1];rhs=np.zeros((len(X),2,count));dgs=[]
     for q in range(count):
         V=dirs[:,:,q];dd=np.stack([V[tri[:,1]]-V[tri[:,0]],V[tri[:,2]]-V[tri[:,0]]],axis=2)
         vG=d.swapaxes(1,2)@dd;vG=vG+vG.swapaxes(1,2);dgs.append(vG)
         tG=np.einsum('nij,nji->n',A,vG);C=area[:,None,None]*(.5*tG[:,None,None]*A-A@vG@A)
+        if energy_weight:
+            d_en=np.einsum('nai,naj->ij',edgeU,C@edgeU,optimize=True)
+            energy_grad.append(ew*d_en[mask])
         local=B.T@C@hpar
         for k in range(3):np.add.at(rhs[:,:,q],tri[:,k],local[:,k])
     V=np.zeros_like(rhs);V[na:]=factor.solve(-rhs[na:].reshape(len(X)-na,-1)).reshape(len(X)-na,2,count)
-    rgrad=Sp@reference
+    rgrad=basep+Sp@reference
     for q in range(count):
         dv=V[:,:,q];vG=dgs[q];vJ=np.stack([dv[tri[:,1]]-dv[tri[:,0]],dv[tri[:,2]]-dv[tri[:,0]]],axis=2);P=vJ@I
         vg=I.swapaxes(1,2)@vG@I-P.swapaxes(1,2)@g-g@P
@@ -94,7 +130,12 @@ def full_disk(X,N,tri,na,dirs=None,reference=None):
         lj=np.trace(P,axis1=1,axis2=2);dw=.5*(lj-np.sum(w*w*lj))
         grad.append((w[:,None]*(np.column_stack([u0,u1,den])+dw[:,None]*v)).ravel())
     radial=np.zeros((len(tri),3,S.shape[1]));radial[:,2,:]=-w[:,None]*S
-    return rec,reference,H,en,res,np.column_stack(grad+[radial.reshape(3*len(tri),-1)])
+    complete=np.column_stack(grad+[radial.reshape(3*len(tri),-1)])
+    if energy_weight:
+        energy_block=np.column_stack(energy_grad+[np.zeros((len(ew),S.shape[1]))])
+        complete=np.vstack([complete,energy_block])
+        res=np.r_[res,energy_res]
+    return rec,reference,H,en,res,complete
 
 def run(cfg,out,inputs):
     find=lambda n:next(inputs.rglob(n));f=find(cfg['ring'])
