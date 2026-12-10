@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0e291a24a2efc21f323e162507cb98c06311aeaf
+最近读过的提交：8573077d066cadaf5ac6134f72509e39fb2252a6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1802：A large prime-order one-sided orbit with simultaneous central nonvanishing and a bound for its integral order
-
-正下对数密度的研究素数各有幂次多条实际单侧导子，整个素数阶轨道非零，原首个非零二项式矩的序号小于 3(p−1)/8，混合恒等列为单位。[完整证明](results/R1802-a-large-prime-order-one-sided-orbit-with-simultaneous-central-nonvanishing-and-a-bound-for-its-integral-order.md)。
-
 ### R1803：The even horizontal logarithm as a harmonic ternary theta weight and its full affine line of values
 
 水平对数的偶部有真正三元调和二次权，在旧微分非零处沿一条仿射线可取遍剩余域所有值。[完整证明](results/R1803-the-even-horizontal-logarithm-as-a-harmonic-ternary-theta-weight-and-its-full-affine-line-of-values.md)。
@@ -44,3 +40,7 @@
 ### R1806：The common rational Cartier profile at both types of prime of the fixed squared Hermite series
 
 固定平方 Hermite 级数在两型素数的平凡角有同一有理函数的 Cartier 返回公式，惯性处全角首次 Euler 积分有界。[完整证明](results/R1806-the-common-rational-cartier-profile-at-both-types-of-prime-of-the-fixed-squared-hermite-series.md)。
+
+### R1807：The exact ordinary common denominator of the first Euler primitive of the integerized squared Hermite sequence
+
+整化平方 Hermite 序列的首次 Euler 积分公分母恰为分裂素数的最小公倍数部分。一条固定有理序列在平凡角的三阶积分检测原通常有限。[完整证明](results/R1807-the-exact-ordinary-common-denominator-of-the-first-euler-primitive-of-the-integerized-squared-hermite-sequence.md)。

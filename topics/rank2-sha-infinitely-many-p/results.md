@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1807（The exact ordinary common denominator of the first Euler primitive of the integerized squared Hermite sequence）**。整化平方 Hermite 序列的首次 Euler 积分公分母恰为分裂素数的最小公倍数部分。一条固定有理序列在平凡角的三阶积分检测原通常有限。[完整证明](results/R1807-the-exact-ordinary-common-denominator-of-the-first-euler-primitive-of-the-integerized-squared-hermite-sequence.md)。
+
 - **R1806（The common rational Cartier profile at both types of prime of the fixed squared Hermite series）**。固定平方 Hermite 级数在两型素数的平凡角有同一有理函数的 Cartier 返回公式，惯性处全角首次 Euler 积分有界。[完整证明](results/R1806-the-common-rational-cartier-profile-at-both-types-of-prime-of-the-fixed-squared-hermite-series.md)。
 
 - **R1805（The common denominator of the original CM inverse at almost all bounded translates in one fixed number field）**。在一个固定圆分域中，几乎全部有界平移上的原逆差分整截断公共分母都有同一精确二次主项。[完整证明](results/R1805-the-common-denominator-of-the-original-cm-inverse-at-almost-all-bounded-translates-in-one-fixed-number-field.md)。
