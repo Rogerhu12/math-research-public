@@ -277,6 +277,93 @@ class FixedRoutes(FiberRoutes):
         z,_=P.native(0.);P.lower=2*bank.RNEW*np.sin(np.minimum(np.pi/2,bank.mag(z[P.i]-z[P.j])/(2*bank.RNEW)))
         return P
 
+def physical_squared_response(z, field, coef):
+    B=field.scalar_columns(z)
+    h=B@coef;h[:,0]+=1.
+    if np.any(h[:,0]<=0.):raise ArithmeticError('nonpositive parent radius in physical response')
+    U=Jmul(B,Jinv(h[:,:,None]))
+    dy=np.stack([Jmul(z[:,:,k:k+1],U) for k in range(3)],axis=2)
+    return field.transform(z,coef),dy
+
+def quadratic_form_columns(T,dT):
+    return np.einsum('nik,njkd->nijd',T,dT)+np.einsum('njk,nikd->nijd',T,dT)
+
+def full_physical_radius_direction(parent,field,raw,kept,candidates):
+    # Generalized spectral derivatives use the actual moving initial inverse, including t=0.
+    knots=np.asarray(TIMES);k=len(knots);m=field.n;times=np.unique(np.r_[knots,.5*(knots[:-1]+knots[1:])]);variation_error=None
+    grid=np.meshgrid(np.unique(np.r_[.0005,.004,.01,.024,.055,.09,.13,.2,.7,.95,.99,(np.arange(12)+.47)/12]),
+                     (np.arange(31)+.391)/31,indexing='ij')
+    grid=np.column_stack([v.ravel() for v in grid]);eye=np.eye(k);banks=[[],[]];vals=[[],[]]
+    for t in times:
+        t=float(t);w=at(t,eye)
+        add=np.array(sorted(kept.get(t,[]))).reshape(-1,2);xy=np.vstack((grid,add[add[:,0]<1.]))
+        y,v=xy.T;Y,V,J,_=bank.map2(y,v,at(t,parent.F.mc))
+        a=Points(parent.F.W.p,Y,TAU*V).w;b=Points(parent.F.W.p,y,TAU*v).w
+        tr=J.swapaxes(-1,-2)*np.stack((a[0],TAU*a[1]),axis=1)[:,None,:]/np.stack((b[0],TAU*b[1]),axis=1)[:,:,None]
+        src0=parent.any(0.,np.c_[Y,V]).z;src1=parent.any(t,xy).z
+        z0,d0=physical_squared_response(src0,field,raw[0]);z1,d1=physical_squared_response(src1,field,at(t,raw))
+        T0=tr@z0[:,1:3];T=z1[:,1:3];iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(-1,-2)))
+        def add_forms(slot,value,derivative,initial=None):
+            for side in (-1.,1.):
+                price=side*value;ii=np.argsort(price)[-24:]
+                out=w[None,:,None]*derivative[ii,None,:]
+                if initial is not None:out[:,0,:]+=initial[ii]
+                banks[slot].append(side*out.reshape(len(ii),k*m));vals[slot].append(price[ii])
+        def rows(dual,forms):
+            return np.einsum('ni,nijd,nj->nd',dual,forms,dual)
+        dG=quadratic_form_columns(T,d1[:,1:3]);dG0=quadratic_form_columns(T0,np.einsum('nij,njkd->nikd',tr,d0[:,1:3]))
+        Tstar=iv@T;ev,P=np.linalg.eigh(Tstar@Tstar.swapaxes(-1,-2));P=iv.swapaxes(-1,-2)@P
+        for j in (0,1):
+            e=P[:,:,j];add_forms(0,ev[:,j]-1.,rows(e,dG),-ev[:,j,None]*rows(e,dG0))
+        C=np.cross(T[:,0],T[:,1]);norm=np.linalg.norm(C,axis=1);normal=C/norm[:,None]
+        dC=np.cross(d1[:,1].swapaxes(-1,-2),T[:,1,None])+np.cross(T[:,0,None],d1[:,2].swapaxes(-1,-2))
+        dn=(dC-normal[:,None,:]*np.einsum('nmk,nk->nm',dC,normal)[:,:,None])/norm[:,None,None]
+        II=np.einsum('ni,nji->nj',normal,z1[:,3:])[:,[0,1,1,2]].reshape(-1,2,2)
+        dII=np.einsum('nmi,nji->njm',dn,z1[:,3:])+np.einsum('ni,njim->njm',normal,d1[:,3:])
+        dII=dII[:,[0,1,1,2]].reshape(-1,2,2,m)
+        if t==float(knots[k//2]):
+            idx=np.linspace(1,len(y)-2,17,dtype=int);step=2.e-6;test=SquaredField(field)
+            e0=np.sin(.73+np.arange(m));e1=np.cos(.63*np.arange(m));direct=[]
+            for sg in (-1.,1.):
+                a=test.transform(src0[idx],np.r_[raw[0],sg*step*e0]);d=test.transform(src1[idx],np.r_[at(t,raw),sg*step*e1])
+                v0=tr[idx]@a[:,1:3];v1=d[:,1:3];normal1=np.cross(v1[:,0],v1[:,1])
+                normal1/=np.linalg.norm(normal1,axis=1)[:,None]
+                ii=np.einsum('nj,nij->ni',normal1,d[:,3:])[:,[0,1,1,2]].reshape(-1,2,2)
+                direct.append(np.stack((v0@v0.swapaxes(-1,-2),v1@v1.swapaxes(-1,-2),ii)))
+            measured=(direct[1]-direct[0])/(2*step);formula=np.stack((dG0[idx]@e0,dG[idx]@e1,dII[idx]@e1))
+            variation_error=float(np.max(abs(formula-measured)/(1+abs(formula))))
+            if not np.isfinite(variation_error) or variation_error>1.5e-5:raise ArithmeticError(('actual squared-radius metric and focal response',variation_error))
+        iv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(-1,-2)))
+        ev,P=np.linalg.eigh(iv@II@iv.swapaxes(-1,-2));P=iv.swapaxes(-1,-2)@P
+        for j in (0,1):
+            e=P[:,:,j];add_forms(1,bank.RNEW*ev[:,j],bank.RNEW*(rows(e,dII)-ev[:,j,None]*rows(e,dG)))
+        parent.cache.clear();parent.parent.cache.clear()
+    A=[np.vstack(a) for a in banks];b=[np.concatenate(q) for q in vals];h=k*m
+    bounds=[(-.2,0. if j//m==0 and j%m>=field.m else .2) for j in range(h)]
+    # L1 regularization chooses a bounded physical proposal if an immovable station attains the peak.
+    from scipy.sparse import csr_matrix,eye as speye,hstack,vstack
+    stat=[]
+    for j,(a,value) in enumerate(zip(A,b)):
+        end=np.zeros((len(value),2));end[:,j]=-1.
+        stat.append(hstack((csr_matrix(a),csr_matrix((len(value),h)),csr_matrix(end))))
+    I=speye(h);Z=csr_matrix((h,2))
+    constraints=vstack((*stat,hstack((I,-I,Z)),hstack((-I,-I,Z)))).tocsr()
+    res=linprog(np.r_[np.zeros(h),np.full(h,.0003),1.,1.45],A_ub=constraints,
+                b_ub=np.r_[-b[0],1.-b[1],np.zeros(2*h)],bounds=bounds+[(0.,.2)]*h+[(0.,None)]*2,method='highs')
+    if not res.success:raise ArithmeticError(('actual all-column squared-radius direction',res.message))
+    full=res.x[:h].reshape(k,m)
+    def expected(z):
+        u=z.ravel();peak=float(max(b[0]+A[0]@u));focus=float(max(b[1]+A[1]@u))
+        return peak+1.45*max(0.,focus-1),peak,focus
+    items=[('all world columns',full)]+[('retained world direction '+str(i),x[1]) for i,x in enumerate(candidates)]
+    prices=[(expected(u*f),name,float(f),u*f) for name,u in items if np.max(abs(u))>1e-10 for f in (1.,.5,.25)]
+    if not prices:return None,dict(variables=h,actual_three_tensor_variation_error=variation_error,active_station_direction_rows=list(map(len,b)),parent=expected(np.zeros_like(raw)))
+    price,name,f,direction=min(prices,key=lambda r:r[0][0])
+    return direction,dict(variables=h,actual_three_tensor_variation_error=variation_error,active_station_direction_rows=list(map(len,b)),parent=expected(np.zeros_like(raw)),
+                          row_model_score_metric_focal=price,selected_family=name,selected_fraction=f,
+                          true_full_gram_and_focal_linear_program=float(res.fun),all_column_direction=full.tolist())
+
+
 def main(root,aux,out):
     def read(name):return json.loads(next(aux.rglob(name)).read_text())
     initial,rim,_,tab,_=restore(root,aux)
@@ -311,12 +398,14 @@ def main(root,aux,out):
         prev=np.asarray(r['steps'][-2]['coef']) if len(r['steps'])>1 else np.zeros_like(raw)
         delta=raw-prev;delta[0,field.m:]=np.minimum(delta[0,field.m:],0.)
         if np.max(abs(delta))>1e-8:candidates.append((r['independent']['gram']+.2,delta))
-    if not candidates:
-        rec['unresolved']='no distinct actual radial emitter was retained';save();return
-    d=min(candidates,key=lambda x:x[0])[1];F=SquaredField(field);limits,_=F.control_bounds(raw,d)
     kept={}
     for t,y,v in r['kept']:
         if y<1.:kept.setdefault(t,set()).add((y,v))
+    d,all_response=full_physical_radius_direction(parent,field,raw,kept,candidates)
+    rec['physical_full_world_direction']=all_response;save()
+    if d is None:
+        rec['unresolved']='the actual all-column and retained directions both vanish';save();return
+    F=SquaredField(field);limits,_=F.control_bounds(raw,d)
     gamma,guide=finite_correction(parent,field,raw,d,limits,max(.002,.9*r['independent']['gram']),kept,max(.99,r['independent']['focus']-.025),r['independent']['sampled_support_centers'])
     rec.update(direction=d.tolist(),proposed_time_amplitudes=gamma.tolist(),finite_metric_guide=guide);save()
     if np.max(abs(gamma[:,None]*d))<1e-9:
