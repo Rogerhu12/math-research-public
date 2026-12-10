@@ -1,8 +1,8 @@
-name: Raise the actual physical cap under a true cross-chord budget to a separate low opposite cap
+name: Install a true flat circular pole on the actual higher chiral cap
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-raise-the-chiral-upper-ridge-with-a-true-two-cap-diameter-window.json
+      - topics/visible-flex-new-mechanism/computations/20261210-install-a-c2-polar-seat-on-the-actual-tall-zero-period-cap.json
 permissions:
   contents: read
   actions: read
@@ -17,14 +17,14 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_raise_actual_convex_ridges_on_the_whole_flux_closed_chiral_cap_by_marked_disk_energy_and_directed_spatial_support.py
             /topics/visible-flex-new-mechanism/scripts/r940_optimize_the_eight_free_physical_ridge_centers_and_positive_disk_clock_on_the_attained_flux_closed_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_global_jacobian_of_a_local_cubic_harmonic_disk_clock_on_the_attained_physical_ridge.py
-            /topics/visible-flex-new-mechanism/scripts/r940_raise_the_real_lid_using_complete_cross_chords_to_the_low_opposite_cap_and_keep_the_certified_disk_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_a_c2_flat_circular_polar_seat_on_the_taller_zero_period_chiral_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_locate_two_complete_marked_spatial_meshes_on_the_corrected_positive_chiral_cap_by_primal_and_dual_ray_witnesses.py
-            /topics/visible-flex-new-mechanism/computations/20261210-raise-the-chiral-upper-ridge-with-a-true-two-cap-diameter-window.json
+            /topics/visible-flex-new-mechanism/computations/20261210-install-a-c2-polar-seat-on-the-actual-tall-zero-period-cap.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
-          run-id: 48480017262
-          name: physically-optimized-eight-center-ridge-with-positive-disk-charts
+          run-id: 48481141435
+          name: taller-physical-ridge-with-complete-independent-cap-chord-budget
           path: input
       - uses: actions/download-artifact@v4
         with:
@@ -32,20 +32,14 @@ jobs:
           run-id: 48478770169
           name: directed-polygon-and-contact-normal-lanes-on-the-exact-flux-closed-rim
           path: input/poly
-      - uses: actions/download-artifact@v4
-        with:
-          github-token: ${{ github.token }}
-          run-id: 48480526716
-          name: certified-global-positive-harmonic-cubic-disk-clock-on-the-ridge
-          path: input/clock
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy python-flint==0.8.0
-          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_raise_the_real_lid_using_complete_cross_chords_to_the_low_opposite_cap_and_keep_the_certified_disk_clock.py topics/visible-flex-new-mechanism/computations/20261210-raise-the-chiral-upper-ridge-with-a-true-two-cap-diameter-window.json input report
+          OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python -u topics/visible-flex-new-mechanism/scripts/r940_install_a_c2_flat_circular_polar_seat_on_the_taller_zero_period_chiral_cap.py topics/visible-flex-new-mechanism/computations/20261210-install-a-c2-polar-seat-on-the-actual-tall-zero-period-cap.json input report
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: taller-physical-ridge-with-complete-independent-cap-chord-budget
+          name: flat-polar-seat-on-the-taller-true-chiral-cap
           path: report/
