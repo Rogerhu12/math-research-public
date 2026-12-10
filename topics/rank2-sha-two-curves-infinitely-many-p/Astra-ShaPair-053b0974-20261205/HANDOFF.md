@@ -34,12 +34,16 @@ R378、383：固定整权一括号的全旧投影和 73、137 处真分母，CM 
 
 [全证](results/R57-three-hundred-ninety-fourth-supplement-every-apparent-inert-weight-pole-cancels-by-the-actual-isogeny-trace.md)：用整个原标记沿 $p+1$ 条同源分支的迹，把每个负整数的总留数化为零。除公用二项式后四行均在惰性权重盘超收敛，参照为单位。R393 关于有理根的最低阶区分现适用于所有倍数，无进位限制。
 
+## R395：两类素数同权作用与真约分分母的超多项式增长
+
+[全证](results/R57-three-hundred-ninety-fifth-supplement-the-same-reduced-numerators-and-large-actual-denominators-on-thin-progressions.md)：R354 两列的所有匹配素数都整除同一对有理根分子的公因子，G1 失败则均额外整除。沿稀疏倍数的 Gaussian 第一矩保留非零主项，故两行各在无界权重上已无条件需要超多项式的真分母。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
 
 已读 H. Bachmann, [There are infinitely many non-Wolstenholme and non-Wieferich primes](https://arxiv.org/abs/2612.09531) (2026), §§2–4。只借用问题意识：将无穷多研究素数的降秩压到同一整数行列式。文中假设的区间和不是本题原系数，没有直接援用预印本定理。
 
-下一步：把两种分解型放在同一批权重，控制商的额外整除和分母。
+下一步：在有理根的跨素数整除之外，查惰性插值与原 signed Rubin 类的直接比较。
 
-最近读点：24b265fd720f52cd3968fd852d578f031293bd37
+最近读点：e217a9e2ebe5aac08382e38fb349f27fb1acb757
