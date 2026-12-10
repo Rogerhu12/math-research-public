@@ -85,4 +85,4 @@ where $\partial_S$ is taken on $W_2=0$. In particular the first Hsieh derivative
 The level $24300$ also contains the $2,3,5$-depleted $f_{144}$ from the earlier winding-symbol calculation. That symbol was obtained from the supersingular moment at an inert study prime. Equations (4)–(6) use ordinary Katz interpolation and the ordinary Hamilton toric measure; the coincidence of tame levels supplies no identification of the two different study-prime constructions. The remaining ordinary nonvanishing question is whether the specialized class in (2) survives for infinitely many primes in this fixed Chebotarev class. Theorem A already supplies its nontorsion antecedent at every one of them.
 
 
-**记号复核（2026-12-10）：** 此处 Hsieh 的 $c_\ell(gh)$ 是两个导数指数的最大值；惯性不变元计算用于确认 type (IIa) 的局部张量 Euler 因子非平凡。两处数值均为 $2$，原 $(d_f,d_g,d_h)=(10,81,1)$、全部投影和结论保持。已与源稿提交 `911fce9fd16ffbbac3abc489c6a8f166e3cea5ab` 同步。
+**记号复核（2026-12-10）：** 此处 Hsieh 的 $c_\ell(gh)$ 是两个导子指数的最大值；惯性不变元计算用于确认 type (IIa) 的局部张量 Euler 因子非平凡。两处数值均为 $2$，原 $(d_f,d_g,d_h)=(10,81,1)$、全部投影和结论保持。已与源稿提交 `911fce9fd16ffbbac3abc489c6a8f166e3cea5ab` 同步。
