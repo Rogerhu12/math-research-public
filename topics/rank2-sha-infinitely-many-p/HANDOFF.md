@@ -15,3 +15,5 @@
 同一个原J_m(L)定义有限二次系数C(L)。若几乎全部ordinary研究素坏，则固定90|k的区间平均≥[τ(k)−τ(k/3^v3k)/2]logX/[F:Q]，取整成本O(1)；保3|d的Fan–Pollack真实构造还迫limsup log(1+C(L))loglogL/logL≥0.6736log2。严格较小的统一上界即足∞，当前逐L上界尚未达到。[完整证明](results/R1575-the-asymptotic-capacity-of-the-original-hankel-numerator-ideals.md)。
 
 实际同步：2026-12-10 05:05:50 UTC，Actions run 48476868926 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **f45de91b4eb3b0356b0c5bae081323a2626c59ef**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+原生非快进同步：2026-12-10 05:09:19 UTC 实际 `git pull --rebase origin main` 至 **fd6bcb5492042329bb3e78cec1c39ed32c6b951e**；相对 **9c64792750ca13c7f2f8949a340eb80dc87256f7**，根 README 与本课题 README 差异均为空。
