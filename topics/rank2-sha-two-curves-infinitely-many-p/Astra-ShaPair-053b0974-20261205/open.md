@@ -145,3 +145,6 @@ The number of detecting lines at a fixed prime does not ensure any prime has its
 
 ### R369: 二变量任意方向的主部阶界
 须证无穷不同 p 至少一个有限深度失败，不能把同一 p 的五个测试当成素数供给。 [R369](results/R57-three-hundred-sixty-ninth-supplement-integral-two-variable-coefficient-bounds-from-the-two-ground-selmer-groups.md).
+
+### R370: 第二局部坐标给四个额外算术约束
+对两原函数在无界 p 上排除七个读数同时为零，或无界 p 上证明 R369 任意精度失败。 [R370](results/R57-three-hundred-seventieth-supplement-four-further-arithmetic-constraints-on-the-two-original-robert-functions.md).
