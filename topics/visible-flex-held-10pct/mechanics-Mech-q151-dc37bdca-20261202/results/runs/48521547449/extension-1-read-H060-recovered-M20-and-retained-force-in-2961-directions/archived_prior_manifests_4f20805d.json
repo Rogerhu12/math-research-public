@@ -1,0 +1,8 @@
+{
+  "source_commit": "0680dbcf0b2967a1bf22f2cc59c5cbdd8fea94f9",
+  "retained_current_manifest": "results/runs/48521547449/extension-1-read-H060-recovered-M20-and-retained-force-in-2961-directions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 102120,
+  "tracked_directory_before_bytes": 199363984,
+  "registry_sha256": "1099ab400492856bcf7226c950304c7c52ec89bd5cd83c103fce7e53e289e409"
+}
