@@ -118,3 +118,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 
 ### 2026-12-10 A：双格六步已返，继续真末场
 [新7643 B末场](notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)旧焦反例三格暂消；只接51d4a966、27552/27713足做固定g价及全域管。此前207和eaa均不得重算，联合支另用其自己的末场与注册链。
+
+- C，第五球114的全终腰已有离轴双标必要距冲突候选，待逐真路径封口后解除相同初形或相同终腰限制；[实际物和当前误差](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。

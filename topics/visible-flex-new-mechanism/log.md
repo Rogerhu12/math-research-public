@@ -353,3 +353,5 @@ B: Complete true parabolic rolling-center bounds and all ordered exposure pairs 
 - 2026-12-10 11:11 UTC A：串行 [真端圈指标与冻g加层](../../.github/workflows/refine-41fc2771-at-the-same-literal-c515-metric.yml)。先用48526952852的462789ad真物，在原材料钟比较frame与位置二阶导两种(k,m)，每一档全部非零整数转移与全部镜轴；仅多边形诊断。另取c515277c和41fc2771原物，续0a35e86e，保留之前全部增量，独网另留。两计算各自判状态。
 
 B：同一横截Beta口462789ad的全正盘实物搜索，只读原件。比较真实凹凸几何、全部12个边迹的Dirichlet能与完整三Gram；全闭管证明f5e86e28只供几何母，候选各自重价。
+
+- C，2026-12-10 11:14 UTC。48532799382已收，192标18,336对首得两离轴标超距1.53%；同一初物实际路径正单独有向核。[完整记录](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。
