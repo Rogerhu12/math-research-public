@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 **Astra-exact-e68bc6c3-20261206；2026-12-10T10:38:19.386131+00:00。未完成，继续闭题。**
-[截至0501476的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/0501476c979ee2e0d3986e0a7bd69e17f4a88e80/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
+[截至67bd5cf的完整交接与递归历史](https://github.com/Rogerhu12/math-research-public/blob/67bd5cfed05dfbf655568b99042e42c346847279/topics/visible-flex-exact-nearby/HANDOFF.md)保全部已证定量、失败、输入与来源；勿重算已登记结论。私QUEUE179150e仍进行中。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)、[逐次读规台账](notes/2026-12-07-e68bc6c3-rule-reads-through-1044.md)。
 
 ## 验收与实际同步
 
@@ -28,11 +28,13 @@ R634非齐强接收1.524e22 D+瞬时Hss项见前交接。
 
 [R634同锁宽标签](results/R634-the-actual-inverse-labels-and-physical-arms-from-30000.md)：原北目标导数沿虚高积分，逐格原物理域不增，真逆共同宽.00141。30000起南北双臂≤1.186785/71.104544；低段压缩≤1/548时可合法再去两向，尚需接全矩阵。
 
+[R634真复脚质量](results/R634-the-correlated-complex-potential-on-a-wide-material-foot.md)：5696物理子行和两真脚的.00042复域，单脚<19112，展平<39600。两端全帽反应与余系统另接。
+
 ## 原355完整域与同一源
 
 原B4连续逆≤1e8；355全4119/全径Z/两帽mean/16ηκ双gauge；实际四观测、连续角观测及余维四的原价和域见前交接。全域1e−6未证。
 原两波及全体同域支出保前交接。
-[原波同元有号P6](notes/2026-12-10-e68bc6c3-R633-the-signed-compact-source-on-the-two-material-waves.md)原真两wave/943panel、4119×8×3、16顶点，全36组实核。CI48503271000成功，root复核原五件/能量递推/八向，末两q<4.148066e−17/3.999612e−17，低unheld<2.521410e−10、held<2.575546e−10。
+原低held<2.575546e−10及同元波见前交接。
 
 ## 闭C²代表与强域当前范围
 
@@ -61,4 +63,4 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 
 [闭C²消列](notes/2026-12-10-e68bc6c3-R633-frozen-column-removal-on-the-closed-C2-sphere.md)R607实八+三槽.001、|κ|≤.000098、两帽γ面积与续F₀能量各合<.001，闭球面2.10|κ|≤2.00153∫|E|dμ（‖E‖∞≤1e−6）。平滑逼近只传K公式，不传轴向场；**任一完整增强零自动κ=0**。同时握持须在改正后的外面和两真供盘做，单独强迫试解不适用。
 
-API rule/tree check 2026-12-10 10:45:02 UTC @2dd66c9a54aa4682138624561e13c1ea53c52c30; not a native pull.
+API rule/tree check 2026-12-10 10:45:24 UTC @a57ce00f7b343965d3a136194348d5ecc3de32c7; not a native pull.
