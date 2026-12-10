@@ -167,3 +167,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.452.** [A single modular-symbol product at all ordinary divisors of q minus one](results/R57-452.md). 辅助惰素数 q 给出与 p 无关的有理模符号乘积。其阶中每个充分大的普通素因子都证明原主部有限，且得到长度上界。
 
 - **R57.453.** [A sifted family on which both modular products would be one](results/R57-453.md). 若只有有限个普通 p 成功，两乘积在一族每量级至少 X/(log X)^(3/2) 个的辅助素数上都等于 1，还能附加固定的相容同余。
+
+- **R57.454.** [Primitivity of the old elliptic unit on the inert two-variable component](results/R57-454.md). 用约化形式群上弧的代数闭包和不同坐标极点的余维，证明指定椭圆单位在高度一素理想 (p) 处仍原始。

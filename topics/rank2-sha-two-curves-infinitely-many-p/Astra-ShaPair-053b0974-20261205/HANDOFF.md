@@ -42,6 +42,10 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 [全证](results/R57-453.md)。若只有有限个普通 p 成功，两乘积在一族每量级至少 X/(log X)^(3/2) 个的辅助素数上都等于 1，还能附加固定的相容同余。
 
+## R454 — 惰性处旧椭圆单位的二变量原始性
+
+[全证](results/R57-454.md)。用约化形式群上弧的代数闭包和不同坐标极点的余维，证明指定椭圆单位在高度一素理想 (p) 处仍原始。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -50,6 +54,6 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 两次中断后已恢复终端，同步至新工作区。
 
-下一步：去掉分裂限制，先证惰性研究素数处的二变量原始性。
+下一步：结合逐特征主猜想，消去带 p 扭群环的整系数拼接障碍。
 
-最近读点：31b76ad9d47d351ad8ffdcc5229b1675581e0dd5
+最近读点：9612f45c769b69e751386b930f90c139e471df9e
