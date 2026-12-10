@@ -137,3 +137,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R635 非平面固定闭缝的精确连续族](results/R635-exact-continuous-isometric-annuli-with-a-pinned-nonplanar-circle.md)：全参数各阶返回多项式，平坦余由实双曲校正，统一正宽光滑等距环带；尚须闭合、开握和宏观量。
 
 - **已证明** [R636 非平面闭缝外一整侧固定](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)：调基面三阶法向项，在任意指定整数m≥2实现精确连续非刚体等距环带，拼缝C^(m+1)。
+
+- **已证明** [R634 七物理向与完整十二组](results/R634-seven-physical-waves-with-both-true-pressure-graphs.md)：实盒8192端点、共同反馈248，整已解弱<35.1、四阶288/308，余32726。

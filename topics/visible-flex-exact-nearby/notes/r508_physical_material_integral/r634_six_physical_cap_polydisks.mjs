@@ -1,5 +1,9 @@
 // Whole real interval blocks with the complete complex exterior return.
-import {readFileSync} from 'node:fs';
+import {mkdtempSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {fileURLToPath} from 'node:url';
 
 const B=100000n,H=1000000000n,D=1000000000000n;
 const mag=x=>x<0n?-x:x;
@@ -73,6 +77,38 @@ function group(lo,hi,arms,J,I){
  return result;
 }
 const report=JSON.parse(readFileSync(process.argv[2])),arms=JSON.parse(readFileSync(process.argv[3]));
+// With "seven", argv[3] is the complete original positive-cap input for all 15 arms.
+if(process.argv[4]==='seven'){
+ const raw=arms,orders=[[2,4,5,6,7,8,10],[2,3,6,9,8,5,12]];
+ const locate=(all)=>orders.map((side,e)=>side.map(j=>{
+  const i=all[e].indexOf(j);
+  if(i<0||all[e].lastIndexOf(j)!==i)throw Error('missing or repeated input order');
+  return i;
+ }));
+ const sel=locate(raw.physicalOrders),[J,I]=locate(report.physicalOrders);
+ const input={physicalOrders:orders,physicalMiddleLower:raw.physicalMiddleLower};
+ for(const key of ['sourceCosts','nearForcing','literalMiddle']){
+  input[key]=raw[key].map((side,e)=>side.map(row=>sel[e].map(i=>row[i])));
+ }
+ const dir=mkdtempSync(join(tmpdir(),'seven-cap-arms-'));
+ try{
+  const filename=join(dir,'inputs.json');
+  writeFileSync(filename,JSON.stringify(input));
+  const reader=fileURLToPath(new URL('r634_additional_complete_exterior_arms.mjs',import.meta.url));
+  const selected=JSON.parse(execFileSync(process.execPath,[reader,filename],{encoding:'utf8'}));
+  const take=matrix=>I.map(i=>J.map(j=>matrix[i][j]));
+  const ix=orders[0].map((_,i)=>i);
+  const v=group(take(report.lo),take(report.hi),selected,ix,ix);
+  if(v.gate||v.count!==8192)throw Error('seven-wave vertex gate');
+  const bound=(sq,limit,prices)=>BigInt(sq)*1000000n**2n <
+   (limit*H*D-1000000n*7n*sum(prices.map(x=>high(x.lowArm))))**2n;
+  if(BigInt(v.bareSquaredNumerator)*1000000n**2n>=513321n**2n*H**2n||
+     !bound(v.realX2,95557826n,selected[1])||!bound(v.realY2,2076713n,selected[0])||
+     BigInt(v.realZ)*1000000n>=429500076n*H*D**2n)throw Error('seven-wave return');
+  console.log(JSON.stringify({orders,arms:selected.map(side=>side.map(x=>x.lowArm)),...v}));
+ }finally{rmSync(dir,{recursive:true,force:true});}
+ process.exit(0);
+}
 const pairs=[
  [['2','4','5','6','7','9'],['2','3','6','9','8','5'],[1.183043,281.25366,6.05014,1208.023275]]];
 for(const [S,N,upper] of pairs){
