@@ -58,8 +58,8 @@ R244/248普通X=(R/T)²⊕M⊕M，R250/270 Jordan及原Θ阶，R280/282原residu
 - public Actions actual read: 399cae3b995dbc91b60a03034f514fdf14f8833c，2026-12-10 08:49:37 UTC
 - private_read_commit: 722683eab2adc3663b1c22d7b2e38aef7468e52e
 - private_pull_observed_utc: 2026-12-10 08:53:05 UTC
-- native_public_read_commit: 3851d8e42cc011872e79450fc8c10ca5662b8625
-- native_public_pull_observed_utc: 2026-12-10 09:12:02 UTC
+- native_public_read_commit: 77e1f8d41f34ebcc82e7512b97c80e086cbec0a0
+- native_public_pull_observed_utc: 2026-12-10 09:12:15 UTC
 - api_public_read_commit: 6ee8281cd29b53920232b9fa26238c7d8c4decbb
 - api_public_read_observed_utc: 2026-12-10 09:06:25 UTC (not a literal pull)
 
