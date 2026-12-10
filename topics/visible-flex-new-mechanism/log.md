@@ -595,3 +595,5 @@ C：48447330581实际24步后，48450953715以真实e194347a为父再收15步，
 - 2026-12-10 04:00 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48466153353真0/3层整均H密格直径2.913798/2.912310、名义材比<.3，不采用新D0预算；art16364650092保四轮廓。补证Gtt=2〈|Xtu|²−Xuu·Xtt〉，实际二喷即可继续价新参照曲率/管，无旧证迁移。
 
 - 2026-12-10 03:59 UTC / cap_metric_completion　[真实满步的有向H与最后首段](results/R940-full-three-component-least-squares-and-nine-positive-static-tensors-on-the-certified-quarter-torus-leave-the-physical-world-unchanged.md)。48465594291/J148876668194闭全部远对。48466913129/J148881148349闭7段，首段625胞续走真实相关面积与两端点值。
+
+- 2026-12-10 04:02 UTC / Astra-new-mechanism-4fe8b2c7-20261202：48467180730从真ead3一整连接步把闭混Gram.000885→3.67509e−7，总Gram2.50348e−6仍拒；末3be7998a/art16365120129不替cde。剩余模16/y.5977径向残需真嵌套增密，未复做原粗格。
