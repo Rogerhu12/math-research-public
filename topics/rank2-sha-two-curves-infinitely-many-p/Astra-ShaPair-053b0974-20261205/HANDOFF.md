@@ -62,6 +62,10 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 [全证](results/R57-487.md)。给出不依赖生成元的指定闭路字。任取满足三个标记的一阶数据的四阶幺幂提升，同一中心坐标精确等于两倍原混合矩。双素数时表示满射；指定字是否非零仍须独立证明。
 
+## R488 — 从同一菱形覆盖构造有原始分歧的算术类
+
+[全证](results/R57-488.md)。用覆盖类与两个退化映射的 Kummer 类作迹。在惰性 q 处剩余为 Frobenius 乘一个基，阶等于完整允许模数。不同 q 得到独立的类。该非零在反交换分量，不能直接替代原配对。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -70,6 +74,6 @@ R475–476：同一对称有理 Hecke 方程，约化交比给几何读数，复
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：寻找这个字的算术下降和非零来源，区分整表示的满射与指定字的像。
+下一步：证明两个与复乘交换的分量全局为零，并比较两条曲线给出的同一伴随表示。
 
-最近读点：09df4bb2cfa4feebb94d11a04a29a3a5cc6bf5bb
+最近读点：967d5a0e6f69f5de44685b7458c832e84a481619
