@@ -1,4 +1,4 @@
-name: Jointly integrate actual rolling-center power annuli on new whole-film receiver shapes
+name: Enclose frozen true material paths and full orthogonal endpoint variances
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,9 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_physical_wells_complete_metrics.py, args: '0', word: newWorldCometric0}
-          - {driver: quarter_screw_physical_wells_complete_metrics.py, args: '1', word: newWorldCometric1}
-          - {driver: quarter_screw_physical_wells_complete_metrics.py, args: '2', word: newWorldCometric2}
+          - {driver: quarter_screw_arb_true_paths_all_receiver_placements.py, args: '0', word: directedAllPose0}
+          - {driver: quarter_screw_arb_true_paths_all_receiver_placements.py, args: '1', word: directedAllPose1}
+          - {driver: quarter_screw_arb_true_paths_all_receiver_placements.py, args: '2', word: directedAllPose2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -56,7 +56,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009),('d9112b765d4c5e161d9e1278f1cf5f3fbde4cef2',8238),('72e3afd1c4d3023efd7f4fddd54249f78276a238',6553),('b8a7c437b97d069fb438b53f21ac872deb8d7e05',11375)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('1cb76ed30b97552353a943add547795beaed15c8',13812)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -67,6 +67,30 @@ jobs:
           PY
           python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           python -m py_compile *.py
+      - name: Restore this unique physical annulus control net from the original run
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ORIGINAL_WORD: ${{ matrix.args }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/osc-frenet"
+          python - <<'PY'
+          import subprocess,hashlib,io,zipfile,os,pathlib
+          specs=[[0,16403472807,"787ddfeed38d210b5539277da7c0313cde461f2a71424031b088b673debdfed7"],[1,16405465055,"a0b4ed2cafef69a04309b63acd273f3512a38a16ceb4cf8c1042c8ab151e7a65"],[2,16405310260,"a731057cb22bfdf18133121f0056f76e2f77662cf1fca37d2ce047e05ee5733c"]]
+          word,artifact,digest=specs[int(os.environ['ORIGINAL_WORD'])]
+          z=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(artifact)+'/zip'])
+          assert hashlib.sha256(z).hexdigest()==digest
+          arc=zipfile.ZipFile(io.BytesIO(z));name=next(v for v in arc.namelist() if v.endswith('changed-reciprocal-annulus-controls.npz'))
+          pathlib.Path('prior').mkdir(exist_ok=True)
+          pathlib.Path('prior/changed-reciprocal-annulus-controls.npz').write_bytes(arc.read(name))
+          second=[[16412096188,"f3c6b94aab30679fd307cbb08951d96333ea603aaa7cb3c507173f18f65661cb"],[16409564756,"9498cb0623ac8a096513f8c411e15668fc4dbaf35d48fcc2b4be4588ffa1be03"],[16409474793,"afc0d78b750ae734dc5290df27fec83d55b2f840611bff2facca36b3cc423dd6"]]
+          aid,digest=second[word]
+          bb=subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(aid)+'/zip'])
+          assert hashlib.sha256(bb).hexdigest()==digest
+          zz=zipfile.ZipFile(io.BytesIO(bb));name=next(v for v in zz.namelist() if v.endswith('changed-true-all-pose-weighted-lengths.npz'))
+          pathlib.Path('prior/changed-true-all-pose-weighted-lengths.npz').write_bytes(zz.read(name))
+          PY
       - name: Check actual analytic saddles and all cross-piece normal balls
         shell: bash
         env:
@@ -81,7 +105,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-material-metric-on-new-physical-power-seeds-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-directed-actual-material-paths-and-all-poses-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
