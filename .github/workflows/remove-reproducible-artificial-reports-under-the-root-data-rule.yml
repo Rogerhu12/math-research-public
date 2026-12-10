@@ -1,0 +1,38 @@
+name: Remove reproducible artificial reports under the root data rule
+on:
+  push:
+    paths:
+      - '.github/workflows/remove-reproducible-artificial-reports-under-the-root-data-rule.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  remove_reproducible_artificial_reports:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: '${{ github.token }}'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-new-mechanism/README.md
+            /topics/visible-flex-new-mechanism/scripts/r940_remove_only_explicitly_artificial_reproducible_reports_while_preserving_source_and_ordinary_history.py
+            /topics/visible-flex-new-mechanism/scripts/r940_preserve_all_old_notes_json_tokens_while_removing_only_layout_whitespace.py
+            /topics/visible-flex-new-mechanism/computations/20261210-remove-reproducible-artificial-reports-under-the-root-data-rule.json
+      - name: Retain source and ordinary history while removing only explicit artificial output
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_remove_only_explicitly_artificial_reproducible_reports_while_preserving_source_and_ordinary_history.py topics/visible-flex-new-mechanism/computations/20261210-remove-reproducible-artificial-reports-under-the-root-data-rule.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: artificial-report-maintenance-${{ github.run_id }}-${{ github.run_attempt }}
+          path: native-reproducible-artificial-report-maintenance/
+          retention-days: 30
