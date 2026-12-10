@@ -49,3 +49,5 @@ even原sphere给整族统一p^(n+1)二阶界；真disk/annulus局部比消掉X�
 两固定度90 sections在同一规范扭点fiber的projective height，真N²-grid Weyl相关与Eisenstein范计数给h(F(α−1))≤(h−1)logp/2+3log(p+1)/4+ηhlogp+Oη(1)。首层值非零时得λ≤(3/4+η)(p−1)并作用于原Smith矩阵；未假定整层非零或把λ=2排除。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
 
 实际同步：2026-12-10 01:07:19 UTC，Actions run 48445663495 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **abfe10a9f296ffadaf1814d1a0a9289e21bf8aaa**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+实际同步：2026-12-10 01:24:17 UTC，原生部分克隆恢复后执行 git pull --rebase origin main；已读 origin/main **a40e931e0f8fa4f8b9a3a7ff3078c53eaae1321d**；相对 ca3e554bccd7e9bf9b750512ebbc23ac9f46c384，两份 README diff 均为空。磁盘再次满时已发布的三份文本先从已提交 HEAD 恢复，再成功拉取；当前完整工作树转至 /dev/shm/rank2-sha-root-0132，并保留原路径符号链接。数学程序仍仅在 Actions 执行。
