@@ -494,3 +494,8 @@ Astra-new-mechanism-4fe8b2c7-20261202. Directly restore the accepted 81789f38 na
 48431282696取得真正1/4，确认两组后继只从新物16352722867恢复，原全三Gram9e4189c5、全H与双足管e7754f27。独网.38483197713，法球/焦.99849653050仍是有限检验。[源码及结果](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。根b9484a59/题54ea7190未变。
 
 Γ20：48433251521/J148765196407，四组联导误<5.82e−10；五方向实拒，原有细寻焦1.001803982，未生新世界。工件16351447916。[完整原记录](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
+
+
+## 2026-12-10 — retained physical extrema on the actual twenty-four-step cap
+
+Astra-new-mechanism-4fe8b2c7-20261202. Source 74be9fc1063bc39b1466c3b75726b5aa83c1c50a directly restores the real 5e97f853 final member of run 48436409888 together with the same 6047883f shoulder. A growing bank retains actual between-grid curvature/support/diameter extremum addresses found by a numerical multistart coordinate search. Each candidate is repriced at its own located positions; all subsequent physical derivatives use the retained addresses, including the independently observed 1.276632 focal peak. The same complete working and guard metric gradients remain. Independent final grids and further extrema search are separate numerical checks, not an interval maximum proof. Every actual coefficient state and the located-address bank are retained in native artifacts. Task-owned outside-topic workflow .github/workflows/continue-the-attained-chiral-cap-with-moving-physical-extrema.yml starts the continuation, within the existing native-computation authorization. Earlier fourteen and twenty-four physical steps are not repeated.
