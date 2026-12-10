@@ -1,0 +1,143 @@
+{
+  "parent": "70d16cc7b3413aaf563aa78bcec81779d94c5041",
+  "manifests": [
+    {
+      "path": "notes/known_cut_direction_ci/run-43607861742-1-known-cut-direction-cap-pilot/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_cut_Z_source_ci/run-43615251195-1-complete-cut-Z-range-0000-0512/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_cut_Z_source_ci/run-43615251195-1-complete-cut-Z-range-0512-1024/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_cut_Z_source_ci/run-43615251195-1-complete-cut-Z-range-1024-1536/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_cut_Z_source_ci/run-43615251195-1-complete-cut-Z-range-1536-1977/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/particular_cap_Hessian_ci/run-43616252389-1-same-w0-particular-cap-Hessian/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/known_cut_direction_v2_ci/run-43609037484-1-known-cut-direction-cap-pilot-v2/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/known_cut_direction_v3_ci/run-43610982446-1-known-cut-direction-cap-pilot-v3/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-0000-0256/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-0256-0512/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-0512-0768/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-0768-1024/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-1024-1280/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-1280-1536/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-1536-1792/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_ci/run-43623547711-1-complete-quarter-cap-range-1792-1977/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/fixed_eta_physical_cap_pilot_ci/run-43619535345-1-fixed-eta0-physical-cap-pilot/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/ordinary_only_cap_Hessian_ci/run-43618931236-1-same-w0-ordinary-only-cap-Hessian/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_inlet_recovery_ci/run-43626024582-1-complete-quarter-cap-inlet-recovery-range-0000-0256/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/complete_quarter_cap_inlet_recovery_ci/run-43626024582-1-complete-quarter-cap-inlet-recovery-range-1792-1977/evidence/original-prepared-manifest.json",
+      "target": "notes/physical_cap128_ci/run-43580498603-1-prepare/prepared-manifest.json",
+      "sha256": "0d417ea1da798b8d268fe17eccfb25884e98cf6de71aaaa0b261dfae0faafa70",
+      "original": "b237ac9d6378a59b97984beeaf0583b82ec51682"
+    },
+    {
+      "path": "notes/2026-11-14-R133-phase-high7-CI-pinned-inputs.json",
+      "target": "notes/phase_scalar_high7_ci/run-43573003976-1-germs0001-0043/pinned-inputs.json",
+      "sha256": "eb25464d038f44dc87a8214662ec9275250fc414c42ca04c9763bf08f8802535",
+      "original": "c96d6d3fee2b43693d8fc14b6f58e02ae59b67b7"
+    },
+    {
+      "path": "notes/same97_cap_posterior_ci/run-43668305566-1-same97-cap-posterior-select/evidence/original-boundary-selected-input-receipt.json",
+      "target": "notes/same97_cap_posterior_ci/run-43671537267-1-same97-cap-posterior-cap/evidence/original-boundary-selected-input-receipt.json",
+      "sha256": "731225f3b882baa03b788f8de6e74dab7c8d405370c6733117f7790ae71affae",
+      "original": "cdc7ee15082d40300d636b9e1c569f8768f46e91"
+    },
+    {
+      "path": "notes/same97_cap_posterior_ci/run-43671537267-1-same97-cap-posterior-select/evidence/original-boundary-selected-input-receipt.json",
+      "target": "notes/same97_cap_posterior_ci/run-43671537267-1-same97-cap-posterior-cap/evidence/original-boundary-selected-input-receipt.json",
+      "sha256": "731225f3b882baa03b788f8de6e74dab7c8d405370c6733117f7790ae71affae",
+      "original": "cdc7ee15082d40300d636b9e1c569f8768f46e91"
+    }
+  ]
+}
