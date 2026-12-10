@@ -1,0 +1,72 @@
+{
+  "id": 16437232436,
+  "zip": "f08b067cbb999280e26485c245f2c7b21acde1877a13497cbac6298a131a6e1f",
+  "input": "port/whole-oscillating-strong-arc-and-the-actual-one-seat-polar-boundary.npz",
+  "sha": "114b6d7464d53f52fae10658b8217a70fbe5c943ed19b379d29da421fae9f70e",
+  "order": 20,
+  "pole": [
+    0,
+    0,
+    1.26,
+    0,
+    0,
+    0,
+    2.4,
+    0,
+    4.8,
+    2.12
+  ],
+  "nodes": 65536,
+  "R": 0.2948,
+  "axis": [
+    0.5,
+    1,
+    0.18
+  ],
+  "radius_target": 1.464,
+  "soft_focus": 0.006,
+  "slack": 0.015,
+  "gram_cap": 0.125,
+  "gram_weight": 1.4,
+  "gauss": 0.014,
+  "grid": [
+    19,
+    64
+  ],
+  "test_angles": 2048,
+  "schedule": [
+    {
+      "gate": [
+        0.3,
+        0,
+        0.35,
+        2.25
+      ],
+      "offset": [
+        0.25,
+        0.75
+      ],
+      "iterations": 45,
+      "eta": 0.0005,
+      "train_angles": 128
+    },
+    {
+      "gate": [
+        1.2,
+        0,
+        1,
+        5
+      ],
+      "offset": [
+        0.165,
+        0.495,
+        0.837
+      ],
+      "iterations": 40,
+      "eta": 0.00018,
+      "train_angles": 256,
+      "gram_cap": 0.075,
+      "gram_weight": 2
+    }
+  ]
+}
