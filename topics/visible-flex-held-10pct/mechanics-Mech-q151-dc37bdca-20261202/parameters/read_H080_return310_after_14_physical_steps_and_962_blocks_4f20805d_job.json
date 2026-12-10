@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-return310-after-14-physical-steps-and-962-material-blocks",
+  "script": "read_H080_return310_after_the_measured_physical_trial_and_new_pressure_search_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_return310_after_14_physical_steps_and_962_blocks_4f20805d.json",
+    "--plan-sha256",
+    "42b309f96e99b9546ccacdba3163f6252a27719f20e11a793e9996ef46ae0ef8",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "q151-return310-saved-physical-trial-readback-v1",
+  "entry": [
+    "scripts/read_H080_return310_after_the_measured_physical_trial_and_new_pressure_search_4f20805d.py",
+    "6c3892163cb3ab56c79eb1cfe5a8de8ef1fb91efd6cc2fbe173f07a546db5092"
+  ],
+  "physical_entry": [
+    "scripts/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.py",
+    "7e61503df107bb0ca35a1c4e1a35eb891900dcf7c3b1419331331912a0418ad6"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_return310_continue_the_saved_physical_trial_in_reconstructed_pressure_coordinates_4f20805d.json",
+    "e37c980b3ea589944dc31b4c2c42580aefd0f35f8288d328f7a270a669efdac9"
+  ],
+  "physical_job": [
+    "parameters/H080_return310_resume_verified_physical_field_after_624_4f20805d_job.json",
+    "a0e4e90b3b5ecc053cfa05754050b583235521cbe0d34df3c3b928d3b7253000"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "continued_from": [
+    "parameters/H080_return310_resume_verified_physical_field_after_624_4f20805d.json",
+    "b4e167044f68bdcecd21151f96a989c078a26a650397861c49eee59682aeeb7c"
+  ],
+  "expected_execution": [
+    48566008330,
+    149220921966,
+    "d0dc079dbc40b9c88bc57766a9b19ff974d2638a"
+  ],
+  "attempt": null,
+  "reader_case": "read-H080-return310-after-14-physical-steps-and-962-material-blocks",
+  "archive": {
+    "run_id": 48566008330,
+    "job_id": 149220921966,
+    "source_commit": "d0dc079dbc40b9c88bc57766a9b19ff974d2638a",
+    "archive_id": 16425424974,
+    "archive_name": "q151-extension-48566008330-1-H080-return310-physical-trial1172-and-measured-pressure-coordinates",
+    "archive_bytes": 1595518,
+    "archive_sha256": "356fdf7feb97a4cd89640eebd65726bab6d94f6455f84dbd95701126e186a3b6"
+  },
+  "original_step_conclusions": {
+    "7": "success",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  }
+}

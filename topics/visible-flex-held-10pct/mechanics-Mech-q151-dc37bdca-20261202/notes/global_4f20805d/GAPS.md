@@ -40,6 +40,8 @@
 
 [原G5角网几何核对](../../results/runs/48583157840/extension-1-compare-H060-8192-geometry-on-all-48-phase-arguments/output/actual_H060_8192_all_48_angular_arguments.json)：8192角点，10组径向样本各取0°至176.25°间隔3.75°的48个相位。原六组位置及导数与两次分组计算全部相同，计时总和分别为143.62、24.50、24.22 s。此为几何抽样，不是平衡或空间收敛试验。正式积分仍逐区域、侧别、角度比对前两次及每512次调用，只在主进程按原序累计。
 
+[完整4113列](../../results/runs/48589437449/extension-1-H060-free80-recover-4113-directions-from-registered-K12-and-natural-blocks/output/H060_measured_recovery_from_K12_to_the_two_angular_parents.json)：从原K12的621个方向开始，对K16/20/24、M12/16/20/24/28逐级核对上极六行、自然刚度、保留的旧列与新增方向。八级均命中各级的原数组摘要。末级4119×4113方向矩阵按128行分成33块保存在运行归档。K16/20/24使用第二套指令分派才重现控制行，M20用第二套分派才重现允许方向。先前的归一化估计作为历史比较保留，直接投影仍需逐场核对。
+
 **原场余力对归一化的敏感性。** 仅考察旧4113列中八次加密依次增添并逐位保留的3492列，K12→16→20→24，M8→12→16→20→24。取原控制分解及误差项，沿用旧列欧氏范数上估675；由控制基逆范数估计<5、原自然矩阵F范数估计<5.1×10⁹和后续限制差，累加列能量长度平方的改变量。在增列当级归一化长度平方≤2这一假设下，八块的投影余力估计均≤2.080 ×10⁻⁶。反解触及2×10⁻⁵的长度平方约299.83–300.86。这不是实测的列范数，也不覆盖最早621列，不改变原4113列上估或赋予新场驻定资格。[脚本](../../scripts/H060_angular_block_sensitivity_at_the_embedded_field_4f20805d.mjs) · [分块表](../../results/H060_angular_block_sensitivity_at_the_embedded_field_4f20805d.csv)。
 
 [六行控制及原自然刚度](../../results/runs/48561860356/extension-1-H060-M28-reference-at-the-registered-natural-six-control-rows/output/H060_original_M28_reference_at_matched_control_rows.json)与登记原件相同，包括全部33个分块。原归一化方向中108列可以直接用于总力投影；4113列的旧基未直接恢复，可用原自然刚度估计其投影上界。[原尺度核对](../../results/runs/48563401793/extension-1-H060-recovered-M28-metric-on-the-embedded-physical-TOTAL/output/actual_H060_original_m28_metric_bounds_on_a_saved_F51_field.json)：仍是4197方向的原场嵌入4221方向。108个直接投影与前次逐一相差至多5.56×10⁻¹⁷；其中新增24方向的第8个为 +0.0772180099723，是门槛2×10⁻⁵的3861倍。单凭这一项就能判此场在新空间未驻定。其余4113列的最大投影绝对值数值上估为3.68278×10⁻⁵；上估超门本身不能判定这些列不合格，也不推翻原4197方向的实测验收。此核对不改变搜索步。
