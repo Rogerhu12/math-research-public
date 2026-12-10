@@ -1,0 +1,8 @@
+{
+  "source_commit": "e7cc3ac805026b3e0172c0333578e71932af9dfe",
+  "retained_current_manifest": "results/runs/48561422063/extension-1-read-H080-sync657-trial-and-32-order-work-after-the-52-step-field/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2066,
+  "tracked_directory_before_bytes": 199435513,
+  "registry_sha256": "aac1ef57772b08b5a07e75d532e335cd72949717bf47dc1475389032d63c7e8c"
+}
