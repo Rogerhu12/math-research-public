@@ -8,9 +8,7 @@
 
 ## A root　空间双盖与卷盘
 
-[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/3530a2d86b0626573ddf02ee90185c0c80937ba4/topics/visible-flex-new-mechanism/HANDOFF.md)。 主线改偶卷盘，四个中点式闭合可展回程，半转后只剩一盘。旧十五边改格2、7的卷盘已由四球排除。另联解真实双腰盘与口部小扇。
-
-[四法球严排](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md) 十五边格2、7实卷盘的四标就迫任一闭补共同相对误差>.22；改出口或实相位。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/b91e79cc468149c1d30739b7401a99865a53bca5/topics/visible-flex-new-mechanism/HANDOFF.md)。 主线改偶卷盘，四个中点式闭合可展回程，半转后只剩一盘。旧十五边改格2、7的卷盘已由四球排除。另联解真实双腰盘与口部小扇。
 
 [换母线回带](results/R940-a-scaled-roll-with-two-large-material-witnesses-and-a-six-condition-developable-return.md) 真改κ×.967保δmat>2.8549。24长带可变母线、消零跳接，只须回位回架和正长度，仍缺全时实根与封盖。
 
@@ -19,6 +17,8 @@
 [四式单盖](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md) 新偶κ和中心对称材料域保δmat>2.7729；仅需四标量闭合与一盖，另检显式跨盖球式。
 
 [光滑双缘](results/R940-a-fixed-smooth-graph-for-both-full-boundaries-and-the-two-polar-jets-on-the-even-roll.md) 单盖用固定宽图保留全部材料标与刚窗，极处二次笛卡尔喷与口部两喷可直接同解。
+
+[真实标架](results/R940-a-frame-test-in-the-moving-meridian-gauge-recovers-the-whole-position-equations-without-integrating-the-gaussian-curvature.md) 非恒半径的稠密区两联络加横长与整度量等价；平台须另付切向漂移。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
