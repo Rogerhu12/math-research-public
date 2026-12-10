@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity, one fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0 and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10T01:40:31Z read216ed6fa3ba4b5600fc83dfc46f0fb80b744ca11,local R1537. All three README diffs/hashes checked; hourly and immediate NFF pull/read/retry.
+Actual sparse clone/pull--rebase 2026-12-10 readeaf1a25692e5811ad6a1861151aa4f65973313ef at01:47:15,native48451157213. Three README diffs checked against399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
 [Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/3838ab5d21bc243097bffd5dbcd2674b8e57a636/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves every older result, source, completed/failed/unknown budget and history chain. Private QUEUE4b44e0c870ee12afb3033e6bdf1956871055b5c0 remains in progress. Read [open](open.md), [GAPS](GAPS-Astra-larger-6b811939-20261207.md), [results](results.md) and [fourth ledger](notes/2026-12-09-fourth-native-original-ledger.json), including its previous-ledger link. Do not repeat registered conclusions or cancel original budgets.
 
@@ -30,11 +30,9 @@ All old crown/meridian/equal-length/Gauss-map words returned unsuccessfully. Cur
 
 ## Global work and original sources
 
-GLOBAL stays global. R1535 gives a complete finite-physical-spectrum longitudinal error test, but every original fullXYZ/Pi1/Pi12 fitting budget failed full Gram. R1536 excludes exact nonrigid finite-angular-degree movies of the original circular tube, and gives an unknown positive strain floor at fixed degree/reach.
+[R1538](results/R1538-the-entire-periodic-infinitesimal-kernel-of-the-two-wave-tubes-is-rigid.md) proves all periodic spatial C² infinitesimal bends are rigid for the closed two-wave tubes, radius .4 and 0≤epsilon≤.25. Time-analytic exact paths are rigid. Arbitrary strong-C² continuous movies and one ppm remain open. The native .20 fields and all original spectra ran in 48445932150; [budgets and hashes](notes/R1538-original-complete-periodic-budgets.md). R1535/36 cover finite physical angular degree separately. Next true input has a sign-changing Fejér center and analytic infinite tails. The fixed R9036 word has material/D<.171259, and R1511/R9037 still have no certified finite physical angle.
 
-R1538 full-spectrum proof39985657(8780B) awaits serial publication: rho=.4 tubes about (cos q,sin q,epsilon sin2q) have only rigid periodic C² infinitesimal fields for0<=epsilon<=.25. No finite angular cutoff; this does not imply unrestricted nonlinear isolation or one-ppm impossibility. The analytic-time corollary is being added. Both .20 native budgets48445932150 completed after Python3.14 was corrected to3.12; source d3ca2d94(11711B). Direct nonlinear perturbation loses one angle derivative. A new signed-curvature planar Fejér center gives a different thick input for genuine full-period testing.
-
-Pending original source consolidation is part of the work. Keep producers/parameters/runs/hashes, not reproducible output arrays. Topic<=200000000B,H<10000B,other MD<100000B. Do not remove the342155B Nelder word with its producer gap. GLOBAL found exact duplicate blobs; preserve a canonical copy and every original path through a verified byte-copy restorer before ordinary removal.
+Keep all original source obligations. Topic≤200000000B, H<10000B, other MD<100000B. Retain the 342155B Nelder word with incomplete producer. The 143 identical copies can be regenerated from 60 retained originals; exact paths and hashes must survive any ordinary deletion.
 
 ## Actual reads and environment
 
@@ -43,3 +41,9 @@ Local sparse reads:01:09:48.052868Z@a20a77539f4ead7bbae20004b7c782aaf8bdca23; af
 
 GitHub primary API returned actual rate-limit403 at01:19–01:20UTC; stop polling until the expected next reset around01:30:54, verify recovery before claiming it. Already-triggered scientific budgets keep running, mathematics and standard git continue. Source objects and V8 drafts preserve interrupted work. Only true README completion permits ending the task.
 Local R1537 README reads: 2026-12-10T01:31:09Z@2693b2367361534d099d0639bb86bbce549e2745; 2026-12-10T01:36:44Z@8bc8abbc84e6c7864ff0f040e268e756702778f5; 2026-12-10T01:37:47Z@6f4cd4e80e554625794cad065e61e74b0cf43b58; 2026-12-10T01:38:21Z@b11f457ce6286e57901f325d80bdfa1b383f9b05; 2026-12-10T01:38:54Z@26df51811aa49b472ff0ea7a1b6e15633bd2d0e6; 2026-12-10T01:39:27Z@29b881d8b29acfe0b63de2d8272a4c6a551d5f5b; 2026-12-10T01:39:49Z@56295235663b3500b2b90968baa4c19f73840441; 2026-12-10T01:40:31Z@216ed6fa3ba4b5600fc83dfc46f0fb80b744ca11
+
+Global R1538 reads (three README diffs empty): 01:02:45Z@469dec82bed6dfe89ae6cebfcf2ee933cc11fc37 (setup only), 01:09:10Z@a20a77539f4ead7bbae20004b7c782aaf8bdca23 (both native jobs), 01:42:05Z@4a72806e2154e9ba065c225ad426d42d39fda050 (local publication).
+
+R1538 native publication read 2026-12-10T01:47:11Z@4d82f15900f8e729a8277ca9c6ebb7eb422a5677. Native publication followed the verified local commit after this checkout had no push credential.
+
+Native run48451157213 README reads: 2026-12-10T01:47:11Z@4d82f15900f8e729a8277ca9c6ebb7eb422a5677; 2026-12-10T01:47:15Z@eaf1a25692e5811ad6a1861151aa4f65973313ef
