@@ -1,4 +1,4 @@
-name: Certify a fixed positive-width 114 collar at every macro waist time
+name: Close the tube of the actual 114 waist collars for the whole macro motion
 on:
   push:
     paths:
@@ -16,6 +16,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /topics/visible-flex-new-mechanism/scripts/r940_certify_positive_fixed_waist_widths_on_the_entire_macro_time_interval_of_the_actual_114_initial_metric.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_normal_tube_of_both_transported_waist_collars_for_the_whole_macro_time_interval.py
             /README.md
             /topics/visible-flex-new-mechanism/README.md
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
@@ -41,10 +42,10 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16362030489/zip" > selected.zip
           echo "f54523bc29ba2e5f4ba1aa6fcb4d9f72946ccfe70f1ab52829bed98d4eae4cba  selected.zip" | sha256sum --check
           python -m zipfile -e selected.zip finite
-          python topics/visible-flex-new-mechanism/scripts/r940_certify_positive_fixed_waist_widths_on_the_entire_macro_time_interval_of_the_actual_114_initial_metric.py finite responses
+          python topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_normal_tube_of_both_transported_waist_collars_for_the_whole_macro_time_interval.py finite responses
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: fixed-114-entire-macro-waist-collar-${{ github.run_id }}
+          name: whole-114-macro-waist-mutual-normal-balls-${{ github.run_id }}
           path: responses/
           retention-days: 30
