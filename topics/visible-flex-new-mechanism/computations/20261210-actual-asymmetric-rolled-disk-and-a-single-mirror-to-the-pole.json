@@ -1,0 +1,220 @@
+{
+  "sources": [],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py"
+  ],
+  "R": 0.2437,
+  "nodes": 12288,
+  "scale": 2.15,
+  "na": 36,
+  "knots": [
+    0,
+    0.0014,
+    0.004,
+    0.0085,
+    0.013,
+    0.021,
+    0.032,
+    0.045,
+    0.061,
+    0.088,
+    0.128,
+    0.185,
+    0.257,
+    0.34,
+    0.425,
+    0.51,
+    0.6,
+    0.685,
+    0.76,
+    0.837,
+    0.9,
+    0.951,
+    0.986,
+    1
+  ],
+  "pole": [
+    1.21,
+    1.45,
+    1.35
+  ],
+  "ys": [
+    0.00031,
+    0.99965
+  ],
+  "xs": [
+    0.062,
+    0.117,
+    0.25,
+    1.884,
+    1.952,
+    2,
+    2.036,
+    2.106,
+    3.873,
+    3.941,
+    3.966
+  ],
+  "focus": 0.978,
+  "radius": 1.39,
+  "flow": 0.233,
+  "min_height": 0.58,
+  "min_area": 0.49,
+  "schedule": [
+    {
+      "angles": 90,
+      "off": [
+        0.224,
+        0.744
+      ],
+      "steps": 49,
+      "mu": 0.003,
+      "metric": 0.63,
+      "excess": 0,
+      "limit": 0.3,
+      "bend": 1.42,
+      "outer": 6,
+      "star": 2,
+      "area": 2.9,
+      "width_price": 10.2
+    },
+    {
+      "angles": 140,
+      "off": [
+        0.12,
+        0.449,
+        0.82
+      ],
+      "steps": 57,
+      "mu": 0.00053,
+      "metric": 1,
+      "excess": 1.06,
+      "limit": 0.17,
+      "bend": 2.43,
+      "outer": 7,
+      "star": 2.24,
+      "area": 3.1,
+      "width_price": 17.5
+    }
+  ],
+  "literal": 0.028,
+  "cap_diam": 2.4354,
+  "anchors": [],
+  "start_K": 0,
+  "l": 3.88,
+  "r": 0.9748,
+  "k": [
+    0,
+    0,
+    0.000418239389,
+    0,
+    0.007291649306,
+    0.949739062484,
+    0.671496467859,
+    0.978843697439,
+    0.9995,
+    0.9995,
+    0.9995,
+    0.9995,
+    0.9995,
+    0.9995,
+    0.9995,
+    0.9995,
+    0,
+    0,
+    0,
+    0,
+    0.9995,
+    0.998470386924,
+    0.9995,
+    0.965097301948,
+    0.946223344399,
+    0.000939643665,
+    0.44496657657,
+    0.574846936515,
+    0.067261950381,
+    0.038533963221,
+    0.436755433042,
+    0.284120707528,
+    0.001698396428,
+    0,
+    0.942200363093,
+    0.9995
+  ],
+  "phase": 1.095588442998,
+  "half_smoothing": 0.00001,
+  "extra_arc": 0.001,
+  "sphere_pad": 0.0182,
+  "positive": [
+    [
+      1,
+      0.196349540849,
+      0.214202819085
+    ],
+    [
+      1,
+      1.865320638069,
+      0.283656942198
+    ],
+    [
+      1,
+      3.239767424014,
+      0.082993262091
+    ],
+    [
+      1,
+      3.337942194439,
+      0.203849409428
+    ],
+    [
+      1,
+      5.006913291659,
+      0.212344514788
+    ]
+  ],
+  "negative": [
+    [
+      0.159981909215,
+      2.600725798984,
+      0.125650411505
+    ],
+    [
+      0.186043986929,
+      -3.708948537862,
+      0.000001
+    ],
+    [
+      1,
+      1.911795997816,
+      0.212165170382
+    ],
+    [
+      1,
+      3.272795698115,
+      0.211799076237
+    ],
+    [
+      1,
+      12.014468337557,
+      0.000001
+    ],
+    [
+      1,
+      5.736693416466,
+      0.201626376158
+    ]
+  ],
+  "eps": 0.00001,
+  "unit": 0.25,
+  "origin": [
+    0.66,
+    2.1
+  ],
+  "beta": -0.227,
+  "blend": 0.086,
+  "start_span": 0.047
+}
