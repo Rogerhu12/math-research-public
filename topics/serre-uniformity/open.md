@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target**（已证明）：[完整证明](results/R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target.md)。原 K=k₂=M：任意分母排 x=Jb 在 19 的 [2] 和 43 的 [9] 两个局部槽。大整点三支撑必有共同真素；R=R_{Jb}<cp^δ 则 2+2a≤dim Sel₂(A_x)≤1+dim Cl(Q∛x)[2]。R=1 的任意分母只余 4、12 两类，且分母高度占比趋于一。
+
 **R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type**（已证明）：[完整证明](results/R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type.md)。真极与实际 S₃ 二标：每个剩余阶＞4 的主系列提升还有原二标标准表示的投影，η(2)≠±1 时仍在层 9p^{2a}。两符号域为不同虚二次域且 J 非立方，得八维中心零值；二标域 M 时两种三次方向各有零值。
 
 **R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole**（已证明）：[完整证明](results/R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole.md)。真极点现迫出所有已达层的每个正则主系列，包括模三自逆者。p≡1 mod 3 另必有精确层 9p、a_p=1、模三半单 1⊕χ₋₃ 的非 CM 新形式 g，在实际实号 ω 与原三标扭曲上中心消失；J 在 Q₃ 为立方时至少二阶。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：78aa99d145ba7af8ec2fde44dd61c2f98093aa5b。
+最近读过 README 的提交：27640b602c5b830beea72de075f53f4f5e39b3a7。
 
 ## 近期已证明
+
+- **R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target**（已证明）：[完整证明](results/R2119-a-common-opposite-contact-and-the-binary-class-group-of-the-original-eisenstein-cubic-target.md)。原 K=k₂=M：任意分母排 x=Jb 在 19 的 [2] 和 43 的 [9] 两个局部槽。大整点三支撑必有共同真素；R=R_{Jb}<cp^δ 则 2+2a≤dim Sel₂(A_x)≤1+dim Cl(Q∛x)[2]。R=1 的任意分母只余 4、12 两类，且分母高度占比趋于一。
 
 - **R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type**（已证明）：[完整证明](results/R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type.md)。真极与实际 S₃ 二标：每个剩余阶＞4 的主系列提升还有原二标标准表示的投影，η(2)≠±1 时仍在层 9p^{2a}。两符号域为不同虚二次域且 J 非立方，得八维中心零值；二标域 M 时两种三次方向各有零值。
 
@@ -26,10 +28,8 @@
 
 - **R2119-full-height-and-simultaneous-depth-from-any-one-bounded-gaussian-multiplicity**（已证明）：[完整证明](results/R2119-full-height-and-simultaneous-depth-from-any-one-bounded-gaussian-multiplicity.md)。实际 K=Q(i) 时任一非零偶角的重数 ≤R 即有全高 h(J)≪ᵣp²log(2p)，含三条有理靶和立方时另三条。保留双 diamond 符号、全部有限极；同一 p 深度恰一，同域另一素数幂 Q≪ᵣ√p log^{3/4}(2p)，全极阶含 p² 或整 J 时更强。
 
-- **R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles**（已证明）：[完整证明](results/R2119-the-mod-two-hecke-algebra-supported-by-the-original-discriminant-twist-at-ramification-and-poles.md)。任意实际 K 与全部已达层：在原判别式扭曲，真分歧与极点的分支点差由同一个 Hecke 理想消灭，给线性秩和每个指定奇阶模二剩余系统的正秩升举。单素层若两轨兼有，原点的 Hecke 秩至少 (p−1)/2 或 (p−3)/2，并同时约束旋转扭及两号乘积扭。
-
 ## 当前缺口和工作文件
 
-联合真二标、三标及其退化映射，考察能否用原扭曲上的局部秩条件排除整包；继续核同一立方支撑和双向同源下降。
+用原模三最小层给共同域分支的分子立方支撑下界；继续把固定三同源配对用于三条二扭和两条未扭。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
