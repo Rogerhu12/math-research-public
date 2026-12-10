@@ -31,7 +31,7 @@ native **48471465378/J148896463191**（触发c90a898e）于04:23真实双pull/�
 
 [长径规](results/R940-the-true-chiral-parabolic-chord-excludes-the-first-positive-reference-and-a-longer-thick-radial-disk-clears-its-tangent-budget.md)参照D<2.575476、reach≥.284、L>1.600236；短g已严退。原[整硬带](results/R940-the-refined-angular-primitive-chiral-shoulder-has-a-continuous-one-ppm-gram-certificate-on-every-shared-position-cell.md)1179648胞全Gram误<4.399e−7，接385外帽后几何/整g仍待付。更早各物链见GAPS。
 
-[零矩脊帽与真负肩](results/R940-a-new-thick-ridge-cap-on-the-zero-period-chiral-port-admits-a-periodic-negative-shoulder-born-at-its-transverse-parabolic-rim.md)：新911c503c原8个实际中心距全口>.00280487，完整帽滚动半径>.29998059；5249点十二模谱[.71314,1.40278]→[.83401,1.20047]，全Gram仍[.21514,3.48643]。同口从K=0向外K=−.49z全周期C²真生、可与帽二阶拼并保r=.286短法管。平柱接口/整个帽径g未付。
+[零矩高帽与真负肩](results/R940-a-new-thick-ridge-cap-on-the-zero-period-chiral-port-admits-a-periodic-negative-shoulder-born-at-its-transverse-parabolic-rim.md)：13b40d31增高后上帽滚动半径>.29996533，与独立低帽的合集径<2.859981551；细网12模[.874026,1.145894]，全Gram[.588883,1.846689]。短负带真生已证；三长度×三角网的长延拓未收敛。平极盘可替代长柱座，仍须全闭同一g载体、同相标移和全管。
 
 ## C exact jet extension
 
