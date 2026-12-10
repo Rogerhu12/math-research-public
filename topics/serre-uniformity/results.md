@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-simultaneous-cm-rotation-orders-on-every-balanced-set-of-exceptional-primes-and-a-rational-rank-obstruction**（已证明）：[完整证明](results/R2119-simultaneous-cm-rotation-orders-on-every-balanced-set-of-exceptional-primes-and-a-rational-rank-obstruction.md)。实达层积 D≡3 mod4 且最大素因数≤D^{1−δ} 时，Q√−D 的整轨同时实现所有允许的旋转阶元组，无辅助素数例外。所有平凡旋转线下降到真实扭 θ=∏_{(−2/ℓ)=−1}χ_{Kℓ}，强制有理秩至少 h(−D)。非单位 Fourier 指标用局部未歧扭的行列式计算。
+
 - **R2119-exact-odd-conductor-and-a-quadratic-logarithmic-count-of-original-marked-gaussian-weight-one-values**（已证明）：[完整证明](results/R2119-exact-odd-conductor-and-a-quadratic-logarithmic-count-of-original-marked-gaussian-weight-one-values.md)。每个原图极化的高斯权一本原系角阶计数给同一标记下 ≫(log p)²/loglog p 个非零值。行列式扭使两同余类的奇导子均精确 p²，保留实际标记向量。
 
 - **R2119-removing-the-own-prime-inertness-hypothesis-from-uniform-level-eight-openness-and-the-entire-two-power-hasse-principle**（已证明）：[完整证明](results/R2119-removing-the-own-prime-inertness-hypothesis-from-uniform-level-eight-openness-and-the-entire-two-power-hasse-principle.md)。带号 4p 系统的全部有理二扭均有模八开像与整座二幂挠点 H¹、H² 的 Hasse 原理，不再要求 p 惰。
