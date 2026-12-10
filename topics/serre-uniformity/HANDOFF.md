@@ -15,3 +15,13 @@
 本次实际同步：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：fixed_original_mordell_target_and_cancelling_prime_count
+
+**R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation**（已证明）：[完整证明](results/R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation.md)。在原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1 的活跃own-p支，将原旋转三类迁到不随p变化的 A:y²=x³+d³J² 的同一三同源Selmer群。二处检验恰2T³−6T+3在F_p有根；各q≡1 mod3的正三次支撑处另用p^e/2立方条件。自身e+v_pJ抵消时，原二除类分歧而旋转类平凡，故两类必独立：rank A≥2或实际Sha(A′)[φ]非零。对同一E的n个此类抵消异常素，平方局部评价使Sym²Sel满射F₃ⁿ，得n≤s(s+1)/2；删除全部局部测试仅损真实失配地方数b，仍n≤(s+b)(s+b+1)/2。任多任大真极保留，旧非挠判别式点只作输入，不重计。
+
+根核同一目标A/A′及核χK，原显式点的L反不变性与其非零下降排有理挠；旧判别式点已有出处。二处Frob比的迹−3/2与u³=w互为充要条件，根不在Fp保证范一环面，不能略过dyadic测试。p活跃时2J生成本地全部立方类，故包括此前遗漏的抵消行。多素评价的对角零/非对角±1和z₂每行±1均来自同一原各处惯性，F₃平方给真正单位矩阵；失配的局部商每处至多一维，未偷换成任意重选目标。Selmer维数仍可随原E增长，未推出绝对异常素界。
+
+本次实际同步：run48414366706/job148840866989 actual git pull --rebase：公2026-12-10T02:16:01Z已读ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，私2026-12-10T02:16:09Z已读4f2e8b63288d18f982a616e37eb5d5347e57a0a8；根/题/私根README blob核对无变。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。

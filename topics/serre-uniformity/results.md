@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation**（已证明）：[完整证明](results/R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation.md)。在原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1 的活跃own-p支，将原旋转三类迁到不随p变化的 A:y²=x³+d³J² 的同一三同源Selmer群。二处检验恰2T³−6T+3在F_p有根；各q≡1 mod3的正三次支撑处另用p^e/2立方条件。自身e+v_pJ抵消时，原二除类分歧而旋转类平凡，故两类必独立：rank A≥2或实际Sha(A′)[φ]非零。对同一E的n个此类抵消异常素，平方局部评价使Sym²Sel满射F₃ⁿ，得n≤s(s+1)/2；删除全部局部测试仅损真实失配地方数b，仍n≤(s+b)(s+b+1)/2。任多任大真极保留，旧非挠判别式点只作输入，不重计。
+
 - **R2119-a-lower-bound-for-a-split-prime-with-vanishing-even-cyclotomic-moments**（已证明）：[完整证明](results/R2119-a-lower-bound-for-a-split-prime-with-vanishing-even-cyclotomic-moments.md)。有限域引理：p≥7、q=np+1均素，z∈F_q阶p，令(1−z^s)^n=z^{f(s)}。若全部d=2,4,…,p−5的∑s^d(f(s)−f(1))为零，则q≥p(p+3)+1。偶矩消掉插值的全部≥4偶项，反射关系迫f=A+ns/2+Cs²；有限Fourier的Gauss值二阶乘差恒定，排n≤p−4并逐式排n=p−3,p−1,p+1。原曲线须另证这些矩同时为零，本引理本身不计新增原异常素覆盖。
 
 - **R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target**（已证明）：[完整证明](results/R2119-a-second-original-cubic-class-on-the-specified-three-isogeny-selmer-target.md)。原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1、H₂/K非平凡。对原固定 D=p^eJ，若每个q≠p、q≡1 mod3的正三次惯性素处p^e/2为立方，且自身p非活跃或e+v_pJ不抵消，则原旋转三商与原二除三商同时进入同一有理二扭三同源Selmer群。显式γ=(1−√(1−J/1728))/(1+√(1−J/1728))是第二原类；所有真极及2处为零，3处未歧线逐项验证。两实际S₃域不同便线性独立；p不活跃时自动不同，故维数≥2。其余同域分支已有p<8,000,000，因而充分大p时算得该同一群或其完整3-Selmer维数≤1即排原例。允许任多正支撑与真分母，不把Selmer类写成未证明的MW点。
