@@ -21,3 +21,9 @@ Jha–Majumdar–Sury的cube-sum恒等式与Heath-Brown–Moroz二元三次素�
 实际同步：2026-12-10 00:25:49 UTC，本机部分克隆实际 `git pull --rebase --no-stat origin main`；本次已读 origin/main **10580fe421e1db38d9964db01558e39b6e2e9a3e**，根 README 与本课题 README diff 均为空。
 
 实际同步：2026-12-10 00:26:00 UTC，本机部分克隆实际 `git pull --rebase --no-stat origin main`；本次已读 origin/main **324e588b1c25f60af2d43c30d04126db3f4fa811**，根 README 与本课题 README diff 均为空。
+
+### R1563补证：An effective linear window and exact 89 Smith exponents for the original ratios
+
+原89简单极点给所有90倍数列的线性行窗，逐列归一后模89恰可逆反对角，已知c只需有限原比值即可求。保此非零仅需每项浅一阶精度，89的CRT二次成本真消失；同一原矩阵的bad研究p短差分下界也付。[完整证明](results/R1563-fixed-rational-binomial-returns-and-smith-lattices-of-the-original-signed-derivative.md)。
+
+实际同步：2026-12-10 00:47:21 UTC，Actions run 48442792088 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **6b9e7913520e408edb7bac4960493b0ad2c03b1d**；相对前次已读提交，根 README 与本课题 README diff 均为空。
