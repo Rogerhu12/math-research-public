@@ -240,3 +240,5 @@
 - [The joint normal and material-frame bound along a marked route](results/R940-the-initial-parallel-frame-and-the-terminal-waist-normals-give-a-joint-length-test-on-every-marked-material-route.md) uses the initial Gauss path, the terminal waist normals and the fixed material conormal to bound length under a curvature cap.
 
 - [Five registered space-time world corrections and the remaining full tensor and chord gaps](results/R940-five-registered-space-time-world-corrections-lower-the-sampled-focal-peak-of-the-macro-waist-cap-while-the-full-tensor-and-chords-remain-separated.md).
+
+- [Whole-disk harmonic extension of the actual changed waist with a regular moving pole and an exact residual trace](results/R940-the-actual-new-waist-displacement-has-a-regular-harmonic-extension-and-an-exact-residual-trace-on-the-entire-fifth-sphere-cap.md).
