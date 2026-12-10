@@ -13,3 +13,5 @@
 2026-12-10 02:08:33 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：Two genuine ordinary Taylor coefficients and a finite-field nonvanishing test。原正权p−1、2p−2的完整factorial/Igusa/Euler比较消去唯一首位p分母，得到只用Fp算术的固定卷积y_p。原usual无限迫y_p=0；固定完全分裂ray上(y_p+d_kx_p)²=4d_k²x_p²，故y非零等价首测试恰价一。仍未证明无穷p的y非零，不把有限测试必要条件变成全等价。完整源稿已逐字收录正式证明。
 
 2026-12-10 02:31:06 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1567补证：The third native weight fixes the sign of the ordinary residue test。保真正指数2−3p与第三factorial，原g3=d_k(d_kx+2y)，完整第三权插值给g3²=9d_k⁴x²。结合第二权排除−3斜率，固定分裂ray上精确y=d_kx，并得第二块A2=d_kCk/p；不产生独立一导或第四权C/V²测试，无穷非零仍缺。完整源稿已逐字收录正式证明。
+
+2026-12-10 02:50:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：All first-layer Weil graphs descend to a fixed integral old theta group。全 p+1 原 Weil 图以真刚化下降到固定旧整 theta 格上的有限 isometry 群；逐图核斜率在 p² 层精确为 θ 的同一原 wild 标记，保留矩阵相位和旧 2、3、5。单图/中心非零仍不能代替全部图原和非零。完整源稿已逐字收录正式证明。
