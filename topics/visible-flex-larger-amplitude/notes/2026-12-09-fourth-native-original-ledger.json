@@ -140,7 +140,7 @@
         561,
         "105d9db2511a3568f717945560a02d9efa80461809c5f50c44e8f1f8a23f571b"
       ],
-      "result": "Actual unchanged slanted core h>=1/8:Cupper4.562879,nLower.12840713. Actual initial seam curvatureLower forces targetreach closedD0<2.206493, so prior fourmarkcost>.46 gives ratio>.20847565. UpperC only pays core focal condition; cap,tube open. New physicalcuts do not inherit these bounds."
+      "result": "R1529"
     },
     "actual_skew_GC": {
       "source": [
@@ -318,6 +318,28 @@
   "operations": {
     "rules": "All three README differences empty at every actual native read below.",
     "publication": "R1527 copies complete literal source files only; no scientific solver rerun.",
-    "environment": "Local state reset/reconnecting/offline did not stop native work. Global/OSC replacement agents explicitlygpt-6.2-astra/ultra; all original budgets preserved."
+    "environment": "Local state reset/reconnecting/offline did not stop native work. Global/OSC replacement agents explicitlygpt-6.2-astra/ultra; all original budgets preserved.",
+    "R1528_publication": {
+      "run": 48432975668,
+      "job": 148764227090,
+      "read": [
+        "2026-12-09T23:43:01Z",
+        "2b4957cf5870e2487903c9edf13d75179ef44290"
+      ],
+      "head": "d988829323c2953a5769a96d6b96834f7749659d",
+      "topic_bytes": 199428345,
+      "three_diffs_empty": true
+    },
+    "latest_source_receipts": {
+      "sp": [
+        "019e252c9a95585bb3ce51c14ed267bac589d5db",
+        3960
+      ],
+      "osc_caps": [
+        "30b36a5155443c557137f1d9e00a29d4687c0bbf",
+        22734
+      ],
+      "scope": "Full original jobs/reads/output artifacts retained by these small metadata receipts; source consolidation follows, no original budget rerun."
+    }
   }
 }
