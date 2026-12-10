@@ -121,3 +121,5 @@
 2026-12-10 04:55:18 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：All-size native lower bounds and one fixed prime support for the actual tail ideals。同一tail Hankel分子理想J_m(L)的native下界扩至所有m：whole Sha无限时v≥(1+v_pL)m²−O_p(m logm)，有限时为零。真一角seed与反对角分母证明所有m共用有限素支撑P(L)；外素与全部系数places保留。完整源稿已逐字收录正式证明。
 
 2026-12-10 04:55:20 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1573补证：A quadratic upper bound from an actual cyclotomic pole of the native measure。原有界measure/log²在真有限阶非零值处的pole，经固定degree清极、Möbius Cauchy核与全秩Vandermonde，给同一原J_m(L)的logNorm=O_L(m²)。局部二次系数≤D_p²(1+v_pL−v_p(ζ−1)+1/(p−1))；D_p≤2p^k且普通inner-ball和实际分母均支付，尚无O(logL)统一上界。完整源稿已逐字收录正式证明。
+
+2026-12-10 05:05:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1574补证：Exact primitive Fourier energy and uniform old-state frequencies on the physical shells。固定Brandt全空间的Ramanujan球估计给每个norm1旧态频率=均匀质量+O(hp^-h)，实际非零cylinder质量在各层精确有valuation−h。原toric Fourier全tame能量精确减去p^-2前层能量，故每大惯p、每h有某compatible tame分量的所有primitive wild共轭值非零；native tame=1份额仍未分离。完整源稿已逐字收录正式证明。

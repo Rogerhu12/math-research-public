@@ -47,3 +47,9 @@
 Actions 209 已逐条推送并由主会话完整读日志：R1574 的完整有向 toric/Mellin 与全部 Cauchy Hecke 方程、R1572 同一 ordinary 全系列及 global Robert 类等式、R1573 同一个 tail Hankel 理想的全阶 native 二次下界和全素二次上界均正式登记。当前继续控制二次系数随 L 的增长，以及 native tame=1 分量的真实 Fourier 能量；所有有限层非零和条件阈值均不作主目标完成。
 
 原生非快进同步：2026-12-10 05:05:23 UTC 实际 `git pull --rebase origin main` 至 **9c64792750ca13c7f2f8949a340eb80dc87256f7**；相对 **1ecb37be67c35073376e2717a1b093ef8319a746**，根 README 与本课题 README 差异均为空。
+
+### R1574补证：Exact primitive Fourier energy and uniform old-state frequencies on the physical shells
+
+固定Brandt全空间的Ramanujan球估计给每个norm1旧态频率=均匀质量+O(hp^-h)，实际非零cylinder质量在各层精确有valuation−h。原toric Fourier全tame能量精确减去p^-2前层能量，故每大惯p、每h有某compatible tame分量的所有primitive wild共轭值非零；native tame=1份额仍未分离。[完整证明](results/R1574-the-fixed-conic-and-marked-hecke-correspondences-of-the-original-angular-product.md)。
+
+实际同步：2026-12-10 05:05:48 UTC，Actions run 48476868926 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **32da831b760ccff532c834279be866bc4e68b8c8**；相对前次已读提交，根 README 与本课题 README diff 均为空。
