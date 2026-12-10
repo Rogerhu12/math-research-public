@@ -1,10 +1,12 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ddf3e5271c3575d918e3acff5d2372e417d01782
+最近读过的提交：128e307e40a1cc5bffe954f5fef315222d4b2dee
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 当前直接入口
+
+- [全奇数阶矩](notes/2026-12-10-every-original-elementary-divisor-from-one-actual-relative-point-and-all-its-odd-tame-moments.md)的精确赋值为成对原长度从小到大的截断部分和，单点同时达到。[循环逐次检验](notes/2026-12-10-a-one-tame-cyclic-direction-test-and-the-density-obstruction-from-the-original-primary.md)只取一条驯循环方向，纯野矩为零、双导非零且为有理点同余类。若 $n-1$ 个独立障碍行能通过，原指数有界。[真实中心值](notes/2026-12-10-one-split-prime-attaining-the-full-selmer-order-in-both-tame-directions.md)在惯性研究素数上两个分裂方向可同时达到 $n+2$。须取得无穷多处低阶非零。
 
 - [整个相对点格的双导数](notes/2026-12-10-the-exact-first-moment-of-the-entire-relative-point-lattice-and-a-double-derivative-test-for-usual-finiteness.md)。普通非异常 $p$，$d=2+\dim T[p]\ge4$，取余维三分裂域 $D$ 和反分圆 $F_m$。给定任意 $b$，[单个真实点](notes/2026-12-10-one-high-wild-point-orbit-represents-every-original-selmer-class-at-each-prescribed-precision.md)的共轭模 $p^b$ 可表示整个原 Selmer 群。域随 $b$ 变。对所有向 $DF_a$ 迹零的点取野权 $\lfloor h/p^a\rfloor$、驯权 $u_i$ 的混合矩。充分高 $a$ 和 $m\ge a+b$ 时，其总像在原余秩为正时为零，余秩为零时等于原有理点平面乘原群阶的平方根。无穷多处各一个双导数非零足够。详细量词见 [open](open.md)。
 - 分裂域首项 $Y=A P$，其中 $P$ 为原始 Pfaffian 向量，$e=\deg A$ 偶，$n>0$ 时 $e=0$ 等价 $c=0$。即使 $e>0$，在同时有最小方向的 Veronese 双循环域里，[去缺层的真实点](notes/2026-12-10-a-true-point-generating-the-saturated-split-lattice-up-to-one-power-of-p-without-the-constant-scalar-hypothesis.md)仍使原 $T[p]$ 全部消失。区别于在原有限商上检测非零。
@@ -27,14 +29,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1732：The actual common Heegner trace gives the sharp elementary divisors of the points in every direction of the closed pencil
-
-同一真实迹给每条相对方向的点格初等因子、椭圆限制核和精确范数。[完整证明](results/R1732-the-actual-common-heegner-trace-gives-the-sharp-elementary-divisors-of-the-points-in-every-direction-of-the-closed-pencil.md)。
-
-### R1733：The exact order of the full elementary primary group of the relative norm variety on a closed link
-
-每条相对范数簇的整个通常主部均为初等群，维数 d(d−1)，并确定中间域的余限制核。[完整证明](results/R1733-the-exact-order-of-the-full-elementary-primary-group-of-the-relative-norm-variety-on-a-closed-link.md)。
 
 ### R1734：Simultaneous elliptic point norms on all but a prescribed set of directions
 
