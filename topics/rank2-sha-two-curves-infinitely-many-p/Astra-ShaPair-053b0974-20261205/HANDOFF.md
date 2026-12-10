@@ -50,8 +50,8 @@ R294数学96f711728b6037f1a1870270b6d3719ba4efb8ac/main7efd9984cdf4af4add86665bd
 - public Actions actual read: 5e7f006f5f1e797a1a4b5645ee28454810f2ed1a，2026-12-10 03:47:47 UTC
 - private_read_commit: bc763954c78522d2cad1ef7a3e883067cabc324d
 - private_pull_observed_utc: 2026-12-10 03:50:12 UTC
-- native_public_read_commit: 64a6ebb4f210ff9681d61d48266bbf4cf30f5a8c
-- native_public_pull_observed_utc: 2026-12-10 04:15:49 UTC
+- native_public_read_commit: 5a0fd2f46f37f4388d625298553a4aa42de612d3
+- native_public_pull_observed_utc: 2026-12-10 04:20:01 UTC
 
 [Source89 actual](notes/source89-actual-sync-and-read-scope.md) run48466934693/job148881223499双actual、三rules同clean，root7381B日志全读，nextprivate04:50:12。[公源完整增量](notes/source89-public-mother-and-pair-increment.md)分两cut：da136→05865的mother18/pair14精确叶；05865→5e7f的35commit/93全库叶中mother10/pair9、19叶表全保。root完整两audit9587B/6267B及新6d21 H/log/R1、#84两新增评论全读。母新结果仅按各文实际scope，不冒全链重证；六渠道沿Source88日期。
 
