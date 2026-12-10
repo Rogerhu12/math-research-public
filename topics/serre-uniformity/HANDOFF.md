@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：4455f86b3ebaa20f08d32835c8b05d9059fb1079。
+最近读过 README 的提交：25f19df7d57af8029aea07ed1a7668bc8b20a8c4。
 
 ## 近期已证明
+
+- **R2119-fixed-heegner-curves-and-two-fixed-selmer-structures-for-every-original-eisenstein-cube-class**（已证明）：[完整证明](results/R2119-fixed-heegner-curves-and-two-fixed-selmer-structures-for-every-original-eisenstein-cube-class.md)。实际 K=M，任一固定 [zb]=x 的第五靶若解析秩一则 X≪ₓ,εp^{15/8+ε}log(2p(1+H))，故大整点必中心值与导数同零。二进好时两套固定 Selmer 结构和一个 Frobenius 行给精确二下降，含整点排除 [12]；[2] 则会迫使每个好 λ≥5 的 Sha 有可除余秩至少二。
 
 - **R2119-the-original-three-pairings-on-linear-rank-hecke-components-at-a-pole-or-gaussian-ramification-prime**（已证明）：[完整证明](results/R2119-the-original-three-pairings-on-linear-rank-hecke-components-at-a-pole-or-gaussian-ramification-prime.md)。任意已达 n=pʰ，原三标配对的增广表示 V_J：真极点迫使定模曲线的三次新部分分别含至少 ⌊φ(n)/4⌋ 份 V_J 和 ⌈φ(n)/4⌉ 份 V_J⊗ε；原 K 在 q≥5 分歧则有 p^{h−1}(p−χ₄(p))/4 份 V_J⊗δ 及同数 V_J⊗ε。含立方 J，并指定全裂 Hecke 算子上的剩余系统。
 
@@ -26,10 +28,8 @@
 
 - **R2119-a-threefold-period-for-the-enhanced-character-of-the-original-cartan-graph**（已证明）：[完整证明](results/R2119-a-threefold-period-for-the-enhanced-character-of-the-original-cartan-graph.md)。任意有理 J 同一实际 K：由 Cartan 图商 B 的增强商 B[m]→A[m] 构造生成三维的周期。相对 12 月 7 日旧三维式 (10) 提升 (m/n)^{2/3}，m=n 浅层为已有界；类数＞1 有有效 n^{2/3}m^{5/3}≪εH_J D^{5/6+ε}。正号整小支撑的有效下界为 D≫εp^{18/5−ε}。
 
-- **R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels**（已证明）：[完整证明](results/R2119-the-reduced-denominator-selects-the-weil-multiplier-on-the-five-odd-cm-levels.md)。五个奇素判别式 −d 的真实 CM 比较，无需共同二标：约分后分母的平方自由核 s 单独决定奇层 Weil 乘子的额外因子 2，判据为 (d/s)=−1。p≡3 mod 8 的负扭点必须有奇数个特定奇阶极点，且 s≫n^{12/5+η}，n 为同时匹配的惰性奇层乘积（素因子＞3）。
-
 ## 当前缺口和工作文件
 
-从原三标的指定剩余系统检验非 CM 正秩分量；同时研究扭曲导数的统一上界如何约束原极点与整点。
+将固定基导数界变成支撑显式的统一界，并寻找能解除高度上界中 p² 损失的多重消去法。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
