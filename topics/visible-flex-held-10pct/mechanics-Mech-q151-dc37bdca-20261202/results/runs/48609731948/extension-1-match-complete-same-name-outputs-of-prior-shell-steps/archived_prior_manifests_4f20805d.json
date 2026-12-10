@@ -1,0 +1,8 @@
+{
+  "source_commit": "09deff2a3fa809f0c1e2f9573ac0f0fb100f8d8c",
+  "retained_current_manifest": "results/runs/48609731948/extension-1-match-complete-same-name-outputs-of-prior-shell-steps/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1774,
+  "tracked_directory_before_bytes": 199292445,
+  "registry_sha256": "64c51e72200ea7adea68ceb24db8c2fb08c9ae60477362ab897ec9f2ee62cca2"
+}
