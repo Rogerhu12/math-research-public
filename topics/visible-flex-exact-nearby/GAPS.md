@@ -233,3 +233,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [真实负带、实际正领和原极片同在的物质近等距闭嵌入](results/R634-an-entire-near-isometric-spatial-sphere-retaining-the-exact-middle-and-both-poles.md)两肩首形式尚未精确，曲率面积式也未锁。
 
 [真北外延上的法向纬圆与完整正盘](results/R634-a-round-normal-cut-and-a-whole-receiver-beyond-the-northern-turn.md)同一法向圆的角对应尚须吻合，窄层仍须验 reach。
+
+[真外延两条固定材料纬圈同时进开半球](results/R634-two-actual-parallel-cuts-with-hemispherical-normal-data.md)球冠空间匹配与短层 reach 尚待。
