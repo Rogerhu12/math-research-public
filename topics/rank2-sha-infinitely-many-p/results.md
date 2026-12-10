@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1673（The ring class norm of the Robert class）**。满标记换位回到秩零参考，给出真正环类范数的非零性。[完整证明](results/R1673-the-ring-class-norm-of-the-robert-class.md)。
+
 - **R1672（Prime auxiliary moduli for the full Robert derivative）**。几乎每个单辅助素数同时对一组增长的研究素数给出满射线坐标。[完整证明](results/R1672-prime-auxiliary-moduli-for-the-robert-derivative.md)。
 
 - **R1671（Full Kummer independence of the ordinary wild orbit）**。普通循环原像归一后真野轨给出全部Kummer坐标和当地迹零对数格。[完整证明](results/R1671-full-kummer-independence-of-the-ordinary-wild-orbit.md)。

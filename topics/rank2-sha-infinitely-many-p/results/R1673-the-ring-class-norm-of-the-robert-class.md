@@ -1,0 +1,81 @@
+# R1673 — The ring class norm of the Robert class
+
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
+
+完整原稿见 [来源笔记](../notes/2026-12-10-the-ring-class-norm-of-the-robert-class-from-a-full-level-rank-zero-return.md)。以下保留全部证明正文。
+
+# The ring class norm of the Robert class from a full-level rank-zero return
+
+Let $K=\mathbf Q(\delta)$, $\delta^2=-3$, and let $E_C,E_R$ be the rational CM curves $y^2=x^3+225$ and $y^2=x^3+5625$. Both characters $\psi_W$, $W=C,R$, have conductor $\mathfrak f=(90)$. Fix a sufficiently large good inert study prime $p$, the original coefficient $T=T_pE_C$, and the **rational** smoothing ideal $(11)$. Write $H_q$ for the ring class field of the order of rational prime conductor $q$. The conclusion is as follows. For every sufficiently large rational prime $q$ inert in $K$, the true corestriction of the twisted Robert class to $H_q$ at the bottom of the anticyclotomic $p$-tower is nonzero modulo $p$. Over $K^{\rm ab}$ its two Kummer coordinates generate a degree-$p^2$ extension. For every $n\ge1$ the two coordinates of the first operator $-\mathfrak D_n$ on this same ring-class transfer at $H_q D_n$ generate degree $p^{2n}$ over $K^{\rm ab}$. Here $[D_n:K]=p^n$. The threshold on $q$ is allowed to depend on $p$. In particular any compatible positive-density admissible condition on the inert prime $q$, including $q\equiv-1\bmod p^a$ with any fixed $a$, may be imposed.
+
+The corestriction in this assertion includes the rational units of $(\mathcal O_K/q)^\times$. They have order $(q-1)/2$ in the full ray group. This extra norm distinguishes the conclusion from the [full ray specialization](../notes/2026-12-10-a-single-auxiliary-ray-with-full-original-robert-derivative-coordinates-through-all-levels.md).
+
+## The two actual classes at the bottom
+
+Set $N=90p^2$, $B=(\mathcal O_K/N)^\times$, and use the coefficients $\mathbb F=\mathcal O_K/p$. For a principal ideal away from $N$ write $\psi_W((r))=\epsilon_W(r)r$. On $B$ the residual coefficient of the original transfer is
+$$
+    \eta_W(r)=\bar\psi_{W,p}^{-1}(r)\bmod p
+             =\epsilon_W(r_{\rm old})\,\bar r_p^{-1}\in\mathbb F^\times .
+$$
+This is trivial on the diagonally embedded global $\mu_6$. On any elliptic curve $A$ equipped with a full marking $i:\mathcal O_K/N\longrightarrow A[N]$ of its underlying abelian group, let
+$$
+       \Phi_W(A,i)=\sum_{r\in B}\eta_W(r)\,
+                              \mathrm{Kum}\bigl(\theta_{11,A}(i(r))^{-1}\bigr)
+$$
+with residual coefficients and the indicated marking. Here the divisor of $\theta_{11}$ is $121[O]-A[11]$. Multiplicative Kummer values are written additively and extended from $\mathbf F_p$ to $\mathbb F$. A change of the function by a constant has no effect: $\sum_{r\in B}\eta_W(r)=0$ in $\mathbb F$, for example by the $p$-tame factor. At the CM marking $i(r)=[r]P$ for a generator $P$ of the true $N$-division module, this evaluates, on restriction to the marking field, to six times the Kummer coordinates of the actual class $z_{W,0}\bmod p$. Indeed $B\to\operatorname{Gal}(K(N)/K)$ has kernel $\mu_6$, and the full transfer, including the $p$-direction down to $K$, has the displayed weights. Any replacement of $P$ by another CM generator multiplies the vector by a nonzero scalar in $\mathbb F$. The curves $E_C,E_R$ are isomorphic over $\overline K$ as marked CM curves after such a choice, so the two formulae may be evaluated on a common geometric curve. Their old coefficients still differ.
+
+The global divisibility $z_{C}\in(\gamma-1)H^1_{\rm Iw}(K,T)$ from the [first global derivative](../notes/2026-12-09-the-first-global-derivative-of-the-twisted-elliptic-unit-and-the-two-mordell-weil-division-fields.md) gives $z_{C,0}=0$. We justify the integral nonvanishing $z_{R,0}\bmod p\ne0$. The fixed reference has analytic rank zero and its quadratic $-3$ twist is rationally isogenous to it. Thus Gross–Zagier–Kolyvagin gives usual Selmer group $\operatorname{Sel}_p(E_R/K)=0$ outside finitely many primes. The residual Tate module is a line over $\mathbb F$ and is self-dual with the Tate twist under its $\mathbf F_p$ polarization. The local residual invariants vanish at $p$ by inert Lubin–Tate inertia, and at $2,3,5$ by the nontrivial cubic inertial character. Poitou–Tate then gives $H^2(G_{K,S},E_R[p])=0$: the strictly locally trivial dual subgroup is contained in the zero usual Selmer group, and every local degree-two term vanishes. Also $H^0=0$ and the global Euler characteristic gives $\dim_{\mathbb F}H^1=1$. Here $S$ contains $2,3,5,p$ and the archimedean places.
+
+For the integral generator, apply the characterwise two-variable main conjecture of Johnson-Leung and Kings to the finite Teichmüller character $\chi_0=[\bar\psi_{R,p}^{-1}\bmod p]$. It is primitive at $2,3,5,p$. Over $\mathcal O_{K,p}[[\mathbf Z_p^2]]$ the reduction of their global perfect complex at the maximal ideal computes the preceding residual cohomology. Adding the old ramified primes does not change this calculation: the inertia invariants and the old Euler terms for this character vanish or are trivial as appropriate. A minimal free model is therefore one free module in degree one. The smoothed elliptic-unit submodule specializes by their §3 norm and twist construction. At $(11)$ its smoothing multiplier has residual augmentation $121-\bar\psi_R((11))=132$, a unit for the primes under consideration. Thus the smoothing ideal is the unit ideal. In the rank-one free complex their zero divisor for the generator means that its scalar is a unit in this regular local ring. A nonunit scalar would have a height-one divisor. This proves the asserted residual primitivity for the actual integral class. The specialization modulo $p$ is unchanged on replacing $\chi_0$ by the original character, since the two coefficient twists agree modulo $p$. The argument uses the characterwise theorem, which includes inert primes. [Johnson-Leung and Kings, §§3.2, 5.2, Theorem 5.2 and Corollary 5.3](https://arxiv.org/pdf/0804.2828)
+
+## A residue prime detecting the reference vector
+
+Take a finite field extension $k/K$ containing the two $N$-division fields, the ray field $K(N)$, $\mu_N$, and a CM isomorphism between $E_C$ and $E_R$. It may be taken abelian over $K$ and Galois over $\mathbf Q$: the sextic isomorphism only requires a Kummer root of the ratio of the coefficients over $K$. The restriction of $z_{R,0}\bmod p$ to $k$ is nonzero. For the inflation kernel use Sah's lemma in the abelian quotient: it contains an inertial element whose action on $E_R[p]$ minus one is invertible. Its restriction is a homomorphism to $E_R[p]$ whose image is all of $E_R[p]$ by the irreducible tame residual inertia.
+
+Enlarge $k$ by adjoining the finite fields cut out over $k$ by this homomorphism and its conjugate under complex conjugation $c$. The new extension is Galois over $\mathbf Q$. Write $W$ for its group over $k$, an elementary abelian $p$-group, and $b:W\to E_R[p]$ for the first evaluation. For a tame $s$ whose residual CM scalar is a generator $a\in\mathbb F^\times$, $b(svs^{-1})=a b(v)$ and $csc^{-1}$ has scalar $\bar a$. There is a $v\in W$ with $b(v+cvc^{-1})\ne0$, in additive notation for $W$. Otherwise $b(cvc^{-1})=-b(v)$ for every $v$. Applying this equality to $svs^{-1}$ would give $-a b(v)=-\bar a b(v)$ for every $v$, an impossibility. Choose a good unramified rational prime $l$ with Frobenius $vc$ at a chosen place, by Chebotarev. It can avoid all fixed exceptional primes of the functions. Its restriction to $k$ is $c$, and its square evaluates nontrivially under $b$. Therefore $l$ is inert in $K$, $l\equiv-1\bmod N$, all the marked points over $k$ reduce over $\mathbf F_{l^2}$, and the reduction of $\Phi_R$ is nonzero in
+$$
+       \mathbf F_{l^2}^\times/(\mathbf F_{l^2}^\times)^p
+                         \otimes_{\mathbf F_p}\mathbb F .
+$$
+This last assertion is the finite-field Kummer test at an unramified place, applied to the same coordinates. The reduction of $\Phi_C$ at its original marking vanishes by $z_{C,0}=0$. Fix this $l$ for the remainder of the proof. It can depend on $p$.
+
+## A full marking carrying the two old coefficients into one another
+
+There is a $\mathbf Z/N$-linear automorphism $h_0$ of $\mathcal O_K/N$ with determinant one such that $\eta_C(h_0r)=u\eta_R(r)$ on $B$, with $u\in\mathbb F^\times$, and $h_0$ preserves $B$. Its construction separates the three old places.
+
+* At $2$ the two finite unit characters coincide, since $15$ and $75$ are cubes in $\mathbf Q_2^\times$. Take the identity.
+* At $5$, $v_5(15)=1$ and $v_5(75)=2$. The base curve $E_1$ has good reduction, so the two tame cubic characters on $\mathbf F_{25}^\times$ are inverse. Conjugation interchanges them and has determinant $-1$, a square in $\mathbf F_5^\times$.
+* At $\delta\mid3$ the ratio of the two old characters comes from the Kummer cubic of $5$. Its conductor exponent is two: in $\mathbf Q_3(x)$ with $x^3=5$, $x+1$ has Eisenstein polynomial $Y^3-3Y^2+3Y-6$ and different exponent three. Adjoining the tame quadratic $K_\delta$ gives different exponent $1+2\cdot3-3=4$ over $K_\delta$, hence conductor two for each of the two nontrivial cubic characters. Both original characters have conductor $\delta^4$. They therefore agree on $1+3\delta$ with a common primitive cubic value $\nu$. A unit modulo $9$ has the form $u_0+v_0\delta$ with $u_0$ a rational unit. Write $v_0/u_0=s_0+3t_0$ with $s_0\in\{0,\pm1\}$. The ratio character is trivial on rational units (the two restrictions are the same quadratic character) and has value $\omega^{j s_0}$ for some $j\bmod3$. The linear change $(u_0,v_0)\mapsto(u_0,(1+3k)v_0)$ multiplies $\epsilon_C$ by $\nu^{ks_0}$: the extra factor on $1+(s_0+3t_0)\delta$ is $1+3ks_0\delta$ modulo $9$. Choose $k$ to give the requisite ratio. The determinant $1+3k$ is a square modulo $9$.
+* At $p^2$ take the identity; the residual local weight is the common $\bar r_p^{-1}$.
+
+Rational scalar changes at $3$ and $5$ normalize the determinants to one, multiplying the finite characters by constants. Chinese remaindering gives $h_0$. To work with an inert $q$, compose with conjugation on all the local factors. The identity $\eta_W(\bar r)=\overline{\eta_W(r)}$ follows from CM over $\mathbf Q$. Conjugation on the rank-two rational lattice has determinant $-1$. Multiplication by a unit of $\mathcal O_K/N$ further changes the determinant by its norm, acting on each coefficient character by a scalar. At the ramified place $3$ the unit norms modulo $9$ are exactly the units congruent to $1\bmod 3$ (rational squares already give all three). At $2,5,p$ the unramified unit norm is onto. Since $q$ is $-1\bmod3$, these operations, using the inverse marking convention if necessary, give a bijection $h$ of the full lattice preserving $B$ such that
+$$
+                \det h=q\bmod N,\qquad
+          \eta_C(h^{-1}r)=u_q\,\overline{\eta_R(r)}\quad(r\in B)
+                                                                                      \tag{4}
+$$
+for a unit $u_q\in\mathbb F^\times$. In particular evaluating $\Phi_C$ at the marking $i_R h$ gives a scalar times the coefficient conjugate of the detected $\Phi_R$. Match the initial markings on the two curves by the chosen CM isomorphism, so their Weil pairing invariants agree before application of $h$. The conjugation in (4) acts on the coefficient factor only and preserves the nonzero residue.
+
+## The isogeny return and the rational-residue norm
+
+On the supersingular curve at $l$, take the graph of all full $N$-markings with cyclic $q$-isogenies as edges. From the vertex $(E_C,i_C)$ the Weil pairing moves to its $q$-th power. For all sufficiently large $q$ prime to $Nl$, every target in this next pairing fiber is joined by an edge from this vertex. To see the uniformity in the residue of $q$, write $d$ for the size of a pairing fiber. Full level has trivial automorphisms and the fibers are equipotent. On fiber-constant vectors adjacency acts as $(q+1)$ times the cyclic permutation. On their orthogonal complement it is normal of operator norm at most $2\sqrt q$ by Codogni–Lido, Theorem 1.6 and Proposition 2.2.2. Thus the number of edges to each specified vertex in the next fiber differs from $(q+1)/d$ by at most $2\sqrt q$. The finite set of vertices and $d$ depend only on $l,N$. [Codogni and Lido, *Spectral theory of isogeny graphs*](https://arxiv.org/pdf/2308.13913)
+
+Apply this to $(E_R,i_R h)$ from (4). Some cyclic subgroup $J\subset E_C[q]$ reduces to a kernel leading to this target. It lifts to characteristic zero by the prime-to-$l$ torsion equivalence. Over the residue field the corresponding quotient, with its transported marking $\phi_J i_C$, is isomorphic to the chosen target over $\mathbf F_{l^2}$ itself: all markings are rational there and a full marking has no automorphisms. Write $Z$ for a generator of $J$. For an inert $q$, $Z$ is a primitive $\mathcal O_K/(q)$-generator.
+
+For every old point $rP$, the subgroup product over $u\in\mathbf F_q^\times$ satisfies
+$$
+       \prod_{u\in\mathbf F_q^\times}\theta_{11,E_C}(rP+uZ)
+       =c_J\,\frac{\theta_{11,E_C/J}(\phi_J(rP))}
+                         {\theta_{11,E_C}(rP)}.                                       \tag{5}
+$$
+The norm over the complete subgroup has divisor $121[O]-(E_C/J)[11]$, since $\phi_J$ is prime to $11$, so it is the indicated quotient-side function up to a scalar. Removing $u=0$ proves (5). This argument also holds over $\mathbf F_{l^2}$, where $J$ is rational because the square Frobenius is the scalar $[-l]$. Thus one can use the reduced identity directly with a scalar in that field, even if the individual $q$-torsion generators require a larger residue field. The scalar vanishes in the weighted residual sum.
+
+The relative transfer from the full ray field $K((q))$ to $H_q$ runs over $\mathbf F_q^\times/\{\pm1\}$. Inserting all of $\mathbf F_q^\times$ on the left of (5) gives twice this transfer: changing $u$ to $-u$ reindexes $r$ by $-r$, without changing either $\eta_C$ or the Weber value. In the residual coordinates of twice the bottom ring-class class, (5) therefore gives exactly
+$$
+                     \Phi_C(E_C/J,\phi_J i_C)-\Phi_C(E_C,i_C).
+$$
+Its reduction is nonzero by (4) and the choices of $l$ and $J$. Reduction may be taken in the compositum of the marking field $k$ and $H_q$: the rational principal ideal $(l)$ has trivial Artin action on the ring class field, so its residue extension over $K$ is trivial. This point matters because an unramified residue extension of degree divisible by $p$ could kill the multiplicative Kummer test. We obtain a genuinely nonzero residual bottom class over $H_q$.
+
+Finally $H_q/K$ is unramified at $p$. A tame inertia element still acts on $E_C[p]$ by a primitive non-real scalar and fixes $H_qD_n$. Sah's lemma gives injectivity on restriction of residual global classes from these fields to $K^{\rm ab}$. A nonzero restriction has image all of $E_C[p]$, by normality and irreducibility of this tame action. The group-ring relation $(\gamma_1-1)(-\mathfrak D_1)=\mathrm N_{\Gamma_1}\bmod p$ shows that the restriction of $-\mathfrak D_1 z_{H_q,1}$ is nonzero: applying $\gamma_1-1$ gives restriction of the bottom ring-class class just detected. For every $n$, the norm-compatible factorization of $\mathfrak D_n$ modulo $p$ in the full auxiliary-ray calculation identifies its restriction modulo $p$ with that first level. Nakayama's lemma on the image in $(\mathbf Z/p^n)^2$ gives the asserted degree $p^{2n}$ at every level.
+
+The remaining return to the fixed curve over $K$ includes the norm over the toric part of the ring class group, of order $(q+1)/3$. The argument gives a nonzero value on a cyclic-isogeny neighbor and pays the entire rational-residue norm. It does not assert that the further sum over the prime-to-$p$ toric subgroup, or its first $p$-primary Kolyvagin derivative, has a nonzero trivial-character component.

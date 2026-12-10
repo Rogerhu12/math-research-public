@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：749b300d6804c4ffb3400fdc398f4539e54aae9e
+最近读过的提交：d602da0d6d1d517b89f72e359dc6ebdfce0da2e5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -89,3 +89,7 @@
 ### R1672：Prime auxiliary moduli for the full Robert derivative
 
 几乎每个单辅助素数同时对一组增长的研究素数给出满射线坐标。[完整证明](results/R1672-prime-auxiliary-moduli-for-the-robert-derivative.md)。
+
+### R1673：The ring class norm of the Robert class
+
+满标记换位回到秩零参考，给出真正环类范数的非零性。[完整证明](results/R1673-the-ring-class-norm-of-the-robert-class.md)。
