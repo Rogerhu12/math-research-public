@@ -1,4 +1,4 @@
-name: Enclose the Willmore integrals on both complete physical endpoints
+name: Complete the two endpoint integrals with distinct physical speed intervals
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,26 +12,26 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '0', word: endpoint-Willmore-0}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '1', word: endpoint-Willmore-1}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '2', word: endpoint-Willmore-2}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '3', word: endpoint-Willmore-3}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '4', word: endpoint-Willmore-4}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '5', word: endpoint-Willmore-5}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '6', word: endpoint-Willmore-6}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '7', word: endpoint-Willmore-7}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '8', word: endpoint-Willmore-8}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '9', word: endpoint-Willmore-9}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '10', word: endpoint-Willmore-10}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '11', word: endpoint-Willmore-11}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '12', word: endpoint-Willmore-12}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '13', word: endpoint-Willmore-13}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '14', word: endpoint-Willmore-14}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '15', word: endpoint-Willmore-15}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '16', word: endpoint-Willmore-16}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '17', word: endpoint-Willmore-17}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '18', word: endpoint-Willmore-18}
-          - {driver: quarter_screw_directed_endpoint_Willmore.py, args: '19', word: endpoint-Willmore-19}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '0', word: endpoint-Willmore-0}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '1', word: endpoint-Willmore-1}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '2', word: endpoint-Willmore-2}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '3', word: endpoint-Willmore-3}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '4', word: endpoint-Willmore-4}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '5', word: endpoint-Willmore-5}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '6', word: endpoint-Willmore-6}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '7', word: endpoint-Willmore-7}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '8', word: endpoint-Willmore-8}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '9', word: endpoint-Willmore-9}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '10', word: endpoint-Willmore-10}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '11', word: endpoint-Willmore-11}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '12', word: endpoint-Willmore-12}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '13', word: endpoint-Willmore-13}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '14', word: endpoint-Willmore-14}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '15', word: endpoint-Willmore-15}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '16', word: endpoint-Willmore-16}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '17', word: endpoint-Willmore-17}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '18', word: endpoint-Willmore-18}
+          - {driver: quarter_screw_endpoint_Willmore_distinct_clocks.py, args: '19', word: endpoint-Willmore-19}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -76,7 +76,7 @@ jobs:
           repo=os.environ['GITHUB_WORKSPACE']
           entries=subprocess.check_output(['git','-C',repo,'ls-tree','-r','HEAD','--','topics/visible-flex-larger-amplitude/scripts']).splitlines()
           preserved={line.split(b' ',2)[2].split(b'\t',1)[0].decode() for line in entries if b' blob ' in line}
-          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('7a74b3cafb095daa7dd155691dc1a98cbc61267e',16032),('51fc0e17a6d7efb3ea0dab3394cd8f7003d5df39',3547)]:
+          for oid,size in [('55c597235d003ac9ae75e9d6b482113f21d36fb2',8351),('bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e',10704),('507ed9ffe18e023d0b97b03115b27b0e23700255',11533),('72d2f1ef54061ea9d7493c15061d961a09deaf55',10394),('5e07dddf2513e90c128a4b77133957e935d518e1',4290),('73db805da801a2a969e0ba43d2e58a02b2d8b347',2865),('aa2b1a5537d56cac70419efdc1367e238d5dc248',5635),('65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc',8098),('a3ddaf1316495a751aa02f2cfe503302ead49afd',7667),('45fadc4cd328c29787e1ba73ba82ca222994a5d9',9145),('0cedb92f0a07457c0a62accfff7d686d739344fe',9374),('93321273a7d230eb046c8f8776b416e70948d0ae',11592),('7a74b3cafb095daa7dd155691dc1a98cbc61267e',16032),('51fc0e17a6d7efb3ea0dab3394cd8f7003d5df39',3547),('4aeb4dda9d12bb91cdc4e4bf079fc040baaa0452',638)]:
               assert 0<size<100000
               if oid in preserved:
                   b=subprocess.check_output(['git','-C',repo,'cat-file','blob',oid])
