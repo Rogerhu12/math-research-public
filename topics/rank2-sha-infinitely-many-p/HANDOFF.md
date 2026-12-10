@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6437f23aaf828afaf6c911c3e3e1541712a7fa05
+最近读过的提交：df3b3495914acf17ced661545a64b40cf0451db2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,6 @@
 
 ## 新增数学结论
 
-### R1772：Two fixed binomial prefixes and the complete supersingular trace without a moving harmonic matrix
-
-原超奇异配对的整条权向量只需两条固定中央二项式前缀。倒数对称确定共振位置，反对称化后一个端点量也可删去。[完整证明](results/R1772-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md)。
-
 ### R1773：Supersingular tests in one progression and the exact span of all product moments through degree two
 
 在同一进度上比较前两层提升密度，固定超奇异图的平方自由乘积至二次矩只需单素数与双素数混矩，给出隔离顶点的导子代价。[完整证明](results/R1773-supersingular-tests-in-one-progression-and-the-exact-span-of-all-product-moments-through-degree-two.md)。
@@ -43,3 +39,7 @@
 ### R1775：The full finite-place cokernel and the Fock energy of fixed mixed-order CM differences
 
 混阶 CM 差分在整截断上的全部有限位余核有统一上界，原截面的任意有限 Taylor 原像有临界能量下界。[完整证明](results/R1775-the-full-finite-place-cokernel-and-the-fock-energy-of-fixed-mixed-order-cm-differences.md)。
+
+### R1776：One cyclotomic CM inverse for both study types and the denominators of its original nonzero coefficients
+
+用同一固定数域标量原像同时实现两类研究素数处的局部最小值，给出分裂剩余类中真实远处分母的归一高度下界。[完整证明](results/R1776-one-cyclotomic-cm-inverse-for-both-study-types-and-the-denominators-of-its-original-nonzero-coefficients.md)。
