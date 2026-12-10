@@ -177,8 +177,17 @@ def marked_cap_paths(W):
         trial=[length(z0,v,z2,16) for v in ctrls];ix=int(np.argmin(trial));v=ctrls[ix]
         values=[length(z0,v,z2,n) for n in (32,64)]
         end=float(np.linalg.norm(final[i,0]-final[j,0]))
+        chains=[];R0=.205084
+        for count in (13,25,49,97):
+            t=np.linspace(0.,1.,count+1);zz=(1-t)**2*z0+2*t*(1-t)*v+t*t*z2
+            if min(abs(zz))<1e-8:continue
+            b=W.M.pack(np.clip(1-abs(zz)**2,0.,1.),np.angle(zz)%(2*np.pi));x=b.left[:,0]
+            d=np.linalg.norm(np.diff(x,axis=0),axis=1)
+            if max(d)>=2*R0:continue
+            bound=float(np.sum(2*R0*np.arcsin(d/(2*R0))))
+            chains.append(dict(intervals=count,max_chord=float(max(d)),reach_conditional_distance=bound))
         path.append(dict(marks=[i,j],terminal_chord=end,control=[float(v.real),float(v.imag)],
-                         closed_init_path_quadratures=[trial[ix]]+values,
+                         closed_init_path_quadratures=[trial[ix]]+values,conditional_chord_chains=chains,
                          relative_chord_to_path=(end/values[-1])**2-1))
     return path
 
@@ -233,7 +242,9 @@ def main(root,aux,out):
     B=Table(M,47,73,.439);order=sorted(range(1,len(seq)),key=lambda i:B.summary(seq[i])[0])[:2];ids=[0]+order
     n,u,rows,bridge=frame_field(M,100,59,[seq[i] for i in ids]);save=dict(q=M.q,tests=tests,midpoint_bridge_interior_only=bridge,scalar=hist,held=[[i,B.summary(seq[i])] for i in ids],world=[])
     file=out/'squared-radius-fixed-metric-and-whole-cartesian-frame-reconstruction.json';file.write_text(json.dumps(save))
-    save['four_terminal_chords_vs_initial_paths']=marked_cap_paths(M)
+    saved_paths=list(aux.rglob('a-prior-intrinsic-test-of-all-four-fifth-sphere-terminal-marks.json'))
+    if len(saved_paths)!=1:raise ValueError('the actual initial marked-distance receipt must be inherited')
+    save['four_terminal_chords_vs_initial_paths']=json.loads(saved_paths[0].read_text())['paths']
     print('TRUE TERMINAL CHORDS VS INITIAL MARKED CAP PATHS',save['four_terminal_chords_vs_initial_paths'],flush=True)
     file.write_text(json.dumps(save))
     save['graph_curvature_quadratures']=[whole_graph_tests(M,[seq[i] for i in ids],n0,k0) for n0,k0 in ((30,63),(41,89))]
@@ -261,4 +272,10 @@ def main(root,aux,out):
                         if old is None or st['g']<old['g']:
                             save['selected']=dict(i=i,kind=kind,amplitude=amp,g=st['g']);np.savez_compressed(out/'selected-genuine-cartesian-scalar-frame-cap.npz',nodes=n,coefficients=P.coef,amplitude=amp,q=M.q,scalar=seq[i],kind=kind)
                     file.write_text(json.dumps(save))
-if __name__=='__main__':main(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3]))
+if __name__=='__main__':
+    a,b,c=map(Path,sys.argv[1:4])
+    if len(sys.argv)>4 and sys.argv[4]=='--initial-paths-only':
+        c.mkdir(exist_ok=True);M=Parent(a,b);ans=marked_cap_paths(SimpleNamespace(M=M))
+        (c/'a-prior-intrinsic-test-of-all-four-fifth-sphere-terminal-marks.json').write_text(json.dumps(dict(D0_lower=2.05084207789,conditional_reach=.205084,paths=ans)))
+        for row in ans:print('TRUE FIXED INITIAL PATH TO TERMINAL WAIST',row,flush=True)
+    else:main(a,b,c)

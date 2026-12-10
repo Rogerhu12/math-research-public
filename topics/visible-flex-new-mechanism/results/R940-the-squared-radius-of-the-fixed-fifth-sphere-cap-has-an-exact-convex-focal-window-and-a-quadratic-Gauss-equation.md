@@ -70,3 +70,26 @@ $$
 $$
 At times $0,1/2,1$ of the straight segment the second difference of $R(H_t)$ equals $Q_g(b)/2$. When both endpoint fields solve the scalar equation, the midpoint residual is exactly $-Q_g(b)/4$. An induced-metric error in $C^0$ requires a separate estimate; the display measures curvature-equation residual. On this mirror sphere the two equal cap contributions can be integrated on one hemisphere; on the unchanged cylindrical metric the actual difference of squared radii depends only on arclength, hence $K_g=Q_g(b)=0$ there.
 
+### Signed angular transport and independent scalar tests
+
+The unintegrated identity gives the complete angular correction with its signs. Let $d$ be the signed area density of $(\partial_s,\partial_u)$ in the chosen oriented tangent frame, so $|d|=\sqrt{\det g}$. Write $A X=a\times X$. With connection curvature $\mathcal R_{su}=[\mathcal D_s,\mathcal D_u]$ and the convention above,
+$$
+a_s=-d(\det_g h-K_g)F/p,\qquad F_u=U(\partial_u,0)+a\times F.
+$$
+Indeed differentiating $A=U_uU^{-1}-U\Omega_uU^{-1}$ gives $A_s=-U\mathcal R_{su}U^{-1}$. The normal component of the curvature rotation vector on an oriented orthonormal pair is $\det_g h-K_g$ since its action on the second tangent vector has first tangent component $K_g-\det_g h$. With $T$ along the circumferential tangent and $\partial_s=b_1T+b_2V$, one has $d=-b_2|\partial_u|$. The actual initial angular connection determines $a(s_0)$. For the flat metric and $H=p^2/2$ constant with compatible initial circle frame, $a\times F=(\cos(s/p)-1)T_0$ on the reference meridian; direct differentiation gives the same sign. This expression retains the vector cancellations of the radial curvature errors.
+
+For compactly supported material test functions $\psi$, or on a smooth closed sphere, the scalar Gauss polynomial has a first-derivative weak form:
+$$
+\int\psi R(H)\,dA=\int\left[\psi(1-2K_gH)+\nabla\psi\cdot v+
+ \tfrac32\psi K_g|v|^2-\tfrac12\operatorname{cof}_g(\nabla^2\psi)(v,v)\right]\,dA.
+$$
+The divergence of $(\Delta H)v-(\nabla^2H)v$ is $2\det_g\nabla^2H-K_g|v|^2$. Two integrations by parts give the identity. Taking $\psi=1$ yields $\int K_g(2H-\tfrac32|dH|^2)\,dA=A_g$ for an exact global solution. A cap test touching the rim requires the boundary terms; the implementation uses test fields with vanishing value and normal derivative at the waist and vanishing outside its integration region.
+
+For a fixed $g$ the focal/support cones are convex along any affine interpolation between two complete scalar fields. Its exact scalar defect is
+$$
+R((1-t)H_0+tH_1)=(1-t)R(H_0)+tR(H_1)
+-t(1-t)\big[\det_g\nabla^2(H_1-H_0)+K_g|d(H_1-H_0)|^2\big].
+$$
+This gives a continuous-time test for an explicitly fixed interpolation. The boundary values must belong to that same interpolation. Changing time meshes or the waist data constructs different fields and does not establish frozen-object refinement.
+
+An independent variable-coefficient check used the flat chart $(s,u)$ and $H=2+0.04\sin u+0.11s\cos(2u)+0.025s^2\sin u$, with identity initial frames and their full nonzero initial angular connection mismatch. At $s=0.63$ and 19 distinct angles, the signed-integral angular tangent was compared with centered differences of the actual transported position at $u\pm1.4\times10^{-5}$. For 64, 128, 256 and 512 midpoint radial steps the largest differences were respectively $5.591\times10^{-7}$, $1.398\times10^{-7}$, $3.495\times10^{-8}$ and $8.727\times10^{-9}$. This is an independent two-dimensional consistency check, not a bound on the fifth-sphere cap.
