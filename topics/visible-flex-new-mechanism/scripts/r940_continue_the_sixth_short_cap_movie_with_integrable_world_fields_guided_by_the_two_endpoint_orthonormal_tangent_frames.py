@@ -23,7 +23,12 @@ class Family(Movie):
         prev=self.previous if ids is None else self.previous[ids]
         return X+4*t*(1-t)*prev
     def increments(self,C):return [(self.P.a@q).reshape(-1,6,3) for q in C]
-    def varying(self,S,t):return 4*t*(1-t)*(S[0]+(2*t-1)*S[1])
+    def temporal_weights(self,t):return 4*t*(1-t),4*t*(1-t)*(2*t-1)
+    def peak_weight(self,t):return 1.
+    def target_stretch(self,t,S):return (1-t)*np.eye(2)+t*S
+    def varying(self,S,t):
+        a,b=self.temporal_weights(t)
+        return a*S[0]+b*S[1]
     def pole(self,C,t):
         T=(1-t)*self.pole0+t*self.pole1
         return T+4*t*(1-t)*self.previous_pole+self.varying([self.pole_basis@q for q in C],t)
@@ -53,8 +58,8 @@ class Family(Movie):
             old=dict(zip(self.s,self.base));self.s=np.unique(np.r_[self.s,[x[1] for x in use]]);self.base=[old[t] if t in old else self.at(t) for t in self.s]
         return use
 
-def rotations(M,ids):
-    A=M.left[ids,1:3];L=np.linalg.inv(np.linalg.cholesky(A@A.swapaxes(1,2)));A=L@A;B=L@M.right[ids,1:3]
+def rotations(M,ids,tip=None):
+    A=M.left[ids,1:3];L=np.linalg.inv(np.linalg.cholesky(A@A.swapaxes(1,2)));A=L@A;B=L@(M.right if tip is None else tip)[ids,1:3]
     v,Q=np.linalg.eigh(B@B.swapaxes(1,2));sqrt=(Q*np.sqrt(v)[:,None,:])@Q.swapaxes(1,2);U=np.linalg.solve(sqrt,B)
     frame=lambda X:np.concatenate((X,np.cross(X[:,0],X[:,1])[:,None]),axis=1)
     R=frame(A).swapaxes(1,2)@frame(U);rot=Rotation.from_matrix(R).as_rotvec()
@@ -63,27 +68,29 @@ def rotations(M,ids):
 
 def direction(M,C,E,F,trust):
     n=C.size;k=n//3;forms=[];rhs=[];cones=[];sr=np.sqrt(2.);all_ids=np.arange(0,len(M.y),11)
-    L0,A,S,rot=rotations(M,all_ids);P=L0@M.P[all_ids,1:3]
-    H=np.zeros((k,k));l=np.zeros((k,3));add=M.increments(C)
+    add=M.increments(C);tip=M.base[-1]+M.varying(add,1.)
+    L0,A,S,rot=rotations(M,all_ids,tip);P=L0@M.P[all_ids,1:3]
+    H=np.zeros((k,k));l=np.zeros((k,3))
     for j,t in enumerate(M.s):
-        if t==0 or t==1:continue
-        x=2*t-1;h=4*t*(1-t);X=M.base[j]+M.varying(add,t);LJ=L0@X[all_ids,1:3]
-        goal=((1-t)*np.eye(2)+t*S)@A@Rotation.from_rotvec(t*rot).as_matrix()
-        W=np.concatenate((h*P,h*x*P),axis=2).reshape(-1,k);H+=W.T@W;l+=W.T@(LJ-goal).reshape(-1,3)
+        h,k1=M.temporal_weights(t)
+        if h==0 and k1==0:continue
+        X=M.base[j]+M.varying(add,t);LJ=L0@X[all_ids,1:3]
+        goal=M.target_stretch(t,S)@A@Rotation.from_rotvec(t*rot).as_matrix()
+        W=np.concatenate((h*P,k1*P),axis=2).reshape(-1,k);H+=W.T@W;l+=W.T@(LJ-goal).reshape(-1,3)
         ids=selection(M,E[j],5);L=np.linalg.inv(np.linalg.cholesky(M.left[ids,1:3]@M.left[ids,1:3].swapaxes(1,2)))
-        raw=L@M.P[ids,1:3];raw=np.concatenate((raw,(M.poleL@M.pole_basis)[None]));w=np.concatenate((h*raw,h*x*raw),axis=2)
+        raw=L@M.P[ids,1:3];raw=np.concatenate((raw,(M.poleL@M.pole_basis)[None]));w=np.concatenate((h*raw,k1*raw),axis=2)
         T=np.concatenate((L@X[ids,1:3],(M.poleL@M.pole(C,t))[None]));G=T@T.swapaxes(1,2);D=deriv(T,w);cnt=len(T)
         for low in (True,False):
             dim=2 if low else 5;sign=1 if low else -1;mat=np.zeros((cnt,dim*(dim+1)//2,n+1));v=np.zeros(mat.shape[:2]);k0=0
             for b in range(dim):
                 for a in range(b+1):
                     if b<2:
-                        f=(1 if a==b else sr)*sign;v[:,k0]=f*(G[:,a,b]-float(a==b));mat[:,k0,:-1]=f*D[:,a+b];mat[:,k0,-1]=float(a==b)
+                        f=(1 if a==b else sr)*sign;v[:,k0]=f*(G[:,a,b]-float(a==b));mat[:,k0,:-1]=f*D[:,a+b];mat[:,k0,-1]=float(a==b)/M.peak_weight(t)
                     elif a<2:mat[:,k0,b-2:n:3]=sr*w[:,a]
                     elif a==b:v[:,k0]=1
                     k0+=1
             forms.append(sparse.csc_matrix(-mat.reshape(-1,n+1)));rhs.append(v.ravel());cones.extend(clarabel.PSDTriangleConeT(dim) for _ in T)
-        ii=selection(M,F[j],5);v=M.P[ii];rows,b=curvature(X[ii],np.concatenate((h*v,h*x*v),axis=2),M.r)
+        ii=selection(M,F[j],5);v=M.P[ii];rows,b=curvature(X[ii],np.concatenate((h*v,k1*v),axis=2),M.r)
         if len(b):forms.append(sparse.hstack((rows,sparse.csc_matrix((len(b),1))),format='csc'));rhs.append(b);cones.append(clarabel.NonnegativeConeT(len(b)))
     for sign in (1,-1):
         forms.append(sparse.hstack((sign*sparse.eye(n),sparse.csc_matrix((n,1))),format='csc'));rhs.append(np.full(n,trust));cones.append(clarabel.NonnegativeConeT(n))
