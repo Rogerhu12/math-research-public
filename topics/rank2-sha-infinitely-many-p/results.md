@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1615（Exact pole lattices for signed CM traces at every depth）**。在固定原曲线上，水平常数项加上至第h层的有号CM和，在所有单极点全局函数上的值理想恰有指数h−⌊(N+S_h)/e_{h+1}⌋。[完整证明](results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md)。
+
 - **R1614（Exact inert factorial content and the collective cost of the reference）**。精确提取原theta导数的惯性阶乘因子与各尾段公因数，给出移六阶已知因子的共同清分母代价。[完整证明](results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md)。
 
 - **R1613（Seven independent periods for the actual Cartier test）**。真实七支的几何投影单值群是七因子全乘积，投影周期无有限阶线性微分方程。[完整证明](results/R1613-seven-independent-periods-for-the-actual-cartier-test.md)。
