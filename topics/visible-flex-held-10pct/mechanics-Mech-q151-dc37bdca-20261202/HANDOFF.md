@@ -2,7 +2,7 @@
 
 ## 当前基线与入口
 
-原七工况和两邻点尚未全过原门，Q0–5不能结题。632已主线 `20061761298284361294be65d948ddef3452e07b`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
+原七工况和两邻点尚未全过原门，Q0–5不能结题。633已主线 `2044d5d23ba9aec5a19326fa1ee4af473e879707`；入口：[REPORT](REPORT.md)、[GAPS](notes/global_4f20805d/GAPS.md)、[复现](REPRODUCE.md)、[RUN_LOG](RUN_LOG.md)。完整旧细节沿原notes。
 
 [624实际与接续](notes/batch624_return310_physical_trial_and_H060_F51_archive_4f20805d.json)：H6 624已完整核615至151块；返310°恢复620实档，首个短步按原真实物理点算完。619两H4、618自由50°在算。624 run48506522938，返310°与H6纯读job149013789582/149013789629。
 
@@ -44,13 +44,15 @@ H4固定/自由75°、H8软/自由270°原源/面/空间已过，不重开。657
 
 **两邻点。** 626 run48507721446已实核局卸265°、加载275°；[原始数值和来源](notes/batch629_H080_neighbour_saved_trials_4f20805d.json)。629 run48511871437的265°同点两项手指梯度精确比较失败、未动原材料，275°仍算。633复核265°和628实档。[原始数值和来源](notes/batch633_first_eight_H060_and_unqualified_265_replay_4f20805d.json)
 
-**free50。** 598 run48449894208/job148823174038：Step7 failure、10–12success，ZIP16372483845/21442545 B/6e503762…；STOP6204 B/317c9736…为independent_scalar原时限。继承1857字样不是当前维数。614原ed4cd pure已全核59941 B/fa92585f…：原58前缀同，新增5步，当前x d6186e88…；r8/4=.000109444777502/.000109444777386，未驻。i63 α1普通ΔE=+5.24665e−11 Nmm被拒，α.375035773508的170/2218为唯一active row3，另两旧partial不续。616用610已审b05d/373b缓存wrapper，原63场/方向/短步/已算块保持，ordinary ΔΠ不改paired。[616](notes/batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)。
+**free50。** 614核598原档，63步，α1普通ΔE=+5.24665e−11 Nmm被拒；仅续α.375035773508的170/2218，不改paired。[616](notes/batch616_free50_actual_63_steps_and_pending_trial_4f20805d.json)。
 
 **657。** [657真实读回](notes/batch625_H080_sync657_52_steps_4f20805d.json)。622 run48501675991/job148997301220读回598原ZIP，旧740件同。新52步场x07273e87…/d2ba2d344…，r32=.0240216606963，原i52 α1剩73矩形。625原420dc+有限样条值缓存，未来纯读也用622复核；W48为原CASE名，不是步数。未驻，原654→657中面门开放。
 
 **返310°。** 620 run48500080169/job148991988513已核，28479 B/4440d095…同点观测，ZIP16382730828/34140488 B/a0912e34…。M24原始A/W/H0与75输入件复用，原已知3563列可实测；36pressure四块raw均不同，不支持旧尺度。624先用原13步、原x/d、未完1172块算完原短步，后续新W仅为优化，旧36留空。不得重算M24。末3列保持原G5/2048 Gram。[原检查](notes/batch620_H080_return310_pressure36_saved_field_observation_4f20805d.json)。
 
 631 run48516460140读607及H6共矩阵。632固定c42c15de…早期26份进度，净省594304 B。657三实测割线续法未绑。628核627五组，移位控制步长；H4固定正定块方向源码及读回未绑，不得应用于已有方向。
+
+633 run48517873136/149052726323、149052726361核628与265°实档。634五软指实测余量均未过；H6直读模板未绑。[原始数值和来源](notes/batch634_five_finger_balance_checks_and_paired_bounds_4f20805d.json)
 
 ## 下一步
 

@@ -1,0 +1,275 @@
+{
+  "schema": "q151-saved-spring-component-checks-v1",
+  "actual_readers": [
+    {
+      "run": 48517873136,
+      "job": 149052574657,
+      "case": "plan"
+    },
+    {
+      "run": 48517873136,
+      "job": 149052726323,
+      "case": "read-H060-original-paired-measurements-after-628"
+    },
+    {
+      "run": 48517873136,
+      "job": 149052726361,
+      "case": "read-H080-free265-resume-step-0003-and-1937-paired-tiles"
+    }
+  ],
+  "script_and_results": [
+    [
+      "scripts/H150_five_soft_finger_fields_force_and_energy_crosscheck_4f20805d.mjs",
+      4412,
+      "7ba80b4330c0b981d23c7da1a0c48eea6a18b0d7085b41d190098eec867e45c0"
+    ],
+    [
+      "results/source_receipts/H150_five_soft_finger_fields_force_and_energy_crosscheck_4f20805d.json",
+      8690,
+      "db2a28a9989dd9b80dd268c44a633a59da1dd7fa75c9f3a4782d19e6dda12011"
+    ]
+  ],
+  "spherical_contact_and_spring_sources": [
+    {
+      "file": [
+        "scripts/contact_waist_4f20805d.py",
+        8724,
+        "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+      ],
+      "git_blob": "f6e116c65622278ab412cb7d7b401199dd86aa4a",
+      "ref": "8107bf2058b0a19ba98825ade2fe11a7da122696"
+    },
+    {
+      "file": [
+        "scripts/contact_source_predict_correct_4f20805d.py",
+        14818,
+        "63fde1f4b2b64c24c1277cbde94dffcaf826dcf879f5e51b9025087ae676ce63"
+      ],
+      "git_blob": "cdbcd7da8877e4e0f8617b3f0a55a1c66fa60349",
+      "ref": "f5f1e3a63001f78505355693b1a4147a00527ebe"
+    },
+    {
+      "file": [
+        "parameters/contact_resume_parents_4f20805d.json",
+        16641,
+        "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+      ],
+      "git_blob": "911fc473fc2c76b8e882d9920eca53f8a6c1361a",
+      "ref": "2044d5d23ba9aec5a19326fa1ee4af473e879707"
+    },
+    {
+      "file": [
+        "scripts/contact_loaded_tangent_4f20805d.py",
+        23925,
+        "5921a92e176f60077a028f27bb7ca49cb5f517e79bf9498430a287fa1f084f8f"
+      ],
+      "git_blob": "52dd73af256397d0e693568475a04f3eba406052",
+      "ref": "2044d5d23ba9aec5a19326fa1ee4af473e879707"
+    }
+  ],
+  "physical_checks": {
+    "finger_gradient": "r_i = k d_i - F_i; k = 1 N/mm per finger. Original projected gradients append those two components to the shell projections. The maximum absolute finger component alone is a necessary check, not a sufficient check.",
+    "energy": "U_s = k (d1^2+d2^2)/2000 J. Compare U_m + U_b + U_s + U_contact with stored total potential at each of the five saved fields. No minimization in this batch.",
+    "pressure": "For the positive spherical penalty quadrature F_i is the projected force. |F_i|/A_i is a lower estimate of the maximum normal pressure over the active area with respect to natural midsurface measure; it is NOT a skin pressure, a local indentation depth or a PA12 stress.",
+    "necessary_penalty": "Cauchy gives F_i^2/A_i <= k_p^2 sum(w_j overlap_j^2). Summing and dividing by 2000 U_contact[J] gives a lower bound on k_p in N/mm^3. Do not use the bound as a fitted penalty. The original H020 receipt does not include area; leave it null.",
+    "max_abs_four_term_error_J": 2.7755575615628914e-17,
+    "accepted_states_changed": 0
+  },
+  "free265_replay": {
+    "audit_script": [
+      "scripts/audit_H080_free265_the_two_recorded_finger_pairs_at_step_0003_4f20805d.py",
+      9830,
+      "29cf080c023a438c7b1c207f3dbd09d7f130b14d0b39a764aca8923900541027"
+    ],
+    "input_documents": [
+      {
+        "file": [
+          "results/runs/48511871437/extension-1-H080-free265-resume-step-0003-and-1937-paired-tiles/output/search/registered_later_0003_replays/48511871437_1/readback.json",
+          37540,
+          "25cdfb982e92993ed6f91cda75f40640811b25f072b7675630273b60cb29b422"
+        ],
+        "git_blob": "4a0be8857fd6e4d19e2f06a52aea8b911821a229",
+        "ref": "a8404b63543f90e189432e59f90f1178afc8db80"
+      },
+      {
+        "file": [
+          "results/runs/48507721446/extension-1-read-H080-free265-after-second-parent-and-505-paired-tiles/output/actual_H080_neighbour_new_coordinates_field_and_material_searches.json",
+          37938,
+          "4bb263da5f8ff7aaa2dd6717a5cfabff4143160fd87322a4ab781cc6f56a5fb6"
+        ],
+        "git_blob": "f8bbd801049b7642ce056506697a2a3ec373221a",
+        "ref": "6ee8281cd29b53920232b9fa26238c7d8c4decbb"
+      },
+      {
+        "file": [
+          "results/runs/48507721446/extension-1-read-H080-free265-after-second-parent-and-505-paired-tiles/output/H080_new_coordinate_material_0000.json",
+          15699,
+          "039066396cc0f394c227f9a982a8d3d7a604dccbdc6e4c7c6088df863ad5f0a5"
+        ],
+        "git_blob": "63f9d6ec0e06977c940c40e63c6f0cbebe75d994",
+        "ref": "6ee8281cd29b53920232b9fa26238c7d8c4decbb"
+      },
+      {
+        "file": [
+          "results/runs/48507721446/extension-1-read-H080-free265-after-second-parent-and-505-paired-tiles/output/H080_new_coordinate_accepted_0000.json",
+          1605,
+          "9ff80d970b1e22266b1f652a164110102b20f30dda9194cf20e328997e247233"
+        ],
+        "git_blob": "d8cf0bebeea9e9ac925f19a03066fc18503a0af9",
+        "ref": "6ee8281cd29b53920232b9fa26238c7d8c4decbb"
+      },
+      {
+        "file": [
+          "parameters/H080_free265_registered_parent_0003_and_pending_material_4f20805d.json",
+          1806,
+          "d57f7675d237d9c64a3c136e4a29cf041a42a8dd0a5c7dbd0baccbe3d1c6a72a"
+        ],
+        "git_blob": "2d9333f0fffc9ae314586fdcffdd230b660b242e"
+      },
+      {
+        "file": [
+          "parameters/contact_H080_free265_resume_step_0003_and_1937_paired_tiles_4f20805d.json",
+          20063,
+          "c96ee1262795cd69a1355a4f528a06235f2436265e42b4f06648b397ccb408f6"
+        ],
+        "git_blob": "6eb441a26d683076ac480c4bd67d6e9d9527df59"
+      },
+      {
+        "file": [
+          "parameters/contact_H080_free265_resume_step_0003_and_1937_paired_tiles_4f20805d_job.json",
+          506,
+          "ed22b612fd71130c5a69cec678d1f7e9feaa3658f0b3b50922c363befe1175b4"
+        ],
+        "git_blob": "a3b3b02763a5c219495c09b7eeb12df8bcd928a1"
+      }
+    ],
+    "source": "a8404b63543f90e189432e59f90f1178afc8db80",
+    "status": "unchanged original comparison",
+    "raw_pairs_verified": 12,
+    "old_and_live": [
+      {
+        "d": [
+          9.554043651689307,
+          9.554046416932978
+        ],
+        "gd": [
+          -9.554104352749505,
+          -9.554105863160778
+        ],
+        "t": [
+          -0.00006070106019784305,
+          -0.00005944622779985309
+        ],
+        "tip_reaction_N": [
+          9.554104352749505,
+          9.554105863160778
+        ],
+        "upper_torque_Nm": 0.12079429050020848
+      },
+      {
+        "d": [
+          9.554043651689307,
+          9.554046416932978
+        ],
+        "gd": [
+          -9.554104352749501,
+          -9.554105863160778
+        ],
+        "t": [
+          -0.000060701060194290335,
+          -0.00005944622779985309
+        ],
+        "tip_reaction_N": [
+          9.554104352749501,
+          9.554105863160778
+        ],
+        "upper_torque_Nm": 0.12079429050020846
+      }
+    ],
+    "repeat_exact": true,
+    "delta_gd_and_t_N": [
+      3.552713678800501e-15,
+      0
+    ],
+    "delta_in_ulp": {
+      "gd": [
+        2,
+        0
+      ],
+      "t": [
+        524288,
+        0
+      ]
+    },
+    "original_gd_exact": false,
+    "original_t_exact": false,
+    "residual_and_gate": [
+      0.00006070106019784305,
+      0.000060701060194290335,
+      0.00002
+    ],
+    "stationarity_determined_by_this_test": false,
+    "d_mm_unchanged": true
+  },
+  "H060_direct_execution": {
+    "status": "Unbound upper layer for the original controlled-stream paired contributions; no job or new ordinal registered here. First new index cannot precede verified receipt from 633.",
+    "dependencies_and_templates": [
+      {
+        "file": [
+          "scripts/measure_registered_H060_F51_paired_tile_ranges_from_the_complete_saved_request_4f20805d.py",
+          5046,
+          "667032551010a10dc5cb69131047d6dc81248d084694c20bbde4c50bbe7ab37e"
+        ],
+        "git_blob": "e732af4ef6afcee6d4847d81b20204c30863d925",
+        "ref": "12ec9ece4c76d536912c6bf34eba4b819ece04b5"
+      },
+      {
+        "file": [
+          "scripts/read_registered_H060_F51_paired_tile_ranges_from_the_complete_saved_request_4f20805d.py",
+          2441,
+          "eb02402409d4d57a9db4eaa9f9c89a9e507023d38f274e40f021a0912c6dbc41"
+        ],
+        "git_blob": "19e1349e768b61663eb7bd4153d89023de247e8f",
+        "ref": "3a620c8de3398efb41c68860e0f2a7d7ae67968c"
+      },
+      {
+        "file": [
+          "scripts/measure_H060_F51_paired_ranges_in_the_original_stream_at_the_two_signed_points_4f20805d.py",
+          13354,
+          "ea60f4a743e90b30f16673f08ffc8139f5c6328949411966060b7f812f173318"
+        ],
+        "git_blob": "b20561fd3b5dfc76a5e7f0a3ff3bd1a361f08eca",
+        "ref": "bdeb36bc76efdeef5404fd60d7319a72dd69801e"
+      },
+      {
+        "file": [
+          "scripts/read_H060_F51_material_ranges_at_the_two_original_physical_points_4f20805d.py",
+          4839,
+          "d22cf9671493738cc426efdc5bdb232acf6b920022b3ae4505444ce3f3a1281c"
+        ],
+        "git_blob": "861404ba2741f67f4f4178d6bdc652c3e92b3e16",
+        "ref": "bdeb36bc76efdeef5404fd60d7319a72dd69801e"
+      },
+      {
+        "file": [
+          "parameters/measure_H060_F51_original_stream_ranges_after_verified_full_frame_4f20805d_template.json",
+          693,
+          "30c85e3a1425936118bed23ac0e98bd77d0ed5cc08620879f2edcba8bdbd8937"
+        ],
+        "git_blob": "73698aa92aa96b0df09e09d31ff853bd3c8c1091",
+        "ref": "bdeb36bc76efdeef5404fd60d7319a72dd69801e"
+      },
+      {
+        "file": [
+          "parameters/read_H060_F51_original_stream_ranges_at_both_signed_points_4f20805d_template.json",
+          1044,
+          "b92720a10418ea638b2e32bdfffaa6754b9041a4c208eb761e2fabcaf8840f59"
+        ],
+        "git_blob": "4ca8741fcec6357ed0b334d25efcb49ce5e56823",
+        "ref": "bdeb36bc76efdeef5404fd60d7319a72dd69801e"
+      }
+    ]
+  },
+  "new_evaluations": 0,
+  "thresholds_changed": false
+}

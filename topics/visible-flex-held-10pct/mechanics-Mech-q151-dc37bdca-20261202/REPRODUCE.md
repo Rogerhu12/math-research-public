@@ -369,3 +369,7 @@ H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_
 ## Batch 633 — H060 八块原序合并及 265° 的同点差
 
 [原始数值和来源](notes/batch633_first_eight_H060_and_unqualified_265_replay_4f20805d.json)。分别运行本批两项只读请求，按 562ad49c… 复算 8 块有序和、按 a8945f8c… 保留 265° 两项 exact 失败记录。不得将重复调用一致或力差很小当作已通过。
+
+## Batch 634 — 五个软指场的开力、簧能和独立残差核对
+
+[原始数值和来源](notes/batch634_five_finger_balance_checks_and_paired_bounds_4f20805d.json)。工程目录运行 node scripts/H150_five_soft_finger_fields_force_and_energy_crosscheck_4f20805d.mjs；python scripts/audit_H080_free265_the_two_recorded_finger_pairs_at_step_0003_4f20805d.py 核626与629两组指力。逐点用原位移、反力、有效参考面积和四项能量；缺失留空。开力/面积只是参考面峰压下估。H6直读两真实试点的脚本和模板未绑定。

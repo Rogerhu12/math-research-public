@@ -1,0 +1,25 @@
+{
+  "schema": "q151-H060-independent-paired-tile-range-registration-v1",
+  "base": [
+    "parameters/measure_H060_F51_original_paired_material_tiles_151_through_158_4f20805d.json",
+    "8bc0028c5922187506d8e5af47fa56bac65b842ab414321423b833d66492ef43"
+  ],
+  "entry": [
+    "scripts/measure_H060_F51_paired_ranges_in_the_original_stream_at_the_two_signed_points_4f20805d.py",
+    "ea60f4a743e90b30f16673f08ffc8139f5c6328949411966060b7f812f173318"
+  ],
+  "range": [
+    null,
+    null
+  ],
+  "soft_minutes": 60,
+  "effective_numerical_request": {
+    "bytes": null,
+    "sha256": null,
+    "git_blob": null
+  },
+  "original_stream_reference": {
+    "readback": null,
+    "manifest": null
+  }
+}
