@@ -19,16 +19,24 @@ class Seed:
     def __call__(self,p,K,target):
         row=json.loads((p/MEMO).read_text());data=np.load(p/CONTROL)
         binding=json.loads((p/'bound_complete_physical_parent.json').read_text())
+        first=np.load(p/'new_late_compact_raw_affine_world_on_the_actual_fourth_prefix.npz')
+        old=json.loads((p/'directed_marked_period_and_registered_full_tensor_of_the_late_physical_affine_change_on_prefix_four.json').read_text())
+        if (old['chosen']!=0 or old['trials'][0]['gain']!=1 or old['frozen_target']!=target or str(first['target'])!=target
+                or str(first['parent'])!=digest(K)):
+            raise ArithmeticError(('the separate late predecessor is missing',digest(K),str(first['parent'])))
+        late=K.copy();late[first['knots']]=first['selected_controls']
+        if digest(late)!=str(first['world']) or not np.array_equal(late[[0,-1]],K[[0,-1]]):
+            raise ArithmeticError('incorrect first compact late patch')
         if (binding['run']!=RUN or binding['sha256']!=ARCHIVE or not row['selected'] or row['parent_run']!=48507681644
-                or row['frozen_target']!=target or str(data['target'])!=target or row['parent']!=digest(K)
+                or row['frozen_target']!=target or str(data['target'])!=target or row['parent']!=digest(late)
                 or str(data['parent'])!=row['parent'] or min(row['knot_levels'][j] for j in (140,328))<=0):
-            raise ArithmeticError('different selected two-window physical state')
-        j=data['knots'];self.world=K.copy();self.world[j]=data['selected_controls']
+            raise ArithmeticError(('different selected two-window physical state',digest(late),row['parent'],str(data['parent'])))
+        j=data['knots'];self.world=late.copy();self.world[j]=data['selected_controls']
         if (digest(self.world)!=row['world'] or str(data['world'])!=row['world']
                 or not np.array_equal(K[[0,-1]],self.world[[0,-1]])):
             raise ArithmeticError('changed raw torus identity or endpoint')
         self.row=row
-        return self.world,dict(source=binding,raw_world=row['world'],previous_world=row['parent'],
+        return self.world,dict(source=binding,raw_world=row['world'],previous_world=row['parent'],fourth_prefix=digest(K),
               old_upper=row['unmodified_slab_metric_bound'],directed_periods=row['directed_new'])
 
 
