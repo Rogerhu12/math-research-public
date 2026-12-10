@@ -182,22 +182,74 @@ class Bank:
         bounds=[(-.009,.009)]*nx+[(-.010,.010)]*nc+[(-.045,.045)]*nc+[(-.055,.055)]*(3*self.nh)+[(0,None)]
         ans=linprog(np.r_[np.zeros(nvar),1.],A_ub=np.vstack(rows),b_ub=np.concatenate(rhs),bounds=bounds,method="highs")
         return (ans.x[:-1],ans.x[-1]) if ans.success else (None,ans.message)
+
+class IntegralClock(RayClock):
+    """Positive latitude speed integrates the inlet jets and the prescribed pole latitude."""
+    def __init__(self,S,cfg):
+        super().__init__(S,cfg)
+        A,B=self.arc.c.T;bc=self.beta.c;ap=self.az.derivative().c
+        if A.min()<=0:raise ValueError("nonpositive incident speed control")
+        lb=min(1.,1.+self.lift.derivative().c.min())
+        if lb<=0:raise ValueError("nonpositive rim azimuth control")
+        self.a1=min(.19,.12*lb/max(1.,abs(ap[:,0]).max()))
+        self.a2=min(.12,np.sqrt(.12*lb/max(1.,abs(ap[:,1]).max())))
+        self.d=cfg["velocity_width"]*min(.12,.19*A.min()/max(1.,abs(B).max()))
+        self.v0=(PI/2-(bc.min()+bc.max())/2)/self.L
+        self.aend=.92*self.L;self.az_lower=.80*lb
+        h=self.d
+        mc=PI/2-bc-self.v0*self.L-(A-self.v0)*h*(2/7)-B*h*h*(3/56)
+        self.lat_lower=min(min(self.v0,A.min())-h*abs(B).max(),
+            self.v0+min(0.,mc.min())*1.875/(self.aend-h))
+        if self.lat_lower<=0:raise ValueError("nonpositive integrated latitude-speed control")
+    def latitude(self,s,a):
+        h=self.d;t=np.clip(s/h,0,1);B=self.beta(a);Ba=self.beta(a,1)
+        A,C=self.arc(a).T;Aa,Ca=self.arc(a,1).T
+        ch=(1+5*t)*(1-t)**5
+        I=h*t*(1+t*t*(-5+t*(10+t*(-9+t*(4-5*t/7)))))
+        J=h*h*t*t*(.5+t*t*(-15/4+t*(8+t*(-7.5+t*(24/7-5*t/8)))))
+        v=self.v0;D=PI/2-B-v*self.L-(A-v)*h*2/7-C*h*h*3/56
+        Da=-Ba-Aa*h*2/7-Ca*h*h*3/56
+        T,T1,_=window(s-h,self.aend-h)
+        return (B+v*s+(A-v)*I+C*J+D*T,
+                v+(A-v+C*s)*ch+D*T1,Ba+Aa*I+Ca*J+Da*T)
+
+def combine(a,b):
+    from copy import copy
+    out=copy(a)
+    for key in ("s","u","omega","E","z","J","B","clock"):
+        setattr(out,key,np.concatenate((getattr(a,key),getattr(b,key))))
+    return out
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());p=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     f=[next(p.rglob(n)) for n in ("actual-chiral-parabolic-port-for-the-positive-disk.npz","actual-complete-spherical-support-cap-and-parabolic-boundary.npz")]
     pa,old=map(np.load,f);S=ContactSupport(pa,old,cfg);C=RayClock(S,cfg)
-    train=Bank(S,C,cfg,cfg["training"]);test=Bank(S,C,cfg,cfg["guard"]);x=np.zeros(train.nx+2*train.nc+3*train.nh)
+    if "continue_from" in cfg:
+        parent=next(p.rglob("attained-physical-reciprocal-radius-material-clock-and-comparison-spd.npz"))
+        x=np.load(parent)["coefficients"].copy()
+        clocks=[]
+        for width in cfg["velocity_widths"]:
+            c2=IntegralClock(S,{**cfg,"velocity_width":width})
+            if any(abs(c2.d-l[2].d)<1.e-12 for l in clocks):continue
+            one=Bank(S,c2,cfg,cfg["training"]);scan=one.evaluate(x)
+            print(json.dumps(dict(velocity_width=width,effective=c2.d,angular_lower=c2.az_lower,
+                latitude_speed_lower=c2.lat_lower,whole_material_price=scan)),flush=True)
+            if scan is not None:clocks.append((scan["log"],one,c2))
+        _,train,C=min(clocks,key=lambda q:q[0])
+        test=Bank(S,C,cfg,cfg["guard"]);direction_bank=combine(train,test)
+    else:
+        train=Bank(S,C,cfg,cfg["training"]);test=Bank(S,C,cfg,cfg["guard"])
+        x=np.zeros(train.nx+2*train.nc+3*train.nh);direction_bank=train
     history=[];a=train.evaluate(x);b=test.evaluate(x);print(json.dumps(dict(initial=[a,b],dimensions=[train.nx,train.nc,3*train.nh])),flush=True)
     def checkpoint():
         np.savez_compressed(out/"attained-physical-reciprocal-radius-material-clock-and-comparison-spd.npz",coefficients=x,center=C.O,
-            initial_sha=hashlib.sha256(f[0].read_bytes()).hexdigest(),config=json.dumps(cfg))
+            effective_width=getattr(C,"d",0.),initial_sha=hashlib.sha256(f[0].read_bytes()).hexdigest(),config=json.dumps(cfg))
         (out/"complete-physical-polar-support-corrections.json").write_text(json.dumps(dict(final=[a,b],history=history),indent=2))
     checkpoint()
     for it in range(cfg["steps"]):
-        d,pred=train.direction(x,cfg)
+        d,pred=direction_bank.direction(x,cfg)
         if d is None:print(str(pred),flush=True);break
         trials=[];accepted=False
-        for alpha in [1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625]:
+        for alpha in [1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125,.0009765625,.00048828125]:
             yr=train.evaluate(x+alpha*d);gr=test.evaluate(x+alpha*d)
             trials.append([alpha,yr,gr])
             if yr is None or gr is None:continue
@@ -208,4 +260,11 @@ def main():
         history.append(dict(step=it+1,prediction=pred,accepted=accepted,trials=trials))
         checkpoint();print(json.dumps(dict(step=it+1,alpha=alpha,accepted=accepted,prices=[a,b],first_trial=trials[0])),flush=True)
         if not accepted:break
+    if "independent_grid" in cfg:
+        ind=Bank(S,C,cfg,cfg["independent_grid"]);stats=ind.evaluate(x)
+        name="attained-physical-reciprocal-radius-material-clock-and-comparison-spd.npz"
+        print(json.dumps(dict(independent=stats,effective_velocity_width=C.d,
+            global_latitude_speed_lower=C.lat_lower,global_azimuth_lower=C.az_lower,
+            parent_member_sha=hashlib.sha256(parent.read_bytes()).hexdigest(),
+            attained_member_sha=hashlib.sha256((out/name).read_bytes()).hexdigest())),flush=True)
 if __name__=="__main__":main()

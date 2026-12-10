@@ -44,6 +44,12 @@ jobs:
           run-id: 48443507752
           name: actual-whole-spherical-support-cap-and-parabolic-layer
           path: input/completed
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48452846940
+          name: actual-changing-spatial-polar-world-and-clock-on-the-positive-cap
+          path: input/attained
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
