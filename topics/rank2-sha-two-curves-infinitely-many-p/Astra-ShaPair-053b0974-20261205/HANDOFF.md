@@ -54,6 +54,10 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 [全证](results/R57-456.md)。阶中的每个充分大素因子都给通常主部有限，含满幂时给原主部为零。若 G1 失败，两乘积在一整个固定等差数列上恒为 1。
 
+## R457 — 所有无平方因子辅助导子的同步增广界
+
+[全证](results/R57-457.md)。允许辅助素数分裂、存在局部不变量或不参与指定特征，仍在完整射线群环上控制全部增广方向。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -62,6 +66,6 @@ R437–440：四行列式有真非零尾段及同步高阶整除。R441–445：
 
 终端间歇中断，改用可用接口同步小文本。
 
-下一步：把素导子扩至任意无平方因子导子，同时保留各增广方向。
+下一步：计算非本原特征的准确导子因子及转移。
 
-最近读点：300a40a160e1b95bb5a293c62e112a81cfc44904
+最近读点：6c50061818797bac54688164ccb53aad6750075a
