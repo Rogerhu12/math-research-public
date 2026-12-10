@@ -1,19 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 729,
+  "batch": 730,
   "jobs": [
     {
-      "name": "H080-sync657-rotate-18-with-exact-small-products-and-original-step-check",
-      "script": "H080_sync657_test_rotated_18_on_stored_directions_4f20805d.py",
+      "name": "match-complete-same-name-outputs-of-prior-shell-steps",
+      "script": "compare_historical_numerical_JSON_outputs_with_identical_final_names_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/H080_sync657_test_rotated_18_on_stored_directions_4f20805d.json",
+        "{task}/parameters/compare_historical_numerical_JSON_outputs_with_identical_final_names_4f20805d.json",
         "--plan-sha256",
-        "1eaeffc82a3df504a246d5c964110546c7d511e5eed7858b28920db7d7b6b56a",
-        "--grid-dir",
-        "{grid}",
+        "07f1ac146806606cf21ee15625d81870503b2e7e03c3c9a0d4cb27f04899c978",
         "--out",
-        "{out}"
+        "{out}/same_name_distinct_shell_runs_exact_outputs.json"
       ]
     }
   ]

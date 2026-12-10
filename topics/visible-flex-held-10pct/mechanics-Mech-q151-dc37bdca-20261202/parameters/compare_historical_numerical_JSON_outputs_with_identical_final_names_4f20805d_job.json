@@ -1,0 +1,12 @@
+{
+  "name": "match-complete-same-name-outputs-of-prior-shell-steps",
+  "script": "compare_historical_numerical_JSON_outputs_with_identical_final_names_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/compare_historical_numerical_JSON_outputs_with_identical_final_names_4f20805d.json",
+    "--plan-sha256",
+    "07f1ac146806606cf21ee15625d81870503b2e7e03c3c9a0d4cb27f04899c978",
+    "--out",
+    "{out}/same_name_distinct_shell_runs_exact_outputs.json"
+  ]
+}
