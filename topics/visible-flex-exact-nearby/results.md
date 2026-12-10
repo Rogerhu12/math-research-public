@@ -273,3 +273,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两整盘规定真实法向区域的延拓](results/R634-continuation-of-the-prescribed-normal-regions-of-both-physical-disks.md)，从旋转盘出发局部可逆，全程斜角<1.24，若未达实际目标则最大主曲率必逃离所有有限界。
 
 - **已证明** [R634 真实法向域分支在第二基本形式坐标的光滑紧性](results/R634-what-can-degenerate-on-the-actual-normal-domain-branches.md)，无须主曲率先验界，双投影联合极限无分支；物质失速必在目标负曲率处，法向失速必在物质负曲率处。
+
+- **已证明** [R634 投影失速处继续解两张联合盘](results/R634-continuation-of-the-joint-disks-through-projection-loss.md)，固定乘积边界的奇 Dirichlet 线性化在失速处仍一致椭圆可逆，允许小幅等面积目标变化。
