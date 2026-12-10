@@ -52,8 +52,8 @@ Source87完整审计main5a708aa5d877554b91d9527d797776fc752eb9cb/#85-7573114271�
 - public Actions actual read: ba1646f9aaa2dc3919bf3dd8f518fa721056a03c，2026-12-10 02:15:44 UTC
 - private_read_commit: 97d3a23c5f0f91bb8b75b01f93020068822fc98f
 - private_pull_observed_utc: 2026-12-10 02:18:46 UTC
-- native_public_read_commit: 319b74a25f09c662c9ee46eca5773a00dd419a86
-- native_public_pull_observed_utc: 2026-12-10 02:42:36 UTC
+- native_public_read_commit: f84228a880fbde7edf898d49e822d2a2f76530b7
+- native_public_pull_observed_utc: 2026-12-10 02:58:49 UTC
 
 Source87 run48454852202/job148840113443双actual，root全7377字符/7379B日志读，三规则同/clean；private下一hour03:18:46。公topic113→113仅本会变，九prefix issues无新条目，84/85最新均本会已读评论；母题exact增量20路径，89commit compare有300cap，global七数学notes及正式增量/列明H/log/档案作scope审查，root完整6519B审计已读；未冒逐行重证或重跑script，详notes/source87-public-mother-and-literature-increment.md。private22→22两会变，root两新H全文4953/5874字符及全部log additions1669/7409字符读，新数学全稿/新H archives未全审；QUEUE13ebb9cc、Route57da5ce4同。公开仅记私有read metadata。见notes/source87-actual-sync-and-read-scopes.md；Source86完整旧范围保source86两note。
 Source88于02:54提前请求双库actual同步；待完整job日志才记成功，不把请求或API读冒pull。上一private02:18:46，下一hour03:18:46，来源增量随后按实际head审查。
