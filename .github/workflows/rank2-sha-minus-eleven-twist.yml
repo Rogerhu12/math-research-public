@@ -1,0 +1,23 @@
+name: Certify the minus-eleven twist of the coefficient-225 curve
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-sha-minus-eleven-twist.yml
+      - topics/rank2-sha-infinitely-many-p/scripts/certify_original_225_minus_eleven_derivative.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  derivative:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          sparse-checkout: topics/rank2-sha-infinitely-many-p/scripts
+      - name: Enclose the central derivative by integer interval arithmetic
+        run: python3 topics/rank2-sha-infinitely-many-p/scripts/certify_original_225_minus_eleven_derivative.py
