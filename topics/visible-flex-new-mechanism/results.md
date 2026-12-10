@@ -164,3 +164,5 @@
 - [给定物理投影方向时的尖逐点谱余量](results/R940-a-mark-clear-projected-world-shear-moves-a-torus-parabolic-curve-by-an-exact-affine-curvature-numerator.md)。消去两横向剪切列，给出整物共同轴的三组二次必要式，并保同投影高度共享同一导数。
 
 - [第五球整宏腰的真实位置路径、共同度量必要内距和有向复核](results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。
+
+- [整盘七分量同一边权](results/R940-a-single-boundary-mixture-must-reproduce-all-seven-infinitesimal-motions-of-every-interior-cap-point.md)：正帽内任一点的瞬时转向量Y、平移C与Y·C须由同一组全支撑边界权重平均，极点为(N,−N×X,0)。

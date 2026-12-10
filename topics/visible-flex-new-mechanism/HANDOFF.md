@@ -23,6 +23,8 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 紧凑q=.076单静帽 c515277c+41fc2771/art16392147265→独格.035568ppm，弦.0404；0a35e86e源deb0253f续512/1024两级与Beta/462789ad两种物理端圈移差在refine-41fc2771串行。手性f349初g与真管，51d4a966/48504706316及b6f3da0f/48509021156为两独立联合线，[后者五步](notes/2026-12-10-the-independent-focal-test-rejects-the-five-step-full-g0-joint-return.md)art16399391440返6ffcc094，独焦1.00727943失于y=√.5，独谱.372021，仅21760足修复。
 
+[整盘七分量同一边权](results/R940-a-single-boundary-mixture-must-reproduce-all-seven-infinitesimal-motions-of-every-interior-cap-point.md)；48533193271/J149105634747已存端圈指标art16399617322，另续实际位置加层。
+
 ## B global：真负肩、圆座耗尽与剩余整帽
 
 [整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)：新真实Beta带到横截抛物口，全部滚心曝光0余；对称C²正帽及真活动凹片给整闭D₀<2.92、全时reach≥.294、同一quarter两号标距≥.8845且极惯量严格不同。负带连凹片全时同g。剩双正盘的完整统一固定g/1ppm与冻结精化。
