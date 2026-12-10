@@ -1,23 +1,40 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "reviewed_commit": "f6745e490f6dd2113a5d51adfd8d43024471eefe",
+  "reviewed_commit": "f63ef5c7a6eb01d4d72290d7edc69ec7fd092f6b",
   "supplements": [
     {
-      "number": 1579,
-      "source": "notes/2026-12-10-both-global-extension-directions-of-the-matched-eisenstein-system-and-its-original-elliptic-unit-generator.md",
-      "source_blob": "3d3fd3e3f20d2acf52d831f6dad3c12341f86baf",
-      "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
-      "title": "Both global extension directions and the marked generator of the matched Eisenstein line",
-      "summary": "正确Eisenstein比值的两向全局复形由固定K₅、K₃及对偶控制。原648点的Robert单位范数与固定cyclotomic K₃调节子均生成匹配的一向Λ直线。真正严格X扣除一维MW后才是V_p Sha；原cup须生成整个X对偶，单行本原性不够。"
-    },
-    {
-      "number": 1579,
-      "source": "notes/2026-12-10-the-stickelberger-multiplier-of-the-marked-elliptic-units-and-its-fixed-cyclotomic-regulator.md",
-      "source_blob": "0612ec9599d0d7b6880fe1d40a5d41ef165ef875",
-      "result": "results/R1579-the-two-ordinary-localizations-of-the-fixed-elliptic-k2-class-and-the-original-elliptic-obstruction.md",
-      "title": "The exact Stickelberger multiplier and fixed motivic specialization of the 648 point norm",
-      "summary": "原椭圆单位的cyclotomic范数在ω⁻¹分量对圆单位的真倍率为带标记及旧Euler修正的Stickelberger元；特殊化为(s²−s⁻²)(1−p)²/450倍固定K₃调节子。原逆椭圆系数在范数核上非平凡，不能据此推出原cup秩界。"
+      "number": 1581,
+      "source": "notes/2026-12-10-the-synchronized-divided-power-blocks-of-the-original-hankel-numerator-ideals.md",
+      "source_blob": "54fa72029ffd1ec2adfc70faef9f418c5501342c",
+      "result": "results/R1581-the-first-wild-layer-at-prescribed-inert-angles-and-the-original-hankel-ideals.md",
+      "title": "Synchronized divided power blocks and a polynomial bound for the actual lower capacity",
+      "summary": "把最近极圈约化成真分式，q幂截断的除幂代数乘法秩至少0.49M。对固定L全部支撑素数用同一列m，故在小公因子的大惯性q处成本≤4(τ+1/(q−1))，原下容量至多为L的固定幂。尚高于所需阈值。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1582,
+      "source": "notes/2026-12-10-the-second-wild-layer-by-sieving-pairs-on-the-critical-projective-lattices.md",
+      "source_blob": "c58cc5ac9173da33b2116f839a11c1b42fe5d1e6",
+      "result": "results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md",
+      "title": "The second wild layer of the fixed curves by a paired projective lattice sieve",
+      "summary": "充分大p、任意环类tame、全部order p²野角色，正号即原225和5625各自中心非零。临界范数p²将两个粗糙理想相乘，逐模方向在长格行筛，另付有序分解、平滑例外和双截断。故原split首活动h≤2；惯性平tame第二层负号，仍为h≤3。"
+    },
+    {
+      "number": 1583,
+      "source": "notes/2026-12-10-a-norm-compatible-anticyclotomic-lift-of-the-original-prime-unit-and-its-exact-cyclotomic-bockstein.md",
+      "source_blob": "35358a944557393298ec1616baa368143c657888",
+      "result": "results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md",
+      "title": "The anticyclotomic lift and exact cyclotomic Bockstein of the original prime unit",
+      "summary": "对split p>7，d=v_p(π̄^{p−1}−1)−1，原v₀的p^d倍有实际反圆周全塔范数提升，cup回原barT；圆分无非零倍提升。n>d时j=1+(p−1)p^{n−1}的负H²为阶p^{n+d}循环群，原Bockstein生成pⁿ挠。未由单杯积推出整个严格群维数。"
+    },
+    {
+      "number": 1584,
+      "source": "notes/2026-12-10-the-cyclotomic-power-basis-of-the-physical-child-masses-and-their-auxiliary-poles.md",
+      "source_blob": "783a52509fc8cd73f54fb5b8df63eddd6d4e3a94",
+      "result": "results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md",
+      "title": "The actual child masses and the auxiliary poles of the inert angular ratio",
+      "summary": "原奇层每个父盘的子质量差属于固定旧域，全数组的精确共同分母是原商分母的收缩。相对分母范数任一正外素指数e给s≥ceil(p^{n−1}/e)，单一一次极即全父活跃。尚不知有界指数是否出现。"
+    }
+  ]
 }
