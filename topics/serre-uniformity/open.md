@@ -8,6 +8,10 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-effective_original_heights_and_single_large_primes_in_marked_contacts-f29ea1a1bd0f.md](notes/2026-12-08-open-before-effective_original_heights_and_single_large_primes_in_marked_contacts-f29ea1a1bd0f.md)；未付量词均保留。
+
+**R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support**（已证明）：[完整证明](results/R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support.md)。五个原CM比较d=11,19,43,67,163中，任一个固定有理方向或六个实际标记接触方向，只要其允许素数支撑固定，即给原(X:Z)与j的有效高度界、可枚举有限候选表及全部原极点/极阶界；支撑内赋值、其余接触、分母根平方类及Y任意。以原F(X,Z)=WY^(N/2)作坐标变换，b=W/L³为S单位，BBGMOS范数型定理消去其无界高；Y为单位时改用m=3。各新增接触素在自身系数字段只有一个度一位，故若支撑数ω=o(logN/loglogN)，每组件最大单素q≥N^(1/9−o(1))；三不交轨道支撑同时稀疏给三个不同此量级原素。旧固定支撑N界与rad乘积界不重计；无支撑稀疏假设的全部原量词仍未排除。
+
 **R2119-subpolynomial-counts-at-a-fixed-two-division-sign-or-rotation-field**（已证明）：[完整证明](results/R2119-subpolynomial-counts-at-a-fixed-two-division-sign-or-rotation-field.md)。固定任意有符号平方自由d，对全部H(t)≤X的原非CM J=1728+dt²，存在任意p>37异常的参数总数≪d,ε X^ε；亦对任意固定有限旋转域名单内全部H(J)≤X的原j成立，含九个类数一域、任意分母。整数参数/整数j得到exp(C logX log₃X/log₂X)显式增长率。实际两分判别式只允许有限K；原全层有限域扭曲给trace零残类≪q/p，射影行列式筛同时处理分子分母，MW只付log高；有限小p窗口用Faltings。计数常数含非有效有限窗口，不给逐点素界，稀疏无限异常序列及全部移动K仍未排除。
 
 **R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class**（已证明）：[完整证明](results/R2119-exact-moving-shifted-supports-with-a-prescribed-ordinary-trace-in-every-rational-cubic-class.md)。任意非立方类A、任正整数n（奇偶均可）、任大下界，构造同一精确活动V的两对偶立方类真实圆锥，在任意r≡23 mod24且r∤A的迹3余盘内每个原非CM点全p>37满像。全部新q≡1 modr使真实block局部为平方，配合三次resolvent与Hasse互反实现原点及固定真S4域；几何参数覆盖A4与2/各ℓ≥5全层无共同商，HIT带弱逼近在同圆锥给无穷元每个素ℓ均满。固定V仍有无界分母/移位平方类，但该末段的浅极不冒充全深极。cube和n=0仅记录Lemos旧覆盖；未排任意原J。
@@ -21,28 +25,6 @@
 **R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three**（已证明）：[完整证明](results/R2119-one-four-cycle-test-for-each-nontrivial-rational-cubic-class-supported-on-two-and-three.md)。把移动正奇 v_q(j−1728) 的两探针输入推广到〈2,3〉内全部8个非立方类：2/4 用71、3/9 用239、6/36与12/18 用47。逐域证明 h_F=1、正单位及3域的2处额外类在指定探针均为平方；真实标记 π_q 的乘积符号为负且所有 q 为探针平方即使真实 E[3] Frobenius 为四圈，排除该原曲线每个 p>37，任 K、任分母。窄射线+逐新素Hilbert互反给任意奇数个任大活动素，并同时实现每行两立方类的精确 V；原分母和移位平方类无界。存在性末段的浅极样本不声称满足指定 p 的全部深极条件，表外类及不满足符号判据的原点仍未付。
 
 **R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field**（已证明）：[完整证明](results/R2119-one-prime-for-every-exceptional-level-on-a-fixed-projective-torsion-field.md)。固定任一满项目3/4/5除法裸域T，可在指定原E、标记、分母、全部异常p和各K之前选同一个r=r(T)，r≡−1 mod(120∏_{q|discT,q≥7}q)、r≪rad(30discT)^C。抽象项目群中选择与复共轭同阿贝尔像且阶>2的γ，含模4两种实际复共轭；任何实现T的原E在r都可真二扭为好且trace非零，所有实际达到层的∏p^{h_p}整除同一个a_r*。精确识别项目分歧的原正非三倍0接触、正奇1728接触及非m倍真极；全部不可见深极和坏扭素退出参数。非cube J用真S4模3域，允许全部K（含Eisenstein）同时变化，常数独立原分母；T/活动接触支集仍变，此为严格更小输入依赖界，非绝对完成。
-
-**R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728**（已证明）：[完整证明](results/R2119-two-four-cycle-tests-for-moving-odd-valuations-of-the-original-j-minus-1728.md)。对原J=2t³或4t³，V={q≥5:正奇v_q(J−1728)}任意移动；若V每q在23/47均平方且实际一次标记素π_q的两个Legendre积之总积为−，则全部原p>37满射，任K及原分母。F=Q(∛2)中真3-division block类w=d(s−12)的奇价恰在q除标记一次因子外部分，ClF=1及正单位平方商将其精确还原为ε^i∏q/π_q；两探针消单位歧义并强制一处真实四循环、所有可能K同惰、0<|a_r|<37。完整非空：任正奇n、任B可用窄ray素和逐次Hilbert互反构造n个>B活动q，两种J类各无穷非CM曲线且真V恰等指定集；每固定V内原分母和J−1728平方类仍无界。本结论新增实际原曲线分支，互补符号/一般三次类未排。
-
-**R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist**（已证明）：[完整证明](results/R2119-a-cuspidal-tate-pairing-and-mordell-weil-ranks-on-the-actual-full-level-twist.md)。在原X_E(p)的真点P上，普适角cusp除子p整除及一次原单位非零残差给div(u)=pB、α=u(gP)/u(P)。Weil reciprocity和K的歧惯性证明Z=[gP]−[P]、其指定有理因子Z_m在加入标准Jac全部p挠点后仍非挠且模p本原；非标准角在原E全p塔与Q^(p)共同扩域中也保持。实际Q因子A_m和K二扭各rank≥φ(m)/2，原项目扭曲Jac rank≥(p−1)φ(m)。已完成131全纤维输出仅k=6650/20/800，故逐原曲线指定因子两侧Q秩各≥10、项目域秩≥2600，无需未知原E秩或类数前件。局部潜好比较为次数整除12的全分歧扩张，非误称必为二扭；这是几何必要条件，尚无相反秩上界。
-
-此前完整页面保存在[2026-12-08-open-before-inverse_cubic_good_contact_and_the_actual_division_points_ordinary_quotient-7555ae2998c0.md](notes/2026-12-08-open-before-inverse_cubic_good_contact_and_the_actual_division_points_ordinary_quotient-7555ae2998c0.md)；未付量词均保留。
-
-**R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient**（已证明）：[完整证明](results/R2119-good-cubic-contact-division-of-the-original-point-and-its-ordinary-class-quotient.md)。原任K/任sign、p≡2(mod3)、J=a²t³（a2/3）、s=v_p(t)>0、原正规化子已达h：同一c=ap的真实三个CM标记、3处相反取向和p处norm kernel迫s≥h+1。原不变量伴随B:y²=x³−1728Δ、R=(c4,c6)在p同构Y²=X³+a⁴，R−原3挠点的形式深度恰s，故真实p可除指数恰s−1。每l≤s−1普通类群（全部pD处分裂）满射B[p^{(l−b)+}]；真实除点R=p^rQ满足v_p(J_Q)=3(s−r)，把旧固定曲线height成本提高为(n²−C log(2n)^8)(min(3(s−r)logp,n)−C)−C。故足大p且log den J≤(3−ε)p²logp时全部l≤s−1（含h）不缺层。覆盖旧3∤v_pJ之外的逆立方零余类，未假设原E正秩/旋转K等于M；伴随普通商本身可在无异常像的原曲线上实现，不能当绝对矛盾。
-
-此前完整页面保存在[2026-12-08-open-before-all_upper_cubic_131_fibers_have_a_detected_ordinary_plane_at_787-1629da28be40.md](notes/2026-12-08-open-before-all_upper_cubic_131_fibers_have_a_detected_ordinary_plane_at_787-1629da28be40.md)；未付量词均保留。
-
-**R2119-an-ordinary-plane-detected-at-787-for-every-upper-cubic-131-fiber**（已证明）：[完整证明](results/R2119-an-ordinary-plane-detected-at-787-for-every-upper-cubic-131-fiber.md)。公开Actions48471510854逐一支付p131上三次原纤维安全角非零：787的726/726、523的715/715均有实际见证。故原满Nns、ν≥1、787惰于实际K时，任原分母均迫指定(g−1)[w]在普通131分裂二维商非零；523同理需原非极，两者允许辅助处非二次潜好。与整个原p∞扭点塔无交；非假设类群另有类再推出。实际命中k只6650/20/800，norm-one角色阶66/33。新面在C3/C5/C13三方向同时新，相应交错p类数长度≥2；与分圆irregular类独立，普通p分裂秩≥3。源码/完整stdout SHA及run/job正文保留，不提交可再生表。此为原131分支的确定消费者，全部原p绝对界仍未付；继续送入原扭曲Jacobian的指定Q点。
-
-此前完整页面保存在[2026-12-08-open-before-exact_digit_and_bernoulli_criterion_at_all_original_shallow_poles-2cf172c6e1c1.md](notes/2026-12-08-open-before-exact_digit_and_bernoulli_criterion_at_all_original_shallow_poles-2cf172c6e1c1.md)；未付量词均保留。
-
-此前完整页面保存在[2026-12-08-open-before-canonical_marked_cross_ratio_weights_equal_the_original_second_torsion_plane-8f73fc24f022.md](notes/2026-12-08-open-before-canonical_marked_cross_ratio_weights_equal_the_original_second_torsion_plane-8f73fc24f022.md)；未付量词均保留。
-
-**R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight**（已证明）：[完整证明](results/R2119-the-exact-low-order-jets-of-every-ordinary-marked-cross-ratio-weight.md)。对原满Nns、非二次own型任ν≥1及任真分母，以通用(g−1)交比模单位格的每个Cartan角秩≤1，给出精确普通p分裂输入核：ν1四次/上三次只读原CM中心一阶jet；下三次最多读两阶，实际理性unit u的全局部行恰ūa+ū²b，故每角通过全部、无或恰一个非零模p单位类；不把嵌入系数误作单位指数。原真极只需判断是否存在浅极，若存在则以primitive通用cusp Fourier坐标的p整性精确决定；全部深极自动。任何好纤维、任剩余度的非零安全角读数检测指定(g−1)[w]普通类，免旧有限域大小窗。p=617上三次固定k=62234以严格局部估值和617|num(B20)在ν1及任原极阶均存活，且超出旧低总次数消失区；只证通用角存在，不假定实际specialization非零。同步部署p131、ℓ523/787的逐纤维逐Cartan精确诊断及完整覆盖证明，结果待Actions实际运行。
-
-此前完整页面保存在[2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md](notes/2026-12-08-open-before-rotated_frobenius_lines_and_the_unique_off_cartan_plane_in_the_full_torsion_tower-9608b9769b85.md)；未付量词均保留。
-
-**R2119-rotated-frobenius-eigenlines-and-independent-ordinary-planes-outside-the-full-torsion-tower**（已证明）：[完整证明](results/R2119-rotated-frobenius-eigenlines-and-independent-ordinary-planes-outside-the-full-torsion-tower.md)。原ℓ惰于K、ℓ≡−1(mod p)、ℓ+1<p(p+1)/2时，把两Frobenius本征线精确旋到b^pY（b^(1−p)=g），同原交比全p次幂迫实际几何自同构α[p]=±g^−1；故四次型也迫jℓ=1728且ℓ≡−1(mod4)，三次型迫jℓ=0且ℓ≡−1(mod3)。自证整个原p∞扭点塔任初等p正规商仅为一份End(E[p])的子商，故非平凡norm-one部分只有唯一实际首退出Φ；非标准角与全塔无交。好惰ℓ的Φ(w)=0恰为p^{h+1}|aℓ；检测到的marked Frobenius在此前件下有与全塔无交的二维商。若ν>h且全部原极阶可被p^{h+1}整除，连同原Φ给两个独立普通p分裂面，dim Cl(O_L+[1/p])/p≥4及p⁴|h(L+),h(L)。原ν=1与任意极阶的ray结论保留；没有把条件类数下界计为绝对全覆盖。
 
 ## 已核对但不计新增覆盖的结构结果
 

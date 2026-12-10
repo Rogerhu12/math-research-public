@@ -17,3 +17,15 @@ root全文逐式复核；aux独立全审通过。直接读取Masser–Wüstholz�
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T06:00:07.063339+00:00 完成；已读 origin/main=56472d069de11ec7474fa9e32eea6694a829ac04，根与本课题 README blob 核对无变。
+
+## 本次完成：effective_original_heights_and_single_large_primes_in_marked_contacts
+
+**R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support**（已证明）：[完整证明](results/R2119-effective-original-heights-from-one-marked-contact-and-large-single-contact-primes-at-sparse-support.md)。五个原CM比较d=11,19,43,67,163中，任一个固定有理方向或六个实际标记接触方向，只要其允许素数支撑固定，即给原(X:Z)与j的有效高度界、可枚举有限候选表及全部原极点/极阶界；支撑内赋值、其余接触、分母根平方类及Y任意。以原F(X,Z)=WY^(N/2)作坐标变换，b=W/L³为S单位，BBGMOS范数型定理消去其无界高；Y为单位时改用m=3。各新增接触素在自身系数字段只有一个度一位，故若支撑数ω=o(logN/loglogN)，每组件最大单素q≥N^(1/9−o(1))；三不交轨道支撑同时稀疏给三个不同此量级原素。旧固定支撑N界与rad乘积界不重计；无支撑稀疏假设的全部原量词仍未排除。
+
+root全文复核原坐标、S单位两分支、实际度一素理想唯一性及height逆变换；height独立全文复核。原文2310.09704 Theorems2.1(ii)(2.9)、2.2逐项核对，n=N/2允许合数；与旧oriented-contact各方向rad界去重，新增仅有效原高/枚举与增长稀疏支撑单素幂界。纯纸笔推导，无数学运行。 发布恢复：06:03终端重连丢失tmp；API更新分支失败后已按要求执行run48414366706/job148939645038的公私actual pull --rebase，随后原生部分克隆及pull恢复，三README无变，私QUEUE已核。失败的edbe6fa提交未移到主分支，不计作已发布结论。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T06:06:01.081112+00:00已读a36f7c1ee5b40eb876b792faed55a4bef13ac72e；run48414366706/job148939645038私库actual git pull --rebase：2026-12-10T06:04:44Z已读af3f3e4b3a8d04ccc4c9d3ccdb86f253c87f52cb；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+原生实际 git pull --rebase 已于 2026-12-10T06:07:28.015339+00:00 完成；已读 origin/main=c0f50c9d24b7ce6895164ee20c8c9b8f3fe213da，根与本课题 README blob 核对无变。
