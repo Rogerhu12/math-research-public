@@ -27,3 +27,9 @@
 同一ψ225全旧标的首wild中心值是p阶正半定循环矩阵的非平谱；总质量须保原导子降低修正。首层全零准确等价H0=−B(A/p²)/p，真有理线有正极限，但尚未证明横向误差不达此等号。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
 
 实际同步：2026-12-10 01:44:40 UTC，Actions run 48450849395 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e1ca2f85fdc260ac5a353d6cb603a1c129ccbf2b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1566补证：Exact Cayley phases, the fixed old Heisenberg matrix, and a five-eighths height bound
+
+每个原norm轨的平方范数写成正对角与固定old H_k的全p²相位格和；每格内Cayley读数至多两项。两积短Teich斜率计数把首层共同projective高度系数从3/4降到5/8，仍须首层非零才能用于λ界。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+实际同步：2026-12-10 01:44:43 UTC，Actions run 48450849395 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **b765c7d4d554c690ee4c2e9587fb2d48462fec29**；相对前次已读提交，根 README 与本课题 README diff 均为空。
