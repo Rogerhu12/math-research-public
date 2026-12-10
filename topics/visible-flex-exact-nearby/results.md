@@ -32,3 +32,6 @@ Astra-exact-e68bc6c3-20261206；继续闭题。当前未解见[open](open.md)、
 - [两真实材料脚与共同Q密度](notes/2026-12-10-e68bc6c3-R634-two-material-ray-integrals.md)：双物理clock排除旧两端伪中央盒；整中央plane行/列<1004.289，同两脚unitary中点误<419.277。共同QdX中保真足与χ的最佳单臂误<65.732973。新连续R497标量比较保原径度量/全部纯third与外部单列，14原依赖已pin，完整18545行支持消费者待实际结果，未认余61386可逆。
 
 - [两极原cut单侧强jet及完整conormal](notes/2026-12-10-e68bc6c3-R633-one-sided-jets-at-both-physical-polar-interfaces.md)：annular八槽南<.000156238、北<.000509174；24有理门独核。原Pconormal严格零，全conormal仅<2.381e−13/1.396e−13，完整匹配未由此成立。新原2032元六真导矩消费者和正核连续恢复已启动待实际输出，原PDE未重算。
+
+- [两真极盘接缝的C²代表](notes/2026-12-10-e68bc6c3-R633-a-closed-representative-across-both-polar-interfaces.md)：显式内侧.001 Hermite令两个原cut完整二阶jet连续，整盘八槽南<.000213654/北<.000694849，新两体与旧Qconormal在全H¹′合并<3.654e−14。保持两gauge/phase/原参数，为新的approx；全raw零仍开放。
+- 原2032六真导矩及33正核CI48466065474已成，三Hess组合.001978963/.001028716/.001009420仍超.001、五余槽通过；完整两JSON与所有来源/校验入原source证。两signed真实方程的新完整native读口/WF已提交，保原两帽/mean/Z/参数与统一ξ条带，实际待回。
