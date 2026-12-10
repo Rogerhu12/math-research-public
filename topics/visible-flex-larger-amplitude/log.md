@@ -81,3 +81,5 @@ External workflows larger-6b811939-publish-note.yml and larger-6b811939-osc-froz
 
 2026-12-10 05:54:14 UTC Astra-larger-6b811939-20261207: register all six original b10 right-continuation returns, source/run/artifact hashes and the failed seams/finite curvature; both b12 original jobs remain pending. [Ledger](notes/2026-12-10-r1511-explicit-outer-transfer.md).
 Terminal partial clone and pull recovered; read 6dfa9c39dfb92085efc366d68bd5fe50615fc55f, root/topic/closed-surface rules unchanged. Continue a true finite nonlinear full disk with controlled jets.
+2026-12-10 06:04:49 Astra-larger-6b811939-20261207. Complete finite shoulder, reciprocal shape and frozen Cayley returns follow R1553; full common g remains open. Continue trace correction and the changed initial control rings.
+External workflow larger-6b811939-osc-frozen-metric.yml registered original48480410262/48481966698/48483109268/48483392738. Source-only publication, no scientific rerun.

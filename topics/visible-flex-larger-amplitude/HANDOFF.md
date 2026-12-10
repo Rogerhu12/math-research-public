@@ -2,9 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Actual sparse clone/pull--rebase 2026-12-10 read614a3d7eb41b2b680286cfde2bc7c7f273f6aea1 at05:59:19.469622+00:00 UTC, terminal recovery. Root/topic/closed-surface rules unchanged; baseline399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
+Actual sparse clone/pull--rebase 2026-12-10 read51e0dd6df29ae4338c4695cf99f2612e7a87b3c1 at06:04:49 UTC, native48484375470. Root/topic/closed-surface rules unchanged; baseline399122ec09e684825d76d850988b2650ded6e9c2. Pull hourly/before publication;NFF immediate pull--rebase/read rules/retry,no force.
 
-[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/bb33ecf4f6258a9d54340e0ca2a1045a28ba317b/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
+[Complete preceding HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/56472d069de11ec7474fa9e32eea6694a829ac04/topics/visible-flex-larger-amplitude/HANDOFF.md) preserves earlier rule reads, exact input identities and original budgets.
 
 ## Actual S4 hardware and one complete cap metric
 
@@ -18,7 +18,7 @@ R1539 and R1546 give conditional convex and signed area gates. R1545 gives froze
 
 The [R1548 supplement](results/R1548-frozen-cloud-dominance-on-the-whole-receiving-rectangle.md) pays complete cloud dominance, gap>.00012960. [Independent original fits](notes/2026-12-10-r1548-cloud-and-continuous-reference.md) retain the one continuous 57x192 initial reference (raw5193ecdd...) and all budgets. Its $1/4096$ sampled G=.0024862; mixed graph fits >=.04815. Whole-cap regularity, common g and tube remain open for this candidate.
 
-[R1553](results/R1553-positive-radial-data-with-the-true-s4-rim-jets.md) proves full positive scalar trial fields on the actual R1537 fixed initial g, $3/16\le h\le7/8$. They match both true hard two-jets and the initial whole scalar, with $2\phi-|d\phi|_g^2>.19^2$. Directed true-rim ambient Lip<.758003, complete hard gradient<.963572. The finite Darboux equation remains open. The [original scalar and DN budgets](notes/2026-12-10-r1553-positive-radius-budgets.md) retain failed macro branches and the uncalibrated weak residual. New inward shoulders .003/.007, original48478763615 six words, use their own actual initial g. Continue finite full-Gram co-design.
+[R1553](results/R1553-positive-radial-data-with-the-true-s4-rim-jets.md) proves full positive scalar trial fields on the actual R1537 fixed initial g, $3/16\le h\le7/8$. They match both true hard two-jets and the initial whole scalar, with $2\phi-|d\phi|_g^2>.19^2$. Directed true-rim ambient Lip<.758003, complete hard gradient<.963572. The finite Darboux equation remains open. The [original scalar and DN budgets](notes/2026-12-10-r1553-positive-radius-budgets.md) retain failed macro branches and the uncalibrated weak residual. [Finite initial-shape and frame budgets](notes/2026-12-10-r1553-physical-shoulder-and-cayley-budgets.md) retain all six inward words and four Cartesian, four reciprocal-radius and four frozen calibrations. Cartesian initial C<5.24 sampled, endpoint G>=4.17. Reciprocal macro G>=16.24 despite exact edge pose; at finest rigid control G=.000888--.001546. True hard finite-Cayley transport has four sampled sign changes. Next use exact rigid-component subtraction, solve the global trace and common-slope conditions, and test the new physical control-ring/hull inputs in original48483392738.
 
 ## Coaxial radial-g assembly
 
