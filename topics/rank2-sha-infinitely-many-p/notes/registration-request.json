@@ -2,19 +2,27 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1614,
-      "source": "notes/2026-12-10-a-single-signed-content-sequence-its-congruence-between-study-primes-and-the-support-of-the-taylor-quotient-minors.md",
-      "result": "results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md",
-      "title": "A signed content sequence and the support of Taylor quotient minors",
-      "summary": "同一个整数控制全部尺寸的分子理想支撑，增加q深度时其他因子有共同的带分裂符号同余。"
-    },
-    {
-      "number": 1615,
-      "source": "notes/2026-12-10-the-sharp-odd-shell-of-the-actual-inert-heegner-logarithm-and-the-extra-unweighted-digit.md",
-      "result": "results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md",
-      "title": "The sharp odd-shell coefficient of the original elliptic logarithm",
-      "summary": "任一偶数导子层的指定无角色和都精确读惯性原单位；固定逆参数权在更深奇数层额外提高一位精度。"
+      "number": 1617,
+      "source": "notes/2026-12-10-the-native-unit-in-every-ordinary-and-supersingular-tame-elliptic-projection-in-the-cm-tower.md",
+      "result": "results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md",
+      "title": "The critical elliptic projection at every CM depth",
+      "summary": "两型任意导子层整点及其对数同时有精确下界，逐层取等均等价于原首系数为单位，普通处排除临界挠点。"
     }
   ],
-  "entries": []
+  "entries": [
+    {
+      "number": 1618,
+      "source": "notes/2026-12-10-the-integral-orbit-series-and-the-inert-sign-of-the-original-theta-content.md",
+      "result": "results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md",
+      "title": "The integral orbit series of the original signed theta content",
+      "summary": "有号全局内容满足全部Dold同余；89的真实奇偶极限排除奇次幂及其所有固定步长的线性递推。"
+    },
+    {
+      "number": 1619,
+      "source": "notes/2026-12-10-one-genus-zero-hasse-polynomial-and-a-seven-variable-rational-primitive-for-both-horizontal-tests.md",
+      "result": "results/R1619-one-genus-zero-hasse-polynomial-for-both-marked-reductions.md",
+      "title": "One genus-zero Hasse polynomial for both marked reductions",
+      "summary": "两型的真实水平分母落到固定直线的同一Hasse多项式，七变量方程给所需有理原函数及线性对数高度界。"
+    }
+  ]
 }
