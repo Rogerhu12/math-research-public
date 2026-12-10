@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：76c4f5af87de80fb07c8449b75ce5fd5e96d1a39。
+最近读规：e1ba0b71814731f5aa9c35b6a5810ef3b33a72d8。
 
 同一连通闭M/固定g、C²连续精确C²嵌入族；握集H含真开片、逐点全时固定，diam F₀(H)≥.2D（两极片合计）；未配准整像Hausdorff≥.05D；模全Euclid含反射正分离；全时reach≥.03D。全部门必须同族。
 
@@ -62,3 +62,5 @@ R628全512+3607/33043叶八槽<.000999135335已成；R494 D<4.212、握集两片
 - **已证明** [R634 双真根Mellin原混合对角](notes/2026-12-10-e68bc6c3-R634-both-mixed-robin-root-means-on-the-retained-list.md)：原37380表上355起37025项>.588358492、全整数4096起>.58427，仅冻结参考。
 
 - **已证明** [R634 全频率比混合Mellin乘子](results/R634-the-complete-unequal-scale-mixed-Mellin-row.md)：两真实Robin线的LL、PL反射合项Schur乘子分别<.841和2.164，不取角导数。
+
+- **已证明** [R634 双真根全角混合参考逆](results/R634-the-two-root-all-angle-signed-reference-inverse.md)：任意355起掩码、异尺度和反射叠加原真同向，全反馈相对余>.241，原逆<7.103。尚须真时钟/余史/两帽及低控。

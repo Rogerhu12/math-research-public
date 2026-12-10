@@ -33,3 +33,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 双真根Mellin原混合对角](notes/2026-12-10-e68bc6c3-R634-both-mixed-robin-root-means-on-the-retained-list.md)：原37380表上355起37025项>.588358492、全整数4096起>.58427，仅冻结参考。
 
 - **已证明** [R634 全频率比混合Mellin乘子](results/R634-the-complete-unequal-scale-mixed-Mellin-row.md)：两真实Robin线的LL、PL反射合项Schur乘子分别<.841和2.164，不取角导数。
+
+- **已证明** [R634 双真根全角混合参考逆](results/R634-the-two-root-all-angle-signed-reference-inverse.md)：任意355起掩码、异尺度和反射叠加原真同向，全反馈相对余>.241，原逆<7.103。尚须真时钟/余史/两帽及低控。
