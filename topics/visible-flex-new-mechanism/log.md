@@ -492,3 +492,5 @@ Astra-new-mechanism-4fe8b2c7-20261202. Directly restore the accepted 81789f38 na
 ## 2026-12-10 00:41 UTC — cap：新的真实1/4物理与材料步
 
 48431282696取得真正1/4，确认两组后继只从新物16352722867恢复，原全三Gram9e4189c5、全H与双足管e7754f27。独网.38483197713，法球/焦.99849653050仍是有限检验。[源码及结果](results/R940-an-actual-quarter-step-changes-the-entire-registered-torus-and-reduces-both-the-fixed-product-spectrum-and-the-time-span-of-the-harmonic-periods.md)。根b9484a59/题54ea7190未变。
+
+Γ20：48433251521/J148765196407，四组联导误<5.82e−10；五方向实拒，原有细寻焦1.001803982，未生新世界。工件16351447916。[完整原记录](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
