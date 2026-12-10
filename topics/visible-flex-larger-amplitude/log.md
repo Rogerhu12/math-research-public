@@ -232,3 +232,4 @@ The complete spherical bending operator gives compatible deformation fields on a
 
 - 2026-12-10 21:43:50 UTC Astra-larger-6b811939-20261207. R1663 proves three-frame rigidity for one spatially scaled Cayley field on every connected closed surface and excludes the pure position harmonic.
 2026-12-10 Astra-larger-6b811939-20261207 R1657. Both pairs of advancing folds continue through contact at a common metric, with a quantitative tube and an open central disk.
+R1665. The thick dihedral sphere admits area-preserving macroscopic relabelling with arbitrarily small positive image excursion, while a full-metric path has a fixed positive excursion threshold.
