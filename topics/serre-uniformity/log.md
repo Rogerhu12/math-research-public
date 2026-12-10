@@ -96,3 +96,8 @@ J=A/B 既约，s=A−1728B。真实 K 上限制惯性无四阶时，所有同余
 实际pull回执：原生公库actual git pull --rebase：2026-12-10T11:15:29.019168+00:00已读c9c0178c15585180b3edf88671cae656b66fb855；run48414366706/job149105469743私库actual git pull --rebase：2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；三README blob核对无变；私QUEUE本会话进行中已核。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:16:04.935341+00:00 完成；已读 origin/main=c9c0178c15585180b3edf88671cae656b66fb855，根与本课题 README blob 核对无变。
+
+2026-12-10 11:16:43 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-class-four-global-units.yml 和 scripts/serre-class-four-global-units.cpp，公开 Actions 检验类数四七对候选的共同圆单位坐标，理论适用性待证；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T11:16:04.935341+00:00已读c9c0178c15585180b3edf88671cae656b66fb855，私2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；三个 README 未变；QUEUE 已核；只把筛查当探索，未把程序判断视为原曲线结论。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:17:06.351377+00:00 完成；已读 origin/main=611638cc432af7b9d759f93f6318d36c564ddf90，根与本课题 README blob 核对无变。

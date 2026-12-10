@@ -1,0 +1,40 @@
+name: Serre class four global units
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/serre-class-four-global-units.yml'
+      - 'topics/serre-uniformity/scripts/serre-class-four-global-units.cpp'
+permissions:
+  contents: read
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 220
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/serre-uniformity/scripts/serre-class-four-global-units.cpp
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Joint cyclotomic coordinates at inert probes
+        shell: bash
+        run: |
+          set -euo pipefail
+          src=topics/serre-uniformity/scripts/serre-class-four-global-units.cpp
+          sha256sum "$src"
+          g++ --version
+          g++ -std=c++17 -O3 "$src" -o "$RUNNER_TEMP/serre-check"
+          set +e
+          "$RUNNER_TEMP/serre-check" > "$RUNNER_TEMP/serre-output.txt"
+          status=$?
+          set -e
+          cat "$RUNNER_TEMP/serre-output.txt"
+          sha256sum "$RUNNER_TEMP/serre-output.txt"
+          grep '^TOTAL ' "$RUNNER_TEMP/serre-output.txt"
+          if [ "$status" != "0" ]; then exit "$status"; fi
+          "$RUNNER_TEMP/serre-check" 4 43 > "$RUNNER_TEMP/serre-control.txt"
+          cat "$RUNNER_TEMP/serre-control.txt"
+          sha256sum "$RUNNER_TEMP/serre-control.txt"
+          grep '^PAIR 4 43 UNRESOLVED' "$RUNNER_TEMP/serre-control.txt"

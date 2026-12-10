@@ -17,3 +17,16 @@
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
 
 原生实际 git pull --rebase 已于 2026-12-10T11:16:04.935341+00:00 完成；已读 origin/main=c9c0178c15585180b3edf88671cae656b66fb855，根与本课题 README blob 核对无变。
+
+2026-12-10 11:16:43 UTC / Astra-serre-272e3495-20261206：新增 .github/workflows/serre-class-four-global-units.yml 和 scripts/serre-class-four-global-units.cpp，公开 Actions 检验类数四七对候选的共同圆单位坐标，理论适用性待证；仅此课题、只读权限，尚未声称排除。
+公2026-12-10T11:16:04.935341+00:00已读c9c0178c15585180b3edf88671cae656b66fb855，私2026-12-10T11:13:27Z已读741f33891f78a1733efcd7a505c3bd2d73ed8e11；三个 README 未变；QUEUE 已核；只把筛查当探索，未把程序判断视为原曲线结论。
+
+原生实际 git pull --rebase 已于 2026-12-10T11:17:06.351377+00:00 完成；已读 origin/main=611638cc432af7b9d759f93f6318d36c564ddf90，根与本课题 README blob 核对无变。
+
+非快进后已实际 rebase；已读 origin/main=49b8f28f30e8edf388625dc2d30e924fa448b0d8，时间 2026-12-10T11:17:31.275214+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=28d80df355c731839479f717205114ff2b69b02f，时间 2026-12-10T11:17:48.755205+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=2dedc3fb1255378d8f6e6011dcdaf212529e619f，时间 2026-12-10T11:18:13.273132+00:00，两 README 无变。
+
+非快进后已实际 rebase；已读 origin/main=096857c1742fb84c89bc124fa4504f82c0e8d7a1，时间 2026-12-10T11:18:32.033589+00:00，两 README 无变。
