@@ -1,0 +1,194 @@
+name: Solve the complete radial Dirichlet cap across the true horizontal silhouette
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-full-radial-disk-at-the-positive-silhouette.yml]
+permissions:
+  contents: read
+jobs:
+  periodic:
+    name: Positive radial disk ${{ matrix.input }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["2","2.5","2.875"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: cd170d058c3308ba7080b00f868d518fe7110474
+      SCIENCE_INPUT: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=39acc8f3b0b0a88b7f3d2b7694426da3fa859c2e
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Continue the finite physical Dirichlet traces across the whole positive disk
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """Finite radial Dirichlet continuation on the entire positively curved R1600 cap, including its horizontal silhouette."""
+          import os, json
+          from pathlib import Path
+          import numpy as np
+          from numpy.polynomial import Polynomial, Chebyshev
+          from scipy.integrate import solve_ivp
+          from scipy.optimize import least_squares
+          from math import comb
+          
+          cut=float(os.environ['SCIENCE_INPUT'])
+          B=.5704
+          L=.2415
+          e=.332
+          params=(1.4375,.546,.502,.565,1.)
+          v=Polynomial([0.,1.]);T=Polynomial([1.,0.,-1.])
+          P=B*sum(c*comb(4,j)*v**(2*j+3)*(1-v*v)**(4-j) for j,c in enumerate(params))
+          Px=P.deriv()*T
+          Pxx=Px.deriv()*T
+          def model(x,y):
+              u,r,h,z=y;t=np.tanh(x);p=P(t);d=Px(t)
+              return [p*p-d/2-u*u,-u*r,-2*p*h,L*r*r]
+          iv=solve_ivp(model,(0.,65.),(0.,1.,1.,0.),rtol=2.3e-14,atol=4e-16,method='DOP853',dense_output=True)
+          assert iv.success
+          def profile(x):
+              u,r,h,z=iv.sol(x);t=np.tanh(x);p,dp,ddp=P(t),Px(t),Pxx(t)
+              du=p*p-dp/2-u*u;ddu=2*p*dp-ddp/2-2*u*du
+              a=r*h;ap=-a*(u+2*p);app=a*((u+2*p)**2-du-2*dp)
+              g=u+p/2;gp=du+dp/2;gpp=ddu+ddp/2
+              b=h*g/L;bp=h*(gp-2*p*g)/L;bpp=h*(gpp-4*p*gp+(4*p*p-2*dp)*g)/L
+              return [[r,-r*u,r*(u*u-du)],[a,ap,app],[b,bp,bpp],[z,L*r*r,-2*L*u*r*r]]
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def world(x,q,eps):
+              cr,sn=np.cos(2*q)[None,:],np.sin(2*q)[None,:]
+              (r,rp,rpp),(a,ap,app),(b,bp,bpp),(z,zp,zpp)=[[j[:,None] for j in k] for k in profile(x)]
+              a,ap,app,b,bp,bpp=[eps*j for j in [a,ap,app,b,bp,bpp]]
+              def vec(*t):return np.stack(np.broadcast_arrays(*t),axis=-1)
+              return [vec(r+a*cr,-a*sn/2,z+b*cr),vec(rp+ap*cr,-ap*sn/2,zp+bp*cr),
+                      vec(-1.5*a*sn,r+0*cr,-2*b*sn),vec(rpp+app*cr,-app*sn/2,zpp+bpp*cr),
+                      vec(-1.5*ap*sn,rp+0*cr,-2*bp*sn),vec(-r-3*a*cr,-1.5*a*sn,-4*b*cr)]
+          def geometry(x,q):
+              rows=[world(x,q,i) for i in (e,-e)];F,U,V,*S=rows[0]
+              E,A,G=dot(U,U),dot(U,V),dot(V,V)
+              delta=E*G-A*A
+              if (delta<=0).any():raise ValueError("rank")
+              U0=np.sqrt(G/delta);V0=-A*U0/G;V1=1/np.sqrt(G)
+              def orth1(x,y):return np.stack([U0*x+V0*y,V1*y])
+              def orth2(x,y,z):return np.stack([U0**2*x+2*U0*V0*y+V0**2*z, V1*(U0*y+V0*z), V1**2*z])
+              ch=np.array([[(G*dot(t,U)-A*dot(t,V))/delta,(E*dot(t,V)-A*dot(t,U))/delta] for t in S])
+              data=[]
+              for F,U,V,XX,XQ,QQ in rows:
+                  norm=np.cross(V,U)/np.linalg.norm(np.cross(V,U),axis=-1)[...,None]
+                  support=dot(F,norm)
+                  shape=orth2(-dot(XX,norm),-dot(XQ,norm),-dot(QQ,norm))
+                  data.append([dot(F,F)/2,orth1(dot(F,U),dot(F,V)),support,shape*support,shape])
+              K=data[0][4][0]*data[0][4][2]-data[0][4][1]**2
+              return K,ch,data,(U0,V0,V1)
+          def basis(y,ns,m):
+              # dx=-B*y*d/dy. Every mode regular at the pole and exactly zero at the rim.
+              # Evaluating Chebyshev functions before the monomial avoids polynomial cancellation.
+              t=y*y;u=2*t-1
+              rows=[]
+              for k in range(0,2*m+1,2):
+                  for i in range(ns):
+                      T=Chebyshev.basis(i);b=T(u);d=2*T.deriv(1)(u);dd=4*T.deriv(2)(u)
+                      f=(1-t)*b;ft=(1-t)*d-b;ftt=(1-t)*dd-2*d
+                      yk=y**k;h=yk*f;hx=-B*yk*(k*f+2*t*ft)
+                      hxx=B**2*yk*(k*k*f+(4*k+4)*t*ft+4*t*t*ftt)
+                      rows.append((k,h,hx,hxx))
+              return rows
+          
+          class Cap:
+              def __init__(self,ns,m,ny,nq,shift):
+                  grid=(np.arange(ny)+shift)/ny
+                  # Include the physical rim, avoid the coordinate singularity at the pole.
+                  y=np.r_[(1-np.cos(np.pi*grid))/2,1.]
+                  x=cut-np.log(y)/B;q=(np.arange(nq)+shift)*np.pi/(2*nq)
+                  self.x=x;self.q=q;K,ch,data,(u,v,w)=geometry(x,q)
+                  self.K=K.ravel();self.plus,self.minus=data
+                  s=ns*(m+1);n=len(y)*nq
+                  ops=np.empty((6,n,s))
+                  for c,(k,h,hx,hxx) in enumerate(basis(y,ns,m)):
+                      co=np.cos(k*q);cs=-k*np.sin(k*q);cc=-k*k*co
+                      h,dx,dq,xx,xq,qq=(j[:,None]*a for j,a in [(h,co),(hx,co),(h,cs),(hxx,co),(hx,cs),(h,cc)])
+                      a0,a1,a2=np.array([xx,xq,qq])-ch[:,0]*dx-ch[:,1]*dq
+                      ops[:,:,c]=np.array([h,u*dx+v*dq,w*dq,u*u*a0+2*u*v*a1+v*v*a2,w*(u*a1+v*a2),w*w*a2]).reshape(6,-1)
+                  self.op=ops
+              def evaluate(self,coeff,alpha,jac=False,report=False):
+                  l=(1-alpha/e)/2;j=1-l
+                  a,b=self.plus,self.minus
+                  grad=j*a[1]+l*b[1];p=j*a[2]**2+l*b[2]**2+j*l*np.sum((a[1]-b[1])**2,axis=0)
+                  S=(j*a[3]+l*b[3]).reshape(3,-1)
+                  grad=grad.reshape(2,-1);O,U,V,XX,XQ,QQ=self.op
+                  Z,X,Y,xx,xq,qq=self.op@coeff
+                  p=p.ravel()+2*Z-2*(grad[0]*X+grad[1]*Y)-X*X-Y*Y
+                  ax,ay,az=S-np.array([xx,xq,qq])
+                  err=ax*az-ay*ay-self.K*p
+                  # Nondimensional residual with positive frozen weights at every point.
+                  weight=1/(np.maximum(.03,self.K)*(j*a[2]**2+l*b[2]**2).ravel())
+                  if report:
+                      pm=np.sqrt(np.maximum(p,1e-20))
+                      lo=(.5*(ax+az)-np.hypot(.5*(ax-az),ay))/pm
+                      hi=(.5*(ax+az)+np.hypot(.5*(ax-az),ay))/pm
+                      ix=np.argmax(abs(err*weight));return dict(rel=float(np.max(abs(err*weight))),abs=float(np.max(abs(err))),rms=float(np.mean((err*weight)**2)**.5),
+                          x=float(self.x[ix//len(self.q)]),q=float(self.q[ix%len(self.q)]),p2=float(np.min(p)),kmin=float(lo.min()),kmax=float(hi.max()),
+                          pole=float(np.max(abs((err*weight).reshape(len(self.x),-1)[0]))),rim=float(np.max(abs((err*weight).reshape(len(self.x),-1)[-1]))))
+                  if jac:
+                      D=-az[:,None]*XX+2*ay[:,None]*XQ-ax[:,None]*QQ
+                      dP=2*(O-(grad[0]+X)[:,None]*U-(grad[1]+Y)[:,None]*V)
+                      return weight[:,None]*(D-self.K[:,None]*dP)
+                  return err*weight
+          def solve():
+              saved={};doc=[];past={}
+              # Exact end and midpoint of the physical radial trace, plus separated intermediate phases.
+              for ns,m,ny,nq in [(7,4,17,12),(11,7,26,20),(16,10,37,28)]:
+                  fit=Cap(ns,m,ny,nq,.53);test=Cap(ns,m,ny+17,nq+17,.291)
+                  labels=[(k,i) for k in range(0,2*m+1,2) for i in range(ns)]
+                  prev=np.zeros(len(labels));current={}
+                  for alpha in [e,.32,.28,.20,.12,.04,0.]:
+                      ref=past.get(alpha,{});candidate=np.array([ref.get(t,0.) for t in labels])
+                      starts=[prev,candidate] if ref else [prev]
+                      start=min(starts,key=lambda c:np.linalg.norm(fit.evaluate(c,alpha)))
+                      out=least_squares(lambda c:fit.evaluate(c,alpha),start,jac=lambda c:fit.evaluate(c,alpha,True),
+                         x_scale='jac',max_nfev=36,ftol=2e-13,xtol=2e-13,gtol=1e-13)
+                      prev=out.x;current[alpha]=dict(zip(labels,prev))
+                      res=test.evaluate(prev,alpha,report=True);res.update(cut=cut,alpha=alpha,order=[ns,m],evals=out.nfev)
+                      # Preserve each completed physical phase before the next refinement.
+                      key=str(ns)+'_'+str(alpha);saved[key]=prev;doc.append(res)
+                      print('ACTUAL_RADIAL_POLAR_DIRICHLET',json.dumps(res),flush=True)
+                      np.savez_compressed('positive_cap_coefficients.npz',**saved)
+                      Path('positive_cap_dirichlet.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
+                  past=current
+          if __name__=='__main__':solve()
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u d4.py
+          sha256sum positive_cap_dirichlet.json positive_cap_coefficients.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whole-deep-cap-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/exact-discrete/
+          retention-days: 90
