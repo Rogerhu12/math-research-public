@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+此前完整页面保存在[2026-12-08-open-before-nonreal_two_isogeny_wild_ring_class_norm_at_every_negative_sign_field-280e7d5b2178.md](notes/2026-12-08-open-before-nonreal_two_isogeny_wild_ring_class_norm_at_every_negative_sign_field-280e7d5b2178.md)；未付量词均保留。
+
 **R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber**（已证明）：[完整证明](results/R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber.md)。原满Nns、非二次自身p、ν≥2且全部真极阶被p²整除时，任实际良约化或局部二扭后良约化ℓ，令A为原标记Frobenius、t=min{u:A^u=±I}、Q=ℓ^t。若4(Q−1)<p(p²−1)，原p全裂普通类商中(g−1)[w]=0迫真实几何Aut α[p]=±gA^{-i}且ℓ^i=1。反之检验失败检测同一具体相对素理想类[g w]−[w]的非零二维ordinary商，无须全部类群消失。任意Lucas位数的二次关系恢复Segre积；Weil pairing消除signed标签的标量歧义。A scalar或ℓ在原K惰时必须有相符j=1728/0约化；7与p=2801给纸面小素实例。旧整J下三类与四型L(i)分支不重计；未证明每个剩余原曲线都存在满足大小和类条件的良素。 另仅凭(p,K,ℓ)的split-CM/惰K算术见证即可强制二扭好及该类非零；p=2801时7惰已足，不需额外好约化前件。
 
 **R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field**（已证明）：[完整证明](results/R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field.md)。对任意预先给定的有限素数集 P（每个 p>37 且 p≡17 mod36），构造无穷多个实际二分符号域 K_t=Q(√(-3(4t³−27)))，使每个具有该符号域且分母为平方的原有理 J 都同时排除 P 中所有异常系数素数。若全部真极点阶的公因子的 >37 素因子均在 P，则原曲线对每个 p>37 都满射。另构造只有一个真极点 q 的无穷非CM原曲线；q 可同时完全分裂于任意预定有限Galois域、相应射线类域和规定扭点域，全部所选原极点局部检验通过，而排除仍由同一个普通镜像域在实际系数 p 处给出。整 J 亦在前一有限 P 排除命题中；没有把有限 P 或该构造子族冒充全体非CM曲线。
@@ -24,17 +26,9 @@
 
 **R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole**（已证明）：[完整证明](results/R2119-an-infinite-p-split-tower-from-the-top-real-unit-at-one-original-split-pole.md)。原非二次本p型ν≥h≥2，任一真实K裂极若最高实圆单位不是p^{h−1}次幂，就无类数/Bernoulli假设迫原射影域F=Q(P E[p])有p处全裂的无限普通p类域塔。先构造p和所有惰极全裂的独立普通类，秩四型≥(p−7)/2、三型≥2(p−2)/3−5，再用原版GS；高层不声称惰极全裂。最高单位根域无条件满p^{h−1}次数，故有限p全裂塔迫全部原裂极在该非平凡固定域全裂。无限塔本身不构成例外矛盾。
 
-**R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles**（已证明）：[完整证明](results/R2119-an-ordinary-class-at-the-lower-cubic-layer-with-shallow-inert-poles.md)。原下三型ν=h=1，允许任意J及深裂/惰极；若每个浅真极均在原K惰且q≡−1(mod p²)，则原L=Q(E[p])必有非零普通p类。Bernoulli单位支给V_{5p+1}，非单位支给圆分ω³；相应类域在p和所有惰真极全裂。另任一裂真极不在第四圆单位p根域全裂，即无Bernoulli/浅极前件给同一V_{5p+1}消费者。
-
-**R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth**（已证明）：[完整证明](results/R2119-the-full-cyclotomic-unit-splitting-condition-at-the-original-cartan-depth.md)。原全非分裂正规化子、任意实际K/J与三种非二次本p型，普通p类零时每个真实K裂极q在同一圆单位域中全裂；该域在Q(μ_{p^h})上次数p^{h(p−3)/2−1}。所有原实圆单位在q为p^{h−1}次幂，h≥2推出q≥p^h(p−1)+1。另给不依赖类数的全部偶角极估值精确式，最高偶角确有一层损失。未排普通p类非零、无裂极或任大q。
-
-此前完整页面保存在[2026-12-08-open-before-all_even_moments_at_original_split_poles-98e6db4120af.md](notes/2026-12-08-open-before-all_even_moments_at_original_split_poles-98e6db4120af.md)；未付量词均保留。
-
-**R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles**（已证明）：[完整证明](results/R2119-vanishing-of-all-interior-even-cyclotomic-moments-at-the-actual-split-poles.md)。任意原有理J、满Nns、任变K、全部三种非二次own-p型及ν≥h≥1，若原L=Q(E[p])普通类数不被p除，则每个K裂真极q（必q≡1 modp）的全部内部偶圆单位矩∑s^d f(s)=0，d=2,4,…,p−5；因此f=A+ns/2+Cs²，q≥p(p+3)+1。任一原split pole一矩失败即迫同一L的指定高镜面普通p类，且p处全裂。每矩取同一原高角j=−a−bp与Frob伴角；严格Gauss盘及角同余给所有p处真p可除，Tate仿射矩与标量矩各贡献一p，杀整ρ与universal ζ相位，余下恰原分裂极的(1−ζ^s)矩。未界普通类数，无split pole（包括整J）此结论不产生排除。
-
-**R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation**（已证明）：[完整证明](results/R2119-a-fixed-rational-mordell-target-for-original-primes-with-cubic-cancellation.md)。在原 K=E[2] 符号域、v₂J=v₃J=0、3∥p+1 的活跃own-p支，将原旋转三类迁到不随p变化的 A:y²=x³+d³J² 的同一三同源Selmer群。二处检验恰2T³−6T+3在F_p有根；各q≡1 mod3的正三次支撑处另用p^e/2立方条件。自身e+v_pJ抵消时，原二除类分歧而旋转类平凡，故两类必独立：rank A≥2或实际Sha(A′)[φ]非零。对同一E的n个此类抵消异常素，平方局部评价使Sym²Sel满射F₃ⁿ，得n≤s(s+1)/2；删除全部局部测试仅损真实失配地方数b，仍n≤(s+b)(s+b+1)/2。任多任大真极保留，旧非挠判别式点只作输入，不重计。
-
 ## 已核对但不计新增覆盖的结构结果
+
+**R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field**（已证明）：[完整证明](results/R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field.md)。对所有原J<1728的非退化S₃二分域，使用原非实2-isogeny标记与实际符号虚二次域F的CM二分点，构造β=Norm(z−y)；在原p第h层给β∈O_F[1/p]^×(Zp+p^{h+1}O_F,p)^×。2裂时选择第三非本征线并证明CM标记处处dyadic单位，2不裂时用唯一上升线；任变F、原分母、原p裂/惰/歧均保留。共轭两标记仅一独立约束，尚无同一点数值不相容，明确只记结构边界、不计新增原p排除。
 
 **R2119-two-marked-cm-ring-class-norms-constrain-the-same-original-digit**（已证明）：[完整证明](results/R2119-two-marked-cm-ring-class-norms-constrain-the-same-original-digit.md)。对同一原J=1728+u²、有理u及任意真分母，原p^h层迫每个选定奇判别式一类数CM场的带号范数G_F(u)≡bar(G_F(u))(mod p^{h+1})，每个模p坐标惟一提升且零提升恰为零。Actions实算p=59,71,79,83,103,107的两外场在每个非零SS坐标的次位冲突，故这些p的原平方支必须v_p(J−1728)≥2(h+1)。零坐标与其他p仍未排，未宣称六素数全排。 旧覆盖归属更正：平方sign全族的绝对有效界已由[R2065式(12)](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)登记；p=79,103更已被R1318排除。本条是已覆盖族内的指定素数/局部提升条件，不计新增绝对覆盖。
 

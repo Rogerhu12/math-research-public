@@ -1,0 +1,71 @@
+# An actual nonreal two-isogeny and the wild CM ring-class norm for every $J<1728$
+
+Let $E/\mathbf Q$ be non-CM and $p>37$ an original nonsplit Cartan normalizer prime. Assume $J=j(E)<1728$. Set $F=\mathbf Q(\sqrt{J-1728})$ and $L=\mathbf Q(E[2])$. The original representation modulo $p^h$ is assumed to normalize a nonsplit étale quadratic algebra, where $h\ge1$. There is no bound on $F,L,J$, their conductors or the rational poles. Neither the sign of $J$ itself nor an identification of $F$ with the Cartan rotation field is required.
+
+We may assume $\operatorname{Gal}(L/\mathbf Q)=S_3$: a smaller group with nontrivial permutation sign has a fixed line on $E[2]$, hence a rational two-isogeny, already excluded by [Lemos, *Some cases of Serre's uniformity problem*, Theorem 1.3](https://doi.org/10.1007/s00209-018-2189-8). Complex conjugation exchanges two lines and fixes the third. For a line $C$ let $z_C=w(E,C)$ denote the $X_0(2)$ coordinate of §1. Write $z_0$ for the real line and $z_+,z_-$ for the two conjugate others. These are three distinct elements of $L$, since the original elliptic curve has automorphisms only $\pm1$.
+
+For $n\ge1$ let $H(n)$ be the ring class field of $F$ of conductor $n$. Choose $f$ prime to $p$ with $L\subset H(fp)$, subject to the dyadic choice below. We construct a real CM coordinate $y\in H(fp)$ lying over the principal class of the order of conductor $fp$. Put
+
+$$
+             \beta_\pm=N_{H(fp)/F}(z_\pm-y).
+
+$$
+Both numbers are nonzero and $\beta_-=\overline{\beta_+}$. Write $O_{F,p}=O_F\otimes\mathbf Z_p$, a product at a split prime. For every $f$ satisfying the construction,
+
+$$
+       \beta_\pm\in O_F[1/p]^\times\,
+                 (\mathbf Z_p+p^{h+1} O_{F,p})^\times
+                        \quad\text{in }(F\otimes\mathbf Q_p)^\times.       \tag{1}
+
+$$
+This is one condition up to conjugation. More invariantly, the product over $v\mid p$ of the local Artin symbols of $\beta_\pm$ in $H(p^{h+1})/F$ equals the identity. The real-line norm is rational, hence contributes no corresponding restriction. If $p$ splits in $F$, the two components of $\beta_\pm$ are units and (1) gives
+
+$$
+       (\beta_{\pm,v},\beta_{\pm,\bar v})
+          \in O_F^\times\{(a,b)\in\mathbf Z_p^{\times\,2}:a\equiv b\bmod p^{h+1}\}.  \tag{2}
+
+$$
+If $p$ is inert there is one local symbol; after removing the rational power $p^{v_p(\beta_\pm)}$, one may use $O_F^\times(\mathbf Z_p+p^{h+1}O_{F,p})^\times$. For $p$ ramified there is again a single local symbol, and (1) keeps the true principal $p$-units, without assuming a generator for the ramified prime. At either nonsplit type, a $p$-adic unit value requires only ordinary global units in (1). A collision at $p$ is permitted by the general statement.
+
+## 1. Both markings and the comparison field
+
+After moving the chosen point of order two to the origin in a completed-square equation, write $y_0^2=x(x^2+Ax+B)$. Weight cancellation gives a coordinate
+
+$$
+        w=16(A^2-4B)/B,\qquad
+        j=(w+16)^3/w,\qquad \Delta=16 B^2(A^2-4B).
+
+$$
+Indeed the $j$-map on this parameter has degree three and is the forgetful map on the three subgroups. The curve with marked line up to geometric isomorphism is determined by $A^2/B$, giving the same coarse parameter, including $A=0$. Thus $w$ satisfies a monic cubic of constant term 4096 over $\mathbf Z[j]$. At any odd prime where $j$ is integral all three values are units.
+
+The quadratic field cut out by the permutation sign is $F$ by the cubic discriminant and $j-1728=c_6^2/\Delta$. Thus $L/F$ is cyclic of order three and conjugation acts by inverse. Under global reciprocity, every finite scalar idèle from $\mathbf A_{\mathbf Q,f}^\times$ has trivial image in this group: it is fixed by the conjugation and hence by inversion. The degree being odd, this forces the identity. At $p>37$, the local wild units map trivially. If $p$ ramifies in $F$ this is still true for $1+pO_{F,p}$, a subgroup of the principal units. The Artin map has open kernel at every other prime and is unramified away from finitely many. We can therefore choose rational exponents at these primes, prime to the distinguished $p$ in their product $f$, so that $\widehat{\mathcal O}_{fp}^{\,\times}$ is in the kernel. This proves $L\subset H(fp)$ by the ring-class idèle description. The same remains true on increasing $f$ by a multiple prime to $p$.
+
+If 2 is nonsplit in $F$, take $f$ even. On the principal CM lattice $\mathcal O_{fp}$, distinguish the subgroup $\mathcal O_{fp/2}/\mathcal O_{fp}$ of order two. It is the unique ascending 2-isogeny: the only lattice enlargement of index two admitting the larger multiplier order $\mathcal O_{fp/2}$ contains $\mathcal O_{fp/2}\mathcal O_{fp}$ and hence equals it. This argument transfers on proper ideal lattices as well. The distinction is Galois invariant over $H(fp)$; the principal lattice and distinguished superlattice are stable under complex conjugation. Their marked coordinate $y$ lies in $H(fp)\cap\mathbf R$.
+
+If 2 splits in $F$, the local decomposition group at 2 in $L/\mathbf Q$ lies in $C_3$. A cyclic cubic extension of $\mathbf Q_2$ is unramified: its inertia kills the wild pro-2 group and scalar residue units have order one. Thus $f$ can and will be odd. On the three CM lines distinguish the unique line which is neither of the two eigenspaces of $\mathcal O_{fp}/2\simeq\mathbf F_2^2$. CM endomorphisms are defined over $H(fp)$, and the two eigenspaces may be exchanged by conjugation, but the third line is preserved. Hence the coordinate $y$ again lies in $H(fp)\cap\mathbf R$. In both choices $j(y)$ is the principal singular modulus and generates $H(fp)/F$ by the main theorem of complex multiplication. We use the ring-class formulation of that theorem and its idelic reciprocity, as in [Sutherland, MIT 18.783, lectures 17 and 21](https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/pages/lecture-notes-and-worksheets/).
+
+This actually marks the original input. The nonreal pair $(z_+,y)$ is not fixed by any ring-class reflection. Indeed the only reflection fixing the principal invariant $j(y)$ is complex conjugation, and it interchanges $z_+,z_-$. The same applies to the other pair. Stabilizers of pairs alone do not establish a numerical inequality between their norms.
+
+## 2. All finite places away from $p$
+
+Consider the extension $H(fp)H(p^{h+1})/H(fp)$. Its group embeds in $\operatorname{Gal}(H(p^{h+1})/H(p))$, of exponent dividing $p^h$. For any splitting type of $p$ this follows by representing the relative group with $1+pO_{F,p}$ modulo $1+p^{h+1}O_{F,p}$ and scalar units. The ideal-class and global-unit quotients only reduce that exponent. The extension is unramified away from $p$.
+
+Fix $z=z_+$ or $z_-$. At an odd place over $r\ne p$ where $z-y$ has a pole, the CM coordinate $y$ is a unit, so $v(z)<0$ and $v(J)=2v(z)$. At every original pole the rational exponent is divisible by $p^h$. To recall the reason, the Tate inertia action away from $p$, after removing a quadratic twist, has a unipotent with upper coefficient a $p$-adic unit times this exponent. A nonzero unipotent is impossible in the residual normalizer; if it vanishes first mod $p$, the element lies in the inner algebra and division of its difference from the identity by its exact $p$-power would give a nonzero nilpotent in the residual nonsplit field. The inner algebra is saturated in the matrix module. Thus every negative valuation here is a multiple of $p^h$.
+
+At any odd positive valuation of $z-y$, both $z,y$ are units and $J\equiv j(y)$; this gives the same geometric elliptic reduction. At 2 the original $J$ is integral for original $p>37$ by the pole congruence (a Tate place $r\ne p$ has $r\equiv\pm1\bmod p$, see the original denominator result); the monic polynomial makes both coordinates integral. If 2 is nonsplit in $F$, every place above it already has trivial relative symbol: an inert ideal is rational, and a ramified ideal prime to the $p$-conductor squares to a rational principal ideal. On passage to $H(fp)$ its Frobenius in $H(p^{h+1})/F$ has $p$-power order and order dividing two, hence is trivial.
+
+Suppose 2 splits in $F$. The reduction of the CM elliptic curve after potential good reduction is ordinary there. Its connected geometric order-two direction, meaning the nonidentity 2-torsion point reducing to the origin, is stable under the CM order; it is one of the two eigenspaces. The distinguished third point is nonconnected. We check its coordinate is a unit with valuations normalized by $v(2)=1$. On a good ordinary integral Weierstrass model, $a_1$ is a unit. The formal multiplication-by-two series starts $2t-a_1t^2+O(t^3)$; its nonzero 2-division point of positive valuation has $v(t)=1$, hence $v(x)=-2$. The two nonconnected points have integral $x$. Completing the square does not change $x$. For the connected point $T$, shifting $x$ by $x(T)$ gives $B=(x(T)-x(T'))(x(T)-x(T''))$ of valuation $-4$. The shifted completed-square discriminant is unchanged, so $v(A^2-4B)=4$ and $v(w)=12$. In the cubic $(w+16)^3-jw=0$ for unit $j$, the $w$-coefficient is a unit, the constant has valuation 12 and the leading coefficient is 1; its Newton polygon gives exactly one root of valuation 12 and two units. Consequently the marked CM value $y$ is a unit at every dyadic place. If $z-y$ has positive valuation there, then $z$ also has that same nonzero reduction. The formula $j\equiv w^2\bmod 2$ for unit $w$ establishes the same ordinary collision even in residue characteristic two.
+
+It remains to determine the Frobenius at a collision above $r\ne p$. Inert or ramified $r$ in $F$ give trivial relative symbol as above, whether or not they divide $f$: the tested class field has conductor $p^{h+1}$, not $fp^{h+1}$. If $r$ splits in $F$, the CM reduction is ordinary. We give the integral argument to keep the additional layer. At a place $b$ of $H(fp)$, take good models of both curves and identify their geometric reductions over a finite extension of degree prime to $p$. For good reduction one may adjoin 3-torsion if $r\ne3$ and 5-torsion otherwise (the extension degrees divide $48$ and $480$, respectively, both prime to $p>37$), followed by an isomorphism of the good special fibers over an extension of degree prime to $p$ (its Frobenius orbit has size at most 24). The good-reduction assertion uses the standard semistable reduction criterion at full auxiliary level and potential goodness. The geometric endomorphism algebra of the common ordinary reduction is $F$; its $p$-adic multiplier order on the Tate lattice is $R=\mathbf Z_p+pO_{F,p}$. Indeed the CM proper ideal lattice has this multiplier order, and good reduction away from $p$ preserves that Tate module with its $F$-action.
+
+For the resulting residue Frobenius write $\pi=a+bp\omega\in R$ where $1,\omega$ is a $\mathbf Z_p$-basis of $O_{F,p}$. This refers to the completed order and works also when $p$ splits or ramifies in $F$. Its characteristic polynomial has repeated root modulo $p$. The original normalizer has semisimple residual elements; hence this particular Frobenius is scalar modulo $p$, and lies in the inner nonsplit algebra modulo $p^h$. Multiplication by $p\omega$ on the true Tate lattice is a nonzero nilpotent modulo $p$. Its square vanishes by the quadratic equation, and its vanishing itself would put $\omega$ in the multiplier order. If $v_p(b)<h$, saturation of the inner nonsplit algebra and division of $\pi-aI$ by $p^{v_p(b)}$ would yield a nonzero nilpotent in its residual field. Thus $\pi\in\mathbf Z_p+p^{h+1}O_{F,p}$; it is a unit there.
+
+Let $\mathfrak r\mid r$ in $F$, $n=[k(b):\mathbf F_r]$, and let $e'$ be the degree of the good common residue extension over $k(b)$. Ordinarity and $\pi\bar\pi=r^{ne'}$ give $(\pi)=\mathfrak r^{ne'}$ or its conjugate. The extra congruence makes that power principal in the order of conductor $p^{h+1}$. The relative Frobenius raised to $e'$ is consequently trivial, and $p\nmid e'$. This settles every positive-valuation contribution.
+
+## 3. Norm reciprocity and its range
+
+The complete away-from-$p$ product for $z-y$ is now trivial. By global reciprocity so is its product at the places over $p$ (there is no infinite contribution over $F$). Norm compatibility to $F$ identifies the product with the product of the symbols of $\beta=N_{H(fp)/F}(z-y)$ at the places of $F$ above $p$. In the idelic ring-class quotient a finite idèle which is $\beta$ at $p$ and 1 elsewhere is trivial precisely when a global element of $F^\times$ removes it into $\widehat{\mathcal O}_{p^{h+1}}^\times$. That global element must be a unit at every place away from $p$. This is exactly (1).
+
+At split $p$, the CM curve has potentially ordinary reduction and the original has potentially supersingular reduction. For the latter, the Tate case at $p$ would give a fixed line with projective inertia of order $p-1$, incompatible with its projective nonsplit-normalizer stabilizer of order two. In the potentially good ordinary case, after an extension of ramification index dividing 12 giving good reduction, the ordinary connected-étale characters similarly give projective order at least $(p-1)/\gcd(p-1,12)>2$ fixing a line. Thus $J,j(y)$ have distinct geometric residues at $p$. Both coordinates are units there by the monic cubic and $p\ne2$; equality of their residues would force equality of invariants. This proves the unit assertion and hence (2). At an inert $p$, the only prime ideal above $p$ is the rational principal $(p)$, which gives the stated simplification. No distinctness of reductions has been asserted in the two nonsplit cases.
+
+The signed cube comparison of [R1976](R1976-original-cubic-marked-CM-norm-and-fixed-conductor-eight.md) uses a split own prime in the imaginary sign field and the original Cartan character with a different auxiliary conductor. The additional layer here comes from the deliberately nonmaximal local CM order at the original $p$; it is measured by the $p$-part of a ring-class quotient and uses the actual $X_0(2)$ lines. Formula (1) does not yet assert that the computed global number violates the test. The two orientations are conjugate, and allowing $F,f,L$ to vary does not give an absolute exclusion of original curves.

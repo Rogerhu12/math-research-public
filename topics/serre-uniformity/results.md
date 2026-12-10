@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field**（已证明）：[完整证明](results/R2119-a-nonreal-two-isogeny-and-the-wild-ring-class-norm-for-every-negative-sign-field.md)。对所有原J<1728的非退化S₃二分域，使用原非实2-isogeny标记与实际符号虚二次域F的CM二分点，构造β=Norm(z−y)；在原p第h层给β∈O_F[1/p]^×(Zp+p^{h+1}O_F,p)^×。2裂时选择第三非本征线并证明CM标记处处dyadic单位，2不裂时用唯一上升线；任变F、原分母、原p裂/惰/歧均保留。共轭两标记仅一独立约束，尚无同一点数值不相容，明确只记结构边界、不计新增原p排除。
+
 - **R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber**（已证明）：[完整证明](results/R2119-actual-frobenius-and-the-geometric-automorphism-forced-on-a-good-kummer-fiber.md)。原满Nns、非二次自身p、ν≥2且全部真极阶被p²整除时，任实际良约化或局部二扭后良约化ℓ，令A为原标记Frobenius、t=min{u:A^u=±I}、Q=ℓ^t。若4(Q−1)<p(p²−1)，原p全裂普通类商中(g−1)[w]=0迫真实几何Aut α[p]=±gA^{-i}且ℓ^i=1。反之检验失败检测同一具体相对素理想类[g w]−[w]的非零二维ordinary商，无须全部类群消失。任意Lucas位数的二次关系恢复Segre积；Weil pairing消除signed标签的标量歧义。A scalar或ℓ在原K惰时必须有相符j=1728/0约化；7与p=2801给纸面小素实例。旧整J下三类与四型L(i)分支不重计；未证明每个剩余原曲线都存在满足大小和类条件的良素。 另仅凭(p,K,ℓ)的split-CM/惰K算术见证即可强制二扭好及该类非零；p=2801时7惰已足，不需额外好约化前件。
 
 - **R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field**（已证明）：[完整证明](results/R2119-actual-curves-with-several-prescribed-coefficient-primes-excluded-by-one-ordinary-mirror-field.md)。对任意预先给定的有限素数集 P（每个 p>37 且 p≡17 mod36），构造无穷多个实际二分符号域 K_t=Q(√(-3(4t³−27)))，使每个具有该符号域且分母为平方的原有理 J 都同时排除 P 中所有异常系数素数。若全部真极点阶的公因子的 >37 素因子均在 P，则原曲线对每个 p>37 都满射。另构造只有一个真极点 q 的无穷非CM原曲线；q 可同时完全分裂于任意预定有限Galois域、相应射线类域和规定扭点域，全部所选原极点局部检验通过，而排除仍由同一个普通镜像域在实际系数 p 处给出。整 J 亦在前一有限 P 排除命题中；没有把有限 P 或该构造子族冒充全体非CM曲线。
