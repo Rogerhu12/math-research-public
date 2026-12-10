@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1745（The full wild first moment of relative points at linear depth）**。固定驯域后，任意精度加同一常数的野深度即可使整格野一导恰等于紧普遍范数的约化，投到通常主部后遍历全部可除限制核。[完整证明](results/R1745-the-full-wild-first-moment-of-relative-points-at-linear-depth.md)。
+
 - **R1744（The universal compact norm and the entire divisible capitulation kernel in a fixed wild tower）**。固定驯域上的紧普遍范数是正则表示，其在原通常主部的像给出全部可除限制核，并给出有限层指数的增长公式。[完整证明](results/R1744-the-universal-compact-norm-and-the-entire-divisible-capitulation-kernel-in-a-fixed-wild-tower.md)。
 
 - **R1743（Exact compact Selmer multiplicity one for every high wild character over each fixed split field）**。固定驯域上各充分高反分圆角色在紧 Selmer 群和点群中均恰有一份，新层相对范数簇的整个通常主部有限。[完整证明](results/R1743-exact-compact-selmer-multiplicity-one-for-every-high-wild-character-over-each-fixed-split-field.md)。
