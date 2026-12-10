@@ -15,3 +15,9 @@
 完整旧匹配使原S为同一U225的纯张量，真二维测度是同一有界一元测度的张量平方。其一导非零与原usual有限等价；norm13/19的完整紧平均只给同一两因子的有限群环倍，不能以raw非零或第二槽角色数排除共同零。[完整证明](results/R1567-wild-character-measures-and-the-original-theta-coefficient-sections.md)。
 
 实际同步：2026-12-10 02:08:25 UTC，Actions run 48454051367 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **884b9c5ffe690659bcae1f98eeebdb60c1e5a509**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1566补证：Gaussian reflection parity and the exact noncentral comparison at thirteen
+
+Actions以整数181秩minor重构完整182表，4608合格Gaussian square ray全部W=0。原H(k)=H(−k)、总质量零迫中心偶；十三Hecke给B(k)=−7H(k)−H(k+b)−H(k−b)，特定正密度ray的非中心奇偶仍欠两项实际incidence计数。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+实际同步：2026-12-10 02:08:28 UTC，Actions run 48454051367 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9cfab6ffd1a2144cb4eb969aa4944633c6d1da63**；相对前次已读提交，根 README 与本课题 README diff 均为空。
