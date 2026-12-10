@@ -1,0 +1,8 @@
+{
+  "source_commit": "4713965e231cb626a509cc1eb36598f18a68b072",
+  "retained_current_manifest": "results/runs/48553117325/extension-1-H060-M28-reference-at-the-registered-natural-six-control-rows/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 2420,
+  "tracked_directory_before_bytes": 198876590,
+  "registry_sha256": "dcac9e85779764e398f5cfffb5e2aaf01dae1ff872efab8a5ad595bf050cf109"
+}
