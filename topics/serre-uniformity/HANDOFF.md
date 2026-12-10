@@ -37,3 +37,13 @@
 本次实际同步：原生公库actual git pull --rebase：2026-12-10T07:46:38.763270+00:00已读ca8b15edcc50240ccf9b749601e235e5d6e826e8；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
 
 继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
+
+## 本次完成：opposite_inertia_and_simultaneous_conductor_classes
+
+**R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels**（已证明）：[完整证明](results/R2119-an-opposite-inertia-conductor-prime-and-one-frobenius-class-for-distinct-original-levels.md)。匹配导子有限乘积定理可取任意单位群和任一d|D、d≠t（含2）。p≡−1(mod12)时还可不用d：若反侧导子b有q₀|b、q₀≠t且Da₀b≤p^(1/2−ε)，从q₀最后单位群指定一个正密度分裂类，排除a=a₀乘该类任意多个不同素的全部原曲线。显式互素条件下，任意有限个不同层可共用一类、独立选各自有限子集，层数及新增因子数均无预设上限；不推出无限列表共用或一般导子排除。
+
+已核对V_{j−1}/V_j在分裂、惰性、歧及2、3处的生成元与真实χ的阶；有额外单位的种子用(n/w)w=n逐标记计算。总合成域内各惯性交换子在其余层确实平凡，非假设各域线性无交。使用上一证明§§2–6的真格秩、固定μ₁₂行、消挠及高度输入。原生终端中断时按根规8提交。
+
+本次实际同步：原生公库actual git pull --rebase：2026-12-10T07:46:38.763270+00:00已读ca8b15edcc50240ccf9b749601e235e5d6e826e8；run48414366706/job148982356214私库actual git pull --rebase：2026-12-10T07:37:34Z已读2a42a34fc2b3eabf72627d23cc7db83243cab9e4；三README blob核对无变；私QUEUE本会话进行中已核。
+
+继续全部原量词：任大D/U、普通类数、原分母、孤立大p及指定Mordell纤维仍未全面排除。准确命题见open.md/GAPS.md；每个已完成消费者之后继续研究，不以子族或阶段结果收尾。
