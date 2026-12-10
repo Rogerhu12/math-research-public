@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：989d1c269e940a24a499869f4f07e550d1d92025
+最近读过的提交：7c239d4f81468f710f0a670d79f82c450e45a3fd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1792：A rational supersingular fiber and the exact class logarithm of every descending line in the wild test
-
-负 p 的二次混矩只用有理二挠齐全的超奇异源和有限域同源。理想类数次幂给每个起点的离散对数修正，Hasse 导数给统一切向量。[完整证明](results/R1792-a-rational-supersingular-fiber-and-the-exact-class-logarithm-of-every-descending-line-in-the-wild-test.md)。
-
 ### R1793：Nonzero lines over every source and exact horizontal sums in the rational wild test
 
 每个有理源上除 O(q/p+√q) 条线外原读数全部非零，惯性辅助素数处沿纤维求和是旧向量的可逆线性变换。仍须在完整标记后排除抵消。[完整证明](results/R1793-nonzero-lines-over-every-source-and-exact-horizontal-sums-in-the-rational-wild-test.md)。
@@ -44,3 +40,7 @@
 ### R1796：One de Rham line controls the entire ramified jet and all three mixed divisibilities
 
 一个互补 de Rham 直线即确定所有旧盘直到 2p−1 阶的输送。用同一微分的六维商同时检验所有驯斜率的两枚局部障碍。[完整证明](results/R1796-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)。
+
+### R1797：The central commutator in degree p plus two on the actual supersingular disks
+
+在真实超奇异盘上算出两个非交换方向的交换子。首次变化在 p+2 次，原微分不分歧时它在三次差分商仍非零。[完整证明](results/R1797-the-central-commutator-in-degree-p-plus-two-on-the-actual-supersingular-disks.md)。
