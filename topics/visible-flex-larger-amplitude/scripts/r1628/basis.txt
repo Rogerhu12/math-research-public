@@ -1,0 +1,404 @@
+"""Changed smooth Frenet curvatures and torsions, a genuine quarter-root and
+external nonrigid closed sections. The variables include the physical hard family."""
+import sys,json
+import numpy as np
+from numpy.linalg import norm
+from scipy.spatial import ConvexHull
+from scipy.spatial.distance import pdist
+from scipy.spatial.transform import Rotation
+from scipy.stats import qmc
+pi=np.pi
+def coef(q,h,v):
+    T,pt,b6,dp,a,b,c,p,off,jit,rad,gain,amp=v
+    x=4*q-p;y=4*q-p-off
+    return (1-h)*a*(np.cos(x)+c*np.cos(2*x+.2))+h*b*(np.cos(y)+c*np.cos(2*y-.2))+jit*np.sin(pi*h)*np.cos(4*q-.7)
+def tors(q,v):
+    return v[0]*(np.cos(2*q-v[1])+v[2]*np.cos(6*q-3*v[1]+v[3]))
+def track(v,h,c,N):
+    dt=pi/(2*N);qu=np.array([1.,0.,0.,0.]);xx=np.zeros(3)
+    out=np.empty((N+1,7));out[0,:4]=qu;out[0,4:]=xx
+    for i in range(N):
+        q=(i+.5)*dt;k=c+coef(q,h,v);t=tors(q,v);mag=np.sqrt(k*k+t*t)
+        z=mag*dt/2
+        for part in range(2):
+            sc=.5*dt*np.sinc(z/(2*pi))*.5;bc=np.cos(z/2)
+            w,a,b,d=qu;ox=t*sc;oz=k*sc
+            qu=np.array([bc*w-a*ox-d*oz,bc*a+w*ox+b*oz,bc*b+d*ox-a*oz,bc*d+w*oz-b*ox])
+            if part==0:
+                w,a,b,d=qu;xx+=dt*np.array([1-2*(b*b+d*d),2*(a*b+w*d),2*(a*d-w*b)])
+        out[i+1,:4]=qu;out[i+1,4:]=xx
+    return out
+def rootpath(v,h,N):
+    a=1.24;b=1.62
+    x=track(v,h,a,N)[-1,3]-np.sqrt(.5);y=track(v,h,b,N)[-1,3]-np.sqrt(.5)
+    for _ in range(14):
+        if abs(y)<8e-14:break
+        if abs(y-x)<1e-12:break
+        c=max(.6,min(3.15,b-y*(b-a)/(y-x)));a,b=b,c;x,y=y,track(v,h,c,N)[-1,3]-np.sqrt(.5)
+    return b,y,track(v,h,b,N)
+def frame(v,h,Q,fine):
+    c,err,d=rootpath(v,h,(Q//4)*fine)
+    if abs(err)>2e-8:raise ValueError('quarter root residual')
+    d=d[::fine];F=Rotation.from_quat(d[:,[1,2,3,0]]).as_matrix()
+    J=F[-1]@np.diag([1,1,-1]);O=np.linalg.solve(np.eye(3)-J,d[-1,4:])
+    X=d[:-1,4:]-O;axis=np.linalg.svd(J+np.eye(3))[2][-1];axis*=np.sign(axis@F[0,:,2]) or 1
+    ex=F[0,:,0]-axis*(axis@F[0,:,0]);ex/=norm(ex);G=np.stack([ex,np.cross(axis,ex),axis])
+    row=np.concatenate([F[:-1].transpose(0,2,1),X[:,None]],axis=1);p=[]
+    for _ in range(4):p.append(row@G.T);row=row@J.T;row[:,2]*=-1
+    frame=np.concatenate(p);return frame,c,err
+def spec(x,axis,period,order=1):
+    n=x.shape[axis];a=np.fft.fftfreq(n)*n;freq=1j*a*2*pi/period;freq[n//2]=0
+    if order<0:
+        fac=np.zeros(n,complex);i=freq!=0;fac[i]=1/freq[i]
+    else:fac=freq**order
+    sz=[1]*x.ndim;sz[axis]=n;y=np.fft.ifft(np.fft.fft(x,axis=axis)*fac.reshape(sz),axis=axis).real
+    return y-np.take(y,[0],axis=axis) if order<0 else y
+def jet(v,h,Q,M,fine):
+    ph=v[:13];f,c,err=frame(ph,h,Q,fine);q=np.arange(Q)*2*pi/Q;r=np.arange(M)*2/M;H=f[:,:3];P=f[:,3]
+    kk=c+np.array([coef(x,h,ph) for x in q]);t=np.array([tors(x,ph) for x in q])
+    dk=spec(kk,0,2*pi);dt=spec(t,0,2*pi);turnAmp,m,rq,rphase,camb,free2,d=v[13:]
+    md=round(m);rad=v[10]*(1+rq*np.cos(4*q-rphase));delta=d;arc=pi*rad+delta
+    length=arc+.16/(1+turnAmp);x=(r[:,None]%1)*length[None]-.08/(1+turnAmp)
+    def turn(vv):
+        a=np.clip(vv/delta,0,1);return delta/rad[None]*(2.5*a**4-3*a**5+a**6)
+    def smooth(y):
+        z=np.clip(y/delta,0,1);return z**3*(10+z*(-15+6*z))
+    a=np.where(x<=0,0,np.where(x<delta,turn(x),np.where(x<arc-delta,(x-delta/2)/rad[None],np.where(x<arc,pi-turn(arc-x),pi))))
+    ar=length[None]/rad[None]*smooth(x)*smooth(arc[None]-x)
+    theta=a+pi*(r[:,None]>=1);fp=-np.sin(theta);bp=np.cos(theta)
+    dens=1+turnAmp*np.cos(a)**(2*md);densr=-2*md*turnAmp*np.sin(a)*np.cos(a)**(2*md-1)*ar
+    kref=np.array([coef(y,.43,ph) for y in q]);eta=spec(kref,0,2*pi,-1);eta=(eta-eta.mean())*v[11]+camb*np.cos(4*q-v[7])
+    y=np.stack((fp*eta,fp,bp),-1);dy=np.stack((-bp*eta,-bp,fp),-1)*ar[...,None]
+    z=length[None,:,None]*dens[...,None]*y;dr=length[None,:,None]*(densr[...,None]*y+dens[...,None]*dy)
+    coat=v[12]*(1+.4*np.cos(4*q))*(h+.2*np.sin(pi*h))+free2*np.cos(4*q-v[7]+.4)*h
+    rot=np.sin(a)**3*coat[None];rotp=3*np.sin(a)**2*np.cos(a)*ar*coat[None]
+    co=np.cos(rot);si=np.sin(rot)
+    def rotz(y):return np.stack((y[...,0]*co-y[...,1]*si,y[...,0]*si+y[...,1]*co,y[...,2]),-1)
+    ur=rotz(z);urr=rotz(dr)+rotp[...,None]*np.stack((-ur[...,1],ur[...,0],np.zeros_like(rotp)),-1)
+    u=spec(ur,0,2,-1);uq=spec(u,1,2*pi);uqq=spec(uq,1,2*pi);urq=spec(ur,1,2*pi)
+    def om(x,k,t):return np.stack((-k*x[...,1],k*x[...,0]-t*x[...,2],t*x[...,1]),-1)
+    uq1=uq+om(u,kk,t);uq1[...,0]+=1
+    uqq=om(uq1,kk,t)+uqq+om(uq,kk,t)+om(u,dk,dt);urq+=om(ur,kk,t)
+    n=np.cross(ur,uq1);area=norm(n,axis=-1);n/=np.maximum(area[...,None],1e-15)
+    dot=lambda x,y:(x*y).sum(-1)
+    aa=dot(ur,ur);bb=dot(ur,uq1);cc=dot(uq1,uq1);l=dot(n,urr);m=dot(n,urq);zz=dot(n,uqq)
+    det=np.maximum(area**2,1e-18);u0=(aa*zz+cc*l-2*bb*m)/(2*det);K=(l*zz-m*m)/det
+    cur=abs(u0)+np.sqrt(np.maximum(u0*u0-K,0));ij=np.unravel_index(cur.argmax(),cur.shape)
+    X=P[None]+np.einsum('qij,rqi->rqj',H,u);nw=np.einsum('qij,rqi->rqj',H,n)
+    return X,nw,area,cur,aa,bb,cc,c
+P=np.array([1.6352470111022877,0.914222060971791,-0.2320870607474939,-0.15341138918710653,0.9878768741037031,1.0405746525377746,0.0279666884158205,5.212008817013445,2.855208641428336,0.19998150013571186,0.34487165696918964,-0.0806102210681115,-0.034286973109827784,0.04939262481508607,6,0.005236458234369279,-0.5585982496875705,-0.03414464955079331,0.027617311787509837,0.012])
+from pathlib import Path
+import os,hashlib
+word=int(os.environ['TORUS_MEASURE'])
+Q,M,fine,nt=[(120,240,40,21),(192,480,50,17),(240,768,50,9)][word]
+rows=[]
+for i,h in enumerate(np.linspace(0,1,nt)):
+    X,N,J,C,E,F,G,c=jet(P,h,Q,M,fine)
+    A=4*pi*np.mean(J)
+    V=4*pi/3*np.mean(J*np.sum(X*N,axis=2))
+    if i==0:
+        A0=A;V0=V;E0=E;F0=F;G0=G;X0=X;Xb=X
+    scale=np.sqrt(A0/A)
+    a=scale*np.linalg.norm(X[3*M//8,Q//5,:2])
+    b=scale*abs(X[3*M//8,Q//5,2])
+    if i==0:a0,b0=a,b
+    tr=(G0*E-2*F0*F+E0*G)/(E0*G0-F0**2)
+    det=J**2/(E0*G0-F0**2)
+    val=np.max(.5*abs(tr-2)+np.sqrt(np.maximum(0,.25*tr**2-det)))
+    r=dict(h=h,area=A,volume=V,root=c,scale=scale,maxC=C.max(),d=np.hypot(a-a0,b-b0),a=a,b=b,marker=X[3*M//8,Q//5].tolist(),gram=val)
+    rows.append(r);print("TOTAL",json.dumps(r),flush=True)
+data=json.dumps(rows).encode()
+Path("area.json").write_bytes(data)
+print("DIGEST","area.json",len(data),hashlib.sha256(data).hexdigest())
+
+"""Directed root family, macroscopic material orbit and whole initial diameter on
+the actual selected nonrigid closed torus. All turning and centering calculations use
+the same exact binary coefficients, independent of the screening quadrature."""
+import sys,math,json
+import numpy as np
+from flint import arb,ctx
+import os,hashlib
+from pathlib import Path
+ctx.prec=128
+vp=np.array([1.6352470111022877,0.914222060971791,-0.2320870607474939,-0.15341138918710653,0.9878768741037031,1.0405746525377746,0.0279666884158205,5.212008817013445,2.855208641428336,0.19998150013571186,0.34487165696918964,-0.0806102210681115,-0.034286973109827784,0.04939262481508607,6,0.005236458234369279,-0.5585982496875705,-0.03414464955079331,0.027617311787509837,0.012]);v=[arb(float(z)) for z in vp]
+T,pt,b6,dp,aa,bb,cc,pp,off,jit,rad,gain,sw,turn,m,rq,rphase,camb,free2,d=v
+M=int(vp[14]);PI=arb.pi();L=PI/2;ONE=arb(1);Z=arb(0)
+def scale(a,x):return [a*y for y in x]
+def add(a,b):return [x+y for x,y in zip(a,b)]
+def sub(a,b):return [x-y for x,y in zip(a,b)]
+def dot(a,b):return sum(x*y for x,y in zip(a,b))
+def normU(a):
+    z=sum(abs(x).upper()**2 for x in a).sqrt().upper()
+    assert z.is_finite();return z
+def mul(A,B):return [[sum(a*b for a,b in zip(r,col)) for col in zip(*B)] for r in A]
+def mv(A,x):return [dot(r,x) for r in A]
+def matadd(A,B):return [add(a,b) for a,b in zip(A,B)]
+def matscale(c,A):return [scale(c,r) for r in A]
+I=[[arb(int(i==j)) for j in range(3)] for i in range(3)]
+def qrot(z):
+    w,x,y,t=z
+    return [[1-2*(y*y+t*t),2*(x*y-w*t),2*(x*t+w*y)],[2*(x*y+w*t),1-2*(x*x+t*t),2*(y*t-w*x)],[2*(x*t-w*y),2*(y*t+w*x),1-2*(x*x+y*y)]]
+def qm(r,s):
+    w,x,y,z=r;a,b,c,d=s
+    return [w*a-x*b-y*c-z*d,w*b+x*a+y*d-z*c,w*c-x*d+y*a+z*b,w*d+x*c-y*b+z*a]
+def vals(q):
+    u=4*q-pp;w=u-off
+    return (T*((2*q-pt).cos()+b6*(6*q-3*pt+dp).cos()),aa*(u.cos()+cc*(2*u+arb(.2)).cos()),bb*(w.cos()+cc*(2*w-arb(.2)).cos()),jit*(4*q-arb(.7)).cos())
+def table(n):
+    ds=L/n
+    return [(ds,)+vals((arb(i)+arb(1)/2)*ds) for i in range(n)]
+def run(h,c,tb,take=()):
+    z=[ONE,Z,Z,Z];p=[Z,Z,Z];saved={0:(p.copy(),z.copy())} if 0 in take else {};sn=(PI*h).sin()
+    for n,(ds,t,a,b,k) in enumerate(tb):
+        f=c+(1-h)*a+h*b+sn*k
+        mag=(t*t+f*f).sqrt();assert mag.is_finite() and mag>0
+        th=mag*ds/2;sk=th.sin()/mag
+        if take:
+            hh=th/2;s=hh.sin()/mag;mid=qm(z,[hh.cos(),s*t,Z,s*f])
+            col=[row[0] for row in qrot(mid)];p=add(p,scale(ds,col))
+        z=qm(z,[th.cos(),sk*t,Z,sk*f])
+        if n+1 in take:saved[n+1]=p.copy(),z.copy()
+    return z[3]-(ONE/2).sqrt(),saved
+def mid_error(n):return 10*L**3/n**2
+
+C=list(map(arb,[1.5309182463509257,1.4945212349839745,1.459682475483663,1.4263656669038334,1.3945582973792816,1.3642524247067147,1.335432644215506,1.3080691008958178,1.2821142226978515,1.2575022207155182,1.2341505903830636,1.211962973106107,1.1908328472814598,1.1706476254525866,1.1512928393685051,1.1326561906664674,1.1146313254311315]))
+N=2048
+tb=table(N);E=arb(0,mid_error(N))
+rho=ONE/400
+def sign(h,c):return run(h,c,tb)[0]+E
+for j in range(16):assert abs(C[j+1]-C[j])*16<arb('.6')
+for j,z in enumerate(C):assert z<arb('1.531')-arb('.4')*j/16 and z>arb('1.114')
+# Exclude remote roots by signs; use monotonicity only near a possible crossing.
+l=arb('.845')
+f=sign(Z,l)
+for i in range(1,37):
+    t=arb('.845')+arb('.03')*i
+    g=sign(Z,t)
+    loss=L**2*arb('.03')**2/32
+    if not ((f>loss and g>loss) or (f< -loss and g< -loss)):
+        assert (g-f)/arb('.03')-L**2*arb('.03')/4>0,(i,str(f),str(g))
+    l,f=t,g
+low=arb('1.53086');high=arb('1.53099')
+assert sign(Z,low)<0 and sign(Z,high)>0
+N1=128
+for j in range(N1+1):
+    h=ONE*j/N1
+    a=min(j//8,15);w=(j-a*8)*ONE/8
+    if j%8==0 and j>0:assert abs(C[a]-C[a-1])*16<arb('.6')
+    c=C[a]*(1-w)+C[a+1]*w
+    l=sign(h,c-rho);u=sign(h,c+rho)
+    loss=arb(11)/(8*N1**2)
+    assert l+loss<0 and u-loss>0,(j,str(l),str(u))
+    assert (u-l)/(2*rho)-L**2/4*(2*rho+4/N1)>arb('.1')
+    print('C_WALL',j,l,u,flush=True)
+
+out={'time':128,'lower':str(low),'upper':str(high),'wall':str(rho)}
+data=json.dumps(out).encode()
+Path('wall.json').write_bytes(data)
+print('PROOF',json.dumps(out))
+print('DIGEST','wall.json',len(data),hashlib.sha256(data).hexdigest())
+
+"""Directed root family, macroscopic material orbit and whole initial diameter on
+the actual selected nonrigid closed torus. All turning and centering calculations use
+the same exact binary coefficients, independent of the screening quadrature."""
+import sys,math,json
+import numpy as np
+from flint import arb,ctx
+import os,hashlib
+from pathlib import Path
+ctx.prec=128
+vp=np.array([1.6352470111022877,0.914222060971791,-0.2320870607474939,-0.15341138918710653,0.9878768741037031,1.0405746525377746,0.0279666884158205,5.212008817013445,2.855208641428336,0.19998150013571186,0.34487165696918964,-0.0806102210681115,-0.034286973109827784,0.04939262481508607,6,0.005236458234369279,-0.5585982496875705,-0.03414464955079331,0.027617311787509837,0.012]);v=[arb(float(z)) for z in vp]
+T,pt,b6,dp,aa,bb,cc,pp,off,jit,rad,gain,sw,turn,m,rq,rphase,camb,free2,d=v
+M=int(vp[14]);PI=arb.pi();L=PI/2;ONE=arb(1);Z=arb(0)
+def scale(a,x):return [a*y for y in x]
+def add(a,b):return [x+y for x,y in zip(a,b)]
+def sub(a,b):return [x-y for x,y in zip(a,b)]
+def dot(a,b):return sum(x*y for x,y in zip(a,b))
+def normU(a):
+    z=sum(abs(x).upper()**2 for x in a).sqrt().upper()
+    assert z.is_finite();return z
+
+def hull(x,y):return x.union(y)
+def sq(x):
+    a=abs(x)
+    l=a.lower() if a>0 else Z
+    return hull(l*l,a.upper()**2)
+def mag(x):return (sq(x[0])+sq(x[1])+sq(x[2])).sqrt()
+def J(x):return [-x[1],x[0],Z]
+def O(x,k,t):return [-k*x[1],k*x[0]-t*x[2],t*x[1]]
+def rotate(x,c,s):return [c*x[0]-s*x[1],s*x[0]+c*x[1],x[2]]
+
+def section(q,h):
+    z=4*q-pp;u=z-off
+    ref=arb(.43);k4=4*q-arb(.7)
+    a=aa*(z.cos()+cc*(2*z+arb(.2)).cos())
+    b=bb*(u.cos()+cc*(2*u-arb(.2)).cos())
+    j=jit*k4.cos()
+    k0=(1-h)*a+h*b+j*(PI*h).sin()
+    tau=T*((2*q-pt).cos()+b6*(6*q-3*pt+dp).cos())
+    kh=b-a+j*PI*(PI*h).cos()
+    k=k0+arb('1.5335')-arb('.4')*h
+    base=k0+arb('1.11')
+    R=rad*(1+rq*(4*q-rphase).cos())
+    Rq=-4*rad*rq*(4*q-rphase).sin()
+    eta=gain*((1-ref)*aa*(z.sin()/4+cc*(2*z+arb(.2)).sin()/8)+ref*bb*(u.sin()/4+cc*(2*u-arb(.2)).sin()/8)+jit*(PI*ref).sin()*k4.sin()/4)+camb*z.cos()
+    eq=gain*((1-ref)*a+ref*b+(PI*ref).sin()*j)-4*camb*z.sin()
+
+    g=sw*(1+arb(.4)*(4*q).cos());gq=-sw*arb(.4)*4*(4*q).sin()
+    l=free2*(z+arb(.4)).cos();lq=-4*free2*(z+arb(.4)).sin()
+    A=h+arb(.2)*(PI*h).sin();Ah=1+arb(.2)*PI*(PI*h).cos()
+    return tau,k,base,kh-arb('.4'),(R,Rq,eta,eq,g*A+l*h,gq*A+lq*h,g*Ah+l,gq*Ah+lq)
+
+def mer(t,j,sec):
+    R,Rq,eta,eq,f,fq,fh,fqh=sec
+    if j in (0,4):
+        v=arb(.08) if j==0 else -arb(.08)
+        return [[Z,Z,v],[Z,Z,Z],[Z,Z,Z],[Z,Z,Z]]
+    if j==2:
+        width=PI*R-d;wq=PI*Rq
+        a=PI*t+(ONE/2-t)*d/R
+        aq=(t-ONE/2)*d*Rq/(R**2)
+    else:
+        width=d;wq=Z
+        if j==3:t=1-t
+        # increasing beta ramp and its terminal reflection
+        b=t**4*(arb(5)/2-3*t+t*t)*d/R
+        a=b if j==1 else PI-b
+        aq=(-1 if j==1 else 1)*b*Rq/R
+    s=a.sin();c=a.cos()
+    dens=1+turn*c**(2*M)
+    D=width*dens
+    Dq=wq*dens-width*turn*2*M*c**(2*M-1)*s*aq
+    m=s**3;mq=3*sq(s)*c*aq
+    ang=m*f;Q=mq*f+m*fq;H=m*fh;QH=mq*fh+m*fqh
+
+    raw=[-s*eta,-s,c];rawq=[-s*eq-c*eta*aq,-c*aq,-s*aq]
+    cs=ang.cos();sn=ang.sin()
+    v=scale(D,rotate(raw,cs,sn))
+    vq=add(rotate(add(scale(D,rawq),scale(Dq,raw)),cs,sn),scale(Q,J(v)))
+    vh=scale(H,J(v))
+    vqh=add(scale(QH,J(v)),scale(H,J(vq)))
+    return v,vq,vh,vqh
+
+def orthog(x,v,vv):
+    a=dot(x,v)/vv
+    z=sub(x,scale(a,v));l=mag(z)
+    if not l>0:return None
+    return a,l,[j/l for j in z]
+
+def part(orientation,sl,section_data,want):
+    tau,k,base,kt,sec=section_data
+    fields=[[Z,Z,Z] for j in range(4)]
+    high=grad=area=area0=Z
+    for dt,vals in sl:
+        cur=[]
+        for i in range(4):
+            prev=fields[i]
+            after=add(prev,scale(dt,vals[i]))
+            fields[i]=after
+            cur.append([hull(x,y) for x,y in zip(prev,after)])
+        X,Xq,Xh,Xqh=cur
+        v,vq,vh,vqh=vals
+        B=add([ONE,Z,Z],Xq)
+        Y=J(X)
+        W=add(B,O(X,k,tau))
+        W1=add(B,O(X,base,tau))
+        Wt=add(Xqh,O(Xh,k,tau))
+        vel=mag(v);vv=vel**2
+        assert vel>0
+        g=orthog(W,v,vv)
+        l=orthog(W1,v,vv)
+        if g is None or l is None:return
+        a,diam,p=g
+        val=vel*dot(p,sub(Wt,scale(a,vh)))
+        slope=vel*dot(p,Y)
+        grad+=dt*(vel*dot(l[2],Y))
+        high+=dt*(val+kt*slope)
+        area+=dt*vel*diam
+        area0+=dt*vel*l[1]
+    return high,grad,area,area0
+
+def grid(N):
+    out=[]
+    for j,n in enumerate((3,N//12,N,N//12,3)):
+        for i in range(n):out.append((ONE/n,(arb(i)+arb(.5,.5))/n,j))
+    return out
+
+def coverage(a,b,J,N,nodes,depth):
+    q=hull(a,b);sects=section(q,J)
+    vv=[(dt,mer(t,j,sects[-1])) for dt,t,j in nodes]
+    one=part(0,vv,sects,0);two=part(1,reversed(vv),sects,0)
+    if one is not None and two is not None:
+        return scale(b-a,add(one,two))
+    if depth==0:return None
+    c=(a+b)/2
+    left=coverage(a,c,J,N,nodes,depth-1)
+    if left is None:return
+    right=coverage(c,b,J,N,nodes,depth-1)
+    if right is None:return
+    return add(left,right)
+
+def audit(a,b,Q,N):
+    nodes=grid(N)
+    v=[Z]*4
+    for i in range(Q):
+        u=coverage(L*i/Q,L*(i+1)/Q,hull(a,b),N,nodes,2)
+        if u is None:return
+        v=add(v,u)
+    return scale(4,v)
+def good(v):
+    if v is None or not all(z.is_finite() for z in v):return False
+    return v[0]<arb('-.25') and v[1]>arb('.25') and v[2]>18 and v[2]<31
+def show(v):
+    if v is None:return
+    return [[str(z.lower()),str(z.upper())] for z in v]
+
+w=int(os.environ["AREA_WALL"])
+H=48
+res=[]
+def portion(k,j):
+    a=arb(k)/(H*2**j);b=arb(k+1)/(H*2**j)
+    Q,N=[(384,288),(640,480),(992,720)][j]
+    v=audit(a,b,Q,N)
+    row=dict(k=k,j=j,Q=Q,N=N,passed=bool(good(v)),integrals=show(v))
+    print("RANGE",json.dumps(row),flush=True)
+    res.append(row)
+    if row["passed"] or j==2:return
+    portion(2*k,j+1);portion(2*k+1,j+1)
+portion(w,0)
+data=json.dumps(res).encode()
+Path('bands.json').write_bytes(data)
+print('DIGEST','bands.json',len(data),hashlib.sha256(data).hexdigest())
+
+"""Read the original 48 whole-time outputs; no quadrature is repeated."""
+import hashlib,subprocess,json,zipfile,io
+from pathlib import Path
+from flint import arb,ctx
+ctx.prec=128
+parent="repos/Rogerhu12/math-research-public/actions"
+def gh(x):
+    return subprocess.check_output(["gh","api",parent+x])
+run="48617514227"
+art=json.loads(gh("/runs/"+run+"/artifacts?per_page=100"))["artifacts"]
+assert len(art)==48
+items=[]
+for j in range(48):
+    a,=[z for z in art if z['name']=="larger-thick-torus-form-variation-%d-"%j+run]
+    b=gh("/artifacts/%d/zip"%a["id"])
+    with zipfile.ZipFile(io.BytesIO(b)) as f:
+        raw=f.read('bands.json');src=f.read('source.py')
+    rows=json.loads(raw)
+    leaves=[];passed=True
+    for t in rows:
+        if not t['passed']:continue
+        i=t['j'];k=t['k']
+        assert k//(2**i)==j
+        leaves+=list(range(k*2**(2-i),(k+1)*2**(2-i)))
+        v=t['integrals']
+        assert arb(v[0][1])<arb('-.25') and arb(v[1][0])>arb('.25') and arb(v[2][0])>18 and arb(v[2][1])<31
+    out=dict(word=j,passed=sorted(leaves)==list(range(j*4,j*4+4)),rows=len(rows),sha=hashlib.sha256(raw).hexdigest(),source=hashlib.sha256(src).hexdigest())
+    print("LEAF",json.dumps(out),flush=True);items.append(out)
+assert len(set(z['source'] for z in items))==1
+b=json.dumps(items).encode();Path('closed.json').write_bytes(b)
+print("DIGEST","closed.json",len(b),hashlib.sha256(b).hexdigest())
+assert all(z["passed"] for z in items)

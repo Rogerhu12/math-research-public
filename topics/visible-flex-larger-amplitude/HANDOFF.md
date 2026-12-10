@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: d10514e7e1d4221739c8d6dbcd2e606932d21ef5
+Latest README comparison: 6a586177df7eafdbfe449072380220fe4bb129d3
 
 [Previous full handoff](https://github.com/Rogerhu12/math-research-public/blob/734c8d4a53e35569751dd97f7314d2633c071c3d/topics/visible-flex-larger-amplitude/HANDOFF.md) and [current result index](results.md). R1600 has the frozen initial D4 sphere with $D_0<3.28$, known initial reach, and a $.664$ displacement conditional on reaching its adjacent intrinsic mirror. R1601 gives the whole-metric development thresholds. R1604/R1606 give actual elliptic polar disks and true interface traces. R1610 permits both boundary harmonics; R1614 bounds the true horizontal disk's reach above $.5509$. R1594 and the R1588 polar-stroke sphere remain separate physical inputs.
 
@@ -27,3 +27,5 @@ Latest README comparison: d10514e7e1d4221739c8d6dbcd2e606932d21ef5
 The fixed full metric between the true R1600 polar caps and the waist, all-time global normal injectivity after gluing, and same-input mesh convergence remain open. The broad R1607 torus has its complete normal tube by R1625 and still needs the two pointwise Gram entries. The free R1594 caps still need a matching thick middle at the same stroke.
 
 [R1627](results/R1627-the-entire-strong-waist-needs-delayed-curvature-recovery-even-with-a-free-pole.md) requires delayed curvature recovery on the complete R1383 long waist, even for a free regular pole. A circular realization of the excluded metric has a full .44 tube. [Entire polar fields and two-axis developments](notes/2026-12-10-r1627-static-stresses-and-whole-position-fields.md) miss the same-metric test and high-amplitude closure.
+
+[R1628](results/R1628-exact-material-area-form-on-the-thick-broad-quarter-screw.md) proves that **every** registration of the original broad endpoints has common-metric spectral error $>.0035$. A corrected closed torus movie has the exact pointwise area form, all-time reach $>.1D_0$, marked motion $>.20827D_0$ and image separation $>.08167D_0$. [Center curve changes and signed variation](notes/2026-12-10-r1628-physical-areas-and-directed-variation.md) leave the two remaining strain components uncontrolled.
