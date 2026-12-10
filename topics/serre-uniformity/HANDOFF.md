@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：979522bf4b3dc3cdcd3c1cdda1de485e2f6a0fa1。
+最近读过 README 的提交：1d4b7eed933432c41512200b734421bf294f0f47。
 
 ## 近期已证明
+
+- **R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine**（已证明）：[完整证明](results/R2119-the-last-dyadic-cubic-witness-branch-is-exactly-gaussian-valuation-nine.md)。高斯域且 U=1，原二标三次扩张在 2 分歧当且仅当 v₂J=9。此前用类数的有效上界只在虚二标符号且 v₂J=9 时需要，其余输入均有有效三循环 r≪√D。
 
 - **R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field**（已证明）：[完整证明](results/R2119-the-exact-dyadic-test-for-quadratically-many-even-sign-rankin-zeros-in-an-original-neighbour-field.md)。任意原 K。二标主系列扭的正号旋转数精确为 0、2(p+1)/3 或 (p+1)/2−2。惰二须三惯且二标未分歧，歧二须 K=Q√−d 的 d 奇且 v₂(J−1728) 偶。两支各迫二次数量的至少二阶中心零，后者已在半次数邻域。
 
@@ -24,10 +26,8 @@
 
 - **R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime**（已证明）：[完整证明](results/R2119-the-real-two-division-sign-at-seven-and-nineteen-and-a-necessary-external-eisenstein-prime.md)。实际 K=M、无正奇阶 1728 接触、偶极阶。二标符号为 M 或 Q√3，后者在 7、19 处都迫使自同态环判别式 −12 和局部 [Jb]=[2]。中央外支撑为空则分母对数至少为 p^{1/16−ε}(1+X) 的常数倍。整 J 在两种符号下均须有外素，分裂者 ≥p²/4。
 
-- **R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part**（已证明）：[完整证明](results/R2119-the-combined-contact-mass-across-all-eisenstein-depths-with-an-actual-fourth-order-part.md)。实际 K=M、V>1 的任意已达层合积 P，正接触满足 UV≫εP^{2(√e+e^{2/3})/3−ε}。扣除所有所选系数素仍超一次。若 V≤P^{2√e−ε} 则 U≫εP^{2e^{2/3}/3−ε}。与 V=1 合并对所有 M 层给全支撑平方界。
-
 ## 当前缺口和工作文件
 
-比较可指定局部型和可指定全局新形式两种结论，争取在同一原域内限定携带中心零的全局系统。
+在一般旋转域上比较尖点与高斯分支的二进特征提升，区分可约与不可约的全局剩余系统。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
