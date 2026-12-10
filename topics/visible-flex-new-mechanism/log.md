@@ -17,7 +17,12 @@ The linked archive preserves every prior entry and its earlier archive links. Ne
 - All 1180 physical shape columns pass the complete derivative gate at 6.40e−10; artifact16365061617 preserves the loads and actual meshes below5MB.
 - These are finite nonlocal prices, not a continuous obstruction or a new common-g family; the physical endpoint is unchanged.
 
-### 2026-12-10 04:30 UTC — preserve the failed reference gate and diagnose its source
+### 2026-12-10 — preserve the failed reference gate and diagnose its source
 - 48470709929 failed the 511-angle second-jet integral identity at .000674906 before any candidate result; no reference budget changed.
 - The successor checks actual position jets and new periodic quadrature refinements with two radial steps, retaining the original 2e−5 gate.
 - Native replacement48471465378 completed real dual pulls and rule checks before retiring48436649078; 20-minute actual synchronization continues.
+
+### 2026-12-10 04:32:06 UTC — new joint physical energy and material-metric correction
+- Exact2e7 background and all three82e97 maps stay explicit; 1180 new physical increments use complete six-jet composition and full mean derivatives.
+- Nonlocal energy rows and both metric eigenvalues share one declared maximum objective, while all actual physical constraints are repriced and all candidates persisted.
+- A separate fixed-rim geodesic-curvature diagnostic and final independent grids prevent transferring another branch’s exact metric or tube assertions.
