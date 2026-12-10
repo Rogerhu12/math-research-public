@@ -1,0 +1,8 @@
+{
+  "source_commit": "cafdbbe52f03c2a90d1c57a8a9995be15ccae269",
+  "retained_current_manifest": "results/runs/48499619982/extension-1-read-H080-sync657-615-verified-solver-error/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 1682,
+  "tracked_directory_before_bytes": 197821073,
+  "registry_sha256": "df93d7cc8dd1c0b857d7c84e648aae8188819d6b16e2577bcce1b5b52242beef"
+}
