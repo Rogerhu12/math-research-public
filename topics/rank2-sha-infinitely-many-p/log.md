@@ -339,3 +339,5 @@
 2026-12-10 11:40:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1590补证：Independent period translates and the actual residue transform。原积分的不同周期平移在亚纯标架线性独立。原普通一导的任意精度由真留数重构，首位只需2p−1阶。完整源稿已逐字收录正式证明。
 
 2026-12-10 11:40:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1590补证：The exact primitive orbit rank for one bounded lift system。每层h≥4，一组小于p^(h+1)的整代表使本原及平凡投影的迹矩阵秩为(p−1)²p^(h−2)/6加通常主部有限指示量；双素数表另给代数数域秩。完整源稿已逐字收录正式证明。
+
+2026-12-10 11:40:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1592补证：Simultaneous sublinear ranks for many study primes。固定j零有限族在同一批不少于X^(1−o(1))个普通研究素数上同时满足原次线性界，常数可任意接近e^(−γ)/2。完整源稿已逐字收录正式证明。

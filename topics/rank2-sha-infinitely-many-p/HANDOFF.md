@@ -43,3 +43,9 @@ R1590 的原始积分平均已给定一组小整数代表的精确局部秩。�
 每层h≥4，一组小于p^(h+1)的整代表使本原及平凡投影的迹矩阵秩为(p−1)²p^(h−2)/6加通常主部有限指示量；双素数表另给代数数域秩。[完整证明](results/R1590-the-connected-trace-defect-and-the-raw-euler-primitive.md)。
 
 实际同步：2026-12-10 11:40:48 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e66c130c1c8e059cb13e7db6760a4821f7262628**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1592补证：Simultaneous sublinear ranks for many study primes
+
+固定j零有限族在同一批不少于X^(1−o(1))个普通研究素数上同时满足原次线性界，常数可任意接近e^(−γ)/2。[完整证明](results/R1592-sublinear-ranks-of-the-original-residual-selmer-groups.md)。
+
+实际同步：2026-12-10 11:40:50 UTC，Actions run 48537771192 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **7ebb4cefa05b8064ebfb879e42f09c40eea0876b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
