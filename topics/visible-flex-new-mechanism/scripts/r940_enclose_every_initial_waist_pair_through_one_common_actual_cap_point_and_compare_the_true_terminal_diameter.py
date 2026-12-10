@@ -436,7 +436,119 @@ def certified_transformed_paths(height,parse_fiber,radial,primitive,R,squared=No
                 val+=2*R*(chord/(2*R)).asin()
             ans.append(None if val is None else val.upper())
         return ans
+    lengths.point_boxes=points
     return lengths
+
+def projected_paths_on_the_retained_positions(graph,point_box,stage,R):
+    from itertools import combinations
+    from scipy.spatial import cKDTree
+    data={};material=[];boxes=[];index={}
+    for layer in graph['stages']:
+        for path in layer.get('supporting_paths',[]):
+            for xy,(p,e) in zip(path['material_points'],path['integer_world_boxes']):
+                key=(float(xy[0]),Fraction(xy[1])%1)
+                if key in index:continue
+                index[key]=len(material);material.append(key)
+                boxes.append(point_box(tuple(p),int(e),int(path['coordinate_unit']))[stage])
+    if len(boxes)<2:return data,dict(unresolved='no saved material positions')
+    X=np.array([[float(a.mid()) for a in v] for v in boxes]);r=float(R.mid());tree=cKDTree(X)
+    pairs=tree.query_pairs(2*np.sqrt(3)*r*.99999,output_type='ndarray')
+    lb,rb=pairs.T;ch=X[rb]-X[lb];length=np.linalg.norm(ch,axis=1);valid=length>1e-7
+    lb=lb[valid];rb=rb[valid];length=length[valid];ch=ch[valid];E=ch/length[:,None]
+    witnesses=[[(-1,0)]*len(length) for _ in (0,1)];alpha=np.ones((2,len(length)))
+    _,near=tree.query(X,k=min(13,len(X)));unit=1<<18
+    for i in range(len(X)):
+        J=near[i,1:];V=X[J]-X[i];l=np.linalg.norm(V,axis=1);good=(l>1.e-7)&(l<.86*r)
+        J=J[good];V=V[good];l=l[good]
+        if not len(J):continue
+        for side,h in ((0,lb),(1,rb)):
+            active=np.flatnonzero(h==i)
+            if not len(active):continue
+            d=(1.-2*side)*E[active];dot=d@(V/l[:,None]).T;pen=l/(2*r)
+            v=np.sign(dot)*np.maximum(0.,abs(dot)-pen*np.sqrt(np.maximum(0.,1-dot*dot)/(1-pen*pen)))
+            loss=np.sqrt(np.maximum(0.,1.-2*v*dot+v*v))+abs(v)*pen
+            j=np.argmin(loss,axis=1);k=np.arange(len(j))
+            alpha[side,active]=np.minimum(1.,loss[k,j])
+            num=np.rint(unit*v[k,j]*length[active]/l[j]).astype(int)
+            for q,n,a in zip(active,J[j],num):witnesses[side][q]=(int(n),int(a))
+    cost=np.full(len(length),np.inf);short=length<2*r
+    cost[short]=2*r*np.arcsin(length[short]/(2*r))
+    allowance=r*np.sum(np.sqrt(3.+alpha*alpha)-alpha,axis=0)
+    ok=length<allowance;mid=np.sqrt(1.+(length/(2*r))**2)/2
+    active=ok&(mid<1.);cost[active]=np.minimum(cost[active],4*r*np.arcsin(mid[active]))
+    lens=np.zeros(len(length));good=np.ones(len(length),dtype=bool);N=12
+    t=length/r;split=t*(t+2*alpha[1])/(2*(t+alpha[0]+alpha[1]))
+    for g,h in ((alpha[0],split),(alpha[1],t-split)):
+        for k in range(N+1):
+            x=h*k/N;den=2-np.sqrt(1+x*x+2*g*x);good&=den>0.
+            lens+=(r*h/N)*(.5 if k in (0,N) else 1.)/np.maximum(den,1.e-10)
+    cost[good]=np.minimum(cost[good],lens[good]);ok=np.isfinite(cost)
+    ii=np.flatnonzero(ok);edge={(int(lb[j]),int(rb[j])):int(j) for j in ii}
+    g=csr_matrix((np.r_[cost[ok],cost[ok]],(np.r_[lb[ok],rb[ok]],np.r_[rb[ok],lb[ok]])),shape=(len(X),len(X)))
+    rim=[i for i,z in enumerate(material) if z[0]==0.]
+    di,prev=dijkstra(g,directed=False,indices=rim,return_predecessors=True)
+    cache={};far_used=set();ordered_used=set();extra_cert=[]
+    def norm(row):
+        lo=[max(arb(0),abs(a).lower()) for a in row];hi=[abs(a).upper() for a in row]
+        l=max(arb(0),sum((a*a for a in lo),arb(0)).lower()).sqrt().lower()
+        u=sum((a*a for a in hi),arb(0)).upper().sqrt().upper()
+        return hull(l,u)
+    def true_edge(i,j):
+        if i>j:return true_edge(j,i)
+        if (i,j) in cache:return cache[i,j]
+        k=edge[i,j];D=[b-a for a,b in zip(boxes[i],boxes[j])];c=norm(D);cu=c.upper();root2=2*R
+        result=2*R*(cu/root2).asin() if cu<root2 else None;factors=[]
+        if c>0:
+            for side,p in ((0,i),(1,j)):
+                n,coeff=witnesses[side][k]
+                if n<0:factors.append(arb(1));continue
+                q=ar(Fraction(coeff,unit));T=[a-b for a,b in zip(boxes[n],boxes[p])]
+                scale=1-2*side
+                a=(norm([scale*v-q*w for v,w in zip(D,T)])+abs(q)*norm(T)**2/(2*R))/c.lower()
+                factors.append(min(arb(1),a.upper()))
+            a,b=factors
+            def reach(a):return R*((3+a*a).sqrt()-a)
+            S=((1+(cu/(2*R))**2).sqrt()/2).upper()
+            if cu<(reach(a)+reach(b)).lower() and S<1:
+                upper=4*R*S.asin();result=upper if result is None else min(result.upper(),upper.upper())
+            total=arb(0);L=cu/R;split=L*(L+2*b)/(2*(L+a+b))
+            for g,h in ((a,split.upper()),(b,(L-split).upper())):
+                for j0 in range(N+1):
+                    x=h*j0/N;den=2-(1+x*x+2*g*x).sqrt().upper()
+                    if not den>0:total=None;break
+                    total+=R*h/(N*den*(2 if j0 in (0,N) else 1))
+                if total is None:break
+            if total is not None:result=total if result is None else min(result.upper(),total.upper())
+        cache[i,j]=None if result is None else result.upper()
+        if result is not None:
+            ordered_used.add((i,j))
+            if not cu<2*R:
+                cert=dict(endpoint_materials=[[material[n][0],str(material[n][1])] for n in (i,j)],
+                          chord=out(c),length_upper=out(result)[1],calibrating_neighbor_data=[])
+                for side,n in ((0,i),(1,j)):
+                    h,num=witnesses[side][k]
+                    cert['calibrating_neighbor_data'].append(None if h<0 else [material[h][0],str(material[h][1]),num,unit])
+                extra_cert.append(cert)
+            if c.lower()>2*R:far_used.add((i,j))
+        return cache[i,j]
+    saved=[]
+    for u,v in combinations(range(len(rim)),2):
+        source=rim[u];target=rim[v]
+        if not np.isfinite(di[u,target]):continue
+        ids=[target]
+        while ids[-1]!=source:
+            p=int(prev[u,ids[-1]])
+            if p<0 or len(ids)>len(X):raise ArithmeticError('invalid finite material projection path')
+            ids.append(p)
+        seq=[true_edge(i,j) for i,j in zip(ids,ids[1:])]
+        if any(x is None for x in seq):continue
+        val=sum(seq,arb(0)).upper();key=tuple(sorted((material[source][1],material[target][1])))
+        data[key]=val
+        saved.append(dict(ends=list(map(str,key)),materials=[[y,str(v)] for y,v in (material[i] for i in ids)],length_upper=out(val)[1]))
+    return data,dict(reused_true_material_nodes=len(X),waist_nodes=len(rim),certified_waist_pairs=len(data),
+                     retained_certified_edges=len(ordered_used),retained_edges_reaching_beyond_two_R=len(far_used),
+                     maximum_edge_above_two_R=max((float(norm([b-a for a,b in zip(boxes[i],boxes[j])]).upper()) for i,j in far_used),default=None),
+                     extra_projection_edge_certificates=extra_cert,actual_fixed_material_paths=saved)
 
 def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=None,table_output=None,panels=4096,quarters=256,ndirs=48):
     # Values for the signed full-movie initial image and its actual attained height replacement.
@@ -465,6 +577,14 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=N
             else:costs=[ar(Fraction(row['integer_cost'],row['cost_unit'])),height_path_upper(row,primitive,R)]+(probe(row) if probe else [])
             for j,l in enumerate(costs):
                 if l is not None and (prev[j] is None or l.upper()<prev[j].upper()):prev[j]=l
+    projected={}
+    if probe is not None:
+        new,projected=projected_paths_on_the_retained_positions(graph,probe.point_boxes,3 if squared is not None else 2,R)
+        slot=len(labels)-1;improved=0
+        for key,v in new.items():
+            old=paths.setdefault(key,[None]*len(labels))
+            if old[slot] is None or v.upper()<old[slot].upper():old[slot]=v;improved+=1
+        projected['strictly_improved_or_additional_paths']=improved
     unit=1<<36;P=4*quarters;nb=2*P
     def lower(x):
         a=int(np.floor(float(x.lower())))
@@ -528,6 +648,6 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=N
                                 all_excluded=bool(np.all(ok)),least_lower=item(worst),largest_lower=item(bestbin),
                                 surviving_phase_cells=np.flatnonzero(~ok).tolist()))
     return dict(conditional_reach=out(R),actual_terminal_perimeter=out(term),actual_initial_perimeter=out(initial),
-                normalized_arclength_drift=out(drift),fixed_material_paths=len(keys),data=reports)
+                normalized_arclength_drift=out(drift),fixed_material_paths=len(keys),projection_paths=projected,data=reports)
 
 if __name__=='__main__':main(*(Path(v) for v in sys.argv[1:4]))
