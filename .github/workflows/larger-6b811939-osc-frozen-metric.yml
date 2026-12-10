@@ -1,4 +1,4 @@
-name: Build and test one-sided-curvature S4 caps using actual inward-parallel data
+name: Test true signed rolling centers and selected S4 macro material clocks
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,10 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {driver: quarter_screw_inward_center_convex_cap_screen.py, args: '64 12 11', word: inwardDualAndVisibility}
-          - {driver: quarter_screw_true_outer_ball_implicit_fill.py, args: '48 27 0', word: finiteOuterHalf}
-          - {driver: quarter_screw_true_outer_ball_implicit_fill.py, args: '56 31 1', word: calibratedOuter65}
-          - {driver: quarter_screw_true_outer_ball_implicit_fill.py, args: '64 35 2', word: calibratedOuter90}
+          - {driver: quarter_screw_opposed_centers_true_labeled_search.py, args: '40 8 9 0', word: signedActual1}
+          - {driver: quarter_screw_opposed_centers_true_labeled_search.py, args: '48 9 11 1', word: signedActual2}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -59,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('ee1417b1d4f6b1036182c5f502d54d98313884a3',3494),('7c819b27ea5a51983dd3de464513fd885fc5fe5c',8009)]:
+          for oid,size in [('76baf0fe637e44aead53d5129f3b3be7725a1ebf',7922),('2a57c6c369844303e4523aca43a27f111c8ce769',16818),('5aefa924909f71406dbfb9615bc845847908d2c3',9493),('97a5978a3e2b52278361ff0699338030e472bdf8',6733),('8022849f9d046ecd8b6df86ca257bf637104b27b',3344)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -84,7 +82,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-actual-inward-parallel-and-smooth-power-fill-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-signed-center-real-labels-and-changed-clocks-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
