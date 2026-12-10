@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 62320f136ff0ae18dde877d2164f2a5524c96dbd
+Latest README comparison: c87b6900a35197db7b5494e045bf6aa219f4f7d3
 
 [Earlier R1584–1606 results, correct signs and outstanding obligations](https://github.com/Rogerhu12/math-research-public/blob/d34034e17f1bbc91dd715a84f07e5de1bd315366/topics/visible-flex-larger-amplitude/HANDOFF.md) and [full result index](results.md). R1600 is the frozen thick D4 sphere with true initial diameter <3.28; the material relabelling earns .664 only via a true path to the adjacent mirror. R1601 gives full residual/tube thresholds. R1604 and R1606 control the actual elliptic caps and spatial interfaces. R1605 excludes polynomial curvature clocks of every degree. R1594 remains open with changed polar data; R1612 excludes the R1599 hard upper disk.
 
@@ -31,3 +31,5 @@ Latest README comparison: 62320f136ff0ae18dde877d2164f2a5524c96dbd
 [R1619](results/R1619-exact-area-between-every-two-latitudes-on-a-thick-closed-movie.md) preserves the exact area between every two latitudes, pointwise angular speed, zero shear circulation, three open isometric pieces, full tube and material chord on R1600. The previous energy prescription gives a strict total area excess. [Physical positions with measured two-jets](notes/2026-12-10-r1619-true-rim-and-physical-position-fields.md) fit the cap rim closely but still miss the interior Gram test.
 
 [R1617](results/R1617-the-broad-quarter-screw-torus-has-a-uniform-focal-radius.md) proves that both principal curvatures of the complete broad R1607 torus stay below $3.345000000001$ in magnitude at every time. Its true initial diameter is below $2.974994684$, so its uniform focal radius exceeds $.100488D_0$ and the same four material marks move more than $.20827D_0$. [The two actual normal endpoints and full-metric ring trials](notes/2026-12-10-r1617-focal-radius-and-material-ring-development.md) leave global normal injectivity and two fixed Gram entries open.
+
+[R1623](results/R1623-a-spectral-balance-and-a-minimum-travel-length-for-the-short-waist.md) excludes a monotone transition to a round intrinsic polar cap by s=.023 on R1383's short belt via a full angular balance, without assuming spatial symmetry of the cap. [Free whole-disk positions](notes/2026-12-10-r1623-global-polar-position-fields.md) on R1600 improve the terminal wall error to about .00112, not ppm.
