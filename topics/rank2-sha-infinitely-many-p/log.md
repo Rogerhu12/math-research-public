@@ -417,3 +417,5 @@
 2026-12-10 01:44:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565补证：An integral measure on the physical division grid and six genuine quadratic trace sections。全层原Q_n严格push为α²Q_{n−1}，故p²/(Gα²)B是完整整测度。用原N19旧translate校准物理点为étale；n=2真实二阶由V×V推前的rank6阶层上六条指定截面读取，未将小秩当非零。完整源稿已逐字收录正式证明。
 
 2026-12-10 01:44:37 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1565补证：Wrapped opposite-prime traces and the exact critical archimedean scale。保ratio回绕权的两次真wild迹使对侧亏至多2位；α²立方根缩放入固定F_*。按同一f_a实际有限字母压组使全复高度O_p(p^(n/2))，原系数零恰使K中归一整数列落有限格；这是临界等价而非矛盾。完整源稿已逐字收录正式证明。
+
+2026-12-10 01:44:40 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1566补证：The positive first-wild matrix and its exact fixed-conductor correction。同一ψ225全旧标的首wild中心值是p阶正半定循环矩阵的非平谱；总质量须保原导子降低修正。首层全零准确等价H0=−B(A/p²)/p，真有理线有正极限，但尚未证明横向误差不达此等号。完整源稿已逐字收录正式证明。

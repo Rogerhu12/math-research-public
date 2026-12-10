@@ -21,3 +21,9 @@
 保ratio回绕权的两次真wild迹使对侧亏至多2位；α²立方根缩放入固定F_*。按同一f_a实际有限字母压组使全复高度O_p(p^(n/2))，原系数零恰使K中归一整数列落有限格；这是临界等价而非矛盾。[完整证明](results/R1565-cubic-companion-families-and-quadratic-conditions-on-the-original-ordinary-period.md)。
 
 实际同步：2026-12-10 01:44:37 UTC，Actions run 48450849395 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **504a9ef87358b07ad5f43e38c277e39c4d8bfd3f**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1566补证：The positive first-wild matrix and its exact fixed-conductor correction
+
+同一ψ225全旧标的首wild中心值是p阶正半定循环矩阵的非平谱；总质量须保原导子降低修正。首层全零准确等价H0=−B(A/p²)/p，真有理线有正极限，但尚未证明横向误差不达此等号。[完整证明](results/R1566-heights-and-galois-orbits-of-the-original-torsion-theta-values.md)。
+
+实际同步：2026-12-10 01:44:40 UTC，Actions run 48450849395 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **e1ca2f85fdc260ac5a353d6cb603a1c129ccbf2b**；相对前次已读提交，根 README 与本课题 README diff 均为空。
