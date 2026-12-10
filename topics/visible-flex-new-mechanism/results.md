@@ -269,3 +269,5 @@
 - R940 已证明：[同一新初形的高度剖面与直径](results/R940-an-integrated-height-profile-can-lengthen-initial-marked-routes-with-a-shared-new-comparison-metric-and-a-rigorous-reflected-diameter-bound.md)。累计剖面系数保全初径上界，可联动全部时相三Gram与初态路径。
 
 - [半径与材料同取1/8、再移法向平行层](results/R940-a-registered-radius-eighth-and-a-continuous-parallel-profile-lower-the-metric-error-on-the-same-initially-induced-torus.md)。固定初g在441时的独网上侧误差 .91000600→.88958242；随后同一439时网 .89048951→.88841234，调和误差 .13749799→.13602257，面积对数峰 .00179552→.00086401。末物双材幅>.30087562/.56906821D₀、去标幅>.10882496，几何见证最坏焦比 .99863360。该末物全时法管及同g精化待证。
+
+- R940 已证明：[层价端点式](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)：同一正核保六行支撑价，交点出生处可导并可回到非平滑实价。
