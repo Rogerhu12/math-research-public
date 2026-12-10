@@ -57,7 +57,7 @@ jobs:
           cd "$RUNNER_TEMP/osc-frenet"
           python - <<'PY'
           import subprocess,os,pathlib,json,hashlib,base64
-          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('8775ea8d186c49a89f9aa85958e480d0a9c935e7',7791)]:
+          for oid,size in [('3cfc8486532e14e269a2ab4260d34d2a52c8ef6a',9551),('2f5a872c79a954910140f8e2569702f8cdb1cdab',9990),('ffd49c9e4da9c7549f4360dca9babe57a80ea6f3',8239)]:
               meta=json.loads(subprocess.check_output(['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/git/blobs/'+oid]))
               assert meta['size']==size<100000
               b=base64.b64decode(meta['content'])
@@ -99,7 +99,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: osc-s4-opposite-true-paths-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
+          name: osc-s4-opposite-directed-norm-${{ matrix.word }}-${{ github.run_id }}-${{ github.run_id }}
           path: ${{ runner.temp }}/osc-frenet/runtime/
           if-no-files-found: warn
           retention-days: 30
