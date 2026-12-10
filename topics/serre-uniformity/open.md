@@ -8,6 +8,8 @@
 
 ## 已付的新消费者
 
+**R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes**（已证明）：[完整证明](results/R2119-two-rotated-six-term-operators-force-an-integral-j-at-large-full-cubic-own-primes.md)。原满normalizer、满Cartan惯性、own-p缺陷3/6：全部p>37，完整实际三次角色族只要逐一满足Pi准确稳定/误差门或另有真秩零商，则原j必整数。p≡5(mod12)只需匹配c₃；p≡11(mod12)至多c₃和c₂c₃。两个固定六项旋转的Newton斜率互不相交，30列右乘adjugate造非零Laurent C、次数宽≤56；真q处torus特征行须support≤56却≥ceil(2p/3)，故p>83矛盾。53/71由已付9|n维数论证，41/47/59/83由单次公库Actions全圆整数norm-gcd证书排全部q>p+1；无选频率或换剩余嵌入。覆盖浅三次3∥n并合并此前9|n整性，不把两者重计为不同原点覆盖。仍未排整j或全部导子范围。
+
 此前完整页面保存在[2026-12-08-open-before-full_cubic_character_family_integrality_when_n_is_divisible_by_nine-376357dd560f.md](notes/2026-12-08-open-before-full_cubic_character_family_integrality_when_n_is_divisible_by_nine-376357dd560f.md)；未付量词均保留。
 
 **R2119-integrality-from-the-matched-cubic-eigenspaces-of-the-original-full-inertia-twist**（已证明）：[完整证明](results/R2119-integrality-from-the-matched-cubic-eigenspaces-of-the-original-full-inertia-twist.md)。满三次/六次own惯性且p≡8(mod9)：对每个实际s≡1(mod3)匹配cuspidal类型有真非零中央值，即原j为整数；每真导子通过已付Pi稳定/误差门即可。p≡17(mod36)仅需匹配a₃、另一类a₂任大；p≡35(mod36)至多a₃与a₂a₃。固定原CM-order的整Brandt算子替换给全族角色同时非零，故单一a₃情形的任大替换素数组合在删除有限例外之前即整。全Mellin投影Πη秩一位于阶3旋转平凡奇块，而六项算子奇左核唯一可能线在非平凡块，得同一原分母剩余域矛盾。无局部depth、类数或原分母限制；整j与任大全部匹配导子仍未排除。
