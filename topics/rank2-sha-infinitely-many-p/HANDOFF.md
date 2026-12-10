@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：60ea17e961ec04b2b8da1846045ea20d3b997073
+最近读过的提交：4ac821919a4ee310082d79a67776c3b5fd84ffdd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -100,3 +100,7 @@ p>37时原普通类群标量商的第三、五等奇数位各取两份，精确�
 ### R1601补证：The primitive reference point on the original neighbor orbit
 
 惯性进行类的参考Heegner点本原，目标点的实际Mordell–Weil指数为有限伴随群半长。[完整证明](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md)。
+
+### R1601补证：The fixed Waldspurger periods of both old differentials
+
+在同一个旧环面和固定角上，参考微分首项非零，目标微分首项严格为零。[完整证明](results/R1601-two-original-heegner-points-on-a-single-cubic-twist-line.md)。

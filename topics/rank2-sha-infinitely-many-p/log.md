@@ -425,3 +425,5 @@
 2026-12-10 13:01:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1603。普通指定平凡驯角的原一导在全部精度由一条对侧同源的非零核和固定整微分序列计算。
 
 2026-12-10 13:04:43 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：The primitive reference point on the original neighbor orbit。惯性进行类的参考Heegner点本原，目标点的实际Mordell–Weil指数为有限伴随群半长。
+
+2026-12-10 13:04:48 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1601补证：The fixed Waldspurger periods of both old differentials。在同一个旧环面和固定角上，参考微分首项非零，目标微分首项严格为零。
