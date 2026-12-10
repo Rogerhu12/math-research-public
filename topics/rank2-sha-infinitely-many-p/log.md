@@ -285,3 +285,5 @@
 2026-12-10 10:00:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1586补证：Polynomially many exact index windows for the fixed 89 division field。用固定89除点域的Chebotarev–Bombieri–Vinogradov，同时结算多项式多个89d变动指数窗；大公因子侧原全尺寸支撑排除给出准确相对权。仍非整体上界降幂。完整源稿已逐字收录正式证明。
 
 2026-12-10 10:05:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1585补证：Compatible generators and the ordinary Hermite character at every place。积分归一后得到J/I到分裂主部的规范同构。各窗唯一短代表P_N，cH(P_N)全分母精确、分子余数在模B_N下兼容。复逐项绝对和仅指数增长。尚缺分数部分的额外估计。完整源稿已逐字收录正式证明。
+
+2026-12-10 10:05:44 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1584补证：An exact capacity for the finite sum of first primitives preserving the native first term。在单个数域以有限个一阶原函数修正原R/k²，原生首导不变。非原生各位全尺寸无分子，付过原比较的原生坏位二次极限恰τ，简单零各尺寸均排。新矩阵依L，主项恰等已知必要成本。完整源稿已逐字收录正式证明。

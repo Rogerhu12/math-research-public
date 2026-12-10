@@ -27,3 +27,9 @@
 积分归一后得到J/I到分裂主部的规范同构。各窗唯一短代表P_N，cH(P_N)全分母精确、分子余数在模B_N下兼容。复逐项绝对和仅指数增长。尚缺分数部分的额外估计。[完整证明](results/R1585-the-exact-second-difference-lattice-of-the-original-ordinary-logarithm.md)。
 
 实际同步：2026-12-10 10:05:41 UTC，Actions run 48521334118 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **9b982d9b15809075cc2deb632154456d18f8ea59**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1584补证：An exact capacity for the finite sum of first primitives preserving the native first term
+
+在单个数域以有限个一阶原函数修正原R/k²，原生首导不变。非原生各位全尺寸无分子，付过原比较的原生坏位二次极限恰τ，简单零各尺寸均排。新矩阵依L，主项恰等已知必要成本。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
+
+实际同步：2026-12-10 10:05:44 UTC，Actions run 48521334118 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **989e5e11f03bdfce6104b20e4886589613e0ac99**；相对前次已读提交，根 README 与本课题 README diff 均为空。
