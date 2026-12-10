@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 5bb89871b1928fcc4ba137a32fd1787f3cfca11c
+Latest README comparison: 3579b08d9306ecf77161747b760b896def96be05
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/995023b0ba3b83892dfba3639e0a0fb42768c31e/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -41,3 +41,5 @@ Latest README comparison: 5bb89871b1928fcc4ba137a32fd1787f3cfca11c
 [R1670](results/R1670-four-short-rays-and-the-cost-of-four-simultaneous-tangent-planes.md) excludes every closure of a four-ray aperture at $2.20\le a/\rho\le2.255$ with the specified alternating far directions and positions, independently of floor depth or metric symmetry. The key is simultaneous separation of four entire geodesic disks.
 
 [R1672](results/R1672-the-two-far-normal-balls-and-an-oblique-geodesic-projection.md) forces intrinsic distance above $4.53\rho$ after two arbitrary meridian continuations of length $.75\rho$ to $1.04\rho$ under the far-mark assumptions. It uses the two original empty balls and the actual transverse geodesic displacement.
+
+[R1669](results/R1669-an-angular-integral-forces-a-wide-collar-before-a-radial-cap-can-turn-elliptic.md) uses the second angular moments to delay positive curvature by $1.06\rho$ under explicit rim bounds. On the next $1.22\rho$ of a radial filling, angular separation $\pi/2.9$ forces a chord of at least $2\rho$. [Shorter entrance](notes/2026-12-10-r1669-rim-moments-and-the-short-entrance.md).
