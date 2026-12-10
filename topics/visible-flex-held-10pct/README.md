@@ -42,6 +42,12 @@ $D$、$\delta_{\rm mat}$、$\delta_{\rm E}$、reach 的定义，都与 `topics/v
 
 开工前先核对文献与本仓库现状，把结果写进 HANDOFF。数据按根 README 规矩第 15 条处理，不要把大数组、网格或渲染图读进对话。若得到满足条件的解，把参数、脚本和复现方法写在 HANDOFF 开头。
 
+## 工作范围（作者要求，2026-12-10 起）
+
+作者原话：“不要做一些对完成整个课题没可能有作用的事情”。
+
+对 q151 的薄壳加载工况，不再把增加载荷角度、提高驻定精度、加密受力网格或补齐工况清单当作提高闭面等距弯曲幅度或证明精确等距的工作。不再为此逐批另存作业回执和旧清单的保全记录。独立交办的力学验收不在此限制内。
+
 ## 来源
 
 - 本仓库：`topics/visible-flexible-closed-surface`、`topics/visible-flex-larger-amplitude`、`topics/visible-flex-new-mechanism`、`topics/visible-flex-exact-nearby`。
