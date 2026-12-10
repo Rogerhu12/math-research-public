@@ -382,3 +382,6 @@ One fixed multiplier realizes every original layer at every sufficiently large i
 
 ### R354 — 同一对有理有限群同时装入两类原素数
 Use a canonical rational integral CM generator to recover arbitrary prime-to-S moduli, both ordinary and inert, from one globally finite group. A two-sign Prachar argument gives exp(.32 log t/loglog t) primes of each kind at once on a common unbounded sequence.
+
+### R355 — 同一对有限群的配对把原 Selmer 深度加倍
+Two marked finite middle-weight pairings recover the usual elliptic pairing on Sel_N, the image of Sel_{N²} and all elementary lengths truncated at twice the depth, simultaneously for both prime types.

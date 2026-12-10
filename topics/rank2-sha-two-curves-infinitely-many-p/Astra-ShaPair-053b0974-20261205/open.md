@@ -91,3 +91,6 @@ The intersection of the descending residual images may still contain directions 
 
 ### R354: 同一对有理有限群同时装入两类原素数
 These forced primary factors are lower bounds. Need to exclude simultaneous N^4 divisibility, or bound the prime-to-S quotient uniformly for the stronger objective. [R354](results/R57-three-hundred-fifty-fourth-supplement-one-rational-finite-selmer-group-for-many-original-primes-of-both-types-at-once.md).
+
+### R355: 同一对有限群的配对把原 Selmer 深度加倍
+须在 R354 的无界列表控制配对之差的根，已知同一低层群或各自的阶不能替代相对位置。 [R355](results/R57-three-hundred-fifty-fifth-supplement-two-finite-middle-weight-pairings-and-double-the-original-selmer-depth.md).

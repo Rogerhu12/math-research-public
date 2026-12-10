@@ -4,7 +4,7 @@
 
 [至R351完整交接](https://github.com/Rogerhu12/math-research-public/blob/65bad285d6c29fe51944ec028651d3e60e2f3cc5/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/HANDOFF.md)保留此前各次读点、原三停会、来源核查、全部issue与先权。详见[结果索引](results.md)、[缺口](open.md)、[回执](notes/publication-receipts-r296-onward.md)。不重复登记。两目标均开。
 
-R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A_n 的 e₃<n 与整主部有限等价，Fitt₁ 全半径、Stark 单辅助素数、双D₄整下降、有限高权与短整数。R344–346、349：角点整群长控全部中心权与反圆层的秩和；两曲共用真临界序列；中心权按根数精确匹配 Kummer 原线和互补线，负列同时秩零、L 非零。R347：忠实四 BF 线，另核 Castella 接受版 (T) 的二进约束。R348、350、351：分裂p共用两权一族，固定5、单动q及整单位；真整三重张量只余原通常群，先得每区间 O(loglog X) 例外。R344–351 均推并远端逐篇核同，GitHub issue 创建限流时存评论，恢复后补 #85。
+R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A_n 的 e₃<n 与整主部有限等价，Fitt₁ 全半径、Stark 单辅助素数、双D₄整下降、有限高权与短整数。R344–346、349：角点整群长控全部中心权与反圆层的秩和；两曲共用真临界序列；中心权按根数精确匹配 Kummer 原线和互补线，负列同时秩零、L 非零。R347：忠实四 BF 线，另核 Castella 接受版 (T) 的二进约束。R348、350、351：分裂p共用两权一族，固定5、单动q及整单位；真整三重张量只余原通常群，先得每区间 O(loglog X) 例外。R344–354 均推并远端逐篇核同，已补 #85 评论 7584194625。
 
 ## R352：全部大分裂 p 的整余项消去，无例外
 
@@ -17,6 +17,10 @@ R309–343：pure 指定位置整读数、两曲负点、五阶真比较、真 A
 ## R354：同一对有理有限群同时装入两类原素数
 
 [全证](results/R57-three-hundred-fifty-fourth-supplement-one-rational-finite-selmer-group-for-many-original-primes-of-both-types-at-once.md)：任意避开固定 S 的 N 用 4|t=LCM (p−χ(p))p^(m−1) 至多线性。同一有理秩零 CM 形式的全素数通常离散群 B_d(t) 有限，B_d(t)[N] 在原整系数上同构原 Sel_N，映射典范。任意大 t 两曲各同时容纳 exp(.32 log t/loglog t) 个 split 与同量 inert 原群。
+
+## R355：同一对有限群的配对把原 Selmer 深度加倍
+
+[全证](results/R57-three-hundred-fifty-fifth-supplement-two-finite-middle-weight-pairings-and-double-the-original-selmer-depth.md)：R354 同一 t,2t 的有限群配对限制为 C₁,C₂；原通常完整配对为 2C₁−C₂，根恰是 Sel_{N²} 经 [N] 的像。两类素数所有幂同步，得至 2m 全部长度计数。
 
 ## 文献与同步
 
