@@ -1,0 +1,28 @@
+name: Original seventh Toda divisor
+
+on:
+  push:
+    paths:
+      - '.github/workflows/rank2-sha-seventh-toda.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/verify_original_seventh_toda_divisor.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts/verify_original_seventh_toda_divisor.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check python-flint==0.8.0
+      - run: python topics/rank2-sha-infinitely-many-p/scripts/verify_original_seventh_toda_divisor.py
