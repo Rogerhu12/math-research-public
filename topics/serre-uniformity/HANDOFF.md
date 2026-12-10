@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：88b6205f97e78e40cd124eb63ac000803dbb4184。
+最近读过 README 的提交：a53239e860d34142015cd9a4937b4af1321b3389。
 
 ## 近期已证明
+
+- **R2119-both-original-integral-cardano-sides-have-positive-rational-rank**（已证明）：[完整证明](results/R2119-both-original-integral-cardano-sides-have-positive-rational-rank.md)。K=k₂=Q(√−3) 的任意原整点、所有充分大异常 p，两侧 A_{b/U} 与 A_{b/V} 的有理秩都正。最后 (2,9) 对由 U/b=3 立方类上的有界导子正号轨完全排除。四个原支撑分别获得独立近线性导子条件。
 
 - **R2119-four-actual-cm-character-spaces-from-one-archimedean-cusp**（已证明）：[完整证明](results/R2119-four-actual-cm-character-spaces-from-one-archimedean-cusp.md)。K=k₂=Q(√−3) 原整点强制四个实际 CM 特征空间均非零：x=U,V 配 Ξθ，x=U/b,V/b 配 Ξθ⁻¹，指定本原半轨内每一 θ 均成立。通过同一有理同源种子、真实标记方向和共同周期链；非整大实尖亦给原标记公式。
 
@@ -26,10 +28,8 @@
 
 - **R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole**（已证明）：[完整证明](results/R2119-forcing-any-wild-cubic-weight-simultaneously-from-one-original-pole.md)。真极点的三项权投影在每个指定的三次特征下都非零。非立方原 J 的全部 9p 双奇中心形式共有同一正号零权，包括野核相同；只余温和 e=4 且三旋量局部不可约一支。
 
-- **R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types**（已证明）：[完整证明](results/R2119-the-unique-local-sign-obstruction-on-original-octahedral-three-types.md)。非立方原 J 的每个 9p 双奇中心系统均迫不可约四维 Artin 扭中心零。唯一可能负号在 3：两侧温和不可约，或都狂分歧且野惯性核相同；其余情形均为正号且阶至少二。
-
 ## 当前缺口和工作文件
 
-将上述实际四商与有界远导子的正号本原均值相交，首先处理剩余 (2,9)，再研究任意 U,V 的支撑增长以及不含 K 的投影。
+去除 K=M 的假设：p 处取非分裂正规化子不变线，在 3p 或 6p 上强制只含原 J 或 U,V 的特征空间。剩余两侧正秩与变化域均须继续。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
