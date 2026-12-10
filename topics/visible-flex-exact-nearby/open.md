@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[真实接缝余量的任意多点导数同时可控](results/R634-independent-jets-of-the-full-remaining-height-derivative.md)还需有统一代价的全圈精确控制与实际零点。
+
 [整盘角能量的边缘精确表达](results/R634-an-exact-angular-energy-from-the-measured-spatial-rim.md)能量余量须转为同一圈的逐点导数相等。
 
 [此前各条未闭缺口、假设及替代路线](https://github.com/Rogerhu12/math-research-public/blob/9d4fab7a5057f749590de58fffe1d73c83e60e80/topics/visible-flex-exact-nearby/open.md)完整保留。

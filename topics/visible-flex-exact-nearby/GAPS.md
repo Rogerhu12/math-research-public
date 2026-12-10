@@ -241,3 +241,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [两圈真实高度在完整球冠度量上精确实现](results/R634-both-real-height-traces-on-embedded-round-metric-disks.md)须使同一两盘的外径向导数等于真实入射，才能接成完整空间球。
 
 [整盘角能量的边缘精确表达](results/R634-an-exact-angular-energy-from-the-measured-spatial-rim.md)能量余量须转为同一圈的逐点导数相等。
+
+[真实接缝余量的任意多点导数同时可控](results/R634-independent-jets-of-the-full-remaining-height-derivative.md)还需有统一代价的全圈精确控制与实际零点。
