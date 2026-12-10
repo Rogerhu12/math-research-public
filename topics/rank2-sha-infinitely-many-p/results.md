@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1666（A single coefficient ring bounds the total auxiliary length）**。在同一环逐素切换横向条件，单导子辅助主部长度之和不超过初始阶的两倍；取等推出末端导数非零。[完整证明](results/R1666-the-total-auxiliary-length-in-one-coefficient-ring.md)。
+
 - **R1665（The first mixed vector as a Cassels–Tate dual）**。单导子最长因子的交替配对使最低阶混合向量精确对偶于可指定的新局部行，因而能实现每条直线。[完整证明](results/R1665-the-first-mixed-vector-as-a-cassels-tate-dual.md)。
 
 - **R1664（A uniformizer from the ordinary cyclic primitive）**。原循环原像给整环一致化元、全局非幂及精确辅助幂剩余。[完整证明](results/R1664-a-uniformizer-from-the-ordinary-cyclic-primitive.md)。
