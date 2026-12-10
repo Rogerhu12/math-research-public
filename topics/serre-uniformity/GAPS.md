@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module**（已证明）：[完整证明](results/R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module.md)。实际 K=M，q≥5 无正奇阶 1728 接触。任意已达 m=pʰ 都有 m²≤128∏(q+1)，积只遍历 3∤v_qJ 的 q≥5，各用一次。各原深度积 P 同时满足 P^{2/3}≤128∏(q+1)，同三次伴侣可取 P²。含任意分母。
+
+同一线性归一化下原 E[3] 的素三外导子只取一次，按真实局部根稳定 Eisenstein 级数。尚须独立控制移动支撑。
+
 ## G1 的全局余量词（2026-12-10 UTC）
 
 全题仍开。若存在无界原异常素数列，可对每条非 CM 原曲线只取其中一个 $p$，并只用第一层。R1 将其像确定为满非分裂 Cartan 正规化子。R2065 (12) 排除了整个 $J-1728$ 或 $1728-J$ 为有理平方的族，因此充分大时 $L=\mathbf Q(E[2])$ 必为 $S_3$ 域，符号域 $k=\mathbf Q(\sqrt{J-1728})\ne\mathbf Q(i)$。R2065 (13) 在其指定行给剥去本 $p$ 后的符号判别式增长，其余行保留。六素数带号 CM 范数的计算给已覆盖平方族内的逐素数必要条件；R1318 已排其中 $79,103$，其余四素的零余类仍在。[R1](results.md)，[R1318 §3](results/R1318-original-all-primes-inertia-sign-and-two-division-discriminant.md)，[R2065 (12)–(14)](results/R2065-periods-for-varying-original-cartan-fields-and-two-division-sign-exclusions.md)

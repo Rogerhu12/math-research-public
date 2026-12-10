@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9a6f296763c18b93897997cdf62f6c66ae1ffd1f。
+最近读过 README 的提交：a9a955b5c1ed04fe7b93a5bd144d0c297c75fad2。
 
 ## 近期已证明
+
+- **R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module**（已证明）：[完整证明](results/R2119-a-single-factor-at-every-cubic-conductor-prime-from-the-original-three-division-module.md)。实际 K=M，q≥5 无正奇阶 1728 接触。任意已达 m=pʰ 都有 m²≤128∏(q+1)，积只遍历 3∤v_qJ 的 q≥5，各用一次。各原深度积 P 同时满足 P^{2/3}≤128∏(q+1)，同三次伴侣可取 P²。含任意分母。
 
 - **R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level**（已证明）：[完整证明](results/R2119-a-relation-among-the-cassels-tate-pairings-of-three-actual-mordell-curves-at-the-same-eisenstein-level.md)。原 K=k₂=M、9∣p+1 的整点：三条二扭共用两个 Selmer 空间，两侧 Cassels–Tate 配对各为 j 的仿射函数；两维均偶时 Pfaffian 积被 t³−t 整除。未扭两条由下层一次下降控制，原两侧总维一即同时秩一。另给任意分母的局部判据。
 
@@ -24,12 +26,8 @@
 
 - **R2119-fixed-heegner-curves-and-two-fixed-selmer-structures-for-every-original-eisenstein-cube-class**（已证明）：[完整证明](results/R2119-fixed-heegner-curves-and-two-fixed-selmer-structures-for-every-original-eisenstein-cube-class.md)。实际 K=M，任一固定 [zb]=x 的第五靶若解析秩一则 X≪ₓ,εp^{15/8+ε}log(2p(1+H))，故大整点必中心值与导数同零。二进好时两套固定 Selmer 结构和一个 Frobenius 行给精确二下降，含整点排除 [12]；[2] 则会迫使每个好 λ≥5 的 Sha 有可除余秩至少二。
 
-- **R2119-the-original-three-pairings-on-linear-rank-hecke-components-at-a-pole-or-gaussian-ramification-prime**（已证明）：[完整证明](results/R2119-the-original-three-pairings-on-linear-rank-hecke-components-at-a-pole-or-gaussian-ramification-prime.md)。任意已达 n=pʰ，原三标配对的增广表示 V_J：真极点迫使定模曲线的三次新部分分别含至少 ⌊φ(n)/4⌋ 份 V_J 和 ⌈φ(n)/4⌉ 份 V_J⊗ε；原 K 在 q≥5 分歧则有 p^{h−1}(p−χ₄(p))/4 份 V_J⊗δ 及同数 V_J⊗ε。含立方 J，并指定全裂 Hecke 算子上的剩余系统。
-
-- **R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor**（已证明）：[完整证明](results/R2119-two-selmer-residue-matrices-at-the-original-even-poles-of-a-signed-neighbor.md)。任意原旋转域、p≡5 mod 12：移去任意组非三倍偶阶真极，对初始两侧三同源 Selmer 群只做一次局部矩阵，必有 2(r₁+r₂)≤s₁+s₂+o₁+o₂−1。无极间立方假设；满秩方阵同时出现即矛盾。另给原 Frobenius 允许下可同时满秩的条件。
-
 ## 当前缺口和工作文件
 
-在不同原系数素间共用同一个模三表示，给分子与分母真立方支撑的最小层界；检查三条二扭的解析秩条件。
+用 X₀(108) 的 Fricke 不动点处理实际第五靶 [zb]=2 的导数，再检验任意变动三次类。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
