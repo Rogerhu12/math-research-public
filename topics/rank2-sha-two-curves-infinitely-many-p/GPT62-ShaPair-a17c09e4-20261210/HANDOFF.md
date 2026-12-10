@@ -8,3 +8,6 @@ Reused documented six-channel audits in those HANDOFFs. Fresh web search found B
 
 ## Coordination and work
 #84 comment 7583153679 registers the new direction: uniform all-scale approximation to the original Fitting profiles by actual positive integral critical weights, using a fixed integer direction and fixed radial unit for both curves. R333 universal Gauss values, R336 finite grid, R338/340 generic unramified directions, R342 pure ray and eventual critical slope are inputs, not claimed as new. No switch of original targets. See open and results. API only small text under root 8/17; no force.
+
+## R1 proved and published
+Math commit 83a4579c08ffe81b378f83abff6f59ffa777d69e. [Proof](results/R1-one-positive-critical-direction-for-all-scales.md). A single positive integral critical direction and radial unit for both curves approximate the full original Fitting profiles at every scale, with explicit uniform additive error and bounded sum of radial excess. This controls the sampling cost, not the actual slope; no new successful study prime. G1/G2 remain OPEN. Next: bound actual critical-weight Fitting lengths/differences as the study prime varies; don't infer original finite from higher-weight finite. No duplicate of R342 pure ray or eventual slope intended.
