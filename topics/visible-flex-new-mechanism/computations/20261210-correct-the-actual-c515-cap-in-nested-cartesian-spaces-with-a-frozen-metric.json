@@ -1,0 +1,32 @@
+{
+  "repair_state": "restored-actual-twelve-step/actual-final-factored-continuation-state.npz",
+  "repair_state_sha256": "c515277c1d497814f6dde1618d3bb6aae365cd3c9c68391e0fc6891d12290e7a",
+  "actual_returned_peak": 0.0000020398073190346325,
+  "old_baseline": "7dc6030d6db90f3adde67631617bd7023a7c72b51c117b429041ea3de952372f",
+  "angles": 416,
+  "levels": [
+    [
+      64,
+      8,
+      3
+    ],
+    [
+      128,
+      16,
+      3
+    ],
+    [
+      256,
+      32,
+      4
+    ]
+  ],
+  "damping": [
+    0.000001,
+    1e-8,
+    1e-10
+  ],
+  "halvings": 6,
+  "maximum_first_jet_step": 0.0002,
+  "scope": "Restore only the 12-step physical return c515. Preserve all original controls, amplitude, reference and time. Correct literal three-coordinate Gram in nested position spaces. Work and old guard select trials, a third bank can veto, last unseen bank enters no decision. One static field, not a movie or a closed-surface reach certificate."
+}

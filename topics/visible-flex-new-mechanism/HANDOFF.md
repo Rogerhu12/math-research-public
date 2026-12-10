@@ -9,7 +9,7 @@
 已读公开根 **b9484a599d60e395cafa7258690df32bca330fc2**／题 **54ea7190110fd3437ef032ea4d51363d401ac264**／私根 **f91824ac60d4bc6180e9920d249caacfde83f714**。每实际pull/NFF查diff，有变只读差异立即执行，记SHA，禁force。
 native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差发布后核退旧48471465378，已核4/5成功、6在跑。原8ae463c0/2470ecfe每20min，320min约13:41 UTC到期，12:40前续。
 
-无电脑/attach，按根§8/13小文本＋native；App#83末拒08:27:30，08:39:57根独探及实写恢复；再拒全组停≥12min。§15 b37a4ece逐字无损旧交接，08:20全题199152657B。
+无电脑/attach，按根§8/13小文本＋native；App#84拒09:15:02/09:27:12，09:40后根独探实写恢复；再拒全组停≥12min。§15 b37a4ece逐字无损旧交接，08:20全题199152657B。
 
 早期结论、旧父、文献沿下列归档与[结果索引](results.md)追溯。
 
@@ -23,7 +23,7 @@ native **48503650007/J149003933777**（6a0a058d）实际双pull/三README查差�
 
 [精确实装](results/R940-the-exact-nonparallel-outlet-fits-the-whole-helical-return-with-both-ordered-ball-tests-and-both-displacements.md)：421399ce带权截弧共g，平直出口混曲率三阶非零；fa4f8577接W=.15全螺旋周期，初径<9.906、双向球.9908、标>2.982138、像>.5726，尚开边；旧向内球径反例原点/法向不动，H=5.89闭合已排。仅保新变向接口另接U球/新回程。纵平行及正则共主路已排。
 
-[紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复，续真径峰响应。
+[紧凑](notes/2026-12-10-smaller-integral-steps-reach-0076-and-identify-the-new-angular-radial-conditioning-defect.md)：q=.076，K48N260六控末7dc603，闭Gram1.86444e−7、独PDE2.10772e−5(mode16)、连接9.85477e−5，弦仅.0404。64ef8c78/48498824445/art16387290742续12内部步返c515277c，三喷复步差<4.86e−16；闭Gram2.03981e−6径峰(.86661843,π/2)，独PDE2.09932e−5仍mode16、连接9.69029e−5。仅作修复；f8183c24只取c515固定全g、3级嵌套XYZ实价，811×952守卫，第四网1369×1424不参与选步。
 
 初球[真硬g₀](results/R940-the-protected-analytic-hard-metric-extends-to-one-fixed-C2-initial-sphere-with-a-complete-normal-tube.md)48497095494/art16376464588 f349/报告2a9fe789全证D₀<2.857591946、reach≥.286。误钟d780退。604硬与柱过；圆初量规一个对齐下双硬柱<.8123，需外帽宏标；非圆自移须其自体D₀与管。
 
