@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1687（Every line of a prescribed free plane on one family of slopes）**。原 p 挠维数至少四，任一自由严格平面的每条满阶线均由同一组导子上的斜率指定，所有归一化迹同时满足一个线性公式。[完整证明](results/R1687-every-line-of-a-prescribed-free-plane-on-one-family-of-slopes.md)。
+
 - **R1686（Minimal content at every one-dimensional terminal switch）**。双向替换证明预定末端组有一维剩余切换群正好等价于达到最小阶，适用于两套实际导数。[完整证明](results/R1686-minimal-content-at-every-one-dimensional-terminal-switch.md)。
 
 - **R1685（Removing one conductor by the second lift at all precisions）**。纯深迹除以第 n 次差分后，其 Kummer 阶由普通公共阶精确给定。公共阶零时各层都有真点。[完整证明](results/R1685-removing-one-conductor-by-the-second-lift.md)。
