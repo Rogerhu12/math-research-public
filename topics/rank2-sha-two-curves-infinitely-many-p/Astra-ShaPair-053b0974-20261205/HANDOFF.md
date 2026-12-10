@@ -60,6 +60,10 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 [全证](results/R57-four-hundred-forty-fifth-supplement-forty-maximal-classes-for-the-nonsplit-second-field.md)。在次数 4(p−1) 用 p−3、2p−2、3p−1 三处读数，非分裂坐标的标量模 p 消掉，仍只需原始 p⁴ 精度。
 
+## R446 — 两个带号周期比的差与原二次矩
+
+[全证](results/R57-four-hundred-forty-sixth-supplement-a-difference-of-two-signed-period-ratios-to-third-precision.md)。除二项式后的参照周期在三处都是单位。补水平因子后两端的比值相等，与中点相减恰好二价等价于原二次矩非零。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -68,6 +72,6 @@ R431–432：C 由双标记椭圆函数的固定对角系数给出。在一个�
 
 终端恢复后再次中断，暂用小文本同步。
 
-下一步：把三处读数化为同一定标的环类周期，并处理两端与中央的符号和欧拉修正。
+下一步：在任意高的匹配权消去二项式损失，并比较全部低阶矩。
 
-最近读点：30e78b95a45a399d325cd42be646b5f23f8610ef
+最近读点：b1c903d0b6805ee8fcf86244dc5681379bd57623

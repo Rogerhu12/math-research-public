@@ -151,3 +151,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.444.** [Three coefficients on forty maximal classes recover the quadratic test](results/R57-four-hundred-forty-fourth-supplement-three-coefficients-on-forty-maximal-classes-recover-the-quadratic-test.md). For split F the actual quadratic moment is a centered second difference of three coefficients in degree 2p−2. Spherical ordinarity gives coherence across weights directly.
 
 - **R57.445.** [The forty maximal classes when the second field is inert](results/R57-four-hundred-forty-fifth-supplement-forty-maximal-classes-for-the-nonsplit-second-field.md). Degree 4p−4 gives three indices with the same nonsplit scalar. Their second difference reads the actual ordinary moment with no horizontal terms.
+
+- **R57.446.** [a difference of two signed period ratios to third precision](results/R57-four-hundred-forty-sixth-supplement-a-difference-of-two-signed-period-ratios-to-third-precision.md). The normalized donor periods are units. After horizontal corrections the two outer ratios coincide, and subtracting the middle ratio detects the original quadratic moment.
