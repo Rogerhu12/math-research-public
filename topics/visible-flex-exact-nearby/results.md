@@ -207,3 +207,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 真负带上逐点固定开片的光滑弯曲](notes/2026-12-10-e68bc6c3-R634-a-smooth-pinned-family-on-the-original-complete-negative-annulus.md)，原负带的光滑初值可保空间周期并固定开片；在同度量旋转基面附近有整负带嵌入族。
 
 - **已证明** [R634 两条实柯西腿的有号线性化余项](notes/2026-12-10-e68bc6c3-R634-the-signed-newton-remainder-of-the-two-physical-cauchy-legs.md)，未改角原中线的真实高度改正代回原变分方程，完整密度余项积分南北<.000021/.000000660。
+
+- **已证明** [R647 实际谐振子全幅倒坐标解的两条误差](notes/2026-12-10-e68bc6c3-R647-a-reciprocal-finite-amplitude-profile-on-the-actual-oscillator.md)，固定谐振子度量下满足精确Gauss、腰部闭合和开片条件的形场，两条Codazzi余≤C(h)J⁻³λ²。

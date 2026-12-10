@@ -4,6 +4,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 独立新构造的缺口
 
+[R647 实际谐振子全幅倒坐标解的两条误差](notes/2026-12-10-e68bc6c3-R647-a-reciprocal-finite-amplitude-profile-on-the-actual-oscillator.md)仍缺两条精确Codazzi和宏观量，不能由形场断言闭面弯曲。
+
 [R648 变螺距闭截圈精确等距带](results/R648-embedded-helicoidal-bands-with-closed-geodesic-crosscuts-and-variable-pitch.md)纵向未闭、无开握；同度量的螺带还须真实封口及定量几何。
 
 [R647 谐振子闭球固定度量和开片至二阶](results/R647-a-harmonic-oscillator-sphere-with-a-fixed-open-patch-through-degree-two.md)只到二阶；须过全奇频三阶共振再做非线性精确族。
