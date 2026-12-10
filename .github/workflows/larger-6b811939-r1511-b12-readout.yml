@@ -1,0 +1,90 @@
+name: Larger completed b12 original array readout recovery
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-r1511-b12-readout.yml]
+permissions:
+  contents: read
+jobs:
+  original_readout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - input: n3-b12
+            artifact: 16376421830
+            zip_sha256: a96ef73db06afbf3e68893100c44178a5b617f9ee67bb1dfd43d64af411d1c33
+          - input: n4-b12
+            artifact: 16375414686
+            zip_sha256: d25b15d49a3283fd623f63caa432c89f7c8dfc24246293acae882461a04ee1aa
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SCIENCE_INPUT: ${{ matrix.input }}
+      ORIGINAL_ARTIFACT: ${{ matrix.artifact }}
+      ORIGINAL_ZIP_SHA256: ${{ matrix.zip_sha256 }}
+      OPENBLAS_NUM_THREADS: "4"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=399122ec09e684825d76d850988b2650ded6e9c2
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = ae89a2f979b9505f32f3c8fe44a30b97d63e249e
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the exact original arrays and the readout-only source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/b12-readout/input"
+          cd "$RUNNER_TEMP/b12-readout"
+          curl --fail --location --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/$ORIGINAL_ARTIFACT/zip" > original.zip
+          curl --fail --silent --show-error --retry 5 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github.raw+json' "https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/4563e443bb673e0efaff8dce4bf44eabb4f39661" > recover_original_readout.py
+          python - <<'PY'
+          import base64,hashlib,json,os,pathlib,zipfile
+          zip_path=pathlib.Path('original.zip')
+          assert hashlib.sha256(zip_path.read_bytes()).hexdigest()==os.environ['ORIGINAL_ZIP_SHA256']
+          with zipfile.ZipFile(zip_path) as z:
+              assert all(not pathlib.PurePosixPath(n).is_absolute() and '..' not in pathlib.PurePosixPath(n).parts for n in z.namelist())
+              z.extractall('input')
+          p=pathlib.Path('recover_original_readout.py');raw=p.read_bytes()
+          if raw.lstrip().startswith(b'{'):
+              wrapped=json.loads(raw);assert wrapped['encoding']=='base64'
+              raw=base64.b64decode(wrapped['content']);p.write_bytes(raw)
+          assert len(raw)==8747 and hashlib.sha1(b'blob 8747\0'+raw).hexdigest()=='4563e443bb673e0efaff8dce4bf44eabb4f39661'
+          compile(raw.decode(),str(p),'exec')
+          parents=list(pathlib.Path('input').rglob('actual_r1511_outer.py'))
+          assert len(parents)==1
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              f.write('ORIGINAL_DIRECTORY='+str(parents[0].parent.resolve())+'\n')
+          print('READOUT_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          print('ORIGINAL_ARCHIVE',zip_path.stat().st_size,os.environ['ORIGINAL_ZIP_SHA256'])
+          PY
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 mpmath==1.3.0
+      - name: Complete the original geometric reports without repeating any fit or IVP
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/b12-readout"
+          export LARGER_RESULT_DIR="$RUNNER_TEMP/b12-readout/result"
+          python -u recover_original_readout.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-b12-original-readout-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/b12-readout
+          if-no-files-found: warn
+          retention-days: 90
