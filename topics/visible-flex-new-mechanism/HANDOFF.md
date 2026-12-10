@@ -8,9 +8,7 @@
 
 ## A root　空间双盖与卷盘
 
-[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/9fd86e241dc8b2029136c5d4ca7861e3650c9412/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
-
-[变径实K](notes/2026-12-10-changing-the-physical-coupling-to-the-gaussian-curvature-of-the-new-meridian-gauge-exposes-a-real-focal-peak.md) 真K差1.369降至.68034，独谱.08391、焦1.001497，径速比.467至4.191，均未受理。
+[此前实腰、入口与双盘](https://github.com/Rogerhu12/math-research-public/blob/6318f30c047fec6674a49845a08be8b5b1ee3750/topics/visible-flex-new-mechanism/HANDOFF.md)。 腰和变号帽同解。卷盘改短并加宽平段，另考察仅在短角窗共用真度量。
 
 [短窗误差](notes/2026-12-10-the-first-analytic-two-jet-run-keeps-an-undersized-sector-and-fails-the-literal-mark-sweep.md) 首轮座少半象限，整扫迹实误差>.0002，不作真座；两盖末独谱.06612/.06483。
 
@@ -19,6 +17,8 @@
 [整时管价](results/R940-a-full-time-estimate-for-every-direction-of-the-shape-operator-and-both-chord-orders-on-the-moving-two-lid-sphere.md) 一时模真位置的曲率与球足平方比在移动坐标逐点有整时上界，空间另需包络。
 
 [双置偏凹](results/R940-two-placements-on-the-open-circular-sector-separate-the-images-even-when-the-entire-carrier-changes-with-time.md) 外物也随时变时两种偏心插入至少一种末像不全等，仍须同g和严格管余量。
+
+[实补域反曲](results/R940-every-return-of-the-fifteen-edge-roll-needs-reverse-curvature-and-the-middle-gap-requires-overhang-or-axial-tilt.md) 初相一条凸回弧即迫共同误差>.289；中相整带回弧长>4.02，且切向越半圈或轴法量>.15。
 
 ## B global：保留一段真扫圆弧，改变整帽
 
