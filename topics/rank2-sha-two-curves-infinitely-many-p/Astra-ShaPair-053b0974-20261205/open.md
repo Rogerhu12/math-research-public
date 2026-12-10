@@ -140,3 +140,6 @@ The same fixed sequence at the indices (p^(2h+1)+1)/4 measures e, the original c
 
 ### R310: specified scalar cycles
 Produce a nonzero one of the two prescribed second differences modulo p⁴ on one of the actual target translated divisors for infinitely many p. The reference scalar class is primitive, but the target first fibers are affine and their traces vanish. The determinant-twisted fixed scalar packet already differs modulo p². [R310](results/R57-three-hundred-tenth-supplement-the-scalar-modular-curve-for-both-original-betti-tests.md).
+
+### R311: actual low-weight congruence and the two remaining rows
+The lower form supplies the entire first divided symbol polynomial at both targets. When the original residual dimension is at least four its edge is already zero modulo p⁴. What is needed is a bound on a Gaussian-corrected remainder in (4), or a separate argument bounding the usual corank without requiring the first quotient to be a unit. [R311](results/R57-three-hundred-eleventh-supplement-the-complete-first-divided-mellin-polynomial-at-fixed-tame-level.md).

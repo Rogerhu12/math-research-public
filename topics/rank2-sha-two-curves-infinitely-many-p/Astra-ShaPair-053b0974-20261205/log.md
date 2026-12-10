@@ -234,3 +234,7 @@ R308已推9ab7a567全文同，08:03:09 actual 92db0da0两规则同；#85二级�
 ### R310 — 标量模曲线保原四精度
 整轨道格等于B₂，B_(h+2)=p^h B₂；Shapiro用实际Γ₁(p⁵)，三Teich向量二阶差无损取回原两读数。参考单位、target仿射，固定层lift有Hecke障碍。9822B root及独审全读，补中心和双陪集。
 R309已推数学455205d1/main19d89c8f，实际pull 08:09:50 UTC两规则同；远端全文同。#85限流退避中。G1/G2 OPEN。
+
+### R311 — 原两target全首除多项式
+两层g/g′、奇偶相位、窗内积分性、Fricke和地面端点全核。P/p=D λ_d (P′/p) modp，低权原P′_p在r≥4时已入p⁴，两个高权余项不可删。root与独审核9404B，补simple pole参数变换。
+R310已推math0cb79828/main69ab307f，两次nFF均即pull --rebase，三次规则同，全文远端复核。G1/G2 OPEN。
