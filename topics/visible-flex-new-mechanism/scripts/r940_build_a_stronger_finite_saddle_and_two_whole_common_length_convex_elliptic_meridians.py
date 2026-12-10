@@ -6,7 +6,7 @@ from scipy.interpolate import CubicSpline
 from scipy.optimize import minimize_scalar
 from r940_develop_noninfinitesimal_analytic_elliptic_waists_to_a_herglotz_admissible_positive_exit import start,dth,normalize,dot
 from r940_close_the_two_actual_elliptic_exit_meridians_at_one_pole_height_and_one_intrinsic_length import axis_data,curve_bounds,solve
-def calc(N,eps,mag,L,limit):
+def develop(N,eps,mag,L,power):
     X,T,V,N0,k,sp,ss,P=start(N);u=np.arange(N)*P/N
     Y=np.concatenate((k[:,None],np.zeros((N,1)),X,T,V,N0),axis=1);j=np.array([1.,0.])
     def rhs(z,y,s):
