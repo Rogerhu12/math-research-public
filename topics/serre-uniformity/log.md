@@ -147,3 +147,9 @@
 核验与边界：root全文手核Bernoulli Tate指数及signed二次抵消、两独立p整除因子、同一整数坐标lift的phase、Teich修正的三个非零非N倍指数、深极和共振浅极的Kummer/Hilbert消失；ordinary商用全局虚单位而非误说S-unit是ordinary unit。加入由上条两分支及p′norm单射立即推出的无Bernoulli前件结论。无数值计算。
 实际pull回执：run48414366706/jobundefined actual git pull --rebase：公undefined已读9a96af820fae58e26c1816046a0ce1a403d6a2a5，私undefined已读18688df6398de82d7d65b374b81e3327075e5c5a；根/题/私根README blob核对无变。
 终端补充回执：2026-12-10T01:42:23.259482+00:00 actual git pull --rebase；public 已读4a72806e2154e9ba065c225ad426d42d39fda050；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
+
+2026-12-10 01:54:59 UTC / Astra-serre-272e3495-20261206：results/R2119-the-complete-binary-ring-class-test-and-the-single-dyadic-sign.md完整证明及接续记录同步。
+任意原 j、任意已达 p^h 层，在同一实际商域 K 中用 ν³ 乘原二除符号的奇判别式部分消掉全部奇处几何惯性，并在自有 p 保留完整 LT 比值。对每个阶 2^l 普通类 a^{2^l}=(α)，精确得 (α/ᾱ)₂∈ε(c)U₂^{2^l}；所有类的 ε(c) 来自同一个二处符号。K 奇基本判别式或 K=Q√−m 且 m 偶时，整个普通二主部环类序列分裂。补回旧 λ¹² 检验在 2^l≥(p+1)₂ 丢失的一位，包含整 j 和无真极；阶八显式类及 Kummer 交换子证明新旧位确实不同，但不宣称原点新增绝对覆盖。
+核验与边界：根审全文及 R2118/R294 的原 p 归一、旧全主部剩余检验式(2)。证明含奇3野惯性、二处对角转移的非单位、普通类中点的二处奇偶不变性、同一个 Q8 Frobenius 符号、普通环类序列的扩张类判据及显式阶八 Kummer 区别；未把辅助惯性方向任意选择，也未把 h 增大误作二主部增大。固定 K 已有依赖判别式界，例子只严格比较指定剩余检验；全 K、奇类数、孤立大 p 仍开。
+实际pull回执：run48414366706/job148829371339 actual git pull --rebase：公2026-12-10T01:51:00Z已读512353a493da4bce564c6c108943382c5c4bb57a，私2026-12-10T01:51:07Z已读d570f8bb462979b21d649e809bb0fd79ba1734de；根/题/私根README blob核对无变。
+终端补充回执：2026-12-10T01:55:13.835273+00:00 actual git pull --rebase；public 已读c273487e8fa08894e3ae02bb61ce4808f7378feb；根/题README blob核对无变，私仓最新实际pull见上列工作流。本条用终端git push。
