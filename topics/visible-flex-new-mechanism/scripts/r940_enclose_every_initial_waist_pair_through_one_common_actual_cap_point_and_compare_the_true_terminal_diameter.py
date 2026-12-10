@@ -55,6 +55,8 @@ class CurrentInitial:
         if C.shape!=(NR*NU,7):raise ValueError('unexpected convex hull field')
         yy,uu=np.meshgrid(ETA*np.linspace(.14,.86,NR),2*np.pi*np.arange(NU)/NU,indexing='ij')
         self.cache={}
+        self.waist=self.base.w.H[0,0]
+        if len(self.waist)!=len(self.base.w.k):raise ValueError('different frozen waist Fourier frame')
         for i,(y,u,row) in enumerate(zip(yy.ravel(),uu.ravel(),C)):
             value=[arb(0) for _ in range(3)]
             for c,(dy,dv) in zip(row,((-.17,0.),(.17,0.),(0.,-.57),(0.,.57),(.15,1.05),(-.15,-1.05),(0.,np.pi))):
@@ -68,7 +70,17 @@ class CurrentInitial:
     def point(self,y,v):
         y=exact(y);v=Fraction(v)%1;key=y,v
         if key in self.cache:return self.cache[key]
-        X=self.base.point(float(y),2*arb.pi()*ar(v))
+        theta=2*arb.pi()*ar(v)
+        if y==0:
+            # All later local fields and the shared initial stencil have zero trace on the waist.
+            x=theta.cos();z=theta.sin()
+            for m,c in zip(self.base.w.k,self.waist):
+                t=int(m)*theta;sn=t.sin();cs=t.cos()
+                x+=ar(c.real)*cs-ar(c.imag)*sn;z+=ar(c.real)*sn+ar(c.imag)*cs
+            result=[self.base.scale*x,self.base.scale*z,hull(ar(Fraction(1,40)),ar(.025))]
+            if not all(t.is_finite() for t in result):raise ArithmeticError(('nonfinite exact Fourier seam',str(v)))
+            self.cache[key]=result;return result
+        X=self.base.point(float(y),theta)
         b=radial(self.kn,(y-exact(LFT))/exact(WIDTH))
         c=[periodic(NU*v,j,NU,5) for j in range(NU)]
         w=arb(0);off=[arb(0) for _ in range(3)]
@@ -88,6 +100,7 @@ class CurrentInitial:
                 if not b:continue
                 weight=ar(a*b);co=self.shared[(i-2)*self.K+j]
                 for l in range(3):X[l]+=weight*ar(co[l])
+        if not all(t.is_finite() for t in X):raise ArithmeticError(('nonfinite initial position',float(y),str(v),[str(z) for z in X]))
         self.cache[key]=X
         return X
 
@@ -193,7 +206,7 @@ def upper_paths(body,n,segments,R,vmax):
                 maximum_rounding_radius=Fraction(max(errors),scale),longest_edge=Fraction(longest,scale))
 
 def main(root,aux,output):
-    ctx.prec=160;W,rim,_,_,_=restore(root,aux)
+    ctx.prec=512;W,rim,_,_,_=restore(root,aux)
     af=next(root.rglob('true-015-material-waist-angular-brackets.npz'))
     if hashlib.sha256(af.read_bytes()).hexdigest()!='2ab9b038108b63ffb259eea1aa3f46ecbedb2b04f8fbb6333d1bbc35c05dcf29':
         raise ValueError('different frozen waist')
@@ -205,7 +218,7 @@ def main(root,aux,output):
     # A second direct check uses the actual world object at nonsingular material points.
     zmodel=W.any(0.,np.c_[ys,vs]).z[:,0]
     err=max(err,float(np.max(abs(zmodel-xyz))))
-    if err>2.e-6:raise ArithmeticError(('independent true world position disagrees',err))
+    if not np.isfinite(err) or err>2.e-6:raise ArithmeticError(('independent true world position disagrees',err))
     _,budget=diameter_radius(W.s)
     parent=json.loads(next(aux.rglob('whole_five_step_world_with_literal_disk_extension_of_its_new_waist_and_actual_three_component_corrections.json')).read_text())
     signed=json.loads(next(aux.rglob('signed_waist_angle_changes_at_every_true_time_knot_on_the_complete_attained_fifth_sphere.json')).read_text())
@@ -215,7 +228,11 @@ def main(root,aux,output):
     data=signed['moment_enclosures']
     A,B,perimeter=terminal_dimensions(root,aux,rim,coeff[-1])
     vmax=ar(data['initial_waist_speed_upper'])
-    chord=length(body.point(0.,0),body.point(0.,Fraction(1,2)))
+    left=body.point(0.,0);right=body.point(0.,Fraction(1,2))
+    chord=abs(left[0]-right[0]).lower()
+    inner=2*ar(data['initial_centered_inradius_lower'])
+    chord=max(chord,inner)
+    if not chord.is_finite():raise ArithmeticError(('nonfinite directed diameter witness',str(chord),str(inner),[str(x) for x in left],[str(x) for x in right]))
     unit=1<<28;floor=int(np.floor(float(chord.lower())*unit/10))-1
     while not 10*ar(floor)/unit<chord:floor-=1
     R=ar(floor)/unit
@@ -226,7 +243,7 @@ def main(root,aux,output):
     uniform=rolling_diameter(perimeter.lower(),Bmax,R)
     file=output/'proved_all_waist_distance_star_of_the_actual_initial_world_and_true_terminal_chord.json'
     output.mkdir(exist_ok=True)
-    rec=dict(initial_diameter_upper=budget['diameter_upper'],initial_long_chord=out(chord),required_reach=out(R),
+    rec=dict(initial_diameter_upper=budget['diameter_upper'],initial_diameter_lower=out(chord),required_reach=out(R),
              terminal_long_chord=out(2*A),terminal_short_width=out(2*B),terminal_perimeter=out(perimeter),
              alternative_profile_short_halfwidth_upper=out(Bmax),alternative_profile_diameter_lower=out(uniform),
              midpoint_position_error=err,upper_initial_rim_speed=out(vmax),stages=[])
