@@ -1,0 +1,213 @@
+name: Resolve the complete positive cap at the saved Cartesian inner latitude
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-resolve-the-whole-cap-at-the-true-interior-trace.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  periodic:
+    name: Resolved cap ${{ matrix.input }} at ${{ matrix.cut }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2"]
+        cut: ["3","3.5"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORIGINAL_BUNDLE: 3932f841c5fbfb920f2ed66847857c6bd3789c98
+      SCIENCE_INPUT: ${{ matrix.input }}
+      INNER_CUT: ${{ matrix.cut }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and verify the three governing READMEs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/actual-repo"
+          cd "$RUNNER_TEMP/actual-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=7e84e68ac19048ae4de191d68d64b0bcca46e489
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48599404737
+          name: larger-boundary-splines-${{ matrix.input }}-48599404737
+          path: ${{ runner.temp }}/exact-discrete
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Evaluate saved spline surfaces on three independent quadrature grids
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$RUNNER_TEMP/exact-discrete"
+          mkdir -p "$target"
+          cd "$target"
+          git -C "$RUNNER_TEMP/actual-repo" show "7e84e68ac19048ae4de191d68d64b0bcca46e489:topics/visible-flex-larger-amplitude/scripts/r1604/physical_normal.py" > physical_normal.py
+          cat > d4.py <<'EXACT_DISCRETE_SOURCE'
+          """Finite Darboux work through three saved Cartesian spline annuli on their exact common metric."""
+          from pathlib import Path
+          import hashlib
+          import json
+          import os
+          import zipfile
+          import numpy as np
+          from numpy.polynomial.legendre import leggauss
+          
+          word = int(os.environ['SCIENCE_INPUT'])
+          os.environ['CAP_JET'] = str(word)
+          def verify(data, token):
+              actual = hashlib.sha256(data).hexdigest()
+              if actual != token:
+                  raise RuntimeError(f"source identity {actual} != {token}")
+          
+          source = Path('source.py').read_bytes()
+          verify(source, 'c2dd01084cfb88d6388b9470fa00c8b183d59ea5c12f53409750dac82f24dc5a')
+          verify(Path('join.npz').read_bytes(), [
+              'a0e9d60d27c79f93b1df3ccad42dca43bbfc9b58aac8a2bac44b317cd698d9df',
+              'a3824f9e258de47573fece7728ed78ee26d9b968c6caa8b022a726b7c7717212',
+              '3f35950832c250b63387d7e6b508077f82bc0d28c9f5adaaa3734e0192e77d30'][word])
+          with zipfile.ZipFile('cap.zip') as archive:
+              member, = [p for p in archive.namelist() if p.endswith('disk_to_normal.json')]
+              verify(archive.read(member),'0944f307262a81dc0f7d37e9eea79116b2919a82f340873f5117705b08e05db0')
+          base = {}
+          definition, execution = source.decode().split('rows=[];states={}',1)
+          assert 'np.savez_compressed' not in definition and 'least_squares(' not in definition
+          exec(compile(definition,'saved_parent_definition.py','exec'),base)
+          states=np.load('join.npz',allow_pickle=False)
+          n,J=[(26,10),(24,10),(27,10)][word]
+          amps=[[.332,.331,.32,.28,.24,.16,.08,0.],[0.,.08,.16,.24,.28,.32,.331],[0.,.16,.28]][word]
+          derivatives=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
+          def actual_z(x,q,amp,index):
+              # Vertical coordinate in the original rotating frame is the Cartesian height.
+              Z=base['project'](x,q,amp)[:,:,:,2].copy()
+              tags,_=base['basis'](np.array([0.]),np.array([0.]),n,J,amp)
+              y=states[f'p{index}_2']
+              assert len(tags)==len(y)
+              B=base['spl'](x,n)
+              for frequency in set(k for axis,k,j in tags if axis==2):
+                  coef=np.zeros(B.shape[2])
+                  for col,(axis,k,j) in enumerate(tags):
+                      if axis==2 and k==frequency:coef[j]=y[col]
+                  for i,(dx,dq) in enumerate(derivatives):
+                      angle=np.real((1j*frequency)**dq*np.exp(1j*frequency*q))
+                      Z[i]+=(B[dx]@coef)[:,None]*angle[None,:]
+              return -Z
+          
+          import math
+          from scipy.optimize import least_squares
+          from numpy.polynomial.chebyshev import chebval,chebder
+          
+          raw=Path('physical_normal.py').read_bytes()
+          def git_hash(b):
+              return hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest()
+          assert git_hash(raw)=='4dc1019c9a4cf98053adc628f9a6421a2b07c03c'
+          disk_src=raw.decode().split('def main():')[0]
+          old='y=np.r_[(np.arange(nr)+(.283 if hold else .5))/nr,1.]'
+          new='y=np.r_[(1-np.cos(np.pi*(np.arange(nr)+(.283 if hold else .5))/nr))/2,1.]'
+          assert old in disk_src
+          disk_src=disk_src.replace(old,new)
+          a=disk_src.index('                T=Chebyshev.basis(i)');b=disk_src.index('                yy=y[:,None]',a)
+          disk_src=disk_src[:a]+'''                # Regular disk polynomials evaluated using Chebyshev recurrences.
+                          T=Chebyshev.basis(i)
+                          t=2*y*y-1
+                          P=T(t);P1=T.deriv(1)(t)*4*y;P2=T.deriv(2)(t)*16*y*y+4*T.deriv(1)(t)
+                          W=(1-y*y)*y**j
+                          W1=(j*y**(j-1) if j else 0)-(j+2)*y**(j+1)
+                          W2=(j*(j-1)*y**(j-2) if j>=2 else 0)-(j+1)*(j+2)*y**j
+                          b0=(W*P)[:,None];b1=(W1*P+W*P1)[:,None];b2=(W2*P+2*W1*P1+W*P2)[:,None]
+          '''+disk_src[b:]
+          pos=disk_src.index('        self.iz=z;self.ib=')
+          disk_src=disk_src[:pos]+'''        # Full prescribed height difference at the rim, with the exact regular
+                  # harmonic extension of its finite Fourier polynomial in the material disk.
+                  hfields=np.zeros((5,)+aa.shape)
+                  for order,co in enumerate(boundary_coeff):
+                      if order==0 or co==0:continue
+                      wave=2*co*np.exp(1j*order*q)
+                      first=order*y[:,None]**(order-1)*wave[None,:]/self.R
+                      second=(order*(order-1)*y[:,None]**(order-2)*wave[None,:]/self.R**2
+                              if order>=2 else np.zeros_like(first))
+                      hfields+=record(first.real,-first.imag,second.real,-second.imag,-second.real)
+                  self.z+=hfields
+          '''+disk_src[pos:]
+          ns={'__name__':'prescribed_complete_rim'}
+          exec(compile(disk_src,'real_saved_inner_dirichlet.py','exec'),ns)
+          f=ns['Frozen']()
+          cut=float(os.environ['INNER_CUT'])
+          q=np.arange(768)*2*np.pi/768
+          ref=base['src'](np.array([[cut]]),q,.332)[:,0]
+          def vdot(a,b):return np.sum(a*b,axis=-1)
+          E,F,C=vdot(ref[1],ref[1]),vdot(ref[1],ref[2]),vdot(ref[2],ref[2])
+          mu=np.sqrt(C/(E*C-F*F))
+          past={}
+          rows=[];solutions={}
+          which={0:[0,3,5,7],1:[0,2,4],2:[0,1,2]}[word]
+          for idx in which:
+              amp=amps[idx]
+              original=actual_z(np.array([cut]),q,amp,idx)[:,0]
+              baseline=-base['src'](np.array([[cut]]),q,amp)[:,0,:,2]
+              shift=original[0]-baseline[0]
+              co=np.fft.rfft(shift)/len(q)
+              spectral_error=float(np.sum(abs(co[169:]))*2+np.sum(abs(co[:169].imag))*2)
+              # The saved parent uses 2,4,...,168 caps and even Cartesian z harmonics.
+              if spectral_error>1e-10:raise ValueError(('unexpected boundary spectrum',spectral_error))
+              co=co[:169].real.astype(complex)
+              ns['boundary_coeff']=co
+              candN=mu*(-original[1]+F*original[2]/C)
+              p=original[2]/np.sqrt(C)
+              candZ2=1-p*p-candN*candN
+              realq=lambda ks,coeff:coeff[0].real+2*np.real(np.exp(1j*np.outer(q,np.arange(1,len(coeff))))@coeff[1:])
+              rec=dict(word=word,cut=cut,amp=amp,index=idx,max_nonconstant_boundary_change=float(abs(shift-np.mean(shift)).max()),
+                       whole_source_spectrum_error=spectral_error,initial_angular_Z2=float(candZ2.min()),stages=[])
+              solved={}
+              for nrmode,ang,ny,nq in [(4,4,19,48),(7,7,28,76),(10,10,38,104),(14,12,47,128)]:
+                  prob=ns['Disk'](f,cut,nrmode,ang,ny,nq)
+                  prev={tag:val for tag,val in solved.items()}
+                  start=np.array([prev.get(tag,0.) for tag in prob.labs])
+                  fit=least_squares(lambda v:prob.calc(v,amp),start,jac=lambda v:prob.calc(v,amp,True),
+                                    max_nfev=55,xtol=4e-13,ftol=4e-13,gtol=5e-12,x_scale='jac')
+                  solved=dict(zip(prob.labs,fit.x));hold=ns['Disk'](f,cut,nrmode,ang,ny+18,nq+48,True)
+                  report=hold.audit(fit.x,amp)
+                  v=np.array(report['Neumann'])
+                  # The parent disk reports inward derivative of the convex height.
+                  realN=-realq(q,v[:,0]+1j*v[:,1])
+                  diff=realN-candN
+                  summary={k:v for k,v in report.items() if k!='Neumann'}
+                  summary.update(n=nrmode,m=ang,nfev=fit.nfev,gap=float(np.max(abs(diff))),gap_rms=float(np.sqrt(np.mean(diff**2))),
+                                 min_direct_Z2=float(np.min(1-p*p-realN*realN)),normal2=float(2*np.mean(diff*np.cos(2*q))),
+                                 normal4=float(2*np.mean(diff*np.cos(4*q))))
+                  rec['stages'].append(summary)
+                  print("INNER_TRUE_TRACE",word,cut,amp,nrmode,json.dumps(summary,allow_nan=False),flush=True)
+              solutions[f'c{idx}']=fit.x
+              solutions[f'd{idx}']=co
+              solutions[f'n{idx}']=v
+              rows.append(rec)
+              Path('inner_dirichlet.json').write_text(json.dumps(rows,allow_nan=False))
+              np.savez_compressed('inner_dirichlet.npz',**solutions)
+          EXACT_DISCRETE_SOURCE
+          test "$(git hash-object d4.py)" = "$ORIGINAL_BUNDLE"
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+          python -u d4.py
+          sha256sum inner_dirichlet.json inner_dirichlet.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: interior-traces-${{ matrix.input }}-${{ matrix.cut }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/exact-discrete/inner_dirichlet.json
+            ${{ runner.temp }}/exact-discrete/inner_dirichlet.npz
+          retention-days: 90
