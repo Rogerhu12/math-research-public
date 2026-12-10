@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：92f32090f0e1369cee36c5e49c2138df79638bf2
+最近读过的提交：9d00f5f47f090d846d8304e4f1821a2cce73812d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 - [R1621](results/R1621-all-prime-powers-and-the-alternating-heegner-scalar.md)。全素数幂实际 Heegner 导数在有理秩二群上的坐标理想为单一交替标量 $(c_p)$，非零即给原通常有限。[三轨道交叉约化](notes/2026-12-10-six-cross-reductions-of-three-heegner-orbits-detect-the-full-alternating-content-at-all-prescribed-prime-powers.md) 在有限域同时读取任意有限模数的全部理想。待证无穷多个 $c_p\ne0$；R1622 给非分裂 Cartan 上的有理 CM 除子检验。R1618 的 Cayley 固定除数给独立的通常有限素数计数等式。
 
 ## 新增数学结论
-
-### R1614补证：A common quotient of two original Taylor coefficients
-
-原theta相差六阶的Taylor系数商在两型同时保有原有限性判据，已有必非零子式和本素整除，仍缺该子式的其余分母界。[完整证明](results/R1614-exact-inert-factorial-content-and-collective-reference-cost.md)。
 
 ### R1616：Independent horizontal tests and common minor denominators
 
@@ -101,3 +97,7 @@ Cartan行在每个精确p阶复乘新商上均有满射分解，指定CM除子�
 ### R1623补证：Sharp cost of the degree of a common horizontal multiplier
 
 在给定次数d和指数高度下，原核共同分母最小对数的主项为cN log(N/d)，上下界同时成立。[完整证明](results/R1623-class-polynomials-removing-first-horizontal-poles.md)。
+
+### R1624补证：A nonzero stride minor with all exterior denominators controlled
+
+有限良素数假设下同一指定主子式非零且外分母可控，尚欠无穷位高度与局部秩亏的严格比较。[完整证明](results/R1624-integral-toda-sections-and-inert-frobenius-return.md)。
