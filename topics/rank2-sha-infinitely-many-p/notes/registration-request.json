@@ -1,13 +1,13 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "supplements": [],
-  "entries": [
+  "supplements": [
     {
-      "number": 1615,
-      "source": "notes/2026-12-10-an-exact-global-pole-lattice-for-the-signed-cm-traces-of-every-depth-and-the-horizontal-constant-term.md",
-      "result": "results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md",
-      "title": "Exact pole lattices for signed CM traces at every depth",
-      "summary": "在固定原曲线上，水平常数项加上至第h层的有号CM和，在所有单极点全局函数上的值理想恰有指数h−⌊(N+S_h)/e_{h+1}⌋。"
+      "number": 1613,
+      "source": "notes/2026-12-10-a-quadratic-cartier-differential-with-the-native-inert-heegner-value-and-separate-supersingular-poles.md",
+      "result": "results/R1613-seven-independent-periods-for-the-actual-cartier-test.md",
+      "title": "The original quadratic Cartier values and private double poles",
+      "summary": "七支二次微分在原点的值精确读惯性目标平方；密度一各支有任意固定多个私有双极，尚缺原点非零。"
     }
-  ]
+  ],
+  "entries": []
 }
