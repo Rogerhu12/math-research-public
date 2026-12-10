@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：51c70304dd3380507d8795f2bbb836a5650a86ca。
+最近读过 README 的提交：b137d89efc3b8381744d997ac395b9223aa5e83e。
 
 ## 近期已证明
+
+- **R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent**（已证明）：[完整证明](results/R2119-a-finite-ordinary-class-obstruction-to-lifting-the-original-two-division-line-through-full-three-descent.md)。任意原 K、整或非整 J、p≡1 mod 3。原三次域上三同源 Selmer 线可提升到对偶满三 Selmer 群，当且仅当有限个迹零对角三次式之一处处可解。普通理想类检验失败即迫原线在 Cassels–Tate 根基外，三同源 Sha 至少二维，满三 Selmer 上界省二。两侧所有线皆可检验。
 
 - **R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three**（已证明）：[完整证明](results/R2119-every-width-six-target-contains-the-original-two-division-class-at-a-prime-congruent-to-one-modulo-three.md)。任意实际 K、整或非整 J、p≡1 mod 3 的每个宽六靶。原二标 S₃ 线都在首侧三同源及满三 Selmer 群中，原三次域迹零范型处处表示 2s/b。秩零则原线进入 Sha[φ]，解析秩零则 Sha[3] 至少二维。
 
@@ -24,10 +26,8 @@
 
 - **R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type**（已证明）：[完整证明](results/R2119-the-original-binary-standard-representation-and-a-degree-eight-zero-at-each-principal-cusp-type.md)。真极与实际 S₃ 二标：每个剩余阶＞4 的主系列提升还有原二标标准表示的投影，η(2)≠±1 时仍在层 9p^{2a}。两符号域为不同虚二次域且 J 非立方，得八维中心零值；二标域 M 时两种三次方向各有零值。
 
-- **R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole**（已证明）：[完整证明](results/R2119-every-regular-principal-pair-and-a-split-steinberg-system-at-a-true-pole.md)。真极点现迫出所有已达层的每个正则主系列，包括模三自逆者。p≡1 mod 3 另必有精确层 9p、a_p=1、模三半单 1⊕χ₋₃ 的非 CM 新形式 g，在实际实号 ω 与原三标扭曲上中心消失；J 在 Q₃ 为立方时至少二阶。
-
 ## 当前缺口和工作文件
 
-把无条件原线与有分裂支撑时的普通理想类障碍结合，比较多个真范数的同一域。
+把不同实际三次曲线的第二次下降放进同一个普通类群及局部三次剩余矩阵。
 
 类数 2、3、4 已排除；类数一和至少五未全清。非挠投影及中心乘积零仍需在实际激活的同一系统上给出足够的消失或非零定理。极点同余尚不能排除全部分母。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)，证明路径如上。
