@@ -51,3 +51,5 @@
 ## R1618 — complete polar-cap reach and exterior supports
 
 [R1618](results/R1618-the-complete-cosine-polar-cap-movie-has-reach-greater-than-04081.md) proves individual whole-disk reach $>.4081$ throughout the true $X=4$ cosine cap movie, $>.3488$ on the entire two-parameter disk and $>.3908$ on its full-amplitude rotation to a nonplanar diagonal rim. [Physical bounds on both offset supports](notes/2026-12-10-r1618-true-polar-affine-supports-and-offsets.md) give all-time one-sided tests for exterior annulus points. Matching a connected exterior at the fixed full metric and checking its own curvature and remaining global contacts are open.
+
+- [R1619](results/R1619-exact-area-between-every-two-latitudes-on-a-thick-closed-movie.md) preserves the exact area between every two latitudes, pointwise angular speed, zero shear circulation, three open isometric pieces, full tube and material chord on R1600. The previous energy prescription gives a strict total area excess. [Physical positions with measured two-jets](notes/2026-12-10-r1619-true-rim-and-physical-position-fields.md) fit the cap rim closely but still miss the interior Gram test.
