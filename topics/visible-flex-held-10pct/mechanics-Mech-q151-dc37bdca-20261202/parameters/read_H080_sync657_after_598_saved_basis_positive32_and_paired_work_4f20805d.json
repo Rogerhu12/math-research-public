@@ -1,0 +1,44 @@
+{
+  "schema": "q151-H080-sync657-saved-basis-positive32-readback-v1",
+  "entry": [
+    "scripts/read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d.py",
+    "5e4f7d2c838d4fc16f372fdc38be324815bdfc481e49ab8c4354c5ad0e94b846"
+  ],
+  "producer": [
+    "scripts/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.py",
+    "420dc4c77603707f90f1e3fd2bbf1a27bc2d9cde8d41824aa535ded5cf98df9a"
+  ],
+  "physical_plan": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d.json",
+    "41d18308739a98082a8144cade50b8cf914a4d8796ef694e7542c2757707ec33"
+  ],
+  "physical_job": [
+    "parameters/contact_H080_sync657_with_saved_basis_and_original_capture_containers_4f20805d_job.json",
+    "0f1ef85d101d8c27692ccd94a259bb3a22a514e09932f5f7bf485e20c66758af"
+  ],
+  "transport": [
+    "scripts/receive_complete_JSON_outputs_of_registered_completed_jobs_4f20805d.py",
+    "6d95206ab61bfdc66f497a287e39183982704b6636729c2dd8ba4485929ba8b4"
+  ],
+  "expected_execution": [
+    48449894208,
+    148823173966,
+    "eef1a7c87f99e83700774e97b8b7230296946455"
+  ],
+  "archive": {
+    "run_id": 48449894208,
+    "job_id": 148823173966,
+    "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+    "archive_id": 16374860089,
+    "archive_name": "q151-extension-48449894208-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+    "archive_bytes": 113818650,
+    "archive_sha256": "a63a97e1fb8f6704fc56f3b5d7e8eeab59b6d8b323aea6f80c88dd0d4c819390"
+  },
+  "original_step_conclusions": {
+    "7": "failure",
+    "10": "success",
+    "11": "success",
+    "12": "success"
+  },
+  "reader_case": "read-H080-sync657-after-598-positive32-paired-work"
+}

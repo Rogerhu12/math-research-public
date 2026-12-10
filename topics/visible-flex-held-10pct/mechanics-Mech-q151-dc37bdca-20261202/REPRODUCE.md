@@ -275,3 +275,16 @@ free50的contact_H080_free50_continue_original_uniform_tiles_with_spline_value_r
 `contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d.py`（5046 B/14b42aac…）仍调用原6bede缓存wrapper、30d7 Stage和afa8原物理。原base.POLICY scoped仅soft20→60，记录/检查同值；max128新块、270min数值限和原atomic退出点保持。首次610前驱须完整核原plan/job/ZIP/20policy和真实pure，再仅映比较entry/resource_stage；后续同entry严比。纯读55ac4a31…通过原f51beb/867a检查实际w.POLICY。future模板仍空，613二进制核后才填真实continued。
 
 旧M28 reader359a5ba6…去掉可能隐式获取的cat-file存在性probe；首遇固定commit显式filtered浅fetch，4次上限、5/15/30s退避，原180s调用/对象身份/完整三签不变。不以失败推填runtime。本批native不可用，只完成全签、逆修改与静态独审；成功须由新Actions回执确认。
+
+
+## Batch 615：实际原检查点与历史归档恢复
+
+本批入口仍 `parameters/extension_jobs_4f20805d.json`，两项及全签见[615记录](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)。
+
+H6参数 `contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json`（24013 B/10f9b102…）只把613原纯读的实际continued填入614的ff48d81a模板，仍锁定610生产plan/job/source/ZIP和23块work。调用14b42aac入口，soft60min、原max128新块/270min数值限/完整commit后退出；方向、原累加、接受规则及原2e−5/2%均同。未来纯读模板950 B/cec082b2…只填本物理plan/job，未来execution/archive/step仍空。
+
+同步657参数 `read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json`（1731 B/a09b37ad…）只填真实598执行、ZIP16374860089/113818650 B/a63a97e1…、原Step7failure与10–12success、reader_case。原5e4f主体不动，读取既有W/48前缀及实际后续，不做新平衡。
+
+四tar的原CSV清单保持。新增 `restore_owned_source_tar_archives_from_fixed_git_4f20805d.py`（4881 B/3d7b83ff…）仅处理四登记prefix；本地有原档则核size/blob，无原档则每进程/checkout首次通过已有git_transfer显式取固定374ddd，核commit、tree path/mode/blob及size后读完整原字节到BytesIO。消费者（10023 B/aa2a671d…）仅import和打开归档语句变化；原逐成员路径/类型/长度/SHA256、完整seen及原子写逐字保持。归档不写回工作树或暂存，未知prefix仍原tarfile行为。未作本地编译/数值测试；新Actions的既有恢复步骤验证实际使用。
+
+611实际M24三矩阵raw已经原签一致，75检查点直接复用。36pressure四块原身份检查未过，完整缓存仍不可用，3599物理保持未绑。记录此失败，不将不一致哈希当作数值误差大小或物理不一致的证明。

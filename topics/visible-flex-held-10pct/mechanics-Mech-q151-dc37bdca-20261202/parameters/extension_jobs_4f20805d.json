@@ -1,29 +1,35 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "batch": 614,
+  "batch": 615,
   "jobs": [
     {
-      "name": "read-H080-free50-after-58step-2067tile-continuation",
-      "script": "read_H080_free50_saved_radius_search_and_measured_K32_reference_4f20805d.py",
+      "name": "H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
+      "script": "contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_H080_free50_after_598_58step_2067tile_continuation_4f20805d.json",
+        "{task}/parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
         "--plan-sha256",
-        "48851ab98b08a88770f99c52ccf8c20c28c2ac19fcbc5f8db0c90690a33b4ac4",
+        "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--grid-dir",
-        "{grid}"
+        "--minutes",
+        "270"
       ]
     },
     {
-      "name": "read-H060-original-M28-recorded-runtime-and-frozen-source-identities",
-      "script": "read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.py",
+      "name": "read-H080-sync657-after-598-positive32-paired-work",
+      "script": "read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d.py",
       "args": [
         "--plan",
-        "{task}/parameters/read_the_original_H060_M28_runtime_from_its_complete_fixed_Git_result_4f20805d.json",
+        "{task}/parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json",
         "--plan-sha256",
-        "7cac427372cf74f0c709128bd903991a3acabb14347a1d542d02d0593cc779e2",
+        "a09b37ad5bbd1f0e0d7c02068bc747c146578dc1ac357808404ab5da07d4f6b0",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}"
       ]

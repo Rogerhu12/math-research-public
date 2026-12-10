@@ -1,0 +1,14 @@
+{
+  "name": "read-H080-sync657-after-598-positive32-paired-work",
+  "script": "read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d.py",
+  "args": [
+    "--plan",
+    "{task}/parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json",
+    "--plan-sha256",
+    "a09b37ad5bbd1f0e0d7c02068bc747c146578dc1ac357808404ab5da07d4f6b0",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

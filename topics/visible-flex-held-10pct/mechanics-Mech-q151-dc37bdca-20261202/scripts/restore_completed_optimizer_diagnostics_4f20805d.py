@@ -8,13 +8,14 @@ from pathlib import Path
 import tarfile
 import tempfile
 from archive_restore_diagnostics_4f20805d import record_failure
+from restore_owned_source_tar_archives_from_fixed_git_4f20805d import open_archive
 
 
 def restore(base, prefix="completed_original_optimizer_diagnostics_4f20805d", member_name="progress.json"):
     folder = base / "results/source_receipts"
     with (folder / (prefix + ".csv")).open() as source:
         records = {r["path"]:r for r in csv.DictReader(source)}
-    with tarfile.open(folder / (prefix + ".tar.gz"), "r:gz") as archive:
+    with open_archive(base, prefix) as archive:
         seen = set()
         for member in archive:
             key = member.name

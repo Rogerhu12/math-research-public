@@ -1,0 +1,403 @@
+{
+  "schema": "q151-batch615-original-23-tile-continuation-and-fixed-source-capacity-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "batch": 615,
+  "baseline": {
+    "commit": "374ddd80a26f61421ad63a7e42d328396628dc4e",
+    "parent": "9e506c74a56a7e83aabb5b8e0ff0c6d16647388a",
+    "root_tree": "69c7e92121f2d188a9d9ffea609447c70a278982",
+    "current_head": "374ddd80a26f61421ad63a7e42d328396628dc4e",
+    "engineering_tree": "3534815bd612f836045bf3b941b25b34f25ab16e",
+    "engineering_bytes": 199963244,
+    "files": 14,
+    "attempts": 2
+  },
+  "capacity": {
+    "fixed_source": "374ddd80a26f61421ad63a7e42d328396628dc4e",
+    "retired": [
+      {
+        "path": "results/source_receipts/original_free_native_path_records_4f20805d.tar.gz",
+        "bytes": 1205891,
+        "git_blob": "4bad15bba65748debe71f9585ca3e11c8526c68b",
+        "immutable_source": "374ddd80a26f61421ad63a7e42d328396628dc4e"
+      },
+      {
+        "path": "results/source_receipts/contact_first_level_original_cycles_4f20805d.tar.gz",
+        "bytes": 680264,
+        "git_blob": "03818dc5dacc0a117c3a5a4d000772fe93f09e18",
+        "immutable_source": "374ddd80a26f61421ad63a7e42d328396628dc4e"
+      },
+      {
+        "path": "results/source_receipts/completed_intermediate_solver_records_4f20805d.tar.gz",
+        "bytes": 576847,
+        "git_blob": "88c41e433adf97e782cad2b5659cb03d7ed113b9",
+        "immutable_source": "374ddd80a26f61421ad63a7e42d328396628dc4e"
+      },
+      {
+        "path": "results/source_receipts/completed_original_optimizer_diagnostics_4f20805d.tar.gz",
+        "bytes": 435786,
+        "git_blob": "e88d5ece7e446dfb9baceb39e368278ad4149aef",
+        "immutable_source": "374ddd80a26f61421ad63a7e42d328396628dc4e"
+      }
+    ],
+    "original_bytes": 2898788,
+    "net_released_bytes_before_other_batch_files": 2893849,
+    "method": "Only these four registered tar files leave the current tree. The immutable original Git blobs are read whole into BytesIO after original path, mode, object type, byte count and Git-blob checks. Original CSV per-member path/type/bytes/SHA256/seen-set and atomic writes remain unchanged. No tar is written back or staged.",
+    "fetch": "Each process/checkout explicitly fetches the fixed commit through the existing git_transfer helper before its first use, caching only success after commit-type verification; no pre-fetch cat-file existence probe.",
+    "checks": {
+      "H6_template_only_continued": true,
+      "H6_continued_equals_actual_restore": true,
+      "sync657_four_binding_fields_only": true,
+      "jobs_plan_sha_valid": true,
+      "capacity_consumer_inverse": true,
+      "capacity_explicit_fetch_inverse": true
+    },
+    "reviews": [
+      "447",
+      "cloud_recovery (initial helper)",
+      "root (both helper versions and consumer inverse)"
+    ],
+    "native_execution_available": false,
+    "numerical_values_changed": false
+  },
+  "H060": {
+    "actual_sources": [
+      {
+        "path": "results/runs/48486598256/extension-1-read-H060-F51-610-committed-paired-material-and-spline-observations/output/actual_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+        "ref": "1a56cf0545afca01fd2bad98d07e6977a55263b1",
+        "bytes": 35187,
+        "sha256": "05df23c10be0af3a4dbaf32df9e86e6772b8a4899c0e081e215ae6009e237f01",
+        "git_blob": "9eaeddef7c13927a808ea672dd2a3b05fa77f195"
+      },
+      {
+        "path": "results/runs/48486598256/extension-1-read-H060-F51-610-committed-paired-material-and-spline-observations/output/restore_H060_mobile_F51_accepted_fields_and_compensated_material_work.json",
+        "ref": "1a56cf0545afca01fd2bad98d07e6977a55263b1",
+        "bytes": 1440,
+        "sha256": "844398d56f0c5f7b2109dc31cd6bcb847b9b2f05e042dca7739e5930dae0686c",
+        "git_blob": "754a908e6ecc411257668575c75901fd233c30bf"
+      },
+      {
+        "path": "results/runs/48486598256/extension-1-read-H060-F51-610-committed-paired-material-and-spline-observations/output/H060_F51_original_paired_material_timing.json",
+        "ref": "1a56cf0545afca01fd2bad98d07e6977a55263b1",
+        "bytes": 8560,
+        "sha256": "a5070096ce9f81dadf9814b3a2db7e854ea0b86322512b470fbe24803dabd99d",
+        "git_blob": "aeea42cf5ff216c11a592d6722be8fbd8913146b"
+      },
+      {
+        "path": "results/runs/48486598256/extension-1-read-H060-F51-610-committed-paired-material-and-spline-observations/output/H060_F51_moving_material_0000.json",
+        "ref": "1a56cf0545afca01fd2bad98d07e6977a55263b1",
+        "bytes": 1237,
+        "sha256": "657a8b94960f8ebfbb214ca628ef478e6666d1e07084cb70e9f71ffdff09697b",
+        "git_blob": "5b1f44cd242acac4646527cd7c36bb8af2d5b76f"
+      }
+    ],
+    "actual_archive": {
+      "archive_bytes": 465270666,
+      "archive_id": 16371828235,
+      "archive_name": "q151-extension-48481085822-1-H060-free80-F51-continue-the-saved-paired-cursor-with-spline-value-reuse",
+      "archive_sha256": "7b10130a7854c06693937b1adb2a9838689a7637cffb895a28a9350dbbeb48b6",
+      "job_id": 148928650081,
+      "run_id": 48481085822,
+      "source_commit": "73f76f525c20b59afef76df3ecede2b950264beb"
+    },
+    "reader_execution": [
+      48481085822,
+      148928650081,
+      "73f76f525c20b59afef76df3ecede2b950264beb"
+    ],
+    "archive_read_complete": true,
+    "new_accepted_steps": 0,
+    "current_unchanged": true,
+    "current_field": "search/states/91a3ca0ebe4b0014597a2af31fa68b446ce8aa6a672b2fa68192081c08575cc4.npz",
+    "current_x": "abe4f143d0440b19fb037562e964a27876e8b50c6c9f2068b993351c4c420218",
+    "current_physical_total": "702724dfc3c5824512daec74a872d8ba2ec429256850f2070123d7c3936f9224",
+    "original_residual": 0.07721800997229379,
+    "original_scale_supported": false,
+    "original_stationary": false,
+    "new_committed_tiles": 13,
+    "committed_total": 23,
+    "group_total": 4436,
+    "accepted_field_count_increment": 0,
+    "work": {
+      "member": "search/step_0000/group_000/work.npz",
+      "bytes": 69546,
+      "sha256": "fc97697e92ff0f5e5137ae410d4f65d59fa6632db0508766a65d03e94892e38f"
+    },
+    "continuation": "The plan differs from the signed sixty-minute template only by the actual original restore.continued object. The initial 610 producer, archive, plan and job remain identified exactly. Maximum 128 new paired tiles, 270 numerical minutes, material order, accumulators, direction, Armijo and original stationarity/2% tests are unchanged.",
+    "timing": "Original 610 timing is byte-identical in the full pure readback. Preparation and per-commit times are observations, not an uncached causal comparison or a new scientific acceptance criterion.",
+    "physical_plan": {
+      "path": "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
+      "ref": "e13cb5648034eaabb44f152a90a1658d06851c76",
+      "bytes": 24013,
+      "sha256": "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76",
+      "git_blob": "98f45e2e64cddcbac58bd9f45af3e6a4440aa016"
+    },
+    "physical_job": {
+      "path": "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d_job.json",
+      "ref": "e13cb5648034eaabb44f152a90a1658d06851c76",
+      "bytes": 540,
+      "sha256": "5f5b3ab8df030f24b6cee27d7b9af25a159f2a27b6439431f62d3f95543ac3a5",
+      "git_blob": "45da5c05f44a72b1e746b872394c8700397a6936"
+    },
+    "future_readback": {
+      "path": "parameters/read_H060_F51_after_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d_template.json",
+      "ref": "e13cb5648034eaabb44f152a90a1658d06851c76",
+      "bytes": 950,
+      "sha256": "cec082b2df72c9d6694e3e9f87c145ebac1389593872c17c5ee8d467e855e429",
+      "git_blob": "01e8025e86b86bc5e870e19f7bce2e1e2e1aed78"
+    }
+  },
+  "sync657": {
+    "plan": {
+      "path": "parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json",
+      "ref": "fc1a833dee18db55e4d3006cbf4c1308d407b626",
+      "bytes": 1731,
+      "sha256": "a09b37ad5bbd1f0e0d7c02068bc747c146578dc1ac357808404ab5da07d4f6b0",
+      "git_blob": "43997c9c1638066ac6fa6c3db39920b95cce5888"
+    },
+    "job": {
+      "path": "parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d_job.json",
+      "ref": "fc1a833dee18db55e4d3006cbf4c1308d407b626",
+      "bytes": 444,
+      "sha256": "2b2c078a236926e07223ffb675666288ccaed283e364052f9f4a57a4acdcf104",
+      "git_blob": "2a8f450bb11d0d1aa262242d8922d48fd8358940"
+    },
+    "original_template": {
+      "path": "parameters/read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d_template.json",
+      "ref": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "bytes": 1393,
+      "sha256": "a568d7b196a56373f1685e95697d532281261797426a2e1123f72aa591d94670",
+      "git_blob": "56802e3464f7d5d39db96a699272ff4fa7269e9d"
+    },
+    "binding": "Only expected_execution, actual archive, actual original step conclusions and reader_case are filled. Original saved W, 48-step prefix, positive32 producer and paired work reader are unchanged.",
+    "actual_archive": {
+      "run_id": 48449894208,
+      "job_id": 148823173966,
+      "source_commit": "eef1a7c87f99e83700774e97b8b7230296946455",
+      "archive_id": 16374860089,
+      "archive_name": "q151-extension-48449894208-1-H080-sync657-saved-W48-positive32-original-capture-continuation",
+      "archive_bytes": 113818650,
+      "archive_sha256": "a63a97e1fb8f6704fc56f3b5d7e8eeab59b6d8b323aea6f80c88dd0d4c819390"
+    },
+    "new_accepted_count": null,
+    "new_current_field": null
+  },
+  "runtime": {
+    "result": {
+      "path": "results/runs/48489744851/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/output/H060_original_M28_recorded_numerical_runtime_and_frozen_sources.json",
+      "ref": "9afd24bf4fbaa488f03815211fb0a2f5b3f16365",
+      "bytes": 23331,
+      "sha256": "b39458d673376886b4a647957b7ecf96c580ae9ddd7f0f2c5a507e146c460637",
+      "git_blob": "beefafd5008cd530709728c0b2f932f887d6edfe"
+    },
+    "run": {
+      "path": "results/runs/48489744851/extension-1-read-H060-original-M28-recorded-runtime-and-frozen-source-identities/run.json",
+      "ref": "9afd24bf4fbaa488f03815211fb0a2f5b3f16365",
+      "bytes": 1801,
+      "sha256": "9afaca9debbcecc429d1eb42060993657dc08208cfb12f8f3c13feb61f0adae7",
+      "git_blob": "a07e5b301572f14045a9b29f9b7d2ea911c0ded8"
+    },
+    "semantic_readback_complete": true,
+    "materials_traversed": 0,
+    "new_equilibria": 0,
+    "original_recorded_runtime": {
+      "loaded_numeric_libraries": null,
+      "numpy": "2.3.5",
+      "python": "3.12.16",
+      "scipy": "1.17.0",
+      "thread_settings": {
+        "MKL_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_CORETYPE": null,
+        "OPENBLAS_NUM_THREADS": "1"
+      }
+    },
+    "current_runtime": null,
+    "current_runtime_unknown_reason": "The registered 574 H6 natural-reference receipt contains no actual runtime record.",
+    "old_H0": "2f45233884373a56529cc5150bdaffd98efe507b2cadf0c52b003c8c00d1a808",
+    "current_H0": "0067751b701ef1ccba58cf73867938b38f00f0f3e51ef7308880384e726cb16a",
+    "natural_array_error_bound": null,
+    "old_control_rows_recovered": false,
+    "old_natural_matrix_recovered": false,
+    "limitation": "Actual old runtime and source identities do not supply the missing numerical old/new A or H0 error bound; unrecorded current runtime and loaded transitive hashes remain unknown."
+  },
+  "H080_reference_cache": {
+    "actual": {
+      "path": "results/runs/48485303681/extension-1-cache-H080-M24-36-natural/output/H080_M24_and_36_actual_natural_reference_cache.json",
+      "ref": "e8836eb427d9b9a492e2c7b60a42ea965f321629",
+      "bytes": 9580,
+      "sha256": "b3e013e47abf9bfb0398b2c444173036509bf2e6236caba7af10a4146f481bba",
+      "git_blob": "941c7b5cb3e5ece01a1624f14d023e14b80836a9"
+    },
+    "controls": {
+      "path": "results/runs/48485303681/extension-1-cache-H080-M24-36-natural/output/H080_cache_fresh_and_literal_M24_controls.json",
+      "ref": "e8836eb427d9b9a492e2c7b60a42ea965f321629",
+      "bytes": 4430,
+      "sha256": "85cac6677bfb7141e8ee2e96127ae9d0dbe7d26ac54b2e71139b22030ce4c324",
+      "git_blob": "7b4ac33534faf43d28ee1f7c9c4b6fe15e31c048"
+    },
+    "checkpoint_index": {
+      "path": "results/runs/48485303681/extension-1-cache-H080-M24-36-natural/output/H080_M24_natural_checkpoint_files.json",
+      "ref": "e8836eb427d9b9a492e2c7b60a42ea965f321629",
+      "bytes": 11445,
+      "sha256": "ceca76da4018c1ae1d0bd583ad322e480a79b4c7fa0b153beea9dbd0df143bb7",
+      "git_blob": "f4ce58a0016f5b91ef77f05d16dc94f16d30254a"
+    },
+    "execution": {
+      "run_id": 48485303681,
+      "job_id": 148942636613,
+      "source_commit": "d2abb4c36ef78afa4cdb82696ca91e24edacd5a8",
+      "solver_step": "failure",
+      "archive_hash_and_publication_steps": "success"
+    },
+    "archive": {
+      "archive_id": 16374290535,
+      "archive_name": "q151-extension-48485303681-1-cache-H080-M24-36-natural",
+      "archive_bytes": 31929303,
+      "archive_sha256": "1b0b0bdef760494a620563a1b2e2902d332db41fd479fae9b12e3389806899d8"
+    },
+    "M24_actual": {
+      "A": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+      "W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+      "H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+    },
+    "M24_expected": {
+      "A": "08a56a0b79901f32b695e5cde225c6fa07ba9e1646e8ca24ed82c20437aa12f8",
+      "W": "f63be6ce68940ec9db67d8d00478ef4073e8b1e38bb5b58e53e17e7e48aaf27d",
+      "H0": "21b2f9ce1c7105f8705ef00ee565f24bb3752042a3d240b0d7eb7a245d8f4d88"
+    },
+    "M24_operator_payloads_identical": true,
+    "M24_A_raw_identical": true,
+    "retained_control_relative_by_row": [
+      1.5086638904762278e-25,
+      1.5111784570164225e-25,
+      1.5438621092424638e-25,
+      1.1920670008120264e-25,
+      7.070041322112785e-25,
+      5.067424039928333e-25,
+      5.067424039928309e-25
+    ],
+    "old_retained_check": 2e-10,
+    "added_controls_exact": true,
+    "saved_M24_checkpoint_files": 75,
+    "pressure_common_native": true,
+    "pressure_block_raws": {
+      "cross": "b063426d70b1c04822b19269024ff754bcf7ee0070efeb32d57e5ea5e439c098",
+      "small": "e12ff0dad65ff54da1954842c98215a11c6c8f53bd91fcecf9bd289585384b68",
+      "local": "6ed71990f22a0e0bb1dd47bc385256697be3272c97d13d20bb5e07a7f02d8b49",
+      "top": "3e2088fdc7665fc1b2f685fa2ea5f0b82f876980748a83d5e0fa9e9f65cd5366"
+    },
+    "pressure_block_payloads_identical": false,
+    "error_type": "ValueError",
+    "error": "Computed pressure reference cache differs from the original natural metric",
+    "cache_ready": false,
+    "completed_accepted_deformed_field_integrations": 0,
+    "next": "Reuse the complete original M24 checkpoint; recover the original saved 36-window blocks or establish their original comparison. Do not dispatch return310 before the registered cache is complete."
+  },
+  "rules_receipt": {
+    "path": "results/runs/48435283307/extension-11-rules-refresh/output/rules.json",
+    "ref": "c70e41635ab043add05b042e6bc63da4e22d55d0",
+    "bytes": 1548,
+    "sha256": "5b60cfc34417358ac1236744d732c1b6f1f114e782a3459da786092f6c5f4b88",
+    "git_blob": "ff7756848999c51c662f53b6ea0f8a8145351f3b"
+  },
+  "rules_actual_public_pull_utc": "2026-12-10T06:36:06.283955+00:00",
+  "rules_actual_private_pull_utc": "2026-12-10T06:36:13.000662+00:00",
+  "three_READMEs_unchanged": true,
+  "next_rules_request_utc": "2026-12-10T07:16:06Z",
+  "next_actual_pull_deadline_utc": "2026-12-10T07:36:06Z",
+  "scientific_acceptance_changed": false,
+  "accepted_report_values_changed": false,
+  "new_jobs": [
+    {
+      "name": "H060-free80-F51-continue-23-paired-tiles-in-sixty-minute-stages",
+      "script": "contact_H060_F51_continue_committed_paired_work_in_sixty_minute_stages_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
+        "--plan-sha256",
+        "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "read-H080-sync657-after-598-positive32-paired-work",
+      "script": "read_H080_sync657_saved_basis_with_original_capture_containers_4f20805d.py",
+      "args": [
+        "--plan",
+        "{task}/parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json",
+        "--plan-sha256",
+        "a09b37ad5bbd1f0e0d7c02068bc747c146578dc1ac357808404ab5da07d4f6b0",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/restore_owned_source_tar_archives_from_fixed_git_4f20805d.py",
+      "ref": "2852438510f7b5808802243d567055a0fec833ef",
+      "bytes": 4881,
+      "sha256": "3d7b83ff65a604ec6f16642def050498b0220b8afb14d8b424a1c363602b2703",
+      "git_blob": "315103693fd7ab59e96a9009c628f1a2cb6d24b1"
+    },
+    {
+      "path": "scripts/restore_completed_optimizer_diagnostics_4f20805d.py",
+      "ref": "76f51939b78b997d438a8cb6237bae1ded0b6278",
+      "bytes": 10023,
+      "sha256": "aa2a671dfaff292c98e30d126e05fc405b7328f79212bc27e32f8a174118ac50",
+      "git_blob": "1e541c0137519460db21b05d4de8f0c37c1da4ca"
+    },
+    {
+      "path": "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d.json",
+      "ref": "e13cb5648034eaabb44f152a90a1658d06851c76",
+      "bytes": 24013,
+      "sha256": "10f9b102ebed0e911423bf2894d1d7733b7008a3b02600ba12de4d47e11a8c76",
+      "git_blob": "98f45e2e64cddcbac58bd9f45af3e6a4440aa016"
+    },
+    {
+      "path": "parameters/contact_H060_F51_continue_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d_job.json",
+      "ref": "e13cb5648034eaabb44f152a90a1658d06851c76",
+      "bytes": 540,
+      "sha256": "5f5b3ab8df030f24b6cee27d7b9af25a159f2a27b6439431f62d3f95543ac3a5",
+      "git_blob": "45da5c05f44a72b1e746b872394c8700397a6936"
+    },
+    {
+      "path": "parameters/read_H060_F51_after_the_610_origin_and_23_paired_tiles_in_sixty_minute_stages_4f20805d_template.json",
+      "ref": "e13cb5648034eaabb44f152a90a1658d06851c76",
+      "bytes": 950,
+      "sha256": "cec082b2df72c9d6694e3e9f87c145ebac1389593872c17c5ee8d467e855e429",
+      "git_blob": "01e8025e86b86bc5e870e19f7bce2e1e2e1aed78"
+    },
+    {
+      "path": "parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d.json",
+      "ref": "fc1a833dee18db55e4d3006cbf4c1308d407b626",
+      "bytes": 1731,
+      "sha256": "a09b37ad5bbd1f0e0d7c02068bc747c146578dc1ac357808404ab5da07d4f6b0",
+      "git_blob": "43997c9c1638066ac6fa6c3db39920b95cce5888"
+    },
+    {
+      "path": "parameters/read_H080_sync657_after_598_saved_basis_positive32_and_paired_work_4f20805d_job.json",
+      "ref": "fc1a833dee18db55e4d3006cbf4c1308d407b626",
+      "bytes": 444,
+      "sha256": "2b2c078a236926e07223ffb675666288ccaed283e364052f9f4a57a4acdcf104",
+      "git_blob": "2a8f450bb11d0d1aa262242d8922d48fd8358940"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "ref": null,
+      "bytes": 1193,
+      "sha256": "8e1a772bb7edbf03bb01ee04ea959e491e62001573cca45b5a546a4c7d6de8a0",
+      "git_blob": "246c5e47c81c00136db9ad35eaf87fb84a055498"
+    }
+  ]
+}

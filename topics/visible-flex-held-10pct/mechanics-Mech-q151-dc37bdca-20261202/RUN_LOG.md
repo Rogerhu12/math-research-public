@@ -362,3 +362,20 @@ free50保留ordinary ΔΠ，657保留原uniform paired scalar顺序，当前598�
 613 runtime STOP1355 B/f5d860bd…只证实cat-file -e固定3b8bcf…对象60s超时，材料0；不推定具体网络原因。新16559 B/359a5ba6…去掉可能隐式下载的probe，显式原filtered fetch固定提交，最多4次、间隔5/15/30s，原每次180s及最终对象/完整文件三签不变；逆回f71bbe全文、plan/job只签传播，428独审。实际runtime和旧新矩阵误差界仍未知。
 
 06:22:19限流后统一退避至06:32:34最小probe成功，未换认证；native06:29:40仍不可用。R61真实公开/私有pull **06:36:06.283955/06:36:13.000662 UTC**，1548 B/5b60cfc3…回执根核、三README同；R62计划07:16:06请求、07:36:06前真pull。本批只派free50原pure与旧runtime纯读，原验收及REPORT接受值不变。
+
+
+## Batch 615 — 实核23块后接续；原归档容量整理
+
+614主线374ddd80…后，[615完整来源](notes/batch615_verified_F51_continuation_and_fixed_Git_capacity_4f20805d.json)记录本批两项：H6原检查点续算、598同步657原pure；原接受值/REPORT不变。
+
+613 H6原pure完整成功，ACTUAL35187 B/05df23c1…、RESTORE1440 B/844398d5…、材料1237 B/657a8b94…及timing8560 B/a5070096…全签核；真实ZIP16371828235/465270666 B/7b10130a…。原场/方向同，10→23/4436、0新接受，work69546 B/fc97697e…。615计划24013 B/10f9b102…只将实际restore.continued填入614已审60min模板，job540 B/5f5b3ab8…。原max128、270min、求和次序/方向/Armijo/原门同。新增窗口只减少重复准备开销，尚无实际速度比或新平衡场。
+
+598657的Step7 failure、10–12success；实际ZIP16374860089/113818650 B/a63a97e1…核实。参数1731 B/a09b37ad…只填原模板的execution/archive/steps/reader_case，job444 B/2b2c078a…；实际新步数待原5e4f读回。614free50原pure已success，等待完整语义与原前缀核验。
+
+614旧M28 runtime纯读成功：23331 B/b39458d6…、run1801 B/9afaca9d…。实际旧Python3.12.16/NumPy2.3.5/SciPy1.17.0、线程1，574当前runtime及旧新矩阵误差界仍null；未恢复旧行/旧矩阵，不能由同源推出误差界，材料0/新平衡0。
+
+611天然cache的M24 A/W/H0全部与原raw一致，75检查点保存于ZIP16374290535/31929303 B/1b0b0bde…；fresh retained相对差最大7.0701e−25、原新增控制列逐字同。36pressure块common_native=true但四raw不等原，在原身份check退出，cache_ready=false；M24直接复用，原返310的13步/1172块继续保留，不派其物理。9580 B/b3e013e4…、4430 B/85cac667…、11445 B/ceca76da…已整核。
+
+目录逼近200MB，四个原tar共2898788 B保留于固定374ddd历史；辅助4881 B/3d7b83ff…显式取固定commit、核原path/mode/size/Gitblob，整字节BytesIO交原恢复器。原消费者10023 B/aa2a671d…只改import/打开入口，逆改全等原9965 B/20c1942b…；CSV逐成员SHA、seen、路径/类型及原子恢复全部保持，净释放2893849 B（不含本批其他文件）。不写回tar、不重压缩或取大正文到备用工具。447/cloud/root静审；根另根据613实际探针超时改成首次显式fetch，逆改已核。新运行负责实际恢复验证。
+
+R61两仓真pull06:36:06/06:36:13 UTC、三README同；R62计划07:16:06、真pull截止07:36:06。native仍不可用；未新增科学门。
