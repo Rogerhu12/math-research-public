@@ -23,3 +23,5 @@
 2026-12-10 15:30:51 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1623补证：Sharp cost of the degree of a common horizontal multiplier。在给定次数d和指数高度下，原核共同分母最小对数的主项为cN log(N/d)，上下界同时成立。
 
 2026-12-10 15:30:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1624补证：A nonzero stride minor with all exterior denominators controlled。有限良素数假设下同一指定主子式非零且外分母可控，尚欠无穷位高度与局部秩亏的严格比较。
+
+2026-12-10 15:31:02 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1625。真正Cartan同源在局部恰为一致化元。秩一新商的λ挠Sha维数等于原p挠维数加零或二，差值由原Selmer群在辅助素数的像决定。

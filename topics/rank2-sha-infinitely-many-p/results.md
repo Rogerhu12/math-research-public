@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1625（The integral Hecke order and residual defect of the auxiliary CM quotient）**。真正Cartan同源在局部恰为一致化元。秩一新商的λ挠Sha维数等于原p挠维数加零或二，差值由原Selmer群在辅助素数的像决定。[完整证明](results/R1625-the-integral-hecke-order-and-residual-defect-of-the-auxiliary-cm-quotient.md)。
+
 - **R1624（Integral Toda sections and inert Frobenius return）**。原theta Hankel截面满足Toda递推；给出整个惯性Frobenius回返及原点处特纤维Smith形。[完整证明](results/R1624-integral-toda-sections-and-inert-frobenius-return.md)。
 
 - **R1623（Class polynomials removing first horizontal poles）**。真实CM类多项式消去小素首极圈，降低全窗分母，且与不同研究素数处的原位读数相容。[完整证明](results/R1623-class-polynomials-removing-first-horizontal-poles.md)。
