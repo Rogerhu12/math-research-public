@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 9ac6735ea2d094f9c044fbdd274fef66569ca540
+Latest README comparison: 8abe46121702ffe8dec80abe068d7c70b890c9d0
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/995023b0ba3b83892dfba3639e0a0fb42768c31e/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -29,3 +29,5 @@ Latest README comparison: 9ac6735ea2d094f9c044fbdd274fef66569ca540
 [R1644](results/R1644-the-entire-marked-conformal-broad-torus-has-the-required-normal-tube.md) proves the full two-sided reach $\ge.29814\lambda(h)>.29751>.1D_0$ on the complete R1640 movie. Both normal layers and both focal inequalities are certified over the entire R1646 speed strip. The same closed movie has equal total area, one marked conformal class, material motion $>.411D_0$ and image separation $>.0186D_0$.
 
 [R1652](results/R1652-a-metric-gap-with-equal-area-and-identical-marked-conformal-class.md) proves a common spectral error $>.067035$ at the actual equal-area endpoints of R1640 for arbitrary registrations, even though all marked conformal data agree. [Whole power integrals](notes/2026-12-10-r1652-independent-speed-and-complementary-energy-pairs.md). Change an endpoint image or the scaling prescription.
+
+[R1654](results/R1654-all-eight-frozen-spline-waists-fail-the-initial-reach.md) excludes all three outstanding R1643 fixed waists by actual initial curvature and diameter. Words 0 and 1 fail even with both caps removed if the opposed band points remain. [Physical tests](notes/2026-12-10-r1654-fixed-point-tests-on-the-three-remaining-spline-bands.md).
