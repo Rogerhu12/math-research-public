@@ -7,7 +7,7 @@
 1. Two complete R1602-type saddle spheres used shared smooth cubic time controls, seven training times and 17 independent evaluation times. Words 0 and 1 gave initial diameters 1.98829 and 1.97526. Their terminal Gram errors were 1.04497 and 1.05514, and their terminal sampled normal-chord radii were .12387 and .09933.
 2. Three original-band nonrigid meridian tori, words 0 through 2, were evaluated at 13 times. The outward word 1 gave terminal Gram error .919013 and sampled normal-chord radius .160665. The two inward configurations gave terminal errors above 536 and 631. Their regularized initial Gram comparisons used an explicit denominator floor .035, so those nonzero initial diagnostics cannot measure a discrepancy between a map and its own metric. The next geometry uses the unregularized initial position derivatives.
 3. The changed-curvature three-word search first stopped during compilation. Numba 0.61.2 rejected the scalar NumPy clip before the first physical row of any word. The subsequent scalar min/max implementation completed the 512 proposed inputs per word, with 447, 319 and 511 valid coarse trajectories and 8, 7 and 8 fine trajectories. Word 2 attained sampled material ratio .22508047 and focal product 12.0633. Its normal-chord radius alone was .250894. Taking both focal and normal-chord constraints gives radius/initial diameter about .08290. The two source packages are byte-identical after the single literal replacement in the serialized working JSON, from `c=max(.6,min(3.15,b-y*(b-a)/(y-x)));` to `c=np.clip(b-y*(b-a)/(y-x),.6,3.15);` to reconstruct the original failed input. Preserve the original bytes including trailing newline conventions; the reconstructed blob is `c37590112a8f4a89808c023381eba68b2af1fe76`.
-4. The four turning-density words 0 through 3 use the given seeds, 18 generations of 48 candidate proposals, four search times and 13 final times, each evaluated on 100 by 112 angular and radial nodes. Their best final material ratios were .23313242, .27635227, .20980503, .23597150. The corresponding minima over the focal and ordered normal-chord radius tests, divided by the initial diameter, were .09762193, .09732501, .10279275 and .09687180. The respective maximum Gram errors were 4.23824, 2.70806, 2.28637 and 4.80310. These are sampled diagnostics.
+4. The four turning-density words 0 through 3 use the given seeds, 18 generations of 48 candidate proposals, four search times and 13 final times, each evaluated on 100 by 112 angular and radial nodes. The final ordered normal-chord checks use every second node in each coordinate; the curvature calculation uses the full displayed grid. Their best final material ratios were .23313242, .27635227, .20980503, .23597150. The corresponding minima over the focal and ordered normal-chord radius tests, divided by the initial diameter, were .09762193, .09732501, .10279275 and .09687180. The respective maximum Gram errors were 4.23824, 2.70806, 2.28637 and 4.80310. These are sampled diagnostics.
 5. Freeze the first final row of turning-density word 2. Its parameter order is `[T,pt,b6,dp,a,b,c2,p,off,jit,R0,g,as,e,m,u4,p4,kc,a2,d]`. The physical parameters are the binary64 reals represented by the following round-tripping decimal literals.
 
 ```json
@@ -22,14 +22,14 @@ Read each JSON package, install its `files` by their given relative names, and r
 
 ### cwRing
 
-[Literal source package](../scripts/r1607/continuous-time-saddle-rings.json). Scientific run 48572579970, source `c76d1510a42fd4a9edd6f42d73d97021f4a4b9e1`. The uncommitted complete numerical record has 17379 bytes, Git blob `da1e2c4cdfc2501d34ba7ddc427150a6f77df564`, SHA-256 `c82a64866f74d97cc4b4a56ec3c9371a7f200e8b0734f93543c52435f547e7be`. Commands from the original matrix used `quarter_screw_continuous_time_complete_ring_metric.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
+[Literal source package](../scripts/r1607/continuous-time-saddle-rings.json). Scientific run 48572579970. The uncommitted complete numerical record has 17379 bytes, Git blob `da1e2c4cdfc2501d34ba7ddc427150a6f77df564`, SHA-256 `c82a64866f74d97cc4b4a56ec3c9371a7f200e8b0734f93543c52435f547e7be`. Commands from the original matrix used `quarter_screw_continuous_time_complete_ring_metric.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
 
 - 16417333089, 19500 bytes, `50cd4f85d7860547337dbe1b19051a9207bebf4da6be1b2cc873fc72fb6fde89`
 - 16416863756, 27379 bytes, `ccabcf0555e01736cc7719520511b894ddbdfc967a51166fc3be94dd178676de`
 
 ### openTorus
 
-[Literal source package](../scripts/r1607/original-hard-band-meridians.json). Scientific run 48574359011, source `83d520d7757245211d62efe027764c0c6cec7810`. The uncommitted complete numerical record has 21296 bytes, Git blob `37db5acbf41751f442a8f13004eda126baad8420`, SHA-256 `96e62dd891993d558787eb51c566966eda10beeb18a43fc9ffb4c480d94592fa`. Commands from the original matrix used `quarter_screw_closed_nonrigid_meridian_torus.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
+[Literal source package](../scripts/r1607/original-hard-band-meridians.json). Scientific run 48574359011. The uncommitted complete numerical record has 21296 bytes, Git blob `37db5acbf41751f442a8f13004eda126baad8420`, SHA-256 `96e62dd891993d558787eb51c566966eda10beeb18a43fc9ffb4c480d94592fa`. Commands from the original matrix used `quarter_screw_closed_nonrigid_meridian_torus.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
 
 - 16420150041, 9764 bytes, `8b7445db873df2dc9dd879be64894285c3738d9f37b73eaa867e7332a4917d2a`
 - 16419855487, 8772 bytes, `41b0c0f2fc1783369a3a7db69028723822ac7c3c15d6cbde9ee500be616304ff`
@@ -45,7 +45,7 @@ The reversible one-token source change above restores this original input. Scien
 
 ### newHardReady
 
-[Literal source package](../scripts/r1607/changed-frenet-closed-meridians.json). Scientific run 48576612567, source `55c597235d003ac9ae75e9d6b482113f21d36fb2`. The uncommitted complete numerical record has 39587 bytes, Git blob `11cf93ee40826e2dc7aad24e8c4cb6ad94bfba64`, SHA-256 `25e10a8e5b7aefaef8398203716a2c71b73ca5b965512b94cee695565a586b2d`. Commands from the original matrix used `quarter_screw_changed_physical_frenet_torus.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
+[Literal source package](../scripts/r1607/changed-frenet-closed-meridians.json). Scientific run 48576612567. The uncommitted complete numerical record has 39587 bytes, Git blob `11cf93ee40826e2dc7aad24e8c4cb6ad94bfba64`, SHA-256 `25e10a8e5b7aefaef8398203716a2c71b73ca5b965512b94cee695565a586b2d`. Commands from the original matrix used `quarter_screw_changed_physical_frenet_torus.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
 
 - 16420342453, 43284 bytes, `939ff86abd9ea77a2aaa8ceb53b4580a43ef1b34ceb14a86694bdd4faed1d670`
 - 16419871890, 58991 bytes, `32cca4961a2e5027e960921596162a9e0df22a8cba099e34cf4f98049d77af79`
@@ -53,7 +53,7 @@ The reversible one-token source change above restores this original input. Scien
 
 ### curvTor
 
-[Literal source package](../scripts/r1607/shaped-turning-density-search.json). Scientific run 48577618974, source `65e8ca00a9f2ac2278bcf6e30c8f78afca4565fc`. The uncommitted complete numerical record has 89185 bytes, Git blob `f8fde17b6c018acdbdbe52f4341becbe0c28b109`, SHA-256 `bb3eb07cb2cc19e51f84fc2335ca936a1a73816cc89972fefd81be2ba673dfef`. Commands from the original matrix used `quarter_screw_true_turn_density_and_shaped_cross_sections.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
+[Literal source package](../scripts/r1607/shaped-turning-density-search.json). Scientific run 48577618974. The uncommitted complete numerical record has 89185 bytes, Git blob `f8fde17b6c018acdbdbe52f4341becbe0c28b109`, SHA-256 `bb3eb07cb2cc19e51f84fc2335ca936a1a73816cc89972fefd81be2ba673dfef`. Commands from the original matrix used `quarter_screw_true_turn_density_and_shaped_cross_sections.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
 
 - 16421045886, 9666 bytes, `0dd659dea4f7c5e4b8ef283d3a22f8533983d70dff98e169637d37f792737eb3`
 - 16420213861, 9584 bytes, `16369902337c69dc2f0e03122baa7d2796f83cded9022bf979555e0bfec55445`
@@ -62,7 +62,7 @@ The reversible one-token source change above restores this original input. Scien
 
 ### arbTor
 
-[Literal source package](../scripts/r1607/directed-closure-marker-and-whole-diameter.json). Scientific run 48579064953, source `bc56ccbf2397d6fe8cbfb91fe0033b31e50f926e`. The uncommitted complete numerical record has 6600 bytes, Git blob `5749aa21fdad8decab685d243bf8b6a4e8c4975b`, SHA-256 `6d1bb4d589b1ccfcd8b2c6643876b1c4f65b1682450d6c323c5be9beabcf7a15`. Commands from the original matrix used `quarter_screw_directed_new_torus_positions.py` and `quarter_screw_collect_new_torus_directed_support.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
+[Literal source package](../scripts/r1607/directed-closure-marker-and-whole-diameter.json). Scientific run 48579064953. The uncommitted complete numerical record has 6600 bytes, Git blob `5749aa21fdad8decab685d243bf8b6a4e8c4975b`, SHA-256 `6d1bb4d589b1ccfcd8b2c6643876b1c4f65b1682450d6c323c5be9beabcf7a15`. Commands from the original matrix used `quarter_screw_directed_new_torus_positions.py` and `quarter_screw_collect_new_torus_directed_support.py`; the input numbers and driver order are given above. Each original numerical artifact is identified below by ID, archived bytes, and SHA-256.
 
 - 16421880308, 25561 bytes, `ca9c57747f795747186e5b2bb18158bae69e2f257bf057c7b7e78913820484ef`
 - 16421471815, 25755 bytes, `16d6fc03fefc3256f59726e0b0ba3dcf212d4e9acd153f0a051b2eb4d325a8a6`

@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: f6b62ba54457800b30c16703d93b0fd0174f4243
+Latest README comparison: 93261852d54c8d124f842c970b2d59671396ad34
 
 [Earlier R1584–1599 results and pending fixed-input obligations](https://github.com/Rogerhu12/math-research-public/blob/b4f7076bdb8f054ca0eab367eab14b2fb32d4dcb/topics/visible-flex-larger-amplitude/HANDOFF.md) include the R1590/R1592/R1597 obstructions and the R1595/R1598/R1599 S4 and polar geometry. The [results index](results.md) links the full history.
 
@@ -29,3 +29,5 @@ Latest README comparison: f6b62ba54457800b30c16703d93b0fd0174f4243
 [R1609](results/R1609-exact-angular-metric-and-transverse-energy-on-every-ring-of-a-thick-closed-motion.md) keeps the R1600 full tube, actual initial diameter, material distance and image change together with the full metric on a waist belt and two polar disks, the exact angular entry everywhere and the arclength mean transverse squared speed on every ring. Both remaining errors have zero ring mean; the pointwise ppm and same-input refinement on the annuli remain open. [Actual cap-to-waist and whole-ring trials](notes/2026-12-10-r1609-dihedral-rings-and-the-finite-cap-annulus.md).
 
 [R1610](results/R1610-a-disk-of-finite-polar-cap-isometries-and-uniform-spatial-interface-bounds.md) gives the original R1600 caps at $X=3.5,4$ a complete disk $a^2+b^2\le .332^2$ of fixed-metric embedded realizations. A full-amplitude phase rotation reaches the required diagonal mirror with a nonplanar rim. The original cosine family's $X=4$ true normal has pointwise width $<.002790$ over all amplitudes. A fixed ratio bound converts any admissible whole-cap scalar residual $\eta\le .002$ to a true conormal error $<3.32\eta$. Three material marks exclude the old quarter-antisymmetric-height seam on all four original terminal caps. [Sources and inward developments](notes/2026-12-10-r1610-finite-polar-height-disks-and-free-waist-data.md). Full annular matching and the joined sphere's tube remain open.
+
+[R1611](results/R1611-an-initial-material-shortcut-for-the-opposite-ruled-strip.md) excludes a rear straight strip parallel to the true front rulings on the frozen broad R1607 metric, even with three entries within 1 ppm and arbitrary connecting annuli. Two rear centers require a terminal chord $>2.83005$, while their transported material path has length $<2.77496$. [Independent and freely moving rear walls](notes/2026-12-10-r1611-transported-rulings-and-an-initial-material-path.md) retain a full-metric construction problem.
