@@ -48,3 +48,11 @@ On the saved direction, the $3/64$ step had working full strain $0.32938294$ aga
 
 
 The coupled-character continuation compares the full physical box direction itself, the reduced correction, and their midpoint on the actual immersion. Every proposal uses the same initial integer field and a quantized increment. Among those passing independent registered strain, true endpoint motion and sampled normal constraints, it retains the smallest attained full strain. Marked harmonic and character prices remain attached to each independently improving candidate. A linear box optimum is never counted as a physical step.
+
+## A ninth actual field on the same frozen target
+
+The independent restoration of the saved physical box direction accepts $3/64$. The registered lower and upper errors are $0.32790054$ and $0.32938294$, giving a decrease in the full sampled peak from $0.33064633$. The sampled geometric maximum is $0.99877382$. The directed endpoint witnesses give $D_0<2.592533144$, signed material motions greater than $0.30573416D_0$ and $0.57503318D_0$, and unmarked motion greater than $0.18623062$ in world units.
+
+The $(1,-1)$ harmonic-area error decreases from $0.12569177$ to $0.12419509$. The two coupled seven-character Gram discrepancies decrease from $0.02441666$, $0.01281687$ to $0.02425114$, $0.01274451$. Against knot zero, the four directed energy-ratio intervals at knots $44,140,315,328$ are contained respectively in $[1.10478721,1.10481618]$, $[1.10191902,1.10194288]$, $[1.10771966,1.10774388]$, $[1.10610301,1.10612906]$. The second ratio increases. In particular the knot-315 lower endpoint gives a necessary common relative error exceeding $0.05110720$ on this ninth physical movie under every identity-isotopic re-registration. The finite favorable normal measurements still require full-space and full-time verification on this object. Further refinement of the fixed metric requires another actual change in the physical images.
+
+The ninth integer field is `8602289fad574b00c16465e11a51eeb5f987d849c58daa224c70e93df8513ef9` on the same frozen tensor `2353fd2469e0447f7a060568b11c1a94804e910af6f20f5b3f63ea7bb431edfd`. Its defining accepted increment and parent coefficient receipts are on native run 48595752917, artifact 16437171312, ZIP SHA-256 `84babae50079335a8f0b8a330614633d838658438037289e633a8128442c7a37`.

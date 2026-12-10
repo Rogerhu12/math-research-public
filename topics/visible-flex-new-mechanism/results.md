@@ -271,3 +271,5 @@
 - [半径与材料同取1/8、再移法向平行层](results/R940-a-registered-radius-eighth-and-a-continuous-parallel-profile-lower-the-metric-error-on-the-same-initially-induced-torus.md)。固定初g在441时的独网上侧误差 .91000600→.88958242；随后同一439时网 .89048951→.88841234，调和误差 .13749799→.13602257，面积对数峰 .00179552→.00086401。末物双材幅>.30087562/.56906821D₀、去标幅>.10882496，几何见证最坏焦比 .99863360。该末物全时法管及同g精化待证。
 
 - R940 已证明：[层价端点式](results/R940-a-differentiable-level-support-price-uses-just-the-two-endpoints-of-each-physical-segment.md)：同一正核保六行支撑价，交点出生处可导并可回到非平滑实价。
+
+- [同一冻结张量的第九个真实物理场](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)取3/64，独网上侧峰 .33064633→.32938294；调和面积模(1,−1)差 .12569177→.12419509，两个七字符谱差也降。结点315与初相的真实能量比>1.10771966，任同伦配准仍要求误差>.05110720。初径<2.592533144，双材幅>.30573416/.57503318D₀，去标幅>.18623062，有限几何峰 .99877382。
