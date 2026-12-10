@@ -12,7 +12,7 @@ from protect_tensor_peaks_and_move_actual_marked_periods import (
 from joint_true_first_metric import R as old_radius, CENTERS as old_centers, gram, material_tangents
 from true_fixed_tensor_on_compact_contact_material_charts import required_marks, d2
 from fractions import Fraction
-from true_scale_gram_windows import PhysicalScales, intervals, window_peak, additive_disk, directed_point_window
+from true_scale_gram_windows import PhysicalScales, intervals, window_peak, additive_disk, directed_point_window, directed_defect_witness
 from common_global_load_rotation import FourierField
 from integrable_rotating_cylinder_world import RotationTable, quaternion_matrix
 
@@ -226,6 +226,17 @@ def main():
             candidate=(jets(coords,centers,radius)[0,1:3]@curve(wi,t,clock)+curve(gi,t,clock)*B.global_change(t,coords)[0,1:3])
             checks.append(directed_point_window(p0-ad0,ad0,B.true_scales.ratio(0.),pt-ad,ad+gains[i]*candidate,B.true_scales.ratio(t),max(robust[j])))
         checked_windows.append(checks)
+    witnesses=[]
+    for j,i in enumerate(eligible):
+        current=[]
+        for sign,(t,x,y) in enumerate(at[j]):
+            coords=np.array([[x,y]])
+            p0=B.jets(0.,coords)[0,1:3];pt=B.jets(t,coords)[0,1:3]
+            a0=B.added_tangents(0.,coords)[0];a=B.added_tangents(t,coords)[0]
+            change=jets(coords,centers,radius)[0,1:3]@curve(wi,t,clock)+curve(gi,t,clock)*B.global_change(t,coords)[0,1:3]
+            z=directed_defect_witness(p0-a0,a0,B.true_scales.ratio(0.),pt-a,a+gains[i]*change,B.true_scales.ratio(t),sign)
+            current.append(dict(time=float(t),material=[float(x),float(y)],**z))
+        witnesses.append(current)
     ids=[i for j,i in enumerate(eligible) if i and peaks[j].max()<peaks[0].max()-1e-8]
     geo=unique_rows(np.vstack((gq,points((57,65),.391),sample_disks(B.patches,43))));bg=jets(geo,centers,radius)
     gs=np.unique(np.r_[B.ts,ht,(np.arange(79)+.352)/79])
@@ -256,7 +267,7 @@ def main():
         gains=gains,working_peaks=work.tolist(),working_old_product=work_old.tolist(),period_times=len(ht),period_and_area=harmonics,
         independently_measured=eligible,independent_grid=[len(tt),len(qq)],fixed_initial_metric_peak=peaks.tolist(),
         old_product_peak=old.tolist(),active=at.tolist(),area_scale_window_peaks=robust.tolist(),window_active=window_at.tolist(),
-        directed_area_scale_windows_at_measured_maxima=checked_windows,area_window_nonmonotone_checks=fallback,normalization_ratio_range=[min(x[0] for x in B.true_scales.cache.values()),max(x[1] for x in B.true_scales.cache.values())],
+        directed_area_scale_windows_at_measured_maxima=checked_windows,directed_peak_lower_witnesses=witnesses,area_window_nonmonotone_checks=fallback,normalization_ratio_range=[min(x[0] for x in B.true_scales.cache.values()),max(x[1] for x in B.true_scales.cache.values())],
         passed_held_metrics=ids,geometry_grid=[len(gs),len(geo)] if ids else [0,0],
         geometry={str(k):v.tolist() for k,v in costs.items()} if ids else {},geometry_locations={str(k):v.tolist() for k,v in worst.items()} if ids else {},
         failures=failed,physically_eligible=final,selected=selected)

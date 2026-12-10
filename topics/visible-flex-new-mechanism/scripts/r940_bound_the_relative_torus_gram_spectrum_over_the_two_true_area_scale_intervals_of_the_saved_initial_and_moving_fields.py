@@ -111,3 +111,41 @@ def directed_point_window(raw0,add0,range0,raw,added,ranges,guess):
         lower=e>=1 or all(psd([y-(1-e)*x for x,y in zip(a,b)]) for a in Au for b in Bl)
         if lower and upper:return dict(bound=str(e.upper()),monotone=[ia,ib],rounding_slack_power=k)
     return dict(bound=None,monotone=[ia,ib],rounding_slack_power=None)
+
+
+def directed_defect_witness(raw0,add0,interval0,raw,added,interval,sign):
+    """A lower defect bound for every pair of scales, for the supplied binary coframes."""
+    original=raw0+add0
+    present=raw+added
+    inv=np.linalg.inv(np.linalg.cholesky(original@original.T))
+    M=inv@present
+    _,V=np.linalg.eigh(M@M.T)
+    direction=inv.T@V[:,sign]
+    v=[arb(float(x)) for x in direction]
+    def extrema(R,D,pair):
+        z=[sum(v[i]*arb(float(R[i,j])) for i in range(2)) for j in range(3)]
+        h=[sum(v[i]*arb(float(D[i,j])) for i in range(2)) for j in range(3)]
+        a,b=[arb(float(x)) for x in pair]
+        def value(s):return sum((s*x+y)**2 for x,y in zip(z,h))
+        u,w=value(a),value(b)
+        hi=max(u.upper(),w.upper())
+        alpha=sum(x*x for x in z)
+        beta=sum(x*y for x,y in zip(z,h))
+        if alpha>0:
+            bottom=-beta/alpha
+            if bottom<a:lo=u
+            elif bottom>b:lo=w
+            else:lo=sum(y*y for y in h)-beta**2/alpha
+        else:
+            # Independent componentwise lower bounds also cover an exactly constant ray.
+            lo=arb(0)
+            for x,y in zip(z,h):
+                x0=a*x+y;x1=b*x+y
+                if x0>0 and x1>0:lo+=min(x0.lower(),x1.lower())**2
+                elif x0<0 and x1<0:lo+=max(x0.upper(),x1.upper())**2
+        return max(arb(0),lo.lower()),hi
+    denominator=extrema(raw0,add0,interval0)
+    numerator=extrema(raw,added,interval)
+    if denominator[0]<=0:raise ArithmeticError('uncertified witness denominator')
+    defect=1-numerator[1]/denominator[0] if sign==0 else numerator[0]/denominator[1]-1
+    return dict(sign=sign,lower=str(defect.lower()),direction=direction.tolist())
