@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1649（The additive convolution and the translated ordinary tangent）**。原切向对数的所有非平凡频率赋值与整体外部Smith因子精确可得，并控制中心平移的精度。[完整证明](results/R1649-the-additive-convolution-and-translated-ordinary-tangent.md)。
+
 - **R1648（A fixed elliptic difference extension and the exact central spectral density）**。范十三差分扩张三列代数独立，原同余类临界中心谱密度为四分之七。[完整证明](results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md)。
 
 - **R1647（Capitulation and point norm indices in the common unramified layer）**。原Selmer维四时所有好斜率在共同非分歧层的正负限制核有一致不变维数；点范数余维与新增秩满足精确等式，和达到p加七即给原主部有限。[完整证明](results/R1647-capitulation-and-norms-in-the-unramified-layer.md)。
