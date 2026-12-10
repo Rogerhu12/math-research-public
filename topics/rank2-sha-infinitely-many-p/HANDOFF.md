@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：17d561cccc432cb16cc74a02ce230e548151650e
+最近读过的提交：bfa92d9ba8a83c2db18199a98bf498bed9a7d8f9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - R1614 的原 theta 逐项 Taylor 商有非零子式和本素整除，缺同一子式全外素分母。R1616 的几何周期商有共同高度界，缺同一个非零子式足够强的坏素整除。
 
 ## 新增数学结论
-
-### R1610：The seventh-root period and every leading denominator block
-
-以原椭圆对数七次根作参数，同一固定周期比组合的全公分母和每块首精度均已精确确定；指定末位仍须证明。[完整证明](results/R1610-the-seventh-root-period-and-every-leading-denominator-block.md)。
 
 ### R1608补证：Two Kummer functions on the original Shimura curve
 
@@ -103,3 +99,7 @@
 ### R1618补证：The exact Cayley divisor and the single theta denominator
 
 显式范一环面的固定除数提取共同一阶因子，原单个系数的分母满足强整除律，最小公倍数的对数增长指数即通常有限素数总数。[完整证明](results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md)。
+
+### R1616补证：Sharp half-factorial costs of the opposite denominators
+
+真实水平原核有精确的全阶乘或半阶乘分母主项，常系数多项式消不去半阶乘主项。[完整证明](results/R1616-independent-horizontal-tests-and-common-minor-denominators.md)。

@@ -523,3 +523,5 @@
 2026-12-10 14:56:17 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1620。固定辅助虚二次域，每个双惯性辅助素数的导数同时给出一枚秩二有理点剩余类，任一研究素数分量非零即给通常主部零。
 
 2026-12-10 15:00:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1618补证：The exact Cayley divisor and the single theta denominator。显式范一环面的固定除数提取共同一阶因子，原单个系数的分母满足强整除律，最小公倍数的对数增长指数即通常有限素数总数。
+
+2026-12-10 15:07:08 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1616补证：Sharp half-factorial costs of the opposite denominators。真实水平原核有精确的全阶乘或半阶乘分母主项，常系数多项式消不去半阶乘主项。
