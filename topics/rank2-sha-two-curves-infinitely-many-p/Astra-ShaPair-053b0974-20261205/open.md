@@ -124,3 +124,6 @@ The single coefficient at degree 2p²+p−2 may still vanish at every large prim
 
 ### R365: 所有野线的同一二次式与原二阶差分
 尚缺证明三个系数同时为零的素数不可能余有限，并需控制原判别方向的相消。 [R365](results/R57-three-hundred-sixty-fifth-supplement-a-three-coefficient-second-difference-on-the-original-honda-expansion.md).
+
+### R366: 任一 Honda 系数非零即原 Ш[p]=0
+须证明无穷多个不同素数至少一个原系数非零；仅知道所有野线共用三项也还不够。 [R366](results/R57-three-hundred-sixty-sixth-supplement-nonzero-residual-sha-forces-simultaneous-vanishing-of-all-three-honda-coefficients.md).

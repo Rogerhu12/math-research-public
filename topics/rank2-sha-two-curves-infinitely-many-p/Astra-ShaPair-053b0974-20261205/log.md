@@ -415,3 +415,6 @@ With the wild break and Cartier identity, one residue coefficient of the unproje
 
 ### R365 — 所有野线的同一二次式与原二阶差分
 All local degree-p lines read one quadratic polynomial of three Honda coefficients. Its second difference at w=1 is nonzero exactly at unit height and zero residual Sha; the coefficient C_{p+1} vanishes unconditionally.
+
+### R366 — 任一 Honda 系数非零即原 Ш[p]=0
+The two-variable elliptic-unit component is in the (s−1)-st power of the maximal ideal times the local units, for s the usual residual dimension. Nonzero residual Sha forces all three Honda coefficients to vanish separately.
