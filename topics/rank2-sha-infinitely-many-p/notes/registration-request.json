@@ -2,48 +2,34 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "supplements": [
     {
-      "number": 1648,
-      "source": "notes/2026-12-10-a-fixed-quartic-unit-on-the-two-original-thirteen-orbits-and-its-exact-norm-nineteen-comparison.md",
-      "result": "results/R1648-the-fixed-elliptic-difference-extension-and-central-density.md",
-      "title": "Two original thirteen-orbits and the nineteen comparison",
-      "summary": "固定四次单位的对数非零，但其十九端几何范数和原行算子不同。"
+      "number": 1656,
+      "source": "notes/2026-12-10-strict-decrease-in-the-order-on-many-mixed-conductors-from-a-higher-elementary-divisor-of-the-single-trace-kernel.md",
+      "result": "results/R1656-one-determinant-for-the-three-prime-classes.md",
+      "title": "Strict decrease from a higher single-conductor elementary divisor",
+      "summary": "若单导子最大有限长度至少四，则至少p减二再减原阶个混合斜率的真实指数降至少二。"
     },
     {
-      "number": 1653,
-      "source": "notes/2026-12-10-the-absolute-height-of-one-fixed-field-product-of-the-original-finite-ordinary-tangent-readings.md",
-      "result": "results/R1653-the-opposite-prime-denominator-of-the-ordinary-tangent.md",
-      "title": "The absolute height of a single fixed-field product",
-      "summary": "全部取向与原真射线的固定域乘积高度有两种精确增长率，分别检测原切向零与非零。"
+      "number": 1657,
+      "source": "notes/2026-12-10-two-nonzero-logarithmic-coefficients-on-the-physical-thirteen-grid.md",
+      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
+      "title": "Two nonzero logarithmic coefficients on the physical grid",
+      "summary": "两个实际有权对数均非零，原行与混合整行的一导不能同零，附项仍在伴随成分。"
+    },
+    {
+      "number": 1657,
+      "source": "notes/2026-12-10-the-complete-set-of-residual-congruent-split-characters-in-a-marked-elliptic-unit-tangent.md",
+      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
+      "title": "All residual-congruent split characters on the marked tangent",
+      "summary": "所有指定p幂挠同余特征的真实椭圆单位切向均非零。"
     }
   ],
   "entries": [
     {
-      "number": 1654,
-      "source": "notes/2026-12-10-the-cassels-tate-pairing-on-a-terminal-negative-primary-is-the-old-local-graph.md",
-      "result": "results/R1654-the-terminal-negative-cassels-tate-form.md",
-      "title": "The terminal negative Cassels–Tate form is the old local graph",
-      "summary": "末端负号主部上的完美交替配对等于旧局部横向与有限部分的配对和，保留全局余链修正。"
-    },
-    {
-      "number": 1655,
-      "source": "notes/2026-12-10-the-full-finite-group-of-the-single-trace-kernel-at-order-two-and-the-vanishing-test-for-its-asymmetric-cubic.md",
-      "result": "results/R1655-the-single-conductor-primary-and-asymmetric-cubic.md",
-      "title": "The single-conductor finite group and the asymmetric cubic",
-      "summary": "单导子高位配对限制全部有限长度，指数二时给出全群，并判别非对称三阶类消失。"
-    },
-    {
-      "number": 1656,
-      "source": "notes/2026-12-10-one-determinant-for-the-three-prime-heegner-classes-and-the-top-divisors-of-the-single-prime-quotients.md",
-      "result": "results/R1656-one-determinant-for-the-three-prime-classes.md",
-      "title": "One determinant for the three-prime classes",
-      "summary": "正号维四时同一行列式标定三素类；共同非零时单导子有限长度达到上界。"
-    },
-    {
-      "number": 1657,
-      "source": "notes/2026-12-10-the-exact-real-quadratic-unit-of-the-full-thirteen-grid-and-the-physical-two-axis-operator.md",
-      "result": "results/R1657-the-real-quadratic-unit-and-the-two-axis-operator.md",
-      "title": "The exact real quadratic unit and the physical two-axis operator",
-      "summary": "十三双轴乘积为固定实二次单位的负二十四次幂；同权加性算子给回原行的显式倍数。"
+      "number": 1658,
+      "source": "notes/2026-12-10-the-full-exponent-of-the-original-primary-group-from-the-rational-scalar-when-a-cubic-heegner-class-is-primitive.md",
+      "result": "results/R1658-the-full-original-exponent-at-a-primitive-cubic.md",
+      "title": "The full original exponent when the cubic is primitive",
+      "summary": "指数二给出维四时旧交替标量与原主部指数的双向等式，原主部无限时三次单位标量逐层生成原可除群。"
     }
   ]
 }
