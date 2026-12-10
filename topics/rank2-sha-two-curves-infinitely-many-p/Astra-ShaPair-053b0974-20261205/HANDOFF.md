@@ -6,7 +6,7 @@
 
 [至R278完整交接](HANDOFF-through-R57-278-and-source85.md)逐字保先前证据与递归档案：三个停会H/log、九前缀issue、六渠道文献、R1082/R1084及私有来源真实范围。已登记结论不重做；未公认外部论证不能黑盒；Lean只用主定理一致且无额外公理。Wappler/source59及Jaswal/Hexagon2612.00903/source63直接沿已有审查，后者不混同arXiv同号光学文。新书目检查只记实际范围，不冒全量穷尽。
 
-root已亲核LZZ、Katz ICM1978、Pila–Tsimerman1412.8255 Th1.3、BT2506.03465 Th2.6/3.1、MR1503.04642 §§8–9、BF2206.09874 Th1.2/Cor6、IP math/0411496 Th4.5、Dee math/9901155 §§4.1–4.2、CLS II1005.4206(17)/Th2.1/§3。Fuchs–Pham1502.00768 Th2.2亦已读，后续仅将它用于真代数CM点的精确log非零，不假推估值最小。原文假设保留；具体读点与外部状态沿各证明及source notes。
+root已亲核Rubin I1.3/II2.2.2/2.2.10与parity DD Th1.4、Kim Cor1.2、LZZ、Katz ICM1978、Pila–Tsimerman1412.8255 Th1.3、BT2506.03465 Th2.6/3.1、MR1503.04642 §§8–9、BF2206.09874 Th1.2/Cor6、IP math/0411496 Th4.5、Dee math/9901155 §§4.1–4.2、CLS II1005.4206(17)/Th2.1/§3。Fuchs–Pham1502.00768 Th2.2亦已读，后续仅将它用于真代数CM点的精确log非零，不假推估值最小。原文假设保留；具体读点与外部状态沿各证明及source notes。
 
 ## 原完整群与已付中间接口
 
@@ -28,9 +28,15 @@ R277仅四已知MW点在每p,h给同两有限位，实际trace-zero Sel_u精确�
 
 这两个非零/独立微分只控制≤p/e+1的极部；其canonical primitive仍可同时只有低pole而没有p极项。两原wild系数同时零未排，不把原trace的真横向NV当G1。后续已全读pure-weight-p原usual残余上界及faithful tame CM点稿，继续分别找无穷p低价/最早位。
 
+## R280：原inert整个残余Selmer的独立上界
+
+[完整证明](results/R57-two-hundred-eightieth-supplement-pure-weight-p-and-the-original-inert-residual-selmer-group.md)。对两原曲线所有充分大p≡3(4)，同一pure CM值C_d(p)=(p−1)!Ω_d^(−p)L_f(barψ_d^p,p)给 2+dim_Fp Sha_Q[p]=dim_Fp usual Sel_p(Q)≤v_p C_d(p)≤p/2+O(p/logp)。实际LT两Coates–Wiles形式全H¹整格，modp coefficient Frobenius同时搬T与Tate dual；仅用Dee k=1的usual local comparison，不把其p>k全局定理用在k=p。全division/ray norm及Robert未depleted底类满足Rubin II2.2.10(ii)，Sah消两error，保whole residual injection。
+
+R253 inert parity+原rank2/root+与有限商Cassels–Tate交错给dim Sha[p]偶，故v_p C≤3即整个原Sha[p∞]=0；未证无穷这样的p。纯ψ^p不在全Cartan上lift coefficient Frobenius模p²，不假推更高层。9e/21ca旧row有限角相反，不能挪其Taylor上界。继续实际tame权一值的独立高度控制及原geometry最低位，两目标OPEN。
+
 ## 真实提交与来源同步
 
-R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
+R279 main66c56b32c65cc4a6201c2bf83829d7d0832572c5/#85-7571071166。R275 main1dea94fc9f1127a1885f1a1d19082dabcdf87276/#85-7570832165；R276 main2bcaffad81cd3eceec2381b0812782acca96bac9/#85-7570880144；R277 maine80d9e4dbb9e66be31bd426b827616447ec50830/#85-7570939688；R278 main89069175795896fd7f3a90d385e376c5aab6e021/#85-7571011651。
 
 - public root blob: b9484a599d60e395cafa7258690df32bca330fc2
 - topic README blob: 4efd0d91f756df1546b584bfcb5a0b57dd2a821b
@@ -47,6 +53,6 @@ private22目录只两会变，root两个新H和所有log additions已读；一�
 
 ## 操作约束与继续
 
-root唯一writer。native原RAM active已失，recovery85为stale8a clone；从当前origin/main另开branch再literal pull，保原workspace及local-only checkpoints。00:35与00:53附近native仍offline/502。依据根8/17用完整小UTF8文本、最新base、不force及expected-head继续，CAS竞争就重新核规则/本会文件后重建。API读不是actual pull。
+root唯一writer。native原RAM active已失，recovery85为stale8a clone；从当前origin/main另开branch再literal pull，保原workspace及local-only checkpoints。00:35与00:53附近native仍offline/502；随后终端恢复，新partial clone到recovery86在150秒超时，尚无新actual pull。依据根8/17用完整小UTF8文本、最新base、不force及expected-head继续，CAS竞争就重新核规则/本会文件后重建。API读不是actual pull。
 
 R265曾因新增私有详细审计被automatic approval拒绝，安全公开批已分开；被拒checkpoint绝不推、不以API绕过。PAT只瞬时CLI，不落文件。H<10KB/open<30KB/单件<100KB/log每条≤5物理行；每结论即发及issue给真实hash。规则变就立即只读差异照新规则；至少每小时actual双同步。研究继续，不以中间报告或环境失败收尾。

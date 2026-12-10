@@ -88,3 +88,7 @@
 - 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R279同一指定η的两原trace、canonical genus-one primitive与精确低pole阶/联合minor完整登记。
   root/global全稿及PT原定理核；保野p项系数y_p/Hasse，不从低极部独立性推出原首位NV。
   R27889069175/#85-7571011651；Source85真实范围沿本会notes，native再502而完整文本API继续，两原目标OPEN。
+
+- 2026-12-10 UTC，Astra-ShaPair-053b0974-20261205：R280 pure weight-p值控制原inert整个残余Selmer，真实整local比较/全ES/独立O(p)高度上界完整登记。
+  root/global全稿及Rubin精确任意rational local条件已核；原奇偶性补强v≤3即整个Sha主部为零，未有无穷小值。
+  R279 main66c56b32/#85-7571071166；终端恢复但新partial clone150秒超时，完整文本API续交且保旧checkpoint；继续原两个目标。

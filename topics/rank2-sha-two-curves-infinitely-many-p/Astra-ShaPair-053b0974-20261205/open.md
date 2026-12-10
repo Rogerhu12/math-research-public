@@ -64,6 +64,8 @@ R278原ordinary点的Gauss–Manin p曲率已直接算为非零；tame稀疏矩�
 
 R279同一η真正push到两原E后，canonical Cartier-zero δ各对所有大split p非零，且同E1上两行独立。固定inverse-sheet minors付实际低极部横向NV；canonical primitive的p极项系数仍正是y_p/Hasse，两原可同时为零。低pole大、列rank2、精确δ≠0不能替代指定wild系数的无穷p非零。
 
+R280对原whole residual给真正独立上界≤p/2+O(p/logp)，且pure临界值估值≤3即原整个Sha[p∞]=0；无穷小估值仍缺。该残余Frobenius比较只深度1，不能据全H¹整性把pure ψ^p提升到所有p^h，亦不能把相反finite角的原inert Taylor row移植为它的upper。
+
 ## 后续整个 Sha 目标
 
 第一目标达成后，需在同一条原曲线证明几乎所有 p 的 Sha[p]=0，并证明其余有限个 p 的整个 Sha[p∞] 有限，才能推出全 Sha 有限。当前并未达第一目标，不把后续目标降格为首层或有限算例。
