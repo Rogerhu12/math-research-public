@@ -227,3 +227,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 实际接收盘非零临界误差下界](results/R634-a-uniform-quantitative-alternative-at-a-stationary-receiving-disk.md)，在可变全谱及解析极区径向调节下，任何未配准的驻点框架两项均方根误差>.01837；0<D≤.009有定量下降方向。
 
 - **已证明** [R634 实际两根相对张量的正向三重绕数](results/R634-three-turns-of-the-true-relative-tensor-at-both-ends.md)，全圈无零，两个极坐标绕数均为+3，定模相位下扇区微分均非零；北同谱张量wC>.465。
+
+- **已证明** [R634 两真实正翼的全方向接收与单侧谱接触](results/R634-a-complete-signed-cap-phase-and-one-sided-spectral-contact.md)，每端正盘全圈方向精确，模比0<t≤1且有整轨接触。
