@@ -61,8 +61,8 @@ def prepare(seed,n,orders):
         cols.append((xp-xm)/(2*h))
     return z0[:,:2],np.stack(cols,axis=-1),trial,per
 
-def tangent(seed,n,orders):
-    v,D,trial,per=prepare(seed,n,orders);d0,dm,d1,L=seed['radial'];width=1/131072
+def tangent(seed,n,orders,prepare_curve=prepare,limits=None):
+    v,D,trial,per=prepare_curve(seed,n,orders);d0,dm,d1,L=seed['radial'];width=1/131072
     def value(t):
         x=t/L;e=lambda y:y**3*(10+y*(-15+6*y))
         d=d0+(dm-d0)*e(2*x) if x<=.5 else dm+(d1-dm)*e(min(1,2*x-1))
@@ -74,13 +74,25 @@ def tangent(seed,n,orders):
         der=diff(np.stack([m,q],axis=1),per/n)/J
         dder=diff(np.stack([dd,dq],axis=1),per/n)/J
         return der+beta*np.stack([q-k,-2*m],axis=1),dder+beta*np.stack([dq-dk,-2*dd],axis=1)
-    t=0.
+    t=0.;next_sample=0.
+    def append_limit(t,v,D):
+        k,m=v.T;q=(m*m-value(t))/k
+        dk,dm=D[:,0],D[:,1];dn=(2*m[:,None]*dm-q[:,None]*dk)/k[:,None]
+        angle=.5*np.arctan2(2*m,k-q);cc,ss=np.cos(angle),np.sin(angle)
+        ea=k*cc*cc+q*ss*ss+2*m*cc*ss;eb=k*ss*ss+q*cc*cc-2*m*cc*ss
+        da=cc[:,None]**2*dk+ss[:,None]**2*dn+2*(cc*ss)[:,None]*dm
+        db=ss[:,None]**2*dk+cc[:,None]**2*dn-2*(cc*ss)[:,None]*dm
+        for vel,dvel in ((ea,da),(-eb,-db)):
+            limits.append((.296*dvel[::4],.972-.296*vel[::4]))
     for end in (L,L+width):
         while t<end-1e-14:
+            if limits is not None and t>=next_sample:
+                append_limit(t,v,D);next_sample=t+L/14
             dt=min(end-t,.67*per/n*sc.sol(t)[0]/np.max((abs(v[:,1])+np.sqrt(value(t)))/v[:,0]),.007)
             f,a=rhs(t,v,D);g,b=rhs(t+dt/2,v+dt*f/2,D+dt*a/2)
             h,c=rhs(t+dt/2,v+dt*g/2,D+dt*b/2);j,d=rhs(t+dt,v+dt*h,D+dt*c)
             v=v+dt*(f+2*g+2*h+j)/6;D=D+dt*(a+2*b+2*c+d)/6;t+=dt
+    if limits is not None:append_limit(t,v,D)
     return v[:,0]+1j*v[:,1],D[:,0]+1j*D[:,1],trial
 
 def select(z,D,trial,cfg):

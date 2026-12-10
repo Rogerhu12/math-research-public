@@ -1,8 +1,8 @@
-name: Change the protected space waist using all angular curvature shifts
+name: Design the entire initial-to-terminal odd shape quotient on two actual waist geometries
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-real-torsion-update-through-all-ordinary-and-half-period-curvature-shifts.json
+      - topics/visible-flex-new-mechanism/computations/20261210-complete-shape-quotient-on-true-planar-and-space-protected-beta-waists.json
 permissions:
   contents: read
   actions: read
@@ -14,11 +14,12 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_design_the_antisymmetric_shape_quotient_on_two_types_of_closed_swept_beta_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_spatial_beta_torsion_with_a_full_shifted_curvature_winding_atlas.py
             /topics/visible-flex-new-mechanism/scripts/r940_develop_nonplanar_beta_waists_with_exact_protected_circular_arcs_and_central_gluing.py
             /topics/visible-flex-new-mechanism/scripts/r940_seek_a_nonconstant_negative_profile_on_the_unchanged_swept_beta_waist_with_the_polar_height_constraint.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_same_swept_beta_waist_with_new_stronger_constant_negative_radial_profiles.py
-            /topics/visible-flex-new-mechanism/computations/20261210-real-torsion-update-through-all-ordinary-and-half-period-curvature-shifts.json
+            /topics/visible-flex-new-mechanism/computations/20261210-complete-shape-quotient-on-true-planar-and-space-protected-beta-waists.json
       - uses: actions/download-artifact@v4
         with:
           github-token: ${{ github.token }}
@@ -31,9 +32,9 @@ jobs:
           python-version: '3.12'
       - run: |
           python -m pip install --only-binary=:all: numpy scipy
-          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_the_spatial_beta_torsion_with_a_full_shifted_curvature_winding_atlas.py topics/visible-flex-new-mechanism/computations/20261210-real-torsion-update-through-all-ordinary-and-half-period-curvature-shifts.json report input
+          OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_design_the_antisymmetric_shape_quotient_on_two_types_of_closed_swept_beta_waist.py topics/visible-flex-new-mechanism/computations/20261210-complete-shape-quotient-on-true-planar-and-space-protected-beta-waists.json report input
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-torsion-change-and-complete-physical-winding-atlas
+          name: true-two-waist-geometries-and-all-shift-shape-quotients
           path: report/
