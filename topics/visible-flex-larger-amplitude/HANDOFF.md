@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 6ee373cfb479a5113992b1cc826a8c2775681d3c
+Latest README comparison: 56d5a53996653507a1dcfbb846de6ebbc473ae38
 
 [Previous fixed-input results through R1595](https://github.com/Rogerhu12/math-research-public/blob/00d986a7400ff434a38733615821879c37b4e0cb/topics/visible-flex-larger-amplitude/HANDOFF.md) include the R1585 sign correction, the R1590 hard-terminal exclusion, the R1592 waist bounds, the open R1593 oval developments and the R1595 S4 quantitative flank geometry. [Results index](results.md).
 
@@ -31,3 +31,5 @@ Latest README comparison: 6ee373cfb479a5113992b1cc826a8c2775681d3c
 [R1607](results/R1607-two-macroscopic-quarter-screw-torus-families.md) closes the original marked band into a smooth embedded torus with two exact whole metric entries and material displacement $>.25D_0$. A different broad closed-meridian input has an all-time simple closure root, $D_0<3.035275$ and directed displacement $>.2041D_0$. Its exact meridian speed and [full-time physical calculations](notes/2026-12-10-r1607-closed-meridians-and-directed-diameter.md) leave the other two entries and a whole broad-body normal tube open.
 
 [R1608](results/R1608-the-waist-conormal-must-turn-on-the-thick-pole-stroke.md) forces the meridian conormals of the entire waist to leave every spherical cap of cosine $7/8$ at the R1599 macroscopic pole stroke. Its signed mixed curvature has zero integral and absolute integral greater than $2.02$; a reflected equator cannot suffice. [Mixed polar disks and two-sided annulus fits](notes/2026-12-10-r1608-mixed-caps-and-framed-annuli.md) leave the full fixed-metric join open.
+
+[R1609](results/R1609-exact-angular-metric-and-transverse-energy-on-every-ring-of-a-thick-closed-motion.md) keeps the R1600 full tube, actual initial diameter, material distance and image change together with the full metric on a waist belt and two polar disks, the exact angular entry everywhere and the arclength mean transverse squared speed on every ring. Both remaining errors have zero ring mean; the pointwise ppm and same-input refinement on the annuli remain open. [Actual cap-to-waist and whole-ring trials](notes/2026-12-10-r1609-dihedral-rings-and-the-finite-cap-annulus.md).
