@@ -53,18 +53,49 @@ def frame_field(W,nr,nu,cc):
     N*=np.where((N*A[:,0]).sum(axis=1)>0,1.,-1.)[:,None];V=np.cross(N,T)
     a=(A[:,1]*T).sum(axis=1);b=(A[:,1]*V).sum(axis=1);omega=(A[:,4]*V).sum(axis=1)/length
     if np.min(abs(b))<1e-9:raise ValueError('singular radial coframe')
-    T0,F0,_=W.world(np.zeros(nu),us);n0,_,_=oriented(F0);t=F0[:,2]/np.linalg.norm(F0[:,2],axis=1)[:,None]
-    initial=np.stack((t,np.cross(n0,t),n0),axis=-1);out=[];diagnostics=[]
+    A0,F0,w0,J0=W.pack(np.zeros(nu),us)
+    A0=raw(w0,A0);F0=raw(w0,F0);J0=raw(w0,J0);metric0=Metric(A0);inv0=np.linalg.inv(metric0.L)
+    def boundary_frame(X,h=None):
+        N,_,_=oriented(X);length=np.linalg.norm(X[:,2],axis=1);T=X[:,2]/length[:,None];V=np.cross(N,T)
+        a=(X[:,1]*T).sum(axis=1);b=(X[:,1]*V).sum(axis=1);omega=(X[:,5]*V).sum(axis=1)/length
+        if h is None:h=sym((X[:,3:]*N[:,None]).sum(axis=2))
+        eta=h[:,1,1]/length;zeta=(h[:,0,1]-a*eta)/b
+        return np.stack((T,V,N),axis=-1),flat_spin(np.c_[omega,eta,zeta]),length,a,b
+    initial,spinx,_,_,_=boundary_frame(F0);out=[];diagnostics=[]
     inv=np.linalg.inv(metric.L)
+    nrctrl=W.disc.rad.c.shape[0]
+    moment_ids=[nrctrl*j+k for j in (0,1,2,3,5,6) for k in (2,5,8)]
+    tests=J[:,:,moment_ids]
+    if np.max(abs(tests.reshape(nr,nu,6,-1)[-1]))>2e-12:raise ValueError('a compact test reaches the open polar cut')
+    vv,vd,vh=metric.intrinsic(tests)
+    area=h*(2*np.pi/nu)*length*abs(b)
     for c in cc:
         hh,v,D,p,res=metric.price(X,J,c)
         if min(p)<=0:out.append(None);diagnostics.append(dict(min_p2=float(min(p))));continue
         II=(inv@D@inv.transpose(0,2,1))/np.sqrt(p)[:,None,None];eta=II[:,0,1]/length;zeta=(II[:,0,0]-a*eta)/b
         w3=flat_spin(np.column_stack((omega,eta,zeta))).reshape(nr,nu,3)
+        h0,v0,D0,ps0,_=metric0.price(F0,J0,c);jet0=square_jet(F0)+J0@c
+        _,sping,l0,a0,b0=boundary_frame(A0,(inv0@D0@inv0.transpose(0,2,1))/np.sqrt(ps0)[:,None,None])
+        boundary_vec=np.einsum('nij,nj->ni',initial,spinx-sping)
+        q0=jet0[:,2]/l0;Z0=np.c_[q0,(jet0[:,1]-a0*q0)/b0,np.sqrt(ps0)]
+        origin_error=float(np.linalg.norm(np.einsum('nij,nj->ni',initial,Z0)-F0[:,0],axis=1).max())
+        data=square_jet(X)+J@c;vu=data[:,2]/length
+        Z=np.c_[vu,(data[:,1]-a*vu)/b,np.sqrt(p)].reshape(nr,nu,3)
+        density=(b*length*res/(p*np.sqrt(p))).reshape(nr,nu)
+        avec=boundary_vec.copy();signed_gram=0.;angle_error=0.;position_error=0.;freq=np.fft.fftfreq(nu,d=1/nu)
         U=initial.copy();pos=F0[:,0].copy();rows=[pos.copy()]
         for i in range(nr):
             half=Rotation.from_rotvec(.5*h*w3[i]).as_matrix();mid=U@half
-            pos+=h*(a.reshape(nr,nu)[i,:,None]*mid[:,:,0]+b.reshape(nr,nu)[i,:,None]*mid[:,:,1])
+            ah=a.reshape(nr,nu)[i,:,None];bh=b.reshape(nr,nu)[i,:,None];lh=length.reshape(nr,nu)[i,:,None]
+            direction=ah*mid[:,:,0]+bh*mid[:,:,1];Fmid=np.einsum('nij,nj->ni',mid,Z[i])
+            rate=density[i,:,None]*Fmid
+            du=np.cross(avec+.5*h*rate,Fmid);avec+=h*rate
+            one=du/lh;rows_g=np.stack((mid[:,:,0]+one,mid[:,:,1]-ah*one/bh),axis=1)
+            signed_gram=max(signed_gram,float(abs(np.linalg.eigvalsh(rows_g@rows_g.transpose(0,2,1))-1).max()))
+            fourier=np.fft.ifft(np.fft.fft(Fmid,axis=0)*(1j*freq[:,None]),axis=0).real
+            angle_error=max(angle_error,float(np.linalg.norm(fourier-lh*mid[:,:,0]-du,axis=1).max()))
+            position_error=max(position_error,float(np.linalg.norm(Fmid-(pos+.5*h*direction),axis=1).max()))
+            pos+=h*direction
             U=mid@half;rows.append(pos.copy())
         out.append(np.stack(rows))
         speed=np.linalg.norm(A[:,1],axis=1).reshape(nr,nu)
@@ -74,9 +105,19 @@ def frame_field(W,nr,nu,cc):
         for j in range(nr):
             second+=speed[j]*h*(first+.5*h*omega_abs[j])
             first+=h*omega_abs[j];aa=second*component[j];relative=max(relative,float(max(2*aa+aa*aa)))
-        diagnostics.append(dict(raw_scalar_residual=float(max(abs(res))),minimum_support=float(np.sqrt(min(p))),
+        grad2=(v*v).sum(axis=1)
+        contracted=np.einsum('na,nabk,nb->nk',v,vh,v)
+        lap=vh[:,0,0]+vh[:,1,1]
+        weak=vv*(1-2*metric.K*hh+1.5*metric.K*grad2)[:,None]+np.einsum('nak,na->nk',vd,v)+.5*(contracted-lap*grad2[:,None])
+        strong_moments=area@(vv*res[:,None]);weak_moments=area@weak
+        diagnostics.append(dict(compact_test_columns=moment_ids,strong_moments=strong_moments.tolist(),
+                   first_jet_weak_moments=weak_moments.tolist(),
+                   strong_weak_midpoint_gap=float(abs(strong_moments-weak_moments).max()),raw_scalar_residual=float(max(abs(res))),minimum_support=float(np.sqrt(min(p))),
                    midpoint_first=float(first.max()),midpoint_second=float(second.max()),
-                   midpoint_relative_interior_term=float(relative)))
+                   midpoint_relative_interior_term=float(relative),initial_position_change=origin_error,
+                   initial_angular_frame_error=float(np.linalg.norm(boundary_vec,axis=1).max()),
+                   midpoint_signed_cartesian_gram=signed_gram,angular_fourier_crosscheck=angle_error,
+                   integrated_vs_algebraic_position=position_error))
     return nodes,us,out,diagnostics
 
 def cutoff(y,a,b):
@@ -115,6 +156,49 @@ def track(W,P,a,y,u):
         if f[j]>best:best,y,u=float(f[j]),float(ys[j]),float(us[j])
     return [best,y,u]
 
+def marked_cap_paths(W):
+    from r940_install_the_actual_initial_third_waist_jet_on_every_phase_of_the_same_frozen_metric_cap_movie import rim
+    marks=np.exp(.5j*np.pi*np.arange(4));old,final,*_=rim(W.M.S.p,np.angle(marks)%(2*np.pi),1.)
+    pairs=[(i,j) for i in range(4) for j in range(i)]
+    def length(z0,z1,z2,n):
+        nodes,weights=np.polynomial.legendre.leggauss(n)
+        # Split at the midpoint. No sampled node lies at the polar singularity of a diameter.
+        t=np.r_[(nodes+1)*.25,(nodes+3)*.25];weight=np.tile(.25*weights,2)
+        z=(1-t)**2*z0+2*t*(1-t)*z1+t*t*z2
+        dz=2*(1-t)*(z1-z0)+2*t*(z2-z1)
+        if min(abs(z))<2e-7:raise ValueError('split this material test curve at its polar crossing')
+        y=1-abs(z)**2;u=np.angle(z)%(2*np.pi);b=W.M.pack(y,u);A=raw(b.wfull,b.left)
+        dy=-2*(z.conjugate()*dz).real;du=(z.conjugate()*dz).imag/abs(z)**2
+        return float(weight@np.linalg.norm(A[:,1]*dy[:,None]+A[:,2]*du[:,None],axis=1))
+    path=[]
+    for i,j in pairs:
+        z0,z2=marks[i],marks[j];m=(z0+z2)/2;normal=1j*(z2-z0)/abs(z2-z0)
+        ctrls=[m]+[m+t*normal for t in (-.78,-.43,-.18,.18,.43,.78) if abs(m+t*normal)<=1.]
+        trial=[length(z0,v,z2,16) for v in ctrls];ix=int(np.argmin(trial));v=ctrls[ix]
+        values=[length(z0,v,z2,n) for n in (32,64)]
+        end=float(np.linalg.norm(final[i,0]-final[j,0]))
+        path.append(dict(marks=[i,j],terminal_chord=end,control=[float(v.real),float(v.imag)],
+                         closed_init_path_quadratures=[trial[ix]]+values,
+                         relative_chord_to_path=(end/values[-1])**2-1))
+    return path
+
+def whole_graph_tests(W,cc,n,k):
+    ab,weights=np.polynomial.legendre.leggauss(n);r=(ab+1)/2
+    y,u=np.meshgrid(1-r*r,2*np.pi*(np.arange(k)+.313)/k,indexing='ij')
+    A,X,w,J=W.pack(y.ravel(),u.ravel());M=Metric(A)
+    area=np.repeat(2*r*weights*(2*np.pi/k),k)*w[0]*w[1]*np.linalg.norm(np.cross(A[:,1],A[:,2]),axis=1)
+    delta=square_jet(X)-square_jet(A);K=M.K;answer=[]
+    # Both mirror caps are included. The unchanged cylinder has K=Q=0.
+    for c in cc:
+        h,v,D=M.intrinsic((delta+J@c)[:,:,None]);v=v[:,:,0];U=(v*v).sum(axis=1)
+        Q=np.linalg.det(D[:,:,:,0])+K*U;rows=[]
+        for a in (.1,1.,10.,100.,1000.):
+            fac=(1+a*U)**-1.5;val=float(area@(K*fac));full=float(area@((K+a*Q)*fac))
+            estimate=abs(4*np.pi-val)/(a*float(area@fac))
+            rows.append(dict(a=a,weighted_curvature=val,graph_total=full,scalar_lower_quadrature_only=estimate))
+        answer.append(dict(gauss_total=float(area@K),cases=rows,actual_Q_peak=float(max(abs(Q)))))
+    return answer
+
 def main(root,aux,out):
     out.mkdir(exist_ok=True);M=World(root,aux);W=Table(M,18,29,.267);H=Table(M,30,47,.623)
     c=np.zeros(M.disc.n);seq=[c.copy()];hist=[];sets=[x.picks(c,18) for x in (W,H)];trust=.0013
@@ -149,6 +233,11 @@ def main(root,aux,out):
     B=Table(M,47,73,.439);order=sorted(range(1,len(seq)),key=lambda i:B.summary(seq[i])[0])[:2];ids=[0]+order
     n,u,rows,bridge=frame_field(M,100,59,[seq[i] for i in ids]);save=dict(q=M.q,tests=tests,midpoint_bridge_interior_only=bridge,scalar=hist,held=[[i,B.summary(seq[i])] for i in ids],world=[])
     file=out/'squared-radius-fixed-metric-and-whole-cartesian-frame-reconstruction.json';file.write_text(json.dumps(save))
+    save['four_terminal_chords_vs_initial_paths']=marked_cap_paths(M)
+    print('TRUE TERMINAL CHORDS VS INITIAL MARKED CAP PATHS',save['four_terminal_chords_vs_initial_paths'],flush=True)
+    file.write_text(json.dumps(save))
+    save['graph_curvature_quadratures']=[whole_graph_tests(M,[seq[i] for i in ids],n0,k0) for n0,k0 in ((30,63),(41,89))]
+    file.write_text(json.dumps(save));print('ACTUAL TWO CAP GRAPH GAUSS BONNET QUADRATURES',save['graph_curvature_quadratures'],flush=True)
     if rows[0] is None:return
     A=B.initial;X=B.X;orig=phys(A,X,R,B.pole,True)[0]
     y0,u0=np.meshgrid(n,u,indexing='ij');_,Yref,_=M.world(y0.ravel(),u0.ravel());Yref=Yref[:,0].reshape(rows[0].shape)

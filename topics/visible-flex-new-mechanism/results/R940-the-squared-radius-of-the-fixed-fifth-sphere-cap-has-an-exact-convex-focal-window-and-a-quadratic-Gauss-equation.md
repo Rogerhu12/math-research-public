@@ -46,3 +46,27 @@ $$
                 \ell_g(\sigma,s;u)\,d\sigma .
 $$
 Here $\ell_g$ is the $g$-length along that radial curve. The second factor of radial length comes from subtracting $F(\sigma,u)$ inside the skew action on $F(s,u)$ and using the exact speed $|F_s|=\sqrt{g_{ss}}$. For reversed $s$, use the corresponding oriented interval and positive length. With this bound denoted by $E$, the relative induced-Gram operator error is at most $2a+a^2$, $a=\sqrt{g^{uu}}E$, because only the $du$ column differs. The initial angular mismatch term vanishes only for the actual matching boundary frame. A polar chart needs its own control as $g^{uu}$ diverges. Bounds on sampled nodes do not give a continuous integral enclosure. Estimating the geometry of a resulting approximate world still requires its actual second jets and tube.
+
+### A closed graph identity constrains every straight time segment in the scalar field
+
+Let $b$ be any $C^2$ material scalar, $U=|db|_g^2$, $Q_g(b)=\det_g(\nabla^2_g b)+K_g U$, and $a>0$. For the graph of $\sqrt a\,b$ over the actual initial surface one has
+$$
+g_a=g+a\,db\otimes db,\quad dA_a=\sqrt{1+aU}\,dA_g,\qquad
+K_a=\frac{K_g+aQ_g(b)}{(1+aU)^2}.
+$$
+The ambient sectional term is $K_g/(1+aU)$ and the graph second form contributes $a\det_g\nabla^2 b/(1+aU)^2$. Gauss--Bonnet consequently gives
+$$
+2\pi\chi(M)=\int_M\frac{K_g+aQ_g(b)}{(1+aU)^{3/2}}\,dA_g .
+$$
+This holds for a $C^2$ initial immersion as well: realize the graph as $(F_0,\sqrt a\,b)$ in $\mathbb R^4$ and approximate both position and scalar in the $C^2$ topology. All coefficients appearing on the right converge uniformly on every fixed regular compact chart.
+
+If $H_t=H_0+t b$ solves the scalar Gauss equation at every time then its quadratic coefficient $Q_g(b)$ vanishes. Taking $a\to\infty$ yields $\int_{db=0}K_g\,dA_g=2\pi\chi(M)$. More precisely the pushforward by $U$ of the signed measure $K_g\,dA_g$ is $2\pi\chi(M)\,\delta_0$. Indeed all its positive-order moments vanish by differentiating the identity at zero, and polynomial approximation on the compact range of $U$ identifies the measure. A nonconstant analytic $b$ on a closed connected sphere has an area-zero critical set and therefore cannot define an exact straight time segment. For a finite piecewise analytic $b$ the union of the cells on which $b$ is constant must carry a total signed curvature of $4\pi$. These statements concern literal affine time dependence of $H$; nonlinear scalar and Cartesian movies remain available.
+
+There is also an immediate finite obstruction in scalar residual units. For any measurable region $D$ containing the support of $Q_g(b)$,
+$$
+\|Q_g(b)\|_\infty\ge
+\frac{|2\pi\chi(M)-\int_M K_g(1+aU)^{-3/2}\,dA_g|}
+{a\int_D(1+aU)^{-3/2}\,dA_g}.
+$$
+At times $0,1/2,1$ of the straight segment the second difference of $R(H_t)$ equals $Q_g(b)/2$. When both endpoint fields solve the scalar equation, the midpoint residual is exactly $-Q_g(b)/4$. An induced-metric error in $C^0$ requires a separate estimate; the display measures curvature-equation residual. On this mirror sphere the two equal cap contributions can be integrated on one hemisphere; on the unchanged cylindrical metric the actual difference of squared radii depends only on arclength, hence $K_g=Q_g(b)=0$ there.
+
