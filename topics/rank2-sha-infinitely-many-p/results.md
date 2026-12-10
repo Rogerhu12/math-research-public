@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1584（The actual child masses and the auxiliary poles of the inert angular ratio）**。原奇层每个父盘的子质量差属于固定旧域，全数组的精确共同分母是原商分母的收缩。相对分母范数任一正外素指数e给s≥ceil(p^{n−1}/e)，单一一次极即全父活跃。尚不知有界指数是否出现。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
+
 - **R1583（The anticyclotomic lift and exact cyclotomic Bockstein of the original prime unit）**。对split p>7，d=v_p(π̄^{p−1}−1)−1，原v₀的p^d倍有实际反圆周全塔范数提升，cup回原barT；圆分无非零倍提升。n>d时j=1+(p−1)p^{n−1}的负H²为阶p^{n+d}循环群，原Bockstein生成pⁿ挠。未由单杯积推出整个严格群维数。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
 
 - **R1582（The second wild layer of the fixed curves by a paired projective lattice sieve）**。充分大p、任意环类tame、全部order p²野角色，正号即原225和5625各自中心非零。临界范数p²将两个粗糙理想相乘，逐模方向在长格行筛，另付有序分解、平滑例外和双截断。故原split首活动h≤2；惯性平tame第二层负号，仍为h≤3。[完整证明](results/R1582-the-second-wild-layer-and-the-original-fixed-curve-angles.md)。

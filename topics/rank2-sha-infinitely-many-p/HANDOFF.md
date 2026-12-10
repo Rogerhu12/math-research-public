@@ -27,3 +27,9 @@
 对split p>7，d=v_p(π̄^{p−1}−1)−1，原v₀的p^d倍有实际反圆周全塔范数提升，cup回原barT；圆分无非零倍提升。n>d时j=1+(p−1)p^{n−1}的负H²为阶p^{n+d}循环群，原Bockstein生成pⁿ挠。未由单杯积推出整个严格群维数。[完整证明](results/R1583-the-two-towers-of-the-original-marked-prime-unit-and-its-cup.md)。
 
 实际同步：2026-12-10 08:42:06 UTC，Actions run 48507052542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **1604dbfc1fa0d616e94b5ba86f3bbe3628dfc5c1**；相对前次已读提交，根 README 与本课题 README diff 均为空。
+
+### R1584：The actual child masses and the auxiliary poles of the inert angular ratio
+
+原奇层每个父盘的子质量差属于固定旧域，全数组的精确共同分母是原商分母的收缩。相对分母范数任一正外素指数e给s≥ceil(p^{n−1}/e)，单一一次极即全父活跃。尚不知有界指数是否出现。[完整证明](results/R1584-the-physical-child-masses-and-their-actual-rank-defects.md)。
+
+实际同步：2026-12-10 08:42:08 UTC，Actions run 48507052542 在部分克隆中实际执行 git pull --rebase origin main；本次已读 origin/main **0db3e31b33825f14b80b6047b718c4b56b34a376**；相对前次已读提交，根 README 与本课题 README diff 均为空。
