@@ -127,3 +127,16 @@ contains the exact trial and all 120-step complete Krylov records per solve.
 This resolves the proposed diagonal-block arithmetic experiment. Subsequent
 work changes the coupled correction space or the full linear preconditioner;
 it does not repeat these two systems or the older fourteen failed steps.
+
+
+## Exact retained background and new local complete-mode correction
+
+The preceding complete block inversion did not close the coupled corrector. Its accepted input remains the canonical cde301dd field at amplitude 0.076. The next construction therefore preserves all of that input's decimal integral coefficients literally, and writes
+\[
+ V_k(y)=V^{\rm old}_k(y)+\sum_j c_{kj}B_j(y).
+\]
+The \(B_j\) are clamped degree-seven splines with cosine-spaced knots; merging the first four raw coefficients gives \(V'_k(0)=V''_k(0)=V'''_k(0)=0\) for the correction. Interior knot regularity is \(C^6\). Old angular modes and their first two radial derivatives are checked before any nonzero increment; extra modes start at exactly zero. There is no interpolation or fit of the old field.
+
+Every angular product channel \(0,\ldots,2K\), including those previously omitted by a retained square corrector, enters the new sparse physical Jacobian. Local support is used only to omit entries that are mathematically zero. The nonlinear bilinear terms are differentiated by both polarizations; the beta column includes the derivative of the physical row weight. A complex direction check against the complete 113-bit defining equations gates the sparse proposal. Radial quadrature has four Gauss points per knot interval, and independent shifted radial addresses are separately checked in every nonlinear trial.
+
+The candidate is only a finite construction. The saved report distinguishes a closed all-mode corrector from a candidate passing the independent finite Cartesian Gram and Gauss checks. A lower least-squares value cannot assert the frozen-metric full-time family or the whole normal tube. Canonical background strings, local coefficients, knots, all proposed directions, accepted states, line fractions, and native source/input identities are retained in the native artifact. No previously registered Newton or Krylov history is repeated.
