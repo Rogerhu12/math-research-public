@@ -1,0 +1,8 @@
+{
+  "source_commit": "ceb922a32fe8e57785b3d4fa64b3192aaba74025",
+  "retained_current_manifest": "results/runs/48572713522/extension-1-H020-free295-14steps-two-full-material-sums-after-687/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 72480,
+  "tracked_directory_before_bytes": 198900116,
+  "registry_sha256": "23a0c8ebd2037cc116886c8e4a09baf558e4925198023a396d4345dc24c27db6"
+}
