@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9e914add7d19acb97c3177dff521ce8a162089a9
+最近读过的提交：17d561cccc432cb16cc74a02ce230e548151650e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - R1614 的原 theta 逐项 Taylor 商有非零子式和本素整除，缺同一子式全外素分母。R1616 的几何周期商有共同高度界，缺同一个非零子式足够强的坏素整除。
 
 ## 新增数学结论
-
-### R1608补证：The full Cartier test on a fixed hyperelliptic curve
-
-全部原残值等价于固定超椭圆曲线的真实全Cartier像非零；输入微分仍随素数改变。[完整证明](results/R1608-one-elliptic-coordinate-for-the-full-conductor-one-field.md)。
 
 ### R1610：The seventh-root period and every leading denominator block
 
@@ -103,3 +99,7 @@
 ### R1620：One rational Mordell-Weil residue for all study primes of an orbit
 
 固定辅助虚二次域，每个双惯性辅助素数的导数同时给出一枚秩二有理点剩余类，任一研究素数分量非零即给通常主部零。[完整证明](results/R1620-one-rational-mordell-weil-residue-for-all-study-primes-of-an-orbit.md)。
+
+### R1618补证：The exact Cayley divisor and the single theta denominator
+
+显式范一环面的固定除数提取共同一阶因子，原单个系数的分母满足强整除律，最小公倍数的对数增长指数即通常有限素数总数。[完整证明](results/R1618-integral-orbit-series-of-the-original-signed-theta-content.md)。
