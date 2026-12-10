@@ -267,3 +267,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 两完整正翼全角正性与整纬对称插值](results/R634-positive-angular-curvature-over-the-entire-actual-gauss-fillings.md)，两肩角项分别>.18/.12，任意有限整纬可同时对称，每一纬空间周期已闭。
 
 - **已证明** [R634 两真实翼的整经线与任意小面积例外集](results/R634-ellipticity-on-all-meridians-and-outside-arbitrarily-small-physical-area.md)，能在所有镜线邻域保正并插入有限真实开片，对称部分失正的面积任意小。
+
+- **已证明** [R634 原领固定的迹变分和完整伴随条件](results/R634-the-area-preserving-variation-of-the-two-actual-closed-collars.md)，负迹积分的梯度正是法向旋度，驻点恰好给空间浸入；正定时奇对称 Dirichlet 逆存在。
