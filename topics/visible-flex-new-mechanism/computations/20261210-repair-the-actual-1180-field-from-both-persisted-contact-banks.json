@@ -1,0 +1,369 @@
+{
+  "section_twist": 0.95,
+  "polar_drop": 0.51,
+  "basis_functions": 11,
+  "max_frequency": 9,
+  "old_basis": {
+    "basis_functions": 7,
+    "max_frequency": 7
+  },
+  "working_grid": [
+    52,
+    128
+  ],
+  "geo_iterations": 12,
+  "joint_iterations": 15,
+  "rounds": 2,
+  "radial_scan": 113,
+  "angular_scan": 288,
+  "kept_feet": 1152,
+  "radius": 0.286,
+  "diameter": 2.829,
+  "physical_radius_target": 0.944,
+  "source_run": 48423399787,
+  "source_artifact": 16341584666,
+  "source_zip_sha": "c1c64dce4410ade9e384fee54b687f1443520f6ddde0a4973a3202ee8f3c929a",
+  "masses": [
+    0,
+    0.5,
+    2,
+    8,
+    32
+  ],
+  "phases": 20,
+  "band": 7,
+  "coarse": [
+    30,
+    96
+  ],
+  "fine": [
+    66,
+    196
+  ],
+  "world_steps": 12,
+  "screen_weight": 72,
+  "radial_basis": 16,
+  "chart_band": 6,
+  "chart_steps": 28,
+  "registration_training": [
+    54,
+    124
+  ],
+  "registration_validation": [
+    103,
+    256
+  ],
+  "physical_support": 0.016,
+  "area_margin": 0.25,
+  "outer_cycles": 3,
+  "inner_steps": 5,
+  "work_metric": [
+    53,
+    112
+  ],
+  "prefix_check": [
+    90,
+    216
+  ],
+  "peak_bank": 1000,
+  "parent_steps": 171,
+  "negative_curvature_rates": [
+    0.3,
+    0.6
+  ],
+  "rims": [
+    [
+      0.015,
+      0.065
+    ],
+    [
+      0.025,
+      0.1
+    ],
+    [
+      0.035,
+      0.15
+    ],
+    [
+      0.045,
+      0.21
+    ],
+    [
+      0.055,
+      0.28
+    ],
+    [
+      0.07,
+      0.38
+    ]
+  ],
+  "independent": [
+    113,
+    249
+  ],
+  "shoulder_grid": [
+    81,
+    252
+  ],
+  "source_member_sha": "4e7ef1d2ae00d6c0d283cce1c717c4e2c0987bc2969607e6a00e27ecda445cbb",
+  "new_basis_count": 9,
+  "new_frequency": 7,
+  "working": [
+    65,
+    151
+  ],
+  "validation": [
+    113,
+    249
+  ],
+  "geometry": [
+    137,
+    319
+  ],
+  "max_steps": 24,
+  "focal_ceiling": 0.978,
+  "centered_diameter": 2.838,
+  "merge_tail_y": 0.055,
+  "source_zip_sha256": "8360e39240698a6d8f74b62042b533383ab281107828f7ec45b82568ca49f1f8",
+  "independent_repair": [
+    170,
+    393
+  ],
+  "max_repair": 16,
+  "metric_ceiling": 0.5,
+  "maximum_expected_violation": 0.09,
+  "end_y": 0.15,
+  "development": [
+    2048,
+    160,
+    40
+  ],
+  "independent_development": [
+    1024,
+    96,
+    24
+  ],
+  "metric_independent": [
+    113,
+    249
+  ],
+  "geometry_audit": [
+    145,
+    321
+  ],
+  "blends": [
+    [
+      0.04,
+      0.095
+    ],
+    [
+      0.055,
+      0.125
+    ],
+    [
+      0.075,
+      0.15
+    ]
+  ],
+  "chart_work": [
+    59,
+    118
+  ],
+  "chart_guard": [
+    99,
+    180
+  ],
+  "chart_audit": [
+    127,
+    271
+  ],
+  "conjugacy_starts": [
+    0.91,
+    1.15,
+    1.32,
+    1.4
+  ],
+  "steps": 14,
+  "parent_member": "63ec1ad346fa6e698728ba3aca266441604c005b64d1c3ec1f2403fa9928c8a3",
+  "coarse_terminal": [
+    1536,
+    768,
+    24
+  ],
+  "fine_terminal": [
+    3072,
+    1536,
+    48
+  ],
+  "extensions": [
+    [
+      0.29,
+      0.66
+    ],
+    [
+      0.31,
+      0.85
+    ],
+    [
+      0.33,
+      0.95
+    ],
+    [
+      0.38,
+      0.8
+    ],
+    [
+      0.38,
+      0.93
+    ],
+    [
+      0.44,
+      0.91
+    ],
+    [
+      0.45,
+      0.97
+    ],
+    [
+      0.5,
+      0.98
+    ],
+    [
+      0.55,
+      0.96
+    ]
+  ],
+  "world_grid": [
+    95,
+    192
+  ],
+  "independent_world": [
+    139,
+    254
+  ],
+  "modes": 54,
+  "working_extension": [
+    79,
+    152
+  ],
+  "independent_extension": [
+    157,
+    314
+  ],
+  "edges": [
+    0.27,
+    0.32,
+    0.38,
+    0.44,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "ends": [
+    0.76,
+    0.84,
+    0.9,
+    0.95,
+    0.985
+  ],
+  "low_rates": [
+    0,
+    1.5,
+    3.5,
+    7
+  ],
+  "angular_rates": [
+    0.2,
+    0.5,
+    1,
+    2,
+    4,
+    7
+  ],
+  "physical_basis_count": 14,
+  "physical_frequency": 11,
+  "physical_degree": 5,
+  "physical_work": [
+    91,
+    222
+  ],
+  "physical_guard": [
+    137,
+    314
+  ],
+  "physical_independent": [
+    239,
+    494
+  ],
+  "physical_steps": 6,
+  "physical_trust": [
+    2,
+    0.7,
+    0.2,
+    0.06
+  ],
+  "physical_halvings": 8,
+  "metric_contacts": 180,
+  "geometry_contacts": 220,
+  "focal_goal": 0.985,
+  "diameter_ceiling": 2.86,
+  "support_floor": 0.005,
+  "vertical_support_weight": 0.01,
+  "area_floor": 0.1,
+  "seed_run": 48431743326,
+  "seed_artifact": 16346384599,
+  "seed_zip_sha": "f4732c0b8e8d4954a5664bef8c5c6eed62972ff6546e115c10d1e33cce89d48f",
+  "stage": "repair-the-actual-20711329-endpoint-from-both-persisted-banks-before-new-metric-descent",
+  "seed_member_sha": "735bfcd22564cb4e3785e0faeac0af2fce83cdf75dac95e663265fd5688b2e66",
+  "dense_geometry": [
+    281,
+    1574
+  ],
+  "independent_dense_geometry": [
+    353,
+    2038
+  ],
+  "new_core_member_name": "angular-primitive-single-position-chiral-shoulder.npz",
+  "new_core_member_sha": "6047883fbb4a351256aacd25f6f429eca1841bfe4a18a35b98bded1aa2ecc91b",
+  "physical_parent_member": "207113291072215507dd03c5efefb1d19b51cda6ce6df1e5550d29f3db23d356",
+  "new_core_run": 48434208481,
+  "new_core_artifact": 16348082076,
+  "new_core_zip_sha": "367582aaf2d76b83cdcec8e656464659e3b23b942256852470e80719fa8e9ed4",
+  "physical_parent_run": 48454583201,
+  "physical_parent_artifact": 16369415163,
+  "physical_parent_zip_sha": "b931868684170011cabccf264e914bf88654faed4fc3857459284bc52e879e8d",
+  "physical_parent_member_name": "actual-final-dense-physical-spectral-cap.npz",
+  "oracle_starts": [
+    96,
+    96,
+    12,
+    12
+  ],
+  "oracle_iterations": 48,
+  "oracle_coordinate_tolerance": 5e-8,
+  "known_focal_addresses": [],
+  "budget_basis": "Fixed nominal waist half-chord > .8591146804, D0 <= 2.86, rho=.286; finite 6047883f core and new cap must be repriced and separately certified.",
+  "inherited_report_member": "whole-dense-physical-contact-exchange.json",
+  "contact_restore_scope": "Both actual 17112 and 349 saved-address banks are restored with exact saved coefficients and ZIP ancestry. All old accepted/rejected trial maxima are included. No prior geometry price is transferred.",
+  "contact_source_parent": "2e7b42d1f840cd83f41448782c699876dcb2958ec6c8fe678da4f4bd5d694534",
+  "retained_contact_counts": {
+    "retained-extrema-193-1214.npz": 17112,
+    "retained-extrema-281-1574.npz": 349
+  },
+  "newly_exposed_focal_addresses": [
+    [
+      0.7733123067330713,
+      2.2882237659825546
+    ],
+    [
+      0.8514779723669682,
+      1.8552272337958136
+    ],
+    [
+      0.8510627077531296,
+      4.996366062071731
+    ]
+  ]
+}
