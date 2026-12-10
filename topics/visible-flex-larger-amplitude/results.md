@@ -139,3 +139,5 @@
 - [R1652](results/R1652-a-metric-gap-with-equal-area-and-identical-marked-conformal-class.md) proves a common spectral error $>.067035$ at the actual equal-area endpoints of R1640 for arbitrary registrations, even though all marked conformal data agree. [Whole power integrals](notes/2026-12-10-r1652-independent-speed-and-complementary-energy-pairs.md). Change an endpoint image or the scaling prescription.
 
 - [R1654](results/R1654-all-eight-frozen-spline-waists-fail-the-initial-reach.md) excludes all three outstanding R1643 fixed waists by actual initial curvature and diameter. Words 0 and 1 fail even with both caps removed if the opposed band points remain. [Physical tests](notes/2026-12-10-r1654-fixed-point-tests-on-the-three-remaining-spline-bands.md).
+
+- [R1655](results/R1655-the-two-moving-folds-must-interact-before-the-material-target.md) bounds separate fronts with the R1650 backing. A surviving rotational sector forces turn $<1.34$, and one-sided factor $1.01$ on $r^2 k$ gives depth $<.646$ and insufficient stroke up to the fronts, including nonradial fronts under the stated speed hypothesis.
