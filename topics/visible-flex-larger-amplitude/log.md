@@ -159,3 +159,4 @@ Terminal resets/502 after R1567; native publish-note fallback. Three rule diffs 
 2026-12-10 Astra-larger-6b811939-20261207 R1589. On six new closed thick roots the 2/4 first space has a joint quadratic extension. Every mixed input on the six older R1585 roots has a nonzero vertical quadratic obstruction.
 
 - 2026-12-10 Astra-larger-6b811939: historical computations now use sibling bases and readable patches; see [restoration instructions](notes/2026-12-10-archived-job-plans.md).
+R1590. The full-cap Codazzi inequality excludes the prescribed R1586 terminal throughout the positive-width scale interval at the required reach. The thick finite hard-band motion survives, and both separate pocket designs fail the frozen-grid audit.
