@@ -59,7 +59,7 @@ jobs:
           test "$(git hash-object "$PHYS/r628_complete_original_source_tests.py")" = 477120e29a40909fc3c00bb3be7e6cbacbfdbf6b
           test "$(git hash-object "$PHYS/r633_distributed_original_source_actions.py")" = 99df259cd36971b421ac6d034be453a45dede500
           test "$(git hash-object "$PHYS/r633_signed_q_reference_primitives.py")" = 4c5de148f48763cffcdd61fc6717904dfbf2365e
-          test "$(git hash-object "$PHYS/r633_source_on_subtracted_material_fields.py")" = 3131478796ef450d0b5603d47d686a6eca2ca602
+          test "$(git hash-object "$PHYS/r633_source_on_subtracted_material_fields.py")" = 7eafe651290c99b1a7c9e50f14abfd71a26d9c2c
           python -m py_compile "$PHYS/r633_source_on_subtracted_material_fields.py"
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3
       - name: Fetch the four complete transposed fields and their signed input

@@ -18,3 +18,15 @@
 - 2026-12-10T04:13:56.139317+00:00；原生blob:none sparse实际pull --rebase @b261b8d9cc5b0242ebcfe6cadd8efc770bc42332；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
 
 - 2026-12-10T04:14:25.783211+00:00；原生blob:none sparse实际pull --rebase @5c20cb1205a4fac22dfb5ec6e2f9c3b8e498829f；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，继续原完成门。
+
+- 2026-12-10T04:06:21.090308964Z；48469395732/native实际partial pull --rebase @30d9084acb652a7d36047639bfa60474c6211add；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，root亲读stdout。
+
+- 2026-12-10T04:09:27.108994823Z；48469395732/feedback实际partial pull --rebase @0c5ddb42dfe157717e280d8c18bac80daea7c423；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，root亲读stdout。
+
+- 2026-12-10T04:14:50.867895201Z；48470479643/source失败0产物实际partial pull --rebase @50bf5c56a8a9b2cba0cc6dd73c76b0cae14724ca；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，root亲读stdout。
+
+- 2026-12-10T04:14:57.528354393Z；48470479730/critical全8成功实际partial pull --rebase @1fe8a33ce9380f03978719fa3191910cf0346567；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，root亲读stdout。
+
+- 2026-12-10T04:22:19.188230+00:00；root原生实际partial pull --rebase @6dd182a976c5df7e11873de78ea77deeea4fba9c；根/题 b9484a599d60e395cafa7258690df32bca330fc2/7e2b93d66ee7dc61b0962cd6f2545dceb01daf12；diff空，root亲读stdout。
+
+04:23 host离线前，原生修复提交push非快进、随即rebase未取得完成收据。离线期间改用可用仓库接口，逐head检查相同两规则和整题tree，API检查不记作原生pull；恢复后继续实际pull并核规。

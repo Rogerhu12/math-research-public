@@ -81,7 +81,7 @@ def run(root,out):
               ordinary=ordinary.astype(float).tolist(),pulse=pulse.astype(float).tolist(),
               fieldArithmetic=rounding_field.astype(float).tolist(),budgets=budgets,
               sourceWeight=float(RHO[0]),scope='The four actual scalar tests Y-QC of the same complete source.')
-    p.write_text(json.dumps(data,sort_keys=True,allow_nan=False)+'\n')
+    p.write_text(json.dumps(data,sort_keys=True,allow_nan=False,default=float)+'\n')
     print('CORRELATED_ORIGINAL_MATERIAL_ACTIONS',json.dumps({k:data[k] for k in
           ('center','radius','pulse','fieldArithmetic')},sort_keys=True),digest(p),flush=True)
 
