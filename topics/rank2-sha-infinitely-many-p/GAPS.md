@@ -9,12 +9,13 @@ $$
 
 ## 最近推进后仍须付的共同非零
 
-R1573 的同一个原 $J_m(L)$ 已有所有阶数的 native 二次下界和全素 $O_L(m^2)$ 上界。R1575 进一步消去第一层的 pole-degree 损失：任一真实质量或一阶矩非零时，全部 $m$ 上界系数就是 $\tau=1+v_pL$，native 时上下界相合。首活动层 $h$ 的 $d=p^{h-1}$ 个父盘有 $s$ 个活跃时，全尺寸上界为 $(d\tau+v_p(d!))/s$。整 Padé 左逆和双边盘测试均回到原整数网格。这些界可在同一有限支撑求和；真正待付的是随研究素数、活动深度和步长变化的总成本。若好 ordinary 素只有有限个，变步长必要增长仍为 Fan–Pollack 常数 $0.6736\log2$，须有严格较小的原 $C(L)$ 上界。
+原 $J_m(L)$ 的所有尺寸已经统一：R1575 给首层活跃时 native 精确系数 $\tau=1+v_pL$，一般活动父盘数 $s$ 给 $(p^{h-1}\tau+v_p((p^{h-1})!))/s$。R1578 进一步证明所有充分大研究素数有同一个绝对首活动层上界 $h(p)\le n$，惯型 $\kappa_n=O_n(1)$。该输入使用原 CM 特征、固定正号层的完整 AFE 和真实 theta/Dwork 转移，不能再重复把“存在绝对层界”列为缺口。尚缺活跃占比和全素成本；低阶 base-$p$ 数位能给真实活动父盘数，但仅知 $h,\kappa$ 不保证正比例活跃。
 
-R1574 已分离真实 native tame 分量：每个粗 wild 圆柱上的 primitive Gram 能量为正，深层每个 primitive 角色非零，完整位移相关也已求得。仍缺平凡 wild 处的原一导非零。R1576 的固定环面谱及其复 Euler germ 保完整 $225/22500$ 两因子；原十二轨乘积 $\Omega_N$ 又同时读取多个研究素数的切向。坏研究位给同一个整分子的平方整除，$89$ 保非零，但全部外部 split-place 的真实总高度还未压过这些整除。复谱正能量、复中心二阶以及有限地点的高度节省均不自动给原 $p$-进一导。
+对 split 外素已有新排除：$q$ 大且 $\gcd(L,q-1)\le q^{10^{-5}}$ 时，全部 $m$ 的 $v_qJ_m(L)=0$。非平 tame 中心非零和 reference 有限阶零产生原反角极点，$e=(q-1)/\gcd(L,q-1)$ 原子网格给 native 比较。因此 split 部分容量有关于 $L$ 的固定幂上界。惯性部分及严格全局界仍待付；固定幂上界尚高于 Fan–Pollack 要求的 $\limsup\log(1+C(L))\log\log L/\log L<0.6736\log2$。
 
-R1572 仍有同一全局等式 $z_{\rm Rob}=U\widehat\Theta\kappa$。R1577 的固定 motivic $K_2$ 类和 inverse Robert unit 已精确识别 opposite 整 Fitting 理想；原旧轨计算在 $31,67$ 证明该 opposite 复形全层无上同调。辅助范一单位还可分离全有限 Selmer 对偶，包含通常 Sha 商。尚须通过同一原类的范数关系、有限—奇异比较或派生互反律得到秩上界，不能由一个不同 twist 的单位或依未知维数选出的分离行推断原 $\kappa(0)\ne0$。
+R1576 的原共同角分母满足 $\log D_N\ll N^2P_N\sqrt{\log\log N/\log N}$，并给真实 $CV/VV$ 比的同时近似；未删原 reference 分子。R1578 的单一有限环面有理商保全部 mixed signed 面，去真实 even principal 因子后 $B_0(1)=\pm\prod(p+1)$，bounded $h$ 下系数高度 $O_h(\log N)$；各原 odd face 精确，全部 logarithmic moments 同时模 $p^{h_p-c_p}$。它仍有接近零点的 simple pole、代表元和分母成本，不能直接替换原除以 $n^2$ 的矩阵。原 $\Omega_N$ 的全高度和这些近似的实际行列式仍是继续压界的对象；非平字符非零或复中央二阶不证明原 $F'_p(0)$。
 
+R1577 已识别 opposite 整 Fitting 理想并实证 $31,67$ 的全层无上同调；R1579 对同一固定 $K_2$ 类在 $31$ 的两 ordinary regulator 都证单位，辅助群环反 Brauer 行整满。但这是不同系数。现在原 $[v_0]\cup\eta_n$ 在原 $\mathrm{Bar}T_n$ 上已由全 Tate 塔 Robert 单位的逆 Soulé specialization、实际 Steinberg 符号及同一 Kato zeta 的两组 CM 标记差精确实现。新增旧素的检测严格先 Cor 回 $K$；没有借扩域 Pic 注入。剩余是从这个原 cup 的整关系得到 usual Selmer 秩上界，而非再证明辅助对偶满或不同 twist 的非零。
 R1571 的固定 Jacobian 对数、全 Euler 校正、proper CM 投影及饱和 Kummer 块继续保留。其 $\log_p$ 实现随 $p$ 变；原一导零尚未等同于固定代数连接的 $p$-曲率零。新输入须补实际接口。
 
 ## 命题 I：固定惯性曲线的原中央值
