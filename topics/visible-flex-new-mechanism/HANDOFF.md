@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：26f58f2820f1b41989c91500c70ed141d235954b。
+最近已读公开根与本题 README 的提交：f824f62ebbd85d72d43c6acb9d0ed1db301b1ce6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。
 
-[四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。
+[实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。
 
 其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流后恢复。
 

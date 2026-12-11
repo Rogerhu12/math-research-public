@@ -38,7 +38,7 @@
 
 [十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。
 
-[四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。 现用同材端点先直接消去共同g，随后接中间时刻。
+[四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。 [实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。
 
 [非保角实图的二喷余项](results/R940-a-two-jet-correction-to-the-signed-gaussian-measure-for-actual-nonconformal-registrations.md) 正交框架联络减Jdu在镜圈切向为零，修正两项高斯矩和双对数势得到实际尺度，势余≤4‖E‖∞；实际剪切由共轭残差精确给出。[冻结整盘真实谱](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#one-frozen-scalar-field-with-two-jet-seam-and-pole-conditions) 同一349系数g三网峰.06041/.05990/.05892，17钟位相消去估误底.00001659。实腰、内场和双共轭完整微分后，接两侧对数谱。
 

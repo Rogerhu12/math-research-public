@@ -490,3 +490,5 @@
 - 2026-12-11 17:01:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时真七谐波](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#seven-released-arclength-harmonics-and-interstitial-time-samples) 再42步，37钟谱.03622752，焦(.2982)降至.989503，柱余.02864；初半径1.492165需管≥.298433，材签.898658。接实际两端任意g与全部时间。
 
 - [改初径为8.08后，42段真改形球全时reach≥.808、双宏>2.430315、像差>.17039645，余共同g](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-later-initial-sphere-gives-a-complete-normal-tube-and-both-required-displacements-for-all-forty-two-physical-changes)
+
+- 2026-12-11 17:13:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。
