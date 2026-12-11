@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：cd847bdb7f524138544449413de96f2c0921930e。
+最近读过 README 的提交：a7644b619509ffb7e61f883249c42967cb6fcec0。
 
 ## 近期已证明
+
+- [**R2119-a-uniform-height-for-the-oriented-trace-and-the-actual-regulator-at-integral-points**](results/R2119-a-uniform-height-for-the-oriented-trace-and-the-actual-regulator-at-integral-points.md) 已证明。对 p≡3 mod 4，定向迹的高度统一为 (p²−1)H/(24p)+O(p log p)。整点在实际实二次域 T=Q(√(pd)) 中给出正整数 n，满足 nR_T=(p²−1)H/(12p)−log p+O(p exp(−H/p))，确定奇偶及 p 部，并给出 T 的类数下界。证明按直线合并 eta 乘积后同时约化全部参数。
 
 - [**R2119-a-rational-conic-pullback-and-a-trace-separating-every-geometric-sheet-at-the-first-correction**](results/R2119-a-rational-conic-pullback-and-a-trace-separating-every-geometric-sheet-at-the-first-correction.md) 已证明。对 p≡3 mod 4，定向覆盖是 t²+pv²=−4p 的拉回正规化，并且 Q(Xns⁺)=Q(j,t)。由尖点展开第一修正系数逐一恢复所有几何标记。k=(p²−1)/24 时 t^p−j^k 在全部尖点精确降一阶，Pell 解同时满足 (pX)^p≡A^k mod B。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products**](results/R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products.md) 已证明。对 p≡19,27,31,47 mod 56，原分母为平方且 J≡1 mod 4 时，无条件排除 J>1728。特别充分大 p 的此类整点必有 J<0。比较 −7 的 CM 点，证明正实尖点分支会强迫圆分单位符号的自相关以 7 为周期，与显式区间计数矛盾。另有乘法阶推广，s 为素数时确定负型的两种可能实标记。
 
-- [**R2119-an-unconditional-square-class-restriction-on-all-odd-order-poles-for-every-large-prime**](results/R2119-an-unconditional-square-class-restriction-on-all-odd-order-poles-for-every-large-prime.md) 已证明。对所有充分大 p，不加类数、Bernoulli 数或 Cartan 域条件，实际全体奇数阶极点的 t≥1 元组按任意 q≡±1 混合均满足相对密度 ≤Cp⁴s^t 2^{−c p^θ} 的条件。p≡3 mod 4、5 mod 8、1 mod 8 时 θ 分别为 1/2、1/4、1/8。由有符号下降的赋值奇偶矩阵、格点覆盖和真实单位格的商证明，极点阶数可被任意高 p 幂整除。
-
 ## 当前缺口和工作文件
 
-有理平面模型的孤立非 CM 点仍须排除。只用底层二次范数方程会遗失同一标记条件。
+类数和单位指数可以共同增长。尚需把实际迹的实处精度与有限处条件结合，并处理非整原点。
 
-估计迹坐标的绝对高度，比较同一整数解与实际 Cartan 扭曲域的调节子。
+控制真实 Pell 指数的整除和原始标记在 p 及其他素数处的变化，检验与实处精度能否相容。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

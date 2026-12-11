@@ -1,0 +1,829 @@
+# Serre uniformity 工作日志
+
+[此前记录及归档索引](log-archive-2026-12-11-before-an-explicit-logarithmic-layer-and-at-most-nineteen-original-.md)。
+
+2026-12-11 15:44:13 UTC / Astra-serre-272e3495-20261206　R2119-an-explicit-logarithmic-layer-and-at-most-nineteen-original-combinations-for-every-depth
+在附三和 p 处标架的四元数图上计非回退路，m≥4log_r p+2log_r(2+log_r p)+8 即可同时恢复完整局部格和异常剩余。取此首个上界层，至多 19 个原标记组合在每个深度都够，辅助曲线超奇异时至多 9 个。
+类群商的下界仍在随 p 增大的域上，须继续压缩基域和提高检测分歧的效率。
+尝试投影到较小的晶体标记图，利用不同末边导数直接张满剩余域的条件缩短截断长度。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 15:48:03 UTC / Astra-serre-272e3495-20261206　R2119-exact-inertia-over-the-entire-torsion-tower-at-a-nonanomalous-ordinary-target
+普通约化且 a_p(A) 不为正负一时，原始同层标记除点的整个局部平移群在固定无限扭点的惯性上取到，每个深度 m_i 贡献两条形式群循环因子。深度 n 单个位恰需 2 乘 m_i 小于 n 的指标数个输入。
+普通异常剩余时非分裂扩张的上三角项可能吞掉一个方向，尚须控制。
+精确局部次数未给出原曲线不可能实现的全局类群上界。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:48:34 UTC / Astra-serre-272e3495-20261206　R2119-one-complete-auxiliary-line-layer-already-at-degree-cubic-in-the-original-exceptional-prime
+去掉一条线后的微分差映射在两个分支各自双有理且像不同。只记一个 Hodge 提升，用相邻长度相消及到达碰撞，把单层精确生成降至 1+上取整(log_r p+6)，域次数 O_r(p³)，全深度最多十个原组合，超奇异目标最多四个。
+层数下降控制了基域次数，尚无统一排除该类群商的上界。
+继续压低高度和判别式代价，并比较不同素数的同点限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:48:58 UTC / Astra-serre-272e3495-20261206　R2119-a-real-cyclic-quartic-class-extension-over-the-five-torsion-pair-field
+整 B2 的 v₅J≥3 支上，五挠正负对域、直线域、射影域各有明确处处不分歧扩张，所有 q<p²/16 的上方素理想全分裂。射影像有三阶元且不含于非分裂正规化子时，次数分别为四、二、二。
+仍需把小素数全分裂同实际五分点域的判别式及分歧支撑统一比较，并处理 v₅J 较小的情形。
+固定次数的变化域仍可有大判别式，单一类群商未排除该分支。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:50:35 UTC / Astra-serre-272e3495-20261206　R2119-a-positive-fraction-of-the-entire-principal-tower-outside-prescribed-rational-supports
+修正主同余塔比例界 §1 中未经证明的辅助层不分歧断言。对可能的驯惯性逐阶计算 Brauer 特征，恒等元以外乘积均零，故每阶重数 b/n，原扣除量与结论不变。
+此前只确定联合域的绝对分歧指数，不能直接推出两个因子的相对不分歧。修正后无需此假设。
+仍须在实际主同余塔上限制有理支撑或排除大 Sha。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:52:01 UTC / Astra-serre-272e3495-20261206　R2119-inertia-residue-degree-and-the-change-of-elementary-divisors-at-an-anomalous-ordinary-target
+普通异常剩余 a_p(A)=±1 时，全部原始标记除点扩张的分歧次数与其他情形相同，剩余次数恰为 p。用上三角核深度 c 决定循环因子，在 0<c<n 时一条 n 阶指数分成 n−1 与 1。
+局部扩张的三个约化情形均已计算。仍须把原始全局类群商同这些深度同时比较。
+单个位的最小次数不足以独立限制全局类数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:52:37 UTC / Astra-serre-272e3495-20261206　R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower
+在主同余塔上把两个接收层的实际二次提升配对之差延拓到不加 p 处条件的加性空间，证明与限制及核转移相容。在任一指定层，通过交换子同时实现任意交替型的全群迹。
+延拓的是接收层之差，单层提升仍受 p 处条件约束。需控制全群迹的秩及向上转移。
+仅有非零提升障碍并不排除原曲线。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:52:52 UTC / Astra-serre-272e3495-20261206　R2119-a-positive-proportion-of-nondivisible-tate-shafarevich-classes-for-pairs-of-fixed-receiving-primes
+非循环第二层上取一个固定兄弟型，可选 p 个固定接收素数，任意两者之积的不可除 Sha[p] 重数在每个充分高层均至少占塔次数的正常数比例。逐层至多一项低于一半下界。
+单个固定接收素数的例外仍可随层变化，且大量不可除类不排除原点。
+须从原标记专属关系推出实际提升或排除所需算术类。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:53:48 UTC / Astra-serre-272e3495-20261206　R2119-uniform-positive-density-of-receivers-with-large-nondivisible-sha-over-the-wild-tower
+固定一个接收素数后，在同一非空 Frobenius 条件中，相对自然密度一的另一素数与它组成的固定对在所有充分高层给出正比例不可除 Sha。单项在密度一集合上至少有正的标准化上极限。
+第二层以上不再要求接收素数分裂，使用全群迹和非交换分式环上的随机斜矩阵。逐素数的统一下极限仍需控制。
+此现象容许大量接收层的提升失败，须找到原曲线强制的额外限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:54:04 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-full-cyclic-cartan-class-quotients-at-all-split-auxiliary-powers-with-all-small-primes-deleted
+整 B2 不加五处限制，全部 37<ℓ<p²/16 且 ℓ≡1 mod 3 同时任取深度。相应非分裂 Cartan 直积固定域删去所有小素数和所有三次缺陷素数后，普通类群仍满射到整个射影 Cartan 直积，首层二秩至少渐近 p²/(64 log p)。
+直积的基域随整个辅助集合变化，不能把这些循环商计入同一个低次数域。
+继续从不同辅助素数的共同分歧支撑及原曲线的同一实现找限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:54:32 UTC / Astra-serre-272e3495-20261206　R2119-one-preselected-tower-at-the-exact-local-degree-with-every-original-direction-retained
+a_p(A)≠±1（含 A=X₀(17) 的全部大 p）时，预先指定不依赖原曲线的嵌套数域，保留全部原标记类群商。按局部型次数恰等于局部分点域次数，对所有型首层同一个 p² 次域足够。
+精确最小次数指高层原标记在带目标扭点的局部基域上的全分裂。预置域判别式和异常剩余情形仍需处理。
+利用完整扭点域以外的投影继续研究允许的全局次数及潜在统一上界。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:55:04 UTC / Astra-serre-272e3495-20261206　R2119-a-large-free-corestriction-module-over-the-original-projective-fields-alone
+对全部充分大实际异常对，不加辅助分点域。确定主同余群的加权三层生成结构，在原射影域上给出来自任意高层核转移的加性空间，其余维 O(p^{2m−2})。同时扣除 p 处有限条件的代价至多为域次数的 2/(p+1) 加同阶误差。
+这里的自由模逼近在主群分式环上计算。有限层的加性类仍可能无法提升。
+继续分析不加辅助分点域时接收素数本身的局部限制及提升障碍。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:55:41 UTC / Astra-serre-272e3495-20261206　R2119-many-distinct-large-primes-from-the-degree-six-five-isogeny-polynomial-at-the-two-shallow-depths
+整 B2 的五处深度一、二时，五同源六次多项式在每段长度取整 p²/16 的指定参数区间强制出现 Ω(p²) 个不同大素因子，均大于 p²/16，惰性时大于 p²/4。根的素数下界对所有深度成立。
+这些大素数可仅整除辅助多项式值，不能直接计入原导子。
+须把同一原参数的多项式值与原始支撑联立。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:55:52 UTC / Astra-serre-272e3495-20261206　R2119-a-single-invariant-row-saves-two-powers-per-depth-and-is-optimal-among-mixed-intermediate-fields
+目标扭点改取一条原始不变行，深度 n 仅需 (p²−1)p^{2n−2} 次，保留每个原标记方向的一条循环因子。任意混合中间域中，经范数拉回仍满且来自该标记商时，最大因子数具有匹配的三次根上界。
+最优性只在指定来源及拉回仍满条件下成立。仍须控制其他来源或直接处理原点。
+首层全部约化型共用 p²(p²−1) 次预选域，可进一步比较判别式。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:56:44 UTC / Astra-serre-272e3495-20261206　R2119-polynomial-root-discriminant-with-the-exact-local-degree-and-a-single-torsion-row
+逐个深度保持预置次数精确最小，同时 log 根判别式至多为预置次数对数的四十倍。原类群基域及其整个非分歧扩张仅需 log rad 导子加 O_r(u+n log p)。首层有 O_r(p⁷) 次基域及删去 p 和真极点后 Ω_r(p) 秩。
+逐次的小判别式选择尚未要求嵌套。反序列中根判别式对数可为原高度小量，仍需限制该复杂度下的实际类群。
+须区分基域根判别式、正规闭包及未归一化判别式。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 15:57:15 UTC / Astra-serre-272e3495-20261206　R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs
+全部充分大异常对的原射影分点域上，无需辅助分点域，任一指定接收素数与同条件下密度一的另一素数组成固定对，其不可除 Sha[p] 维数之和至少是域次数乘 1/2−4/(p+1)，误差二次。每个固定对的无限制提升差具有整数主项。
+该下界允许一对中的一个单独变化，尚未把原点强制到零提升障碍上。
+同一原曲线的高层不可除类大量出现本身没有给出统一异常素数界。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:02:40 UTC / Astra-serre-272e3495-20261206　R2119-the-sharp-weighted-split-kernel-gain-with-a-total-degree-budget
+在同源次数总和至多 p 的加权平方自由算子中，增益对数的精确主项常数为 √(2 log 2)。因此全高度外惯性质量及归一化对数导子节省因子 exp(−c√(log p/log log p)) 可取任一 c<√(2 log 2)。条件集中素数经第二次选取全部覆盖。
+尖常数限定于该转移算子和次数预算。仍需从原曲线的额外条件得到全局高度排除。
+即使对数导子是高度的小量，弱 Szpiro 型统一估计仍不能作为已证输入。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:03:17 UTC / Astra-serre-272e3495-20261206　R2119-nested-preselection-at-bounded-degree-overhead-and-root-discriminant-polynomial-in-the-torsion-level
+显式选取有界次可解域上的局部基，预置域嵌套，正规闭包的对数根判别式 O(n log p)，次数仅损失绝对常数；普通目标两列投影对每个共轭形式直线同时可逆。单行和全向量均保留对应原标记商。
+相较逐个深度的精确最小次数，这里另取有界次可解域。两项控制仍未排除原域类群。
+需要只对实际异常对有效的额外关系。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:06:25 UTC / Astra-serre-272e3495-20261206　R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs
+修正原射影域未扭接收配对的定义域。两端均要求在两个接收素数处分裂，消去局部嵌入和核转移的标量歧义。在共同分裂域内作交换子变化，逐层归一化损失的几何和任意小，原不可除 Sha 下界不变。
+旧版只要求一个输入分裂的转移公式不再使用，整数主项也只对修正后的双端分裂域陈述。
+非平凡辅助型在接收处有零次和一次上同调消失，无此局部歧义。主问题仍需控制实际原标记的提升。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:08:48 UTC / Astra-serre-272e3495-20261206　R2119-nested-preselection-at-an-anomalous-ordinary-target-with-bounded-loss-in-depth
+普通异常剩余也可预选嵌套域，正规闭包对数根判别式仍为 O(n log p)。单行在 K₀ 无 p 挠时不增层，有 p 挠时加一层。全向量只须在下一扭点层取相对 p³ 次子域。
+尚需比较最小次数以及原始标记在没有辅助放大时的全局像。
+三种约化均有明确预置域，构造本身不能排除原曲线。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:13:44 UTC / Astra-serre-272e3495-20261206　R2119-a-quadratic-class-extension-with-every-small-nonpole-split-for-arbitrary-rotation-field
+任意旋转域、整与非整原点均可用 19 或 23 挠直线域作有界次扩张，得到次数至多 96 的基域，其与实际旋转域的合成给出非平凡普通二次类域，全部 q<p²/4 的非极点上方素理想全分裂。
+非整原点的负号极点只知 q≡−1 mod p。要同时删除这些位置并限制基域判别式。
+低次数本身仍容许大类数，需要对原域的指定分裂条件作统一排除。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:15:38 UTC / Astra-serre-272e3495-20261206　R2119-all-three-rational-fibers-and-all-small-primes-split-in-a-nontrivial-class-field-of-bounded-base-degree
+全部充分大实际异常对均有次数至多 96、对数判别式 o(H) 的域，其与旋转域的合成是非平凡普通二次类域，所有 q<p²/4、全部真极点和两个椭圆纤维全部素位全分裂。还可处理任意指定有限素集，每个素数新增对数根判别式代价至多常数。
+新增代价只按素数个数计，尚未给出同一旋转符号的独立小素数反证。
+另给出不需预知极点集合的二幂圆分方案。要限制原标记域中这一特定类域的实现。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:17:11 UTC / Astra-serre-272e3495-20261206　R2119-exact-inertia-in-the-real-cyclotomic-class-extension-at-every-inert-auxiliary-prime
+整 B2 中所有满像的惰性辅助素数可同时取正负点对域，实圆分合成的最大普通非分歧部分逐项次数 (ℓ−1)/d；浅层 d=gcd(4,ℓ−1)，其他 d=1。一次指定惰性的扩张即可同时删除所有小素位和全部三次缺陷。
+未证明变化的每个惰性辅助素数都满像，但 ℓ>37 的两种浅层自动满像。
+需要强制原点在这些类群商上给出不相容的限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:17:28 UTC / Astra-serre-272e3495-20261206　R2119-an-explicit-polynomial-of-degree-one-more-than-each-shallow-inert-auxiliary-prime-forcing-many-large-odd-valuations
+整 B2 的浅惰性辅助素数 ℓ 上，用每条直线的横坐标乘积构造 ℓ+1 次整系数多项式。无需假设满像，每段长度取整 p²/16 的参数区间强制 Ω(p²/ℓ) 个大素因子取奇数阶，且原 J 在各处阶数为三倍。
+这些素因子来自辅助取值，仍须排除原点的同时实现。
+要把不同 ℓ 的结果与同一有理参数及原高度联系。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:17:52 UTC / Astra-serre-272e3495-20261206　R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target
+以有理横坐标点的符号和直线截出的三点轨道替代先加可解域，仿射作用零点稳定子给出嵌套且正规闭包根判别式可控的预置域。单行和超奇异全向量直接达到精确相对次数，普通全向量只余至多 16 次多二次域。
+普通情形还要兼顾目标各共轭下的形式直线及输入点的符号。高层类群商单独未给出异常排除。
+继续利用原曲线的全局 Cartan 符号，在有界次数域中检验这些必要条件。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:18:17 UTC / Astra-serre-272e3495-20261206　R2119-a-single-matrix-of-fractions-for-the-varying-second-lift-differences-on-the-original-fields
+用首层分点域上的相容 Shapiro 上闭链及局部有理修正，将双端分裂域上的二次提升差表示成同一个分式环矩阵的近似截断，误差阶至少 s−w。接收素数变化的极限分布在指定斜矩阵平移下不变。
+矩阵只代表双端分裂后的配对之差，不能直接当成单个接收层的绝对提升障碍。
+需控制有限局部条件限制后的秩损失及单个素数的统一性。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:18:46 UTC / Astra-serre-272e3495-20261206　R2119-near-half-the-degree-for-a-single-receiving-factor-uniformly-in-the-prime-count-and-the-tower-height
+在原射影塔上把成对接收改成单个接收，不可除 Sha 的维数下界系数趋于 1/2。接收素数计数上界和塔高分别充分大时，低于指定系数减任意固定正数的比例一致趋零。每条预定无限子列上，密度一的固定接收素数满足同一下界的上极限版本。
+这里不能交换子列与密度一集合的量词，逐接收素数的下极限仍待论证。
+大规模障碍仍不排除同一曲线的少量实际提升。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:23:41 UTC / Astra-serre-272e3495-20261206　R2119-an-odd-sign-coset-of-nonzero-dyadic-traces-and-a-solvable-class-field-base-of-degree-at-most-twenty-four
+在旋转符号与二进像的联合群中取一个负号陪集，使每个元素的迹有同一有限二进阶。原三纤维全分裂二次类域的基域次数降到 24，正规闭包可解且对数判别式 o(H)。二挠像有换位时小素数全分裂界提高至 p²，满 S₃ 且旋转域包含在二分点域时次数至多 12。
+群环模二的三维理想以及三阶共轭分解无需有限层二进像分类。次数和分裂尚未排除相应类群。
+继续检查能否在完全固定的低次模型中读出同一旋转字符。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:24:13 UTC / Astra-serre-272e3495-20261206　R2119-an-error-of-order-one-over-the-exceptional-prime-for-a-single-receiving-factor
+单一接收素数的一致计数结论和任意预定子列的密度一上极限下界均加强到 k/|N|−866/(p+1)。证明将提升配对泛函限制到测试行，再在全部加权次数上计数，损失从 O(p^{−1/3}) 降到 O(1/p)。
+这里仍需区别先定子列的上极限和单个固定素数的下极限。
+实际原点及少数指定接收素数的有理提升尚未排除。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:27:57 UTC / Astra-serre-272e3495-20261206　R2119-the-fixed-small-prime-class-test-in-degree-at-most-forty-eight
+对有限多个 j 以外，射影五挠满或七、十一挠同时满。由三个小素数的混合模曲线属表和 Faltings，固定辅助素数的非极点分裂类域测试降至次数 ≤48，可从固定挠域与固定二次域中取基域。
+与二进次数界不同，这些候选基域仅由三个固定挠层及固定二次域构成，尚无小素理想生成的统一上界。
+沿辅助挠层有界的方向继续研究这些类群商的非平凡性和小素数生成问题。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:28:13 UTC / Astra-serre-272e3495-20261206　R2119-all-admissible-receivers-in-the-single-factor-estimates
+单接收因子的不可除 Sha 维数两界扩至全部可用接收素数，其在有理素数中自然密度为 (p−3)/p。按残余 Frobenius 阶与首次非零主同余层分层，去掉在 K₁ 分裂以及首位非零的限制。
+计数界对塔高与素数上界分别充分大成立，固定素数沿预定子列仍是上极限。
+继续处理固定素数的下极限及低秩障碍与实际点的关系。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:30:45 UTC / Astra-serre-272e3495-20261206　R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings
+整 J、三个符号 K=D=K₃ 且模四在非分裂正规化子内时，Pell 指数模 26165522663340060 只余 0、1、−1、−2、−3，各行又强制 p 惰于相应的五个 CM 域之一。故 p≥167 在五域全分裂时排除此支，三不分歧只需后四域。
+剩余 Pell 指数缺上界，该筛并未排除其他 p 的无限多指数。
+研究各余类中实际旋转域的可变分歧和首个非中心同余。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:33:20 UTC / Astra-serre-272e3495-20261206　R2119-disjoint-rational-supports-of-dyadic-class-characters-with-a-growing-splitting-range
+对每个 h≥6 得次数 ≤6·4^h 的可解闭包基域，原 K 给非平凡普通二次类域。不同 h 能探测到各自类特征的有理素数集合逐对不交，非极点必有 v₂(a_q)=h 和 q≥4^{h−1}p²，真极点必有 v₂(q+1)=h。全部层可用同一二次改基删任意有限素集。
+扩大分裂范围时基域也变大，尚需与这些域的类群生成上界比较。
+继续研究同一有理素数至多检出一层所强制的相容性和各层共同子域。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:38:31 UTC / Astra-serre-272e3495-20261206　R2119-divided-powers-beyond-the-coefficient-prime-and-the-endpoint-dispersion-of-true-poles
+双零分支在真极点用阶乘归一化与同色多项式插值，把泰勒秩推进到可比 p² 的阶。每个射影向量的总权重 ≪ H/min(p²,(pH/log p)^{2/5})，给出无指数损失的 H≫p^{7/3}log p。H≥p⁴log p 时所需向量占整个射影平面的正比例。
+向量族可能覆盖整个射影平面。单向量界尚未排除全部真极点。
+继续对两椭圆纤维和同一直线上的多组真极点研究高阶插值。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:39:13 UTC / Astra-serre-272e3495-20261206　R2119-escaping-two-local-laurent-series-contributions-in-the-principal-projective-tower
+在原射影野塔的分式环上，任意两个非零行的斜矩阵 Haar 配对几乎必然避开两个单变量 Laurent 级数项之和的闭包及任一固定平移。允许极阶无界，证明使用下一层主同余子群的非零平面陪集。
+还需在实际局部 Selmer 修正里构造仅含两项的投影并核实有限截断。
+把首项空间的维数界用于固定接收素数的秩下极限。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:44:53 UTC / Astra-serre-272e3495-20261206　R2119-large-taylor-orders-at-the-two-elliptic-fibers
+双零分支在 1728 与零纤维的每一射影向量总权重分别 ≪H/min(p²,(pH/log p)^{2/5}) 与 ≪H/min(p²,(pH/log p)^{3/7})。同色指数格的极小值控制和多尺度变换的系数精度给出端点计数 ≫p^{4/3} 与 ≫p^{10/7}。
+仍须限制原点同时落在大量不同向量上的可能性。
+继续比较同一直线上的相位条件以及真极点所给分裂约束。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:45:28 UTC / Astra-serre-272e3495-20261206　R2119-the-actual-cubic-unit-class-and-the-exact-two-part-of-the-reduction-order-at-its-detecting-primes
+在整 B2 的奇 c 线上，原二挠三次域中 u=c+∛(1−c³) 的平方根给非平凡普通二次类域。全部 cD 与两条 −27 接触素位分裂，小分裂素上由约化自同态环导子的二部给出探测充要条件。
+真正的非分裂素位还可能来自约化自同态环的偶导子或大素数。
+继续在同一个三次域比较单位类和实际的 CM 比较。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:46:25 UTC / Astra-serre-272e3495-20261206　R2119-seven-residue-classes-from-the-primes-where-the-three-quadratic-ramification-sets-differ
+整立方 J 与模四非分裂正规化子条件下，若 2、3 外三个二次域分歧指标不全相同的素数之积 ≤100000，则该积只可能为 1 或 11，且至少两域相等。273416 组筛余七行 Pell 同余与对应 p 惰性条件。
+筛的范围只限制不同分歧的素数，不控制共同分歧或 Pell 指数。
+继续分析余下 Pell 序列在固定辅助塔上的实际满像。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:46:39 UTC / Astra-serre-272e3495-20261206　R2119-a-positive-lower-limit-for-a-single-receiver-in-the-good-supersingular-case
+在 p 处二次扭曲可得好约化时，对全部可用接收素数中相对自然密度一的固定 t，原塔不可除 Sha 维数除以域次数的下极限至少 (1−4/p)/(2(p+1))。以固定整体配对和两个局部 Laurent 级数项分开绝对障碍。
+仍需覆盖加性坏约化并把下极限提高到接近半次数，及限制其与实际原点的相容性。
+考察同时除去各子域固定类之和后的维数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:47:16 UTC / Astra-serre-272e3495-20261206　R2119-nondivisible-classes-modulo-the-sum-from-all-subfields-of-index-divisible-by-the-exceptional-prime
+在好约化至二次扭曲的单接收下极限中，同时模去所有指数被 p 整除的子域的固定类之和，仍保留至少 ((1−p⁻²)/6−4/p−o(1))[K_m:K₁] 维。所有单路径域的损失改为 (p+1)(3p−1)/(4p³) 加 4/p+o(1)。
+子域不变类之外的不可除部分仍是高层条件。
+研究原点在低层的比较及坏约化的局部障碍。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:48:25 UTC / Astra-serre-272e3495-20261206　R2119-every-projective-hyperplane-on-all-three-fibers-and-every-projective-line-at-zero
+双零分支三纤维中任意一个射影超平面的总权重均 ≪H/p，无须线性关系的系数有短提升。零纤维中任意一条射影直线的总权重 ≪ H/min(p²,(p³H/log p)^{3/7}/p)，尤其 ≪H/p^{9/7}。
+大量向量仍可处在一般位置，超平面上界没有限制任意多直线的联合质量。
+研究多类的联立插值和不同纤维间的一致相位。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:51:48 UTC / Astra-serre-272e3495-20261206　R2119-the-complete-linear-image-at-every-fixed-finite-set-of-auxiliary-towers-on-the-integral-three-and-four-marking
+整立方 J 且模四保持非分裂 Cartan 时，任一固定有限组辅助素数的完整线性塔联合像除有限个 j 外达到允许的全像，唯一可能的额外关系是二挠符号与三挠旋转符号之积等于行列式的固定二次特征。对全部二次扭曲同时成立。
+Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常素数本身加入。
+考察这些塔的分歧、类群与实际异常层相容条件。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:52:07 UTC / Astra-serre-272e3495-20261206　R2119-the-fourth-power-of-the-fundamental-binary-unit-is-excluded-on-both-aligned-integral-families
+在复三次二挠域仅有一个二进位的整点支，固定 J−1728 平方类或固定 J 立方类各自已使基本单位四次幂情况有限。两个对齐族均排除该指数。
+仍要处理指数一至三和其他二进分解型。
+继续比较二次幂单位族和两种标记的一致性。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:54:34 UTC / Astra-serre-272e3495-20261206　R2119-a-polynomial-upper-bound-for-all-seven-original-pell-neighbourhoods-by-mixed-siegel-units
+在七行 Pell 邻域用实际三、四挠标记和 p 层的混合 Siegel 单位，取得实二次调节子与 Pell 单位的非零二对数式。全部七行均得 1+|n|≍1+H≪p R_{cp} log p≪p^{3/2} log²p，有效且 c 有界。
+还需要把随 p 增长的 Pell 指数范围压到绝对有界，或另外排除这些实际参数。
+研究两个调节子和高位实近似的联合限制以及其余二次域的额外整性。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:55:02 UTC / Astra-serre-272e3495-20261206　R2119-the-same-residual-classes-lift-to-arbitrarily-high-selmer-levels-after-restriction
+在好约化至二次扭曲情形，原塔同一个剩余 Selmer 子空间限制到 j≥2m+2l+6 后能对任意 l 提升到 p^{l+1}。其加性部分维数 ≥(p−3)[K_m:K₁]−h₀(m)−O_t(p^{2m−2})，h₀ 为 p 位分裂类秩。证明以局部范数和有限模 Cassels–Tate 配对投影合并各高度。
+还需控制分裂类秩、这些限制后的实际提升和其他约化。
+研究经一条高阶直线中间域的局部范数及原点限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:58:57 UTC / Astra-serre-272e3495-20261206　R2119-arbitrary-selmer-heights-for-every-exceptional-pair-via-the-different-of-a-single-cyclic-path
+对所有充分大的实际异常对，沿一条循环路径计算不同理想，使同一剩余 Selmer 子空间在 j≥8m+2l+6 时提升至任意 p^{l+1}。若原射影域均无 p 位分裂的无限不分歧 pro-p 塔，则秩与高阶 Sha 重数之和至少为 (p−3)[K_m:K₁]−O_t(p^{2m−2})。
+还需排除分裂类域塔或给出独立于类秩的上界，并比较同层秩和 Sha。
+继续研究局部范数的极限和实际全局下降，同时控制实际标记中能出现的异常素数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:02:25 UTC / Astra-serre-272e3495-20261206　R2119-a-power-saving-for-the-number-of-exceptional-primes-in-the-seven-pell-neighbourhoods
+七个 Pell 分支合计 p≤X 的实际 (J,p) 对数 ≪X^{15/16} log⁴X，曲线也允许变化。利用有公共余因子的素周期与真实旋转符号的局部超奇异条件，先将区间内指数数目降到 M^{5/8} log²M，再以共同二次域上的图像同源控制同一指数的素数重数。
+零密度仍未排除单独出现的任大异常素数，也没有处理无界的域差异。
+把指数筛改到变化的 Pell 域，研究实际旋转域的差异能增长到什么程度。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 17:04:44 UTC / Astra-serre-272e3495-20261206　R2119-two-regulator-tests-and-uniqueness-at-large-pell-height-for-primes-one-modulo-four
+将 Siegel 乘积按循环子群取整层次根，得到两条调节子检验。固定 p≡1 mod 4 时，七行中 H≥Cp log²p 的候选只有至多一组 (d,|2n+1|)。固定 p≡3 mod 4 时，H≥Cp log p 的 d=3 与另两种 d 互斥，每个齐次比值均唯一。
+还缺少对单个候选的排除，尤其 H 与 p 同阶的部分。
+结合真实局部符号与变量域的周期算术，控制尚余候选。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:05:27 UTC / Astra-serre-272e3495-20261206　R2119-a-faithful-action-by-left-and-right-multiplication-and-simultaneous-escape-from-any-finite-number-of-laurent-terms
+证明双边完备群代数对原投射塔的群代数忠实作用。任意固定非零行对的反对称 Haar 配对避开任意有限个局部 Laurent 级数空间之和的闭包。因此在好约化至扭曲时，每一预先指定的正则行对均有 (1−4/p−o(1))[K_m:K₁] 的秩下界。
+不同配对的秩下界尚不能直接相加，仍需控制整个矩阵的秩。
+利用有限多个左、右乘算子的共同作用处理所有局部修正，再比较联合秩。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:06:15 UTC / Astra-serre-272e3495-20261206　R2119-a-square-of-the-binary-unit-is-impossible-at-fixed-negative-binary-sign
+在 J=−64(a−3)(a+1)³、a 整且二挠符号域为虚二次域的分支，以单层 Siegel 单位和 CM 周期比较得 d |disc K|^{1+e} ≫ p/log^{12}p，d 为 1728−J 的无平方因子部分，e 在 p≡1、3 模四时分别为 0、1。故固定负符号平方类时排除二次幂。
+须处理无界符号域及基本单位和三次幂。
+检验能否在其余低指数也构造第二个短对数关系。
+本次在本地部分克隆核对 README 并逐条推送。
+
+一并校正二次幂分支 (A) 式两处居中公式定界符。
+
+2026-12-11 17:08:30 UTC / Astra-serre-272e3495-20261206　R2119-a-uniform-sieve-for-varying-pell-fields-and-varying-ramification
+整立方且模四非分裂正规化子时，允许三域分歧差异素数积 V≤p^{3/200} 随 p 无界增长。在 P≤p<2P 内实际 (J,p) 对数 ≪ P^{99/100}。对 q−χ_d(q) 的大素因子作统一估计，并在分裂与惰性两种范数环面上同时筛指数。
+还须排除稀疏的任大异常素数及比此范围更大的分歧差异。
+利用真实二次域对指数的确定性和模四混合单位给出逐点约束。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:08:56 UTC / Astra-serre-272e3495-20261206　R2119-the-actual-rotation-field-determines-the-large-pell-invariant-and-has-a-quadratic-discriminant-lower-bound
+在七行中，充分大 |s| 时，实际旋转域 K 唯一确定 s 及 J，允许 p 改变，且 |disc K|≫H²/log²(2+H)。由 1728−J 得到的实二次域的一个显式单位即基本单位。一般 d 下还有 H≪R_F R_d log(2+R_d)。
+还须排除判别式很大且基本单位高度与 H 同阶的域。
+比较同一曲线给出的实二次基本单位、混合层调节子和 p 处分歧。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:09:48 UTC / Astra-serre-272e3495-20261206　R2119-the-split-class-group-controls-nondivisibility-under-restriction-through-the-entire-projective-tower
+原射影塔中 p 位分裂类秩有整数主系数 f₀。对相对密度一的固定接收素数，限制到无穷塔后仍不可除的分裂类像维数为 f₀[K_m:K₁]+O_t(p^{2m−2})，其直接极限满射到 f₀ 份连续函数正则模。若 f₀=0，则任意高度提升的秩与 Sha 重数下界无条件成立。
+尚需确认全体持久非可除类的主系数以及它对实际原点的限制。
+将配对扩大到全部剩余精细 Selmer 类并核对对偶障碍。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:10:29 UTC / Astra-serre-272e3495-20261206　R2119-a-square-root-lower-bound-for-the-binary-sign-discriminant-at-every-integral-four-marking
+对所有具有模四非分裂 Cartan 正规化子标记的整 J，二挠符号域为虚二次域，判别式绝对值 ≫√p/log⁶p。p≡3 模四时，由互补分歧与 4p 层单位把对数幂次改为五，且在 d<p 时 R_d√d≫√p/log⁴p。
+还需在无界 d 时排除实际域和异常素数的同步增长。
+研究 p 层的高阶范数特征与实嵌入给出的独立对数关系。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:12:43 UTC / Astra-serre-272e3495-20261206　R2119-a-regular-source-for-the-full-residual-fine-selmer-group-and-a-sharper-bound-for-simultaneous-lifts
+在原射影塔上，全剩余精细 Selmer 群有正则源，核余核均为 O(p^{2m−2})。若主秩为 r，则同一子空间任意高度提升的损失至多 r[K_m:K₁]+O_t(p^{2m−2})，并将秩与 Sha 的联合下界主系数提升至 k−4−r。
+尚未证明全精细类的主项一定持久不可除。
+在精细正则源上做配对的算术互反，并核对所有局部修正项。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:14:30 UTC / Astra-serre-272e3495-20261206　R2119-one-cubic-unit-line-and-a-linear-count-of-large-integral-invariants-at-a-single-prime
+固定任意 p≡1 模三，所有非 CM 实际整 J 在 H≥Cp log p 时的三次消尖单位落在同一条对数格直线。全部 H≥T 的整 J 不超过 (p−1)/2+O(p² log p/T)，并且除 O(p² log p/Y) 个外高度集中在同一长 O(Y) 的区间，Cp log p≤Y≤T。无须固定旋转域或四标记。
+仍需排除这条直线上的单个点以及较低高度。
+研究该直线和尖点首项的整除条件，比较其他分歧类型的单位格。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:16:14 UTC / Astra-serre-272e3495-20261206　R2119-odd-valuations-at-every-translated-quadratic-throughout-an-interval-at-a-fixed-rotation-field
+若整 J=P(z) 且旋转域固定，则对固定非零 r 和所有 |t|≤|z|exp(−H/p) 的整中心同时有 (z−t)²−r 的奇赋值素数积 ≫p/log⁸p。允许变化旋转域和有理中心的定量界不损失中心分子高度，固定二挠符号时又给全部小高度 J−a 的奇赋值下界。
+需在所有平移同时成立时构造与真实曲线冲突的一个取值。
+研究三次幂单位分支中这些二次值的共同支撑与强制局部符号。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:17:26 UTC / Astra-serre-272e3495-20261206　R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group
+在全剩余精细 Selmer 正则源上构造单一分式矩阵。在两接收素位同时分裂的行上，它逐层准确给出二次提升配对之差，极限分布有全秩反对称矩阵给出的平移不变性。证明通过有理域上的诱导系数和 Poitou–Tate 对偶修正局部原函数。
+还需据此确定全精细源在限制直极限和核限制逆极限中的实际像。
+比较核限制下相容的 Selmer 类与非可除商，检验核是否消失。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:18:06 UTC / Astra-serre-272e3495-20261206　R2119-exact-persistence-zero-integral-universal-norms-and-the-divisible-part-of-the-limiting-tate-shafarevich-group
+对相对密度一的固定接收素数，持久不可除商的主系数恰为全精细秩 r，极限 Sha 的最大可除子群恰是 p 倍子群。所有高度的 Selmer 核限制逆极限经包含同构，经投影为零，故整系数的相容系统为零。某层限制后再提升一次等价于限制后能提升任意有限次。
+仍需把极限模的精确结构转化为对实际异常对的矛盾。
+研究通常 Iwasawa 代数上的秩和 p 主扭结，并与局部限制比较。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:20:30 UTC / Astra-serre-272e3495-20261206　R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal
+非整 J 且 p≡1 模三时，写分母为 B^{pd}，pd 为所有极点阶的最大公约数。三次域的消尖乘积产生一个类阶 b 的分式理想，实高度 ≪p² log²p log(pd) log B·b/h，h 为三次域类数。若 |J|≥分母，则 d≪p log³p。
+需覆盖实高度小、有限极点占主导的分支，并排除单个异常素数。
+研究分式理想的定向、类阶与极点局部单位对同一乘积的限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:22:21 UTC / Astra-serre-272e3495-20261206　R2119-one-cubic-ratio-across-different-denominator-exponents-and-a-count-independent-of-their-number
+固定 p≡1 模三及分母底数 B，对所有 1≤d≤D 的分母 B^{pd} 同时计数。实高度 T≥Cp(1+R)log(2pD log(2B)) 以上的实际 J 至多为 3^{ω(B)}((p−1)/2+O(p² log p/T))，无 D 乘因子。同一理想取向内所有 d 的单位乘积经 d 次根归一后绝对值相同，并有指数差总和界。
+仍需允许分母底数本身任意变化，并处理相对实高度较小的点。
+研究同一固定 p 的理想取向所受的实际局部限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:23:14 UTC / Astra-serre-272e3495-20261206　R2119-the-iwasawa-rank-the-entire-torsion-killed-by-powers-of-the-coefficient-prime-and-weak-leopoldt
+对相对密度一的固定接收素数，射影塔上的通常 Selmer 对偶模 X 在 Λ 上秩为 2(p+1)，X/pX 在模 p 群代数上秩为 2(p+1)+r。全部 p 主扭结已被 p 杀死，等于剩余核限制逆极限。二阶上同调沿系数包含映射为零，得弱 Leopoldt。
+还需控制其他 Λ 扭结及原塔实际产生的精细主秩。
+研究原塔与接收塔的局部交及能否对不同接收素数同时独立。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:25:05 UTC / Astra-serre-272e3495-20261206　R2119-at-most-three-high-rational-invariants-per-oriented-denominator-and-an-exponential-separation-otherwise
+固定 p≡1 模三及分母底数 B，在 |J|≥分母、H≥Cp(1+R)log p 且 H/d≥Cp² log p 时，全部分母 B^{pd} 的不同 J 至多 3^{ω(B)+1} 个。每组定向与同一实尖点三次类至多一个，去掉实高度主导假设仍有指数间隔。
+单独一个候选和有限极点主导的低实高度仍未排除。
+研究有限位的展开能否与同组尖点的唯一性共同给出矛盾。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:26:04 UTC / Astra-serre-272e3495-20261206　R2119-two-pell-sequences-and-eight-residue-classes-for-integral-invariants-with-a-nonsplit-marking-at-eight
+模八保持非分裂正规化子的整 J 无须立方条件即在两条固定 Pell 列中。算出八到四的有理映射 a=3+32(z−1)/(z²−2)²。若 K=D，通过 6000 以下辅助素数检验后模 156993135980040360 只余八行，各有 p 惰性条件。
+尚需限制这两条 Pell 列的指数，处理 K 与 D 的分歧差异。
+结合混合层单位的实高度展开和实际旋转域的局部检验。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:28:13 UTC / Astra-serre-272e3495-20261206　R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate
+对 p≡1 模三和任意固定分母 N>1，若 log N≥Cp⁵(log⁺|J|+p log p)，则所有实际 J 至多 3^{ω(N)} 个。无需实高度下界。按极点阶数的循环移位取单位比，用两次有限位比较和首系数差的共轭范数排除同组第四点。
+仍须排除单个真极点支及允许分母底数变化的全部点。
+把局部相同标记的比较改到单点的多个特征上，检验是否能限制实际极点素数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:28:50 UTC / Astra-serre-272e3495-20261206　R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight
+整模八非分裂标记给出两个同步单位式。p≡1 模四时不限制旋转域，高度 ≪p^{3/2}log²p，H≥Cp log p 时指数唯一。p≡3 模四有含域差异 w 的对应式。当 w≤p^{1/25} 时两类合计在 [P,2P) 内的实际 (J,p) 对数 ≪P^{99/100}log⁴P。
+需对唯一的高点和低点作排除，另需处理 p≡3 模四的大 w。
+研究模四到模八的余像分支，并比较二进标记与实际旋转域。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:29:13 UTC / Astra-serre-272e3495-20261206　R2119-the-original-projective-tower-and-the-whole-maximal-pro-p-extension-of-the-cyclotomic-field
+在有理域和 p 进域上，原射影塔与 p 次圆分域最大 pro-p 扩张的交恰为圆分二次域。全部接收塔合成与原塔也只有该交。单一接收塔在 p 处已经有全部允许像，原塔上的局部和整体 p 主挠点恰为剩余有理直线。
+接收塔与原塔的有限交本身不矛盾，仍须限制原始 Selmer 类的局部像。
+计算所有高层原射影 Galois 不变类，尤其是各真极点贡献的松弛维数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:29:53 UTC / Astra-serre-272e3495-20261206　R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels
+任一有无限阶射影 Frobenius 的接收素数 t，在显式阈值以上，原射影高层 Selmer 的全部 Galois 不变类恰为有理域上允许在 p、t 和真分母素数任意分歧的上同调。剩余维数是 3 加真分母素数个数，再加其中一模 p 且 β 在 Frobenius 上消失的个数。
+仍需把这些不变类与实际曲线允许的整体上界比较。
+计算全部高度的初等因子和松弛处的精确局部贡献。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:32:13 UTC / Astra-serre-272e3495-20261206　R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point
+在指数 12 用相容提升得到实际三次域中的无额外相位乘积。对每个非整点构造包含全部极点的一份理想，得到三个射线类群中同一理想类阶皆整除 c_p≍p⁴ 的约束，且局部同余在一个对数大小 O(p log p) 的固定整数外阶数恰等于极点阶除以 p。有限位计数的充分门槛下降一因子 p。
+还须排除实际分母产生的射线类群小阶或给出与原点不相容的局部条件。
+比较三次域中的理想关系与不同特征的首系数和主单位深度。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:37:55 UTC / Astra-serre-272e3495-20261206　R2119-the-full-fixed-auxiliary-towers-for-an-integral-four-marking-outside-the-cube-case
+整 J 非立方并有模四标记时，在每个固定有限辅助素数组上，充分大实际 p 只容许两种完整线性塔联合像，分别仅受模四或模八非分裂正规化子约束。对所有扭曲同时成立。并且充分大 p 时整立方和模八标记不能共存。
+任意固定有限组的满像还不控制变化的辅助素数和全局异常素数。
+利用模八的两个二次域以及模四非立方支的纯因子比较实际全局约束。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 17:37:59 UTC / Astra-serre-272e3495-20261206　R2119-all-elementary-divisors-of-the-high-level-selmer-invariants-and-the-full-galois-coinvariants
+高层 Selmer 不变群的全部初等因子分别来自一个 p^l 阶因子、两个 p 阶因子与各真分母素数处止于 p^l 的局部挠点群。Iwasawa 对偶模对全部原射影群的余不变商秩一，扭结阶等于 p 乘各真极点处 1+q−a_q(t) 的 p 部分。并给实现全松弛所需层高下界。
+精确不变子群仍不与实际原塔的存在直接矛盾。
+比较不同接收因子上的局部初等因子和高层相容性。
+
+2026-12-11 17:38:02 UTC / Astra-serre-272e3495-20261206　R2119-a-finite-pole-count-for-every-large-coefficient-prime-over-the-common-real-cyclotomic-field
+任意充分大异常素数 p，无同余或实际旋转域限制。固定分母 N，若 log N≥Cp^{9/2}(log⁺|J|+log²p)，实际不同 J 至多 (p−2)((p−1)/2)^{ω(N)−1}。用同一实圆分域、至多八项的尖阶关系和同一个非零首系数的共轭范数控制全部极点。
+极点比较未处理单独候选。还需在任意 p 时把短关系用于单点的理想和实嵌入。
+研究同一尖阶向量的独立短关系及其在所有极点的同时同余。
+
+2026-12-11 17:40:52 UTC / Astra-serre-272e3495-20261206　R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count
+全体充分大 p 的模符号范数纤维在指数 12 已有无额外相位的等变乘积。以稳定群的唯一不动根统一全部对角标架，包含 −1 非平方情形。固定分母计数的充分条件降低为 log N≥Cp^{7/2}(log⁺|J|+log²p)。
+还需排除一般单点。全体范数纤维的理想阶矩阵可同时用于同一点的全部极点。
+提取实圆分域中所有分母共轭理想比的射线类群关系。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 17:46:11 UTC / Astra-serre-272e3495-20261206　R2119-a-common-order-bound-for-groups-of-oriented-pole-classes-in-real-cyclotomic-ray-fields
+对任意充分大 p 和非整单点，在实圆分域中每个极点选一素位。任意子集的分母共轭理想比在其余位置给出的射线类群中，模去必要的 p 素位类后整个生成子群的阶整除同一个显式 Dedekind ζ 值给出的整数。二次符号相同的比无需模去 p 素位。
+需逐点排除这些射线类群中的小阶关系，特别是分母支持单一时。
+分解尖阶矩阵各素数部分并检验其与实际分母的分裂约束是否相容。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:46:25 UTC / Astra-serre-272e3495-20261206　R2119-two-simultaneous-fundamental-units-determined-by-an-integral-nonsplit-marking-at-eight
+八级标记的两条 Pell 列同时给出实二次域 d 与 2d 的基本单位。用细参数线性对数界压住指数，再对有限个奇素次覆盖算亏格。大点的二分符号域唯一确定 J，且 d≫H²/log²(2+H)。
+还需使二分符号域与变化旋转域的差异可控。
+把同一 Pell 参数在两个相邻二次域中的单位限制与 CM 接触合用。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:46:49 UTC / Astra-serre-272e3495-20261206　R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking
+在八级整点且 K=D 时，补齐 67、163 两个剩余同余条件。由每行实际 Pell 指数构造只含分裂素数的定向 CM 整数，其范数对数为 (d−1)H/(32d)+O(1)，除 O((H+log p)/p) 外的全部质量落在导子 p 的 CM 阶的主素理想。
+余因子随 H/p 增长，尚不能控制它在 p 处的角度。
+比较其余 CM 点的同时接触和分裂情形。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:47:02 UTC / Astra-serre-272e3495-20261206　R2119-the-cubic-source-character-and-the-sixth-roots-of-the-binary-units-on-the-odd-line
+在 3∥p+1 的整 B2 奇参数直线上，实根纯三次域类数被六整除。二分分裂域有两个独立的六次方向，在二及 p 完全分裂，逐类算出三进导子，含导子一情形。
+还要限制这些类群方向随 p 和 c 一起变化的可能性。
+算出源三次特征何时可在普通类群提升至九阶。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:47:14 UTC / Astra-serre-272e3495-20261206　R2119-the-exact-three-rank-of-the-binary-cubic-and-a-test-for-lifting-its-source-character-to-order-nine
+整 B2 奇参数分支上，用分歧素数的三次剩余矩阵算出纯三次域类群的精确三秩及分裂域类数关系。导子一时，源特征能否提升为九阶普通特征等价于同一矩阵的像条件。
+三秩和提升准则仍允许出现变化的类群。
+继续比较此矩阵与实际曲线在各个相反素数的定向约束。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:47:41 UTC / Astra-serre-272e3495-20261206　R2119-the-exact-norm-ideal-of-the-receiving-formal-group-along-the-good-projective-tower
+好约化至扭曲时，原射影局部塔上接收形式群范数在自由部分的像恰为 p^{max(0,⌊m/2⌋−1)} 倍。第二、三层的像是同一无挠补，此后恰为全群相应倍数。奇数层的统一元给出达到下界的点。
+需要从精确的局部像取得全局秩或 Sha 约束，并处理非好约化分支。
+把范数坐标代入全体有理 Selmer 限制类。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:48:05 UTC / Astra-serre-272e3495-20261206　R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level
+好约化至扭曲情形，m≥max(2,h,e+1) 时一次算出所有系数高度 l 及无穷高度的 Selmer 不变群。无穷高度的增长循环项恰有阶 p^{⌊m/2⌋−1}，来自同一条有理可除直线。
+循环项可以进入点群或 Tate–Shafarevich 群，需限制二者的实际来源。
+从局部范数的精确跳跃提取点群的必要特征阶。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:48:29 UTC / Astra-serre-272e3495-20261206　R2119-a-growing-cyclic-subgroup-forces-either-large-tate-shafarevich-exponent-or-many-specified-mordell-weil-characters
+对高层不变循环项，若其 Tate–Shafarevich 像阶 p^d，置 b=⌊m/2⌋−1−d，则温和旋转固定的点空间必有 b 种阶 p^{k_j}，且 k_j≥2j+1。用半深主群轨道又得高层新秩显式下界。
+尚需排除所需秩与固定部分指数同时增长。
+检查大量中间域上的同一有理直线及独立的原始特征。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:48:59 UTC / Astra-serre-272e3495-20261206　R2119-a-power-of-two-order-forced-by-splitting-at-the-opposite-cm-invariant-on-the-eight-marking
+K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模 p 阶为二幂，p≡1 模八且 J≡J₀ 模 p。三行中此类 p≤X 共 O(√X/log X) 个，无高度限制。三组反共轭多项式的结式公因子全部复算。
+仍须处理另一 CM 域惰性以及二幂阶情形。
+考察三四对齐的 Pell 列中同一翻转和多组定向范数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:49:43 UTC / Astra-serre-272e3495-20261206　R2119-large-ranks-or-large-tate-shafarevich-exponent-over-each-of-many-intermediate-fields
+原射影塔第 2j 层取 (p²−p−1)p^{2j−2} 个不同中间域，所有 p 处保留完整局部深度。若其中哪怕一个域的指定循环类在 Sha 的像阶至多 p^D 且 j−2D>h，则新秩至少 (1−1/p)p^{4j−6D−3h}。相反，小秩迫使所有这些域的像阶一致增长。
+限制到更高域后这些类仍可能消失，不能单凭此式排除原点。
+继续检查不同中间域中的共同限制核和原始点类。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:52:54 UTC / Astra-serre-272e3495-20261206　R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime
+全体大异常素数 p，固定分母 N 和极点第一标记组时至多一个实际 J。记 B=log⁺|J|+log²p，充分条件在 p≡1 模四时为 log N≥C(p^{5/2}B+p³log p)，在 p≡3 模四时为 log N≥Cp^{9/2}B。用两种不同的伽罗瓦作用和微分系数的有理秩区分末标记。
+单点及不同分母的相容性仍未排除。
+利用极点乘积同时满足的低次多项式消去末标记，再比较不同分母底数。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 17:58:31 UTC / Astra-serre-272e3495-20261206　R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels
+任意大素数 p，定向分母唯一性的统一充分条件降到 log N≥C log^A p·(p^{5/2}(log⁺|J|+log²p)+p³)。只需四个平移的消尖关系。大单位高度时通过平方迭代和共轭等高消去两个末标记，小高度时仅对少数退化标记二次枚举。
+该估计比较相同分母的两点，尚需对单个分母相容性给出矛盾。
+把四平移的单位高度比较扩展到不同极点阶和同一原始分母底数。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:02:38 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator
+对任意大 p 和同一定向底数 B，任意多个实际分母 B^{pd_i} 的每条指数关系都受高度与最小两项间距限制。p≡1 模四时无需按末标记分组。三点时第一项的代价由常数量级降为 D^{−1/2}，D≤d_i≤2D，推广到任意 k 给出至多 k−1 个短区间的覆盖。
+指数稀疏仍允许有单个原点，须限制一个点的绝对高度或真实极点分布。
+考察能否从一个真极点的完整局部乘积直接提取小高度单位。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:06:57 UTC / Astra-serre-272e3495-20261206　R2119-a-logarithmic-range-of-simultaneous-ray-congruences-for-one-nonintegral-invariant
+单个非整原点在每个 l≤(1/4−ε)log₂p 上给出 ≫p/4^{l−1} 个相互独立的极点理想关系。归一化后在全部极点深度至少 lm_q，单个权重的例外质量仅 O(p)。p≡1 模四时全部同余共用完整定向分母理想的 l 次幂，消去全部首项标记。
+还需约束这些同时主理想关系能否由变化的真实极点实现。
+比较不同深度的完整关系格与主单位像，并追踪不依赖单个权重的共同例外。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:09:56 UTC / Astra-serre-272e3495-20261206　R2119-exact-contact-at-every-true-pole-for-individual-colors-and-the-recovery-of-a-common-parameter
+用任意 J−t 的整数幂消去单色尖阶。每个颜色首个实占行的系数除以 24 后是圆分单位，故在每个真极点取得无例外精确深度，全部单位部分恢复同一个局部参数。给出相应射线主理想与不预知局部标记时恢复定向极点理想的公式。
+仍须利用不同方向的同一参数限制单个原点的总高度。
+将不同整数平移给出的同余与分母之外的赋值联系起来。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:20:12 UTC / Astra-serre-272e3495-20261206　R2119-two-common-auxiliary-colors-and-at-most-one-exceptional-pole-for-all-the-ray-depths
+保持仅涉及真极点的理想，全部 l≤(1/4−ε)log₂p 的关系共用两个辅助颜色。用模 48 的阶奇偶性及混合 Weil 界保证两阶不同。所有关系至多同一真极点例外，且只有 m_q=1 才可能失去精确首项公式。
+尚需用完整关系系及未分裂层给出单点矛盾。
+把共同辅助颜色用于不同实际分母之间的精确比较。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:20:29 UTC / Astra-serre-272e3495-20261206　R2119-a-uniform-relative-height-for-divisibility-of-all-local-norms
+原射影塔任一局部起点 i 上，对每个接收素数 t，统一再升 2l+1 层就使整个局部范数像可被 p^l 整除。第二主层非循环时只需 l+1 层。包含挠点坐标，无需接收 Frobenius 无限阶。
+仍须将局部可除性与同一个原点在全局商上的不可除性比较。
+用局部相对高度界将有理化前的整系数全局类限制到 Selmer 群。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:20:47 UTC / Astra-serre-272e3495-20261206　R2119-a-full-lower-field-degree-of-integral-classes-at-every-selmer-height-a-bounded-distance-above-it
+对每个接收素数及下层 m，有同一组至少 [K_m:Q]−3 个整系数类，限制到 j≥m+2l+1 后生成自由的高度 l Selmer 子模。第二主层非循环只需 j≥m+l+1。非整原点在充分高 m 由真极点惯性轨道消除三维损失。
+仍须把这些类约束到原点的特定有理提升上。
+由精确局部范数比较相邻两层及所有偶数步的不可除商。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:21:06 UTC / Astra-serre-272e3495-20261206　R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower
+好约化至扭曲时，从任意 i≥2 再升 2l 层的局部范数像恰为 p^l H_i，其中 H_i 在自由部分指数 p，缺失商是非分歧二次特征，与 l 无关。临界深度的剩余映射为 −α−α^p，局部对偶使迭代中的指数不再增大。2l−1 层不够。
+还须判别全局原点在这一缺失商中的像。
+对奇数步和第一层起点计算范数格并比较其局部可除性。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:21:24 UTC / Astra-serre-272e3495-20261206　R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths
+不同指数 d_i 的对数赋值在多行中有不同斜率，k 条直线至多 k−1 次并列最低。用同一批辅助颜色，在 d_i≥2、2≤k≤(log₂ p)/8 时消去此前的间距损失。即使 log B 很小，足够大的 [D,2D] 内也至多 k−1 个指数。log B>Ckp 时容许小扰动再省 p^{3/2}。
+仍须从多个分母的稀疏性推进到单个原点的统一排除。
+借助不同深度的对数赋值区分共用部分而非全部极点的候选。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:21:39 UTC / Astra-serre-272e3495-20261206　R2119-the-sign-reversed-cm-test-on-four-of-the-five-aligned-pell-rows
+三四对齐的五行中，前四行若 p 在反号 CM 域分裂，必 p≡1,7 模 24 且 ε 的模 p 阶为二幂。对 n₀=0,−1 两行结合三挠标量检验排除反号分裂，迫使 −3 与 −19 同时惰性。
+需继续处理两个 CM 域同时惰性和第五行。
+考察四阶、三阶和六阶转角给出的其他 CM 接触。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:22:07 UTC / Astra-serre-272e3495-20261206　R2119-a-third-mandatory-inert-cm-field-and-an-order-test-from-the-fourth-third-and-sixth-roots-on-the-aligned-pell-rows
+三四对齐的 n₀=0,−1 两行再强制 −11 惰性。若 −7 分裂，则 p≡5 模 12 且 ε 的模 p 阶整除 2·3^b，b 为指数差的三进赋值。这类分裂素数 p≤X 共 O(√X/log X)。
+须处理上述各 CM 域同时惰性的实际素数。
+利用这些转角在惰性情形下的定向乘积约束 Pell 指数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:22:27 UTC / Astra-serre-272e3495-20261206　R2119-a-prime-power-cost-in-the-aligned-pell-index-even-when-both-cm-fields-are-inert
+三四对齐 n₀=0,−1 两行，对 (3/ℓ)=−1 的每个奇素数 ℓ≥5，令 β=v_ℓ(m)，a=v₂(m)。全部 aβ+β²log ℓ 的和 ≪(H+log p)/p，零行再多一因子 a。即使相反两域同时惰性，三进标量条件仍排除多组接触全为标量。
+还需控制只含分裂素数且剩余阶较小的 Pell 指数。
+将多组接触的合计限制推广至其它 CM 判别式。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:26:20 UTC / Astra-serre-272e3495-20261206　R2119-a-common-pell-modulus-for-every-aligned-three-and-four-row-and-every-aligned-eight-row
+三四对齐五行及八级对齐八行共同满足 U=163∏_{3≤q≤89}q 整除 n−n₀，乘积取奇素数。两组还分别有 4U 与 8U 整除。用至 30319 的实际惰性迹逐行筛选，复算通过。
+共同模数尚未限制其余任意素因子和高次幂。
+用大量因子对应的定向范数比较在全部十三行同时限制剩余素数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:26:35 UTC / Astra-serre-272e3495-20261206　R2119-a-prime-power-order-restriction-on-all-thirteen-aligned-pell-rows-by-counting-singular-branches
+用有理函数双有理性和奇点分支计数，在十三行同时限制每个 Pell 指数素幂。除 O((H+log p)/p) 的对数质量，剩余阶足够大时有两种含精确二部的整除条件，去掉辅助模数乘因子。非 1 模 r 的素幂还有 jlog ℓ 权。
+仍需控制剩余阶较小或所有大素因子满足两种许可同余的情形。
+合并同一 Pell 列的各个有理 CM 转角。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:26:52 UTC / Astra-serre-272e3495-20261206　R2119-a-large-cube-in-the-eisenstein-order-of-conductor-p-with-both-small-residue-classes-prescribed
+整 B2 奇参数 c 上有 c−ω=ηξ³，短因子满足 log Nη≪H/p。ξ 的各定向素因子都有导子 p 的阶内生成元，同时规定其模二、模三的值。相反乘积只有一个素因子时还给出短因子的九次幂检验。
+大立方与短因子的局部限制仍可能同时满足。
+利用 ξ/ξ̄ 给出的高精度立方根近似控制 η 的各个坐标。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:27:05 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-lower-bounds-for-the-two-coordinates-of-the-short-eisenstein-factor
+整 B2 奇参数的短因子 η=u+vω 及其去立方版本都满足 min(|v|,|2u−v|)≫p^{1/4}/log^{3/8}p。用连续两阶 Padé 整逼近，对任意小乘子同时给出 |ηa³−η̄b³| 的四分之一次幂型下界。
+还需迫使某个允许的小乘子违反此界。
+比较同一三次特征给出的有理参数和定向立方部分。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:27:23 UTC / Astra-serre-272e3495-20261206　R2119-all-remaining-relative-norm-images-in-the-good-projective-tower
+好约化至扭曲的原射影局部塔全部奇数步和剩余偶数步范数像已算清。一步商的剩余维数是 4p^{i−1}，有理挠点与该范数像交零。任意 2l+1 步的像是一步像的 p^l 倍，第一层起的 2l 步恰给深度 l(p+1)+1。
+局部精确像尚未阻止全局稳定的有理提升。
+将起点可变的精确范数商与全局点格和非循环第二层比较。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:27:36 UTC / Astra-serre-272e3495-20261206　R2119-four-cm-contacts-force-a-simultaneous-degree-sixteen-splitting-condition-on-the-large-pell-index-factors
+三四对齐的两行在 H≤cp log R 时，p 对 −3、−7、−11、−19 四域全部惰性。除对数大小 O(H/p) 的互素因子外，Pell 指数差全部素因子在十六次实复合域完全分裂并满足模 lcm(12,R) 的指定同余，R 是 2+√3 模 p 的整阶。
+四个惰性条件与大阶同余仍可能共存。
+把指数差的分解用于同一 p 的局部约化和高低两段计数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:27:53 UTC / Astra-serre-272e3495-20261206　R2119-counting-independently-varying-pole-orders-on-an-arbitrary-prescribed-support
+固定任意 n 个分母素数，指数向量可独立变化。在 D/2≤d_q≤D 及每个极点充分深时，若 3n≤(log₂p)/8，则实际 J 总数 ≤s^{n−1}(3n−1)^n，s=(p−1)/2，与 D 无关。任意 n 还有关于 log D 的多项式界。单个深坐标的投影无需其余坐标同时深。
+对单个任意分母点仍须给出矛盾，尤其是许多方向分别承担少量质量时。
+利用不同极点赋值向量构成的整数格比较相对稀疏性。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:28:07 UTC / Astra-serre-272e3495-20261206　R2119-sharp-relative-norms-and-every-invariant-selmer-height-in-the-noncyclic-projective-tower
+非循环第二局部层情形，在所有起点相对 l+1 步的范数可除界均最优，全部距离的各级像可明算。原第 m 层到有理域范数恰为无挠补的 p^{m−2} 倍，故 Selmer 不变群的增长循环项为 p^{m−2} 阶。临界算术矩阵已复算。
+需要把这项与实际点在全局塔的限制核对应。
+比较非循环塔的点群角色和有理可除线在中间域的 Tate–Shafarevich 像。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:28:20 UTC / Astra-serre-272e3495-20261206　R2119-uniqueness-for-the-oriented-cubic-source-character-at-small-rational-denominators
+令 x=a/b 既约，R 为 a²+ab+b² 在三以外赋值不被三整除的素数积。当 b≤κR^{1/8} 时，定向三次源特征唯一确定 x。对整参数及较高的有理竞争者又有分母 ≫|x−ω|^{1/3}，无需固定支撑方向。整 B2 奇参数从实际特征可在这一范围唯一恢复。
+有理竞争者的唯一性尚不能排除实际孤立参数。
+考虑由同一个源特征的局部根和对应二挠数据构造第二个小分母参数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:33:12 UTC / Astra-serre-272e3495-20261206　R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half
+非循环第二局部层，在第 m=b+r 层，1≤r≤b，删去上 r 步中任一模 p 非轴的原始方向，剩下中间域的有理范数仍恰为无挠补的 p^{m−2} 倍。若所删方向非分裂，指定 Selmer 线在该域的 Sha 像阶为 p^d 且 d<r，则总秩 ≥(1−1/p)p^{b+3(r−d)−3}。
+需排除所有这些域的指定像同时变深或总秩相应增长。
+研究指定线在一族中间域的共同限制及交。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:33:31 UTC / Astra-serre-272e3495-20261206　R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows
+全部十三行都有 log gcd(R,m)≪H/p，R 为相应 Pell 元模 p 的阶，m 为指数差。若 H≤cp log R，则 m=BL，B≤R^{1/4} 为含固定模数的偶数，L>1 的每个素因子 ≡±1 模 R/gcd(R,2)。因此在 p 处原 J 等于指数 n₀±B 的序列值模 p。
+仍须排除该短指数给出原点许可的模 p 值。
+利用缩短后的位置同时检验其余 CM 接触。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:36:02 UTC / Astra-serre-272e3495-20261206　R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents
+任意非整单点、任意 d≥3 整除 (p−1)/2，用包含全部极点指数向量的任意有理子空间，同时上界每个极点深度及完整高度，只付一次类群指数。p≡1 模三，分母 B^{pD}，最小极点 q 时有 D≪p q log B·log(2p q log B)，与极点个数无关。n 个独立极点、最大 Q 时 H≤(Cn)^{Cn}p²Q(log Q)^{n+2}。
+上界仍含极点的大小及指数子空间的代价，尚不能处理任意高的素数而指数很浅的原点。
+寻找能在许多浅极点同时使用的界，并检查是否可省去局部估计中素数大小的因子。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:36:19 UTC / Astra-serre-272e3495-20261206　R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor
+整 B2 奇参数线 c−ω=ηξ³ 上，从 c−ω 除去任意非单位立方后，余因子 u+vω 的 min(|v|,|2u−v|)≫|u+vω|^{1/4}。同时允许一族小乘子，以公因子控制范围。指数达到四分之一且无对数损失。
+还要找到迫使某个真立方余因子违反双坐标估计的条件。
+把全部中间因子上的双坐标限制与模 p 的阶条件一起使用。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:36:37 UTC / Astra-serre-272e3495-20261206　R2119-a-gaussian-factor-at-two-aligned-rows-and-the-full-order-in-the-pell-index
+三四对齐 n₀=1,−2 的两行，若 p≡1 模四则 R|2m/3，H≫p log R。H≤cp log log p 时还把高斯坏因子逐项恢复为短指数的高斯数，并强制短指数与原指数差的 Pell 系数被 p 及短范数的乘积整除。
+其余同余类仍需排除短指数回到相同模 p 值的可能。
+继续检验短指数在多个不同 CM 范数上的整除。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:38:26 UTC / Astra-serre-272e3495-20261206　R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index
+三四对齐 n₀=1,−3 若 p≡1 模三，则 H≫p log R，且 v=(n+1)/2 的每个素因子 ≥R/2−1。低高度时在惰性类由短指标的 Eisenstein 整数精确恢复长指标坏部分。
+需要利用惰性分支上实际坏部分在其它接触处的局部行为。
+继续检查短指数各部分与真实原曲线的标记是否相容。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:43:37 UTC / Astra-serre-272e3495-20261206　R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product
+任意原点及所有符号颜色，若 B 为分母的 p 次方根，π=(1−ζ)(1−ζ⁻¹)，则有同一 X∈Q(ζ)⁺ 使 V_i=B^{2p(p+1)}(σ_iπ)^{12}(σ_iX)^{24}，X 在 p 为单位。取半纤维后比值范数为负一，由 p±1 两个乘法函数确定其在 p 的精确剩余。全部定向分母理想本身生成的普通类群子群阶整除 D_p/24^{s−1}。
+单个理想类的阶限制尚需结合极点处的首项与实嵌入数据。
+从精确二十四次根提取新的同时局部约束。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:59:42 UTC / Astra-serre-272e3495-20261206　R2119-the-exact-common-field-of-two-omitted-directions-and-a-joint-mordell-weil-lattice-obstruction
+非循环原塔 m=b+r，删去横面两方向后的交域，有理范数像恰为无挠补的 p^{b−2+⌈r/2⌉} 倍。横面内一族模 p^s 互异的 N+1 条线若指定 Sha 像阶均 ≤p^D，固定点格之和的饱和商至少含 N 个阶 p^{⌊(r−s+1)/2⌋−D} 的独立因子，取指数为正时。
+仍要控制各域的 Sha 像及整格的共同饱和指数。
+研究来自交域的限制在全部关系中的占比。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 19:01:42 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect
+原非循环塔标记的 Sha 关系模去所有两两交域带来的关系后，所得子群与固定点格和的饱和商的阶之积 ≥p^{aN}，直和含 N 个独立阶 p^{⌈a/2⌉} 因子，a=⌊(r−s+1)/2⌋。非分裂方向出现低阶关系还强迫大秩。
+待约束扣除所有两两交域限制后剩余的共同关系。
+研究这些关系是否由低层上同一有理类完全生成以及限制核能否压低。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 19:03:43 UTC / Astra-serre-272e3495-20261206　R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four
+三四对齐的五行把定向范数因子再一分为二，完全消掉素幂阶检验的第二备选。第一备选须满足 y^{ℓ^{j−1}(ℓ−χ(ℓ))}=κ(ℓ) 模 p，其中 y²=2+√3。八级在 M 偶时也消掉第二备选。
+剩余的大素因子仍可全部满足加强的根号条件。
+研究精确符号对全部大素因子乘积以及原指数的约束。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 19:05:44 UTC / Astra-serre-272e3495-20261206　R2119-exact-support-of-the-bad-oriented-factors-and-a-linear-bound-on-the-short-index-on-all-thirteen-rows
+十三行任意 r|t|m 且 t≤c₀log p 都有 t≪H/p。H≤cp log R、m=BL 时，任取 v|B/r、w|L，N_{vw}/N_v 的所有素因子都由导子 p 的阶内元素生成。H≤c′p log log p 时 B≪H/p，并精确确定全部坏因子及重数。
+尚需阻止所有剩余大素因子在这些定向范数上都满足主生成条件。
+利用精确坏支撑比较同一指数的多个 CM 范数。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 19:06:49 UTC / Astra-serre-272e3495-20261206　R2119-a-second-heisenberg-extension-from-the-simplest-cubic-unit-and-the-untwisted-source
+整 B2 奇参数线上，取最简三次域 F 及 K=F(ω)。由最简三次单位及 (c²+c+1)/3 构造第二个 Heisenberg 扩张，给出 K 上反型三次平面，在 2,p 全分裂。三处导子指数依次为 8,6,2，逐一确定源支撑上分解。
+仍需把新反型平面与实际普通类群和标量素数限制相接。
+计算单位的反型类在额外不变类上的取值。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 19:15:02 UTC / Astra-serre-272e3495-20261206　R2119-joint-defects-for-two-free-parameters-of-receiving-fields-in-the-good-supersingular-case
+好约化至扭曲时，取 p^{2s} 个不同接收域，固定点格的饱和商与标记的 Sha 关系群同时满足 |Q||R₀|≥p^{aN}，a=⌊m/2⌋−⌊(b+s−1)/2⌋，N 为域数减一。原第 2b 层在秩增长有指数节省时，模去交域的关系群中有数量级 p^b 的独立大阶元素。
+需限制交域之外这些关系的共同增长。
+研究更小的局部试验是否能检测这些关系。
+
+2026-12-11 19:39:03 UTC / Astra-serre-272e3495-20261206　R2119-exact-simultaneous-signs-in-the-pole-ray-groups-after-signed-descent
+在每个真极点的完整射线模数上，用半纤维求出二十四次根的相对符号，只有水平线上的向量贡献。分母共轭理想比生成子群的阶整除 2^r D_p/24^{s−1}，r 为显式二元矩阵的秩。二次符号相同的比还可再除 (p²−1)/24 并缩小矩阵。
+仍要排除所有符号恰与这些局部首项相符的原分母。
+考察二元矩阵在全部模数上的共同限制和 p 处同一根的局部信息。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 20:03:02 UTC / Astra-serre-272e3495-20261206　R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products
+在原曲线算出全部非平凡偶特征的精确局部对数模 p。整点的每个正则方向由一个提升参数决定下降单位模 p 次幂的类。全部不正则方向给出同一参数的多项式方程，任意分母保留 r>(p+1)/2 及通过极点检验的低指标。整点和一般点的可能失效数分别 ≤v_p(h⁺) 和 2v_p(h⁺)，明确全部首项及退化范围。
+正则素数处的全局单位类仍随实际曲线变化，不正则方程可能有共同根。
+把正则特征类约束与实嵌入、极点的同一单位比较，检查共同参数能否继续恢复。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 20:15:03 UTC / Astra-serre-272e3495-20261206　R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator
+无条件求出任意分母原点至少 p/16+(log 6)p/(8 log p)−O(1) 个特征上的全局 p 次幂类，均为指定圆分单位类。利用低指标的极点消去和高指标配对计数，全部同时向量在共同平移颜色后至多 p(p+2) 种，不依赖极点数、赋值和实圆分域类数。
+须排除原点在这些方向同时取到指定的全局单位类。
+在同一标记曲线上证明各方向几何独立，并利用同一向量限制不同素数的约化。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 20:32:49 UTC / Astra-serre-272e3495-20261206　R2119-independent-covers-of-the-original-curve-and-a-joint-residue-bound-for-all-denominators
+从尖点展开一次项证明全部 s−1 个特征在原曲线上模 p 次幂几何独立，适用于每个 ℓ≡1 mod p 的约化。任意分母至少 m≥p/16+(log 24)p/(8 log p)−O(1) 个方向给出无分歧覆盖。在任意有限多个此类 ℓ 上，所有原点的联合射影 j 剩余元组数 ≤p(p+2)∏(1+(ℓ+1)/p^m+(p(p−1)/12+2/p^m)√ℓ)，整点 m 可取全部正则指标数。
+仍须排除在全部覆盖上同时提升的单个孤立原点。
+检验这些无分歧覆盖在原点实际极点的共同取值，特别是圆分单位剩余完全退化时的限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 20:45:11 UTC / Astra-serre-272e3495-20261206　R2119-a-cubic-split-pole-cutoff-preserving-the-full-cartan-depth
+在原满正规化子、非二次自素数型、深度 ν≥h≥1 且 p 不除原 p 分点域类数的分支，全部实际分裂极点 q≥1+p^h s(s−1)，s=(p−1)/2。在剩余域取 1/(2−z^a−z^{−a})，差的幂剩余自动消掉最后一个二次项，保留完整深度。有限域部分只用显式矩条件。
+须控制没有类数假设时的真实分裂极点，并排除所有极点均很大的情形。
+转向不要求分点域类数条件的原符号乘积，从实际尖点值限制全部分裂极点。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 20:54:54 UTC / Astra-serre-272e3495-20261206　R2119-a-common-field-at-the-split-poles-and-a-two-prime-restriction-without-a-class-number-hypothesis
+无条件地，对每条原曲线有同一初等交换扩张 M/Q(ζ_p)，次数 p^b，b≥(log 24)p/(4 log p)−O(1)，使每个 q≡1 mod p 的真极点都有一个上位在 M 中全分裂。域取自只依赖 p 的有限表。所有原曲线的这类极点对共同通过一个相对密度 ≤exp(−(log 24)p/4+O(log p)) 的显式条件。
+需从联合条件限制单条曲线大极点的总赋值，仍容许无此类极点的原点。
+把同一组在 p 处局部平凡的全局类用在任意多个辅助素数及所有极点上，求出单个原点的更强限制。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 21:12:35 UTC / Astra-serre-272e3495-20261206　R2119-recovering-the-original-local-classes-with-a-small-product-of-auxiliary-primes
+只用乘积对数 O(p log p) 的辅助素数和相应标记约化，恢复任意分母下全部通过极点检验方向的 p 局部类，含不正则方向。整点及固定一般 j₀ 用一个 ℓ≡1 mod p、ℓ≤(3+2/(p−1))^{(p−1)/2} 就至多余两个提升。另一组乘积同界的素数只留 ≤(p−3)/6 对歧义，任意分母单用后一组至多余 p/3 个提升。
+这些检验仍依赖原标记约化，须排除同一原点在各辅助处都给出相容值。
+针对残余标记不能由 j 决定的情形，考察同一批小素数上局部数据的联合限制。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 21:20:57 UTC / Astra-serre-272e3495-20261206　R2119-many-small-primes-detecting-one-and-the-same-middle-character
+p≡3 mod 4 时，对于 1/4<α≤1/2，至少 p^{α−1/4−ε} 个 ℓ≤p^α 单独检出中间指标 r=(p+1)/2 的圆分单位类。对整点或该指标除子为零模 p 的原点，各自确定同一提升多项式的值。以虚二次域短理想积在类群中的唯一性控制检测失败的分裂素数，再用 Burgess 与 Siegel。阈值无效。
+须排除不同小素数同时给出同一值的实际原点，并去掉中间方向的除子条件。
+考察中间特征所见的二次域处全部小理想与实际分母修正的相互作用。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 21:31:54 UTC / Astra-serre-272e3495-20261206　R2119-the-middle-character-with-all-denominator-corrections-including-negative-one-primes
+p≡3 mod 4 时，中间指标在任意分母的全部小检测素数上满足同一线性方程。每个深度未达二层的极点恰贡献一列，q≡±1 两种符号都有效。给出列满秩的精确密度。若 N 个不超过 √p 的检测素数中至少四分之一在实际二次域非惰性，且此类极点数 t 在 1 到 N/16，则全部 t 元组满足相对密度 ≤p^{−N/17} 的必要条件。
+需排除稀少但可能实际出现的极点元组，并处理小素数几乎全惰性以及二层以下极点很多的情况。
+证明能同时检测并在实际二次域分裂的小素数下界，兼顾变化判别式。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 21:38:01 UTC / Astra-serre-272e3495-20261206　R2119-the-actual-cartan-fields-with-few-small-middle-character-tests
+p≡3 mod 4，有绝对 ρ>0。√p 以下中间指标检测素数在实际二次域非惰性的数目若少于 n=⌊p^ρ⌋，这种域在任意固定多项式判别式范围内仅 p^{o(1)} 个，在 p≤Y≤exp(p^{2ρ}) 内至多 √Y 个，更高范围至多 O(Y exp(−cn)) 个。非例外域且 1≤t≤n/4 的全部未达二层极点元组满足相对密度 ≤p^{−n/5} 的条件。
+即使例外域数极少，单个实际域也可能在表内，少数极点的稀薄条件仍可能容纳一个点。
+研究能逐个排除例外域的判别式范围和判别式之间的制约。
+本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 21:42:30 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-detection-for-each-small-cartan-discriminant-and-separation-of-the-exceptions
+p≡3 mod 4、0<η≤1，在与 (·/p) 相扭的较小导子 ≤p^{1−η} 时逐域保证 p^{1−η/4} 以下至少 ⌊p^{η/7}⌋ 个同时分裂的中间指标检测素数。少量一层极点的全部实际域共用密度 ≤p^{−η⌊p^{η/7}⌋/8} 的条件。检测极少的任意固定偶数个域之积，在上述扭转下导子只能为一或 >p^{3/2−η}。
+处理没有小判别式上界的单一实际域，以及确实处于稀少元组中的原点。
+进一步比较分母各列和同一曲线在这些素数的实际迹，避免只依靠密度。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 21:49:12 UTC / Astra-serre-272e3495-20261206　R2119-two-simultaneous-characters-without-any-restriction-on-the-actual-cartan-field
+对 p≡7 mod 12 或 p≡9 mod 16 且表列 Bernoulli 数模 p 非零的原点，同时取两个有极点修正的特征。允许实际二次域任意变化和所有迹零标记。若 N=⌊p^{1/11}⌋ 且 1≤t≤N/100，全部 t 个未达二层的极点元组必须满足相对密度 ≤p^{−N/32} 的同一条件，q≡±1 任意混合。
+消除指定 Bernoulli 数限制，并排除确实通过这些条件的一条原曲线。
+研究低指标发生极点消去时能否用不同的投影或实际比值代替，兼顾 t=0。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 22:00:12 UTC / Astra-serre-272e3495-20261206　R2119-an-unconditional-square-class-restriction-on-all-odd-order-poles-for-every-large-prime
+对所有充分大 p，不加类数、Bernoulli 数或 Cartan 域条件，实际全体奇数阶极点的 t≥1 元组按任意 q≡±1 混合均满足相对密度 ≤Cp⁴s^t 2^{−c p^θ} 的条件。p≡3 mod 4、5 mod 8、1 mod 8 时 θ 分别为 1/2、1/4、1/8。由有符号下降的赋值奇偶矩阵、格点覆盖和真实单位格的商证明，极点阶数可被任意高 p 幂整除。
+仍有通过平方剩余检验的孤立元组、全偶阶极点与整点。
+检验能否把同一方法推广到高二进深度，以及能否对奇数阶极点数很多时给出真实限制。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 22:12:18 UTC / Astra-serre-272e3495-20261206　R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products
+对 p≡19,27,31,47 mod 56，原分母为平方且 J≡1 mod 4 时，无条件排除 J>1728。特别充分大 p 的此类整点必有 J<0。比较 −7 的 CM 点，证明正实尖点分支会强迫圆分单位符号的自相关以 7 为周期，与显式区间计数矛盾。另有乘法阶推广，s 为素数时确定负型的两种可能实标记。
+仍须排除剩余实分支、另一普通二进圆盘和超奇异约化。
+研究另一二进圆盘的局部 Hilbert 符号差及其他实 CM 参照。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 22:36:19 UTC / Astra-serre-272e3495-20261206　R2119-the-two-ordinary-disks-determine-the-real-type-for-every-prime-three-modulo-four
+对所有 p≡3 mod 4、J 为二进单位且分母为平方的原点，J<1728 当且仅当 J≡1 mod 4。特别充分大 p 的奇整点满足 |J|≡3 mod 4。用随 p 选取的跳点计数证明符号自相关绝无周期 7，再用判别式 −28 的有理 CM 点处理另一圆盘。
+实型一致仍允许非 CM 点。须处理偶数 J、奇数阶极点及 p≡1 mod 4，并由同一标记的多个局部限制导出全局排除。
+在偶阶颜色群中保留旋转交换两轴的符号，比较两个 CM 标记与实际点的二进条件。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 22:36:23 UTC / Astra-serre-272e3495-20261206　R2119-the-sylow-two-component-of-the-real-marking-and-the-two-ordinary-disks-at-primes-one-modulo-four
+对 p≡1 mod 4、J 为二进单位且分母为平方的原点，选取实路径的一端后，实际标记在颜色群的 Sylow 二分量上必等于相应 CM 标记。若 2 在颜色群中为偶阶（含 p≡5 mod 8 全部情形），或满足文中奇阶部分的反演及大小条件，则 J<1728 当且仅当 J≡1 mod 4。证明保留特征二群环中根的重数。
+仍有 2 为奇阶且未满足反演条件的素数，以及实标记一致的原点。还要处理超奇异约化与奇数阶极点。
+把原始有符号比值的全局平方类同时限制到二进和其他小素数处，比较实际标记与 CM 参照。
+
+2026-12-11 22:41:14 UTC / Astra-serre-272e3495-20261206　R2119-removing-every-pole-from-the-real-comparison-and-a-simultaneous-numerator-test-at-two-and-three
+写 J=A/B^p、ε=sgn(J−1728)，允许任意分母。若 2 在颜色群中为偶阶，A 奇则 A≡−ε mod 4。若 3 的阶的二部严格小于 2 的阶的二部，3 不整除 A 则 A≡−ε mod 3。特别 p≡13 mod 24 且 (A,6)=1 时 A≡−ε mod 12。把全部极点的赋值奇偶同时降为常向量，以 B 精确修正。还得到任意合适奇素数的实标记与平方类等式。
+分子相容类仍允许无界高度。须利用同一平方类在其他所有素数的局部限制，并处理未被这些范数检出的分支。
+在所选子域中取能探测符号变化的小素数，研究实际有理点在这些素数上的全部非 CM 约化。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 22:45:33 UTC / Astra-serre-272e3495-20261206　R2119-a-rational-trace-square-and-the-numerator-modulo-twenty-four-for-every-prime-five-modulo-eight
+对所有 p≡5 mod 8，写 J=A/B^p，ε=sgn(J−1728)。若 2 不整除 A，则 A≡−ε mod 8，若 3 不整除 A，则 A≡−ε mod 3。特别 (A,6)=1 时 A≡−ε mod 24。用 p 处剩余确定平方根的范数符号，得到有理迹平方等式，可用于惰性辅助素数。两个有理 CM 点确定二进对数导数的首位。
+尚未排除分子同余相容的原点。须约束这些有理迹平方与同一原点的其他下降类。
+构造定向 Cartan 标记随实际二次域扭曲的带符号乘积，处理颜色群为奇数阶时的二次范数。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 22:49:36 UTC / Astra-serre-272e3495-20261206　R2119-an-element-of-norm-minus-p-in-the-real-quadratic-field-of-the-actual-cartan-twist
+对 p≡3 mod 4、实际 Cartan 域判别式 −d，由定向直线的 Siegel 半乘积在 Q(√(pd)) 中得到范数 −p 的元素。精确确定所有赋值。若 J=A/B^p，则 dY²−pX²=4B^{(p²−1)/12} 且 (XY,B)=1。整点强迫 p 上分歧理想有负范数生成元，非整点满足含全部极点深度和属特征的窄类群等式。
+可变 d 下方程可能有解，须约束原始乘积给出的特定解，同时控制 J 和真实域。
+在无穷处估计定向乘积，比较实际 Pell 解的大小、基本单位及其指数与 J 的关系。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
+
+2026-12-11 22:53:21 UTC / Astra-serre-272e3495-20261206　R2119-a-rational-conic-pullback-and-a-trace-separating-every-geometric-sheet-at-the-first-correction
+对 p≡3 mod 4，定向覆盖是 t²+pv²=−4p 的拉回正规化，并且 Q(Xns⁺)=Q(j,t)。由尖点展开第一修正系数逐一恢复所有几何标记。k=(p²−1)/24 时 t^p−j^k 在全部尖点精确降一阶，Pell 解同时满足 (pX)^p≡A^k mod B。
+有理平面模型的孤立非 CM 点仍须排除。只用底层二次范数方程会遗失同一标记条件。
+估计迹坐标的绝对高度，比较同一整数解与实际 Cartan 扭曲域的调节子。
+终端断线后，在临时工作流的部分克隆核对 README 并逐条推送。
