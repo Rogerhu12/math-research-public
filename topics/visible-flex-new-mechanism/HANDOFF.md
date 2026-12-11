@@ -10,7 +10,7 @@
 
 [实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
 
-[全时任意共同g的腰部判据](results/R940-a-waist-variation-detects-one-common-unrestricted-metric-on-the-entire-moving-closed-sphere.md) 四带标调和测度共同比较。允许腰旁内侧半转局部时空变分时，任何C²局部极小都是零值；双盘重标沿镜腰C²匹配。仍须取得这种极小或构造零值及全管。
+[共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 允许初形也变。调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。 尚缺保管和可变性的极小或直接构造。
 
 [单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。[边界量的真形导数](results/R940-a-positive-conjugate-boundary-area-has-a-nonzero-holomorphic-shape-stress-and-can-be-decreased-in-every-free-patch.md) 应力范数平方积分至少2I，保角坐标下给全纯二次微分。若I>0，任一自由开片均能严格降I；仍需同时满足面积。
 
