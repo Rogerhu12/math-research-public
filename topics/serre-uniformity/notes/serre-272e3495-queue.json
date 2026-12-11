@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-small-subset-of-one-original-layer-gives-a-base-of-controlled-degree-and-full-depth-on-every-remaining-direction",
+  "summary": "任一充分高的 b 层只取至多 7+⌊log_p D_b⌋ 个整数组合，就在所有 p 位置和每个深度同时生成所需局部群。所添除点的相对次数精确为 p^{2nd}，普通类群商中同层未选的全部方向也保留完整深度。",
+  "gap": "要得到绝对有界个数组合还需合适的统一层数界。这里的较小基域不要求对有理数正规。",
+  "more": "估计有限提升图的定量覆盖，并比较原曲线给出的实际局部生成元与局部分歧深度。",
+  "msg": "Compress every position and depth into a small set of original division inputs"
+ }
+]
