@@ -1,0 +1,206 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-546]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-546
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","87923283eb96f7bc8a78b5a0b66bd596cc5a8db7","eda7237d30416284d17f06ca57f7edf3ef9b4bef","Refine only the 333 remaining full-strength material and time roots"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","eda7237d30416284d17f06ca57f7edf3ef9b4bef","833f7b24ebd33bde84e31c295f84c67f75558cc0","Fit new material coefficients over the direct twelve-direction selection"],["main",".github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml","","4ed8d51008847fd7d743f7f00e5d23851e071e83","Test full material tangent reweighting at five cubic spacings"],["main",".github/workflows/larger-6b811939-continuous-latitude-registration.yml","","42a6ebec921d9c80386f60abb90bfca3807ce519","Evaluate continuous latitude re-registration at three resolutions"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","96f79b98d0ea875023ab9485291d979ad806e322","ee13375bf1039b6dc1a6ea3e28ce6890e0546847","Bound the actual diameter and sensitivity of the comparison fields"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          for v in json.loads(r'''[{"num":2309,"message":"Certify the full-time quarter-strength spline simplex and reduce the full-strength metric gap to 333 roots","entry":"[R2309](results/R2309-joint-time-and-material-derivatives-close-most-full-strength-metric-roots.md) Common time controls and material Hessian bounds close 20,403 of 20,736 full-strength Gram roots and certify the entire quarter-strength spline simplex.","log":"Reduced the full-strength Gram cover to 333 open roots and certified the complete quarter-strength enlarged simplex. Refine the remaining joint Bernstein regions. The spatial four-fans workflow refines the 333 remaining metric cells without repeating the resolved ones.","files":[{"path":"results/R2309-joint-time-and-material-derivatives-close-most-full-strength-metric-roots.md","body":"# R2309. Joint time and material derivatives close 6,799 more full-strength metric roots\n\n**Computer-assisted proof.** The R2297 full twelve-direction sphere obeys the whole fixed-metric one-ppm test on 20,403 of 20,736 native roots (12,479 of 12,672 shoulder roots and 7,924 of 8,064 disk roots). For the three full spectral vertices and nine spline vertices at $1/4$ strength the entire convex family passes everywhere and has full-time reach at least $.3308$. The remaining 333 full-strength roots have worst upper bounds $1.293586$ ppm on the shoulder and $3.128916$ ppm on the disk.\n\nOn the 7,132 roots left by R2305 keep its passing candidate/quarter inequalities. For the others bisect each old time quarter once. At fixed material nodes evaluate both tangent vectors of each of the twenty waist-corrected R2261 states. The quintic value and first-derivative basis vectors use the Cox–de Boor recurrence over exact rational knots at exact rational radial points and exact normalized dyadic angles. Polar harmonics and the physical angle conversion use 200-bit Arb. The endpoint lifts, pole modes and rational marker elimination are R2289's. Each real time restriction is a convex combination of common controls for the six derivative components, by the polynomial/rational Bernstein argument of R2289. Form each common control vector **before** evaluating the two signed Gram inequalities. This preserves cancellations between its Cartesian components.\n\nUse uniform subdivisions of the native radius and native half-angle parameter, first $3\\times6$, then $9\\times18$ if needed. The angular midpoint error of the exact dyadic normalized label is checked below $10^{-12}$ radians. For half-widths $d r,d q$ the R2289 signed Hessians bound the departure from each center. On the disk the componentwise two row errors are bounded by\n$$\n |H_{rr}|d r+(r_{\\max}|H_{rq}|+|B_q|)d q,\\qquad\n |H_{rq}|d r+(r_{\\max}|H_{qq}|+|B_r|)d q .\n$$\nHere $B_q=r^{-1}\\partial_q V$. These follow by differentiating the flat orthonormal polar frame and extend to its center by continuity. On the shoulder use ordinary coordinate derivatives. Padded material boxes cover the entire native cell.\n\nFor node evaluation the lifted spatial maps have row one-norm below 100; each value basis has nonnegative mass one and at most six nonzero terms. The code reserves $10^{-10}$ times the largest state coefficient, multiplied by eight or twelve times one plus the relevant derivative-basis one-norm, and the physical reciprocal radius for the disk angular row. This covers the rational-to-binary conversions, the R2289 pivot correction and the short spatial contractions. The time-control one-norm is below twenty. The program propagates these node allowances through the time controls, adds $3\\cdot10^{-12}$ times the maximum node derivative and the independent spatial extension. Apply the R2305 tangent-box Gram tests to each remaining signed candidate and compatible time control, with the static and local test frames. Convex upper control of $J+L_i+Q_i$ and affine lower control of $J+L_i$ suffice for the full simplex. The computed admissible common scaling exceeds $.3130111$, giving the stated dyadic quarter step.\n\n[Programs and subdivisions](https://github.com/Rogerhu12/math-research-public/blob/dcb68b6d02ff6af93b60ff57f5342fa145778c0a/.github/workflows/larger-6b811939-spatial-four-fans-1661.yml) and [public run 48896166907](https://github.com/Rogerhu12/math-research-public/actions/runs/48896166907). Its 24 new root reports have combined SHA-256 6d138c41bb07cd6915c9cd993110c1d044a01382883958abb35f6758514d01a6."}]},{"num":2313,"message":"Give four materially varying coefficient groups quantitative full-time geometric budgets","entry":"[R2313](results/R2313-geometric-budgets-for-four-materially-localized-coefficient-groups.md) Four independent groups of spatially localized physical coefficients preserve full-time embedding and amplitude, with a common positive modulation retaining the full normal tube.","log":"Proved embedding and amplitude for four spatially varying coefficient groups and a quantitative fully thick modulation. Continue the direct spatial solves.","files":[{"path":"results/R2313-geometric-budgets-for-four-materially-localized-coefficient-groups.md","body":"# R2313. Four material coefficient groups preserve global embedding\n\n**Proved.** Let $F$ be the R2151 fixed-initial movie. Let $W_k(t)$, $1\\le k\\le4$, be four independent convex choices from zero and the twelve R2297 displacement fields. Set $h(u)=u^2/(1+u^2)$, $x=h(F_0^x)$ and $z=h(F_0^z)$. For the four nonnegative products $\\phi_k$ of a choice from $(x,1-x)$ with a choice from $(z,1-z)$, set\n$$\n Y=F+\\sum_k\\phi_k W_k.\n$$\nAll these materially nonconstant choices give full-time $C^2$ embeddings with $\\delta_{\\rm mat}>.2D_0$ and $\\delta_E>0$ if the group weights depend continuously on time. Moreover one can replace $\\phi_k$ by $(1-\\eta)c_k+\\eta\\phi_k$, for any fixed simplex vector $c$, at every $0\\le\\eta\\le2^{-21}$ and certify full-time reach at least $.3308$. With the spline vertices at $1/8$ strength and all three spectral vertices at full strength, these damped material weights simultaneously give uniform relative Gram error below $.881$ ppm.\n\n**Proof.** Every $W_k$ has size below $.00032$ and flat differential below $.00004$ by R2175 and R2289. The partition sums to one. Since $|h'|\\le 9/(8\\sqrt3)<.65$ and $\\|dF_0\\|<3.084$ by R2159, for every flat unit direction $u$ we have $\\sum_k |d\\phi_k(u)|\\le2(|dx(u)|+|dz(u)|)<8.02$. Thus $|Y-F|<.00032$, $\\|D(Y-F)\\|<.00004+.00032(8.02)<.00261$. R2159 proves embedding, the two displacement claims, and the reduction of the $.3308$ tube to a curvature test. Regularity across material seams follows from the ordinary product rule for $C^2$ functions on the closed surface.\n\nFor the curvature fix a material point and freeze its four coefficients to get a comparator $P$ at that point. This is a member of the R2297 convex family, with $|\\kappa_i|<3.0229$ and $\\sigma_{\\min}(DP)>.22777-.00004>.2277$. For $P$ and $F_0$, the flat Hessian on unit repeated directions is below 352. Indeed R2253 checked all old joint Bernstein controls below 100 per coordinate with allowance $5.2\\cdot10^{-8}$. R2237 bounds the fine addition by 1.338 and R2175/R2289 bound the convex addition by .001525 per Hessian entry. Converting the component bound costs at most $2\\sqrt3$.\n\nSince $|h''|\\le2$, each of $x,z$ has flat Hessian norm below $2(3.084)^2+.65(352)<249$. Twice differentiating the four products gives $\\sum_k |D^2\\phi_k(u,u)|<2(249+249)+8(.65\\cdot3.084)^2<1029$. Relative to the frozen comparator at the point, the extra flat differential costs at most $.00257\\eta$; the extra flat Hessian costs at most $(.00032\\cdot1029+2\\cdot.00004\\cdot8.02)\\eta<.331\\eta$. In its physical metric these become $d<.0113\\eta$ and $H<84\\eta$, by the tangential projection formula of R2277 with $s=.2277$ and $K=352$. Hence the actual curvature modulus is at most $(3.0229+84\\eta)/(1-.0113\\eta)^2<1/.3308$ in the stated range. The comparator can change from point to point because this argument only uses its jets there. R2159 now supplies the global reach.\n\nAt $1/8$ scale each spline vertex is halfway between its R2309 quarter-step vertex and zero. The positive signed Gram upper test is matrix convex and the negative affine upper test is affine, as in R2171. Between the R2150 base at $.38$ ppm and the quarter step at one ppm, these two vertex upper tests are below $.69$ ppm. Each spectral vertex already has the two R2171 tests below $.869$ ppm. Thus the frozen twelve-direction comparator has relative error below $.869$ ppm. Multiplication of its length bounds by $1\\pm.0113\\eta$ gives the stated sub-$.881$ ppm squared-metric error for the actual material weighting. The result keeps the same $F_0$ and time interval; the permitted full-strength embeddings still need their full-strength curvature and metric tested separately."}]},{"num":2317,"message":"Prove the twelve-direction physical simplex stays over 1.34485111945 ppb","entry":"[R2317](results/R2317-a-contact-lower-bound-for-every-full-twelve-direction-sphere.md) Every member of the full twelve-direction physical simplex has true Gram error above 1.34485111945 ppb at $5/256$, excluding solver tolerance inside this family.","log":"Established a lower bound for every twelve-direction movie from the original directed contact prices. Continue independent material position changes.","files":[{"path":"results/R2317-a-contact-lower-bound-for-every-full-twelve-direction-sphere.md","body":"# R2317. The twelve-direction sphere cannot reach solver tolerance\n\n**Proved.** At $t=5/256$ the true full-material relative spectral error exceeds $1.34485111945\\cdot10^{-9}$ for **every** convex choice of zero and the twelve R2297 displacement fields. At $t=1$ it exceeds $.36722709899\\cdot10^{-9}$. This includes all R2265 and R2301 time selectors. Refinement inside this fixed simplex cannot reach $10^{-11}$.\n\nUse R2179's fixed signed contacts, rational probability weights $\\mu_k$ and the same initial metric. At contact $k$ let $a,b_i$ be the base and incremental tangents along the prescribed material vector, $h$ its initial squared length, $r=|a|^2/h-1$, $\\ell_i=2a\\cdot b_i/h$ and $q_i=|b_i|^2/h$. The positive sign gives the affine lower test $r+\\ell_i$ at a vertex. The negative sign gives $-r-\\ell_i-q_i$, since $|\\sum w_i b_i|^2\\le\\sum w_i|b_i|^2$ for simplex weights including zero. Taking the same contact average for every vertex bounds the actual maximum from below by the minimum vertex price.\n\nR2179's lower bound for the four original vertices is $1.4720634$ ppb at $5/256$. For the additional nine vertices, the three levels' smallest certified prices exceed respectively $1.34485111945$, $1.41743715629$ and $1.35882531309$ ppb. The first comes from the coarse 17-node time word. Its original Arb enclosure is centered at $1.34485111945309952612\\ldots\\cdot10^{-9}$ with radius below $4.11\\cdot10^{-91}$. At the endpoint the original four exceed $.50323928$ ppb and the three spline levels exceed $.67262117339$, $.36722709899$, $.41367120129$ ppb respectively. Taking the minimum proves both statements. All numbers use the existing certified contact computations, independently of the held-grid maxima.\n\n[R2179](R2179-three-certified-material-contacts-bound-every-convex-fourth-level-correction-from-below.md), [R2261 with the three archived report hashes](R2261-independent-spline-position-fields-lower-the-fourth-level-three-contact-price.md), and [the public Arb calculation at the three levels](https://github.com/Rogerhu12/math-research-public/actions/runs/48884331102). The relevant fields are the first three price intervals per time in splineprice0.json through splineprice2.json."}]},{"num":2321,"message":"Lower the held continuous-time peak with forty-eight materially varying coefficients","entry":"[R2321](results/R2321-a-materially-varying-coefficient-field-lowers-the-independent-continuous-time-peak.md) Four material coefficient groups give 1.453050 ppb over 1,734 times and the independent grid, with a full-time embedding and both displacement gates.","log":"Tested the full product rule for four spatially varying groups and reduced the measured global peak. Continue the new high-dimensional spline solves.","files":[{"path":"results/R2321-a-materially-varying-coefficient-field-lowers-the-independent-continuous-time-peak.md","body":"# R2321. Materially varying coefficients lower the independent time peak\n\n**Numerical evidence on a proved embedded family.** On all 1,734 audit times and the R2301 independent materials, four smoothly varying coefficient groups from R2313 reduce the largest relative Gram reading from $1.474896$ to $1.453050$ ppb. Both peaks occur at $t=.0199404296875$. At the three-contact time $5/256$ the corresponding same-run readings are $1.470696$ and $1.450019$ ppb. The maximum sampled absolute principal curvature of the new motion is $3.010120$. Its full-strength embedding and displacement follow from R2313. A global full-strength curvature or metric bound for this weighted film remains open.\n\nEach of the four simplex groups uses its own twelve coefficients. Multiply the raw position, its two first derivatives and its three second derivatives by the actual $C^2$ partition function with the full product rule. In particular the differential includes $W\\,d\\phi$ and the Hessian includes $W D^2\\phi$ and both mixed first derivative terms. Start all four groups at the R2301 second-step weights. Apply the same $.02$ ppb strictly convex regularization and the two-sign majorization of R2301, on the product of four closed simplices. Compactness and uniqueness again give continuous exact selection, retaining the original material, metric and time interval. The held measurements use the computed coefficients and all product terms. The largest numerical cutting-plane gap was $.001264$ ppb. The measured result is independent of the global upper bounds for materially constant coefficients.\n\n[Pinned material-field fit](https://github.com/Rogerhu12/math-research-public/blob/b81b4dc0d41d286adce11d0172fb89a1ad4cee6f/.github/workflows/larger-6b811939-spatial-four-fans-1661.yml) and [public run 48896936026](https://github.com/Rogerhu12/math-research-public/actions/runs/48896936026). The ordered 32 audit reports have SHA-256 58e8bbaeec50eb2b91eb91ae06544359a724ab29acf0861f65ff1566cb8e5183."}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
