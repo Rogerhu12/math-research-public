@@ -52,12 +52,14 @@ def metric_rows(raw,J,scale,count):
     return cuts
 
 
-def laws(F,scale,shape,derivative=False):
+def laws(F,scale,shape,derivative=False,response=None):
     T=F[:,1:3].reshape(*shape,2,3)
     d=Distribution(T);p=d.p;h=p.H;det=np.sqrt(np.linalg.det(h))
     y=np.array([np.log(h[0,0]/det),h[0,1]/det,d.affinity,np.log(scale**2*p.density.mean())])
     if not derivative:return y
-    n,m=shape;G=features(F)[:,1:3].reshape(n,m,2,NF)
+    n,m=shape
+    original_features=features(F) if response is None else response
+    G=original_features[:,1:3].reshape(n,m,2,NF)
     size=n*m
     c=p.inverse@p.D
     hd=np.empty((2,2,NF,3))

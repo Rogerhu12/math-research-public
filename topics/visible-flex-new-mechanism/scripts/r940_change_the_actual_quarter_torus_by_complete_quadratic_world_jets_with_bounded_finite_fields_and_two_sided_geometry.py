@@ -83,6 +83,48 @@ def program(data,nodes,trust,weight,fix_initial):
     return np.rint(result.x[:m].reshape(len(nodes),core.NF,3)*DEN).astype(np.int64),info
 
 
+def calibrate(d,data,nodes,shape):
+    """Track one common four-component intrinsic target at the actual world knots."""
+    table={float(row[0]):row for row in data}
+    goal=np.asarray(table[float(nodes[0])][2])
+    Fout=np.zeros((len(nodes),core.NF,3));stats=[]
+    scales=np.maximum(np.ptp([z[2] for z in data],axis=0),[.005,.005,.001,.02])
+    for i,t in enumerate(nodes):
+        _,cuts,base,J0,geo=table[float(t)]
+        work=d.frame(t);F=d.harmonic(work,shape);s=work[3];P=core.features(F)
+        def evaluate(c,derivative=False):
+            return core.laws(F+P@c.reshape(core.NF,3),s,shape,derivative,P)
+        # The norm of a true spatial update includes the already exposed two
+        # fixed-target spectral sides and the signed focal/chord responses.
+        C=np.vstack([a for a,_ in cuts]+[a for a,_ in geo])
+        Q=np.eye(core.DIM)+(C.T@C)*(3./len(C))
+        L=np.linalg.cholesky(Q)
+        c=np.zeros(core.DIM);initial=np.linalg.norm((base-goal)/scales);accepted=0
+        y=base;A=J0
+        singular=np.linalg.svd(np.linalg.solve(L,(A/scales[:,None]).T).T,compute_uv=False)
+        for k in range(5):
+            if np.linalg.norm((y-goal)/scales)<1.e-6:break
+            if k:y,A=evaluate(c,True)
+            B=np.linalg.solve(L,(A/scales[:,None]).T).T
+            step=np.linalg.solve(L.T,np.linalg.lstsq(B,(goal-y)/scales,rcond=1.e-9)[0])
+            size=max(abs(step))
+            if not size>0:break
+            step*=min(1.,.012/size)
+            old=np.linalg.norm((y-goal)/scales);did=False
+            for gain in (1.,.5,.25,.125,.0625):
+                v=c+gain*step
+                if max(abs(v))>.04:continue
+                h=evaluate(v);cost=np.linalg.norm((h-goal)/scales)
+                if cost<old-1.e-10:
+                    accepted+=1;c=v;y=h;did=True;break
+            if not did:break
+        Fout[i]=c.reshape(core.NF,3)
+        stats.append(dict(time=float(t),steps=accepted,old=float(initial),new=float(np.linalg.norm((y-goal)/scales)),
+                          singular=singular.tolist(),intrinsic=y.tolist(),max_coefficient=float(max(abs(c)))))
+    return np.rint(Fout*DEN).astype(np.int64),dict(method='nonlinear knotwise intrinsic calibration',knots=stats,
+        target=goal.tolist(),norm_scales=scales.tolist())
+
+
 def main():
     ctx.prec=175;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     d=Movie(p);W=d.W;ts=W.M.ts;nodes=W.nodes;coarse=(25,29);fineH=(39,43)
@@ -122,6 +164,8 @@ def main():
         c,meta=program(data,nodes,tr,w,fix);idx=len(S['proposals']);S['proposals'].append(meta)
         if c is not None:fields.append((idx,c))
         save()
+    c,meta=calibrate(d,data,nodes,coarse)
+    fields.append((len(S['proposals']),c));S['proposals'].append(meta);save()
     if fields:np.savez_compressed(o/'all_full_bounded_quadratic_world_directions.npz',numbers=[i for i,_ in fields],
         fields=np.stack([c for _,c in fields]),knots=nodes,denominator=DEN,old_affine=W.old,target=W.view['reference_sha'])
     fs=[Z/DEN];radii=[r];keys=[None];seen={Z.tobytes()}
