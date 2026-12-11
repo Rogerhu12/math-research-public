@@ -503,3 +503,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1822. Completed all four continuous joint-metric whole-sphere budgets and their independent 49-time checks.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1830. Proved the rank-one polar extension and completed all four whole-movie tests with physical step bounds.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1795. Four complete Cartesian fits joining the registered belt and saddle rim retain boundary jets but fail inside, while the exact small saddle disk has a wider collar with a quantitative normal tube.

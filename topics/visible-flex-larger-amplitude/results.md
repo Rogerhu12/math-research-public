@@ -276,3 +276,5 @@
 - [R1822](results/R1822-continuous-whole-movie-with-a-jointly-designed-metric.md) completes all four jointly coupled whole-movie budgets with continuous cubic time, exact central two-jets, free pole translations and a shared metric design. Full 49-time actual-initial-metric checks are retained. The finer fits still have large Gram errors, and the original unscaled step cap is diagnosed by R1826.
 
 - [R1830](results/R1830-rank-one-polar-second-forms-and-four-whole-movie-tests.md) proves a positive-amplitude rank-one polar construction with strong spatial C2 continuity in time and a uniform vanishing tail metric discrepancy. Four complete new whole-movie budgets test polar coefficients .03/.08/.20/.45. Their actual initial-metric, curvature and support gaps remain explicit.
+
+- [R1795](results/R1795-saddle-port-annuli-on-the-four-turn-belt-and-a-wider-exact-disk-collar.md) extends the small saddle disks to radius 1/3 with disjoint unit normal products and records four complete fitted shoulders whose interior metric and curvature fail.
