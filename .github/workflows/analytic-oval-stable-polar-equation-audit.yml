@@ -61,7 +61,7 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'support-curl-0.npz' > 'annulus/support-curl-0.npz'
           echo '2cde563e9a2e42fd044e4b53c162227964161607d358712b1fb18ca84f059c88  annulus/support-curl-0.npz' | sha256sum -c -
-      - name: Audit the exact round cap and the Jacobian of the retained actual fields
+      - name: Audit the stable two-scalar Jacobian on the retained actual cap
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_audit_the_stable_polar_equations_on_the_last_actual_horizontal_cap.py' 'topics/visible-flex-new-mechanism/computations/20261211-stable-polar-quotients-and-actual-cap-jacobian.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
