@@ -4,6 +4,7 @@ import json
 import numpy as np
 from flint import arb,ctx
 import spline
+from project_actual_world_sheets_through_a_full_scalar_periodic_material_field import SheetBlend
 import geometry as geom
 import carried_true_metric_and_focal_world as accepted
 import finite_quartic_torus_diameter_and_endpoints as cert
@@ -50,8 +51,8 @@ def points(sh,offset=0.):
     return np.stack(np.meshgrid((np.arange(sh[0])+offset)/sh[0],(np.arange(sh[1])+offset)/sh[1],indexing='ij'),axis=-1).reshape(-1,2)
 
 
-def directions(K,t,B,L):
-    T=B.jets(K.astype(float)/DEN)[:,1:3]
+def directions(K,t,B,L,first,frame,blend):
+    raw=B.jets(K.astype(float)/DEN);T=raw[:,1:3]
     z=np.linalg.solve(L,T);e,v=np.linalg.eigh(z@z.swapaxes(1,2))
     rot=(v*(1/np.sqrt(e))[:,None,:])@v.swapaxes(1,2);ideal=L@(rot@z)
     deficit=np.max(abs(e-1),axis=1);den=max(.05,float(max(deficit)))
@@ -70,7 +71,14 @@ def directions(K,t,B,L):
     # A time-dependent world scale explicitly competes with the full three-coordinate directions on this same fixed g.
     factor=np.sqrt(2./(e[:,0].min()+e[:,1].max()))-1.
     modes.append(np.rint(min(1.,8*t)*factor*K.astype(float)).astype(np.int64))
-    return modes
+    stats=[]
+    for metric in (L,frame):
+        if t==0.:
+            modes.append(np.zeros_like(K,dtype=np.int64));stats.append(None)
+        else:
+            value,price=blend.step(raw,first,metric);stats.append(price)
+            modes.append(np.rint(DEN*spline.filter_sites(value.reshape(*SH,3))).astype(np.int64))
+    return modes,stats
 
 
 def least_eigenvalue(T):
@@ -105,17 +113,21 @@ def main():
     tk=np.unique(np.r_[W.raw[1],clock,cfg[:,0],np.clip(cfg[:,0]-cfg[:,4],0,1),np.clip(cfg[:,0]+cfg[:,4],0,1)])
     q=points(SH);base=sampled(q);B=geom.Basis(q,*SH,2);L=np.linalg.cholesky(ref.at(q))
     shape=(len(tk),*SH,3);basefile=Path('work_quintic_coefficients.i4');K=np.memmap(basefile,mode='w+',dtype='<i4',shape=shape)
-    V=np.memmap('work_quintic_primitive_fields.i4',mode='w+',dtype='<i4',shape=(3,*shape))
+    V=np.memmap('work_quintic_primitive_fields.i4',mode='w+',dtype='<i4',shape=(5,*shape))
+    blend=SheetBlend(SH);sheet_stats=[]
     for j,t in enumerate(tk):
         X=base(float(t))[:,0].reshape(*SH,3)
         fil=np.rint(DEN*spline.filter_sites(X)).astype(np.int64)
         if abs(fil).max()>=2**31:raise ArithmeticError('world coefficient range')
         K[j]=fil
-        for a,u in enumerate(directions(K[j],float(t),B,L)):
+        if j==0:
+            first=B.jets(K[j].astype(float)/DEN);fr=first[:,1:3];frame=np.linalg.cholesky(fr@fr.swapaxes(1,2))
+        mode,detail=directions(K[j],float(t),B,L,first,frame,blend);sheet_stats.append(detail)
+        for a,u in enumerate(mode):
             if abs(u).max()>=2**31:raise ArithmeticError('world increment range')
             V[a,j]=u
     K.flush();V.flush();cert.DEN=16*DEN
-    choices=[(-1,0)]+[(a,h) for a in range(3) for h in (16,8,4,2,1)]
+    choices=[(-1,0)]+[(a,h) for a in range(3) for h in (16,8,4,2,1)]+[(a,h) for a in (3,4) for h in (12,4,1)]
     def coef(stage,j):
         a,h=choices[stage];v=16*K[j].astype(np.int64)
         return v if a<0 else v+h*V[a,j].astype(np.int64)
@@ -130,7 +142,7 @@ def main():
         if j==0 or ep['valid']:usable.append(j)
     # Preserve the new exact baseline even if a refined geometry screen finds a violation.
     np.savez_compressed(o/'unoptimized_explicit_second_torus_reference_coefficients.npz',controls=np.asarray(K),times=tk,denominator=DEN,source=ID,selected=[ix,k])
-    S=dict(finished=False,parent=ID,source_zip=ZIP,input=[ix,k],ref=ref.sha,choices=choices,ends=ends,grids={},selected=None)
+    S=dict(finished=False,parent=ID,source_zip=ZIP,input=[ix,k],ref=ref.sha,choices=choices,rank_one_programs=sheet_stats,ends=ends,grids={},selected=None)
     write=lambda:(o/OUT).write_text(json.dumps(S))
     write()
     qs=fit.unique_rows(np.vstack((W.raw[6][::2],W.raw[9][:,1:3],points((43,49),.397),points((35,41),.781))))
@@ -157,7 +169,8 @@ def main():
         initial_frames[i]=np.linalg.inv(np.linalg.cholesky(unscaled@unscaled.swapaxes(1,2)))
     # Keep all endpoint-protected physical trials for the fixed tensor. Price the original and every improving
     # trial against both signed contact banks; a candidate rejected by the metric cannot be accepted.
-    node_values=set(tk);previous_frames={};time_bound=np.ones(len(choices));found=np.ones(len(choices));vis=np.zeros(len(choices),np.int64)
+    node_values=set(tk);previous_frames={};time_bound=np.ones(len(choices));found=np.full(len(choices),np.inf);vis=np.zeros(len(choices),np.int64)
+    own_prev={};own_bound=np.ones(len(choices));own_found=np.full(len(choices),np.inf);own_vis=np.zeros(len(choices),np.int64)
     for j,t in enumerate(times):
         Z,D=bases(float(t),bw)
         for i in usable:
@@ -166,16 +179,24 @@ def main():
             scores[i]=np.maximum(scores[i],[1-e[:,0].min(),e[:,1].max()-1])
             R=initial_frames[i]@T;v=np.linalg.eigvalsh(R@R.swapaxes(1,2))
             induced[i]=np.maximum(induced[i],[1-v[:,0].min(),v[:,1].max()-1])
-            found[i]=min(found[i],float(e[:,0].min()))
+            found[i]=min(found[i],float(e[:,0].min()));own_found[i]=min(own_found[i],float(v[:,0].min()))
             if t in node_values:
                 if i in previous_frames:
                     edge,found[i],count=whole_edge_lower(previous_frames[i],Y,found[i]);time_bound[i]=min(time_bound[i],edge);vis[i]+=count
                 previous_frames[i]=Y.copy()
+                if i in own_prev:
+                    edge,own_found[i],count=whole_edge_lower(own_prev[i],R,own_found[i]);own_bound[i]=min(own_bound[i],edge);own_vis[i]+=count
+                own_prev[i]=R.copy()
         if (j+1)%100==0:S['spectral_progress']=[j+1,scores.tolist()];write()
     sampled=scores.copy();scores[:,0]=np.maximum(scores[:,0],1-time_bound)
     S['sampled_spectrum']=sampled.tolist()
-    S['whole_time_on_held_sites']=dict(maximum_deficit_majorants=(1-time_bound).tolist(),attained_deficits=(1-found).tolist(),interval_rows=vis.tolist())
-    better=[i for i in usable if i==0 or max(scores[i])<max(sampled[0])-1e-9]
+    S['whole_time_on_held_sites']=dict(maximum_deficit_majorants=(1-time_bound).tolist(),attained_deficits=[float(1-found[i]) if i in usable else None for i in range(len(choices))],interval_rows=vis.tolist())
+    induced_sample=induced.copy();induced[:,0]=np.maximum(induced[:,0],1-own_bound)
+    S['own_initial_whole_time_on_held_sites']=dict(deficit_majorants=(1-own_bound).tolist(),
+        attained_deficits=[float(1-own_found[i]) if i in usable else None for i in range(len(choices))],interval_rows=own_vis.tolist())
+    fixed_better=[i for i in usable if i and max(scores[i])<max(sampled[0])-1e-9]
+    initial_better=[i for i in usable if i and choices[i][0]!=1 and max(induced[i])<max(induced_sample[0])-1e-9]
+    better=sorted(set([0]+fixed_better+initial_better))
     live=set(better);overloads={}
     for j,t in enumerate(geo):
         Z,D=bases(float(t),bg)
@@ -205,13 +226,17 @@ def main():
                 overloads[str(i)]=witness
             if i and max(gs[i])>=1:live.remove(i)
         if (j+1)%80==0:S['geometry_progress']=[j+1,sorted(live),gs.tolist()];write()
-    wanted=[i for i in live if i and ends[i]['valid']]
+    wanted=[i for i in live if i in fixed_better and ends[i]['valid']]
+    sel_initial=min((i for i in live if i in initial_better and ends[i]['valid']),key=lambda i:max(induced[i]),default=None)
     sel=min(wanted,key=lambda i:max(scores[i]),default=None)
     best_changed=min((i for i in better if i),key=lambda i:(max(gs[i])>=1,max(scores[i])),default=None)
     saved=0 if sel is None else sel
     out=np.lib.format.open_memmap('selected_quintic_control_array.npy',mode='w+',dtype='<i8',shape=shape)
     for j in range(len(tk)):out[j]=coef(saved,j)
     out.flush();np.savez_compressed(o/PAR,controls=out,times=tk,denominator=16*DEN,choice=saved,ref=ref.sha,source=ID)
+    if sel_initial is not None and sel_initial!=saved:
+        a,h=choices[sel_initial];np.savez_compressed(o/'independently_accepted_world_against_the_same_exact_initial_metric.npz',
+            increment=np.asarray(V[a]),numerator=h,gain_denominator=16,denominator=DEN,source=ID,choice=sel_initial)
     if best_changed is not None and best_changed!=saved:
         with (o/'other_true_bounded_quintic_world_direction.npz').open('wb') as f:
             a,h=choices[best_changed];np.savez_compressed(f,increment=np.asarray(V[a]),numerator=h,gain_denominator=16,denominator=DEN,source=ID,choice=best_changed)
@@ -231,6 +256,8 @@ def main():
             price=np.r_[abs(old.parent.aff.op.coords(dist.p.H)-base_H),abs(dist.affinity-target.affinity),lower,upper]
             value[:]=np.maximum(value,price)
     S['candidate_own_initial_tensor_sides']=induced.tolist()
+    S['own_initial_sampled_spectrum']=induced_sample.tolist();S['same_initial_candidates']=initial_better
+    S['independently_accepted_against_the_same_physical_initial_metric']=sel_initial
     S['rational_overloads']=overloads
     S['harmonic_grid']=[len(law_times),*sf]
     S['fixed_reference_harmonic_affinity_and_registered_jackson']={k:v.tolist() for k,v in laws.items()}
@@ -238,7 +265,7 @@ def main():
     print('explicit initial and full time dyadic physical second torus',SH,len(tk),S['grids'],ix,k,'base',ends[0],scores[0].tolist(),gs[0].tolist(),
         'selected',sel,None if sel is None else [choices[sel],ends[sel],scores[sel].tolist(),gs[sel].tolist()],
         'best changed',best_changed,None if best_changed is None else [choices[best_changed],scores[best_changed].tolist(),gs[best_changed].tolist()],
-        'initial induced tensor',induced[0].tolist(),induced[saved].tolist(),'exact overloads',overloads,flush=True)
+        'initial induced tensor',induced[0].tolist(),induced[saved].tolist(),'own fixed initial selection',sel_initial,None if sel_initial is None else [choices[sel_initial],induced[sel_initial].tolist(),gs[sel_initial].tolist()],'exact overloads',overloads,flush=True)
 
 
 if __name__=='__main__':main()
