@@ -31,7 +31,7 @@ Thus its unit locus is exactly the set of indices at which adding $d$ and $pd+1$
 $$
                  v_p(X_{dr})=1+v_p(d)+v_p(N_p(d))\qquad(d>0)        \tag{2}
 $$
-on that locus. Here $N_p$ is precisely the restricted Newton series of the single original degree-90 section $C$, normalized as in equations (4) and (6) of [the unary curvature and radius argument](R1545-the-full-seven-adic-ordinary-theta-family-and-its-two-exact-annuli.md), with $d_0=90$. We prove both statements, including the contribution of every nontrivial double Taylor residue.
+on that locus. Here $N_p$ is precisely the restricted Newton series of the single original degree-90 section $C$, defined by the exact identity immediately before (4). For the Newton conversion see [R1410, equations (2) to (6)](../results/R1410-the-exact-newton-transform-of-the-original-supersingular-derivative.md), here applied to the unary section of degree 90 in the sigma frame. For the sigma coefficient bound use [R618, equations (1) to (3) and the full coefficient estimate](../results/R618-original-second-gaussian-exact-radius-and-newton-tail.md). Its loss $(2p-1)/(p(p^2-1))$ per degree is smaller than $1/(5(p-1))$ for $p\ge17$. Substituting the common $b=1$ frame and raising the corrected sigma series to degree 90 preserves the bound by convolution. The formal parameter and its quotient by $z$ have loss at most $1/(p^2-1)$ per degree by the formal exponential estimate of R1410. We prove both statements, including the contribution of every nontrivial double Taylor residue.
 
 ## The two-variable normalization
 
@@ -39,7 +39,7 @@ Expand each transported section in the actual reduced frames:
 $$
  e^{-B(z^r+t^r)/p}V_s(z,t)=\sum_{a,b\ge0}v^s_{ab}z^a t^b .
 $$
-The one-variable bound in equation (3) of the cited curvature and radius argument applies to *every* fixed unary section of degree 90, including those with nonzero constant term. Indeed its proof first bounds $90\log(\sigma(z)/z)-(B/p)z^r$ on the scaled disk, and then multiplies by the integral local series $(z/t(z))^{90}h(t(z))$ for a fixed section. Its order at zero is irrelevant for this estimate. Expressing the finite tensors in a fixed integral unary product basis, we get
+The one-variable bound from the cited corrected sigma estimate applies to *every* fixed unary section of degree 90, including those with nonzero constant term. Indeed one multiplies the corrected sigma power by the integral local series $(z/t(z))^{90}h(t(z))$ for a fixed section. Its order at zero is irrelevant for this estimate. Expressing the finite tensors in a fixed integral unary product basis, we get
 $$
  v_p(v^s_{ab})\ge-\left\lfloor\frac{a+b}{5(p-1)}\right\rfloor .
 $$
