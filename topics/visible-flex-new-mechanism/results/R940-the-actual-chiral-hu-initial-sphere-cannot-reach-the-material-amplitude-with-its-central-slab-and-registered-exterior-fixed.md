@@ -257,3 +257,12 @@ There is also a direct thickness restriction on the needed terminal normal. For 
  z(p)-\min_{\rm upper}z\ \ge\ 2r\,(-n_z(p)).
 \]
 The downward-normal requirement and the .02932 height floor act on the same terminal point. For instance, if the initial normal is vertical upward and \(e_z<0\), the required projection \(e\cdot N_Y=-e_z\) implies \(n_z\le1-2e_z^2\) by a scalar projection on \(e^\perp\). Thus \(z(p)-.02932\ge .54(2e_z^2-1)_+\) at a nontranslated analytic elliptic maximum of this type. For an actual tilted initial normal use \(m=-e\cdot N_X\); the greatest possible terminal vertical component is \(m e_z+\sqrt{(1-m^2)(1-e_z^2)}\). A material mark need not be a maximum. These conditions identify the normal and positional loads for a proposed cap and do not supply an isometric completion by themselves.
+
+
+All downward directions give a sharper geometric inequality. If \(w_z<0\) and \(n\cdot w>0\), the ray \(p+\lambda w\) enters the positive side and eventually returns to the negative side. For \(z(p)\le H\) its next intersection is on the actual upper cap. Reach gives \(\lambda\ge2r(n\cdot w)\) and hence \(z(p)-z_{\min}\ge 2r(n\cdot w)(-w_z)\). For \(n\ne e_z\), choose \(w=(n-e_z)/|n-e_z|\). The resulting bound, also immediate if \(n=e_z\), is
+\[
+ \boxed{\,z(p)-z_{\min}\ \ge\ r(1-n_z(p))\,}.
+\]
+Above \(H\) the upward ray in direction \(-w\) instead gives \(z_{\max}-z(p)\ge r(1-n_z(p))\). Either one-sided bound holds on the other part of the cap whenever the ray meets the rim plane inside the disk and hence misses the added exterior. These comparisons concern the true support balls of the original embedded cap.
+
+For the certified Hu mass, every actual upper point below height .270 in an exact motion satisfying the projection hypothesis must therefore have \(n_z>1-(.270-.02932)/.27>.10859\). At a nontranslated analytic elliptic peak with vertical upward initial normal one obtains \(z(p)-.02932\ge .54 e_z^2\) for \(z(p)\le H\). More generally replace \(n_z\) by the largest value compatible with \(e\cdot N_Y=-e\cdot N_X\), as calculated above. The physical-pose search takes its initial normal and Gaussian curvature from the registered Cartesian two-jet at each proposed material mark and evaluates the low cap aperture and both signs of each contact on every newly constructed frame.
