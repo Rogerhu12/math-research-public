@@ -1,0 +1,55 @@
+name: Fit the new nonflat front with both physical center constraints
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-negative-front-collars-and-normal-center-contact-in-the-entire-disk-system.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_new_nonflat_front_and_two_translated_center_constraints_on_the_rolling_sphere.py
+            /topics/visible-flex-new-mechanism/computations/20261211-negative-front-collars-and-normal-center-contact-in-the-entire-disk-system.json
+            /topics/visible-flex-new-mechanism/scripts/r940_four_midpoint_conditions_and_the_whole_moving_jet_of_the_one_free_lid.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_flat_material_strip_around_the_scaled_moving_roll_by_changing_rulings.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_physical_repair_of_the_four_normal_ball_gaps_on_a_closed_material_ribbon.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_solve_the_regular_opposite_disk_of_the_actual_even_moving_ribbon.py
+            /topics/visible-flex-new-mechanism/scripts/r940_both_physical_shape_eigenvalues_and_spectral_logarithms_on_the_opposite_disk_of_the_full_roll.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Recover the half-turn parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16468272896/zip" > parent.zip
+          echo '546a7510c53135008597f313510a7475c3be342df620e5c47342387b3dc68361  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'half-24.json' > 'annulus/half-24.json'
+          echo '4fe7204922d9d6eb5df916d79464aa07313517a6ea7f2efe44628948fbbcaff9  annulus/half-24.json' | sha256sum -c -
+      - name: Use both opposite translated centers on the full cap and annulus
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_solve_the_new_nonflat_front_and_two_translated_center_constraints_on_the_rolling_sphere.py' 'topics/visible-flex-new-mechanism/computations/20261211-negative-front-collars-and-normal-center-contact-in-the-entire-disk-system.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: negative-front-and-opposite-ball-caps-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
