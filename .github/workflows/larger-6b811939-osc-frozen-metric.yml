@@ -1,4 +1,4 @@
-name: Deform the true polar height and its entire convex disk to restore physical boundary curvature flux
+name: Solve the frozen repaired Dirichlet heights and physically develop the convex cap
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: [1, 2]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -521,6 +521,110 @@ jobs:
                       Path('changed-cap-results.json').write_text(json.dumps(out,allow_nan=False))
           if __name__=='__main__':run()
           REPAIR
+          mv threshold.py cap_repair.py
+          cat > threshold.py <<'DIRICHLET'
+          """Preserve the recovered changed Dirichlet height exactly, solve its disk, and develop its true planar metric."""
+          import json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.linalg import cho_factor,cho_solve
+          from scipy.interpolate import BarycentricInterpolator
+          from scipy.integrate import cumulative_simpson
+          from cap_repair import CapFit
+          from flux_module import Flux
+          from bridge_cache import Polar,Actual,cap,dot
+
+          def labels(degree,modes):
+              return [(m,phase,j) for m in range(modes+1) for phase in range(1 if m==0 else 2)
+                      for j in range(-1,degree)]
+
+          def transfer(c,degree,modes,degree2,modes2):
+              lookup=dict(zip(labels(degree,modes),c))
+              return np.array([lookup.get(k,0.) for k in labels(degree2,modes2)])
+
+          def fit(disk,origin,c,degree,modes,iters):
+              active=np.array([i for i,tag in enumerate(labels(degree,modes)) if tag[-1]>=0])
+              lm=1.e-9; hist=[]
+              for it in range(iters):
+                  r,J,stat=disk.res(disk.state(origin,c),True)
+                  rr=r.ravel();A=J.reshape(len(rr),-1)[:,active];B=A.T@A
+                  diag=np.maximum(B.diagonal(),1.e-14)
+                  step=cho_solve(cho_factor(B+lm*np.diag(diag)), -A.T@rr)
+                  old=rr@rr;accepted=0.
+                  for g in (1.,.5,.25,.125,.0625,.03125,.015625):
+                      w=c.copy();w[active]+=g*step
+                      rn,_,sg=disk.res(disk.state(origin,w),False)
+                      if min(sg)>1.e-7 and np.sum(rn*rn)<old:
+                          c=w;accepted=g;break
+                  lm=max(2.e-13,lm*.3) if accepted>=.25 else min(1.,lm*6.)
+                  hist.append([float(abs(r).max()),accepted,lm])
+              return c,hist
+
+          def realize(t,hi,c,degree,modes,nr,nq):
+              q=2*np.pi*np.arange(nq)/nq
+              y=np.linspace(0.,1.,nr+1);r=cap.R*y
+              store=[[] for _ in range(8)]
+              for j in range(0,len(y),5):
+                  ys=y[j:j+5];g=Polar(ys,q,degree,modes)
+                  z=g.state(g.origin(t,hi),c)
+                  _,U,V,hh,_,_=z;E,F,G,D=g.E,g.F,g.G,g.D
+                  gap=1-(G*U*U-2*F*U*V+E*V*V)/D
+                  ep,fp,gp=E-U*U,F-U*V,G-V*V
+                  aa=np.sqrt(ep);bb=fp/aa;cc=np.sqrt(gp-bb*bb)
+                  rate=cc/aa*(g.ch2[0]-(E*V-F*U)/D*hh/gap)
+                  for arr,val in zip(store,(E,F,G,U,V,aa,bb,rate)):arr.append(val)
+              E,F,G,U,V,aa,bb,rate=[np.concatenate(z,axis=0) for z in store]
+              a=aa[0,0];b=bb[0,0];h=np.sqrt(G[0,0]-V[0,0]**2-b*b)
+              angle0=np.arctan2(h*np.sin(q),a*np.cos(q)+b*np.sin(q))
+              angle=angle0[None]+cumulative_simpson(rate,x=r,axis=0,initial=0.)
+              dr=np.stack((aa*np.cos(angle),aa*np.sin(angle)),axis=-1)
+              xy=cumulative_simpson(dr,x=r,axis=0,initial=0.)
+              freq=np.fft.fftfreq(nq,1./nq)
+              radial=np.concatenate((dr,U[...,None]),axis=-1)
+              def audit(xyq):
+                  angular=np.concatenate((xyq[1:]/r[1:,None,None],V[1:,...,None]),axis=-1)
+                  A=radial[1:]/np.sqrt(E[1:])[...,None]
+                  B=(angular-(F[1:]/E[1:])[...,None]*radial[1:])/np.sqrt(G[1:]-F[1:]**2/E[1:])[...,None]
+                  a=dot(A,A)-1;b=dot(A,B);c=dot(B,B)-1
+                  return float(np.max(abs((a+c)/2)+np.hypot((a-c)/2,b)))
+              spec=np.fft.ifft(1j*freq[None,:,None]*np.fft.fft(xy,axis=1),axis=1).real
+              diff=(np.roll(xy,2,axis=1)-8*np.roll(xy,1,axis=1)+8*np.roll(xy,-1,axis=1)-np.roll(xy,-2,axis=1))*(nq/(24*np.pi))
+              return [audit(spec),audit(diff)]
+
+          def run():
+              section=int(os.environ['SECTION'])
+              Pdata=np.load('previous-1/coupled-cap-shoulder.npz');d=float(Pdata['balanced'])
+              os.environ['BALANCED_D']=str(d);P,M=Actual(d,0),Actual(d,1)
+              src=np.load('spectral-'+str(section)+'/physical-768-1.6875.npz')
+              bank=np.load('hi/holonomy-cap.npz');ww=(-1.)**np.arange(len(bank['time']));ww[[0,-1]]*=.5
+              interp=BarycentricInterpolator(bank['time'],bank['coeff'].reshape(len(ww),37,23),axis=0,wi=ww)
+              flux=Flux(P,49,288);record=[]
+              for phase in range(0,len(src['t']),2):
+                  old=np.load('changed-'+str(section)+'/changed-cap-8-'+str(phase)+'.npz')
+                  t=float(src['t'][phase]);assert float(old['t'])==t
+                  c=old['c'];deg,mo=8,10
+                  if not np.any(c):continue
+                  trace={tag:float(cc) for tag,cc in zip(labels(deg,mo),c) if tag[-1]==-1}
+                  hi=interp(t)
+                  for d2,m2,ny,nq,iters in ((10,14,25,144,7),(14,20,35,192,9)):
+                      c=transfer(c,deg,mo,d2,m2);deg,mo=d2,m2
+                      y=(1+np.polynomial.legendre.leggauss(ny)[0])/2;q=2*np.pi*np.arange(nq)/nq
+                      disk=Polar(y,q,deg,mo);z0=disk.origin(t,hi)
+                      c,hist=fit(disk,z0,c,deg,mo,iters);del disk,z0
+                      for tag,cc in zip(labels(deg,mo),c):
+                          if tag[-1]==-1:assert cc==trace.get(tag,0.)
+                      ver=CapFit(P,M,src,phase,hi,flux,2*ny+1,deg,mo)
+                      ed,_=ver.edge(c);score,v=flux.test(ed)
+                      oldcuts=[flux.test(ed,w)[0][0] for w in old['tests']]
+                      stat=ver.evaluate(c)[2];del ver
+                      direct=[realize(t,hi,c,deg,mo,nr,qnum) for nr,qnum in ((48,160),(96,320))]
+                      print("FROZEN_CHANGED_DIRICHLET",phase,t,deg,mo,stat,score[0],max(oldcuts,default=0.),direct,flush=True)
+                      record.append([phase,t,deg,mo,hist,stat,score[0],oldcuts,direct])
+                      np.savez_compressed('solved-cap-'+str(deg)+'-'+str(phase)+'.npz',t=t,c=c,
+                                          tests=old['tests'],objective_direction=v)
+                      Path('dirichlet-repair-results.json').write_text(json.dumps(record,allow_nan=False))
+          if __name__=='__main__':run()
+          DIRICHLET
           python -m py_compile *.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
       - name: Restore the original high elliptic-cap starting height
@@ -531,6 +635,8 @@ jobs:
           part=int(os.environ['SECTION'])
           spectrum=[[16567475179,3129093,"d58f0a57e3b47e5c2252ccf4496aebce5129995cdda01586713d7688c97f7299"],[16566560870,3163808,"9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde"],[16565757010,3168120,"7d971b3d080cfabc9f1082f7076ef1cdecef46fb938b7a6bb6e5f0f6ecad80c1"],[16567220211,3138068,"51cfe6edaa9b81f3fa0ab6aba6b2577abd7f3836489f776d2c38a4df7b6c0b2d"]][part]
           items.append([*spectrum,'spectral-'+str(part),'physical-768-1.6875'])
+          changed=[[16569453357,22194,"d73f6288fa2f0ca7a9acaab1d2121a2cddc51eece7327c5f3b0806bb6f61857f"],[16568459585,48988,"3ab3d48eaf91fc3c09931956c96b4b9fcddb088085a1280380bcb683faddac1c"],[16568354645,45771,"015dc693b18dc7e4bea84b053e5275c6590dcc4663f5917ef73b925507488120"],[16568294888,22393,"f82c3631b898c734b7c233088f266e8bde409f04aaab4ff18af001d91846a0de"]][part]
+          items.append([*changed,'changed-'+str(part),'changed-cap-8-0'])
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -554,9 +660,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-physical-cap-repair-${{ matrix.part }}
+          name: balanced-dirichlet-repaired-${{ matrix.part }}
           path: |
-            changed-cap-results.json
-            changed-cap-*.npz
+            dirichlet-repair-results.json
+            solved-cap-*.npz
           retention-days: 30
 
