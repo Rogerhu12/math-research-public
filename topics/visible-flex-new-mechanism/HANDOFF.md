@@ -12,27 +12,11 @@
 
 [非平口整盘](notes/2026-12-11-coupling-the-helicoidal-front-and-the-opposite-centers-to-the-full-rolling-disk.md) 五相初弦9.2195，独网谱.87922、焦1.4106、另四相谱.71583；固定中心外罩连环材也装不进，改直接优化直径。
 
-## B global：卷盘、真实平口与自由补域
+## B global　卷盘与完整外壳
 
-[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)给出真实新闭球。基物全时管 $.885$，空间剪切后仍 $>.88476$、$D_0<8.840020$，两号 $>2.84099,2.91737$，两唯一负脐间距改变 $>.0298$。初始核射线材钟被 $>.9989$ 的误差下界排除；另一空间射线钟及自由补面实改另价。
+[此前路线与实物](https://github.com/Rogerhu12/math-research-public/blob/2fc890c61903f89e26d13f8f861f3c3e58974ea4/topics/visible-flex-new-mechanism/HANDOFF.md)。[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)已得真实闭球。基物全时管至少 $.885$，回路必经的负曲率母线剪切和四个真实自由补面修正后仍 $>.88402148$、初径 $<8.840020$；同末两材号 $>2.84099,2.91737$，两位置由不同负脐选定，间距变 $>.0298$，故非恒像。共同度量已覆盖滚盘、Bour开指及相连旋转鞍扇。核射线全局钟的任共同误差 $>.99918749$；另一空间射线钟507个共地址的末谱误仍 $343.00977$。需改自由外壳和其材料延拓并补全域共同度量、冻结精化。
 
-[长回程闭球](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)已全时管 $.881$、$D_0\le8.80$、两号 $>2.84099,2.91737$；两个背部鞍片若仅水平平移则任共同误差 $>.75116$。
-
-[双刚口的原初回程](results/R940-the-explicit-initial-return-of-the-two-moving-arcs-forces-a-common-metric-error-above-twenty-two-percent.md)在同物上长不到4.66，末同标弦超过6.315；因此后续任意补面均不能和保留此初路的初物达成1ppm。半转单盘的全部接缝和交叉法管条件已列于[GAPS](GAPS.md)。
-
-[裁口整卷盘](results/R940-a-new-cropped-nonround-rolled-disk-has-a-whole-tube-and-passes-the-primary-four-ball-bisector-test-at-every-radius-and-phase.md)与[双刚口闭球](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)分别具有全时法管 $.873,.862$、初径至多 $8.72,8.60$，保留同相两号材料位移和非恒像。后一真物的两负脐分别唯一，去标后两脐间距仍增 $>.0298$；双岸边链分别刚动，四法球和垂分面初筛全半径均过。需改两岸间余盘的真实位置和标记以实现一个固定度量。
-
-原十五边域保留整时法管、双材料标与变像，但[四法球及垂分面](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)已排除任何拓扑的固定运动补面达到百万分之一。新域在支撑值 $3.75$ 裁去中相近口材料足；另一新母使左右两大段边界分别作刚体运动，保留全部三十标。目标是让同一一般度量覆盖这两口间的整个补域。
-
-[空间腰的同极三次数与水平层](results/R940-one-spatial-waist-has-a-common-pole-with-three-positive-boundary-degrees-and-horizontal-geodesic-waists-retain-a-negative-first-jet-area-on-thin-bands.md)。同一空间口在同一极满足三个绕数，但平移水平层的第二支撑分量严格差<−.00047973，所有极高的直接受支撑双镜正径补盘均被排除。可接真实变号盘；新卷曲平盘改动弯曲段，闭面两号材料标记、全体积的法管和补域同一度量须就新物各自验证。
-
-[单圆座与真实非对称腰](results/R940-the-protected-beta-circular-arcs-can-be-kept-at-identical-material-labels-while-free-torsion-changes-the-entire-physical-mouth.md)。只保扫凹片所需一段弱圆，在四个原材料标处将支撑原函数的前两导归零。四标位置和分段弧长精确保留；对面弱弧的曲率半径已实际变为2.5691至5.9615。新全肩8192角采样焦.94387、曝光.06218、四标.88450。95个等曲率阈向量的最大方向空隙约2.03224弧度，初步满足辅助闭曲线的严格开条件；终口的36个不相容移相窗及整正帽仍待改变。
-
-[原整管扫圆座球](results/R940-the-true-transverse-beta-rim-has-complete-rolling-center-exposure-and-a-closed-thick-reflected-sphere-with-a-moving-circular-seat.md)已有闭C²球、reach≥.294、D₀<2.92、同相两号标距≥.8845及非恒像；负带与凹片全时同g。原−1/4至.42的末口在依该标保证宏的整窗均不容精确正径帽，[两镜长度证明](results/R940-two-complete-meridian-lengths-are-linear-in-the-physical-support-of-a-positive-cap-on-the-true-transverse-beta-rim.md)保留。
-
-[较强负带与球面条带排除](results/R940-a-stronger-negative-shoulder-on-the-same-swept-beta-waist-admits-opposite-numerical-meridian-budgets.md)。实腰与正帽的闭扫座球全时reach≥.294、D₀<2.9361、同相双号标距≥.8845且变像；两正供体可严格配平镜长。整个真实抛物口由相关特征胞给ω_y>−.002588。球面条带对所有D₀≤2.948334的反射正径帽要求a−C<.295523，真口却>.33707。全盘精确径g须改变入射数据或正帽符号结构；该门未给出1ppm下界。
-
-[按整口反选内供体的单座帽](results/R940-a-rim-calibrated-interior-donor-restores-the-physical-diameter-budget-of-the-one-seat-cap-and-its-spatial-rays-have-a-global-convex-dual.md)已有连续滚心2|X|<2.919605与两正图整网，最佳全Gram峰1.42690。新解析常测地曲率口的总挠率零点及全圈双足曝光均已严证。完整正帽可保镜径<2.920、半径张量>.29780、正流>.0003706，并在本口拼入具相同三喷的精确跨型径度量短领。同口十五面积严迫任意正径填盘H>2.32；原反射径内必须改入射口或加内负环。原保护扫座与全盘共同度量仍缺。
+[长回程双鞍](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)的水平平移标误 $>.75116$。原十五边闭合已由[四法球](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)排除；半转单盘的整相接缝与交叉法管见[GAPS](GAPS.md)。
 
 ## C exact jet extension
 
