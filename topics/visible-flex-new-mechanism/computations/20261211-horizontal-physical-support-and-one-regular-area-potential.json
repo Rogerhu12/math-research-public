@@ -142,5 +142,6 @@
   ],
   "potential_modes": 11,
   "hinge": 0.0005,
-  "radial_soft": 0.00015
+  "radial_soft": 0.00015,
+  "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation"
 }
