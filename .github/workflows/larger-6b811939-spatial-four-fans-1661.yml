@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=607ea7ef8230d698439f957ebe51047502875292
+          baseline=4ebf2e559bf9b7ed65a5480e3272a0982654e695
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,13 +26,13 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Certify the whole three-parameter platform region by two pairs of exits
+      - name: Certify independent broken paths through the limiting platform throat
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // A closed parameter cover for a simultaneous platform mark on each arm.
+          // Adaptive platform cover with a middle path and independent rays to its intersections.
           #include <bits/stdc++.h>
           using namespace std;
           using D=long double;
@@ -133,12 +133,43 @@ jobs:
              for(auto &p:set)if(p.q<10)for(auto&q:set)if(q.a<10&&test(p,q))ans.push_back({p,q});
              return ans;
            }
+          
+           vector<Point> inner;
+           D detour(V a,V b){
+             D c=(a-b).norm()/(2*R)+eps;
+             return c>=1?20:2*arc(c);
+           }
+           // One common branch (direct, or via an exit between any two prescribed sides)
+           // for each label and each subsegment of the middle path.
+           D via(Point l,Point r,const vector<Point>&side,bool q,D cap){
+             D best=20;
+             for(const Point &c:side){
+                D g=q?c.q:c.a;
+                if(g>=min(cap,best))continue;
+                D d=max((l.p-c.p).norm(),(r.p-c.p).norm())/(2*R)+eps;
+                if(d>=1||g+2*d>=min(cap,best)+eps)continue;
+                best=min(best,g+2*arc(d));
+             }
+             return best;
+           }
+           D cost(Point l,Point r,bool q){
+             D now=q?max(l.q,r.q):max(l.a,r.a);
+             D u=via(l,r,inner,q,now);
+             if(u>=now)return now;
+             return min(now,max(u,via(l,r,tail,q,now)));
+           }
+           bool middle(Point l,Point r,int d){
+             if(cost(l,r,true)+cost(l,r,false)<target-eps)return true;
+             if(!d)return false;
+             Point m=pt((l.p+r.p)*.5L);
+             return middle(m,r,d-1)&&middle(l,m,d-1);
+           }
            int run(int fine){
-             for(D z:{Z,.55L,.61L,.66L,.70L})for(int j=0;j<=35*fine;j++){
-               auto p=pt(outside(.18L+j*.02L/fine,z));
+             for(D z:{Z,.55L,.61L,.66L,.70L})for(int j=0;j<=47;j++){
+               auto p=pt(outside(.18L+j*.02L,z));
                if(min(p.a,p.q)<10)tail.push_back(p);
              }
-             auto finish=pairs(tail);if(finish.empty())return 1;
+             auto finish=pairs(tail);
              for(D z:{.33L,.38L,.42L,.45L,.48L,.50L,.53L}){
                if(z>2*R-.0001L)continue;
                D l=.60L+rt(R*R-sq(z-R))-.0002L;
@@ -149,21 +180,35 @@ jobs:
                }
              }
              auto start=pairs(core);if(start.empty())return 2;
-             for(D z:{Z,.54L,.62L,.50L,.46L,.42L,.40L})for(D y0:{1.1L,1.2L,1.0L,.9L,.8L,1.15L,1.25L,1.05L,.95L,.85L})for(int j=0;j<=10;j++){
+             for(D z:{Z,.55L,.61L,.51L,.46L})for(D y0:{1.16L,1.21L,1.26L,1.11L,1.06L,1.0L,.92L,.86L,.80L})for(int j=10;j>=0;j--){
                auto m=pt({.13L+.03L*j,-y0,z});
-               if(test(m,m)&&match(start,m)&&match(finish,m))return 0;
+               if(test(m,m)&&match(start,m)){
+                 if(match(finish,m))return 0;
+                 inner.push_back(m);
+               }
              }
-             return 3;
+             if(inner.empty())return 2;
+             for(D x0:{.68L,.65L,.71L,.62L,.74L,.59L,.77L,.80L}){
+                auto a=pt(outside(x0,Z));
+                if(!middle(a,a,0))continue;
+                for(D y0:{1.26L,1.21L,1.16L,1.31L}){
+                  auto b=pt({x0,-y0,Z});
+                  if(middle(b,a,6)&&middle(inner.front(),b,6))return 4;
+                }
+             }
+             return 1;
            }
           };
-          long long counts[11][5]{};
+          long long counts[10][5]{};
+          D xlo=4,xhi=0,ylo=4,yhi=0,rlo=4,rhi=0;
           void cover(D x,D X,D y,D Y,D r,D H,int d){
            Box b{x,X,y,Y,r,H};
            if(b.empty()){counts[d][0]++;return;}
-           int status=b.run(d>=5?2:1);
-           if(!status){counts[d][1]++;return;}
+           int status=b.run(1);
+           if(!status||status==4){counts[d][status==4?4:1]++;return;}
            counts[d][status+1]++;
-           if(d==7){
+           if(d==4){
+             xlo=min(xlo,x);xhi=max(xhi,X);ylo=min(ylo,y);yhi=max(yhi,Y);rlo=min(rlo,r);rhi=max(rhi,H);
              if(counts[d][status+1]<=6)cout<<setprecision(10)<<"candidate "<<status<<" "<<x<<" "<<X<<" "<<y<<" "<<Y<<" "<<r<<" "<<H<<endl;
              return;
            }
@@ -172,16 +217,17 @@ jobs:
             cover(a?xm:x,a?X:xm,c?ym:y,c?Y:ym,j?rm:r,j?H:rm,d+1);
           }
           int main(){
-           for(int k=0;k<12;k++){
-             for(int i=0;i<14;i++)for(int j=0;j<30;j++){
-                D x=.58L+.03L*i,y=.30L+.03L*j,r=.254L+.003L*k;
-                cover(x-eps,x+.03L+eps,y-eps,y+.03L+eps,r-eps,min(r+.003L+eps,.289856L),0);
+           for(int k=0;k<18;k++){
+             for(int i=0;i<17;i++)for(int j=0;j<36;j++){
+                D x=.58L+.025L*i,y=.30L+.025L*j,r=.254L+.002L*k;
+                cover(x-eps,x+.025L+eps,y-eps,y+.025L+eps,r-eps,min(r+.002L+eps,.289856L),0);
              }
              cout<<"control "<<k<<" "<<counts[0][1]<<endl;
            }
-           for(int d=0;d<=7;d++){
+           for(int d=0;d<=4;d++){
               cout<<"bounds "<<d;for(auto v:counts[d])cout<<" "<<v;cout<<endl;
            }
+           cout<<setprecision(12)<<"gap "<<xlo<<" "<<xhi<<" "<<ylo<<" "<<yhi<<" "<<rlo<<" "<<rhi<<endl;
           }
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
@@ -189,7 +235,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-platform-cover
+          name: spatial-intermediate-ray
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
