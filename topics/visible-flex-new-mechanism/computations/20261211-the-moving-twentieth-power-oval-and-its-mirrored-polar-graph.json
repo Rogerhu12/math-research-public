@@ -1,0 +1,162 @@
+{
+  "R": 0.296,
+  "nodes": 8192,
+  "filter": 0.413,
+  "scale": 2.335,
+  "na": 24,
+  "knots": [
+    0,
+    0.0017,
+    0.0055,
+    0.013,
+    0.021,
+    0.032,
+    0.048,
+    0.069,
+    0.105,
+    0.144,
+    0.193,
+    0.256,
+    0.335,
+    0.41,
+    0.5,
+    0.59,
+    0.67,
+    0.745,
+    0.816,
+    0.868,
+    0.916,
+    0.955,
+    0.985,
+    1
+  ],
+  "pole": [
+    1.518,
+    1.43,
+    1.4
+  ],
+  "ys": [
+    0.000035,
+    0.0002,
+    0.0134,
+    0.9993
+  ],
+  "xs": [
+    0.01,
+    0.42,
+    1.036,
+    1.421,
+    1.989
+  ],
+  "focus": 0.957,
+  "radius": 1.477,
+  "flow": 0.006,
+  "min_area": 0.6,
+  "literal": 0.0035,
+  "side": 1,
+  "cap_diam": 2.953,
+  "start_K": -0.25,
+  "base": 0.323,
+  "gap": 0.895,
+  "power": 10,
+  "motion": 0.0168,
+  "sources": [
+    {
+      "id": 16479036579,
+      "zip": "30b7ed1f81b48975ba132eddad8b74b310a150bff121babdcdd1a6fd984d420f",
+      "sha": "7312298929cdb2647b5c3280ec3e0fa6ec823ce52e48b3c926302f5c5242049d",
+      "input": "annulus/outline-1.npz"
+    }
+  ],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py"
+  ],
+  "min_height": 0.63,
+  "anchors": [],
+  "schedule": [
+    {
+      "angles": 45,
+      "off": [
+        0.185,
+        0.763
+      ],
+      "steps": 23,
+      "mu": 0.0014,
+      "metric": 1,
+      "excess": 0.8,
+      "limit": 0.1,
+      "bend": 1.3,
+      "outer": 3.2,
+      "star": 0.67,
+      "area": 1.4,
+      "focus": 0.935,
+      "min_area": 0.71,
+      "span_price": 2,
+      "contact": 5,
+      "phases": [
+        0
+      ],
+      "opposite": 4,
+      "center": 2
+    },
+    {
+      "angles": 43,
+      "off": [
+        0.121,
+        0.699
+      ],
+      "steps": 21,
+      "mu": 0.00019,
+      "metric": 1,
+      "excess": 2.7,
+      "limit": 0.051,
+      "bend": 2.8,
+      "outer": 4.3,
+      "star": 0.86,
+      "area": 1.9,
+      "focus": 0.968,
+      "min_area": 0.72,
+      "span_price": 9,
+      "contact": 14,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "opposite": 11,
+      "center": 5
+    },
+    {
+      "angles": 59,
+      "off": [
+        0.157,
+        0.432,
+        0.887
+      ],
+      "steps": 27,
+      "mu": 0.000066,
+      "metric": 1,
+      "excess": 5.9,
+      "limit": 0.025,
+      "bend": 4.8,
+      "outer": 6,
+      "star": 1.1,
+      "area": 1.92,
+      "focus": 0.971,
+      "min_area": 0.796,
+      "span_price": 16,
+      "contact": 31,
+      "phases": [
+        0,
+        0.5,
+        1
+      ],
+      "opposite": 27,
+      "center": 11
+    }
+  ]
+}
