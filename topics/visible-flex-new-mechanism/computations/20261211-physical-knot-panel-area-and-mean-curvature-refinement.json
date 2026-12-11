@@ -213,5 +213,6 @@
       32,
       32
     ]
-  ]
+  ],
+  "input_stage": "Returned physical fields with the first three knot-panel quadratures"
 }
