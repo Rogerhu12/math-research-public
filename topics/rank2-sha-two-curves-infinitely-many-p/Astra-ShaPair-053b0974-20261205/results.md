@@ -327,3 +327,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.532.** [A single integral disk function for the entire ramified trace tower](results/R57-532.md). 用对称多项式和不同指数在形式对数等距范围外计算点范数。未平均的点在每层都给一致化元，旧平凡迹则由同一条整数幂级数插值。它的三次项同时控制两奇偶，基本判别式处的导数正是规范类群和。
 
 - **R57.533.** [Dihedral action on the integral disk and the exact forced trace factor](results/R57-533.md). 存在整参数 w 使反射为取负，所有 qʳ 次循环位移恰为前 r+1 层极小多项式之积乘单位。旧平凡迹有形式 w(w²+q)L(w²)，且规范余切和等于 −2qL(−q)dw/(q+1)。
+
+- **R57.534.** [Order of the trace germ forced by the original Selmer dimensions](results/R57-534.md). 若经典剩余导数全零，局部迹消失阶的下界再提高两次。首项为五次且原 Ш[q] 非零时，必有三或四素因子的经典导数非零，原有理下降维数恰为四。
