@@ -734,3 +734,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [实盖内八标](notes/2026-12-11-an-eight-mark-orbit-inside-the-actual-lid-with-both-projected-radii-free.md) 内纬材料下界.88514，轴差反升至.89203；独谱.05240/.04813，主焦1.02368/1.01508。
 
 - A 在 .github/workflows/ 增加 global-foot-checks-of-the-sixteen-nonflat-extensions.yml，用于验证16块有正负高斯曲率的真实续接对所有旧足和新足的法球。
+
+[滚盘上的法高与三分量共架偏移](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)分类了连续相角的局部精确共度量。一般逐相法高在采到非零曲率处只能产生平度量；固定共架偏移在非零法高处分支要求 $\kappa(s)=K/(1+\gamma^2s^2)$。允许真正时变的切向与法向分量仍可改变补域。

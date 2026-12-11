@@ -40,7 +40,7 @@
 
 ## B global　卷盘与完整外壳
 
-[此前路线与实物](https://github.com/Rogerhu12/math-research-public/blob/2fc890c61903f89e26d13f8f861f3c3e58974ea4/topics/visible-flex-new-mechanism/HANDOFF.md)。[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)已得真实闭球。基物全时管至少 $.885$，回路必经的负曲率母线剪切和四个真实自由补面修正后仍 $>.88402148$、初径 $<8.840020$；同末两材号 $>2.84099,2.91737$，两位置由不同负脐选定，间距变 $>.0298$，故非恒像。共同度量已覆盖滚盘、Bour开指及相连旋转鞍扇。核射线全局钟的任共同误差 $>.99918749$；另一空间射线钟507个共地址的末谱误仍 $343.00977$。需改自由外壳和其材料延拓并补全域共同度量、冻结精化。
+[此前路线与实物](https://github.com/Rogerhu12/math-research-public/blob/2fc890c61903f89e26d13f8f861f3c3e58974ea4/topics/visible-flex-new-mechanism/HANDOFF.md)。[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)已得真实闭球。基物全时管至少 $.885$，回路必经的负曲率母线剪切和四个真实自由补面修正后仍 $>.88402148$、初径 $<8.840020$；同末两材号 $>2.84099,2.91737$，两位置由不同负脐选定，间距变 $>.0298$，故非恒像。共同度量已覆盖滚盘、Bour开指及相连旋转鞍扇。核射线全局钟的任共同误差 $>.99918749$；四步物的第二空间钟也严有 $\varepsilon>.82855210$。[滚盘上的法高与三分量共架偏移](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)在曲段给出平度量或显式第二展开片。自由壳仍须合解随相切、法分量与全盘标记并冻结精化。
 
 [长回程双鞍](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)的水平平移标误 $>.75116$。原十五边闭合已由[四法球](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)排除；半转单盘的整相接缝与交叉法管见[GAPS](GAPS.md)。
 
