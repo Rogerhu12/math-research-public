@@ -163,3 +163,17 @@ Archive 16554000457 SHA-256 ef8d6e1cbb6f8d371f8b03587f112f7229304c1b840d94e747c4
 The last row uses a different spatial grid. Its worst pair is $t=1/3,5/8$ at $v=.101736$, $\phi=.30408213$. The full arithmetic-mean price reaches .38519103. Minimum cylinder margin .0372061 and initial radius 1.4887762 do not remove the focal failure. The last gap is .89886994 and $K_p=1.21128739$. A low-order interpolation of the coefficient arrays in the rotating physical chart does not transport their material angular modes. This experiment is a failed continuous extension, despite improvement at exactly the three times used by the solve.
 
 Archive 16552596238 SHA-256 55253ce17df34d5801b4921f9c9c6e67c3726eda816f1280792fbf0918c70ce4. star-0.npz SHA-256 87e8ffc51ab7dac1bc18ac3eea98df195805afec3e60684b175dbf5c7d7cecab, star-1.npz SHA-256 cb4cb4ba32234fdfe5f1d021db31927a38550bf4b0c86c55afc86ee1a07d5a40.
+
+## Five physical time controls and comparisons against the actual initial form
+
+[The five-control calculation](https://github.com/Rogerhu12/math-research-public/blob/06fc8075af999bf3413b87d6e398b2ccb9d6bbcf/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/06fc8075af999bf3413b87d6e398b2ccb9d6bbcf/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48833755257 uses the actual full 42-step family with 14 waist coefficients varying in time. It inserts two additional physical time controls, frees the common pole determinant and uses the end-pair spectral formula on edges from the actual initial surface to all the other training clocks. The clock $5/26$ detected above enters both solve grids. The 5,738 variables include the initial map. Directional discrepancies in the two tests were below $1.83\cdot10^{-6}$ and $1.11\cdot10^{-7}$ at their best step sizes.
+
+| additional steps | verification clocks | endpoint price | unrestricted sampled price | mean Gram error | scaled curvature | minimum cylinder margin |
+|---:|---:|---:|---:|---:|---:|---:|
+|16|37|.01785535|.03898369|.05019628|1.053952|−.183788|
+|39|37|.01495006|.03389995|.04420177|1.160746|.040804|
+|39|53|.01498971|.03416485|.04429146|1.158051|.038154|
+
+On the last check the worst pair now involves $11/52$ and 1 at $v=.200661$, material angle 3.01761141. The largest focal ratio occurs at $t=45/52$, $v=.004$, physical angle 3.94517151. The initial radius reaches 1.48837881. The gap is .89928497 and $K_p=1.27498411$. The initial-to-terminal comparison improved but the full price exceeds that of the 42-step input. Updating the physical coefficients in a rotating frame at five spline controls has not resolved their variation in material coordinates.
+
+Archive 16554391663 SHA-256 bd0c25c31b8a14a1d7aeb90a28033a3478ce25b18057c1b2cb53b09d0fd6b21e. star-0.npz SHA-256 365a73995070d420e2fdaccb4381d6afa9c1ea95f3c7703d13e3a15cdebf3e39, star-1.npz SHA-256 ecad0d4dcdabd024a54e1860ee3631d25b9e46885a55975cd25b2e5405edf976.

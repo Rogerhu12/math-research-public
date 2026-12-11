@@ -510,3 +510,5 @@
 - 2026-12-11 17:55:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真端物再100步](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#refined-parity-and-four-inserted-knots-on-the-paired-equations) 插四结、提高双奇偶频后极喷K=.926249，独网6.781/6.581ppm，焦.963286，端差.90189488。
 
 - 2026-12-11 17:55:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。
+
+- 2026-12-11 17:57:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。
