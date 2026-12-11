@@ -579,3 +579,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1871. An initial hard distance above 3.04 and a terminal chord below 1.08 rule out the low placement even with arbitrary free shoulders and saddle rim clocks.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1825. The elevated hard geometry forbids a ball star kernel at every centre throughout the normalized radius range, so its free shoulders require a more general full-tube construction.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1850. Both full 48-step integral-constrained budgets returned. Independent whole-movie Gram, curvature and integral checks fail the target. All preflight failures and exact completed states are retained.
