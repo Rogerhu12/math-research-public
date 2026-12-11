@@ -93,7 +93,16 @@ def cap_lip(rows):
                2*q(a['radius'])*norm(a['quadratic'])*norm(a['normal']) for a in rows)
 
 def main(registered,cylinder,times,r,field,output,retained=None):
-    if retained is not None:return exchange(registered,cylinder,times,r,field,output,retained)
+    if retained is not None:
+        match=list(retained.parent.rglob('coupled-focal-chord-cylinder-and-metric-corrections-on-the-four-returned-fifth-sphere-layers.json'))
+        if not match:
+            from pathlib import Path as SystemPath
+            import os
+            root=SystemPath(os.environ.get('GITHUB_WORKSPACE','.'))/'auxiliary'
+            match=list(root.rglob('coupled-focal-chord-cylinder-and-metric-corrections-on-the-four-returned-fifth-sphere-layers.json'))
+        if len(match)>1:raise ValueError('ambiguous coupled physical parent')
+        if match:return continue_nine(registered,cylinder,r,field,output,retained,match[0])
+        return exchange(registered,cylinder,times,r,field,output,retained)
     times=np.asarray(times);audit=np.unique(np.r_[times,(times[:-1]+times[1:])/2])
     def mesh(n,m,offset):
         yy,vv=np.meshgrid(np.unique(np.r_[.001,.012,.065,.125,.42,.715,.954,.988,.9974,
@@ -283,3 +292,137 @@ def exchange(registered,cylinder,times,r,field,output,physical_archive):
     pp=path.with_name('independent-new-spacetime-fifth-cap-geometric-exchange.json')
     pp.write_text(json.dumps(dict(sections=test,sites=q.tolist())))
     print('OTHER TIME AND MATERIAL GRID AFTER COUPLED FIFTH CONTACTS',np.max(np.asarray(test)[:,1:],axis=0).tolist(),flush=True)
+
+def pair_loaded_rows(z,A,field,r,initial):
+    # A unit chord direction in the real upper sheet, with its reflected endpoint pulled back.
+    n=len(z);out=[];wheres=[];X=z[:,0]
+    def make(kind,i,N,w,b,L,U):
+        x=X[i];d=min(w*r,.94*(x[2]-field.H))
+        if initial:d=min(d,.94*(field.L[0]-np.linalg.norm(x)))
+        if d<=.00025*r:return
+        row=dict(kind=kind,center=x.tolist(),radius=float(d),normal=N.tolist(),
+                 shift=(d*b).tolist(),linear=L.tolist(),quadratic=(U/r).tolist(),
+                 site=int(i),raw_peak=float(A['dscore'][i]))
+        cap=cap_lip([row]);parts=1
+        while cap/parts>=Fraction(1,2):parts*=2
+        out.append(scale_rows([row],1/parts))
+    order=np.argsort(-A['dscore']);used=[];zero=np.zeros(3);O=np.zeros((3,3))
+    for i in order:
+        j=int(A['endpoint'][i]);j0=j%n
+        if j0==i and not j>=n:raise ValueError('identical foot')
+        x=X[i];d=A['space'][j]-x;ell=np.linalg.norm(d);v=d/ell;N=A['N'][i]
+        sig=1. if v@N>=0 else -1.;nv=v@N;tan=v-nv*N
+        if any(np.linalg.norm(x-u)<.09*r and np.linalg.norm(A['space'][j]-vv)<.09*r for u,vv in used):continue
+        if len(used)>=5:break
+        used.append((x,A['space'][j]));wheres.append(dict(i=int(i),j=j0,mirror=bool(j>=n),
+          ratio=float(A['dscore'][i]),chord_length=ell,normal_dot=nv,
+          upper_heights=[float(X[i,2]-field.H),float(X[j0,2]-field.H)],
+          ball_clearance=[float(field.L[0]-np.linalg.norm(X[k])) for k in (i,j0)]))
+        # Negative directional derivative for d = Xq-Xp. The change at p is the
+        # negative of the one at q; normals and vectors at a reflected q use SIG.
+        gp=sig*N-2*abs(nv)*v;uq=SIG if j>=n else np.ones(3);Nt=A['N'][j0]
+        tangent=tan/max(1e-15,np.linalg.norm(tan))
+        for width in (.72,2.3):
+            make('foot',i,N,width,.045*gp,O,O)
+            make('other',j0,Nt,width,-.045*gp*uq,O,O)
+            # Tilt n towards -sgn(n.d) times the tangential part of d at this foot.
+            make('tilt',i,N,width,zero,.14*sig*np.outer(N,tangent),O)
+            make('curved',i,N,width,zero,O,-.32*sig*np.outer(tangent,tangent))
+            make('stretch',i,N,width,zero,.10*np.outer(tangent,tangent),O)
+    # Curvature and all spectral eigenvectors stay available as joint directions.
+    for width in (.85,2.):
+        candidates=make_rows(z,A,field,r,initial,width)
+        for kind in ('focal','gram'):
+            group=[v for v in candidates if v['kind']==kind]
+            if not group:continue
+            parts=1
+            while cap_lip(group)/parts>=Fraction(1,2):parts*=2
+            out.append(scale_rows(group,1./parts))
+    return out,wheres
+
+def continue_nine(registered,cylinder,r,field,output,physical_archive,last):
+    from scipy.optimize import linprog
+    from scipy.sparse import csr_matrix
+    main=json.loads(physical_archive.read_text());prefix0=main['accepted_world_layers']
+    old=json.loads(last.read_text());prefix1=old['accepted_world_layers']
+    if len(prefix0)!=4 or len(prefix1)!=5:raise ValueError('nine complete old layers required')
+    ed=json.loads((last.parent/'independent-new-spacetime-fifth-cap-geometric-exchange.json').read_text())
+    mid=json.loads((physical_archive.parent/'independent-spacetime-sites-after-broad-fifth-sphere-world-repairs.json').read_text())
+    vv=np.asarray(ed['sections']);times=np.unique(np.r_[old['times'],vv[np.argsort(vv[:,1:],axis=0)[-2:].ravel(),0]])
+    sites=np.unique(np.vstack((main['material'],mid['sites'],ed['sites'])),axis=0)
+    def base(t,p):
+        z=registered(float(t),p)
+        for a in prefix0:z=interpolate_layer(z,t,main['times'],a)
+        for a in prefix1:z=interpolate_layer(z,t,old['times'],a)
+        return z
+    Z=[base(t,sites) for t in times];cy=[cylinder(float(t),sites) for t in times]
+    def scan(zz):
+        g=[measures(q,zz[0],r,c,True) for q,c in zip(zz,cy)];return np.stack([v[0] for v in g]),[v[1] for v in g]
+    score,info=scan(Z);peak=score.max(0);initial=peak.copy();layers=[];trials=[];provenance=[];hot=[set() for _ in times]
+    path=Path(output)/'joint-two-foot-and-focal-world-changes-on-the-nine-restored-fifth-sphere-layers.json'
+    def save():
+        f=path.with_suffix('.tmp');f.write_text(json.dumps(dict(times=times.tolist(),actual=peak.tolist(),initial=initial.tolist(),
+           accepted_world_layers=layers,checks=trials,contact_pairs=provenance),separators=(',',':')));f.replace(path)
+    def merit(v):return max(v[1]-1,v[2]-1,3*v[3])+.26*(max(0,v[1]-1)+max(0,v[2]-1))+ .03*v[0]+.5*max(0,v[3])
+    print('ACTUAL NINE LAYERS ON THREE MEASURED MATERIAL GRIDS',sites.shape,len(times),peak.tolist(),flush=True);save()
+    for epoch in range(6):
+        prepared=[];st=0
+        for j,(z,a) in enumerate(zip(Z,info)):
+            dirs,loc=pair_loaded_rows(z,a,field,r,j==0)
+            for v in loc:
+                v['p']=sites[v['i']].tolist();v['q']=sites[v['j']].tolist()
+            if epoch==0 and loc and loc[0]['ratio']>1.:
+                print('ACTUAL TWO-FOOT LOCATION',float(times[j]),loc[0],flush=True)
+            provenance.append(dict(t=float(times[j]),epoch=epoch,pairs=loc))
+            ci=int(np.argmin(abs(sites-np.asarray(a['where']['material'])).sum(axis=1)))
+            idx=set(hot[j]);idx.add(ci)
+            for s in ('focal','dscore','gram_error'):idx.update(np.argsort(-a[s])[:16].tolist())
+            for v in loc:idx.update((v['i'],v['j']))
+            ix=np.array(sorted(idx),int);en=a['endpoint'][ix];sg=np.sign(((a['space'][en]-z[ix,0])*a['N'][ix]).sum(1))
+            args=(a,ix,en,sg,cylinder(float(times[j]),sites[[ci]]),[ci],r)
+            v=active_signature(z,Z[0],*args)
+            deriv=[displacement(z,d) for d in dirs]
+            tag=np.repeat([0,1,2,3],[2*len(ix),2*len(ix),len(ix),1])
+            prepared.append((st,dirs,deriv,args,v,tag));st+=len(dirs)
+        rr=[];cc=[];dat=[];rhs=[];eps=1e-5;nv=st
+        for j,(st,dirs,der,args,v,tag) in enumerate(prepared):
+            offset=len(rhs);z=Z[j]
+            def column(index,values):
+                nz=np.flatnonzero(values);rr.extend(offset+nz);cc.extend([index]*len(nz));dat.extend(values[nz])
+            for i,d in enumerate(der):
+                column(st+i,(active_signature(z+eps*d,Z[0],*args)-active_signature(z-eps*d,Z[0],*args))/(2*eps))
+            for i,d in enumerate(prepared[0][2]):
+                column(i,(active_signature(z,Z[0]+eps*d,*args)-active_signature(z,Z[0]-eps*d,*args))/(2*eps))
+            rr.extend(offset+np.arange(len(v)));cc.extend(nv+tag);dat.extend([-1.]*len(v));rhs.extend(-v)
+            rr.extend([len(rhs)]*len(dirs));cc.extend(st+np.arange(len(dirs)));dat.extend([1.]*len(dirs));rhs.append(1.)
+        for k,w,off in ((1,1.,1.),(2,1.,1.),(3,3.,0.)):
+            rr.extend([len(rhs)]*2);cc.extend([nv+k,nv+4]);dat.extend([w,-1]);rhs.append(w*off)
+        a=csr_matrix((dat,(rr,cc)),shape=(len(rhs),nv+5))
+        lp=linprog(np.r_[np.full(nv,2e-8),.03,.26,.26,.5,1.],A_ub=a,b_ub=rhs,
+           bounds=[(0,1)]*nv+[(0,None),(1,None),(1,None),(0,None),(0,None)],method='highs')
+        if not lp.success:trials.append(dict(lp=lp.message));save();break
+        bank=[]
+        for st,ds,*_ in prepared:
+            bank.append([row for i,d in enumerate(ds) if lp.x[st+i]>1e-10 for row in scale_rows(d,min(1.,lp.x[st+i]))])
+        if max(map(cap_lip,bank))>=Fraction(3,4):raise ArithmeticError('global slope bound')
+        dz=[displacement(z,rows) for z,rows in zip(Z,bank)];yes=False
+        for k in range(6):
+            gain=2.**-k;trial=[z+gain*d for z,d in zip(Z,dz)];pp,ii=scan(trial);v=pp.max(0)
+            trials.append(dict(epoch=epoch,gain=gain,scores=v.tolist()))
+            for j,a in enumerate(ii):
+                for name in ('focal','dscore','gram_error'):hot[j].update(np.argsort(-a[name])[:3].tolist())
+            if merit(v)<merit(peak)-1e-7 and v[0]<initial[0]+.006:
+                layers.append(dict(times=times.tolist(),gain=gain,knots=bank));Z=trial;score,info,peak=pp,ii,v;yes=True
+                print('ATTAINED PAIRED SHAPE OF THE TWO ACTUAL FEET',len(layers),v.tolist(),flush=True);break
+        save()
+        if not yes and epoch>=1:break
+    if layers:
+        y,u=np.meshgrid(np.unique(np.r_[.00093,.011,.119,.47,.875,.962,.9987,(np.arange(27)+.339)/27]),(np.arange(59)+.741)/59,indexing='ij')
+        q=np.vstack([np.c_[y.ravel(),u.ravel()],[1.,0.]]);first=None;vals=[]
+        for t in np.unique(np.r_[np.linspace(0.,1.,23),(times[:-1]+times[1:])*.5]):
+            z=base(t,q)
+            for v in layers:z=interpolate_layer(z,t,times,v)
+            if first is None:first=z
+            vals.append([float(t),*measures(z,first,r,cylinder(float(t),q)).tolist()])
+        path.with_name('distinct-material-and-time-pairs-on-the-attained-paired-foot-world.json').write_text(json.dumps(dict(sites=q.tolist(),price=vals)))
+        print('DISTINCT TWO-FOOT AND TIME TEST',np.max(np.array(vals)[:,1:],axis=0).tolist(),flush=True)
