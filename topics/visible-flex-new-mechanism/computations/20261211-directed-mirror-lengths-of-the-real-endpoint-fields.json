@@ -35,18 +35,17 @@
   "outer": 1.4895,
   "sources": [
     {
-      "id": 16502170053,
-      "zip": "eb3275ecf6b3bd0355ec8ad9ffe61755bbab67bb36c4d687224d2b4bd7afd4dd",
-      "sha": "9f1e2c5844eaa87e01a8698030dc6cf008087c8a535fc8d4f5a7abe7b8bbc045",
-      "input": "annulus/actual-mirror-profile.npz"
+      "id": 16503360048,
+      "zip": "d7c241166f0884d09bcf64ef2593d8007a17589ca9c371b99811d14970bae23b",
+      "sha": "0f78229c1fdc0d1eca613a95a952d71a42bf3892b3cb64a92c5a925cf4b06173",
+      "input": "annulus/four-geometry-1.npz"
     }
   ],
   "hinge": 0.0005,
   "radial_soft": 0.00015,
-  "continuation": "Use the proven directed endpoint length enclosures of run 48747650639. Do not repeat any endpoint integral. On the 16 actual affine support segments, integrate the exact squared velocity differences as rational polynomials and enclose the entire time interval by convexity and the second derivative upper bound.",
+  "continuation": "Use both literal mirror curves on all 33 newly returned repaired physical supports. Enclose the 66 full lengths by directed Simpson intervals, then carry the same length bounds to all 32 complete time slabs using exact rational squared derivative differences. The previous uncorrected endpoint estimates are not transferred.",
   "polar_cutoff": 0.09,
   "precision": 192,
-  "subdivisions": 128,
-  "directed_endpoint_error": "0.000000000006064",
-  "continuous_only": true
+  "subdivisions": 168,
+  "repaired": true
 }
