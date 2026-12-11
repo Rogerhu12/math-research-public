@@ -1,0 +1,20 @@
+--- a/polar_barrier.py
++++ b/polar_barrier.py
+@@ -114,7 +114,7 @@
+     Z16=g.L*st[2]
+     if part==4:
+         data=b.field_at(states[2048],ar('3.2'))
+-        n=8192;dq=A.pi()/n;rows=[]
++        n=4096;dq=A.pi()/n;rows=[]
+         for j in range(n):
+             q=g.hull(j*dq,(j+1)*dq);h=b.harmonics(q)
+             U=b.point(data,h,1,0)
+@@ -128,7 +128,7 @@
+             ts=max(g.absolute(X[2]/v) for X in V)*scale
+             ss=max(g.absolute((w[2]-vq*y[2]/v)/sq(v)) for y,w in zip(V,W))*scale
+             rows.append((kg,one-sq(ts),kg*(one-sq(ts))-ss,nz2))
+-        out=[min(g.lo(v) for v in col) for col in zip(*rows)]
++        out=margins(rows)
+         save(dict(part=part,boxes=n,minima=list(map(str,out)),passed=all(x>0 for x in out)));return
+     refs=[2048,2272,2592,3456,10240]
+     start,end=refs[part:part+2];lo=[A(100)]*6;ct=0;bad=[];depthMax=0
