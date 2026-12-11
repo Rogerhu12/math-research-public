@@ -329,3 +329,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 同一真实环带两入射口的整圈副法向逆](results/R634-simultaneous-binormal-inverses-at-both-genuine-incoming-curves.md)，固定原双根间度量，任意近的一张真实环带可同时在南北两入射口取得整角有界逆，缩层极限不退化。
 
 - **已证明** [R634 同一环带同一对正肩上的全阶有限可控性](results/R634-one-physical-body-and-one-pair-of-radial-layers-for-all-finite-angular-tests.md)，自由度仅取两处真正径向度量的内部变化，长度与终端球冠不动。任意有限阶的全部三重 Fourier 失配和两个极高在同一实际基点局部独立可调。
+
+- **已证明** [R634 一个真实正肩的径向变化恢复全部常斜率括号](results/R634-recovering-an-entire-family-of-radial-variations-from-one-physical-profile.md)，只用内部保长度保半径的径向变化，连续曲率的一个实际剖面迫使末圈湮灭子消去所有常斜率迭代括号。
