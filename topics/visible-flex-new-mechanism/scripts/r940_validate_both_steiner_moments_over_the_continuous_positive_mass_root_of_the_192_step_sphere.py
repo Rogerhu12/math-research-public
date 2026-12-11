@@ -67,7 +67,7 @@ def fit_params(l,W,A,D,H,B):
         n=max(144,int(np.ceil(np.log(4*np.pi*8*m/(1-np.exp(-rr))*4*nt*nb/0.0008)/rr)))
         n=16*((n+15)//16)
         if rho is None or n<rho[0]:rho=(n,rr,m)
-    assert rho and max(nt,nb)<=100 and rho[0]<=2800
+    assert rho and max(nt,nb)<=100 and rho[0]<=4000
     n,rr,mm=rho
     # A conservative uniform bound from 3e-12 in all six real inputs, two length-n summations and rounded Fejer weights.
     f0=complex_bound(l,W,A,0,0,A)
@@ -110,29 +110,31 @@ def main():
         j,l,h,mid,dz=a[:5];b=add['new_halfwidth']+abs(dz)*(h-l)/2+2e-10
         cov.append((int(j),l,h,mid-b,mid+b))
     assert len(cov)==130 and not add['open']
-    B=q['scalar_box'];assert max(max(abs(x[3]),abs(x[4])) for x in cov)<B
+    assert q['local_scalar_pad']>0
     state={};small=[];model={};glob=[100.,0.,0.]
     for j in range(16):
-        X=z[:,:,j];T=z[:,:,j+1]-X
+        lo=min(x[3] for x in cov if x[0]==j);hi=max(x[4] for x in cov if x[0]==j)
+        center=(lo+hi)/2;B=(hi-lo)/2+q['local_scalar_pad'];X=z[:,:,j]+center*V;T=z[:,:,j+1]-z[:,:,j]
         lv=np.array([limits(x+b*V,96) for x in (X,X+T) for b in (-B,B)])
         l,W,A=lv[:,0].min(),lv[:,1].max(),lv[:,2].max()
         nt,nb,n,er,l,W,A=fit_params(l,W,A,limits(T,96),coefBH,B)
+        print('ACTUAL PARAMETER RECTANGLE',j,lo,hi,l,W,A,nt,nb,n,er,flush=True)
         G=fields(X,n);D=fields(T,n);H=fields(V,n);wt=fejer(n)
         tx=np.array([sm((1+(arb.pi()*(2*k+1)/(2*nt)).cos())/2) for k in range(nt)])
         by=np.array([sm(dy(B)*(arb.pi()*(2*k+1)/(2*nb)).cos()) for k in range(nb)])
         val=integrate(G,D,H,tx,by,wt);del G,D,H
-        co=[fit(val[:,:,k],nt,nb) for k in (0,1)];model[j]=(co,er,W,A);state['A'+str(j)],state['M'+str(j)]=co;state['err'+str(j)]=er
+        co=[fit(val[:,:,k],nt,nb) for k in (0,1)];model[j]=(co,er,W,A,center,B);state['scalar_axis'+str(j)]=[center,B];state['A'+str(j)],state['M'+str(j)]=co;state['err'+str(j)]=er
         glob=[min(glob[0],l),max(glob[1],W),max(glob[2],A)]
         print('TRUE TWO-PARAMETER MOMENT EXTENSION',j,n,nt,nb,er,l,W,A,flush=True)
         np.savez_compressed(out/'area-and-total-mean-polynomials-on-the-whole-positive-mass-corridor.npz',scalar_box=B,**state)
-    co,err,_,_=model[0];Aref,Mref=[bound(p,err,0.,0.,0.,0.,B) for p in co]
+    co,err,_,_,center,B=model[0];Aref,Mref=[bound(p,err,0.,-center,0.,0.,B) for p in co]
     ref=(Mref[0]**2-4*np.pi*Aref[1]-1e-7,Mref[1]**2-4*np.pi*Aref[0]+1e-7);assert ref[0]>0
     for j,l,h,lo,hi in cov:
-        co,er,W,C=model[j];xx=np.linspace(l,h,1+max(1,int(np.ceil((h-l)/q['time_width']))))
+        co,er,W,C,center,B=model[j];xx=np.linspace(l,h,1+max(1,int(np.ceil((h-l)/q['time_width']))))
         yy=np.linspace(lo,hi,1+max(1,int(np.ceil((hi-lo)/q['beta_width']))))
         for a,b in zip(xx,xx[1:]):
             for c,d in zip(yy,yy[1:]):
-                A,M=[bound(p,er,(a+b)/2,(c+d)/2,(b-a)/2+1e-12,(d-c)/2+1e-12,B) for p in co]
+                A,M=[bound(p,er,(a+b)/2,(c+d)/2-center,(b-a)/2+1e-12,(d-c)/2+1e-12,B) for p in co]
                 excess=(M[0]**2-4*np.pi*A[1]-1e-7,M[1]**2-4*np.pi*A[0]+1e-7);assert M[0]>0
                 if excess[0]<=0:
                     small.append([j,a,b,c,d,*excess,0.,0.,0.,0.,-1e5]);continue
