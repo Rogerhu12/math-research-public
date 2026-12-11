@@ -319,3 +319,5 @@
 - [R2182](results/R2182-eliminating-all-time-sections-against-a-common-gram-field.md) The initial position can use the same complete radial space as each moving position by a shared positive Gram solve. Six designs measured against their actual initial forms range from .670315 to 1.216965 ppb.
 
 - [R2092](results/R2092-optimizing-signed-annulus-capacity-on-the-two-exact-repaired-cap-rims.md) finds two material fields whose independent signed load/capacity ratios are 1.87790 and 1.78228 for the R2052 caps and R2016 incoming data. Both stay above 1.74 after the sampled conormal allowance. This is numerical evidence against this particular bounded-curvature connector.
+
+- [R2186](results/R2186-fitting-common-initial-directions-by-their-normal-content.md) With 289 to 506 shape directions and 8 to 18 clocks, the six independent peak readings are .411 to .598 ppb and all occur at the final time. The 18-clock design misses the original curvature budget.
