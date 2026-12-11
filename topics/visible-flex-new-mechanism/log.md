@@ -208,3 +208,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-regular-polar-potential-with-free-area.yml、analytic-oval-fixed-metric-polar-ball-area.yml、analytic-oval-fixed-metric-pole-obstruction.yml，用于修正面积势的人工三阶限制并承接真数组，另以精确极点系数和完整极盘面积检查旧共同张量的 reach 相容性。
 
 - A [旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
+
+- A 在 .github/workflows/ 增加 analytic-oval-compatible-polar-tensor-and-physical-family.yml，用于把旧极点的共同曲率改到可行值，以正则二阶张量修正与全时精确 Hessian 行列式承接真实 cubic 数组。
