@@ -108,3 +108,24 @@ The 17 previously certified values are used directly. The [continuous calculatio
 `17e53608a279c7881c252855419fbf84adbf0b40e439c06ad176db885753333c`.
 
 The output `continuous-actual-meridians.json` has SHA-256 `6b09c0ebea7df09468b485519ae4fee53ab680322150cb0d8be5a3a669b07339`.
+
+## Closed embedded physical family on the complete sixteen slabs
+
+For this particular interpolation the horizontal radius $h+h_{aa}$ is strictly positive throughout $u<1$. This is an all-angle, all-height and all-time enclosure, not a check at the mirror points alone.
+
+Write $r=1-u$ and $\ell=\pi/2$. With $e_0(u)=10r^3-15r^4+6r^5$, $e_2(u)=u^2r^3/2$, $p_1(r)=r-6r^3+8r^4-3r^5$, and the stored support spline $b$, the radius is
+\[
+ \rho_t(a)e_0(u)+P\ell p_1(r)+b+b_{aa}
+ -K_0(H\ell)^2 e^{-18u} e_2(u)(\rho_t+(\rho_t)_{aa}).
+\]
+Here $P=1.08$, $H=1.424$ and $K_0=-1/4$. All angular polynomials are evaluated in $x=\cos(2a)$ by the exact Chebyshev recurrence. On the last knot span both the polynomial part and the coefficient of the exponential are divided by $r$ exactly, including the endpoint limit. On each knot span the two polynomials are transformed to tensor-product Bernstein form on the entire radial and angular domain. The conversion is rational except for the directed factors $\pi/2$ and $(\pi/2)^2$. De Casteljau subdivision and directed interval evaluation of the exponential certify a positive lower bound on every box.
+
+Run 48748462105 covered all 289 physical field and span pairs with 3,397 visited boxes, maximum subdivision depth four and zero unverified boxes. The minimum certified lower bound in the just specified scaling exceeds $0.00020553$. The radius depends affinely on the physical interpolation clock, so the complete slabs inherit positivity.
+
+This proves that every section before the pole is a regular strictly convex simple oval. Strict increase in height separates the sections. At the pole the horizontal position equals $P\ell r n(a)+O_2(r^3)$, and the height equals $H-H\ell^2r^2/2+O(r^4)$. Thus the pole is an embedded $C^2$ graph with a common limiting tangent plane. Reflection at $u=0$ is $C^2$ by the waist jets. These are connected closed embedded spheres, continuous in spatial $C^2$ over the full interval. The waist has $K=K_0<0$ exactly, so the [saddle-sign image criterion](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) gives a genuine unmarked difference between the endpoint images.
+
+The [convexity source](https://github.com/Rogerhu12/math-research-public/blob/c330e361156a59db4d95967674b24c0ce5c388d2/topics/visible-flex-new-mechanism/scripts/r940_certify_horizontal_convexity_and_measure_the_real_geometry_of_the_sixteen_corrected_cap_segments.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c330e361156a59db4d95967674b24c0ce5c388d2/topics/visible-flex-new-mechanism/computations/20261211-actual-horizontal-convexity-of-all-corrected-axis-fields.json) produce artifact 16501587431 with archive SHA-256
+
+`83608d519ca02b2769658bc7ef791d35a0f2968a232e1b662cb4ef76f45b8445`.
+
+The complete cover record `actual-horizontal-convexity.json` has SHA-256 `150a3321783ce4b07b8bae92d8bcfef47eac25f5044fac40c704368821d2e235`.
