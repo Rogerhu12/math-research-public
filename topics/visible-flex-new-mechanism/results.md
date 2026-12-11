@@ -416,3 +416,5 @@
 - R940 已证明 [不依赖度量的异像](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) 中心反演与水平镜下，严格负K的凸腰唯一。任两时闭补即使非径、近似也不全等；双签.895仅用两端腰标。
 
 - R940 已证明 [水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
+
+- R940 已证明 [实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 19326 盒覆整域；C²、初径<2.96、厚度≥.296、双签材幅≥.895、真异像同物成立。仍缺同g和加密。
