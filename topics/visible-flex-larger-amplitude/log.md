@@ -391,3 +391,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1745. gives the new exact upper placement and a two-layer material witness above .70. A compatible compact return still has to be built.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1744. Proved local curvature-coordinate independence and unrestricted relative Codazzi gluing on the realized spheres, developed two-angle waist and polar germs, and recorded the first full two-ended meridional control transfers.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1770. Eliminated the curvature condition for a single travelling angular height on both closed rotational metrics.

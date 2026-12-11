@@ -308,3 +308,5 @@
 - [R1745](results/R1745-an-earlier-closest-phase-and-shorter-approach-to-each-upper-disk.md) realizes a revised upper registration on the exact open disk, with full Euclidean material discrepancy above .70, image discrepancy above .12, signed tube through .285 and planar platforms of radius .03. See the [whole-body support scan](notes/2026-12-11-r1745-moving-platforms-and-diameter-support.md).
 
 - [R1744](results/R1744-two-curvature-coordinates-and-relative-control-without-mirrors.md) Two intrinsic curvature coordinates remove all local Killing obstructions on the four real metrics. A local differential stress projector and nonsymmetric turning waists and polar caps supply relative Codazzi controls. Four two-ended physical tests isolate the remaining middle Gauss error.
+
+- [R1770](results/R1770-one-moving-angular-phase-without-a-curvature-test.md) A mean plus one nontrivial harmonic of order j cannot give a height on a sphere (j≥2) or torus (j≥1) with |r_s|<j, even with changing phase and no bound on r r_ss. Also excludes one such half squared distance on the sphere.

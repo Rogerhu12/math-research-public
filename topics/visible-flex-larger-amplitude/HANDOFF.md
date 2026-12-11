@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: bfe35dff6fbab867f48ba3c65a9a89411cdf3086
+Latest README comparison: d746c66410d795b492bdac6f960e13af2ffa2914
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1068e427ed5d66d1b2013d3a3aaea6f9534e6f08/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -43,3 +43,5 @@ Latest README comparison: bfe35dff6fbab867f48ba3c65a9a89411cdf3086
 [R1745](results/R1745-an-earlier-closest-phase-and-shorter-approach-to-each-upper-disk.md) realizes a revised upper registration on the exact open disk, with full Euclidean material discrepancy above .70, image discrepancy above .12, signed tube through .285 and planar platforms of radius .03. See the [whole-body support scan](notes/2026-12-11-r1745-moving-platforms-and-diameter-support.md).
 
 [R1744](results/R1744-two-curvature-coordinates-and-relative-control-without-mirrors.md) Two intrinsic curvature coordinates remove all local Killing obstructions on the four real metrics. A local differential stress projector and nonsymmetric turning waists and polar caps supply relative Codazzi controls. Four two-ended physical tests isolate the remaining middle Gauss error.
+
+[R1770](results/R1770-one-moving-angular-phase-without-a-curvature-test.md) A mean plus one nontrivial harmonic of order j cannot give a height on a sphere (j≥2) or torus (j≥1) with |r_s|<j, even with changing phase and no bound on r r_ss. Also excludes one such half squared distance on the sphere.
