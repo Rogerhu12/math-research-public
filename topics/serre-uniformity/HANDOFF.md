@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：af5a6be8ebf20c17f74db37e79c6d79cc1e53598。
+最近读过 README 的提交：1d1ea7ec1a197843f10d4a855f21c06a543b9faf。
 
 ## 近期已证明
+
+- [**R2119-a-quadratic-class-extension-with-every-small-nonpole-split-for-arbitrary-rotation-field**](results/R2119-a-quadratic-class-extension-with-every-small-nonpole-split-for-arbitrary-rotation-field.md) 已证明。任意旋转域、整与非整原点均可用 19 或 23 挠直线域作有界次扩张，得到次数至多 96 的基域，其与实际旋转域的合成给出非平凡普通二次类域，全部 q<p²/4 的非极点上方素理想全分裂。
 
 - [**R2119-nested-preselection-at-an-anomalous-ordinary-target-with-bounded-loss-in-depth**](results/R2119-nested-preselection-at-an-anomalous-ordinary-target-with-bounded-loss-in-depth.md) 已证明。普通异常剩余也可预选嵌套域，正规闭包对数根判别式仍为 O(n log p)。单行在 K₀ 无 p 挠时不增层，有 p 挠时加一层。全向量只须在下一扭点层取相对 p³ 次子域。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-single-invariant-row-saves-two-powers-per-depth-and-is-optimal-among-mixed-intermediate-fields**](results/R2119-a-single-invariant-row-saves-two-powers-per-depth-and-is-optimal-among-mixed-intermediate-fields.md) 已证明。目标扭点改取一条原始不变行，深度 n 仅需 (p²−1)p^{2n−2} 次，保留每个原标记方向的一条循环因子。任意混合中间域中，经范数拉回仍满且来自该标记商时，最大因子数具有匹配的三次根上界。
 
-- [**R2119-many-distinct-large-primes-from-the-degree-six-five-isogeny-polynomial-at-the-two-shallow-depths**](results/R2119-many-distinct-large-primes-from-the-degree-six-five-isogeny-polynomial-at-the-two-shallow-depths.md) 已证明。整 B2 的五处深度一、二时，五同源六次多项式在每段长度取整 p²/16 的指定参数区间强制出现 Ω(p²) 个不同大素因子，均大于 p²/16，惰性时大于 p²/4。根的素数下界对所有深度成立。
-
 ## 当前缺口和工作文件
 
-尚需比较最小次数以及原始标记在没有辅助放大时的全局像。
+非整原点的负号极点只知 q≡−1 mod p。要同时删除这些位置并限制基域判别式。
 
-三种约化均有明确预置域，构造本身不能排除原曲线。
+低次数本身仍容许大类数，需要对原域的指定分裂条件作统一排除。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

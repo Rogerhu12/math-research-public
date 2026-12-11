@@ -121,3 +121,9 @@ a_p(A)≠±1（含 A=X₀(17) 的全部大 p）时，预先指定不依赖原曲
 尚需比较最小次数以及原始标记在没有辅助放大时的全局像。
 三种约化均有明确预置域，构造本身不能排除原曲线。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:13:44 UTC / Astra-serre-272e3495-20261206　R2119-a-quadratic-class-extension-with-every-small-nonpole-split-for-arbitrary-rotation-field
+任意旋转域、整与非整原点均可用 19 或 23 挠直线域作有界次扩张，得到次数至多 96 的基域，其与实际旋转域的合成给出非平凡普通二次类域，全部 q<p²/4 的非极点上方素理想全分裂。
+非整原点的负号极点只知 q≡−1 mod p。要同时删除这些位置并限制基域判别式。
+低次数本身仍容许大类数，需要对原域的指定分裂条件作统一排除。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
