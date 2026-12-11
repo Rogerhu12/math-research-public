@@ -33,7 +33,7 @@
 
 ## D cap　Bour闭环的全局共同度量
 
-[新真实物材混合步](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md)在698相同时刻使同一冻结靶峰从 .32938294 降至 .32240836（最新下侧 .32158749）；新初径≤2.588826416，两签>.30746890/.57582506D₀，像幅>.18886569。450时焦/球联合比 .99593387，标记调和误差 .09058786。新物三个余段14910焦胞与双法对全部封口，332段全时嵌入、reach≥D₀/10已证。0与315相的调和能量比>1.10753725，任同伦重标及任共同靶均需误差>.05102507690。前一物 .32328407 余18718焦胞，其非邻结点直弦没有降低峰值。
+[新真实物材混合步](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md)在698相同时刻使同一冻结靶峰从 .32938294 降至 .32240836（最新下侧 .32158749）；新初径≤2.588826416，两签>.30746890/.57582506D₀，像幅>.18886569。450时焦/球联合比 .99593387，标记调和误差 .09058786。新物三个余段14910焦胞与双法对全部封口，332段全时嵌入、reach≥D₀/10已证。0与315相的调和能量比>1.10753725，任同伦重标及任共同靶均需误差>.05102507690。前一物 .32328407 的18718余焦胞亦全部封完，具自身全时管与双宏；任同伦重标误差仍>.05100183924，其非邻结点直弦没有降低峰值。
 
 一族闭环面已严证全时双侧法管≥D₀/10、两种刚动类材料宏幅和正像差。该族不同时刻的标记调和张量有严格差异，仅重标不能精化。[九步真实物场](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)的独网上峰 .32938294，任何同伦注册仍要求误差>.05110720；[另一双调和物理支](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)两侧 .32967091/.33013284，对任同伦注册仍要求>.04716895。
 
