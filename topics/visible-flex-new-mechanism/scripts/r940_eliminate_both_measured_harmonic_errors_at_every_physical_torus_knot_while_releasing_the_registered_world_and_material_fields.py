@@ -92,6 +92,24 @@ def harmonic(P,B,sh):
     return H,coordinates(H.H)
 
 
+def character_data(P,B,sh,b,with_loads):
+    H,coord=harmonic(P,B,sh);X=B.jets(P)[:,0]
+    old=graph.incoming.old
+    if not with_loads:
+        z=old.spectrum(H,X,b);m=old.seven.mode(H,X,b)
+        return np.r_[coord,z,m]
+    z,g=old.spectrum(H,X,b,True);m,dx,dt=old.seven.mode(H,X,b,True)
+    return H,np.r_[coord,z,m],[*g,(dx,dt)]
+
+
+def character_columns(loads,B,raw_directions):
+    values=[]
+    for d in raw_directions:
+        w=B.jets(d)
+        values.append([float(np.sum(dx*w[:,0])+np.sum(dt*w[:,1:3])) for dx,dt in loads])
+    return np.asarray(values).T
+
+
 def proposal(v,jac,h,J,target,w,radius,first):
     # x[0:7] are the actual globally shared coefficients of this entire spatial section.
     # The last three variables are the local spectral peak, both H errors, and geometric debt.
@@ -160,7 +178,7 @@ def main():
     geom=dict(g,BG=fit.Basis(xyz,*fit.SH,2),q=q,Hinv=np.linalg.inv(np.linalg.cholesky(ref.at(q))))
     zero=np.zeros_like(V[0],dtype=float)
     localg['material_map']=lambda z,t:fit.material(z,t,fit.context_at(g,ts,t,layers+[zero]))
-    target=coordinates(ref.period(sh));base=float(max(base_sides));L=geom['Hinv']
+    target=np.r_[coordinates(ref.period(sh)),graph.incoming.old.metric_values(ref,sh)];base=float(max(base_sides));L=geom['Hinv']
     choices=np.zeros((4,len(ts),7));sv=[];checks=[];h0=[];bank=[]
     S=dict(source=fit.digest(K),target=ref.sha,baseline=base_sides,marked_target=target.tolist(),trials=[],selected=None)
     data=dict(source=S['source'],target=ref.sha)
@@ -168,7 +186,7 @@ def main():
         fit.report(o,OUT,S);np.savez_compressed(o/PAR,coefficients=choices,knots=ts,**data)
     for k,t in enumerate(ts):
         P=K[k]/aff.DEN;sheet=aff.Sheet(P,t,localg);v,pick=rows(sheet)
-        H,h=harmonic(P,B,sh);h0.append(h)
+        H,h,character_loads=character_data(P,B,sh,sheet.b,True);h0.append(h)
         E,J=columns(H);sv.append(np.linalg.svd(J,compute_uv=False).tolist())
         if not np.array_equal(E,aff.E):raise ArithmeticError('inconsistent affine derivative basis')
         jac=[[] for z in v];J=J.T.tolist();step=2**-17
@@ -188,17 +206,23 @@ def main():
             for j in range(3):jac[j].append((plus[j]-minus[j])/(2*step))
             if a>=5:J.append(((ha-hb)/(2*step)).tolist())
         for j in range(3):jac[j]=np.array(jac[j]).T
-        J=np.array(J).T
+        J=np.vstack((np.array(J).T,character_columns(character_loads,B,[*(P@a for a in aff.E),*(z[k]/aff.DEN for z in D)])))
         if k in (0,164,315,len(ts)-1):
             vv=np.array([.31,-.27,.13,-.20,.18])
             _,ha=harmonic(P@(np.eye(3)+np.einsum('j,jab->ab',step*vv,E)),B,sh)
             _,hb=harmonic(P@(np.eye(3)-np.einsum('j,jab->ab',step*vv,E)),B,sh)
-            err=float(np.max(np.abs((ha-hb)/(2*step)-J[:,:5]@vv)))
+            err=float(np.max(np.abs((ha-hb)/(2*step)-J[:2,:5]@vv)))
             if err>8e-6:raise ArithmeticError(('two harmonic derivative mismatch',k,err))
-            checks.append([k,err])
+            raw=np.einsum('j,jab->ab',vv,E);eps=step
+            sig0=character_data(P@(np.eye(3)-eps*raw),B,sh,sheet.b,False)
+            sig1=character_data(P@(np.eye(3)+eps*raw),B,sh,sheet.b,False)
+            cerr=float(np.max(abs((sig1-sig0)/(2*eps)-J[:,:5]@vv)))
+            if cerr>2e-5:raise ArithmeticError(('marked character and period derivative mismatch',k,cerr))
+            checks.append([k,err,cerr])
         bank.append(([k],v,jac,h,J))
         for j,(w,radius) in enumerate(((1.,.045),(3.5,.06),(.28,.055))):
-            choices[j,k]=proposal(v,jac,h,J,target,w,radius,k==0)
+            count=2 if j==0 else len(h)
+            choices[j,k]=proposal(v,jac,h[:count],J[:count],target[:count],w,radius,k==0)
         if k%24==0:
             S['constructed_sections']=k+1;S['derivative_checks']=checks;save()
     # The recorded strains peak between early knots; differentiate each adjoining coefficient
@@ -215,12 +239,12 @@ def main():
         w=np.array([1.-w1,w1])
         P=fit.mix(ts,t,K)/aff.DEN
         sheet=aff.Sheet(P,t,localg);v,pick=rows(sheet)
-        _,h=harmonic(P,B,sh);jac=[[] for _ in range(3)];J=[]
+        _,h,character_loads=character_data(P,B,sh,sheet.b,True);jac=[[] for _ in range(3)];J=[];raw_directions=[]
         for side in (0,1):
             index=k+side
             for a in range(7):
                 raw_der=K[index]@aff.E[a] if a<5 else D[a-5][index]
-                dx=raw_der*(w[side]/aff.DEN)
+                dx=raw_der*(w[side]/aff.DEN);raw_directions.append(dx)
                 values=[];hm=[]
                 for sign in (-1,1):
                     if a>=5:zero[index]=sign*step*V[a-5][index]
@@ -230,18 +254,18 @@ def main():
                     zero[index]=0.
                 for j in range(3):jac[j].append((values[1][j]-values[0][j])/(2*step))
                 J.append((hm[1]-hm[0])/(2*step))
-        bank.append(([k,k+1],v,[np.asarray(x).T for x in jac],h,np.asarray(J).T))
+        bank.append(([k,k+1],v,[np.asarray(x).T for x in jac],h,np.vstack((np.asarray(J).T,character_columns(character_loads,B,raw_directions)))))
     choices[-1],S['shared_adjacent_control_model']=coupled(bank,len(ts),target)
     S['actual_off_knot_times']=affected.tolist()
     h0=np.asarray(h0)
     S.update(constructed_sections=len(ts),derivative_checks=checks,affine_singular_limits=np.max(sv,axis=0).tolist(),
-        smallest_second_singular=float(np.min(np.array(sv)[:,1])),initial_two_coordinate_range=np.ptp(h0,axis=0).tolist())
-    data['initial_marked_coordinates']=h0;save()
+        smallest_second_singular=float(np.min(np.array(sv)[:,1])),initial_two_coordinate_range=np.ptp(h0[:,:2],axis=0).tolist(),initial_character_range=np.ptp(h0[:,2:],axis=0).tolist())
+    data['initial_marked_coordinates']=h0[:,:2];data['initial_character_values']=h0[:,2:];save()
     weights=np.load(p/'feasible_jet_entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz')['weights']
     quick=np.unique(np.r_[held[::10],0.,1.,spots[:,0]])
     cases=[];marked_candidates=[]
     probe=np.unique(np.r_[np.arange(0,len(ts),13),0,164,315,len(ts)-1]).astype(int)
-    old_marked=float(np.max(abs(h0[probe]-target)))
+    old_marked=float(np.max(abs(h0[probe,:2]-target[:2])))
     for j,U in enumerate(choices):
         for gain in (1.,.5,.25,.125,.0625,.03125):
             Y,m=world(K,D,V,U,gain)
@@ -254,7 +278,7 @@ def main():
             r.update(screen=v.tolist(),sampled=num);save()
             if max(v)<base:cases.append((float(max(v)),i))
             if j in (1,3) and max(v)<base+.0008:
-                peak=float(np.max(abs(np.array([harmonic(Y[k]/aff.DEN,B,sh)[1] for k in probe])-target)))
+                peak=float(np.max(abs(np.array([harmonic(Y[k]/aff.DEN,B,sh)[1] for k in probe])-target[:2])))
                 r['screened_two_marked_peak']=peak
                 if peak<old_marked-1e-4:marked_candidates.append((peak,i))
             save()
@@ -281,7 +305,8 @@ def main():
         if gp>=1. or total!=len(gt):continue
         hh=np.array([harmonic(P/aff.DEN,B,sh)[1] for P in Y])
         r['two_coordinate_ranges']=np.ptp(hh,axis=0).tolist()
-        r['two_coordinate_peaks']=np.max(abs(hh-target),axis=0).tolist()
+        r['two_coordinate_peaks']=np.max(abs(hh-target[:2]),axis=0).tolist()
+        r['held_area_characters']=graph.incoming.old.world_values(Y,ts,g,np.unique(np.r_[gt[::4],affected]),ref,(39,45))
         best=float(max(y));S.update(selected=i,world=fit.digest(Y),endpoint=cep)
         data.update(raw_world=Y,added_material=m,accepted_marked_coordinates=hh);save()
     for _,i in sorted(marked_candidates)[:2]:
@@ -303,7 +328,7 @@ def main():
         a.update(geometry=gp,geometry_times=ngeom);save()
         if gp>=1. or ngeom!=len(gt):continue
         hh=np.array([harmonic(P/aff.DEN,B,sh)[1] for P in Y])
-        measures=np.max(abs(hh-target),axis=0);old_measures=np.max(abs(h0-target),axis=0)
+        measures=np.max(abs(hh-target[:2]),axis=0);old_measures=np.max(abs(h0[:,:2]-target[:2]),axis=0)
         a.update(old_coordinate_peak=old_measures.tolist(),returned_coordinate_peak=measures.tolist());save()
         if max(measures)>=max(old_measures)-1e-5:continue
         from directed_energy_pairs import integrate,distance
@@ -313,6 +338,7 @@ def main():
             for k in range(b):
                 lo,hi=distance(mat[k],mat[b]);lows.append([k,b,str(lo),str(hi),str(((lo-1)/(lo+1)).lower())])
         a['directed_marked_pairs']=lows
+        a['held_area_characters']=graph.incoming.old.world_values(Y,ts,g,np.unique(np.r_[gt[::4],affected]),ref,(39,45))
         S['separate_harmonic_world']=dict(source=fit.digest(Y),trial=i,endpoint=cep)
         data['separate_harmonic_raw_world']=Y;data['separate_harmonic_material']=m;save();break
     S['finished']=True;save()
