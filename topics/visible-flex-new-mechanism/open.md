@@ -16,19 +16,7 @@
 
 [五相实网格](notes/R940-five-materially-corresponding-meshes-for-the-closed-horizontal-sphere.md) 各 32618 点、65232 面、1239609 字节，固定标号双极到双极；尚非同g。
 
-[旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
-
-[水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
-
-[共同与物理极点相容修正](results/R940-a-regular-common-tensor-correction-and-an-exact-polar-determinant-remove-the-fixed-pole-obstruction.md) 新共同 aa 添−(κ−κold)L²r²y³e^(−48r)/3取κ=−.2，物理极 H 由sinh/cosh全时detκ，完整M与三次XYZ仍自由，实续48721737757。
-
-[真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 原型真谱.03537、焦1.039未达标，实际混合系数差因子2已更正；保留全部内场并投影真实Hessian后续算。
-
-[两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) Hess支.2778及范数.0374、Gauss支Hess103，焦均未达；从Hess真实末场改解curl及相对范数，积分改分区精算。
-
-[隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
-
-[腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。
+[前期双轴、极喷和实物中间解](https://github.com/Rogerhu12/math-research-public/blob/2adf3010f47991f757a1f4fa6587b44dd06b61f3/topics/visible-flex-new-mechanism/open.md)均已保留。对被整盘能量排除的四根修管球不再只改内标。
 
 [实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 1ppm迫短轴长>2.0481597、累计外行>.11598。旧实两轴长差.0373，17个新实支撑已同长且同面积总H，独网四量残差<2.23e−13；仍须同物全谱全管。
 
@@ -54,17 +42,13 @@
 
 [四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。
 
-
-[材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。现有支撑与Cartesian的真实自由角全谱路线。四根物理修正已经把管和宏观运动装回同一物理闭球。固定旧材料位在新物理上九时刻全谱峰.88534，必须联解实际物理与注册。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
-
-固定材料钟 t∈[0,1]，腰标角移 πt/2。既有闭球宏观几何已证，其共同度量只达到百分数级。旧完整极张量已被极盘面积证排除1ppm，后继改变了共同极点曲率并更正实际混合系数。现已直接变动形体及其共形坐标、物理纬圈高度；从极点输运的两标量法独立。全部后继只限制初形直径，保留全时管约束。须继续求出同一个真实闭面上的全时共同g、两种振幅和管，再冻结g与全部参数作同一问题的加密。有限采样、两标量小残差以及积分收敛均未代替这项完成条件。
+[保角尺度的自由内标界](results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) 仅要求上盘边界对应保对径，上盘内部任重标。共同误ε迫两标准log尺度差在同一相位下的均方根≤显式O(ε)；适用于真实Zernike矩与高斯双矩。
 
 [此前运动鞍腰、全域几何与连续物理帽记录](https://github.com/Rogerhu12/math-research-public/blob/71cb6ad846e851501cebf12f5116842a064b5541/topics/visible-flex-new-mechanism/open.md)。
 
 [五频弧长新腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 全时平面管>.32059，保腰钟的任意整补两号>.90403715；若有中央反演、水平镜且腰处严格鞍，另全相异像。
 
 [同半径密度与整盘能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 新共同密度九时谱.045528，消去该密度同半径仍≥.04166。二次改实盘八迹最小能量升至.99894，独网焦.96463。
-
 
 [共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
 
@@ -74,11 +58,7 @@
 
 [四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[同曲率极喷](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步17时谱.028123、焦1.023513。三处插点续84步，K=−.151335，谱.028906、焦1.049072。未舍入相位续56步，32钟谱.031289、焦1.163728，普通内支撑−.28132、竖权.24后+.13326。
 
-
-
 [加权内法偏移](results/R940-positive-weighted-support-of-the-inner-offset-gives-a-full-tube-even-with-saddle-poles.md) 主率受1/R控制且存在共同对称正定A使内偏移的NᵀA(X−b−RN)非负，则整管成立，允许极鞍。竖权可用一维精确窗。
-
-[统一纬圈权](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 90步后谱.069299、焦.97048、嵌套1.009563、初半径1.489215。自由极高与定行列式同付。九频负极喷续47步实谱.031753、焦1.097574。
 
 [共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 允许初形也变。调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。
 
