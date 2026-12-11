@@ -318,3 +318,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1842](results/R1842-exact-space-time-prolongation-of-complete-closed-movies.md) completes both new 48-step exact spline prolongations of R1838. All six transferred jets agree below 5.69e-14. The better half-time full-metric operator discrepancy is .00389916. Curvature, support and the one-frozen-metric completion requirements remain open. All original states and checkpoints are retained.
 
 - [R1808](results/R1808-a-prescribed-shear-with-equal-curvature-moment-and-unequal-volumes.md) At the prescribed shear .004 an interval-certified unique positive diagonal gives two thick isometric marked spheres of equal total mean curvature and unequal enclosed volumes. Four whole-film join budgets identify the remaining shoulder error.
+
+- [R1812](results/R1812-a-cubic-change-of-total-mean-curvature-on-finite-isometric-chords.md) A cubic chord estimate pays conservation for finite quadratic variation in spatial C1, distinguishes arbitrary strong continuity, and gives a cofactor variation test on two thick physical pairs.

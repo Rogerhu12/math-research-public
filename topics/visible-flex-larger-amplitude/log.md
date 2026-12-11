@@ -545,3 +545,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1842. Both exact prolongations completed 48 accepted steps, with full 65-time validation and native checkpoints. The best half-time operator discrepancy is .00389916 and the tube conditions still fail.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1808. Certified the finite shear and its unique positive balancing parameter and retained the four moving-waist tests.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1812. Bounded the signed total mean curvature change on finite isometric chords and tested two actual tilted pairs.
