@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2013（The complete native Gram at every multiple and the digital unit locus of the original CM projection）**。在每个充分大惯素数 p，对所有 d 精确算出原四变量 Gram 在 n=d(p+1) 的整归一模 p；其单位条件是 d+(pd+1) 在 p 进制无进位。无进位族上扣净实际分母得到原单一 CM 投影的原点导数读数与全深斜率，不能单凭异素位同余排除研究素数的二次整除。[完整证明](results/R2013-the-complete-native-gram-at-every-weight-and-the-digital-unit-locus-of-the-original-projection.md)。
+
 - **R2012（A split auxiliary determinant and the integral quotient in one free companion module）**。取 $K$ 裂 $s$ 满足 $\mathrm{Fr}_{\mathfrak s}|A[p]=1$ 且旧三次特征非平凡。两处互反给原 $B$ 纯导数 $u_s=6d_s\overline{\xi c_p}\Delta_s$。交换源在同一 $B$、同一完整 $p$ 次幂环类子域 $L_s$ 上产生整自由 $\mathcal R[G]$ 生成元 $U′$，且 $\Sha(B/L_s)[p]=0$。原点 $U=\Theta_s U′$ 的增强一次系数为 $-2d_s\overline{\xi c_p}\Delta_s$。非零行列式可无限实现，仍需商系数非零。[完整证明](results/R2012-a-split-auxiliary-determinant-and-the-integral-quotient-in-one-free-companion-module.md)。
 
 - **R2011（Exchanging the CM source and target and comparing the two cyclic point indices）**。交换自 CM 源与目标，C:y²=x³+25 的秩零与 B 秩一使新 B 初始旧迹由 YZZ 无条件非挠。两次互反将 C 的首个重复导数奇异值精确认作 Jᵣqⱼ。定义同一 p 次环类子域中 A、C 两个整点的 ζₚ−1 指数，若 cₚ=0 则每个 r 均有 ν_A≥min(p−1,ν_C+1)；反之在有理行非零时两截断指数相等。[完整证明](results/R2011-exchanging-the-cm-source-and-target-and-comparing-the-two-cyclic-point-indices.md)。
