@@ -234,3 +234,30 @@ The following are finite samples. Here a block is the work between two penalty c
 
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.164472400, 0.689270376, 0.666666667)$. The minimum divided vertical speed is 0.0853160845, the minimum divided area is 0.656654361 and the minimum sampled cylinder margin is 0.129104604. 
 The maximum over the local best relative directional differences is 1.32863e-8. The last finite free-comparison window is 0.00233106889 to 0.00233108889, with active pair sampled at 0.000000 and 0.1944444. The last independent maximum occurs inside the first chord close to $v=.06$. The new focal excess at radius .2984 occurs near $t=2/3$, $v=.1644724$, $\phi=.68927038$. Using one fifth of the sampled initial radius (which gives the required radius from those samples by inversion symmetry) still leaves the sampled ratio above 1.010. This is not a certified improvement on the [earlier full tube](../results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md). The actual final center is retained for an independent correction with these extra locations.
+
+## Keeping the moved center and solving both coefficients
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/43250e7e5683593d94c4dcca24e40ce12b9fe2ca/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/43250e7e5683593d94c4dcca24e40ce12b9fe2ca/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48894380727 with the preceding fold-1.npz. Save twice-0.npz and twice-1.npz with respective SHA-256 ed32796b6ba79182913c018f88812ec2309310f7610fae8886c245b50d22e6aa and cc5fdef915da95d5eacd8c9653c64449884c4b462c1271a4ae1d0f111808dab8 in archive 16580131149 SHA-256 876b20d2b3f2e541d52b400627d8cbbca01967438b3f1047ea5160fa175f0da8. The central disk, $K$ and the normalized first harmonic of the odd rate are unchanged. All 903 remaining odd coordinates and 933 even acceleration coordinates are free. Initialize $y$ by regularized projection of the quadratic source at the actual saved $x$, then evaluate the two coefficient equations on the disk. For the second equation the derivative in the odd variables includes the angular Hessian and the second derivative of the polar trace. In particular the pole scalar term contributes even when the first derivative of its trace vanishes. Geometric penalties use the full nonlinear disk at $c+s x+s^2y$. The two derivative checks give relative discrepancies below $1.5\cdot10^{-7}$ and $1.3\cdot10^{-9}$ at a tested scale.
+
+|test|peak of first coefficient|peak of second coefficient|
+|---|---:|---:|
+|initial projection|.0000348281|.02464893|
+|first saved state, guards at .005 and .014|.0000359634|.009791313|
+|second saved state, guards at .008, .018, .029|.000325069|.009980393|
+|independent grid on the second save|.000324685|.009979923|
+
+The first state at $s=.005$ has a sampled price $7.78904\cdot10^{-7}$ but the amplitude is very small. The later guards trade first-order price for finite-amplitude geometry. At $s=.029$ the finer training focal ratio decreases from 1.03166 to .97187. Independent finite-amplitude values on the last save are
+
+|$s$|actual Gram peak|focal ratio at .2984|
+|---:|---:|---:|
+|0.00000000|1.04360964e-14|0.965284771|
+|0.000100000000|3.24573158e-8|0.965275369|
+|0.00100000000|3.32074082e-7|0.965190760|
+|0.00300000000|0.00000105225097|0.965226422|
+|0.00600000000|0.00000230454661|0.965487606|
+|0.0120000000|0.0000105755048|0.966011205|
+|0.0200000000|0.0000490040627|0.966712781|
+|0.0300000000|0.000167229459|0.974731111|
+|0.0555555556|0.00108988430|1.01647873|
+
+In particular, at $s=.012$ the nonlinear peak falls from .000203518 on the actual first-order trial to .0000105755, while increasing the amplitude to $1/18$ still fails the focal test. The local quadratic has not supplied a finite marked motion. The follow-up keeps the same central metric, uses the actual odd and even coefficients for the first predictions, fixes the first harmonic along a sequence of larger amplitudes, and corrects the remaining physical map at each.

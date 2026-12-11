@@ -20,7 +20,7 @@
 
 [十三盘一次整时十二次式](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#one-degree-twelve-polynomial-with-both-parity-equations) 217钟独网固定末中心价.00340090，另24057材点时界估.00337855；整时焦、柱尚未封。 [37盘联解中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-coupled-center-and-the-36-physical-chords) 最后中心181钟谱.0026011，t=2/3焦1.01065。固定此新中心修复真实管。
 
-[新中盘非零奇首变](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-moving-center-with-a-nonzero-normalized-odd-bending) 固定奇首谐1.26161，联改中盘后首变训练峰.04192降到独网.00003613，实幅.001仍1.414ppm。已固定新中盘联解奇偶二阶。
+[新中盘非零奇首变](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-moving-center-with-a-nonzero-normalized-odd-bending) 固定奇首谐1.26161，联改中盘后首变训练峰.04192降到独网.00003613，实幅.001仍1.414ppm。已固定新中盘联解奇偶二阶。 [新中盘联解奇偶](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#keeping-the-moved-center-and-solving-both-coefficients) 固定新g，实幅.012谱.0002035→.000010576，1/18仍焦1.01648；已按真腰谐继续放大。
 
 要求在一件球上先把整时谱压到 1 ppm，再冻结该 g、参数与时段，作空间与时间一致加密，保留全时双侧法管和同刻两种位移。眼下将中央奇偶系数的联解接到真有限幅，另一支用原中心的物理多项式增阶。
 
