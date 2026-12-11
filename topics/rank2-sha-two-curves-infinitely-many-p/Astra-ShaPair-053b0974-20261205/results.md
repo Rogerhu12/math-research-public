@@ -399,3 +399,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.568.** [An equivalent integral second-difference question over the single-branch ray fields](results/R57-568.md). 固定旧截面在一条挠子线上的单个值 c 属于单支射线域，迹为零。(σ−1)y=c 的唯一迹零解在固定例外集外的有理分母恰等于一次矩的加法阶。G1 等价于两行这些分母的素支撑并集无限。
 
 - **R57.569.** [A fixed simple-pole trace test with a holomorphic diagonal](results/R57-569.md). 在同一条 E₁ 上，b=(x²−1)/(x²+1) 在射线域的迹恰为 (π−1)/4。故 π−1 为单位时，整亏量可由一个高斯整数混合迹检验。二阶微分权 6x²−2 的对角项另可降回固定旧截面空间。
+
+- **R57.570.** [Full-modulus trace tests on positive-density families suffice in both directions](results/R57-570.md). 在 l≡5 mod 8 且避开任意有限旧集的正密度族上，(l−1)/4 全部因子均适用两行同一个简单极点迹检验。每个大 q 的任给深度都有正密度取到半长界。G1 等价于任意旧集外的这类整模数不整除。
