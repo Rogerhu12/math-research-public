@@ -70,9 +70,14 @@ class HarmonicRotations:
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     def get(s):return np.load(next(root.rglob(s)))
-    st=get('new-physical-shapes-from-centered-uniformization-responses.npz');P=st['physical'].copy();axes=st['axes'];ll=cfg['moments']
+    metric_mode=bool(cfg.get('true_chart_metric_response'))
+    if metric_mode:
+        import r940_differentiate_both_physical_metric_eigenvalues_under_the_response_of_an_independently_fitted_centered_spherical_chart as chart_metric
+        st=np.load(root/'accepted-physical-state'/'different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz')
+    else:st=get('new-physical-shapes-from-centered-uniformization-responses.npz')
+    P=st['physical'].copy();axes=st['axes'];ll=cfg['moments']
     old=get('complete-three-integral-contact-corrected-spherical-motion.npz');bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
-    marks=get('literal-physical-movie-and-its-registered-ends.npz')
+    marks=st if metric_mode else get('literal-physical-movie-and-its-registered-ends.npz')
     m=joint.Model(6);m.centers=list(np.split(axes,np.cumsum([2*k+1 for k in range(6)])))
     quad,quadrature_weights=joint.quad(100);tab=m.tab(quad);B=free.first.last.RawGeometry(axes,quad).B;don=old['donor'];v=B@old['coeff'][0]
     _,_,reference_area,reference_mean,_=free.geo.moments(v,np.zeros_like(v),B@don,quadrature_weights,0.,0.,True)
@@ -100,7 +105,10 @@ def main():
         charts.append(ch)
     D=prev.movie.Diameter(m,joint.sphere(3)[0]);D.exchange(worlds[0]);diam=max(D.values(worlds[0]))
     guard=[core.ContactBank(axes) for _ in times]
-    n0=core.normalize(marks['directions'])
+    n0=core.normalize(marks['initial'] if metric_mode else marks['directions'])
+    if metric_mode:
+        dense_marks=joint.sphere(cfg['additional_marks'])[0]@Rotation.from_rotvec([.037,-.053,.077]).as_matrix()
+        n0=np.vstack((n0,dense_marks))
     X=core.physical(worlds[0],n0)[1];target=charts[0].jets(n0)[0]
     search=joint.sphere(5)[0]@Rotation.from_rotvec([.063,-.017,.049]).as_matrix();tri=charts[-1].jets(search)[0];tree=cKDTree(tri)
     sample=core.physical(worlds[-1],search)[1]
@@ -115,7 +123,9 @@ def main():
         _,initial_axes=np.linalg.eigh(s0.C);_,terminal_axes=np.linalg.eigh(st0.C)
         rotations.extend(terminal_axes@np.diag([a,b,a*b*np.linalg.det(terminal_axes@initial_axes.T)])@initial_axes.T for a in (-1,1) for b in (-1,1))
     recovered=root/'saved-terminal-angle-search'/'terminal-rotation-search-with-the-same-physical-material-endpoints.json'
-    if recovered.exists():
+    if metric_mode:
+        real=[[0.,0,[0.,0.],0.,0.]]
+    elif recovered.exists():
         real=json.loads(recovered.read_text())
     else:
         coarse=[]
@@ -145,8 +155,11 @@ def main():
     rotations5.append(endrot)
     if not saved_state.exists():
         for ch,R in zip(charts,rotations5):ch.phase=ch.phase@R
-    (out/'terminal-rotation-search-with-the-same-physical-material-endpoints.json').write_text(json.dumps(real))
-    print('SAME ROTATION FOR MOMENT SPECTRA AND ACTUAL SIGNED MARKS',min(real),'best moment only',min(real,key=lambda z:z[-1]),flush=True)
+    if not metric_mode:
+        (out/'terminal-rotation-search-with-the-same-physical-material-endpoints.json').write_text(json.dumps(real))
+        print('SAME ROTATION FOR MOMENT SPECTRA AND ACTUAL SIGNED MARKS',min(real),'best moment only',min(real,key=lambda z:z[-1]),flush=True)
+    training=joint.sphere(3)[0]@Rotation.from_rotvec([.026,.055,.079]).as_matrix()
+    independent=joint.sphere(4)[0]@Rotation.from_rotvec([.03,-.057,.061]).as_matrix()
     def full(P,cs,exchange):
         ws=[section(c) for c in mix@P];qs=[AreaSection(x,y,ll) for x,y in zip(ws,cs)]
         mm=np.stack([q.moments() for q in qs]);tg=cs[0].jets(n0)[0]
@@ -163,8 +176,14 @@ def main():
             f.append(min(g.budget(x)))
         gap=max(gaps(a,b).max() for i,a in enumerate(mm) for b in mm[:i+1])
         price=gap+cfg['mark_weight']*max(0.,.3*diam+cfg['mark_slack']-min(amp))+cfg['geom_weight']*max(0.,.1*diam+cfg['radius_slack']-min(f))
+        if metric_mode:
+            samples=[base.prices(x,y,training,cfg['density']) for x,y in zip(ws,cs)]
+            scalar=base.fit_scalar(samples,cfg['density'])
+            train_peak=max(np.abs(eig+(H@scalar)[:,None]).max() for eig,H,_ in samples)
+            price+=cfg['metric_weight']*train_peak
         return price,gap,ws,qs,mm,where,weights,amp,diam,min(f),err
-    ns=cfg['columns'];cuts=np.cumsum([0,*ns]);nphys=cuts[-1];N=nphys+12;dh=2e-6
+    ns=cfg['columns'];cuts=np.cumsum([0,*ns]);nphys=cuts[-1];nbody=nphys+12
+    nscalar=(cfg['density']+1)**2 if metric_mode else 0;N=nbody+nscalar;dh=2e-6
     dirs=np.eye(49)[1:1+max(ns)]
     first=int(rec[-1][0]) if rec else 0
     if rec:rec.pop()  # The inherited end state is rechecked at the identical physical coefficients.
@@ -178,7 +197,9 @@ def main():
         metric=[np.abs(eig+(H@scalar)[:,None]).max() for eig,H in evals]
         rec.append([step,cost,gap,*amp,diam,rr,err,*metric])
         print('FULL MOMENTS TRUE ROTATIONS AND THE SAME REGISTERED SCALAR SPHERE',rec[-1],flush=True)
-        np.savez_compressed(out/'different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz',physical=P,axes=axes,profiles=mm,scalar=scalar,initial=n0,terminal=where,weights=weights,history=rec,tries=np.asarray(tries,dtype=float),times=times)
+        member=('new-physical-spherical-worlds-from-chart-metric-and-material-advection.npz' if metric_mode
+                else 'different-real-spheres-from-common-area-moments-and-the-same-material-correspondence.npz')
+        np.savez_compressed(out/member,physical=P,axes=axes,profiles=mm,scalar=scalar,initial=n0,terminal=where,weights=weights,history=rec,tries=np.asarray(tries,dtype=float),times=times)
         for i,c in enumerate(charts):
             np.savez_compressed(out/(f'jointly-centered-and-rotated-physical-section-{i}.npz'),harmonic=c.c,boost=c.a,gauge=c.phase)
         if step==cfg['steps']:break
@@ -190,7 +211,7 @@ def main():
             if i:T[i,:,nphys+3*(i-1):nphys+3*i]=rot
         rows=[];rhs=[];nx=N+1
         def add(B,b,kind):
-            mat=np.pad(B,((0,0),(0,3)));mat[:,nx+kind]=-1
+            mat=np.pad(B,((0,0),(0,3+int(metric_mode))));mat[:,nx+kind]=-1
             rows.append(mat);rhs.extend(np.atleast_1d(b))
         for i in range(5):
             for j in range(i):
@@ -199,7 +220,18 @@ def main():
                     if val>1e-12:add((dr@(T[i,sl]-T[j,sl])/(scale*val))[None],[-val],0)
         dif=lambda values:np.stack([(values(y)-values(x))/(2*h) for x,y,h in pm[0][:ns[0]]],axis=1)
         Drows=np.zeros((len(D.values(ws[0])),nx));Drows[:,:ns[0]]=dif(D.values);Drows[:,N]=-1
-        rows.append(np.pad(Drows,((0,0),(0,3))));rhs.extend(diam-D.values(ws[0]))
+        rows.append(np.pad(Drows,((0,0),(0,3+int(metric_mode)))));rhs.extend(diam-D.values(ws[0]))
+        if metric_mode:
+            for i,(world,ch) in enumerate(zip(ws,charts)):
+                E,src,spin,H=chart_metric.components(world,ch,training,scalar,cfg['density'],pm[i],tj[i][2],check=(step==first and i in (0,4)))
+                J=np.zeros((*E.shape,nx))
+                for k in range(3):J[:,:,cuts[k]:cuts[k+1]]=mix[i,k]*src[:,:,:ns[k]]
+                if i:J[:,:,nphys+3*(i-1):nphys+3*i]=spin[:,None,:]
+                J[:,:,nbody:N]=H[:,None,:]
+                for sign in (-1,1):
+                    for which in (0,1):
+                        low=np.argsort(sign*E[:,which])[-cfg['metric_active']:]
+                        add(sign*J[low,which],-sign*E[low,which],3)
         for i,(g,x) in enumerate(zip(guard,ws)):
             need=.1*diam+cfg['radius_slack'];q=g.fields(g.small.B,x,need);J=np.zeros((*q.shape,nx))
             dg=np.stack([(g.fields(g.small.B,b,need)-g.fields(g.small.B,a,need))/(2*h) for a,b,h in pm[i]],axis=2)
@@ -224,7 +256,7 @@ def main():
             row[cuts[1]:cuts[2]]=fn(grad1,dY-transfer@vm1)
             row[nphys+9:nphys+12]=-fn(grad1,transfer@spin);row[N]=-.3
             add(-row[None],[amp[j]-.3*diam-cfg['mark_slack']],2)
-        sol=linprog(np.r_[np.zeros(nx),1.,cfg['geom_weight'],cfg['mark_weight']],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=[(-cfg['physical_step'],cfg['physical_step'])]*nphys+[(-cfg['rotation_step'],cfg['rotation_step'])]*12+[(None,None)]+[(0,None)]*3,method='highs')
+        sol=linprog(np.r_[np.zeros(nx),1.,cfg['geom_weight'],cfg['mark_weight'],[cfg['metric_weight']] if metric_mode else []],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=[(-cfg['physical_step'],cfg['physical_step'])]*nphys+[(-cfg['rotation_step'],cfg['rotation_step'])]*12+[(-.15,.15)]*nscalar+[(None,None)]+[(0,None)]*(3+int(metric_mode)),method='highs')
         if not sol.success:break
         accepted=False
         for scale in .5**np.arange(6):
