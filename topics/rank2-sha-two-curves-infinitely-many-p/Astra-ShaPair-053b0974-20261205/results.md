@@ -171,3 +171,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.682.** [An all-prime comparison of two order gcds, with a uniform large-divisor bound](results/R57-682.md). 同一原曲线的两次分裂试验与一次惰性试验配上分裂模数，最大公因数的极限分布由不含主部长度的独立删素幂规则联系。对不同辅助素数对，任意增长的Y都有O(1/Y)尾界。极限尾主项为正当且仅当通常Ш[p]非零素数的倒数和收敛。
 
 - **R57.683.** [The four divisors survive independently under all the rational transfers](results/R57-683.md). 在高斯有理轴的轨道上用各处分枝函数构造全部传递的特征函数，配对给两行对角元及四个独立除子。任意复支撑也不能给出固定传递恒等式，并控制了有限轨道段上的分母。
+
+- **R57.684.** [Moving rational functions in the full finite transfer problem](results/R57-684.md). 若原对数行由完整传递的像相加得到，即使再允许L/4处任意误差，输入零极点数按各指标的因数和加权仍至少为常数乘log L。加计高斯有理提升高度后，除相对上密度O(δ)外至少达到L^δ。
