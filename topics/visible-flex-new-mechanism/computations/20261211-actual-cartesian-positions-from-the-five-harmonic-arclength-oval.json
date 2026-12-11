@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.3045,
+  "R": 0.299,
   "knots": [
     0,
     0.008,
@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "A direct affine connection of both actual bodies in the high-frequency third pair. Require additional reach .3045 to pay for the forthcoming physical area correction. Prove time intervals together with every polar panel.",
+  "continuation": "Bracket the axial stretch giving precisely the linear interpolation of physical areas, keeping perimeter restored by horizontal scaling. Bound physical area loss by subtracting full body derivatives before hulling. A single all-time bracket is used at both boundaries.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -284,9 +284,19 @@
   "limit": 0.00000325,
   "passes": [
     {
-      "panels": 4096,
+      "panels": 384,
+      "order": 14,
+      "depth": 2
+    },
+    {
+      "panels": 1088,
+      "order": 13,
+      "depth": 4
+    },
+    {
+      "panels": 2304,
       "order": 12,
-      "depth": 17
+      "depth": 5
     }
   ]
 }
