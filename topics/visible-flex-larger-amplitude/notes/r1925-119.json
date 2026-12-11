@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision": "b92c6fe403af8b9c0f3b84f0849194ff6dcfedb1",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "round_clip.py",
+        "terminator": "ROUND_CLIP",
+        "bytes": 8213,
+        "sha256": "4db5fe5d3802aa31253b938956f29290445618c3639c936edec00487f5e77acf"
+      }
+    ]
+  }
+}
