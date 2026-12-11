@@ -112,6 +112,38 @@ def matrix(q):
     q=np.asarray(q);return Rotation.from_quat(np.r_[q[1:],q[0]]).as_matrix()
 
 
+def commuting_rotation(K,index):
+    """Minimize the finite peak on one full circle commuting with the mirror."""
+    i,j=index
+    c=(K[:,i,i]+K[:,j,j])*.5
+    a=(K[:,i,i]-K[:,j,j])*.5;b=K[:,i,j]
+    length=np.hypot(a,b);phase=np.arctan2(b,a);tau=2*np.pi
+    def candidate(bound):
+        if np.any(c-length>bound+2.e-12):return None
+        active=(length>1.e-14)&(c+length>bound)
+        if not np.any(active):return 0.
+        angle=np.arccos(np.clip((bound-c[active])/length[active],-1.,1.))
+        start=(phase[active]-angle)%tau;end=(phase[active]+angle)%tau
+        wraps=start>end
+        l=np.r_[start,np.zeros(wraps.sum())];h=np.r_[np.where(wraps,tau,end),end[wraps]]
+        order=np.argsort(l);l=l[order];h=np.maximum.accumulate(h[order])
+        left=np.r_[0.,h];right=np.r_[l,tau];gaps=right-left
+        k=int(np.argmax(gaps))
+        return float((left[k]+right[k])*.5) if gaps[k]>1.e-13 else None
+    grid=np.arange(48)*tau/48
+    values=np.array([np.max(c+a*np.cos(x)+b*np.sin(x)) for x in grid])
+    k=int(np.argmin(values));best=float(grid[k]);upper=float(values[k]);lower=float(np.max(c-length))
+    for _ in range(34):
+        mid=(lower+upper)*.5
+        if upper-lower<1.e-10:break
+        x=candidate(mid)
+        if x is None:lower=mid;continue
+        val=float(np.max(c+a*np.cos(x)+b*np.sin(x)))
+        if val<upper:best=x;upper=val
+        else:break
+    q=np.zeros(4);q[i]=np.cos(best/2);q[j]=np.sin(best/2)
+    return q,upper
+
 def fit_quaternion(a,b,z0,zt,r,anchor):
     T0=z0[:,1:3];T=zt[:,1:3]
     inv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
@@ -148,7 +180,10 @@ def fit_quaternion(a,b,z0,zt,r,anchor):
         f=determinant(a1[p],b1[p],a2[p],b2[p],da,db)*(2*r/lower[p,None,None]);l=squared_length(da,db)
         pieces.extend((1.5*(f-l)/oldsq[:,None,None],1.5*(-f-l)/oldsq[:,None,None]))
     K=np.concatenate(pieces)
-    K=K[np.max(abs(K-np.trace(K,axis1=1,axis2=2)[:,None,None]*I4/4),axis=(1,2))>2.e-12]
+    traces=np.trace(K,axis1=1,axis2=2)/4
+    active=np.max(abs(K-traces[:,None,None]*I4),axis=(1,2))>2.e-12
+    constant=float(traces[~active].max()) if np.any(~active) else None
+    K=K[active]
     if not len(K):return np.array([1.,0.,0.,0.]),dict(varying_forms=0)
     def objective(x):
         n=np.linalg.norm(x)
@@ -156,14 +191,20 @@ def fit_quaternion(a,b,z0,zt,r,anchor):
         q=x/n;d=K@q;v=d@q;k=float(v.max());w=np.exp(26.*(v-k));total=w.sum()
         g=(2./total)*(w@d)
         return k+np.log(total)/26.,(g-q*(q@g))/n
-    choices=[]
-    for start in ([1.,0.,0.,0.],anchor):
+    z_axis,z_score=commuting_rotation(K,(0,3))
+    halfturn,h_score=commuting_rotation(K,(1,2))
+    choices=[(z_score,z_axis),(h_score,halfturn)]
+    for start in ([1.,0.,0.,0.],anchor,z_axis,halfturn):
         sol=minimize(objective,start,jac=True,method='L-BFGS-B',options={'maxiter':55,'ftol':1.e-12})
         if np.all(np.isfinite(sol.x)) and np.linalg.norm(sol.x)>.1:
             q=sol.x/np.linalg.norm(sol.x);choices.append((float(np.max((K@q)@q)),q))
     if not choices:raise ArithmeticError('no unit rotation recovered')
     value,q=min(choices,key=lambda x:x[0])
-    return q,dict(varying_forms=len(K),finite_signed_rotation_peak=value,selected_parent_chords=len(dots))
+    values=(K@q)@q;w=np.exp(26.*(values-values.max()));w/=sum(w)
+    lower=float(np.linalg.eigvalsh(np.einsum('n,nij->ij',w,K))[0])
+    return q,dict(varying_forms=len(K),finite_signed_rotation_peak=value,largest_fixed_form=constant,
+                  commuting_vertical_peak=z_score,commuting_horizontal_halfturn_peak=h_score,
+                  numeric_weighted_quaternion_lower_estimate=lower,selected_parent_chords=len(dots))
 
 def proper_pose(initial,later,selected):
     x=initial[selected,1:3].reshape(-1,3);y=later[selected,1:3].reshape(-1,3)
