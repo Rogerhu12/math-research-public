@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9a598e2f519c11b8899d098a54163159db096eb9
+最近读过的提交：1b11f4da6263839ff09c41dbf690f89bc99f9b7b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2031：The exact wild linear term of the companion quotient from the original inert rows
-
-同一野层伴点商满足有向等式 $\Theta'_Z(0)=2\lambda\bar\xi\,c(p)h_Z(P_1,P_2)$。取真实惰辅助一导兼野塔整类，惯性一阶乘反 CM 的负号，以严格第二槽消去研究处边界。得到 $c(p)/s_{\rm nat}(p)$ 与两条固定角系数的一阶有向比较，未取范数平方根。[完整证明](results/R2031-the-exact-wild-linear-term-of-the-companion-quotient-from-the-original-inert-rows.md)。
 
 ### R2032：The physical Hermitian Gram is the CM Taylor expansion of a fixed weight-two Eisenstein series
 
@@ -56,3 +52,7 @@
 ### R2040：The split point derivative and the elliptic theta logarithm in the fixed Mordell–Weil pairing
 
 在任意 $p^h\mid s-1,\ p\nmid\#A(\mathbf F_s)$ 用真实 $D_r$ 混合类与处处紧的 Poincaré 纤维同提，计算全部局部障碍，得 $D_sW_{B,s}=2(a_s(C)-\delta-\bar\delta)\bar\xi\,c(p)H_sQ$。若 $B,C$ 也非异常，去掉前稿的额外标记及活跃条件，原单射线一阶和精确为 $-(\psi_A(\mathfrak s)-1)c(p)H_s/(\lambda k)$。$2H_s$ 是旧固定标记的实际驯配对，未改变其 Euler 因子或擅取平方根。[完整证明](results/R2040-the-split-point-derivative-and-the-elliptic-theta-logarithm-in-the-fixed-mordell-weil-pairing.md)。
+
+### R2041：The original divided inert coefficient in a mixed weight-one theta series with a fixed algebraic numerator
+
+原 C 与 S 的混合一元 theta 在固定权一形式中精确给出惯性除 p 首位。除去两个 Picard–Fuchs 周期后固定核具有代数分子，每个充分大特征零系数非零，首 Hankel 子式全有限位分母对数为 O(m²)。[完整证明](results/R2041-the-original-divided-inert-coefficient-in-a-mixed-weight-one-theta-series-with-a-fixed-algebraic-numerator.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2041（The original divided inert coefficient in a mixed weight-one theta series with a fixed algebraic numerator）**。原 C 与 S 的混合一元 theta 在固定权一形式中精确给出惯性除 p 首位。除去两个 Picard–Fuchs 周期后固定核具有代数分子，每个充分大特征零系数非零，首 Hankel 子式全有限位分母对数为 O(m²)。[完整证明](results/R2041-the-original-divided-inert-coefficient-in-a-mixed-weight-one-theta-series-with-a-fixed-algebraic-numerator.md)。
+
 - **R2040（The split point derivative and the elliptic theta logarithm in the fixed Mordell–Weil pairing）**。在任意 $p^h\mid s-1,\ p\nmid\#A(\mathbf F_s)$ 用真实 $D_r$ 混合类与处处紧的 Poincaré 纤维同提，计算全部局部障碍，得 $D_sW_{B,s}=2(a_s(C)-\delta-\bar\delta)\bar\xi\,c(p)H_sQ$。若 $B,C$ 也非异常，去掉前稿的额外标记及活跃条件，原单射线一阶和精确为 $-(\psi_A(\mathfrak s)-1)c(p)H_s/(\lambda k)$。$2H_s$ 是旧固定标记的实际驯配对，未改变其 Euler 因子或擅取平方根。[完整证明](results/R2040-the-split-point-derivative-and-the-elliptic-theta-logarithm-in-the-fixed-mordell-weil-pairing.md)。
 
 - **R2039（A single split ray logarithm with its exact sign at every auxiliary depth）**。固定另一惯素数的一枚非零奇层角色标记。在它对 $\mathfrak s$ 非平凡的全部活跃分裂辅助 $s$，用实际 split Weil 平移、相反轴 Fourier、混合点与标记处的 Euler 迹消去每枚角色的独立符号，得到 $\sum_x\ell_s(x) f_A(x)=c(p)\Delta_{s,h}/k\bmod p^h$，$f_A$ 是原 225 截面在 $E_1[\mathfrak s]$ 的刚化值。任意大惯或裂 $p$、任意 $h$ 都可正密度取标记非平凡且行列式为单位的 $s$，读数保留通常主部的精确阶。[完整证明](results/R2039-a-single-split-ray-logarithm-with-its-exact-sign-at-every-auxiliary-depth.md)。
