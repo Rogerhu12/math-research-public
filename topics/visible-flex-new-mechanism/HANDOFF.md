@@ -22,7 +22,7 @@
 
 ## B global　完整闭球的材料与补面
 
-[双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)绕开原两端对。D₀<7.52214062，全时管≥.75221437、完整材图Jac分子>.28917293，同末双签>2.26795014/2.72105271、像差≥.06145。严格保面积与总均曲率；同一登记四时两框严证任共同g误>.52311，任重标亦需>.004。另十二步改形后正焦在t=.92271失门；全族再加.00128614外平行，49钟同张量独谱.368835，有限焦及正签门各余.00012119。七步谱.336625，同登记任g>.27593；再十步49钟.304080，整时材图及双签严过，管余451557胞。另支五步实体的中心面积差严降>.04879，任重标仍需>.001。同一球转配面积/原标的另五物步，角矩差.34896→.17431，四整段材图已严证；真逆两签>2.02985/2.90281、像差>.26725，65钟谱1.55033。再六实步五截面谱.77012。
+[十二步及后续独立更新的闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)：十二步物D₀<7.52214062、全时管≥.75221437、双签>2.26795/2.72105、去标>.06145；任重标仍需误>.004。七步后继自身D₀<7.234645、全时reach≥D₀/10、双签>2.17452774/2.64008967、去标>.16830，全程等面积及总均曲率；固定登记四时严迫共同误>.27593，33钟对数谱.336625。另十步独谱.304080，整时材图及双签已证，管余451557胞。[再八实步](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)65钟谱.273456，材图及双签已证，整管余494448胞。另支五步实体的中心面积差严降>.04879；另一五步的同标逆图双签>2.02985/2.90281、去标>.26725，65钟谱1.55033。六次新形的连续材图已严证，65钟光滑各向异性谱1.49003。
 
 [第276站的双积分闭族](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)全时reach≥.80762、D₀<8.07614、双号>2.42380、去标>.1536；真两端任意注册共同误>.0037。另192步三积分球全管≥.815286、双宏>2.46644；595段另一双积分球全管≥.82483、双签>2.47652/3.31783。[另行32步实体](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)严双签>2.42862135/3.08660930、像差>.27071，真焦<.802517已失原管。
 
