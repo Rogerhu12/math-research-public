@@ -338,3 +338,5 @@
 - [R1786](results/R1786-exterior-laurent-rings-after-free-angular-arclength.md) Even arbitrary moving angular coordinates force a circular waist for finite exterior Laurent rings with finite raw height. The proof treats flat onsets and exact leading cancellations. Six full designs with elliptic and free traces peak in different regions and all miss the Gram and curvature targets.
 
 - [R1751](results/R1751-two-sided-reach-on-four-pairs-of-closed-isometric-jacobi-spheres.md) certifies four noncongruent pairs of closed isometric spheres, each with initial diameter below 3.2, both endpoint reaches at least .32, and full Euclidean material displacement at least .64607.
+
+- [R1757](results/R1757-two-pairs-of-crossings-for-the-whole-three-arm-platform-family.md) excludes the whole three-arm planar return family with one commonly registered upper mark per arm. The sharper convex single-step bound also gives a four-radius threshold for parallel tangent planes. The [record](notes/2026-12-11-r1757-platform-cover.md) covers all three parameters.

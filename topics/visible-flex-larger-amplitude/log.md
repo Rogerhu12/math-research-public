@@ -421,3 +421,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1786. A finite exterior Laurent chart forces circularity at a varying waist even with free angular arclength. Three locked ellipse designs and three free ones miss the full metric.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1751. Directed compact and infinite-tail enclosures certify four complete endpoint pairs with both marked displacement and two-sided reach at the target scale.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1757. excludes every common registration of one permanent upper mark per arm on the three-arm branch. Test independent registrations next.
