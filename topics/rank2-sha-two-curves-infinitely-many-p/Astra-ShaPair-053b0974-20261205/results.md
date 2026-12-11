@@ -181,3 +181,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.687.** [Logarithmically many rational rotations generate the simultaneous lattices, with bounded integral solutions](results/R57-687.md). N阶截断只需O(log N)个范数O(N⁴)的高斯有理旋转。列表与曲线和差分幂次无关。对固定多项式用交换关系给出原整格内系数对数O(N log N)的解，只另付固定坏素数的线性代价。
 
 - **R57.688.** [A polynomial lower bound on the product of the distinct primes needed by rotation differences](results/R57-688.md). 若原多项式的N阶截断由任意正阶旋转差分表示，且输入只在固定坏素数及旋转所用素数处容许分母，则旋转中不同分裂素数的乘积R至少是N的固定正幂。当R≤N^η时额外共同分母对数至少为常数乘Q^(−ω(R)) N log N。
+
+- **R57.689.** [A sharp tail bound across inert primes for the denominators of one rational Euler primitive](results/R57-689.md). 保留z中4m倍次得到一个有理系数表。在每个惰性p取m=(p+1)/4。若G1失败，两行所有Y以上匹配分母的对数都至多(2+o(1))N/Y，且有完整剩余增长公式。单个有限原主部带来的增长率为4p log p/(p²−1)。
