@@ -320,3 +320,5 @@
 - [原1038个以上平滑地址上的新物理二喷修形](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#physical-repair-at-the-independently-recovered-addresses)。初/半/末3/1/1实步在1270–1272点把.969861焦峰降至.999745/1.208132/.996682，半相仍19个超。改初形须按新初径付管。
 
 - A [实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 只由两极给R≥.2848，1ppm共同径g迫短轴全长>2.0481597、累计外行>.11598、最大外坡>.1953；接真实双轴长度及面积总H。
+
+- A 在 .github/workflows/ 增加 analytic-oval-four-implicit-integrals.yml，用于同一真实支撑的面积、总平均曲率和两条实际镜子午线长度全导同时进入完整材料方程，独立加密复验。。
