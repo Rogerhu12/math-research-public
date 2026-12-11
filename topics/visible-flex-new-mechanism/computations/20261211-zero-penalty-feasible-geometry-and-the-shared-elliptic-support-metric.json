@@ -139,5 +139,6 @@
   ],
   "source_parameters": "topics/visible-flex-new-mechanism/computations/20261211-horizontal-support-and-the-entire-intrinsic-angular-map-on_the_analytic_oval.json",
   "hinge": 0.0004,
-  "radial_soft": 0.00015
+  "radial_soft": 0.00015,
+  "penalty": "C1 Huber positive part, zero throughout admissible interior"
 }
