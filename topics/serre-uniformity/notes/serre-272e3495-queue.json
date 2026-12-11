@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-untwisted-central-value-and-all-split-imaginary-twists-from-horizontal-binary-traces",
+  "summary": "虚二次域 K 在二处分裂、p 不分歧时，水平 CM 轨道之差的二进除子恰为 ±12eh_K 倍两素理想之差。检测非零等价于 p 不除倒置二的类数，允许 p 整除普通类数。故任一非零原标准检测均有共同基本商，其未扭中心值非零、虚扭曲为单零，两侧完整 Sha 有限。K 可固定为 Q(√−7)。",
+  "gap": "对每一原点存在有理秩零且中心非零的共同商，尚未排除同一商上三次标准分量的实际非挠点。",
+  "more": "论证能否同时固定所有 Eisenstein 分量，或把原点的标准投影同这些轨道的局部限制直接比较。",
+  "msg": "detect horizontal traces by the localized class number and force a nonzero untwisted central value"
+ }
+]
