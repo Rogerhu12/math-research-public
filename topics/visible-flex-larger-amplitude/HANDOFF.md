@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 42b7d7fad7660eca2086f8f310f7cc7c457e9e5c
+Latest README comparison: 4b5a1ee0614568d94b8fb062e2d1c84847799490
 
 ### 当前真实闭族与缺口
 
@@ -46,3 +46,5 @@ Latest README comparison: 42b7d7fad7660eca2086f8f310f7cc7c457e9e5c
 [R1983](results/R1983-plane-support-coordinates-and-the-actual-height-of-the-elliptical-shoulder.md) retains both full ellipse-shoulder budgets, their three physical metric residuals, and the exact height correction.
 
 [R2030](results/R2030-the-full-operator-on-two-finite-quintic-closed-motions.md) 用两份完整的五次位置拼接实算全时全空间谱误差界，所有单元满足采样条件；实测峰值均超过 247 ppm，在肩带中段。
+
+[R2038](results/R2038-the-degree-ten-return-on-the-same-spatial-input.md) 较大空间上有理时间分子增到十次，实测最大 142.248 ppm，峰值仍在同一盘内径角点。
