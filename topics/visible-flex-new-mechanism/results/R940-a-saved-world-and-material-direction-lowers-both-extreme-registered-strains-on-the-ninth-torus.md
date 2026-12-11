@@ -127,3 +127,13 @@ is below the true surface area density. Its concave quadratic part has rank at m
 
 The physical search also retains a separate fixed-plane lower comparison. At any whitened coframe $C$, choose a three-by-two matrix $P$ with orthonormal columns. The affine matrix inequality $\operatorname{sym}(CP)\succeq\sqrt{1-e}\,I$ suffices for the lower relative Gram bound, by pairing $C^\top v$ with $Pv$. At the center of a step its thin polar factor gives exact singular values. This lower test and the concave area test generate separate proposals, which are judged on the same actual fixed tensor. The implementation can use all 180 real world coefficients of the spatial modes $0<|k|_1\le5$ on selected time intervals, including the genuinely separated class at knot $315$. The displacement is zero at time zero.
 
+
+
+The same flux also specifies the orientation of the necessary change. With $\phi$ the angle between the old physical flux direction and a principal direction of *larger* relative length stretch, the complementary energy density divided by its old value is $K\cos^2\phi+K^{-1}\sin^2\phi$. Suppose $K\le28/25=1.12$ throughout. At sites where $\cos^2\phi\le1/2$ this ratio is at most $b=(28/25+25/28)/2$; it is $1$ where the stretch is isotropic. On the remaining sites it is at most $28/25$. For the extremal class of the certified $0,315$ pair, a successful correction to one part per million must therefore have
+$$
+\omega\{K>1,\ \cos^2\phi>1/2\}>
+\frac{1.10753725027710\sqrt{999999/1000001}-b}{28/25-b}
+>0.89025534 .
+$$
+Thus physical changes with at most $12\%$ relative length anisotropy must point along this old harmonic flux within $45^\circ$ on more than $89.0255\%$ of its energy mass. The numerical comparison measures the directional mass and the actual complementary energy independently of the largest local dilation.
+

@@ -80,8 +80,10 @@ def marked_budget_from_original():
     lo,hi=ratio(late,early,[int(x) for x in v])
     if not lo>1:raise ArithmeticError('chosen marking did not witness the original gap')
     k=((arb(1000001)/999999).sqrt()).upper()
+    cap=arb(28)/25;bad=(cap+1/cap)/2
     return v/np.linalg.norm(v),dict(integer_class=v.tolist(),ratio=[str(lo),str(hi)],
-                required_excess_for_one_ppm=str((lo/k-1).lower()))
+                required_excess_for_one_ppm=str((lo/k-1).lower()),
+                required_mass_within_45_degrees_for_dilation_1p12=str(((lo/k-bad)/(cap-bad)).lower()))
 
 
 def actual_marked_budget(T,V,grid,v,Hnew):
@@ -90,8 +92,11 @@ def actual_marked_budget(T,V,grid,v,Hnew):
     flux=(oldC@alpha[...,None])[...,0]
     site=np.sum(flux*alpha,axis=1);energy=float(np.mean(site))
     G=T@T.swapaxes(-1,-2);L=np.linalg.inv(np.linalg.cholesky(G))
-    Z=L@V;ev=np.linalg.eigvalsh(Z@Z.swapaxes(-1,-2))
+    Z=L@V;ev,axes=np.linalg.eigh(Z@Z.swapaxes(-1,-2))
     dil=np.sqrt(ev[:,1]/ev[:,0]);omega=site/site.sum()
+    direction=(np.linalg.cholesky(G).swapaxes(-1,-2)@flux[...,None])[...,0]
+    cs=np.sum(direction*axes[:,:,1],axis=1)**2/np.maximum(1.e-30,np.sum(direction*direction,axis=1))
+    positive_angle=(dil>1.+2e-12)&(cs>.5)
     area=np.linalg.norm(np.cross(V[:,0],V[:,1]),axis=1)
     trace=np.einsum('ni,nij->nj',flux,V)
     trial=float(np.mean(np.sum(trace*trace,axis=1)/area)/energy)
@@ -100,6 +105,7 @@ def actual_marked_budget(T,V,grid,v,Hnew):
         raise ArithmeticError('discrete Dirichlet/flux or dilation comparison')
     return dict(weighted_excess=float(omega@(dil-1)),complementary_flux_ratio=trial,
                 actual_class_reduction=float(realized),harmonic_fraction_above_five_percent=float(omega[dil>=1.05].sum()),
+                harmonic_fraction_inside_45_degrees=float(omega[positive_angle].sum()),
                 largest_relative_dilation=float(dil.max()))
 
 
