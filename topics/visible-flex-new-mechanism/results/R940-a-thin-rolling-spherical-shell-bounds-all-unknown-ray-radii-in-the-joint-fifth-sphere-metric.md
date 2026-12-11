@@ -607,3 +607,6 @@ d\times Rb=pb\bar q+qb\bar p,\qquad |d|^2=4|p|^2 .
  K_{ij}=(b_i^\top P_t^{-1} b_j)\sum_{\alpha=1}^3 S_{i,\alpha}^\top P_x^{-1}S_{j,\alpha}.
 \]
 对偶变量非负且每类总和至多 \(w_\ell\)；真实空间导数、上焦与下焦、镜像远足和柱足均使用相同的材料位置基。这个化简只针对当前接触集的一阶目标。空间新场须重新计算，并在独立时间和材料网下核实际谱和足；拒绝候选暴露的足和时刻回到下一轮，保存其完整位置系数。[全时结点位置求解源码](https://github.com/Rogerhu12/math-research-public/blob/ee803d10eb6f215311b8d065f146a9f7ad974e05/topics/visible-flex-new-mechanism/scripts/r940_fit_the_fifth_sphere_from_a_joint_gram_matrix_of_true_cartesian_positions_normals_and_material_frames.py)
+
+
+四种全时正旋转各做三次系数选择。实际非零公共荷的三Gram差二次抵消在工作网的相对误为 \(2.3971\,10^{-13}\)。一个非零初形把工作谱差 .62363814 降到 .62224366，同时把焦比升至 1.22212626、普通足比升至 1.21532108。十二次比较均保留零初形改量。在另一个独立时材网上，原场的柱足超额达到 .00537457，此前的 .00506424 不能作为全物上界；前一独网已经发现在这里未取到的焦比 1.09191086。完整时间求解同时恢复这两套实测热点，初度量仍取真实零改初物。[共同初帽与整段空间位移](https://github.com/Rogerhu12/math-research-public/actions/runs/48869386168)，复算数组 ZIP SHA256 fbfd58f9eccad0a200ba934b83dd31227207494f6fc1dad6b3ff32c5c7a846e3。
