@@ -4,65 +4,9 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4c6184882c89abfc0d1602a752f51c4c210e726f
+Latest README comparison: a7fca009da5ad339a2cf096cafe3f98e7048736f
 
-[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
-
-[R1920](results/R1920-a-complete-position-shoulder-with-certified-curvature-and-inward-normal-support.md) bounds curvature by 2.720 over the entire explicit shoulder and proves positive weighted support on its .331 inward offset and both complete polar disks.
-
-[R2043](results/R2043-a-simultaneous-position-projection-on-the-whole-resonant-sphere-and-a-uniform-curl-estimate.md) recovers a global sphere position from a uniform curl bound and measures two complete joint space-time projections at a fixed metric and marked waist.
-
-[R1924](results/R1924-a-thick-closed-motion-containing-both-complete-polar-disks-and-the-original-metric-waist.md) closes both actual polar disks and the original metric waist with whole reach at least .331, initial diameter below 3.294 and marked displacement at least .664.
-
-[R2073](results/R2073-a-finite-length-ratio-test-from-signed-mean-curvature-on-nearly-spherical-disks.md) Weighted disk area second differences and the first harmonic of the normal give a signed curvature test. It excludes the original high corner at length ratio 1.0000012, allowing .005 errors in terminal arm positions and normals.
-
-[R2047](results/R2047-gaussian-curvature-of-the-actual-initial-disk-on-the-higher-order-resonant-sphere.md) Two independent spatial grids find negative initial polar curvature and upward graph normals on the fixed higher-order sphere. Both elliptic height checks end at their initial guard.
-
-[R1928](results/R1928-two-whole-diagonal-metric-entries-on-the-same-thick-closed-physical-motion.md) keeps the whole .331 tube, both actual disks, the true waist and the macroscopic motion while bringing both whole diagonal Gram entries within one ppm.
-
-[R1932](results/R1932-exact-total-area-on-the-thick-two-diagonal-motion.md) Constant total area, two ppm diagonals and whole reach on one closed movie.
-
-[R2051](results/R2051-signed-height-recovery-and-physical-rim-drift-on-the-actual-resonant-disk.md) Both signed Darboux fits restore real closed positions. The denser checks give 783.62 and 257690.85 ppm, with largest loss near the cap join.
-
-[R2094](results/R2094-gaussian-curvature-in-the-shared-initial-form-solve.md) The third solve has measured operator peaks below .737 ppm at half and final time. Interpolation still exceeds 11 ppm.
-
-[R2077](results/R2077-a-larger-marked-motion-and-staggered-departure-equations.md) Eight true arm labels give material displacement above .257 times the initial diameter on the R1997 movie. The first staggered two-stage endpoint search has no passing rows.
-
-[R2106](results/R2106-the-complete-prescribed-node-kernel-on-four-physical-films.md) Keeping all 16 original surfaces, degree 21 lowers the third full-film operator peak to a sampled 1.059 ppm. The peak at the fixed last position still fails.
-
-[R1936](results/R1936-global-area-density-with-the-actual-marked-waist.md) Whole area density within .8 ppm with both hard disks fixed, or exact with fixed waist.
-
-[R2081](results/R2081-a-straight-arm-needs-a-long-transverse-distance-to-a-spherical-edge.md) A limiting flat strip of width B between two straight marked sides and a spherical edge of length p must have min(p,πρ)≤(1/ρ−ρ)B/2 under reach ρ≥.70. Only one configuration is used.
-
-[R1940](results/R1940-a-global-marked-geodesic-chart-on-the-thick-shoulders.md) Normal waist geodesics foliate both shoulders to the complete cap cuts.
-
-[R2085](results/R2085-a-moving-partition-for-the-early-turns-of-a-thinner-belt.md) A short initial straight permits signed rim-centre heights. Eleven endpoint searches pass their sampled tests and seven of eight phase laws separate the opposite early turns on the tested grid. The initial corner still needs reshaping.
-
-[R1944](results/R1944-independent-adjustment-of-the-physical-waist-to-cap-distances.md) Independently control finite hard-to-hard distances and total area by actual free-shoulder displacements.
-
-[R2055](results/R2055-global-angular-uniformization-and-physical-radius-on-the-higher-order-resonant-sphere.md) Global angular reconstruction on the fixed initial sphere gives 23.3122 and 28.3653 ppm on the two denser readbacks.
-
-[R2059](results/R2059-the-total-solid-angle-and-a-marked-direction-transport-on-the-resonant-sphere.md) A necessary solid-angle bracket and a conditional exact marked transport. Two true-sphere budgets returned 230.084 and 41.238 ppm.
-
-[R2110](results/R2110-release-the-final-surface-at-fixed-metric-and-marked-trajectory.md) The fixed R2106 section 2 metric admits a changed path sampling .900 ppm after releasing the other time sections while keeping the marks.
-
-[R2114](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md) With the same R2094 section 2 initial form and all 19 node surfaces prescribed, degrees 25 and 28 sample .80218 and .78790 ppm. Section 0 supplies the whole-domain test.
-
-[R1948](results/R1948-all-boundary-distance-and-landing-functions-on-a-thick-shoulder.md) Physical arm controls span the full linearized boundary distance, landing functions and total area.
-
-[R1952](results/R1952-local-nonlinear-realization-of-all-shoulder-boundary-functions.md) Locally realize both full distance and landing maps and total area by thick physical movies.
-
-[R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) The same closed sphere has all-time relative Gram error below one ppm, reach at least .3308, initial diameter below 3.3068 and material and image changes above .6649 and .0666. Fixed-metric convergence remains open.
-
-[R2089](results/R2089-separating-positive-and-negative-bends-through-an-actual-thick-exchange.md) A thick closed motion has initial diameter below 9.94 and full quotient above 2.07. Fixed material intervals separate the bending signs through every phase. A new transverse cut changes the spherical approach.
-
-[R2093](results/R2093-broad-exact-shoulders-with-two-curvature-signs-across-all-the-staggered-turns.md) One common metric on the actual broad shoulders adds over 43 units of nonzero Gaussian-curvature area. A fourth power in Fermi coordinates permits Cauchy continuation through every sign cut and any finite number of bands. The eight remaining sectors are open.
-
-[R2097](results/R2097-signed-shoulders-with-two-simultaneous-moving-polar-caps.md) Six of eight simultaneous product-cap scans retain the signed arm windows at all 18001 sampled inclinations. Two rigorous boxes independently check the final R2089 interval.
-
-[R2101](results/R2101-periodic-angular-splines-on-the-finite-closed-sphere.md) With the actual finite initial metric frozen, three terminal Cartesian spline spaces lower the test RMS to .07700 ppm while the peak stays near the seam at .82 ppm.
-
-[R1956](results/R1956-a-single-physical-shoulder-field-and-the-developed-metric-error.md) One scalar field satisfies both Codazzi equations globally on each marked Fermi shoulder and bounds the actual three Gram errors after development.
+[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
 [R2067](results/R2067-two-times-constrain-every-material-metric-on-the-original-resonant-disk.md) Two independent original-sphere searches locate a same-point, two-time conflict of 1.008128 ppm for arbitrary choices of the material metric.
 
@@ -75,3 +19,5 @@ Latest README comparison: 4c6184882c89abfc0d1602a752f51c4c210e726f
 [R1960](results/R1960-realized-shoulder-curvature-and-compactness-at-fixed-metric.md) The one-field development controls its realized principal curvatures and yields a compact fixed-metric limit under explicit residual and continuity hypotheses.
 
 [R2105](results/R2105-an-integrated-rotation-test-for-the-finite-sphere.md) A closed rotation integral gives a necessary first-derivative correction for exact metric recovery. The finite motion suggests a scale .000149 at the first eighth of the time interval.
+
+[R2083](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) Five downloadable fixed-label triangulations of the certified R2118 sphere, each 915466 bytes, pass outward orientation, closedness and exact-predicate self-intersection checks.
