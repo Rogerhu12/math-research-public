@@ -1,0 +1,184 @@
+name: Separate complete inward and outward ball centers on a single large Enneper disk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-enneper-signed-hard-ball-certificate.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Separate complete inward and outward ball centers on a single large Enneper disk ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["macro48","macro46","compact41"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      ENNEPER_BALL_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prove the normalized physical pair polynomials by exact integer subdivision
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > hard_pairs.py <<'ENNEPER_CONTACT'
+          """Exact signed tangent-ball separation on a complete bounded Enneper disk."""
+          import os, json, math, hashlib, time
+          from pathlib import Path
+          from itertools import product
+          from fractions import Fraction as F
+          import numpy as np
+          import sympy as sp
+          from scipy.optimize import differential_evolution, minimize
+          W=os.environ['ENNEPER_BALL_WORD']
+          pairs={'macro48':(F(6,5),F(12,25)),'macro46':(F(6,5),F(23,50)),
+                 'compact41':(F(11,10),F(41,100))}
+          R,tau=pairs[W]
+          sy=sp.symbols('a b v t')
+          def poly(sign):
+              a,b,v,t=sy
+              a,b,v=[sp.Rational(R.numerator,R.denominator)*x for x in (a,b,v)]
+              r=sp.Rational(tau.numerator,tau.denominator);u=a*a+b*b;A=1+u+v*v
+              D=(1+(a-v)**2+b*b)*(1+(a+v)**2+b*b);B=1+t*t
+              C=(1+u)**2+2*v*v*(a*a-b*b)/3+v**4/9
+              return sp.Poly(D*(B*B*C-sp.Rational(2,3)*v*v*(1-6*t*t+t**4))-4*r*r*B*B
+                          -sp.Rational(8,3)*r*v*B*(sign*a*(2*A-4*v*v)*(1-t*t)+4*A*b*t),*sy)
+          def ld(v):return np.array([float(x) for x in v])
+          def audit_physical(z):
+              x,y=z.real,z.imag;r=x*x+y*y
+              N=np.array([2*x,2*y,r-1])/(1+r);w=z.conjugate()-z**3/3
+              return np.array([w.real,w.imag,(z*z).real]),N
+          def directed_checks():
+              err=0.
+              for vals in product((0.,.19,.34),(.025,.17),(.075,.22),(.15,.7),(-1,1)):
+                  aa,bb,vv,t,sign=vals;a,b,v=np.array((aa,bb,vv))*float(R)
+                  if (a+v)**2+b*b>float(R)**2:continue
+                  # Find a representative common phase realizing each squared-cosine/sign choice.
+                  angle=2*np.arctan(t);M=a+1j*b;A=1+abs(M)**2+v*v
+                  D=(1+abs(M-v)**2)*(1+abs(M+v)**2);cos2=sign*np.cos(angle);sin2=np.sin(angle)
+                  theta=np.arctan2(sin2,cos2)/2
+                  zz=(M-v)*np.exp(1j*theta);ww=(M+v)*np.exp(1j*theta)
+                  X,N=audit_physical(zz);Y,Nw=audit_physical(ww)
+                  val=(np.linalg.norm((Y-float(tau)*Nw)-(X+float(tau)*N))**2-4*float(tau)**2)/(4*v*v)
+                  sym=lambda s:((1+abs(M)**2)**2+2*v*v*(a*a-b*b)/3+v**4/9
+                     -(2/3)*v*v*np.cos(4*theta)-4*float(tau)**2/D
+                     +s*(8/3)*float(tau)*v*((2*A-4*v*v)*a*cos2+2*A*b*sin2)/D)
+                  err=max(err,abs(val-sym(1)))
+              return err
+          def bernstein(poly):
+              deg=tuple(map(int,poly.degree_list()));terms=poly.terms()
+              den=math.lcm(*(int(v.q) for _,v in terms))
+              B=np.zeros(tuple(d+1 for d in deg),dtype=object)
+              for ix,v in terms:B[ix]=int(v*den)
+              for axis,d in enumerate(deg):
+                  d0=math.lcm(*(math.comb(d,i) for i in range(d+1)))
+                  M=np.array([[math.comb(k,i)*(d0//math.comb(d,i)) if i<=k else 0 for i in range(d+1)] for k in range(d+1)],dtype=object)
+                  B=np.moveaxis(np.tensordot(M,B,axes=(1,axis)),0,axis);den*=d0
+              return B,den,deg
+          def transforms(deg):
+              mats=[]
+              for n in deg:
+                  lo=np.array([[math.comb(k,i)*2**(n-k) if i<=k else 0 for i in range(n+1)] for k in range(n+1)],dtype=object)
+                  hi=np.array([[math.comb(n-k,i-k)*2**k if i>=k else 0 for i in range(n+1)] for k in range(n+1)],dtype=object)
+                  mats.append((lo,hi))
+              return mats
+          def evalrat(poly,p):
+              q={x:sp.Rational(y.numerator,y.denominator) for x,y in zip(sy,p)}
+              return F(poly.as_expr().subs(q))
+          def feasible(p):return (p[0]+p[2])**2+p[1]**2<=1
+          def optimize(poly):
+              fn=sp.lambdify(sy,poly.as_expr(),modules='numpy')
+              def val(p):
+                  a,b,v,w=p
+                  return float(fn(*p))+300*max(0,(a+v)**2+b*b-1)
+              bounds=[(0,1)]*4
+              o=differential_evolution(val,bounds,seed=16019,maxiter=110,popsize=12,tol=1e-9,polish=False)
+              q=minimize(lambda p:fn(*p),o.x,method='SLSQP',bounds=bounds,
+                  constraints=[{'type':'ineq','fun':lambda p:1-(p[0]+p[2])**2-p[1]**2}],options={'ftol':1e-13,'maxiter':250})
+              p=np.clip(q.x,0,1);p[:3]*=.9999999
+              rat=tuple(F(int(x*10**7),10**7) for x in p)
+              if feasible(rat) and rat[2]>0 and evalrat(poly,rat)<0:
+                  return dict(status='strict-real-pair-violation',point=list(map(str,rat)),value=str(evalrat(poly,rat)))
+              return dict(status='no-negative-rational-example-found',value=float(fn(*p)),point=list(map(float,p)))
+          def certified(poly,budget=65000):
+              B,den,deg=bernstein(poly);mats=transforms(deg);unit=((F(0),F(1)),)*4
+              stack=[(B,den,unit,0)];nodes=0;good=0;out=0;minbound=None;maxdepth=0
+              while stack and nodes<budget:
+                  b,D,box,d=stack.pop();nodes+=1;maxdepth=max(maxdepth,d)
+                  a0,b0,v0,w0=(z[0] for z in box)
+                  if (a0+v0)**2+b0*b0>1:out+=1;continue
+                  low=b.min()
+                  if low>0:
+                      lb=F(low,D);minbound=lb if minbound is None else min(lb,minbound);good+=1;continue
+                  if b.max()<0:
+                      mid=tuple((x+y)/2 for x,y in box)
+                      if feasible(mid) and mid[2]>0:
+                          val=evalrat(poly,mid)
+                          if val<0:return dict(status='exact-negative-box',point=list(map(str,mid)),value=str(val),nodes=nodes)
+                  if d>=64:
+                      return dict(status='unresolved-depth',nodes=nodes,box=[[str(x),str(y)] for x,y in box])
+                  # Split along the largest exact Bernstein-neighbor variation, giving all directions periodic priority.
+                  scores=[max(abs(np.diff(b,axis=j)).flat,default=0)*deg[j] for j in range(4)]
+                  ax=(d//6)%4 if d%6==5 else int(np.argmax(scores));l,h=box[ax];mid=(l+h)/2
+                  for side,(m,(u,v)) in enumerate(zip(mats[ax],((l,mid),(mid,h)))):
+                      child=np.moveaxis(np.tensordot(m,b,axes=(1,ax)),0,ax)
+                      newbox=box[:ax]+((u,v),)+box[ax+1:]
+                      stack.append((child,D*2**deg[ax],newbox,d+1))
+              return dict(status='exact-positive' if not stack else 'unresolved-node-budget',
+                  nodes=nodes,certified_boxes=good,exterior_boxes=out,remaining=len(stack),depth=maxdepth,
+                  numerator_lower_bound=str(minbound) if minbound is not None else None)
+          def main():
+              selferr=directed_checks()
+              if selferr>5e-12:raise RuntimeError(('signed normal and physical position identity failed',selferr))
+              data={'R':str(R),'tau':str(tau),'world_identity_error':selferr,'sign_cases':[]}
+              for sign in (-1,1):
+                  P=poly(sign);nr=optimize(P)
+                  cert=nr if nr['status']=='strict-real-pair-violation' else certified(P)
+                  data['sign_cases'].append(dict(sign=sign,probe=nr,certificate=cert))
+                  print('EXACT_HARD_PAIR',json.dumps(data['sign_cases'][-1],allow_nan=False),flush=True)
+                  Path('hard-pairs.json').write_text(json.dumps(data,allow_nan=False)+'\n')
+          if __name__=='__main__':main()
+          ENNEPER_CONTACT
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 sympy==1.13.3
+          python -u hard_pairs.py
+          wc -c hard_pairs.py hard-pairs.json
+          sha256sum hard_pairs.py hard-pairs.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: enneper-hard-balls-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/hard-pairs.json
+            ${{ runner.temp }}/hard_pairs.py
+          retention-days: 90
