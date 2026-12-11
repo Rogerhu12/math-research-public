@@ -1,0 +1,1 @@
+{"steps":12,"quad":96,"work":3,"audit":4,"times":[0,0.125,0.25,0.375,0.5,0.625,0.75,0.875,1],"audit_times":25,"tensor_sections":[0.25,0.5,0.75,1],"degree":3,"angle_degree":4,"shape_columns":[30,36,24],"radius_slack":0.0008,"macro_slack":0.002,"wg":36,"wm":30,"active":105,"physical_step":0.0013,"angle_step":0.0045,"tensor_step":0.045}
