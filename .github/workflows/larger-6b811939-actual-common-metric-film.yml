@@ -52,6 +52,18 @@ jobs:
           github-token: ${{ github.token }}
           run-id: 48715500165
           path: ${{ runner.temp }}/physical
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-full-spectrum-tilted-polar-disks-0-48709739059
+          github-token: ${{ github.token }}
+          run-id: 48709739059
+          path: ${{ runner.temp }}/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-world-tilted-polar-disks-0-48711041092
+          github-token: ${{ github.token }}
+          run-id: 48711041092
+          path: ${{ runner.temp }}/outer
       - name: Verify and run the frozen literal source
         run: |
           set -euo pipefail
