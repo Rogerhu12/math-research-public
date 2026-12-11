@@ -10,7 +10,7 @@ jobs:
   physical_phases:
     if: github.event.workflow_run.id == 48757615193
     runs-on: ubuntu-24.04-arm
-    timeout-minutes: 60
+    timeout-minutes: 100
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -18,12 +18,13 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: aa3e337c6ae57a067244b35ee8770d7b5085d27c
+          ref: 6e2e67412a8415800b184fb5e3669a329de16637
           fetch-depth: 1
           filter: blob:none
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_two_lobe_hu_world_after_exact_circumference_registration_of_every_material_circle.py
             /topics/visible-flex-new-mechanism/scripts/r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py
@@ -60,6 +61,10 @@ jobs:
         run: |
           cd topics/visible-flex-new-mechanism/scripts
           python r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/results"
+      - name: Reconstruct the entire arclength clock and move the actual physical cap
+        run: |
+          cd topics/visible-flex-new-mechanism/scripts
+          python r940_change_the_actual_two_lobe_hu_world_after_exact_circumference_registration_of_every_material_circle.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/results/arclength"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
