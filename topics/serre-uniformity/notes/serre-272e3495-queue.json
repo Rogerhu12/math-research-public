@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-unconditional-rank-on-the-split-binary-quotient-for-real-twists-by-squarefree-products",
+  "summary": "当 p≡2 mod3 且在 Q(√−2) 惰性时，整个二进分裂新商在正密度的 +2ℓ 扭曲及相应任意多素因子 +2L 扭曲上有显式点，有理秩至少 φ(p+1)/2。直接用分歧轨道证明整余切对偶格中模 2 不消失，无单一形式的斜率或 Eisenstein 同余假设。",
+  "gap": "检测到的基本型可能随 L 变化，且仍须证明与原曲线二挠类在同一特征零因子上相遇。",
+  "more": "用 CM 轨道的环类特征和检验实际非零投影的解析秩和 Sha，并比较全局类的共同支撑。",
+  "msg": "force unconditional rank on the split binary quotient for squarefree real twists"
+ }
+]
