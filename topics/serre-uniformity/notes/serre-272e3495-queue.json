@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-non-cm-spectra-in-the-single-quartic-type-without-a-pole-by-the-two-unipotent-classes",
+  "summary": "任意非 CM 原点、无极点假设，p≡3 mod 4 时用两个幺幂类之差单独选出四次离散型。取本原旋转角的并集可强迫 ≥p^{1/2−o(1)} 个不同非 CM 复本征系统；固定一个本原角也有对数下界。p≡1 的四次主系列同样成立。",
+  "gap": "四次型内的系统未必包含指定的 CM 新形式。小阶角和实际极点上的逐形式结论仍须分开。",
+  "more": "将精确四次型投影用于实际二、三邻点和锋利的高度比较。",
+  "msg": "detect many non-CM systems in the single quartic finite type without a pole"
+ }
+]
