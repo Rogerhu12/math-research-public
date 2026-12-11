@@ -280,9 +280,9 @@ def joint_direction(world,field,c,route,data,kept,eps,trust,coefficient_window=N
             if np.max(abs(row))<1.e-14:row[:]=0.
     return ans,dict(cut_history=history,remaining_finite_quadratic_model_violation=peak,guide_epigraphs=sol.x[n:].tolist(),rows=len(rhs))
 
-def main(root,aux,out):
+def main(root,aux,out,recovered=None,completed_height=None):
     initial,rim,first,tab,five=restore(root,aux)
-    case=json.loads(next(aux.rglob('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json')).read_text())
+    case=completed_height if completed_height is not None else json.loads(next(aux.rglob('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json')).read_text())
     if 'independent' not in case:
         from r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint import main as finish_attained_height
         case=finish_attained_height(root,aux,out,case)
@@ -311,24 +311,45 @@ def main(root,aux,out):
              spatial_normalization_radius=field.R,position_dependent_weights_per_fiber=3,
              collar_height=collar,original_diameter=case['diameter'],initial_height_controls=case['coef'],
              world_coefficients=case['world_coefficients'],angular_controls=case['angular_controls'],coef=c.tolist(),steps=[],trials=[])
+    if recovered is not None:
+        if 'independent' in recovered:raise ValueError('the fiber independent field already exists')
+        for key in rec:
+            if key not in ('coef','steps','trials') and recovered.get(key)!=rec[key]:
+                raise ValueError(('different frozen height or fiber definition',key))
+        if not recovered.get('steps') or recovered['coef']!=recovered['steps'][-1]['coef']:
+            raise ValueError('the actual accepted final fiber coefficients are missing')
+        c=np.asarray(recovered['coef'],float)
+        if c.shape!=(len(TIMES),field.n) or field.proof(c)!=recovered['steps'][-1]['diameter'] or not field.proof(c)['admissible']:
+            raise ArithmeticError('the recovered fiber world has a different initial diameter proof')
+        _,budget=bank.diameter_radius(initial.s)
+        if budget['diameter_upper']!=case['diameter']['diameter_upper']:
+            raise ArithmeticError('different induced initial diameter')
+        kept={}
+        for t,y,v in recovered['kept']:
+            if y<1:kept.setdefault(float(t),set()).add((float(y),float(v)))
+        rec=recovered.copy()
+        rec['recovered_accepted_fiber_world']=True
+        print('RESTORED ACTUAL FIBER STEPS FOR THEIR MISSING INDEPENDENT WORLD CHECK',len(rec['steps']),rec['steps'][-1]['iteration'],rec['steps'][-1]['factor'],flush=True)
     def save():
-        rec['kept']=[[t,*x] for t,pts in kept.items() for x in sorted(pts)];path.write_text(json.dumps(rec))
+        rec['kept']=[[t,*x] for t,pts in kept.items() for x in sorted(pts)]
+        tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(rec));tmp.replace(path)
     save()
-    # Differentiate the actual Cartesian ambient map independently of the surface coframe and all chart connections.
-    rng=np.random.default_rng(770389);rngc=rng.uniform(-.015,.023,field.n);q=np.zeros((48,6,3))
-    q[:,0,:2]=rng.normal(size=(len(q),2));q[:,0,2]=rng.uniform(collar+.001,np.max(field.points[:,2])+.005,len(q))
-    q[:,1:]=rng.normal(size=q[:,1:].shape);true=field.transform(q,rngc);err=0.
-    for u in ([1.,0.],[0.,1.],[.51,-.87]):
-        u=np.array(u);sq=np.array([u[0]**2,2*u[0]*u[1],u[1]**2])
-        tangent=np.einsum('i,nij->nj',u,q[:,1:3]);acc=np.einsum('i,nij->nj',sq,q[:,3:])
-        def vals(h):
-            v=np.zeros_like(q);v[:,0]=q[:,0]+h*tangent+h*h*acc/2;v[:,1]=tangent+h*acc
-            z=field.transform(v,rngc);return z[:,0],z[:,1]
-        p,dp=vals(1e-7);m,dm=vals(-1e-7)
-        a=np.einsum('i,nij->nj',u,true[:,1:3]);b=np.einsum('i,nij->nj',sq,true[:,3:])
-        err=max(err,float(np.max(abs((p-m)/2e-7-a)/(1+abs(a)))),float(np.max(abs((dp-dm)/2e-7-b)/(1+abs(b)))))
-    if err>6e-6:raise ArithmeticError(('incorrect second derivatives of the physical fiber fields',err))
-    rec['world_jet_check']=err;save()
+    if recovered is None:
+        # Differentiate the actual Cartesian ambient map independently of the surface coframe and all chart connections.
+        rng=np.random.default_rng(770389);rngc=rng.uniform(-.015,.023,field.n);q=np.zeros((48,6,3))
+        q[:,0,:2]=rng.normal(size=(len(q),2));q[:,0,2]=rng.uniform(collar+.001,np.max(field.points[:,2])+.005,len(q))
+        q[:,1:]=rng.normal(size=q[:,1:].shape);true=field.transform(q,rngc);err=0.
+        for u in ([1.,0.],[0.,1.],[.51,-.87]):
+            u=np.array(u);sq=np.array([u[0]**2,2*u[0]*u[1],u[1]**2])
+            tangent=np.einsum('i,nij->nj',u,q[:,1:3]);acc=np.einsum('i,nij->nj',sq,q[:,3:])
+            def vals(h):
+                v=np.zeros_like(q);v[:,0]=q[:,0]+h*tangent+h*h*acc/2;v[:,1]=tangent+h*acc
+                z=field.transform(v,rngc);return z[:,0],z[:,1]
+            p,dp=vals(1e-7);m,dm=vals(-1e-7)
+            a=np.einsum('i,nij->nj',u,true[:,1:3]);b=np.einsum('i,nij->nj',sq,true[:,3:])
+            err=max(err,float(np.max(abs((p-m)/2e-7-a)/(1+abs(a)))),float(np.max(abs((dp-dm)/2e-7-b)/(1+abs(b)))))
+        if err>6e-6:raise ArithmeticError(('incorrect second derivatives of the physical fiber fields',err))
+        rec['world_jet_check']=err;save()
     zero=np.zeros_like(co)
     def audit(c,route,ns,nn,nu,es,hs):
         V=FiberWorld(world,field,c);P=route.graph(V,data)
@@ -348,31 +369,33 @@ def main(root,aux,out):
         if route.returned_paths is not None:route.returned_paths.record(val,c[0])
         return V,P,val
     world.returned_paths=ReturnedPaths(world,field,aux)
-    route=FiberRoutes(world,field,data,10)
-    V,P,cur=audit(c,route,15,32,91,(16,39),7);rec['first']=cur;save()
-    print('ACTUAL INITIAL VERTICAL FIBERS AND INDUCED WORLD TENSOR',field.n,err,cur['gram'],cur['focus'],cur['contact'],cur['network_peak'],flush=True)
-    trust=min(.045,.58/field.count)
-    for j in range(5):
-        z,info=joint_direction(world,field,c,route,data,kept,max(.01,.86*cur['gram']),trust)
-        rec['last_model']=info;save()
-        if z is None:break
-        accepted=False
-        for f in (1.,.5,.25,.125,.0625):
-            trial=(1-f)*c+f*z;proof=field.proof(trial)
-            if not proof['admissible']:continue
-            Y,G,q=audit(trial,route,15,32,91,(16,39),7)
-            row=dict(iteration=j,factor=f,coef=trial.tolist(),gram=q['gram'],focus=q['focus'],contact=q['contact'],
-                     network=q['network_peak'],energy=q['energy_peak'],worst_focal=q['worst_focal'],score=q['score'],diameter=proof)
-            rec['trials'].append(row);save()
-            if q['score']<cur['score']-2e-6 and q['gram']<=cur['gram']+.00015 and q['focus']<=cur['focus']+.0003 and q['contact']<=cur['contact']+.0003:
-                c=trial;cur=q;V=Y;P=G;rec['coef']=c.tolist();rec['steps'].append(row);accepted=True;save()
-                print('ACCEPTED REAL INITIAL FIBER CONTRACTIONS AND SIGNED MOVING CAP PROFILES',j,f,q['gram'],q['focus'],q['contact'],q['network_peak'],flush=True);break
-        trust=min(.06,trust*1.2) if accepted else .45*trust
-        if trust<.001:break
+    if recovered is None:
+        route=FiberRoutes(world,field,data,10)
+        V,P,cur=audit(c,route,15,32,91,(16,39),7);rec['first']=cur;save()
+        print('ACTUAL INITIAL VERTICAL FIBERS AND INDUCED WORLD TENSOR',field.n,err,cur['gram'],cur['focus'],cur['contact'],cur['network_peak'],flush=True)
+        trust=min(.045,.58/field.count)
+        for j in range(5):
+            z,info=joint_direction(world,field,c,route,data,kept,max(.01,.86*cur['gram']),trust)
+            rec['last_model']=info;save()
+            if z is None:break
+            accepted=False
+            for f in (1.,.5,.25,.125,.0625):
+                trial=(1-f)*c+f*z;proof=field.proof(trial)
+                if not proof['admissible']:continue
+                Y,G,q=audit(trial,route,15,32,91,(16,39),7)
+                row=dict(iteration=j,factor=f,coef=trial.tolist(),gram=q['gram'],focus=q['focus'],contact=q['contact'],
+                         network=q['network_peak'],energy=q['energy_peak'],worst_focal=q['worst_focal'],score=q['score'],diameter=proof)
+                rec['trials'].append(row);save()
+                if q['score']<cur['score']-2e-6 and q['gram']<=cur['gram']+.00015 and q['focus']<=cur['focus']+.0003 and q['contact']<=cur['contact']+.0003:
+                    c=trial;cur=q;V=Y;P=G;rec['coef']=c.tolist();rec['steps'].append(row);accepted=True;save()
+                    print('ACCEPTED REAL INITIAL FIBER CONTRACTIONS AND SIGNED MOVING CAP PROFILES',j,f,q['gram'],q['focus'],q['contact'],q['network_peak'],flush=True);break
+            trust=min(.06,trust*1.2) if accepted else .45*trust
+            if trust<.001:break
     route=FiberRoutes(world,field,data,18);V,P,end=audit(c,route,35,64,193,(27,71),21)
     rec.update(independent=end,diameter_certificate=field.proof(c),all_waist_paths=boundary_path_envelope(P,rim,V));save()
-    if 'initial_waist_speed_upper' in case:
+    if recovered is None and 'initial_waist_speed_upper' in case:
         rec['conditional_reach_point_cloud']=(case['conditional_reach_point_cloud'] if not np.any(c[0]) and 'conditional_reach_point_cloud' in case else reach_route_cloud(V,case['initial_waist_speed_upper']));save()
         print('ACTUAL FIBER WORLD AND ALL UNMARKED BOUNDARY REGISTRATIONS IN THE CONDITIONAL REACH CLOUD',[(r['allowed_euclidean_position_error'],r['initial_rim_distance_upper'],r['common_free_metric_epsilon_lower']) for r in rec['conditional_reach_point_cloud']['point_box_cases']],flush=True)
     print('INDEPENDENT ACTUAL INDUCED INITIAL METRIC WITH A CONVEX HULL DIAMETER BOUND',len(rec['steps']),end['gram'],end['focus'],end['contact'],end['network_peak'],end['energy_peak'],rec['all_waist_paths']['complete_arclength_registration'],flush=True)
+    return rec
 if __name__=='__main__':main(*(Path(p) for p in __import__('sys').argv[1:4]))
