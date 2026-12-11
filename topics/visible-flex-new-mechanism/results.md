@@ -387,3 +387,5 @@
 - [真实相位与旋转的空间凸组合](results/R940-real-spatial-mixtures-of-associated-phases-and-rotations-give-one-physical-torus-with-affine-finite-tensor-and-all-direction-curvature-cones.md)。切向谱校正可保两条中心主曲率，完整物理场用同一初始度量进行检验。
 
 - [单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)。基球全时法管至少 $.885$，真实横截剪切后的法管仍 $>.88476$。核射线材钟的双点障碍给任共同误差 $>.9989$。
+
+- R940 已证明 [三时窗真补片](results/R940-a-true-common-negative-metric-goes-past-the-crossing-height-with-global-balls-in-three-time-windows.md) 共同负K真补到.002230，越过实相交点；三正长时窗整带与两片双序法球.8979，仍须越过扫端。
