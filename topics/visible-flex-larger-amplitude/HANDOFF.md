@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ba2d0a81bec6beb8b1df58eb50a6190c70a1b764
+Latest README comparison: ba1ea8593ce3a704f11d3be76429ba9acd241b93
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -39,3 +39,5 @@ Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full 
 [R1864](results/R1864-a-quantitative-developed-boundary-and-cross-piece-clearance-for-the-true-polar-cap.md) bounds true cap rim position and frame errors by $.00501$ and $.00292$, and proves cap-to-waist clearance $>.916938$.
 
 [R1901](results/R1901-planar-counterturns-at-the-original-belt-mouth-fail-an-endpoint-normal-test.md) A sharp lower chord estimate for zero net turning and a one-normal bound for short geodesics exclude the original mouth data even with arbitrarily many planar bends up to a signed tangent crossing.
+
+[R1946](results/R1946-two-tangent-test-for-the-time-degree-of-a-material-motion.md) excludes an actual quadratic Cartesian interpolation of the R1808 pair even at .0012 angular error and a quartic at 2e−10, for arbitrary endpoint poses. It also gives the two-tangent test for changed initial shapes.
