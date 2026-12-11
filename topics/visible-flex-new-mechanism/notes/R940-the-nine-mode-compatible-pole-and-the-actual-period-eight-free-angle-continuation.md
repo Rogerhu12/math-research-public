@@ -66,3 +66,19 @@ The [prolonged physical disk](https://github.com/Rogerhu12/math-research-public/
 The verification grid has 17 clocks. The final peak spectrum is at $(t,y,x)=(0,.302373,.0888671875)$, and the focal ratio at $(0,.987445,.2705078125)$. Thus the actual new branch has not improved on the previous 60-step field in either independent peak. The first stage has a large discrepancy between its training and testing clocks. This motivates freeing time controls and retaining the literal waist between lattice shifts. The sampled determinant and initial radius do not furnish a continuum proof.
 
 Archive 16527104316 SHA-256 fb7847eed5ee9952b5dca491a7513d5579fda92a7d2bed3e0adbc022e09ca725. `compatible-pole-0.npz` SHA-256 34123e88a3b8f8546b963603dce129f9ea293299aecea72c9b9d26ea39568faa, `compatible-pole-1.npz` SHA-256 af01f1dca3526d17cfa41bc3266910977f4181431f6f0ff662e49fdd52950a7e.
+
+## Literal fractional clocks and the anisotropic normal support
+
+In [the time extension](https://github.com/Rogerhu12/math-research-public/blob/b805cdefbb65725c2e0f6bf583332678a392674f/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b805cdefbb65725c2e0f6bf583332678a392674f/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48799029931 the continuous physical phase is used before folding to the axial seed. Fractional lattice shifts apply complex phase factors to the Fourier expansion. The literal analytic waist and its first two derivatives at the same unrounded time supply the difference from the filtered extension near the boundary. The new cubic spline controls at $0,.17,.347,.642,.827,1$ reproduce the initial global cubic through two time derivatives with absolute differences below $6.76\cdot10^{-14}$. At $t=\sqrt{.2}$ the exact waist two-jet test has discrepancy $5.33\cdot10^{-15}$. The three 25-clock pole tests have determinant errors below $5.56\cdot10^{-16}$. The directional cost derivative in the shared polar curvature at step $10^{-6}$ has relative error $1.03\cdot10^{-9}$.
+
+Using [weighted support](../results/R940-positive-weighted-support-of-the-inner-offset-gives-a-full-tube-even-with-saddle-poles.md) with vertical coefficient .24 gives the following actual samples at $R=.2982$. The plain support column uses coefficient one. Both columns use the inner offset.
+
+| updates | independent grid including controls | peak spectrum | focal ratio | weighted minimum | plain minimum |
+|---|---:|---:|---:|---:|---:|
+| input | 23 | .02890586 | 1.049072 | .133316 | −.280089 |
+| 21 | 24 | .03022410 | 1.299016 | .130721 | −.279671 |
+| 56 | 32 | .03128891 | 1.163728 | .133260 | −.281317 |
+
+At the last field the sampled joint weight interval contains $[.015849,.486963]$. This removes an actual failure of the ordinary support criterion. The focal peak is at $(5/27,.990715,3.7978515625)$ and the spectrum peak at $(4/27,.97261,3.478515625)$. Both requirements fail. The polar determinant is −.1485596, the sampled initial radius 1.485132. The separate continuous phase and weighted support changes are useful in the canonical chart calculations even though this direct branch has regressed.
+
+Archive 16535686340 SHA-256 ebd93401efd28de6f1fe9206e5b414991f2810c28607aaa79a21d952f0ef03b0. `compatible-pole-0.npz` SHA-256 d55e93151a681e42a7a7bb8545d18e7e8d39275cad651a8182b6cdc7242a2df1, `compatible-pole-1.npz` SHA-256 9a208d8323c7d6d87eb29043804bf7b7d7f1b3c88fed982b11abc920540783e5.
