@@ -276,3 +276,5 @@
 - A [实际角图独验](notes/R940-the-actual-angular-primitive-exposes-the-failed-registration-of-the-gauss-cap.md) 真弧钟与极修正后原Gauss候选Jac最低−62.28，相对范数3.875；两级角积分差小，已改直接实解curl与相对范数。
 
 - [新.985滚球的连续全管、两签及像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-opened-sphere-passes-the-continuous-tube-image-and-both-marked-tests)。190全时胞零余，D₀≤9.64、reach>.965001495、D₁>9.9243、δE>.14215，十同标两号>3.11370855439/2.99303868907，面积与总平均曲率严格不变。凸端仅凭重标不能有精确共同g。
+
+- [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。

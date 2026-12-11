@@ -156,3 +156,12 @@ Hence \(D_1>9.9243\) and \(\delta_E>.14215\) under either orientation. The same-
 The different endpoint diameters also preclude an exact common metric on these two fixed convex images by convex-surface rigidity. The sampled three-dimensional return test above addresses one specific finite-error obstruction. A physical change of the complementary surface is still required for frozen refinement, including constructions using nonconvex phases.
 
 [Complete directed phase cover and endpoint computations](https://github.com/Rogerhu12/math-research-public/actions/runs/48735565190/artifacts/16496877305), archive SHA-256 71c7979e1f30bba801481d180228e8719dbf207f5c78402df5680499add6bc70.
+
+
+### The actual radial geometry and both developed tangents
+
+On the same opened surface the true normal parallel \(sK+R\mathbb B\) admits a single physical ray from the center \(sC\) through each spherical direction \(u\). For difficult rays one can find the last point on that ray by maximizing \(t\) in the four real variables \((y,t)\) subject to the convex inequalities \(F_K(y)\le0,\ |y-C-tu|^2\le(R/s)^2\). At a regular optimum the outward normal is the direction of \(C+tu-y\). The differential in direction coordinates is \(\rho(I-un^\top/(n\cdot u))\), where \(\rho=st\). A logarithmic barrier gives numerical ray recovery including the tightly rounded portions without selecting one Gauss-parameter branch.
+
+At a flat exposed rolling label the two material derivatives are also known. With material angle \(\phi\), transverse unit tangent \(T\) and unrolled axial unit \(e_y\), they are \(\cos\phi\,T+\sin\phi\,e_y\) and \(-\sin\phi\,T+\cos\phi\,e_y\). The next numerical registration fits both physical tangents and the position at each of the ten labels. At all three computed phases the convex return solved all 58 requested radial addresses. The largest relative Gram deviations on the ten labels fell below \(1.2\,10^{-11}\). The interpolated global angle map, however, has sampled signed Jacobians as low as \(-.13933\) and \(-1.78610\) at the two later phases and therefore fails as a material registration. This is an actual sign reversal on that numerical candidate. The physical radial data, spherical radius gradients and Hessians are retained separately from the angle interpolation.
+
+[All three physical ray fields and their angle derivatives](https://github.com/Rogerhu12/math-research-public/actions/runs/48736120444/artifacts/16497525680), archive SHA-256 32276a5e6931cd4e6e614e5ebef459409c5474788dc4e7ab62608b64246af713.
