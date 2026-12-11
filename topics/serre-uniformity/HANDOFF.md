@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：e0eaebfac7fd03e86c262f0b54b7823c08fc9d9b。
+最近读过 README 的提交：34af9d4d94e8b7cb025439ceb083507faa09cd91。
 
 ## 近期已证明
+
+- [**R2119-one-linear-system-on-the-direct-support-with-sextic-residues-for-all-inert-opposite-primes**](results/R2119-one-linear-system-on-the-direct-support-with-sextic-residues-for-all-inert-opposite-primes.md) 已证明。整 B2 奇纯三次单位线在 3 恰除 p+1 时，固定 Q(∛2) 内取范数 p 的生成元，求出所有惰性反向素数及 p 为立方的分裂反向素数上另一条实际三分之一点的特征值。它们和全部正向素数的局部条件、二三及 p 的值必须由同一有限域线性系统实现。
 
 - [**R2119-exact-third-sphere-additive-descent-at-the-small-transverse-jump**](results/R2119-exact-third-sphere-additive-descent-at-the-small-transverse-jump.md) 已证明。第三球小横跳 j=n/3−1 时再有一层有限方向。取兼容的二层 Teichmüller 标记，模全有限的 ΔT^(d−2) 空间，只余 d−4 与 d−3 两行，维数分别 n/3−3 与 n/3。用不变导数的一次 Hasse 修正排除更低各行。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-untwisted-central-value-and-all-split-imaginary-twists-from-horizontal-binary-traces**](results/R2119-the-untwisted-central-value-and-all-split-imaginary-twists-from-horizontal-binary-traces.md) 已证明。虚二次域 K 在二处分裂、p 不分歧时，水平 CM 轨道之差的二进除子恰为 ±12eh_K 倍两素理想之差。检测非零等价于 p 不除倒置二的类数，允许 p 整除普通类数。故任一非零原标准检测均有共同基本商，其未扭中心值非零、虚扭曲为单零，两侧完整 Sha 有限。K 可固定为 Q(√−7)。
 
-- [**R2119-paired-twists-for-arbitrary-real-and-imaginary-quadratic-fields-with-one-dyadic-place**](results/R2119-paired-twists-for-arbitrary-real-and-imaginary-quadratic-fields-with-one-dyadic-place.md) 已证明。任意实、虚二次域各有唯一二进位且 p 不分歧、不除两类数时，两扭曲分别有一阶和零阶中心值、相同算术秩及有限 Sha，可同任一原二挠非零检测共用一个基本商。两域在二处都分歧时改用向上的二同源，目标格的特征和恰消失。非 Wieferich 时同一商同时适用于全部这些域。
-
 ## 当前缺口和工作文件
 
-全部第三球局部维数已定，仍须辨认进入相对 Sha 的方向，并在任意高度控制同样的有限方向。
+p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符号乘积配合。
 
-按 p 进位追踪末轴逐层下压时的精确不变导数，检查可否统一计算高层全部阈值。
+用同一个有序三分点确定剩余的根，并研究这些方程的共同解。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

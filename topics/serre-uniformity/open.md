@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-linear-system-on-the-direct-support-with-sextic-residues-for-all-inert-opposite-primes**](results/R2119-one-linear-system-on-the-direct-support-with-sextic-residues-for-all-inert-opposite-primes.md) 已证明。整 B2 奇纯三次单位线在 3 恰除 p+1 时，固定 Q(∛2) 内取范数 p 的生成元，求出所有惰性反向素数及 p 为立方的分裂反向素数上另一条实际三分之一点的特征值。它们和全部正向素数的局部条件、二三及 p 的值必须由同一有限域线性系统实现。
+
+p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符号乘积配合。 用同一个有序三分点确定剩余的根，并研究这些方程的共同解。
+
 [**R2119-exact-third-sphere-additive-descent-at-the-small-transverse-jump**](results/R2119-exact-third-sphere-additive-descent-at-the-small-transverse-jump.md) 已证明。第三球小横跳 j=n/3−1 时再有一层有限方向。取兼容的二层 Teichmüller 标记，模全有限的 ΔT^(d−2) 空间，只余 d−4 与 d−3 两行，维数分别 n/3−3 与 n/3。用不变导数的一次 Hasse 修正排除更低各行。
 
 全部第三球局部维数已定，仍须辨认进入相对 Sha 的方向，并在任意高度控制同样的有限方向。 按 p 进位追踪末轴逐层下压时的精确不变导数，检查可否统一计算高层全部阈值。
