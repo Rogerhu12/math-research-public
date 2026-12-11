@@ -330,3 +330,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-directed-mirror-lengths.yml，用于实际端点交换两轴的同材路直接约束任意共同g，另对17个已改物的两轴长度逐次有向封闭。。
 
 - A [全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
+
+- A 在 .github/workflows/ 增加 analytic-oval-corrected-axes-full-geometry.yml，用于从已修正的17个实际物理场解析严格覆盖各角度高度，靠时段仿射性得全部中间时。。
