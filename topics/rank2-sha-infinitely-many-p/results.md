@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2106（The same global classes on one fixed elliptic curve in all angular division fields）**。同一固定曲线 E_{1/225} 和其全部角射线域上，原严格 Selmer 整格的同一批类组成相容的真 Sha 子群。全部方向合计损失精确受真实 Mordell–Weil 格上 det(γ−a) 控制，普通为 m、惯性为 ⌊m/2⌋。原主部若无穷，两类研究素数均给线性增长下界，并有未经系数扩张的固定原子空间每层生存。[完整证明](results/R2106-the-same-global-classes-on-one-fixed-elliptic-curve-in-all-angular-division-fields.md)。
+
 - **R2105（The adjoint unit of the two rank-two curves and the weight-zero extension which it determines）**。原 E225 与 E−200 的 Rankin–Eisenstein 类在 Hom(A,B)(1) 的投影同其真实刚化比值所生成的固定单位严格相差一个非零有理数。每个好分裂 p 上，两处真实对数给权补偿后的唯一全局 η 角色，并给出严格 Selmer 类跨曲线紧支撑提升的精确 PT 判据。 两处对数之比超越，故补偿行的核中没有非零代数斜率。[完整证明](results/R2105-the-adjoint-unit-of-the-two-rank-two-curves-and-the-weight-zero-extension-which-it-determines.md)。
 
 - **R2104（Minimal analytic rank beyond bounded index by an exact squarefree angular inverse）**。在两种研究素数及任意导子 P=p^k 上，补偿 CM 角色只要局部核不超过 P^{1/3−ε}，整条指定轨道上每项均有符号预定的最小解析秩。一个截断于平方自由支撑的有限多项式严格消去短方向，负号一导只多留素数幂项，故无需小素相位的任何假设。[完整证明](results/R2104-minimal-analytic-rank-beyond-bounded-index-by-an-exact-squarefree-angular-inverse.md)。

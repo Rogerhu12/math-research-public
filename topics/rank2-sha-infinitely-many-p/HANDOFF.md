@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d85bd4c55529392363865074ee3b61439058fe57
+最近读过的提交：108e5cfaf990d6c2d71723882a702694c2ca832f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -22,10 +22,6 @@
 
 ## 新增数学结论
 
-### R2102：One residual Selmer space in entire families of finite Tate–Shafarevich groups of analytic ranks zero and one
-
-真有限角 ψ_{1/225}η⁻¹ 与原 E225 的残余表示相同。惯性奇层的有限变曲 Sha[𝔓] 正好是原整个 Selₚ，所有负号层只改变一条局部线并除去一个 Mordell–Weil 方向。统一诱导表示的完美双曲局部配对给两条整 Λ 线；饱和点线、每一固定厚度和全部深层 Smith 指数有统一描述。惯性正层有限总长的截距上界原中心 Selmer 秩。[完整证明](results/R2102-one-residual-selmer-space-in-entire-families-of-finite-tate-shafarevich-groups-of-analytic-ranks-zero-and-one.md)。
-
 ### R2103：The complete ordinary linear coefficient as a residue on one fixed elliptic curve
 
 固定 $Y:X_1(N)\to E_{2025}$，以整系数原函数 $dZ=x\omega$ 的盘留数给出原普通一导 $\Lambda_p^*$ 的全精度定权等式。规范 Frobenius 的微分迹把留数泛函乘以单位根，精度 $p^{k+1}$ 仅需 $p^k+O(k+1)$ 阶极部。首位化为 $B(\mathbf F_{p^2})$ 的真实超奇异像残数与唯一极阶 $p$ 的显式多项式原函数。尚需在某精度证明该和非零。[完整证明](results/R2103-the-complete-ordinary-linear-coefficient-as-a-residue-on-one-fixed-elliptic-curve.md)。
@@ -37,3 +33,7 @@
 ### R2105：The adjoint unit of the two rank-two curves and the weight-zero extension which it determines
 
 原 E225 与 E−200 的 Rankin–Eisenstein 类在 Hom(A,B)(1) 的投影同其真实刚化比值所生成的固定单位严格相差一个非零有理数。每个好分裂 p 上，两处真实对数给权补偿后的唯一全局 η 角色，并给出严格 Selmer 类跨曲线紧支撑提升的精确 PT 判据。 两处对数之比超越，故补偿行的核中没有非零代数斜率。[完整证明](results/R2105-the-adjoint-unit-of-the-two-rank-two-curves-and-the-weight-zero-extension-which-it-determines.md)。
+
+### R2106：The same global classes on one fixed elliptic curve in all angular division fields
+
+同一固定曲线 E_{1/225} 和其全部角射线域上，原严格 Selmer 整格的同一批类组成相容的真 Sha 子群。全部方向合计损失精确受真实 Mordell–Weil 格上 det(γ−a) 控制，普通为 m、惯性为 ⌊m/2⌋。原主部若无穷，两类研究素数均给线性增长下界，并有未经系数扩张的固定原子空间每层生存。[完整证明](results/R2106-the-same-global-classes-on-one-fixed-elliptic-curve-in-all-angular-division-fields.md)。
