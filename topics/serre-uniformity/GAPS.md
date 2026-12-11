@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-full-standard-obstruction-to-splitting-actual-points-at-a-denominator-prime**](results/R2119-a-full-standard-obstruction-to-splitting-actual-points-at-a-denominator-prime.md) 已证明。每个正号真极点 q 都强制原点在经典旧部与其正交补的有理点和之外。两部分有理点的和在整个雅可比中所缺的商含完整秩 q 的模 p 标准表示。该障碍可在有序线对的小域上用 q 处赋值直接检出。
+
+这个有理分解障碍在全射影域局部化后可能失去 q 处的最高一层。须把真正的整体障碍与同一原点的其他层联系。
+
 [**R2119-a-linear-height-over-conductor-gain-from-binary-vanishing-alone**](results/R2119-a-linear-height-over-conductor-gain-from-binary-vanishing-alone.md) 已证明。只要两条 Legendre 类全零，原曲线适当二次扭与 Cartan 扭的对数导子、Cartan 判别式对数都为 O(H/p)。任意 m 的两扭分点合成域的对数根判别式为 O(H/p+log(2m))。两类椭圆接触中非整除部分的全深度也受 H/p 控制。
 
 这一估计限制导子相对高度，仍允许高度随 p 任意增长。须利用同一低次数 Fermat 点的置换对称或其全部分点域约束。
