@@ -1,0 +1,214 @@
+name: Physical direction reweighting on four scales of cubic ambient fields
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > directional.py <<'DIRECTION'
+          """Full material-direction reweighting of regularized cubic displacement fields."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          from scipy import sparse
+          import projected_hessian as H
+          B,F,J,C,S=H.B,H.F,H.J,H.C,H.S
+          MESH=((.22,.40),(.11,.55),(.055,.72),(.033,1.))
+          theta=np.pi*np.arange(12)/12
+          TEST=np.stack([np.cos(theta)**2,F.SQ*np.cos(theta)*np.sin(theta),np.sin(theta)**2],axis=1)
+          def jac(A,W):
+              blocks=[]
+              for j,(v,w) in enumerate(A):
+                  a=W[:,0,j,None];b=W[:,1,j,None]
+                  blocks.append(sparse.vstack([v.multiply(2*a),F.SQ*(v.multiply(b)+w.multiply(a)),
+                                               w.multiply(2*b)],format='csr'))
+              full=sparse.hstack(blocks,format='csr');active=np.unique(full.indices)
+              return full[:,active].tocsr(),active,full.shape[1]
+          def restricted(JG,JT,square,x,y,density):
+              mass=np.einsum('nt,ta,tb->nab',density,TEST,TEST,optimize=True)/len(TEST)
+              def weight(v):
+                  rr=v.reshape(3,-1).T
+                  return np.einsum('nij,nj->ni',mass,rr,optimize=True).T.ravel()
+              diag=square.T@np.diagonal(mass,axis1=1,axis2=2).T.ravel()
+              ridge=.00015+.00004*diag
+              inv=1./(diag+ridge)
+              def apply(z):
+                  return JT@weight(JG@z)+ridge*z
+              a=x.copy();res=-JT@weight(y)-apply(a)
+              z=inv*res;p=z.copy();energy=res@z
+              for _ in range(48):
+                  hp=apply(p);length=energy/(p@hp+1.e-28)
+                  a+=length*p;res-=length*hp
+                  z=inv*res;after=res@z;p=z+after/(energy+1.e-28)*p;energy=after
+              return a
+          def maxpair(r,split):
+              return np.array([F.all_size(r[:split]),F.all_size(r[split:])])
+          def update(t,A,n,h,share,W,r,split,spent):
+              JG,active,fulln=jac(A,W);JT=JG.T.tocsr();square=JG.copy();square.data**=2
+              chosen=np.zeros(fulln);change=np.zeros_like(W);current=r.copy()
+              density=np.full((len(r),len(TEST)),.001)
+              history=[maxpair(current,split).tolist()]
+              rem=share*np.maximum(0.,H.BUDGET-spent)
+              for p in (2,5,11,23,47):
+                  values=abs(current@TEST.T)
+                  bump=(values/(values.max()+.01))**p
+                  density=.00008+np.maximum(.53*density,bump)
+                  v=restricted(JG,JT,square,chosen[active],r.T.ravel(),density)
+                  trial=np.zeros(fulln);trial[active]=v
+                  cost=B.budget(trial,n,h)
+                  trial*=min(1.,1024.*t,float(np.min(rem/(cost+1.e-30))))
+                  delta=B.spline_change(A,(trial-chosen).reshape(3,-1))
+                  linear=B.lin(W+change/1.e9,delta);quad=F.packed(delta)/1.e9
+                  base=maxpair(current,split);gains=[];steps=(.0625,.125,.25,.5,.75,1.)
+                  for u in steps:
+                      ld=current+u*linear;up=ld+u*u*quad
+                      scores=np.array([max(F.signed(up[:split]),F.signed(ld[:split],-1)),
+                                       max(F.signed(up[split:]),F.signed(ld[split:],-1))])
+                      gains.append(max(0.,float(np.min((base-scores)/(base+.01))))**3)
+                  amp=float(np.dot(gains,steps)/(sum(gains)+1.e-18))
+                  chosen+=amp*(trial-chosen);change+=amp*delta
+                  current=r+B.lin(W,change)+F.packed(change)/1.e9
+                  history.append(maxpair(current,split).tolist())
+              return chosen.reshape(3,-1),change,history
+          def main(part):
+              table={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      table.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              grids=[H.sample_grid(d,L,Q,curve) for d in [(117,87,103,.341),(143,107,127,.197),(241,171,173,.683)]]
+              times=np.unique(np.r_[np.linspace(0.,1.,17),np.arange(3,10)/256,
+                                     .015225383132953851,.2730435313490123,.51953125,.7566990905482439])
+              rows=[]
+              for it,t in enumerate(times):
+                  if it%12!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  c=table[float(t)];start=F.bounds(c);spent=start.copy()
+                  xx=[];ww=[];ff=[];base=[];raw=[]
+                  for G,op,dp,ini,ell in grids:
+                      x,w=F.state(t,G,op,dp,z,v,four);f=B.ftangent(x,w,c)
+                      xx.append(x);ww.append(w);ff.append(f);base.append(F.residual(w,ini))
+                      raw.append(base[-1]+B.lin(w,f)+F.packed(f)/1.e9)
+                  x=np.concatenate(xx[:2]);w=np.concatenate(ww[:2]);f=np.concatenate(ff[:2])
+                  xoff=len(xx[0]);r0=np.concatenate(raw[:2]);full=np.zeros_like(w);outside=np.zeros_like(ww[2])
+                  E=H.frame(ww[1]);Tp=H.fproject(xx[1],E,c);third=H.fthird(c)
+                  b0=380.+489.*min(1.,max(0.,float(np.sum(four))))
+                  cap=(997.9-b0)/(1.+b0/1.e9);g0=2*start[1]+start[1]**2/1.e9
+                  audit=[F.all_size(raw[2])];alphas=[];hist=[]
+                  scores=[max(maxpair(r0,xoff))];states=[np.zeros_like(outside)]
+                  for h,share in MESH:
+                      n,A=B.operators(x,w,h);cur=w+(f+full)/1.e9
+                      rcur=r0+B.lin(w+f/1.e9,full)+F.packed(full)/1.e9
+                      cc,du,hi=update(t,A,n,h,share,cur,rcur,xoff,spent)
+                      hist.append(hi);spent+=B.budget(cc,n,h);full+=du
+                      del A
+                      assert np.max(spent/H.BUDGET)<1.+1.e-11
+                      for j in range(0,len(outside),3072):
+                          sl=slice(j,j+3072);m,op=B.operators(xx[2][sl],ww[2][sl],h)
+                          assert m==n
+                          outside[sl]+=B.spline_change(op,cc)
+                      third+=H.cubthird(cc,n,h);Tp+=H.cubproject(xx[1],E,cc,n,h)
+                      d,k=spent[1:];angle=H.tangential_norm(Tp);ell=grids[1][4]
+                      gp=H.relative_net(ww[1],ff[1]+full[xoff:])
+                      conv=2*3.023*(2*d+d*d/1.e9)
+                      g=min(2*d+d*d/1.e9,gp+ell*(conv+2*(1.+d/1.e9)*k),
+                            gp+ell*(conv+2*(angle+d*k/1.e9))+ell**2*(third+3*3.023*k))
+                      alpha=(cap-g0)/max(cap-g0,g+(d-start[1])**2/1.e9-g0)
+                      alphas.append(alpha);states.append(alpha*outside.copy())
+                      a=alpha*full;test=r0+B.lin(w+f/1.e9,a)+F.packed(a)/1.e9
+                      scores.append(max(maxpair(test,xoff)))
+                      b=states[-1];audit.append(F.all_size(raw[2]+B.lin(ww[2]+ff[2]/1.e9,b)+F.packed(b)/1.e9))
+                  s=np.array(scores);weight=np.exp(-np.minimum(700.,(s-min(s))/.006));weight/=weight.sum()
+                  b=np.einsum('i,ijkl->jkl',weight,np.array(states))
+                  ensemble=F.all_size(raw[2]+B.lin(ww[2]+ff[2]/1.e9,b)+F.packed(b)/1.e9)
+                  rows.append(dict(t=float(t),audit=audit,ensemble=ensemble,alpha=alphas,history=hist))
+                  print('DIRECTIONAL_SLICE',float(t),audit,ensemble,alphas,flush=True)
+              file=Path('directional-%d.json'%part)
+              file.write_text(json.dumps(dict(rows=rows,mesh=MESH),separators=(',',':'))+'\n')
+              print('DIRECTIONAL_OUT',part,len(rows),hashlib.sha256(file.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          DIRECTION
+          python -u directional.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2215-directional-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/directional-${{ matrix.part }}.json
