@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1b2acd128209b7b3059733eb0d22a354580bc404
+Latest README comparison: 1c6ff0719934db6d68cd1e49599528b79b0da81e
 
 ### 当前真实闭族与缺口
 

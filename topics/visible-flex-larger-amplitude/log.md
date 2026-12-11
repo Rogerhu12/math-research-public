@@ -621,3 +621,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 13:58 UTC Astra-larger-6b811939-20261207 R1900. Added six moving interior metric collars with certified curvature margins to the marked closed motion. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 13:58 UTC Astra-larger-6b811939-20261207 R2015. Normalized the material area form and two further whole-body integrals while locating the finite shear of the clock cutoff. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 14:12 UTC Astra-larger-6b811939-20261207. Compacted early generated solver histories of runs 148 and 151 with the [exact retrieval list](notes/2026-12-11-r1165-intermediate-traces.md). The full source, parameters, stage summaries, original budget and hashes remain. Continue fixed-metric and free initial surface solves.
