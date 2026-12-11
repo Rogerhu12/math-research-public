@@ -160,6 +160,22 @@ def run(c,parent_path,continuation=None):
                     registered_ii[0].append(Med.at_angle(Y[3]+2*drift[:,None]*Y[4]+drift[:,None]**2*Y[5],ang))
                     registered_ii[1].append(Med.at_angle(speed_ratio[:,None]*(Y[4]+drift[:,None]*Y[5]),ang))
                     registered_ii[2].append(Med.at_angle(speed_ratio[:,None]**2*Y[5],ang))
+                    if c.get('capture_complete_material_jets',False):
+                        raw=W.ring_base(dep);sr,srr,su=raw[2:5]
+                        mean_r=np.mean(sr);mean_rr=np.mean(srr)
+                        D,Dr,Drr=[Med.spec(v,-1) for v in (speed,sr,srr)]
+                        D,Dr,Drr=D-D[0],Dr-Dr[0],Drr-Drr[0]
+                        alpha_r=Dr/ell-D*mean_r/ell**2
+                        alpha_rr=Drr/ell-2*Dr*mean_r/ell**2-D*mean_rr/ell**2+2*D*mean_r**2/ell**3
+                        alpha_ru=sr/ell-speed*mean_r/ell**2;alpha_uu=su/ell
+                        if np.max(abs(qr/ell+alpha_r))>2e-8:raise ArithmeticError('the material longitude and its radial drift disagree')
+                        B2=c['Tw'].frame_basis(c['F'],dep)[2]
+                        inv=ell/speed
+                        drr=inv*(B2@bt-alpha_rr-2*alpha_ru*drift-alpha_uu*drift**2)
+                        drth=-(alpha_ru+alpha_uu*drift)*inv**2
+                        dthth=-alpha_uu*inv**3
+                        for j,correction in enumerate((drr,drth,dthth)):
+                            registered_ii[j][-1]+=Med.at_angle(Y[2]*correction[:,None],ang)
                 if t==0.:
                     T0r=Z0[1];T0u=Z0[2]
                 else:
