@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-fixed-frobenius-test-for-the-local-second-layer-at-every-auxiliary-level**](results/R2119-a-fixed-frobenius-test-for-the-local-second-layer-at-every-auxiliary-level.md) 已证明。固定一个仅在 p 分歧的有限扩张，接收素数 t,u 在其中的 Frobenius 共轭类相同，就有两份模 p² 基本型表示在 p 处严格同构，因而局部 Kummer 条件一致。证明结合有限平坦 Baer 差的分歧上界及一个提升 [p] 的固定全局类。
+
+局部同构尚允许全局差在 t,u 分歧。需用实际类的二阶提升障碍测出该差，判定哪些层上的整体点被迫消失。 继续建立可在上述有限域固定的条件下独立改变的交替障碍矩阵。
+
 [**R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space**](results/R2119-parity-and-a-second-independent-copy-in-the-common-actual-selmer-space.md) 已证明。固定两素数混合域，p 外只取不分歧局部条件。标准张量 W 的重数 D 与 (rs+1)/2 同奇偶。可对所有最大异常原点预选 r,s 使 D 为正偶数，因而在原来的实际 Kummer 类外至少有第二份独立的 W。
 
 第二份是 Selmer 类，尚未断定来自有理点。须比较接收层 t 的模 p² 提升障碍并判定实际类是否来自挠性余核。 继续建立变层的模 p² 局部同构判据及交替配对的变化律。
