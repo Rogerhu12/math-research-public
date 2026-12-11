@@ -1,0 +1,48 @@
+# A raised saddle sphere with two genuine transverse isometric strips and all hard rolling balls
+
+**Status.** Proved on a new placement. A single closed positively radial family has both genuine belt-to-disk strips across the two mirrors, a fixed pointwise area form, all rolling inequalities based on the hard pieces, initial diameter at most $9.962$, and the material and image displacements. All belt-to-disk Euclidean distances stay above two, including at the terminal stage that excluded the low placement. The actual free patches, the curvature of the selected strips and the free-pair tube remain to be solved together.
+
+## A new physical height
+
+Use the original hard four-turn belt $|Y|\le1.04$ and the two moving saddle disks of radius $R=1.2$, with zero physical yaw. The upper disk has its original $a(t)=1/8+(2/9-1/8)t$, $b(t)=-(1/36)/a(t)$ and horizontal position. Translate its center to
+$$
+ H(t)=4.35+1.70 S(2t),
+$$
+where $S$ is a fixed smooth monotone step, identically zero at and below zero and identically one at and above one. For definiteness use $S(x)=e^{-1/x}/(e^{-1/x}+e^{-1/(1-x)})$ on $0<x<1$. The lower disk is the physical quarter-turn and horizontal reflection of this upper disk. Each individual hard metric is unchanged by these actual translations. This is a different placement from both the low disk of R1871 and the two linear height schedules of R1875.
+
+Write $\alpha=|\sin\gamma|$, $h=\cos\gamma$, $c=(1+\alpha^2)^{-1/2}$, $s=\alpha c$, $B=\arccos(h/\sqrt2)$, and $S_b=B+.0001$. For $0\le t\le1/2$ one has $\alpha\le.7$: the angle increases from $-\arcsin(.7)$ to $(\pi/2-\arcsin(.7))/2<\pi/6$. Hence if $\alpha>.7$ the disk height is already $6.05$.
+
+## Ordered cones of actual hard balls
+
+For a hard point $P$ of outward normal $n$ use inner center $U=P-n$ and exterior center $V=P+n$. The ordinary star-shaped hull about zero of an interior ball is
+$$
+ \operatorname{conv}(0,\overline B_1(U))
+       =\bigcup_{0\le\lambda\le1}\overline B_\lambda(\lambda U).
+$$
+Thus the required separation from an open exterior ball is $|V-\lambda U|\ge1+\lambda$. This weaker test allows positively radial graphs whose star kernel need not contain a unit ball.
+
+We first establish the delicate order with $U$ on the upper disk and $V$ on the belt. The disk center estimates of R1805 are unchanged horizontally, $|U_{\rm hor}|<1.473$ and $U_z\ge H-1.16$. The belt exterior center has $|V_{\rm hor}|>3.51$ when $\alpha\le.7$, and always $|V_{\rm hor}|\ge2.227$. The latter follows from the plate lower bound $3.27-h^2cS_b+2h-1.043\alpha\ge2.227+2h-1.111h^2$ and the stronger turning-region bound. We use the complete belt bound $|V_z|\le2.0001$ from R1829. Here is a check of the needed constant. On a turn the vertical coordinate for one choice of signs is
+$$
+ hY+s[hu-\sqrt2(m(u)+\sin\varphi(u))] .
+$$
+Its bracket is decreasing since $m'=\cos\varphi$, $\varphi'\ge0$, and $\sqrt2\cos\varphi\ge h$. The endpoints, also controlling the plates, bound its absolute value on the enlarged $|Y|\le1.043$ by $1.043 h+2\alpha-sh B+.0001$. Here $m(S_b)=\sin B+m_0$, $|m_0|\le.0001$, from the genuine smoothed turn estimates. Put $J=sB+2h/(1+\alpha)$, so the height bound is $2-h(J-1.043)+.0001$. For $\alpha\le.7$, $J\ge(.819)(.785)\alpha+2(1-\alpha)>1.049$. For $\alpha\ge.7$, $B\ge\pi/4+(1-h)/\sqrt2$, and $J\ge(1/2+\pi/(4\sqrt2))\alpha+h/2$. The concave expression on the right exceeds $1.05$ at both interval endpoints. This proves the vertical bound on the full turn and plate, with a genuine extra width.
+
+For $\alpha\le.7$, the horizontal separation $3.51-1.473\lambda$ exceeds $1+\lambda$ for all $\lambda\in[0,1]$. Otherwise $H=6.05$. Write $A=2.227$, $B_1=1.473$, $C=2.0001$, $D=4.89$. For $\lambda\le.49$, $A-B_1\lambda>1+\lambda$. For $\lambda\ge.49$, both $A-B_1\lambda$ and $D\lambda-C$ are positive. The squared separation minus $(1+\lambda)^2$ is at least
+$$
+ (A-B_1\lambda)^2+(D\lambda-C)^2-(1+\lambda)^2>0.
+$$
+Indeed $B_1^2+D^2-1>25.08$, $A^2+C^2-1>7.95$, and $AB_1+CD+1<14.07$, with $25.08(7.95)>14.07^2$. The quadratic has positive minimum on the entire real line. Reflection gives the lower-disk estimate as well.
+
+For a disk exterior center and a belt interior center the vertical separation already exceeds $4.35+.802-2.16>2$, since every belt interior center has absolute height less than $2.16$. Opposite disks are separated more strongly. For the same disk the R1831 inequality $|V-\lambda U|\ge2$ is retained by raising it: the old upper exterior centers are above all upper interior centers, and their difference $V_z-\lambda U_z$ is positive and increases by $(1-\lambda)(H-H_{\rm low})$. The lower disk is its reflection. For two belt centers, the inner centers and zero lie in the convex center body of R1781 and each exterior center is at least two from the body. We may also include the unit ball about zero among the interior balls: every exterior center has norm greater than two. On distinct pieces the inequalities have strict uniform margins, and on the same piece equality relevant for contact requires $\lambda=1$ and contact at a genuine hard position, as in R1819.
+
+## One closed family on the raised placement
+
+On a ray choose a radius between the last interior-ball point and the first exterior-ball point. The just-proved cone order prevents reversal. The compactness and semicontinuity argument of [R1819](R1819-a-closed-low-saddle-sphere-avoiding-every-hard-unit-normal-ball.md) gives strict room at every direction off the true hard graphs. The belt has positive support and a single registered upper rim in angle, and so does the disk. They are ordered in latitude. For example $|z_{\rm belt}|\le2.0402$ and its horizontal radius stays above $1.52$ on the belt by its horizontal tube estimates, whereas on the upper disk $z\ge4.35-.16$ and horizontal radius is at most $1.2$. Thus all upper disk directions lie above the upper belt directions. The lower piece follows by reflection. A small true extension of each hard collar preserves the strict cross-piece bounds; the stronger same-piece disk and belt bounds used in R1819 apply on a sufficiently small extension. Choose the smooth radial selection strictly between the obstacles on the free middle, with finite-group averaging and exact open end collars. This uses only the ordinary radial cones, without requiring a large ball in the star kernel.
+
+Initially the true inside belt centers lie below radius $3.98$. On the upper disk the initial inner center has $|U_{\rm hor}|<1.473$ and $0<U_z\le4.35-.802$. Its full unit ball lies below radius $\sqrt{1.473^2+(4.35-.802)^2}+1<4.98$. The disk and belt hard positions are also below $4.98$, with the stated collar margin. As in R1819 add the upper ceiling $4.981+C_1t$ in the selection for sufficiently large fixed $C_1$, using the bounded velocities of all the hard centers and collars. This proves the initial whole-sphere bound $D_0\le9.962$. Every hard inside and outside open unit ball avoids the complete image. Smooth positive radial parametrization yields embedded spheres, continuously in spatial $C^2$.
+
+The proofs of [R1867](R1867-two-positive-width-common-metric-strips-cross-both-complete-moving-saddle-shoulders.md) now apply on these actual graphs. The two planar mirror curves have a uniformly open interval of strict free radial room, so each can be given a common physical arclength while retaining both genuine collars. The outer cardinal edge is the same flat plate, and the raised disk has exactly the same rotating saddle shape, nonzero longitudinal principal curvature and Fermi metric that enter the flat-to-negative-curvature transition. A vertical translation changes its actual starting position in the frame development and leaves all these local equations valid. The near-disk solution matches the actual translated disk on a genuine open overlap. The strict mixed-piece ball margins just proved and the same-piece flat-face and extended-disk arguments of R1867 justify the relative incorporation of the narrow isometric strips into these very same raised radial graphs. Initial ceilings remain strict on the compact free modification sets. The separate area adjustment on a genuine free cylinder part and relative material registration on the four complementary disks therefore make the area form time independent on the entire closed sphere. All hard labels and the crossed open strips still have their full common positive first form.
+
+For every time, upper-disk physical heights exceed $4.35-.16$ while belt heights have modulus at most $2.0402$. Thus every disk-to-belt physical distance exceeds $2.1498$ at every time, regardless of the chosen material labels. Opposite disks are further apart. The low placement's short cross-piece chord is absent on this actual replacement. These estimates concern separate hard components. They do not establish all metric constraints across the interior of a free sector.
+
+The original belt labels still give terminal material discrepancy greater than $2.04$. The same intrinsic disk center and varying principal-curvature invariant of R1811 exclude image congruence except at finitely many times. Near the terminal time the material and positive image tests hold together. The narrow open strips may have high curvature, and only unit balls based on the hard pieces have been checked against the full image. A quantitative width and curvature-controlled realization of all free sectors with the same metric and a corresponding global reach proof remain necessary.
