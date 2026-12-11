@@ -32,11 +32,17 @@
 
 [整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
 
-[实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角加密后总H差1.626e−7；只限初径的定义已贯穿后继，仍需完整共同g与全时管。
+[实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角分离加密，总H末差1.984e−9且面积差1.225e−11；只限初径的定义贯穿后继，仍需共同g与全时管。
 
 [两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
 
 [两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) Hess支.2778及范数.0374、Gauss支Hess103，焦均未达；从Hess真实末场改解curl及相对范数，积分改分区精算。
+
+[实际角图独验](notes/R940-the-actual-angular-primitive-exposes-the-failed-registration-of-the-gauss-cap.md) 真弧钟与极修正后原Gauss候选Jac最低−62.28，相对范数3.875；两级角积分差小，已改直接实解curl与相对范数。
+
+[极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
+
+[首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 真实Jac已正、相对范数.084，完整谱仍4.906；极点稳定导数核至1e−9，从保存实场继续并接三Gram目标。
 
 [材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。当前已从各自真实末数组切换为 Q/W−1 和角curl，并在水平盖上独立积分真实腰弧钟至极点，价重配后的完整三Gram。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
 
