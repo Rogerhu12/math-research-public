@@ -1,4 +1,4 @@
-name: Enclose the entire moving physical intermediate latitude and its Cauchy shape
+name: Enclose the two true adjacent submeridian chords at the moving interior latitude
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: f878c3826981e0648a2284cc72efe46b6e441d82
+      NEW_SOURCE: 03ece27b5ab92f2fcbd68b2f89cfeb42b9cad608
       LAST_READ: c61a5e79178e2932aa8200e040590e09f5a8be2c
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -53,9 +53,11 @@ jobs:
           rules["README.md"]="a789bb81"
           pathlib.Path("rules.json").write_text(json.dumps(rules))
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          pr=json.loads(fetch("f878c3826981e0648a2284cc72efe46b6e441d82"))
+          pathlib.Path("directed_interior_ring.py").write_text(pr["directed_interior_ring.py"])
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "directed_interior_ring.py"
+              assert path == "actual_adjacent_chords.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -90,13 +92,13 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py directed_interior_ring.py
+          python -m py_compile directed_geometry.py actual_endpoints.py directed_interior_ring.py actual_adjacent_chords.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Enclose normal curvature, the full shape operator, and the closing parameter on every angular cell
-        run: python directed_interior_ring.py
+      - name: Bound the actual piecewise meridian length below and the centered nonlinear chord above throughout both intervals
+        run: python actual_adjacent_chords.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: directed-true-interior-ring-${{ matrix.part }}
-          path: directed-interior-ring.json
+          name: directed-adjacent-true-meridians-${{ matrix.part }}
+          path: directed-interior-ring-chords.json
           retention-days: 30
