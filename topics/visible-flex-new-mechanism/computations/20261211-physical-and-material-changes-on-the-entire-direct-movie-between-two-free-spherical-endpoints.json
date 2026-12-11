@@ -1,0 +1,1 @@
+{"quad":96,"work":3,"audit":4,"audit_times":17,"clocks":[0.25,0.5,0.75,1],"turns":[0.45,0.95,1.55],"shapes":[32,48,24],"mid_degree":4,"steps":12,"delta":0.000003,"radius":0.8085,"curv_buffer":0.0005,"diameter":8.074,"signed_slack":0.002,"wg":14,"wm":18,"raw_step":0.0023,"map_step":0.012}
