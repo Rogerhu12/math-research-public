@@ -281,3 +281,5 @@
 - [R2014](results/R2014-a-height-changing-quarter-turn-with-exchanged-hemispheres.md) 以带高差的腰圈交换两半球，给完整笛卡尔拼接与六点检验。四组最终谱误差均超过 .025。
 
 - [R1888](results/R1888-five-local-controls-preserve-the-balanced-boost-and-both-physical-cap-germs.md) proves that five local changes on any open shoulder interval preserve all four material exit states and the signed end total-mean-curvature difference at the original balanced boost. The two complete polar caps and waist germ stay fixed while a separate shoulder interval changes.
+
+- [R1979](results/R1979-an-elliptical-cylinder-and-the-quadratic-transfer-of-a-compact-metric-pulse.md) gives a thick closed elliptical reference, exact finite-width periodic Gauss–Codazzi development, and its full quadratic outgoing twist. The crowns still need a common metric.
