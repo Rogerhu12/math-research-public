@@ -1,4 +1,4 @@
-name: Develop a genuinely nonplanar metric waist and join both physical outer annuli
+name: Transport the measured waist two-jets across long physical shoulders
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 3517fb22e8170ddd1663b7f72799acfaf40a4ee7
-      LAST_READ: 14a32cf99eae9676421cdb56ba92f847f57a54ad
+      NEW_SOURCE: fa8eee7aecf8aa9dac5b615c9d22a9bbf03fe90d
+      LAST_READ: 845244c3ccd41891a2797ad68d0c88ecafca2bf8
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "nonplanar_belt.py"
+              assert path == "transport_shoulder.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -164,16 +164,23 @@ jobs:
           import json,pathlib
           pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
           PY
-          python -m py_compile nonplanar_belt.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 12e8d674738b91fa02e71fa336819cb4ad39f6cf
+          git -C source show 12e8d674738b91fa02e71fa336819cb4ad39f6cf:topics/visible-flex-larger-amplitude/scripts/r1776/spatial-waist-and-two-connections.json > belt-source.json
+          test "$(git hash-object belt-source.json)" = "3517fb22e8170ddd1663b7f72799acfaf40a4ee7"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("nonplanar_belt.py").write_text(json.loads(pathlib.Path("belt-source.json").read_text())["nonplanar_belt.py"])
+          PY
+          python -m py_compile transport_shoulder.py nonplanar_belt.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Continue the nonplanar physical Cauchy data and fit complete position maps outside its fixed material belt
+      - name: Hold the spatial waist and match its complete outgoing position jets across long material shoulders
         shell: bash
-        run: python nonplanar_belt.py
+        run: python transport_shoulder.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: nonplanar-binormal-belt-${{ matrix.word }}
+          name: transport-shoulder-${{ matrix.word }}
           path: |
-            hard-space-waist.json
-            hard-space-waist-controls.npz
+            transport-shoulder.json
+            transport-shoulder.npz
           retention-days: 30
