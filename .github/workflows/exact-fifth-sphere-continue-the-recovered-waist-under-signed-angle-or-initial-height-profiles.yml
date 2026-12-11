@@ -48,6 +48,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_extend_one_free_world_line_or_plane_to_all_protected_waist_marks_and_fit_the_result_on_the_actual_fifth_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_rigid_copies_of_the_true_initial_material_disks_and_one_common_spatial_rotation_on_both_closed_fifth_sphere_hemispheres.py
             /topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_cartesian_pole_position_before_composing_and_reflecting_both_fifth_sphere_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_measured_focal_and_ordered_contact_sites_of_the_complete_fifth_sphere_with_broad_temporal_world_jets.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_attained_radial_world_by_both_finite_squared_radius_metric_blocks_and_test_the_real_closed_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_solid_angle_of_the_true_fifth_sphere_by_reversible_horizontal_circle_maps_while_preserving_its_macroscopic_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter.py
@@ -206,6 +207,7 @@ jobs:
           with open(os.environ['GITHUB_ENV'],'a') as out:print("FIFTH_CAP_MATERIAL_STAGE="+cfg['stage'],file=out)
           programs=['r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances.py',*names.values()]
           programs.append('r940_fit_rigid_copies_of_the_true_initial_material_disks_and_one_common_spatial_rotation_on_both_closed_fifth_sphere_hemispheres.py')
+          if broad:programs.append('r940_repair_the_measured_focal_and_ordered_contact_sites_of_the_complete_fifth_sphere_with_broad_temporal_world_jets.py')
           subprocess.run(['python','-m','py_compile',*programs],cwd='topics/visible-flex-new-mechanism/scripts',check=True)
           manifest='''16343934179 b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2 finite
           16358623883 bb019e02210156e56c04a2fd7206c44adf28b3144086c40817cb47537ff26c03 finite
