@@ -30,9 +30,9 @@
 
 ## C exact jet extension
 
-[第五球的三个真实关联盘物步](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一关联盘在第五球上的三个真实位置更新)：初径<2.065，材幅余>.00252292，去标见证>.30944491。独网选出的第一步与同网原场谱差同为.616681717，焦1.05699421→1.05265747，普通足1.05570190→1.05193811。全空间后继只在这件非零场上加整带；[真柱圈](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一初度量下的双网复价与真实柱圈)有接缝关联窗。
+[第五球的两帽与中央柱](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一关联盘在第五球上的三个真实位置更新)保初径<2.065，材幅余>.00252292，去标见证>.30944491。额外独网选第一关联盘物步，三Gram差.616681717，焦1.05265747，普通足1.05193811。全周真柱圈在暴露足上界.000006400；[整帽镜像弦载荷](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#镜像初帽沿完整高度分带的共同二次第一形)保初径、全时硬腰和共同二次形。
 
-[双坡Hu的两真圈](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-two-genuine-rim-circles-and-a-necessary-radial-change)：固定任一已验下帽时全材幅<.810，双帽同动需某点径变>1/8。初正定Gauss质量<.216462564，在真边圈投影条件下精确共g迫z>.02932。[近中心对称与真内球](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-centered-interior-ball-and-its-outward-rolling-centers)排除36姿态最佳标半径.234835；换宏标的624624个试位移仅19过真路，已试法向无同时通过。整片新形释放独立软帽抬升、水平盘图和竖尺度。
+[双坡Hu的共心球与真实双帽](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-centered-interior-ball-and-its-outward-rolling-centers)需某真材点径变>1/8，r=.27。[整帽三维物形与固定初度量](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#full-cartesian-changes-of-both-attained-caps)在149角独网核对三项，第一物步把完整谱差2.50930降至1.78916，两帽反号足比35.35322降至1.13365；同网焦6.10547，最大材料位移.708541<.810。还须同时补全厚度、整谱和两刚姿宏。
 
 ## D cap　Bour 环面的共同度量
 
