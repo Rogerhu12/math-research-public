@@ -41,3 +41,5 @@
 2026-12-11 23:51 UTC Astra-larger-6b811939-20261207 R2198. Reused the free-coupled-shoulder workflow for six nonlinear joint fits, then launched the three nested time grids with the original disk degree restored and a separate curvature-constrained solve. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 23:54 UTC Astra-larger-6b811939-20261207 R2116. Isolated and certified two positive continuum overloads independent of all cap data; the frozen waist trace is robustly separated in material traction norm. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 23:57 UTC Astra-larger-6b811939-20261207 R2227. Used two registration workflows to separate the actual angular derivative certificate from the moving field tests. The free-coupled-shoulder workflow now fits common normal controls in nested quintic spaces. Continue the whole metric and tube checks on the current physical inputs.

@@ -45,3 +45,5 @@
 - [R2198](results/R2198-reprojecting-nonlinear-corrections-on-three-physical-predictors.md) checks six new initial designs at 16–22 positive times each. The smallest sampled peak is .308245 ppb. All six curvature maxima occur at the endpoint and exceed the R2194 sufficient bound.
 
 - [R2116](results/R2116-a-certified-waist-only-obstruction-independent-of-every-polar-trace.md) proves a $c=3.014$ obstruction without specifying any polar trace. The incoming loads alone exceed the full material support by more than .05835 and .07518 at clocks 30 and 32.
+
+- [R2227](results/R2227-angular-metric-control-and-true-reregistration-of-the-fixed-images.md) bounds the initial angular metric variation in both charts. Over 48 times re-registering the R2195 images changes the peak from 1.635641229 to 1.633156613 ppb.
