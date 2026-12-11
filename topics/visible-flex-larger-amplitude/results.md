@@ -33,3 +33,5 @@
 - [R2313](results/R2313-geometric-budgets-for-four-materially-localized-coefficient-groups.md) Four independent groups of spatially localized physical coefficients preserve full-time embedding and amplitude, with a common positive modulation retaining the full normal tube.
 
 - [R2317](results/R2317-a-contact-lower-bound-for-every-full-twelve-direction-sphere.md) Every member of the full twelve-direction physical simplex has true Gram error above 1.34485111945 ppb at $5/256$, excluding solver tolerance inside this family.
+
+- [R2321](results/R2321-a-materially-varying-coefficient-field-lowers-the-independent-continuous-time-peak.md) Four material coefficient groups give 1.453050 ppb over 1,734 times and the independent grid, with a full-time embedding and both displacement gates.
