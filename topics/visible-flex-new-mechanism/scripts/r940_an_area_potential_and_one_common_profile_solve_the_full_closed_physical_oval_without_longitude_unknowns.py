@@ -134,7 +134,7 @@ class Family:
         return np.concatenate(data)
     def initial(self,seed):
         o=self.obj[0];cfg=self.cfg
-        y=np.linspace(0,1,6001);a=Grid(o.rim,cfg,y[1:-1],[0],False)
+        y=np.linspace(0,1,6001);a=Grid(o.rim,cfg,y[1:-1],np.array([0]),False)
         J,D=a.jets(seed[0])[1:]
         # supply the correct nonzero entrance density.
         density=np.r_[o.z*cfg['scale'],J*D/W,0.]
