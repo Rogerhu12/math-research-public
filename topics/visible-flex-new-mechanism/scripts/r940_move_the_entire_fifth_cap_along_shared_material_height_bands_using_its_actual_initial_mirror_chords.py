@@ -23,6 +23,45 @@ def scalar(f,hh,azimuth):
     return multiply(x,b)
 
 
+def fiber_windows(world,grid,times,hot,hh,azimuth):
+    """Immutable directional errors of a one-scalar change on the actual cap."""
+    q=grid(17,39,.411,hot)
+    first=world(0.,q);T0=first[:,1:3];g=T0@T0.swapaxes(1,2)
+    B=np.linalg.inv(np.linalg.cholesky(g));matrices=[]
+    for t in times:
+        W=B@world(t,q)[:,1:3]
+        matrices.append(W@W.swapaxes(1,2))
+    mats=np.asarray(matrices);dif=mats-np.eye(2)
+    width=np.linalg.eigvalsh(dif);lip=np.max(width[:,:,-1]-width[:,:,0],axis=0)
+    # For any unfixed scalar, the level direction at each point may be chosen freely.
+    # Nearest angular sample in RP^1 is within pi/(2*n) of every candidate.
+    uncon=np.full(len(q),np.inf);n=256
+    for theta in np.pi*np.arange(n)/n:
+        u=np.array([np.cos(theta),np.sin(theta)])
+        uncon=np.minimum(uncon,np.max(abs(np.einsum('i,tqij,j->tq',u,dif,u)),axis=0))
+    lower=np.maximum(0.,uncon-np.pi*lip/(2*n))
+    options=[]
+    for angle in azimuth+np.pi*np.arange(36)/18:
+        x=scalar(first,hh,angle);d=x[:,1:3]@np.array([[0.,-1.],[1.,0.]])
+        norm=np.einsum('qi,qij,qj->q',d,g,d)
+        active=(x[:,0]>0)&(norm>1e-20)
+        # In whitened coordinates d(w)=T0^T d, and the row direction is d^T B^{-1}.
+        row=np.einsum('qi,qij->qj',d,np.linalg.inv(B))
+        row/=np.sqrt(np.maximum(norm,1e-30))[:,None]
+        same=np.max(abs(np.einsum('qi,tqij,qj->tq',row,dif,row)),axis=0)
+        # A computed near-zero positive gradient only gives the universal direction bound.
+        same=np.where(active,same,np.where(x[:,0]<=0,np.max(abs(width),axis=(0,2)),lower))
+        same=np.maximum(same,lower)
+        k=min(30,len(same));mix=np.partition(same,-k)[-k:].mean()
+        options.append((float(same.max()+.04*mix),float(angle),float(same.max()),int(np.argmax(same))))
+    _,angle,peak,j=min(options)
+    ans=dict(angle=angle,chosen_level_sample_lower=peak,level_site=q[j].tolist(),
+             arbitrary_scalar_sample_lower=float(lower.max()),arbitrary_scalar_site=q[int(np.argmax(lower))].tolist(),
+             kernel_samples=n,times=np.asarray(times).tolist())
+    print('UNCHANGED MATERIAL LEVEL TANGENTS AND AN ARBITRARY SCALAR LOWER BOUND',ans,flush=True)
+    return angle,ans
+
+
 def choose_edges(world,hh,azimuth,q):
     value=scalar(world(0.,q),hh,azimuth)[:,0]
     use=value[value>.003]
