@@ -43,6 +43,8 @@ def main():
         if fit.digest(K)!=rec['world_sha']:raise ArithmeticError('wrong selected integer update')
         layers.append(M0)
         return K,rec['endpoint'],radii+[str(rec['endpoint']['initial_physical_diameter'])]
+    old.seven.CACHE['audit']=[]
+    old.AUDITS.clear()
     hotspots=np.asarray(trial['held_witnesses'])
     src=inspect.getsource(fit.main)
     src=src[:src.index('    dirs=[];ls=[]')]+"""    return K,ts,g,layers,ref,proof,proj,A,qheld,Lwide,work,gt,wide,st,rows,motion,nodes,vref,spots
