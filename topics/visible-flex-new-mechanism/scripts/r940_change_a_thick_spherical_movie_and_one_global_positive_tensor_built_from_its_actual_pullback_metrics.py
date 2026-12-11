@@ -52,16 +52,33 @@ class TargetGrid(core.Grid):
 def main():
     c=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     get=lambda n:np.load(next(root.rglob(n)))
-    st=get('both-physical-ends-interior-and-the-complete-material-path.npz');raw=get('complete-three-integral-contact-corrected-spherical-motion.npz');bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
-    data=get('all-time-smooth-material-volume-map-with-the-two-strict-endpoints.npz');marks=get('literal-physical-movie-and-its-registered-ends.npz')
+    raw=get('complete-three-integral-contact-corrected-spherical-motion.npz')
+    bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
+    power_parent=c.get('relative_center_parent')
     repaired=None
-    if c.get("balanced_weight",0)>0:
+    if c.get('balanced_weight',0)>0:
         import r940_apply_actual_balanced_frame_loads_to_the_parallel_spherical_movie_with_a_common_full_tensor as balanced
-        repaired=get("continuous-contact-candidates-and-real-parallel-repair-of-the-full-tensor-sphere.npz")
-        parent_result=get("global-spherical-tensor-and-real-joint-physical-movie.npz")
-    physical0=np.stack([st[k] for k in ('initial','terminal','middle')]);physical=parent_result["physical"].copy() if repaired is not None else physical0.copy();axes=st['axes']
-    field=data['field'];L=int(np.sqrt(field.shape[1]))-1
-    assert np.array_equal(marks['angular'],field[1]) and np.array_equal(axes,data['axes'])
+        repaired=get('continuous-contact-candidates-and-real-parallel-repair-of-the-full-tensor-sphere.npz')
+    if power_parent:
+        import r940_solve_the_covariant_relative_power_center_and_its_actual_material_metric_loads_on_the_sphere as center
+        parent_result=get('physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz')
+        physical0=parent_result['seed'].copy()
+        physical=parent_result['physical'].copy()
+        field=parent_result['field'];axes=parent_result['axes']
+        assert repaired is not None and len(physical)==5
+        assert np.array_equal(repaired['axes'],axes) and np.array_equal(repaired['field'],field)
+        assert float(repaired['offset'])==float(parent_result['offset'])
+        marks=dict(directions=repaired['marked'],weights=repaired['weights'])
+    else:
+        st=get('both-physical-ends-interior-and-the-complete-material-path.npz')
+        data=get('all-time-smooth-material-volume-map-with-the-two-strict-endpoints.npz')
+        marks=get('literal-physical-movie-and-its-registered-ends.npz')
+        if repaired is not None:parent_result=get('global-spherical-tensor-and-real-joint-physical-movie.npz')
+        physical0=np.stack([st[k] for k in ('initial','terminal','middle')])
+        physical=parent_result['physical'].copy() if repaired is not None else physical0.copy()
+        field=data['field'];axes=st['axes']
+        assert np.array_equal(marks['angular'],field[1]) and np.array_equal(axes,data['axes'])
+    L=int(np.sqrt(field.shape[1]))-1
     def clock(t):
         return (1-t)*field[0]+t*field[1]+t*(1-t)*np.einsum('j,jab->ab',np.cos(np.arange(len(field)-2)*np.arccos(2*t-1)),field[2:])
     m=joint.Model(6);m.centers=list(np.split(axes,np.cumsum([2*k+1 for k in range(6)])))
@@ -85,7 +102,7 @@ def main():
     target=np.zeros((len(ref_times)+1,(c['degree']+1)**2));target[-2,0]=.5
     if repaired is not None:target=parent_result["target"].copy()
     nm=(c['angle_degree']+1)**2;angles=parent_result["material"].copy() if repaired is not None else np.zeros((2,nm,3))
-    if shape_count==5:
+    if shape_count==5 and not power_parent:
         saved=get("further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz")
         assert np.array_equal(saved["seed"],physical0) and float(saved["offset"])==float(repaired["offset"])
         physical=np.zeros((shape_count,physical.shape[1]));physical[:3]=saved['physical']
@@ -130,6 +147,28 @@ def main():
         motion,_=endpoint_motion(P,ang)
         scores=[max(es)+c['wg']*max(0.,r-min(fs))+c['wm']*max(0.,.3*diameter+c['macro_slack']-min(motion))+50*max(0.,.001-min(js)) for es,fs,js in [(e,focal,di),(ev,fv,dv)]]
         return scores,e,ev,focal,fv,di,dv,motion,diameter,ss
+    def center_audit(P,ang,tgt,tag):
+        # One full field is defined by the work clocks. All independent clocks
+        # are compared to that same field within each material fiber.
+        test.set_metric(tgt)
+        inputs=np.stack([center.matrix_eigenvalues(test,coeff(t,ang),section(blend(t)@P)) for t in times],axis=1)
+        check=np.stack([center.matrix_eigenvalues(test,coeff(t,ang),section(blend(t)@P)) for t in at],axis=1)
+        degree=c['center_power'];delta=c['center_delta'];orders=tuple(q for q in (2,8,32,64,128) if q<=degree)
+        assert orders[-1]==degree
+        centers=[];bounds=[];audits=[]
+        for first in range(0,len(inputs),128):
+            ix=slice(first,first+128)
+            cg,tau,lb,price,_,ratio=center.solve(inputs[ix],orders,delta)
+            centers.append(cg);bounds.append(np.stack((tau,lb,price,ratio),axis=1))
+            audits.append(center.fixed_prices(check[ix],cg))
+        centers=np.concatenate(centers);bounds=np.concatenate(bounds);audits=np.concatenate(audits)
+        print('ONE IMPLICIT SMOOTH TENSOR AT EVERY INDEPENDENT MATERIAL SITE',tag,bounds[:,:3].max(axis=0),
+              'supporting-ratio min',bounds[:,3].min(),'cross-clock worst',audits.max(),'per-time',audits.max(axis=0).tolist(),flush=True)
+        # The saved coordinates of each tensor are in the registered material
+        # frames (test.A,test.B); the mathematical definition is covariant.
+        np.savez_compressed(out/('actual-implicit-fiber-tensor-'+tag+'.npz'),material=test.n,centers=centers,
+                           bounds=bounds,cross_clock=audits,times=times,independent=at,A=test.A,B=test.B)
+
     hist=[];tries=[];states=[]
     for step in range(c['steps']+1):
         s,e,ev,fo,fa,di,dv,amp,diam,sec=evaluate(physical,angles,target,True)
@@ -143,17 +182,27 @@ def main():
             dual=float(actual.max())
             print('ACTIVE TRUE FOUR-TIME LOWER LOG PRICES',step,dual,[(row[0],times[row[1]].tolist(),row[3]) for row in sorted(current_rows,key=lambda q:-q[-1])[:3]],flush=True)
             np.savez_compressed(out/('actual-balanced-world-directions-'+str(step)+'.npz'),points=train.n[load.station],ids=np.array([q[1] for q in current_rows]),weights=np.array([q[2] for q in current_rows]),times=times,prices=actual)
+        if power_parent:
+            pc=center.PhysicalPowerLoads(train,clocks,sec,c['center_count'],c['center_power'],c['center_delta'])
+            pcvalue=pc.evaluate(clocks,sec)
+            assert np.max(abs(pcvalue-pc.value))<2e-8
+            pcmax=float(pcvalue.max())
+            print('ACTIVE RELATIVE METRIC FIBERS',step,pc.all_statistics,pc.station[-5:].tolist(),flush=True)
+            if step==0:
+                print('MINIMIZED TENSOR ENVELOPE DIFFERENCE CHECK',center.assert_derivative(pc.input,pc.center,c['center_power'],c['center_delta']),flush=True)
+                center_audit(physical,angles,target,'initial')
         row=[step,*([dual] if repaired is not None else []),*s,max(e),max(ev),min(fo),min(fa),min(di),min(dv),*amp,diam];hist.append(row)
         states.append(np.r_[physical.ravel(),angles.ravel(),target.ravel()])
         print('TRUE COMPLETE POSITIVE TENSOR AND PHYSICAL MOVIE',row,'all independent times',ev,flush=True)
         state_name='further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz' if repaired is not None else 'global-spherical-tensor-and-real-joint-physical-movie.npz'
         if shape_count==5:state_name='physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz'
+        if power_parent:state_name='new-physical-sphere-and-material-map-from-relative-power-tensor-loads.npz'
         np.savez_compressed(out/state_name,physical=physical,material=angles,target=target,seed=physical0,field=field,tensor_times=ref_times,
                          times=times,audit_times=at,accepted=states,history=hist,tries=tries,axes=axes,work=e,independent=ev,macro=amp,diameter=diam,offset=0. if repaired is None else repaired["offset"])
         if step==c['steps']:break
         rows=[];rhs=[];nd=N+1
         def add(S,B,grp):
-            a=np.pad(S,((0,0),(0,3+int(repaired is not None))))
+            a=np.pad(S,((0,0),(0,3+int(repaired is not None)+int(bool(power_parent)))))
             if grp is not None:a[:,nd+grp]=-1
             rows.append(a);rhs.extend(B)
         pm=[[(section(sc.c-dh*q),section(sc.c+dh*q),dh) for q in I] for sc in sec]
@@ -168,6 +217,17 @@ def main():
                 error=np.max(abs((fd[1]-fd[0])/(2*eps)-derivative[:,:N]@direction))
                 print('TRUE JOINT PHYSICAL AND MATERIAL FRAME DIFFERENTIAL ERROR',error,flush=True)
                 assert error<.002
+        if power_parent:
+            price,derivative=pc.evaluate(clocks,sec,pm,nm,sl,ns,N,times)
+            add(derivative,-price,4)
+            if step==0:
+                FD=[]
+                for t0 in (-eps,eps):
+                    pp,aa,_=perturb(physical,angles,target,t0*direction,sl,ns,nm)
+                    FD.append(pc.evaluate([coeff(t,aa) for t in times],[section(blend(t)@pp) for t in times]))
+                err=np.max(abs((FD[1]-FD[0])/(2*eps)-derivative[:,:N]@direction))
+                print('NEW ENVELOPE LOAD WITH THE TRUE PHYSICAL AND ANGULAR DESIGN',err,flush=True)
+                assert err<.002
         dp=(np.stack([D.values(sp)-D.values(sm) for sm,sp,z in pm[0][:ns[0]]],axis=1)/(2*dh))
         DD=np.zeros((len(dp),nd));DD[:,sl[0]]=dp;DD[:,N]=-1
         add(DD,diam-D.values(sec[0]),None)
@@ -205,8 +265,8 @@ def main():
             gx=core.smooth_motion(yy,mark.x,wt,k)[1];gm=np.zeros(nd)
             gm[sl[0]]=np.einsum('ni,nik->k',gx,dx);gm[sl[1]]=mder[j,:ns[1]];gm[sl[shape_count]]=mder[j,len(I):len(I)+3*nm];gm[N]=-.3
             add(-gm[None],np.array([amp[j]-.3*diam-c['macro_slack']]),2)
-        bounds=[(-c['physical_step'],c['physical_step'])]*int(ns.sum())+[(-c['angle_step'],c['angle_step'])]*(3*nm*map_count)+[(-c['tensor_step'],c['tensor_step'])]*target.size+[(None,None)]+[(0,None)]*(3+int(repaired is not None))
-        sol=linprog(np.r_[np.zeros(nd),1.,c['wg'],c['wm'],[c['balanced_weight']] if repaired is not None else []],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
+        bounds=[(-c['physical_step'],c['physical_step'])]*int(ns.sum())+[(-c['angle_step'],c['angle_step'])]*(3*nm*map_count)+[(-c['tensor_step'],c['tensor_step'])]*target.size+[(None,None)]+[(0,None)]*(3+int(repaired is not None)+int(bool(power_parent)))
+        sol=linprog(np.r_[np.zeros(nd),1.,c['wg'],c['wm'],[c['balanced_weight']] if repaired is not None else [],[c['center_weight']] if power_parent else []],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
         if not sol.success:print('PHYSICAL TENSOR PROGRAM',sol.message,flush=True);break
         accept=False
         for scale in .5**np.arange(10):
@@ -218,9 +278,17 @@ def main():
                 rows_new=balanced.select(train,[coeff(t,args[1]) for t in times],trial[-1],c['balanced_count'])
                 current_price=max(fixed_frames,max(q[-1] for q in rows_new))
                 accept_cost=trial[0][0]+c['balanced_weight']*current_price<s[0]+c['balanced_weight']*dual-7e-6 and trial[0][1]<s[1]+.003
+            if power_parent:
+                # For the same active sites, the trial's minimized fiber price is at
+                # most its value for the current fixed comparison tensor.
+                wp=c['center_weight'];wb=c['balanced_weight']
+                fc=pc.evaluate([coeff(t,args[1]) for t in times],trial[-1]).max()
+                ref_cost=s[0]+wb*dual+wp*pcmax
+                accept_cost=trial[0][0]+wb*current_price+wp*fc<ref_cost-7e-6 and trial[0][1]<s[1]+.003
             if accept_cost and min(trial[6])>.0004:
                 physical,angles,target=args;accept=True;break
         if not accept:break
+    if power_parent:center_audit(physical,angles,target,'final')
 
 
 def perturb(P,angles,target,z,sl,ns,nm):
