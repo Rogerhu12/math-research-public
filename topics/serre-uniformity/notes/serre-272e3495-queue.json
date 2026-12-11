@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-unique-fundamental-eisenstein-p-adic-system-at-a-non-wieferich-auxiliary-level",
+  "summary": "任意 r≠±1 modp 且 v_p(r^(p−1)−1)=1 时，精确 rp² 的基本尖点型 Eisenstein p 进系统恰有一个，a_r=1、w_{p²}=1，其已选基本片整 Hecke 像为 Z_p。任意四元数理想类数均可处理，伴随权由 Hasse 不变量与另一尖点常数排除。",
+  "gap": "唯一 p 进系统尚未限制原点在变化 r 分点域中的自由秩、p 类群或局部深度。不能把这一局部系数结论解释成全局新形式系数域为 Q。",
+  "more": "把多项式对数大小的预选辅助素、唯一系统和原点统一检测联用，继续寻找实际点的全局高度约束。",
+  "msg": "prove a unique fundamental p-adic Eisenstein system at every non-Wieferich auxiliary prime"
+ }
+]
