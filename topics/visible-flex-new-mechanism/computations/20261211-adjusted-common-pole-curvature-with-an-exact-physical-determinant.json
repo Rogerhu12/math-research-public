@@ -268,7 +268,7 @@
   "pole_curvature": -0.43962029769903116,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Freeze the physical motion, comparison metric and actual two-jet canonical chart coefficients before changing any quadrature. Separate the two physical frame contributions, their boundary-cancelled form and a second Green identity using only the differentiated area scale. Change split points and angular aliases independently after solving each chart only once.",
+  "continuation": "The fixed-chart defect in both independent connection reductions occurs in the constant coefficient. Use half of the logarithm of the exact physical area divided by the exact rectangular-to-complex coordinate Jacobian even on the nonconformal boundary. Recheck the same frozen fields against the scale-only integration by parts and the full two-jet physical frame.",
   "source_modes": 9,
   "source_radial": [
     0,
@@ -437,33 +437,9 @@
     },
     {
       "angular": 68,
-      "panels": 512,
-      "order": 9,
-      "phase": 1,
-      "degree": 8,
-      "breaks": true
-    },
-    {
-      "angular": 68,
-      "panels": 512,
-      "order": 13,
-      "phase": 2.125,
-      "degree": 8,
-      "breaks": true
-    },
-    {
-      "angular": 68,
       "panels": 1024,
       "order": 8,
       "phase": 0.791,
-      "degree": 8,
-      "breaks": true
-    },
-    {
-      "angular": 68,
-      "panels": 1024,
-      "order": 10,
-      "phase": 1.779,
       "degree": 8,
       "breaks": true
     },
