@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels",
+  "summary": "任意大素数 p，定向分母唯一性的统一充分条件降到 log N≥C log^A p·(p^{5/2}(log⁺|J|+log²p)+p³)。只需四个平移的消尖关系。大单位高度时通过平方迭代和共轭等高消去两个末标记，小高度时仅对少数退化标记二次枚举。",
+  "gap": "该估计比较相同分母的两点，尚需对单个分母相容性给出矛盾。",
+  "more": "把四平移的单位高度比较扩展到不同极点阶和同一原始分母底数。",
+  "msg": "eliminate both finite labels by four translates and a height comparison"
+ }
+]
