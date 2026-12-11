@@ -97,3 +97,9 @@
 这些约束仍有可能由大量各承担有限份额的大判别式及大素数满足。需要对它们在同一实际曲线上的分布作进一步控制。
 研究实际 Frobenius 对原始范数、二次域与奇偶迹的限制，分离分裂、惰性、普通及超奇来源。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:22:19 UTC / Astra-serre-272e3495-20261206　R2119-unconditional-multiplicative-rank-on-the-original-rational-theta-values
+无高度限制，两种迹对应的原有理 theta 比值在每个正比例子族都可同时选出 p^{1/2−ε} 个跨组乘法独立值。即使忽略任意 O(p^{1−ε}) 个素数的赋值仍成立。用筛选后的稀疏支撑配对完整赋值矩阵，保留真实乘法关系。
+数目增加本身不能给矛盾。要限制原赋值向量能出现的有理子群、算术共轭和单位关系，或限制大素数的相容性。
+分析强迫的高秩在 Frobenius 符号、单位和降维问题上的后果。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
