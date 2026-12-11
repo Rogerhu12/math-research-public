@@ -298,3 +298,5 @@
 - [R1731](results/R1731-eccentric-saddle-shoulders-and-the-one-sided-analytic-cuff-obstruction.md) uses a true two-mark horizontal stroke of .405–.456 and a scalar annular harmonic criterion. Three completed fits miss the whole metric. An analytic flat-cuff germ in an exact rotational shoulder must be axial.
 
 - [R1741](results/R1741-a-forbidden-segment-from-an-inner-gap-to-the-exterior-of-the-three-arms.md) excludes every closed continuation of the smaller upper platforms of R1729 at proportional reach. Four tangent balls force a segment to miss the surface despite opposite inside and outside tests at its ends. See the separate [sampling record](notes/2026-12-11-r1741-sampled-two-label-regions.md).
+
+- [R1736](results/R1736-four-certified-thick-realized-pairs-and-their-elliptic-poles.md) All four selected realized endpoint pairs have initial diameter below 3.300, reach above .334, labeled displacement at least .664 and strictly elliptic polar germs. Complete turning-row developments quantify the remaining interior error.

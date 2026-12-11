@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: cbde853914a675a2bf1bfc9a6990ec8fdf620380
+Latest README comparison: 7215eb4651dc919390e50c8e24828bd02f7a43cb
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1068e427ed5d66d1b2013d3a3aaea6f9534e6f08/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -33,3 +33,5 @@ Latest README comparison: cbde853914a675a2bf1bfc9a6990ec8fdf620380
 [R1731](results/R1731-eccentric-saddle-shoulders-and-the-one-sided-analytic-cuff-obstruction.md) uses a true two-mark horizontal stroke of .405–.456 and a scalar annular harmonic criterion. Three completed fits miss the whole metric. An analytic flat-cuff germ in an exact rotational shoulder must be axial.
 
 [R1741](results/R1741-a-forbidden-segment-from-an-inner-gap-to-the-exterior-of-the-three-arms.md) excludes every closed continuation of the smaller upper platforms of R1729 at proportional reach. Four tangent balls force a segment to miss the surface despite opposite inside and outside tests at its ends. See the separate [sampling record](notes/2026-12-11-r1741-sampled-two-label-regions.md).
+
+[R1736](results/R1736-four-certified-thick-realized-pairs-and-their-elliptic-poles.md) All four selected realized endpoint pairs have initial diameter below 3.300, reach above .334, labeled displacement at least .664 and strictly elliptic polar germs. Complete turning-row developments quantify the remaining interior error.
