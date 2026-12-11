@@ -1,1 +1,1 @@
-{"four_step_parent":true,"degree":8,"work":3,"audit":4,"physical":48,"steps":32,"delta":0.000003,"physical_step":0.0021,"map_step":0.011}
+{"four_step_parent":true,"degree":8,"work":3,"audit":4,"physical":48,"steps":32,"delta":0.000003,"physical_step":0.0021,"map_step":0.011,"contact_separation":"per-physical-iteration"}
