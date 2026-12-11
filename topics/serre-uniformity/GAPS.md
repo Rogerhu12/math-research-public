@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-the-exact-signed-two-adic-index-and-an-explicit-mod-four-character-on-the-adjacent-lattice**（已证明）：[完整证明](results/R2119-the-exact-signed-two-adic-index-and-an-explicit-mod-four-character-on-the-adjacent-lattice.md)。p≡5 mod8 的符号系统在指定格上，扭 D 在 −1、2、p 生成的平方类群中时 2 进像指数 12，否则为 6。邻格给出显式模四特征。
+
+精确像本身不决定相邻同源格的所有局部平凡类。
+
 **R2119-positive-signs-and-genuine-mordell-weil-growth-in-every-deep-auxiliary-neighbor-layer**（已证明）：[完整证明](results/R2119-positive-signs-and-genuine-mordell-weil-growth-in-every-deep-auxiliary-neighbor-layer.md)。同一原曲线的深层 d 邻点表示对所有正交角均给正号。满像 d 且 d^b<q−1、有真极 q 时，每层 Gross 实际新秩至少 2h 乘新增方向数，含 PSL 交域。
 
 深层高维正号还没有排除实际 Mordell–Weil 增长。

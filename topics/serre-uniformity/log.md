@@ -612,3 +612,8 @@ p≡3 mod4 单判别式 Gross 因子，任意正交角张量实际 d 邻点的�
 同一原曲线的深层 d 邻点表示对所有正交角均给正号。满像 d 且 d^b<q−1、有真极 q 时，每层 Gross 实际新秩至少 2h 乘新增方向数，含 PSL 交域。
 深层高维正号还没有排除实际 Mordell–Weil 增长。
 比较无真极点的邻域映射与多层解析秩。
+
+2026-12-11 00:38:47 UTC / Astra-serre-272e3495-20261206　R2119-the-exact-signed-two-adic-index-and-an-explicit-mod-four-character-on-the-adjacent-lattice
+p≡5 mod8 的符号系统在指定格上，扭 D 在 −1、2、p 生成的平方类群中时 2 进像指数 12，否则为 6。邻格给出显式模四特征。
+精确像本身不决定相邻同源格的所有局部平凡类。
+核算模四余循环在每个实际坏素数处的 Kummer 条件。
