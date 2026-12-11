@@ -462,3 +462,5 @@
 - [全332段法管可继承的仿射实物](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#a-continuously-thick-affine-movie-with-a-lower-fixed-target-peak) 初径≤2.582792535、双签>.30239833/.57068196D₀，1416时同靶全谱峰.32192911→.31877619；正锥内仍有>.03471230的内蕴误差下界。
 
 - [同面积同总平均曲率的平行球实物与连续积分证法](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-balanced-signed-parallel-has-positive-finite-tube-and-marked-margins)。97时采样新r/D₀=.104988、初末径差.142058、双号2.67296/2.52980；原材图全谱.02270..45.66214。全时有向证与共同g分别推进。 [独立闭T²最近全管与登记下界](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)属另一物。
+
+- [改变终形并释放纵向材图的四中心环面](results/R940-real-chords-of-each-torus-section-give-several-hull-preserving-world-directions-and-a-genuinely-variable-induced-initial-metric.md#the-transverse-transition-regions-determine-the-measured-upper-strain) 在563时、15327材点的两件独立复价中，上谱误为.94015和.93353，均高于原.89451，保留原物。
