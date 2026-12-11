@@ -239,7 +239,9 @@ def main():
     data['initial_marked_coordinates']=h0;save()
     weights=np.load(p/'feasible_jet_entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz')['weights']
     quick=np.unique(np.r_[held[::10],0.,1.,spots[:,0]])
-    cases=[]
+    cases=[];marked_candidates=[]
+    probe=np.unique(np.r_[np.arange(0,len(ts),13),0,164,315,len(ts)-1]).astype(int)
+    old_marked=float(np.max(abs(h0[probe]-target)))
     for j,U in enumerate(choices):
         for gain in (1.,.5,.25,.125,.0625,.03125):
             Y,m=world(K,D,V,U,gain)
@@ -248,9 +250,14 @@ def main():
             except ArithmeticError as e:
                 if 'nonpositive continuous material chart margin' not in str(e):raise
                 r['determinant']=0.;save();continue
-            v,feet,num=graph.incoming.previous.local_price(Y,ts,g,layers+[m],q[allsites],L[allsites],A,quick,base)
+            v,feet,num=graph.incoming.previous.local_price(Y,ts,g,layers+[m],q[allsites],L[allsites],A,quick,base+.0008)
             r.update(screen=v.tolist(),sampled=num);save()
             if max(v)<base:cases.append((float(max(v)),i))
+            if j in (1,3) and max(v)<base+.0008:
+                peak=float(np.max(abs(np.array([harmonic(Y[k]/aff.DEN,B,sh)[1] for k in probe])-target)))
+                r['screened_two_marked_peak']=peak
+                if peak<old_marked-1e-4:marked_candidates.append((peak,i))
+            save()
     best=base
     for _,i in sorted(cases):
         r=S['trials'][i];Y,m=world(K,D,V,choices[r['model']],r['gain'])
@@ -277,6 +284,37 @@ def main():
         r['two_coordinate_peaks']=np.max(abs(hh-target),axis=0).tolist()
         best=float(max(y));S.update(selected=i,world=fit.digest(Y),endpoint=cep)
         data.update(raw_world=Y,added_material=m,accepted_marked_coordinates=hh);save()
+    for _,i in sorted(marked_candidates)[:2]:
+        r=S['trials'][i];Y,m=world(K,D,V,choices[r['model']],r['gain']);ll=layers+[m]
+        a=dict(trial=i);S.setdefault('separate_harmonic_candidates',[]).append(a)
+        y,sites,n=graph.incoming.previous.local_price(Y,ts,g,ll,q,L,A,held,base+.0008)
+        a.update(held_sides=y.tolist(),times=n);save()
+        if n!=len(held) or max(y)>base+.0008:continue
+        cep=fit.preserved(Y,g['source'],g['f'],g['c'],g['ix'],g['chart'],g['maps']['centers'][[0,-1]],weights,ep)
+        dnew=float(arb(cep['initial_physical_diameter']).upper())
+        a.update(diameter=dnew,marks=[v['lower'] for v in cep['signed']],image=cep['image_motion'])
+        if any(not arb(v['lower'])>arb(3)/10 for v in cep['signed']) or not arb(cep['image_motion'])>0:save();continue
+        geom['material_map']=lambda x,t:fit.material(x,t,fit.context_at(g,ts,t,ll))
+        gp=0.;ngeom=0
+        for block in np.array_split(gt,max(1,(len(gt)+15)//16)):
+            z=fit.price(Y,ts,block,geom,())[0];ngeom+=len(z)
+            gp=max(gp,float(np.max(z[:,2:4]))*dnew/d)
+            if gp>=1.:break
+        a.update(geometry=gp,geometry_times=ngeom);save()
+        if gp>=1. or ngeom!=len(gt):continue
+        hh=np.array([harmonic(P/aff.DEN,B,sh)[1] for P in Y])
+        measures=np.max(abs(hh-target),axis=0);old_measures=np.max(abs(h0-target),axis=0)
+        a.update(old_coordinate_peak=old_measures.tolist(),returned_coordinate_peak=measures.tolist());save()
+        if max(measures)>=max(old_measures)-1e-5:continue
+        from directed_energy_pairs import integrate,distance
+        mat,count=integrate([Y[k] for k in (0,164,315,len(ts)-1)],o)
+        lows=[]
+        for b in range(len(mat)):
+            for k in range(b):
+                lo,hi=distance(mat[k],mat[b]);lows.append([k,b,str(lo),str(hi),str(((lo-1)/(lo+1)).lower())])
+        a['directed_marked_pairs']=lows
+        S['separate_harmonic_world']=dict(source=fit.digest(Y),trial=i,endpoint=cep)
+        data['separate_harmonic_raw_world']=Y;data['separate_harmonic_material']=m;save();break
     S['finished']=True;save()
     print('all physical knots under both marked rows and the frozen full tensor',
           {k:S.get(k) for k in ('source','baseline','selected','world','initial_two_coordinate_range')},flush=True)
