@@ -281,3 +281,19 @@ The 32-step and 61-step stages have 21,250 and 39,273 training sites. The smalle
 | Asymmetric | 9 | 46 | .01821735 | 49 | .03199059 | 1.24404 |
 
 The 19-control path gives signed gap $.89882050$, first harmonic $1.26197373$ and minimum sampled turn $.12780129$. The 73-clock error against the single central metric is $.02988228$. The angular axis at $(v,\phi)=(.121648,0)$ contributes the worst pair $0,11/36$, an interval midpoint in the uniform schedule. The worst sampled focal ratio is at $(.022322,\pi/2,7/9)$, itself a control time. Both the radial grid and interior times need to change in the physical solve. The asymmetric nine-control trajectory gives gap $.89890163$, smallest sampled turn $.12828139$ and a pair at $13/16,23/24$ on the short axis near $v=.229337$. The next joint solve includes every actual midpoint between the 19 physical disks. It retains the shared center and neighboring cross derivatives during elimination.
+
+## The actual mixed tensor and two free radial coefficients
+
+**Numerical evidence.** The [whole-segment comparison](../results/R940-three-directional-contacts-and-a-sharp-time-enclosure-for-rotating-material-disks.md) gives three matrices per spatial location. Use the two body derivatives and their symmetric mixed product. Solve simultaneously for the physical coordinates and the two logarithms of a positive diagonal profile at every sampled radius. This comparison is independent of time in material coordinates. At the independent checks recompute the two coefficients by taking angular means of the two endpoint diagonals, without fitting to the check times. Consequently the audit represents a particular comparison rule, not a minimax result. The physical input projects the first arclength pair into the vertical mirrors and transfers to the compact acceleration basis.
+
+Reproduce using [the three-matrix solver](https://github.com/Rogerhu12/math-research-public/blob/9c0e424a1b667182ebc9c098cdbd354c5746d65c/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/9c0e424a1b667182ebc9c098cdbd354c5746d65c/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48859429718. Archive 16563695618 SHA-256 3793ff8e72d0f186f0f6776ab367dd80567254da4797e93a69aee888c8e61ecd. disk-0.npz SHA-256 0e091897bb1f6af5faba03530f34c16ccbd2963fafccd0570ec42803f0cb4ac4, disk-1.npz SHA-256 c72863a6b778fc69a418298bc83067bb339a725fdbb3a0a1019ffe0bc327276c.
+
+| Measurement | Input | 54 steps | 126 steps |
+| --- | ---: | ---: | ---: |
+| Max of three relative matrix errors | .705953 | .051655 | .053059 |
+| Mixed matrix alone | .455642 | .046078 | .048317 |
+| Max quarter squared derivative difference in the comparison | .056593 | .010952 | .009161 |
+| Focal ratio on 17 clocks | .915252 | .995502 | .988365 |
+| Initial radius | 1.486352 | 1.489808 | 1.491014 |
+
+The final independent grid uses 165 interior angular midpoints per quadrant, twelve shifted offsets per radial span and the supplemental radii. The first endpoint realizes the full three-matrix maximum, near $(v,\theta)=(.1994215,.1761196)$. The signed chord gap is $.89878271$, the pole determinant $.13909031$. The upper endpoint test is already decisive at this comparison. Both stages show substantially larger endpoint errors under a rotational comparison than the full unrestricted end-pair test. They leave open a moving non-rotational material tensor in body coordinates. Here a fixed finite-degree time law serves to locate physical controls for further refinement.

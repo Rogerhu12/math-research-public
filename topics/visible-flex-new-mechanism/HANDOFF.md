@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d03b45ecf9051527f43461629e59f277ed639f5a。
+最近已读公开根与本题 README 的提交：6d8339efad962c45b74e31d9d86939ee2f777eb0。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [中心四分之一转与内时刻双位移](results/R940-an-involutive-half-path-with-one-center-metric-has-a-strict-interior-witness-for-both-required-motions.md) 同一固定材料角内，只解半条路径并对照不变中心g；终像可全等，严格端弦余量与腰谐波给同一内时刻的双签大位移和非全等。
 
-[第三对八千五百九十元实端](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#the-boundary-peak-after-exact-insertion-into-the-second-certified-pair) 两网同峰3.07134ppm，位于v=.001712；焦.972951、材签.899921。已续插结及全域检验。
+[旋转比较实算](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#the-actual-mixed-tensor-and-two-free-radial-coefficients) 放开逐径两个对数并改真实端物，126步三矩阵误.053059，17钟焦.988365，首端已取峰。
 
 [逐段加时和非对称支](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#material-time-subdivision-and-an-independent-asymmetric-crossing) 19实控独验73钟价.01842014、焦1.14324。破中心四转九盘独49钟价.03199059。正把所有真中时和新焦点并入相邻消元。
 
