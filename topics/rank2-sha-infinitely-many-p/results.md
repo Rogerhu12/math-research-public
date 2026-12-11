@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2049（A primitive central value generating the two-dimensional CM division subfield）**。在每个充分大惯素数的所有充分深真奇层，一个原CM中央值的标定六次幂就在K上生成全部旋分与反圆双塔复合域。奇层 n≥(2+ε)p 时，三条原曲线均一致达到完整 p 部分次数 p^(2n−1)；它们的比值确切消去共同反圆特征。[完整证明](results/R2049-a-primitive-central-value-generating-the-two-dimensional-cm-division-subfield.md)。
+
 - **R2048（A harmonic lift of the original unary to one weight-seven CM form and its norm twists）**。对真实 C 的磁范数作六次微分，得到单一显式权七 CM 新形式经固定模 32400 的加法滤子所得的完整和。各谐权的正 Fourier 支撑相同，所有正六倍权中心混合系数非零；惯 p 首位无损等价原 u_(p+1)/p，且全 Fourier 成对范数同余具有 p^(2j) 精度。[完整证明](results/R2048-a-harmonic-lift-of-the-original-unary-to-one-weight-seven-cm-form-and-its-norm-twists.md)。
 
 - **R2047（The forced first negative term and the transition in the physical Gram）**。原偏对角在 $d=-1$ 的第一项 $C_{0,1}$ 对每个充分大惯素都满足 $C_{0,1}/p^{p-2}\equiv h_0\bmod p$。由真正平移函数的主部给精确单位，因而 $d=p^j-1$ 的全二项式归一范数估值恰为 $\min(0,p-2-j)$。在临界环带另有一枚简单根控制长度至少 $(p-3)p^{p-2}/3-1$ 的额外整除。[完整证明](results/R2047-the-forced-first-negative-term-and-the-transition-in-the-physical-gram.md)。
