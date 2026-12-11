@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：519b3aa4ddea7046103f9e7db36dbd2102327904
+最近读过的提交：38eb382e1b573622b23841951cfd8558573dbfd7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端中断时由 Actions 部分克隆续推，终端短暂恢复后又断线，登记继续。
 
 ## 新增数学结论
-
-### R2020：The eventual order of the whole usual primary group of the primitive trace kernels over the reflection fields
-
-对每个充分大惯性研究素数，所有充分高秩一奇偶层的真反射域迹核 A_n 满足 #Sha(A_n/Q)[p∞]=p^{2(λ_H+t)}，等于原单 theta 类在 Mordell–Weil 格中的指数平方。实变形的整 Poitou–Tate 对偶在专化前识别伴随矩阵两侧格缺陷，逆不同处理实际 Tate 对偶；原曲线无穷素数上的非零仍待证。[完整证明](results/R2020-the-eventual-order-of-the-whole-usual-primary-group-of-the-primitive-trace-kernels-over-the-reflection-fields.md)。
 
 ### R2021：One overconvergent kernel and arbitrarily long consecutive carries in the original marked Gram
 
@@ -52,3 +48,7 @@
 ### R2028：One signed adelic coefficient without precision loss and the denominators of canonical ring class points
 
 按 R2002 的有向 Tate 行，在所有深度无精度损失地得到同一 $c(p)\in\mathbf Z_p$。更深辅助实现全部旧行，迫交错映射落在通常 Selmer 可除部。所有合格惰、活跃裂点导数及一阶商均有带符号等式，$2v_p(c(p))$ 恰为通常主部长度。系数为零还控制一切裂辅助，故两条固定有理除点序列各自的分母素支撑恰为有限通常主部的素数集（去固定例外）。[完整证明](results/R2028-one-signed-adelic-coefficient-without-precision-loss-and-the-denominators-of-canonical-ring-class-points.md)。
+
+### R2029：An integral single-theta annihilator and the two rational Mordell–Weil directions in the complementary signed lattice
+
+真秩零反射域合包上的 p 单位极化和 Cassels–Tate 配对推出单 theta 原因子 F 杀实际整余挠格 Y。余因子 Δ=F/Z 在整个 Y 上等于由两枚原有理点与有符号高度组成的有向秩二算子；原全局 theta 类的初值就是 Δ 作用于一枚指定本地行。有限情形给真实 usual 主部及 regulator 的整估值恒等式。[完整证明](results/R2029-an-integral-single-theta-annihilator-and-the-two-rational-mordell-weil-directions-in-the-complementary-signed-lattice.md)。
