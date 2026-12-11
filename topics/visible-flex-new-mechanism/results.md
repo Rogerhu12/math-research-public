@@ -447,3 +447,5 @@
 - R940 已证明 [无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。
 
 - [双坡 Hu 全部支撑平面的材料来源与外滚心严格界](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-common-lower-support-surface-for-the-initial-positive-definite-material)将精确共度量正帽最低高度提至 .073845，并逐横径限制每个投影位于真腰内的外法心。独立改形后实际谱差 2.48736，焦比 4.21751。
+
+- R940 已证明 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。

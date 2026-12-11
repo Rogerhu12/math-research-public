@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：fd553823e8f10e7deaffdc97d60b8c054cbcde04。
+最近已读公开根与本题 README 的提交：5ceb26437a83a1e0fd92ef140e90c8512365be63。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [固定中盘的非线性延拓](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#real-nonlinear-correction-away-from-the-odd-tangent) 真幅.012独网谱.9304ppm，.02为5.422ppm，.18为.001535。按自身初径曲率超标，.247外推腰转角越界，改用保首谐的正转角引导。
 
-[0.81ppm双端接全时面积](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md) 原标端物不改，D₀<2.98、全时管≥.298、双号材差>.89981294492且异像。同g逐点面积误与两端全谱均严小于.81ppm；内时剪切待解。
+[0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。
 
 [匀角分段界](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 腰线本身十三控可<7e−15；[强制匀角十二次](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#enforcing-the-affine-normal-angle-prescription) 十三盘硬限腰谐，独网.01298、焦1.14298，弱于自由腰谐。 [固定十三盘中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#holding-the-actual-symmetric-center-of-the-thirteen-poses) 145钟谱.00374493，细格焦1.10677。增至十九盘时已定位两处腰谐越界。
 
