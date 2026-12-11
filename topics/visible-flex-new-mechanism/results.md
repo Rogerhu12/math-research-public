@@ -406,4 +406,4 @@
 
 - R940 已证明 [两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
 
-- [双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。独立17钟对数谱峰1.90453→.75417，初径样本7.52086，独立两号2.25969/2.99610；全时管及完整固定度量尚需另证。
+- [双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。独立17钟对数谱峰1.90453→.75417，D₀<7.52214062、两端全管≥.75221436、两号>2.26795014/2.72105271、像差≥.06145；全时管与同g待证。
