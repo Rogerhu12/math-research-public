@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：239f36ea54372e52e6dde9c898491b516ae6bb21
+最近读过的提交：5806867bf613e623e91931a88e0d350eca037d47
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1935：An ordinary-only trace on an open Galois subgroup and the multiplicity trace class
-
-旧全级只需提高到 24N 即可在每个 determinant 选普通点扭，去掉反射限制。若原 Selmer 维至少三，在 G_{Q(E[p],μ_{24N})} 上每个群元素的整个 E[p] 值变形迹均为零，单个 Weil 分量也成立。推出每个孤立半单同型块上的重数加权 Galois 类必须为内导子，对其余块无半单假设。[完整证明](results/R1935-an-ordinary-only-trace-on-an-open-galois-subgroup-and-the-multiplicity-trace-class.md)。
-
 ### R1936：A single prescribed Kato reflection and the exact local lifting obstruction at every ramification index
 
 任一预定可达的原 Kato 反射类内，只需增加一处单对换素位即能同时升起两列。另在指定原反射位使标记按任意 e|b 全温分歧，完整局部提升的像恰为 eR，交叉障碍严格等于原二阶杯模 e，并可达到非零严格类的整阶数。[完整证明](results/R1936-a-single-prescribed-kato-reflection-and-the-exact-local-lifting-obstruction-at-every-ramification-index.md)。
@@ -34,3 +30,7 @@
 ### R1938：A nonzero boundary period and explicit gcd minors of the entire original marked column
 
 原90标记与一个固定11挠参考的平凡辅助对角、下幺幂余循环周期都等于显式非零 Hecke 边界值的倍数。CM 商标记给出完整相关列的 gcd 主矩阵，任一定阶子式在所有充分大分裂辅助素数非零，普通研究位在每一旧射线上平均亏秩至多 k/(q−1)；投影到 q 主部仍须控制陪集和。[完整证明](results/R1938-a-nonzero-boundary-period-and-explicit-gcd-minors-of-the-entire-original-marked-column.md)。
+
+### R1939：The unique finite dual ray lift and the two study-prime points of every original secondary reading
+
+固定两秩零扭曲的通常 Selmer 消失给每个原严格类唯一的全局 finite 对偶射线升，原二阶杯由研究素处两个真实有限点的椭圆对数准确读取。该升无歧义降至次数 b 的反射固定域，且保留原类整阶；研究素惯时唯一一次位无指标损失。[完整证明](results/R1939-the-unique-finite-dual-ray-lift-and-the-two-study-prime-points-of-every-original-secondary-reading.md)。
