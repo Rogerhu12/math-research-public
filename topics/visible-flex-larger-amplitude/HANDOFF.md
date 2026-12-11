@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5c4ac46ae1c83703f40f65c7b1c79878768a9241
+Latest README comparison: 9760c46c2561948ccf2a6c800d33e595d9080cbc
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -55,3 +55,5 @@ Latest README comparison: 5c4ac46ae1c83703f40f65c7b1c79878768a9241
 [R1922](results/R1922-reconstructed-principal-curvatures-and-off-grid-material-defects.md) differentiates the integrated angular correction in both the actual curvature and its fit derivative. Four continued states improve both physical Gram rows but three violate 3.014 on independent grids. The low half-phase curvature peak is on the omitted mirror.
 
 [R1930](results/R1930-propagation-of-the-highest-angular-harmonic-on-a-clock-band.md) shows constancy of the highest second-form harmonic on each strictly monotone or constant-radius interval, assuming only pointwise finite degree. With locally bounded degree, axial equivariance continues from a circular port even through arbitrary critical sets of the warping function.
+
+[R1926](results/R1926-rigidity-of-planar-orbits-even-in-moving-planes.md) removes the circular boundary hypothesis of R1057 and classifies planar clock bands. For a single noncircular geodesic oval with nonzero Gaussian curvature it gives the strictly positive cubic coefficient of the best-plane error of nearby orbits at C² regularity.

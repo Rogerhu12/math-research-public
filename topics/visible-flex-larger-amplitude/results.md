@@ -175,3 +175,5 @@
 - [R1922](results/R1922-reconstructed-principal-curvatures-and-off-grid-material-defects.md) differentiates the integrated angular correction in both the actual curvature and its fit derivative. Four continued states improve both physical Gram rows but three violate 3.014 on independent grids. The low half-phase curvature peak is on the omitted mirror.
 
 - [R1930](results/R1930-propagation-of-the-highest-angular-harmonic-on-a-clock-band.md) shows constancy of the highest second-form harmonic on each strictly monotone or constant-radius interval, assuming only pointwise finite degree. With locally bounded degree, axial equivariance continues from a circular port even through arbitrary critical sets of the warping function.
+
+- [R1926](results/R1926-rigidity-of-planar-orbits-even-in-moving-planes.md) removes the circular boundary hypothesis of R1057 and classifies planar clock bands. For a single noncircular geodesic oval with nonzero Gaussian curvature it gives the strictly positive cubic coefficient of the best-plane error of nearby orbits at C² regularity.
