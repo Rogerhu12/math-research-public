@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.2984,
+  "R": 0.29864,
   "knots": [
     0,
     0.008,
@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Release two physical quintic time pieces. Work at the eleven real controls and between them with independent full-disk degrees of freedom and a soft angular penalty. Retain the true center as an unknown in the whole Schur complement, including the linearized normals.",
+  "continuation": "Keep the entire original center. Restore the positive focal margin on the shoulder of the live-waist chords by including its measured contacts and preconditioning with the actual normal differential on active rows. Recheck area, height, diameter, and every complete Gram entry.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -226,7 +226,7 @@
       "zip": "00d88a03c861b107dfcc8088794417e22ca0db66ae84c04c8d26d23fdf4742c5"
     }
   ],
-  "gap": 0.8989,
+  "gap": 0.8983,
   "turn_weight": 13,
   "gap_weight": 2500,
   "source_knots": [
@@ -284,18 +284,22 @@
       "clocks": 3
     },
     {
-      "angles": 127,
-      "shift": 0.728,
+      "angles": 179,
+      "shift": 0.246,
       "off": [
-        0.012,
-        0.151,
-        0.367,
-        0.545,
-        0.717,
-        0.816,
-        0.941
+        0.05736363636363637,
+        0.14827272727272728,
+        0.2391818181818182,
+        0.3300909090909091,
+        0.42100000000000004,
+        0.511909090909091,
+        0.6028181818181818,
+        0.6937272727272727,
+        0.7846363636363637,
+        0.8755454545454545,
+        0.9664545454545455
       ],
-      "clocks": 201
+      "clocks": 181
     }
   ],
   "tolerance": 2e-8,
@@ -308,10 +312,10 @@
   ],
   "frozen": [
     {
-      "half": 5,
-      "multiple": 4,
-      "angles": 45,
-      "shift": 0.387,
+      "half": 18,
+      "multiple": 2,
+      "angles": 64,
+      "shift": 0.52,
       "angles0": [
         0.064,
         0.08029,
@@ -325,7 +329,17 @@
         0.1092024,
         0.1105048,
         0.1257552,
-        0.18384
+        0.18384,
+        0.0385077,
+        0.26614276,
+        0.528967,
+        0.53542,
+        0.156436,
+        0.157809,
+        1.30004,
+        1.117034,
+        0.0952543,
+        0.1321548
       ],
       "off": [
         0.018,
@@ -355,39 +369,49 @@
         0.003032,
         0.002936,
         0.033524,
-        0.14883149
+        0.14883149,
+        0.028742857,
+        0.061132517,
+        0.06234228,
+        0.06175,
+        0.033718,
+        0.0334571,
+        0.034774,
+        0.16224,
+        0.380314,
+        0.38104,
+        0.00529,
+        0.0827033
       ],
       "reg": 0.00031,
       "prices": [
         [
-          630,
-          3,
-          0.0009,
-          0.174,
-          0.962
+          463,
+          4,
+          0.00085,
+          0.273,
+          0.957
         ],
         [
-          829,
-          4,
-          0.00097,
-          0.207,
-          0.967
+          512,
+          5,
+          0.00115,
+          0.318,
+          0.963
         ]
       ],
-      "regularization": 0.000112,
-      "metric_grid": 37,
-      "center_reg": 0.11,
-      "focus_scale": 0.092,
-      "start_focus": 0.924,
-      "height_scale": 0.023,
-      "gap_scale": 11,
-      "balance": 0.03
+      "regularization": 0.000144,
+      "metric_grid": 42,
+      "start_focus": 0.913,
+      "focus_scale": 0.077,
+      "height_scale": 0.014,
+      "gap_scale": 12
     },
     {
-      "half": 5,
-      "multiple": 5,
-      "angles": 54,
-      "shift": 0.73,
+      "half": 18,
+      "multiple": 2,
+      "angles": 76,
+      "shift": 0.829,
       "angles0": [
         0.064,
         0.08029,
@@ -401,7 +425,17 @@
         0.1092024,
         0.1105048,
         0.1257552,
-        0.18384
+        0.18384,
+        0.0385077,
+        0.26614276,
+        0.528967,
+        0.53542,
+        0.156436,
+        0.157809,
+        1.30004,
+        1.117034,
+        0.0952543,
+        0.1321548
       ],
       "off": [
         0.025,
@@ -433,36 +467,46 @@
         0.003032,
         0.002936,
         0.033524,
-        0.14883149
+        0.14883149,
+        0.028742857,
+        0.061132517,
+        0.06234228,
+        0.06175,
+        0.033718,
+        0.0334571,
+        0.034774,
+        0.16224,
+        0.380314,
+        0.38104,
+        0.00529,
+        0.0827033
       ],
       "reg": 0.0011,
       "prices": [
         [
-          710,
-          4,
-          0.00081,
-          0.261,
-          0.968
+          470,
+          5,
+          0.00092,
+          0.33,
+          0.963
         ],
         [
-          829,
-          6,
-          0.00083,
-          0.294,
-          0.971
+          511,
+          7,
+          0.00112,
+          0.371,
+          0.966
         ]
       ],
-      "regularization": 0.000044,
-      "metric_grid": 41,
-      "center_reg": 0.17,
-      "focus_scale": 0.092,
-      "start_focus": 0.924,
-      "height_scale": 0.023,
-      "gap_scale": 11,
-      "balance": 0.053
+      "regularization": 0.000058,
+      "metric_grid": 46,
+      "start_focus": 0.913,
+      "focus_scale": 0.077,
+      "height_scale": 0.014,
+      "gap_scale": 12
     }
   ],
-  "radial_bound": 1.49112,
+  "radial_bound": 1.49169,
   "source_space": {
     "knots": [
       0,
