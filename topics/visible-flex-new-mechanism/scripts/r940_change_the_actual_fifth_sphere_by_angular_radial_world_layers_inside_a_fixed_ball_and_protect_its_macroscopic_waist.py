@@ -623,13 +623,13 @@ def chord_axes(x,xy,tri,times,coef,weights,R,field,parent,common):
     if not len(c):return [],[]
     si=np.arange(65);z=(si+.5)/65.;directions=np.c_[np.sqrt(1-z*z)*np.cos(si*2.399963),np.sqrt(1-z*z)*np.sin(si*2.399963),z]
     u=2*R*np.arcsin(c/(2*R));k=1000001/999999;report=[];active=[]
-    def verifies(first,later,w,kind,eps,ex=None):
+    def verifies(first,later,w,kind,eps,ex=None,transverse=Fraction()):
         er=ar(0 if ex is None else Fraction(1,1<<ex));r=ar(R);kk=ar((1+eps)/(1-eps));M=[[arb(0) for _ in range(3)] for __ in range(3)]
         for p,y,ww in zip(first,later,w):
             def diff(z):return [hull(ar(float(v))-er,ar(float(v))+er)-hull(ar(float(a))-er,ar(float(a))+er) for v,a in zip(z[1],z[0])]
             d=diff(p);v=diff(y);c=sum((a*a for a in d),arb(0)).sqrt()
             if not c<2*r:return False
-            limit=kk*(2*r*(c/(2*r)).asin())**2;size=sum((a*a for a in v),arb(0))
+            limit=(kk.sqrt()*2*r*(c/(2*r)).asin()+r*ar(transverse))**2;size=sum((a*a for a in v),arb(0))
             for i in range(3):
                 for j in range(3):
                     entry=(v[i]*v[j]+(limit-size)*(i==j)) if kind==0 else (limit*(i==j)-v[i]*v[j])
@@ -653,6 +653,14 @@ def chord_axes(x,xy,tri,times,coef,weights,R,field,parent,common):
                 else:r=m
             record=dict(time=float(times[t]),free_coordinates_in=('one_world_line','one_world_plane')[kind],material=xy[q].tolist(),weights=w.tolist(),
                         initial=p0.tolist(),later=pt.tolist(),conditional_epsilon_lower=[l,22],position_error_exponent=ex)
+            left,right=0,4<<20
+            for _ in range(22):
+                mid=(left+right)//2
+                if verifies(p0,pt,w,kind,ep,transverse=Fraction(mid,1<<20)):left=mid
+                else:right=mid
+            record['necessary_transverse_displacement_oscillation_divided_by_reach_lower']=[left,20]
+            if left:
+                record['transverse_bound_position_tolerance_exponent']=next((b for b in range(6,65) if verifies(p0,pt,w,kind,ep,b,Fraction(left,1<<20))),None)
             report.append(record);coords=xy[q].reshape(-1,2)
             def cols(time):return field.columns(common(parent,float(time),coords[:,0],coords[:,1])[0])[:,0].reshape(len(q),2,3,-1)
             C0=cols(0.);Ct=cols(times[t]);wt=weights[t]
