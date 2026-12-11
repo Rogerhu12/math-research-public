@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-uniqueness-for-the-oriented-cubic-source-character-at-small-rational-denominators**](results/R2119-uniqueness-for-the-oriented-cubic-source-character-at-small-rational-denominators.md) 已证明。令 x=a/b 既约，R 为 a²+ab+b² 在三以外赋值不被三整除的素数积。当 b≤κR^{1/8} 时，定向三次源特征唯一确定 x。对整参数及较高的有理竞争者又有分母 ≫|x−ω|^{1/3}，无需固定支撑方向。整 B2 奇参数从实际特征可在这一范围唯一恢复。
+
 - [**R2119-sharp-relative-norms-and-every-invariant-selmer-height-in-the-noncyclic-projective-tower**](results/R2119-sharp-relative-norms-and-every-invariant-selmer-height-in-the-noncyclic-projective-tower.md) 已证明。非循环第二局部层情形，在所有起点相对 l+1 步的范数可除界均最优，全部距离的各级像可明算。原第 m 层到有理域范数恰为无挠补的 p^{m−2} 倍，故 Selmer 不变群的增长循环项为 p^{m−2} 阶。临界算术矩阵已复算。
 
 - [**R2119-counting-independently-varying-pole-orders-on-an-arbitrary-prescribed-support**](results/R2119-counting-independently-varying-pole-orders-on-an-arbitrary-prescribed-support.md) 已证明。固定任意 n 个分母素数，指数向量可独立变化。在 D/2≤d_q≤D 及每个极点充分深时，若 3n≤(log₂p)/8，则实际 J 总数 ≤s^{n−1}(3n−1)^n，s=(p−1)/2，与 D 无关。任意 n 还有关于 log D 的多项式界。单个深坐标的投影无需其余坐标同时深。
