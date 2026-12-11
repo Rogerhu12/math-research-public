@@ -334,3 +334,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-corrected-axes-full-geometry.yml，用于从已修正的17个实际物理场解析严格覆盖各角度高度，靠时段仿射性得全部中间时。。
 
 - [全真形与正材钟联解的两端标记](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#simultaneous-physical-changes-and-positive-material-maps-after-curvature-repair)。终14实步log三Gram峰2.63748→1.30028、独立1.39163，新同钟两号3.75908/4.51915；半相6步独立.36764。
+
+- A 在 .github/workflows/ 增加 analytic-oval-corrected-focal-scale.yml，用于水平凸性已证，独立实取初径及两主率、子午率，判别是否仍有法管必要界缺口。。
