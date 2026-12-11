@@ -468,3 +468,5 @@
 - [全管三轴实物的标记周期](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 新世界的切奇值比与原0/315真能量给同伦配准误差>.00500514；[真实法向二阶矩](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md) 收紧等面积仿射物的焦半径。
 
 - [变号高斯曲率区域的二阶时间估计与Hersch面积形导](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-quadratic-bound-for-a-moving-curvature-sign-region-enforces-a-tighter-continuous-physical-root-corridor)。真实隐函数时窗最大宽.032→.015922。另一球88实步使原材谱峰5.07689→4.84473，但两焦低于.82451；同物九时新球图直接重注册的第一号未过宏。
+
+- A further world step on the second torus lowers the fixed initial metric error to $0.8690236427$ and the marked energy distance to $0.1039886261$. [Comparison and positive material generators](results/R940-a-continuous-mixture-of-two-spatial-world-fields-improves-the-maximum-metric-error-of-the-second-closed-torus.md)
