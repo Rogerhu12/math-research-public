@@ -592,10 +592,87 @@ def projected_paths_on_the_retained_positions(graph,point_box,stage,R):
         val=sum(seq,arb(0)).upper();key=tuple(sorted((material[source][1],material[target][1])))
         data[key]=val
         saved.append(dict(ends=list(map(str,key)),materials=[[y,str(v)] for y,v in (material[i] for i in ids)],length_upper=out(val)[1]))
-    return data,dict(reused_true_material_nodes=len(X),waist_nodes=len(rim),certified_waist_pairs=len(data),
+    # Reuse the same certified edge graph for simultaneous tests with a single
+    # material center and three distinct protected rim marks.
+    from collections import Counter
+    interior=np.array([i for i,(y,v) in enumerate(material) if y>0 and np.all(np.isfinite(di[:,i]))],int)
+    hubs=[]
+    if len(interior) and len(rim)>=3:
+        scores=Counter();scores[int(interior[np.argmin(np.max(di[:,interior],axis=0))])]=1
+        for u,v,w in combinations(range(len(rim)),3):
+            sums=di[u,interior]**2+di[v,interior]**2+di[w,interior]**2
+            scores[int(interior[np.argmin(sums)])]+=1
+        for center,_ in scores.most_common(16):
+            upper={};routes={}
+            for j,endpoint in enumerate(rim):
+                chain=[center]
+                while chain[-1]!=endpoint:
+                    i=int(prev[j,chain[-1]])
+                    if i<0 or len(chain)>len(X):raise ArithmeticError('invalid true material star path')
+                    chain.append(i)
+                seg=[true_edge(a,b) for a,b in zip(chain,chain[1:])]
+                if any(s is None for s in seg):continue
+                mark=str(material[endpoint][1]);upper[mark]=integer_upper((1<<36)*sum(seg,arb(0)))
+                routes[mark]=[[material[i][0],str(material[i][1])] for i in chain]
+            if len(upper)>=3:hubs.append(dict(material=[material[center][0],str(material[center][1])],upper=upper,length_unit=1<<36,routes=routes))
+    return data,dict(protected_waist_center_paths=hubs,reused_true_material_nodes=len(X),waist_nodes=len(rim),certified_waist_pairs=len(data),
                      retained_certified_edges=len(ordered_used),retained_edges_reaching_beyond_two_R=len(far_used),
                      maximum_edge_above_two_R=max((float(norm([b-a for a,b in zip(boxes[i],boxes[j])]).upper()) for i,j in far_used),default=None),
                      extra_projection_edge_certificates=extra_cert,actual_fixed_material_paths=saved)
+
+def directed_waist_center_cells(graph, lookup, K, nb, fine_unit):
+    """Exclude a whole phase cell when three real waist balls miss every common center."""
+    from itertools import combinations
+    results=dict(centers=0,triples=0,denominator=8,length_unit=1<<17)
+    centers=graph.get('protected_waist_center_paths',[])
+    if not centers:return results,np.zeros(nb,dtype=bool)
+    results['centers']=len(centers);unit=results['length_unit'];den=results['denominator']
+    marks=sorted({Fraction(mark) for h in centers for mark in h['upper']})
+    distance={};hub_bounds=np.full((len(centers),len(marks)),-1,np.int64)
+    # Cap the integer size before products. This is only a numerical range check.
+    limit=1<<25
+    for i,h in enumerate(centers):
+        for j,mark in enumerate(marks):
+            upper=h['upper'].get(str(mark))
+            if upper is None:continue
+            q=integer_upper(unit*K*ar(Fraction(int(upper),h['length_unit'])))
+            if not 0<=q<limit:raise ArithmeticError('unexpected protected waist ball radius')
+            hub_bounds[i,j]=q
+    for a,b in combinations(range(len(marks)),2):
+        X=lookup[marks[a],'actual'];Y=lookup[marks[b],'actual']
+        chord=np.maximum(X[:,:,1]+Y[:,:,0],X[:,:,0]+Y[:,:,1]).max(axis=1)
+        if fine_unit%unit:raise ArithmeticError('incommensurate directed coordinate lattices')
+        q=np.maximum(0,np.floor_divide(chord,fine_unit//unit))
+        if np.max(q)>=limit:raise ArithmeticError('unexpected protected waist chord bound')
+        distance[a,b]=q*q
+    margin=np.full(nb,-(1<<60),dtype=np.int64);winner=np.full(nb,-1,dtype=int);witnesses=[]
+    for i,j,k in combinations(range(len(marks)),3):
+        idx=[i,j,k];z=hub_bounds[:,idx]
+        good=np.flatnonzero(np.min(z,axis=1)>=0)
+        if not len(good):continue
+        results['triples']+=1; costs=z[good]*z[good]
+        a,b,c=distance[i,j],distance[i,k],distance[j,k]
+        for u in range(1,den-1):
+            for v in range(1,den-u):
+                w=den-u-v
+                budget=costs@np.array([u,v,w]);m=np.argmin(budget)
+                gap=u*v*a+u*w*b+v*w*c-den*budget[m]
+                better=gap>margin
+                if np.any(better):
+                    winner[better]=len(witnesses);margin[better]=gap[better]
+                    witnesses.append(dict(hub=int(good[m]),marks=[str(marks[n]) for n in idx],weights=[u,v,w]))
+    if not witnesses:return results,np.zeros(nb,dtype=bool)
+    ok=margin>0
+    def example(i):
+        return dict(phase_bin=int(i),numerator=int(margin[i]),**witnesses[int(winner[i])])
+    ids=[int(i) for i in np.unique(winner[ok]) if i>=0]
+    tokens={i:j for j,i in enumerate(ids)}
+    # Save exact witnesses only for the cells this new test excludes.
+    results.update(squared_margin_denominator=den**2*unit**2,excluded_cells=int(ok.sum()),
+                   best=example(np.argmax(margin)),least=example(np.argmin(margin)),
+                   evidence=[witnesses[i] for i in ids],
+                   witness_by_excluded_cell=[[int(k),tokens[int(winner[k])]] for k in np.flatnonzero(ok)])
+    return results,ok
 
 def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=None,table_output=None,panels=4096,quarters=256,ndirs=48,circles=None):
     # Values for the signed full-movie initial image and its actual attained height replacement.
@@ -660,6 +737,10 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=N
     Kcircle=K*max((initial/term).upper(),(term/initial).upper())
     drift=((Kcircle-1)/(2*(Kcircle+1))).upper()
     keys=sorted(paths);ends={v:normalized_initial_arc(v,arc) for key in keys for v in key}
+    for row in projected.get('protected_waist_center_paths',[]):
+        for label in row['upper']:
+            v=Fraction(label)
+            if v not in ends:ends[v]=normalized_initial_arc(v,arc)
     term_threshold=upper(unit*arb.pi()*R)
     reports=[]
     for sign in (1,-1):
@@ -687,9 +768,14 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=N
                 if length is None:continue
                 margin=demand-upper(unit*K*length)
                 ix=margin>best[j];best[j,ix]=margin[ix];winner[j,ix]=no
+        center_report,center_excluded=directed_waist_center_cells(projected,lookup,K,nb,unit)
         for j,label in enumerate(labels):
             if not np.any(winner[j]>=0):
-                reports.append(dict(initial=label,orientation=sign,unresolved='no complete returned path fits the reach window'))
+                item=dict(initial=label,orientation=sign,unresolved='no complete returned pair path fits the reach window')
+                if j==len(labels)-1 and projected:
+                    item.update(three_waist_ball_intersection=center_report,combined_excluded_cells=int(center_excluded.sum()),
+                                complete_combined_phase_exclusion=bool(np.all(center_excluded)),combined_surviving_phase_cells=np.flatnonzero(~center_excluded).tolist())
+                reports.append(item)
                 continue
             ok=best[j]>0
             worst=int(np.argmin(best[j]));bestbin=int(np.argmax(best[j]))
@@ -698,6 +784,11 @@ def fixed_waist_phase_tests(root,aux,rim,height,fiber=None,radial=None,squared=N
             reports.append(dict(initial=label,orientation=sign,excluded_cells=int(ok.sum()),total_cells=nb,
                                 all_excluded=bool(np.all(ok)),least_lower=item(worst),largest_lower=item(bestbin),
                                 surviving_phase_cells=np.flatnonzero(~ok).tolist()))
+            if j==len(labels)-1 and projected:
+                combined=ok|center_excluded
+                reports[-1].update(three_waist_ball_intersection=center_report,combined_excluded_cells=int(combined.sum()),
+                                   complete_combined_phase_exclusion=bool(np.all(combined)),
+                                   combined_surviving_phase_cells=np.flatnonzero(~combined).tolist())
     return dict(conditional_reach=out(R),actual_terminal_perimeter=out(term),actual_initial_perimeter=out(initial),
                 normalized_arclength_drift=out(drift),fixed_material_paths=len(keys),projection_paths=projected,data=reports)
 
