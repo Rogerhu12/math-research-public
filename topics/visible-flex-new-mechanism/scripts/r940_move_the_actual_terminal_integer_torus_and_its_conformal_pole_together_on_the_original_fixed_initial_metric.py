@@ -1,6 +1,7 @@
 """Move raw torus coefficients and the actual conformal pole together after the returned terminal search."""
 import json
 from pathlib import Path
+from copy import copy
 
 import numpy as np
 from flint import arb,ctx
@@ -122,9 +123,19 @@ def main():
         (T,F,Th),(E,B,dH)=s.combined_derivative()
         if k==332:S['world_and_pole_derivative']=s.actual_check([E,B,dH],modes)
         baseline=local.spectrum(Th,(H,grid))
+        oldsection=copy(s);oldsection.L=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
+        old_raw=oldsection.L@np.linalg.inv(s.L)@T
+        old_ev=np.linalg.eigvalsh(old_raw@old_raw.swapaxes(1,2))
+        old_peak=float(max(1-old_ev[:,0].min(),old_ev[:,1].max()-1))
         for method,(factor,eta) in enumerate(((1.0001,1.5),(.998,4.))):
             lim=min(.9999,peak*factor);window=joint.JointPolePhysicalWindow(s,g['astar'],lim,.00065,eta)
             if k==332:S.setdefault('area_checks',[]).append(window.check(.001*np.cos(np.arange(183)*.4)))
+            if method==1:
+                other=joint.JointPolePhysicalWindow(oldsection,g['astar'],max(.32212,.994*old_peak),.00065,eta)
+                first=window
+                class BothTargets:
+                    def rows(self,c):return first.rows(c)+other.rows(c)
+                window=BothTargets()
             trials=local.cone.register_at_time(T,E,F,B,Th,dH,grid,H,radius,g['fun'],
                 np.r_[np.full(180,.06),[.006]*3],None,lim,True,1.6,window)
             possible[f'physical_directions_{k}_{method}']=trials
@@ -162,7 +173,10 @@ def main():
     S.update(grid=[len(times),len(q),len(qg),*grid],finite=scores.tolist(),terminal_marked=terminal.tolist(),choices=choices,endpoint_bounds={})
     valid=[i for i in range(1,len(choices)) if max(scores[i,:2])<=max(scores[0,:2])+1e-9 and
         max(scores[i,4:7])<1. and terminal[i]<terminal[0]-1e-7]
-    for i in sorted(valid,key=lambda z:(max(0.,scores[z,7]-scores[0,7]-1e-7),terminal[z])):
+    preserved=[i for i in valid if max(scores[i,2:4])<=.3221719308253812]
+    decreased=[i for i in valid if max(scores[i,2:4])<=max(scores[0,2:4])+1e-9]
+    S['also_within_third_frozen_target']=preserved;S['nonincreasing_frozen_local_peak']=decreased
+    for i in sorted(preserved or decreased or valid,key=lambda z:(max(0.,scores[z,7]-scores[0,7]-1e-7),terminal[z])):
         Y=worlds[i];b=g['maps']['centers'][-1]+bs[i][-1];endpoint=signed_bounds(Y,b,g,ep)
         S['endpoint_bounds'][str(i)]=endpoint;store()
         if not endpoint['valid']:continue
