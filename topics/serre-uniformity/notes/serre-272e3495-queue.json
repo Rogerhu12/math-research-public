@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-logarithmic-range-of-simultaneous-ray-congruences-for-one-nonintegral-invariant",
+  "summary": "单个非整原点在每个 l≤(1/4−ε)log₂p 上给出 ≫p/4^{l−1} 个相互独立的极点理想关系。归一化后在全部极点深度至少 lm_q，单个权重的例外质量仅 O(p)。p≡1 模四时全部同余共用完整定向分母理想的 l 次幂，消去全部首项标记。",
+  "gap": "还需约束这些同时主理想关系能否由变化的真实极点实现。",
+  "more": "比较不同深度的完整关系格与主单位像，并追踪不依赖单个权重的共同例外。",
+  "msg": "construct independent ray relations through logarithmically many depths at one point"
+ }
+]
