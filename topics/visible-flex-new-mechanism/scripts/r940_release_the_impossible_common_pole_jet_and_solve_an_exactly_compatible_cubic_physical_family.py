@@ -65,6 +65,26 @@ def offset(cfg,y,idx):
     a=np.repeat(a,len(idx));z=0*a
     return np.r_[a,z,z]
 
+def lift_polar_fields(cfg,X,M):
+    from scipy.interpolate import BSpline
+    old=np.array(cfg["source_radial"]);new=np.array(cfg["radial"])
+    q=len(old)-2;Q=len(new)-2
+    B=BSpline(np.r_[[0.]*5,old,[1.]*5],np.eye(q+6)[:,3:-3],5)
+    B0=B
+    for s in new:
+        if s not in old:B=B.insert_knot(s)
+    T=B.c[3:-3]
+    assert T.shape==(Q,q)
+    D=BSpline(np.r_[[0.]*5,new,[1.]*5],np.eye(Q+6)[:,3:-3],5)
+    v=np.unique(np.r_[np.arange(1001)/1000,new,np.geomspace(.0001,.035,89)])
+    err=[float(np.max(np.abs(B0(v,j)-D(v,j)@T))/(1+np.max(abs(B0(v,j))))) for j in (0,1,2)]
+    assert max(err)<1.e-12
+    P=X[:,3:-1].reshape(len(X),3,q,cfg["full"])
+    Z=np.einsum("jq,tcqn->tcjn",T,P).reshape(len(X),-1)
+    C=T@M.reshape(3,q,2*cfg["source_modes"]+1)
+    log("PHYSICAL_KNOT_LIFT",old=q,new=Q,errors=err)
+    return np.column_stack([X[:,:3],Z,X[:,-1]]),C.ravel()
+
 def expand_tensor(M,cfg):
     old=cfg.get("source_modes",cfg["modes"])
     m=cfg["modes"];assert m>=old
@@ -193,9 +213,10 @@ def main():
     if "free_pole" not in v:
         assert K<0 and float(v["orientation"])==1.
         Z[:,1]+=.5*np.log(-K)
+    Z,coeff=lift_polar_fields(cfg,Z,v["M"])
     Z[:,-1]=K
     polar_audit(cfg,Z,np.linspace(0,1,4))
-    x=np.r_[K,expand_tensor(v["M"],cfg),Z.ravel()];rows=[]
+    x=np.r_[K,expand_tensor(coeff,cfg),Z.ravel()];rows=[]
     log("FREE_GAUSS_START",K=float(K),controls=Z[:,:3].tolist())
     for j,stage in enumerate(cfg["schedule"]):
         cfg.update(stage)
