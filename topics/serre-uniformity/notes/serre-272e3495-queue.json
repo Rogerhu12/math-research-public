@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-nonzero-coarse-descent-branch-is-empty-on-the-pure-cubic-unit-line",
+  "summary": "整 B2 的 J=6912c³(1−c³) 线上，若 9 整除 p+1，则 k 必为零。显式计算源点减去三挠点后的二次 π 下降，并用接触处的局部立方条件同时消去有理三次特征的各分量。",
+  "gap": "这排除了该整参数线上的非零粗下降分支。没有排除零分支、浅层及其他单位参数行。",
+  "more": "对零分支继续比较两个有理扭曲上实际点的三除障碍及接触处的额外限制。",
+  "msg": "eliminate nonzero coarse descent on the pure cubic unit line"
+ }
+]
