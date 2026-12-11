@@ -1,0 +1,22 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "6c115c7c79a7e2552e56d20880455b3439290889",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "e3d9a32bdcd9ebd23d42de6b46fdbdbbe2bfa191",
+    "files": [
+      {
+        "name": "restore_whitney_inputs.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 1541,
+        "git_sha": "c03122476bf8bde15753283be15e715e82091c1f"
+      },
+      {
+        "name": "analytic_whitney.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 13338,
+        "git_sha": "08b3f42b82114bbc595fcd65b7a871d0282a2d78"
+      }
+    ]
+  }
+}
