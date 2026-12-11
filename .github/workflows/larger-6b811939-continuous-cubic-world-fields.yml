@@ -1,0 +1,251 @@
+name: Three local cubic position fields on the same full material sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > spatial_cubic.py <<'CUBIC'
+          """Fit continuous compactly supported cubic ambient fields to the same initial surface."""
+          from pathlib import Path
+          import glob,json,hashlib,sys
+          import numpy as np
+          from scipy import sparse
+          import smooth_world_update as F
+          J,C,S=F.J,F.C,F.S
+          HGRIDS=(.32,.19,.12)
+          def card(x,h):
+              y=x/h
+              floor=np.floor(y).astype(np.int32)
+              u=y-floor;a=1.-u
+              w=np.stack([a**3,3*u**3-6*u*u+4.,-3*u**3+3*u*u+3*u+1.,u**3],axis=1)/6.
+              d=np.stack([-3*a*a,9*u*u-12*u,-9*u*u+6*u+3.,3*u*u],axis=1)/(6*h)
+              return floor[:,None]+np.arange(-1,3),w,d
+          
+          def operators(x,W,h):
+              dims=int(np.ceil(1.8/h))+3
+              B=[card(x[:,i],h) for i in range(3)]
+              n=len(x);cols=np.empty((n,64),np.int32)
+              signs=np.empty((3,n,64),np.int8);der=np.empty((2,n,64))
+              for k in range(64):
+                  idx=(k//16,(k//4)%4,k%4)
+                  ij=[B[i][0][:,idx[i]] for i in range(3)]
+                  assert all(np.max(abs(a))<dims for a in ij)
+                  cols[:,k]=(abs(ij[0])*dims+abs(ij[1]))*dims+abs(ij[2])
+                  for j in range(3):signs[j,:,k]=np.sign(ij[j])
+                  b=[B[i][1][:,idx[i]] for i in range(3)];d=[B[i][2][:,idx[i]] for i in range(3)]
+                  grad=[d[0]*b[1]*b[2],b[0]*d[1]*b[2],b[0]*b[1]*d[2]]
+                  for j in range(2):der[j,:,k]=sum(W[:,j,i]*grad[i] for i in range(3))
+              indptr=np.arange(n+1,dtype=np.int32)*64
+              mats=[]
+              for j in range(3):
+                  part=[]
+                  for l in range(2):
+                      M=sparse.csr_matrix(((signs[j]*der[l]).ravel(),cols.ravel(),indptr),shape=(n,dims**3),copy=True)
+                      M.sum_duplicates();M.eliminate_zeros();part.append(M)
+                  mats.append(part)
+              return dims,mats
+          def ftangent(x,W,coef):
+              out=np.empty_like(W)
+              for start in range(0,len(x),4096):
+                  sl=slice(start,start+4096)
+                  D=F.features(x[sl],W[sl])
+                  for j in range(3):
+                      m=F.AX==j
+                      out[sl,:,j]=D[:,:,m]@coef[m]
+              return out
+          def spline_change(A,c):
+              return np.stack([np.stack([M@v for M in Ms],axis=1) for Ms,v in zip(A,c)],axis=2)
+          
+          def budget(c,n,h):
+              c=c.reshape(3,n,n,n)
+              i=np.arange(-(n+1),n+2);ix=np.clip(abs(i),0,n-1)
+              v=c[:,ix[:,None,None],ix[None,:,None],ix[None,None,:]].copy()
+              for j in range(3):
+                  shape=[1,1,1];shape[j]=len(i);v[j]*=np.sign(i).reshape(shape)
+              v[:,abs(i)>=n,:,:]=0;v[:,:,abs(i)>=n,:]=0;v[:,:,:,abs(i)>=n]=0
+              def sup(a):return float(np.sqrt(np.sum(a*a,axis=0).max()))
+              diff=[np.diff(v,axis=k)/h for k in (1,2,3)]
+              d=np.linalg.norm([sup(a) for a in diff])
+              H=np.linalg.norm([sup(np.diff(a,axis=k)/h) for a in diff for k in (1,2,3)])
+              return np.array([sup(v),d,H])
+          
+          def pcg(JG,y,root,iterations):
+              weights=np.tile(root**2,3)
+              H=JG.multiply(weights[:,None]).tocsr()
+              diag=np.asarray(JG.multiply(H).sum(axis=0)).ravel()
+              penalty=.002+3.e-5*diag
+              prec=1./(diag+penalty)
+              rhs=-H.T@y
+              def apply(p):return H.T@(JG@p)+penalty*p
+              x=np.zeros(len(rhs));r=rhs.copy();p=prec*r;energy=r@p
+              for it in range(iterations):
+                  Hp=apply(p)
+                  alpha=energy/(p@Hp+1.e-26)
+                  x+=alpha*p;r-=alpha*Hp
+                  z=prec*r;next_energy=r@z
+                  beta=next_energy/(energy+1.e-26)
+                  p=z+beta*p;energy=next_energy
+              return x
+          def fitting(A,W,r):
+              # Block row order: first diagonal, scaled mixed, second diagonal.
+              blocks=[]
+              for j,(u,v) in enumerate(A):
+                  a=W[:,0,j,None];b=W[:,1,j,None]
+                  blocks.append(sparse.vstack([u.multiply(2*a),F.SQ*(u.multiply(b)+v.multiply(a)),
+                                                v.multiply(2*b)],format='csr'))
+              JG=sparse.hstack(blocks,format='csr')
+              active=np.unique(JG.indices);Jc=JG[:,active].tocsr()
+              y=r.T.ravel();residual=r
+              words=[]
+              for power in (4,7):
+                  size=F.sizes(residual);scale=size/(size.max()+.02)
+                  root=np.sqrt(.009+scale**power)
+                  v=pcg(Jc,y,root,70)
+                  c=np.zeros(JG.shape[1]);c[active]=v
+                  words.append(c.reshape(3,-1))
+                  residual=(y+Jc@v).reshape(3,-1).T
+              return words
+          def lin(W,U):
+              a,b=W[:,0],W[:,1];x,y=U[:,0],U[:,1]
+              return np.stack([2*np.sum(a*x,1),F.SQ*np.sum(a*y+b*x,1),2*np.sum(b*y,1)],axis=1)
+          def choose(t,A,W,r,n,h,used):
+              fits=fitting(A,W,r);words=[];scores=[]
+              fraction={.32:.40,.19:.60,.12:1.}[h]
+              remaining=fraction*np.maximum(0.,np.array([1000.,55.,20000.])-used)
+              for coef in fits:
+                  b=budget(coef,n,h)
+                  g=min(1.,1024.*t,float(np.min(remaining/(b+1e-30))))
+                  U=spline_change(A,coef);L=lin(W,U);Q=F.packed(U)/1.e9
+                  for length in (.25,.5,1.):
+                      s=g*length
+                      scores.append(max(F.signed(r+s*L+s*s*Q),F.signed(r+s*L,-1)))
+                      words.append(s*coef)
+              base=F.all_size(r)
+              w=(np.maximum(0.,base-np.array(scores))/(.02+base))**4
+              return np.einsum('i,ijk->jk',w,np.array(words))/(w.sum()+1.e-16)
+          
+          def main(part):
+              tables={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      tables.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              assert len(tables)==len(F.TS)
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);B,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,B)
+              G,op1,dp1=J.grid(J.coords(123,91,109,.353),L,B)
+              H,op2,dp2=J.grid(J.coords(241,171,173,.683),L,B)
+              ref1=C.tangent(G,op1.baseline(0.)+op1.real(curve(0.)))
+              ref2=C.tangent(H,op2.baseline(0.)+op2.real(curve(0.)))
+              # A first physical design tests seven critical times plus a uniform
+              # quarter-grid movie. The selector defines positions at all other times too.
+              tests=np.unique(np.r_[np.linspace(0.,1.,33),5/256,.015225383132953851,
+                                    .2730435313490123,.51953125,.7566990905482439])
+              rows=[]
+              for it,t in enumerate(tests):
+                  if it%8!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  src=op0.baseline(t)+op0.real(z)
+                  four=J.old_weights(P,src,[dp0.real(p) for p in v])
+                  xf,W=F.state(t,G,op1,dp1,z,v,four);xh,T=F.state(t,H,op2,dp2,z,v,four)
+                  c=tables[float(t)];start=F.bounds(c)
+                  UW=ftangent(xf,W,c);UT=ftangent(xh,T,c)
+                  Wr=W+UW/1.e9;Tr=T+UT/1.e9
+                  prev=F.residual(W,ref1)+lin(W,UW)+F.packed(UW)/1.e9
+                  test=F.residual(T,ref2)+lin(T,UT)+F.packed(UT)/1.e9
+                  audited=[F.all_size(test)];spent=start.copy();training=[F.all_size(prev)]
+                  for h in HGRIDS:
+                      n,atlas=operators(xf,W,h)
+                      coef=choose(t,atlas,Wr,prev,n,h,spent)
+                      spent+=budget(coef,n,h)
+                      raw=spline_change(atlas,coef)
+                      prev+=lin(Wr,raw)+F.packed(raw)/1.e9;Wr+=raw/1.e9
+                      # Each subsequent dictionary sees the fully updated current tangent.
+                      for l in range(0,len(xh),4096):
+                          sl=slice(l,l+4096);n2,other=operators(xh[sl],T[sl],h)
+                          assert n2==n
+                          change=spline_change(other,coef)
+                          test[sl]+=lin(Tr[sl],change)+F.packed(change)/1.e9
+                          Tr[sl]+=change/1.e9
+                      audited.append(F.all_size(test));training.append(F.all_size(prev))
+                  rows.append(dict(t=float(t),audited=audited,fit=training,global_bounds=spent.tolist()))
+                  print('CUBIC_SLICE',float(t),audited,training,spent.tolist(),flush=True)
+              file=Path('spatial-cubic-%d.json'%part)
+              file.write_text(json.dumps(dict(rows=rows,steps=HGRIDS),separators=(',',':'))+'\n')
+              print('CUBIC_OUT',part,hashlib.sha256(file.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          CUBIC
+          python -u spatial_cubic.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2199-cubic-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/spatial-cubic-${{ matrix.part }}.json
