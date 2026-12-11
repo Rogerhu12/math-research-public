@@ -1,4 +1,4 @@
-name: Impose curvature on the integrated material positions with both differentiated closure rows
+name: Refine physical principal bounds between nodes and control maximum integrated Gram defects
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 6e52416db75ed46df4bc57b36268cc43bddbfdd1
+      NEW_SOURCE: 22cbd6388b204919ecb499e3fc76b016bb78a459
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-physical-${{ matrix.part }}
+          name: coupled-complete-cap-fine-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
