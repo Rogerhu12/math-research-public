@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 0b18f1aec9ab19c6dfc037a4f92b8937a5041dd3
+Latest README comparison: a9b739a6df749498e46bb771f94e1fa90a39a381
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/016172dd693ae2685bb00cf6ee519ff50b02d037/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -41,3 +41,5 @@ Latest README comparison: 0b18f1aec9ab19c6dfc037a4f92b8937a5041dd3
 [R1716](results/R1716-one-analytic-longitude-clock-separates-every-finite-angular-order-on-the-same-physical-sphere.md) uses one material longitude clock on the same closed physical family to solve each finite angular projection of its entire middle-cylinder metric.
 
 [R1706](results/R1706-a-moving-enneper-disk-crosses-every-closed-analytic-panel-boundary-in-any-genus.md) propagates even a short Enneper phase interval through arbitrary closed smooth seams of analytically extendible image pieces, in any genus with unrestricted common metric. For analytic seams infinitely many phases suffice. With extra jet continuity a quarter turn also permits vertices.
+
+[R1704](results/R1704-two-axially-moving-saddle-caps-and-a-free-cartesian-return.md) lets two saddle centers separate and removes the radial and mirror conditions from the full bridge. The four films miss the metric and focal targets. Opposite center velocities and the R1706 result give two different fixed-space obstructions.

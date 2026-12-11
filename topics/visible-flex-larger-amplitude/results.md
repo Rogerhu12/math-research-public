@@ -234,3 +234,5 @@
 - [R1716](results/R1716-one-analytic-longitude-clock-separates-every-finite-angular-order-on-the-same-physical-sphere.md) uses one material longitude clock on the same closed physical family to solve each finite angular projection of its entire middle-cylinder metric.
 
 - [R1706](results/R1706-a-moving-enneper-disk-crosses-every-closed-analytic-panel-boundary-in-any-genus.md) propagates even a short Enneper phase interval through arbitrary closed smooth seams of analytically extendible image pieces, in any genus with unrestricted common metric. For analytic seams infinitely many phases suffice. With extra jet continuity a quarter turn also permits vertices.
+
+- [R1704](results/R1704-two-axially-moving-saddle-caps-and-a-free-cartesian-return.md) lets two saddle centers separate and removes the radial and mirror conditions from the full bridge. The four films miss the metric and focal targets. Opposite center velocities and the R1706 result give two different fixed-space obstructions.
