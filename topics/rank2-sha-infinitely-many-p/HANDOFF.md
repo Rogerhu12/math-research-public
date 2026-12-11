@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7cfd65321a58c8f5287ef1a3d8933ba6cef5ea92
+最近读过的提交：76ee75bf8eb189324e6972660bfb806c547a78a3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2069：The exact projection of the integer table at every squarefree shell and eighty-nine in every progression
-
-把同一模720整数表延至所有平方自由分裂壳，严格保留零坐标的 $s-1$ 项，得 $Z_{st}\bmod t=Z_t^{a_s(B)-\delta_s-\bar\delta_s}$ 及六种权的整有理函数转移。任一可逆分裂等差类内存在固定素因子 $s$ 及正密度的另一因子 $t$，使 $Z_{st}^*$ 在 $t$ 分量模任意固定有限生成群仍有任意深的89阶。该分量不自动传到素壳 $s$。[完整证明](results/R2069-the-exact-projection-of-the-integer-table-at-every-squarefree-shell-and-eighty-nine-in-every-progression.md)。
 
 ### R2070：The ordinary logarithmic derivative on the full marked Hasse polynomial family and its transverse double zero
 
@@ -50,3 +46,7 @@
 ### R2076：The shifted ordinary quotient as Abel logarithms of one actual family of CM divisors on a fixed Jacobian
 
 原完整普通盘作固定权平移后，每个有限角色均由同一固定 Jacobian 的真正 CM 除子，分别配两固定正则微分的 Abel 对数给出。平凡野角为实际导子 p 的 Teichmüller 槽，参考对数估值恰 1/(p−1)，原对数估值恰 1+1/(p−1) 等价原导数为单位；Cartier 特征式还把真整数权缩至 [0,p)。[完整证明](results/R2076-the-shifted-ordinary-quotient-as-abel-logarithms-of-one-actual-family-of-cm-divisors-on-a-fixed-jacobian.md)。
+
+### R2077：The global circular unit on the starred shell and its ordinary Coleman derivative
+
+原星号素壳的阶等于全实圆分域范数一单位模整单位差分的精确上同调阶，并保留平方自由导子的六标记整体范数。重复普通素壳在全局圆分单位的 p 完成给相容系统，Coleman 常数的对数及一次增广除法后的底 p 单位赋值都精确读取更正后的原导数。[完整证明](results/R2077-the-global-circular-unit-on-the-starred-shell-and-its-ordinary-coleman-derivative.md)。

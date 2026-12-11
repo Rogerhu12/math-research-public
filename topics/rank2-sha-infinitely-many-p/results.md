@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2077（The global circular unit on the starred shell and its ordinary Coleman derivative）**。原星号素壳的阶等于全实圆分域范数一单位模整单位差分的精确上同调阶，并保留平方自由导子的六标记整体范数。重复普通素壳在全局圆分单位的 p 完成给相容系统，Coleman 常数的对数及一次增广除法后的底 p 单位赋值都精确读取更正后的原导数。[完整证明](results/R2077-the-global-circular-unit-on-the-starred-shell-and-its-ordinary-coleman-derivative.md)。
+
 - **R2076（The shifted ordinary quotient as Abel logarithms of one actual family of CM divisors on a fixed Jacobian）**。原完整普通盘作固定权平移后，每个有限角色均由同一固定 Jacobian 的真正 CM 除子，分别配两固定正则微分的 Abel 对数给出。平凡野角为实际导子 p 的 Teichmüller 槽，参考对数估值恰 1/(p−1)，原对数估值恰 1+1/(p−1) 等价原导数为单位；Cartier 特征式还把真整数权缩至 [0,p)。[完整证明](results/R2076-the-shifted-ordinary-quotient-as-abel-logarithms-of-one-actual-family-of-cm-divisors-on-a-fixed-jacobian.md)。
 
 - **R2075（The entire ordinary quotient on the Serre–Tate disk of two fixed weight-two forms and its primitive horizontal CM sums）**。两个固定权二形式的实际 Serre–Tate 展开分别给有界整测度，5625 参考增广为单位。它们的范数单位推前之商在完整 Iwasawa 盘严格等于原物理商，所有本原有限角色由同一 p^{b+1} 导子准规范 CM 点的整标记加权值给出，公共 Gauss 和及分母精确消去。[完整证明](results/R2075-the-entire-ordinary-quotient-on-the-serre-tate-disk-of-two-fixed-weight-two-forms-and-its-primitive-horizontal-cm-sums.md)。
