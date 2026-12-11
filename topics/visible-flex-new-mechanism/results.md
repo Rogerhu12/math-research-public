@@ -397,3 +397,5 @@
 - R940 已证明 [第三对闭球全域3.25ppm](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md) 356172叶无余，D₀<2.989、两端管≥.299、两号材签>.89992111275、去标异像。已接整时管增厚及实际面积修正。
 
 - [单一整体平移严格排除固定镜像或中心反演下帽、任意运动上帽的双坡Hu大材幅](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-single-rigid-comparison-on-the-whole-sphere-when-the-lower-cap-is-fixed)。在固定注册外段与题管、全时1ppm下分别取−.625、−.5竖移，两种均15841上点和31520面无余，未假设上帽高度或图形性。
+
+- [真 Cholesky 行134的三相角窗与全五方向物形](results/R940-the-complete-five-direction-postaffine-correction-of-the-quarter-torus-returns-to-its-physical-Cholesky-parent.md)。任配准共同误差>.01128783，独立2398时固定靶双谱误差均为.31893421以内，五个逐时仿射方向未给联合受理步。[等周期闭体的另一真实保形改形](results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md)保留面积和两个标记周期，逐时实价原障碍波与亲和，并给新管与两签的定量下界。
