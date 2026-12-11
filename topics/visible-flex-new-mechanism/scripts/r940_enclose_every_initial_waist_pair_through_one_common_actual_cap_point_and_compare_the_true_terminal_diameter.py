@@ -445,7 +445,7 @@ def transformed_circle_path_probe(parent,stage,record,R):
     for row in record['layers']:
         k=3 if row['changing_horizontal_radius'] else 2
         c=np.asarray(row['coef'][0]).reshape(2,4,3,k)
-        if np.any(c):layers.append((k,c))
+        if np.any(c):layers.append((k,c,row.get('second_angular_harmonic',False)))
     def unit(z):
         return hull(max(arb(0),min(arb(1),z.lower())),max(arb(0),min(arb(1),z.upper())))
     def smooth(z):return z**3*(10-15*z+6*z*z)
@@ -455,9 +455,9 @@ def transformed_circle_path_probe(parent,stage,record,R):
         hz=z**2
         if abs(z).upper()<=h:return ([x,y,z],)
         v=unit((hz-h**2)/(top**2-h**2));gate=hull(smooth(v.lower()),smooth(v.upper()))
-        for k,data in layers:
+        for k,data,nonlinear_angle in layers:
             ss=x**2+y**2;rr=ss+hz
-            a,b,tau=arb(0),arb(0),arb(0)
+            a,b,tau,spin=arb(0),arb(0),arb(0),arb(0)
             for L,c in zip(record['active_radii'],data):
                 L=ar(float(L))
                 if rr.lower()>=L**2 or not np.any(c):continue
@@ -465,8 +465,11 @@ def transformed_circle_path_probe(parent,stage,record,R):
                 for i in range(4):
                     for j in range(3):
                         w=factor*comb(3,i)*A**i*(1-A)**(3-i)*comb(2,j)*Z**j*(1-Z)**(2-j)
-                        a+=w*ar(c[i,j,0]);b+=w*ar(c[i,j,1])
+                        if nonlinear_angle:
+                            spin+=w*(ar(c[i,j,0])*(x*x-y*y)+2*ar(c[i,j,1])*x*y)/(4*L**3)
+                        else:a+=w*ar(c[i,j,0]);b+=w*ar(c[i,j,1])
                         if k==3:tau+=w*L*ar(c[i,j,2])
+            if nonlinear_angle:a,b=-y*spin,x*spin
             u=1+a*x+b*y;v=a*y-b*x;den=u**2+v**2
             if not den>0:raise ArithmeticError('retained position box does not separate the true circle denominator')
             px=x+ss*a;py=y+ss*b
