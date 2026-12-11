@@ -137,7 +137,7 @@ class Body:
             push(res,form(a0*a0,-2*c*n*a0,n*n),sign*R*gain)
             res,gain=soft(sign*R*tau-cfg["focus"],cfg["bend"],.008)
             push(res,form(zero,zero,1.+zero),sign*R*gain)
-        res,gain=soft(rad-cfg["outer"],cfg["price"]*(1. if self.time==0 else .18),.002)
+        res,gain=soft(rad-cfg["outer"],cfg["price"] if self.time==0 else 0.,cfg.get("radial_soft",.002))
         push(res,{0:H/rad,2:Ha/rad},gain)
         if jac:
             M=sp.vstack(rows,format="csr");M.eliminate_zeros()
