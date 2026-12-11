@@ -1,0 +1,269 @@
+name: Refine one fixed closed sphere over all material times
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-full-time-angular-spline-refinement-of-the-frozen-one-ppm-sphere.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 1]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LEVEL: ${{ matrix.level }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48834995160
+          name: spatial-meridians-154
+          path: ${{ runner.temp }}/r2087/old
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          cp "$(find old -name sweep.npz -print -quit)" sweep.npz
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3
+      - name: Fit new times and evaluate one natural cubic correction trajectory
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > alltimes.py <<'GLOBAL_R2087'
+          """Time refinement against the common first form of one frozen R2118 sphere."""
+          from hashlib import sha256
+          from math import comb
+          from pathlib import Path
+          import gc
+          import json
+          import os
+          import numpy as np
+          import scipy.sparse as sp
+          from scipy.fft import dct
+          from scipy.interpolate import CubicSpline
+          from scipy.sparse.linalg import splu
+          import angular_panels as ap
+          import seam_sweep as sweep
+          import physical_jets as phys
+          
+          level = int(os.environ["LEVEL"])
+          shape = [(60, 38, 27), (84, 54, 37)][level]
+          source_level = level + 1
+          phases = [.125, .25, .75, .59375, .90625, .03125]
+          if level:
+              phases += [.5, .1875, .3125, .875, .6875, .96875]
+          ledger = {"level":level, "shape":shape, "fits":[], "dense":[], "cells":[]}
+          
+          def save():
+              tmp = Path("report.next")
+              tmp.write_text(json.dumps(ledger, allow_nan=False))
+              tmp.replace("report.json")
+          
+          def checkpoint(controls):
+              ts = np.array(sorted(controls))
+              zs = np.stack([controls[t] for t in ts])
+              np.savez_compressed("alltime-controls.npz", times=ts, controls=zs, shape=shape)
+              return ts, zs
+          
+          def fit_phase(atlas, t, z):
+              original = atlas.original(t)
+              if sweep.cost(ap.result(original)[0], 2) < sweep.cost(ap.result(original+atlas.transform(z))[0], 2):
+                  z = np.zeros_like(z)
+              trace=[]
+              for power, reg in [(2, 1.e-10), (4, 1.e-10), (8, 3.e-11), (12, 1.e-11)]:
+                  G = original + atlas.transform(z)
+                  R, eigen = ap.result(G)
+                  mag = np.linalg.norm(R, axis=0)
+                  weights = np.maximum(.02, (mag/mag.max())**(.5*power-1))
+                  H, g = atlas.normal(G, weights)
+                  D = np.maximum(H.diagonal(), H.diagonal().mean()*1e-8)**-.5
+                  diagonal = sp.diags(D)
+                  normal = (diagonal@H@diagonal + reg*sp.eye(len(D))).tocsc()
+                  fac = splu(normal, permc_spec="MMD_AT_PLUS_A", diag_pivot_thresh=.0005)
+                  del H, normal
+                  dz = -D*fac.solve(D*g)
+                  dF = atlas.transform(dz)
+                  Y = 2*((dF@dF.transpose(0,2,1))@G)*(weights**2)[:,None,None]
+                  rhs = np.concatenate([u.T@Y[:,0,h]+v.T@Y[:,1,h]
+                                        for h,(u,v) in enumerate(zip(atlas.dr, atlas.dq))])
+                  dd = -D*fac.solve(D*rhs)
+                  d2 = atlas.transform(dd)
+                  trial = [(sweep.cost(R,power), 0., 0., float(eigen.max()*1e6))]
+                  for step in [1., .5, .25, .125, .0625, .03125, .015625, .0078125]:
+                      for second in (0., 1.):
+                          r, e = ap.result(G+step*dF+second*step**2*d2)
+                          trial.append((sweep.cost(r,power), step, second, float(e.max()*1e6)))
+                  loss, step, second, peak = min(trial)
+                  z = z + step*dz + second*step**2*dd
+                  trace.append([power, reg, step, second, loss, peak])
+                  del fac
+              return z, trace
+          
+          def where(atlas, j):
+              x,y,q = atlas.coords
+              i,k = divmod(int(j), len(q))
+              return ["shoulder" if i<len(x) else "disk", float(np.r_[x,y][i]), float(q[k])]
+          
+          def den(t, slab):
+              knots = (0., .25, .75, 1.)
+              u = (t-knots[slab])/(knots[slab+1]-knots[slab])
+              return float(sum(ap.wt[slab,k]*comb(25,k)*u**k*(1-u)**(25-k) for k in range(26)))
+          
+          def op(A):
+              a,b,c = A[...,0],A[...,1],A[...,2]
+              return abs((a+c)*.5)+np.hypot((a-c)*.5,b)
+          
+          def coeff(A):
+              C=dct(A,type=1,axis=0)/56.
+              C[[0,-1]] *= .5
+              return C
+          
+          def time_cell(atlas, spline, lo, hi):
+              # Changing coordinates from t to theta makes all numerators cosine
+              # polynomials of degree <=56 and the squared denominator degree <=50.
+              theta=np.linspace(0.,np.pi,57)
+              ts=lo+(hi-lo)*(.5-.5*np.cos(theta))
+              ts[0],ts[-1]=lo,hi
+              slab=int((lo+hi)/2>.25)+int((lo+hi)/2>.75)
+              ds=np.array([den(t,slab)**2 for t in ts])
+              assert min(ap.wt[slab])>0
+              values=[]
+              for t,d in zip(ts,ds):
+                  base=atlas.original(t)
+                  G=base+atlas.transform(spline(t))
+                  R,_=ap.result(G)
+                  R[1] /= np.sqrt(2.)
+                  values.append(1.e6*d*R.T)
+              P=coeff(np.stack(values))
+              del values
+              D=coeff(ds)
+              degree=np.arange(57.)
+              D2=float(degree**2@abs(D))
+              angles=np.linspace(0.,np.pi,385)
+              C=np.cos(angles[:,None]*degree)
+              dense_d=C@D
+              h2=(angles[1]-angles[0])**2/8
+              lower=np.maximum(float(min(ap.wt[slab])**2),
+                               np.minimum(dense_d[:-1],dense_d[1:])-h2*D2)
+              best=[0.,0.,None,0.]
+              observed=0.
+              for j in range(0,P.shape[1],256):
+                  p=P[:,j:j+256]
+                  grid=(C@p.reshape(57,-1)).reshape(len(angles),-1,3)
+                  spectrum=op(grid)/dense_d[:,None]
+                  m=np.maximum(spectrum[:-1],spectrum[1:])
+                  p2=degree**2@op(p)
+                  upper=m+h2*(p2[None,:]+m*D2)/lower[:,None]
+                  i,k=np.unravel_index(np.argmax(upper),upper.shape)
+                  observed=max(observed,float(spectrum.max()))
+                  if upper[i,k]>best[0]:
+                      best=[float(upper[i,k]),float(ts[0]+(hi-lo)*(.5-.5*np.cos(angles[i]))),
+                            where(atlas,j+k),float(m[i,k])]
+              return dict(lo=float(lo),hi=float(hi),sample=observed,upper=best,
+                          denominator_floor=float(lower.min()))
+          
+          reference = Path("sweep.npz").read_bytes()
+          assert sha256(reference).hexdigest()=="7f97a5c7c5bad89d0fd06203fe61cc4f12069d532a6df6e1a0854e8bd5d28e9f"
+          train=ap.Atlas(shape,3,.5)
+          with np.load("sweep.npz",allow_pickle=False) as source:
+              controls = {0.:np.zeros(train.n), 1.:source[f"trial_{source_level}_0"],
+                          .40625:source[f"trial_{source_level}_1"]}
+          for t in phases:
+              lo=max(x for x in controls if x<t)
+              hi=min(x for x in controls if x>t)
+              w=(t-lo)/(hi-lo)
+              z,trace=fit_phase(train,t,(1-w)*controls[lo]+w*controls[hi])
+              controls[t]=z
+              record=dict(t=t,trace=trace,report=train.report(t,z))
+              ledger["fits"].append(record);checkpoint(controls);save()
+              print("NEW_PHASE",record,flush=True)
+          ts,zs=checkpoint(controls)
+          assert np.all(zs[0]==0)
+          del train
+          gc.collect()
+          spline=CubicSpline(ts,zs,axis=0,bc_type="natural")
+          audit=ap.Atlas(shape,4,.217)
+          for t in np.unique(np.r_[np.linspace(0,1,25),ts]):
+              z=spline(t)
+              stats=audit.report(t,z)
+              J=phys.fjet(shape,audit.coords,t,z)
+              geo=phys.facts(audit.coords,J)
+              ledger["dense"].append(dict(t=float(t),stats=stats,geometry=geo))
+              print("INDEPENDENT",t,stats["last"],geo,flush=True)
+              save()
+          del audit,J
+          gc.collect()
+          audit=ap.Atlas(shape,2,.271)
+          for lo,hi in zip(ts[:-1],ts[1:]):
+              row=time_cell(audit,spline,lo,hi);ledger["cells"].append(row);save()
+              print("CONTINUOUS_TIME_FIXED_SPACE",row,flush=True)
+          ledger["status"]="complete"
+          ledger["controls_sha256"]=sha256(Path("alltime-controls.npz").read_bytes()).hexdigest()
+          save()
+          print("ALL_PHASES",max(row["upper"][0] for row in ledger["cells"]),
+                max(row["stats"]["last"]["peak"] for row in ledger["dense"]),
+                ledger["controls_sha256"],flush=True)
+          GLOBAL_R2087
+          python -u alltimes.py
+          sha256sum report.json alltime-controls.npz alltimes.py
+      - name: Save all completed checkpoints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2087-full-time-angular-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/alltime-controls.npz
+            ${{ runner.temp }}/r2087/report.json
+            ${{ runner.temp }}/r2087/alltimes.py
+          retention-days: 90
+          if-no-files-found: warn
