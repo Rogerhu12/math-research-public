@@ -469,3 +469,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.603.** [Integral isometries on complete theta spaces and conjugate coefficient classes](results/R57-603.md). 归一同源在固定整格上是双向等距，所有允许路径的完整线性传递只有有限种。同一完整theta标记的两传递只差μ4；原整行颜色精确满足共轭反演与全类乘积等式。
 
 - **R57.604.** [Two fixed translated moments, their nonvanishing, and the exact original-character projection](results/R57-604.md). 固定全纯探针在固定射线上有非零整行。每个大q和任意深度都有两固定移位完整矩的非零差，且其加法平移空间任意大；真实正交同源的尺度项精确吸收该差，31处原角色投影为零，原完整矩仍待控制。
+
+- **R57.605.** [A fixed table of 138 amplitudes and a positive proportion of nonzero entries at every split prime](results/R57-605.md). 原E137的秩零探针整行幅度由固定137分点的138项表给出，各幅度在所有大分裂素数上有固定频率与平方根误差。完整证书产生非零表项，故每行至少约1/138的系数非零，并在所有非例外q处为单位；完整一次矩尚未排除抵消。
