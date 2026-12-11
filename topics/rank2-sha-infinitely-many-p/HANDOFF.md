@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9e659033d908826bf918bfd22297f20eaebf073e
+最近读过的提交：f65e434385a75d6dacc89f898b96035a8d18738e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1823：Exact layer growth and the first denominator of every normalized inverse from one étale series
-
-每个归一逆差分的首个分母层及此后增长由同一平展级数给出。三次只用原二、三次系数，更高阶有截断对数修正。[完整证明](results/R1823-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md)。
-
 ### R1824：The entire finite flat division algebra and the exact two-variable order without a character projection
 
 普通素数幂的完整有限平坦除点代数无须预选角色，增广理想幂的余类阶恰由原二变量级数的有限窗口给出，含所有非本原层。[完整证明](results/R1824-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)。
@@ -39,3 +35,7 @@
 ### R1826：Linear independence of all fixed ring class fibers at every sufficiently deep primitive character
 
 固定低层的各整纤维在任一充分深本原角色上的加权和，对任意预先固定有限域线性无关。仍需控制平凡频率。[完整证明](results/R1826-linear-independence-of-all-fixed-ring-class-fibers-at-every-sufficiently-deep-primitive-character.md)。
+
+### R1827：Two vanishing moments for every ring class character of order p without tame acyclicity
+
+对任意类数和所有与原水平互素的导子，正号剩余维数至少三迫使全部 p 阶环类角色的两枚原矩消失，去掉驯局部无同调限制。[完整证明](results/R1827-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)。

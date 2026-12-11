@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1827（Two vanishing moments for every ring class character of order p without tame acyclicity）**。对任意类数和所有与原水平互素的导子，正号剩余维数至少三迫使全部 p 阶环类角色的两枚原矩消失，去掉驯局部无同调限制。[完整证明](results/R1827-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)。
+
 - **R1826（Linear independence of all fixed ring class fibers at every sufficiently deep primitive character）**。固定低层的各整纤维在任一充分深本原角色上的加权和，对任意预先固定有限域线性无关。仍需控制平凡频率。[完整证明](results/R1826-linear-independence-of-all-fixed-ring-class-fibers-at-every-sufficiently-deep-primitive-character.md)。
 
 - **R1825（An equivalence on the entire first division scheme and sifting every other study factor）**。在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。[完整证明](results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)。
