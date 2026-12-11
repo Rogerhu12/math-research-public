@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2078（Full Kummer rank of the individual quasi-canonical CM points in one fixed elliptic power）**。两原权二微分经固定 CM Jacobian 商分解到 E₁^d；真正导子 N 的单一准规范点在此幂的 2d 个有理坐标具有一致正定高度 Gram。以 Baker–Silverman 和 Minkowski 证明对 q≫(log N)^d 即使在固定域的最大阿贝尔扩张上模 q 仍全独立，于两分裂方向分别得到完整 Kummer 扩张。[完整证明](results/R2078-full-kummer-rank-of-the-individual-quasi-canonical-cm-points-in-one-fixed-elliptic-power.md)。
+
 - **R2077（The global circular unit on the starred shell and its ordinary Coleman derivative）**。原星号素壳的阶等于全实圆分域范数一单位模整单位差分的精确上同调阶，并保留平方自由导子的六标记整体范数。重复普通素壳在全局圆分单位的 p 完成给相容系统，Coleman 常数的对数及一次增广除法后的底 p 单位赋值都精确读取更正后的原导数。[完整证明](results/R2077-the-global-circular-unit-on-the-starred-shell-and-its-ordinary-coleman-derivative.md)。
 
 - **R2076（The shifted ordinary quotient as Abel logarithms of one actual family of CM divisors on a fixed Jacobian）**。原完整普通盘作固定权平移后，每个有限角色均由同一固定 Jacobian 的真正 CM 除子，分别配两固定正则微分的 Abel 对数给出。平凡野角为实际导子 p 的 Teichmüller 槽，参考对数估值恰 1/(p−1)，原对数估值恰 1+1/(p−1) 等价原导数为单位；Cartier 特征式还把真整数权缩至 [0,p)。[完整证明](results/R2076-the-shifted-ordinary-quotient-as-abel-logarithms-of-one-actual-family-of-cm-divisors-on-a-fixed-jacobian.md)。

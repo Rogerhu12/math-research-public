@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：05834e387361d618c04375f6acdafc4aaa11ffab
+最近读过的提交：e6ff4b9d6ed6d719edd952d07fe836b30b9ae3f5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2072：Aggregate moments and power saving overlap at every odd wild index from three
-
-任意充分大惯素的奇层 $n\ge3$，原三曲线的两两 Hellinger 重叠至多 $(\log\log p)^{-1/4+o(1)}$。直接对增长次数的全部外素检验合并误差，利用两互逆偶截断指数的乘积下界。对 $n\ge10000\log\log p$ 同法给 $(\log p)^{-1/8+o(1)}$。[完整证明](results/R2072-aggregate-moments-and-power-saving-overlap-at-every-odd-wild-index-from-three.md)。
 
 ### R2073：The repeated prime shell at its own study prime and the integral ordinary point quotient
 
@@ -43,3 +39,7 @@
 ### R2077：The global circular unit on the starred shell and its ordinary Coleman derivative
 
 原星号素壳的阶等于全实圆分域范数一单位模整单位差分的精确上同调阶，并保留平方自由导子的六标记整体范数。重复普通素壳在全局圆分单位的 p 完成给相容系统，Coleman 常数的对数及一次增广除法后的底 p 单位赋值都精确读取更正后的原导数。[完整证明](results/R2077-the-global-circular-unit-on-the-starred-shell-and-its-ordinary-coleman-derivative.md)。
+
+### R2078：Full Kummer rank of the individual quasi-canonical CM points in one fixed elliptic power
+
+两原权二微分经固定 CM Jacobian 商分解到 E₁^d；真正导子 N 的单一准规范点在此幂的 2d 个有理坐标具有一致正定高度 Gram。以 Baker–Silverman 和 Minkowski 证明对 q≫(log N)^d 即使在固定域的最大阿贝尔扩张上模 q 仍全独立，于两分裂方向分别得到完整 Kummer 扩张。[完整证明](results/R2078-full-kummer-rank-of-the-individual-quasi-canonical-cm-points-in-one-fixed-elliptic-power.md)。
