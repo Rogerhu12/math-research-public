@@ -52,13 +52,14 @@
   ],
   "schedule": [
     {
-      "steps": 35,
-      "angles": 37,
+      "steps": 39,
+      "angles": 39,
       "shift": 0.349,
       "off": [
-        0.136,
-        0.477,
-        0.843
+        0.112,
+        0.392,
+        0.631,
+        0.892
       ],
       "times": [
         0,
@@ -67,26 +68,27 @@
         0.75,
         1
       ],
-      "focus": 0.952,
-      "bend": 0.39,
-      "orient": 0.12,
-      "hinge": 0.017,
-      "spec": 0.9,
-      "threshold": 0.021,
-      "price": 2.3,
-      "mu": 0.00033,
+      "focus": 0.957,
+      "bend": 0.88,
+      "orient": 0.39,
+      "hinge": 0.009,
+      "spec": 1.8,
+      "threshold": 0.019,
+      "price": 14,
+      "mu": 0.00058,
       "slabs": 8
     },
     {
-      "steps": 52,
-      "angles": 51,
+      "steps": 46,
+      "angles": 48,
       "shift": 0.727,
       "off": [
-        0.067,
-        0.274,
-        0.503,
-        0.719,
-        0.947
+        0.041,
+        0.223,
+        0.451,
+        0.631,
+        0.854,
+        0.978
       ],
       "times": [
         0,
@@ -95,32 +97,46 @@
         0.75,
         1
       ],
-      "focus": 0.975,
-      "bend": 0.72,
-      "orient": 0.27,
-      "hinge": 0.006,
-      "spec": 2.1,
-      "threshold": 0.012,
-      "price": 3.3,
-      "mu": 0.000095,
+      "focus": 0.966,
+      "bend": 1.7,
+      "orient": 0.58,
+      "hinge": 0.0049,
+      "spec": 2.9,
+      "threshold": 0.015,
+      "price": 26,
+      "mu": 0.00027,
       "slabs": 16
     }
   ],
-  "continuation": "Keep the actual five-frequency positions from the accepted field. Allow one additional common radial speed with exact waist and pole jets and check the sharp independent joint radial window on all actual normalized matrices. Use the physical return, time controls and regular polar jets, and retain all previously representable positions.",
+  "continuation": "Release eight common arclength curvature coefficients in the true Cartesian map including its prescribed normal acceleration. Retain the same first-mode physical motion and price the actual endpoint difference and waist curvature. Solve the whole sphere with the full Cartesian Gram, both radial scales and the physical tube tests.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
     0.6673,
     0.25,
     0.0567,
-    0.0038
+    0.0038,
+    0,
+    0,
+    0
   ],
   "first_motion": 0.004,
   "start_eta": 0,
   "modes": 11,
-  "xs": [],
-  "ys": [],
-  "outer": 1.485,
+  "xs": [
+    0.455941323,
+    0.35688209,
+    1.05029669,
+    0.32858
+  ],
+  "ys": [
+    0.069749,
+    0.061831,
+    0.734992,
+    0.176139,
+    0.331482
+  ],
+  "outer": 1.487,
   "speed_knots": [
     0,
     0.032,
@@ -141,10 +157,13 @@
   ],
   "sources": [
     {
-      "id": 16510009207,
-      "zip": "9f8ac0a5a72727a705e0d208d31e58103da20c077df9e7518ed72c73e76ee7a6",
-      "sha": "f170ebbea478264a1b105ab4e27cd7db3e13a34e2293d151a696d272866af802",
-      "input": "annulus/direct-1.npz"
+      "id": 16513599906,
+      "zip": "d8e5c2a3f7cb32d7d754b769c4ab82e8258eb258282b7763d1894b7013d47f3f",
+      "input": "annulus/direct-1.npz",
+      "sha": "e6dad061fd2183c51d583f1d2414eebf8a5e897e0d7a84e2c0afb265914ed338"
     }
-  ]
+  ],
+  "gap": 0.8988,
+  "turn_weight": 15,
+  "gap_weight": 1480
 }
