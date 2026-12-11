@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2136（The original ordinary logarithm as a connection constant of one fixed series and its transcendental boundary）**。对原 E225 物理截面的固定 Néron 矩构造一个不依赖研究素数的形式级数。其 Euler 差在零与无穷两端的 Coleman 原函数常数差恰为原通常对数；固定级数导数的延拓在普通周期乘单位方向的每层圆环上有实际圆柱质量作留数，不能满足任何有限阶线性微分方程。给出 Frobenius 非代数证明、模 p 精确分母、不可约因子次数的跨素数下界，以及从固定级数两种半径读出原标量的误差。原常数在无限多个素数非零仍待证明。[完整证明](results/R2136-the-original-ordinary-logarithm-as-a-connection-constant-of-one-fixed-series-and-its-transcendental-boundary.md)。
+
 - **R2134（The exact total degree cost of simultaneously principalizing independent full angular marks）**。在惰性和分裂两型素数，对 k 个完整实标记的兼容独立方向，令 q 为模去两点评价后的秩。任意多张、任意阶的二亏格基上循环 étale 盖同时主化它们的最小总对数次数等于 (k+q)m+O(1)，即使任许次数与 p 互素的常数扩张。核心是每一张盖的所有可杀类均由一个平衡型上界生成元控制，其两旧三次投影在共同障碍商中有相同的像。若整个 Hom 能在无界深度节省至 4m−ω(1)，则原通常 p 主部有限。[完整证明](results/R2134-the-exact-total-degree-cost-of-simultaneously-principalizing-independent-full-angular-marks.md)。
 
 - **R2133（One arbitrary cyclic cover detects the full real Brauer mark at both splitting types）**。在惰性和分裂两型素数，完整实 Brauer 标记经一张任意二亏格基上循环 étale 盖所能主化的兼容向量恰是两点评价张成空间。非点向量在任意单盖上至少保留 p^{m−O(1)} 的阶；允许任意额外常数扩张时损失不超过其次数的 p 估值，并由局部可解亏格一扭子的周期等于指数给出同阶反向构造。两张显式正负盖总能主化任何单个标记。[完整证明](results/R2133-one-arbitrary-cyclic-cover-detects-the-full-real-brauer-mark-at-both-splitting-types.md)。
