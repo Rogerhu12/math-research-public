@@ -26,6 +26,26 @@ def normalize(x):
     return x/np.linalg.norm(x,axis=1)[:,None]
 
 
+
+def rotation_form(q):
+    v=q[1:];a,b,c=v
+    cross=np.array([[0.,-c,b],[c,0.,-a],[-b,a,0.]])
+    return (q[0]**2-v@v)*np.eye(3)+2*np.outer(v,v)+2*q[0]*cross
+
+
+def smooth_motion(x,y,weights,sign):
+    # Smooth upper bound on the signed quaternion maximum gives a lower bound on the true minimum.
+    w=weights/weights.sum();xc=(x-w@x)*np.array([1.,1.,sign]);yc=y-w@y
+    cov=(xc*w[:,None]).T@yc
+    E=np.eye(4);di=np.array([rotation_form(e) for e in E])
+    mat=np.array([[np.sum((rotation_form(v+q)-di[i]-di[j])*cov)/2 for j,q in enumerate(E)] for i,v in enumerate(E)])
+    ev,U=np.linalg.eigh(mat);tau=.003;weights4=np.exp((ev-ev[-1])/tau)
+    upper=ev[-1]+tau*np.log(weights4.sum());weights4/=weights4.sum()
+    rot=np.einsum('i,ijk->jk',weights4,np.array([rotation_form(v) for v in U.T]))
+    d=np.sqrt(max(1e-20,w@(np.sum(xc*xc,axis=1)+np.sum(yc*yc,axis=1))-2*upper))
+    return d,w[:,None]*(yc-xc@rot)/d
+
+
 class Grid:
     def __init__(self,n,sc0,L):
         self.n=n;self.H,self.P,self.Q=smooth.basis(n,L);self.xp=frames(n)
@@ -69,11 +89,9 @@ class Grid:
                     S[:,m,cols]=((2*u1/eig[:,m])[:,None]*(v0[:,None]*self.A+v1[:,None]*self.B)+u2[:,None]*self.H)
         grad=[];mags=[]
         for s,wt in zip((1,-1),weights):
-            val=free.motion(self.x,x,wt,s)[0];mags.append(val)
-            yc=x-np.average(x,axis=0,weights=wt);xc=self.x-np.average(self.x,axis=0,weights=wt)
-            U,_,Vt=np.linalg.svd((yc*wt[:,None]).T@xc);Q=U@np.diag([1,1,s*np.linalg.det(U@Vt)])@Vt
-            d=(yc-xc@Q.T)*wt[:,None]/(wt.sum()*val)
+            val,d=smooth_motion(self.x,x,wt,s);mags.append(val)
             grad.append(np.einsum('ni,nik->k',d,Y))
+        self.position_derivative=Y
         return S,np.array(grad),np.array(mags)
 
 
@@ -105,9 +123,9 @@ def main():
     score=lambda peak,mg,rad:peak+14*max(0,limit-min(mg))+65*max(0,r0-min(rad))
     for it in range(cfg['steps']+1):
         spec,det,r,pack=wsgrid.evaluate(c,sc);weights=[free.weights(wsgrid.x,pack[1],s,90) for s in (1,-1)]
-        mags=[free.motion(wsgrid.x,pack[1],wt,s)[0] for wt,s in zip(weights,(1,-1))];rb=gb.budget(sc)
+        mags=[smooth_motion(wsgrid.x,pack[1],wt,s)[0] for wt,s in zip(weights,(1,-1))];rb=gb.budget(sc)
         E,df,rf,post=fine.evaluate(c,sc);wf=[free.weights(fine.x,post[1],s,70) for s in (1,-1)]
-        mf=[free.motion(fine.x,post[1],wt,s)[0] for wt,s in zip(wf,(1,-1))]
+        mf=[smooth_motion(fine.x,post[1],wt,s)[0] for wt,s in zip(wf,(1,-1))]
         history.append([it,np.max(abs(spec)),*mags,*rb,det.min(),r.min()]);audit.append([it,np.max(abs(E)),*mf,df.min(),rf.min()])
         physical_rows.append(sc.c.copy());maps.append(c.copy());print('SINGLE SMOOTH MAP AND PHYSICAL DOUBLE GRAM',history[-1],audit[-1],flush=True)
         np.savez_compressed(out/'actual-material-map-and-surface-on-the-connected-two-integral-sphere.npz',physical=physical_rows,angular=maps,axes=axes,history=history,audit=audit,tries=tries,weights=weights,initial=gn)
@@ -122,7 +140,9 @@ def main():
             sp=pure(s0+2e-6*np.r_[0.,D@vdir[:K]]);sm=pure(s0-2e-6*np.r_[0.,D@vdir[:K]])
             pp=wsgrid.evaluate(a,sp);mm=wsgrid.evaluate(b,sm)
             jj=(pp[0]-mm[0])/4e-6;err=np.max(abs(jj-S@vdir))
-            dq=[(free.motion(wsgrid.x,pp[3][1],w,s)[0]-free.motion(wsgrid.x,mm[3][1],w,s)[0])/4e-6 for s,w in zip((1,-1),weights)]
+            dq=[(smooth_motion(wsgrid.x,pp[3][1],w,s)[0]-smooth_motion(wsgrid.x,mm[3][1],w,s)[0])/4e-6 for s,w in zip((1,-1),weights)]
+            point_error=np.max(abs((pp[3][1]-mm[3][1])/4e-6-wsgrid.position_derivative@vdir))
+            print('POSITION AND SIGNED SUPPORT DIRECTION',point_error,dq,J@vdir,flush=True)
             print('INDEPENDENT SMOOTH MAP AND TRUE WORLD DIRECTIONAL CHECK',err,max(abs(dq-J@vdir)),flush=True);assert err<.006 and max(abs(dq-J@vdir))<.002;checked=True
         gv=free.first.actual.guards(sc,gtable,r0);ix=np.unique(np.argpartition(gv,36,axis=0)[:36].ravel())
         fv,gf=free.first.actual.guards(sc,m.tab(guard[ix]),r0,True);G=np.pad(gf.reshape(-1,48)@D,((0,0),(0,N-K)))
@@ -137,8 +157,8 @@ def main():
             v=sol.x[:N]*step;sn=pure(s0+np.r_[0.,D@v[:K]]);cc=c+v[K:].reshape(-1,3)
             a,j,rn,yy=wsgrid.evaluate(cc,sn);rad=gb.budget(sn)
             if min(j)<=.0001 or min(rn)<=.12:continue
-            ma=[free.motion(wsgrid.x,yy[1],w,s)[0] for w,s in zip(weights,(1,-1))]
-            eb,jb,rb1,oo=fine.evaluate(cc,sn);ma2=[free.motion(fine.x,oo[1],w,s)[0] for w,s in zip(wf,(1,-1))]
+            ma=[smooth_motion(wsgrid.x,yy[1],w,s)[0] for w,s in zip(weights,(1,-1))]
+            eb,jb,rb1,oo=fine.evaluate(cc,sn);ma2=[smooth_motion(fine.x,oo[1],w,s)[0] for w,s in zip(wf,(1,-1))]
             newval=score(abs(a).max(),ma,rad);tries.append([it,step,newval,abs(eb).max(),*ma,*rad])
             if newval<val-3e-6 and min(rad)>min(min(rb)-1e-6,r0+.00002) and min(jb)>.0001 and min(rb1)>.12 and abs(eb).max()<abs(E).max()+.04:
                 sc,c=sn,cc;accept=True;break
