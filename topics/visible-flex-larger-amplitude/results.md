@@ -239,3 +239,5 @@
 - [R1876](results/R1876-a-fixed-embedded-moving-disk-with-three-uniform-sub-ppm-metric-errors.md) verifies a single explicit strongly spatially twice-differentiable cap over its complete material and time domain. The three uniform Gram errors stay below 0.02904, 0.4862 and 0.2274 ppm, and a horizontal monotonicity constant above 0.370 gives an embedding at each time.
 
 - [R1921](results/R1921-two-coordinate-signs-force-embedding-and-make-reach-equal-to-the-focal-radius.md) Every compact connected closed oriented immersion with x n_x and y n_y nonnegative is an embedded sphere. Its normal components satisfy |n_i| ≤ K |x_i| in those axes, so reach equals the reciprocal maximum absolute principal curvature. No mirrors or radial support assumptions are needed.
+
+- [R1978](results/R1978-the-real-cartesian-cap-joined-to-a-free-intermediate-waist.md) All four R1872 Cartesian disk joins have sampled two-jet mismatch below 1.14e-9. The remaining metric errors .00234 to .00543 peak well inside the shoulder, including with no intermediate amplitude penalty. Both half-time inputs change sign in angular curvature.
