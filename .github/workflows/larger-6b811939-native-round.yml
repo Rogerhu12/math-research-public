@@ -1,0 +1,202 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-528]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-528
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml","","15aa571cc916d430b545f0d9ceae27a7c86d4146","Measure full-time nonaffine ambient displacements on the same sphere"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","c9beb00a720a5773ccbbb6fa9bf2f6f25d4bc590","483f5832476e504061ef2ac27b9d913ca9954d34","Read the three archived held-grid peaks from the spatial runs"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          for v in json.loads(r'''[{"num":2072,"message":"Prove the entire repaired polar cap movie on one fixed balanced metric","entry":"[R2072](results/R2072-the-complete-prescribed-repaired-cap-movie-on-the-balanced-initial-metric.md) proves an exact embedded cap on the full balanced disk throughout the complete physical time interval, including all seven repaired Dirichlet heights and the times between them. Both original endpoints and the original fixed metric are retained.","log":"Completed the strict whole-disk proof on all eight repair slabs (runs 48886682940 and 48890655302), yielding exact full-time caps. The two free shoulders and whole-body normal tube remain open. The osc-frozen-metric workflow supplied the seven remaining interval checks.","files":[{"path":"results/R2072-the-complete-prescribed-repaired-cap-movie-on-the-balanced-initial-metric.md","body":"# R2072. The complete prescribed repaired cap movie on one balanced metric\n\n**Proved.** On the R1808 fixed balanced metric on the northern material disk $x\\ge16/5$, the full physical boundary-height trajectory of R2052, with the seven changes of R2040 and their specified interpolation, has an exact isometric embedded cap for every $0\\le t\\le1$. It is a graph over a strictly convex planar domain at every time, and after one consistent normalization $t\\mapsto F_t$ is continuous in the spatial $C^2$ topology. The marked initial and final caps are the actual R1808 endpoints. Inversion gives the southern family. The result verifies the entire disk through the regular material pole; its actual boundary conormal still has to couple to the exact mixed-curvature outer shoulder. Global reach of a corresponding closed surface and its full common metric remain open.\n\n**The fixed input.** Keep the physical $b=.004$ and the balanced $d_*$ of R1808. Let $t_i$ be the stored 65-clock values. For $t_{24}\\le t\\le t_{40}$ the unmodified boundary height is the weighted endpoint height of R1878. Add the angular Fourier trace of the nine exact hexadecimal controls used in R2060 and R2068. On $[t_{2j},t_{2j+2}]$ take the specified flat step between the two corresponding controls. The odd-knot fit of R2052 adds only modes that vanish on the material rim. Outside $[t_{24},t_{40}]$ the trace is the original one. All trace changes vanish in rows 24 and 40. Thus this is one fixed prescribed movie on the same disk and the same full time range.\n\n**Entire interior verification.** Extend the even controls into the disk by the degree-3, 10-mode polynomial of R2068 and use the same flat step between them. Each job checks all angles on one time slab and one of the four radial regions of R2068, including the polar tail in the last region. All five positivity inequalities use the actual covariant height Hessian and metric. The verifier records an unresolved radial index on any failure; every one of the 32 final reports has an empty unresolved list and its passed flag set to true. The following counts are accepted-leaf counts reported by the verifier. In its adaptive algorithm some accepted cells can be visited before it retries a radial parent box with a finer split. The positivity proof uses the final covers and is independent of this count.\n    \n| Stored time indices | Accepted leaves | Strict normalized Darboux margin | Strict squared slope gap |\n| --- | ---: | ---: | ---: |\n| 24–26 | 758241 | $>2.64\\cdot10^{-8}$ | $>.04324$ |\n| 26–28 | 848214 | $>8.32\\cdot10^{-9}$ | $>.04161$ |\n| 28–30 | 783546 | $>8.09\\cdot10^{-9}$ | $>.02770$ |\n| 30–32 | 254141 | $>7.50\\cdot10^{-8}$ | $>.02537$ |\n| 32–34 | 969111 | $>7.21\\cdot10^{-9}$ | $>.03506$ |\n| 34–36 | 1431423 | $>3.41\\cdot10^{-8}$ | $>.04321$ |\n| 36–38 | 1526958 | $>1.28\\cdot10^{-9}$ | $>.04251$ |\n| 38–40 | 1695911 | $>5.23\\cdot10^{-10}$ | $>.04149$ |\n\nOver all eight time slabs the covariant Hessian of the downward barrier is positive definite, and the curvature and spacelike margins are strictly positive. All rows use a single physical initial metric. R2068 proves existence and uniqueness on exactly these hypotheses, including its finite-regularity passage at the material pole. R2060 supplies the strict projected turning on every slab. By uniqueness the solutions from adjacent slabs agree at the shared clock. The boundary-height function is smooth in time there: the two neighboring corrections have the same value and vanish to all positive differential orders relative to their common constant correction. A single local Dirichlet implicit solution operator applies on both sides. It gives smooth time dependence into a fixed spatial $C^{2,\\alpha}$ space for the height. Integrating the flat metric's normalized parallel coframe gives strong $C^2$ continuity of the actual spatial embeddings.\n\nAt $t_{24},t_{40}$ the complete corrected trace equals the unmodified R1878 trace. There is no need to match the *interior polynomial barriers* at these transitions; the exact disk height is determined by its boundary and strict convexity. Continue by R1878 on both remaining time intervals. Choose the same development gauge used there at the pole and along its first Cartesian material direction. Uniqueness recovers the original marked endpoint immersions. The approximate R2052 Cartesian candidates have different slopes and curvatures. Their measured shoulder capacities cannot be assigned to this exact family until its conormal and the corresponding tractions have been controlled.\n\n**Sources and reproduction.** The fixed construction and boundary certificate are given in [R2060](R2060-projected-turning-and-conormal-recovery-on-the-repaired-polar-rim.md), the integral comparison and finite-regularity proof in [R2068](R2068-an-exact-complete-balanced-cap-at-the-central-repaired-heights.md), and the unmodified outside windows in [R1878](R1878-true-complete-graph-caps-from-the-balanced-latitude-through-the-pole.md). The coefficient source and hash are in R2068. The additional seven time slabs use [run 48890655302](https://github.com/Rogerhu12/math-research-public/actions/runs/48890655302) at [41ac015ebe837a47532eb3e8182a2dfee8318055](https://github.com/Rogerhu12/math-research-public/blob/41ac015ebe837a47532eb3e8182a2dfee8318055/.github/workflows/larger-6b811939-osc-frozen-metric.yml); the central four regional hashes were reported in R2068. The additional output ZIP SHA-256 digests below are ordered by time and radial region.\n\n- 24–26, region 0 `932a60bacaba1469bc606bcd2e368a32cec129a5bb54108321c8ad4e3a1e0fde`\n- 24–26, region 1 `ef06d32316212eacb6c0fb5a10b82694b2dcf40393d0f00ec614e50f690596fa`\n- 24–26, region 2 `8dbe7c2f1e981af02dfa80ccf24cda13283a0f7310d16b483e0100ab2879221b`\n- 24–26, region 3 `d85915f3fed83d543d2a6d45e8ee592bec6c88961f244f96ee0c694b30ce637a`\n- 26–28, region 0 `b3d5f47d27e54a6785d705b4fd9b1ab6bd6d34efe9073e6245fabdecac2214c1`\n- 26–28, region 1 `65e9ff750768ac356c50048bdb17d65d1112b28f3cff3eac56042fe2819351ef`\n- 26–28, region 2 `c47873ced911b8ac59915aa514eceb3f3a7b5d89082b7335bd583f15f46a2422`\n- 26–28, region 3 `fb5aa609e3279e5704e917e1e59a992d12464b2deddb47ebe32824d25df7a9a2`\n- 28–30, region 0 `b7a5a9e3d6c7a21a6e1185405e90935a92ba5ca098706413e5bf93b6aea18937`\n- 28–30, region 1 `ed7f9fd123cd46b073eb3eb5ba21d63dc45a4bee84cad9cfbe8afcdc28510def`\n- 28–30, region 2 `b0018807335abcd6718d4188521795ed9367a7f66be6735e7c645e8176d69ccb`\n- 28–30, region 3 `9febe2800e42f77a28669595d7df767066cb9c0dfd7807b409ead31ec0b512ca`\n- 32–34, region 0 `fb91b335c9a39c4f11ef2471eceb648e447ced063552054fefa7681c5c9cdd90`\n- 32–34, region 1 `5a47faab128001e1e286a94a46ccaada13368932008b3ade8b12e6645376f1f7`\n- 32–34, region 2 `696616f822cb1530938cf67e3a0ad4d9d51de3fec2d0ffb5b5ff7c820a013c02`\n- 32–34, region 3 `19f7d9a376b45e30e2f46744d16c076db830909569f4dc6fb6c466659870f9f0`\n- 34–36, region 0 `8dbfb7bd1e10b4a2c27f7e7b5f03f5a2adf589277087bb17398fe582e658984a`\n- 34–36, region 1 `dbbf95b89d4a35f00000c62d431f8db844893dfaa510d475cfd71e187076fbee`\n- 34–36, region 2 `9cd33b70f04efae671d083c47aa83acf207457e49d9bb4a37446f15f0f852fea`\n- 34–36, region 3 `ce8c7a515411d2b0c5445949720ab0033ac34146195404600ed4b8cd2df9be77`\n- 36–38, region 0 `1d654b86a5523114ba710afbdef6a293b9814b312972289c06953c57c69f8a39`\n- 36–38, region 1 `b66890d52d0b5e8dfca671f0f1aee80ce99cf6838ce505954f69c70b40865bd8`\n- 36–38, region 2 `a9a89bdf4dffd39e05df8a828880cb35497538110029eec6d18fb1fc33d36d49`\n- 36–38, region 3 `3358ae36d6d10df5f04a452d17a72d07596ba23d491f287b7057729fd8b1789a`\n- 38–40, region 0 `d419991f190fe71a35b1aa706f61ee6dea33c0d634642ef32e1a5ba9fe719333`\n- 38–40, region 1 `7bd1914f2f3342ccd68ce3f0dd7a02d3a54a883f6587ba7219bf61806b7c723a`\n- 38–40, region 2 `c67cd5d7a91240ee1a4d80ab46e8105347f877daf6a9d5b693830b3db9ba2371`\n- 38–40, region 3 `8194462dc04bff1e1c373c6ed4568726d63591c602aeb16922103548d45f26cb`\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
