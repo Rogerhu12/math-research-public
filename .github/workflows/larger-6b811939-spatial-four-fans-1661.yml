@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=4b5a1ee0614568d94b8fb062e2d1c84847799490
+          baseline=e833bced25589536e8c982048e9b77e48b8418b6
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,257 +29,472 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Enclose unavoidable middle area by the full boundary vector
+      - name: Measure simultaneous Stokes flux on the unfilled sectors
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > straight_face.py <<'STRAIGHT_FACE'
+          cat > double_turn.py <<'DOUBLE_TURN'
           #!/usr/bin/env python3
-          # Outward enclosures in units of 10^(-16), using only integer arithmetic.
-          from math import isqrt, atan2,cos,sin,pi
-          import json
-          D=10**16
-          def ce(n,d):return -((-n)//d)
-          class E:
-              def __init__(self,a,b=None):
-                  if isinstance(a,E):self.a=a.a;self.b=a.b
-                  else:
-                      assert type(a)==int
-                      self.a=a if b is not None else D*a
-                      self.b=b if b is not None else D*a
-                  assert self.a<=self.b
-              def __neg__(x):return E(-x.b,-x.a)
-              def __add__(x,y):
-                  y=E(y);return E(x.a+y.a,x.b+y.b)
-              __radd__=__add__
-              def __sub__(x,y):return x+(-E(y))
-              def __rsub__(x,y):return E(y)+(-x)
-              def __mul__(x,y):
-                  y=E(y);u=(x.a*y.a,x.a*y.b,x.b*y.a,x.b*y.b)
-                  return E(min(u)//D,ce(max(u),D))
-              __rmul__=__mul__
-              def __truediv__(x,y):
-                  y=E(y);assert y.a>0
-                  return E((x.a*D)//(y.a if x.a<0 else y.b), ce(x.b*D,y.b if x.b<0 else y.a))
-              def __rtruediv__(x,y):return E(y)/x
-              def mid(x):return (x.a+x.b)/(2*D)
-              def __repr__(x):return repr((x.a,x.b))
-          def hull(x,y):return E(min(x.a,y.a),max(x.b,y.b))
-          def sqrt(x):
-              x=E(x);return E(isqrt(x.a*D),isqrt(x.b*D)+1)
-          def cs(x,n):
-              assert x.a>=0 and x.b<=32*D//10
-              t=E(1) if n==0 else x;f=t
-              for k in range(n+2,n+34,2):
-                  t=-(t*x*x)/(k*(k-1));f=f+t
-              return f+E(-1,1)
-          def acpoint(n):
-              from math import acos as guess
-              assert abs(n)*100<99*D
-              k=round(guess(n/D)*D)
-              e=1000
-              assert 0<k-e<k+e<31415926535897932
-              assert cs(E(k-e,k-e),0).a>n and cs(E(k+e,k+e),0).b<n
-              return E(k-e,k+e)
-          def acos(x):
-              return E(acpoint(x.b).a,acpoint(x.a).b)
-          def qtr(n,m):return E(n)/m
-          PI=E(31415926535897932,31415926535897933)
-          def enc(x):return [x.a,x.b]
+          """Counterturns, variable central flats, and multi-label necessary conditions."""
+          import math,json
+          import numpy as np
+          from math import sin,cos,atan2,sqrt,pi,asin,acos,hypot
+          from scipy.spatial import cKDTree
+          D=4.68;Q=.70;w=1.004/Q;L=6.10;r=.994
+          def arms(k,m,e):
+              q=abs(k);h=sqrt(1-q*q);c=1/sqrt(1+q*q);S=.5*acos(-q*q)
+              A=D/2-h*h*c*S+q*w
+              C=h*(w+q*c*S)
+              O=A+2*h-2*q*w
+              Z=h*(w-q*c*S)+2*q
+              a=acos(-q);bl=L-a-m
+              if bl<=A-m:return
+              H=C+sqrt(bl*bl-(A-m)**2)
+              al=acos((m-A)/bl)
+              def calc(T):
+                  if T<a:X=O-2*sin(T);V=Z+2*cos(T);G=L-a-pi+2*T
+                  else:X=O-2*h;V=Z-2*q;G=L-pi+a
+                  v=min(T,a)
+                  G-=2*e
+                  X+=2*(sin(v)-sin(v-e))
+                  V+=2*(cos(v-e)-cos(v))
+                  b=(G-X)/(1+cos(T))
+                  return V+b*sin(T),b,X+b*cos(T)
+              lo=.02;hi=pi-.01
+              for _ in range(45):
+                  T=(lo+hi)/2;HH,b,M=calc(T)
+                  if b<0 or HH<H:lo=T
+                  else:hi=T
+              HH,b,M=calc(hi)
+              if min(hi,a)<e+.02 or M<.001 or b<.003 or HH-H>1e-8:return
+              long=(H,m,al,bl,pi-a,0)
+              short=(H,M,hi,b,a,e)
+              return (long,short) if k>=0 else (short,long)
+          def xyz(X,Y,Z):return np.stack(np.broadcast_arrays(X,Y,Z),axis=-1)
+          def meridian(data,S,xaxis):
+              H,M,T,b,a,e=data
+              alpha=pi-T
+              v=np.clip(S-M,0,alpha)
+              u=np.clip(S-M-alpha,0,b)
+              beta=S-M-alpha-b
+              z0=T-min(T,a)+e
+              pa=alpha+np.clip(beta,0,z0)
+              psi=pa-np.maximum(0,beta-z0)
+              R=np.minimum(S,M)+np.sin(v)+u*cos(alpha)+2*np.sin(pa)-sin(alpha)-np.sin(psi)
+              Z=H+np.cos(v)-u*sin(alpha)+2*np.cos(pa)-cos(alpha)-np.cos(psi)
+              th=np.where(beta>0,psi,v)
+              nr=np.sin(th);nz=np.cos(th)
+              if xaxis:return xyz(R,0,Z),xyz(nr,0,nz)
+              return xyz(0,-R,Z),xyz(0,-nr,nz)
+          def belt(k,X,Y):
+              h=sqrt(1-k*k);c=1/sqrt(1+k*k);S=.5*acos(-k*k);s=k*c
+              b=D/2-S/c
+              R0=D/2-h*h*c*S+h
+              z0=k-h*s*S
+              u=c*(X-D/2)-s*Y;v=s*(X-D/2)+c*Y
+              diag=np.array([1.,-1.,0.])/sqrt(2)
+              trans=np.array([c*h/sqrt(2),c*h/sqrt(2),-sqrt(2)*s])
+              axis=np.array([s,s,c*h])
+              pos=np.empty((len(X),3));nor=pos.copy()
+              a=u<-S;t=u>S;j=~(a|t)
+              pos[a]=xyz(X[a],-R0+k*Y[a],z0+h*Y[a]);nor[a]=[0,-h,k]
+              pos[t]=xyz(R0+k*Y[t],X[t]-D,-z0+h*Y[t]);nor[t]=[h,0,-k]
+              nor[j]=np.cos(u[j,None])*diag+np.sin(u[j,None])*trans
+              pos[j]=sqrt(2)*(D/2-c*S)*diag+v[j,None]*axis+nor[j]
+              return pos,nor
+          def audit(A,B,phs):
+              pairs=set()
+              for (P,N),(Q0,M) in zip(A,B):
+                  sp=cKDTree(P).sparse_distance_matrix(cKDTree(Q0),2*r,output_type='coo_matrix')
+                  pairs.update(zip(sp.row.tolist(),sp.col.tolist()))
+              if not pairs:return None
+              i,j=np.asarray(sorted(pairs)).T
+              d=[];w1=[];w2=[]
+              for (P,N),(Q0,M) in zip(A,B):
+                  V=P[i]-Q0[j];dd=np.linalg.norm(V,axis=1)
+                  d.append(dd)
+                  w1.append(abs(np.einsum('ij,ij->i',V,N[i]))/np.maximum(dd,1e-10))
+                  w2.append(abs(np.einsum('ij,ij->i',V,M[j]))/np.maximum(dd,1e-10))
+              d=np.array(d);a=np.arcsin(np.minimum(w1,1));b=np.arcsin(np.minimum(w2,1))
+              keep=d.min(0)>.12
+              if not keep.any():return None
+              i=i[keep];j=j[keep]
+              d=d[:,keep];a=a[:,keep];b=b[:,keep]
+              phi=lambda v:v-np.sin(v)
+              U=2*r*np.arcsin(np.minimum(d.min(0)/(2*r),1))
+              req=d+r*(phi(a)+phi(b)-2*phi(np.maximum((a+b-U/r)/2,0)))
+              res=dict(count=len(i))
+              for n,sc in [('raw',U-d.max(0)),('angle',U-req.max(0))]:
+                  norm=sc/np.minimum(1,d.max(0))**3
+                  h=np.argmin(norm);t=np.argmax(req[:,h] if n=='angle' else d[:,h])
+                  res[n]=[sc[h],norm[h],int(i[h]),int(j[h]),float(phs[d[:,h].argmin()]),float(phs[t]),d[:,h].min(),d[:,h].max(),U[h],req[:,h].max(),int((sc<-1.e-8).sum())]
+              return res
           
-          Q=qtr(67,100);d=qtr(509,100);w=qtr(1004,1000)/Q;L=qtr(614,100);m=qtr(6,1000)
-          def sq(x):return E(0 if x.a<=0<=x.b else min(x.a*x.a,x.b*x.b)//D,ce(max(x.a*x.a,x.b*x.b),D))
-          def mixed(x,y):return E(min(x.a,y.a),min(x.b,y.b))
-          def sinbox(x):
-              if x.a<0:
-                  if x.b<=0:return -sinbox(-x)
-                  assert x.b<D and x.a>-D
-                  return E(-cs(E(-x.a,-x.a),1).b,cs(E(x.b,x.b),1).b)
-              z=hull(cs(E(x.a,x.a),1),cs(E(x.b,x.b),1))
-              if 2*x.a<=PI.b and 2*x.b>=PI.a:z=hull(z,E(1))
-              return z
-          def cosbox(x):
-              if x.b<0:return cosbox(-x)
-              if x.a<0:return hull(E(1),cs(E(max(-x.a,x.b),max(-x.a,x.b)),0))
-              return hull(cs(E(x.a,x.a),0),cs(E(x.b,x.b),0))
-          
-          
-          def upper(x):return E(max(0,x.a),max(0,x.b))
-          def big(a,b):return E(max(a.a,b.a),max(a.b,b.b))
-          def negpart(x):return E(min(0,x.a),min(0,x.b))
-          
-          class J:
-              def __init__(x,a,b=0):
-                  if isinstance(a,J): x.v,x.d=a.v,a.d
-                  else:x.v,x.d=E(a),E(b)
-              def __neg__(x):return J(-x.v,-x.d)
-              def __add__(x,y):
-                  y=J(y);return J(x.v+y.v,x.d+y.d)
-              __radd__=__add__
-              def __sub__(x,y):return x+(-J(y))
-              def __rsub__(x,y):return J(y)-x
-              def __mul__(x,y):
-                  y=J(y);return J(x.v*y.v,x.v*y.d+x.d*y.v)
-              __rmul__=__mul__
-              def __truediv__(x,y):
-                  y=J(y);v=x.v/y.v;return J(v,(x.d-v*y.d)/y.v)
-              def __rtruediv__(x,y):return J(y)/x
-              def __repr__(x):return str(x.v)
-              def mid(x):return x.v.mid()
-          def js(x):
-              x=J(x);return J(sinbox(x.v),x.d*cosbox(x.v))
-          def jc(x):
-              x=J(x);return J(cosbox(x.v),-x.d*sinbox(x.v))
-          def ja(x):
-              x=J(x);return J(acos(x.v),-x.d/sqrt(1-sq(x.v)))
-          def jr(x):
-              x=J(x);v=sqrt(x.v);return J(v,x.d/(2*v))
-          def j2(x):
-              x=J(x);return J(sq(x.v),2*x.v*x.d)
-          def mpt(fun,l,h,n,check=None):
-              # Uniform variable on each panel. Remainder bounded using the
-              # oscillation of the derivative over the panel.
-              l,h=J(l),J(h)
-              assert (h-l).v.a>0
-              a=(h-l)/n
-              total=None
-              for k in range(n):
-                  t=l+(2*k+1)*a/2
-                  x=J(t.v+E(-ce(a.v.b,2),ce(a.v.b,2)),1)
-                  vals=fun(t)
-                  jets=fun(x)
-                  if check:check(x)
-                  if total is None:total=[E(0) for _ in vals]
-                  for i,(v,u) in enumerate(zip(vals,jets)):
-                      err=ce(a.v.b*(u.d.b-u.d.a),8*D)
-                      total[i]+=v.v+E(-err,err)
-              return [J(v*a.v) for v in total]
-          def rg(v):return [v.v.a,v.v.b]
-          def hit(n,idx):
-              q=J(qtr(idx,1000));P=J(PI);u=J(w);b0=J(d)/2;l=J(L);flat=J(m)+J(qtr(414,1000))*(1-j2(q/J(Q)))
-              delta=J(qtr(72,100))*j2(js(P*q/J(Q)))
-              h=jr(1-q*q);c=1/jr(1+q*q);e=ja(-q*q)/2
-              a0=b0-c*e; Cs=h*(u-q*c*e);C=h*(u+q*c*e)
-              A=a0+q*C/h;B=a0-q*C/h;p=a0+q*Cs/h;Y=a0-q*Cs/h
-              O=Y+2*h;Z=Cs+2*q;a=ja(-q);bl=l-a-flat
-              H=C+jr(bl*bl-j2(A-flat));ell=(A-flat)/(H-C)
-              R=J(qtr(201,100));xs=p-(1/c-q)*R
-              base=ja(q*c);ct=q*c;st=c
-              def shot(T):
-                  sn,co=js(T-delta),jc(T-delta)
-                  X=O-2*sn;V=Z+2*co
-                  b=(l-P-a+2*(T-delta)-X)/(1+jc(T))
-                  return b,V+js(T)*b-H,X+b*jc(T),V,X
-              lo=.10;hi=2.25
-              for i in range(43):
-                  t=.5*(lo+hi)
-                  g=shot(J(E(round(t*D),round(t*D))))
-                  if g[1].mid()>0 and g[0].mid()>0:hi=t
-                  else:lo=t
-              k=round(t*D);T=J(E(k-2*10**7,k+2*10**7))
-              b0,f0,*_=shot(J(E(T.v.a,T.v.a)))
-              b1,f1,*_=shot(J(E(T.v.b,T.v.b)))
-              assert b0.v.a>0 and f0.v.b<0 and f1.v.a>0
-              b,ff,M,V,X=shot(T)
-              def clip(beta):
-                  sb,cb=js(beta),jc(beta)
-                  F=sb-ell*h*cb;Fp=cb+ell*h*sb;L=ell*q
-                  B=(xs+ell*(Cs-C+h*R+2*q)+R*F-A)/2
-                  g=j2(F)+j2(L)
-                  W=jr(g-j2(B))
-                  sn=(F*B+L*W)/g;co=(L*B-F*W)/g
-                  dd=R-2*sn;dot=-dd*Fp/(2*W)
-                  return sn,co,dot,sb,cb
-              ss,cc,*_=clip(J(0))
-              s1,c1,*_=clip(base)
-              t0=ja(cc);tt=ja(c1)
-              mx=jr(1+ell*ell)
-              def xmax(z):return A-ell*(z-C)
-              def edge(zp,yp,sn,co,sb,cb):
-                  dot=(sn*sb+ell*(q*co-h*sn*cb))/mx
-                  return jr(j2(mx*zp)+j2(yp))*ja(dot)
-              def linear(theta):
-                  sn=js(theta);co=jc(theta)
-                  U=(A-p+ell*(C-Cs-2*q*(1-co))+2*sn/c)/(q+ell*h)
-                  delta=U-(R-(R-2*sn)*ct)
-                  du=(2*co/c-2*q*ell*sn)/(q+ell*h)
-                  zp=h*du+2*q*sn
-                  yp=-q*du+2*h*sn
-                  y=Y-q*U+2*h*(1-co)
-                  if theta.d.a>0:
-                      assert zp.v.a>0 and y.v.a>0
-                  return [2*delta/c,-delta/c,mx*y*zp,edge(zp,yp,sn,co,st,ct)]
-              def angle(beta):
-                  sn,co,dot,sb,cb=clip(beta)
-                  theta=ja(co)
-                  U=R-(R-2*sn)*cb
-                  du=2*co*dot*cb+(R-2*sn)*sb
-                  zp=h*du+2*q*sn*dot
-                  yp=-q*du+2*h*sn*dot
-                  y=Y-q*U+2*h*(1-co)
-                  if beta.d.a>0:
-                      assert zp.v.b<0 and y.v.a>0 and co.v.a>0
-                  return [2*R*theta-4*(1-co),-R*theta+4*(1-co),-mx*y*zp,edge(zp,yp,sn,co,sb,cb)]
-              def axial(theta):
-                  sn,co=js(theta),jc(theta)
-                  z=Cs+2*h*sn+2*q*(1-co);y=Y-2*q*sn+2*h*(1-co)
-                  zp=2*h*co+2*q*sn;yp=-2*q*co+2*h*sn
-                  if theta.d.a>0:
-                      assert zp.v.a>0 and y.v.a>0
-                  return [2*xmax(z),-xmax(z),mx*y*zp,edge(zp,yp,sn,co,J(0),J(1))]
-              assert (a-T).v.a>0 and (T-delta).v.a>0
-              assert tt.v.a>0 and (t0-tt).v.a>0 and (P/2-t0).v.a>0
-              assert (a-T+delta-t0).v.a>0
-              assert ((C-Cs)/h-R*(1-ct)).v.a>0
-              assert (V-C-(A-xs)/ell).v.a>0
-              # Three clipped intervals on the upper x wall.
-              ts=[mpt(linear,0,tt,n),mpt(angle,0,base,n),mpt(axial,t0,a-T+delta,n)]
-              Sx=sum(t[2] for t in ts)+mx*(V-C)*0
-              Sy=sum(t[0] for t in ts)+2*xs*t0
-              Kf=sum(t[1] for t in ts)-xs*t0
-              Kh=sum(t[3] for t in ts)
-              print("CELLS",n,"theta",tt,t0,"raw",Sx,Sy,Kf,Kh,flush=True)
-              # Top straight.
-              Sx+=mx*(H-V)*(X+M)/2
-              Sy+=b*(xmax(V)+flat)/2
-              Kh+=b*jr(1+j2(ell*js(T)))*ja(-ell*jc(T)/mx)
-              # Remaining plane areas and edges.
-              S0=2*a0*Cs/h+(C-Cs)*(B+Y)/(2*h)
-              ul=R*(1-ct)
-              Sh=(p-xs)*ul+q*ul*ul/2-j2(R)*(base-st*ct)/2
-              KA=8*(S0+Sx+Sy+Sh+flat*M)
-              Kh+=C/(h*c)*ja(-q*q)
-              Kh+=B*(ja(h)+ja(1/mx))
-              Kh+=xmax(V)*delta
-              Kh+=M*ja(ell/mx)+flat*(P-T)
-              KH=8*(Kf+Kh)
-              area=KA+KH+4*P;mean=KH+8*P
-              xa=(xmax(V)+flat)/2;ya=(X+M)/2
-              S=(H-V)*(mx*ya+xa/js(T))
-              Zp=(H-V)*jr(j2(xa)+j2(ya)+j2(ell*ya-jc(T)/js(T)*xa))
-              lb=KA-8*(S-Zp)
-              out={k:rg(v) for k,v in dict(q=q,delta=delta,m=flat,xs=xs,Zp=Zp,S=S,lower=lb,T=T,X=X,V=V,M=M,H=H,theta0=t0,thetat=tt,Karea=KA,KH=KH,area=area,mean=mean,high=Sh).items()}
-              print('ENC',n,json.dumps(out),flush=True)
+          def configure(row):
+              global D,Q,L,m_end,mc,e0,p,w,r
+              D,Q,L,m_end,mc,e0,p=row
+              w=1.004/Q
+              r=.999
+          def getseq(phs):
+              seq=[]
+              for k in phs:
+                  u=abs(k)/Q
+                  m=m_end+(mc-m_end)*(1-u*u)
+                  e=e0*max(0,sin(pi*u))**p
+                  a=arms(k,m,e)
+                  if a is None:return
+                  seq.append(a)
+              return seq
+          def throat():
+              global D,Q,L,m_end,mc,e0,p,w,r
+              rows=[]
+              for ii in range(63,78,2):
+                  Q=ii/100;w=1.004/Q
+                  for jj in range(469,585,4):
+                      D=jj/100
+                      h=sqrt(1-Q*Q);c=1/sqrt(1+Q*Q);S=.5*acos(-Q*Q)
+                      A=D/2-h*h*c*S+Q*w;B=D/2-S/c-Q*w;C=h*(w+Q*c*S)
+                      if B<.05:continue
+                      for m_end in [.006,.03]:
+                          for kk in range(897,1056):
+                              L=kk/150
+                              z=arms(Q,m_end,0)
+                              if z is None:continue
+                              (H,m,al,bl,alp,_),(_,M,T,bb,a,_)=z
+                              if M<.12 or T>=pi/2 or bb<.055:continue
+                              prev=max(2*hypot(A+.006,B+.006),sqrt(2*(A+B+.012)**2+4*(C+.006)**2))
+                              sz=2+max(prev,sqrt(2*(M+m)**2+4*H*H),sqrt((A+M+.006)**2+(B+m+.006)**2+(C+H+.006)**2))
+                              if sz>9.994:continue
+                              rows.append([D,Q,L,m_end,M,bb,sz,B])
+              return rows
+          def looptest():
+              # Necessary test at a time when both tangents of a planar ray segment coincide.
+              r=.991
+              u=np.arange(.3,2.201,.005)
+              y=np.arange(.2,1.541,.005)
+              a=arms(Q,m_end,0)[0]
+              P,N=meridian(a,L-u,True)
+              W,Z=belt(Q,D-y,np.full_like(y,w))
+              chord=np.linalg.norm(P[:,None]-W[None],axis=2)
+              reach=2*r*np.arcsin(np.minimum(chord/(2*r),1))
+              lower=np.sqrt((4*r*np.sin(u[:,None]/(4*r)))**2+y[None,:]**2)
+              diff=np.where(chord<2*r,lower-reach,-9)
+              i,j=np.unravel_index(diff.argmax(),diff.shape)
+              print("SWITCH",u[i],y[j],chord[i,j],reach[i,j],lower[i,j],diff[i,j])
+          def main():
+              global D,Q,L,m_end,mc,e0,p,w,r
+              D=4.68;Q=.7;L=6.1;m_end=.02;w=1.004/Q
+              looptest()
+              raw=throat()
+              print("SIZE_PASS",len(raw),flush=True)
+              trials=[]
+              # One formula, two return widths, three turn amplitudes.
+              for d,q,l,m,M,b,size,B in raw:
+                  for mc0 in [.42,.59]:
+                      for e in [.15,.40,.72]:
+                          for k in [2,4]:
+                              par=[d,q,l,m,mc0,e,k]
+                              configure(par)
+                              phs=np.linspace(-q,q,15)
+                              seq=getseq(phs)
+                              if not seq:continue
+                              # Screening pairs on the same label mesh for all phases.
+                              t=np.arange(.2,2.401,.10)
+                              ur=np.arange(.35,2.451,.10)
+                              v=np.arange(.2,1.901,.10)
+                              belt_pairs=[];cross=[]
+                              for t0,(ax,ay) in zip(phs,seq):
+                                  a=meridian(ax,t,True)[0];b0=meridian(ay,t,False)[0]
+                                  c=meridian(ax,l-ur,True)[0];d0=belt(t0,D-v,np.full_like(v,w))[0]
+                                  belt_pairs.append(np.linalg.norm(c[:,None]-d0[None],axis=2))
+                                  cross.append(np.linalg.norm(a[:,None]-b0[None],axis=2))
+                              fail=[]
+                              for d0 in (belt_pairs,cross):
+                                  a=np.minimum.reduce(d0);b=np.maximum.reduce(d0)
+                                  g=2*r*np.arcsin(np.minimum(1,a/(2*r)))-b
+                                  fail.append(float(np.min(np.where(a<2*r,g/np.minimum(1,b)**3,9))))
+                              trials.append(dict(row=par,s=size,B=B,slack=fail))
+              print("TESTED",len(trials),flush=True)
+              top=sorted(trials,key=lambda z:-min(z["slack"]))
+              seen=set()
+              for t in top:
+                  row=t['row']
+                  if tuple(row[:4]) in seen:continue
+                  seen.add(tuple(row[:4]))
+                  t['join']=0
+                  configure(row)
+                  phs=np.linspace(-Q,Q,35)
+                  a=getseq(phs)
+                  if not a:continue
+                  S=np.linspace(0,L,243)
+                  A=[meridian(x,S,True) for x,y in a];B0=[meridian(y,S,False) for x,y in a]
+                  for ax,ay,k0 in zip(A,B0,phs):
+                      z=belt(k0,np.array([D,0]),np.full(2,w))
+                      for n in [0,1]:
+                          t['join']=max(t['join'],float(np.max(np.abs(np.array([ax[n][-1],ay[n][-1]])-z[n]))))
+                  X,Y=np.meshgrid(np.linspace(0,D,135),np.linspace(-w,w,40))
+                  hard=[belt(h,X.ravel(),Y.ravel()) for h in phs]
+                  for key,v in [('cross',B0),('belt',hard)]:
+                      z=audit(A,v,phs)
+                      t[key]=z
+                      u=z['angle']
+                      t[key+'labels']=[S[u[2]],S[u[3]]] if key=='cross' else [S[u[2]],X.ravel()[u[3]],Y.ravel()[u[3]]]
+                  print('CANDIDATE',json.dumps(t),flush=True)
+                  if len(seen)>=8:break
+              json.dump(dict(raw=raw,trials=trials),open('double_turn.json','w'),separators=(',',':'))
+          if __name__=="__main__":main()
+          DOUBLE_TURN
+          cat > prescribed.py <<'PRESCRIBED'
+          """Test one intrinsic parallel transport angle against the full hard data."""
+          import numpy as np, math,json
+          from scipy.spatial import cKDTree
+          import double_turn as src
+          from numpy import arccos,cos,sin,sqrt,pi,minimum,maximum
+          src.configure([5.09,.67,6.14,.006,.42,.72,2])
+          L,D,w,Q=src.L,src.D,src.w,src.Q
+          def xyz(a,b,c):return np.stack(np.broadcast_arrays(a,b,c),axis=-1)
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def clamp(x):return np.clip(x,-1,1)
+          def belt(k,X,Y):
+              p,n=src.belt(k,X,Y)
+              h=sqrt(1-k*k);c=1/sqrt(1+k*k);S=.5*arccos(-k*k);s=k*c
+              u=c*(X-D/2)-s*Y
+              a=np.clip(u,-S,S)
+              t=xyz(c*h/sqrt(2),c*h/sqrt(2),-sqrt(2)*s)
+              r=xyz(s,s,c*h)
+              g=xyz(1.,-1.,0)/sqrt(2)
+              e=c*(cos(a)[:,None]*t-sin(a)[:,None]*g)+s*r
+              return np.stack([p,n,e,np.cross(n,e)],axis=1)
+          def arm(data,s,x):
+              p,n=src.meridian(data,s,x)
+              if x:e=xyz(n[:,2],0.,-n[:,0])
+              else:e=xyz(0.,-n[:,2],n[:,1])
+              return np.stack([p,n,e,np.cross(n,e)],axis=1)
+          def rotate(a,m):
+              b=a.copy()
+              b[:,:,0]=m[0]*a[:,:,0];b[:,:,1]=m[1]*a[:,:,1]
+              b[:,3]*=m[0]*m[1]
+              return b
+          def arms(k,j):
+              q=abs(k)
+              delta=.72*sin(pi*q/Q)**2
+              m=.006+.414*(1-(q/Q)**2)
+              if q<=.12:delta=max(q,delta)
+              if j==1:
+                  m=.006
+                  delta=.84*q if q<=.25 else .84*.25*max(0,(.4-q)/.15)
+              elif j==2:
+                  m=.04*(1-q/Q)+.006
+                  delta=0.
+              data=src.arms(q,m,delta)
+              if data is None:raise ValueError((k,j,m,delta))
+              return data if k>=0 else data[::-1]
+          def test(P,Z,L0,U0,t,r):
+              pair=None
+              for a,b in zip(P,Z):
+                  h=cKDTree(a[:,0]).sparse_distance_matrix(cKDTree(b[:,0]),2*r-1e-6,output_type='coo_matrix')
+                  ii=h.row*len(b)+h.col
+                  pair=ii if pair is None else np.union1d(pair,ii)
+              z=len(Z[0])
+              if not len(pair):return dict(empty=True)
+              i=pair//z;j=pair%z
+              d2=np.stack([dot(a[i,0]-b[j,0],a[i,0]-b[j,0]) for a,b in zip(P,Z)])
+              sel=(d2.min(0)>.13**2)
+              i=i[sel];j=j[sel];d2=d2[:,sel]
+              if not len(i):return dict(empty=True)
+              U=2*r*np.arcsin(minimum(1.,sqrt(d2.min(0))/(2*r)))
+              scale=minimum(1.,U)**2
+              tau=U/r
+              out=dict(pairs=len(i))
+              def save(name,val,data=None):
+                  k=val.argmin()
+                  out[name]=[float(val[k]),int((val<-1e-8).sum()),L0[i[k]].tolist(),U0[j[k]].tolist(),float(U[k]),float(t[d2[:,k].argmin()]),[] if data is None else [float(a[k]) for a in data]]
+              save("chord",(U-sqrt(d2.max(0)))/scale,[t[d2.argmax(0)]])
+              allS=[];allA=[];allH=[];allB=[]
+              for d,a,b in zip(d2,P,Z):
+                  W=b[j,0]-a[i,0]
+                  E,F=a[i,2],a[i,3]
+                  G,H=b[j,2],b[j,3]
+                  sigma=maximum(0.,U**2-d)
+                  p,q=dot(E,W),dot(F,W)
+                  x,y=dot(G,W),dot(H,W)
+                  u0=dot(E,G)+dot(F,H)
+                  v0=dot(E,H)-dot(F,G)
+                  u=sigma*u0+p*x+q*y
+                  v=sigma*v0+p*y-q*x
+                  c=.5*((4.-tau**2)*sigma+p*p+q*q+x*x+y*y)
+                  allS.append(np.arctan2(v,u))
+                  allA.append(arccos(clamp(c/maximum(1e-30,np.hypot(u,v))))+minimum(0.,(np.hypot(u,v)-c)/d))
+                  cs=sqrt(maximum(1e-15,.5*(1+dot(a[i,1],b[j,1]))))
+                  B=np.full_like(U,pi)
+                  for e in [0.,.1,.25,.4,.55,.7,.85,1.,1.15,1.30,1.45,pi/2]:
+                      z0=cos(sqrt(.25*tau*tau+e*e))/cs
+                      B=minimum(B,2*(arccos(clamp(z0))-e))
+                  allH.append(np.arctan2(v0,u0));allB.append(B)
+              phase=np.arange(len(t))[:,None]
+              # Pairwise intersection, not a sufficiency claim for circular arcs.
+              for name,A,B,C,E in [('schur',allS,allA,allS,allA),('spin',allH,allB,allH,allB),('both',allS,allA,allH,allB)]:
+                  y=np.full(len(i),200.)
+                  whom=[np.zeros(len(i)) for _ in range(6)]
+                  for u,(w,d) in enumerate(zip(A,B)):
+                      for v,(h,f) in enumerate(zip(C,E)):
+                          if name!='both' and v<u:continue
+                          r0=np.abs(np.remainder(w-h+pi,2*pi)-pi)
+                          err=(d+f-r0)/scale
+                          sel=err<y
+                          y[sel]=err[sel]
+                          for a,b in zip(whom,[t[u],t[v],w,d,h,f]):
+                              if np.ndim(b)==0:a[sel]=b
+                              else:a[sel]=b[sel]
+                  save(name,y,whom)
+              return out
+          def run(j):
+              n=251
+              s=np.linspace(.0,L,n)
+              X,Y=np.meshgrid(np.linspace(0.,D,241),w-np.linspace(0.,1.96,10))
+              X=X.ravel();Y=Y.ravel()
+              t=np.linspace(-Q,Q,23)
+              P=[];R=[];Z=[]
+              for k in t:
+                  x,y=arms(k,j)
+                  P.append(arm(x,s,True));R.append(arm(y,s,False))
+                  Z.append(belt(k,X,Y))
+              s=np.array(s)[:,None];coord=np.stack((X,Y),axis=1)
+              gate=.996
+              out={}
+              for name,a,b,m,n in [('rim',P,Z,s,coord),('corner',P,R,s,s),('opposite',P,[rotate(u,(-1.,1.)) for u in P],s,s)]:
+                  data=test(a,b,m,n,t,gate);out[name]=data
+                  print('GATE',j,name,json.dumps(data),flush=True)
               return out
           if __name__=='__main__':
-              data={}
-              for idx in [603,610,617,626,635,645]:
-                  try:data[str(idx)]=hit(512,idx)
-                  except Exception as err:
-                      import traceback
-                      traceback.print_exc()
-                      data[str(idx)]=dict(error=str(err))
-                  json.dump(data,open('straight_face.json','w'))
-              assert any('area' in x for x in data.values())
-          STRAIGHT_FACE
-          python -u straight_face.py | tee face_trace.txt
-          sha256sum straight_face.py face_trace.txt straight_face.json
+              ans={}
+              for i in [0,1,2]:
+                  ans[str(i)]=run(i)
+                  json.dump(ans,open('angles.json','w'),separators=(',',':'))
+          PRESCRIBED
+          cat > flux.py <<'FLUX'
+          """Boundary flux for a common material face using the two arms and one belt quarter."""
+          import numpy as np,json
+          from numpy import sin,cos,arccos,pi,sqrt
+          from scipy.optimize import minimize
+          from scipy.special import roots_legendre
+          import double_turn as src
+          import prescribed as net
+          D,w,Q,L=src.D,src.w,src.Q,src.L
+          R=.996
+          TARGET_A=204.93092
+          TARGET_H=114.20490
+          def datum(k,m0):
+              if k==0:
+                  return src.arms(0,m0,0.)
+              return net.arms(k,0)
+          def points(k,data,j,t):
+              if j==0:
+                  a=net.belt(k,t,np.full_like(t,w))
+                  h=sqrt(1-k*k);c=1/sqrt(1+k*k);S=.5*arccos(-k*k);s=k*c
+                  u=c*(t-D/2)-s*w
+                  v=np.clip(u,-S,S)
+                  T=np.array([c*h/sqrt(2),c*h/sqrt(2),-sqrt(2)*s])
+                  G=np.array([1.,-1.,0.])/sqrt(2)
+                  U=c*(cos(v)[:,None]*T-sin(v)[:,None]*G)
+                  U[abs(u)>=S]=0.
+              else:
+                  d=data[j-1];a=net.arm(d,t,j==1)
+                  H,M,beta,b,g,e=d
+                  f=M+pi-beta
+                  v=f+b
+                  U=a[:,2]*np.where(t<M,0.,np.where(t<f,1.,np.where(t<v,0.,np.where(t<v+beta-min(beta,g)+e,1.,-1.))))[:,None]
+              return np.hstack([a[:,0],R*a[:,1]]),np.hstack([a[:,2],R*U])
+          def knots(k,data,j):
+              if j==0:
+                  c=1/sqrt(1+k*k);S=.5*arccos(-k*k)
+                  return [D/2+k*w-S/c,D/2+k*w+S/c]
+              H,M,beta,b,g,e=data[j-1]
+              f=M+pi-beta
+              return [M,f,f+b,f+b+beta-min(beta,g)+e]
+          def matrix(ph,m0,ng):
+              sets=[(k,datum(k,m0)) for k in ph]
+              a,g=roots_legendre(ng)
+              C=np.zeros((len(ph)*6,)*2)
+              gaps=[]
+              for j,(b,sgn) in enumerate([(D,1.),(L,-1.),(L,1.)]):
+                  base=np.clip(np.unique([0.,b]+sum([knots(k,d,j) for k,d in sets],[])),0.,b)
+                  t=(base[:-1,None]+.5*(1+a)*np.diff(base)[:,None]).ravel()
+                  z=(sgn*.5*g*np.diff(base)[:,None]).ravel()
+                  U,V=[np.hstack(h) for h in zip(*[points(k,d,j,t) for k,d in sets])]
+                  C+=U.T@(z[:,None]*V)
+                  periods=np.hstack([points(k,d,j,np.array([0.,b]))[0] for k,d in sets])
+                  if sgn<0:periods=periods[::-1]
+                  gaps.append(periods)
+              err=max(np.max(abs(gaps[j-1][1]-gaps[j][0])) for j in range(3))
+              return (C-C.T)/2,err,np.max(abs(C+C.T))
+          def opt(B,H,kind):
+              n=len(H)
+              def val(x):
+                  u=x.reshape(n,1,1) if kind=='pos' else x.reshape(n,2,2)
+                  G=np.reshape(B,(n,2,3,n,2,3))
+                  if kind=='pos':G=G[:,:1,:,:,:1,:]
+                  Z=np.einsum('iab,ibkjcl,jdc->iakjdl',u,G,u,optimize=True).reshape(len(u)*3*u.shape[1],-1)
+                  U,s,V=np.linalg.svd(Z,full_matrices=False)
+                  W=(U@V).reshape(n,u.shape[1],3,n,u.shape[1],3)
+                  D=np.einsum('iakjdl,ibkjcl,jdc->iab',W,G,u,optimize=True)
+                  f=.5*s.sum()
+                  if kind!='pos':
+                      f-=R*np.sum(u[:,:,0]*u[:,:,1]*H[:,None])
+                      D-=R*u[:,:,::-1]*H[:,None,None]
+                  z=x@x
+                  return -f/z,-(D.ravel()-2*f/z*x)/z
+              x=np.ones(n) if kind=='pos' else np.tile(np.eye(2),(n,1,1)).ravel()
+              res=minimize(val,x,jac=True,method='L-BFGS-B',options=dict(maxiter=300,ftol=2e-12,gtol=5e-9,maxls=50))
+              u=res.x.reshape(n,-1) if kind=='pos' else res.x.reshape(n,2,2)
+              u=u/np.linalg.norm(u)
+              W=np.einsum('iab,iac->ibc',u,u) if kind!='pos' else u**2
+              return dict(face=-res.fun,whole=8*(-res.fun+D*w),steps=res.nit,flag=res.status,grad=np.linalg.norm(res.jac),weights=W.tolist())
+          def loop(ph,m0):
+              B,s,t=matrix(ph,m0,18)
+              b,s1,t1=matrix(ph,m0,10)
+              n=len(ph);H=TARGET_H/8-2*w*.5*arccos(-ph*ph)*sqrt(1+ph*ph)
+              assert s<1e-10 and t<1e-10
+              pos=opt(B,H,'pos')
+              joint=opt(B,H,'all')
+              print('JOINT',m0,len(ph),'gap',s,t,np.max(abs(b-B)),'pos',pos['whole'],'stack',joint['whole'],'steps',pos['steps'],joint['steps'],flush=True)
+              offsets=[]
+              for j,k in enumerate(ph):
+                  G=B[6*j:6*j+6,6*j:6*j+6].reshape(2,3,2,3)
+                  def val(t):
+                      v=np.array([1.,t/R])
+                      C=np.einsum('ikjl,i,j->kl',G,v,v)
+                      return .5*np.linalg.svd(C,compute_uv=False).sum()-t*H[j]-pi/2*t*t
+                  T=np.linspace(-R,R,81)
+                  a=max((val(t),t) for t in T)
+                  offsets.append([float(k),8*(D*w+a[0]),a[1]])
+              print('OFFSETS',max(offsets,key=lambda r:r[1]),flush=True)
+              return dict(ph=ph.tolist(),H=H.tolist(),m0=m0,B=B.tolist(),gap=s,sym=t,quad=np.max(abs(b-B)),pos=pos,joint=joint,offsets=offsets)
+          if __name__=='__main__':
+              zs=[]
+              for m0,level in [(.42,1),(.3011946267,1),(.3011946267,2),(.3011946267,3)]:
+                  ph=np.array([0.,.67] if level==1 else [0.,.31,.47,.61,.645,.67] if level==2 else [0.,.03,.06,.09,.12,.16,.21,.26,.31,.36,.41,.46,.51,.56,.61,.626,.635,.645,.655,.665,.67])
+                  ph=np.r_[-ph[:0:-1],ph]
+                  d=loop(ph,m0);np.save('flux_%d.npy'%len(zs),np.array(d.pop('B')))
+                  zs.append(d)
+                  json.dump(zs,open('flux.json','w'))
+          FLUX
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          python -u flux.py | tee flux_trace.txt
+          sha256sum double_turn.py prescribed.py flux.py flux_trace.txt flux.json flux_0.npy flux_1.npy flux_2.npy flux_3.npy
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-132
+          name: spatial-meridians-133
           path: |
-            ${{ runner.temp }}/straight_face.py
-            ${{ runner.temp }}/face_trace.txt
-            ${{ runner.temp }}/straight_face.json
+            ${{ runner.temp }}/double_turn.py
+            ${{ runner.temp }}/prescribed.py
+            ${{ runner.temp }}/flux.py
+            ${{ runner.temp }}/flux_trace.txt
+            ${{ runner.temp }}/flux.json
+            ${{ runner.temp }}/flux_0.npy
+            ${{ runner.temp }}/flux_1.npy
+            ${{ runner.temp }}/flux_2.npy
+            ${{ runner.temp }}/flux_3.npy
