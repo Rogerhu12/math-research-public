@@ -155,3 +155,5 @@
 - [R1906](results/R1906-the-inversion-compatible-free-waist-and-independent-physical-shoulders.md) constructs the free waist with exact second-order inversion matching. Four independent phases return, with half-time shoulder errors .000828 and .002088 at higher order. Early near-endpoint fits do not establish a stroke.
 
 - [R1856](results/R1856-a-same-boundary-test-for-the-mixed-derivative-of-the-physical-cap.md) reduces the full second form of the R1878 rim to two scalar comparison tests and develops the same fixed boundary heights with independently measured periods and metric errors.
+
+- [R1877](results/R1877-every-longitudinal-belt-registration-fails-against-the-raised-pole-of-the-common-area-sphere.md) rules out every longitudinal clock of the true four-turn belt for the R1865 initial sphere with a terminal axial horizontal pole at height at least 3.67. The short half forces the shift within .90 of the high panel centre, leaving an impossible angular loss on the other full geodesic.
