@@ -109,3 +109,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 - D，[新真实物材混合步](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md)的两实际峰都在最初 $.00426$ 时间内，在同一冻结g上再降到 .32240836。前一物的第0与315相给任保标注册共同误差>.05100183924，需实改这些相的形状。独立的[紧支共轭极小盘](results/R940-a-compact-material-pullback-of-an-associated-minimal-disk-changes-the-closed-world-with-an-identical-quadratic-tensor-at-every-time.md)保初凸包且各时二次Gram完全相同，需在真实返回态验证整管与共同g。
 
 [真实时间结点的全谱路径](results/R940-an-exact-bottleneck-recursion-selects-a-single-continuous-world-and-material-torus-from-the-actual-integer-time-knots.md)逐边按原有三次时间钟重建物与材；[刚姿对齐的物理截面](results/R940-two-registered-physical-sections-give-an-exact-time-free-lower-tensor-window-for-their-rigidly-aligned-straight-motion.md)在真实材料坐标内以两截面直线插值，整个时间下谱可消去。两者仍需在选定实际新物上同时支付完整管、两种材幅和一张固定度量。
+
+[初中盘肩部校正](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#pricing-the-missed-shoulder-of-the-first-moving-waist-field) 同一中心，181时独谱.00445612、焦.983682；正查全时全材。

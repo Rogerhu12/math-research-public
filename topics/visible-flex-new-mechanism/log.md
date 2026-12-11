@@ -363,3 +363,5 @@
 - 2026-12-11 23:35:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。 已接反足腰真实北盘的求解工作流，在同一中盘度量下求三次谐波弯曲。
 
 - 2026-12-11 23:37:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九盘保中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#nineteen-physical-positions-after-the-bounded-transfer) 升阶后145钟谱.00298616，649钟查焦1.02688，不能据训练网判管。 把实峰带回后继焦比计算。
+
+- 2026-12-11 23:37:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[初中盘肩部校正](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#pricing-the-missed-shoulder-of-the-first-moving-waist-field) 同一中心，181时独谱.00445612、焦.983682；正查全时全材。 已为.00454整时全域验证接通实际数据和多精度工作流。
