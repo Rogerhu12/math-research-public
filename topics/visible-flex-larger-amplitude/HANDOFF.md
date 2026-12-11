@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d94c9d653c29de03906f2ffd1dc212302c3dc69b
+Latest README comparison: 221bb0979484342c304976d5b1969f3b00097810
 
 ### 已付厚度的区域和实际剩余条件
 
@@ -52,3 +52,5 @@ Latest README comparison: d94c9d653c29de03906f2ffd1dc212302c3dc69b
 [R1978](results/R1978-the-real-cartesian-cap-joined-to-a-free-intermediate-waist.md) All four R1872 Cartesian disk joins have sampled two-jet mismatch below 1.14e-9. The remaining metric errors .00234 to .00543 peak well inside the shoulder, including with no intermediate amplitude penalty. Both half-time inputs change sign in angular curvature.
 
 [R1959](results/R1959-a-two-port-transverse-material-clock-on-the-raised-folded-shoulder.md) transports the material angle on the raised shoulder, matches the complete disk clock, bounds the three Gram defects by its signed transverse accumulation, and records two complete physical failures.
+
+[R1986](results/R1986-a-full-nonmirror-cartesian-polar-and-shoulder-solve.md) Released all complementary mirror harmonics with four genuine asymmetric whole-sphere inputs. The two oblique diameters nearly re-equalize in the solves, leaving over .00148 in the shoulder Gram.
