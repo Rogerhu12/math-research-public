@@ -58,6 +58,10 @@ R552–553 在高斯域取 q 阶环类特征，T=i(σ−σ⁻¹) 的通常下降
 
 [全证](results/R57-558.md)。取 ℓ≡1 mod 4q，用两个高斯分量之比定义 q 阶角色。每个中心值的素元赋值至少是原下降维数。在 q 分点全分解、两点约化张满时，赋值等于二恰对应原通常主部为零。对每个大 q 都能取到这样的 ℓ。
 
+## R559 — 一枚短分裂辅助素数上的整轨道非零与原下降的实现
+
+[全证](results/R57-559.md)。对正下对数密度的 q，各有很多 ℓ≡1 mod 476q 且 ℓ<q^1.493。两原曲线相应整轨道的中心值均非零，有限新 Ш 的 T 核等于原下降。还可同时保证 q 自身在离散对数商上生成。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -66,6 +70,6 @@ R552–553 在高斯域取 q 阶环类特征，T=i(σ−σ⁻¹) 的通常下降
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：构造远小于 q² 的分裂辅助素数，证明它们所有方向均解析非零，再提取一次 theta 矩。
+下一步：由 Shintani 平方公式提取非分歧的一阶矩，并利用固定 theta 截面的约化。
 
-最近读点：362d417cb63b3c0020aa0a21f3537b2d63dced01
+最近读点：29f51c299df1e2b28f793bdefa33f28b2d28c31f
