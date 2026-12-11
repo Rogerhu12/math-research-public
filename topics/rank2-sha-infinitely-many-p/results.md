@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1970（Two old-mark-preserving isogenies generating both Jacobi directions at every study prime）**。对每个研究素数 p>5，两个保全648旧标记的实际 CM 同源在双边 Jacobi 商上给出可逆的两方向矩阵，归一全核迹精确实现所有混合有限差分。在每一固定容许研究射线中，相对密度一的 p 满足这些新增核的全部素幂射线纤维阶与 p 互素。[完整证明](results/R1970-two-old-mark-preserving-isogenies-generating-both-jacobi-directions-at-every-study-prime.md)。
+
 - **R1969（The everywhere integral marked 1-motive that reads the original tame pairing and its whole flat Selmer group）**。对原六个分支点取唯一处处紧的半阿贝尔提升，逐好素处计算碰合交数并用共轭消去余项，得到原 tame 系数的无误差公式。一个固定整模型在所有充分大研究素数的每个有限平坦层上恰给通常 Tate–Shafarevich 群的对应主部。[完整证明](results/R1969-the-everywhere-integral-marked-one-motive-that-reads-the-original-tame-pairing-and-its-whole-flat-selmer-group.md)。
 
 - **R1968（Four fixed quadratic twists give every remaining old two-adic translation of the original point family）**。固定四twist精确点恒等式含Gauss系数、清分母、aux相位χ_d(n)、原ringclass域及显式3-isogeny，旧2端branch与Weil determinant同步。另由E在2 tame付非空cyclotomic coset，j=(1,1,0)使原E即可逐组件隔离U/U6六个单字符，给真实C或M_r的加权迹。最终Galois对角非零仍待证明。[完整证明](results/R1968-four-fixed-quadratic-twists-give-every-remaining-old-two-adic-translation-of-the-original-point-family.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：408b780cdbd8ff1787f2b610bff1dafaeb7a81ee
+最近读过的提交：cafa09c5311e79a4b37388139869feee66d1a2f8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 
 ## 新增数学结论
 
-### R1965：A composite Jacobi angle on one full CM division group and its exact values on Lang maps
-
-构造满 CM 除子群上的 p 阶 Jacobi 角，计算所有圆分乘积、Fermat 商、弦与等差和的角值。在惯性研究射线上，保留全部 648 旧标记的 Lang 范数精确乘以一个增广一阶因子；普通研究素数的两个实际 Frobenius 在同一商上的角值之和为 1。[完整证明](results/R1965-a-composite-jacobi-angle-on-one-full-cm-division-group-and-its-exact-values-on-lang-maps.md)。
-
 ### R1966：The cubic deck action on the actual CM packets and six old character traces on each Weil pairing component
 
 由CM Fourier支持证明Y∘S3=[ζ3]Y与Y∘S2=−Y，保留aux-degree带来的ζ3^{jn}。固定Weil组件与旧3端两支的Norm符号同步，使4|t的原包成为固定CM单位乘水平包。显式dual-edge逆映射付单组件principal取消，得到每组件六个旧字符迹，仅在旧字符空间上保留C非零，最终Galois对角仍待证明。[完整证明](results/R1966-the-cubic-deck-action-on-the-actual-cm-packets-and-six-old-character-traces-on-each-weil-pairing-component.md)。
@@ -36,3 +32,7 @@
 ### R1969：The everywhere integral marked 1-motive that reads the original tame pairing and its whole flat Selmer group
 
 对原六个分支点取唯一处处紧的半阿贝尔提升，逐好素处计算碰合交数并用共轭消去余项，得到原 tame 系数的无误差公式。一个固定整模型在所有充分大研究素数的每个有限平坦层上恰给通常 Tate–Shafarevich 群的对应主部。[完整证明](results/R1969-the-everywhere-integral-marked-one-motive-that-reads-the-original-tame-pairing-and-its-whole-flat-selmer-group.md)。
+
+### R1970：Two old-mark-preserving isogenies generating both Jacobi directions at every study prime
+
+对每个研究素数 p>5，两个保全648旧标记的实际 CM 同源在双边 Jacobi 商上给出可逆的两方向矩阵，归一全核迹精确实现所有混合有限差分。在每一固定容许研究射线中，相对密度一的 p 满足这些新增核的全部素幂射线纤维阶与 p 互素。[完整证明](results/R1970-two-old-mark-preserving-isogenies-generating-both-jacobi-directions-at-every-study-prime.md)。
