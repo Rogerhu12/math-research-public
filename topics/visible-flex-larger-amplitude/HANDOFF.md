@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c957eceb0c70ec3d49e24397aed015c6118121a6
+Latest README comparison: 4ef036b5dd6721981ade1d4df271cb0e4c6378ff
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -53,3 +53,5 @@ Latest README comparison: c957eceb0c70ec3d49e24397aed015c6118121a6
 [R2213](results/R2213-exact-whole-time-principal-curvatures-at-the-poles-and-four-waist-marks.md) On the byte-pinned redesigned physical sphere, both principal curvatures are strictly below 3 at all six reflected pole and waist-axis labels throughout every physical time. The proof uses exact rational polynomial coefficients.
 
 [R2146](results/R2146-a-time-interpolation-loss-after-a-fourth-spatial-refinement.md) A fourth spatial fit reaches .00111425 ppm on the training nodes. Its independent moving error rises to .01104 ppm between nodes, so the three-level decrease does not extend by this interpolation.
+
+[R2032](results/R2032-opposing-balanced-tractions-exceed-a-sampled-signed-curvature-capacity.md) Actual midpoint waist-side and cap-side tensor traces give 1.03914 of their allowed signed curvature flux on a repeated quadrature. A rigorous bound on the exact traces remains open.

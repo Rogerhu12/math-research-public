@@ -203,3 +203,5 @@
 - [R2213](results/R2213-exact-whole-time-principal-curvatures-at-the-poles-and-four-waist-marks.md) On the byte-pinned redesigned physical sphere, both principal curvatures are strictly below 3 at all six reflected pole and waist-axis labels throughout every physical time. The proof uses exact rational polynomial coefficients.
 
 - [R2146](results/R2146-a-time-interpolation-loss-after-a-fourth-spatial-refinement.md) A fourth spatial fit reaches .00111425 ppm on the training nodes. Its independent moving error rises to .01104 ppm between nodes, so the three-level decrease does not extend by this interpolation.
+
+- [R2032](results/R2032-opposing-balanced-tractions-exceed-a-sampled-signed-curvature-capacity.md) Actual midpoint waist-side and cap-side tensor traces give 1.03914 of their allowed signed curvature flux on a repeated quadrature. A rigorous bound on the exact traces remains open.
