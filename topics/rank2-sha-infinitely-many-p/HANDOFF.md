@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：502c306170cd2834246ff67be341cc5881c0f3f1
+最近读过的提交：5c9c7e6ae6cbd92b45b9466ab5c8df722ea40303
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R2113：Universal norms and capitulation in the actual finite moving eigenspaces
-
-在固定逆六次扭的整塔，原严格格在每个底层的像恰是从任意高层真有限特征群下来的全部范数；层 n≥2m+O_p(1) 已够。核算限制与上核限制后，范数相容族模逐层最终主化的族自由，秩精确为原通常主部可除余秩。该秩还由单层中 p^{⌈n/2⌉+O_p(1)} 倍子的最终生成元数读出。[完整证明](results/R2113-universal-norms-and-capitulation-in-the-actual-finite-moving-eigenspaces.md)。
-
 ### R2114：The split-prime singular residue of a nonzero Rankin class of the two rank-two curves
 
 将两条原秩二曲线的非零 Beilinson 旧图延至单侧分裂射线，证明真正 Rankin 单位的奇异剩余等于固定底单位幂剩余乘以补 Euler 因子。保留两曲线的全部 p^h 点行时，在 p^(2h) 精度除去确切损耗后所得 h 位可与两曲线的原有限 Selmer 读数同时独立指定。[完整证明](results/R2114-the-split-prime-singular-residue-of-a-nonzero-rankin-class-of-the-two-rank-two-curves.md)。
@@ -35,3 +31,7 @@
 ### R2115：The fixed modular K3 surface, its degree-eight correspondence, and the original angular Brauer lattice
 
 原 E225 与其逆扭曲的反 CM 同余格等于固定乘积 Kummer 曲面的完整超越 Brauer 格。原 Frey–Kani 图的椭圆因子是固定有标记模 K3 的真实纤维，并有次数八的有理映射和降到 K 的代数对应；任一好惯辅助位的新增 Picard 图在所有外 p 和全深度整覆盖原角。[完整证明](results/R2115-the-fixed-modular-k3-surface-its-degree-eight-correspondence-and-the-original-angular-brauer-lattice.md)。
+
+### R2116：The exact two-column Hecke series and many unit pieces of each ordinary carry
+
+两列计数给出每个比值类 $U^{k-1}(U+1)K_{k,j}=12(W_k(j)F-W_{k-1}(j)VF)$ 的全系数恒等式。同一整行在任何非零 $b\bmod\pi$ 类的真实首进位上，按比值模 $\pi^2$ 细分后至少 $\gg p^2$ 项非零，逆向配对和精确对应原一导的单位倍。另以单素壳的全局 $Q_p$ 对数和有限插值导数求首位。仍须排除全部配对相消。[完整证明](results/R2116-the-exact-two-column-hecke-series-and-many-unit-pieces-of-each-ordinary-carry.md)。
