@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=8cc07563edb77375c1e9d6ce11c6ff1ac3bd89a3
+          baseline=985bd5a7071546d3ca8431bc9d56a330126e7ffd
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,12 +29,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Enclose the actual plateau corner and unresolved secondary wall constraints
+      - name: Keep the full incoming centre line by changing only the onset law on the small inclination interval
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > cap_cut.py <<'PLATEAU_CUT'
+          cat > onset.py <<'ONSET'
           #!/usr/bin/env python3
           # Outward enclosures in units of 10^(-13), using only integer arithmetic.
           from math import isqrt, atan2,cos,sin,pi
@@ -112,6 +112,7 @@ jobs:
               e=E(0)
               m=qtr(6,1000)+qtr(414,1000)*(1-sq(q/Q))
               delta=qtr(72,100)*sq(sinbox(PI*q/Q))
+              delta=big(delta,q)
               h=sqrt(1-q*q)
               c=1/sqrt(1+q*q)
               S=acos(-q*q)/2
@@ -171,15 +172,25 @@ jobs:
                       zmax=mixed(star,H)
                       rmax=h*(ymax-Y)+q*(zmax-Cs)
                       rall=h*(ymax-Y)+q*(H-Cs)
-                      cl=1-upper(rmax)/2
-                      data=dict(straight_if_acute=V-star if (a-T-PI/2).b>=0 else PI/2-(a-T),
+                      z1=upper(rmax)
+                      uend=2*sinbox(a-v)+hull(blw,bup)*cosbox(a-T)
+                      cl=1-z1/2
+                      sl=sqrt(upper(1-sq(cl)))
+                      # Active fillet seam when beta >= 0 and 2 cos lambda = 2-r.
+                      data=dict(positive_x=xs,positive_y=mixed(mixed(X,Y),M),
+                          pole_width=m,mouth=B,ell=ell,r_gap=2-rmax,
+                          slope_gap=2-3*sq(upper(h*sl-q*cl)),uend=uend,
+                          clip=(1+sq(ell*sinbox(v)))*(1+sq(ell*sinbox(v)))*(1+sq(ell*sinbox(v)))-1-sq(ell),
+                          top=-rall if (star-H).b>=0 else H-star,
+                          straight_if_acute=V-star if (a-T-PI/2).b>=0 else PI/2-(a-T),
                           turn_angle=PI/2-(T-v),
                           straight_if_obtuse=cl-sinbox(upper(T-a)) if (T-a).b>=0 else a-T,
                           small_R=E(2) if R.a>2*D else mixed(2-rall,sq(R)-upper(rall)*(4-upper(rall))),
                           above_x=H-C,
                           width=H-V,
                           straight=hull(blw,bup),
-                          bottom=Cs)
+                          bottom=Cs,
+                          centre_corner=C-Cs+qtr(1,1000000000))
                       # At x<=xs the leading high section is exact. Else check y=.005.
                       ytest=qtr(5,1000)
                       data.update(lowedge=-(h*(ytest-Y)+q*(C-Cs)))
@@ -205,7 +216,8 @@ jobs:
                           data['straight_if_acute']=big(V-star,PI/2-(a-T))
                       if (T-a).a<0 and (T-a).b>=0:
                           data['straight_if_obtuse']=big(cl-sinbox(upper(T-a)),a-T)
-                      x=m; u=2*sinbox(a-v)+hull(blw,bup)*cosbox(a-T)
+                      data.pop('centre_corner')
+                      x=m; u=uend
                       rt=q*(H-Cs)+h*(M-Y)
                       dist=R-sqrt(sq(upper(x-xs))+sq(upper(R-u)))
                       if (q*(x-xs)+u-R).a>=0 and (x-xs).a>=0:dist=c*(p+q*u-x)
@@ -217,7 +229,8 @@ jobs:
                       return data,dict(X=X,V=V,A=A,B=B,H=H,C=C,Cs=Cs,Y=Y,M=M,R=R,p=p,q=q,m=m,v=v,T=T,b=hull(blw,bup),star=star,ell=ell,rmax=rmax,rall=rall,ymax=ymax)
                   g=ce(13*g,10)
           def evalbox(i,j,n):
-              q=E((Q.a*i)//j,ce(Q.b*(i+1),j))
+              window=qtr(12,100)
+              q=E((window.a*i)//j,ce(window.b*(i+1),j))
               out=candidate(q)
               if out is not None and (n==0 or all(v.a>0 for v in out[0].values())):
                   summary.append((i,j,{k:enc(v) for k,v in out[0].items()}))
@@ -225,39 +238,26 @@ jobs:
               if n==0:
                   missing.append([i,j]);return
               evalbox(2*i,2*j,n-1);evalbox(2*i+1,2*j,n-1)
-          def end():
-              data,k=candidate(Q)
-              A,C,H,m,B,M,p,Y,Cs,X=[k[x] for x in ('A','C','H','m','B','M','p','Y','Cs','X')]
-              print('END INPUT',k)
-              assert (M-Y).a>0 and (M-X).a>0
-              V=[(A,M,C),(m,M,H),(A,M,Cs),(p,Y,Cs)]
-              V+=[(y,x,-z) for x,y,z in V]
-              Lmax=E(0)
-              for x,y,z in V:
-                  for u,v,w in V:
-                      Lmax=big(Lmax,sqrt(sq(x+u)+sq(y+v)+sq(z-w)))
-              print('END DIAM',Lmax)
-              return enc(Lmax)
           summary=[];missing=[]
           if __name__=='__main__':
-              for i in range(361):evalbox(i,361,6)
+              for i in range(100):evalbox(i,100,4)
               print('VALID',len(summary),'MISSING',len(missing))
-              endpoint=end()
-              json.dump(dict(bounds=summary,missing=missing,diam=endpoint),open('rounded_geometry.json','w'),separators=(',',':'))
+              json.dump(dict(bounds=summary,missing=missing),open('onset.json','w'),separators=(',',':'))
               for k in summary[0][2]:
                   bad=[i for i,j,rec in summary if rec[k][0]<=0]
-                  least=min(summary,key=lambda a:a[2][k][0])
-                  i,j,info=least
+                  i,j,info=min(summary,key=lambda a:a[2][k][0])
                   print('CHECK',k,info[k][0],i,j,'BAD',len(bad))
-                  if bad:print('WORST',candidate(E((Q.a*i)//j,ce(Q.b*(i+1),j)))[1])
-          PLATEAU_CUT
-          python -u cap_cut.py | tee cap_cut_trace.txt
-          sha256sum cap_cut.py cap_cut_trace.txt rounded_geometry.json
+                  if bad:
+                      bounds=qtr(12,100)
+                      print('WORST',candidate(E((bounds.a*i)//j,ce(bounds.b*(i+1),j)))[1])
+          ONSET
+          python -u onset.py | tee onset_trace.txt
+          sha256sum onset.py onset_trace.txt onset.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-120
+          name: spatial-meridians-121
           path: |
-            ${{ runner.temp }}/cap_cut.py
-            ${{ runner.temp }}/cap_cut_trace.txt
-            ${{ runner.temp }}/rounded_geometry.json
+            ${{ runner.temp }}/onset.py
+            ${{ runner.temp }}/onset_trace.txt
+            ${{ runner.temp }}/onset.json
