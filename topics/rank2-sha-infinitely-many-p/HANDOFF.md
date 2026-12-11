@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：072eb53d5c2d1aa04250f28edebdd137d74ab575
+最近读过的提交：e390e1bb5dfd493420d60c0ca73424614ef99e8c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 
 ## 新增数学结论
 
-### R1985：The exact period loss of the raw Robert coverings and the Mordell–Weil representative of the marked second column
-
-原两条 Robert 覆盖沿反圆分塔每遇一个秩一奇偶层其真实 period 和 index 精确降一次 p，并显式构造原二次权的 Mordell–Weil 代表。所有连续权给整点，固定三次域的一个无限层素位上两曲线的整 Kummer 像合计满射。[完整证明](results/R1985-the-exact-period-loss-of-the-raw-robert-coverings-and-the-mordell-weil-representative-of-the-marked-second-column.md)。
-
 ### R1986：Quaternionic amplification of the complex size of the same integral marked CM projection
 
 用保留旧标记的四元数算子，对实际整 CM 投影的固定傅里叶坐标给出全惯素数 p^(−4/3+ε) 的复界及相对密度一的 p^(−3/2+ε) 界。如原判据消失而经典投影非零，固定有限坐标中有一个外分母至少为 p^(5/2−ε) 量级（密度一）。[完整证明](results/R1986-quaternionic-amplification-of-the-complex-size-of-the-same-integral-marked-cm-projection.md)。
@@ -28,3 +24,7 @@
 ### R1987：Uniform overconvergence and the unprojected supersingular class of the entire original angular differential
 
 用统一多项式逼近将原角微分的超收敛及完整上同调等式扩至全部大惯性素数。一次 U 后原函数整且约化仅有简单极点，证明未投影超奇异配对在全部全纯微分上由第二 Cartier 像给出。通常主部无限则完整 Serre 类为零。仍须无穷多处原量非零。[完整证明](results/R1987-uniform-overconvergence-and-the-unprojected-supersingular-class-of-the-entire-original-angular-differential.md)。
+
+### R1988：The inert-two marked packet and a nonzero operator on each primitive old character line
+
+以2惰的实际CM链1→0→1及任意深度旧2链的Fricke–Artin轨道或末端新性范数，扩充反射真迹到G_{Q(E[p],√5)}整陪集。全部保标记旧矩阵可用，本原字符恰取唯一旧简单型的一条线。每个足够大p均有无穷多辅q使每条符号允许旧线同时保留任意预定多个非零标记直和，未证明全局Galois对角非零。[完整证明](results/R1988-the-inert-two-marked-packet-and-a-nonzero-operator-on-each-primitive-old-character-line.md)。

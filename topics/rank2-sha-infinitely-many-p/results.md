@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1988（The inert-two marked packet and a nonzero operator on each primitive old character line）**。以2惰的实际CM链1→0→1及任意深度旧2链的Fricke–Artin轨道或末端新性范数，扩充反射真迹到G_{Q(E[p],√5)}整陪集。全部保标记旧矩阵可用，本原字符恰取唯一旧简单型的一条线。每个足够大p均有无穷多辅q使每条符号允许旧线同时保留任意预定多个非零标记直和，未证明全局Galois对角非零。[完整证明](results/R1988-the-inert-two-marked-packet-and-a-nonzero-operator-on-each-primitive-old-character-line.md)。
+
 - **R1987（Uniform overconvergence and the unprojected supersingular class of the entire original angular differential）**。用统一多项式逼近将原角微分的超收敛及完整上同调等式扩至全部大惯性素数。一次 U 后原函数整且约化仅有简单极点，证明未投影超奇异配对在全部全纯微分上由第二 Cartier 像给出。通常主部无限则完整 Serre 类为零。仍须无穷多处原量非零。[完整证明](results/R1987-uniform-overconvergence-and-the-unprojected-supersingular-class-of-the-entire-original-angular-differential.md)。
 
 - **R1986（Quaternionic amplification of the complex size of the same integral marked CM projection）**。用保留旧标记的四元数算子，对实际整 CM 投影的固定傅里叶坐标给出全惯素数 p^(−4/3+ε) 的复界及相对密度一的 p^(−3/2+ε) 界。如原判据消失而经典投影非零，固定有限坐标中有一个外分母至少为 p^(5/2−ε) 量级（密度一）。[完整证明](results/R1986-quaternionic-amplification-of-the-complex-size-of-the-same-integral-marked-cm-projection.md)。
