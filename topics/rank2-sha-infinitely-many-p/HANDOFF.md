@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：beebf6dfad2fd9ac3d372b19f83dc02b6bb2de17
+最近读过的提交：a0ef69dc539c0c11f0306ea71c57ea5d9cc1a413
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,3 +43,7 @@
 ### R1867：The fixed strict Selmer dual detected by differences of the two cubic Robert cups
 
 在固定三次域把两个相反角色的 Robert 类与单素射线角色配对，得到原 Tate 系数的两枚杯；局部主项相消后的差由真正的 Heisenberg 交换子调节。变动辅助素数可给出同一固定受限严格 Selmer 对偶中的任意泛函。[完整证明](results/R1867-the-fixed-strict-selmer-dual-detected-by-differences-of-the-two-cubic-robert-cups.md)。
+
+### R1868：Two skew matrices give all the actual inert derivatives up to one scalar
+
+两张由原局部化和放宽条件构成的反对称矩阵，用同一个标量给出一切惰性平方自由导数和原对数读值。所有支撑共用两阵，包含深驯惯性，非零三重矩的第二因子也已确定。[完整证明](results/R1868-two-skew-matrices-give-all-the-actual-inert-derivatives-up-to-one-scalar.md)。

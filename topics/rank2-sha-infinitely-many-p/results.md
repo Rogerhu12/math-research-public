@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1868（Two skew matrices give all the actual inert derivatives up to one scalar）**。两张由原局部化和放宽条件构成的反对称矩阵，用同一个标量给出一切惰性平方自由导数和原对数读值。所有支撑共用两阵，包含深驯惯性，非零三重矩的第二因子也已确定。[完整证明](results/R1868-two-skew-matrices-give-all-the-actual-inert-derivatives-up-to-one-scalar.md)。
+
 - **R1867（The fixed strict Selmer dual detected by differences of the two cubic Robert cups）**。在固定三次域把两个相反角色的 Robert 类与单素射线角色配对，得到原 Tate 系数的两枚杯；局部主项相消后的差由真正的 Heisenberg 交换子调节。变动辅助素数可给出同一固定受限严格 Selmer 对偶中的任意泛函。[完整证明](results/R1867-the-fixed-strict-selmer-dual-detected-by-differences-of-the-two-cubic-robert-cups.md)。
 
 - **R1866（Unbounded Hecke degree on the second direction even at one receiving vector）**。固定 p,q 后，单个接收格与任意非零模 p 向量上的各阶 q 来向场对剩余 r 方向的函数，在线性阶数不超过 (log log r)/(2 log q) 减固定常数时线性无关。最后的 Λ 映射恢复固定层权三递推，前 L 个独立场至少损失 L 减固定层维数维。[完整证明](results/R1866-unbounded-hecke-degree-on-the-second-direction-even-at-one-receiving-vector.md)。
