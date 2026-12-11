@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-two-full-cyclic-blocks-of-actual-points-at-every-depth-of-the-exceptional-prime",
+  "summary": "在 p 处二次扭后良好时，对每个 m≥1 的原 p^m 同源层和所有 r 深度 j≤N，同时检出至少两条长度 φ(p^m) 的野惯性块。所得实际点在联合射影域上给出秩至少 2φ(p^m)((r+1)r^(N−1)−1) 的 p 饱和格。",
+  "gap": "取迹至第一层仍保留最高导子。尚未控制高秩部分对原点的反向约束，且不能把不同 m 的模 p 饱和性直接相加。",
+  "more": "继续分解其余驯性特征，检验能否在单一 m 层达到所有标记给出的秩上界。",
+  "msg": "detect two full wild blocks of actual points at every exceptional prime depth"
+ }
+]
