@@ -607,3 +607,59 @@ Keep the same two corrected physical endpoint surfaces and release all 24 tangen
 The new shortest-route search finds a difference of about 0.02960 between an endpoint lower estimate and a shorter opposite route at the preceding six marks. One continuous update of the six pairs is accepted. After recomputing the two independent nonnegative weight vectors, the directed displacement lower bounds on the actual endpoint worlds are **2.30322562553** and **2.41277578089**. The physical surfaces therefore keep their complete two-invariant tube, while this particular material registration has improved finite signed witnesses. The witnesses still fall below the required threshold and the independently exchanged routes retain an incompatibility of about 0.03072 on the finite calculation. The stored mark positions and smooth interpolation determine a new starting point for a coupled change of physical shape and material registration.
 
 The physical configurations, accepted and rejected moves and final signed weights are in run 48843165071, artifact 16555171151, ZIP SHA-256 `b512711f0e7cb5c4ed4d3959a266bc6f36d7c04c3b27f8b3d5dcde02e37e6ea6`. The fixed input is `20261211-continuous-two-ended-material-marks-and-shortened-physical-routes-on-the-certified-spheres.json`.
+
+## A quantitative rotation test for the centered area measures of two approximately isometric closed spheres
+
+Let two oriented closed spheres have the same area, and suppose a correspondence pulls their metrics between the same \((1-\varepsilon)g\) and \((1+\varepsilon)g\). Give each a spherical angular coordinate map that is a diffeomorphism with maximum conformal dilatation \(k_i\ge1\) in its true physical metric. Write \(d\sigma\) for round **probability** area, \(\nu_i=\rho_i\,d\sigma\) for the pushed physical probability measures, and assume both angular maps have been centered so \(\int x\,d\nu_i=0\). Define
+
+\[
+k=k_0k_1\frac{1+\varepsilon}{1-\varepsilon},\quad \eta=\sqrt{k+k^{-1}-2},\quad C=\sqrt{\tfrac14+\tfrac58(1+\sqrt3)^2},\quad I_i=1-\lambda_{\max}\!\int yy^\top d\nu_i,\quad T=2\varepsilon+C\|\rho_0\|_2\eta.
+\]
+
+Use Euclidean chord distance on the unit sphere in the transport distance. If \(b=T/I_1<1/2\), then
+
+\[
+ \inf_{R\in O(3)}W_1(\nu_1,R_*\nu_0)\ \le\ T+\frac{2b}{1-b+\sqrt{1-2b}}.\tag{1}
+\]
+
+The roles of the spheres can also be exchanged. In particular, each sorted eigenvalue of the physical area second moment \(\int xx^\top d\nu\) changes by at most the right side. In exact conformal sphere coordinates, zero metric error forces the physical measures to agree after one orthogonal map. The constant depends on measurable properties of the two angular charts; it does not require an a priori regularity modulus of the unknown material registration.
+
+**Proof.** In the two spherical charts the material map \(H\) has pointwise dilatation at most \(k\). Choose a Möbius map \(B\) such that \(h=B H\) has zero average against round probability area. Indeed \(a\mapsto\int M_a(H(x))\,d\sigma(x)\) extends to the closed unit ball with the identity on its boundary: \(M_a(y)\) tends to the limiting unit vector except at its antipode, and \(H_*\sigma\) is nonatomic. Degree gives the required zero. Postcomposition is conformal, so \(\int|dh|^2d\sigma\le k+k^{-1}\) by the ratio of the two singular values and the fact that the absolute Jacobian integrates to one. Decompose \(h=Lx+w\) into the first spherical harmonics and their orthogonal complement. Since \(h\) has zero mean, the next eigenvalue 6 and \(|h|=1\) give \(\|w\|_2\le\eta/2\). Also \(\|L\|_{\rm op}\le\|L\|_F\le\sqrt3\). Consequently
+
+\[
+ \|x^\top(L^\top L-I)x\|_2\le(1+\sqrt3)\|w\|_2,\qquad \int(x^\top A x)^2d\sigma=\frac{2\|A\|_F^2+(\mathrm{tr}A)^2}{15}.
+\]
+
+Take a polar orthogonal factor \(Q\) of \(L\). Entrywise in its singular values \(\|L-Q\|_F\le\|L^\top L-I\|_F\). Orthogonality of \(w\) to the first harmonics now gives \(\|h-Qx\|_2\le C\eta\), including the stated constant.
+
+In physical coordinates the pointwise area ratio lies in \([\kappa^{-1},\kappa]\) for \(\kappa=(1+\varepsilon)/(1-\varepsilon)\). Equal total area makes the total variation between \(H_*\nu_0\) and \(\nu_1\) at most \((\kappa-1)/(\kappa+1)=\varepsilon\), by integrating the positive and negative parts of a density of mean one on this interval. Hence \(\left|\int B\,d\nu_1\right|\le T\), by centering of \(\nu_0\), Cauchy–Schwarz and \(|B(y)|=1\). For \(B=M_a\) let \(z=y\cdot a/|a|\) and \(p=|a|\). Its axial increment is \(2p(1-z^2)/(1+2pz+p^2)\). Centering of \(\nu_1\) implies \(2pI_1/(1+p)^2\le T\), which yields \(p\le b/(1-b+\sqrt{1-2b})\). Directly \(\sup_y|M_a(y)-y|=2p\). Transport \(H_*\nu_0\) to \(\nu_1\) at cost at most \(2\varepsilon\) by maximal coupling, use the actual material pairs to compare \(H(x)\) to \(Qx\), and integrate in \(\nu_0\). This proves (1). The moment assertion follows because \(\|(xx^\top-yy^\top)\|_{\rm op}\le |x-y|\), followed by the eigenvalue perturbation inequality. An optional orthogonal factor in \(B\) is absorbed in \(Q\).
+
+For a finite physical computation this test needs certified chart positivity/dilatations and the true area moments; a sampled chart or a trial registration by itself supplies neither. Conversely one can vary the physical shape using these quantities without ever fixing the interior material map.
+
+There is also a constructive test in the opposite direction with stronger data. At a common round point the pulled physical metric is \((A/4\pi)\rho_i S_i\) in a round orthonormal frame, with \(\det S_i=1\) and both eigenvalues in \([k_i^{-1},k_i]\). For a proposed rotation \(R\), if \(|\log(\rho_1(Rx)/\rho_0(x))|\le a\) everywhere, its physical registration has both log metric eigenvalues bounded by \(a+\log k_0+\log k_1\). Applied uniformly in time to one fixed initial sphere, this constructs a common comparison metric. The bound also records why a small transport or moment error alone cannot certify a uniform metric error.
+
+A computed chart may have nonzero first moment. If \(|\int x\,d\nu_i|\le\gamma_i\), the same proof works with \(b=(T+\gamma_0+\gamma_1)/I_1\) and the same right side \(T+2b/(1-b+\sqrt{1-2b})\). Thus a directed implementation can enclose the two centering residuals directly.
+
+For charts with a localized conformal error there is an integral variant. Let \(u_i=\log\operatorname{dil}(\phi_i)\) be expressed in its own spherical angular coordinate, \(a=\log\kappa\), \(U=a+\|u_0\|_\infty+\|u_1\|_\infty\), \(M=\kappa\sup\rho_1/\inf\rho_0\) and \(M'=\kappa\sup\rho_0/\inf\rho_1\). In the proof one may replace \(\eta\) by the lesser of its displayed value and
+
+\[
+ \sqrt{12M}\,\frac{2\sinh(U/2)}{U}\left(a+\sqrt{M'}\|u_0\|_{L^2(d\sigma)}+\|u_1\|_{L^2(d\sigma)}\right),
+\]
+
+with the quotient set to one at \(U=0\). To see this, \(H_*\sigma\le M\sigma\) and \((H^{-1})_*\sigma\le M'\sigma\) by the physical area bounds. Since \(B_*H_*\sigma\) has zero first moment, its boost-axis component is at most \(1/2\) on a set of mass at least \(1/3\). The preimage of that set under the boost is contained in a spherical cap of round probability area \(3(1-p)^2/[4(1+p^2-p)]\). Thus \((1-p)^2\ge1/(3M)\) and \(\sup J_B=((1+p)/(1-p))^2\le12M\). The energy excess of \(BH\) is the integral of \(J_B(y)[2\sinh(\log\operatorname{dil}H(H^{-1}y)/2)]^2\) against target round area. The triangle inequality for log dilatation, the preceding area domination, and \(2\sinh(v/2)\le 2v\sinh(U/2)/U\) for \(0\le v\le U\) give the stated alternative.
+
+
+A computation can test all spherical harmonic degrees without choosing an axis. For round-probability orthonormal real harmonics let \(v_l(x)=(Y_{l,-l}(x),\ldots,Y_{l,l}(x))/\sqrt{2l+1}\). The addition formula gives \(|v_l(x)-v_l(y)|^2=2[1-P_l(x\cdot y)]\). The addition formula for the tangent derivatives, or the derivative expansion of \(P_l\) in lower Legendre polynomials, gives \(\max_{[-1,1]}|P_l'|\le l(l+1)/2\). Since \(v_l\) transforms orthogonally under \(O(3)\), every \(l\ge1\) supplies the lower bound
+\[
+ \frac{\big|\;|\int v_l\,d\nu_0|-|\int v_l\,d\nu_1|\;\big|}{\sqrt{l(l+1)/2}}
+ \le\inf_R W_1(\nu_1,R_*\nu_0).
+\]
+Each norm is the square root of the double integral of \(P_l(x\cdot y)\). More generally, push two independent copies of a coupling through the round chord function. The one-dimensional transport distance of the two pairwise chord-length distributions is at most twice the same orbital transport distance. These tests use unmarked physical area and can be evaluated before selecting any candidate material labels.
+
+
+For direct certification in material coordinates one can use the inverse-chart round energy excess
+\[
+ E_i=\frac{1}{4\pi}\int_{S_i}|D\phi_i(e_2)-o_i\phi_i\times D\phi_i(e_1)|^2\,dA_i
+     =\int (k_i(y)+k_i(y)^{-1}-2)\,d\sigma(y).
+\]
+Here \((e_1,e_2)\) is any oriented physical orthonormal frame and \(o_i\) is the orientation sign. The equality follows by the change of variables by \(\phi_i\), including the true positive Jacobian. Thus \(\|u_i\|_2\le\sqrt{E_i}\) in the integral version. This form avoids subtracting two nearly equal integrated energies. A conformal postcomposition with pointwise length scale \(b(y)\) multiplies the local squared residual by \(b(y)^2\), so the physical-domain integral can be evaluated before inverting the angular maps.
