@@ -591,3 +591,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1824. An actual intrinsic-coordinate certificate and support-preserving stress operators reduce the fixed balanced shape interpolation to the free-annulus determinant equation.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1817 correction. Normalize the certified reach upper bound by the actual initial hard-band diameter lower bound D0>3.398. The original interval certificate and every budget are unchanged.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1875. Four raised-saddle mirror fits completed both resolutions and returned all physical closure, clearance and curvature defects.
