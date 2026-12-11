@@ -413,3 +413,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.575.** [No bounded-degree algebraic description, including for exceptional generators](results/R57-575.md). 任意生成元的迹零差分解，即使允许随 l 改变系数，也不能在有界次数数域上同相应扭点满足次数一致有界的代数关系。用两平移的消元和度量范数的复化排除，含所有例外生成元。
 
 - **R57.576.** [The original line survives all equal-degree CM pullback differences](results/R57-576.md). 两重固定同源差能在每个好导子给出整迹零原像。对原始截面则在任何范数 n 的升层，等次同源差张成空间与本征旧空间仅交于系数和零的超平面。单个升层向量与该空间距离至少为常数乘 n^(−ε)。
+
+- **R57.577.** [Exact inversion of the Gaussian array and a real cyclotomic unit](results/R57-577.md). 两个加性 Fourier 恒等式给 w(a)=符号乘 w((x−y)/(2da)) 的共轭。整模数族上取 137 行虚部、219 行实部作普通整数指数，所得实分圆单位在 l 处的约化阶恰等于原一次剩余类的加法阶，绝对对数高度为 O(l^(1/2+ε))。
