@@ -239,3 +239,5 @@
 - [R2175](results/R2175-all-material-first-and-second-derivatives-of-the-fourth-level-convex-corrections.md) Whole-time fourth-level displacements have norm below .00032 and differential norm below $4\cdot10^{-5}$. Every continuous convex selection remains embedded with both macroscopic displacements.
 
 - [R2154](results/R2154-a-radially-banded-physical-fit-on-the-same-initial-sphere.md) At the early peak time a radial spline and angular Fourier correction reduces the held-out errors to .9342, .5377, .4252 and .4045 parts per billion. A second time stalls around .55 on the same scale.
+
+- [R2179](results/R2179-three-certified-material-contacts-bound-every-convex-fourth-level-correction-from-below.md) At $t=5/256$ any convex mixing of the three R2146 fields and zero has true relative error above $1.4720634\cdot10^{-9}$. Additional independent position directions or a different family are needed.
