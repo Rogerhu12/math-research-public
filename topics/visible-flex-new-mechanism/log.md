@@ -286,3 +286,5 @@
 - A [首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 真实Jac已正、相对范数.084，完整谱仍4.906；极点稳定导数核至1e−9，从保存实场继续并接三Gram目标。
 
 - A 在 .github/workflows/ 增加 analytic-oval-stable-polar-equation-audit.yml，用于直接核验保留实际帽的稳定极点亏量和完整Jacobian。
+
+- [新非凸球的无标整闭谱与空间修正](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#closed-surface-eigenvalues-of-the-finite-physical-deformations)。10,242点离散全闭面上第二特征值乘面积初28.8972、末31.7411。两真物步保两积分一阶，六模峰.0938674→.0937081；连续谱及全局同g仍缺。

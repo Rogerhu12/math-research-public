@@ -189,3 +189,20 @@ The three numerical physical sections admitted a common address (41) with radius
 For any such radial perturbation of the certified parent that avoids its marked directions and has endpoint displacement bounds \(a_0,a_1\), its initial diameter is at most \(9.64+2a_0\) and its unmarked endpoint separation is greater than \(.14215-a_0-a_1\). The latter follows by subtracting the two Hausdorff changes before minimizing over rigid motions. These are exact transfer inequalities when the physical perturbations are based on the certified moment controls. The numerical costs above leave approximately \(.00517\) in the second inequality; using computed controls as exact controls would require a separate comparison.
 
 [Three physical sections, spherical flows and finite nonconvex deformations](https://github.com/Rogerhu12/math-research-public/actions/runs/48737279768/artifacts/16498080629), archive SHA-256 8f2d853f3e49ff31001b1d07c24fcca3e2373a9ad4c33c45c228f8a65b3bbf8b.
+
+
+### Closed-surface eigenvalues of the finite physical deformations
+
+Four outer-polytope and triangular surface refinements provide an unregistered diagnostic on the three finite saddle sections. On each ray from the fixed interior center, the computation solves for its intersection with the normal parallel of the approximating polytope, then adds the actual stored saddle and donor profile on that ray. It assembles the full scalar linear finite-element stiffness and consistent mass matrices. For the finest mesh, with 1,700 core directions and 10,242 surface vertices, the six positive area-scaled eigenvalues were
+
+| Time | \(\lambda_1 A\) | \(\lambda_2 A\) | \(\lambda_3 A\) | \(\lambda_4 A\) | \(\lambda_5 A\) | \(\lambda_6 A\) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 15.3711 | 28.8972 | 37.4037 | 55.2865 | 56.9633 | 76.1909 |
+| 1/2 | 15.7538 | 28.4821 | 37.1466 | 52.6570 | 59.5997 | 76.7716 |
+| 1 | 14.2620 | 31.7411 | 37.6689 | 52.3592 | 59.4052 | 72.4703 |
+
+At fixed core resolution, the 2,562-vertex values of \(\lambda_2 A\) were 28.9242 and 31.7474 at the endpoints. A material diffeomorphism preserves the continuous spectrum, while changing the physical image can change it. The tabulated polyhedral approximations do not provide validated continuous eigenvalue intervals.
+
+The full shape derivatives of the stiffness, mass and area matrices, and the signed polyhedral Schläfli derivative for total mean curvature, gave radial directions supported away from all ten protected directions and the saddle center. Two linear equality rows preserve the individual area and mean curvature to first order in the shape step. Actual recomputation reduced the six-mode peak logarithmic discrepancies from .04873106 to .04757927 at the half phase and from .09386740 to .09370806 at the terminal phase. The derivative errors in the two independent central differences were below \(1.26\,10^{-11}\). The actual finite changes in area at the full steps were .0018001 and .0021846. Neither the first-order moment equations nor these discrete spectra establish a common metric.
+
+[Four refinements and both accepted spatial shape directions](https://github.com/Rogerhu12/math-research-public/actions/runs/48738659243/artifacts/16497704809), archive SHA-256 00bd97495bbf614581a8ced57cc4bf08c4a29b608a9da53432bf39e21041175a.

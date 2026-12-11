@@ -474,3 +474,5 @@
 - R940 已证明 [极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
 
 - [正向的全局材图和同材点上的有限物理鞍](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#an-orientation-preserving-clock-and-a-common-physical-saddle)。三相十标实导相合，独立58方向的材Jac均正。实改三张世界使同址K=−.023，九步后有限谱15.07629；174个独守卫焦过。新物的连续法管和全局共同g仍待证。
+
+- [新非凸球的无标整闭谱与空间修正](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#closed-surface-eigenvalues-of-the-finite-physical-deformations)。10,242点离散全闭面上第二特征值乘面积初28.8972、末31.7411。两真物步保两积分一阶，六模峰.0938674→.0937081；连续谱及全局同g仍缺。

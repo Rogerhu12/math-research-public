@@ -20,7 +20,7 @@
 
 [双矩滚球及真实补面](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：原球严格整管、双宏与像差，同材两标绕路排误≤.01989348。保持原两标时新初像须改>.0084，两端同材均容移动仍至少一端>.0068。[Bonnet负盘](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md)可与两总矩及正负Gauss质量同付，小片不能消全壳捷径。
 
-新.985开口卷盘已在190时胞严证D₀≤9.64、reach>.965001495、δE>.14215、两签>3.11370855/2.99303868。45对×20截面未见跨相捷径。凸母端径真不同；须实改非凸补面取得完整共同g。三相58射线全收、十标两导误<1.2e−11，Hermite角钟出现折返，正向球面流在三相实保十标二架。三张新物在同一材点K=−.023，九个径向物步后有限谱15.07629；连续厚度与同g未付。现有[完整Gram旋度原函数](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)直接用于正则盘：腰通量误差与有符号curl径积分给重配谱倒数和全图条件。[较早各路线](https://github.com/Rogerhu12/math-research-public/blob/2dfe6808fb5ac3add00764ce05928551585ddc68/topics/visible-flex-new-mechanism/HANDOFF.md)。
+新.985开口卷盘已在190时胞严证D₀≤9.64、reach>.965001495、δE>.14215、两签>3.11370855/2.99303868。45对×20截面未见跨相捷径。凸母端径真不同；须实改非凸补面取得完整共同g。三相58射线全收、十标两导误<1.2e−11，Hermite角钟出现折返，正向球面流在三相实保十标二架。三张新物在同一材点K=−.023，九个径向物步后标记谱15.07629，另有[无标闭谱](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#closed-surface-eigenvalues-of-the-finite-physical-deformations)物步降六模偏差；连续厚度与同g未付。现有[完整Gram旋度原函数](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)直接用于正则盘：腰通量误差与有符号curl径积分给重配谱倒数和全图条件。[较早各路线](https://github.com/Rogerhu12/math-research-public/blob/2dfe6808fb5ac3add00764ce05928551585ddc68/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
