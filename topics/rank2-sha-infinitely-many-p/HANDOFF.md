@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0d054ff0102f94b9ee697163fd659e1d50cc6cab
+最近读过的提交：57fcd53c6d91e6798a0ea2517a6b3bdf0c01a40d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 
 ## 新增数学结论
 
-### R2088：The original ordinary tangent in the fixed companion Tate line of a global system of quasi-canonical points
-
-保留 Serre–Tate 方向 σρ²ⁿ，原有向 CM 点经单位根稳定后给出真实全局反圆周 Kummer 系统。整局部 Iwasawa 自由秩一且参考为基，故局部商在全 Λ 准确等于原移权 Abel 商；在固定伴随 Tρ 专化，其首除法的局部值严格读原 A_p。所有 p 位的零阶矩阵由固定代数切向量的共轭给出，同时零空间连到真实 strict Selmer 和类群。[完整证明](results/R2088-the-original-ordinary-tangent-in-the-fixed-companion-tate-line-of-a-global-system-of-quasi-canonical-points.md)。
-
 ### R2089：Two angular characters of the entire ordinary table and its exact possible valuation strata
 
 对 R2080 的实际双槽表，非零必 $5\nmid ab$ 且恰一坐标的 $\sqrt{-3}$ 赋值为一或二。先用共同二倍拉回降至度 90，按三处有限 Heisenberg 空间分解中心评价，得每一方向至多两个独立角角色，赋值二的支只剩二次角色。[完整证明](results/R2089-two-angular-characters-of-the-entire-ordinary-table-and-its-exact-possible-valuation-strata.md)。
@@ -44,3 +40,7 @@
 ### R2093：Many independent finite logarithmic coefficients on the unit support of the ordinary limit form
 
 固定充分大射线素 $p$ 与任意 $k$，每个充分大区间 $[X/2,X]$ 有 $\gg X/\log^2X$ 个平方自由全分裂指标，使 $F_p[m]$ 是单位且 $U_p^k(U_p^2-1)H_p$ 的相应系数有理线性无关。对 $p^{k+2}\le(\log X)^C$ 一致；用半维筛剔惰因子，再在平面格双素上筛抽出坏分裂素的 $1/p$。[完整证明](results/R2093-many-independent-finite-logarithmic-coefficients-on-the-unit-support-of-the-ordinary-limit-form.md)。
+
+### R2094：The exact conductor of every primitive logarithmic character of the ratio of two rank-two ordinary measures
+
+两条实际秩二曲线在同一普通标记上的质量商，其物理对数在每个本原射线字符的非零性等价于八个固定 CM 元的字符和不为零。给出每一驯部的精确导子判据、全字符一致显式界和不依层的平凡字符非零值，并将两原加权首矩的有限层精度提高至 $p^{2k}$。 固定驯权六的乘子模 $p$ 为 $1501500$，故此权下首野层及全部深层的每个本原野字符在所有足够大的研究素数上均非零。[完整证明](results/R2094-the-exact-conductor-of-every-primitive-logarithmic-character-of-the-ratio-of-two-rank-two-ordinary-measures.md)。
