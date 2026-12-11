@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2006（The moving split sphere and a quotient of fixed theta jets for the original marked CM projection）**。从保留移动自变量的完整分裂素数同源恒等式构造原权的真实 CM 本征向量。完整旧环面的一维性把原单一 π144Ω_r 首系数精确化成两个固定 unary theta 导数除以同一有限 Hurwitz 范数，给出全部外分母的显式候选整数与阿基米德上界。[完整证明](results/R2006-the-moving-split-sphere-theta-eigenvector-and-the-actual-hurwitz-quotient-for-the-marked-cm-projection.md)。
+
 - **R2005（The unique local coefficients of the rank-one companion and the leading repeated inert derivative）**。在惰辅助 r 的反圆特征各阶截断上，秩一伴曲线 Q 的每个严格提升都有下一阶有限提升，其 r 处第一项 qⱼ 唯一。若此前各项全零，则原 A 的第 j+1 个完整二项导数精确等于同一 ξcₚ 乘 (−1)ʲλ^{j mod 2} 及 qⱼ 的有理行交替式。复共轭两端符号相合，未另证 cₚ 非零。[完整证明](results/R2005-the-unique-local-coefficients-of-the-rank-one-companion-and-the-leading-repeated-inert-derivative.md)。
 
 - **R2004（An integral global Selmer lift of the single anticyclotomic theta coordinate of the coefficient-225 curve）**。原 E225 单 theta 坐标在整个反圆周 Iwasawa 代数上有唯一整全局紧 Selmer 提升。固定平滑的 Robert 类被同一坐标整除，所得类的底层按原有向高度精确读出一导，其非零等价于该研究素数的整个通常主部有限。[完整证明](results/R2004-an-integral-global-selmer-lift-of-the-single-anticyclotomic-theta-coordinate-of-the-coefficient-225-curve.md)。
