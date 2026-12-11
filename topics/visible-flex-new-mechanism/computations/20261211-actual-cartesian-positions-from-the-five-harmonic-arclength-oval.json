@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.299,
+  "R": 0.30329,
   "knots": [
     0,
     0.00171,
@@ -128,7 +128,7 @@
       "focus": 0.979
     }
   ],
-  "continuation": "Verify a uniform 0.81 ppm spectral interval on both real, newly enlarged, marked disks. Four disjoint closed panel blocks cover the half-turn. Include the entire geometry and common metric.",
+  "continuation": "The newly enlarged fourth actual pair has two new physical disks. Cover their affine body interpolation on the full time interval with one enlarged tube. Preserve the .298 initial-diameter requirement after the planned area and waist corrections.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -402,7 +402,7 @@
     {
       "panels": 4096,
       "order": 12,
-      "depth": 10
+      "depth": 17
     }
   ]
 }
