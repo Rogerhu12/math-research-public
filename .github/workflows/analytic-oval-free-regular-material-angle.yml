@@ -57,11 +57,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16498534617/zip" > parent.zip
-          echo 'f6faa549b5576ecfa05e07d964bd3f5e2a2bcea0ebf6e4b233a00ed2429bfc41  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16502566377/zip" > parent.zip
+          echo '8f245f9e9f96c0fb97924eeb261ac30943f11bc204424603b37da827cbed4528  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'support-curl-1.npz' > 'annulus/support-curl-1.npz'
-          echo '9d85cb40f006eb4c2bf73e33bad6e724a4acc7d3b11c1b1bd90f8cd41c092855  annulus/support-curl-1.npz' | sha256sum -c -
+          unzip -p parent.zip 'free-angle-1.npz' > 'annulus/free-angle-1.npz'
+          echo '09109929b22b5f3def90cbc9c940007f0d95982c2f2c026105d8a2b5255128d4  annulus/free-angle-1.npz' | sha256sum -c -
       - name: Use the exact angular waist jet and actual implicit physical corrections
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_free_the_actual_material_angle_with_its_necessary_waist_jet_and_optimize_three_relative_gram_components.py' 'topics/visible-flex-new-mechanism/computations/20261211-free-regular-waist-angle-and-implicit-physical-cap.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
