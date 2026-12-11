@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Optimize v and theta motions from a clamped scalar stream on the actual area-corrected interpolation. Fit both pullback components and verify against a direct generalized eigenvalue decomposition. Separate the spline from the moving normal throughout the outer time loop.",
+  "continuation": "Optimize v and theta motions from a clamped scalar stream on the actual area-corrected interpolation. Fit both pullback components and verify against a direct generalized eigenvalue decomposition. Separate the spline from the moving normal throughout the outer time loop. Retain the angular array during final repricing, checkpoint every off-center disk.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -291,9 +291,9 @@
   ],
   "checks": [
     {
-      "body": 208,
+      "body": 320,
       "angles": 101,
-      "gauss": 8,
+      "gauss": 9,
       "shift": 0.276,
       "clocks": 5,
       "modes": 54,
@@ -303,9 +303,11 @@
         0.3125,
         0.5,
         0.0625,
-        0.75
+        0.75,
+        0.875,
+        0.1875
       ],
-      "stride": 2,
+      "stride": 4,
       "powers": [
         2,
         2,
@@ -319,7 +321,7 @@
         5,
         6
       ],
-      "steps": 16
+      "steps": 20
     }
   ]
 }
