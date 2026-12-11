@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-positive-part-second-moment-for-all-the-true-pole-phases-together**](results/R2119-a-positive-part-second-moment-for-all-the-true-pole-phases-together.md) 已证明。双零分支在每个尖点对所有射影向量同时得到带显式常数和中心的二次矩上界，任意固定比例的极点质量至少分散在常数倍 min(p²,H/(p log p)) 个不同向量及素数上。
+
+仍容许接近全部射影向量同时出现。给定高度的个别向量界和新的二次矩并未排除总质量约为 H。 辅助函数在实际点可以有零点。用到 J 直线的范数控制其重数，另在其余十一个尖点施加导数同余，再对首个非零系数使用乘积公式。
+
 [**R2119-a-single-cubic-residue-test-at-all-elliptic-contacts-in-the-deep-b2-branch**](results/R2119-a-single-cubic-residue-test-at-all-elliptic-contacts-in-the-deep-b2-branch.md) 已证明。整 B2 且 9 整除 p+1 时，若原点在 p 处的 k 非零，则 p 在所有 6p 外整除 J(J−1728) 的素数处均为局部立方。两个椭圆接触的全部深度都受检验，包括无三次亏损的素数。
 
 这仍容许 k 为零或所有接触都服从局部立方条件。在这些情况需控制更高下降或实际有理点的同时实现。 使用标记自同构在三大块内的三元组和二元组求和。继续研究零投影的中心特征以及双零分支的极点总量。
