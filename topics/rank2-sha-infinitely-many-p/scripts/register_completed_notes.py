@@ -501,6 +501,22 @@ if request.get("check_jacobi_lang") is True:
     checked.check_returncode()
     save_latest_revision("jacobi-lang-check", head, when)
 
+# Read the fixed twist source data only in this Actions job.
+if request.get("read_fixed_twist_data") is True:
+    head, when = pull()
+    check_path = TOPIC / "scripts/read_fixed_twist_data.py"
+    tracked = git("cat-file", "-t", "HEAD:" + str(check_path.relative_to(ROOT))).stdout.strip()
+    if tracked != "blob" or check_path.is_symlink():
+        raise ValueError("expected the tracked fixed-twist source reader")
+    checked = subprocess.run(["python3", str(check_path)], cwd=ROOT, text=True,
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             timeout=900)
+    print("FIXED_TWIST_SOURCE_BEGIN", flush=True)
+    print(checked.stdout, flush=True)
+    print("FIXED_TWIST_SOURCE_END", flush=True)
+    checked.check_returncode()
+    save_latest_revision("fixed-twist-source-read", head, when)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
