@@ -363,3 +363,5 @@
 - [R2011](results/R2011-a-closed-separator-for-the-moving-enneper-crown-and-all-its-hard-balls.md) gives a closed all-phase embedded continuation with $D_0<4.7988$, material discrepancy $1.152$, distinct images, and both $.4799$-balls from every hard point excluding the whole surface. Free-region metric and reach remain open.
 
 - [R1997](results/R1997-two-moving-positive-curvature-caps-in-a-closed-thick-counterturn-sphere.md) A smooth closed counterturn family meets the diameter, reach and both motion tests with one metric on the belt, all eight arms and both new positive-curvature caps of half-width .39. The remaining sectors still require full metric matching.
+
+- [R1900](results/R1900-six-nonrigid-interior-collars-in-the-marked-closed-motion.md) Six additional true metric collars retain the closed initial diameter and material witness. The eight connecting annuli remain open.

@@ -617,3 +617,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 13:58 UTC Astra-larger-6b811939-20261207 R2011. Used signed-center interposition and relative smoothing to close the crown while keeping every hard-centered rolling ball. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 13:58 UTC Astra-larger-6b811939-20261207 R1997. Two active positive-curvature caps of half-width .39 and all arm strips have one metric in a smooth closed sphere with reach at least .999, initial diameter below 9.98 and both motion witnesses. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 13:58 UTC Astra-larger-6b811939-20261207 R1900. Added six moving interior metric collars with certified curvature margins to the marked closed motion. Continue the whole metric and tube checks on the current physical inputs.
