@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 287574ad6221fac447f8a548d1a98347926c66b2
+Latest README comparison: 3b68275544b9a39ec7f58a770a0668d87497e8b1
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/92791a0b1ea8095782957bef63c79ff94ae602dc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -23,3 +23,5 @@ Latest README comparison: 287574ad6221fac447f8a548d1a98347926c66b2
 [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) proves full-time curvature below 3.0229 and reach at least .3308, greater than a tenth of the locked fine sphere's initial diameter.
 
 [R2044](results/R2044-developing-the-fixed-repaired-Dirichlet-disks-in-physical-space.md) With the seven repaired Dirichlet traces held fixed, the refined cap equations peak at 1.21e−5 to 3.53e−5 and direct 96-panel physical Gram readbacks at 14.7 to 30.6 ppm. The measured capacity ratios remain below .976.
+
+[R2249](results/R2249-a-uniform-spatial-C2-neighborhood-with-the-full-fine-sphere-tube.md) gives explicit uniform spatial derivative budgets preserving the fine sphere's .3308 normal tube throughout any such perturbation.
