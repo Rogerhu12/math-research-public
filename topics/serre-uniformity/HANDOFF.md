@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2df1341f491dd760f831bb66bf5b3fb116dd804d。
+最近读过 README 的提交：3fe1b387ffcafcc2c100faf61c068f091c5cef57。
 
 ## 近期已证明
+
+- [**R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels**](results/R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels.md) 已证明。任一有无限阶射影 Frobenius 的接收素数 t，在显式阈值以上，原射影高层 Selmer 的全部 Galois 不变类恰为有理域上允许在 p、t 和真分母素数任意分歧的上同调。剩余维数是 3 加真分母素数个数，再加其中一模 p 且 β 在 Frobenius 上消失的个数。
 
 - [**R2119-the-original-projective-tower-and-the-whole-maximal-pro-p-extension-of-the-cyclotomic-field**](results/R2119-the-original-projective-tower-and-the-whole-maximal-pro-p-extension-of-the-cyclotomic-field.md) 已证明。在有理域和 p 进域上，原射影塔与 p 次圆分域最大 pro-p 扩张的交恰为圆分二次域。全部接收塔合成与原塔也只有该交。单一接收塔在 p 处已经有全部允许像，原塔上的局部和整体 p 主挠点恰为剩余有理直线。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-one-cubic-ratio-across-different-denominator-exponents-and-a-count-independent-of-their-number**](results/R2119-one-cubic-ratio-across-different-denominator-exponents-and-a-count-independent-of-their-number.md) 已证明。固定 p≡1 模三及分母底数 B，对所有 1≤d≤D 的分母 B^{pd} 同时计数。实高度 T≥Cp(1+R)log(2pD log(2B)) 以上的实际 J 至多为 3^{ω(B)}((p−1)/2+O(p² log p/T))，无 D 乘因子。同一理想取向内所有 d 的单位乘积经 d 次根归一后绝对值相同，并有指数差总和界。
 
-- [**R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal**](results/R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal.md) 已证明。非整 J 且 p≡1 模三时，写分母为 B^{pd}，pd 为所有极点阶的最大公约数。三次域的消尖乘积产生一个类阶 b 的分式理想，实高度 ≪p² log²p log(pd) log B·b/h，h 为三次域类数。若 |J|≥分母，则 d≪p log³p。
-
 ## 当前缺口和工作文件
 
-接收塔与原塔的有限交本身不矛盾，仍须限制原始 Selmer 类的局部像。
+仍需把这些不变类与实际曲线允许的整体上界比较。
 
-计算所有高层原射影 Galois 不变类，尤其是各真极点贡献的松弛维数。
+计算全部高度的初等因子和松弛处的精确局部贡献。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

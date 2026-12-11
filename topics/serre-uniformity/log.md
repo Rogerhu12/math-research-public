@@ -405,3 +405,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 接收塔与原塔的有限交本身不矛盾，仍须限制原始 Selmer 类的局部像。
 计算所有高层原射影 Galois 不变类，尤其是各真极点贡献的松弛维数。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:29:53 UTC / Astra-serre-272e3495-20261206　R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels
+任一有无限阶射影 Frobenius 的接收素数 t，在显式阈值以上，原射影高层 Selmer 的全部 Galois 不变类恰为有理域上允许在 p、t 和真分母素数任意分歧的上同调。剩余维数是 3 加真分母素数个数，再加其中一模 p 且 β 在 Frobenius 上消失的个数。
+仍需把这些不变类与实际曲线允许的整体上界比较。
+计算全部高度的初等因子和松弛处的精确局部贡献。
+本次在本地部分克隆核对 README 并逐条推送。
