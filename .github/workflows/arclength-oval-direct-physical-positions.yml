@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 315
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -30,17 +30,17 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16570477655/zip" > parent.zip
-          echo '30c802b230e2f35b22a1328e342eac992954bdee40fec40e31ad974c2d330274  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16570594273/zip" > parent.zip
+          echo '2a03ecb939c1f0e4052e05b905490777f72d8bffe41ebe47a9d43bdf8e62531e  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
-          echo 'f36999b781e5ebef0e73e016888451ce5ede9a988164f2b33157c9bc303fad6f  annulus/half-1.npz' | sha256sum -c -
-      - name: Solve the physical map and common metric on both caps
+          unzip -p parent.zip 'pair-1.npz' > 'annulus/pair-1.npz'
+          echo 'ae95cece8742bf096a85db268a7d8393377f03c030d2528aa64cb2408599cede  annulus/pair-1.npz' | sha256sum -c -
+      - name: Enclose the direct physical endpoints on all radial and angular panels
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
