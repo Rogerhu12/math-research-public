@@ -396,3 +396,5 @@
 - R940 已证明 [固定口全时法球](results/R940-the-annulus-with-all-junctions-fixed-has-global-balls-on-the-entire-time-interval.md) 全时嵌入与双向.914球已证，保带的达标闭补须D₀>8.9058；先保D₀<9.14。
 
 - [滚盘上的法高与三分量共架偏移](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)分类了连续相角的局部精确共度量。一般逐相法高在采到非零曲率处只能产生平度量；固定共架偏移在非零法高处分支要求 $\kappa(s)=K/(1+\gamma^2s^2)$。允许真正时变的切向与法向分量仍可改变补域。
+
+- R940 已证明 [十六块真补域](results/R940-sixteen-independently-signed-nonflat-additions-to-the-fixed-junction-roll-have-whole-time-normal-balls.md) 每块独立选正或负K，全时同g，最大新增深.66，12070时胞整域双球.907；仍余两条整边。
