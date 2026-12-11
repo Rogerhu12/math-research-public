@@ -97,16 +97,16 @@ def entire(A,B,sub):
 
 def geometry(F,r,fun):
     X=F[:,0];T=F[:,1:3];N=np.cross(T[:,0],T[:,1]);area=np.linalg.norm(N,axis=1)
-    if np.min(area)<=1e-10:return float('inf')
+    if np.min(area)<=1e-10:return np.full(3,np.inf)
     N=N/area[:,None];G=T@T.swapaxes(1,2);L=np.linalg.inv(np.linalg.cholesky(G))
     b=np.einsum('pik,pk->pi',F[:,[3,4,4,5]],N).reshape(-1,2,2)
     k=float(np.max(np.abs(np.linalg.eigvalsh(L@b@L.swapaxes(1,2)))))
     best=np.empty((len(X),2));idx=np.empty((len(X),2),dtype=np.int32)
     fun(len(X),np.ascontiguousarray(X),np.ascontiguousarray(N),best,idx)
     D=X[idx]-X[:,None];square=np.einsum('pib,pib->pi',D,D)
-    if np.min(square)<=0:return float('inf')
-    chord=np.max(abs(2*np.einsum('pb,pib->pi',N,D)/square))
-    return float(r*max(k,chord))
+    if np.min(square)<=0:return np.full(3,np.inf)
+    chord=2*np.einsum('pb,pib->pi',N,D)/square
+    return r*np.array([k,np.max(-chord),np.max(chord)])
 
 
 def best(incoming,n):
@@ -129,14 +129,16 @@ def best(incoming,n):
 def main():
     from scipy.spatial.transform import Rotation
     from flint import arb
+    from affine_conformal_rows import Periods
     ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     K,ts,g,layers,ref,ep,spots,old=restore(p)
     with np.load(p/'true_controls_and_directions_after_the_accepted_ninth_torus_mixture.npz') as a:
         q=a['held_material'].copy();held=a['held_time'].copy();gt=a['geometry_time'].copy()
     A=fit.Basis(fit.points((97,109),.437),*fit.SH,1)
     qg=fit.unique_rows(np.vstack((g['BG'].x,fit.points((45,53),.591),spots[:,1:3],fit.points((61,67),.749))))
-    pool=np.vstack((q,qg))
-    qi=np.arange(len(q));gi=len(q)+np.arange(len(qg))
+    hshape=(31,35);qh=fit.points(hshape)
+    pool=np.vstack((q,qg,qh))
+    qi=np.arange(len(q));gi=len(q)+np.arange(len(qg));hi=len(q)+len(qg)+np.arange(len(qh))
     L=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
     cand=np.unique(np.r_[np.linspace(0,len(ts)-1,49).astype(int),[np.argmin(abs(ts-t)) for t in np.linspace(0,1,33)],
                          0,1,2,3,4,7,12,23,32,64,140,164,168,192,193,194,292,len(ts)-1])
@@ -166,10 +168,11 @@ def main():
                 lo,_,_=entire(a,b@R,4)
                 e=dict(i=i,j=j,q=ticks.tolist(),cost=lo,lower=lo,full=False,geometry=None)
                 incoming[j].append((len(edges),e));edges.append(e)
-    S['edges']=len(edges);save()
+    S['edges']=len(edges);S['exact_endpoint_sampled_sides']=[extremes(white[0]).tolist(),extremes(white[-1]).tolist()];save()
     best_seen=base
     for epoch in range(50):
         lower,path=best(incoming,n)
+        S['last_finite_graph_lower']=float(lower) if np.isfinite(lower) else None
         if not path:break
         if lower>=best_seen-1e-7:break
         r=dict(round=epoch,path=path,lower=lower);S['rounds'].append(r)
@@ -200,13 +203,13 @@ def main():
             f,h=jets[i][gi],jets[j][gi]@R
             # The physical chords use this C2 temporal reparameterization at every junction.
             clock=np.unique(np.r_[np.linspace(0.,1.,11),(gt[(gt>=tt[i])&(gt<=tt[j])]-tt[i])/(tt[j]-tt[i])])
-            geom=0.
+            geom=np.zeros(3)
             for u in clock:
                 v=u**3*(10.-15.*u+6.*u*u)
-                geom=max(geom,geometry((1-v)*f+v*h,radius,g['fun']))
-                if geom>=1.:break
-            e['geometry']=geom
-            if geom>=1.:e['cost']=np.inf
+                geom=np.maximum(geom,geometry((1-v)*f+v*h,radius,g['fun']))
+                if max(geom)>=1.:break
+            e['geometry']=float(max(geom));e['geometric_sides']=geom.tolist()
+            if e['geometry']>=1.:e['cost']=np.inf
         if any(edges[k]['geometry']>=1 for k in path):
             r['geometric_exclusions']=[k for k in path if edges[k]['geometry']>=1];save();continue
         r['physical_upper']=bound
@@ -215,6 +218,17 @@ def main():
         S.update(selected=True,peak_interval=[max(edges[k]['lower'] for k in path),bound],
                  geometry_peak=max(edges[k]['geometry'] for k in path),pose_edges=rows)
         raw_save.update(pose_edges=np.array(rows,dtype=np.int64));save()
+        hmax=0.;area=[];Hstar=ref.period(hshape)
+        for k in path:
+            e=edges[k];i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
+            f,h=jets[i][hi,1:3],jets[j][hi,1:3]@R
+            for u in (0.,.25,.5,.75,1.):
+                T=(1.-u)*f+u*h
+                H=Periods(T.reshape(*hshape,2,3))
+                hmax=max(hmax,float(fit.distances(H.H[None],Hstar)[0]))
+                area.append(float(H.density.mean()))
+        S['geometric_sides']=np.max([edges[k]['geometric_sides'] for k in path],axis=0).tolist()
+        S['marked_H_peak']=hmax;S['area_ratio_window']=[min(area)/area[0],max(area)/area[0]];save()
         if bound-lower<1e-6:break
     S['finished']=True;save()
     print('whole straight physical sections in proper relative poses', {k:S.get(k) for k in
