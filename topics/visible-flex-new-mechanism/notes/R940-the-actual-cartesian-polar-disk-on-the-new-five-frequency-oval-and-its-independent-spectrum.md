@@ -326,3 +326,30 @@ The coarse and fine grids have respectively 352 and 640 physical angles per half
 |initial|fine|2.128e−4|4.19645|9.44e−13|1.67e−12|
 
 With fixed initial area the fine vertical scale ranges from .99999999335 to 1.01097494. The largest sampled absolute change of the mean angular connection is below $6.0\cdot10^{-10}$, while $\max\lvert b\rvert=1.84101$ and $\max(\max(H,1/H)-1)=1.17575$ in the two-field test. Both fine grids put their Gram peak at $t=23/48$, $v=.0025286740$, $\phi=2.75532135$. The second has eigenvalues .1924390 and 5.1964509 there. The cancellation in area is real, but the forced angular derivative at very small positive radius from the waist costs much more than the endpoint tolerance. This favors moving radial labels with the angle and changing the physical middle. These are sampled residuals for explicit registrations, with no lower bound on other paths.
+
+## Actual area transport with varying radii and one clamped transfer per frequency
+
+Keep the third physical pair, the initial metric, the physical area and perimeter corrections and the same waist lift as in the [fixed-area test](#fixed-initial-density-on-the-third-pair-and-the-cost-of-keeping-latitude-circles). Use [two triangular maps](../results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) with $e=LC(1-v)E$, $a=LC(1-v)q_0$, $b=LC(1-r)q_t$. Put $x=1-v$, $\gamma=\pi t/2$, and write $s$ for the corrected waist speed divided by $C$. The first choice is
+$$
+ A=q_0(v,\theta-\gamma)+x^3(1+4v)(s-1),\quad
+ E=A+140v^3 x^2 \int_0^1(1-u)(q_t(u,\theta)-A(u,\theta))\,du .
+$$
+It has both exact marginals since $140\int v^3x^3\,dv=1$ over the unit interval and the correction in the second term has zero angular mean. At the waist $E=E_v=s$ and at the pole its difference from the shifted $q_0$ is $O(x^2)$. Positivity for this specific choice is monitored numerically. An interior ray inversion and the full chain rule are required. [script](https://github.com/Rogerhu12/math-research-public/blob/3bbf12d6976a22f1191f1b0100cb517b207e5687/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/3bbf12d6976a22f1191f1b0100cb517b207e5687/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48870697417 uses this prescription. Archive 16566083930 SHA-256 c16655cd0d096f7165d40d3d7b58d54deba94f8b185909c6d6e92f6e8440a4d6. equal-0.json SHA-256 e9408bd35f76ec8b815c6b1846160fa686253e7d5192f5434752dbb031cb3174, equal-1.json SHA-256 b559b2beccf17816bcf092f05b76cc7986104484b052b04e23498bd252d2bf11.
+
+In [script](https://github.com/Rogerhu12/math-research-public/blob/533955897c6e2284fb5050401133c998ba559c75/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/533955897c6e2284fb5050401133c998ba559c75/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48871250858 add $f_v/x$ to $E$. For each nonzero frequency $m=2,4,\dots,120$, use a complex quintic spline $f$ vanishing to orders three and four at the waist and pole. If $I=\int_0^v (1-u)(E-q_t)\,du$ before the addition, minimize the squared norms, with weight $x\,dv$, of the corresponding Fourier coefficients of
+$$
+ \frac{mL}{Cx^2}(I+f),\quad
+ \frac{Cx}{mL}\partial_v(E-q_0(v,\theta-\gamma)+f_v/x),\quad
+ d(E-q_t+f_v/x).
+$$
+The two constraints and the endpoint jets are unchanged. This quadratic proxy selects a transfer only. The table uses actual pullback eigenvalues relative to the initial form. Archive 16567947900 SHA-256 fdc41db647da69d1aaf0772f73114ec7211e73a9126b96d89752f5aa67d04920. equal-0.json SHA-256 54d8e92273a33152cab5e6ea16e9af06350ac5dc5a11e6ad7afae646f3e9c20d, equal-1.json SHA-256 dc4da8ae9e0c15116f6f466606cb22b51e69d68d3565abca40e0d5d297fd708e, equal-2.json SHA-256 66d3b921a19b6ca3969dd91652ee3e16e687614671d754008c2fe8b1cd6a08a9.
+
+|transfer|times|full peak|peak for $v<.025$|end peak|maximum absolute relative density error|
+|---|---:|---:|---:|---:|---:|
+|none|17|2.02002|.23647|2.485e−6|1.46e−6|
+|none|33|2.05064|.23214|3.449e−6|1.49e−9|
+|$d=.2$|17|.65421|.60228|1.845e−6|1.37e−6|
+|$d=1.5$|33|.92899|.53078|3.909e−6|1.08e−10|
+|$d=4$|17|1.33820|.67785|1.868e−6|1.25e−6|
+
+The 17-time grid uses 352 angular samples per half-turn, 8 radial nodes per span and 137 staggered material angles. The 33-time grid uses 640, 12 and 257. The smallest sampled $E$ exceeds .895. Freeing radii moves the largest defect from the seam collar into the disk. The transfer reduces the full peak at the expense of that collar. A correction using both actual metric components is needed. None of the measurements bounds the best possible registration or demonstrates convergence.
