@@ -359,3 +359,5 @@
 - [R2007](results/R2007-the-moving-enneper-crown-with-a-free-cartesian-complement.md) records two complete whole-body fits on the moving Enneper disk and crown, including independent large Gram, curvature and rolling errors.
 
 - [R2078](results/R2078-the-nonlinear-angular-correction-on-the-verified-symmetric-motion.md) The symmetric R2074 input admits the exact nonlinear angular correction, with both global displacements and a thick isometric waist belt of width .2. The other two shoulder entries remain.
+
+- [R2011](results/R2011-a-closed-separator-for-the-moving-enneper-crown-and-all-its-hard-balls.md) gives a closed all-phase embedded continuation with $D_0<4.7988$, material discrepancy $1.152$, distinct images, and both $.4799$-balls from every hard point excluding the whole surface. Free-region metric and reach remain open.
