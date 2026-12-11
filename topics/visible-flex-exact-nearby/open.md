@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[一份共同静态源的三线矩全频率判据](results/R634-a-radial-moment-test-for-one-common-source-on-the-real-rulings.md)真余量尚需满足全矩和两端的非线性限制。
+
 [两实平肩的整圈直母线及共同曲率作用](results/R634-common-curvature-and-the-whole-circle-rulings-at-the-two-material-ends.md)须把共同线矩、固定开握和两端实际接合联立。
 
 [Hu 真圆盘直接安装的有限振幅充分判据](results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md)还未给出同一许可参数满足五项。

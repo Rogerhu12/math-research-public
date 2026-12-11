@@ -282,3 +282,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [Hu 真圆盘直接安装的有限振幅充分判据](results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md)还未给出同一许可参数满足五项。
 
 [两实平肩的整圈直母线及共同曲率作用](results/R634-common-curvature-and-the-whole-circle-rulings-at-the-two-material-ends.md)须把共同线矩、固定开握和两端实际接合联立。
+
+[一份共同静态源的三线矩全频率判据](results/R634-a-radial-moment-test-for-one-common-source-on-the-real-rulings.md)真余量尚需满足全矩和两端的非线性限制。

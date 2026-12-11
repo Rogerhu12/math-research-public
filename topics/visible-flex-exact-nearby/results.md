@@ -349,3 +349,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 Hu 真圆盘直接安装的有限振幅充分判据](results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md)，给出同一参数的五个充分数值条件，若成立则整像位移>.1127、D<2.225、法管半径≥.067，握径≥2。
 
 - **已证明** [R634 两实平肩的整圈直母线及共同曲率作用](results/R634-common-curvature-and-the-whole-circle-rulings-at-the-two-material-ends.md)，三重旋转下母线可全圈横截变化，单成员两个真线矩可由共同平锥内的紧支度量变化有界反演。
+
+- **已证明** [R634 一份共同静态源的三线矩全频率判据](results/R634-a-radial-moment-test-for-one-common-source-on-the-real-rulings.md)，从实际直母线和斜率写出三组实核，全部角模与解析参数矩共享同一组半径矩。
