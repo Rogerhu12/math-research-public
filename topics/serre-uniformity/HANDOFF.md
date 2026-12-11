@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：6bf780966db5480d49f9d63391a8a49e9bf2b841。
+最近读过 README 的提交：e778307b3af26f9abd28c993c373621d2f99ed48。
 
 ## 近期已证明
+
+- **R2119-archimedean-proximity-to-a-marked-cm-graph-in-the-rectangular-determinant**（已证明）：[完整证明](results/R2119-archimedean-proximity-to-a-marked-cm-graph-in-the-rectangular-determinant.md)。将指定范数 m 的可提升深度估计扩展到复周期，允许与所有有限处同时求和。复处只计同一 Cartan 标架对齐的 CM 点，不对其余 CM 点作断言。
 
 - **R2119-a-five-sixths-radical-bound-at-heights-above-p-log-p**（已证明）：[完整证明](results/R2119-a-five-sixths-radical-bound-at-heights-above-p-log-p.md)。无条件证明原三元组 A=J·B、T=A−1728B 的 log rad(1728ABT)≤5H/6+O(H/p+√(p(H+1)log p)+p log p)。若高度超过 p log p 一个趋于无穷的倍数，则质量至少 6/5−o(1)。给出分子和 T 的完整指数缺陷与分母因子分解。
 
@@ -20,12 +22,10 @@
 
 - **R2119-a-uniform-square-root-saving-in-the-primitive-cm-direction-by-comparing-two-neighbor-primes**（已证明）：[完整证明](results/R2119-a-uniform-square-root-saving-in-the-primitive-cm-direction-by-comparing-two-neighbor-primes.md)。对任意原始虚二次方向范数 m，两种迹合计的接触标签数一致为 Oε(p m^{-1/2+ε})。因此 q≥p^δ 若覆盖固定正比例，来自一个绝对有界判别式的阶。证明比较同余的两个邻格算子，消去全部旋量特征。
 
-- **R2119-one-small-quadratic-direction-controls-all-dense-simultaneous-contacts**（已证明）：[完整证明](results/R2119-one-small-quadratic-direction-controls-all-dense-simultaneous-contacts.md)。在 q≥5 的任意潜在好素数，除至多 Oε(p^{1+ε}/√q) 个标签外，两种迹的分解全由同一虚二次方向解释。该方向范数 m 再给 Oε(p^{1+ε}/√m) 个标签的上界。
-
 ## 当前缺口和工作文件
 
-高质量三元组的存在本身尚无无条件矛盾。要利用 p 次分母、实际域或标架限制进一步排除，并兼顾 H=O(p log p)。
+还需证明很多退化的图在复处确实靠近同一个对齐 CM 周期，且排除图商在 Siegel 尖点的集中。
 
-寻找能直接作用于真实 A、T 的第二个独立高度输入，将局部失配或额外三元组放在同一框架内。
+用最短周期和约化后非对角元估计，逐个控制两种 theta 截面的复数绝对值。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
