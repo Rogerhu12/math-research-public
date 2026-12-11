@@ -183,3 +183,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.688.** [A polynomial lower bound on the product of the distinct primes needed by rotation differences](results/R57-688.md). 若原多项式的N阶截断由任意正阶旋转差分表示，且输入只在固定坏素数及旋转所用素数处容许分母，则旋转中不同分裂素数的乘积R至少是N的固定正幂。当R≤N^η时额外共同分母对数至少为常数乘Q^(−ω(R)) N log N。
 
 - **R57.689.** [A sharp tail bound across inert primes for the denominators of one rational Euler primitive](results/R57-689.md). 保留z中4m倍次得到一个有理系数表。在每个惰性p取m=(p+1)/4。若G1失败，两行所有Y以上匹配分母的对数都至多(2+o(1))N/Y，且有完整剩余增长公式。单个有限原主部带来的增长率为4p log p/(p²−1)。
+
+- **R57.690.** [One rational rotation average for an entire interval of inert primes](results/R57-690.md). 为整段Y到2Y的惰性素数构造同一个有理旋转平均，独立于截断阶N，角度数O(Y²/log Y)。若G1失败，平均后两行区间分母对数都至多(1+o(1))N/Y。未平均时原函数分母对数无条件至少2N log N−O(N)。
