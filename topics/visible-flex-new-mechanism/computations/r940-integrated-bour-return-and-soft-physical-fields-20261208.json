@@ -1,5 +1,5 @@
 {
- "entry": "mix_the_actual_physical_nodes_and_equal_scale_arcs.py",
+ "entry": "unmarked_harmonic_orbits_on_the_actual_torus_subpaths.py",
  "programs": {
   "continue_from_the_accepted_three_sixteenths.py": [
    "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1393,390 +1393,178 @@
    "@/r940_replace_intervals_of_the_actual_registered_torus_by_dyadic_chords_between_nonadjacent_unchanged_physical_sections.py",
    "fe3bc7daa3255f5be1be23f6e5ca442959a45b8d"
   ],
-  "selected_physical_section_graph_input.py": [
-   "topics/visible-flex-new-mechanism/computations/r940-selected-genuine-physical-chord-of-the-returned-registered-world-20261211.py",
-   "a594edb7408db29f4b0b07feee3faec11a7bcd25"
+  "selected_slab_parent.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-exact-integer-knots-of-returned-full-temporal-box-and-coupled-harmonic-field-20261211.py",
+   "15bf520dfa293a1cef0a3c4a363cb024118de2ab"
   ],
-  "actual_complete_physical_section_graph.py": [
-   "@/r940_align_the_actual_registered_torus_sections_before_straight_physical_interpolation_and_test_the_whole_time_metric.py",
-   "987fe231990b75725127ae7f646341bf4151c781"
+  "finite_physical_knot_graph.py": [
+   "@/r940_select_true_integer_world_and_material_updates_knot_by_knot_on_the_closed_torus_with_a_single_frozen_metric.py",
+   "f2b05f59077584e18eb98e5f2e806d4cce5c0f06"
   ],
-  "released_affine_harmonic_endpoints.py": [
-   "@/r940_choose_released_raw_torus_endpoint_affinities_by_both_marked_harmonic_derivatives_and_full_finite_section_prices.py",
-   "1094610486523bbdd3c43c11af3b2dd2af76054e"
+  "complete_geometry_second_one_thirty_second.py": [
+   "@/r940_enclose_the_marked_witnesses_and_all_space_time_normal_tests_of_the_second_accepted_one_thirty_second_torus.py",
+   "80a83ee9120f95ffc8cb44ab7460521654fa5e8c"
   ],
-  "simultaneous_physical_edge_rotations.py": [
-   "@/r940_select_real_rotations_of_a_physical_torus_chord_by_a_shared_tangent_correction_and_both_signed_endpoint_margins.py",
-   "ce59b7335112077f1eb45c00d3d670faf2c8d9da"
-  ],
-  "section_edge_polynomials.py": [
-   "@/r940_price_the_complete_time_span_of_a_physical_torus_edge_at_its_registered_material_sites_by_directed_bernstein_polynomials.py",
-   "558ff1afa246816dc39e43e5d337f403b8d0a690"
-  ],
-  "positive_area_edge_scale.py": [
-   "@/r940_enclose_the_time_dependent_area_scale_of_a_real_physical_torus_chord_from_its_three_normal_vector_controls.py",
-   "ff49e4d2485dc27d2f7fd2e71f8965be224f55ea"
-  ],
-  "continuous_scales_on_the_section_graph.py": [
-   "@/r940_eliminate_continuous_world_scale_at_every_knot_of_the_actual_registered_torus_section_graph.py",
-   "bfa2ee0e481acdb0fa1ef68126654ed1692399be"
-  ],
-  "directed_registered_section_jets.py": [
-   "@/r940_enclose_all_six_spatial_jets_of_a_marked_equal_area_torus_section_after_its_ordered_material_shears.py",
-   "02f0272386c9361e98c8e1c0a89233fdc998c8d7"
-  ],
-  "true_registered_section_edge_boxes.py": [
-   "@/r940_cover_actual_material_rectangles_at_the_tight_focal_and_ordered_feet_of_one_retained_physical_torus_edge.py",
-   "a63fc7ca7ff413aaa6d125a37a87b9d0846645d6"
-  ],
-  "selected_complete_physical_section_graph.py": [
-   "topics/visible-flex-new-mechanism/computations/r940-selected-registered-physical-sections-with-their-common-scale-ports-20261211.py",
-   "b88376c224c85519fefa205c79e3144d405fc87b"
-  ],
-  "quadratic_section_tensor_window.py": [
-   "@/r940_enclose_the_entire_metric_of_a_curved_world_interpolation_through_three_genuine_registered_torus_sections.py",
-   "d01171cb8fe5ec647a15ec434719681b96db0ace"
+  "registered_world_fourier_correction_on_the_closed_second_torus.py": [
+   "@/r940_move_the_proved_second_registered_torus_by_integrable_world_fields_against_its_own_initial_metric.py",
+   "0b98205b176ec15b0de883d373bc7a709f7c7dd4"
   ],
   "physical_fourier_bend_fields.py": [
    "@/r940_move_the_interior_of_a_physical_torus_arc_by_integrable_three_dimensional_fields_and_both_marked_energy_loads.py",
    "69126bdacdcf3d214f4a23f083e6d1250e5b6d45"
   ],
-  "curved_registered_physical_torus_sections.py": [
-   "@/r940_join_three_registered_physical_sections_by_curved_world_arcs_with_shared_interior_scales.py",
-   "ba4a63c29e3d454f05428e87cbc1fbc0bc6070d9"
+  "selected_closed_second_world.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-certified-second-accepted-torus-for-registered-world-Fourier-corrections-20261211.py",
+   "6476395b199f76eb63b2dca89e2d6c56d16a7c93"
   ],
-  "selected_attained_curved_physical_movie.py": [
-   "topics/visible-flex-new-mechanism/computations/r940-attained-curved-torus-for-the-shared-physical-vertex-correction-20261211.py",
-   "f535799e49c53a8d0e4432924131432803c04de8"
+  "convex_registered_time_mixtures.py": [
+   "@/r940_mix_two_integrable_fields_on_the_registered_torus_with_convex_metric_focal_and_two_point_windows_at_each_time.py",
+   "2d541d9999678d85d0bc1bc60be0c3520b6c81e8"
   ],
-  "update_shared_actual_curved_vertices.py": [
-   "@/r940_move_shared_physical_arc_vertices_and_the_initial_similarity_on_the_attained_curved_closed_torus.py",
-   "5c771101cb19803c2cca8ab48344c3d979e795c9"
+  "localized_confirmed_marked_class_on_original_integer_spline.py": [
+   "@/r940_change_the_raw_integer_torus_near_its_largest_directed_marked_energy_with_180_world_fields_and_unchanged_endpoints.py",
+   "d9c9e619381e4b675ba8417f3a7abef0b83be3e4"
   ],
-  "selected_shared_physical_node_fields.py": [
-   "topics/visible-flex-new-mechanism/computations/r940-actual-coupled-curved-torus-node-fields-for-joint-clock-and-world-mixtures-20261211.py",
-   "bf8d150f80c80da4fb3ae1bf37a1da9576529981"
+  "selected_actual_local_marked_torus.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-returned-true-integer-world-of-the-separated-marked-torus-class-20261211.py",
+   "d61f95b052d8b914a2b67605e04d1e6944ee5075"
   ],
-  "mix_the_actual_physical_nodes_and_equal_scale_arcs.py": [
-   "@/r940_couple_the_two_real_shared_vertex_world_fields_and_every_physical_scale_node_on_the_attained_curved_torus.py",
-   "942f96b6d2f5d61500a9855d854072dd3bc88328"
+  "cover_the_modified_local_marked_integer_torus_slabs.py": [
+   "@/r940_verify_only_the_changed_continuous_time_slabs_after_the_localized_integer_torus_period_response.py",
+   "334ccb61132fa89cd6a23c7d4596fe4fa8cae658"
+  ],
+  "resolve_the_late_localized_marked_torus_focal_addresses.py": [
+   "@/r940_refine_the_22242_actual_late_torus_focal_addresses_without_rechecking_the_unchanged_initial_face_or_the_other_slabs.py",
+   "34ad515ffe03eeaf900fd6b84d4c1edf44d7af20"
+  ],
+  "join_two_certified_physical_torus_changes_at_an_actual_bridge.py": [
+   "@/r940_join_the_separated_true_tensor_and_marked_period_improvements_by_proving_a_new_integer_torus_bridge.py",
+   "23b1b1457a90be7298dc30f3d24a1b85c3d15c51"
+  ],
+  "portable_registered_integer_world.py": [
+   "@/r940_reopen_the_full_registered_torus_world_and_all_material_layers_from_one_numeric_archive.py",
+   "c5d356556c4cd39f8aa1ea3593c9c95e917df1a9"
+  ],
+  "selected_confirmed_torus_splices.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-confirmed-period-torus-parents-for-one-short-geometric-bridge-20261211.py",
+   "f37a83a4a9441b263bc2be6096653803d9a4384c"
+  ],
+  "selected_proved_spliced_world.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-actual-certified-registered-torus-bridge-for-three-endings-20261211.py",
+   "c584c267509c3b9383e0ec2895d7ee8081e0bb37"
+  ],
+  "combine_three_proved_torus_endings_with_the_same_marked_raw_bridge.py": [
+   "@/r940_join_two_certified_endings_to_the_true_closed_marked_torus_bridge_and_reprice_one_registered_tensor.py",
+   "7709b72eb01867b3732f343e05af34a5f10a14c1"
+  ],
+  "cubic_pole_registered_torus.py": [
+   "@/r940_evaluate_the_registered_integer_torus_from_its_saved_spatial_clock_and_two_true_conformal_pole_clocks.py",
+   "44751909bfc8dff517ea2b4a94b4355b7a3461ad"
+  ],
+  "four_true_torus_periods.py": [
+   "@/r940_bound_one_common_marked_metric_from_four_true_torus_sections_with_their_reused_directed_energy_integrals.py",
+   "73b7f307818a6769bd990043ae8cfa6b13c6e862"
+  ],
+  "selected_parent_for_terminal_marked_world.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-actual-terminal-window-independent-of-the-interior-marked-torus-change-20261211.py",
+   "3a5d1cd4074d87aaf11d9a073a6a7c0070f49fa3"
+  ],
+  "finite_conformal_gram_and_area_window.py": [
+   "@/r940_enclose_the_full_gram_and_total_area_of_finite_integer_torus_changes_after_the_true_conformal_world_map.py",
+   "18a97e9dc0939cec6b878042a671050221638081"
+  ],
+  "change_the_terminal_marked_class_of_the_actual_integer_torus.py": [
+   "@/r940_change_the_real_terminal_marked_class_of_the_integer_torus_preserving_the_saved_two_motion_signs.py",
+   "359e985b46bf298760b16a694140948ee2eb529f"
+  ],
+  "selected_previous_terminal_torus.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-actual-new-terminal-marked-torus-bounds-and-integer-section-20261211.py",
+   "1560ea95d76baefd7ab1395f78d090e773413330"
+  ],
+  "finite_joint_pole_area_window.py": [
+   "@/r940_bound_simultaneous_changes_of_the_true_torus_world_and_its_conformal_pole_by_convex_gram_and_area_windows.py",
+   "2c08c9527f92f3bce408633fc4f4a421254779fb"
+  ],
+  "joint_physical_lattice_and_conformal_pole_terminal_torus.py": [
+   "@/r940_move_the_actual_terminal_integer_torus_and_its_conformal_pole_together_on_the_original_fixed_initial_metric.py",
+   "de80e2d88e3220a3892ab0a6c280ede2dcc760cc"
+  ],
+  "actual_raw_and_pole_terminal_response.py": [
+   "@/r940_move_the_actual_terminal_integer_torus_and_its_conformal_pole_together_on_the_original_fixed_initial_metric.py",
+   "de80e2d88e3220a3892ab0a6c280ede2dcc760cc"
+  ],
+  "normalized_raw_torus_window.py": [
+   "@/r940_enclose_the_full_gram_and_total_area_of_finite_integer_torus_changes_after_the_true_conformal_world_map.py",
+   "18a97e9dc0939cec6b878042a671050221638081"
+  ],
+  "selected_joined_integer_world.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-complete-joined-torus-for-the-fixed-early-and-late-physical-correction-20261211.py",
+   "5d69a469ea5e84057d6dd0a5df2e724780be0a9c"
+  ],
+  "joint_early_frozen_and_late_harmonic_loads_on_one_closed_torus.py": [
+   "@/r940_change_both_true_early_metric_extrema_and_the_late_marked_periods_on_one_joined_torus.py",
+   "ba17c66e2479e05697e25ddeae34526f0fbd8ef2"
+  ],
+  "true_physical_subinterval_with_both_material_ports.py": [
+   "@/r940_restrict_the_certified_physical_torus_clock_while_retaining_both_complete_material_endpoint_registrations.py",
+   "99bad8dec85e174dc85e6bae7154ff58b37ef6f8"
+  ],
+  "selected_measured_physical_subinterval.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-selected-physical-clock-interval-for-the-larger-static-start-radius-20261211.py",
+   "151b2f86c242bca26f21531b9682a564a0832f31"
+  ],
+  "scale_the_actual_static_start_and_the_certified_physical_subpath.py": [
+   "@/r940_recover_the_full_reach_of_the_shortened_physical_torus_from_one_new_static_section_and_two_exact_material_motion_witnesses.py",
+   "8f538df7a7fa204378a04bb67e33a18cdcffbefa"
+  ],
+  "unmarked_harmonic_orbits_on_the_actual_torus_subpaths.py": [
+   "@/r940_price_reversed_and_unordered_physical_torus_sections_by_all_material_landmarks_and_unmarked_harmonic_orbits.py",
+   "af8e3b03e32ab3659457936ba514210348dea278"
   ]
  },
  "previous": [
-  16346630677,
-  "fc569dcaa1f9b11bfdff1e152d25cc15a78e49ab468ce94d95878b1ea550e94c"
+  16494175980,
+  "e3caafee8ddb51b84777209c6ecad54223d6e257ab70db8eb04ebc54115e3269"
  ],
- "subject": "One physical mixture of the saved shared vertex fields and the scales of all eight curved torus arcs",
+ "subject": "Actual oriented physical subintervals with certified unmarked motion under every change of torus generators",
  "additional_previous": [
   [
-   16379388081,
-   "1da95cf5469536e71a2f455a4b2911398d11515b38009ba1b3d9db713242ab82"
+   16489020449,
+   "873a645b26621a1e4e28b7de29e95fdd2e5b75acafe4b776eb6203da2aaac3b1"
   ],
   [
-   16346826366,
-   "f75615eff44d38c55f98117f6f73b252fc4ec243e9b70b85fb1795a19e191c57"
+   16489955306,
+   "34dc7f965c6ecf3e167aa192212e70f954d07438fa09beeb496a2cf6970c1c7e"
   ],
   [
-   16340882369,
-   "f904fb09d3f8ab4baf3fc0dc7260acd24748553c6a2bc54fddb7f7737ab74924"
-  ],
-  [
-   16338869364,
-   "4e22ecb58fb63308824445ce3db1c9924686c68c6681459be88866f02be2ec88"
-  ],
-  [
-   16339723006,
-   "a8b880b902ca314da719cbcf050beab2a682088649572bdc4c54d92f4832a5a0"
-  ],
-  [
-   16336715014,
-   "4c99d5779a3eb841bd22ffb562230af7d1f6f821999f60ece4c635485ea69d87"
-  ],
-  [
-   16333964315,
-   "e9795922722b5adb065b3bf1548e6d1fa58e1ac03ee43b50aa4b8cdaf299af66"
-  ],
-  [
-   16330524883,
-   "d1e5376eb4e941ffa2f44c4138eb3f2ffd011bc278d20dff64f01b75b2b85651"
-  ],
-  [
-   16327642778,
-   "af1a59c7866066d761cb31530b0b59e05ed60cc340bbe593e8e955cdfad706ea"
-  ],
-  [
-   16328537404,
-   "aad78986a7bb0fdd955a93455dfa6541d453470ef4111cc55e42f77092186754"
-  ],
-  [
-   16329231463,
-   "07322ac3795b5650817a67975081345bef75677ec7c41884112f162e2dab5bbf"
-  ],
-  [
-   16326268526,
-   "ca404c2ccab1968e0f18c05be3d13bf9d5923176bb185fb5bdafc6fa3124c8f1"
-  ],
-  [
-   16323703641,
-   "f5cd9cb36e0c06cee40672c037f9a2d120396dd531decae9b91e19701e1f8ec3"
-  ],
-  [
-   16322032848,
-   "a0402fdfabd7ae9e6c92071f6668f8d51a04abbaaff04d31691b70bb901fec41"
-  ],
-  [
-   16322848139,
-   "25208abf019a5f0edc883729e26d1c0d00a148d1103730d7b40a67a7db28a923"
-  ],
-  [
-   16318708984,
-   "b5526ffb8d32edf89034577caaf9354dcbc317d7105c8d5fe571428667e96ad8"
-  ],
-  [
-   16315577802,
-   "2809ac45ca80e8096e2549ef58308038634e74e9d5c167d82a862bef7437cd4e"
-  ],
-  [
-   16317711198,
-   "210d08df198cb6c42c1eb492701ad0ee66042d7edacdcc66cc85b40d3dbccf95"
-  ],
-  [
-   16318170294,
-   "446c881616b6acbdfb3765ed335b50bf8161bf1279c11608994f3496b174068e"
-  ],
-  [
-   16316012331,
-   "ea3c0ea2de64a457d0274fc2311c4e575ea57717acf071246345f24444e0d738"
-  ],
-  [
-   16314853294,
-   "5bd783809a6ce6f587fb20ec8f7db4a7382f535e5b87c7976816aa1a9dc8d6c5"
-  ],
-  [
-   16311551885,
-   "0b18c63b7ece9cac2dfd8433c30082fd5fcd7c64c174e0e268b4c478e49c1345"
-  ],
-  [
-   16309921807,
-   "357b1498ff1b93a90ad9c1d3bff8b541bea132ff5af8fbe5ea00670d46000cda"
-  ],
-  [
-   16309951168,
-   "682d217365fd3a77afa58f5d762ea18141eb85451993809e7c39f60403473341"
-  ],
-  [
-   16308004246,
-   "a35414561793a2c42f1d8938cb2f10503fe24def36c5367535e58c21f0c3a48a"
-  ],
-  [
-   16309395137,
-   "f49d921a9308cbc0eb78b13e239be7486f8c45dd3c6b8b9d35aca96752c4e86e"
-  ],
-  [
-   16308607358,
-   "40fbef411673ca59a41938b22e6756caf7879d769b0365fb459ab73982561f79"
-  ],
-  [
-   16306165127,
-   "7e25585954128b40e454a0555e8ea5869470e1d6af60460296e9313b69db493b"
-  ],
-  [
-   16305171570,
-   "e520e23f6ef45a4f4af1e7d536a32f812a8fa5e3a4be2af2fb13d2c10d84f611"
-  ],
-  [
-   16303476900,
-   "17b2f1addc19e6d4bc08fc8df97993a0490ae2d1bf0f4530becf6c1f43d43352"
-  ],
-  [
-   16301719874,
-   "739c583858d4d0fca08d70b26d666cafd35fb48ff5346de80e76287db576b621"
-  ],
-  [
-   16297495332,
-   "2098aa87949c794d883dd8aff0223b634a80ad6c255c6b1ce60439a2f6175221"
-  ],
-  [
-   16294218799,
-   "14e202b9241d7023771693e5d8ca4ce66b7d3c3e1d32bd518b505528c629c218"
-  ],
-  [
-   16288781876,
-   "e24509aff54de02341af1a7fce4f99222e7d37021cf01f7d196856f62abaa075"
-  ],
-  [
-   16320832223,
-   "595f7fd6deb892976a4e42f53451b2bbb8251c2bae609fa2a7f01f29322c9a38"
-  ],
-  [
-   16326517390,
-   "c8ee63d4ab08ade3ec6e0a69e1480f86059bee7faf2d6982fffd2b869e90d417"
-  ],
-  [
-   16340112531,
-   "c663338d132c344c5974a09f76602bdb48f9b02c0746d9ee93122660e2463e32"
-  ],
-  [
-   16343148252,
-   "cc51ac0382fe79db4895e7409d0c99bc33fd68a044f89f89bcd659ee65d4abfd"
-  ],
-  [
-   16348013667,
-   "0aebaf9b733abc5701b5454244fdbbe9108e54ca0d1aed82a6099658e6d8925b"
-  ],
-  [
-   16352722867,
-   "3005b86771d0802b5965dd3c4a52c93da5de1a27500afcc07ca18eca8270ee42"
-  ],
-  [
-   16355290141,
-   "6b650c848717dfa51c874796d4c42562a05bfec1e6caa36d88b81d82153a65b6"
-  ],
-  [
-   16354023219,
-   "dbd4c47b109a59e523158b9401eccf253954e8c5488a83197f394ae2f7039ca0"
-  ],
-  [
-   16351872863,
-   "be2577f694e1a385aecb3ad242b9dbdffac99c3057a0c9a8ce0472f1f74e25c1"
-  ],
-  [
-   16358945135,
-   "afbd21341e30e2e714540e4c7423e43af27507883a773e08f5a61dfbe79b046f"
-  ],
-  [
-   16359716844,
-   "8c0516d28339146518dbe7a63c7907207e27941ff61ce6b4b898a37a6bf07e71"
-  ],
-  [
-   16362715615,
-   "3db37791c4095963eadeba41df03eacd8d2b65a19093691af6a45bf86162c392"
-  ],
-  [
-   16375823735,
-   "4d90e8b88feecc38b119abeb8869806ab78b3e4d4c20ee7942f7fd45dd619471"
-  ],
-  [
-   16402351835,
-   "65b184c25014aaca51017214bd9070b442c73f35b6272963ed4529e72a7c1e0a"
-  ],
-  [
-   16415842819,
-   "04b4c11a9f4c11dedbb2c708f7f3f9caf25029c442b560327c2ee2f3e0a247bf"
-  ],
-  [
-   16422671099,
-   "93a3f46318a6d2f2a730adc91126b0ead66841debb412215856462b6798231d7"
-  ],
-  [
-   16460566002,
-   "786af9406603ca585de781fffb3e41cb249c876eb262a1d18b7358c2be5883c4"
-  ],
-  [
-   16437171312,
-   "84babae50079335a8f0b8a330614633d838658438037289e633a8128442c7a37"
-  ],
-  [
-   16470137283,
-   "15cb709277c8541f20116aa79f2f33a53244c7dd2c0a11259846dc1494324b78"
-  ],
-  [
-   16477321192,
-   "a8c16e6dda02473788b44695870126bb71713b6c2037d0bbc419e99616dcd1d3"
-  ],
-  [
-   16488569914,
-   "d064fff911c1403d2d2bb0316b03aa404e9c5be7ac6de5ff36d1cd7dc4eb7924"
-  ],
-  [
-   16494683730,
-   "2022f03893bd6bf4acf615a1bf0284e8d64ffb6f4f0a0fa819e5a1d57bd1f01f"
-  ],
-  [
-   16496676864,
-   "9b23a60a5ff8d59db7aa477fcb2dbb02769d244e330bbd7727076a13b0d4ccec"
+   16497506111,
+   "b21923de968e97794646af052868f564df70eae921d7eee7063eb96f483622c4"
   ]
  ],
  "restore_members": [],
  "named_previous_members": {
-  "16379388081": {
-   "accepted_full_period_step_0004_directions.npz": "accepted_full_period_step_0004_directions.npz",
-   "accepted_full_period_step_0004_receipt.json": "accepted_full_period_step_0004_receipt.json"
+  "16494175980": {
+   "a_physical_change_at_the_separated_marked_class_of_the_original_second_torus_spline.json": "a_physical_change_at_the_separated_marked_class_of_the_original_second_torus_spline.json"
   },
-  "16351872863": {
-   "directed_harmonic_periods_on_the_selected_successive_ellipsoidal_and_quadratic_world.json": "certified_quarter_marked_harmonic_matrices.json"
+  "16489020449": {
+   "directed_marked_energies_of_the_second_accepted_one_thirty_second_world.json": "directed_marked_energies_of_the_second_accepted_one_thirty_second_world.json"
   },
-  "16362715615": {
-   "the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json": "accepted_full_period_step_0001_receipt.json",
-   "complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz": "accepted_full_period_step_0001_directions.npz"
+  "16497506111": {
+   "two_complete_joined_tori_with_early_tensor_and_both_late_marked_period_improvements.json": "two_complete_joined_tori_with_early_tensor_and_both_late_marked_period_improvements.json",
+   "the_selected_complete_time_path_with_both_changed_late_harmonic_classes.npz": "the_selected_complete_time_path_with_both_changed_late_harmonic_classes.npz"
   },
-  "16375823735": {
-   "accepted_full_period_step_0002_directions.npz": "accepted_full_period_step_0002_directions.npz",
-   "accepted_full_period_step_0002_receipt.json": "accepted_full_period_step_0002_receipt.json",
-   "accepted_full_period_step_0003_directions.npz": "accepted_full_period_step_0003_directions.npz",
-   "accepted_full_period_step_0003_receipt.json": "accepted_full_period_step_0003_receipt.json",
-   "partial_period_and_metric_directions_before_physical_line_search.npz": "the_saved_third_finite_period_direction_before_its_physical_line_search.npz"
+  "16489955306": {
+   "actual_selected_world_residual_focal_and_chord_covers_at_its_own_initial_diameter.json": "prior_true_initial_cage_for_the_second_torus.json"
   },
-  "16402351835": {
-   "accepted_full_period_step_0005_directions.npz": "accepted_full_period_step_0005_directions.npz",
-   "accepted_full_period_step_0005_receipt.json": "accepted_full_period_step_0005_receipt.json",
-   "accepted_full_period_step_0006_directions.npz": "accepted_full_period_step_0006_directions.npz",
-   "accepted_full_period_step_0006_receipt.json": "accepted_full_period_step_0006_receipt.json",
-   "the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json": "sixth_prefix_unsuccessful_direction_receipt.json",
-   "complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz": "sixth_prefix_unsuccessful_direction.npz"
-  },
-  "16415842819": {
-   "accepted_full_period_step_0007_receipt.json": "accepted_full_period_step_0007_receipt.json",
-   "accepted_full_period_step_0007_directions.npz": "accepted_full_period_step_0007_directions.npz",
-   "exchanged_actual_held_sites_and_times_of_the_rejected_sixth_prefix_direction.json": "exchanged_actual_held_sites_and_times_of_the_rejected_sixth_prefix_direction.json"
-  },
-  "16422671099": {
-   "the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json": "last_marked_character_receipt.json",
-   "complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz": "last_marked_character_directions.npz",
-   "the_seventh_exchanged_world_and_its_physical_harmonic_area_mode_with_genuine_certified_period_pairs.json": "the_seventh_exchanged_world_and_its_physical_harmonic_area_mode_with_genuine_certified_period_pairs.json",
-   "accepted_full_period_step_0008_receipt.json": "accepted_full_period_step_0008_receipt.json",
-   "accepted_full_period_step_0008_directions.npz": "accepted_full_period_step_0008_directions.npz"
-  },
-  "16437171312": {
-   "the_full_tensor_harmonic_and_physical_contact_joint_step_on_the_actual_released_endpoint_torus.json": "returned_full_box_receipt.json",
-   "complete_period_informed_gram_newton_world_material_and_reduced_cone_directions.npz": "returned_full_box_directions.npz",
-   "the_actual_marked_character_world_with_a_joint_all_variable_minimax_direction.json": "the_actual_marked_character_world_with_a_joint_all_variable_minimax_direction.json",
-   "accepted_full_period_step_0009_receipt.json": "accepted_full_period_step_0009_receipt.json",
-   "accepted_full_period_step_0009_directions.npz": "accepted_full_period_step_0009_directions.npz"
-  },
-  "16460566002": {
-   "partial_period_and_metric_directions_before_physical_line_search.npz": "checkpoint_from_cancelled_full_physical_movie.npz"
-  },
-  "16470137283": {
-   "recovering_the_actual_complete_world_directions_on_the_ninth_physical_torus.json": "recovering_the_actual_complete_world_directions_on_the_ninth_physical_torus.json",
-   "recovered_ninth_torus_world_directions_and_tested_physical_controls.npz": "recovered_ninth_torus_world_directions_and_tested_physical_controls.npz"
-  },
-  "16477321192": {
-   "the_next_complete_world_and_material_step_on_the_accepted_ninth_torus_mixture.json": "the_next_complete_world_and_material_step_on_the_accepted_ninth_torus_mixture.json",
-   "true_controls_and_directions_after_the_accepted_ninth_torus_mixture.npz": "true_controls_and_directions_after_the_accepted_ninth_torus_mixture.npz"
-  },
-  "16488569914": {
-   "actual_nonadjacent_physical_section_chords_of_the_one_thirty_second_registered_torus.json": "actual_nonadjacent_physical_section_chords_of_the_one_thirty_second_registered_torus.json",
-   "selected_nonadjacent_world_knot_chords_and_actual_material_clock_certificates.npz": "selected_nonadjacent_world_knot_chords_and_actual_material_clock_certificates.npz"
-  },
-  "16494683730": {
-   "a_complete_piecewise_physical_torus_movie_with_rigidly_aligned_sections_and_a_fixed_tensor.json": "a_complete_piecewise_physical_torus_movie_with_rigidly_aligned_sections_and_a_fixed_tensor.json",
-   "actual_clock_sections_integer_quaternion_edges_and_the_white_torus_tensor_comparison.npz": "actual_clock_sections_integer_quaternion_edges_and_the_white_torus_tensor_comparison.npz"
-  },
-  "16496676864": {
-   "one_curved_torus_movie_through_registered_sections_with_a_common_scale_at_every_internal_knot.json": "one_curved_torus_movie_through_registered_sections_with_a_common_scale_at_every_internal_knot.json",
-   "three_section_controls_and_proper_poses_with_all_shared_scale_ticks.npz": "three_section_controls_and_proper_poses_with_all_shared_scale_ticks.npz"
-  },
-  "16497109526": {
-   "joined_material_disk_fields_at_the_shared_vertices_of_the_actual_curved_torus.json": "joined_material_disk_fields_at_the_shared_vertices_of_the_actual_curved_torus.json",
-   "the_integrable_shared_vertex_fields_and_the_actual_initial_similarity_on_the_curved_torus.npz": "the_integrable_shared_vertex_fields_and_the_actual_initial_similarity_on_the_curved_torus.npz"
+  "16498042347": {
+   "the_true_physical_subinterval_and_complete_registered_time_of_the_certified_joined_torus.json": "the_true_physical_subinterval_and_complete_registered_time_of_the_certified_joined_torus.json"
   }
  },
  "actual_finished_parent": {
   "workflow_id": 445098604,
-  "run_id": 48737808871,
-  "head_sha": "62a14bf27061bbe0159d8ce14c23ec201fa49784",
-  "artifact_name": "integrated-physical-torus-48737808871"
+  "run_id": 48739052766,
+  "head_sha": "2aabd33942646498d82f7e6334d4444b3d9982f4",
+  "artifact_name": "integrated-physical-torus-48739052766"
  },
  "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
 }
