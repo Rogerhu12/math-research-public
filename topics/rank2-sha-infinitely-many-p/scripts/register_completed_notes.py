@@ -416,3 +416,27 @@ for item in request.get("entries", []):
     git("add", "--", *staged)
     git("commit", "-m", "Register R" + str(number) + ": " + item["title"])
     publish_with_rebase(number, handoff)
+
+
+# Inspect the public result volumes in the same partial clone as the update.
+# Only numbered, tracked mathematical results are eligible for a reading.
+for filename in ("HANDOFF.md", "results.md", "log.md", "open.md"):
+    print("TOPIC_BYTES", filename, (TOPIC / filename).stat().st_size, flush=True)
+reading = request.get("read_results", [])
+if isinstance(reading, list) and 0 < len(reading) <= 6:
+    for index in reading:
+        if type(index) is not int or not 1 <= index <= 99999:
+            continue
+        for volume in sorted((TOPIC / "results").glob("R" + str(index) + "-*.md")):
+            if not re.fullmatch(r"R\d+-[a-z0-9-]+\.md", volume.name):
+                continue
+            if volume.is_symlink() or volume.resolve().parent != TOPIC / "results":
+                continue
+            path = str(volume.relative_to(ROOT))
+            if git("cat-file", "-t", "HEAD:" + path, check=False).stdout.strip() != "blob":
+                continue
+            body = git("show", "HEAD:" + path).stdout
+            print("READ_VOLUME", volume.name, flush=True)
+            for line in body.splitlines():
+                print("RESULT_TEXT", line)
+            print("END_VOLUME", volume.name, flush=True)
