@@ -287,3 +287,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1690. A fixed thick sphere has a global complementary strain inverse. Both eightfold full-cell fits complete with unresolved metric defects.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1692. The first phase-locking condition reduces to a whole-meridian Green chain. Original and spectral-panel returns leave its sign unresolved, and both complete counterphase loops miss the common metric.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1705. excludes finite angular shape on the torus and between two registered circles. A different-axis transmission must use unbounded frequencies or a different metric.
