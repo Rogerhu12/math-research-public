@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 3c6cd6579f91be5ecad8829c1d1e83bd055ecd96
+Latest README comparison: 3a85811ab6b805af863f637c8fbaef7f3c2be833
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d5b6034d852ae482a183f6ecc5c6241b00c1925c/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -37,3 +37,5 @@ Latest README comparison: 3c6cd6579f91be5ecad8829c1d1e83bd055ecd96
 [R1734](results/R1734-a-space-geodesic-changing-torsion-and-six-proper-half-turn-closures.md) A nonplanar geodesic with positive normal curvature and changing torsion has an exact flat strip and, for small tilt, a mixed full annulus of half-width .28, diameter <2.64, signed tube .30 and material >.56. Six proper half-turn closures match the jets but still miss E by ≥.0436 and fail focal thickness.
 
 [R1723](results/R1723-quarter-staggered-saddle-caps-on-closed-embedded-trial-spheres.md) embeds both translating saddle caps in a strong spatial C² movie with exact eight-mark displacement .36. The three full shoulder fits miss the common metric and rolling targets.
+
+[R1725](results/R1725-three-moving-upper-disks-on-the-true-polar-arms.md) turns back the three real moving arms to rigid upper disks of radius .294. One exact metric, a signed tube through .285, initial diameter below 2.85, material displacement above .73 and optional curved decorations hold on the extended open surface.

@@ -349,3 +349,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1734. Built an exact two-sided spatial waist with mixed curvature, then solved six complete half-turn returns with the true torsion data.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1723. Quarter-staggered saddle caps retain their exact metric and eight-mark displacement on closed embedded trial spheres, and all three completed shoulder budgets miss the common metric.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1725. realizes full returns to rigid upper disks of radius .294 on the open moving surface. The narrow upper gaps still need a closed-surface test.

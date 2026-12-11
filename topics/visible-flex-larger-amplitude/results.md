@@ -266,3 +266,5 @@
 - [R1734](results/R1734-a-space-geodesic-changing-torsion-and-six-proper-half-turn-closures.md) A nonplanar geodesic with positive normal curvature and changing torsion has an exact flat strip and, for small tilt, a mixed full annulus of half-width .28, diameter <2.64, signed tube .30 and material >.56. Six proper half-turn closures match the jets but still miss E by ≥.0436 and fail focal thickness.
 
 - [R1723](results/R1723-quarter-staggered-saddle-caps-on-closed-embedded-trial-spheres.md) embeds both translating saddle caps in a strong spatial C² movie with exact eight-mark displacement .36. The three full shoulder fits miss the common metric and rolling targets.
+
+- [R1725](results/R1725-three-moving-upper-disks-on-the-true-polar-arms.md) turns back the three real moving arms to rigid upper disks of radius .294. One exact metric, a signed tube through .285, initial diameter below 2.85, material displacement above .73 and optional curved decorations hold on the extended open surface.
