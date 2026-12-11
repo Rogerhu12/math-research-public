@@ -26,335 +26,103 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          name: simplex-common
-          run-id: 48886670953
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: simplex-fit-*
-          run-id: 48886670953
+          run-id: 48887082895
+          pattern: registered-spline-jets-*
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/data/nodes
-      - name: Define the componentwise material position fields and their solver
-        run: |
-          cd "$RUNNER_TEMP/data"
-          cat > affine.py <<'AFFINE'
-          """Train three squared ambient stretches using the exact affine dependence of the Gram matrix."""
-          import hashlib,json,sys
-          from pathlib import Path
-          import numpy as np
-          from scipy.optimize import linprog
-          import three as T
-          import curved as C
-          import joined as J
-          
-          BUDGET=96.0
-          def words(pattern,prefix,key):
-              paths=sorted(Path(prefix).glob(pattern))
-              assert len(paths)==16,(len(paths),pattern)
-              rows=[]
-              for p in paths:
-                  with np.load(p,allow_pickle=False) as f:
-                      rows.extend(zip(f['t'],f[key]))
-              rows.sort(key=lambda r:r[0])
-              ts=np.array([r[0] for r in rows]);b=np.array([r[1] for r in rows])
-              assert np.array_equal(ts,T.frozen_times())
-              return ts,b
-          
-          def form(F):
-              # Each tangent row is measured in the same fixed initial orthonormal frame.
-              assert F.shape[1:]==(2,3)
-              r=T.pack(C.residual(F)*1000.)
-              x=F[:,0,:]; y=F[:,1,:]
-              m=np.stack((x*x,y*y,x*y),axis=0)
-              return r,m
-          
-          def spec(r):
-              return max(float(T.envelope(r).max()),float(T.envelope(-r).max()))
-          
-          def solve(r,m):
-              x=np.zeros(3);best=x.copy();upper=spec(r);lower=0.
-              flat=m.reshape(-1,3);rows=[];rhs=[]
-              for iteration in range(48):
-                  v=r+(flat@x).reshape(r.shape)
-                  u=spec(v)
-                  if u<upper:upper=u;best=x.copy()
-                  if upper-lower<=2.e-6:break
-                  for sign in (1.,-1.):
-                      e=sign*v;val=T.envelope(e);ids=np.argpartition(val,-8)[-8:]
-                      for k in ids:
-                          ph=.5*np.arctan2(2*e[2,k],e[0,k]-e[1,k])
-                          a,b=np.cos(ph),np.sin(ph)
-                          d=sign*np.array([a*a,b*b,2*a*b])
-                          rows.append([*(d@m[:,k,:]),-1.])
-                          rhs.append(float(-(d@r[:,k])))
-                  lp=linprog([0.,0.,0.,1.],A_ub=rows,b_ub=rhs,bounds=[(-BUDGET,BUDGET)]*3+[(0.,None)],method='highs',options=dict(primal_feasibility_tolerance=1.e-9,dual_feasibility_tolerance=1.e-9))
-                  if not lp.success:break
-                  lower=max(lower,float(lp.fun));x=lp.x[:3]
-              x=np.rint(best*2**24)/2**24
-              value=spec(r+(flat@x).reshape(r.shape))
-              if value>spec(r):x*=0.;value=spec(r)
-              return x,value,lower
-          
-          def run(stage,section):
-              t0,W=words('simplex-*.npz','nodes','x')
-              fit=stage=='fit'
-              if not fit:
-                  tt,S=words('aff-*.npz','stretch','b')
-              ts=T.frozen_times() if fit else np.unique(np.r_[T.frozen_times(),(np.arange(1024)+.419)/1024.,.5*(1.-np.cos(np.pi*np.arange(129)/128))])
-              L,curve,L4,path=T.geometry()
-              coords=J.coords(207,145,157,.341) if fit else J.coords(265,181,191,.707)
-              A,OA,DA=J.grid(coords,L,L4);rec=[];saved=[];times=[]
-              for i,t in enumerate(ts):
-                  if i%16!=section:continue
-                  w=np.array([np.interp(t,t0,k) for k in W.T])
-                  co=[p(t) for p in path]
-                  d=np.array([DA.real(v) for v in co])
-                  f=OA.baseline(t)+OA.real(curve(t))+np.einsum('i,i...->...',w,d,optimize=True)
-                  F=C.tangent(A,f);r,m=form(F)
-                  if fit:
-                      b,val,lo=solve(r,m) if t else (np.zeros(3),spec(r),0.)
-                      saved.append(b);times.append(t)
-                  else:
-                      b=np.array([np.interp(t,tt,k) for k in S.T])
-                      val=spec(r+np.einsum('ixa,a->ix',m,b,optimize=True));lo=0.
-                  assert np.max(abs(b))<=BUDGET and (t or not np.any(b))
-                  val_direct=1000.*C.size(C.residual(F*np.sqrt(1.+1.e-9*b)))
-                  assert abs(val-val_direct)<4.e-6
-                  rec.append([int(i),float(t),spec(r),float(val),float(val_direct),float(lo),*b.tolist()])
-              p=Path('aff-%s-%02d.json'%(stage,section))
-              p.write_text(json.dumps(rec,allow_nan=False))
-              if fit:np.savez_compressed('aff-%02d.npz'%section,t=times,b=saved)
-              a=np.array(rec)
-              print('STRETCH_SECTION',stage,section,len(rec),*[float(a[:,k].max()) for k in [2,3,4]],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]))
-          AFFINE
-          cat > axial.py <<'AXIAL'
-          """Coordinatewise physical mixtures of three registered fourth-level positions."""
-          import json,hashlib,sys
-          from pathlib import Path
-          import numpy as np
-          from scipy.optimize import linprog
-          import joined as J
-          import curved as C
-          import three as T
-          from affine import words
-          
-          def packed_self(a):
-              return T.pack(a@C.transpose(a))
-          
-          def packed_cross(a,b):
-              return T.pack(a@C.transpose(b)+b@C.transpose(a))
-          
-          def candidate(w):
-              # Every column is an exact dyadic point of the corresponding simplex.
-              return np.column_stack([T.vertex(v) for v in w.reshape(3,3).T])
-          
-          def displacement(x,B):
-              return np.einsum('ia,inpa->npa',x,B,optimize=True)
-          
-          def cost(r):
-              return float(max(T.envelope(r).max(),T.envelope(-r).max()))
-          
-          def solve(F,B,start):
-              # Anchor every quadratic step at the registered incumbent. Polarization then avoids
-              # subtracting two independently rounded large whole Gram matrices in a cutting plane.
-              x=candidate(start);den=1.e9
-              preliminary=T.pack(C.residual(F)*1000.)
-              def residual(d):return preliminary+den*(packed_cross(F,d)+packed_self(d))
-              initial=cost(residual(displacement(x,B)));history=[]
-              simplex=np.zeros((3,10))
-              for a in range(3):simplex[a,a:9:3]=1.
-              for it in range(3):
-                  anchor=x.copy();da=displacement(anchor,B);Fa=F+da;r=residual(da)
-                  upper=cost(r);best=x.copy();lower=0.;R=[];rhs=[]
-                  for exchange in range(65):
-                      delta=displacement(x-anchor,B);linear=r+den*packed_cross(Fa,delta)
-                      pos=linear+den*packed_self(delta);neg=-linear
-                      now=float(max(T.envelope(pos).max(),T.envelope(neg).max()))
-                      if now<upper:upper=now;best=x.copy()
-                      if upper-lower<2.e-6:break
-                      for sign,V,base in ((1.,pos,Fa+delta),(-1.,neg,Fa)):
-                          vals=T.envelope(V);ids=np.argpartition(vals,-8)[-8:]
-                          for k in ids:
-                              ph=.5*np.arctan2(2*V[2,k],V[0,k]-V[1,k])
-                              v=np.array([np.cos(ph),np.sin(ph)])
-                              direction=np.array([v[0]**2,v[1]**2,2*v[0]*v[1]])
-                              g=2*sign*den*(v@base[k])[None,:]*np.einsum('p,ipa->ia',v,B[:,k])
-                              R.append([*g.ravel(),-1.])
-                              rhs.append(float(np.sum(g*x)-direction@V[:,k]))
-                      sol=linprog([0.]*9+[1.],A_ub=np.vstack([simplex,R]),b_ub=[1.]*3+rhs,bounds=[(0.,1.)]*9+[(0.,None)],method='highs',options=dict(primal_feasibility_tolerance=1.e-9,dual_feasibility_tolerance=1.e-9))
-                      if not sol.success:break
-                      lower=max(lower,float(sol.fun));x=candidate(sol.x[:9])
-                  x=candidate(best)
-                  if cost(residual(displacement(x,B)))>cost(r):x=anchor
-                  history.append([upper,lower])
-              val=cost(residual(displacement(x,B)))
-              assert val<=initial+1.e-7
-              return x,initial,val,history
-          
-          def run(stage,sec):
-              ts0,ws=words('simplex-*.npz','nodes','x')
-              fit=stage=='fit'
-              if not fit:_,W=words('axial-*.npz','axial','m')
-              ts=ts0 if fit else np.unique(np.r_[ts0,(np.arange(1024)+.419)/1024.,.5*(1.-np.cos(np.pi*np.arange(129)/128))])
-              L,curve,L4,paths=T.geometry()
-              A,O,D=J.grid(J.coords(207,145,157,.341) if fit else J.coords(265,181,191,.707),L,L4)
-              saved=[];times=[];rows=[]
-              for i,t in enumerate(ts):
-                  if i%16!=sec:continue
-                  f=O.baseline(t)+O.real(curve(t));B=np.asarray([D.real(p(t)) for p in paths])
-                  F=C.tangent(A,f);BB=np.array([C.tangent(A,b) for b in B])
-                  old=np.array([np.interp(t,ts0,col) for col in ws.T]);start=np.tile(old[:,None],(1,3))
-                  if fit:
-                      x,before,after,h=solve(F,BB,start) if t else (start,0.,0.,[])
-                      saved.append(x.ravel());times.append(t)
-                  else:
-                      x=np.array([np.interp(t,ts0,k) for k in W.T]).reshape(3,3)
-                      before=1000*C.size(C.residual(F+displacement(start,BB)))
-                      after=1000*C.size(C.residual(F+displacement(x,BB)))
-                      h=[]
-                  now=f+np.einsum('ia,i...a->...a',x,B,optimize=True)
-                  v=1000*C.size(C.residual(C.tangent(A,now)))
-                  assert abs(v-after)<4.e-6 and np.max(x.sum(axis=0))<=1.+5.e-16 and np.min(x)>=0.
-                  rows.append([int(i),float(t),float(before),float(v),float(C.curvature(now)),x.ravel().tolist(),h])
-              file=Path('axial-%s-%02d.json'%(stage,sec));file.write_text(json.dumps(rows,allow_nan=False))
-              if fit:np.savez_compressed('axial-%02d.npz'%sec,t=times,m=saved)
-              print('AXIAL',stage,sec,len(rows),*[max(r[j] for r in rows) for j in (2,3,4)],hashlib.sha256(file.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]))
-          AXIAL
-          python -m py_compile affine.py axial.py
-          sha256sum affine.py axial.py
-      - uses: actions/upload-artifact@v4
+          path: ${{ runner.temp }}/jets
+      - uses: actions/download-artifact@v4
         with:
-          name: axial-source
-          path: ${{ runner.temp }}/data/
-  fit:
-    needs: prepare
-    runs-on: ubuntu-latest
-    timeout-minutes: 100
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          run-id: 48881638158
+          pattern: spatial-fourth-195-*
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/old
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: axial-source
-          path: ${{ runner.temp }}/data
-      - name: Evaluate the coordinate mixtures of the physical directions
+      - name: Transfer the registered spline family into the entire normal tube
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u axial.py fit ${{ matrix.part }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: axial-fit-${{ matrix.part }}
-          path: |
-            ${{ runner.temp }}/data/axial-fit-*.json
-            ${{ runner.temp }}/data/axial-*.npz
-  audit:
-    needs: fit
-    runs-on: ubuntu-latest
-    timeout-minutes: 100
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: axial-source
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: axial-fit-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/data/axial
-      - name: Evaluate the coordinate mixtures of the physical directions
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u axial.py audit ${{ matrix.part }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: axial-audit-${{ matrix.part }}
-          path: |
-            ${{ runner.temp }}/data/axial-audit-*.json
-  summary:
-    needs: audit
-    runs-on: ubuntu-latest
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: axial-audit-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/data
-      - name: Compare both maps on the common independent materials and phases
-        run: |
-          cd "$RUNNER_TEMP/data"
-          python - <<'PY'
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          cat > combine.py <<'COMBINED'
+          """Combine the nine exact derivative words with the certified coarse-sphere root quantities."""
+          from pathlib import Path
           import hashlib,json
-          from pathlib import Path
-          paths=sorted(Path('.').glob('axial-audit-*.json'))
-          assert len(paths)==16
-          rows=sorted(r for p in paths for r in json.loads(p.read_text()))
-          assert all(i==r[0] for i,r in enumerate(rows))
-          assert rows[0][1]==0 and rows[-1][1]==1 and all(a[1]<b[1] for a,b in zip(rows,rows[1:]))
-          for j in (2,3,4):
-              v=max(rows,key=lambda r:r[j])
-              print('GLOBAL_PEAK',j,v)
-          print('AT_CERTIFIED_CONTACT_PHASE',[r for r in rows if r[1]==5/256])
-          print('OUTPUT_DIGEST',len(rows),hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest())
-          PY
+          import numpy as np
+          from fractions import Fraction as Q
+          def up(x):return float(x)*(1.+2.e-12)+2.e-15
+          def down(x):return float(x)*(1.-2.e-12)-2.e-15
+          def norm(x):return up(np.linalg.norm(x))
+          def dyadic(maximum):
+              x=Q(1)
+              while x>maximum:x/=2
+              return x
+          def run():
+              h=hashlib.sha256()
+              regs=sorted(Path('old').glob('fourthreach*.json'));assert len(regs)==24
+              rows=sorted(v for p in regs for v in json.loads(p.read_text())['roots'])
+              assert len(rows)==20736 and len({tuple(v[:4]) for v in rows})==20736
+              groups=[[],[]];details=[]
+              for s in range(2):
+                  for l in range(3):
+                      for m in range(3):
+                          stem='spline-level-%d-word-%d-chart-%d'%(l,m,s)
+                          f=Path('jets')/(stem+'.npz');summ=json.loads(f.with_suffix('.json').read_text())
+                          assert hashlib.sha256(f.read_bytes()).hexdigest()==summ['output_sha']
+                          h.update(bytes.fromhex(summ['output_sha']))
+                          with np.load(f,allow_pickle=False) as a:z=a['bounds'].copy()
+                          assert np.isfinite(z).all() and np.all(z[0]<=z[1])
+                          groups[s].append(z)
+                          ab=np.amax(np.abs(z),axis=(0,1,2,3))
+                          details.append([s,l,m,norm(ab[:2]),*[up(abs(x).max()) for x in ab[2:]]])
+              total=[];openroots=[];by=[[],[]]
+              for s,g in enumerate(groups):
+                  G=np.stack(g)
+                  keys={(v[1],v[2],v[3]) for v in rows if v[0]==s}
+                  assert keys=={(j,t,q) for j in range(G.shape[3]) for t in range(3) for q in range(12)}
+                  Achart=max(d[3] for d in details if d[0]==s)
+                  assert np.isfinite(Achart)
+                  for row in rows:
+                      if row[0]!=s:continue
+                      _,j,t,q=row[:4]
+                      z=np.amax(np.abs(G[:,:,4*t:4*t+4,j,q]),axis=1)
+                      # [candidate,time quarter,jet,Cartesian]
+                      Ds=np.sqrt(np.sum(z[:,:,:2,:]**2,axis=(2,3)))*(1.+5.e-12)+1.e-14
+                      Hs=np.sqrt(np.sum(z[:,:,2:,:]**2,axis=(2,3))+np.sum(z[:,:,3,:]**2,axis=2))*(1.+5.e-12)+1.e-14
+                      oldA,oldB,low,mag,conn,base=row[9],row[10],row[11],row[13],row[14],row[15]
+                      # First try the entire undamped twelve-direction convex hull using R2253's fine sphere.
+                      c=3.0229
+                      inc=(Hs+Ds*conn)/(low**2)+2*c*Ds/low
+                      closed=(bool(row[4]) and row[5]<c and base+np.max(inc)+4.e-9<c and np.max(Ds)/low<.49)
+                      if not closed:openroots.append([s,j,t,q])
+                      # Now start from an arbitrary certified three-direction film, then add any spline simplex.
+                      ll=down(low-oldA);hh=up(mag+oldB);assert ll>0
+                      d=up(np.max(Ds)/ll);b=up(np.max((Hs+Ds*hh/ll)/ll**2))
+                      by[s].append([d,b,up(np.max(Ds)),up(np.max(Hs))])
+                      total.append([d,b])
+              vmax=max(d[3] for d in details)
+              # One homogeneous scaling for the added spline simplex only. All three old words keep full scale.
+              D=max(x[0] for x in total);H=max(x[1] for x in total)
+              r=Q('0.330795');k=1/r;k0=Q('3.0229');L=Q.from_float(D);G=Q.from_float(H)
+              ceiling=min(Q(1),Q('0.00000006')/(L+Q(1,10**100)),(k-k0-Q('0.000000001'))/(G+2*k*L+Q(1,10**100)),Q('0.00060')/(8*Q.from_float(vmax)+Q(1,10**100)))
+              assert ceiling>0
+              beta=dyadic(ceiling)
+              assert beta*L<Q(1,2) and k0+beta*G<k*(1-beta*L)**2
+              print('SPLINE_TABLE',json.dumps(details,separators=(',',':')))
+              print('SPLINE_TWELVE',len(rows),len(openroots),'MAXIMUM_D',vmax,'POSITION',up(8*vmax),'SHA',h.hexdigest())
+              print('ADDED_SIMPLEX',D,H,'DYADIC',str(beta),'PER_CHART',json.dumps([np.max(x,axis=0).tolist() for x in by]))
+              out=dict(details=details,roots=openroots,total=len(rows),beta=str(beta),derivative=D,hessian=H,sha=h.hexdigest())
+              p=Path('combined-jets.json');p.write_text(json.dumps(out,allow_nan=False,separators=(',',':')))
+              print('COMBINED_OUTPUT',hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':run()
+          COMBINED
+          python -u combine.py
+          sha256sum combine.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: spline-twelve-coverage
+          path: |
+            ${{ runner.temp }}/combined-jets.json
+            ${{ runner.temp }}/combine.py
