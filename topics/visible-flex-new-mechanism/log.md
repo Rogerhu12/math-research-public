@@ -714,3 +714,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 [单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)。全局卷盘外壳从平移双鞍改为相连旋转扇；空间横截剪切保住了真管、两标和非恒像。核心射线材钟的双点误差下界为 $.9989$。
 
 - A 在 .github/workflows/ 增加 actual-far-pairs-on-three-curved-extensions.yml，用于核验跨过相交高度的非平补片对整带和镜片的真实距离。
+
+- A 在 .github/workflows/ 增加 coupled-major-and-minor-curvatures-of-the-swept-spatial-rim.yml，用于改变水平曲率半径和内外口空间二喷，联解有扫座的两盖。
