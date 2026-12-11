@@ -135,3 +135,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.664.** [Exact signs, the three-valued inert 137 table and its derivative on norm-prime points](results/R57-664.md). 原137检验用固定模548的0、±1表。每条提升纤维正负等量，全表每种符号出现14p(p+1)/69+O(p)次。完整一次矩是范数p的四平方点上有限着色插值的加权导数，无须模p²提升。
 
 - **R57.665.** [Sublinear rational lifts on both original rows and a Frobenius set of nonzero lifts for 137](results/R57-665.md). 原137及219在范数p的四平方点上都有固定同余着色。用球谐模形式及逐行消去，完整原检验的有理提升为O(p^(1−δ))。存在正密度惰性素数集使137提升在2的赋值恒为2。反设将强制这些非零提升的既约分母至少为常数乘p^δ。
+
+- **R57.666.** [A fixed weight-two line for the entire inert angular series and a divided harmonic theta congruence](results/R57-666.md). 任意逐纤维和为零的权，在全部范数p²m壳上的复着色矩严格等于首矩乘固定权二形式的第m系数，包含坏素数和非本原因子。权3p−1的整调和theta在p倍指标逐项有p²。G1反设迫使p²倍指标全有p³，除去前两次后整条级数正是原首位乘这条固定直线。
