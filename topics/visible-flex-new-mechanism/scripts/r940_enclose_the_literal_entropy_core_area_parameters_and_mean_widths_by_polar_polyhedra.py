@@ -136,7 +136,9 @@ def prepare(d,M,phase,bank,cy):
     return tables
 
 
-def dual(planes,side,verified):
+def dual(planes,side,verified,precision=8192,margin=F(".003")):
+    Q=precision
+    assert 3*20**2<(2*Q*margin)**2
     normals=np.asarray([n for n,b in planes],dtype=float);cut=np.asarray([float(b) for n,b in planes])
     lengths=np.linalg.norm(normals,axis=1);NN=normals/lengths[:,None];bb=cut/lengths
     sol=linprog([0.,0.,0.,-1.],A_ub=np.c_[NN,np.ones(len(bb))],b_ub=bb,bounds=[(None,None)]*4,method='highs')
@@ -144,7 +146,7 @@ def dual(planes,side,verified):
     cc=[F(int(round(x*Q)),Q) for x in sol.x[:3]]
     # Applicable outer body lies within distance 20 of cc by the genuine sphere.
     assert np.linalg.norm(sol.x[:3])+9.4<20
-    shift=F(1003 if side=='lo' else 997,1000);zz=[]
+    shift=1+margin if side=='lo' else 1-margin;zz=[]
     for n,b in planes:
         h=b-dot(n,cc);assert h>0
         zz.append([int(round(Q*shift*int(x)/h)) for x in n])
