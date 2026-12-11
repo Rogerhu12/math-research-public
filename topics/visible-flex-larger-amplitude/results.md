@@ -305,3 +305,5 @@
 - [R2293](results/R2293-full-time-geometry-of-damped-fifth-level-splines-on-every-fourth-level-sphere.md) Nine added spline directions at 1/128 strength preserve every global geometric and metric gate of the fourth-level sphere. The full twelve-field simplex has 17,006 certified curvature roots.
 
 - [R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md) extends both complete repaired caps past their physical cuts by a single positive width for the entire movie, realizing the original metric exactly there. The extension retains the marked endpoints and uses the cap's true Cauchy data.
+
+- [R2195](results/R2195-a-continuous-nonlinear-ambient-correction-on-the-fixed-fourth-level-sphere.md) A continuous nonlinear ambient correction keeps full reach above .330796 and the uniform relative metric error below .980 ppm. The measured maximum on 263 times changes from 1.681712395 to 1.635641229 ppb.
