@@ -451,3 +451,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.594.** [Removing the fixed pole part, a transfer in the old theta space, and the complete first moment](results/R57-594.md). 同范数且固定旧余类一致的两个拉回之差能消掉固定极部。跨分母只需 N 整除行列式，代价是在原固定 K 维空间内酉变换旧截面。整条一次矩可写为 O(l) 个有理全纯截面的真取值，每个水平为 O(l²)，无指数大水平。
 
 - **R57.595.** [A scalar transfer on the original row and linear-size levels for every depth of the first moment](results/R57-595.md). 旧向量变换在原本征行化为固定二次符号，得到只需 N 整除行列式的精确标量差分互反。固定一对高斯同源，对每个大 q 及任意深度 a 的正密度辅助素数，完整一次矩等于二次对数权重下的这些差分，各水平仅 O(l)。
+
+- **R57.596.** [The old section vanishes on the full conductor kernel and every single weighted pullback is regular](results/R57-596.md). 原旧截面在八点导子核上全零，其有理多项式含Z(Z−1)(Z+1)。任意高斯下标的b乘拉回已全纯，原换分母定理删除f整除限制，并把精确零域扩大到2d(1+i)u整除2Im n。
