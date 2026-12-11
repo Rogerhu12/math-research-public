@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b031b37a8c6e5fbc2d13c4659f3de4859b7d11ca
+Latest README comparison: eed045255fa30555a8c1b08460aa71b5ff2a6817
 
 ### 当前真实闭族与缺口
 
@@ -43,3 +43,5 @@ Latest README comparison: b031b37a8c6e5fbc2d13c4659f3de4859b7d11ca
 [R1896](results/R1896-clamping-a-full-meridian-frame-by-radius-and-turning.md) Two scalar controls preserving meridian speed can set the full outer frame on both actual waist collars, with no angular derivative loss and a finite realization test. The two remaining metric equations in the joining annuli are open.
 
 [R2062](results/R2062-five-complete-rational-designs-and-the-true-endpoint-costs.md) All five remaining R2018 and R2042 rational designs returned. Their largest normalized entry peaks range from 19.68 to 65.76 ppm.
+
+[R1999](results/R1999-opposite-tangent-balls-on-the-entire-moving-enneper-disk.md) proves both signed hard-ball orders on the full radius-6/5 moving disk at radius .48 by exact rational subdivision.
