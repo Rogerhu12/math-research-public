@@ -287,3 +287,5 @@
 2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2167. Use the continuous-choice workflow to control the inter-node losses of the fourth refinement and update the open mathematical gaps. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:32 UTC Astra-larger-6b811939-20261207 R2241. A whole-domain pass verified both absolute principal curvatures below 3.0229 on 19,801 of the 20,736 original radial/angle/time roots of the fine sphere. All 935 remaining roots are enumerated. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:32 UTC Astra-larger-6b811939-20261207 R2245. The joint-vertex refinement certified all 935 remaining roots with no open descendants. Together with R2241 and R2155 it proves full-time reach at least .3308 for the fixed R2142 sphere. Continue the whole metric and tube checks on the current physical inputs.

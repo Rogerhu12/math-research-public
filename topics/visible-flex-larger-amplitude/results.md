@@ -227,3 +227,5 @@
 - [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) On 263 phases the independent fourth-level peak decreases to $1.681571\cdot10^{-9}$. A continuous selection controls every time on its selection grid.
 
 - [R2241](results/R2241-certified-fine-sphere-curvature-on-19801-of-20736-material-roots.md) proves both principal curvatures below 3.0229 on 19,801 complete material space–time roots of the fixed fine sphere, with 935 roots remaining.
+
+- [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) proves full-time curvature below 3.0229 and reach at least .3308, greater than a tenth of the locked fine sphere's initial diameter.

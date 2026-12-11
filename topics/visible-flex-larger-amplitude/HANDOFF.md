@@ -4,19 +4,9 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c3dc18d2b46e1adb463b90cc393e62f88e387499
+Latest README comparison: 05dd5183810e070c24abb402909721bf2f3300e0
 
-[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb684b82f920e96bfe81ecac75c726c0e2ce65b6/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
-
-[R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) The five downloadable PLYs of the exactly repaired fine sphere have 18,306 common labels each and vertex error below $10^{-13}$. All are closed, outward and free of self-intersections.
-
-[R2221](results/R2221-positive-volume-curvature-boxes-on-two-native-bands-of-the-fine-sphere.md) encloses positive-volume space–time curvature boxes on one native disk band and one shoulder band of the fine sphere.
-
-[R2036](results/R2036-free-polar-heights-and-the-complete-fitted-rim-increment.md) Actual free cap heights and outer controls were solved together. Correctly restoring the whole boundary increment gives fourfold half-time Gram errors .43281 and .43790.
-
-[R2225](results/R2225-three-adaptive-spline-fits-at-twenty-times-of-the-fixed-fine-sphere.md) fits three adaptive spatial refinements at twenty times of the byte-pinned fixed fine sphere; the three held-out peak errors are 2.8810, 1.9700 and 1.8027 parts per billion.
-
-[R2229](results/R2229-full-time-curvature-on-three-complete-annuli-of-the-fine-sphere.md) certifies both principal curvatures below 3.0229 throughout three whole native annuli, at every material angle and time of the exact fine sphere.
+[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/92791a0b1ea8095782957bef63c79ff94ae602dc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
 [R2233](results/R2233-continuous-curvature-guarded-spline-motions-on-the-fixed-fine-sphere.md) constructs continuous physical spline refinements from the fixed fine sphere. The best of three independent 516-time Gram peaks is 1.96940 parts per billion.
 
@@ -29,3 +19,5 @@ Latest README comparison: c3dc18d2b46e1adb463b90cc393e62f88e387499
 [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) On 263 phases the independent fourth-level peak decreases to $1.681571\cdot10^{-9}$. A continuous selection controls every time on its selection grid.
 
 [R2241](results/R2241-certified-fine-sphere-curvature-on-19801-of-20736-material-roots.md) proves both principal curvatures below 3.0229 on 19,801 complete material space–time roots of the fixed fine sphere, with 935 roots remaining.
+
+[R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) proves full-time curvature below 3.0229 and reach at least .3308, greater than a tenth of the locked fine sphere's initial diameter.
