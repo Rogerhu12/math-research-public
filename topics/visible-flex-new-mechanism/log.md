@@ -723,3 +723,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 angular-quarter-shift-of-two-lids-with-a-free-axis-difference.yml，用于把保护材料标移进实盘，并在整腰轮廓可变时同时对价两盖。
 
 - A [全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
+
+- A 在 .github/workflows/ 增加 annular-closure-with-stationary-ruling-endpoints.yml，用于验证全时同一材料结点、九个固定斜率的真连续回带。
