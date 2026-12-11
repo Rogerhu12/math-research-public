@@ -465,3 +465,5 @@
 - [R2085](results/R2085-a-moving-partition-for-the-early-turns-of-a-thinner-belt.md) A short initial straight permits signed rim-centre heights. Eleven endpoint searches pass their sampled tests and seven of eight phase laws separate the opposite early turns on the tested grid. The initial corner still needs reshaping.
 
 - [R1944](results/R1944-independent-adjustment-of-the-physical-waist-to-cap-distances.md) Independently control finite hard-to-hard distances and total area by actual free-shoulder displacements.
+
+- [R2055](results/R2055-global-angular-uniformization-and-physical-radius-on-the-higher-order-resonant-sphere.md) Global angular reconstruction on the fixed initial sphere gives 23.3122 and 28.3653 ppm on the two denser readbacks.

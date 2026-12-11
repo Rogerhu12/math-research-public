@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c2a53ff165691251540550b5ddcaaf8d91d1637a
+Latest README comparison: b28041b996e682408b92f96bf5cebc490059cfe7
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -39,3 +39,5 @@ Latest README comparison: c2a53ff165691251540550b5ddcaaf8d91d1637a
 [R2085](results/R2085-a-moving-partition-for-the-early-turns-of-a-thinner-belt.md) A short initial straight permits signed rim-centre heights. Eleven endpoint searches pass their sampled tests and seven of eight phase laws separate the opposite early turns on the tested grid. The initial corner still needs reshaping.
 
 [R1944](results/R1944-independent-adjustment-of-the-physical-waist-to-cap-distances.md) Independently control finite hard-to-hard distances and total area by actual free-shoulder displacements.
+
+[R2055](results/R2055-global-angular-uniformization-and-physical-radius-on-the-higher-order-resonant-sphere.md) Global angular reconstruction on the fixed initial sphere gives 23.3122 and 28.3653 ppm on the two denser readbacks.
