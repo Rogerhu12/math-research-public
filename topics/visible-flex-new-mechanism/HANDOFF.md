@@ -6,17 +6,19 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root　任意共同靶与真实两轴
+## A root　整盘联解与四根实物
 
 [已证几何闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 有初径<2.958991、.296整管、双签材幅.895与异像，[整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md) 仅6%。旧极张量有3ppm底，[真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 已修混合因子2，真末谱.04168焦1.0943，续九频实际双谱48744797836。
 
-[全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 严迫旧端任意共同g误>.01633631905。四整体量新实支撑在整16段已证全角闭嵌入、异像和双轴同长近似。[新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
+[任意g互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 旧端误>.0163363。[镜轴全谱](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 旧16段轴谱过但焦2.654。
 
-[五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 由完整腰二喷价全三Gram，二根支谱.050355焦.997751，末场继续空间扩充48748039367。四根全导支接受48步后谱.0723焦1.00234、初包球1.484853，保留16502447249继续改真实支撑和整域度量。[隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 的校正行再平方已过核。[两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) 末物角curl实返，完整角积分支48739809508仍在跑。
+[自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 双根末谱.050355，扩充48748039367。四根谱.0723，物理修管后旧角谱.88534；已起实际物理与材料恢复联解48751365806。
 
-[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
+[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。257层真根48750759188在所有插段的双轴镜长误<1.636e−7。
 
 [全部当前证明与实算入口](open.md)。每个改物须独自证全时管、同相双幅、同一固定g与冻结后加密，几何证不迁移。[前输入与接口](https://github.com/Rogerhu12/math-research-public/blob/2d8b4806a911b7c8c8e9276df6927caa107c278b/topics/visible-flex-new-mechanism/HANDOFF.md)。
+
+
 
 ## B global　卷盘与完整外壳
 
