@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2173（A factorial-free interpolation of the true inert Gram matrix and its exact separation cost）**。在总权 $3(p+1)$ 或 $5(p+1)$ 消去 Lucas 系数并处理共振。整个惯性素数窗的原 Gram 可插成一个非零整行列式，不需共同总权。对 $3m<p<5m$，上界指数主项 $m^2$，坏首位所迫下界主项 $2m^2/3$，隔离各节点的选择器在反射条件下不能普适降低首常数。[完整证明](results/R2173-a-factorial-free-interpolation-of-the-true-inert-gram-matrix-and-its-exact-separation-cost.md)。
+
 - **R2172（The separate rank cost of every elementary divisor of a Tate–Shafarevich capitulation kernel）**。初等 p 扩张反射域若杀原 Sha 中 Smith 型 $\bigoplus\mathbf Z/p^{m_i}$，则 $\operatorname{rank} E(B)-2\ge\sum(p^{m_i}-1)$。任意 p 群满阶类强迫整群环增广理想饱和分裂。平面中 d 条 p² 阶类强迫 p+1 个角各真实重数至少 d。[完整证明](results/R2172-the-separate-rank-cost-of-every-elementary-divisor-of-a-tate-shafarevich-capitulation-kernel.md)。
 
 - **R2171（An exponential gap for all integral jets and the exact real distance of every simultaneous character）**。两型整格在归一化导数范数下有指数间隙。全体整数射流中指数界内只有次数至多十五的多项式，固定有限个普通条件即压成原截面一线。任意实泛函到第一对偶格的距离由这条线上的取值确定到指数小误差。对任意所保留的研究素数集算出全部最短代表分布及覆盖半径。[完整证明](results/R2171-an-exponential-gap-for-all-integral-jets-and-the-exact-real-distance-of-every-simultaneous-character.md)。
