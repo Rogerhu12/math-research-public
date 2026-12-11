@@ -1,0 +1,227 @@
+name: Enclose the meridian approximation error on the original whole sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-directed-meridian-defects-of-the-original-whole-sphere.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Certify the original meridian chart ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=a1eced239788f7c9e39de611999a421e601f4d7a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1fff1350e3f34c921da767202ecfc0d36fcd8776
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/frozen-centre
+      - name: Restore the exact original section-two producer and evaluate the unchanged motion
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/frozen-centre"
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/959dde563cc05fc49b942b74e94a800c636497ec --jq .content | base64 -d > original-literal.json
+          test "$(git hash-object original-literal.json)" = 959dde563cc05fc49b942b74e94a800c636497ec
+          python - <<'RESTORE_LITERAL'
+          from pathlib import Path
+          import json
+          obj=json.loads(Path("original-literal.json").read_text())
+          assert set(obj)=={"coupled.py","fixed_dirichlet_cap.py","cap_rim.py"}
+          for name, source in obj.items():Path(name).write_text(source)
+          RESTORE_LITERAL
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > meridian_defect.py <<'DIRECTED_SOURCE'
+          """Directed residual bounds between the original DOP853 interpolants and the exact R2106 meridian."""
+          import json,math,os
+          from fractions import Fraction as F
+          from pathlib import Path
+          from flint import arb as A,ctx
+          import coupled as c
+          import actual_endpoints as ep
+          import directed_geometry as g
+          ctx.prec=192
+          N=26
+          one=A(1);zero=A(0)
+          def ar(x):
+              if isinstance(x,A):return x
+              f=F(x);return A(f.numerator)/f.denominator
+          def finite(x):
+              if not x.is_finite():raise ValueError('nonfinite Arb bound')
+              return x
+          def hi(x):return finite(x).upper()
+          def lo(x):return finite(x).lower()
+          def mag(x):return hi(abs(x))
+          def plus(a,b):
+              return [u+v for u,v in zip(a+[zero]*max(0,len(b)-len(a)),b+[zero]*max(0,len(a)-len(b)))]
+          def sc(a,k):return [x*k for x in a]
+          def prod(a,b,n=None):
+              k=len(a)+len(b)-1 if n is None else min(n+1,len(a)+len(b)-1)
+              o=[zero]*k
+              for i,u in enumerate(a[:k]):
+                  for j,t in enumerate(b[:k-i]):o[i+j]=o[i+j]+u*t
+              return o
+          def deriv(p):return [v*i for i,v in enumerate(p) if i]
+          def sup(p):return hi(sum(map(mag,p),zero))
+          def ev(p,v):
+              x=zero
+              for k in reversed(p):x=x*v+k
+              return x
+          def composed(poly,T):
+              v=[zero]
+              for a in reversed(poly):
+                  v=prod(v,T,N);v[0]+=a
+              return v
+          def cheight(p):
+              out=[p[0].exp()]
+              for i in range(1,N+1):
+                  out.append(sum((j*p[j]*out[i-j] for j in range(1,min(i,len(p)-1)+1)),zero)/i)
+              return out
+          Pq=g.scale(ep.phi,g.Bf)
+          Vq=g.add(g.mul(Pq,Pq),g.scale(g.spatial(Pq),F(-1,2)))
+          PP=list(map(ar,Pq));VV=list(map(ar,Vq))
+          Mpv=sup(PP);Mvv=sup(VV)
+          L=ar(F('.2415')*(1+F.from_float(ep.PARAMETERS[0][3])));B=ar(g.Bf)
+          def series(seg):
+              a,b=ar(float(seg.t_old)),ar(float(seg.t));half=(b-a)/2;mid=(a+b)/2;h=ar(float(seg.h))
+              hyp=[mid.tanh()]
+              for i in range(N):
+                  sq=sum((hyp[j]*hyp[i-j] for j in range(i+1)),zero)
+                  hyp.append(half*((1 if i==0 else 0)-sq)/(i+1))
+              ps,vs=composed(PP,hyp),composed(VV,hyp)
+              t0=(mid-a)/h;t1=half/h
+              ys=[]
+              for j in range(len(seg.y_old)):
+                  v=[zero]
+                  for i,row in enumerate(reversed(seg.F)):
+                      v[0]+=ar(float(row[j]))
+                      v=prod(v,[t0,t1] if not i%2 else [1-t0,-t1])
+                  v[0]+=ar(float(seg.y_old[j]));ys.append(v)
+              eta=2*half;tail=hi(eta**(N+1)/(1-eta))
+              return a,b,half,ys,ps,vs,tail
+          def endpointjump(Y,last):
+              return [mag(ev(p,-one)-x) for p,x in zip(Y,last)]
+          def record(stage,**kwargs):
+              rows.append(dict(stage=stage,**kwargs));Path('meridian-errors.json').write_text(json.dumps(rows,allow_nan=False))
+              print('MERIDIAN',json.dumps(rows[-1],allow_nan=False),flush=True)
+          def upfloat(x):
+              return math.nextafter(float(hi(x)),math.inf)
+          def cap():
+              e=[zero]*4;last=[zero]*4
+              largest=[zero]*4;capmax=[zero]*4;used=0
+              # Use one strictly positive lower bound on u for the cut and inversion.
+              umin=one;maxrate=[zero]*4;cut_error=None
+              for segment in c.geom.sol.sol.interpolants:
+                  a,b,dh,Y,p,v,tail=series(segment);used+=1;dx=2*dh
+                  jumps=endpointjump(Y,last);e=[hi(x+y) for x,y in zip(e,jumps)]
+                  u,lr,z,lk=Y
+                  r0=hi(sup(plus(plus(sc(deriv(u),1/dh),prod(u,u)),sc(v,-1)))+tail*Mvv)
+                  r1=sup(plus(sc(deriv(lr),1/dh),u))
+                  r3=hi(sup(plus(plus(sc(deriv(lk),1/dh),sc(u,-2)),sc(p,2)))+2*tail*Mpv)
+                  # Bound exp(2 lr) on the complex disk |x-centre|<=min(.15,4*half).
+                  # Its Taylor remainder is bounded by Cauchy on the scaled disk 4.
+                  rad=ar(4)
+                  p2=sc(lr,2);emin=hi(p2[0]+sum((mag(q)*rad**j for j,q in enumerate(p2) if j),zero))
+                  erem=hi(emin.exp()*rad**(-N-1)/(1-1/rad))
+                  et=cheight(p2);r2=hi(sup(plus(sc(deriv(z),1/dh),sc(et,-L)))+mag(L)*erem)
+                  ulim=lo(u[0]-sup(u[1:]));large=ar('1e-8')
+                  rate=max(zero,hi(-2*ulim+large))
+                  eu=hi((e[0]+dx*r0)*(dx*rate).exp())
+                  if not eu<large:raise ArithmeticError('Riccati bootstrap '+str(eu))
+                  er=hi(e[1]+dx*(r1+eu))
+                  ek=hi(e[3]+dx*(r3+2*eu))
+                  maxlr=hi(lr[0]+sup(lr[1:]))
+                  ez=hi(e[2]+dx*(r2+mag(L)*(2*maxlr).exp()*((2*er).exp()-1)))
+                  e=[eu,er,ez,ek];last=[ev(x,one) for x in Y]
+                  largest=[max(x,y) for x,y in zip(largest,e)]
+                  cut=ar('3.2')
+                  if a<=cut and cut<=b:
+                      xp=(cut-(a+b)/2)/dh
+                      cut_error=hi(mag(ar(float(c.geom.R)).log()-ev(lr,xp))+er)
+                  if b>=cut:
+                      capmax=[max(x,y) for x,y in zip(capmax,e)]
+                      umin=min(umin,lo(ulim-eu))
+                      for i,x in enumerate(Y):maxrate[i]=max(maxrate[i],hi(sup(deriv(x))/dh))
+              # Exact positive-r continuum extends beyond the last inverse-radius floating call.
+              if not umin>ar('.1'):raise ArithmeticError('no inverse')
+              ub=hi(mag(last[0]-B)+e[0]);d=ar('1e-8')
+              derivp=sup(list(map(ar,g.deriv(Pq))));derivv=sup(list(map(ar,g.deriv(Vq))))
+              tiny=(-ar(128)).exp()
+              L1=hi((ub+derivv*tiny)/(2*B-d))
+              if not ub+derivv*tiny<d:raise ArithmeticError('polar bootstrap')
+              lk_tail=hi(e[3]+2*(L1+derivp*tiny))
+              z_tail=hi(e[2]+L*(2*(last[1]+e[1])).exp()/(2*(B-d)))
+              if cut_error is None:raise ArithmeticError('cut not covered')
+              # Difference of exact inverse coordinates of the true and stored dense meridians.
+              # A floating root additionally has its own explicit residual to divide by umin.
+              inverse=hi((cut_error+e[1])/umin)
+              record('cap',segments=used,max_state=list(map(upfloat,largest)),finite_cap_state=list(map(upfloat,capmax)),
+                     dense_polynomial_inverse_dx=upfloat(inverse),cut_log_radius_error=upfloat(cut_error),finite_cap_interpolant_x_rates=list(map(upfloat,maxrate)),
+                     u_lower=math.nextafter(float(umin),-math.inf),pole_k_log=upfloat(lk_tail),pole_z=upfloat(z_tail),tail_L1_u_minus_B=upfloat(L1),
+                     tail_logr_start_upper=upfloat(last[1]+e[1]))
+          def shoulder():
+              e=zero;lherr=zero;last=[one,zero,zero,zero];minimum=one;peak=zero;lhpeak=zero;used=0
+              for seg in c.sol.sol.interpolants:
+                  a,b,dh,Y,p,v,tail=series(seg);dx=2*dh;u,up,_,lh=Y;used+=1
+                  jumps=endpointjump(Y,last);e=hi(e+max(jumps[:2]));lherr=hi(lherr+jumps[3])
+                  r0=sup(plus(sc(deriv(u),1/dh),sc(up,-1)))
+                  r1=hi(sup(plus(sc(deriv(up),1/dh),sc(prod(v,u),-1)))+tail*Mvv*sup(u))
+                  rh=hi(sup(plus(sc(deriv(lh),1/dh),sc(p,2)))+2*tail*Mpv)
+                  lip=max(one,hi(sup(v)+tail*Mvv))
+                  e=hi((e+dx*max(r0,r1))*(lip*dx).exp());lherr=hi(lherr+dx*rh)
+                  peak=max(peak,e);lhpeak=max(lhpeak,lherr);last=[ev(z,one) for z in Y]
+                  minimum=min(minimum,lo(u[0]-sup(u[1:])-e))
+                  if b>=ar('3.2'):break
+              if not minimum>ar('.5'):raise ArithmeticError('G lower bound')
+              record('shoulder',segments=used,end=upfloat(b),G_and_Gprime_absolute=upfloat(peak),log_h_absolute=upfloat(lhpeak),
+                     G_lower=math.nextafter(float(minimum),-math.inf))
+          if __name__=='__main__':
+              rows=[]
+              if int(os.environ['LEVEL']):cap()
+              else:shoulder()
+          DIRECTED_SOURCE
+          python -u meridian_defect.py
+          wc -c meridian_defect.py meridian-errors.json
+          sha256sum meridian_defect.py meridian-errors.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-analytic-meridian-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/frozen-centre/meridian_defect.py
+            ${{ runner.temp }}/frozen-centre/meridian-errors.json
