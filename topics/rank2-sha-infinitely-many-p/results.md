@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2070（The ordinary logarithmic derivative on the full marked Hasse polynomial family and its transverse double zero）**。普通处同一原谐多项式在 Hasse 可逆开集上作整权插值，权导除以 log(1+p) 在原点恰为固定单位乘原受限测度对数。另取保原标记的固定选择函数使零权特化在 Y₀ 准确二重，其局部 Weierstrass 判别式一阶导准确信号为原切线；全局真行列式的额外整除也逐位计入。[完整证明](results/R2070-the-ordinary-logarithmic-derivative-on-the-full-marked-hasse-polynomial-family-and-its-transverse-double-zero.md)。
+
 - **R2069（The exact projection of the integer table at every squarefree shell and eighty-nine in every progression）**。把同一模720整数表延至所有平方自由分裂壳，严格保留零坐标的 $s-1$ 项，得 $Z_{st}\bmod t=Z_t^{a_s(B)-\delta_s-\bar\delta_s}$ 及六种权的整有理函数转移。任一可逆分裂等差类内存在固定素因子 $s$ 及正密度的另一因子 $t$，使 $Z_{st}^*$ 在 $t$ 分量模任意固定有限生成群仍有任意深的89阶。该分量不自动传到素壳 $s$。[完整证明](results/R2069-the-exact-projection-of-the-integer-table-at-every-squarefree-shell-and-eighty-nine-in-every-progression.md)。
 
 - **R2068（Positive primitive CM central values at a fixed absolute depth in every sufficiently large inert tower）**。所有充分大惯研究素 p，在固定的奇指标 n=10001和每个更深奇层，三曲线原本原中央值逐角色皆正。正的双向 Möbius 多项式整批消去小于 c(log p)² 的分裂素方向，对剩余粗方向作乘积计数及截断 Euler 倒数，给未加权均值至少 exp(−C log p/loglog p)。[完整证明](results/R2068-positive-primitive-cm-central-values-at-a-fixed-absolute-depth-in-every-sufficiently-large-inert-tower.md)。

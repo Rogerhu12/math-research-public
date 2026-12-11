@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3dd741a2bc695b92fd6f30cb6e936bb99259531d
+最近读过的提交：d0cac55e5418d01ade8207de2d5825bad3657faa
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2062：Positive rational traces for every digit of the original wild derivative norm
-
-任取 m 个不同奇层，原伴点商以正权有理迹恢复导数范数模 p^m。原 E225 互反定号行清一次固定分母后，每个本原值除 2−ζ−ζ⁻¹ 是实全局代数整数；整 Fejér 权给正普通整数，模 p^m 精确读取判别通常主部的原二次系数平方。[完整证明](results/R2062-positive-rational-traces-for-every-digit-of-the-original-wild-derivative-norm.md)。
 
 ### R2063：The fixed linear symbol at eighty-nine and its full distribution on the central Galois group
 
@@ -50,3 +46,7 @@
 ### R2069：The exact projection of the integer table at every squarefree shell and eighty-nine in every progression
 
 把同一模720整数表延至所有平方自由分裂壳，严格保留零坐标的 $s-1$ 项，得 $Z_{st}\bmod t=Z_t^{a_s(B)-\delta_s-\bar\delta_s}$ 及六种权的整有理函数转移。任一可逆分裂等差类内存在固定素因子 $s$ 及正密度的另一因子 $t$，使 $Z_{st}^*$ 在 $t$ 分量模任意固定有限生成群仍有任意深的89阶。该分量不自动传到素壳 $s$。[完整证明](results/R2069-the-exact-projection-of-the-integer-table-at-every-squarefree-shell-and-eighty-nine-in-every-progression.md)。
+
+### R2070：The ordinary logarithmic derivative on the full marked Hasse polynomial family and its transverse double zero
+
+普通处同一原谐多项式在 Hasse 可逆开集上作整权插值，权导除以 log(1+p) 在原点恰为固定单位乘原受限测度对数。另取保原标记的固定选择函数使零权特化在 Y₀ 准确二重，其局部 Weierstrass 判别式一阶导准确信号为原切线；全局真行列式的额外整除也逐位计入。[完整证明](results/R2070-the-ordinary-logarithmic-derivative-on-the-full-marked-hasse-polynomial-family-and-its-transverse-double-zero.md)。
