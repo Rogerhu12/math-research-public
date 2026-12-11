@@ -8,7 +8,7 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=5d68e1a300685881e5f007ff6d1a7aa96199e21b
+          baseline=91f661b982130a3fced7c0b5893fe9df53fb4bb7
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,64 +29,173 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Certify the lower aligned height with exact directional ball bounds
+      - name: Certify polynomial upper bounds for an actual initial mirror geodesic
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Certify the sharper aligned hard-ball cone order at height 5.10.
+          // Seek a polynomial upper length bound and certify it in exact Bernstein form.
           #include <fstream>
           #include <cstdlib>
           int main(){
-          std::ofstream("raised_bounds.py") << R"ASTRA_PY("""Exact rational comparisons for the 5.10 aligned raised hard input."""
+          std::ofstream("mirror_calibration.py") << R"ASTRA_PY("""Optimize and certify a polynomial length calibration on the full mirror rectangle."""
+          import json
           from fractions import Fraction as F
-          def q(x):return F(x)
-          def check(v,name):
-              if not v:raise AssertionError(name)
-              print("RAISED_ASSERT",name,flush=True)
-          def quadratic(name,a,b,c,d):
-              a,b,c,d=map(q,(a,b,c,d))
-              aa=b*b+d*d-1;bb=a*b+c*d+1;cc=a*a+c*c-1
-              gap=aa*cc-bb*bb
-              check(aa>0 and gap>0,name+" quadratic")
-              print("RAISED_QUADRATIC",name,"A",aa,"B",bb,"C",cc,"AC_MINUS_B2",gap,"MIN",gap/aa,float(gap/aa),flush=True)
-          check(q("1.4142")**2<2<q("1.4143")**2,"root two")
-          check(q("1.5708")/q("1.4142")+q(".0001")<q("1.112"),"cS")
-          check(q("6.54")/q("1.4143")-q("1.4143")*q("1.112")>q("3.05"),"turn")
-          check(q("2")-q(".715")*q("1.112")>q("1.20"),"plate height compensation")
-          check(-q("1.4")+q(".715")*(q("1.04")+q("1.112"))<q(".14"),"low plate vertical")
-          check(q(".96")**2*(1+F(2,25))<1,"normal vertical")
-          check(F(1,36)+F(1,64)==F(25,576),"primitive coefficient")
-          check(q(".88")*q("1.2")-F(25,3456)*q("1.2")**3<q("1.044"),"disk y inner centre")
-          check(F(1,36)*F(7,72)/F(25,144)**2<q(".09"),"disk b slope")
-          check(1+q("1.4")/q("3.142")>q("1.44"),"h time slope")
-          check(q(".72")*q(".09")/q("1.44")<=q(".045"),"disk height correction")
-          check(q("3.51")-q("1.473")>2,"early phase")
-          check(q("2.23")-q("1.044")*q(".6")>q("1.6"),"high plate short lambda")
-          check((q("4.01")-q(".045")*q(".715"))*q(".6")>q("2.0001"),"high plate positive vertical")
-          check(q("1.20")*(q("2.23")-q("1.044"))>q(".045")*q("4.01"),"high plate monotone h")
-          quadratic("high_plate","2.23","1.044","2.0001","4.01")
-          check(q("2.23")-q("1.473")*q(".49")>q("1.49"),"low plate short lambda")
-          check(q("3.94")*q(".49")-q(".14")>q("1.49"),"low plate long lambda")
-          check(q("3.05")-q("1.473")*q(".6")>q("1.6"),"turn short lambda")
-          check(q("3.94")*q(".6")>q("2.0001"),"turn positive vertical")
-          quadratic("turn","3.05","1.473","2.0001","3.94")
-          print("RAISED_COMPLETE",flush=True)
+          from functools import lru_cache
+          from math import comb
+          from pathlib import Path
+          import numpy as np
+          from scipy.optimize import linprog
+          
+          M=F("5.72")
+          ANGLE=F(".965")
+          BETA=F("1.51")
+          CUTOFF=F("6.999")
+          ROUND=10**9
+          RANGES=[F(".903"),F(".925"),F(".95"),F(".975"),F(".99"),F(1)]
+          WORDS=[(4,6,4,4),(6,10,4,6)]
+          def number(x,exact):return F(x) if exact else float(x)
+          def values(a,exact):return np.asarray(a,dtype=object if exact else float)
+          def zeros(shape,exact):return np.full(shape,F(0),dtype=object) if exact else np.zeros(shape)
+          def ones(shape,exact):return np.full(shape,F(1),dtype=object) if exact else np.ones(shape)
+          def product(x,y,exact):
+              n,m,k=x.shape;p,q=y.shape
+              n-=1;m-=1;p-=1;q-=1
+              out=zeros((n+p+1,m+q+1,k),exact)
+              for i in range(n+1):
+                  for j in range(m+1):
+                      for a in range(p+1):
+                          for b in range(q+1):
+                              if not y[a,b]:continue
+                              f=F(comb(n,i)*comb(p,a)*comb(m,j)*comb(q,b),comb(n+p,i+a)*comb(m+q,j+b))
+                              out[i+a,j+b]+=x[i,j]*number(f,exact)*y[a,b]
+              return out
+          
+          def elevate(a,n,m,exact):
+              return product(a,ones((n-a.shape[0]+2,m-a.shape[1]+2),exact),exact)
+          
+          def polynomial(B,A,k,one,exact):
+              # Polynomial in y=z/M and t, for either extreme signed curvature k.
+              n,m,p=B.shape;n-=1;m-=1
+              y=values([[0],[1]],exact)
+              D=values([[1,0,1]],exact)
+              two=values([[0,1,0]],exact)
+              term1=product(np.diff(B,axis=0)*n,values([[0,0],[2,-2]],exact),exact)
+              rhs=number(k*M,exact)*y*D-two
+              rhs=product(rhs[...,None],D,exact)[...,0]
+              term2=product(np.diff(B,axis=1)*m,rhs,exact)
+              return (elevate(term1,n+1,m+3,exact)+term2+
+                      elevate((2*two)[...,None]*A,n+1,m+3,exact)
+                      -elevate((number(2*M,exact)*y*D)[...,None]*one,n+1,m+3,exact))
+          
+          @lru_cache(maxsize=None)
+          def restrict(n,lo,hi,exact):
+              # Blossom of the Bernstein basis at n-i copies of lo and i copies of hi.
+              arr=zeros((n+1,n+1),exact)
+              for i in range(n+1):
+                  for j in range(n-i+1):
+                      for k in range(i+1):
+                          val=comb(n-i,j)*lo**j*(1-lo)**(n-i-j)*comb(i,k)*hi**k*(1-hi)**(i-k)
+                          arr[i,j+k]+=number(val,exact)
+              return arr
+          
+          def box(a,l,r,u,v,exact):
+              n,m,p=a.shape
+              R=restrict(n-1,l,r,exact)
+              T=restrict(m-1,u,v,exact)
+              b=(R@a.reshape(n,-1)).reshape(n,m,p)
+              c=(T@b.transpose(1,0,2).reshape(m,-1)).reshape(m,n,p)
+              return c.transpose(1,0,2)
+          
+          def pieces(a,nx,nt,exact):
+              for i in range(nx):
+                  for j in range(nt):
+                      yield box(a,F(i,nx),F(i+1,nx),F(j,nt),F(j+1,nt),exact)
+          
+          def endpoint(B,r0,r1,disk,exact):
+              lo,hi=(F("4.595"),F("4.61")) if disk else (F("2.99"),F("3.001"))
+              return box(B,lo/(r1*M),hi/(r0*M),F(".60"),F(".62"),exact)
+          
+          def solve(word):
+              n,m,nx,nt=word
+              size=(n+1)*(m+1);N=size+2*len(RANGES)
+              # Variables are B, A, total, and one lower/upper endpoint value for each radius bin.
+              I=np.eye(N+1);B=I[:size].reshape(n+1,m+1,-1)
+              A=I[size];T=I[size+1];one=I[-1]
+              rows=[]
+              for k in (-1,1):
+                  P=polynomial(B,A,k,one,False)
+                  margin=np.linspace(0.,1.,n+2)[:,None,None]*one*2.e-5
+                  for a in pieces(P-margin,nx,nt,False):
+                      rows.append(a.reshape(-1,N+1))
+              for ir,(r0,r1) in enumerate(zip(RANGES[:-1],RANGES[1:])):
+                  low=I[size+2+2*ir];up=I[size+3+2*ir]
+                  rows.append((endpoint(B,r0,r1,False,False)-low).reshape(-1,N+1))
+                  rows.append((up-endpoint(B,r0,r1,True,False)).reshape(-1,N+1))
+                  for r in (r0,r1):
+                      rows.append((T-float(r)*(float(ANGLE)*A+up-low-float(BETA)*one))[None])
+              H=np.vstack(rows)
+              bounds=[(-100,100)]*N
+              bounds[0]=(0.,0.);bounds[size]=(0.,30.)
+              ret=linprog(T[:-1],A_ub=-H[:,:-1],b_ub=H[:,-1],bounds=bounds,method="highs",
+                          options={"primal_feasibility_tolerance":1.e-9,"dual_feasibility_tolerance":1.e-9})
+              print("MIRROR_LP",json.dumps(dict(word=word,success=ret.success,message=ret.message,
+                          constraints=len(H),variables=N,value=ret.fun)),flush=True)
+              if not ret.success:raise ValueError("calibration LP")
+              return [int(round(float(v)*ROUND)) for v in ret.x[:size+1]]
+          
+          def certify(word,ints):
+              n,m,nx,nt=word
+              A=F(ints[-1],ROUND)
+              B=values([F(i,ROUND) for i in ints[:-1]],True).reshape(n+1,m+1,1)
+              one=values([F(1)],True)
+              if A<=0:raise ValueError("positive angular calibration")
+              mins=[]
+              for k in (-1,1):
+                  P=polynomial(B,values([A],True),k,one,True)
+                  cells=[a.min() for a in pieces(P,nx,nt,True)]
+                  lower=min(cells);mins.append(str(lower))
+                  if lower<0:raise ValueError("negative exact polynomial coefficient "+str(lower))
+              estimates=[]
+              for r0,r1 in zip(RANGES[:-1],RANGES[1:]):
+                  low=endpoint(B,r0,r1,False,True).min()
+                  up=endpoint(B,r0,r1,True,True).max()
+                  cost=ANGLE*A+up-low-BETA
+                  upper=max(r0*cost,r1*cost)
+                  estimates.append(dict(interval=[str(r0),str(r1)],initial_length_over_radius=str(cost+BETA),
+                                      adjusted_bound=str(upper),decimal=float(upper)))
+              final=max(F(z["adjusted_bound"]) for z in estimates)
+              summary=dict(word=word,A=str(A),coefficient_minima=mins,estimates=estimates,
+                           length_minus_beta_r=str(final),upper=float(final),strict_gap=str(CUTOFF-final),
+                           gap=float(CUTOFF-final),rules_out_terminal_height_5_10=bool(final<CUTOFF))
+              print("MIRROR_CERTIFIED",json.dumps(summary),flush=True)
+              return dict(word=word,rounded_integers=ints,denominator=ROUND,summary=summary)
+          
+          def main():
+              out=[]
+              for word in WORDS:
+                  ints=solve(word)
+                  out.append(certify(word,ints))
+                  Path("mirror_calibrations.json").write_text(json.dumps(out)+"\n")
+              print("MIRROR_COMPLETE",len(out),flush=True)
+          if __name__=="__main__":main()
           )ASTRA_PY";
-          return std::system("python3 -u raised_bounds.py")?1:0;
+          return std::system("python3 -u mirror_calibration.py")?1:0;
           }
           ASTRA_LITERAL
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           export XLA_FLAGS='--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1'
+          python3 -m pip install --disable-pip-version-check --quiet numpy==1.26.4 scipy==1.14.1
           g++ -std=c++17 -O3 -o four four.cpp
           ./four | tee four.txt
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-raised-cones-107
+          name: spatial-mirror-calibration-108
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
             ${{ runner.temp }}/*.py
+            ${{ runner.temp }}/mirror_calibrations.json
