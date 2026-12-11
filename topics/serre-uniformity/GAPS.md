@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-forcing-logarithmically-many-distinct-even-trace-decompositions-of-the-original-fourfolds**（已证明）：[完整证明](results/R2119-forcing-logarithmically-many-distinct-even-trace-decompositions-of-the-original-fourfolds.md)。不用分母、类数、局部限制，强迫 ≫log p 个不同有理素数、不同 CM 序判别式及不同四维极化的匹配。每一次均发生指定偶迹分解。用三个交比与配对判别式组成的单位方程，处理所有退化子和并消去奇迹分解贡献。
+
+判别式、素数与四维标签可同时不同，但匹配数仍低于所有可能接触数。未得一致性上界。
+
 **R2119-the-even-trace-test-on-two-adjacent-graphs-for-every-fourfold-decomposition**（已证明）：[完整证明](results/R2119-the-even-trace-test-on-two-adjacent-graphs-for-every-fourfold-decomposition.md)。将每一次四维分解精确化成两张相邻 p 图之一的偶迹 Kani 判据。给定 X 后至多 2(p−1) 个候选范数，纯虚自同态在模 p 上的方向也完全指定。
 
 这仍允许小判别式 CM 处的高度重合。要从有限域条件转到同步高度或全局矛盾。
