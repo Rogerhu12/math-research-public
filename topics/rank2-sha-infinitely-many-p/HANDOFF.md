@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：832135e313a5d60be49a41451d903619fc7f6fb2
+最近读过的提交：fe9317425b2e7028ff0891c438fb25284b6b876c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1916：An explicit nonzero annular derivative and infinitely many exterior primes on the marked 67-ray
-
-在研究素数67，原648标记与二层737个本原轨点给首指标2，三种精确运算得到第58对数导数57 mod 67。故所有充分高的原平凡驯角有号整数均含外素因子，单条研究射线产生无穷个不同外素数。[完整证明](results/R1916-an-explicit-nonzero-annular-derivative-and-infinitely-many-exterior-primes-on-the-marked-67-ray.md)。
-
 ### R1917：One motivic symbol at composite level and its two finite-field points for the full horizontal modulus
 
 在同一全复合层的一枚 Siegel 单位 K₂ 符号上同时恢复两条原 Kato 列的全部研究素幂分量。粗数筛使一切交叉 Euler 因子为单位，有限域的两个真点经 −W 倍直接给原 Frobenius 读数。[完整证明](results/R1917-one-motivic-symbol-at-composite-level-and-its-two-finite-field-points-for-the-full-horizontal-modulus.md)。
@@ -38,3 +34,7 @@
 ### R1920：Infinitely many primitive auxiliary tame rays inherit the nonzero marked 67 obstruction
 
 利用原67射线的57读数、完整辅助核分布和旋分塔内S单位的迹，把无穷外素传播到正密度变化的真实阶67驯角色。给出两向共同核，并证明独立增加辅助素因子时，至少一向能在每个高层检测到外素的比例指数趋一。[完整证明](results/R1920-infinitely-many-primitive-auxiliary-tame-rays-inherit-the-nonzero-marked-67-obstruction.md)。
+
+### R1921：A common integral factor of the Robert and Brandt arrays and one complete cyclotomic trace
+
+在参考混合坐标为单位的双惯辅助对上，除去两条轴后真实 Robert 阵是同一整因子的平方乘单位，对角表是它与反演的积乘单位。任一本原双非平值及一条完整圆分迹分别给出剩余与任意精度检验。[完整证明](results/R1921-a-common-integral-factor-of-the-robert-and-brandt-arrays-and-one-complete-cyclotomic-trace.md)。

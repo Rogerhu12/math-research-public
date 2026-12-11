@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1921（A common integral factor of the Robert and Brandt arrays and one complete cyclotomic trace）**。在参考混合坐标为单位的双惯辅助对上，除去两条轴后真实 Robert 阵是同一整因子的平方乘单位，对角表是它与反演的积乘单位。任一本原双非平值及一条完整圆分迹分别给出剩余与任意精度检验。[完整证明](results/R1921-a-common-integral-factor-of-the-robert-and-brandt-arrays-and-one-complete-cyclotomic-trace.md)。
+
 - **R1920（Infinitely many primitive auxiliary tame rays inherit the nonzero marked 67 obstruction）**。利用原67射线的57读数、完整辅助核分布和旋分塔内S单位的迹，把无穷外素传播到正密度变化的真实阶67驯角色。给出两向共同核，并证明独立增加辅助素因子时，至少一向能在每个高层检测到外素的比例指数趋一。[完整证明](results/R1920-infinitely-many-primitive-auxiliary-tame-rays-inherit-the-nonzero-marked-67-obstruction.md)。
 
 - **R1919（One sign on the whole inert auxiliary product and the full-depth diagonal comparison）**。两张真实对角表的混合矩在偶层归一后皆有非零剩余级数。全辅助群上的开根符号因此统一。研究素数惯性且参考混合坐标为单位时，原通常主部无限迫对角坐标在实际深度整层消失。[完整证明](results/R1919-one-sign-on-the-whole-inert-auxiliary-product-and-the-full-depth-diagonal-comparison.md)。
