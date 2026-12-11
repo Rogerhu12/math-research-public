@@ -46,6 +46,39 @@ def smooth_motion(x,y,weights,sign):
     return d,w[:,None]*(yc-xc@rot)/d
 
 
+
+class ContactBank:
+    def __init__(self,axes):
+        self.axes=axes;self.points=[];self.n=joint.sphere(5)[0];self.raw=free.first.last.RawGeometry(axes,self.n)
+    @staticmethod
+    def fields(B,sc,r):
+        u,g,h,a,b,c=B@sc.c;x=g/u;y=h/u;v=1+x*x+y*y
+        tr=(a+c-(a*x*x+2*b*x*y+c*y*y)/v)/np.sqrt(v)
+        gap=np.sqrt(np.maximum(0,tr*tr-4*(a*c-b*b)/v**2))
+        return np.stack((sc.s+(sc.d-r)*(tr+gap)/2,sc.s-(sc.d+r)*(gap-tr)/2,sc.s+(sc.d-r)*u*np.sqrt(v)),axis=1)
+    def separate(self,sc,r):
+        from scipy.optimize import minimize
+        v=self.fields(self.raw.B,sc,r)
+        for j in range(3):
+            found=[]
+            for i in np.argsort(v[:,j]):
+                n=self.n[i]
+                if any(n@q>.998 for q in found):continue
+                frame=frames(n[None])[0]
+                def point(z):
+                    a=n+frame@z;return a/np.linalg.norm(a)
+                def value(z):
+                    return self.fields(free.first.last.RawGeometry(self.axes,point(z)[None]).B,sc,r)[0,j]
+                ans=minimize(value,np.zeros(2),method='L-BFGS-B',bounds=[(-.055,.055)]*2,options=dict(ftol=2e-14,gtol=1e-8,maxiter=25))
+                pt=point(ans.x);found.append(n)
+                if all(pt@q<1-1e-12 for q in self.points):self.points.append(pt)
+                if len(found)==2:break
+        ids=np.unique(np.argsort(v,axis=0)[:64].ravel())
+        self.small=free.first.last.RawGeometry(self.axes,np.vstack((self.n[ids],self.points)))
+    def budget(self,sc):
+        return np.minimum(self.raw.budget(sc),self.small.budget(sc))
+
+
 class Grid:
     def __init__(self,n,sc0,L):
         self.n=n;self.H,self.P,self.Q=smooth.basis(n,L);self.xp=frames(n)
@@ -63,6 +96,7 @@ class Grid:
         return np.log(np.maximum(1e-30,eig)),jac,r,(u,x,G,T,V,a,b,ua,ub)
 
     def design(self,c,sc,shapes,weights,with_map=True):
+        if warm:gb.separate(sc,r0)
         spec,det,r,pack=self.evaluate(c,sc);u,x,G,T,V,a,b,ua,ub=pack
         n=len(u);k=len(c);K=len(shapes);N=K+(3*k if with_map else 0)
         eig=np.exp(spec);S=np.zeros((n,2,N));Y=np.zeros((n,3,N));uv=T@V
@@ -110,12 +144,17 @@ def main():
     sc=pure(new['coeff'][-1]);rot=new['rotations'][-1];mesh,F=joint.sphere(4)[:2]
     c0=free.Chart(sc0,mesh,np.array(F));c1=free.Chart(sc,mesh,np.array(F))
     n,_,w0=smooth.gauss(32,69);y0=c1.raw_at(c0.at_raw(n)[0]@rot.T)[0];L=cfg['degree'];H=smooth.basis(n,L)[0];c=H.T@(w0[:,None]*y0)
+    warm=cfg.get('four_step_parent',False)
+    if warm:
+        prev=get('actual-material-map-and-surface-on-the-connected-two-integral-sphere.npz')
+        sc=pure(prev['physical'][-1]);oldmap=prev['angular'][-1];c[:]=0.;c[:len(oldmap)]=oldmap
     # Avoid poles in the analytic longitude basis. Both grids cover the poles by limits.
     from scipy.spatial.transform import Rotation
     gn=joint.sphere(cfg['work'])[0]@Rotation.from_rotvec([.041,.089,-.031]).as_matrix()
     gn1=joint.sphere(cfg['audit'])[0]@Rotation.from_rotvec([-.033,.042,.063]).as_matrix()
     wsgrid=Grid(gn,sc0,L);fine=Grid(gn1,sc0,L)
     guard=joint.sphere(4)[0];gb=free.first.last.RawGeometry(axes,guard);gtable=m.tab(guard)
+    if warm:gb=ContactBank(axes)
     D=np.eye(48)[:cfg['physical']].T;K=D.shape[1];N=K+len(c)*3
     nmode=np.repeat(np.concatenate([np.full(2*j+1,max(1,j)) for j in range(L+1)]),3)
     r0=.80762;limit=.3*8.07614+.0003
@@ -145,7 +184,12 @@ def main():
             print('POSITION AND SIGNED SUPPORT DIRECTION',point_error,dq,J@vdir,flush=True)
             print('INDEPENDENT SMOOTH MAP AND TRUE WORLD DIRECTIONAL CHECK',err,max(abs(dq-J@vdir)),flush=True);assert err<.006 and max(abs(dq-J@vdir))<.002;checked=True
         gv=free.first.actual.guards(sc,gtable,r0);ix=np.unique(np.argpartition(gv,36,axis=0)[:36].ravel())
-        fv,gf=free.first.actual.guards(sc,m.tab(guard[ix]),r0,True);G=np.pad(gf.reshape(-1,48)@D,((0,0),(0,N-K)))
+        if warm:
+            fv=gb.fields(gb.small.B,sc,r0+.00007)
+            gf=np.stack([(gb.fields(gb.small.B,sp,r0+.00007)-gb.fields(gb.small.B,sm,r0+.00007))/(2*delta) for sm,sp,delta in shapes],axis=2)
+            G=np.pad(gf.reshape(-1,K),((0,0),(0,N-K)))
+        else:
+            fv,gf=free.first.actual.guards(sc,m.tab(guard[ix]),r0,True);G=np.pad(gf.reshape(-1,48)@D,((0,0),(0,N-K)))
         rows=[];bnd=[]
         for matrix,res,col in [(S.reshape(-1,N),-spec.ravel(),0),(-S.reshape(-1,N),spec.ravel(),0),(-J,mag-limit,1),(-G,fv.ravel(),2)]:
             B=np.pad(matrix,((0,0),(0,3)));B[:,N+col]=-1;rows.append(B);bnd.extend(res)
@@ -163,4 +207,5 @@ def main():
             if newval<val-3e-6 and min(rad)>min(min(rb)-1e-6,r0+.00002) and min(jb)>.0001 and min(rb1)>.12 and abs(eb).max()<abs(E).max()+.04:
                 sc,c=sn,cc;accept=True;break
         if not accept:break
+        if warm:np.savez_compressed(out/'actual-physical-curvature-contact-addresses.npz',points=gb.points,physical=sc.c,material=c)
 if __name__=='__main__':main()
