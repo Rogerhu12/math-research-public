@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1980（A degree-three Hecke correspondence and a simple-pole return for the original supersingular Hankel functional）**。在三同源边上极化真实标记分母，得到只用原调和分子数值的完整普通简单极公式。原测试于所有 Cartier 核上消失时，对应 Serre 类落入 Frobenius 像。[完整证明](results/R1980-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md)。
+
 - **R1979（The two divided unary returns and the fixed Lamé primitive next to the original inert harmonic）**。原权 p+2 调和分子逐矩形格作精确二重整除。每个超奇异点只需两个定 Lamé 方程的半长 Taylor 系数取第二位，其余全用剩余域。相邻次数的双线性原函数等于一个固定有理级数剔除同时整除项，尚须原全和非零。[完整证明](results/R1979-the-two-divided-unary-returns-and-the-fixed-lame-primitive-next-to-the-original-inert-harmonic.md)。
 
 - **R1978（Weil component multipliers and the exact cubic self-twist of the inertia operator on the original finite level）**。区分全Weil组件自然Hecke与补行列式Hecke。已付逐组件测试仅可能读平凡权及χ−3，后者在原层经3端明确投影后由有理九次同源把迹精确化成原无权迹的线性组合，所见跨χ−3块非零等价于同投影上的自然Hecke对角非零。未证明该对角非零。[完整证明](results/R1978-weil-component-multipliers-and-the-exact-cubic-self-twist-of-the-inertia-operator-on-the-original-finite-level.md)。

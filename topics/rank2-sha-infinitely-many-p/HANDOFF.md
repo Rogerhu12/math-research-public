@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：aecc38b60528d9cb883f9140bc79f9437b0f4a11
+最近读过的提交：d4887519063cc67b0dae0870c80c3b80ce91c4ec
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[原 Hankel 换列的固定 beta 积分](notes/2026-12-11-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)及[真实标记的 Lamé 残数](notes/2026-12-11-the-actual-marked-residues-on-the-commutator-elliptic-curve-and-their-return-at-the-ordinary-critical-points-of-a-fixed-lame-equation.md)保留完整原列、椭圆端点及除 $p$ 分子。分母方程固定，原随 $p$ 变化的完整分子仍须非零。
 
 ## 新增数学结论
-
-### R1976：Fixed beta quadrature and the least polar degree of a primitive for the original supersingular Hankel column
-
-证明原超奇异 Hankel 全逆的实际权与一枚固定 Beta 矩及椭圆端点修正相合，并将原标记替换列送回固定 E₁ 上的微分。读数为零恰有总极次数小于 p 的有理原函数，非零时最小总极次数严格等于 p。[完整证明](results/R1976-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)。
 
 ### R1976补证：The actual marked residues and the fixed Lamé denominator
 
@@ -35,3 +31,7 @@
 ### R1979：The two divided unary returns and the fixed Lamé primitive next to the original inert harmonic
 
 原权 p+2 调和分子逐矩形格作精确二重整除。每个超奇异点只需两个定 Lamé 方程的半长 Taylor 系数取第二位，其余全用剩余域。相邻次数的双线性原函数等于一个固定有理级数剔除同时整除项，尚须原全和非零。[完整证明](results/R1979-the-two-divided-unary-returns-and-the-fixed-lame-primitive-next-to-the-original-inert-harmonic.md)。
+
+### R1980：A degree-three Hecke correspondence and a simple-pole return for the original supersingular Hankel functional
+
+在三同源边上极化真实标记分母，得到只用原调和分子数值的完整普通简单极公式。原测试于所有 Cartier 核上消失时，对应 Serre 类落入 Frobenius 像。[完整证明](results/R1980-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md)。
