@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6a171cba04da98148e38af3458c13647f0cbc392
+最近读过的提交：8fbccd7d8a0ce6fdb8aba6a3e9c051a6f003a390
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R2117：The two ordinary weight-one lattices whose twisted special fibers contain the usual Selmer groups of the original two curves
-
-在固定反圆角色中对两原 CM 字符之商开平方，得到一个固定权二、权一 Rankin 表示，其两项恰是原椭圆曲线。在全裂研究素处，Betina–Dimitrov 两非半单特化格扭转后分别含原 usual Selmer 群；直接计算非 de Rham 局部有限条件，得通往另一原 strict 群的精确杯积序列与两定向维数差至多一。[完整证明](results/R2117-the-two-ordinary-weight-one-lattices-whose-twisted-special-fibers-contain-the-usual-selmer-groups-of-the-original-two-curves.md)。
-
 ### R2118：The horizontal Brauer pullback of a strict class and the minimal cyclic cover which principalizes its original CM component
 
 扭曲的原 [p^m] 覆盖将同一 Brauer 类精确拉回为原 strict 类的实际 Weil–Châtelet 像；分裂指定分量有最小次数 p^m 的循环主化曲线，惯性全格需 p^{2m}，并精确计算共同不变除子和六个 Weierstrass 纤维的指数。真实 Frey–Kani 同源下降为单椭圆邻居同源与固定非平三次增广格的张量。[完整证明](results/R2118-the-horizontal-brauer-pullback-of-a-strict-class-and-the-minimal-cyclic-cover-which-principalizes-its-original-cm-component.md)。
@@ -35,3 +31,7 @@
 ### R2120：Two quadratic inducing fields for one adjoint test of the fixed elliptic curve of conductor 389
 
 同一导子 389 原曲线和同一 D₄ 权一形式具有两种虚二次诱导。三条伴曲的非零中心值严格核实，四个模 24 类中的普通研究素数由 Castella–Hsieh 的匹配 Kato 类非零充要检测通常 Sha 有限；全裂余类的四条真实 CM 分支另有精确的普通线关联和严格局部条件。[完整证明](results/R2120-two-quadratic-inducing-fields-for-one-adjoint-test-of-the-fixed-elliptic-curve-of-conductor-389.md)。
+
+### R2121：General closed points, periods and gonality of the curves that split the original angular class
+
+计算实际图覆盖所有一般零循环的周期约束及完整环境除子次数。全覆盖的几何 gonality 恰为 2p^m，普通定向循环商仅有两个可能值，由此给出各扭曲上低次数点的有限性。[完整证明](results/R2121-general-closed-points-periods-and-gonality-of-the-curves-that-split-the-original-angular-class.md)。

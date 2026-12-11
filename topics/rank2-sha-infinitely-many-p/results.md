@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2121（General closed points, periods and gonality of the curves that split the original angular class）**。计算实际图覆盖所有一般零循环的周期约束及完整环境除子次数。全覆盖的几何 gonality 恰为 2p^m，普通定向循环商仅有两个可能值，由此给出各扭曲上低次数点的有限性。[完整证明](results/R2121-general-closed-points-periods-and-gonality-of-the-curves-that-split-the-original-angular-class.md)。
+
 - **R2120（Two quadratic inducing fields for one adjoint test of the fixed elliptic curve of conductor 389）**。同一导子 389 原曲线和同一 D₄ 权一形式具有两种虚二次诱导。三条伴曲的非零中心值严格核实，四个模 24 类中的普通研究素数由 Castella–Hsieh 的匹配 Kato 类非零充要检测通常 Sha 有限；全裂余类的四条真实 CM 分支另有精确的普通线关联和严格局部条件。[完整证明](results/R2120-two-quadratic-inducing-fields-for-one-adjoint-test-of-the-fixed-elliptic-curve-of-conductor-389.md)。
 
 - **R2118（The horizontal Brauer pullback of a strict class and the minimal cyclic cover which principalizes its original CM component）**。扭曲的原 [p^m] 覆盖将同一 Brauer 类精确拉回为原 strict 类的实际 Weil–Châtelet 像；分裂指定分量有最小次数 p^m 的循环主化曲线，惯性全格需 p^{2m}，并精确计算共同不变除子和六个 Weierstrass 纤维的指数。真实 Frey–Kani 同源下降为单椭圆邻居同源与固定非平三次增广格的张量。[完整证明](results/R2118-the-horizontal-brauer-pullback-of-a-strict-class-and-the-minimal-cyclic-cover-which-principalizes-its-original-cm-component.md)。
