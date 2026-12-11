@@ -35,7 +35,9 @@ class Returned:
 
 
 def select_frames(X,T):
-    ix=np.unique(np.concatenate(([0,len(X)-1],np.arange(0,len(X),max(1,len(X)//39))));xs=[];u=[]
+    stride=max(1,len(X)//39)
+    sampled_times=list(range(0,len(X),stride))
+    ix=sorted(set(sampled_times+[len(X)-1]));xs=[];u=[]
     for j in ix:
         e,V=np.linalg.eigh(T[j]@T[j].swapaxes(1,2))
         for k,sg in ((0,-1),(1,1)):
