@@ -53,3 +53,21 @@ $$
 The sampled waist turn minimum is .236489 and maximum waist focal ratio .980381. The previous five-mode interval proof does not apply to this changed physical boundary. The enclosing radius in the table would have enough slack for both the material test and the imposed tube radius .2982 if it holds globally. The spectral peak is now at $(t,v,\phi)=(0,.331482,.04555309)$, the focus at $(0,.227059,.31442814)$ and the nesting obstruction to the sufficient test at $(0,.915292,.66821110)$. The best independent latitude window peaks at $v=.054727$ with both witnesses at time zero. The single off-diagonal estimate alone is .02866296. The improved sampled local curvature does not prove the global tube or a common metric.
 
 Archive 16521145242 SHA-256 ab216bbd035677aa52a918b17a540bee53233b5d911c6260aa267fb5cd168725. `direct-0.npz` and `direct-1.npz` SHA-256 c3c607bdb79c193b53a11bbd7f0f8c980926a87115cd66e247d4ca48a17929f7 and bb8e3d3e2bb0192f3ed9bb24cbf4b86ead1ee9eacded64a0eeb2716b0ca20ca2.
+
+## Physical return under the cylindrical tube criterion
+
+In the [cylindrical computation](https://github.com/Rogerhu12/math-research-public/blob/2d6803d2efea7fb09f9d0285caac0a6458355c02/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/2d6803d2efea7fb09f9d0285caac0a6458355c02/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48788263235 the [new support test](../results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) replaces the two horizontal nesting prices. The physical radial spline gains knots .054727, .254166 and .331482, and the angular order increases from 11 to 13. The old position basis and its first two derivatives are recovered by knot insertion to relative discrepancies below $2.24\cdot10^{-16}$. At the displaced physical waist coefficients, centered position and first-jet differences at step $4\cdot10^{-7}$ have errors below $2.43\cdot10^{-9}$ and $8.23\cdot10^{-10}$ in the two coordinates. The new full cost derivative agrees to relative error $1.71\cdot10^{-11}$ at step $10^{-8}$.
+
+Here $m=(X_h\cdot N_h-R|N_h|^2)/(1-v)^2$ and $R=.2982$. The stored field called cylindrical is the maximum of $-m$. The initial row retests the previous field on the enlarged sampling grid.
+
+| physical updates | clocks | peak relative spectrum | peak focal | min $m$ | minimum pole height |
+|---|---:|---:|---:|---:|---:|
+| input | 17 | .04578770 | .989265 | .235847 | 1.484443 |
+| 32 | 17 | .04456957 | 1.001344 | .235463 | 1.483445 |
+| 75 | 25 | .04714798 | .998524 | .236289 | 1.483656 |
+
+At output the minimum sampled scaled height derivative in the script is .116623, the least horizontal normal curvature is about −3.07336 and the former nesting ratio exceeds 1900. The new test still has substantial sampled support margin. The focal margin, however, is narrow, with the maximum at $(0,.007296,.41348737)$. This and the entire continuum of intermediate times remain to be checked.
+
+The returned half-width difference is .898852898 and the initial radius 1.48898852. The joint radial window needs approximately .03702909 at $v=.151402$, with both witnesses at time zero. The off-diagonal error alone is .03399463. The results favor releasing both the radial comparison restriction and the second planar mirror of the interiors. They do not establish a full tube or a common metric.
+
+Archive 16524868976 SHA-256 89fa916bf21b9dd7711bce29b0a3c813d72b74475e85e58bf05b722133973048. `direct-0.npz` and `direct-1.npz` SHA-256 810e5e0065ac872bdff6dd0e68e3c7d2fcec9e29aea16e55ac9705b94f8c6354 and 896600f02443445e3dfe0d88c507cfd1485552557b7cc7c6eb651102c2aeb8ab.
