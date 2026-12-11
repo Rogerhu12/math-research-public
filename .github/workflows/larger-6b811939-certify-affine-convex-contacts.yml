@@ -1,0 +1,230 @@
+name: Certify simultaneous affine and convex corrections on the fourth-level sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-certify-affine-convex-contacts.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  affine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          arb_geometry=e5f009d29335fbfcc968844494708589b2a86acd
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$arb_geometry"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$arb_geometry:.github/workflows/larger-6b811939-quantify-the-missing-fourth-level-directions.yml" > r2179.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2179.yml').read_text().split("<<'EXACT_CONTACT'\n",1)[1].split("\n          EXACT_CONTACT",1)[0]
+          Path('actual.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - name: Separate all affine transformations and all four convex vertices with exact physical contacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > affine_simplex.py <<'AFFINE'
+          """Relax the complete convex hull and all positive affine forms at one physical time."""
+          from itertools import combinations_with_replacement
+          from pathlib import Path
+          from types import SimpleNamespace
+          import hashlib,io,json,sys
+          import numpy as np
+          from flint import arb,ctx
+          from scipy.optimize import linprog
+          import joined as J
+          sys.modules['coupled']=J.S
+          sys.modules['selection']=SimpleNamespace(corrected=J.repaired)
+          import actual as E
+          
+          T=5/256
+          LIMIT=6
+          P=list(combinations_with_replacement(range(4),2))[1:]
+          
+          def preload():
+              maps={16567381659:'spaces/geometry-spaces.npz',16564689306:'fine/coupled-state.npz',
+                    16570721446:'fourspace/fourth-basis.npz',16568089257:'path0/coupled-state.npz',
+                    16568123695:'path1/coupled-state.npz',16568049043:'path2/coupled-state.npz'}
+              S=J.S
+              def local(which,sha):
+                  return SimpleNamespace(read=lambda name:Path(maps[which]).read_bytes())
+              S.get_file=local
+              cfg,bases,fourth,states=E.loaded()
+              exact=E.exact_coefficients([0.,T],cfg,bases,states)
+              basis=J.repaired(bases[2],59,32)
+              opg,op,delta=J.grid(J.coords(151,7,131,.37),basis,fourth)
+              ca=states[2];old=S.interp(ca[1],ca[0])
+              def first(t):
+                  jet=op.baseline(t)+op.real(old(t))
+                  return J.C.tangent(opg,jet)
+              n=len(opg.coords[0])*len(opg.coords[2])
+              initial=first(0.)[:n];film=first(T)[:n]
+              diffs=[np.zeros_like(film)]
+              for U,t,unused in states[3:]:
+                  diffs.append(J.C.tangent(opg,delta.real(S.interp(t,U)(T)))[:n])
+              return opg,initial,film,diffs,exact
+          
+          def forms(u,v):
+              return np.stack([u[:,0]*v[:,0],.5*(u[:,0]*v[:,1]+u[:,1]*v[:,0]),u[:,1]*v[:,1]],axis=1)
+          
+          def model(initial,film,vs):
+              b0=forms(initial,initial)
+              base=forms(film,film)
+              c=[b0[:,:,2]-b0[:,:,0],b0[:,:,2]-b0[:,:,1]]+[base[:,:,j] for j in range(3)]
+              for j in range(3):
+                  for a,b in P:
+                      inc=forms(film,vs[a]+vs[b])+forms(vs[a],vs[b])
+                      c.append(1.e9*inc[:,:,j])
+              residual=(forms(film.astype(np.longdouble),film.astype(np.longdouble))-
+                        forms(initial.astype(np.longdouble),initial.astype(np.longdouble))).sum(2)*1.e9
+              return np.asarray(residual,float),np.stack(c,axis=2)
+          
+          def physical(G,ix,u,v):
+              dx,dy,q=G.coords
+              i,j=divmod(int(ix),len(q))
+              w,p,h=G.W
+              return [float(dx[i]),float(q[j]),float(w[ix]*u-p[ix]*h[ix]*v),float(h[ix]*v)]
+          
+          def search(G,r,mat):
+              n=mat.shape[-1]
+              rows=[];rhs=[];locations=[];prev=set()
+              constraints=[]
+              for k in range(3):
+                  row=np.zeros(n+1);row[5+len(P)*k:5+len(P)*(k+1)]=1.
+                  constraints.append(row)
+              x=np.zeros(n);lo=0.;ub=100.
+              obj=np.r_[np.zeros(n),1.]
+              for it in range(130):
+                  Q=r+mat@x
+                  ub=0.
+                  for sign in (-1,1):
+                      tr=.5*(Q[:,0]+Q[:,2]);d=.5*(Q[:,0]-Q[:,2])
+                      values=sign*tr+np.hypot(d,Q[:,1])
+                      ids=np.argpartition(values,-8)[-8:]
+                      ub=max(ub,float(values[ids].max()))
+                      for i in ids:
+                          angle=.5*np.arctan2(sign*Q[i,1],sign*d[i])
+                          key=(int(i),sign,round(angle,11))
+                          if key in prev:continue
+                          prev.add(key)
+                          u,v=np.cos(angle),np.sin(angle);g=sign*np.array([u*u,2*u*v,v*v])
+                          rows.append(np.r_[g@mat[i],-1.]);rhs.append(-float(g@r[i]))
+                          locations.append([physical(G,i,u,v),sign])
+                  if it and ub-lo<2.e-4:break
+                  lp=linprog(obj,A_ub=rows+constraints,b_ub=rhs+[LIMIT]*3,
+                             bounds=[(-10000.,10000.)]*5+[(0,LIMIT)]*(n-5)+[(0,None)],method='highs',
+                             options={'primal_feasibility_tolerance':1e-9,'dual_feasibility_tolerance':1e-9})
+                  assert lp.success,lp.message
+                  x=lp.x[:-1];lo=lp.fun
+              # Eliminate the search box on both ambient forms when choosing dual weights.
+              lp=linprog(obj,A_ub=rows+constraints,b_ub=rhs+[LIMIT]*3,
+                         bounds=[(None,None)]*5+[(0,None)]*(n-5)+[(0,None)],method='highs',
+                         options={'primal_feasibility_tolerance':1e-9,'dual_feasibility_tolerance':1e-9})
+              assert lp.success,lp.message
+              mu=-lp.ineqlin.marginals[:len(rows)]
+              hot=np.flatnonzero(mu>1.e-16)
+              return [locations[i] for i in hot],mu[hot],dict(iterations=it+1,cuts=len(rows),upper=ub,lower=lp.fun)
+          
+          def jet(t,st,location):
+              old=E.jet_old(t,*location)
+              d=[E.jet_series(a,*location) for a in st]
+              a=[sum(v) for v in zip(old,*d[:3])]
+              return a,[[arb(0)]*3]+d[3:]
+          
+          def witness(initial,film,vs,G,exact,locations,mu):
+              def physical_data(p):
+                  ini,_=jet(0.,exact[0],p)
+                  cur,b=jet(T,exact[1],p)
+                  return ini,cur,b
+              bounds=[]
+              for j in range(3):
+                  ij=int(np.argmax(np.linalg.norm(film[:,:,j],axis=1)))
+                  u,v=film[ij,:,j]/np.linalg.norm(film[ij,:,j])
+                  location=physical(G,ij,u,v)
+                  x,a,b=physical_data(location)
+                  h=E.dot(x,x);verts=[a[j]+p[j] for p in b]
+                  lower=min(v.lower() for v in verts)
+                  assert lower>0
+                  limit=3*(1+arb(1)/10**6)*h/lower**2
+                  assert limit<LIMIT,(j,limit)
+                  bounds.append(dict(axis=j,location=location,upper=str(limit)))
+              raw=[E.ex(float(x)) for x in mu];total=sum(raw,arb(0))
+              if not raw:return dict(axis_bounds=bounds,lower=0,reason='relaxation has no positive witness')
+              c=arb(0);aa=[arb(0)]*5;dd=[[arb(0) for p in P] for j in range(3)]
+              contacts=[]
+              for (location,sg),weight in zip(locations,raw):
+                  x,a,b=physical_data(location);h=E.dot(x,x);f=sg*weight/(total*h)
+                  c+=10**9*f*(E.dot(a,a)-h)
+                  aa[0]+=f*(x[2]**2-x[0]**2);aa[1]+=f*(x[2]**2-x[1]**2)
+                  for j in range(3):
+                      aa[2+j]+=f*a[j]**2
+                      for k,(m,n) in enumerate(P):
+                          dd[j][k]+=10**9*f*(a[j]*(b[m][j]+b[n][j])+b[m][j]*b[n][j])
+                  contacts.append(dict(location=location,sign=sg,multiplier=float(weight)))
+              # Use the sign of each coefficient balance and the true admissible form
+              # ranges instead of treating an approximate LP balance as exact.
+              drift=(2*10**9*sum(abs(v) for v in aa[:2])+
+                     LIMIT*10**9*sum(abs(v) for v in aa[2:]))
+              for cs in dd:
+                  drift+=LIMIT*max([arb(0)]+[-v.lower() for v in cs])
+              quotient=(c-drift)/3
+              lower=max(0,int(np.floor(float(quotient.lower())*1.e6))-1)
+              if lower:assert quotient>arb(lower)/10**6
+              return dict(axis_bounds=bounds,nominal=str(c),penalty=str(drift),quotient=str(quotient),
+                          certified_micro_ppb=lower,contacts=contacts)
+          
+          def main():
+              ctx.prec=320
+              G,initial,film,vs,exact=preload()
+              r,mat=model(initial,film,vs)
+              loc,mu,fit=search(G,r,mat)
+              proof=witness(initial,film,vs,G,exact,loc,mu)
+              out=dict(t=T,fit=fit,proof=proof)
+              f=Path('affine-simplex.json')
+              f.write_text(json.dumps(out,separators=(',',':'),allow_nan=False)+'\n')
+              print('AFFINE_SIMPLEX',fit,proof.get('certified_micro_ppb',0),proof.get('quotient'),len(loc),
+                    hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main()
+          AFFINE
+          python -u affine_simplex.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2191-affine-convex-contacts
+          path: ${{ runner.temp }}/affine-simplex.json
