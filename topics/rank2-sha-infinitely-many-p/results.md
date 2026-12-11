@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1859（The logarithmic potential on the quaternary cone and its tangent correction）**。固定格的全部圆截面在每个充分大的 q 上有精确核维数，等于退化交点图的边数两倍减顶点数再加连通分支数。固定 p 后，即使附加任意相容的有限阿贝尔 Frobenius 条件，至少 exp(−1) 的相对密度使各格直和映射同时单射，实际换格后的完整配对仍须证非零。[完整证明](results/R1859-the-logarithmic-potential-on-the-quaternary-cone-and-its-tangent-correction.md)。
+
 - **R1858（Independent singular residues of one derived Robert class with the full usual Selmer group locally zero）**。真实 Robert 导数在同一辅助素数的全部有向奇异留数恰组成原研究处行生成的群环理想，同时整个通常 Selmer 群在该素数局部化为零。去除全部分解群后仍有幂次多的整独立平移，最后到基域的一次合迹为零。[完整证明](results/R1858-independent-singular-residues-of-one-derived-robert-class-with-the-full-usual-selmer-group-locally-zero.md)。
 
 - **R1857（Algebraic contact and every Cartier component of the original normalized division inverse）**。全连通核的归一逆差分在每层每个 Cartier 分量超越，并给代数接触阶和筒内真单位的统一深度估计。[完整证明](results/R1857-algebraic-approximation-on-the-full-connected-division-schemes-and-the-cartier-trace-of-the-marked-inverse.md)。
