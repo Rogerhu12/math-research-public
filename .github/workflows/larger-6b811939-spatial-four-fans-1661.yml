@@ -5,6 +5,7 @@ on:
     paths: [.github/workflows/larger-6b811939-spatial-four-fans-1661.yml]
 permissions:
   contents: read
+  actions: read
 jobs:
   science:
     runs-on: ubuntu-latest
@@ -26,289 +27,347 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Certify one same-surface normal chord with exact intervals
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-curvature-quarter-broad-48731705928
+          run-id: 48731705928
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/saved-broad
+      - name: Differentiate the actual saved Whitney shoulder in world angles
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin 11b605e3326d9671157f6c3c80344670e886aeca
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Verify a fixed physical normal chord using outward exact dyadic intervals.
+          // Differentiate the same saved Whitney surfaces in world coordinates.
           #include <fstream>
           #include <cstdlib>
           int main(){
-          std::ofstream("certified_chord.py") << R"ASTRA_PY("""Exact dyadic interval verification of one normal chord on the original shoulder."""
-          import json
-          import math
-          from fractions import Fraction as F
+          std::ofstream("restore_whitney_inputs.py") << R"ASTRA_PY("""Load the recorded Whitney input sources without recomputing any saved budget."""
+          import hashlib
+          import re
+          import subprocess
           from pathlib import Path
+          import os
           
-          B=1<<100
-          def ceildiv(a,b):return -((-a)//b)
-          class I:
-              def __init__(self,x=0,hi=None):
-                  x=F(str(x)) if not isinstance(x,F) else x
-                  y=x if hi is None else (F(str(hi)) if not isinstance(hi,F) else hi)
-                  self.lo=(x.numerator*B)//x.denominator
-                  self.hi=ceildiv(y.numerator*B,y.denominator)
-              @staticmethod
-              def raw(lo,hi):
-                  z=object.__new__(I);z.lo,z.hi=lo,hi
-                  if lo>hi:raise ValueError("reversed interval")
-                  return z
-              def __add__(self,z):
-                  if isinstance(z,D):return z+self
-                  z=toI(z);return I.raw(self.lo+z.lo,self.hi+z.hi)
-              __radd__=__add__
-              def __neg__(self):return I.raw(-self.hi,-self.lo)
-              def __sub__(self,z):return self+(-z if isinstance(z,(I,D)) else -toI(z))
-              def __rsub__(self,z):return -self+z
-              def __mul__(self,z):
-                  if isinstance(z,D):return z*self
-                  z=toI(z);a=[x*y for x in (self.lo,self.hi) for y in (z.lo,z.hi)]
-                  return I.raw(min(a)//B,ceildiv(max(a),B))
-              __rmul__=__mul__
-              def __truediv__(self,z):
-                  if isinstance(z,D):return D(self)/z
-                  z=toI(z)
-                  if z.lo<=0<=z.hi:raise ValueError("division across zero")
-                  a=[F(x*B,y) for x in (self.lo,self.hi) for y in (z.lo,z.hi)]
-                  lo,hi=min(a),max(a)
-                  return I.raw(lo.numerator//lo.denominator,ceildiv(hi.numerator,hi.denominator))
-              def __rtruediv__(self,z):return toI(z)/self
-              def __pow__(self,n):
-                  if n<0:return 1/(self**(-n))
-                  z=I(1);x=self
-                  while n:
-                      if n&1:z=z*x
-                      x=x*x;n//=2
-                  return z
-              def absolute(self):
-                  if self.lo>=0:return self
-                  if self.hi<=0:return -self
-                  return I.raw(0,max(-self.lo,self.hi))
-              def report(self):
-                  return {"lower":str(F(self.lo,B)),"upper":str(F(self.hi,B)),
-                          "decimal":[self.lo/B,self.hi/B]}
-          def toI(x):return x if isinstance(x,I) else I(x)
-          def inflate(x,r):
-              r=toI(r).absolute().hi
-              return I.raw(x.lo-r,x.hi+r)
-          def sqrtI(x):
-              x=toI(x)
-              if x.lo<0:raise ValueError("negative square root")
-              lo=math.isqrt(x.lo*B);h=math.isqrt(x.hi*B)
-              return I.raw(lo,h+(h*h<x.hi*B))
-          def expI(x):
-              x=toI(x);n=0
-              while max(abs(x.lo),abs(x.hi))>B//8:x=x/2;n+=1
-              s=I(1);term=I(1)
-              for k in range(1,33):term=term*x/k;s=s+term
-              s=inflate(s,F(2,8**33*math.factorial(33)))
-              for _ in range(n):s=s*s
-              return s
-          def logseries(x):
-              z=(x-1)/(x+1);q=F(max(abs(z.lo),abs(z.hi)),B)
-              if q>=F(1,2):raise ValueError("logarithm reduction")
-              z2=z*z;term=z;s=I(0)
-              for k in range(80):
-                  s=s+term/F(2*k+1);term=term*z2
-              return inflate(2*s,2*q**161/(161*(1-q*q)))
-          LOG2=None
-          def logI(x):
-              global LOG2
-              x=toI(x)
-              if x.lo<=0:raise ValueError("nonpositive logarithm")
-              k=0
-              while x.lo>2*B:x=x/2;k+=1
-              while x.hi<B:x=x*2;k-=1
-              if LOG2 is None:LOG2=logseries(I(2))
-              return logseries(x)+k*LOG2
-          def sinI(x):
-              x=toI(x)
-              if max(abs(x.lo),abs(x.hi))>2*B:raise ValueError("sine range")
-              term=x;s=term
-              for k in range(1,33):
-                  term=-term*x*x/F((2*k)*(2*k+1));s=s+term
-              return inflate(s,F(2**67,math.factorial(67)))
-          def cosI(x):
-              x=toI(x)
-              if max(abs(x.lo),abs(x.hi))>2*B:raise ValueError("cosine range")
-              term=I(1);s=term
-              for k in range(1,33):
-                  term=-term*x*x/F((2*k-1)*(2*k));s=s+term
-              return inflate(s,F(2**66,math.factorial(66)))
-          class D:
-              def __init__(self,v=0,d=None):
-                  self.v=toI(v);self.d=[I(0),I(0)] if d is None else list(map(toI,d))
-              def __add__(self,z):
-                  z=toD(z);return D(self.v+z.v,[a+b for a,b in zip(self.d,z.d)])
-              __radd__=__add__
-              def __neg__(self):return D(-self.v,[-a for a in self.d])
-              def __sub__(self,z):return self+-toD(z)
-              def __rsub__(self,z):return toD(z)+-self
-              def __mul__(self,z):
-                  z=toD(z);return D(self.v*z.v,[a*z.v+self.v*b for a,b in zip(self.d,z.d)])
-              __rmul__=__mul__
-              def __truediv__(self,z):
-                  z=toD(z);return D(self.v/z.v,[(a*z.v-self.v*b)/(z.v*z.v) for a,b in zip(self.d,z.d)])
-              def __rtruediv__(self,z):return toD(z)/self
-              def __pow__(self,n):
-                  if n==0:return D(1)
-                  return D(self.v**n,[n*self.v**(n-1)*a for a in self.d])
-          def toD(x):return x if isinstance(x,D) else D(x)
-          def root(x):
-              if isinstance(x,D):
-                  a=sqrtI(x.v);return D(a,[v/(2*a) for v in x.d])
-              return sqrtI(x)
-          def log(x):
-              if isinstance(x,D):return D(logI(x.v),[a/x.v for a in x.d])
-              return logI(x)
-          def exp(x):
-              if isinstance(x,D):
-                  a=expI(x.v);return D(a,[a*v for v in x.d])
-              return expI(x)
-          def sin(x):
-              if isinstance(x,D):return D(sinI(x.v),[cosI(x.v)*a for a in x.d])
-              return sinI(x)
-          def cos(x):
-              if isinstance(x,D):return D(cosI(x.v),[-sinI(x.v)*a for a in x.d])
-              return cosI(x)
-          def tanh(x):
-              e=exp(2*x);return (e-1)/(e+1)
-          def dot(a,b):return sum(x*y for x,y in zip(a,b))
-          def plus(a,b):return [x+y for x,y in zip(a,b)]
-          def scale(s,a):return [s*x for x in a]
-          def cross(a,b):return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
-          def cross2(a,b):return a[0]*b[1]-a[1]*b[0]
-          def primitive(x,d):
-              xd=toD(x);v=xd.v;z=d*v*v;term=I(1);s=I(1);co=F(1)
-              for n in range(1,25):
-                  co=co*(F(1,2)-(n-1))/n
-                  term=term*(-z);s=s+co*term/F(2*n+1)
-              q=F(max(abs(z.lo),abs(z.hi)),B)
-              if q>=F(1,8):raise ValueError("primitive range")
-              a=inflate(v*s,F(max(abs(v.lo),abs(v.hi)),B)*q**25/(1-q))
-              return D(a,[root(1-d*v*v)*w for w in xd.d])
+          rev="11b605e3326d9671157f6c3c80344670e886aeca"
+          path=".github/workflows/larger-6b811939-star-shoulder-curvature-measure-and-whitney-jets.yml"
+          repo=Path(os.environ["RUNNER_TEMP"])/"readout-repo"
+          raw=subprocess.run(["git","-C",str(repo),"show",rev+":"+path],check=True,stdout=subprocess.PIPE).stdout
+          data=b"".join(x[10:] if x.startswith(b"          ") else x for x in raw.splitlines(keepends=True))
+          spec=[
+          ("four_turn_rim.py","a45486b7b97a713bbf9804388d394f834f1d6793"),
+          ("star_port_geometry.py","ac2782a287bb5d80b99775030240410f7eda7dca"),
+          ("capsule_word.py","472429307b32c7f8e16aa4dc41bb50f8651d5ace"),
+          ("harmonic_quad.py","808ef5d79de50dfb53d59d16243d4cd399e52832"),
+          ("whitney_quad.py","7e1c325cbc4f0e01f9cc11e071cf4a702566a0a1")]
+          for name,sha in spec:
+              marker=re.compile(rb"^cat > "+re.escape(name.encode())+rb" <<'([^']+)'\n",re.M)
+              found=list(marker.finditer(data))
+              if len(found)!=1:raise ValueError("source marker "+name)
+              a=found[0];stop=re.search(rb"^"+re.escape(a.group(1))+rb"\n",data[a.end():],re.M)
+              if stop is None:raise ValueError("source terminator "+name)
+              body=data[a.end():a.end()+stop.start()]
+              actual=hashlib.sha1(b"blob "+str(len(body)).encode()+b"\0"+body).hexdigest()
+              if actual!=sha:raise ValueError("source identity "+name+" "+actual)
+              Path(name).write_bytes(body)
+              print("SOURCE_RESTORED",name,len(body),actual,flush=True)
+          )ASTRA_PY";
+          std::ofstream("analytic_whitney.py") << R"ASTRA_PY("""Analytic world two-jets of the saved Whitney shoulders, including the real cutoff."""
+          import json
+          import hashlib
+          from pathlib import Path
+          import numpy as np
+          from scipy.special import expit
+          import jax
+          jax.config.update("jax_enable_x64",True)
+          import jax.numpy as j
+          import star_port_geometry as g
+          import capsule_word as cap
+          import whitney_quad as w
           
-          PI=I("3.14159265358979323846264338327950288419716939937510",
-               "3.14159265358979323846264338327950288419716939937511")
-          SQ2=root(I(2));C=1/SQ2;S=PI/2+I(".0001");U0=PI/2-I(".0001")
-          M=I(".99999998","1.00000002")
-          IS=I(".999999995","1")
-          H=I("1.22")+M-1
-          A=I("3.27");B0=A-SQ2*S
-          R=I("1.2");KA=F(2,9);KB=-F(1,8);K=F(1,36)
+          dot=lambda a,b:j.sum(a*b,axis=-1)
+          cross=lambda a,b:a[...,0]*b[...,1]-a[...,1]*b[...,0]
+          norm=lambda a:j.sqrt(dot(a,a))
+          WIDTH=.23
+          SIGMA=.95
+          N=7
+          MODE=7
           
-          def disk(q):
-              q=toD(q);cx=sin(q);cy=-cos(q);x=R*cx;y=R*cy
-              ax=root(1-(K+KA*KA)*x*x);by=root(1-(K+KB*KB)*y*y)
-              P=[primitive(x,K+KA*KA),primitive(y,K+KB*KB),H+(KA*x*x+KB*y*y)/2]
-              px=[ax,D(0),KA*x];py=[D(0),by,KB*y]
-              pxx=[-(K+KA*KA)*x/ax,D(0),D(KA)]
-              pyy=[D(0),-(K+KB*KB)*y/by,D(KB)]
-              T=plus(scale(cx,px),scale(cy,py));W=plus(scale(-cy,px),scale(cx,py))
-              rs=-1/root(1-K*R*R);rss=K*R/(1-K*R*R)**2
-              SS=plus(scale(rs*rs,plus(scale(cx*cx,pxx),scale(cy*cy,pyy))),scale(rss,T))
-              ST=scale(rs,plus(W,scale(R*cx*cy,plus(pyy,scale(-1,pxx)))))
-              TT=plus(scale(R*R,plus(scale(cy*cy,pxx),scale(cx*cx,pyy))),scale(-R,T))
-              return [P,scale(rs,T),scale(R,W),SS,ST,TT]
-          def flat_port(x):
-              return [[toD(x),D("-2.23"),D(M)],[D(0),D(1),D(0)],[D(1),D(0),D(0)],
-                      [D(0)]*3,[D(0)]*3,[D(0)]*3]
-          def curved_port():
-              u=-PI/2+I(".0002");v=u+SQ2*I("1.04")
-              p=[C,-C,I(0)];q=[C,C,I(0)];ez=[I(0),I(0),I(1)]
-              aa=cos(u)-cos(U0)+I(".0002")*IS
-              P=plus(plus(scale((B0+A)/SQ2+aa,p),scale(v,q)),scale(-sin(u),ez))
-              W=plus(scale(-sin(u),p),scale(-cos(u),ez))
-              N=plus(scale(-cos(u),p),scale(sin(u),ez))
-              return [list(map(D,z)) for z in
-                      [P,plus(scale(-C,W),scale(C,q)),plus(scale(C,W),scale(C,q)),
-                       scale(C*C,N),scale(-C*C,N),scale(C*C,N)]]
-          def root_angle(port):
-              P=[v.v for v in port[0]]
-              lo,hi=F(3,5),F(9,10)
-              def val(x):
-                  Q=[d.v for d in disk(D(I(x)))[0]]
-                  return cross2(P,Q)
-              if not val(lo).hi<0<val(hi).lo:raise ValueError("root bracket")
-              for _ in range(85):
-                  mid=(lo+hi)/2;v=val(mid)
-                  if v.hi<0:lo=mid
-                  elif v.lo>0:hi=mid
-                  else:break
-              return I(lo,hi)
-          def radial(z):
-              P,S1,T,SS,ST,TT=z
-              rh=root(dot(P[:2],P[:2]));r2=dot(P,P)
-              rs=dot(P[:2],S1[:2])/rh;rt=dot(P[:2],T[:2])/rh
-              ts=cross2(P,S1)/(rh*rh);tt=cross2(P,T)/(rh*rh)
-              p=P[2]/rh;ps=(S1[2]-p*rs)/rh;pt=(T[2]-p*rt)/rh
+          def inverse_q(t,theta,disk):
+              hard=(lambda q:g.disk(t,0.,q,False)) if disk else (lambda q:g.belt(t,1.04,q))
+              lo=np.floor((theta+np.pi/2)/(np.pi/2))*(np.pi/2);hi=lo+np.pi/2
+              q=np.clip(theta+np.pi/2,lo,hi)
+              for _ in range(30):
+                  z=hard(q);e=g.lift(z[0],q)-theta
+                  v=g.cross(z[0],z[2])/(z[0,:,:2]**2).sum(-1)
+                  lo=np.where(e<0,q,lo);hi=np.where(e>0,q,hi);c=q-e/v
+                  q=np.where(abs(e)<2.e-14,q,np.where((c>=lo)&(c<=hi),c,(lo+hi)/2))
+              z=hard(q)
+              if abs(g.lift(z[0],q)-theta).max()>4.e-12:raise ValueError("physical port inverse")
+              return q,z
+          
+          def diskjet(q,par):
+              a,b,H=par;r=1.2;K=1/36
+              cx=j.sin(q);cy=-j.cos(q);x=r*cx;y=r*cy
+              def comp(z,k):
+                  d=K+k*k;A=j.sqrt(1-d*z*z)
+                  return (z*A+j.arcsin(j.sqrt(d)*z)/j.sqrt(d))/2,A,-d*z/A
+              u,A,Ax=comp(x,a);v,B,By=comp(y,b)
+              P=j.array([u,v,H+(a*x*x+b*y*y)/2])
+              px=j.array([A,0.,a*x]);py=j.array([0.,B,b*y])
+              pxx=j.array([Ax,0.,a]);pyy=j.array([0.,By,b])
+              T=px*cx+py*cy;W=-px*cy+py*cx
+              rs=-1/j.sqrt(1-K*r*r);rss=K*r/(1-K*r*r)**2
+              return j.stack((P,rs*T,r*W,(pxx*cx*cx+pyy*cy*cy)*rs*rs+T*rss,
+                              (W+r*(pyy-pxx)*cx*cy)*rs,r*r*(pxx*cy*cy+pyy*cx*cx)-r*T))
+          diskq=jax.jit(jax.vmap(jax.jacfwd(diskjet,0),in_axes=(0,None)))
+          diskqq=jax.jit(jax.vmap(jax.jacfwd(jax.jacfwd(diskjet,0),0),in_axes=(0,None)))
+          
+          def physical_q_jets(t,theta,isdisk):
+              q,z=inverse_q(t,theta,isdisk)
+              Z=np.moveaxis(z,0,1)
+              if isdisk:
+                  a=1/8+(2/9-1/8)*t
+                  par=j.array([a,-1/(36*a),g.height(t,False)])
+                  Zq=np.asarray(diskq(j.asarray(q),par))
+                  Zqq=np.asarray(diskqq(j.asarray(q),par))
+              else:
+                  X=np.mod(q,g.TAU)*g.HC
+                  sector=np.minimum(np.floor(X/6.54).astype(int),3)
+                  constants=np.array([g.ref.constants(float(t),k)[:12] for k in range(4)])
+                  c=constants[sector,2];s=constants[sector,3];u0=constants[sector,6]
+                  u=c*(X-(sector+.5)*6.54)-s*1.04
+                  zeta=(abs(u)-u0)/g.EPS
+                  kap=np.where(zeta<=0,1.,0.);kp=np.zeros_like(kap);kpp=np.zeros_like(kap)
+                  mask=(zeta>0)&(zeta<1)
+                  zt=zeta[mask]
+                  H=-1/zt+1/(1-zt);h1=1/zt**2+1/(1-zt)**2
+                  h2=-2/zt**3+2/(1-zt)**3
+                  kv=expit(-H);kv1=-kv*(1-kv)*h1
+                  kv2=kv*(1-kv)*((1-2*kv)*h1*h1-h2)
+                  kap[mask]=kv;kp[mask]=np.sign(u[mask])*kv1/g.EPS
+                  kpp[mask]=kv2/g.EPS**2
+                  TX=Z[:,2]/g.HC;SY=Z[:,1]
+                  W=c[:,None]*TX-s[:,None]*SY
+                  inward=-np.cross(TX,SY)
+                  C2=kap[:,None]*inward
+                  C3=kp[:,None]*inward-kap[:,None]**2*W
+                  C4=(kpp-kap**3)[:,None]*inward-(3*kap*kp)[:,None]*W
+                  Zq=np.stack((Z[:,2],Z[:,4],Z[:,5],g.HC*(s*s*c)[:,None]*C3,
+                               -g.HC**2*(s*c*c)[:,None]*C3,g.HC**3*c[:,None]**3*C3),axis=1)
+                  Zqq=np.stack((Z[:,5],-g.HC**2*(s*c*c)[:,None]*C3,
+                                g.HC**3*c[:,None]**3*C3,g.HC**2*(s*s*c*c)[:,None]*C4,
+                                -g.HC**3*(s*c**3)[:,None]*C4,g.HC**4*c[:,None]**4*C4),axis=1)
+              P,T,TT=Z[:,0],Z[:,2],Z[:,5]
+              rr=(P[:,:2]**2).sum(-1)
+              tq=g.cross(P,T)/rr
+              tqq=g.cross(P,TT)/rr-2*tq*(P[:,:2]*T[:,:2]).sum(-1)/rr
+              q1=1/tq;q2=-tqq/tq**3
+              return Z,Zq*q1[:,None,None],Zqq*q1[:,None,None]**2+Zq*q2[:,None,None]
+          
+          def port_value(z):
+              P,S,T,SS,ST,TT=z
+              rh=norm(P[:2]);r2=dot(P,P)
+              rs=dot(P[:2],S[:2])/rh;rt=dot(P[:2],T[:2])/rh
+              ts=cross(P,S)/(rh*rh);tt=cross(P,T)/(rh*rh)
+              p=P[2]/rh;ps=(S[2]-p*rs)/rh;pt=(T[2]-p*rt)/rh
               def second(X,Y,XY,rx,ry,px,py,tx):
                   rxy=(dot(X[:2],Y[:2])+dot(P[:2],XY[:2])-rx*ry)/rh
-                  txy=(cross2(Y,X)+cross2(P,XY))/(rh*rh)-2*ry*tx/rh
+                  txy=(cross(Y,X)+cross(P,XY))/(rh*rh)-2*ry*tx/rh
                   return (XY[2]-p*rxy-px*ry-py*rx)/rh,txy
-              pss,tss=second(S1,S1,SS,rs,rs,ps,ps,ts)
-              pst,tst=second(S1,T,ST,rs,rt,ps,pt,ts)
+              pss,tss=second(S,S,SS,rs,rs,ps,ps,ts)
+              pst,tst=second(S,T,ST,rs,rt,ps,pt,ts)
               ptt,ttt=second(T,T,TT,rt,rt,pt,pt,tt)
               dq=-ts/tt;ddq=-(tss+2*dq*tst+dq*dq*ttt)/tt
               dp=ps+dq*pt;ddp=pss+2*dq*pst+dq*dq*ptt+ddq*pt
-              V=plus(S1,scale(dq,T))
-              W=plus(plus(SS,scale(2*dq,ST)),plus(scale(dq*dq,TT),scale(ddq,T)))
-              w=log(r2)/2;dw=dot(P,V)/r2
-              ddw=(dot(V,V)+dot(P,W))/r2-2*dw*dw
-              return [p,dp,ddp,w,dw/dp,(ddw-dw*ddp/dp)/(dp*dp)]
-          def shoulder(port,active):
-              qi=root_angle(port)
-              if active:
-                  Q,T=disk(D(qi))[0],disk(D(qi))[2]
-                  P=port[0]
-                  thx=cross2(P,[D(1),D(0),D(0)])/dot(P[:2],P[:2])
-                  thq=cross2(Q,T)/dot(Q[:2],Q[:2])
-                  qd=D(qi,[I(0),(thx/thq).v])
-              else:qd=D(qi)
-              a=radial(port);b=radial(disk(qd))
-              u=D(F(3,200),[1,0]) if active else D(F(3,200))
-              v=u-1;gap=b[0]-a[0];p=a[0]+gap*u
-              blend=u**3*(10-15*u+6*u*u)
-              w0=a[3]+F(13,20)*tanh((gap*a[4]*u+gap*gap*a[5]*u*u/2)/F(13,20))
-              w1=b[3]+F(13,20)*tanh((gap*b[4]*v+gap*gap*b[5]*v*v/2)/F(13,20))
-              rho=exp((1-blend)*w0+blend*w1)
-              P=port[0];rh=root(dot(P[:2],P[:2]))
-              return scale(rho/root(1+p*p),[P[0]/rh,P[1]/rh,p]),qi
+              V=S+dq*T;W=SS+2*dq*ST+dq*dq*TT+ddq*T
+              ell=dot(P,V)/r2;ell2=(dot(V,V)+dot(P,W))/r2-2*ell*ell
+              fi=j.arctan(p);f1=dp/(1+p*p);f2=ddp/(1+p*p)-2*p*dp*dp/(1+p*p)**2
+              v=j.arcsin(cap.R/j.sqrt(r2));v1=-j.tan(v)*ell
+              v2=j.tan(v)*(ell*ell/j.cos(v)**2-ell2)
+              a=v1/f1
+              return j.stack((fi,v,a,(v2-a*f2)/(f1*f1)))
+          def port_local(x,z0,z1,z2):return port_value(z0+x*z1+.5*x*x*z2)
+          def allport(z0,z1,z2):
+              return j.stack((port_local(0.,z0,z1,z2),jax.jacfwd(port_local,0)(0.,z0,z1,z2),
+                              jax.jacfwd(jax.jacfwd(port_local,0),0)(0.,z0,z1,z2)))
+          port_ad=jax.jit(jax.vmap(allport))
+          def hard_jets(t,theta):
+              unique,inv=np.unique(theta,return_inverse=True)
+              return [np.asarray(port_ad(*map(j.asarray,physical_q_jets(t,unique,i))))[inv] for i in (False,True)]
+          
+          def convolved_jets(obj,q,band,side):
+              q=(np.asarray(q)%g.TAU)+g.TAU
+              band=np.asarray(band)
+              out=np.zeros((len(q),2,6))
+              spl=obj.spl[side]
+              small=band<=2.e-11
+              out[small,:,0]=spl(q[small])
+              out[small,:,2]=spl(q[small],1)
+              out[small,:,3]=spl(q[small],2)/9
+              out[small,:,5]=spl(q[small],2)
+              for start in range(0,len(q),800):
+                  ids=np.arange(start,min(start+800,len(q)))
+                  ids=ids[~small[ids]]
+                  if not len(ids):continue
+                  left=q[ids]-band[ids];right=q[ids]+band[ids]
+                  j0=np.searchsorted(obj.ext,left,side='right')-1
+                  j1=np.searchsorted(obj.ext,right,side='left')-1
+                  count=j1-j0+1
+                  row=np.repeat(np.arange(len(ids)),count)
+                  ix=j0[row]+np.arange(len(row))-np.repeat(np.cumsum(count)-count,count)
+                  l=np.maximum(left[row],obj.ext[ix]);r=np.minimum(right[row],obj.ext[ix+1])
+                  half=(r-l)/2;pts=l[:,None]+half[:,None]*(1+w.GAU[None])
+                  z=(pts-q[ids][row,None])/band[ids][row,None]
+                  weight=(35/32)*half[:,None]/band[ids][row,None]*w.GW*(1-z*z)**3
+                  f0=spl(pts);f1=spl(pts,1);f2=spl(pts,2)
+                  terms=[f0,z[...,None]*f1,f1,z[...,None]**2*f2,z[...,None]*f2,f2]
+                  for k,term in enumerate(terms):
+                      sums=np.sum(weight[...,None]*term,axis=1)
+                      np.add.at(out[:,:,k],ids[row],sums)
+              return out
+          
+          def extend_jets(obj,x,q,A,B):
+              gap=B[:,:,0]-A[:,:,0]
+              result=np.zeros((len(x),2,2,6))
+              for side,P in enumerate((A,B)):
+                  y=x-side;active=abs(y)<WIDTH
+                  if not active.any():continue
+                  xx=y[active];qq=q[active]
+                  C=convolved_jets(obj,qq,SIGMA*abs(xx),side)
+                  C[:,:,1]*=(SIGMA*np.sign(xx))[:,None]
+                  C[:,:,3]*=SIGMA**2
+                  C[:,:,4]*=(SIGMA*np.sign(xx))[:,None]
+                  gp=gap[active];p=P[active]
+                  h=np.stack((gp[:,0]**2,2*gp[:,0]*gp[:,1],
+                              2*gp[:,1]**2+2*gp[:,0]*gp[:,2]),axis=-1)
+                  target=[]
+                  for a,ix in ((gp,2),(h,3)):
+                      b=p[:,:,ix]
+                      target.append(np.stack((a[:,0]*b[:,0],a[:,1]*b[:,0]+a[:,0]*b[:,1],
+                                   a[:,2]*b[:,0]+2*a[:,1]*b[:,1]+a[:,0]*b[:,2]),axis=-1))
+                  target=np.stack(target,axis=1)
+                  interpolant=np.stack([obj.spl[side](qq,k) for k in (0,1,2)],axis=-1)
+                  res=target-interpolant
+                  E=np.exp(-(xx/.000035)**2)
+                  E1=-2*xx/.000035**2*E
+                  E2=(4*xx**2/.000035**4-2/.000035**2)*E
+                  for k,order,factor in ((0,0,E),(1,0,E1),(2,1,E),(3,0,E2),(4,1,E1),(5,2,E)):
+                      C[:,:,k]+=factor[:,None]*res[:,:,order]
+                  result[active,side]=C
+              return result
+          
+          def value_local(delta,xq,A,B,E,coef):
+              dx,dq=delta
+              x=(xq[0]+dx).reshape(1,1);q=(xq[1]+dq).reshape(1,1)
+              a=A[0]+dq*A[1]+.5*dq*dq*A[2]
+              b=B[0]+dq*B[1]+.5*dq*dq*B[2]
+              ext=E[:,:,0]+dx*E[:,:,1]+dq*E[:,:,2]+.5*dx*dx*E[:,:,3]+dx*dq*E[:,:,4]+.5*dq*dq*E[:,:,5]
+              return w.shape(x,q,a[None,None,None],b[None,None,None],
+                             ext[None,None,None],coef[None],N,MODE,WIDTH,SIGMA,j)[0,0,0]
+          def point_jets(xq,A,B,E,c):
+              z=j.zeros(2);p=value_local(z,xq,A,B,E,c)
+              D=jax.jacfwd(value_local,0)(z,xq,A,B,E,c)
+              H=jax.jacfwd(jax.jacfwd(value_local,0),0)(z,xq,A,B,E,c)
+              S,T=D[:,0],D[:,1];normal=j.cross(T,S);ar=norm(normal);normal/=ar
+              ee,ff,gg=dot(S,S),dot(S,T),dot(T,T)
+              ll,mm,nn=-dot(normal,H[:,0,0]),-dot(normal,H[:,0,1]),-dot(normal,H[:,1,1])
+              mean=(gg*ll-2*ff*mm+ee*nn)/(2*ar*ar)
+              gauss=(ll*nn-mm*mm)/(ar*ar);dev=j.sqrt(j.maximum(mean*mean-gauss,0.))
+              return j.concatenate((p,normal,j.array([mean-dev,mean+dev,dot(p,normal),ar]),D.ravel(),H.ravel()))
+          analytic=jax.jit(jax.vmap(point_jets,in_axes=(0,0,0,0,None)))
+          
+          def sample_points(obj):
+              x,q=np.meshgrid(np.linspace(0,1,33),g.TAU*np.arange(129)/129,indexing='ij')
+              a,b=np.meshgrid(np.array([0.,.000008,.00004,.00025,.0017,.009,.037,.09,.16]),
+                               np.unique(obj.turns),indexing='ij')
+              return np.r_[x.ravel(),a.ravel()],np.r_[q.ravel(),b.ravel()]
+          
+          def evaluate(obj,x,q,A,B,E,c):
+              out=[]
+              for k in range(0,len(x),384):
+                  z=slice(k,k+384)
+                  out.append(np.asarray(analytic(j.asarray(np.column_stack((x[z],q[z]))),
+                              j.asarray(A[z]),j.asarray(B[z]),j.asarray(E[z]),j.asarray(c))))
+              return np.concatenate(out)
           
           def main():
-              x=I("4.31")-SQ2*(PI/2+I(".0002"))
-              P,qp=shoulder(flat_port(D(x,[0,1])),True)
-              Q,qq=shoulder(curved_port(),False)
-              p=[z.v for z in P];q=[z.v for z in Q]
-              Fu=[z.d[0] for z in P];Fx=[z.d[1] for z in P]
-              W=cross(Fx,Fu);d=plus(q,scale(-1,p))
-              ww=dot(W,W);dd=dot(d,d);wd=dot(W,d).absolute()
-              if wd.lo<=0:raise ValueError("unresolved normal projection")
-              ratio=dd*root(ww)/(2*wd)
-              out={"P":[z.report() for z in p],"Q":[z.report() for z in q],
-                   "normal":[z.report() for z in scale(1/root(ww),W)],
-                   "inner_q":[qp.report(),qq.report()],
-                   "squared_chord":dd.report(),"normal_radius_quotient":ratio.report()}
-              Path("certified_chord.json").write_text(json.dumps(out)+"\n")
-              print("CERTIFIED_CHORD",json.dumps(out),flush=True)
-              assert 20*ratio.hi<B,"normal radius exceeds certified target"
-              print("CERTIFIED_CHORD_COMPLETE reach < 1/20",flush=True)
+              g.calibration()
+              path=Path("saved-broad/whitney_quad.npz")
+              assert hashlib.sha256(path.read_bytes()).hexdigest()=="f8d29149a739b8f5f54778641c20333012a7bea1879bd7aa48501aec65629674"
+              saved=np.load(path)
+              records=[];allarrays={}
+              for phase,t in enumerate(np.linspace(0,1,5)):
+                  obj=w.SmoothJet(float(t));x,q=sample_points(obj)
+                  A,B=hard_jets(float(t),q);E=extend_jets(obj,x,q,A,B)
+                  av,bv=cap.hard(float(t),q)
+                  ev,_=obj.corrected(x,q,av,bv,WIDTH,SIGMA)
+                  port_error=max(abs(A[:,0]-av).max(),abs(B[:,0]-bv).max())
+                  ext_error=abs(E[...,0]-ev).max()
+                  if port_error>3.e-10 or ext_error>3.e-10:raise AssertionError("exact source two-jet preparation")
+                  for key in ("seed","control1"):
+                      c=saved[key].reshape(5,N,MODE+1)[phase]
+                      data=evaluate(obj,x,q,A,B,E,c)
+                      actual=w.shape(x[None],q[None],av[None,None],bv[None,None],
+                                     ev[None,None],c[None],N,MODE,WIDTH,SIGMA,np)[0,0]
+                      error=float(abs(data[:,:3]-actual).max())
+                      if error>3.e-10:raise AssertionError("same physical source position")
+                      order=np.argsort(abs(data[:,6:8]).max(-1))[-8:][::-1]
+                      worst=[dict(index=int(i),x=float(x[i]),theta=float(q[i]),position=data[i,:3].tolist(),
+                                  normal=data[i,3:6].tolist(),curvature=data[i,6:8].tolist(),
+                                  support=float(data[i,8])) for i in order]
+                      hard=x==0
+                      qh,zh=inverse_q(float(t),q[hard],False)
+                      S,T=zh[1],zh[2];nr=np.cross(T,S);nr/=g.norm(nr)[:,None]
+                      E0,F0,G0=g.dot(S,S),g.dot(S,T),g.dot(T,T)
+                      area2=E0*G0-F0*F0
+                      l0,m0,n0=-g.dot(nr,zh[3]),-g.dot(nr,zh[4]),-g.dot(nr,zh[5])
+                      hh=(l0*G0-2*m0*F0+n0*E0)/(2*area2)
+                      dd=np.sqrt(np.maximum(hh*hh-(l0*n0-m0*m0)/area2,0.))
+                      hardcurv=np.column_stack((hh-dd,hh+dd))
+                      herror=float(abs(data[hard,6:8]-hardcurv).max())
+                      differences=[]
+                      for step in (1.e-5,2.e-6,4.e-7):
+                          ids=order[:4];st=np.array([(1,0),(-1,0),(0,1),(0,-1)])
+                          xx=x[ids][None]+step*st[:,0,None]
+                          qq=q[ids][None]+step*st[:,1,None]
+                          aa,bb=cap.hard(float(t),qq);ee,_=obj.corrected(xx,qq,aa,bb,WIDTH,SIGMA)
+                          pp=w.shape(xx,qq,aa[None],bb[None],ee[None],c[None],N,MODE,WIDTH,SIGMA,np)[0]
+                          dn=np.cross(pp[2]-pp[3],pp[0]-pp[1]);dn/=g.norm(dn)[:,None]
+                          differences.append(dict(step=step,maximum_normal_error=float(g.norm(dn-data[ids,3:6]).max())))
+                      rec=dict(hard_curvature_error=herror,position_difference_normals=differences,phase=phase,t=float(t),state=key,points=len(x),port_error=float(port_error),
+                               extension_value_error=float(ext_error),position_error=error,
+                               hard_normal_error=float(g.norm(data[hard,3:6]-nr).max()),
+                               curvature=[float(data[:,6:8].min()),float(data[:,6:8].max())],
+                               support=float(data[:,8].min()),radius=float(g.norm(data[:,:3]).max()),worst=worst)
+                      records.append(rec);allarrays[key+"_"+str(phase)]=np.column_stack((x,q,data))
+                      print("WHITNEY_ANALYTIC",json.dumps(rec,allow_nan=False),flush=True)
+                  Path("whitney_analytic.json").write_text(json.dumps(records,allow_nan=False)+"\n")
+                  np.savez_compressed("whitney_analytic.npz",**allarrays)
+              print("WHITNEY_ANALYTIC_COMPLETE",len(records),flush=True)
           if __name__=="__main__":main()
           )ASTRA_PY";
-          return std::system("python3 -m py_compile certified_chord.py && python3 -u certified_chord.py")?1:0;
+          return std::system("python3 restore_whitney_inputs.py && python3 -m py_compile analytic_whitney.py && python3 -u analytic_whitney.py")?1:0;
           }
           ASTRA_LITERAL
+          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          export XLA_FLAGS='--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1'
+          python3 -m pip install --disable-pip-version-check --quiet numpy==1.26.4 scipy==1.14.1 jax==0.4.35 jaxlib==0.4.35
           g++ -std=c++17 -O3 -o four four.cpp
           ./four | tee four.txt
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-certified-chord-102
+          name: spatial-analytic-whitney-103
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
             ${{ runner.temp }}/*.py
-            ${{ runner.temp }}/certified_chord.json
+            ${{ runner.temp }}/whitney_analytic.*
+            ${{ runner.temp }}/saved-broad/whitney_quad.npz
