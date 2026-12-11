@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 2db992b8c3c5d833498a3229797fd907a90a2313
+Latest README comparison: ab180217afd4383bac4813f37f46f7dfa2dff6b7
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1068e427ed5d66d1b2013d3a3aaea6f9534e6f08/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -39,3 +39,5 @@ Latest README comparison: 2db992b8c3c5d833498a3229797fd907a90a2313
 [R1762](results/R1762-propagation-from-the-waist-through-the-curvature-transition.md) The R1754/58 peak band is already elliptic on the fixed metric grid. Six true waist evolutions on three grids meet curvature or angular breakdown before x=2. The negative fourth harmonic reaches the type change at all six sampled stages on the finest grid.
 
 [R1740](results/R1740-complete-codazzi-interpolation-relative-to-the-moving-waists-and-poles.md) Each certified realized pair admits a global Codazzi interpolation with exact Gauss and genuine changing immersions on fixed waist and polar neighborhoods. Its remaining scalar Gauss equation is confined to the intervening annuli.
+
+[R1745](results/R1745-an-earlier-closest-phase-and-shorter-approach-to-each-upper-disk.md) realizes a revised upper registration on the exact open disk, with full Euclidean material discrepancy above .70, image discrepancy above .12, signed tube through .285 and planar platforms of radius .03. See the [whole-body support scan](notes/2026-12-11-r1745-moving-platforms-and-diameter-support.md).
