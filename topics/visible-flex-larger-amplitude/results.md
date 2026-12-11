@@ -311,3 +311,5 @@
 - [R2297](results/R2297-full-strength-normal-tubes-for-all-twelve-fifth-level-position-directions.md) All 3,730 remaining curvature roots pass for the full twelve-direction convex hull, proving full-time reach at least .3308 for both actual fifth-level R2265 selections.
 
 - [R2199](results/R2199-three-compact-cubic-position-corrections-on-the-fixed-material-sphere.md) The same full-time .980 ppm and reach bounds survive the three physical cubic levels. On 38 independent time sections the peak drops from 1.63564 through 1.59231 and 1.56708 to 1.53962 ppb.
+
+- [R2088](results/R2088-prescribing-mean-zero-boundary-flux-on-the-entire-repaired-cap.md) shows that any sufficiently small prescribed mean-zero perturbation of the natural cap conormal flux is realized on the whole repaired disk, up to a uniquely determined scalar of quadratic order. The linear response is a symmetric positive boundary operator.
