@@ -13,11 +13,11 @@ Its curl \(C=\partial_a\omega_u-\partial_u\omega_a\) satisfies
 \[
  C=-\sqrt d\left(\Delta_g\Phi/W-W'Q/W^2\right).
 \]
-This follows by writing \(d\omega=-d(*d\Phi/W)\). It uses only two physical position jets, two potential jets and the first derivative of \(W\). For \(C^2\) positions and potentials the formula is classical on each regular annulus. Choose the true material angle by integrating radially:
+This follows by writing \(d\omega=-d(*d\Phi/W)\). It uses only two physical position jets, two potential jets and the first derivative of \(W\). For \(C^2\) positions and potentials the formula is classical on each regular annulus. Let \(\theta_b(a)\) be the prescribed increasing waist clock, with \(\theta_b(a+P)=\theta_b(a)+2\pi\). In a uniform waist parameter it is \(wa+c_b\). In a support chart using the normal angle, the uniform arclength clock is \(S_t(a)/C_0\), where \(S_t\) is true accumulated waist arclength and \(2\pi C_0\) its perimeter. Choose the true material angle by integrating radially:
 \[
- \Theta(a,u)=wa+c_b+\int_0^u\omega_u(a,v)\,dv,\qquad
+ \Theta(a,u)=\theta_b(a)+\int_0^u\omega_u(a,v)\,dv,\qquad
  d\Theta-\omega=\delta\,da,\qquad
- \delta=w-\omega_a(a,0)+\int_0^u C(a,v)\,dv .
+ \delta=\theta_b'(a)-\omega_a(a,0)+\int_0^u C(a,v)\,dv .
 \]
 The formula includes mismatch of the physical waist flux. Its integral is signed. Bounding the full primitive avoids derivatives of the norm error \(q-1\). Periodicity of \(\omega_u\) gives the correct angle period.
 
@@ -48,7 +48,7 @@ Indeed, \(B-\sqrt q I\) has operator norm \(\eta\), so the two singular values o
 
 ### Registration, pole and certification
 
-If the map has this orientation everywhere in the punctured cap, its derivative is invertible there. On the waist assume regularity up to the boundary, including inward increase of \(\Phi\) and the prescribed degree-one waist clock. Compactness and the hypotheses on \(\Phi\) make the punctured interior map proper onto the open target annulus. It is a covering, and its degree on the angular generator is one. It is therefore single-valued in both directions. At the exact values \(q=1,C=0,\omega_a(a,0)=w\), with \(b=0\), this gives equality of the two metrics.
+If the map has this orientation everywhere in the punctured cap, its derivative is invertible there. On the waist assume regularity up to the boundary, including inward increase of \(\Phi\) and the prescribed degree-one waist clock. Compactness and the hypotheses on \(\Phi\) make the punctured interior map proper onto the open target annulus. It is a covering, and its degree on the angular generator is one. It is therefore single-valued in both directions. At the exact values \(q=1,C=0,\omega_a(a,0)=\theta_b'(a)\), with \(b=0\), this gives equality of the two metrics.
 
 At the pole use physical polar radius \(r\), \(\alpha=wa\), and regular target radius \(r_f=\sqrt{2(A-\Phi)}\). One sufficient regularity test is \(r_f=Lr+O(r^3)\), \(L>0\), and \(\Theta=\Theta_0(a)+O(r^2)\). These expansions require derivative estimates through order two: applying \(\partial_r^i\partial_\alpha^j\) to an \(O(r^k)\) remainder must give \(O(r^{k-i})\) for \(i+j\le2\). Let \(\chi(r)=1\) near zero and vanish before the waist, and put
 \[
