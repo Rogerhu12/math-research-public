@@ -217,3 +217,5 @@
 - [R2229](results/R2229-full-time-curvature-on-three-complete-annuli-of-the-fine-sphere.md) certifies both principal curvatures below 3.0229 throughout three whole native annuli, at every material angle and time of the exact fine sphere.
 
 - [R2233](results/R2233-continuous-curvature-guarded-spline-motions-on-the-fixed-fine-sphere.md) constructs continuous physical spline refinements from the fixed fine sphere. The best of three independent 516-time Gram peaks is 1.96940 parts per billion.
+
+- [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) For the R2151 physical sphere at all times, all material points and all tangent directions the relative Gram error is below .38 ppm on the shoulder and .03 ppm on the disk.
