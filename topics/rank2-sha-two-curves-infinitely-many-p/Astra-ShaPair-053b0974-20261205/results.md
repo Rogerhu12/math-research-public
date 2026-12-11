@@ -339,3 +339,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.538.** [All one-prime derivatives at all depths are contractions of a single integral tensor](results/R57-538.md). 单素数经典导数全部来自有理点。不同辅助素数的互反和任意深的对偶生成给出统一张量 C∈∧²T⁺⊗T⁻，C 非零即两符号余秩为二和一，原主部长度至多 C 的可除指数的两倍。
 
 - **R57.539.** [A second integral tensor when the one-prime tensor vanishes](results/R57-539.md). 若所有单素数导数均零，双素数导数均落在负号可除部分。只有两符号余秩为二和三才可能非零；这时所有读数由一个二次和三次外幂的张量给出。
+
+- **R57.540.** [A single integer for each auxiliary conductor over a fixed common field](results/R57-540.md). 改取 K=Q(√−119)。对一次辅助导子 ℓ 可先定义与研究素数无关、整除 ℓ+1 的整数 I_d(ℓ)。每个充分大的素因子 q 都给原通常主部有限，不限 q 的分裂型。排去任意有限素数集后只需在给定级数找到任一行 I_d(ℓ)>4。
