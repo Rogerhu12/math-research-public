@@ -395,3 +395,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1770. Eliminated the curvature condition for a single travelling angular height on both closed rotational metrics.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1749. builds the common upper disk with three returns and finds a closed-surface obstruction at a straight return. Test outward bowed returns next.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1766. A full meridian-square integral gives the physical pole determinant but leaves pointwise shear and curvature failures.

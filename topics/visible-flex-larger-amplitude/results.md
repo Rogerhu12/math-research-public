@@ -312,3 +312,5 @@
 - [R1770](results/R1770-one-moving-angular-phase-without-a-curvature-test.md) A mean plus one nontrivial harmonic of order j cannot give a height on a sphere (j≥2) or torus (j≥1) with |r_s|<j, even with changing phase and no bound on r r_ss. Also excludes one such half squared distance on the sphere.
 
 - [R1749](results/R1749-a-common-upper-disk-on-three-full-returns-through-the-moving-arms.md) joins a common upper disk to the moving arms through three fixed returns, giving two complete circuits, three free boundary components and a signed tube through .285. A single point obstructs closing these straight returns. The [passage search](notes/2026-12-11-r1749-static-passage.md) locates other candidates.
+
+- [R1766](results/R1766-the-true-ring-energy-determines-the-pole-determinant.md) The full longitudinal ring integral forces the true polar determinant for the R1762 negative fourth harmonic. Six full movies retain the forced fourth waist vector and both end maps, with ring discrepancies below 5e-16 but pointwise maxima ≥.03379.

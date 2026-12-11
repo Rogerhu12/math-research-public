@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 1c1d0570097c900642f5f697199d64d7f7579ce2
+Latest README comparison: 82bfe6423fc77b96345e82441f704ebc6d388873
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1068e427ed5d66d1b2013d3a3aaea6f9534e6f08/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -47,3 +47,5 @@ Latest README comparison: 1c1d0570097c900642f5f697199d64d7f7579ce2
 [R1770](results/R1770-one-moving-angular-phase-without-a-curvature-test.md) A mean plus one nontrivial harmonic of order j cannot give a height on a sphere (j≥2) or torus (j≥1) with |r_s|<j, even with changing phase and no bound on r r_ss. Also excludes one such half squared distance on the sphere.
 
 [R1749](results/R1749-a-common-upper-disk-on-three-full-returns-through-the-moving-arms.md) joins a common upper disk to the moving arms through three fixed returns, giving two complete circuits, three free boundary components and a signed tube through .285. A single point obstructs closing these straight returns. The [passage search](notes/2026-12-11-r1749-static-passage.md) locates other candidates.
+
+[R1766](results/R1766-the-true-ring-energy-determines-the-pole-determinant.md) The full longitudinal ring integral forces the true polar determinant for the R1762 negative fourth harmonic. Six full movies retain the forced fourth waist vector and both end maps, with ring discrepancies below 5e-16 but pointwise maxima ≥.03379.
