@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-nearly-linear-disjoint-matchings-without-any-height-or-denominator-restriction",
+  "summary": "再用每个范数和每个素数能承担的总高度上界，将两种迹的匹配同时提升到 p^{1−ε}。可令所有 q 和 |Δ| 都大于 p^{1−ε}，跨两组的素数、斜率、原始范数和判别式均无重复，任意正比例子族皆可，无高度或分母假设。",
+  "gap": "这些约束仍有可能由大量各承担有限份额的大判别式及大素数满足。需要对它们在同一实际曲线上的分布作进一步控制。",
+  "more": "研究实际 Frobenius 对原始范数、二次域与奇偶迹的限制，分离分裂、惰性、普通及超奇来源。",
+  "msg": "raise both unconditional disjoint matchings to p to the one minus epsilon by bounding every prime and norm contribution"
+ }
+]
