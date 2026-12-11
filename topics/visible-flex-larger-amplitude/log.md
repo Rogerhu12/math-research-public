@@ -463,3 +463,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1771. The balanced affine sphere was tested with fully released waist curvature functions, rotation holonomy and the marked chord. Four independent reconstructions reached the outer latitude and all exceeded the metric tolerance.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1810. Refined all three coordinates on both tilted inputs and retained true second derivatives at the cut.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1777. builds the smooth periodic four-turn belt with exact flat metric, large material discrepancy and simultaneous support of all inward unit centres.
