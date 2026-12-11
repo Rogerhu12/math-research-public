@@ -413,3 +413,5 @@
 - [R2045](results/R2045-controlling-both-spatial-jets-along-the-actual-moving-joins.md) Ten endpoint controls prescribe the characteristic graph, absolute initial pose and transverse line along each true join. Both spatial jets then match actual two-sided patches with no change of metric or belt.
 
 - [R2049](results/R2049-inverting-the-second-seam-of-each-turning-wedge-through-the-real-belt.md) Both characteristic traces of every upper turning wedge are independent near the reference. Backward evolution changes the true belt and a second construction recovers the opposite collar up to its seams.
+
+- [R2053](results/R2053-spatial-arcs-and-both-adjoining-seams-of-every-moving-turning-wedge.md) At a fixed positive level every inner turning wedge admits nearby space arcs of the prescribed speed over any fixed middle fraction, together with the two actual seam controls. Higher panel arcs can coexist.

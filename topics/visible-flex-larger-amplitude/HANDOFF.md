@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a265e95b18ae1c8870c0ac6edb451eba70fc8f52
+Latest README comparison: d28b80b55285b99db4eb6bc829fc126afd52d60a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -35,3 +35,5 @@ Latest README comparison: a265e95b18ae1c8870c0ac6edb451eba70fc8f52
 [R2045](results/R2045-controlling-both-spatial-jets-along-the-actual-moving-joins.md) Ten endpoint controls prescribe the characteristic graph, absolute initial pose and transverse line along each true join. Both spatial jets then match actual two-sided patches with no change of metric or belt.
 
 [R2049](results/R2049-inverting-the-second-seam-of-each-turning-wedge-through-the-real-belt.md) Both characteristic traces of every upper turning wedge are independent near the reference. Backward evolution changes the true belt and a second construction recovers the opposite collar up to its seams.
+
+[R2053](results/R2053-spatial-arcs-and-both-adjoining-seams-of-every-moving-turning-wedge.md) At a fixed positive level every inner turning wedge admits nearby space arcs of the prescribed speed over any fixed middle fraction, together with the two actual seam controls. Higher panel arcs can coexist.
