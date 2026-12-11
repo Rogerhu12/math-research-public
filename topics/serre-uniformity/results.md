@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-uniform-positive-density-of-receivers-with-large-nondivisible-sha-over-the-wild-tower**](results/R2119-uniform-positive-density-of-receivers-with-large-nondivisible-sha-over-the-wild-tower.md) 已证明。固定一个接收素数后，在同一非空 Frobenius 条件中，相对自然密度一的另一素数与它组成的固定对在所有充分高层给出正比例不可除 Sha。单项在密度一集合上至少有正的标准化上极限。
+
 - [**R2119-a-positive-proportion-of-nondivisible-tate-shafarevich-classes-for-pairs-of-fixed-receiving-primes**](results/R2119-a-positive-proportion-of-nondivisible-tate-shafarevich-classes-for-pairs-of-fixed-receiving-primes.md) 已证明。非循环第二层上取一个固定兄弟型，可选 p 个固定接收素数，任意两者之积的不可除 Sha[p] 重数在每个充分高层均至少占塔次数的正常数比例。逐层至多一项低于一半下界。
 
 - [**R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower**](results/R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower.md) 已证明。在主同余塔上把两个接收层的实际二次提升配对之差延拓到不加 p 处条件的加性空间，证明与限制及核转移相容。在任一指定层，通过交换子同时实现任意交替型的全群迹。
