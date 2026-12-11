@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-multiplicity-one-at-the-dyadic-ramified-cm-system-with-binary-level**](results/R2119-multiplicity-one-at-the-dyadic-ramified-cm-system-with-binary-level.md) 已证明。在 Q(√−2) 诱导的基本型二进系统上，非分裂正规化子加二级的雅可比簇 Tate 格在好 Hecke 代数上自由秩二。排除旧部后用满射影层的图留数及两种有限环面的不变量比较，约化到一个尖点的首个系数。负号商的每条 p 惯性线因而在对应整代数上自由秩一。
+
+乘一性只给出整格的结构，还需要控制实际曲线映射在各个系数位上留下多少分歧点差。
+
 [**R2119-a-second-lift-forces-dyadic-classes-even-at-full-induction-depth**](results/R2119-a-second-lift-forces-dyadic-classes-even-at-full-induction-depth.md) 已证明。当基本型商在模 2 上已完整诱导时，任何另一相同剩余系统、相同 p 型的提升都给出非零 Sha[2]，同号也可以。对原整系数模型及两个负扭曲，若同余深度为 t≤1，则每个相应素位的维数至少为剩余次数乘 ⌈et/2⌉。没有此类只可能在单一分裂提升且局部系数域等于型域时。
 
 完整诱导且只有一个提升时没有可比较的一阶差。这个分支能否共存于许多二进位仍需分析。
