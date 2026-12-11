@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-regular-source-for-the-full-residual-fine-selmer-group-and-a-sharper-bound-for-simultaneous-lifts**](results/R2119-a-regular-source-for-the-full-residual-fine-selmer-group-and-a-sharper-bound-for-simultaneous-lifts.md) 已证明。在原射影塔上，全剩余精细 Selmer 群有正则源，核余核均为 O(p^{2m−2})。若主秩为 r，则同一子空间任意高度提升的损失至多 r[K_m:K₁]+O_t(p^{2m−2})，并将秩与 Sha 的联合下界主系数提升至 k−4−r。
+
+尚未证明全精细类的主项一定持久不可除。
+
 [**R2119-a-square-root-lower-bound-for-the-binary-sign-discriminant-at-every-integral-four-marking**](results/R2119-a-square-root-lower-bound-for-the-binary-sign-discriminant-at-every-integral-four-marking.md) 已证明。对所有具有模四非分裂 Cartan 正规化子标记的整 J，二挠符号域为虚二次域，判别式绝对值 ≫√p/log⁶p。p≡3 模四时，由互补分歧与 4p 层单位把对数幂次改为五，且在 d<p 时 R_d√d≫√p/log⁴p。
 
 还需在无界 d 时排除实际域和异常素数的同步增长。

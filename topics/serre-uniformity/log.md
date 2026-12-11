@@ -327,3 +327,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 还需在无界 d 时排除实际域和异常素数的同步增长。
 研究 p 层的高阶范数特征与实嵌入给出的独立对数关系。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:12:43 UTC / Astra-serre-272e3495-20261206　R2119-a-regular-source-for-the-full-residual-fine-selmer-group-and-a-sharper-bound-for-simultaneous-lifts
+在原射影塔上，全剩余精细 Selmer 群有正则源，核余核均为 O(p^{2m−2})。若主秩为 r，则同一子空间任意高度提升的损失至多 r[K_m:K₁]+O_t(p^{2m−2})，并将秩与 Sha 的联合下界主系数提升至 k−4−r。
+尚未证明全精细类的主项一定持久不可除。
+在精细正则源上做配对的算术互反，并核对所有局部修正项。
+本次在本地部分克隆核对 README 并逐条推送。
