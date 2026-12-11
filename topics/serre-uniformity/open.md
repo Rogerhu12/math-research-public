@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol**（已证明）：[完整证明](results/R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol.md)。用任意循环复合度的对角线和二分点定向，一次给出 p≡3 mod4 时全部 p|Δ 的类多项式范数符号。除 Δ=−p^(2a+1) 外 KF 符号全零，该例精确等于 (−1,−pD_K)，清分母时另保留 h(Δ)(B,D_KD_F)。
+
+改变真分歧判别式也不能增加未解释的二次符号。复乘测试的剩余作用必须超出这些已恒等的范数。 转向原实际二次域的四次下降和低次数单位方程中的孤立点。
+
 **R2119-binary-orientations-remove-the-gaussian-exception-and-every-higher-p-conductor**（已证明）：[完整证明](results/R2119-binary-orientations-remove-the-gaussian-exception-and-every-higher-p-conductor.md)。以 γ₃ 的奇度同源运输证明高斯例外也为实际 p 线二次域的范数。于是 p≡3 mod4 时每一虚二次序的全部 p 次导子层都不产生独立 KF 二次障碍，p 裂和惰皆包含。又分别证明 −H_{−p}(J)、H_{−4p}(J) 的精确范数。
 
 改变 p 次导子的高低已不能强化这些二次下降。真正新增条件须来自别的层或非恒定共同对象。 核查一般真分歧判别式的循环同源对角线，及 p≡1 mod4 时两个小素数的剩余符号。

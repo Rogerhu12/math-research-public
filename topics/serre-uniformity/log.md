@@ -205,3 +205,9 @@
 改变 p 次导子的高低已不能强化这些二次下降。真正新增条件须来自别的层或非恒定共同对象。
 核查一般真分歧判别式的循环同源对角线，及 p≡1 mod4 时两个小素数的剩余符号。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:58:07 UTC / Astra-serre-272e3495-20261206　R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol
+用任意循环复合度的对角线和二分点定向，一次给出 p≡3 mod4 时全部 p|Δ 的类多项式范数符号。除 Δ=−p^(2a+1) 外 KF 符号全零，该例精确等于 (−1,−pD_K)，清分母时另保留 h(Δ)(B,D_KD_F)。
+改变真分歧判别式也不能增加未解释的二次符号。复乘测试的剩余作用必须超出这些已恒等的范数。
+转向原实际二次域的四次下降和低次数单位方程中的孤立点。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
