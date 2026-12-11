@@ -1,4 +1,4 @@
-name: Transfer the two Codazzi rows across the physical free annulus to a moving elliptic cap
+name: Continue rotated physical waist and pole clocks in the full angular Codazzi transfer
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 2742c32e551599c10e1e027c3692877d224ee06f
-      LAST_READ: d57c3873a959eef1ba90201d837437b191a44ddd
+      NEW_SOURCE: c9940f657c538f475c6e6a65d0c7d3a63323b5ec
+      LAST_READ: 5ddac513d009cf97c9570c7e08b1936b268426a0
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "relative_transfer.py"
+              assert path == "open_angular.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -102,16 +102,23 @@ jobs:
           import json,pathlib
           pathlib.Path("actual_mother.py").write_text(json.loads(pathlib.Path("mother-source.json").read_text())["actual_mother.py"])
           PY
-          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 46570e7fce19a8c80f1ec67f1c4ec51c3d05772b
+          git -C source show 46570e7fce19a8c80f1ec67f1c4ec51c3d05772b:topics/visible-flex-larger-amplitude/scripts/r1744/relative-annular-transfer-source.json > relative-source.json
+          test "$(git hash-object relative-source.json)" = "2742c32e551599c10e1e027c3692877d224ee06f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("relative_transfer.py").write_text(json.loads(pathlib.Path("relative-source.json").read_text())["relative_transfer.py"])
+          PY
+          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Develop exact turning collars and fitted elliptic polar caps through a relative annular solve
+      - name: Propagate all sine and cosine stresses and compare the actual complete world developments
         shell: bash
-        run: python relative_transfer.py
+        run: python open_angular.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: relative-physical-annulus-${{ matrix.word }}
+          name: open-angular-physical-${{ matrix.word }}
           path: |
-            relative-transfer.json
-            relative-transfer-fields.npz
+            open-angular-transfer.json
+            open-angular-physical-fields.npz
           retention-days: 30
