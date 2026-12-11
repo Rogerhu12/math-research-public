@@ -8,11 +8,11 @@
 
 ## A root　整盘真实共同度量
 
-[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一256段D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)对任意共同g和固定上盘与腰钟做能量检验，[整盘能量实物定价](notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md)两余弦分别.99435π/.99416π，须真改物。
+[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一256段D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)对任意共同g和固定上盘与腰钟做能量检验，[整盘能量实物定价](notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md)已严格排ε≤.00575079880，须真改端点。
 
 [整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md)与[共同密度完整消元](results/R940-eliminating-the-whole-common-density-with-sharp-area-and-length-windows.md)把同一半径的全相谱给成标量窗，可兼顾精确面积及镜长。[起伏实纬圈整管与双消元](results/R940-the-actual-horizontal-normal-curvature-on-nonplanar-material-latitudes-and-two-eliminated-scales.md)允许纬圈高度不齐，按实际水平切向验管。[极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md)从极点重建与修腰，残差积分直接界整球度量。所有近似都要另查实际物。
 
-[实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)原实物几何过、[整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md)全谱仅6%。[五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md)真双根.050355、首四根.0723，另有[真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md)共同极张量。
+[四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。 [实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 整17时谱.028064、焦1.068，另度量势Cartesian自由角末谱1.00735。
 
 [全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。共享限流期间完成共形消元和标架修正，恢复后补交。
 
