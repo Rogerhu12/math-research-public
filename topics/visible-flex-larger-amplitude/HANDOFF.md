@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 7ffcb0f016460db3fc5f54d7bb0c49946b4c4152
+Latest README comparison: 71cb6ad846e851501cebf12f5116842a064b5541
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -19,3 +19,5 @@ Latest README comparison: 7ffcb0f016460db3fc5f54d7bb0c49946b4c4152
 [R1853](results/R1853-the-aligned-raised-saddle-construction-permits-terminal-height-five-point-one-zero.md) lowers the terminal height of the aligned R1879 saddle construction to 5.10 by a directional disk bound and all actual belt sectors. The ordinary radial completion, hard unit-ball constraints, common area form and two crossed isometric strips persist, with the free common metric and free reach still open.
 
 [R1899](results/R1899-yawed-saddles-volterra-transport-and-a-sharp-arrival-angle-obstruction.md) Volterra transport gives angular development error control. A Riccati bound excludes the sharp arrival angles of all four yawed inputs, and the repaired full-frame audits failed.
+
+[R1836](results/R1836-two-more-moving-metric-collars-on-the-clamped-meridians.md) Two true intermediate circles develop into common-metric collars. Their actual adjacent chord reserves let one closed family preserve the longitudinal metric and all five hard pieces.

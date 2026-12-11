@@ -103,3 +103,5 @@
 - [R1853](results/R1853-the-aligned-raised-saddle-construction-permits-terminal-height-five-point-one-zero.md) lowers the terminal height of the aligned R1879 saddle construction to 5.10 by a directional disk bound and all actual belt sectors. The ordinary radial completion, hard unit-ball constraints, common area form and two crossed isometric strips persist, with the free common metric and free reach still open.
 
 - [R1899](results/R1899-yawed-saddles-volterra-transport-and-a-sharp-arrival-angle-obstruction.md) Volterra transport gives angular development error control. A Riccati bound excludes the sharp arrival angles of all four yawed inputs, and the repaired full-frame audits failed.
+
+- [R1836](results/R1836-two-more-moving-metric-collars-on-the-clamped-meridians.md) Two true intermediate circles develop into common-metric collars. Their actual adjacent chord reserves let one closed family preserve the longitudinal metric and all five hard pieces.
