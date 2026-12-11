@@ -491,3 +491,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.614.** [The exact signed integer identity for the primitive sigma derivatives and an inert coefficient over the prime field](results/R57-614.md). 证明全指标T(d,4j)=24·32^(j−1)Y_d(j)/Y_d(1)。同一序列无正指标零，分母固定，承受两类素数全部进位约束。普通测度每个非单位层有精确Euler推前式；惰性p=4n−1时T(d,p+1)/p模p为固定级数−[W^n]J_d，全部在素域中计算，非零即证原通常主部有限。
 
 - **R57.615.** [A divided trace on all compatible CM kernels and individual propagation at norm five](results/R57-615.md). 对每个大惰性p，原首位T(d,p+1)/p延拓到所有相容分母，迹的额外项精确为反圆分费马商乘原值和固定单位。所有本原整轨和有乘积式。两条范数五核的八个非零点逐点保留两类素数全部中心深度的赋值。
+
+- **R57.616.** [Simultaneous zero avoidance and exact averaging over the original rational reductions](results/R57-616.md). 在9619的二次域解两条原迹方程，证明两截面在全部有理点上只在二挠处为零，且在正密度惰性素数的全部有理约化点上同时如此。固定双变量核把原T/p写成这些非零纤维上的整和，同一固定大小的任一合格乘法陪集也保留原读数。
