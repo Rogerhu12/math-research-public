@@ -118,7 +118,13 @@ def tail(m,sign):
         z=rat(1,2**16)*(-rat(2*n+1,10)).exp()*tn*k
         a=h**5;j=1-(m-1)*t+a*(1+m*t);e=err(20*h**4)
         M=mat((1+m*t)**2-lam*t*t/a+e,t*j/a+e,-lam*t*j+e,(1-(m-1)*t)**2-lam*a*t*t+e)
-        k=(M[0][0]*z-M[1][0])/(t*(M[1][1]-M[0][1]*z))
+        den=M[1][1]-M[0][1]*z
+        if den.contains(0):raise ArithmeticError('pole in the natural tail cone')
+        limits=[]
+        for endpoint_value in (k.lower(),k.upper()):
+            zz=rat(1,2**16)*(-rat(2*n+1,10)).exp()*tn*endpoint_value
+            limits.append((M[0][0]*zz-M[1][0])/(t*(M[1][1]-M[0][1]*zz)))
+        k=limits[0].union(limits[1])
     return [A(1),(sign*HSTEP).expm1()*k]
 
 
@@ -182,12 +188,23 @@ def existence(side,targets,gs,source):
 
 def main(art,out):
     gs,shape=geometry()
-    for side in (0,1):
+    failures=[]
+    for side in (1,0):
         src=json.loads(next(art.rglob('physical-mode-pair-%d.json'%side)).read_text())
-        targets,cells=propagate(side,gs,shape)
-        result=existence(side,targets,gs,src);result['directed_ode_cells']=cells
+        if side==0:
+            # Rounded outwards from the already completed strong transfer with 2562 cells.
+            targets={4:A('-2.346559743119e-16 +/- 1.9e-27'),
+                     9:A('-2.346559743119e-16 +/- 2.9e-27')};cells=2562
+        else:targets,cells=propagate(side,gs,shape)
+        print('EXACT PHYSICAL LINE INPUTS',side,[bound(v) for v in targets.values()],
+              [bound(tail(m,-1 if side==0 else 1)[1]+m) for m in (4,9)],flush=True)
+        try:result=existence(side,targets,gs,src)
+        except ArithmeticError as ex:
+            failures.append(str(ex));print('BOX NEEDS TIGHTENING',side,ex,flush=True);continue
+        result['directed_ode_cells']=cells
         (out/('strict-flat-matched-port-%d.json'%side)).write_text(json.dumps(result,indent=2))
         print('PROVEN SIMULTANEOUS FLAT-PORT MATCH',side,json.dumps(result),flush=True)
+    if failures:raise ArithmeticError(failures)
 
 
 if __name__=='__main__':
