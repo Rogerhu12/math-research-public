@@ -1,0 +1,311 @@
+"""Move the physical reciprocal sphere and a globally positive material postmap at intermediate clocks."""
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+from scipy.optimize import linprog
+from scipy.sparse import csr_matrix
+from scipy.spatial.transform import Rotation
+
+import r940_join_the_five_physical_spherical_area_charts_with_certified_positive_material_maps_and_price_the_complete_movie as joined
+import r940_build_a_positive_det_one_spin_two_reference_on_the_centered_physical_spherical_movie as spin
+
+core, base, joint, smooth, free = joined.core, joined.base, joined.joint, joined.smooth, joined.free
+
+
+def clock(t):
+    m = 4*t*(1-t)
+    return np.array([1-t, t, m, m*(2*t-1), m*m])
+
+
+def features(y, jac):
+    """Six first and ten second spherical gradient/rotation fields, with actual raw derivatives."""
+    values, derivatives = [], []
+    for rotation, matrix in [(False, False), (True, False), (False, True), (True, True)]:
+        for C in (spin.COEFFICIENTS if matrix else np.eye(3)):
+            f = y @ C if matrix else np.broadcast_to(C, y.shape)
+            df = C @ jac if matrix else np.zeros_like(jac)
+            if rotation:
+                v = np.cross(y, f)
+                dv = (np.cross(jac.transpose(0,2,1), f[:,None,:])
+                      + np.cross(y[:,None,:], df.transpose(0,2,1))).transpose(0,2,1)
+            else:
+                factor = np.sum(y*f, axis=1)
+                dot = np.einsum('nij,ni->nj', jac, f) + np.einsum('ni,nij->nj', y, df)
+                v = f - y*factor[:,None]
+                dv = df-jac*factor[:,None,None]-y[:,:,None]*dot[:,None,:]
+            values.append(v)
+            derivatives.append(dv)
+    return np.asarray(values), np.asarray(derivatives)
+
+
+def postmap(y, jac, cs, derivatives=False):
+    W, dW = features(y, jac)
+    f = y+np.einsum('k,kni->ni', cs, W)
+    L = np.linalg.norm(f, axis=1)
+    z = f/L[:,None]
+    direct = jac+np.einsum('k,knij->nij', cs, dW)
+    proj = np.eye(3)-z[:,:,None]*z[:,None,:]
+    J = (proj @ direct)/L[:,None,None]
+    if not derivatives:
+        return z, J
+    dz = np.einsum('nij,knj->kni', proj, W)/L[None,:,None]
+    zd = np.einsum('ni,nij->nj', z, direct)
+    zdW = np.einsum('ni,kni->kn', z, W)
+    mixed = (np.einsum('nab,knbc->knac', proj, dW)
+             -dz[:,:,:,None]*zd[None,:,None,:]
+             -z[None,:,:,None]*np.einsum('kni,nij->knj',dz,direct)[:,:,None,:]
+             -J[None]*zdW[:,:,None,None])/L[None,:,None,None]
+    return z, J, dz, mixed
+
+
+def post_bounds(coefficients):
+    a, b = 0., 0.
+    for c in coefficients:
+        A,B=np.linalg.norm(c[:3]),np.linalg.norm(c[3:6])
+        C,D=[np.linalg.norm(np.einsum('i,iab->ab', row, spin.COEFFICIENTS),2)
+             for row in (c[6:11],c[11:])]
+        a+=A+B+C+D
+        b+=2*A+B+4*C+2*D
+    return a,b
+
+
+class Material:
+    inverse = base.Coordinates.inverse
+
+    def __init__(self, raw, coefficients):
+        self.raw, self.coefficients, self.anchor = raw, coefficients, raw.anchor
+
+    def jets(self, n):
+        return postmap(*self.raw.jets(n), self.coefficients)
+
+
+def main():
+    cfg = json.loads(Path(sys.argv[1]).read_text())
+    root, out = Path(sys.argv[2]), Path(sys.argv[3])
+    out.mkdir(exist_ok=True, parents=True)
+    def read(name):
+        return np.load(next(root.rglob(name)))
+    old = read('complete-three-integral-contact-corrected-spherical-motion.npz')
+    bal = read('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
+    arc = read('all-time-parametrizations-and-new-physical-mark-witnesses.npz')
+    tensor = read('global-spin-two-tensor-and-its-complete-independent-clock-prices.npz')
+    axes = arc['axes']
+    P = np.zeros((5,49)); P[:3] = arc['physical']
+    C = np.zeros((4,16))
+    beta = tensor['beta'].copy(); anis = tensor['anisotropy'].copy()
+    raw, boost = arc['raw'], arc['boost']
+    rot = Rotation.from_quat(arc['quaternions'])
+    level = int(np.sqrt(len(raw[0])))-1
+    density = int(np.sqrt(len(beta)))-1
+    anchors = smooth.gauss(49,103)[0]
+    def basechart(t):
+        j=min(3,int(4*t)); v=4*t-j; s=v*v*(3-2*v)
+        ch=base.Coordinates.__new__(base.Coordinates)
+        ch.L, ch.anchor = level, anchors
+        ch.c=(1-s)*raw[j]+s*raw[j+1]; ch.a=(1-s)*boost[j]+s*boost[j+1]
+        ch.phase=(rot[j]*Rotation.from_rotvec(s*(rot[j].inv()*rot[j+1]).as_rotvec())).as_matrix()
+        return ch
+    model=joint.Model(6)
+    model.centers=list(np.split(axes,np.cumsum([2*l+1 for l in range(6)])))
+    qn, qw=joint.quad(cfg['quad']); tab=model.tab(qn)
+    B=free.first.last.RawGeometry(axes,qn).B; donor=old['donor']; v=B@old['coeff'][0]
+    _,_,ar,mr,_=free.geo.moments(v,np.zeros_like(v),B@donor,qw,0.,0.,True)
+    def section(c):
+        return free.prev.Section(model,c,float(bal['offset']),tab,qw,donor,[mr,mr*mr-4*np.pi*ar])
+    times=np.linspace(0,1,cfg['times'])
+    mat=np.array([clock(t) for t in times]); charts=[basechart(t) for t in times]
+    rays=joint.sphere(cfg['work'])[0]@Rotation.from_rotvec([-.067,.034,.027]).as_matrix()
+    geomr=joint.sphere(4)[0]@Rotation.from_rotvec([.031,-.027,.049]).as_matrix()
+    rawgeom=free.first.last.RawGeometry(axes,geomr)
+    frame=core.frames(rays); coords=[ch.jets(rays) for ch in charts]
+    marks=arc['rays']; terminal=arc['terminal'].copy(); weights=arc['weights']
+    target=charts[0].jets(marks)[0]; D=joined.parent.prev.movie.Diameter(model,joint.sphere(3)[0])
+    guards=[core.ContactBank(axes) for _ in times]
+    def local(world,sites,fr):
+        return fr.transpose(0,2,1)@core.physical(world,sites)[0]@fr
+    def metric(world,c,bs,an,source,sites,fr,deriv=False):
+        n,J,*loads=postmap(*source,c,derivatives=deriv)
+        H,hp,hq=smooth.basis(n,density)
+        G=local(world,sites,fr)
+        E,pack=spin.spectrum(n,J,G,H@bs,an)
+        if not deriv:
+            return E
+        dy, dJ=loads; z=pack[-2]
+        grad=(core.frames(n)@np.stack((hp@bs,hq@bs),axis=1)[:,:,None])[:,:,0]
+        zero=np.zeros_like(G)
+        ch=np.stack([spin.shape_response(pack,n,delta,djac@z,zero,grad)
+                     for delta,djac in zip(dy,dJ)],axis=-1)
+        ref=np.concatenate((np.broadcast_to(H[:,None,:],(len(H),2,len(bs))),spin.comparison_response(pack,n)),axis=2)
+        return E, ch, ref, z
+    def geometry(ws, need, separate):
+        excess=0.
+        for g,world in zip(guards,ws):
+            if separate:g.separate(world,need)
+            limits=min(np.min(g.fields(g.small.B,world,need)),np.min(g.fields(rawgeom.B,world,need)))
+            excess=max(excess,-float(limits))
+        return excess
+    def endpoints(ws, C, separate):
+        nonlocal terminal
+        if separate:D.exchange(ws[0])
+        diam=float(np.max(D.values(ws[0])))
+        ch=Material(charts[-1],C[0])
+        dest,err=ch.inverse(target,terminal)
+        if not np.isfinite(err) or err>2e-8:raise ArithmeticError('terminal inverse '+str(err))
+        X=core.physical(ws[0],marks)[1];Y=core.physical(ws[-1],dest)[1]
+        amps=np.array([core.smooth_motion(X,Y,w,s)[0] for w,s in zip(weights,(1,-1))])
+        return diam,amps,dest
+    def audit(P,C,beta,anis):
+        n=joint.sphere(cfg['audit'])[0]@Rotation.from_rotvec([.023,.079,-.045]).as_matrix()
+        fr=core.frames(n); rows=[]
+        for t in np.linspace(0,1,cfg['audit_times']):
+            w=clock(t); sc=section(w@P)
+            E=metric(sc,w[1:]@C,beta,anis,basechart(t).jets(n),n,fr)
+            rows.append([t,E.min(),E.max()])
+        return np.asarray(rows)
+    counts=cfg['shape_columns']; cuts=np.cumsum([0,*counts])
+    nP=cuts[-1];nC=nP+64;nRef=nC+len(beta)+10
+    nD=nRef; slack=nD+1; nx=slack+1
+    states=[];tries=[];h=3e-6
+    def local_shapes(c):
+        result=[]
+        for j in range(max(counts)):
+            d=np.zeros_like(c);d[j+1]=h
+            result.append((section(c-d),section(c+d)))
+        return result
+    def shape_columns(changes, fn):
+        return np.stack([(fn(b)-fn(a))/(2*h) for a,b in changes],axis=-1)
+    def assembly(w, shape, mapload, ref):
+        out=np.zeros((*shape.shape[:-1],nx))
+        for j,k in enumerate(counts):
+            out[...,cuts[j]:cuts[j+1]]=w[j]*shape[...,:k]
+        if mapload is not None:
+            out[...,nP:nC]=(w[1:,None]*mapload[...,None,:]).reshape(*shape.shape[:-1],64)
+        if ref is not None:out[...,nC:nRef]=ref
+        return out
+    def scores(P,C,beta,anis,separate=False):
+        ws=[section(c) for c in mat@P];d,a,dest=endpoints(ws,C,separate)
+        need=.1*d+cfg['radius_slack'];violation=geometry(ws,need,separate)
+        E=np.array([metric(sc,w[1:]@C,beta,anis,co,rays,frame) for sc,w,co in zip(ws,mat,coords)])
+        peak=float(np.max(abs(E)))
+        return (peak+cfg['geometry_weight']*violation+cfg['motion_weight']*max(0.,.3*d+cfg['motion_slack']-min(a)),
+                peak,violation,d,a,dest,ws,E)
+    old_audit=None;fdcheck=[]
+    for step in range(cfg['steps']+1):
+        price,peak,viol,diam,amp,dest,ws,E=scores(P,C,beta,anis,True)
+        terminal=dest.copy()
+        a,b=post_bounds(C)
+        independent=audit(P,C,beta,anis) if step==0 or step==cfg['steps'] else None
+        if independent is not None:old_audit=independent
+        row=[step,price,peak,viol,diam,*amp,a,b]
+        states.append(row)
+        print('GENUINE QUARTIC PHYSICAL AND POSTCOMPOSED MATERIAL WORLD',row,flush=True)
+        if independent is not None:print('INDEPENDENT CLOCK AND MATERIAL SPECTRAL EXTREMA',independent[:,1].min(),independent[:,2].max(),flush=True)
+        def save(audit_rows):
+            np.savez_compressed(out/'new-quartic-world-and-positive-postmap-on-the-joined-hersch-sphere.npz',
+                                physical=P,material=C,beta=beta,anisotropy=anis,raw=raw,boost=boost,
+                                quaternions=arc['quaternions'],axes=axes,rays=marks,terminal=terminal,
+                                weights=weights,history=states,tries=tries,metrics=E,audit=audit_rows,
+                                derivative_check=fdcheck)
+        save(old_audit)
+        if step==cfg['steps']:break
+        need=.1*diam+cfg['radius_slack'];rows=[];rhs=[];changes=[]
+        def add(A,d):
+            rows.append(np.atleast_2d(A));rhs.extend(np.atleast_1d(d))
+        for i,(w,sc,co,g) in enumerate(zip(mat,ws,coords,guards)):
+            probe=local_shapes(w@P)
+            if i in (0,len(times)-1):changes.append(probe)
+            ec,dm,dr,z=metric(sc,w[1:]@C,beta,anis,co,rays,frame,True)
+            dg=shape_columns(probe,lambda obj:local(obj,rays,frame))
+            ds=-np.einsum('nap,nabk,nbp->npk',z,dg,z,optimize=True)
+            deriv=assembly(w,ds,dm,dr)
+            if step==0 and i in (len(times)//2,len(times)-2):
+                rng=np.random.default_rng(1443+i)
+                shp=rng.normal(size=max(counts));shp/=np.linalg.norm(shp)
+                mdir=rng.normal(size=16);mdir/=np.linalg.norm(mdir)
+                bt=rng.normal(size=len(beta));bt/=np.linalg.norm(bt)
+                qt=rng.normal(size=10);qt/=np.linalg.norm(qt)
+                dcoeff=np.zeros(49);dcoeff[1:1+len(shp)]=shp
+                predicted=ds@shp+dm@mdir+dr@np.r_[bt,qt]
+                def evaluation(delta):
+                    return metric(section(w@P+delta*dcoeff),w[1:]@C+delta*mdir,beta+delta*bt,
+                                  anis+delta*qt,co,rays,frame)
+                differ=(evaluation(h)-evaluation(-h))/(2*h)
+                good=abs(ec[:,1]-ec[:,0])>1e-4
+                discrepancy=np.max(abs(differ[good]-predicted[good]))
+                print('INDEPENDENT PHYSICAL MATERIAL AND REFERENCE DIFFERENCE',times[i],discrepancy,int(good.sum()),flush=True)
+                assert discrepancy<.002,discrepancy
+                fdcheck.append([times[i],discrepancy])
+            for sign in (-1,1):
+                for k in range(2):
+                    ids=np.argsort(sign*ec[:,k])[-cfg['active']:]
+                    A=sign*deriv[ids,k];A[:,slack]=-1
+                    add(A,-sign*ec[ids,k])
+            gv=g.fields(rawgeom.B,sc,need)
+            ids=np.unique(np.argsort(gv,axis=0)[:12].ravel())
+            banks=[g.small.B,free.first.last.RawGeometry(axes,geomr[ids]).B]
+            for bank in banks:
+                f0=g.fields(bank,sc,need)
+                fj=shape_columns(probe,lambda obj:g.fields(bank,obj,need))
+                A=assembly(w,fj,None,None)
+                A[:,:,nD]=.1*(g.fields(bank,sc,need+.00005)-f0)/.00005
+                add(-A.reshape(-1,nx),f0.ravel()+viol)
+        oldD=D.values(ws[0])
+        dD=shape_columns(changes[0][:counts[0]],D.values)
+        A=np.zeros((len(oldD),nx));A[:,:counts[0]]=dD;A[:,nD]=-1
+        add(A,diam-oldD)
+        X=core.physical(ws[0],marks)[1];Y=core.physical(ws[-1],terminal)[1]
+        dX=shape_columns(changes[0][:counts[0]],lambda x:core.physical(x,marks)[1])
+        dY=shape_columns(changes[1][:counts[1]],lambda x:core.physical(x,terminal)[1])
+        fr=core.frames(terminal)
+        y,J,dz,_=postmap(*charts[-1].jets(terminal),C[0],derivatives=True)
+        dSpace=np.stack([(core.physical(ws[-1],core.normalize(terminal+h*fr[:,:,k]))[1]
+                          -core.physical(ws[-1],core.normalize(terminal-h*fr[:,:,k]))[1])/(2*h)
+                         for k in (0,1)],axis=-1)
+        trans=dSpace@np.linalg.solve(J.transpose(0,2,1)@J,J.transpose(0,2,1))
+        dMap=-trans@dz.transpose(1,2,0)
+        for j,sign in enumerate((1,-1)):
+            grad0=core.smooth_motion(Y,X,weights[j],sign)[1]
+            grad1=core.smooth_motion(X,Y,weights[j],sign)[1]
+            A=np.zeros(nx)
+            A[:cuts[1]]=np.einsum('ni,nik->k',grad0,dX)
+            A[cuts[1]:cuts[2]]=np.einsum('ni,nik->k',grad1,dY)
+            A[nP:nP+16]=np.einsum('ni,nik->k',grad1,dMap)
+            A[nD]=-.3
+            add(-A,amp[j]-.3*diam-cfg['motion_slack'])
+        bounds=([(-cfg['shape_step'],cfg['shape_step'])]*nP
+                +[(-cfg['chart_step'],cfg['chart_step'])]*64
+                +[(-.1,.1)]*(len(beta)+10)+[(None,None),(0,None)])
+        objective=np.zeros(nx);objective[slack]=1
+        res=linprog(objective,A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
+        if not res.success:
+            print('FINITE MODEL STATUS',res.status,res.message,flush=True)
+            break
+        accepted=False
+        for rate in .5**np.arange(10):
+            move=rate*res.x;newP=P.copy()
+            for j,k in enumerate(counts):
+                newP[j,1:1+k]+=move[cuts[j]:cuts[j+1]]
+            newC=C+move[nP:nC].reshape(4,16)
+            av,bv=post_bounds(newC)
+            if bv*np.sqrt(1+av*av)>.92:continue
+            newB=beta+move[nC:nRef-10];newQ=anis+move[nRef-10:nRef]
+            try:trial=scores(newP,newC,newB,newQ,False)
+            except (ArithmeticError,np.linalg.LinAlgError):continue
+            tries.append([step,rate,*trial[:4],*trial[4],av,bv])
+            if (trial[0]<price-1e-6 and trial[2]<=viol+2e-6
+                    and min(trial[4])>.3*trial[3]+.1*cfg['motion_slack']):
+                P,C,beta,anis=newP,newC,newB,newQ
+                terminal=trial[5];accepted=True
+                break
+        if not accepted:
+            print('NO ACCEPTED JOINT MODEL TRIAL',step,flush=True)
+            break
+    final=audit(P,C,beta,anis)
+    print('FINAL INDEPENDENT LOG STRAIN',final[:,1].min(),final[:,2].max(),flush=True)
+    save(final)
+
+
+if __name__ == '__main__':
+    main()
