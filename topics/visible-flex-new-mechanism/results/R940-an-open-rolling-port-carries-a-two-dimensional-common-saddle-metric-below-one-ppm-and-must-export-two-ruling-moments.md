@@ -75,3 +75,18 @@ For a smooth solution a geodesic formulation gives direct propagation of the met
 Normal acceleration preserves \(|F_\ell|=1\); differentiating \(\langle F_x,F_\ell\rangle\) then preserves zero. Hence the actual metric is \(L^2 dx^2+d\ell^2\), \(L=|F_x|>0\). Its Gauss equation gives \(LL_{\ell\ell}=JJ_{\ell\ell}\). Initial \(L=J,\ L_\ell=J_\ell\) and ordinary differential equation uniqueness on \(L>0\) give \(L=J\) at every attained depth. This identity does not establish existence up to the outer boundary or furnish a closed completion.
 
 The [Cartesian continuation](../scripts/r940_continue_one_actual_rolling_saddle_metric_by_the_cartesian_gauss_equation_at_a_fixed_finite_amplitude.py) reads the same physical source and the [three refinement levels](../computations/20261211-fixed-metric-cartesian-continuation-of-the-two-dimensional-open-rolling-source.json). [The preserved field](https://github.com/Rogerhu12/math-research-public/actions/runs/48712141083/artifacts/16486347189) contains all 33 final phase positions in the actual rolling frame and the outgoing positions and full derivatives for all three levels, ZIP SHA-256 baee92bf7f2f4ecf6995f36b37a419f215e997851049a9ee6300a89e76cba84b.
+
+
+### The known first-order position resolves intermediate phases
+
+Subtract the exact first amplitude coefficient from the 33 preserved nonlinear fields, in the stored rolling frames. Its second derivative along a ruling is explicit. With \(c=\cos\phi,\ s=\sin\phi,\ t=\beta/2\), let
+\[
+ b_x=t(s^2\partial_1h_0+2sc\,\partial_2h_0),\qquad
+ b_y=-t s^2\partial_2 h_0 .
+\]
+The three moving-frame components of the first position have ruling acceleration
+\((cb_x-sb_y,sb_x+cb_y,tH/\kappa)\), zero incoming position and zero incoming velocity. This is the amplitude derivative of the displayed position equation evaluated on the actual cylinder, with the factor \(\beta\) included. Add the exact continuous-phase first coefficient back to the interpolated remainder using a one-dimensional integral on each true ruling. For the stored RK4 field use the same first variation of its time stepping when forming the remainder. The evaluation splits the physical quadrature at both source-circle crossings and both vertical outgoing-ray crossings; its transverse derivative differentiates the integrand. The known first position is identically zero in the hard cutoff strip.
+
+The same finest spatial data, 69 test phases and 333,822 actual phase–point pairs gave a maximum relative error of \(1.27388\,10^{-11}\) with the 16-point quadrature, for 9, 17 or 33 retained phase nodes and cubic remainder interpolation. With 33 nodes, degree-seven phase interpolation and the 26-point integral the maximum fell to \(4.36596\,10^{-13}\); its maximizing phase was the solved endpoint .86. Changing the first-coefficient quadrature from 16 to 26 at the last interpolation rule changed a Cartesian derivative component by up to \(4.276\,10^{-12}\). The refinement comparison therefore distinguishes quadrature sensitivity from the effect of phase interpolation. The original closed carrier, source strength and metric data were held fixed on this open patch. No additional nonlinear PDE steps were performed.
+
+[Evaluation source](../scripts/r940_remove_the_known_first_position_before_interpolating_the_actual_fixed_saddle_between_phases.py), [quadrature and phase rules](../computations/20261211-nonlinear-phase-remainders-on-the-preserved-open-saddle-at-fixed-amplitude.json), and [physical off-node values](https://github.com/Rogerhu12/math-research-public/actions/runs/48712767185/artifacts/16485773262), ZIP SHA-256 95c88647359fe2cbcf0f45b08bce5d5a0ac1942633c3b3a7e1d774e8d7937cf3.
