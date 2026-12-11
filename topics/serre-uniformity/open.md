@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-three-nonzero-central-values-on-the-original-normalizer-quotient-from-gaussian-weight-one**（已证明）：[完整证明](results/R2119-three-nonzero-central-values-on-the-original-normalizer-quotient-from-gaussian-weight-one.md)。原图的高斯权一系统和对偶相乘，强迫 N 不变、原点微分非零且三个中心非零。p 惰性时奇部精确 p²；两共轭输入在两类 p 均给精确奇部与两个大角中心。
+
+二部水平和原二标曲线不一定匹配，三中心还未控制实际二次域。 分离正规化子反射负号以及原二标的精确局部型。
+
 **R2119-the-exact-adjacent-hasse-defect-and-a-nonzero-wild-case-at-every-level-from-four-onward**（已证明）：[完整证明](results/R2119-the-exact-adjacent-hasse-defect-and-a-nonzero-wild-case-at-every-level-from-four-onward.md)。相邻同源格模 2^n 的一二次 Hasse 核有精确 0 或 C₂ 判据，举出与实际野分支局部条件相容且每层非零的扭。
 
 局部相容的扭不等于已经存在原异常点，消去有限模 Hasse 核也不足以给出秩上界。 把野分支的余循环和实际原点 Kummer 类比较。
