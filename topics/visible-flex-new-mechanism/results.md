@@ -502,3 +502,5 @@
 - [第二件595实段闭球全管≥.82483>D₀/10且同物双签>2.47652/3.31783、去标差>.14930，面积与总均曲率恒定](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-second-continuously-thick-movie-closes-all-595-explicit-physical-segments-and-both-endpoint-signs)
 
 - [全厚192球的原0/5宏标强制任共同g误>.30740016；同时允许初末标及末整像偏移.10569946仍严排1ppm](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#three-conformal-marks-suffice-for-the-macro-test-but-the-original-pair-forces-a-physical-change)
+
+- [全厚六次球两端的全部材标对及任注册，1ppm下真弦差均<3.926383，单对无法见证.3D₀；多标共享刚姿仍开](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#all-material-pairs-under-an-arbitrary-registration-have-insufficient-chord-change-to-witness-the-macro-bound-on-these-two-physical-images)
