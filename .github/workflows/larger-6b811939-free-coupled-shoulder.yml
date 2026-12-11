@@ -1,4 +1,4 @@
-name: Refine three full-time physical spline paths at 395 nested section solves
+name: Solve the three physical time grids retaining the original reference degrees
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 9db933c61bf35bf2c01cbd8c9510a7c033523575
+      NEW_SOURCE: 07df5489408ea2417578bdb87d42f985e8a91702
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
