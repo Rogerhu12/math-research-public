@@ -189,3 +189,5 @@
 2026-12-11 11:08:25 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2016。任意多个合格分裂辅助的同伴曲线点群在整群环上由交换源自由生成。两个源的商满足逐个忘去辅助的分布式。对每个满支撑特征，Yuan–Zhang–Zhang 公式把商的绝对值平方精确化为 $A/C$ 的原始 CM 中心值比乘固定常数，分母和公共 $B$ 导数均非零。各分裂处的归一局部积分同为 $s/(s-1)^2$。
 
 2026-12-11 11:08:30 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2017。对任一足够大 $p$ 和任意 $h$，选 $\mathrm{Fr}_{\mathfrak s}|A[p^h]=1$、三次标记和点行列式非零的分裂辅助。原商一阶 $a$ 满足 $(a\bar a)=\mathrm{Fitt}_0(\Sha(A/\mathbf Q)[p^h])$。单导测试行的消失消掉了跨 Frobenius 修正和两条纯二次轴。特别地 R2002 的 $c_p\ne0$ 当且仅当 $\Sha(A/\mathbf Q)[p]=0$。
+
+2026-12-11 11:08:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2018。任意精度 $t$、极点预算 $k\ge36(t+3)$，置 $M=\min(t,\lfloor\log_p k\rfloor)$。杀全导数的整行在原 $f^0,V f^0$ 两列的同时取值理想恰为 $p^{\lceil M/2\rceil}R_t\times p^{\lfloor M/2\rfloor}R_t$。两轴独立可达，原 $Y$ 生成的循环子模长度也由此确定。
