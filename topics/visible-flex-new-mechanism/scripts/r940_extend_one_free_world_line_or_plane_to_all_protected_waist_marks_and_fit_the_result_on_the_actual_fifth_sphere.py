@@ -1370,7 +1370,7 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         key=hashlib.sha256(json.dumps([identity,report['parent'],report['selected_radial_coefficients'],
             row.get('actual_knot_coefficients'),row.get('signed_hemisphere_axis_table'),row.get('accepted_real_factor'),
             row.get('accepted_substeps',1),report.get('new_free_initial_worlds',{}).get('local_world_balls'),sigma,
-            [held.get('attained_gain'),held.get('quaternions_scalar_first'),held.get('material_disks')] if held else None],sort_keys=True,separators=(',',':')).encode()).hexdigest()
+            'SE3-common-physical-pose', [held.get('attained_gain'),held.get('quaternions_scalar_first'),held.get('world_translations'),held.get('material_disks')] if held else None],sort_keys=True,separators=(',',':')).encode()).hexdigest()
         stored=[]
         for fpath in ([target] if target.exists() else [])+list(auxiliary.rglob(filename)):
             data=json.loads(fpath.read_text())
@@ -1381,7 +1381,7 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
             temp=target.with_suffix('.tmp');temp.write_text(json.dumps(data));temp.replace(target)
         def continue_initial(data):
             if sigma or not data.get('completed') or not data.get('peak'):return
-            gain=data.get('attained_gain',0.);index=data['gains'].index(gain)
+            gain=data.get('attained_gain',0.);index=data.get('attained_trial_index',data['gains'].index(gain))
             val=data['peak'][index]
             if val is None or val[0]>1.e-6 or val[1]>1. or val[2]>1. or val[3]>0.:
                 fit_registered_patches(body,pole,.25,data)
