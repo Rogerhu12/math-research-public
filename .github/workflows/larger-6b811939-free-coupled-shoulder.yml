@@ -1,4 +1,4 @@
-name: Fit common initial positions and radial Fourier motions by blocked elimination
+name: Eliminate common position changes through the actual residualized tangent columns
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 7600014b7d8a513cb071ff39b5dcffe5be2b593c
+      NEW_SOURCE: a99b6afa8f418ca6e6d52e97b8a77ee5d5759a34
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-jointBand-${{ matrix.part }}
+          name: coupled-complete-cap-lifted-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
