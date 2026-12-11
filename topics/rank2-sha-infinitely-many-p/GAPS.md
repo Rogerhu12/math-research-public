@@ -7,11 +7,15 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
+## 固定曲线与变动的有限群
+
+R2097 的补偿角色在每个充分大素数、所有深度有符号给定的最小解析秩。R2099 以此去掉强分裂射线原 Abel 对数有限角色的例外素数，仍须 R2076 式 (7) 的上界或直接给原一导非零。R2102 对 $E=E_{225}$ 给有限群的另一种检验。令 $A_n$ 为 $\psi_{1/225}\eta_n^{-1}$ 的模阿贝尔簇。在惯性 $p$ 的奇层，$\Sha(A_n/\mathbf Q)[\mathfrak P]$ 经系数扩张就是 $\operatorname{Sel}_p(E/\mathbf Q)$。须在无穷多处使深奇层有限总长关于分歧指数的仿射截距小于四，或给同一行列式在 $T=w-1$ 的阶小于四。负号层任一有限主部为零也够。各层非零角色的解析秩和有限性未给这个界。
+
+R2095、R2101 得到两条真秩二曲线定向质量比的非零导数。在分裂处，二次除法给圆分塔上的非零 $\operatorname{Kum}(p)$ 倍数，R2077 的一次除法也是相同底层类的倍数。仍须从两条原线性质量首导同时为零推出前一倍数为零。单一质量导数之差在同曲线的两次校准上为零，而单位导数非零。
+
 ## 全环类轨道和固定四元格
 
-[不限制旧类数的两矩](notes/2026-12-11-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)和[原线性调和项](notes/2026-12-11-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)把原正号剩余维数至少三的后果传到所有允许的完整环类和。[固定格上的研究素数壳](notes/2026-12-11-all-supersingular-markings-and-their-hecke-graph-as-prime-shells-of-one-fixed-quaternary-genus.md)保留每个超奇异点、三个旧端点、取向和全部好素数邻格。取 $a=28N$ 后，[唯一接收格上的一条向量](notes/2026-12-11-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md)已给真实权三原检验整个素数指标。只剩在无穷多个 $p$ 上使这个原标量非零。另有[固定线性映射](notes/2026-12-11-one-fixed-lattice-map-for-the-full-neighbor-trace-and-its-exact-overlap-at-every-index.md)检验一切指标，所有重合项已逐类核对。
-
-[截面求和](notes/2026-12-11-circle-sums-separate-the-true-logarithms-after-summing-every-prime-vector-of-a-fixed-lattice.md)能分离非分裂二次曲面的原圆。保留所有研究素数向量后局部行在[同一个预定素数指标](notes/2026-12-11-full-four-dimensional-span-at-one-arbitrarily-prescribed-large-prime-in-a-fixed-progression.md)仍张成四维。把所有格放在同一个有理空间，主方向按相同模 $q$ 坐标合并后，[方向乘整数标记的整矩阵](notes/2026-12-11-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md)有无界秩。真正需要的是常数向量不能杀掉整个矩阵。各格非零、选出的许多方向都非零和删去少数方向后的高秩均不推出该项。
+R1944 原矩只缺无穷多个研究素数在某精度同时保留整个真实投影的非零。带旧标格的各方向、每个指定研究指标上的四维张成和合并后无界秩，均不能保证常数向量作用后仍非零。详见[单一四元格](notes/2026-12-11-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md)及[合并矩阵](notes/2026-12-11-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md)。
 
 ## 完整除点代数和最后的迹
 
