@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-exact-joint-translation-lattice-of-the-whole-ball-over-all-original-torsion**](results/R2119-the-exact-joint-translation-lattice-of-the-whole-ball-over-all-original-torsion.md) 已证明。在原曲线全部挠点与所有基本混合线性塔的合成域上，整球饱和标记的除点平移格精确为 T 的 B 份和另一稳定格 T′ 的 D−B 份。所有加法导数仍独立。任意有限批好辅助层可同时取，无须好扭或最大异常素数。
+
+原始未饱和标记的各阶次数还需把乘法投影的核与全部初等因子放在同一个基下。
+
 [**R2119-nilpotent-and-semisimple-costs-for-an-external-mordell-weil-summand**](results/R2119-nilpotent-and-semisimple-costs-for-an-external-mordell-weil-summand.md) 已证明。非循环末层按每个兄弟型计，外部新秩的幂零部分必为 (p+1)(p−1)p^(m−2) 的倍数，半单部分必为 (p−1)p^(2m−4) 的倍数。相对 Sha 商不足且低于半单门槛时，全部新秩在纯横向平面均非平凡。
 
 这些整除条件仍允许另一个完整幂零表示复制。须从实际标记格和局部有限性判断其是否可能。
