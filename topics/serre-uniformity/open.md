@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-dual-rational-cusp-pair-on-the-strictly-new-quotient-at-every-split-pole**](results/R2119-a-dual-rational-cusp-pair-on-the-strictly-new-quotient-at-every-split-pole.md) 已证明。每个正号分母素数 q 的额外尖点层在去旧商及其对偶上给两个确切有理 p 阶点。两者配对为 [q] 的非零倍，原点上的整个检测也由同一对偶点给出。高阶自配对在 p 处恰有 p² 阶。
+
+当 p² 整除 q−1 时，去旧后的配对在 p 处消失，不能用此值排除原点。还须用更高阶的整体条件控制不同 q 的原始类。 继续比较良好辅助层与真极点层的对偶结构，特别是两层相交时的实际整格。
+
 [**R2119-the-entire-extra-cuspidal-layer-at-each-split-denominator-prime**](results/R2119-the-entire-extra-cuspidal-layer-at-each-split-denominator-prime.md) 已证明。对每个 q≡1 模 p 的实际分母素数，q 层的原点差在 p^{1+v_p(q−1)} 阶尖点配对中给出完整的秩 q 增广模。去掉经典 X₀(q) 旧部后仍有模 p 注入，并有真正精确层 q p² 的非挠标准分量，a_q=1。允许 p 整除辅助伽罗瓦群阶。
 
 这利用每个真极点自身的素数，仍需把不同 q 层的原始配对同原低度域联系。混合差的 q 处首项可能抵消。 继续处理跨层同一剩余表示的交集和原始类的整格传递，并检查特殊 p 进圆盘中的局部排除。
