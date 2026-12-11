@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1949（The reflection types of every primitive Selmer divisor and the four ordinary Gross moments of the curve of conductor 389）**。原始反圆范数核的每个初等因子按反射分号，得导子389固定秩二曲线在许可虚二次域的Gross周期估值不小于两个通常残Selmer维数之较大者。首层二次矩为单位即消掉原通常p主部，任一有限层二次矩在该层精度非零即证整通常p主部有限。[完整证明](results/R1949-the-reflection-types-of-every-primitive-selmer-divisor-and-the-four-ordinary-gross-moments-of-the-curve-of-conductor-389.md)。
+
 - **R1948（A fixed library of marked elliptic references and the exact auxiliary obstruction to a full trace unit）**。固定 5、6、9 阶标记的弦斜率刚性给出原完整辅助迹的单位参考库。对每个 p≡−1 mod 90 及任意深度，两族互不交的非异常分裂导子实现原标记四个 Witt 迹的同步整除。[完整证明](results/R1948-a-fixed-library-of-marked-elliptic-references-and-the-exact-auxiliary-obstruction-to-a-full-trace-unit.md)。
 
 - **R1947（The full inertia extension and a diagonal operator for the remaining arithmetic trace）**。把 R1943 的盘公式接到真正 H_c¹，奇中心 cuspidal 投影严格杀去 Igusa 与图项，得到按全部超奇异旧标架点的 A 系数基变换直和。局部一次上同调为惯性群环奇部的秩一模、A 上秩二，故任何非零 c_x 都令实际算术自扩张非零。若原迹全部消失，则向量对角算子 C=diag(c_x) 必与每个允许旧算子乘 Galois 像都迹正交；该最终正交条件仍待排除。[完整证明](results/R1947-the-full-inertia-extension-and-a-diagonal-operator-for-the-remaining-arithmetic-trace.md)。

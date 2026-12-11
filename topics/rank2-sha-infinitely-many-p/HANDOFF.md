@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1889e722fd883e9a6ea9450a080d64aa5da8b3f8
+最近读过的提交：3aa83d31282f45947e00c068efaf3cb6760f4535
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1946：The actual Artin–Schreier coordinate on the full prime-to-p quotient of an auxiliary division orbit
-
-对每个惯研究素数构造必分裂的辅助因子，其中至少一因子有单重 p 部分。全余因子迹上的二阶增广系数由一个典范的 Artin–Schreier 坐标和原旧极点的有限和精确读取。原 90 射线上另有真实非异常因子，两存在结论分别成立；逐 Frobenius 轨的异常率为 O(p⁻⁴)。[完整证明](results/R1946-the-actual-artin-schreier-coordinate-on-the-full-prime-to-p-quotient-of-an-auxiliary-division-orbit.md)。
-
 ### R1947：The full inertia extension and a diagonal operator for the remaining arithmetic trace
 
 把 R1943 的盘公式接到真正 H_c¹，奇中心 cuspidal 投影严格杀去 Igusa 与图项，得到按全部超奇异旧标架点的 A 系数基变换直和。局部一次上同调为惯性群环奇部的秩一模、A 上秩二，故任何非零 c_x 都令实际算术自扩张非零。若原迹全部消失，则向量对角算子 C=diag(c_x) 必与每个允许旧算子乘 Galois 像都迹正交；该最终正交条件仍待排除。[完整证明](results/R1947-the-full-inertia-extension-and-a-diagonal-operator-for-the-remaining-arithmetic-trace.md)。
@@ -30,3 +26,7 @@
 ### R1948：A fixed library of marked elliptic references and the exact auxiliary obstruction to a full trace unit
 
 固定 5、6、9 阶标记的弦斜率刚性给出原完整辅助迹的单位参考库。对每个 p≡−1 mod 90 及任意深度，两族互不交的非异常分裂导子实现原标记四个 Witt 迹的同步整除。[完整证明](results/R1948-a-fixed-library-of-marked-elliptic-references-and-the-exact-auxiliary-obstruction-to-a-full-trace-unit.md)。
+
+### R1949：The reflection types of every primitive Selmer divisor and the four ordinary Gross moments of the curve of conductor 389
+
+原始反圆范数核的每个初等因子按反射分号，得导子389固定秩二曲线在许可虚二次域的Gross周期估值不小于两个通常残Selmer维数之较大者。首层二次矩为单位即消掉原通常p主部，任一有限层二次矩在该层精度非零即证整通常p主部有限。[完整证明](results/R1949-the-reflection-types-of-every-primitive-selmer-divisor-and-the-four-ordinary-gross-moments-of-the-curve-of-conductor-389.md)。
