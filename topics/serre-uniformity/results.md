@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-simultaneous-detection-for-each-small-cartan-discriminant-and-separation-of-the-exceptions**](results/R2119-simultaneous-detection-for-each-small-cartan-discriminant-and-separation-of-the-exceptions.md) 已证明。p≡3 mod 4、0<η≤1，在与 (·/p) 相扭的较小导子 ≤p^{1−η} 时逐域保证 p^{1−η/4} 以下至少 ⌊p^{η/7}⌋ 个同时分裂的中间指标检测素数。少量一层极点的全部实际域共用密度 ≤p^{−η⌊p^{η/7}⌋/8} 的条件。检测极少的任意固定偶数个域之积，在上述扭转下导子只能为一或 >p^{3/2−η}。
+
 - [**R2119-the-actual-cartan-fields-with-few-small-middle-character-tests**](results/R2119-the-actual-cartan-fields-with-few-small-middle-character-tests.md) 已证明。p≡3 mod 4，有绝对 ρ>0。√p 以下中间指标检测素数在实际二次域非惰性的数目若少于 n=⌊p^ρ⌋，这种域在任意固定多项式判别式范围内仅 p^{o(1)} 个，在 p≤Y≤exp(p^{2ρ}) 内至多 √Y 个，更高范围至多 O(Y exp(−cn)) 个。非例外域且 1≤t≤n/4 的全部未达二层极点元组满足相对密度 ≤p^{−n/5} 的条件。
 
 - [**R2119-the-middle-character-with-all-denominator-corrections-including-negative-one-primes**](results/R2119-the-middle-character-with-all-denominator-corrections-including-negative-one-primes.md) 已证明。p≡3 mod 4 时，中间指标在任意分母的全部小检测素数上满足同一线性方程。每个深度未达二层的极点恰贡献一列，q≡±1 两种符号都有效。给出列满秩的精确密度。若 N 个不超过 √p 的检测素数中至少四分之一在实际二次域非惰性，且此类极点数 t 在 1 到 N/16，则全部 t 元组满足相对密度 ≤p^{−N/17} 的必要条件。
