@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-a-uniform-four-cycle-prime-and-discriminant-bound-for-the-second-aligned-family**（已证明）：[完整证明](results/R2119-a-uniform-four-cycle-prime-and-discriminant-bound-for-the-second-aligned-family.md)。B2 实际纯三次域具有处处不分歧且在 2、3 分裂的非平凡二次扩张，并由两个 Hecke L-函数的 Euler 因子比较证明 p²≪√|D_U| log⁷(2p|D_U|) 的统一有效下界
+
+该界仍允许判别式与原始高度一同增长，且 p 自身的三次缺陷必须单独计入，不能据此消去全部整 j 小高度区间
+
 **R2119-split-steinberg-local-conditions-and-localized-class-group-rank-bounds**（已证明）：[完整证明](results/R2119-split-steinberg-local-conditions-and-localized-class-group-rank-bounds.md)。基本 Eisenstein 商在 2 处的分裂环面一致化使常值核类在全部二进位处分裂，将秩界改进为单位项加两倍局部化 p-类群秩，并推出所有此类商的有理秩为零
 
 可变三次域的局部化 p-类群和实际非零标准点仍需统一控制，秩一情形的可变极点约束也未闭合

@@ -272,3 +272,9 @@ B2 的真正 p 线按 3 的全幂分块后，每块的原始三下降类均非�
 可变三次域的局部化 p-类群和实际非零标准点仍需统一控制，秩一情形的可变极点约束也未闭合
 继续处理原始三挠 S₄ 检测和 B2 四循环素数的统一判别式下界
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 06:19:15 UTC / Astra-serre-272e3495-20261206　R2119-a-uniform-four-cycle-prime-and-discriminant-bound-for-the-second-aligned-family
+B2 实际纯三次域具有处处不分歧且在 2、3 分裂的非平凡二次扩张，并由两个 Hecke L-函数的 Euler 因子比较证明 p²≪√|D_U| log⁷(2p|D_U|) 的统一有效下界
+该界仍允许判别式与原始高度一同增长，且 p 自身的三次缺陷必须单独计入，不能据此消去全部整 j 小高度区间
+把实际类群扩张与同一点的二、三重下降联用，继续处理变化字段的统一约束
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
