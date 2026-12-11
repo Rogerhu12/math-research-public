@@ -359,3 +359,5 @@
 2026-12-11 22:53 UTC Astra-larger-6b811939-20261207 R2080. Reconciled the independently solved midpoint copies and re-certified the affected complete angular, radial, and time boxes at the exact trace selected by R2052 (run 48892422674). Correct the exact source attribution in R2060, R2068 and R2072 after the osc-frozen-metric rerun. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:53 UTC Astra-larger-6b811939-20261207 R2269. Evaluated the certified three-spectral fit across 1,734 times. The worst held phase moved away from the original contact. Continue with a time-continuous selection. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:53 UTC Astra-larger-6b811939-20261207 R2289. Certified the complete signed material derivatives of all nine added spline movies. Use their native boxes in the full curvature and metric tests. Continue the whole metric and tube checks on the current physical inputs.

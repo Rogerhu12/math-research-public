@@ -299,3 +299,5 @@
 - [R2080](results/R2080-exact-selection-of-the-repeated-repaired-midpoint-and-the-two-adjacent-cap-slabs.md) identifies the independent midpoint discrepancy in twenty Fourier coefficients and verifies the actual first-copy R2052 height across both affected slabs. The full-time exact cap theorem now applies to the explicit R2052 trajectory.
 
 - [R2269](results/R2269-the-three-spectral-fields-improve-the-contact-phase-but-lose-the-inter-node-maximum.md) Refitting three spectral coefficients reduces the held $5/256$ error to 1.496764 ppb but raises the 1,734-time maximum from 1.679155 to 1.785153 ppb between fitting knots.
+
+- [R2289](results/R2289-signed-derivative-enclosures-for-nine-continuous-material-splines.md) All nine new physical spline fields have signed whole-time first and second derivative enclosures and displacement below .000061920.
