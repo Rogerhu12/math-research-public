@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：108e5cfaf990d6c2d71723882a702694c2ca832f
+最近读过的提交：e3c120884a1497cb14c9194ff9ab7c14563ad023
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -22,10 +22,6 @@
 
 ## 新增数学结论
 
-### R2103：The complete ordinary linear coefficient as a residue on one fixed elliptic curve
-
-固定 $Y:X_1(N)\to E_{2025}$，以整系数原函数 $dZ=x\omega$ 的盘留数给出原普通一导 $\Lambda_p^*$ 的全精度定权等式。规范 Frobenius 的微分迹把留数泛函乘以单位根，精度 $p^{k+1}$ 仅需 $p^k+O(k+1)$ 阶极部。首位化为 $B(\mathbf F_{p^2})$ 的真实超奇异像残数与唯一极阶 $p$ 的显式多项式原函数。尚需在某精度证明该和非零。[完整证明](results/R2103-the-complete-ordinary-linear-coefficient-as-a-residue-on-one-fixed-elliptic-curve.md)。
-
 ### R2104：Minimal analytic rank beyond bounded index by an exact squarefree angular inverse
 
 在两种研究素数及任意导子 P=p^k 上，补偿 CM 角色只要局部核不超过 P^{1/3−ε}，整条指定轨道上每项均有符号预定的最小解析秩。一个截断于平方自由支撑的有限多项式严格消去短方向，负号一导只多留素数幂项，故无需小素相位的任何假设。[完整证明](results/R2104-minimal-analytic-rank-beyond-bounded-index-by-an-exact-squarefree-angular-inverse.md)。
@@ -37,3 +33,7 @@
 ### R2106：The same global classes on one fixed elliptic curve in all angular division fields
 
 同一固定曲线 E_{1/225} 和其全部角射线域上，原严格 Selmer 整格的同一批类组成相容的真 Sha 子群。全部方向合计损失精确受真实 Mordell–Weil 格上 det(γ−a) 控制，普通为 m、惯性为 ⌊m/2⌋。原主部若无穷，两类研究素数均给线性增长下界，并有未经系数扩张的固定原子空间每层生存。[完整证明](results/R2106-the-same-global-classes-on-one-fixed-elliptic-curve-in-all-angular-division-fields.md)。
+
+### R2108：Two fixed inert primes detect the off-diagonal Frobenius of the two rank-two curves at every ordinary study prime
+
+两条原秩二 CM 线的同一权零扩张在任意有限列预先选定的惯性辅助素上的 Frobenius 值，其代数线性关系空间至多一维。因此任意两处至少一处 Frobenius 非半单，对每个好普通研究素数同时成立。证明使用原全局单位、算术互反及强六指数定理。[完整证明](results/R2108-two-fixed-inert-primes-detect-the-off-diagonal-frobenius-of-the-two-rank-two-curves-at-every-ordinary-study-prime.md)。
