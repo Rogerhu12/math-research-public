@@ -19,11 +19,17 @@ def times(a,x):
 
 class ClosedCarrier:
     """Source(phases-independent): ray(v) yields X,N,two principal curvatures of the convex sphere."""
-    def __init__(self,waist,pg):
+    def __init__(self,waist,pg,phase_fraction=0.):
         self.boundary=Boundary(waist,pg);self.g=self.boundary.curve
         self.r=pg['r'];self.O=np.asarray(pg['core_ball_center_left_frame']);self.S=pg['core_ball_radius']
         self.lo=-pg['l']-.81;self.hi=pg['l']+pg['right_extension'];self.L=self.hi-self.lo
         self.dr=.025;self.dl=.08;self.nu=.00006
+        if 'rolling_background' in pg:
+            spec=pg['rolling_background']
+            if not 0<=phase_fraction<=1:raise ValueError('phase fraction must be in [0,1]')
+            self.lo=np.interp(phase_fraction,[0.,1.],spec['left'])
+            self.hi=np.interp(phase_fraction,[0.,1.],spec['right'])
+            self.dr,self.dl=spec['corner'];self.L=self.hi-self.lo
         yp,Tp,_=self.base(np.asarray(self.hi));ym,Tm,_=self.base(np.asarray(self.lo))
         self.ym=ym;self.yp=yp;self.tm=Tm;self.tp=Tp
         self.tc=ym-yp;self.lc=np.linalg.norm(self.tc);self.tc/=self.lc
