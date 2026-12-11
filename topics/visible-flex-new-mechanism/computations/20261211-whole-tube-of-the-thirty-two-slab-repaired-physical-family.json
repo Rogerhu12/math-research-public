@@ -33,19 +33,20 @@
   "outer": 1.487,
   "sources": [
     {
-      "id": 16503360048,
-      "zip": "d7c241166f0884d09bcf64ef2593d8007a17589ca9c371b99811d14970bae23b",
-      "sha": "0f78229c1fdc0d1eca613a95a952d71a42bf3892b3cb64a92c5a925cf4b06173",
-      "input": "annulus/four-geometry-1.npz"
+      "id": 16502594251,
+      "zip": "4218c62d952e58cfef8028bb629d4bb1552ffe83e92d8328259cc89fa4b3ea3d",
+      "sha": "3a45db1753a2ac4718478dcae81dc806270679b8cdbf717bba647d20b67c9e9e",
+      "input": "annulus/dense-actual.npz"
     }
   ],
   "hinge": 0.0005,
   "radial_soft": 0.00015,
-  "continuation": "The physical family is the affine interpolation between the 33 restored actual support arrays. Enclose every height, angle and local time on all 32 slabs with the normalized pole factor. Cover both principal curvatures, the normal-height derivative bound and just the initial diameter.",
+  "continuation": "Enclose the entire new physical interpolant on 256 slabs after adding 224 true physical roots. Check every direction, time and height including all polar limits, both signed principal bounds and normal-height ordering.",
   "polar_cutoff": 0.09,
   "precision": 192,
   "subdivisions": 128,
   "checks": [
     "tube"
-  ]
+  ],
+  "slabs": 256
 }
