@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 63ef384803b07e07be73be1da63dffcc848b3844
+Latest README comparison: 244bb1f2ce7ccfe8e7c4b773eea88c392a93a27c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/70be8fd2d88825077efc41df896367d5c9a9f544/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: 63ef384803b07e07be73be1da63dffcc848b3844
 [R1828](results/R1828-an-exact-clamped-meridian-filling-of-the-balanced-endpoint-pair.md) certifies a uniform .3523467 reserve between each true half-meridian length and its moving pole chord, and constructs a clamped full longitudinal metric movie relative to the three true hard patches.
 
 [R1887](results/R1887-both-genuine-ports-and-all-three-gram-rows-on-the-full-raised-saddle-shoulder.md) fits all three Gram rows, both real ports and the complete ordered normal-chord cloud on the raised $6.05$ movie. All four original two-level words returned with substantial metric and geometry defects.
+
+[Current inputs and exact budgets](notes/active-session-mathematics.md). R1808 b=.004 and the two distinct R1824/R1854 Gaussian inputs with full S must be kept separate. The latter use h=.00031 central spatial differences for intermediate base jets. Both new 24-step budgets returned, including only seven steps from the actual word 2 checkpoint. R1858 independently checked positions. All three metric rows and all-time reach must still be established on one family.
