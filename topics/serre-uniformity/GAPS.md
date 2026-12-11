@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-simultaneous-lower-bounds-for-the-two-coordinates-of-the-short-eisenstein-factor**](results/R2119-simultaneous-lower-bounds-for-the-two-coordinates-of-the-short-eisenstein-factor.md) 已证明。整 B2 奇参数的短因子 η=u+vω 及其去立方版本都满足 min(|v|,|2u−v|)≫p^{1/4}/log^{3/8}p。用连续两阶 Padé 整逼近，对任意小乘子同时给出 |ηa³−η̄b³| 的四分之一次幂型下界。
+
+还需迫使某个允许的小乘子违反此界。
+
 [**R2119-a-large-cube-in-the-eisenstein-order-of-conductor-p-with-both-small-residue-classes-prescribed**](results/R2119-a-large-cube-in-the-eisenstein-order-of-conductor-p-with-both-small-residue-classes-prescribed.md) 已证明。整 B2 奇参数 c 上有 c−ω=ηξ³，短因子满足 log Nη≪H/p。ξ 的各定向素因子都有导子 p 的阶内生成元，同时规定其模二、模三的值。相反乘积只有一个素因子时还给出短因子的九次幂检验。
 
 大立方与短因子的局部限制仍可能同时满足。

@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c96eb17fdc8ddda0557a6063558598aedb4206fd。
+最近读过 README 的提交：bf0131079c44cec74984ddbe0caee87e417d28b3。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-lower-bounds-for-the-two-coordinates-of-the-short-eisenstein-factor**](results/R2119-simultaneous-lower-bounds-for-the-two-coordinates-of-the-short-eisenstein-factor.md) 已证明。整 B2 奇参数的短因子 η=u+vω 及其去立方版本都满足 min(|v|,|2u−v|)≫p^{1/4}/log^{3/8}p。用连续两阶 Padé 整逼近，对任意小乘子同时给出 |ηa³−η̄b³| 的四分之一次幂型下界。
 
 - [**R2119-a-large-cube-in-the-eisenstein-order-of-conductor-p-with-both-small-residue-classes-prescribed**](results/R2119-a-large-cube-in-the-eisenstein-order-of-conductor-p-with-both-small-residue-classes-prescribed.md) 已证明。整 B2 奇参数 c 上有 c−ω=ηξ³，短因子满足 log Nη≪H/p。ξ 的各定向素因子都有导子 p 的阶内生成元，同时规定其模二、模三的值。相反乘积只有一个素因子时还给出短因子的九次幂检验。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths**](results/R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths.md) 已证明。不同指数 d_i 的对数赋值在多行中有不同斜率，k 条直线至多 k−1 次并列最低。用同一批辅助颜色，在 d_i≥2、2≤k≤(log₂ p)/8 时消去此前的间距损失。即使 log B 很小，足够大的 [D,2D] 内也至多 k−1 个指数。log B>Ckp 时容许小扰动再省 p^{3/2}。
 
-- [**R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower**](results/R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower.md) 已证明。好约化至扭曲时，从任意 i≥2 再升 2l 层的局部范数像恰为 p^l H_i，其中 H_i 在自由部分指数 p，缺失商是非分歧二次特征，与 l 无关。临界深度的剩余映射为 −α−α^p，局部对偶使迭代中的指数不再增大。2l−1 层不够。
-
 ## 当前缺口和工作文件
 
-大立方与短因子的局部限制仍可能同时满足。
+还需迫使某个允许的小乘子违反此界。
 
-利用 ξ/ξ̄ 给出的高精度立方根近似控制 η 的各个坐标。
+比较同一三次特征给出的有理参数和定向立方部分。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
