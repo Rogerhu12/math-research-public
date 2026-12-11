@@ -323,3 +323,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.530.** [A cubic coefficient in characteristic q and a tangent test at fundamental discriminant](results/R57-530.md). 第一层旧平凡迹的局部参数赋值为三，等价于基本判别式处一项导数赋值为二，也等价于剩余域上对应微分的二阶系数非零。任一条件推出原曲线的通常 Ш[q∞]=0。
 
 - **R57.531.** [A canonical class sum on the fundamental-order cotangent lines](results/R57-531.md). 将水平同源的余切拉回除以其 h 次幂主理想作用的唯一主单位 h 次根，可在最大整环的定向轨道上定义真正的类群作用。微分迹必被 ϖ² 整除，恰好二次即消去原主部，检验不再需要导子 q 的点。
+
+- **R57.532.** [A single integral disk function for the entire ramified trace tower](results/R57-532.md). 用对称多项式和不同指数在形式对数等距范围外计算点范数。未平均的点在每层都给一致化元，旧平凡迹则由同一条整数幂级数插值。它的三次项同时控制两奇偶，基本判别式处的导数正是规范类群和。
