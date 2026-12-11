@@ -47,9 +47,20 @@ def main():
     fit=aff.mob.sw.fit;o=Path('world');o.mkdir(exist_ok=True)
     ts=W.raw[1];g=W.raw[2];ref=W.raw[4];qheld=W.raw[6];held=W.raw[7];geo=W.raw[8];spots=W.raw[9]
     D=arb(end['D']);r=np.nextafter(float((D/10).upper()),np.inf);mix=aff.mob.sw.mix.interpolate
-    clocks=np.unique(np.r_[kn,np.linspace(0,1,17),ts[[0,2,80,164,279,315,327,332]]])
+    earlier_geo=fit.unique_rows(np.vstack((g['BG'].x[::3],spots[:,1:3],fit.points((29,33),.67),g['BG'].x,fit.points((41,45),.881))))
+    earlier_time=np.unique(np.r_[kn,geo[::2],(ts[:-1]+ts[1:])[::4]/2]);old_focal=[]
+    for t in earlier_time:
+        F=movie(t,earlier_geo);T=F[:,1:3];n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1,keepdims=True)
+        L=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)));B=np.einsum('nid,nd->ni',F[:,[3,4,4,5]],n).reshape(-1,2,2)
+        cur=r*np.max(abs(np.linalg.eigvalsh(L@B@L.swapaxes(1,2))),axis=1);i=int(np.argmax(cur))
+        old_focal.append((float(cur[i]),float(t),*map(float,earlier_geo[i])))
+    bad=sorted((p for p in old_focal if p[0]>.99980),reverse=True)
+    current=prior['scores'][prior['selected'] if prior['selected']>=0 else 0][2]
+    if abs(max(old_focal)[0]-current)>5e-7:raise ArithmeticError(('different inherited focal bank',max(old_focal)[0],current))
+    chosen=bad[:12]+bad[::max(1,len(bad)//15)]+sorted(old_focal,reverse=True)[:2]
+    clocks=np.unique(np.r_[kn,[p[1] for p in chosen],np.linspace(0,1,17),ts[[0,2,80,164,279,315,327,332]]])
     q=fit.unique_rows(np.vstack((qheld[::9],spots[:,1:3],fit.points((35,39),.311))))
-    qg=fit.unique_rows(np.vstack((g['BG'].x[::3],spots[:,1:3],fit.points((29,33),.531))))
+    qg=fit.unique_rows(np.vstack((g['BG'].x[::3],spots[:,1:3],fit.points((29,33),.531),np.asarray([p[2:] for p in chosen]))))
     sh=(31,35);qh=fit.points(sh);l=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
     refd=op.Distribution(aff.mob.af.fake(ref,qh,sh));nr=int(np.prod(op.SH));fields=np.zeros((3,len(clocks),nr,3),np.int64)
     refd.short_axes=axes(refd.p.H);refd.harmonic_waves=Spectrum(refd,refd.short_axes)
@@ -60,7 +71,7 @@ def main():
     bq,bg,bh=map(raw_b,(q,qg,qh))
     if np.any(op.basis(labels,labels)[:,0]!=0):raise ArithmeticError('unfixed true terminal mark')
     allowed=max(0.,min(float(arb(z).lower()) for z in end['signed'])/.300000001-1.)*float(D.lower())/2
-    S=dict(finished=False,selected=-1,source=ID,prior_selection=prior['selected'],target=ref.sha,rows=[],grids=[len(q),len(qg),list(sh)],labels=labels.tolist())
+    S=dict(finished=False,selected=-1,source=ID,prior_selection=prior['selected'],target=ref.sha,rows=[],grids=[len(q),len(qg),list(sh)],labels=labels.tolist(),inherited_focal_peaks=chosen)
     training=[op.Distribution(movie(t,qh)[:,1:3].reshape(*sh,2,3)) for t in clocks]
     shared,centerdoc=law_center(training,refd,192)
     S['balanced_law_center']=centerdoc;del training
@@ -120,23 +131,30 @@ def main():
                     bound=[(max(-rad,-cap-v),min(rad,cap-v)) for v in c.ravel()]
                 bound += [(0,1)]*3
                 result=linprog(np.r_[np.zeros(3*nr),1,hweight,dweight],A_ub=lhs,b_ub=rhs,bounds=bound,method='highs')
+                if not result.success and max(x[2:5])>=1:
+                    # A geometry restoration step can use a smaller positive defect before the final all-foot gate.
+                    aa=np.c_[np.asarray(lhs),np.zeros(len(lhs))]
+                    begin=sum(len(z[1]) for z in sr);end_g=begin+sum(len(z[1]) for z in gr)
+                    aa[begin:end_g,-1]=-1.
+                    result=linprog(np.r_[np.zeros(3*nr),1,hweight,dweight,500.],A_ub=aa,b_ub=rhs,bounds=bound+[(0,.02)],method='highs')
                 if not result.success:break
                 inc=result.x[:3*nr].reshape(nr,3);ok=False
                 for step in (1.,.5,.25,.125,.0625):
                     v=np.rint(DEN*(c+step*inc))/DEN;y=evaluate(v,method,m)
-                    if max(y[2:5])<1 and score(y)<score(x)-1e-8:
+                    repair=max(x[2:5])>=1 and max(y[2:5])<max(x[2:5])-1e-7
+                    if repair or (max(y[2:5])<1 and score(y)<score(x)-1e-8):
                         hist.append([it,step,y.tolist()]);x=y;c=v;ok=True;break
                 if not ok:break
             fields[m,j]=np.rint(DEN*c).astype(np.int64)
         save()
     qf=fit.unique_rows(np.vstack((q,qheld[::2],fit.points((45,49),.273))))
-    gf=fit.unique_rows(np.vstack((qg,g['BG'].x,fit.points((43,47),.887))))
+    gf=fit.unique_rows(np.vstack((qg,earlier_geo,fit.points((43,47),.887))))
     sph=(39,43);hq=fit.points(sph);refd=op.Distribution(aff.mob.af.fake(ref,hq,sph))
     refd.short_axes=axes(refd.p.H);refd.harmonic_waves=Spectrum(refd,refd.short_axes)
     refd.flat_features=FlatFeatures(refd.p.H);refd.feature_moments=refd.flat_features.moments(refd)
     l=np.linalg.inv(np.linalg.cholesky(ref.at(qf)));bq,bg,bh=map(raw_b,(qf,gf,hq))
     tt=np.unique(np.r_[clocks,ts,held[::3],(clocks[:-1]+clocks[1:])/2])
-    gg=np.unique(np.r_[clocks,geo[::2],(ts[:-1]+ts[1:])[::3]/2]);hh=np.unique(np.r_[clocks,ts[::7],np.linspace(0,1,45)])
+    gg=np.unique(np.r_[clocks,earlier_time,(ts[:-1]+ts[1:])[::3]/2]);hh=np.unique(np.r_[clocks,ts[::7],np.linspace(0,1,45)])
     tset,gset,hset=set(tt),set(gg),set(hh)
     choices=[(0,0.)]+[(m,a) for m in range(3) for a in (1.,.5,.25,.125,.0625)]
     proofs=[]
