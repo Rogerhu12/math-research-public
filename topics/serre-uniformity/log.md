@@ -175,3 +175,9 @@
 单个复乘轨道的质量必须分散到许多素数；各个素数的 Frobenius 与标架能否同时出现仍须控制。
 把非齐次位置分成普通和超奇两类，提取模 p 标量、二次域与主理想的限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:22:10 UTC / Astra-serre-272e3495-20261206　R2119-a-scalar-or-simultaneously-inert-dichotomy-for-the-full-mass-of-each-cm-polynomial
+除 O_Δ(ηH) 的对数质量外，每个固定 CM 类多项式的素因子只能同时惰于实际 K 与 CM 域，或模 p Frobenius 为标量且 q 由导子乘 p 的主范数型表示。惰性支的标记和 q 另满足同一有限域范数关系。可对任意固定有限批不同 CM 序同时要求素数和相对位置分离。
+两种 Frobenius 支均仍可能承担大质量。要利用同一原有理数对应不同类多项式时的加法关系或同一分点域的关联。
+检验惰性支能否同时通过方向限制与原二挠字符，及主范数支能否与同一有理分母结合。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
