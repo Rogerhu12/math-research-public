@@ -276,3 +276,18 @@ $$
 \frac{1+x}{(1-x)\sqrt{1-2x(1+1/(1-x))}}.
 $$
 The projection is a finite covering. Normal heights strictly order the sheets in every fiber, labeling them globally, so connectedness makes the covering one-sheeted. The Dirichlet comparison under this diffeomorphism bounds its marked energy ratio by the same quantity. Any dyadic $x\le1/16$ making the displayed expression strictly less than $\Lambda$ proves $\delta_E\ge xR$. For all physical subintervals of the strict 332-slab object one can take $R$ equal to one tenth of an actual directed lower initial chord of the original surface, including its true area scale. The new starting diameter still requires its own comparison for the requested thickness ratio. The [physical endpoint calculation](../scripts/r940_price_reversed_and_unordered_physical_torus_sections_by_all_material_landmarks_and_unmarked_harmonic_orbits.py) tests both temporal directions, two endpoint material charts and both orders of the diameters. It computes signed motion and fixed-tensor errors on the new endpoints.
+
+### The six actual sections are pairwise separated as unmarked images
+
+The existing outward decimal energy enclosures suffice without a new spatial integration. Across the three completed 332-segment paths there are six relevant physical sections, namely the shared 0, 315 and 327 sections and three different terminals. All three paths have the same initial diameter $D_0$ and reach at least $D_0/10$. The [integer comparison](../scripts/r940_compare_all_integral_markings_of_the_six_certified_torus_sections_and_bound_the_unmarked_image_distance.js) uses the report `two_complete_joined_tori_with_early_tensor_and_both_late_marked_period_improvements.json` in artifact 16497506111, ZIP SHA-256 `b21923de968e97794646af052868f564df70eae921d7eee7063eb96f483622c4`. Its 15 comparisons exhaust 1,960 pairs of admissible unimodular columns. The remaining columns force an energy ratio larger than two. Every one of the 15 comparisons gives a strictly positive Hausdorff separation even after arbitrary translation, rotation and reflection.
+
+| First section | Second section | Energy ratio lower bound over all integer markings | $\delta_E/D_0$ lower bound |
+|---|---|---:|---:|
+| 315 | 327 | 1.004481428 | 0.00011162907 |
+| 327 | terminal 3 | 1.001038663 | 0.00002594467 |
+| 0 | terminal 3 | 1.101451339 | 0.00234149900 |
+| terminal 1 | terminal 3 | 1.005674680 | 0.00014121556 |
+| terminal 1 | terminal 7 | 1.002404608 | 0.00005999795 |
+| terminal 3 | terminal 7 | 1.008089968 | 0.00020092750 |
+
+For the selected terminal 3 the endpoint pair alone requires relative error greater than $0.04827679$ for a common metric, even allowing arbitrary mapping classes at the two ends. This follows from $\varepsilon\ge(\Lambda-1)/(\Lambda+1)$. The previously proved absolute image bound from endpoint diameters is stronger for that particular pair. The new internal and cross-terminal estimates give image changes even where no ordered pair of diameter bounds was used.
