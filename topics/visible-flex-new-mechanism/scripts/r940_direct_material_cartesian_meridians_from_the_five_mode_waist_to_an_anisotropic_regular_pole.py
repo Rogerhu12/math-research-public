@@ -449,75 +449,141 @@ def check(cfg,x,angles,off,shift):
     r["rms"]=float(np.sqrt(np.average([a["rms"]**2 for a in rows],weights=[len(v) for v in np.array_split(y,5)])))
     return r
 
-def spatial_lift(cfg,x,o):
-    # Exact quintic knot insertion in each Cartesian block, followed by
-    # zero extension in both parities. Neither endpoint changes.
-    old=cfg["source_space"]
-    count=len(old["knots"])-2
-    k=o.k;p=3+count*(old["modes"]+1+old["odd_terms"])*3
-    y=x[k:].reshape(2,p)
-    head=y[:,:3]
-    fields=y[:,3:].reshape(2,3,-1)
-    parts=[];start=0
-    for n,m in [(old["modes"]+1,cfg["modes"]+1),(old["odd_terms"],cfg["odd_terms"])]:
-        B=fields[:,:,start:start+count*n].reshape(2,3,count,n).transpose(2,0,1,3)
-        start+=count*n
-        C=np.pad(B,[(3,3),(0,0),(0,0),(0,0)])
-        S=BSpline(np.r_[[0.]*5,old["knots"],[1.]*5],C,5)
-        for r in cfg["knots"]:
-            if r not in old["knots"]:S=S.insert_knot(r)
-        assert np.max(abs(S.t-np.r_[[0.]*5,cfg["knots"],[1.]*5]))<1.e-14
-        D=np.pad(S.c[3:-3],[(0,0),(0,0),(0,0),(0,m-n)])
-        parts.append(D.transpose(1,2,0,3).reshape(2,3,-1))
-    joined=np.concatenate(parts,axis=-1).reshape(2,-1)
-    return np.r_[x[:k],np.column_stack([head,joined]).ravel()]
+class Refit:
+    def __init__(self,cfg,x,stage):
+        self.cfg=cfg
+        v=marks(cfg,stage["off"])
+        self.v=v
+        self.x=x.copy()
+        n=stage["angles"]
+        phi=np.pi*(np.arange(n)+stage["shift"])/n
+        self.phi=phi
+        k=2*len(cfg["arclength_modes"])
+        self.k=k;self.x0=x[k:].reshape(2,-1)
+        sp0=spline(cfg,"knots",3,3)
+        R=sp0(v,1)/cfg["length"]
+        S=sp0(v)/(C0(cfg)*(1.-v[:,None]))
+        self.R=R;self.S=S
+        self.p=R.shape[1]
+        nr=cfg["modes"]+1;ng=cfg["odd_terms"]
+        self.nr=nr;self.ng=ng
+        self.freq=nr+ng
+        self.vsize=2*3*self.p*self.freq
+        self.base=[];self.maps=[]
+        for t,row in enumerate(self.x0):
+            p=phi+t*np.pi/2
+            blocks=[]
+            for y in np.array_split(v,12):
+                o=Surface(cfg,y,p,float(t))
+                Z=o.direct(np.r_[x[k-1],row],x[:k-1],False)
+                blocks.append(Z[1:3].reshape(2,3,len(y),len(p)))
+                del o
+            self.base.append(np.concatenate(blocks,axis=2))
+            angles=[]
+            for a in range(3):
+                f=np.r_[np.arange(nr)*2+int(a<2),np.arange(ng)*2+(1 if a<2 else 2)]
+                offset=np.r_[np.full(nr,int(a==1)),np.full(ng,int(a!=1))]
+                phase=np.outer(p,f)-np.pi/2*offset
+                A=np.cos(phase);B=-f*np.sin(phase)
+                # Cholesky whitening of each radial first derivative
+                # energy for the actual angular frequency.
+                G=R.T@R;H=S.T@S
+                T=np.stack([np.linalg.inv(np.linalg.cholesky(G+m*m*H+1.e-6*np.eye(self.p)).T) for m in f])
+                angles.append((A,B,T))
+            self.maps.append(angles)
+        self.base=np.stack(self.base)
+    def shape(self,z):
+        a=z.reshape(2,3,self.p,self.freq)
+        return np.stack([np.stack([np.einsum("mij,jm->im",T,q) for q,(_,_,T) in zip(w,lst)]) for w,lst in zip(a,self.maps)])
+    def install(self,z):
+        eta=self.shape(z)*1.e-6
+        q=np.concatenate([eta[:,:,:,:self.nr].reshape(2,3,-1),eta[:,:,:,self.nr:].reshape(2,3,-1)],axis=2)
+        y=self.x0.copy()
+        y[:,3:]+=q.reshape(2,-1)
+        return np.r_[self.x[:self.k],y.ravel()]
+    def apply(self,z):
+        w=self.shape(z)
+        a=self.base.copy()
+        for i,lst in enumerate(self.maps):
+            for j,(A,B,_) in enumerate(lst):
+                a[i,0,j]+=1.e-6*((self.R@w[i,j])@A.T)
+                a[i,1,j]+=1.e-6*((self.S@w[i,j])@B.T)
+        return a
+    def summation(self,z,power,threshold,report=False):
+        X=self.apply(z)
+        U=X[:,0];V=X[:,1]
+        H=np.stack([(U*U).sum(axis=1),(U*V).sum(axis=1),(V*V).sum(axis=1)],axis=1)
+        x,y,w,h,q=mean_eigenvalues(H[0],H[1])
+        a,b,c=(H[0]+H[1])*.5
+        det=a*c-b*b
+        plus=h+q;minus=h-q
+        if report:
+            r=np.maximum(plus,-minus)
+            ix=np.unravel_index(r.argmax(),r.shape)
+            return dict(peak=float(r[ix]),site=[float(self.v[ix[0]]),float(self.phi[ix[1]])],
+                sides=[float(plus.max()),float(-minus.min())],sizes=[int(np.sum(r>k*1.e-6)) for k in [.67,.8,.9,.95,1.]])
+        d=np.maximum(plus*1.e6-threshold,0.)
+        e=np.maximum(-minus*1.e6-threshold,0.)
+        # Smooth positive tail. The zero values never enter a log.
+        p0=d**(power-1);p1=e**(power-1)
+        A=(d*p0+e*p1).sum()
+        if A<=0:return 0.,np.zeros_like(z)
+        cost=A**(1./power)
+        p0*=cost/A;p1*=-cost/A
+        dg=(x-w)/2/q;db=y/q
+        r0=1./np.sqrt(a);r1=-b/np.sqrt(a*det);r2=np.sqrt(a/det)
+        grads=np.empty((2,3,self.p,self.freq))
+        for i,lst in enumerate(self.maps):
+            sign=1.-2*i
+            f=.25*(sign-plus)*p0;g=.25*(sign-minus)*p1
+            q0=f+g+(f-g)*dg;q1=(f-g)*db;q2=f+g-(f-g)*dg
+            xx=q0*r0*r0+2*q1*r0*r1+q2*r1*r1
+            yy=(q1*r0+q2*r1)*r2
+            zz=q2*r2*r2
+            for j,(P,Q,T) in enumerate(lst):
+                du=2.*(xx*U[i,j]+yy*V[i,j]);dv=2.*(yy*U[i,j]+zz*V[i,j])
+                step=self.R.T@(du@P)+self.S.T@(dv@Q)
+                grads[i,j]=np.einsum("mij,im->jm",T,step)
+        return float(cost),grads.ravel()
 
 def main():
+    from scipy.optimize import minimize
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    x=None
-    for j,stage in enumerate(cfg["schedule"]):
-        cfg.update(stage)
-        if cfg["spec"]<=0:raise ValueError("paired penalty")
-        phi=np.unique(np.r_[0.,np.pi/2,(np.arange(cfg["angles"])+cfg["shift"])*np.pi/cfg["angles"],cfg["xs"]])
-        y=np.unique(np.r_[marks(cfg,cfg["off"]),cfg["ys"]])
-        o=EndShapes(cfg,y,phi)
-        nw=o.k-1
-        if x is None:
-            p=Path(cfg["sources"][0]["input"])
-            assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
-            with np.load(p,allow_pickle=False) as data:
-                if "end_pair" in data:x=spatial_lift(cfg,data["X"],o)
-                else:x=expand_end(cfg,o,data)
-            assert len(x)==o.size
-            log("END_INPUT",test=check(cfg,x,139,[.017,.158,.371,.563,.777,.912,.994],.219),waist=measured(cfg,x[:nw],True))
-        def save(z,name):
-            temp=out/"saving.tmp"
-            with temp.open("wb") as h:np.savez_compressed(h,X=z,end_pair=True,stage=j)
-            dest=out/(name+".npz");temp.replace(dest)
-            return hashlib.sha256(dest.read_bytes()).hexdigest()
-        def checkpoint(z,iteration,cost,mu):
-            log("END_STEP",stage=j,iteration=iteration,cost=cost,mu=mu,sha=save(z,"pair-live"))
-        o.checkpoint=checkpoint
-        cost,peak,gradient,B=o.evaluate(x,True)
-        del B
-        v=np.random.default_rng(52).normal(size=len(x));v/=np.linalg.norm(v)
-        s=2*v@gradient
-        diffs=[]
-        for h in [3.e-9,1.e-9,2.e-10]:
-            approx=(o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h)
-            diffs.append(float(abs(approx-s)/max(abs(s),1.)))
-        log("PAIR_SLOPE",errors=diffs,variables=len(x),sites=o.N)
-        if min(diffs)>5.e-5:raise ValueError("paired physical response")
-        x=solve(o,x)
-        del o
-        A=check(cfg,x,241,[.013,.214,.358,.41,.587,.735,.91,.998],.476)
-        B=check(cfg,x,349,(np.arange(13)+.351)/13,.172)
-        log("PAIR_ACTUAL",stage=j,K=float(x[nw]),waist=measured(cfg,x[:nw],True),
-            test=A,refined=B,sha=save(x,f"pair-{j}"))
-        for Y in [A,B]:
-            for k in ["site","focal","cylinder","radius"]:
-                u=Y[k];v,phi=u[:2] if k=="site" else u[1:3]
-                if k in ["focal","cylinder"]:phi=(phi-u[-1]*np.pi/2)%np.pi
-                if min(abs(np.asarray(cfg["ys"])-v))>.00005:cfg["ys"].append(v)
-                if min(abs(np.asarray(cfg["xs"])-phi))>.0006:cfg["xs"].append(phi)
+    p=Path(cfg["sources"][0]["input"])
+    assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
+    raw=np.load(p,allow_pickle=False);x=raw["X"]
+    cfg.update(cfg["schedule"][-1])
+    for j,stage in enumerate(cfg["polish"]):
+        obj=Refit(cfg,x,stage)
+        z=np.zeros(obj.vsize)
+        start=time.monotonic()
+        for steps,power,threshold in stage["penalties"]:
+            def fun(y):return obj.summation(y,power,threshold)
+            c,g=fun(z);w=g/np.linalg.norm(g)
+            checks=[]
+            for h in [.02,.002,.0002]:
+                d=(fun(z+h*w)[0]-fun(z-h*w)[0])/(2*h)
+                checks.append(float(abs(d-g@w)/max(abs(g@w),1.e-6)))
+            log("SIGNED_GRAD",cost=c,errors=checks,actual=obj.summation(z,power,threshold,True))
+            if min(checks)>.001:raise ValueError("gradient")
+            counter=[0]
+            def report(v):
+                counter[0]+=1
+                if counter[0]%50==0:
+                    log("ACTUAL_REDUCTION",steps=counter[0],seconds=time.monotonic()-start,actual=obj.summation(v,power,threshold,True))
+                    np.savez_compressed(out/"pair-live.npz",X=obj.install(v),end_pair=True,stage=j)
+            res=minimize(fun,z,method="L-BFGS-B",jac=True,callback=report,
+                options=dict(maxiter=steps,maxcor=24,ftol=1.e-14,gtol=1.e-12,maxls=30))
+            z=res.x
+            log("GRAM_TAIL",cost=float(res.fun),reason=res.message,it=res.nit,seconds=time.monotonic()-start,
+                actual=obj.summation(z,power,threshold,True))
+        x=obj.install(z)
+        del obj
+        p=out/f"pair-{j}.npz"
+        np.savez_compressed(p,X=x,end_pair=True,stage=j)
+        A=check(cfg,x,253,[.013,.214,.358,.41,.587,.735,.91,.998],.476)
+        B=check(cfg,x,391,(np.arange(15)+.351)/15,.172)
+        n=2*len(cfg["arclength_modes"])-1
+        log("PAIR_ACTUAL",stage=j,K=float(x[n]),waist=measured(cfg,x[:n],True),
+            test=A,refined=B,sha=hashlib.sha256(p.read_bytes()).hexdigest())
 if __name__=="__main__":main()
