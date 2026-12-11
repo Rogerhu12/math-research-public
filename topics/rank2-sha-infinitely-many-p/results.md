@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1877（Exact contents of the marked division norm and discriminant with a common archimedean generator）**。逐素位计算原三阶逆在带标范数和判别式中的精确高斯赋值，并将二者放在同一组复球面平均下比较。三个独立选择的循环生成步长保留真实分母及模常数分母，且使整层所有复共轭同时满足 M^{1/2+o(1)} 上界。[完整证明](results/R1877-exact-contents-of-the-marked-division-norm-and-discriminant-with-a-common-archimedean-generator.md)。
+
 - **R1876（A single moving conductor and the exact jump in divisibility of actual Heegner points）**。固定两枚辅助素数后只变动一个导子，直接在原环类点群比较两层整除密度。最高层条件概率恰为一除以研究素数与原交替标量在该精度非零等价，失败时差额恰由全部三重类的阶给出。[完整证明](results/R1876-a-single-moving-conductor-and-the-exact-jump-in-divisibility-of-actual-heegner-points.md)。
 
 - **R1875（Large final rank with all first edges and actual path multiplicities in one-line transport packets）**。同一起点的全部首边与 Spin 返回路径以实际整数重数合并。终点仅记录模 r 运输和在一条全局固定线上的模 r² 作用，不再记录 p 运输；无限个共同长度上，完整 Λ 求和后仍保留至少 r 的 1/2−ε 次幂的常数倍秩，且每个非零包的原路径数无界。[完整证明](results/R1875-large-final-rank-with-all-first-edges-and-actual-path-multiplicities-in-one-line-transport-packets.md)。
