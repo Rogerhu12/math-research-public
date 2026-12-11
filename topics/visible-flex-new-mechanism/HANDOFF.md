@@ -16,6 +16,8 @@
 
 [四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。257层真根48750759188在所有插段的双轴镜长误<1.636e−7。
 
+[两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 整上盘任意内标下，腰弧同余弦两端能量积必≥π²(1−ε)/(1+ε)。有限真试函数即能判，梯度直接改物。
+
 [全部当前证明与实算入口](open.md)。每个改物须独自证全时管、同相双幅、同一固定g与冻结后加密，几何证不迁移。[前输入与接口](https://github.com/Rogerhu12/math-research-public/blob/2d8b4806a911b7c8c8e9276df6927caa107c278b/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 
