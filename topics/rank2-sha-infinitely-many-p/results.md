@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1895（The integral tensor of Frobenius pairs, its full prime-power bound and an absolute twelve）**。用判别式 −w 的全部有理源及 q 线上 Frobenius 对构造无生成元的整张量。在所有大 p 上其阶给整个通常主部的指数上界。任意固定长度相近素数组可令每对张量群阶恰 12n，n 平方自由且粗，目标若失败则所有完整张量最终被 12 杀掉。[完整证明](results/R1895-the-integral-tensor-of-frobenius-pairs-its-full-prime-power-bound-and-an-absolute-twelve.md)。
+
 - **R1894（One closed CM isogeny path for all rational sources and their actual positive logarithm sums）**。在判别式 −w 的 h 个实际有理源上固定同次数且素于 2Nwq 的一条闭合同源路径，仅选一条起始 q 线。相邻起点只改变一源。固定日志原点和随路径传入原点两法下，均有正比例起点使全 h 源按共同 q 线合并的正投影加权和非恒定，Frobenius 共轭线仍可成对合并。[完整证明](results/R1894-one-closed-cm-isogeny-path-for-all-rational-sources-and-their-actual-positive-logarithm-sums.md)。
 
 - **R1893（The two ordinary Euler factors, rational reflection primes, and the single norm ideal on the conjugate division axis）**。普通分裂研究素数的两枚中央 Euler 因子乘积恰为相应固定曲线有限群阶除 p，两共轭 CM 轴均有原始整坐标。反射素数的有理杯积由单个次数 2(p−1) 的单侧除点域中一枚理想检测，并保留通常主部的全深密度尺度。[完整证明](results/R1893-the-two-ordinary-euler-factors-and-the-single-reflection-norm-ideal-on-the-conjugate-division-axis.md)。
