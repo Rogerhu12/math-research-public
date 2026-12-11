@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：e3a3032cc6cfee040a77e0b65b5ad9d9843ef04d。
+最近读过 README 的提交：3a1795c19f95330747bb15984a27f5dcbcda25da。
 
 ## 近期已证明
+
+- [**R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths**](results/R2119-removing-the-spacing-loss-for-powers-of-one-denominator-by-comparing-several-local-depths.md) 已证明。不同指数 d_i 的对数赋值在多行中有不同斜率，k 条直线至多 k−1 次并列最低。用同一批辅助颜色，在 d_i≥2、2≤k≤(log₂ p)/8 时消去此前的间距损失。即使 log B 很小，足够大的 [D,2D] 内也至多 k−1 个指数。log B>Ckp 时容许小扰动再省 p^{3/2}。
 
 - [**R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower**](results/R2119-the-exact-norm-image-across-every-even-number-of-steps-in-the-good-projective-tower.md) 已证明。好约化至扭曲时，从任意 i≥2 再升 2l 层的局部范数像恰为 p^l H_i，其中 H_i 在自由部分指数 p，缺失商是非分歧二次特征，与 l 无关。临界深度的剩余映射为 −α−α^p，局部对偶使迭代中的指数不再增大。2l−1 层不够。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator**](results/R2119-simultaneous-gaps-between-arbitrary-powers-of-one-oriented-denominator.md) 已证明。对任意大 p 和同一定向底数 B，任意多个实际分母 B^{pd_i} 的每条指数关系都受高度与最小两项间距限制。p≡1 模四时无需按末标记分组。三点时第一项的代价由常数量级降为 D^{−1/2}，D≤d_i≤2D，推广到任意 k 给出至多 k−1 个短区间的覆盖。
 
-- [**R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels**](results/R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels.md) 已证明。任意大素数 p，定向分母唯一性的统一充分条件降到 log N≥C log^A p·(p^{5/2}(log⁺|J|+log²p)+p³)。只需四个平移的消尖关系。大单位高度时通过平方迭代和共轭等高消去两个末标记，小高度时仅对少数退化标记二次枚举。
-
 ## 当前缺口和工作文件
 
-还须判别全局原点在这一缺失商中的像。
+仍须从多个分母的稀疏性推进到单个原点的统一排除。
 
-对奇数步和第一层起点计算范数格并比较其局部可除性。
+借助不同深度的对数赋值区分共用部分而非全部极点的候选。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
