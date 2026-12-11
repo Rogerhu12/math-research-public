@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1904（Both study-prime types on one bounded integer Brandt table and the absolute factor twenty-four）**。将双惰辅助素数的固定整数 Brandt 表推广到所有充分大的研究素数，按通常主部指数控制混合坐标。相反角色的交叉比较相乘去掉参考曲线异常条件。同一批素数对的完整 EE、ER 张量若目标失败最终均被 24 杀掉。[完整证明](results/R1904-both-study-prime-types-on-one-bounded-integer-brandt-table-and-the-absolute-factor-twenty-four.md)。
+
 - **R1903（Prescribed full torsion traces at fixed Artin origins in every vertical prefix）**。一次固定 q-Artin 原点。取 l 惰、l≡1 mod n 且足够大，用 Cornut–Vatsal 的同时约化和唯一的 w-Frobenius 二元关系，证明每个 Γ 前缀中深层正比例的单个竖直坐标可同时实现任意预设的全部旧类扭群纤维迹。全 D 和所有 q 线的一阶矩可同取 1 mod n，只余 Γ 方向的总和。[完整证明](results/R1903-prescribed-full-torsion-traces-at-fixed-artin-origins-in-every-vertical-prefix.md)。
 
 - **R1902（Depth-independent short reflection tuples for both native Robert columns at a finite set of study primes）**。对任意固定有限研究素集，以同一组与深度无关的有限斜率同时指定两枚原 Robert 列的非阿贝尔反射读数。所有深度均有真实素数组及两枚在全部研究素处都分裂的射线角色，其两杯在同一标记辅助素数的共同局部值阶数恰为研究模数。[完整证明](results/R1902-depth-independent-short-reflection-tuples-for-both-native-robert-columns-at-a-finite-set-of-study-primes.md)。
