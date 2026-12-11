@@ -91,3 +91,5 @@
 - [R2137](results/R2137-continuous-affine-changes-at-fixed-reference.md) Continuous scalar and diagonal changes preserve the strict geometric margins and lower the measured peak from .802365 to .784138 and .781534 ppm on an independent grid of 257 phases.
 
 - [R2087](results/R2087-temporal-interpolation-of-whole-sphere-corrections-on-one-fixed-metric.md) Independent whole-sphere fits retain sub-ppm sampled errors at their fitted times. Natural cubic interpolation between them reaches 15.79 and 18.26 ppm in two complete time audits.
+
+- [R1968](results/R1968-a-marked-waist-chord-with-free-analytic-heading-controls.md) varies the actual waist heading while preserving a marked chord, and gives the changed Cauchy frame.

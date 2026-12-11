@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 194f0903cd778fee1c5dcce2c7cd5eb2e8048dc0
+Latest README comparison: 1912edb810582c2a8cda9959620ae5489c0bda1e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -41,3 +41,5 @@ Latest README comparison: 194f0903cd778fee1c5dcce2c7cd5eb2e8048dc0
 [R2137](results/R2137-continuous-affine-changes-at-fixed-reference.md) Continuous scalar and diagonal changes preserve the strict geometric margins and lower the measured peak from .802365 to .784138 and .781534 ppm on an independent grid of 257 phases.
 
 [R2087](results/R2087-temporal-interpolation-of-whole-sphere-corrections-on-one-fixed-metric.md) Independent whole-sphere fits retain sub-ppm sampled errors at their fitted times. Natural cubic interpolation between them reaches 15.79 and 18.26 ppm in two complete time audits.
+
+[R1968](results/R1968-a-marked-waist-chord-with-free-analytic-heading-controls.md) varies the actual waist heading while preserving a marked chord, and gives the changed Cauchy frame.
