@@ -38,9 +38,9 @@
 
 ## C exact jet extension
 
-[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 <2.065，末材宏余量 >.00252292，去标见证 >.30944491。第28层保留实际位移系数。非刚纬速度给独网谱差 .62465112→.61366649，焦比 1.38237635、普通足比 1.30760031，未收。其两组速度场按分量、径带、角模分成90列，有限步同时约束两侧焦足与法弦，继续同一固定初g。
+[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 <2.065，末材宏余 >.00252292，去标见证 >.30944491。14组真实非刚纬系数按相邻九种时间边组合，独网三Gram .62363814、焦1.05684350、普通足1.05507326、柱足超 .00506424。恢复该混合结点场，联解同帽及跨镜像的真实3D位置、法向和热点切架，冻结同一初度量。单纬完整Bishop两喷的非零试步未过焦窗。
 
-[双坡Hu整帽位移定理](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md)：固定原手性初形、外段逐标不动、两末帽保持 |z|≥.270，题管与1ppm迫全材位移 <.810≤.30D₀。15841点位置误差 <4.52e−8，31520片全覆盖。若终帽互为赤道镜像，由管条件推出所需高度。精确等距路径上向上定号曲率质量不变；真初帽三网约 .15859，压到 .270 只需 .00565，质量检验未排独立两帽。同一全局平移可降低单帽运动的材幅，对固定下片用真初距下界和移动上帽的全方向首穿检验。
+[双坡Hu真帽全材位移](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-single-rigid-comparison-on-the-whole-sphere-when-the-lower-cap-is-fixed)：原手性初物、注册外段固定、题管与全时1ppm下，固定镜像下帽即可取同一竖移−.625，使整个任意上帽运动 δmat<.810≤.30D₀；不需高度窗。15841点、31520面全过。固定中心反演下帽在上高≥.225亦全过，无高度窗时同一−.5尚余18点。两帽同时动且跨原中央层仍未排。
 
 ## D cap　Bour 环面的共同度量
 
