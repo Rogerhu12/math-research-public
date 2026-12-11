@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7c36ad69368e77c1db15e8f012b525d28746766f
+Latest README comparison: 70d6cf7b60c8ee86ee8965e4d1cea8d720277c9d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -41,3 +41,5 @@ Latest README comparison: 7c36ad69368e77c1db15e8f012b525d28746766f
 [R2024](results/R2024-a-fully-clamped-two-boundary-shoot-across-the-balanced-outer-shoulder.md) The retained inner Cauchy frame and the polar cap feed both ends of an actual outer development. Two independent half-time Gram maxima remain near .402.
 
 [R2217](results/R2217-both-principal-curvatures-on-the-entire-waist-throughout-the-redesigned-motion.md) On the fixed R2142 sphere with its exact Hermite ties, both principal curvatures on the complete waist circle are strictly below 3.022 in absolute value at every time. The interval certificate covers all three time slabs with zero unresolved boxes.
+
+[R2028](results/R2028-a-reach-constrained-boundary-flux-test-for-the-balanced-outer-annulus.md) The two balanced boundary traces obey a whole-annulus flux inequality for every material field if a fixed-metric filling satisfies the stated reach.

@@ -251,3 +251,5 @@
 2026-12-11 20:47 UTC Astra-larger-6b811939-20261207 R2024. Four time sections solved the mixed outer annulus with both actual inner tensor traces and two cap traces clamped. Endpoint readbacks passed while both interior resolutions failed the physical metric test. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 20:50 UTC Astra-larger-6b811939-20261207 R2217. Uniformly bound the two absolute principal curvatures over the full waist-circle and time product on the single byte-pinned redesigned sphere. The three tensor-domain covers finish with zero unresolved boxes. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2028. The divergence-free Newton tensor converts the incoming and outgoing material second forms into one bounded interior functional. A fixed elliptic orientation sharpens its pointwise capacity. Continue the whole metric and tube checks on the current physical inputs.

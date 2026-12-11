@@ -191,3 +191,5 @@
 - [R2024](results/R2024-a-fully-clamped-two-boundary-shoot-across-the-balanced-outer-shoulder.md) The retained inner Cauchy frame and the polar cap feed both ends of an actual outer development. Two independent half-time Gram maxima remain near .402.
 
 - [R2217](results/R2217-both-principal-curvatures-on-the-entire-waist-throughout-the-redesigned-motion.md) On the fixed R2142 sphere with its exact Hermite ties, both principal curvatures on the complete waist circle are strictly below 3.022 in absolute value at every time. The interval certificate covers all three time slabs with zero unresolved boxes.
+
+- [R2028](results/R2028-a-reach-constrained-boundary-flux-test-for-the-balanced-outer-annulus.md) The two balanced boundary traces obey a whole-annulus flux inequality for every material field if a fixed-metric filling satisfies the stated reach.
