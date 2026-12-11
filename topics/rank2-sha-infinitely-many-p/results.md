@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2169（The true inert weight reflection and the carry-free transport of the complete mixed angular table）**。对原 E225 混合表取有理迹得到完整反射矩 $M_{-i}=M_i=M_i^p$，零矩读原惯性首位。用纠正 sigma 的 Newton 族将互补楔积搬到固定权、所有块与任意进位，共振差商在 $p^k\mid d,a$ 时以 $p^{k+1}$ 精度恢复完整原导。删对角的同一有理 Gram 矩阵在所选 $p+1\mid r$ 的坏首位秩至多 $\lceil(p+1)/12\rceil$。[完整证明](results/R2169-the-true-inert-weight-reflection-and-the-carry-free-transport-of-the-complete-mixed-angular-table.md)。
+
 - **R2167（The sharp global test lattice and the linear threshold for successive denominator jumps）**。用原度九十截面的有理导数构造同时检验全部普通素数的整值多项式格。最优对数逼近给精确循环商及每个前缀的实际分母。相邻公分母之比除以次数无界，当且仅当无穷多个分裂处的整个通常主部有限，任意稀薄支撑亦适用。[完整证明](results/R2167-the-sharp-global-test-lattice-and-the-linear-threshold-for-successive-denominator-jumps.md)。
 
 - **R2168（Two prescribed Tate–Shafarevich classes in a single degree-square reflection field）**。系数 225 曲线每个充分大分裂 p 上，任意两条独立原 Sha[p] 类在一个由两条惯性环类素导子生成的 p² 次反射域中恰给整个 WC 限制核。两条纯子域核各一条，混合子域全单。每纯轴恰一份新忠实 MW，混合轴零，完整 p 进点格直和，每条边范数恰 p 倍。[完整证明](results/R2168-two-prescribed-tate-shafarevich-classes-in-a-single-degree-square-reflection-field.md)。
