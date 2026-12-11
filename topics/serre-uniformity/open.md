@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime**](results/R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime.md) 已证明。全体大异常素数 p，固定分母 N 和极点第一标记组时至多一个实际 J。记 B=log⁺|J|+log²p，充分条件在 p≡1 模四时为 log N≥C(p^{5/2}B+p³log p)，在 p≡3 模四时为 log N≥Cp^{9/2}B。用两种不同的伽罗瓦作用和微分系数的有理秩区分末标记。
+
+单点及不同分母的相容性仍未排除。 利用极点乘积同时满足的低次多项式消去末标记，再比较不同分母底数。
+
 [**R2119-large-ranks-or-large-tate-shafarevich-exponent-over-each-of-many-intermediate-fields**](results/R2119-large-ranks-or-large-tate-shafarevich-exponent-over-each-of-many-intermediate-fields.md) 已证明。原射影塔第 2j 层取 (p²−p−1)p^{2j−2} 个不同中间域，所有 p 处保留完整局部深度。若其中哪怕一个域的指定循环类在 Sha 的像阶至多 p^D 且 j−2D>h，则新秩至少 (1−1/p)p^{4j−6D−3h}。相反，小秩迫使所有这些域的像阶一致增长。
 
 限制到更高域后这些类仍可能消失，不能单凭此式排除原点。 继续检查不同中间域中的共同限制核和原始点类。

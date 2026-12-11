@@ -499,3 +499,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 限制到更高域后这些类仍可能消失，不能单凭此式排除原点。
 继续检查不同中间域中的共同限制核和原始点类。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:52:54 UTC / Astra-serre-272e3495-20261206　R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime
+全体大异常素数 p，固定分母 N 和极点第一标记组时至多一个实际 J。记 B=log⁺|J|+log²p，充分条件在 p≡1 模四时为 log N≥C(p^{5/2}B+p³log p)，在 p≡3 模四时为 log N≥Cp^{9/2}B。用两种不同的伽罗瓦作用和微分系数的有理秩区分末标记。
+单点及不同分母的相容性仍未排除。
+利用极点乘积同时满足的低次多项式消去末标记，再比较不同分母底数。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
