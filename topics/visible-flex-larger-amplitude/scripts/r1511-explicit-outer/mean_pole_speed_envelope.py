@@ -1,58 +1,10 @@
-"""Maximum average pole-direction travel permitted by the full shape budget.
-
-This is an independent ODE diagnostic of a necessary inequality on the
-entire fixed R1594 metric; no waist or terminal latitude data is imposed.
-"""
-from pathlib import Path
-import json
-import numpy as np
-from scipy.integrate import solve_ivp
-import free_cartesian_polar_disk as w
-
-OUT=Path("centroid_envelope_native");OUT.mkdir(exist_ok=True)
-
-
-def calc(mode,denom,tol,sub,caprate):
-    C=10/denom;g=.6
-    peak=C if not caprate else caprate
-    slope=(peak+g*g/peak)/2
-    x0=1e-7
-    # physical radius, proper length, directional travel, mean directional speed, reference height
-    y=np.array([x0,x0,.5*slope*x0*x0,slope*x0,.5*g*x0*x0])
-    rows=[]
-    for sec,l,h in ((0,x0,.75),(1,.75,1.25),(2,1.25,w.R2-.25),(3,w.R2-.25,w.R2+.25),
-                    (4,w.R2+.25,w.R3),(5,0.,1.)):
-        knots=l+(h-l)*(np.array([0,.09,.91,1.]) if sec in (1,3,5) else np.array([0.,1.]))
-        ceiling=caprate if sec==0 and caprate else C
-        def rhs(x,y):
-            r,ss,z,u,z0=y
-            if sec==0:
-                p=1/np.hypot(1.,g*x);nu=g*x*p;km=g*p**3;sp=1/p
-            else:p,nu,km,sp=w.geo(sec,x)
-            K=km*nu/r;normal=np.sqrt(max(0,1-u*u))
-            if mode=="trace":
-                acc=(ceiling+K/ceiling)*normal-p*u/r
-            elif mode=="absolute":
-                acc=ceiling*normal-abs(p*u/r-K*normal/ceiling)
-            else:raise ValueError(mode)
-            return np.array([p,1,u,acc,nu])*sp
-        for a,b in zip(knots[:-1],knots[1:]):
-            sol=solve_ivp(rhs,[a,b],y,method="DOP853",rtol=tol,atol=tol/20,
-                          max_step=(b-a)/sub)
-            if not sol.success:raise RuntimeError(sol.message)
-            y=sol.y[:,-1]
-            rows.append(dict(section=sec,x=float(b),radius=float(y[0]),proper=float(y[1]),
-                             z=float(y[2]),u=float(y[3]),reference=float(y[4])))
-    return dict(mode=mode,diameterLower=denom,globalC=C,capC=caprate,tolerance=tol,steps=sub,
-                terminalRange=2*y[2],referenceChord=2*y[4],allowedIncrease=2*(y[2]-y[4]),
-                excessAboveTarget=2*(y[2]-y[4])-4.71,rows=rows)
-def main():
-    ar=[]
-    for den in (11.386,2*5.71714837142045):
-        for cap in (0.,.844,.72):
-            for mode in ("trace","absolute"):
-                for tol,sub in ((2e-10,12),(2e-12,36)):
-                    r=calc(mode,den,tol,sub,cap);ar.append(r)
-                    print("POLE-MEAN-ENVELOPE",json.dumps({k:v for k,v in r.items() if k!="rows"}),flush=True)
-    (OUT/"envelopes.json").write_text(json.dumps(ar,indent=2))
-if __name__=="__main__":main()
+# Byte-exact historical source, reconstructed from readable line edits.
+from pathlib import Path as _LegacyPath
+import runpy as _legacy_runpy
+_legacy_root=next(p for p in _LegacyPath(__file__).resolve().parents if p.name=='visible-flex-larger-amplitude')
+_legacy_restore=_legacy_runpy.run_path(str(_legacy_root/'scripts/restore_legacy_python_sources.py'))['restore']
+_legacy_source=_legacy_restore(__file__,'scripts/r1511-explicit-outer/ruled_cone_mean_acceleration.py','3774822ec0ff102b616f72a22ebe122f1eab391414457dcfae0b099630849f5f','10980ba34ab10d8df2e7abd80bcca82d5a9677a89d6156c27820ea64ab5480fd',[[2, 4, 'This is an independent ODE diagnostic of a necessary inequality on the\nentire fixed R1594 metric; no waist or terminal latitude data is imposed.\n'], [11, 12, 'OUT=Path("centroid_envelope_native");OUT.mkdir(exist_ok=True)\n'], [32, 43, '            if mode=="trace":\n                acc=(ceiling+K/ceiling)*normal-p*u/r\n            elif mode=="absolute":\n                acc=ceiling*normal-abs(p*u/r-K*normal/ceiling)\n            else:raise ValueError(mode)\n'], [58, 59, '            for mode in ("trace","absolute"):\n'], [61, 62, '                    print("POLE-MEAN-ENVELOPE",json.dumps({k:v for k,v in r.items() if k!="rows"}),flush=True)\n']])
+if __name__=='__main__' and __import__('sys').argv[1:]==['--restore-original-source']:
+    print(_legacy_source,end='')
+else:
+    exec(compile(_legacy_source,__file__,'exec'),globals())
