@@ -479,3 +479,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1785. constructs exact common-metric collars on both four-turn rims with localized negative curvature, preserving the full closed geometric bounds and both curved polar disks.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1814. Tested four complete centrally inverted sphere fits with free poles and a physical intermediate chord schedule.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1818. Proved endpoint noncongruence and a robust material margin while freeing the finite-radius metric and pole positions.
