@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[同一双矩滚球的真绕回捷径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-shortcut-on-this-very-same-closed-sphere-excludes-one-ppm)：初两硬标真路<7.332616307、末弦>7.479967877，固定两标任g误>.01989348896。1ppm需压末弦/增长初物路共>.14734。原整管双宏、δE、活动等距鞍局部均有效；小手术不能补，当前已改整弯率与两端长。
+
 [双矩滚球全部材料标真暴露](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#two-registered-terminal-motions-on-the-true-exposed-surface)：103时胞全清，双号>3.00446155/3.10399021，门2.979；全时管、δE与[活动等距Bonnet鞍](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md)可同物严格兼得。余全补面共同g及冻结精化，微手术凸极限不能补。
 
 [活动Bonnet鞍盘的完整非凸滚球](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md) 严证同A、总H、两号Gauss质量，\(D_0<9.932\)、全时reach>.997、\(δ_E>.0239\)。一固定负K材盘真同g且端像局部非全等；任意小手术仍趋向直径不同的凸端点，故全补域精化须有限改形，定量1ppm阈值未知。两号宏幅另价。
