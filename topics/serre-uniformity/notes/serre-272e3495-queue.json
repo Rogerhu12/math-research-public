@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field",
+  "summary": "B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的完整局部类为 (d p*)^s，含此前未定的单位部分。两条实际扭曲的局部类恰为 p* 与 d/p*，同点下降又迫互补支的指定三次剩余条件，覆盖全部此类 q。",
+  "gap": "这些同时剩余条件尚未证明普遍冲突。惰性素处仍没有单位剩余障碍，必须保留原点的全局同时有理性或寻找统一高度约束。",
+  "more": "联用实际 Cartan 局部谱与同点三下降，并继续精确同源 Selmer 群对变化类群及原标准点的限制。",
+  "msg": "determine complete local cubic characters and complementary residues for actual B2 traces"
+ }
+]
