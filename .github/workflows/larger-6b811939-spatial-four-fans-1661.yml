@@ -9,7 +9,7 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 100
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -39,12 +39,12 @@ jobs:
           path: ${{ runner.temp }}
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: 16552970649
+          artifact-ids: 16553571161
           merge-multiple: true
-          run-id: 48837739053
+          run-id: 48839765030
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Transport existing corrected fields in the physical tangent and normal bundle at fixed reference
+      - name: Differentiate a coercive phase solve twice over the corrected angular movie
         shell: bash
         run: |
           set -euo pipefail
@@ -437,150 +437,162 @@ jobs:
               return dict(kappa=sample(p,int(p.argmax())),support=sample(s,int(s.argmin())),
                           radius=sample(p0,int(p0.argmax())),waist=float(np.linalg.norm(G[0,0,0])))
           TRUE_JETS
-          cat > transport.py <<'TRANSPORT_SOURCE'
-          """Material moving-frame transport of already fitted fields on one fixed sphere."""
+          cat > implicit.py <<'IMPLICIT_WORD'
+          """One coercive spatial solve as a function of phase, with exact analytic time jets."""
           import numpy as np
-          import scipy.sparse as sp
-          from scipy.interpolate import CubicSpline
-          from scipy.sparse.linalg import splu
           from pathlib import Path
-          import hashlib,json
+          from math import comb
+          import json, hashlib
+          import scipy.sparse as sp
+          from scipy.sparse.linalg import splu
           import angular_panels as ap
-          import seam_sweep as ss
-          import physical_jets as phys
-          from physical_jets import pjets,tr,fjet,facts
-          
-          src=Path("alltime-controls.npz")
-          assert hashlib.sha256(src.read_bytes()).hexdigest()=="25fb193ba05dfed3fe80fbe86baea3ee681eb107f00b5199a5bea0323566e527"
+          import seam_sweep
+          from physical_jets import fjet,facts,tr
+          def diff_weight(s,t):
+              times=[0.,.25,.75,1.]
+              dt=times[s+1]-times[s];u=(t-times[s])/dt
+              coeff=np.array([comb(25,j)*u**j*(1-u)**(25-j) for j in range(26)])
+              weights=[coeff*ap.wt[s]]
+              for p in (1,2):
+                  b=np.array([comb(25-p,j)*u**j*(1-u)**(25-p-j) for j in range(26-p)])
+                  weights.append(np.diff(np.pad(b,p),n=p)*(-1)**p*comb(25,p)/dt**p*ap.wt[s])
+              den=[w.sum() for w in weights]
+              W=[]
+              for k,w in enumerate(weights):
+                  W.append((w-sum(den[k-i]*W[i] for i in range(k)))/den[0])
+              return W
+          def differentiated(A,s,t):
+              old=ap.state
+              def convert(w):
+                  a,b=[(w@d[s].reshape(26,-1)).reshape(d.shape[2:]) for d in (ap.U,ap.V)]
+                  a[-1,0]=b[-1,0]
+                  a[-1,1]=ap.rx*b[-1,1]
+                  a[-1,2]=ap.rx**2*b[-1,2]+ap.rxx*b[-1,1]
+                  return a,b
+              try:
+                  derivatives=[]
+                  for w in diff_weight(s,t):
+                      ap.state=lambda t:convert(w)
+                      derivatives.append(A.original(t))
+              finally:ap.state=old
+              assert abs(derivatives[0]-A.original(t)).max()<1.e-12
+              return derivatives
+          def gram(S):
+              return [sum(S[j]@tr(S[k-j]) for j in range(k+1)) for k in range(len(S))]
+          def lin(F,D):
+              a=F@tr(D)
+              return a+tr(a)
+          def adj(A,F,y):
+              d=2*y@F
+              return np.concatenate([u.T@d[:,0,h]+v.T@d[:,1,h] for h,(u,v) in enumerate(zip(A.dr,A.dq))])
+          def inverse(m):
+              d=np.maximum(m.diagonal(),1.e-30)**-.5
+              diag=sp.diags(d)
+              fac=splu((diag@m@diag).tocsc(),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=.0005)
+              return lambda rhs:d*fac.solve(d*rhs)
+          def jacobi(A,T,F,solve,order=3):
+              R=gram(F[:order]);R[0]-=np.eye(2)
+              if T==0.:R[0]*=0
+              def power(b):
+                  z=[];d=[];a=[]
+                  for k in range(len(b)):
+                      r=b[k]+sum(lin(F[k-i],d[i]) for i in range(k))
+                      f=adj(A,F[0],r)+sum(adj(A,F[k-i],a[i]) for i in range(k))
+                      z.append(-solve(f))
+                      d.append(A.transform(z[-1]))
+                      a.append(r+lin(F[0],d[-1]))
+                  return np.stack(z),d
+              x,d=power(R)
+              y,v=power([r+q for r,q in zip(R,gram(d))])
+              return np.stack([x,y])
+          def poly(a,b,d,v,p):
+              if p==1:return (1-v)*a[:,0]+v*b[:,0]
+              l0,l1,l2=a[:,0],a[:,1]*d,a[:,2]*d*d
+              r0,r1,r2=b[:,0],b[:,1]*d,b[:,2]*d*d
+              if p==3:
+                  return ((1+2*v)*l0+v*l1)*(1-v)**2+((3-2*v)*r0-(1-v)*r1)*v*v
+              x=r0-l0-l1-l2;y=r1-l1-2*l2;z=r2-l2
+              return l0+v*(l1+v*(l2+v*(10*x-4*y+z+v*(-15*x+7*y-2*z+v*(6*x-3*y+z)))))
+          src=Path("phase-span.npz")
+          assert hashlib.sha256(src.read_bytes()).hexdigest()=="65ab160af23204dce93ef93a44ed52a1086a1d1d8655448bf585180f6076ac27"
           with np.load(src,allow_pickle=False) as a:
-              ts,zs,shape=a["times"],a["controls"],tuple(map(int,a["shape"]))
-          assert shape==(84,54,37) and ts[0]==0 and not np.any(zs[0])
+              knots=a["knots"]
+              shape=tuple(map(int,a["shape"]))
+              seed=a["coefficients"]@a["basis"]
+          assert shape==(60,38,27) and not np.any(seed[0])
           A=ap.Atlas(shape,3,.5)
-          C=ap.Atlas(shape,4,.347)
-          basis=CubicSpline(ts,np.eye(len(ts)),axis=0,bc_type="natural")
-          def geometric(t):
-              x,y,q=A.coords
-              assert y[0]==0.
-              jet=pjets(x,y,q,t)
-              P=jet[len(x)+1:]
-              r=y[1:,None,None]
-              P[:,:,2]/=r
-              P[:,:,4]=(P[:,:,4]-P[:,:,2])/r
-              P[:,:,5]=(P[:,:,5]/r+P[:,:,1])/r
-              Z=jet.reshape(-1,6,3)
-              W,p,H=A.W
-              L=np.zeros((len(Z),2,2))
-              L[:,0,0]=W;L[:,1,0]=-p*H;L[:,1,1]=H
-              F=L@Z[:,1:3]
-              S=Z[:,[3,4,4,5]].reshape(-1,2,2,3)
-              E=np.einsum('nij,njkx,nlk->nilx',L,S,L,optimize=True)
-              N=np.cross(F[:,0],F[:,1])
-              N/=np.linalg.norm(N,axis=1)[:,None]
-              B=np.einsum('nijk,nk->nij',E,N)
-              dN=-B@np.linalg.inv(F@tr(F))@F
-              R=np.concatenate([F,N[:,None]],axis=1)
-              dR=np.concatenate([E,dN[:,:,None]],axis=2)
-              return R,dR,B
-          def values(z):
-              return np.stack([P@z[c] for P,c in zip(A.P,A.cols)],axis=-1)
-          def contract(x,m):
-              return np.einsum('nj,njk->nk',x,m)
-          def dcontract(x,m):
-              return np.einsum('nj,nijk->nik',x,m)
-          def coord(t,z):
-              R,dR,_=geometric(t);Ri=np.linalg.inv(R)
-              v=contract(values(z),Ri)
-              d=A.transform(z)
-              dv=(d-dcontract(v,dR))@Ri
-              g=(d+R[:,:2])
-              residual=g@tr(g)-np.eye(2)
-              return np.concatenate([v,dv.reshape(len(d),6),(d@Ri).reshape(len(d),6),
-                                     residual.reshape(len(d),4)],axis=1)
-          gallery=np.stack([coord(t,z) for t,z in zip(ts,zs)])
-          def solve_operators(c):
-              ops=[]
-              for P,u,v in zip(A.P,A.dr,A.dq):
-                  m=(P.T@P+c*(u.T@u+v.T@v)).tocsc()
-                  scale=np.maximum(m.diagonal(),1.e-30)**-.5
-                  diag=sp.diags(scale)
-                  L=splu((diag@m@diag).tocsc(),permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=.0001)
-                  ops.append((scale,L))
-              def solve(p,d=None):
-                  z=[]
-                  for j,((h,L),P,u,v) in enumerate(zip(ops,A.P,A.dr,A.dq)):
-                      f=P.T@p[:,j]
-                      if d is not None:
-                          f+=c*(u.T@d[:,0,j]+v.T@d[:,1,j])
-                      z.append(h*L.solve(h*f))
-                  return np.concatenate(z)
-              return solve
-          h1=solve_operators(1.)
-          normal=solve_operators(2.e-6)
-          def transport(t):
-              b=basis(t)
-              z0=b@zs
-              R,dR,B=geometric(t)
-              coeff=(b@gallery.reshape(len(ts),-1)).reshape(-1,19)
-              v=coeff[:,:3];dv=coeff[:,3:9].reshape(-1,2,3)
-              d=coeff[:,9:15].reshape(-1,2,3)
-              raw=coeff[:,15:].reshape(-1,2,2)
-              p=contract(v,R)
-              w=dv@R+dcontract(v,dR)
-              G=R[:,:2]+w
-              diff=G@tr(G)-np.eye(2)-raw
-              shift=np.sum(diff*B,axis=(1,2))/(2*np.sum(B*B,axis=(1,2))+.01)
-              dz=normal(shift[:,None]*R[:,2])
-              df=h1(p,w)
-              dg=h1(p,d@R)
-              return np.stack([z0,df,dg,df+dz])
-          rows=[];probes=[]
-          knots=[]
-          for t,z in zip(ts,zs):
-              r=transport(t)-z
-              err=float(np.max(abs(r)))
-              print("OLD_KNOT",t,err,flush=True)
-              knots.append([float(t),err])
-              assert np.isfinite(err)
-          # The raw correction can be much bigger than the final residual.
-          # Evaluate every knot and each adjacent open interval, plus uniform times.
-          samples=np.unique(np.r_[np.arange(65)/64,(ts[1:]+ts[:-1])/2,.07736,.833])
-          for t in samples:
-              controls=transport(t)
-              if t in ts: controls[:]=zs[np.flatnonzero(ts==t)[0]]
-              F=C.original(t)
-              def audit(z):
-                  D=C.transform(z)
-                  _,e=ap.result(F+D);k=int(e.argmax())
-                  x,y,q=C.coords;i,j=divmod(k,len(q))
-                  return [float(e[k]*1e6),float(np.linalg.norm(e)*1e6/np.sqrt(len(e))),float(np.linalg.norm(D,axis=(1,2)).max()),
-                          "U" if i<len(x) else "V",float(np.r_[x,y][i]),float(q[j])]
-              row=[audit(z) for z in controls]
-              rows.append([float(t),row]);probes.append(controls)
-              print("TRANSPORT",t,[round(z[0],6) for z in row],flush=True)
-              Path("routed.json").write_text(json.dumps(dict(knots=knots,rows=rows),allow_nan=False))
-          probes=np.array(probes)
+          V=ap.Atlas(shape,4,.397)
+          R=sp.block_diag([P.T@P*.1+u.T@u+v.T@v for P,u,v in zip(A.P,A.dr,A.dq)],format="csc")
+          lambdas=(1.e-5,3.e-7)
+          trace=[];xs=[]
+          for j,t in enumerate(knots):
+              F=A.original(t)+A.transform(seed[j])
+              H,g=A.normal(F,np.ones(len(F)))
+              knotsides=[]
+              for i in [j-1,j]:
+                  if i<0 or i>=len(knots)-1:
+                      knotsides.append(None)
+                      continue
+                  l,r=knots[i:i+2]
+                  slab=int(l>=.25)+int(l>=.75)
+                  a,b,c=differentiated(A,slab,t)
+                  knotsides.append([F,b+A.transform((seed[i+1]-seed[i])/(r-l)),c])
+              sides=[]
+              for k,reg in enumerate(lambdas):
+                  solve=inverse(H+reg*R)
+                  Y=[None if a is None else jacobi(A,t,a,solve) for a in knotsides]
+                  if j==0:Y[0]=Y[1]
+                  if j==len(knots)-1:Y[1]=Y[0]
+                  assert np.max(abs(Y[0][:,0]-Y[1][:,0]))<1.e-13
+                  z=Y[0][:,0]
+                  peaks=[V.report(t,seed[j]+v)['last']['peak'] for v in z]
+                  print("KNOT_JET",j,t,reg,peaks,flush=True)
+                  sides.append(Y)
+                  del solve
+              xs.append(sides)
+              np.savez_compressed("jet-path.npz",knots=knots,base=seed,path=np.array(xs),shape=shape,regularizer=lambdas)
+          path=np.array(xs)
+          def controls(t):
+              j=min(len(knots)-2,np.searchsorted(knots,t,side="right")-1)
+              l,r=knots[j:j+2]
+              h=(t-l)/(r-l)
+              raw=(1-h)*seed[j]+h*seed[j+1]
+              out=[raw]
+              for k in range(len(lambdas)):
+                  for p in [1,3,5]:
+                      out.extend(raw+poly(path[j,k,1],path[j+1,k,0],r-l,h,p))
+              return out
+          def metric(D):
+              a,b=ap.result(D)
+              return [float(b.max()*1e6),float(np.linalg.norm(b)*1e6/np.sqrt(len(b)))]
+          times=np.unique(np.r_[knots,np.arange(257)/256,.07736,.833])
+          for t in times:
+              D=V.original(t)
+              row=[metric(D+V.transform(z)) for z in controls(t)]
+              trace.append([float(t),row])
+              if len(trace)%24==1:print("PROBE",t,[round(x[0],6) for x in row],flush=True)
+              Path("jet-report.json").write_text(json.dumps(dict(trace=trace),allow_nan=False))
           worst=[]
-          for j in range(4):
-              i=max(range(len(rows)),key=lambda i:rows[i][1][j][0])
-              t=float(samples[i]);z=probes[i,j]
-              geo=facts(C.coords,fjet(shape,C.coords,t,z))
-              worst.append([t,rows[i][1][j],geo])
-              print("WORST_CASE",j,worst[-1],flush=True)
-          Path("routed.json").write_text(json.dumps(dict(knots=knots,rows=rows,worst=worst),allow_nan=False))
-          np.savez_compressed("transported.npz",times=samples,controls=probes,shape=shape)
-          TRANSPORT_SOURCE
+          for j in range(len(trace[0][1])):
+              t,e=max(trace,key=lambda row:row[1][j][0])
+              z=controls(t)[j]
+              geom=facts(V.coords,fjet(shape,V.coords,t,z))
+              worst.append([j,t,e[j],geom,V.report(t,z)])
+              print("WORST",j,t,e[j],geom["kappa"],flush=True)
+          Path("jet-report.json").write_text(json.dumps(dict(trace=trace,worst=worst),allow_nan=False))
+          IMPLICIT_WORD
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u transport.py
-          sha256sum angular_panels.py seam_sweep.py physical_jets.py transport.py routed.json transported.npz
+          python -u implicit.py
+          sha256sum angular_panels.py seam_sweep.py physical_jets.py implicit.py jet-report.json jet-path.npz
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-162
+          name: spatial-meridians-163
           path: |
             ${{ runner.temp }}/angular_panels.py
             ${{ runner.temp }}/seam_sweep.py
             ${{ runner.temp }}/physical_jets.py
-            ${{ runner.temp }}/transport.py
-            ${{ runner.temp }}/routed.json
-            ${{ runner.temp }}/transported.npz
+            ${{ runner.temp }}/implicit.py
+            ${{ runner.temp }}/jet-report.json
+            ${{ runner.temp }}/jet-path.npz
