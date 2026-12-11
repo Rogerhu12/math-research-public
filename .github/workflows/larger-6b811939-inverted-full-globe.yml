@@ -108,7 +108,7 @@ jobs:
               if t in (0.,1.):return initial
               P=initial.copy()
               ind=y>.65
-              P[:,ind,:,2]=base(y[ind],q,t,X[:,ind],Y[:,ind],m.raw(y[ind]))
+              if np.any(ind):P[...,2][:,ind,:]=base(y[ind],q,t,X[:,ind],Y[:,ind],m.raw(y[ind]))
               a,b=.73,2.
               v=np.clip((y-a)/(b-a),0,1)
               w=v**3*(10+v*(-15+6*v))
