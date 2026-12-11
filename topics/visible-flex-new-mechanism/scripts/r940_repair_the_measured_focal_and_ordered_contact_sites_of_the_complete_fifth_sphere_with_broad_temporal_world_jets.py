@@ -118,6 +118,10 @@ def main(registered,cylinder,times,r,field,output,retained=None):
                 if len(mapped)>1:raise ValueError('ambiguous measured physical and metric iterate')
                 closed=list(root.rglob('new-joint-physical-and-positive-shear-movie-of-the-complete-fifth-sphere.json'))
                 if len(closed)>1:raise ValueError('ambiguous material movie')
+                moving=list(root.rglob('a-genuinely-variable-initial-ball-and-the-entire-fifth-sphere-movie.json'))
+                if moving:
+                    if len(moving)!=1 or not closed or not mapped:raise ValueError('ambiguous moving initial sphere')
+                    return install_cylindrical_sleeve(registered,r,output,parents+(mapped[0],moving[0]))
                 if closed and mapped:return move_reference_ball(registered,cylinder,r,field,output,parents+(mapped[0],),closed[0])
                 if mapped:return coupled_membrane_material(registered,cylinder,r,field,output,parents+(mapped[0],))
                 return continuous_trial_exchange(registered,cylinder,r,field,output,parents)
@@ -1041,3 +1045,110 @@ def move_reference_ball(registered,cylinder,r,field,output,paths,rejected):
         zz.append(z)
     vv,_=scan(zz,ts2,test);v=np.array(vv);np.savez_compressed(path.parent/'fresh-fixed-initial-pullback-and-two-focal-and-foot-signs.npz',times=ts2,peaks=v)
     print('FRESH FULL GRAM AGAINST THE ATTAINED INITIAL METRIC',v.max(0).tolist(),flush=True)
+
+
+def install_cylindrical_sleeve(registered,r,output,paths):
+    """Replace part of both caps and the central cylinder on the same true 28-layer world."""
+    from r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances import planar_tube_bracket
+    bodies=[json.loads(p.read_text()) for p in paths]
+    if [len(b['accepted_world_layers']) for b in bodies]!=[4,5,6,2,5,6]:raise ValueError('need the attained moving initial pullback')
+    def restore(t,q):
+        z=registered(float(t),q)
+        for b in bodies:
+            for a in b['accepted_world_layers']:z=interpolate_layer(z,t,b['times'],a)
+        return z
+    def grid(n,m,phase):
+        yy,uu=np.meshgrid(np.unique(np.r_[.00042,.0022,.0057,.0109,.0271,.053,.086,.114,.155,.31,.419,.613,.981,.997,
+                           (np.arange(n)+phase)/n]),(np.arange(m)+phase)/m,indexing='ij')
+        return np.vstack((np.c_[yy.ravel(),uu.ravel()],[1.,0.]))
+    def prepare(t,q):
+        u,idx=np.unique(q[:,1],return_inverse=True)
+        rim=restore(t,np.c_[np.zeros(len(u)),u])
+        us=np.arange(217)/217;ring=restore(t,np.c_[0.*us,us])
+        z=restore(t,q);H=float(ring[:,0,2].mean())
+        if H<=0 or np.ptp(ring[:,0,2])>5e-9:raise ValueError(('the protected hard cylinder has changed',H))
+        return z,rim[idx],ring,H
+    def shape(q,data,param):
+        F,rim,ring,H=data
+        if param is None:return F,H
+        a,b,dh,c=param
+        # For positive interpolation weight the competing straight point belongs to the old cylinder.
+        delta=dh*H;v=c*delta/b
+        y=q[:,0];x=np.clip((y-a)/(b-a),0.,1.);w=x**3*(10.-15.*x+6.*x*x)
+        wy=30*x*x*(1.-x)**2/(b-a);wyy=60*x*(1.-x)*(1.-2*x)/(b-a)**2
+        C=np.zeros_like(F);C[:,0]=rim[:,0];C[:,0,2]=H-delta+v*y
+        C[:,1,2]=v;C[:,2,:2]=rim[:,2,:2];C[:,5,:2]=rim[:,5,:2]
+        df=F-C;new=C+w[:,None,None]*df
+        new[:,1]+=wy[:,None]*df[:,0]
+        new[:,3]+=2*wy[:,None]*df[:,1]+wyy[:,None]*df[:,0]
+        new[:,4]+=wy[:,None]*df[:,2]
+        new[y>=b]=F[y>=b]
+        return new,H-delta
+    def gram_and_focal(Z):
+        T=Z[:,1:3];gram=T@T.swapaxes(1,2);N=np.cross(T[:,0],T[:,1]);N/=np.linalg.norm(N,axis=1)[:,None]
+        b=np.einsum('nij,nj->ni',Z[:,3:],N)[:,[0,1,1,2]].reshape(-1,2,2)
+        h=np.linalg.inv(np.linalg.cholesky(gram));focal=r*np.max(abs(np.linalg.eigvalsh(h@b@h.swapaxes(1,2))),axis=1)
+        return gram,h,focal
+    def cylinder_price(q,ring,height):
+        vertex=ring[:,0,:2];T=ring[:,2,:2];n=T[:,::-1]*[1.,-1.];n/=np.linalg.norm(n,axis=1)[:,None]
+        side=np.sign(np.cross(ring[0,1],ring[0,2])[:2]@n[0]);nq=len(q)
+        if side==0:raise ArithmeticError('cap orientation')
+        D=np.zeros((*vertex.shape,0))
+        def price(stack):
+            # The southern test is identical after reflecting both cap and hard cylinder.
+            z=stack[:nq];N=np.cross(z[:,1],z[:,2]);N*=side/np.linalg.norm(N,axis=1)[:,None]
+            records=[]
+            for sign in (-1.,1.):
+                Y=z[:,0]+sign*r*N
+                lo,hi,*_=planar_tube_bracket(Y[:,:2],vertex,n,np.zeros((len(Y),2,0)),D,D)
+                lo+=sign*r;hi+=sign*r;gap=np.maximum.reduce((lo,-hi,np.zeros_like(lo)))
+                score=1.-np.hypot(gap,np.maximum(abs(Y[:,2])-height,0.))/(2*r)
+                j=int(np.argmax(score));records.append((float(score[j]),dict(material=q[j].tolist(),side=sign)))
+            return max(records,key=lambda p:p[0])
+        return price
+    def eval_local(data,q,param):
+        worst=np.zeros(2);where=[None,None];h0=None
+        for t,item in data:
+            Z,h=shape(q,item,param)
+            try:G,inv,f=gram_and_focal(Z)
+            except np.linalg.LinAlgError:return [1e12,1e12],[None,None]
+            if h0 is None:h0=inv
+            e=np.max(abs(np.linalg.eigvalsh(h0@G@h0.swapaxes(1,2))-1.),axis=1)
+            for k,val in enumerate((e,f)):
+                i=int(np.argmax(val))
+                if val[i]>=worst[k]:worst[k]=val[i];where[k]=[t,*q[i].tolist()]
+        return worst.tolist(),where
+    def all_fees(data,q,param):
+        rows=[];where=[];z0=None
+        for t,item in data:
+            z,h=shape(q,item,param)
+            if z0 is None:z0=z
+            a,d=fast_contact(z,z0,r,cylinder_price(q,item[2],h));rows.append([t,*a.tolist()])
+            where.append(dict(focal=q[np.argmax(d['focal'])].tolist(),ordinary=q[np.argmax(d['dscore'])].tolist(),cylinder=d['where']))
+        return rows,where
+    parent=bodies[-1];ts=np.unique(np.r_[parent['times'],parent['tests']]);work=grid(21,45,.427)
+    data=[(float(t),prepare(t,work)) for t in ts];ref=data[0][1][2];g0=np.sum(ref[:,2]**2,axis=1)
+    speed_error=max(float(np.max(abs(np.sum(a[2][:,2]**2,axis=1)/g0-1))) for _,a in data)
+    hspread=np.ptp([a[3] for _,a in data]);seams=[[t,a[3],float(np.min(np.linalg.norm(a[2][:,1],axis=1))),float(np.max(np.linalg.norm(a[2][:,1],axis=1)))] for t,a in data]
+    # Any measured variation of the physical seam height is retained in the new cylinder's axial Gram.
+    form=Path(output)/'true-cylindrical-sleeve-from-the-changed-initial-fifth-sphere.json'
+    result=dict(parent_layers=28,rim_spectrum_sample=speed_error,old_seams=seams,axial_cylinder_relative_error=max(abs((a[3]/data[0][1][3])**2-1) for _,a in data),working=[],full=[])
+    def save():
+        tmp=form.with_suffix('.partial');tmp.write_text(json.dumps(result,separators=(',',':')));tmp.replace(form)
+    save();baseline=eval_local(data,work,None);print('TRUE FIFTH SLEEVE SEAMS',seams[0],hspread,speed_error,'OLD LOCAL',baseline,flush=True)
+    opts=[(a,b,dh,c) for a,b in ((.002,.024),(.005,.045),(.012,.08),(.025,.135),(.045,.205),(.075,.285))
+                       for dh in (.12,.36,.72) for c in (.45,.9,1.)]
+    for p in opts:
+        local,w=eval_local(data,work,p);result['working'].append(dict(parameter=p,peak=local,where=w))
+    def merit(row):
+        e,f=row['peak'];return e+2*max(0.,f-1.)
+    best=sorted(result['working'],key=merit)[:2]
+    for row in [dict(parameter=None),*best]:
+        P=row['parameter'];a,d=all_fees(data,work,P);row=dict(parameter=P,rows=a,where=d)
+        result['full'].append(row);save();print('WHOLE FIFTH SLEEVE AND CHANGED TRUE INITIAL GRAM',P,np.max(np.asarray(a)[:,1:],axis=0),flush=True)
+    test=grid(31,73,.883);tests=np.unique(np.r_[ts,(ts[:-1]+ts[1:])/2,.147,.589,.931])
+    # Keep a single best nonzero world as an explicit candidate, including its independent failed constraints.
+    picked=min(result['full'][1:],key=lambda p:(lambda a:a[0]+2*max(a[1]-1,0)+1.3*max(a[2]-1,0)+2*max(a[3],0))(np.max(np.asarray(p['rows'])[:,1:],axis=0)))
+    fresh=[(float(t),prepare(t,test)) for t in tests];P=picked['parameter']
+    result['selected_explicit_sleeve']=P;result['independent'],result['independent_where']=all_fees(fresh,test,P);save()
+    print('FRESH FIFTH SLEEVE',P,np.max(np.asarray(result['independent'])[:,1:],axis=0),flush=True)
