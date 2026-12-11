@@ -256,3 +256,5 @@
 - [真实拉长两端的卷盘](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#opening-the-two-physical-returns-and-checking-their-shortcuts)改全36弯率与两端长度，12组物体/钟在25相的绕路筛有余.200至1.017。最佳两签2.88856/2.86651，距D预算的双号门仍差.08249，整壳更短路及共同g未证。
 
 - A [实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角加密后总H差1.626e−7；只限初径的定义已贯穿后继，仍需完整共同g与全时管。
+
+- [势范数与有符号旋度积分直接控制完整重配Gram](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)：给定实际Φ、W及腰钟，沿径积分一形式并保真实边界余，固定靶谱为显式2×2矩阵的倒数。含正Jac、全盘单叶、极点修正及其双分量导数；现有离散物仍需逐物定价。

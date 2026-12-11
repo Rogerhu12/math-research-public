@@ -460,3 +460,5 @@
 - [同一双矩滚球的真绕回捷径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-shortcut-on-this-very-same-closed-sphere-excludes-one-ppm)：初两硬标真路<7.332616307、末弦>7.479967877，固定两标任g误>.01989348896。1ppm需压末弦/增长初物路共>.14734。原整管双宏、δE、活动等距鞍局部均有效；小手术不能补，当前已改整弯率与两端长。
 
 - [真实拉长两端的卷盘](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#opening-the-two-physical-returns-and-checking-their-shortcuts)改全36弯率与两端长度，12组物体/钟在25相的绕路筛有余.200至1.017。最佳两签2.88856/2.86651，距D预算的双号门仍差.08249，整壳更短路及共同g未证。
+
+- [势范数与有符号旋度积分直接控制完整重配Gram](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)：给定实际Φ、W及腰钟，沿径积分一形式并保真实边界余，固定靶谱为显式2×2矩阵的倒数。含正Jac、全盘单叶、极点修正及其双分量导数；现有离散物仍需逐物定价。
