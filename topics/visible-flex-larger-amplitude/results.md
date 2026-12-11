@@ -147,3 +147,5 @@
 - [R1992](results/R1992-the-affine-balanced-direction-fails-at-the-waist-and-admits-an-exact-collar-correction.md) The true balanced waist excludes the affine conjugate direction at every interior phase. An arbitrarily small angular C¹ direction correction restores an exact fixed-metric waist collar.
 
 - [R2130](results/R2130-whole-time-polynomial-refinement-at-the-unchanged-initial-metric.md) With the same initial map and metric, three continuous position reconstructions give independent peaks .5660643, .2096763 and .1305493 ppm. A time-polynomial estimate is available on the fixed material grid.
+
+- [R1996](results/R1996-two-physical-metric-rows-on-the-balanced-shoulder-and-the-interior-codazzi-defect.md) Two actual shoulder fits reduce independent Gram peaks to .26788 and .10217. The distinct affine branch has a .23660 half-time Codazzi residual in the interior.
