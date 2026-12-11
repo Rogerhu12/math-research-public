@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e7a7b4c30ce9bcdb4c3986ad8f46fa9d4b7db6a4
+最近读过的提交：408b780cdbd8ff1787f2b610bff1dafaeb7a81ee
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 
 ## 新增数学结论
 
-### R1964：An integral equivariant cofactor at inert study primes with every tame auxiliary allowed
-
-在惯性研究素数，用两变量严格 Selmer 的 μ=0、全部辅助处的局部 Frobenius 和 JLK 的奇异高度一整单位下降，得到原完整椭圆单位的等变余子式。异常辅助、多轴及辅助幂均保原增广 I^r 和首可能项的有限主部整除。[完整证明](results/R1964-an-integral-equivariant-cofactor-at-inert-study-primes-with-every-tame-auxiliary-allowed.md)。
-
 ### R1965：A composite Jacobi angle on one full CM division group and its exact values on Lang maps
 
 构造满 CM 除子群上的 p 阶 Jacobi 角，计算所有圆分乘积、Fermat 商、弦与等差和的角值。在惯性研究射线上，保留全部 648 旧标记的 Lang 范数精确乘以一个增广一阶因子；普通研究素数的两个实际 Frobenius 在同一商上的角值之和为 1。[完整证明](results/R1965-a-composite-jacobi-angle-on-one-full-cm-division-group-and-its-exact-values-on-lang-maps.md)。
@@ -36,3 +32,7 @@
 ### R1968：Four fixed quadratic twists give every remaining old two-adic translation of the original point family
 
 固定四twist精确点恒等式含Gauss系数、清分母、aux相位χ_d(n)、原ringclass域及显式3-isogeny，旧2端branch与Weil determinant同步。另由E在2 tame付非空cyclotomic coset，j=(1,1,0)使原E即可逐组件隔离U/U6六个单字符，给真实C或M_r的加权迹。最终Galois对角非零仍待证明。[完整证明](results/R1968-four-fixed-quadratic-twists-give-every-remaining-old-two-adic-translation-of-the-original-point-family.md)。
+
+### R1969：The everywhere integral marked 1-motive that reads the original tame pairing and its whole flat Selmer group
+
+对原六个分支点取唯一处处紧的半阿贝尔提升，逐好素处计算碰合交数并用共轭消去余项，得到原 tame 系数的无误差公式。一个固定整模型在所有充分大研究素数的每个有限平坦层上恰给通常 Tate–Shafarevich 群的对应主部。[完整证明](results/R1969-the-everywhere-integral-marked-one-motive-that-reads-the-original-tame-pairing-and-its-whole-flat-selmer-group.md)。

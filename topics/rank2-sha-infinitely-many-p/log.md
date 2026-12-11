@@ -69,3 +69,5 @@
 2026-12-11 07:09:23 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1967。六个原分支点的固定半阿贝尔提升给出真实十维整商及各层对称 Kummer 矩阵。复乘投影把原 tame 系数精确分成固定乘法数与两原点的一项半阿贝尔配对。
 
 2026-12-11 07:17:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1968。固定四twist精确点恒等式含Gauss系数、清分母、aux相位χ_d(n)、原ringclass域及显式3-isogeny，旧2端branch与Weil determinant同步。另由E在2 tame付非空cyclotomic coset，j=(1,1,0)使原E即可逐组件隔离U/U6六个单字符，给真实C或M_r的加权迹。最终Galois对角非零仍待证明。
+
+2026-12-11 07:27:01 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1969。对原六个分支点取唯一处处紧的半阿贝尔提升，逐好素处计算碰合交数并用共轭消去余项，得到原 tame 系数的无误差公式。一个固定整模型在所有充分大研究素数的每个有限平坦层上恰给通常 Tate–Shafarevich 群的对应主部。
