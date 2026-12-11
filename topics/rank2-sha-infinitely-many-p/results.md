@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1842（Two inert logarithms and one linear harmonic polynomial on both study-prime lattices）**。两个惰性辅助素数的完整混合对数给同一线性调和式，两个互补格的权二分之五的检验逐层互换并保留精确的指标整除。[完整证明](results/R1842-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)。
+
 - **R1841（One rational Hurwitz series whose complex primitive residues read the usual primary groups at split and inert primes）**。同一条有理 Hurwitz 级数在两型素数的复本原径向留数极限读出原通常主部有限性。原双倍指标比同时消去插值的指数因子。[完整证明](results/R1841-one-rational-hurwitz-series-whose-complex-primitive-residues-read-the-usual-primary-groups-at-split-and-inert-primes.md)。
 
 - **R1840（The inert Euler ratio of the original Hermite integers and its primitive radial residues）**。真实惯性 Euler 比值在原 Fock 级数上的本原素数幂径向留数严格为负，给出主项和其他素数的统一误差。[完整证明](results/R1840-the-inert-euler-ratio-of-the-original-hermite-integers-and-its-primitive-radial-residues.md)。

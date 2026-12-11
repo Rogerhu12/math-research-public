@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：36af3e5f13ff1eb0d382e08b8681c6ae19662e34
+最近读过的提交：6876222c7235c909435f243023093706391a0ac6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1838：The global inert Frobenius primitive in the original factorial content lattice
-
-全惯性 Euler 积分回到原阶乘整格，平方返回原四次积分时无额外二项式整除损失，并有严格较大的误差半径。[完整证明](results/R1838-the-global-inert-frobenius-primitive-in-the-original-factorial-content-lattice.md)。
-
 ### R1839：The common Gauss factor and the even time projection in the full inert heat return
 
 同一固定标记的有限域 Gauss 和及全部提升给出原热核各角的精确特征值。取偶部同时分出平凡角的全部 Taylor 阶。[完整证明](results/R1839-the-common-gauss-factor-and-the-even-time-projection-in-the-full-inert-heat-return.md)。
@@ -39,3 +35,7 @@
 ### R1841：One rational Hurwitz series whose complex primitive residues read the usual primary groups at split and inert primes
 
 同一条有理 Hurwitz 级数在两型素数的复本原径向留数极限读出原通常主部有限性。原双倍指标比同时消去插值的指数因子。[完整证明](results/R1841-one-rational-hurwitz-series-whose-complex-primitive-residues-read-the-usual-primary-groups-at-split-and-inert-primes.md)。
+
+### R1842：Two inert logarithms and one linear harmonic polynomial on both study-prime lattices
+
+两个惰性辅助素数的完整混合对数给同一线性调和式，两个互补格的权二分之五的检验逐层互换并保留精确的指标整除。[完整证明](results/R1842-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)。
