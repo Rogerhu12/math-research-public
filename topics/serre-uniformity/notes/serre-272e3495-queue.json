@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-uniform-saving-for-all-outside-inertia-by-summing-the-split-isogeny-kernels",
+  "summary": "用许多互素循环同源商同时逼近多个高斯 CM 目标，证明实际外型阶四分歧的全指数总和 W_out≪H exp(−c√log p/loglog p)。不再要求 H/(p log p) 趋于无穷。每个辅助分裂素数的两条稳定核都回到同一批目标，损失与增益已对实际标架逐项核算。",
+  "gap": "统一的次线性分歧界尚不排除违反弱 Szpiro 界的序列。须把同一序列在所有高度上的导子和根基限制转化成无条件矛盾。",
+  "more": "推导无高度假设的三元组和扭曲导子界，检查多导子放大在更一般加权族上的极限与能否控制实际原点。",
+  "msg": "save a growing factor on all outside inertia at every height by summing split isogeny kernels"
+ }
+]
