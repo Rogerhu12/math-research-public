@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-419]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-419
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","ab08eb0517bf6abff5a02c8e18da99858fc8de98","7ab300cb2a99e2c0ac40d7101c6f71109b103916","Preserve the complete central material metric before both shoulder solves"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2074,"message":"Prove the common tube and 22.75 ppm operator bound for a single macroscopic motion","entry":"[R2074](results/R2074-a-uniform-operator-bound-on-the-thick-degree-twelve-closed-motion.md) On one embedded movie D0 < 3.3055, reach ≥ .33055, material > .6649, image > .10725 and operator error ≤ 22.75 ppm everywhere. A rational witness excludes 1 ppm.","log":"Used full hull run 48791218851 and independent Gram run 48792008772 on the same state. The first tube run left 721 leaf failures on three disk blocks. Run 48794009661 tightened the initial diameter on the full face and verified just those three geometry roots with the adjusted radius. All passed. The fixed reference still misses one ppm.","files":[{"path":"results/R2074-a-uniform-operator-bound-on-the-thick-degree-twelve-closed-motion.md","body":"# R2074. A uniform 22.75 ppm operator bound and macroscopic displacements on a thick closed motion\n\n**Computer-assisted proof.** A strongly spatially $C^2$ motion of the closed sphere with the independent spatial half-turn satisfies\n$$\n      (1-\\epsilon)g_0\\le g_t\\le(1+\\epsilon)g_0,\\qquad\n      \\epsilon=22.75\\cdot10^{-6}\n$$\nfor all times on the whole domain. It has $D_0<3.3055$, $\\delta_{\\rm mat}>.6649$ and $\\delta_E>.10725$. The same sphere is embedded at every time with\n$$\n          \\inf_t\\operatorname{reach}(P_t)\\ge .33055>.1D_0 .\n$ This specific state fails one ppm even with a new reference.\n\n## The precise motion\n\nStart with [R2042](R2042-a-half-turn-projection-of-the-full-rational-film.md) section 3, the degree-twelve numerator with all 118 updates. Use [body.py](../scripts/r2074/body.py) to emit the complete producer, in the environment of [R2046](R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md) with R2042 dependencies. Run 48791218851 at ee3c7233d2cb9fae022b1572cd9d4ac7adf87143, SECTION 0. The input archive 16522564566 and SHA256 are recorded in R2042.\n\nTake 216 and 120 end-biased shoulder and disk cells with the R2030 rule. Extract knot positions and first and second radial derivatives by the 64-point transform through angular order 19. Enforce the zero coefficients exactly, including all even horizontal and odd vertical harmonics. Use R2046's positive time conversion in degree twelve with the original degree-six denominator. The computed weights lie between .52 and 4.84. Use the resulting stored binary64 controls as exact, and define the shoulder rim by the exact two chain rules from the disk. All matching arguments of R2046 apply, with the additional independent rotation by $\\pi$ about the vertical axis. Reflection in the waist plane gives the southern half. The two vertical mirrors reduce the angle to a quarter circle.\n\nThe uncommitted ZIP 16525856326 has SHA256 1aa57e33078bff564783240c0984ae06400d641ffe00ebb2ace451dcd38a1cc3. Its exact motion file has SHA256 b15a16bfebabcf4e832f907b206fd016a4f6b299226161e4e41b3543c21befba. The new scripts in this result output source text to be run as coupled.py.\n\n## Relative form and immersion\n\nUse [operator.py](../scripts/r2074/operator.py), run 48792008772 at 044118e5fbc4c4bcc818c451aac0c333e733823c, SECTION 0. It located the unique input by run and artifact name, verified the ZIP digest and returned the same inner digest. Apply [R2050](R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md) with Gram time degree 24. The angular grid now has 4096 points, of which 1025 are needed. At each radial control index use the same trace upper bound $T$ as there, and test with the shift\n$$\n          .00043(50\\cdot10^{-6})T+6\\cdot10^{-9}.\n$$\nAt the start of each radial cell try 52 units of .25 ppm. If either sign fails after at most six time splits, increase the integer by one and restart that angle and radial control. Earlier successes remain valid since adding the two signed inequalities already proves positive definiteness of that initial control at that angle. The shift does not depend on the trial. Failure at 200 units would stop the cell and set a flag.\n\nAll 336 cells passed, with 11,197,648 visits including retries and parents, maximum depth six, no flag and largest integer 91. The largest initial trace was below 9.094. For the angular extension use $\\sec(38\\pi/4096)-1<.00043$. The stored shift exceeds the required one for any passed trial. Both signs thus hold strictly at all angles at the final common tolerance, by the midpoint argument of R2050. Adding them and taking the positive radial combination proves initial immersion on both charts, including in the limiting polar frame. The lower relative bound proves immersion at all times.\n\nFor the arithmetic allowances, use the same checks as in R2050 on coefficient sums, component magnitudes, trigonometric conversion and radial denominators. Twenty terms instead of fifteen still fit the 50-step dot product allowance. The convolution now has at most 104 ordered terms per control, with at most 13 terms in either normalization sum, within the 300-step estimate. Initial time weights of the Gram have relative error below $40u$, with $u=2^{-53}$. Each scalar pair average incurs just one rounding from addition since division by two is exact in this range. At step $l$ the relative weight error is at most $(41+1.01l)u$. Including division and addition of normalized products, use $(95+2.1l)u$ for each term's error relative to its multiplier times the maximum coordinate magnitude. Thus even for 144 stages the entry allowance is\n$$\n      4\\cdot10^{-11}+433u\\sum_{l=0}^{143}(95+2.1l)<1.8\\cdot10^{-9}.\n$$\nThe exact norm of the perturbation of the signed matrix is bounded by twice the maximum entry error, including the additional original reference error below $5\\cdot10^{-11}$. The remaining scalar rounding and positivity tests are covered as in R2050 by the reserve $6\\cdot10^{-9}$.\n\nUncommitted block report ZIP 16525737408, SHA256 b6954d08343067ce7479e28772222b0bfb0819ef6ec0c22209a7fb6b6111afb4.\n\n## Initial face and witnesses\n\nThe producer uses the R2046 hull test on this state with $(\\rho,k)=(.3312,3.019)$ and initial radius threshold 1.6556. The angular conversion uses exponents $19\\pm m$, with denominator $(1+u^2)^{19}$ on the eight subintervals. All but three of 2688 starting blocks passed. The only unresolved blocks are on the disk at radial indices 113, 114 and 115, angular index 2. The initial face bound from this calculation therefore holds outside those three blocks. The whole initial bound in the statement additionally requires the following observation.\n\nAt time zero, even on the exceptional blocks, it suffices to check the norm of initial-face controls independently of the second-derivative test. Use [the local test](../scripts/r2074/local.py) with the same exact motion file. Native run 48794009661 at 2b082900820a6cd518ce3b6a634ffde6b13398c0, SECTION 0. This checks the initial face on **every** block with sharper radius 1.65275, and treats just the three unresolved blocks for the all-time geometry. There are 2689 initial-face leaves, maximum depth one. The largest control radius is below 1.652743.\n\nFor all blocks retain the weighted support threshold .3312. On the three exceptional blocks relax just the curvature bound to 3.0252. The original 721 unresolved leaves are replaced by fresh trees from these three roots. In increasing radial order the new trees have 14, 24, 13 leaves, depths 9, 10, 8 and zero unresolved nodes. On the original passed blocks the determinant lower tests exceed .04053 and $1.62\\cdot10^{-7}$, and the support surplus exceeds .000185. The three new trees have corresponding lower tests exceeding 4.77, .23 and .735. Maximum squared tilt is below .245 throughout. The support condition decreases monotonically with the radius required of the tube. Thus [R2034](R2034-a-convex-full-jet-test-for-the-moving-normal-tube.md) applies with **tube** radius .33055 since $.33055(3.0252)<1$. The larger support threshold alone is not a reach estimate. On the waist the original smaller curvature bound 3.019 applies.\n\nUse the arithmetic proof of R2046 with the following changes. The angular order gives 20-term products with sum of absolute values below 8001. Allowing 50 rounding steps per path plus input divisions gives initial absolute error below $5\\cdot10^{-11}$. Every starting coordinate has modulus below 100, and the joint positive weights are checked between $10^{-12}$ and $10^8$. Even using $18\\cdot38=684$ successive averages, the bound\n$$\n  5\\cdot10^{-11}+101u\\sum_{l=0}^{683}(35+5l)<4\\cdot10^{-8}\n$$\nfits the enlarged coordinate allowance. For the independent initial-face split the code averages weighted products directly, increasing the allowance per stage by at most $5(101)u$. At most 38 such stages occur. The reserve $4\\cdot10^{-7}$ in radius covers the Euclidean norm perturbation and final norm evaluation. The unchanged vertex tests use the original interval enlargements. No timing or geometry calculation on a different set of controls enters the inequalities.\n\nLocal report ZIP 16526858886, SHA256 01868d415d438f16e142a28cc5b793f6d0c44c7724aa491024c6f301c34bf82d.\n\nThe exact cardinal-angle rational test in the operator script gives the two radii at the waist label zero respectively above 1.3699 and below .7050. The final point at shoulder knot 189 and angle $\\pi/2$ has squared norm approximately 3.22643 and strictly above $1.76^2$. Use central antipodes, the two-label triangle inequality and half the diameter difference as in R2046. At knot 116 and angle $\\pi/2$, the R2050 rational endpoint ratio for squared radial lengths exceeds $10^{-6}$ (about $3.75627\\cdot10^{-6}$). Thus one ppm is impossible for this fixed motion.\n"},{"path":"scripts/r2074/body.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r2042/source.py\"\nif base.name==\"material.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\nsrc+=\"\\n\"+(base.parent.parent/\"r2046/enclose.py\").read_text()\na=src.split(\"\\n\")\nedit=[\n    [0,408],\n    [700,724],\n    \"    # The finite object has quintic positions. Every knot stores common position,\\n    # radial derivative and second derivative in the physical radius.\\n    a,s,paid=[16522564566,\\\"e572ac868fe406e6b76b36a62458e3f48b496d7c6a77046eefe04f2f3783e916\\\",118]\\n    archive=get_file(a,s)\\n    with np.load(io.BytesIO(archive.read('coupled-state.npz')),allow_pickle=False) as data:\\n        assert data['paid']==paid\\n        ts=data['ts'];vec=data['controls'];D,M,K,*_=data['config']\\n        npar=int(data['npar'])\\n        w=vec[:-npar].reshape(len(ts),-1);p=vec[-npar:]\\n    nx,ny=216,120\\n    # End-biased cells also keep a positive lower limit on knot spacing.\\n    def points(n,r):\\n        v=np.linspace(0.,1.,n+1)\\n        return (v-.58*np.sin(2*np.pi*v)/(2*np.pi))*r\\n    x=points(nx,X);y=points(ny,1.)\\n    L=position_space(D,M,K)\\n    q=2*np.pi*np.arange(64)/64\\n    raw=[]\\n    for t,z in zip(ts,w):\\n        A,_=fulljet(x,y,q,L,z,t,D,K)\\n        B=np.fft.rfft(A[:,:,[0,1,3]],axis=1)[:,:M+1]/len(q)\\n        C=B.real.copy();C[...,1]=-B[...,1].imag;C[:,1:]*=2;C[:,0,:,1]=0\\n        raw.append(C.transpose(0,2,1,3))\\n    Z=np.array(raw)\\n    U=Z[:,:nx+1].copy();V=Z[:,nx+1:].copy()\\n    U[:,0,0,::2]=0;U[:,0,2,::2]=0;U[:,0,1,1::2]=0\\n    for l in range(3):\\n        for m in range(M+1):\\n            if l<m or (l-m)%2:V[:,0,l,m]=0\\n    u,up,*_=geom.state(1.);rx=-u*geom.R;rxx=(u*u-up)*geom.R\\n    U[:,-1,0]=V[:,-1,0];U[:,-1,1]=rx*V[:,-1,1];U[:,-1,2]=rx**2*V[:,-1,2]+rxx*V[:,-1,1]\\n    change=np.max(abs(np.concatenate((U,V),axis=1)-Z),axis=(0,1,3,4))\\n    y=y*geom.R\\n    seam=np.array([rx,rxx])\\n    print('DEFECT',change.tolist(),flush=True)\\n    u,v=U,V\\n    for J in (u,v):\\n        J[:,:,:,::2,:2]=0\\n        J[:,:,:,1::2,2]=0\\n    assert len(ts)==13 and len(p)==6 and ts[0]==0 and ts[-1]==1\",\n    [730,733],\n    \"    L=np.linalg.solve(basis(12),np.diag(d))\",\n    [734,737],\n    \"        Z=((L/weights[:,None])@P.reshape(13,-1)).reshape(P.shape)\",\n    [738,746],\n    \"            j=np.arange(20)*a\",\n    [747,759],\n    \"        for m in range(20):\\n            y=[(1,0)]\\n            for h in range(38):\\n                z=[(0,0)]*(len(y)+1);sign=1 if h<19+m else -1\",\n    [763,772],\n    \"        w=np.array([d/(comb(38,i)*n**38) for i,d in enumerate(D)])\\n        for sign in (1,):\\n            m=np.arange(20);f=np.array(A).T*(sign**m);g=np.array(B).T*(sign**(m+1))\",\n    [775,789],\n    \"def finite_radial(grid,body,j,disk,V,seam):\",\n    [790,795],\n    \"    coeff=np.empty((13,deg+1,6,3,20))\\n    rx,rxx=map(exact,seam)\\n    for t in range(13):\\n        for m in range(20):\",\n    [799,844],\n    \"    Net(int m,int a=39,int r=6){\",\n    [845,855],\n    \"            double w[39][19];\",\n    [856,876],\n    \"constexpr double rho=.3312,K=3.019;\",\n    [877,935],\n    \"        constexpr double eps=4.e-8;\",\n    [936,940],\n    \"            if(!(r.hi()<1.6556*1.6556-1.e-10))return false;\",\n    [941,988],\n    \"    if(depth>=18 || s.tries>3200){s.miss++;return;}\",\n    [989,996],\n    \"    Net q(13,39,r);\",\n    [997,1018],\n    \"        for j in range(len(r)-1):\\n            u,w=finite_radial(r,pos,j,side,V,seam)\\n            A=np.empty((13,39,len(w),19))\",\n    [1021,1040]\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"},{"path":"scripts/r2074/operator.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r2046/gram.py\"\nif base.name==\"gram.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\na=src.split(\"\\n\")\nedit=[\n    [0,25],\n    \"    req=urllib.request.Request(\\\"https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs/48791218851/artifacts\\\",headers={\\\"Authorization\\\":\\\"Bearer \\\"+os.environ[\\\"GH_TOKEN\\\"]})\\n    with urllib.request.urlopen(req,timeout=120) as resp:\\n        obj=json.load(resp)\\n    item,=[u for u in obj[\\\"artifacts\\\"] if u[\\\"name\\\"]==\\\"coupled-complete-cap-twelve-0\\\"]\\n    a=item[\\\"id\\\"];s=item[\\\"digest\\\"].split(\\\":\\\")[-1]\\n    print(\\\"UNIQUE_INPUT\\\",a,s,flush=True)\\n    z=get_file(a,s).read(\\\"coupled-state.npz\\\")\\n    print(\\\"INNER\\\",hashlib.sha256(z).hexdigest(),flush=True)\",\n    [28,33],\n    \"        return sum(sum(exact(row[m,k])*j[(a*m-int(k==1))%4] for m in range(20))**2 for k in range(3))\\n    assert sq(U[0,0,0],0)>Q(13699,10000)**2\\n    assert sq(U[-1,0,0],0)<Q(7050,10000)**2\\n    i,dist=max(((i,sq(U[-1,i,0],1)) for i in range(len(U[0])-1)),key=lambda p:p[1])\\n    assert dist>Q(17600,10000)**2\",\n    [38,54],\n    \"    ids=np.outer(np.arange(n//4+1),np.arange(20))%n\",\n    [55,73],\n    \"    coeff=np.empty((13,deg+1,6,3,20))\\n    rx,rxx=map(exact,seam)\\n    for t in range(13):\\n        for m in range(20):\",\n    [77,116],\n    \"double eps=.000013;\",\n    [117,124],\n    \"    for(int i=0;i<=24;i++){\",\n    [125,129],\n    \"    if(lev==6){st.miss++;return;}\\n    M x[25],y[25],v[25];double a[25],b[25],u[25];\\n    copy_n(z,25,v);copy_n(w,25,u);\\n    for(int i=0;i<=24;i++){\\n        x[i]=v[0];y[24-i]=v[24-i];a[i]=u[0];b[24-i]=u[24-i];\\n        for(int j=0;j<24-i;j++){\",\n    [135,140],\n    \"    check(x,a,ref,gap,lev+1,st);if(st.miss==0)check(y,b,ref,gap,lev+1,st);\",\n    [141,144],\n    \"    double t[13],r[8],u[25]={},v[15]={};\\n    for(int i=0;i<13;i++)t[i]=choose(12,i)*wt[i];\\n    for(int i=0;i<n;i++)r[i]=choose(n-1,i)*wr[i];\\n    for(int i=0;i<13;i++)for(int j=0;j<13;j++)u[i+j]+=t[i]*t[j];\\n    for(int i=0;i<n;i++)for(int j=0;j<n;j++)v[i+j]+=r[i]*r[j];\\n    double wc[25];\\n    for(int i=0;i<25;i++)wc[i]=u[i]/choose(24,i);\\n    auto H=new M[nq][15][25]();\\n    Stats st;int units=52;eps=.25e-6*units;\\n    for(int k=0;k<nq;k++){\\n        for(int i=0;i<13;i++)for(int j=0;j<13;j++){\\n            double wt0=t[i]*t[j]/u[i+j];\\n            for(int a=0;a<n;a++)for(int b=0;b<n;b++){\\n                const double *x=data+((k*13+i)*n+a)*6,*y=data+((k*13+j)*n+b)*6;\",\n    [158,168],\n    \"        double gap=50.e-6*(top+1.e-6)*.00043+6.e-9;\\n        st.gap=min(st.gap,gap);\\n        for(int k=0;k<nq;k++){\\n            for(;;){\\n                st.miss=0;\\n                check(H[k][h],wc,H[k][h][0],gap,0,st);\\n                if(!st.miss)break;\\n                if(units>=200){st.flip=1;break;}\\n                units++;eps=.25e-6*units;\\n            }\\n            if(st.flip)break;\",\n    [173,177],\n    \"    out[0]=st.miss;out[1]=st.nodes;out[2]=st.depth;out[3]=st.rad;out[4]=st.gap;out[5]=st.flip;out[6]=units;\",\n    [178,192],\n    \"    f,g=trigs(4096)\\n    results=[];count=0\\n    for side,(r,pos) in enumerate(((x,U),(y,V))):\\n        for j in range(0,len(r)-1):\\n            u,w=radial(r,pos,j,side,V,seam)\\n            A=np.empty((len(f),13,len(w),2,3))\",\n    [198,203],\n    \"                    A[:,:,:,i,k]=(h@u[:,:,1+i,k].reshape(-1,20).T).reshape(len(f),13,len(w))\\n            assert np.max(abs(A))<12\\n            a=np.empty(7);fn(A,len(f),len(w),wt,w,a)\",\n    [206,218]\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"},{"path":"scripts/r2074/local.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r2074/body.py\"\nif base.name==\"material.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\na=src.split(\"\\n\")\nedit=[\n    [408,431],\n    \"\\ndef loadbody():\\n    a,s,_=[16525856326,\\\"1aa57e33078bff564783240c0984ae06400d641ffe00ebb2ace451dcd38a1cc3\\\",2688]\\n    z=get_file(a,s).read(\\\"coupled-state.npz\\\")\\n    assert hashlib.sha256(z).hexdigest()==\\\"b15a16bfebabcf4e832f907b206fd016a4f6b299226161e4e41b3543c21befba\\\"\\n    with np.load(io.BytesIO(z),allow_pickle=False) as f:\\n        return tuple(np.ascontiguousarray(f[k]) for k in [\\\"x\\\",\\\"y\\\",\\\"U\\\",\\\"V\\\",\\\"wt\\\",\\\"seam\\\"])\",\n    [496,618],\n    \"constexpr double rho=.3312;double K=3.0252;double peak;\",\n    [619,730],\n    \"    if(depth>=18 || s.tries>3500){\\n        for(int i:{0,Q.len[0]-1})for(int j:{0,Q.len[1]-1})for(int k:{0,Q.len[2]-1}){\\n            const double*p=Q[i*Q.stride[0]+j*Q.stride[1]+k];\\n            V a=pos(p,1),b=pos(p,2),n=cross(a,b);\\n            double d=sq(n);n=n*(1/sqrt(d));\\n            double A=dot(n,pos(p,3)),B=dot(n,pos(p,4)),C=dot(n,pos(p,5));\\n            double H=.5*(A*sq(b)-2*B*dot(a,b)+C*sq(a))/d;\\n            peak=max(peak,abs(H)+sqrt(max(0.,H*H-(A*C-B*B)/d)));\\n        }\\n        s.miss++;return;\\n    }\",\n    [731,737],\n    \"extern \\\"C\\\" void apply(double *data,int r,double *out,double bound){\\n    K=bound;peak=0;\",\n    [738,743],\n    \"    copy_n(s.m,13,out);out[13]=peak;\",\n    [744,748],\n    \"\\ndef radius(A,lev=0):\\n    R=np.linalg.norm(A[:,:,:3],axis=-1).max()\\n    if R<1.65275-4.e-7 or lev==14:return (R,lev,1)\\n    vertical=np.linalg.norm(A[0,:,:3]-A[-1,:,:3],axis=-1).max()\\n    radial=np.linalg.norm(A[:,0,:3]-A[:,-1,:3],axis=-1).max()\\n    axis=int(vertical<radial)\\n    Q=A.swapaxes(axis,0).copy()\\n    L=np.empty_like(Q);R=np.empty_like(Q)\\n    for j in range(len(Q)):\\n        L[j]=Q[0];R[-j-1]=Q[-1]\\n        if len(Q)==1:break\\n        a,b=Q[:-1,:,18:],Q[1:,:,18:]\\n        new=(a*Q[:-1]+b*Q[1:])/(a+b)\\n        new[:,:,18:]=(a+b)/2;Q=new\\n    x=radius(L,lev+1);y=radius(R,lev+1)\\n    return (max(x[0],y[0]),max(x[1],y[1]),x[2]+y[2])\",\n    [747,754],\n    \"    fn.argtypes=[pt,ctypes.c_int,pt,ctypes.c_double];fn.restype=None\\n    x,y,U,V,wt,seam=loadbody()\\n    radii=[]\",\n    [757,770],\n    \"                value=radius(A[0])\\n                radii.append([side,j,l,*value])\\n                if side and 113<=j<=115 and l==2:\\n                    for bound in [3.0252,3.036,3.12]:\\n                        a=np.empty(14);fn(A,len(w),a,bound)\\n                        results.append([side,j,l,bound,a.tolist()])\\n                        print('LOCAL',results[-1],flush=True)\\n                        if a[11]==0:break\\n    print(\\\"INITIAL\\\",max(radii,key=lambda x:x[3]),max(x[4] for x in radii),sum(x[5] for x in radii),flush=True)\\n    path=Path(\\\"coupled-report.json\\\")\\n    path.write_text(json.dumps(dict(bounds=results,radii=radii)))\\n    print('FINISHED_COUPLED',len(radii),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)\\nif __name__=='__main__':main()\\n\"\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
