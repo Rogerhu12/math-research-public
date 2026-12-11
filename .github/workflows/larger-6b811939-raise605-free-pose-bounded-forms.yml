@@ -1,0 +1,314 @@
+name: Develop bounded shape operators and recover both physical disk poses
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-raise605-free-pose-bounded-forms.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Develop bounded shape operators and recover both physical disk poses ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["arc","long"]
+    env:
+      VOLT_WORD: ${{ matrix.word }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=7accfd2d5d9bb267aeda2d1941066f744969c1c0
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the original completed raised Cartesian controls
+        uses: actions/download-artifact@v4
+        with:
+          name: raised-open-chamber-${{ matrix.word }}-48740765595
+          run-id: 48740765595
+          repository: Rogerhu12/math-research-public
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cart
+      - name: Read the completed original two-front controls
+        uses: actions/download-artifact@v4
+        with:
+          name: raised-two-fronts-${{ matrix.word }}-48744551866
+          run-id: 48744551866
+          repository: Rogerhu12/math-research-public
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/front
+      - name: Read the two completed oblique common metrics
+        uses: actions/download-artifact@v4
+        with:
+          name: raised-both-ports-bernstein-${{ matrix.word }}-48748194223
+          run-id: 48748194223
+          repository: Rogerhu12/math-research-public
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/bern
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          rev=848bc9bec1d5be3cdc9501406a3f5a63adc709a8
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/physical-reference" show "$rev:.github/workflows/larger-6b811939-raise605-two-ended-chamber.yml" > previous-source.yml
+          python - <<'RESTORE'
+          import re
+          from pathlib import Path
+          import hashlib
+          s=Path('previous-source.yml').read_text()
+          mark=' '*10
+          for name,tag in [('four_turn_rim.py','TRUE_RIM'),('star_port_geometry.py','TRUE_GEOMETRY'),('raised_chamber.py','RAISED_CHAMBER_WORD')]:
+              lines=s.split(mark+'cat > '+name+" <<'"+tag+"'\n",1)[1].split('\n'+mark+tag+'\n',1)[0].splitlines()
+              if not all(x.startswith(mark) for x in lines):raise ValueError('literal indentation')
+              data=('\n'.join(x[10:] for x in lines)+'\n').encode()
+              Path(name).write_bytes(data)
+          RESTORE
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          test "$(git hash-object raised_chamber.py)" = 760abf7f966a263ed9433089eb50388e734a9ec0
+          prevrev=63ef384803b07e07be73be1da63dffcc848b3844
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$prevrev"
+          git -C "$RUNNER_TEMP/physical-reference" show "$prevrev:.github/workflows/larger-6b811939-raise605-two-geodesic-fronts.yml" > front-source.yml
+          python - <<'PREVFRONT'
+          from pathlib import Path
+          mark=' '*10
+          text=Path('front-source.yml').read_text()
+          lines=text.split(mark+"cat > two_fronts.py <<'TWO_FRONTS_WORD'\n",1)[1].split('\n'+mark+'TWO_FRONTS_WORD\n',1)[0].splitlines()
+          if not all(x.startswith(mark) for x in lines):raise ValueError('front literal indentation')
+          Path('two_fronts.py').write_bytes(('\n'.join(x[10:] for x in lines)+'\n').encode())
+          PREVFRONT
+          test "$(git hash-object two_fronts.py)" = 86708b3cac08695d71ce43795e5c0a11422b1a1b
+          oldrev=b99b682cfd6a9694e161e3dd316b06dc6a0b9430
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$oldrev"
+          git -C "$RUNNER_TEMP/physical-reference" show "$oldrev:.github/workflows/larger-6b811939-raise605-oblique-bernstein-saddle.yml" > bernstein-source.yml
+          python - <<'BERN_SOURCE'
+          from pathlib import Path
+          mark=' '*10
+          s=Path('bernstein-source.yml').read_text()
+          a=s.split(mark+"cat > volterra.py <<'VOLTER_WORD'\n",1)[1].split('\n'+mark+'VOLTER_WORD\n',1)[0].splitlines()
+          if not all(x.startswith(mark) for x in a):raise ValueError('Bernstein literal indentation')
+          Path('volterra.py').write_bytes(('\n'.join(x[10:] for x in a)+'\n').encode())
+          BERN_SOURCE
+          test "$(git hash-object volterra.py)" = b2576369b33dd0a17a77051f261d1877d982467f
+          cat > poses.py <<'POSES_WORD'
+          """Bounded real shape operators and rigid-pose elimination on the full oblique saddle sphere."""
+          import os,hashlib,json
+          from pathlib import Path
+          import numpy as np
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          import volterra as base
+          from volterra import g,old,prev,D,norm,unit,hi
+          HASH={'arc':'42e255e0daa6d79538ab0b35cf18982addb5f29f9d380bb28c00b3c4e81d61c1',
+                'long':'2a4a5fc51d7146dff2e76fac35944354e857ad5a419b519b1c481a22d1e7546e'}
+          
+          class Shapes(base.Metric):
+              def __init__(self,word,oldx,frontx,prior,nt,nq,n):
+                  super().__init__(word,oldx,frontx,nt,nq,n)
+                  self.prior=prior
+                  self.pose_read=jax.jit(self.pose_audit)
+                  gamma=-np.arcsin(.7)+(np.pi/2+np.arcsin(.7))*self.t
+                  k=np.sin(gamma)[:,None]*np.array([1.,-1.,1.,-1.])[None,:]
+                  self.cc=j.asarray(1/np.sqrt(1+k*k));self.ss=j.asarray(k/np.sqrt(1+k*k))
+                  self.span=j.asarray(np.arccos(np.cos(gamma)/np.sqrt(2))+.0001)
+                  self.hard_h=j.asarray([old.height(t) for t in self.t])
+                  self.nA=5*6*self.m
+              def seed_x(self):
+                  n0=2+self.nr
+                  x=np.zeros(n0+3*self.nA);x[:n0]=self.prior[:n0]
+                  coeff=x[n0:].reshape(3,5,6,self.m)
+                  coeff[0,:,:,0]=-.12;coeff[2,:,:,0]=-.26
+                  coeff[0,:,2,2]=.23;coeff[1,:,4,2]=-.19
+                  return x
+              def belt_tensor(self,L,p):
+                  sig=-p/g.HC;cs=j.sqrt(1-sig*sig);s=L[:,None]*self.u
+                  X=g.HC*j.asarray(self.q)[:,None]+sig[:,None]*s
+                  Y=1.04+cs[:,None]*s
+                  turns=6.54*(j.arange(4)+.5);period=6.54*4
+                  dx=(X[...,None]-turns+period/2)%period-period/2
+                  c=self.cc[:,None,None,:];st=self.ss[:,None,None,:]
+                  v=(self.span[:,None,None,None]-j.abs(c*dx[None]-st*Y[None,...,None]))/.0002
+                  w=j.clip(v,1e-5,1-1e-5)
+                  turn=j.where(v<=0,0.,j.where(v>=1,1.,jax.nn.sigmoid(-1/w+1/(1-w))))
+                  # Symmetric positive weights add to 1-product(1-k_j) and preserve
+                  # each genuine isolated cylinder exactly, including its sharp edges.
+                  W=[]
+                  for k in range(4):
+                      factors=turn[:,:,:,[i for i in range(4) if i!=k]]
+                      integ=sum(j.prod(1-z*factors,axis=-1) for z in [.5-.5/np.sqrt(3),.5+.5/np.sqrt(3)])/2
+                      W.append(turn[:,:,:,k]*integ)
+                  W=j.stack(W,axis=-1)
+                  v1=c*sig[None,:,None,None]-st*cs[None,:,None,None]
+                  v2=c*cs[None,:,None,None]+st*sig[None,:,None,None]
+                  return tuple(-j.sum(W*f,axis=-1) for f in [v1*v1,v1*v2,v2*v2])
+              def tensors(self,x):
+                  ends,frame,edge=self.ends(x)
+                  L,p,r0,d0=ends
+                  w0=1-prev.smooth(self.u/.32);w1=1-prev.smooth((1-self.u)/.25);wf=1-w0-w1
+                  cc=x[2:2+self.nr].reshape(4,self.m)
+                  r,ru,ruu=self.width(ends,cc,self.u)
+                  tx=x[2+self.nr:].reshape(3,5,6,self.m)
+                  raw=j.einsum('ti,uj,qm,kijm->ktqu',self.bt,self.bs,self.cs,tx)
+                  a,b,c=raw
+                  h=.5*(a+c);d=.5*(a-c);e=j.sqrt(d*d+b*b+1e-16)
+                  f=1.1*j.tanh(h+e);z=1.1*j.tanh(h-e)
+                  m=.5*(f+z);scale=.5*(f-z)/e
+                  middle=[m+d*scale,b*scale,m-d*scale]
+                  outer=self.belt_tensor(L,p)
+                  a,b,c=[w0*o+w1*i[...,None]+wf*v for o,i,v in zip(outer,edge[3:],middle)]
+                  # Discrete strong Codazzi derivatives are measured, not set to zero.
+                  adv=(self.u-1)*p[:,None]/L[:,None]
+                  dq=lambda f:self.dq(f)-adv*self.du(f)
+                  c1=(self.du(r*r*b)/L[:,None]-r*dq(a))/(r*r)
+                  c2=(self.du(r*c)/L[:,None]-dq(b)-ru/L[:,None]*a)/r
+                  gauss=a*c-b*b+ruu/(L[:,None]**2*r)
+                  return r,L,p,frame,(a,b,c),gauss,j.stack([c1,c2]),j.stack([o[:,:,0]-k for o,k in zip(outer,edge[:3])])
+              def place(self,field,rev):
+                  P,T,V,N=field;Q,S,W,M=rev
+                  sl=slice(self.n*3//8,self.n*5//8+1)
+                  dot=j.zeros(self.nt);cross=j.zeros(self.nt)
+                  for A,B,wt in [(P,Q,1.),(T,S,1.),(V,W,1.)]:
+                      u=A[:,:,sl];v=B[:,:,sl]
+                      dot+=wt*j.mean(u[...,0]*v[...,0]+u[...,1]*v[...,1],axis=(1,2))
+                      cross+=wt*j.mean(u[...,1]*v[...,0]-u[...,0]*v[...,1],axis=(1,2))
+                  cor=j.hypot(dot,cross)
+                  co=j.where(cor>1e-12,dot/j.maximum(cor,1e-12),1.)
+                  sn=j.where(cor>1e-12,cross/j.maximum(cor,1e-12),0.)
+                  shift=j.mean(P[:,:,sl,2]-Q[:,:,sl,2],axis=(1,2))
+                  # Actual heights are free in a broad interval, including early moving
+                  # poses; a positive lower bound keeps the designated upper axis end.
+                  H=j.clip(self.hard_h+shift,1.3,7.5);shift=H-self.hard_h
+                  def rotate(v):
+                      sz=(self.nt,)+(1,)*(v.ndim-2)
+                      C=co.reshape(sz);S=sn.reshape(sz)
+                      return j.stack([C*v[...,0]-S*v[...,1],S*v[...,0]+C*v[...,1],v[...,2]],axis=-1)
+                  rise=lambda v,d:v.at[...,2].add(shift.reshape((self.nt,)+(1,)*(v.ndim-2))*d)
+                  rev=(rise(rotate(Q),1.),rotate(S),rotate(W),rotate(M))
+                  k=7*self.nq
+                  P0=self.fr.hard_p[:,k:];N0=self.fr.hard_n[:,k:]
+                  hp=self.fr.hard_p.at[:,k:].set(rise(rotate(P0),j.sign(P0[...,2])))
+                  hn=self.fr.hard_n.at[:,k:].set(rotate(N0))
+                  return rev,H,j.arctan2(sn,co),cor,hp,hn,rotate
+              def pose_audit(self,x):
+                  r,L,p,frame,B,gc,cd,edge=self.tensors(x)
+                  a,b,c=B
+                  f=self.frame(0,L,frame,a,b);d=self.frame(1,L,frame,a,b)
+                  (Q,S,W,M),H,angle,corr,hp,hn,rot=self.place(f,d)
+                  cur=j.abs((a+c)/2)+j.hypot((a-c)/2,b)
+                  yaw0,yaw1=base.CONF[self.word][3:5]
+                  return H,angle+yaw0+(yaw1-yaw0)*j.asarray(old.cut(self.t)),corr,j.max(cur),j.max(abs(edge)),j.max(abs(cd),axis=(1,2,3))
+              def world(self,x):
+                  r,L,p,frame,(a,b,c),res,cd,edge=self.tensors(x)
+                  P,T,V,N=self.frame(0,L,frame,a,b)
+                  rev=self.frame(1,L,frame,a,b)
+                  (Q,S,W,M),H,theta,corr,hp,hn,rot=self.place((P,T,V,N),rev)
+                  blend=prev.smooth((self.u-3/8)/.25)[None,None,:,None]
+                  F=(1-blend)*P+blend*Q
+                  U=j.einsum('ij,tqjc->tqic',self.fd,F)
+                  U=U.at[:,:,0].set(L[None,:,None]*T[:,:,0]).at[:,:,-1].set(L[None,:,None]*S[:,:,-1])
+                  X=self.fr.dq(F);X=X.at[:,:,0].set(self.fr.port[0]).at[:,:,-1].set(rot(self.fr.port[1]))
+                  Z=unit(j.cross(X,U));E=D(U,U);J=D(U,X);G=D(X,X)
+                  U2=j.einsum('ij,tqjc->tqic',self.fd,U)
+                  l=D(Z,U2);m=D(Z,self.fr.dq(U));h=D(Z,self.fr.dq(X))
+                  det=j.maximum(norm(j.cross(U,X))**2,1e-9);hh=(l*G-2*m*J+h*E)/(2*det);kk=(l*h-m*m)/det
+                  cur=j.abs(hh)+j.sqrt(j.maximum(hh*hh-kk,1e-12))
+                  d=(self.u-1)*p[:,None];uu=L[:,None];a1=E/uu**2-1
+                  b1=(J/uu-d*(1+a1))/r;c1=(G-2*d*J/uu+d*d*(1+a1))/r**2-1
+                  err=j.stack([a1,b1,c1],axis=-1)
+                  seg=slice(self.n*3//8,self.n*5//8+1)
+                  seam=j.stack([P[:,:,seg]-Q[:,:,seg],T[:,:,seg]-S[:,:,seg],V[:,:,seg]-W[:,:,seg]])
+                  fw=F.reshape(self.nt,-1,3);nw=Z.reshape(self.nt,-1,3)
+                  closed=j.concatenate([fw,fw@self.fr.jp.T,hp],axis=1),j.concatenate([nw,nw@self.fr.jp.T,hn],axis=1)
+                  ports=j.stack([D(F[:,:,0]-P[:,:,0],F[:,:,0]-P[:,:,0]),D(F[:,:,-1]-Q[:,:,-1],F[:,:,-1]-Q[:,:,-1])])
+                  return F,Z,r,err,cur,seam,res,cd,edge,ports,closed
+              def residual(self,x,idx,w):
+                  F,Z,r,err,cur,seam,gauss,cd,edge,ports,(P,A)=self.world(x)
+                  d=P[j.arange(self.nt)[:,None,None],idx]-P[:,:,None];ds=D(d,d)
+                  rr=2*old.R*j.abs(D(d,A[:,:,None]))/j.maximum(ds,1e-12)
+                  groups=[(gauss,1.),(cd,.55),(seam[0],1.2),(seam[1:],.9),
+                          (err,.7),(hi(cur[:,:,1:-1]-1/old.R),.05),(hi(norm(F[0])-4.981),.3),
+                          (hi(rr-1),w),(x,.002)]
+                  return j.concatenate([k*z.reshape(-1)/np.sqrt(z.size) for z,k in groups])
+              def audit(self,x):
+                  F,Z,r,e,cu,sm,ga,cd,edge,port,pa=self.val(j.asarray(x))
+                  P,A=map(np.asarray,pa);flags=[];peaks=[]
+                  for pp,aa in zip(P,A):
+                      top=[];mx=0.
+                      for i in range(0,len(pp),64):
+                          d=pp[None]-pp[i:i+64,None];den=np.sum(d*d,axis=-1)
+                          v=np.divide(2*old.R*abs(np.einsum('ijk,ik->ij',d,aa[i:i+64])),den,out=np.zeros_like(den),where=den>1e-12)
+                          top.append(np.argpartition(v,-3,axis=1)[:,-3:]);mx=max(mx,float(v.max()))
+                      flags.append(np.vstack(top));peaks.append(mx)
+                  H,theta,corr,bound,edgeerr,cdmax=map(np.asarray,self.pose_read(j.asarray(x)))
+                  F,Z,r,e,cu,sm,ga,port=map(np.asarray,(F,Z,r,e,cu,sm,ga,port))
+                  return j.asarray(np.stack(flags)),dict(times=self.t.tolist(),heights=H.tolist(),yaw=theta.tolist(),
+                      minimum_pose_correlation=float(corr.min()),max_formal_eigenvalue=float(bound),
+                      port_shape_error=float(edgeerr),port_position_error=float(np.sqrt(port.max())),
+                      max_gauss=np.max(abs(ga),axis=(1,2)).tolist(),max_codazzi=cdmax.tolist(),
+                      seam=np.max(np.linalg.norm(sm,axis=-1),axis=(1,2,3)).tolist(),
+                      world_gram=np.max(abs(e),axis=(1,2)).tolist(),curvature=np.max(cu[:,:,1:-1],axis=(1,2)).tolist(),
+                      support=np.min(np.sum(F*Z,axis=-1),axis=(1,2)).tolist(),whole_initial_radius=float(np.linalg.norm(P[0],axis=-1).max()),
+                      all_ordered_ratio=peaks)
+          def main():
+              word=os.environ['VOLT_WORD'];g.calibration()
+              prior=[]
+              for d,file,key,hashv in [('cart','raised_chamber.npz','control1',prev.HASH[word]),
+                                       ('front','two_fronts.npz','x1',base.H[word]),('bern','volterra.npz','level1',HASH[word])]:
+                  f=Path(d)/file
+                  if hashlib.sha256(f.read_bytes()).hexdigest()!=hashv:raise ValueError('input identity '+d)
+                  with np.load(f) as z:prior.append(z[key].copy())
+              x=None;rec=[];states={}
+              for level,(nt,nq,n,it) in enumerate([(4,24,24,14),(5,32,32,18)]):
+                  model=Shapes(word,*prior,nt,nq,n)
+                  if x is None:x=model.seed_x()
+                  idx,before=model.audit(x);fits=[]
+                  print('POSE_START',json.dumps(dict(level=level,before=before,width=model.width_audit(x)),allow_nan=False),flush=True)
+                  if before['port_shape_error']>2e-8:raise ValueError('actual belt stripe sign or location')
+                  states['start'+str(level)]=x.copy();np.savez_compressed('poses.npz',**states)
+                  for sub,w in enumerate([.05,.15]):
+                      x,his=model.fit_lm(x,idx,it,w);fits.append(his)
+                      states['level%d_step%d'%(level,sub)]=x.copy();np.savez_compressed('poses.npz',**states)
+                      idx,_=model.audit(x)
+                  fine=Shapes(word,*prior,2*nt-1,2*nq,2*n);_,final=fine.audit(x)
+                  row=dict(level=level,before=before,fit=fits,fine=final,width=fine.width_audit(x))
+                  print('POSE_RETURN',json.dumps(row,allow_nan=False),flush=True)
+                  rec.append(row);Path('poses.json').write_text(json.dumps(rec,allow_nan=False)+'\n')
+          if __name__=='__main__':main()
+          POSES_WORD
+          test "$(git hash-object poses.py)" = 9039054725bb14189f790eb8dc098a6078386e6a
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u poses.py
+          wc -c poses.json poses.npz
+          sha256sum poses.json poses.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bounded-free-poses-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/poses.json
+            ${{ runner.temp }}/poses.npz
+          retention-days: 90
