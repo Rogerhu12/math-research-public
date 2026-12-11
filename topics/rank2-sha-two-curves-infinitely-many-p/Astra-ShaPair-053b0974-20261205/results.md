@@ -519,3 +519,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.628.** [Nearly minimal simultaneous denominators for complete averages at almost every inert prime, with a common nonzero reduction](results/R57-628.md). 在(X/2,X]删去至多X^(1/2+o(1))个惰性p，同一平方自由B的定向因子同时覆盖每个p及任意两p的完整角度，log NB为最优阶log X·log log X。对指定一或两p的同一非零代数平均给原T/p，绝对高度同阶以内，还可保留任意固定有限组共轭。
 
 - **R57.629.** [One nonzero algebraic sum for a full dyadic interval and a sharp constraint on the weights](results/R57-629.md). 除R628例外，两行各有一个非零代数数同时给整个二倍区间所有惰性p的原T/p，有限处分母对数仅O(log X log log X)。若用整数权使所有角质量同时均匀，权重和为1时对数代价首项恰为区间素数对数和，任意非零权重和也至少需X/log log X的量级。
+
+- **R57.630.** [Growing simultaneous sets of distinct inert places inside the actual small-window fields](results/R57-630.md). 同一小分母上增设J=⌊log X/(8log log X)⌋个分裂因子，删去至多X^(3/16+o(1))个惰性p，区间共同代数数在3^J个共轭下同时给原读数。单独插入一个塔项，证明这些素位在原和实际生成域中仍不同。
