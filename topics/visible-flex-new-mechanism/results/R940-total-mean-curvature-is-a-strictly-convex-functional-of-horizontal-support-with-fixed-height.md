@@ -104,3 +104,28 @@ $$
        +BJ^{-1}\binom{dA}{dS}.
 $$
 This derivative can be composed with the complete Cartesian Hessian and geometry Jacobians. Its extra contribution has rank at most two. The common tensor equations and every geometric condition still have to be solved and checked for this corrected physical family. Enforcing the two global integrals is a necessary reduction and does not by itself make the motion isometric.
+
+## Extension to finite polynomial time bases
+
+The same obstruction applies to any finite-degree polynomial physical support path with the following mild endpoint control. Write
+$$
+ h_{t,u}=p_0+\sum_{j=1}^m t^j p_j.
+$$
+Assume $z_u>0$ almost everywhere, $p_0,z_u$ are integrable, and every time-varying coefficient $p_j/z_u$ is bounded. The implemented clamped pole fields satisfy this condition. Their varying $h_u$ coefficients vanish quadratically at the pole, while $z_u$ vanishes linearly.
+
+The formula for $\mathcal M$ defines a real-analytic function of every real $t$, even outside the interval where the polynomial surface remains embedded or horizontally convex. This analytic extension only uses the scalar integral. Near any real $t_0$, a sufficiently small complex disk makes
+$$
+ |\operatorname{Im}p(t,a,u)|<z_u(a,u)/2.
+$$
+The principal branch of $\arctan(p/z_u)$ is holomorphic and uniformly bounded in this strip. The integrand is dominated by a constant multiple of $|p_0|+z_u$, which is integrable. Integration therefore preserves holomorphy locally.
+
+If $\mathcal M$ were constant on a nonempty time interval, it would be constant on the entire real line. For its highest nonzero coefficient $p_m$, dominated convergence instead gives
+$$
+ \lim_{|t|\to\infty}
+ \frac{\mathcal M[h_t]}{|t|^m}
+ =\frac{\pi}{2}\int |p_m|\,da\,du>0.
+$$
+Indeed $p\arctan(p/z_u)$ behaves as $\pi|p|/2$, and the normalized integrand is dominated by the integrable sum of the coefficient magnitudes. This contradicts constancy.
+
+The argument applies on each nonempty interval of a finite piecewise-polynomial time basis. Thus increasing the finite polynomial degree of the physical support does not remove the exact-motion obstruction in this class. It remains subject to the stated Schläfli time-regularity hypothesis. It does not give a specified finite-error lower bound or forbid polynomial approximation of a genuinely nonlinear motion to a chosen positive tolerance. The implicit two-functional correction above changes the physical path itself and supplies the required nonlinear time dependence wherever its root branch is regular.
+
