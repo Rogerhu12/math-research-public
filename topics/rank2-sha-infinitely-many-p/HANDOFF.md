@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：31be4baee23dbbf536fd6ee40c5d38a9700143ae
+最近读过的提交：17dd301c0767ccfa28f15befa69879f6d5304dd5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2046：A single linear elliptic ray test with no auxiliary exclusion at either CM type
-
-若 $c(p)=0\bmod p^h$，则所有 $s\equiv1\bmod p^h$ 的分裂辅助上，原单射线对数和即使在完全异常处也为零模 $p^h$，中间异常至少模 $p^{\lceil h/3\rceil}$。加入更高阶分裂辅助 $t$，用高阶原始 $t$ 角色锁定混合点与 theta 的同号，再从两次 Shapiro 导数和紧 Poincaré 提升消掉残余 Euler 障碍。因而通常 $p$ 主部有限等价于固定的单射线立方除法序列在 $p$ 处分母无界，只需取所有分裂辅助，无须先筛异常与外标记。[完整证明](results/R2046-a-single-linear-elliptic-ray-test-with-no-auxiliary-exclusion-at-either-cm-type.md)。
 
 ### R2047：The forced first negative term and the transition in the physical Gram
 
@@ -53,3 +49,7 @@
 ### R2054：A weight-two theta series and the original tangent on its fixed zero divisor
 
 用显式奇截面及共轭晶格变换，将原惯素数除 p 首位精确化为权 p+1 伴随模形式在固定权二尖点形式零除子上的一阶微分。完整 Fourier 公式含原双数 Hecke 角色、非单位 V_(p²) 项与 Hasse 修正，U_p 的一次、二次返回均为精确等式。[完整证明](results/R2054-a-weight-two-theta-series-and-the-original-tangent-on-its-fixed-zero-divisor.md)。
+
+### R2055：The rational square at all split auxiliaries and unbounded residue orders at eighty-nine
+
+单分裂位 Yang 矩阵积分给精确因子 $s$，从两个互素辅助的射线域降出统一正有理数 $\kappa$，故 $\ell_s(Z_s)^2=-12d_0^2\kappa\,\#C(\mathbf F_s)[T^2]\mathcal L_s$。用 R1516 原 89 零主部和 Jaswal 一阶配对，可令三表的 89 阶赋值恰为 $h-e$，同时避开任意含扭固定有限代数数表的所有约化。尚未排除仅限有限素支撑。[完整证明](results/R2055-the-rational-square-at-all-split-auxiliaries-and-unbounded-residue-orders-at-eighty-nine.md)。
