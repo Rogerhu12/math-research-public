@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower**](results/R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower.md) 已证明。在第二层非循环的三种横跳上，求得任意 m≥3 的全部加法有限方向。逐个 p 进位去掉末轴差分，精确阈值及两个临界行的矩支撑由 m−2 模六决定。每个兄弟重数的有限维数为 n(pa−a−k−1)+|I|+|S|。同一公式在所有 p 上方同时成立，并保留前层 Weil–Châtelet 限制。
+
+已得全部加法方向的局部核，仍需区分实际有理点与相对 Sha，还应处理乘法 Kummer 层的全高度。
+
 [**R2119-the-last-coefficient-test-for-the-iterated-additive-descent**](results/R2119-the-last-coefficient-test-for-the-iterated-additive-descent.md) 已证明。三种非循环横跳统一在第二层计算归一不变导数。Weil 特征给出 D^p=D₀^(p−1)D，正阶导数除以配对系数后按 p−1 周期化。商积坐标在三个跳跃都有足够精度，普通下降阶乘消失后的下一项由 Hasse 首项检出。
 
 单枝系数的阶数和矩已确定，向任意高度递推仍须保留相邻两行间的消去和统一精度。

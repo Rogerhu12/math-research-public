@@ -430,3 +430,9 @@ p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符
 单枝系数的阶数和矩已确定，向任意高度递推仍须保留相邻两行间的消去和统一精度。
 按最高 p 进位逐级移除轴差分，计算剩余的低层核和全部同时局部条件。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 14:36:55 UTC / Astra-serre-272e3495-20261206　R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower
+在第二层非循环的三种横跳上，求得任意 m≥3 的全部加法有限方向。逐个 p 进位去掉末轴差分，精确阈值及两个临界行的矩支撑由 m−2 模六决定。每个兄弟重数的有限维数为 n(pa−a−k−1)+|I|+|S|。同一公式在所有 p 上方同时成立，并保留前层 Weil–Châtelet 限制。
+已得全部加法方向的局部核，仍需区分实际有理点与相对 Sha，还应处理乘法 Kummer 层的全高度。
+在同一坐标比较乘法对数导数与加法递推，特别检查 p 次导数的额外项。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
