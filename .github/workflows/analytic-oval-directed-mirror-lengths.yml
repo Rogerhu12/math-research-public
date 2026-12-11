@@ -36,11 +36,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16503360048/zip" > parent.zip
-          echo 'd7c241166f0884d09bcf64ef2593d8007a17589ca9c371b99811d14970bae23b  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16502594251/zip" > parent.zip
+          echo '4218c62d952e58cfef8028bb629d4bb1552ffe83e92d8328259cc89fa4b3ea3d  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'four-geometry-1.npz' > 'annulus/four-geometry-1.npz'
-          echo '0f78229c1fdc0d1eca613a95a952d71a42bf3892b3cb64a92c5a925cf4b06173  annulus/four-geometry-1.npz' | sha256sum -c -
+          unzip -p parent.zip 'dense-actual.npz' > 'annulus/dense-actual.npz'
+          echo '3a45db1753a2ac4718478dcae81dc806270679b8cdbf717bba647d20b67c9e9e  annulus/dense-actual.npz' | sha256sum -c -
       - name: Enclose arc lengths and paired relative strain floors with directed arithmetic
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_enclose_complete_mirror_lengths_of_the_literal_cap_fields_and_test_every_common_tensor.py' 'topics/visible-flex-new-mechanism/computations/20261211-directed-mirror-lengths-of-the-real-endpoint-fields.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
