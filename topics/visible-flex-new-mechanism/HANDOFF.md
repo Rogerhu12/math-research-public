@@ -10,13 +10,13 @@
 
 [实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
 
-[改变两实端](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 九时全谱.044061、焦.967022、初半径1.482532。[实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 谱.028064、焦1.068。[保角密度与改形能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 九时谱.045528。八迹最低由.999983重估.993664，改物后.995870，双时Stokes估.003043。
+[改变两实端](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 九时全谱.044061、焦.967022、初半径1.482532。[实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 谱.028064、焦1.068。[保角密度与改形能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 九时谱.045528，后继实物93步.049946。八迹最低由.999983重估.993664，改物后.995870，双时Stokes估.003043。
 
 [五频弧长真腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 平面管>.32059，任整补按原腰钟两签>.90403715，鞍镜下异像。[两镜标架实重建](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 同轴实谱.271813，异向极.320873。[五频腰直接坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 十七时实谱.051665、焦1.01791、截面嵌套2.589。增径速并逐纬消元。
 
 [四根扩频实钟](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 三训练时过.043，间时升.17724，后续根冷起失效，接实物根同伦。
 
-[单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。
+[单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。[同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。
 
 [实物盘内矩及双通量](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md) 58步非径矩峰.03052→.01787，但焦1.07218，能量恶化。改径向细分及九钟。
 
