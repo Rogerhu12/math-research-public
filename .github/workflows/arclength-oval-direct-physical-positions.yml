@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 315
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -30,20 +30,20 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
       - name: Restore the actual physical control field
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16581607448/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16580679748/zip" > parent.zip; then break; fi
           done
-          echo '1a2efe54f220b65601d49be38cf92ee745a04ad85f8239076d11271f0f9f15d5  parent.zip' | sha256sum -c -
+          echo 'adb69c4367dbaa7eaa31469b1451b80722b5d97c7fbe331212299050db0937a7  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
-          echo 'a86880ecc855d9a032487f72357a33100614f5ef10fef9b11861ad9ca0062d2d  annulus/half-1.npz' | sha256sum -c -
-      - name: Solve the physical map and common metric on both caps
+          echo 'a433bb77041ca313834fc5ceb8d53c0d099c0a3fa6a27c45c46683f60c797ebf  annulus/half-1.npz' | sha256sum -c -
+      - name: Cover the whole physical time series against the frozen central disk
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
