@@ -1,0 +1,27 @@
+{
+  "steps": 7,
+  "work": 3,
+  "audit": 4,
+  "geom": 4,
+  "quad": 96,
+  "support_quad": 52,
+  "integral_audit": 96,
+  "audit_times": 65,
+  "physical_indices": [
+    3,
+    7,
+    15,
+    23
+  ],
+  "degrees": [
+    3,
+    5
+  ],
+  "active": 34,
+  "physical_step": 0.00044,
+  "support_step": 0.018,
+  "geometry_weight": 19,
+  "motion_weight": 24,
+  "tube_slack": 0.0006,
+  "mark_slack": 0.001
+}
