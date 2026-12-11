@@ -266,3 +266,9 @@ B2 的真正 p 线按 3 的全幂分块后，每块的原始三下降类均非�
 所得标准分量仍可能由 CM 标记点生成，且类群项及可变素处的对数估计尚未统一控制
 把这一实际存在结论接入局部化类群秩上界，并继续分离 CM 分量与原始点
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 06:17:03 UTC / Astra-serre-272e3495-20261206　R2119-split-steinberg-local-conditions-and-localized-class-group-rank-bounds
+基本 Eisenstein 商在 2 处的分裂环面一致化使常值核类在全部二进位处分裂，将秩界改进为单位项加两倍局部化 p-类群秩，并推出所有此类商的有理秩为零
+可变三次域的局部化 p-类群和实际非零标准点仍需统一控制，秩一情形的可变极点约束也未闭合
+继续处理原始三挠 S₄ 检测和 B2 四循环素数的统一判别式下界
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

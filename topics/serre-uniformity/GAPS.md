@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-split-steinberg-local-conditions-and-localized-class-group-rank-bounds**（已证明）：[完整证明](results/R2119-split-steinberg-local-conditions-and-localized-class-group-rank-bounds.md)。基本 Eisenstein 商在 2 处的分裂环面一致化使常值核类在全部二进位处分裂，将秩界改进为单位项加两倍局部化 p-类群秩，并推出所有此类商的有理秩为零
+
+可变三次域的局部化 p-类群和实际非零标准点仍需统一控制，秩一情形的可变极点约束也未闭合
+
 **R2119-an-actual-nonzero-legendre-class-in-a-fundamental-eisenstein-quotient**（已证明）：[完整证明](results/R2119-an-actual-nonzero-legendre-class-in-a-fundamental-eisenstein-quotient.md)。实际 S₃ 二挠域的非零 Legendre p-Kummer 类强制水平 2p² 的 2-new 基本局部型 Eisenstein 特征零商出现非零标准 Mordell–Weil 分量，并补齐整旧商、挠控制和局部型连接
 
 所得标准分量仍可能由 CM 标记点生成，且类群项及可变素处的对数估计尚未统一控制
