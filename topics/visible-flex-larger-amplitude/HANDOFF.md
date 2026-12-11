@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 815c90163a8ed5f2ce172cebadb375e06ca4b5d4
+Latest README comparison: 2a964e0d0138005282419f50ceeb7ea72e63d1d0
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/70be8fd2d88825077efc41df896367d5c9a9f544/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -53,3 +53,5 @@ Latest README comparison: 815c90163a8ed5f2ce172cebadb375e06ca4b5d4
 [R1840](results/R1840-the-full-endpoint-tubes-of-both-fitted-gaussian-spheres.md) Both physical endpoints of each fitted Gaussian word have reach at least .333, exceeding one tenth of their original diameter. Together with R1832 their image and material discrepancies are strict.
 
 [R1866](results/R1866-an-area-obstruction-for-single-quintic-shoulders-with-oblique-incidence.md) proves area above 491 for two single quintic shoulders with normal arrival, arbitrary disk clocks, 9.8 to 10.2 meridian lengths and width corrections through .035. The required initial tube forces area below 449, excluding even 1 ppm for this entire class.
+
+[R1853](results/R1853-the-aligned-raised-saddle-construction-permits-terminal-height-five-point-one-zero.md) lowers the terminal height of the aligned R1879 saddle construction to 5.10 by a directional disk bound and all actual belt sectors. The ordinary radial completion, hard unit-ball constraints, common area form and two crossed isometric strips persist, with the free common metric and free reach still open.
