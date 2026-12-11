@@ -115,3 +115,9 @@ a_p(A)≠±1（含 A=X₀(17) 的全部大 p）时，预先指定不依赖原曲
 旧版只要求一个输入分裂的转移公式不再使用，整数主项也只对修正后的双端分裂域陈述。
 非平凡辅助型在接收处有零次和一次上同调消失，无此局部歧义。主问题仍需控制实际原标记的提升。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:08:48 UTC / Astra-serre-272e3495-20261206　R2119-nested-preselection-at-an-anomalous-ordinary-target-with-bounded-loss-in-depth
+普通异常剩余也可预选嵌套域，正规闭包对数根判别式仍为 O(n log p)。单行在 K₀ 无 p 挠时不增层，有 p 挠时加一层。全向量只须在下一扭点层取相对 p³ 次子域。
+尚需比较最小次数以及原始标记在没有辅助放大时的全局像。
+三种约化均有明确预置域，构造本身不能排除原曲线。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
