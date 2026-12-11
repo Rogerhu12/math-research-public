@@ -1,7 +1,5 @@
 # OPEN：完整固定度量闭族仍未完成
 
-[三层实体横剪](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)把同一固定g两侧降至.31552376/.31588796，两签>.30643877/.57551414D₀，去标差>.18986703；新整管待证。
-
 已登记母19+2及其全时面板具整域C²/嵌入/达标法管与同相双宏；其混合领不能精确匹配所选负尾g。真Gauss–Codazzi旧路线保63物/95层；两种完整靶先后被全腰与局部角弧通量排除，新的较宽弧长平滑半径20圆座已真完成整段负肩，正在接其完整正帽；新2/3双模端口也已有真实中央积分。各独立路线仍以同一全域共同g为主缺口，不能以有限下降或已证材料图可逆性代替完成。
 
 整球路线现缺同一件事：在保住弱圆座、闭嵌入和整域管的同一物形上，把座上的单位钟延为整个球面的内在圆作用。负肩的完整共同度量只覆盖肩内，接帽后还要满足全域三分量。可把这个存在问题写为：在保座、保宏观量的完整球面类上，使全帽最小切向应变能达到零。单形上的切向最小元存在；若物形序列在共同坐标有真正C²紧性、几何余量保留且能量趋零，才可得所需静态载体。
@@ -49,14 +47,9 @@
 
 ## D cap　Bour 闭环的全局共同度量
 
-[正仿射闭环与等面积改形](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md)中，同一1416时、6484材点、同一固定张量峰已由.32192911降至.31877619，整个法管和两签均通过。该正锥任同伦配准仍需误差>.03471230。另一个由两个实际世界合成的1/4物在698时达到.32165257，五截面迫同伦误差>.05247634796，10675余焦与两段改径远足已全过，332段整管确证；后继允许等面积的非共形空间改形、初面和全合成三Gram共同变化。参数冻结后的精化仍欠。
+[等面积正仿射物](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md)全时管及双签已证，同伦误差>.03471230。[三轴1/16物](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)332段全管已证，同伦误差>.04590682。行134的[真实Cholesky(P)物](results/R940-the-complete-five-direction-postaffine-correction-of-the-quarter-torus-returns-to-its-physical-Cholesky-parent.md)任配准误差>.01128783、同伦误差>.05161976814。继续改物。
 
-
-[三轴真实坐标改形](<results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md>)的1/4、1/16均过有限焦和两号接触，需各自证明整管并继续同一静靶。较小者的标记周期比仍约1.10979。
-
-行134首次积分的两界仅属P²辅助物。真母已用Cholesky(P)重积，及[角窗](results/R940-the-complete-five-direction-postaffine-correction-of-the-quarter-torus-returns-to-its-physical-Cholesky-parent.md)给任配准误差>.01128783、同伦误差>.05161976814，见[更正的输入和界](results/R940-the-affinity-of-intrinsic-and-canonical-flat-area-is-an-unmarked-quantitative-obstruction-for-every-torus-movie.md)为准。
-
-[第二环连续三场](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)实修已知焦峰，668时全张量峰.335562849，需整时空验证并继续降低固定靶误差。[75段两端均改的环面](<results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md>)在同周期、同面积下仍有严格端模差，误差>45.9296 ppm；非共形改形同时计价两周期、亲和、两波、完整谱及几何。
+[三层横剪物](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)同一固定g两侧.31552376/.31588796，双签>.30643877/.57551414D₀；整管待证。[第二环实修焦峰](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)在668时同靶峰.335562849。两端均改的75段等周期等面积环面仍有任配准>45.9296 ppm；另件[非共形环面](<results/R940-the-quartic-torus-has-an-exact-two-shear-registration-fixing-every-signed-motion-landmark-during-nonconformal-world-changes.md>)两签>.33281663/.40291786D₀，已证全管半径.24243758，低于所需直径十分之一，需同时改两周期、谐波、全谱及几何。
 
 ## 共同完成门
 
