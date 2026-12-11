@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2098（Exact growth of the exterior denominator cost and differential transcendence of the ordinary series）**。两套普通指数级数在射线外的全分母满足 $\log D_{\rm ext}(x)=x^{2+o(1)}$，一条固定进度的 $l\sim x$ 已给下界；研究射线部分仅为 R2090 的精确线性率。外部素数首次分母在 $n=l+A_0$，阶 $72e(n)|w|$，由新分母线性化证两级数均在 $\mathbf C(X)$ 上微分超越。[完整证明](results/R2098-exact-growth-of-the-exterior-denominator-cost-and-differential-transcendence-of-the-ordinary-series.md)。
+
 - **R2097（Uniform minimal analytic rank on every bounded-index tame orbit at all prime-power conductors）**。在 $K=\mathbf Q(\sqrt{-3})$，权二自对偶 CM 角色的旧部取固定有限表，新素 $p$ 可分裂或惯性，导子任意 $p^k$。若新角在完整局部环面上指数有界，则所有大 $p$ 每个角色的解析秩恰为符号所容许的最小值。用 Ramanujan 权与同向短乘积计数给任意固定同余子轨道的统一均值渐近，保留旧单位补偿。[完整证明](results/R2097-uniform-minimal-analytic-rank-on-every-bounded-index-tame-orbit-at-all-prime-power-conductors.md)。
 
 - **R2096（Descent of the full marked ordinary towers to the coefficient-225 and coefficient-5625 Tate lines over a fixed cyclotomic field）**。在固定旧圆分域，把原准规范点的整条普通塔分别下降至 E225 与真参考 E5625 的伴随 Tate 线。两臂 Weyl 位移、辅助双曲格精确交叠 1/q 与有向几何迹决定标尺；十五个奇角均保留完整局部商，参考中心有零时相消后仍提取原一导。[完整证明](results/R2096-descent-of-the-full-marked-ordinary-towers-to-the-coefficient-225-and-coefficient-5625-tate-lines-over-a-fixed-cyclotomic-field.md)。

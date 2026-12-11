@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ca195a52508cb4a680c0623da1c1e03ef9a2a41a
+最近读过的提交：9a6e607d3c0f6958256438a3238fc65a3778311b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -40,3 +40,7 @@
 ### R2097：Uniform minimal analytic rank on every bounded-index tame orbit at all prime-power conductors
 
 在 $K=\mathbf Q(\sqrt{-3})$，权二自对偶 CM 角色的旧部取固定有限表，新素 $p$ 可分裂或惯性，导子任意 $p^k$。若新角在完整局部环面上指数有界，则所有大 $p$ 每个角色的解析秩恰为符号所容许的最小值。用 Ramanujan 权与同向短乘积计数给任意固定同余子轨道的统一均值渐近，保留旧单位补偿。[完整证明](results/R2097-uniform-minimal-analytic-rank-on-every-bounded-index-tame-orbit-at-all-prime-power-conductors.md)。
+
+### R2098：Exact growth of the exterior denominator cost and differential transcendence of the ordinary series
+
+两套普通指数级数在射线外的全分母满足 $\log D_{\rm ext}(x)=x^{2+o(1)}$，一条固定进度的 $l\sim x$ 已给下界；研究射线部分仅为 R2090 的精确线性率。外部素数首次分母在 $n=l+A_0$，阶 $72e(n)|w|$，由新分母线性化证两级数均在 $\mathbf C(X)$ 上微分超越。[完整证明](results/R2098-exact-growth-of-the-exterior-denominator-cost-and-differential-transcendence-of-the-ordinary-series.md)。
