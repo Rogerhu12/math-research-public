@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2f59edb09d47dbfe0ddb33e0414abb2dc8a42c19
+最近读过的提交：6142c9619e087e68ec00708a1dba09e813c7c170
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 
 ## 新增数学结论
 
-### R1952：The ramified anticyclotomic quadratic moment of the fixed curve of conductor 389
-
-对正密度普通研究素数，在随p分歧的虚二次域上把固定389a的真首野二次矩写为固定Brandt行的加法邻坐标二次迹，保留各理想类的真实偏移。用Lei–Neamțu预印本的一向主猜想整除，任一层精度下非零即可证明原曲线整个通常Sha的p主部有限。[完整证明](results/R1952-the-ramified-anticyclotomic-quadratic-moment-of-the-fixed-curve-of-conductor-389.md)。
-
-### R1953：Exchange symmetry, Fricke parity, and the exact test on isolated residual blocks
-
-严格求出角循环的交换符号与Fricke稳定旧层的迹反对称，并证明隔离A-free残余单块上全迹零迫C/M_r对角零。进一步纯局部证明char0 cuspidal ρ|B不可约，故Hom(St,Endρ)=0，原角循环同一辅素type严格消失，双辅须两处均跨type。模p角映射恰由projective Perm的连接同构Hom(Aug,Endρbar)=H¹(G,Endρbar)产生，保留真正整同余/导出数据，未把无equiv lift或generic L非零冒充原迹。[完整证明](results/R1953-exchange-symmetry-fricke-parity-and-the-exact-test-on-isolated-residual-blocks.md)。
-
 ### R1954：The tame Mordell–Weil pairing as the first variation of one elliptic Frobenius determinant
 
 同一固定四次曲线在全部有限扩域上的完整 Mellin 和，给出带分母与边界修正的驯 Mordell–Weil 配对。全部特征多项式的整群环关系与真实自相关给出参考列的明确模秩下界。[完整证明](results/R1954-the-tame-mordell-weil-pairing-as-the-first-variation-of-one-elliptic-frobenius-determinant.md)。
@@ -34,3 +26,7 @@
 ### R1955：Three unramified torus periods on one ordinary form of weight $p+1$ detecting the ramified quadratic moment
 
 固定秩二曲线389a1的首个分歧反圆周层由同一普通权p+1新形式的整圈无有限分歧Hecke角色周期恢复。整有限差分逐阶还原全部p个原系数模p，特别是三角周期的二阶差给原通常Sha主部有限的充分判据。[完整证明](results/R1955-three-unramified-torus-periods-on-one-ordinary-form-of-weight-p-plus-one-detecting-the-ramified-quadratic-moment.md)。
+
+### R1956：One six-point Prym carries the full Mordell–Weil Kummer extension and the marked tame pairing
+
+固定六个原 Mordell–Weil 标记给出循环 Prym 覆盖，其第一次同源 Selmer 群到四维标记商的核精确取回原 usual Sha[p]。在研究素处由长度二 Witt 截面及 Artin–Schreier 导子证明，固定五次未分歧扩域上的真实曲线点给出全部局部范数；同一覆盖的固定归一使辅助 Frobenius 椭圆因子直接读原驯配对。[完整证明](results/R1956-one-six-point-prym-carries-the-full-mordell-weil-kummer-extension-and-the-marked-tame-pairing.md)。
