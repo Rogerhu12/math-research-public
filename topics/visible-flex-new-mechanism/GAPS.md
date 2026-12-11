@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[正帽上真负鞍与双矩闭合](results/R940-a-saddle-on-the-axial-support-of-the-rolling-core-joins-two-pi-of-positive-curvature-and-admits-a-two-moment-closure.md) 以连续幅值精确固定其负Gauss质量，合法平行/缩放同时保此质量、面积、总H。17相真实回钟有限模型两号3.52419/3.46763，整时真实参数与共同g仍欠。 已知能同时盖回一套凸帽的刚性负岛仍迫刚，推进会改变边二形的等距活动负鞍。
+
 [反向闭球全管与双号](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)仍成立。[真实面积根](results/R940-the-true-reverse-roll-area-parameters-separate-total-mean-curvature-and-a-strict-curvature-maximum-rules-out-frozen-refinement.md)上裸凸端面总平均曲率差 >2.06827530。[平领凹岛的内蕴填回](results/R940-any-isometry-of-two-convex-spheres-with-isolated-zero-total-curvature-islands-descends-to-the-true-convex-fillings.md)严排两端任意配准的精确等距及冻结趋零；没有从该门推出一次1 ppm数值。下一实物须把负曲率直接接入正帽，或改变凸填回假设。 两标半径1.34、整时等面积与等两号曲率总质量保留。对整个补域仅调凸体的双矩不够；任全局新解须直接核验三Gram和固定输入精化。
 
 [反向卷盘的两张完整标记球与面积窗](results/R940-a-reverse-roll-has-an-all-phase-steiner-area-window-for-two-complete-flat-marked-balls-and-an-independent-planar-control.md)使两半径1.34硬标球全时保持平坦，裸面积可取124。[同一非凸闭球的整管、双号与自由片](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)给初径 ≤8.84168，全时 reach >.89029158242，两号末幅 >2.868114808/2.944491181，负脐间距改变 >.05864396。真实自由片对固定局部g <.801 ppm，全相总面积及两号高斯质量相同；整补盘共同度量与冻结精化仍欠。 另一个闭球的[完整保存极张量](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md)已严排一次1 ppm，需释放极点二阶数据，已在独立新输入中实施。

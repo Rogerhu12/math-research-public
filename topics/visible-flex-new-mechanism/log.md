@@ -226,3 +226,5 @@
 - A [双全局隐式物理续算](notes/R940-two-global-physical-integrals-are-matched-by-an-actual-implicit-support-correction.md) 真数组两控解面积/总H，9时根雅可比最小奇异值>.9246，粗细积分差<1.34e−15；已承接1279维末解成1280维非线性物理时间，仍欠全g。
 
 - [反向闭球全管与双号](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)仍成立。[真实面积根](results/R940-the-true-reverse-roll-area-parameters-separate-total-mean-curvature-and-a-strict-curvature-maximum-rules-out-frozen-refinement.md)上裸凸端面总平均曲率差 >2.06827530。[平领凹岛的内蕴填回](results/R940-any-isometry-of-two-convex-spheres-with-isolated-zero-total-curvature-islands-descends-to-the-true-convex-fillings.md)严排两端任意配准的精确等距及冻结趋零；没有从该门推出一次1 ppm数值。下一实物须把负曲率直接接入正帽，或改变凸填回假设。
+
+- [正帽上真负鞍与双矩闭合](results/R940-a-saddle-on-the-axial-support-of-the-rolling-core-joins-two-pi-of-positive-curvature-and-admits-a-two-moment-closure.md) 以连续幅值精确固定其负Gauss质量，合法平行/缩放同时保此质量、面积、总H。17相真实回钟有限模型两号3.52419/3.46763，整时真实参数与共同g仍欠。
