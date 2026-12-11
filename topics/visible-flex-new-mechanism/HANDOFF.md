@@ -12,7 +12,7 @@
 
 [保角尺度的自由内标界](results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) 仅要求上盘边界对应保对径，上盘内部任重标。共同误ε迫两标准log尺度差在同一相位下的均方根≤显式O(ε)；适用于真实Zernike矩与高斯双矩。
 
-[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。[规范保角盘实算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md) 54步物的六频尺度矩峰.005018，五钟最细两公式差≤6.44e−8。
+[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。曲率、联络与面积的两路核正按固定注册分层复核。
 
 [九个真实腰自由度](results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md) 换支撑函数保总腰长、双端弦差.895和鞍腰K，18与20频固定刚体角，12频余弦区分所有时刻。已接规范盘形导。
 
@@ -20,7 +20,7 @@
 
 [非保角实图的二喷余项](results/R940-a-two-jet-correction-to-the-signed-gaussian-measure-for-actual-nonconformal-registrations.md) 正交框架联络减Jdu在镜圈切向为零，修正两项高斯矩和双对数势得到实际尺度，势余≤4‖E‖∞；实际剪切由共轭残差精确给出。[冻结整盘真实谱](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#one-frozen-scalar-field-with-two-jet-seam-and-pole-conditions) 同一349系数g三网峰.06041/.05990/.05892，17钟位相消去估误底.00001659。实腰、内场和双共轭完整微分后，接两侧对数谱。
 
-[同曲率极喷](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步17时谱.028123、焦1.023513。三处插点续84步，K=−.151335，谱.028906、焦1.049072。未舍入相位续56步，32钟谱.031289、焦1.163728，普通内支撑−.28132、竖权.24后+.13326。
+[实法向54步的整盘复价](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#the-high-frequency-cost-of-the-54-normal-steps) 六时间控让八次尺度矩峰.005018→.001170，但冻结439系数g的全谱.396951、焦1.149679。须直接付完整谱。
 
 其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流后恢复。
 
