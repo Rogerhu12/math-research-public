@@ -575,3 +575,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 还须证明这些交替型能独立变化，避免局部条件或整体互反迫所有型同时退化。
 继续计算二阶余链在交换子上的变化及接收层有理点与可见类的分布。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 10:13:03 UTC / Astra-serre-272e3495-20261206　R2119-uniform-alternating-lift-matrices-and-visible-nondivisible-sha-in-a-fixed-field
+对预选 r,s 的最大异常原点，在同一固定域 H 上改变接收素数 t，共同实际 Selmer 空间的二阶提升交替矩阵严格均匀分布。在明确正密度的 t 上，该标准张量的 Mordell–Weil 重数为零，但整个非零 Selmer 空间给出在混合层可见的 Tate–Shafarevich 分量，且其中任何非零类都不能被 p 除。
+这排除了同一实际剩余类在全部接收层有有理点提升。要给原点矛盾，需证明某个强制几何来源会在足够多的这些层同时提升，或直接控制这些指定的可见类。
+继续追踪同一几何类跨层持续的条件及多个固定域上的联合分布。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
