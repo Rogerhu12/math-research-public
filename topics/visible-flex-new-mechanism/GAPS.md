@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。改初球、末球和内时后独立17钟对数谱1.90453→.75417，初径上界7.52214062，全时reach≥.75221437，256时间窗全角0余；全时材图Jac分子>.28917293，同末两签>2.26795014/2.72105271、像差≥.06145，严格保面积与总均曲率。可冻结精化的全时共同g仍欠。
+[双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。改初球、末球和内时后独立17钟对数谱1.90453→.75417，初径上界7.52214062，全时reach≥.75221437，256时间窗全角0余；全时材图Jac分子>.28917293，同末两签>2.26795014/2.72105271、像差≥.06145，严格保面积与总均曲率。同一时空登记在第2222材站，四时(0,1,7/16,7/8)的真实两框严迫任固定g误>.52311，必须改物或实际改材图。另一五球图8步实物独谱.627405，略失自身有限焦/标幅门。
 
 [第三对真实厚球两端全盘3.25ppm](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md)：356172叶无余，D₀<2.989、两端reach≥.299、两号材幅>.8999211、末异像。49钟从初始面积密度重配准，积分误<1.67e−12；保纬类的内盘谱峰仍4.19645（v=.002529）。[第三对面积与角联络数据](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#fixed-initial-density-on-the-third-pair-and-the-cost-of-keeping-latitude-circles)。
 
