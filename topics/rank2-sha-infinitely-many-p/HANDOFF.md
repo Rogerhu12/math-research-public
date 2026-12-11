@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d4fff6f27d9cfca31b01e268a4c70ea13e7932f7
+最近读过的提交：6ea8669f09a3ae5d7c4898998650f095155cb411
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1906：Global unit roots in every fixed real layer and the two cubic annuli of the original signed determinant
-
-若原平凡驯角行列式连续两层均为单位，每个固定实圆分子层的真实相对范数商是指数随层数增长的全局单位幂，其根的绝对对数高度仅为 O(m)。两相反三次 Dwork 环读数以 q^{m−O(1)} 精度来自同一个系数 O(m) 的 Eisenstein 整数，并推出共同有号列关系及 Hankel 行列式估值间隙。[完整证明](results/R1906-global-unit-roots-in-every-fixed-real-layer-and-the-two-cubic-annuli-of-the-original-signed-determinant.md)。
 
 ### R1907：One Eisenstein norm sum with twelve lifts per pair and a positive proportion in every row
 
@@ -43,3 +39,7 @@
 ### R1911：Binary ray class convolutions and the exact old part of the ramified one-logarithm test
 
 在 −w 有理源上把 q 核线字符和分为非主分式理想的二元射线类 theta 卷积，保留所有旧标记 Hom。特征零 Gχ 的 q² Fricke 号正，Gχ−V_qU_qGχ 在 q 新。χ 与逆字符反对称一阶商的 U_q 约化逐全指标等于 S₀(F_E+V_wF_E)，含所有坏素数。[完整证明](results/R1911-binary-ray-class-convolutions-and-the-exact-old-part-of-the-ramified-one-logarithm-test.md)。
+
+### R1912：The unconditioned distribution of the two quadratic Kato cups on the original strict Selmer dual
+
+计算全部反射素数上的原二次 Kato 交叉杯零概率，无须另筛单位根或 Frobenius 读数。有限通常主部给全深正下极限；无限时第一层小于 2/p²，各层至多 (1+a(1−p⁻²))p⁻²ᵃ。[完整证明](results/R1912-the-unconditioned-distribution-of-the-two-quadratic-kato-cups-on-the-original-strict-selmer-dual.md)。
