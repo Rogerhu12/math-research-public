@@ -23,7 +23,7 @@ def main():
     if cfg.get('balanced_physical_parent') or cfg.get('quartic_physical_parent'):
         member=('physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz'
                 if cfg.get('quartic_physical_parent') else 'further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz')
-        last=get(member)
+        last=get(cfg.get('physical_member',member))
         assert np.array_equal(st['axes'],last['axes']) and np.array_equal(st['field'],last['field']) and float(st['offset'])==float(last['offset'])
         terminal=last['field'][1].copy()
         terminal[:len(last['material'][0])]+=last['material'][0]
