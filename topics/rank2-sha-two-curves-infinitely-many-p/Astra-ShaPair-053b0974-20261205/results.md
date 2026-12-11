@@ -445,3 +445,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.591.** [A power saving for the mixed off-diagonal using one deep split factor](results/R57-591.md). 对 β 乘 ᾱ 同余于 γα 的高斯双和，短方向由行列式间距和变化素因子的整除计数控制。长方向对 β 作 Poisson 求和，再对 α 的一坐标作深素数幂差分和驻相，平均非对角有幂次节省。
 
 - **R57.592.** [The two Gaussian integer arrays simultaneously have logarithmically growing mean square](results/R57-592.md). 固定深分裂幂乘范数约 P^(1/20) 的素元，除 o 比例外，两行系数均方均至少为常数乘 log X，因此各有大小至少常数乘 √log X 的值。混合矩的正对角由收敛正 Euler 乘积给出，加权短多项式平方以方向间距控制。
+
+- **R57.593.** [Unbounded nonzero components and global minima of the full change-of-denominator graph](results/R57-593.md). 这些精确等式保持系数绝对值。实际系数无界，故连通分支及其最小分母范数均无界。在 R592 同批模数上，两行各有某分支的全部代表范数至少为常数乘 log X，任意长路径和任意高过渡均不改变此界。
