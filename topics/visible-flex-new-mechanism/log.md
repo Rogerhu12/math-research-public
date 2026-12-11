@@ -536,3 +536,5 @@
 - 2026-12-11 20:14:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [第三对闭球全域3.25ppm](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md) 356172叶无余，D₀<2.989、两端管≥.299、两号材签>.89992111275、去标异像。已接整时管增厚及实际面积修正。 直接盘工作流接更厚的全时管和竖向面积响应。
 
 - 2026-12-11 20:26:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[斜腰中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-center-with-a-genuinely-nonzero-first-arclength-harmonic) 中心斜谐波.115728，9盘价.006567、33钟.033351，焦1.15351。已改用无迹极喷联解真中时。 直接盘工作流接极无迹分量、轴伸和面积角钟。
+
+- 2026-12-11 20:27:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [累计面积与角联络](results/R940-cumulative-area-and-mean-angular-connection-give-two-scalar-equations-for-a-mirrored-disk.md) 等面积保纬类精确消去重标，守全腰两极度量，消掉联络变动的整纬均值。余下两个标量等式和有限谱容差的相速区间均尖锐。 已接初面积与角联络实际盘。
