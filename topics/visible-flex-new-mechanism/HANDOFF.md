@@ -10,9 +10,11 @@
 
 [实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
 
-[改变两实端](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 九时全谱.044061、焦.967022、初半径1.482532。[实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 谱.028064、焦1.068。[保角密度与改形能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 九时谱.045528；新四根实物八迹三轮最低.99998324，延拓偏差待另算，对第三轮实物重新求整谱。
+[改变两实端](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 九时全谱.044061、焦.967022、初半径1.482532。[实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 谱.028064、焦1.068。[保角密度与改形能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 九时谱.045528。八迹最低由.999983重估.993664，改物后.995870，双时Stokes估.003043。
 
-[五频弧长真腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 平面管>.32059，任整补按原腰钟两签>.90403715，鞍镜下异像。[两镜标架实重建](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 同轴实谱.271813，异向极.320873。直接解带极点Hessian及腰二喷的三维坐标。
+[五频弧长真腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 平面管>.32059，任整补按原腰钟两签>.90403715，鞍镜下异像。[两镜标架实重建](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 同轴实谱.271813，异向极.320873。[五频腰直接坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 十七时实谱.051665、焦1.01791、截面嵌套2.589。增径速并逐纬消元。
+
+[四根扩频实钟](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 三训练时过.043，间时升.17724，后续根冷起失效，接实物根同伦。
 
 [共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
 
