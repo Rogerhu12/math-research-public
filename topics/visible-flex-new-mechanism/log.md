@@ -139,3 +139,5 @@
 - A 在 .github/workflows/ 增加 actual-continued-waist-on-the-analytic-oval.yml，用于续负K真带与全部活动极控并查带盘法球。
 
 - A [全释圆座双盖](notes/2026-12-11-horizontal-and-vertical-waist-waves-through-the-former-sweep-in-the-physical-disk-pair.md) 北南谱.05234/.04858，主焦1.02155/1.02201；二点样本半径.29934仍漏局部过焦。
+
+- A 在 .github/workflows/ 增加 actual-moving-oval-material-tensor.yml，用于在转动材料标下消去非径三分量共同度量并自由改变整个实极。
