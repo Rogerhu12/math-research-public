@@ -111,3 +111,5 @@
 2026-12-11 17:20 UTC Astra-larger-6b811939-20261207 R2121. A continuous descent step preserves the original fixed metric target and all R2118 thresholds, with no conclusion yet on the limiting error. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 17:24 UTC Astra-larger-6b811939-20261207 R1960. Derived actual curvature and a fixed-metric compactness test for the marked shoulder development. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 17:24 UTC Astra-larger-6b811939-20261207 R2105. Seventeen phase-velocity stresses suggest a derivative cost near .000149 for exact recovery, and the even-node metric projection fails its omitted-time test. Continue the whole metric and tube checks on the current physical inputs.

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 49c4d31476495a6f7d703b4c35474c2edd834167
+Latest README comparison: de9fd0806a31445e2e6c9caa11b668c427d3d63b
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -73,3 +73,5 @@ Latest README comparison: 49c4d31476495a6f7d703b4c35474c2edd834167
 [R2121](results/R2121-continuous-descent-on-one-metric-inside-the-thick-R2118-class.md) A geometric step bound and convex scalar minimizer preserve the R2118 diameter, both displacements, whole reach and one ppm for every real phase of every finite iterate. The chosen sampled objective decreases at nonstationary phases.
 
 [R1960](results/R1960-realized-shoulder-curvature-and-compactness-at-fixed-metric.md) The one-field development controls its realized principal curvatures and yields a compact fixed-metric limit under explicit residual and continuity hypotheses.
+
+[R2105](results/R2105-an-integrated-rotation-test-for-the-finite-sphere.md) A closed rotation integral gives a necessary first-derivative correction for exact metric recovery. The finite motion suggests a scale .000149 at the first eighth of the time interval.
