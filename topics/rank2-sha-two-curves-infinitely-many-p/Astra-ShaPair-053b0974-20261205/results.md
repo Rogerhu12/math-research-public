@@ -155,3 +155,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.674.** [A nonvanishing companion at 137 and fixed rational functions for the full first derivative](results/R57-674.md). 四分之一周期平移的二次投影在原点的平方恰为16π。由此原一次导数精确保留，全部惰性合数上的乘积只需两个次数56、80的固定有理函数和仅依2处的四次单位标记。所有零极点都是单的高斯有理点且互不相交。
 
 - **R57.675.** [One quaternion algebra and one fourth-root distribution for both original first derivatives](results/R57-675.md). 在次数12和4的配对中，用411及73的非零投影分别配原137及219。相反坐标的单圆消去读出两条原导数，全部惰性合数只用同一张依模4、模3的四次单位表和四个固定有理函数。四组单零极互不相交，给两行精确乘积阶。
+
+- **R57.676.** [Two fixed rational targets on a single split ray, with simultaneous conditions on the other primes](results/R57-676.md). 由R675四个函数在去掉零极点后的普通乘积得到两个固定且乘法独立的有理修正因子。G1失败迫使整条避开有限集的射线上两乘积逐素数等于固定值。反向证明任意多研究素数、两行可在同一正密度辅助素数集同时达到原通常半长度规定的上界。
