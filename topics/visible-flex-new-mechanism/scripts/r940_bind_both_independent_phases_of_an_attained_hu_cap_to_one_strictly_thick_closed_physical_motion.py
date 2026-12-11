@@ -325,7 +325,7 @@ def main(paths):
             cert={'unmarked_lower':noncentrality(alpha,abs(dx)+be,q,Q(1,25),Q(315,1000),V[0])} if g and g['cap_diameter'] and g['upper_z_lower']>0 else {}
             floor,address=angular_energy_floor(co,a,b,p,q)
             cert['any_common_target_registered_floor']=floor
-            if cert:cert['marked_lower']=pole_to_side_mark(max(0,abs(dx)-be),p,q,Q(106,100),Q(29,10))
+            if g and g['cap_diameter'] and g['upper_z_lower']>0:cert['marked_lower']=pole_to_side_mark(max(0,abs(dx)-be),p,q,Q(106,100),Q(29,10))
             path='outward-paired-'+str(idx)+'-'+str(exp)+'.npz'
             np.savez_compressed(out/path,coefficient=scaled,initial_marks=base,terminal_marks=dest,
                     positive_weights=rows[1]['weights'],negative_weights=rows[-1]['weights'])
