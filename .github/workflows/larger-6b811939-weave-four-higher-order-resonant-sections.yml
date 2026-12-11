@@ -1,0 +1,297 @@
+name: Weave four fixed-metric high-order sections on one continuous resonant sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-weave-four-higher-order-resonant-sections.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Continuous sections on ${{ matrix.nodes }} time nodes
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        nodes: ["9","17"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      NODES: ${{ matrix.nodes }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/weave
+      - name: Assemble and fit the physical four-section movie
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/weave"
+          echo '6d02ab321be7fad0bce8980fba97b180e7e042b74b2b3c9850c30d458666ba5a  intrinsic_clock.py' | sha256sum -c -
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > weave.py <<'WEAVE_SOURCE'
+          """Weave the four saved degree-49 sections on the original initial sphere; correct physical positions through time."""
+          import os,io,json
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          import intrinsic_clock as k
+          import coupled as c
+          
+          def log(stage,**kw):
+              report.append(dict(stage=stage,**kw))
+              Path('weave.json').write_text(json.dumps(report,indent=2,allow_nan=False))
+              print('WEAVE',json.dumps(report[-1],allow_nan=False),flush=True)
+          
+          def timespline(t,ts):
+              return CubicSpline(ts,np.eye(len(ts)),axis=0,bc_type='natural')(t)
+          
+          def conv(theta,q,fn):
+              cap,r,x,xt,xtt=axis.points(theta)
+              nx=len(x)
+              J=fn(np.r_[x,1.],np.r_[r/c.geom.R,.5],q)
+              Z=np.empty((len(theta),len(q),6,3))
+              R=r[:,None,None];xt=xt[:,None,None]
+              def fill(mask,P,A,B,C,D,E):
+                  Z[mask]=np.stack((P,A,B,C,D,E),axis=-2)
+              f,u,v,b,d,g=np.moveaxis(J[nx+1:nx+1+len(r)],-2,0)
+              fill(cap,f,u/axis.k,R*v,b/axis.k**2,(v+R*d)/axis.k,R*R*g-R*u)
+              f,u,v,b,d,g=np.moveaxis(J[:nx],-2,0)
+              fill(~cap,f,u*xt,v,b*xt**2+u*xtt[:,None,None],d*xt,g)
+              return Z
+          
+          def product(H,J):
+              p,a,b,d,e,f=np.moveaxis(H,-1,0)
+              P,A,B,D,E,F=np.moveaxis(J,-2,0)
+              mul=lambda s,v:s[...,None]*v
+              return np.stack((mul(p,P),mul(p,A)+mul(a,P),mul(p,B)+mul(b,P),
+                      mul(p,D)+2*mul(a,A)+mul(d,P),mul(p,E)+mul(a,B)+mul(b,A)+mul(e,P),
+                      mul(p,F)+2*mul(b,B)+mul(f,P)),-2)
+          
+          def scalar(theta,q,mid,width,m):
+              """Smooth, sphere-even angular windows; radial Gaussian is in cos^2(theta)."""
+              t=theta[:,None];z=np.cos(t);s=np.sin(t)
+              d=(z*z-mid)/width;dp=-2*z*s/width;dpp=2*(s*s-z*z)/width
+              A=np.exp(-.5*d*d);Ap=-d*dp*A;App=((d*d-1)*dp*dp-d*dpp)*A
+              if m:
+                  H=s**m;Hp=m*s**(m-1)*z;Hpp=m*(m-1)*s**(m-2)*z*z-m*H
+              else:H=1.;Hp=Hpp=0.
+              R,RP,RPP=A*H,Ap*H+A*Hp,App*H+2*Ap*Hp+A*Hpp
+              V=np.cos(m*q);VP=-m*np.sin(m*q);VPP=-m*m*V
+              return np.stack((R*V,RP*V,R*VP,RPP*V,RP*VP,R*VPP),-1)
+          
+          def windows(theta,q):
+              C=np.cos(axis.join)**2
+              out=[]
+              for a,b,n in ((0,C,4),(C,1,4)):
+                  width=max((b-a)/n,.0005)
+                  for i in range(n):
+                      for m in (0,2,4):
+                          out.append(scalar(theta,q,a+(i+.5)*width,.95*width,m))
+              return out
+          
+          def whiten_jac(A,G):
+              e,f,g=np.moveaxis(G,-1,0)
+              d,m,n=np.moveaxis(A,-1,0);p=f/e;v=g-f*p
+              return np.stack((d/e,np.sqrt(2)*(m-p*d)/np.sqrt(e*v),(n-2*p*m+p*p*d)/v),-1)
+          
+          def phys(A,G):
+              P,U,Q,D,E,F=np.moveaxis(A,-2,0)
+              g=k.metric(U,Q);e,f,z=np.moveaxis(g,-1,0)
+              N=np.cross(U,Q);area=k.norm(N);N/=area[...,None]
+              a,b,c2=k.dot(D,N),k.dot(E,N),k.dot(F,N)
+              tr=(a*z-2*b*f+c2*e)/area**2
+              K=(a*c2-b*b)/area**2
+              curv=.5*abs(tr)+np.sqrt(np.maximum(.25*tr*tr-K,0))
+              tensor=whiten_jac(g-G,G)
+              return tensor,curv,N,np.stack((a,b,c2),-1)
+          
+          def angle_gate(defect,II,G):
+              # Eigenvectors and asymptotic lines in the frozen metric's orthonormal frame.
+              x=whiten_jac(II,G)
+              a,b,d=np.moveaxis(x,-1,0);b=b/np.sqrt(2.)
+              arr=np.stack((a,b,b,d),-1).reshape((*a.shape,2,2));ev,vec=np.linalg.eigh(arr)
+              i,j=ev[...,0],ev[...,1]
+              use=(i<-.001)&(j>.001)
+              if not np.any(use):return 0.
+              i,j=i[use],j[use];V=vec[use]
+              w0=np.sqrt(j/(j-i))[...,None]*V[...,0]
+              w1=np.sqrt(-i/(j-i))[...,None]*V[...,1]
+              f=defect[use];peak=0.
+              for direction in (w0+w1,w0-w1):
+                  u,v=direction.T
+                  peak=max(peak,float(np.max(f[:,0]*u*u+np.sqrt(2.)*f[:,1]*u*v+f[:,2]*v*v)))
+              return peak
+          
+          class Grid:
+              def __init__(self,nr,nx,nq):
+                  self.th,_=k.grids(nr,nx,nq)
+                  self.q=2*np.pi*np.arange(nq)/nq
+                  self.G=k.metric(*np.moveaxis(self.raw(0)[...,1:3,:],-2,0))
+                  self.fix=[]
+                  theta=self.th[:,None];q=self.q
+                  p=np.sin(theta)*np.cos(q);a=np.cos(theta)*np.cos(q)
+                  b=-np.sin(theta)*np.sin(q);d=-p;e=-np.cos(theta)*np.sin(q)
+                  mark=np.stack((p,a,b,d,e,-p),-1)
+                  for phase,z in zip(times[1:],words):
+                      def fn(x,y,q):
+                          return c.fulljet(x,y,q,high,z,phase,49,25)[0]-c.raw_fields(x,y,q,phase)[0]
+                      J=conv(self.th,self.q,fn)
+                      assert abs(J[-1,0,0,0])<2.e-12, (phase,J[-1,0,0,0])
+                      J[...,0]-=J[-1,0,0,0]*mark
+                      self.fix.append(J)
+                  self.win=windows(self.th,self.q)
+                  self.size=4*(1+len(self.win))+3*len(self.win)
+          
+              def raw(self,t):
+                  return conv(self.th,self.q,lambda x,y,q:c.fulljet(x,y,q,low,clock(t),t,21,10)[0])
+          
+              def frame(self,t):
+                  A=self.raw(t)
+                  for a,F in zip(timespline(t,times)[1:],self.fix):A+=a*F
+                  return A
+          
+              def basis(self,Y,full):
+                  B=[]
+                  for F in self.fix:
+                      B.append(F if full else F[...,1:3,:])
+                      for W in self.win:
+                          if full: B.append(product(W,F))
+                          else:
+                              B.append(W[...,0,None,None]*F[...,1:3,:]+W[...,1:3,None]*F[...,0,None,:])
+                  for axis_id in range(3):
+                      for W in self.win:
+                          if axis_id==0:
+                              W=W.copy();W[...,0]-=W[-1,0,0]
+                          if full:P=product(W,Y)
+                          else:P=W[...,0,None,None]*Y[...,1:3,:]+W[...,1:3,None]*Y[...,0,None,:]
+                          mask=np.eye(3)[axis_id]
+                          B.append(P*mask)
+                  return B
+          
+              def actual(self,t,z,full=True):
+                  Y=self.frame(t)
+                  A=Y.copy()
+                  if np.any(z):
+                      for j,F in enumerate(self.fix):
+                          offset=j*(1+len(self.win))
+                          h=sum(v*w for v,w in zip(z[offset+1:offset+1+len(self.win)],self.win))
+                          h[...,0]+=z[offset]
+                          A+=product(h,F)
+                      offset=4*(1+len(self.win))
+                      for j in range(3):
+                          h=sum(v*w for v,w in zip(z[offset+j*len(self.win):offset+(j+1)*len(self.win)],self.win))
+                          if j==0:h[...,0]-=h[-1,0,0]
+                          A[...,j]+=product(h,Y)[...,j]
+                  r,cur,N,II=phys(A,self.G);P=A[...,0,:]
+                  return dict(maxppm=float(1e6*k.spectrum(r).max()),rmsppm=float(1e6*np.sqrt(np.mean(r*r))),
+                              curv=float(np.max(cur)),initial_or_current_radius=float(k.norm(P).max()),mark=P[-1,0].tolist(),
+                              signed_weighted_support_margin=float(np.min(k.dot((P-.33055*N)*np.array([1.,1.,.12]),N))),
+                              frozen_clock_asymptotic_excess_ppm=float(1e6*angle_gate(r,II,self.G)))
+          
+              def optimize(self,t):
+                  A=self.frame(t)
+                  basis=self.basis(A,False)
+                  initial=A[...,1:3,:].copy();cur=initial.copy()
+                  z=np.zeros(len(basis));weight=np.ones(self.G.shape[:2]);history=[]
+                  for it in range(4):
+                      U,V=np.moveaxis(cur,-2,0);R=whiten_jac(k.metric(U,V)-self.G,self.G)
+                      cols=[]
+                      for B in basis:
+                          du,dv=np.moveaxis(B,-2,0)
+                          cols.append(whiten_jac(np.stack((2*k.dot(du,U),k.dot(du,V)+k.dot(dv,U),2*k.dot(dv,V)),-1),self.G))
+                      J=np.stack(cols,-1)
+                      J=(J*weight[...,None,None]).reshape(-1,len(basis))
+                      rhs=(weight[...,None]*R).ravel()
+                      scale=np.maximum(np.sqrt(np.mean(J*J,axis=0)),1.e-9)
+                      J/=scale
+                      H=J.T@J;H.flat[::len(basis)+1]+=len(rhs)*3.e-6
+                      step=np.linalg.solve(H,-J.T@rhs)/scale
+                      df=sum(a*b for a,b in zip(step,basis))
+                      # Bound change in actual material derivatives, independent of coordinate coefficient sizes.
+                      E,F,G=np.moveaxis(self.G,-1,0)
+                      maxphys=max(np.max(k.norm(df[...,0,:])/np.sqrt(E)),np.max(k.norm(df[...,1,:])/np.sqrt(G)),1.e-16)
+                      limit=min(1.,.002/maxphys);best=float(np.mean(rhs**2));pick=0.
+                      for f in (1.,.45,.17,.06):
+                          beta=f*limit
+                          UU,VV=np.moveaxis(cur+beta*df,-2,0)
+                          res=whiten_jac(k.metric(UU,VV)-self.G,self.G)
+                          sc=float(np.mean((weight[...,None]*res)**2))
+                          if sc<best:pick=beta;best=sc
+                      z+=pick*step;cur+=pick*df
+                      R=whiten_jac(k.metric(*np.moveaxis(cur,-2,0))-self.G,self.G)
+                      err=k.spectrum(R);weight=.4+np.minimum(5.,err/max(np.percentile(err,80),1.e-11))**1.25
+                      history.append([pick,float(1e6*err.max()),float(1e6*np.sqrt(best)),maxphys])
+                  return z,history
+          
+          if __name__=='__main__':
+              c.npar=6;axis=k.Coordinates();k.axis=axis
+              ar=c.get_file(16522564566,'e572ac868fe406e6b76b36a62458e3f48b496d7c6a77046eefe04f2f3783e916')
+              p=np.load(io.BytesIO(ar.read('coupled-state.npz')),allow_pickle=False)
+              assert p['paid']==118 and p['npar']==6
+              low=c.position_space(21,19,10);clock=c.interpolation(p['ts'],p['controls'])
+              high=c.position_space(49,49,25);times=np.linspace(0,1,5)
+              words=[]
+              old=[(16528661007,'5ee1399478ecc0c46de4f8015d30be17c42d5b2e3c0578e37a88478a78430efa'),
+                   (16528416648,'eb50233ea36aa09f90ca2f561bf2f144c597ad9cd6902c77555887e6162df25e'),
+                   (16527098218,'72bdd9ea656c554620934673138f01f3dea1e117760568c34deb1fef768a9850'),
+                   (16528385831,'f4741ab6ae56329f3b7f59c745db587d44edaa69dfa73ee7ccb68c7bd0a9cba2')]
+              for t,(aid,sha) in zip(times[1:],old):
+                  arc=c.get_file(aid,sha);d=np.load(io.BytesIO(arc.read('coupled-state.npz')),allow_pickle=False)
+                  assert (int(d['D']),int(d['M']),int(d['K']))==(49,49,25) and float(d['t'])==t
+                  words.append(d['z'])
+              count=int(os.environ['NODES']);knots=np.linspace(0,1,count);report=[]
+              geo=Grid(32,58,132);controls=[np.zeros(geo.size)]
+              for t in knots[1:]:
+                  log('weave-input',phase=float(t),data=geo.actual(t,np.zeros(geo.size)))
+                  z,history=geo.optimize(t)
+                  controls.append(z)
+                  log('spatial',phase=float(t),history=history,data=geo.actual(t,z))
+                  np.savez_compressed('weave-state.npz',knots=knots,controls=controls)
+              controls=np.asarray(controls)
+              interp=CubicSpline(knots,controls,axis=0,bc_type='natural')
+              for n1,n2,nq,nt in [(48,80,166,2*count-1),(72,116,222,4*count-3)]:
+                  val=Grid(n1,n2,nq)
+                  for t in np.linspace(0,1,nt):
+                      log('full-movie',phase=float(t),grid=[n1,n2,nq,nt],data=val.actual(t,interp(t)))
+          WEAVE_SOURCE
+          python -u weave.py
+          wc -c weave.py weave-state.npz weave.json
+          sha256sum weave.py weave-state.npz weave.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: woven-higher-sections-${{ matrix.nodes }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/weave/weave.py
+            ${{ runner.temp }}/weave/weave-state.npz
+            ${{ runner.temp }}/weave/weave.json
