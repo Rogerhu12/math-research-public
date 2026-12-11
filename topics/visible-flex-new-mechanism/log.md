@@ -164,3 +164,5 @@
 - A [实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 19326 盒覆整域；C²、初径<2.96、厚度≥.296、双签材幅≥.895、真异像同物成立。仍缺同g和加密。
 
 - A 在 .github/workflows/ 增加 analytic-oval-enclose-the-material-strain.yml，用于整域度量谱双侧检验及严格超限子盒。
+
+- A 在 .github/workflows/ 增加 analytic-oval-vary-the-pole-quadratic-and-shared-curve.yml，用于保持两轴半径差放开腰形与整个极点二次型。
