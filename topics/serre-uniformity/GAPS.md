@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-no-loss-to-the-class-group-on-the-signature-components-and-a-lift-criterion-with-arbitrary-poles**](results/R2119-no-loss-to-the-class-group-on-the-signature-components-and-a-lift-criterion-with-arbitrary-poles.md) 已证明。用 Greither 定理的精确二部修正证明已选符号成分上的半除子类自动为零。另对 p≡3 mod 4 且 J 为二进单位，任何分母下，每个 ψ(2)=1、ψ(7)≠1、上下半区函数在 ψ 及逆特征同时非零的轨道都给出一个独立分裂方向，适用 H≪δ^{−2}p⁵ log p 或同时质量平衡。由二处的首个 Fourier 系数证明所有新覆盖几何独立。
+
+若 2 生成颜色群则没有这种新增方向。多极点的平衡仍容许任意大的总质量。
+
 [**R2119-a-fifth-power-height-bound-and-simultaneous-balance-of-the-masses-on-the-split-lifts**](results/R2119-a-fifth-power-height-bound-and-simultaneous-balance-of-the-masses-on-the-split-lifts.md) 已证明。分裂检验通过的奇整点满足 h(J)≪p⁵ log p。更一般地，p≡3 mod 4、J 为二进单位且分母为平方时，匹配空间先取实际半除子类的核，设维数 r。则 H≪δ^{−2}p⁵ log p 或实处和所有真极点的每个非零线性标记的有符号质量 ≤δH。特别 ω(B)+1≥(2^{−r}+δ²)^{−1}。用单支高阶消失和辅助函数范数控制零点。
 
 仍允许大量极点近似均匀分布。奇数阶极点又会阻碍全局平方类，整点高度窗口仍非空。
