@@ -778,6 +778,14 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
             az=max(np.arange(32)*np.pi/32,key=cover)
             options=[('local-balls',None),('whole-polygon-strip',az),('transverse-polygon-strip',az+np.pi/2)]
             records={}
+            local_files=list(directory.rglob('actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz'))
+            config=json.loads((Path(environ['GITHUB_WORKSPACE'])/'topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json').read_text())
+            if config.get('continue_the_actual_nonzero_local_disk'):
+                if len(local_files)!=1:raise ValueError('one retained local-disk coefficient file is required')
+                from r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull import reconstruct_saved_local
+                current_world,name=reconstruct_saved_local(current_world,local_files[0])
+                records['retained local coefficient entry']=name
+                options=options[1:]
             for name,angle in options:
                 rec=apply_disks(current_world,grid,cylinder,contact,r,out/name,merit,times,O,C,win,bounds,angle)
                 records[name]=[(v['model'],v['norm'],v['peak']) for v in rec['independent']]
