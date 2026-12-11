@@ -53,3 +53,16 @@ in the code's normalized frame. A single common column enters this term and all 
 The independent 17-clock recheck gives the last spectral maximum at $(t,y,x)=(0,.0039306,.4609375)$ close to the waist. The largest focal ratio is instead at $(1,.917521,1.837890625)$. The maximum mirror ratio is .916823 and the minimum sampled area factor .88534. The fit has not crossed $K=0$. The focal overshoot and the large registered metric error remain. These calculations provide no all-time tube certificate.
 
 Archive 16517860398 SHA-256 ce95c0e4e95afe74067dd4bbe7986c310ed9dbabb0ebda576fff73836b24ed31. `compatible-pole-0.npz` and `compatible-pole-1.npz` SHA-256 52085ec8833f53ab91d28fe596662b091ab28e14b7f79152566c6aa18c4a2ed2 and f1d270eefd4bc349afac1a033cc16673cbd1be66cbd4461619ad90496e36967d.
+
+## Two derivatives of the physical fields under three knot insertions
+
+The [prolonged physical disk](https://github.com/Rogerhu12/math-research-public/blob/f6ce46f1cde7b6e1338722dd7165a41700cc95b3/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f6ce46f1cde7b6e1338722dd7165a41700cc95b3/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48776484365 continue the signed determinant and all three metric components together. The radial basis gains .0051, .022 and .915. The profile basis dimension rises from ten to thirteen. The comparison field goes from nine to eleven Fourier modes with both signs of the nonzero frequencies. Its old values agree after coefficient insertion at the tested points to floating-point zero. The relative errors for the position basis through two derivatives are below $6.7\cdot10^{-16}$. The polar Hessian determinant discrepancies over all three checks are below $4.45\cdot10^{-16}$. Centered differencing in the shared polar curvature at step $10^{-6}$ gives relative cost derivative error $3.55\cdot10^{-9}$.
+
+| updates | shared polar curvature | peak spectrum | peak focal | initial enclosing radius | min comparison determinant |
+|---|---:|---:|---:|---:|---:|
+| 32 | −.12367959 | .03805842 | 1.185950 | 1.484557 | .796180 |
+| 84 | −.15133487 | .02890586 | 1.049072 | 1.485449 | .795669 |
+
+The verification grid has 17 clocks. The final peak spectrum is at $(t,y,x)=(0,.302373,.0888671875)$, and the focal ratio at $(0,.987445,.2705078125)$. Thus the actual new branch has not improved on the previous 60-step field in either independent peak. The first stage has a large discrepancy between its training and testing clocks. This motivates freeing time controls and retaining the literal waist between lattice shifts. The sampled determinant and initial radius do not furnish a continuum proof.
+
+Archive 16527104316 SHA-256 fb7847eed5ee9952b5dca491a7513d5579fda92a7d2bed3e0adbc022e09ca725. `compatible-pole-0.npz` SHA-256 34123e88a3b8f8546b963603dce129f9ea293299aecea72c9b9d26ea39568faa, `compatible-pole-1.npz` SHA-256 af01f1dca3526d17cfa41bc3266910977f4181431f6f0ff662e49fdd52950a7e.
