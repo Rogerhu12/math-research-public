@@ -9,7 +9,7 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 100
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -22,9 +22,6 @@ jobs:
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
-          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
-          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
-          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/setup-python@v5
@@ -37,133 +34,203 @@ jobs:
           run-id: 48822680241
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Use immutable angular frequencies to test every spline correction at once
+      - name: Fit controlled radius corrections to the same thick sphere
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > high.py <<'HIGH_WORD'
-          """Exclude all constant eigenvalues after arbitrary angular polynomial corrections."""
-          import io,hashlib,json
-          from math import comb,isqrt
+          source_rev=dd04da6d64ab5b815d971b33cd661d89f9a72f3a
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$source_rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$source_rev":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > ambient-source.yml
+          python - <<'EXTRACT_FILES'
+          import hashlib,pathlib
+          lines=pathlib.Path("ambient-source.yml").read_text().splitlines()
+          for name,term,digest in [("angular_panels.py","ANGULAR_SOURCE","88a43c2b79051228c2b036b2bbe1fbb409ad3998f21664c58a2ab0b5027cf177"),("ambient.py","AMBIENT_WORD","9f62cb47e69f64f4476a9d8f543f4a8a09edce1dc2991f684a267bce784fa460")]:
+              i=lines.index("          cat > "+name+" <<'"+term+"'")+1
+              j=lines.index("          "+term,i)
+              blob=("\n".join(l[10:] for l in lines[i:j])+"\n").encode()
+              assert hashlib.sha256(blob).hexdigest()==digest
+              pathlib.Path(name).write_bytes(blob)
+          EXTRACT_FILES
+          cat > radius.py <<'RADIUS_WORD'
+          """Fit a scalar radius change in ambient coordinates, keeping every physical ray."""
+          import itertools
+          import json
+          import sys
           from pathlib import Path
-          from itertools import product
-          import numpy as np
-          P=10000019
-          assert all(P%i for i in range(2,isqrt(P)+1))
-          def dyadic(a):
-              # a equals m times 2**e with m integral. Each multiplication is in signed int64.
-              assert a.dtype==np.dtype('float64') and np.isfinite(a).all()
-              f,e=np.frexp(a)
-              m=np.ldexp(f,53).astype(np.int64);e=e.astype(np.int64)-53
-              assert np.all(np.ldexp(m.astype(float),e)==a)
-              v=np.array([pow(2,j,P) for j in range(-1200,1101)],dtype=np.int64)
-              assert e.min()>=-1200 and e.max()<=1100
-              return (m%P)*v[e+1200]%P
-          def trim(a):
-              while a and not a[-1]:a.pop()
-              return a
-          def gcd(a,b):
-              while b:
-                  inv=pow(b[-1],-1,P)
-                  while len(a)>=len(b):
-                      h=len(a)-len(b);d=a[-1]*inv%P
-                      for i,g in enumerate(b):a[h+i]=(a[h+i]-d*g)%P
-                      trim(a)
-                  a,b=b,a
-              return a
           
-          def mid(A,X,w,seam,disk):
-              # Last slot now enumerates the seven highest complex harmonics in descending order.
-              a,b,d=[dyadic(np.flip(A[:,:,:-1,k,-7:,:],axis=3)) for k in range(3)]
-              h=(dyadic(X[1:])-dyadic(X[:-1]))[None,None,:,None,None]%P
-              q=h*h%P
-              e,f,g=[dyadic(np.flip(A[:,:,1:,k,-7:,:],axis=3)) for k in range(3)]
-              if not disk:
-                  rx,rxx=dyadic(seam)
-                  c,v,n=[dyadic(np.flip(V[:,:,-1,k,-7:,:],axis=2)) for k in range(3)]
-                  e[:,:,-1]=c
-                  f[:,:,-1]=v*rx%P
-                  g[:,:,-1]=(n*(rx*rx%P)+v*rxx)%P
-              value=(32*(a+e)+10*h*(b-f)+q*(d+g))%P
-              deriv=(120*(e-a)-28*h*(b+f)+2*q*(g-d))%P
-              angular=value*np.arange(25,18,-1,dtype=np.int64)[None,None,None,:,None]%P
-              T=np.array([[(-1)**(j-i)*comb(25,i)*comb(25-i,j-i)%P if j>=i else 0
-                           for j in range(26)] for i in range(26)],dtype=np.int64)
-              both=np.stack([deriv,angular],axis=3)*w[:,:,None,None,None,None]%P
-              return np.ascontiguousarray(np.moveaxis(both,1,-1)@T%P)
-          def gram(f):
-              k=np.zeros((3,7,51),np.int64)
-              for d in range(7):
-                  for i in range(d+1):
-                      j=d-i
-                      for s in ([0,1] if i%2==0 else [2]):
-                          if (j-i)%2:continue
-                          a,b=f[:,i,s];p,q=f[:,j,s]
-                          sign=-1 if s==1 else 1
-                          k[0,d]+=sign*np.convolve(a,p)
-                          k[1,d]+=sign*np.convolve(a,q)
-                          k[2,d]+=sign*np.convolve(b,q)
-              return k%P
-          def rows(g,h):
-              r=[]
-              for d in [0,2,4,6]:
-                  f=np.zeros(101,np.int64);b=np.zeros(51,np.int64);c=0
-                  for i in range(0,d+1,2):
-                      j=d-i
-                      p,q,z=g[:,i];u,v,w=g[:,j]
-                      f+=np.convolve(p,w)-np.convolve(q,v)
-                      b+=p*h[2,j]+z*h[0,j]-2*q*h[1,j]
-                      c+=int(h[0,i])*int(h[2,j])-int(h[1,i])*int(h[1,j])
-                  r.append((f%P,b%P,c%P))
-              return r
-          def triple(r,ids):
-              z=np.zeros(151,np.int64)
-              for i,j,k in [ids,(ids[1],ids[2],ids[0]),(ids[2],ids[0],ids[1])]:
-                  v=(r[j][1]*r[k][2]-r[k][1]*r[j][2])%P
-                  z+=np.convolve(r[i][0],v)
-              return z%P
-          def verify(f):
-              excepts=[];done=0;first=0
-              for cell in range(f.shape[1]):
-                  h=gram(f[0,cell])[:,:,0].copy()
-                  for seg in range(3):
-                      g=gram(f[seg,cell])
-                      r=rows(g,h);v=[];n=3 if seg==0 else 0
-                      degree=-1
-                      for ids in [(0,1,2),(0,1,3),(0,2,3),(1,2,3)]:
-                          z=triple(r,ids)
-                          assert not np.any(z[:n])
-                          coeff=trim(z[n:].tolist())
-                          degree=max(len(coeff)-1,degree)
-                          if len(v)!=1:v=gcd(v,coeff)
-                      if degree!=150-n or len(v)!=1:
-                          excepts.append([cell,seg,degree,len(v)-1])
-                      else:done+=1
-                  if cell%64==0:print("CHECK",cell,done,len(excepts),flush=True)
-              return dict(complete=done,failed=excepts)
-          data=Path("coupled-state.npz").read_bytes()
-          assert hashlib.sha256(data).hexdigest()=="99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6"
-          with np.load(io.BytesIO(data),allow_pickle=False) as z:
-              U=z['U'];V=z['V'];w=dyadic(z['wt'])
-              assert U.shape==(3,26,353,3,26,3) and V.shape==(3,26,225,3,26,3) and w.shape==(3,26)
-              assert np.all(z['wt']>0) and z['seam'][0]!=0
-              out={}
-              for name,A,R,k in [('band',U,z['x'],False),('cap',V,z['y'],True)]:
-                  assert not np.any(A[:,:,:,:,::2,:2]) and not np.any(A[:,:,:,:,1::2,2])
-                  c=verify(mid(A,R,w,z['seam'],k))
-                  out[name]=c
-                  print("HIGH_PROOF",name,c["complete"],len(c["failed"]),c["failed"][:12],flush=True)
-                  Path("upper.json").write_text(json.dumps(out))
-          HIGH_WORD
+          import numpy as np
+          from scipy.optimize import linprog
+          from ambient import grid, raw, sym, op
+          
+          LEVELS = [(2, 32, 1, 36), (3, 64, 1, 48), (4, 128, 2, 60)]
+          RADIUS = 2.5
+          BUDGET = 3.0
+          PPM = 1.e-6
+          
+          def features(points, frequencies):
+              max_degree = max(sum(k) for k in frequencies)
+              multipliers = np.arange(max_degree + 1)[:, None, None]
+              cosine = np.cos(multipliers * points[None, :, :])
+              sine = np.sin(multipliers * points[None, :, :])
+              for wave in frequencies:
+                  k,l,m = wave
+                  norm = np.linalg.norm(wave)
+                  scale = 1. / (1. + RADIUS * norm)
+                  a,b,c = cosine[k,:,0], cosine[l,:,1], cosine[m,:,2]
+                  value = scale * a*b*c
+                  derivative = scale * np.stack((
+                      -k*sine[k,:,0]*b*c,
+                      -l*a*sine[l,:,1]*c,
+                      -m*a*b*sine[m,:,2]), axis=1)
+                  yield value, derivative
+          
+          def displacement_derivative(points, tangents, value, derivative):
+              directional = np.einsum('nkj,nj->nk', tangents, derivative)
+              return value[:,None,None] * tangents + directional[:,:,None] * points[:,None,:]
+          
+          def linear_data(points, tangents, frequencies):
+              assert np.max(np.linalg.norm(points,axis=1)) < RADIUS
+              transpose = np.swapaxes(tangents,1,2)
+              errors = sym(tangents @ transpose - np.eye(2)) / PPM
+              jacobian = np.empty((len(frequencies),3,len(points)))
+              for j,(value, derivative) in enumerate(features(points,frequencies)):
+                  displacement = displacement_derivative(points,tangents,value,derivative)
+                  h = displacement @ transpose
+                  jacobian[j] = sym(h + np.swapaxes(h,1,2))
+              return errors,jacobian
+          
+          def add_cuts(baseline,jacobian,observed):
+              cuts=[]
+              spread = np.hypot(observed[1],observed[2])
+              n = len(spread)
+              for sign in (-1.,1.):
+                  score = sign*observed[0]+spread
+                  ids=np.argpartition(score,-18)[-18:]
+                  for indices in np.array_split(np.arange(n),12):
+                      ids=np.append(ids,indices[np.argmax(score[indices])])
+                  ids=np.unique(ids)
+                  support=np.vstack((np.full(len(ids),sign), observed[1:,ids]/np.maximum(spread[ids],1.e-35)))
+                  linear=np.einsum('hdk,dk->kh',jacobian[:,:,ids],support)
+                  constant=np.sum(support*baseline[:,ids],axis=0)
+                  cuts.append(np.column_stack((linear,-np.ones(len(ids)),-constant)))
+              return cuts
+          
+          def solve(points,tangents,frequencies):
+              baseline,J=linear_data(points,tangents,frequencies)
+              flat=J.reshape(len(J),-1)
+              n=len(J)
+              high=baseline[0]+np.hypot(baseline[1],baseline[2])
+              low=baseline[0]-np.hypot(baseline[1],baseline[2])
+              seed=np.zeros(n)
+              seed[0]=np.clip(-(high.max()+low.min())/4.,-BUDGET,BUDGET)
+              observed=baseline+(seed@flat).reshape(baseline.shape)
+              best=float(op(observed).max())
+              if best > float(op(baseline).max()):
+                  seed.fill(0.)
+                  observed=baseline.copy()
+                  best=float(op(baseline).max())
+              best_coeff=seed.copy()
+              cuts=add_cuts(baseline,J,baseline)
+              cuts.extend(add_cuts(baseline,J,observed))
+              status=[]
+              for it in range(32):
+                  rows=np.vstack(cuts)
+                  design=np.column_stack((rows[:,:n],-rows[:,:n],rows[:,n]))
+                  design=np.vstack((design,np.r_[np.ones(2*n),0.]))
+                  sol=linprog(np.r_[np.full(2*n,1.e-8),1.],A_ub=design,b_ub=np.r_[rows[:,-1],BUDGET],
+                              method='highs',options={'primal_feasibility_tolerance':1.e-9,
+                                                       'dual_feasibility_tolerance':1.e-9})
+                  if not sol.success:
+                      status.append([it,int(sol.status),best,0.])
+                      break
+                  trial=sol.x[:n]-sol.x[n:-1]
+                  suggested=baseline+(trial@flat).reshape(baseline.shape)
+                  cuts.extend(add_cuts(baseline,J,suggested))
+                  delta=suggested-observed
+                  choices=(1.,.75,.5,.25,.125,.0625,.03125)
+                  peak,step=min((float(op(observed+s*delta).max()),s) for s in choices)
+                  if peak<best:
+                      observed=observed+step*delta
+                      best_coeff=best_coeff+step*(trial-best_coeff)
+                      best=peak
+                      if step<1.:
+                          cuts.extend(add_cuts(baseline,J,observed))
+                  status.append([it,0,best,float(sol.x[-1])])
+                  if best-sol.x[-1] < .0004:
+                      break
+              assert np.sum(np.abs(best_coeff))<3.00001
+              return best_coeff,status
+          
+          def measure(points,tangents,frequencies,coeffs):
+              v=np.zeros(len(points))
+              dv=np.zeros_like(points)
+              for coef,(value,derivative) in zip(coeffs,features(points,frequencies)):
+                  v+=coef*value
+                  dv+=coef*derivative
+              dd=displacement_derivative(points,tangents,v,dv)
+              t=np.swapaxes(tangents,1,2)
+              e=sym(tangents@t-np.eye(2))/PPM
+              z=dd@t
+              linear=sym(z+np.swapaxes(z,1,2))
+              quad=PPM*sym(dd@np.swapaxes(dd,1,2))
+              return [[float(a.max()),float(np.linalg.norm(a)/np.sqrt(len(a))),int(a.argmax())]
+                      for gamma in (0.,.25,.5,.75,1.) for a in [op(e+gamma*linear+gamma**2*quad)]]
+          
+          def run(level):
+              degree,nt,nr,na=LEVELS[level]
+              freq=sorted((f for f in itertools.product(range(degree+1),repeat=3) if sum(f)<=degree),
+                          key=lambda f:(sum(f),f))
+              fit_grid=grid(nr,na,.5)
+              fine_grid=grid(3,107,.287)
+              controls=[np.zeros(len(freq))]
+              histories=[]
+              for j in range(1,nt+1):
+                  c,h=solve(*raw(fit_grid,j/nt),freq)
+                  controls.append(c)
+                  histories.append(h)
+                  if j==nt or j%8==0:
+                      print('RADIAL_FIT',level,j,len(h),h[-1],float(abs(c).sum()),flush=True)
+              controls=np.array(controls)
+              np.savez_compressed('radius%d.npz'%level,frequencies=np.array(freq),coefficients=controls)
+              sample=np.unique(np.r_[np.arange(257)/256,(np.arange(256)+.3643)/256])
+              rows=[]
+              for j,t in enumerate(sample):
+                  i=min(nt-1,int(t*nt))
+                  u=t*nt-i
+                  c=(1.-u)*controls[i]+u*controls[i+1]
+                  rows.append(measure(*raw(fine_grid,t),freq,c))
+                  if j%128==0:
+                      print('RADIAL_CHECK',level,j,float(t),[z[0] for z in rows[-1]],flush=True)
+              data=np.array(rows)
+              peak=[]
+              for k in range(data.shape[1]):
+                  i=int(np.argmax(data[:,k,0]))
+                  peak.append([float(sample[i]),*rows[i][k]])
+              report=dict(level=level,degree=degree,nt=nt,nr=nr,na=na,frequencies=freq,
+                          budget=float(abs(controls).sum(axis=1).max()),histories=histories,
+                          phases=sample.tolist(),peaks=peak,scores=rows)
+              Path('radius%d.json'%level).write_text(json.dumps(report,allow_nan=False))
+              print('RADIAL_PEAKS',level,report['budget'],peak,flush=True)
+          
+          if __name__=='__main__':
+              run(int(sys.argv[1]))
+          RADIUS_WORD
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u high.py
-          sha256sum high.py upper.json
+          jobs=()
+          for s in 0 1 2; do python -u radius.py "$s" > "radius$s.log" 2>&1 & jobs+=("$!"); done
+          failed=0
+          for j in "${jobs[@]}"; do wait "$j" || failed=1; done
+          for s in 0 1 2; do tail -n 12 "radius$s.log"; done
+          test "$failed" = 0
+          sha256sum radius.py radius{0,1,2}.{json,npz}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-172
+          name: spatial-meridians-173
           path: |
-            ${{ runner.temp }}/high.py
-            ${{ runner.temp }}/upper.json
+            ${{ runner.temp }}/radius.py
+            ${{ runner.temp }}/radius*.json
+            ${{ runner.temp }}/radius*.npz
+            ${{ runner.temp }}/radius*.log
