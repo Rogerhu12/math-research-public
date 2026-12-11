@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-simultaneous-scalar-reduction-at-every-ordinary-ramified-prime-of-the-aligned-cube",
+  "summary": "重合立方族中，K 的每一个分歧素数 r 都满足 r≡1 mod 3 和 (−p/r)=1。若 r≡1 mod 4，三层同时标量迫使 r=a²+(6pb)²≥36p²+1。分母为 p 次幂且素因子模 3p 只能为 ±1。",
+  "gap": "单凭固定有限素数的条件不能排空这个族。需要同时用全部变化的分歧条件。",
+  "more": "研究随域变化的环类限制和未分歧二、三层的传递。",
+  "msg": "impose the conductor six-p Gaussian norm on all ordinary ramified primes of an aligned cube"
+ }
+]
