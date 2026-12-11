@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2f9cdfb12c1e041bba52a61150e11ab23d3ded04。
+最近读过 README 的提交：815da7ee01d92b5f6ee6ec1ed9ce8b074dd3fdca。
 
 ## 近期已证明
+
+- [**R2119-paired-twists-for-arbitrary-real-and-imaginary-quadratic-fields-with-one-dyadic-place**](results/R2119-paired-twists-for-arbitrary-real-and-imaginary-quadratic-fields-with-one-dyadic-place.md) 已证明。任意实、虚二次域各有唯一二进位且 p 不分歧、不除两类数时，两扭曲分别有一阶和零阶中心值、相同算术秩及有限 Sha，可同任一原二挠非零检测共用一个基本商。两域在二处都分歧时改用向上的二同源，目标格的特征和恰消失。非 Wieferich 时同一商同时适用于全部这些域。
 
 - [**R2119-a-lower-level-meromorphic-differential-for-the-last-additive-difference**](results/R2119-a-lower-level-meromorphic-differential-for-the-last-additive-difference.md) 已证明。非循环第二层以上，对每个 m≥3，把最后差分模平方的局部有限性充要地化为前一层各父顶点 Hasse 形变参数上一条至多单极点的亚纯函数之和的微分权检验。用 Weil 配对导数归一与相对不同精确计算阈值，某个辅助输入确实有单极点。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-fifth-binary-coefficient-when-the-trace-at-three-may-be-a-nonunit**](results/R2119-the-fifth-binary-coefficient-when-the-trace-at-three-may-be-a-nonunit.md) 已证明。共同斜率 h 为二进单位时，无需三处特征值是单位即得 c₅²=mA+h² mod2。若三处射线特征和不是单位，则原斜率 m 不是单位，而首项 A 和第五项 c₅ 均为单位、剩余相同。证明改用实二次素数扭曲族和全局互反。
 
-- [**R2119-a-positive-density-family-of-real-quadratic-twists-from-one-binary-slope**](results/R2119-a-positive-density-family-of-real-quadratic-twists-from-one-binary-slope.md) 已证明。若共同斜率 h 不在 2R 中，每个 ℓ≡3 mod8 且 aℓ 是二进单位的好素数都给出 +2ℓ 扭曲上的显式无限阶点。素数密度为 (1−1/N)/4，N 为 p+1 的奇部。h 是单位时点在系数位本原，p 不除对应实二次域类数时该扭曲秩恰一。
-
 ## 当前缺口和工作文件
 
-归约给出全部输入的充要检验，实际核仍须按层计算。局部有限也不能直接推出存在全局有理点。
+这些扭曲只覆盖二处不分裂的二次域。原点的非平凡标准表示仍须另行比较。
 
-先求 m=3 最末一段的全部有限方向和第一临界商，再追踪较低次项的消去。
+在二处分裂的虚二次域改用未加权的水平轨道，利用二进赋值检验原形式本身的中心值。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
