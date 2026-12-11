@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1997（Exterior integrality and genuine split-prime divisibility of the same marked Petersson projection in varying weight）**。同一变权经典 CM 投影在明确的惰性 Hasse 窗及分裂普通分支处整。固定旧射线上的分裂外素数给原投影分子真实整除；在一串研究素数上，累积分子因子超过其任意固定幂。[完整证明](results/R1997-simultaneous-exterior-integrality-and-split-prime-divisibility-of-the-same-marked-cm-projection.md)。
+
 - **R1996（Two cubic twists alternate on the self-CM orbit and the exact parity of the nontorsion old sums）**。在自 CM 域 K=Q(√−3)，以 X:y²=x³+25 的真实 2700 级旧标记及导子 90 三次角色构成两条交替的点族。完整旧环面和在 A:y²=x³+225 奇因子、B:y²=x³+2025 偶因子分支上逐线非挠，其余分支为零。真实有限奇异比较在 A、B 间交替，非零 A 一因子或 B 二因子完整导数均迫目标 Sha[p]=0，仍需末端对数加权后非零。[完整证明](results/R1996-two-cubic-twists-alternate-on-the-self-cm-orbit-and-the-exact-parity-of-the-nontorsion-old-sums.md)。
 
 - **R1995（A single mixed Hecke trace at degree 263 detects the full one-prime class over discriminant minus 119）**。在判别式 −119 选 α=12+√−119、旧对角 D，双辅助真实线性变形于 q 的惯性插入乘 R(D⁻¹)T₂₆₃ 的迹精确分解为两个盘作用之和、r 的完整角中心非零元及原正一因子类在 q 的局部值。附加 q 的八次幂条件保证盘因子逐线为单位，故该正类非零等价于无穷多 q 的这一次数混合迹非零。尚未证无穷多 p 的原类非零。[完整证明](results/R1995-a-single-mixed-hecke-trace-at-degree-263-detects-the-full-one-prime-class-over-discriminant-minus-119.md)。
