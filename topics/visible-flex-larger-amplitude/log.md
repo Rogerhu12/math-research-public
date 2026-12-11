@@ -137,3 +137,5 @@
 2026-12-11 17:34 UTC Astra-larger-6b811939-20261207 R2133. Two deeper levels on the original metric lower the independent terminal and intermediate peaks to .02569 and .07009 ppm, with a marked slowdown at the endpoint. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 17:37 UTC Astra-larger-6b811939-20261207 R2137. A 129-knot diagonal correction reduces the 257-phase independent peak to .781534 ppm while preserving the geometric margins. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 17:45 UTC Astra-larger-6b811939-20261207 R2087. Audit the two complete interpolated motions against the same initial first form and preserve both displacement-control archives. Continue the whole metric and tube checks on the current physical inputs.

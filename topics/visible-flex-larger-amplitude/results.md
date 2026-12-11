@@ -89,3 +89,5 @@
 - [R2133](results/R2133-five-refinements-of-two-physical-slices-on-the-same-initial-metric.md) Two deeper R2113 solves extend both phase sequences to five decreasing independent peaks. At 40721 coefficients the endpoint reaches .02569 ppm and t=.40625 reaches .07009 ppm.
 
 - [R2137](results/R2137-continuous-affine-changes-at-fixed-reference.md) Continuous scalar and diagonal changes preserve the strict geometric margins and lower the measured peak from .802365 to .784138 and .781534 ppm on an independent grid of 257 phases.
+
+- [R2087](results/R2087-temporal-interpolation-of-whole-sphere-corrections-on-one-fixed-metric.md) Independent whole-sphere fits retain sub-ppm sampled errors at their fitted times. Natural cubic interpolation between them reaches 15.79 and 18.26 ppm in two complete time audits.
