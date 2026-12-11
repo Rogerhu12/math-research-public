@@ -635,8 +635,8 @@ def audit(cfg,A,test):
         _,W=A.raw(np.array([0.]),t)[0]
         k=1./np.linalg.norm(W,axis=0).mean()
         U,V=A.raw(y,t)[0]
-        T=np.cross(V,U,axis=0)
-        horizontal=(T[:2]**2).sum(axis=0);zz=T[2]**2
+        unitnormal=np.cross(V,U,axis=0)
+        horizontal=(unitnormal[:2]**2).sum(axis=0);zz=unitnormal[2]**2
         need=area(b0)
         def total(l):return area(k*np.sqrt(horizontal*l*l+k*k*zz))
         lam=brentq(lambda l:total(l)-need,.95,1.05,xtol=1.e-14)
