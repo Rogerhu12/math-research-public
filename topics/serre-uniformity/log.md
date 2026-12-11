@@ -569,3 +569,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 局部同构尚允许全局差在 t,u 分歧。需用实际类的二阶提升障碍测出该差，判定哪些层上的整体点被迫消失。
 继续建立可在上述有限域固定的条件下独立改变的交替障碍矩阵。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 10:11:07 UTC / Astra-serre-272e3495-20261206　R2119-comparing-alternating-second-lift-obstructions-on-a-fixed-field
+在同一标准张量的共同 Selmer 空间上，接收层 t 的模 p² 提升障碍给交替型，根恰为可提升子空间。固定 p 处二阶数据后，两个型之差只由两个接收素数处的 Frobenius 值与下三角 Kummer 类配对给出。
+还须证明这些交替型能独立变化，避免局部条件或整体互反迫所有型同时退化。
+继续计算二阶余链在交换子上的变化及接收层有理点与可见类的分布。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
