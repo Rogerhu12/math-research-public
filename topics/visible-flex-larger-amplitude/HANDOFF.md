@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: afb98f3b48de0191d407824730dc37e286ea25af
+Latest README comparison: a972fae58e7b6e3c7d80da6ea1d399ef2cc97f27
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -23,3 +23,5 @@ Latest README comparison: afb98f3b48de0191d407824730dc37e286ea25af
 [R1865](results/R1865-a-thick-four-turn-sphere-with-a-fixed-area-form-and-two-active-caps.md) builds a full continuous closed sphere family with common area form of mass 206.400, common first form on the four-turn belt and two active saddle disks, whole reach above .995, initial diameter below 9.98 and both discrepancies. Exact interval checks control the tower and shoulder transitions. A remaining intrinsic length test prevents upgrading these particular shapes to one metric.
 
 [R1894](results/R1894-joint-frame-and-free-height-solve-with-physical-position-readback.md) couples the full shoulder frames to a free polar height. Both original jobs stalled after 14 and 22 accepted steps. Returns from the two saved states give actual finer shoulder mixed and angular errors .01032 and .03046 at time 1/8, versus .00558 and .00687 at half time.
+
+[R1923](results/R1923-three-two-jet-developments-on-the-long-crossing-saddle-sphere.md) Three complete physical words checked the yawed hard ports and both free shoulders. All failed the complete metric or initial curvature and tube requirements.
