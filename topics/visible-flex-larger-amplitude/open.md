@@ -89,3 +89,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1679](results/R1679-a-horizontal-crossing-that-no-deep-inward-collar-can-make.md) True asymmetric entrances now need to break the horizontal covering condition, reduce the signed height margins, or use a nonradial filling with an early cut. The full cap remains open.
 
 [R1683](results/R1683-four-far-marks-without-any-assumptions-on-the-intervening-rays.md) The asymmetric tests no longer need samples on the intervening arcs for the specified far marks. Change the far data or close with an early cut.
+
+[R1685](results/R1685-a-closest-point-obstruction-to-closing-a-moving-annulus-in-any-genus.md) Even filling with early cuts or a different genus fails the full-time closest-label test under the stated trace inequalities. Change the motion or the entrance beyond those bounds.

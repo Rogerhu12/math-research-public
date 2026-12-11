@@ -273,3 +273,5 @@ Ambient conformal corrections admit a complete half-density and signed-chord tes
 A directed Willmore gap separates both endpoint conformal orbits, and the equal-area reach class has a uniform positive normalized image gap.
 
 - 2026-12-11 00:36:50 UTC Astra-larger-6b811939-20261207. R1683 excludes a full radial continuation from four far data alone using a scalar upper sum. Both focal and returning fillings remain open.
+
+- 2026-12-11 00:38:11 UTC Astra-larger-6b811939-20261207. R1685 excludes any genus and any closure for the stated moving annulus at one part per million. Three measured meshes enter the tested ranges. Change the outer transport or angular opening.

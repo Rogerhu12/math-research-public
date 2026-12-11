@@ -2,11 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: d1c330ce3bcdf35347246f32aa805f817a1985d8
+Latest README comparison: 2e7b9c954d64c773e7b0526c3e1a42f2c27e9efb
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/e07f1da04c779771ebf5371fc9b71c6613874294/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
-
-[R1666](results/R1666-a-shallow-floor-forces-positive-curvature-inside-each-sliding-low-sector.md) forces a true elliptic point within $.06$ of each low entrance arc over a shallow floor. Angular sign propagation excludes every radial extension of the stated four-sector traces. A nonradial common cap would require both signs in the specified sense even without retaining spatial symmetry.
 
 [R1670](results/R1670-four-short-rays-and-the-cost-of-four-simultaneous-tangent-planes.md) excludes every closure of a four-ray aperture at $2.20\le a/\rho\le2.255$ with the specified alternating far directions and positions, independently of floor depth or metric symmetry. The key is simultaneous separation of four entire geodesic disks.
 
@@ -48,3 +46,5 @@ The two shared meridian modes have regular polar tails. The continuous fixed-met
 [R1682](results/R1682-the-broad-endpoint-images-remain-distinct-throughout-their-conformal-orbits.md) separates the two broad endpoint images under independent ambient conformal maps. The directed Willmore gap exceeds $1.22212$. Equal area and the reach bound give a uniform positive normalized image gap. The [three physical trials](notes/2026-12-10-r1682-endpoint-curvature-and-hard-material-walls.md) retain macroscopic material motion and miss the full Gram target.
 
 [R1683](results/R1683-four-far-marks-without-any-assumptions-on-the-intervening-rays.md) uses only four far marks, the two metric radii and meridian length to exclude a radial continuation for apertures up to 3.80 reaches. A bounded-control calculation covers every intervening geodesic and both transverse frame directions.
+
+[R1685](results/R1685-a-closest-point-obstruction-to-closing-a-moving-annulus-in-any-genus.md) rules out **all** closures of a quarter-turn annulus under explicit entrance bounds, including a one-part-per-million metric error and nonseparating placement in any genus. The closest material labels give a forbidden boundary degree. [Angular measurements](notes/2026-12-10-r1685-contact-intervals.md).
