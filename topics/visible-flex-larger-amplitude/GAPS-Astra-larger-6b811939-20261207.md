@@ -48,6 +48,8 @@ R2163 已从这张锁定的细层球面导出 $t=0,1/4,1/2,3/4,1$ 的五份真�
 
 [R2178](results/R2178-two-frozen-initial-surfaces-on-eight-unseen-time-sections.md) 说明四个正钟的联合优化可能在未见时刻留下 $34$ ppb 以上残差。[R2182](results/R2182-eliminating-all-time-sections-against-a-common-gram-field.md) 的共享 Gram 消元允许所有时刻用相同的径向空间，仍须用真实初始面的度量验收。[R2186](results/R2186-fitting-common-initial-directions-by-their-normal-content.md) 以初面法向成分选方向，六张新初面上各自最坏校准时刻都在 $t=1$。[R2190](results/R2190-redistributed-rim-knots-on-two-frozen-normal-designs.md) 对其中两张冻结初面各测九时刻，全部十八对照随端部结点加密而下降。第二张最坏 $0.314842$ ppb，末端曲率读数 $3.029789$ 又超过此前充分界。必须在同一锁定输入上处理未见时刻、连续极值、厚度及 $0.01$ ppb 目标。
 
+[R2198](results/R2198-reprojecting-nonlinear-corrections-on-three-physical-predictors.md) 在三组已存物面的预测上再换初面，六个方案各验 16 到 22 个正时刻，最好为 $0.308245$ ppb。六组曲率最大值均出现在末端并超出 R2194 的换初面充分界。在同一原初面的十二方向凸包中，[R2317](results/R2317-a-contact-lower-bound-for-every-full-twelve-direction-sphere.md) 已对 $t=5/256$ 给出大于 $1.34485$ ppb 的严格下界，须补入这个凸包以外的场。
+
 另一条 R1808 平衡面路线已严格核对 [R2080](results/R2080-exact-selection-of-the-repeated-repaired-midpoint-and-the-two-adjacent-cap-slabs.md) 的极帽修复输入，两张整盘精确实现并向外延伸统一正宽 [R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md)。[R2096](results/R2096-whole-disk-darboux-sandwiches-and-two-true-polar-load-intervals.md) 在两处时间包住真余法向高度导数。仍须接上完整肩面并全域保厚度。[R2092](results/R2092-optimizing-signed-annulus-capacity-on-the-two-exact-repaired-cap-rims.md) 的细格有向载荷比超过 1，属于给定入射条件和曲率限额下的数值障碍。
 
 ## 原 R2118 闭球的连续度量与几何证书

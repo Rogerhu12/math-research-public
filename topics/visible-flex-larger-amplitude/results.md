@@ -41,3 +41,5 @@
 - [R2112](results/R2112-a-strict-continuum-overload-for-the-frozen-waist-and-the-true-repaired-caps.md) rigorously excludes a $c=3.014$ Codazzi–Gauss shoulder at each of the two critical times for the specified full R2016 Fourier waist trace and the true R2080 cap. The certified absolute load gaps exceed .1136 and .1271.
 
 - [R2108](results/R2108-a-physical-diameter-chord-and-curvature-thresholds-for-the-frozen-waist.md) proves $D_0>3.29174739$, hence the required reach forces both principal curvatures below 3.037901 in magnitude. The waist-only numerical thresholds exceed 3.30 on the finest grid. Four directed weights convert future flux gaps into bounds on required trace changes.
+
+- [R2198](results/R2198-reprojecting-nonlinear-corrections-on-three-physical-predictors.md) checks six new initial designs at 16–22 positive times each. The smallest sampled peak is .308245 ppb. All six curvature maxima occur at the endpoint and exceed the R2194 sufficient bound.
