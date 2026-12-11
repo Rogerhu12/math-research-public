@@ -6,15 +6,13 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root　运动鞍腰与水平整盖
+## A root　闭球面的实际共同度量
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/a2c764501e921559bf959c77df6064370342b7f0/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
+[既有同物整球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 已证初径<2.958991、.296整管、双签材幅与异像；[共同g仅6%](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md)。[旧极张量](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 有3ppm误差底，已改共同极K并修正物理混合项因子2。新完整张量族从实际末数组连续求解。
 
-[实际角图独验](notes/R940-the-actual-angular-primitive-exposes-the-failed-registration-of-the-gauss-cap.md) 真弧钟与极修正后原Gauss候选Jac最低−62.28，相对范数3.875；两级角积分差小，已改直接实解curl与相对范数。
+[真实curl帽及完整重配谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 的已保存首物范数.084，材料图实采Jac为正，但全谱最大4.906；有限数不够达标。当前同时续解稳定curl和直接三Gram，带实际面积/总H隐式根、全曲率与接触约束，仅初形限径。[稳定极点精确式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 的真实Jac已核到1e−9，每个接受步原子保存。
 
-[极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
-
-[首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 真实Jac已正、相对范数.084，完整谱仍4.906；极点稳定导数核至1e−9，从保存实场继续并接三Gram目标。
+[全部当前证明、输出与计算入口](open.md)。新物须独自证全时管、双幅和同一固定g，再冻结全部输入精化。旧几何证不迁移给新数组。
 
 ## B global　卷盘与完整外壳
 
