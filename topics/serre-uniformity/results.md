@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight**](results/R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight.md) 已证明。整模八非分裂标记给出两个同步单位式。p≡1 模四时不限制旋转域，高度 ≪p^{3/2}log²p，H≥Cp log p 时指数唯一。p≡3 模四有含域差异 w 的对应式。当 w≤p^{1/25} 时两类合计在 [P,2P) 内的实际 (J,p) 对数 ≪P^{99/100}log⁴P。
+
 - [**R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate**](results/R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate.md) 已证明。对 p≡1 模三和任意固定分母 N>1，若 log N≥Cp⁵(log⁺|J|+p log p)，则所有实际 J 至多 3^{ω(N)} 个。无需实高度下界。按极点阶数的循环移位取单位比，用两次有限位比较和首系数差的共轭范数排除同组第四点。
 
 - [**R2119-two-pell-sequences-and-eight-residue-classes-for-integral-invariants-with-a-nonsplit-marking-at-eight**](results/R2119-two-pell-sequences-and-eight-residue-classes-for-integral-invariants-with-a-nonsplit-marking-at-eight.md) 已证明。模八保持非分裂正规化子的整 J 无须立方条件即在两条固定 Pell 列中。算出八到四的有理映射 a=3+32(z−1)/(z²−2)²。若 K=D，通过 6000 以下辅助素数检验后模 156993135980040360 只余八行，各有 p 惰性条件。

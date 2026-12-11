@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight**](results/R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight.md) 已证明。整模八非分裂标记给出两个同步单位式。p≡1 模四时不限制旋转域，高度 ≪p^{3/2}log²p，H≥Cp log p 时指数唯一。p≡3 模四有含域差异 w 的对应式。当 w≤p^{1/25} 时两类合计在 [P,2P) 内的实际 (J,p) 对数 ≪P^{99/100}log⁴P。
+
+需对唯一的高点和低点作排除，另需处理 p≡3 模四的大 w。 研究模四到模八的余像分支，并比较二进标记与实际旋转域。
+
 [**R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate**](results/R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate.md) 已证明。对 p≡1 模三和任意固定分母 N>1，若 log N≥Cp⁵(log⁺|J|+p log p)，则所有实际 J 至多 3^{ω(N)} 个。无需实高度下界。按极点阶数的循环移位取单位比，用两次有限位比较和首系数差的共轭范数排除同组第四点。
 
 仍须排除单个真极点支及允许分母底数变化的全部点。 把局部相同标记的比较改到单点的多个特征上，检验是否能限制实际极点素数。
