@@ -1,4 +1,4 @@
-name: Measure complete radial curvature capacity along four Eulerian balanced conjugate flows
+name: Control the actual whole shoulder metric by its physical angular differential
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -106,103 +106,181 @@ jobs:
               assert src.count(head)==1
               pathlib.Path(name+".py").write_text(textwrap.dedent(src.split(head)[1].split(tail)[0]))
           PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 85683fde60b60a67196160d1d68ec614ca0fcf3a
-          git -C source show 85683fde60b60a67196160d1d68ec614ca0fcf3a:.github/workflows/larger-6b811939-osc-frozen-metric.yml > conjugate-parent.yml
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin dbdd9fc0bd250eef2d5264b633ff6d0ddcb39dd0
+          git -C source show dbdd9fc0bd250eef2d5264b633ff6d0ddcb39dd0:.github/workflows/larger-6b811939-osc-frozen-metric.yml > gaussian-parent.yml
           python - <<'PY'
           import pathlib,textwrap
-          ys=pathlib.Path('conjugate-parent.yml').read_text()
+          y=pathlib.Path('gaussian-parent.yml').read_text()
           h="          cat > gauss_exact.py <<'SURFACE'\n"
-          assert ys.count(h)==1
-          pathlib.Path('char_parent.py').write_text(textwrap.dedent(ys.split(h)[1].split('          SURFACE\n')[0]))
+          assert y.count(h)==1
+          pathlib.Path('gauss_exact.py').write_text(textwrap.dedent(y.split(h)[1].split('          SURFACE\n')[0]))
           PY
-          cat > threshold.py <<'RATES'
-          """Eulerian-convex endpoint conjugate flows; entire radial shape-spectrum bounds in initial-waist units."""
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 2fd39b740d4a9a330d5c4516233e001c5a120e6f
+          git -C source show 2fd39b740d4a9a330d5c4516233e001c5a120e6f:.github/workflows/larger-6b811939-osc-frozen-metric.yml > sparse-parent.yml
+          python - <<'PY'
+          import pathlib,textwrap
+          ys=pathlib.Path('sparse-parent.yml').read_text()
+          hd="          cat > sparse.py <<'FULLGRID'\n"
+          assert ys.count(hd)==1
+          pathlib.Path('sparse.py').write_text(textwrap.dedent(ys.split(hd)[1].split('          FULLGRID\n')[0]))
+          PY
+          cat > material_angle.py <<'MATERIAL'
+          """True angular variational development and sparse physical metric residual on the retained balanced inputs."""
           import os,json
           from pathlib import Path
           import numpy as np
+          from scipy.sparse import csr_matrix,hstack,vstack,bmat,diags
+          from scipy.sparse.linalg import spsolve
+          from scipy.interpolate import PchipInterpolator
           from coupled import Actual
-          from char_parent import dot
-          C=3.014;CUT=3.2
-          def trigs(q):
-              c=np.cos(q);s=np.sin(q);u=c.copy();v=s.copy();out=[np.ones_like(c)]
-              for j in range(1,10):
-                  out.extend((u,v));u,v=u*c-v*s,v*c+u*s
-              return np.stack(out,axis=-1)
-          def coefficients(P,M,x):
-              q=2*np.pi*np.arange(32)/32
-              _,U,V,H,W,Q=P(x,q);n=np.cross(V,U)
-              m=dot(n,W);b=dot(n,Q);_,Um,Vm,Hm,Wm,Qm=M(x,q);nm=np.cross(Vm,Um)
-              a=np.stack((dot(U,U),dot(U,V),dot(V,V),dot(U,W),dot(V,W),dot(U,Q),dot(V,Q),
-                          dot(n,H),m,b,dot(nm,Wm),dot(nm,Qm)),axis=1)
-              ft=np.fft.rfft(a,axis=0)/len(q);cv=np.stack([ft[0].real]+[z for j in range(1,10) for z in (2*ft[j].real,-2*ft[j].imag)])
-              # The derivative columns are the q derivatives of m,n of the two endpoints.
-              cd=np.zeros((19,4))
-              for j in range(1,10):cd[2*j-1]=j*cv[2*j,8:12];cd[2*j]=-j*cv[2*j-1,8:12]
-              return np.column_stack((cv,cd))
-          class Screen:
-              def __init__(self,d,n,nq,nt):
-                  self.q=q=2*np.pi*np.arange(nq)/nq;self.nq=nq;self.dx=CUT/n
-                  self.t=((1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2)[:,None]
-                  P,M=Actual(d,0),Actual(d,1);self.A=np.array([coefficients(P,M,x) for x in np.linspace(0,CUT,2*n+1)])
-                  cp=trigs(q)@self.A[0];E,F,G=cp[:,:3].T;D=E*G-F**2;self.nw=np.array([-cp[:,9],-cp[:,11]])/np.sqrt(D)
-                  X=P(0.,q);self.speed=np.sqrt(dot(X[2][:,:2],X[2][:,:2]));self.n=n
-              def fields(self,i,q,t,rho):
-                  v=np.moveaxis(trigs(q)@self.A[i],-1,0)
-                  E,F,G,UM,VM,UQ,VQ,h0,m0,n0,m1,n1,m0q,n0q,m1q,n1q=v
-                  D=E*G-F**2;Delta=(h0*n0-m0**2)/D
-                  f0=-m0/n0;f1=-m1/n1;f0q=-(m0q+f0*n0q)/n0;f1q=-(m1q+f1*n1q)/n1
-                  ratio=(n1/n0)**rho
-                  w=t*ratio/(1-t+t*ratio);wq=rho*w*(1-w)*(n1q/n1-n0q/n0)
-                  f=(1-w)*f0+w*f1;fq=(1-w)*f0q+w*f1q+wq*(f1-f0)
-                  A=(G*UM-F*VM-E*VQ+F*UQ)/D;B=(E*VM-F*UM)/D;Cq=(G*UQ-F*VQ)/D
-                  I=B-A*f-Cq*f**2
-                  K=Delta/D;Y=D*(C+K/C);S=E+2*F*f+G*f**2;disc=Y**2-4*S*G*Delta
-                  sq=np.sqrt(np.maximum(disc,0));lo=abs(Y-sq)/(2*S);hi=(Y+sq)/(2*S)
-                  return f,fq,I,2*Cq*Delta,disc,lo,hi,n0,n1,D
-              def run(self,rho):
-                  nt=len(self.t);start=np.broadcast_to(self.q,(nt,self.nq)).copy()
-                  z=np.stack((start,0*start,0*start,0*start))
-                  lower=np.full_like(start,-np.inf);upper=np.full_like(start,np.inf);threshold=np.zeros_like(start)
-                  minDisc=np.full(nt,np.inf);minJ=np.full(nt,np.inf);check=np.zeros(2)
-                  def rhs(i,z,inspect):
-                      q,j,I,H=z;f,fq,a,source,disc,lo,hi,np0,np1,D=self.fields(i,q,self.t,rho)
-                      J=np.exp(j);w=np.exp(2*(j-I))
-                      if inspect:
-                          np.maximum(lower,H+w*lo**2,out=lower);np.minimum(upper,H+w*hi**2,out=upper);np.maximum(threshold,H,out=threshold)
-                          np.minimum(minDisc,disc.min(axis=1),out=minDisc);np.minimum(minJ,J.min(axis=1),out=minJ)
-                          for k,idx,raw in ((0,0,np0),(1,-1,np1)):
-                              orig=raw[idx]**2/D[idx];pred=(self.nw[k]**2-H[idx])/w[idx]
-                              check[k]=max(check[k],float(np.max(abs(pred-orig)/(1e-5+orig))))
-                      return np.stack((f,fq,a,w*source))
-                  for i in range(self.n):
-                      h=self.dx;a=rhs(2*i,z,True);b=rhs(2*i+1,z+h*a/2,False);c=rhs(2*i+1,z+h*b/2,False);d=rhs(2*i+2,z+h*c,False)
-                      z+=h*(a+2*b+2*c+d)/6
-                  rhs(2*self.n,z,True)
-                  floor=np.sqrt(np.maximum(0.,lower))/self.speed;ceil=np.minimum(np.sqrt(np.maximum(0.,upper))/self.speed,self.speed/.33143)
-                  floor=np.maximum(floor,np.roll(floor,self.nq//2,axis=1));ceil=np.minimum(ceil,np.roll(ceil,self.nq//2,axis=1))
-                  old=((1-self.t)*self.nw[0]+self.t*self.nw[1])/self.speed
-                  # Retain negative upper bounds and discriminants as actual failure channels.
-                  stats=np.stack((minDisc,minJ,upper.min(1),(ceil-floor).min(1),1-floor.mean(1),ceil.mean(1)-1,
-                                  (old-floor).min(1),(ceil-old).min(1),(self.nw[0]**2-threshold).min(1)),axis=-1)
-                  if not all(np.isfinite(c).all() for c in (stats,check,floor,ceil)):raise ArithmeticError('nonfinite Eulerian screen')
-                  print('FULL_RAY_CURVATURE_CAPACITY',self.n,self.nq,rho,stats.min(0).tolist(),stats.max(0).tolist(),check.tolist(),flush=True)
-                  return stats,floor,ceil,check
+          from common_ray import dot
+          from gauss_exact import geometry
+          from sparse import maker
+          
+          def raw_angles(g):
+              if hasattr(g,'angular_geometry'):return g.angular_geometry
+              X=np.moveaxis(np.array([g.P(i,g.q+1.e-23j) for i in g.x]),0,1);a=geometry(X)
+              g.angular_geometry=[w.imag/1e-23 for w in (a[3][1],a[5],a[6],a[7])]
+              return g.angular_geometry
+          
+          def develop_angular(g,z,der,sel):
+              (h,m,n),_,_,_=g.shape(z,False);sh=n.shape;na=g.ng
+              f,fx,fq,w,wx,wq=[p+(op@c).reshape(sh) for p,op,c in zip(g.prior,[g.U,g.Ux,g.Uq]*2,[z[:na]]*3+[z[na:]]*3)]
+              nq=np.exp(f)*g.nq+n*fq;mq=g.mq+g.dsq*w+g.ds*wq;hq=(g.dtq+2*m*mq-h*nq)/n
+              cg,vq,aq,bq=raw_angles(g);b,v,a=g.b,g.v,g.a;gamma=g.gamma
+              Gq=-(bq*g.gx[1]+b*cg)/v-gamma*vq/v
+              W=m/v;Wq=mq/v-W*vq/v;K=(h-a*W)/b;Kq=(hq-aq*W-a*Wq)/b-K*bq/b
+              gamma0=-b[0]*g.gx[2][0]/v[0];kap0=(m[0]-a[0]*n[0]/v[0])/b[0];ell0=n[0]/v[0]
+              S=g.st;F,T,V,N=np.moveaxis(S,1,0)
+              Sq=np.stack((v[0,:,None]*V,gamma0[:,None]*V+kap0[:,None]*N,-gamma0[:,None]*T+ell0[:,None]*N,-kap0[:,None]*T-ell0[:,None]*V),axis=1)
+              p=np.concatenate((S,Sq),axis=1)
+              nr=g.nr;B=np.zeros((*p.shape,2*nr)) if der else None
+              if der:
+                  R=g.R[:,None,:];n1=n[:,:,None]*R;m1=g.ds[:,:,None]*R;nn=nq[:,:,None]*R;mm=g.dsq[:,:,None]*R;zero=np.zeros_like(n1)
+                  dn=np.concatenate((n1,zero),axis=-1);dm=np.concatenate((zero,m1),axis=-1)
+                  dnq=np.concatenate((nn,zero),axis=-1);dmq=np.concatenate((zero,mm),axis=-1)
+                  am=2*m/n;bn=-h/n
+                  dh=am[:,:,None]*dm+bn[:,:,None]*dn
+                  dhq=am[:,:,None]*dmq+(2*mq/n-am*nq/n)[:,:,None]*dm+bn[:,:,None]*dnq+(-hq/n-bn*nq/n)[:,:,None]*dn
+                  dW=dm/v[:,:,None];dWq=(dmq-vq[:,:,None]*dW)/v[:,:,None]
+                  dK=(dh-a[:,:,None]*dW)/b[:,:,None]
+                  dKq=(dhq-aq[:,:,None]*dW-a[:,:,None]*dWq-bq[:,:,None]*dK)/b[:,:,None]
+              def mat(b,a,g,k,w):
+                  M=np.zeros((len(g),4,4));M[:,0,1]=b;M[:,0,2]=a;M[:,1,2]=g;M[:,2,1]=-g
+                  M[:,1,3]=k;M[:,3,1]=-k;M[:,2,3]=w;M[:,3,2]=-w;return M
+              def matrices(i):
+                  A=mat(b[i],a[i],gamma[i],K[i],W[i]);Q=mat(bq[i],aq[i],Gq[i],Kq[i],Wq[i])
+                  R=np.zeros((len(g.q),8,8));R[:,:4,:4]=A;R[:,4:,4:]=A;R[:,4:,:4]=Q;return R
+              def rhs(i,y,B,M):
+                  dy=M@y
+                  if B is None:return dy,None
+                  J=(M@B.reshape(len(g.q),8,-1)).reshape(B.shape)
+                  def force(k,w,Y):
+                      d=np.zeros((len(g.q),4,3,2*nr));d[:,1]=Y[:,3,:,None]*k[:,None,:];d[:,2]=Y[:,3,:,None]*w[:,None,:]
+                      d[:,3]=-Y[:,1,:,None]*k[:,None,:]-Y[:,2,:,None]*w[:,None,:];return d
+                  J[:,:4]+=force(dK[i],dW[i],y[:,:4])
+                  J[:,4:]+=force(dK[i],dW[i],y[:,4:])+force(dKq[i],dWq[i],y[:,:4])
+                  return dy,J
+              def inc(a,s,d):return None if a is None else a+s*d
+              rr=[];ac=[];bc=[];shapes=[];support=[]
+              def save(i):
+                  Q=p[:,4]/v[i,:,None];err=Q-p[:,2];rr.append(err)
+                  X=p[:,0];T=p[:,1];V=p[:,2];U=T-(a[i]/b[i])[:,None]*err
+                  e=dot(U,U)-1;ff=dot(U,Q);gg=dot(Q,Q)-1
+                  shapes.append([float(np.max(abs(u))) for u in (e,ff,gg,abs(e+gg)/2+np.hypot((e-gg)/2,ff))])
+                  trueN=np.cross(Q,b[i,:,None]*T+a[i,:,None]*V);area=np.sqrt(dot(trueN,trueN));trueN/=area[:,None]
+                  support.append(float(np.min(dot((X-.331*trueN)*[1.5,1.5,1.],trueN))))
+                  if B is not None:
+                      ac.append(B[:,4]/v[i,:,None,None]-B[:,2]);bc.append(B[:,0]/v[i,:,None,None])
+              if 0 in sel:save(0)
+              for i in range(0,len(g.x)-1,2):
+                  hstep=g.sx;A=matrices(i);Z=matrices(i+1);C=matrices(i+2)
+                  y,Y=rhs(i,p,B,A);z,Zz=rhs(i+1,p+hstep*y/2,inc(B,hstep/2,Y),Z)
+                  w,Ww=rhs(i+1,p+hstep*z/2,inc(B,hstep/2,Zz),Z);d,D=rhs(i+2,p+hstep*w,inc(B,hstep,Ww),C)
+                  p+=hstep*(y+2*z+2*w+d)/6
+                  if B is not None:B+=hstep*(Y+2*Zz+2*Ww+D)/6
+                  if i+2 in sel:save(i+2)
+              J=None
+              if B is not None:
+                  Q=g.Q.toarray()
+                  # Material angular spline derivative, independent of the radial basis.
+                  from sparse import periodic
+                  _,qp=periodic(g.q,g.Q.shape[1]);qp=qp.toarray()
+                  Js=[]
+                  for aa,bb in zip(ac,bc):
+                      for k in range(3):
+                          cols=[]
+                          for i in (0,1):
+                              a0=aa[:,k,i*nr:(i+1)*nr];b0=bb[:,k,i*nr:(i+1)*nr]
+                              d=a0[:,:,None]*Q[:,None,:]+b0[:,:,None]*qp[:,None,:];cols.append(csr_matrix(d.reshape(len(g.q),-1)))
+                          Js.append(hstack(cols,format='csr'))
+                  J=vstack(Js,format='csr')
+              r=np.asarray(rr)
+              return r.transpose(0,2,1).ravel(),J,[float(np.max(abs(r))),np.max(shapes,axis=0).tolist(),min(support)]
+          def evaluate(f,v,flag=False,full=False,scale=3.5):
+              # Separate quadrature rows for the real physical norm and the two differential compatibilities.
+              r,J,st=f.evaluate(v,flag,full);g=f.g;ng=2*g.ng;nrx=g.x.size*g.q.size
+              ww=np.ones(len(r));ww[:2*nrx]=.035;ww[2*nrx:3*nrx]=.85
+              nn=(len(g.x)-1)//2
+              if full:sel=set(range(0,2*nn+1,2))
+              else:sel={2*int(i) for i in np.linspace(0,nn,min(nn+1,17)).round()}
+              u,A,raw=develop_angular(g,v[:ng],flag,sel);w=scale*np.sqrt(nrx/(len(sel)*len(g.q)))
+              loss=np.r_[ww*r,w*u];M=None
+              if flag:
+                  P=hstack([A,csr_matrix((A.shape[0],len(v)-ng))],format='csr')
+                  M=vstack([J.multiply(ww[:,None]),w*P],format='csr')
+              return loss,M,st,raw
           def run():
-              word=int(os.environ['SECTION']);z=np.load('previous-'+str(word%2)+'/coupled-cap-shoulder.npz');d=float(z['balanced']);os.environ['BALANCED_D']=str(d)
-              rho=(0.,.5,1.,2.)[word];records=[]
-              for n,nq,nt in ((120,256,25),(240,512,49)):
-                  f=Screen(d,n,nq,nt);s,lo,hi,check=f.run(rho);records.append([n,nq,nt,s.tolist(),check.tolist()])
-              np.savez_compressed('full-shape-angle-wall.npz',t=f.t[:,0],q=f.q,lower=lo,upper=hi,rho=rho,d=d)
-              Path('whole-spectrum.json').write_text(json.dumps(dict(word=word,orders=records),allow_nan=False))
+              w=int(os.environ['SECTION']);z=np.load('gauss-'+str(w)+'/two-codazzi-states.npz');p=np.load('sparse-'+str(w)+'/sparse-physical-gauss.npz')
+              d=float(z['d']);assert d==float(p['d']);os.environ['BALANCED_D']=str(d);P,M=Actual(d,0),Actual(d,1)
+              nr,mo,nj,mc,n,nq,ny,nt,it,nr2,na=(4,[0,1,2,4,6],4,6,50,151,34,9,17,11,36) if not w else (6,[0,1,2,3,4,6,8],6,8,66,203,42,13,20,15,52)
+              assert (nr2,na)==(int(p['radial']),int(p['angular']))
+              make=maker(P,M,n,nq,nr2,na,nr,mo,nj,mc,ny,z);ts=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2
+              ip=PchipInterpolator(p['t'],p['x'],axis=0);states=[];records=[];wt=3. if w==0 else 5.
+              def obj(r):return float(np.mean(r*r)+.025*np.sqrt(np.mean(r**4)))
+              for i,t in enumerate(ts):
+                  f,_=make(t);x=ip(t).copy();ng=2*f.g.ng
+                  if t in (0,1):x*=0.
+                  for _ in range(10):
+                      if min(f.d.res(f.d.state(f.cb,x[ng:]),False)[2])>.0015:break
+                      x[ng:]*=.6
+                  r,A,st0,raw0=evaluate(f,x,True,False,wt)
+                  dr=np.random.default_rng(197678+w*100+i).normal(size=len(x));dr/=np.linalg.norm(dr)
+                  errors=[]
+                  for h in (2e-6,5e-7):
+                      plus=evaluate(f,x+h*dr,False,False,wt)[0];minus=evaluate(f,x-h*dr,False,False,wt)[0];pred=A@dr
+                      errors.append(float(np.max(abs((plus-minus)/(2*h)-pred))/(1+np.max(abs(pred)))))
+                  if min(errors)>1.5e-5 or not np.isfinite(errors).all():raise ArithmeticError(('true material tangent/control variation',i,errors))
+                  print('PHYSICAL_ANGULAR_CALIBRATION',w,i,errors,raw0,flush=True)
+                  lm=.0003;hist=[]
+                  for j in range(it if 0<i<nt-1 else 0):
+                      if j:r,A,_,_=evaluate(f,x,True,False,wt)
+                      weight=1+.025*r*r/np.sqrt(np.mean(r**4)+1e-32);B=A.T@A.multiply(weight[:,None]);dg=np.maximum(B.diagonal(),1e-6)
+                      step=spsolve((B+lm*diags(dg)).tocsc(),-A.T@(weight*r))
+                      s=obj(r);a=0.
+                      for k in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625,.001953125):
+                          try:rn,_,st,raw=evaluate(f,x+k*step,False,False,wt)
+                          except (ValueError,FloatingPointError):continue
+                          if np.isfinite(rn).all() and min(st[6])>2e-6 and obj(rn)<s:x+=k*step;a=k;s=obj(rn);break
+                      lm=max(1e-8,.68*lm) if a>=.25 else min(1e3,2.1*lm)
+                      hist.append([a,s,lm])
+                  _,_,st,raw=evaluate(f,x,False,True,wt);records.append([float(t),errors,raw0,hist,st,raw]);states.append(x)
+                  print('MATERIAL_NORMALIZED_TENSOR',w,i,raw,st[3:8],flush=True)
+                  np.savez_compressed('true-angle-states.npz',t=ts[:len(states)],x=states,d=d)
+              fine=maker(P,M,2*n,2*nq+1,nr2,na,nr,mo,nj,mc,2*ny+1,z);ip2=PchipInterpolator(ts,states,axis=0);val=[]
+              for t in (1-np.cos(np.pi*np.arange(2*nt-1)/(2*nt-2)))/2:
+                  f,_=fine(t);_,_,st,raw=evaluate(f,ip2(t),False,True,wt);val.append([float(t),st,raw])
+                  print('MATERIAL_ANGLE_FULL_MOVIE',w,float(t),raw,st[3:8],flush=True)
+              Path('true-angle-development.json').write_text(json.dumps(dict(rows=records,independent=val),allow_nan=False))
           if __name__=='__main__':run()
-          RATES
+          MATERIAL
           python -m py_compile *.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
       - name: Restore the original high elliptic-cap starting height
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
-          items=[[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","hi","holonomy-cap"],[16550786233,18054,"7f8e1d2bebecca89d0063c9da94b5c9327449c84e3dab1b9d7809a0454b89ca3","previous-1","coupled-cap-shoulder"],[16550452262,9372,"ebae8a747a148fed4c4ca4e527d8a942e84af65e6f81a0a88c96962ec20afe21","previous-0","coupled-cap-shoulder"]]
+          items=[[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","hi","holonomy-cap"],[16554470601,33461,"30c834bf9ffa954d130074818fac2b5b3e9c47de4ef0b8b2bdc79733f6139e1d","gauss-1","two-codazzi-states"],[16553571182,13987,"6c3701c47c26c98480aa5466da73ff9addccd97151594c9902d8dc0ca8aadd12","gauss-0","two-codazzi-states"],[16554392884,115263,"44f34577f606b4206f59dda066895be3e268527b60218a79a94db1e51db708d0","sparse-1","sparse-physical-gauss"],[16554112621,41104,"54963b6904a8ba8c2f04fe8c74e073fdfea86b14734df8914fd3dff31d970ca9","sparse-0","sparse-physical-gauss"]]
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -217,7 +295,7 @@ jobs:
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","threshold.py"])
+          p=subprocess.Popen(["python","material_angle.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -226,8 +304,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: full-ray-curvature-capacity-${{ matrix.part }}
+          name: real-angle-full-material-${{ matrix.part }}
           path: |
-            full-shape-angle-wall.npz
-            whole-spectrum.json
+            true-angle-states.npz
+            true-angle-development.json
           retention-days: 30
