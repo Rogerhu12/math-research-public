@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=4ebf2e559bf9b7ed65a5480e3272a0982654e695
+          baseline=ae5c8fef282a83090c66fea4aa72ad2c9641a3d0
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,13 +26,13 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Certify independent broken paths through the limiting platform throat
+      - name: Bound a single permanent upper mark without any other upper centre
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Adaptive platform cover with a middle path and independent rays to its intersections.
+          // One upper mark only. No diameter support from either other platform.
           #include <bits/stdc++.h>
           using namespace std;
           using D=long double;
@@ -92,7 +92,7 @@ jobs:
           struct Box{
            D x,X,y,Y,R,H,target=0;
            bool empty(){
-             if(sq(A-X)+y*y>sq(A-2.30939L*R)+1.e-8L)return true;
+             if(sq(A-X)+y*y>sq(A-2.307L*R)+1.e-8L)return true;
              if((A-x)*cs(T)+Y*sn(T)<A-1-.0000001L)return true;
              V c=side.p+side.n*H;
              if(sq(x-c.x)+sq(y+c.y)>sq(8*H+.00002L))return true;
@@ -115,12 +115,7 @@ jobs:
            V outside(D s,D z){
              V c=opposite.p+opposite.n*H;
              D d=rt(sq(9*H+.00003L)-sq(c.x-s)-sq(c.z-z))-c.y;
-             constexpr D k=.86602540378443864676L;
-             D low=-.5L*X+k*y,high=-.5L*x+k*Y,hy=k*x+.5L*y;
-             D e=max({0.L,s-high,low-s});
-             D q=rt(sq(9*H+.00003L)-sq(e)-sq(Z-H-z))-hy;
-             d=min(d,q);
-             assert(max(sq(c.x-s)+sq(c.y+d)+sq(c.z-z),sq(e)+sq(hy+d)+sq(Z-H-z))>sq(9*H+.00002L));
+             assert(sq(c.x-s)+sq(c.y+d)+sq(c.z-z)>sq(9*H+.00002L));
              return {s,-d,z};
            }
            vector<Point> core,tail;
@@ -207,7 +202,7 @@ jobs:
            int status=b.run(1);
            if(!status||status==4){counts[d][status==4?4:1]++;return;}
            counts[d][status+1]++;
-           if(d==4){
+           if(d==3){
              xlo=min(xlo,x);xhi=max(xhi,X);ylo=min(ylo,y);yhi=max(yhi,Y);rlo=min(rlo,r);rhi=max(rhi,H);
              if(counts[d][status+1]<=6)cout<<setprecision(10)<<"candidate "<<status<<" "<<x<<" "<<X<<" "<<y<<" "<<Y<<" "<<r<<" "<<H<<endl;
              return;
@@ -217,14 +212,14 @@ jobs:
             cover(a?xm:x,a?X:xm,c?ym:y,c?Y:ym,j?rm:r,j?H:rm,d+1);
           }
           int main(){
-           for(int k=0;k<18;k++){
-             for(int i=0;i<17;i++)for(int j=0;j<36;j++){
-                D x=.58L+.025L*i,y=.30L+.025L*j,r=.254L+.002L*k;
-                cover(x-eps,x+.025L+eps,y-eps,y+.025L+eps,r-eps,min(r+.002L+eps,.289856L),0);
+           for(int k=0;k<15;k++){
+             for(int i=0;i<21;i++)for(int j=0;j<45;j++){
+                D x=.58L+.02L*i,y=.30L+.02L*j,r=.254L+.0024L*k;
+                cover(x-eps,x+.02L+eps,y-eps,y+.02L+eps,r-eps,min(r+.0024L+eps,.289856L),0);
              }
              cout<<"control "<<k<<" "<<counts[0][1]<<endl;
            }
-           for(int d=0;d<=4;d++){
+           for(int d=0;d<=3;d++){
               cout<<"bounds "<<d;for(auto v:counts[d])cout<<" "<<v;cout<<endl;
            }
            cout<<setprecision(12)<<"gap "<<xlo<<" "<<xhi<<" "<<ylo<<" "<<yhi<<" "<<rlo<<" "<<rhi<<endl;
@@ -235,7 +230,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-intermediate-ray
+          name: spatial-lone-platform
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
