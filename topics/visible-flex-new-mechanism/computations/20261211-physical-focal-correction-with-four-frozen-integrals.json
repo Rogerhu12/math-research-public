@@ -127,72 +127,12 @@
     1.1685164277651916,
     1.2517374252112787
   ],
-  "schedule": [
-    {
-      "steps": 14,
-      "angles": 103,
-      "shift": 0.451,
-      "times": [
-        0,
-        0.25,
-        0.5,
-        0.75,
-        1
-      ],
-      "off": [
-        0.047,
-        0.187,
-        0.381,
-        0.529,
-        0.743,
-        0.928
-      ],
-      "bend": 6,
-      "price": 28,
-      "focus": 0.962,
-      "stay": 1.4,
-      "slabs": 16,
-      "mu": 0.0005
-    },
-    {
-      "steps": 23,
-      "angles": 141,
-      "shift": 0.216,
-      "times": [
-        0,
-        0.125,
-        0.25,
-        0.375,
-        0.5,
-        0.625,
-        0.75,
-        0.875,
-        1
-      ],
-      "off": [
-        0.021,
-        0.117,
-        0.271,
-        0.397,
-        0.517,
-        0.715,
-        0.869,
-        0.979
-      ],
-      "bend": 12,
-      "price": 52,
-      "focus": 0.958,
-      "stay": 0.71,
-      "slabs": 32,
-      "mu": 0.00009
-    }
-  ],
   "sources": [
     {
-      "id": 16502447249,
-      "zip": "dae3b03ff53e9a6f985be84b916b44c7e89fc1edcf84bf98588cd8bc265f0260",
-      "sha": "a3296887fc5b65d5e247171a7d069aea0df1fedcc0dca52538ebf3947c70ca8d",
-      "input": "annulus/four-angle-1.npz"
+      "id": 16503360048,
+      "zip": "d7c241166f0884d09bcf64ef2593d8007a17589ca9c371b99811d14970bae23b",
+      "sha": "0f78229c1fdc0d1eca613a95a952d71a42bf3892b3cb64a92c5a925cf4b06173",
+      "input": "annulus/four-geometry-1.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -238,7 +178,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Preserve the actual accepted four-root coefficients and all metric parameters. Make genuine corrections of the raw physical support on the four-integral leaf and measure all returned corrected support fields at 17 and 33 clocks. Retain both area invariants, both mirror lengths and the complete original angle and potential coefficients.",
+  "continuation": "Use every accepted corrected support at t=i/32 unchanged. Insert seven interior clocks on each slab using actual new four-constraint solves at the same 28x104 quadrature. Re-price the unchanged comparison profile, potential and material angle on the repaired family.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -284,5 +224,39 @@
     1
   ],
   "radial_order": 16,
-  "angular_order": 64
+  "angular_order": 64,
+  "dense": true,
+  "evaluation": {
+    "angles": 63,
+    "shift": 0.476,
+    "off": [
+      0.047,
+      0.209,
+      0.477,
+      0.719,
+      0.927
+    ],
+    "steps": 31,
+    "mu": 0.0007,
+    "metric": 0,
+    "excess": 0,
+    "bend": 330,
+    "focus": 0.987,
+    "price": 490,
+    "pde": 1,
+    "norm": 3,
+    "curl": 0.5,
+    "times": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "registered": 14,
+    "registration_subdivisions": 4,
+    "strain_weight": 71,
+    "strain_goal": 0.021,
+    "strain_sharp": 0.001
+  }
 }
