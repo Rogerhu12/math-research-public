@@ -367,3 +367,5 @@
 
 - R940 已证明 [全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md) 1672区间全过，收缩总价<.899834，曲率<1.059，固定g连续C²嵌入，仍为双边界环带。
 - R940 已证明 [全时.92法球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md) 同1672区间双向球全过，半径.92，翼面和回带最小支撑余量分别>.00002249、.00007476（舍入扣量前）。尚缺盖相关的点对。
+
+- [The accepted physical and registered torus mixture lowers both spectral extremes](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md). [Compact material null curves and a joint orientation hull](results/R940-a-compact-material-pullback-of-an-associated-minimal-disk-changes-the-closed-world-with-an-identical-quadratic-tensor-at-every-time.md) give a separate physical direction with a common quadratic metric increment.
