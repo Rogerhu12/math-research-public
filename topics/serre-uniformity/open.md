@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-a-low-degree-unit-equation-hierarchy-with-negligible-field-discriminant**（已证明）：[完整证明](results/R2119-a-low-degree-unit-equation-hierarchy-with-negligible-field-discriminant.md)。任意无界反例列在次数 1、2、3、4、6 的实际小分点域上分别强迫单位方程根基/高度≤5/6、2/3、1/2、1/3、o(1)，各域的归一判别式对数亦为 o(高度)。完整推导两个 X₀ 参数及统一误差，不假设域固定。
+
+次数至多六且判别式对数可忽略的单位方程仍无所需无条件高度上界。密度上界不能排除孤立原点。 将同一 λ 的 Galois 对称和 p 次极阶用于这些低次数方程，寻找不依赖一般 abc 的障碍。
+
 **R2119-a-scalar-or-simultaneously-inert-dichotomy-for-the-full-mass-of-each-cm-polynomial**（已证明）：[完整证明](results/R2119-a-scalar-or-simultaneously-inert-dichotomy-for-the-full-mass-of-each-cm-polynomial.md)。除 O_Δ(ηH) 的对数质量外，每个固定 CM 类多项式的素因子只能同时惰于实际 K 与 CM 域，或模 p Frobenius 为标量且 q 由导子乘 p 的主范数型表示。惰性支的标记和 q 另满足同一有限域范数关系。可对任意固定有限批不同 CM 序同时要求素数和相对位置分离。
 
 两种 Frobenius 支均仍可能承担大质量。要利用同一原有理数对应不同类多项式时的加法关系或同一分点域的关联。 检验惰性支能否同时通过方向限制与原二挠字符，及主范数支能否与同一有理分母结合。
