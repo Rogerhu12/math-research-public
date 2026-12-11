@@ -412,3 +412,5 @@
 - R940 已证明 [真动解析卵圆带](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 同一负K度量双侧.42光滑续解，.16双球，.13全时达reach .296含边界。轴距差.895、D₀<2.86且异像。反射单盘只余盘内球和高度≥.296|N高|，仍须闭盘共同g。
 
 - R940 已证明 [不依赖度量的异像](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) 中心反演与水平镜下，严格负K的凸腰唯一。任两时闭补即使非径、近似也不全等；双签.895仅用两端腰标。
+
+- R940 已证明 [水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
