@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：4b6ff2037a57bb33a90259d03e4c9cbb82b738be。
+最近读过 README 的提交：2f9cdfb12c1e041bba52a61150e11ab23d3ded04。
 
 ## 近期已证明
+
+- [**R2119-a-lower-level-meromorphic-differential-for-the-last-additive-difference**](results/R2119-a-lower-level-meromorphic-differential-for-the-last-additive-difference.md) 已证明。非循环第二层以上，对每个 m≥3，把最后差分模平方的局部有限性充要地化为前一层各父顶点 Hasse 形变参数上一条至多单极点的亚纯函数之和的微分权检验。用 Weil 配对导数归一与相对不同精确计算阈值，某个辅助输入确实有单极点。
 
 - [**R2119-a-fixed-sextic-unit-and-cancellation-of-the-cm-contribution-on-the-odd-pure-cubic-unit-line**](results/R2119-a-fixed-sextic-unit-and-cancellation-of-the-cm-contribution-on-the-odd-pure-cubic-unit-line.md) 已证明。整 B2 奇纯三次单位线且 3 恰除 p+1 时，在固定域 Q(ω,∛2) 以显式单位作三次互反。3 整除 c 时 p 和反向支撑 L 的剩余符号乘积必须为 ω²。c≡1 时用中心 CM 点自身作同一互反计算，精确消去 p 项，L 的乘积必须为一。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-positive-density-family-of-real-quadratic-twists-from-one-binary-slope**](results/R2119-a-positive-density-family-of-real-quadratic-twists-from-one-binary-slope.md) 已证明。若共同斜率 h 不在 2R 中，每个 ℓ≡3 mod8 且 aℓ 是二进单位的好素数都给出 +2ℓ 扭曲上的显式无限阶点。素数密度为 (1−1/N)/4，N 为 p+1 的奇部。h 是单位时点在系数位本原，p 不除对应实二次域类数时该扭曲秩恰一。
 
-- [**R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level**](results/R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level.md) 已证明。设第二射影层非循环且横向上跳为 j。每个 i≥2 的横平面和轴在驯基域上的上跳分别是 (i−2)n+j、(i−1)n。第三级在轴子域与横向子域各用一次单位过滤，排除中跳和小跳的另一个候选，以上各层由对数递推。三种坏约化深度全部适用。
-
 ## 当前缺口和工作文件
 
-分裂反向素数的根仍有选择，互反乘积也可能为一。尚须把这些检验同正向支撑和实际原点联系起来。
+归约给出全部输入的充要检验，实际核仍须按层计算。局部有限也不能直接推出存在全局有理点。
 
-继续检查三处未平移下降的有理三次特征能否强制正向支撑上新的独立条件。
+先求 m=3 最末一段的全部有限方向和第一临界商，再追踪较低次项的消去。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
