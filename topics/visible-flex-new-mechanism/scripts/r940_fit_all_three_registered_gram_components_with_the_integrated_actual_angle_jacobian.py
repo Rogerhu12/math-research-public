@@ -2,6 +2,7 @@
 from pathlib import Path
 import numpy as np
 from scipy import sparse as sp
+from scipy.interpolate import CubicSpline
 import json,sys,hashlib
 import r940_solve_the_actual_horizontal_cap_with_a_direct_material_angle_curl as driver
 import r940_reconstruct_the_regular_material_angle_and_price_its_complete_actual_gram_tensor as chart
@@ -137,8 +138,52 @@ class LocalFamily(BaseFamily):
         self.obj=[Patch(cfg,t,full,angles,(1-t)*seed[0]+t*seed[1]) for t in times]
         o=self.obj[0]
         self.k=o.k+1;self.p=o.p;self.q=o.q;self.n=sum(z.n for z in self.obj)
-        self.total=self.k+2*self.p+3*self.q
+        self.physical_times=np.array(cfg.get("physical_times",[0.,1.]))
+        self.scalar_times=np.array(cfg.get("scalar_times",[0.,.5,1.]))
+        self.total=self.k+len(self.physical_times)*self.p+len(self.scalar_times)*self.q
         self.maps=[self.mapping(t) for t in times]
+
+    def mapping(self,t):
+        k,p,q=self.k,self.p,self.q
+        rows=list(range(k));cols=list(range(k));data=[1.]*k
+        physical=CubicSpline(self.physical_times,np.eye(len(self.physical_times)),axis=0)(t)
+        scalar=CubicSpline(self.scalar_times,np.eye(len(self.scalar_times)),axis=0)(t)
+        for j,v in enumerate(physical):
+            rows.extend(range(k,k+p));cols.extend(range(k+j*p,k+(j+1)*p));data.extend([v]*p)
+        begin=k+len(physical)*p
+        for j,v in enumerate(scalar):
+            rows.extend(range(k+p,k+p+q));cols.extend(range(begin+j*q,begin+(j+1)*q));data.extend([v]*q)
+        return sp.csr_matrix((data,(rows,cols)),shape=(k+p+q,self.total))
+
+def refine_times(data,family):
+    x=data["X"];k=family.k;p=family.p;q=family.q
+    old_h=data["physical_times"] if "physical_times" in data else np.array([0.,1.])
+    old_f=data["scalar_times"] if "scalar_times" in data else np.array([0.,.5,1.])
+    new_h=family.f.physical_times;new_f=family.f.scalar_times
+    nh=len(old_h);nf=len(old_f)
+    assert len(x)==k+1+nh*p+nf*q
+    H=x[k+1:k+1+nh*p].reshape(nh,p)
+    F=x[k+1+nh*p:].reshape(nf,q)
+    errors=[]
+    def interpolate(times,values,knots):
+        assert len(knots)>=len(times)
+        for knot in times[2:-2]:
+            if not np.any(abs(knots[2:-2]-knot)<1.e-14):
+                raise ValueError("time refinement must preserve every effective cubic break")
+        before=CubicSpline(times,values,axis=0)
+        value=before(knots)
+        after=CubicSpline(knots,value,axis=0)
+        test=np.unique(np.r_[np.linspace(0.,1.,129),times,knots])
+        row=[float(np.max(abs(before(test,j)-after(test,j)))) for j in range(3)]
+        errors.append(row)
+        if max(row)>2.e-9*max(1.,float(np.max(abs(values)))):
+            raise ValueError("exact time prolongation check")
+        return value.ravel()
+    y=np.r_[x[:k+1],interpolate(old_h,H,new_h),interpolate(old_f,F,new_f)]
+    w.a.s.log("EXACT_TIME_PROLONGATION",old_physical=old_h.tolist(),physical=new_h.tolist(),
+        old_scalar=old_f.tolist(),scalar=new_f.tolist(),jet_discrepancies=errors,
+        old_unknowns=len(x),unknowns=len(y))
+    return y
 
 def audit(o,x):
     f,J=o.evaluate(x,True);n=o.n
@@ -177,17 +222,19 @@ def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     file=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
-    data=np.load(file,allow_pickle=False);seed=data["seed"];x=data["X"].copy()
+    data=np.load(file,allow_pickle=False);seed=data["seed"];x=None
     integral=driver.g.Integrals(cfg);integral.B=data["B"];integral.axes=data["axes"].tolist()
     report=[]
     for j,stage in enumerate(cfg["schedule"]):
         cfg.update(stage);o=driver.Family(cfg,cfg["times"],seed,integral)
+        if x is None:x=refine_times(data,o)
         if j==0:audit(o.f.obj[0],o.physical(x,0)[0])
         def checkpoint(z,iteration,cost,mu):
             target=out/"registered-cap-live.npz";temp=out/"registered-cap-live.tmp"
             with temp.open("wb") as handle:
                 np.savez_compressed(handle,X=z,seed=seed,B=integral.B,axes=np.array(integral.axes),
-                    implicit=True,quad=np.array([16,64]),scalar_times=np.array([0.,.5,1.]),
+                    implicit=True,quad=np.array([16,64]),physical_times=np.array(cfg.get("physical_times",[0.,1.])),
+                    scalar_times=np.array(cfg.get("scalar_times",[0.,.5,1.])),
                     stage=j,iteration=iteration,cost=cost,mu=mu)
             temp.replace(target)
             w.a.s.log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,
@@ -197,7 +244,8 @@ def main():
         x=driver.clock.solve(o,x)
         file=out/f"registered-cap-{j}.npz"
         np.savez_compressed(file,X=x,seed=seed,B=integral.B,axes=np.array(integral.axes),
-            implicit=True,quad=np.array([16,64]),scalar_times=np.array([0.,.5,1.]))
+            implicit=True,quad=np.array([16,64]),physical_times=np.array(cfg.get("physical_times",[0.,1.])),
+                    scalar_times=np.array(cfg.get("scalar_times",[0.,.5,1.])))
         del o
         result=checks(cfg,seed,x,integral)
         row=dict(stage=j,sha=hashlib.sha256(file.read_bytes()).hexdigest(),checks=result)
