@@ -1,0 +1,417 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-196]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+concurrency:
+  group: larger-6b811939-native-196
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          def blob(sha):
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+str(datetime.datetime.now(datetime.timezone.utc).date())+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          from collections import Counter,defaultdict
+          from itertools import combinations
+          import ast
+          h=pull()
+          key=git("rev-parse",h+":"+topic[:-1])
+          items=[x for x in raw("trees",key)["tree"] if x["type"]=="blob"]
+          totals=Counter()
+          groups=defaultdict(list)
+          for x in items:
+              p=x['path']
+              parts=p.split('/')
+              totals['/'.join(parts[:2 if len(parts)>2 else 1])]+=x['size']
+              groups[x["sha"]].append(x)
+          print("SPACE_TOTAL",len(items),sum(x["size"] for x in items))
+          print("FOLDERS",totals.most_common(18))
+          dups=sorted([(xs[0]['size']*(len(xs)-1),[x['path'] for x in xs][:4]) for xs in groups.values() if len(xs)>1],reverse=True)
+          print("IDENTICAL",len(dups),sum(x[0] for x in dups),dups[:6])
+          
+          
+          subprocess.run(["git","sparse-checkout","set","--no-cone","--stdin"],cwd=work,input=("/README.md\n/"+topic+"\n/.github/workflows/\n").encode(),check=True)
+          print("BULK_CHECKOUT_COMPLETE",flush=True)
+          def fetch_objects(records):
+              return
+          def object_contents(records):
+              for j in range(0,len(records),400):
+                  pack=records[j:j+400]
+                  response=subprocess.run(["git","cat-file","--batch"],cwd=work,input="".join(x["sha"]+"\n" for x in pack).encode(),capture_output=True,check=True).stdout
+                  at=0
+                  for x in pack:
+                      k=response.index(b"\n",at)
+                      header=response[at:k].split()
+                      assert header[0].decode()==x["sha"] and header[1]==b"blob"
+                      size=int(header[2]);assert size==x["size"]
+                      at=k+1
+                      yield x,response[at:at+size]
+                      at+=size+1
+                  assert at==len(response)
+          materials=[x for x in items if x["size"]<100000 and x["path"].endswith((".py",".json",".mjs",".js",".md",".sh",".diff")) and re.fullmatch('[a-zA-Z0-9_./-]+',x["path"]) and not x["path"].endswith("README.md")]
+          fetch_objects(materials)
+          alltext={x["path"]:b for x,b in object_contents(materials)}
+          print("TOPIC_TEXT_SCANNED",len(alltext),flush=True)
+          
+          files={n:b for n,b in alltext.items() if not n.startswith("scripts/resume_20261126/") and n.endswith((".py",".js",".mjs")) and len(b)>2400 and not b.startswith(b"# Byte-exact historical source")}
+          hashes={hashlib.sha256(b).hexdigest()[:12].encode():n for n,b in files.items()}
+          for x in items:
+              if x["path"] in files:hashes[x["sha"][:12].encode()]=x['path']
+          strict=set();code=set();namecode=set();restore=set()
+          for n,b in alltext.items():
+              refs={hashes[m[:12].lower()] for m in re.findall(rb"(?<![a-fA-F0-9])[a-fA-F0-9]{12,128}(?![a-fA-F0-9])",b) if m[:12].lower() in hashes}
+              strict.update(refs)
+              if n.endswith(('.py','.mjs','.sh','.diff','.js','.json')):
+                  code.update(refs)
+                  names={m.decode() for m in re.findall(rb"(?<![a-zA-Z0-9_.-])[a-zA-Z0-9_.-]{6,255}\.(?:py|mjs|js)",b)}
+                  namecode.update(names-{P(n).name})
+                  if re.search("restor|archiv|recovery|dedup|shared|retention|identit|recover",n):restore.update(refs)
+          def group(ss):
+              t=Counter()
+              for n in ss:t['/'.join(n.split('/')[:-1])]+=len(files[n])
+              return [len(ss),sum(len(files[n]) for n in ss),t.most_common(22)]
+          for i,excluded in enumerate([set(),strict,code]):
+              ss=set(files)-excluded
+              print("AVAILABLE",i,group(ss),group([n for n in ss if P(n).name not in namecode]),flush=True)
+          ss=sorted([n for n in files if n not in code and P(n).name not in namecode and not re.search("restor|archiv|recovery|dedup|shared|retention|identit|recover",n)])
+          def within(n):
+              return 'python'
+          # Include workflow source pins and helper names in the preservation check.
+          workflow_tree=raw("trees",git("rev-parse",h+":.github/workflows"))
+          assert not workflow_tree.get("truncated",False)
+          wfs=[x for x in workflow_tree["tree"] if x["type"]=="blob" and x["size"]<100000 and x["path"].endswith((".yml",".yaml"))]
+          print("WORKFLOW_SCAN",len(wfs),flush=True)
+          fetch_objects(wfs)
+          for x,b in object_contents(wfs):
+              code.update(hashes[m[:12].lower()] for m in re.findall(rb"(?<![a-fA-F0-9])[a-fA-F0-9]{12,128}(?![a-fA-F0-9])",b) if m[:12].lower() in hashes)
+              namecode.update(m.decode() for m in re.findall(rb"(?<![a-zA-Z0-9_.-])[a-zA-Z0-9_.-]{6,255}\.(?:py|mjs|js)",b))
+          print("WORKFLOW_SCAN_FINISHED",flush=True)
+          ss=sorted(n for n in ss if n.endswith((".mjs",".js")) and n not in code and P(n).name not in namecode)
+          def runtime_kind(name):
+              source=files[name]
+              if b"tools." in source or b"ALL_TOOLS" in source or b"import.meta" in source or b"export " in source or re.search(rb"import\s*\(",source):
+                  return "excluded"
+              if re.search(rb"from\s*['\"]\.",source) or re.search(rb"import\s*['\"]\.",source):
+                  return "excluded"
+              return "esm" if name.endswith(".mjs") or re.search(rb"^\s*import ",source,re.M) else "commonjs"
+          print("JAVASCRIPT_TYPES",Counter(runtime_kind(n) for n in ss),flush=True)
+          ss=[n for n in ss if runtime_kind(n)!="excluded"]
+          for name in ss[:12]:
+              print("JS_HEADER",name,runtime_kind(name),files[name][:600].decode(),flush=True)
+          def within(n):return runtime_kind(n)
+          import difflib
+          occ=defaultdict(set)
+          for n in ss:
+              for ln in set(files[n].splitlines(keepends=True)):
+                  if len(ln)>16:occ[(within(n),ln)].add(n)
+          cnt=Counter()
+          for (root,ln),ns in occ.items():
+              if len(ns)<2 or len(ns)>250:continue
+              for p in combinations(sorted(ns),2):cnt[p]+=len(ln)
+          cands=sorted([(sz,a,b) for (a,b),sz in cnt.items() if sz>.38*min(len(files[a]),len(files[b])) and sz>1600],reverse=True)
+          taken=set();leaders=defaultdict(list)
+          for size,a,b in cands:
+              if b in taken and a in taken:continue
+              if b in taken or (a not in taken and len(files[b])<len(files[a])):a,b=b,a
+              if b in leaders or (a in taken and a not in leaders):continue
+              leaders[a].append(b)
+              taken.add(b);taken.add(a)
+          print('SIMILAR',len(ss),len(cands),len(taken),len(leaders),sum(len(files[n]) for n in taken if n not in leaders))
+          print('LEADERS',sorted([(sum(len(files[n]) for n in ns),len(ns),a,ns[0]) for a,ns in leaders.items()],reverse=True)[:25])
+          print("CURRENT",[(n,len(read(topic+n).encode())) for n in ("HANDOFF.md","log.md","results.md","open.md")])
+          
+          helper="scripts/restore_legacy_commonjs_sources.js"
+          helper_text="""'use strict';
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const crypto = require('node:crypto');
+          const digest = value => crypto.createHash('sha256').update(value).digest('hex');
+          function restore(caller, base, baseSHA, sourceSHA, edits) {
+            let root = path.dirname(path.resolve(caller));
+            while (path.basename(root) !== 'visible-flex-larger-amplitude') {
+              const parent = path.dirname(root);
+              if (parent === root) throw new Error('Topic root absent');
+              root = parent;
+            }
+            const basePath = path.resolve(root, base);
+            if (!basePath.startsWith(root + path.sep)) throw new Error('Invalid base path');
+            const data = fs.readFileSync(basePath);
+            if (digest(data) !== baseSHA) throw new Error('Base source digest changed');
+            const lines = data.toString('utf8').match(/[^\\n]*\\n|[^\\n]+$/g) || [];
+            for (const [first, last, replacement] of edits.slice().reverse()) {
+              lines.splice(first, last - first, ...replacement);
+            }
+            const source = lines.join('');
+            if (digest(Buffer.from(source)) !== sourceSHA) throw new Error('Original source digest changed');
+            return source;
+          }
+          module.exports = {restore};
+          """
+          def wrapper(parent,base_sha,source_sha,edits):
+              args=json.dumps([parent,base_sha,source_sha,edits],ensure_ascii=False,separators=(',',':'))
+              return """// Byte-exact historical CommonJS source, reconstructed from readable line edits.
+          'use strict';
+          {
+            const path = require('node:path');
+            let root = path.dirname(__filename);
+            while (path.basename(root) !== 'visible-flex-larger-amplitude') {
+              const parent = path.dirname(root);
+              if (parent === root) throw new Error('Topic root absent');
+              root = parent;
+            }
+            const restore = require(path.join(root, 'scripts/restore_legacy_commonjs_sources.js')).restore;
+            const source = restore(__filename, ..."""+args+""");
+            if (require.main === module && process.argv.slice(2).join('\\0') === '--restore-original-source') {
+              process.stdout.write(source);
+            } else {
+              module._compile(source, __filename);
+            }
+          }
+          """
+          changes={};inventory=[]
+          for parent,children in leaders.items():
+              data=files[parent]
+              if runtime_kind(parent)!="commonjs":continue
+              pl=data.decode().splitlines(keepends=True)
+              for child in children:
+                  original=files[child]
+                  if runtime_kind(child)!="commonjs":continue
+                  if re.search(rb"(?:readFile|createReadStream|readFileSync)[\s\S]{0,120}(?:__filename|argv\[1\])",original):continue
+                  source=original.decode()
+                  ch=source.splitlines(keepends=True)
+                  edits=[]
+                  for tag,i,j,k,l in difflib.SequenceMatcher(None,pl,ch,autojunk=False).get_opcodes():
+                      if tag!="equal":edits.append([i,j,ch[k:l]])
+                  restored=pl[:]
+                  for i,j,value in reversed(edits):restored[i:j]=value
+                  assert "".join(restored).encode()==original
+                  base_sha=hashlib.sha256(data).hexdigest()
+                  source_sha=hashlib.sha256(original).hexdigest()
+                  text=wrapper(parent,base_sha,source_sha,edits)
+                  if len(original)-len(text.encode())<600:continue
+                  # Syntax checks execute no scientific source.
+                  for label,contents in [('original',source),('wrapper',text)]:
+                      check=subprocess.run(["node","--check"],input=contents.encode(),capture_output=True)
+                      assert check.returncode==0,(child,label,check.stderr.decode())
+                  changes[child]=text
+                  inventory.append((child,parent,len(original),len(text.encode()),source_sha))
+          assert inventory
+          assert not (set(changes)&{v[1] for v in inventory})
+          # Verify original CommonJS identity, relative require, main/import exports and filename.
+          probe_root=P(os.environ["RUNNER_TEMP"])/"commonjs-probe"/"visible-flex-larger-amplitude"
+          (probe_root/"scripts").mkdir(parents=True,exist_ok=True)
+          (probe_root/"scripts/restore_legacy_commonjs_sources.js").write_text(helper_text)
+          (probe_root/"relative.js").write_text("module.exports = {answer: 17};\n")
+          probe=probe_root/"probe.js"
+          sample="'use strict';\nconst p=require('node:path');\nconst value={file:__filename,dir:__dirname,id:module.id,main:require.main===module,args:Array.from(arguments).length,same:exports===module.exports,self:this===module.exports,relative:require('./relative').answer,parent:module.parent?.filename||null,paths:module.paths};\nexports.result=value;\nif(require.main===module)process.stdout.write(JSON.stringify(value));\n"
+          (probe_root/"base.js").write_text(sample)
+          probe.write_text(sample)
+          main_a=subprocess.run(["node",str(probe)],capture_output=True,check=True).stdout
+          import_cmd="process.stdout.write(JSON.stringify(require("+json.dumps(str(probe))+").result));"
+          import_a=subprocess.run(["node","-e",import_cmd],capture_output=True,check=True).stdout
+          sha=hashlib.sha256(sample.encode()).hexdigest()
+          probe.write_text(wrapper("base.js",sha,sha,[]))
+          main_b=subprocess.run(["node",str(probe)],capture_output=True,check=True).stdout
+          import_b=subprocess.run(["node","-e",import_cmd],capture_output=True,check=True).stdout
+          assert main_a==main_b and import_a==import_b
+          print("COMMONJS_IDENTITY_VERIFIED",subprocess.run(["node","--version"],capture_output=True,check=True).stdout.decode().strip(),flush=True)
+          # Run restoration only on all actual originals, never their scientific execution branch.
+          changes[helper]=helper_text
+          for child,text in changes.items():
+              dest=probe_root/child
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(text)
+          for child,parent,n,m,sha in inventory:
+              basepath=probe_root/parent;basepath.parent.mkdir(parents=True,exist_ok=True);basepath.write_bytes(files[parent])
+              output=subprocess.run(["node",str(probe_root/child),"--restore-original-source"],capture_output=True,check=True).stdout
+              assert output==files[child]
+          notes="# Byte-exact sharing of historical CommonJS sources\n\n"
+          notes+="Each listed source is reconstructed from its unchanged local base and explicit line edits. SHA256 checks verify the base and the complete original bytes. Running a wrapper with --restore-original-source emits those original bytes without executing its calculation. Historical Git commits also retain the original full files.\n\n"
+          notes+="All selected files were screened against tracked executable sources, serialized source identities, loader filenames and small workflow files. Historical hashes in prose identify the reconstructed original bytes. Every reconstruction was tested through Node, compared byte for byte and syntax checked. Separate harmless CommonJS fixtures verified the main and imported module identity, exports, filename, directory, relative require and argument scope using the installed Node runtime. The wrappers use the module object's existing _compile method to retain that scope. They require a Node version with that method. No original scientific calculation was executed, and no result or budget changed.\n\n"
+          notes+="| Original path | Unchanged base | Original bytes | Wrapper bytes | Original SHA256 |\n|---|---|---|---|---|\n"
+          for child,parent,n,m,sha in inventory:notes+="| "+child+" | "+parent+" | "+str(n)+" | "+str(m)+" | "+sha+" |\n"
+          changes["notes/legacy-commonjs-source-sharing.md"]=notes
+          saving=sum(v[2]-v[3] for v in inventory)-len(helper_text.encode())-len(notes.encode())
+          print("COMMONJS_RESTORED",len(inventory),"NET_SAVED",saving,flush=True)
+          assert saving>1000
+          keep=["README.md",topic+"README.md",topic+"HANDOFF.md"]+[topic+n for n in changes]
+          subprocess.run(["git","sparse-checkout","set","--no-cone","--stdin"],cwd=work,input="".join("/"+n+"\n" for n in keep).encode(),check=True)
+          for name,value in changes.items():
+              if name in files:
+                  actual=git("show","HEAD:"+topic+name,ok=False)
+                  assert actual.returncode==0 and actual.stdout==files[name]
+              stage(topic+name,value)
+          hp=topic+"HANDOFF.md"
+          stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+h,read(hp)))
+          git("commit","-m","Share historical CommonJS sources with verified byte-exact restoration")
+          check_size()
+          while not push(work,"main"):
+              h=pull();stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+h,read(hp)))
+              git("commit","--amend","--no-edit");check_size()
+          print("PUBLISHED_COMMONJS_SHARING",git("rev-parse","HEAD"),flush=True)
+          
+          NATIVE_WORK
