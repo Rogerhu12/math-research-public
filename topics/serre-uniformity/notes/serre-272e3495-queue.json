@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two",
+  "summary": "二惰性复三次域的 CM 方向模二恰为普通分支微分比值在带号 CM 约化和上的平方。模 2^n 的方向向量由同一微分前 (4n+7)p(p²−1)/24 个尖点系数决定。该公式无须假定原始性。",
+  "gap": "二惰性 v₂J=8 时原点方向取决于粗斜率和第一正系数，仍须证明它与实际 CM 和的行列式在某一位非零。",
+  "more": "把全部系数嵌入和极点处的深度条件合用，寻找对于同一变化三次域和原始点有效的上界。",
+  "msg": "Recover the inert cubic CM logarithm from finite ordinary expansions"
+ }
+]
