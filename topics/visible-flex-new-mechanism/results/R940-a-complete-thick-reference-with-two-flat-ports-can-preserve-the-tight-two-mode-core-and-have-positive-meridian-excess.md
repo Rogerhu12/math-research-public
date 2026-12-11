@@ -27,3 +27,27 @@ $$
  D\le0.72+\sqrt{(2.852)^2+0.35^2}<3.60=10\rho .
 $$
 Thus this **closed rotational reference** has the task thickness and both exact linear angular modes, with central geometry left intact. Its full meridian excess exceeds $0.0188$. This particular lower estimate suffices to place the upper bound from the two-circle/half-angle comparison above $0.30D$, even using $D=3.60$ in that comparison: with $P=1.010$ and $E=0.0188$, the value $E/D+\sqrt{(2PE+E^2)/(aR)}+2\sqrt{PE}/D$ exceeds $0.33$. Passing this necessary test gives no lower bound on the actual motion. The rotational reference has zero unmarked motion. A fully coupled nonround branch on these particular finite-width profiles, a finite amplitude satisfying the material lower bound, and retention of their actual tube at that amplitude are separate conditions. The long-cut nonlinear branch and this compact thick reference have different coefficients. [Two-circle phase estimate](R940-a-flat-port-with-radius-below-the-reach-traps-one-entire-side-of-a-closed-sphere-in-its-own-radius-ball.md).
+
+
+## The fixed outer circle and paths through the pole exclude the requested amplitude on this reference
+
+Let the entire upper material disk have radial metric \(d\ell^2+r^2d\theta^2\), \(\ell(0)=0\) and \(\ell(R)=L\). Fix every label of the outer spatial circle \(b_\theta=R(\cos\theta,\sin\theta,0)\) in the stationary frame of the exterior. Write \(E=L-R\). At every time, \(X_t(r,\theta)\) is within \(u=L-\ell(r)\) of \(b_\theta\) and within \(v=L+\ell(r)\) of \(b_{\theta+\pi}\). The second material path goes to the pole and back along the opposite meridian. Put \(\lambda=u/(u+v)\). The weighted sum of the two squared distance bounds gives
+\[
+\big|X_t-[(1-\lambda)b_\theta+\lambda b_{\theta+\pi}]\big|^2
+\le uv(1-R^2/L^2).
+\]
+The center is the same at every time. Since \(uv\le L^2\), and the exterior remains fixed, the entire marked displacement obeys
+\[
+\delta_{\rm mat}\le 2\sqrt{L^2-R^2}=2\sqrt{E(2R+E)}.
+\]
+The same argument with an upper metric tolerance \(\varepsilon\) gives \(2\sqrt{(1+\varepsilon)L^2-R^2}\). It needs neither a curvature bound nor a bound on the deformation parameter. On this particular shell the vertical portion of the boundary of the convex core has horizontal normal at radius at least \(R\), so its exterior parallel contains a fixed circle of radius at least \(R+\rho\). Consequently \(D_0\ge 2(R+\rho)=3.57\). Attaining \(0.30D_0\) at the exact metric would require
+\[
+ E\ge\sqrt{R^2+0.09(R+\rho)^2}-R>0.09729 .
+\]
+
+Here the positive central slope and \(s\le1\) give \(\int_{\rm center}\nu^2\,ds\le0.452\int_{\rm center}w\,ds<0.452(0.019300)\). For \(|\nu|\le0.54\), \((1-\nu^2)^{-1/2}-1\le(2/3)\nu^2\). On the outer lobe \(\nu(x)\le b+2.74\min(x,0.390-x)\) with \(b=0.003\) and \(0\le x\le0.390\). Taking \(t=2.74(0.390)/2\), the bounds from the construction give
+\[
+ E\le\tfrac23\{0.452(0.019300)+0.098(0.251)^2+
+ 0.390[b^2+bt+t^2/3]+1.425(0.003)^2\}<0.03511 .
+\]
+All these numerical comparisons are rational after squaring positive factors. Even at one ppm, \(2\sqrt{1.000001(1.425+0.03511)^2-1.425^2}<0.637\), hence the ratio is below \(0.179\). The obstruction persists under small changes of the slope profile by continuity of \(L\). In particular one may take the all-frequency profile corrections and nonzero branch parameter sufficiently small for the exclusion to hold on each resulting frozen metric. The previously proved positive marked and unmarked motions still hold. For a different freely chosen radial metric the test uses its own full \(L\), its actual fixed circle, and its exterior. [Compact two-mode sphere](R940-a-compact-thick-two-frequency-annulus-admits-an-all-angular-inverse-and-a-closed-isometric-bending.md).
