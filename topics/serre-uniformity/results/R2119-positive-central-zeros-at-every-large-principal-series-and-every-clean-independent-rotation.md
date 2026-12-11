@@ -1,0 +1,44 @@
+# A positive central zero for every prescribed large principal series and every clean independent rotation
+
+**Proved.** Let $E/\mathbf Q$ be a non-CM curve at an exceptional prime $p>37$, with original Cartan field $K$, rotation group $T$ and binary sign $\delta$. Assume
+$$
+              K\ne M=\mathbf Q(\sqrt{-3}),\qquad
+                      J=j(E)\notin\mathbf Q^{\times3}.
+$$
+Let $\gamma$ be a nontrivial cubic character of $\operatorname{Gal}(M(\sqrt[3]J)/M)$ and put $V=\operatorname{Ind}_{M}^{\mathbf Q}\gamma$. Prescribe **any** character $\nu$ of $T$ of order $m>2$ killing $T[6]$ and write $U=\operatorname{Ind}_{K}^{\mathbf Q}\nu$ via the actual projective field. Prescribe any split parameter $\alpha$ at $p$ of order $r>2$, $r\ne4$. If
+$$
+                  rm/2^{\omega(r)+\omega(m)}>C
+$$
+for an absolute constant, then for each $e=0,1$ there is a non-CM weight-two newform $f$ of trivial character, exact level $9\cdot4^e p^2$ and the **specified** principal series at $p$ for which
+$$
+             L(f\otimes U\otimes V\otimes\delta^e,1)=0,
+            \qquad W(f\otimes U\otimes V\otimes\delta^e)=+1.       \tag{1}
+$$
+The Artin twist is irreducible of dimension four; the vanishing order is at least two. The choice of $f$ may depend on the two parameters. This gives $\gg p^2$ pairs of different finite types and rotation inductions for each $e$, counting characters up to inversion and working with complex coefficient embeddings. The conclusion allows $J$ to be a noncube even locally at three. It requires no pole and no bound on the size of any of the ramified primes of the actual fields.
+
+## 1. The arithmetic character and the central zero
+
+The two projective fields at $p$ and on the three pairings are disjoint. Indeed every nontrivial Galois subextension of the $S_3$ field contains $M$, while the only quadratic subfield of the dihedral field unramified at $p$ is $K$: the other two contain the ramified quadratic character of $p$ as a factor. Here we use the full nonsplit normalizer and unramifiedness of $K$ at $p$, as in the [remaining-image theorem](R1-exact-remaining-image.md). Thus $U\otimes V$ is irreducible by the direct product description. Both $K$ and $M$ are imaginary (complex conjugation at $p$ is split noncentral, hence a reflection). Put $C_0=KM$ and let $R$ be its real quadratic subfield.
+
+By [the two-sided theorem](R2119-every-large-split-parameter-at-every-original-rotation-with-exact-reflection-and-cubic-choices.md) an actual component at $\nu,\gamma$ and binary sign to exponent $e$ is nonzero for such an $f$. Over $C_0$ the arithmetic action on the original marked point is by rotations, cubic permutations and binary sign. Applying the joint idempotents selects a character
+$$
+       \eta=(\nu\circ N_{C_0/K})(\gamma\circ N_{C_0/M})
+                                 (\delta^e\circ N_{C_0/\mathbf Q}),
+$$
+up to independently inverting the first two factors according to marking conventions. Indeed deck transformations commute with Galois and each of these abelian idempotents diagonalizes the corresponding transformations of the original point. The newform projection uses the rational Hecke action and the fixed deck multiplicity space. Equivalently one uses all translates of the cyclic maps to the newform quotient, as in [the actual joint-label calculation](R2119-simultaneous-ternary-labels-at-every-large-rotation-and-the-rank-in-each-large-ring-subextension.md). Thus at some coefficient embedding there is a nonzero $\eta$-component in the Mordell–Weil group of the newform variety over the abelian extension of $C_0$ cut out by $\eta$. An inverse convention leaves the induced representation in (1) unchanged.
+
+The character $\eta$ is trivial on the ideles of $R$. For the first two norms there the image is scalar, and a dihedral rotation character is trivial on scalars: transfer from the full dihedral group to its rotation subgroup sends rotations to the product with their inverses and reflections to their squares. The last norm gives squares. The base change of $f$ to $R$ is cuspidal and non-CM, since otherwise $f$ would be dihedral or become potentially abelian. One may equivalently use the large image of the non-CM compatible system, which remains nonabelian with open derived image upon restriction to any fixed finite extension at suitable coefficient primes.
+
+Apply J. Nekovář, [*Level raising and anticyclotomic Selmer groups for Hilbert modular forms of weight two*, Theorem A and §0.10](https://webusers.imj-prg.fr/~jan.nekovar/pu/level.pdf) to this base change, $C_0/R$ and $\eta$ or its inverse. The central character is trivial. The existence of coefficient primes satisfying (A1)–(A3) in the non-CM case is part of the theorem (positive density); enlarge coefficients to include the values of the label. The nonzero Mordell–Weil component gives a nonzero finite Selmer class by Kummer, finite descent in characteristic zero and the Tate-module identification of §0.10. Nonvanishing at the center would contradict Theorem A. By quadratic base change and induction of characters the resulting central value is exactly that in (1), since $\operatorname{Ind}_{C_0}^{\mathbf Q}\eta=U\otimes V\otimes\delta^e$.
+
+## 2. Local signs
+
+Write $\pi$ for the unitary parameter of $f$. Use the standard local duality identity $w(A)w(A^\vee)=\det A(-1)$ with the same additive character. In particular two equal self-dual factors of determinant one give sign $+1$. The orthogonal parameter $U V\delta^e$ (products denote tensor products) has determinant one. Thus at all finite unramified places of $\pi$ and at $p$, an inverse pair of characters in $\pi$ gives sign $+1$, regardless of ramification in the Artin representation. At infinity its four one-dimensional summands give four copies of the same weight-two infinite parameter, since the sign twist preserves that parameter. The product is $+1$.
+
+At $q=2,3$, inertia in the original projective $p$-field has rotation subgroup of order dividing six by the special-fibre descriptions in the full ternary and [binary](R2119-every-prescribed-split-parameter-on-the-binary-marking-alone-and-almost-linearly-many-types-per-rotation.md) theorems. Consequently $U$ is unramified over $K$ at those primes. If $K$ is split locally, $U$ is an inverse pair. If $K$ is nonsplit, the unramified character over $K$ equals its conjugate and hence is quadratic or trivial. When $K$ is unramified, $U$ is either a pair of quadratics or an unramified inverse pair. When $K$ is ramified, the character extends to an unramified quadratic or trivial character of the base, so again $U$ is a sum of two quadratics, allowing the trivial character.
+
+At three the standard ternary finite type gives a tame depth-zero parameter $\pi_3$ induced from the unramified quadratic extension with inertia characters of order four. It is fixed by every quadratic twist: an unramified quadratic restricts trivially, and a ramified one exchanges the two inducing characters, agreeing also on the scalar uniformizer after restriction by norm. For a pair of quadratic summands of $U$, this gives two identical factors $\pi_3 V_3\delta_3^e$, self-dual of determinant one. For an inverse pair of summands use duality with that same determinant-one parameter, of even dimension. Both signs are $+1$.
+
+At two only $e=1$ requires discussion. If $V$ is unramified, it is the sum of the trivial character and the unramified quadratic, since $M$ is inert at two. The parameter $\pi_2$ is fixed by that quadratic, so the sign is the square of the sign of the self-dual determinant-one parameter $\pi_2 U_2\delta_2$, hence $+1$. If $V$ is ramified, its inertia has order three (the determinant is unramified). The good-reduction inertia of $E$ modulo sign then has nontrivial order-three image. Indeed the three-pairing quotient on $E[3]$ is a quotient of that action, and its projective action on $E[p]$ is faithful modulo sign by good reduction and faithfulness on prime-to-two torsion of order $p>3$. The projective inertia in $N$ is therefore exactly cyclic of order three by the binary theorem. Hence $K$ is unramified at two and $U_2$ is unramified. If it is an inverse pair, duality gives sign $+1$ as before. Otherwise it is a pair of unramified quadratics and both twists are absorbed by $\pi_2$. This proves (1).
+
+Finally the allowed rotation characters form, before removing orders one and two, a group of order $(p+1)/\gcd(6,p+1)$. The split characters number $p-1$; removing boundedly many small orders leaves $\gg p$ choices on both sides, since $v/2^{\omega(v)}$ tends to infinity. The inversion identifications have bounded fibres. This proves the count. The argument forces one or more zeros per pair of finite data, without proving that the chosen Hecke member is unique or independent of the rotation.

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-positive-central-zeros-at-every-large-principal-series-and-every-clean-independent-rotation**（已证明）：[完整证明](results/R2119-positive-central-zeros-at-every-large-principal-series-and-every-clean-independent-rotation.md)。实际 K 不等于 Q(√−3) 且 J 非立方，层 9p² 及 36p² 各有 ≫p² 对指定主系列和实际旋转，逐对出现四维不可约 Artin 扭的正号中心零。含 2、3 处坏约化且 J 可在 3 处非立方。
+
 - **R2119-every-prescribed-split-parameter-on-the-binary-marking-alone-and-almost-linearly-many-types-per-rotation**（已证明）：[完整证明](results/R2119-every-prescribed-split-parameter-on-the-binary-marking-alone-and-almost-linearly-many-types-per-rotation.md)。仅加二标，原旋转杀 T[3] 即够（2 惯性非三阶时无此限）。每个旋转或正规化子号命中近线性多个正规非 CM 型，逐个指定大阶分裂主系列和原点角，亦得精确层 4p 的 Steinberg。
 
 - **R2119-the-binary-sign-forces-an-exact-level-four-times-p-squared-zero-at-every-original-point**（已证明）：[完整证明](results/R2119-the-binary-sign-forces-an-exact-level-four-times-p-squared-zero-at-every-original-point.md)。p≥53 时二标号 δ 在精确层 4p² 上有实际正秩和扭中心零。p>5500 可取正则主系列，根号等于 δ 的奇偶性乘以 2 处分歧校正，不限 δ 在 p 处分歧。
