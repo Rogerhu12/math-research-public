@@ -75,7 +75,8 @@
       "area": 1.4,
       "focus": 0.935,
       "min_area": 0.71,
-      "span_price": 1.5
+      "span_price": 1.5,
+      "contact": 7
     },
     {
       "angles": 61,
@@ -95,7 +96,8 @@
       "area": 1.9,
       "focus": 0.968,
       "min_area": 0.72,
-      "span_price": 4.5
+      "span_price": 4.5,
+      "contact": 22
     },
     {
       "angles": 77,
@@ -116,7 +118,8 @@
       "area": 1.92,
       "focus": 0.971,
       "min_area": 0.796,
-      "span_price": 8.2
+      "span_price": 8.2,
+      "contact": 61
     }
   ]
 }
