@@ -34,3 +34,22 @@ Archive 16513599906 SHA-256 d8e5c2a3f7cb32d7d754b769c4ab82e8258eb258282b7763d189
 ## Rejected first eight-mode variation
 
 Run 48771202561 is excluded. Its added normal-acceleration Hermite term at the waist used the sign of a reversed radial derivative on the odd derivative of a polynomial already expressed in the forward variable. A coefficient derivative of the same incorrect expression cannot detect this. The corrected calculation restarts from the preceding valid five-mode field. It checks derivatives with respect to each physical parameter through second order before the eight-coefficient optimization.
+
+## Eight active arclength curvature coefficients
+
+**Numerical evidence.** The [corrected variation](https://github.com/Rogerhu12/math-research-public/blob/f615c832772fe121974785b3adb59357690210d4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f615c832772fe121974785b3adb59357690210d4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48774612224 restores the accepted second direct field with free radial speed. The perturbations of the angular position and of the acceleration $-K_0\rho N$ are prolonged with the waist value and second-derivative Hermite polynomials. The changes enter all first and second derivatives. The first angular coefficient still has its prescribed time increment $.004t$. The fit prices $p(0)-q(1)$, the turn rate, initial enclosing radius and actual physical curvatures.
+
+At displaced values of all eight coefficients, centered differences of the position and first jets with respect to both surface parameters at step $4\cdot10^{-7}$ give maximum discrepancies $2.48\cdot10^{-9}$ radially and $9.62\cdot10^{-10}$ angularly. The relative difference of the cost directional derivative was below $7.9\cdot10^{-8}$ at step $10^{-8}$.
+
+| steps | check times | relative peak | best independent latitude tolerance | focal | nesting | initial radius | endpoint half-width difference |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 39 | 9 | .05063184 | .03679913 | .993206 | 1.341841 | 1.490570 | .89900595 |
+| 85 | 17 | .04575631 | .03738267 | .989265 | 1.195100 | 1.489170 | .89885313 |
+
+The final physical angular coefficients before the prescribed drift are approximately
+$$
+ (1.25056431,\ .84922974,\ .43686414,\ .06663034,\ -.05007919,\ -.05518759,\ -.03735187,\ -.02018593).
+$$
+The sampled waist turn minimum is .236489 and maximum waist focal ratio .980381. The previous five-mode interval proof does not apply to this changed physical boundary. The enclosing radius in the table would have enough slack for both the material test and the imposed tube radius .2982 if it holds globally. The spectral peak is now at $(t,v,\phi)=(0,.331482,.04555309)$, the focus at $(0,.227059,.31442814)$ and the nesting obstruction to the sufficient test at $(0,.915292,.66821110)$. The best independent latitude window peaks at $v=.054727$ with both witnesses at time zero. The single off-diagonal estimate alone is .02866296. The improved sampled local curvature does not prove the global tube or a common metric.
+
+Archive 16521145242 SHA-256 ab216bbd035677aa52a918b17a540bee53233b5d911c6260aa267fb5cd168725. `direct-0.npz` and `direct-1.npz` SHA-256 c3c607bdb79c193b53a11bbd7f0f8c980926a87115cd66e247d4ca48a17929f7 and bb8e3d3e2bb0192f3ed9bb24cbf4b86ead1ee9eacded64a0eeb2716b0ca20ca2.
