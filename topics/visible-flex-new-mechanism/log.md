@@ -386,3 +386,5 @@
 - [新三积分九条闭球真延拓](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#nine-positive-gauss-mass-continuations-with-freely-chosen-mark-trajectories)。同改真实曲面与标径，17时同正曲率质量、面积、总均曲率的三个整球采样法管与两材签皆过；第一物全三Gram谱.0720至12.2165，需续改物。
 
 - 2026-12-11 10:05:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 五频新腰严证平面管和双签.90403715。[同半径密度与整盘能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 新共同密度九时谱.045528，消去该密度同半径仍≥.04166。二次改实盘八迹最小能量升至.99894，独网焦.96463。[整盘实输运](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 首84步后实腰修正1.274、全谱5.605；新物同时付两轴角及位移闭合。 联解各向异极与新延拓实物。
+
+- A 在 .github/workflows/ 增加 arclength-oval-direct-physical-positions.yml，用于直接解新五频腰真三维极盘与一个共用弧长度量，并按实际水平截面验管。
