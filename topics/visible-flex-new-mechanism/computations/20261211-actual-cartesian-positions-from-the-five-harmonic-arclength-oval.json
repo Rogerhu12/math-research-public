@@ -98,7 +98,7 @@
       "focus": 0.969
     }
   ],
-  "continuation": "Measure both actual arclength repairs against the one endpoint average, including full radial-to-angular shear. Integrate the physical surface area and both pullback densities separately.",
+  "continuation": "Measure both actual arclength repairs against the one endpoint average, including full radial-to-angular shear. Integrate the physical surface area and both pullback densities separately. Integrate the comparison area on the original, unwarped Gauss abscissae independently.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
