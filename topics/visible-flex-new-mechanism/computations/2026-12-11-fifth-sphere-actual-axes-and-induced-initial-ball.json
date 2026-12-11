@@ -93,10 +93,14 @@
     {
       "id": 16568067374,
       "sha256": "fbfd58f9eccad0a200ba934b83dd31227207494f6fc1dad6b3ff32c5c7a846e3"
+    },
+    {
+      "id": 16568889176,
+      "sha256": "147ffbdfbfac51b3e714777af45990d38ece70370a294439e8164e4273586c91"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "446f9b88e4b72983aa8a0dd400986e8ecd3fd9a3",
+  "physical_repair_source": "f03a5ef9b27d28dc49c9c3b9137b65d77d8fdc11",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -153,9 +157,13 @@
     {
       "id": 16568067374,
       "sha256": "fbfd58f9eccad0a200ba934b83dd31227207494f6fc1dad6b3ff32c5c7a846e3"
+    },
+    {
+      "id": 16568889176,
+      "sha256": "147ffbdfbfac51b3e714777af45990d38ece70370a294439e8164e4273586c91"
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "All 20592 physical space-time controls with dual Gram, focal, mirrored chord and cylinder loads; independent off-knot acceptance with retained actual feet",
+  "full_latitude_model": "Change the common initial hull with signed spatial loads and compact early-time support on the independently selected restored global space-time field",
   "physical_path_bridge": "Missing distances in the observed nearest-chord graph are bridged along the actual material path by short surface chords; missing upper bounds are omitted independently."
 }
