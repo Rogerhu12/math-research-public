@@ -8,9 +8,9 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
-## 全部偶数阶混合矩的最小赋值
+## 二元原矩的非零值
 
-[精确公式](notes/2026-12-11-the-full-primary-profile-on-one-block-and-the-exact-point-determinant-at-every-pair.md)中，最小有界赋值对应的字母数就是通常余秩。须证明在无穷多个惯性研究素数上该数为二。已知所有偶数辅助集在野塔中给非零剩余级数，待证两字母在零点的取值至少有一次不被相应深度整除。
+R1944 已把完整精度比较推广到所有充分大的研究素数。固定参考为 $R_+:y^2=x^3+5625$。参考矩与两有理点的行列式可在任意给定有限组研究素数上同时为单位。仍须证明二元原矩在无穷多个不同研究素数上有某一深度的非零值。
 
 ## 两个指定对数在同一整壳上的完整收缩
 
