@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1879（One-digit transport at the second prime for all ideal Hecke returns）**。以全好理想为后续 Hecke 指标，先取真实全 q 入边，固定旧余类的返格只保留模 r 一层射影运输，连 p 标签也去掉，实际重数列张成全部 Λ_M 像。借 K=Q(√21) 的单位归一、有限个非奇异平面碰撞限制和矩阵系数的支集秩界，无损保留全部小素数行。[完整证明](results/R1879-one-digit-transport-at-the-second-prime-for-all-ideal-hecke-returns.md)。
+
 - **R1878（Ideal norms in the fixed Robert translation field for the one-sided prime test）**。两固定度 p 的循环域上明确的范数理想同时在类群模 p 消失，当且仅当原单侧两杯之差为零。两个秩零三次伴随使严格核上的转移为同构，完整射线类群的一阶增广充分条件仍有超过实际检测的维数损耗。[完整证明](results/R1878-ideal-norms-in-the-fixed-robert-translation-field-for-the-one-sided-prime-test.md)。
 
 - **R1877（Exact contents of the marked division norm and discriminant with a common archimedean generator）**。逐素位计算原三阶逆在带标范数和判别式中的精确高斯赋值，并将二者放在同一组复球面平均下比较。三个独立选择的循环生成步长保留真实分母及模常数分母，且使整层所有复共轭同时满足 M^{1/2+o(1)} 上界。[完整证明](results/R1877-exact-contents-of-the-marked-division-norm-and-discriminant-with-a-common-archimedean-generator.md)。
