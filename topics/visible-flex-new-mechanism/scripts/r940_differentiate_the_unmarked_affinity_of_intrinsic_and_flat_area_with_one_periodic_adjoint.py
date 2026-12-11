@@ -1,7 +1,7 @@
 """Unmarked Hellinger affinity between intrinsic area and canonical flat area on a closed torus."""
 import numpy as np
 from affine_conformal_rows import Periods
-from period_base import gradient,minusdiv
+from exact_periods import gradient,minusdiv
 
 R=np.array([[0.,-1.],[1.,0.]])
 
