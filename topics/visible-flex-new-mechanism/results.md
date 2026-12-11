@@ -498,3 +498,5 @@
 - [Real transverse shear on the ridge torus](results/R940-a-fractional-physical-transverse-shear-improves-both-frozen-metric-sides-and-both-period-ranges-on-the-ridge-torus.md) reduces both fixed-metric spectral sides and both actual period ranges.
 
 - R940 已证明 [非保角实图的二喷余项](results/R940-a-two-jet-correction-to-the-signed-gaussian-measure-for-actual-nonconformal-registrations.md) 正交框架联络减Jdu在镜圈切向为零，修正两项高斯矩和双对数势得到实际尺度，势余≤4‖E‖∞；实际剪切由共轭残差精确给出。
+
+- [第二件595实段闭球全管≥.82483>D₀/10且同物双签>2.47652/3.31783、去标差>.14930，面积与总均曲率恒定](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-second-continuously-thick-movie-closes-all-595-explicit-physical-segments-and-both-endpoint-signs)
