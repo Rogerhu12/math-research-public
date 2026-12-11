@@ -49,10 +49,14 @@
     {
       "id": 16534857971,
       "sha256": "843698a6c92d9a2f94171bdaa848e8332e6c46cc4eaa22db9d33f7503174539e"
+    },
+    {
+      "id": 16535944721,
+      "sha256": "34d57d7754dcb837310a26f73cf8b61f52006e402a213d1e518800fb41837aeb"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "b828f0527a1af802178cfba31ff78e9b1ed5519f",
+  "physical_repair_source": "88affd5a07e07671deabb3f253a2fbdf2f41b6ce",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -65,13 +69,11 @@
     {
       "id": 16534857971,
       "sha256": "843698a6c92d9a2f94171bdaa848e8332e6c46cc4eaa22db9d33f7503174539e"
+    },
+    {
+      "id": 16535944721,
+      "sha256": "34d57d7754dcb837310a26f73cf8b61f52006e402a213d1e518800fb41837aeb"
     }
   ],
-  "restored_environment_layers": [
-    4,
-    5,
-    6,
-    2,
-    5
-  ]
+  "restored_environment_layers": 28
 }
