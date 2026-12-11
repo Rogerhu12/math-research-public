@@ -26,6 +26,8 @@ jobs:
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
     steps:
+      - name: Reserve time to upload attained coefficients
+        run: date +%s > "$RUNNER_TEMP/fifth-sphere-job-start"
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ github.sha }}
@@ -251,7 +253,10 @@ jobs:
           set -eu
           program="$(cat physical-program)"
           cd topics/visible-flex-new-mechanism/scripts
-          python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+          started=$(cat "$RUNNER_TEMP/fifth-sphere-job-start")
+          remaining=$((started + 327 * 60 - $(date +%s)))
+          test "$remaining" -gt 0
+          timeout --kill-after=5s "${remaining}s" python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
