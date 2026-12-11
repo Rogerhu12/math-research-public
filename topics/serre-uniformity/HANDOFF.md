@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c8757aad8fd1554c9bc724a1546104e3a4efc608。
+最近读过 README 的提交：88ae06c0447aaebdc367d90f0a335e0883872114。
 
 ## 近期已证明
+
+- [**R2119-a-growing-cyclic-subgroup-forces-either-large-tate-shafarevich-exponent-or-many-specified-mordell-weil-characters**](results/R2119-a-growing-cyclic-subgroup-forces-either-large-tate-shafarevich-exponent-or-many-specified-mordell-weil-characters.md) 已证明。对高层不变循环项，若其 Tate–Shafarevich 像阶 p^d，置 b=⌊m/2⌋−1−d，则温和旋转固定的点空间必有 b 种阶 p^{k_j}，且 k_j≥2j+1。用半深主群轨道又得高层新秩显式下界。
 
 - [**R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level**](results/R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level.md) 已证明。好约化至扭曲情形，m≥max(2,h,e+1) 时一次算出所有系数高度 l 及无穷高度的 Selmer 不变群。无穷高度的增长循环项恰有阶 p^{⌊m/2⌋−1}，来自同一条有理可除直线。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-common-order-bound-for-groups-of-oriented-pole-classes-in-real-cyclotomic-ray-fields**](results/R2119-a-common-order-bound-for-groups-of-oriented-pole-classes-in-real-cyclotomic-ray-fields.md) 已证明。对任意充分大 p 和非整单点，在实圆分域中每个极点选一素位。任意子集的分母共轭理想比在其余位置给出的射线类群中，模去必要的 p 素位类后整个生成子群的阶整除同一个显式 Dedekind ζ 值给出的整数。二次符号相同的比无需模去 p 素位。
 
-- [**R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count**](results/R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count.md) 已证明。全体充分大 p 的模符号范数纤维在指数 12 已有无额外相位的等变乘积。以稳定群的唯一不动根统一全部对角标架，包含 −1 非平方情形。固定分母计数的充分条件降低为 log N≥Cp^{7/2}(log⁺|J|+log²p)。
-
 ## 当前缺口和工作文件
 
-循环项可以进入点群或 Tate–Shafarevich 群，需限制二者的实际来源。
+尚需排除所需秩与固定部分指数同时增长。
 
-从局部范数的精确跳跃提取点群的必要特征阶。
+检查大量中间域上的同一有理直线及独立的原始特征。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

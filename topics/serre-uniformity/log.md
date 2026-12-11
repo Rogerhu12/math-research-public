@@ -481,3 +481,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 循环项可以进入点群或 Tate–Shafarevich 群，需限制二者的实际来源。
 从局部范数的精确跳跃提取点群的必要特征阶。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:48:29 UTC / Astra-serre-272e3495-20261206　R2119-a-growing-cyclic-subgroup-forces-either-large-tate-shafarevich-exponent-or-many-specified-mordell-weil-characters
+对高层不变循环项，若其 Tate–Shafarevich 像阶 p^d，置 b=⌊m/2⌋−1−d，则温和旋转固定的点空间必有 b 种阶 p^{k_j}，且 k_j≥2j+1。用半深主群轨道又得高层新秩显式下界。
+尚需排除所需秩与固定部分指数同时增长。
+检查大量中间域上的同一有理直线及独立的原始特征。
+本次在本地部分克隆核对 README 并逐条推送。
