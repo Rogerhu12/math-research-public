@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two**](results/R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two.md) 已证明。二惰性复三次域的 CM 方向模二恰为普通分支微分比值在带号 CM 约化和上的平方。模 2^n 的方向向量由同一微分前 (4n+7)p(p²−1)/24 个尖点系数决定。该公式无须假定原始性。
+
 - [**R2119-two-laurent-residues-of-the-full-ramified-cubic-cm-orbit-and-the-shell-of-valuation-thirteen**](results/R2119-two-laurent-residues-of-the-full-ramified-cubic-cm-orbit-and-the-shell-of-valuation-thirteen.md) 已证明。全分歧复三次域的整个二挠 CM 比较方向模八，由各下降同源细圆环的第 1、5、7 个正 Laurent 系数和目标形变模八决定，允许 Frobenius 不固定的 p 标记。CM 首坐标和指定粗斜率均为单位时，同方向且 v₂J>12、3 不除 v₂J 的原点只能有 v₂J=13，至多一个参数并须 A/m 模二为零或一。
 
 - [**R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower**](results/R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower.md) 已证明。在第二层非循环的三种横跳上，求得任意 m≥3 的全部加法有限方向。逐个 p 进位去掉末轴差分，精确阈值及两个临界行的矩支撑由 m−2 模六决定。每个兄弟重数的有限维数为 n(pa−a−k−1)+|I|+|S|。同一公式在所有 p 上方同时成立，并保留前层 Weil–Châtelet 限制。

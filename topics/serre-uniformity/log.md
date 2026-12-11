@@ -442,3 +442,9 @@ p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符
 两个单位条件尚未对所有系数位成立，允许的单个候选也须进一步排除。
 计算惰性三次域的普通 CM 轨道方向，再把普通和超奇测试放在同一模二微分上。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 14:40:02 UTC / Astra-serre-272e3495-20261206　R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two
+二惰性复三次域的 CM 方向模二恰为普通分支微分比值在带号 CM 约化和上的平方。模 2^n 的方向向量由同一微分前 (4n+7)p(p²−1)/24 个尖点系数决定。该公式无须假定原始性。
+二惰性 v₂J=8 时原点方向取决于粗斜率和第一正系数，仍须证明它与实际 CM 和的行列式在某一位非零。
+把全部系数嵌入和极点处的深度条件合用，寻找对于同一变化三次域和原始点有效的上界。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
