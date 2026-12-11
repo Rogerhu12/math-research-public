@@ -365,3 +365,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.551.** [A horizontal first moment for any fixed number of inert conductors of the same large order](results/R57-551.md). 同一 q 的任意固定个不同合格导子上，中心值或一阶导数的全支撑平均分别为严格正的常数加 o(1) 或其乘对数加有界项。对两原曲线及两伴随扭曲同时适用。
 
 - **R57.552.** [The exact change of descent at one or two horizontal primes](results/R57-552.md). 设原下降维数 s，在 k 个新素数上的定位秩 r。当 k=1,2 时，迹核的 T 下降维数为 s+k−2r，且各处新条件与特征斜率无关。各新 Tamagawa 因子恰含一个 q，其余均为单位。
+
+- **R57.553.** [A fixed division function, unramified coefficients and the rational orbit formula](results/R57-553.md). 除以原曲线实周期的全支撑中心值来自同一个非分歧整群环。非零轨道的素元赋值等于导子素数个数加迹核整个通常 Ш 的 q 长度。证明用 Burungale–Flach 的秩零公式并核算实周期和分歧。

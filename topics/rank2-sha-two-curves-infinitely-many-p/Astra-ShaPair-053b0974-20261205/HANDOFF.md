@@ -60,6 +60,10 @@ R544–545 纯 11 塔在分裂 q 处的多坐标普通稠密性和典范提升�
 
 [全证](results/R57-552.md)。设原下降维数 s，在 k 个新素数上的定位秩 r。当 k=1,2 时，迹核的 T 下降维数为 s+k−2r，且各处新条件与特征斜率无关。各新 Tamagawa 因子恰含一个 q，其余均为单位。
 
+## R553 — 同一除法多项式给出的非分歧群环与精确轨道 BSD 商
+
+[全证](results/R57-553.md)。除以原曲线实周期的全支撑中心值来自同一个非分歧整群环。非零轨道的素元赋值等于导子素数个数加迹核整个通常 Ш 的 q 长度。证明用 Burungale–Flach 的秩零公式并核算实周期和分歧。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -68,6 +72,6 @@ R544–545 纯 11 塔在分裂 q 处的多坐标普通稠密性和典范提升�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：把新的通常下降同真正非零中心值的轨道乘积比较，除清不随方向变化的周期。
+下一步：比较两条坐标轴与混合首项，确定每个给定素数对的最小赋值到底控制什么。
 
-最近读点：11105acecaf5be9422a867248313bb6ada19e1e7
+最近读点：a3631ac3e041d05e80b53900a3c5d4149ef86d04
