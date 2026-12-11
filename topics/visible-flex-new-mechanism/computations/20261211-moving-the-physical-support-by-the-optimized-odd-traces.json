@@ -130,7 +130,7 @@
   ],
   "schedule": [
     {
-      "steps": 22,
+      "steps": 18,
       "angles": 79,
       "shift": 0.451,
       "times": [
@@ -146,18 +146,18 @@
         0.743,
         0.928
       ],
-      "bend": 28,
+      "bend": 51,
       "price": 98,
       "focus": 0.97,
-      "stay": 0.18,
+      "stay": 0.106,
       "slabs": 16,
-      "mu": 0.00024,
-      "energy_price": 140,
+      "mu": 0.00041,
+      "energy_price": 230,
       "energy_goal": 1.000001,
-      "traces": 5
+      "traces": 6
     },
     {
-      "steps": 36,
+      "steps": 44,
       "angles": 107,
       "shift": 0.216,
       "times": [
@@ -177,23 +177,23 @@
         0.869,
         0.979
       ],
-      "bend": 62,
+      "bend": 83,
       "price": 180,
       "focus": 0.976,
-      "stay": 0.094,
+      "stay": 0.049,
       "slabs": 32,
-      "mu": 0.00016,
-      "energy_price": 350,
+      "mu": 0.00086,
+      "energy_price": 470,
       "energy_goal": 1.000001,
-      "traces": 7
+      "traces": 8
     }
   ],
   "sources": [
     {
-      "id": 16504591846,
-      "zip": "ece1ed73e64da19c3d3a1ee6bf89c3606d7234f80c424f3a9fa6c7914146b2f7",
-      "sha": "2f7d2375e167756b76c989587ce159794f1b8d4b3d05871ace7d535ac8c92ea5",
-      "input": "annulus/four-angle-1.npz"
+      "id": 16510140044,
+      "zip": "2c7cd6269c86b560836b489737aec36f32fa52d3fe3d72af4025c9da5407c010",
+      "sha": "42bc80403300ef626f082ce4199d43e52b72171e4824e954a0e3722e343cc240",
+      "input": "annulus/energy-support-1.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -239,7 +239,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Use the changed endpoints and all accepted controls after restoring the physical chart. Preserve their four new integral targets. Increase the odd subspaces and use a smooth two-sided focal and radius price. Re-optimize the trace extension at every trial and report both independent eight-trace spectra before and after actual physical motion.",
+  "continuation": "Start from the accepted changed disks of the second boundary-matrix computation. Use odd harmonic radial lifts in a smooth interior angle interpolating between marked arclength and the normal angle. Differentiate with the optimized radial and angular extensions eliminated, correct all four geometric constraints after each trial.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -286,10 +286,12 @@
   ],
   "radial_order": 16,
   "angular_order": 64,
-  "radial_degree": 13,
-  "odd_modes": 15,
-  "angular_quadrature": 73,
-  "radial_quadrature": 10,
+  "radial_degree": 17,
+  "odd_modes": 14,
+  "angular_quadrature": 102,
+  "radial_quadrature": 11,
   "test_traces": 8,
-  "shoulder": 8
+  "shoulder": 8,
+  "transition": 3.4,
+  "radial_decay": 1.64
 }
