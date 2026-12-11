@@ -5,7 +5,6 @@ on:
     paths: [.github/workflows/larger-6b811939-spatial-four-fans-1661.yml]
 permissions:
   contents: read
-  actions: read
 jobs:
   science:
     runs-on: ubuntu-latest
@@ -18,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=1e1563c271a26540e4f697504cbb2b50fbe5a20b
+          baseline=69e7d6471a76742c20b908147f5e4fb4040d8bc7
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -27,79 +26,101 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - uses: actions/download-artifact@v4
-        with:
-          name: spatial-four-turn-whole-cap-95
-          run-id: 48717076145
-          github-token: ${{ github.token }}
-          path: /tmp/previous95
-      - name: Audit the complete cap derivatives without refitting
+      - name: Verify the rational inequalities for all prescribed rolling balls
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Derivative audit of existing complete cap data without refitting.
+          // Exact rational hard-ball checks with no optimization or grid experiment.
           #include <fstream>
           #include <cstdlib>
           int main(){
-          std::ofstream("oblique_audit.py") << R"ASTRA_PY("""Audit the paid R1797 candidate coefficients without performing any fit."""
-          import hashlib, importlib.util, json, sys
+          std::ofstream("hard_ball_rationals.py") << R"ASTRA_PY("""Exact rational checks used by the R1801 and R1805 hard-ball proofs."""
+          from fractions import Fraction as Q
+          from math import factorial
+          import json
           from pathlib import Path
-          import numpy as np
-          root=Path(sys.argv[1])
-          assert hashlib.sha256((root/'four.cpp').read_bytes()).hexdigest()=='e7910b1100c7f8f0dcf1ec8d7df6eb8d1bb72a7a54034eb4d86af2ac9bb940ab'
-          spec=importlib.util.spec_from_file_location('cap',root/'oblique_cap.py')
-          cap=importlib.util.module_from_spec(spec);spec.loader.exec_module(cap)
-          old_evaluate,old_inverse=cap.evaluate,cap.inverse
-          def spectrum(a,q,order=0):
-              n=len(a);k=np.fft.fftfreq(n,1/n);v=np.fft.fft(a.reshape(n,-1),axis=0)/n
-              return ((np.exp(1j*np.outer(q,k))*(1j*k)**order)@v).real.reshape((len(q),)+a.shape[1:])
-          def inverse(sig,targets):
-              n=len(sig);base=np.arange(n)*cap.TAU/n;corr=sig-base
-              q=old_inverse(sig,targets)
-              for _ in range(4):
-                  q-=(q+spectrum(corr,q)-targets)/(1+spectrum(corr,q,1))
-              return q
-          data=np.load(root/'oblique_cap.npz',allow_pickle=False)
-          rows=[];probes=np.array([.05,1.,3.,5.,5.7,5.85])
-          for mode in ['original','fourier_newton']:
-              cap.evaluate=old_evaluate if mode=='original' else spectrum
-              cap.inverse=old_inverse if mode=='original' else inverse
-              for n in [96,192,384]:
-                  eps=1e-5;ys=np.array([[y-eps,y,y+eps] for y in probes]).ravel()
-                  refs=cap.normalized(ys,n,0.,4*n)
-                  for t in [0.,.5,1.]:
-                      rec=cap.normalized(ys,n,t,4*n)
-                      C=np.zeros((12,43)) if t==0 else data['C_'+str(t)+'_2']
-                      basis=cap.angular(n,6);vals=[]
-                      for y,d,r in zip(ys,rec,refs):
-                          d['v']=r['v'];d['vy']=r['vy']
-                          ii,B,D=cap.radial(y,9,36);cc=C[ii:ii+4]
-                          vals.append(cap.shape(d,basis,(B*cc).sum(0)[:36],(D*cc).sum(0)[:36],False))
-                      for j,y in enumerate(probes):
-                          lo,mid,hi=3*j,3*j+1,3*j+2
-                          P,U,T,_=vals[mid];d=rec[mid]
-                          dp=(vals[hi][0]-vals[lo][0])/(2*eps)
-                          dc=(rec[hi]['center']-rec[lo]['center'])/(2*eps)
-                          dh=(refs[hi]['v']-refs[lo]['v'])/(2*eps)
-                          V=U+d['cy'];perp=V-cap.dot(V,T)[:,None]*T
-                          row=dict(mode=mode,n=n,t=t,y=y,
-                                   shape_y_abs=float(cap.norm(dp-U).max()),
-                                   center_y_abs=float(cap.norm(dc-d['cy'])),
-                                   mean_length_y_abs=float(abs(dh-d['vy'])),
-                                   angular_row_abs=float(cap.norm(cap.derivative(P)-d['v']*T).max()/d['v']),
-                                   unposed_perp_min=float(cap.norm(perp).min()),
-                                   unposed_tangent_angle_min=float(np.min(cap.norm(perp)/np.maximum(cap.norm(V),1e-30))))
-                          rows.append(row)
-                          print('AUDIT_RETURN',json.dumps(row,allow_nan=False),flush=True)
-          Path('oblique_audit.json').write_text(json.dumps(rows,allow_nan=False)+'\n')
+          def q(x):
+              return Q(str(x))
+          rows=[]
+          def gt(name,a,b=Q(0)):
+              assert a>b, (name,str(a),str(b))
+              rows.append(dict(name=name,lower=str(a),comparison=str(b),gap=str(a-b)))
+          def square(a):
+              c=[Q(0)]*(2*len(a)-1)
+              for i,x in enumerate(a):
+                  for j,y in enumerate(a):
+                      c[i+j]+=x*y
+              return c
+          def plus(a,b):
+              return [(a[i] if i<len(a) else Q(0))+(b[i] if i<len(b) else Q(0))
+                      for i in range(max(len(a),len(b)))]
+          rtlo=q('1.414213')
+          rthi=q('1.414214')
+          piup=Q(355,113)
+          gt('sqrt2 lower',Q(2),rtlo**2)
+          gt('sqrt2 upper',rthi**2,Q(2))
+          gt('disk joint constant',q('1.54'),
+             Q(36,25)+2*Q(2,9)*q('.038')*Q(36,25)+Q(2,27))
+          gt('disk horizontal unit-center radius',(q('1.473')-Q(6,5))**2,Q(2,27))
+          gt('normal vertical component',Q(25,27),q('.962')**2)
+          gt('inverse Q bound',q('1.021')**2*Q(24,25),Q(1))
+          gt('smallest A',Q(8,9),q('.942')**2)
+          gt('negative-axis center coefficient',q('.883'),1-q('.942')/8)
+          gt('negative-axis positivity',q('.227')**2,Q(2,9)**2/Q(24,25))
+          gt('global cS',q('1.111'),piup/(2*rtlo)+q('.0001'))
+          gt('turn P0',Q(654,100)-2*q('1.111'),q('3.053')*rthi)
+          x=q('1.0439')
+          cosup=sum((-1)**j*x**(2*j)/factorial(2*j) for j in range(5))
+          gt('S bound at absolute k .7',q('.255'),cosup**2)
+          gt('moderate panel first range',q('3.27')-q('1.044')*q('.8')**2+
+             2*q('.8')-q('1.043')*q('.6'),q('3.51'))
+          gt('moderate panel second range',q('3.27')-q('.896')*q('.51')+
+             2*q('.714')-q('1.043')*q('.7'),q('3.51'))
+          gt('moderate panel gap',q('3.51')-q('1.473'),q('2.02'))
+          for i,(a,b) in enumerate([('3.07','1.115'),('2.698','1.236'),
+                                    ('2.477','1.3245'),('2.227','1.3645')]):
+              a,b=q(a),q(b)
+              gt('R1801 pair '+str(i),a*a+b*b-q('.1296')-a*a/(q('1.18')+b/2),Q(4))
+          for x,b in [('.9','.8'),('1.22','.95'),('1.41','.99'),('.77','.7')]:
+              x=q(x)
+              sup=x-x**3/6+x**5/120
+              gt('sine upper at '+str(x),q(b),sup)
+          gt('high-panel nearest Y',q('.7')*(q('3.27')-q('.883')*q('1.2')),q('1.043'))
+          beta,d=q('.883'),q('.1735')
+          gt('high-panel decreasing in eta',beta*(q('2.227')-q('1.2')*beta),
+             2*d*q('1.2')*(q('1.5819')+q('1.44')*d))
+          gt('coefficient of h in S estimate',q('2.2226'),
+             piup/rtlo+q('.0001')*rthi+q('.001'))
+          gt('positive high-panel L at endpoint',
+             q('1.83174')-q('2.2226')*q('.715')-Q(3,17)*q('.715')**2)
+          c=plus(square([q('1.1674'),Q(2),-q('.5895')]),
+                 square([q('1.83174'),-q('2.2226'),-Q(3,17)]))
+          for j,b in enumerate(['4.718','-3.475','6.917','-1.574','0']):
+              gt('high-panel polynomial coefficient '+str(j),c[j],q(b))
+          gt('high-panel reduced quadratic',q('6.917')-q('1.574')*q('.715'),q('5.79'))
+          gt('high-panel minimum',q('4.718')-q('3.475')**2/(4*q('5.79')),q('4.19'))
+          gt('low-panel radial slope',Q(2)-q('1.111')*q('.715'),q('1.2'))
+          gt('low-panel minimum',Q(4)+q('.568516')-q('.0208')*q('.715'),q('4.55'))
+          gt('turn large-h projection',q('1.58')+q('.4')*rtlo,q('2.14'))
+          gt('turn c bound',q('.738')**2*(Q(2)-q('.4')**2),Q(1))
+          gt('height coefficient',q('2.156'),q('1.571')/rtlo+q('1.044'))
+          gt('turn D coefficient',q('3.244'),q('.738')*q('1.473')+q('2.156'))
+          gt('turn endpoint vertical separation',
+             q('1.5819')-q('3.244')*q('.4')-q('.4')**2)
+          c=plus(square([q('1.58'),q('1.414')]),
+                 square([q('1.5819'),-q('3.244'),Q(-1)]))
+          for j,b in enumerate(['4.998','-5.796','9.359','0','0']):
+              gt('turn polynomial coefficient '+str(j),c[j],q(b))
+          gt('turn quadratic minimum',q('4.998')-q('5.796')**2/(4*q('9.359')),q('4.1'))
+          gt('turn profile error accounted',q('4.1'),q('2.0201')**2)
+          gt('yaw allowance',q('2.02')-q('1.473')*q('.01'),Q(2))
+          for row in rows:
+              print('BALL_RATIONAL',json.dumps(row,allow_nan=False))
+          Path('hard_ball_rationals.json').write_text(json.dumps(rows,allow_nan=False)+'\n')
           )ASTRA_PY";
-          int r=std::system("python3 -m venv /tmp/oblique_audit_venv && /tmp/oblique_audit_venv/bin/pip -q install numpy==1.26.4 scipy==1.11.4 && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /tmp/oblique_audit_venv/bin/python -u oblique_audit.py /tmp/previous95");
-          return r?1:0;
+          return std::system("python3 -u hard_ball_rationals.py")?1:0;
           }
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
@@ -107,9 +128,9 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-four-turn-cap-audit-96
+          name: spatial-hard-ball-rationals-97
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
-            ${{ runner.temp }}/oblique_audit.py
-            ${{ runner.temp }}/oblique_audit.json
+            ${{ runner.temp }}/hard_ball_rationals.py
+            ${{ runner.temp }}/hard_ball_rationals.json
