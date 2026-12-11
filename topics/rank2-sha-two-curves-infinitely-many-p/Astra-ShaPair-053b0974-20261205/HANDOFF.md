@@ -72,6 +72,10 @@ R527–529 全塔剩余系统等于经典 Heegner 导数。任一非零则上述
 
 [全证](results/R57-541.md)。对 E16303 和 E26061 的中心导数分别给出严格正区间与整数复算代码。K=Q(√−119) 的两个负号部分均秩一、整个通常 Ш 有限，充分大研究素数的全部负号方向都来自固定点。
 
+## R542 — 固定三个有理点的约化阶与单导子整数的精确等式
+
+[全证](results/R57-542.md)。两原曲线各取两独立有理点及一个固定负扭曲点。三点的约化阶给出整除 ℓ+1 的 G_d(ℓ)，每个大 q 上有 v_q I_d=max(0,v_q G_d−b_{q,d})。亏损仅依赖 q，有限即消除原可除余秩。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -80,6 +84,6 @@ R527–529 全塔剩余系统等于经典 Heegner 导数。任一非零则上述
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：利用固定点把单导子整数的全部素数分量与有理点在惰性素数处的约化阶比较。
+下一步：证明两行 G 的大素因子支持同时增长，并量化它和 I 的区别。
 
-最近读点：ebc3c7b58ac0903f1f0042fbe912020adb636496
+最近读点：2fc890c61903f89e26d13f8f861f3c3e58974ea4
