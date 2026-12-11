@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-forcing-logarithmically-many-distinct-even-trace-decompositions-of-the-original-fourfolds",
+  "summary": "不用分母、类数、局部限制，强迫 ≫log p 个不同有理素数、不同 CM 序判别式及不同四维极化的匹配。每一次均发生指定偶迹分解。用三个交比与配对判别式组成的单位方程，处理所有退化子和并消去奇迹分解贡献。",
+  "gap": "判别式、素数与四维标签可同时不同，但匹配数仍低于所有可能接触数。未得一致性上界。",
+  "more": "继续限制偶迹接触的真 Frobenius、同时深度及各个候选二次序的出现数量。",
+  "msg": "force distinct even-trace fourfold decompositions by a Galois-stable unit equation"
+ }
+]
