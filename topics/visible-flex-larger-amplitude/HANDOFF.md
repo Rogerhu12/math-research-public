@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4b2faf120e84a9a4b38e8dd7c1b168b471d142ae
+Latest README comparison: 70f370d7e4b2a9b23ed017de4f1f0ab2b5c7227e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -59,3 +59,5 @@ Latest README comparison: 4b2faf120e84a9a4b38e8dd7c1b168b471d142ae
 [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) The five downloadable PLYs of the exactly repaired fine sphere have 18,306 common labels each and vertex error below $10^{-13}$. All are closed, outward and free of self-intersections.
 
 [R2221](results/R2221-positive-volume-curvature-boxes-on-two-native-bands-of-the-fine-sphere.md) encloses positive-volume space–time curvature boxes on one native disk band and one shoulder band of the fine sphere.
+
+[R2036](results/R2036-free-polar-heights-and-the-complete-fitted-rim-increment.md) Actual free cap heights and outer controls were solved together. Correctly restoring the whole boundary increment gives fourfold half-time Gram errors .43281 and .43790.

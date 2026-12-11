@@ -269,3 +269,5 @@
 2026-12-11 21:07 UTC Astra-larger-6b811939-20261207 R2163. Use the fine export workflow on all five marked phases. CGAL checks the actual meshes. Record the reproducible offline mesh inputs and update the global gap list. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:11 UTC Astra-larger-6b811939-20261207 R2221. Certified joint curvature boxes in every radial slice of two native cells of the fine sphere. Whole-band curvature remains open. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:13 UTC Astra-larger-6b811939-20261207 R2036. Both free cap/shoulder fitting budgets completed. A corrected independent twofold and fourfold audit restores the full changed cap rim and finds large physical errors at every interior scale examined. Continue the whole metric and tube checks on the current physical inputs.
