@@ -140,3 +140,41 @@ Here \(\int_0^{R_o}\log(R_o/r)\,dr=R_o\). At a fixed latitude choose a horizonta
 At one ppm the right side is below **.029805**, while the fixed side demands at least .81. At \(\epsilon=0\) the circles have one axis and a fixed center projection. This computation concerns the stated reference and material chart.
 
 More generally let an actual cap \(X\) be close to such a clamped circle field \(Y\) in the same material coordinates, with \(\|d(X-Y)\|_{g,\mathrm{op}}\le h\). If \(X\) meets the original \(\epsilon\) metric window, \(Y\) lies in the metric window with error \(e'=\epsilon+2\sqrt{1+\epsilon}h+h^2\), provided \(h<\sqrt{1-\epsilon}\) and \(e'<1\). The common boundary gives \(\|X-Y\|_\infty\le hBR_o\). Add \(2hBR_o\) to the displayed phase bound evaluated at \(e'\). For this disk, \(\epsilon=10^{-6}\) and \(h=.00036\) give an upper bound below .808. Thus a cap attaining .81 at one ppm requires a larger first-derivative departure from every such moving-circle model. The spline worlds above have general noncircular latitudes and also allow a different common radial comparison form.
+
+
+### Letting the inner plate incline and translate
+
+Fourteen accepted changes started from the eighth nested world above. The polar plate acquired a genuine inclination and translations in its original meridian plane. The last independent mesh gave complete relative spectrum error .088454225 and focal ratio .998711166 at radius .2774474. The two material witness values were .09971106 and 1.0092332. A directed Bernstein and angular bound puts the whole cap within radius 1.208894, sufficient for the same initial diameter ceiling 2.774474 used in selecting that tube scale. The normalized angular speed stays above .8991890. The all-phase displacement upper bounds are .134875 in the original clock and .138307 after arclength registration; these values still fall below the required .3 times the initial diameter. The bounded physical world has a complete saved field; the focus and relative spectrum values in this paragraph are mesh tests.
+
+[Free polar plate, physical shape derivatives and mark optimization](../scripts/r940_open_the_actual_tilt_and_center_of_the_attained_nested_hu_plates_with_a_certified_whole_cap_diameter_budget.py) · [Fourteen actual changes](https://github.com/Rogerhu12/math-research-public/actions/runs/48777367031), ZIP SHA256 e0a3f0662bb81e6a7ac0be1619bef38452e45ea6794a911321f2439012956310.
+
+
+### A moving-circle obstruction with an arbitrary common metric and a partial phase sweep
+
+Assume the initial embedded sphere is centrally symmetric, with two centrally opposite copies of one disk and a fixed side. The copies move by independent continuous angular phases and compensating ambient rotations about the side axis as above. Assume that the initial surface has reach at least \(r=D_0/10\), that the fixed horizontal boundary circle has radius at least \(.9r\), and that the material latitudes on each cap are exact Euclidean circles parametrized by normalized arclength. They can have arbitrary moving centers, signed plane orientations and twists along the cap. If all these compensated surfaces are within one ppm of a single material metric, **the complete material motion is below \(.194D_0\)**. The common metric can be nonradial. The phases need only trace continuous paths from zero to their claimed values.
+
+Consider one cap and one terminal phase \(\phi\). Put \(b=|\sin(\phi/2)|\) and \(a=\max_{\text{phase path}}|\sin\varphi|\), using a continuous lift starting at zero. Then \(a\ge b\). When \(b<.08\), rotating the old spatial point and moving its angle around its own circle costs at most \(2D_0 b<.16D_0\). Indeed the centrally symmetric initial surface lies in the centered ball of radius \(D_0/2\), and every circle radius is at most \(D_0/2\).
+
+For \(b\ge.08\), use the angular mean of the initial Gram tensor to choose radial arclength \(s\) and add a radius-dependent angle to eliminate the mean mixed term. This fixed change of coordinates commutes with phase shifts. All calculations below hold away from the pole; the displacement bounds extend continuously there. Write \(Y=C+R e\) as in the preceding section. Then the mean of \(E=|Y_s|^2\) is exactly 1, \(G_{\theta\theta}=R^2\), and the frame spin \(\sigma\) is zero. Let \(\delta=2\epsilon/(1-\epsilon)\) with \(\epsilon=10^{-6}\). At each crossed phase \(\varphi\),
+\[
+ -\delta G(\theta)\preceq G(\theta+\varphi)-G(\theta)\preceq\delta G(\theta).
+\]
+Since \(Y_s\) is a vector of angular degree one, \(E\) has degree two. Integrating \(|E(\theta+\varphi)-E(\theta)|\le\delta E(\theta)\) gives \(|e^{ik\varphi}-1|\,|\widehat E_k|\le\delta\). Use the terminal phase for \(k=1\) and a phase achieving \(a\) for \(k=2\). It follows that \(|E-1|\le d=\delta(1/b+1/a)<.000051\). Put \(\Lambda=\sqrt{1+d}\). The change of the mixed entry \(R C'_\parallel\cdot t\) is bounded by \(\delta R\Lambda\), so \(P=|C'_\parallel|\le\delta\Lambda/(2b)\). The change of the antipodal mean of \(E\) is bounded by \(\delta(1+d)\) at each crossed phase. The explicit degree-two expression in the preceding section gives
+\[
+ R|N'|\le k=\sqrt{\delta(1+d)/a},\qquad b k<.001415,\qquad bP<.000001001 .
+\]
+The meridian speed perpendicular to its circle, \(\sqrt{E-(C'_\parallel\cdot t)^2}\), exceeds \(m=.99997\). Averaging \(Y_s\) also gives \(|C'|\le1\).
+
+On any circle with \(R<.9r\), decompose \(Y_s=A e+B t+C_nN\), where \(A=R'+C'_\parallel\cdot e\). The actual normal curvature of the circular curve there has magnitude \(|C_n|/(R\sqrt{A^2+C_n^2})\le1/r\). Consequently \(|R'|\ge m\sqrt{1-.9^2}-P>.435\). Starting from the pole this derivative is positive. There cannot be another component below that radius, since the boundary has radius at least \(.9r\) and a second component would have an interior minimum. The inner segment has length \(l<.207D_0\) and \(R(s)\ge .435s\). If the outer level is achieved only at the port, the outer segment has length zero.
+
+On the outer segment \(R\ge .9r\). The Euclidean \(r\)-tube has volume \(2rA_{\rm total}+8\pi r^3/3\), by normal integration and Gauss–Bonnet (take limits from below if necessary). Its diameter is at most \(D_0+2r\), so the Euclidean isodiametric inequality and the two equal cap areas give \(A_{\rm cap}/(2\pi r^2)\le35\tfrac23\). As the area density in \((s,\theta)\) is at least \(mR\),
+\[
+ \int_{\rm out}{ds\over R}<44.05,\qquad L_{\rm out}<3.97D_0 .
+\]
+The total variation \(T\) of \(N\) on this segment is at most \(44.05k\). Thus \(T<.222\) and \(bT<.0624\). To integrate the center without a squared-length loss, put \(D=N_{xy}/N_z\); it vanishes at the port. Along the outer segment \(C'_{xy}=D C'_z+e\), with \(|e|\le P(1+\tan T)\). Integrate by parts at the evaluation point \(s\), using \(C_z-C_z(s)\) as primitive. Its magnitude is at most \(D_0\), as each center is in the convex hull of its circle. The differential of \(N\mapsto N_{xy}/N_z\) has norm at most \(\sec^2 T<1.053\). Since the port center is on the axis, every outer station satisfies
+\[
+ b|C_{xy}|/D_0\le bT\sec^2T+bP(1+\tan T)L_{\rm out}/D_0<.06572.
+\]
+For a tilt through spherical angle \(\alpha\), the difference between rotations by \(\phi\) around \(N\) and \(e_z\) has operator norm at most \(2b\alpha\). This follows by pairing the two unit quaternions with identical scalar part. The compensated point displacement is therefore at most \(2b|C_{xy}|+2bR\alpha<.194D_0\) on the outer segment.
+
+On the inner segment \(\alpha(s)\le T+k\int_s^l dv/R(v)\). Fubini and the lower bound \(.435s\le R(s)\) give \(\int_0^l\int_s^l dv\,ds/R(v)\le l/.435\). Hence the additional contribution to \(b|C_{xy}|\) between the join and any inner circle is bounded by \(b(P+T+k/.435)l<.01362D_0\). Since \(R\) increases there, \(R(s)\int_s^l dv/R(v)\le l\), giving \(bR\alpha<.00592D_0\). The corresponding displacement is below \(.171D_0\). The fixed side contributes zero, and the same estimate applies independently to each cap. This proves the claimed bound for the identity rigid comparison. The actual general Fourier disks with noncircular latitudes remain outside this exclusion.
