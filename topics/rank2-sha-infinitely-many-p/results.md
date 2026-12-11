@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1840（The inert Euler ratio of the original Hermite integers and its primitive radial residues）**。真实惯性 Euler 比值在原 Fock 级数上的本原素数幂径向留数严格为负，给出主项和其他素数的统一误差。[完整证明](results/R1840-the-inert-euler-ratio-of-the-original-hermite-integers-and-its-primitive-radial-residues.md)。
+
 - **R1839（The common Gauss factor and the even time projection in the full inert heat return）**。同一固定标记的有限域 Gauss 和及全部提升给出原热核各角的精确特征值。取偶部同时分出平凡角的全部 Taylor 阶。[完整证明](results/R1839-the-common-gauss-factor-and-the-even-time-projection-in-the-full-inert-heat-return.md)。
 
 - **R1838（The global inert Frobenius primitive in the original factorial content lattice）**。全惯性 Euler 积分回到原阶乘整格，平方返回原四次积分时无额外二项式整除损失，并有严格较大的误差半径。[完整证明](results/R1838-the-global-inert-frobenius-primitive-in-the-original-factorial-content-lattice.md)。

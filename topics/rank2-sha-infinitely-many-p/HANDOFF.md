@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：13852483d8703974bb4cb4203a92dd3354d0b9ce
+最近读过的提交：e6bd916c26bacd436d069e3dfbf7a7ca7159dafb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1836：Integral Frobenius rows of the old-marked orbit to arbitrary precision
-
-在真实特征零除点提升上用 Greenberg 与 Witt 特征和，使整个分解群驯迹在任意预定精度取遍剩余域 Witt 向量。[完整证明](results/R1836-integral-frobenius-rows-of-the-old-marked-orbit-to-arbitrary-precision.md)。
-
 ### R1837：Actual inert auxiliary primes realizing the wild difference operators at two marked study places
 
 惰性辅助素数同时指定两标记处的相反 Frobenius 和原下层 Artin。真实 Euler 因子在整条野行实现所需差分幂。[完整证明](results/R1837-actual-inert-auxiliary-primes-realizing-the-wild-difference-operators-at-two-marked-study-places.md)。
@@ -39,3 +35,7 @@
 ### R1839：The common Gauss factor and the even time projection in the full inert heat return
 
 同一固定标记的有限域 Gauss 和及全部提升给出原热核各角的精确特征值。取偶部同时分出平凡角的全部 Taylor 阶。[完整证明](results/R1839-the-common-gauss-factor-and-the-even-time-projection-in-the-full-inert-heat-return.md)。
+
+### R1840：The inert Euler ratio of the original Hermite integers and its primitive radial residues
+
+真实惯性 Euler 比值在原 Fock 级数上的本原素数幂径向留数严格为负，给出主项和其他素数的统一误差。[完整证明](results/R1840-the-inert-euler-ratio-of-the-original-hermite-integers-and-its-primitive-radial-residues.md)。
