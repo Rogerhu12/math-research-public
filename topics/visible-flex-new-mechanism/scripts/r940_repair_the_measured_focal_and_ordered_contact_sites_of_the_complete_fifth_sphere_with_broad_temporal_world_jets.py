@@ -125,7 +125,9 @@ def main(registered,cylinder,times,r,field,output,retained=None):
                     checked=list(root.rglob('matched-axial-shift-and-true-cylinder-on-the-twenty-eighth-fifth-sphere.json'))
                     if checked:
                         if len(checked)!=1 or len(sleeves)!=1:raise ValueError('ambiguous paid transition')
-                        return transfer_true_inner_rings(registered,cylinder,r,output,parents+(mapped[0],moving[0]),checked[0])
+                        rings=list(root.rglob('moving-whole-inner-latitudes-of-the-actual-changing-initial-and-final-fifth-sphere.json'))
+                        if len(rings)>1:raise ValueError('ambiguous full-circle physical field')
+                        return transfer_true_inner_rings(registered,cylinder,r,output,parents+(mapped[0],moving[0]),checked[0],rings[0] if rings else None)
                     if len(sleeves)>1:raise ValueError('ambiguous complete sleeve')
                     return install_cylindrical_sleeve(registered,r,output,parents+(mapped[0],moving[0]),sleeves[0] if sleeves else None)
                 if closed and mapped:return move_reference_ball(registered,cylinder,r,field,output,parents+(mapped[0],),closed[0])
@@ -1222,7 +1224,7 @@ def install_cylindrical_sleeve(registered,r,output,paths,prior=None):
     print('FRESH FIFTH SLEEVE',P,np.max(np.asarray(result['independent'])[:,1:],axis=0),flush=True)
 
 
-def transfer_true_inner_rings(registered,cylinder,r,output,paths,prior_path):
+def transfer_true_inner_rings(registered,cylinder,r,output,paths,prior_path,rings_path=None):
     """Move full initial rings by a radially varying proper pose, then price the true transition."""
     from scipy.spatial.transform import Rotation
     b=[json.loads(p.read_text()) for p in paths];prior=json.loads(prior_path.read_text())
@@ -1235,20 +1237,25 @@ def transfer_true_inner_rings(registered,cylinder,r,output,paths,prior_path):
         return z
     rim=np.array([.21,.45,.64,.79,.91,.96]);nang=64
     addr=np.c_[np.repeat(rim,nang),np.tile(np.arange(nang)/nang,len(rim))]
-    base=restore(0.,addr).reshape(len(rim),nang,6,3);qctrl=[];dctrl=[]
-    for t in ts:
-        xt=restore(t,addr).reshape(base.shape) if t else base;rot=[];off=[]
-        for X,Y in zip(base,xt):
-            x,y=X[:,0],Y[:,0];xp,yp=x.mean(0),y.mean(0)
-            def frame(z):
-                T=z[:,1:3];return T/np.linalg.norm(T,axis=2)[:,:,None]
-            dx=np.vstack((x-xp,.14*frame(X)[:,0],.18*frame(X)[:,1]));dy=np.vstack((y-yp,.14*frame(Y)[:,0],.18*frame(Y)[:,1]))
-            U,_,V=np.linalg.svd(dy.T@dx);R=(U*np.array([1.,1.,np.linalg.det(U@V)]))@V
-            q=Rotation.from_matrix(R).as_quat();q*=1 if q[3]>=0 else -1;d=yp-R@xp
-            if t==0:q=np.array([0.,0.,0.,1.]);d=np.zeros(3)
-            rot.append(q);off.append(d)
-        qctrl.append(rot);dctrl.append(off)
-    qctrl=np.array(qctrl);dctrl=np.array(dctrl)
+    if rings_path:
+        saved=json.loads(rings_path.read_text())
+        if not np.array_equal(ts,saved['times']) or not np.array_equal(rim,saved['material_knots']):raise ValueError('wrong true latitude pose')
+        qctrl=np.asarray(saved['proper_quaternion_xyzw']);dctrl=np.asarray(saved['translations'])
+    else:
+        base=restore(0.,addr).reshape(len(rim),nang,6,3);qctrl=[];dctrl=[]
+        for t in ts:
+            xt=restore(t,addr).reshape(base.shape) if t else base;rot=[];off=[]
+            for X,Y in zip(base,xt):
+                x,y=X[:,0],Y[:,0];xp,yp=x.mean(0),y.mean(0)
+                def frame(z):
+                    T=z[:,1:3];return T/np.linalg.norm(T,axis=2)[:,:,None]
+                dx=np.vstack((x-xp,.14*frame(X)[:,0],.18*frame(X)[:,1]));dy=np.vstack((y-yp,.14*frame(Y)[:,0],.18*frame(Y)[:,1]))
+                U,_,V=np.linalg.svd(dy.T@dx);R=(U*np.array([1.,1.,np.linalg.det(U@V)]))@V
+                q=Rotation.from_matrix(R).as_quat();q*=1 if q[3]>=0 else -1;d=yp-R@xp
+                if t==0:q=np.array([0.,0.,0.,1.]);d=np.zeros(3)
+                rot.append(q);off.append(d)
+            qctrl.append(rot);dctrl.append(off)
+        qctrl=np.array(qctrl);dctrl=np.array(dctrl)
     if qctrl[:,:,3].min()<.05:raise ArithmeticError('the common positive quaternion chart needs another center')
     def step(y,l,h):
         v=np.clip((y-l)/(h-l),0.,1.);S=v**3*(10-15*v+6*v*v)
@@ -1295,6 +1302,8 @@ def transfer_true_inner_rings(registered,cylinder,r,output,paths,prior_path):
         Y,U=np.meshgrid(np.unique(np.r_[.001,.005,.0203333,.0213333,.0271,.093,.221,.419,.61,.847,.876,.913,.973,.998,(np.arange(n)+p)/n]),
                      (np.arange(m)+p)/m,indexing='ij')
         return np.unique(np.vstack((np.c_[Y.ravel(),U.ravel()],np.asarray(hot).reshape(-1,2),[1.,0.])),axis=0)
+    if rings_path:
+        return register_actual_whole_latitudes(restore,compose,grid,cylinder,r,output,saved,prior)
     pair=prior['old_pair'];hot=[pair[1],pair[2]]
     for item in prior['independent_where']:
         hot.extend((item['ordinary'],item['focal'],item['cylinder']['material']))
@@ -1343,3 +1352,124 @@ def transfer_true_inner_rings(registered,cylinder,r,output,paths,prior_path):
     data['fresh_original']=full(fresh,tt,V,None);data['fresh_selected']=full(fresh,tt,V,picked['model'])
     dest.write_text(json.dumps(data,separators=(',',':')))
     print('INDEPENDENT WHOLE FIFTH LATITUDE TEMPLATE',picked['model'],data['fresh_original']['peak'],data['fresh_selected']['peak'],flush=True)
+
+def register_actual_whole_latitudes(restore,compose,grid,cylinder,r,output,saved,prior):
+    """Fit an increasing circle map and an actual isotropic change of each spatial latitude."""
+    from itertools import product
+    ts=np.asarray(saved['times']);ny=34;nu=92
+    ys=np.arange(ny+1)/ny;ys[0]=.00017;ys[-1]=.99983
+    uu=np.arange(nu)/nu;yy,aa=np.meshgrid(ys,uu,indexing='ij');qfit=np.c_[yy.ravel(),aa.ravel()]
+    old=saved['fresh_original']['peak'];rejected=saved['fresh_selected']['peak']
+    if old[0]>rejected[0] or old[1]>rejected[1]:raise ArithmeticError('verify selected physical parent')
+    controls=[];lower=1.
+    for t in ts:
+        z=restore(t,qfit).reshape(ny+1,nu,6,3)
+        speed=np.linalg.norm(z[:,:,2],axis=2)
+        lengths=np.c_[np.zeros(ny+1),np.cumsum((speed+np.roll(speed,-1,axis=1))/(2*nu),axis=1)]
+        lens=lengths[:,-1];cdf=lengths/lens[:,None]
+        if np.min(np.diff(cdf,axis=1))<=0:raise ArithmeticError('nonregular material circle in prior field')
+        if t==0:reference=cdf.copy();rlen=lens.copy()
+        mapped=np.stack([np.interp(v[:-1],w,np.arange(nu+1)/nu) for v,w in zip(reference,cdf)])
+        disp=mapped-uu;loglen=np.log(rlen/lens)
+        if t==0:disp*=0;loglen*=0
+        lower=min(lower,float(np.min(nu*np.diff(np.c_[mapped,mapped[:,0]+1.],axis=1))))
+        controls.append(np.c_[loglen,z[:,:,0].mean(axis=1),disp])
+    controls=np.asarray(controls);output=Path(output)
+    np.savez_compressed(output/'actual-full-latitude-length-and-increasing-angle-controls.npz',times=ts,control=controls)
+    def cutoff(y):
+        def smooth(z):
+            x=np.clip(z,0.,1.);return np.array([x**3*(10-15*x+6*x*x),30*x*x*(1-x)**2,60*x*(1-x)*(1-2*x)])
+        a=smooth((y-.013)/.12);b=smooth((.997-y)/.105)
+        a[1]/=.12;a[2]/=.12**2;b[1]/=-.105;b[2]/=.105**2
+        return np.array([a[0]*b[0],a[1]*b[0]+a[0]*b[1],a[2]*b[0]+2*a[1]*b[1]+a[0]*b[2]])
+    def cubic(x,n,periodic):
+        z=x*n;j=np.floor(z).astype(int);v=z-j;h=1.-v
+        ids=j[:,None]+np.arange(-1,3)
+        ids=ids%n if periodic else np.clip(ids,0,n)
+        w0=np.array([h**3,4-6*v*v+3*v**3,1+3*v+3*v*v-3*v**3,v**3]).T/6
+        w1=n*np.array([-3*h*h,9*v*v-12*v,3+6*v-9*v*v,3*v*v]).T/6
+        w2=n*n*np.array([6*h,18*v-12,6-18*v,6*v]).T/6
+        return ids,(w0,w1,w2)
+    def coefficients(t,q):
+        k=int(np.clip(np.searchsorted(ts,t,'right')-1,0,len(ts)-2));u=(t-ts[k])/(ts[k+1]-ts[k])
+        ctrl=(1-u)*controls[k]+u*controls[k+1]
+        iy,wy=cubic(q[:,0],ny,False);ia,wa=cubic(q[:,1],nu,True)
+        rd=np.array([np.einsum('nk,nkd->nd',v,ctrl[iy,:4]) for v in wy])
+        window=cutoff(q[:,0]);log=rd[:,:,0];c=rd[:,:,1:4]
+        g0,g1,g2=window
+        log=np.array([g0*log[0],g1*log[0]+g0*log[1],g2*log[0]+2*g1*log[1]+g0*log[2]])
+        A=ctrl[iy[:,:,None],4+ia[:,None,:]]
+        def part(i,j):return np.einsum('nk,nkl,nl->n',wy[i],A,wa[j])
+        v,vy,va,vyy,vya,vaa=[part(i,j) for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
+        phase=np.array([g0*v,g1*v+g0*vy,g0*va,g2*v+2*g1*vy+g0*vyy,g1*va+g0*vya,g0*vaa]).T
+        return phase,log,c
+    def moved(t,q,v,phase,log,c,amplitude,scale):
+        d=map_identity(q);d[:,:,1]+=amplitude*phase;d[:,0,1]%=1.
+        if np.min(d[:,2,1])<min(1.,lower)-1e-11:raise ArithmeticError('increasing-circle interpolation lost its lower bound')
+        z=pullback(v,d)
+        lv,ly,lyy=scale*log;s=np.exp(lv);sy=s*ly;syy=s*(lyy+ly*ly);s=s[:,None];sy=sy[:,None];syy=syy[:,None]
+        delta=z[:,0]-c[0];dy=z[:,1]-c[1]
+        w=z*s[:,None,:]
+        w[:,0]+=(1-s)*c[0];w[:,1]+=(1-s)*c[1]+sy*delta
+        w[:,3]+=(1-s)*c[2]+2*sy*dy+syy*delta;w[:,4]+=sy*z[:,2]
+        return w
+    def data(t,q):
+        phase,log,c=coefficients(float(t),q);return phase,log,c
+    def exact(t,q,alpha,scale):
+        phase,log,c=data(t,q);shift=q.copy();shift[:,1]=(shift[:,1]+alpha*phase[:,0])%1.
+        return moved(t,q,restore(t,shift),phase,log,c,alpha,scale)
+    p=np.array([[.2912,.2387],[.7973,.6803],[.8881,.1981]])
+    test_t=.737;direction=np.array([.413,-.287]);base=exact(test_t,p,.75,.55);e=3e-5
+    zp=exact(test_t,p+e*direction,.75,.55);zm=exact(test_t,p-e*direction,.75,.55)
+    fd=(zp[:,1:3]-zm[:,1:3])/(2*e)
+    j=np.stack((direction[0]*base[:,3]+direction[1]*base[:,4],direction[0]*base[:,4]+direction[1]*base[:,5]),axis=1)
+    err=float(np.max(abs(j-fd)/(1+abs(j))))
+    if err>3e-4:raise ArithmeticError(('actual angle and latitude-scale composed second derivatives',err))
+    hot=[]
+    for label in ('fresh_original','fresh_selected'):
+        for w in saved[label]['hotspots']:hot.extend(w[:4])
+    hot.extend(prior['old_pair'][1:3]);hot=[q if q[0]<1 else [1.,0.] for q in hot]
+    tw=np.unique(np.r_[ts,prior['old_pair'][0],.9930555555555556]);work=grid(18,37,.481,hot)
+    options=list(product((0.,.25,.65,1.),(0.,.25,.65,1.)))
+    out=dict(derivative_error=err,minimum_fitted_circle_slope=lower,source_layers=28,previous_rejection=rejected,work=[],fresh=[])
+    dest=output/'physical-circumference-and-positive-registered-angle-on-the-whole-fifth-sphere.json'
+    def save():
+        tmp=dest.with_suffix('.partial');tmp.write_text(json.dumps(out,separators=(',',':')));tmp.replace(dest)
+    def price(q,times,params,phase):
+        result={p:dict(parameters=p,rows=[],contacts=[]) for p in params};z0=restore(0.,q)
+        for t in times:
+            u,log,c=data(t,q);cy=cylinder(t,q);raw=restore(t,q);geometry={}
+            for alpha in sorted(set(p[0] for p in params)):
+                shift=q.copy();shift[:,1]=(shift[:,1]+alpha*u[:,0])%1.
+                vals=raw if not alpha or t==0 else restore(t,shift)
+                for a,scale in (p for p in params if p[0]==alpha):
+                    z=moved(t,q,vals,u,log,c,a,scale)
+                    # Relabeling affects the measurement sites, so also test unchanged material sites in the image.
+                    if alpha:
+                        if scale not in geometry:
+                            unregistered=moved(t,q,raw,u*0,log,c,0.,scale)
+                            geometry[scale]=fast_contact(unregistered,z0,r,cy)
+                        rawval,info=geometry[scale]
+                    m,I=fast_contact(z,z0,r,cy)
+                    loc=[q[np.argmax(I['gram_error'])].tolist()]
+                    for key,j in (('focal',1),('dscore',2)):
+                        picked=info if alpha and rawval[j]>=m[j] else I
+                        i=int(np.argmax(picked[key]));loc.append(q[i].tolist())
+                        if key=='dscore':loc.append(q[picked['endpoint'][i]%len(q)].tolist())
+                    if alpha:m[1:]=np.maximum(m[1:],rawval[1:])
+                    v=result[(a,scale)];v['rows'].append([float(t),*m.tolist()]);v['contacts'].append(loc)
+        for v in result.values():v['peak']=np.asarray(v['rows'])[:,1:].max(0).tolist()
+        out[phase]=list(result.values());save()
+        return result
+    save();print('TRUE LATITUDE TANGENT AND RADIAL COMPOSITION CHECK',err,lower,flush=True)
+    working=price(work,tw,options,'work')
+    def merit(v):
+        g,f,b,c=v['peak'];return g+1.5*max(0.,f-1.)+1.2*max(0.,b-1.)+2*max(0.,c)
+    candidates=sorted((p for p in options if p!=(0.,0.)),key=lambda p:merit(working[p]))
+    for p in candidates[:4]:print('ACTUAL FIFTH CHANGED CIRCUIT',p,working[p]['peak'],flush=True)
+    for row in working.values():
+        for feet in row['contacts']:hot.extend(feet)
+    test=grid(27,59,.812,hot);tt=np.unique(np.r_[tw,(tw[:-1]+tw[1:])/2,.053,.271,.439,.754,.939])
+    res=price(test,tt,[(0.,0.),*candidates[:2]],'fresh')
+    pick=min(candidates[:2],key=lambda p:merit(res[p]));out['chosen']=list(pick);save()
+    print('FRESH ENTIRE INITIAL AND CHANGED FIFTH CIRCUMFERENCES',pick,res[(0.,0.)]['peak'],res[pick]['peak'],flush=True)
