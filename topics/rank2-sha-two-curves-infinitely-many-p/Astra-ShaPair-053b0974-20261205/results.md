@@ -345,3 +345,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.541.** [Both complementary twists for the common auxiliary field have analytic rank one](results/R57-541.md). 对 E16303 和 E26061 的中心导数分别给出严格正区间与整数复算代码。K=Q(√−119) 的两个负号部分均秩一、整个通常 Ш 有限，充分大研究素数的全部负号方向都来自固定点。
 
 - **R57.542.** [An exact conductor-order formula from three fixed rational points](results/R57-542.md). 两原曲线各取两独立有理点及一个固定负扭曲点。三点的约化阶给出整除 ℓ+1 的 G_d(ℓ)，每个大 q 上有 v_q I_d=max(0,v_q G_d−b_{q,d})。亏损仅依赖 q，有限即消除原可除余秩。
+
+- **R57.543.** [Exact local law for both conductor orders and simultaneous growth of the geometric inputs](results/R57-543.md). 在固定同余级数内，qᵗ 整除 G 的相对密度为 q^(−t)/(1−q⁻³)，对 I 则 t 要加上固定亏损 b。两行 G 的公因子的不同大素因子数依密度趋于无穷，尚未转给 I。
