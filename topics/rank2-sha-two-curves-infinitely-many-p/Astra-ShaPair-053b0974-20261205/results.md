@@ -533,3 +533,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.635.** [The complete inert Newton polygon and infinitely recurring exact local determinant bounds](results/R57-635.md). 对每个充分大惰性p确定全体顶点及斜率。第a个顶点的四倍横坐标为5p^a−1或(p−4)p^a−1，反对角唯一极小，给两行无限多个共同阶的精确Hankel赋值。因此每个此类p上的二次下极限精确等于4/(p²−1)，加强全部中心约束仍不改变顶点。
 
 - **R57.636.** [One dyadic sign for the genuine unary derivatives at all weights](results/R57-636.md). 解决R401末尾保留的符号相容性。四条实际一元theta导数在提取公共乘积后均在整个二进闭盘解析，因此各行相对R392平方根的符号只须以j=1校准一次。原两行和各自参考行的带符号比在所有权上同时成立。
+
+- **R57.637.** [Exact dyadic valuations and nonvanishing in every size for both original signed Hankel matrices](results/R57-637.md). 逐阶证明v₂D_N=5N²−2N+Σ_{k<N}(k+v₂(k!))−⌊N/2⌋。二项式基变换与R636带符号分支把归一化矩阵的最小赋值项变成相邻配对，奇数阶最后一项也为精确值。R634上界对所有阶数有效并再减log2。
