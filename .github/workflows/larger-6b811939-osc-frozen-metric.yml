@@ -1,4 +1,4 @@
-name: Test the full free-waist angle capacity for balanced physical conjugate shoulders
+name: Measure complete radial curvature capacity along four Eulerian balanced conjugate flows
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -116,81 +116,84 @@ jobs:
           pathlib.Path('char_parent.py').write_text(textwrap.dedent(ys.split(h)[1].split('          SURFACE\n')[0]))
           PY
           cat > threshold.py <<'RATES'
-          """Evaluate the exact free-waist positivity and normal-curvature interval on the actual endpoint conjugate flows."""
+          """Eulerian-convex endpoint conjugate flows; entire radial shape-spectrum bounds in initial-waist units."""
           import os,json
           from pathlib import Path
           import numpy as np
           from coupled import Actual
-          from char_parent import geom,harmonic,primitive,dot
-          CUT=3.2
-          def fourier(points):
-              a=np.fft.rfft(points,axis=2)/points.shape[2]
-              return np.stack([a[:,:,0].real]+[v for k in (1,2,3) for v in (2*a[:,:,k].real,-2*a[:,:,k].imag)],axis=2)
-          class Physical:
-              def __init__(self,P,M,n,nq):
-                  self.n=n;self.nq=nq;self.q=q=2*np.pi*np.arange(nq)/nq
-                  self.x=np.linspace(0,CUT,2*n+1);xx=np.linspace(0,CUT,4*n+1);self.DX=CUT/(2*n);aq=np.pi*np.arange(8)/4
-                  self.cf=[fourier(np.stack([G(x,aq) for x in xx])) for G in (P,M)]
-                  self.base=[]
-                  for end in (0,1):
-                      def rhs(i,y):
-                          z=geom(self.field(i,y,end));return -z[1]/z[0]
-                      Y=q+1e-24j;Z=[];X=[];J=[]
-                      for l in range(0,4*n+1,2):
-                          a=rhs(l,Y);Z.append(Y.real.copy());J.append(Y.imag/1e-24);X.append(a.real)
-                          if l<4*n:
-                              b=rhs(l+1,Y+self.DX*a/2);c=rhs(l+1,Y+self.DX*b/2);d=rhs(l+2,Y+self.DX*c)
-                              Y=Y+self.DX*(a+2*b+2*c+d)/6
-                      self.base.append(tuple(np.asarray(v) for v in (Z,J,X)))
-                  X=P(0.,q);Y=M(0.,q);v=np.sqrt(dot(X[2][:,:2],X[2][:,:2]));self.speed=v
-                  G=dot(X[2],X[2]);E=dot(X[1],X[1]);F=dot(X[1],X[2]);D=E*G-F**2
-                  T=geom(X);K=T[2]/D;DK=T[2];C=3.014;A=D*(C+K/C);dis=A*A-4*E*G*DK
-                  if np.any(dis<=0) or np.any(A<=0):raise ArithmeticError('no open spectral interval')
-                  self.low=abs(A-np.sqrt(dis))/(2*E*v)
-                  self.high=np.minimum((A+np.sqrt(dis))/(2*E*v),v/.33143)
-                  self.nw=[-geom(S)[0] for S in (X,Y)]
-                  for i in range(2):
-                      if np.min(self.base[i][1])<=0:raise ArithmeticError('nonpositive endpoint ray derivative')
-                  print('TRUE_ENDPOINT_CAUCHY',n,nq,float(self.low.min()),float(self.high.min()),[float(x[1].min()) for x in self.base],flush=True)
-              def field(self,i,p,e):
-                  v=harmonic(p,3)
-                  if i is None:return np.einsum('xrkj,xqk->rxqj',self.cf[e][::2],v,optimize=True)
-                  return np.einsum('rkj,qk->rqj',self.cf[e][i],v,optimize=True)
-              def screen(self,t,warp=0.):
-                  X0,J0,U0=self.base[0];X1,J1,U1=self.base[1]
-                  # Optional radial clock leaves the same endpoint maps, waist and material circle.
-                  x=self.x[:,None]/CUT;w=t+warp*t*(1-t)*x*(2-x);wx=warp*t*(1-t)*2*(1-x)/CUT
-                  Q=(1-w)*X0+w*X1;J=(1-w)*J0+w*J1;U=(1-w)*U0+w*U1+wx*(X1-X0)
-                  V=self.field(None,Q,0);ns,ms,delta,v,a,b,G1,G2,H1,H2=geom(V)
-                  A=H1-(G1-H2)*U-G2*U**2
-                  I=primitive(2*A,self.DX);tint=primitive(2*np.exp(-I)*G2*delta*J**2,self.DX)
-                  H=np.maximum(0,np.max(tint,axis=0))
-                  raw=np.sqrt(H)/self.speed
-                  f=np.maximum.reduce((raw,np.roll(raw,self.nq//2),self.low,np.roll(self.low,self.nq//2)))
-                  hi=np.minimum(self.high,np.roll(self.high,self.nq//2))
-                  old=(self.nw[0]*(1-t)+self.nw[1]*t)/self.speed
-                  co=(1-f.mean())/(hi.mean()-f.mean()) if hi.mean()>f.mean() else -20.
-                  select=f+co*(hi-f)
-                  oldZ=(old[None,:]*self.speed)**2-tint;newZ=(select[None,:]*self.speed)**2-tint
-                  factors=np.exp(I)
-                  if not all(np.isfinite(a).all() for a in (f,hi,oldZ,newZ,factors,J)):raise ArithmeticError('nonfinite physical threshold')
-                  return [float(np.min(J)),float(np.min(hi-f)),float(1-f.mean()),float(hi.mean()-1),float(np.min(old-f)),float(np.min(factors*oldZ)),float(np.min(factors*newZ)),float(co),float(hi.max()),float(np.max(raw))],select
+          from char_parent import dot
+          C=3.014;CUT=3.2
+          def trigs(q):
+              c=np.cos(q);s=np.sin(q);u=c.copy();v=s.copy();out=[np.ones_like(c)]
+              for j in range(1,10):
+                  out.extend((u,v));u,v=u*c-v*s,v*c+u*s
+              return np.stack(out,axis=-1)
+          def coefficients(P,M,x):
+              q=2*np.pi*np.arange(32)/32
+              _,U,V,H,W,Q=P(x,q);n=np.cross(V,U)
+              m=dot(n,W);b=dot(n,Q);_,Um,Vm,Hm,Wm,Qm=M(x,q);nm=np.cross(Vm,Um)
+              a=np.stack((dot(U,U),dot(U,V),dot(V,V),dot(U,W),dot(V,W),dot(U,Q),dot(V,Q),
+                          dot(n,H),m,b,dot(nm,Wm),dot(nm,Qm)),axis=1)
+              ft=np.fft.rfft(a,axis=0)/len(q);cv=np.stack([ft[0].real]+[z for j in range(1,10) for z in (2*ft[j].real,-2*ft[j].imag)])
+              # The derivative columns are the q derivatives of m,n of the two endpoints.
+              cd=np.zeros((19,4))
+              for j in range(1,10):cd[2*j-1]=j*cv[2*j,8:12];cd[2*j]=-j*cv[2*j-1,8:12]
+              return np.column_stack((cv,cd))
+          class Screen:
+              def __init__(self,d,n,nq,nt):
+                  self.q=q=2*np.pi*np.arange(nq)/nq;self.nq=nq;self.dx=CUT/n
+                  self.t=((1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2)[:,None]
+                  P,M=Actual(d,0),Actual(d,1);self.A=np.array([coefficients(P,M,x) for x in np.linspace(0,CUT,2*n+1)])
+                  cp=trigs(q)@self.A[0];E,F,G=cp[:,:3].T;D=E*G-F**2;self.nw=np.array([-cp[:,9],-cp[:,11]])/np.sqrt(D)
+                  X=P(0.,q);self.speed=np.sqrt(dot(X[2][:,:2],X[2][:,:2]));self.n=n
+              def fields(self,i,q,t,rho):
+                  v=np.moveaxis(trigs(q)@self.A[i],-1,0)
+                  E,F,G,UM,VM,UQ,VQ,h0,m0,n0,m1,n1,m0q,n0q,m1q,n1q=v
+                  D=E*G-F**2;Delta=(h0*n0-m0**2)/D
+                  f0=-m0/n0;f1=-m1/n1;f0q=-(m0q+f0*n0q)/n0;f1q=-(m1q+f1*n1q)/n1
+                  ratio=(n1/n0)**rho
+                  w=t*ratio/(1-t+t*ratio);wq=rho*w*(1-w)*(n1q/n1-n0q/n0)
+                  f=(1-w)*f0+w*f1;fq=(1-w)*f0q+w*f1q+wq*(f1-f0)
+                  A=(G*UM-F*VM-E*VQ+F*UQ)/D;B=(E*VM-F*UM)/D;Cq=(G*UQ-F*VQ)/D
+                  I=B-A*f-Cq*f**2
+                  K=Delta/D;Y=D*(C+K/C);S=E+2*F*f+G*f**2;disc=Y**2-4*S*G*Delta
+                  sq=np.sqrt(np.maximum(disc,0));lo=abs(Y-sq)/(2*S);hi=(Y+sq)/(2*S)
+                  return f,fq,I,2*Cq*Delta,disc,lo,hi,n0,n1,D
+              def run(self,rho):
+                  nt=len(self.t);start=np.broadcast_to(self.q,(nt,self.nq)).copy()
+                  z=np.stack((start,0*start,0*start,0*start))
+                  lower=np.full_like(start,-np.inf);upper=np.full_like(start,np.inf);threshold=np.zeros_like(start)
+                  minDisc=np.full(nt,np.inf);minJ=np.full(nt,np.inf);check=np.zeros(2)
+                  def rhs(i,z,inspect):
+                      q,j,I,H=z;f,fq,a,source,disc,lo,hi,np0,np1,D=self.fields(i,q,self.t,rho)
+                      J=np.exp(j);w=np.exp(2*(j-I))
+                      if inspect:
+                          np.maximum(lower,H+w*lo**2,out=lower);np.minimum(upper,H+w*hi**2,out=upper);np.maximum(threshold,H,out=threshold)
+                          np.minimum(minDisc,disc.min(axis=1),out=minDisc);np.minimum(minJ,J.min(axis=1),out=minJ)
+                          for k,idx,raw in ((0,0,np0),(1,-1,np1)):
+                              orig=raw[idx]**2/D[idx];pred=(self.nw[k]**2-H[idx])/w[idx]
+                              check[k]=max(check[k],float(np.max(abs(pred-orig)/(1e-5+orig))))
+                      return np.stack((f,fq,a,w*source))
+                  for i in range(self.n):
+                      h=self.dx;a=rhs(2*i,z,True);b=rhs(2*i+1,z+h*a/2,False);c=rhs(2*i+1,z+h*b/2,False);d=rhs(2*i+2,z+h*c,False)
+                      z+=h*(a+2*b+2*c+d)/6
+                  rhs(2*self.n,z,True)
+                  floor=np.sqrt(np.maximum(0.,lower))/self.speed;ceil=np.minimum(np.sqrt(np.maximum(0.,upper))/self.speed,self.speed/.33143)
+                  floor=np.maximum(floor,np.roll(floor,self.nq//2,axis=1));ceil=np.minimum(ceil,np.roll(ceil,self.nq//2,axis=1))
+                  old=((1-self.t)*self.nw[0]+self.t*self.nw[1])/self.speed
+                  # Retain negative upper bounds and discriminants as actual failure channels.
+                  stats=np.stack((minDisc,minJ,upper.min(1),(ceil-floor).min(1),1-floor.mean(1),ceil.mean(1)-1,
+                                  (old-floor).min(1),(ceil-old).min(1),(self.nw[0]**2-threshold).min(1)),axis=-1)
+                  if not all(np.isfinite(c).all() for c in (stats,check,floor,ceil)):raise ArithmeticError('nonfinite Eulerian screen')
+                  print('FULL_RAY_CURVATURE_CAPACITY',self.n,self.nq,rho,stats.min(0).tolist(),stats.max(0).tolist(),check.tolist(),flush=True)
+                  return stats,floor,ceil,check
           def run():
               word=int(os.environ['SECTION']);z=np.load('previous-'+str(word%2)+'/coupled-cap-shoulder.npz');d=float(z['balanced']);os.environ['BALANCED_D']=str(d)
-              n,nq,nt=(160,384,33) if word<2 else (320,768,65)
-              P,M=Actual(d,0),Actual(d,1);g=Physical(P,M,n,nq)
-              ts=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2
-              warps=(0.,-.6,.6) if word%2==0 else (0.,-.3,.3)
-              result=[];controls=[]
-              for w in warps:
-                  records=[];angles=[]
-                  for t in ts:
-                      row,cr=g.screen(float(t),w);records.append(row);angles.append(cr)
-                  records=np.array(records);controls.append(angles)
-                  print('TRUE_WAIST_CAPACITY',word,w,records.min(axis=0).tolist(),records.max(axis=0).tolist(),flush=True)
-                  result.append(records.tolist())
-              np.savez_compressed('threshold-angles.npz',time=ts,warps=warps,angle_rates=controls,d=d)
-              Path('conjugate-thresholds.json').write_text(json.dumps(dict(word=word,radial=n,nq=nq,phase=nt,warps=warps,ranges=result),allow_nan=False))
+              rho=(0.,.5,1.,2.)[word];records=[]
+              for n,nq,nt in ((120,256,25),(240,512,49)):
+                  f=Screen(d,n,nq,nt);s,lo,hi,check=f.run(rho);records.append([n,nq,nt,s.tolist(),check.tolist()])
+              np.savez_compressed('full-shape-angle-wall.npz',t=f.t[:,0],q=f.q,lower=lo,upper=hi,rho=rho,d=d)
+              Path('whole-spectrum.json').write_text(json.dumps(dict(word=word,orders=records),allow_nan=False))
           if __name__=='__main__':run()
           RATES
           python -m py_compile *.py
@@ -223,8 +226,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: physical-positive-waist-threshold-${{ matrix.part }}
+          name: full-ray-curvature-capacity-${{ matrix.part }}
           path: |
-            threshold-angles.npz
-            conjugate-thresholds.json
+            full-shape-angle-wall.npz
+            whole-spectrum.json
           retention-days: 30
