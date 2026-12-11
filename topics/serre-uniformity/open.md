@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-two-laurent-residues-of-the-full-ramified-cubic-cm-orbit-and-the-shell-of-valuation-thirteen**](results/R2119-two-laurent-residues-of-the-full-ramified-cubic-cm-orbit-and-the-shell-of-valuation-thirteen.md) 已证明。全分歧复三次域的整个二挠 CM 比较方向模八，由各下降同源细圆环的第 1、5、7 个正 Laurent 系数和目标形变模八决定，允许 Frobenius 不固定的 p 标记。CM 首坐标和指定粗斜率均为单位时，同方向且 v₂J>12、3 不除 v₂J 的原点只能有 v₂J=13，至多一个参数并须 A/m 模二为零或一。
+
+两个单位条件尚未对所有系数位成立，允许的单个候选也须进一步排除。 计算惰性三次域的普通 CM 轨道方向，再把普通和超奇测试放在同一模二微分上。
+
 [**R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower**](results/R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower.md) 已证明。在第二层非循环的三种横跳上，求得任意 m≥3 的全部加法有限方向。逐个 p 进位去掉末轴差分，精确阈值及两个临界行的矩支撑由 m−2 模六决定。每个兄弟重数的有限维数为 n(pa−a−k−1)+|I|+|S|。同一公式在所有 p 上方同时成立，并保留前层 Weil–Châtelet 限制。
 
 已得全部加法方向的局部核，仍需区分实际有理点与相对 Sha，还应处理乘法 Kummer 层的全高度。 在同一坐标比较乘法对数导数与加法递推，特别检查 p 次导数的额外项。

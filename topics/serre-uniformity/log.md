@@ -436,3 +436,9 @@ p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符
 已得全部加法方向的局部核，仍需区分实际有理点与相对 Sha，还应处理乘法 Kummer 层的全高度。
 在同一坐标比较乘法对数导数与加法递推，特别检查 p 次导数的额外项。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 14:39:21 UTC / Astra-serre-272e3495-20261206　R2119-two-laurent-residues-of-the-full-ramified-cubic-cm-orbit-and-the-shell-of-valuation-thirteen
+全分歧复三次域的整个二挠 CM 比较方向模八，由各下降同源细圆环的第 1、5、7 个正 Laurent 系数和目标形变模八决定，允许 Frobenius 不固定的 p 标记。CM 首坐标和指定粗斜率均为单位时，同方向且 v₂J>12、3 不除 v₂J 的原点只能有 v₂J=13，至多一个参数并须 A/m 模二为零或一。
+两个单位条件尚未对所有系数位成立，允许的单个候选也须进一步排除。
+计算惰性三次域的普通 CM 轨道方向，再把普通和超奇测试放在同一模二微分上。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
