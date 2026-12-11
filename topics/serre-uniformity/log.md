@@ -659,3 +659,9 @@ p>3000、J 立方、二分裂域 S₃ 且其二次域与 K 为不同虚二次域
 一般 δ 仍可能在双非零商上有正扭秩。整点还需在内部约化盘比较。
 将首项论证推广到原点的其他小标记或不同二次中心，并追查 δ=±1 的整点。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-11 01:36:45 UTC / Astra-serre-272e3495-20261206　R2119-the-totally-real-cubic-neighbour-and-an-excess-order-alternative-for-positive-rational-cubes
+正实 J>1728 为有理立方且二标 S₃ 时，用全实三次基变换比较实际秩。新四维正号中心至少二阶零，或老二面中心超出符号的最小阶；3 在 K 未歧时后者至少三阶。
+秩比较只强迫一支超额零，尚未排除这两种可能。R2065 已排大 p 的二标 ±1，尖点新限制须使用一般 δ 的同因子结论。
+转向一般 δ，比较同一因子上多种二次中心及其共轭轨道。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
