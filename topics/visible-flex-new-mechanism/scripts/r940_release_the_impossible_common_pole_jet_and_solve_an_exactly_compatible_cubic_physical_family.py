@@ -240,6 +240,26 @@ class FourMeasures:
         self.g=np.kron((1-y)[:,None],u)
         self.gx=np.kron((1-y)[:,None],ux)
         self.gy=-np.tile(u,(len(y),1))
+        # Free trace on the outer rim for the two conjugate potentials.
+        C=BSpline(np.r_[[0.]*5,kn,[1.]*5],np.eye(len(kn)+4)[:,:-1],5)
+        self.Px=tensor(sp.csr_matrix(C(y)),Ax)
+        self.Py=tensor(sp.csr_matrix(C(y,1)),A)
+        self.size=angular
+        q,w=np.polynomial.legendre.leggauss(12)
+        phi=((np.arange(angular)[:,None]+(1+q)*.5)*4/angular).ravel()
+        self.bdweights=np.tile(w,angular)*4/angular
+        self.bd,self.bdx,_=cap.sh.basis_at(phi,angular,-1.)
+        self.trace=np.stack([np.cos(phi*np.pi/4),np.sin(phi*np.pi/4)],axis=1)
+        self.tdot=np.column_stack([-self.trace[:,1],self.trace[:,0]])*np.pi/4
+        self.brhs=-(self.bd.T@(self.bdweights[:,None]*self.tdot))
+        self.rot=(self.bd.T@mult(self.bdx,self.bdweights)).toarray()
+        self.rot=(self.rot-self.rot.T)*.5
+        # H^(1/2) seminorm of the trace, restricted to the tested modes.
+        f=np.arange(1,angular+1,2)
+        ang=np.outer(f,phi*np.pi/4)
+        trig=np.vstack([np.cos(ang),np.sin(ang)])
+        self.trace_op=np.sqrt(np.tile(f,2))[:,None]*np.asarray((self.bd.T@(trig*self.bdweights).T).T)/4
+
     def observe(self,t,x,jac=False,info=False):
         G=cap.Whole(self.cfg,t,self.y,self.idx,jac)
         if jac:
@@ -270,13 +290,31 @@ class FourMeasures:
             (fx[:,0]*E[:,0]+fy[:,0]*F[:,0])/np.pi,
             (fx[:,0]*E[:,1]+fy[:,0]*F[:,1])/np.pi,
             (fx[:,1]*E[:,1]+fy[:,1]*F[:,1])/np.pi])
+        PA=mult(self.Px,1/J);PL=mult(self.Py,1/D)
+        TK=mult(PA,c*M)-mult(PL,b*M)
+        VK=mult(PL,a*M)-mult(PA,b*M)
+        KK=(PA.T@TK+PL.T@VK).tocsc()
+        Qchol=sp.linalg.splu(((KK+KK.T)*.5).tocsc(),permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=0.)
+        qr=np.zeros((KK.shape[0],2))
+        qr[:self.size]=self.brhs
+        Q=Qchol.solve(qr)
+        bd=Q[:self.size]
+        W1=PA@Q;W2=PL@Q
+        boundary=self.trace_op@bd
+        if info:
+            # J * sigma times the gradient, in the fixed scaled frame.
+            R1=W1+fy/W[:,None];R2=W2-fx/W[:,None]
+            residual=np.sum(M[:,None]*(c[:,None]*R1**2-2*b[:,None]*R1*R2+a[:,None]*R2**2))
+            energies=float(np.sum(E*fx+F*fy))
+            self.last_trace=dict(C=bd,err=float(np.sqrt(max(residual,0.))),
+                energy=energies,dual=float(np.sum(Q*qr)))
         obs=output_density.T@values
         if info:
             ja=(E[:,0]*F[:,1]-E[:,1]*F[:,0])/np.sqrt(det)
             return dict(time=float(t),values=obs,keys=keys,
                 area=float(area.sum()),min_jac=float(ja.min()),max_r=float(np.linalg.norm(U,axis=1).max()),
                 weak=float(np.max(abs(A.T@fx+L.T@fy))))
-        if not jac:return obs.ravel()
+        if not jac:return np.r_[obs.ravel(),boundary.T.ravel()]
         h=np.stack([c,-np.sqrt(2)*b,a])/(2*det)
         def bilinear(i,P,Q):
             e=E[:,i,None];f=F[:,i,None]
@@ -301,7 +339,17 @@ class FourMeasures:
                 lam=chol.solve(load)
                 grad-=bilinear(index,A@lam,L@lam)
             gradients.append((GP.T@grad.reshape((3*len(U),-1))).T)
-        return obs.ravel(),np.vstack(gradients)
+        entry=np.zeros((len(Q),self.trace_op.shape[0]))
+        entry[:self.size]=self.trace_op.T
+        eta=Qchol.solve(entry)
+        ga=PA@eta;gb=PL@eta
+        ex=TK@Q;ey=VK@Q
+        for i in range(2):
+            e=W1[:,i,None];f=W2[:,i,None]
+            cost=ex[:,i,None]*ga+ey[:,i,None]*gb
+            grad=h[:,:,None]*cost[None,:,:]-M[None,:,None]*np.stack([f*gb,-(e*gb+f*ga)/np.sqrt(2),e*ga])
+            gradients.append((GP.T@grad.reshape((3*len(U),-1))).T)
+        return np.r_[obs.ravel(),boundary.T.ravel()],np.vstack(gradients)
 
 def clock_measures(x,k,t):
     X=x[k:].reshape(4,-1)
@@ -312,7 +360,28 @@ def clock_measures(x,k,t):
 def compare_measures(cfg,x,k,tag,clocks,refine=False):
     method=cfg["repeat_measure"] if refine else cfg["first_measure"]
     form=FourMeasures(cfg,**method)
-    table=[form.observe(t,u,info=True) for t,u in zip(clocks,clock_measures(x,k,clocks))]
+    table=[];traces=[];work=[]
+    for t,u in zip(clocks,clock_measures(x,k,clocks)):
+        table.append(form.observe(t,u,info=True))
+        traces.append(form.last_trace)
+    def bound(s,t,eps):
+        lam=(1+eps)/(1-eps)
+        return 2*eps*np.sqrt(s["energy"]/(1-eps**2))+np.sqrt(lam)*s["err"]+t["err"]
+    for j,s in enumerate(traces):
+        for i,t in enumerate(traces):
+            if i<=j:continue
+            diff=s["C"]-t["C"]
+            I=-(diff[:,0]@form.rot@diff[:,1])
+            y=np.sqrt(2*abs(I));lo=0.;hi=.999
+            for _ in range(55):
+                mid=(lo+hi)/2
+                if y>min(bound(s,t,mid),bound(t,s,mid)):lo=mid
+                else:hi=mid
+            work.append(dict(times=[float(clocks[j]),float(clocks[i])],I=float(I),observed=float(y),
+                predicted=float(min(bound(s,t,1.e-6),bound(t,s,1.e-6))),tolerance=float(lo)))
+    log("BOUNDARY_WORK",sample=tag,fields=[dict(energy=q["energy"],dual=q["dual"],err=q["err"]) for q in traces],
+        worst=max(work,key=lambda q:q["tolerance"]),ends=work[len(clocks)-2])
+
     keys=table[0]["keys"]
     obs=np.stack([r["values"] for r in table])
     h=abs(obs-obs[0:1])
@@ -345,7 +414,7 @@ def attach_measures(o,cfg,start):
                     full[:,l:l+o.d-1]=r*m[:,:-1]
                 pull.append(full)
             rows.append(val)
-        scale=np.repeat(cfg["measure_price"],len(val)//4)
+        scale=np.r_[np.repeat(cfg["measure_price"],(len(val)-2*form.size)//4),np.full(2*form.size,cfg["boundary_price"])]
         if cfg["move_first"]:
             residual=(np.stack(rows)-np.mean(rows,axis=0))*scale
         else:
@@ -368,11 +437,13 @@ def attach_measures(o,cfg,start):
         d=np.random.default_rng(197).normal(size=len(z))
         d/=np.linalg.norm(d)
         q,m=form.observe(.5,z,True)
-        pred=(m@d).reshape(4,-1)
+        pred=m@d
         errors=[]
         for eps in [1.e-5,1.e-6,1.e-7]:
-            fd=((form.observe(.5,z+eps*d)-form.observe(.5,z-eps*d))/(2*eps)).reshape(4,-1)
-            errors.append((np.linalg.norm(fd-pred,axis=1)/np.maximum(np.linalg.norm(pred,axis=1),1.e-8)).tolist())
+            fd=(form.observe(.5,z+eps*d)-form.observe(.5,z-eps*d))/(2*eps)
+            a0=len(pred)-2*form.size
+            errors.append([float(np.linalg.norm(fd[q]-pred[q])/max(np.linalg.norm(pred[q]),1.e-8)) for q in [
+                slice(0,a0//4),slice(a0//4,a0),slice(a0,None)]])
         log("MEASURES_PULLBACK",errors=errors)
         if np.min(np.max(errors,axis=1))>.0001:raise ValueError("physical four-measure adjoint")
     o.evaluate=evaluate
