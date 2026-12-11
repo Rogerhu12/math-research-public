@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-multiscale-taylor-argument-for-all-three-fibers-on-the-double-zero-branch**](results/R2119-a-multiscale-taylor-argument-for-all-three-fibers-on-the-double-zero-branch.md) 已证明。双零分支按射影剩余向量的总质量估计 Oδ(H/p^(1+δ)) 对所有大 p 统一提高到分母及 T 的 δ<1/3 和 A 的 δ<3/7。特别 H 至少为 p^(7/3−ε)log p 的常数倍，不再区分 p 模 3。
+
+仍须排除同一原点同时实现大量不同向量，或给出相反方向的绝对高度约束。提高固定向量的指数未消除这一缺口。
+
 [**R2119-all-finite-lists-of-second-hecke-digits-jointly-with-the-actual-alternating-obstructions**](results/R2119-all-finite-lists-of-second-hecke-digits-jointly-with-the-actual-alternating-obstructions.md) 已证明。固定接收条件时，任意有限批非标量剩余 Frobenius 处的第二个 Hecke 数字相互独立均匀，也与所有实际交替提升矩阵独立，标量处该数字恒零。放开 p 处仿射坐标还给出一个独立的局部迹参数。
 
 有限批迹的所有兼容指定都容许同样比例的可见障碍。要排除原点仍需利用原点产生的约束，不能仅靠这些指定。
