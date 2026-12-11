@@ -769,7 +769,7 @@ def finite_geometric_supports(z, basis, transform, projection, radius, focal_sla
     return out
 
 
-def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False,route_source=None):
+def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False,route_source=None,retained=None):
     """Solve in finite translations on the selected physical spatial subspaces.
 
     Both protected waist collars stay fixed. When the initial ball is released,
@@ -803,7 +803,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         checkpoint(report)
     data=[samples(t,material) for t in times]
     init=data[0];T0=init[:,1:3];iv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
-    if paths is not None and len(selected)>1:
+    if paths is not None and len(selected)>1 and retained is None:
         oldaxes=np.asarray(selected[1]);oldaxes=oldaxes if len(oldaxes)==len(times) else np.vstack((oldaxes[0],oldaxes))
         h=(np.arange(94)+.5)/94;az=2.399963229728653*np.arange(94)
         grid=np.vstack((np.eye(3),np.c_[np.sqrt(1-h*h)*np.cos(az),np.sqrt(1-h*h)*np.sin(az),h]))
@@ -1022,7 +1022,15 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
     modes=(2,0,1) if len(selected)==3 else range(len(selected))
     for plane in modes:
         axes=selected[plane]
-        key=('line','plane','space')[plane];normals,C,row=fit(plane,np.asarray(axes))
+        key=('line','plane','space')[plane]
+        if retained is None:
+            normals,C,row=fit(plane,np.asarray(axes))
+        else:
+            saved_row=retained[key]
+            normals=np.asarray(saved_row['signed_hemisphere_axis_table'])
+            C=np.asarray(saved_row['actual_knot_coefficients'])
+            row={k:saved_row[k] for k in ('single_step_scale','single_step_lipschitz_upper','unscaled_displacement_lipschitz_upper','full_world_coefficient_count')}
+            row['reused_true_spatial_direction']=True
         report[key]=row
         if C is None or not np.any(C):
             row['new_nonzero_world']=False
@@ -1331,10 +1339,13 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         def polar(self,t):
             z=self.pole.pole_jet(t);z0=self.pole.pole_jet(0.);q=np.linalg.solve(np.linalg.cholesky(z0[1:3]@z0[1:3].T),z[1:3])
             return float(np.max(abs(np.linalg.eigvalsh(q@q.T)-1))),float(bank.RNEW*abs(tensor(z[None])[3]).max())
+    pole_repair=os.environ.get('FIFTH_CAP_POLAR_REPLAY')=='1'
+    if pole_repair:
+        from r940_restore_the_actual_cartesian_pole_position_before_composing_and_reflecting_both_fifth_sphere_caps import CompletePole,check_true_disk_pole
     def raw_world(raw):
         if not field.proof(raw)['admissible']:raise ArithmeticError('invalid restored radial coefficient')
         model=FiberWorld(fibers,field,raw)
-        return model,RadialAudit(model,9,23,.441)
+        return model,(CompletePole if pole_repair else RadialAudit)(model,9,23,.441)
     def view(parent,pole,model,row,plane,scale):
         steps=int(row.get('accepted_substeps',1))
         if steps<1:raise ValueError('invalid number of attained ambient maps')
@@ -1376,7 +1387,12 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
             data=json.loads(fpath.read_text())
             if data.get('parent_world_fingerprint')==key:stored.append(data)
         prior=max(stored,key=lambda v:(bool(v.get('completed')),len(v.get('held_phases',[])),len(v.get('phase_fits',[])))) if stored else None
+        if pole_repair and prior and not prior.get('uses_actual_polar_position'):
+            # The local fits are saved, finite physical poses. Only the earlier
+            # full precision/contact audit used the zero placeholder at the pole.
+            prior={k:prior[k] for k in ('material_disks','actual_foot_selection','phase_fits') if k in prior} if not sigma else None
         def write(data):
+            data['uses_actual_polar_position']=pole_repair
             data['parent_world_fingerprint']=key
             temp=target.with_suffix('.tmp');temp.write_text(json.dumps(data));temp.replace(target)
         def continue_initial(data):
@@ -1453,7 +1469,7 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     if axis_section=='fit':
         cached=[json.loads(p.read_text()) for p in auxiliary.rglob(path.name)]
         cached=[q for q in cached if q.get('completed_spatial_fit') and q.get('world_input_fingerprint')==identity]
-        if cached:
+        if cached and not pole_repair:
             if any(q['new_free_initial_worlds']!=cached[0]['new_free_initial_worlds'] for q in cached):
                 raise ValueError('multiple attained spatial caps have different saved coefficients')
             report.clear();report.update(cached[0]);save();return
@@ -1491,6 +1507,34 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
             peak=np.maximum(peak,[abs(np.linalg.eigvalsh(u@u.swapaxes(1,2))-1).max(),bank.RNEW*np.abs(tensor(z)[3]).max(),contacts.max()])
             body.cache.clear()
         return peak
+    if pole_repair:
+        previous=read(path.name)
+        if previous['world_input_fingerprint']!=identity or previous.get('selected_new_world'):
+            raise ValueError('expected the saved unrepaired axis directions without an accepted additive layer')
+        label,body,pole,raw0=next(v for v in candidates if v[0]==previous['parent'])
+        report.update(parent=label,selected_radial_coefficients=raw0.tolist(),parent_radial_coefficients_nonzero=bool(np.any(raw0)))
+        report['corrected_cartesian_pole']=check_true_disk_pole(body,pole,times)
+        info=previous['new_free_initial_worlds']
+        balls=info.get('local_world_balls',[])
+        active=LocalWorldJets(field,balls) if balls else field
+        if not np.array_equal(times,info['times']):raise ValueError('different retained physical times')
+        def checkpoint(got):
+            report['new_free_initial_worlds']=got;save()
+        info=complete_axis_worlds(body,active,raw0,xy,times,[None]*3,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True,auxiliary,info)
+        eligible=[]
+        for idx,name in enumerate(('line','plane','space')):
+            row=info[name]
+            if 'accepted_real_factor' not in row:continue
+            tr=next(s for s in row['trials'] if s['factor']==row['accepted_real_factor'])
+            g,k,b=tr['independent_gram_focus_cap_chords']
+            eligible.append((g+1.4*max(k-1,0.)+max(b-1,0.)+1.5*max(tr['new_cylinder'],0.),name,row['accepted_real_factor']))
+        if eligible:
+            _,name,factor=min(eligible)
+            report.update(selected_new_world=name,accepted_factor=factor)
+        report.update(completed_spatial_fit=True,new_free_initial_worlds=info)
+        print('RETAINED DIRECTIONS AT THE TRUE POLE',info['independent_parent_gram_focus_cap_chords'],
+              [(k,info[k].get('accepted_real_factor'),{a:b for a,b in info[k]['trials'][0].items() if a in ('factor','substeps','independent_gram_focus_cap_chords','new_cylinder','unresolved_spatial_two_jet')}) for k in ('line','plane','space')],flush=True)
+        save();return
     costs=[]
     for label,body,pole,raw0 in candidates:
         p=evaluate_parent(body,pole)
