@@ -3,9 +3,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 from flint import arb
 from forward_bounds import I,down,up
-from directed_registered_section_jets import Section,integral_controls
-from certify_complete_areas_and_material_motion import moments,gauss10
-from affine_conformal_rows import DEN
+from directed_registered_section_jets import Section
 import section_edge_polynomials as edge
 
 
@@ -41,8 +39,9 @@ def run(qg,jets,gi,vertices,K,ts,g,layers,new_sections,endpoint_nets,proof,i,j,t
     centers=qg[ids]
     width=2**-22
     domain=I(down(centers-width),up(centers+width))
-    # Use actual surface area at each endpoint, including the common source scale.
-    star=moments(integral_controls(g['source'][0])/DEN,gauss10(),2)
+    # A single global similarity expresses the entire movie in the raw initial units.
+    # The common original area cancels from both the radius and all nodal positions.
+    star=tuple(map(arb,proof['raw_area'][0]))
     def vertex(v):
         k,m=vertices[v];Y=K;ls=layers
         if m:
@@ -50,12 +49,13 @@ def run(qg,jets,gi,vertices,K,ts,g,layers,new_sections,endpoint_nets,proof,i,j,t
             if m>0:
                 ends,M=endpoint_nets[m];Y[k]=ends[0 if k==0 else -1];ls=layers+[M]
             else:Y[k]=new_sections[k][m]
-        obj=Section(Y,ts,k,g,ls,area_star=star)
+        recorded=(star if k==0 else tuple(map(arb,proof['raw_area'][1])) if k==len(ts)-1 else None)
+        obj=Section(Y,ts,k,g,ls,area_star=star,area=recorded,unit_scale=(k==0))
         exact=obj.at(domain)
         return edge.I(exact.l,exact.h),[float(obj.scale.l),float(obj.scale.h)]
     A,scale0=vertex(i)
     B,scale1=vertex(j)
-    r=float(up(float((arb(proof['initial_physical_diameter'])/10).upper())))
+    r=float(up(float((arb(proof['raw_diameter'])/10).upper())))
     check=[]
     if 'q_ticks' in profile:
         q=np.asarray(profile['q_ticks'],dtype=float)/int(profile['denominator'])
@@ -70,5 +70,5 @@ def run(qg,jets,gi,vertices,K,ts,g,layers,new_sections,endpoint_nets,proof,i,j,t
                           ordered=edge.two_feet(A,B,R,r,pairs[:,0],pairs[:,1],beta=beta)))
     passed=all(w['negative']==0 and w['undecided']==0 for c in check for z in c.values() for w in z)
     return dict(vertices=[vertices[i],vertices[j]],relative_quaternion=list(map(int,ticks)),
-                endpoint_scales=[scale0,scale1],half_width=width,material_centers=centers.tolist(),
-                ordered_material_boxes=pairs.tolist(),mesh=check,passed=passed,physical_radius=r)
+                endpoint_scales_in_initial_raw_units=[scale0,scale1],half_width=width,material_centers=centers.tolist(),
+                ordered_material_boxes=pairs.tolist(),mesh=check,passed=passed,radius_in_initial_raw_units=r)

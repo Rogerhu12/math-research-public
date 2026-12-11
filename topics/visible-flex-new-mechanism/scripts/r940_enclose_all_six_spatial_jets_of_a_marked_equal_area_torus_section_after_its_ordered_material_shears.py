@@ -88,7 +88,8 @@ class Field:
                 Spline(self.base.second[1][1],(5,3))]
 
     def compose(self,z):
-        raw=[f.at(stack([v.a[0] for v in z])) for f in self.d]
+        coordinates=stack([v.a[0] for v in z])
+        raw=[f.at(coordinates) for f in self.d]
         output=[]
         for k in range(raw[0].l.shape[1]):
             val,dx,dy,dxx,dxy,dyy=[q[:,k] for q in raw]
@@ -125,9 +126,9 @@ class Shear:
                     for a in (-1,0,1):
                         for b in (-1,0,1):
                             offsets=[I(c)+I(e+v) for c,e,v in zip(center,shifts,(a,b))]
-                            gaps=[x-y for x,y in zip(z,offsets)]
-                            d2=gaps[0].a[0].sq()+gaps[1].a[0].sq()
+                            d2=isum((x-y).sq() for x,y in zip(ranges,offsets))
                             if np.all(d2.l>=self.r2.h):continue
+                            gaps=[x-y for x,y in zip(z,offsets)]
                             bump=(1-(gaps[0]*gaps[0]+gaps[1]*gaps[1])*(I(1.)/self.r2)).positive_cube()
                             f=f-bump*anchor
             z[k]=z[k]+f
@@ -138,7 +139,7 @@ def bounds(lo,hi):
 
 
 class Section:
-    def __init__(self,K,ts,k,g,layers,area_star=None,area=None):
+    def __init__(self,K,ts,k,g,layers,area_star=None,area=None,unit_scale=False):
         t=float(ts[k])
         self.world=Field(integral_controls(K[k])/DEN)
         marks=g['locks']
@@ -154,6 +155,9 @@ class Section:
                     for x,y in zip(f['registered_shift'][j],f['registered_shift'][j+1])]
         self.b=[rational(x) for x in exact_parameter(g['maps'],t)]
         self.bb=isum(b.sq() for b in self.b)
+        if unit_scale:
+            self.scale=I(1.)
+            return
         if area is None:area=endpoint_area(K[k],stack(self.b),sub=3)
         if area_star is None:
             area_star=moments(integral_controls(g['source'][0])/DEN,gauss10(),2)
