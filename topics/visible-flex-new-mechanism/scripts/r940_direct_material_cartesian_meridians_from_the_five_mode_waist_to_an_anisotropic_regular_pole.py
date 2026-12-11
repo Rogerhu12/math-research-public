@@ -459,6 +459,34 @@ def audit(cfg,A,test):
         rp=(tangent(H)-ev(pull(tangent(D))))/der
         g=[ev(pull(coeff(F))) for F in Gb]
         return np.stack([r,rv,rp,*g]),float(abs(ev(P)-H).max()),float(abs(Z[-1]-ZZ[-1]).max())
+    # Optimal small-displacement transfer under a flat auxiliary
+    # angular/radial shear norm. A stream F has zero mean on every row
+    # and vanishes with its first two jets on both boundary circles.
+    P=spline(cfg,"knots",3,4)
+    T=P(y);Tp=P(y,1);Tpp=P(y,2)
+    xx=1-y
+    T1=Tp/xx[:,None]
+    T2=(Tpp+T1)/xx[:,None]
+    spectral=[]
+    for j in range(1,test["modes"]+1):
+        m=2*j;dr=m*L/(C*xx**2);dw=C*xx/(m*L)
+        # Penalize radial-angle and angle-radial derivatives and the
+        # two diagonal strains of a first order area displacement.
+        B=np.vstack([dr[:,None]*T,dw[:,None]*T2,test['diag']*T1])
+        w=np.sqrt(weights*xx)
+        Ls=np.linalg.pinv(B*np.tile(w,3)[:,None])*np.tile(w,3)[None,:]
+        spectral.append((dr,dw,Ls))
+    def smooth(E,dE,qr,g):
+        Q,_,_=row_integrals(E-qr)
+        I=np.einsum("jk,kim->ijm",VV,Q).reshape(-1,N)
+        fft=lambda x:np.fft.rfft(x,axis=-1)
+        inv=lambda x:np.fft.irfft(x,N,axis=-1)
+        U=fft(I);V=fft(dE-rotate(d0,g));W=fft(E-qr)
+        a=np.zeros_like(U);b=np.zeros_like(U)
+        for j,(dr,dw,A) in enumerate(spectral,1):
+            h=-A@np.r_[dr*U[:,j],dw*V[:,j],test['diag']*W[:,j]]
+            a[:,j]=T1@h;b[:,j]=T2@h
+        return E+inv(a),dE+inv(b)
     J=grid_at(clock(b0,d0),x)
     peak=[-1.];end=0.;info=[];check=[]
     for t in times:
@@ -482,6 +510,7 @@ def audit(cfg,A,test):
         f=140*v**3*u**2
         df=140*v**2*u*(3-5*v)
         E=core+f*diff;dE=dcore+df*diff
+        E,dE=smooth(E,dE,qr,g)
         if E.min()<=0:
             log("NEGATIVE",t=float(t),E=float(E.min()),transfer=float(abs(diff).max()))
             raise ValueError("negative carried area")
@@ -522,5 +551,5 @@ def main():
         r=audit(cfg,body,test)
         p=out/f"equal-{j}.json";p.write_text(json.dumps(r))
         del r["values"]
-        log("RAY_AREA",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
+        log("RAY_FILTER",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
 if __name__=="__main__":main()
