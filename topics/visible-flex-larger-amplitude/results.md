@@ -199,3 +199,5 @@
 - [R2159](results/R2159-chartwise-coercivity-and-an-embedding-budget-for-refinements-of-the-fixed-fine-sphere.md) All-time singular values exceed .22777 on the shoulder and .86250 on the disk, and a further C1 perturbation within explicit bounds retains embedding and the focal test.
 
 - [R2209](results/R2209-numerical-whole-time-principal-curvature-envelopes-on-the-pinned-redesign.md) The pinned R2142 movie has whole-time curvature estimates 3.0086700, 2.9001095, 3.0101458 on one fixed 25,956-label spatial grid. The analytic time interpolation includes the two true binary-node barycentric denominators.
+
+- [R2213](results/R2213-exact-whole-time-principal-curvatures-at-the-poles-and-four-waist-marks.md) On the byte-pinned redesigned physical sphere, both principal curvatures are strictly below 3 at all six reflected pole and waist-axis labels throughout every physical time. The proof uses exact rational polynomial coefficients.

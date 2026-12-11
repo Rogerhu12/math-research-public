@@ -259,3 +259,5 @@
 2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2159. Separate the shoulder and disk coercivity bounds and derive the remaining embedding margin for more physical corrections. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2209. The fixed R2138 initial form and 97-node refined physical movie admit a simple rational whole-time curvature bound at each material label. Apply it numerically across three full time slabs, using the same fixed spectral matrices in all jobs. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2213. Compute both normal curvatures at the pole and at each of the two independent waist axis marks by exact rational Bernstein ratios. Reflection accounts for six material labels, and all eighteen slabwise tests pass on their root. Continue the whole metric and tube checks on the current physical inputs.
