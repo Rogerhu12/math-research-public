@@ -302,3 +302,5 @@
 - [R1736](results/R1736-four-certified-thick-realized-pairs-and-their-elliptic-poles.md) All four selected realized endpoint pairs have initial diameter below 3.300, reach above .334, labeled displacement at least .664 and strictly elliptic polar germs. Complete turning-row developments quantify the remaining interior error.
 
 - [R1762](results/R1762-propagation-from-the-waist-through-the-curvature-transition.md) The R1754/58 peak band is already elliptic on the fixed metric grid. Six true waist evolutions on three grids meet curvature or angular breakdown before x=2. The negative fourth harmonic reaches the type change at all six sampled stages on the finest grid.
+
+- [R1740](results/R1740-complete-codazzi-interpolation-relative-to-the-moving-waists-and-poles.md) Each certified realized pair admits a global Codazzi interpolation with exact Gauss and genuine changing immersions on fixed waist and polar neighborhoods. Its remaining scalar Gauss equation is confined to the intervening annuli.

@@ -385,3 +385,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1736. Certified the four physically optimized closed endpoint pairs on all latitudes and both poles, and compared independent complete-waist developments against their exact nonrigid controls.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1762. Direct dihedral Cauchy development hits curvature or loses the angular chart before the global error peaks.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1740. Developed genuine fixed-metric polar caps through their actual endpoint Hessians and glued their full Codazzi tensors to the exact moving waist collars while retaining both complete endpoint forms.
