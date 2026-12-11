@@ -22,8 +22,9 @@
 
 ## C exact jet extension
 
+第五球初帽八次有界改形后，$D_0<2.065$，整腰曲率半径 $>.206423$；同相末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。旧114初形和旧终腰由离轴双标排到 $\epsilon>.01520826$。[整腰与标记路](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。
 
-第五球原114初形的旧终腰已由离轴双标排除任何共同靶 $\epsilon\le.01520826875$。八次有界初形改变后 $D_0<2.065$；同一诱导初靶上的整腰13阶谐延拓接五个有符号整帽物步，独立37时三Gram谱 $.63476934$、焦比 $1.19047617$、接触超额 $.04392884$。全时实际腰曲率半径超过 $.206423$ 且余 $.01637361$；末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。竖向半步的独立谱、焦比、接触超额为 $.62749023,1.19108034,.04193008$；随后两次 $1/16$ 水平纤维实步的工作格三值为 $.62759063,1.17342494,.03362596$。128弧有向图给整个初腰内距 $\le2.981526021$，任意腰钟的长弦检验仍差 $0.31983$。[整腰与自由重标](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。另一收缩初形完整帽已续到宏参 $.17336831917$，途中物理时 $.18623376$ 的独网谱 $.0647780$、焦比 $.998866$。[收缩初形](results/R940-a-monotone-vertical-change-of-a-complete-cap-has-exact-affine-Gram-and-convex-finite-focal-constraints.md)。 紧闭等距族若每时能对初、后两相各自任选一轴使材料高度相同，则全族刚性。整材料网有精确的平面能量窗与直线最近标高。开盘可刚体复制真实初片；两帽同用一转动时，过渡三Gram、焦与跨帽法弦分子均对它仿射。[平方径层、自由空间轴与实际全帽](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)。
+当前整帽竖向半步的独立三Gram谱、焦比、法球超额为 $.62749023,1.19108034,.04193008$。随后两次 $1/16$ 水平纤维实步，工作格三值 $.62759063,1.17342494,.03362596$，真实系数工件 16483526245。其独立八段与合并整表 16489307504 已完成。原 48711676934 正改同一完整径场；[后继从保存的末系数接续](../../.github/workflows/exact-fifth-sphere-radial-continuation-from-the-completed-fiber-world.yml)。新自由轴与初片刚姿同时价腰、两帽和跨帽足，缺全时共靶1ppm及整管。[实际全帽与姿态公式](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)。
 
 ## D cap　Bour闭环的全局共同度量
 
