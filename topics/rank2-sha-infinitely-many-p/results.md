@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1993（The entire original angular class on the affine curve of coefficient 144 and the sharp elliptic denominator）**。对原 225 曲线取真实参考 22500，经固定模参数和 [p+1] 取迹到 144 曲线的仿射部分。两条全精度有理权重公式的分母精确到每个极阶，首位非零等价于一条真实微分在原点达到 p+1 阶极点。[完整证明](results/R1993-the-entire-original-angular-class-on-the-affine-curve-of-coefficient-144-and-the-sharp-elliptic-denominator.md)。
+
 - **R1992（One fixed second-kind differential and the cost of extracting the original angular class）**。同一固定第二类微分给完整原导数的留数公式。允许消去全部原函数列时，72(a+3)+2≤p² 只须 a 位，任意深度只多用对数级位数；显式原函数给这类线性检验的同阶必要损失。[完整证明](results/R1992-one-fixed-second-kind-differential-and-the-cost-of-extracting-the-original-angular-class.md)。
 
 - **R1991（The original Tate–Shafarevich classes that capitulate in the supersingular anticyclotomic tower）**。研究素数的反圆周塔中，基域通常 Tate–Shafarevich 群最多一个 CM 方向消失。归一迹与消失核的有限层长度和逐层精确，幸存原方向的对偶等于有符号扭子在增广处到有界迹商的核；三处局部对数读不到原严格点线的增长。[完整证明](results/R1991-the-original-tate-shafarevich-classes-that-capitulate-in-the-supersingular-anticyclotomic-tower.md)。

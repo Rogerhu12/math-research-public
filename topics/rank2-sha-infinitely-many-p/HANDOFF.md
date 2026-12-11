@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：88f2ed69a5e0fb80bac15b633af56c813a993e0c
+最近读过的提交：172c0ac912ca580960d4c8bda71035a650a12fda
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 
 ## 新增数学结论
 
-### R1990：The single auxiliary inertia insertion has identically zero arithmetic trace
-
-无条件证明单辅惯性插入C的全保标记旧群、全Galois、完整非约化中心迹恒零。用norm-one惯性两次Eichler–Shimura分离，把实际超奇异自同源对角按带α的完整CM理想类轨道合并，由广义Gross–Zagier的平凡角色周期为扭点消去。未消掉原一阶变形迹或双辅混合插入。[完整证明](results/R1990-the-single-auxiliary-inertia-insertion-has-identically-zero-arithmetic-trace.md)。
-
 ### R1991：The original Tate–Shafarevich classes that capitulate in the supersingular anticyclotomic tower
 
 研究素数的反圆周塔中，基域通常 Tate–Shafarevich 群最多一个 CM 方向消失。归一迹与消失核的有限层长度和逐层精确，幸存原方向的对偶等于有符号扭子在增广处到有界迹商的核；三处局部对数读不到原严格点线的增长。[完整证明](results/R1991-the-original-tate-shafarevich-classes-that-capitulate-in-the-supersingular-anticyclotomic-tower.md)。
@@ -28,3 +24,7 @@
 ### R1992：One fixed second-kind differential and the cost of extracting the original angular class
 
 同一固定第二类微分给完整原导数的留数公式。允许消去全部原函数列时，72(a+3)+2≤p² 只须 a 位，任意深度只多用对数级位数；显式原函数给这类线性检验的同阶必要损失。[完整证明](results/R1992-one-fixed-second-kind-differential-and-the-cost-of-extracting-the-original-angular-class.md)。
+
+### R1993：The entire original angular class on the affine curve of coefficient 144 and the sharp elliptic denominator
+
+对原 225 曲线取真实参考 22500，经固定模参数和 [p+1] 取迹到 144 曲线的仿射部分。两条全精度有理权重公式的分母精确到每个极阶，首位非零等价于一条真实微分在原点达到 p+1 阶极点。[完整证明](results/R1993-the-entire-original-angular-class-on-the-affine-curve-of-coefficient-144-and-the-sharp-elliptic-denominator.md)。
