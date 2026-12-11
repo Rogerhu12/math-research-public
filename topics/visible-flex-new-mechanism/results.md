@@ -528,3 +528,5 @@
 - [真实两端的光滑球图与十八步物形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#smooth-centered-charts-on-the-certified-family-and-a-separate-physical-continuation)。42段全管球两端的独网协方差谱差.07322578，1ppm旋转必要预算同网.03965816；此无标信号需整域包围。另18步真实物改独网全谱.09851至10.42549，两号材幅2.44240/2.91773，不能继承父证。
 
 - [共腰初度量的三项径向速度条件、非刚性空间纬、有限焦足与弦锥](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#共腰第一形的三项径向速度条件)。单个真实五次处方把第五球独网谱差降到 .61366649，但焦比升到 1.38237635。完整两喷和真实法足约束可在分解的同一套空间系数上联解。
+
+- [闭球中心面积的可积误差界与四个真实联合物步](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-computable-orbital-bound-from-the-two-integrated-chart-defects-and-four-actual-joint-steps)。从18步真末件同时改实体32向、全局光滑材图147列，独格全谱对数峰3.00859431→2.08755356，两个有保证光滑支撑的有限材幅2.44210/2.95835。整根误差与该新物连续厚度待付。
