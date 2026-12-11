@@ -1,4 +1,4 @@
-name: Transport the actual spatial endpoints through a common-metric planar-oval latitude
+name: Compare the macroscopic actual waist marks with the intrinsic lengths to the three planar receivers
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5]
+        part: [0]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -97,119 +97,52 @@ jobs:
           PY_RING_SOURCE
           test "$(git hash-object ring-source.json)" = "f878c3826981e0648a2284cc72efe46b6e441d82"
           python -c "import json,pathlib; pathlib.Path('directed_interior_ring.py').write_text(json.loads(pathlib.Path('ring-source.json').read_text())['directed_interior_ring.py'])"
-          cat > real_to_oval.py <<'PY_REAL_OVAL'
-          """Connect the real endpoint tangent curves to the verified planar oval at each of the three interior cuts."""
-          import json,os
+          cat > marked_oval_length.py <<'PY_OVAL_MARK'
+          """Compare the real meridian lengths to the necessary two-label chord change for each planar receiver."""
+          import json
           from pathlib import Path
-          import directed_interior_ring as ring
-          g=ring.g;A=g.A;z=A(0);o=A(1)
-          dot=ring.dot;plus=ring.plus;minus=ring.minus;times=ring.times;norm2=ring.norm2
-          def signed(rec,t,be):
-              T,D,v,dd=rec
-              H=plus(T,times(t,D))
-              sq=t*(1-t)*dd
-              n=(1-sq+2*be*H[1]+be*be).sqrt()
-              if not n>g.ar('.2'):raise ValueError('direction')
-              return v*(H[1]*(sq-2*be*H[1]-be*be)/(n*(1+n))+be/n)
-          
-          def beta(data,t):
-              B=g.ar('.28')
-              raw=z;low=z;hi=z
-              for T,D,v,dd in data:
-                  H=plus(T,times(t,D));s=t*(1-t)*dd;r=(1-s).sqrt()
-                  if not r>g.ar('.45'):raise ValueError('weak hemisphere')
-                  raw+=v*H[1]*s/(r*(1+r))
-                  den=g.square(H[0])+g.square(H[2])
-                  low+=v*den/(1+B)**3
-                  hi+=v*den/(r-B)**3
-              if not low>0:raise ValueError('closure derivative')
-              b=g.hi(abs(raw))/g.lo(low)
-              if not b<B:raise ValueError('closure bracket: '+str(b))
-              enc=g.hull(-b,b);slope=g.hull(g.lo(low),g.hi(hi))
-              for _ in range(2):
-                  center=(g.lo(enc)+g.hi(enc))/2;M=sum((signed(rec,t,center) for rec in data),z)
-                  nex=center-M/slope
-                  lower=max(g.lo(enc),g.lo(nex));upper=min(g.hi(enc),g.hi(nex))
-                  if lower>upper:raise ValueError("empty root bracket")
-                  enc=g.hull(lower,upper)
-              return enc
-          
+          import directed_interior_ring as r
+          g=r.g;A=g.A
           def main():
-              part=int(os.environ['SECTION']);i0=part//2;end=part%2
-              X=('0.8','1.6','2.4')[i0];iters=(512,1024,1536)[i0];h=o/640
-              st=(o,z,z)
-              for i in range(iters):st,_=g.march(*st,i*h,h)
-              data=ring.field_at(st,g.ar(X))
-              nq=1536;nt=64;dq=2*A.pi()/nq
-              prec=[];cum=[z]
-              for i in range(nq//2):
-                  q=g.hull(i*dq,(i+1)*dq);rec=ring.circle(data,q);prec.append(rec);cum.append(cum[-1]+rec[2]*dq)
-              length=2*cum[-1];ki=2*A.pi()/length;eps=g.ar('.045')
-              def assemble(rec,ss):
-                  T0,T1,v,vq,kg,kgq,kn0,kn1,K=rec;T=(T0,T1)[end];true=(kn0,kn1)[end]
-                  u=ki*ss;theta=A.pi()/2+u+eps*(2*u).sin()/2
-                  O=(theta.cos(),theta.sin(),z);P=(-O[1],O[0],z)
-                  k=ki*(1+eps*(2*u).cos());ks=-2*eps*ki**2*(2*u).sin()
-                  a=k*v;ap=ks*v*v+k*vq
-                  Ot=times(a,P);Ott=minus(times(ap,P),times(a*a,O))
-                  rad=g.square(k)-g.square(kg)
-                  if not rad>0:raise ValueError('certified planar branch')
-                  tar=-rad.sqrt()
-                  return (T,(O,Ot,Ott),v,vq,kg,kgq,true,tar,K)
-              qq=[assemble(rec,g.hull(cum[i],cum[i+1])) for i,rec in enumerate(prec)]
-              fast=[(rec[0][0],minus(rec[1][0],rec[0][0]),rec[2],norm2(minus(rec[1][0],rec[0][0]))) for rec in qq]
-              # At a point with opposing strict endpoint normal signs this entire
-              # noncharacteristic continuation to the selected orientation is impossible.
-              badsign=None
-              for i,rec in enumerate(qq):
-                  if rec[6]*rec[7]<0:
-                      badsign=[i,str(rec[6]),str(rec[7])];break
-              stats=[A(100),A(100),z,A(100)];n=0;bad=0;first=[];bb=z
-              def inspect(qi,ql,qh,t0,t1,be,rec,depth):
-                  nonlocal n,bad
-                  try:
-                      out=ring.cell_metrics(rec,g.hull(t0,t1),be)
-                      if out[0]>0 and out[2]<g.ar('3.014'):
-                          for k,v in enumerate(out):stats[k]=(max if k==2 else min)(stats[k],v)
-                          n+=1;return
-                  except (ArithmeticError,ValueError):pass
-                  if depth>=3:
-                      bad+=1
-                      if len(first)<6:first.append([qi,str(t0),str(t1),str(be)])
-                      return
-                  if depth==1:
-                      tm=(t0+t1)/2
-                      for lo,hi in ((t0,tm),(tm,t1)):inspect(qi,ql,qh,lo,hi,be,rec,depth+1)
-                  else:
-                      qm=(ql+qh)/2
-                      for lo,hi in ((ql,qm),(qm,qh)):
-                          arc=cum[qi]+prec[qi][2]*g.hull(lo-qi*dq,hi-qi*dq)
-                          child=assemble(ring.circle(data,g.hull(lo,hi)),arc)
-                          inspect(qi,lo,hi,t0,t1,be,child,depth+1)
-              if badsign is None:
-                  for k in range(nt):
-                      lo=A(k)/nt;hi=A(k+1)/nt
-                      try:be=beta(fast,g.hull(lo,hi))
-                      except (ValueError,ArithmeticError) as exc:
-                          bad+=len(qq)
-                          if len(first)<6:first.append([k,str(exc)])
-                          continue
-                      bb=max(bb,g.hi(abs(be)))
-                      for i,rec in enumerate(qq):inspect(i,i*dq,(i+1)*dq,lo,hi,be,rec,0)
-              rep=dict(x=X,end=end,angular=nq,time=nt,epsilon='.045',sameTrueOrientationWitness=badsign,
-                       complete=badsign is None and bad==0,unresolved=bad,leaves=n,first=first,
-                       maxClosingShift=str(bb),acceptedBounds=[str(v) for v in stats])
-              Path('real-to-oval.json').write_text(json.dumps(rep,allow_nan=False)+'\n')
-              print('DIRECTED_REAL_TO_OVAL',json.dumps(rep),flush=True)
+              z=A(0);one=A(1);pi=A.pi();h=one/640
+              qs=[z,pi/2,pi,3*pi/2];hs=[r.harmonics(q) for q in qs]
+              state=(one,z,z);B=r.field_at(state,z)
+              w=[r.point(B,H,0,0) for H in hs]
+              pair=((0,2),(1,3))
+              chord=[[r.length(r.minus(w[i][end],w[j][end])) for i,j in pair] for end in (0,1)]
+              lengths=[z]*4;rows=[]
+              for i in range(1536):
+                  state,cell=g.march(*state,i*h,h);dat=g.cap_fields(cell)[0]
+                  for j,H in enumerate(hs):lengths[j]+=h*r.length(r.point(dat,H,1,0)[0])
+                  if i+1 not in (512,1024,1536):continue
+                  xx=(i+1)*h;b=r.field_at(state,xx);nq=4096;dq=2*pi/nq
+                  arcs=[z,z]
+                  for j in range(nq//2):
+                      v=r.length(r.point(b,r.harmonics(g.hull(j*dq,(j+1)*dq)),0,1)[0])
+                      arcs[0]+=v*dq
+                      if j>=nq//4:arcs[1]+=2*v*dq
+                  L=2*arcs[0];k0=2*pi/L;eps=g.ar('.045');ex=L*eps/4
+                  for k,(a,c) in enumerate(pair):
+                      center=2*(k0*arcs[k]/2).sin()/k0
+                      low=g.lo(center-ex);high=g.hi(center+ex)
+                      for end in (0,1):
+                          e=chord[end][k]
+                          mismatch=max(z,g.lo(low-g.hi(e)),g.lo(g.lo(e)-high))
+                          avail=g.hi((one+g.ar('.000001')).sqrt()*(lengths[a]+lengths[c]))
+                          rows.append(dict(x=str(xx),pair=k,endpoint=end,waist=str(e),oval=[str(low),str(high)],
+                                           availableUpper=str(avail),necessaryExcessLower=str(g.lo(mismatch-avail)),
+                                           excludes=bool(mismatch>avail)))
+              Path('marked-oval-length.json').write_text(json.dumps(rows)+'\n')
+              print('MARKED_OVAL_LENGTH',json.dumps(rows),flush=True)
           if __name__=='__main__':main()
-          PY_REAL_OVAL
-          python -m py_compile directed_geometry.py actual_endpoints.py directed_interior_ring.py real_to_oval.py
+          PY_OVAL_MARK
+          python -m py_compile directed_geometry.py actual_endpoints.py directed_interior_ring.py marked_oval_length.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0
       - name: Verify curvature margins for all angular labels and every admitted balanced boost
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(['python','real_to_oval.py'])
+          p=subprocess.Popen(['python','marked_oval_length.py'])
           while True:
               try: rc=p.wait(timeout=2800);break
               except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
@@ -218,6 +151,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-endpoint-to-interior-oval-${{ matrix.part }}
-          path: real-to-oval.json
+          name: actual-waist-to-oval-intrinsic-arc
+          path: marked-oval-length.json
           retention-days: 30
