@@ -8,9 +8,7 @@
 
 ## A root　运动鞍腰与水平整盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/05b87ac44aaea659a4192db29b8e57e01912caa0/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
-
-[水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/4649c04e14772884f35d40107ce3a20c966f2e56/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
 
 [双全局隐式物理续算](notes/R940-two-global-physical-integrals-are-matched-by-an-actual-implicit-support-correction.md) 真数组两控解面积/总H，9时根雅可比最小奇异值>.9246，粗细积分差<1.34e−15；已承接1279维末解成1280维非线性物理时间，仍欠全g。
 
@@ -21,6 +19,8 @@
 [真Cartesian两积分根](notes/R940-the-actual-cartesian-global-invariants-and-the-resolved-curvature-direction-test.md) 九相真空间分布场配齐A,S，σmin>.9656；积分加密仍有1.45e−4差，完整PDE在其实际末形上继续。
 
 [Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
+
+[正规极材料图](results/R940-a-fixed-regular-polar-material-correction-and-its-exact-relative-gram-tensor.md) 只减梯度角极限的非刚部分，保O(r²)真尾；固定截断在精确解上消失。给全部径向、混合、角向相对Gram公式供新实解复价。
 
 ## B global　卷盘与完整外壳
 
