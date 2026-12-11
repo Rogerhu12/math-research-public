@@ -82,7 +82,7 @@ def main():
     assert all((a,b) in original for a,b,n in runs)
     unresolved_by_time={}
     for (a,b,nf),v in runs.items():
-        n=int(original[a,b][4]);assert (a,b) not in unresolved_by_time
+        n=nf if cfg.get('start_at_the_actual_retained_grid') else int(original[a,b][4]);assert (a,b) not in unresolved_by_time
         unresolved_by_time[a,b]=(n,coarsen(v,nf,n))
     assert sum(sum(length for start,length in v) for v in runs.values())==cfg['old_remaining']
     identity=np.eye(len(P))
@@ -99,6 +99,36 @@ def main():
         if t not in moments:
             (A,M),_,_=initial.price.true_moments(field(t));moments[t]=(M,M*M-4*arb.pi()*A)
         return moments[t]
+    if cfg.get('probe_retained_focal_points'):
+        axes_arb=[[dy(v) for v in row] for row in axis]
+        candidates=[[] for _ in range(3)]
+        for (l,h),(n,cells) in unresolved_by_time.items():
+            t=(l+h)/2;m=4*t*(1-t);w=[1-t,t,m,m*(2*t-1),m*m] if len(P)==5 else [1-t,t,m]
+            ids=cells[::max(1,int(np.ceil(len(cells)/cfg['probe_retained_focal_points'])))]
+            rule=mass.WorldGrid.axes(None,2*n,False,False)
+            blob=np.einsum('i,iabc->abc',w,F);nodes=full.cert.sample.sparse_grid(rule,ids,blob,n)
+            Mt,Et=ends(t);scale=(eref/Et).sqrt();shift=base-scale*Mt/(4*arb.pi())
+            radii=retained.ratemode(nodes,float(scale.mid()),float(shift.mid()))
+            for side in range(3):
+                k=np.argmin(radii[:,side]);number=int(ids[k]);theta=(number//(2*n))*np.pi/n;phi=(number%(2*n))*np.pi/n
+                ray=[np.sin(theta)*np.cos(phi),np.sin(theta)*np.sin(phi),np.cos(theta)]
+                candidates[side].append((float(radii[k,side]),t,ray))
+        data=[];failed=False
+        for side,rows in enumerate(candidates):
+            used=[]
+            for _,t,ray in sorted(rows,key=lambda z:z[0]):
+                if any(abs(t-u)<.01 and np.dot(ray,v)>.995 for u,v in used):continue
+                tt=dy(t);m=4*tt*(1-tt);w=[1-tt,tt,m,m*(2*tt-1),m*m] if len(P)==5 else [1-tt,tt,m]
+                cf=[sum(x*dy(y) for x,y in zip(w,row)) for row in P.T]
+                Mt,Et=ends(t);sc=(eref/Et).sqrt();shift=base-sc*Mt/(4*arb.pi())
+                val=bridge.section_values(ray,cf,axes_arb,sc,shift)
+                if val is None or val[side] is None:continue
+                q=val[side];data.append([side,t,ray,str(q)]);used.append((t,ray))
+                if side<2 and q>0 and q<arb(ep['diameter'][0]).lower()/10:failed=True
+                if len(used)>=5:break
+        print('ACTUAL DIRECTED RADII ON THE LAST PHYSICAL CELLS',data,'strict focal obstruction',failed,flush=True)
+        (out/'true-focal-radii-on-the-retained-physical-contacts.json').write_text(json.dumps(dict(contacts=data,strict_focal_failure=failed)))
+        if failed:return
     if not cfg.get('endpoint_transfer_already_enclosed'):
         for t in (0.,1.):
             M,E=ends(t);shift=base*(E/eref).sqrt()-M/(4*arb.pi())
