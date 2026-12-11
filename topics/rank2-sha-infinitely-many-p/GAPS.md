@@ -7,6 +7,16 @@ $$
 $$
 允许有限主部非平凡。固定有限族中每次至少一条通过也足够。以前完整清单保存在 [本次重排前的 GAPS](notes/2026-12-10-gaps-before-original-finite-layer-and-cubic-field.md)；详细定义及下一计算见 [open](open.md)。
 
+## 全环类轨道和固定四元格
+
+[不限制旧类数的两矩](notes/2026-12-11-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)和[原线性调和项](notes/2026-12-11-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)把原正号剩余维数至少三的后果传到所有允许的完整环类和。[固定格上的研究素数壳](notes/2026-12-11-all-supersingular-markings-and-their-hecke-graph-as-prime-shells-of-one-fixed-quaternary-genus.md)保留每个超奇异点、三个旧端点、取向和全部好素数邻格。取 $a=28N$ 后，[唯一接收格上的一条向量](notes/2026-12-11-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md)已给真实权三原检验整个素数指标。只剩在无穷多个 $p$ 上使这个原标量非零。另有[固定线性映射](notes/2026-12-11-one-fixed-lattice-map-for-the-full-neighbor-trace-and-its-exact-overlap-at-every-index.md)检验一切指标，所有重合项已逐类核对。
+
+[截面求和](notes/2026-12-11-circle-sums-separate-the-true-logarithms-after-summing-every-prime-vector-of-a-fixed-lattice.md)能分离非分裂二次曲面的原圆。保留所有研究素数向量后局部行在[同一个预定素数指标](notes/2026-12-11-full-four-dimensional-span-at-one-arbitrarily-prescribed-large-prime-in-a-fixed-progression.md)仍张成四维。把所有格放在同一个有理空间，主方向按相同模 $q$ 坐标合并后，[方向乘整数标记的整矩阵](notes/2026-12-11-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md)有无界秩。真正需要的是常数向量不能杀掉整个矩阵。各格非零、选出的许多方向都非零和删去少数方向后的高秩均不推出该项。
+
+## 完整除点代数和最后的迹
+
+[第一层完整除点群概形](notes/2026-12-11-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)上的三次或四次整差分在筛后失败与原曲线无穷多通常有限等价。[普通处完整平坦塔](notes/2026-12-11-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)上的障碍读原二变量 Katz 低阶项。[真实辅助素数的整行作用](notes/2026-12-11-simultaneous-full-selmer-localization-and-the-two-marked-euler-operators-at-an-auxiliary-prime.md)可同时指定整个有限层 Selmer 局部化与标记的 Euler 算子，仍需跨越剩余素于研究素数部分的全迹。[有理 Hurwitz 级数](notes/2026-12-10-one-rational-hurwitz-series-whose-complex-primitive-residues-read-the-usual-primary-groups-at-split-and-inert-primes.md)的复径向条件亦需在无穷多个不同素数处满足。
+
 ## 惯性原配对与整轨道逆差分
 
 - [惯性原配对](notes/2026-12-10-a-weight-p-plus-three-supersingular-pairing-for-the-original-inert-logarithm.md)通过两次 Cartier 把 $p^2 n$ 项移到权 $p+3$ 的超奇异点求和，只需线性范围内的真 CM 乘积。[同一调和数矩阵](notes/2026-12-10-one-fixed-harmonic-cauchy-matrix-for-the-cubic-supersingular-trace.md)和[两条固定二项式部分和](notes/2026-12-10-two-fixed-binomial-prefixes-and-the-complete-supersingular-trace-without-a-moving-harmonic-matrix.md)精确给出三次分母的全部权向量。待证无穷多个惯性 $p$ 上保留原权的总和非零。
@@ -58,49 +68,9 @@ $
 
 [R1683](results/R1683-a-perfect-finite-plane-in-the-pure-deep-tower.md)–[R1688](results/R1688-six-pairs-sharing-a-conductor-in-residual-dimension-four.md) 使 $n=\dim T[p]>0$，$n+2<p$ 时可取 $n$ 条惯性导子和深度 $a$，保留预定自由平面，并以斜率指定平面里的每条满阶线。迹零簇的可除 Selmer 对偶自由秩一，有限商为一对满深度因子。$R/z^n$ 的 Kummer 阶精确为 $p^{a-\min(a,c)}$。$c=0$ 时点群实际充满各层。待证的是原群 $T$ 没有无穷项；即使给定任意一条原类的限制消失域，也要区分其在 $T$ 中是否可除。
 
-## 任意剩余维数的真实旗标与原指数：R1645–60
+## 较早有限层问题
 
-对 $E_{225}$ 令 $n=\dim\Sha[p]=2k$。在无穷多不同研究素数上，[R1651](results/R1651-a-no-loss-heegner-flag-in-every-residual-dimension.md) 给 $n\le b_1<(p-1)/2$，$b_1$ 是负十一真实单导子迹的整除阶。[R1659](results/R1659-all-heegner-flag-primaries-and-the-sum-of-higher-lengths.md) 每一步迹零簇通常主部都有限，可选各步最大偶长度超过二的总量至多 $b_1-n$。这还不排除 $b_1=n>0$。
-
-**待证命题。** 无穷多处 $n=0$，或有无穷多处 $n>0$ 且 [R1652](results/R1652-terminal-heegner-lines-and-the-exact-localization-rank.md) 的某个末端域可实现至少 $n-1$ 维正号局部缺陷。负号 $n$ 维及其 [R1654](results/R1654-the-terminal-negative-cassels-tate-form.md) 配对已知，不可换符号。[R1660](results/R1660-all-original-lengths-from-the-actual-heegner-derivatives.md) 在末端 $n+1$ 素类非零（例如 $b_1=n$）时，真实导数的深度逐对等于原主部长度尾和。仍须排除开头的无穷项；一次标量非零足够。
-
-**新检验。** 无穷多处 [R1677](results/R1677-the-two-reduced-groups-over-a-prescribed-rational-line.md) 的有理点严格线域里，两符号通常群除去可除部分后生成元个数相等。无需导数非零，负号恰有 $n$ 个，正号少原余秩个。R1675 的辅助缺层全是可除群，故生成元应在有限商上计数。
-
-[R1674](results/R1674-prescribed-selmer-lines-and-exact-cyclic-character-support.md) 在 $c$ 有限时还能把任意原类放入次数 $p^{b+c}$ 的循环限制核，且核与这条线的指数至多 $p^c$。可除类也满足这样的结论。要从此回到原问题，须用实际点群或对偶性控制原有限商上的生成元。
-
-## 实际有限群的全深度检验：R1635–44
-
-**待证命题。** 对无穷多个不同素数 $p$，存在 $j\ge1$，在 [R1640](results/R1640-all-prescribed-depths-of-the-mixed-pencil.md) 所造混合塔的次数 $p^j$ 反射子域 $k$ 上，令 $H=\ker(\operatorname{Tr}:\operatorname{Res}_{k/\mathbf Q}E\to E)$，$C=\Sha(H/\mathbf Q)[p^\infty]$，$\alpha:H\hookrightarrow\operatorname{Res}_{k/\mathbf Q}E$。证明
-$
- \operatorname{Pf}\big(\langle\alpha u_i,\alpha u_h\rangle_k\big)_{i,h}
-             \ne0\quad\bmod p^j
-$
-其中 $u_i$ 是 $C$ 任意 $\mathbf Z/p^j$ 基，配对值以 $1/p^j$ 为单位。空矩阵取一。这与完成目标在 $E_{225}$ 上等价。
-
-- [R1635](results/R1635-prescribing-the-first-lifting-form-of-the-actual-cm-quotient.md) 通过有限交换子指定原 Selmer 群的约化行和核上任意交替提升障碍。R1636 可指定去可除商上的限制核，两个次数 $p$ 域的有限层群阶之比恰为一或 $p^2$。R1639 以两行填满有理点，所有混合方向的新商主部都是原 $\Sha[p]$ 的一个副本；相对像满才给原通常有限。
-- R1640 对任意给定的有限组 $p$ 及任意有限深度可共用一对导子。原有限部分长度逐层加一。R1643 在 $p^{j+1}$ 层的真实旋转读出原 Smith 指数及两个点方向。R1644 给 $C$ 自由、秩为 $\dim\Sha(E)[p]$。上述 Pfaffian 非零当且仅当原主部有限且阶小于 $p^{2j}$。增大辅助深度时各层新商均为有限，并不能推出该不等式。
-- R1637–38 在负十一环类塔通过双素整商和第三导得到原两类及其混合提升配对；[长 Kummer 轨道](notes/2026-12-10-long-kummer-orbits-and-nonzero-heegner-traces-in-many-mixed-prime-degree-fields.md) 给真混合迹非挠与阶数界。原剩余 Selmer 维四时，这些真类在共同扩张中消失不等于它们非可除；仍须证原类在有限商上的可见性，或直接付上面的配对非零。
-- R1641–42 给第七 Toda 商的全深避极和同一原矩形的外部 Smith 主项；原两行逐项比较商尚未得到同一估计。R1634 的单方向临界原像需与真实算术系数给出的上界相接。
-
-[早期原比较及未闭命题](notes/2026-12-10-earlier-original-comparisons-before-the-elementary-pencil.md) 保留 R1579–95 的详细入口。
-
-## 原有理类与有限群指数：R1620–34
-
-对满足 R1627 局部行非零、辅助解析秩一的 $(\ell,p)$，记 $k$ 为二面体次数 $p$ 子域、$C=\Sha(H'/\mathbf Q)[p^\infty]$，$V=\Sha(E/k)[p^\infty]/\operatorname{res}\Sha(E/\mathbf Q)[p^\infty]$。**待证无穷多个不同 $p$ 有 $[C:V]\le p$**。二者有限，$V\supset\lambda C$。R1625 已用已发表的一般模数界和筛法给出同一 $p$ 的幂次多个联合无交辅助域；残维等式还不足。R1621 的另一充分命题是无穷多个原交替标量 $c_p\ne0$。R1622、26 的实际迹和判别式 $O(\ell^2)$ 窗测剩余单位，尚缺原始性。R1630 在 $|\Delta|\le\ell^{1/3}$ 的实际 Cartan 迹皆非挠。R1633 排除负311、1511两行（负秩至少三，剩余恒零），保留负71、239两行（解析秩一，同一二面体域主部为零）；待证后一对在无穷多 $p$ 有单位。负11单点 R1631 之阶 $b$ 偶且 $0\le b<(p-1)/2$，待证无穷多个 $b=0$。R1634 的等价命题是 $\operatorname{lcm}_{6\mid n\le X}b_n$ 增长快过每个固定幂。R1632 的105条独立方向尚未给原系数。
-
-[R1627](results/R1627-the-exact-usual-corank-from-two-finite-groups-in-a-dihedral-extension.md) 的等式是 $\log_p[C:V]=d+u_0$，$d$ 是原通常主部余秩且为偶数，$u_0\in\{0,1\}$ 是限制核在除去可除部分后的维数。故这里问的是精确的有限像缺维上界。参考曲线在同一辅助域上的整个主部为零，两个迹零格的局部像却不同。只增加辅助域数目不会自动降低缺维。R1618、28 的分母结论还需要同一有理读数在坏素假设下的非零及足够小的上界；实尾小尚不控制低项。
-
-## 当前缺口：R1596–1617
-
-**同一原曲线与同一素数的判定。** 记 $r=p-\chi_K(p)$，令 $\lambda_i(b)$ 为原 Tate 标量类群第 $b$ 层的降序指数。充分大 $p$ 处以下任一条件成立，当且仅当原主部有限：
-
-- [R1597](results/R1597-one-fixed-level-form-for-simultaneous-usual-selmer-groups.md)：有 $n>0$ 同时被 $L,r$ 整除，深度 $a=1+v_p n$，满足 $v_p(u_{225,n}/u_{5625,n})<2a$；或同样量词下固定导子高权群阶小于 $p^{4a}$。两种约化在充分深时群长恰为比值赋值的两倍。
-- [R1598](results/R1598-the-odd-smith-positions-of-the-original-division-class-groups.md)：有 $b$ 满足 $\lambda_3(b)<b$。对调 $u=-1$ 处同一类群的奇数位与偶数位分别给两条局部线的全部有限商；该处奇数位有界不控制 $u=0$ 处第三位。
-- [R1603](results/R1603-the-entire-original-tangent-from-one-opposite-isogeny.md)（只在普通处）：原平凡驯角的对数项与整微分无穷尾之和非零。有限截断的超越性不给极限非零。R1596 非平角的一导和 R1599 去原因子后的首系数也不单独控制这个极限。
-
-**原点与两型。** R1605–08 把原指数一的充分判据扩到两型全部充分大素数，即固定原系数 $H_{1+p-\chi_K(p)}$ 为单位。普通处 R1609 给增长斜率一的对数，未排除额外增长。R1610–12 给整块分母、无标号首圈多项式和 Hasse 线；R1613 的七个二次微分真实共读 $H_{p+2}^2$，密度一的私有双极只证全局独立。R1614 的固定两 Taylor 系数商有同时两型的必非零行列式，缺该式全外素清分母界。R1616 的固定几何周期商有共同分母界，尚不能转给前一逐项商。
-
-**惯性原角的新等价。** [R1615](results/R1615-exact-pole-lattices-for-signed-cm-traces-at-every-depth.md) 给每层有号 CM 和的精确全局极格；[R1617](results/R1617-the-wild-trace-zero-lattice-at-conductor-squared.md) 把原处单位等价于导子 $p^2$ 的真实目标对数在指定驯角生成完整野迹零整格。须在无穷多惯性素数证明这一生成性；仅有非零或其他角生成仍不够。R1600 的伴随位总长度上界仍允许指定位置超出二。
+[本次重排前的完整清单](notes/2026-12-11-gaps-before-the-fixed-quaternary-genus-and-the-single-receiving-vector.md)保留 R1596–1660 的原剩余维数、真实旗标、有限层指数、整矩阵和全部交叉链接。其未闭条件仍要求在无穷多个研究素数上控制原通常群的余秩。
 
 ## 命题 I：固定惯性曲线的原中央值
 
