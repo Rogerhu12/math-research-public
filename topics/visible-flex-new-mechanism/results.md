@@ -476,3 +476,5 @@
 - Four physically different postchanges retain directed marked-energy obstructions; the completely thick coordinate world requires common-tensor error above $0.04590682648$. [Certified pair bounds](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)
 
 - R940 已证明 [全时实物Fourier右逆](results/R940-a-physical-fourier-right-inverse-for-finite-marked-metric-tests-along-the-entire-moving-waist.md) 腰上一标两法率不同，在相邻不交环以完整实图给任意有限组分离同g的测量一个连续右逆，能全时精确付小改量。尺度损失仍待控制。
+
+- R940 已证明 [单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。
