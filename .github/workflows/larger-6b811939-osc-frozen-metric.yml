@@ -1,4 +1,4 @@
-name: Develop the fixed material shoulder between its measured waist and developed positive cap on the unit sphere
+name: Restore the physical meridian exit and test a third fixed-boost total-curvature response
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -20,8 +20,8 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: acb9874458fdee9d2e79605c3490d8e454288b2d
-      LAST_READ: 071a6b922513a7052a6e6bc4d663b84154441113
+      NEW_SOURCE: 89d2193f2aeae805862ca54424edb1f24d4ead3b
+      LAST_READ: dd0ee58149a683c563f405e83ea7c2bdb30b670f
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -55,7 +55,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "spherical_cartan_shoulder.py"
+              assert path == "compensated_meridian.py"
               pathlib.Path(path).write_text(code)
           prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
           pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
@@ -92,28 +92,13 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py spherical_cartan_shoulder.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
-      - name: Restore the independently enclosed Cartesian polar disk at its original representative
-        run: |
-          python - <<'PY'
-          import os,hashlib,zipfile,pathlib,subprocess
-          items=[[16517151383,14971763,"edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff","source-data","whole-radial-cartesian-cap"]]
-          for item,size,sha,d,pre in items:
-              url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
-              z=pathlib.Path(str(item)+".zip")
-              subprocess.run(["curl","-fsSL","--retry","3","-H","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output",str(z)],check=True)
-              assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
-              out=pathlib.Path(d);out.mkdir()
-              with zipfile.ZipFile(z) as f:
-                  assert sorted(f.namelist())==[pre+".json",pre+".npz"]
-                  for p in f.namelist():(out/p).write_bytes(f.read(p))
-          PY
-      - name: Transport the actual waist frame and fit the full spherical annulus to the fixed cap rim
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py compensated_meridian.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
+      - name: Solve the measured meridian exit conditions on two compact displacement families
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","spherical_cartan_shoulder.py"])
+          p=subprocess.Popen(["python","compensated_meridian.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -122,8 +107,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spherical-waist-to-developed-cap-${{ matrix.part }}
+          name: compensated-physical-meridian-${{ matrix.part }}
           path: |
-            spherical-shoulder.json
-            spherical-shoulder.npz
+            compensated-mother.json
+            compensated-mother.npz
           retention-days: 30
