@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c1c697e3e43541d20f18cf50e57e00e71570bf1d
+最近读过的提交：ed2ae4b693b83f408a88c60d60bf1a6453a89f53
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1816：One rational Euler primitive on all inert critical disks without a tame projector
-
-按素数依次施加两步 Frobenius，得到一条不筛角的固定有理级数。在各惯性临界圆盘上，显式统一整化后的极点无界恰检测原通常有限。[完整证明](results/R1816-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)。
-
 ### R1817：Four small CM multipliers and one bounded generator with all study factors admissible
 
 每个大倍增区间有下界为 X/log²X 量级的分裂导子，所有研究因子均大且合用，四个固定小次数复乘同时生成完整单侧轨道。[完整证明](results/R1817-four-small-cm-multipliers-and-one-bounded-generator-with-all-study-factors-admissible.md)。
@@ -44,3 +40,7 @@
 ### R1820：The connected and étale ordinary axes of the fixed rational function at every large split prime
 
 取实际复乘 Frobenius 生成元，旧标记可置换而保留原权。每个充分大分裂素数的连通及平展两轴都满足原通常 Selmer 阶数下界。[完整证明](results/R1820-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md)。
+
+### R1821：One trace-normalized third inverse in the full integral tower of every sifted conductor
+
+每条筛过的除点塔有唯一逐层迹零的三次逆差分，满足精确分布。塔外分母恒定，原主部均无限时连同原点的整插值在各层同时成立。[完整证明](results/R1821-one-trace-normalized-third-inverse-in-the-full-integral-tower-of-every-sifted-conductor.md)。

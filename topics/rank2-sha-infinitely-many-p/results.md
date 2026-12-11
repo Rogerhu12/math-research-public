@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1821（One trace-normalized third inverse in the full integral tower of every sifted conductor）**。每条筛过的除点塔有唯一逐层迹零的三次逆差分，满足精确分布。塔外分母恒定，原主部均无限时连同原点的整插值在各层同时成立。[完整证明](results/R1821-one-trace-normalized-third-inverse-in-the-full-integral-tower-of-every-sifted-conductor.md)。
+
 - **R1820（The connected and étale ordinary axes of the fixed rational function at every large split prime）**。取实际复乘 Frobenius 生成元，旧标记可置换而保留原权。每个充分大分裂素数的连通及平展两轴都满足原通常 Selmer 阶数下界。[完整证明](results/R1820-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md)。
 
 - **R1819（A joint residue obstruction for all four maps and linear degree on every division orbit）**。四个映射有同一保留原标记的留数泛函，排除任意有理函数的共同差分表示。即使自动可解的二次差分在有限轨道也需要至少线性次数。[完整证明](results/R1819-a-joint-residue-obstruction-for-all-four-maps-and-linear-degree-on-every-division-orbit.md)。
