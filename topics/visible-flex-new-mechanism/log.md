@@ -378,3 +378,5 @@
 - A [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 严证同一四根修管球规定腰钟及上盘下，任意内标和共同g必误>.00575079880。须真改端点。 [四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。 [实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 整17时谱.028064、焦1.068，另度量势Cartesian自由角末谱1.00735。 纬圈48756347317全导差分1e−8仍有.0026124，保原阈值缩步检查。
 
 - [全时双积分＋法管＋双宏、两标与无标内禀障碍](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-smooth-closed-saddle-movie-with-two-exact-integrals-a-uniform-tube-and-a-strict-intrinsic-obstruction)。新闭球全时reach≥.773、D₀<7.621662、δE>.06290998、同末两号>2.67118426/2.52817923；两标跨时距严格迫误>.66362860，任重标初半正K总量亦严格分离。更改物理U及真实标径。
+
+- A 在 .github/workflows/ 增加 analytic-oval-orthogonal-transport.yml，用于检验共同形场和极点输运后的实际腰喷及完整谱。
