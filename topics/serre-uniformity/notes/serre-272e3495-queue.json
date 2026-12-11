@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-split-steinberg-local-conditions-and-localized-class-group-rank-bounds",
+  "summary": "基本 Eisenstein 商在 2 处的分裂环面一致化使常值核类在全部二进位处分裂，将秩界改进为单位项加两倍局部化 p-类群秩，并推出所有此类商的有理秩为零",
+  "gap": "可变三次域的局部化 p-类群和实际非零标准点仍需统一控制，秩一情形的可变极点约束也未闭合",
+  "more": "继续处理原始三挠 S₄ 检测和 B2 四循环素数的统一判别式下界",
+  "msg": "Sharpen Eisenstein rank bounds using split toric local conditions"
+ }
+]
