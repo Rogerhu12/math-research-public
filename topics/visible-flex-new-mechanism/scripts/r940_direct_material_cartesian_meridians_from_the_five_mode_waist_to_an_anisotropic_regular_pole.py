@@ -188,6 +188,7 @@ class Surface:
         hor=(l*u*u-2*m*u*z+n*z*z)/(a*u*u-2*b*u*z+c*z*z+1.e-30)
         p=dot(F[:2],N[:2])/q**2
         R=cfg["R"];hi=R*(mean+split);lo=R*(split-mean)
+        cylinder=p-R*dot(N[:2],N[:2])/q**2
         radius=np.sqrt(dot(F,F))
         if not np.iscomplexobj(X) and (np.min(det)<.005 or not np.all(np.isfinite(hor))):raise ValueError("immersion range")
         E=a/speed**2-1.;G=c/r**2-1.;B=b/(r*speed)
@@ -199,15 +200,15 @@ class Surface:
                 return [float(w[h]),float(self.v[i]),float(self.phi[j])]
             return dict(time=float(self.t),relative=peak(abs(half)+gap),radius=peak(radius),
                 focus=peak(np.maximum(hi,lo)),nest=peak(abs(R*k)/np.maximum(abs(hor),1.e-16)),
-                min_z=float(np.min(z/q)),min_p=float(np.min(p)),min_h=float(np.min(hor)),area=float(np.min(area)),
+                cylindrical=peak(-cylinder),min_z=float(np.min(z/q)),min_p=float(np.min(p)),min_h=float(np.min(hor)),area=float(np.min(area)),
                 rms=float(np.sqrt(np.mean(E*E+2*B*B+G*G))))
         def plus(w,s,f):return .5*s*(w+np.sqrt(w*w+f*f))
         rows=[E,np.sqrt(2)*B,G]
         if cfg["spec"]>0:
             for w in [half+gap,gap-half]:rows.append(plus(w-cfg["threshold"],cfg["spec"],.08*cfg["threshold"]))
         for w in [hi,lo]:rows.append(plus(w-cfg["focus"],cfg["bend"],cfg["hinge"]))
-        for w in [R*k,-R*k]:rows.append(plus(w-cfg["focus"]*hor,.42*cfg["bend"],cfg["hinge"]))
-        for w in [.15-z/q,.15-p,.064-hor]:rows.append(plus(w,cfg["orient"],.006))
+        # Every offset is a radial graph in the cylindrical chart. No K/c price.
+        for w in [.123-z/q,.041-cylinder]:rows.append(plus(w,cfg["orient"],.006))
         if self.t==0.:rows.append(plus(radius-cfg["outer"],cfg["price"],.00017))
         return np.stack(rows)
     def evaluate(self,z,jac=False,info=False):
@@ -345,11 +346,23 @@ def expand_direct(cfg,P,p,data):
     old=data["time_controls"];m=int(data["modes"])+1
     n=cfg["modes"]+1
     assert n>=m
-    k=P.k1
+    k=P.k
     profile=np.r_[x[:k],np.zeros(P.k-k)]
     z=x[k:].reshape(len(old),-1)
     q=z[:,2:].reshape(len(old),3,-1,m)
-    new=np.zeros((*q.shape[:-1],n));new[:,:,:,:m]=q
+    # Exactly prolong X,Y,Z while adding both angular and radial fields.
+    old_knots=cfg["source_knots"]
+    f=BSpline(np.r_[[0.]*5,old_knots,[1.]*5],np.eye(len(old_knots)+4)[:,3:-3],5)
+    f0=f
+    for a in cfg["knots"]:
+        if a not in old_knots:f=f.insert_knot(a)
+    T=f.c[3:-3]
+    u=np.linspace(0,1,703);G=spline(cfg,"knots",3,3)
+    err=[float(np.max(abs(f0(u,j)-G(u,j)@T))/(1+np.max(abs(f0(u,j))))) for j in range(3)]
+    log("DIRECT_PROLONGATION",errors=err)
+    if max(err)>1.e-11:raise ValueError("lift")
+    new=np.zeros((len(old),3,len(T),n))
+    new[:,:,:,:m]=np.einsum("rq,tcqm->tcrm",T,q)
     y=np.hstack([z[:,:2],new.reshape(len(old),-1)])
     assert y.shape[1]==p
     table=CubicSpline(old,y,axis=0)(np.asarray(cfg["time_controls"]))
@@ -436,7 +449,7 @@ def main():
             with np.load(file,allow_pickle=False) as data:x=expand_direct(cfg,o.terms[0].q,o.p,data)
             selected_jet_check(cfg,x)
             latitude_window(cfg,x,np.arange(9)/8)
-            log("DIRECT_START",sha=save(out/"direct-input.npz",x),sites=o.N,variables=len(x),rows=verify(cfg,x,[0.,1.]))
+            log("DIRECT_START",sha=save(out/"direct-input.npz",x),sites=o.N,variables=len(x),rows=verify(cfg,x,np.arange(17)/16))
             v=np.random.default_rng(501).normal(size=len(x));v/=np.linalg.norm(v)
             errors=[];cost,_,g,H=o.evaluate(x,True)
             for step in [1.e-7,1.e-8,1.e-9,3.e-10]:
@@ -459,7 +472,7 @@ def main():
         log("DIRECT_ACTUAL",**row);reports.append(row)
         (out/"direct.json").write_text(json.dumps(reports))
         for r in rows:
-            for key in ["relative","focus","nest","radius"]:
+            for key in ["relative","focus","cylindrical","radius"]:
                 if key=="radius" and r["time"]>0.:continue
                 w,y,a=r[key]
                 if not any(abs(y-old)<.003 for old in cfg["ys"]):cfg["ys"].append(y)
