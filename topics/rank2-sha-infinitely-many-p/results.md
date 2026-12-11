@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1878（Ideal norms in the fixed Robert translation field for the one-sided prime test）**。两固定度 p 的循环域上明确的范数理想同时在类群模 p 消失，当且仅当原单侧两杯之差为零。两个秩零三次伴随使严格核上的转移为同构，完整射线类群的一阶增广充分条件仍有超过实际检测的维数损耗。[完整证明](results/R1878-ideal-norms-in-the-fixed-robert-translation-field-for-the-one-sided-prime-test.md)。
+
 - **R1877（Exact contents of the marked division norm and discriminant with a common archimedean generator）**。逐素位计算原三阶逆在带标范数和判别式中的精确高斯赋值，并将二者放在同一组复球面平均下比较。三个独立选择的循环生成步长保留真实分母及模常数分母，且使整层所有复共轭同时满足 M^{1/2+o(1)} 上界。[完整证明](results/R1877-exact-contents-of-the-marked-division-norm-and-discriminant-with-a-common-archimedean-generator.md)。
 
 - **R1876（A single moving conductor and the exact jump in divisibility of actual Heegner points）**。固定两枚辅助素数后只变动一个导子，直接在原环类点群比较两层整除密度。最高层条件概率恰为一除以研究素数与原交替标量在该精度非零等价，失败时差额恰由全部三重类的阶给出。[完整证明](results/R1876-a-single-moving-conductor-and-the-exact-jump-in-divisibility-of-actual-heegner-points.md)。

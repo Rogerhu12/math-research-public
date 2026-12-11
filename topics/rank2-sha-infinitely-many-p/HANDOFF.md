@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：58b3aebdd699662cff6e80755ff8c14f109ae102
+最近读过的提交：d933882d81d9314261c1e0c81ebe954b2955ebda
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1871：The moving discriminant of the single marked coordinate and its cost for the actual inverse
-
-用原非扭零点的 CM 原始分母理想给出每个固定方向差值范数的准确极限，证明单一标记坐标的外判别式对轨长超线性，并量化以它插值真实第三逆所需的外分母。[完整证明](results/R1871-the-moving-discriminant-of-the-single-marked-coordinate-and-its-cost-for-the-actual-inverse.md)。
-
-### R1872：The Smith factors of actual three-prime Heegner matrices and the entire usual primary
-
-导子389固定两枚辅助素数后，全部三素数原导数在新素数处的读值矩阵有非零三阶子式与整个通常主部有限等价。有限时实现全部 Smith 因子，无限时每一精度同时经秩二自由模分解。[完整证明](results/R1872-the-smith-factors-of-actual-three-prime-heegner-matrices-and-the-entire-usual-primary.md)。
 
 ### R1873：The one-sided vanishing density of the two cubic Robert cups and the usual primary corank
 
@@ -47,3 +39,7 @@
 ### R1877：Exact contents of the marked division norm and discriminant with a common archimedean generator
 
 逐素位计算原三阶逆在带标范数和判别式中的精确高斯赋值，并将二者放在同一组复球面平均下比较。三个独立选择的循环生成步长保留真实分母及模常数分母，且使整层所有复共轭同时满足 M^{1/2+o(1)} 上界。[完整证明](results/R1877-exact-contents-of-the-marked-division-norm-and-discriminant-with-a-common-archimedean-generator.md)。
+
+### R1878：Ideal norms in the fixed Robert translation field for the one-sided prime test
+
+两固定度 p 的循环域上明确的范数理想同时在类群模 p 消失，当且仅当原单侧两杯之差为零。两个秩零三次伴随使严格核上的转移为同构，完整射线类群的一阶增广充分条件仍有超过实际检测的维数损耗。[完整证明](results/R1878-ideal-norms-in-the-fixed-robert-translation-field-for-the-one-sided-prime-test.md)。
