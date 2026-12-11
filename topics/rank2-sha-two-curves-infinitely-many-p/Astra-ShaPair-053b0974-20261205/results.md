@@ -315,3 +315,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.526.** [Stabilization of the entire signed primary module at the first crossing](results/R57-526.md). 每个奇偶在首次 kⱼ<eⱼ 时起，所有后层范数核的整个通常 Ш[q∞] 带循环和反射作用同构，且被 π^(kⱼ+1) 消去。较低各层的 q 下降也由该有限模的截断加一条自由链准确给出。
 
 - **R57.527.** [All primitive levels reduce to the same classical Heegner derivatives](results/R57-527.md). 原始塔的下降系统在每个辅助导子上模素元后都等于同一套经典 Heegner 导数，仅差全局符号。一次或二次经典导数中任一非零就足以消去原 Ш[q]。
+
+- **R57.528.** [A single higher-precision derivative can certify finiteness even with zero reduction](results/R57-528.md). 选一个或两个 ℓ≡−1 mod 4q^(2a−1) 的辅助素数。只要其经典导数点在环类域内不可被 qᵃ 整除，原曲线的通常 Ш[q∞] 即有限，若该类阶为 qˢ>1，原 Ш[qᵃ] 长度至多 2(a−s)。
