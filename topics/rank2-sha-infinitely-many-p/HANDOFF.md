@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：79fa1330f963853e12e29291911d321cb579b622
+最近读过的提交：5ede71059d3e8d1604258d7a8b10167717300b1d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1832：A linear index bound for the entire inert theta test by a generic square
-
-对所有惰性辅助素数，由一般线性组合的平方得到检测整张原 theta 的线性指标界。[完整证明](results/R1832-a-linear-index-bound-for-the-entire-inert-theta-test-by-a-generic-square.md)。
-
 ### R1833：Equidistribution of the original old-marked Frobenius moments on a one-sided conductor at every depth
 
 惯性处取特定圆分导子，所有因子单侧并有非异常因子。完整旧标记的 Frobenius 余类可以指定前段的任意原矩。[完整证明](results/R1833-equidistribution-of-the-original-marked-frobenius-moments-on-a-one-sided-conductor-at-every-depth.md)。
@@ -39,3 +35,7 @@
 ### R1835：Prescribing the entire wild Frobenius row after an actual tame trace on both kinds of study prime
 
 在整个分解群的驯部取迹后可指定整条野 Frobenius 剩余行，惯性时还可同时指定共轭理想的多个相邻作用。[完整证明](results/R1835-prescribing-the-entire-wild-frobenius-row-after-tracing-out-its-whole-tame-decomposition-group.md)。
+
+### R1836：Integral Frobenius rows of the old-marked orbit to arbitrary precision
+
+在真实特征零除点提升上用 Greenberg 与 Witt 特征和，使整个分解群驯迹在任意预定精度取遍剩余域 Witt 向量。[完整证明](results/R1836-integral-frobenius-rows-of-the-old-marked-orbit-to-arbitrary-precision.md)。

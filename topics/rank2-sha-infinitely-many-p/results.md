@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1836（Integral Frobenius rows of the old-marked orbit to arbitrary precision）**。在真实特征零除点提升上用 Greenberg 与 Witt 特征和，使整个分解群驯迹在任意预定精度取遍剩余域 Witt 向量。[完整证明](results/R1836-integral-frobenius-rows-of-the-old-marked-orbit-to-arbitrary-precision.md)。
+
 - **R1835（Prescribing the entire wild Frobenius row after an actual tame trace on both kinds of study prime）**。在整个分解群的驯部取迹后可指定整条野 Frobenius 剩余行，惯性时还可同时指定共轭理想的多个相邻作用。[完整证明](results/R1835-prescribing-the-entire-wild-frobenius-row-after-tracing-out-its-whole-tame-decomposition-group.md)。
 
 - **R1834（Removing the conjugate auxiliary primes from the ordinary Frobenius conductor with its full Euler transfer）**。普通正密度旧射线能保留非异常因子。删去共轭支撑的较小侧并计入全部真实 Euler 后仍有单侧标记估计。[完整证明](results/R1834-removing-the-conjugate-auxiliary-primes-from-the-ordinary-frobenius-conductor-with-its-full-euler-transfer.md)。
