@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: beaefd8f2bfa9115e97b247cfce1530b54be7762
+Latest README comparison: c708379519d3643a04157154b4eeb0a7ceadca1e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -31,3 +31,5 @@ Latest README comparison: beaefd8f2bfa9115e97b247cfce1530b54be7762
 [R2106](results/R2106-the-complete-prescribed-node-kernel-on-four-physical-films.md) Keeping all 16 original surfaces, degree 21 lowers the third full-film operator peak to a sampled 1.059 ppm. The peak at the fixed last position still fails.
 
 [R1936](results/R1936-global-area-density-with-the-actual-marked-waist.md) Whole area density within .8 ppm with both hard disks fixed, or exact with fixed waist.
+
+[R2081](results/R2081-a-straight-arm-needs-a-long-transverse-distance-to-a-spherical-edge.md) A limiting flat strip of width B between two straight marked sides and a spherical edge of length p must have min(p,πρ)≤(1/ρ−ρ)B/2 under reach ρ≥.70. Only one configuration is used.
