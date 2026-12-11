@@ -425,3 +425,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1757. excludes every common registration of one permanent upper mark per arm on the three-arm branch. Test independent registrations next.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1747. Three mirror-breaking Cartesian searches maintain the physical chord throughout the interpolated clock and retain percent-scale middle-position errors.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1760. Two physical equatorial tangents impose a continuous angular strain floor on six cubic time segments, and the first full position fits retain a larger middle strain.

@@ -342,3 +342,5 @@
 - [R1757](results/R1757-two-pairs-of-crossings-for-the-whole-three-arm-platform-family.md) excludes the whole three-arm planar return family with one commonly registered upper mark per arm. The sharper convex single-step bound also gives a four-radius threshold for parallel tangent planes. The [record](notes/2026-12-11-r1757-platform-cover.md) covers all three parameters.
 
 - [R1747](results/R1747-a-chord-constrained-search-with-broken-vertical-mirrors.md) enforces the complete equatorial diameter clock on closed mirror-breaking Cartesian trial movies, with three fully evaluated searches.
+
+- [R1760](results/R1760-a-continuous-time-angular-gram-bound-for-the-actual-physical-endpoints.md) proves a continuous-time angular strain floor above five times the final tolerance for any six cubic segments, and measures exact initial strain orders and a single pole-regular position on the selected spheres.
