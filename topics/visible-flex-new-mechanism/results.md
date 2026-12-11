@@ -528,3 +528,5 @@
 - [三轴1/16整管](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 的322个实际时钟胞关清173450个遗焦胞；全332段法管、双签和正像差同物成立，固定靶采样峰仍为.32074405。
 
 - R940 已证明 [共同内区的光滑整族目标](results/R940-a-regular-common-metric-functional-with-strict-physical-descent-in-a-shared-interior-region-of-the-moving-disks.md) 允许初形也变。调和面积测度的指数核方差加各相邻列举时钟的共轭边界面积，正值可在任一共用自由内区严格降低。极小若取得则任意共同g方程全解。
+
+- [同一整球全时严格三积分、两号材料大位移与初末异像](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#one-embedded-sphere-motion-preserves-all-three-curvature-and-area-integrals-throughout-its-entire-time-interval)。90372箱全正则、法管>.0000187775；十材标两签>2.46642398/3.40181814>.3D₀，去标差>.13399986。任务厚度与共同度量仍待完成。
