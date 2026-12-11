@@ -40,3 +40,30 @@ For $\operatorname{Re}z^2$ the two mirror symmetries make the physical mixed int
 After subtracting the two allowances and optimizing over orders of the tested clock pairs, the numerical tolerance estimate changed from .00082915 to .00033580. Agreement between angular refinements does not control radial extension error. The sizable dual discrepancies and the worsening energy spectrum motivate new radial trial spaces, more physical time checks and simultaneous energy and mass weighting. No directed interval estimate or certified impossibility for either physical return is asserted.
 
 Archive 16512592330 SHA-256 65635198bd9f87bb32b3b83f753d5a8fba2eb9d42b1e773df78795195b906723, `moment-support-0.npz` and `moment-support-1.npz` SHA-256 3bd38d9a3aa6da6597a37a9d2d4192aad6707a35428581d0433088022c23752f and 6dc24d245aa282062f3f2c1caf43944ebbaa8b57975bbcbdd531eb4841ecd61d.
+
+## Refining the radial extension and moving the actual shape again
+
+The [continued physical solve](https://github.com/Rogerhu12/math-research-public/blob/bfdb4060f9a7c3a50739a12ea4a218208f2dc95e/topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_support_with_the_minimized_boundary_energy_matrices_and_all_four_constraints.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/bfdb4060f9a7c3a50739a12ea4a218208f2dc95e/topics/visible-flex-new-mechanism/computations/20261211-moving-the-physical-support-by-the-optimized-odd-traces.json) in run 48766990649 starts at the last saved support above. It changes the physical disks again, with the variance of the corrected support priced at weights $(1+f^2)$ times 2.3 and 2.7 for angular frequency $f$. The two stages use five and nine times with 24 and 37 accepted updates. Differentiating the interior moment part of the observed vector on a random physical line agrees with centered differences to relative error $5.11\cdot10^{-8}$ at step $3\cdot10^{-7}$.
+
+The first check splits each original interval in two for the radial extension space and uses orders 8 and 34 in the script. The repeat splits in three and uses 9 and 39. In each case use seven odd traces in each parity and moments through degree 12. The endpoints include the nonlinear four-column physical correction.
+
+| field | clocks | max angular moment | max radial deviation | max $E/(2\pi)-1$ | least Ritz energy |
+|---|---:|---:|---:|---:|---:|
+| input | 5 | .01840054 | .00221935 | .0000114893 | .99170399 |
+| input, repeat | 3 | .01840098 | .00221379 | .0000112095 | .99170355 |
+| after 24 | 9 | .01101474 | .00243485 | .0000069454 | .99399212 |
+| after 61 | 9 | .00900579 | .00142966 | .0000057665 | .99552411 |
+| after 61, repeat | 3 | .00900626 | .00114882 | .0000056971 | .99553475 |
+
+The large drop between the old and new input energy estimates measures the earlier extension space error. The physical input is identical. The final maximum angular moment is again $(2,8)$ at time zero. The 17-clock and 33-clock shape checks at successive stages give maximum focal ratios 1.043674 and .975315, nesting ratios .965802 and .961613 and initial radii 1.483175 and 1.483393 (rounded up). The final minimum sampled correction singular value is .82721 with maximum root residual below $3.8\cdot10^{-13}$.
+
+| repeat rule | clock | marked second moment | primal residual | adjoint residual | quadratic allowance |
+|---|---:|---:|---:|---:|---:|
+| input | 0 | .02447040 | .00011695 | .00011741 | 5.993e−8 |
+| input | 1 | −.03258869 | .00018318 | .00014890 | 1.488e−7 |
+| after 61 | 0 | .02609460 | .00009678 | .00009519 | 5.494e−8 |
+| after 61 | 1 | −.02751587 | .00010115 | .00009732 | 6.521e−8 |
+
+For the ordered endpoint pair $(0,1)$, the estimated difference after the two allowances is .05361035, against .000100121 permitted at one ppm. The largest tolerance estimate over the six ordered pairs fell from .0006536713 to .0005353913 with the repeat rule. The first rule gives .0005352878 at output. Even if all the sampled tube margins extend to the continuum, these estimates strongly disfavor this last physical return for the given marked waist. They are quadrature values without directed bounds. A further change of the physical disks with particular attention to the low moments is needed.
+
+Archive 16513058468 SHA-256 85d3c4b67d1e3c735908abcccdfc9aa797d8fc7468b917bb8f8f852b7c9dbf00. Files `moment-support-0.npz` and `moment-support-1.npz` SHA-256 ce9adfdc279cd707c8daaed4b54db5bcaf2eb45cb8ed0776978dad78af64ffed and 6fb76b1c5be252b5429fcd14152e288735b58ff9ed1405100161636f94b96fe4.
