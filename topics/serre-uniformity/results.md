@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-original-projective-tower-and-the-whole-maximal-pro-p-extension-of-the-cyclotomic-field**](results/R2119-the-original-projective-tower-and-the-whole-maximal-pro-p-extension-of-the-cyclotomic-field.md) 已证明。在有理域和 p 进域上，原射影塔与 p 次圆分域最大 pro-p 扩张的交恰为圆分二次域。全部接收塔合成与原塔也只有该交。单一接收塔在 p 处已经有全部允许像，原塔上的局部和整体 p 主挠点恰为剩余有理直线。
+
 - [**R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight**](results/R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight.md) 已证明。整模八非分裂标记给出两个同步单位式。p≡1 模四时不限制旋转域，高度 ≪p^{3/2}log²p，H≥Cp log p 时指数唯一。p≡3 模四有含域差异 w 的对应式。当 w≤p^{1/25} 时两类合计在 [P,2P) 内的实际 (J,p) 对数 ≪P^{99/100}log⁴P。
 
 - [**R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate**](results/R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate.md) 已证明。对 p≡1 模三和任意固定分母 N>1，若 log N≥Cp⁵(log⁺|J|+p log p)，则所有实际 J 至多 3^{ω(N)} 个。无需实高度下界。按极点阶数的循环移位取单位比，用两次有限位比较和首系数差的共轭范数排除同组第四点。

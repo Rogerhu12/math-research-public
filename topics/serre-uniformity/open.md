@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-original-projective-tower-and-the-whole-maximal-pro-p-extension-of-the-cyclotomic-field**](results/R2119-the-original-projective-tower-and-the-whole-maximal-pro-p-extension-of-the-cyclotomic-field.md) 已证明。在有理域和 p 进域上，原射影塔与 p 次圆分域最大 pro-p 扩张的交恰为圆分二次域。全部接收塔合成与原塔也只有该交。单一接收塔在 p 处已经有全部允许像，原塔上的局部和整体 p 主挠点恰为剩余有理直线。
+
+接收塔与原塔的有限交本身不矛盾，仍须限制原始 Selmer 类的局部像。 计算所有高层原射影 Galois 不变类，尤其是各真极点贡献的松弛维数。
+
 [**R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight**](results/R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight.md) 已证明。整模八非分裂标记给出两个同步单位式。p≡1 模四时不限制旋转域，高度 ≪p^{3/2}log²p，H≥Cp log p 时指数唯一。p≡3 模四有含域差异 w 的对应式。当 w≤p^{1/25} 时两类合计在 [P,2P) 内的实际 (J,p) 对数 ≪P^{99/100}log⁴P。
 
 需对唯一的高点和低点作排除，另需处理 p≡3 模四的大 w。 研究模四到模八的余像分支，并比较二进标记与实际旋转域。
