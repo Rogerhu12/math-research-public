@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：df7f2eea7fc2c22c7217ef4864680ccd7fa648eb。
+最近读过 README 的提交：b0ab8738a86ec84ed0b0f9d7b2e83bd797990621。
 
 ## 近期已证明
+
+- **R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch**（已证明）：[完整证明](results/R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch.md)。在所有变化的实际二分点域上，Legendre 两参数同时为 p 次幂时有 log⁺|J|≪(1+H/p)log p。原分母除 O(H/p+1) 的质量外都在二分点域无歧、与 Cartan 同号且深度为 2p 倍数的素数上，故这些素数承载 (1−O(log p/p))H，并排除大 p 的整 j 零 Kummer 支。
 
 - **R2119-the-full-ternary-marking-fixes-the-trace-kummer-class**（已证明）：[完整证明](results/R2119-the-full-ternary-marking-fixes-the-trace-kummer-class.md)。实际 B1 半迹在 C_dp 的完整二下降类恰为 (d,λ)。Hesse 的 V₄ 标记逐个交换两个平方类，故设想的非平凡 Rédei 分解只能是平凡分解。给出该固定类仅凭已有局部条件就处处可解的完整证明。
 
@@ -20,12 +22,10 @@
 
 - **R2119-ramified-cm-torsion-gives-exact-parity-and-the-1728-square-is-forced**（已证明）：[完整证明](results/R2119-ramified-cm-torsion-gives-exact-parity-and-the-1728-square-is-forced.md)。对导子含 p 的 CM 类多项式，所有好素处 χ_F≠χ_K 的因子必须有偶赋值，类根碰撞不影响此结论。若 p 在 F 分裂，p 处类多项式值为单位。另证明 H_{Dp²}(1728) 总为整数平方，解释在 K 分歧处用 Elkies 负值思路为何不能直接产生矛盾。
 
-- **R2119-a-low-degree-unit-equation-hierarchy-with-negligible-field-discriminant**（已证明）：[完整证明](results/R2119-a-low-degree-unit-equation-hierarchy-with-negligible-field-discriminant.md)。任意无界反例列在次数 1、2、3、4、6 的实际小分点域上分别强迫单位方程根基/高度≤5/6、2/3、1/2、1/3、o(1)，各域的归一判别式对数亦为 o(高度)。完整推导两个 X₀ 参数及统一误差，不假设域固定。
-
 ## 当前缺口和工作文件
 
-原点确迫指定二覆盖有有理点，但单独的局部 Rédei 筛没有增加条件。须使用此点的额外高度或不同对应。
+零 Kummer 支仍允许任意大的非主相位分母，非零标准 Kummer 支也尚未全清。这里没有把局部可解性或指定 Eisenstein 正秩误当成矛盾。
 
-保留原 λ 的完整类，比较真实迹点的分母与新的 Fermat–Legendre 分支。
+继续保留同一个实际点，比较其 Eisenstein 分量和 CM Heegner 来源，并研究 B2 的指定二下降与三下降同时成立的条件。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
