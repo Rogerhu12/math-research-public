@@ -417,3 +417,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1782. Two finite azimuthal slope traces force a circle even for unrestricted elevation. The six full normalized-direction fits miss the meridional and curvature targets.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1756. The complete positive-curvature waist freedom gives linear curvature bounds, and two-boundary fits reduce the physical half-time error while the global annulus remains open.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1786. A finite exterior Laurent chart forces circularity at a varying waist even with free angular arclength. Three locked ellipse designs and three free ones miss the full metric.

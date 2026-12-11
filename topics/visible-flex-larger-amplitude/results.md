@@ -334,3 +334,5 @@
 - [R1782](results/R1782-first-varying-radius-jet-at-a-normalized-waist.md) The first varying transverse radius jet excludes noncircular waists from normalized tangent designs with only two finite slope traces. A moving simple complex normalization zero is also impossible. Six full inverse designs have final sampled spectral errors above .01845 and curvature products above ten.
 
 - [R1756](results/R1756-the-full-admissible-waist-and-image-separation-for-a-completed-sphere.md) parameterizes all positively curved half-turn planar waist data, proves image separation for any full common-metric path on the four physical metrics, and tests both moving boundary functions against the true annular Gram.
+
+- [R1786](results/R1786-exterior-laurent-rings-after-free-angular-arclength.md) Even arbitrary moving angular coordinates force a circular waist for finite exterior Laurent rings with finite raw height. The proof treats flat onsets and exact leading cancellations. Six full designs with elliptic and free traces peak in different regions and all miss the Gram and curvature targets.
