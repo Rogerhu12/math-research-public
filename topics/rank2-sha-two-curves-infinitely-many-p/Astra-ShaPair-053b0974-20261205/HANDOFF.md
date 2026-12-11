@@ -70,6 +70,10 @@ R552–553 在高斯域取 q 阶环类特征，T=i(σ−σ⁻¹) 的通常下降
 
 [全证](results/R57-561.md)。两条原曲线的截面都可在 E₁ 上取为 P_d(x²)，P_d 是次数小于 2d 的有理多项式。每条分裂辅助直线上，四次单位轨道内的平移值相等，全部平移值在特征零就和为零。
 
+## R562 — 所有大素因子共用的有理一次矩及共轭 Fourier 公式
+
+[全证](results/R57-562.md)。两条共轭分裂线的 theta 平移数组互为有限 Fourier 变换，相差范数 ℓ 的高斯整数 β。一次矩满足 D=β共轭(D)，故可同时下降为模 (ℓ−1)/4 去掉固定坏因子后的一个有理剩余类。任一满阶素因子都给原主部为零。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -78,6 +82,6 @@ R552–553 在高斯域取 q 阶环类特征，T=i(σ−σ⁻¹) 的通常下降
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：把一次矩同时下降到所有大素因子上的固定整环，研究共轭直线的 Fourier 关系。
+下一步：查明有理剩余类只含部分 q 阶时，能否仍无条件证原主部有限，并给出长度上界。
 
-最近读点：535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+最近读点：11c9cdc811dccd2bd39a06c92ec7fddca67b973e

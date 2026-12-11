@@ -383,3 +383,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.560.** [A linear moment of one fixed algebraic theta section](results/R57-560.md). 由 Finis 的平方公式和分裂处本征截面公式，原通常主部为零等价于某一 ℓ≡1 mod 4q 上的一次矩非零。系数由一个固定旧截面在一条循环挠子群上的平移取值得到，均在 q 非分歧整环中。
 
 - **R57.561.** [The old section is rational and every split-line sum vanishes exactly](results/R57-561.md). 两条原曲线的截面都可在 E₁ 上取为 P_d(x²)，P_d 是次数小于 2d 的有理多项式。每条分裂辅助直线上，四次单位轨道内的平移值相等，全部平移值在特征零就和为零。
+
+- **R57.562.** [A rational residue simultaneous at all good factors of a split conductor minus one](results/R57-562.md). 两条共轭分裂线的 theta 平移数组互为有限 Fourier 变换，相差范数 ℓ 的高斯整数 β。一次矩满足 D=β共轭(D)，故可同时下降为模 (ℓ−1)/4 去掉固定坏因子后的一个有理剩余类。任一满阶素因子都给原主部为零。
