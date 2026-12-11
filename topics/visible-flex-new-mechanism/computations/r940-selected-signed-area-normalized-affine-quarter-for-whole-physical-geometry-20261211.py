@@ -1,0 +1,5 @@
+ID=48766127955
+ZIP='2626f2460e7dabce51aa00502d09a664d4301c9f4dde2439fca055f3f25a8ea4'
+REPORT='new_signed_fractional_equal_area_world_affinities_and_the_best_shared_scale.json'
+COEFFICIENTS='retained_signed_fractional_affinity_on_the_actual_combined_quarter_torus.npz'
+ROWS='candidates'

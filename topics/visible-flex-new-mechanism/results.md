@@ -510,3 +510,5 @@
 - [真正质量根全时两个Steiner矩的可逆性](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#both-steiner-moments-admit-a-single-real-inverse-on-the-entire-proved-gauss-mass-curve)。90372箱全有E>77.15391983与U>.10493120；平行面粗正则判据余1540箱。实际Gauss切边插值误差.06110大于错分面积误差3.513e−6。
 
 - R940 已证明 [全时任意共同g的腰部判据](results/R940-a-waist-variation-detects-one-common-unrestricted-metric-on-the-entire-moving-closed-sphere.md) 固定真实初盘，用带标调和坐标的面积与三能量测度，零值等价全时同度量。允许腰旁内侧半转局部时空变分时，任何C²局部极小都是零值；双盘重标沿镜腰C²匹配。仍须取得这种极小或构造零值及全管。
+
+- [An area-normalized affine fraction](<results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#an-accepted-signed-fraction-after-all-nine-full-steps-failed>) attains 0.318934204 against the same frozen tensor with both directed motion bounds.
