@@ -149,3 +149,6 @@
 - A 在 .github/workflows/ 增加 analytic-oval-with-convex-horizontal-sections.yml，用于给同一卵圆改用水平凸截面、物理曲率和两内在坐标。
 
 - A 在 .github/workflows/ 增加 angular-transport-of-the-whole-material-cap.yml，用于保三相真实位置与消元度量，移角结再解六相。
+
+- A [非径三相整张量](notes/2026-12-11-an-unrestricted-common-full-material-tensor-on-the-analytic-oval-at-three-times.md) 同物标真均值，三相峰.021739，另六相.25768；极二次混项中相退化，需移角结并补中相。
+- A [水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
