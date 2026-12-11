@@ -222,13 +222,16 @@ def harmonic_profile_prices(frames,C,knots):
         values.append(affine.parent.coordinates(H))
     return dict(coordinate_ranges=np.ptp(values,axis=0).tolist(),largest_initial_energy_ratio=worst)
 
-def main():
+def main(previous=None):
     ctx.prec=185;prev=Path('previous');out=Path('world');out.mkdir(exist_ok=True)
     read=lambda n:json.loads((prev/n).read_text())
     binding=read('bound_complete_physical_parent.json');qrec=read(quarter.OUT)
     if binding['run']!=ID or binding['sha256']!=ZIP or not qrec['finished']:raise ArithmeticError('incomplete quarter world')
     m,view=affine.portable.load(prev/quarter.PAR);rc=read(quarter.REPORT);ep=rc['endpoint']
     if fit.digest(m.K)!=qrec['world'] or qrec['world']!=rc['changed'] or not rc['finished']:raise ArithmeticError('wrong changed array')
+    if previous is not None:previous.bind(prev,m,view,ep,qrec)
+    install=(lambda t,F:F) if previous is None else previous.install
+    metric_radius=ep['initial_physical_diameter'] if previous is None else previous.initial_upper
     ts=m.ts;q=view['price_material']
     knots=np.unique(np.r_[ts[[0,1,2,3,4,7,12,25,54,94,140,164,206,249,282,304,315,321,327,330,332]],view['actual_hotspots'][:5,0]])
     times=np.unique(np.r_[view['price_times'],(ts[:-1]+ts[1:])/2,ts,(np.arange(119)+.681)/119])
@@ -238,10 +241,11 @@ def main():
     for j,t in enumerate(times):
         st=m.state(float(t));env,P,b,s=st;z,J,_=m.material(q,float(t),env)
         jets=reg.rational_jets(reg.Basis(z,*reg.SH,1).jets(P),b)
-        sx[j]=jets[:,0];tt[j]=s*(J@jets[:,1:3])
+        jets=install(t,jets);sx[j]=jets[:,0];tt[j]=s*(J@jets[:,1:3])
     dim=len(knots)*3*NA;edim=3*(NA+1);total=dim+edim*len(knots)+3
     S=dict(world=qrec['world'],times=len(times),material=len(q),registered_target=view['reference_sha'],
            initial_g='the actual coordinate-changed first section',rows=[],selected=None,finished=False)
+    if previous is not None:S['previous_physical_axis_layer']=previous.metadata
     controls=[];save=lambda:fit.report(out,OUT,S)
     def keep():
         save()
@@ -273,11 +277,11 @@ def main():
     S.update(baseline=base.tolist(),baseline_sites=sites.tolist());keep()
     def put(v,k,a):v[k*3*NA:(k+1)*3*NA]+=a
     rawsites=fit.unique_rows(np.vstack((m.g['BG'].x,fit.points((51,59),.703))))
-    fg=reg.Basis(rawsites,*reg.SH,2);rad=float(arb(ep['initial_physical_diameter']))/10
+    fg=reg.Basis(rawsites,*reg.SH,2);rad=float(arb(metric_radius).upper())/10
     contact={1.:[],1.006:[]}
     for t in np.unique(np.r_[ts[::11],knots,(knots[:-1]+knots[1:])/2]):
         env,P,b,s=m.state(float(t))
-        F=reg.rational_jets(fg.jets(P),b)
+        F=install(t,reg.rational_jets(fg.jets(P),b))
         for bcap,bank in contact.items():
             for row,eta,rhs0 in contact_supports(F,rad*np.sqrt(bcap)/s):
                 v=np.zeros(total)
@@ -290,7 +294,7 @@ def main():
     hframes=[];hj=[];h0=[]
     for t in htimes:
         env,P,b,s=m.state(float(t))
-        F=reg.rational_jets(hbase.jets(P),b).reshape(*hshape,-1,3)
+        F=install(t,reg.rational_jets(hbase.jets(P),b)).reshape(*hshape,-1,3)
         T=F[...,1:3,:];x=F[...,0,:];v,J=harmonic_profile_jacobian(T,x)
         hframes.append((t,T,x));hj.append(J);h0.append(v)
     probe=np.zeros((3,NA))
@@ -345,16 +349,16 @@ def main():
             y,where,cuts=scan(co/DEN)
             rec=dict(weight=refweight,stage=stage,computed_lp=sol.x[-3:].tolist(),sides=y.tolist(),sites=where.tolist(),control=len(controls))
             controls.append(co);S['rows'].append(rec);keep()
-            if np.any(y.max(axis=1)<base.max(axis=1)-1.e-6):
+            if previous is not None or np.any(y.max(axis=1)<base.max(axis=1)-1.e-6):
                 choices.append((y.max(axis=1),len(S['rows'])-1,co))
     dates=np.unique(np.r_[view['geometry_times'],knots,(knots[:-1]+knots[1:])/2])
     # A parent may have been verified only on a finite grid. Every proposed changed movie gets a new independent test.
     def check(co,r):
-        sig=endpoints(m,ep,co);r['macro']=sig;r['periods']=harmonic_profile_prices(hframes,co/DEN,knots);keep()
+        sig=endpoints(m,ep,co) if previous is None else previous.endpoints(co);r['macro']=sig;r['periods']=harmonic_profile_prices(hframes,co/DEN,knots);keep()
         if not sig['valid']:return False
         peak=np.zeros(3);n=0
         for t in dates:
-            st=m.state(float(t));env,P,b,s=st;raw=reg.rational_jets(fg.jets(P),b)
+            st=m.state(float(t));env,P,b,s=st;raw=install(t,reg.rational_jets(fg.jets(P),b))
             jet=s*deform(raw,coefficients(co/DEN,t))
             true_rad=float(arb(sig['initial_diameter_upper']))/10
             peak=np.maximum(peak,areas.contact_price(jet,true_rad));n+=1
@@ -365,7 +369,8 @@ def main():
     # keeps a physical proposal eligible for contact and endpoint validation.
     best=base.max(axis=1);winners=[None,None];seen=set()
     rank=sorted(choices,key=lambda v:min(v[0]-base.max(axis=1)))
-    for gain in (1.,.25,.0625,.015625):
+    gains=(1.,.25,.0625,.015625) if previous is None else (1.,.25,.0625,-.0625,.015625,-.015625)
+    for gain in gains:
         for _,index,co in rank:
             z=np.rint(gain*co).astype(np.int64);stamp=z.tobytes()
             if stamp in seen:continue
@@ -391,7 +396,7 @@ def main():
         if i not in priced:
             harm=[[],[]];areaspan=[[],[]]
             for t in ts:
-                st=m.state(float(t));env,P,b,s=st;F=reg.rational_jets(hg.jets(P),b);c=coefficients(z/DEN,t)
+                st=m.state(float(t));env,P,b,s=st;F=install(t,reg.rational_jets(hg.jets(P),b));c=coefficients(z/DEN,t)
                 dp=np.stack([np.sqrt(evaluate(F[:,0,a],c[a])[0]) for a in range(3)],axis=1)
                 for j,T in enumerate((s*F[:,1:3],s*F[:,1:3]*dp[:,None,:])):
                     H=affine.aff.Periods(T.reshape(*hshape,2,3))
