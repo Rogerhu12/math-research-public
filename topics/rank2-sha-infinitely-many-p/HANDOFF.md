@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e328ea9798ee4104effbc61121b4e15c986dfe14
+最近读过的提交：ccab1b2e1212fb14a41dcd690a1d438697cd9856
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -40,3 +40,7 @@
 ### R1960：Exact old-conductor norms for upper triangular Frobenius and twenty-four old character traces
 
 精确求出 u(t)D 旧标记各中间顶点的2、3导子深度。由新形式的degeneracy纤维和为零，完整旧环类范数逐点降为0或带确定负号的水平包，保留原辅助对数生成元与原点，由此在全部Weil配对组件上取得真实的24个旧幺幂特征迹，明确单组件与最终Galois对角非零仍待证明。[完整证明](results/R1960-exact-old-conductor-norms-for-upper-triangular-frobenius-and-twenty-four-old-character-traces.md)。
+
+### R1961：Simultaneous rational quotients of angular central values for the original ordinary Selmer groups
+
+原物理角中心值的同一个有理商在任意有限组普通分裂研究素数上同时给 Katz 零阶；一段内的研究素数可用一次有理分子读出精确半阶，它控制通常 Selmer 的余秩。[完整证明](results/R1961-simultaneous-rational-quotients-of-angular-central-values-for-the-original-ordinary-selmer-groups.md)。

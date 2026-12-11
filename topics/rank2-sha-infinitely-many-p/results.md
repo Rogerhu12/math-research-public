@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1961（Simultaneous rational quotients of angular central values for the original ordinary Selmer groups）**。原物理角中心值的同一个有理商在任意有限组普通分裂研究素数上同时给 Katz 零阶；一段内的研究素数可用一次有理分子读出精确半阶，它控制通常 Selmer 的余秩。[完整证明](results/R1961-simultaneous-rational-quotients-of-angular-central-values-for-the-original-ordinary-selmer-groups.md)。
+
 - **R1960（Exact old-conductor norms for upper triangular Frobenius and twenty-four old character traces）**。精确求出 u(t)D 旧标记各中间顶点的2、3导子深度。由新形式的degeneracy纤维和为零，完整旧环类范数逐点降为0或带确定负号的水平包，保留原辅助对数生成元与原点，由此在全部Weil配对组件上取得真实的24个旧幺幂特征迹，明确单组件与最终Galois对角非零仍待证明。[完整证明](results/R1960-exact-old-conductor-norms-for-upper-triangular-frobenius-and-twenty-four-old-character-traces.md)。
 
 - **R1959（One fixed integral 1-motive through every layer of the marked Prym tower）**。在每个 p^a 次标记循环覆盖上，以基域上真实商同源将原 usual Sha[p^a] 识别为相应 Prym Selmer 的精确核。全部核的过渡同构于一个固定整 1-motive 的除点系统；由 Jossen 的整局部–整体定理，任何非零相容通常类在良辅助位模真正四标记点格的局部阶必无界。[完整证明](results/R1959-one-fixed-integral-one-motive-through-every-layer-of-the-marked-prym-tower.md)。
