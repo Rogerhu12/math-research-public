@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a0b6a826780002d67493f020f14ce4ccf07e9e92
+最近读过的提交：2313dffe78f97cc93cd1a4f32f312454ca508de9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,14 +21,6 @@
 
 ## 新增数学结论
 
-### R2084：A growing independent set in the local Kummer group of the original ordinary CM orbit
-
-在全部充分大强分裂普通 p，原 C 微分的 conductor-p CM 真轨在指定有限局部域内模连接 CM 同源具有至少 exp((log 2−o(1))log p/loglog p) 维的显式独立集。同一旧模曲线的 cyclic L 退化映射给出实际正指数单位矩的满列秩矩阵；有限傅里叶反演逐项支付 p 分母。[完整证明](results/R2084-a-growing-independent-set-in-the-local-kummer-group-of-the-original-ordinary-cm-orbit.md)。
-
-### R2085：A uniform weight-two projection of the entire old logarithmic table and its classical first tests
-
-在 $\pi\equiv1\bmod720$ 的分裂素处，固定表的全对数级数满足 $U_p^k(U_p^2-1)H_p\equiv 6u_B^{k+2}\Lambda_p^* F_p\bmod p^{k+1}$，同时在所有系数成立。以固定层权 $(p-1)p^k+2$ 的双二元调和 theta 给出模 $p^{2k+2}$ 的经典检验，区分投影前非零与原检验非零。[完整证明](results/R2085-a-uniform-weight-two-projection-of-the-entire-old-logarithmic-table-and-its-classical-first-tests.md)。
-
 ### R2086：A fixed rational power series with decaying complex coefficients and the first denominator at each ordinary study prime
 
 构造一条固定有理指数级数及其逆，复系数为 O_b(n^{-1+1/(b√3)})；每个充分大的原强分裂研究素 p 进入其分母支撑当且仅当通常 p 主部有限。首失整精确在 p^{2+v_pΛ_p*}、估值为 −1，并标定首位与射线外真实分母成本。[完整证明](results/R2086-a-fixed-rational-power-series-with-decaying-complex-coefficients-and-the-first-denominator-at-each-ordinary-study-prime.md)。
@@ -44,3 +36,7 @@
 ### R2089：Two angular characters of the entire ordinary table and its exact possible valuation strata
 
 对 R2080 的实际双槽表，非零必 $5\nmid ab$ 且恰一坐标的 $\sqrt{-3}$ 赋值为一或二。先用共同二倍拉回降至度 90，按三处有限 Heisenberg 空间分解中心评价，得每一方向至多两个独立角角色，赋值二的支只剩二次角色。[完整证明](results/R2089-two-angular-characters-of-the-entire-ordinary-table-and-its-exact-possible-valuation-strata.md)。
+
+### R2090：The entire ordinary denominator sequence and its analytic factorial blocks
+
+同一复系数趋零的有理级数及倒数在强射线每个有限通常主部处，首分母位置 $N=p^{2+t_p}$ 后，每个长 $N$ 的块经 $m!/\lambda^m$ 归一都在 $m$ 上超收敛，整块模 $p$ 重复原块。前缀公分母的该处指数恰为 $m+v_p(m!)$。强射线新增分母素数个数的生成函数有单位圆自然边界当且仅当此射线上有无穷多处有限。[完整证明](results/R2090-the-entire-ordinary-denominator-sequence-and-its-analytic-factorial-blocks.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2090（The entire ordinary denominator sequence and its analytic factorial blocks）**。同一复系数趋零的有理级数及倒数在强射线每个有限通常主部处，首分母位置 $N=p^{2+t_p}$ 后，每个长 $N$ 的块经 $m!/\lambda^m$ 归一都在 $m$ 上超收敛，整块模 $p$ 重复原块。前缀公分母的该处指数恰为 $m+v_p(m!)$。强射线新增分母素数个数的生成函数有单位圆自然边界当且仅当此射线上有无穷多处有限。[完整证明](results/R2090-the-entire-ordinary-denominator-sequence-and-its-analytic-factorial-blocks.md)。
+
 - **R2089（Two angular characters of the entire ordinary table and its exact possible valuation strata）**。对 R2080 的实际双槽表，非零必 $5\nmid ab$ 且恰一坐标的 $\sqrt{-3}$ 赋值为一或二。先用共同二倍拉回降至度 90，按三处有限 Heisenberg 空间分解中心评价，得每一方向至多两个独立角角色，赋值二的支只剩二次角色。[完整证明](results/R2089-two-angular-characters-of-the-entire-ordinary-table-and-its-exact-possible-valuation-strata.md)。
 
 - **R2088（The original ordinary tangent in the fixed companion Tate line of a global system of quasi-canonical points）**。保留 Serre–Tate 方向 σρ²ⁿ，原有向 CM 点经单位根稳定后给出真实全局反圆周 Kummer 系统。整局部 Iwasawa 自由秩一且参考为基，故局部商在全 Λ 准确等于原移权 Abel 商；在固定伴随 Tρ 专化，其首除法的局部值严格读原 A_p。所有 p 位的零阶矩阵由固定代数切向量的共轭给出，同时零空间连到真实 strict Selmer 和类群。[完整证明](results/R2088-the-original-ordinary-tangent-in-the-fixed-companion-tate-line-of-a-global-system-of-quasi-canonical-points.md)。
