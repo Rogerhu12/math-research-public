@@ -1,4 +1,4 @@
-name: Develop the true fixed-height R1878 polar disks at each Dirichlet clock
+name: Close both latitude holonomies while continuing the same fixed physical polar heights
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -20,8 +20,8 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 52af37d2364bbb543aa6c62e4d01b04e02e098cd
-      LAST_READ: bf620e7d0ce499ca21214c242f97f6c14538b44f
+      NEW_SOURCE: ea5f2ccaffc80d28a40f94e9e1ccad204edf8030
+      LAST_READ: 145e56869cc87d72fbfcfa236dc658402bb8c99f
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -55,8 +55,10 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "fixed_dirichlet_cap.py"
+              assert path == "periodic_dirichlet_cap.py"
               pathlib.Path(path).write_text(code)
+          prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
+          pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
           import json
@@ -90,15 +92,28 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py periodic_dirichlet_cap.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Solve the compactified positive polar disk and develop both physical rim derivatives
-        run: python fixed_dirichlet_cap.py
+      - name: Restore the completed higher-order cap coefficients and true meridian
+        run: |
+          python - <<'PY'
+          import hashlib,zipfile,pathlib,subprocess,os
+          url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/16507111618/zip"
+          subprocess.run(["curl","-fsSL","--retry","3","-H","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","first-cap.zip"],check=True)
+          z=pathlib.Path("first-cap.zip")
+          assert z.stat().st_size==1165990 and hashlib.sha256(z.read_bytes()).hexdigest()=="12d4921c8be03fcefdd88d1c0021b587dc91eb3f7b49156da00d3e1b9f86ab5c"
+          out=pathlib.Path("previous");out.mkdir()
+          with zipfile.ZipFile(z) as f:
+              assert sorted(f.namelist())==["fixed-dirichlet-developed.json","fixed-dirichlet-developed.npz"]
+              for path in f.namelist():(out/path).write_bytes(f.read(path))
+          PY
+      - name: Solve both physical periods and the same nonlinear disk equation
+        run: python periodic_dirichlet_cap.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-dirichlet-developed-${{ matrix.part }}
+          name: holonomy-cap-${{ matrix.part }}
           path: |
-            fixed-dirichlet-developed.json
-            fixed-dirichlet-developed.npz
+            holonomy-cap.json
+            holonomy-cap.npz
           retention-days: 30
