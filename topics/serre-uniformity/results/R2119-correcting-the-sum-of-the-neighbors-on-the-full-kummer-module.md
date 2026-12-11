@@ -1,0 +1,98 @@
+# Correcting the sum of the neighbors on the full Kummer module
+
+Keep the actual pair, admissible auxiliary prime and sibling spaces of [maximal fixed-distance rank](R2119-maximal-fixed-distance-rank-for-arbitrary-exceptional-pairs-and-failure-of-joint-saturation.md). For a vertex $v$ use any marking to form the centered Kummer class $X_v$ on the fundamental summand with coefficients
+$$
+                      0\longrightarrow C=\mathbf F_p D_r
+                          \longrightarrow M\longrightarrow\mu_p\longrightarrow0 .
+$$
+As in [the edge reversal theorem](R2119-every-marking-difference-moves-to-the-next-sphere-modulo-p.md), write $L(v,P)$ for the last derivative on the neighbor specified by $P$, normalized by a common pairing root. We work with maps on the same siblings and with their images over a field containing the indicated projective data.
+
+**Theorem.** For every center $v$ there is a relation
+$$
+           \sum_{w\sim v} X_w-X_v
+                 \in\left\langle L(w,S):
+                       w\sim v,\quad S\text{ points away from }v\right\rangle .  \tag{1}
+$$
+The assertion is modulo $p$, in **full** Kummer cohomology. The corrections are supported at distance two from the center. In particular with $A_m,B_m,K_m$ as in the edge reversal theorem, the intersection of adjacent positive levels for $m<M$ is exactly
+$$
+          A_m\cap A_{m+1}=
+          \begin{cases}
+                  K_1,&m=1,\\
+                  K_m+\operatorname{im}\big(\sum_{|v|=m}X_v\big),& m\ge2.
+          \end{cases}                                                        \tag{2}
+$$
+The corresponding elementary abelian saturation quotient has dimension
+$$
+                 \left(n p^{m-1}(p-2)+\mathbf1_{m\ge2}\right)w_N.             \tag{3}
+$$
+
+## 1. A universal correction
+
+We first work on the characteristic-zero open modular curve with full projective $p^3$-frame (basis up to common scalar) and a variable $r$-line. Use the entire curve over $\mathbf Q$, allowing both geometric determinant components. Write $E$ temporarily for the universal source. All the classes used below come from centered divisors, subtracting the average over the $r$-lines. Thus they are in the image of the contrast projector $e_r$ of [the pointed unit test](R2119-a-one-dimensional-rational-unit-test-on-the-pointed-auxiliary-curve.md). Full projective frames suffice since all markings, permutations of markings and isogeny paths under consideration are unchanged under common scalars. Alternatively one may use a full frame over the scalar cover for the calculations. The formulas are identities on projective frames: all operations on the integral marking lattice are identities of homomorphisms evaluated on the corresponding centered divisors, and the last-derivative identities of lengths one and two require only $p$-frames of the indicated endpoints. Those frames are defined over a prime-to-$p$ extension of the projective data. Only the translated markings, and not a generator of order $p^3$, enter those identities.
+
+In a fixed abstract symplectic plane let
+$$
+            U_Q(Z)=Z+\det(Z,Q)Q,\qquad v_Q=(U_Q-1)^{p-2}X
+$$
+for a marked centered class $X$. Here $Q\ne0$. The class $v_Q$ is independent of the marking. In the reduction of the integral universal marking lattice $\mathcal T$ of §1 of [the rooted identity](R2119-one-and-the-same-pointed-modular-unit-for-every-cyclic-derivative.md), the $v_Q$ span the entire marking-difference space. Indeed the latter has dimension at most $p-2$, and evaluation at the actual root on one nonzero deep sibling input proves rank at least $p-2$ by the edge reversal theorem. This evaluation argument tests the abstract lattice of the marking maps, so the resulting linear relations hold before evaluation. The abstract relations may be taken alike on both determinant components: the marking maps and permutations use the same labels and commute with Galois transport between components.
+
+For each line $x$ at the center fix $(P_x,Q_x)$ of determinant one and on $E_x=E/x$ use $(R_x,T_x)$ with
+$$
+             T_x=\phi_x Q_x,\qquad \widehat\phi_x R_x=P_x .
+$$
+Choose the lifts using the full frame, with the same abstract marking in every $(R_x,T_x)$. Use the following classes
+$$
+ \begin{split}
+       b_{x,a}&=L(E_x,R_x+aT_x)\qquad(a\in\mathbf F_p),\\
+       e_x&=L(E_x,T_x),\qquad \lambda_x=L(E,P_x)=\sum_a b_{x,a}.
+ \end{split}
+$$
+All $b_{x,a}$ concern the outward grandchildren. Formula (3) of the edge reversal theorem reads
+$$
+                       e_x=\sum_y\det(P_y,P_x)^{p-3}\lambda_y .                \tag{4}
+$$
+For the translation $\sigma_x:R_x\mapsto R_x+T_x$ of the child frame, there are a polynomial $f$ of degree at most $p-3$ and a scalar $c$ **the same for all $x$** such that
+$$
+                  (\sigma_x-1)X_x=\sum_a f(a)b_{x,a}+c e_x .                  \tag{5}
+$$
+To see this, express the fixed abstract marking difference as a combination of $v_Q$. At $E_x$, each $v_Q$ is the sum over the lines generated by $S$ with weights $\det(S,Q)^{p-3}$ times $L(E_x,S)$, by the two-length identity with the starting vertex across the line $Q$. This is precisely the proof of the reversal formula, and works for arbitrary nonzero $Q$ by scaling. Taking $S=R_x+aT_x$ gives the polynomial, and $S=T_x$ gives the scalar.
+
+Write $f(a)=d(a-1)-d(a)$, possible since $\sum_a f(a)=0$. Put
+$$
+          X'_x=X_x-\sum_a d(a)b_{x,a},\qquad
+          S'=\sum_x X'_x-X_0,
+$$
+where $X_0$ uses a fixed nonsplit-normalizer marking at the center. The first principal deck subgroup fixes $S'$. Indeed a member with first matrix $A$ translates the child frame by $\ell_x=\det(P_x,AP_x)$, permutes the $b_{x,a}$ by $a\mapsto a+\ell_x$, and fixes $e_x$. The permutation rule uses independence of the chosen last marking from the rooted identity, so the higher congruence digits have no effect. Thus $X'_x$ changes by $c\ell_x e_x$. By (4),
+$$
+                        \sum_x \ell_x e_x=0 .
+$$
+Indeed the coefficient of $\lambda_y$ is the sum of the homogeneous polynomial $\det(Z,AZ)\det(P_y,Z)^{p-3}$ of degree $p-1$ over representatives for the projective lines. This sum is zero: on affine slopes the sum is the negative of the leading coefficient in degree $p-1$, and infinity contributes that coefficient. Thus $S'$ is fixed as claimed.
+
+## 2. The remaining invariant additive class vanishes
+
+The projection of $S'$ to $\mu_p$ vanishes by the exact product identity for all neighbors and the vanishing on each marking derivative. Hence $S'$ has a unique lift to $H^1(-,C)$ in the $e_r$ summand. Indeed the only ambiguity comes from constant $\mu_p$ sections on the components. Here and throughout this argument $H^1$ denotes étale cohomology. Average the lift over the residual nonsplit normalizer of the central marking, of order prime to $p$, using the principal invariance just proved. The resulting class is invariant by the whole deck group over the curve with this central marking. Its image in $M$ still differs from $\sum X_x-X_0$ only by the span of the outward $b_{x,a}$. Changing the marking at a child gives combinations of $b_{x,a}$ and $e_x$ by (5) and its proof for arbitrary marking differences, and (4) expresses every $e_x$ in the same outward span. Deck permutation also preserves this span by the square scaling law.
+
+Descend the averaged class to the normalized product of $X_{\rm ns}^+(p)$ with $X_0(r)$, initially deleting cusps and the fibers of $0,1728$. We detail the descent to avoid dividing by a principal congruence group order. Over the geometric base one can take a single connected determinant component of the covering, with the determinant-preserving subgroup of the deck group. It still surjects onto the base since the nonsplit Cartan has all determinants. The cover is obtained by base change from the same cover forgetting the $r$-line; geometric independence follows from the Chinese remainder theorem at $p^3,r$. Thus inflation-restriction has kernel and obstruction terms from the deck group on the constant coefficients, killed by $e_r$ just as in §2 of the rooted identity. This gives unique descent in that summand. It is Galois invariant by uniqueness, using both components and the full deck invariance. Hochschild–Serre also gives arithmetic descent in this summand, as the constant kernel and obstruction there too are killed by $e_r$. At the deleted elliptic fibers the pullback was unramified, and ramification indices divide six, so there are no residues there.
+
+Nor are there residues at the cusps. The cusps downstairs are real. Indeed at $p$ the Tate cusp data on a full frame consist of a nonzero component functional and a determinant, up to the cusp unipotent and sign. Conjugation reverses the determinant while fixing the component functional. The nonsplit normalizer has an element fixing this functional of determinant $-1$: conjugate the field Frobenius reflection by a Cartan multiplication, using transitivity on the nonzero dual vectors. At $r$ each canonical or noncanonical type supplies a single cusp over this datum by coprime widths. A rational $C$-valued residue at such a cusp lies in $\mathbf F_p(-1)$ fixed by complex conjugation, hence is zero.
+
+Finally the class on the compact product is in the fundamental Eisenstein eigenspace for good Hecke operators, of eigenvalues $1+\ell\bmod p$. To check this on the cover, the correspondences of degree $\ell\nmid pr$ transport the full projective frame and commute with the label permutations and prime-to-$\ell$ quotient maps. For each centered divisor the sum over the $\ell$-lines is the usual $T_\ell$ of that divisor because the isogeny squares identify the sets of lines bijectively, also for the average at $r$. Apply the fundamental Kummer projection. The equality passes to the unique $C$ lift and then to descent. One can check these identities on the common opens of the correspondences since restriction to the generic point is injective in degree one.
+
+This compact eigenspace has no rational $C$-valued class. Indeed such a class would give a Galois-equivariant map $J_r[p]\to C$ supported on the indicated maximal ideal by self-adjointness. Its source on that summand is exactly the nonsplit $M$ by [the rank-two model](R2119-a-single-explicit-residual-extension-and-its-integral-local-models-at-every-height.md), so $\operatorname{Hom}_{G_{\mathbf Q}}(M,C)=0$. One may also see nonsplitting from the local degree-$p$ maps $q,h$ there. Over a tame field of absolute index $p+1$ the nonzero parameters of $\ker q$ have order one and those of $\ker h$ order $2/(p-1)$ in that normalization. A preimage by $q$ of a nonzero point of $\ker h$ has order $2/(p(p-1))$ by the Newton polygon, which requires wild ramification, incompatible with a split $C\oplus\mu_p$.
+
+This proves that the averaged corrected class is zero. Pulling back and specializing gives (1). The equality on the open with full projective frame is arithmetic, since constant ambiguities are killed by centering. Thus it suffices at specialization to have the projective data through distance three from the center. A center at original distance $j$ needs at most the original projective level $j+3$.
+
+## 3. From the corrected sum to the exact intersection
+
+Return to the original tree and work on the specified siblings. If the center has distance $j$ from the root, all corrections in (1) belong to $B_{j+2}$ by the support argument of §2 of the edge reversal theorem. This also holds when the first step points toward the root. For a center on a transported sibling path use the same argument after its initial prime-to-$p$ isogeny. At $j+2\le M$ the field bound in §2 is met.
+
+Set $S_m=\sum_{|v|=m}X_v$ for any consistent choice of markings. Summing (1) radially gives
+$$
+          S_1-S_0\in B_2,\qquad S_2+S_0-S_1\in B_3,\qquad
+          S_m-S_{m-1}\in B_{m+1}\quad(3\le m<M)
+$$
+whenever the indicated layers are available. Indeed the root occurs $p+1$ times from the first sphere, and any other parent occurs $p$ times. Since $B_i\subset B_{i+1}$, we have $S_m\in B_{m+1}$ for $2\le m<M$.
+
+On $A_{m+1}$ the invariants of $\tau^{p^m}$ are exactly $B_{m+1}$, where $\tau$ is the common translating element of maximal fixed-distance rank. Indeed on each of its full blocks of length $(p-1)p^m$ the kernel of $(\tau-1)^{p^m}$ has dimension $p^m$ and is spanned by the last translation derivatives. This element fixes all of $A_m$. Therefore $A_m\cap A_{m+1}$ has zero multiplicative projection. By [the single sphere relation](R2119-exactly-one-relation-on-each-higher-sphere-of-multiplicative-projections.md), its upper bound inside $A_m$ is precisely the right side of (2): after quotienting out by marking differences each vertex supplies one copy per sibling type, and only the total sum can be lost for $m\ge2$. Both $K_m$ and the required total sum lie in $B_{m+1}$ by reversal and the radial calculation. This proves (2) and (3), using the exponent assertion of maximal fixed-distance rank.
+
+This determines adjacent intersections before adjoining divisions of the mixed lattice. It does not assert that the simultaneous saturation quotient at arbitrary many distances is elementary.
