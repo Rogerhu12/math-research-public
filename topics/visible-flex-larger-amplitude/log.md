@@ -565,3 +565,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1813. A resolved world-coordinate audit confirms the physical reference identity and identifies the coarse normal comparator that stopped the unused full-metric fit.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1820. The fixed balanced physical pair gained a positive-width exact moving waist, simultaneous isometric caps, and a whole embedded angular-metric motion by radial-graph arclength normalization.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1859. Actual axes at the two labelled saddle and belt mirrors fixed both signs of spherical transport and gave a quantitative Cartesian correction from curvature mass.

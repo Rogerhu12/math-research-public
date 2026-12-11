@@ -338,3 +338,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1813](results/R1813-a-physical-reference-survives-the-latitude-clock-while-a-coarse-normal-audit-fails.md) preserves the actual closed reference under the new latitude clock and records the aborted native preflight with no optimization spent. Thirty world-coordinate jet records correct its coarse normal comparison, identify the unresolved thin angular feature, and retain the exact physical source for the full-metric continuation.
 
 - [R1820](results/R1820-a-closed-motion-of-the-fixed-balanced-pair-with-three-quantitative-isometric-patches.md) The fixed balanced unequal-volume endpoints have a closed embedded angular-metric motion with three exact-metric patches and quantitative two-sided surface-normal balls on their union.
+
+- [R1859](results/R1859-curvature-error-controls-the-actual-shoulder-return-and-two-cartesian-gram-rows.md) proves automatic exact return to both genuine poses, two world Gram bounds for nonzero radial curvature error, and a two-jet collar correction with explicit first-form control.
