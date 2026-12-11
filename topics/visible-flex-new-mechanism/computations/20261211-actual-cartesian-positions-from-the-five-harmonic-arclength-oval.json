@@ -98,7 +98,7 @@
       "focus": 0.969
     }
   ],
-  "continuation": "Linearly join both physical disks in unmarked body coordinates, over all space and time. Take the material quarter-turn at the running time only after forming the interpolant. Use interval polar jets and a single 0.299 tube for the full path.",
+  "continuation": "Linearly join both physical disks in unmarked body coordinates, over all space and time. Take the material quarter-turn at the running time only after forming the interpolant. Use interval polar jets and a single 0.299 tube for the full path. Pass both radial endpoints into every inclusion test.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
