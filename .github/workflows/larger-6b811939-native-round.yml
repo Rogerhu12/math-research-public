@@ -1,0 +1,213 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-411]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-411
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          head=pull()
+          hp,rp,lp=[topic+p for p in ('HANDOFF.md','results.md','log.md')]
+          p=topic+'results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md'
+          for _ in range(10):
+              if rev(p):break
+              time.sleep(4);head=pull()
+          h,r,l,s=map(read,[hp,rp,lp,p])
+          assert s.strip()=="# R2070. Exact angular projection across the poles and an isometric thick moving waist\n\nApply the construction below to the actual [R2046](R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md) sphere $P_t$ with the [R2050](R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md) bound. It yields a strongly spatially $C^2$ movie $X_t$ on the same closed material domain. The following properties hold simultaneously.\n\n* $X_0=P_0$. At every latitude the angular coefficient equals the original **initial** one. At both poles and on the waist the entire first form equals the initial form.\n* $D_0<3.314$, the material displacement exceeds $.66428$, and the image displacement exceeds $.136$.\n* The planar waist has reach at least $.33185$ throughout and retains its original tangent directions. It can separately be continued to an exactly isometric belt of total width $.14$ with the same reach.\n\nThe assertions on the full domain concern maps. Regularity away from the waist and poles, injectivity, full reach and the two other metric entries away from those sets require further work. The belt below has boundary. In particular this gives a nonlinear alternative to the two bounded-rank obstructions in [R2066](R2066-bounded-separation-rank-freezes-the-marked-planar-waist.md) without resolving the whole closure.\n\n## Normalize the derivative, not the angular material coordinate\n\nUse the northern shoulder $x$ and physical disk radius $r$ of R2046. Write $v_t=|P_{t,q}|$. Given a nonzero vector $A$ on each open latitude, set\n$$\n                 X_{t,q}=v_0 A/|A|.                              \\tag{1}\n$$\nTake the unique periodic primitive with a specified angular mean. Start with $A=P_{t,q}$ and the mean of $P_t$. Only the two neighborhoods below need modifications. All fields on the right of (1) have horizontally antiperiodic components under $q\\mapsto q+\\pi$ and an odd vertical component under $q\\mapsto-q$. Thus the primitive always exists. The mean has only a vertical component. On the common seam and the ordinary cell boundaries the matching radial two-jets match also after any number of angular differentiations. The two chain rules are preserved by (1) and by taking the primitive.\n\n## First jet at the waist\n\nAt $x=0$, $P_t$ is horizontal and $P_{t,x}=H_t(q)e_z$. Use $h(x)$ equal to $x$ near zero and smoothly cut off strictly before shoulder knot 1. Change $A$ by adding\n$$\n      h(x)e_z\\left(\\frac{v_t(0,q)}{v_0(0,q)}H_0'(q)-H_t'(q)\\right).\n$$\nChange the prescribed mean by adding $h(x)e_z$ times the mean of $H_0-H_t$. These choices can be made with common support for all times. Indeed the horizontal part of $P_{t,q}$ has positive minimum norm on the compact waist, hence stays nonzero in a uniform collar. Only vertical entries are changed there.\n\nAt zero the derivative $A_x$ is vertical. Differentiation of the scalar multiplier in (1) contributes zero since both the initial and moving angular vectors there are horizontal and both radial derivatives vertical. Hence $X_{t,xq}=H'_0 e_z$, and the mean fixes $X_{t,x}=H_0e_z$. This proves the full metric assertion there. Reflection through the waist plane gives the south. Horizontal first derivatives vanish in the transverse direction and vertical values and transverse second derivatives vanish at the waist, by the same parities as for $P_t$ and the odd local choice of $h$. Thus this is a $C^2$ gluing.\n\n## The polar correction\n\nIn the Cartesian disk coordinates the derivative at the center has columns $a_te_x,b_te_y$ by the two mirrors and the horizontal half-turn. Both coefficients stay nonzero by immersion of $P_t$. Choose a smooth radial cutoff $\\chi$ equal to one near zero and zero beyond half the disk radius. Replace $A$ there by\n$$\n  \\operatorname{diag}\\big(1+\\chi(a_0/a_t-1),\\\n                 1+\\chi(b_0/b_t-1),1\\big)P_{t,q}.\n$$\nThe factors are positive. The modified horizontal component is $r(-a_0\\sin q,b_0\\cos q)+O(r^3)$ near zero. The vertical component begins at order two. Thus $v_0/|A|=1+O(r^2)$ and the coefficient of $r$ in $|A|$ is bounded below. After angular integration the linear term is the prescribed initial one and the quadratic term is exactly the original moving vertical quadratic, including its mean. All remainders are $O(r^3)$ with the corresponding derivative bounds $O(r^{3-i})$ after $i\\le2$ radial and up to two angular derivatives. Indeed the original central cell has finite powers and harmonics, and division after removing $r$ has a uniformly positive denominator. In Cartesian coordinates this proves the claimed joint $C^2$ extension with continuous time dependence. Without matching the linear part first, a direction-dependent factor at order zero could destroy differentiability.\n\nAll amendments vanish at time zero. Both the adjusted directions and the angular primitive therefore give the original initial sphere, with no relabeling.\n\n## Macroscopic estimates\n\nBy R2050,\n$$\n            |v_t-v_0|<.000131v_0\n$$\naway from the poles. Let $\\ell$ be the initial waist length. Its reach in the plane is at least $\\rho=.33185$ by reflection. The planar tube area argument of R2066 with the initial radius bound gives\n$$\n             2\\rho\\ell\\le\\pi(1.657+\\rho)^2,\\qquad \\ell<18.74.\n$$\nThe substitution at the waist changes the derivative by less than $.000131v_0$ and the position by less than $.000131\\ell/4<.00062$. Indeed opposite waist points are negatives and either half of the initial waist has length $\\ell/2$. R2046 gives the material bound $.6649-.00062$ by the same two labels.\n\nAt shoulder knot 98 neither cutoff acts. Each scalar unit projection of the initial position is a trigonometric polynomial of order at most 14 and sup norm below 1.657. Hence $v_0\\le14(1.657)$ by the trigonometric Bernstein inequality applied in the derivative direction. The mean-zero position correction has norm at most\n$$\n         \\pi(.000131)14(1.657)<.00956\n$$\nby integrating to any angle along the shorter arc and averaging over the other angle. The northern point and its southern antipode therefore give half a final diameter greater than $1.8027-.00956$. Subtracting the initial radius bound proves the full image assertion over every Euclidean registration.\n\n## The waist as an actual thick object\n\nIts tangent direction has not changed. The waist curve is a geodesic of the original sphere by reflection, hence its original curvature is bounded by 3.013. After (1) its curvature is bounded by $3.013\\sqrt{1.000260}<1/\\rho$. Its original outward planar normal $N$ is the surface normal there. The positive support margin in R2046 is greater than .0214 after subtracting $\\rho$, since the weight matrix acts identically on horizontal vectors and the R2034 test bounds the actual support surplus from below. Thus $N\\cdot X_t>\\rho$ at the waist.\n\nFor completeness all offsets $X_t+sN$ there, $|s|\\le\\rho$, have positive support and nonzero tangent with unchanged orientation. Their polar angle maps are covering maps of degree one by continuity from the original initial embedded waist. At fixed polar angle the radial distance increases with $s$, with derivative the reciprocal of the dot product of the outward normal and radial unit vector. Thus the entire signed strip is injective and the reach bound follows.\n\nExtrude this corrected curve in the vertical direction over $[-.07,.07]$. Nearest points in the product are determined separately in each factor. This gives the same reach bound and exactly the metric $v_0(0,q)^2dq^2+dz^2$. The initial product diameter is below $\\sqrt{3.314^2+.14^2}<3.317$, so both normalized hard bounds hold. Even the product images cannot all be congruent. A rigid congruence maps the two boundary components to the two boundary components, hence would make all the planar curves congruent. Their symmetry centers are unique. For a noncircular initial curve its orthogonal symmetry group about that center is finite, since an infinite closed subgroup would contain all rotations. Only finitely many placements of its mirror axes on the two prescribed axes are then possible. The circle case also has constant radius. The continuous marked radius on the horizontal axis cannot vary under these alternatives, contrary to the strict endpoint difference."
+          stage(p,"# R2070. Exact angular projection across the poles and an isometric thick moving waist\n\n**Conditional theorem.** In addition to the chart regularity and the vertical mirror from [R2046](R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md), assume the horizontal half-turn of [R2042](R2042-a-half-turn-projection-of-the-full-rational-film.md) is an exact spatial symmetry at every latitude, with angular shift $\\pi$. Assume the same numerical bounds on this input as in R2046 and [R2050](R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md), specifically order at most 14, initial radius below 1.657, marked radii above 1.3671 and below .7022, final radius above 1.8027 at shoulder knot 98, the support, reach and curvature bounds used below, and relative operator error at most .000260. The construction yields a strongly spatially $C^2$ movie $X_t$ on the same closed material domain. The following properties hold simultaneously.\n\n* $X_0=P_0$. At every latitude the angular coefficient equals the original **initial** one. At both poles and on the waist the entire first form equals the initial form.\n* $D_0<3.314$, the material displacement exceeds $.66428$, and the image displacement exceeds $.136$.\n* The planar waist has reach at least $.33185$ throughout and retains its original tangent directions. It can separately be continued to an exactly isometric belt of total width $.14$ with the same reach.\n\n**Scope correction.** R2046 by itself imposes central inversion combined with an angular shift when crossing the waist. That does not impose the extra spatial rotation used here. The earlier application of this theorem to that particular state is withdrawn. The R2046 tube and R2050 operator proofs used only the vertical mirror and the extension to the southern half. An actual input to this theorem must be checked separately.\n\nThe assertions on the full domain concern maps. Regularity away from the waist and poles, injectivity, full reach and the two other metric entries away from those sets require further work. The belt below has boundary. In particular this gives a nonlinear alternative to the two bounded-rank obstructions in [R2066](R2066-bounded-separation-rank-freezes-the-marked-planar-waist.md) without resolving the whole closure.\n\n## Normalize the derivative, not the angular material coordinate\n\nUse the northern shoulder $x$ and physical disk radius $r$ of R2046. Write $v_t=|P_{t,q}|$. Given a nonzero vector $A$ on each open latitude, set\n$$\n                 X_{t,q}=v_0 A/|A|.                              \\tag{1}\n$$\nTake the unique periodic primitive with a specified angular mean. Start with $A=P_{t,q}$ and the mean of $P_t$. Only the two neighborhoods below need modifications. All fields on the right of (1) have horizontally antiperiodic components under $q\\mapsto q+\\pi$ and an odd vertical component under $q\\mapsto-q$. Thus the primitive always exists. The mean has only a vertical component. On the common seam and the ordinary cell boundaries the matching radial two-jets match also after any number of angular differentiations. The two chain rules are preserved by (1) and by taking the primitive.\n\n## First jet at the waist\n\nAt $x=0$, $P_t$ is horizontal and $P_{t,x}=H_t(q)e_z$. Use $h(x)$ equal to $x$ near zero and smoothly cut off strictly before shoulder knot 1. Change $A$ by adding\n$$\n      h(x)e_z\\left(\\frac{v_t(0,q)}{v_0(0,q)}H_0'(q)-H_t'(q)\\right).\n$$\nChange the prescribed mean by adding $h(x)e_z$ times the mean of $H_0-H_t$. These choices can be made with common support for all times. Indeed the horizontal part of $P_{t,q}$ has positive minimum norm on the compact waist, hence stays nonzero in a uniform collar. Only vertical entries are changed there.\n\nAt zero the derivative $A_x$ is vertical. Differentiation of the scalar multiplier in (1) contributes zero since both the initial and moving angular vectors there are horizontal and both radial derivatives vertical. Hence $X_{t,xq}=H'_0 e_z$, and the mean fixes $X_{t,x}=H_0e_z$. This proves the full metric assertion there. Reflection through the waist plane gives the south. Horizontal first derivatives vanish in the transverse direction and vertical values and transverse second derivatives vanish at the waist, by the same parities as for $P_t$ and the odd local choice of $h$. Thus this is a $C^2$ gluing.\n\n## The polar correction\n\nIn the Cartesian disk coordinates the derivative at the center has columns $a_te_x,b_te_y$ by the two mirrors and the horizontal half-turn. Both coefficients stay nonzero by immersion of $P_t$. Choose a smooth radial cutoff $\\chi$ equal to one near zero and zero beyond half the disk radius. Replace $A$ there by\n$$\n  \\operatorname{diag}\\big(1+\\chi(a_0/a_t-1),\\\n                 1+\\chi(b_0/b_t-1),1\\big)P_{t,q}.\n$$\nThe factors are positive. The modified horizontal component is $r(-a_0\\sin q,b_0\\cos q)+O(r^3)$ near zero. The vertical component begins at order two. Thus $v_0/|A|=1+O(r^2)$ and the coefficient of $r$ in $|A|$ is bounded below. After angular integration the linear term is the prescribed initial one and the quadratic term is exactly the original moving vertical quadratic, including its mean. All remainders are $O(r^3)$ with the corresponding derivative bounds $O(r^{3-i})$ after $i\\le2$ radial and up to two angular derivatives. Indeed the original central cell has finite powers and harmonics, and division after removing $r$ has a uniformly positive denominator. In Cartesian coordinates this proves the claimed joint $C^2$ extension with continuous time dependence. Without matching the linear part first, a direction-dependent factor at order zero could destroy differentiability.\n\nAll amendments vanish at time zero. Both the adjusted directions and the angular primitive therefore give the original initial sphere, with no relabeling.\n\n## Macroscopic estimates\n\nBy the assumed operator estimate,\n$$\n            |v_t-v_0|<.000131v_0\n$$\naway from the poles. Let $\\ell$ be the initial waist length. Its reach in the plane is at least $\\rho=.33185$ by reflection. The planar tube area argument of R2066 with the initial radius bound gives\n$$\n             2\\rho\\ell\\le\\pi(1.657+\\rho)^2,\\qquad \\ell<18.74.\n$$\nThe substitution at the waist changes the derivative by less than $.000131v_0$ and the position by less than $.000131\\ell/4<.00062$. Indeed opposite waist points are negatives and either half of the initial waist has length $\\ell/2$. The two assumed marked radii give the material bound $.6649-.00062$ by the same two labels.\n\nAt shoulder knot 98 neither cutoff acts. Each scalar unit projection of the initial position is a trigonometric polynomial of order at most 14 and sup norm below 1.657. Hence $v_0\\le14(1.657)$ by the trigonometric Bernstein inequality applied in the derivative direction. The mean-zero position correction has norm at most\n$$\n         \\pi(.000131)14(1.657)<.00956\n$$\nby integrating to any angle along the shorter arc and averaging over the other angle. The northern point and its southern antipode therefore give half a final diameter greater than $1.8027-.00956$. Subtracting the initial radius bound proves the full image assertion over every Euclidean registration.\n\n## The waist as an actual thick object\n\nIts tangent direction has not changed. The waist curve is a geodesic of the original sphere by reflection, hence its original curvature is bounded by 3.013. After (1) its curvature is bounded by $3.013\\sqrt{1.000260}<1/\\rho$. Its original outward planar normal $N$ is the surface normal there. The assumed positive support margin as in R2046 is greater than .0214 after subtracting $\\rho$, since the weight matrix acts identically on horizontal vectors and the R2034 test bounds the actual support surplus from below. Thus $N\\cdot X_t>\\rho$ at the waist.\n\nFor completeness all offsets $X_t+sN$ there, $|s|\\le\\rho$, have positive support and nonzero tangent with unchanged orientation. Their polar angle maps are covering maps of degree one by continuity from the original initial embedded waist. At fixed polar angle the radial distance increases with $s$, with derivative the reciprocal of the dot product of the outward normal and radial unit vector. Thus the entire signed strip is injective and the reach bound follows.\n\nExtrude this corrected curve in the vertical direction over $[-.07,.07]$. Nearest points in the product are determined separately in each factor. This gives the same reach bound and exactly the metric $v_0(0,q)^2dq^2+dz^2$. The initial product diameter is below $\\sqrt{3.314^2+.14^2}<3.317$, so both normalized hard bounds hold. Even the product images cannot all be congruent. A rigid congruence maps the two boundary components to the two boundary components, hence would make all the planar curves congruent. Their symmetry centers are unique. For a noncircular initial curve its orthogonal symmetry group about that center is finite, since an infinite closed subgroup would contain all rotations. Only finitely many placements of its mirror axes on the two prescribed axes are then possible. The circle case also has constant radius. The continuous marked radius on the horizontal axis cannot vary under these alternatives, contrary to the strict endpoint difference.\n")
+          before="[R2070](results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md) An exact angular projection on the closed material domain keeps both displacements, full metric at poles and waist, and a thick exactly isometric belt. The rest of the full immersion and metric remain open."
+          after="[R2070](results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md) Conditional angular projection with the extra spatial half-turn. The original application to the unprojected R2046 is withdrawn. Verify the geometry on a symmetric input independently."
+          assert before in r
+          stage(hp,re.sub(r'Latest README comparison: .*','Latest README comparison: '+head,h.replace(before,after)))
+          stage(rp,r.replace(before,after))
+          stage(lp,l.rstrip()+'\n\n'+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+' Astra-larger-6b811939-20261207 R2070 correction. The angular primitive needs a separate spatial half-turn. Withdrawal of the application to R2046 supersedes the previous entry. R2046 and R2050 themselves use reflection in the vertical plane plus central extension. Continue from the separately projected higher-degree state.\n')
+          git('commit','-m','Correct R2070 to require the independent spatial half-turn')
+          check_size()
+          while not push(work,'main'):
+              head=pull()
+              stage(hp,re.sub(r'Latest README comparison: .*','Latest README comparison: '+head,read(hp)))
+              git('commit','--amend','--no-edit');check_size()
+          print('PUBLISHED CORRECTION',git('rev-parse','HEAD'))
+          
+          local_data={}
+          for v in json.loads(r'''[]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
