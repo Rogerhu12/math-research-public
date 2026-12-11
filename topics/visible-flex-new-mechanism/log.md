@@ -379,3 +379,5 @@
 - 2026-12-11 23:44:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[反足空间腰真整盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-nonplanar-geodesic-on-the-complete-northern-disk) 三阶腰倾.02时中盘谱.0008951，初盘.016时谱.005015且焦1.02474，尚欠全程。 保留全谐空间，调整参考中盘。
 
 - 2026-12-11 23:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 证明与数值。[两张不同闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#real-first-variations-improve-the-ten-step-quartic-tube)各严证全时reach≥.0995D₀。另一支六个物形和材图步的65钟相对中心谱降至.25864015，双号及像差严过；其全管只余最后八分之一。[奇Gauss支持](results/R940-an-odd-gauss-support-can-move-a-closed-spherical-world-on-its-exact-area-and-total-mean-curvature-level-while-keeping-every-width.md)沿精确面积球面改变真实位置，保总均曲率及每个方向的宽度，可与底层改Gauss图的物理方向联动。
+
+- 2026-12-11 23:55:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一次四元数场刚性](results/R940-one-moving-conjugate-pole-pair-in-a-material-rotation-field-cannot-bend-a-closed-immersion.md) 时极点随材料变也只给刚动，含切轴与零轴。改用多极点或直接物理插值。限流后已恢复双仓工作。 继续多极点或直接实物全时求解。

@@ -452,3 +452,5 @@
 - R940 已证明 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。
 
 - [Hu 初帽有向曲率分布给出支撑位置的纬圈通量](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-fixed-distribution-of-positive-gaussian-curvature-gives-a-support-flux-test)。5,386,395 个实胞上，曲率至少 4 的正定 Gauss 量小于 .003607446；强迫内部法向面积 .14 时，逆形算子迹的积分至少 .17763601371342。整帽竖剪将独网正签推至 .763192，仍有严格高度和厚度欠量。
+
+- R940 已证明 [一次四元数场刚性](results/R940-one-moving-conjugate-pole-pair-in-a-material-rotation-field-cannot-bend-a-closed-immersion.md) 时极点随材料变也只给刚动，含切轴与零轴。改用多极点或直接物理插值。限流后已恢复双仓工作。
