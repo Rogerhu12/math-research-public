@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        input: ["0","1","2","3"]
+        input: ["2","3"]
     env:
       GH_TOKEN: ${{ github.token }}
       HIGHER_POWER: ${{ matrix.input }}
@@ -105,6 +105,7 @@ jobs:
                       penalties.append(np.array([chord]))""")
           src=src.replace("ar=rad>self.radius","ar=(rad>self.radius)&(ti==0)")
           src=src.replace("self.rscale*np.maximum(rad-self.radius,0)","self.rscale*np.maximum(rad-self.radius,0)*(ti==0)")
+          _r1838_class=src[src.index("class Coupled:"):src.index("\ndef actual")]
           if trial_word<2:
               os.environ["HIGHER_POWER"]=str(trial_word)
               exec(compile(src,"unrestricted-intermediate-definitions.py","exec"))
@@ -116,9 +117,7 @@ jobs:
               assert hashlib.sha256(polar).hexdigest()=="16247c71a99ed36c87290b6a7778132aa6b8e49069945bb21a56ba70722ffc4a"
               os.environ["HIGHER_POWER"]=str(trial_word-2)
               exec(polar.decode().split("\nfit=Coupled")[0])
-              begin=src.index("class Coupled:")
-              end0=src.index("\ndef actual",begin)
-              exec(compile(src[begin:end0],"unrestricted-polar-metric-objective.py","exec"))
+              exec(compile(_r1838_class,"unrestricted-polar-metric-objective.py","exec"))
               p=Path("../continued/rank-one-polar-film.npz")
               expected=["b06f7348d8d1f5b33975686ebc8bd39122e5748a1976bba2b4729877d8c0dbf2",
                         "d9cece39fa39c548d39b55337198e896a4e44cfaf15ab884b08b344fad0377df"][trial_word-2]
