@@ -60,3 +60,59 @@ The independent grid has 23,100 sites. Columns one and two after the label are p
 |w1|0.054292291|0.055237670|0.0031387935|1.2092633|
 
 The actual quadratic in the coefficients recovers the neighboring pose at $s=1/18$ but has a focal sample above 1.071 at $s=.02$. This does not contradict the tube for the motion affine in **positions**. Replacing just this even acceleration by its least-squares projection drops the second coefficient from .7922 to .1332 while the focal ratio at the neighboring time goes above 1.70. For weight .1 the first coefficient peaks at $v=.1569208$, and the second also peaks on this latitude. The lower second-order price does not suffice for the physical tube. This motivates the next fits in which the center itself varies with all the controls and the focal derivatives enter their common preconditioner. No infimum over all smooth center deformations is claimed.
+
+## Elastic preconditioning of the unchanged central disk
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/a416e6c232c73b2a9f4a7be635eac2007bad50e3/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a416e6c232c73b2a9f4a7be635eac2007bad50e3/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48885765496. Use the same 37-control starting file and central form as the [proved straight motion](../results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md). The full nonlinear price is evaluated on the actual position chords. In each of the 18 free fields factor the regularized normal matrix of the first variation of the three Gram entries. Use its inverse triangular factor as the variable transformation. This run holds all waist and pole data fixed. Both stages use 32,886 unknowns.
+
+archive 16573839902 SHA-256 6fbe4a1c917f22a9750773f707457cf46141f8b1454f237a1be1063123c60c5d. half-0.npz SHA-256 384c2b4abd4c7acf9f49393d24981e8f79cd1a80abefa6bfa37398266c438027, half-1.npz SHA-256 2c9bffa94ac7f6135de3bdebb0cc38c0f3ad2e19dacd41602fb1e90896437943. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|345|0.00712903676|0.982239784|0.187320089|1.49221581|
+|2|475|0.00591999713|0.977141227|0.187431823|1.49219455|
+|3|410|0.00628927574|0.981645985|0.189081778|1.49216104|
+|4|430|0.00547875429|0.981428955|0.188849964|1.49226734|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|145|0.00591031691|0.00000000, 0.0347740000, 0.00000000|1.01272714|1.49221180|0.898814060|0.894212120|
+|1|145|0.00546309880|0.00000000, 0.0347740000, 0.00000000|1.01514447|1.49225999|0.898814060|0.894212120|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.00293600000, 0.0952543093, 0.166666667)$. The minimum divided vertical speed is 0.0853740712, the minimum divided area is 0.914416193 and the minimum sampled cylinder margin is 0.187611192. The worst focal sample is above one at radius .2984, and the sampled initial radius also exceeds five times that tube radius. Neither test is transferred from the input proof.
+
+
+## Releasing the waist and pole variables at fixed center
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/25312e49c69b02c046c18b6d880963ce55140d6f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/25312e49c69b02c046c18b6d880963ce55140d6f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48887105264. Start again from the same input. Add all eight waist coefficients, pole height and log principal curvature to every free block, so there are 33,066 unknowns. Differentiate the arclength primitive as well as the turning rate, its normal acceleration and the polar two-jet. Use a block Cholesky factor including these columns. Only the variable poses change. The central metric stays fixed. Across four changes of price, the worst of the best directional derivative checks is below $5.6\cdot10^{-9}$.
+
+Input annulus/half-1.npz SHA-256 df785c2ca8347dd805369d9bdc535fc63919d32936eb0d10131c2c38964468c0 from archive 16573706414 SHA-256 fbc39fba492499f8bc633e49913ee0488f942fdebbf482255698902af13a2aa1. archive 16575715758 SHA-256 00d88a03c861b107dfcc8088794417e22ca0db66ae84c04c8d26d23fdf4742c5. half-0.npz SHA-256 fc549adeff4c0eb75ac69f94bd5b070b02e71c2fa4c327613498d06467e0c3c8, half-1.npz SHA-256 948b227edd4d499f06328608a8f7dfef15378b783dbf426a8cf35b977634a749. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|380|0.00719522094|0.979742348|0.179449732|1.49182412|
+|2|571|0.00558264558|0.980837707|0.179693200|1.49174877|
+|3|610|0.00583905201|0.978022678|0.175722853|1.49189775|
+|4|591|0.00487517754|0.979540464|0.175892742|1.49190653|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|145|0.00558173083|0.236111111, 0.164472400, 0.156256108|1.07649651|1.49176003|0.897995713|0.886762995|
+|1|145|0.00484838325|0.00000000, 0.0347740000, 0.00000000|0.994422986|1.49196120|0.898230645|0.886324647|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0623422850, 1.30003984, 1.00000000)$. The minimum divided vertical speed is 0.0843543092, the minimum divided area is 0.913219714 and the minimum sampled cylinder margin is 0.175331212. On this grid alone the pair-of-times relative lower price is .00451082808 at $v=.158074$, $\phi=1.40679299$, and the pointwise minimax price with a free comparison is bracketed numerically by .00451254712 and .00451256713 over the grid. Thus changing just the comparison while keeping these physical maps and registration has little room on this grid. The discrepancy at $t=0$ still peaks on the axis near $v=.035$.
+
+### Independent chord tests resolving the shoulder
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/29ba906ee508afde9a9b617b5cc870ccbb58847d/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/29ba906ee508afde9a9b617b5cc870ccbb58847d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48891898853 tests the second saved field at the slightly larger radius .29865. The physical segments themselves are unchanged. Use five equal pieces for the middle Bernstein controls. archive 16578536144 SHA-256 ea4f646450bacb35f02603fa887fc599a074b730d165fc846f028e107b5c5fbb, pose-0.json SHA-256 8f018d8da55f21d817995bfffa7bff802f8f3f492dedb47494b8e013356323c5, pose-1.json SHA-256 799d66b86107ed0f0956bc69c83d7fc79db46e5dec13f941badfed037a9a4255.
+
+|angular cells|radial offsets per knot span|sampled peak|worst lower control deficit|focal ratio|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|237|14|.004875591|.004868454|.99971212|1.49196853|
+|315|19|.004873410|.004868544|1.00065644|1.49196910|
+
+The second grid finds a focal excess at $t=0,v=.06113251737,\phi=.2661427643$. This is for the trial .29865. Reducing the trial to one fifth of the sampled radius would leave a fractional focal margin below .00021 there. A successful cover at the radius required by the diameter cannot be inferred from these samples. The next fixed-center correction therefore includes both shoulder sites and a margin on normal curvature.

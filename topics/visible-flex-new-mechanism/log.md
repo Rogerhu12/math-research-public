@@ -578,3 +578,5 @@
 - 2026-12-11 22:44:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [腰线最优分段与整时多项式](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 37控原末姿框，1ppm需等速结点原靶≥496段，任靶自由中速≥351段。匀角9控整时腰线<4.897e−9，15控<4.983e−18；内盘仍待解。
 
 - 2026-12-11 22:46:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[原中盘奇偶响应](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-two-center-equations-in-actual-disk-coordinates) 904奇933偶，投影邻盘二阶峰.7922→.1332却使邻时焦比>1.70。改联解中盘及各姿态曲率。
+
+- 2026-12-11 22:47:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定中心放开腰极](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#releasing-the-waist-and-pole-variables-at-fixed-center) 33066元，145钟峰.0048484；315角格约.0048734，试管.29865焦1.00066，须重修肩部。
