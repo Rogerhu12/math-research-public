@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 3d2b202cf0ccf262b9fedde6f54c83aa0a106695
+Latest README comparison: a104a94487a118136fdadd5582e5d2fa982a55e4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/febca7ef6a44d6f430d9642cbbbe6a7eda8fae51/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -55,3 +55,5 @@ Latest README comparison: 3d2b202cf0ccf262b9fedde6f54c83aa0a106695
 [R1794](results/R1794-eight-polar-limits-under-a-one-term-logarithmic-estimate.md) For R1751 and every tilted R1759 input, a single uniform inverse-logarithm second-form term with remainder little-o of log(ky)/(ky)^2 permits at most eight polar limits. None can connect the actual ends continuously. No second coefficient, differentiated remainder or angular cutoff is needed.
 
 [R1765](results/R1765-three-rolling-passages-between-two-rotating-annuli-on-one-smooth-closed-torus.md) builds a smooth closed torus with three isometric rolling passages joining two rigid annuli, actual reach above .270 and material discrepancy above .578 at initial diameter below 2.66. The full Gaussian curvature function is fixed. The remaining flat pieces still change metric, with a length obstruction on the outer connector.
+
+[R1798](results/R1798-a-moving-polar-disk-with-a-nonuniform-time-transition.md) On every R1759 and R1751 input a moving disk reaches the actual pole with both exact endpoint maps. A scale-dependent second harmonic and smoothed characteristic corrections give uniform three-entry error O(r²/(ky)⁴). The leading polar coefficient jumps in time while the family stays continuous in spatial C². The outer annulus and fixed-domain refinement are open.

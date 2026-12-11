@@ -439,3 +439,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1794. A characteristic compatibility identity leaves only eight possible leading polar tensors and obstructs regular inverse-logarithmic paths even at the balanced root.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1765. attains the geometric targets and fixed Gaussian curvature on a rolling torus. The flat transitions need one metric, and the outer geometry must change.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1798. Nonuniform rotation at the true pole gives moving C² disks with the original endpoints and full relative Gram error O(r²/(ky)⁴).
