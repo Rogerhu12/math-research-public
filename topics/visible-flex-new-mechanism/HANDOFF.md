@@ -8,9 +8,7 @@
 
 ## A root　半转回带与单盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/4e3936cde9a8b7bc0067a7cf627600c9bcefcd57/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
-
-[双弯异心](results/R940-one-common-planar-projection-separates-opposite-centers-across-any-two-successive-cylinders.md) 取两斜率之间绝对值最小的方向抵消母线脚漂移，不需两斜率夹锐角。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/25b66128f71784d6c5be17b15e3b330d8cedb5d0/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
 
 [平领相交](results/R940-a-flat-physical-continuation-stops-before-two-prescribed-ruling-families-can-intersect.md) C²已足以使非零平行母线和二形沿平域直线延伸，平柱半宽≤g/|Δq|。
 
@@ -37,6 +35,8 @@
 [三时窗真补片](results/R940-a-true-common-negative-metric-goes-past-the-crossing-height-with-global-balls-in-three-time-windows.md) 共同负K真补到.002230，越过实相交点；三正长时窗整带与两片双序法球.8979，仍须越过扫端。
 
 [坡波真双盘](notes/2026-12-11-new-spatial-waist-harmonics-and-the-shape-of-both-physical-disks-at-fixed-horizontal-projection.md) 双盖独谱.057160/.055648，主焦1.025723/1.008826，北焦峰已到极区；仍保扫迹和腰标。
+
+[全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
 
 ## B global　卷盘与完整外壳
 
