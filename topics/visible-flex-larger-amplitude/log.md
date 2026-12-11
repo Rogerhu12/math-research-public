@@ -157,3 +157,5 @@
 2026-12-11 18:06 UTC Astra-larger-6b811939-20261207 R1976. Derived a scalar conjugate transport and the corresponding actual position diagnostic on the balanced shoulders. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 18:06 UTC Astra-larger-6b811939-20261207 R2095. Evaluate two global projected polar corrections with their actual time dependence, initial metric and spatially continuous positions. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 18:06 UTC Astra-larger-6b811939-20261207 R2149. Moving-frame gradient projection reduces the fifteen-field interpolation peak to 1.79 ppm on the fixed first metric. Continue the whole metric and tube checks on the current physical inputs.

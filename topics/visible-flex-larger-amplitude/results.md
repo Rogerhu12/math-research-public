@@ -107,3 +107,5 @@
 - [R1976](results/R1976-a-scalar-conjugate-map-for-the-complete-balanced-shoulders.md) develops both actual endpoints and their neighborhoods from a scalar conjugate map with Gauss and one Codazzi equation exact.
 
 - [R2095](results/R2095-a-whole-sphere-gradient-projection-with-exact-time-degree.md) Two rational full-time gradient corrections on the same true initial metric improve sampled RMS, with separate 150-degree Gram time audits.
+
+- [R2149](results/R2149-moving-frame-transfer-of-fifteen-fitted-angular-fields.md) Projecting gradients transported in the physical frame across fifteen R2087 phases lowers the independent temporal peak from 18.55 to 1.79 ppm, still above tolerance.
