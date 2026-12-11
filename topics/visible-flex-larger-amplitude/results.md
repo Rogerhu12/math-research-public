@@ -125,3 +125,5 @@
 - [R1878](results/R1878-true-complete-graph-caps-from-the-balanced-latitude-through-the-pole.md) constructs actual strongly continuous embedded isometric disks from x=3.2 through the pole at the full balanced shear. The entire plane projection is a diffeomorphism onto a strictly convex domain. The rim now develops from the height equation.
 
 - [R1882](results/R1882-closed-angular-motion-retaining-both-full-developed-disks-and-the-waist.md) keeps the full R1878 polar disks, the true moving waist and the whole angular metric on one closed embedded sphere with both marked endpoints. The intervening meridian and mixed rows and the quantitative tube still need proof.
+
+- [R1886](results/R1886-one-scalar-conormal-condition-for-a-complete-elliptic-cap-and-its-shoulder.md) reduces full position, frame and two-jet matching to one scalar conormal condition on an open neighborhood of the complete graph caps. It gives the positive symmetric derivative in flux form and the corresponding first-order exact-metric shoulder system.
