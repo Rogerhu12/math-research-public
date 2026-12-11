@@ -43,7 +43,7 @@ jobs:
           gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16568397247/zip" > previous.zip
           echo '63a823e4f781154315de669a61865389b28ce5537a72b839d2c79933af14f304  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'mass-0.npz' > 'annulus/mass-0.npz'
-          echo '03de00cd2c5aed06e6543e6dc45bd4336b0507ef395e44fa61c2e9965a3ad4b0  annulus/pair-1.npz' | sha256sum -c -
+          echo 'f581902ea8d5f33a649c4526866ac0cec77097ab132277917bd06696a5ab96a9  annulus/mass-0.npz' | sha256sum -c -
       - name: Pull back both physical directions after a latitude and ray transport
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
