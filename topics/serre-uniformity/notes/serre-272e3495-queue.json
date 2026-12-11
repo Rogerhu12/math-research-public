@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-an-actual-ordinary-class-group-subspace-of-finite-sha-from-a-nonzero-cm-projection",
+  "summary": "任一标准 CM 非挠投影迫该新形式的标准重数恰一并给出标准 Ш 有限，无需类数限制。2非Wieferich、p不歧、单二进位并有实际单位检测时，普通类群字符注入该有限 Ш；p除类数则所有整 CM 标准迹在实际格中 p 可除。",
+  "gap": "若能在 p 除类数时找到哪怕一条有非零常值核 Kummer 类的整数 CM 标准迹，就与实际单位矛盾。现未证明该原始性，须控制相应剩余投影。",
+  "more": "推进实际点的第二阶下降和不同辅助同源交换方格，同时继续真实极点总质量路线。",
+  "msg": "embed the moving class group in finite Sha under CM nonvanishing and force integral CM divisibility"
+ }
+]
