@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-291]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-291
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","7acc93f2d8b00986caf5b1e82e8b4009b867ee75","d06e6649460eb5b03e427e9f99a3bb37d4b63aca","Bound the entire waist to actual cap gap and check the rim barrier pairs"],["main",".github/workflows/larger-6b811939-frozen-four-turn-static-shoulder.yml","","642497a430998cac2f12ec4e0c5e25b5fb5981e2","Test the complete static shoulder in the four turn return"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1922,"message":"Differentiate accumulated angular closure in the physical principal curvature fit","entry":"[R1922](results/R1922-reconstructed-principal-curvatures-and-off-grid-material-defects.md) differentiates the integrated angular correction in both the actual curvature and its fit derivative. Four continued states improve both physical Gram rows but three violate 3.014 on independent grids. The low half-phase curvature peak is on the omitted mirror.","log":"All four physical-coordinate returns consumed 21, 21, 21, 25 accepted updates. Continue from those actual controls with oversampled curvature and maximum Gram penalties.","files":[{"path":"results/R1922-reconstructed-principal-curvatures-and-off-grid-material-defects.md","body":"# R1922. The reconstructed normal curvature peaks between angular or meridional nodes\n\n**Numerical failure.** Continue all four accepted end states of [R1910](R1910-physical-gram-errors-at-nontrivial-intermediate-waist-chords.md), on the same $b=.004$, $d=.00000294301450533$ shear and with the same chord rows. The aim is to constrain curvature after integrating the angular closure defect. A penalty on the original tensor at the sampling nodes by itself cannot certify such a bound.\n\n## Differentiating the reconstructed data\n\nWrite $H=P_x$ for the frame radial field, $V=vT$ and $R=V+vC$, where $C$ is the accumulated closure defect divided by $v$. Evaluate the two actual partials $H,R$ at the fit nodes. Form $H_x$ by the first derivative of the Chebyshev interpolant in $2x/X-1$. For $H_q,R_q$ on $q_j=\\pi(j+1/2)/n$, use the derivative of the interpolating cosine series of degrees $0,\\ldots,n-1$ for even components, and the sine series of degrees $1,\\ldots,n$ for odd components. The parity of $H$ is even, odd, even, that of $R$ is odd, even, odd. In particular $R_q$ includes the derivative of $vC$.\n\nNormalize $R\\times H$ to get $N$. With $U=(H,R)$, $I=U^TU$ and\n$$\n       II=\\begin{pmatrix}N\\cdot H_x&N\\cdot H_q\\\\\n                    N\\cdot H_q&N\\cdot R_q\\end{pmatrix},\n$$\nlet $\\kappa_+\\ge\\kappa_-$ be the principal values computed via the trace and determinant of $I^{-1}II$, flooring the squared root separation at $10^{-20}$. Append two RMS rows of weight $.064$,\n$$\n       y\\mapsto \\tfrac1{200}\\log(1+\\exp(200(y-2.944))),\n           \\qquad y=\\kappa_+,-\\kappa_- .\n$$\nDifferentiate the complete operations on both fields and all three derivatives with respect to the shoulder controls. The implementation discards derivatives of a node's penalty only if its maximum local derivative is at most $10^{-14}$. These are soft constraints, with no guarantee even at the nodes.\n\n## Four independent physical checks\n\nRun 48762209601 with WORD=0 and PART=waist. From the topic directory, `python scripts/r1922/source.py > coupled.py` generates the full program from [the source edit](../scripts/r1922/source.py) and [R1910](../scripts/r1910/material.py). Use the imports and dependency setup of R1910, SECTION 0 through 3 and the four R1910 archive hashes and counts embedded in the program. No parent updates are included in the new budgets. Fit grids in sections 0–2 use $40\\times60$ for the shoulder and $24\\times60$ for the disk, and section 3 uses $52\\times76$ and $30\\times76$. The independent field checks use $51\\times81$ and $29\\times81$, respectively $65\\times97$ and $37\\times97$. The check on positions instead redevelops the waist and integrates the meridian on $121\\times352$ (section 3 on $137\\times416$), differentiating the result in the full circle coordinate. All requested updates were accepted. Both normalized differential discrepancies at $2\\cdot10^{-7}$ are below $10^{-10}$ in each section.\n\n| Section | Phase | Regularization | Updates | Actual half chord | Mixed error | Angular error | Peak magnitude | Peak $(x,q)$ |\n|---|---|---|---|---|---|---|---|---|\n| 0 | 1/2 | .03 | 21 | 1.00001911 | .00111618 | .00088432 | 3.08295 | .43940, 3.14159 |\n| 1 | 1/8 | .018 | 21 | 1.24901425 | .00091224 | .00046291 | 3.02084 | .43940, 4.56959 |\n| 2 | 1/24 | .01 | 21 | 1.30434663 | .00047906 | .00021446 | 2.95438 | .46863, 4.71239 |\n| 3 | 1/2 | .004 | 25 | 1.00001893 | .00064955 | .00049753 | 3.05779 | .25947, 4.77280 |\n\nThe two intermediate Gram maxima decrease in every section compared with the parent. Both halfway surfaces and the one-eighth surface still violate 3.014 on this independent development. In particular the section 0 curvature maximum occurs on the mirror at $\\pi$, omitted by the half-shift samples. In section 3 the mixed, angular and curvature maxima are at three distinct positions, respectively near $(.82143,5.90559)$, $(1.19780,0)$ and $(.25947,4.77280)$. The independent disk equation error there reaches .18512 in magnitude. None of the four sections passes a complete metric check. These are separate intermediate returns with a representative material half chord, without a uniform time claim.\n\nUncommitted output archives by section with SHA256\n\n- 16511053441  8f90aaeaf9c083508860077490af7a183ccd1d34501a03e14082ec6925b32be8\n- 16511490810  6070f956eeff174fe5b2798dec84245ad93bf855ca6184aa47745624871484fc\n- 16510138946  33161343e51231b2d14e049df7496ea3f5c8a125036cfe693e782f99de57c628\n- 16511795575  6e08b5fc3e7d3f1096f714c7a3be5aaf4da069b455e1748df13c443126d9949b\n"},{"path":"scripts/r1922/source.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r1910/material.py\"\nif base.name==\"material.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\na=src.split(\"\\n\")\nedit=[\n    [0,290],\n    \"def dh(y,g):return cartesian(y,g)[1]\\ndef actual_barrier(z,g):\\n    a,b,c,d,e=z.reshape(5,3)\\n    U=j.cross(b,a)\\n    J=j.dot(U,U)\\n    u=U/j.sqrt(J)\\n    k=j.dot(u,c);m=j.dot(u,d);n=j.dot(u,e)\\n    tr=(k*j.dot(b,b)+n*j.dot(a,a)-2*m*j.dot(a,b))/J\\n    delta=j.sqrt(j.maximum(tr*tr-4*(k*n-m*m)/J,1e-20))\\n    return jax.nn.softplus(200*j.array([.5*(tr+delta)-2.944,.5*(-tr+delta)-2.944]))/200\\nhfun,hJac=pairs(dh)\\nkp,kpD=pairs(actual_barrier)\\ndef angle_ops(q):\\n    n=len(q);m=np.arange(n);l=m+1\\n    Q=q[:,None]\\n    EC=-m*np.sin(m*Q)@np.linalg.inv(np.cos(m*Q))\\n    OC=l*np.cos(l*Q)@np.linalg.inv(np.sin(l*Q))\\n    return EC,OC\\ndef dq(a,W,odd):\\n    nc,n=W[0].shape\\n    shape=a.shape\\n    v=a.reshape(-1,n,3,int(a.size//(3*len(a))))\\n    z=np.empty_like(v)\\n    for k in range(3):\\n        z[:,:,k,:]=W[int(odd!=(k==1))]@v[:,:,k,:]\\n    return z.reshape(shape)\",\n    [289,303],\n    \"        self.Dx=np.stack([Chebyshev.basis(i).deriv()(signs)*2/X for i in range(nx)],axis=1)@np.linalg.inv(M)\\n        self.Dq=angle_ops(self.q)\",\n    [303,343],\n    \"        # The principal radii are constrained on the reconstruction, including the\\n        # derivatives of the accumulated closure correction.\\n        H=np.asarray(hfun(fields,G))\\n        R=np.asarray(waist(fields,G))+v[:,None]*C\\n        R2=np.column_stack([H,R,integrate_sum(self.Dx,H),dq(H,self.Dq,False),dq(R,self.Dq,True)])\\n        cost=np.asarray(kp(R2,G))\\n        if normal:\\n            ka=np.asarray(kpD(R2,G))\\n            active=np.max(np.abs(ka),axis=(1,2))>1e-14\\n            J=np.zeros((len(cost),2,self.nf))\\n            if np.any(active):\\n                dH=np.asarray(hJac(fields,G))@self.Z\\n                dR=np.asarray(waistD(fields,G))@self.Z+v[:,None,None]*dC\\n                z=ka[active]\\n                J[active]=z[:,:,:3]@dH[active]+z[:,:,3:6]@dR[active]\\n                J[active]+=z[:,:,6:9]@integrate_sum(self.Dx,dH)[active]\\n                J[active]+=z[:,:,9:12]@dq(dH,self.Dq,False)[active]\\n                J[active]+=z[:,:,12:15]@dq(dR,self.Dq,True)[active]\\n                del dH,dR\\n        term(cost,J,.064*self.scale[0],sl)\",\n    [343,436],\n    \"        peaks=[]\\n        for Dfield in [errors[:,:,1],errors[:,:,2],kap]:\\n            i,j0=np.unravel_index(np.argmax(abs(Dfield)),Dfield.shape)\\n            peaks.append([float(xx[i]),float(q[j0]),float(Dfield[i,j0])])\\n        output['mixedAngularCurvaturePeaks']=peaks\",\n    [436,449],\n    \"    reg=[.03,.018,.01,.004][index]\\n    radii=[float(np.linalg.norm(item[0][0,0])) for item in geometry(np.array([0.]),np.array([0.]))]\\n    mark=(1-phase)*radii[0]+phase*radii[1]\\n    cfg,fit,limit=(((19,18,17,9,1),(40,60,24,1),21) if index!=3 else ((27,24,21,11,1),(52,76,30,1),25))\",\n    [453,457],\n    \"    which,sha,paid=[[16510901521,\\\"e9894492a6e7f35d38f63b13595d533e5b7a3e135e53c73ac9eea80d2ee34975\\\",30],[16510702387,\\\"ed1f42a50a51c713567760c3958cb077c74472f4f8a632ed193c6fa8c9d5a413\\\",30],[16509821835,\\\"c72269e81b4998e85c4a74c652c32f033a75c1f540824034460a875e70a4a5df\\\",30],[16509747001,\\\"74ba46d446d4cdc6661387fbbc7c3ac049001b90a4336b67d85e176187e721ec\\\",28]][index]\",\n    [458,474],\n    \"    pin0=integrated(z,cfg,103,288,[phase])[0]\\n    print('PRIOR_FORCED_CHORD',json.dumps(pin0),flush=True)\",\n    [476,481],\n    \"    damping=.000001;history=[]\",\n    [482,528],\n    \"    grid=(121,352) if index!=3 else (137,416)\\n    cart=integrated(z,cfg,*grid,np.array([0.,phase,1.]))\\n    for label,field in [('physicalMixed',1),('physicalAngle',2)]:\\n        print('RECONSTRUCTED_PEAK',label,cart[1]['gram'][field])\",\n    [530,537]\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
