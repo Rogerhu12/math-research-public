@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c5ce2f1265fc65abf116625b0bbffbb256011121
+最近读过的提交：f43422e6d087e89347f30e177e3838fce3d54571
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,6 +27,6 @@
 
 ## 新增数学结论
 
-### R2146：A Hasse norm obstruction over the rational numbers for both splitting types
+### R2147：The characteristic-p curvature and the exact étale spectral cover of the ordinary theta differential equation
 
-对每个充分大的两型素数，原通常 Sha[p] 只要非零，就在固定有理数域上强制一个巨大 Hasse 范数缺陷：惰性下界 c(25/6)^{2(p−1)}、普通下界 c(25/6)^{p−1}，各减 O(p²)。以全有理 Galois 补群共同不动点的正规闭包、任意微小代价的整词扭关系及 Bahturin–Linchenko–Zaicev 和 Zelmanov 两个 Lie 定理证明全部所需关系在全补群不变部分。该缺陷等于一个纯 p 幂次数非正规域的整个范数缺陷，每类可在任意指定的补群提升 Frobenius 共轭类中由一个有理素数表示。在每个实际补群 Frobenius 共轭类中，所有 Hasse 范数缺陷类精确等分布；任意有限组不同原素数的支配域在 CM 域上线性无交，给出单一非正规纯互素次数合成域上的直积与精确乘积密度。[完整证明](results/R2146-a-hasse-norm-obstruction-over-the-rational-numbers-for-both-splitting-types.md)。
+计算普遍向量扩张上原一导方程的完整模 p 曲率，分别核实水平场的 D^{p−1}g=Ag 与联络 h^p−Ah+D^{p−2}g 修正。所得不可约谱覆盖恰是 étale CM 同源 V，全部简单留数等于 e·a，各纤维分支皆真实出现；由同一式恢复归一化的 Cartier 投影，并在谱因子外给任意精度的有理延拓。在特征零水平仿射微分 Galois 群为完整仿射群，所有纤维导数在基函数域上仍线性无关。[完整证明](results/R2147-the-characteristic-p-curvature-and-the-exact-etale-spectral-cover-of-the-ordinary-theta-differential-equation.md)。
