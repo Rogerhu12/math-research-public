@@ -472,3 +472,5 @@
 - [新三积分九条闭球真延拓](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#nine-positive-gauss-mass-continuations-with-freely-chosen-mark-trajectories)。同改真实曲面与标径，17时同正曲率质量、面积、总均曲率的三个整球采样法管与两材签皆过；第一物全三Gram谱.0720至12.2165，需续改物。
 
 - R940 已证明 [五频弧长新腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 全时平面管>.32059，保腰钟的任意整补两号>.90403715；若有中央反演、水平镜且腰处严格鞍，另全相异像。
+
+- [三真实积分等值上的物形与材钟联合步](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#changing-the-physical-shapes-and-the-positive-coordinate-maps-on-the-same-three-integral-level)。12+10实步保两签，17时独立谱降至[.131419,7.362244]，中间法管充分半径仅.72660，后继需全段真焦/支撑。
