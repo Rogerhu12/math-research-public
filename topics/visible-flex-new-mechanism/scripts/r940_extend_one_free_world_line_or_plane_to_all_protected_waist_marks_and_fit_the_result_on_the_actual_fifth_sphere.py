@@ -276,6 +276,85 @@ def axis_controls(times, coefficients, normals, t, plane):
     return ((1-a)*coefficients[k]+a*coefficients[k+1])@P
 
 
+class LocalWorldJets:
+    """Compact ambient quadratic fields on disjoint balls in the actual upper cap."""
+    def __init__(self,base,balls):
+        self.base=base;self.balls=[(list(map(float,c)),float(r)) for c,r in balls]
+        self.n=base.n+10*len(balls);self.m=base.m
+        self.linear=np.vstack(([0.,0.,0.],np.eye(3),np.zeros((6,3))))
+        self.hessian=np.zeros((10,3,3));self.degree=np.r_[0,1,1,1,2,2,2,2,2,2]
+        for k,(a,b) in enumerate(((0,0),(0,1),(0,2),(1,1),(1,2),(2,2)),4):
+            self.hessian[k,a,b]+=1.;self.hessian[k,b,a]+=1.
+        rat=lambda x:Fraction.from_float(float(x))
+        self.initial_allowed=np.r_[np.arange(base.n)<base.m,np.zeros(10*len(balls),bool)]
+        for i,(c,R) in enumerate(balls):
+            x=[rat(v) for v in c];r=rat(R);L=rat(base.L[0])
+            if r<=0 or x[2]-r<=rat(base.H):raise ValueError('local field enters the protected cylinder slab')
+            if r<=L and sum(v*v for v in x)<=(L-r)**2:self.initial_allowed[base.n+10*i:base.n+10*i+10]=True
+            for other,D in balls[:i]:
+                if sum((v-rat(w))**2 for v,w in zip(x,other))<=(r+rat(D))**2:
+                    raise ValueError('the local ambient control balls intersect')
+    def __getattr__(self,k):return getattr(self.base,k)
+    def scalar_columns(self,z):
+        initial=self.base.scalar_columns(z);n=len(z)
+        result=np.zeros((n,6,self.n));result[:,:,:self.base.n]=initial
+        for i,(c,r) in enumerate(self.balls):
+            d=(z[:,0]-np.asarray(c))/r;t=1.-np.einsum('na,na->n',d,d);ids=np.flatnonzero(t>0.)
+            if not len(ids):continue
+            x=d[ids];g=t[ids];count=len(ids);T=z[ids,1:3]
+            p=np.zeros((count,10));p[:,0]=1.
+            p+=x@self.linear.T+.5*np.einsum('na,kab,nb->nk',x,self.hessian,x)
+            dp=self.linear[None]+np.einsum('kab,nb->nka',self.hessian,x)
+            val=g**4;dg=-8*g[:,None]**3*x
+            ddg=48*g[:,None,None]**2*x[:,:,None]*x[:,None,:]-8*g[:,None,None]**3*np.eye(3)
+            grad=val[:,None,None]*dp+p[:,:,None]*dg[:,None,:]
+            H=(val[:,None,None,None]*self.hessian[None]+p[:,:,None,None]*ddg[:,None]+
+               np.einsum('na,nkb->nkab',dg,dp)+np.einsum('nka,nb->nkab',dp,dg))/r
+            jet=np.empty((count,6,10));jet[:,0]=r*val[:,None]*p
+            jet[:,1:3]=np.einsum('nia,nka->nik',T,grad)
+            for m,(a,b) in enumerate(((0,0),(0,1),(1,1)),3):
+                jet[:,m]=np.einsum('na,nka->nk',z[ids,m],grad)+np.einsum('na,nkab,nb->nk',T[:,a],H,T[:,b])
+            result[ids,:,self.base.n+10*i:self.base.n+10*i+10]=jet
+        return result
+
+def choose_local_world_balls(world,pole,material,times,common,base,radius):
+    """Choose fixed spatial balls from the actual parent metric and both true principal radii."""
+    z0=np.concatenate((common(world,0.,*material.T)[0],pole.pole_jet(0.)[None]))
+    T0=z0[:,1:3]
+    inverse=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
+    sites=np.vstack((material,[1.,0.]));pools=[[],[],[]]
+    for t in times:
+        z=np.concatenate((common(world,float(t),*material.T)[0],pole.pole_jet(float(t))[None]))
+        T=z[:,1:3];normal=np.cross(T[:,0],T[:,1]);normal/=np.linalg.norm(normal,axis=1)[:,None]
+        ii=np.einsum('nki,ni->nk',z[:,3:],normal)[:,[0,1,1,2]].reshape(-1,2,2)
+        inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+        shape=radius*np.linalg.eigvalsh(inv@ii@inv.swapaxes(1,2))
+        E=inverse@T;gram=np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.
+        error=np.max(abs(gram),axis=1)
+        for group,(score,position) in enumerate(((error,z[:,0]),(error,z0[:,0]),(np.max(abs(shape),axis=1),z[:,0]))):
+            mask=position[:,2]>base.H+.04*radius
+            if group==1 or t==0.:mask&=np.linalg.norm(position,axis=1)<base.L[0]-.04*radius
+            ids=np.flatnonzero(mask)
+            for i in ids[np.argsort(score[ids])[-16:]]:
+                pools[group].append((float(score[i]),float(t),sites[i].tolist(),position[i].copy()))
+    balls=[];details=[]
+    for label,options in zip(('full metric at its late section','initial section at a material metric peak','absolute principal curvature'),pools):
+        for cost,t,site,center in sorted(options,key=lambda u:-u[0]):
+            if cost<=0:break
+            rad=min(.55*radius,.7*(center[2]-base.H))
+            if label.startswith('initial') or t==0.:rad=min(rad,.7*(base.L[0]-np.linalg.norm(center)))
+            for p,R in balls:rad=min(rad,.8*(np.linalg.norm(center-p)-R))
+            if rad<=.025*radius:continue
+            balls.append((center.tolist(),float(rad)))
+            details.append(dict(quantity=label,parent_peak=cost,time=t,material=site,center=center.tolist(),radius=float(rad)))
+            break
+    return balls,details
+
+
+def initial_columns(field):
+    return getattr(field,'initial_allowed',np.arange(field.n)<field.m)
+
+
 def field_lipschitz(field,C):
     """Outward rational derivative bound for each literal angular partition layer."""
     from math import isqrt
@@ -284,6 +363,15 @@ def field_lipschitz(field,C):
         if not z:return Fraction()
         den=1<<70;n=isqrt((z.numerator*den**2)//z.denominator)
         return Fraction(n+int(n*n*z.denominator<z.numerator*den**2),den)
+    if isinstance(field,LocalWorldJets):
+        base_bound=field_lipschitz(field.base,C[:,:field.base.n])
+        extra=Fraction()
+        for i in range(len(field.balls)):
+            cols=C[:,field.base.n+10*i:field.base.n+10*i+10]
+            for knot in cols:
+                bound=sum((2+int(d))*root(sum(q(x)**2 for x in v)) for d,v in zip(field.degree,knot))
+                extra=max(extra,bound)
+        return base_bound+extra
     axes=[[q(x) for x in e] for e in field.e]
     axis_diameter=root(max(sum((x-y)**2 for x,y in zip(a,b)) for i,a in enumerate(axes) for b in axes[i:]))
     axis_norm=max(Fraction(1),root(max(sum(x*x for x in e) for e in axes)))
@@ -696,6 +784,9 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
     m=field.n;first=0 if move_initial else 1
     report=dict(radial_parent_coefficients=radial_coeff.tolist(),times=times.tolist(),
                 upper_cap_basis='RadialFields.scalar_columns',initial_coefficients_fixed_zero=not move_initial)
+    if isinstance(field,LocalWorldJets):
+        report['local_world_balls']=field.balls
+        report['upper_cap_basis']='RadialFields plus disjoint compact Cartesian quadratic jets'
     if move_initial:
         L=Fraction.from_float(float(field.L[0]));outer=max(field.outer,L)
         if 2*L>field.cap or L+outer>field.cap:raise ValueError('the free initial ball does not preserve the diameter bound')
@@ -851,7 +942,8 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         I=speye(total);Z=csr_matrix((total,groups))
         constraints.extend((hstack((I,-I,Z)),hstack((-I,-I,Z))));rhs.extend([0.]*(2*total))
         bounds=[(-.03,.03)]*total
-        if move_initial:bounds[3*field.m:3*m]=[(0.,0.)]*(3*(m-field.m))
+        if move_initial:
+            for i in np.flatnonzero(~initial_columns(field)):bounds[3*i:3*i+3]=[(0.,0.)]*3
         penalties=[1.,1.4,.35] if use_plane_graph else [1.,1.4,1.5,.4][:groups]
         def solve():
             return linprog(np.r_[np.zeros(total),np.full(total,.0006),penalties],A_ub=vstack(constraints).tocsr(),
@@ -902,7 +994,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             cut_history.append(dict(max_positive_inner_window_violation=peak,added=added,geometric_supports=geometric_added))
             if not added:break
         C=np.zeros((len(knots),m,3));C[first:]=sol.x[:total].reshape(len(knots)-first,m,3)
-        if move_initial and np.any(C[0,field.m:]):raise ArithmeticError('an initial displacement exceeds the protected ball')
+        if move_initial and np.any(C[0,~initial_columns(field)]):raise ArithmeticError('an initial displacement exceeds the protected ball')
         bound=field_lipschitz(field,C)
         factor=min(1.,float(Fraction(3,4)/bound)) if bound else 1.
         if route_source is None:
@@ -1201,13 +1293,13 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     def save():
         tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(report));tmp.replace(path)
     class RealAxisWorld:
-        def __init__(self,mother,clock,controls,normals,plane,steps):
+        def __init__(self,mother,clock,controls,normals,plane,steps,spatial_field):
             self.parent=mother;self.F=mother.F;self.s=mother.s;self.c=mother.c;self.base=mother.base
             self.ext=mother.ext;self.sigma=mother.sigma;self.cache={};self.clock=np.asarray(clock)
             self.coef=np.asarray(controls);self.normals=np.asarray(normals);self.plane=plane;self.steps=steps
-            self.changes_initial=bool(np.any(self.coef[0]))
+            self.changes_initial=bool(np.any(self.coef[0]));self.spatial_field=spatial_field
         def change(self,z,t):
-            return apply_world_correction(field,z,axis_controls(self.clock,self.coef,self.normals,t,self.plane),self.steps)
+            return apply_world_correction(self.spatial_field,z,axis_controls(self.clock,self.coef,self.normals,t,self.plane),self.steps)
         def point(self,t,y,v,parent=None):
             q=copy(self.parent.point(float(t),y,v));q.z=self.change(q.z,float(t))
             if self.changes_initial:
@@ -1238,9 +1330,11 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         steps=int(row.get('accepted_substeps',1))
         if steps<1:raise ValueError('invalid number of attained ambient maps')
         C=np.asarray(row['actual_knot_coefficients'])*scale/steps
-        if field_lipschitz(field,C)>=1:raise ArithmeticError('the recovered spatial correction has no uniform positive derivative margin')
-        if np.any(C[0,field.m:]):raise ArithmeticError('a recovered initial field changes points outside the protected ball')
-        body=RealAxisWorld(parent,model['times'],C,row['signed_hemisphere_axis_table'],plane,steps)
+        maps=LocalWorldJets(field,model['local_world_balls']) if model.get('local_world_balls') else field
+        if C.shape[1]!=maps.n:raise ArithmeticError('the restored coefficient counts disagree with the stored spatial balls')
+        if field_lipschitz(maps,C)>=1:raise ArithmeticError('the recovered spatial correction has no uniform positive derivative margin')
+        if np.any(C[0,~initial_columns(maps)]):raise ArithmeticError('a recovered initial field changes points outside the protected ball')
+        body=RealAxisWorld(parent,model['times'],C,row['signed_hemisphere_axis_table'],plane,steps,maps)
         return body,TruePole(body,pole)
     raw=np.asarray(rec['coef'])
     if rec.get('steps') and not np.array_equal(raw,rec['steps'][-1]['coef']):raise ValueError('unidentified retained radial state')
@@ -1384,14 +1478,17 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     report['minimum_registered_height_over_both_world_axes']={
         'material':xy[witness_sites].tolist(),'phases':height_rows}
     save()
-    active=np.max(abs(field.scalar_columns(z0)[:,1:3,:field.m]),axis=(1,2))>1.e-13
+    balls,locations=choose_local_world_balls(body,pole,xy,times,common,field,bank.RNEW)
+    fit_field=LocalWorldJets(field,balls) if balls else field
+    report['actual_parent_sites_for_the_local_spatial_jets']=locations
+    active=np.max(abs(fit_field.scalar_columns(z0)[:,1:3,initial_columns(fit_field)]),axis=(1,2))>1.e-13
     axes[0],report['whole_movie_line_axis_and_material_metric_fit']=choose_line_axes_and_one_free_material_metric(np.asarray(touch),trial,np.vstack((axes[0][0],axes[0])),active)
     save()
     def checkpoint(info):
         report['new_free_initial_worlds']=info;save()
     # The third physical update allows both complementary subspaces at once.
     axes.append(np.repeat([[0.,0.,1.]],len(times),axis=0))
-    info=complete_axis_worlds(body,field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True,auxiliary)
+    info=complete_axis_worlds(body,fit_field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True,auxiliary)
     report['new_free_initial_worlds']=info;save()
     eligible=[]
     for typ,name in enumerate(('line','plane','space')):
