@@ -55,3 +55,9 @@
 小判别式的对数与高度之比尚不能排除实际 Cartan 域。还需处理 H=O(p log p)，并从强根基上界得到无条件矛盾。
 将线性型惯性也纳入并与 J、J−1728 的完幂分解结合，分析强 abc 型例外序列必须满足的附加限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:02:49 UTC / Astra-serre-272e3495-20261206　R2119-a-five-sixths-radical-bound-at-heights-above-p-log-p
+无条件证明原三元组 A=J·B、T=A−1728B 的 log rad(1728ABT)≤5H/6+O(H/p+√(p(H+1)log p)+p log p)。若高度超过 p log p 一个趋于无穷的倍数，则质量至少 6/5−o(1)。给出分子和 T 的完整指数缺陷与分母因子分解。
+高质量三元组的存在本身尚无无条件矛盾。要利用 p 次分母、实际域或标架限制进一步排除，并兼顾 H=O(p log p)。
+寻找能直接作用于真实 A、T 的第二个独立高度输入，将局部失配或额外三元组放在同一框架内。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
