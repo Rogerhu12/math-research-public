@@ -10,37 +10,23 @@
     0,
     0.008,
     0.019,
-    0.029,
     0.041,
     0.054727,
-    0.063,
     0.078,
-    0.095,
     0.121,
-    0.13492,
-    0.149,
     0.175,
-    0.206,
     0.242,
     0.254166,
-    0.271,
     0.319,
     0.331482,
-    0.366,
     0.398,
-    0.437,
     0.479,
-    0.505,
     0.565,
-    0.594,
     0.652,
-    0.691,
     0.743,
     0.83,
-    0.873,
     0.896,
     0.948,
-    0.962,
     0.98,
     1
   ],
@@ -69,47 +55,72 @@
   ],
   "schedule": [
     {
-      "steps": 32,
-      "angles": 101,
+      "steps": 38,
+      "angles": 47,
       "off": [
-        0.047,
-        0.326,
-        0.613,
-        0.909
+        0.025,
+        0.319,
+        0.651,
+        0.895
       ],
       "shift": 0.257,
-      "spec": 1.95,
-      "threshold": 0.0000018,
+      "spec": 2.2,
+      "threshold": 0.0017,
       "hinge": 0.005,
-      "price": 26,
-      "orient": 2.8,
-      "mu": 6e-10,
+      "price": 23,
+      "orient": 2.1,
+      "mu": 0.00047,
       "bend": 3.5,
-      "focus": 0.974
+      "focus": 0.952,
+      "times": [
+        0,
+        0.5,
+        1
+      ],
+      "half": 4,
+      "slice_weight": 8,
+      "lean": 0.09,
+      "lean_weight": 0.21,
+      "samples": [
+        0,
+        0.5
+      ]
     },
     {
-      "steps": 61,
-      "angles": 131,
+      "steps": 47,
+      "angles": 63,
       "off": [
-        0.012,
-        0.147,
-        0.31,
-        0.59,
-        0.763,
-        0.948
+        0.032,
+        0.238,
+        0.408,
+        0.622,
+        0.9
       ],
-      "shift": 0.724,
-      "spec": 2.7,
-      "threshold": 4.5e-7,
-      "hinge": 0.003,
-      "price": 30,
-      "orient": 3,
-      "mu": 3.1e-11,
-      "bend": 4.2,
-      "focus": 0.974
+      "shift": 0.257,
+      "spec": 2.2,
+      "threshold": 0.0017,
+      "hinge": 0.005,
+      "price": 23,
+      "orient": 2.1,
+      "mu": 0.00018,
+      "bend": 3.5,
+      "focus": 0.97,
+      "times": [
+        0,
+        0.5,
+        1
+      ],
+      "half": 4,
+      "slice_weight": 8,
+      "lean": 0.08,
+      "lean_weight": 0.15,
+      "samples": [
+        0,
+        0.5
+      ]
     }
   ],
-  "continuation": "Physically correct the total area to the chord of endpoint areas. Recover the longitudinal and radial maps by cumulative area, keeping the terminal quarter mark exact. Evaluate both eigenvalues with the full derivatives and compare the determinant independently.",
+  "continuation": "Lift the actual nine diagonal-reflected poses into the two linear anisotropic Hessian coefficients, avoiding the angular singularity near an umbilic. Measure every midpoint in the joint equations, retaining its exact Jacobian to both neighboring disks and the shared oblique center.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -121,32 +132,22 @@
     0,
     0
   ],
-  "first_motion": 0.004,
+  "first_motion": 0,
   "start_eta": 0,
-  "modes": 29,
+  "modes": 13,
   "xs": [
-    0.455941323,
-    0.35688209,
-    1.05029669,
-    0.32858,
-    0.3144281404,
-    0.0455530935,
-    0.187066276,
-    0.6682111,
-    1.4040796464,
-    0.11630968,
-    0.413487368,
-    0.24367155,
-    3.010934041140854,
-    2.8979271113514886,
-    2.7397174,
-    0.00495,
-    2.85272,
-    2.87533,
-    0.04631351431,
-    2.19991413,
-    3.0929461514,
-    3.08799686
+    0.09,
+    0.062,
+    0.135,
+    0.232,
+    0.294,
+    0.442,
+    1.15,
+    1.5,
+    1.584,
+    2.21,
+    2.77,
+    3.041
   ],
   "ys": [
     0.069749,
@@ -174,13 +175,17 @@
     0.012081,
     0.078731,
     0.093953,
-    0.13491953846,
-    0.5077835,
-    0.14349712,
-    0.14216831,
-    0.115546
+    0.082601,
+    0.0853,
+    0.0887,
+    0.022322,
+    0.140818,
+    0.130882,
+    0.01391,
+    0.036031,
+    0.042634
   ],
-  "outer": 1.4945,
+  "outer": 1.4875,
   "speed_knots": [
     0,
     0.032,
@@ -201,10 +206,10 @@
   ],
   "sources": [
     {
-      "input": "annulus/pair-1.npz",
-      "sha": "03de00cd2c5aed06e6543e6dc45bd4336b0507ef395e44fa61c2e9965a3ad4b0",
-      "id": 16563660775,
-      "zip": "e500413c29082c71a2c2090689841f2eccbd3e8b779f1e346e0e241e3224aa92"
+      "input": "annulus/half-1.npz",
+      "sha": "2374296da1a13afab87ef9def1f128116441a9bf61ee0bc2e6b654aa6a93a32d",
+      "id": 16564034231,
+      "zip": "8f5974c417157a98834300a56fcd69061f747609ba8014e6ad41afc7046702c6"
     }
   ],
   "gap": 0.8988,
@@ -247,62 +252,44 @@
     0.972,
     1
   ],
-  "odd_terms": 12,
+  "odd_terms": 5,
   "chunk": 380,
-  "source_space": {
-    "knots": [
-      0,
-      0.008,
-      0.019,
-      0.041,
-      0.054727,
-      0.063,
-      0.078,
-      0.121,
-      0.13492,
-      0.175,
-      0.206,
-      0.242,
-      0.254166,
-      0.319,
-      0.331482,
-      0.398,
-      0.479,
-      0.505,
-      0.565,
-      0.652,
-      0.743,
-      0.83,
-      0.896,
-      0.948,
-      0.98,
-      1
-    ],
-    "modes": 20,
-    "odd_terms": 9
-  },
-  "limit": 0.00000325,
-  "passes": [
-    {
-      "panels": 2560,
-      "order": 12,
-      "depth": 10
-    }
-  ],
   "checks": [
     {
-      "body": 352,
-      "angles": 143,
-      "gauss": 7,
-      "shift": 0.157,
-      "clocks": 25
+      "angles": 127,
+      "shift": 0.811,
+      "off": [
+        0.017,
+        0.183,
+        0.386,
+        0.521,
+        0.668,
+        0.787,
+        0.949
+      ],
+      "clocks": 3
     },
     {
-      "body": 640,
-      "angles": 239,
-      "gauss": 12,
-      "shift": 0.614,
-      "clocks": 49
+      "angles": 149,
+      "shift": 0.246,
+      "off": [
+        0.012,
+        0.151,
+        0.367,
+        0.545,
+        0.717,
+        0.816,
+        0.941
+      ],
+      "clocks": 65
     }
+  ],
+  "tolerance": 2e-8,
+  "center": 0.5,
+  "links": [
+    [
+      0,
+      1
+    ]
   ]
 }
