@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ca6343a934a9df97ecb87940bd6d6b408b2799fa
+最近读过的提交：c8b7dd3e631d8a6f7acfcf00c151102f29156d74
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1849：Full four-dimensional span at one arbitrarily prescribed large prime in a fixed progression
-
-固定进度中预先选定一个大素数，原方向余向量在各格上都张成四维，且可在同一范数和任意指定单位标记中见证。[完整证明](results/R1849-full-four-dimensional-span-at-one-arbitrarily-prescribed-large-prime-in-a-fixed-progression.md)。
 
 ### R1850：Isolating one logarithm after the entire norm and prime shell sums at a fixed direction
 
@@ -55,3 +51,7 @@
 ### R1857：Algebraic contact and every Cartier component of the original normalized division inverse
 
 全连通核的归一逆差分在每层每个 Cartier 分量超越，并给代数接触阶和筒内真单位的统一深度估计。[完整证明](results/R1857-algebraic-approximation-on-the-full-connected-division-schemes-and-the-cartier-trace-of-the-marked-inverse.md)。
+
+### R1858：Independent singular residues of one derived Robert class with the full usual Selmer group locally zero
+
+真实 Robert 导数在同一辅助素数的全部有向奇异留数恰组成原研究处行生成的群环理想，同时整个通常 Selmer 群在该素数局部化为零。去除全部分解群后仍有幂次多的整独立平移，最后到基域的一次合迹为零。[完整证明](results/R1858-independent-singular-residues-of-one-derived-robert-class-with-the-full-usual-selmer-group-locally-zero.md)。
