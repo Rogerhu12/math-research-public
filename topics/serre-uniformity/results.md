@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-near-half-the-degree-for-a-single-receiving-factor-uniformly-in-the-prime-count-and-the-tower-height**](results/R2119-near-half-the-degree-for-a-single-receiving-factor-uniformly-in-the-prime-count-and-the-tower-height.md) 已证明。在原射影塔上把成对接收改成单个接收，不可除 Sha 的维数下界系数趋于 1/2。接收素数计数上界和塔高分别充分大时，低于指定系数减任意固定正数的比例一致趋零。每条预定无限子列上，密度一的固定接收素数满足同一下界的上极限版本。
+
 - [**R2119-a-single-matrix-of-fractions-for-the-varying-second-lift-differences-on-the-original-fields**](results/R2119-a-single-matrix-of-fractions-for-the-varying-second-lift-differences-on-the-original-fields.md) 已证明。用首层分点域上的相容 Shapiro 上闭链及局部有理修正，将双端分裂域上的二次提升差表示成同一个分式环矩阵的近似截断，误差阶至少 s−w。接收素数变化的极限分布在指定斜矩阵平移下不变。
 
 - [**R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target**](results/R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target.md) 已证明。以有理横坐标点的符号和直线截出的三点轨道替代先加可解域，仿射作用零点稳定子给出嵌套且正规闭包根判别式可控的预置域。单行和超奇异全向量直接达到精确相对次数，普通全向量只余至多 16 次多二次域。
