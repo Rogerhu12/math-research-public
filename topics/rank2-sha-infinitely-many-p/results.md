@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2034（The fixed square of the two directed Selmer coefficients and the full wild companion norm）**。两条原有向 Selmer 行的平方仅差一个固定非零有理数。完整野层点商范数、两秩零 Rubin 行的增广归一及原单 theta 同时给出整条函数等式；利用两研究素数的深原始周期和每个惯素处首个实际非零系数，使标尺下降到有理数。允许底层两行均为零。[完整证明](results/R2034-the-fixed-square-of-the-two-directed-selmer-coefficients-and-the-full-wild-companion-norm.md)。
+
 - **R2033（The exact adjoint Hecke value in every sixfold physical Hermitian norm）**。比较同一原 Gram 与 Bannai–Kobayashi 原定理在所有普通分裂旧射线的两个 Euler 因子，将上一稿的有限 Hecke 临界值和逐个 Fourier 分离到唯一 η144^−2 角色。2、3、5 的全部局部项在 6 倍角常定，得到完整 G_n/G_0=(n+1)! c^n L(1,Ad f_n)/L(1,Ad f_0) 及消周期的二倍角比。 全部比例降到正有理数，2、3 亦只有固定分母；以初等格点角估算及 Euler 正性精确给出清分母整数的总对数到 O(log log n)。[完整证明](results/R2033-the-exact-adjoint-hecke-value-in-every-sixfold-physical-hermitian-norm.md)。
 
 - **R2032（The physical Hermitian Gram is the CM Taylor expansion of a fixed weight-two Eisenstein series）**。由完整旧球 Hermitian 密度的 Weyl 变换，把真实 G_n 识别为一固定权二四元 theta 在显式 CM 点的全部 Taylor 系数。旧范一不变性及整范 l 球证明该 theta 全落相等角色 Eisenstein，由此给出含所有旧非单位层与六个主理想生成元的固定 Hecke 临界值有限和，精确确定原投影外部分母的输入。[完整证明](results/R2032-the-physical-hermitian-gram-is-the-cm-taylor-expansion-of-a-fixed-weight-two-eisenstein-series.md)。
