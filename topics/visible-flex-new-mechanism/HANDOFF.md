@@ -32,9 +32,9 @@
 
 ## C exact jet extension
 
-[第五球实际位置](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一关联盘在第五球上的三个真实位置更新)保初径<2.065，材幅余>.00252292，去标见证>.30944491。独网第一关联盘步谱差.616681717，焦1.05265747，普通足1.05193811；真柱圈暴露足上界.000006400。[两坐标全帽带](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#从镜像弦保留的切向量到有两个材料坐标的卷曲带)在同一初凸包内改变高度叶横向切长。
+[第五球真实末场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球新帽的两条宽带比较)保初径<2.065，材幅余>.00252292，去标见证>.30944491。第一关联盘步独网谱差.616681717、焦1.05265747、普通足1.05193811，精查柱圈暴露足超额≤.000006400。两条宽带的线性提议均为零；[保初凸包的二坐标整帽带](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#从镜像弦保留的切向量到有两个材料坐标的卷曲带)改变高度叶横向切长。
 
-[双坡Hu的中心球](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-centered-interior-ball-and-its-outward-rolling-centers)需某材点径变>1/8，r=.27。[真实物材联合的两刚姿](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#independent-complete-longitude-registration-and-the-two-signed-rigid-poses)在173角与128材经度独网将正签从.691890推至.762098，负签1.060481；同件谱2.87762，焦4.34296，完整边圈足比.857963。最佳焦的另一件为3.58273。新末物仍须补足.810777门与全帽谱、焦、两法足。
+[双坡Hu的全部支撑法向](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-common-lower-support-surface-for-the-initial-positive-definite-material)来自初正定材区或真腰。精确共g且管≥.27时，正帽最低高>.073845；腰投影内外滚心横径≥.7时心高>.4156。[九足实际补帽](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#material-patches-with-prescribed-central-metric-and-principal-curvatures)独网谱差2.73951→2.48736，焦比4.07881→4.21751，末两签.757411/1.060408。上一完整物的最高正签.762098；仍须.810777和全帽同g、整管。
 
 ## D cap　Bour 环面的共同度量
 
