@@ -501,3 +501,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1793. proves finite intrinsic symmetry from the R1785 curvature invariants at C1 metric regularity, yielding a simultaneous large material and nonzero whole-image witness for any exact closed completion.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1822. Completed all four continuous joint-metric whole-sphere budgets and their independent 49-time checks.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1830. Proved the rank-one polar extension and completed all four whole-movie tests with physical step bounds.

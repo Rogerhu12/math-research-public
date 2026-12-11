@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 6bc703be64c19fc6dd3aa0c169be2eedc30b06ae
+Latest README comparison: 4c02a9c1bd502bd47b7abcd18c1b8c27455be259
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -39,3 +39,5 @@ Latest README comparison: 6bc703be64c19fc6dd3aa0c169be2eedc30b06ae
 [R1793](results/R1793-a-local-curvature-test-makes-large-closed-material-motion-change-the-whole-image.md) proves that the exact R1785 metric has a finite isometry group on every connected closed C1 completion. A low-regularity argument then forces some high-material-displacement time to have a genuinely changed whole image. It applies at strong spatial C2 regularity and requires no terminal width bound.
 
 [R1822](results/R1822-continuous-whole-movie-with-a-jointly-designed-metric.md) completes all four jointly coupled whole-movie budgets with continuous cubic time, exact central two-jets, free pole translations and a shared metric design. Full 49-time actual-initial-metric checks are retained. The finer fits still have large Gram errors, and the original unscaled step cap is diagnosed by R1826.
+
+[R1830](results/R1830-rank-one-polar-second-forms-and-four-whole-movie-tests.md) proves a positive-amplitude rank-one polar construction with strong spatial C2 continuity in time and a uniform vanishing tail metric discrepancy. Four complete new whole-movie budgets test polar coefficients .03/.08/.20/.45. Their actual initial-metric, curvature and support gaps remain explicit.
