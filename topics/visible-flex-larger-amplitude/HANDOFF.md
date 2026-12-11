@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ce86ce6c4ebd40d1de79a426b882a1157e4ea2bb
+Latest README comparison: 61437e8438a8cc855d4bab348d0066a4d6e7cb69
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: ce86ce6c4ebd40d1de79a426b882a1157e4ea2bb
 [R1939](results/R1939-intrinsic-curvature-and-five-direction-reconstructions-on-the-original-two-controls.md) Uses the original arrays to find intrinsic curvature above 1600 and trace the unique candidate radii through five prescribed directions. These metrics are too sharply curved for the hard marks.
 
 [R1934](results/R1934-off-grid-curvature-and-integrated-gram-at-the-true-mirrors.md) resolves both mirrors. Independent sampled shoulder curvature is below 3.014 in all four intermediate returns, with Gram maxima still above 300 ppm and a disk defect up to .29132. The next comparison is with the actual Dirichlet disk and frame.
+
+[R1889](results/R1889-two-sided-rolling-inequalities-for-the-entire-reversing-belt-and-both-polar-crosses.md) On the entire R1885 assembly, the exterior and interior tangent balls on opposite sides are separated at every ordered pair through any chosen radius below one, including across the two polar crosses. The eight missing faces still need their own bounds.

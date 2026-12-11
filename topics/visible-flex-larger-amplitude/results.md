@@ -185,3 +185,5 @@
 - [R1939](results/R1939-intrinsic-curvature-and-five-direction-reconstructions-on-the-original-two-controls.md) Uses the original arrays to find intrinsic curvature above 1600 and trace the unique candidate radii through five prescribed directions. These metrics are too sharply curved for the hard marks.
 
 - [R1934](results/R1934-off-grid-curvature-and-integrated-gram-at-the-true-mirrors.md) resolves both mirrors. Independent sampled shoulder curvature is below 3.014 in all four intermediate returns, with Gram maxima still above 300 ppm and a disk defect up to .29132. The next comparison is with the actual Dirichlet disk and frame.
+
+- [R1889](results/R1889-two-sided-rolling-inequalities-for-the-entire-reversing-belt-and-both-polar-crosses.md) On the entire R1885 assembly, the exterior and interior tangent balls on opposite sides are separated at every ordered pair through any chosen radius below one, including across the two polar crosses. The eight missing faces still need their own bounds.
