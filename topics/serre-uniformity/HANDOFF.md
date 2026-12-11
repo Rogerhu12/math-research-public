@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3d863b4d8b5a9f7710b4f0672737e66e9b181927。
+最近读过 README 的提交：1d4df68e05615064ad9a0d9b7bc4d29fa0c5d208。
 
 ## 近期已证明
+
+- [**R2119-all-auxiliary-primes-and-depths-for-additive-differences-over-an-initial-line**](results/R2119-all-auxiliary-primes-and-depths-for-additive-differences-over-an-initial-line.md) 已证明。对任意实际异常对、每个许可辅助素数、每层 m≥2，同一初始线上的加法末导数之差均在 p 外满足 Kummer 条件。普通辅助约化用连通与 étale 两支的分量，超奇异约化由尖点单位直接计算。第二层 Selmer 和横平面二择一的额外 Frobenius 假设全部消去。
 
 - [**R2119-a-transverse-rank-alternative-from-the-second-field-selmer-classes**](results/R2119-a-transverse-rank-alternative-from-the-second-field-selmer-classes.md) 已证明。对 v_p(j)=4 的第二层全局加法类，向非分裂轴的互补平面限制后，外来有理点解释的核每种末边类型重数至多一。因此每种类型或者有至少 n/3−2 份相对 Sha[p]，或者有至少 n(p−1)/2 份平面非平凡的额外秩。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-additive-descent-in-the-noncyclic-bad-second-field**](results/R2119-exact-additive-descent-in-the-noncyclic-bad-second-field.md) 已证明。坏约化且局部野惯性第二层为三维时，给出加法导数所有方向的充要矩条件。若二维平面的上跳为 j，则局部有限重数为 p(p−1)−1+max(0,2j−p)。超过好约化基准的维数由这个实际跳跃唯一确定。
 
-- [**R2119-the-multiplicative-first-differences-in-the-noncyclic-bad-second-field**](results/R2119-the-multiplicative-first-differences-in-the-noncyclic-bad-second-field.md) 已证明。坏约化且第二步局部野惯性非循环时，取其不变轴的生成元 τ。第二球面 (τ−1)^(p−2) 的各初始线组合满足乘法局部条件恰当一个二次剩余域矩为零。加上第一球面已有重数 2p，严格超过好约化同层全部乘法有限空间的 2p−1。
-
 ## 当前缺口和工作文件
 
-维数代价仍允许第二种情况。需控制实际变化域上该类秩，或另用非秩条件排除原点。
+剩下 p 处的局部条件及额外有理点能否解释真实全局类。该局部消去没有给出变化域的秩上界。
 
-在辅助素数的连通和 étale 两支上直接计算分量，消去 Frobenius 数位假设。
+研究其他坏约化深度的局部核及实际标记外的横向表示，同时推进二进方向。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
