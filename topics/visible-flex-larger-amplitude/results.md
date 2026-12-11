@@ -463,3 +463,5 @@
 - [R1940](results/R1940-a-global-marked-geodesic-chart-on-the-thick-shoulders.md) Normal waist geodesics foliate both shoulders to the complete cap cuts.
 
 - [R2085](results/R2085-a-moving-partition-for-the-early-turns-of-a-thinner-belt.md) A short initial straight permits signed rim-centre heights. Eleven endpoint searches pass their sampled tests and seven of eight phase laws separate the opposite early turns on the tested grid. The initial corner still needs reshaping.
+
+- [R1944](results/R1944-independent-adjustment-of-the-physical-waist-to-cap-distances.md) Independently control finite hard-to-hard distances and total area by actual free-shoulder displacements.
