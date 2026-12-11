@@ -1,4 +1,4 @@
-"""Change the physical surface along Greville-point normals by the actual canonical logarithmic metric moments. No common tensor coefficients in the solve."""
+"""Release nine independent waist functions at each Cartesian time control and retain the normalized Gaussian two-moment check."""
 import numpy as np
 from scipy import sparse as sp
 from pathlib import Path
@@ -33,7 +33,7 @@ piece=cap.sh.cap.parent.piece
 from scipy.interpolate import BSpline
 sp=cap.sh.sp
 class ContinuousRim(cap.sh.cap.parent.Rim):
-    def waist_data(self,cfg,time,indices):
+    def waist_data(self,cfg,time,indices,angle_data=False):
         n=self.n=cfg['nodes'];self.cfg=cfg;self.q=0.
         r=cfg["base"];b=cfg["gap"];p=cfg["power"]
         I=np.prod([2*i/(2*i+1) for i in range(1,p+1)])
@@ -68,6 +68,7 @@ class ContinuousRim(cap.sh.cap.parent.Rim):
         V=np.cross(N,T)
         K=cfg["start_K"];l=K*rho
         ap=J/rho;app=-ap**2*z1/rho
+        if angle_data:return a,rho,ap,app
         lx=K*z1*ap;lxx=K*(z2*ap**2+z1*app)
         Nx=mul(ap,T);Nxx=mul(app,T)-mul(ap**2,N)
         return np.stack([[X,V,-mul(l,N)],
@@ -241,8 +242,74 @@ def time_lift(cfg,old,X):
     if max(q)>1.e-7:raise ValueError("time inclusion")
     return Z,ts
 
+class ShapeWaist(ContinuousWhole):
+    def __init__(self,cfg,t,y,idx,jac):
+        super().__init__(cfg,t,y,idx,jac)
+        n=cfg["nodes"];L=cfg["scale"]
+        a,rho,ap,app=self.rim.waist_data(cfg,t,(idx+t*n/4)%n,True)
+        self.rho=rho
+        self.delta=self.contributions(cfg,t,y,a,rho,ap,app)
+        self.nw=self.delta.shape[-1];self.total+=self.nw
+
+    def contributions(self,cfg,t,y,a,rho,ap,app):
+        # A zero-mean support variation with double zeros at all four
+        # axis normals, parametrized by the old Gauss angle.
+        h=[]
+        for j,b in cfg["waist_terms"]:
+            def d(k):
+                def c(r):
+                    return r**k*np.cos(r*a+(k-b)*np.pi/2)
+                return (c(j)-.5*c(j+4)-.5*c(j-4))/(1+(j+4)**2)
+            h.append(np.stack([d(k) for k in range(5)]))
+        p,p1,p2,p3,p4=np.stack(h,axis=-1)
+        v=p+p2;u=p1+p3;w=p2+p4
+        self.turn=v
+        A=ap[:,None];B=app[:,None]
+        e=np.exp(1j*a)[:,None]
+        f0=e*(p+1j*p1)
+        f1=1j*e*v*A
+        f2=e*((1j*u-v)*A**2+1j*v*B)
+        K=cfg["start_K"]
+        g0=-K*e*v
+        g1=-K*e*(u+1j*v)*A
+        g2=-K*e*((w+2j*u-v)*A**2+(u+1j*v)*B)
+        cutoff=cfg["collar"]
+        out=[]
+        for i,d in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]:
+            a0=piece(np.minimum(y/cutoff,1.),0,d)/cutoff**d
+            a2=piece(np.minimum(y/cutoff,1.),2,d)*cutoff**(2-d)*cfg["scale"]**2
+            b0=(f0,f1,f2)[i];b2=(g0,g1,g2)[i]
+            Z=a0[:,None,None]*b0[None,:,:]+a2[:,None,None]*b2[None,:,:]
+            out.append(Z.reshape(-1,len(cfg["waist_terms"])))
+        return np.stack(out)
+
+    def split(self,x):
+        k=self.nw
+        return np.r_[x[:-k-1],x[-1]],x[-k-1:-1]
+
+    def jets(self,x):
+        z,q=self.split(x)
+        v=self.turn@q+self.rho
+        if np.min(v)<.205 or np.max(v)>10:raise ValueError("waist curve")
+        Y,J,D=super().jets(z)
+        delta=np.einsum("ijk,k->ij",self.delta,q)
+        Y[:,:,0]+=delta.real;Y[:,:,1]+=delta.imag
+        return Y,J,D
+
+    def assemble(self,coeff,dJ,dD):
+        A=super().assemble(coeff,dJ,dD)
+        extra=np.zeros((self.n,self.nw))
+        for i,T in coeff.items():
+            u=self.delta[i]
+            extra+=T[:,0,None]*u.real+T[:,1,None]*u.imag
+        return sp.hstack([A[:,:-1],sp.csr_matrix(extra),A[:,[-1]]],format="csr")
+
+    def speed(self,x):
+        _,q=self.split(x)
+        return W*self.rim.C*(1+(self.turn@q)/self.rho)
+
 class Polar:
-    def __init__(self,*args,**kw):self.inner=ContinuousWhole(*args,**kw)
+    def __init__(self,*args,**kw):self.inner=ShapeWaist(*args,**kw)
     def __getattr__(self,k):return getattr(self.inner,k)
     def jets(self,x):return self.inner.jets(transform(x))
     def evaluate(self,x,jac=False,info=False,points=False):
@@ -323,7 +390,7 @@ class Canonical:
             G.inner.cfg["probe"]=True
             _,B=G.evaluate(x,True)
             GP=B[:3*G.n]
-        Y,J,D=G.jets(x);control=G.rim.C
+        Y,J,D=G.jets(x);waist_speed=G.inner.speed(x)
         del G
         E=Y[1]/J[:,None];F=Y[2]/D[:,None]
         a=np.sum(E*E,axis=1);b=np.sum(E*F,axis=1);c=np.sum(F*F,axis=1)
@@ -369,7 +436,7 @@ class Canonical:
             mK=area*curvature
             bd=W+self.bd@P[:self.width]
             if np.min(bd)<=0:raise ValueError("clock on waist")
-            base=np.mean(bd*np.log(control*W/bd))/W
+            base=np.mean(bd*np.log(waist_speed/bd))/W
             def moment(m,k):return mK@(z**m*np.exp(2*k*s))
             def harmonic(m,k):
                 C=moment(m,k+1)
@@ -472,6 +539,48 @@ def polarity(cfg,times,X,method):
     if max(min(row) for row in probe)>.0002:raise ValueError("canonical scale test")
 
 
+
+def waist_audit(cfg,X,times):
+    probe=np.unique(np.r_[times,np.linspace(0,1,65)])
+    profiles=CubicSpline(times,X,axis=0)(probe)
+    n=cfg["nodes"]
+    phi=np.arange(0,n//2,3)*8./n
+    rows=[]
+    for t,v in zip(probe,profiles):
+        rim=ContinuousRim(cfg,t)
+        # Audit in the old arclength variable, evaluating the angular
+        # profile, normal and tangential derivatives at the same Gauss angle.
+        arg=(phi+2*t)*n/8
+        beta,rho,ap,app=rim.waist_data(cfg,t,arg,True)
+        q=len(cfg["waist_terms"]);w=v[-1-q:-1]
+        h=np.zeros(len(phi));f=h.copy();turn=h.copy()
+        for weight,(j,b) in zip(w,cfg["waist_terms"]):
+            def r(k):
+                def tr(m):
+                    return m**k*np.cos(m*beta+(k-b)*np.pi/2)
+                return (tr(j)-.5*tr(j+4)-.5*tr(j-4))/(1+(j+4)**2)
+            h+=weight*r(0);f+=weight*r(1);turn+=weight*(r(0)+r(2))
+        rows.append([float((rho+turn).min()),float((rho+turn).max()),
+                  float(np.max(np.hypot(h,f))),float(np.max(abs(turn)))])
+    A=np.array(rows)
+    # Actual field and jets at the two diameter witnesses and an
+    # asymmetric clock, with derivatives of the support included.
+    clock=[0.,np.sqrt(.2),1.]
+    axes=[];gerr=[]
+    for t,x in zip(clock,CubicSpline(times,X,axis=0)(clock)):
+        idx=np.array([0,n//2,427.,1157.,2175.,3726.])
+        g=cap.Whole(cfg,t,np.array([0.]),idx,False)
+        Y=g.jets(x)[0]
+        p=np.cross(Y[1],Y[2]);det=(p*p).sum(axis=1)
+        a,b,c=[np.sum(p*Y[i],axis=1) for i in [3,4,5]]
+        gerr.append(float(np.max(abs((a*c-b*b)/(det**2)-cfg["start_K"]))))
+        axes.append(float(np.linalg.norm(Y[0,0]-Y[0,1])/2))
+    log("WAIST_PHYSICAL",max_move=float(np.max(A[:,2])),max_turn=float(np.max(A[:,3])),
+        min_radius=float(np.min(A[:,0])),max_radius=float(np.max(A[:,1])),
+        witness=axes,delta=axes[0]-axes[-1],error=max(gerr))
+    if abs(axes[0]-axes[-1]-.895)>1.e-10 or max(gerr)>2.e-9:
+        raise ValueError("waist two-jet and witnesses")
+
 def normal_basis(cfg,X,times):
     # Each free spline coefficient moves along the true normal at its
     # own Greville point on the continuous input. Transport its sign
@@ -491,7 +600,7 @@ def normal_basis(cfg,X,times):
         normal/=np.linalg.norm(normal,axis=1)[:,None]
         normal[:,:2]*=np.tile(np.where(k<0.,-1.,1.),len(rho))[:,None]
         Z=sp.vstack([sp.diags(v) for v in normal.T],format="csr")
-        Q=sp.block_diag([sp.eye(3),Z],format="csr")
+        Q=sp.block_diag([sp.eye(3),Z,sp.eye(len(cfg["waist_terms"]))],format="csr")
         assert Q.shape[0]==len(x)-1
         shifts.append(Q)
     return shifts
@@ -715,6 +824,8 @@ def main():
     data=np.load(p,allow_pickle=False)
     cap.sh.seeds=data["seed"]
     X=data["X"];times=data["times"]
+    if "shape_waist" not in data:
+        X=np.column_stack([X[:,:-1],np.zeros((len(X),len(cfg["waist_terms"]))),X[:,-1]])
     assert data["free_pole"] and int(data["mixed_factor"])==2
     last=None
     for j,stage in enumerate(cfg["schedule"]):
@@ -726,13 +837,15 @@ def main():
         X=F0(next_times);times=next_times
         o=Support(cfg,X,times)
         x=np.zeros(o.nvar);x[0]=X[0,-1]
+        if j==0:
+            waist_audit(cfg,X,times)
         log("SHAPE_START",stage=j,controls=len(times),parameters=o.nvar,
             sites=o.N,cost=o.evaluate(x)[0],K=float(x[0]))
         def save(z,path,iteration):
             temp=out/"writing.tmp"
             with temp.open("wb") as handle:
                 np.savez_compressed(handle,X=o.recover(z),seed=cap.sh.seeds,
-                    times=times,K=z[0],free_pole=True,mixed_factor=2,stage=j,iteration=iteration)
+                    times=times,K=z[0],shape_waist=True,free_pole=True,mixed_factor=2,stage=j,iteration=iteration)
             temp.replace(path)
             return hashlib.sha256(path.read_bytes()).hexdigest()
         def checkpoint(z,iteration,cost,mu):
@@ -744,6 +857,7 @@ def main():
         X=o.recover(z);del o
         log("PHYSICAL_NORMAL",stage=j,sha=sha,curvature=float(z[0]),move=float(np.linalg.norm(z-x)),
              height=X[:,0].tolist())
+        waist_audit(cfg,X,times)
         a=compare_chart(cfg,times,X,np.array(cfg["chart_times"]),cfg["second_chart"],f"normal-{j}-ref",out)
         b=compare_chart(cfg,times,X,np.array(cfg["tight_times"]),cfg["third_chart"],f"normal-{j}-tight",out)
         compare_levels(a,b)
