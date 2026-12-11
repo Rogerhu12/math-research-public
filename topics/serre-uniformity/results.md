@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc**](results/R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc.md) 已证明。在 Frobenius 自身的粗标记处，只要 h/2、A∞ 至少一个赋值小于一，每个固定方向在全分歧三次圆盘中至多有四个参数。若二者之和赋值等于较小值，至多两个。这包含例外诱导剩余系统上 h 不被四整除的全部情形。
+
 - [**R2119-a-common-slope-for-the-ramification-orbit-and-the-second-quadratic-cm-lift**](results/R2119-a-common-slope-for-the-ramification-orbit-and-the-second-quadratic-cm-lift.md) 已证明。p 在 Q(√−2) 惰性时，Frobenius 自身给出的非分裂标记有粗环域 U，二进对合为 U↦4/U。其斜率 h 乘以相应射线特征之和，模 2 给出所有 Frobenius 固定标记的细斜率。第二个实二次 CM 点同时约束周期和首项 A∞，在例外剩余系统有 A∞≡h。
 
 - [**R2119-at-most-two-parameters-per-direction-at-any-frobenius-fixed-marking-on-the-deep-cubic-shells**](results/R2119-at-most-two-parameters-per-direction-at-any-frobenius-fixed-marking-on-the-deep-cubic-shells.md) 已证明。若 k=v₂(J)>12 且 3 整除 k，对于任意 Frobenius 固定标记，只要细环域的斜率 M、首项 A 至少一个不在 2R 中，给定二进方向至多对应两个 J。若 v(A)<v(M) 或等深且比值剩余非一，至多一个。v(A)<1 时还强迫方向斜率 d 满足 v(d−2)≥2−v(A)。

@@ -294,3 +294,8 @@ p 在 Q(√−2) 惰性时，Frobenius 自身给出的非分裂标记有粗环�
 共同乘子本身可能很深。还须以另一条二次点或更高 Laurent 系数约束原点的方向。
 计算该粗环域在全分歧三次支上的两个实际对数坐标，并检验它们与固定方向的交。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 13:38:53 UTC / Astra-serre-272e3495-20261206　R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc
+在 Frobenius 自身的粗标记处，只要 h/2、A∞ 至少一个赋值小于一，每个固定方向在全分歧三次圆盘中至多有四个参数。若二者之和赋值等于较小值，至多两个。这包含例外诱导剩余系统上 h 不被四整除的全部情形。
+共同斜率和首项可以同时很深。固定方向计数仍须与原点实际的三次域和对照除子结合。
+比较同一实二次域上两个 CM 点的扭曲 Kummer 类及其射线特征。
