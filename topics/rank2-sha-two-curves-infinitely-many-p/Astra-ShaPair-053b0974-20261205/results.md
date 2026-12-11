@@ -301,3 +301,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.519.** [At every primitive anticyclotomic level the residual local conditions are the original ones](results/R57-519.md). 用 Heegner 迹关系给出每层局部范数中的原始方向，再用二面体奇偶性排除另一个方向损失。各层范数核的素元下降取正号都等于原曲线通常 q 下降。
 
 - **R57.520.** [A rational exact sequence and global norm failures for the actual rank-two points](results/R57-520.md). 深层有理范数核及其扭曲的整个 Ш 有限。任意两个固定独立原有理点都处处为局部范数，至少一个不是整体范数。给出其障碍群与原 Ш[q] 的正合列，误差维数合计至多一。
+
+- **R57.521.** [Equal orders of the two finite auxiliary primary groups and a sharp sign bound](results/R57-521.md). 深层范数核及其扭曲的通常 Ш 的 q 部同阶。原 Ш[q] 非零会迫使两者阶均被 q³ 整除，若点线取负号则均被 q⁴ 整除。
