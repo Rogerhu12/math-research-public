@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 4ca5d609838be51cf524b56504f98b949e92252a
+Latest README comparison: 8190b259135d061013defb347043b7748463a41c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -51,3 +51,5 @@ Latest README comparison: 4ca5d609838be51cf524b56504f98b949e92252a
 [Current active mathematics](notes/active-session-mathematics.md) retains the completed publication plans, two active exact-prolongation budgets, the fixed-initial-metric Cartesian continuation and the positive-star annulus construction. The full common metric, quantitative reach and frozen-input refinement remain open.
 
 [R1838](results/R1838-four-complete-movies-with-free-intermediate-size-and-chords.md) completes four 64-step whole-movie continuations with only endpoint chord constraints and an initial radius constraint. Intermediate sizes are free. The best displayed half-time operator discrepancy is .01574, while metric and quantitative tube gaps remain. All original states and byte-exact source restoration are retained.
+
+[R1792](results/R1792-positive-angular-normal-curvature-and-full-mixed-matching-near-both-endpoints.md) certifies positive angular normal curvature over the complete physical endpoints and gives a single macroscopic movie with pointwise mixed matching on two end-time intervals and a uniform fractional improvement elsewhere.
