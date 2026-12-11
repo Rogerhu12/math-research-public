@@ -177,3 +177,5 @@
 2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2173. Preserve the four highest frequency equations under finite additive material spline steps and prove the required graph and approximation properties across seam, poles and time transitions. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R1980. Four Eulerian direction fields on two grids give complete sampled radial curvature intervals. Only the affine angular-row direction keeps the prescribed waist inside at every sampled point. The remaining Codazzi equation and the cap are open. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R1984. The true angular variational derivative was measured on both completed shoulder fits. Actual independent peaks reach .75640 and .50278. In a material basis aligned with the exact meridian the spectral tolerance is one explicit inequality on two physical residuals. Continue the whole metric and tube checks on the current physical inputs.

@@ -125,3 +125,5 @@
 - [R2173](results/R2173-strict-descent-after-arbitrary-finite-material-spline-corrections.md) After any finite additive material spline correction with auxiliary angular harmonics through order 18, the active eigenvalue labels still form a finite graph. A same-class additive direction strictly lowers the complete fixed-metric maximum.
 
 - [R1980](results/R1980-a-curvature-interval-along-each-conjugate-ray-of-the-balanced-shoulder.md) Exactly transports a prescribed principal-curvature interval to the waist; the affine angular-row direction passes its sampled test with the actual waist at 49 phases.
+
+- [R1984](results/R1984-the-physical-angular-differential-and-two-exact-shoulder-metric-residuals.md) Two physical scalar residuals have exactly the shoulder isometry zero set. Independent 17/25-phase evaluations of the previous full-vector fits reach .75640/.50278 relative Gram error.
