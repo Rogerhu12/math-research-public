@@ -46,7 +46,7 @@ class Circles:
         srr=(T*Xrru).sum(1)+((Xru*Xru).sum(1)-sr*sr)/s
         Tr=(Xru-T*sr[:,None])/s[:,None];Tu=(Xuu-T*su[:,None])/s[:,None]
         Trr=(Xrru-T*srr[:,None]-2*Tr*sr[:,None])/s[:,None]
-        b=self.base.profile_kernel(13,[r],.078,.985)
+        b=self.base.profile_kernel(13,np.asarray([r]),.078,.985)
         coeff=np.zeros((4,self.n,3,self.angular))
         if r>.078 and r<.985:
             for i,(k,t,p,j) in enumerate(self.tags):
@@ -86,7 +86,7 @@ class Circles:
         vrr=srr[:,None]*T+2*sr[:,None]*Tr+s[:,None]*Trr
         znew=np.array([w[0].mean(0)+spec(v,-1),w[1].mean(0)+spec(vr,-1),v,
                        w[3].mean(0)+spec(vrr,-1),vr,su[:,None]*T+s[:,None]*Tu])
-        b0,b1,b2=[v[0] for v in self.base.profile_kernel(13,[r],.078,.985)]
+        b0,b1,b2=[v[0] for v in self.base.profile_kernel(13,np.asarray([r]),.078,.985)]
         center=c[self.angular:].reshape(7,3)
         znew[0]+=b0@center;znew[1]+=b1@center;znew[3]+=b2@center
         if not der:memo[0]=znew;return znew
@@ -201,6 +201,31 @@ class Price:
             sl=slice(n*j,n*(j+1));d.append(np.einsum('n,ni,nic->c',w[sl],z[sl],b[1])/max(val[sign],1e-12))
         return val,np.concatenate(d)
 
+
+def latitude_velocity_check(price,r,phase,c):
+    w=price.W.ring(r,c,False);u,rdir,t,_,ru,tt=w
+    (s,ell,drift),H,Wo=price.data(r,phase)
+    _,_,sr,*_=price.W.ring_base(r)
+    raw=t/s[:,None];rawu=(tt-raw*np.einsum('ij,ij->i',raw,tt)[:,None])/s[:,None]
+    k=np.linalg.norm(rawu,axis=1);h=Wo-drift;hu=spec(h,1)
+    n=len(s);i=np.arange(n)[:,None];j=i+np.arange(1,n+1)[None]
+    def integral(v):
+        v=.5*(v+np.roll(v,-1))*2*np.pi/n;a=np.r_[0.,np.cumsum(np.tile(v,2))]
+        return a[j]-a[i]
+    root=np.sqrt(H);eps=1e-6
+    arc=abs(h[j%n]-h[i]-integral(sr))-np.sqrt(1+eps)*integral(root*k)-eps*(root[j%n]+root[i])
+    out=dict(trapezoid_arc_excess=float(np.max(arc)),minimum_turn_rate=float(k.min()))
+    if k.min()<1.e-9:return out
+    e=rawu/k[:,None];nrm=np.cross(raw,e);h1=(hu-sr)/k;disc=H-h1*h1
+    sg=np.where(np.einsum('ij,ij->i',rdir,nrm)>=0,1.,-1.)
+    V=h[:,None]*raw+h1[:,None]*e+(sg*np.sqrt(np.maximum(0.,disc)))[:,None]*nrm
+    err=(rdir-rdir.mean(0))-(V-V.mean(0))
+    d=np.linalg.norm(err,axis=1)/root
+    out.update(minimum_signed_square=float(disc.min()),velocity_difference=float(d.max()),
+       velocity_center_correction=(V.mean(0)-rdir.mean(0)).tolist(),
+       local_sign_switches=int(np.count_nonzero(sg!=np.roll(sg,1))))
+    return out
+
 def main(inputs):
     fs,ps,cs,bs,ds,ks,ms,chiral,parent,radial,out=map(Path,inputs)
     def mod(p,n):
@@ -270,6 +295,16 @@ def main(inputs):
                 if mark and min(mark.values())<.997*min(marks.values()):continue
                 co[j]=new;records.append(dict(epoch=epoch,time=float(times[j]),gain=gain,old_error=before,upper_lower=[a.tolist() for a in fine1],marked=mark))
                 save();print('CHANGED COMPLETE PHYSICAL TIME PAIR',records[-1],flush=True);break
+    vel=[]
+    for t in times:
+        it=int(np.argmin(abs(times-t)))
+        for side,ph in enumerate(endphi):
+            for r in (.1229,.291,.442,.615,.7508,.9633):
+                vel.append(dict(t=float(t),side=side,r=r,**latitude_velocity_check(AA,r,float(t*ph),co[it,side])))
+    (out/'closed-latitude-radial-velocity-and-angle-arc-checks.json').write_text(json.dumps(vel))
+    print('ARC NECESSITY CHECK, MINIMUM SIGNED SQUARE, RAW VELOCITY DISCREPANCY',
+          max(v['trapezoid_arc_excess'] for v in vel),min(v.get('minimum_signed_square',0) for v in vel),
+          max(v.get('velocity_difference',0) for v in vel),flush=True)
     unseen=np.unique(np.r_[times,.039,.142,.297,.486,.641,.829,.947,(times[:-1]+times[1:])/2])
     result=report(unseen)
     (out/'independent-time-grid-of-the-nonplanar-tangent-hu-movie.json').write_text(json.dumps(result))
