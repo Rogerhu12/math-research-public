@@ -389,3 +389,5 @@
 - [单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)。基球全时法管至少 $.885$，真实横截剪切后的法管仍 $>.88476$。核射线材钟的双点障碍给任共同误差 $>.9989$。
 
 - R940 已证明 [三时窗真补片](results/R940-a-true-common-negative-metric-goes-past-the-crossing-height-with-global-balls-in-three-time-windows.md) 共同负K真补到.002230，越过实相交点；三正长时窗整带与两片双序法球.8979，仍须越过扫端。
+
+- R940 已证明 [全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
