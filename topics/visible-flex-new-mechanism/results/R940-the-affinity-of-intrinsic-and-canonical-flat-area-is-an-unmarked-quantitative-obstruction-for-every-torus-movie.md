@@ -38,3 +38,17 @@ $$-\operatorname{div}(C\nabla p)=-\operatorname{div}(R^\top T u/L).$$
 The log-affinity variation has a direct coframe term $((Rw)u^\top/L):\delta T$, an area term $-\delta A/(2A)$ and a conductivity term $S:\delta C$ integrated over the material torus, where
 $$S=-\operatorname{sym}(\nabla p\,w^\top)-ww^\top/(2E).$$
 The adjoint sign follows by differentiating $-\operatorname{div}(Cw)=0$ and integrating by parts twice. The area term is global and the two other terms are integrated against the coordinate measure. Thus all spatial world directions share one scalar adjoint. The expression also applies to a positive definite comparison tensor through an arbitrary matrix square root $T$. Numerical quadrature and its discrete adjoint require their own resolution check.
+
+## A direct unmarked obstruction on the equal-area affine torus
+
+For the retained signed fractional affine field 134 on the two-world quarter torus, the full spatial integrals give
+
+$$
+ |B(G_{332})-B(G_0)|>.01254679930.
+$$
+
+Consequently every common metric after arbitrary smooth material diffeomorphisms, including changes of homology marking and orientation, has relative error greater than $.00313670561$ on this movie. With continuous registration from the identity the direct marked energies at phases 0 and 315 strengthen the lower error to $.05078434514$.
+
+At a phase the true world is the raw quintic spline followed by its recorded Möbius transformation, a fixed positive affine matrix, and a positive similarity. The similarity cancels in $B$ and the trial energies. The two trial forms are the exact dyadic quintic periodic lifts plus the coordinate differentials. Their cohomology matrix $M$ satisfies $M/\det M\preceq H\preceq M$. Each length divided by the square root of trial energy times area differs from the canonical affinity by at most $\sqrt{2(\det M-1)/(\det M+\sqrt{\det M})}$. The area, both trial lengths, and the three entries of $M$ were enclosed on the same spatial cells. The tensor Gauss rule bounds every eighth directional remainder by interval differentiation; 7,095, 6,699 and 6,800 accepted leaves cover phases 0, 332 and 315, respectively.
+
+The distance between the directed phase intervals gives the positive separation. The upper estimate on the universal affinity change is increasing, and directed bisection yields the stated strict lower bound. This tests the actual affine image on the complete domain. It applies to any common metric one might choose during subsequent relabeling of these fixed images. [Integral implementation](../scripts/r940_enclose_the_unmarked_area_affinity_and_both_trial_energies_of_a_conformally_and_affinely_changed_spline_torus.py) · [Physical input and certificate](../scripts/r940_measure_the_actual_affine_quarter_torus_against_arbitrary_material_registrations_by_its_canonical_flat_area_affinity.py) · [Calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48814915650).
