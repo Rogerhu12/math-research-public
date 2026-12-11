@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7be96dc272b4fd233789f4f52d6387a642ef3e48
+Latest README comparison: bfc8b239a77bde9eaefbb853387164ade475ccea
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -45,3 +45,5 @@ Latest README comparison: 7be96dc272b4fd233789f4f52d6387a642ef3e48
 [R2059](results/R2059-the-total-solid-angle-and-a-marked-direction-transport-on-the-resonant-sphere.md) A necessary solid-angle bracket and a conditional exact marked transport. Two true-sphere budgets returned 230.084 and 41.238 ppm.
 
 [R2110](results/R2110-release-the-final-surface-at-fixed-metric-and-marked-trajectory.md) The fixed R2106 section 2 metric admits a changed path sampling .900 ppm after releasing the other time sections while keeping the marks.
+
+[R2114](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md) With the same R2094 section 2 initial form and all 19 node surfaces prescribed, degrees 25 and 28 sample .80218 and .78790 ppm. Section 0 supplies the whole-domain test.
