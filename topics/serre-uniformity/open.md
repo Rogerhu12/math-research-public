@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-opposite-central-characters-and-simultaneous-local-triples-in-deep-b2**](results/R2119-opposite-central-characters-and-simultaneous-local-triples-in-deep-b2.md) 已证明。整 B2 且 9 整除 p+1，若 k 为零，则两条真实大块有理点的三分点中心特征精确互为相反数。在 p 与二处两点都局部三整除。两特征在三以外只能分歧于 p 为局部立方的分裂三次亏损素数。
+
+仍需排除这对相反特征的实现。即便两条特征均为零，也只给两点同时全局三整除，未排除更深或非零细块。 用在复共轭下唯一归一的 1−ω 除点，使两点之和等于有序大块。利用二处的消失同时消去可能的导子九特征。
+
 [**R2119-a-positive-part-second-moment-for-all-the-true-pole-phases-together**](results/R2119-a-positive-part-second-moment-for-all-the-true-pole-phases-together.md) 已证明。双零分支在每个尖点对所有射影向量同时得到带显式常数和中心的二次矩上界，任意固定比例的极点质量至少分散在常数倍 min(p²,H/(p log p)) 个不同向量及素数上。
 
 仍容许接近全部射影向量同时出现。给定高度的个别向量界和新的二次矩并未排除总质量约为 H。 辅助函数在实际点可以有零点。用到 J 直线的范数控制其重数，另在其余十一个尖点施加导数同余，再对首个非零系数使用乘积公式。
