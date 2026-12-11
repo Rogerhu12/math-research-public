@@ -247,3 +247,5 @@
 - [R2261](results/R2261-independent-spline-position-fields-lower-the-fourth-level-three-contact-price.md) certifies physical spline directions below the old fourth-level three-contact price, reaching 1.344852 parts per billion against the original bound above 1.4720634.
 
 - [R2098](results/R2098-varying-the-positive-time-denominator-under-a-shared-gram-fit.md) Joint changes of the positive Bernstein weights and position controls leave sampled spectral errors above 1.89 ppm on each of three designs.
+
+- [R2102](results/R2102-eliminating-high-time-numerator-modes-by-a-second-schur-solve.md) With the same inherited positive time weight the three finite shared designs have spectral samples 1.67043, .75474 and .95504 ppm. The two smaller results use different induced reference forms.
