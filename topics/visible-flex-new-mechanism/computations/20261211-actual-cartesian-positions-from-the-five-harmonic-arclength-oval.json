@@ -11,11 +11,14 @@
     0.008,
     0.019,
     0.041,
+    0.054727,
     0.078,
     0.121,
     0.175,
     0.242,
+    0.254166,
     0.319,
+    0.331482,
     0.398,
     0.479,
     0.565,
@@ -52,14 +55,13 @@
   ],
   "schedule": [
     {
-      "steps": 39,
-      "angles": 39,
-      "shift": 0.349,
+      "steps": 32,
+      "angles": 46,
+      "shift": 0.166,
       "off": [
-        0.112,
-        0.392,
-        0.631,
-        0.892
+        0.127,
+        0.458,
+        0.897
       ],
       "times": [
         0,
@@ -68,27 +70,26 @@
         0.75,
         1
       ],
-      "focus": 0.957,
-      "bend": 0.88,
-      "orient": 0.39,
+      "focus": 0.956,
+      "bend": 1.24,
+      "orient": 1.38,
       "hinge": 0.009,
-      "spec": 1.8,
-      "threshold": 0.019,
-      "price": 14,
-      "mu": 0.00058,
-      "slabs": 8
+      "spec": 2.7,
+      "threshold": 0.022,
+      "price": 20,
+      "mu": 0.0015,
+      "slabs": 16
     },
     {
-      "steps": 46,
-      "angles": 48,
-      "shift": 0.727,
+      "steps": 43,
+      "angles": 52,
+      "shift": 0.592,
       "off": [
-        0.041,
-        0.223,
-        0.451,
-        0.631,
-        0.854,
-        0.978
+        0.048,
+        0.254,
+        0.492,
+        0.701,
+        0.921
       ],
       "times": [
         0,
@@ -97,18 +98,18 @@
         0.75,
         1
       ],
-      "focus": 0.966,
-      "bend": 1.7,
-      "orient": 0.58,
+      "focus": 0.972,
+      "bend": 2.2,
+      "orient": 2.1,
       "hinge": 0.0049,
-      "spec": 2.9,
-      "threshold": 0.015,
-      "price": 26,
-      "mu": 0.00027,
-      "slabs": 16
+      "spec": 4.1,
+      "threshold": 0.017,
+      "price": 31,
+      "mu": 0.0025,
+      "slabs": 24
     }
   ],
-  "continuation": "Release eight common arclength curvature coefficients in the true Cartesian map including its prescribed normal acceleration. Retain the same first-mode physical motion and price the actual endpoint difference and waist curvature. Solve the whole sphere with the full Cartesian Gram, both radial scales and the physical tube tests. Use the waist Hermite term without radial reversal, test all first and second physical jets at displaced waist coefficients before fitting.",
+  "continuation": "Retain eight active physical arclength curvature coefficients after 85 accepted steps, insert three true physical radial knots, extend angular order and replace both horizontal convexity and the K/c price by the cylindrical support margin at every point. Independently inspect the input and both changed Cartesian families including their actual polar and waist jets.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -122,19 +123,29 @@
   ],
   "first_motion": 0.004,
   "start_eta": 0,
-  "modes": 11,
+  "modes": 13,
   "xs": [
     0.455941323,
     0.35688209,
     1.05029669,
-    0.32858
+    0.32858,
+    0.3144281404,
+    0.0455530935,
+    0.187066276,
+    0.6682111,
+    1.4040796464
   ],
   "ys": [
     0.069749,
     0.061831,
     0.734992,
     0.176139,
-    0.331482
+    0.331482,
+    0.227059,
+    0.270567,
+    0.915292,
+    0.054727,
+    0.254166
   ],
   "outer": 1.487,
   "speed_knots": [
@@ -157,13 +168,34 @@
   ],
   "sources": [
     {
-      "id": 16513599906,
-      "zip": "d8e5c2a3f7cb32d7d754b769c4ab82e8258eb258282b7763d1894b7013d47f3f",
-      "input": "annulus/direct-1.npz",
-      "sha": "e6dad061fd2183c51d583f1d2414eebf8a5e897e0d7a84e2c0afb265914ed338"
+      "id": 16521145242,
+      "zip": "ab216bbd035677aa52a918b17a540bee53233b5d911c6260aa267fb5cd168725",
+      "sha": "bb8e3d3e2bb0192f3ed9bb24cbf4b86ead1ee9eacded64a0eeb2716b0ca20ca2",
+      "input": "annulus/direct-1.npz"
     }
   ],
   "gap": 0.8988,
   "turn_weight": 15,
-  "gap_weight": 1480
+  "gap_weight": 1480,
+  "source_knots": [
+    0,
+    0.008,
+    0.019,
+    0.041,
+    0.078,
+    0.121,
+    0.175,
+    0.242,
+    0.319,
+    0.398,
+    0.479,
+    0.565,
+    0.652,
+    0.743,
+    0.83,
+    0.896,
+    0.948,
+    0.98,
+    1
+  ]
 }
