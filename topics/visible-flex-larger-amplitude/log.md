@@ -363,3 +363,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1742. Integrated a whole sliding nonplanar geodesic strip and localized metric and curvature defects on six closed reversed-time returns.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1728. Optimized one mixed angular material metric together with the frame curvatures, checked nonconstant inversion independently, and measured both sides of the actual developed interface.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1746. Detected an exact obstruction beyond all ordinary edge derivatives and excluded the six sliding return blends.

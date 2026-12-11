@@ -280,3 +280,5 @@
 - [R1742](results/R1742-a-sliding-space-geodesic-and-the-reversed-time-returns.md) Six explicit spatial annuli invert the full ruling map, with signed product .30, initial diameter <2.62, displacement >.546 and changing images. Reversing auxiliary time joins two free pole returns. Strip errors <9e-14, whole longitudinal ≥.1067. The first three curvature peaks lie inside the transition.
 
 - [R1728](results/R1728-one-material-conformal-metric-for-the-quarter-turn-sphere.md) parametrizes the shared symmetric metric up to one material relabeling, separates the exact even and odd Gauss equations, and tests the coupled physical mean-curvature response.
+
+- [R1746](results/R1746-the-forced-leading-direction-beyond-all-transverse-jets.md) Two-variable analytic comparison across a flat cutoff forces the leading departure to be a common tangential field where angular normal curvature magnitudes change. Opposite-time phases and two labels exclude all six R1742 blends at every fixed cutoff, even with arbitrary analytic free layers behind the same edge data.
