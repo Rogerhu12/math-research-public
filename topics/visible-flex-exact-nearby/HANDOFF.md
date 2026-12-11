@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：3ba2de1f176a891fc6d4e682961df7d93de3201f。
+最近读规：fcc1e2ae551ca400d41d7fd1caedf31ab7e0798f。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -40,3 +40,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两实平肩的整圈直母线及共同曲率作用](results/R634-common-curvature-and-the-whole-circle-rulings-at-the-two-material-ends.md)，三重旋转下母线可全圈横截变化，单成员两个真线矩可由共同平锥内的紧支度量变化有界反演。
 
 - **已证明** [R634 一份共同静态源的三线矩全频率判据](results/R634-a-radial-moment-test-for-one-common-source-on-the-real-rulings.md)，从实际直母线和斜率写出三组实核，全部角模与解析参数矩共享同一组半径矩。
+
+- **已证明** [R634 真南外延圆法向截口及两端整高度判据](results/R634-the-southern-round-cut-and-the-spatial-height-of-both-circular-receivers.md)，南法向高度 .30 的非平行物质截线严格凸。两圆域接收盘各仅需同标记的边缘高度相合。
