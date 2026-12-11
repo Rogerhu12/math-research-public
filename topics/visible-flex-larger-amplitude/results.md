@@ -267,3 +267,5 @@
 - [R2002](results/R2002-whole-sphere-redesign-with-both-regular-disks-and-a-free-radial-metric.md) 在 R1365、R1736 两类物理种子上按整圈平均同时放开三维位置和整个径向度量。四次全预算返回，第二种中间字弦比达 .200680 但度量和曲率均超限。
 
 - [R1884](results/R1884-the-explicit-sub-ppm-moving-polar-disk-has-a-quantitative-reach-bound.md) proves whole-disk Euclidean reach greater than .33178 for every time of the explicit R1876 sub-ppm polar cap, including its boundary conormals.
+
+- [R1937](results/R1937-whole-surface-area-and-curvature-variations-at-the-upright-counterturn.md) The R1925 upright area derivative exceeds 30. For every interior upright flat, any continuous arm retuning cancelling the leading area change must strictly decrease integrated mean curvature. Includes whole-core quadratures.

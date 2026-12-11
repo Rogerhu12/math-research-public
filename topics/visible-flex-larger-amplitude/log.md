@@ -513,3 +513,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 12:18 UTC Astra-larger-6b811939-20261207 R2002. Computed the angular means and their full derivative in a free radial space with regular disk centers and all seam constraints. Native run 48779157388 accepted 176,202,209,209 steps from two actual inputs. The four final spectral errors exceed .0047. Continue the full free movie and spatial solves separately. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 12:20 UTC Astra-larger-6b811939-20261207 R1884. Certified both curvature inequalities and both rim signs on the entire moving explicit polar disk, giving quantitative reach on the same family as the three sub-ppm Gram bounds. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 12:20 UTC Astra-larger-6b811939-20261207 R1937. At the upright counterturn a split corner prevents simultaneous first-order area and integrated mean curvature matching by arm retuning. Continue the whole metric and tube checks on the current physical inputs.
