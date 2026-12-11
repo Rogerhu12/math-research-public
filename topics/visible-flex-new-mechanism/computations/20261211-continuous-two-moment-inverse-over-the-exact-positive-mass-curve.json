@@ -1,1 +1,1 @@
-{"local_scalar_pad":0.001,"time_width":0.012,"beta_width":0.0005}
+{"local_scalar_pad":0.001,"time_width":0.012,"beta_width":0.0005,"coefficient_roundoff_limit":1e-8}
