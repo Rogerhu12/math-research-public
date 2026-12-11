@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/larger-6b811939-complete-the-interrupted-original-centre-grids.yml]
+    paths: [.github/workflows/larger-6b811939-common-metric-centres-of-the-unchanged-resonant-motion.yml]
 permissions:
   contents: read
   actions: read
