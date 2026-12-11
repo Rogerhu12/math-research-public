@@ -407,7 +407,7 @@
 
 - R940 已证明 [两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
 
-- [双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。独立17钟对数谱峰1.90453→.75417，D₀<7.52214062、全时管≥.75221437、两号>2.26795014/2.72105271、像差≥.06145；256时窗0余，整材图Jac分子>.28917293；同一登记四个真实时刻已严排任固定g的相对误≤.52311。另十二步共正张量25钟独谱.36747、真焦失门；加.00128614外平行后49钟峰.368835。又五步真改形使五次重解的中心面积协方差上特征值幅.09908→.05004。
+- [双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。独立17钟对数谱峰1.90453→.75417，D₀<7.52214062、全时管≥.75221437、两号>2.26795014/2.72105271、像差≥.06145；256时窗0余，整材图Jac分子>.28917293；同一登记四时严排误≤.52311，任登记两整球严排误≤.004。另十二步共正张量25钟独谱.36747、真焦失门；加.00128614外平行后49钟峰.368835。再七步两框驱动真物，33钟独谱.336625。另一五步实体的全域协方差检验严降>.04879，任登记仍需>.001。
 - [同一球面正交因子同时检验中心面积和全部真实材料标记](results/R940-one-orthogonal-map-simultaneously-tests-the-centered-area-and-every-material-mark-of-two-approximately-isometric-spheres.md)。真实配准在圆球上的Dirichlet能量余经球圈积分给一致角误差，转到世界以已证终图逆的Lip定价，两号宏与面积旋转同选。
 
 - [第二环面积谐图及三维时变改形](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)同靶峰降至.335562849，已知焦峰过有限独立网；[75段两端非零极移](<results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md>)经严积分仍有45.9296 ppm注册误差下界。
