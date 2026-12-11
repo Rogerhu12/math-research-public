@@ -73,6 +73,31 @@ def directions(K,t,B,L):
     return modes
 
 
+def least_eigenvalue(T):
+    a=(T[:,0]*T[:,0]).sum(-1);b=(T[:,0]*T[:,1]).sum(-1);c=(T[:,1]*T[:,1]).sum(-1)
+    return .5*(a+c-np.hypot(a-c,2*b))
+
+
+def whole_edge_lower(A,B,attained,tolerance=2e-8):
+    # Jensen's exact quadratic Gram difference bounds every time, at each of these material sites.
+    # Maintain a separately attained upper bound on the least eigenvalue over this and all earlier visited edges.
+    stack=[(A,B,0)];lower=np.inf;vis=0
+    while stack:
+        a,b,level=stack.pop();u=b-a;ga=least_eigenvalue(a);gb=least_eigenvalue(b);vis+=len(a)
+        a0=(u[:,0]**2).sum(-1);a1=(u[:,1]**2).sum(-1);a2=(u[:,0]*u[:,1]).sum(-1)
+        c=.5*(a0+a1+np.hypot(a0-a1,2*a2))
+        v=np.clip(.5+(ga-gb)/(2*np.maximum(c,1e-30)),0.,1.)
+        bound=(1-v)*ga+v*gb-v*(1-v)*c
+        w=least_eigenvalue(a+v[:,None,None]*u)
+        attained=min(attained,float(min(ga.min(),gb.min(),w.min())))
+        split=(bound<attained-tolerance) if level<17 else np.zeros(len(a),bool)
+        if (~split).any():lower=min(lower,float(bound[~split].min()))
+        if split.any():
+            aa=a[split];bb=b[split];mid=.5*(aa+bb)
+            stack.extend(((aa,mid,level+1),(mid,bb,level+1)))
+    return lower,attained,vis
+
+
 def main():
     ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     W,sampled,clock,ix,k,cfg,marks=recover(p)
@@ -132,6 +157,7 @@ def main():
         initial_frames[i]=np.linalg.inv(np.linalg.cholesky(unscaled@unscaled.swapaxes(1,2)))
     # Keep all endpoint-protected physical trials for the fixed tensor. Price the original and every improving
     # trial against both signed contact banks; a candidate rejected by the metric cannot be accepted.
+    node_values=set(tk);previous_frames={};time_bound=np.ones(len(choices));found=np.ones(len(choices));vis=np.zeros(len(choices),np.int64)
     for j,t in enumerate(times):
         Z,D=bases(float(t),bw)
         for i in usable:
@@ -140,8 +166,16 @@ def main():
             scores[i]=np.maximum(scores[i],[1-e[:,0].min(),e[:,1].max()-1])
             R=initial_frames[i]@T;v=np.linalg.eigvalsh(R@R.swapaxes(1,2))
             induced[i]=np.maximum(induced[i],[1-v[:,0].min(),v[:,1].max()-1])
+            found[i]=min(found[i],float(e[:,0].min()))
+            if t in node_values:
+                if i in previous_frames:
+                    edge,found[i],count=whole_edge_lower(previous_frames[i],Y,found[i]);time_bound[i]=min(time_bound[i],edge);vis[i]+=count
+                previous_frames[i]=Y.copy()
         if (j+1)%100==0:S['spectral_progress']=[j+1,scores.tolist()];write()
-    better=[i for i in usable if i==0 or max(scores[i])<max(scores[0])-1e-9]
+    sampled=scores.copy();scores[:,0]=np.maximum(scores[:,0],1-time_bound)
+    S['sampled_spectrum']=sampled.tolist()
+    S['whole_time_on_held_sites']=dict(maximum_deficit_majorants=(1-time_bound).tolist(),attained_deficits=(1-found).tolist(),interval_rows=vis.tolist())
+    better=[i for i in usable if i==0 or max(scores[i])<max(sampled[0])-1e-9]
     live=set(better);overloads={}
     for j,t in enumerate(geo):
         Z,D=bases(float(t),bg)
