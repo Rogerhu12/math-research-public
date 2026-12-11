@@ -309,3 +309,5 @@
 - [R2195](results/R2195-a-continuous-nonlinear-ambient-correction-on-the-fixed-fourth-level-sphere.md) A continuous nonlinear ambient correction keeps full reach above .330796 and the uniform relative metric error below .980 ppm. The measured maximum on 263 times changes from 1.681712395 to 1.635641229 ppb.
 
 - [R2297](results/R2297-full-strength-normal-tubes-for-all-twelve-fifth-level-position-directions.md) All 3,730 remaining curvature roots pass for the full twelve-direction convex hull, proving full-time reach at least .3308 for both actual fifth-level R2265 selections.
+
+- [R2199](results/R2199-three-compact-cubic-position-corrections-on-the-fixed-material-sphere.md) The same full-time .980 ppm and reach bounds survive the three physical cubic levels. On 38 independent time sections the peak drops from 1.63564 through 1.59231 and 1.56708 to 1.53962 ppb.
