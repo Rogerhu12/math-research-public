@@ -35,12 +35,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16570594273/zip" > parent.zip
-          echo '2a03ecb939c1f0e4052e05b905490777f72d8bffe41ebe47a9d43bdf8e62531e  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16563660775/zip" > parent.zip
+          echo 'e500413c29082c71a2c2090689841f2eccbd3e8b779f1e346e0e241e3224aa92  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'pair-1.npz' > 'annulus/pair-1.npz'
-          echo 'ae95cece8742bf096a85db268a7d8393377f03c030d2528aa64cb2408599cede  annulus/pair-1.npz' | sha256sum -c -
-      - name: Enclose the direct physical endpoints on all radial and angular panels
+          echo '03de00cd2c5aed06e6543e6dc45bd4336b0507ef395e44fa61c2e9965a3ad4b0  annulus/pair-1.npz' | sha256sum -c -
+      - name: Enclose the entire physical interpolation with extra tube margin
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
