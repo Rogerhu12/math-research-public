@@ -1,0 +1,16 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "cae1c2f321dfde05e7418f122c1fdb5c884cf08e",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "4234f4b4e99ced5b70eae321bdf08d9ea66fa2ac",
+    "files": [
+      {
+        "name": "hull_certificate.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 4151,
+        "git_sha": "1f5c4ded51fe9f760e8cb11979e888e85b709085"
+      }
+    ]
+  }
+}
