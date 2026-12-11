@@ -194,6 +194,7 @@ jobs:
           Path('physical-program').write_text(names[cfg['stage']])
           with open(os.environ['GITHUB_ENV'],'a') as out:print("FIFTH_CAP_MATERIAL_STAGE="+cfg['stage'],file=out)
           programs=['r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances.py',*names.values()]
+          programs.append('r940_fit_rigid_copies_of_the_true_initial_material_disks_and_one_common_spatial_rotation_on_both_closed_fifth_sphere_hemispheres.py')
           subprocess.run(['python','-m','py_compile',*programs],cwd='topics/visible-flex-new-mechanism/scripts',check=True)
           manifest='''16343934179 b905d59172e77420ef2a71c6e8801efcc5c55eaac4a8a2a67743f641c2ac5af2 finite
           16358623883 bb019e02210156e56c04a2fd7206c44adf28b3144086c40817cb47537ff26c03 finite
@@ -269,12 +270,18 @@ jobs:
               radial=list(root.rglob('angular_radial_actual_fifth_waist_world_and_its_induced_initial_metric.json'))
               ready=bool(radial and all('physical_height_windows' in json.loads(p.read_text()) and 'coef' in json.loads(p.read_text()) for p in radial))
               if not ready:
-                  if any(json.loads(p.read_text()).get('steps') for p in radial):raise ValueError('cannot identify stored changed radius')
-                  cfg['stage']='radial'
-                  Path('physical-program').write_text(names['radial'])
-                  with open(os.environ['GITHUB_ENV'],'a') as out:print('FIFTH_CAP_MATERIAL_STAGE=radial',file=out)
-                  (Path('responses')/'resumed-fiber-time-parameters.json').write_text(json.dumps(cfg))
-          if cfg['stage']=='radial':
+                  unresolved=[json.loads(p.read_text()) for p in radial]
+                  if any(v.get('steps') or any(any(c!=0 for c in row) for row in v.get('coef',[])) for v in unresolved):
+                      raise ValueError('cannot identify a stored changed radius')
+                  fibers=list(root.rglob('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json'))
+                  if any('independent' in json.loads(p.read_text()) for p in fibers):
+                      with open(os.environ['GITHUB_ENV'],'a') as env:print('FIFTH_CAP_IDENTITY_ON_COMPLETE_FIBER=true',file=env)
+                  else:
+                      cfg['stage']='radial'
+                      Path('physical-program').write_text(names['radial'])
+                      with open(os.environ['GITHUB_ENV'],'a') as out:print('FIFTH_CAP_MATERIAL_STAGE=radial',file=out)
+                      (Path('responses')/'resumed-fiber-time-parameters.json').write_text(json.dumps(cfg))
+          if cfg['stage'] in ('radial','free_axes'):
               ends=list(Path('auxiliary').rglob('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json'))
               full=[p for p in ends if 'independent' in json.loads(p.read_text())]
               if full:
