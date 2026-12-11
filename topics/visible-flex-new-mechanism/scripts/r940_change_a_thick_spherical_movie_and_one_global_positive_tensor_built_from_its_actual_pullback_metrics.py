@@ -1,0 +1,179 @@
+"""Change full spherical worlds, material maps and an explicit global SPD tensor on the same material sphere."""
+import json,sys
+from pathlib import Path
+import numpy as np
+from scipy.optimize import linprog
+from scipy.sparse import csr_matrix
+from scipy.spatial.transform import Rotation
+import r940_enclose_the_joint_time_and_angle_jacobian_of_the_spherical_movie_with_its_two_certified_marked_ends as prev
+
+movie=prev.movie;core=movie.core;joint=core.joint;free=core.free
+
+
+def sym(U,value):
+    return (U*value[:,None,:])@U.transpose(0,2,1)
+
+
+class TargetGrid(core.Grid):
+    def prepare(self,coeffs,seed_worlds,degree):
+        self.A0=self.A.copy();self.B0=self.B.copy()
+        rows=[]
+        for co,world in zip(coeffs,seed_worlds):
+            logs,_,_,pack=self.evaluate(co,world)
+            rows.append(sym(pack[4],logs))
+        rows.append(np.broadcast_to(np.eye(2),rows[0].shape))
+        self.matrices=np.stack(rows,axis=1)
+        self.features=core.smooth.basis(self.n,degree)[0]
+
+    def set_metric(self,weights):
+        q=self.features@weights.T
+        Q=np.einsum("ni,nijk->njk",q,self.matrices)
+        val,U=np.linalg.eigh(Q)
+        S=sym(U,np.exp(-val/2))
+        self.A=self.A0*S[:,0,0,None]+self.B0*S[:,1,0,None]
+        self.B=self.A0*S[:,0,1,None]+self.B0*S[:,1,1,None]
+        self.spec_frame=S
+        self.metric_eigen=val
+        self.metric_axes=U
+
+    def target_derivative(self,V):
+        val,U=self.metric_eigen,self.metric_axes
+        tangent=U.transpose(0,2,1)@self.spec_frame@V
+        rotated=U[:,None].transpose(0,1,3,2)@self.matrices@U[:,None]
+        a=(val[:,1]+val[:,0])/2;b=(val[:,1]-val[:,0])/2
+        ratio=np.ones_like(b);good=b>1e-8;ratio[good]=np.sinh(b[good])/b[good]
+        divided=np.exp(a)*ratio
+        F=np.exp(val)[:,:,None]*np.eye(2)[None]
+        F[:,0,1]=F[:,1,0]=divided
+        d=-np.einsum('nai,nsab,nab,nbi->nis',tangent,rotated,F,tangent,optimize=True)
+        return (d[:,:,:,None]*self.features[:,None,None,:]).reshape(len(V),2,-1)
+
+
+def main():
+    c=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
+    get=lambda n:np.load(next(root.rglob(n)))
+    st=get('both-physical-ends-interior-and-the-complete-material-path.npz');raw=get('complete-three-integral-contact-corrected-spherical-motion.npz');bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
+    data=get('all-time-smooth-material-volume-map-with-the-two-strict-endpoints.npz');marks=get('literal-physical-movie-and-its-registered-ends.npz')
+    physical0=np.stack([st[k] for k in ('initial','terminal','middle')]);physical=physical0.copy();axes=st['axes']
+    field=data['field'];L=int(np.sqrt(field.shape[1]))-1
+    assert np.array_equal(marks['angular'],field[1]) and np.array_equal(axes,data['axes'])
+    def clock(t):
+        return (1-t)*field[0]+t*field[1]+t*(1-t)*np.einsum('j,jab->ab',np.cos(np.arange(len(field)-2)*np.arccos(2*t-1)),field[2:])
+    m=joint.Model(6);m.centers=list(np.split(axes,np.cumsum([2*k+1 for k in range(6)])))
+    pts,ws=joint.quad(c['quad']);mt=m.tab(pts);tab=free.first.last.RawGeometry(axes,pts).B
+    ref=tab@raw['coeff'][0];don=raw['donor']
+    _,_,A,M,_=free.geo.moments(ref,np.zeros_like(ref),tab@don,ws,0.,0.,True)
+    def section(coeff):
+        return free.prev.Section(m,coeff,float(bal['offset']),mt,ws,don,[M,M*M-4*np.pi*A])
+    def blend(t):return np.array([1-t,t,4*t*(1-t)])
+    times=np.array(c['times']);at=np.linspace(0.,1.,c['audit_times'])
+    ref_times=np.array(c['tensor_sections']);rc=[clock(t) for t in ref_times];rs=[section(blend(t)@physical0) for t in ref_times]
+    target=np.zeros((len(ref_times)+1,(c['degree']+1)**2));target[-2,0]=.5
+    nm=(c['angle_degree']+1)**2;angles=np.zeros((2,nm,3))
+    ns=np.array(c['shape_columns']);total=np.cumsum([0,*ns,3*nm,3*nm,target.size]);N=int(total[-1])
+    sl=[slice(int(i),int(j)) for i,j in zip(total[:-1],total[1:])]
+    I=np.eye(49)[1:1+max(ns)];dh=2e-6
+    def grid(level,rot):
+        n=joint.sphere(level)[0]@Rotation.from_rotvec(rot).as_matrix();g=TargetGrid(n,section(physical0[0]),L)
+        g.prepare(rc,rs,c['degree']);return g
+    train=grid(c['work'],[.026,.055,.079]);test=grid(c['audit'],[-.051,.093,.017])
+    nmark=core.normalize(marks['directions']);weight=marks['weights'];mark=core.Grid(nmark,section(physical0[0]),L)
+    D=movie.Diameter(m,joint.sphere(3)[0])
+    # Physically preserve the signed macro budget on the same literal rays used by the directed witness.
+    def coeff(t,ang):
+        z=clock(t);z[:nm]+=t*ang[0]+4*t*(1-t)*ang[1];return z
+    def endpoint_motion(P,ang):
+        w0=section(P[0]);w1=section(P[1]);mark.x=core.physical(w0,nmark)[1]
+        u=core.normalize(mark.H@coeff(1.,ang));y=core.physical(w1,u)[1]
+        return np.array([core.smooth_motion(mark.x,y,q,k)[0] for q,k in zip(weight,(1,-1))]),y
+    guards=[core.ContactBank(axes) for _ in times]
+    extra_raw=free.first.last.RawGeometry(axes,joint.sphere(5)[0]@Rotation.from_rotvec([.031,-.026,.145]).as_matrix())
+    def evaluate(P,ang,density,exchange=False):
+        for g in (train,test):g.set_metric(density)
+        ss=[section(blend(t)@P) for t in times]
+        if exchange:D.exchange(ss[0])
+        diameter=max(D.values(ss[0]));r=.1*diameter+c['radius_slack'];focal=[];e=[];di=[]
+        for i,(t,sc) in enumerate(zip(times,ss)):
+            if exchange:guards[i].separate(sc,r)
+            focal.append(np.min(guards[i].budget(sc)))
+            price=train.evaluate(coeff(t,ang),sc);e.append(abs(price[0]).max());di.append(price[1].min())
+        ev=[];fv=[];dv=[]
+        for t in at:
+            sc=section(blend(t)@P);co=coeff(t,ang)
+            price=test.evaluate(co,sc);ev.append(abs(price[0]).max());dv.append(price[1].min());fv.append(np.min(extra_raw.budget(sc)))
+        motion,_=endpoint_motion(P,ang)
+        scores=[max(es)+c['wg']*max(0.,r-min(fs))+c['wm']*max(0.,.3*diameter+c['macro_slack']-min(motion))+50*max(0.,.001-min(js)) for es,fs,js in [(e,focal,di),(ev,fv,dv)]]
+        return scores,e,ev,focal,fv,di,dv,motion,diameter,ss
+    hist=[];tries=[];states=[]
+    for step in range(c['steps']+1):
+        s,e,ev,fo,fa,di,dv,amp,diam,sec=evaluate(physical,angles,target,True)
+        row=[step,*s,max(e),max(ev),min(fo),min(fa),min(di),min(dv),*amp,diam];hist.append(row)
+        states.append(np.r_[physical.ravel(),angles.ravel(),target.ravel()])
+        print('TRUE COMPLETE POSITIVE TENSOR AND PHYSICAL MOVIE',row,'all independent times',ev,flush=True)
+        np.savez_compressed(out/'global-spherical-tensor-and-real-joint-physical-movie.npz',physical=physical,material=angles,target=target,seed=physical0,field=field,tensor_times=ref_times,
+                         times=times,audit_times=at,accepted=states,history=hist,tries=tries,axes=axes,work=e,independent=ev,macro=amp,diameter=diam)
+        if step==c['steps']:break
+        rows=[];rhs=[];nd=N+1
+        def add(S,B,grp):
+            a=np.pad(S,((0,0),(0,3)))
+            if grp is not None:a[:,nd+grp]=-1
+            rows.append(a);rhs.extend(B)
+        pm=[[(section(sc.c-dh*q),section(sc.c+dh*q),dh) for q in I] for sc in sec]
+        dp=(np.stack([D.values(sp)-D.values(sm) for sm,sp,z in pm[0][:ns[0]]],axis=1)/(2*dh))
+        DD=np.zeros((len(dp),nd));DD[:,sl[0]]=dp;DD[:,N]=-1
+        add(DD,diam-D.values(sec[0]),None)
+        for i,(t,sc) in enumerate(zip(times,sec)):
+            co=coeff(t,angles);curve=blend(t);v=train.evaluate(co,sc)
+            # Shape columns outside this time slice are supplied by the three affine raw blend factors.
+            dummy=[np.ones(len(train.n))]*2
+            deriv,_,_=train.design(co,sc,pm[i],dummy,with_map=t>0)
+            SS=np.zeros((*v[0].shape,nd))
+            for j in range(3):SS[:,:,sl[j]]=curve[j]*deriv[:,:,:ns[j]]
+            if t>0:
+                SS[:,:,sl[3]]=t*deriv[:,:,len(I):len(I)+3*nm]
+                SS[:,:,sl[4]]=curve[2]*deriv[:,:,len(I):len(I)+3*nm]
+            SS[:,:,sl[5]]=train.target_derivative(v[3][4])
+            keep=min(len(train.n),c['active'])
+            for sign in (-1,1):
+                for eig in range(2):
+                    ix=np.argsort(sign*v[0][:,eig])[-keep:]
+                    add(sign*SS[ix,eig],-sign*v[0][ix,eig],0)
+            if step==0 and i in (0,len(times)//2,len(times)-1):
+                rng=np.random.default_rng(451+i);dq=rng.normal(size=N);dq/=np.linalg.norm(dq);h=1.8e-6;tests=[]
+                for d in [-h,h]:
+                    P,ang,ww=perturb(physical,angles,target,d*dq,sl,ns,nm)
+                    train.set_metric(ww);tests.append(train.evaluate(coeff(t,ang),section(blend(t)@P))[0])
+                train.set_metric(target);different=np.abs(v[0][:,1]-v[0][:,0])>1e-5
+                err=np.max(abs((tests[1]-tests[0])/(2*h)-SS[:,:,:N]@dq)[different])
+                print('TRUE PHYSICAL ANGULAR AND TENSOR FRECHET DERIVATIVE',t,err,flush=True);assert err<.003
+            need=.1*diam+c['radius_slack'];G=guards[i];ff=G.fields(G.small.B,sc,need);GG=np.zeros((*ff.shape,nd))
+            dg=np.stack([(G.fields(G.small.B,y,need)-G.fields(G.small.B,x,need))/(2*z) for x,y,z in pm[i]],axis=2)
+            for j in range(3):GG[:,:,sl[j]]=curve[j]*dg[:,:,:ns[j]]
+            GG[:,:,N]=.1*(G.fields(G.small.B,sc,need+.001)-ff)/.001
+            add(-GG.reshape(-1,nd),ff.ravel(),1)
+        amp,yy=endpoint_motion(physical,angles);dx=np.stack([(core.physical(y,nmark)[1]-core.physical(x,nmark)[1])/(2*z) for x,y,z in pm[0][:ns[0]]],axis=2)
+        _,mder,_=mark.design(coeff(1.,angles),sec[-1],pm[-1],weight)
+        for j,(k,wt) in enumerate(zip((1,-1),weight)):
+            gx=core.smooth_motion(yy,mark.x,wt,k)[1];gm=np.zeros(nd)
+            gm[sl[0]]=np.einsum('ni,nik->k',gx,dx);gm[sl[1]]=mder[j,:ns[1]];gm[sl[3]]=mder[j,len(I):len(I)+3*nm];gm[N]=-.3
+            add(-gm[None],np.array([amp[j]-.3*diam-c['macro_slack']]),2)
+        bounds=[(-c['physical_step'],c['physical_step'])]*int(ns.sum())+[(-c['angle_step'],c['angle_step'])]*(6*nm)+[(-c['tensor_step'],c['tensor_step'])]*target.size+[(None,None)]+[(0,None)]*3
+        sol=linprog(np.r_[np.zeros(nd),1.,c['wg'],c['wm']],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
+        if not sol.success:print('PHYSICAL TENSOR PROGRAM',sol.message,flush=True);break
+        accept=False
+        for scale in .5**np.arange(10):
+            args=perturb(physical,angles,target,scale*sol.x[:N],sl,ns,nm);trial=evaluate(*args)
+            tries.append([step,scale,*trial[0],max(trial[2]),*trial[7],trial[8]])
+            if trial[0][0]<s[0]-7e-6 and trial[0][1]<s[1]+.012 and min(trial[6])>.0004:
+                physical,angles,target=args;accept=True;break
+        if not accept:break
+
+
+def perturb(P,angles,target,z,sl,ns,nm):
+    P=P.copy();angles=angles.copy()
+    for j in range(3):P[j,1:ns[j]+1]+=z[sl[j]]
+    for j in range(2):angles[j]+=z[sl[3+j]].reshape(nm,3)
+    return P,angles,target+z[sl[5]].reshape(target.shape)
+
+
+if __name__=='__main__':main()
