@@ -1,0 +1,202 @@
+name: Certify local Hessian choices on a complete material-time interval
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-curvature-safe-common-jet-repairs-on-the-certified-sphere.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Select a material Hessian and certify every time of the physical point
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > characteristics.json <<'VERIFIED_INPUTS'
+          {"witnesses":[{"chart":"shoulder","knot":187,"q_pi_over_48":9,"v":[1,0],"time_over_128":[0,36,128],"signs":[1,-1,1],"absolute_lower":0.17981},{"chart":"shoulder","knot":115,"q_pi_over_48":15,"v":[5,-2],"time_over_128":[0,69,128],"signs":[-1,1,-1],"absolute_lower":0.39091},{"chart":"disk","knot":181,"q_pi_over_48":12,"v":[0,1],"time_over_128":[0,61,128],"signs":[-1,1,-1],"absolute_lower":0.00507}]}
+          VERIFIED_INPUTS
+          cat > changed.py <<'GLOBAL_JET_SOURCE'
+          """Try actual common material Hessian changes at the verified characteristic triples."""
+          import hashlib,json,io
+          from pathlib import Path
+          from fractions import Fraction as Q
+          from math import comb
+          import numpy as np
+          from scipy.optimize import linprog
+          from flint import arb,ctx
+          import angular_panels as ap
+          from physical_jets import pjets
+          ctx.prec=160
+          def ar(v):
+              r=Q(v);return arb(r.numerator)/arb(r.denominator)
+          def dot(a,b):return sum(x*y for x,y in zip(a,b))
+          def cross(a,b):return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
+          def matrix3(v,u):return [v*v,v*u,u*u]
+          def value3(m,v):return m[0]*v[0]+2*m[1]*v[1]+m[2]*v[2]
+          def pos(m):return m[0]>0 and m[2]>0 and m[0]*m[2]-m[1]**2>0
+          def controls(w):
+              slab=[];part=w['chart'];ir=w['knot'];qi=w['q_pi_over_48']
+              rho=ar(1) if part=='shoulder' else ar(float(ap.Y[ir]))
+              q=arb.pi()*qi/48;co=[(q*m).cos() for m in range(26)];si=[(q*m).sin() for m in range(26)]
+              for s in range(3):
+                  U=(ap.U if part=='shoulder' else ap.V)[s,:,ir]
+                  data=[]
+                  for k in range(26):
+                      wt=ar(float(ap.wt[s,k]));row=[wt]
+                      for d,p in ((1,0),(0,1),(2,0),(1,1),(0,2)):
+                          for l in range(3):
+                              z=si if l==1 else co
+                              z1=co if l==1 else [-a for a in si]
+                              H=z if p==0 else [m*a for m,a in enumerate(z1)] if p==1 else [-m*m*a for m,a in enumerate(z)]
+                              row.append(wt*sum(ar(float(U[k,d,m,l]))*H[m] for m in range(26))/(rho**p))
+                      data.append(row)
+                  slab.append(data)
+              return slab
+          def floating(w):
+              part=w['chart'];ir=w['knot'];iq=w['q_pi_over_48']
+              idx=0 if part=='shoulder' else 1
+              x=np.array([ap.X[ir] if idx==0 else ap.X[0]])
+              y=np.array([ap.Y[ir] if idx else ap.Y[-1]])
+              rho=y[0] if idx else 1.
+              T=np.arange(257)/256;G=[];II=[];N=[]
+              for t in T:
+                  P=pjets(x,y,np.array([np.pi*iq/48]),float(t))[idx,0]
+                  A=P[1];B=P[2]/rho
+                  n=np.cross(A,B);n/=np.linalg.norm(n)
+                  G.append([A@A,A@B,B@B]);II.append([n@P[3],n@P[4]/rho,n@P[5]/rho**2]);N.append(n)
+              return np.array(G),np.array(II),np.array(N)
+          def choose(w,G,S,N,sign):
+              theta=np.pi*np.arange(96)/96
+              d=np.stack([np.cos(theta)**2,2*np.sin(theta)*np.cos(theta),np.sin(theta)**2],axis=1)
+              rows=np.einsum('va,tb->tvab',d,N).reshape(-1,9)
+              curv=(S@d.T).ravel();g=(G@d.T).ravel()
+              a,b=w["v"];v=np.array([a*a,2*a*b,b*b])
+              gain=np.einsum('a,tb->tab',v,N).reshape(-1,9)
+              g0=G[0]@v
+              M=np.r_[rows,-rows,-sign*gain,np.eye(9),-np.eye(9)]
+              # The tenth variable bounds the componentwise size of all three world Hessians.
+              M=np.c_[M,np.r_[np.zeros(2*len(rows)+len(N)),-np.ones(18)]]
+              K=3.02235
+              for requested in [.03,.008,.001]:
+                  rhs=np.r_[K*g-curv,K*g+curv,sign*(S@v)-requested*g0,np.zeros(18)]
+                  res=linprog(np.r_[np.zeros(9),1.],A_ub=M,b_ub=rhs,bounds=[(-8.,8.)]*9+[(0.,8.)],method='highs')
+                  if res.success:return np.rint(res.x[:9]*2**22).astype(int).reshape(3,3),requested/2
+              return None
+          def hull(c):
+              out=c[0][:]
+              for row in c[1:]:out=[a.union(b) for a,b in zip(out,row)]
+              return out
+          def split(c):
+              l=[c[0]];r=[c[-1]];v=c
+              for _ in c[1:]:
+                  v=[[(a+b)/2 for a,b in zip(i,j)] for i,j in zip(v,v[1:])]
+                  l.append(v[0]);r.append(v[-1])
+              return l,r[::-1]
+          def frame(v,Qjet):
+              wt=v[0];J=[v[j:j+3] for j in (1,4,7,10,13)]
+              A,B=J[:2];C=cross(A,B);norm=dot(C,C)
+              if not norm>0 or not wt>0:return None
+              norm=norm.sqrt()
+              g=[dot(A,A)/wt**2,dot(A,B)/wt**2,dot(B,B)/wt**2]
+              h=[dot(C,[a/wt+b for a,b in zip(x,q)])/norm for x,q in zip(J[2:],Qjet)]
+              return g,h
+          def certify(slabs,w,Qint,sign,margin):
+              qj=[[ar(Q(int(x),2**22)) for x in row] for row in Qint]
+              a,b=w["v"];v=matrix3(a,b);zero=[[ar(0)]*3 for _ in range(3)]
+              g0=value3(frame(slabs[0][0],zero)[0],v)
+              cap=ar(Q(30225,10000));threshold=ar(Q(str(margin)))*g0
+              leaves=0;depth=0
+              stack=[(s,0) for s in slabs]
+              while stack:
+                  c,k=stack.pop();depth=max(depth,k)
+                  pair=frame(hull(c),qj)
+                  if pair is not None:
+                      G,S=pair
+                      if sign*value3(S,v)>threshold and pos([cap*t-d for t,d in zip(G,S)]) and pos([cap*t+d for t,d in zip(G,S)]):
+                          leaves+=1;continue
+                  if k>=15:return False,leaves,depth
+                  left,right=split(c);stack.extend([(left,k+1),(right,k+1)])
+              return True,leaves,depth
+          seeds=json.loads(Path('characteristics.json').read_text())['witnesses']
+          report=[]
+          for w in seeds:
+              G,S,N=floating(w);slabs=controls(w)
+              case={"original":w,"trials":[]}
+              for sign in [-1,1]:
+                  trial=choose(w,G,S,N,sign)
+                  if trial is None:case["trials"].append({"sign":sign,"lp":"infeasible"});continue
+                  qj,margin=trial
+                  ok,leaves,depth=certify(slabs,w,qj,sign,margin)
+                  row=dict(sign=sign,hessian_dyadic_numerators=qj.tolist(),denominator=2**22,
+                           verified=ok,minimum_curvature=margin,cap=3.0225,leaves=leaves,depth=depth)
+                  case["trials"].append(row);print("CERTIFIED_JET_TRIAL",w["chart"],w["knot"],row,flush=True)
+              report.append(case);Path("changed-jet.json").write_text(json.dumps(report,allow_nan=False))
+          print("COMPLETE_JETS",sum(a.get("verified",False) for c in report for a in c["trials"]),
+                hashlib.sha256(Path("changed-jet.json").read_bytes()).hexdigest(),flush=True)
+          GLOBAL_JET_SOURCE
+          python -u changed.py
+          sha256sum changed-jet.json changed.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r2111-curvature-safe-material-jet-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/changed-jet.json
+            ${{ runner.temp }}/r2087/changed.py
+          retention-days: 90
+          if-no-files-found: warn
