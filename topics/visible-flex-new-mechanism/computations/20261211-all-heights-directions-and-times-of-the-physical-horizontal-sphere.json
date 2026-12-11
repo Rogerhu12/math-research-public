@@ -31,5 +31,6 @@
   "source_parameters": "topics/visible-flex-new-mechanism/computations/20261211-horizontal-support-and-the-entire-intrinsic-angular-map-on_the_analytic_oval.json",
   "checks": [
     "tube"
-  ]
+  ],
+  "coordinate": "y=1-u for all exact power coefficients"
 }
