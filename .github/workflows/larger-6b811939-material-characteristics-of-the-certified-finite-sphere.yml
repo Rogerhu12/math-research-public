@@ -1,0 +1,176 @@
+name: Enclose alternating normal curvatures on a single material direction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-material-characteristics-of-the-certified-finite-sphere.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Trace material characteristics and verify the selected signs with Arb
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > characteristics.py <<'MATERIAL_CHARACTERISTIC'
+          """Trace material normal curvature along the exact time path, certifying sign triples."""
+          from pathlib import Path
+          from fractions import Fraction as Q
+          from math import gcd,comb
+          from functools import lru_cache
+          from hashlib import sha256
+          import json
+          import numpy as np
+          from flint import arb,ctx
+          import angular_panels as ap
+          import physical_jets as phys
+          N=128
+          ix=np.arange(1,len(ap.X)-1,6);iy=np.arange(1,len(ap.Y)-1,6)
+          x,y=ap.X[ix],ap.Y[iy];q=np.pi*np.arange(25)/48.
+          di=np.array([(a,b) for a in range(9) for b in range(-8,9)
+                       if gcd(a,abs(b))==1 and (a>0 or b>0)])
+          a,b=di.T
+          rho=np.repeat(np.r_[np.ones(len(x)),y],len(q))
+          def geometry(t):
+              P=phys.pjets(x,y,q,t).reshape(-1,6,3)
+              D=P[:,1:3].copy();D[:,1]/=rho[:,None]
+              v=np.cross(D[:,0],D[:,1]);v/=np.linalg.norm(v,axis=1)[:,None]
+              S=np.einsum('nij,nj->ni',P[:,3:],v)
+              S[:,1]/=rho;S[:,2]/=rho**2
+              return D,S
+          D,_=geometry(0.)
+          G=D@D.transpose(0,2,1)
+          g0=G[:,0,0,None]*a*a+2*G[:,0,1,None]*a*b+G[:,1,1,None]*b*b
+          def directions(t):
+              _,S=geometry(t)
+              return (S[:,0,None]*a*a+2*S[:,1,None]*a*b+S[:,2,None]*b*b)/g0
+          K=np.stack([directions(j/N) for j in range(N+1)])
+          last=np.zeros(K.shape[1:],dtype='int16');count=np.zeros_like(last)
+          for row in K:
+              sign=np.where(row>.0001,1,np.where(row<-.0001,-1,0))
+              count+=(last*sign<0);last=np.where(sign!=0,sign,last)
+          report={"directions":len(di),"points":K.shape[1],"counts":np.bincount(count.ravel()).tolist(),"witnesses":[]}
+          print("CROSSINGS",report,flush=True)
+          ctx.prec=160
+          def ar(x):
+              f=Q(x);return arb(f.numerator)/arb(f.denominator)
+          def dot(u,v):return sum(c*d for c,d in zip(u,v))
+          def cross(u,v):return [u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]]
+          @lru_cache(maxsize=48)
+          def jet(part,ir,iq,j):
+              t=Q(j,N);edges=[Q(0),Q(1,4),Q(3,4),Q(1)]
+              s=int(t>edges[1])+int(t>edges[2]);w=(t-edges[s])/(edges[s+1]-edges[s])
+              coeff=[ar(Q(float(ap.wt[s,k]))*comb(25,k)*w**k*(1-w)**(25-k)) for k in range(26)]
+              den=sum(coeff);coeff=[a/den for a in coeff]
+              U=(ap.U if part=="shoulder" else ap.V)[s,:,ir]
+              mjet=[[sum(coeff[k]*ar(float(U[k,d,m,l])) for k in range(26))
+                     for m in range(26) for l in range(3)] for d in range(3)]
+              angle=arb.pi()*iq/48
+              co=[(angle*m).cos() for m in range(26)];si=[(angle*m).sin() for m in range(26)]
+              vals=[]
+              for d,p in ((1,0),(0,1),(2,0),(1,1),(0,2)):
+                  row=[]
+                  for l in range(3):
+                      z=si if l==1 else co
+                      z1=co if l==1 else [-v for v in si]
+                      hh=z if p==0 else [m*v for m,v in enumerate(z1)] if p==1 else [-m*m*v for m,v in enumerate(z)]
+                      row.append(sum(mjet[d][3*m+l]*hh[m] for m in range(26)))
+                  vals.append(row)
+              return vals
+          def verify(part,ir,iq,k,j):
+              a,b=[ar(int(c)) for c in di[k]]
+              if part=="disk":b/=ar(float(ap.Y[ir]))
+              A,B,C,D,E=jet(part,ir,iq,j)
+              A0,B0,*_=jet(part,ir,iq,0);v=[a*x+b*y for x,y in zip(A0,B0)]
+              u=[a*a*x+2*a*b*y+b*b*z for x,y,z in zip(C,D,E)]
+              n=cross(A,B);return dot(n,u)/(dot(n,n).sqrt()*dot(v,v))
+          for part,start,stop in [('shoulder',0,len(x)*len(q)),('disk',len(x)*len(q),K.shape[1])]:
+              for orient in (1,-1):
+                  best=(0.,None)
+                  for offset in range(start,stop,48):
+                      V=orient*K[:,offset:min(stop,offset+48)]
+                      score=np.minimum(-V[1:-1],np.minimum(np.maximum.accumulate(V,axis=0)[:-2],
+                                         np.maximum.accumulate(V[::-1],axis=0)[::-1][2:]))
+                      m,p,d=np.unravel_index(np.argmax(score),score.shape);z=float(score[m,p,d])
+                      if z>best[0]:
+                          m+=1;times=[int(np.argmax(V[:m,p,d])),int(m),int(m+1+np.argmax(V[m+1:,p,d]))]
+                          best=z,(int(offset+p),int(d),times)
+                  if best[1] is None:continue
+                  p,d,times=best[1];ri,qi=divmod(p,len(q));ir=int(ix[ri]) if part=='shoulder' else int(iy[ri-len(x)])
+                  vals=[verify(part,ir,qi,d,j) for j in times]
+                  floor=int(np.floor(best[0]*100000))-1
+                  if floor<=0:continue
+                  for z,o in zip(vals,(orient,-orient,orient)):assert z*o>ar(Q(floor,100000))
+                  out=dict(chart=part,knot=ir,q_pi_over_48=qi,v=di[d].tolist(),time_over_128=times,
+                           signs=[orient,-orient,orient],absolute_lower=floor/100000,
+                           normalized_second_form=[str(z) for z in vals])
+                  report["witnesses"].append(out);print("TRUE_SIGN_TRIPLE",out,flush=True)
+          Path("characteristics.json").write_text(json.dumps(report,allow_nan=False))
+          print("COMPLETE",sha256(Path("characteristics.json").read_bytes()).hexdigest(),flush=True)
+          MATERIAL_CHARACTERISTIC
+          python -u characteristics.py
+          sha256sum characteristics.json characteristics.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r2107-material-characteristics-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/characteristics.json
+            ${{ runner.temp }}/r2087/characteristics.py
+          retention-days: 90
+          if-no-files-found: warn
