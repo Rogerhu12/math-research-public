@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-two-separate-arithmetic-height-identities-on-the-original-graph-surfaces",
+  "summary": "将两种 theta 乘积的有限赋值精确到截断分解深度，原素数 p 的微分格补项也计入。除次线性多个斜率外，两类分解分别须承担 (1/3+o(1))H 和 (1/2+o(1))H 的高度，二处只计总量。",
+  "gap": "尚须从每个标签的高度分配同时抽取不同素数和不同判别式，并处理二处及全部深接触。",
+  "more": "合并小范数总深度、同素数深接触共线及三元格计数，去除全部高度限制。",
+  "msg": "identify both separating height sums with integral splitting depths including the level prime"
+ }
+]
