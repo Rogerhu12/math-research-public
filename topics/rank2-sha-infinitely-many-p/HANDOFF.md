@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：90246ced6902363a111fd67d344e74373bbff032
+最近读过的提交：3da1534897021109892a17039319165de4e3c3dd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1894：One closed CM isogeny path for all rational sources and their actual positive logarithm sums
-
-在判别式 −w 的 h 个实际有理源上固定同次数且素于 2Nwq 的一条闭合同源路径，仅选一条起始 q 线。相邻起点只改变一源。固定日志原点和随路径传入原点两法下，均有正比例起点使全 h 源按共同 q 线合并的正投影加权和非恒定，Frobenius 共轭线仍可成对合并。[完整证明](results/R1894-one-closed-cm-isogeny-path-for-all-rational-sources-and-their-actual-positive-logarithm-sums.md)。
 
 ### R1895：The integral tensor of Frobenius pairs, its full prime-power bound and an absolute twelve
 
@@ -43,3 +39,7 @@
 ### R1899：The exact row module for the common squarefree logarithm in both traversal directions
 
 共同平方自由模 n 的所有真实对数纤维同时保留，允许不同 p 在不同非有理标记顶点活跃。一条固定闭环用正反向对偶同源遍历，两向相邻差在 Z/n 上张成全增广。原行模精确为总和属于 S₀·(Z/n) 的向量，任意分块并和仍成立。[完整证明](results/R1899-the-exact-row-module-for-the-common-squarefree-logarithm-in-both-traversal-directions.md)。
+
+### R1900：Square-root support from inert two-step paths and simultaneous mixing on the actual ramified orbit
+
+固定复乘阶出发，分裂素数走一步、惰性素数走两步。所有不同导子的约化在平方根范围无碰撞，加权欧拉乘积保住完整 √w 下界。指定 −w 轨道内几乎每个源在每个 p∣n 上同时远离常值，删去少量真实 Frobenius 对后差仍生成整个 n 阶群。[完整证明](results/R1900-square-root-support-from-inert-two-step-paths-and-simultaneous-mixing-on-the-actual-ramified-orbit.md)。

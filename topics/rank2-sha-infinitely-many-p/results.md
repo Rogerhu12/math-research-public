@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1900（Square-root support from inert two-step paths and simultaneous mixing on the actual ramified orbit）**。固定复乘阶出发，分裂素数走一步、惰性素数走两步。所有不同导子的约化在平方根范围无碰撞，加权欧拉乘积保住完整 √w 下界。指定 −w 轨道内几乎每个源在每个 p∣n 上同时远离常值，删去少量真实 Frobenius 对后差仍生成整个 n 阶群。[完整证明](results/R1900-square-root-support-from-inert-two-step-paths-and-simultaneous-mixing-on-the-actual-ramified-orbit.md)。
+
 - **R1899（The exact row module for the common squarefree logarithm in both traversal directions）**。共同平方自由模 n 的所有真实对数纤维同时保留，允许不同 p 在不同非有理标记顶点活跃。一条固定闭环用正反向对偶同源遍历，两向相邻差在 Z/n 上张成全增广。原行模精确为总和属于 S₀·(Z/n) 的向量，任意分块并和仍成立。[完整证明](results/R1899-the-exact-row-module-for-the-common-squarefree-logarithm-in-both-traversal-directions.md)。
 
 - **R1898（A fixed CM list with simultaneous full order in every rational projection of the cluster）**。预先固定同一复乘阶上有限个标记点。沿相近素数组可选任意固定多个点，使所有非零小系数组合在各 w 的有理投影均恰 n 阶，所有 p∣n 同时有效。全图上任意接近一的比例的源可同时见到这样的多个靶。[完整证明](results/R1898-a-fixed-cm-list-with-simultaneous-full-order-in-every-rational-projection-of-the-cluster.md)。
