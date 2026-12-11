@@ -401,3 +401,5 @@
 - [真 Cholesky 行134的三相角窗与全五方向物形](results/R940-the-complete-five-direction-postaffine-correction-of-the-quarter-torus-returns-to-its-physical-Cholesky-parent.md)。任配准共同误差>.01128783，独立2398时固定靶双谱误差均为.31893421以内，五个逐时仿射方向未给联合受理步。[等周期闭体的另一真实保形改形](results/R940-a-second-physical-conformal-change-of-the-equal-period-torus-has-explicit-harmonic-moment-responses-and-global-motion-budgets.md)保留面积和两个标记周期，逐时实价原障碍波与亲和，并给新管与两签的定量下界。
 
 - R940 已证明 [累计面积与角联络](results/R940-cumulative-area-and-mean-angular-connection-give-two-scalar-equations-for-a-mirrored-disk.md) 等面积保纬类精确消去重标，守全腰两极度量，消掉联络变动的整纬均值。余下两个标量等式和有限谱容差的相速区间均尖锐。
+
+- [共同初帽的凸包保护和13时刻三维回填](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#一个新的初帽和全部物理时刻共用一组空间位移)。新独网把第五球14结点原场的焦比提高到1.09191086。三维回填的最佳非零增益仍有谱差 .68378613、焦比1.24798920。
