@@ -1,0 +1,105 @@
+name: Serre serial fast-forward rebase
+on:
+  push:
+    branches: ['serre-272e3495-rebase-20261211-31']
+permissions:
+  contents: write
+concurrency:
+  group: serre-272e3495-only
+  cancel-in-progress: false
+jobs:
+  rebase:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.ref == 'refs/heads/serre-272e3495-rebase-20261211-31'
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - name: Sparse pulls, rule diffs and individual fast-forwards
+        shell: bash
+        env:
+          RESEARCH_TOKEN: ${{ github.token }}
+          SOURCE_HEAD: ${{ github.sha }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0='http.https://github.com/.extraheader'
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$RESEARCH_TOKEN" | base64 -w0)"
+          git clone -q --no-checkout --branch main --filter=blob:none --depth 1 https://github.com/Rogerhu12/math-research-public.git serre
+          cd serre
+          git config user.name 'Astra-serre-272e3495-20261206'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch -q --no-tags --filter=blob:none --depth 9 origin "refs/heads/serre-272e3495-rebase-20261211-31:refs/remotes/origin/source"
+          test "$(git rev-parse origin/source)" = "$SOURCE_HEAD"
+          test "$(git rev-parse origin/source~1)" = '4a70f946bb16ff68e529203bc7cfa0a301f97dea'
+          git sparse-checkout set --no-cone --stdin <<'PATTERNS'
+          /README.md
+          /topics/serre-uniformity/README.md
+          /topics/serre-uniformity/HANDOFF.md
+          /topics/serre-uniformity/open.md
+          /topics/serre-uniformity/GAPS.md
+          /topics/serre-uniformity/results.md
+          /topics/serre-uniformity/log.md
+          /topics/serre-uniformity/results/R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking.md
+          /topics/serre-uniformity/results/R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime.md
+          /topics/serre-uniformity/results/R2119-four-actual-fixed-fields-for-either-full-auxiliary-quartic-type.md
+          /topics/serre-uniformity/results/R2119-the-single-discriminant-gross-factor-and-the-actual-auxiliary-steinberg-representation.md
+          /topics/serre-uniformity/results/R2119-positive-signs-and-genuine-mordell-weil-growth-in-every-deep-auxiliary-neighbor-layer.md
+          /topics/serre-uniformity/results/R2119-the-exact-signed-two-adic-index-and-an-explicit-mod-four-character-on-the-adjacent-lattice.md
+          /topics/serre-uniformity/results/R2119-the-exact-adjacent-hasse-defect-and-a-nonzero-wild-case-at-every-level-from-four-onward.md
+          PATTERNS
+          git checkout -q main
+          latest_known='e1a062e9e1ab843e9f3a5d8f777b14765e9a7e1c'
+          files='topics/serre-uniformity'
+          prove_rules() {
+            if [ "$(git rev-parse HEAD:README.md)" != "6ca87415936647a893e6ea85735f96498077e27f" ] || [ "$(git rev-parse HEAD:$files/README.md)" != "df59a6bfadb0ae5dd37f24ad9c26f7cb6f9bdbc3" ]; then
+              git diff "$latest_known" HEAD -- README.md "$files/README.md"
+              exit 53
+            fi
+            git diff --quiet "$latest_known" HEAD -- README.md "$files/README.md"
+            latest_known="$(git rev-parse HEAD)"
+          }
+          pull_checked() {
+            git pull -q --rebase origin main
+            prove_rules
+          }
+          for c in 4e4647b7856d45a04a855d36850fd6a216c232c1 f9da0202466a733ee760f73e15cc7e45ebc31019 1f9dcc9e15680883d8890fc4f1be67bfbfca2822 ed483c5d53e37c7ca43e4f85b361dff0ad0be62e 557bd91831213b8a50d6f52f595b61f3dc3a427c 118ec6baaae6ac7fa432431c66866fc06a09a01f 4a70f946bb16ff68e529203bc7cfa0a301f97dea; do
+            pull_checked
+            result_path="$(git diff-tree --no-commit-id --diff-filter=A --name-only -r "$c" -- "$files/results/")"
+            [[ "$result_path" =~ ^topics/serre-uniformity/results/R2119-[a-z0-9-]+\.md$ ]]
+            if git cat-file -e "HEAD:$result_path" 2>/dev/null; then
+              test "$(git rev-parse "HEAD:$result_path")" = "$(git rev-parse "$c:$result_path")"
+              continue
+            fi
+            git diff --quiet "$c^" HEAD -- "$files" ":(exclude)$files/HANDOFF.md"
+            diff -q <(git show "$c^:$files/HANDOFF.md" | sed '/最近读过 README 的提交：/d') <(git show "HEAD:$files/HANDOFF.md" | sed '/最近读过 README 的提交：/d')
+            mapfile -t edited < <(git diff --name-only "$c^" "$c" -- "$files")
+            git restore --source="$c" --staged --worktree --ignore-skip-worktree-bits -- "${edited[@]}"
+            if git diff --cached --name-only | grep -qvE '^topics/serre-uniformity/'; then exit 62; fi
+            python3 - "$latest_known" <<'PY'
+          from pathlib import Path
+          import re,sys
+          f=Path('topics/serre-uniformity/HANDOFF.md')
+          data,n=re.subn(r'最近读过 README 的提交：[^\n]*', '最近读过 README 的提交：'+sys.argv[1]+'。', f.read_text())
+          assert n==1 and len(data.encode())<10000
+          f.write_text(data)
+          PY
+            git add -- "$files/HANDOFF.md"
+            git commit -q -C "$c"
+            until git push -q origin HEAD:refs/heads/main; do
+              git pull -q --rebase origin main
+              prove_rules
+              latest_known="$(git rev-parse origin/main)"
+              python3 - "$latest_known" <<'PY'
+          from pathlib import Path
+          import re,sys
+          f=Path('topics/serre-uniformity/HANDOFF.md')
+          data,n=re.subn(r'最近读过 README 的提交：[^\n]*', '最近读过 README 的提交：'+sys.argv[1]+'。', f.read_text())
+          assert n==1
+          f.write_text(data)
+          PY
+              git add -- "$files/HANDOFF.md"
+              git commit --amend -q --no-edit
+            done
+            echo "SERRE_RESULT=$(git rev-parse HEAD) $result_path"
+          done
+          echo "SERRE_LAST_PUSH=$(git rev-parse HEAD)"
