@@ -206,3 +206,5 @@
 - [R1692](results/R1692-the-complete-meridian-chain-for-the-first-phase-coupling.md) gives the explicit full Cartesian Green chain and scalar projection for the first possible relative-phase resonance. The matched 2/38 numerical returns do not resolve its sign. Both finite counterphase loops miss the full metric and focal margin.
 
 - [R1705](results/R1705-finite-angular-curvature-on-every-twisted-torus-and-between-two-registered-circles.md) forces rotation from finite angular mixed and circumferential curvature on any twisted rotational torus and between two registered end circles. At the lower surviving frequency a geodesic change of variables contradicts the twisted period.
+
+- [R1707](results/R1707-a-nonrotational-polar-disk-entering-a-full-cone-with-independently-bendable-windows.md) constructs a regular nonrotational polar disk, a full flat cone and arbitrarily prescribed cylindrical bends in all its tangent windows. For three windows the cone width can approach .8 of the developed inner radius.

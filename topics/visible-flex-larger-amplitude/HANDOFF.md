@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: dafba897636139d8925e9c1e62e01907e7cbc758
+Latest README comparison: f5f6400b4faaaf029272e310f271ef653bdb543a
 
 [Previous history](https://github.com/Rogerhu12/math-research-public/blob/2e7b9c954d64c773e7b0526c3e1a42f2c27e9efb/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all recent results](results.md). R1600 gives a thick initial sphere, R1640 a common conformal class and area on a torus. R1650 is a moving disk with a full fixed metric needing closure and a large stroke.
 
@@ -41,3 +41,5 @@ Latest README comparison: dafba897636139d8925e9c1e62e01907e7cbc758
 [R1692](results/R1692-the-complete-meridian-chain-for-the-first-phase-coupling.md) gives the explicit full Cartesian Green chain and scalar projection for the first possible relative-phase resonance. The matched 2/38 numerical returns do not resolve its sign. Both finite counterphase loops miss the full metric and focal margin.
 
 [R1705](results/R1705-finite-angular-curvature-on-every-twisted-torus-and-between-two-registered-circles.md) forces rotation from finite angular mixed and circumferential curvature on any twisted rotational torus and between two registered end circles. At the lower surviving frequency a geodesic change of variables contradicts the twisted period.
+
+[R1707](results/R1707-a-nonrotational-polar-disk-entering-a-full-cone-with-independently-bendable-windows.md) constructs a regular nonrotational polar disk, a full flat cone and arbitrarily prescribed cylindrical bends in all its tangent windows. For three windows the cone width can approach .8 of the developed inner radius.
