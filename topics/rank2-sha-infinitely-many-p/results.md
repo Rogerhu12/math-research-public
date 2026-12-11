@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1928（Primitive auxiliary characters at several distinct ordinary study primes without a prior native jet evaluation）**。在满足实类数条件的普通不规则素数，直接用原有极函数证明未扭反向测度的μ为零；真实辅助Euler位移给同一辅助理想上的多研究素正密度结论。37和103无条件适用，保留其原未扭导数的未知值。[完整证明](results/R1928-primitive-auxiliary-characters-at-several-distinct-ordinary-study-primes-without-a-prior-native-jet-evaluation.md)。
+
 - **R1927（One infinite sequence with every even reference moment primitive and arbitrary Selmer rows）**。固定任一充分大惯性研究素数，存在无穷辅助素数序列，任意非空有限偶子集的真实参考混合矩同时都是单位。深度下界及原曲线整个剩余 Selmer 群上的局部行均可逐步指定。[完整证明](results/R1927-one-infinite-sequence-with-every-even-reference-moment-primitive-and-arbitrary-selmer-rows.md)。
 
 - **R1926（The center-valued ramified trace and simultaneous nonvanishing on every local residue field）**。在 m 固定时，只变同范数的非劈根 ξ。全部奇中心实际标量试验等价于一个保留幂零元的 A 值迹，A 为非劈 torus 群环中 Frobenius 不变、−1 奇部。借共轭导子与 Brauer 投影求出精确角变化。乘在 Hecke 矩阵前的读数矩阵在 A 每个残余点都至少有活跃旧标架数那么大的秩，最终矩阵迹仍需证非零。[完整证明](results/R1926-the-center-valued-ramified-trace-and-simultaneous-nonvanishing-on-every-local-residue-field.md)。

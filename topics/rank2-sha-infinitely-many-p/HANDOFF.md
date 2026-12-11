@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cd1e4890c660b6640e5b870ca47d3d85b3bc94b8
+最近读过的提交：ec2225532e7840d3e7de3be3c75120d2d9e04958
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1923：The relative Kato class at four fixed Mordell–Weil marks and the original secondary cup in a finite norm-one torus
-
-在两固定椭圆扭曲的四个 Mordell–Weil 标记上，将原 Kato 类升入三维广义 Jacobian；反射位两个半阿贝尔点的交叉差在同一范一环面商内，对所有严格有理点方向给原二次杯的准确读数；同一粗数水平集合可标出增长的惯性研究素因子。[完整证明](results/R1923-the-relative-kato-symbol-at-four-fixed-mordell-weil-marks-and-the-secondary-cup-in-a-finite-norm-one-torus.md)。
-
 ### R1924：The full-degree ramified trace, its local cocycle and exclusion of every distinct principal series
 
 把判别式 −wB 的全部正号一阶试验纳入权二带标 Hecke 全度数迹，规避 q+1 分母。对所有模 p 局部表示给出 Sylow Jordan 块的上同调判据，并证明每个不同诱导角色的主系列在实际完整迹中贡献严格为零。故可以全部删去这些局部块，剩余项仍需非零。[完整证明](results/R1924-the-full-degree-ramified-trace-its-local-cocycle-and-exclusion-of-every-distinct-principal-series.md)。
@@ -38,3 +34,7 @@
 ### R1927：One infinite sequence with every even reference moment primitive and arbitrary Selmer rows
 
 固定任一充分大惯性研究素数，存在无穷辅助素数序列，任意非空有限偶子集的真实参考混合矩同时都是单位。深度下界及原曲线整个剩余 Selmer 群上的局部行均可逐步指定。[完整证明](results/R1927-one-infinite-sequence-with-every-even-reference-moment-primitive-and-arbitrary-selmer-rows.md)。
+
+### R1928：Primitive auxiliary characters at several distinct ordinary study primes without a prior native jet evaluation
+
+在满足实类数条件的普通不规则素数，直接用原有极函数证明未扭反向测度的μ为零；真实辅助Euler位移给同一辅助理想上的多研究素正密度结论。37和103无条件适用，保留其原未扭导数的未知值。[完整证明](results/R1928-primitive-auxiliary-characters-at-several-distinct-ordinary-study-primes-without-a-prior-native-jet-evaluation.md)。
