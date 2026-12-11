@@ -544,3 +544,5 @@
 - 2026-12-11 20:42:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
 
 - 2026-12-11 20:44:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[经度依赖的径向配准](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-area-transport-with-varying-radii-and-one-clamped-transfer-per-frequency) 同一初面积33钟腰邻峰.23214，整盘2.05064。逐频守边转移17钟降至.65421，需对真两向残差联解。
+
+- 2026-12-11 21:10:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两向实谱与双角时插值](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#direct-metric-solve-in-the-mixed-coordinates-and-a-pair-of-traveling-cubics) 固定初面积六张真盘独价≤.16524，单样条33钟.43001、双角49钟.32115，必须改物。
