@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：51b69e19d03bc2eb102d94d278244db70033149b。
+最近读过 README 的提交：358021a6a0ed37e55917520ad43ab596eeaa435a。
 
 ## 近期已证明
+
+- [**R2119-the-cubic-source-character-and-the-sixth-roots-of-the-binary-units-on-the-odd-line**](results/R2119-the-cubic-source-character-and-the-sixth-roots-of-the-binary-units-on-the-odd-line.md) 已证明。在 3∥p+1 的整 B2 奇参数直线上，实根纯三次域类数被六整除。二分分裂域有两个独立的六次方向，在二及 p 完全分裂，逐类算出三进导子，含导子一情形。
 
 - [**R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking**](results/R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking.md) 已证明。在八级整点且 K=D 时，补齐 67、163 两个剩余同余条件。由每行实际 Pell 指数构造只含分裂素数的定向 CM 整数，其范数对数为 (d−1)H/(32d)+O(1)，除 O((H+log p)/p) 外的全部质量落在导子 p 的 CM 阶的主素理想。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-full-fixed-auxiliary-towers-for-an-integral-four-marking-outside-the-cube-case**](results/R2119-the-full-fixed-auxiliary-towers-for-an-integral-four-marking-outside-the-cube-case.md) 已证明。整 J 非立方并有模四标记时，在每个固定有限辅助素数组上，充分大实际 p 只容许两种完整线性塔联合像，分别仅受模四或模八非分裂正规化子约束。对所有扭曲同时成立。并且充分大 p 时整立方和模八标记不能共存。
 
-- [**R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point**](results/R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point.md) 已证明。在指数 12 用相容提升得到实际三次域中的无额外相位乘积。对每个非整点构造包含全部极点的一份理想，得到三个射线类群中同一理想类阶皆整除 c_p≍p⁴ 的约束，且局部同余在一个对数大小 O(p log p) 的固定整数外阶数恰等于极点阶除以 p。有限位计数的充分门槛下降一因子 p。
-
 ## 当前缺口和工作文件
 
-余因子随 H/p 增长，尚不能控制它在 p 处的角度。
+还要限制这些类群方向随 p 和 c 一起变化的可能性。
 
-比较其余 CM 点的同时接触和分裂情形。
+算出源三次特征何时可在普通类群提升至九阶。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
