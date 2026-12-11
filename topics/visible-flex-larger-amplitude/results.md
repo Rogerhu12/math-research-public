@@ -296,3 +296,5 @@
 - [R1758](results/R1758-turning-interpolation-with-two-physical-end-conditions.md) Explicit rational correction realizes the forced physical fourth waist derivative for a positive turning path. The pole Hessian has the true determinant. Six full R1600 trials with both exact endpoint maps miss shear by ≥.04567 near x=2.1.
 
 - [R1731](results/R1731-eccentric-saddle-shoulders-and-the-one-sided-analytic-cuff-obstruction.md) uses a true two-mark horizontal stroke of .405–.456 and a scalar annular harmonic criterion. Three completed fits miss the whole metric. An analytic flat-cuff germ in an exact rotational shoulder must be axial.
+
+- [R1741](results/R1741-a-forbidden-segment-from-an-inner-gap-to-the-exterior-of-the-three-arms.md) excludes every closed continuation of the smaller upper platforms of R1729 at proportional reach. Four tangent balls force a segment to miss the surface despite opposite inside and outside tests at its ends. See the separate [sampling record](notes/2026-12-11-r1741-sampled-two-label-regions.md).

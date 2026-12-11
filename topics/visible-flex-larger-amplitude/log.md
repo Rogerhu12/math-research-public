@@ -379,3 +379,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1758. Matched the fourth waist jet and pole determinant throughout the true endpoint interpolation. The full mixed row still fails.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1731. Eccentric saddle disks achieve a direct two-label displacement witness, and a one-sided analytic flat-cuff theorem excludes exact symmetry transfer through the tested carriers.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1741. rules out the smaller upper platforms of R1729 in every genus by a segment with opposite forced sides. The R1717 arms without those platforms remain open.
