@@ -57,3 +57,5 @@
 - [R2101](results/R2101-periodic-angular-splines-on-the-finite-closed-sphere.md) With the actual finite initial metric frozen, three terminal Cartesian spline spaces lower the test RMS to .07700 ppm while the peak stays near the seam at .82 ppm.
 
 - [R1956](results/R1956-a-single-physical-shoulder-field-and-the-developed-metric-error.md) One scalar field satisfies both Codazzi equations globally on each marked Fermi shoulder and bounds the actual three Gram errors after development.
+
+- [R2067](results/R2067-two-times-constrain-every-material-metric-on-the-original-resonant-disk.md) Two independent original-sphere searches locate a same-point, two-time conflict of 1.008128 ppm for arbitrary choices of the material metric.

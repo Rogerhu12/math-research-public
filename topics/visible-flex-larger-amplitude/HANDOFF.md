@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 09a8530f3340e9bcce386e9b00bdc40ba0ea6912
+Latest README comparison: d19cdeb9b6d12598d01702dbbe73a573bf25f3a4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -63,3 +63,5 @@ Latest README comparison: 09a8530f3340e9bcce386e9b00bdc40ba0ea6912
 [R2101](results/R2101-periodic-angular-splines-on-the-finite-closed-sphere.md) With the actual finite initial metric frozen, three terminal Cartesian spline spaces lower the test RMS to .07700 ppm while the peak stays near the seam at .82 ppm.
 
 [R1956](results/R1956-a-single-physical-shoulder-field-and-the-developed-metric-error.md) One scalar field satisfies both Codazzi equations globally on each marked Fermi shoulder and bounds the actual three Gram errors after development.
+
+[R2067](results/R2067-two-times-constrain-every-material-metric-on-the-original-resonant-disk.md) Two independent original-sphere searches locate a same-point, two-time conflict of 1.008128 ppm for arbitrary choices of the material metric.
