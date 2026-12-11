@@ -71,3 +71,11 @@ R1865 and R1873 concern the 206.400 area form and moving saddle disks. The close
 ## Older provenance notes
 
 Eight archival provenance tables in computations with no named consumer in the current scripts use their original name plus .gz. Run `python scripts/restore_provenance_notes.py /tmp/larger-originals` from the topic to expose those JSON files under their original relative names, or supply the topic as the destination for a historical reader using in-place paths. This is a lossless packaging change only.
+
+## The fixed cap and free shoulder
+
+R1902 used the final R1894 state without restarting its failed parent. R1906 admits inversion-compatible odd waist modes. R1910 enforces the physical intermediate chord instead of accepting a return to the initial endpoint. The four R1922 sections consumed 21, 21, 21, 25 new accepted updates. R1934 used their four terminal states, with 25, 25, 25, 30 additional accepts. The physical metric maxima at the two half phases remain above 400 ppm. The trial cap is not the developed R1878 cap. The new run 48767249247 uses the returned high-order rim and exact linear endpoint constraints in Cartesian positions with a free translation. Preserve its individual states and all returned and unfinished budgets.
+
+R1931 has a thick geometric family and a macroscopic four-turn material slide, but the static metric in the remaining shoulder still has angular dependence. R1935 tests two failures. For R1927 the large intrinsic curvature of the actual initial fields in R1939 is already an obstruction at the sampled input. R1926 and R1930 constrain exact classes, without giving numerical lower bounds for arbitrary increasing orders.
+
+For R1885 the opposed hard surfaces use the new synchronized horizontal axis lengths and the narrower turn interval of the moving cross. The eight uncovered parts must support the same metric at every phase and retain the normal inequalities against the hard pieces. In particular a short chord at one phase can limit the allowed length at a second phase via the reach of the entire completion.

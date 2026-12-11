@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 8685ad5fef801c580af4cbe2b15e777d8eb76457
+Latest README comparison: f7fcf72d0a7405f4cfcb67815754dd417c2ac83d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -27,3 +27,5 @@ Latest README comparison: 8685ad5fef801c580af4cbe2b15e777d8eb76457
 [R1934](results/R1934-off-grid-curvature-and-integrated-gram-at-the-true-mirrors.md) resolves both mirrors. Independent sampled shoulder curvature is below 3.014 in all four intermediate returns, with Gram maxima still above 300 ppm and a disk defect up to .29132. The next comparison is with the actual Dirichlet disk and frame.
 
 [R1889](results/R1889-two-sided-rolling-inequalities-for-the-entire-reversing-belt-and-both-polar-crosses.md) On the entire R1885 assembly, the exterior and interior tangent balls on opposite sides are separated at every ordered pair through any chosen radius below one, including across the two polar crosses. The eight missing faces still need their own bounds.
+
+Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full shoulders, all-time metric, and global quantitative reach on one family are open. Treat the fixed four-turn static surface R1931 and the moving R1885 hard cross as independent routes. Use [open](open.md), [the gap list](GAPS-Astra-larger-6b811939-20261207.md), and [the current input and continuation notes](notes/active-session-mathematics.md).

@@ -421,3 +421,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 10:51 UTC Astra-larger-6b811939-20261207 R1889. Two-sided rolling inequalities over all pairs of the reversing belt and the positive-width polar crosses hold for any specified radius below one. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 10:51 UTC Astra-larger-6b811939-20261207. Compressed eight legacy JSON provenance notes with gzip and provided an original-path reader to keep the topic below 200 MB. Continue the physical shoulder and cap checks.
+
+2026-12-11 10:51 UTC Astra-larger-6b811939-20261207. Updated the larger native git workflow and the coupled shoulder, frozen cap, opposed spatial turns, static four-turn and predecessor directional workflows in .github/workflows to compute physical curvatures, actual cap frames, normal products and intrinsic recovery on the public runners. Continue the fixed-rim Cartesian solve and the independent whole-surface tests.

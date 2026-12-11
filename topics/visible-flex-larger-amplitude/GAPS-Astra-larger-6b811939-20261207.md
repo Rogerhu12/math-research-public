@@ -9,10 +9,13 @@
 - R1919 换用真实偏航鞍盘和非凸初肩。此前那对标志的初始整闭内禀距离 $>9.05$，限制在上盘内则 $>9.90$；硬件并集 reach 至少为一，$D_0<9.96$，宏观材料与真像变已付。该定理只解决一对初始距离的必要下界。自由肩仍欠定量整管以及同一初始度量的全时延续。R1923 的三字实算核了两口真实二喷；固定初体最大实曲率已超 18，两个联合优化字均未把同一整面的三项 Gram 和管径降至目标。[整闭距离](results/R1919-a-long-initial-intrinsic-crossing-on-a-four-turn-sphere-with-moving-saddle-disks.md) · [三字逐项复核](results/R1923-three-two-jet-developments-on-the-long-crossing-saddle-sphere.md)
 - R1911 的有界试探形算子不约束尚未满足 Gauss–Codazzi 的发展曲面实际曲率。后续四转带候选须从实际位置核初径、局部主曲率、整闭有序法弦、硬件接缝两喷和跨时材料最短路，再把三个 Gram 项放在同一材料坐标系下审计。[自由极盘姿态试验](results/R1911-bounded-moving-shape-operators-and-free-disk-poses-on-the-raised-saddle.md) · [初始转角与路径下界](results/R1869-the-cost-of-an-initial-path-with-small-intrinsic-turning-between-opposite-four-turn-mouths.md)
 
+- R1927 的两组初肩逆半径控制均已保存。实际细格上的外在峰值曲率超过 2400 和 6400。R1939 在这同两组数据上又找到内禀高斯曲率约为 1623 和 2199 的独立点，按 Gauss 方程，即使重选等距实现，其管半径分别也只能至多约 .02483 和 .02133，而原硬点要求至少 .959。数值见证尚缺区间包围。五相的真实球方向反演也没有给出完整三行。[初肩控制](results/R1927-ordered-rolling-balls-in-the-inverse-radius-of-the-long-crossing-sphere.md) · [原控制五相复核](results/R1939-intrinsic-curvature-and-five-direction-reconstructions-on-the-original-two-controls.md)
+- R1931 把四转带冻结在新的单倾角上。四分之一材料角平移和反向空间转动在一个真实闭参考体上给出 $D_0<9.84$、全时 reach $>.998$、全欧氏配准位移 $>2.07$ 和同一宏观时段里的真像变。要取得一个固定材料度量，仅剩构造一张静态肩，使其内禀圆作用与两个真实端口对齐，并在这张替代肩上复核整闭法管和初径。R1935 两个完整全肩预算的二喷误差 $<7\cdot10^{-13}$，但细格三行最坏约 .857 和 1.137，形算子亦超界。下一步可由该静态环带的调和测度直接构造角钟，将角重标与真实表面形状的自由度分开验算。[冻结四转带](results/R1931-a-fixed-four-turn-belt-with-a-macroscopic-quarter-material-slide.md) · [全肩球方向试验](results/R1935-frozen-shoulder-direction-and-radius-on-two-physical-grids.md)
+
 ## 单球的活动极帽与中环
 
 - 在 R1808 的平衡端点输入上，R1878 得到了越过整个正曲率极区的同度量图形帽，R1890 将含真边整帽 reach 化为最大实际主曲率的倒数，R1898 给出可变的内部曲率估计。还要把南、北帽的有限边姿、材料钟和两喷同时接到同一整环，并在完整原物上付 all-pair 法管。独立给一个帽的 reach 或对每个端点分别配准都不足以解决整球问题。[极帽](results/R1878-true-complete-graph-caps-from-the-balanced-latitude-through-the-pole.md) · [含边 reach](results/R1890-the-actual-graph-cap-reach-is-its-minimum-principal-radius.md) · [内部估计](results/R1898-a-variable-interior-curvature-bound-for-the-whole-balanced-disk.md)
-- R1894 的全帧反算在细网格真实世界坐标下仍有混合与角向误差，须继续完整中环开发。零某一行、形式三行正确或两个真实等距端点均不自动提供连续中间嵌入。[整环开发返回](results/R1894-joint-frame-and-free-height-solve-with-physical-position-readback.md)
+- R1894 的全帧反算在细网格真实世界坐标下仍有混合与角向误差，须继续完整中环开发。R1906 已在同一完整物面放开奇数角模并匹配中央反演的真实二阶位置接缝，四相仍超误差。下一项是在保留完整接缝时钳住真实腰弦并核对整段材料运动。[整环开发返回](results/R1894-joint-frame-and-free-height-solve-with-physical-position-readback.md)
 
 ## 其他入口及文献
 
