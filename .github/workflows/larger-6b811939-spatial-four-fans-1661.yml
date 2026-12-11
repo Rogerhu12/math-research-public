@@ -41,192 +41,127 @@ jobs:
           run-id: 48850452868
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Restore native radial, angular and positive-weight time representations
+      - name: Fit native time numerators on a small set of physical slabs
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > portable.py <<'PORTABLE_WORD'
-          """Re-encode three registered spline fields in the native Hermite/Fourier/time format."""
+          ref176=8efd24f0bead5279db73f08422a44e14aecdc1e4
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$ref176"
+          git -C "$RUNNER_TEMP/readout-repo" show "$ref176":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > native-source.yml
+          python - <<'COPY_PORTABLE'
+          import pathlib,hashlib
+          a=pathlib.Path('native-source.yml').read_text().splitlines()
+          i=a.index("          cat > portable.py <<'PORTABLE_WORD'")+1
+          j=a.index("          PORTABLE_WORD",i)
+          b=("\n".join(l[10:] for l in a[i:j])+"\n").encode()
+          assert hashlib.sha256(b).hexdigest()=="74cb86f8ae2d1fa151eb869d366091c783048f69b13de93498d45b4ba8c38365"
+          pathlib.Path('portable.py').write_bytes(b)
+          COPY_PORTABLE
+          cat > common.py <<'COMMON_WORD'
+          """Fit low degree homogeneous time numerators to the actual 257 recorded material fields."""
           import hashlib,json,sys
           from math import comb
           from pathlib import Path
           import numpy as np
-          from scipy import sparse
+          import portable
           import angular_panels as ap
-          import physical_jets as pj
           
-          ATLAS=[
-          '670a146f766e5770172deffb7b0d779395b601861a7fac65e759f4d194818d21',
-          '200b465fa65840d5c9ab056ca30d65d46b02212b7869ca256b92a2398ff32ba4',
-          '8832a7af5d6a8173f57605df3b299852b5e97ab199ab39175a7c099c24ec7c7c']
-          TRACE=[
-          'b3890a54a61e1f1325c2279eb3be48fdd5a2dde596fe72b5b31aee222e432ebf',
-          'a5ed51cd6a85fe08b8fe2e1d28c8eb59adde018b305424d92fe2cd32acb35309',
-          'b9acff3e927eaf86359ed12909162c88faf2ad7a0700c18ec9041b0a92101f39']
-          
-          def tied_knots(shape,h,degree):
-              nx,ny,nq=shape
-              R,pol=pj.radial(nx,ny,h,ap.X,ap.Y)
-              rows=np.stack([np.concatenate([np.asarray(a),np.asarray(b)],axis=1) for a,b in R],axis=1)
-              B=rows[:len(ap.X)].copy()
-              D=rows[len(ap.X):].copy()
-              nr=R[0][0].shape[1]
-              D[0,:,:nr]=0.
-              for i,(k,m) in enumerate(pol):
-                  for d in range(3):
-                      if d!=k:D[0,d,nr+i]=0.
-              if h==2:B[0,0]=0.;B[0,2]=0.
-              else:B[0,1]=0.
-              B[-1,0]=D[-1,0]
-              B[-1,1]=ap.rx*D[-1,1]
-              B[-1,2]=ap.rx**2*D[-1,2]+ap.rxx*D[-1,1]
-              n=1024;q=.5*np.pi*(np.arange(n)+.5)/n
-              modes=np.arange(0 if h==2 else 1,degree+1,2)
-              angular=pj.angular(nq,q,h)[0]
-              H=ap.harmonic(q,modes,h,0)
-              projection=((2.-(modes==0))/n)[:,None]*(H.T@angular)
-              return B,D,nr,pol,modes,projection
-          
-          def read(level):
-              a=Path('atlas%d.npz'%level)
-              b=Path('trace%d.json'%level)
-              assert hashlib.sha256(a.read_bytes()).hexdigest()==ATLAS[level]
-              assert hashlib.sha256(b.read_bytes()).hexdigest()==TRACE[level]
-              with np.load(a,allow_pickle=False) as z:
-                  sh=tuple(int(x) for x in z['shape'])
-                  centers=z['phases'];tab=z['table']
-              log=json.loads(b.read_text())
-              n=len(centers)-1
-              corr=[]
-              for j in range(129):
-                  t=j/128
-                  item=next(x for x in log if x['t']==t)
-                  slot=min(n-1,int(t*n))
+          def data():
+              level=2
+              f=Path('atlas2.npz');tr=Path('trace2.json')
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==portable.ATLAS[level]
+              assert hashlib.sha256(tr.read_bytes()).hexdigest()==portable.TRACE[level]
+              with np.load(f,allow_pickle=False) as a:
+                  table=a['table']
+                  shape=tuple(int(x) for x in a['shape'])
+                  n=len(a['phases'])-1
+              xs=[];ys=[]
+              for obj in json.loads(tr.read_text()):
+                  t=float(obj['t']);j=min(n-1,int(t*n))
                   fields=[]
-                  for a,side in ((slot,1),(slot+1,0)):
-                      w=t-a/n
-                      jets=tab[a,side]
-                      fields.extend(jets[:,0]+w*jets[:,1]+w*w*jets[:,2])
-                  weights=np.asarray(item['weights'])
-                  assert len(weights)==5 and min(weights)>=0. and abs(sum(weights)-1.)<1.e-13
-                  corr.append(weights[:-1]@np.stack(fields))
-              corr=np.array(corr)
-              assert np.max(abs(corr[0]))<1.e-20
-              corr[0]=0.
-              return sh,corr
+                  for k,side in ((j,1),(j+1,0)):
+                      dt=t-k/n
+                      z=table[k,side]
+                      fields.extend(z[:,0]+dt*z[:,1]+dt*dt*z[:,2])
+                  w=np.array(obj['weights'])
+                  assert min(w)>=0. and abs(w.sum()-1.)<1.e-13
+                  xs.append(t);ys.append(w[:-1]@fields)
+              xs=np.array(xs);ys=np.array(ys)
+              assert len(xs)==257 and np.min(np.diff(xs))>0. and np.max(abs(ys[0]))<1.e-20
+              ys[0]=0.
+              return shape,xs,ys
           
-          def bernstein_clock(t,nt):
-              # E[i/25] under the restricted positive degree-25 weights.
-              j=min(nt-1,int(t*nt));v=t*nt-j
-              slab=min(2,int(t>.25)+int(t>.75))
-              edges=[0.,.25,.75,1.]
-              d=edges[slab+1]-edges[slab]
-              u=(t-edges[slab])/d
-              w=ap.wt[slab]
-              den=sum(w[i]*comb(25,i)*u**i*(1.-u)**(25-i) for i in range(26))
-              slope=sum((w[i+1]-w[i])*comb(24,i)*u**i*(1.-u)**(24-i) for i in range(25))/d
-              v+=v*(1.-v)*slope/(nt*den)
-              assert -.000000000001<=v<=1.000000000001
-              return j,v
+          def denominator(ts,slab):
+              a,b=[(0.,.25),(.25,.75),(.75,1.)][slab]
+              v=(np.asarray(ts)-a)/(b-a)
+              return sum(ap.wt[slab,k]*comb(25,k)*v**k*(1.-v)**(25-k) for k in range(26))
           
-          def audit_radial(nodes,r,J):
-              return [ap.hermite(nodes,J[:,:,:,None],r,k)[:,:,-1] for k in (0,1)]
+          def fit(x,y,sub):
+              orig=[0.,.25,.75,1.]
+              edges=np.unique(np.concatenate([np.linspace(a,b,sub+1) for a,b in zip(orig,orig[1:])]))
+              edge_fields=np.stack([y[np.flatnonzero(x==t)[0]] for t in edges])
+              coeff={d:[] for d in (5,9,13)}
+              for j,(a,b) in enumerate(zip(edges,edges[1:])):
+                  which=j//sub
+                  mask=(x>a)&(x<b)
+                  ts=x[mask];v=(ts-a)/(b-a)
+                  rhs=denominator(ts,which)[:,None]*y[mask]-(1.-v[:,None])*denominator(a,which)*edge_fields[j]-v[:,None]*denominator(b,which)*edge_fields[j+1]
+                  for degree,fields in coeff.items():
+                      basis=(v*(1.-v))[:,None]*np.polynomial.chebyshev.chebvander(2*v-1,degree-2)
+                      penalty=np.diag(1.e-6*(1.+np.arange(degree-1))**2)
+                      Z=np.linalg.lstsq(np.vstack([basis,penalty]),np.vstack([rhs,np.zeros((degree-1,y.shape[1]))]),rcond=1.e-13)[0]
+                      fields.append(Z)
+              return edges,edge_fields,{k:np.stack(v) for k,v in coeff.items()}
           
-          def fine(shape,degree):
-              def grid(R):
-                  return np.r_[R[0],(R[:-1,None]+np.diff(R)[:,None]*(np.arange(2)+.381)/2).ravel(),R[-1]]
-              x,y=grid(ap.X),grid(ap.Y)
-              q=.5*np.pi*np.r_[0.,(np.arange(91)+.413)/91,1.]
-              solution=[];output={}
-              shift=0
-              for h in range(3):
-                  B,D,nr,pol,modes,P=tied_knots(shape,h,degree)
-                  f=audit_radial(ap.X,x,B);g=audit_radial(ap.Y,y,D)
-                  rows=[]
-                  for dr in (0,1):
-                      rows.append(sparse.csr_matrix(np.vstack([f[dr],g[dr]])))
-                  F=ap.harmonic(q,modes,h,0)@P
-                  dF=ap.harmonic(q,modes,h,1)@P
-                  pp=np.array([m for _,m in pol])
-                  G=ap.harmonic(q,pp,h,0);dG=ap.harmonic(q,pp,h,1)
-                  study=(rows,nr,F,dF,G,dG,slice(shift,shift+nr*P.shape[1]+len(pol)),len(x),np.r_[np.ones(len(x)),np.where(y==0,1.,y)])
-                  solution.append(study)
-                  shift=study[6].stop
-                  for key,item in [('band',B),('cap',D),('modes',modes),('projection',P),('polar',np.array(pol,dtype=int))]:
-                      output['%s%d'%(key,h)]=item
-              raw=ap.frame(0.,x,y,q)
-              W=np.linalg.inv(np.linalg.cholesky(raw@np.swapaxes(raw,1,2)))
-              return x,y,q,W,solution,output
+          def value(t,j,sub,edges,edge_fields,coeff):
+              a,b=edges[j:j+2];v=(t-a)/(b-a);sl=j//sub
+              ws=np.polynomial.chebyshev.chebvander(np.array([2*v-1]),coeff.shape[1]-1)[0]
+              num=(1.-v)*denominator(a,sl)*edge_fields[j]+v*denominator(b,sl)*edge_fields[j+1]+v*(1.-v)*(ws@coeff[j])
+              return num/denominator(t,sl)
           
-          def correction(construction,z):
-              components=[]
-              for rows,nr,F,dF,G,dG,sl,first,scale in construction:
-                  local=z[sl];n=F.shape[1]
-                  controls=local[:nr*n].reshape(nr,n)
-                  polar=local[nr*n:]
-                  mat=np.zeros((nr+len(polar),n+len(polar)))
-                  mat[:nr,:n]=controls;mat[nr:,n:]=np.diag(polar)
-                  v,d=[a@mat for a in rows]
-                  angular=np.hstack([F,G]);deriv=np.hstack([dF,dG])
-                  rpart=d@angular.T
-                  qpart=v@deriv.T
-                  qpart[first]=d[first]@deriv.T
-                  qpart/=scale[:,None]
-                  components.append(np.stack((rpart,qpart),axis=-1))
-              return np.stack(components,axis=-1).reshape(-1,2,3)
-          
-          def score(e,F,D):
-              a=D@np.swapaxes(F,1,2)
-              linear=a+np.swapaxes(a,1,2)
-              square=D@np.swapaxes(D,1,2)
-              out=[]
-              for h in (.125,.25,.5,.75,1.):
-                  g=e+h*linear+h*h*square
-                  y=1.e6*(abs((g[:,0,0]+g[:,1,1])/2)+np.hypot((g[:,0,0]-g[:,1,1])/2,g[:,0,1]))
-                  out.append([float(y.max()),float(np.linalg.norm(y)/np.sqrt(len(y)))])
-              return out
-          
-          def run(level):
-              sh,z=read(level);deg=(13,19,25)[level]
-              x,y,q,W,P,header=fine(sh,deg)
-              np.savez_compressed('portable%d.npz'%level,**header,coeff=z,shape=sh,degree=deg)
-              phases=np.unique(np.r_[np.arange(257)/256,(np.arange(256)+.4381)/256])
-              trace=[]
-              for i,t in enumerate(phases):
+          def run(sub):
+              shape,source_times,source_fields=data()
+              edges,endz,C=fit(source_times,source_fields,sub)
+              x,y,q,W,plan,header=portable.fine(shape,25)
+              np.savez_compressed('common%d.npz'%sub,**header,edges=edges,endz=endz,shape=shape,
+                                  **{'degree%d'%d:a for d,a in C.items()})
+              times=np.unique(np.r_[np.arange(257)/256,(np.arange(256)+.4381)/256])
+              rows=[]
+              for i,t in enumerate(times):
+                  j=min(len(edges)-2,int(np.searchsorted(edges,t,side='right'))-1)
                   F=W@ap.frame(t,x,y,q)
                   e=F@np.swapaxes(F,1,2)-np.eye(2)
-                  old=float(1.e6*(abs((e[:,0,0]+e[:,1,1])/2)+np.hypot((e[:,0,0]-e[:,1,1])/2,e[:,0,1])).max())
-                  row=[]
-                  for nt in (32,64,128):
-                      j,v=bernstein_clock(t,nt);stride=128//nt
-                      field=(1.-v)*z[j*stride]+v*z[(j+1)*stride]
-                      row.append(score(e,F,W@correction(P,field)))
-                  trace.append([float(t),old,row])
-                  if i%128==0:print('NATIVE_CHECK',level,i,old,[a[-1][0] for a in row],flush=True)
-              best=np.asarray([r[2] for r in trace])[:,:,:,0].max(axis=0)
-              peaks=[(nt,b.tolist()) for nt,b in zip((32,64,128),best)]
-              print('NATIVE_PEAKS',level,deg,max(r[1] for r in trace),peaks,flush=True)
-              Path('portable%d.json'%level).write_text(json.dumps(dict(level=level,degree=deg,peaks=peaks,trace=trace),allow_nan=False))
+                  base=float(1.e6*(abs((e[:,0,0]+e[:,1,1])/2)+np.hypot((e[:,0,0]-e[:,1,1])/2,e[:,0,1])).max())
+                  peak=[]
+                  for d,coeff in C.items():
+                      z=value(t,j,sub,edges,endz,coeff)
+                      peak.append(portable.score(e,F,W@portable.correction(plan,z)))
+                  rows.append([float(t),base,peak])
+                  if i%128==0:print('POLY_AUDIT',sub,i,[r[-1][0] for r in peak],flush=True)
+              g=np.asarray([r[2] for r in rows])[:,:,:,0]
+              worst=[[(float(times[col.argmax()]),float(col.max())) for col in block.T] for block in g.transpose(1,0,2)]
+              print('POLY_PEAK',sub,max(r[1] for r in rows),worst,flush=True)
+              Path('common%d.json'%sub).write_text(json.dumps(dict(sub=sub,degrees=list(C),worst=worst,rows=rows),allow_nan=False))
           
           if __name__=='__main__':
               run(int(sys.argv[1]))
-          PORTABLE_WORD
+          COMMON_WORD
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           jobs=()
-          for s in 0 1 2; do python -u portable.py "$s" > "portable$s.log" 2>&1 & jobs+=("$!"); done
+          for s in 1 2 4; do python -u common.py "$s" > "common$s.log" 2>&1 & jobs+=("$!"); done
           failed=0
           for j in "${jobs[@]}"; do wait "$j" || failed=1; done
-          for s in 0 1 2; do tail -n 8 "portable$s.log"; done
+          for s in 1 2 4; do tail -n 8 "common$s.log"; done
           test "$failed" = 0
-          sha256sum portable.py portable{0,1,2}.{json,npz}
+          sha256sum common.py common{1,2,4}.{npz,json}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-176
+          name: spatial-meridians-177
           path: |
-            ${{ runner.temp }}/portable.py
-            ${{ runner.temp }}/portable*.json
-            ${{ runner.temp }}/portable*.npz
-            ${{ runner.temp }}/portable*.log
+            ${{ runner.temp }}/common.py
+            ${{ runner.temp }}/common*.npz
+            ${{ runner.temp }}/common*.json
+            ${{ runner.temp }}/common*.log
