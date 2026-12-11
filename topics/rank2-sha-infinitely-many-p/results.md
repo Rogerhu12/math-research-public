@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1952（The ramified anticyclotomic quadratic moment of the fixed curve of conductor 389）**。对正密度普通研究素数，在随p分歧的虚二次域上把固定389a的真首野二次矩写为固定Brandt行的加法邻坐标二次迹，保留各理想类的真实偏移。用Lei–Neamțu预印本的一向主猜想整除，任一层精度下非零即可证明原曲线整个通常Sha的p主部有限。[完整证明](results/R1952-the-ramified-anticyclotomic-quadratic-moment-of-the-fixed-curve-of-conductor-389.md)。
+
 - **R1951（A common integral marked moment for a power-sized product of study primes at the same split conductor）**。同一完整标记二次矩在正比例分裂导子处同时承受指数为 δ(b−a) 以下的研究素数乘积。另有正比例导子含 p>X^{3/5} 的真 Frobenius 传递一次商；固定参考在两取向和所有研究位均为单位。[完整证明](results/R1951-a-common-integral-marked-moment-for-a-power-sized-product-of-study-primes-at-the-same-split-conductor.md)。
 
 - **R1950（The linear two-auxiliary deformation and its exact inertia operator）**。构造以真实双商点 Y_{U,W} 为输入、各行各列归一的 V 值一阶变形，故原两辅对数表不需要二阶全局提升。精确 q 惯性在实际上同调读出 r 邻点线性角算子 M_r(x)=Φ_r([(q+1)/p]Y_W(x^q))，并给相应必要迹正交。直接两单辅变形乘积为 V⊗V 值二次 Kummer 量，与原表不同，不能改写为 C_qC_r 付款。[完整证明](results/R1950-the-linear-two-auxiliary-deformation-and-its-exact-inertia-operator.md)。
