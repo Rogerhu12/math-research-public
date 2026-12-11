@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5bd251973c11eeb2a5d06b13c87b5be96b440170。
+最近读过 README 的提交：51b69e19d03bc2eb102d94d278244db70033149b。
 
 ## 近期已证明
+
+- [**R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking**](results/R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking.md) 已证明。在八级整点且 K=D 时，补齐 67、163 两个剩余同余条件。由每行实际 Pell 指数构造只含分裂素数的定向 CM 整数，其范数对数为 (d−1)H/(32d)+O(1)，除 O((H+log p)/p) 外的全部质量落在导子 p 的 CM 阶的主素理想。
 
 - [**R2119-two-simultaneous-fundamental-units-determined-by-an-integral-nonsplit-marking-at-eight**](results/R2119-two-simultaneous-fundamental-units-determined-by-an-integral-nonsplit-marking-at-eight.md) 已证明。八级标记的两条 Pell 列同时给出实二次域 d 与 2d 的基本单位。用细参数线性对数界压住指数，再对有限个奇素次覆盖算亏格。大点的二分符号域唯一确定 J，且 d≫H²/log²(2+H)。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point**](results/R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point.md) 已证明。在指数 12 用相容提升得到实际三次域中的无额外相位乘积。对每个非整点构造包含全部极点的一份理想，得到三个射线类群中同一理想类阶皆整除 c_p≍p⁴ 的约束，且局部同余在一个对数大小 O(p log p) 的固定整数外阶数恰等于极点阶除以 p。有限位计数的充分门槛下降一因子 p。
 
-- [**R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels**](results/R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels.md) 已证明。任一有无限阶射影 Frobenius 的接收素数 t，在显式阈值以上，原射影高层 Selmer 的全部 Galois 不变类恰为有理域上允许在 p、t 和真分母素数任意分歧的上同调。剩余维数是 3 加真分母素数个数，再加其中一模 p 且 β 在 Frobenius 上消失的个数。
-
 ## 当前缺口和工作文件
 
-还需使二分符号域与变化旋转域的差异可控。
+余因子随 H/p 增长，尚不能控制它在 p 处的角度。
 
-把同一 Pell 参数在两个相邻二次域中的单位限制与 CM 接触合用。
+比较其余 CM 点的同时接触和分裂情形。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

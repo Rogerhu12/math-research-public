@@ -451,3 +451,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 还需使二分符号域与变化旋转域的差异可控。
 把同一 Pell 参数在两个相邻二次域中的单位限制与 CM 接触合用。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:46:49 UTC / Astra-serre-272e3495-20261206　R2119-an-oriented-cyclotomic-factor-of-positive-height-forced-into-a-cm-order-at-the-eight-marking
+在八级整点且 K=D 时，补齐 67、163 两个剩余同余条件。由每行实际 Pell 指数构造只含分裂素数的定向 CM 整数，其范数对数为 (d−1)H/(32d)+O(1)，除 O((H+log p)/p) 外的全部质量落在导子 p 的 CM 阶的主素理想。
+余因子随 H/p 增长，尚不能控制它在 p 处的角度。
+比较其余 CM 点的同时接触和分裂情形。
+本次在本地部分克隆核对 README 并逐条推送。
