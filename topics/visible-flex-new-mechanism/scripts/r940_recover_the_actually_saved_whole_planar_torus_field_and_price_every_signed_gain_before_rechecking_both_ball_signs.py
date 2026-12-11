@@ -20,9 +20,9 @@ GAIN=2**21
 DEN=2**26
 
 
-def solve(d):
+def reopen(d,run=ID,archive=ZIP):
     prev=d.read(PRIOR_OUT);bind=d.read('bound_complete_physical_parent.json')
-    if bind['run']!=ID or bind['sha256']!=ZIP or not prev['finished']:raise ArithmeticError('wrong returned fractional shear world')
+    if bind['run']!=run or bind['sha256']!=archive or not prev['finished']:raise ArithmeticError('wrong returned fractional shear world')
     oldframe=None
     if prev['selected'] is not None:
         with np.load(d.previous/one.PAR) as z:
@@ -76,6 +76,11 @@ def solve(d):
         if (int(z['denominator'])!=DEN or z['target'].item()!=memo['held'] or z['source'].item()!=memo['source']
             or not np.array_equal(clock,np.asarray([row[0] for row in data])) or len(frames)!=len(memo['node_comparisons'])):
             raise ArithmeticError('different saved planar coefficient field')
+    return prev,ico,inherited,fulljets,motion,data,memo,frames,fields,clock
+
+
+def solve(d):
+    prev,ico,inherited,fulljets,motion,data,memo,frames,fields,clock=reopen(d)
     n,m=len(d.times),len(d.q)
     S=dict(finished=False,selected=None,source=prev['source'],held=memo['held'],parent_selection=prev['selected'],
         saved_frame_count=len(frames),sample=[n,m,len(d.geoT)],baseline=memo['baseline'],frames=[],trials=[])
