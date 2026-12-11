@@ -1292,7 +1292,11 @@ def main(root,aux,out):
         return items[0]
     h=read('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json')
     f=read('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json')
-    if 'independent' not in h or 'independent' not in f:raise ValueError('missing independent inherited body')
+    if 'independent' not in h:raise ValueError('missing independent inherited height')
+    if 'independent' not in f:
+        from r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers import main as finish_fiber
+        f=finish_fiber(root,aux,out,recovered=f,completed_height=h)
+    if 'independent' not in f:raise ValueError('the accepted fiber world lacks its independent check')
     co=np.array(h['world_coefficients']);ext=make_fields(initial,rim,np.array(h['angular_controls']),h['waist_extension_order'])[0]
     core=DiskWorld(initial,co,ext,h['waist_extension_sigma']);profile=HeightProfile(np.array(h['height_breaks']),h['degree'])
     hc=np.array(h['coef'])
