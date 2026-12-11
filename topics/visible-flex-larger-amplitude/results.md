@@ -383,3 +383,5 @@
 - [R2021](results/R2021-relative-spectrum-and-directional-widths-on-the-full-product-cap-filling.md) The relative eigenvalue objective narrows the independent seventeen-phase spectrum to .6372 through 1.2556. Raw RMS and thickness remain inadequate.
 
 - [R2019](results/R2019-two-signed-separator-meshes-and-their-full-moving-edge-metric-returns.md) obtains two one-rim disk meshes from the signed-center separator and records their failed complete moving-metric and ball corrections.
+
+- [R2023](results/R2023-a-smooth-common-material-chart-for-both-enneper-separator-receivers.md) recovers both full Enneper receivers in positive material charts and records the remaining free Gram and tube errors after the smooth two-stage fit.
