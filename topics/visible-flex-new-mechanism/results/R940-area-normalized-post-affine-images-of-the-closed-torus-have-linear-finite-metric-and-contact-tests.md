@@ -130,3 +130,46 @@ In particular even the error term is $O(D)$ near the diagonal. These formulas su
 Write $Y_t$ for the attained continuously thick affine torus. Let $A_j$ be the spatial matrices $I+ee^T$ and $2I-ee^T$ for unit directions $e$. Use nonnegative, linearly interpolated coefficients with zero coefficients at both ends. For $D_t=\sum_jc_j(t)A_j$ and $d_t=\sum_jc_j(t)$ the next physical field is $(I+D_t)^{1/2}Y_t$. Its smallest squared stretch is at least $1+d_t$, its largest squared stretch at most $1+2d_t$. Therefore the whole normal tube is at least as large as the certified tube of $Y_t$. Both endpoint images, their labeled points and the initial diameter stay exactly the same.
 
 Choose a static periodic cubic tensor $H(q)=\sum_{\nu}B_\nu(q)H_\nu$ in the material coordinates, with positive dyadic symmetric control matrices and a nonnegative partition of unity. This gives one globally $C^2$ positive metric. For fixed $\epsilon$, both Loewner inequalities are linear simultaneously in all $H_\nu$ and in all physical $c_j$. The program separates violated eigenvector inequalities, checks each rounded control by exact integer principal minors and re-evaluates each retained proposal on the full sampled time and material grid. It also prices the unchanged world against the new metric and the changed world against the earlier fixed metric. This distinguishes the contribution of the static tensor from that of the second world change. The chosen spatial coefficients define the metric on the entire material torus independently of the evaluation grid.
+
+
+### Allowing a sequence of affine changes or an anisotropic initial map
+
+More generally let the old equal-area movie have an absolute certified reach $R=C/10$, and let $d$ be any true old initial chord. Suppose the new time-dependent affine maps use the sufficient transfer bound $\sigma_{\min}(L_t)^2/\sigma_{\max}(L_t)\ge D_{\rm new}/C$ in every phase. The same argument applies to a composition when the product of the individual transfer factors has this lower bound. Put $c=C/d$ and divide every map by $D_{\rm new}/C$. The resulting minimum stretch $s_t$ is at least the singular-value ratio $K_t$. The initial chord gives $s_0\le c$, so $K_0\le c$ and the initial area multiplier is at most $c^4$. With $u=(1+\epsilon)/(1-\epsilon)$ a common metric gives area ratio at most $u$ at each time. The old areas are equal. The time-$t$ area multiplier is at least $s_t^2$, hence $K_t\le c^2\sqrt u$. Comparing the two marked Dirichlet energies through the proposed common metric gives $\rho\le K_0 K_t u\le c^3u^{3/2}$. In particular the error is at least $(\rho^{2/3}-c^2)/(\rho^{2/3}+c^2)$. If the initial map is a similarity and every layer transfers reach relative to its own exact initial similarity factor, the normalized initial map is the identity and $c$ can be replaced by one. For the measured original all-knot ratio this gives error greater than $0.03396119$ for any number of such layers. A calculation using the actual directional focal and remote chord tests can admit other maps.
+
+
+## Directional continuous tests for a physical affine output
+
+At a raw quintic point $x$ write $D\Phi_b=O/w$ for its pole-free conformal map, with $O$ orthogonal, $n$ the raw unit normal and $h=2n\cdot(|b|^2x-b)$. For world map $L\Phi_b$, $P=L^\top L$ and $N=On$, put $\eta^2=1+N^\top(P^{-1}-I)N$. For the two signs the focal matrices, up to the positive factor $w^2$, are exactly
+$$
+T^\top\!\left[I+O^\top(P-I)O\pm\frac{rh}{\eta}I\right]T
+\ \pm\ \frac{rw}{\eta}\,\mathrm{II}_{\rm raw}.
+$$
+Here the columns of $T$ are the two raw tangents. The formula follows from the affine inverse-transpose normal and the conformal curvature transformation. On each space-time box an interval enclosure of each signed ambient matrix can be used in the existing covariant Bernstein Gram support, provided that matrix is positive definite on the box. At any fixed point, the inequality is just $(T-T_*)^\top M(T-T_*)\succeq0$ for the same $M$ in every control contribution. The direct interval expression can also be used without this auxiliary positivity test. The post-affine positions and derivatives enter the remote double-normal equations. For the near-path test a conservative raw length threshold is $\pi r_{\rm low}\inf w/\sup\|L\|$. The actual required radius has a separate upper bound for the focal matrices and remote chord lengths. For equal-area normalization the additional area multiplier is between $\sqrt{\lambda_1(P)\lambda_2(P)}$ and $\sqrt{\lambda_2(P)\lambda_3(P)}$, with increasing ordered eigenvalues. These bounds can multiply the stored directed area enclosures of the original world. Each returned new world needs its own results from these directional tests.
+
+[Physical calculation](../scripts/r940_certify_the_complete_reach_of_the_actual_equal_area_affine_image_of_the_two_world_quarter_torus.py).
+
+
+## Two transverse spatial displacements with exact normal numerators
+
+Let $a$ be a fixed unit vector and let $B(s,t)$ be a vector-valued cubic-spline primitive in $a^\perp$. The world map $\Psi_t(x)=x+B(a\cdot x,t)$ is globally invertible, has determinant one and inverse $x\mapsto x-B(a\cdot x,t)$. For a tangent unit $e$, old unit normal $n$, signed normal curvature $k$, and $u=a\cdot x$, the new unnormalized normal is $m=n-a(n\cdot B'(u))$. The curvature radius test in this direction has signed numerator $w=r[k+(n\cdot B''(u))(a\cdot e)^2]$. For an oriented chord $d=y-x$, the signed numerator divided by its old squared length is
+$$
+w=\frac{2r}{|d|^2}\,n\cdot\{d+B(a\cdot y)-B(u)-(a\cdot d)B'(u)\}.
+$$
+Both numerators are affine in the two transverse functions. Set $U=1-(n\cdot a)(n\cdot B'(u))$. For curvature put $V=1+2(a\cdot e)(e\cdot B'(u))$; for the chord put $V=1+2d\cdot[B(a\cdot y)-B(u)]/|d|^2$. Positive $U,V$ bound below the true normal length and the squared tangent or chord length relative to its old value. Both signs of the radius test follow from $1+|w|\le2\sqrt{UV}$ because $(1+|w|)^2\ge4|w|$.
+
+Choose $0=r_0<r_1<\cdots<r_m=\infty$ with an interior knot at one. Impose both linear inequalities
+$$
+1\pm w\le \frac{2r_jr_{j+1}U+2V}{r_j+r_{j+1}}
+$$
+for each adjacent pair, with the limiting expressions at zero and infinity. For the interval containing $\sqrt{V/U}$ the right side is at most $2\sqrt{UV}$ by the sign of $(\sqrt{V/U}-r_j)(\sqrt{V/U}-r_{j+1})$. The endpoints of the ratio grid force $U,V>0$. The minimum of these affine upper allowances agrees with $2\sqrt{UV}$ at $U=V$ and at every finite tested ratio. Thus every feasible original point survives the finite window, and refining this ratio mesh converges to the geometric-mean test. For the actual first phase, the oscillation of $B$ is bounded by its total variation. If $B'=\sum c_i\mathcal B_i$ in nonnegative cubic basis functions of integral $h$, this is at most $h\sum_i |c_i|$. This gives an initial diameter allowance and can leave the first surface free. The terminal labeled points and the two diameter-witness points are evaluated on the complete physical shear by directed arithmetic.
+
+[Physical calculation](../scripts/r940_choose_two_independent_transverse_world_shear_profiles_on_the_actual_returned_nonorthogonal_torus.py).
+
+
+## Full-period and continuous geometry checks on the combined quarter step
+
+The actual quarter interpolation changes the upper frozen-tensor error to $0.32165256324$, while its five marked period matrices at knots $0,164,315,327,332$ force common metric error greater than $0.0524763479650$ for every registration homotopic to the identity. The corresponding period-center upper bound is $0.05248471518$. The original whole-knot world's lower bound was $0.05091732706$. Thus the improved registered maximum and the worsened conformal comparison measure different features of this new world.
+
+At the quarter world's own initial diameter bound $2.588620650831$, all separated double-normal tests passed on all 332 time intervals. Both focal signs passed throughout 330 intervals. In intervals 0 and 1 there were 10,675 unresolved focal ancestors. The [restricted continuous verifier](../scripts/r940_finish_only_the_remaining_full_time_normal_cells_of_the_changed_two_world_quarter_step_torus.py) uses only their saved addresses and repeats the associated near-path and remote tests at the two refined radii. The directed endpoint material-motion lower bounds are $0.3075676420642D_0$ and $0.5758743844901D_0$, with absolute unmarked motion greater than $0.1886118605119$. The portable integer field, original area bounds and unresolved addresses are in artifact 16510219091, ZIP SHA-256 `7ec7a71e0a0067921e60f00e0befd9036839a4ef6eb3cc45d6fc3fde904f6727`.
+
+At 1,363 times and 6,484 material points the nine full area-normalized affine proposals had peak error at least $0.36583905474$ on the same fixed tensor, compared with the quarter baseline $0.32165256324$. The original line search sent only full steps already below the baseline to the fractional-step loop. No fraction of these nine directions was evaluated. Their physical coefficients remain available in artifact 16511177922, ZIP SHA-256 `3636d60aaacb78f62ecf597bfd50e17f437800e9dd91d6c2a443dbd5f5566d1f`. The retained physical world is the original quarter step.
