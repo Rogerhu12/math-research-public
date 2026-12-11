@@ -511,3 +511,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.624.** [A common arithmetic progression of conjugates for every divisor, and simultaneous divisibility at distinct places](results/R57-624.md). 用反侧核平移导数，证明对任意定向公因子t，原完整窗口在单侧共轭[t]的约化精确为原T/p除以t。塔上同一窗口可得任意多个不同素位的联合约束，137行去旧部分的正移平均恒零。
 
 - **R57.625.** [Eliminating the boundary for conjugations coprime to every denominator, at all powers of a second prime](results/R57-625.md). 在一条固定分裂塔及无穷多个惰性p上，任取第二个指定的范数5模8分裂素数的深度J，长度(p+1)φ(q^J)/4的同一首窗口同时在两侧全部J次以内共轭给原T/p除以相应标量。极端次数的额外项由完整本原轨道的零和消掉。
+
+- **R57.626.** [The exact ramified degree inside the original windows and their unavoidable finite denominators](results/R57-626.md). 每个大分裂素数塔上，投影后第k项的赋值精确为−k+3/φ(l^k)。任意区间和均非零且生成域含次数φ(l^k)的反圆子域，R624和R625单塔所得素位在实际窗口域仍不同。原窗口的有限处分母高度至少与k log l成线性。
