@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 6cdb0c068fd02c88145cffabf1b502d44539d20c
+Latest README comparison: aaac3a69c242c7a36faa34e56da0bf10a9fa186a
 
 [Previous history](https://github.com/Rogerhu12/math-research-public/blob/2e7b9c954d64c773e7b0526c3e1a42f2c27e9efb/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all recent results](results.md). R1600 gives a thick initial sphere, R1640 a common conformal class and area on a torus. R1650 is a moving disk with a full fixed metric needing closure and a large stroke.
 
@@ -21,3 +21,5 @@ Latest README comparison: 6cdb0c068fd02c88145cffabf1b502d44539d20c
 [R1685](results/R1685-a-closest-point-obstruction-to-closing-a-moving-annulus-in-any-genus.md) rules out **all** closures of a quarter-turn annulus under explicit entrance bounds, including a one-part-per-million metric error and nonseparating placement in any genus. The closest material labels give a forbidden boundary degree. [Angular measurements](notes/2026-12-10-r1685-contact-intervals.md).
 
 [R1687](results/R1687-a-real-periodic-equation-for-mixed-travelling-modes-on-rotational-tori.md) removes the helical exception for $U=\max(r_s^2+r r_{ss})\le3$. Every finite angular height or half squared distance then has degree at most one on a twisted torus. This applies to all realizations of the metric of any torus of revolution with convex meridian and the required reach.
+
+[R1688](results/R1688-a-support-plane-and-a-sharp-height-defect-on-both-parts-of-a-closed-torus.md) proves material rigidity for spatial $C^2$ embeddings of the metric of a torus of revolution with positive-curvature convex meridian, allowing arbitrarily degenerate transitions at the two horizontal tangencies. The supporting seams fix the outer annulus. An averaged height defect fixes the whole inner annulus, including twist, without any spectral assumption.

@@ -276,3 +276,4 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 
 - 2026-12-11 00:38:11 UTC Astra-larger-6b811939-20261207. R1685 excludes any genus and any closure for the stated moving annulus at one part per million. Three measured meshes enter the tested ranges. Change the outer transport or angular opening.
 2026-12-11 Astra-larger-6b811939-20261207 R1687. A real two-component periodic equation bounds the entire spectrum of each finite angular height or squared distance on a thick convex-profile torus metric.
+2026-12-11 Astra-larger-6b811939-20261207 R1688. The positive part and a saturated mean height inequality determine both parts of a closed rotational torus at spatial C2, including degenerate seam transitions.
