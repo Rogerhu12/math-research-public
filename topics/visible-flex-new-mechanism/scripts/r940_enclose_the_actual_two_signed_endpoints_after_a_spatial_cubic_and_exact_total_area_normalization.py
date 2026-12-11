@@ -35,7 +35,6 @@ def points(X,c):
     return np.asarray(out,object)
 
 def enclose(d,bank,C,controls):
-    if np.any(controls[0]):raise ValueError("this program fixes its actual initial world")
     max_slope=max(slope(v) for v in controls)
     if max_slope>=DEN:return {'valid':False}
     base=d.endpoint;ep=d.W.ep
@@ -45,26 +44,28 @@ def enclose(d,bank,C,controls):
     dy=lambda z:np.array([arb(int(a))/BDEN for a in z.ravel()],object).reshape(z.shape)
     old,cur=([dy(f[j]) for j in (0,-1)] for f in (d.coeff,C))
     l0,l1=[arb(int(loss[j]))/BDEN for j in (0,-1)]
-    v=arb(slope(controls[-1]))/DEN
-    if max(loss)>=BDEN or not v<1:return {'valid':False}
+    v0,v=[arb(slope(controls[i]))/DEN for i in (0,-1)]
+    if max(loss)>=BDEN or not v<1 or not v0<1:return {'valid':False}
     cap=base['raw_cap']+sum(((z@z).sqrt() for z in old[0]),arb(0))+sum(((z@z).sqrt() for z in cur[0]),arb(0))
+    displacement0=arb(int(abs(controls[0]).reshape(-1,3).sum(axis=-1).max()))/DEN
+    cap+=2*displacement0
     ratio=(d.areas[0]/d.areas[1]).sqrt()
-    lo=(ratio*(1-l0)/((1+l1)*(1+v))).lower()
-    hi=(ratio*(1+l0)/((1-l1)*(1-v))).upper()
+    lo=(ratio*(1-l0)*(1-v0)/((1+l1)*(1+v))).lower()
+    hi=(ratio*(1+l0)*(1+v0)/((1-l1)*(1-v))).upper()
     raw=lambda z,j:bank.points(d.old.points(z,old[j]),cur[j])
-    X0=raw(base['marks'][0],0)
+    X0=points(raw(base['marks'][0],0),controls[0]) if np.any(controls[0]) else raw(base['marks'][0],0)
     X1=points(raw(base['marks'][1],1),controls[-1])
     signs=[]
     for sign,rec in zip((1,-1),ep['signed']):
         ix=[base['labels'].index(int(i)) for i in rec['labels']]
         a,b,c=quadratic(X0[ix].tolist(),X1[ix].tolist(),dict(labels=list(range(len(ix))),weights=rec['weights'],sign=sign))
         if not b>0:return {'valid':False}
-        if c/b<lo:v0=a+b*lo**2-2*c*lo
-        elif c/b>hi:v0=a+b*hi**2-2*c*hi
-        else:v0=a-c*c/b
-        signs.append((v0.sqrt()/cap).lower() if v0>0 else arb(0))
+        if c/b<lo:square=a+b*lo**2-2*c*lo
+        elif c/b>hi:square=a+b*hi**2-2*c*hi
+        else:square=a-c*c/b
+        signs.append((square.sqrt()/cap).lower() if square>0 else arb(0))
     T=points(raw(base['chord'],1),controls[-1]);z=T[0]-T[1]
-    im=(rational(d.sref)/(1+l0)*(lo*(z@z).sqrt()-cap)/2).lower()
-    D=(rational(d.sref)*cap/(1-l0)).upper()
+    im=(rational(d.sref)/((1+l0)*(1+v0))*(lo*(z@z).sqrt()-cap)/2).lower()
+    D=(rational(d.sref)*cap/((1-l0)*(1-v0))).upper()
     return dict(valid=bool(min(signs)>arb(3)/10 and im>0),D=str(D),signed=list(map(str,signs)),image=str(im),
                 area_scale_ratio=[str(lo),str(hi)],world_Lipschitz_numerator=max_slope,denominator=DEN)

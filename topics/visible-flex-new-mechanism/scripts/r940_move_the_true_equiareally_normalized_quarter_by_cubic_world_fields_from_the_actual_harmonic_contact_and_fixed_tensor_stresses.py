@@ -164,12 +164,15 @@ def run():
     nodes=np.unique(np.r_[np.linspace(0.,1.,23),ts[315],ts[[1,-2]]])
     sh=(25,29);ids=np.arange(len(W.q))[::3];r=float((arb(m.parent_witness['D'])/10).upper())
     P=m.base(m.state(0.),sh).reshape(*sh,6,3);goal=rows.PeriodicForms(P[...,1:3,:]).rows((1.,0.))[0][1:]
-    settings=[(.0025,.15,False),(.006,.45,False),(.012,.08,False),(.008,.22,True)]
+    settings=[(.0025,.15,False,True),(.006,.45,False,False),(.012,.08,False,False),(.008,.22,True,True),(.008,.22,True,False)]
     fields=[[] for _ in settings];metadata=[];FD=[]
     for j,t in enumerate(nodes):
         info=make_modes(m,t,r,goal,sh,ids);metadata.append(info[7])
-        for k,(tr,w,conic) in enumerate(settings):
-            c,ok=local_program(info,tr,w,conic);fields[k].append(np.zeros_like(c,dtype=np.int64) if t==0 else np.rint(c*DEN).astype(np.int64))
+        proposals={}
+        for k,(tr,w,conic,freeze_initial) in enumerate(settings):
+            key=(tr,w,conic)
+            if key not in proposals:proposals[key]=local_program(info,tr,w,conic)
+            c,ok=proposals[key];fields[k].append(np.zeros_like(c,dtype=np.int64) if t==0 and freeze_initial else np.rint(c*DEN).astype(np.int64))
         if j in (0,len(nodes)//2,len(nodes)-1):
             st=m.state(t);Y=m.base(st,sh).reshape(*sh,6,3);F=Y[...,1:3,:];X=Y[...,0,:]
             V=info[0][0].reshape(-1,3);delta=volume.Trace(Y.reshape(-1,6,3)).add(Y.reshape(-1,6,3),V)-Y.reshape(-1,6,3)
