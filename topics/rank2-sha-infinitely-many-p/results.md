@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1968（Four fixed quadratic twists give every remaining old two-adic translation of the original point family）**。固定四twist精确点恒等式含Gauss系数、清分母、aux相位χ_d(n)、原ringclass域及显式3-isogeny，旧2端branch与Weil determinant同步。另由E在2 tame付非空cyclotomic coset，j=(1,1,0)使原E即可逐组件隔离U/U6六个单字符，给真实C或M_r的加权迹。最终Galois对角非零仍待证明。[完整证明](results/R1968-four-fixed-quadratic-twists-give-every-remaining-old-two-adic-translation-of-the-original-point-family.md)。
+
 - **R1967（The fixed semiabelian lift of the six branch divisors and its symmetric Kummer pairing for the original tame coefficient）**。六个原分支点的固定半阿贝尔提升给出真实十维整商及各层对称 Kummer 矩阵。复乘投影把原 tame 系数精确分成固定乘法数与两原点的一项半阿贝尔配对。[完整证明](results/R1967-the-fixed-semiabelian-lift-of-the-six-branch-divisors-and-its-symmetric-kummer-pairing-for-the-original-tame-coefficient.md)。
 
 - **R1966（The cubic deck action on the actual CM packets and six old character traces on each Weil pairing component）**。由CM Fourier支持证明Y∘S3=[ζ3]Y与Y∘S2=−Y，保留aux-degree带来的ζ3^{jn}。固定Weil组件与旧3端两支的Norm符号同步，使4|t的原包成为固定CM单位乘水平包。显式dual-edge逆映射付单组件principal取消，得到每组件六个旧字符迹，仅在旧字符空间上保留C非零，最终Galois对角仍待证明。[完整证明](results/R1966-the-cubic-deck-action-on-the-actual-cm-packets-and-six-old-character-traces-on-each-weil-pairing-component.md)。
