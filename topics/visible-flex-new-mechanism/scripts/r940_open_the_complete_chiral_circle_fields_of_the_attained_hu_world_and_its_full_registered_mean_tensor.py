@@ -120,7 +120,7 @@ def main(argv):
     rad=D.reference(F0,P,C,B,radial);F=instrument(F0)
     pfile=next(parent.rglob('actual-free-pose-third-hu-world-family.json'));old=json.loads(pfile.read_text());st=len(old['records'])
     if st!=14:raise ValueError('the fourteen attained free-plate worlds are required')
-    baseold=np.load(pfile.parent/('complete-chiral-hu-cap-and-metric-%02d.npz'%st))['coefficient']
+    baseold=np.load(pfile.parent/('whole-hu-world-with-free-inner-pose-%02d.npz'%st))['coefficient']
     current=lift(baseold);c=current.copy();p,q=old['registered_phases'];out.mkdir(parents=True,exist_ok=True)
     actual_cap=json.loads(next(parent.rglob('complete-phase-and-diameter-enclosure-of-the-new-free-inner-plate.json')).read_text())
     transfer=[]
