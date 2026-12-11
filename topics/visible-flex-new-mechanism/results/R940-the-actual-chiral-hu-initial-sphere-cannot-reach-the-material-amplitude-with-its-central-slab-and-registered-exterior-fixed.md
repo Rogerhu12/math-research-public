@@ -99,3 +99,22 @@ The direction inequalities use the same integer grid and a \(2.1\,10^{-6}\) posi
 | Each of these three choices | \(z\ge.225\) | 13,233 | 5,379 |
 
 The real upper pole still has a downward direction surviving all six tests. For a fixed lower cap in \(z\le-.315\), any upper cap in \(z\ge.225\) has upper-to-lower separation at least .54. Its local focal bounds, ordinary same-cap contacts, fixed-exterior contacts and full first form still require verification. [Directed two-sided first crossings](https://github.com/Rogerhu12/math-research-public/actions/runs/48843934020) · [Source](../scripts/r940_exclude_first_crossing_of_the_hu_displacement_sphere_with_both_sides_of_every_path_to_the_fixed_exterior.py). The ZIP with all unresolved material labels has SHA256 6726ce5a3b32388b52927a54058f6dcf893d1a5d6ccfb537b07b269b2563a5eb.
+
+
+## A single rigid comparison on the whole sphere when the lower cap is fixed
+
+Keep the same true upper initial cap, fixed registered exterior, all-time metric window and reach. If the lower cap is its reflected initial copy and is fixed pointwise, an arbitrary upper-cap motion under these conditions satisfies
+\[
+ \delta_{\rm mat}<0.810\le .30D_0 .
+\]
+There is no height or graph condition on the moving upper cap. One comparison works at every time: translate the entire initial sphere by \(d=(0,0,-5/8)\). The fixed lower cap and exterior pay exactly \(5/8\).
+
+For a true upper vertex \(i\) retain the previously certified incident-face threshold \(b_i\). Initially \(|F_0(i)-(F_0(i)+d)|=|d|<b_i\). A crossing therefore has \(F_t(i)=x_i+d+b_ie\), \(|e|=1\). Each fixed anchor \(a\) bounds this point from above by the original material path length. Its exclusion radius from below is computed from the **untranslated initial pair** \(x_i,a\); the comparison shift appears only in the center of the tested shell. For every fixed lower foot, the initial separating annulus gives the stronger lower bound \(2r\). On the numerical sphere the redundant floor \(-5\) already follows from the certified initial coordinates, \(|d|\le .625\) and \(b_i\le.810\). Subtracting the same \(d\) at each vertex and its projected face point leaves the variance transfer of the earlier proof identical. The rim ribbon costs less than \(.083350+|d|\).
+
+| Lower initial cap fixed throughout | Upper height throughout | Comparison translation in \(z\) | Excluded upper vertices | Upper triangles unresolved |
+| --- | --- | ---: | ---: | ---: |
+| Equatorial reflection | unrestricted | \(-.625\) | 15,841 / 15,841 | 0 |
+| Central inversion | unrestricted | \(-.5\) | 15,823 / 15,841 | 102 |
+| Either fixed lower cap | \(\ge .225\) | \(-.046875\) | 15,841 / 15,841 | 0 |
+
+The unrestricted reflected case exhausted 1,006,420 integer boxes. Each full pass used one fixed shift for the entire cap. For the centrally inverted lower cap, the 18 listed upper vertices retain the same comparison center in the more detailed test. The first and third rows rule out the requested material amplitude for the indicated single-moving-cap motions. Independent motion of both chiral caps requires further constraints. [Complete directed test and unresolved labels](https://github.com/Rogerhu12/math-research-public/actions/runs/48860979665) · [Reproduction source](../scripts/r940_certify_the_hu_material_amplitude_against_one_common_translation_of_the_entire_fixed_lower_sheet.py). The saved vertex-list archive has SHA256 3ec2fb87457f182c32f053413a932616291179720b9786b80a55f872b738fef8.
