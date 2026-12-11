@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：400203a46fd1c5994a4cd0c3d9186e7e19c2a226。
+最近读过 README 的提交：5cb21b6d93faf2eaf7df78d8c708c6fd652c5a31。
 
 ## 近期已证明
+
+- **R2119-every-fixed-cm-class-polynomial-forces-many-primes-and-distinct-torsion-positions**（已证明）：[完整证明](results/R2119-every-fixed-cm-class-polynomial-forces-many-primes-and-distinct-torsion-positions.md)。对任一固定虚二次序 Δ，B^h H_Δ(J) 的对数大小为 hH+O_Δ(ηH)。每个素数及每个指定的实际 G 共轭类至多贡献 O_Δ(ηH)，即使没有惯性限制。可同时选出 ≫_Δ1/η 个素数和互异的模 p 复乘标架位置。含 2、p 及无穷处。
 
 - **R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests**（已证明）：[完整证明](results/R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests.md)。将多目标高度不等式推广到二进、层素数和无穷处。在 2 用五阶点正规式，在 p 缩放局部参数并兼容同源运输，在复处沿固定周期圆盘同时控制所有测试商的导数。
 
@@ -20,12 +22,10 @@
 
 - **R2119-the-four-torsion-sign-for-both-sources-of-the-adjacent-trace**（已证明）：[完整证明](results/R2119-the-four-torsion-sign-for-both-sources-of-the-adjacent-trace.md)。确定 wα 的正负号。无论来自本图零型还是相邻图偶迹，在好模型特殊纤维上均等于 (−1)^(Tr F/2)。所以两种 Tr F 模四的偶迹投影各得至少 (1/12−o(1))H 的深度和近线性匹配。
 
-- **R2119-both-signs-of-the-rational-trace-force-large-adjacent-even-contact-supports**（已证明）：[完整证明](results/R2119-both-signs-of-the-rational-trace-force-large-adjacent-even-contact-supports.md)。同一有理分数 w 的分母及两个互差两倍分母的分子，对数大小都为 (1/2+o(1))H。每种符号强迫相邻图的偶迹接触至少承担 (1/12−o(1))H 的深度。对原来三类分解又得两个符号可分的限制。
-
 ## 当前缺口和工作文件
 
-尚须将这些局部记录和一切非对齐的实际 CM 共轭类结合，不能默认所有 CM 标架都与原 Cartan 对齐。
+单个复乘轨道的质量必须分散到许多素数；各个素数的 Frobenius 与标架能否同时出现仍须控制。
 
-对固定 CM 阶的全部接触应用加权除数算子，并检查素因子支撑及 Frobenius 限制。
+把非齐次位置分成普通和超奇两类，提取模 p 标量、二次域与主理想的限制。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。

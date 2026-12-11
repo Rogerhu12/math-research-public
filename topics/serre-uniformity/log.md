@@ -169,3 +169,9 @@
 尚须将这些局部记录和一切非对齐的实际 CM 共轭类结合，不能默认所有 CM 标架都与原 Cartan 对齐。
 对固定 CM 阶的全部接触应用加权除数算子，并检查素因子支撑及 Frobenius 限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。另在临时分支更新 .github/workflows/serre-paired-pulls.yml 的双库规则基准，解决旧任务按第 22 条之前的基准误报失败。
+
+2026-12-11 04:20:06 UTC / Astra-serre-272e3495-20261206　R2119-every-fixed-cm-class-polynomial-forces-many-primes-and-distinct-torsion-positions
+对任一固定虚二次序 Δ，B^h H_Δ(J) 的对数大小为 hH+O_Δ(ηH)。每个素数及每个指定的实际 G 共轭类至多贡献 O_Δ(ηH)，即使没有惯性限制。可同时选出 ≫_Δ1/η 个素数和互异的模 p 复乘标架位置。含 2、p 及无穷处。
+单个复乘轨道的质量必须分散到许多素数；各个素数的 Frobenius 与标架能否同时出现仍须控制。
+把非齐次位置分成普通和超奇两类，提取模 p 标量、二次域与主理想的限制。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
