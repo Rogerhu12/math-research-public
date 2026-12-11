@@ -80,6 +80,10 @@
 
 [局部样条整盘形变](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 三轮八迹最低重估.993664，再改形至.995870，跨时Stokes估.00304236。接面积矩及伴随。
 
+[单点二喷极小应力](results/R940-a-strict-pointwise-second-jet-suffices-for-the-stress-test-even-with-dense-active-curvature-constraints.md) 图Hessian受界的C¹,¹极小，即使周围稠密触界，在梯度可微且二喷严格的单点仍有S半正定。圆环上这些点稠密即得零缺陷，正缺陷迫某开集几乎处处触界。另缺排触界、正则提升及真管。
+
+[统一纬圈权](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 90步后谱.069299、焦.97048、嵌套1.009563、初半径1.489215。自由极高与定行列式同付。九频负极喷续47步实谱.031753、焦1.097574。
+
 ## B global：有向大幅变腰与两帽的全局延拓
 
 [固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。
