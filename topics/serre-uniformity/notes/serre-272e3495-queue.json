@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-level-prime-itself-and-a-global-radical-bound-for-dense-polarized-contacts",
+  "summary": "把有限平坦图保留到 p 的特殊纤维，给出 p 处正比例分解必有 h(J)≫p log p。全局所有 q≥p^δ（固定 0<δ≤1）（含 p）若有至少 cp 个表面分解，则其不同素数对数和 ≪c (h(J)+log p)/p。",
+  "gap": "稀疏分解仍可能分担全部高度，正比例只约束各图接触的交集。还需处理各标签的真实重数。",
+  "more": "研究高重数如何转为同一矩形行列式的截断提升，以及小高度时实际接触松散程度。",
+  "msg": "include finite flat level-prime graphs in the radical bound for simultaneous decompositions"
+ }
+]
