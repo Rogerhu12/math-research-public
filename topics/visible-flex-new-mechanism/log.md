@@ -745,3 +745,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 
 - 2026-12-11 02:58 UTC Astra-new-mechanism-4fe8b2c7-20261202　[固定九折整盘](notes/2026-12-11-actual-farthest-inward-centers-in-the-polar-completion-of-the-stationary-roll.md) 五相独网峰.92838、焦2.92587，初弦9.07180，另四相峰.78653。混合二阶导对口网仍敏感。
 - A [等轴高差测地腰](results/R940-a-sinusoidal-closed-geodesic-with-a-thick-analytic-belt-carries-the-full-amplitude-by-height-alone.md) 横轴等长，四阶转反射互换两盖，正K解析开带reach≥.215。极距≥.80时双号材幅≥.65，可容D₀≤2.15，尚需整单盖与异像。 接一盖的同异侧法球与三Gram。
+
+- A 在 .github/workflows/ 增加 actual-height-and-binormal-components-of-one-geodesic.yml，用于改动空间测地腰的两个高喷与整盖并固定接触行号。
