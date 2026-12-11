@@ -721,3 +721,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [坡波真双盘](notes/2026-12-11-new-spatial-waist-harmonics-and-the-shape-of-both-physical-disks-at-fixed-horizontal-projection.md) 双盖独谱.057160/.055648，主焦1.025723/1.008826，北焦峰已到极区；仍保扫迹和腰标。
 
 - A 在 .github/workflows/ 增加 angular-quarter-shift-of-two-lids-with-a-free-axis-difference.yml，用于把保护材料标移进实盘，并在整腰轮廓可变时同时对价两盖。
+
+- A [全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
