@@ -1,4 +1,4 @@
-name: Certify scalar radial amplitudes of the true frozen positive physical cap
+name: Tighten real radial-amplitude enclosures at the specific singularly scaled outer latitude
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: f45c6598220901e19d532040a0d759c45c3e71fd
+      NEW_SOURCE: 3552aede6b7a8aa43013ad5f38a3a0bd003a4d95
       LAST_READ: 145e56869cc87d72fbfcfa236dc658402bb8c99f
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -99,7 +99,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-radial-amplitudes-${{ matrix.part }}
+          name: sharp-true-radial-amplitudes-${{ matrix.part }}
           path: |
             radial-amplitudes.json
             radial-amplitudes.npz
