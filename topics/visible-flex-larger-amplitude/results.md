@@ -360,3 +360,5 @@
 - [R1798](results/R1798-a-moving-polar-disk-with-a-nonuniform-time-transition.md) On every R1759 and R1751 input a moving disk reaches the actual pole with both exact endpoint maps. A scale-dependent second harmonic and smoothed characteristic corrections give uniform three-entry error O(r²/(ky)⁴). The leading polar coefficient jumps in time while the family stays continuous in spatial C². The outer annulus and fixed-domain refinement are open.
 
 - [R1764](results/R1764-a-global-latitude-construction-with-the-exact-angular-metric-on-the-nonrotational-sphere.md) gives a global closed material path with the true angular Gram and strictly convex projected latitudes, a signed reconstruction for the remaining system at a projection fold, and four direct joint space-time fits.
+
+- [R1763](results/R1763-developing-the-balanced-nonplanar-waist-toward-the-outer-collar.md) locates numerical balancing angles and develops all nine physical waist poses with independent Cartesian Gram and endpoint checks.

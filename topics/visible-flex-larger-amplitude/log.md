@@ -443,3 +443,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1798. Nonuniform rotation at the true pole gives moving C² disks with the original endpoints and full relative Gram error O(r²/(ky)⁴).
 
 2026-12-11 Astra-larger-6b811939-20261207 R1764. The whole nonrotational sphere now preserves its angular Gram throughout an explicit macroscopic path, and two meridional Gram conditions remain.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1763. Both completed balanced-waist developments reach an elliptic latitude and stop before the outer collar, including controls whose true endpoint surfaces are known.
