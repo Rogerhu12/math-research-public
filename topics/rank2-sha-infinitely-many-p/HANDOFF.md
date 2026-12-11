@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b0c9aed4ee8c54300392b3ca57ab348e66f90d8a
+最近读过的提交：ce6ea795582c8b695271a0d8684ccc56e1cbc3a7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -22,10 +22,6 @@
 
 ## 新增数学结论
 
-### R2099：Every finite wild character in the exponent-one ordinary component of the original marked Abel logarithm
-
-在原充分大强分裂普通素数上，指定驯权一与每个有限野角色的原 Abel 对数全部非零。十五旧角中选一个真正非零旧向量，以行列式扭合成单一 CM 表示，研究位 toric 因子严格为 vol(1+pⁿ)(1−Φ(2))；两有向因子中，原椭圆坐标由唯一负号因子给出。结论使用满驯角的固定旧补偿非零定理，尚未给出移位中心一导的估值上界。[完整证明](results/R2099-every-finite-wild-character-in-the-exponent-one-ordinary-component-of-the-original-marked-abel-logarithm.md)。
-
 ### R2100：The exact local denominator exponent and the zero convergence radius at each visible exterior prime
 
 在每个使某 $v_\beta Q_n\ne0$ 的固定外部分裂素数 $l$ 上，二元 cusp 乘积的层一致估计与整带面积给出 $\max_{n\le x}|v_\beta Q_n|=x^{1/2+o(1)}$。反演两个乘积后严格转到两指数级数，各自的前 $x$ 项总分母在 $l$ 的阶为 $x^{3/2+o(1)}$，收敛半径零。[完整证明](results/R2100-the-exact-local-denominator-exponent-and-the-zero-convergence-radius-at-each-visible-exterior-prime.md)。
@@ -37,3 +33,7 @@
 ### R2102：One residual Selmer space in entire families of finite Tate–Shafarevich groups of analytic ranks zero and one
 
 真有限角 ψ_{1/225}η⁻¹ 与原 E225 的残余表示相同。惯性奇层的有限变曲 Sha[𝔓] 正好是原整个 Selₚ，所有负号层只改变一条局部线并除去一个 Mordell–Weil 方向。统一诱导表示的完美双曲局部配对给两条整 Λ 线；饱和点线、每一固定厚度和全部深层 Smith 指数有统一描述。惯性正层有限总长的截距上界原中心 Selmer 秩。[完整证明](results/R2102-one-residual-selmer-space-in-entire-families-of-finite-tate-shafarevich-groups-of-analytic-ranks-zero-and-one.md)。
+
+### R2103：The complete ordinary linear coefficient as a residue on one fixed elliptic curve
+
+固定 $Y:X_1(N)\to E_{2025}$，以整系数原函数 $dZ=x\omega$ 的盘留数给出原普通一导 $\Lambda_p^*$ 的全精度定权等式。规范 Frobenius 的微分迹把留数泛函乘以单位根，精度 $p^{k+1}$ 仅需 $p^k+O(k+1)$ 阶极部。首位化为 $B(\mathbf F_{p^2})$ 的真实超奇异像残数与唯一极阶 $p$ 的显式多项式原函数。尚需在某精度证明该和非零。[完整证明](results/R2103-the-complete-ordinary-linear-coefficient-as-a-residue-on-one-fixed-elliptic-curve.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2103（The complete ordinary linear coefficient as a residue on one fixed elliptic curve）**。固定 $Y:X_1(N)\to E_{2025}$，以整系数原函数 $dZ=x\omega$ 的盘留数给出原普通一导 $\Lambda_p^*$ 的全精度定权等式。规范 Frobenius 的微分迹把留数泛函乘以单位根，精度 $p^{k+1}$ 仅需 $p^k+O(k+1)$ 阶极部。首位化为 $B(\mathbf F_{p^2})$ 的真实超奇异像残数与唯一极阶 $p$ 的显式多项式原函数。尚需在某精度证明该和非零。[完整证明](results/R2103-the-complete-ordinary-linear-coefficient-as-a-residue-on-one-fixed-elliptic-curve.md)。
+
 - **R2102（One residual Selmer space in entire families of finite Tate–Shafarevich groups of analytic ranks zero and one）**。真有限角 ψ_{1/225}η⁻¹ 与原 E225 的残余表示相同。惯性奇层的有限变曲 Sha[𝔓] 正好是原整个 Selₚ，所有负号层只改变一条局部线并除去一个 Mordell–Weil 方向。统一诱导表示的完美双曲局部配对给两条整 Λ 线；饱和点线、每一固定厚度和全部深层 Smith 指数有统一描述。惯性正层有限总长的截距上界原中心 Selmer 秩。[完整证明](results/R2102-one-residual-selmer-space-in-entire-families-of-finite-tate-shafarevich-groups-of-analytic-ranks-zero-and-one.md)。
 
 - **R2101（Two calibrated wild characters and the global circular unit of the ratio of two rank-two sections）**。两条真秩二曲线的原质量单位在一侧两种固定校准同时消失，等价于三个明确的 Wieferich 同余。在全分点的范数方向，给出每层正实圆分单位的无分母等式和固定的整群环因子；惯性首除法与分裂二次除法都得到非零的全局 Kum(p)，分裂标尺精确对上原定向单位的一导。[完整证明](results/R2101-two-calibrated-wild-characters-and-the-global-circular-unit-of-the-ratio-of-two-rank-two-sections.md)。
