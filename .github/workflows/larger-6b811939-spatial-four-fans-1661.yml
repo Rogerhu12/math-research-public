@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=d5fd5648c8bc91383fa3d92f8f2de7f7e70b905b
+          baseline=780ab1a18c5bcced0e145976bb973886814932ed
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,7 +26,7 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Test interior and exterior contacts of forbidden two-label regions
+      - name: Test the whole diameter support across moving upper returns
         shell: bash
         run: |
           set -euo pipefail
@@ -35,7 +35,8 @@ jobs:
           // Two-label forbidden regions from the full moving polar arm and upper disks.
           #include <bits/stdc++.h>
           using namespace std;
-          constexpr double Pi=3.14159265358979323846, tau=.39, B=2.18, R=.286;
+          constexpr double Pi=3.14159265358979323846;
+          double tau,B,R,arm;
           struct V{
            double x=0,y=0,z=0;
            V operator+(V a)const{return {x+a.x,y+a.y,z+a.z};}
@@ -79,7 +80,8 @@ jobs:
               for(int k=0;k<=12;k++)add(V{.601+(end-.601)*k/12,0}.rot(a));
             }
             for(int k=-4;k<=4;k++){double y=.072*k;add({1.754-y*tan(.03),y});}
-            V p0={1.749,0},p1=V{B,.224}.rot(-tau),p2=V{B,0}.rot(-tau);
+            if(B==0)continue;
+            V p0={1.749,0},p1=V{B,arm}.rot(-tau),p2=V{B,0}.rot(-tau);
             for(int k=0;k<=10;k++)add(p0+(p1-p0)*(k/10.));
             for(int k=1;k<=4;k++)add(p1+(p2-p1)*(k*.25));
             for(int k=0;k<12;k++)add(p2+V{.03,0}.rot(2*Pi*k/12));
@@ -133,22 +135,25 @@ jobs:
               }
              }
            }
-           void run(double t,double h,double pad){
-            vector<Mark>a=marks(t);
-            int nx=ceil(1.7/h),ny=ceil(3/h),nz=ceil(1.7/h),n=nx*ny*nz;
+          
+           void run(double h,double pad){
+            vector<Mark>a=marks(0.);
+            int nx=ceil(1.22/h),ny=ceil(1.38/h),nz=ceil(1.32/h),n=nx*ny*nz;
             vector<char> cover(n),side(n),seen(n);
+            vector<double> gap(n,-1.e3);
             vector<pair<short,short>> pick(n);
             vector<Shot> cand;
-            auto pt=[&](int l){return V{(l%nx)*h,(l/nx%ny)*h-1.5,(l/nx/ny)*h-.35};};
-            double worst=-1.e9;
-            int count=0,active=0,pi=0,pj=0;
+            auto pt=[&](int l){return V{(l%nx)*h-.32,(l/nx%ny)*h-1.7,(l/nx/ny)*h};};
+            double sm=-1.e8,sep=0;
+            for(auto v:a)for(auto w:a)sep=max(sep,(v.p+v.n*R-w.p-w.n*R).norm());
             for(int l=0;l<n;l++){
              V x=pt(l);cand.clear();
+             double farthest=0;
              for(int i=0;i<m;i++){
               V v=(x-a[i].p)*(1/R);
-              double d2=v.sq();
+              double d2=v.sq(),z=v.dot(a[i].n);
+              farthest=max(farthest,1+d2-2*z);
               if(d2>=8)continue;
-              double z=v.dot(a[i].n);
               if(1+d2-2*abs(z)<pow(1-pad/R,2))side[l]|=z>0?1:2;
               double u=upper(v,d2,z,pad/R);
               if(u<10)cand.push_back({i,u});
@@ -158,47 +163,44 @@ jobs:
               for(auto c:cand){
                 if(c.i>=b.i)break;
                 double e=far[b.i][c.i]-b.d-c.d;
-                if(e>worst){worst=e;pi=b.i;pj=c.i;}
                 if(e>.0003){ok=true;pick[l]={b.i,c.i};break;}
               }
               if(ok)break;
              }
-             if(ok){cover[l]=1;count++;active+=!side[l];}
+             if(ok){cover[l]=1;gap[l]=(sqrt(farthest)-9)*R-pad;}
             }
-            int largest=0,ci=0,co=0,cb=0,cn=0;
-            vector<int> path(n,-1),v;
+            int largest=0,ci=0,co=0,cb=0,cn=0,ws=-1;
+            vector<int> v;
             for(int s=0;s<n;s++)if(cover[s]&&!seen[s]){
              v.clear();v.push_back(s);seen[s]=1;
-             V lo=pt(s),hi=lo;int mask=side[s],in=-1,out=-1;
+             int mask=side[s],maxp=s;
              for(size_t j=0;j<v.size();j++){
-              int p=v[j];V w=pt(p);
-              lo={min(lo.x,w.x),min(lo.y,w.y),min(lo.z,w.z)};
-              hi={max(hi.x,w.x),max(hi.y,w.y),max(hi.z,w.z)};
-              if(side[p]&1)in=p;
-              if(side[p]&2)out=p;
+              int p=v[j];if(gap[p]>gap[maxp])maxp=p;
               int x=p%nx,y=p/nx%ny;
               for(int q:{x?p-1:-1,x+1<nx?p+1:-1,y?p-nx:-1,y+1<ny?p+nx:-1,p-nx*ny,p+nx*ny}){
                 if(q<0||q>=n||!cover[q]||seen[q])continue;
-                path[q]=p;mask|=side[q];seen[q]=1;v.push_back(q);
+                mask|=side[q];seen[q]=1;v.push_back(q);
               }
              }
+             if(mask&1&&gap[maxp]>sm){sm=gap[maxp];ws=maxp;}
              largest=max(largest,(int)v.size());
              if(mask==3)cb++;else if(mask==1)ci++;else if(mask==2)co++;else cn++;
-             if(mask==3&&cb<3){
-              cout<<"candidate "<<t<<" "<<h<<" "<<pad<<" "<<v.size();
-              for(int k:{in,out}){int j=0;for(int p=k;p>=0;p=path[p]){
-               if(j++%5==0){V w=pt(p);cout<<" ("<<w.x<<","<<w.y<<","<<w.z<<","<<pick[p].first<<","<<pick[p].second<<")";}
-              }cout<<" /";}cout<<endl;
-             }
-             if(v.size()>150&&pad>.01)cout<<"fields "<<t<<" "<<mask<<" "<<v.size()<<" "<<lo.x<<" "<<hi.x<<" "<<lo.y<<" "<<hi.y<<" "<<lo.z<<" "<<hi.z<<endl;
             }
-            cout<<"bounds "<<t<<" "<<h<<" "<<pad<<" "<<count<<" "<<active<<" "<<ci<<" "<<co<<" "<<cn<<" "<<cb<<" "<<largest<<" "<<worst<<" "<<pi<<" "<<pj<<endl;
+            double near=B==0?1:sqrt(3.)*(2+W-B)-.06-3.97*R;
+            cout<<setprecision(8)<<"bounds "<<B<<" "<<tau<<" "<<arm<<" "<<R<<" "<<h<<" "<<pad<<" "<<8*R-sep<<" "<<near<<" "<<sm<<" "<<ci<<" "<<co<<" "<<cn<<" "<<cb<<" "<<largest;
+            if(ws>=0){V p=pt(ws);cout<<" "<<p.x<<" "<<p.y<<" "<<p.z<<" "<<pick[ws].first<<" "<<pick[ws].second;}
+            cout<<endl;
            }
           };
           int main(){
-           ramp();Scan g;
-           for(int k=0;k<=16;k++)g.run(.78*k/16,.035,.017505);
-           for(int k=0;k<=8;k++)g.run(.78*k/8,.03,.003);
+           ramp();
+           for(auto k:vector<array<double,3>>{{0,0,0},{2.18,.39,.224},{2.18,.38,.224},{2.2,.36,.224},{2.22,.34,.224},{2.24,.331,.224},{2.26,.31,.224},{2.28,.30,.224},{2.29,.292,.224},{2.22,.39,.224},{2.26,.39,.224},{2.29,.39,.224},{2.20,.315,.11},{2.23,.29,.11},{2.26,.27,.11},{2.28,.26,.11},{2.28,.245,.01}}){
+            B=k[0];tau=k[1];arm=k[2];
+            double hi=B==0?.28985:min(.28985,(sqrt(3.)*(2+W-B)-.06)/3.97);
+            for(double r:{.2541,.5*(.2541+hi),hi}){
+             R=r;Scan g;g.run(.035,.003);
+            }
+           }
           }
           ASTRA_LITERAL
           g++ -std=c++17 -O3 -o four four.cpp
@@ -206,7 +208,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-connecting-tangent-lenses
+          name: spatial-upper-lenses-and-body-support
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
