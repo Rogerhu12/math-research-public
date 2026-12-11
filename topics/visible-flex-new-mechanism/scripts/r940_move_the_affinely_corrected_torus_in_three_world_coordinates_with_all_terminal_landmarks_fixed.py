@@ -9,6 +9,7 @@ import directed_motions_after_the_returned_material_fourier_fields as ep
 import anchored_full_torus_world_rows as op
 from fit_one_common_balanced_law import center as law_center
 from half_density_harmonic_torus_waves import Spectrum,axes
+from spatial_flat_area_transport import FlatFeatures,Registration
 from selected_affine_density_torus_before_local_world_fields import ID,ZIP
 
 DEN=2**26
@@ -52,6 +53,7 @@ def main():
     sh=(31,35);qh=fit.points(sh);l=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
     refd=op.Distribution(aff.mob.af.fake(ref,qh,sh));nr=int(np.prod(op.SH));fields=np.zeros((3,len(clocks),nr,3),np.int64)
     refd.short_axes=axes(refd.p.H);refd.harmonic_waves=Spectrum(refd,refd.short_axes)
+    refd.flat_features=FlatFeatures(refd.p.H);refd.feature_moments=refd.flat_features.moments(refd)
     # The first two banks retain the original initial shape; the last bank can move it with all endpoint marks fixed.
     def raw_b(q):return op.basis(q,labels),op.basis(q,[])
     def timed(pair,t):return pair[0] if t in (0.,1.) else pair[1]+(t**6+(1-t)**6)*(pair[0]-pair[1])
@@ -92,7 +94,14 @@ def main():
                 if len(fd)>1 and max(abs(pred-u) for u in fd[-2:])<1e-7:break
             if max(abs(pred-u) for u in fd[-2:])>=1e-7:raise ArithmeticError(('material half-density wave derivative',t,jj,pred,fd))
             S.setdefault('true_wave_derivative_checks',[]).append([float(t),jj,pred,fd])
-        for m,(method,hweight,dweight) in enumerate((('tail',.35,8.),('transport',.5,15.),('wave',.5,45.))):
+            law=op.Distribution(H);dual=Registration(law,refd.feature_moments,refd.flat_features)
+            load=dual.test(law,load=True);direct=float(np.sum(load*v)/np.prod(sh));checks=[]
+            for h in (2.**-15,2.**-17,2.**-19,2.**-21):
+                y=[dual.test(op.Distribution(H+a*v)) for a in (-h,h)];checks.append((y[1]-y[0])/(2*h))
+                if len(checks)>1 and max(abs(direct-u) for u in checks[-2:])<1e-7:break
+            if max(abs(direct-u) for u in checks[-2:])>=1e-7:raise ArithmeticError(('material spatial density derivative',t,direct,checks))
+            S.setdefault('spatial_transport_test_checks',[]).append([float(t),direct,checks])
+        for m,(method,hweight,dweight) in enumerate((('tail',.35,8.),('transport',.5,15.),('spatial',.5,45.))):
             c=np.zeros((nr,3));x=evaluate(c,method,m);hist=[];row[1].append([method,x.tolist(),hist])
             if t==0 and m!=2:continue
             score=lambda x:max(x[:2])+hweight*x[5]+dweight*x[6]
@@ -124,6 +133,7 @@ def main():
     gf=fit.unique_rows(np.vstack((qg,g['BG'].x,fit.points((43,47),.887))))
     sph=(39,43);hq=fit.points(sph);refd=op.Distribution(aff.mob.af.fake(ref,hq,sph))
     refd.short_axes=axes(refd.p.H);refd.harmonic_waves=Spectrum(refd,refd.short_axes)
+    refd.flat_features=FlatFeatures(refd.p.H);refd.feature_moments=refd.flat_features.moments(refd)
     l=np.linalg.inv(np.linalg.cholesky(ref.at(qf)));bq,bg,bh=map(raw_b,(qf,gf,hq))
     tt=np.unique(np.r_[clocks,ts,held[::3],(clocks[:-1]+clocks[1:])/2])
     gg=np.unique(np.r_[clocks,geo[::2],(ts[:-1]+ts[1:])[::3]/2]);hh=np.unique(np.r_[clocks,ts[::7],np.linspace(0,1,45)])
@@ -138,7 +148,7 @@ def main():
         proofs.append(dict(valid=bool(min(signed)>arb(3)/10 and hh0>0),image=str(hh0),signed=list(map(str,signed)),D=str(newD),
                            initial_displacement_upper=str(b0),terminal_displacement_upper=str(b1)))
     radii=[np.nextafter(float((arb(pr['D'])/10).upper()),np.inf) for pr in proofs]
-    score=np.zeros((len(choices),10))
+    score=np.zeros((len(choices),12))
     for jj,t in enumerate(np.unique(np.r_[tt,gg,hh])):
         if t in tset:T=movie(t,qf)[:,1:3];B=timed(bq,t)[:,1:3]
         if t in gset:F=movie(t,gf);G=timed(bg,t)
@@ -153,10 +163,11 @@ def main():
                 z=op.Distribution(H+(I[:,1:3]@cf).reshape(*sph,2,3));p=op.peak(z,refd)[0];w=op.Transport(z,refd).value
                 gap=max(abs(aff.op.coords(z.p.H)-aff.op.coords(refd.p.H)))
                 waves=Spectrum(z,refd.short_axes);wv=waves.discrepancy(refd.harmonic_waves)[0]
-                score[i,5:]=np.maximum(score[i,5:],[gap,p,w,op.Transport(z,shared).value,wv])
+                shift=Registration(z,refd.feature_moments,refd.flat_features)
+                score[i,5:]=np.maximum(score[i,5:],[gap,p,w,op.Transport(z,shared).value,wv,shift.lower,shift.upper])
         if (jj+1)%35==0:S.update(priced=jj+1,scores=score.tolist());save()
     valid=[i for i in range(1,len(choices)) if proofs[i]['valid'] and max(score[i,2:5])<1 and max(score[i,:2])<max(score[0,:2])-1e-8]
-    joint=[i for i in valid if np.all(score[i,5:]<score[0,5:]-1e-8)]
+    joint=[i for i in valid if np.all(score[i,[5,6,7,8,11]]<score[0,[5,6,7,8,11]]-1e-8)]
     sel=min(joint or valid,key=lambda i:max(score[i,:2])) if valid else -1
     S.update(finished=True,selected=sel,choices=choices,proofs=proofs,scores=score.tolist(),validation_grid=[len(tt),len(qf),len(gg),len(gf),len(hh)])
     save();print('whole periodic physical field with exactly fixed macro landmarks',S['validation_grid'],score[0].tolist(),sel,

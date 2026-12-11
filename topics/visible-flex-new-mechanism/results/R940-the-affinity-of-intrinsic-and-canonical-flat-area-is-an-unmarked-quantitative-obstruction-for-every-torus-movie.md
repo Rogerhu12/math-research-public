@@ -91,3 +91,42 @@ $$
 \sqrt{2-2\sqrt{e/E}}+\sqrt{(E-e)/\sigma}.
 $$
 Orthogonal projection of the trial form onto its harmonic representative bounds the $L^2$ difference of the two unit energy square roots by the first term. The squared energy of $d(\widehat U-U)$ is exactly the excess over the minimum. Subtracting its flat mean and using the flat Poincaré inequality gives the second term after multiplying by $2\pi$ and applying Cauchy–Schwarz with the true half-density. The constant phase removed by the mean has no effect on the modulus. A directed trial matrix $M$ with $M/\det M\preceq H$ gives a usable $\sigma$ by shortest-vector minimization in the lower matrix. In a given atlas the trial numerator is $\int e^{2\pi\mathrm i \widehat U}|T^\top R\widehat w|$. Both real components can therefore be integrated using the same genuine surface and trial lift as the complementary energy enclosure.
+
+### The full spatial probability on the canonical flat torus
+
+Use the harmonic chart $U_i$ so that its pushforward of $d_i$ is Lebesgue probability $dz$ on $\mathbb R^2/\mathbb Z^2$. Write $f_i=\sqrt{(U_i)_*m_i/dz}$, $B_i=\int f_i\,dz$, and define the actual probability
+$$
+P_i=(f_i+1-B_i)\,dz .
+$$
+Here $B_i\le1$. All its nonzero Fourier coefficients are the half-density waves. Conversely $B_i=\sqrt{1-\int(P_i/dz-1)^2\,dz}$ because $\int f_i^2=1$. Thus the whole probability, with the marked flat matrix and total area, recovers the original metric up to the harmonic chart. One still has to identify translations and lattice markings.
+
+Use on the common flat-coordinate torus the distance of the first unit-area flat metric $H_1^{-1}$ multiplied by $\sqrt{s_1}$, where $s_1$ is its shortest integral harmonic energy. For the same $a,h,\delta$ as above and one single translation $\beta$,
+$$
+ W_1\big(P_1,(\cdot-\beta)_*P_2\big)
+ \le \frac{\sqrt7}{6}(2a+h)+\frac{\sqrt2}{2\pi}\delta .
+$$
+This is below $2.213993$ ppm for one-ppm common metric tolerance. The estimate permits every marking after applying its actual lattice identification. It has no conformal-factor, injectivity, or modulus hypothesis.
+
+Indeed choose the mean translation as above. If $V=U_2-U_1-\beta$ is the corresponding periodic vector, the scalar energy estimate for all real $k$ and flat Poincaré give
+$$
+ \int V^\top H_1^{-1}V\,d_1\le \frac{2\delta^2}{4\pi^2s_1}.
+$$
+For any one-Lipschitz test $\phi$ in the indicated normalized distance, subtract its flat mean when comparing the two geometric-mean densities: the difference of their masses is exactly offset by $(B_1-B_2)dz$. The absolute difference of the test expectations is bounded by
+$$
+ \|\phi-\bar\phi\|_\infty\,
+ \|\sqrt{m_2d_2}-\sqrt{m_1d_1}\|_1+
+ \sqrt{s_1}\left(\int V^\top H_1^{-1} V\,d_1\right)^{1/2}.
+$$
+For the second term use Cauchy–Schwarz against $\sqrt{m_1d_1}$ and $\int m_1=1$.
+
+To bound the first factor, let $L$ be the covolume-one Euclidean lattice of the flat torus. Its dual is a quarter-turn of $L$, so the shortest lattice length is $b=\sqrt{s_1}$. Complete a shortest vector to a basis and reduce the parallel part of the second vector into $[-b/2,b/2]$. The height of the second vector is $1/b$, and minimality gives $b^4\le4/3$. Round first to the nearest row and then to its nearest point on the first lattice axis. The residual rectangular representatives of flat Haar probability have mean squared norm $(b^2+b^{-2})/12$. By translation invariance the mean normalized distance to any point is at most $\sqrt{(b^4+1)/12}\le\sqrt7/6$. The same bounds $\|\phi-\bar\phi\|_\infty$. Taking the dual supremum proves the claim.
+
+There is a full spatial version of the trial enclosure. Let two exact-degree trial lifts have energy matrix $M$ and use one of their columns also to form the normalized energy density $\widehat d$. Write $\widehat B=\int\sqrt{m\widehat d}$ and $\widehat P=\widehat U_*\sqrt{m\widehat d}+(1-\widehat B)dz$. This is a probability even if the trial lift folds. If $H\preceq M$ is the exact harmonic matrix and $\det H=1$, the normalized geometric-mean density changes in $L^1$ by at most $\sqrt{2-2/\sqrt{\det M}}$. Indeed the compulsory dual energy bound gives $H\succeq M/\det M$. Exact projection gives the matrix of the correction energies as $M-H$. Flat Poincaré bounds the normalized vector displacement by $\sqrt{\operatorname{tr}(H^{-1}M)-2}/(2\pi)$. Both eigenvalues of $H^{-1/2}MH^{-1/2}$ are at least one, so their sum minus two is at most their product minus one. Up to one translation,
+$$
+ W_1(\widehat P,P)\le
+ \frac{\sqrt7}{6}\sqrt{2-2/\sqrt{\det M}}+
+ \frac{\sqrt{\det M-1}}{2\pi}.
+$$
+No Jacobian of a numerically inverted harmonic chart is needed for this posterior bound.
+
+For a finite set of integral waves, choose $w_k>0$ and put $N=2\pi\sqrt{\sum w_kE_1(k)/s_1}$. For a fixed translation the weighted complex residual norm divided by $N$ lower-bounds its full spatial transport cost: the corresponding normalized residual trigonometric polynomial has Lipschitz constant at most one by Cauchy–Schwarz. Minimizing over the two coordinates of one translation preserves that lower bound. The current finite Fourier code brackets the minimum using a common translation grid, the analytic gradient and a global Hessian remainder for the **squared** weighted residual; a fitted translation gives the upper side of the finite Fourier minimization, and the grid remainder gives its lower side. Neither side is promoted to an upper bound on full transport. Differentiating a fixed exposed trigonometric test in true world coordinates uses the two periodic harmonic adjoints, one for each component of $U$. The first one also includes the normalized energy density response. All coefficients of the world displacement share these two solves.
