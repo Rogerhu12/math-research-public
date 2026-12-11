@@ -1,0 +1,179 @@
+"""Reconstruct the retained world in one explicit dyadic atlas and vary all its Cartesian spline controls."""
+from pathlib import Path
+import json
+import numpy as np
+from flint import arb,ctx
+import spline
+import geometry as geom
+import carried_true_metric_and_focal_world as accepted
+import finite_quartic_torus_diameter_and_endpoints as cert
+from selected_jackson_jet_bank_before_dyadic_world_reconstruction import ID,ZIP
+
+old=accepted.old
+SH=cert.SH
+DEN=2**28
+OUT='actual_explicit_quintic_reconstruction_and_physical_gradient_steps_on_the_second_torus.json'
+PAR='selected_dyadic_biquintic_movie_after_all_coordinate_gradient_steps_on_the_second_torus.npz'
+
+
+def recover(p):
+    source,sha=accepted.ID,accepted.ZIP
+    try:
+        accepted.ID,accepted.ZIP=ID,ZIP
+        W,original,labels,fields,clock,paths,current,earlier=accepted.reopen(p)
+    finally:accepted.ID,accepted.ZIP=source,sha
+    r=json.loads((p/accepted.OUT).read_text())
+    if not r['finished'] or r['parent']!=source or r['old_selected']!=current:raise ArithmeticError('different physical two-jet search')
+    if r['selected'] is not None:ix,k=r['selected']
+    elif r['geometric_fallback'] is not None:_,ix,k=r['geometric_fallback']
+    else:ix=current;k=0
+    branches={b['path']:b for b in r['branches']}
+    if ix not in branches and k!=0:raise ArithmeticError('saved physical branch is missing')
+    branch=branches[ix] if ix in branches else r['branches'][0]
+    with np.load(p/('priced_focal_impulses_for_path_%d.npz'%branch['path']),allow_pickle=False) as z:
+        if int(z['denominator'])!=accepted.patch.MOTION_DEN or not np.array_equal(z['base_weights'],paths[branch['path']]):raise ArithmeticError('different physical hot-site impulses')
+        cfg=z['config'].copy();field=(z['fields'][k].copy() if ix==branch['path'] else np.zeros(len(cfg),int))
+    def sampled(q):
+        b0=old.op.basis(q,labels);b1=old.op.basis(q,[]);P=accepted.patch.basis(q,cfg)
+        def at(t):
+            weight=old.at(clock,paths[ix],t)/old.DEN
+            f=old.at(clock,fields.swapaxes(0,1),t)/old.parent.DEN
+            c=np.einsum('k,kij->ij',weight,f)
+            B=b0 if t in (0.,1.) else b1+(t**6+(1-t)**6)*(b0-b1)
+            x=original(t,q)+B@c
+            return x+P@(accepted.patch.factors(t,cfg)*(field/accepted.patch.MOTION_DEN)[:,None])
+        return at
+    return W,sampled,clock,ix,k,cfg,old.parent.ep.ep.points((25,29))
+
+
+def points(sh,offset=0.):
+    return np.stack(np.meshgrid((np.arange(sh[0])+offset)/sh[0],(np.arange(sh[1])+offset)/sh[1],indexing='ij'),axis=-1).reshape(-1,2)
+
+
+def directions(K,t,B,L):
+    T=B.jets(K.astype(float)/DEN)[:,1:3]
+    z=np.linalg.solve(L,T);e,v=np.linalg.eigh(z@z.swapaxes(1,2))
+    rot=(v*(1/np.sqrt(e))[:,None,:])@v.swapaxes(1,2);ideal=L@(rot@z)
+    deficit=np.max(abs(e-1),axis=1);den=max(.05,float(max(deficit)))
+    modes=[]
+    # The spatially varying preferred frame is integrated back to actual periodic world coordinates.
+    # Our FFT convention differentiates by positive imaginary frequency.
+    k=2*np.pi*np.fft.fftfreq(SH[0],1/SH[0])[:,None];l=2*np.pi*np.fft.fftfreq(SH[1],1/SH[1])[None]
+    w2=k*k+l*l;u=w2.copy();u[0,0]=1.
+    for freq,weight,frozen in [(4.,np.ones(len(z)),True),(8.,.18+1.5*(deficit/den)**3,False)]:
+        delta=(weight[:,None,None]*(ideal-T)).reshape(*SH,2,3)
+        a=np.fft.fft2(delta,axes=(0,1))
+        f=(-1j*k[...,None]*a[:,:,0]-1j*l[...,None]*a[:,:,1])/(u*(1+w2/(2*np.pi*freq)**2)**2)[:,:,None]
+        f[0,0]=0.;y=np.fft.ifft2(f,axes=(0,1)).real
+        alpha=min(1.,8*t) if frozen else 1.
+        modes.append(np.rint(DEN*alpha*spline.filter_sites(y)).astype(np.int64))
+    # A time-dependent world scale explicitly competes with the full three-coordinate directions on this same fixed g.
+    factor=np.sqrt(2./(e[:,0].min()+e[:,1].max()))-1.
+    modes.append(np.rint(min(1.,8*t)*factor*K.astype(float)).astype(np.int64))
+    return modes
+
+
+def main():
+    ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
+    W,sampled,clock,ix,k,cfg,marks=recover(p)
+    fit=old.parent.aff.mob.sw.fit;g=W.raw[2];ref=W.raw[4]
+    tk=np.unique(np.r_[W.raw[1],clock,cfg[:,0],np.clip(cfg[:,0]-cfg[:,4],0,1),np.clip(cfg[:,0]+cfg[:,4],0,1)])
+    q=points(SH);base=sampled(q);B=geom.Basis(q,*SH,2);L=np.linalg.cholesky(ref.at(q))
+    shape=(len(tk),*SH,3);basefile=Path('work_quintic_coefficients.i4');K=np.memmap(basefile,mode='w+',dtype='<i4',shape=shape)
+    V=np.memmap('work_quintic_primitive_fields.i4',mode='w+',dtype='<i4',shape=(3,*shape))
+    for j,t in enumerate(tk):
+        X=base(float(t))[:,0].reshape(*SH,3)
+        fil=np.rint(DEN*spline.filter_sites(X)).astype(np.int64)
+        if abs(fil).max()>=2**31:raise ArithmeticError('world coefficient range')
+        K[j]=fil
+        for a,u in enumerate(directions(K[j],float(t),B,L)):
+            if abs(u).max()>=2**31:raise ArithmeticError('world increment range')
+            V[a,j]=u
+    K.flush();V.flush();cert.DEN=16*DEN
+    choices=[(-1,0)]+[(a,h) for a in range(3) for h in (16,8,4,2,1)]
+    def coef(stage,j):
+        a,h=choices[stage];v=16*K[j].astype(np.int64)
+        return v if a<0 else v+h*V[a,j].astype(np.int64)
+    cert.prepare();s0={};ends=[];rads=[];usable=[]
+    for j,(a,h) in enumerate(choices):
+        code=(1,h) if a==1 else (0,0)
+        if code not in s0:s0[code]=cert.diameter(coef(j,0))
+        ep=cert.endpoints(coef(j,0),coef(j,-1),marks,W.raw[5]['signed'],s0[code])
+        ends.append(ep);rads.append(np.nextafter(float(s0[code])/10,np.inf))
+        if j==0 or ep['valid']:usable.append(j)
+    # Preserve the new exact baseline even if a refined geometry screen finds a violation.
+    np.savez_compressed(o/'unoptimized_explicit_second_torus_reference_coefficients.npz',controls=np.asarray(K),times=tk,denominator=DEN,source=ID,selected=[ix,k])
+    S=dict(finished=False,parent=ID,source_zip=ZIP,input=[ix,k],ref=ref.sha,choices=choices,ends=ends,grids={},selected=None)
+    write=lambda:(o/OUT).write_text(json.dumps(S))
+    write()
+    qs=fit.unique_rows(np.vstack((W.raw[6][::2],W.raw[9][:,1:3],points((43,49),.397),points((35,41),.781))))
+    qg=fit.unique_rows(np.vstack((g['BG'].x,W.raw[9][:,1:3],cfg[:,1:3],points((41,47),.628),points((37,43),.281))))
+    bw=geom.Basis(qs,*SH,1);bg=geom.Basis(qg,*SH,2);wh=np.linalg.inv(np.linalg.cholesky(ref.at(qs)))
+    times=np.unique(np.r_[tk,(tk[1:]+tk[:-1])/2,W.raw[7][::4],(np.arange(91)+.73)/91])
+    geo=np.unique(np.r_[tk,(tk[1:]+tk[:-1])/2,W.raw[8][::3],(np.arange(101)+.283)/101])
+    S['grids']=dict(spectrum=[len(times),len(qs)],geometry=[len(geo),len(qg)])
+    cache={}
+    def bases(t,basis):
+        j=int(np.clip(np.searchsorted(tk,t,side='right')-1,0,len(tk)-2));w=(t-tk[j])/(tk[j+1]-tk[j])
+        rows=cache.setdefault(id(basis),{})
+        for l in list(rows):
+            if l not in (j,j+1):del rows[l]
+        for l in (j,j+1):
+            if l not in rows:
+                rows[l]=[basis.jets(A[l].astype(float)/DEN) for A in (K,*V)]
+        mixed=[(1-w)*x+w*y for x,y in zip(rows[j],rows[j+1])]
+        return mixed[0],mixed[1:]
+    scores=np.zeros((len(choices),2));gs=np.zeros((len(choices),3))
+    # Keep all endpoint-protected physical trials for the fixed tensor. Price the original and every improving
+    # trial against both signed contact banks; a candidate rejected by the metric cannot be accepted.
+    for j,t in enumerate(times):
+        Z,D=bases(float(t),bw)
+        for i in usable:
+            a,h=choices[i];T=Z[:,1:3] if a<0 else Z[:,1:3]+h/16*D[a][:,1:3]
+            Y=wh@T;e=np.linalg.eigvalsh(Y@Y.swapaxes(1,2))
+            scores[i]=np.maximum(scores[i],[1-e[:,0].min(),e[:,1].max()-1])
+        if (j+1)%100==0:S['spectral_progress']=[j+1,scores.tolist()];write()
+    better=[i for i in usable if i==0 or max(scores[i])<max(scores[0])-1e-9]
+    live=set(better)
+    for j,t in enumerate(geo):
+        Z,D=bases(float(t),bg)
+        for i in list(live):
+            a,h=choices[i];X=Z if a<0 else Z+h/16*D[a]
+            cur=old.op.geometry_rows(X,None,rads[i],g['fun'],0)[1]
+            gs[i]=np.maximum(gs[i],cur)
+            if i and max(gs[i])>=1:live.remove(i)
+        if (j+1)%80==0:S['geometry_progress']=[j+1,sorted(live),gs.tolist()];write()
+    wanted=[i for i in live if i and ends[i]['valid']]
+    sel=min(wanted,key=lambda i:max(scores[i]),default=None)
+    best_changed=min((i for i in better if i),key=lambda i:(max(gs[i])>=1,max(scores[i])),default=None)
+    saved=0 if sel is None else sel
+    out=np.lib.format.open_memmap('selected_quintic_control_array.npy',mode='w+',dtype='<i8',shape=shape)
+    for j in range(len(tk)):out[j]=coef(saved,j)
+    out.flush();np.savez_compressed(o/PAR,controls=out,times=tk,denominator=16*DEN,choice=saved,ref=ref.sha,source=ID)
+    if best_changed is not None and best_changed!=saved:
+        with (o/'other_true_bounded_quintic_world_direction.npz').open('wb') as f:
+            a,h=choices[best_changed];np.savez_compressed(f,increment=np.asarray(V[a]),numerator=h,gain_denominator=16,denominator=DEN,source=ID,choice=best_changed)
+    sf=(35,39);qh=points(sf);bh=geom.Basis(qh,*SH,1)
+    target=old.op.Distribution(old.parent.aff.mob.af.fake(ref,qh,sf))
+    compare=old.JacksonChart(7,64);target_mom=compare.moments(target)
+    base_H=old.parent.aff.op.coords(target.p.H)
+    law_times=np.unique(np.r_[tk[::8],tk[-1],(np.arange(73)+.318)/73])
+    laws={str(i):np.zeros(5) for i in set([0,saved]+([] if best_changed is None else [best_changed]))}
+    for t in law_times:
+        Z,D=bases(float(t),bh)
+        for key,value in laws.items():
+            i=int(key);amplitude,h=choices[i]
+            X=Z if amplitude<0 else Z+h/16*D[amplitude]
+            dist=old.op.Distribution(X[:,1:3].reshape(*sf,2,3))
+            lower,upper,_,_=compare.residual(dist,target_mom)
+            price=np.r_[abs(old.parent.aff.op.coords(dist.p.H)-base_H),abs(dist.affinity-target.affinity),lower,upper]
+            value[:]=np.maximum(value,price)
+    S['harmonic_grid']=[len(law_times),*sf]
+    S['fixed_reference_harmonic_affinity_and_registered_jackson']={k:v.tolist() for k,v in laws.items()}
+    S.update(finished=True,selected=sel,best_changed=best_changed,spectrum=scores.tolist(),geometry=gs.tolist(),complete_geometry=sorted(live));write()
+    print('explicit initial and full time dyadic physical second torus',SH,len(tk),S['grids'],ix,k,'base',ends[0],scores[0].tolist(),gs[0].tolist(),
+        'selected',sel,None if sel is None else [choices[sel],ends[sel],scores[sel].tolist(),gs[sel].tolist()],
+        'best changed',best_changed,None if best_changed is None else [choices[best_changed],scores[best_changed].tolist(),gs[best_changed].tolist()],flush=True)
+
+
+if __name__=='__main__':main()
