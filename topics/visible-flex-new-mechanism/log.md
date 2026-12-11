@@ -564,3 +564,5 @@
 - 2026-12-11 21:50:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同一张量整球双端1ppm](results/R940-two-marked-thick-spheres-have-one-full-tensor-strictly-within-one-ppm-on-the-entire-sphere.md) 567126叶无余，两端完整谱严小于10⁻⁶，D₀<2.981、两端管≥.299、两号材差>.89981294492、异像。仍缺中时同g与固定解加密。
 
 - 2026-12-11 21:53:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [增频双端整域0.81ppm](results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md) 671083叶无余，D₀<2.98、两端reach≥.299，双号材差>.89981294492且异像。尚缺同一g贯穿中时和冻结加密。
+
+- 2026-12-11 21:59:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真位置直弦](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#straight-interpolation-of-actual-positions-at-a-single-frozen-central-metric) 固定原中心g，37姿态时下控亏.010062、焦(.298)比.98791，已接全时整域有向验证。 取件限流时退避恢复。

@@ -2,31 +2,23 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cf3b33192b1366beade0a1ffefe220ac0d4ab7e5。
+最近已读公开根与本题 README 的提交：3694038e54a60cb0dc5383067346b2d9ae89cf62。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
-
-[转角盘整时三接触](results/R940-three-directional-contacts-and-a-sharp-time-enclosure-for-rotating-material-disks.md) 径向共同g逐纬精确消去时间，至多三接触，固定方向内时只需投影。二次混合Gram检验有至多三倍的尖锐保守量，任意升阶有显式余量。
-
-[单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。
-
-[两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
+[增频双端整域0.81ppm](results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md) 671083叶无余，D₀<2.98、两端reach≥.299，双号材差>.89981294492且异像。尚缺同一g贯穿中时和冻结加密。
 
 [同一张量整球双端1ppm](results/R940-two-marked-thick-spheres-have-one-full-tensor-strictly-within-one-ppm-on-the-entire-sphere.md) 567126叶无余，两端完整谱严小于10⁻⁶，D₀<2.981、两端管≥.299、两号材差>.89981294492、异像。仍缺中时同g与固定解加密。
 
 [全时固定初面积闭球](results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md) D₀<2.989，整程reach≥.29897，同末两号材差>.89992111275、像差正；逐点同初面积、整腰两极同张量且整纬平均联络同。另一版本保两3.25ppm端物。仍欠内盘两向。
 
-[斜镜无迹极喷](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-return-with-off-node-prices-and-the-two-traceless-polar-entries) 5227元85步，65钟共中心.011059、逐点最优.008778、焦1.00384。中心一谐波回近零，未过。
-
-[增频双端整域0.81ppm](results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md) 671083叶无余，D₀<2.98、两端reach≥.299，双号材差>.89981294492且异像。尚缺同一g贯穿中时和冻结加密。
+[真位置直弦](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#straight-interpolation-of-actual-positions-at-a-single-frozen-central-metric) 固定原中心g，37姿态时下控亏.010062、焦(.298)比.98791，已接全时整域有向验证。
 
 [固定中心37控](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#thirty-seven-actual-controls-at-a-single-frozen-central-metric) 同一g两层145钟从.006421降至.006172；焦1.02663未过。已保全领与极喷插入九个内结点联解。
 
-其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流后恢复。
+其他盘及早期障碍见[问题清单](open.md)。限流后已恢复双仓工作。
 
 ## B global　完整闭球的材料与补面
 

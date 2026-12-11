@@ -469,3 +469,26 @@ Use the same signed stress and radial preconditioning as in the [first tail calc
 |5840|.70211|.72440|.73293|.0806645, 3.1269051|
 
 The 391-angle signed peaks are .732925 and .706382 ppm in magnitude at the last step. Its initial radius is below 1.487492 and sampled focal ratio below .981839 at .299. The same physical waist gives the same .89981294 half-chord change. These are finite checks of the common mean of two actual end forms on one material sphere. The mean changed during optimization, so reduction in this table does not satisfy fixed-metric refinement.
+
+## Straight interpolation of actual positions at a single frozen central metric
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/28e979b7f29faed8c9003e7751fe849a59605c64/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/28e979b7f29faed8c9003e7751fe849a59605c64/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48882745109 starts from the 68-step nineteen-control field. On the first half sample each original interval at $d$ equal subdivisions, then use the straight chord of the two **spatial maps** between successive poses. Reflect the half path by the same quarter exchange. The central comparison remains the entire actual central disk in all three cases. Archive 16572902102 SHA-256 86bffff9cfec0f1726306c575541e4d8e1d5d63684cf6d44ae354d5f272fcb01. pose-0.json SHA-256 c2954eb1cc8e2ffd5c8cc6c1067b8e1b7942c63e5d6f7d4620f10b3667f63624, pose-1.json SHA-256 874c6b94026b66ab22c412a2a1584ad72a769c11849f249395226c105dafe28e, pose-2.json SHA-256 4459deff0be79813e37ba4e1a792d69da6b8a78650094013212d00e295a0e009.
+
+For local fraction $s$ the Gram form is
+$$
+ H(s)=(1-s)H_0+s H_1-s(1-s)D,
+ \qquad D=(dY_1-dY_0)^T(dY_1-dY_0).
+$$
+Thus upper comparisons require only the nodes. On a subinterval $[u,v]$ the middle quadratic Bernstein control is
+$$
+ (1-(u+v)/2)H_0+((u+v)/2)H_1-((u+v)/2-uv)D .
+$$
+The interior knots are the average of neighboring middle controls on equal subintervals, by the derivative formula at a shared endpoint. Thus positivity of the lower difference at the two original ends and these middle controls suffices for the entire temporal interval at a fixed spatial sample. The following is numerical evidence at finite spatial nodes. There are four subintervals for lower controls and eight time visits per segment for the physical samples. The focal ratio uses .298.
+
+|$d$|node peak|largest sampled lower-control deficit|sampled Gram peak|sampled focal ratio|
+|---|---:|---:|---:|---:|
+|1|.0094181|.0148605|.0148605|.991917|
+|2|.0098915|.0100616|.0100296|.987902|
+|4|.0098930|.0100075|.0099951|.992381|
+
+The coarse maximum is near the waist. Subdividing once moves it to $v=.119087$, angle .082849 in the first half. The fixed center price remains around .01. The three samples of the initial radius stay below 1.48788. The scalar coefficient interpolants of the preceding calculations and this Cartesian interpolation have distinct intermediate images. Their geometry tests cannot be interchanged.
