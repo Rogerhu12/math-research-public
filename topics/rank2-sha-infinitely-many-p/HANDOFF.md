@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：38eb382e1b573622b23841951cfd8558573dbfd7
+最近读过的提交：7466497acd32983cc3318af5e7d54dc3b6ba2e0d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端中断时由 Actions 部分克隆续推，终端短暂恢复后又断线，登记继续。
 
 ## 新增数学结论
-
-### R2021：One overconvergent kernel and arbitrarily long consecutive carries in the original marked Gram
-
-构造原四变量 Gram 的单一 p 进超收敛核，与角权倍数 d 无关；全部双 Taylor 余类在变量代换后具有同一次幂。由此付清任意连续进位的真实分母：在 d+pd 无进位时可精确容许再加一产生任意长的进位；特别 n=p^{2h}−1 的原首系数具有最高分母幂 p^{2h−1} 恰等价于原除 p 首位为单位。[完整证明](results/R2021-one-overconvergent-kernel-and-arbitrarily-long-consecutive-carries-in-the-original-marked-gram.md)。
 
 ### R2022：Simultaneous two-row split primes and the entire usual primary in the cubic point derivatives
 
@@ -52,3 +48,7 @@
 ### R2029：An integral single-theta annihilator and the two rational Mordell–Weil directions in the complementary signed lattice
 
 真秩零反射域合包上的 p 单位极化和 Cassels–Tate 配对推出单 theta 原因子 F 杀实际整余挠格 Y。余因子 Δ=F/Z 在整个 Y 上等于由两枚原有理点与有符号高度组成的有向秩二算子；原全局 theta 类的初值就是 Δ 作用于一枚指定本地行。有限情形给真实 usual 主部及 regulator 的整估值恒等式。[完整证明](results/R2029-an-integral-single-theta-annihilator-and-the-two-rational-mordell-weil-directions-in-the-complementary-signed-lattice.md)。
+
+### R2030：The integral wild companion quotient and its exact norm at every odd layer
+
+惰性研究素数处把两套真实伴点在奇层逐级整除偶次分圆因子，原点与交换点得唯一整商 $\Theta$。底层 $Q$ 以互反直接生成放宽的整体模，在同一局部 Kummer 线上证交换源的另一投影全零。每个奇层本原角色都有 $|\Theta(\chi)|^2=D_0 L(\psi_{225}\chi,1)/L(\psi_{25}\chi,1)$，常数与裂辅助完全相同。[完整证明](results/R2030-the-integral-wild-companion-quotient-and-its-exact-norm-at-every-odd-layer.md)。

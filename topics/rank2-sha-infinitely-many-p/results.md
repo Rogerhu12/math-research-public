@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2030（The integral wild companion quotient and its exact norm at every odd layer）**。惰性研究素数处把两套真实伴点在奇层逐级整除偶次分圆因子，原点与交换点得唯一整商 $\Theta$。底层 $Q$ 以互反直接生成放宽的整体模，在同一局部 Kummer 线上证交换源的另一投影全零。每个奇层本原角色都有 $|\Theta(\chi)|^2=D_0 L(\psi_{225}\chi,1)/L(\psi_{25}\chi,1)$，常数与裂辅助完全相同。[完整证明](results/R2030-the-integral-wild-companion-quotient-and-its-exact-norm-at-every-odd-layer.md)。
+
 - **R2029（An integral single-theta annihilator and the two rational Mordell–Weil directions in the complementary signed lattice）**。真秩零反射域合包上的 p 单位极化和 Cassels–Tate 配对推出单 theta 原因子 F 杀实际整余挠格 Y。余因子 Δ=F/Z 在整个 Y 上等于由两枚原有理点与有符号高度组成的有向秩二算子；原全局 theta 类的初值就是 Δ 作用于一枚指定本地行。有限情形给真实 usual 主部及 regulator 的整估值恒等式。[完整证明](results/R2029-an-integral-single-theta-annihilator-and-the-two-rational-mordell-weil-directions-in-the-complementary-signed-lattice.md)。
 
 - **R2028（One signed adelic coefficient without precision loss and the denominators of canonical ring class points）**。按 R2002 的有向 Tate 行，在所有深度无精度损失地得到同一 $c(p)\in\mathbf Z_p$。更深辅助实现全部旧行，迫交错映射落在通常 Selmer 可除部。所有合格惰、活跃裂点导数及一阶商均有带符号等式，$2v_p(c(p))$ 恰为通常主部长度。系数为零还控制一切裂辅助，故两条固定有理除点序列各自的分母素支撑恰为有限通常主部的素数集（去固定例外）。[完整证明](results/R2028-one-signed-adelic-coefficient-without-precision-loss-and-the-denominators-of-canonical-ring-class-points.md)。
