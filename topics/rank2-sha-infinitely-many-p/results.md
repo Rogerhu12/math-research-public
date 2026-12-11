@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1849（Full four-dimensional span at one arbitrarily prescribed large prime in a fixed progression）**。固定进度中预先选定一个大素数，原方向余向量在各格上都张成四维，且可在同一范数和任意指定单位标记中见证。[完整证明](results/R1849-full-four-dimensional-span-at-one-arbitrarily-prescribed-large-prime-in-a-fixed-progression.md)。
+
 - **R1848（One integral quaternary shell at p times q squared and the exact number at every direction）**。单个整四元式表示研究素数乘辅助素数平方即参数化所有方向的原项，各方向都有同一线性计数主项且零根至多去掉十二个带符号向量。[完整证明](results/R1848-one-integral-quaternary-shell-at-p-times-q-squared-and-the-exact-number-at-every-direction.md)。
 
 - **R1847（The complete prime coefficient at one explicit quaternary lattice and one vector）**。取辅助数为层的二十八倍，唯一格上的唯一向量给完整素数指标，三元正交补缩放后判别式十四。垂直方向全和消去。[完整证明](results/R1847-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md)。
