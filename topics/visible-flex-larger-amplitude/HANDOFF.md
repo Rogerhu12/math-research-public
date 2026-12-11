@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e1521d0da45a641ce95d4cc4e587513239d6bde1
+Latest README comparison: b1b1b765c80298d171f0f61f136a16e47e4556e3
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -35,3 +35,5 @@ Latest README comparison: e1521d0da45a641ce95d4cc4e587513239d6bde1
 [R2081](results/R2081-a-straight-arm-needs-a-long-transverse-distance-to-a-spherical-edge.md) A limiting flat strip of width B between two straight marked sides and a spherical edge of length p must have min(p,πρ)≤(1/ρ−ρ)B/2 under reach ρ≥.70. Only one configuration is used.
 
 [R1940](results/R1940-a-global-marked-geodesic-chart-on-the-thick-shoulders.md) Normal waist geodesics foliate both shoulders to the complete cap cuts.
+
+[R2085](results/R2085-a-moving-partition-for-the-early-turns-of-a-thinner-belt.md) A short initial straight permits signed rim-centre heights. Eleven endpoint searches pass their sampled tests and seven of eight phase laws separate the opposite early turns on the tested grid. The initial corner still needs reshaping.

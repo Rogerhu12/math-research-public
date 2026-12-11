@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision": "a685db92f3e3d30287db99ac840f7c6aca507cd5",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "stagger.py",
+        "terminator": "STAGGER_SOURCE",
+        "bytes": 2678,
+        "sha256": "0ad2cc91308cd38e70fd028d9263b49a28774f1cbf7641c8308cb8b7c875dffa"
+      }
+    ]
+  }
+}
