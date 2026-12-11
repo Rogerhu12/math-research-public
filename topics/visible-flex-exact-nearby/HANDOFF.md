@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：d1ad88345e570c11892d68ffde6637f0985f684e。
+最近读规：69ed23fb260d6783348f26057b2050aac5bd0136。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -46,3 +46,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 同一环带同一对正肩上的全阶有限可控性](results/R634-one-physical-body-and-one-pair-of-radial-layers-for-all-finite-angular-tests.md)，自由度仅取两处真正径向度量的内部变化，长度与终端球冠不动。任意有限阶的全部三重 Fourier 失配和两个极高在同一实际基点局部独立可调。
 
 - **已证明** [R634 一个真实正肩的径向变化恢复全部常斜率括号](results/R634-recovering-an-entire-family-of-radial-variations-from-one-physical-profile.md)，只用内部保长度保半径的径向变化，连续曲率的一个实际剖面迫使末圈湮灭子消去所有常斜率迭代括号。
+
+- **已证明** [R634 真实径向度量变化对整条空间圈的稠密性](results/R634-density-of-physical-radial-controls-on-a-whole-spatial-circle.md)，末圈一条显式平面曲线满足横截和分离条件时，全部光滑保速空间变化均能在微分层面由径向控制逼近。
