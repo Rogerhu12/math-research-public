@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [真实改变自由壳且精确保面积的卷盘闭球](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md) 的凸支持两模改变了真实端壳；全时管 $>.88412699>D_0/10$，初径 $<8.84001676$，同相双号 $>2.8409948,2.9173711$，像不全等。用两个单调面积积分在固定星形滚盘外配整面积；完整固定三 Gram 及冻结精化仍欠。
+
 - [保原双刚口初回程时的共同度量下界](results/R940-the-explicit-initial-return-of-the-two-moving-arcs-forces-a-common-metric-error-above-twenty-two-percent.md)。
 
 - [裁口整卷盘](results/R940-a-new-cropped-nonround-rolled-disk-has-a-whole-tube-and-passes-the-primary-four-ball-bisector-test-at-every-radius-and-phase.md)与[双刚口闭球](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)分别具有全时法管 $.873,.862$、初径至多 $8.72,8.60$，保留同相两号材料位移和非恒像。后一真物的两负脐分别唯一，去标后两脐间距仍增 $>.0298$；双岸边链分别刚动，四法球和垂分面初筛全半径均过。需改两岸间余盘的真实位置和标记以实现一个固定度量。
