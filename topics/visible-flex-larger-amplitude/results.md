@@ -203,3 +203,5 @@
 - [R1942](results/R1942-cartesian-displacements-through-the-whole-disk-and-the-actual-shoulder.md) joins both full disks and the shoulder by common position controls. Six-jet seam and waist errors are below 1.5e−12 on final checks. The best of four full Gram maxima is .00134818. The updated metric problem starts from these continuous spatial fields.
 
 - [R1954](results/R1954-first-contact-on-the-balanced-disk-with-a-shallow-rim-slope.md) uses the full off-diagonal Codazzi term at first contact. A barrier from 3.000 at the rim to 3.014 on the whole disk has inward derivative ratio .56. Only a rim first contact remains possible.
+
+- [R1868](results/R1868-the-physical-polar-rim-excludes-first-contact-with-the-3-000-curvature-wall.md) excludes boundary first contact at curvature $3.000$ for the wall slope $.56$ and encloses both Codazzi signs at seven levels.
