@@ -81,8 +81,9 @@ def main():
     port=np.array([np.interp(ts,ts[knots],v) for v in np.eye(len(knots))]).T
     train=np.unique(np.r_[ts[knots],(ts[knots][1:]+ts[knots][:-1])/2,held[::17],np.asarray(sites)[:,0],spots[::4,0]])
     train=train[(train>=0)&(train<=1)]
-    ix=np.unique(np.r_[np.arange(0,len(q),max(1,len(q)//631)),[
-        np.argmin(np.sum(((q-z+.5)%1.-.5)**2,axis=1)) for z in np.r_[np.asarray(sites)[:,1:3],spots[:,1:3]]]).astype(int)
+    hot=np.vstack((np.asarray(sites)[:,1:3],spots[:,1:3]))
+    nearest=[int(np.argmin(np.sum(((q-z+.5)%1.-.5)**2,axis=1))) for z in hot]
+    ix=np.unique(np.r_[np.arange(0,len(q),max(1,len(q)//631)),nearest]).astype(int)
     Q=q[ix];L=np.linalg.inv(np.linalg.cholesky(ref.at(Q)))
     qarea=reg.Basis(fit.points((97,109),.437),*reg.SH,1);hq=(27,31);bh=reg.Basis(fit.points(hq),*reg.SH,1)
     target=prior.coordinates(ref.period(hq));nvar=5*len(knots);xdata=[];rhs=[];diff=2**-13
