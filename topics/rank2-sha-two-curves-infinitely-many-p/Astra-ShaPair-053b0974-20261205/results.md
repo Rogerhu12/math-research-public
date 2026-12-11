@@ -461,3 +461,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.599.** [An exact nonzero linear family of original theta trace coefficients](results/R57-599.md). 正确低层简单零给固定非零C_d，分母nγ=1+i(1−Nγ)时W_v(γ/nγ)=(γ−1)C_d。同一分母可同时计算任意预定有限表，奇下标a给C_d(γ−1)/(bar a ε(a))，偶下标为零。原完整一次矩仍需控制表外的和。
 
 - **R57.600.** [A fixed rational three-term kernel for the complete original moment](results/R57-600.md). 取k=1/b−2b²+1，有完整二次对数矩精确等于−(π²−1)t(2)乘原一次矩；任意q^a精度可正密度使因子为单位。每个系数用最近偶高斯代表得到次数小于4dl的全纯截面，且k有固定有理原函数H。
+
+- **R57.601.** [Exact elimination of the connection term using two short Shintani jets](results/R57-601.md). H乘任意同源拉回均全纯。真实trace求一阶jet得nJ(a)=bar n C(a)+aB(a)，C、B仅依模n类；两同类代表的截距精确给C。每个非零素数剩余类可取两个范数小于l的代表，整个二次矩因而是线性次数全纯jet的完整和，无未知连接项。
