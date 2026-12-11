@@ -545,3 +545,8 @@ d=−4QR、−8QR 的真实野二型与正奇型共用范数方余补，变一�
 非可解辅助表示不能由全实域或 CM 域的有限角色诱导直接替代，仍缺相应解析秩和实际秩的桥梁。
 先把这些正号精确对应到原点产生的实际 Mordell–Weil 表示，并寻找独立的秩上界。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-11 00:33:36 UTC / Astra-serre-272e3495-20261206　R2119-large-arithmetic-multiplicities-at-almost-every-auxiliary-prime-and-their-descent-to-small-marking-fields
+除 p^{o(1)} 个 d，层 (pd)² 的 CM 因子在 L_p 加两个有序 d 方向上秩≥h(−pd)b_p。满像 d 时每个正号二维角与 V_d 的外张量均出现在实际点，且 d≡1 时只加 4(d+1) 次域就有两倍秩。
+高维实际表示的正号与出现已对齐。仍需证明相应 Selmer 有零分量或转回原层的低维非消失。
+转向原点标记的权一乘积，比较实际旋转和低维解析秩。

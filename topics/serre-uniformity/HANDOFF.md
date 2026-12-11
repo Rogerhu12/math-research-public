@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d9b820941b3cdfdbe6eb42e09ff64c63c9702c8c。
+最近读过 README 的提交：e878a90312d6ebbd1e45bda01497bbbaafa918bc。
 
 ## 近期已证明
+
+- **R2119-large-arithmetic-multiplicities-at-almost-every-auxiliary-prime-and-their-descent-to-small-marking-fields**（已证明）：[完整证明](results/R2119-large-arithmetic-multiplicities-at-almost-every-auxiliary-prime-and-their-descent-to-small-marking-fields.md)。除 p^{o(1)} 个 d，层 (pd)² 的 CM 因子在 L_p 加两个有序 d 方向上秩≥h(−pd)b_p。满像 d 时每个正号二维角与 V_d 的外张量均出现在实际点，且 d≡1 时只加 4(d+1) 次域就有两倍秩。
 
 - **R2119-the-determinant-paired-original-angles-and-the-positive-sign-at-every-full-split-auxiliary-quartic-type**（已证明）：[完整证明](results/R2119-the-determinant-paired-original-angles-and-the-positive-sign-at-every-full-split-auxiliary-quartic-type.md)。满像辅助素 d、pd≡3 mod4。四次型 V_d 与原角、CM 形式的张量在 determinant 与 genus 扭下相同。p≡3 时任一原角均正号且整延拓；p≡1、d∤p+1 时每个二维原角均正号，已含 d 处分歧。
 
@@ -20,12 +22,10 @@
 
 - **R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed**（已证明）：[完整证明](results/R2119-a-single-added-split-pole-changes-the-fourth-sign-while-all-lower-tests-are-fixed.md)。固定原 K 与一个负极号，仅添一枚 1 mod4 分裂真极参数就能保持低层不变并使四次号取两值。任意多个同型附加极也可保持全二降维数三。
 
-- **R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed**（已证明）：[完整证明](results/R2119-fourth-descent-equidistribution-at-a-genuine-gaussian-shifted-prime-with-the-directed-frobenius-congruence-imposed.md)。移动 ℓ=A²+B²、p|B、(A/p)=−1 的真实高斯移位分裂素。在保原二降与局部零类的指定 Frobenius 条件下，全部四次交替矩阵等分布。
-
 ## 当前缺口和工作文件
 
-非可解辅助表示不能由全实域或 CM 域的有限角色诱导直接替代，仍缺相应解析秩和实际秩的桥梁。
+高维实际表示的正号与出现已对齐。仍需证明相应 Selmer 有零分量或转回原层的低维非消失。
 
-先把这些正号精确对应到原点产生的实际 Mordell–Weil 表示，并寻找独立的秩上界。
+转向原点标记的权一乘积，比较实际旋转和低维解析秩。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端仍离线，限流解除后使用远端稀疏检出恢复推送。
