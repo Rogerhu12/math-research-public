@@ -404,3 +404,5 @@
 - [非量化正高斯质量总有真实物形横向](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-nonquantized-positive-gauss-mass-has-a-physical-transverse-variation)。非4π整倍强迫一条换号抛物弧的Gauss像非恒，局部法速严格降低正质量；配缩放与平行即三积分局部满秩。前一固定供体粗格仍64胞未封。
 
 - [三积分实球平衡正负真焦并恢复两材签](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#balanced-focal-radii-and-an-independent-low-spectrum-on-the-same-closed-spheres)。65时10242几何足r>.84611>.1D₀，两签过，独立谱[.17915,4.77452]；3/4相第二无标Laplace值从.35499至.25078，接真物形导。
+
+- 2026-12-11 10:48:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。[实物盘内矩及双通量](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md) 58步非径矩峰.03052→.01787，但焦1.07218，能量恶化。改径向细分及九钟。
