@@ -307,3 +307,5 @@
 - [R2038](results/R2038-the-degree-ten-return-on-the-same-spatial-input.md) 较大空间上有理时间分子增到十次，实测最大 142.248 ppm，峰值仍在同一盘内径角点。
 
 - [R2034](results/R2034-a-convex-full-jet-test-for-the-moving-normal-tube.md) 用同一时空块的完整二阶导数凸包检查法管。推出两个矩阵与支撑条件，中心处曲率检查精确，局部损失二阶。
+
+- [R1987](results/R1987-a-prescribed-killing-field-on-the-physical-elliptical-shoulder.md) proves the all-phase Killing-strain bound and records the two complete field-eliminated physical fits.
