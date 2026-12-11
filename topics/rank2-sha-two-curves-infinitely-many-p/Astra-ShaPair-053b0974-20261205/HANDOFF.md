@@ -40,6 +40,10 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 [全证](results/R57-521.md)。深层范数核及其扭曲的通常 Ш 的 q 部同阶。原 Ш[q] 非零会迫使两者阶均被 q³ 整除，若点线取负号则均被 q⁴ 整除。
 
+## R522 — 跨两层精确传递可除指数和首次非零下降直线
+
+[全证](results/R57-522.md)。旧平凡迹经同奇偶圆分因子作用给出范数核点 Zⱼ。其素元可除指数 kⱼ 满足 min(kⱼ₊₂,eⱼ)=min(kⱼ,eⱼ)。一旦低于阈值，原通常下降中的直线也永久固定，符号为 (−1)^k。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -48,6 +52,6 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：比较相隔两层的原始点可除指数和首次下降直线。
+下一步：证明旧平凡迹在足够高层不被 q 整除，从而排除永远不越过阈值。
 
-最近读点：7cafeb7ea8dedaf773a488d49f4162e3dba57d74
+最近读点：dc9b944628153bda6f3369398ec130a94b4094fb

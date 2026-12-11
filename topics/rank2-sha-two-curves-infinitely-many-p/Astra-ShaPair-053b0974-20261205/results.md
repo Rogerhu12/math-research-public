@@ -303,3 +303,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.520.** [A rational exact sequence and global norm failures for the actual rank-two points](results/R57-520.md). 深层有理范数核及其扭曲的整个 Ш 有限。任意两个固定独立原有理点都处处为局部范数，至少一个不是整体范数。给出其障碍群与原 Ш[q] 的正合列，误差维数合计至多一。
 
 - **R57.521.** [Equal orders of the two finite auxiliary primary groups and a sharp sign bound](results/R57-521.md). 深层范数核及其扭曲的通常 Ш 的 q 部同阶。原 Ш[q] 非零会迫使两者阶均被 q³ 整除，若点线取负号则均被 q⁴ 整除。
+
+- **R57.522.** [Exact two-step propagation of the first nonzero derived descent line](results/R57-522.md). 旧平凡迹经同奇偶圆分因子作用给出范数核点 Zⱼ。其素元可除指数 kⱼ 满足 min(kⱼ₊₂,eⱼ)=min(kⱼ,eⱼ)。一旦低于阈值，原通常下降中的直线也永久固定，符号为 (−1)^k。
