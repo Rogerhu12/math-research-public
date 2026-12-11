@@ -373,21 +373,23 @@ def pulled_connection(Y,s,sx,sy,px,py,sxx,sxy,syy,pxx,pxy,pyy):
         imag=-k*px-B*c+h*sy+H*b-t*sx-T*a
         spin=rot+np.imag((real+1j*imag)/Z)-dt
         dscale=.5*(h/H+k/B-Dj/j)-ds
-        return dscale,spin
-    ux,wx=at(Y[3],Y[4],sxx,sxy,pxx,pxy,sx,px)
-    uy,wy=at(Y[4],Y[5],sxy,syy,pxy,pyy,sy,py)
+        return dscale,spin,np.imag((real+1j*imag)/Z)
+    ux,wx,betax=at(Y[3],Y[4],sxx,sxy,pxx,pxy,sx,px)
+    uy,wy,betay=at(Y[4],Y[5],sxy,syy,pxy,pyy,sy,py)
     def dual(x,y):return (py*x-px*y)/j,(sx*y-sy*x)/j
     us,ut=dual(ux,uy)
     Ex=wx+ut*sx-us*px
     Ey=wy+ut*sy-us*py
     Es,Et=dual(Ex,Ey)
-    return Ex,Ey,np.hypot(Es,Et)*np.exp(-s),np.hypot(us,ut)*np.exp(-s)
+    return (Ex,Ey),(-ut*sx+us*px,-ut*sy+us*py),(betax,betay),np.hypot(Es,Et)*np.exp(-s),np.hypot(us,ut)*np.exp(-s)
 
 class Canonical:
-    def __init__(self,cfg,angular,panels,order,degree,phase,split=1):
+    def __init__(self,cfg,angular,panels,order,degree,phase,split=1,breaks=False):
         self.cfg=cfg;self.degree=degree
         kn=np.union1d(cfg["knots"],cfg["radial"])
         kn=np.r_[np.ravel(kn[:-1,None]+np.outer(np.diff(kn),np.arange(split)/split)),1.]
+        old_kn=kn.copy()
+        if breaks:kn=np.union1d(kn,[cfg['literal'],cfg['collar']])
         q,w=np.polynomial.legendre.leggauss(order)
         y=self.y=np.ravel(kn[:-1,None]+np.outer(np.diff(kn),.5*(1+q)))
         self.w=np.repeat(np.outer(np.diff(kn),.5*w).ravel(),panels)*8/panels
@@ -398,6 +400,7 @@ class Canonical:
         xx=ix*8./nodes
         self.rad=np.repeat(1-y,panels)
         self.phase=np.tile(W*xx,len(y))
+        kn=old_kn
         all_r=BSpline(np.r_[[0.]*5,kn,[1.]*5],np.eye(len(kn)+4),5)
         A,D,D2=cap.sh.basis_at(xx,angular,1.)
         R=sp.csr_matrix(all_r(y))
@@ -446,6 +449,9 @@ class Canonical:
         W0=self.w*J*D;M=W0/A
         zero=np.zeros(len(J))
         def solve(L,R,g,h):
+            if self.reuse is not None:
+                z=self.reuse[0 if L is self.Bx else 1]
+                return z,(L@z)/J+g,(R@z)/D+h,None,None,None
             L=mult(L,1/J);R=mult(R,1/D)
             T=mult(L,c*M)-mult(R,b*M)
             V=mult(R,a*M)-mult(L,b*M)
@@ -462,6 +468,7 @@ class Canonical:
             return z,L@z+g,R@z+h,L,R,lu
         V,sx,sy,L1,R1,A1=solve(self.Bx,self.By,zero,(-1/self.rad+self.ds0)/D)
         P,tx,ty,L2,R2,A2=solve(self.Hx,self.Hy,W/J,zero)
+        self.solutions=(V,P)
         s=np.log(self.rad)+self.s0+self.B@V
         theta=self.phase+self.H@P-self.anchor@P
         jac0=sx*ty-sy*tx
@@ -488,14 +495,21 @@ class Canonical:
             sxy,pxy=self.Bxy@V,self.Hxy@P
             syy=self.Byy@V+self.dds0-1/(self.rad*self.rad)
             pyy=self.Hyy@P
-            Ex,Ey,size,scalegrad=pulled_connection(Y,s,rawx,rawy,px,py,sxx,sxy,syy,pxx,pxy,pyy)
+            (Ex,Ey),(ux,uy),(bx,by),size,scalegrad=pulled_connection(Y,s,rawx,rawy,px,py,sxx,sxy,syy,pxx,pxy,pyy)
             wdx=self.w*(rawx*Ey-rawy*Ex)
             wdt=self.w*(px*Ey-py*Ex)
+            def coeff(u,v):
+                return self.w*(rawx*v-rawy*u),self.w*(px*v-py*u)
+            tx0,ty0=coeff(ux,uy);tx1,ty1=coeff(bx,by)
             def moment(m,k,corrected):
                 factor=z**m*np.exp(2*k*s)
                 f=mK@factor
                 if corrected:
                     f-=(m+2*k)*(wdx@factor)+1j*m*(wdt@factor)
+                if corrected==2:
+                    f=2*np.pi*(m==0)+(m+2*k)*(tx0@factor)+1j*m*(ty0@factor)
+                if corrected==3:
+                    f+=(m+2*k)*(tx1@factor)+1j*m*(ty1@factor)
                 return f
             def harmonic(m,k,corrected):
                 C=moment(m,k+1,corrected)
@@ -523,7 +537,7 @@ class Canonical:
             self.last=(s,theta,logu,delta,w)
             return dict(clock=float(t),density_bound=float(np.max(abs(curvature)*np.exp(2*logu))),direct=v.tolist(),from_K=predicted,keys=keys,
                 spin=float(size.max()),spin_rms=float(np.sqrt(w@(size**2))),scalegrad=float(scalegrad.max()),
-                corrected=corrected,corrected_error=float(np.max(abs(v-corrected))),change=float(np.max(np.abs(np.array(predicted)-corrected))),
+                from_scale=interpret(2),omit_spin_derivative=interpret(3),corrected=corrected,corrected_error=float(np.max(abs(v-corrected))),change=float(np.max(np.abs(np.array(predicted)-corrected))),
                 check=float(np.max(np.abs(v-predicted))),total_K=float(np.sum(mK)),
                 mass=float(np.sum(np.abs(mK))),outer_mean=float(base),
                 jac=float(jac0.min()),flat=float(w.sum()),scale=[float(np.min(logu)),float(np.max(logu))],
@@ -615,89 +629,43 @@ class Frozen:
             scalar=float(np.max(abs(ell))),distort=float(np.max(delta)),
             norm=float(np.sqrt(weights@(error**2))))
 
-def relative_gate(table):
-    first=table[0]
-    def price(eps,a,b,identity=False):
-        lam=(1+eps)/(1-eps)
-        d=eps**2/(1-eps**2)
-        eta=2*d/(1+np.sqrt(1-2*d))
-        B=max(1.,np.sqrt(lam)*np.exp(b["scale"][1]-a["scale"][0]))
-        factor=np.log(B)/(1.-1./B) if B>1. else 1.
-        L=4*b["density_bound"]
-        if identity:return .5*np.log(lam)+(factor+L)*np.sqrt(d)
-        return .5*np.log(lam)+factor*np.sqrt(3*d+eta**2)+L*(np.sqrt(d+.5*eta**2)+np.sqrt(d))
-
-    keys=first["keys"]
-    freqs=np.array([j[0] for j in keys if j[-1]==0])
-    M=32768
-    def vector(obs):
-        d={tuple(k):v for k,v in zip(keys,obs)}
-        return np.array([v+1j*d.get((m,n,1),0.) for (m,n,l),v in d.items() if not l])
-    def minimum(a,b):
-        p=vector(a);q=vector(b)
-        d0=np.linalg.norm(p-q)
-        power=np.linalg.norm(abs(p)-abs(q))
-        c=np.bincount(freqs,weights=(p*q.conj()).real,minlength=M)
-        w=np.bincount(freqs,weights=(p*q.conj()).imag,minlength=M)
-        cost=np.sum(abs(p)**2+abs(q)**2)-2*np.fft.fft(c+1j*w).real
-        v=np.sqrt(max(0.,cost.min()))-np.pi/M*min(np.linalg.norm(freqs*q),np.linalg.norm(freqs*p))
-        return float(d0),float(max(v,power))
-    rows=[]
-    for b in table[1:]:
-        a=first
-        same,any_angle=minimum(a["direct"],b["direct"])
-        sK,aK=minimum(a["from_K"],b["from_K"])
-        def bound(y,fixed):
-            lo=0.;hi=.5
-            for _ in range(57):
-                t=.5*(lo+hi)
-                if y>min(price(t,a,b,fixed),price(t,b,a,fixed)):lo=t
-                else:hi=t
-            return lo
-        rows.append(dict(time=b["clock"],full=same,rotated=any_angle,K_full=sK,K_rotated=aK,
-            identity=bound(same,True),necessary=bound(any_angle,False),
-            forecast=min(price(1.e-6,a,b),price(1.e-6,b,a))))
-    return rows
-
-def calibrate(cfg,times,X,profile,grid,label,out,beta=None):
-    chart=Canonical(cfg,**profile)
-    form=Frozen(cfg["target"])
-    rows=[];data=[];res=[]
-    for t,u in zip(grid,CubicSpline(times,X,axis=0)(grid)):
-        row=chart.observe(float(t),u,info=True)
-        rows.append(row);data.append(chart.last)
-    if beta is None:beta=form.join(data,cfg)
-    for row,fields in zip(rows,data):
-        res.append(dict(t=row["clock"],**form.inspect(fields,beta)))
-    low=relative_gate(rows)
-    all_path=out/(label+".json")
-    all_path.write_text(json.dumps(dict(physical=rows,static=res,necessary=low)))
-    log("CANONICAL_COMMON",grid=label,clocks=len(grid),maxima=max(res,key=lambda r:r["peak"]),
-        last=res[-1],scalar=max(v["scalar"] for v in res),angle=max(v["distort"] for v in res),
-        physical=max(r["focal"] for r in rows),margin=min(r["support"] for r in rows),radius=rows[0]["radius"],
-        required=max(low,key=lambda r:r["necessary"]),pointwise=max(low,key=lambda r:r["identity"]),
-        mass=max(r["density_bound"] for r in rows),
-        methods=max(r["check"] for r in rows),spin=max(r["spin"] for r in rows),velocity=max(r["scalegrad"] for r in rows),
-        corrected=max(r["corrected_error"] for r in rows),change=max(r["change"] for r in rows),sha=hashlib.sha256(all_path.read_bytes()).hexdigest())
-    return beta
-
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     cfg.update(cfg["schedule"][-1])
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     data=np.load(p,allow_pickle=False)
-    cap.sh.seeds=data["seed"]
-    X=data["X"];times=data["times"]
-    assert data["free_pole"] and int(data["mixed_factor"])==2
-    if "shape_waist" not in data:
-        X=np.column_stack([X[:,:-1],np.zeros((len(X),len(cfg["waist_terms"]))),X[:,-1]])
-    beta=calibrate(cfg,times,X,cfg["defining"],np.arange(9)/8,"fitted",out)
-    path=out/"frozen-log-metric.npz"
-    np.savez_compressed(path,field=beta,X=X,seed=cap.sh.seeds,times=times,
-        K=X[0,-1],free_pole=True,mixed_factor=2,shape_waist=True)
-    log("FROZEN_FILE",sha=hashlib.sha256(path.read_bytes()).hexdigest())
-    for label,p,grid in [("new",cfg["second_chart"],np.arange(17)/16),
-                         ("tight",cfg["third_chart"],np.array(cfg["tight_times"]))]:
-        calibrate(cfg,times,X,p,grid,label,out,beta)
+    cap.sh.seeds=data["seed"];X=data["X"];times=data["times"]
+    b=data["field"]
+    F=Frozen(cfg["target"])
+    report=[];saved={}
+    for phase,clock in enumerate(cfg["diagnostic_times"]):
+        x=CubicSpline(times,X,axis=0)(clock)
+        coeff=None
+        for i,check in enumerate(cfg["diagnostic_levels"]):
+            chart=Canonical(cfg,**check)
+            chart.reuse=coeff
+            r=chart.observe(clock,x,info=True)
+            if i==0:
+                coeff=chart.solutions
+                saved[f"radial{phase}"]=coeff[0];saved[f"angular{phase}"]=coeff[1]
+            keys=r["keys"]
+            trial=F.inspect(chart.last,b)
+            offset=lambda key:np.array(r[key])-r["direct"]
+            def maximum(key):
+                a=offset(key)
+                k=int(np.argmax(abs(a)))
+                return [float(a[k]),keys[k]]
+            row=dict(time=clock,index=i,angle=check["panels"],split=check.get("breaks",False),
+                 physical=maximum("from_K"),both=maximum("corrected"),scale_only=maximum("from_scale"),
+                 difference=float(np.max(abs(offset("corrected")-offset("from_scale")))),
+                 rotation=float(np.max(abs(offset("corrected")-offset("omit_spin_derivative")))),
+                 focal=r["focal"],peak=trial["peak"],norm=r["spin"],quad=r["flat"])
+            report.append(dict(measurement=row,chart=r,trial=trial))
+            log("COMPARISON_SAME_CHART",**row)
+            del chart
+    file=out/"equations.json";file.write_text(json.dumps(report))
+    archive=out/"charts.npz";np.savez_compressed(archive,**saved)
+    log("CONNECTION_TRIAL",report=hashlib.sha256(file.read_bytes()).hexdigest(),
+         controls=hashlib.sha256(archive.read_bytes()).hexdigest())
 if __name__=="__main__":main()
