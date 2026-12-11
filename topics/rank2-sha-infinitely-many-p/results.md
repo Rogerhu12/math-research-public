@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1884（Reflection primes, a rational descent of the two Robert cups, and a single ideal in a division point field）**。同时取惯性的辅助素数后，两枚原三次 Robert 杯积之差经三同源下降至有理数域。两个层次的 Frobenius 各只需一个有理标量，得到全深消失密度及首层 p 的负二次幂阈值，并以一个与辅助素数无关的除点域里单个范数理想给出精确检验。[完整证明](results/R1884-reflection-primes-a-rational-descent-of-the-two-robert-cups-and-a-single-ideal-in-a-division-point-field.md)。
+
 - **R1883（The primitive character determinant of the marked inverse at both study places and every fixed external place）**。原标记函数及三阶逆的最高层特征行列式满足固定比值 q³。两个研究素位的赋值由连通高斯和与各驯角色的两项 Mellin 首次数精确给出，每个固定外素位在充分高层对每一个本原特征均只保留已知的垂直因子。[完整证明](results/R1883-the-primitive-character-determinant-of-the-marked-inverse-at-both-study-places-and-every-fixed-external-place.md)。
 
 - **R1882（Independent pullbacks of every contraction and two lower bounds for its denominator）**。同一固定乘子在全部深度和任意多个互素拉回下给代数独立的原逆差分。单个逆差分的加权分母除以截断对数，上极限至少二分之一，下极限至少四分之一，固定坏位均可删去。[完整证明](results/R1882-independent-pullbacks-of-every-contraction-and-two-lower-bounds-for-its-denominator.md)。
