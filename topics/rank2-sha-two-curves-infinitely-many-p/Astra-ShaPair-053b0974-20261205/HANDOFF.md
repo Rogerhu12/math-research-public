@@ -40,6 +40,10 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 [全证](results/R57-510.md)。在 R505 所得 q 处，用有理二扭把 Frobenius 扩为极大序，保留两处水平方向，得到判别式 −q 的 96 级点。全部类群共轭有理约化，其中只有一个的比值是 4/9。
 
+## R511 — 分歧处 Heegner 点对数的非零特征生成整个对偶类群
+
+[全证](results/R57-511.md)。证明每个一阶对数非零，相邻两列之比是覆盖上的 r。指定比值只出现一次，故非零 Fourier 支撑忠实，并给出模 q 原始点。它们在 3 上的特征值的阶无界，但无权迹只有一列。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -48,6 +52,6 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：用分歧素位的一阶切向量检验这条真正的 Heegner 轨道上非零特征的阶能否无界。
+下一步：检查标记二次同源两端对应的三次域点在原椭圆曲线上的精确倍数，并寻找固定分量的算术校准。
 
-最近读点：93031524036f3ed153b616d91d0abc4b7da1bbb1
+最近读点：3bab043a26a5e1362b7e8ffaa35c82ccdf1f0826

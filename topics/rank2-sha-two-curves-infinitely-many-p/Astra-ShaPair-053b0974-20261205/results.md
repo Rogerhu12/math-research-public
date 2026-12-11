@@ -281,3 +281,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.509.** [Entire usual Sha finite for the complementary cubic factor and its normal-closure packet](results/R57-509.md). 把正中心值分量在实二次域上写成平行权二形式，验证二进超尖点条件后应用 Nekovář 定理 B(b)，得 E₃ 与 E₇₃ 在标记正规闭包 H 上秩零且整个 Ш 有限。再添 √73 后原 E219 在 H 上的通常 Selmer 群对几乎所有 p 各深度不变。
 
 - **R57.510.** [The prescribed mark occurs exactly once in an oriented fundamental Heegner orbit](results/R57-510.md). 在 R505 所得 q 处，用有理二扭把 Frobenius 扩为极大序，保留两处水平方向，得到判别式 −q 的 96 级点。全部类群共轭有理约化，其中只有一个的比值是 4/9。
+
+- **R57.511.** [A faithful Fourier support of primitive Heegner logarithms at the ramified prime](results/R57-511.md). 证明每个一阶对数非零，相邻两列之比是覆盖上的 r。指定比值只出现一次，故非零 Fourier 支撑忠实，并给出模 q 原始点。它们在 3 上的特征值的阶无界，但无权迹只有一列。
