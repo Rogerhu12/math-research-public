@@ -2,7 +2,7 @@ name: Price the entire periodic material clock by latitude area integrals
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261211-fixed-metric-cartesian-continuation-of-the-two-dimensional-open-rolling-source.json
+      - topics/visible-flex-new-mechanism/computations/20261211-nonlinear-phase-remainders-on-the-preserved-open-saddle-at-fixed-amplitude.json
 permissions:
   contents: read
   actions: read
@@ -14,10 +14,11 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_remove_the_known_first_position_before_interpolating_the_actual_fixed_saddle_between_phases.py
             /topics/visible-flex-new-mechanism/scripts/r940_continue_one_actual_rolling_saddle_metric_by_the_cartesian_gauss_equation_at_a_fixed_finite_amplitude.py
             /topics/visible-flex-new-mechanism/computations/20261211-a-two-dimensional-curvature-source-with-real-outgoing-rolling-data.json
             /topics/visible-flex-new-mechanism/scripts/r940_carry_a_two_dimensional_compact_curvature_source_through_a_real_cylindrical_rolling_port_with_nonzero_outgoing_height_and_slope.py
-            /topics/visible-flex-new-mechanism/computations/20261211-fixed-metric-cartesian-continuation-of-the-two-dimensional-open-rolling-source.json
+            /topics/visible-flex-new-mechanism/computations/20261211-nonlinear-phase-remainders-on-the-preserved-open-saddle-at-fixed-amplitude.json
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets.py
             /topics/visible-flex-new-mechanism/computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json
             /topics/visible-flex-new-mechanism/scripts/r940_carry_the_true_free_exterior_displacements_in_the_two_rolling_material_frames.py
@@ -39,6 +40,12 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_genuinely_nonround_moving_material_rim_and_its_common_straight_side.py
             /topics/visible-flex-new-mechanism/scripts/r940_build_an_asymmetric_flat_u_disk_with_a_true_open_center_and_two_signed_mark_certificates.py
             /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_explicit_convex_parallel_body_behind_two_separately_moving_planar_rim_arcs.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: fixed-metric-cartesian-rolling-saddle-continuation
+          path: prior
+          github-token: ${{ github.token }}
+          run-id: 48712141083
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -46,9 +53,9 @@ jobs:
         run: |
           python -m pip install --only-binary=:all: numpy python-flint scipy
       - name: Compute meridian areas, transport complementary angles and reprice physical positions
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_continue_one_actual_rolling_saddle_metric_by_the_cartesian_gauss_equation_at_a_fixed_finite_amplitude.py topics/visible-flex-new-mechanism/computations/20261211-fixed-metric-cartesian-continuation-of-the-two-dimensional-open-rolling-source.json topics/visible-flex-new-mechanism/computations/20261211-a-two-dimensional-curvature-source-with-real-outgoing-rolling-data.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_remove_the_known_first_position_before_interpolating_the_actual_fixed_saddle_between_phases.py topics/visible-flex-new-mechanism/computations/20261211-nonlinear-phase-remainders-on-the-preserved-open-saddle-at-fixed-amplitude.json topics/visible-flex-new-mechanism/computations/20261211-a-two-dimensional-curvature-source-with-real-outgoing-rolling-data.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json prior report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-metric-cartesian-rolling-saddle-continuation
+          name: independent-fixed-saddle-nonlinear-phase-reconstruction
           path: report/
