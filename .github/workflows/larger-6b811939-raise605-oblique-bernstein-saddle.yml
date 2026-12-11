@@ -1,0 +1,437 @@
+name: Fit both true ends of the oblique narrow-waist saddle metric
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-raise605-oblique-bernstein-saddle.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Fit both true ends of the oblique narrow-waist saddle metric ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["arc","long"]
+    env:
+      VOLT_WORD: ${{ matrix.word }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=152318986d4ddc469f4d5b1a3a9a6a3ddec88f53
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the original completed raised Cartesian controls
+        uses: actions/download-artifact@v4
+        with:
+          name: raised-open-chamber-${{ matrix.word }}-48740765595
+          run-id: 48740765595
+          repository: Rogerhu12/math-research-public
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cart
+      - name: Read the completed original two-front controls
+        uses: actions/download-artifact@v4
+        with:
+          name: raised-two-fronts-${{ matrix.word }}-48744551866
+          run-id: 48744551866
+          repository: Rogerhu12/math-research-public
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/front
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          rev=848bc9bec1d5be3cdc9501406a3f5a63adc709a8
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/physical-reference" show "$rev:.github/workflows/larger-6b811939-raise605-two-ended-chamber.yml" > previous-source.yml
+          python - <<'RESTORE'
+          import re
+          from pathlib import Path
+          import hashlib
+          s=Path('previous-source.yml').read_text()
+          mark=' '*10
+          for name,tag in [('four_turn_rim.py','TRUE_RIM'),('star_port_geometry.py','TRUE_GEOMETRY'),('raised_chamber.py','RAISED_CHAMBER_WORD')]:
+              lines=s.split(mark+'cat > '+name+" <<'"+tag+"'\n",1)[1].split('\n'+mark+tag+'\n',1)[0].splitlines()
+              if not all(x.startswith(mark) for x in lines):raise ValueError('literal indentation')
+              data=('\n'.join(x[10:] for x in lines)+'\n').encode()
+              Path(name).write_bytes(data)
+          RESTORE
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          test "$(git hash-object raised_chamber.py)" = 760abf7f966a263ed9433089eb50388e734a9ec0
+          prevrev=63ef384803b07e07be73be1da63dffcc848b3844
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$prevrev"
+          git -C "$RUNNER_TEMP/physical-reference" show "$prevrev:.github/workflows/larger-6b811939-raise605-two-geodesic-fronts.yml" > front-source.yml
+          python - <<'PREVFRONT'
+          from pathlib import Path
+          mark=' '*10
+          text=Path('front-source.yml').read_text()
+          lines=text.split(mark+"cat > two_fronts.py <<'TWO_FRONTS_WORD'\n",1)[1].split('\n'+mark+'TWO_FRONTS_WORD\n',1)[0].splitlines()
+          if not all(x.startswith(mark) for x in lines):raise ValueError('front literal indentation')
+          Path('two_fronts.py').write_bytes(('\n'.join(x[10:] for x in lines)+'\n').encode())
+          PREVFRONT
+          test "$(git hash-object two_fronts.py)" = 86708b3cac08695d71ce43795e5c0a11422b1a1b
+          cat > volterra.py <<'VOLTER_WORD'
+          """Shared semigeodesic metric, linear Codazzi transport and two framed returns on the 6.05 shoulder."""
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import minimize
+          
+          import two_fronts as prev
+          import raised_chamber as old
+          import star_port_geometry as g
+          
+          H={'arc':'ff372f1cedfd80eb9f68b22d53e94d23d33c5b9b2af87dcfdfcf875f7daff45d',
+             'fair':'85d8062e13f73d691411413bd6b2d9293cd4fd38df3f6e475417da275562761b',
+             'dense':'3b4c19b4d1317653198deb674cd5a8e57c97f0d9086b86837ad1906abe71e733',
+             'long':'c92b7bb88393ee22ce4599673164d810d6eefd20fd813eaa198b1b739bed8072'}
+          D=old.dot;norm=old.norm;unit=old.unit
+          hi=lambda x:j.maximum(x,0.)
+          CONF={'arc':(9.53,.72,.06,.08,.34),'fair':(9.65,.72,.13,-.10,-.31),
+                'dense':(9.59,.76,.035,.11,.39),'long':(9.83,.77,.18,-.13,-.28)}
+          
+          
+          def integral(f):
+              sums=j.cumsum(.5*(f[...,1:]+f[...,:-1])/(f.shape[-1]-1),axis=-1)
+              return j.concatenate([j.zeros_like(f[...,:1]),sums],axis=-1)
+          
+          
+          class Metric:
+              def __init__(self,word,old_x,front_x,nt,nq,n):
+                  self.word=word;self.Lmax,self.Amp,self.ridge,yaw0,yaw1=CONF[word]
+                  self.fr=prev.Front(word,old_x,nt,nq,n)
+                  self.nt=nt;self.nq=nq;self.n=n;self.t=self.fr.t;self.q=self.fr.q;self.u=j.arange(n+1)/n
+                  self.bs=j.asarray(old.basis(np.asarray(self.u),6));self.bt=self.fr.bt
+                  self.cs=j.asarray(np.stack([np.ones(nq)]+[fun(2*m*self.q) for m in range(1,5) for fun in (np.cos,np.sin)],axis=1));self.m=self.cs.shape[1]
+                  self.bwin=self.u**2*(1-self.u)**2*16
+                  self.rwin=self.u**3*(1-self.u)**3*64
+                  self.fd=j.asarray(old.derivmat(np.asarray(self.u)))
+                  self.nr=6*self.m;self.na=5*6*self.m
+                  L,P=self.fr.lengths(j.asarray(front_x))
+                  coeff=j.asarray(front_x[2:].reshape(self.fr.shape))
+                  ctrl=j.einsum('ti,sj,qm,dijm->dtqs',self.fr.bt,self.fr.bs,self.fr.cos,coeff)
+                  B,T,AB=self.fr.march(0,L,P,ctrl);C,S,AC=self.fr.march(1,L,P,ctrl)
+                  k=self.fr.last;i=j.minimum(j.arange(n+1),k);ii=j.minimum(n-j.arange(n+1),k)
+                  qb=self.fr.port[0][:,:,None]+self.fr.dq(B-B[:,:,:1])
+                  qc=self.fr.port[1][:,:,None]+self.fr.dq(C-C[:,:,:1])
+                  nb=unit(j.cross(qb,T));nc=unit(j.cross(qc,S));w=prev.smooth((self.u-3/8)/.25)
+                  ak=(1-w)*(D(nb,AB)/(L**2)[None,:,None])[:,:,i]-w*(D(nc,AC)/(L**2)[None,:,None])[:,:,ii]
+                  self.seed=j.asarray(np.clip(np.asarray(ak),-.95,.95))
+                  radius=(1-w)*norm(j.cross(qb,T))[:,:,i]+w*norm(j.cross(qc,S))[:,:,ii]
+                  self.rad_seed=np.asarray(radius.mean(axis=0))
+                  # The old physical states above supply seeds only. Rotate each actual
+                  # upper disk about the vertical axis and rotate its lower J-copy too.
+                  yaw=yaw0+(yaw1-yaw0)*old.cut(self.t)
+                  def yawed(arr):
+                      mats=np.zeros((nt,3,3));mats[:,2,2]=1
+                      mats[:,0,0]=mats[:,1,1]=np.cos(yaw)
+                      mats[:,0,1]=-np.sin(yaw);mats[:,1,0]=np.sin(yaw)
+                      return j.asarray(np.einsum("tij,t...j->t...i",mats,np.asarray(arr)))
+                  raw_inner=np.stack([old.saddle(t,0.,self.q) for t in self.t])
+                  self.fr.inner=yawed(raw_inner)
+                  self.fr.psip=j.ones(nq);self.fr.beta=0.;self.fr.port[1]=self.fr.inner[:,2]
+                  self.nr=4*self.m
+                  from_belt=7*nq
+                  self.fr.hard_p=self.fr.hard_p.at[:,from_belt:].set(yawed(self.fr.hard_p[:,from_belt:]))
+                  self.fr.hard_n=self.fr.hard_n.at[:,from_belt:].set(yawed(self.fr.hard_n[:,from_belt:]))
+                  # Three radial test profiles times nine real half-turn modes for the
+                  # freshly formed, r-dependent linear trace correction.
+                  rows=[]
+                  for power in range(3):
+                      shape=np.asarray(self.bwin)*(2*np.asarray(self.u)-1)**power
+                      for j0 in range(self.m):rows.append(np.asarray(self.cs[:,j0,None])*shape)
+                  self.corr=j.asarray(np.array(rows))
+                  self.val=jax.jit(self.world)
+                  self.grad=jax.jit(jax.value_and_grad(self.loss))
+          
+              def du(self,x):
+                  return j.einsum('ij,...j->...i',self.fd,x)
+          
+              def dq(self,x):
+                  ax=-2
+                  return (8*(j.roll(x,-1,axis=ax)-j.roll(x,1,axis=ax))-j.roll(x,-2,axis=ax)+j.roll(x,2,axis=ax))*(self.nq/(24*np.pi))
+          
+              def lengths(self,x):
+                  q=j.asarray(self.q)
+                  amp=.18+.02*j.tanh(x[0])
+                  phase=.12*j.tanh(x[1])
+                  z=2*q+phase
+                  return 10-amp*j.cos(z),2*amp*j.sin(z),4*amp*j.cos(z)
+          
+              def ends(self,x):
+                  O,I=self.fr.outer,self.fr.inner
+                  L,p,pp=self.lengths(x)
+                  # beta = -L', so xi=s-L(q) is a global orthogonal arclength variable.
+                  sig=-p/g.HC;c=j.sqrt(1-sig*sig)
+                  V=unit(O[:,2]);E=O[:,1]
+                  T0=c[None,:,None]*E+sig[None,:,None]*V
+                  V0=-sig[None,:,None]*E+c[None,:,None]*V
+                  N0=unit(j.cross(V0,T0))
+                  l=D(O[:,3],N0);m=D(O[:,4],N0)/g.HC;h=D(O[:,5],N0)/g.HC**2
+                  a0=c*c*l+2*sig*c*m+sig*sig*h
+                  b0=-sig*c*l+(c*c-sig*sig)*m+sig*c*h
+                  c0=sig*sig*l-2*sig*c*m+c*c*h
+                  Td=I[:,1];Vd=unit(I[:,2]);Nd=unit(j.cross(Vd,Td))
+                  ad=D(I[:,3],Nd);bd=D(I[:,4],Nd)/g.R;cd=D(I[:,5],Nd)/g.R**2
+                  r0=g.HC*c;d0=-pp/r0
+                  return (L,p,r0,d0),(T0,V0,N0,Td,Vd,Nd),(a0,b0,c0,ad,bd,cd)
+          
+              def width(self,end,cc,u):
+                  L,p,r0,d0=end;length=L/2
+                  r1=g.R;d1=-1/np.sqrt(1-g.K*g.R*g.R);b1=g.K*g.R/(1-g.K*g.R**2)**2
+                  z=j.zeros_like(L);m=1.3+z
+                  outer=j.stack([r0,r0+length*d0/5,r0+2*length*d0/5,m,m,m],axis=1)
+                  inner=j.stack([m,m,m,r1-2*length*d1/5+length**2*b1/20,r1-length*d1/5,r1+z],axis=1)
+                  from math import comb
+                  def bern(n,v):
+                      return j.stack([comb(n,i)*v**i*(1-v)**(n-i) for i in range(n+1)])
+                  def ev(coeff,v,n,der):
+                      for i in range(der):coeff=(n-i)*j.diff(coeff,axis=1)
+                      return coeff@bern(n-der,v)
+                  c=.01*j.tanh(self.cs@cc.T)
+                  qz=j.zeros((self.nq,3))
+                  side=lambda ci:j.concatenate([qz,c[:,ci:ci+2],qz],axis=1)
+                  left=u<=.5
+                  v=j.where(left,2*u,2*u-1)
+                  out=[]
+                  for k in range(3):
+                      f=ev(outer,v,5,k)+ev(side(0),v,7,k)
+                      d=ev(inner,v,5,k)+ev(side(2),v,7,k)
+                      out.append(2**k*j.where(left,f,d))
+                  return tuple(out)
+          
+              def seed_x(self):
+                  x=np.zeros(2+self.nr+self.na)
+                  at=x[2+self.nr:].reshape(5,6,self.m)
+                  for k in range(5):
+                      at[k,2,2]=.18+.06*k;at[k,4,4]=-.21+.018*k
+                  return x
+          
+              def transport(self,a,r,ru,L,p,b0,c0):
+                  adv=(self.u[None,:]-1)*p[:,None]/L[:,None]
+                  r0=r[:,0]
+                  da=self.dq(a)-adv*self.du(a)
+                  b=(r0[None,:,None]**2*b0[...,None]+L[:,None]*integral(r*da))/(r*r)
+                  db=self.dq(b)-adv*self.du(b)
+                  c=(r0[None,:,None]*c0[...,None]+integral(L[:,None]*db+ru*a))/r
+                  return b,c
+          
+              def calc(self,x):
+                  ends,frame,edge=self.ends(x)
+                  L,p,r0,d0=ends;a0,b0,c0,ad,bd,cd=edge
+                  cc=x[2:2+self.nr].reshape(4,self.m);ac=x[2+self.nr:].reshape(5,6,self.m)
+                  r,ru,ruu=self.width(ends,cc,self.u);rss=ruu/L[:,None]**2
+                  z=prev.smooth(self.u)
+                  a=(1-z)*a0[...,None]+z*ad[...,None]+self.bwin*(self.seed-.5*(a0+ad)[...,None]+j.einsum('ti,uj,qm,ijm->tqu',self.bt,self.bs,self.cs,ac))
+                  b,c=self.transport(a,r,ru,L,p,b0,c0)
+                  Z=j.zeros((len(self.corr),self.nq))
+                  bb,dd=self.transport(self.corr,r,ru,L,p,Z,Z)
+                  # The columns are exact responses of the discrete linear Volterra map
+                  # at this very common metric, including moving-arrival differentiation.
+                  M=j.concatenate([bb[:,:,-1],dd[:,:,-1]],axis=1).T
+                  rhs=j.concatenate([bd-b[:,:,-1],cd-c[:,:,-1]],axis=1)
+                  add=j.linalg.solve(M.T@M+self.ridge**2*j.eye(len(self.corr)),M.T@rhs.T).T
+                  a=a+j.einsum('tk,kqu->tqu',add,self.corr)
+                  b=b+j.einsum('tk,kqu->tqu',add,bb)
+                  c=c+j.einsum('tk,kqu->tqu',add,dd)
+                  res=a*c-b*b+rss/r
+                  return r,L,p,frame,(a,b,c),res,j.stack([b[:,:,-1]-bd,c[:,:,-1]-cd]),add
+          
+              def frame(self,side,L,frame,a,b):
+                  O=self.fr.outer if side==0 else self.fr.inner
+                  T,V,N=frame[:3] if side==0 else frame[3:]
+                  P=O[:,0];dt=(1 if side==0 else -1)*L[None,:]/self.n
+                  ab=(a[:,:,:-1]+a[:,:,1:])/2;bb=(b[:,:,:-1]+b[:,:,1:])/2
+                  if side:ab=ab[:,:,::-1];bb=bb[:,:,::-1]
+                  def advance(state,inp):
+                      x,T,V,N=state;av,bv=inp;rate=j.sqrt(av*av+bv*bv+1e-18);z=dt*rate
+                      A=(av/rate)[...,None];B=(bv/rate)[...,None]
+                      W=A*T+B*V;sn=j.sin(z)[...,None];cs=j.cos(z)[...,None]
+                      delta=(cs-1)*W+sn*N
+                      vel=T+A*((j.sinc(z/np.pi)-1)[...,None]*W+(.5*z*j.sinc(z/(2*np.pi))**2)[...,None]*N)
+                      state=(x+dt[...,None]*vel,T+A*delta,V+B*delta,cs*N-sn*W)
+                      return state,state
+                  _,ys=jax.lax.scan(advance,(P,T,V,N),(j.moveaxis(ab,2,0),j.moveaxis(bb,2,0)))
+                  def join(x,z):
+                      y=j.concatenate([x[:,:,None],j.transpose(z,(1,2,0,3))],axis=2)
+                      return y[:,:,::-1] if side else y
+                  return tuple(join(y,z) for y,z in zip((P,T,V,N),ys))
+          
+              def world(self,x):
+                  r,L,p,frame,(a,b,c),res,bc,add=self.calc(x)
+                  P,T,V,N=self.frame(0,L,frame,a,b);Q,S,W,M=self.frame(1,L,frame,a,b)
+                  w=prev.smooth((self.u-3/8)/.25)[None,None,:,None];F=(1-w)*P+w*Q
+                  U=j.einsum('ij,tqjc->tqic',self.fd,F)
+                  U=U.at[:,:,0].set(L[None,:,None]*T[:,:,0]).at[:,:,-1].set(L[None,:,None]*S[:,:,-1])
+                  X=self.fr.dq(F);X=X.at[:,:,0].set(self.fr.port[0]).at[:,:,-1].set(self.fr.port[1])
+                  Z=unit(j.cross(X,U));E=D(U,U);J=D(U,X);G=D(X,X)
+                  U2=j.einsum('ij,tqjc->tqic',self.fd,U)
+                  l=D(Z,U2);m=D(Z,self.fr.dq(U));h=D(Z,self.fr.dq(X))
+                  det=j.maximum(norm(j.cross(U,X))**2,1e-9);hh=(l*G-2*m*J+h*E)/(2*det);kk=(l*h-m*m)/det
+                  cur=j.abs(hh)+j.sqrt(j.maximum(hh*hh-kk,1e-12))
+                  d=(self.u-1)*p[:,None];uu=L[:,None];a1=(E-uu**2)/uu**2
+                  b1=((J-uu*d)/uu-d*a1)/r
+                  c1=(G-r*r-d*d-2*d*(J-uu*d)/uu+d*d*a1)/(r*r)
+                  err=j.stack([a1,b1,c1],axis=-1)
+                  seg=slice(self.n*3//8,self.n*5//8+1)
+                  seam=j.stack([P[:,:,seg]-Q[:,:,seg],T[:,:,seg]-S[:,:,seg],V[:,:,seg]-W[:,:,seg]])
+                  reachY=self.fr.closed(F,Z)
+                  integrated=L[:,None]**2*integral(integral(r*abs(res)))
+                  return F,Z,r,err,cur,seam,res,bc,add,integrated,reachY
+          
+              def loss(self,x,idx,w):
+                  F,Z,r,err,cur,seam,res,bc,add,zz,(P,A)=self.world(x)
+                  d=P[j.arange(self.nt)[:,None,None],idx]-P[:,:,None];ds=D(d,d)
+                  rr=2*old.R*j.abs(D(d,A[:,:,None]))/j.maximum(ds,1e-12)
+                  sq=lambda v:j.mean(v*v)+.012*j.max(abs(v))**2
+                  return (sq(res)+.18*sq(zz/10)+.4*sq(bc)+1.8*sq(seam)+.15*sq(err)
+                          +.025*sq(hi(cur[:,:,1:-1]-1/old.R))+.15*sq(hi(norm(F[0])-4.981))
+                          +w*sq(hi(rr-1))+.003*sq(add)+.0001*j.mean(x*x))
+          
+              def audit(self,x):
+                  F,Z,r,e,cur,seam,res,bc,add,z,pa=self.val(j.asarray(x))
+                  P,A=map(np.asarray,pa);flags=[];peaks=[]
+                  for pp,aa in zip(P,A):
+                      top=[];mx=0.
+                      for j0 in range(0,len(pp),64):
+                          d=pp[None]-pp[j0:j0+64,None];dd=np.sum(d*d,axis=-1)
+                          v=np.divide(2*old.R*abs(np.einsum('ijk,ik->ij',d,aa[j0:j0+64])),dd,out=np.zeros_like(dd),where=dd>1e-12)
+                          top.append(np.argpartition(v,-3,axis=1)[:,-3:]);mx=max(mx,float(v.max()))
+                      flags.append(np.vstack(top));peaks.append(mx)
+                  F,Z,r,e,cur,seam,res,bc,add,z=map(np.asarray,(F,Z,r,e,cur,seam,res,bc,add,z))
+                  L,p,_=map(np.asarray,self.lengths(j.asarray(x)))
+                  return j.asarray(np.stack(flags)),dict(temporal_nodes=self.t.tolist(),L=[float(L.min()),float(L.max())],
+                      outer_incidence=float(np.max(abs(p)/g.HC)),inner_incidence=0.,min_formal_width=float(r.min()),
+                      max_gauss=np.max(abs(res),axis=(1,2)).tolist(),max_integrated_bound=np.max(z,axis=(1,2)).tolist(),
+                      actual_yaw=[CONF[self.word][3],CONF[self.word][4]],
+                      port_form=np.max(abs(bc),axis=(1,2)).tolist(),seam=np.max(np.linalg.norm(seam,axis=-1),axis=(1,2,3)).tolist(),
+                      world_gram=np.max(abs(e),axis=(1,2)).tolist(),curvature=np.max(cur[:,:,1:-1],axis=(1,2)).tolist(),
+                      support=np.min(np.sum(F*Z,axis=-1),axis=(1,2)).tolist(),whole_initial_radius=float(np.linalg.norm(P[0],axis=-1).max()),
+                      all_ordered_ratio=peaks,ports=float(max(np.max(abs(F[:,:,0]-np.asarray(self.fr.outer[:,0]))),
+                          np.max(abs(F[:,:,-1]-np.asarray(self.fr.inner[:,0]))))))
+          
+              def width_audit(self,x):
+                  ends,_,_=self.ends(j.asarray(x));L,p,r0,d0=map(np.asarray,ends)
+                  u=j.linspace(0,1,129)
+                  r,ru,ruu=map(np.asarray,self.width(ends,j.asarray(x[2:2+self.nr].reshape(4,self.m)),u))
+                  from scipy.integrate import simpson
+                  upper=2*np.pi*np.mean(L*simpson(r,x=np.asarray(u),axis=-1))
+                  kd=1-g.K*g.R**2;rr=g.R
+                  hard=2*1.04*4*6.54+4*np.pi*(1-kd**1.5)/(3*g.K)
+                  return dict(actual_total_area=float(2*upper+hard),max_abs_intrinsic_K=float(np.max(abs(ruu/(L[:,None]**2*r)))),
+                              width=float(r.min()),rim_errors=[float(abs(r[:,0]-r0).max()),float(abs(ru[:,0]/L-d0).max()),
+                              float(abs(ruu[:,0]).max()),float(abs(r[:,-1]-rr).max()),float(abs(ru[:,-1]/L+1/np.sqrt(kd)).max()),
+                              float(abs(ruu[:,-1]/L**2-g.K*rr/kd**2).max())])
+          
+              def residual(self,x,idx,w):
+                  F,Z,r,err,cur,seam,res,bc,add,zz,(P,A)=self.world(x)
+                  d=P[j.arange(self.nt)[:,None,None],idx]-P[:,:,None];ds=D(d,d)
+                  rr=2*old.R*j.abs(D(d,A[:,:,None]))/j.maximum(ds,1e-12)
+                  groups=[(res,1.),(zz/r,.12),(bc,.9),(seam[0],1.2),(seam[1:],.9),
+                          (err,.7),(hi(cur[:,:,1:-1]-1/old.R),.04),(hi(norm(F[0])-4.981),.3),
+                          (hi(rr-1),w),(add,.012),(x,.002)]
+                  return j.concatenate([scale*v.reshape(-1)/np.sqrt(v.size) for v,scale in groups])
+          
+              def fit_lm(self,x,idx,it,w):
+                  from jax.scipy.sparse.linalg import cg
+                  @jax.jit
+                  def solve(v,damping):
+                      f=lambda z:self.residual(z,idx,w)
+                      val,push=jax.linearize(f,v)
+                      pull=jax.linear_transpose(push,v)
+                      rhs=-pull(val)[0]
+                      mv=lambda z:pull(push(z))[0]+damping*z
+                      step,_=cg(mv,rhs,tol=.003,maxiter=18)
+                      return j.vdot(val,val),step,j.vdot(rhs,step),j.vdot(push(step),push(step))
+                  @jax.jit
+                  def merit(v):
+                      r=self.residual(v,idx,w)
+                      return j.vdot(r,r)
+                  lam=.08;history=[]
+                  for k in range(it):
+                      loss,step,red,quad=solve(j.asarray(x),lam)
+                      step=np.asarray(step);loss=float(loss);red=float(red);quad=float(quad)
+                      if not np.all(np.isfinite(step)) or not np.isfinite(loss):raise ValueError('nonfinite actual linear solve')
+                      for tr in [1.,.5,.25,.125,.0625]:
+                          y=x+tr*step;trial=float(merit(j.asarray(y)))
+                          if np.isfinite(trial) and trial<loss:break
+                      else:
+                          lam=min(lam*5,1e5);history.append([k,0.,loss,lam]);continue
+                      rat=(loss-trial)/max(2*tr*red-tr*tr*quad,1e-15)
+                      lam=float(np.clip(lam*(.5 if rat>.65 else (3 if rat<.15 else 1.)),1e-6,1e5))
+                      x=y;history.append([k,tr,trial,lam])
+                  return x,history
+          
+          
+          def main():
+              word=os.environ['VOLT_WORD'];old.g.calibration()
+              prior=[]
+              for d,file,hashv in [('cart','raised_chamber.npz',prev.HASH[word]),('front','two_fronts.npz',H[word])]:
+                  p=Path(d)/file
+                  if hashlib.sha256(p.read_bytes()).hexdigest()!=hashv:raise ValueError('input identity '+d)
+                  with np.load(p) as f:prior.append(f['control1' if d=='cart' else 'x1'].copy())
+              rec=[];states={};x=None
+              for level,(nt,nq,n,it) in enumerate(((4,16,16,12),(5,24,24,16))):
+                  model=Metric(word,*prior,nt,nq,n)
+                  if x is None:x=model.seed_x()
+                  idx,before=model.audit(x);fits=[]
+                  print('BERN_START',json.dumps(dict(level=level,before=before,width=model.width_audit(x)),allow_nan=False),flush=True)
+                  states['start'+str(level)]=x.copy();np.savez_compressed('volterra.npz',**states)
+                  for sub,w in enumerate([.035,.1]):
+                      x,his=model.fit_lm(x,idx,it,w);fits.append(his)
+                      states['level%d_step%d'%(level,sub)]=x.copy();np.savez_compressed('volterra.npz',**states)
+                      idx,_=model.audit(x)
+                      print('BERN_FIT',json.dumps([level,sub,his],allow_nan=False),flush=True)
+                  fine=Metric(word,*prior,2*nt-1,2*nq,2*n);_,final=fine.audit(x)
+                  row=dict(level=level,before=before,fit=fits,fine=final,width=fine.width_audit(x))
+                  print('BERN_RETURN',json.dumps(row,allow_nan=False),flush=True)
+                  rec.append(row);states['level'+str(level)]=x
+                  Path('volterra.json').write_text(json.dumps(rec,allow_nan=False)+'\n')
+                  np.savez_compressed('volterra.npz',**states)
+          
+          if __name__=='__main__':
+              main()
+          VOLTER_WORD
+          test "$(git hash-object volterra.py)" = b2576369b33dd0a17a77051f261d1877d982467f
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u volterra.py
+          wc -c volterra.json volterra.npz
+          sha256sum volterra.json volterra.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raised-both-ports-bernstein-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/volterra.json
+            ${{ runner.temp }}/volterra.npz
+          retention-days: 90
