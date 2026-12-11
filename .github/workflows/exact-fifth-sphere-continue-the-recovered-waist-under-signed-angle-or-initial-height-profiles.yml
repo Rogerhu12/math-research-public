@@ -277,7 +277,13 @@ jobs:
               ends=list(Path('auxiliary').rglob('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json'))
               full=[p for p in ends if 'independent' in json.loads(p.read_text())]
               if full:
-                  if len(full)!=1:raise ValueError('ambiguous complete fiber world')
+                  complete=json.loads(full[0].read_text())
+                  if any(json.loads(p.read_text())!=complete for p in full[1:]):raise ValueError('ambiguous complete fiber world')
+                  keys=('coef','steps','world_coefficients','initial_height_controls','angular_controls','anchor_points','collar_height')
+                  for p in ends:
+                      existing=json.loads(p.read_text())
+                      if any(existing[k]!=complete[k] for k in keys):raise ValueError('different attained coefficient sets')
+                      if 'independent' not in existing:p.write_bytes(full[0].read_bytes())
                   out=Path('responses');out.mkdir(exist_ok=True);(out/full[0].name).write_bytes(full[0].read_bytes())
                   with open(os.environ['GITHUB_ENV'],'a') as env:print('FIFTH_CAP_COMPLETED_FIBER=true',file=env)
           PY
@@ -434,7 +440,29 @@ jobs:
           path: responses/initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json
           if-no-files-found: error
           retention-days: 30
+      - name: Fit the physical free-axis cap at its protected material network
+        if: env.FIFTH_CAP_MATERIAL_STAGE == 'free_axes'
+        env:
+          FIFTH_CAP_AXES_SECTION: fit
+        run: |
+          set -eu
+          program="$(cat physical-program)"
+          cd topics/visible-flex-new-mechanism/scripts
+          started=$(cat "$RUNNER_TEMP/fifth-sphere-job-start")
+          remaining=$((started + 327 * 60 - $(date +%s)))
+          test "$remaining" -gt 0
+          timeout --kill-after=5s "${remaining}s" python "$program" "$GITHUB_WORKSPACE/finite" "$GITHUB_WORKSPACE/auxiliary" "$GITHUB_WORKSPACE/responses"
+      - name: Preserve the attained free-axis coefficients and their independent construction checks
+        if: success() && env.FIFTH_CAP_MATERIAL_STAGE == 'free_axes'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: fifth-sphere-attained-axis-world-before-independent-audit-${{ github.run_id }}
+          path: responses/literal_free_axis_cap_worlds_with_their_own_changed_initial_metric.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Apply the selected physical controls and check the complete registered world
+        env:
+          FIFTH_CAP_AXES_SECTION: verify
         run: |
           set -eu
           program="$(cat physical-program)"
