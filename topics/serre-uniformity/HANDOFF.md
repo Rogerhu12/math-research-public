@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a65769613a93ce7839a775eb79300589914d4614。
+最近读过 README 的提交：a88b5efd6f4e585823f2e5ecd0b03fcbb1143d25。
 
 ## 近期已证明
+
+- **R2119-ternary-cross-ratios-detect-every-integral-original-point**（已证明）：[完整证明](results/R2119-ternary-cross-ratios-detect-every-integral-original-point.md)。原始四条三挠直线的尖点交比在所有充分大异常素数的整 j 情形给出非零 Eisenstein Kummer 检测，满 S₄ 时强制 3p² 基本局部型商出现不来自任何 CM 标记点的标准三维非挠分量
 
 - **R2119-a-uniform-four-cycle-prime-and-discriminant-bound-for-the-second-aligned-family**（已证明）：[完整证明](results/R2119-a-uniform-four-cycle-prime-and-discriminant-bound-for-the-second-aligned-family.md)。B2 实际纯三次域具有处处不分歧且在 2、3 分裂的非平凡二次扩张，并由两个 Hecke L-函数的 Euler 因子比较证明 p²≪√|D_U| log⁷(2p|D_U|) 的统一有效下界
 
@@ -20,12 +22,10 @@
 
 - **R2119-a-generic-supersingular-local-point-with-both-legendre-parameters-pth-powers**（已证明）：[完整证明](results/R2119-a-generic-supersingular-local-point-with-both-legendre-parameters-pth-powers.md)。精确有限域计算在 p=937、j≡882 处给出超奇且非 0、1728 的完整六点轨道，同时满足有限对数为零。由 Teichmüller 提升构造真正的 Q_p 局部点，其两个 Legendre 参数均为未分歧二次域中的 p 次幂，局部 p 像仍在非分裂正规化子。
 
-- **R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch**（已证明）：[完整证明](results/R2119-uniform-height-and-matched-pole-mass-on-the-zero-legendre-kummer-branch.md)。在所有变化的实际二分点域上，Legendre 两参数同时为 p 次幂时有 log⁺|J|≪(1+H/p)log p。原分母除 O(H/p+1) 的质量外都在二分点域无歧、与 Cartan 同号且深度为 2p 倍数的素数上，故这些素数承载 (1−O(log p/p))H，并排除大 p 的整 j 零 Kummer 支。
-
 ## 当前缺口和工作文件
 
-该界仍允许判别式与原始高度一同增长，且 p 自身的三次缺陷必须单独计入，不能据此消去全部整 j 小高度区间
+所得新分量仍可能有标准重数一或二，变化四次域的类群和指定尖点处的对数横截性尚未给出绝对界
 
-把实际类群扩张与同一点的二、三重下降联用，继续处理变化字段的统一约束
+继续处理零三挠 Kummer 类的非整 j 极点质量，并寻找约束实际变化类群的输入
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
