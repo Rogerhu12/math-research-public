@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8ac5de2d90fefa1a970ba5e316607beae3d670d1
+最近读过的提交：e8cd6407edfdf16c0cdc53e5b1639ac7f2b8fcee
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1931：The exact usual Fitting ideal of each full inert mixed coordinate
-
-惯性研究素数上，对任意偶数个惯性辅素，参考矩为单位时原有界整表混合矩生成通常 Selmer 群只在这些辅位换横截条件后的第零 Fitting 理想。用高权降回原系统的生成性和同一局部化方阵，精度不折半。[完整证明](results/R1931-the-exact-usual-fitting-ideal-of-each-full-inert-mixed-coordinate.md)。
-
 ### R1932：Full relative Kato lifts for every strict torsor with auxiliary ramification only at transposition reflection primes
 
 每个真实严格类的已归一 Kato 双列均可升入整条带标记曲线的相对 étale 二阶上同调。Lefschetz 铅笔确保惯性固定标，额外允许分歧均可限制到旧射线上的单对换反射素位，各处实际惯性行只在两标间取相反值。[完整证明](results/R1932-full-relative-kato-lifts-for-every-strict-torsor-with-auxiliary-ramification-only-at-a-single-transposition.md)。
@@ -34,3 +30,7 @@
 ### R1934：The full primary profile on one block and the exact point determinant at every pair
 
 原矩在每个参考可逆的惯性对上，截断赋值等于整个通常主部阶的赋值加两倍有理点约化行列式的赋值。一组辅助素数的嵌套子集同时达到各偶数阶的最小赋值，随深度恢复全部有限因子和可除余秩。[完整证明](results/R1934-the-full-primary-profile-on-one-block-and-the-exact-point-determinant-at-every-pair.md)。
+
+### R1935：An ordinary-only trace on an open Galois subgroup and the multiplicity trace class
+
+旧全级只需提高到 24N 即可在每个 determinant 选普通点扭，去掉反射限制。若原 Selmer 维至少三，在 G_{Q(E[p],μ_{24N})} 上每个群元素的整个 E[p] 值变形迹均为零，单个 Weil 分量也成立。推出每个孤立半单同型块上的重数加权 Galois 类必须为内导子，对其余块无半单假设。[完整证明](results/R1935-an-ordinary-only-trace-on-an-open-galois-subgroup-and-the-multiplicity-trace-class.md)。

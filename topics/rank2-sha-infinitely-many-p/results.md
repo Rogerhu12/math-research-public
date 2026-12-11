@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1935（An ordinary-only trace on an open Galois subgroup and the multiplicity trace class）**。旧全级只需提高到 24N 即可在每个 determinant 选普通点扭，去掉反射限制。若原 Selmer 维至少三，在 G_{Q(E[p],μ_{24N})} 上每个群元素的整个 E[p] 值变形迹均为零，单个 Weil 分量也成立。推出每个孤立半单同型块上的重数加权 Galois 类必须为内导子，对其余块无半单假设。[完整证明](results/R1935-an-ordinary-only-trace-on-an-open-galois-subgroup-and-the-multiplicity-trace-class.md)。
+
 - **R1934（The full primary profile on one block and the exact point determinant at every pair）**。原矩在每个参考可逆的惯性对上，截断赋值等于整个通常主部阶的赋值加两倍有理点约化行列式的赋值。一组辅助素数的嵌套子集同时达到各偶数阶的最小赋值，随深度恢复全部有限因子和可除余秩。[完整证明](results/R1934-the-full-primary-profile-on-one-block-and-the-exact-point-determinant-at-every-pair.md)。
 
 - **R1933（An integral convolution unit and the translated Bianchi cocycle for the entire marked central column）**。用原曲线四挠点构造增广为 (π−1)/6 的整群环单位，使同一 K 有理相关和保留各辅助 q 幂角色的整个真实中心列。完整旧标记的相关和由固定 180 层 Sczech 余循环给出，共有固定外分母，整列欧氏字长为 O(ℓ log ℓ)。[完整证明](results/R1933-an-integral-convolution-unit-and-the-translated-bianchi-cocycle-for-the-entire-marked-central-column.md)。
