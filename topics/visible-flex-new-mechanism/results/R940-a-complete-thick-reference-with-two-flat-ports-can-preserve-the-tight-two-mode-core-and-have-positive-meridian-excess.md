@@ -130,3 +130,52 @@ For each saved world let $X_i$ be its actual initial labels and $Y_i(\phi)$ thei
 | Third | 3.06606443 | .54933216 | .99504158 | .56505316 |
 
 These are floating evaluations on the actual three soft finite candidates. Their complete shape and focal defects retain the values above. The coefficients, both sets of signed weights, and both Cartesian landmark arrays are saved for directed reevaluation. The terminal phase was selected over the entire circle using the degree-seven spatial Fourier representation. This calculation supplies feasible phases and weights; it does not certify the globally optimal phase. [Physical phase and weight calculation](../scripts/r940_optimize_the_terminal_compensated_rotation_and_both_full_rigid_landmark_witnesses_of_the_returned_hu_worlds.py) · [Numerical arrays](https://github.com/Rogerhu12/math-research-public/actions/runs/48749372539), external ZIP SHA256 `1f6b9a168f2e9271154ba2fe95dab17b441990e5b987ed2adcf5754874c1a48b`.
+
+
+## The full clamped exterior rules out the required material amplitude at one ppm on this high-excess metric
+
+Consider arbitrary two realizations whose first forms are each at most $(1+\epsilon)g$, for $0\le\epsilon\le10^{-6}$. Align the two fixed exteriors once at the upper circle $R e(\theta)$, where $e(\theta)=(\cos\theta,\sin\theta,0)$ and $R=1.06$. No restriction is imposed on the two interior positions or their material registration beyond this pointwise first-form upper bound. Write $\ell(r)$ for the length of the metric meridian from the pole to radius $r$, and $L=\ell(R)$.
+
+Fix a material point of radius $r$, at angle zero after rotation of the notation. Take the two straight material paths in the horizontal parameter plane from $(r,0)$ to $(r,\pm d)$ on the rim, where $d=\sqrt{R^2-r^2}$. Their common metric length is $d+e(r)$ with
+\[
+ e(r)=\int_r^R \frac{w(s)^2 t}{\sqrt{1+w(s)^2t^2}+1}\,ds,\qquad
+ t=\sqrt{1-r^2/s^2}.
+\]
+This follows by using horizontal distance along either segment as path parameter. The integrand is nonnegative and increases with $t$, so both $e(r)$ and $d$ decrease with $r$. In the two physical worlds the material point therefore lies in the same intersection of balls centered at the two fixed rim points. Averaging their squared distance inequalities puts it in the ball centered at $(r,0,0)$ of radius
+\[
+ k(r)=\sqrt{(1+\epsilon)[d+e(r)]^2-d^2}.
+\]
+The squared radius also equals $2d e+e^2+\epsilon(d+e)^2$ and decreases with $r$.
+
+Let $P_0,P_1$ be the two poles and $b=P_1-P_0$. Each pole is within $\sqrt{1+\epsilon}L$ of every marked rim point. Averaging the squared inequalities over the whole circle gives $|b|/2\le p=\sqrt{(1+\epsilon)L^2-R^2}$. Apply the single translation $-b/2$ to the second world. At a material point write $v=X_1-X_0$ and $s=\sqrt{1+\epsilon}\ell(r)$. The meridian gives $|v-b|\le2s$, while the two rim balls give $|v|\le2k$. Since $v-b/2$ is the average of $v$ and $v-b$, the bound at every point, for this *same* global translation, is
+\[
+ |v-b/2|\le\min\{2s+p,\ 2k+p,\ s+k\}.
+\]
+Throughout the fixed exterior the bound is $p$. This argument applies to any pair of admissible caps, including motions of the pole in the vertical direction.
+
+For a directed upper calculation on the actual input use radial integration cells of width $1/4000$ through $0.539$. On each cell $[a,b]$ a common upper bound for the nonnegative normal slope is
+\[
+ \min\{0.94,\ 10^{-8}+3.4(b-0.055)_+,\ 0.24254+3.4(0.539-a)_+\}.
+\]
+Indeed the first strong segment begins above $0.055$ by the five explicit lengths above: the smoothed peak endpoint is $0.93883125$, the two endpoint levels exceed $0.0017$ and $0.2442$, and the central left radius exceeds $0.538119$. The full strong derivative is bounded by $3.4$ and the central starting normal slope is $1/\sqrt{17}$. The true weak slopes in the root boxes are below $10^{-48}$. On the central segment $w$ decreases since $X^2<1.4$ there, so $0<w\le1/4$. Its meridian excess is at most $(1/8)\int w\,dr<0.019300/8$. On the outside the cubic taper has $|w|<0.002$: its endpoint $w<0.001$ and $0.017|\nu'_R|<0.00001$ from the displayed central formula. Including all outer flat layers, $0.00242$ bounds the entire excess beyond the central left station. The same bound works for their part of $e(r)$ since its integrand increases with $t\le1$. Overcounting a short central interval has the safe sign in both upper bounds.
+
+The integer implementation uses upper Riemann bounds on these cells and the exact monotonicity of the integrand in $w^2$ and $t$. It covers all 212 radial intervals of width $1/200$ by evaluating $\ell$ at their right ends and $k$ at their left ends. Arithmetic is directed at scale $10^{15}$ with integer square roots. The common whole-surface marked displacement is at most **0.783222669129021**, with the largest bound on $[0.250,0.255]$. The surviving opposite stationary vertical-side marks have separation at least $2(R+\rho)=2.70$, hence the material amplitude ratio is **below 0.290083**. This excludes the required $0.30$ for the entire fixed high-excess radial metric and its clamped exterior, irrespective of the two exact infinitesimal modes.
+
+If the exterior labels of both worlds are each within $\eta=0.001$ of the same stationary reference, increase every rim-path distance bound by $\eta$, and use $p+2\eta$ on the exterior after the pole translation. The same integer computation gives **0.790546233190528**. The actual initial diameter is at least $2.70-2\eta$, still giving a strict exclusion. The second lobe or two independently active caps change the hypotheses and require their own full-surface estimates. [Complete integer verification](../scripts/r940_bound_all_marked_realizations_of_the_large_excess_cap_by_pole_and_tangent_rim_lenses.py).
+
+
+### Arbitrary material registration on the same physical exterior
+
+The exclusion also covers two registrations carrying the exterior disk onto the same rigidly positioned exterior surface and carrying its boundary circle onto itself. No latitude preservation is needed. Choose a separate axial rotation and, if required, vertical-plane reflection of each world to match the origin and orientation on the rim. Its angular speed differs from unit speed by less than $10^{-6}$ at one ppm, so the entire rim is within $10^{-5}$ of the common registration.
+
+Remove the three fixed lower-face height marks temporarily by vertical projection. Their supports are disjoint, their radii are $0.055$, their heights are at most $3\,10^{-6}$ and the slope is below $8(3\,10^{-6})/0.055<0.000437$. The induced squared-length factors for the projection and its inverse therefore stay between $(1+2\,10^{-7})^{-1}$ and $1+2\,10^{-7}$. In the rotational exterior metric $ds^2+h(s)^2d\theta^2$, where $s$ is meridian length measured from the top rim to the lower pole, either actual registration now has squared Lipschitz bounds $\alpha^2>0.9999987$ and $\beta^2<1.0000013$. Here $s$ is the intrinsic distance from that boundary: every path to it has length at least $s$ and the meridian attains equality. Since the map takes the exterior onto itself and the boundary onto itself, its radial coordinate satisfies $\alpha s\le S(s,\theta)\le\beta s$.
+
+Along any initial meridian, Cauchy–Schwarz and its length bound give
+\[
+ \int_0^s h(S(t))^2|\Theta'(t)|^2\,dt
+ \le \beta^2s-\int_0^s |S'(t)|^2\,dt
+ \le(\beta^2-\alpha^2)s.
+\]
+The total reference meridian length is below $3$ for both heights used here. Before the lower flat disk the horizontal radius lies between $1.06$ and $1.351$; on that flat disk it is the remaining distance to the pole. For all $t\le s$ one has $S(t)\le S(s)+4\,10^{-6}$. If the endpoint is more than $0.01$ from the lower pole, these facts give $h(S(s))/h(S(t))<1.3$. Multiplying the angular change by $h(S(s))$ and integrating gives an ambient angular displacement less than $1.3s\sqrt{\beta^2-\alpha^2}<0.0063$, in addition to the initial rim phase error. The radial displacement is less than $3\,10^{-6}$. For an endpoint within $0.01$ of the pole, both material and image points have radius below $0.01001$ and their separation is below $0.0201$, even after restoring the height marks. Thus two such worlds have aligned exterior label differences below $0.05$. The cap estimate above with rim tolerance $0.001$ remains valid, and the translated exterior price is at most $0.05+0.63190$. This proves the same strict $0.30$ exclusion under arbitrary re-registration of that whole exterior. Replacing its physical shape or changing the intrinsic metric is outside this assertion.
+
+The last hard fixed-metric continuation retained 23 finite states. Its last independent fixed spectrum is 0.19796667, the focal ratio is 1.00165403, and a true ordered upper-cap chord gave 1.00009417. The work grid's focal ratio was 0.99979908. These finite values and the all-realizations bound above have different quantifiers. [Attained fields](https://github.com/Rogerhu12/math-research-public/actions/runs/48747372318), external ZIP SHA256 `d3cbf600c1428fbdd15a184453b7498e6b2b4e031df507d07c44b792a3ffb697`.
