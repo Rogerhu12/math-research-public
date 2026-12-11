@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c4f22fd9726f1f6c5dbd5fdb215ef76c6e8dda95。
+最近已读公开根与本题 README 的提交：a7ba32293f28e928d80db5dbf475e1da56f7d92d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [中心四分之一转与内时刻双位移](results/R940-an-involutive-half-path-with-one-center-metric-has-a-strict-interior-witness-for-both-required-motions.md) 同一固定材料角内，只解半条路径并对照不变中心g；终像可全等，严格端弦余量与腰谐波给同一内时刻的双签大位移和非全等。
 
-[直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。
+[管内修复及全纬实测](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-repaired-tensor-all-latitudes-and-intrinsic-area-of-the-tube-path) 49钟腰极修正误1.764854、全纬1.090156。两网物理面积给任注册价.003438814的数值信号。已改真内盘。
 
 [四转中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#a-single-fourfold-center-and-the-actual-quarter-reflected-end) 1276元160步，三钟对同一中心误.007698、25钟.905509，焦1.249846。已分5/9/17钟接连续加密与两端二阶数据局部化。
 

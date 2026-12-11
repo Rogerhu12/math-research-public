@@ -195,3 +195,28 @@ The three-time audit uses 145 shifted angular sites per half-turn plus the two a
 The two solves take 58 and 102 accepted steps at 6,272 and 9,576 training points. The independent three-clock pointwise minimax price drops from $.473712$ to $.0199562$ to $.00524727$. The **single metric induced at the center** gives $.00769722$ on this last audit, with the worst point at $t=0$, $v=.130882$, $\phi=1.24957$. Its sampled maximum focal product is $.973798$. The positive first harmonic at the starting end is $1.26360865$, the pole determinant $1.16866842$ and the marked radius difference $.8988189752$. The resulting three-node interpolant is a quadratic in signed time in its free coefficients, before evaluating the nonlinear boundary terms.
 
 The 25-clock audit of exactly that interpolant gives $.905509$ against the center, $.327859$ with a pointwise optimized comparison, and a focal product $1.249846$. The worst pair is $1/3,5/6$. The waist remains positively turning on the time audit. The three sampled disks do not qualify. In particular, the high error extends to $v=.559926$, far beyond the immediate vicinity of the prescribed saddle curvature. We now include the interior disks in the equations and separately move the nonlinear polar and saddle accelerations to the first three radial spans from each boundary.
+
+## Actual repaired tensor, all latitudes and intrinsic area of the tube path
+
+**Numerical evidence.** Take the [certified tube through the second pair](../results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md). The second clock in this test respects exactly the original angular labels at both ends. It prescribes the normalized arclength of each full physical latitude instead of cutting off a waist displacement.
+
+For the raw map $Z_t$ let $B_t(r,\theta)$ be the increasing lift of normalized arclength from angle zero, of period $2\pi$ in the lifted sense. Write $a_t$ and $r=\rho_t(v)$ for the actual scale and radial adjustment of the tube proof. Set
+$$
+ B_t(r,\theta)=(1-t)B_0(v,\phi)+tB_1(v,\phi+\pi/2)=J.
+$$
+This gives $\theta_\phi=J_\phi/B_{t,\theta}$ and $\theta_v=(J_v-B_{t,r}\rho_t')/B_{t,\theta}$. The derivatives in the scaled material frame are
+$$
+ a_t\left(\rho_t' U+\frac{C(1-r)}L\theta_v V,\quad
+       \frac{1-r}{1-v}\theta_\phi V\right),
+ \qquad U=Z_{t,r}/L,\quad V=Z_{t,\theta}/(C(1-r)).
+$$
+The same formulas with the explicit cutoff derivatives evaluate the first clock of the tube proof. Here $B_{t,r}$ follows from the integral of the radial derivative of normalized speed, so the angle shear is included.
+
+Reproduce with [the corrected two-clock script](https://github.com/Rogerhu12/math-research-public/blob/97d226a5b9670e747741d96810a09b7c932675ef/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/97d226a5b9670e747741d96810a09b7c932675ef/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48855596902. It recovers the radial polynomials of the two physical derivatives from six interior samples per true knot span and evaluates the angular primitive by Fourier integration. The initial run 48855254703 used warped abscissae with unwarped weights in the independent area comparison. It is superseded by this corrected run. The comparison now integrates physical area directly in the original coordinates and both pulled areas separately. Archive 16559409245 SHA-256 77bd3daddbb25c8a16922d66fad7506673be7990259f3d813773679a58eb1e5c. The reports **equal-0.json** and **equal-1.json** have SHA-256 9dbbcee046cee3ad74c05b71770f66e604fe7ef9f025c8b3d8bf35e8efe6f510 and da13a54942f55705f6d832fef9eaeaf85bac5f089d9e229b9f27a17865ef7254.
+
+| Clocks | Body angles per half-turn | Radial order | Material angles | Waist cutoff peak | Full latitude peak | Largest area discrepancy |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 25 | 256 | 6 | 141 | 1.7683690 | 1.0874366 | $3.04\,10^{-10}$ |
+| 49 | 512 | 10 | 271 | 1.7648535 | 1.0901559 | $2.63\,10^{-13}$ |
+
+At the finer level the worst sampled first clock occurs at $(v,\phi,t)=(.530534,.562670,1/8)$ and the second at $(.201031,.017818,1/4)$. Both clocks have a largest sampled scale of $1.00001703207$. Both meshes give the physical area range $25.04754754389$ to $25.22040969698$ to the shown precision. If both induced tensors are within relative error $\epsilon$ of the same tensor, their two-dimensional area densities are within factors $1\pm\epsilon$ of its density. Hence the area spread divided by the sum of the extremes is a necessary lower bound even with arbitrary registration. The numerical value here is $.00343881396$. The area integration has no outward rounding. This signal calls for a change to the physical trajectory.

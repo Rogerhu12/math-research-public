@@ -528,3 +528,5 @@
 - 2026-12-11 18:59:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[四转中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#a-single-fourfold-center-and-the-actual-quarter-reflected-end) 1276元160步，三钟对同一中心误.007698、25钟.905509，焦1.249846。已分5/9/17钟接连续加密与两端二阶数据局部化。 临时工作状态已从所提交的源和真盘恢复，直接盘工作流接入实际四转中心场并检查独立时钟。
 
 - 2026-12-11 19:04:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两实端的全时管及腰极保度量](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md) 同一7.5ppm端物全程嵌入，3073265叶无余，D₀<2.989、全时管≥.299、终材签>.901894879、异像。全腰两极与共同g全时一致，内盘误仍须改。 首验漏传单元左端已补，真时空叶全闭。
+
+- 2026-12-11 19:18:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[管内修复及全纬实测](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-repaired-tensor-all-latitudes-and-intrinsic-area-of-the-tube-path) 49钟腰极修正误1.764854、全纬1.090156。两网物理面积给任注册价.003438814的数值信号。已改真内盘。 直接盘工作流接入真弧长积分及逐层实盘。
