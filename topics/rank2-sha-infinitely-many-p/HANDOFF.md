@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：afc2a6397ee86b3886ad12d439a150b5f9ce82b4
+最近读过的提交：7437aa0b140d3a5743001347f51993fc1b881e28
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1941：Degree-p dihedral hyperplanes on the original torsor and the Mordell–Weil test for the finite dual lift
-
-原周期 p 覆盖在指定次数 p 的二面体反射域有准确线系的单轨超平面，当且仅当有限对偶射线升的固定仿射直线交该域的 Mordell–Weil 像。圆分格的两个相反共轭特征分别控制原严格类与局部换标方向的点贡献，给该域通常 Sha[p] 的维数下界。[完整证明](results/R1941-degree-p-dihedral-hyperplanes-on-the-native-torsor-and-the-mordell-weil-test-for-the-finite-dual-lift.md)。
-
 ### R1942：A power saving for complete small subgroup traces and large minors after the primary projection
 
 对几乎全部分裂辅助素数，在原完整相关列上同时对每个大小不超过 X^(1/3−ε) 的子群真正求和，仍得到均匀谱隙与幂次增长的满秩子式。若 q>X^(2/3+ε) 整除 ℓ−1，该计算已在整个 q 主部商中给出幂次秩下界和原 Fourier 值的赋值上界；全二阶增广是否非零仍未解决。[完整证明](results/R1942-a-power-saving-for-complete-small-subgroup-traces-and-large-minors-after-the-primary-projection.md)。
@@ -34,3 +30,7 @@
 ### R1944：One rational three-torsion reference and the exact usual ideal at both types of study prime
 
 用已有秩零参考 y²=x³+5625 和真实 C9＋三次环类角色交叉表，去掉普通研究素数的局部异常。所有充分大研究素数、任意偶数惯辅集上，参考可逆即原矩生成通常 modified Selmer 的第零 Fitting 理想；全精度点行、全部因子与跨研究素数的同选亦成立。[完整证明](results/R1944-one-rational-three-torsion-reference-and-the-exact-usual-ideal-at-both-types-of-study-prime.md)。
+
+### R1945：Exact conductor costs and finite reduced Tate–Shafarevich groups in the study-prime anticyclotomic reflection tower
+
+固定秩零扭曲的研究素数反圆周塔中，每一反射层的真实对应 2−σ−σ⁻¹ 之核恰给原完整通常 Selmer 群。普通非异常素处的整点范数与 Cornut–Vatsal、Nekovář 的高导子消失使有限约化 Sha[p^n] 含原 p^j Sel_{p^n} 为子商，给出 2+s 条独立的增长方向。[完整证明](results/R1945-exact-conductor-rank-costs-and-finite-reduced-sha-in-the-study-prime-anticyclotomic-reflection-tower.md)。

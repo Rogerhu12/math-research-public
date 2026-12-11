@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1945（Exact conductor costs and finite reduced Tate–Shafarevich groups in the study-prime anticyclotomic reflection tower）**。固定秩零扭曲的研究素数反圆周塔中，每一反射层的真实对应 2−σ−σ⁻¹ 之核恰给原完整通常 Selmer 群。普通非异常素处的整点范数与 Cornut–Vatsal、Nekovář 的高导子消失使有限约化 Sha[p^n] 含原 p^j Sel_{p^n} 为子商，给出 2+s 条独立的增长方向。[完整证明](results/R1945-exact-conductor-rank-costs-and-finite-reduced-sha-in-the-study-prime-anticyclotomic-reflection-tower.md)。
+
 - **R1944（One rational three-torsion reference and the exact usual ideal at both types of study prime）**。用已有秩零参考 y²=x³+5625 和真实 C9＋三次环类角色交叉表，去掉普通研究素数的局部异常。所有充分大研究素数、任意偶数惯辅集上，参考可逆即原矩生成通常 modified Selmer 的第零 Fitting 理想；全精度点行、全部因子与跨研究素数的同选亦成立。[完整证明](results/R1944-one-rational-three-torsion-reference-and-the-exact-usual-ideal-at-both-types-of-study-prime.md)。
 
 - **R1943（The exact center derivation on each supersingular disc at the auxiliary prime）**。在辅助 q 的每个超奇异正式盘上，角 Kummer 变形恰是中心 A 的基变换 a↦a−∂a⊗[(q+1)/p]Y(x^(q))。给出不除 p 的除点归一化证明。系数非零时它在 A 上、乃至每个局部残余表示上均非平凡，却在遗忘 A 后由 −∂ 显式分裂。说明普通 k 值三重积 AJ 不能替代原 A 值算术迹。[完整证明](results/R1943-the-exact-center-derivation-on-each-supersingular-disc-at-the-auxiliary-prime.md)。
