@@ -37,7 +37,7 @@ jobs:
           run-id: 48822680241
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Project integrated mean curvature differences onto initial tangent metrics on R2118
+      - name: Evaluate a continuous monotone correction on the unaltered R2118 reference with geometric step bounds
         shell: bash
         run: |
           set -euo pipefail
@@ -260,210 +260,318 @@ jobs:
                       np.savez_compressed("angular_panels.npz",**saved)
           if __name__=="__main__":main()
           ANGULAR_SOURCE
-          cat > rotation_stress.py <<'STRESS_SOURCE'
-          """Angular velocity and nearly equilibrated stress on each chart of R2118."""
-          import numpy as np
-          from pathlib import Path
-          import json,math
-          from angular_panels import X,Y,U,V,wt,rx,rxx,hermite,harmonic
-          def states(t):
-              knots=[0.,.25,.75,1.]
-              k=int(t>.25)+int(t>.75);l,r=knots[k:k+2];x=(t-l)/(r-l)
-              def basis(n):return np.array([math.comb(n,i)*x**i*(1-x)**(n-i) for i in range(n+1)])
-              v=wt[k]*basis(25)
-              h=basis(24)
-              a=wt[k]*25*np.r_[-h[0],h[:-1]-h[1:],h[-1]]/(r-l)
-              c=np.stack([v/v.sum(),(a-a.sum()*v/v.sum())/v.sum()])
-              A,B=[(c@D[k].reshape(26,-1)).reshape((2,)+D.shape[2:]) for D in (U,V)]
-              A[:,-1,0]=B[:,-1,0];A[:,-1,1]=rx*B[:,-1,1];A[:,-1,2]=rx*rx*B[:,-1,2]+rxx*B[:,-1,1]
-              return A,B
-          def jet(nodes,data,z,q):
-              m=np.arange(26.)
-              def angular(a,d):
-                  return np.stack([a[:,:,i]@harmonic(q,m,i,d).T for i in range(3)],axis=-1)
-              f,df,d2=[hermite(nodes,data,z,d) for d in range(3)]
-              g=np.stack([angular(df,0),angular(f,1)],axis=2)
-              s=angular(df,1)
-              H=np.stack([angular(d2,0),s,s,angular(f,2)],axis=2)
-              return g.reshape(-1,2,3),H.reshape(-1,2,2,3)
-          def dot(a,b):return np.sum(a*b,axis=-1)
-          def left(v,M):return np.einsum('nij,njk->nik',v,M)
-          def tr(a):return a.transpose(0,2,1)
-          def each(t,nodes,data,z,q,sig,F0=None):
-              f,H=jet(nodes,data[0],z,q);g,K=jet(nodes,data[1],z,q)
-              A=f@tr(f)
-              W=np.linalg.inv(np.linalg.cholesky(A))
-              W[:,0]*=sig
-              area=np.sqrt(np.linalg.det(A))
-              if F0 is None:return A,W,area
-              A0,W0,area0=F0
-              e=W@f;Yt=W@g;n=np.cross(e[:,0],e[:,1])
-              J=np.cross(e,Yt).sum(axis=1)
-              R=tr(W)
-              u=W@(A0-A)@R
-              def covariant(a):
-                  return np.einsum('nkl,njli->njki',W,np.einsum('nik,nkjd->nijd',W,a))
-              b=covariant(H);c=covariant(K)
-              normal=np.einsum('nijk,nk->nij',b,n)
-              vel=c-np.einsum('nijk,nkl,nlm->nijm',b,tr(e),Yt)
-              dn=-normal@e
-              dJ=(np.cross(normal[...,None]*n[:,None,None,:],Yt[:,None])
-                   +np.cross(e[:,None],vel)).sum(axis=2)
-              dw=dJ-.5*(dn*dot(n,J)[:,None,None]+n[:,None]*(dot(dn,J[:,None])+dot(n[:,None],dJ))[...,None])
-              G=np.stack([dw[:,1],-dw[:,0]],axis=1)
-              T=G@tr(e);T=.5*(T+tr(T))
-              defect=G-T@e
-              rotation=np.linalg.inv(W0)
-              C=W@rotation
-              pull=tr(C)@T@C*(area/area0)[:,None,None]
-              stress=np.stack([pull[:,0,0],math.sqrt(2)*pull[:,0,1],pull[:,1,1]],axis=1)
-              def frob(A):return np.sqrt(np.sum(A**2,axis=(1,2)))
-              norm=np.linalg.norm(T,ord=2,axis=(1,2))
-              v=np.column_stack([np.sum(T*u,axis=(1,2)),norm,frob(defect),np.sum(G*e,axis=(1,2)),
-                                 np.sum(G*Yt,axis=(1,2)),frob(T),frob(u),np.sum(T*u,axis=(1,2))**2])
-              return area[:,None]*v,stress
-          def radial(nodes,k):
-              a,b=np.polynomial.legendre.leggauss(k)
-              return (nodes[:-1,None]+.5*(1+a)*np.diff(nodes)[:,None]).ravel(),(.5*b*np.diff(nodes)[:,None]).ravel()
-          def report(k,nq,times):
-              q=(np.arange(nq)+.5)*np.pi/(2*nq)
-              row=[];D=[];a0=None;M=[]
-              base=states(0.)
-              charts=[]
-              for nodes,d0,sig in zip((X,Y),base,(-1,1)):
-                  z,w=radial(nodes,k)
-                  W=np.repeat(w,nq)*8*np.pi/(2*nq)
-                  ref=each(0.,nodes,d0,z,q,sig)
-                  charts.append((nodes,z,W,sig,ref))
-              a0=np.concatenate([w*ref[2] for _,_,w,_,ref in charts])
-              for t in times:
-                  d=states(t);vec=0;vals=[]
-                  for (nodes,z,w,sig,ref),Z in zip(charts,d):
-                      v,s=each(t,nodes,Z,z,q,sig,ref)
-                      vals.append(s);vec=vec+w@v
-                  b,n,r,cal,control,nf,us,d2=vec
-                  lower=abs(b)/n/(np.sqrt((r/n)**2+abs(b)/n)+r/n+1.e-50)
-                  rec=dict(time=float(t),b=float(b),weight=float(n),raw=float(r),
-                       calibration=[float(cal),float(control)],strain_ppm=float(us*1e6/a0.sum()),
-                       projected_ppm=float(1e6*abs(b)/nf),lower=float(lower))
-                  row.append(rec);M.append(np.vstack(vals))
-                  print('ROT',k,rec,flush=True)
-              M=np.array(M);b=np.array([s['b'] for s in row])
-              ar=np.sqrt(a0)[None,:,None]
-              B=(ar*M).reshape(len(times),-1)
-              gram=B@B.T
-              vals,vec=np.linalg.eigh(gram)
-              test=np.arange(0,len(times),2)
-              adjust=[]
-              for cutoff in [1e-5,1e-8,1e-11]:
-                  gg=gram[np.ix_(test,test)]
-                  H=-np.linalg.pinv(gg,rcond=cutoff,hermitian=True)@b[test]
-                  pred=gram[:,test]@H+b
-                  perturb=np.einsum('j,jki->ki',H,M[test])
-                  adjust.append(dict(cutoff=cutoff,peak_ppm=float(1e6*np.linalg.norm(perturb,axis=1).max()),
-                           rms_ppm=float(1e6*np.sqrt((H@gg@H)/a0.sum())),res_ppm=(1e6*pred).tolist()))
-              print('ADJUST',k,adjust,flush=True)
-              return dict(k=k,nq=nq,rows=row,gram=gram.tolist(),evals=vals.tolist(),adjust=adjust)
-          if __name__=='__main__':
-              times=np.linspace(0.,1.,17)
-              rows=[]
-              for k,nq in [(1,21),(2,33)]:
-                  rows.append(report(k,nq,times))
-                  Path('stress_centres.json').write_text(json.dumps(rows,allow_nan=False))
-          STRESS_SOURCE
-          cat > cofactor_modes.py <<'ENERGY_WORD'
-          """Total mean curvature as a common metric calibration on R2118."""
+          cat > seam_sweep.py <<'SEAM_SWEEP'
+          """Fixed input, end-biased Cartesian splines and simultaneous seam samples."""
           import angular_panels as ap
           from angular_panels import *
-          from rotation_stress import radial,jet,states,tr
-          def cof(B):
-              return np.stack([B[:,1,1],-B[:,0,1],-B[:,1,0],B[:,0,0]],axis=1).reshape(-1,2,2)
-          def pair(a,b):
-              return np.sum(a*b,axis=(1,2))
-          def geometry(nodes,d,r,q,sign):
-              f,H=jet(nodes,d[0],r,q)
-              a=f@tr(f)
-              area=np.sqrt(np.linalg.det(a))
-              n=np.cross(f[:,0],f[:,1])*sign/area[:,None]
-              B=np.einsum("nijk,nk->nij",H,n)
-              return f,a,area,cof(B)/area[:,None,None]
-          def moment(times,k,nq):
-              old=states(0.);q=(np.arange(nq)+.5)*np.pi/(2*nq)
-              charts=[];fr=[];ar=[];ar0=[];pr=[];zpoints=[]
-              for nodes,d,sign in zip((X,Y),old,(-1,1)):
-                  z,w=radial(nodes,k);zpoints.append(z)
-                  w=np.repeat(w,nq)*8*np.pi/(2*nq)
-                  f,a,area,P=geometry(nodes,d,z,q,sign)
-                  charts.append((nodes,z,w,sign))
-                  fr.append(f);ar.append(a);ar0.append(area);pr.append(P)
-              f0,a0,A0,P0=[np.concatenate(v) for v in (fr,ar,ar0,pr)]
-              W=np.concatenate([w for _,_,w,_ in charts])
-              H0=pair(a0,P0)
-              x,y=zpoints
-              res=[];rows=[]
-              for t in times:
-                  data=states(t)
-                  vals=[geometry(nodes,d,z,q,sign) for (nodes,z,w,sign),d in zip(charts,data)]
-                  a=np.concatenate([a for f,a,A,P in vals])
-                  P=np.concatenate([P for f,a,A,P in vals])
-                  h2=2.*np.sum(W*(pair(a,P)-H0),dtype=np.longdouble)
-                  m=np.sum(W*pair(a0-a,P),dtype=np.longdouble)
-                  res.append([float(h2),float(m),float(h2+m)])
-                  rows.append(P-P0)
-              W0=np.linalg.inv(np.linalg.cholesky(a0))
-              # The position design supplies q/y derivatives on the cap.
-              radius=np.repeat(np.r_[np.ones(len(x)),y],nq)
-              D=np.stack(rows)
-              J=[];S=[];weighted=W*A0
-              for h in range(3):
-                  B,Q,T=ap.design(30,19,14,h,x,y,q)
-                  del B
-                  T=scale(T,radius)
-                  E=scale(Q,W0[:,0,0])
-                  F=scale(Q,W0[:,1,0])+scale(T,W0[:,1,1])
-                  hs=E.T@scale(E,weighted)+F.T@scale(F,weighted)
-                  S.append(hs)
-                  grad=2*np.einsum('snij,nj,n->nis',D,f0[:,:,h],W,optimize=True)
-                  J.append(Q.T@grad[:,0]+T.T@grad[:,1])
-                  del Q,T,E,F,grad
-              U=np.vstack(J)
-              mass=sp.block_diag(S,format='csc')
-              b=np.array(res)[:,2]
-              return np.array(res),U,mass,weighted.sum()
+          import gc
+          def space(u):
+              return u-.55*np.sin(2*np.pi*u)/(2*np.pi)
+          def knots(n,R,d=5):
+              z=space(np.linspace(0.,1.,n+1))*R
+              return BSpline(np.r_[np.zeros(d),z,np.full(d,R)],np.eye(n+d),d)
+          def points(n,r,k,off):
+              v=np.r_[0.,(np.arange(n*k)+off)/(n*k),1.]
+              return v*r if r==np.pi/2 else space(v)*r
+          ap.knots=knots;ap.points=points
+          def cost(R,p):
+              a=1.e6*np.linalg.norm(R,axis=0)
+              return float(np.mean(a**p)**(1./p))
+          def project(A,t):
+              F=A.original(t);n=A.n;z=np.zeros(n);hist=[]
+              for it,(p,reg) in enumerate([(2,1.e-9),(2,1.e-10),(4,1.e-10),(6,3.e-11),(8,1.e-11),(12,1.e-11)]):
+                  G=F+A.transform(z)
+                  R,e=result(G)
+                  mag=np.linalg.norm(R,axis=0)
+                  w=np.maximum(.02,(mag/mag.max())**(.5*p-1))
+                  H,g=A.normal(G,w)
+                  d=np.maximum(H.diagonal(),np.mean(H.diagonal())*1.e-8)**-.5
+                  P=sp.diags(d)
+                  H=(P@H@P+reg*sp.eye(n)).tocsc()
+                  fac=splu(H,permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=.0005)
+                  dz=-d*fac.solve(g*d);dF=A.transform(dz)
+                  # A second solve with the same factor addresses the quadratic term.
+                  q=dF@dF.transpose(0,2,1)
+                  W=w*w
+                  Y=2*(q@G)*W[:,None,None]
+                  gg=np.concatenate([u.T@Y[:,0,h]+v.T@Y[:,1,h] for h,(u,v) in enumerate(zip(A.dr,A.dq))])
+                  dd=-d*fac.solve(gg*d);d2=A.transform(dd)
+                  choices=[(cost(R,p),0.,0.,float(e.max()*1e6))]
+                  for a in [1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625]:
+                      for beta in (0.,1.):
+                          r,err=result(G+a*dF+beta*a*a*d2)
+                          choices.append((cost(r,p),a,beta,float(err.max()*1e6)))
+                  best,a,beta,peak=min(choices)
+                  rec=dict(it=it,p=p,reg=reg,cost0=choices[0][0],before=choices[0][-1],cost=best,step=a,beta=beta,
+                           peak=peak,du=float(np.linalg.norm(dF,axis=(1,2)).max()),dv=float(np.linalg.norm(d2,axis=(1,2)).max()))
+                  hist.append(rec);print('SWEEP',t,n,rec,flush=True);z+=a*dz+beta*a*a*dd
+                  del fac,H
+              return z,hist
           def main():
-              times=np.linspace(0.,1.,17)[1:]
-              rows=[];Wout={}
-              for k,nq in [(2,31),(4,53)]:
-                  res,U,A,area=moment(times,k,nq)
-                  report=dict(k=k,nq=nq,area=float(area),raw=res.tolist(),tests=[])
-                  print('ENERGY',k,area,res.tolist(),flush=True)
-                  V=splu(A,permc_spec='MMD_AT_PLUS_A').solve(U)
-                  gram=U.T@V
-                  for case,idx in enumerate((np.arange(1,len(times),2),np.arange(len(times)))):
-                      for j,tol in enumerate([1.e-6,1.e-10,1.e-13]):
-                          h=-np.linalg.pinv(gram[np.ix_(idx,idx)],hermitian=True,rcond=tol)@res[idx,2]
-                          z=V[:,idx]@h
-                          shifts=res[:,2]+U.T@z
-                          row=dict(mode=case,tol=tol,left=shifts.tolist(),rms=float(np.sqrt((z@(A@z))/area)))
-                          Wout['field_%d_%d_%d'%(k,case,j)]=z
-                          print('SHIFT',k,case,tol,row['rms'],np.max(abs(shifts)),np.max(abs(shifts[idx])),flush=True)
-                          report['tests'].append(row)
-                  rows.append(report)
-                  Path('energy_projection.json').write_text(json.dumps(rows,allow_nan=False))
-                  np.savez_compressed('energy_modes.npz',**Wout)
+              rows=[];saved={}
+              for j,shape in enumerate([(36,23,18),(60,38,27),(84,54,37)]):
+                  fit=Atlas(shape,3,.5)
+                  control=Atlas(shape,5,.217)
+                  for k,t in enumerate((1.,.40625)):
+                      z,h=project(fit,t)
+                      valid=control.report(t,z);base=fit.report(t,z)
+                      print('CHECKED',j,t,valid,flush=True)
+                      rows.append(dict(shape=shape,t=t,n=len(z),history=h,train=base,test=valid))
+                      saved['trial_%d_%d'%(j,k)]=z
+                      np.savez_compressed('sweep.npz',**saved)
+                      Path('sweep.json').write_text(json.dumps(rows,allow_nan=False))
+                  del fit,control
+                  gc.collect()
           if __name__=='__main__':main()
-          ENERGY_WORD
+          SEAM_SWEEP
+          cat > physical_jets.py <<'TRUE_JETS'
+          """Physical derivatives on biased angular splines, including the true pole two-jet."""
+          from angular_panels import *
+          import angular_panels as ap
+          from seam_sweep import knots,space,points
+          def radial(nx,ny,h,x,y):
+              bx=knots(nx,X[-1]);by=knots(ny,Y[-1])
+              I=np.eye(nx+ny+10);Ax=I[:nx+5];Ay=I[nx+5:]
+              L=jet(bx,0.)[[0,2] if h==2 else [1]]
+              l=len(L)
+              # Eliminate the independent derivatives at all three physical circles.
+              mid=1 if h==2 else 0
+              if h==2:
+                  Ax[0]=0
+                  Ax[2]=-L[1,1]*Ax[1]/L[1,2]
+              else:Ax[1]=Ax[0]
+              J=jet(bx,X[-1])
+              D=np.array([[1.,0,0],[0,rx,0],[0,rxx,rx**2]])
+              Ax[-3:]=np.linalg.solve(J[:,-3:],D@jet(by,Y[-1])@Ay)
+              # Independent low harmonics supply the Cartesian two-jet at the pole.
+              S=np.linalg.inv(jet(by,0.)[:,:3]);Ay[:3]=0
+              Z=np.vstack([Ax,Ay])
+              cols=np.flatnonzero(np.max(abs(Z),axis=0)>0)
+              Z=Z[:,cols]
+              pol=[(1,1)] if h<2 else [(0,0),(2,0),(2,2)]
+              R=np.zeros((len(Z),len(pol)))
+              for j,(a,m) in enumerate(pol):R[nx+5:nx+8,j]=S[:,a]*Y[-1]**(-a)
+              assert np.max(abs(L@Z[:nx+5]))<1e-8
+              assert np.max(abs(J@Z[:nx+5]-D@jet(by,Y[-1])@Z[nx+5:]))<1e-8
+              ret=[]
+              for d in range(3):
+                  M=sp.block_diag([bx(x,d),by(y,d)],format='csr')
+                  ret.append((M@Z,M@R))
+              return ret,pol
+          def angular(n,q,h):
+              delta=np.pi/(2*n)
+              B=BSpline(np.arange(-5,n+6)*delta,np.eye(n+5),5)
+              left=-1 if h==1 else 1;right=-1 if h==0 else 1
+              P=np.zeros((n+5,n+1))
+              for i in range(n+5):
+                  j=i-2
+                  if j<0:P[i,-j]=left
+                  elif j>n:P[i,2*n-j]=right
+                  else:P[i,j]=1
+              P=P[:,int(left==-1):n+1-int(right==-1)]
+              return [B(q,d)@P for d in (0,1,2)]
+          
+          def tr(A):
+              return A.transpose(0,2,1)
+          def pjets(x,y,q,t):
+              fields=state(t)
+              order=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]
+              mats=[]
+              for nodes,r,a in zip((X,Y),(x,y),fields):
+                  jet=np.stack([hermite(nodes,a,r,d) for d in range(3)])
+                  m=np.arange(26.)
+                  def part(k,d,e):return jet[d,:,:,k]@harmonic(q,m,k,e).T
+                  rows=[np.stack([part(k,d,e) for k in range(3)],axis=-1) for d,e in order]
+                  if nodes is Y and y[0]==0.:
+                      rows[2][0]=rows[4][0]
+                      rows[4][0]=.5*np.stack([part(k,2,1)[0] for k in range(3)],axis=-1)
+                      rows[5][0]=rows[3][0]+.5*np.stack([part(k,2,2)[0] for k in range(3)],axis=-1)
+                  mats.append(np.stack(rows,axis=2))
+              return np.concatenate(mats,axis=0)
+          def fjet(shape,coords,t,z):
+              nx,ny,nq=shape
+              x,y,q=coords
+              G=pjets(x,y,q,t);j=0
+              for h in range(3):
+                  R,pol=radial(nx,ny,h,x,y)
+                  A=angular(nq,q,h)
+                  n=R[0][0].shape[1];m=A[0].shape[1]
+                  Z=z[j:j+n*m].reshape(n,m)
+                  j+=n*m;u=z[j:j+len(pol)];j+=len(pol)
+                  def value(d,e):
+                      a,p=R[d]
+                      v=harmonic(q,np.array([m for g,m in pol]),h,e)
+                      return (a@Z)@A[e].T+(p*u)@v.T
+                  b=[value(d,e) for d,e in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]]
+                  if y[0]==0.:
+                      k=len(x)
+                      b[2][k]=b[4][k]
+                      b[4][k]=.5*value(2,1)[k]
+                      b[5][k]=b[3][k]+.5*value(2,2)[k]
+                  G[:,:,:,h]+=np.stack(b,axis=-1)
+              assert j==len(z)
+              return G
+          def facts(coords,G):
+              x,y,q=coords;P=G.reshape(-1,6,3)
+              D=P[:,1:3]
+              v=np.cross(D[:,0],D[:,1])
+              area=np.linalg.norm(v,axis=-1)
+              n=v/area[:,None]
+              N=np.einsum('nij,nj->ni',P[:,[3,4,4,5]],n).reshape(-1,2,2)
+              W=np.linalg.inv(np.linalg.cholesky(D@tr(D)))
+              B=W@N@tr(W)
+              p=np.max(abs(np.linalg.eigvalsh(B)),axis=1)
+              s=np.sum(P[:,0]*n,axis=1)
+              s[:len(x)*len(q)]*=-1
+              p0=np.linalg.norm(P[:,0],axis=1)
+              def sample(yv,c):
+                  i,j=divmod(c,len(q))
+                  return [float(yv[c]),'U' if i<len(x) else 'V',float(np.r_[x,y][i]),float(q[j])]
+              return dict(kappa=sample(p,int(p.argmax())),support=sample(s,int(s.argmin())),
+                          radius=sample(p0,int(p0.argmax())),waist=float(np.linalg.norm(G[0,0,0])))
+          TRUE_JETS
+          cat > controlled_peak.py <<'MONOTONE_GUARD'
+          """Analytic step bound for a fixed-metric film. Numerical suprema on two grids."""
+          from physical_jets import *
+          import gc
+          KMAX=3.0239;DMAX=.005;PMAX=.00009
+          def norm(B):
+              return np.sqrt(np.sum(B*B,axis=tuple(range(1,B.ndim))))
+          def op(B):
+              return np.max(abs(np.linalg.eigvalsh(B)),axis=1)
+          def flatten(B):
+              return np.stack([B[:,0,0],np.sqrt(2.)*B[:,0,1],B[:,1,1]],axis=0)
+          def sharp(A):
+              return np.linalg.inv(np.linalg.cholesky(A@tr(A)))
+          def geometry(positions,current,delta):
+              P0,P,Q=[z.reshape(-1,6,3) for z in (positions,current,delta)]
+              F0=P0[:,1:3];F=P[:,1:3];dF=Q[:,1:3]
+              W0=sharp(F0);W=sharp(F);E=W@F;n=np.cross(E[:,0],E[:,1])
+              def derivative(M):
+                  H=M[:,[3,4,4,5]].reshape(-1,2,2,3)
+                  return np.einsum("nki,nlj,niju->nklu",W,W,H,optimize=True)
+              H=derivative(P)
+              G=derivative(Q)
+              h=np.einsum("nijk,nk->nij",H,n)
+              D=W@dF
+              Hess=G-np.einsum("nijk,nlk,nlu->niju",H,E,D,optimize=True)
+              curv=op(h)
+              def restrict(f,g):
+                  good=g.min()>0
+                  return float(.995/max(1.e-100,np.max(f/g))) if good else 0.
+              m=restrict(norm(Q[:,0]),PMAX-norm(P[:,0]-P0[:,0]))
+              d=restrict(norm(W0@dF),DMAX-norm(W0@(F-F0)))
+              a=restrict(norm(Hess)+2*KMAX*norm(D),KMAX-curv)
+              return [m,d,a]
+          def spectral(F,dF):
+              R=F@tr(F)-np.eye(2);L=F@tr(dF)+dF@tr(F);Q=dF@tr(dF)
+              p2=op(Q)
+              def valid(x):
+                  return (op(R+x*L)+x*x*p2).max()<=1.e-6
+              if valid(1.):return 1.
+              a,b=0.,1.
+              for i in range(34):
+                  c=(a+b)*.5
+                  if valid(c):a=c
+                  else:b=c
+              return a
+          def major(F,dF,p):
+              r,l,q=[1.e6*flatten(v) for v in (F@tr(F)-np.eye(2),F@tr(dF)+dF@tr(F),dF@tr(dF))]
+              rr,ll,qq=[np.sum(a*a,axis=0) for a in (r,l,q)]
+              b=2*np.sum(r*l,axis=0)
+              c=ll+2*np.sqrt(rr*qq)
+              d=2*np.sqrt(ll*qq)
+              def diff(a):
+                  value=rr+.04**2+a*(b+a*(c+a*(d+a*qq)))
+                  slope=b+a*(2*c+a*(3*d+4*a*qq))
+                  return np.sum(value**(p//2-1)*slope)
+              if diff(1.)<=0:return 1.
+              a,b1=0.,1.
+              for i in range(45):
+                  c1=(a+b1)*.5
+                  if diff(c1)<0:a=c1
+                  else:b1=c1
+              return a
+          def off_grid(shape,t,z):
+              x,y,q=[points(n,r,5,.411) for n,r in zip(shape,(X[-1],Y[-1],np.pi/2.))]
+              coords=x,y,q
+              alljets=fjet(shape,coords,t,z)
+              d=alljets[:,:,1:3].reshape(-1,2,3).copy()
+              d[:,1]/=np.repeat(np.r_[np.ones(len(x)),np.where(y==0.,1.,y)],len(q))[:,None]
+              W=sharp(frame(0.,x,y,q))
+              _,e=result(W@d)
+              _,u=result(W@frame(t,x,y,q))
+              i,j=divmod(int(e.argmax()),len(q))
+              return dict(raw=float(1.e6*u.max()),peak=float(1.e6*e.max()),rms=float(1.e6*np.mean(e*e)**.5),
+                  where=['U' if i<len(x) else 'V',float(np.r_[x,y][i]),float(q[j])],geometry=facts(coords,alljets))
+          def solve_guard(shape,fit,check,t):
+              n=fit.n;z=np.zeros(n);hist=[]
+              F=fit.original(t);D=check.original(t)
+              raw=pjets(*check.coords,t)
+              for it,reg in enumerate((2.e-8,1.e-9,1.e-10,1.e-11)):
+                  p=8
+                  G=F+fit.transform(z)
+                  R,_=result(G)
+                  w=(np.sum((1.e6*R)**2,axis=0)+.04**2)**(p/4-.5)
+                  w/=np.max(w)
+                  H,g=fit.normal(G,w)
+                  d=np.maximum(H.diagonal(),np.mean(H.diagonal())*1.e-8)**-.5
+                  B=sp.diags(d)
+                  H=(B@H@B+reg*sp.eye(n)).tocsc()
+                  fac=splu(H,permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=.0005)
+                  dz=-d*fac.solve(g*d)
+                  del H,fac
+                  geom=fjet(shape,check.coords,t,z)
+                  delta=fjet(shape,check.coords,t,dz)-raw
+                  limits=geometry(raw,geom,delta)
+                  alpha=major(G,fit.transform(dz),p)
+                  upper=spectral(D+check.transform(z),check.transform(dz))
+                  step=min([alpha,upper]+limits)
+                  z+=step*dz
+                  val=check.report(t,z)
+                  row=dict(major=alpha,spectral=upper,geometry=limits,step=step,val=val)
+                  print('GUARD',n,t,it,step,limits,alpha,upper,val['last'],flush=True);hist.append(row)
+              stats=check.report(t,z)
+              pos=fjet(shape,check.coords,t,z)
+              actual=facts(check.coords,pos)
+              x,y,q=check.coords
+              d=pos[:,:,1:3].reshape(-1,2,3).copy()
+              sc=np.r_[np.ones(len(x)),np.where(y==0.,1.,y)]
+              d[:,1]/=np.repeat(sc,len(q))[:,None]
+              v,p,b=check.W
+              d[:,1]=(d[:,1]-d[:,0]*p[:,None])*b[:,None]
+              d[:,0]*=v[:,None]
+              control=float(np.max(abs(d-D-check.transform(z))))
+              cross=off_grid(shape,t,z)
+              print('TRUE',n,t,control,stats,cross,flush=True)
+              return z,dict(shape=shape,n=n,t=t,history=hist,cross=cross,control=control,original=facts(check.coords,raw),physical=actual,fit=fit.report(t,z),test=stats)
+          def main():
+              reports=[];saved={}
+              times=(1.,.40625,.25,.5,.75)
+              for j,shape in enumerate([(34,21,16),(54,35,23),(76,49,32)]):
+                  fit=Atlas(shape,3,.5)
+                  check=Atlas(shape,4,.241)
+                  for i,t in enumerate(times):
+                      z,row=solve_guard(shape,fit,check,t)
+                      reports.append(row);saved["z_%d_%d"%(j,i)]=z
+                      Path("guard.json").write_text(json.dumps(reports,allow_nan=False))
+                      np.savez_compressed("guard.npz",**saved)
+                  del fit,check
+                  gc.collect()
+          if __name__=="__main__":main()
+          MONOTONE_GUARD
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u cofactor_modes.py
-          sha256sum angular_panels.py rotation_stress.py cofactor_modes.py energy_projection.json energy_modes.npz
+          python -u controlled_peak.py
+          sha256sum angular_panels.py seam_sweep.py physical_jets.py controlled_peak.py guard.json guard.npz
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-155
+          name: spatial-meridians-156
           path: |
             ${{ runner.temp }}/angular_panels.py
-            ${{ runner.temp }}/rotation_stress.py
-            ${{ runner.temp }}/cofactor_modes.py
-            ${{ runner.temp }}/energy_projection.json
-            ${{ runner.temp }}/energy_modes.npz
+            ${{ runner.temp }}/seam_sweep.py
+            ${{ runner.temp }}/physical_jets.py
+            ${{ runner.temp }}/controlled_peak.py
+            ${{ runner.temp }}/guard.json
+            ${{ runner.temp }}/guard.npz
