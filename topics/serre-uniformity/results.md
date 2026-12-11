@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-sylow-two-component-of-the-real-marking-and-the-two-ordinary-disks-at-primes-one-modulo-four**](results/R2119-the-sylow-two-component-of-the-real-marking-and-the-two-ordinary-disks-at-primes-one-modulo-four.md) 已证明。对 p≡1 mod 4、J 为二进单位且分母为平方的原点，选取实路径的一端后，实际标记在颜色群的 Sylow 二分量上必等于相应 CM 标记。若 2 在颜色群中为偶阶（含 p≡5 mod 8 全部情形），或满足文中奇阶部分的反演及大小条件，则 J<1728 当且仅当 J≡1 mod 4。证明保留特征二群环中根的重数。
+
 - [**R2119-the-two-ordinary-disks-determine-the-real-type-for-every-prime-three-modulo-four**](results/R2119-the-two-ordinary-disks-determine-the-real-type-for-every-prime-three-modulo-four.md) 已证明。对所有 p≡3 mod 4、J 为二进单位且分母为平方的原点，J<1728 当且仅当 J≡1 mod 4。特别充分大 p 的奇整点满足 |J|≡3 mod 4。用随 p 选取的跳点计数证明符号自相关绝无周期 7，再用判别式 −28 的有理 CM 点处理另一圆盘。
 
 - [**R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products**](results/R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products.md) 已证明。对 p≡19,27,31,47 mod 56，原分母为平方且 J≡1 mod 4 时，无条件排除 J>1728。特别充分大 p 的此类整点必有 J<0。比较 −7 的 CM 点，证明正实尖点分支会强迫圆分单位符号的自相关以 7 为周期，与显式区间计数矛盾。另有乘法阶推广，s 为素数时确定负型的两种可能实标记。
