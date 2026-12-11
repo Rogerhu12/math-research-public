@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a53d804030bdcec10f1fc5966966e841c994e565。
+最近读过 README 的提交：cf4fe31e52f17e9a6dd3798b6deb83523fd2397d。
 
 ## 近期已证明
+
+- [**R2119-an-unramified-heisenberg-extension-forced-by-an-actual-divided-b2-trace**](results/R2119-an-unramified-heisenberg-extension-forced-by-an-actual-divided-b2-trace.md) 已证明。整 B2、v₃(u)=0、3∥p+1 时，至少一个实际 primitive 三下降类给 F=M∛(2ξ) 上处处非歧三次扩张，且完全分裂 F/M 的全部歧素。该特定 genus character 提升出 M 上 Heisenberg 阶27非歧层，并强制实际纯三次 U=Q∛(2ξ) 的3类群非零。
 
 - [**R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group**](results/R2119-exact-local-isogeny-selmer-conditions-and-the-moving-ray-class-group.md) 已证明。实际 fundamental cuspidal p 同源的局部常值核条件恰为 conductor≤e_v，双核恰为 U_e。全局两侧 Selmer 精确等于射线类群字符与同一 p 单位映射的核，p 不分歧时普通 S 类群项完全保留。无惯性不变量的实际 Galois 类型在 p 处局部 p 次幂。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-rational-thirds-of-the-two-actual-cubic-hecke-traces**](results/R2119-exact-rational-thirds-of-the-two-actual-cubic-hecke-traces.md) 已证明。B2 且 3∥p+1 时，两条真实三次特征迹在指定有理 Mordell 曲线上均为 6 倍点。各自唯一的三进形式群三分之一点为有理偶点，并精确相加等于原细块。这给同一个原轨道实现的两条对角三次及确定的下降类乘积。
 
-- **R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order**（已证明）：[完整证明](results/R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order.md)。B2 的每个真实三次细块在所有允许 p、全部高度和两种 v₃u 情况下都位于 A₁ 的无挠三进形式群，并且 Kummer 值非零。因此每块无限阶，3∥p+1 时至少一条指定有理 Mordell 特征迹无限阶，全部旧整高度例外和挠点候选已消去。
-
 ## 当前缺口和工作文件
 
-局部精确化本身不能消去普通 p 类群。需控制实际 Mordell–Weil 像在高阶下降中的位置，或给实际域族的统一全局约束。
+强制3类群存在与变二标记域的 p 类群并不矛盾。需同一实际点的更高下降或统一类数、单位高度约束，不能据此宣称绝对素数上界。
 
-继续由同点下降强制的非歧类域与高阶 Selmer 条件寻求整体排除，并保持真实极点总质量缺口。
+继续把实际高阶下降与同源 Selmer 像结合，同时处理共同商的整点比较及真实极点支。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
