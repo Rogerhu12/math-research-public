@@ -108,7 +108,7 @@
       "slabs": 16
     }
   ],
-  "continuation": "Release eight common arclength curvature coefficients in the true Cartesian map including its prescribed normal acceleration. Retain the same first-mode physical motion and price the actual endpoint difference and waist curvature. Solve the whole sphere with the full Cartesian Gram, both radial scales and the physical tube tests.",
+  "continuation": "Release eight common arclength curvature coefficients in the true Cartesian map including its prescribed normal acceleration. Retain the same first-mode physical motion and price the actual endpoint difference and waist curvature. Solve the whole sphere with the full Cartesian Gram, both radial scales and the physical tube tests. Use the waist Hermite term without radial reversal, test all first and second physical jets at displaced waist coefficients before fitting.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
