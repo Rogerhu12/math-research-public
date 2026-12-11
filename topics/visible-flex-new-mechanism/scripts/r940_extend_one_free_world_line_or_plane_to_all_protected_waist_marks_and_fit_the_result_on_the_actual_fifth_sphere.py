@@ -1250,12 +1250,26 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         print('NEW FREE INITIAL BALL AND ACTUAL SPATIAL AXIS CAP',name,factor,measured['gram'],measured['focus'],measured['contact'],measured['network_peak'],measured['energy_peak'],flush=True)
 
 
+    if axis_section=='fit':
+        cached=[json.loads(p.read_text()) for p in auxiliary.rglob(path.name)]
+        cached=[q for q in cached if q.get('completed_spatial_fit') and q.get('world_input_fingerprint')==identity]
+        if cached:
+            if any(q['new_free_initial_worlds']!=cached[0]['new_free_initial_worlds'] for q in cached):
+                raise ValueError('multiple attained spatial caps have different saved coefficients')
+            report.clear();report.update(cached[0]);save();return
     if axis_section=='verify':
-        prior=json.loads(path.read_text())
+        if not path.exists():
+            items=[json.loads(p.read_text()) for p in auxiliary.rglob(path.name)]
+            items=[q for q in items if q.get('completed_spatial_fit') and q.get('world_input_fingerprint')==identity]
+            if not items or any(q.get('new_free_initial_worlds')!=items[0].get('new_free_initial_worlds') for q in items):
+                raise ValueError('no unambiguous stored physical cap with the selected full coefficients')
+            prior=items[0]
+        else:prior=json.loads(path.read_text())
         if prior.get('world_input_fingerprint')!=identity or not prior.get('completed_spatial_fit'):
             raise ValueError('the stored spatial fit belongs to a different physical input or is incomplete')
         report.clear();report.update(prior)
-        if 'selected_new_world' not in report:return
+        if 'selected_new_world' not in report or report.get('independent_new_world') is not None:
+            save();return
         found=[q for q in candidates if q[0]==report['parent'] and np.array_equal(q[3],report['selected_radial_coefficients'])]
         if len(found)!=1:raise ValueError('missing attained parent of the spatial cap')
         label,body,pole,raw0=found[0]
@@ -1281,7 +1295,7 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         report['candidates'].append(dict(name=label,complete_registered_grid_gram_focal_cylinder=p.tolist()))
         save()
     chosen=int(np.argmin(costs));label,body,pole,raw0=candidates[chosen]
-    report.update(parent=label,selected_radial_coefficients=raw0.tolist(),
+    report.update(parent=label,selected_radial_coefficients=raw0.tolist(),parent_radial_coefficients_nonzero=bool(np.any(raw0)),
                   parent_axis_definition=modes.get(label) if label in ('line','plane') else None)
     save()
     z0=common(body,0.,*xy.T)[0];T0=z0[:,1:3];iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
