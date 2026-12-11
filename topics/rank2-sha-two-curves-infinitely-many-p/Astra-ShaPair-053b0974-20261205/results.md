@@ -429,3 +429,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.583.** [Simultaneous copying of finite arrays with independent logs and vanishing full moments](results/R57-583.md). 给定有限旧表、任意充分大 q 和任意深度 b，在正密度新素元上同时逐项复制两行，可指定所有复制下标模 q^b 的对数，并令两个完整一次矩都为零。旧表可选成两行部分和均有满阶 q^b。
 
 - **R57.584.** [A single ordinary modular product on squares, including the full prime-power towers](results/R57-584.md). 全部相容分母都有精确倒数公式。以 n² 为分母时符号恒正，只用 W 的虚部作普通整数指数，在模 N(n)² 的乘法群内作一次乘积即可。只取 n 为素元也精确保留原通常主部半长的最小亏量及全部大素数支撑。
+
+- **R57.585.** [The entire product using determinant partners and the separation of large representatives](results/R57-585.md). 整行乘积的平方等于一组新分母的加权乘积，同一分数的两个互素分量取相同的倒数权。只用行列式换分母时每个连通分支至多含一个到格点距离大于 1/√(8d) 的顶点。覆盖正比例整行需至少 X^(1−o(1)) 个多项式大小的不同分母。
