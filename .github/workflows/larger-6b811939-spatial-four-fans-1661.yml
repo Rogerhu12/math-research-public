@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Solve genuine positive product caps coupled through the original two arms
+      - name: Attach the central product cap through both arms with the ruling clearance angle
         shell: bash
         run: |
           set -euo pipefail
@@ -134,16 +134,90 @@ jobs:
               np.savez_compressed('product_cap.npz',rows=rows,selected=idx,ok=ok,**raw)
           if __name__=='__main__':main()
           PRODUCT_CAP
+          cat > cap_angles.py <<'CAP_ANGLES'
+          """A prescribed continuous choice of first plateau and belt clearance arc."""
+          from product_cap import cap
+          import numpy as np,json
+          from numpy import sin,cos,arccos,sqrt,where,pi,maximum,minimum,hypot
+          from scipy.stats import qmc
+          def probe(rows,u,s):
+              D,Q,L,g,a,m,f=rows.T
+              w=1.004/Q;q=u*Q
+              h=sqrt(1-q*q);c=1/sqrt(1+q*q);S=.5*arccos(-q*q)
+              ax=D/2-c*S;C=h*(w+q*c*S);Cs=h*(w-q*c*S)
+              A=ax+q*C/h;Y=ax-q*Cs/h;B=ax-q*C/h;p=ax+q*Cs/h
+              la=g**(.5*(1-u))
+              U,X,Z,alpha=cap(a,m,g,la)
+              # Long arm. Insert a plateau of fixed positive length f.
+              psi=arccos(-q)
+              b=L-U-f-psi+alpha
+              cb=(A-X-f*cos(alpha)+sin(alpha))/b
+              beta=arccos(np.clip(cb,-1,1))
+              top=C+Z+f*sin(alpha)+cos(alpha)+b*sin(beta)
+              Mx=X+f*cos(alpha)-sin(alpha);Hx=C+b*sin(beta)
+              # Short arc has apex at least psi_s+q so its core rise exceeds C-Cs.
+              P=arccos(q);T=P+q
+              _,X1,Z1,h1=cap(a,m,g,g/la)
+              G=L-U+h1+P
+              F=Y+2*sin(P)-X1+sin(h1)
+              def shot(j):
+                  r=maximum(j,T);d=G-2*r
+                  t=(F-2*sin(r)-d*cos(j))/maximum(1e-13,cos(h1)-cos(j))
+                  v=Cs+2*(cos(P)-cos(r))
+                  H=v+Z1+cos(h1)+t*sin(h1)+(d-t)*sin(j)
+                  return H,t,d-t,r,X1+t*cos(h1)-sin(h1),v
+              l=h1+.0001;v=minimum(pi-.012,G/2-.0001)
+              for k in range(39):
+                  j=.5*(l+v);H,t,e,r,N,V=shot(j)
+                  l,v=where(H>top,j,l),where(H>top,v,j)
+              Hy=V+e*sin(j)
+              good=(B>.03)&(abs(H-top)<2e-8)&(beta>alpha+.006)&(beta<psi-.004)&(b>.01)&(t>.0006)&(e>.0015)&(N>.001)&(Mx>.001)&(r-j<1.5)&(j>h1+.01)&(beta<pi/2-.01)
+              # Upper boxes of the core before the product cap is intersected.
+              Mbox=Mx;Nbox=N
+              W=maximum(Nbox,maximum(Y,Y+2*(h-sin(r))))
+              D0=maximum(2*hypot(A,W),sqrt(2*(A+W)**2+4*C*C))
+              D0=maximum(D0,sqrt(2*(Mbox+W)**2+4*(top-1)**2))
+              D0=maximum(D0,sqrt((A+W)**2+(W+Mbox)**2+(top-1+C)**2))
+              if u==1:
+                  # Sufficient box bound and a weaker control using s in [0,1].
+                  rough=sqrt(2*(N+Mx)**2+4*(top-1)**2)
+                  tight=maximum(2*hypot(A,B),hypot(A+N,hypot(B+Mx,C+top-1)))
+                  good &= (tight<7.994)&(rough<7.994)&(D0<s)
+              return good,dict(H=top,x=Mx,y=N,beta=beta,j=j,alpha=alpha,h=h1,b=b,t=t,e=e,r=r,V=V,C=C,Hx=Hx,Hy=Hy,Y=Y,B=B,D0=D0)
+          if __name__=='__main__':
+              u=qmc.Sobol(7,scramble=True,seed=1993).random_base2(16)
+              r=np.stack((4.3+1.45*u[:,0],.58+.16*u[:,1],5.67+.75*u[:,2],10**(-4.1+3.95*u[:,3]),.08+.54*u[:,4],.0015+.045*u[:,5]**2,.001+.25*u[:,6]**2),axis=1)
+              z=r.copy();z[:,:3]=[5.09,.67,6.14]
+              rows=np.concatenate([z,r])
+              good,full=probe(rows,1,20.)
+              ix=np.where(good)[0];avail=ix.copy()
+              print("START",len(ix),int(good[:len(r)].sum()),flush=True)
+              for j in range(80):
+                  if len(ix)==0:break
+                  ok,data=probe(rows[ix],j/80,20.)
+                  ix=ix[ok]
+                  if j%10==0 or j==79:print('STEP',j,len(ix),flush=True)
+              ans={}
+              for name,id in [('old',ix[ix<len(r)]),('new',ix[ix>=len(r)]),('safe',ix[full['D0'][ix]<7.995])]:
+                  if len(id)==0:continue
+                  for rank,sc in enumerate([rows[id,3]*sin(rows[id,4])**2,rows[id,3]*sin(rows[id,4])**2*(8.03-minimum(8.02,full['D0'][id])),-full['D0'][id]]):
+                      k=id[sc.argmax()]
+                      ans[name+str(rank)]=dict(k=int(k),line=rows[k].tolist(),end={f:float(t[k]) for f,t in full.items()})
+                      print(name,rank,json.dumps(ans[name+str(rank)]),flush=True)
+              json.dump(ans,open('cap_angles.json','w'))
+              np.savez_compressed('cap_angles.npz',idx=ix,ava=avail,rows=rows,**full)
+          CAP_ANGLES
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u product_cap.py | tee product_cap_trace.txt
-          sha256sum product_cap.py product_cap_trace.txt product_cap.json product_cap.npz
+          python -u cap_angles.py | tee cap_angles_trace.txt
+          sha256sum product_cap.py cap_angles.py cap_angles_trace.txt cap_angles.json cap_angles.npz
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-135
+          name: spatial-meridians-136
           path: |
             ${{ runner.temp }}/product_cap.py
-            ${{ runner.temp }}/product_cap_trace.txt
-            ${{ runner.temp }}/product_cap.json
-            ${{ runner.temp }}/product_cap.npz
+            ${{ runner.temp }}/cap_angles.py
+            ${{ runner.temp }}/cap_angles_trace.txt
+            ${{ runner.temp }}/cap_angles.json
+            ${{ runner.temp }}/cap_angles.npz
