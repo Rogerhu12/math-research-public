@@ -1,4 +1,4 @@
-name: Clamp both physical rim frames with independent meridian radius and steering on the full closed film
+name: Develop two material annuli from a middle latitude with all three true metric entries prescribed
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [1]
+        part: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -59,8 +59,12 @@ jobs:
               pathlib.Path(path).write_text(code)
           for key,name in [("acb9874458fdee9d2e79605c3490d8e454288b2d","spherical_cartan_shoulder.py"),("89d2193f2aeae805862ca54424edb1f24d4ead3b","compensated_meridian.py"),("4dc5f92c958b29c1fade317d8fec18e011c6dedb","broad_physical_potential.py")]:
               pathlib.Path(name).write_text(json.loads(fetch(key))[name])
-          held=json.loads(fetch("d758779c756649296f0b911248ab7aa54edec3a7"))
-          pathlib.Path("clamped_spin_radius.py").write_text(held["clamped_spin_radius.py"])
+          packet=json.loads(fetch("119f2ab72c740801dc330bac665125f2f09b9cba"))
+          base=json.loads(fetch(packet["previous"]))["clamped_spin_radius.py"].split("\n")
+          for lo,hi,added in reversed(packet["edits"]):
+              base[lo:hi]=added
+          pathlib.Path("clamped_spin_radius.py").write_text("\n".join(base))
+          pathlib.Path("middle_physical_latitude.py").write_text(packet["middle_physical_latitude.py"])
           prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
           pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
@@ -112,7 +116,7 @@ jobs:
               src=src.replace(original,revised,1)
           Path('mobile_rim_shoulders.py').write_text(src)
           PY_RESTORE
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
       - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
@@ -122,6 +126,7 @@ jobs:
           import os
           word=int(os.environ["SECTION"])
           items.append([16523015471,10932,"8da7929f059891fa6b805679765d904496b7efa2b000491ec9c043339077db3a","positive-first","mobile-physical-rims"])
+          items.append([16525499543,10574,"d5dd3f61280ceaf6526af66f25ce715622c577c6cffe8f880beda003de974a22","prior-closed","clamped-spin-and-radius"])
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -136,7 +141,7 @@ jobs:
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","clamped_spin_radius.py"])
+          p=subprocess.Popen(["python","middle_physical_latitude.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -145,8 +150,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: clamped-spin-radius-real-rims-${{ matrix.part }}
+          name: middle-physical-whole-segment-${{ matrix.part }}
           path: |
-            clamped-spin-and-radius.json
-            clamped-spin-and-radius.npz
+            middle-physical-latitude.json
+            middle-physical-latitude.npz
           retention-days: 30
