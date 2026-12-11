@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1856（Detecting moving Hecke polynomials on one prescribed solvable Frobenius class）**。对有界次数的移动 Hecke 多项式，最高匹配的非复乘谱分量在指定可解 Frobenius 类内给正比例素指标命中。[完整证明](results/R1856-detecting-moving-hecke-polynomials-on-one-prescribed-solvable-frobenius-class.md)。
+
 - **R1855（Fixed prime tests and the Hecke spectrum of two weight-three square classes）**。在指定进度可同时使固定谱的辅助 Hecke 作用可逆，并用预先固定的有限组素指标检测完整权三级数。[完整证明](results/R1855-fixed-prime-tests-and-the-hecke-spectrum-of-two-weight-three-square-classes.md)。
 
 - **R1854（All unary residues in fixed level, weight three through p plus two）**。固定层上保留所有一元剩余类，非零平方类的原级数或同时消失或逐类非零，最后一权有精确的导数修正。[完整证明](results/R1854-all-unary-residues-in-fixed-level-weight-three-through-p-plus-two.md)。
