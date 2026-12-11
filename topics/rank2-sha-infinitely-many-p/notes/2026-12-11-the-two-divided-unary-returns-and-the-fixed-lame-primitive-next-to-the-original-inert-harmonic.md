@@ -81,7 +81,12 @@ For a proof let \(D=B^2\partial,\ w=\partial B/B,\ V=u/16,\ n=-1/2\). For \(L=l^
 \]
 where the underline denotes falling factorial. In fact the recurrence on the left is
 \(U_{r+1}=\partial U_r-r(n-r)VU_{r-1}\).
-On differentiating the right, \(\partial w=V-w^2\) gives exactly \(r(n-r)VU_{r-1}\) from the \(V\)-terms. Differentiating the remaining factors gives the two Pascal contributions with multipliers \(n-1-j-(r-j)=n-1-r\) and \(1\). This proves (5). At \(T\) only \(j=r\) survives. The last assertion of (4) follows from (2) at the special point.
+On differentiating the right, \(\partial w=V-w^2\) gives exactly \(r(n-r)VU_{r-1}\) from the \(V\)-terms. For the other terms with \(0\le j\le r\), remove the common falling factorial \((n-1-j)_{\underline{r-j}}\). The two contributions add by
+\[
+ \binom rj(n-1-r-j)+\binom r{j-1}(n-j)
+   =\binom{r+1}j(n-1-r),
+\]
+using \(j\binom rj=(r+1-j)\binom r{j-1}\). The new top derivative has coefficient one. This proves (5). At \(T\) only \(j=r\) survives. The last assertion of (4) follows from (2) at the special point.
 
 In particular \(H(T)/\eta^{2p+4}(T)\) modulo \(p\) equals
 \[
