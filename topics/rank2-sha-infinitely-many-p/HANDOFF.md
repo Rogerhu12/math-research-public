@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d2fcc9114669ebcc456e0ade18c6ecb70456d1f6
+最近读过的提交：cce34e6c3b330c4031bdf576bdd497e92b47519b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R2123：The exact elliptic Weil–Châtelet kernel of each twisted theta cover
-
-对任一深度及扭曲，普通定向覆盖或惯性全覆盖的函数域在椭圆 Weil–Châtelet 群的 p 主部上杀掉的恰为原定向类的 CM 倍数。推广到任意亏格二底曲线与同一算术 deck 模的一切无分歧盖，每条至多主化一个方向；消去高层危险子群所需的最少条数恰为原通常主部的可除余秩。[完整证明](results/R2123-the-exact-elliptic-weil-chatelet-kernel-of-each-twisted-theta-cover.md)。
-
 ### R2124：The whole ordinary derivative on any single good disk of the fixed elliptic curve
 
 固定椭圆曲线上任一好盘以无损精度读原普通一导。一般盘心的平移系数模 p^j 在整个曲线上延拓为常数，固定代数参数给原函数各项的精确分母。原 Brandt 表的三次旋转使实际输入落入有理直线上的固定三奇点一阶微分算子。[完整证明](results/R2124-the-whole-ordinary-derivative-on-any-single-good-disk-of-the-fixed-elliptic-curve.md)。
@@ -36,3 +32,7 @@
 ### R2125：What every cyclic étale cover of every genus-two base can principalize on the inverse CM curve
 
 对任意亏格二底曲线、任意算术 deck 角色以及任意 p 幂次数的几何循环无分歧盖，惯性 p 的整个反 CM 曲线 Weil–Châtelet 主部均单射；分裂 p 的核至多一条循环 CM 线。故普通危险子群的最少曲线条数在允许所有此类循环盖后仍恰为原可除余秩。[完整证明](results/R2125-what-every-cyclic-etale-cover-of-every-genus-two-base-can-principalize-on-the-inverse-cm-curve.md)。
+
+### R2126：Horizontal rigidity of algebraic differential readings and the independent logarithms in the actual ordinary shell
+
+以普遍向量扩张刻画所有固定代数微分留数的代数线性关系，证明它们与普通研究素数无关；允许变动的 Lattès 迹、同源和平移。原普通有限阶段壳的真实单位支撑上，有幂次多个系数在代数数上仍独立于全部代数微分读数。固定有理函数比较一处非零即给相对密度一，有限级近似仍不足以确立原极限的这种比较。[完整证明](results/R2126-horizontal-rigidity-of-algebraic-differential-readings-and-the-independent-logarithms-in-the-actual-ordinary-shell.md)。
