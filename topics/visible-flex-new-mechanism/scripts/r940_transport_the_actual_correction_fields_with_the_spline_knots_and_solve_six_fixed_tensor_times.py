@@ -27,7 +27,7 @@ class Whole(Grid):
         if t not in cache:cache[t]=Rim(cfg,t)
         r=self.rim=cache[t]
         self.n=len(y)*len(idx);self.jac=jac;self.t=t;self.y=y;self.ix=idx
-        self.cfg=dict(cfg,metric=1.,excess=0.)
+        self.cfg=dict(cfg,metric=1.,excess=0.,initial=t==0.)
         # idx marks the *same* material longitude in each placement.
         shifted=(idx+round(t*n/4))%n
         if abs(t*n/4-round(t*n/4))>1.e-10:raise ValueError("off the actual label grid")
