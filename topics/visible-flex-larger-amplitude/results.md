@@ -229,3 +229,5 @@
 - [R2241](results/R2241-certified-fine-sphere-curvature-on-19801-of-20736-material-roots.md) proves both principal curvatures below 3.0229 on 19,801 complete material space–time roots of the fixed fine sphere, with 935 roots remaining.
 
 - [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) proves full-time curvature below 3.0229 and reach at least .3308, greater than a tenth of the locked fine sphere's initial diameter.
+
+- [R2044](results/R2044-developing-the-fixed-repaired-Dirichlet-disks-in-physical-space.md) With the seven repaired Dirichlet traces held fixed, the refined cap equations peak at 1.21e−5 to 3.53e−5 and direct 96-panel physical Gram readbacks at 14.7 to 30.6 ppm. The measured capacity ratios remain below .976.
