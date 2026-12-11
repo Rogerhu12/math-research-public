@@ -413,3 +413,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1739. An exact two-mode potential transformation produces four sampled curvature-compatible macro endpoint pairs for the free rotation-field reconstruction.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1743. A polar period correction produces actual closed positions from the three-component rotation fields, with all four fine-grid fixed-metric searches retaining errors above tolerance.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1782. Two finite azimuthal slope traces force a circle even for unrestricted elevation. The six full normalized-direction fits miss the meridional and curvature targets.

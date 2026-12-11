@@ -330,3 +330,5 @@
 - [R1739](results/R1739-preserving-two-low-modes-while-changing-the-closed-reference.md) preserves both low modes under an even radial perturbation and selects four actual endpoint pairs passing the sampled material, curvature and elliptic-sign tests.
 
 - [R1743](results/R1743-integrated-three-component-rotation-fields-on-the-deformed-spheres.md) reconstructs complete Cartesian spheres from genuinely three-component moving rotations and measures all three metric rows for the four selected physical inputs.
+
+- [R1782](results/R1782-first-varying-radius-jet-at-a-normalized-waist.md) The first varying transverse radius jet excludes noncircular waists from normalized tangent designs with only two finite slope traces. A moving simple complex normalization zero is also impossible. Six full inverse designs have final sampled spectral errors above .01845 and curvature products above ten.
