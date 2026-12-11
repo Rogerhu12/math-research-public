@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a956d9cbfe766943d96f6523810772671d060623
+最近读过的提交：b92da74005c00da37e3ec9649ba1ce859594e1bd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -20,10 +20,6 @@
 
 ## 新增数学结论
 
-### R2002：One residual scalar for the complete self-CM derivatives and the rank-one companion
-
-解析下界证明 B:y²=x³+2025 的秩一及 Sha 有限。自 CM 完整导数 βᵣ 必为唯一 cₚ∈Fp 乘固定 CM 数与两有理点的交替式，其行精确读取 P₁、P₂ 及 B 点 (−9,36) 在 r 的约化。即使 p 分裂，非零系数也在两支均为单位。cₚ 非零等价于完整 A 一因子或完整 B 二因子系统非零。[完整证明](results/R2002-one-residual-scalar-for-the-complete-self-cm-derivatives-and-the-rank-one-companion.md)。
-
 ### R2003：Repeated inert derivatives, the exact old-prime correction and strict rank bounds
 
 自 CM 轨道同一惰素各阶二项式导数的真实下降及奇异值含前一阶惟一 p 分点修正。以重复总数 e 计，严格 A 空间维数 ≥2e+1 杀 B，≥2e+2 杀 A，若 Q 在支撑各处严格则 ≥2e 即杀 A。另 cₚ=0 强迫每个 bᵣ=0 处 A 纯二次导数消失，此处一个非零已足以证目标 Sha[p]=0。[完整证明](results/R2003-repeated-inert-derivatives-the-exact-old-prime-correction-and-strict-rank-bounds.md)。
@@ -31,3 +27,7 @@
 ### R2004：An integral global Selmer lift of the single anticyclotomic theta coordinate of the coefficient-225 curve
 
 原 E225 单 theta 坐标在整个反圆周 Iwasawa 代数上有唯一整全局紧 Selmer 提升。固定平滑的 Robert 类被同一坐标整除，所得类的底层按原有向高度精确读出一导，其非零等价于该研究素数的整个通常主部有限。[完整证明](results/R2004-an-integral-global-selmer-lift-of-the-single-anticyclotomic-theta-coordinate-of-the-coefficient-225-curve.md)。
+
+### R2005：The unique local coefficients of the rank-one companion and the leading repeated inert derivative
+
+在惰辅助 r 的反圆特征各阶截断上，秩一伴曲线 Q 的每个严格提升都有下一阶有限提升，其 r 处第一项 qⱼ 唯一。若此前各项全零，则原 A 的第 j+1 个完整二项导数精确等于同一 ξcₚ 乘 (−1)ʲλ^{j mod 2} 及 qⱼ 的有理行交替式。复共轭两端符号相合，未另证 cₚ 非零。[完整证明](results/R2005-the-unique-local-coefficients-of-the-rank-one-companion-and-the-leading-repeated-inert-derivative.md)。

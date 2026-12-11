@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2005（The unique local coefficients of the rank-one companion and the leading repeated inert derivative）**。在惰辅助 r 的反圆特征各阶截断上，秩一伴曲线 Q 的每个严格提升都有下一阶有限提升，其 r 处第一项 qⱼ 唯一。若此前各项全零，则原 A 的第 j+1 个完整二项导数精确等于同一 ξcₚ 乘 (−1)ʲλ^{j mod 2} 及 qⱼ 的有理行交替式。复共轭两端符号相合，未另证 cₚ 非零。[完整证明](results/R2005-the-unique-local-coefficients-of-the-rank-one-companion-and-the-leading-repeated-inert-derivative.md)。
+
 - **R2004（An integral global Selmer lift of the single anticyclotomic theta coordinate of the coefficient-225 curve）**。原 E225 单 theta 坐标在整个反圆周 Iwasawa 代数上有唯一整全局紧 Selmer 提升。固定平滑的 Robert 类被同一坐标整除，所得类的底层按原有向高度精确读出一导，其非零等价于该研究素数的整个通常主部有限。[完整证明](results/R2004-an-integral-global-selmer-lift-of-the-single-anticyclotomic-theta-coordinate-of-the-coefficient-225-curve.md)。
 
 - **R2003（Repeated inert derivatives, the exact old-prime correction and strict rank bounds）**。自 CM 轨道同一惰素各阶二项式导数的真实下降及奇异值含前一阶惟一 p 分点修正。以重复总数 e 计，严格 A 空间维数 ≥2e+1 杀 B，≥2e+2 杀 A，若 Q 在支撑各处严格则 ≥2e 即杀 A。另 cₚ=0 强迫每个 bᵣ=0 处 A 纯二次导数消失，此处一个非零已足以证目标 Sha[p]=0。[完整证明](results/R2003-repeated-inert-derivatives-the-exact-old-prime-correction-and-strict-rank-bounds.md)。
