@@ -485,6 +485,22 @@ if request.get("check_lang_identity") is True:
     checked.check_returncode()
     save_latest_revision("lang-identity-check", head, when)
 
+# Check the complete Jacobi symbols only inside this Actions job.
+if request.get("check_jacobi_lang") is True:
+    head, when = pull()
+    check_path = TOPIC / "scripts/check_jacobi_lang.py"
+    tracked = git("cat-file", "-t", "HEAD:" + str(check_path.relative_to(ROOT))).stdout.strip()
+    if tracked != "blob" or check_path.is_symlink():
+        raise ValueError("expected the tracked Jacobi and Lang check")
+    checked = subprocess.run(["python3", str(check_path)], cwd=ROOT, text=True,
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             timeout=600)
+    print("JACOBI_LANG_VERIFICATION_BEGIN", flush=True)
+    print(checked.stdout, flush=True)
+    print("JACOBI_LANG_VERIFICATION_END", flush=True)
+    checked.check_returncode()
+    save_latest_revision("jacobi-lang-check", head, when)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
