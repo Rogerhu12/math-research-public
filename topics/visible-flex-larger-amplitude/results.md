@@ -267,3 +267,5 @@
 - [R2056](results/R2056-the-curvature-penalty-on-the-physical-two-jet-annulus.md) reduces the seven measured clamped shoulder curvature peaks to 3.120–3.148 on a refined grid. The complete relative Gram peaks rise to 13.86–16.65%, and each candidate still exceeds its curvature budget.
 
 - [R2060](results/R2060-projected-turning-and-conormal-recovery-on-the-repaired-polar-rim.md) certifies positive projected turning on the whole repaired rim over eight time slabs. On the concave elliptic branch the physical turning determines its conormal derivative, and matching that scalar and the height gives the entire physical two-jet.
+
+- [R2064](results/R2064-exact-physical-caps-on-the-first-and-last-portions-of-the-prescribed-repair.md) proves that the full changed boundary heights admit exact time-smooth embedded $C^2$ caps on positive time intervals entering both ends of the repair window. The caps approach the old branches with every time derivative. Their conormal changes with both signs at the extrema of the prescribed height correction.
