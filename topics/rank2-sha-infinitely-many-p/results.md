@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1955（Three unramified torus periods on one ordinary form of weight $p+1$ detecting the ramified quadratic moment）**。固定秩二曲线389a1的首个分歧反圆周层由同一普通权p+1新形式的整圈无有限分歧Hecke角色周期恢复。整有限差分逐阶还原全部p个原系数模p，特别是三角周期的二阶差给原通常Sha主部有限的充分判据。[完整证明](results/R1955-three-unramified-torus-periods-on-one-ordinary-form-of-weight-p-plus-one-detecting-the-ramified-quadratic-moment.md)。
+
 - **R1954（The tame Mordell–Weil pairing as the first variation of one elliptic Frobenius determinant）**。同一固定四次曲线在全部有限扩域上的完整 Mellin 和，给出带分母与边界修正的驯 Mordell–Weil 配对。全部特征多项式的整群环关系与真实自相关给出参考列的明确模秩下界。[完整证明](results/R1954-the-tame-mordell-weil-pairing-as-the-first-variation-of-one-elliptic-frobenius-determinant.md)。
 
 - **R1953（Exchange symmetry, Fricke parity, and the exact test on isolated residual blocks）**。严格求出角循环的交换符号与Fricke稳定旧层的迹反对称，并证明隔离A-free残余单块上全迹零迫C/M_r对角零。进一步纯局部证明char0 cuspidal ρ|B不可约，故Hom(St,Endρ)=0，原角循环同一辅素type严格消失，双辅须两处均跨type。模p角映射恰由projective Perm的连接同构Hom(Aug,Endρbar)=H¹(G,Endρbar)产生，保留真正整同余/导出数据，未把无equiv lift或generic L非零冒充原迹。[完整证明](results/R1953-exchange-symmetry-fricke-parity-and-the-exact-test-on-isolated-residual-blocks.md)。

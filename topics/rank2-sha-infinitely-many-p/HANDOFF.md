@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f93d00052badfbd149eaba0d356779897de5277e
+最近读过的提交：2f59edb09d47dbfe0ddb33e0414abb2dc8a42c19
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1951：A common integral marked moment for a power-sized product of study primes at the same split conductor
-
-同一完整标记二次矩在正比例分裂导子处同时承受指数为 δ(b−a) 以下的研究素数乘积。另有正比例导子含 p>X^{3/5} 的真 Frobenius 传递一次商；固定参考在两取向和所有研究位均为单位。[完整证明](results/R1951-a-common-integral-marked-moment-for-a-power-sized-product-of-study-primes-at-the-same-split-conductor.md)。
-
 ### R1952：The ramified anticyclotomic quadratic moment of the fixed curve of conductor 389
 
 对正密度普通研究素数，在随p分歧的虚二次域上把固定389a的真首野二次矩写为固定Brandt行的加法邻坐标二次迹，保留各理想类的真实偏移。用Lei–Neamțu预印本的一向主猜想整除，任一层精度下非零即可证明原曲线整个通常Sha的p主部有限。[完整证明](results/R1952-the-ramified-anticyclotomic-quadratic-moment-of-the-fixed-curve-of-conductor-389.md)。
@@ -34,3 +30,7 @@
 ### R1954：The tame Mordell–Weil pairing as the first variation of one elliptic Frobenius determinant
 
 同一固定四次曲线在全部有限扩域上的完整 Mellin 和，给出带分母与边界修正的驯 Mordell–Weil 配对。全部特征多项式的整群环关系与真实自相关给出参考列的明确模秩下界。[完整证明](results/R1954-the-tame-mordell-weil-pairing-as-the-first-variation-of-one-elliptic-frobenius-determinant.md)。
+
+### R1955：Three unramified torus periods on one ordinary form of weight $p+1$ detecting the ramified quadratic moment
+
+固定秩二曲线389a1的首个分歧反圆周层由同一普通权p+1新形式的整圈无有限分歧Hecke角色周期恢复。整有限差分逐阶还原全部p个原系数模p，特别是三角周期的二阶差给原通常Sha主部有限的充分判据。[完整证明](results/R1955-three-unramified-torus-periods-on-one-ordinary-form-of-weight-p-plus-one-detecting-the-ramified-quadratic-moment.md)。
