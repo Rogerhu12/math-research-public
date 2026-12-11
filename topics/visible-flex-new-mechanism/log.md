@@ -530,3 +530,5 @@
 - [真42步闭球任配准误差严格大于0.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)。不钉任何标，整域面积协方差轨道W₁>.07128279；即使任取共同g及反向/保向登记，.0037也迫W₁<.0652100。原整族双积分、全管和双宏仍真；继续改实体，不单调旧材钟。
 
 - 2026-12-11 20:00:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[旋转比较实算](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#the-actual-mixed-tensor-and-two-free-radial-coefficients) 放开逐径两个对数并改真实端物，126步三矩阵误.053059，17钟焦.988365，首端已取峰。
+
+- 2026-12-11 20:07:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [对角反射半路径](results/R940-an-oblique-reflection-half-path-retains-anisotropy-and-can-exchange-extreme-waist-radii.md) 镜向可交换任意两腰标，中心可留斜一谐波和非脐极。任一末段腰谐波在变时，两个明定内时至少一个兼得两项位移。 直接盘工作流接入已知十九盘的对角反射支。
