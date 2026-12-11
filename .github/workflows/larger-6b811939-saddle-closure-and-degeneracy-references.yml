@@ -1,0 +1,78 @@
+name: Larger compare prior saddle closures and curvature transmission results
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-saddle-closure-and-degeneracy-references.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      COMPARE_READERS: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "4"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=d9d25799fa46bdc4802a5dc71c4d99108a16818a
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 6ca87415936647a893e6ea85735f96498077e27f
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Index the original saddle closures, mixed transmission arguments and matching source names."""
+          import json,pathlib,os,subprocess
+          os.chdir(os.environ["RUNNER_TEMP"]+"/readout-repo")
+          p="topics/visible-flex-larger-amplitude/"
+          def git(*a):return subprocess.check_output(["git",*a])
+          names=["R1495-two-enneper-caps-on-one-embedded-macroscopic-movie.md","R1496-reach-and-equal-mirror-meridians-for-enneper-caps.md","R958-the-closed-characteristic-parallel-transmits-the-fixed-cap-for-all-C2-exact-immersions.md","R1238-a-nonaxisymmetric-static-isometric-sphere-with-rotational-metric-needs-infinitely-many-angular-frequencies-in-its-second-fundamental-form.md","R961-a-mirror-symmetric-closed-donor-and-a-full-third-order-deformation-on-one-endpoint-metric.md","R959-a-positive-closed-ruled-band-donor-cancelling-the-entire-second-order-characteristic-function.md","R1680-two-shared-meridian-controls-for-independent-phases.md"]
+          for f in names:
+              print("READ_SIZE",int(git("cat-file","-s","origin/main:"+p+"results/"+f)),f)
+          tree=git("rev-parse","origin/main:"+p[:-1]).decode().strip()
+          z=json.loads(subprocess.check_output(["gh","api","repos/Rogerhu12/math-research-public/git/trees/"+tree+"?recursive=1"]))
+          assert not z["truncated"]
+          for row in z["tree"]:
+              name=row["path"]
+              if row["type"]=="blob" and any(t in name.lower() for t in ("enneper","r1495","r1496","r1497","r1498","r1499","r1500")):print("MATCH",row["size"],name)
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: numpy==2.2.6
+
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-saddle-closure-and-degeneracy-references-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
