@@ -419,3 +419,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.578.** [An integral function of a Gaussian fraction and its exact distribution](results/R57-578.md). 循环数组延拓为只依赖约分后高斯分数的整值函数 W。在每个相容的分裂素元 π 上，π 倍映射的原像和为 π 的共轭乘 W(x) 加符号乘 πW(x/π̄)−符号乘 W(πx/π̄)，含重复素因子。用有限平坦核的迹整除清全部变动分母。
 
 - **R57.579.** [Both integral distributions of the same ordinary tower and all finite log moments](results/R57-579.md). 在 π 与 π̄ 的两个系数位置各得一个整测度。对原两行，模 p^(k−1) 的主单位对数矩等于相应测度的一阶导数乘显式单位。模 (p−1)/4 的一次矩则完全由第一层通过二阶递推给出。
+
+- **R57.580.** [The ordinary tower of the Gaussian integer array detects the usual primary at the tower prime](results/R57-580.md). 用共轭 Fourier 变换和偶数导子指数的有限阶 Katz 插值，证明两个整测度的阶都等于 R398 的原消失半阶。原 p 主部有限等价于某层模 p^(k−1) 的主单位一次矩非零，两个位置同精度；有限时其阶沿塔无界。
