@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：43a74fc312c58f9069ca649b3436e4a1129c39c6
+最近读过的提交：9e911c973cebd5a9acd9290ab9c0465466bf002e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2067：A positive Euler polynomial for the unweighted wild mean and aggregate angular separation
-
-全本原未加权均值在每一奇层 $n\ge10000\log\log p$ 介于 $\exp(\pm 10\sqrt{\log p})$，三组真实归一分布的两两重叠 $O(1/\sqrt{\log\log p})$。用单向截断 Euler 多项式及其 Möbius 倒数证正下界，在大素数的一、二阶检验上合并全部误差，免去短核秩界。[完整证明](results/R2067-a-positive-euler-polynomial-for-the-unweighted-wild-mean-and-aggregate-angular-separation.md)。
 
 ### R2068：Positive primitive CM central values at a fixed absolute depth in every sufficiently large inert tower
 
@@ -50,3 +46,7 @@
 ### R2074：The ordinary tangent as the norm logarithm of one fixed weight-two form at its marked CM point
 
 在固定旧射线的普通分裂素数上，原导数等于同一固定权二 theta 形式全部范数单位 Fourier 指数的谱对数在指定 CM 标记的值，比例为明确单位。两变量正整数全表由两个原 Hermite 系数和分别归属的两个 Euler 因子严格分离；实际 5625 参考在完整权盘上是单位，故两个固定权二形式的范数微分比保留原受限测度商的全部权导。[完整证明](results/R2074-the-ordinary-tangent-as-the-norm-logarithm-of-one-fixed-weight-two-form-at-its-marked-cm-point.md)。
+
+### R2075：The entire ordinary quotient on the Serre–Tate disk of two fixed weight-two forms and its primitive horizontal CM sums
+
+两个固定权二形式的实际 Serre–Tate 展开分别给有界整测度，5625 参考增广为单位。它们的范数单位推前之商在完整 Iwasawa 盘严格等于原物理商，所有本原有限角色由同一 p^{b+1} 导子准规范 CM 点的整标记加权值给出，公共 Gauss 和及分母精确消去。[完整证明](results/R2075-the-entire-ordinary-quotient-on-the-serre-tate-disk-of-two-fixed-weight-two-forms-and-its-primitive-horizontal-cm-sums.md)。
