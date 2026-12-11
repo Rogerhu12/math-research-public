@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-which-integral-cm-divisors-detect-the-binary-cuspidal-class",
+  "summary": "对任意三次原域，全部整数标准 CM 除子的二标记单位值均受同一个普通类数因子控制。非零 D 检测存在当且仅当域为复三次、唯一二进位且p不除类数。两二进位时全部 a₂=1 新商上的 CM 标准像还在有理数系数下消失。",
+  "gap": "换 CM 阶、二同源、p 标记或 CM 二次域不能消去 p 类数障碍。结论不涉及 CM 子群的 p 饱和，实际点仍需高阶下降或统一局部对数约束。",
+  "more": "转向同一实际点的明确高阶 Kummer 模块与相容下降，继续处理变化类群和全部真极点深度。",
+  "msg": "classify all integral CM detections and retain the exact moving class number factor"
+ }
+]
