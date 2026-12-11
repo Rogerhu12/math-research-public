@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2007（The ordinary and supersingular curvatures of the two marked sections and their complete angular norm）**。普通及惰性曲率给原两截面与真实四变量范数在每个指数的递推。固定普通素数19的完整单位球测度钉出所有正六倍权的一枚原Hurwitz导数非零，所以每个充分大惰性研究素数在所有指定同权上其真实经典投影非零，且研究位赋值精确等于该导数；另有外分母排除和独立16阶有限证书。[完整证明](results/R2007-the-two-actual-unary-curvatures-and-nonzero-individual-first-coefficients-on-simultaneous-inert-weights.md)。
+
 - **R2006（The moving split sphere and a quotient of fixed theta jets for the original marked CM projection）**。从保留移动自变量的完整分裂素数同源恒等式构造原权的真实 CM 本征向量。完整旧环面的一维性把原单一 π144Ω_r 首系数精确化成两个固定 unary theta 导数除以同一有限 Hurwitz 范数，给出全部外分母的显式候选整数与阿基米德上界。[完整证明](results/R2006-the-moving-split-sphere-theta-eigenvector-and-the-actual-hurwitz-quotient-for-the-marked-cm-projection.md)。
 
 - **R2005（The unique local coefficients of the rank-one companion and the leading repeated inert derivative）**。在惰辅助 r 的反圆特征各阶截断上，秩一伴曲线 Q 的每个严格提升都有下一阶有限提升，其 r 处第一项 qⱼ 唯一。若此前各项全零，则原 A 的第 j+1 个完整二项导数精确等于同一 ξcₚ 乘 (−1)ʲλ^{j mod 2} 及 qⱼ 的有理行交替式。复共轭两端符号相合，未另证 cₚ 非零。[完整证明](results/R2005-the-unique-local-coefficients-of-the-rank-one-companion-and-the-leading-repeated-inert-derivative.md)。
