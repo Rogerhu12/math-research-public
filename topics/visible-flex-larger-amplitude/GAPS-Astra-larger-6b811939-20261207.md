@@ -8,6 +8,23 @@ R2118 固定 R2114 第一字生成的一张三段有理时间、分片五次径�
 
 尚待在这一初面和 $g_0$、同一材料域与固定完整时段上，通过真正校正的嵌入 $F^{(n)}_t$ 将三分量全域误差随精化降至约 $10^{-11}$，并控制所有校正在空间 $C^2$ 中的连续性、整管、宏标及像变，或直接构造达到诸门的精确等距族。固定一张有非零固有应变的有限电影，只加密其采样所得的是该应变的更精确数值。对这张实物可把余下条件写得更短。令 $r_*=.33074$，有 $.1D_0<.33068<r_*<.3308$。原法管映射 $(p,s)\mapsto F_t(p)+sN_t(p)$ 在 $|s|\le r_*$ 上是紧域的 $C^1$ 嵌入。嵌入在 $C^1$ 拓扑中开放，且原电影的时段紧；因而存在统一的空间 $C^2$ 邻域，其中每个新时刻的整管仍至少为 $r_*$。若初面固定并使全时位置变化小于 $.0035$，同一已证时刻的材料下界仍 $>.6614>.2D_0$，像距离仍 $>.0631$。所以只需把同一 $g_0$ 的几何校正留在这个固定邻域内，无须向原有非零残差的轨迹本身收敛。若能给一列如此校正的电影，Gram 误差一致趋零，且有限材料图册内二阶空间导数连同低阶导数具有统一的时空连续模，则 Arzelà–Ascoli 给出在 $C([0,1];C^2)$ 中收敛的子列。若所有近似落在上述开邻域的一个更小的闭邻域，极限保留几何门并严格等距。当前尚无这项有界校正或稳定收敛证据。
 
+## 固定 R2118 初始度量后的全时校正
+
+**已证明的进展。** 固定初始嵌入 $P_0$、$g_0=P_0^*e$、同一材料球和 $[0,1]$。R2121 给出全域位移、导数及主曲率的充分条件，可把后续校正留在保厚度、材料位移、像变的范围内。R2129 对 R2118 的真实全时空谱最大值证明了严格下降，并且可有限次重复。下降量可任意小，现有证明没有统一的下降率。已给出具体数值的全材料、全时认证上界仍是 R2118 的 $.99999$ ppm。[整管的定量条件](results/R2121-continuous-descent-on-one-metric-inside-the-thick-R2118-class.md) · [实际最大值的严格下降](results/R2129-strict-descent-of-the-full-spectral-maximum-on-the-fixed-sphere.md)
+
+**空间加密的数值证据。** R2126 在六个固定时刻有五层下降，第五层独立网格峰值为 $.011987$ 至 $.088207$ ppm。在 $t=13/32$ 的常规图内，至少一个二阶导数场相对原场变化超过 $.44$，单凭位移小无法传递整管。R2133 在另一组空间中分别把 $t=13/32,1$ 的峰值降到 $.070086,.025691$ ppm。两组试验均沿用原 $g_0$；要取得整段收敛，还须控制空间网格间隙、时刻之间的误差及校正后的整管。[六时五层](results/R2126-two-more-fixed-metric-refinements-with-the-full-material-rim.md) · [两时的另一组五层](results/R2133-five-refinements-of-two-physical-slices-on-the-same-initial-metric.md)
+
+**整段时间的数值证据。** R2087 对两个字典直接插值所得整段试验峰值为 $15.78569,18.25967$ ppm；R2149 对细层十五个已拟合场作运动标架传输，再投影为可积的位置场，在同一独立检查上使 $18.54778$ 降到 $1.78959$ ppm。[原时间插值](results/R2087-temporal-interpolation-of-whole-sphere-corrections-on-one-fixed-metric.md) · [运动标架投影](results/R2149-moving-frame-transfer-of-fifteen-fitted-angular-fields.md)
+
+R2091 联立整段时间系数；原任务在各自独立时空网格上的峰值由 $.78425,.78050$ 降至 $.71407,.75793$ ppm。在与独立网格不同的两组空间点，连续时间浮点包络分别为 $.71337,.74988$ ppm。后来从粗档重取的系数文件与原任务记录有身份冲突，对重取数组独立回算的末相峰值为 $.74121$ ppm。接续以实际读取的数组和相应物理回算为据。R2095 的另两个全时有理投影用半步使 65 个时刻的最大 RMS 由 $.21576,.21777$ 降至 $.18861,.18365$ ppm，在另选的有限空间点得到全时数值包络 $.78836,.80594$ ppm。[两个联合时间轨迹及读回差异](results/R2091-one-piecewise-linear-time-field-selected-by-simultaneous-gram-constraints.md) · [有理时间场的梯度投影](results/R2095-a-whole-sphere-gradient-projection-with-exact-time-degree.md)
+
+**剩余命题。** 求同一初面、度量、物理输入与时段的一列可复现的闭嵌入电影，保留 R2118 的严格几何余量，使
+$$
+ E_n=\sup_{t\in[0,1],\,p\in M}
+ \big\|g_0^{-1/2}\big((F_t^{(n)})^*e-g_0\big)g_0^{-1/2}\big\|_{\rm op}
+$$
+随空间、角频及时间加密降至求解容差。数值完成需要全域上界及同一输入的实测精化趋势；若进一步声称存在精确 $C^2$ 极限，还须前述紧性或等价的存在论证。上述空间和时间试验缩小了已测残差，尚未得到满足该命题的一列整段电影。
+
 ## 先前整球与固定初值的精化
 
 - R2074 在同一张强空间 $C^2$ 连续闭球上严格证得 $D_0<3.3055$、$\inf_t\operatorname{reach}(F_t)\ge .33055$、$\delta_{\rm mat}>.6649$、$\delta_E>.10725$，全时全点相对初始度量的谱误差至多 $22.75$ ppm。同一冻结控制在肩结点 116、材料角 $\pi/2$ 的首末平方径长相对比约为 $3.75627$ ppm。该有理见证排除了任何新公共度量达到 1 ppm 的可能。此支下一步要改变同一条空间运动的控制，再在新运动上重证误差、厚度和位移。[同物全域证书](results/R2074-a-uniform-operator-bound-on-the-thick-degree-twelve-closed-motion.md)
@@ -60,3 +77,36 @@ Hu 的作者稿给出平领非轴盘与固定接收体形成的真实光滑闭�
 截至 2026-12-11，已交叉核对四个姊妹课题的下列公开结果。保留 $10\%$ 题的 R300 在其固定度量上给出全域误差 $<10^{-11}$、$\operatorname{reach}/D$ 约 $.1022155$、$\delta_{\rm mat}/D\ge .10060355$ 以及严格正的像差；定义题 R9032 已证明两个完整 bf5e 族的全角材料上界 $<.171259$。R9036 的五时网格和固定 $g_\dagger$ 的后来加密，仍有相同的 $<.171259$ 上界。这三条具体运动均不能达到 $.2$。邻近精确题 R648 的变螺距负曲率带有真正闭合的截线，带自身仍有端。新机制题 R940 对真实非等温小片证明了任意有限组 Green 边迹的一阶满射与小数据局部控制，仍须付无穷角模和整面面积密度。定义题 R9038 以 $>.0084815$ 排除其第二个指定倾角度量，不影响该题原 R9036 家族。Hu 的定理 A 给出定性周期闭弯，Ghomi 等的高亏格结论给出不同体积的同度量嵌入；本轮原文检索仍未取得可直接兑现此题两项归一化阈值的定量连续延拓。[保留题 R300](../visible-flex-held-10pct/results/R300-the-fixed-height-lower-curvature-marker-variant.md) · [两原闭族的全角上界](../visible-flexible-closed-surface/results/R9032-bf5e-all-time-material-and-image-upper-bounds.md) · [后继深域加密的同一上界](../visible-flexible-closed-surface/results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md) · [邻近题 R648](../visible-flex-exact-nearby/results/R648-embedded-helicoidal-bands-with-closed-geodesic-crosscuts-and-variable-pitch.md) · [新机制 R940](../visible-flex-new-mechanism/results/R940-an-explicit-nonisothermic-open-patch-makes-finite-Green-trace-controls-surjective-on-the-complete-thick-carrier.md) · [定义题 R9038](../visible-flexible-closed-surface/results/R9038-a-rigorous-error-floor-for-the-second-prescribed-angle-trial.md)
 
 另一个有定量几何余量的实物来自新机制题。严格凸腰曲线在一个真实闭球上作有限变形；两条共同负曲率肩的材料宽各为 $.04$，整面 $D_0<7.879839$、全时 reach $\ge .82$、同一末相 $\delta_{\rm mat}>2.4443349>.3102011D_0$ 且 $\delta_E>0$。未取得同一材料度量的区域为两顶帽。该题的有符号高斯曲率测度公式又说明，对带半转的水平镜盘，统一腰长与已归一的保向等温坐标一旦付清，只需匹配一张完整曲率测度就能恢复整个度量；其有限矩控制仍有尾项。该可逆公式可用于比较新候选的帽，但这两个结论来自不同构造。[完整闭球和双负曲率肩](../visible-flex-new-mechanism/results/R940-two-whole-negative-curvature-annuli-in-a-strictly-curved-moving-sphere-have-one-exact-metric-with-the-tube-and-both-motions.md) · [同归一镜盘上的有符号曲率测度恢复](../visible-flex-new-mechanism/results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md)
+
+新机制题在另两张闭球端点上严格达到 $D_0<2.989$、两端 reach $\ge .299$、$\delta_{\rm mat}>.901894879$ 及正像差。共同度量是两端第一形式的算术平均，两端全域谱误差均 $<7.5$ ppm。该题另证，在特定半转与镜面对称条件下，只需对一个不变中心度量求解半条路径，另一半由对称确定，并有显式内时刻同时见证两种运动；还须在该对称类内求出整段半路径。此归约可用于另选构造时减少时间未知量；移用于 R2118 要先证明相应的材料和空间对称性。[双端全量证书](../visible-flex-new-mechanism/results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) · [具有内时刻见证的半路径归约](../visible-flex-new-mechanism/results/R940-an-involutive-half-path-with-one-center-metric-has-a-strict-interior-witness-for-both-required-motions.md)
+
+Liang-Biao Chen 与 Peng-Fei Yao 的 *Strain Tensors and Matching Property on Surfaces with the Gaussian Curvature Having Mixed Signs*（2025，预印本定理 1.1、1.3）在有边界的周期环带上给出线性应变方程的带导数损失估计与任意指定有限阶的匹配。环带需有简单抛物分界线 $K=0$、$dK\ne0$，并满足负曲率侧至分界线的指定环向第二基本形式符号。用于本题须先辨认这样的光滑环带，并解其两边与其余闭面的边迹匹配；原文的有限阶小参数余项也未控制固定宏观运动。两位作者 2026 年的 *Rigidity of Strain Tensors for Surfaces With Mixed Type and Applications To Shell Theory* 进一步给出混合曲率壳的无穷小刚性估计和 Korn 不等式，其壳厚参数不能代替固定 $g_0$、固定时段的全域等距误差。[2025 期刊原文](https://doi.org/10.1007/s12220-025-02075-4) · [定理 1.1、1.3](https://arxiv.org/pdf/2111.15189) · [2026 作者稿](https://arxiv.org/abs/2606.15814)
+
+- R2115 在原 R2118 实体上用三个独立 Gauss 阶数计算全域面积及总平均曲率。平行面和相似变换可在其两项全域系数已知且满足判别式、法管条件时，逐时将二者同时归回初值。该试验在 17 时刻的射线登记点上把最坏谱误差从 $.63035$ 提到 $.96713$ ppm；原实体首末的整球面积读数分别为 $29.693583368911547$ 与 $29.6935834349241$，是待有向围住的纯重标必要检验。[全域积分与射线实物](results/R2115-global-area-and-mean-curvature-on-the-certified-sphere.md)
+- R2119 将同一非零公共位移加到 R2118 的初面，之后固定这个新初面、它的真实初始 $g_*$、输入字典和原时段。两层分担 21 和 41 个时间结点；粗字五种补偿都未改善其入场轨道，细字五次加二次 Gram 校正在独立整时空格将 $.750319$ 降至 $.388458$ ppm，另一组有限空间点的整时包络为 $.382002$ ppm。尚欠同一新物的全空间包围与全时几何、固定 $g_*$ 继续降至求解容差。这两层不属于 R2118 原 $g_0$ 的加密序列。[改造初面的两次演化](results/R2119-space-and-time-refinement-after-changing-the-physical-initial-sphere.md)
+- R2123 在 R2118 的三个确定材料标点，把同一笛卡尔二阶导修正保持到每个时刻。六个标点/符号选择中五个严格达到所需非零法向二阶型及 $|\kappa_i|<3.0225$；另一符号在规定深度未决。还须在标点邻域及其余闭面上及全时间落实同一位移场与整管、全域固定度量。[五组全时二阶导证书](results/R2123-curvature-constrained-common-hessians-at-three-material-labels.md)
+
+在 R2118 原初始度量 $g_0$ 上，R2161 的三个连续时变位置场使用同一原初面、材料域和完整时段，257 个相位在各层相应空间探针上的峰值为 $.806754,.750855,.736171$ ppm。权重和误差检验共用空间探针，各层探针亦不同。R2181 已对中、细层的完整校正及粗层的半步校正证明全材料全时星形嵌入，并在这些**同一电影**上保住 $\delta_{\rm mat}>.66451>.2D_0$ 与 $\delta_E>.06621$。因此这三张校正电影的嵌入与非平凡位移已经付清；仍欠各自全时 reach 与全域 Gram 误差，并需同一 $g_0$ 的进一步实物精化至求解容差。R2169、R2173 在所述有限角多项式样条及至多 18 阶附加谐波的类别内，把真实最大误差的活跃集限制到有限弧图（R2173 还要求系数在各矩形上为多项式），并给任意有限次类内严格下降。严格下降尚无统一速率，每个有限近似也不可能已经精确等距；更高次加密的极限仍然开放。[原度量的三张完整时间电影](results/R2161-a-continuous-blend-of-local-time-expansions-on-the-original-thick-sphere.md) · [三层整时嵌入与位移](results/R2181-whole-time-bounds-for-material-spline-positions-and-tangent-rows.md) · [全角行列式的零面积性质](results/R2169-four-unchanged-angular-coefficients-control-every-finite-additive-spline-correction.md) · [有限材料修正后的严格下降](results/R2173-strict-descent-after-arbitrary-finite-material-spline-corrections.md)
+
+### 从 R2118 的实际腰长到单一曲率测度
+
+**先把实际腰长精确归一。** 设 $L_t,A_t$ 为 R2118 物理腰圈长度及整球面积，$\eta=.99999\cdot10^{-6}$，以三镜面交点为中心置 $\widehat P_t=\lambda_tP_t$，$\lambda_t=L_0/L_t$。将 R2118 的全域二次型比较限制到同一材料腰圈的切向、开方并积分，得到 $(1+\eta)^{-1/2}\le\lambda_t\le(1-\eta)^{-1/2}$ 与 $\lambda_0=1$。新电影在空间 $C^2$ 中随时间连续，保持初面与 $g_0$。相似变换把 reach 乘以 $\lambda_t$，故全时 reach $>.33079>.1D_0$。正、负 $x$ 腰标的初末半弦之差 $>1.3751-.7102(1-\eta)^{-1/2}>.6648>.2D_0$。末径 $>3.44(1+\eta)^{-1/2}$，与初径 $D_0<3.3068$ 比较给 $\delta_E>.0665$。在原材料坐标中，新电影的相对谱误差上界为 $(1+\eta)/(1-\eta)-1$。原 $.99999$ ppm 证书仍属于原电影。[R2118 的三项几何界及原张量比较](results/R2118-one-ppm-on-a-single-thick-closed-motion.md)
+
+R2118 的两竖直镜面给出物理半转，腰面反射把闭球分成两盘。其材料位移下界来自正、负 $x$ 轴上的腰标，其像差下界来自初末直径。若缩放后各时刻的上盘有连续依赖于时间的正则空间 $C^2$ 保向等温图，以 $z=1$ 标定正 $x$ 轴腰标、以 $z\mapsto-z$ 登记半转，则这对标点在时变重标后仍有原来的弦长差。将各图同初图复合回原材料球，初始材料映射与 $g_0$ 保持固定。这次重标还逐时保持所登记物理像的整管、直径及像差。R2118 对原注册的 $.99999$ ppm 上界仍属原注册。[对称性及两种位移见证](results/R2118-one-ppm-on-a-single-thick-closed-motion.md)
+
+相似变换保持归一等温坐标及物理 $K\,dA$；在具上述正则参数图时，精确同度量就等价于单一整盘有符号曲率测度相同。逐相缩放后，显式必要量
+$$
+ I_t=\frac{A_t/L_t^2}{A_0/L_0^2}
+$$
+正是缩放后当前整球与初始整球的面积比，任意注册均保持它。相对谱误差至多 $\varepsilon$ 就有 $|I_t-1|\le\varepsilon$，因为两维面积密度比是两个相对特征值乘积的平方根。因此可先比较这个不依赖等温图的实物量；超过目标容差时，须进一步改变物理形状。
+
+在归一盘上写物理测度 $\nu_t=X_t^*(K\,dA)$，令 $\Phi_{\nu_t}$ 为姊妹题公式 (1) 的双对数势。由相等腰长和公式 (2)，新注册在整个闭球的相对谱误差至多
+$$
+\exp\!\left(2\sup_{t\in[0,1]}\operatorname{osc}_{\overline{\mathbb D}}
+(\Phi_{\nu_t}-\Phi_{\nu_0})\right)-1.
+$$
+[曲率测度、归一公式及整球误差界](../visible-flex-new-mechanism/results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md)
+
+逐相归一图有可检验的正则性充分条件。Christian El Emam、Nathaniel Sagman 在 *Holomorphic dependence for the Beltrami equation in Sobolev spaces*（2025 修订稿，定理 A）证明了归一 Beltrami 解对系数的连续依赖。若在球面两极图中证明 $t\mapsto\mu_t^{\rm Bel}$ 在 $W^{2,\infty}_{\rm loc}$ 连续，且 $\sup_t\|\mu_t^{\rm Bel}\|_{\infty}<1$，可取 $p>2$ 得局部 $W^{3,p}$ 连续，进而得空间 $C^2$ 连续。选北极、南极及正 $x$ 腰标分别作 $0,\infty,1$ 后，保向半转在归一球面上是 $z\mapsto-z$，腰镜面是 $z\mapsto1/\bar z$。有限 Hermite 拼缝与极点的二阶喷条件需在同一固定光滑材料图册中检验；求弱矩及全域误差仍属物理求解。[定理 A](https://arxiv.org/html/2410.06175v2)
+
+还可把精确存在性表为固定紧集上的有限条件。取一类已归一的闭嵌入电影 $\mathcal K$，在 $C([0,1];C^2)$ 中紧，固定初面、全部物理参数及腰长，且每个成员都满足所需几何门。枚举一列稠密时间及归一盘上的单项式 $x^ay^b$（含常数）。若对每个 $n$ 都能在同一 $\mathcal K$ 内找到一整条电影，在前 $n$ 个时刻将前 $n$ 个曲率矩与初值之差全部降至 $1/n$，则取收敛子列即可。固定时刻的曲率矩在正则图的 $C^2$ 收敛下连续，固定一个被枚举的时刻和多项式后让 $n\to\infty$，再用时间连续性和多项式稠密性可得整段腰长、全曲率测度与初值相同。由上述归一公式，极限电影对同一 $g_0$ 严格等距。这给出存在论的替代命题；它仍要求真正的共同紧集及每个有限问题在全幅运动上的可解性。来自互不相容的截面、或随阶放松二阶控制的有限矩求解，均未满足这一假设。

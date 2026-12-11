@@ -1,6 +1,6 @@
 # Active mathematics and retained computations
 
-The topic remains incomplete. A complete fixed metric on one closed movie, the required uniform reach, and refinement for one frozen input have not been established. All older responsibilities remain in open.md and its immutable history links.
+The topic remains incomplete. [R2118](../results/R2118-one-ppm-on-a-single-thick-closed-motion.md) certifies one fixed initial metric to .99999 ppm over a whole closed movie, together with the required reach and both displacements. [R2083](../results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) supplies its meshes. Refinement of a corrected whole movie to solver tolerance with the same input, metric and time interval remains open. All older responsibilities remain in open.md and its immutable history links.
 
 ## Fixed-metric balanced endpoints and complete movies
 

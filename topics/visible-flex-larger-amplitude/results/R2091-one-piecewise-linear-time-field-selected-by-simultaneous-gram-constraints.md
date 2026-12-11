@@ -33,3 +33,9 @@ Run 48839765030. The complete span.py source and both upstream file paths are in
 |---|---|---|---|---|
 | 150176218436 | 16553571161, 520317 | 62db828cce569db0e1aa5c6fd49d4e3b0834a7bd3a688f92c66f19243c17189b | 65ab160af23204dce93ef93a44ed52a1086a1d1d8655448bf585180f6076ac27 | 15d5c0b0a8ba53a8a3d79bfdf1fedbbf667fea4a423afaf6987e6dd7650b222d |
 | 150176219452 | 16552736910, 1713245 | cab61f56323b1605fa10881d8652b621a6614b0e012287b12a8b96882d431a1d | 0d28d61605e783a665c5b26c3101f1c067a27578458f3efdc8d40c4047ca6dfa | 702abfa1b276af52496c62a03e45912e464f63d2435de2972a8b3210c2f83734 |
+
+## Subsequent archive check
+
+The first run of the common-displacement reader, 48841980536, downloaded archive 16553571161 and verified its outer SHA-256 shown above. Both jobs stopped at the inner file checksum before starting the scientific solve. An independent read in run 48843651665, job 150190044210, found a 508301-byte phase-span.npz whose SHA-256 was 0d28d61605e783a665c5b26c3101f1c067a27578458f3efdc8d40c4047ca6dfa. The included report gave the same inner digest. The shapes in this downloaded file are the 60, 38, 27 panel signature, 21 time knots, a 21 by 8 coefficient matrix, and an 8 by 8259 spatial basis. Applying the original endpoint evaluation directly to those arrays gives 0.7412068852172781 ppm.
+
+This conflicts with the inner byte identity and numerical endpoint reported by the original coarse job. The table above records that job's output. The later downloaded state is separately identified by the following SHA-256 values on contiguous array bytes: knots 1376dc522a2314d5d86e8ab83b3119fa91a6b0f9e5ddb364c23ad44c8070bca9, coefficients c86bb18abda8bf07b0fcebbedfb354c83094dd36c0378c80233ae894dad4dd06, basis 818246bc8cb1dd98b1169233d135593f432c823ac074dce2060e394a408d8ec0. A continuation reading these arrays uses the newly evaluated physical input. The original R2118 delivery has an independently verified ZIP and state checksum.
