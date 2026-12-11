@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Solve for the constant initial area instead of the area chord. With the same physical waist and polar speeds, zero the angular average of the exact connection change in normalized area coordinates by integrating its difference. Measure the two remaining independent components in the initial metric.",
+  "continuation": "Physical area with the correct radial weight per span. Only the polar span used the divided angular frame, all other spans keep their true angular speed. Split time before integrating the two signed margins.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -284,25 +284,16 @@
   "limit": 0.00000325,
   "passes": [
     {
-      "panels": 2560,
-      "order": 12,
-      "depth": 10
-    }
-  ],
-  "checks": [
-    {
-      "body": 352,
-      "angles": 143,
-      "gauss": 7,
-      "shift": 0.157,
-      "clocks": 25
+      "panels": 1024,
+      "order": 13,
+      "depth": 4,
+      "slabs": 4
     },
     {
-      "body": 640,
-      "angles": 239,
-      "gauss": 12,
-      "shift": 0.614,
-      "clocks": 49
+      "panels": 2048,
+      "order": 12,
+      "depth": 5,
+      "slabs": 6
     }
   ]
 }
