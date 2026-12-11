@@ -97,10 +97,14 @@
     {
       "id": 16568889176,
       "sha256": "147ffbdfbfac51b3e714777af45990d38ece70370a294439e8164e4273586c91"
+    },
+    {
+      "id": 16572110923,
+      "sha256": "c188c7dc612ba37dc4fcaf1c91a1f50a142dea776ee3934ae5fbf4919bb29173"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "f03a5ef9b27d28dc49c9c3b9137b65d77d8fdc11",
+  "physical_repair_source": "05dd5183810e070c24abb402909721bf2f3300e0",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -161,9 +165,13 @@
     {
       "id": 16568889176,
       "sha256": "147ffbdfbfac51b3e714777af45990d38ece70370a294439e8164e4273586c91"
+    },
+    {
+      "id": 16572110923,
+      "sha256": "c188c7dc612ba37dc4fcaf1c91a1f50a142dea776ee3934ae5fbf4919bb29173"
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "Change the common initial hull with signed spatial loads and compact early-time support on the independently selected restored global space-time field",
+  "full_latitude_model": "Audit both attained early hull releases and the true signed cap-to-cylinder distances",
   "physical_path_bridge": "Missing distances in the observed nearest-chord graph are bridged along the actual material path by short surface chords; missing upper bounds are omitted independently."
 }
