@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2149（Canonical affine principalization and the geometric mean of the faithful residues）**。反射仿射域 B 与整个指数 p 的未分歧部分 H 满足 [B:H]=p。各线由 p 次非正规域主化，未分歧统一主化商最多一维且有最后全局单位判据。另证忠实 L(1) 几何均值趋一及类数调节子乘积的精确二阶渐近。[完整证明](results/R2149-canonical-affine-principalization-and-the-geometric-mean-of-the-faithful-residues.md)。
+
 - **R2161（A retraction for all finite CM rotation relations and the exact Hilbert threshold）**。对原次数九十及所有无分裂因子的偶次数，用共同格平移投影构造全体 CM 范一旋转不变的有限求和左逆。任意次数、任意零点值的有限 CM 缩放差都不能给出原截面，并有固定素数集上的非阿基米德误差下界。复 Hilbert 完备化中同一差分方程可解恰需至少三个分裂素旋转，并给最小能量。[完整证明](results/R2161-a-retraction-for-all-finite-cm-rotation-relations-and-the-exact-hilbert-threshold.md)。
 
 - **R2158（Every class of the ordinary division component from one point and the exact primitive correction）**。对固定的一个有理非挠点，全部原始分母乘积取遍普通单槽整个驯分量。逐理想反演后除 Euler 项至多留一枚旧素理想作修正，调节除点域中平移与标量解决了同通常类域的非平凡交域。每个指定类在无穷多列互不相交的分母中逐项重现，迫出相应阶下界的分裂新素因子。[完整证明](results/R2158-every-class-of-the-ordinary-division-component-from-one-point-and-the-exact-primitive-correction.md)。
