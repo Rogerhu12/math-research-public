@@ -14,10 +14,15 @@
 
 - R1947 在同一低位构形中严格保住半径 $2.30$ 的折叠欧氏盘和整身厚度，但保留半径 $1.25$ 时，真实初始短弦与四分之一相位的终弦已不相容。R1951 因此另取高度 $4.30$、半径 $2$ 的真实折盘。它与原带所有交叉弦均 $>2.18$；整闭几何实现仍有 $D_0<9.84$、材料位移 $>2.07$ 和同一宏段真像变。R1955 在这个新实体上证了所有硬部内单位球心的整条缩放线段避开硬部外单位球，故可选保两口的闭图使支撑任意接近一。自由肩局部实际主曲率和完整圆作用尚未在该图上同时获得。R1951 两个足额弧长钟试验在末阶段的独立三项最大误差约 $.24551$ 与 $.49333$，峰值实曲率约 $50.97$ 与 $56.07$。待验的是同一实体的双口角钟、全纬度量和自由肩定量法管。[低位短弦](results/R1947-a-folded-euclidean-disk-of-radius-two-point-three-in-the-thick-stationary-shell.md) · [高位真盘与两组返回](results/R1951-raised-folded-euclidean-disks-and-an-exact-closed-latitude-clock.md) · [整段硬球和支撑](results/R1955-a-unit-ball-in-the-star-kernel-of-a-shell-through-the-raised-folded-disks.md)
 
+- R1959 的两端正交角钟和 R1963 的子午长度与全纬弧钟给出同一高盘上的精确坐标公式。四个实际末态的空间度量均未达标。R1967 转用 $C=P-.986N$；若在同一闭中心面上取得正支撑、半径 $<3.934$ 和 $\kappa_{\min}>-1/1.971$，其外平行面即可付 $.985$ 全管。R1971 已完成两口升钟和零裕量除法修复，原两字共 240 步全部返回；细格最小中心曲率为 $-15.76,-13.94$，外平行面均有反向格点。R1975 的两份跨硬件对偶支撑检测也未过，所测最优原点需 $\beta> .648$ 而目标 $\beta<1/1.971$。这些结果留下了一侧曲率法一般自由中心，仍欠实构与完整同度量肩。
+- R1979 在另一真实椭圆柱上证得两条全周非平共同度量带，闭几何参考有 $D_0<5.52$、reach $\ge .58$、材料位移 $\ge1.15$ 和真实像变；剩余两冠需要内禀圆作用。R1983 的两项全肩拟合已收齐，末段三项最大误差分别约 $1.424$、$1.711$。原源漏加上肩整体高度 $.90$；平移不影响三项或局部曲率，但原支撑、半径和全闭接合不能说明真实闭面的几何，须从已返控制恢复核对。
+
 ## 单球的活动极帽与中环
 
 - 在 R1808 的平衡端点输入上，R1878 得到了越过整个正曲率极区的同度量图形帽，R1890 将含真边整帽 reach 化为最大实际主曲率的倒数，R1898 给出可变的内部曲率估计。还要把南、北帽的有限边姿、材料钟和两喷同时接到同一整环，并在完整原物上付 all-pair 法管。独立给一个帽的 reach 或对每个端点分别配准都不足以解决整球问题。[极帽](results/R1878-true-complete-graph-caps-from-the-balanced-latitude-through-the-pole.md) · [含边 reach](results/R1890-the-actual-graph-cap-reach-is-its-minimum-principal-radius.md) · [内部估计](results/R1898-a-variable-interior-curvature-bound-for-the-whole-balanced-disk.md)
-- R1894 的全帧反算在细网格真实世界坐标下仍有混合与角向误差，须继续完整中环开发。R1906 已在同一完整物面放开奇数角模并匹配中央反演的真实二阶位置接缝，四相仍超误差。R1958 在同一张 R1882 闭面上证明了两个完整活动极帽的厚度，以及它们与远处已证腰部三片联合的 $.33143$ 法球界。R1970 将真极帽向外共同等距延伸一段一致正宽环层，宽度还未量化。R1974 另给腰圈形算子残差的三个积分恒等式，取镜面对称后余一项。中心与两帽之间其余环带的共同度量、真实边姿和全闭法管仍须在同一连续电影中支付。[三片法管](results/R1958-the-complete-thick-caps-and-the-waist-in-one-closed-motion.md) · [真极帽延拓](results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md)[整环开发返回](results/R1894-joint-frame-and-free-height-solve-with-physical-position-readback.md)
+- R1894 的全帧反算在细网格真实世界坐标下仍有混合与角向误差，须继续完整中环开发。R1906 已在同一完整物面放开奇数角模并匹配中央反演的真实二阶位置接缝，四相仍超误差。R1958 在同一张 R1882 闭面上证明了两个完整活动极帽的厚度，以及它们与远处已证腰部三片联合的 $.33143$ 法球界。R1970 将真极帽向外共同等距延伸一段一致正宽环层，宽度还未量化。R1974 另给腰圈形算子残差的三个积分恒等式，取镜面对称后余一项。中心与两帽之间其余环带的共同度量、真实边姿和全闭法管仍须在同一连续电影中支付。[三片法管](results/R1958-the-complete-thick-caps-and-the-waist-in-one-closed-motion.md) · [真极帽延拓](results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md) · [整环开发返回](results/R1894-joint-frame-and-free-height-solve-with-physical-position-readback.md)
+
+- R1994 已在同一实物上给出全局 1 ppm、真实像变以及 $\delta_{\rm mat}/D_0>.13209929$；材料门仍为 $.2$。R1998、R2018 改用整面未知公共度量和有理时间形状族，已报最大格点误差约 96 ppm；尚缺同一物理输入、固定 $g$ 与时段的全时独立加密。R1888 已锁定原 $d_*$ 的五个实际响应，不能把另一物面的回算混入这个基准。[较大材料下界与真像变](results/R1994-positive-image-change-on-the-larger-certified-resonant-sphere.md)
 
 ## 其他入口及文献
 

@@ -95,3 +95,7 @@ R1938 and R1942 remain failures at a fixed numerical reference. R1950 returned 5
 R1994 leaves the original horizontal polar parametrization alone. Its logarithmic vertical cutoff and two fixed graph regularities give a strict image change on the actual R1365 material sphere. Its upper bound applies even with the modification. On new input the error and curvature margins, and eventually a fixed-input refinement, must be paid for the new transition too.
 
 R1966 releases the intervening marked chord in one whole-sphere polynomial. Its best section has the largest diagonal error at the shoulder, near the first time node, exceeding 292 ppm. Use the four last actual states, not the old search budgets, for further designs. The R1990 developed positions are separately normalized at the real polar rim and fail the other two Gram rows.
+
+## Whole Cartesian films
+
+Joint rational time denominators and a free pair of endpoint chords are active. Use the true initial metric of each complete film, including its mixed row. For the projection to the horizontal half turn project the analytical seed as well as the correction. Neither the normal-tube proof of R1958 nor that of R1994 transports to this new object. In the R2026 spatial test all analytic terms must be enclosed separately or replaced by finite polynomials with common jets.
