@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Solve a radial clamped quintic for every angular harmonic of the transferred mass. Use its derivative for the common intermediate area and its second derivative for the exact pullback. Compare competing choices of diagonal weight at fixed initial area.",
+  "continuation": "Optimize v and theta motions from a clamped scalar stream on the actual area-corrected interpolation. Fit both pullback components and verify against a direct generalized eigenvalue decomposition.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -291,31 +291,35 @@
   ],
   "checks": [
     {
-      "body": 352,
+      "body": 208,
+      "angles": 101,
       "gauss": 8,
-      "angles": 137,
-      "shift": 0.243,
-      "clocks": 17,
+      "shift": 0.276,
+      "clocks": 5,
+      "modes": 54,
       "diag": 0.2,
-      "modes": 60
-    },
-    {
-      "body": 640,
-      "gauss": 12,
-      "angles": 257,
-      "shift": 0.671,
-      "clocks": 33,
-      "diag": 1.5,
-      "modes": 60
-    },
-    {
-      "body": 352,
-      "gauss": 8,
-      "angles": 137,
-      "shift": 0.243,
-      "clocks": 17,
-      "diag": 4,
-      "modes": 60
+      "active": 13,
+      "times": [
+        0.3125,
+        0.5,
+        0.0625,
+        0.75
+      ],
+      "stride": 2,
+      "powers": [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6
+      ],
+      "steps": 16
     }
   ]
 }
