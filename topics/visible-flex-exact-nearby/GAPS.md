@@ -302,3 +302,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [原曲率面积标记中的角列与横列实价](results/R634-quantitative-angular-and-transverse-metrics-in-the-exact-curvature-area-marking.md)剪切和外肩仍须逐点匹配。
 
 [完整极纬带上的精确正交标记](results/R634-exactly-orthogonal-curvature-area-coordinates-on-complete-polar-latitude-bands.md)仍需合同两列长度及带间度量。
+
+[全部极圈周长及任意有限组整圈第一形式精确](results/R634-exact-circumference-at-every-polar-latitude-and-complete-metric-interpolation.md)选取的圈间及其余整肩未闭。
