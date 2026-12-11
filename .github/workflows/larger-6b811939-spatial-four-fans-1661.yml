@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=e1ca9bedec610a960ab6324af3b2e7f25182f2e9
+          baseline=e90351e333bd46bf00255cbb50d912ce299a7ac1
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,77 +29,184 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Test full continuous stagger through the true two sided belt exchange
+      - name: Enclose all centre slabs and the full extension on both arms at width 1.47
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > stagger.py <<'STAGGER_SOURCE'
-          """Transport the entire terminal stagger through the exchange clock."""
-          import numpy as np, json
-          from numpy import pi,cos,sin,arccos,tan,arctan,sqrt,hypot,where
-          Q=.882;d=6.73;w=.114;be=.824;jT=2.418;aa=1.835
+          cat > verify.py <<'VERIFY_SOURCE'
+          #!/usr/bin/env python3
+          # Outward enclosures in units of 10^(-13), using only integer arithmetic.
+          from math import isqrt, atan2,cos,sin,pi
+          import json
+          D=10**13
+          def ce(n,d):return -((-n)//d)
+          class E:
+              def __init__(self,a,b=None):
+                  if isinstance(a,E):self.a=a.a;self.b=a.b
+                  else:
+                      assert type(a)==int
+                      self.a=a if b is not None else D*a
+                      self.b=b if b is not None else D*a
+                  assert self.a<=self.b
+              def __neg__(x):return E(-x.b,-x.a)
+              def __add__(x,y):
+                  y=E(y);return E(x.a+y.a,x.b+y.b)
+              __radd__=__add__
+              def __sub__(x,y):return x+(-E(y))
+              def __rsub__(x,y):return E(y)+(-x)
+              def __mul__(x,y):
+                  y=E(y);u=(x.a*y.a,x.a*y.b,x.b*y.a,x.b*y.b)
+                  return E(min(u)//D,ce(max(u),D))
+              __rmul__=__mul__
+              def __truediv__(x,y):
+                  y=E(y);assert y.a>0
+                  return E((x.a*D)//(y.a if x.a<0 else y.b), ce(x.b*D,y.b if x.b<0 else y.a))
+              def __rtruediv__(x,y):return E(y)/x
+              def mid(x):return (x.a+x.b)/(2*D)
+              def __repr__(x):return repr((x.a,x.b))
+          def hull(x,y):return E(min(x.a,y.a),max(x.b,y.b))
+          def sqrt(x):
+              x=E(x);return E(isqrt(x.a*D),isqrt(x.b*D)+1)
+          def cs(x,n):
+              assert x.a>=0 and x.b<=32000000000000
+              t=E(1) if n==0 else x;f=t
+              for k in range(n+2,n+34,2):
+                  t=-(t*x*x)/(k*(k-1));f=f+t
+              return f+E(-1,1)
+          def acpoint(n):
+              from math import acos as guess
+              assert abs(n)*10<9*D
+              k=round(guess(n/D)*D)
+              e=1000
+              assert 0<k-e<k+e<31415926535897
+              assert cs(E(k-e,k-e),0).a>n and cs(E(k+e,k+e),0).b<n
+              return E(k-e,k+e)
+          def acos(x):
+              return E(acpoint(x.b).a,acpoint(x.a).b)
+          def qtr(n,m):return E(n)/m
+          PI=E(31415926535897,31415926535898)
+          def enc(x):return [x.a,x.b]
+          
+          def sq(x):return E(0 if x.a<=0<=x.b else min(x.a*x.a,x.b*x.b)//D,ce(max(x.a*x.a,x.b*x.b),D))
+          def mixed(x,y):return E(min(x.a,y.a),min(x.b,y.b))
+          def sinbox(x):
+              if x.a<0:
+                  if x.b<=0:return -sinbox(-x)
+                  assert x.b<D and x.a>-D
+                  return E(-cs(E(-x.a,-x.a),1).b,cs(E(x.b,x.b),1).b)
+              z=hull(cs(E(x.a,x.a),1),cs(E(x.b,x.b),1))
+              if 2*x.a<=PI.b and 2*x.b>=PI.a:z=hull(z,E(1))
+              return z
+          def cosbox(x):
+              if x.b<0:return cosbox(-x)
+              if x.a<0:return hull(E(1),cs(E(max(-x.a,x.b),max(-x.a,x.b)),0))
+              return hull(cs(E(x.a,x.a),0),cs(E(x.b,x.b),0))
+          
+          
+          def upper(x):return E(max(0,x.a),max(0,x.b))
+          def big(a,b):return E(max(a.a,b.a),max(a.b,b.b))
+          def negpart(x):return E(min(0,x.a),min(0,x.b))
+          
+          Q=qtr(882,1000);d=qtr(673,100);w=qtr(114,1000);be=qtr(824,1000);jT=qtr(2418,1000);aa=qtr(1835,1000)
           def states(q):
-              h=sqrt(1-q*q);u=.5*arccos(-q*q)/sqrt(1+q*q);U=d/2-u
-              C=h*(w+q*u);Cs=h*(w-q*u);A=U+q*C/h;B=U-q*C/h;Y=U-q*Cs/h
-              P=arccos(q);psi=pi-P
-              return h,u,U,C,Cs,A,B,Y,P,psi
-          h,u,U,C,Cs,A,B,Y,P,psi=states(Q)
-          V=Cs+h*aa+2*(Q-cos(jT));M=Y-Q*aa+2*(h-sin(jT))
-          bb=(pi+2*w*Q-aa*(1-Q)-2*jT-2*(h-sin(jT))-(C-V)*tan(jT/2))/(sin(be)*tan(jT/2)+cos(be)-1)
-          mm=A-bb*cos(be);LL=psi+mm+bb;end=aa+jT-P
-          def check(q,m0,pow0,pow1):
-              h,u,U,C,Cs,A,B,Y,P,psi=states(q)
-              m=m0+(mm-m0)*(q/Q)**pow0
-              b=LL-psi-m
-              beta=arccos((A-m)/b)
-              H=C+b*sin(beta)
-              D=Cs+(LL-P-Y)/tan(P/2)-H
-              H0=w+sqrt((LL-pi/2-m0)**2-(d/2-pi/4-m0)**2)
-              D0=w+(LL-pi/2-d/2+pi/4)-H0
-              a=aa*np.clip(1-(np.maximum(-D,0)/-D0)**pow1,0,1)
-              Z=Y-q*a;W=Cs+h*a
-              def detail(r):
-                  M=Z+2*(h-sin(r));V=W+2*(q-cos(r));T=LL-a+P-2*r
-                  return M,V,T,V+(T-M)/tan(r/2)-H
-              l=P.copy();z=np.zeros_like(P)+2.73
-              for i in range(57):
-                  mid=.5*(l+z);v=detail(mid)[-1]
-                  l=where(v>0,mid,l);z=where(v>0,z,mid)
-              r=where(D<=0,P,(l+z)*.5)
-              M,V,T,F=detail(r)
-              j=2*arctan((T-M)/(H-V));e=(H-V)/sin(j);n=T-e
-              ell=1/tan(beta);p=psi-beta
-              short_end=a+np.maximum(0,P-j)
-              slack=where(D<0,aa-short_end,100.)
-              late=LL-n-j
-              tests=dict(m=m,b=b,beta=beta,room=A-m,Z=Z,M=M,V=V,C=C,B=B,wedge=where(q>0,(W-C)/np.maximum(q,1e-15),100.),
-                  tall=H-V,throat=Z+2*(h-where(r>pi/2,1.,sin(r))),T_M=T-M,e=e,n=n,
-                  narrow=(1+ell**2*sin(r)**2)**3-1-ell**2,delay=aa-p,
-                  bend1=LL-beta-m-end,bend2=late-end,match=2.7-r,
-                  slack=slack,sratio=where(D<-1e-9,slack/np.maximum(-D,1e-12),100.))
-              detail0=dict(q=q,a=a,D=D,p=p,r=r,j=j,P=P,H=H,h=h,Cs=Cs,W=W,Y=Y,ell=ell,**tests)
-              metrics={k:[float(x.min()),float(q[x.argmin()])] for k,x in tests.items()}
-              vals=[{k:float(x[i]) for k,x in detail0.items()} for i in np.unique([0,np.argmax(D>0),len(q)//2,len(q)-1])]
-              return dict(parameters=[m0,pow0,pow1],metrics=metrics,vals=vals)
-          if __name__=='__main__':
-              out=dict(terminal=[Q,d,w,be,jT,aa,mm,LL,end],scans=[])
-              print('CLOCK',out['terminal'],flush=True)
-              for m0,pp,rr in [(.4,2.,1.),(.2,2.,1.),(.6,2.,1.),(.4,1.,1.),(.4,1.,.7),(.4,1.,1.5),(.13,3.,.6),(.8,2.,.8)]:
-                  rec=check(np.linspace(0,Q,20001),m0,pp,rr)
-                  print('SCAN',rec['parameters'],rec['metrics'],flush=True)
-                  if not out['scans']:print('PROFILE',rec['vals'],flush=True)
-                  out['scans'].append(rec)
-              with open('stagger.json','w') as fp:json.dump(out,fp,allow_nan=False)
-          STAGGER_SOURCE
-          python -m pip install --disable-pip-version-check numpy==2.2.6
-          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u stagger.py
-          sha256sum stagger.py stagger.json
+              h=sqrt(1-sq(q));u=acos(-sq(q))/(2*sqrt(1+sq(q)));U=d/2-u
+              A=U+q*w+sq(q)*u;B=U-q*w-sq(q)*u;Y=A-2*q*w
+              C=h*(w+q*u);Cs=h*(w-q*u);P=acos(q)
+              return h,u,A,B,Y,C,Cs,P,PI-P
+          h,u,A,B,Y,C,Cs,P,ps=states(Q)
+          V=Cs+h*aa+2*(Q-cosbox(jT));M=Y-Q*aa+2*(h-sinbox(jT));t=sinbox(jT)/(1+cosbox(jT))
+          b=(PI+2*w*Q-aa*(1-Q)-2*jT-2*(h-sinbox(jT))-(C-V)*t)/(sinbox(be)*t+cosbox(be)-1)
+          mT=A-b*cosbox(be);L=ps+b+mT;H=C+b*sinbox(be);e=(H-V)/sinbox(jT);n=M-e*cosbox(jT)
+          m0=E(2)/5;U0=d/2-PI/4
+          D0=L-PI/2-U0-sqrt(sq(L-PI/2-m0)-sq(U0-m0))
+          p=ps-be;Z=Y-Q*aa;W=Cs+h*aa;ell=cosbox(be)/sinbox(be)
+          def diam():
+              box=[(A,B,C),(A-ell*(W-C),Z,W),(A-ell*(V-C),M,V),(mT,n,H)]
+              arr=box+[(y,x,-z) for x,y,z in box]
+              return max(sqrt(sq(x+r)+sq(y+s)+sq(z-t)).b for x,y,z in arr for r,s,t in arr)
+          x=A+sinbox(be);z=C+cosbox(be);y=Y+h-Q*p;v=Cs+Q+h*p
+          assert z.a>0 and v.a>0
+          end=dict(L=L,m=mT,n=n,H=H,e=e,p=p,C=C,Cs=Cs,A=A,B=B,Z=Z,M=M,
+              diam=E(0,diam()),score=sqrt(sq(x-y)+sq(z-v)),D0=D0,slack=aa-p)
+          print('END',end,flush=True)
+          def shot(q):
+              h,u,A,B,Y,C,Cs,P,ps=states(q)
+              m=m0+(mT-m0)*sq(q/Q)
+              b=L-ps-m;cb=(A-m)/b;beta=acos(cb);H=C+sqrt(sq(b)-sq(A-m))
+              delta=Cs+(L-P-Y)*(1+q)/h-H
+              a=mixed(aa,big(E(0),aa*(1+delta/(-D0))))
+              W=Cs+h*a;Z=Y-q*a
+              def eval0(r):
+                  M=Z+2*(h-sinbox(r));V=W+2*(q-cosbox(r));T=L-a+P-2*r
+                  return M,V,T,V+(T-M)*sinbox(r)/(1-cosbox(r))-H
+              if delta.b<0:r=P
+              else:
+                  l,z=P.mid(),2.69
+                  for it in range(36):
+                      v=(l+z)/2
+                      if W.mid()+2*(q.mid()-cos(v))+(L.mid()-a.mid()+P.mid()-2*v-Z.mid()-2*(h.mid()-sin(v)))*sin(v)/(1-cos(v))>H.mid():l=v
+                      else:z=v
+                  z=round(v*D);g=max(2000000,3*(q.b-q.a))
+                  while g<D//2:
+                      if z+g>=31*D//10:return
+                      i=max(P.a,z-g)
+                      if i>P.a and (delta.a<0 or eval0(E(i,i))[3].a<0):
+                          if delta.a<0:i=P.a
+                          else:g*=2;continue
+                      if z+g>P.b and eval0(E(z+g,z+g))[3].b<0:
+                          r=E(i,z+g);break
+                      g*=2
+                  else:return
+              M,V,T,F=eval0(r);G=T-M;J=H-V
+              if min(G.a,J.a)<=0:return
+              if delta.a>0:j=r
+              else:
+                  G0=L-a-P-Z;J0=H-W
+                  if min(G0.a,J0.a)<=0:return
+                  j0=acos((sq(J0)-sq(G0))/(sq(J0)+sq(G0)))
+                  j=hull(j0,r) if delta.b>=0 else j0
+              e=(sq(J)+sq(G))/(2*G);n=T-e
+              ell=(A-m)/(H-C);a1=1+sq(ell*sinbox(r))
+              zL=(aa-ps+beta)*sqrt(1-sq(cb))
+              slope=q/h
+              if delta.a<=0:slope=big(slope,(sq(J0)-sq(G0))/(2*G0*J0))
+              wx=B-slope*zL
+              wy=mixed(B+2*q*w,A-ell*upper(h*aa+Cs-C))
+              tests=dict(wide=mixed(wx,wy)-qtr(147,100),wx=wx,wy=wy,wedge=W-C if q.a>=D*3//100 else E(1),
+                  start=aa*(H-W)-2*(-D0)*h/(1+q) if delta.a<=0 else E(1),
+                  m=m,b=b,cb=cb,margin=E(1)-cb,Z=Z,B=B,tall=J,throat=Z+2*(h-1),
+                  G=G,e=e,n=n,ell=ell,cone=a1*sq(a1)-1-sq(ell),early=aa-ps+beta,
+                  rev=qtr(3795,1000)-aa-r+P,late1=L-m-beta-qtr(3795,1000),
+                  late2=L-n-j-qtr(3795,1000),delta=delta-D0 if q.a>=D*3//100 else E(1))
+              if q.a<D*3//100 and q.b>D*4//100:return
+              if min(x.a for x in tests.values())<10**9:return
+              return tests
+          out=[];bad=[];small={}
+          def sub(i,j):
+              try:t=shot(E(i,j))
+              except (ValueError,AssertionError):t=None
+              if t is None:
+                  if j-i<=1000000:
+                      bad.append([i,j])
+                      if len(bad)>3:
+                          print('FAILED',bad,flush=True)
+                          raise RuntimeError
+                      return
+                  k=(i+j)//2;sub(i,k);sub(k,j);return
+              out.append([i,j])
+              for k,v in t.items():small[k]=min(small.get(k,(10**30,i,j)),(v.a,i,j))
+          for i in range(882):sub(i*(D//1000),(i+1)*(D//1000))
+          print('CHECKED',len(out),len(bad),small,flush=True)
+          assert not bad
+          with open('stagger_verified.json','w') as fp:json.dump(dict(boxes=out,end={k:enc(v) for k,v in end.items()},lower=small),fp)
+          VERIFY_SOURCE
+          python -u verify.py
+          sha256sum verify.py stagger_verified.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-148
+          name: spatial-meridians-149
           path: |
-            ${{ runner.temp }}/stagger.py
-            ${{ runner.temp }}/stagger.json
+            ${{ runner.temp }}/verify.py
+            ${{ runner.temp }}/stagger_verified.json
