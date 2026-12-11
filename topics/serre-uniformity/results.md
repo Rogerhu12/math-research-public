@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-actual-cartan-fields-with-few-small-middle-character-tests**](results/R2119-the-actual-cartan-fields-with-few-small-middle-character-tests.md) 已证明。p≡3 mod 4，有绝对 ρ>0。√p 以下中间指标检测素数在实际二次域非惰性的数目若少于 n=⌊p^ρ⌋，这种域在任意固定多项式判别式范围内仅 p^{o(1)} 个，在 p≤Y≤exp(p^{2ρ}) 内至多 √Y 个，更高范围至多 O(Y exp(−cn)) 个。非例外域且 1≤t≤n/4 的全部未达二层极点元组满足相对密度 ≤p^{−n/5} 的条件。
+
 - [**R2119-the-middle-character-with-all-denominator-corrections-including-negative-one-primes**](results/R2119-the-middle-character-with-all-denominator-corrections-including-negative-one-primes.md) 已证明。p≡3 mod 4 时，中间指标在任意分母的全部小检测素数上满足同一线性方程。每个深度未达二层的极点恰贡献一列，q≡±1 两种符号都有效。给出列满秩的精确密度。若 N 个不超过 √p 的检测素数中至少四分之一在实际二次域非惰性，且此类极点数 t 在 1 到 N/16，则全部 t 元组满足相对密度 ≤p^{−N/17} 的必要条件。
 
 - [**R2119-many-small-primes-detecting-one-and-the-same-middle-character**](results/R2119-many-small-primes-detecting-one-and-the-same-middle-character.md) 已证明。p≡3 mod 4 时，对于 1/4<α≤1/2，至少 p^{α−1/4−ε} 个 ℓ≤p^α 单独检出中间指标 r=(p+1)/2 的圆分单位类。对整点或该指标除子为零模 p 的原点，各自确定同一提升多项式的值。以虚二次域短理想积在类群中的唯一性控制检测失败的分裂素数，再用 Burgess 与 Siegel。阈值无效。
