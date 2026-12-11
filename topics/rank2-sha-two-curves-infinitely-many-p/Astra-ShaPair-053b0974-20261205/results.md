@@ -335,3 +335,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.536.** [Exact loss for one auxiliary conductor at all precisions](results/R57-536.md). 若 v 是 ℓ+1 的 q 赋值，s 是 Heegner 迹非零的纯 q 角色层数，e 是其循环格的饱和商不变量长度，则 b=v−s+e。经典导数模 qᵃ 的阶恰为 q^max(0,a−b)，只需 2b<v 即证原主部有限。
 
 - **R57.537.** [Full precision for one and two primes by replacing auxiliary factors](results/R57-537.md). 用一个任意深的新素数同时检出导数和互补符号测试类，整体互反只留两项。可以逐个替换辅助因子且不降低导数阶，R528 的额外精度条件完全去掉。故单导子只需迹零格中点的余不变量非零。
+
+- **R57.538.** [All one-prime derivatives at all depths are contractions of a single integral tensor](results/R57-538.md). 单素数经典导数全部来自有理点。不同辅助素数的互反和任意深的对偶生成给出统一张量 C∈∧²T⁺⊗T⁻，C 非零即两符号余秩为二和一，原主部长度至多 C 的可除指数的两倍。
