@@ -1,4 +1,4 @@
-name: Develop the fixed polar boundary from its certified height traces and mirror axes
+name: Complete the true cap height comparison on the two outstanding radial strips
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 98510bca9988dfe18d899b13df1414e61b092b04
+      NEW_SOURCE: 00a6d46e2ed20d1499dacd4592e0c670a0e993e2
       LAST_READ: 2e81f4953ec6b76470d39dcdf3cbe8f32976ecba
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -55,7 +55,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "true_cap_trace.py"
+              assert path == "complete_cap_height.py"
               pathlib.Path(path).write_text(code)
           zz=json.loads(fetch("e0ab9cf49c0bba652fa08df281834fa22d8d61be"))
           pathlib.Path("interval_mixed_cap.py").write_text(zz["interval_mixed_cap.py"])
@@ -96,7 +96,7 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py true_cap_tensor.py interval_mixed_cap.py true_cap_trace.py
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py true_cap_tensor.py interval_mixed_cap.py complete_cap_height.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
       - name: Restore each independently certified radial strip and the unchanged physical height controls
         run: |
@@ -113,11 +113,11 @@ jobs:
                   assert sorted(f.namelist())==[pre+".json",pre+".npz"]
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Enclose every true material boundary position and Darboux frame in the fixed mirror gauge
+      - name: Pay the first boundary derivative at the proved full-time tensor tolerance
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","true_cap_trace.py"])
+          p=subprocess.Popen(["python","complete_cap_height.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -126,8 +126,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-cap-physical-boundary-${{ matrix.part }}
+          name: fixed-cap-first-comparison-${{ matrix.part }}
           path: |
-            true-cap-boundary-frame.json
-            true-cap-boundary-frame.npz
+            fixed-cap-global-height.json
           retention-days: 30
