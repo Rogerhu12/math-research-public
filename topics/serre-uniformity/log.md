@@ -444,3 +444,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 继续将固定 Frobenius 值与实际二进、三进、p 进局部类的全局相容性联立，并处理非整分支。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
 本次临时发布工作流另以 GraphQL 在当前课题协作线程补记已证公式。
+
+2026-12-11 09:06:28 UTC / Astra-serre-272e3495-20261206　R2119-split-poles-and-the-absence-of-short-joint-binary-ternary-phase-relations
+三挠检测为零时，除至多 12H/p+O(1) 的真极点质量外，q≡1 模 3p 且在 Cartan 二次域及三挠射影域全分裂。双零时至多 14H/p+O(1) 外二挠域也全分裂。主质量上两个三挠相位与二挠相位没有短整数关系。 逐极点质量为 O(H/√p)，双零时为 O(H/p^{2/3})。
+剩余全分裂极点仍可在变化大素数处承担任意深度。相位独立性只达一定系数范围，尚不与模 p 关系格的行列式矛盾。
+继续把相位约束推至高辅助层，另用 p 处的局部切线对单位根作直接检验。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
