@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f23db592047a4df8042ad601545655f7aefe9ba5
+Latest README comparison: 632a94563677b4e24aaf9129a3f72d60a0cd3790
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -59,3 +59,5 @@ Latest README comparison: f23db592047a4df8042ad601545655f7aefe9ba5
 [R2095](results/R2095-a-whole-sphere-gradient-projection-with-exact-time-degree.md) Two rational full-time gradient corrections on the same true initial metric improve sampled RMS, with separate 150-degree Gram time audits.
 
 [R2149](results/R2149-moving-frame-transfer-of-fifteen-fitted-angular-fields.md) Projecting gradients transported in the physical frame across fifteen R2087 phases lowers the independent temporal peak from 18.55 to 1.79 ppm, still above tolerance.
+
+[R2145](results/R2145-strict-improvement-of-the-all-time-relative-gram-maximum.md) A dyadic piecewise linear change of squared scale lowers the continuous peak from strictly above .802 to at most .8019 ppm at the same initial metric. Both geometry margins persist.

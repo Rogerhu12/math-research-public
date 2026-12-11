@@ -1,0 +1,20 @@
+{
+  "source": {
+    "revision": "752d1f802483e48984e622829d60bd66ae32b173",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "refine.py",
+        "terminator": "REFINE_WORD",
+        "bytes": 2222,
+        "sha256": "875d78ee3546448fc254a8cc2046f8fcb2f3c6d192d4c1e68af71a91b36c244b"
+      },
+      {
+        "name": "tally.py",
+        "terminator": "TALLY_WORD",
+        "bytes": 595,
+        "sha256": "ce0bb4d24339b0c2250b8a95671f2b70a0148a73033da4ec9cbd0783404de004"
+      }
+    ]
+  }
+}

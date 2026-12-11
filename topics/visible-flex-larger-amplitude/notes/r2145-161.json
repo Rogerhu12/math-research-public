@@ -1,0 +1,26 @@
+{
+  "source": {
+    "revision": "0b609bd533094e219f4c09a0f5f8cb3baf07056c",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "old_witness.py",
+        "terminator": "OLD_EXACT_WORD",
+        "bytes": 2055,
+        "sha256": "a595946c790bff9c199573e3c67fafdf1aa4f0e1532500fd1c8ccc725abff8fa"
+      },
+      {
+        "name": "scaled_source.py",
+        "terminator": "SCALED_WORD",
+        "bytes": 2725,
+        "sha256": "5cdacec5e7f808c791a80dd93683dbfd14e6793eaef18fa55ffd46530d15020a"
+      },
+      {
+        "name": "summarize.py",
+        "terminator": "SUMMARY_WORD",
+        "bytes": 533,
+        "sha256": "0e6495f3b30634a32b34274b1c159279f30da03bad9c2a7b75a82f4d970713da"
+      }
+    ]
+  }
+}
