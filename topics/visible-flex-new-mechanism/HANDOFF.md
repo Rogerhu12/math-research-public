@@ -30,7 +30,7 @@
 
 ## B global　完整闭球的材料与补面
 
-[双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)绕开原两端对。初径样本7.52086，17钟全对数谱1.90453→.75417，独立两号2.25969/2.99610，尚缺全时管与同g。
+[双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)绕开原两端对。D₀<7.52214062，两端管≥.75221436、同末双签>2.26795014/2.72105271、像差≥.06145。17钟谱1.90453→.75417；尚缺全时管与同g。
 
 [第276站的双积分闭族](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)全时reach≥.80762、D₀<8.07614、双号>2.42380、去标>.1536；真两端任意注册共同误>.0037。另192步三积分球全管≥.815286、双宏>2.46644；595段另一双积分球全管≥.82483、双签>2.47652/3.31783。[另行32步实体](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)严双签>2.42862135/3.08660930、像差>.27071，真焦<.802517已失原管。
 
