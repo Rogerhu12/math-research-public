@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-product-bound-for-the-depth-of-all-true-poles-on-a-common-standard-line**](results/R2119-a-product-bound-for-the-depth-of-all-true-poles-on-a-common-standard-line.md) 已证明。标准重数一时，全体真极阶数的对数总和满足关于参考点的典范高度、支撑及分裂型的乘积上界。用 q+1−T_q 把乘法标签的参考点送入形式群，避免对超越对数比直接使用乘积公式。
+
 - [**R2119-simultaneous-reconstruction-and-the-total-exceptional-depth-at-every-true-pole-from-one-standard-binary-line**](results/R2119-simultaneous-reconstruction-and-the-total-exceptional-depth-at-every-true-pole-from-one-standard-binary-line.md) 已证明。二挠标准重数一时，真极点处由同一参考点各嵌入对数比恢复 Tate 参数。用有限群角色投影的迹逐嵌入刻画首项分母，无任一嵌入可恢复的极点总质量至多 p(p−1)log(p(p+1)/(p−1))。
 
 - [**R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two**](results/R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two.md) 已证明。二惰性复三次域的 CM 方向模二恰为普通分支微分比值在带号 CM 约化和上的平方。模 2^n 的方向向量由同一微分前 (4n+7)p(p²−1)/24 个尖点系数决定。该公式无须假定原始性。
