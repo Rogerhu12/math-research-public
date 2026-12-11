@@ -1,4 +1,4 @@
-name: Certify the fifth exact fixed-boost response on a local shoulder interval
+name: Solve the two spherical shoulder equations with a moving material waist turn and a phased explicit cap
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6]
+        part: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,8 +20,8 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 89da6ec57cb87ab3b5347a14ed58593714d360f9
-      LAST_READ: 04b74f0bdf923c9572ea1bb0841139a3370544ed
+      NEW_SOURCE: 3dec5cc054303503201732f3cda9704c4ed1420e
+      LAST_READ: 2de71e3bf1aaa60060cbadd3150a65245e862cbb
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -55,8 +55,10 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path in ("local_fifth_rank.py","combine_fifth_rank.py")
+              assert path == "joint_compensated_shoulder.py"
               pathlib.Path(path).write_text(code)
+          for key,name in [("acb9874458fdee9d2e79605c3490d8e454288b2d","spherical_cartan_shoulder.py"),("89d2193f2aeae805862ca54424edb1f24d4ead3b","compensated_meridian.py"),("4dc5f92c958b29c1fade317d8fec18e011c6dedb","broad_physical_potential.py")]:
+              pathlib.Path(name).write_text(json.loads(fetch(key))[name])
           prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
           pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
@@ -92,13 +94,245 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py local_fifth_rank.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Solve the measured meridian exit conditions on two compact displacement families
+          cat > mobile_rim_shoulders.py <<'PY_MOBILE'
+          """Fit both spherical shoulder equations with an actual moving waist turn and a rigidly placed explicit polar disk."""
+          import json,os,copy
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import BarycentricInterpolator
+          from scipy.signal import resample
+          from scipy.linalg import solve
+          import jax
+          import jax.numpy as j
+          import spherical_cartan_shoulder as sph
+          import joint_compensated_shoulder as joint
+          import broad_physical_potential as bp
+          import compensated_meridian as mother
+          
+          def linspaceq(n):
+              return 2*np.pi*np.arange(n)/n
+          
+          def endpoint_row(n):
+              # Differentiation at y=1 for the ideal Lobatto grid. Obtain both rows
+              # by applying the small one-dimensional matrix to cardinal data.
+              x=(1-np.cos(np.pi*np.arange(n+1)/n))/2
+              weights=(-1.)**np.arange(n+1);weights[[0,-1]]*=.5
+              out=np.empty((n+1,n+1))
+              for i in range(n+1):
+                  xx=x[i]-x;xx[i]=1
+                  row=weights/(weights[i]*xx);row[i]=0;row[i]=-row.sum();out[i]=row
+              return out[-1],out[-1]@out
+          
+          def direction_data(n,to):
+              q=linspaceq(n);p,m=sph.physical(np.array([0.]),q);p=p[:,0];m=m[:,0]
+              X,U,V,XX,_,QQ=p;speed=sph.norm(V);T0=V/speed[:,None];T1=m[2]/speed[:,None]
+              a=np.unwrap(np.arctan2(T0[:,1],T0[:,0]));b=np.unwrap(np.arctan2(T1[:,1],T1[:,0]))
+              d=b-a;d-=2*np.pi*np.rint(d[0]/(2*np.pi))
+              lift=(sph.dq(a-q,0)+1,sph.dq(d,0))
+              E=sph.dot(U,U);G=sph.dot(V,V);f=sph.dot(U,V);D=E*G-f*f
+              nu=sph.unit(np.cross(U,V));K=(sph.dot(XX,nu)*sph.dot(QQ,nu)-sph.dot(p[4],nu)**2)/D
+              gx=(G*sph.dot(XX,U)-f*sph.dot(XX,V))/D;gq=(E*sph.dot(XX,V)-f*sph.dot(XX,U))/D
+              # Real evaluation of the periodic interpolation from an even oversampled
+              # waist onto the material collocation grid. Radial derivative uses U=const.
+              cardinal=resample(np.eye(n),to,axis=0)
+              return tuple(j.asarray(z) for z in (q,U,vxy(T0),T0[:,2],speed,a,d,lift[0],lift[1],K,D,G,gx,gq,np.mean(X,0),np.mean(m[0],0),cardinal))
+          
+          def vxy(T):return np.sqrt(T[:,0]**2+T[:,1]**2)
+          
+          def cap_field(nq,P,M):
+              # Only position is used. Its exact y=1 two-jet is invariant under the
+              # R1876 center repair. The small interpolation/evaluation error is monitored.
+              data=np.load('source-data/whole-radial-cartesian-cap.npz')
+              source=data['position'];nt,nr,ns,_=source.shape
+              assert (nt,nr,ns)==(25,145,257)
+              d1,d2=endpoint_row(nr-1);u,r,z,h,p,px,V=mother.base(float(sph.L))
+              uy=p*p-px/2-u*u;yx=-u;yxx=u*u-uy
+              X=source[:,-1];Y=np.einsum('i,tijc->tjc',d1,source);YY=np.einsum('i,tijc->tjc',d2,source)
+              U=yx*Y;A=yx*yx*YY+yxx*Y
+              jets=np.stack((X,U,sph.dq(X,1),A,sph.dq(U,1),sph.dq(X,1,2)),axis=1)
+              jets=resample(jets,nq,axis=2)
+              coeff=np.polynomial.chebyshev.chebfit(np.cos(np.pi*np.arange(nt)/(nt-1)),jets.reshape(nt,-1),nt-1).reshape(jets.shape)
+              def align(src,dst):
+                  a=src[0];b=dst[0];ac=a-a.mean(0);bc=b-b.mean(0)
+                  phase=np.arctan2(np.sum(ac[:,0]*bc[:,1]-ac[:,1]*bc[:,0]),np.sum(ac[:,:2]*bc[:,:2]))
+                  cs,ss=np.cos(phase),np.sin(phase);R=np.array([[cs,-ss,0],[ss,cs,0],[0,0,1.]])
+                  tr=b.mean(0)-R@a.mean(0)
+                  check=src@R.T;check[0]+=tr
+                  return phase,tr,np.max(abs(check-dst),axis=(1,2))
+              vals=[align(jets[i],dest) for i,dest in [(0,P),(-1,M)]]
+              phase=np.unwrap([a[0] for a in vals]);tr=np.array([a[1] for a in vals]);er=[a[2].tolist() for a in vals]
+              return j.asarray(coeff),j.asarray(phase),j.asarray(tr),er
+          
+          def cheb_vec(t,n):
+              a=1-2*t;out=[j.ones_like(a),a]
+              for k in range(2,n):out.append(2*a*out[-1]-out[-2])
+              return j.stack(out[:n],axis=-1)
+          
+          def fft_primitive(V):
+              n=V.shape[1];k=j.fft.fftfreq(n,1/n);coef=j.fft.fft(V,axis=1)
+              coef=coef.at[:,0].set(0j);k=k.at[0].set(1)
+              return j.fft.ifft(coef/(1j*k[None,:,None]),axis=1).real
+          
+          class Model:
+              def __init__(self,ns,nq,t,control,modes,order):
+                  self.field=sph.Field(ns,nq,t,(modes,6,order),False)
+                  h=sph.L/ns;nodes=np.linspace(0,sph.L,ns+1);f=self.field
+                  xx=np.r_[np.stack((nodes[:-1],nodes[:-1]+h*(.5-1/np.sqrt(12)),nodes[:-1]+h*(.5+1/np.sqrt(12))),axis=1).ravel(),sph.L]
+                  # The old material-data evaluator needs only x, q, and time arrays.
+                  from types import SimpleNamespace
+                  sample=SimpleNamespace(x=xx,q=linspaceq(nq),t=t)
+                  G,rad,P,M=joint.Block.data(sample,bp.Direct(control,True),True)
+                  self.field.g=j.asarray(G);self.field.rad=j.asarray(rad);self.field.refs=j.asarray(np.stack((P,M)))
+                  self.t=j.asarray(t);self.times=t;self.nq=nq
+                  self.wdata=direction_data(256,nq)
+                  self.cc,self.cp,self.tr,self.endAudit=cap_field(nq,P[:,-1],M[:,-1]);self.field.deltaEnd=self.endAudit
+                  self.T=j.asarray(sph.timebase(t,order));self.clock=j.asarray(np.polynomial.legendre.legvander(2*t-1,order-1))
+                  self.order=order;self.k=4;self.nfield=f.nfield;self.nvar=f.nfield+order*(self.k+4)
+                  self.strongBase=(G,rad)
+              def build(self,c):
+                  f=copy.copy(self.field);o=self.order;k=self.k;t=self.t;cc=c[f.nfield:].reshape((o,k+4))
+                  theta=self.T@cc[:,:k];vtime=self.clock@cc[:,k];sc=j.exp(vtime)
+                  clock=t*sc/(1-t+t*sc)
+                  q,U,vxy,z,speed,a,d,ap,dp,K,D,G,gx,gq,mean0,mean1,mat=self.wdata
+                  freq=2*j.arange(1,k+1);sn=j.sin(q[:,None]*freq);co=j.cos(q[:,None]*freq)
+                  ang=a[None]+t[:,None]*d+theta@sn.T
+                  turn=ap[None]+t[:,None]*dp+theta@(freq*co).T
+                  T=j.stack((vxy*j.cos(ang),vxy*j.sin(ang),j.broadcast_to(z,ang.shape)),axis=-1)
+                  V=speed[None,:,None]*T
+                  X=fft_primitive(V)+((1-t[:,None])*mean0+t[:,None]*mean1)[:,None,:]
+                  U=j.broadcast_to(U,X.shape);N=j.cross(T,U);N=N/j.linalg.norm(N,axis=-1,keepdims=True)
+                  Tq=sph.qq(T,1);kn=j.sum(Tq*N,axis=-1)/speed
+                  # The signed kn is checked on every true/validation grid. A continuous
+                  # extension at tiny kn is used only to make rejected trials evaluable.
+                  safe=j.where(kn>=0,j.maximum(kn,1e-4),j.minimum(kn,-1e-4))
+                  XX=gx[None,:,None]*U+gq[None,:,None]*V+(K*D/G/safe)[...,None]*N
+                  jets=j.stack((X,U,V,XX,sph.qq(U,1),sph.qq(V,1)),axis=1)
+                  f.w=j.einsum('an,tknc->tkac',mat,jets)
+                  f.waist_rad=sph.norms(j.moveaxis(f.w,1,0),j)
+                  tar=j.einsum('td,daqc->taqc',cheb_vec(clock,25),self.cc)
+                  yaw=(1-clock)*self.cp[0]+clock*self.cp[1];trans=(1-clock[:,None])*self.tr[0]+clock[:,None]*self.tr[1]
+                  pose=self.T@cc[:,k+1:];tilt,tx,tz=pose.T
+                  cy=j.cos(yaw);sy=j.sin(yaw);ct=j.cos(tilt);st=j.sin(tilt);zz=j.zeros_like(cy)
+                  R=j.stack((j.stack((ct*cy,-ct*sy,st),-1),j.stack((sy,cy,zz),-1),j.stack((-st*cy,st*sy,ct),-1)),-2)
+                  f.cap=j.einsum('tij,takj->taki',R,tar)
+                  translation=trans+j.stack((tx,zz,tz),-1)
+                  f.cap=f.cap.at[:,0].add(translation[:,None,:])
+                  return f,kn,turn,clock
+              def parts(self,c):
+                  f,kn,turn,clock=self.build(c);ans=f.run(c[:f.nfield])
+                  gram,rX,rU,rV,_,gap,ax,y,X,U,V,_=ans
+                  # The actual lifted value and first two radial derivatives at this end
+                  # equal those of the target radius. Differentiate the spherical Cartan
+                  # equations analytically in x, including the rotation about the radius.
+                  r,rx,rq,rxx=sph.norms(j.moveaxis(f.cap,1,0),j)
+                  E,ff,G,dd,gx,gq=f.g[:,-1]
+                  frac=j.maximum(ax[:,-1],.006);gp=j.maximum(gap[:,-1],.006);rp=j.maximum(r,.12)
+                  ap=E*frac;rt=j.sqrt(ap);Av=rt/rp
+                  Avx=(gx*E+gq*ff-rx*rxx)/(rp*rt)-Av*rx/rp
+                  n=X[:,-1]/rp[...,None];e1=(U[:,-1]-rx[...,None]*n)/rt[...,None];e2=j.cross(n,e1)
+                  pv=(E*rq-ff*rx)/dd;hess=rxx-gx*rx-gq*rq
+                  spin=(gq+pv*(ap/rp-hess)/gp)*ans[-1]*j.sqrt(dd*gp)/ap
+                  Ux=(rxx-rp*Av**2)[...,None]*n+(2*rx*Av+rp*Avx)[...,None]*e1+(rp*Av*spin)[...,None]*e2
+                  exx=(Ux-f.cap[:,3])/j.linalg.norm(f.cap[:,1],axis=-1,keepdims=True)
+                  return gram,rX,rU,rV,exx,gap,ax,y,kn,turn,clock,X,U,V
+              def res(self,c):
+                  gram,x,u,v,ux,gap,ax,y,kn,turn,clock,*_=self.parts(c);a=gram.shape[1]**.5
+                  return j.concatenate((gram[...,1:].ravel(),(2*a*x).ravel(),(.83*a*u).ravel(),(.65*a*v).ravel(),
+                                        (.12*a*ux).ravel(),(6*j.minimum(0.,gap[:,::3]-.018)).ravel()))
+              def stat(self,c):
+                  gram,x,u,v,ux,gap,ax,y,kn,turn,clock,*_=self.parts(c)
+                  mi=j.min;ma=j.max;dist=lambda w:ma(j.linalg.norm(w,axis=-1))
+                  return j.stack([mi(gap),mi(ax),mi(y),mi(abs(kn)),mi(turn),ma(abs(gram[...,0])),ma(abs(gram[...,1])),
+                                  ma(abs(gram[...,2])),dist(x),dist(u),dist(v),dist(ux),mi(clock),ma(clock)])
+              def calib(self,c):
+                  f,kn,turn,clock=self.build(c)
+                  ans=sph.diagnose(f,np.asarray(c[:f.nfield]))
+                  return ans
+          def prolong(c,old,new):
+              # Nested least squares only transfers the radial scalar seed. If knot sets
+              # differ this does not redefine either completed original trajectory.
+              x=np.linspace(0,sph.L,601);B=sph.space(x,new.sx.shape[-1])[0];A=sph.space(x,6)[0]
+              oldc=c.reshape(old.shape)
+              v=np.einsum('bj,tjk->tbk',A,oldc);dst=np.zeros(new.shape)
+              n0=min(oldc.shape[0],dst.shape[0]);k0=min(oldc.shape[2],dst.shape[2])
+              for t in range(n0):
+                  dst[t,:,:k0]=np.linalg.lstsq(B,v[t,:,:k0],rcond=1e-12)[0]
+              return dst.ravel()
+          def main():
+              word=int(os.environ['SECTION']);base=np.load('mother-data/broad-potential.npz')['controls'][1] # .004 or .005
+              seed=np.load('joint-prior/joint-meridian-shoulder.npz')['control']
+              ns,nq,nt,modes,order,steps=((30,47,9,7,3,24),(38,59,11,9,3,30))[word]
+              tt=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2
+              a=Model(ns,nq,tt,base,modes,order)
+              probe=Model(ns+23,nq+22,np.sort(np.r_[np.linspace(0.,1.,13),.042,.137,.352,.687,.821,.961]),base,modes,order)
+              old=sph.Field(12,23,np.array([0.,.5,1.]),(6,4,2),False)
+              c=np.zeros(a.nvar);c[:a.nfield]=prolong(seed,old,a.field)
+              fn=jax.jit(a.res);st=jax.jit(probe.stat);dq=jax.jit(jax.vmap(lambda v,c:jax.jvp(a.res,(c,),(v,))[1],in_axes=(0,None)))
+              audit=np.asarray(st(c));print('MOBILE_RIMS_INITIAL',word,audit.tolist(),a.endAudit,flush=True)
+              if min(audit[:5])<=0 or not np.isfinite(audit).all():raise ValueError(('invalid primary seed',audit))
+              kmin=.35*audit[3];tmin=.35*audit[4]
+              n=len(c);eye=np.eye(n);vec=np.sin(np.arange(n)+.37);vec/=np.linalg.norm(vec)
+              fd=(np.asarray(fn(c+2e-6*vec))-np.asarray(fn(c-2e-6*vec)))/4e-6
+              jv=np.asarray(dq(np.repeat(vec[None],4,axis=0),c))[0]
+              check=np.linalg.norm(fd-jv)/max(1e-12,np.linalg.norm(fd))
+              if not np.isfinite(check) or check>.003:raise ValueError(('derivative',check))
+              history=[];damp=.002
+              for it in range(steps):
+                  rr=np.asarray(fn(c));cols=[]
+                  for k in range(0,n,4):
+                      v=eye[k:k+4]
+                      if len(v)<4:v=np.vstack((v,np.zeros((4-len(v),n))))
+                      cols.extend(np.asarray(dq(v,c))[:min(n-k,4)])
+                  J=np.asarray(cols).T
+                  w=np.sqrt(1+2.5*np.minimum(5.,abs(rr)/max(.002,float(np.quantile(abs(rr),.85))))**2)
+                  mm=w[:,None]*J;b=w*rr;diag=np.sum(mm*mm,axis=0);diag=np.maximum(diag,max(diag)*1e-9+1e-14)
+                  dc=solve(mm.T@mm+damp*np.diag(diag),-mm.T@b,assume_a='pos')
+                  step=min(1.,.16/max(1e-8,np.quantile(abs(J@dc),.997)));dc*=step
+                  obj=np.mean(b*b);alpha=0.;new=obj;last=None
+                  for v in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                      cc=c+v*dc;ss=np.asarray(st(cc));val=np.asarray(fn(cc));cost=float(np.mean((w*val)**2))
+                      if not np.isfinite(ss).all() or min(ss[:5])<=0 or ss[0]<.008 or ss[3]<kmin or ss[4]<tmin or not cost<obj*(1-1e-10):
+                          last=ss.tolist();continue
+                      c=cc;audit=ss;alpha=v;new=cost;break
+                  damp=max(.00002,damp*.69) if alpha else min(2.,damp*3)
+                  history.append(dict(step=it,alpha=alpha,objective=float(new),probe=audit.tolist(),lastRejected=last))
+                  print('MOBILE_RIMS_STEP',word,it,alpha,new,audit.tolist(),flush=True)
+              F=Model(92+8*word,123+12*word,np.sort(np.r_[np.linspace(0.,1.,21),.0173,.0831,.1977,.34751,.62109,.86717,.95421]),base,modes,order)
+              obs=np.asarray(jax.jit(F.stat)(c));full=F.calib(c)
+              if not np.isfinite(obs).all():raise ValueError('independent physical validation')
+              out=dict(word=word,steps=steps,rimCorrection=F.endAudit,calibration=check,independent=obs.tolist(),
+                       validation=full,history=history,mother=base.tolist(),orders=[modes,6,order])
+              Path('mobile-physical-rims.json').write_text(json.dumps(out,allow_nan=False))
+              np.savez_compressed('mobile-physical-rims.npz',controls=c,mother=base,orders=[modes,6,order])
+              print('INDEPENDENT_MOBILE_RIMS',word,obs.tolist(),full['ends'],flush=True)
+          if __name__=='__main__':main()
+          PY_MOBILE
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
+      - name: Restore the independently enclosed Cartesian polar disk at its original representative
+        run: |
+          python - <<'PY'
+          import os,hashlib,zipfile,pathlib,subprocess
+          items=[[16517151383,14971763,"edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff","source-data","whole-radial-cartesian-cap"]]
+          import os
+          word=int(os.environ["SECTION"])
+          items.append([[16521220545,4851,"dad46a51152ab238b07773f8812389833a21dfc070b995f0a5048c81a376c7e2","joint-prior","joint-meridian-shoulder"],[16520790939,4431,"9c81e95d44ed656c1c984b7a575e42d6fdcfeedb2cc3698307e4c73e279b096e","joint-prior","joint-meridian-shoulder"]][word])
+          items.append([[16518574355,3411,"179d52b68c7972595d55469fd4dd6f4fed8f7ea8e2dd74fc5ba18fbdeef98e26","mother-data","broad-potential"],[16518149529,3439,"f44e0a790fb9baa1ab9b1b746dba765b89f11d05235451bd56befa536df3ef07","mother-data","broad-potential"]][word])
+          for item,size,sha,d,pre in items:
+              url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+              z=pathlib.Path(str(item)+".zip")
+              subprocess.run(["curl","-fsSL","--retry","3","-H","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output",str(z)],check=True)
+              assert z.stat().st_size==size and hashlib.sha256(z.read_bytes()).hexdigest()==sha
+              out=pathlib.Path(d);out.mkdir()
+              with zipfile.ZipFile(z) as f:
+                  assert sorted(f.namelist())==[pre+".json",pre+".npz"]
+                  for p in f.namelist():(out/p).write_bytes(f.read(p))
+          PY
+      - name: Transport the actual waist frame and fit the full spherical annulus to the fixed cap rim
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","local_fifth_rank.py"])
+          p=subprocess.Popen(["python","mobile_rim_shoulders.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -107,110 +341,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-boost-response-${{ matrix.part }}
+          name: physical-two-rim-spherical-annulus-${{ matrix.part }}
           path: |
-            fifth-control.json
-          retention-days: 30
-  combine:
-    needs: spherical
-    runs-on: ubuntu-latest
-    timeout-minutes: 240
-    env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      WORD: '0'
-      SECTION: '0'
-      PART: waist
-      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 89da6ec57cb87ab3b5347a14ed58593714d360f9
-      LAST_READ: 04b74f0bdf923c9572ea1bb0841139a3370544ed
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
-    steps:
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Partial pull, compare all three rules, and restore exact source
-        shell: bash
-        run: |
-          set -euo pipefail
-          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
-          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
-          export GIT_CONFIG_VALUE_0
-          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
-          python - <<'PY'
-          import hashlib,json,os,pathlib,subprocess
-          from base64 import b64decode
-          from urllib.request import Request,urlopen
-          def fetch(oid):
-              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
-                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
-              with urlopen(req,timeout=60) as f: obj=json.load(f)
-              assert 0<obj["size"]<100000,(oid,obj["size"])
-              raw=b64decode(obj["content"])
-              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
-              return raw
-          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
-          rules["README.md"]="a789bb81"
-          pathlib.Path("rules.json").write_text(json.dumps(rules))
-          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
-          package=json.loads(fetch(os.environ["NEW_SOURCE"]))
-          for path,code in package.items():
-              assert path in ("local_fifth_rank.py","combine_fifth_rank.py")
-              pathlib.Path(path).write_text(code)
-          prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
-          pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
-          PY
-          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
-          import json
-          for path in json.load(open("rules.json")): print("/"+path)
-          PY
-          git -C source checkout --quiet main
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
-          cat > read_rules.py <<'PY'
-          import datetime,json,pathlib,subprocess
-          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
-          old=pathlib.Path("old-read").read_text().strip()
-          git("pull","--quiet","--rebase","origin","main")
-          new=git("rev-parse","HEAD")
-          rules=json.load(open("rules.json"))
-          for path,expected in rules.items():
-              actual=git("rev-parse",new+":"+path)
-              diff=git("diff",old,new,"--",path)
-              if diff: print(diff,flush=True)
-              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
-          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
-          pathlib.Path("old-read").write_text(new+"\n")
-          PY
-          python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
-          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
-          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
-          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
-          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
-          python - <<'PY'
-          import pathlib,json
-          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
-          PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py local_fifth_rank.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: fixed-boost-response-*
-          path: original-parts
-      - name: Cover the full retained balancing interval by moment jets
-        run: |
-          python - <<'PY'
-          import pathlib,shutil
-          root=pathlib.Path('parts');root.mkdir()
-          for i in range(7):
-              p=root/str(i);p.mkdir()
-              shutil.copy(pathlib.Path('original-parts')/('fixed-boost-response-'+str(i))/'fifth-control.json',p/'fifth-control.json')
-          PY
-          python combine_fifth_rank.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: full-fifth-rank
-          path: uniform-fifth-rank.json
+            mobile-physical-rims.json
+            mobile-physical-rims.npz
           retention-days: 30
