@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Move material circles in physical radius by matching the column areas before ray inversion. Leave the two collars at their prescribed first jets. Use the previous physical correction and the entire initial form.",
+  "continuation": "Solve a radial clamped quintic for every angular harmonic of the transferred mass. Use its derivative for the common intermediate area and its second derivative for the exact pullback. Compare competing choices of diagonal weight at fixed initial area.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -295,14 +295,27 @@
       "gauss": 8,
       "angles": 137,
       "shift": 0.243,
-      "clocks": 17
+      "clocks": 17,
+      "diag": 0.2,
+      "modes": 60
     },
     {
       "body": 640,
       "gauss": 12,
       "angles": 257,
       "shift": 0.671,
-      "clocks": 33
+      "clocks": 33,
+      "diag": 1.5,
+      "modes": 60
+    },
+    {
+      "body": 352,
+      "gauss": 8,
+      "angles": 137,
+      "shift": 0.243,
+      "clocks": 17,
+      "diag": 4,
+      "modes": 60
     }
   ]
 }
