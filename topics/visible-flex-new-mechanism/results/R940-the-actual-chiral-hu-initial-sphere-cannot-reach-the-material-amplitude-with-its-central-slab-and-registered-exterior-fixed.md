@@ -358,3 +358,21 @@ Start from the saved 36-pose winner. Two independently scaled smooth vertical ma
 | Third complete spatial fit | 2.086272 | 4.94283 | 1.20535 | 4.89380 | .655168 |
 
 Each geometry column takes the peak of ten independently evaluated times. The first spatial fit has terminal area ratio .84059505, minimum centered radius .25635670 and minimum outward-center radius .51610113. Its true sampled positions improve opposite-cap separation and lose the previous one-mark amplitude certificate. The complete coefficients and all section values are preserved in [the joint Cartesian and two-lift calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48891948076), ZIP SHA256 7de7aafa3347a945b421d53447f25dc6dbea5cdf4f16c0188cbac3665bcc1239.
+
+### Independent complete longitude registration and the two signed rigid poses
+
+Start from the first saved Cartesian two-cap position. Each latitude admits a positive material map \(\alpha\mapsto\alpha+\psi_t(r)\). Its three independent radial profiles vanish on open neighborhoods of the pole and the rigid rim. The registered radial derivative includes \(\partial_r\psi\,Y_\alpha\). Thirteen Cartesian and three material variables move while the initial positions and their derivatives are fixed. The independent grid has 173 physical angular samples, 128 material longitudes and held time sections. Each rigid sign uses its own nonnegative weights and a single rigid motion on all antipodally paired marks. The balanced pairs eliminate translation. The true rigid equator contributes at least the value obtained at radius 1.35.
+
+| Physical and material field | Gram error | Focal ratio | Ordinary foot | Opposite foot | Proper witness | Improper witness |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Retained pair | 1.789519 | 6.162905 | 6.175833 | 1.133536 | .691890 | 1.051604 |
+| First start, second fit | 2.853687 | 3.582728 | 3.573370 | 1.629862 | .722915 | 1.065368 |
+| Second start, second fit | 2.877623 | 4.342962 | 4.284371 | 1.782093 | .762098 | 1.060481 |
+
+The last row's largest sampled terminal displacement is .767196, below the .810777 construction threshold. The sampled rigid-rim contact ratio remains .857963. Recovery of all coefficients, marked weights and independent sections uses the [true registered continuation](https://github.com/Rogerhu12/math-research-public/actions/runs/48894422836), ZIP SHA256 9b350b3534bd2e4299af710bd54da0a8be3251ea9507d6a47ea0300e9c193107.
+
+For a new physical crown direction, put \(R=1.055,\ \chi=(1-|x|^2/R^2)_+^3,\ v=z/\sqrt{.47^2+z^2},\ b=vb_1+v^3 b_3\). The world map
+\[
+ (x,z)\longmapsto \left(x+.53R\,\chi\, b/\sqrt{1+|b|^2},z\right)
+\]
+is centrally odd and equals the identity for \(|x|\ge R\). Its horizontal displacement at each fixed height has Lipschitz constant at most \(.53\cdot96/(25\sqrt5)<.911\), so it is a global \(C^2\) diffeomorphism for all coefficient values. The zero-height slice and both true rims are fixed. The full metric, curvature, signed witnesses and both-foot geometry are evaluated on the new position. [Physical crown map and its two-jet](../scripts/r940_displace_the_attained_upper_and_lower_hu_crowns_in_opposite_horizontal_directions_while_fixing_their_true_rim.py)
