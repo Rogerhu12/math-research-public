@@ -84,3 +84,30 @@ $$
 They are the complete symmetric tensor components in the actual orthonormal coframe. The positive clock orientation is checked. The physical target spectrum is obtained by taking reciprocals of the two positive eigenvalues after adding the identity.
 
 All derivatives of the physical fields, potential, shared profile and angular primitive are included. The two global physical corrections retain their implicit chain derivative. Independent integration refinement and the all-time conditions remain to be verified on each resulting accepted physical family.
+
+## Stable curl continuation on the saved physical coefficients
+
+Run 48738544789 completes two further stages with atomic checkpoints after every accepted step. Its independent nine-time checks give the following sampled maxima.
+
+| Retained stage | Angular curl | Relative norm error | Focal quantity | Initial enclosing radius |
+| --- | --- | --- | --- | --- |
+| 0 | 0.39965602786275684 | 0.08751291814263085 | 0.9991474481621276 | 1.4820013521976478 |
+| 1 | 0.3276141136334558 | 0.0946308977232917 | 1.052142739640734 | 1.4932069021938454 |
+
+The curl objective decreases while the relative norm and geometric limits become worse in the later stage. These retained fields do not meet the required fixed-metric or reach criteria. No further unchanged curl-only continuation is scheduled. The direct three-component registered objective is already running on the earlier saved physical cap.
+
+The last common area and mean-curvature targets are $A=1.8254327212200785$ and $S=2.794402951510957$. At the nine sampled times, an independent integral rule differs from those targets by less than $1.1\cdot10^{-14}$. The minimum sampled singular value of the two-variable correction matrix is 0.14722031774591202. These checks do not enclose the intervening times.
+
+The complete-family finite-difference cost check uses a single step of $10^{-6}$ and shows discrepancies larger than the local endpoint derivative audit. A separate multi-step derivative test of the actual implicit correction is therefore being added before changing its representation. The final stage stops after eleven accepted steps when its line search cannot further decrease the cost.
+
+Artifact 16498534617 has archive SHA-256
+
+`f6faa549b5576ecfa05e07d964bd3f5e2a2bcea0ebf6e4b233a00ed2429bfc41`.
+
+| File | SHA-256 |
+| --- | --- |
+| `support-curl-0.npz` | `03f40382551691b783bb0091f55b9ed7d6e2bd4d7b4ecc8e35b92595420e8d68` |
+| `support-curl-1.npz` | `9d85cb40f006eb4c2bf73e33bad6e724a4acc7d3b11c1b1bd90f8cd41c092855` |
+| `support-curl-live.npz` | `5eed0b9f03dcc195db01c2a6cc1e13e18fbb40b9618291237e1cbc72fcc64716` |
+
+The [executed parameters](https://github.com/Rogerhu12/math-research-public/blob/837195794015381342265f00b6ab9b90a1f6da91/topics/visible-flex-new-mechanism/computations/20261211-actual-horizontal-curl-and-relative-norm-continuation.json) and the workflow return specify the retained physical inputs.
