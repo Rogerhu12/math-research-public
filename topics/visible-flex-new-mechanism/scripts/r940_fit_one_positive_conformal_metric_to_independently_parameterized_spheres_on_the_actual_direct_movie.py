@@ -100,8 +100,9 @@ def main():
     axes=states['axes'];m=joint.Model(6);m.centers=list(np.split(axes,np.cumsum([2*i+1 for i in range(6)])))
     a,w=joint.quad(112);mt=m.tab(a);B=free.first.last.RawGeometry(axes,a).B;v=old['donor'];z=B@old['coeff'][0]
     _,_,area,mean,_=free.geo.moments(z,np.zeros_like(z),B@v,w,0.,0.,True);fixed=[mean,mean**2-4*np.pi*area]
-    def section(c):
-        return free.prev.Section(m,c,float(bal['offset']),mt,w,v,fixed)
+    common_offset=0.
+    def section(c,extra=0.):
+        return free.prev.Section(m,c,float(bal['offset'])+common_offset+extra,mt,w,v,fixed)
     ca,cb,cm=[states[k].copy() for k in ('initial','terminal','middle')]
     cmap=states['chart'];L0=int(np.sqrt(len(cmap)))-1;Q=states['rotation']
     _,base,_=next(movie.rigid_seed(axes,orig['physical'][-1],cmap,m,[np.zeros(3)],Q))
@@ -146,11 +147,11 @@ def main():
         if exchange:D.exchange(ss[0])
         diam=D.values(ss[0]);rr=[]
         for guard,sec in zip(guards,ss):
-            if exchange:guard.separate(sec,cfg['radius'])
+            if exchange:guard.separate(sec,.1*max(diam)+cfg['radius_slack'])
             rr.append(guard.budget(sec))
         return ss,train,er(train),er(test),dens,xx,yy,weights,mags,diam,np.array(rr)
     def score(a):
-        return max(a[2])+cfg['wg']*max(0.,cfg['radius']-np.min(a[-1]))+cfg['wm']*max(0.,.3*max(a[-2])+cfg['mark_slack']-min(a[-3]))+8*max(0.,max(a[-2])-cfg['diameter'])
+        return max(a[2])+cfg['wg']*max(0.,.1*max(a[-2])+cfg['radius_slack']-np.min(a[-1]))+cfg['wm']*max(0.,.3*max(a[-2])+cfg['mark_slack']-min(a[-3]))
     h=3e-6;ns=cfg['shape_columns'];ends=np.cumsum([0,*ns]);M=ends[-1];Dcols=np.eye(49)[1:1+max(ns)]
     for step in range(cfg['steps']+1):
         res=evaluate(ca,cb,cm,density,True);sections,train,peaks,validation,density,xx,yy,weights,mags,diam,rr=res
@@ -158,18 +159,21 @@ def main():
         row=[step,score(res),max(peaks),max(validation),min(mags),max(diam),rr.min()]
         hist.append(row);print('COMMON POSITIVE SCALAR AND PHYSICAL CORRECTION',row,'all clocks',peaks,validation,'both signs',mags,flush=True)
         np.savez_compressed(out/'one-common-conformal-metric-and-changed-true-spheres.npz',history=hist,tries=tries,initial=ca,terminal=cb,middle=cm,density=density,clocks=ts,
-                            initial_rays=marks,terminal_rays=mapped,ref_rotation=Q,axes=axes,work=peaks,independent=validation,signs=mags,focal=rr,gauges=np.array([c.phase for c in coords]))
+                            initial_rays=marks,terminal_rays=mapped,ref_rotation=Q,axes=axes,work=peaks,independent=validation,signs=mags,focal=rr,common_parallel_offset=common_offset,gauges=np.array([c.phase for c in coords]))
         if step==cfg['steps']:break
-        N=M+len(density)+6;rot_start=M+len(density);rows=[];rhs=[]
+        N=M+len(density)+8;rot_start=M+len(density);hoff=N-2;dmax=N-1;rows=[];rhs=[]
         def add(A,v,channel):
-            block=np.pad(A,((0,0),(0,4)));block[:,N+channel]=-1;rows.append(block);rhs.extend(v)
+            block=np.pad(A,((0,0),(0,3)))
+            if channel is not None:block[:,N+channel]=-1
+            rows.append(block);rhs.extend(v)
         ds=[[(section(sc.c-h*q),section(sc.c+h*q)) for q in Dcols] for sc in sections]
-        dD=(np.stack([D.values(y)-D.values(x) for x,y in ds[0][:ns[0]]],axis=1)/(2*h));diamrow=np.zeros((len(diam),N));diamrow[:,:ns[0]]=dD;add(diamrow,cfg['diameter']-diam,3)
+        dD=(np.stack([D.values(y)-D.values(x) for x,y in ds[0][:ns[0]]],axis=1)/(2*h));diamrow=np.zeros((len(diam),N));diamrow[:,:ns[0]]=dD;diamrow[:,hoff]=2.;diamrow[:,dmax]=-1.
+        add(diamrow,max(diam)-diam,None);required=.1*max(diam)+cfg['radius_slack']+.0004
         for i,(t,(e,H,W),pm,bk,sc) in enumerate(zip(ts,train,ds,guards,sections)):
             deltaG=np.stack([(core.physical(y,raw)[0]-core.physical(x,raw)[0])/(2*h) for x,y in pm],axis=3)
             J=-np.einsum('nai,nabk,nbi->nik',W,deltaG,W,optimize=True);S=np.zeros((*e.shape,N))
-            fv=bk.fields(bk.small.B,sc,cfg['radius']+.0004)
-            gb=np.stack([(bk.fields(bk.small.B,y,cfg['radius']+.0004)-bk.fields(bk.small.B,x,cfg['radius']+.0004))/(2*h) for x,y in pm],axis=2)
+            fv=bk.fields(bk.small.B,sc,required)
+            gb=np.stack([(bk.fields(bk.small.B,y,required)-bk.fields(bk.small.B,x,required))/(2*h) for x,y in pm],axis=2)
             G=np.zeros((*fv.shape,N))
             for j,z in enumerate((1-t,t,4*t*(1-t))):
                 S[:,:,ends[j]:ends[j+1]]=z*J[:,:,:ns[j]];G[:,:,ends[j]:ends[j+1]]=z*gb[:,:,:ns[j]]
@@ -177,7 +181,12 @@ def main():
             y=coords[i].jets(raw)[0];_,hp,hq=smooth.basis(y,ld)
             gradient=np.einsum("nij,nj->ni",core.frames(y),np.stack((hp@density,hq@density),axis=1))
             gauge=np.cross(y,gradient)
-            S[:,:,rot_start:rot_start+3]=t*gauge[:,None,:];S[:,:,rot_start+3:]=4*t*(1-t)*gauge[:,None,:]
+            S[:,:,rot_start:rot_start+3]=t*gauge[:,None,:];S[:,:,rot_start+3:rot_start+6]=4*t*(1-t)*gauge[:,None,:]
+            minus=section(sc.c,-h);plus=section(sc.c,h)
+            dGh=(core.physical(plus,raw)[0]-core.physical(minus,raw)[0])/(2*h)
+            S[:,:,hoff]=-np.einsum('nai,nab,nbi->ni',W,dGh,W,optimize=True)
+            G[:,:,hoff]=(bk.fields(bk.small.B,plus,required)-bk.fields(bk.small.B,minus,required))/(2*h)
+            G[:,:,dmax]=.1*(bk.fields(bk.small.B,sc,required+.001)-fv)/.001
             val=e+(H@density)[:,None];add(S.reshape(-1,N),-val.ravel(),0);add(-S.reshape(-1,N),val.ravel(),0);add(-G.reshape(-1,N),fv.ravel(),1)
         dX=np.stack([(core.physical(y,marks)[1]-core.physical(x,marks)[1])/(2*h) for x,y in ds[0][:ns[0]]],axis=2)
         dY=np.stack([(core.physical(y,mapped)[1]-core.physical(x,mapped)[1])/(2*h) for x,y in ds[-1][:ns[1]]],axis=2)
@@ -193,17 +202,20 @@ def main():
             dx=core.smooth_motion(yy,xx,w,k)[1];dy=core.smooth_motion(xx,yy,w,k)[1];J=np.zeros(N)
             J[:ends[1]]=np.einsum('ni,nik->k',dx,dX);J[ends[1]:ends[2]]=np.einsum('ni,nik->k',dy,dY)
             J[rot_start:rot_start+3]=np.einsum("ni,nik->k",dy,dx_dr)
-            add(.3*diamrow-J[None],mag-.3*diam-cfg['mark_slack'],2)
-        bounds=[(-cfg['physical_step'],cfg['physical_step'])]*M+[(-.06,.06)]*len(density)+[(-cfg['phase_step'],cfg['phase_step'])]*6+[(0,None)]*4
-        sol=linprog(np.r_[np.zeros(N),1,cfg['wg'],cfg['wm'],8.],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
+            dn0=(core.physical(section(sections[0].c,h),marks)[1]-core.physical(section(sections[0].c,-h),marks)[1])/(2*h)
+            dn1=(core.physical(section(sections[-1].c,h),mapped)[1]-core.physical(section(sections[-1].c,-h),mapped)[1])/(2*h)
+            J[hoff]=np.sum(dx*dn0)+np.sum(dy*dn1);J[dmax]=-.3
+            add(-J[None],np.array([mag-.3*max(diam)-cfg['mark_slack']]),2)
+        bounds=[(-cfg['physical_step'],cfg['physical_step'])]*M+[(-.06,.06)]*len(density)+[(-cfg['phase_step'],cfg['phase_step'])]*6+[(-cfg['offset_step'],cfg['offset_step']),(None,None)]+[(0,None)]*3
+        sol=linprog(np.r_[np.zeros(N),1,cfg['wg'],cfg['wm']],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
         if not sol.success:break
-        accept=False;old_gauge=[x.phase.copy() for x in coords]
+        accept=False;old_gauge=[x.phase.copy() for x in coords];old_offset=common_offset
         for scale in .5**np.arange(10):
             z=sol.x[:N]*scale;args=[ca.copy(),cb.copy(),cm.copy()]
             for j,pa in enumerate(args):pa[1:ns[j]+1]+=z[ends[j]:ends[j+1]]
-            dd=density+z[M:rot_start]
+            dd=density+z[M:rot_start];common_offset=old_offset+z[hoff]
             for i,(t,x) in enumerate(zip(ts,coords)):
-                delta=t*z[rot_start:rot_start+3]+4*t*(1-t)*z[rot_start+3:]
+                delta=t*z[rot_start:rot_start+3]+4*t*(1-t)*z[rot_start+3:rot_start+6]
                 x.phase=old_gauge[i]@Rotation.from_rotvec(delta).as_matrix().T
             try:trial=evaluate(*args,dd)
             except (ValueError,np.linalg.LinAlgError):continue
@@ -211,6 +223,7 @@ def main():
             if score(trial)<score(res)-4e-6 and max(trial[3])<max(validation)+.055:
                 ca,cb,cm=args;density=dd;accept=True;break
         if not accept:
+            common_offset=old_offset
             for x,gauge in zip(coords,old_gauge):x.phase=gauge
             break
 if __name__=='__main__':main()
