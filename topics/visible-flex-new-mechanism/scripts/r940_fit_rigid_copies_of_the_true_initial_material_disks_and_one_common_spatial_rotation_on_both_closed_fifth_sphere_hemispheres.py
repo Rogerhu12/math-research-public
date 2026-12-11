@@ -384,7 +384,7 @@ def proper_pose(initial,later,selected):
     return np.r_[q[-1],q[:3]]
 
 
-def quantities(z0,z,r,cylinder,address):
+def quantities(z0,z,r,cylinder,address,material=None):
     T0=z0[:,1:3];T=z[:,1:3];n=np.cross(T[:,0],T[:,1])
     area=np.linalg.norm(n,axis=1)
     lengths=np.linalg.norm(T[:,0],axis=1)*np.linalg.norm(T[:,1],axis=1)
@@ -393,10 +393,11 @@ def quantities(z0,z,r,cylinder,address):
     n/=area[:,None]
     inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
     inv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
-    E=inv0@T;g=abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max()
+    E=inv0@T;gvalues=np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.
+    gsite,geig=np.unravel_index(np.argmax(abs(gvalues)),gvalues.shape);g=abs(gvalues[gsite,geig])
     ii=np.einsum('nki,ni->nk',z[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
-    focal=r*abs(np.linalg.eigvalsh(inv@ii@inv.swapaxes(1,2))).max()
-    far=0.
+    kvalues=np.linalg.eigvalsh(inv@ii@inv.swapaxes(1,2));ksite,keig=np.unravel_index(np.argmax(abs(kvalues)),kvalues.shape)
+    focal=r*abs(kvalues[ksite,keig]);far=0.;far_pair=None
     for i in range(0,len(z),96):
         d=z[None,:,0]-z[i:i+96,None,0];s=np.sum(d*d,axis=2)
         ii,jj=np.where(s<1.e-11);ii+=i
@@ -405,11 +406,23 @@ def quantities(z0,z,r,cylinder,address):
             if np.any(separated):
                 k=int(np.flatnonzero(separated)[0]);p,q=int(ii[k]),int(jj[k])
                 raise ArithmeticError('unresolved near coincidence of separated held feet '+str((p,q,float(np.linalg.norm(z[p,0]-z[q,0])))))
-        p=np.divide(2*r*abs(np.einsum('ijk,ik->ij',d,n[i:i+96])),s,out=np.zeros_like(s),where=s>1.e-11)
-        far=max(far,float(p.max()))
-    out=np.array([float(g),float(focal),far,cylinder(z)])
+        p=np.divide(2*r*np.einsum('ijk,ik->ij',d,n[i:i+96]),s,out=np.zeros_like(s),where=s>1.e-11)
+        row,col=np.unravel_index(np.argmax(abs(p)),p.shape);value=float(p[row,col])
+        if abs(value)>far:far=abs(value);far_pair=(i+int(row),int(col),value)
+    result=cylinder(z);cyl_value,cyl_foot=result if isinstance(result,tuple) else (result,None)
+    out=np.array([float(g),float(focal),far,cyl_value])
     if not np.all(np.isfinite(out)):raise ArithmeticError('nonfinite held geometric measurement')
-    return out
+    if material is None:return out
+    size=len(material)
+    def foot(i):
+        return dict(hemisphere='north' if i<size else 'south',material=material[i%size].tolist(),
+                    relative_metric_eigenvalues=(1.+gvalues[i]).tolist(),gaussian_curvature=float(np.prod(kvalues[i])))
+    worst=dict(metric=dict(foot=foot(gsite),signed_relative_error=float(gvalues[gsite,geig])),
+               focal=dict(foot=foot(ksite),principal_curvature_in_material_orientation=float(kvalues[ksite,keig])),
+               cylinder=cyl_foot)
+    if far_pair is not None:
+        i,j,ratio=far_pair;worst['ordinary_contact']=dict(normal_foot=foot(i),other_foot=foot(j),signed_ratio=ratio)
+    return out,worst
 
 
 def quadrature_addresses(sites,Y,U):
@@ -586,23 +599,23 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
             except np.linalg.LinAlgError:
                 invalid[1]=dict(t=t,reason='singular initial first form in the full-gain core check')
         cylinder=cylinder_factory(t,sites)
-        values=[];totals=[]
+        values=[];totals=[];footprints=[]
         for gidx,gain in enumerate(gains):
             proposal=pure_world if modes[gidx]=='zero translation' else fully
             z=base+gain*(proposal-base) if gain else previous_body
-            price=None
+            price=None;witness=None
             if gidx not in invalid:
                 try:
-                    price=quantities(initial_at_gain[gidx],z,r,cylinder,address).tolist()
+                    measured,witness=quantities(initial_at_gain[gidx],z,r,cylinder,address,sites);price=measured.tolist()
                     peak[gidx]=np.maximum(peak[gidx],price)
                 except (np.linalg.LinAlgError,ArithmeticError) as exc:
                     invalid[gidx]=dict(t=t,reason=str(exc))
-            values.append(price)
+            values.append(price);footprints.append(witness)
             if price is None:totals.append(None)
             else:
                 try:totals.append(complete_integrals(z,quadrature))
                 except (ArithmeticError,np.linalg.LinAlgError):totals.append(None)
-        history.append(dict(t=t,prices=values,sampled_closed_integrals=totals))
+        history.append(dict(t=t,prices=values,actual_material_worst_feet=footprints,sampled_closed_integrals=totals))
         report.update(held_site_count_per_hemisphere=len(sites),held_full_core_relative_gram_roundoff=full_core_error,
                       gains=gains.tolist(),held_phases=history,unresolved_gains=invalid,
                       peak=[None if i in invalid else a.tolist() for i,a in enumerate(peak)]);write(report)
