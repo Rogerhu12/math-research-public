@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：49ca4edf0471048541ed99b28a51d102eedfcebb。
+最近读过 README 的提交：3acef95f4dd5b2c26a6838690bc6ce47ee3e3e2e。
 
 ## 近期已证明
+
+- [**R2119-exact-support-of-the-bad-oriented-factors-and-a-linear-bound-on-the-short-index-on-all-thirteen-rows**](results/R2119-exact-support-of-the-bad-oriented-factors-and-a-linear-bound-on-the-short-index-on-all-thirteen-rows.md) 已证明。十三行任意 r|t|m 且 t≤c₀log p 都有 t≪H/p。H≤cp log R、m=BL 时，任取 v|B/r、w|L，N_{vw}/N_v 的所有素因子都由导子 p 的阶内元素生成。H≤c′p log log p 时 B≪H/p，并精确确定全部坏因子及重数。
 
 - [**R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four**](results/R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four.md) 已证明。三四对齐的五行把定向范数因子再一分为二，完全消掉素幂阶检验的第二备选。第一备选须满足 y^{ℓ^{j−1}(ℓ−χ(ℓ))}=κ(ℓ) 模 p，其中 y²=2+√3。八级在 M 偶时也消掉第二备选。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor**](results/R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor.md) 已证明。整 B2 奇参数线 c−ω=ηξ³ 上，从 c−ω 除去任意非单位立方后，余因子 u+vω 的 min(|v|,|2u−v|)≫|u+vω|^{1/4}。同时允许一族小乘子，以公因子控制范围。指数达到四分之一且无对数损失。
 
-- [**R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents**](results/R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents.md) 已证明。任意非整单点、任意 d≥3 整除 (p−1)/2，用包含全部极点指数向量的任意有理子空间，同时上界每个极点深度及完整高度，只付一次类群指数。p≡1 模三，分母 B^{pD}，最小极点 q 时有 D≪p q log B·log(2p q log B)，与极点个数无关。n 个独立极点、最大 Q 时 H≤(Cn)^{Cn}p²Q(log Q)^{n+2}。
-
 ## 当前缺口和工作文件
 
-剩余的大素因子仍可全部满足加强的根号条件。
+尚需阻止所有剩余大素因子在这些定向范数上都满足主生成条件。
 
-研究精确符号对全部大素因子乘积以及原指数的约束。
+利用精确坏支撑比较同一指数的多个 CM 范数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

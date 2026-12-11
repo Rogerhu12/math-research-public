@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exact-support-of-the-bad-oriented-factors-and-a-linear-bound-on-the-short-index-on-all-thirteen-rows**](results/R2119-exact-support-of-the-bad-oriented-factors-and-a-linear-bound-on-the-short-index-on-all-thirteen-rows.md) 已证明。十三行任意 r|t|m 且 t≤c₀log p 都有 t≪H/p。H≤cp log R、m=BL 时，任取 v|B/r、w|L，N_{vw}/N_v 的所有素因子都由导子 p 的阶内元素生成。H≤c′p log log p 时 B≪H/p，并精确确定全部坏因子及重数。
+
 - [**R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four**](results/R2119-splitting-the-oriented-factor-in-two-removes-the-second-order-alternative-at-three-and-four.md) 已证明。三四对齐的五行把定向范数因子再一分为二，完全消掉素幂阶检验的第二备选。第一备选须满足 y^{ℓ^{j−1}(ℓ−χ(ℓ))}=κ(ℓ) 模 p，其中 y²=2+√3。八级在 M 偶时也消掉第二备选。
 
 - [**R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect**](results/R2119-simultaneous-tate-shafarevich-relations-modulo-all-pairwise-intersections-or-a-large-integral-point-lattice-defect.md) 已证明。原非循环塔标记的 Sha 关系模去所有两两交域带来的关系后，所得子群与固定点格和的饱和商的阶之积 ≥p^{aN}，直和含 N 个独立阶 p^{⌈a/2⌉} 因子，a=⌊(r−s+1)/2⌋。非分裂方向出现低阶关系还强迫大秩。
