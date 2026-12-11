@@ -303,6 +303,12 @@ def fit_quaternion(a,b,z0,zt,r,anchor,weights,previous=None,previous_shift=None)
         wv=np.einsum('ni,ni->n',v,weights[:,1:3]);wh=np.einsum('ni,ni->n',vv,weights[:,3:])
         k=pose_triple(determinant,(a1,a2,ah),(b1,b2,bh),(w1,w2,wh))*(r/lower[:,None,None]);l=pose_squared(squared_length,av,bv,wv)
         pieces.extend((1.4*(k-l),1.4*(-k-l)))
+    # In each of the four symmetric two-dimensional pencils the directional
+    # value is mean + a*cos(2u) + b*sin(2u). The nearest of twelve angles
+    # loses no more than cos(pi/12) of its anisotropic amplitude.
+    for kind in range(4):
+        ids=list(range(1+kind,49,4));average=sum(pieces[i] for i in ids)/12.
+        for i in ids:pieces[i]+=.0353*(pieces[i]-average)
     # The upper and lower hemispheres share the same rotation. Select old
     # signed contact pairs involving a movable endpoint before fitting it.
     dots=[];n=len(zt);active=(np.max(abs(b),axis=(1,2))>0.)|(np.max(abs(weights),axis=1)>0.)
@@ -365,7 +371,7 @@ def fit_quaternion(a,b,z0,zt,r,anchor,weights,previous=None,previous_shift=None)
         if previous is not None:seeds.append((previous,np.zeros(3) if previous_shift is None else previous_shift))
         pure=float(np.max((forms[:,:4,:4]@q)@q));q,d,rigid,pose_lower=improve_pose(forms,seeds,r)
     return q,dict(zero_translation_quaternion=pure_q.tolist(),physical_pose_contraction_relative_error=err,world_translation=d.tolist(),pure_rotation_on_pose_forms=pure,actual_pose_construction_peak=rigid,
-                  varying_forms=len(K),finite_signed_rotation_peak=value,largest_fixed_form=constant,
+                  varying_forms=len(K),finite_signed_rotation_peak=value,all_material_direction_amplifier=1.0353,largest_fixed_form=constant,
                   commuting_vertical_peak=z_score,commuting_horizontal_halfturn_peak=h_score,
                   numeric_zero_translation_lower_estimate=lower,numeric_bounded_pose_lower_estimate=pose_lower,selected_parent_chords=len(dots))
 
