@@ -76,9 +76,7 @@
     0.922357,
     0.082716,
     0.0039306,
-    0.917521,
-    0.990715,
-    0.321096
+    0.917521
   ],
   "xs": [
     0.0771484375,
@@ -126,9 +124,7 @@
     3.3759765625,
     3.1298828125,
     0.4609375,
-    1.837890625,
-    3.6689453125,
-    3.5927734375
+    1.837890625
   ],
   "focus": 0.957,
   "radius": 1.49,
@@ -166,25 +162,25 @@
   "anchors": [],
   "schedule": [
     {
-      "angles": 51,
+      "angles": 45,
       "off": [
-        0.115,
-        0.394,
-        0.831
+        0.118,
+        0.427,
+        0.816
       ],
-      "offset": 0.871,
-      "steps": 32,
-      "mu": 0.0038,
+      "offset": 0.147,
+      "steps": 19,
+      "mu": 0.0075,
       "metric": 1,
       "excess": 0,
-      "price": 3.2,
-      "high": 42,
+      "price": 2,
+      "high": 34,
       "goal": 0.017,
-      "sharp": 0.0074,
+      "sharp": 0.008,
       "anchor": 0,
-      "bend": 405,
-      "focus": 0.942,
-      "focus_soft": 0.0036,
+      "bend": 390,
+      "focus": 0.943,
+      "focus_soft": 0.004,
       "outer": 24,
       "star": 0,
       "area": 0,
@@ -199,30 +195,50 @@
         0.75,
         0.875,
         1
-      ]
+      ],
+      "measure": {
+        "order": 5,
+        "panels": 64,
+        "angular": 16,
+        "degree": 4,
+        "phase": 13
+      },
+      "measure_clocks": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "measure_price": [
+        430,
+        570,
+        806,
+        570
+      ],
+      "move_first": false
     },
     {
-      "angles": 71,
+      "angles": 61,
       "off": [
-        0.051,
-        0.236,
-        0.503,
-        0.751,
-        0.931
+        0.061,
+        0.326,
+        0.547,
+        0.913
       ],
-      "offset": 0.283,
-      "steps": 52,
-      "mu": 0.0027,
+      "offset": 0.622,
+      "steps": 31,
+      "mu": 0.0049,
       "metric": 1,
       "excess": 0,
-      "price": 3.2,
-      "high": 61,
-      "goal": 0.014,
-      "sharp": 0.0054,
+      "price": 2.7,
+      "high": 41,
+      "goal": 0.015,
+      "sharp": 0.008,
       "anchor": 0,
-      "bend": 510,
-      "focus": 0.959,
-      "focus_soft": 0.0027,
+      "bend": 410,
+      "focus": 0.956,
+      "focus_soft": 0.0029,
       "outer": 28,
       "star": 0,
       "area": 0,
@@ -232,23 +248,40 @@
       "clocks": [
         0,
         0.0625,
-        0.1875,
-        0.3125,
-        0.4375,
+        0.25,
+        0.375,
         0.5,
-        0.5625,
-        0.6875,
-        0.8125,
+        0.625,
+        0.75,
         0.9375,
         1
-      ]
+      ],
+      "measure": {
+        "order": 6,
+        "panels": 128,
+        "angular": 20,
+        "degree": 6,
+        "phase": 11
+      },
+      "measure_clocks": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "measure_price": [
+        760,
+        925,
+        1308,
+        925
+      ],
+      "move_first": true
     }
   ],
   "full": 22,
   "radial": [
     0,
-    0.0051,
-    0.022,
     0.045,
     0.117,
     0.2,
@@ -258,7 +291,6 @@
     0.653,
     0.77,
     0.886,
-    0.915,
     0.96,
     1
   ],
@@ -275,11 +307,11 @@
   ],
   "height": 16,
   "offset": 0.18,
-  "modes": 11,
+  "modes": 9,
   "pole_curvature": -0.11407730541168112,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Prolong exactly the true Cartesian X,Y,Z and common metric with the same knot insertion through both derivatives. Open new physical degrees of freedom at the actual near-waist Gram peak and the terminal focal peak. Increase the material tensor order to eleven. Continue the single signed determinant of the polar jets in all physical controls and the common target together.",
+  "continuation": "Use the signed-curvature physical return with no new knot inserted in this branch. Compare its marked harmonic area and three conductivity measures over the whole disk with the actual initial surface. Include all four adjoint derivatives in the full physical fit, allowing the initial surface to move as well. Two grids independently solve for the harmonics at the input and both physical returns.",
   "source_modes": 9,
   "source_radial": [
     0,
@@ -294,5 +326,20 @@
     0.886,
     0.96,
     1
-  ]
+  ],
+  "first_measure": {
+    "order": 7,
+    "panels": 128,
+    "angular": 24,
+    "degree": 6,
+    "phase": 9
+  },
+  "repeat_measure": {
+    "order": 8,
+    "panels": 256,
+    "angular": 32,
+    "degree": 6,
+    "phase": 3,
+    "split": 1
+  }
 }
