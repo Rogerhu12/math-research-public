@@ -351,6 +351,37 @@ for supplement in request.get("supplements", []):
     publish_with_rebase("R" + str(number) + "-supplement", handoff)
 
 
+def current_page(path, number, when, staged):
+    # Preserve the previous volume verbatim. Log archives are in log/ and
+    # the old entries continue to use the topic root for relative links.
+    old = path.read_text()
+    if len(old.encode()) < 94000:
+        return old
+    last = str(number - 1)
+    date = when[:10].replace("-", "")
+    if path.name == "results.md":
+        if not re.search(r"(?m)^- \*\*R" + last + r"\b", old):
+            raise RuntimeError("previous result missing before index rotation")
+        target = "results-through-r" + last + "-" + date + ".md"
+        fresh = ("# 结论与未闭门记录\n\n[截至 R" + last + " 的完整索引](" + target
+                 + ") 保存全部先前条目和更早归档链。主目标尚未完成。\n\n"
+                 + "## 新增结论（" + session + "）\n")
+    elif path.name == "log.md":
+        target = "log/log-through-r" + last + "-" + date + "-" + when[11:16].replace(":", "") + ".md"
+        fresh = ("# 研究日志\n\n[截至 R" + last + " 的完整日志](" + target
+                 + ") 保存全部先前条目和归档链。归档中的相对路径以课题根目录为基准。\n")
+    else:
+        raise ValueError("unexpected rotation target")
+    archive = TOPIC / target
+    if archive.exists() or archive.is_symlink() or archive.parent.is_symlink():
+        raise FileExistsError(target)
+    archive.parent.mkdir(exist_ok=True)
+    with archive.open("xb") as f:
+        f.write(path.read_bytes())
+    staged.append(str(archive.relative_to(ROOT)))
+    return fresh
+
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
@@ -395,7 +426,7 @@ for item in request.get("entries", []):
     write_checked(dst, content)
     staged.append(str(dst.relative_to(ROOT)))
     index = TOPIC / "results.md"
-    index_text = index.read_text()
+    index_text = current_page(index, number, when, staged)
     marker = re.search(r"^## 新增结论[^\n]*\n", index_text, re.M)
     if not marker:
         raise RuntimeError("results index heading missing")
@@ -405,7 +436,7 @@ for item in request.get("entries", []):
     log = TOPIC / "log.md"
     line = ("\n" + when + "｜" + session + "｜R" + str(number) + "。"
             + item["summary"] + "\n")
-    write_checked(log, log.read_text() + line)
+    write_checked(log, current_page(log, number, when, staged) + line)
     handoff = TOPIC / "HANDOFF.md"
     add = ("\n### R" + str(number) + "：" + item["title"] + "\n\n"
            + item["summary"] + "[完整证明](" + item["result"] + ")。\n")
@@ -413,7 +444,7 @@ for item in request.get("entries", []):
     if len(handoff.read_bytes()) >= 10000:
         raise RuntimeError("HANDOFF exceeds 10 KB")
     staged += [str(p.relative_to(ROOT)) for p in (index, log, handoff)]
-    git("add", "--", *staged)
+    git("add", "--sparse", "--", *staged)
     git("commit", "-m", "Register R" + str(number) + ": " + item["title"])
     publish_with_rebase(number, handoff)
 
