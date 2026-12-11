@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：416f8d5bf21bf100713b8741faf3bc32041b8d15。
+最近已读公开根与本题 README 的提交：107a54ad9f6dd3c67c4a5760f7a0b635b050b7a7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[固定中心放开腰极](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#releasing-the-waist-and-pole-variables-at-fixed-center) 33066元，145钟峰.0048484；315角格约.0048734，试管.29865焦1.00066，须重修肩部。
+[两段五次实盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#two-physical-quintics-with-eleven-controls) 201时谱.00347855时焦1.05244；末谱.00434571焦.99539但初径需更大管。固定前一中心重修。
 
 [原中盘奇偶响应](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-two-center-equations-in-actual-disk-coordinates) 904奇933偶，投影邻盘二阶峰.7922→.1332却使邻时焦比>1.70。改联解中盘及各姿态曲率。
 
