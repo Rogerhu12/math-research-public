@@ -129,3 +129,30 @@ Even if the two marks also move, some endpoint has **marked** displacement great
 The three-dimensional finite section test uses 25 phases and 20 planes through every pair of protected labels. It intersects the transverse cylinder, sphere and ellipsoidal cloud halfspaces before taking the support of the outer polyhedron and adding the normal-parallel radius. On the earlier sphere six of 66 pairs have a positive chord excess. The largest is approximately \(.86724\): the labels \((-4.65,1.005),(4.28,.245)\) have initial chord \(6.97165\) and a section path of length \(6.10442\) at \(t=2/3\). On the opened \(.985\) sphere none of the 45 pairs has positive excess above \(10^{-6}\); equalities occur on one common planar face. This is a finite directional comparison. [Computed pairs and addresses](https://github.com/Rogerhu12/math-research-public/actions/runs/48734384325/artifacts/16494784881), archive SHA-256 a3fe60bec2251108d0725bf4b9e3cffb0e9d4034c161b254d1504d4678eefb76.
 
 The actual normalized entropy kernel, two smooth maxima, outer normal and parallel surface differential were also evaluated at three phases. The ten explicit rolling positions agree with the single implicit world to \(1.82\,10^{-14}\) or better. A material map fitting only their center positions gives sampled deviations \([-.8742,8.050]\) at \(t=.5\), \([-.9707,22.818]\) at \(t=1\), relative to its own initial induced tensor. The raw-to-physical ray Newton inversion leaves respectively 5, 7 and 12 of 58 addresses unresolved across the three phases. Its center constraints impose no material derivative at those centers, whereas the true developed rolling map has a specified full tangent isometry there. These facts identify defects of the particular numerical chart and cannot certify a common metric or exclude another registration. [Three physical ray fields and registered tensors](https://github.com/Rogerhu12/math-research-public/actions/runs/48734385748/artifacts/16495389045), archive SHA-256 b21f0eaf9bda873dd704b24d243c27e1d69ceac3f324b6b83887af4046532dbc.
+
+
+### The opened sphere passes the continuous tube, image and both marked tests
+
+Retain the exact opened input with all original curvature entries multiplied by \(197/200\), cuts \(-6.35,5.57\), axial ellipsoid axis .22 on the last three knots and rolling addition .095. The transverse eroded curve has nonnegative curvature and positive speed. At its ends the two determinants with the return chord exceed .175. The total front turn is strictly between \(\pi\) and \(2\pi\), and the two positive corner turns complete one revolution. Its smoothed closed plane section is convex. The initial radius is \(R_0=.955+.095=1.05\).
+
+The [directed calculation on this particular surface](../scripts/r940_certify_the_opened_two_moment_roll_with_its_actual_ten_material_labels_and_three_dimensional_diameter_gap.py) uses 192 bits, 14,501 transverse points and 6,500 proposed three-dimensional directions at each endpoint. It bounds the actual initial core area between \(63.74294\) and \(64.07753\) and its mean integral between \(33.96913\) and \(34.02778\). The final corresponding intervals lie in \((76.11528,76.53251)\) and \((39.35318,39.42484)\). As above these are inner and outer polyhedral bounds for the actual smooth kernels. The area and mean integral of each **normalized surface** agree exactly with their initial values by the Steiner equations.
+
+The whole-time calculation starts with 144 intervals, bisects 46 times and covers \([0,1]\) by **190 accepted intervals**, with zero unresolved intervals. On every interval \(R_t>.965001495\). The centered initial ball gives \(D_0\le2(3.77+1.05)=9.64\). Thus
+\[
+ \operatorname{reach}(\partial L_t)>.965001495>.964\ge D_0/10 .
+\]
+All ten labels in the [actual parameter file](../computations/20261211-directed-opened-985-roll-and-all-registered-physical-conditions.json) remain in the unchanged exposed face of the true smooth body. The integer face inequalities test the whole ranges of the inverse material clock and the axial positions. The minimum displayed cloud and sphere margins on these intervals were .00743 and .08687. Splitting the correlated endpoint controls in 16 scale and three-by-three moment intervals then gives the signed-movement lower bounds
+\[
+  3.11370855439,\qquad 2.99303868907,\qquad .3D_0\le 2.892 .
+\]
+For either sign, its weighted RMS bound is also a lower bound for the maximal displacement over the original ten material points, under every rigid alignment of that sign.
+
+For the unmarked separation use the actual sites \((-2,4.465)\), \((2.05,-4.54)\) in the final raw cloud. At the same transverse positions add respectively \(+.218,-.218\) in the axial direction. The ellipsoid cost is at most \(\tfrac12(.218/.22)^2+\sigma\log N<.499998\), and both sphere constraints are strictly negative. The cylinder remains at its unmodified boundary, so these two shifted sites are in the true raw body. Their axial separation is \(9.441\). The resulting lower bound \(2R_1+9.441s_1\) is evaluated with the common controls in the form
+\[
+ 2R_0+M_0/(2\pi)+s_1(9.441-M_1/(2\pi))>9.9243 .
+\]
+Hence \(D_1>9.9243\) and \(\delta_E>.14215\) under either orientation. The same-world signed material witnesses and total curvature integrals are independent of this diameter argument.
+
+The different endpoint diameters also preclude an exact common metric on these two fixed convex images by convex-surface rigidity. The sampled three-dimensional return test above addresses one specific finite-error obstruction. A physical change of the complementary surface is still required for frozen refinement, including constructions using nonconvex phases.
+
+[Complete directed phase cover and endpoint computations](https://github.com/Rogerhu12/math-research-public/actions/runs/48735565190/artifacts/16496877305), archive SHA-256 71c7979e1f30bba801481d180228e8719dbf207f5c78402df5680499add6bc70.

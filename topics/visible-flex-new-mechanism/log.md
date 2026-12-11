@@ -274,3 +274,5 @@
 - [旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。
 
 - A [实际角图独验](notes/R940-the-actual-angular-primitive-exposes-the-failed-registration-of-the-gauss-cap.md) 真弧钟与极修正后原Gauss候选Jac最低−62.28，相对范数3.875；两级角积分差小，已改直接实解curl与相对范数。
+
+- [新.985滚球的连续全管、两签及像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-opened-sphere-passes-the-continuous-tube-image-and-both-marked-tests)。190全时胞零余，D₀≤9.64、reach>.965001495、D₁>9.9243、δE>.14215，十同标两号>3.11370855439/2.99303868907，面积与总平均曲率严格不变。凸端仅凭重标不能有精确共同g。
