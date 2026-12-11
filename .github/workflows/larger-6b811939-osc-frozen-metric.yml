@@ -1,4 +1,4 @@
-name: Bound the admissible physical wall slopes for seven polar-rim contact levels
+name: Develop the whole fixed polar cap by radial horizontal transport and audit its actual Cartesian Grams
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5]
+        part: [0, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 7b0e7a15d2e946486f7c6411af40c7003674d0de
+      NEW_SOURCE: e0b3c2ac54292e5e424c63d18b1dcebdc573804c
       LAST_READ: 2e81f4953ec6b76470d39dcdf3cbe8f32976ecba
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -55,16 +55,8 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "allowed_rim_slopes.py"
+              assert path == "whole_radial_cap.py"
               pathlib.Path(path).write_text(code)
-          contact=json.loads(fetch("51cd6b560b9131e98beb7adca0467ba5cd8c6fde"))
-          pathlib.Path("actual_rim_contact.py").write_text(contact["actual_rim_contact.py"])
-          rs=json.loads(fetch("3552aede6b7a8aa43013ad5f38a3a0bd003a4d95"))
-          pathlib.Path("directed_radial_amplitudes.py").write_text(rs["directed_radial_amplitudes.py"])
-          zz=json.loads(fetch("e0ab9cf49c0bba652fa08df281834fa22d8d61be"))
-          pathlib.Path("interval_mixed_cap.py").write_text(zz["interval_mixed_cap.py"])
-          tt=json.loads(fetch("4e0f5061bce528df7879493c1eac29980089d5c3"))
-          pathlib.Path("true_cap_tensor.py").write_text(tt["true_cap_tensor.py"])
           prior=json.loads(fetch("52af37d2364bbb543aa6c62e4d01b04e02e098cd"))
           pathlib.Path("fixed_dirichlet_cap.py").write_text(prior["fixed_dirichlet_cap.py"])
           PY
@@ -100,13 +92,13 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py true_cap_tensor.py interval_mixed_cap.py allowed_rim_slopes.py
+          python -m py_compile directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py whole_radial_cap.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Restore each independently certified radial strip and the unchanged physical height controls
+      - name: Restore the unchanged physical Dirichlet height controls
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
-          items=[[16510972557,50360,"13b30db87b6b741fe7d0df5c2f610257ba74da1f10ead16f914c2ab7ade3322d","rad0","radial-amplitudes"],[16510432826,50353,"e88898cae445d2cb01f986d48e00d07a11f6e15868af6bafe65856ffc937feea","rad2","radial-amplitudes"],[16509564187,50339,"55490614d63006cfc4aedd5e24a8ac7b3c4127ec6e46d0bcf19240e7dd64e2c7","rad1","radial-amplitudes"],[16509403050,50444,"51424563db34e992e1ced8c071bbb8ef1a4c8eed326dacd04c2ea153bd966f99","rad3","radial-amplitudes"],[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","current","holonomy-cap"]]
+          items=[[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","current","holonomy-cap"]]
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -117,11 +109,11 @@ jobs:
                   assert sorted(f.namelist())==[pre+".json",pre+".npz"]
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Enclose the actual two-sign inward derivative range over each physical wall level
+      - name: Integrate the actual radial parallel frame and periodic Cartesian position over the complete marked disk
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","allowed_rim_slopes.py"])
+          p=subprocess.Popen(["python","whole_radial_cap.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -130,7 +122,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: admissible-polar-rim-wall-${{ matrix.part }}
+          name: whole-ray-developed-cap-${{ matrix.part }}
           path: |
-            actual-rim-admissible-slopes.json
+            whole-radial-cartesian-cap.json
+            whole-radial-cartesian-cap.npz
           retention-days: 30
