@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c8003f33cc679fe92064d375751ac3c1d2f37b6d
+Latest README comparison: c904cec408186793dd64b7667cdb66fca6d15051
 
 ### 当前真实闭族与缺口
 
@@ -32,3 +32,5 @@ Latest README comparison: c8003f33cc679fe92064d375751ac3c1d2f37b6d
 [R1933](results/R1933-an-exposed-negative-curvature-sector-excludes-all-1-001-bilipschitz-registrations.md) Eight exposed negative-curvature patches in R1925 contribute at least π total negative curvature. A true intrinsic .43 ball and the weakly convex middle exclude every 1.001-bilipschitz registration of sufficiently close R1929 smoothings.
 
 [R2002](results/R2002-whole-sphere-redesign-with-both-regular-disks-and-a-free-radial-metric.md) 在 R1365、R1736 两类物理种子上按整圈平均同时放开三维位置和整个径向度量。四次全预算返回，第二种中间字弦比达 .200680 但度量和曲率均超限。
+
+[R1884](results/R1884-the-explicit-sub-ppm-moving-polar-disk-has-a-quantitative-reach-bound.md) proves whole-disk Euclidean reach greater than .33178 for every time of the explicit R1876 sub-ppm polar cap, including its boundary conormals.
