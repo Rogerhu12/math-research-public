@@ -1,8 +1,8 @@
-name: Find cross-phase intrinsic shortcuts through the physical rolling exterior
+name: Certify the shell area change and the new Hamiltonian rolling sphere
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261211-cross-phase-intrinsic-distance-through-the-actual-entire-free-rolling-shell.json
+      - topics/visible-flex-new-mechanism/computations/20261211-directed-area-drift-and-a-new-globally-equal-area-rolling-material-sphere.json
 permissions:
   contents: read
   actions: read
@@ -14,10 +14,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_search_the_actual_thick_free_shell_for_intrinsic_shortcuts_between_protected_rolling_marks.py
-            /topics/visible-flex-new-mechanism/computations/20261211-cross-phase-intrinsic-distance-through-the-actual-entire-free-rolling-shell.json
-            /topics/visible-flex-new-mechanism/scripts/r940_change_the_free_gated_sphere_with_transverse_cartesian_fields_and_price_the_true_signed_two_foot_derivatives.py
-            /topics/visible-flex-new-mechanism/computations/20261211-time-dependent-free-cartesian-fields-on-the-gated-rolling-world.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_drift_of_the_free_shell_and_replace_it_by_an_area_preserving_hamiltonian_rolling_sphere.py
+            /topics/visible-flex-new-mechanism/computations/20261211-directed-area-drift-and-a-new-globally-equal-area-rolling-material-sphere.json
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets.py
             /topics/visible-flex-new-mechanism/computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json
             /topics/visible-flex-new-mechanism/scripts/r940_carry_the_true_free_exterior_displacements_in_the_two_rolling_material_frames.py
@@ -51,16 +49,10 @@ jobs:
           run-id: 48692376169
           github-token: ${{ github.token }}
           path: parent-actual
-      - uses: actions/download-artifact@v4
-        with:
-          name: positive-global-material-flow-and-changing-exterior
-          run-id: 48698275929
-          github-token: ${{ github.token }}
-          path: actual-flows
-      - name: Price actual intrinsic paths between protected material marks
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_search_the_actual_thick_free_shell_for_intrinsic_shortcuts_between_protected_rolling_marks.py topics/visible-flex-new-mechanism/computations/20261211-cross-phase-intrinsic-distance-through-the-actual-entire-free-rolling-shell.json parent-actual actual-flows topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
+      - name: Enclose the area change and reprice the constant-core shell
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_area_drift_of_the_free_shell_and_replace_it_by_an_area_preserving_hamiltonian_rolling_sphere.py topics/visible-flex-new-mechanism/computations/20261211-directed-area-drift-and-a-new-globally-equal-area-rolling-material-sphere.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json parent-actual report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: cross-phase-paths-through-the-thick-physical-rolling-shell
+          name: directed-shell-area-drift-and-hamiltonian-world
           path: report/

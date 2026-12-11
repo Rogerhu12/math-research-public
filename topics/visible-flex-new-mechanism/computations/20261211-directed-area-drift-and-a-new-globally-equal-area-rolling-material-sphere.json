@@ -1,0 +1,10 @@
+{
+  "angle_cells": 320,
+  "vertical_cells": 150,
+  "old_four_step_zip_sha256": "899815231289d64b76c7419fc09908dd3a3c4454ec9d7b034c05974e696636c3",
+  "new_core_left": -6.688,
+  "new_core_right": 5.945,
+  "new_bour": false,
+  "new_shear": "2^-24 constant, beta(6,6) cutoff",
+  "new_marking": "area Hamiltonian agrees with (s^2+y^2)/2 in the protected moving developer"
+}
