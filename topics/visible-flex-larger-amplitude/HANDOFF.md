@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2c44c047cc126ef6eaf237f6fff8997471e93922
+Latest README comparison: 544792042f57410f41d7a238869c8b1820d4def8
 
 ### 当前真实闭族与缺口
 
@@ -57,3 +57,5 @@ Latest README comparison: 2c44c047cc126ef6eaf237f6fff8997471e93922
 [R2027](results/R2027-a-transverse-scalar-for-the-enneper-disk-and-the-complete-closed-movie.md) puts the whole Enneper disk and both signed offset disks in one transverse chart and reduces the lifted frame equations to one scalar Gauss defect, with a common potential on its closed continuation.
 
 [R1904](results/R1904-opposite-marked-chord-changes-throughout-the-inner-shoulder.md) Opposite marked chords force distortion greater than 1.65 throughout the original inner shoulder, and exclude either endpoint placement of the nearest planar receiver at one ppm.
+
+[R2025](results/R2025-two-entire-negatively-curved-collars-across-the-moving-flat-and-turning-intervals.md) A two-sided characteristic problem with different corner values bridges both moving boundaries of each flat panel. Both true rims have complete C² fixed-metric collars on thick closed shapes, or retain the arms by cutting windows strictly in the permanently planar intervals.
