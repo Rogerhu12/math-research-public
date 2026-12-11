@@ -79,16 +79,25 @@ def geometric_cuts(F,E,x,r,fun):
     return result
 
 
-class MarkedEnergyBound:
-    """Convex finite upper bounds on the marked primal and dual energies."""
-    def __init__(self,T,E,grid,Htarget):
-        from affine_conformal_rows import Periods
-        p=Periods(T.reshape(*grid,2,3))
+class ConcaveArea:
+    def __init__(self,T,E):
         n=np.cross(T[:,0],T[:,1]);self.j=np.linalg.norm(n,axis=1);n/=self.j[:,None]
         self.linear=np.einsum('ni,ani->na',n,np.cross(E[:,:,0],T[None,:,1])+np.cross(T[None,:,0],E[:,:,1]))
         B=np.einsum('ni,abni->nab',n,np.cross(E[:,None,:,0],E[None,:,:,1]))
         v,U=np.linalg.eigh(.5*(B+B.swapaxes(-1,-2)))
         self.negative=(U*np.minimum(v,0.)[:,None,:])@U.swapaxes(-1,-2)
+
+    def value_grad(self,c):
+        A=self.negative@c
+        return self.j+self.linear@c+A@c,self.linear+2*A
+
+
+class MarkedEnergyBound:
+    """Convex finite upper bounds on the marked primal and dual energies."""
+    def __init__(self,T,E,grid,Htarget):
+        from affine_conformal_rows import Periods
+        p=Periods(T.reshape(*grid,2,3))
+        self.area=ConcaveArea(T,E)
         D=p.D.reshape(-1,2,2);R=np.array([[0.,-1.],[1.,0.]])
         potential=R.T@D
         C=np.linalg.cholesky(Htarget)
@@ -100,13 +109,11 @@ class MarkedEnergyBound:
         self.fields=[np.swapaxes(E,-1,-2)@P for P in right]
 
     def evaluate(self,c):
-        A=self.negative@c
-        area=self.j+self.linear@c+A@c
-        grad=self.linear+2*A
-        ratio=area/self.j
+        area,grad=self.area.value_grad(c)
+        ratio=area/self.area.j
         if ratio.min()<=1.e-8:
             ix=np.argsort(ratio)[:12]
-            return [(-grad[i]/self.j[i],1.e-8-ratio[i],None) for i in ix],[],[]
+            return [(-grad[i]/self.area.j[i],1.e-8-ratio[i],None) for i in ix],[],[]
         rows=[];matrices=[];derivatives=[]
         for base,dU in zip(self.base,self.fields):
             U=trial(base,dU,c)
@@ -136,12 +143,27 @@ class MarkedEnergyBound:
         return [lower,error]
 
 
-def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None):
+def area_spectrum_cuts(T,E,c,area,eps):
+    U=trial(T,E,c)
+    vals,V=np.linalg.eigh(U@U.swapaxes(-1,-2))
+    v=V[:,:,1];z=np.einsum('ni,nij->nj',v,U)
+    s=np.sqrt(np.maximum(0.,vals[:,1]))
+    ds=np.einsum('ni,anij,nj->na',v,E,z)/np.maximum(1.e-14,s)[:,None]
+    mass,dm=area.value_grad(c)
+    rows=[]
+    for value,grad in ((s-np.sqrt(1.+eps),ds),(np.sqrt(1.-eps)*s-mass,np.sqrt(1.-eps)*ds-dm)):
+        for i in np.argsort(value)[-12:]:
+            rows.append((grad[i],value[i],None))
+    return rows
+
+
+def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,finite_epsilon=None):
     # Variables are two weights and a nonnegative slack for each of the two
     # objectives. The complete harmonic-energy upper bounds are convex in the weights.
     rows=[];rhs=[]
     center=np.zeros(2);tested=[]
     energy=MarkedEnergyBound(Th,dTh,grid,H0)
+    area=ConcaveArea(T,E) if finite_epsilon is not None else None
     # Terminal displacement <= limit guarantees both motion signs and positive image motion.
     if endpoint is not None:
         norms,limit=endpoint
@@ -149,7 +171,8 @@ def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None):
             rows.append([*(norms*np.asarray(s)),0.,0.]);rhs.append(limit)
     for it in range(10):
         try:
-            observed=spectral_cuts(T,E,center)+geometric_cuts(F,W,center,r,fun)+energy.rows(center)
+            observed=(spectral_cuts(T,E,center) if area is None else area_spectrum_cuts(T,E,center,area,finite_epsilon))
+            observed+=geometric_cuts(F,W,center,r,fun)+energy.rows(center)
         except (ArithmeticError,np.linalg.LinAlgError):
             break
         for a,b,j in observed:
