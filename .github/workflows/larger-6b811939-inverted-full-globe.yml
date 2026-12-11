@@ -68,7 +68,7 @@ jobs:
           os.environ["HIGHER_POWER"]=str(word//2*2)
           s=Path("r1810-world-polar.py").read_text().split("\nact_test()\n")[0]
           s=s.replace('Lc=kron(csr_matrix(self.B[ix].reshape(-1,M)),eye(P),format="csr")','Lc=self.maps(ix,3)')
-          exec(s)
+          exec(s.replace("P*6,H.shape[0]", "int((A.row-A.col).max())+1,H.shape[0]"))
           import warnings
           outer=Path("../outer/world-tilted-disk.npz")
           assert hashlib.sha256(outer.read_bytes()).hexdigest()=={0:"bf4364cabefa6be461650f4a6c8970ec5d74d4704afade3de8d72f8939c0adb6",2:"e1936364fef869a0ed52d713ff0c8ef7510d3520f6bf4e5828d51e4988c983ee"}[i]
