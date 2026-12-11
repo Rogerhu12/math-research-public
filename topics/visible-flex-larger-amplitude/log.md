@@ -315,3 +315,5 @@
 2026-12-11 22:05 UTC Astra-larger-6b811939-20261207 R2257. The combined curvature proof certifies all 20,736 roots, including every one of the 3,730 left by R2253. Every fourth-level position combination now has reach at least .3308, continuous weighted support above .11381797 and both original macroscopic endpoint witnesses. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:07 UTC Astra-larger-6b811939-20261207 R2158. Correct the two missing rim diagonals in the band solver and note the earlier truncated solve in R2154. The free-coupled-shoulder workflow now tests the full product against its adjoint. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:09 UTC Astra-larger-6b811939-20261207 R2265. On 519 shared times, the uncorrected/fourth/one-update/two-update maxima are 2.609147, 1.679155, 1.608150 and 1.560152 ppb. The corrected maximum remains at 5/256. The new spline share there is below 6.825e-8, so a reoptimized three-word comparison remains important. Continue the whole metric and tube checks on the current physical inputs.

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 601bd80f42acfeff85897bb4ca458a8a3d49fe54
+Latest README comparison: d610840e3bf408f64d61596c2aea5b7294b47a1c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/92791a0b1ea8095782957bef63c79ff94ae602dc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -47,3 +47,5 @@ Latest README comparison: 601bd80f42acfeff85897bb4ca458a8a3d49fe54
 [R2257](results/R2257-full-curvature-and-normal-tubes-for-the-fourth-level-convex-family.md) closes every curvature box for the fourth-level convex family and proves full-time reach at least 0.3308 for every allowed choice of weights.
 
 [R2158](results/R2158-rim-support-in-the-radial-normal-operator.md) R2154 used a truncated symmetric matrix. Enforcing the three seam jets couples radial controls seven indices apart. The full lower band requires eight block diagonals.
+
+[R2265](results/R2265-two-guarded-material-mixes-improve-the-fifth-level-held-metric.md) reaches 1.560152 parts per billion on a common independent material and time audit after two continuous position updates from the fourth-level selector.

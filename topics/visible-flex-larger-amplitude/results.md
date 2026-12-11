@@ -255,3 +255,5 @@
 - [R2257](results/R2257-full-curvature-and-normal-tubes-for-the-fourth-level-convex-family.md) closes every curvature box for the fourth-level convex family and proves full-time reach at least 0.3308 for every allowed choice of weights.
 
 - [R2158](results/R2158-rim-support-in-the-radial-normal-operator.md) R2154 used a truncated symmetric matrix. Enforcing the three seam jets couples radial controls seven indices apart. The full lower band requires eight block diagonals.
+
+- [R2265](results/R2265-two-guarded-material-mixes-improve-the-fifth-level-held-metric.md) reaches 1.560152 parts per billion on a common independent material and time audit after two continuous position updates from the fourth-level selector.
