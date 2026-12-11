@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ee42567ffccf6ccf38811ede23d84228823ce89f。
+最近读过 README 的提交：41595054017987eb15dc90d46623fc62ffceb3c7。
 
 ## 近期已证明
+
+- [**R2119-a-dihedral-vanishing-theorem-for-the-full-selmer-lifting-obstruction**](results/R2119-a-dihedral-vanishing-theorem-for-the-full-selmer-lifting-obstruction.md) 已证明。非循环第二层起，完整 Selmer 提升障碍的交替配对在整块有限乘法标记空间上恒零，含野分歧全部高度。每个未提升类须由标记外的乘法 Selmer 商对偶承载；又给出标记内提升障碍和相隔两层的秩与相对 Sha 下界。
 
 - [**R2119-an-alternating-opposite-matrix-and-a-stronger-lower-bound-at-the-isolated-nonreal-cubic-contact**](results/R2119-an-alternating-opposite-matrix-and-a-stronger-lower-bound-at-the-isolated-nonreal-cubic-contact.md) 已证明。固定六次域上的三次互反把反向剩余矩阵修正为交错型，实际支撑指数向量在核内。反向支撑中整除 c²+c+1 且 p 非局部立方的素数不能恰有一个。每个分裂反向素数在 p 为局部立方时必须表示为 x²+27p²y²。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-uniform-external-rank-cost-on-every-terminal-plane-containing-the-axis**](results/R2119-a-uniform-external-rank-cost-on-every-terminal-plane-containing-the-axis.md) 已证明。对 m≥4 以及末层每一个包含非分裂轴的二维子群 P，给出共同的相对 Sha 商。在每一 P 上，除去旧标记后 P 非固定的新秩除以 p−1 加该商的维数至少为每个兄弟型复制 (j+O(1))p^(m−3)。
 
-- [**R2119-coupling-both-supports-by-the-same-choices-of-cubic-roots**](results/R2119-coupling-both-supports-by-the-same-choices-of-cubic-roots.md) 已证明。奇纯三次单位线的正反两套方程须用同一批立方根。反向分裂素数处 p 非立方时相应变量由正向特征唯一决定，正向惰性缺陷则强迫反向元素为局部立方。证明在中心辨别两种变参数带来的不同平移。
-
 ## 当前缺口和工作文件
 
-交错核只排除孤立的非零项，两个以上的反向接触仍能互相抵消。
+标记内配对为零尚未消去标记外的对偶项。需要限制其表示型或判定满 Selmer 提升能否仍在标记中。
 
-独立估计 c²+c+1 上非三倍赋值的支撑，并检验分裂正向为空及单个反向项的情形。
+用实际全层野惯性表示及相邻层的限制与核心限制，检验额外对偶项和相对 Sha 的可能来源。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
