@@ -1,0 +1,40 @@
+# A marked direction is unnecessary for the area affinity of an embedded torus
+
+On a Riemannian torus let $m_g=dA_g/A_g$ be its area probability and let $d_g$ denote the area probability of its flat uniformizing metric. Define
+$$B(g)=\int\sqrt{m_g d_g}.$$
+The integral uses the geometric mean of the two densities in any common coordinates. It is invariant under every diffeomorphism, either orientation, a rigid motion and uniform spatial scaling. If $\omega$ is any nonzero real harmonic one-form, its pullback to flat coordinates has parallel coefficients. Conformal invariance of the two-dimensional Dirichlet density then gives
+$$d_g=\frac{|\omega|_g^2\,dA_g}{\int|\omega|_g^2\,dA_g},\qquad B(g)=\frac{\int|\omega|_g\,dA_g}{\sqrt{A_g\int|\omega|_g^2\,dA_g}}.$$
+All choices of nonzero real period direction give the same $B(g)$. The smooth statement extends to positive $C^1$ metrics by smooth uniform approximation. Coercivity and the harmonic variational equations give strong energy convergence of each fixed marked representative, and the displayed numerator and denominator then converge. This covers the first fundamental forms of $C^2$ embedded tori.
+
+Suppose two tori can be registered, with arbitrary choices of their markings, inside $(1-\varepsilon)g_*\preceq g_i\preceq(1+\varepsilon)g_*$ for the same comparison metric. Set $K=(1+\varepsilon)/(1-\varepsilon)$. Then
+$$
+|B(g_1)-B(g_2)|
+\le 2\sqrt{2-4\sqrt K/(1+K)}+\sqrt{2-4K/(1+K^2)}
+=\frac{2\sqrt2\varepsilon}{\sqrt{1+\sqrt{1-\varepsilon^2}}}
++\frac{2\varepsilon}{\sqrt{1+\varepsilon^2}} .
+$$
+In particular one part per million allows a difference below $0.000004000001$.
+
+To prove the estimate, pull both metrics into the common atlas. Their area Jacobians $J_i$ have ratio in $[K^{-1},K]$. Their conductivities $C_i=J_i g_i^{-1}$ obey the same two-sided matrix comparison by taking the ratio of the two principal stretches. In the $C_1$ energy inner product, normalize a harmonic representative $u_1$ of any nonzero class to norm one and write its second representative $u_2=u_1+d$. The correction is exact and $\langle u_1,d\rangle_1=0$. Second-metric harmonicity gives $\langle d,u_2\rangle_2=0$. The positive relative conductivity, multiplied by $2/(K+K^{-1})$, differs from the identity by at most $b=(K-K^{-1})/(K+K^{-1})$ in operator norm. Hence $\|d\|_1^2\le b\|d\|_1\sqrt{1+\|d\|_1^2}$, and $\|d\|_1\le(K-K^{-1})/2$. The distance between the two unit vectors obtained by normalizing $u_1,u_2$ in this same Hilbert space is at most $\sqrt{2-4K/(1+K^2)}$. Taking pointwise lengths in $C_1$ can only decrease this $L^2$ distance.
+
+For the change of conductivity at fixed $u_2$, the pointwise length multiplier belongs to $[K^{-1/2},K^{1/2}]$. If a positive multiplier lies in $[a,b]$, normalizing its action on a unit $L^2$ vector gives affinity at least $2\sqrt{ab}/(a+b)$. Indeed $x^2\le(a+b)x-ab$ and minimization over its mean gives the bound. The resulting $L^2$ distance between the normalized pointwise lengths is at most $\sqrt{2-4\sqrt K/(1+K)}$. The same argument applied to $\sqrt{J_2/J_1}$ bounds the distance between $\sqrt{m_1}$ and $\sqrt{m_2}$. Cauchy–Schwarz for the two unit-density factors now gives the stated estimate. The choice of period direction was made after the registrations, so the argument has no hypothesis on their relative mapping class.
+
+## Enclosures by trial forms
+
+Write $G=T T^\top$ in local unit-period coordinates and $R$ for rotation by a right angle. If $w=c+du$ is a trial closed representative with energy $E$, then its numerator is simply $L=\int|T^\top Rw|$. If the true minimum energy is at least $e>0$, orthogonal projection onto the true harmonic representative gives
+$$\left|B(g)-\frac{L}{\sqrt{A E}}\right|\le \sqrt{2-2\sqrt{e/E}}.$$
+Here both normalized energy densities are taken using the same metric. This reduces a directed affinity enclosure to a complementary energy bound and positive integrals of $|T^\top Rw|$ and area. It also separates genuine continuum bounds from values computed by Fourier collocation.
+
+A second-order enclosure is also available. Let $\delta=w-w_*$, $e\le E_*\le E$, $P=T^\top R$, $v=P^\top(Pw/|Pw|)$ and suppose $|Pw|>0$. For any scalar $p$ and divergence-free coordinate flux $s$, put
+$t^2=\int(v-C\nabla p-s)^\top C^{-1}(v-C\nabla p-s),\qquad d=\int\nabla p\cdot Cw.$
+Since $\delta$ is exact, $\int s\cdot\delta=0$ and $\int\nabla p\cdot C\delta=d$. Convexity and the affine upper tangent to the square root give
+$0\le|Pw-P\delta|-|Pw|+v\cdot\delta\le\frac{|P\delta|^2}{2|Pw|}.$
+Consequently the true harmonic numerator lies between $L-d-t\sqrt{E-e}$ and $L-d+t\sqrt{E-e}+\tfrac12\|J/|Pw|\|_\infty(E-e)$. Bounds on the scalar adjoint and a divergence-free flux can therefore reduce the effect of the energy gap without knowing the exact harmonic representative.
+
+## Physical variation
+
+Let $w$ now be the true harmonic representative, $u=T^\top Rw/|T^\top Rw|$, and $p$ the zero-mean solution of
+$$-\operatorname{div}(C\nabla p)=-\operatorname{div}(R^\top T u/L).$$
+The log-affinity variation has a direct coframe term $((Rw)u^\top/L):\delta T$, an area term $-\delta A/(2A)$ and a conductivity term $S:\delta C$ integrated over the material torus, where
+$$S=-\operatorname{sym}(\nabla p\,w^\top)-ww^\top/(2E).$$
+The adjoint sign follows by differentiating $-\operatorname{div}(Cw)=0$ and integrating by parts twice. The area term is global and the two other terms are integrated against the coordinate measure. Thus all spatial world directions share one scalar adjoint. The expression also applies to a positive definite comparison tensor through an arbitrary matrix square root $T$. Numerical quadrature and its discrete adjoint require their own resolution check.
