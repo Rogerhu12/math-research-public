@@ -175,3 +175,5 @@
 - [R2147](results/R2147-five-physical-curvature-traces-in-a-whole-sphere-codazzi-solve.md) Three Galerkin spaces decrease the worst of twenty signed Gauss moments to .028367 on five phases of the actual sphere. The absolute curvature budget remains exceeded.
 
 - [R2201](results/R2201-certified-terminal-strain-of-the-native-angular-projections.md) A fixed material tangent gives at least 2.378 and 3.205 ppm terminal relative strain after the order-19 and order-25 angular projections, respectively, for every damping fraction in [1/8, 1].
+
+- [R2012](results/R2012-the-first-parabolic-latitude-lies-strictly-between-1p6875-and-1p7.md) The full balanced metric has strictly negative Gaussian curvature through x=1.6875 and strictly positive curvature at marked points by x=1.7 throughout the balancing bracket.
