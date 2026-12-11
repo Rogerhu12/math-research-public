@@ -55,8 +55,8 @@
   ],
   "schedule": [
     {
-      "steps": 32,
-      "angles": 38,
+      "steps": 56,
+      "angles": 33,
       "off": [
         0.03,
         0.31,
@@ -64,25 +64,30 @@
         0.893
       ],
       "shift": 0.257,
-      "spec": 2.2,
-      "threshold": 0.0017,
+      "spec": 1.8,
+      "threshold": 0.002,
       "hinge": 0.005,
-      "price": 23,
+      "price": 20,
       "orient": 2.1,
-      "mu": 0.00041,
+      "mu": 0.00015,
       "bend": 3.5,
-      "focus": 0.952,
+      "focus": 0.964,
       "times": [
         0,
         0.5,
         1
       ],
-      "half": 6,
-      "slice_weight": 8
+      "time_controls": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ]
     },
     {
-      "steps": 28,
-      "angles": 40,
+      "steps": 46,
+      "angles": 39,
       "off": [
         0.03,
         0.31,
@@ -90,24 +95,33 @@
         0.893
       ],
       "shift": 0.257,
-      "spec": 2.2,
-      "threshold": 0.0019,
+      "spec": 1.8,
+      "threshold": 0.0014,
       "hinge": 0.005,
-      "price": 23,
+      "price": 20,
       "orient": 2.1,
-      "mu": 0.00012,
+      "mu": 0.00004,
       "bend": 3.5,
-      "focus": 0.952,
+      "focus": 0.964,
       "times": [
         0,
         0.5,
         1
       ],
-      "half": 9,
-      "slice_weight": 6
+      "time_controls": [
+        0,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75,
+        0.875,
+        1
+      ]
     }
   ],
-  "continuation": "Recover the nine actual positive-turn disks from the compact two-jet solve. Use piecewise linear time interpolation in its basis. Split the largest measured mid-interval error at each insertion. Constrain tangential drift of the interior clocks by a single waist phase condition, retaining all normal corrections.",
+  "continuation": "Use the actual signed crossing triple without a quarter symmetry at the middle. The nonlinear normal accelerations have short support at the two ends of every meridian. All waist values share a quadratic law in the material angle. Couple each independent Cartesian field to the first map, never project the central shape to fourfold symmetry.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -119,7 +133,7 @@
     0,
     0
   ],
-  "first_motion": 0,
+  "first_motion": 0.004,
   "start_eta": 0,
   "modes": 13,
   "xs": [
@@ -196,10 +210,10 @@
   ],
   "sources": [
     {
-      "input": "annulus/half-1.npz",
-      "sha": "64a4dc85b053fd8f53c3b74b745cb861d2048e9ac2de61fd7331d9520db2e511",
-      "id": 16561025451,
-      "zip": "d469a9ae19a65067b0d61fce0c095bfd0569b5ca25e24158de96751618653009"
+      "input": "annulus/star-1.npz",
+      "sha": "7c558177aa170c89f9586127d35f56ba31f6afbbb0159229fc6050e94accec1d",
+      "id": 16557213674,
+      "zip": "113fa77f016ee92adff9f195ad414490d8f7dea97d6f39a329c65f5b71c749d1"
     }
   ],
   "gap": 0.8988,
@@ -242,36 +256,38 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 0,
   "chunk": 380,
   "checks": [
     {
-      "angles": 81,
-      "shift": 0.811,
+      "angles": 79,
+      "shift": 0.377,
       "off": [
-        0.017,
-        0.183,
-        0.386,
-        0.521,
-        0.668,
-        0.787,
-        0.949
+        0.023,
+        0.167,
+        0.314,
+        0.476,
+        0.547,
+        0.708,
+        0.811,
+        0.962
       ],
       "clocks": 3
     },
     {
-      "angles": 93,
-      "shift": 0.246,
+      "angles": 94,
+      "shift": 0.713,
       "off": [
-        0.012,
-        0.151,
-        0.367,
-        0.545,
-        0.717,
-        0.816,
-        0.941
+        0.04,
+        0.217,
+        0.328,
+        0.417,
+        0.552,
+        0.674,
+        0.811,
+        0.977
       ],
-      "clocks": 73
+      "clocks": 49
     }
   ],
   "tolerance": 2e-8,
