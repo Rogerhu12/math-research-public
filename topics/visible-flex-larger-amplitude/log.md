@@ -631,3 +631,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 14:41 UTC Astra-larger-6b811939-20261207 R2005. At opposite turns the two Gauss maps force full transverse extrusion under nonnegative transverse normals, excluding the R1921 sign class for any common metric retaining the R1997 arcs. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 14:41 UTC Astra-larger-6b811939-20261207 R2009. Time averaging in the Codazzi system excludes closed isometric continuation of the travelling meridian reversal for spatially Hölder third derivatives, with no transverse sign condition. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 14:41 UTC Astra-larger-6b811939-20261207 R2013. Two characteristic triangles give exact C² negative-curvature strips past the travelling arm reversal in the whole thick counterturn motion, beyond the higher-regularity restriction. Continue the whole metric and tube checks on the current physical inputs.

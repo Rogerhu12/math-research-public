@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e47b811661400cef34c31bd6ea1b14d0eaf35ac8
+Latest README comparison: f2dfbfbbe7c1dcf239ceece0e5a5f144f0e0e664
 
 ### 当前真实闭族与缺口
 
@@ -43,3 +43,5 @@ Latest README comparison: e47b811661400cef34c31bd6ea1b14d0eaf35ac8
 [R2005](results/R2005-opposite-meridian-turns-force-a-transverse-normal-to-point-back.md) A potential for two Gauss maps continues a common straight extrusion arbitrarily far if both transverse signs persist. Opposite terminal turns in R1997 therefore force at least one sign reversal in any closed common-metric completion.
 
 [R2009](results/R2009-a-travelling-reversal-of-meridian-curvature-prevents-a-smooth-closed-completion.md) A simple moving zero of axial curvature forces indefinite straight extrusion in a common metric for spatial C3 with Hölder third derivatives, without any normal sign or reach hypothesis. This covers the translated reversal smoothing of R1997.
+
+[R2013](results/R2013-a-travelling-curvature-reversal-crosses-into-a-fixed-negative-curvature-metric-at-spatial-regularity-C2.md) A singular characteristic construction gives a true C² isometric strip through a moving zero of meridian curvature. It enlarges the common-metric part of the R1997 thick closed movie over the whole clock, with strictly negative curvature beyond the extrusion.
