@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products**](results/R2119-an-archimedean-exclusion-from-the-ordinary-dyadic-disk-and-the-signs-of-the-original-half-products.md) 已证明。对 p≡19,27,31,47 mod 56，原分母为平方且 J≡1 mod 4 时，无条件排除 J>1728。特别充分大 p 的此类整点必有 J<0。比较 −7 的 CM 点，证明正实尖点分支会强迫圆分单位符号的自相关以 7 为周期，与显式区间计数矛盾。另有乘法阶推广，s 为素数时确定负型的两种可能实标记。
+
 - [**R2119-an-unconditional-square-class-restriction-on-all-odd-order-poles-for-every-large-prime**](results/R2119-an-unconditional-square-class-restriction-on-all-odd-order-poles-for-every-large-prime.md) 已证明。对所有充分大 p，不加类数、Bernoulli 数或 Cartan 域条件，实际全体奇数阶极点的 t≥1 元组按任意 q≡±1 混合均满足相对密度 ≤Cp⁴s^t 2^{−c p^θ} 的条件。p≡3 mod 4、5 mod 8、1 mod 8 时 θ 分别为 1/2、1/4、1/8。由有符号下降的赋值奇偶矩阵、格点覆盖和真实单位格的商证明，极点阶数可被任意高 p 幂整除。
 
 - [**R2119-two-simultaneous-characters-without-any-restriction-on-the-actual-cartan-field**](results/R2119-two-simultaneous-characters-without-any-restriction-on-the-actual-cartan-field.md) 已证明。对 p≡7 mod 12 或 p≡9 mod 16 且表列 Bernoulli 数模 p 非零的原点，同时取两个有极点修正的特征。允许实际二次域任意变化和所有迹零标记。若 N=⌊p^{1/11}⌋ 且 1≤t≤N/100，全部 t 个未达二层的极点元组必须满足相对密度 ≤p^{−N/32} 的同一条件，q≡±1 任意混合。
