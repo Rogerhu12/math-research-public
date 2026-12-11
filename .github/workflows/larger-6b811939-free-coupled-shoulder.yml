@@ -1,4 +1,4 @@
-name: Reconstruct and bound the degree 128 refinement on two independent grids
+name: Enclose the complete physical Gram discrepancy of the locked fine sphere
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2]
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 45e38883f7fb66f37eae1d80cc621f5d0ad2637d
+      NEW_SOURCE: cbf2a2cbeeaaece223ee7aceb3c0ab11d97b52d0
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-highAudit-${{ matrix.part }}
+          name: coupled-complete-cap-enclose-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
