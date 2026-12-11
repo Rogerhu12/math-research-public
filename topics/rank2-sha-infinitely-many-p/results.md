@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2039（A single split ray logarithm with its exact sign at every auxiliary depth）**。固定另一惯素数的一枚非零奇层角色标记。在它对 $\mathfrak s$ 非平凡的全部活跃分裂辅助 $s$，用实际 split Weil 平移、相反轴 Fourier、混合点与标记处的 Euler 迹消去每枚角色的独立符号，得到 $\sum_x\ell_s(x) f_A(x)=c(p)\Delta_{s,h}/k\bmod p^h$，$f_A$ 是原 225 截面在 $E_1[\mathfrak s]$ 的刚化值。任意大惯或裂 $p$、任意 $h$ 都可正密度取标记非平凡且行列式为单位的 $s$，读数保留通常主部的精确阶。[完整证明](results/R2039-a-single-split-ray-logarithm-with-its-exact-sign-at-every-auxiliary-depth.md)。
+
 - **R2038（Canonical integral differences in the full odd ring class point lattice and their first unbounded denominator）**。在固定伙伴曲线 E2025 上，实际奇层参考点生成整个饱和 Mordell–Weil 分量。原标点的唯一迹零反差分在真实首阶以前全局整且逐层范数相容，首阶处的整分母精确按半层增长；两枚固定好素将实际扭点统一消去。[完整证明](results/R2038-canonical-integral-differences-in-the-full-odd-ring-class-point-lattice-and-their-first-unbounded-denominator.md)。
 
 - **R2037（The Kronecker diagonal and all negative integer terms of the original Gram）**。原范数恰是一个固定代数 Kronecker 核的偏对角。每个剩余类的全部进位由一个整解析函数及指数衰减的 $C_h/(d+h)$ 给出，$v_p C_h\ge(p-3)h-b$，首项再多一位。首项剩余由一条除点有理函数读出，零移位时再经 Cartier 降为 $p-2$ 阶。[完整证明](results/R2037-the-kronecker-diagonal-and-all-negative-integer-terms-of-the-original-gram.md)。
