@@ -282,3 +282,5 @@
 - A [极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
 
 - [正向的全局材图和同材点上的有限物理鞍](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#an-orientation-preserving-clock-and-a-common-physical-saddle)。三相十标实导相合，独立58方向的材Jac均正。实改三张世界使同址K=−.023，九步后有限谱15.07629；174个独守卫焦过。新物的连续法管和全局共同g仍待证。
+
+- A [首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 真实Jac已正、相对范数.084，完整谱仍4.906；极点稳定导数核至1e−9，从保存实场继续并接三Gram目标。
