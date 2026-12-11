@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8b53f172d5f8e8ae5b9d2142fc8394687b1f658b
+最近读过的提交：182483d99d91ca050730c82242a801afe8083620
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1884：Reflection primes, a rational descent of the two Robert cups, and a single ideal in a division point field
-
-同时取惯性的辅助素数后，两枚原三次 Robert 杯积之差经三同源下降至有理数域。两个层次的 Frobenius 各只需一个有理标量，得到全深消失密度及首层 p 的负二次幂阈值，并以一个与辅助素数无关的除点域里单个范数理想给出精确检验。[完整证明](results/R1884-reflection-primes-a-rational-descent-of-the-two-robert-cups-and-a-single-ideal-in-a-division-point-field.md)。
 
 ### R1885：Bounded orders on simultaneous prime tuples and exact differences in ring class fields
 
@@ -43,3 +39,7 @@
 ### R1889：The common squarefree modulus on a fixed genus and the rational Frobenius projection
 
 在共同平方自由 n 上直接用 E(F_w) 的 n 阶点及 Frobenius 加号投影取代形变对数。含判别式被 w² 整除的全部项，转移到 a s²+7x²+7y²+c²=wq² 一条整壳。全和非零给 usual 主部为零的因子。[完整证明](results/R1889-the-common-squarefree-modulus-on-a-fixed-genus-and-the-rational-frobenius-projection.md)。
+
+### R1890：Balanced sources and isolated actual directions with the common modulus and positive Frobenius projection
+
+共同平方自由模 n 下，借 F_w 有理标记点和 q 图混合，≍w 个均衡源有某 p∣n 的正 Frobenius 投影非恒定。选大固定 d_q 后单圆 Weil 界压过所有短同余碰撞，逆取 a=wqu−D 得真实线性权 m=±1 的单方向非零项。完整同构类先合并，其他类同时撞入该方向的比例趋零。[完整证明](results/R1890-balanced-sources-and-isolated-actual-directions-with-the-common-modulus-and-positive-frobenius-projection.md)。
