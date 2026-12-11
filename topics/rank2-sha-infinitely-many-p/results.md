@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2032（The physical Hermitian Gram is the CM Taylor expansion of a fixed weight-two Eisenstein series）**。由完整旧球 Hermitian 密度的 Weyl 变换，把真实 G_n 识别为一固定权二四元 theta 在显式 CM 点的全部 Taylor 系数。旧范一不变性及整范 l 球证明该 theta 全落相等角色 Eisenstein，由此给出含所有旧非单位层与六个主理想生成元的固定 Hecke 临界值有限和，精确确定原投影外部分母的输入。[完整证明](results/R2032-the-physical-hermitian-gram-is-the-cm-taylor-expansion-of-a-fixed-weight-two-eisenstein-series.md)。
+
 - **R2031（The exact wild linear term of the companion quotient from the original inert rows）**。同一野层伴点商满足有向等式 $\Theta'_Z(0)=2\lambda\bar\xi\,c(p)h_Z(P_1,P_2)$。取真实惰辅助一导兼野塔整类，惯性一阶乘反 CM 的负号，以严格第二槽消去研究处边界。得到 $c(p)/s_{\rm nat}(p)$ 与两条固定角系数的一阶有向比较，未取范数平方根。[完整证明](results/R2031-the-exact-wild-linear-term-of-the-companion-quotient-from-the-original-inert-rows.md)。
 
 - **R2030（The integral wild companion quotient and its exact norm at every odd layer）**。惰性研究素数处把两套真实伴点在奇层逐级整除偶次分圆因子，原点与交换点得唯一整商 $\Theta$。底层 $Q$ 以互反直接生成放宽的整体模，在同一局部 Kummer 线上证交换源的另一投影全零。每个奇层本原角色都有 $|\Theta(\chi)|^2=D_0 L(\psi_{225}\chi,1)/L(\psi_{25}\chi,1)$，常数与裂辅助完全相同。[完整证明](results/R2030-the-integral-wild-companion-quotient-and-its-exact-norm-at-every-odd-layer.md)。

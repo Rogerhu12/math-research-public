@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：18c61ee02ead27550bd9ebd5f3fcb3d31332d81b
+最近读过的提交：be933f1babb73c99b84710a360d0b0256eaefe13
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端中断时由 Actions 部分克隆续推，终端短暂恢复后又断线，登记继续。
 
 ## 新增数学结论
-
-### R2023：The full binomial divisor of the marked Gram at all angular residues
-
-全部权 $n=b+(p+1)d$ 的真实四元范数中，无须假定 $d+pd$ 无进位，即可在一列明示的窄同余类之外除去整个 $\binom{n+1}d$，余商模 $p^{1+v_p(d)}$ 等于 $\mathcal G_b/b!$。一固定正移位 $b$ 满足对所有充分大惯素及一切 $j\ge1$，$p^{2j}X_{(b+1)p^{2j}-1}\equiv X_b\in\mathcal O_p^\times\bmod p$。[完整证明](results/R2023-the-full-binomial-divisor-of-the-marked-gram-at-all-angular-residues.md)。
 
 ### R2024：Recovering every finite level of the original Tate–Shafarevich group from joint primitive trace kernels of Mordell–Weil rank one over their order
 
@@ -52,3 +48,7 @@
 ### R2031：The exact wild linear term of the companion quotient from the original inert rows
 
 同一野层伴点商满足有向等式 $\Theta'_Z(0)=2\lambda\bar\xi\,c(p)h_Z(P_1,P_2)$。取真实惰辅助一导兼野塔整类，惯性一阶乘反 CM 的负号，以严格第二槽消去研究处边界。得到 $c(p)/s_{\rm nat}(p)$ 与两条固定角系数的一阶有向比较，未取范数平方根。[完整证明](results/R2031-the-exact-wild-linear-term-of-the-companion-quotient-from-the-original-inert-rows.md)。
+
+### R2032：The physical Hermitian Gram is the CM Taylor expansion of a fixed weight-two Eisenstein series
+
+由完整旧球 Hermitian 密度的 Weyl 变换，把真实 G_n 识别为一固定权二四元 theta 在显式 CM 点的全部 Taylor 系数。旧范一不变性及整范 l 球证明该 theta 全落相等角色 Eisenstein，由此给出含所有旧非单位层与六个主理想生成元的固定 Hecke 临界值有限和，精确确定原投影外部分母的输入。[完整证明](results/R2032-the-physical-hermitian-gram-is-the-cm-taylor-expansion-of-a-fixed-weight-two-eisenstein-series.md)。
