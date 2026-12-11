@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products",
+  "summary": "在原曲线算出全部非平凡偶特征的精确局部对数模 p。整点的每个正则方向由一个提升参数决定下降单位模 p 次幂的类。全部不正则方向给出同一参数的多项式方程，任意分母保留 r>(p+1)/2 及通过极点检验的低指标。整点和一般点的可能失效数分别 ≤v_p(h⁺) 和 2v_p(h⁺)，明确全部首项及退化范围。",
+  "gap": "正则素数处的全局单位类仍随实际曲线变化，不正则方程可能有共同根。",
+  "more": "把正则特征类约束与实嵌入、极点的同一单位比较，检查共同参数能否继续恢复。",
+  "msg": "compute the local logarithms of every norm color and test a common lift against all irregular indices"
+ }
+]
