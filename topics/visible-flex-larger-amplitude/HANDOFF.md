@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2ee95adbde9198a44fc2ee335771ff44f3d9ecbf
+Latest README comparison: 9617fa30532de9287b3fdc2b067e99b20c6e7606
 
 ### 当前真实闭族与缺口
 
@@ -46,3 +46,5 @@ Latest README comparison: 2ee95adbde9198a44fc2ee335771ff44f3d9ecbf
 [R1945](results/R1945-sixteen-circular-saddle-strips-in-the-thick-counterturn-and-two-free-variations.md) A two-parameter diagonal cut preserves the R1929 motion and full thickness. Near upright, sixteen genuine saddle patches have fixed metrics, area and integrated mean curvature are constant, and the full area form is registered. Eight patches recur at both terminal configurations.
 
 [R2014](results/R2014-a-height-changing-quarter-turn-with-exchanged-hemispheres.md) 以带高差的腰圈交换两半球，给完整笛卡尔拼接与六点检验。四组最终谱误差均超过 .025。
+
+[R1888](results/R1888-five-local-controls-preserve-the-balanced-boost-and-both-physical-cap-germs.md) proves that five local changes on any open shoulder interval preserve all four material exit states and the signed end total-mean-curvature difference at the original balanced boost. The two complete polar caps and waist germ stay fixed while a separate shoulder interval changes.
