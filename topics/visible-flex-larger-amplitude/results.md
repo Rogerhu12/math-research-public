@@ -315,3 +315,5 @@
 - [R1965](results/R1965-every-oblique-ruled-cut-in-a-straight-chamber-increases-the-curvature-integral.md) Unequal straight walls and any fixed obliquity give a strictly positive curvature cost for every nonzero ruled trim. A vector-area comparison allows arbitrary replacements. Intermediate-angle tests motivate moving the original walls.
 
 - [R1892](results/R1892-a-closed-motion-with-explicit-polar-disks-and-a-reciprocal-curvature-waist.md) One strong $C^2$ closed geometric motion at the finite boost has $D_0<3.294$, marked displacement $.664$, noncongruent images, and both complete explicit disks and a fixed-width exact waist satisfying the three metric tolerances and joint normal-ball test. The two connecting annuli remain open.
+
+- [R2042](results/R2042-a-half-turn-projection-of-the-full-rational-film.md) 对真实全族取半转投影，再用十二次时间分子设计。三项独立格点峰值均低于 12.26 ppm，半弦差约 .665，尚未达标。
