@@ -58,6 +58,8 @@
 
 [四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
 
+[两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 整上盘任意内标下，腰弧同余弦两端能量积必≥π²(1−ε)/(1+ε)。有限真试函数即能判，梯度直接改物。
+
 [材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。现有支撑与Cartesian的真实自由角全谱路线。四根物理修正已经把管和宏观运动装回同一物理闭球。固定旧材料位在新物理上九时刻全谱峰.88534，必须联解实际物理与注册。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
 
 固定材料钟 t∈[0,1]，腰标角移 πt/2。既有闭球宏观几何已证，其共同度量只达到百分数级。旧完整极张量已被极盘面积证排除1ppm，后继改变了共同极点曲率并更正实际混合系数。当前的自由完整张量与径向共同势为两条真实输入路线。水平支撑已用面积和总平均曲率的两系数隐式根允许非线性物理时间。全部后继只限制初形直径，保留全时管约束。须继续求出同一个真实闭面上的全时共同g、两种振幅和管，再冻结g与全部参数作同一问题的加密。有限采样、两标量小残差以及积分收敛均未代替这项完成条件。
