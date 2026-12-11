@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4b39ea122d561a184447d94c21691e189b2ce2b7
+Latest README comparison: 266c4915eaddeaf635d359dcd573eea5fdd3dd53
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -53,3 +53,5 @@ Latest README comparison: 4b39ea122d561a184447d94c21691e189b2ce2b7
 [R2134](results/R2134-joint-physical-refitting-with-a-single-initial-position-at-every-node.md) Eliminating the individual maps gives a small joint solve for the initial sphere. The best spatial-grid peak is .01877 ppm at sixteen positive phases, with curvature up to 3.727.
 
 [R2000](results/R2000-the-entire-balanced-waist-is-strictly-hyperbolic-for-the-two-codazzi-equations.md) Exact waist coefficients give strict negative Gaussian curvature around the whole circle and a full nonlinear smooth Cauchy evolution on the actual fixed metric.
+
+[R2189](results/R2189-native-hermite-and-harmonic-representations-of-the-fixed-metric-corrections.md) A positive-weight native transfer keeps time degree 25, but order-19 and order-25 angular cutoffs of the physical corrections give 2.77–9.66 ppm even at one-eighth amplitude on the same independent grid.

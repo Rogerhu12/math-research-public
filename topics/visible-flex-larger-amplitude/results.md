@@ -155,3 +155,5 @@
 - [R2134](results/R2134-joint-physical-refitting-with-a-single-initial-position-at-every-node.md) Eliminating the individual maps gives a small joint solve for the initial sphere. The best spatial-grid peak is .01877 ppm at sixteen positive phases, with curvature up to 3.727.
 
 - [R2000](results/R2000-the-entire-balanced-waist-is-strictly-hyperbolic-for-the-two-codazzi-equations.md) Exact waist coefficients give strict negative Gaussian curvature around the whole circle and a full nonlinear smooth Cauchy evolution on the actual fixed metric.
+
+- [R2189](results/R2189-native-hermite-and-harmonic-representations-of-the-fixed-metric-corrections.md) A positive-weight native transfer keeps time degree 25, but order-19 and order-25 angular cutoffs of the physical corrections give 2.77–9.66 ppm even at one-eighth amplitude on the same independent grid.
