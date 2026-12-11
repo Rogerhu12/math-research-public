@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2178（One profinitely dense set of rational marked points and its unramified pro-$p$ path information at every large ordinary prime）**。同一个有理标点集 D 在整个 profinite Mordell–Weil 格中稠密。每个充分大普通 p，D 的完整 pro-p 路径群胚在切基点域上与相应未分歧塔的交恰等于经典 Kummer 域的相交。R2165 密度一坏 p 的指数级中央范数秩仍保持。[完整证明](results/R2178-one-profinitely-dense-set-of-rational-marked-points-and-its-unramified-pro-p-path-information-at-every-large-ordinary-prime.md)。
+
 - **R2176（Arbitrary-depth simultaneous capitulation of prescribed original classes in two-generator tame fields）**。固定 E225 大分裂 p，任意精度 P 的整个通常 Sha[P] 在次数 P² 的反射域主化，所有混合短 Smith 原类在全深循环单轴得到确切 WC 根，全部真 MW 整格直和、迹与截断可核查。两种精度时降低次数到前两大阶之积。[完整证明](results/R2176-arbitrary-depth-simultaneous-capitulation-of-prescribed-original-classes-in-two-generator-tame-fields.md)。
 
 - **R2177（A logarithmic family of rotation denominators with the exact common inert defect and large individual growth）**。原截面的单个 CM 旋转逆差分在代数坐标下，任删有限多处，普通前缀公分母对数除以 $N\log N$ 的上极限至少四分之一。所有旋转的公因子恰是惯性原导的精确分母，选 $O(\log N\log\log N)$ 个显式范围内的方向即可实现，全部分裂位同时消失。[完整证明](results/R2177-a-logarithmic-family-of-rotation-denominators-with-the-exact-common-inert-defect-and-large-individual-growth.md)。
