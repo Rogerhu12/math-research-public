@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b02d4823bc719d0feea1c9cce662e9cf669f40bd
+最近读过的提交：67caa3ea867276e76f33115176863321fdae6338
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -51,3 +51,7 @@
 ### R1852：A weight-three test on one fixed level with all moving primes removed
 
 加一维并在研究素数取自对偶格，单个和两个惯性对数同时降到固定权三，固定层不含研究素数和辅助素数。[完整证明](results/R1852-a-weight-three-test-on-one-fixed-level-with-all-moving-primes-removed.md)。
+
+### R1853：The fixed weight-three form under Hecke trace and square changes of the unary parameter
+
+改变一元参数的平方因子后得到原权三形式的精确 Hecke 迹、三项关系和全部平方层递推。[完整证明](results/R1853-the-fixed-weight-three-form-under-hecke-trace-and-square-changes-of-the-unary-parameter.md)。

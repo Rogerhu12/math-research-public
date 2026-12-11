@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1853（The fixed weight-three form under Hecke trace and square changes of the unary parameter）**。改变一元参数的平方因子后得到原权三形式的精确 Hecke 迹、三项关系和全部平方层递推。[完整证明](results/R1853-the-fixed-weight-three-form-under-hecke-trace-and-square-changes-of-the-unary-parameter.md)。
+
 - **R1852（A weight-three test on one fixed level with all moving primes removed）**。加一维并在研究素数取自对偶格，单个和两个惯性对数同时降到固定权三，固定层不含研究素数和辅助素数。[完整证明](results/R1852-a-weight-three-test-on-one-fixed-level-with-all-moving-primes-removed.md)。
 
 - **R1851（A growing rank after the full genus sum on a common finite quadric）**。按原质量合并全部格的方向标记矩阵有无界秩。两个整数标记在反向格上留下二元范数方程，得到任意小损失的平方根下界。[完整证明](results/R1851-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md)。
