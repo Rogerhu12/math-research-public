@@ -172,9 +172,55 @@ def synth(n,C,er):
     return T,values,deltas,f2
 
 
-def stage(n,cf,er,s,d,boost,o,db):
+
+def vertex_truth(F,s,d,boost,o,db):
+    # Eliminate the absolute scale from the physical conformal data. The two
+    # remaining real scalar uncertainties are recentered with their true joint physical derivatives.
+    dm=(float(d.l)+float(d.h))/2;bm=(float(db.l)+float(db.h))/2
+    dh=max(dm-d.l,d.h-dm)+2e-14;bh=max(bm-db.l,db.h-bm)+2e-14
+    vals,_=system(F,s,it(dm),boost,o,it(bm));V=[J(v) for v in F]
+    y,_=system(V,J(s),J(d,1),boost,o,J(db))
+    z,_=system(V,J(s),J(d),boost,o,J(db,1))
+    out=[]
+    for v,yd,zd in zip(vals,y,z):
+        rad=(dh*yd.d.ab()+bh*zd.d.ab())*(1+1e-12)+1e-13
+        out.append(I.rounded(v.l-rad,v.h+rad))
+    return out
+
+
+def covariance(record):
+    l,h=record['lower'],record['upper'];tot=dy(l[0]).union(dy(h[0]))
+    Z=[dy(a).union(dy(b))/tot for a,b in zip(l[1:],h[1:])];gam=sum(v.abs_upper()**2 for v in Z[:3]).sqrt()
+    a,b,c,d,e,f=Z[3:];A=[[a,b,c],[b,d,e],[c,e,f]]
+    numeric=np.array([[float(v.mid()) for v in row] for row in A])
+    _,P=np.linalg.eigh(numeric);v=list(map(dy,P[:,-1]));lower=sum(v[i]*v[j]*A[i][j] for i in range(3) for j in range(3))/sum(q*q for q in v)
+    upper=dy(float(np.linalg.eigvalsh(numeric)[-1]))
+    for i in range(1,5001):
+        z=upper+arb(i)/10000;u,vv,w=z-a,z-d,z-f
+        determinant=u*vv*w-2*b*c*e-u*e*e-vv*c*c-w*b*b
+        if u>0 and u*vv-b*b>0 and determinant>0:return lower.lower(),z.upper(),gam.upper()
+    raise ValueError('could not bound the covariance')
+
+
+def transport(a,b,eps):
+    al,au,ga=covariance(a);bl,bu,gb=covariance(b);I=1-bu
+    ka=(1+eps)/(1-eps)
+    sup=lambda v:dy(v['max_density_times_area'])/dy(v['lower'][0])
+    inf=lambda v:dy(v['min_density_times_area'])/dy(v['upper'][0])
+    M=ka*sup(b)/inf(a);Mp=ka*sup(a)/inf(b)
+    e=ka.sqrt()-1/ka.sqrt()+ka.sqrt()*((dy(a['Kmax'])*dy(b['energy'])).sqrt()+(Mp*dy(a['energy'])).sqrt())
+    rho=dy(a['rhoL2']);C=((1+arb(3).sqrt())**2*5/8+arb(1)/4).sqrt();pp=1-1/(3*M).sqrt()
+    for i in range(16):
+        T=2*eps+C*rho*e*(1+pp)/(1-pp);bb=(T+ga+gb)/I
+        if not bb<arb(1)/2:break
+        pp=min(pp.upper(),(bb/(1-bb+(1-2*bb).sqrt())).upper())
+    gap=max((al-bu).lower(),(bl-au).lower())
+    return str(gap),str((T+2*pp).upper()),bool(gap>T+2*pp),[str(x) for x in [al,au,ga,bl,bu,gb,rho,e,M,Mp,pp]]
+
+
+def stage(n,cf,er,s,d,boost,o,db,correlated=False):
     T,rows,delta,rs=synth(n,cf,er);wt=weight_tables(n);h=np.pi/n
-    lo=np.zeros(10);hi=np.zeros(10);E=0.;mins=np.full(4,np.inf);densmax=0.;densmin=1e99
+    lo=np.zeros(10);hi=np.zeros(10);E=0.;mins=np.full(4,np.inf);densmax=0.;densmin=1e99;relmax=0.;rho2=0.
     for ii in range(0,n,6):
         m=min(6,n-ii);val=[];box=[]
         for k in range(5):
@@ -182,7 +228,8 @@ def stage(n,cf,er,s,d,boost,o,db):
             vals=[I(v-delta[k][i],v+delta[k][i]) for i,v in enumerate(a.transpose(2,0,1))]
             val.append(vals)
             box.append([I(np.minimum.reduce(sides(w.l))-rs[k][i],np.maximum.reduce(sides(w.h))+rs[k][i]) for i,w in enumerate(vals)])
-        vq,unused=system(val[0],s,d,boost,o,db)
+        if correlated:vq=vertex_truth(val[0],s,d,boost,o,db)
+        else:vq,_=system(val[0],s,d,boost,o,db)
         bound=[]
         for ider in (1,3):
             q,geo=system([J(x,j,k) for x,j,k in zip(box[0],box[ider],box[ider+1])],s,d,boost,o,db)
@@ -202,8 +249,12 @@ def stage(n,cf,er,s,d,boost,o,db):
             e0=(8e-15+3e-13*area)*(1+np.maximum.reduce(sides(v.ab()))+e)
             lo[j]+=np.sum(l-e0);hi[j]+=np.sum(u+e0)
         per=sum(t*t for t in res)/(geo[0].x.l*geo[1].x.l);E+=np.sum((area+5e-15)*per)
+        relmax=max(relmax,float(np.max(per/geo[3].x.l)))
+        rho2+=np.sum((area+5e-15)*geo[1].x.h*geo[1].x.h/geo[3].x.l)
     rnd=(1+np.maximum(abs(lo),abs(hi)))*(2e-11+n*n*1e-15)
-    return lo-rnd,hi+rnd,E*(1+2e-10+n*n*1e-15)+3e-11,mins,densmin,densmax
+    rr=dy(relmax*(1+3e-11)+2e-12);K=(2+rr+(rr*(4+rr)).sqrt())/2
+    l2=dy(rho2*(1+2e-10+n*n*1e-15)+2e-9).sqrt()/dy(lo[0]-rnd[0])
+    return lo-rnd,hi+rnd,E*(1+2e-10+n*n*1e-15)+3e-11,mins,densmin,densmax,float(K.upper())+2e-12,float(l2.upper())+2e-12
 
 
 def main():
@@ -221,14 +272,23 @@ def main():
             j,t=ch['interval'],ch['local_time'];lo,hi=ch['beta'];bm=(lo+hi)/2;db=I.rounded(lo-bm-2e-12,hi-bm+2e-12)
             base=(1-t)*old['coeff'][j]+t*old['coeff'][j+1]+bm*donor
             assert np.max(abs(c-base))<1e-14
+        correlated=bool(cfg.get('correlated_parameters',False))
+        if correlated:d=d*s.inv();s=I(1.)
+        print('TRUE BETA AND OFFSET OVER SCALE WINDOWS',e,db.l,db.h,d.l,d.h,flush=True)
         cc,er=raster(ax,c,donor,ck['coefficients'])
         # Gather both endpoint results even if a coarse grid admits singular interval arithmetic.
         for n in cfg['grids']:
             try:
-                l,h,E,mm,dl,dh=stage(n,cc,er,s,d,b,float(ck['orientation']),db)
+                l,h,E,mm,dl,dh,kk,rr=stage(n,cc,er,s,d,b,float(ck['orientation']),db,correlated)
             except ValueError as ex:
                 print('COARSE CHART BOX REQUIRES SUBDIVISION',e,n,repr(ex),flush=True);continue
             print('ENCLOSED FULL PHYSICAL ANGULAR CHART',e,n,mm,E,dl,dh,l,h,flush=True)
-            records.append(dict(which=e,order=n,lower=l.tolist(),upper=h.tolist(),energy=E,positive=mm.tolist(),min_density_times_area=dl,max_density_times_area=dh))
+            records.append(dict(which=e,order=n,lower=l.tolist(),upper=h.tolist(),energy=E,Kmax=kk,rhoL2=rr,positive=mm.tolist(),min_density_times_area=dl,max_density_times_area=dh))
             (out/'whole-sphere-directed-physical-chart-and-moment-enclosures.json').write_text(json.dumps(records))
+    for a in [max((x for x in records if x['which']==0),key=lambda z:z['order'])]:
+        b=max((x for x in records if x['which']==1),key=lambda z:z['order'])
+        for eps in cfg.get('epsilons',[1e-6]):
+            res=[transport(a,b,dy(eps)),transport(b,a,dy(eps))]
+            print('DIRECTED SPHERICAL ORBIT GAP, UPPER AND EXCLUSION',eps,res,flush=True)
+            (out/('centered-two-sided-wasserstein-comparison-'+str(eps)+'.json')).write_text(json.dumps(res))
 if __name__=='__main__':main()
