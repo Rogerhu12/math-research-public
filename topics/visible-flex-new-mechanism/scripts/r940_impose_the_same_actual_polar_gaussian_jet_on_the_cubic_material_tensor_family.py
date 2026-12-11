@@ -31,11 +31,11 @@ class Pole(maincap.Block):
         for p in self.P:
             v=p@X
             a,b,s=v[1],v[2],v[-1]
-            e=a*b-s*s-self.curvature
+            e=a*b-.25*s*s-self.curvature
             q=self.cfg["pole_weight"]*np.sqrt(self.n)
             c+=(q*e)**2
             if jac:
-                d=np.zeros(self.d);d[1]=b;d[2]=a;d[-1]=-2*s
+                d=np.zeros(self.d);d[1]=b;d[2]=a;d[-1]=-.5*s
                 J=np.r_[np.zeros(self.k),(p[:,None]*d).ravel()]*q
                 g+=q*e*J
                 H+=np.outer(J,J)
@@ -61,7 +61,7 @@ def main():
         np.savez_compressed(f,X=X,M=M,seed=maincap.sh.seeds,times=times)
         V,b=maincap.inspect(cfg,np.arange(9)/8,CubicSpline(times,X,axis=0)(np.arange(9)/8),16,M)
         Z=CubicSpline(times,X,axis=0)(np.linspace(0,1,1025))
-        variation=float(max(abs(Z[:,1]*Z[:,2]-Z[:,-1]**2-K)))
+        variation=float(max(abs(Z[:,1]*Z[:,2]-.25*Z[:,-1]**2-K)))
         row=dict(stage=j,sha=hashlib.sha256(f.read_bytes()).hexdigest(),det=b,checks=V,pole_gap=variation,curvature=float(K))
         rows.append(row);log("POLE_CUBIC",**row)
         (dest/"pole-cubic.json").write_text(json.dumps(rows))
