@@ -7,6 +7,7 @@ from flint import arb,ctx
 
 import localized_confirmed_marked_class_on_original_integer_spline as local
 import endpoint_conformal_proof as ends
+from finite_conformal_gram_and_area_window import NormalizedPhysicalWindow
 from selected_parent_for_terminal_marked_world import ID,ZIP
 
 saved=local.saved
@@ -145,8 +146,12 @@ def main():
             if S['actual_derivative_error']>2e-6:raise ArithmeticError('terminal world derivative')
         for method in range(2):
             lim=.99995*work_ceiling if method and 0.<work_ceiling<1. else None
+            win=NormalizedPhysicalWindow(s,g['astar'],lim,.0007) if lim is not None else None
+            if win is not None and k==332:
+                S['actual_normalized_finite_area_checks']=[win.check(np.zeros(180)),
+                    win.check(.00065*np.sin(np.arange(180)*.37))]
             proposals=local.cone.register_at_time(T,E,F,B,TH,EHH,Hshape,target,r,g['fun'],
-                np.full(180,.05),None,lim,method==1,1.65)
+                np.full(180,.05),None,lim,method==1,1.65,win)
             raw_fields[f'node_{k}_method_{method}']=np.rint(local.DEN*proposals[:,:180]).astype(np.int64).reshape(-1,60,3)
             best=(h0,e0);chosen=np.zeros((60,3),np.int64)
             for a in sorted(set([0,len(proposals)//2,len(proposals)-1])) if len(proposals) else []:

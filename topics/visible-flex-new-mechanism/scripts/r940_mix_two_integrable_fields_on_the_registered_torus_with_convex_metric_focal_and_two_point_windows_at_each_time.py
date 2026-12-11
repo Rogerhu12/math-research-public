@@ -182,7 +182,7 @@ def area_spectrum_cuts(T,E,c,area,eps):
     return rows
 
 
-def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,finite_epsilon=None,polar=False,harmonic_weight=.08):
+def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,finite_epsilon=None,polar=False,harmonic_weight=.08,physical_window=None):
     # All coefficients act on the whole surface. The optional terminal limit
     # bounds the sum of per-field displacement weights times |coefficient|.
     m=len(max_changes);center=np.zeros(m);tested=[]
@@ -205,7 +205,12 @@ def register_at_time(T,E,F,W,Th,dTh,grid,H0,r,fun,max_changes,endpoint=None,fini
         cost[-2]=0.;bounds[-2]=(0.,0.)
     for _ in range(10):
         try:
-            observed=(spectral_cuts(T,E,center) if area is None else area_spectrum_cuts(T,E,center,area,finite_epsilon))
+            if physical_window is not None:
+                observed=physical_window.rows(center)
+            elif area is None:
+                observed=spectral_cuts(T,E,center)
+            else:
+                observed=area_spectrum_cuts(T,E,center,area,finite_epsilon)
             observed+=geometric_cuts(F,W,center,r,fun)+energy.rows(center)
         except (ArithmeticError,np.linalg.LinAlgError):
             break
