@@ -55,8 +55,8 @@
   ],
   "schedule": [
     {
-      "steps": 56,
-      "angles": 33,
+      "steps": 54,
+      "angles": 38,
       "off": [
         0.03,
         0.31,
@@ -64,14 +64,14 @@
         0.893
       ],
       "shift": 0.257,
-      "spec": 1.8,
-      "threshold": 0.002,
+      "spec": 2.35,
+      "threshold": 0.014,
       "hinge": 0.005,
       "price": 20,
       "orient": 2.1,
-      "mu": 0.00015,
+      "mu": 0.00045,
       "bend": 3.5,
-      "focus": 0.964,
+      "focus": 0.948,
       "times": [
         0,
         0.5,
@@ -86,23 +86,24 @@
       ]
     },
     {
-      "steps": 46,
-      "angles": 39,
+      "steps": 72,
+      "angles": 52,
       "off": [
-        0.03,
-        0.31,
-        0.61,
-        0.893
+        0.013,
+        0.187,
+        0.445,
+        0.736,
+        0.967
       ],
       "shift": 0.257,
-      "spec": 1.8,
-      "threshold": 0.0014,
+      "spec": 3.41,
+      "threshold": 0.007,
       "hinge": 0.005,
       "price": 20,
       "orient": 2.1,
-      "mu": 0.00004,
+      "mu": 0.000015,
       "bend": 3.5,
-      "focus": 0.964,
+      "focus": 0.957,
       "times": [
         0,
         0.5,
@@ -121,7 +122,7 @@
       ]
     }
   ],
-  "continuation": "Use the actual signed crossing triple without a quarter symmetry at the middle. The nonlinear normal accelerations have short support at the two ends of every meridian. All waist values share a quadratic law in the material angle. Couple each independent Cartesian field to the first map, never project the central shape to fourfold symmetry.",
+  "continuation": "The initial 135ppm material pair is rewritten on physical mirrors with compact endpoint accelerations. At every radial site fit two positive independent comparison coefficients and solve both physical fields including the symmetric mixed differential. This tensor Bernstein triangle applies at every running time after the rotating material shift.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -210,10 +211,10 @@
   ],
   "sources": [
     {
-      "input": "annulus/star-1.npz",
-      "sha": "7c558177aa170c89f9586127d35f56ba31f6afbbb0159229fc6050e94accec1d",
-      "id": 16557213674,
-      "zip": "113fa77f016ee92adff9f195ad414490d8f7dea97d6f39a329c65f5b71c749d1"
+      "id": 16550765289,
+      "zip": "b353fe7d21aed09ab6571e821f97233611a05c7d25b39fa485ea7768b7dc535d",
+      "input": "annulus/pair-1.npz",
+      "sha": "c30e907b5c63c16cc2d5fe877a22bb253c3b41c03dcea3772c02194f05e876f4"
     }
   ],
   "gap": 0.8988,
