@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：91841a0b4722437f91582c746202119408c5d828
+最近读过的提交：ca195a52508cb4a680c0623da1c1e03ef9a2a41a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,14 +21,6 @@
 
 ## 新增数学结论
 
-### R2091：The first ordinary logarithmic coefficient and nonvanishing after every finite difference
-
-首壳 $721$ 的 $(a,b)=(12,23+4\sqrt{-3})$ 或 $(4\sqrt{-3},25+4\sqrt{-3})$ 必有非零权，故所有大射线素的 $H_p$ 在 721 首次非零。对任意 $p,k$，每个 $U_p^k(U_p^2-1)H_p$ 都有无穷多个有理线性无关系数，可全选在极限形式的零系数上。经典调和幂的同一有限运算也最终在 721 非零。[完整证明](results/R2091-the-first-ordinary-logarithmic-coefficient-and-nonvanishing-after-every-finite-difference.md)。
-
-### R2092：The sextic descent of the marked point tower and its derivative on the strict Mordell–Weil line
-
-对原准规范点塔作真六次下降，任一有非挠点的固定扭在中心的两处限制均严格为零。投影首导由固定有理点的 Nekovář–Rubin 局部配对读取；对 E225，其 Mordell–Weil 部分恰落原两点的严格对数线，且在此线非零当且仅当投影首导非零。所有正秩扭同时给一个固定迹配对的真子空间约束。[完整证明](results/R2092-the-sextic-descent-of-the-marked-point-tower-and-its-derivative-on-the-strict-mordell-weil-line.md)。
-
 ### R2093：Many independent finite logarithmic coefficients on the unit support of the ordinary limit form
 
 固定充分大射线素 $p$ 与任意 $k$，每个充分大区间 $[X/2,X]$ 有 $\gg X/\log^2X$ 个平方自由全分裂指标，使 $F_p[m]$ 是单位且 $U_p^k(U_p^2-1)H_p$ 的相应系数有理线性无关。对 $p^{k+2}\le(\log X)^C$ 一致；用半维筛剔惰因子，再在平面格双素上筛抽出坏分裂素的 $1/p$。[完整证明](results/R2093-many-independent-finite-logarithmic-coefficients-on-the-unit-support-of-the-ordinary-limit-form.md)。
@@ -44,3 +36,7 @@
 ### R2096：Descent of the full marked ordinary towers to the coefficient-225 and coefficient-5625 Tate lines over a fixed cyclotomic field
 
 在固定旧圆分域，把原准规范点的整条普通塔分别下降至 E225 与真参考 E5625 的伴随 Tate 线。两臂 Weyl 位移、辅助双曲格精确交叠 1/q 与有向几何迹决定标尺；十五个奇角均保留完整局部商，参考中心有零时相消后仍提取原一导。[完整证明](results/R2096-descent-of-the-full-marked-ordinary-towers-to-the-coefficient-225-and-coefficient-5625-tate-lines-over-a-fixed-cyclotomic-field.md)。
+
+### R2097：Uniform minimal analytic rank on every bounded-index tame orbit at all prime-power conductors
+
+在 $K=\mathbf Q(\sqrt{-3})$，权二自对偶 CM 角色的旧部取固定有限表，新素 $p$ 可分裂或惯性，导子任意 $p^k$。若新角在完整局部环面上指数有界，则所有大 $p$ 每个角色的解析秩恰为符号所容许的最小值。用 Ramanujan 权与同向短乘积计数给任意固定同余子轨道的统一均值渐近，保留旧单位补偿。[完整证明](results/R2097-uniform-minimal-analytic-rank-on-every-bounded-index-tame-orbit-at-all-prime-power-conductors.md)。
