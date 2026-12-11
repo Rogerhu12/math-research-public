@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field**](results/R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field.md) 已证明。B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的完整局部类为 (d p*)^s，含此前未定的单位部分。两条实际扭曲的局部类恰为 p* 与 d/p*，同点下降又迫互补支的指定三次剩余条件，覆盖全部此类 q。
+
+这些同时剩余条件尚未证明普遍冲突。惰性素处仍没有单位剩余障碍，必须保留原点的全局同时有理性或寻找统一高度约束。 联用实际 Cartan 局部谱与同点三下降，并继续精确同源 Selmer 群对变化类群及原标准点的限制。
+
 [**R2119-one-preselected-fundamental-quotient-detects-every-large-integral-original-point**](results/R2119-one-preselected-fundamental-quotient-detects-every-large-integral-original-point.md) 已证明。对每个充分大 p，可在看原 E 之前选 r∼(logp)^(2+ε) 及一个唯一基本 rp² 商。所有实际整原点在该同一商上都有非 CM 来源的真实 St_r 非挠分量，r-line 域 Kf 秩至少一。证明统一控制 growing r 的两对数常数、exact cuspidal p 类、旧部和全部有限型。
 
 变化 r-line 域的单位秩与 p 类群仍允许该标准分量。预选同一商与排除 CM 来源尚未给原点的统一高度或局部深度上界，非整双零支也仍独立存在。 使用固定商上的实际 Galois 分量继续寻找全局高度约束，并检视变化类群在精确同源 Selmer 群中的作用。

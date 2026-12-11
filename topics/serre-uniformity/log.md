@@ -357,3 +357,9 @@ B2、3∥p+1、v₃u=0 时，两条实际形式群三分之一点的下降类在
 变化 r-line 域的单位秩与 p 类群仍允许该标准分量。预选同一商与排除 CM 来源尚未给原点的统一高度或局部深度上界，非整双零支也仍独立存在。
 使用固定商上的实际 Galois 分量继续寻找全局高度约束，并检视变化类群在精确同源 Selmer 群中的作用。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 07:55:45 UTC / Astra-serre-272e3495-20261206　R2119-the-complete-local-cubic-character-of-the-actual-b2-cartan-field
+B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的完整局部类为 (d p*)^s，含此前未定的单位部分。两条实际扭曲的局部类恰为 p* 与 d/p*，同点下降又迫互补支的指定三次剩余条件，覆盖全部此类 q。
+这些同时剩余条件尚未证明普遍冲突。惰性素处仍没有单位剩余障碍，必须保留原点的全局同时有理性或寻找统一高度约束。
+联用实际 Cartan 局部谱与同点三下降，并继续精确同源 Selmer 群对变化类群及原标准点的限制。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
