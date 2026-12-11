@@ -411,3 +411,5 @@
 - [R2035](results/R2035-a-global-material-clock-on-every-unchanged-resonant-image.md) constructs one global spherical clock on the unchanged physical motion, checks both intermediate-time refinements, and records the remaining full metric error.
 
 - [R2045](results/R2045-controlling-both-spatial-jets-along-the-actual-moving-joins.md) Ten endpoint controls prescribe the characteristic graph, absolute initial pose and transverse line along each true join. Both spatial jets then match actual two-sided patches with no change of metric or belt.
+
+- [R2049](results/R2049-inverting-the-second-seam-of-each-turning-wedge-through-the-real-belt.md) Both characteristic traces of every upper turning wedge are independent near the reference. Backward evolution changes the true belt and a second construction recovers the opposite collar up to its seams.
