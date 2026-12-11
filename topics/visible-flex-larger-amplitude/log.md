@@ -383,3 +383,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1741. rules out the smaller upper platforms of R1729 in every genus by a segment with opposite forced sides. The R1717 arms without those platforms remain open.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1736. Certified the four physically optimized closed endpoint pairs on all latitudes and both poles, and compared independent complete-waist developments against their exact nonrigid controls.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1762. Direct dihedral Cauchy development hits curvature or loses the angular chart before the global error peaks.

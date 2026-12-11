@@ -300,3 +300,5 @@
 - [R1741](results/R1741-a-forbidden-segment-from-an-inner-gap-to-the-exterior-of-the-three-arms.md) excludes every closed continuation of the smaller upper platforms of R1729 at proportional reach. Four tangent balls force a segment to miss the surface despite opposite inside and outside tests at its ends. See the separate [sampling record](notes/2026-12-11-r1741-sampled-two-label-regions.md).
 
 - [R1736](results/R1736-four-certified-thick-realized-pairs-and-their-elliptic-poles.md) All four selected realized endpoint pairs have initial diameter below 3.300, reach above .334, labeled displacement at least .664 and strictly elliptic polar germs. Complete turning-row developments quantify the remaining interior error.
+
+- [R1762](results/R1762-propagation-from-the-waist-through-the-curvature-transition.md) The R1754/58 peak band is already elliptic on the fixed metric grid. Six true waist evolutions on three grids meet curvature or angular breakdown before x=2. The negative fourth harmonic reaches the type change at all six sampled stages on the finest grid.
