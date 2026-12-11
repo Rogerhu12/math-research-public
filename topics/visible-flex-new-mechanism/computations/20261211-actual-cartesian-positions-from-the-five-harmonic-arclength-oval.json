@@ -55,61 +55,74 @@
   ],
   "schedule": [
     {
-      "steps": 20,
-      "angles": 45,
-      "shift": 0.328,
+      "steps": 16,
+      "angles": 51,
+      "shift": 0.089,
       "off": [
-        0.075,
-        0.448,
-        0.849
+        0.049,
+        0.329,
+        0.669,
+        0.912
       ],
       "times": [
         0,
+        0.125,
         0.25,
+        0.375,
         0.5,
+        0.625,
         0.75,
+        0.875,
         1
       ],
-      "focus": 0.956,
-      "bend": 1.2,
-      "orient": 1.38,
-      "hinge": 0.009,
-      "spec": 2.3,
-      "threshold": 0.023,
-      "price": 18,
-      "mu": 0.0022,
-      "slabs": 16
+      "focus": 0.965,
+      "bend": 4.8,
+      "orient": 2,
+      "hinge": 0.0045,
+      "spec": 3.6,
+      "threshold": 0.015,
+      "price": 24,
+      "mu": 0.0014,
+      "slabs": 32
     },
     {
-      "steps": 33,
-      "angles": 61,
-      "shift": 0.762,
+      "steps": 26,
+      "angles": 63,
+      "shift": 0.511,
       "off": [
-        0.053,
-        0.299,
-        0.538,
-        0.773,
-        0.957
+        0.022,
+        0.154,
+        0.429,
+        0.694,
+        0.955
       ],
       "times": [
         0,
+        0.075,
+        0.159,
         0.25,
-        0.5,
+        0.33333,
+        0.375,
+        0.45,
+        0.565,
+        0.643,
         0.75,
+        0.849,
+        0.933,
         1
       ],
       "focus": 0.972,
-      "bend": 1.8,
-      "orient": 2.1,
-      "hinge": 0.0049,
-      "spec": 3.3,
-      "threshold": 0.016,
-      "price": 23,
-      "mu": 0.00198,
-      "slabs": 24
+      "bend": 5.3,
+      "orient": 2.2,
+      "hinge": 0.0032,
+      "spec": 4.4,
+      "threshold": 0.012,
+      "price": 26,
+      "mu": 0.00054,
+      "slabs": 36
     }
   ],
-  "continuation": "Use the complete eight-mode moving physical return with true cylindrical supports. Free the missing parity of each Cartesian component and allow the polar Hessian to rotate, preserving its determinant. Add a single material Fourier tensor with three independent entries including shear. Test true generalized eigenvalues at fixed material positions across the entire half-turn, independent of the two physical mirror axes.",
+  "continuation": "Release 14 new physical arclength harmonics of the waist on the exact last stage, keeping the first cosine affine and the perimeter fixed. Reprice the full moving-relative spectra and all offset and focal checks at the interstitial times and the previously missed first waist segment. Use local column contractions for the normal matrix.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -136,7 +149,10 @@
     1.4040796464,
     0.11630968,
     0.413487368,
-    0.24367155
+    0.24367155,
+    3.010934041140854,
+    2.8979271113514886,
+    2.7397174
   ],
   "ys": [
     0.069749,
@@ -151,7 +167,16 @@
     0.254166,
     0.151402,
     0.007296,
-    0.278219414
+    0.278219414,
+    0.00112,
+    0.00322,
+    0.0043,
+    0.00578,
+    0.00649,
+    0.00782,
+    0.0093,
+    0.17025,
+    0.199857
   ],
   "outer": 1.487,
   "speed_knots": [
@@ -174,10 +199,10 @@
   ],
   "sources": [
     {
-      "id": 16524868976,
-      "sha": "896600f02443445e3dfe0d88c507cfd1485552557b7cc7c6eb651102c2aeb8ab",
-      "zip": "89fa916bf21b9dd7711bce29b0a3c813d72b74475e85e58bf05b722133973048",
-      "input": "annulus/direct-1.npz"
+      "input": "annulus/direct-1.npz",
+      "sha": "d546590128e0fd594bfba50915ee5702288e295f36c99a0ec29f2bc65c5e9a2d",
+      "id": 16542143545,
+      "zip": "287d27f60de5d8dda0fe26a2b70575fabfbb3561291f6748a590f30447cf288d"
     }
   ],
   "gap": 0.8988,
@@ -220,5 +245,6 @@
     0.972,
     1
   ],
-  "odd_terms": 5
+  "odd_terms": 5,
+  "chunk": 480
 }
