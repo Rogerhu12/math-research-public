@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 59d62f9fa9e36a71f6bc6c1f6bbfab93c906f231
+Latest README comparison: 09a8530f3340e9bcce386e9b00bdc40ba0ea6912
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -61,3 +61,5 @@ Latest README comparison: 59d62f9fa9e36a71f6bc6c1f6bbfab93c906f231
 [R2097](results/R2097-signed-shoulders-with-two-simultaneous-moving-polar-caps.md) Six of eight simultaneous product-cap scans retain the signed arm windows at all 18001 sampled inclinations. Two rigorous boxes independently check the final R2089 interval.
 
 [R2101](results/R2101-periodic-angular-splines-on-the-finite-closed-sphere.md) With the actual finite initial metric frozen, three terminal Cartesian spline spaces lower the test RMS to .07700 ppm while the peak stays near the seam at .82 ppm.
+
+[R1956](results/R1956-a-single-physical-shoulder-field-and-the-developed-metric-error.md) One scalar field satisfies both Codazzi equations globally on each marked Fermi shoulder and bounds the actual three Gram errors after development.
