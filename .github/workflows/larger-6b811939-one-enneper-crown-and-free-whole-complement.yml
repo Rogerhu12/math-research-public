@@ -1,0 +1,264 @@
+name: Develop the nonanalytic moving Enneper crown and jointly fit its entire free complement
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-one-enneper-crown-and-free-whole-complement.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Develop the nonanalytic moving Enneper crown and jointly fit its entire free complement ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["short","wide"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      CROWN_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Develop all phases and fit their full complementary disk and whole-body balls
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > complement.py <<'ENNEPER_COMPLEMENT'
+          """Develop one complete moving Enneper crown and fit the complementary disk in the same material coordinates."""
+          from pathlib import Path
+          import os, json, hashlib
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from scipy.spatial import cKDTree
+          from scipy.optimize import minimize
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          from numpy.polynomial import Polynomial as Poly
+          
+          WORD=os.environ['CROWN_WORD'];REFINED=WORD=='wide';R=1.2
+          WIDTH=.014 if REFINED else .006
+          TAU=.468;TWOPI=2*np.pi;CQ=-np.pi/8;W=.101
+          def wrap(x):return (x+np.pi)%TWOPI-np.pi
+          def smooth(x):
+              x=np.asarray(x);a=np.exp(-1/np.maximum(x,1e-6));b=np.exp(-1/np.maximum(1-x,1e-6))
+              return np.where(x<=0,0,np.where(x>=1,1,a/(a+b)))
+          def crowncontrol(q):
+              x=wrap(q-CQ)
+              main=np.exp(-(x/.018)**2)*smooth((.061-abs(x))/.020)
+              y=(x-.070)/.009
+              second=np.where(abs(y)<1,np.exp(1-1/np.maximum(1-y*y,1e-7)),0)
+              return main+.17*second
+          def cg(v,z):return np.stack((v.real,v.imag,z),-1)
+          def radial(r,q,t):
+              a=t*np.pi/4;w=q+a;c=np.exp(1j*w);rot=np.exp(1j*a);p=cg(rot*(r/c-r**3*c**3/3),r*r*np.cos(2*w))
+              E=cg(rot*(1/c-r*r*c**3),2*r*np.cos(2*w))/(1+r*r)
+              T=cg(rot*(-1j/c-1j*r*r*c**3),-2*r*np.sin(2*w))/(1+r*r)
+              N=np.cross(E,T);h=r*(1+r*r);hp=(1+3*r*r)/(1+r*r)
+              k=2/(1+r*r)**2;m=k*np.sin(2*w);n=k*np.cos(2*w);l=-n
+              return p,E,T,N,m,n,l,h,hp
+          def realr(s):
+              r=R+s/(1+R*R)
+              for i in range(5):r-=(r+r**3/3-R-R**3/3-s)/(1+r*r)
+              return r
+          def qgrad(x,h):
+              y=np.gradient(x,h,axis=0,edge_order=2)
+              y[2:-2]=(x[:-4]-8*x[1:-3]+8*x[3:-1]-x[4:])/(12*h)
+              return y
+          class Rim:
+              def __init__(self,t,n=169):
+                  q=CQ+np.linspace(-W,W,n);dq=q[1]-q[0];cut=crowncontrol(q);dt=WIDTH/(96 if n<240 else 192)
+                  self.q=q;self.t=t
+                  P,E,T,N,m0,n0,l,h,hp=radial(R,q,t)
+                  def guard(s):
+                      r=realr(s);p,e,b,nn,m,n,l,h,hp=radial(r,q,t)
+                      return np.column_stack((0*q+h,0*q+hp,m,n,p,e,b,nn))
+                  y=guard(0)
+                  def rhs(s,Y):
+                      H,Hp,m,n=Y[:,:4].T
+                      p,e,b,nn=[Y[:,i:i+3] for i in (4,7,10,13)]
+                      r=realr(s);K=-4/(1+r*r)**4+.14*smooth(s/WIDTH/.74)*cut
+                      l=(K+m*m)/n
+                      return np.column_stack((Hp,-K*H,qgrad(l,dq)/H-2*Hp/H*m,qgrad(m,dq)/H+Hp/H*(l-n),
+                                  e,l[:,None]*nn,m[:,None]*nn,-l[:,None]*e-m[:,None]*b))
+                  for i in range(round(WIDTH/dt)):
+                      s=dt*i;k1=rhs(s,y);k2=rhs(s+dt/2,y+dt*k1/2);k3=rhs(s+dt/2,y+dt*k2/2);k4=rhs(s+dt,y+dt*k3)
+                      y+=dt/6*(k1+2*k2+2*k3+k4)
+                      ref=guard(s+dt);y[:3]=ref[:3];y[-3:]=ref[-3:]
+                  ref=guard(WIDTH);self.diff=CubicSpline(q,y-ref,axis=0)
+                  H,Hp,m,n=y[:,:4].T;r=realr(WIDTH);K=-4/(1+r*r)**4+.14*cut
+                  P,E,T,N=[y[:,i:i+3] for i in (4,7,10,13)]
+                  err=qgrad(P,dq)-H[:,None]*T
+                  self.check=dict(fine_q=n.size,maxK=float(K.max()),minK=float(K.min()),min_n=float(n.min()),
+                       max_l=float(np.max(abs((K+m*m)/n))),space_q=float(np.max(np.linalg.norm(err[4:-4],axis=1))),
+                       max_orth=float(np.max(abs(np.sum(E*T,axis=1)))),det=float(np.min(np.sum(np.cross(E,T)*N,axis=1))))
+              def full(self,q):
+                  q=np.asarray(q);r=realr(WIDTH);p,e,b,nn,m,n,l,h,hp=radial(r,q,self.t);K=-4/(1+r*r)**4+.14*crowncontrol(q)
+                  ref=np.column_stack((0*q+h,0*q+hp,m,n,p,e,b,nn));z=CQ+wrap(q-CQ);inside=abs(z-CQ)<=W
+                  ref[inside]+=self.diff(z[inside]);m,n=ref[:,2:4].T
+                  # Away from the solved window the Enneper formula stays regular even when n=0.
+                  l[inside]=(K[inside]+m[inside]**2)/n[inside]
+                  return ref[:,4:7],ref[:,7:10],l[:,None]*ref[:,13:16]
+          def functions(u):
+              # Quintic Hermite weights for position and the two genuine derivatives at each mouth.
+              a=Poly([1,0,0,-10,15,-6]);b=Poly([0,1,0,-6,8,-3]);c=Poly([0,0,.5,-1.5,1.5,-.5]);v=Poly([1,-1])
+              return np.stack([[f.deriv(k)(u) for f in [a,b,c,a(v),-b(v),c(v)]] for k in range(3)])
+          def basis(u,n):
+              x=Poly([0,1]);v=1-x
+              return np.array([[(64*x**3*v**3*Poly([0]*i+[1])*v**(n-i)*int(__import__('math').comb(n,i))).deriv(k)(u)
+                               for i in range(n+1)] for k in range(3)])
+          def angles(q,m):
+              z=np.arange(1,m+1)
+              return np.array([np.concatenate((np.ones((len(q),1))*(k==0),z**k*np.cos(q[:,None]*z+k*np.pi/2),
+                              z**k*np.sin(q[:,None]*z+k*np.pi/2)),axis=1) for k in range(3)])
+          def qder(fn,q):
+              h=8e-5
+              v,a,b,c,d=[fn(q+j*h) for j in (0,-2,-1,1,2)]
+              return [v,(a-8*b+8*c-d)/(12*h),(-a+16*b-30*v+16*c-d)/(12*h*h)]
+          class Shell:
+              def __init__(self,ts,nu,nq,zoom,raddeg=5,angdeg=4):
+                  self.ts=ts;self.u=np.linspace(0,1,nu);self.q=np.unique(np.r_[TWOPI*np.arange(nq)/nq,(CQ+np.linspace(-W,W,zoom))%TWOPI]);q=self.q
+                  self.n=raddeg;self.m=angdeg;self.sh=(4,raddeg+1,1+2*angdeg,3);self.L=4.0;u=self.u
+                  H=functions(u);base=[];hard=[];norm=[];checks=[];self.rims=[]
+                  # Anchor a broad equatorial shoulder and a small planar receiving disk below the complete saddle.
+                  rc=.27;zb=-1.73;rr=2.18
+                  def plane(q):
+                      w=np.exp(-1j*q);return np.stack((cg(rc*w,0*q+zb),cg(-self.L*w,0*q),cg(0*w,0*q)))
+                  def ring(q):
+                      w=np.exp(-1j*q);return cg(rr*w,0*q-.24)
+                  Klist=(0,0,1,1,2,0);Jlist=(0,1,0,1,0,2)
+                  for t in ts:
+                      rim=Rim(t,329 if nu>16 else 169);checks.append(rim.check);self.rims.append(rim)
+                      def mouth(q):
+                          p,e,ss=rim.full(q);return np.stack((p,self.L*e,self.L**2*ss))
+                      endpoints=np.concatenate((np.stack(qder(mouth,q),axis=1),np.stack(qder(plane,q),axis=1)),axis=0)
+                      midpoint=np.einsum('i,ijkd->jkd',functions(np.array([.5]))[0,:,0],endpoints)
+                      delta=np.stack(qder(ring,q))-midpoint
+                      w=Poly([0,1]);hat=64*w**3*(1-w)**3
+                      base.append(np.stack([np.einsum('iu,iqd->uqd',H[k],endpoints[:,l])+hat.deriv(k)(u)[:,None,None]*delta[l]
+                                            for k,l in zip(Klist,Jlist)]))
+                      core=[];Ns=[];qc=TWOPI*np.arange(max(nq,48))/max(nq,48)
+                      for r in np.linspace(0,R,17):
+                          p,e,b,nn,*_=radial(r,qc,t);core.append(p);Ns.append(nn)
+                      for frac in np.linspace(0,1,6):
+                          pp=plane(qc)[0].copy();pp[:,:2]*=frac;core.append(pp);Ns.append(np.tile([0.,0.,1.],(len(qc),1)))
+                      hard.append(np.concatenate(core));norm.append(np.concatenate(Ns))
+                  self.base=j.asarray(np.stack(base,axis=1));self.hard=j.asarray(np.stack(hard));self.norm=j.asarray(np.stack(norm));self.check=checks
+                  B=basis(u,raddeg);A=angles(q,angdeg)
+                  self.M=j.asarray(np.stack([np.einsum('ru,qm->uqrm',B[k],A[l]) for k,l in zip(Klist,Jlist)]))
+                  self.T=j.asarray(np.stack((0*ts+1,ts,np.sin(np.pi*ts),np.sin(2*np.pi*ts)),1))
+                  w=np.r_[np.diff(q),q[0]+TWOPI-q[-1]];self.weight=j.asarray((w+np.roll(w,1))*.5/np.mean(w))[None,None,:]
+                  self.frame=jax.jit(self.geometry);self.grad=jax.jit(jax.value_and_grad(self.loss));self.diag=jax.jit(self.measures)
+              def geometry(self,p):
+                  P,Q,U,UQ,UU,QQ=self.base+j.einsum('ta,kuqrm,armd->ktuqd',self.T,self.M,p.reshape(self.sh))
+                  dot=lambda x,y:j.sum(x*y,-1)
+                  E=dot(U,U);F=dot(U,Q);G=dot(Q,Q);cr=j.cross(U,Q);det=j.sqrt(j.maximum(dot(cr,cr),1e-15));N=cr/det[...,None]
+                  a=dot(UU,N);b=dot(UQ,N);c=dot(QQ,N);h=(a*G-2*b*F+c*E)/(2*det**2);K=(a*c-b*b)/det**2
+                  k=abs(h)+j.sqrt(j.maximum(h*h-K,1e-14));g=j.stack((E,F,G));return P,N,g,k,det
+              def measures(self,p):
+                  P,N,g,k,det=self.geometry(p)
+                  E,F,G=j.mean(g,axis=1);A=j.sqrt(j.maximum(E*G-F*F,1e-15));e,f,d=g-j.mean(g,axis=1,keepdims=True)
+                  er=G*(e-2*F/G*f+(F/G)**2*d)/A**2;mx=(f-F/G*d)/A;an=d/G
+                  allP=j.concatenate((P.reshape(len(self.ts),-1,3),self.hard),1);allN=j.concatenate((N.reshape(len(self.ts),-1,3),self.norm),1)
+                  return j.stack((er,mx,an)),k,det,allP,allN
+              def indices(self,p):
+                  _,_,_,P,N=self.diag(j.asarray(p));P,N=map(np.asarray,(P,N));out=[]
+                  for x,n in zip(P,N):
+                      tree=cKDTree(x);out.append(np.stack([tree.query(x+sg*TAU*n)[1] for sg in (-1,1)]))
+                  return np.stack(out)
+              def loss(self,p,idx,geo):
+                  Y,k,det,P,N=self.measures(p);soft=lambda a:j.sqrt(1+a*a)-1
+                  def agg(x):return j.mean(soft(x))+.05*j.max(soft(x))
+                  metric=j.mean((soft(2*Y)*self.weight[None]))+.10*j.max(soft(2*Y))
+                  pts=P[j.arange(len(self.ts))[:,None,None],idx]
+                  ctr=P[:,None,:,:]+j.array([-TAU,TAU])[None,:,None,None]*N[:,None,:,:]
+                  dst=j.sqrt(j.maximum(j.sum((ctr-pts)**2,-1),1e-16))
+                  price=agg(j.maximum(k-1/TAU,0))+agg(10*j.maximum(TAU-dst,0))+agg(5*j.maximum(j.linalg.norm(P[0],axis=-1)-2.34,0))
+                  return metric+geo*price+agg(3*j.maximum(.08-det,0))+2e-5*j.sum(p*p)
+              def independent(self,p):
+                  u=np.array([.07,.21,.48,.77,.93]);q=np.array([CQ-.02,CQ,CQ+.07,.54,2.3,4.83])
+                  def positions(v,x,i):
+                      H=functions(v);rim=self.rims[i];C=rim.full(x);w=np.exp(-1j*x);zb=-1.73;rc=.27
+                      endpoints=np.stack((C[0],self.L*C[1],self.L**2*C[2],cg(rc*w,0*x+zb),cg(-self.L*w,0*x),cg(0*w,0*x)))
+                      V=np.einsum('iu,iqd->uqd',H[0],endpoints)
+                      mid=np.einsum('i,iqd->qd',functions(np.array([.5]))[0,:,0],endpoints)
+                      V+=(64*v**3*(1-v)**3)[:,None,None]*(cg(2.18*w,0*x-.24)-mid)
+                      A=angles(x,self.m)[0];B=basis(v,self.n)[0]
+                      V+=np.einsum('a,ru,qm,armd->uqd',np.asarray(self.T[i]),B,A,p.reshape(self.sh))
+                      return V
+                  rows=[];ref=None
+                  for h in (2e-4,5e-5):
+                      grams=[]
+                      for i in range(len(self.ts)):
+                          U=(positions(u+h,q,i)-positions(u-h,q,i))/(2*h)
+                          Q=(positions(u,q+h,i)-positions(u,q-h,i))/(2*h)
+                          F=np.stack((U,Q),-1);grams.append(np.swapaxes(F,-2,-1)@F)
+                      g=np.stack(grams);mean=np.mean(g,axis=0);Li=np.linalg.inv(np.linalg.cholesky(mean))
+                      delta=Li@(g-mean)@np.swapaxes(Li,-2,-1)
+                      now=[float(np.max(abs(delta[...,a,b]))) for a,b in ((0,0),(0,1),(1,1))]
+                      rows.append(now)
+                  return rows
+              def read(self,p):
+                  y,k,det,P,N=map(np.asarray,self.diag(j.asarray(p)));idx=self.indices(p)
+                  ctr=P[:,None,:,:]+np.array([-TAU,TAU])[None,:,None,None]*N[:,None,:,:]
+                  pts=P[np.arange(len(self.ts))[:,None,None],idx];dst=np.linalg.norm(ctr-pts,axis=-1)
+                  return dict(three=np.max(abs(y),axis=(1,2,3)).tolist(),phase_most=np.max(abs(y),axis=(0,2,3)).tolist(),
+                          kmax=float(k.max()),min_area=float(det.min()),initial_radius=float(np.linalg.norm(P[0],axis=-1).max()),
+                          worst_ball_penetration=float(TAU-dst.min()),independent_position_Gram=self.independent(p),front=self.check)
+          def main():
+              low=Shell(np.linspace(0,1,5),15,36,15);fine=Shell(np.linspace(0,1,9),31,84,33)
+              p=np.zeros(np.prod(low.sh));data=dict(word=WORD,T=WIDTH,initial=low.read(p),stages=[])
+              print('FULL_ENNEPER_SEED',json.dumps({k:v for k,v in data['initial'].items() if k!='front'},allow_nan=False),flush=True)
+              for limit,geo in ((38,.12),(52,.45)):
+                  def fg(v):
+                      ids=low.indices(v);a,d=low.grad(j.asarray(v),j.asarray(ids),geo)
+                      return float(a),np.asarray(d)
+                  out=minimize(fg,p,jac=True,method='L-BFGS-B',bounds=[(-1.5,1.5)]*len(p),options=dict(maxiter=limit,maxls=20,maxcor=15,ftol=1e-12))
+                  p=out.x;np.savez_compressed('enneper-complement.npz',coeff=p,phases=fine.ts,front=np.array([[v['minK'],v['maxK'],v['space_q']] for v in fine.check]))
+                  row=dict(iterations=int(out.nit),stop=str(out.message),coarse=low.read(p),fine=fine.read(p));data['stages'].append(row)
+                  Path('enneper-complement.json').write_text(json.dumps(data,allow_nan=False)+'\n')
+                  print('FULL_ENNEPER_RESULT',json.dumps({k:v for k,v in row['fine'].items() if k!='front'},allow_nan=False),flush=True)
+          if __name__=='__main__':main()
+          ENNEPER_COMPLEMENT
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u complement.py
+          wc -c enneper-complement.json enneper-complement.npz
+          sha256sum enneper-complement.json enneper-complement.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-enneper-complement-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/enneper-complement.json
+            ${{ runner.temp }}/enneper-complement.npz
+            ${{ runner.temp }}/complement.py
+          retention-days: 90
