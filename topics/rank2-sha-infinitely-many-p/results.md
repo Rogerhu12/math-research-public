@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2114（The split-prime singular residue of a nonzero Rankin class of the two rank-two curves）**。将两条原秩二曲线的非零 Beilinson 旧图延至单侧分裂射线，证明真正 Rankin 单位的奇异剩余等于固定底单位幂剩余乘以补 Euler 因子。保留两曲线的全部 p^h 点行时，在 p^(2h) 精度除去确切损耗后所得 h 位可与两曲线的原有限 Selmer 读数同时独立指定。[完整证明](results/R2114-the-split-prime-singular-residue-of-a-nonzero-rankin-class-of-the-two-rank-two-curves.md)。
+
 - **R2113（Universal norms and capitulation in the actual finite moving eigenspaces）**。在固定逆六次扭的整塔，原严格格在每个底层的像恰是从任意高层真有限特征群下来的全部范数；层 n≥2m+O_p(1) 已够。核算限制与上核限制后，范数相容族模逐层最终主化的族自由，秩精确为原通常主部可除余秩。该秩还由单层中 p^{⌈n/2⌉+O_p(1)} 倍子的最终生成元数读出。[完整证明](results/R2113-universal-norms-and-capitulation-in-the-actual-finite-moving-eigenspaces.md)。
 
 - **R2112（A single residue class of the ordinary table at every precision and a common row on bounded weights）**。同一整行在任意单个 $b\bmod\pi$ 非零余类上读出同一真实一导 $\Lambda_p^*\bmod p^h$，可分别任选每类代表。Hasse 根盖分开所有驯角，另以极阶 $r(p+1)$ 的 Artin–Schreier 方程分开原始权导数中的 $\log A$ 校正。前 $O(p^3h)$ 个系数即足，实际输入层 $Np$、权最多 $2h+2$，首位只读一个余类的加法进位。[完整证明](results/R2112-a-single-residue-class-of-the-ordinary-table-at-every-precision-and-a-common-row-on-bounded-weights.md)。

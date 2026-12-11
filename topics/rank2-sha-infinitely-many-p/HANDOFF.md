@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：825ec7cd8861be8d693cf98e875ced14aa226bdd
+最近读过的提交：dd39c60648ebe92b2838607cec7576b77ad5215b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R2111：An exact local reciprocity law at every depth for the first auxiliary derivative of the physical ratio of the two rank-two sections
-
-以原两秩二截面之比的六次特征单位构成真环类首导数；其研究 p 处与补偿权的 Beilinson 行之和严格等于 −3 倍的旧单位幂剩余乘原扩张非对角 Frobenius，适用全部 p^h。全局域交检验表明即便预设全部有限层椭圆 Selmer 值，此配对仍可为单位。[完整证明](results/R2111-an-exact-local-reciprocity-law-for-the-first-auxiliary-derivative-of-the-physical-ratio-of-two-rank-two-sections.md)。
-
 ### R2112：A single residue class of the ordinary table at every precision and a common row on bounded weights
 
 同一整行在任意单个 $b\bmod\pi$ 非零余类上读出同一真实一导 $\Lambda_p^*\bmod p^h$，可分别任选每类代表。Hasse 根盖分开所有驯角，另以极阶 $r(p+1)$ 的 Artin–Schreier 方程分开原始权导数中的 $\log A$ 校正。前 $O(p^3h)$ 个系数即足，实际输入层 $Np$、权最多 $2h+2$，首位只读一个余类的加法进位。[完整证明](results/R2112-a-single-residue-class-of-the-ordinary-table-at-every-precision-and-a-common-row-on-bounded-weights.md)。
@@ -35,3 +31,7 @@
 ### R2113：Universal norms and capitulation in the actual finite moving eigenspaces
 
 在固定逆六次扭的整塔，原严格格在每个底层的像恰是从任意高层真有限特征群下来的全部范数；层 n≥2m+O_p(1) 已够。核算限制与上核限制后，范数相容族模逐层最终主化的族自由，秩精确为原通常主部可除余秩。该秩还由单层中 p^{⌈n/2⌉+O_p(1)} 倍子的最终生成元数读出。[完整证明](results/R2113-universal-norms-and-capitulation-in-the-actual-finite-moving-eigenspaces.md)。
+
+### R2114：The split-prime singular residue of a nonzero Rankin class of the two rank-two curves
+
+将两条原秩二曲线的非零 Beilinson 旧图延至单侧分裂射线，证明真正 Rankin 单位的奇异剩余等于固定底单位幂剩余乘以补 Euler 因子。保留两曲线的全部 p^h 点行时，在 p^(2h) 精度除去确切损耗后所得 h 位可与两曲线的原有限 Selmer 读数同时独立指定。[完整证明](results/R2114-the-split-prime-singular-residue-of-a-nonzero-rankin-class-of-the-two-rank-two-curves.md)。
