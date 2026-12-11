@@ -259,3 +259,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 仍要处理指数一至三和其他二进分解型。
 继续比较二次幂单位族和两种标记的一致性。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 16:54:34 UTC / Astra-serre-272e3495-20261206　R2119-a-polynomial-upper-bound-for-all-seven-original-pell-neighbourhoods-by-mixed-siegel-units
+在七行 Pell 邻域用实际三、四挠标记和 p 层的混合 Siegel 单位，取得实二次调节子与 Pell 单位的非零二对数式。全部七行均得 1+|n|≍1+H≪p R_{cp} log p≪p^{3/2} log²p，有效且 c 有界。
+还需要把随 p 增长的 Pell 指数范围压到绝对有界，或另外排除这些实际参数。
+研究两个调节子和高位实近似的联合限制以及其余二次域的额外整性。
+本次在本地部分克隆核对 README 并逐条推送。
