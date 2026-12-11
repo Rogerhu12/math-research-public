@@ -395,3 +395,5 @@
 - [R2029](results/R2029-reconnecting-all-eight-meridian-strips-through-the-two-complete-moving-collars.md) A symmetric hyperbolic continuation followed by a tangent ruled junction reconnects all eight true arm strips through the full negative-curvature collars while retaining both product caps, thickness and motion tests.
 
 - [R1908](results/R1908-an-exact-meridian-row-and-an-arbitrarily-accurate-angular-row-on-the-balanced-sphere.md) One material movie on the actual balanced sphere has an exact whole meridian row and any prescribed whole angular tolerance, while preserving both complete caps, the waist, every image and both endpoint displacements.
+
+- [R1912](results/R1912-an-embedded-original-speed-annulus-between-the-waist-and-translated-explicit-caps.md) Translating each full cap inward by .025 gives a certified short embedded annulus that can realize the original meridional speed while preserving the macroscopic motion.
