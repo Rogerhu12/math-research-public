@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：814b722febc424b50eff9f533bbfc93d87ff6739
+最近读过的提交：a6f4a2f54372fa48917861d3a80c8bb3bdd673b4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1863：One incoming trace of the two-logarithm sum recovers every active line weight
-
-取 a=28N，先固定 p 和充分大的 q，再取充分大的 r。双对数求完整 q 入边和后，保留 r 出边可同步恢复每个有效 q 线权模常数，协向量映射秩至少为 p q³ 的固定正常数倍。任意非零 b 的实际读数在正比例于 r 的方向上非零，仍须控制下一次范数与格求和。[完整证明](results/R1863-one-incoming-trace-of-the-two-logarithm-sum-recovers-every-active-line-weight.md)。
 
 ### R1864：The fixed cubic Robert class and primitive two-place cups at all sufficiently large inert study primes
 
@@ -47,3 +43,7 @@
 ### R1869：Fixed marked generators with no moving index and the discriminant support of the actual inverse
 
 固定有限个原 CM 移位在所有避开固定坏素的完整除点概形上生成整坐标环。用这些标记构造的第三逆联合整环在 étale 研究位没有额外判别式素，其指数长度给出原分母的逐层下界。[完整证明](results/R1869-fixed-marked-generators-with-no-moving-index-and-the-discriminant-support-of-the-actual-inverse.md)。
+
+### R1870：Large rank after the final lattice sum on equal-length paths with one actual initial edge
+
+固定格与一条实际首边不变，保留同一充分大偶长度的各返回路径。经过完整 Λ 范数求和后，分列矩阵仍有至少 r 的 1/2−ε 次幂的常数倍秩；全体指定素指标可由线性组合独立读出。仍须控制原来的同长列和。[完整证明](results/R1870-large-rank-after-the-final-lattice-sum-on-equal-length-paths-with-one-actual-initial-edge.md)。

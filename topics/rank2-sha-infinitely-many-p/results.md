@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1870（Large rank after the final lattice sum on equal-length paths with one actual initial edge）**。固定格与一条实际首边不变，保留同一充分大偶长度的各返回路径。经过完整 Λ 范数求和后，分列矩阵仍有至少 r 的 1/2−ε 次幂的常数倍秩；全体指定素指标可由线性组合独立读出。仍须控制原来的同长列和。[完整证明](results/R1870-large-rank-after-the-final-lattice-sum-on-equal-length-paths-with-one-actual-initial-edge.md)。
+
 - **R1869（Fixed marked generators with no moving index and the discriminant support of the actual inverse）**。固定有限个原 CM 移位在所有避开固定坏素的完整除点概形上生成整坐标环。用这些标记构造的第三逆联合整环在 étale 研究位没有额外判别式素，其指数长度给出原分母的逐层下界。[完整证明](results/R1869-fixed-marked-generators-with-no-moving-index-and-the-discriminant-support-of-the-actual-inverse.md)。
 
 - **R1868（Two skew matrices give all the actual inert derivatives up to one scalar）**。两张由原局部化和放宽条件构成的反对称矩阵，用同一个标量给出一切惰性平方自由导数和原对数读值。所有支撑共用两阵，包含深驯惯性，非零三重矩的第二因子也已确定。[完整证明](results/R1868-two-skew-matrices-give-all-the-actual-inert-derivatives-up-to-one-scalar.md)。
