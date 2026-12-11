@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[新四步物的完整材同伦、真宏与后续32步](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)。原双积分42步物要接任意1ppm新族，至少一端的未标记物像须改动>.000993。实际四步新物至少一真二喷焦半径采到.75207，不能迁旧管；其严双号>2.43744939/2.96168994、真像距>.13080仍成立。再作32真物/正角步，独网对数度量峰从2.08755降至.86840；逐足搜索两率>.81130/.80762，全时连接及同g继续核。
+
 [真42步闭球任配准误差严格大于0.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)。不钉任何标，整域面积协方差轨道W₁>.07128279；即使任取共同g及反向/保向登记，.0037也迫W₁<.0652100。原整族双积分、全管和双宏仍真；继续改实体，不单调旧材钟。
 
 [全域正则的两个真实球图及有向面积协方差](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#whole-sphere-positive-angular-charts-and-a-separated-physical-covariance)。真实42段末物与起点球图全域Jac>.4309/.2840，归一面积协方差最大特征值分别>.52173及<.454；这两个球图的面积旋转轨道W₁>.06773。任意注册的共同度量另需两图完整失真预算。
