@@ -1,0 +1,58 @@
+[
+ {
+  "slug": "R2119-a-strict-half-power-simultaneous-prime-for-arbitrary-coprime-cubic-and-quadratic-conductors",
+  "summary": "设非平凡有理三次根特征与范数拉回的非平凡二次特征在 Eisenstein 域的互素有理导子为 R、T。存在绝对 c>0 及分裂素数 q≪(20+RT)^(1/2−c) 使两个特征同时非平凡。无导子相对大小限制，二次导子次幂增长的边界由积分方程的首零点排除。",
+  "gap": "紧性证明没有给出节省指数的有效数值。只有一个特征非平凡时不能要求同时检测。",
+  "more": "将严格指数传递到原曲线和共同伴随曲线的两条三次支撑及所有二幂深度。",
+  "msg": "prove a strict simultaneous prime bound for arbitrary coprime cubic and quadratic conductors"
+ },
+ {
+  "slug": "R2119-strict-simultaneous-support-bounds-on-both-orientations-and-every-first-escaping-dyadic-layer",
+  "summary": "非平方分母时两条非立方有向支撑各满足 R_r T≫P^(4+δ)，二挠不同则 R_* T²≫P^(8+2δ)。二挠共同且为 S₃ 时，给定同一 2^b 标记并在该深度首次出现极点，R_* T_b≫(2^bP)^(4+δ)，节省对 b 统一。分别匹配但伴随曲线不同的总积也得到严格节省。",
+  "gap": "该支撑可以随曲线增长。平方分母且二挠相同时，若没有可检测的首次深度和符号，仍须另用原点条件。",
+  "more": "把严格估计和实际端点条件结合，并处理没有共同伴随曲线的原始层。",
+  "msg": "obtain strict gains for both orientations and every marked dyadic pole stratum"
+ },
+ {
+  "slug": "R2119-the-exact-transverse-ramification-jump-at-the-first-noncyclic-second-level",
+  "summary": "令 n=p+1。坏约化无好扭时，设 h 为 v_p(j)/3 或 v_p(j−1728)/2。第二层惯性在驯基变换后非循环当且仅当 1<h<2，此时横平面的上跳恰为 n−1−(h−1)n。故额外加法有限类仅在 v_p(j)=4 的三、六指数情形出现，每份多 n/3−1 维。",
+  "gap": "有确切局部例子，仍须处理全局异常对上这些类能否来自点。",
+  "more": "比较全部有限处，在第二层上分离实际标记之外的秩和相对 Sha。",
+  "msg": "compute the exact transverse jump and identify all excess additive classes"
+ },
+ {
+  "slug": "R2119-global-selmer-classes-and-a-weighted-rank-bound-at-the-bad-second-level",
+  "summary": "坏约化指数三或六且 v_p(j)=4 时，对相对密度至少 1−1/p 的许可辅助素数，第二层额外的 n/3−1 个加法方向全为全局 Selmer 类。按末边总维数加权，它们给出第一层实际标记之外的非平凡秩除以 p−1 加第三层消失的 Sha[p] 维数下界。",
+  "gap": "额外 Mordell–Weil 点能解释部分方向，饱和本身没有排除该可能。",
+  "more": "用横平面限制来提高外来秩的代价，再检查遗漏的辅助 Frobenius。",
+  "msg": "globalize excess additive classes and bound external rank plus relative Sha"
+ },
+ {
+  "slug": "R2119-a-transverse-rank-alternative-from-the-second-field-selmer-classes",
+  "summary": "对 v_p(j)=4 的第二层全局加法类，向非分裂轴的互补平面限制后，外来有理点解释的核每种末边类型重数至多一。因此每种类型或者有至少 n/3−2 份相对 Sha[p]，或者有至少 n(p−1)/2 份平面非平凡的额外秩。",
+  "gap": "维数代价仍允许第二种情况。需控制实际变化域上该类秩，或另用非秩条件排除原点。",
+  "more": "在辅助素数的连通和 étale 两支上直接计算分量，消去 Frobenius 数位假设。",
+  "msg": "separate transverse Mordell Weil characters from relative Sha at the second layer"
+ },
+ {
+  "slug": "R2119-all-auxiliary-primes-and-depths-for-additive-differences-over-an-initial-line",
+  "summary": "对任意实际异常对、每个许可辅助素数、每层 m≥2，同一初始线上的加法末导数之差均在 p 外满足 Kummer 条件。普通辅助约化用连通与 étale 两支的分量，超奇异约化由尖点单位直接计算。第二层 Selmer 和横平面二择一的额外 Frobenius 假设全部消去。",
+  "gap": "剩下 p 处的局部条件及额外有理点能否解释真实全局类。该局部消去没有给出变化域的秩上界。",
+  "more": "研究其他坏约化深度的局部核及实际标记外的横向表示，同时推进二进方向。",
+  "msg": "remove the auxiliary Frobenius condition for additive differences at every depth"
+ },
+ {
+  "slug": "R2119-two-real-quadratic-cm-twists-and-a-local-plane-test-on-the-untwisted-factor",
+  "summary": "在分裂基本商的指定半周期为零且三处特征值为二进单位时，用两个实二次域上的 CM 点构造原商的两个 Sha[2] 类。由周期平方类和第五个环域系数给出局部行列式 D，D 是单位时取满二处环面 Kummer 空间，并给出一般非零时的长度下界。",
+  "gap": "D 可能为零，所获局部类也不直接限制原点与变量三次域 CM 除子的比例。",
+  "more": "对深全分歧三次域先作固定方向的精确计数，检查能否排除原点与 CM 点同向。",
+  "msg": "use two real quadratic CM twists to compute the untwisted toric Kummer plane"
+ },
+ {
+  "slug": "R2119-at-most-two-parameters-per-direction-at-any-frobenius-fixed-marking-on-the-deep-cubic-shells",
+  "summary": "若 k=v₂(J)>12 且 3 整除 k，对于任意 Frobenius 固定标记，只要细环域的斜率 M、首项 A 至少一个不在 2R 中，给定二进方向至多对应两个 J。若 v(A)<v(M) 或等深且比值剩余非一，至多一个。v(A)<1 时还强迫方向斜率 d 满足 v(d−2)≥2−v(A)。",
+  "gap": "这个计数按指定标记和方向进行。三次域变化时方向可能变化，若两个系数均在 2R 内也需更多精度。",
+  "more": "用第二个判别式负八的标记比较共同斜率，并将固定方向的检验与整二挠点联系。",
+  "msg": "bound the number of deep dyadic parameters for every fixed marking and direction"
+ }
+]
