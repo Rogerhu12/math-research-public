@@ -1,0 +1,261 @@
+name: Eliminate both prescribed Killing fields on the true physical elliptical shoulders
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-elliptical-shoulder-killing-elimination.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Eliminate both prescribed Killing fields on the true physical elliptical shoulders ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["mirror","free"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      ELLIPSE_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - name: Restore the completed original shape without repeating its optimizer
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48784240651
+          github-token: ${{ github.token }}
+          name: true-ellipse-shoulder-${{ matrix.word }}-48784240651
+          path: ${{ runner.temp }}/original
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cp "$RUNNER_TEMP/original/ellipse_shoulder.py" ellipse_shoulder.py
+          cat > ellipse_killing.py <<'ELLIPSE_KILLING'
+          """Restore both physical elliptical shoulders and eliminate their full Killing field at each shape."""
+          from pathlib import Path
+          import hashlib,json,os
+          import numpy as np
+          from scipy.optimize import minimize
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          import ellipse_shoulder as old
+          
+          word=os.environ['ELLIPSE_WORD'];sources={'mirror':'d4fcd5ef304553d9ff244b0fbea535865d18ab52d35d7827f0333dff48b31494','free':'ecc78c3aebfb1950e834907b520c904efc480f1b2ef29b9e3980605934044d84'}
+          realfile=Path(os.environ['RUNNER_TEMP'])/'original'/'ellipse-shoulder.npz'
+          assert hashlib.sha256(realfile.read_bytes()).hexdigest()==sources[word]
+          
+          def fourier(q,m):
+              k=2*np.arange(1,m+1)
+              return np.column_stack((q*0+1,np.cos(q[:,None]*k),np.sin(q[:,None]*k))),np.column_stack((q*0,-k*np.sin(q[:,None]*k),k*np.cos(q[:,None]*k)))
+          
+          class Eliminate:
+              def __init__(self,nq,ns,n,m,nV,mV):
+                  self.ref=old.Shape(nq,ns,n,m,word=='free')
+                  X=self.ref
+                  # The previous program measured z relative to the start of the fillet.
+                  # Add straight=.9, so z at the true cylinder mouth is exactly .12.
+                  X.z0=X.z0.at[0,0].add(old.straight)
+                  self.pi=tuple(np.unravel_index(np.arange(np.prod(X.sh)),X.sh))
+                  S=old.base(X.s,nV);A,dA=fourier(X.q,mV)
+                  K=lambda u,v:np.einsum('ir,qm->iqrm',u,v).reshape(len(X.s),len(X.q),-1)
+                  b,bs,bq=K(S[0],A),K(S[1],A),K(S[0],dA)
+                  nz=b.shape[-1];self.nV=2*nz
+                  v0,vs0,vq0=self.basefield()
+                  self.base=j.asarray(np.stack([v0,vs0,vq0],axis=0))
+                  self.modes=np.stack([b,bs,bq],axis=0);self.J=j.asarray(self.modes)
+                  self.rt=jax.jit(self.frame)
+                  self.obj=jax.jit(jax.value_and_grad(self.loss))
+              def basefield(self):
+                  X=self.ref;q=X.q;s=X.s
+                  h=old.ellipse(q);d=h[0]+h[2];dp=h[1]+h[3]
+                  # Independent high-order quadrature of the constant mean radius.
+                  nodes,wt=np.polynomial.legendre.leggauss(96)
+                  cc=np.pi*(nodes+1)/4
+                  rho=np.dot(wt,np.hypot(old.aa*np.sin(cc),old.bb*np.cos(cc)))/2
+                  c0=rho/d;dc0=-rho*dp/d**2
+                  w,ws,_=old.step((s-.018)/(old.end-.036));ws/=old.end-.036
+                  W=(1-w[:,None])*c0[None]+w[:,None]
+                  return tuple(np.stack((np.zeros_like(x),x),-1) for x in (W,ws[:,None]*(1-c0[None]),(1-w[:,None])*dc0[None]))
+              def frame(self,p):
+                  X=self.ref;dz=j.einsum('asr,bqm,rmd->absqd',X.S,X.A,p.reshape(X.sh))
+                  h=X.h0+dz[...,0];z=X.z0+dz[...,1]
+                  emb=lambda a,b,c:a[...,None]*X.nodes+b[...,None]*X.tan+c[...,None]*X.up
+                  D=h[0,0]+h[0,2];P=emb(h[0,0],h[0,1],z[0,0]);u=emb(h[1,0],h[1,1],z[1,0]);q=emb(0*D,D,z[0,1])
+                  uu=emb(h[2,0],h[2,1],z[2,0]);uq=emb(0*D,h[1,0]+h[1,2],z[1,1]);qq=emb(-D,h[0,1]+h[0,3],z[0,2])
+                  dot=lambda a,b:j.sum(a*b,-1)
+                  E=dot(u,u);f=dot(u,q);G=dot(q,q);cr=j.cross(q,u);ar=j.sqrt(j.maximum(dot(cr,cr),1e-15));N=cr/ar[...,None]
+                  g=j.stack((E,f,G),-1);gu=j.stack((2*dot(u,uu),dot(uu,q)+dot(u,uq),2*dot(q,uq)),-1)
+                  gq=j.stack((2*dot(u,uq),dot(uq,q)+dot(u,qq),2*dot(q,qq)),-1)
+                  a=dot(uu,N);b=dot(uq,N);c=dot(qq,N);H=(a*G+c*E-2*b*f)/(2*ar**2);K=(a*c-b*b)/ar**2
+                  k=j.abs(H)+j.sqrt(j.maximum(H*H-K,1e-17))
+                  # Last six coordinates identify analytic hard port positions and tangent jets.
+                  return g,gu,gq,ar,k,dot(P,N),j.sqrt(dot(P,P)),D,z[0,0],P,u,q,uu,uq,qq
+              def whiten(self,y,g,ar):
+                  E,f,G=g[...,0],g[...,1],g[...,2];e,m,q=y[...,0],y[...,1],y[...,2]
+                  # The two vectors are G^-1/2 times the angular direction and its metric-orthogonal complement.
+                  return j.stack((G*(e-2*(f/G)*m+(f/G)**2*q)/ar**2,(m-(f/G)*q)/ar,q/G),-1)
+              def field(self,w):
+                  return self.base+j.einsum('kiqn,nu->kiqu',self.J,w.reshape(-1,2))
+              def strain(self,g,gu,gq,ar,V):
+                  a,b,c=V;us,uq=a[...,0],a[...,1];E,f,G=g[...,0],g[...,1],g[...,2]
+                  y=us[...,None]*gu+uq[...,None]*gq+j.stack((2*(E*b[...,0]+f*b[...,1]),
+                          f*b[...,0]+G*b[...,1]+E*c[...,0]+f*c[...,1],2*(f*c[...,0]+G*c[...,1])),-1)
+                  return self.whiten(y,g,ar)
+              def operator(self,p):
+                  g,gu,gq,ar,*_=map(np.asarray,self.rt(j.asarray(p)))
+                  E,f,G=[v[...,None] for v in np.moveaxis(g,-1,0)];a,b,c=self.modes
+                  def wh(e,m,q):
+                      return np.stack((G*(e-2*f/G*m+(f/G)**2*q)/ar[...,None]**2,(m-f/G*q)/ar[...,None],q/G),axis=2)
+                  def each(i):
+                      x=gu if i==0 else gq
+                      E1=E if i==0 else f;F1=f if i==0 else G
+                      return wh(a*x[...,0,None]+2*E1*b,a*x[...,1,None]+F1*b+E1*c,a*x[...,2,None]+2*F1*c)
+                  mat=np.stack((each(0),each(1)),-1).reshape(-1,self.nV)
+                  target=-np.array(self.strain(j.asarray(g),j.asarray(gu),j.asarray(gq),j.asarray(ar),self.base)).reshape(-1)
+                  # Fixed quadrature weights keep both crown ends from dominating the linear least squares.
+                  quad=np.gradient(self.ref.s);ww=np.broadcast_to((quad/quad.mean())[:,None,None],(*ar.shape,3)).reshape(-1)
+                  # Frobenius norm in the true metric counts each mixed entry twice.
+                  ww=ww*np.tile([1,2,1],ar.size)
+                  reg=1e-7
+                  w=np.linalg.solve(mat.T@(ww[:,None]*mat)/len(ww)+reg*np.eye(self.nV),mat.T@(ww*target)/len(ww))
+                  return w
+              def loss(self,p,w,price):
+                  g,gu,gq,ar,k,h,r,D,z,*_=self.frame(p);y=self.strain(g,gu,gq,ar,self.field(w))
+                  dd=j.asarray(np.gradient(self.ref.s));norm=j.sum(y*y*j.array([1.,2.,1.]),axis=-1)
+                  energy=j.mean(norm*(dd/dd.mean())[:,None])/3
+                  soft=lambda v:j.sqrt(1+v*v)-1
+                  agg=lambda v:j.mean(soft(v))+.15*j.max(soft(v))
+                  geo=agg(j.maximum(k-old.curvlim,0))+agg(4*j.maximum(.557-h,0))+agg(3*j.maximum(r-2.76,0))
+                  return energy+price*geo+agg(8*j.maximum(.01-D,0))+agg(8*j.maximum(.01-ar,0))+agg(2*j.maximum(.10-z,0))+1e-5*j.sum(p*p)
+              def labels(self,s,q,p):
+                  n=18 if word=='mirror' else 20
+                  S=old.base(s,n);A=old.angles(q,5,word=='free')
+                  vals=np.einsum('air,bim,rmd->abid',S,A,p.reshape(self.ref.sh))
+                  x=s-old.straight;theta,k=old.bangle(x);off,up=old.displacement(x)
+                  total=old.displacement(np.array([old.turn]))[0][0];anchor=old.cap+total+old.flat
+                  w,dw,_=old.step((x-old.turn)/(.84*old.flat));dw/=.84*old.flat
+                  h,l,ll,_=old.ellipse(q);H=(1-w)*h-off+anchor*w+vals[0,0,:,0]
+                  L=(1-w)*l+vals[0,1,:,0];D=H+(1-w)*ll+vals[0,2,:,0]
+                  Hs=-np.sin(theta)+dw*(anchor-h)+vals[1,0,:,0];Ls=-dw*l+vals[1,1,:,0]
+                  Z=old.hardheight+old.straight+up+vals[0,0,:,1]
+                  su=np.cos(theta)+vals[1,0,:,1];sq=vals[0,1,:,1]
+                  n=np.column_stack((np.cos(q),np.sin(q),0*q));t=np.column_stack((-np.sin(q),np.cos(q),0*q));ez=np.array([0,0,1])
+                  emb=lambda a,b,c:a[:,None]*n+b[:,None]*t+c[:,None]*ez
+                  return emb(H,L,Z),emb(Hs,Ls,su),emb(0*D,D,sq)
+              def flow_readback(self,p,w,steps=72):
+                  ss,qq=np.meshgrid(np.linspace(0,old.end,27),np.arange(50)*old.TAU/50,indexing='ij')
+                  s=ss.ravel();q=qq.ravel();X,U,V=self.labels(s,q,p);J=np.zeros((len(s),2,2));J[:,0,0]=J[:,1,1]=1.
+                  state=np.column_stack((s,q,J.reshape(-1,4)))
+                  H0=self.base[0,0,:,1];h=old.ellipse(self.ref.q);rho=float(H0[0])*(h[0][0]+h[2][0])
+                  def rhs(v):
+                      a,b=v[:,0],v[:,1];A,dA=fourier(b,4);B=old.base(a,11)
+                      raw=np.einsum('ir,im,rmu->iu',B[0],A,w.reshape(B.shape[-1],A.shape[-1],2))
+                      ds=np.einsum('ir,im,rmu->iu',B[1],A,w.reshape(B.shape[-1],A.shape[-1],2))
+                      dq=np.einsum('ir,im,rmu->iu',B[0],dA,w.reshape(B.shape[-1],A.shape[-1],2))
+                      e=old.ellipse(b);D=e[0]+e[2];Dq=e[1]+e[3]
+                      sw,swp,_=old.step((a-.018)/(old.end-.036));swp/=old.end-.036
+                      raw[:,1]+=(1-sw)*rho/D+sw;ds[:,1]+=swp*(1-rho/D);dq[:,1]-=(1-sw)*rho*Dq/D**2
+                      dJ=np.stack((ds,dq),-1)@v[:,2:].reshape(-1,2,2)
+                      return np.column_stack((raw,dJ.reshape(-1,4)))
+                  A0=np.stack((U,V),-1);g0=np.swapaxes(A0,1,2)@A0;L=np.linalg.cholesky(g0)
+                  Li=np.linalg.inv(L);out=[]
+                  for i in range(steps):
+                      dt=np.pi/(2*steps);k1=rhs(state);k2=rhs(state+dt*k1/2);k3=rhs(state+dt*k2/2);k4=rhs(state+dt*k3)
+                      state+=dt*(k1+2*k2+2*k3+k4)/6
+                      if (i+1)%(steps//4)==0:
+                          new,Y,Z=self.labels(state[:,0],state[:,1],p);D=np.stack((Y,Z),-1)@state[:,2:].reshape(-1,2,2)
+                          g=np.swapaxes(D,1,2)@D;rel=Li@(g-g0)@np.swapaxes(Li,1,2)
+                          out.append(dict(phase=(i+1)/steps,three=[float(np.max(abs(rel[:,a,b]))) for a,b in ((0,0),(0,1),(1,1))],
+                                  min_material_jac=float(np.min(np.linalg.det(state[:,2:].reshape(-1,2,2))))))
+                  return out
+              def audit(self,p,w):
+                  data=self.rt(j.asarray(p));g,gu,gq,ar,k,h,r,D,z,P,U,Q,UU,UQ,QQ=map(np.asarray,data)
+                  y=np.asarray(self.strain(*data[:4],self.field(w)));a,b,c=np.moveaxis(y,-1,0)
+                  op=abs(a+c)/2+np.hypot((a-c)/2,b);loc=np.unravel_index(np.argmax(op),op.shape)
+                  q=self.ref.q;oh=old.ellipse(q);v=oh[0]+oh[2];vp=oh[1]+oh[3];n=np.asarray(self.ref.nodes);t=np.asarray(self.ref.tan);up=np.array([0.,0.,1.])
+                  outer=[oh[0][:,None]*n+oh[1][:,None]*t+old.hardheight*up,np.broadcast_to(up,n.shape),v[:,None]*t,0*n,0*n,vp[:,None]*t-v[:,None]*n]
+                  inner_height=old.hardheight+old.straight+old.displacement(np.array([old.turn]))[1][0]
+                  inner=[old.cap*n+inner_height*up,-n,old.cap*t,0*n,-t,-old.cap*n]
+                  vals=[P,U,Q,UU,UQ,QQ];ports=[[float(np.max(abs(x[idx]-ex))) for x,ex in zip(vals,expected)] for idx,expected in [(0,outer),(-1,inner)]]
+                  d=dict(op_norm=float(op.max()),at=[float(self.ref.s[loc[0]]),float(q[loc[1]])],rms=float(np.sqrt(np.mean(a*a+2*b*b+c*c))),
+                         maxcurv=float(k.max()),min_support=float(h.min()),max_radius=float(r.max()),min_projected_curvature_radius=float(D.min()),
+                         min_jac=float(ar.min()),min_height=float(z.min()),ports=ports)
+                  from scipy.spatial import cKDTree
+                  belt=np.vstack([outer[0]+(y-old.hardheight)*up for y in np.linspace(-old.hardheight,old.hardheight,7)])
+                  nn=np.tile(n,(7,1))
+                  disks=np.vstack([t0*old.cap*n+inner_height*up for t0 in np.linspace(0,1,7)])
+                  flip=np.array([1,1,-1]);P0=np.vstack((P.reshape(-1,3),P.reshape(-1,3)*flip,belt,disks,disks*flip))
+                  Nm=np.cross(Q,U);Nm/=np.linalg.norm(Nm,axis=-1,keepdims=True)
+                  N0=np.vstack((Nm.reshape(-1,3),Nm.reshape(-1,3)*flip,nn,np.tile(up,(len(disks),1)),np.tile(-up,(len(disks),1))))
+                  tree=cKDTree(P0);R=.555
+                  d['max_sample_ball_penetration']=[float(R-tree.query(P0+sign*R*N0)[0].min()) for sign in (-1,1)]
+                  if not np.isfinite(op.max()):raise ValueError('nonfinite true Killing field')
+                  return d
+          def main():
+              p0=np.load(realfile)['coeff']
+              n=18 if word=='mirror' else 20
+              coarse=Eliminate(54,43,n,5,11,4);fine=Eliminate(114,91,n,5,11,4)
+              arrivals=[]
+              for a in (0.,.20,.50,1.):
+                  p=a*p0;w=coarse.operator(p);d=fine.audit(p,w)
+                  arrivals.append(dict(fraction=a,fine=d,actual_three_gram=fine.ref.report(p)['position_clock_three_gram']))
+              print('KILLING_RESTORED',json.dumps(arrivals,allow_nan=False),flush=True)
+              best=min(arrivals,key=lambda d:d['fine']['rms']+1.5*max(0,d['fine']['maxcurv']-old.curvlim))
+              p=best['fraction']*p0
+              data=dict(word=word,original_run=48784240651,receipts=arrivals,stages=[])
+              for price,limit in ((.12,45),(.32,50)):
+                  def fun(x):
+                      w=coarse.operator(x);v,grad=coarse.obj(j.asarray(x),j.asarray(w),price)
+                      # Include the same ridge as the exact linear field solve. Its shape derivative is zero at fixed field.
+                      return float(v)+1e-7*float(w@w),np.asarray(grad)
+                  R=minimize(fun,p,jac=True,method='L-BFGS-B',bounds=[(-.85,.85)]*len(p),options=dict(maxiter=limit,maxls=22,maxcor=14,ftol=3e-13))
+                  p=R.x;w=coarse.operator(p);d=dict(iter=int(R.nit),status=str(R.message),value=float(R.fun),coarse=coarse.audit(p,w),fine=fine.audit(p,w))
+                  d['actual_4phase_Gram']=fine.flow_readback(p,w);data['stages'].append(d);print('KILLING_TRUE_STAGE',json.dumps(d,allow_nan=False),flush=True)
+                  Path('ellipse-killing.json').write_text(json.dumps(data,allow_nan=False)+'\n')
+                  np.savez_compressed('ellipse-killing.npz',coeff=p,field=w)
+          if __name__=='__main__':main()
+          ELLIPSE_KILLING
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u ellipse_killing.py
+          wc -c ellipse-killing.json ellipse-killing.npz
+          sha256sum ellipse-killing.json ellipse-killing.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ellipse-killing-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/ellipse-killing.json
+            ${{ runner.temp }}/ellipse-killing.npz
+            ${{ runner.temp }}/ellipse_killing.py
+          retention-days: 90
