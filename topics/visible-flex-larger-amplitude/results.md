@@ -350,3 +350,5 @@
 - [R1790](results/R1790-whole-gauss-paths-and-simultaneous-mirror-breaking.md) All four R1751 pairs have global continuous Gauss paths smooth off the poles, with no increase in the pointwise larger endpoint curvature bound. Every such path breaks both material vertical mirrors simultaneously on an open interval. Codazzi and intermediate spatial tubes remain open.
 
 - [R1761](results/R1761-independent-radii-and-phases-cannot-give-one-permanent-upper-mark-on-every-arm.md) rules out three independently registered upper marks on the R1717–R1725 arms. One such mark already needs a larger material radius, and each consecutive pair forces a strict ordering of its phases.
+
+- [R1759](results/R1759-an-affine-balanced-thick-pair-and-its-exact-moving-equatorial-belt.md) balances total signed mean curvature on a certified noncongruent macro endpoint pair and develops a true common-metric moving belt between its nonplanar waists.

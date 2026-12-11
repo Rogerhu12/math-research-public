@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 1029146ea119628cd17c845f41f0fd0e0be2f326
+Latest README comparison: 848ca8afe12af5bac2de27e769b6addfbb017299
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/febca7ef6a44d6f430d9642cbbbe6a7eda8fae51/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -49,3 +49,5 @@ Latest README comparison: 1029146ea119628cd17c845f41f0fd0e0be2f326
 [R1790](results/R1790-whole-gauss-paths-and-simultaneous-mirror-breaking.md) All four R1751 pairs have global continuous Gauss paths smooth off the poles, with no increase in the pointwise larger endpoint curvature bound. Every such path breaks both material vertical mirrors simultaneously on an open interval. Codazzi and intermediate spatial tubes remain open.
 
 [R1761](results/R1761-independent-radii-and-phases-cannot-give-one-permanent-upper-mark-on-every-arm.md) rules out three independently registered upper marks on the R1717–R1725 arms. One such mark already needs a larger material radius, and each consecutive pair forces a strict ordering of its phases.
+
+[R1759](results/R1759-an-affine-balanced-thick-pair-and-its-exact-moving-equatorial-belt.md) balances total signed mean curvature on a certified noncongruent macro endpoint pair and develops a true common-metric moving belt between its nonplanar waists.
