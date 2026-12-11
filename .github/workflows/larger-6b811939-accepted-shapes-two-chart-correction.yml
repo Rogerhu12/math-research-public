@@ -1,0 +1,188 @@
+name: Four refinements of the last accepted physical surface with two chart bounds
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-accepted-shapes-two-chart-correction.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > anchor_fields.py <<'ANCHOR'
+          """Update the last certified shape and measure the two material charts separately."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          import directional as D
+          H,B,F,J,C,S=D.H,D.B,D.F,D.J,D.C,D.S
+          def bound_on_charts(W,field,theta,spent,third,split,lengths):
+              d,h=spent[1:];results=[]
+              for key,ell in zip((slice(0,split),slice(split,None)),lengths):
+                  gp=H.relative_net(W[key],field[key])
+                  tang=H.tangential_norm(theta[key])
+                  curv=2*3.023*(2*d+d*d/1.e9)
+                  results.append(min(2*d+d*d/1.e9,gp+ell*(curv+2*(1.+d/1.e9)*h),
+                               gp+ell*(curv+2*(tang+d*h/1.e9))+ell**2*(third+3*3.023*h)))
+              return np.array(results)
+          def apply_grid(x,W,h,cc):
+              values=np.empty_like(W)
+              for i in range(0,len(W),3072):
+                  sl=slice(i,i+3072);_,A=B.operators(x[sl],W[sl],h)
+                  values[sl]=B.spline_change(A,cc)
+              return values
+          def main(part):
+              bank={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      bank.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              dimensions=[(117,87,103,.341),(143,107,127,.197),(241,171,173,.683),(319,233,271,.233)]
+              grids=[H.sample_grid(dims,L,Q,curve) for dims in dimensions]
+              gx,gy,gq=J.coords(*dimensions[-1]);split=len(gx)*len(gq)
+              span=np.max(np.diff(gq))
+              lengths=[.5*1.56*np.hypot(np.max(np.diff(gx)),span),
+                       .5*3.09*S.geom.R*np.hypot(np.max(np.diff(gy)),span)]
+              ts=np.unique(np.r_[np.linspace(0.,1.,17),np.arange(3,10)/256,
+                                 .015225383132953851,.2730435313490123,.51953125,.7566990905482439])
+              rows=[]
+              for it,t in enumerate(ts):
+                  if it%12!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  c=bank[float(t)];start=F.bounds(c);spent=start.copy()
+                  xs=[];ww=[];fo=[];raw=[]
+                  for G,op,dp,ini,_ in grids:
+                      x,w=F.state(t,G,op,dp,z,v,four);f=B.ftangent(x,w,c)
+                      xs.append(x);ww.append(w);fo.append(f)
+                      raw.append(F.residual(w,ini)+B.lin(w,f)+F.packed(f)/1.e9)
+                  x=np.concatenate(xs[:2]);w=np.concatenate(ww[:2]);f=np.concatenate(fo[:2])
+                  splitfit=len(xs[0]);pred=np.concatenate(raw[:2])
+                  fitd=np.zeros_like(w);auditd=np.zeros_like(ww[2]);guardd=np.zeros_like(ww[3])
+                  unit=H.frame(ww[3]);Tp=H.fproject(xs[3],unit,c);third=H.fthird(c)
+                  rb=np.array([380.+489.*min(1.,max(0.,float(np.sum(four)))),26.33])
+                  capacity=(997.9-rb)/(1.+rb/1.e9)
+                  initial=bound_on_charts(ww[3],fo[3],Tp,spent,third,split,lengths)
+                  previous=initial.copy();alts=[np.zeros_like(auditd)]
+                  scores=[max(D.maxpair(pred,splitfit))];held=[F.all_size(raw[2])]
+                  gains=[];chart_bounds=[];raw_limits=[]
+                  for (h,share),reserve in zip(D.MESH,(.72,.86,.95,1.)):
+                      n,A=B.operators(x,w,h)
+                      cur=w+(f+fitd)/1.e9
+                      r=pred+B.lin(w+f/1.e9,fitd)+F.packed(fitd)/1.e9
+                      cc,dg,_=D.update(t,A,n,h,share,cur,r,splitfit,spent)
+                      del A
+                      cost=B.budget(cc,n,h)
+                      cu=H.cubthird(cc,n,h);qt=H.cubproject(xs[3],unit,cc,n,h)
+                      dd=apply_grid(xs[3],ww[3],h,cc)
+                      whole=bound_on_charts(ww[3],fo[3]+guardd+dd,Tp+qt,spent+cost,third+cu,split,lengths)
+                      allowed=initial+reserve*(capacity-initial)
+                      margin=allowed-previous
+                      assert np.min(margin)>0.
+                      a=min(1.,float(np.min(margin/np.maximum(margin,whole+cost[1]**2/1.e9-previous))))
+                      fitd+=a*dg;guardd+=a*dd;auditd+=a*apply_grid(xs[2],ww[2],h,cc)
+                      Tp+=a*qt;third+=a*cu;spent+=a*cost
+                      interp=(1.-a)*previous+a*whole+a*(1.-a)*cost[1]**2/1.e9
+                      fresh=bound_on_charts(ww[3],fo[3]+guardd,Tp,spent,third,split,lengths)
+                      previous=np.minimum(interp,fresh)
+                      assert np.max(previous-allowed)<1.e-7
+                      assert np.max(spent/H.BUDGET)<1.+1.e-11
+                      gains.append(a);chart_bounds.append(previous.tolist());raw_limits.append(whole.tolist())
+                      alts.append(auditd.copy())
+                      rd=pred+B.lin(w+f/1.e9,fitd)+F.packed(fitd)/1.e9
+                      scores.append(max(D.maxpair(rd,splitfit)))
+                      held.append(F.all_size(raw[2]+B.lin(ww[2]+fo[2]/1.e9,auditd)+F.packed(auditd)/1.e9))
+                  val=np.array(scores);weight=np.exp(-np.minimum(700.,(val-val.min())/.006));weight/=weight.sum()
+                  mix=np.einsum('i,ijkl->jkl',weight,np.array(alts))
+                  result=F.all_size(raw[2]+B.lin(ww[2]+fo[2]/1.e9,mix)+F.packed(mix)/1.e9)
+                  rows.append(dict(t=float(t),held=held,ensemble=result,alpha=gains,
+                                   chart_bounds=chart_bounds,raw_limits=raw_limits))
+                  print('ANCHOR_READ',float(t),held,result,gains,chart_bounds,flush=True)
+              file=Path('anchored-%d.json'%part)
+              file.write_text(json.dumps(dict(rows=rows,chart_net=dimensions[-1]),separators=(',',':'))+'\n')
+              print('ANCHOR_OUT',part,len(rows),hashlib.sha256(file.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          ANCHOR
+          python -u anchor_fields.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2231-anchored-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/anchored-${{ matrix.part }}.json
