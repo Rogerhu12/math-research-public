@@ -66,6 +66,10 @@ R552–553 在高斯域取 q 阶环类特征，T=i(σ−σ⁻¹) 的通常下降
 
 [全证](results/R57-560.md)。由 Finis 的平方公式和分裂处本征截面公式，原通常主部为零等价于某一 ℓ≡1 mod 4q 上的一次矩非零。系数由一个固定旧截面在一条循环挠子群上的平移取值得到，均在 q 非分歧整环中。
 
+## R561 — 旧 theta 截面在有理数上定义且每条分裂直线的和严格为零
+
+[全证](results/R57-561.md)。两条原曲线的截面都可在 E₁ 上取为 P_d(x²)，P_d 是次数小于 2d 的有理多项式。每条分裂辅助直线上，四次单位轨道内的平移值相等，全部平移值在特征零就和为零。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -74,6 +78,6 @@ R552–553 在高斯域取 q 阶环类特征，T=i(σ−σ⁻¹) 的通常下降
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：研究去掉 ℓ 方向的平均与不同水平的相容性，能否用原 theta 截面的零点及平移排除一次矩全灭。
+下一步：把一次矩同时下降到所有大素因子上的固定整环，研究共轭直线的 Fourier 关系。
 
-最近读点：491de2714f9212bd49a685acd8ec686dc549a8e5
+最近读点：535e5befde9951b516aec5aa8d0aaa277bb2fe8c

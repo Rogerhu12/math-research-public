@@ -381,3 +381,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.559.** [A single short split prime, nonzero central values and a long Frobenius orbit](results/R57-559.md). 对正下对数密度的 q，各有很多 ℓ≡1 mod 476q 且 ℓ<q^1.493。两原曲线相应整轨道的中心值均非零，有限新 Ш 的 T 核等于原下降。还可同时保证 q 自身在离散对数商上生成。
 
 - **R57.560.** [A linear moment of one fixed algebraic theta section](results/R57-560.md). 由 Finis 的平方公式和分裂处本征截面公式，原通常主部为零等价于某一 ℓ≡1 mod 4q 上的一次矩非零。系数由一个固定旧截面在一条循环挠子群上的平移取值得到，均在 q 非分歧整环中。
+
+- **R57.561.** [The old section is rational and every split-line sum vanishes exactly](results/R57-561.md). 两条原曲线的截面都可在 E₁ 上取为 P_d(x²)，P_d 是次数小于 2d 的有理多项式。每条分裂辅助直线上，四次单位轨道内的平移值相等，全部平移值在特征零就和为零。
