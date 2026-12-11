@@ -260,3 +260,5 @@
 - [势范数与有符号旋度积分直接控制完整重配Gram](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)：给定实际Φ、W及腰钟，沿径积分一形式并保真实边界余，固定靶谱为显式2×2矩阵的倒数。含正Jac、全盘单叶、极点修正及其双分量导数；现有离散物仍需逐物定价。
 
 - A [两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
+
+- [开口卷盘恢复双号材料幅度](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#one-opened-return-recovers-both-material-bounds-on-the-finite-cover)。改36弯率、两端、末云轴和偏移后，25相最佳两签3.14270/3.02236，门2.892，十标绕路余.07429。整三维补面路径、全时暴露与固定g各须在此物上核。
