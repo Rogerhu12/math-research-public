@@ -298,3 +298,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1819](results/R1819-a-closed-low-saddle-sphere-avoiding-every-hard-unit-normal-ball.md) completes the low moving hard pieces to a closed registered sphere avoiding every hard open unit normal ball. A full reach test then needs only pairs with both points free.
 
 - [R1800](results/R1800-at-most-two-isometric-images-in-the-complete-nine-field-position-space.md) proves that every metric in the full nine-coordinate position space of each R1736 mother has at most two congruence classes, with two attained by thick macroscopic marked spheres.
+
+- [R1801](results/R1801-all-prescribed-inside-and-outside-unit-balls-of-the-large-saddles-and-four-turn-belt-are-compatible.md) proves every opposite-side unit tangent-ball pair is disjoint on the complete R1799 disks and R1777 belt over the whole motion. A correlated disk height-radius estimate allows H(t)=4.35+.45t with terminal height 4.80. The missing annuli still need their own metric and normal-ball checks.

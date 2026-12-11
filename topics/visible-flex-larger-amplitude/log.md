@@ -525,3 +525,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1819. Ordered radial ball intervals admit a smooth closed low-saddle completion, giving every hard-based unit rolling inequality against the whole surface and reducing the remaining reach test to free pairs.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1800. The full physical nine-coordinate Gram kernel gives a sharp two-image bound, and the four constrained whole-position budgets completed.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1801. proves all-point all-time inside/outside unit-ball compatibility for the large polar disks and four-turn belt, including the lower terminal height 4.80.
