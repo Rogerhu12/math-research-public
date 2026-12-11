@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=9047c8197075105ca2596db20120c7b9d29c501e
+          baseline=d6452dd171ff0d4a370cdda92f1be81ffdcfd437
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,194 +26,152 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Require a moving layer from the first placement alone
+      - name: Test two-sided passages across the three platform parameters
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // A horizontal tangent in the first placement only, with a moving mark.
+          // Two independent paths to an intermediate point followed by two rays.
           #include <bits/stdc++.h>
           using namespace std;
-          using Real=long double;
-          static_assert(numeric_limits<Real>::digits>=64);
-          constexpr Real Pi=3.141592653589793238462643383279502884L;
-          Real tau,B,R,arm;
-          Real sn(Real x){
-           assert(abs(x)<7);
-           Real y=x,v=x;
-           for(int n=2;n<=54;n+=2){
-            y*=(-x*x)/(n*(n+1));v+=y;
-           }
-           return v;
-          }
-          Real cs(Real x){
-           assert(abs(x)<7);
-           Real y=1,v=1;
-           for(int n=1;n<=53;n+=2){
-            y*=(-x*x)/(n*(n+1));v+=y;
-           }
-           return v;
-          }
-          Real arc(Real t){
-           if(t<0||t>.99999999L)return 20;
-           Real g=asin(t)+.000001L;
-           return g>=0&&g<1.57079632L&&sn(g)>t+1.e-12L?g:20;
-          }
-          Real loss(Real x){
-           Real g=asin(clamp(x,0.L,1.L))-.000001L;
-           return g>=0&&g<1.57079632L&&sn(g)<x-1.e-12L?g-sn(g):0;
-          }
-          Real GG(Real r){
-           r=max(r,2.L);
-           if(r>2.99999995L)return 20;
-           Real g=acos(1/r)+.000001L;
-           return g>=0&&g<1.4L&&cs(g)<1/r-1.e-12L?g+2*arc((r-1)*.5L):20;
-          }
-          Real rt(Real x){
-           Real t=sqrt(max(x,0.L));assert(t>=0&&abs(t*t-max(x,0.L))<1.e-13L);return t;
-          }
+          constexpr double Pi=3.14159265358979323846;
+          double tau,B,R,arm;
           struct V{
-           Real x=0,y=0,z=0;
+           double x=0,y=0,z=0;
            V operator+(V a)const{return {x+a.x,y+a.y,z+a.z};}
            V operator-(V a)const{return {x-a.x,y-a.y,z-a.z};}
-           V operator*(Real k)const{return {x*k,y*k,z*k};}
-           Real dot(V a)const{return x*a.x+y*a.y+z*a.z;}
-           Real sq()const{return dot(*this);}
-           Real norm()const{return rt(sq());}
-           V rot(Real a)const{return {x*cs(a)-y*sn(a),x*sn(a)+y*cs(a),z};}
+           V operator*(double k)const{return {x*k,y*k,z*k};}
+           double dot(V a)const{return x*a.x+y*a.y+z*a.z;}
+           double sq()const{return dot(*this);}
+           double norm()const{return sqrt(sq());}
+           V rot(double a)const{return {x*cos(a)-y*sin(a),x*sin(a)+y*cos(a),z};}
           };
           struct Mark{V p,n;};
-          constexpr Real eps=.001,kappa=3.45,W=Pi/kappa+eps;
-          Real d0=0,h0=0;
-          Mark cylinder(Real x,Real y){
+          double cap(double a){if(a<=0)return 0;if(a>=1)return 1;double p=exp(-1/a);return p/(p+exp(-1/(1-a)));}
+          constexpr double eps=.001,kappa=3.45,W=Pi/kappa+eps;
+          double d0=0,h0=0;
+          void ramp(){
+           int N=1000;
+           double b=0;
+           for(int i=0;i<N;i++){
+            double db=kappa*cap((i+.5)/N)*eps/N;
+            d0+=cos(b+db/2)*eps/N;h0+=sin(b+db/2)*eps/N;b+=db;
+           }
+           d0-=sin(b)/kappa;h0-=(1-cos(b))/kappa;
+          }
+          Mark cylinder(double x,double y){
            if((x>.99999999&&x<1.00100001)||(x>1+W-.00100001&&x<1+W+.00000001))return {{},{}};
            if(x<=1)return {{x,y,0},{0,0,1}};
            if(x>=1+W)return {{2+W-x,y,2*(h0+1/kappa)},{0,0,-1}};
-           Real a=clamp(kappa*(x-1-eps/2),0.L,Pi),s=sn(a),c=cs(a);
+           double a=clamp(kappa*(x-1-eps/2),0.,Pi),s=sin(a),c=cos(a);
            return {{1+d0+s/kappa,y,h0+(1-c)/kappa},{-s,0,c}};
           }
-          vector<Mark> marks(Real t){
-           vector<Mark> q;
-           for(int j=0;j<3;j++){
-            auto add=[&](V a){
-             a=a.rot(t);auto m=cylinder(a.x,a.y);
-             m.p=m.p.rot(2*Pi*j/3);m.n=m.n.rot(2*Pi*j/3);q.push_back(m);
-            };
-            
-            for(Real y:{.288,0.,-.288})add({1.754-y*(sn(.03)/cs(.03)),y});
-            for(Real a:{-.166,.166})for(Real r:{1.31,1.48,1.635,1.75})add(V{r,0}.rot(a));
-            if(B==0)continue;
-            V p0={1.749,0},p1=V{B,arm}.rot(-tau),p2=V{B,0}.rot(-tau);
-            add(p2);add(p1);
-            for(int k=1;k<=4;k++)add(p0+(p1-p0)*(k*.2));
-            for(int k=0;k<8;k++)add(p2+V{.03,0}.rot(2*Pi*k/8));
-           }
-           return q;
-          }
           
-          struct Witness{V D;Real L;};
-          struct Trial{V d,n;Real lower;};
-          Real shoot(Real q,Real a,Real t){
-           Real A=max(abs(a+t),abs(a+sn(t))),B=rt(max(0.L,q-a*a))+1-cs(t);
-           return rt(A*A+B*B);
+          constexpr double A=2+W,T=.78;
+          double Z=2/kappa;
+          double upper(V d,V n){
+           d=d*(1/R);
+           double q=d.sq(),z=abs(d.dot(n)),a=q+2*z;
+           if(a>=7.999999)return 30.;
+           if(q<2*z)return 2*asin(.5*sqrt(q));
+           return atan2(sqrt(max(0.,q-z*z)),1+z)-acos((4+a)/(4*sqrt(1+a)))+2*asin(sqrt(a/8));
           }
-          struct Check {
-           vector<vector<Mark>> path;
+          struct Point {V p;double q,a;};
+          struct Probe{
+           V Q,N,P,Q1;
+           double target;
            vector<V> centers;
-           Real high;
-           long long cells=0,blocked=0,tangent=0,miss=0;
-           Check(Real H):high(H){
-            for(int k=0;k<=16;k++){
-              Real t=.78*k/16;auto m=marks(t);
-              if(!k)path.resize(m.size());
-              for(int i=0;i<(int)m.size();i++){
-                auto q=m[i];q.p=q.p.rot(-t);q.n=q.n.rot(-t);
-                if(!k&&q.n.sq()>.5)centers.push_back(q.p+q.n*high);
-                path[i].push_back(q);
+           vector<Point> tail,core,mid;
+           long long tested=0;
+           Probe(double x,double y){
+            auto mark=[](double x0,double y0,double t){
+              auto v=V{x0,y0}.rot(t);auto s=cylinder(v.x,v.y);
+              return Mark{s.p.rot(-2*Pi/3),s.n.rot(-2*Pi/3)};
+            };
+            P={x,-y,Z};
+            auto q=mark(1.745,.288,0.);
+            Q=q.p;N=q.n;Q1=mark(1.745,.288,T).p;
+            V p1=V{A,0,Z}-V{A-x,y}.rot(-T);
+            target=(p1-Q1).norm()/R/1.0000011-.001;
+            for(int i=0;i<3;i++){
+              double f=2*Pi*i/3;
+              centers.push_back(V{x,-y,Z-R}.rot(f));
+              for(double t:{1.45,1.6,1.745})for(double h:{-1.,1.}){
+                auto a=cylinder(t,h*t*tan(.166));
+                centers.push_back((a.p+a.n*R).rot(f));
               }
             }
            }
-           bool turntest(const vector<Witness>&w,const vector<Trial>&v,Real pad,Real angle,Real eps){
-             V t{cs(angle),sn(angle),0};
-             for(auto&a:w)if(abs(t.dot(a.D))>a.L+eps*a.D.norm()+2.e-6)return true;
-             for(auto&a:v){
-               V d1=a.d+a.n,d2=a.d-a.n;
-               Real q1=d1.sq(),q2=d2.sq();
-               Real f=t.dot(a.d)<0?1.:-1.,a1=f*t.dot(d1),a2=f*t.dot(d2);
-               for(Real r:{.55,.75,.35,.95,.18,1.2}){
-                 Real m=max(shoot(q1,a1,r),shoot(q2,a2,r))+pad+r*eps+2.e-6;
-                 if(m<3&&r+GG(m)+1.e-5<a.lower)return true;
-               }
-             }
+           Point pt(V a){return {a,upper(a-Q,N),upper(a-P,{0,0,1})};}
+           bool arc(Point x,Point y){
+             double c=(x.p-y.p).sq()/(4*R*R);
+             return c<1&&x.q+y.a+2*asin(sqrt(c))<target;
+           }
+           using Edge=pair<Point,Point>;
+           vector<Edge> pairs(vector<Point>&v){
+             vector<Edge> r;
+             for(auto &x:v)if(x.q<10)for(auto &y:v)if(y.a<10&&arc(x,y))r.push_back({x,y});
+             return r;
+           }
+           bool matches(vector<Edge>&E,Point m){
+             for(auto &[x,y]:E)if(arc(x,m)&&arc(m,y))return true;
              return false;
            }
-           void check(Real x,Real y,Real h){
-             if(y+h<-(x+h)/rt(3.)-.000001)return;
-             V c{x,y,2/kappa}; Real pad=(rt(2.)*h+.003025)/R;
-             if(c.norm()>2.14+rt(2.)*h)return;
-             cells++;
-             vector<Witness>w;vector<Trial>v;
-             for(auto&a:centers){
-               V D=c-a;
-               if(D.norm()>9*high+pad*R+2.e-6)return;
-               Real b=(D.sq()+high*high-(8*high+pad*R)*(8*high+pad*R))/(2*high);
-               if(b>0)w.push_back({D,rt(max(0.L,D.sq()-b*b))});
+           int run(){
+             for(V c:centers)for(V d:centers)if((c-d).norm()>8*R+.0001)return 0;
+             for(double z:{.55,Z,.61,.65,.70})for(int j=0;j<=35;j++){
+                double x=.18+j*.02,y=2.7;
+                for(auto c:centers){
+                  double t=81*R*R-(c.x-x)*(c.x-x)-(c.z-z)*(c.z-z);
+                  if(t>0)y=min(y,sqrt(t)-c.y+.0001);
+                }
+                auto a=pt({x,-y,z});
+                if(min(a.q,a.a)<10)tail.push_back(a);
              }
-             for(auto&p:path){
-               Real top=1.e8,bot=0;
-               for(auto&a:p){
-                 if(a.n.sq()<.5)continue;
-                 V d=(c-a.p)*(1/R);Real q=d.sq(),z=abs(d.dot(a.n));
-                 Real qr=1+q+2*z;
-                 if(rt(max(0.L,1+q-2*z))+pad<.999998)return;
-                 if(qr<9){
-                  Real H=rt(max(0.L,q-z*z));
-                  for(int l=0;l<=29;l++){
-                   Real s=l*.05L;
-                   if(l&&s>H-1.e-6L)break;
-                   Real h1=H-sn(s),z1=z+1-cs(s);
-                   Real rem=rt(h1*h1+z1*z1)+pad+1.e-6L;
-                   if(rem<1.9999999)top=min(top,s+2*arc(.5L*rem));
-                  }
-                 }
-                 Real D=rt(q),g=D;
-                 if(D-pad>Pi/2+.000001L){
-                   Real r=min(1.L,z/D);
-                   g=max(g,D+loss(r));g=max(g,z+Pi/2-1);
-                 }
-                 bot=max(bot,(g-pad)/1.0000011);
-                 if(bot>top+.00001)return;
-               }
-               if(h<=.009&&bot>2.3)for(int k:{0}){
-                 auto &a=p[k];if(a.n.sq()<.5)continue;V d=(c-a.p)*(1/R);
-                 if(d.sq()<16.)v.push_back({d,a.n,bot});
+             auto finishes=pairs(tail);
+             if(finishes.empty())return 1;
+             for(double z:{.33,.38,.42,.45,.48,.50,.53}){
+               if(z>2*R)continue;
+               double l=.60+sqrt(R*R-(z-R)*(z-R))-.0002;
+               for(int j=-3;j<=17;j++){
+                 double x=.03*j;
+                 auto a=pt({x,-sqrt(l*l-x*x),z});
+                 if(min(a.q,a.a)<10)core.push_back(a);
                }
              }
-             blocked++;
-             if(h<=.009){
-               int m=h>.002?64:180;bool proven=true;
-               Real first=-1;
-               for(int k=0;k<m;k++)if(!turntest(w,v,pad,Pi*(k+.5)/m,Pi*.5/m+1.e-9)){
-                first=Pi*(k+.5)/m;proven=false;break;
-               }
-               if(proven){tangent++;return;}
-               if(h<.00055){
-                 if(miss++<8)cout<<"candidate "<<R<<" "<<x<<" "<<y<<" "<<h<<" "<<first<<endl;
-                 return;
-               }
+             auto starts=pairs(core);
+             if(starts.empty())return 2;
+             bool first=false,last=false;
+             for(double z:{Z,.54,.62,.50,.46,.42,.40})for(double y:{1.1,1.2,1.0,.9,.8,1.15,1.25,1.05,.95,.85})for(int j=0;j<=10;j++){
+               auto m=pt({.13+.03*j,-y,z});
+               if(!arc(m,m))continue;
+               bool a=matches(starts,m),b=matches(finishes,m);
+               if(a&&b)return 0;
+               first|=a;last|=b;
              }
-             for(Real a:{-.5,.5})for(Real b:{-.5,.5})check(x+h*a,y+h*b,h*.5);
+             if(!first)return 3;
+             return last?5:4;
            }
-           void run(){
-            check(1.04,.48,1.60);
-            cout<<"bounds "<<R<<" "<<high<<" "<<cells<<" "<<blocked<<" "<<tangent<<" "<<miss<<endl;
+          };
+          struct Table{
+           int n=0;
+           double xl=9,xh=0,yl=9,yh=0;
+           void add(double x,double y){
+             n++;xl=min(xl,x);xh=max(xh,x);yl=min(yl,y);yh=max(yh,y);
            }
           };
           int main(){
-           B=2.20;tau=.315;arm=.110;d0=.0005;h0=0;
-           for(int j=0;j<12;j++){
-            R=.26599999L+.002L*j;Check g(R+.00200002L);g.run();
+           d0=.0005;
+           for(int k=0;k<=18;k++){
+             R=.254+.002*k;Table v[6];
+             for(int i=0;i<=84;i++)for(int j=0;j<=180;j++){
+               double x=.58+.005*i,y=.3+.005*j;
+               if(hypot(A-x,y)>A-3.97*R/sqrt(3.)||(A-x)*cos(T)+y*sin(T)<1+W)continue;
+               if(hypot(x+.749,y+.722)>8*R)continue;
+               int status=Probe(x,y).run();v[status].add(x,y);
+             }
+             for(int j=0;j<6;j++)if(v[j].n)cout<<"bounds "<<R<<" "<<j<<" "<<v[j].n<<" "<<v[j].xl<<" "<<v[j].xh<<" "<<v[j].yl<<" "<<v[j].yh<<endl;
            }
           }
           ASTRA_LITERAL
@@ -222,7 +180,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-mobile-boundary
+          name: spatial-platform-pairs
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
