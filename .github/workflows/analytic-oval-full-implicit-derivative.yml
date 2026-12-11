@@ -1,0 +1,72 @@
+name: Audit actual implicit derivatives and the same complete material metric
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-full-implicit-derivative-and-independent-registered-cap.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_audit_the_full_implicit_cap_jacobian_and_its_independent_registered_metric.py
+            /topics/visible-flex-new-mechanism/computations/20261211-full-implicit-derivative-and-independent-registered-cap.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py
+            /topics/visible-flex-new-mechanism/scripts/r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring.py
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continuous_time_polar_controls_and_two_spectral_hinges_on_the_moving_analytic_oval.py
+            /topics/visible-flex-new-mechanism/scripts/r940_an_area_potential_and_one_common_profile_solve_the_full_closed_physical_oval_without_longitude_unknowns.py
+            /topics/visible-flex-new-mechanism/scripts/r940_horizontally_convex_sections_with_the_exact_same_moving_oval_waist_and_one_intrinsic_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_common_area_potential_directly_on_the_full_horizontally_convex_moving_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enforce_the_actual_waist_third_area_jet_and_free_the_scalar_time_coefficients.py
+            /topics/visible-flex-new-mechanism/scripts/r940_implicit_area_and_total_mean_curvature_constraints_on_the_actual_horizontal_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_transport_the_actual_correction_fields_with_the_spline_knots_and_solve_six_fixed_tensor_times.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_the_true_material_fourier_tensor_to_a_global_cubic_family_of_physical_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r940_tie_the_exact_pole_gaussian_jet_to_the_common_area_profile_in_the_actual_full_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_cancel_the_artificial_cubic_area_potential_jet_while_leaving_the_whole_physical_cap_free.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exact_cartesian_area_and_total_mean_curvature_with_two_physical_corrections.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_full_cartesian_area_potential_with_two_implicit_global_invariants.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_whole_cap_metric_from_the_potential_norm_and_actual_gaussian_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_control_the_complete_material_metric_by_the_potential_norm_and_angular_curl.py
+            /topics/visible-flex-new-mechanism/scripts/r940_solve_the_actual_horizontal_cap_with_a_direct_material_angle_curl.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_regular_material_angle_and_price_its_complete_actual_gram_tensor.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_all_three_registered_gram_components_with_the_integrated_actual_angle_jacobian.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Recover the two physical oval controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16498534617/zip" > parent.zip
+          echo 'f6faa549b5576ecfa05e07d964bd3f5e2a2bcea0ebf6e4b233a00ed2429bfc41  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'support-curl-1.npz' > 'annulus/support-curl-1.npz'
+          echo '9d85cb40f006eb4c2bf73e33bad6e724a4acc7d3b11c1b1bd90f8cd41c092855  annulus/support-curl-1.npz' | sha256sum -c -
+      - name: Check full implicit actual Jacobians and independently integrate the physical pole chart
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_audit_the_full_implicit_cap_jacobian_and_its_independent_registered_metric.py' 'topics/visible-flex-new-mechanism/computations/20261211-full-implicit-derivative-and-independent-registered-cap.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: implicit-gram-derivative-audit-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
