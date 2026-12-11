@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2146（A Hasse norm obstruction over the rational numbers for both splitting types）**。对每个充分大的两型素数，原通常 Sha[p] 只要非零，就在固定有理数域上强制一个巨大 Hasse 范数缺陷：惰性下界 c(25/6)^{2(p−1)}、普通下界 c(25/6)^{p−1}，各减 O(p²)。以全有理 Galois 补群共同不动点的正规闭包、任意微小代价的整词扭关系及 Bahturin–Linchenko–Zaicev 和 Zelmanov 两个 Lie 定理证明全部所需关系在全补群不变部分。该缺陷等于一个纯 p 幂次数非正规域的整个范数缺陷，每类可在任意指定的补群提升 Frobenius 共轭类中由一个有理素数表示。在每个实际补群 Frobenius 共轭类中，所有 Hasse 范数缺陷类精确等分布；任意有限组不同原素数的支配域在 CM 域上线性无交，给出单一非正规纯互素次数合成域上的直积与精确乘积密度。[完整证明](results/R2146-a-hasse-norm-obstruction-over-the-rational-numbers-for-both-splitting-types.md)。
+
 - **R2145（The original ordinary logarithm from one algebraic differential equation on the universal vector extension）**。在固定 E₁ 的普遍向量扩张上，以 h=Dlog C 的代数纤维坐标和 g=D²log C 构造独立于 p 的一阶线性方程 (D+g∂h+h)L=1。其规范纤维原函数在任意单层原始反向挠点的加权迹精确等于整个通常主部的一导，第一层已足够。原圆柱的每阶矩都在同一反向除点域；真实均值由唯一挠提升给出，仅取全局挠坐标的对数已准确到 p^{2s}。证明全普遍扩张上的 CM 迹分布关系，去掉可除角后给同一固定旧零点的延拓差值。[完整证明](results/R2145-the-original-ordinary-logarithm-from-one-algebraic-differential-equation-on-the-universal-vector-extension.md)。
 
 - **R2144（Exponential Hasse norm defects over the fixed CM field at inert study primes）**。原通常 Sha[p] 非零时，惯性首除点域的整个循环 Cartan 不变 Schur 乘子仍有指数级 p 秩，给固定 K=Q(√−3) 上真实 Galois 范数缺陷 ≥c(25/6)^{2(p−1)}−O(p²)；普通处满标量不变部分给次数 p−1 底域上的相应一次指数。两者同样实现为纯 p 幂次数非正规扩张的通常 Hasse 范数缺陷。惯性时任一缺陷类可由指定 Cartan 生成元角内单个实际 CM Hecke 素数值表示。[完整证明](results/R2144-exponential-hasse-norm-defects-over-the-fixed-cm-field-at-inert-study-primes.md)。
