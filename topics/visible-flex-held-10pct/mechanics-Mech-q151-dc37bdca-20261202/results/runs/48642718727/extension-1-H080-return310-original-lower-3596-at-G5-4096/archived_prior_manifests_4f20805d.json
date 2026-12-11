@@ -1,0 +1,8 @@
+{
+  "source_commit": "389998e855c4f37e4685846d674b03cdc32af94f",
+  "retained_current_manifest": "results/runs/48642718727/extension-1-H080-return310-original-lower-3596-at-G5-4096/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 47101,
+  "tracked_directory_before_bytes": 199561664,
+  "registry_sha256": "407e88a0b84660c86aaf1ac75a289f880a7e050d1527267534e72fd3380bb056"
+}
