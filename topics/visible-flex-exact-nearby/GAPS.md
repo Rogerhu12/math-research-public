@@ -253,3 +253,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [任一真实转折圈出发的双向解析稳定性](results/R634-two-way-analytic-stability-from-either-physical-turn.md)另一端输出由传播决定，仍须联立接盘。
 
 [同一真实环带两入射口的整圈副法向逆](results/R634-simultaneous-binormal-inverses-at-both-genuine-incoming-curves.md)仍需真实共用度量实现控制并跨过全部有限失配。
+
+[同一环带同一对正肩上的全阶有限可控性](results/R634-one-physical-body-and-one-pair-of-radial-layers-for-all-finite-angular-tests.md)任意阶的局部满射仍需统一估价及同一整圈零，薄肩的法管也未验收。
