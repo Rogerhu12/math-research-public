@@ -179,3 +179,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-stable-shape-and-pole-derivatives.yml，用于消除极端处残差差分的抵消，同时继续真实物形下降。
 
 - A 在 .github/workflows/ 增加 analytic-oval-zero-penalty-when-geometrically-feasible.yml，用于释放允许的初直径余量并去除几何罚项在可行域的偏置。
+
+- A 在 .github/workflows/ 增加 analytic-oval-area-potential-common-metric.yml，用于保真实两极喷，以标量势的整个协变二阶导与同一W求解全物理盘。
