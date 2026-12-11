@@ -88,7 +88,7 @@ def broad_strip(F,angle,rho,height):
     return primitive(z,S*frame,sig)
 
 
-def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=None,mirror=None):
+def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=None,mirror=None,ruled=None):
     out=Path(out);out.mkdir(parents=True,exist_ok=True);rad=np.linalg.eigvalsh(C)[0]
     if not rad>0:raise ArithmeticError('the initial certified ellipsoid must have positive axes')
     basetimes=np.asarray(win['times']);peaks=np.asarray(win['rows']);food=np.asarray(win['feet'])
@@ -112,7 +112,7 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
         sigs.append(min(1/32,(rad-R)/(24*d)));marked.append(candidates[i])
         if len(centers)>=12:break
     centers=np.asarray(centers);axes=np.asarray(axes);frames=np.asarray(frames);sigs=np.asarray(sigs)
-    if wide is not None:
+    if wide is not None or ruled is not None:
         rim=world(0.,np.c_[np.zeros(128),np.arange(128)/128])[:,0]
         pp=rim[:,:2];edge=np.roll(pp,-1,axis=0)-pp
         sides=(pp[:,0]*edge[:,1]-pp[:,1]*edge[:,0])/np.linalg.norm(edge,axis=1)
@@ -129,9 +129,16 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
         edges=mirror_fields.choose_edges(world,hh,mirror,grid(24,53,.419,hot))
         count=len(edges)-1
         centers=np.zeros((count,3));axes=np.zeros((count,3,2));frames=np.zeros((count,3,3));sigs=np.zeros(count)
+    if ruled is not None:
+        if wide is not None or mirror is not None:raise ValueError('choose one auxiliary surface')
+        from r940_bend_two_complete_material_coordinates_of_the_actual_cap_in_a_protected_cylindrical_strip import PhysicalStrip
+        from weakref import ref
+        ruled_field=PhysicalStrip(world,grid,times,hot,ruled,rho,hh)
+        ruled_cache={}
     n=len(centers);nv=3*n
     if n==0:raise ArithmeticError('no exposed foot lies inside the protected part of the soft cap')
     def complex_basis(z):
+        if ruled is not None:return ruled_field.reference(z)
         if mirror is not None:return mirror_fields.reference_basis(z,hh,mirror,edges)
         if wide is not None:return broad_strip(z,wide,rho,hh)
         return np.concatenate([disk_jets(z,c,a,b,R,s) for c,a,b,s in zip(centers,axes,frames,sigs)],axis=-1)
@@ -167,8 +174,18 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
             for i in range(len(times)-1,0,-1):
                 target[i,k]=ph[ip];ip=routes[i-1][ip]
         return np.unwrap(target,axis=0)
-    angles=training_angles() if mirror is None else mirror_fields.train(world,grid,times,hot,hh,mirror,edges)
+    if ruled is not None:angles=ruled_field.knots
+    elif mirror is not None:angles=mirror_fields.train(world,grid,times,hot,hh,mirror,edges)
+    else:angles=training_angles()
     def fields(z0,t,base):
+        if ruled is not None:
+            key=id(base)
+            if key not in ruled_cache or ruled_cache[key][0]() is not base:
+                for stale in [i for i,(w,_) in ruled_cache.items() if w() is None]:del ruled_cache[stale]
+                ruled_cache[key]=(ref(base),{})
+            cache=ruled_cache[key][1]
+            if t not in cache:cache[t]=base if t==0. else ruled_field.field(z0,t)
+            return cache[t]
         if mirror is not None:return mirror_fields.fields(t,base,times,angles)
         tt=np.array([np.interp(t,times,v) for v in angles.T])
         return (base*np.exp(1j*np.repeat(tt,3))).real
@@ -201,12 +218,12 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
     zero=np.zeros(nv);c=zero.copy();record=[];tested=[];independent=[]
     def save():
         path=out/'actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz';temp=path.with_suffix('.partial.npz')
-        np.savez_compressed(temp,mirror_azimuth=np.array([] if mirror is None else [mirror]),mirror_edges=np.array([]) if mirror is None else edges,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
+        np.savez_compressed(temp,ruled_azimuth=np.array([] if ruled is None else [ruled]),mirror_azimuth=np.array([] if mirror is None else [mirror]),mirror_edges=np.array([]) if mirror is None else edges,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None or ruled is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
             material_sites=np.asarray(marked),initial_hull_origin=O,initial_hull_matrix=C,knots=times,phases=angles,
             tests=np.asarray(tested).reshape(-1,nv))
         temp.replace(path)
         path=out/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json';temp=path.with_suffix('.partial')
-        temp.write_text(json.dumps(dict(mirror_azimuth=mirror,immutable_levels=fiber_report if mirror is not None else None,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
+        temp.write_text(json.dumps(dict(ruled_azimuth=ruled,mirror_azimuth=mirror,immutable_levels=fiber_report if mirror is not None else None,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
     mw,fw=test(work,c);ma,fa=test(audit,c)
     if not fw or not fa:raise ArithmeticError('singular restored world on disk controls')
     peak=np.maximum(mw,ma);save()
@@ -252,7 +269,7 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
                     dx=np.zeros_like(one);dx[0,k,l]=1e-6*(1+np.linalg.norm(one[0,k]))
                     J[k,l]=(price_cyl(one+dx)-price_cyl(one-dx))/(2*dx[0,k,l])
             g=np.einsum('ab,abc->c',J,D[i,:3]);cut(g,3,-price_cyl(one)+g@c)
-        budget=.8 if mirror is not None else .02
+        budget=.8 if mirror is not None or ruled is not None else .02
         for k in range(n):
             vv=np.zeros(nv+nsl);vv[k*3:k*3+3]=1;rows.append(vv);rhs.append(budget)
         ans=linprog(np.r_[np.full(nv,2e-5),1.,1.6,1.4,3.],A_ub=np.asarray(rows),b_ub=rhs,
@@ -343,3 +360,25 @@ def restore_complete_strip(world, files, score):
         phase=np.interp(t,knots,phases)
         return (first if t==0. else world(t,q))+(field*np.exp(1j*phase)).real@coef
     return combined,entry
+
+
+def restore_mirror_bands(world,folder,score):
+    import r940_move_the_entire_fifth_cap_along_shared_material_height_bands_using_its_actual_initial_mirror_chords as bands
+    path=Path(folder)
+    with np.load(path/'actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz') as data:
+        az=float(data['mirror_azimuth'][0]);hh=float(data['waist_top']);edge=data['mirror_edges'].copy()
+        knots=data['knots'].copy();phase=data['phases'].copy()
+        report=json.loads((path/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json').read_text())
+        row=min(report['independent'],key=lambda v:(score(np.array(v['peak'])),v['norm']))
+        name=row['model']
+        if name=='parent':coeff=np.zeros_like(data['controls'])
+        elif name=='accepted':coeff=data['controls'].copy()
+        elif name.startswith('tested-'):coeff=data['tests'][int(name.split('-')[1])].copy()
+        else:raise ValueError(name)
+    if abs(np.linalg.norm(coeff)-row['norm'])>2e-14:raise ArithmeticError('mirror-band coefficients differ')
+    print('PHYSICAL PARENT AFTER THE FULL MIRROR BANDS',name,row['peak'],row['norm'],flush=True)
+    if row['norm']==0:return world
+    def combined(t,q):
+        first=world(0.,q);D=bands.reference_basis(first,hh,az,edge)
+        return (first if t==0. else world(t,q))+bands.fields(t,D,knots,phase)@coeff
+    return combined
