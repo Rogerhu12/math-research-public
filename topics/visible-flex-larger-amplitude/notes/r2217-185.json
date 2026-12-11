@@ -1,0 +1,20 @@
+{
+  "source": {
+    "revision": "0bcfb25d7ceb140a811cb9ac9b8d0cba7d3f8b5e",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "fixed_local.py",
+        "terminator": "PREVIOUS_FIXED",
+        "bytes": 10190,
+        "sha256": "f93dfe84fdcc7a3aa5642bd57e6eec8283fcfb6bc95c6d10408c26f8debd63e3"
+      },
+      {
+        "name": "waist.py",
+        "terminator": "WAIST_WORD",
+        "bytes": 7168,
+        "sha256": "88a2da62a712f14784ecb4b09be19225697d8aa9360c04f20d972c2144bde7d7"
+      }
+    ]
+  }
+}

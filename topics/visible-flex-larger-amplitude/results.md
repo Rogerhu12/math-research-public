@@ -189,3 +189,5 @@
 - [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) The exact R2142 fine movie has initial diameter below 3.30795 and both macro witnesses. All original normal cones retain positive support. Its tube follows if the actual regularity and principal-curvature test pass.
 
 - [R2024](results/R2024-a-fully-clamped-two-boundary-shoot-across-the-balanced-outer-shoulder.md) The retained inner Cauchy frame and the polar cap feed both ends of an actual outer development. Two independent half-time Gram maxima remain near .402.
+
+- [R2217](results/R2217-both-principal-curvatures-on-the-entire-waist-throughout-the-redesigned-motion.md) On the fixed R2142 sphere with its exact Hermite ties, both principal curvatures on the complete waist circle are strictly below 3.022 in absolute value at every time. The interval certificate covers all three time slabs with zero unresolved boxes.
