@@ -277,3 +277,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.507.** [A marked order-twelve replacement with a rigorously nonzero complementary Rankin factor](results/R57-507.md). 对标记三次特征乘亏格特征后取平方根，自张量中仍有唯一 E219。用 Hecke 函数方程、两条积分和整数包围证明额外中心值在 1.84 与 1.88 之间，符号也由积分确定。
 
 - **R57.508.** [Exact ranks over the marked cubic and its Galois closure](results/R57-508.md). 用显式主理想及两个局部条件完成二下降，得 E₁ 在三次域秩二且 Ш[2] 消失。E219 在三次域秩四，在正规闭包秩六，平凡、符号和标准分量的重数全部确定。
+
+- **R57.509.** [Entire usual Sha finite for the complementary cubic factor and its normal-closure packet](results/R57-509.md). 把正中心值分量在实二次域上写成平行权二形式，验证二进超尖点条件后应用 Nekovář 定理 B(b)，得 E₃ 与 E₇₃ 在标记正规闭包 H 上秩零且整个 Ш 有限。再添 √73 后原 E219 在 H 上的通常 Selmer 群对几乎所有 p 各深度不变。
