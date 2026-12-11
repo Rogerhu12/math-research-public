@@ -297,3 +297,5 @@
 - [R2076](results/R2076-a-weak-boundary-flux-for-two-physical-darboux-comparison-heights.md) rewrites exact shoulder traction using only the cap's scalar conormal, with no derivative of that unknown. Two same-rim physical comparisons give midpoint sampled conormal half-width .0006162 and a sampled selected-load envelope below .98459.
 
 - [R2080](results/R2080-exact-selection-of-the-repeated-repaired-midpoint-and-the-two-adjacent-cap-slabs.md) identifies the independent midpoint discrepancy in twenty Fourier coefficients and verifies the actual first-copy R2052 height across both affected slabs. The full-time exact cap theorem now applies to the explicit R2052 trajectory.
+
+- [R2269](results/R2269-the-three-spectral-fields-improve-the-contact-phase-but-lose-the-inter-node-maximum.md) Refitting three spectral coefficients reduces the held $5/256$ error to 1.496764 ppb but raises the 1,734-time maximum from 1.679155 to 1.785153 ppb between fitting knots.
