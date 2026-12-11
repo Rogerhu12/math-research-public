@@ -119,3 +119,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.656.** [A Gaussian lift by a multiplicative Hecke norm of two holomorphic weight-one forms](results/R57-656.md). 原双极帧的每个角读数可由两个全纯权一形式的乘法Hecke范数一阶项提升到Q(i)。分母范数恰为−pH(R)^(p+1)，每条循环子群单独给同一约化。每个固定标记有统一有限分母。原137整座塔的权零商在反配对分支必有尖点极。
 
 - **R57.657.** [The largest cusp poles in both towers recover the entire original ordinary series](results/R57-657.md). 两行权零商在每个充分深层的指定尖点族都有精确Q^(−1/2)极，主系数在选侧域和导子单位根之上仍至少有φ(l^k)个共轭。其本原傅里叶和除去显式非零因子即原普通Mellin级数的取值。
+
+- **R57.658.** [The two primitive cusp spectra have a quotient of full wild degree](results/R57-658.md). 原两行本原尖点傅里叶系数之比在所有充分深层生成完整野分圆层。任一非零标量对在该层至多消去l−1个所取角色。两座塔的完整原窗不论怎样线性组合，只要最高层未全去掉就保留最大尖点极。
