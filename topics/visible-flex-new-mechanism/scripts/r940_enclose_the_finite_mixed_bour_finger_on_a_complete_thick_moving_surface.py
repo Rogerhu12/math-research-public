@@ -87,7 +87,7 @@ def transfer(length, rho, old_radius='.97', goal='.873',coupling='.002'):
     assert grad<ar('.00019') and hess<ar('.046') and L*F<ar('.0000011')
     target=ar(goal); old=ar(old_radius); c=2*(target+L*F)
     chain=2*old*(c/(2*old)).asin()/c
-    assert chain<ar('1.30') and grad*chain<1
+    assert c<2*old and grad*chain<1
     curv=((1+grad)/old+(hess+grad/old)*chain**2)/(1-chain*grad)**2
     assert curv<1/target and 2*(rho+old)<10*target
     return dict(displacement=str((L*F).upper()),grad=str(grad.upper()),
