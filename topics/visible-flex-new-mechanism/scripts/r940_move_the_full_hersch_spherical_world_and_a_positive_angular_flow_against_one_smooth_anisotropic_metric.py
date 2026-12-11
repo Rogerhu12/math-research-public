@@ -190,7 +190,8 @@ def main():
         amps=np.array([core.smooth_motion(X,Y,w,s)[0] for w,s in zip(weights,(1,-1))])
         return diam,amps,dest
     def audit(P,C,beta,anis):
-        n=joint.sphere(cfg['audit'])[0]@Rotation.from_rotvec([.023,.079,-.045]).as_matrix()
+        vector=[.101,-.047,.083] if global_update else [.023,.079,-.045]
+        n=joint.sphere(cfg['audit'])[0]@Rotation.from_rotvec(vector).as_matrix()
         fr=core.frames(n); rows=[]
         for t in np.linspace(0,1,cfg['audit_times']):
             w=clock(t); sc=section(w@P)
