@@ -16,15 +16,9 @@
 
 ## B global　卷盘与完整外壳
 
-[势范数与有符号旋度积分直接控制完整重配Gram](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)：给定实际Φ、W及腰钟，沿径积分一形式并保真实边界余，固定靶谱为显式2×2矩阵的倒数。含正Jac、全盘单叶、极点修正及其双分量导数；现有离散物仍需逐物定价。
+[双矩滚球及真实补面](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：原球严格整管、双宏与像差，同材两标绕路排误≤.01989348。保持原两标时新初像须改>.0084，两端同材均容移动仍至少一端>.0068。[Bonnet负盘](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md)可与两总矩及正负Gauss质量同付，小片不能消全壳捷径。
 
-[同一双矩滚球的真绕回捷径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-shortcut-on-this-very-same-closed-sphere-excludes-one-ppm)：初两硬标真路<7.332616307、末弦>7.479967877，固定两标任g误>.01989348896。1ppm需压末弦/增长初物路共>.14734。原整管双宏、δE、活动等距鞍局部均有效；小手术不能补。
-
-[开口卷盘恢复双号材料幅度](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#one-opened-return-recovers-both-material-bounds-on-the-finite-cover)。改36弯率、两端、末云轴和偏移后，25相最佳两签3.14270/3.02236，门2.892，十标绕路余.07429。整三维补面路径、全时暴露与固定g各须在此物上核。
-
-[旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。
-
-[反向闭球全管与双号](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)仍成立。[真实面积根](results/R940-the-true-reverse-roll-area-parameters-separate-total-mean-curvature-and-a-strict-curvature-maximum-rules-out-frozen-refinement.md)上裸凸端面总平均曲率差 >2.06827530。[平领凹岛的内蕴填回](results/R940-any-isometry-of-two-convex-spheres-with-isolated-zero-total-curvature-islands-descends-to-the-true-convex-fillings.md)严排两端任意配准的精确等距及冻结趋零；没有从该门推出一次1 ppm数值。下一实物须把负曲率直接接入正帽，或改变凸填回假设。 [历史及现有开口](https://github.com/Rogerhu12/math-research-public/blob/d4405248f334aeec9b6a5ea80013bd66c8b87720/topics/visible-flex-new-mechanism/HANDOFF.md)。
+新.985开口卷盘25相两签3.14270/3.02236，门2.892。45对×20整壳截面未见跨相捷径，初次只转移标中心的真实射线末谱上偏22.818，12/58足未收敛。新物独付全时管/暴露与共同g。现有[完整Gram旋度原函数](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)直接用于正则盘：腰通量误差与有符号curl径积分给重配谱倒数和全图条件。[较早各路线](https://github.com/Rogerhu12/math-research-public/blob/2dfe6808fb5ac3add00764ce05928551585ddc68/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
