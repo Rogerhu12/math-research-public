@@ -1,28 +1,8 @@
 # Serre 一致性的全局剩余缺口
 
-**R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order**（已证明）：[完整证明](results/R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order.md)。B2 的每个真实三次细块在所有允许 p、全部高度和两种 v₃u 情况下都位于 A₁ 的无挠三进形式群，并且 Kummer 值非零。因此每块无限阶，3∥p+1 时至少一条指定有理 Mordell 特征迹无限阶，全部旧整高度例外和挠点候选已消去。
+[**R2119-exact-rational-thirds-of-the-two-actual-cubic-hecke-traces**](results/R2119-exact-rational-thirds-of-the-two-actual-cubic-hecke-traces.md) 已证明。B2 且 3∥p+1 时，两条真实三次特征迹在指定有理 Mordell 曲线上均为 6 倍点。各自唯一的三进形式群三分之一点为有理偶点，并精确相加等于原细块。这给同一个原轨道实现的两条对角三次及确定的下降类乘积。
 
-尚须排除这些由同一原 E 实现的无限阶点与同时二三下降。B2 原曲线并未因辅助点无限阶而排除，变化 Mordell 系数和实际域仍需统一约束。
-
-**R2119-two-actual-kummer-detections-share-an-eisenstein-newform**（已证明）：[完整证明](results/R2119-two-actual-kummer-detections-share-an-eisenstein-newform.md)。完整二标记 Jacobian 满足 J(Q₂)[m]=F_pD。细三级覆盖的分量群 p 部至多阶 p，主极化及局部 Tate 对偶迫 D 落在每个 Hecke 二分的一侧。因此两组已排挠的非零实际 D 检测共享基本新形式。变量复三次域唯一二进位且 p 不除类数时，整原点与同域 CM 除子现已落在同一标准秩一商。
-
-尚须在共同商上控制饱和系数及原点、CM 点的局部对数。变化 p-类群、其他二进分裂型与不同辅助水平仍须处理，不能由两两相交推出任意多见证共同支撑。
-
-**R2119-no-eisenstein-constituent-at-the-single-nonsplit-normalizer-level**（已证明）：[完整证明](results/R2119-no-eisenstein-constituent-at-the-single-nonsplit-normalizer-level.md)。对 p≥7，X_ns⁺(p) 的全部特征零组成均无模 p 的 1⊕χ_p Eisenstein 系统。主系列的正规化子反射迫 χ(−1)=1，连同尖点型的温和好化及常核下降，使假设的有理 p 挠与零 Selmer 群矛盾。因此整个二旧 Tate 模的相应局部化为零。
-
-该结论排除了二旧部分，尚须由完整主极化 Jacobian 的二进分量群连接两条实际检测的共同新形式。
-
-**R2119-local-restrictions-on-a-torsion-ternary-block-in-the-second-aligned-family**（已证明）：[完整证明](results/R2119-local-restrictions-on-a-torsion-ternary-block-in-the-second-aligned-family.md)。B2 且 v₃u=0 时，对所有充分大 p，真实三次块挠点强制 J 整、3∥p+1、v_pJ>0、v_pJ≡(p+1)/3 mod3 及 u/8≡5或7 mod12。特别是 9∣p+1 或 3∣v_pJ 的整个高度范围均已证明每块无限阶。
-
-剩余必要条件仍可能同时满足。辅助 Mordell 点无限阶尚未排除原异常曲线，v₃u=1 也须继续处理。
-
-**R2119-an-absolute-exponent-bound-for-the-original-binary-unit**（已证明）：[完整证明](results/R2119-an-absolute-exponent-bound-for-the-original-binary-unit.md)。实际复三次二挠域只有一个二进位且 J 整时，原模单位 t 是 ε^m，指数 m 有绝对有效界，且 h(J)=|m|R_F+O(1)。因此指定原点标准除子的 p-Kummer 值对所有充分大 p 非零，不需类数假设。还得到 h_F h(J)≪√|D_F|log²(2|D_F|)。
-
-变化的 p-类群与整原点、CM 除子的共同特征零支撑仍须处理。单位代表的高度尚不能替代所需的标准高度或全部局部深度。
-
-**R2119-a-cm-divisor-detected-by-the-fundamental-unit-of-a-variable-cubic-field**（已证明）：[完整证明](results/R2119-a-cm-divisor-detected-by-the-fundamental-unit-of-a-variable-cubic-field.md)。对任意复三次域且仅一二进位，用最小环类导子的 CM 二同源轨道构造原始 D 配对等于基本单位的 ±12 e w_c h_F 次幂，e 与 p 互素，无须环类迹次数与 p 互素
-
-类群项为零时选得一个确有 CM 标准秩一的基本 Eisenstein 商，非整原点在该商非零；整原点仍有同商支撑问题，比较标量和全部极点深度尚无统一上界
+尚须用全局条件排除这两条三次覆盖的同时实际有理点。局部可解、辅助正秩及各自下降非零均不足以排除原 B2 曲线，高三幂与其他全局分支也仍在。
 
 ## 完成标准与量词
 
@@ -62,7 +42,7 @@ $$
 $$
 它缩小了小判别式范围，仍允许判别式、三次缺陷与高度共同增长。整 $J$ 必须保留 $p$ 自身的三次缺陷。
 
-B1、B2 的明确 Mordell 点和同时下降必须由同一个原点实现。[三进形式群定理](results/R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order.md)已在 B2 的全部 p、全部高度和两种三进情形证明每个真实三次细块无限阶，消去了全部旧高度及挠点例外。仍须排除这些实际无限阶点的同时下降。辅助曲线正秩、局部范数可解或扩域中新标准分量都未排除原点。增加固定辅助素所见的秩增长也可发生在普通非 CM 同源轨道中。
+B1、B2 的明确 Mordell 点和同时下降必须由同一个原点实现。[三进形式群定理](results/R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order.md)已在 B2 的全部 p、全部高度和两种三进情形证明每个真实三次细块无限阶，消去了全部旧高度及挠点例外。当 $3\parallel p+1$ 时，[实际三分之一点定理](results/R2119-exact-rational-thirds-of-the-two-actual-cubic-hecke-traces.md)已把每个细块精确分成两条指定有理扭曲上的形式群偶点，并给出这同一对点实现的对角三次及下降类乘积。仍须排除这些实际无限阶点的同时下降。辅助曲线正秩、局部范数可解或扩域中新标准分量都未排除原点。增加固定辅助素所见的秩增长也可发生在普通非 CM 同源轨道中。
 
 当前缺口尚未归结为已知可证明的统一存在性命题。所需结论仍必须覆盖所有允许的实际 Cartan 域与单个任大异常素数。
 
