@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1951（A common integral marked moment for a power-sized product of study primes at the same split conductor）**。同一完整标记二次矩在正比例分裂导子处同时承受指数为 δ(b−a) 以下的研究素数乘积。另有正比例导子含 p>X^{3/5} 的真 Frobenius 传递一次商；固定参考在两取向和所有研究位均为单位。[完整证明](results/R1951-a-common-integral-marked-moment-for-a-power-sized-product-of-study-primes-at-the-same-split-conductor.md)。
+
 - **R1950（The linear two-auxiliary deformation and its exact inertia operator）**。构造以真实双商点 Y_{U,W} 为输入、各行各列归一的 V 值一阶变形，故原两辅对数表不需要二阶全局提升。精确 q 惯性在实际上同调读出 r 邻点线性角算子 M_r(x)=Φ_r([(q+1)/p]Y_W(x^q))，并给相应必要迹正交。直接两单辅变形乘积为 V⊗V 值二次 Kummer 量，与原表不同，不能改写为 C_qC_r 付款。[完整证明](results/R1950-the-linear-two-auxiliary-deformation-and-its-exact-inertia-operator.md)。
 
 - **R1949（The reflection types of every primitive Selmer divisor and the four ordinary Gross moments of the curve of conductor 389）**。原始反圆范数核的每个初等因子按反射分号，得导子389固定秩二曲线在许可虚二次域的Gross周期估值不小于两个通常残Selmer维数之较大者。首层二次矩为单位即消掉原通常p主部，任一有限层二次矩在该层精度非零即证整通常p主部有限。[完整证明](results/R1949-the-reflection-types-of-every-primitive-selmer-divisor-and-the-four-ordinary-gross-moments-of-the-curve-of-conductor-389.md)。
