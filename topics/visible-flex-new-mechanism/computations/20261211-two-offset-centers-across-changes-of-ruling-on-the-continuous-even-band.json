@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "id": 16470924962,
+      "zip": "9682db7521268853bc0403da93a6345f554af388828ea344e4c704d4764dcdd3",
+      "sha": "7a0ff8592946a376f90b923d4cfbe8eabe03910d568466e55a95d4033fef491a",
+      "input": "annulus/family.json"
+    }
+  ],
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_four_midpoint_conditions_and_the_whole_moving_jet_of_the_one_free_lid.cjs",
+    "topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_flat_material_strip_around_the_scaled_moving_roll_by_changing_rulings.cjs",
+    "topics/visible-flex-new-mechanism/scripts/r940_physical_repair_of_the_four_normal_ball_gaps_on_a_closed_material_ribbon.cjs",
+    "topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_four_equation_rolling_family_on_the_entire_time_interval.cjs"
+  ],
+  "time": 9,
+  "maxD": 4
+}
