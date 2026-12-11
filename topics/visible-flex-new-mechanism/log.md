@@ -230,3 +230,5 @@
 - [正帽上真负鞍与双矩闭合](results/R940-a-saddle-on-the-axial-support-of-the-rolling-core-joins-two-pi-of-positive-curvature-and-admits-a-two-moment-closure.md) 以连续幅值精确固定其负Gauss质量，合法平行/缩放同时保此质量、面积、总H。17相真实回钟有限模型两号3.52419/3.46763，整时真实参数与共同g仍欠。
 
 - A [实盖经度消元](notes/R940-the-attained-physical-cap-after-eliminating-each-material-longitude.md) 真空间三段继续后共同Gram仍.047463、焦值1.04641；保留末形，不重复冻结实物的同一次求解。
+
+- A [整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
