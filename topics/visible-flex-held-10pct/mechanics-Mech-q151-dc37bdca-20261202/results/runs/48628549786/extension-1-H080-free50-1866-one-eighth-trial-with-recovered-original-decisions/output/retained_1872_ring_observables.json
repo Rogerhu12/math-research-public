@@ -1,0 +1,33 @@
+{
+  "x": "11712443c65a030050e2f02c737c054fe086c36857787854bc8c3a12804adf39",
+  "retained_rows": "4ae8bb84adee4fe04dd1fa904c2934d1765e427843aefb42cf072d2c45cbe61b",
+  "difference_by_row": [
+    0.0,
+    0.0
+  ],
+  "native_new_rows": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "direct_new_rows": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "joined": "2564a18aa9d020027434865bdc045e9b754f66568c26f2f343ebf45e439e0a8d"
+}
