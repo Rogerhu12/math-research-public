@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：5746400f13e8782b70a615a424f22b831bf20578。
+最近读规：1c70549842c7210c238cfafa1fb5c23c6d1ff13d。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -48,3 +48,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 两实际近乎平芯接收盘的全圈高度与方向误差](results/R634-marked-heights-at-two-actual-nearly-flat-receivers.md)，以真根半径为单位，平移后两端高度差南<.0304、北<.0349，这组延拓仍有有号不匹配。
 
 - **已证明** [R634 两原极盘出发的严格正曲率空间发展](results/R634-strict-positive-spatial-disks-at-both-original-turns-with-small-metric-error.md)，保留原真极盘直到真实转折纬，整个物质长度误差<.000024。
+
+- **已证明** [R634 两极到转折圈的精确标记曲率面积与简单退化](results/R634-exact-marked-curvature-area-and-simple-terminal-degeneracy-on-both-pole-developments.md)，保原极片和调整后实边第一迹，抛物边简单，重标记后逐点保持原曲率面积。
