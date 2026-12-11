@@ -1,0 +1,130 @@
+"""Conjugate a complete transverse spline shear by an exact, globally invertible curved spatial chart."""
+import numpy as np
+from flint import arb
+import three_full_ambient_shear_jets as original
+from signed_directed_quaternion_support import quadratic
+op,win,Distribution=original.op,original.win,original.Distribution
+frames=original.frames
+GAMMA=.75
+
+def profile(x,gamma=GAMMA):
+    z=1+x*x
+    return (gamma*x*x/z,2*gamma*x/z**2,2*gamma*(1-3*x*x)/z**3,
+            -24*gamma*x*(1-x*x)/z**4)
+
+def chart(X,T,axis,sign):
+    f,g,_,_=profile(X@axis[0],sign*GAMMA)
+    return X+f[...,None]*axis[2],T+(T@axis[0])[...,None]*g[...,None,None]*axis[2]
+
+def chart_jets(F,axis,sign):
+    q=F@axis[0];f,g,h,_=profile(q[:,0],sign*GAMMA)
+    Z=F.copy();Z[:,0]+=f[:,None]*axis[2];Z[:,1:3]+=(q[:,1:3]*g[:,None])[...,None]*axis[2]
+    Z[:,3:]+=(q[:,3:]*g[:,None]+h[:,None]*q[:,[1,1,2]]*q[:,[1,2,2]])[...,None]*axis[2]
+    return Z
+
+def move(X,T,axes,coef):
+    for a,c in zip(axes,coef):
+        X,T=chart(X,T,a,1);X,T=original.move(X,T,[a],[c]);X,T=chart(X,T,a,-1)
+    return X,T
+
+def jets(F,axes,coef):
+    for a,c in zip(axes,coef):
+        F=chart_jets(win.jets(chart_jets(F,a,1),a,c),a,-1)
+    return F
+
+def tangent_columns(X,T,a):
+    z=X@a[0];zx=T@a[0]
+    f,df,ddf,_=profile(z);xp,tp=chart(X,T,a,1)
+    B=op.basis(xp,a[1:],1);b=B[...,0,:]
+    db=(tp@a[1:].T)@B[...,1:3,:]
+    normal=a[0]-df[...,None]*a[2]
+    columns=db[...,None]*normal[...,None,None,:]-zx[...,None,None]*b[...,None,:,None]*ddf[...,None,None,None]*a[2]
+    return b[...,None]*normal[...,None,:],columns
+
+def dual_rows(X,T,axes,top):
+    e,V=np.linalg.eigh(T@T.swapaxes(-1,-2));out=[]
+    for j,side in ((0,-1),(1,1)):
+        y=side*(e[:,j]-1);i=np.argsort(y)[-min(len(y),top):]
+        v=V[i,:,j];u=np.einsum('pi,pia->pa',v,T[i])
+        cols=[]
+        for a in axes:
+            _,d=tangent_columns(X[i],T[i],a);cols.append(2*side*np.einsum('pa,pi,pika->pk',u,v,d))
+        out.append((np.hstack(cols),y[i],0))
+    return out,[1-e[:,0].min(),e[:,1].max()-1]
+
+def actual_laws(X,T,axes,derivative):
+    d=Distribution(T);h=d.p;H=h.H;s=np.sqrt(np.linalg.det(H))
+    vals=np.array([np.log(H[0,0]/s),H[0,1]/s,d.affinity])
+    if not derivative:return vals
+    B=d.world_gradient([-1.],[.5]).reshape(T.shape)
+    lines=[]
+    for a in axes:
+        _,dc=tangent_columns(X,T,a)
+        cross=np.einsum('...ika,...ja->k...ij',dc,T);dg=cross+cross.swapaxes(-1,-2)
+        trace=np.einsum('k...ij,...ji->k...',dg,h.inverse)
+        dC=.5*trace[...,None,None]*h.C-h.density[...,None,None]*(h.inverse@dg@h.inverse)
+        dH=(h.D.swapaxes(-1,-2)@dC@h.D).mean(axis=(1,2))
+        half=.5*np.trace(np.linalg.inv(H)@dH,axis1=-2,axis2=-1)
+        affinity=np.einsum('pia,pika->k',B.reshape(-1,2,3),dc.reshape(-1,2,op.DIM,3),optimize=True)/np.prod(T.shape[:2])
+        lines.append(np.stack((dH[:,0,0]/H[0,0]-half,(dH[:,0,1]-H[0,1]*half)/s,affinity)))
+    return vals,np.hstack(lines)
+
+def acceleration(x,T,H,v,a):
+    w=v@T;hh=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])@H
+    z=x@a[0];_,df,ddf,dddf=profile(z);xv=w@a[0];xvv=hh@a[0]
+    xp=x+profile(z)[0]*a[2];wp=w+df*xv*a[2];hp=hh+(df*xvv+ddf*xv*xv)*a[2]
+    B=op.basis(xp,a[1:],2);dz=wp@a[1:].T;ddz=hp@a[1:].T
+    bv=dz@B[1:3];bvv=ddz@B[1:3]+np.array([dz[0]**2,2*dz[0]*dz[1],dz[1]**2])@B[3:]
+    return bvv[:,None]*(a[0]-df*a[2])-(2*ddf*xv*bv+(dddf*xv*xv+ddf*xvv)*B[0])[:,None]*a[2]
+
+def geometry(F,scale,rad,axes):
+    X,T,H=F[:,0],F[:,1:3],F[:,3:];n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1,keepdims=True)
+    eig,feet=op.exposed_geometry(F,count=5)
+    cut=[]
+    for i,v,j in [(i,v,None) for i,v in eig]+[(i,None,j) for i,j in feet]:
+        if j is None:
+            w=v@T[i];ch=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])@H[i];s=rad/scale
+        else:w=X[j]-X[i];ch=w;s=2*rad/scale
+        den=w@w;nch=n[i]@ch;z=s*nch/den
+        coords=np.linalg.solve(T[i]@T[i].T,T[i]@ch)
+        cols=[]
+        for a in axes:
+            pt,dp=tangent_columns(X[i],T[i],a)
+            if j is None:
+                dc=acceleration(X[i],T[i],H[i],v,a);dw=np.einsum('i,ika->ka',v,dp)
+            else:dc=tangent_columns(X[j],T[j],a)[0]-pt;dw=dc
+            cols.append(s*(dc@n[i]-np.einsum('i,ika,a->k',coords,dp,n[i]))/den-z*2*(dw@w)/den)
+        A=np.concatenate(cols)[None]
+        for sign in (-1,1):cut.append((sign*A,np.array([sign*z-1]),None))
+    return cut
+
+def directed_point(x,c,den,fr):
+    A,k=fr;E=np.array([[arb(int(j))/int(k) for j in v] for v in A],object)
+    def apply(z,s):
+        y=z@E[0];return z+s*(arb(3)/4)*y*y/(1+y*y)*E[2]
+    return apply(win.directed_point(apply(np.asarray(x,object),1),c,den,fr),-1)
+
+def directed_endpoint(d,cap,marks,chord,frs,c,den):
+    # The chart profile has global slope 9*sqrt(3)/32 < 1/2.
+    # The induced displacement in the third coordinate has magnitude <= |u|/2.
+    cap=arb(cap)
+    for C in c[0]:
+        ran=max(0,int(C.max()))-min(0,int(C.min()))
+        mag=max(abs(int(C.min())),abs(int(C.max())))
+        cap+=(arb(ran)+arb(mag))/den
+    def apply(q,k):
+        for fr,w in zip(frs,c[k]):q=directed_point(q,w,den,fr)
+        return q
+    xy=[[apply(q,k) for q in marks[k]] for k in (0,-1)];sg=[]
+    for rec,s in zip(d.ep['signed'],(1,-1)):
+        ix=[d.labels.index(i) for i in rec['labels']]
+        a,b,h=quadratic([xy[0][i].tolist() for i in ix],[xy[1][i].tolist() for i in ix],
+                        dict(sign=s,labels=list(range(len(ix))),weights=rec['weights']))
+        if not b>0:return dict(valid=False)
+        if h/b<d.sl:val=a+b*d.sl**2-2*h*d.sl
+        elif h/b>d.su:val=a+b*d.su**2-2*h*d.su
+        else:val=a-h*h/b
+        sg.append((val.sqrt()/cap).lower() if val>0 else arb(0))
+    v=apply(chord[1],-1)-apply(chord[0],-1)
+    return dict(valid=bool(min(sg)>arb(3)/10 and (d.sl*(v@v).sqrt()-cap)>0),D=str((d.s0*cap).upper()),signed=list(map(str,sg)),
+                image=str((arb(d.ep['physical_s0'][0])*(d.sl*(v@v).sqrt()-cap)/2).lower()))
