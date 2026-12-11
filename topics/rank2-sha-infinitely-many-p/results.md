@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2051（The directed norm-one product and independence from any fixed list of algebraic units）**。用同一整数旧表构造 $Q_s=\prod_{Na+Nb=s,ab\ne0} b^{w(a,b;\pi)}$，有 $NQ_s=1$ 且 $Q_s^2=Z_s^{12}$ 于所选剩余域，列出各分裂素位的实际模形式系数。固定任意有限非扭代数数表，借紧 Poincaré 提升的满 Heisenberg 交换子与常数 Kummer 独立性，可迫 $Z_s,Z_s^*$ 都为 $p$ 次幂而候选及所有共轭无一为之。反向可迫常数全是 $p^h$ 次幂、真实 $H_s$ 为单位，若该主部有限则真表读数的阶有无界 $p$ 部分。[完整证明](results/R2051-the-directed-norm-one-product-and-independence-from-any-fixed-list-of-algebraic-units.md)。
+
 - **R2050（One fixed integer Brandt table and a product of residue directions detecting every usual primary）**。将 225 与 25 同射线相乘，用主元归一的酉 Brandt 作用及两轴 Fourier 得单张模 $720$ 整数反对称表 $w$，$Z_s=\prod j^{w_s(j)}\in\mathbf F_s^\times$。点、角一阶式给 $\ell_s(Z_s)$ 在活跃及非异常两型的精确值。令 $Z_s^\ast=Z_s^{a_s(A)-\delta_s-\bar\delta_s}$，则每个充分大 $p$ 的通常主部无限时 $p$ 从不整除这些阶，有限时有无界 $p$ 部分。全程任意分裂辅助，权从固定旧格读出。[完整证明](results/R2050-one-fixed-integer-brandt-table-and-a-product-of-residue-directions-detecting-every-usual-primary.md)。
 
 - **R2049（A primitive central value generating the two-dimensional CM division subfield）**。在每个充分大惯素数的所有充分深真奇层，一个原CM中央值的标定六次幂就在K上生成全部旋分与反圆双塔复合域。奇层 n≥(2+ε)p 时，三条原曲线均一致达到完整 p 部分次数 p^(2n−1)；它们的比值确切消去共同反圆特征。[完整证明](results/R2049-a-primitive-central-value-generating-the-two-dimensional-cm-division-subfield.md)。
