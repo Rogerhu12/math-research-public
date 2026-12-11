@@ -204,3 +204,24 @@ When using a fixed regular \(C^2\) chart, its symmetric coordinate endpoints hav
 At an interior point \(p\) of a smooth initial cell with \(K_g(p)>0\), all these exact isometries are smooth on a smaller positive disk by [the positive-curvature interior theorem](R940-regularity-of-an-exact-weak-limit-on-positive-disks-noncharacteristic-negative-annuli-and-their-parabolic-seams.md). Their oriented second forms there have a definite sign. This sign is locally constant as the map varies in the limiting set. Indeed, use the oriented tangent plane at \(p\) of one map as a projection plane. All sufficiently \(C^1\)-close maps are graphs on a common smaller Euclidean disk. Each graph has Hessian of the same definite sign throughout that disk. A uniformly convergent sequence of convex graphs is convex, and a sequence of concave graphs is concave. A strictly convex limiting graph cannot also be concave, and conversely. The common orientation is the material orientation fixed at the rim. Connectedness now forces the initial sign at every such \(p\). This sign refers to the orientation of the surface; the normal need not point vertically at every material point.
 
 The initial spline and analytic pieces have only finitely many seam curves. In each limiting map these curves have a Gauss image of area zero by the \(C^{1,1}\) bound. On the smooth material cells the weak Gauss equation gives \(K_g\) almost everywhere and the Lipschitz Gauss-map area formula applies. Points of zero Jacobian and points where the Gauss map is not differentiable have image of area zero. At almost every slope used by the preceding supporting-plane test, a minimizing point with nonzero Gauss Jacobian has definite second form of the specified orientation. It follows that the same .216462564 upper mass applies to every limiting frame. A uniformly convergent subsequence of the crossing frames would have a point at height at most .02932, contradicting the strictly larger supporting-plane lower mass at that depth. No common modulus of continuity in time is needed. This compactness obstruction supplies no numerical lower bound at a prescribed finite \(\epsilon\).
+
+### A shared normal at a maximum of the material displacement
+
+Fix a comparison translation \(a\). At the first time the maximum of \(|Y(p)-X(p)-a|\) over the whole closed material surface reaches some \(b>0\), let \(p\) be a maximizing material point and \(e=(Y(p)-X(p)-a)/b\). Its material differential vanishes, hence \(dY^\top e=dX^\top e=u\) in the same coordinates. If \(\ell G_X\preceq G_Y\preceq hG_X\), set \(s=|e\cdot N_X|^2\). The oriented unit normals, with either choice of sign, satisfy
+\[
+ \max\{0,1-(1-s)/\ell\}\le |e\cdot N_Y|^2
+ \le\min\{1,1-(1-s)/h\}.
+\]
+Indeed \(u^\top G_X^{-1}u=1-s\) and \(u^\top G_Y^{-1}u=1-|e\cdot N_Y|^2\). If both positions are compared to a third material metric at error \(\epsilon\), the factors are \(\ell=(1-\epsilon)/(1+\epsilon)\), \(h=1/\ell\).
+
+At that actual extremum all fixed hard feet \(A_j\) must admit *one* unit vector \(n=N_Y(p)\) satisfying \(|n\cdot d_j|\le |d_j|^2/(2r)\), where \(d_j=X(p)+a+be-A_j\). Additional feet are allowed whenever the same pointwise relation to \(Y(p)\) is known, for example its antipodal image in a registered centrally inverted pair. For any real coefficients \(\alpha_j\),
+\[
+ |e\cdot n|\le \left|e-\sum_j\alpha_jd_j\right|
+        +\sum_j|\alpha_j|\,|d_j|^2/(2r).
+\]
+Thus a single set of coefficients can exclude a full direction box. If the direction box is within \(\delta_e\) of \(\bar e\) and every true \(d_j\) is within \(b_j\) of \(\bar d_j\), the right side is at most
+\[
+ \left|\bar e-\sum_j\alpha_j\bar d_j\right|+\delta_e+
+ \sum_j|\alpha_j|\left[b_j+\frac{(|\bar d_j|+b_j)^2}{2r}\right].
+\]
+One must enclose the initial normal and initial position at the actual maximum. An isolated stored vertex attaining its own displacement threshold need not have a stationary material derivative. For a projected triangular face one may take the nearest of its three vertices as in the covering proof. Its Euclidean distance from \(X(p)\) is at most \(\mu+t_{\max}\). The corresponding intrinsic arc and initial normal change are bounded using the old reach. These errors enter the lower normal bound and \(b_j\) before testing a direction box. The existing vertex-only first-crossing computations use the original position inequalities.
