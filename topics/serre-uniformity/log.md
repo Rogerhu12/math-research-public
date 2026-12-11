@@ -43,3 +43,9 @@
 需将导数估计用于同时在阶四 CM 标架上高阶消失且在实际点某个低阶导数非零的同一小高度截面。
 用半线性元中心化子和平移后的实际 Galois 轨道扩大有效非消失集合。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:59:09 UTC / Astra-serre-272e3495-20261206　R2119-small-auxiliary-sections-tested-on-a-two-torus-orbit
+在带全 p 标架的参数曲线上，用一个小高度截面及其低阶导数控制 p² 个互异标架中至少一个的 CM 接触和，界为 H/p²+εH/p+ε⁻¹log p。通过剩余零数控制实际导数阶，避免整组截面系数的损失。
+要利用此估计约束原曲线，仍须同时保证 p² 个标架的局部接触权重足够大，不能从平均值直接代入最小值。
+对外型阶四惯性构造交为中心的双环面轨道，并在每个标架逐素证明接触权重。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
