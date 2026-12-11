@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal**](results/R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal.md) 已证明。非整 J 且 p≡1 模三时，写分母为 B^{pd}，pd 为所有极点阶的最大公约数。三次域的消尖乘积产生一个类阶 b 的分式理想，实高度 ≪p² log²p log(pd) log B·b/h，h 为三次域类数。若 |J|≥分母，则 d≪p log³p。
+
 - [**R2119-exact-persistence-zero-integral-universal-norms-and-the-divisible-part-of-the-limiting-tate-shafarevich-group**](results/R2119-exact-persistence-zero-integral-universal-norms-and-the-divisible-part-of-the-limiting-tate-shafarevich-group.md) 已证明。对相对密度一的固定接收素数，持久不可除商的主系数恰为全精细秩 r，极限 Sha 的最大可除子群恰是 p 倍子群。所有高度的 Selmer 核限制逆极限经包含同构，经投影为零，故整系数的相容系统为零。某层限制后再提升一次等价于限制后能提升任意有限次。
 
 - [**R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group**](results/R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group.md) 已证明。在全剩余精细 Selmer 正则源上构造单一分式矩阵。在两接收素位同时分裂的行上，它逐层准确给出二次提升配对之差，极限分布有全秩反对称矩阵给出的平移不变性。证明通过有理域上的诱导系数和 Poitou–Tate 对偶修正局部原函数。

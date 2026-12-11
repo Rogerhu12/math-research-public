@@ -357,3 +357,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 仍需把极限模的精确结构转化为对实际异常对的矛盾。
 研究通常 Iwasawa 代数上的秩和 p 主扭结，并与局部限制比较。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:20:30 UTC / Astra-serre-272e3495-20261206　R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal
+非整 J 且 p≡1 模三时，写分母为 B^{pd}，pd 为所有极点阶的最大公约数。三次域的消尖乘积产生一个类阶 b 的分式理想，实高度 ≪p² log²p log(pd) log B·b/h，h 为三次域类数。若 |J|≥分母，则 d≪p log³p。
+需覆盖实高度小、有限极点占主导的分支，并排除单个异常素数。
+研究分式理想的定向、类阶与极点局部单位对同一乘积的限制。
+本次在本地部分克隆核对 README 并逐条推送。
