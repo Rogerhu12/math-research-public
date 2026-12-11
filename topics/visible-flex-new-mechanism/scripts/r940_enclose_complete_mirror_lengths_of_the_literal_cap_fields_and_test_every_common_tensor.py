@@ -77,12 +77,12 @@ def square_integral(q,a,b):
     return sum(x*y*(b**(i+j+1)-a**(i+j+1))/Q(i+j+1)
         for i,x in enumerate(q) for j,y in enumerate(q))
 
-def continuous_lengths(cfg,a,kn,Ns,out):
+def continuous_lengths(cfg,a,kn,Ns,out,endpoint_error=None,reference_lower=None):
     fields=a["restored"];m=cfg["modes"]
     values=[];limits=[];signs=[np.array([Q((-1)**(axis*j)) for j in range(m+1)],dtype=object) for axis in range(2)]
     D0=Q("2.23681")
     assert ball(D0)<ball(str(cfg["height"]))*arb.pi()/2
-    for it in range(16):
+    for it in range(len(fields)-1):
         delta=np.array([Q(float(y))-Q(float(x)) for x,y in zip(fields[it],fields[it+1])],dtype=object)
         delta=delta.reshape(-1,m+1)
         axis_limits=[]
@@ -100,8 +100,8 @@ def continuous_lengths(cfg,a,kn,Ns,out):
             axis_limits.append(upper/(8*D0))
         limits.extend(axis_limits)
         values.append(dict(slab=it,loss_upper=[str(ball(z)) for z in axis_limits]))
-    bound=max(limits)+Q(cfg["directed_endpoint_error"])
-    common_lower=Q("2.25632979916")
+    bound=max(limits)+(Q(cfg["directed_endpoint_error"]) if endpoint_error is None else endpoint_error)
+    common_lower=Q("2.25632979916") if reference_lower is None else reference_lower
     relative=(1+bound/common_lower)**2-1
     result=dict(loss_upper=str(ball(max(limits))),all_time_absolute=str(ball(bound)),
         relative_length_squared=str(ball(relative)),slabs=values)
@@ -117,23 +117,34 @@ def main():
     Ns=[basis(i,kn) for i in range(len(kn)-1)]
     if cfg.get("continuous_only",False):return continuous_lengths(cfg,a,kn,Ns,out)
     result=[];old={};new={};cells=0
-    for name in ["physical","restored"]:
+    repaired=cfg.get("repaired",False)
+    for name in (["restored"] if repaired else ["physical","restored"]):
         data=a[name]
-        clocks=[0,16] if name=="physical" else list(range(17))
+        clocks=[0,16] if name=="physical" else list(range(len(data)))
         for it in clocks:
-            assert a["times"][it]==it/16
+            assert a["times"][it]==it/(len(data)-1)
             vals=[]
             for axis in range(2):
                 length=arb(0);n=0
                 for span,N in enumerate(Ns):
-                    item=span_data(cfg,span,kn,N,data[it],axis,Q(it,16))
+                    item=span_data(cfg,span,kn,N,data[it],axis,Q(it,len(data)-1))
                     y,v=length_segment(item,cfg["subdivisions"])
                     length+=y;n+=v
                 cells+=n
                 assert length>2 and length<3
                 vals.append(length)
             (old if name=="physical" else new)[it]=vals
-            result.append(dict(field=name,sixteenths=it,values=[str(z) for z in vals]))
+            result.append(dict(field=name,clock_index=it,subdivisions=len(data)-1,values=[str(z) for z in vals]))
+    if repaired:
+        max_spread=max(abs(x-new[0][0]).upper() for pair in new.values() for x in pair)
+        assert new[0][0]>ball("2.2641327607") and new[0][0]<ball("2.2641327608")
+        assert max_spread<ball(".00000000001")
+        output=dict(precision=ctx.prec,cells=cells,clocks=result,new_common_spread_upper=str(max_spread))
+        path=out/"directed-mirrors.json";path.write_text(json.dumps(output,indent=2))
+        print("REPAIRED_DIRECTED_MERIDIANS",json.dumps(dict(precision=ctx.prec,cells=cells,
+            first=result[0],last=result[-1],maximum_endpoint_spread=str(max_spread),
+            sha=hashlib.sha256(path.read_bytes()).hexdigest())),flush=True)
+        return continuous_lengths(cfg,a,kn,Ns,out,Q(".00000000001"),Q("2.2641327607"))
     # The terminal shift of a quarter period swaps the two fixed material meridians.
     floors=[]
     for p,q in [(old[0][0],old[16][1]),(old[16][0],old[0][1])]:
