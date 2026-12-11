@@ -184,3 +184,5 @@
 - [R1683](results/R1683-four-far-marks-without-any-assumptions-on-the-intervening-rays.md) uses only four far marks, the two metric radii and meridian length to exclude a radial continuation for apertures up to 3.80 reaches. A bounded-control calculation covers every intervening geodesic and both transverse frame directions.
 
 - [R1685](results/R1685-a-closest-point-obstruction-to-closing-a-moving-annulus-in-any-genus.md) rules out **all** closures of a quarter-turn annulus under explicit entrance bounds, including a one-part-per-million metric error and nonseparating placement in any genus. The closest material labels give a forbidden boundary degree. [Angular measurements](notes/2026-12-10-r1685-contact-intervals.md).
+
+- [R1687](results/R1687-a-real-periodic-equation-for-mixed-travelling-modes-on-rotational-tori.md) removes the helical exception for $U=\max(r_s^2+r r_{ss})\le3$. Every finite angular height or half squared distance then has degree at most one on a twisted torus. This applies to all realizations of the metric of any torus of revolution with convex meridian and the required reach.

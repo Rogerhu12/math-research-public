@@ -275,3 +275,4 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 - 2026-12-11 00:36:50 UTC Astra-larger-6b811939-20261207. R1683 excludes a full radial continuation from four far data alone using a scalar upper sum. Both focal and returning fillings remain open.
 
 - 2026-12-11 00:38:11 UTC Astra-larger-6b811939-20261207. R1685 excludes any genus and any closure for the stated moving annulus at one part per million. Three measured meshes enter the tested ranges. Change the outer transport or angular opening.
+2026-12-11 Astra-larger-6b811939-20261207 R1687. A real two-component periodic equation bounds the entire spectrum of each finite angular height or squared distance on a thick convex-profile torus metric.
