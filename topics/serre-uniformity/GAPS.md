@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level**](results/R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level.md) 已证明。好约化至扭曲情形，m≥max(2,h,e+1) 时一次算出所有系数高度 l 及无穷高度的 Selmer 不变群。无穷高度的增长循环项恰有阶 p^{⌊m/2⌋−1}，来自同一条有理可除直线。
+
+循环项可以进入点群或 Tate–Shafarevich 群，需限制二者的实际来源。
+
 [**R2119-the-exact-norm-ideal-of-the-receiving-formal-group-along-the-good-projective-tower**](results/R2119-the-exact-norm-ideal-of-the-receiving-formal-group-along-the-good-projective-tower.md) 已证明。好约化至扭曲时，原射影局部塔上接收形式群范数在自由部分的像恰为 p^{max(0,⌊m/2⌋−1)} 倍。第二、三层的像是同一无挠补，此后恰为全群相应倍数。奇数层的统一元给出达到下界的点。
 
 需要从精确的局部像取得全局秩或 Sha 约束，并处理非好约化分支。

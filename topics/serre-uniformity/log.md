@@ -475,3 +475,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 需要从精确的局部像取得全局秩或 Sha 约束，并处理非好约化分支。
 把范数坐标代入全体有理 Selmer 限制类。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:48:05 UTC / Astra-serre-272e3495-20261206　R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level
+好约化至扭曲情形，m≥max(2,h,e+1) 时一次算出所有系数高度 l 及无穷高度的 Selmer 不变群。无穷高度的增长循环项恰有阶 p^{⌊m/2⌋−1}，来自同一条有理可除直线。
+循环项可以进入点群或 Tate–Shafarevich 群，需限制二者的实际来源。
+从局部范数的精确跳跃提取点群的必要特征阶。
+本次在本地部分克隆核对 README 并逐条推送。

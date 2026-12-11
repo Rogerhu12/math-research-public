@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：421e28df498c59e2b2e8e391a455356435be91f3。
+最近读过 README 的提交：c8757aad8fd1554c9bc724a1546104e3a4efc608。
 
 ## 近期已证明
+
+- [**R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level**](results/R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level.md) 已证明。好约化至扭曲情形，m≥max(2,h,e+1) 时一次算出所有系数高度 l 及无穷高度的 Selmer 不变群。无穷高度的增长循环项恰有阶 p^{⌊m/2⌋−1}，来自同一条有理可除直线。
 
 - [**R2119-the-exact-norm-ideal-of-the-receiving-formal-group-along-the-good-projective-tower**](results/R2119-the-exact-norm-ideal-of-the-receiving-formal-group-along-the-good-projective-tower.md) 已证明。好约化至扭曲时，原射影局部塔上接收形式群范数在自由部分的像恰为 p^{max(0,⌊m/2⌋−1)} 倍。第二、三层的像是同一无挠补，此后恰为全群相应倍数。奇数层的统一元给出达到下界的点。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count**](results/R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count.md) 已证明。全体充分大 p 的模符号范数纤维在指数 12 已有无额外相位的等变乘积。以稳定群的唯一不动根统一全部对角标架，包含 −1 非平方情形。固定分母计数的充分条件降低为 log N≥Cp^{7/2}(log⁺|J|+log²p)。
 
-- [**R2119-a-finite-pole-count-for-every-large-coefficient-prime-over-the-common-real-cyclotomic-field**](results/R2119-a-finite-pole-count-for-every-large-coefficient-prime-over-the-common-real-cyclotomic-field.md) 已证明。任意充分大异常素数 p，无同余或实际旋转域限制。固定分母 N，若 log N≥Cp^{9/2}(log⁺|J|+log²p)，实际不同 J 至多 (p−2)((p−1)/2)^{ω(N)−1}。用同一实圆分域、至多八项的尖阶关系和同一个非零首系数的共轭范数控制全部极点。
-
 ## 当前缺口和工作文件
 
-需要从精确的局部像取得全局秩或 Sha 约束，并处理非好约化分支。
+循环项可以进入点群或 Tate–Shafarevich 群，需限制二者的实际来源。
 
-把范数坐标代入全体有理 Selmer 限制类。
+从局部范数的精确跳跃提取点群的必要特征阶。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
