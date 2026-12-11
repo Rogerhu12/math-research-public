@@ -8,9 +8,35 @@
 
 ## A root　半转回带与单盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/154eba1ec42400262e5bf19b64db37e3130a098f/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/4e3936cde9a8b7bc0067a7cf627600c9bcefcd57/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
+
+[双弯异心](results/R940-one-common-planar-projection-separates-opposite-centers-across-any-two-successive-cylinders.md) 取两斜率之间绝对值最小的方向抵消母线脚漂移，不需两斜率夹锐角。
+
+[平领相交](results/R940-a-flat-physical-continuation-stops-before-two-prescribed-ruling-families-can-intersect.md) C²已足以使非零平行母线和二形沿平域直线延伸，平柱半宽≤g/|Δq|。
+
+[中相闭球](results/R940-a-complete-thick-midpoint-sphere-on-the-exact-annulus-by-lifting-a-planar-profile.md) 中相有完整C²闭球，reach≥.91，度量显式，宽平领仍需在别相满足相交门。
+
+[三相迫负曲率](results/R940-two-bending-signs-and-a-third-phase-intersection-force-intrinsic-negative-curvature-at-controlled-distance.md) 两相相反弯曲在假设非负K的邻域内强迫平坦，沿收缩三角形延伸至另一相母线相交，不要求先给补域坐标。
+
+[非平真补片](results/R940-the-exact-moving-annulus-has-two-signed-nonflat-wings-with-a-common-warped-metric-and-controlled-normal-balls.md) 两口各接深.36的变螺距实片，精确共用J=1+.008r³及负K，连原环带全时保.92有序球；仍余两条整边。
+
+[扫端曲率级数](results/R940-an-end-of-a-turn-sweeping-a-seam-kills-the-curvature-series-in-a-class-of-radial-extensions.md) 在单侧光滑展开及母线向导数C²匹配类，扫动弯端使公共K沿该段横向全阶消失；不推及一般C²。
+
+[局部共同负K](results/R940-one-analytic-negative-metric-continues-both-signed-cylindrical-data-and-a-straight-gap-over-a-finite-rectangle.md) g=dx²+(1+x²y₊⁴)dy² 可接平口和两号恒斜真弯；给出收敛半径及局部.92球，尚未拼移动弯端。
+
+[有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
+
+[物理整盘主率](notes/2026-12-11-the-principal-curvatures-and-both-spectral-ends-in-the-complete-free-rolling-disk.md) 五相整盘独网谱.36213、焦1.627，面积不再近零但初相真弦>11.15，另四相谱.65832。
+
+[全时异侧球心](results/R940-both-translated-sheets-of-the-exact-moving-annulus-are-separated-and-bound-the-initial-diameter.md) 全环正负.92球心距≥1.84；任何保初环达管闭补D₀>8.726，原始环带自身初径<8.26。
+
+[三相实负窗](results/R940-any-exact-extension-of-the-twenty-one-unit-roll-needs-negative-curvature-within-point-zero-zero-two-two-five-of-each-rim.md) 任精确共用补面在两口各距.00225内要有负K，中相闭球的平领不能沿用。
 
 [非平口整盘](notes/2026-12-11-coupling-the-helicoidal-front-and-the-opposite-centers-to-the-full-rolling-disk.md) 五相初弦9.2195，独网谱.87922、焦1.4106、另四相谱.71583；固定中心外罩连环材也装不进，改直接优化直径。
+
+[三时窗真补片](results/R940-a-true-common-negative-metric-goes-past-the-crossing-height-with-global-balls-in-three-time-windows.md) 共同负K真补到.002230，越过实相交点；三正长时窗整带与两片双序法球.8979，仍须越过扫端。
+
+[坡波真双盘](notes/2026-12-11-new-spatial-waist-harmonics-and-the-shape-of-both-physical-disks-at-fixed-horizontal-projection.md) 双盖独谱.057160/.055648，主焦1.025723/1.008826，北焦峰已到极区；仍保扫迹和腰标。
 
 ## B global　卷盘与完整外壳
 
