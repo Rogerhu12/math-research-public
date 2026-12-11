@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-last-two-critical-powers-for-the-third-additive-sphere**](results/R2119-the-last-two-critical-powers-for-the-third-additive-sphere.md) 已证明。非循环第二层上第三球的最后临界层完全确定。写 d=n−j，Δ=T^p，则 ΔT^(d−2) 全有限，前一商的充要条件是第 1 至 j+1 号矩为零。中、大横跳时全部有限维数恰为 n(p²−p−d+2)+1。小跳更早的项只允许窄的傅里叶频带。
+
+小跳必须追踪临界商以下的项，单靠首个微分和主项矩不能决定所有低次幂。 用商积坐标与 CM 提升比较，计算小跳中不变导数的下一项及全部实际有限方向。
+
 [**R2119-a-compulsory-split-prime-on-the-direct-support-from-the-central-character-of-the-other-third**](results/R2119-a-compulsory-split-prime-on-the-direct-support-from-the-central-character-of-the-other-third.md) 已证明。整 B2 奇纯三次单位线、3 恰除 p+1 时，另一条实际三分之一点的 Kummer 特征仅能在正向分裂支撑分歧，二和 p 处为零。3 整除 c 时在三处的 Frobenius 值为 −a_p−m，若非零则正向分裂支撑上 3 的三次剩余向量不在 2 和 p 的张成内。
 
 该必要条件允许较大的正向支撑且有特征值为零的例外，需要以反向支撑进一步约束同一特征。 用固定六次域中 p 的范数生成元求全部惰性反向素数的字符值，并检验联合线性条件。
