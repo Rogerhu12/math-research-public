@@ -273,3 +273,5 @@
 - [R2273](results/R2273-uniform-ambient-strains-preserve-the-fourth-level-tube-and-reduce-to-three-coefficients.md) Continuous ambient squared stretches within 96 ppb preserve all whole-time geometric gates and the sub-ppm Gram bound; the full-domain minimization over affine changes reduces to three linear coefficients.
 
 - [R2277](results/R2277-a-quantitative-reach-budget-for-arbitrary-spatial-perturbations-of-the-fourth-level-sphere.md) The fourth-level sphere admits explicit uniform displacement and first and second covariant derivative budgets preserving whole-time reach and all three metric inequalities for arbitrary material perturbations.
+
+- [R2166](results/R2166-joint-initial-designs-with-the-full-rim-product.md) Four to fourteen locked sections per design give independent peaks from .43574 to 1.15676 ppb. All three larger time sets peak outside the four original clocks. The references differ between rows.

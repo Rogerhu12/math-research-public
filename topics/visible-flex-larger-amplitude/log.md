@@ -333,3 +333,5 @@
 2026-12-11 22:40 UTC Astra-larger-6b811939-20261207 R2273. Proved all-time tube, amplitude and Gram budgets for affine corrections of the same fourth-level sphere and reduced their physical optimization to three diagonal strains. Continue the held-grid fit and full-material contact test. The spatial four-fans workflow fits the three strains and evaluates the independent physical grid. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:40 UTC Astra-larger-6b811939-20261207 R2277. Derived explicit full-surface reach and metric bounds for perturbation fields in the current physical metric. Apply the flat-chart conversion to the signed spline derivatives. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:41 UTC Astra-larger-6b811939-20261207 R2166. Run the free-coupled-shoulder joint fit with the full positive Schur product. Rebuild designs 2 and 4 separately for out-of-sample time tests. Continue the whole metric and tube checks on the current physical inputs.
