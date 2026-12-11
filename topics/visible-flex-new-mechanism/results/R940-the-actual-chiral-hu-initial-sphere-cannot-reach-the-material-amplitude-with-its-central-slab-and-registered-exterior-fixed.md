@@ -294,3 +294,17 @@ On the actual 54-step plate and 25-layer velocity field, 176 material marks and 
 The best of these 36 candidates sends its chosen upper mark to \((.115232,.190813,.073887)\) and realizes the prescribed terminal normal there to floating-point precision. Its sampled signed material lower bound is .82498398. The all-time independent peaks are 2.50961143 for the relative metric, 18.38842 for the focal ratio, 33.53015 for opposite-cap chords, 18.12049 for same-cap chords, and .957913 for fixed-rim contacts. The closest sampled antipodal-sheet chord is .01601646.
 
 The sampled terminal displacement maximum instead lies at radial label .05638329 and angular index 59 of 64. Its displacement is .95555396, its initial Gaussian curvature is .09410797, and the old and new normal projections on the displacement vector are respectively −.974699 and −.974729. This identifies a second material location and an opposite-cap contact that a single prescribed mark leaves uncontrolled. A continuum maximum was not certified for this numerical candidate. The saved physical poses and all ten sections are available from [the actual 36-cap comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48885665550), ZIP SHA256 5145145a2ed3afadc8f99bcc29403f45af733cd94df321b7a1b23bc8325ad8c7.
+
+### The centered interior ball and its outward rolling centers
+
+Let \(S\) be a compact embedded closed surface of reach at least \(r\), and let \(d=d(0,S)>0\). If \(d_H(S,-S)\le\eta<r\), take any minimizing \(p\) and put \(c=p-rp/d\). The line through \(0,p\) is normal at \(p\); the open ball \(B(c,r)\) is disjoint from \(S\). Choose a point of \(S\) at distance at most \(\eta\) from \(-p\). The triangle inequality gives
+\[
+ |2d-r|=|-p-c|\ \ge r-\eta .
+\]
+Consequently \(d\le\eta/2\) or \(d\ge r-\eta/2\). For a Hausdorff-continuous family with the same \(r,\eta\), initially enclosing \(0\) at distance at least \(r\), continuity selects the second interval throughout. This gives an interior ball of radius \(r-\eta/2\) and, at every genuine outer normal,
+\[
+ |Y(p)+rN(p)|\ \ge\ 2r-\eta/2 .
+\]
+Indeed the open outer rolling ball cannot meet the interior ball. The conclusion is equivariant under translating the chosen center; a continuous moving center is also allowed if the symmetry estimate uses that center throughout.
+
+For a centrally symmetric embedded sphere with \(0\) off the surface, its bounded closed region is a topological ball. Central inversion maps this ball to itself. Its only possible fixed point is \(0\), so Brouwer's theorem puts \(0\) inside. The two antipodal nearest feet then give \(d\ge r\) directly. In a centrally paired material sphere the antipodal labels are distinct, so injectivity excludes \(0\) from the surface. In the 36-configuration test above the selected mark already has radius less than .235, whereas the required rolling radius exceeds .270. This single material point rules out the required tube on that actual configuration independently of the sampled chord search.
