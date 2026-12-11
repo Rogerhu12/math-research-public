@@ -126,6 +126,10 @@ def main():
         mixed=[(1-w)*x+w*y for x,y in zip(rows[j],rows[j+1])]
         return mixed[0],mixed[1:]
     scores=np.zeros((len(choices),2));gs=np.zeros((len(choices),3))
+    induced=np.zeros_like(scores);initial_frames={}
+    for i in usable:
+        unscaled=bw.jets(coef(i,0).astype(float)/(16*DEN))[:,1:3]
+        initial_frames[i]=np.linalg.inv(np.linalg.cholesky(unscaled@unscaled.swapaxes(1,2)))
     # Keep all endpoint-protected physical trials for the fixed tensor. Price the original and every improving
     # trial against both signed contact banks; a candidate rejected by the metric cannot be accepted.
     for j,t in enumerate(times):
@@ -134,6 +138,8 @@ def main():
             a,h=choices[i];T=Z[:,1:3] if a<0 else Z[:,1:3]+h/16*D[a][:,1:3]
             Y=wh@T;e=np.linalg.eigvalsh(Y@Y.swapaxes(1,2))
             scores[i]=np.maximum(scores[i],[1-e[:,0].min(),e[:,1].max()-1])
+            R=initial_frames[i]@T;v=np.linalg.eigvalsh(R@R.swapaxes(1,2))
+            induced[i]=np.maximum(induced[i],[1-v[:,0].min(),v[:,1].max()-1])
         if (j+1)%100==0:S['spectral_progress']=[j+1,scores.tolist()];write()
     better=[i for i in usable if i==0 or max(scores[i])<max(scores[0])-1e-9]
     live=set(better);overloads={}
@@ -190,13 +196,15 @@ def main():
             lower,upper,_,_=compare.residual(dist,target_mom)
             price=np.r_[abs(old.parent.aff.op.coords(dist.p.H)-base_H),abs(dist.affinity-target.affinity),lower,upper]
             value[:]=np.maximum(value,price)
+    S['candidate_own_initial_tensor_sides']=induced.tolist()
     S['rational_overloads']=overloads
     S['harmonic_grid']=[len(law_times),*sf]
     S['fixed_reference_harmonic_affinity_and_registered_jackson']={k:v.tolist() for k,v in laws.items()}
     S.update(finished=True,selected=sel,best_changed=best_changed,spectrum=scores.tolist(),geometry=gs.tolist(),complete_geometry=sorted(live));write()
     print('explicit initial and full time dyadic physical second torus',SH,len(tk),S['grids'],ix,k,'base',ends[0],scores[0].tolist(),gs[0].tolist(),
         'selected',sel,None if sel is None else [choices[sel],ends[sel],scores[sel].tolist(),gs[sel].tolist()],
-        'best changed',best_changed,None if best_changed is None else [choices[best_changed],scores[best_changed].tolist(),gs[best_changed].tolist()],flush=True)
+        'best changed',best_changed,None if best_changed is None else [choices[best_changed],scores[best_changed].tolist(),gs[best_changed].tolist()],
+        'initial induced tensor',induced[0].tolist(),induced[saved].tolist(),'exact overloads',overloads,flush=True)
 
 
 if __name__=='__main__':main()
