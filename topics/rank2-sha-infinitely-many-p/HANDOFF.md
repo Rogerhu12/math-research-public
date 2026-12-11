@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6696621b04a0fb339e0ebaedc5bce36e5f0c9baf
+最近读过的提交：53a190d6426b1ed2b15fa5506749c4f601599606
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2162：The directed CM rotation potential, its ordinary weight constant and transcendence over the universal vector tower
-
-四个独立旋转给单一差分势函数，同一 Abel 族在复紧集和复均值 Hilbert 空间收敛，后者精确阈值为四。原普通一导由平凡权常数给出。该整函数除以 sigma^90 后超越于所有共格普遍向量扩张函数域。[完整证明](results/R2162-the-directed-cm-rotation-potential-its-ordinary-weight-constant-and-transcendence-over-the-universal-vector-tower.md)。
-
 ### R2163：Heights of principalizing units and the strict Mordell–Weil shift
 
 对任意趋大的指定驯主化辅助位，非主根的全部单位代表有线性高度下界。减去严格 Mordell–Weil 平移，低高度子群精确为原点格加虚单位映射的核。其商长度有界或共尾次线性均等价于原通常群有限。[完整证明](results/R2163-heights-of-principalizing-units-and-the-strict-mordell-weil-shift.md)。
+
+### R2164：No finite-rank elliptic differential system for the directed ordinary rotation potential
+
+用有限周期平移、有限阶特征投影与最高幺幂系数，排除有向势除以 sigma^90 后在所有有限层椭圆函数域及其有限代数扩张上的有限秩线性微分系统，未归一化势也非复有理函数域上的 D-finite 函数。[完整证明](results/R2164-no-finite-rank-elliptic-differential-system-for-the-directed-ordinary-rotation-potential.md)。
