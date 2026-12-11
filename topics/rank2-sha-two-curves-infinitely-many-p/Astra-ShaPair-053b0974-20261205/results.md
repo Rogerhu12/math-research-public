@@ -371,3 +371,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.554.** [An exact horizontal minor test on the short pairs](results/R57-554.md). 同一 q 的任意合格短素数对上，固定有理函数的混合矩 h 属于 F_q。它非零等价于原通常 Ш[q∞] 为零且两条有理点定位行独立。非零时所有斜率都达最低赋值 2，否则非零轨道至少 4。两伴随扭曲一次矩逐边非零。
 
 - **R57.555.** [Removing the size restriction by reversing the rank-zero specialization](results/R57-555.md). 对任意 k 个合格惰性辅助素数，若原 s 维下降到当地的秩 r 满足 r=s=k，则每个全支撑方向的中心值非零且素元赋值恰 k。以算术有限性先证复形纤维只在一次有一维，再用主猜想和互反律。混合二次判据因而适用于任意大或小的素数对。
+
+- **R57.556.** [The minimum nonzero mixed support is exactly the dimension of the usual descent](results/R57-556.md). 对任意大 q 和任意多辅助素数，各变量的本原投影可同时整化。混合一次矩非零恰对应新下降为零。最小支撑恰为原 Sel_q 维数 s，取到它的全是定位基。任一非零行的成功伙伴相对密度只可能是 0 或 1−1/q。
