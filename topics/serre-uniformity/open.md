@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-lower-level-multiplicative-subspace-and-the-external-rank-cost-at-every-higher-level**](results/R2119-a-lower-level-multiplicative-subspace-and-the-external-rank-cost-at-every-higher-level.md) 已证明。非循环第二层以上，每一层 m≥3 的新加法 Selmer 空间内典范嵌入低一层有限乘法投影。除去其像后，外部新秩除以 p−1 与相对 Sha 维数之和每个兄弟型复制至少为 (j+O(1))p^(m−2)，并给出精确整数下界。
+
+逐层下界尚未区分相对 Sha 与有理新秩。满末层不变性也未控制每条中间塔。 检验分别限制到含轴二维子群后的秩代价及其随层数增长的累积效果。
+
 [**R2119-simultaneous-reduction-indices-and-one-algebraic-test-point-for-the-mass-on-any-set-of-true-poles**](results/R2119-simultaneous-reduction-indices-and-one-algebraic-test-point-for-the-mass-on-any-set-of-true-poles.md) 已证明。对任意真极子集和任一实际二挠新商，以标准平面饱和格上一个同时约化为零的短向量控制全部深度。上界不含支撑素数大小及三次域常数，也无须标准重数一。任意承载固定高度比例的子集须保留两方向饱和商的有界指数像。
 
 常数仍依赖模曲线与新商，且暂不知同时约化核中一定有大量额外分母。 对每个系数素理想量化约化损失可承担的质量，再将不分裂和分裂的 Frobenius 限制分别求和。

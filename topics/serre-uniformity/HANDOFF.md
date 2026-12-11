@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：fdb885cbc510a80575861e287e4fd7f9a1f26a7f。
+最近读过 README 的提交：facf0ebe5bcd6c4b003e327a6e2e89c3ce7f9caf。
 
 ## 近期已证明
+
+- [**R2119-a-lower-level-multiplicative-subspace-and-the-external-rank-cost-at-every-higher-level**](results/R2119-a-lower-level-multiplicative-subspace-and-the-external-rank-cost-at-every-higher-level.md) 已证明。非循环第二层以上，每一层 m≥3 的新加法 Selmer 空间内典范嵌入低一层有限乘法投影。除去其像后，外部新秩除以 p−1 与相对 Sha 维数之和每个兄弟型复制至少为 (j+O(1))p^(m−2)，并给出精确整数下界。
 
 - [**R2119-simultaneous-reduction-indices-and-one-algebraic-test-point-for-the-mass-on-any-set-of-true-poles**](results/R2119-simultaneous-reduction-indices-and-one-algebraic-test-point-for-the-mass-on-any-set-of-true-poles.md) 已证明。对任意真极子集和任一实际二挠新商，以标准平面饱和格上一个同时约化为零的短向量控制全部深度。上界不含支撑素数大小及三次域常数，也无须标准重数一。任意承载固定高度比例的子集须保留两方向饱和商的有界指数像。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two**](results/R2119-the-inert-cubic-cm-direction-from-a-differential-in-characteristic-two.md) 已证明。二惰性复三次域的 CM 方向模二恰为普通分支微分比值在带号 CM 约化和上的平方。模 2^n 的方向向量由同一微分前 (4n+7)p(p²−1)/24 个尖点系数决定。该公式无须假定原始性。
 
-- [**R2119-two-laurent-residues-of-the-full-ramified-cubic-cm-orbit-and-the-shell-of-valuation-thirteen**](results/R2119-two-laurent-residues-of-the-full-ramified-cubic-cm-orbit-and-the-shell-of-valuation-thirteen.md) 已证明。全分歧复三次域的整个二挠 CM 比较方向模八，由各下降同源细圆环的第 1、5、7 个正 Laurent 系数和目标形变模八决定，允许 Frobenius 不固定的 p 标记。CM 首坐标和指定粗斜率均为单位时，同方向且 v₂J>12、3 不除 v₂J 的原点只能有 v₂J=13，至多一个参数并须 A/m 模二为零或一。
-
 ## 当前缺口和工作文件
 
-常数仍依赖模曲线与新商，且暂不知同时约化核中一定有大量额外分母。
+逐层下界尚未区分相对 Sha 与有理新秩。满末层不变性也未控制每条中间塔。
 
-对每个系数素理想量化约化损失可承担的质量，再将不分裂和分裂的 Frobenius 限制分别求和。
+检验分别限制到含轴二维子群后的秩代价及其随层数增长的累积效果。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
