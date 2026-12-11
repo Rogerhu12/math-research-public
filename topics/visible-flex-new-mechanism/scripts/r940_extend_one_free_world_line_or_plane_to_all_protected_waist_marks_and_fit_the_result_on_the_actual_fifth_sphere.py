@@ -411,6 +411,50 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         checkpoint(report)
     return report
 
+def choose_line_axes_and_one_free_material_metric(T,choices,initial_axes,free):
+    """Alternately fit all real phase axes and one positive inverse tensor per site."""
+    inv0=np.linalg.inv(np.linalg.cholesky(T[0]@T[0].swapaxes(1,2)))
+    B=inv0[None]@T
+    G=B@B.swapaxes(-1,-2)
+    directions=np.vstack((choices,initial_axes));dots=np.einsum('tnij,dj->tdni',B,directions)
+    M=G[:,None]-dots[:,:,:,:,None]*dots[:,:,:,None,:]
+    a=M[:,:,:,0,0];b=M[:,:,:,0,1];c=M[:,:,:,1,1];det=np.maximum(0.,a*c-b*b)
+    seed=np.array([int(np.argmax(abs(directions@e))) for e in initial_axes])
+    angle=2*np.pi*np.arange(24)/24
+    uv=np.vstack((np.zeros((1,2)),*[rho*np.c_[np.cos(angle),np.sin(angle)] for rho in (.15,.34,.55,.76,.92,.999999)]))
+    dt=1.-np.sum(uv*uv,axis=1);tidx=np.arange(len(T))
+    def tensor_step(index):
+        aa=a[tidx,index];bb=b[tidx,index];cc=c[tidx,index];dd=det[tidx,index]
+        trace=aa[:,:,None]+cc[:,:,None]+(aa-cc)[:,:,None]*uv[:,0]+2*bb[:,:,None]*uv[:,1]
+        lam=(trace+np.sqrt(np.maximum(0.,trace**2-4*dd[:,:,None]*dt)))/2
+        hi=lam.max(axis=0);lo=lam.min(axis=0)
+        scales=2/np.maximum(hi+lo,1.e-20)
+        err=(hi-lo)/np.maximum(hi+lo,1.e-20)
+        pick=err.argmin(axis=1);pick[~free]=0
+        n=np.arange(len(pick));scale=scales[n,pick];scale[~free]=1.
+        price=abs(lam[:,n,pick]*scale[None]-1)
+        return uv[pick],scale,float(price.max())
+    history=[];idx=seed
+    for _ in range(9):
+        u,s,start=tensor_step(idx);history.append(start)
+        trace=a+c+(a-c)*u[None,None,:,0]+2*b*u[None,None,:,1]
+        dets=1.-np.sum(u*u,axis=1)
+        lam=(trace+np.sqrt(np.maximum(0.,trace**2-4*det*dets)))/2
+        loss=abs(lam*s[None,None,:]-1)
+        # Break equal maxima by actual mean squared error, without sacrificing the peak.
+        per=loss.max(axis=2);best=per.min(axis=1)
+        admissible=per<=best[:,None]+1.e-12
+        nxt=np.where(admissible,np.mean(loss*loss,axis=2),np.inf).argmin(axis=1)
+        _,_,new=tensor_step(nxt)
+        if new>start+2.e-11 or np.array_equal(nxt,idx):break
+        idx=nxt
+    u,s,end=tensor_step(idx)
+    return directions[idx],dict(full_tangent_table_initial=history[0],full_tangent_table_end=end,
+                                alternation=history,free_initial_sites=int(free.sum()),fixed_initial_sites=int((~free).sum()),
+                                material_inverse_disk_coordinates=u.tolist(),material_inverse_scale=s.tolist(),
+                                inverse_tensors_are_construction_variables=True)
+
+
 def continue_released_initial_and_moving_axes(root, auxiliary, output):
     """Restore a real whole-cap candidate and release its induced initial metric."""
     import json
@@ -526,15 +570,18 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     z0=common(body,0.,*xy.T)[0];T0=z0[:,1:3];iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
     seq=(np.arange(91)+.5)/91
     trial=np.vstack((np.eye(3),np.c_[np.sqrt(1-seq**2)*np.cos(2.399963*np.arange(91)),np.sqrt(1-seq**2)*np.sin(2.399963*np.arange(91)),seq]))
-    axes=[[],[]]
+    axes=[[],[]];touch=[T0]
     for t in times[1:]:
-        z=common(body,float(t),*xy.T)[0];B=iv@z[:,1:3];g=B@B.swapaxes(1,2)
+        z=common(body,float(t),*xy.T)[0];touch.append(z[:,1:3]);B=iv@z[:,1:3];g=B@B.swapaxes(1,2)
         line=[];plane=[]
         for e in trial:
             d=B@e
             line.append(abs(np.linalg.eigvalsh(g-d[:,:,None]*d[:,None,:])[:,-1]-1).max())
             plane.append(np.sum(d*d,axis=1).max())
         axes[0].append(trial[np.argmin(line)]);axes[1].append(trial[np.argmin(plane)])
+    active=np.max(abs(field.scalar_columns(z0)[:,1:3,:field.m]),axis=(1,2))>1.e-13
+    axes[0],report['whole_movie_line_axis_and_material_metric_fit']=choose_line_axes_and_one_free_material_metric(np.asarray(touch),trial,np.vstack((axes[0][0],axes[0])),active)
+    save()
     def checkpoint(info):
         report['new_free_initial_worlds']=info;save()
     info=complete_axis_worlds(body,field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True)
