@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: cf70135d458e21d74720f1a4c1893f7b3986b854
+Latest README comparison: 8f2f1596560ffef2c08b1d9a279d1fdb10dfe481
 
 ### 当前真实闭族与缺口
 
@@ -34,4 +34,4 @@ Latest README comparison: cf70135d458e21d74720f1a4c1893f7b3986b854
 
 [R2066](results/R2066-bounded-separation-rank-freezes-the-marked-planar-waist.md) A finite-rank family of planar curves with one speed function has only finitely many marked shapes. Under the thickness and chord bounds both angular order and time rank must diverge as strain vanishes.
 
-[R2070](results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md) An exact angular projection on the closed material domain keeps both displacements, full metric at poles and waist, and a thick exactly isometric belt. The rest of the full immersion and metric remain open.
+[R2070](results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md) Conditional angular projection with the extra spatial half-turn. The original application to the unprojected R2046 is withdrawn. Verify the geometry on a symmetric input independently.

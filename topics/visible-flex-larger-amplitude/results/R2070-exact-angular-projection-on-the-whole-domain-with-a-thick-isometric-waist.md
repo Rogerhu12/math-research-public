@@ -1,10 +1,12 @@
 # R2070. Exact angular projection across the poles and an isometric thick moving waist
 
-Apply the construction below to the actual [R2046](R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md) sphere $P_t$ with the [R2050](R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md) bound. It yields a strongly spatially $C^2$ movie $X_t$ on the same closed material domain. The following properties hold simultaneously.
+**Conditional theorem.** In addition to the chart regularity and the vertical mirror from [R2046](R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md), assume the horizontal half-turn of [R2042](R2042-a-half-turn-projection-of-the-full-rational-film.md) is an exact spatial symmetry at every latitude, with angular shift $\pi$. Assume the same numerical bounds on this input as in R2046 and [R2050](R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md), specifically order at most 14, initial radius below 1.657, marked radii above 1.3671 and below .7022, final radius above 1.8027 at shoulder knot 98, the support, reach and curvature bounds used below, and relative operator error at most .000260. The construction yields a strongly spatially $C^2$ movie $X_t$ on the same closed material domain. The following properties hold simultaneously.
 
 * $X_0=P_0$. At every latitude the angular coefficient equals the original **initial** one. At both poles and on the waist the entire first form equals the initial form.
 * $D_0<3.314$, the material displacement exceeds $.66428$, and the image displacement exceeds $.136$.
 * The planar waist has reach at least $.33185$ throughout and retains its original tangent directions. It can separately be continued to an exactly isometric belt of total width $.14$ with the same reach.
+
+**Scope correction.** R2046 by itself imposes central inversion combined with an angular shift when crossing the waist. That does not impose the extra spatial rotation used here. The earlier application of this theorem to that particular state is withdrawn. The R2046 tube and R2050 operator proofs used only the vertical mirror and the extension to the southern half. An actual input to this theorem must be checked separately.
 
 The assertions on the full domain concern maps. Regularity away from the waist and poles, injectivity, full reach and the two other metric entries away from those sets require further work. The belt below has boundary. In particular this gives a nonlinear alternative to the two bounded-rank obstructions in [R2066](R2066-bounded-separation-rank-freezes-the-marked-planar-waist.md) without resolving the whole closure.
 
@@ -39,7 +41,7 @@ All amendments vanish at time zero. Both the adjusted directions and the angular
 
 ## Macroscopic estimates
 
-By R2050,
+By the assumed operator estimate,
 $$
             |v_t-v_0|<.000131v_0
 $$
@@ -47,7 +49,7 @@ away from the poles. Let $\ell$ be the initial waist length. Its reach in the pl
 $$
              2\rho\ell\le\pi(1.657+\rho)^2,\qquad \ell<18.74.
 $$
-The substitution at the waist changes the derivative by less than $.000131v_0$ and the position by less than $.000131\ell/4<.00062$. Indeed opposite waist points are negatives and either half of the initial waist has length $\ell/2$. R2046 gives the material bound $.6649-.00062$ by the same two labels.
+The substitution at the waist changes the derivative by less than $.000131v_0$ and the position by less than $.000131\ell/4<.00062$. Indeed opposite waist points are negatives and either half of the initial waist has length $\ell/2$. The two assumed marked radii give the material bound $.6649-.00062$ by the same two labels.
 
 At shoulder knot 98 neither cutoff acts. Each scalar unit projection of the initial position is a trigonometric polynomial of order at most 14 and sup norm below 1.657. Hence $v_0\le14(1.657)$ by the trigonometric Bernstein inequality applied in the derivative direction. The mean-zero position correction has norm at most
 $$
@@ -57,7 +59,7 @@ by integrating to any angle along the shorter arc and averaging over the other a
 
 ## The waist as an actual thick object
 
-Its tangent direction has not changed. The waist curve is a geodesic of the original sphere by reflection, hence its original curvature is bounded by 3.013. After (1) its curvature is bounded by $3.013\sqrt{1.000260}<1/\rho$. Its original outward planar normal $N$ is the surface normal there. The positive support margin in R2046 is greater than .0214 after subtracting $\rho$, since the weight matrix acts identically on horizontal vectors and the R2034 test bounds the actual support surplus from below. Thus $N\cdot X_t>\rho$ at the waist.
+Its tangent direction has not changed. The waist curve is a geodesic of the original sphere by reflection, hence its original curvature is bounded by 3.013. After (1) its curvature is bounded by $3.013\sqrt{1.000260}<1/\rho$. Its original outward planar normal $N$ is the surface normal there. The assumed positive support margin as in R2046 is greater than .0214 after subtracting $\rho$, since the weight matrix acts identically on horizontal vectors and the R2034 test bounds the actual support surplus from below. Thus $N\cdot X_t>\rho$ at the waist.
 
 For completeness all offsets $X_t+sN$ there, $|s|\le\rho$, have positive support and nonzero tangent with unchanged orientation. Their polar angle maps are covering maps of degree one by continuity from the original initial embedded waist. At fixed polar angle the radial distance increases with $s$, with derivative the reciprocal of the dot product of the outward normal and radial unit vector. Thus the entire signed strip is injective and the reach bound follows.
 
