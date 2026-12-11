@@ -790,6 +790,18 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
             if config.get('continue_whole_initial_mirror_chords_after_the_two_wide_strips'):
                 from r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull import restore_complete_strip
                 current_world,entry=restore_complete_strip(current_world,local_files,merit)
+                if config.get('continue_both_actual_two_coordinate_fields_with_a_regular_cone'):
+                    from r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull import restore_mirror_bands
+                    from r940_turn_nonparallel_material_rulings_of_the_actual_fifth_cap_through_a_regular_developed_cone import restore_cylindrical_field
+                    mirrors=[p for p in local_files if p.parent.name=='whole-mirror-bands']
+                    cylinders=[p for p in local_files if p.parent.name=='bent-two-coordinate-strip']
+                    if len(mirrors)!=1 or len(cylinders)!=1:raise ValueError('the two prior complete physical fields are required')
+                    parent=restore_mirror_bands(current_world,mirrors[0].parent,merit)
+                    parent=restore_cylindrical_field(parent,cylinders[0].parent,merit)
+                    obj=apply_disks(parent,grid,cylinder,contact,r,out/'complete-conical-material-cap',merit,times,O,C,win,bounds,ruled=float(az),conical=True)
+                    records['actual cone coefficients and whole-cap independent costs']=[(v['model'],v['norm'],v['peak']) for v in obj['independent']]
+                    (out/'whole-cap-cone-and-both-recovered-auxiliary-surfaces.json').write_text(json.dumps(records,separators=(',',':')))
+                    return
                 rec=apply_disks(current_world,grid,cylinder,contact,r,out/'whole-mirror-bands',merit,times,O,C,win,bounds,mirror=float(az))
                 records['restored two-strip comparison']=entry
                 records['whole initial mirror chords']=[(v['model'],v['norm'],v['peak']) for v in rec['independent']]
