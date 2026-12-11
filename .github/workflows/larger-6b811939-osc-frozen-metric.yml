@@ -1,4 +1,4 @@
-name: Certify the two aligned endpoint projections for a fixed physical globally embedded completion
+name: Certify the missing projected angular sectors on the fixed physical shoulder
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: [0]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 33295be59c695d6cba01d4fb6d3e054cd713d5da
+      NEW_SOURCE: b73e901929d90384f9491a4e730a25ee76a357e9
       LAST_READ: 04adcc107ee9a691d20701e375dbe9e8b0290a30
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -97,6 +97,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-whole-projected-turn-${{ matrix.part }}
+          name: sharp-undecided-shoulder-turn-${{ matrix.part }}
           path: whole-projected-turn.json
           retention-days: 30
