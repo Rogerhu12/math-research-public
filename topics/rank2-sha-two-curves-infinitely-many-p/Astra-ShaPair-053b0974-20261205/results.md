@@ -97,3 +97,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.645.** [Algebraic independence of the two full signed tables at polynomial indices, and of their consecutive ratios](results/R57-645.md). 用普通非单位层的精确Euler因子，在每个正整数进程证明原两行所有不同正增长多项式指标的矩、或相邻系数比，均与指标和独立代数指数联合代数无关。对比值的任一有界次代数关系，命中整数权数目一致有界。
 
 - **R57.646.** [Superpolynomial rational heights for almost all indices, including the moving prime tests](results/R57-646.md). 两行原比值的不同多项式指标作任意固定有理组合，只要真依赖比值，至X只有O(X^ε)个权的既约高度可低至X^A。证明用二进插值、均匀交点界和整数行列式。R643的整簇可同时保留。
+
+- **R57.647.** [Many large inert divisors at every prescribed shift on the same set of indices](results/R57-647.md). 任意固定进程和有限多移位，在每个大X有模数至多X^η的子进程。每个移位的原两行差在整段同时被至少exp(c log X/loglog X)枚不同大惰性素数整除。移位0和1给两行同权约分后的公共分子、公共分母两张名单，反设迫使零位全重。
