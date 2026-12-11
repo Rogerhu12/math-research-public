@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product**](results/R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product.md) 已证明。任意原点及所有符号颜色，若 B 为分母的 p 次方根，π=(1−ζ)(1−ζ⁻¹)，则有同一 X∈Q(ζ)⁺ 使 V_i=B^{2p(p+1)}(σ_iπ)^{12}(σ_iX)^{24}，X 在 p 为单位。取半纤维后比值范数为负一，由 p±1 两个乘法函数确定其在 p 的精确剩余。全部定向分母理想本身生成的普通类群子群阶整除 D_p/24^{s−1}。
+
 - [**R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index**](results/R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index.md) 已证明。三四对齐 n₀=1,−3 若 p≡1 模三，则 H≫p log R，且 v=(n+1)/2 的每个素因子 ≥R/2−1。低高度时在惰性类由短指标的 Eisenstein 整数精确恢复长指标坏部分。
 
 - [**R2119-a-gaussian-factor-at-two-aligned-rows-and-the-full-order-in-the-pell-index**](results/R2119-a-gaussian-factor-at-two-aligned-rows-and-the-full-order-in-the-pell-index.md) 已证明。三四对齐 n₀=1,−2 的两行，若 p≡1 模四则 R|2m/3，H≫p log R。H≤cp log log p 时还把高斯坏因子逐项恢复为短指数的高斯数，并强制短指数与原指数差的 Pell 系数被 p 及短范数的乘积整除。

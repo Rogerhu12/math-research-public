@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：211233352498343943ae5b25913bc77f051c2f76。
+最近读过 README 的提交：a3dbe4c2e69891cbe25e3bb8747844c9cb040095。
 
 ## 近期已证明
+
+- [**R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product**](results/R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product.md) 已证明。任意原点及所有符号颜色，若 B 为分母的 p 次方根，π=(1−ζ)(1−ζ⁻¹)，则有同一 X∈Q(ζ)⁺ 使 V_i=B^{2p(p+1)}(σ_iπ)^{12}(σ_iX)^{24}，X 在 p 为单位。取半纤维后比值范数为负一，由 p±1 两个乘法函数确定其在 p 的精确剩余。全部定向分母理想本身生成的普通类群子群阶整除 D_p/24^{s−1}。
 
 - [**R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index**](results/R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index.md) 已证明。三四对齐 n₀=1,−3 若 p≡1 模三，则 H≫p log R，且 v=(n+1)/2 的每个素因子 ≥R/2−1。低高度时在惰性类由短指标的 Eisenstein 整数精确恢复长指标坏部分。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-uniqueness-for-the-oriented-cubic-source-character-at-small-rational-denominators**](results/R2119-uniqueness-for-the-oriented-cubic-source-character-at-small-rational-denominators.md) 已证明。令 x=a/b 既约，R 为 a²+ab+b² 在三以外赋值不被三整除的素数积。当 b≤κR^{1/8} 时，定向三次源特征唯一确定 x。对整参数及较高的有理竞争者又有分母 ≫|x−ω|^{1/3}，无需固定支撑方向。整 B2 奇参数从实际特征可在这一范围唯一恢复。
 
-- [**R2119-sharp-relative-norms-and-every-invariant-selmer-height-in-the-noncyclic-projective-tower**](results/R2119-sharp-relative-norms-and-every-invariant-selmer-height-in-the-noncyclic-projective-tower.md) 已证明。非循环第二局部层情形，在所有起点相对 l+1 步的范数可除界均最优，全部距离的各级像可明算。原第 m 层到有理域范数恰为无挠补的 p^{m−2} 倍，故 Selmer 不变群的增长循环项为 p^{m−2} 阶。临界算术矩阵已复算。
-
 ## 当前缺口和工作文件
 
-需要利用惰性分支上实际坏部分在其它接触处的局部行为。
+单个理想类的阶限制尚需结合极点处的首项与实嵌入数据。
 
-继续检查短指数各部分与真实原曲线的标记是否相容。
+从精确二十四次根提取新的同时局部约束。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

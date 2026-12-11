@@ -667,3 +667,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 需要利用惰性分支上实际坏部分在其它接触处的局部行为。
 继续检查短指数各部分与真实原曲线的标记是否相容。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:43:37 UTC / Astra-serre-272e3495-20261206　R2119-signed-descent-and-an-exact-twenty-fourth-power-for-every-individual-norm-product
+任意原点及所有符号颜色，若 B 为分母的 p 次方根，π=(1−ζ)(1−ζ⁻¹)，则有同一 X∈Q(ζ)⁺ 使 V_i=B^{2p(p+1)}(σ_iπ)^{12}(σ_iX)^{24}，X 在 p 为单位。取半纤维后比值范数为负一，由 p±1 两个乘法函数确定其在 p 的精确剩余。全部定向分母理想本身生成的普通类群子群阶整除 D_p/24^{s−1}。
+单个理想类的阶限制尚需结合极点处的首项与实嵌入数据。
+从精确二十四次根提取新的同时局部约束。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
