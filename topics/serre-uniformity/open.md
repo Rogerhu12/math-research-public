@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-ramified-binary-directions-on-the-canonical-order-three-annulus**](results/R2119-ramified-binary-directions-on-the-canonical-order-three-annulus.md) 已证明。三次全分歧且由特殊纤维三阶群指定标记的圆盘上，若环域斜率是单位，固定对数方向在全部深度合计至多留下四个参数。方向不等于 2 模 8 时至多两个。给出 CM 环面单位首位的独立检验。
+
+需要控制基本新形式商的环域斜率及 CM 方向。深度一的标记假设须单独验证，不能套用判别式非三倍数的论证。 继续从特殊纤维的对应和剩余表示研究斜率，并和非单位时的导数界比较。
+
 [**R2119-the-inert-binary-disc-on-a-split-toric-quotient-and-an-explicit-two-adic-direction-test**](results/R2119-the-inert-binary-disc-on-a-split-toric-quotient-and-an-explicit-two-adic-direction-test.md) 已证明。原点满足 v₂J=8 时，在分裂环面商上给出三条共轭分支统一的对数方向检验。固定商及方向后，每支至多 4(p−1)(p−3)+4 个参数。环域斜率为单位时三支合计至多三个，首项比在 F₄ 外时至多一个。
 
 复三次域满足唯一二进位及秩一条件时，可使用同域 CM 分量的方向。仍需在变化域上排除留下的候选，并控制斜率和 CM 对数首项。 继续处理三次全分歧圆盘，在相同分裂环面上分别比较各深度的原点与 CM 点。
