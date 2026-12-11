@@ -1,0 +1,26 @@
+{
+  "source": {
+    "revision": "c7f195bf026725cde62f245663905c26fc3a3af5",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "double_turn.py",
+        "terminator": "DOUBLE_BENDS",
+        "bytes": 8264,
+        "sha256": "b7f437b1411169ef793235e8af00e19c57325a45939af7642ea7a391ff7c43a0"
+      },
+      {
+        "name": "shape_locus.py",
+        "terminator": "SHAPE_LOCUS",
+        "bytes": 6778,
+        "sha256": "932608c32410d02d0dc670d19aeed9836dd25bec78278db9bbcc6a821794f385"
+      },
+      {
+        "name": "bridge_cut.py",
+        "terminator": "BRIDGE_CUT",
+        "bytes": 5316,
+        "sha256": "25156df6bcf12ecb8df3721bae3e8d54cbbb0f6eb4d38a2369ff0f2572d002f2"
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b1d1eb3faf3a5792e9b3e49f32c806f9d32afbfd
+Latest README comparison: 4a6eecfe31a4fe43693e855b17463044484c166f
 
 ### 当前真实闭族与缺口
 
@@ -54,3 +54,5 @@ Latest README comparison: b1d1eb3faf3a5792e9b3e49f32c806f9d32afbfd
 [R1987](results/R1987-a-prescribed-killing-field-on-the-physical-elliptical-shoulder.md) proves the all-phase Killing-strain bound and records the two complete field-eliminated physical fits.
 
 [R1961](results/R1961-a-circular-ridge-gives-a-large-negative-ball-at-the-matched-upright-phase.md) Splitting each diagonal into two ruled faces preserves the R1953 balances, common saddle patches and full thickness. A genuine upright radius-.16 ball now exceeds 1.00179 times Euclidean area, escaping the uniform upper bound of R1957.
+
+[R1965](results/R1965-every-oblique-ruled-cut-in-a-straight-chamber-increases-the-curvature-integral.md) Unequal straight walls and any fixed obliquity give a strictly positive curvature cost for every nonzero ruled trim. A vector-area comparison allows arbitrary replacements. Intermediate-angle tests motivate moving the original walls.
