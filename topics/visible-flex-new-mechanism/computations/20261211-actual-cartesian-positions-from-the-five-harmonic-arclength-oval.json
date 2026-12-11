@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Optimize v and theta motions from a clamped scalar stream on the actual area-corrected interpolation. Fit both pullback components and verify against a direct generalized eigenvalue decomposition. Separate the spline from the moving normal throughout the outer time loop. Retain the angular array during final repricing, checkpoint every off-center disk.",
+  "continuation": "Independent radial and angular evaluation of all saved mixed-coordinate streams and their continuous natural cubic interpolant with zero endpoint streams. Keep the physical shape and initial density throughout.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -291,23 +291,50 @@
   ],
   "checks": [
     {
-      "body": 320,
+      "body": 568,
       "angles": 101,
-      "gauss": 9,
+      "gauss": 12,
       "shift": 0.276,
       "clocks": 5,
       "modes": 54,
       "diag": 0.2,
       "active": 13,
       "times": [
-        0.3125,
-        0.5,
+        0,
+        0.03125,
         0.0625,
+        0.09375,
+        0.125,
+        0.15625,
+        0.1875,
+        0.21875,
+        0.25,
+        0.28125,
+        0.3125,
+        0.34375,
+        0.375,
+        0.40625,
+        0.4375,
+        0.46875,
+        0.5,
+        0.53125,
+        0.5625,
+        0.59375,
+        0.625,
+        0.65625,
+        0.6875,
+        0.71875,
         0.75,
+        0.78125,
+        0.8125,
+        0.84375,
         0.875,
-        0.1875
+        0.90625,
+        0.9375,
+        0.96875,
+        1
       ],
-      "stride": 4,
+      "stride": 5,
       "powers": [
         2,
         2,
@@ -321,7 +348,21 @@
         5,
         6
       ],
-      "steps": 20
+      "steps": 0
     }
-  ]
+  ],
+  "sample_times": [
+    0.3125,
+    0.5,
+    0.0625,
+    0.75,
+    0.875,
+    0.1875
+  ],
+  "other": {
+    "id": 16568397247,
+    "input": "annulus/mass-0.npz",
+    "zip": "63a823e4f781154315de669a61865389b28ce5537a72b839d2c79933af14f304",
+    "sha": "f581902ea8d5f33a649c4526866ac0cec77097ab132277917bd06696a5ab96a9"
+  }
 }
