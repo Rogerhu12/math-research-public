@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-first-changing-coefficient-and-linear-odd-trace-matchings-above-the-square-height-scale",
+  "summary": "非对角六 theta 常数的乘积在第一变化系数给出圆上的严格对角占优。若 h(J)≥p^{2+δ}，迹为奇数的接触匹配达到线性；h(J)≫p³log p 时选定的全部比值乘法独立。分母与整不变量一同覆盖。",
+  "gap": "线性匹配不自动矛盾。需统一压缩其允许的素数或 CM 端环，尤其是平方高度以下的范围。",
+  "more": "比较迹的二次分流及首项稀疏性，尝试将单个原极和所有高阶方向结合。",
+  "msg": "force linear odd-trace matchings by the first varying cusp coefficient"
+ }
+]
