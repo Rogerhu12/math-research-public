@@ -528,3 +528,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 对实际交换同源方格，须判定这个共同类有多大。仅有一个自动成立的提升条件仍不能给出全局矛盾。
 继续在原点的实际方格上检验非消失，并用同一消失条件对比不同素数。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 09:45:15 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-local-detection-and-saturation-on-actual-mixed-isogeny-squares
+取 s 非零且非 ±1 模 p 和 r≥p⁵(s+1)²。任一潜在超奇原点的实际交换方格必有一个四项交比在 p 处非 p 次幂。两素数满像时整个 rs 维标准张量在两条固定基本型商同时 p 饱和，给同一组在 p 外不分歧的二维提升。
+所得标准张量在两低层取迹均消失。还须用小域上的限制或统一的局部深度约束，排除同一个原点同时实现这些非零类。
+继续考察固定域上改换另一辅助素数的 Selmer 条件与有理点可见性。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-simultaneous-local-detection-and-saturation-on-actual-mixed-isogeny-squares**](results/R2119-simultaneous-local-detection-and-saturation-on-actual-mixed-isogeny-squares.md) 已证明。取 s 非零且非 ±1 模 p 和 r≥p⁵(s+1)²。任一潜在超奇原点的实际交换方格必有一个四项交比在 p 处非 p 次幂。两素数满像时整个 rs 维标准张量在两条固定基本型商同时 p 饱和，给同一组在 p 外不分歧的二维提升。
+
 - [**R2119-common-full-kummer-lifts-of-every-mixed-degeneracy-difference**](results/R2119-common-full-kummer-lifts-of-every-mixed-degeneracy-difference.md) 已证明。任意数域上同一个混合除子给两条完整二维 Kummer 类，按确定乘数归一后完全一致，且在 p 外处处不分歧。两辅助素数处还各在局部乘法直线上。两份模 p² 表示的差给出一个明确非零且与这条类杯积为零的伴随类。
 
 - [**R2119-exact-intersection-of-two-actual-degeneracy-images**](results/R2119-exact-intersection-of-two-actual-degeneracy-images.md) 已证明。在两辅助素数的混合层上，两个差退化拉回的基本型 p 主挠群相交恰为整个二维剩余表示。两份实际尖点完全重合，诱导同构的 Weil 乘数为 (s−1)q_p(s)/((r−1)q_p(r))。证明在带完整射影标记的特殊纤维比较两条环面直线。
