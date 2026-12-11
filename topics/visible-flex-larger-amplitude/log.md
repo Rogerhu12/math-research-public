@@ -169,3 +169,5 @@
 2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2157. Use an explicit global derivative budget with Federer’s chord test. All-time geometry survives the degree-five correction with a smaller sampled fixed-metric peak. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2161. Local quadratic expansions give improving sampled maxima on three meshes. The same probe grid participates in blending and measurement. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2165. All 20,736 angular, radial and temporal boxes close the ordinary support test. Each phase admits a global chart by ambient ray directions. Continue the whole metric and tube checks on the current physical inputs.

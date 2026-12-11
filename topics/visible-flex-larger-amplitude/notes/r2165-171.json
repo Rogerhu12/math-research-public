@@ -1,0 +1,20 @@
+{
+  "source": {
+    "revision": "f2fb9e5f28cfff9f8fa7e06a4b09f7f2dcd1b341",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "ordinary.cpp",
+        "terminator": "STAR_KERNEL",
+        "bytes": 2936,
+        "sha256": "8ec73c752cd71373069ead0176db7833577ac8a3f3a22b544967ef7486d2222e"
+      },
+      {
+        "name": "ordinary.py",
+        "terminator": "STAR_PRODUCER",
+        "bytes": 1997,
+        "sha256": "ebfdc6982ea588aada4d89298f1f614838851bc0a9bc49836590d836b93094ad"
+      }
+    ]
+  }
+}
