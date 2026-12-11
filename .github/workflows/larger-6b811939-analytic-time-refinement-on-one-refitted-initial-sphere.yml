@@ -1,0 +1,245 @@
+name: Refine one new fixed metric with two independent space-time discretizations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-analytic-time-refinement-on-one-refitted-initial-sphere.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 1]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LEVEL: ${{ matrix.level }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48844799263
+          name: r2099-fixed-common-displacement-0-48844799263
+          path: ${{ runner.temp }}/r2087/old
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          cp "$(find old -name frozen-common.npz -print -quit)" frozen-common.npz
+          cp "$(find old -name common.json -print -quit)" incoming-receipt.json
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3
+      - name: Restore analytic implicit differentiation and time audit primitives
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/b128b814ca1b2038aa2d5a76fa7227378f483d3b --jq .content | base64 -d > implicit-workflow.yml
+          test "$(git hash-object implicit-workflow.yml)" = b128b814ca1b2038aa2d5a76fa7227378f483d3b
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/032d05d216c558374ed5b2a885db597627eec858 --jq .content | base64 -d > alltimes-source.py
+          test "$(git hash-object alltimes-source.py)" = 032d05d216c558374ed5b2a885db597627eec858
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          raw=Path("implicit-workflow.yml").read_text().splitlines()
+          i=raw.index("          cat > implicit.py <<'IMPLICIT_WORD'")+1
+          j=raw.index("          IMPLICIT_WORD",i)
+          script="\n".join(s[10:] for s in raw[i:j])+"\n"
+          Path("implicit_core.py").write_text(script.split('src=Path("phase-span.npz")')[0])
+          src=Path("alltimes-source.py").read_text().split('reference = Path("sweep.npz")')[0]
+          src=src.replace('/56.', '/60.').replace('np.pi,57)', 'np.pi,61)').replace('np.arange(57.)','np.arange(61.)').replace('reshape(57,-1)','reshape(61,-1)')
+          assert 'p.reshape(61,-1)' in src and 'np.pi,61)' in src
+          Path("degree_audit.py").write_text(src)
+          import numpy as np
+          with np.load("frozen-common.npz",allow_pickle=False) as data:
+              expected=json.loads(Path("incoming-receipt.json").read_text())["array_hashes"]
+              actual={k:hashlib.sha256(np.ascontiguousarray(data[k]).tobytes()).hexdigest() for k in data.files}
+              assert expected==actual
+              assert actual["correction"]=="fc01b13634dc158ee9a8df8113b3934feebb483af55517bf013f09826c9ef516"
+          PY
+      - name: Compare differentiated Hermite fields against the same physical initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > fixed.py <<'NEW_FIXED_INPUT'
+          """Temporal Taylor solves on the actual chosen initial metric of a displaced sphere."""
+          from pathlib import Path
+          import os,json,hashlib,gc
+          import numpy as np
+          import scipy.sparse as sp
+          import angular_panels as ap
+          import seam_sweep as sweep
+          import physical_jets as phys
+          import implicit_core as imp
+          from degree_audit import time_cell
+          
+          level=int(os.environ["LEVEL"])
+          shape=[(48,31,23),(88,57,41)][level]
+          with np.load("frozen-common.npz",allow_pickle=False) as data:
+              initialshape=tuple(data["shape"]);initialz=data["correction"]
+              oldshape=tuple(data["oldshape"]);physical_knots=data["knots"]
+              basis=data["basis"];cs=data["coefficients"]
+          assert np.linalg.norm(initialz)>0
+          def seg(t):
+              j=min(len(physical_knots)-2,np.searchsorted(physical_knots,t,side="right")-1)
+              return j,(t-physical_knots[j])/(physical_knots[j+1]-physical_knots[j])
+          def weights(t):
+              j,v=seg(t);return (1-v)*cs[j]+v*cs[j+1]
+          def dictionary(A,shape,basis):
+              x,y,q=A.coords;W,p,H=A.W;k=0;parts=[]
+              for h in range(3):
+                  _,r,v=ap.design(*shape,h,x,y,q)
+                  z=basis[:,k:k+r.shape[1]].T;k+=r.shape[1]
+                  R=r@z;V=v@z
+                  parts.append(np.stack([W[:,None]*R,H[:,None]*(V-p[:,None]*R)],axis=1))
+              assert k==basis.shape[1]
+              return np.stack(parts,axis=2).transpose(3,0,1,2).copy()
+          class Physical:
+              def __init__(self,k,offset):
+                  A=ap.Atlas(shape,k,offset)
+                  self.A=A;self.coords=A.coords
+                  self.U=dictionary(A,initialshape,initialz[None,:])[0]
+                  self.B=dictionary(A,oldshape,basis)
+                  F=A.original(0.)+self.U
+                  self.W=np.linalg.inv(np.linalg.cholesky(F@F.transpose(0,2,1)))
+                  for h in range(3):
+                      r,v=A.dr[h],A.dq[h]
+                      A.dr[h]=ap.scale(r,self.W[:,0,0])
+                      A.dq[h]=ap.scale(r,self.W[:,1,0])+ap.scale(v,self.W[:,1,1])
+              def evolving(self,w):
+                  return (w@self.B.reshape(len(w),-1)).reshape(self.U.shape)
+              def original(self,t):
+                  return self.W@(self.A.original(t)+self.U+self.evolving(weights(t)))
+              def transform(self,z):return self.A.transform(z)
+              def jets(self,t,left,right):
+                  j,_=seg((left+right)/2)
+                  s=int(left>=.25)+int(left>=.75)
+                  a,b,c=imp.differentiated(self.A,s,t)
+                  velocity=(cs[j+1]-cs[j])/(physical_knots[j+1]-physical_knots[j])
+                  return [self.original(t),self.W@(b+self.evolving(velocity)),self.W@c]
+          def arrhash(a):
+              v=np.asarray(a,dtype="<f8",order="C");return hashlib.sha256(v.tobytes()).hexdigest()
+          def save():Path("fixed.json").write_text(json.dumps(report,allow_nan=False))
+          report={"level":level,"shape":shape,"frozen_source_sha256":hashlib.sha256(Path("frozen-common.npz").read_bytes()).hexdigest(),
+                  "frozen_initial_array_sha256":arrhash(initialz),"knots":[],"tests":[],"cells":[]}
+          train=Physical(2+level,.5)
+          A=train.A
+          R=sp.block_diag([.1*P.T@P+r.T@r+v.T@v for P,r,v in zip(A.P,A.dr,A.dq)],format="csc")
+          knots=physical_knots if level==0 else np.unique(np.r_[physical_knots,.5*(physical_knots[:-1]+physical_knots[1:])])
+          reg=[3.e-6,6.e-7][level]
+          stored=[]
+          for j,t in enumerate(knots):
+              F=train.original(t);H,g=A.normal(F,np.ones(len(F)))
+              solve=imp.inverse(H+reg*R)
+              sides=[]
+              for i in (j-1,j):
+                  if i<0 or i>=len(knots)-1:sides.append(None);continue
+                  jets=train.jets(t,knots[i],knots[i+1])
+                  sides.append(imp.jacobi(A,t,jets,solve))
+              if j==0:sides[0]=sides[1]
+              if j==len(knots)-1:sides[1]=sides[0]
+              assert np.max(np.abs(sides[0][:,0]-sides[1][:,0]))<1e-12
+              stored.append(np.stack(sides))
+              r=[float(t),*[float(ap.result(F+A.transform(z))[1].max()*1e6) for z in sides[0][:,0]]]
+              report["knots"].append(r);print("KNOT",r,flush=True)
+              if j%6==0 or j==len(knots)-1:
+                  np.savez_compressed("fixed-refinement.npz",knots=knots[:j+1],jets=np.stack(stored),shape=shape,reg=reg)
+                  save()
+              del solve,H
+          P=np.stack(stored)
+          del stored,train,A,R
+          gc.collect()
+          def evaluate(t,order,which):
+              j=min(len(knots)-2,np.searchsorted(knots,t,side="right")-1)
+              width=knots[j+1]-knots[j];v=(t-knots[j])/width
+              return imp.poly(P[j,1],P[j+1,0],width,v,order)[which]
+          audit=Physical(3,.217)
+          schemes=[(1,0),(3,0),(5,0),(3,1),(5,1)]
+          for t in np.unique(np.r_[knots,np.linspace(0.,1.,129)]):
+              F=audit.original(t);row=[]
+              for p,w in schemes:
+                  z=evaluate(t,p,w)
+                  E=ap.result(F+audit.transform(z))[1]
+                  row.append([float(1e6*E.max()),float(1e6*np.sqrt(np.mean(E**2)))])
+              report["tests"].append([float(t),float(1e6*ap.result(F)[1].max()),row])
+          choice=min(range(len(schemes)),key=lambda j:max(r[2][j][0] for r in report["tests"]))
+          report["chosen"]=schemes[choice]
+          pp,ww=schemes[choice]
+          print("REAL_SCHEMES",max(r[1] for r in report["tests"]),[max(r[2][j][0] for r in report["tests"]) for j in range(len(schemes))],schemes[choice],flush=True)
+          def path(t):return evaluate(t,pp,ww)
+          C=phys.fjet(initialshape,audit.coords,0.,initialz)-phys.pjets(*audit.coords,0.)
+          for t in np.unique(np.r_[np.linspace(0.,1.,17),knots[::3]]):
+              G=phys.fjet(oldshape,audit.coords,t,weights(t)@basis)+C
+              delta=phys.fjet(shape,audit.coords,t,path(t))-phys.pjets(*audit.coords,t)
+              report.setdefault("geometry",[]).append([float(t),phys.facts(audit.coords,G+delta),float(np.linalg.norm(delta[:,:,0],axis=-1).max())])
+          save()
+          del audit,G,C,delta
+          gc.collect()
+          audit=Physical(2,.271)
+          for a,b in zip(knots[:-1],knots[1:]):
+              row=time_cell(audit,path,a,b);report["cells"].append(row);save()
+              print("TIME",row,flush=True)
+          report["jets_array_sha256"]=arrhash(P)
+          report["npz_sha256"]=hashlib.sha256(Path("fixed-refinement.npz").read_bytes()).hexdigest()
+          report["status"]="complete";save()
+          print("FROZEN_WHOLE",max(r["upper"][0] for r in report["cells"]),report["jets_array_sha256"],report["npz_sha256"],flush=True)
+          NEW_FIXED_INPUT
+          python -u fixed.py
+          sha256sum fixed.json fixed.py fixed-refinement.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r2103-fixed-time-jets-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/fixed-refinement.npz
+            ${{ runner.temp }}/r2087/fixed.json
+            ${{ runner.temp }}/r2087/fixed.py
+          retention-days: 90
+          if-no-files-found: warn
