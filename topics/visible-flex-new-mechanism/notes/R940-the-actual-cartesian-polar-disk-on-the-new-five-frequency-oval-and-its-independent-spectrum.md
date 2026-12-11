@@ -14,3 +14,19 @@ Initially the endpoint relative errors were .591252 and .590690, with principal 
 At stage 1 the peak is on the long mirror at $v=.380383$. The minimum of $z_s/(1-v)$ is .125073 and the maximal sampled $R|K|/c$ is 2.588994, so the sufficient section nesting criterion fails. The initial radius bound also misses the intended value. The next calculation allows the common radial speed to vary, preserves the physical controls in a larger angular space, and measures the independently optimized latitude window on the actual positions. Even a successful pointwise window would require a single smooth profile and verification at fixed metric.
 
 Archive 16510009207 SHA-256 9f8ac0a5a72727a705e0d208d31e58103da20c077df9e7518ed72c73e76ee7a6, `direct-0.npz` and `direct-1.npz` SHA-256 d8bef6e4701626111bea618b69d54d33375399e01f4c96af965fc434318803c1 and f170ebbea478264a1b105ab4e27cd7db3e13a34e2293d151a696d272866af802.
+
+## Physical motion with both common speeds free
+
+The [second position solve](https://github.com/Rogerhu12/math-research-public/blob/df6c849c47da32354e11b7c5e6958b5bbee33325/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/df6c849c47da32354e11b7c5e6958b5bbee33325/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48765072611 retained the preceding physical controls exactly in 11 rather than 9 nonconstant angular levels. The additional meridian speed starts at 1 with corrections vanishing to third order at either end. All clocks share both this function and the angular radius. The working derivatives have relative discrepancy $1.16\,10^{-8}$ at step $10^{-8}$ or less. We used the [convex log-ratio minimum](../results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md#computing-the-sharp-unconstrained-window-by-a-single-convex-minimization) over the actual sampled 2 by 2 matrices without either integral constraint. The audit label $s$ on this output denotes the *normalized* coordinate $v$.
+
+| physical stage | clocks | maximum relative error | best sampled radial tolerance | single-matrix floor | initial radius | principal ratio |
+|---|---:|---:|---:|---:|---:|---:|
+| prolonged input | 9 | — | .03943155 | .03624977 | — | — |
+| after 35 steps | 9 | .05058254 | .03489664 | .03457610 | 1.51124579 | 1.00816887 |
+| after 87 steps | 17 | .04427094 | .04084843 | .03079543 | 1.51607584 | 1.02631002 |
+
+The final peak for the optimized common latitude is at $v=.069749$ with active witnesses at $(t,\phi)=(0,0)$ and $(0,.3285794587)$, and scales 1.14868115 and 1.06480598 in the auxiliary frame. The single-matrix defect already reaches .03079543 at $(v,t,\phi)=(.254166,0,.3285794587)$. The scalar bisection brackets are below $4.56\,10^{-15}$ before roundoff is accounted for. Thus even on one time slice the present radial coordinates have a substantial discrepancy. There is no universal conclusion about other charts or physical supports.
+
+Stage zero reached a negative horizontal curvature. Stage one returned a minimum of .011661 but a nesting ratio of 1.782411. The primary curvature and radius also miss the intended limits. The smaller measured error on the fixed reported profiles did not lead to a smaller optimized radial tolerance between the two physical stages. The clock lists differ, but the last stage's active pair already lies in the initial clock.
+
+Archive 16513599906 SHA-256 d8e5c2a3f7cb32d7d754b769c4ab82e8258eb258282b7763d1894b7013d47f3f, `direct-0.npz` and `direct-1.npz` SHA-256 216ca36a1212b082741e539c727638784af6967f534f33ca4a36a46c25cc6ca2 and e6dad061fd2183c51d583f1d2414eebf8a5e897e0d7a84e2c0afb265914ed338.
