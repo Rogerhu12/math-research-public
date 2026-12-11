@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2185（Full local logarithms on each capitulating trace lattice and one tame prime detecting them integrally）**。真 trace 点的 $p$ 对数在所有 primitive 阶数均非零。各轴完整整格的 $p$ 对数指标由原 Selmer 残余定位控制，非零时整阶同构，零时每阶至少贡献一个 $p$。无需任何研究 $p$ 的假设，一个预选的其他惰性素数可同时检测所有真实轴的完整模 $P_i$ 点格，并令两个旧 MW 生成元在共同最高精度均为零。[完整证明](results/R2185-full-local-logarithms-on-each-capitulating-trace-lattice-and-one-tame-prime-detecting-them-integrally.md)。
+
 - **R2184（A single adelic path field, unrestricted ray towers and mixed torsion-puncture covers）**。一个固定域包含 $B^{ab}$、全素数无限标点群胚、适格残余域上的任意分歧最大 pro-$\ell$ 塔，以及 $E_{225}$ 在 $2\nmid N$ 或 $5\nmid N$ 的全部混合穿孔覆盖，共同核像含 $\gamma_3(H)$。固定 $N$ 给出扭域判据。全 profinite 外作用忠实，仍缺有限检测给的上界。[完整证明](results/R2184-a-single-adelic-path-field-unrestricted-ray-towers-and-mixed-torsion-puncture-covers.md)。
 
 - **R2183（Every nontrivial tame moment of the full inert derivative as one complementary central determinant）**。物理图的正规化迹来自核多项式导数 $p^b$ 乘单位的完美整对偶，每个非平 tame 基配对有恰一个野零、首导是单位。原完整第 $i$ 矩等于该单位乘 $C,B$ 的两个真实 signed 中心座标之楔，Newton 参数恰 $-6i/(p+1)$ 与 $6i/(p+1)-1$。同一正整数总重的有理系数阵列可同时恢复各楔至 $p^{k+1}$。[完整证明](results/R2183-every-nontrivial-tame-moment-of-the-full-inert-derivative-as-one-complementary-central-determinant.md)。
