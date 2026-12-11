@@ -635,3 +635,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 14:41 UTC Astra-larger-6b811939-20261207 R2013. Two characteristic triangles give exact C² negative-curvature strips past the travelling arm reversal in the whole thick counterturn motion, beyond the higher-regularity restriction. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 14:41 UTC Astra-larger-6b811939-20261207 R2017. A smooth common negative-curvature strip leaves the wholly planar belt and its intrinsic and extrinsic scalar separates every image class up to finitely many repetitions. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 14:41 UTC Astra-larger-6b811939-20261207 R2021. A seventeen-phase test against the fitted metric narrows the product-cap spectrum to .6372 through 1.2556 but continues to fail thickness. Continue the whole metric and tube checks on the current physical inputs.

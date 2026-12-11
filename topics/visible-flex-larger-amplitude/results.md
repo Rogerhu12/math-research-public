@@ -379,3 +379,5 @@
 - [R2013](results/R2013-a-travelling-curvature-reversal-crosses-into-a-fixed-negative-curvature-metric-at-spatial-regularity-C2.md) A singular characteristic construction gives a true C² isometric strip through a moving zero of meridian curvature. It enlarges the common-metric part of the R1997 thick closed movie over the whole clock, with strictly negative curvature beyond the extrusion.
 
 - [R2017](results/R2017-a-smooth-isometric-exit-from-a-wholly-planar-rim-with-a-separating-image-invariant.md) A diagonal hyperbolic system grows an all-orders flat edge into a common negatively curved strip on an actual belt panel. Its curvature-normalized scalar rules out repeated unmarked images except at finitely many times.
+
+- [R2021](results/R2021-relative-spectrum-and-directional-widths-on-the-full-product-cap-filling.md) The relative eigenvalue objective narrows the independent seventeen-phase spectrum to .6372 through 1.2556. Raw RMS and thickness remain inadequate.

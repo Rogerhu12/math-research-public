@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f475251e736450d370cd2e737b0fa2283bd1e325
+Latest README comparison: 49da965b02bb87e5c3a220a8da315ecf5cdf5716
 
 ### 当前真实闭族与缺口
 
@@ -47,3 +47,5 @@ Latest README comparison: f475251e736450d370cd2e737b0fa2283bd1e325
 [R2013](results/R2013-a-travelling-curvature-reversal-crosses-into-a-fixed-negative-curvature-metric-at-spatial-regularity-C2.md) A singular characteristic construction gives a true C² isometric strip through a moving zero of meridian curvature. It enlarges the common-metric part of the R1997 thick closed movie over the whole clock, with strictly negative curvature beyond the extrusion.
 
 [R2017](results/R2017-a-smooth-isometric-exit-from-a-wholly-planar-rim-with-a-separating-image-invariant.md) A diagonal hyperbolic system grows an all-orders flat edge into a common negatively curved strip on an actual belt panel. Its curvature-normalized scalar rules out repeated unmarked images except at finitely many times.
+
+[R2021](results/R2021-relative-spectrum-and-directional-widths-on-the-full-product-cap-filling.md) The relative eigenvalue objective narrows the independent seventeen-phase spectrum to .6372 through 1.2556. Raw RMS and thickness remain inadequate.
