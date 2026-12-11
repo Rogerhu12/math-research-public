@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-exact-rational-principal-spectrum-on-a-fourfold-with-no-geometric-jacobians**（已证明）：[完整证明](results/R2119-the-exact-rational-principal-spectrum-on-a-fourfold-with-no-geometric-jacobians.md)。同一有理四维簇的全部有理主极化精确计数为 (p−χ(−1)+2(1−χ(2)))/8。每一个均几何不可分解且大 p 时无一是几何 Jacobian；在二挠点 Frobenius 为三轮换的好素数约化后仍不能是光滑曲线的 Jacobian。
+
 - **R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances**（已证明）：[完整证明](results/R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances.md)。将 R1863 的对角族补为全部在实际 K 上同构的有理形式，共 p−1 个。另一半来自交换两因子的整对合。算出其有理极化的奇偶限制、跨族同态与两个模型族间的四次同源。
 
 - **R2119-non-cm-spectra-in-the-single-quartic-type-without-a-pole-by-the-two-unipotent-classes**（已证明）：[完整证明](results/R2119-non-cm-spectra-in-the-single-quartic-type-without-a-pole-by-the-two-unipotent-classes.md)。任意非 CM 原点、无极点假设，p≡3 mod 4 时用两个幺幂类之差单独选出四次离散型。取本原旋转角的并集可强迫 ≥p^{1/2−o(1)} 个不同非 CM 复本征系统；固定一个本原角也有对数下界。p≡1 的四次主系列同样成立。
