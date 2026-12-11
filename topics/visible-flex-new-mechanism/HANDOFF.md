@@ -24,6 +24,8 @@
 
 ## B global：卷盘、真实平口与自由补域
 
+[双刚口的原初回程](results/R940-the-explicit-initial-return-of-the-two-moving-arcs-forces-a-common-metric-error-above-twenty-two-percent.md)在同物上长不到4.66，末同标弦超过6.315；因此后续任意补面均不能和保留此初路的初物达成1ppm。半转单盘的全部接缝和交叉法管条件已列于[GAPS](GAPS.md)。
+
 [裁口整卷盘](results/R940-a-new-cropped-nonround-rolled-disk-has-a-whole-tube-and-passes-the-primary-four-ball-bisector-test-at-every-radius-and-phase.md)与[双刚口闭球](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)分别具有全时法管 $.873,.862$、初径至多 $8.72,8.60$，保留同相两号材料位移和非恒像。后一真物的两负脐分别唯一，去标后两脐间距仍增 $>.0298$；双岸边链分别刚动，四法球和垂分面初筛全半径均过。需改两岸间余盘的真实位置和标记以实现一个固定度量。
 
 原十五边域保留整时法管、双材料标与变像，但[四法球及垂分面](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)已排除任何拓扑的固定运动补面达到百万分之一。新域在支撑值 $3.75$ 裁去中相近口材料足；另一新母使左右两大段边界分别作刚体运动，保留全部三十标。目标是让同一一般度量覆盖这两口间的整个补域。
