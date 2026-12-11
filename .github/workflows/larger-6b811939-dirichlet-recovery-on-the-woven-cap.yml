@@ -1,0 +1,256 @@
+name: Solve the real initial metric on the moving high-order physical polar disk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-dirichlet-recovery-on-the-woven-cap.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Whole closed readback after polar Dirichlet recovery at level ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48810991611
+          github-token: ${{ github.token }}
+          name: woven-higher-sections-17-48810991611
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48814019358
+          github-token: ${{ github.token }}
+          name: joint-resonant-projection-1-48814019358
+          path: ${{ runner.temp }}/weave
+      - name: Solve the new metric on its true disk and measure both full hemispheres
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/weave"
+          echo '6d02ab321be7fad0bce8980fba97b180e7e042b74b2b3c9850c30d458666ba5a  intrinsic_clock.py' | sha256sum -c -
+          echo '12fd68ce3020335036b757eed8ab35c9df784f43e08f5e3f7392f487ac80ec4d  weave-state.npz' | sha256sum -c -
+          echo '1cd974d381457b3e3cc707c3801faa972acf8e5d4a9290826ac0368fa8a1cae9  weave.py' | sha256sum -c -
+          echo 'e0a0a4d10d897367a7166c729fbb65fff3e609f274dc296563fb13d952247273  projection.py' | sha256sum -c -
+          echo '951a7c0d1a62ae20c393c8832292d0f347dab0a4c0a8b8fa8642ee4bae41c26a  integrated.npz' | sha256sum -c -
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > recover_cap.py <<'CAP_SOURCE'
+          """Correct the height on the actual fixed initial disk and reconstruct the physical radial/azimuthal position, then retest the whole closed sphere."""
+          import io,json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from scipy.linalg import lstsq
+          import projection as pr
+          import weave as w
+          import coupled as c
+          from coupled import geom
+          import intrinsic_clock as k
+          
+          def log(stage,**kw):
+              rows.append(dict(stage=stage,**kw))
+              Path('polar-recovery.json').write_text(json.dumps(rows,indent=2,allow_nan=False))
+              print('DISK',json.dumps(rows[-1],allow_nan=False),flush=True)
+          
+          def smoother(x):
+              t=np.clip(x,0.,1.)
+              return t**3*(10+t*(-15+6*t))
+          
+          def fftprime(a,order=1):
+              kk=np.fft.fftfreq(a.shape[1])*a.shape[1]
+              return np.fft.ifft(np.fft.fft(a,axis=1)*(1j*kk[None,:,None])**order,axis=1).real
+          
+          def integrate(a):
+              return np.moveaxis(geom.moments(np.moveaxis(a,1,0)),0,1)
+          
+          class Full:
+              def __init__(self,theta,nq):
+                  self.q=2*np.pi*np.arange(nq)/nq
+                  self.th=np.asarray(theta)
+                  self.base=pr.Seed(self.th,self.q)
+                  self.project=pr.Correction(self.th,nq,np.array([0.]),knots,radial,mmax)
+              def get(self,t):
+                  self.project.T=w.timespline(np.array([t]),knots)[:,1:]
+                  return self.base.get(t)+self.project.field(ctrl,full=True,one=0)[0]
+          
+          class Disk:
+              def __init__(self,y,nq,j,m):
+                  self.y=y;self.nq=nq;self.r=geom.R*y[:,None,None]
+                  self.full=Full(w.axis.k*geom.R*y,nq);self.q=self.full.q
+                  ref=self.get(0.);P,U,V,A,B,C=ref
+                  self.g=k.metric(U,V);self.e,self.f,self.v=np.moveaxis(self.g,-1,0)
+                  self.det=self.e*self.v-self.f*self.f
+                  self.rt=np.sqrt(self.v);self.orth=np.sqrt(self.det/self.v)
+                  self.T=V/self.rt[...,None]
+                  self.D=-(U-(self.f/self.v)[...,None]*V)/self.orth[...,None]
+                  self.kg=k.dot(C-U/self.r,self.D)/self.v
+                  N=np.cross(U,V);N/=k.norm(N)[...,None]
+                  self.nzmin=N[...,2].min()
+                  self.Ru=[];self.Rv=[]
+                  self.KD=k.dot(N,A)*k.dot(N,C)-k.dot(N,B)**2
+                  for S in (A,B,C):
+                      self.Ru.append((self.v*k.dot(S,U)-self.f*k.dot(S,V))/self.det)
+                      self.Rv.append((self.e*k.dot(S,V)-self.f*k.dot(S,U))/self.det)
+                  b=geom.basis(y,self.q,j,m);ix=[l for l in range(j*(m+1)) if (l//j)%2==0]
+                  self.b=[t[:,ix] for t in b[:3]]
+                  self.b+=[t[:,ix]-u.reshape(-1,1)*self.b[1]-v.reshape(-1,1)*self.b[2]
+                           for t,u,v in zip(b[3:],self.Ru,self.Rv)]
+              def get(self,t):
+                  P,T,Q,TT,TQ,QQ=np.moveaxis(self.full.get(t),-2,0)
+                  r=self.r;U=T*w.axis.k;V=Q/r
+                  return P,U,V,TT*w.axis.k**2,(TQ*w.axis.k-V)/r,(QQ/r+U)/r
+              def b0(self,t):
+                  J=self.get(t);z,u,v=[a[...,2] for a in J[:3]]
+                  return [x.ravel() for x in (z,u,v,*[s[...,2]-a*u-b*v for s,a,b in zip(J[3:],self.Ru,self.Rv)])],J
+              def fields(self,base,c0):
+                  return [a+B@c0 for a,B in zip(base,self.b)]
+              def res(self,base,z,linear=False):
+                  h,u,v,a,b,d=self.fields(base,z)
+                  U=(self.v.ravel()*u-self.f.ravel()*v)/self.det.ravel()
+                  V=(self.e.ravel()*v-self.f.ravel()*u)/self.det.ravel()
+                  gap=1-u*U-v*V
+                  kd=self.KD.ravel()
+                  res=(a*d-b*b)/kd-gap
+                  guard=[float(x.min()) for x in (gap,-a,a*d-b*b)]
+                  jac=None
+                  if linear:
+                      jac=(d[:,None]*self.b[3]-2*b[:,None]*self.b[4]+a[:,None]*self.b[5])/kd[:,None]
+                      jac+=2*(U[:,None]*self.b[1]+V[:,None]*self.b[2])
+                  return res,guard,jac
+              def solve(self,t,z):
+                  base,_=self.b0(t);hist=[]
+                  for i in range(7):
+                      r,g,J=self.res(base,z,True);v=float(np.linalg.norm(r));hist.append([float(np.max(abs(r))),v,*g])
+                      if min(g)<=0:return z,hist,'initial elliptic guard'
+                      if v<1e-13:return z,hist,'tolerance'
+                      scl=np.maximum(np.linalg.norm(J,axis=0),1e-12)
+                      p=lstsq(J/scl,-r,cond=2e-12,lapack_driver='gelsy')[0]/scl
+                      for s in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
+                          rr,gg,_=self.res(base,z+s*p)
+                          if min(gg)>0 and np.linalg.norm(rr)<v*(1-1e-12):
+                              z=z+s*p;break
+                      else:return z,hist,'stationary'
+                  return z,hist,'complete'
+              def positions(self,t,z):
+                  base,J=self.b0(t)
+                  h,u,v,a,b,d=[x.reshape(len(self.y),self.nq) for x in self.fields(base,z)]
+                  zs=v/self.rt;zd=-(u-self.f*v/self.v)/self.orth
+                  gap=1-zs*zs-zd*zd
+                  if np.min(gap)<=0:raise ValueError(('spatial projection',np.min(gap)))
+                  hw=np.sqrt(1-zs*zs);nz=np.sqrt(gap);zss=d/self.v+self.kg*zd
+                  turn=self.r[...,0]*self.rt*(self.kg*hw**2-zss*zd)/(nz*hw**2)
+                  # Each q=0 ray is a physical mirror; keep its horizontal positive azimuth tangent.
+                  angle=np.pi/2+self.q[None,:]+integrate(turn)
+                  Fq=(self.r[...,0]*self.rt*hw)[...,None]*np.stack((np.cos(angle),np.sin(angle)),-1)
+                  xy=integrate(Fq);xy-=xy.mean(axis=1,keepdims=True)
+                  disk=np.concatenate((xy,h[...,None]),axis=-1)
+                  eps=float(k.norm(disk-J[0]).max());mask=smoother((self.y-.035)/.07)*(1-smoother((self.y-.86)/.14))
+                  delta=disk-J[0]
+                  if t==0.:
+                      self.initial_gap=delta.copy()
+                      if eps>1.e-7:raise ValueError(('fixed initial cap position check',eps))
+                  X=J[0]+mask[:,None,None]*(delta-self.initial_gap)
+                  bad,guard,_=self.res(base,z);rim=int(np.argmax(self.y))
+                  return X,dict(pde_peak=float(np.max(abs(bad))),branch=guard,
+                      minimum_vertical_normal=float(nz.min()),max_raw_turn=float(np.max(abs(turn.mean(axis=1)-1))*2*np.pi),
+                      max_raw_period=float(2*np.pi*k.norm(Fq.mean(axis=1)).max()),max_xy_or_height_move=eps,
+                      outer_ring_unblended_position=float(k.norm(disk[rim]-J[0][rim]).max()))
+          def run(level):
+              tnodes=np.linspace(0,1,9 if level==0 else 17);j,m=(8,14) if not level else (13,20)
+              y=(1+np.polynomial.legendre.leggauss(27 if not level else 40)[0])/2
+              train=Disk(y,74 if not level else 110,j,m)
+              nk=train.b[0].shape[1];z=np.zeros(nk);zs=[z.copy()]
+              log('fixed-new-g0',min_gauss=float((train.KD/train.det).min()),minimum_vertical=float(train.nzmin),
+                  minimum_determinant=float(train.det.min()))
+              if train.KD.min()<=0 or train.nzmin<=0:
+                  log('input-guard',reason='The full new initial disk fails the positive-curvature graph branch on this grid.')
+                  np.savez_compressed('polar-heights.npz',knots=tnodes,heights=np.empty((0,nk)),j=j,m=m)
+                  return
+              for t in tnodes[1:]:
+                  z,h,s=train.solve(t,z.copy());zs.append(z.copy());log('height-solve',t=float(t),history=h,status=s)
+              zz=CubicSpline(tnodes,zs,axis=0,bc_type='natural')
+              np.savez_compressed('polar-heights.npz',knots=tnodes,heights=zs,j=j,m=m)
+              for grid,(ny,nx,nq,step) in enumerate(((42,62,120,.00014),(67,96,184,.000065))):
+                  # evaluate genuine Cartesian derivatives of this single position function, including the blending collar
+                  yc=np.linspace(.012,1-.0005,ny)
+                  dd=np.array([-2.,-1.,0.,1.,2.])
+                  yd=(yc[:,None]+dd[None,:]*step).ravel()
+                  phys=Disk(yd,nq,j,m);center=Disk(yc,nq,2,0)
+                  th=np.linspace(w.axis.join,np.pi/2,nx);band=Full(th,nq)
+                  ref=k.metric(*np.moveaxis(band.get(0)[...,1:3,:],-2,0))
+                  r=geom.R*yc[:,None,None]
+                  for tt in np.linspace(0,1,(2 if grid==0 else 3)*(len(tnodes)-1)+1):
+                      X,diag=phys.positions(tt,zz(tt));sr=step*geom.R
+                      J=X.reshape(len(yc),5,nq,3);P=J[:,2]
+                      U=(J[:,0]-8*J[:,1]+8*J[:,3]-J[:,4])/(12*sr)
+                      UU=(-J[:,0]+16*J[:,1]-30*J[:,2]+16*J[:,3]-J[:,4])/(12*sr**2)
+                      V=fftprime(P)/r;UV=(fftprime(U)-V)/r;VV=(fftprime(P,2)/r+U)/r
+                      jj=np.stack((P,U,V,UU,UV,VV),-2);rr,cc,nn,_=w.phys(jj,center.g)
+                      spec=1e6*k.spectrum(rr)
+                      bandj=band.get(tt);br,bc,bn,_=w.phys(bandj,ref)
+                      bspec=float(1e6*k.spectrum(br).max())
+                      original=center.get(tt);orig=1e6*k.spectrum(w.whiten_jac(k.metric(original[1],original[2])-center.g,center.g))
+                      log('whole-world',grid=[ny,nx,nq],t=float(tt),whole_ppm=max(float(spec.max()),bspec),
+                          cap_ppm=float(spec.max()),band_ppm=bspec,old_cap_ppm=float(orig.max()),
+                          full_interior_cap_ppm=float(spec[(yc>.11)&(yc<.85)].max()),cap_peak_y=float(yc[np.unravel_index(np.argmax(spec),spec.shape)[0]]),
+                          max_curvature=float(max(cc.max(),bc.max())),mark=bandj[-1,0,0].tolist(),development=diag)
+          if __name__=='__main__':
+              rows=[];pr.parents=[[16528661007,"5ee1399478ecc0c46de4f8015d30be17c42d5b2e3c0578e37a88478a78430efa"],[16528416648,"eb50233ea36aa09f90ca2f561bf2f144c597ad9cd6902c77555887e6162df25e"],[16527098218,"72bdd9ea656c554620934673138f01f3dea1e117760568c34deb1fef768a9850"],[16528385831,"f4741ab6ae56329f3b7f59c745db587d44edaa69dfa73ee7ccb68c7bd0a9cba2"]]
+              pr.seedclock=pr.setup()
+              selected=np.load('integrated.npz',allow_pickle=False)
+              knots=selected['times'];ctrl=selected['coeff'];radial=int(selected['rad']);mmax=int(selected['m'])
+              run(int(os.environ['LEVEL']))
+          CAP_SOURCE
+          python -u recover_cap.py
+          wc -c recover_cap.py polar-heights.npz polar-recovery.json
+          sha256sum recover_cap.py polar-heights.npz polar-recovery.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: woven-true-disk-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/weave/recover_cap.py
+            ${{ runner.temp }}/weave/polar-heights.npz
+            ${{ runner.temp }}/weave/polar-recovery.json
