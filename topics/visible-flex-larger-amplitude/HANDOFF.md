@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: f6008bcea08cf2d8154e489a07b8d1bfa3270e77
+Latest README comparison: 7accfd2d5d9bb267aeda2d1941066f744969c1c0
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -23,3 +23,5 @@ Latest README comparison: f6008bcea08cf2d8154e489a07b8d1bfa3270e77
 [R1836](results/R1836-two-more-moving-metric-collars-on-the-clamped-meridians.md) Two true intermediate circles develop into common-metric collars. Their actual adjacent chord reserves let one closed family preserve the longitudinal metric and all five hard pieces.
 
 [R1903](results/R1903-an-oblique-common-saddle-metric-with-bounded-curvature-and-area.md) A two-part common metric has both true two-jets, bounded shoulder Gaussian curvature and total area below 361. Both full Cartesian developments failed the metric and tube tests.
+
+[R1844](results/R1844-oriented-intrinsic-stress-potentials-on-sixteen-physical-mirror-sectors.md) Oriented curvature invariants give coordinates on sixteen actual mirror sectors. Their potential jets correct Gauss there for all time while preserving Codazzi on the full sphere.
