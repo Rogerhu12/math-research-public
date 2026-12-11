@@ -105,3 +105,59 @@ def unrestricted_angular_floor(X,T,axis):
         floor=np.asarray(floor).copy()
         floor[r==0]=np.max(abs(original-1),axis=-1)
     return floor
+
+def move(X,T,axes,coef):
+    for axis,c in zip(axes,coef):X,T,_=tangent(X,T,axis[0],c)
+    return X,T
+
+def jets(F,axes,coef):
+    for axis,c in zip(axes,coef):F=six(F,axis[0],c)
+    return F
+
+def directed_endpoint(d,cap,marks,chord,frs,c,den):
+    from signed_directed_quaternion_support import quadratic
+    cap=arb(cap)
+    for coeff in c[0]:
+        delta,ell,_=coefficient_bounds(coeff,den)
+        ay=lambda q:arb(q.numerator)/q.denominator
+        g=ay(ell)/2
+        L=(1+g*g).sqrt()+g
+        a=(cap+2*ay(delta)).upper();b=(cap*L).upper()
+        cap=a if a<b else b
+    def change(x,k):
+        for fr,w in zip(frs,c[k]):x=directed_point(x,w,den,fr)
+        return x
+    xy=[[change(v,k) for v in marks[k]] for k in (0,-1)];sg=[]
+    for row,s in zip(d.ep['signed'],(1,-1)):
+        ix=[d.labels.index(j) for j in row['labels']]
+        a,b,h=quadratic([xy[0][i].tolist() for i in ix],[xy[1][i].tolist() for i in ix],
+                        dict(sign=s,labels=list(range(len(ix))),weights=row['weights']))
+        if not b>0:return dict(valid=False)
+        if h/b<d.sl:val=a+b*d.sl**2-2*h*d.sl
+        elif h/b>d.su:val=a+b*d.su**2-2*h*d.su
+        else:val=a-h*h/b
+        sg.append((val.sqrt()/cap).lower() if val>0 else arb(0))
+    delta=change(chord[1],-1)-change(chord[0],-1)
+    length=(delta@delta).sqrt();margin=d.sl*length-cap
+    return dict(valid=bool(min(sg)>arb(3)/10 and margin>0),D=str((d.s0*cap).upper()),
+                signed=list(map(str,sg)),image=str((arb(d.ep['physical_s0'][0])*margin/2).lower()))
+
+INCLUDE_PHYSICAL_AREA=True
+def frame_columns(x,t,frame):
+    return tangent_columns(x,t,frame[0])
+
+def dual_rows(X,T,axes,top):
+    from spatial_profile_response_rows import dual_rows as rows
+    return rows(X,T,axes,top,frame_columns)
+
+def actual_laws(X,T,axes,derivative,physical_scale=1.):
+    from spatial_profile_response_rows import actual_laws as law
+    return law(X,T,axes,derivative,physical_scale,frame_columns)
+
+def geometry(F,scale,rad,axes):
+    from spatial_profile_response_rows import geometry as geo
+    return geo(F,scale,rad,axes,frame_columns,lambda x,t,h,v,a:acceleration(x,t,h,v,a[0]),jets)
+
+def frames(frame):
+    nums,den=frame
+    return [(np.roll(nums,-i,axis=0),den) for i in range(3)]

@@ -122,6 +122,9 @@ def solve(d,continuation=None):
         if field is not None:proposals.append((len(S['programs'])-1,field))
         if proposals:np.savez_compressed(d.output/'computed_three_axis_spatial_world_fields.npz',programs=[j for j,_ in proposals],fields=np.stack([x for _,x in proposals]),knots=kn,denominator=DEN)
         save()
+    if continuation is not None and hasattr(continuation,'extend_proposals'):
+        continuation.extend_proposals(d,tt,kn,axes,jj,ico,baseline,proposals,S,DEN)
+        save()
     cand=[zero];bounds=[inc];keys=[None]
     for j,f in proposals:
         for factor in (1,2,4,8,16):

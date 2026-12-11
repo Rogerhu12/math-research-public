@@ -43,18 +43,18 @@ def tangent_columns(X,T,a):
     columns=db[...,None]*normal[...,None,None,:]-zx[...,None,None]*b[...,None,:,None]*ddf[...,None,None,None]*a[2]
     return b[...,None]*normal[...,None,:],columns
 
-def dual_rows(X,T,axes,top):
+def dual_rows(X,T,axes,top,columns=tangent_columns):
     e,V=np.linalg.eigh(T@T.swapaxes(-1,-2));out=[]
     for j,side in ((0,-1),(1,1)):
         y=side*(e[:,j]-1);i=np.argsort(y)[-min(len(y),top):]
         v=V[i,:,j];u=np.einsum('pi,pia->pa',v,T[i])
         cols=[]
         for a in axes:
-            _,d=tangent_columns(X[i],T[i],a);cols.append(2*side*np.einsum('pa,pi,pika->pk',u,v,d))
+            _,d=columns(X[i],T[i],a);cols.append(2*side*np.einsum('pa,pi,pika->pk',u,v,d))
         out.append((np.hstack(cols),y[i],0))
     return out,[1-e[:,0].min(),e[:,1].max()-1]
 
-def actual_laws(X,T,axes,derivative,physical_scale=1.):
+def actual_laws(X,T,axes,derivative,physical_scale=1.,columns=tangent_columns):
     d=Distribution(T);h=d.p;H=h.H;s=np.sqrt(np.linalg.det(H))
     rho=np.linalg.norm(np.cross(T[...,0,:],T[...,1,:]),axis=-1)
     vals=np.array([np.log(H[0,0]/s),H[0,1]/s,d.affinity,np.log(rho.mean())+2*np.log(physical_scale)])
@@ -62,7 +62,7 @@ def actual_laws(X,T,axes,derivative,physical_scale=1.):
     B=d.world_gradient([-1.],[.5]).reshape(T.shape)
     lines=[]
     for a in axes:
-        _,dc=tangent_columns(X,T,a)
+        _,dc=columns(X,T,a)
         cross=np.einsum('...ika,...ja->k...ij',dc,T);dg=cross+cross.swapaxes(-1,-2)
         trace=np.einsum('k...ij,...ji->k...',dg,h.inverse)
         dC=.5*trace[...,None,None]*h.C-h.density[...,None,None]*(h.inverse@dg@h.inverse)
@@ -82,7 +82,7 @@ def acceleration(x,T,H,v,a):
     bv=dz@B[1:3];bvv=ddz@B[1:3]+np.array([dz[0]**2,2*dz[0]*dz[1],dz[1]**2])@B[3:]
     return bvv[:,None]*(a[0]-df*a[2])-(2*ddf*xv*bv+(dddf*xv*xv+ddf*xvv)*B[0])[:,None]*a[2]
 
-def geometry(F,scale,rad,axes):
+def geometry(F,scale,rad,axes,columns=tangent_columns,acceleration=acceleration,jets=jets):
     X,T,H=F[:,0],F[:,1:3],F[:,3:];n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1,keepdims=True)
     eig,feet=op.exposed_geometry(F,count=5)
     cut=[]
@@ -94,10 +94,10 @@ def geometry(F,scale,rad,axes):
         coords=np.linalg.solve(T[i]@T[i].T,T[i]@ch)
         cols=[]
         for a in axes:
-            pt,dp=tangent_columns(X[i],T[i],a)
+            pt,dp=columns(X[i],T[i],a)
             if j is None:
                 dc=acceleration(X[i],T[i],H[i],v,a);dw=np.einsum('i,ika->ka',v,dp)
-            else:dc=tangent_columns(X[j],T[j],a)[0]-pt;dw=dc
+            else:dc=columns(X[j],T[j],a)[0]-pt;dw=dc
             cols.append(s*(dc@n[i]-np.einsum('i,ika,a->k',coords,dp,n[i]))/den-z*2*(dw@w)/den)
         A=np.concatenate(cols)[None]
         for sign in (-1,1):cut.append((sign*A,np.array([sign*z-1]),None))
@@ -116,8 +116,8 @@ def geometry(F,scale,rad,axes):
         fd=(fixed(jets(F,axes,h*probe))-fixed(jets(F,axes,-h*probe)))/(2*h)
         pred=np.array([float((A@probe.ravel())[0]) for A,y,k in cut[1::2]])
         err=float(np.max(abs(fd-pred)/(1+abs(fd)))) if len(fd) else 0.
-        if err>5e-5:raise ArithmeticError(('physical curved shear focal and signed chord derivative',err))
-        print('curved spatial shear true focal and ordered-foot direction check',_GEOMETRY_CHECKS,err,flush=True)
+        if err>5e-5:raise ArithmeticError(('physical spatial-profile focal and signed chord derivative',err))
+        print('spatial profile true focal and ordered-foot direction check',_GEOMETRY_CHECKS,err,flush=True)
         _GEOMETRY_CHECKS+=1
     return cut
 
