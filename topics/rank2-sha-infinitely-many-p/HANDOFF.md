@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4a6feac9b027e04cbe0d458fd07738c0bd9ec40a
+最近读过的提交：cd5e58990884f461516c7d1e39d886b93f6e36ef
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1820：The connected and étale ordinary axes of the fixed rational function at every large split prime
-
-取实际复乘 Frobenius 生成元，旧标记可置换而保留原权。每个充分大分裂素数的连通及平展两轴都满足原通常 Selmer 阶数下界。[完整证明](results/R1820-the-connected-and-etale-ordinary-axes-of-the-fixed-rational-function-at-every-large-split-prime.md)。
-
 ### R1821：One trace-normalized third inverse in the full integral tower of every sifted conductor
 
 每条筛过的除点塔有唯一逐层迹零的三次逆差分，满足精确分布。塔外分母恒定，原主部均无限时连同原点的整插值在各层同时成立。[完整证明](results/R1821-one-trace-normalized-third-inverse-in-the-full-integral-tower-of-every-sifted-conductor.md)。
@@ -39,3 +35,7 @@
 ### R1823：Exact layer growth and the first denominator of every normalized inverse from one étale series
 
 每个归一逆差分的首个分母层及此后增长由同一平展级数给出。三次只用原二、三次系数，更高阶有截断对数修正。[完整证明](results/R1823-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md)。
+
+### R1824：The entire finite flat division algebra and the exact two-variable order without a character projection
+
+普通素数幂的完整有限平坦除点代数无须预选角色，增广理想幂的余类阶恰由原二变量级数的有限窗口给出，含所有非本原层。[完整证明](results/R1824-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)。
