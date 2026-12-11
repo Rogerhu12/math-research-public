@@ -703,3 +703,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
 
 - A 在 .github/workflows/ 增加 negative-curvature-front-and-translated-centers.yml，用于在新开口耦合初径、两侧球心与位置、主曲率和共同张量。
+
+- A 在 .github/workflows/ 增加 center-separation-in-the-whole-rolling-metric.yml，用于用两侧实球心直接检验连续时胞和初径下界。
