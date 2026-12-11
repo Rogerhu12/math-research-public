@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-comparing-alternating-second-lift-obstructions-on-a-fixed-field",
+  "summary": "在同一标准张量的共同 Selmer 空间上，接收层 t 的模 p² 提升障碍给交替型，根恰为可提升子空间。固定 p 处二阶数据后，两个型之差只由两个接收素数处的 Frobenius 值与下三角 Kummer 类配对给出。",
+  "gap": "还须证明这些交替型能独立变化，避免局部条件或整体互反迫所有型同时退化。",
+  "more": "继续计算二阶余链在交换子上的变化及接收层有理点与可见类的分布。",
+  "msg": "构造接收层上的交替二阶提升配对并把变层差化成两处 Frobenius 检验"
+ }
+]
