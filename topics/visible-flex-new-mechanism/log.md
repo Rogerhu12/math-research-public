@@ -216,3 +216,5 @@
 - A [全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
 
 - [反向卷盘的两张完整标记球与面积窗](results/R940-a-reverse-roll-has-an-all-phase-steiner-area-window-for-two-complete-flat-marked-balls-and-an-independent-planar-control.md)使两半径1.34硬标球全时保持平坦，裸面积可取124。[同一非凸闭球的整管、双号与自由片](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)给初径 ≤8.84168，全时 reach >.89029158242，两号末幅 >2.868114808/2.944491181，负脐间距改变 >.05864396。真实自由片对固定局部g <.801 ppm，全相总面积及两号高斯质量相同；整补盘共同度量与冻结精化仍欠。
+
+- A [共同与物理极点相容修正](results/R940-a-regular-common-tensor-correction-and-an-exact-polar-determinant-remove-the-fixed-pole-obstruction.md) 新共同 aa 添−(κ−κold)L²r²y³e^(−48r)/3取κ=−.2，物理极 H 由sinh/cosh全时detκ，完整M与三次XYZ仍自由，实续48721737757。
