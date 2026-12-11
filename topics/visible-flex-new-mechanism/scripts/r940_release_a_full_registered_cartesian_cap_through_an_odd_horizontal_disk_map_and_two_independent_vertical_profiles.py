@@ -142,7 +142,7 @@ def run(c,parent_path,continuation=None):
             z=c['build'](W,A,t,rr,nu);bt=W.interp(t,1)[2]
             if ctrl is not None:
                 q=ctrl['candidate'];pivot=z[q['r']][-1][0,q['j']*(nu//16)]
-            raw=[];position=[];rowR=[];rowU=[];s=[];w=[];H=[];weight=[];legacy=[];local=[];local_mark=[]
+            raw=[];position=[];rowR=[];rowU=[];registered_ii=[[],[],[]];s=[];w=[];H=[];weight=[];legacy=[];local=[];local_mark=[]
             for k,(dep,(Z,clock,H0,wref,ang,std)) in enumerate(z.items()):
                 Y=Z if field is None else field(dep,Z,t,pivot)
                 raw.append(Y);position.append(c['Med'].at_angle(Y[0],ang))
@@ -153,7 +153,13 @@ def run(c,parent_path,continuation=None):
                 Med=c['Med'];Z0=rest0[dep][0];speed,ell,qr=clock;B,B1,_=c['Tw'].frame_basis(c['F'],dep)
                 if continuation is not None:
                     rowU.append(Med.at_angle(ell*Y[2]/speed[:,None],ang))
-                    rowR.append(Med.at_angle(Y[1]+((qr+ell*(B1@bt))/speed)[:,None]*Y[2],ang))
+                    drift=(qr+ell*(B1@bt))/speed;speed_ratio=ell/speed
+                    rowR.append(Med.at_angle(Y[1]+drift[:,None]*Y[2],ang))
+                    # The omitted second derivatives of the longitude multiply Y_u. They are tangent,
+                    # including after each subsequent genuine ambient map, and vanish against its normal.
+                    registered_ii[0].append(Med.at_angle(Y[3]+2*drift[:,None]*Y[4]+drift[:,None]**2*Y[5],ang))
+                    registered_ii[1].append(Med.at_angle(speed_ratio[:,None]*(Y[4]+drift[:,None]*Y[5]),ang))
+                    registered_ii[2].append(Med.at_angle(speed_ratio[:,None]**2*Y[5],ang))
                 if t==0.:
                     T0r=Z0[1];T0u=Z0[2]
                 else:
@@ -178,6 +184,7 @@ def run(c,parent_path,continuation=None):
             if reference is None:reference=pts
             if continuation is not None:
                 p[1]=np.vstack(rowR);p[2]=np.vstack(rowU)
+                for k,v in enumerate(registered_ii,3):p[k]=np.vstack(v)
             world_data=(Ambient(Y,np.concatenate(local,axis=2)),Ambient(p,np.concatenate(local_mark,axis=2)),sp,wt,h,weight,reference)
             if continuation is not None:
                 world_data[1].radii=rr;world_data[1].angular=nu
