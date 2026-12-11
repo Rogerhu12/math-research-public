@@ -1,7 +1,7 @@
 # results：当前结论与完整历史索引
 
 - [闭合双模球的外圆标记与全径长](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：短参考材幅比<0.179；大坡参考有两个严格全局无穷小弯曲，但1ppm时同外壳的任两张帽材幅≤0.783223，任意外壳重登记也不足0.30D。
-- [保留真实内端的第二外坡](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)：将解析芯提前截在X=−3/4，加入完整外法坡0.815，重新匹配外端2、3模。 向外安装两活动帽，参考 $D<2.894012$、reach≥.29；双平极片给独立相位的去标下界。
+- [保留真实内端的第二外坡](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md) 已配两个外端自然模，微小闭体有0.592ppm与正去标距。四个真物的完整直径<2.774474。父15的全部匀弧材相位位移≤.133240；497列新八步实物的独网谱差 .095641。相同既定径规在1ppm下允许任逐纬倾圆，但该整类材幅<.029805。
 
 - [反向闭球全管与双号](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)仍成立。[真实面积根](results/R940-the-true-reverse-roll-area-parameters-separate-total-mean-curvature-and-a-strict-curvature-maximum-rules-out-frozen-refinement.md)上裸凸端面总平均曲率差 >2.06827530。[平领凹岛的内蕴填回](results/R940-any-isometry-of-two-convex-spheres-with-isolated-zero-total-curvature-islands-descends-to-the-true-convex-fillings.md)严排两端任意配准的精确等距及冻结趋零；没有从该门推出一次1 ppm数值。下一实物须把负曲率直接接入正帽，或改变凸填回假设。
 
@@ -23,7 +23,7 @@
 
 - [卷盘的运动非径小片、双足与整管](results/R940-a-short-rolled-disk-carries-a-moving-nonradial-cap-of-finite-positive-and-negative-curvature-with-a-complete-two-sided-tube.md)。早期短盘在任意闭补面下被两足排除；新盘裸体上有真正活动的正负曲率凹片，整时 reach 至少 .9748、初径至多 9.746，终相两号材料幅均超过 .3D₀，外环固定度量仍待接合。
 
-- [第五球的角径变化、立体角与法弦](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md) 给出固定初诱导张量的短弧、闭纬与三时共 Hessian 检验。平方径层把两端完整谱、双焦和有序远弦化为有限步凸窗；若闭星面的立体角密度比随径比非减，精确共同度量迫使两像刚性全等。在非轴材料点，所有时刻的方位一导、共同张量及其尺度可完全消去，剩一个闭圆盘上的最大特征值比；逐盒及真实喷容差给必要谱界。 对处方高度，十三相 Darboux 方程消去共同度量和两个水平坐标，三标水平三角形与四标秩二 Gram 再给普通谱窗；对处方子午面，方位一导还须沿闭路积分相容。 当整相可统一选择一个世界方向或平面时，所有材料切架及短弦给同一球面二次窗，真实位置候选由两种切架拟合产生。 若各相相对初形自由选两条空间轴仍共享一个材料高度，则整个紧闭等距族刚性。真实标点的最小高度差可由六列普通位置的一个特征值完全消轴。 全短弦网的交点共用横向位置时，其可达性等价于每组正边权的一个三阶调和能量矩阵窗。 在正面积材料内盘刚体复制真实初片后，选择一个全局正转能同时给过渡 Gram、双号焦分子与跨帽法弦分子的四元数二次窗。允许在初径保护球内改变共用初片，所有时刻按该候选真实初度量复价。 还原真实极点消除旧假重合；独网零复制焦比1.079361、普通足1.046745。
+- [第五球的角径变化、立体角与法弦](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md) 给出固定初诱导张量的短弧、闭纬与三时共 Hessian 检验。平方径层把两端完整谱、双焦和有序远弦化为有限步凸窗；若闭星面的立体角密度比随径比非减，精确共同度量迫使两像刚性全等。在非轴材料点，所有时刻的方位一导、共同张量及其尺度可完全消去，剩一个闭圆盘上的最大特征值比；逐盒及真实喷容差给必要谱界。 对处方高度，十三相 Darboux 方程消去共同度量和两个水平坐标，三标水平三角形与四标秩二 Gram 再给普通谱窗；对处方子午面，方位一导还须沿闭路积分相容。 当整相可统一选择一个世界方向或平面时，所有材料切架及短弦给同一球面二次窗，真实位置候选由两种切架拟合产生。 若各相相对初形自由选两条空间轴仍共享一个材料高度，则整个紧闭等距族刚性。真实标点的最小高度差可由六列普通位置的一个特征值完全消轴。 全短弦网的交点共用横向位置时，其可达性等价于每组正边权的一个三阶调和能量矩阵窗。 在正面积材料内盘刚体复制真实初片后，选择一个全局正转能同时给过渡 Gram、双号焦分子与跨帽法弦分子的四元数二次窗。允许在初径保护球内改变共用初片，所有时刻按该候选真实初度量复价。 还原真实极点消除旧假重合；九个实体层在独立新时材网上的谱差 .630766、焦比1.073413、普通足1.071678。
 
 - [第四个平行环面的正尺度与真实法球](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)。同一冻结张量的有限峰为 .34998135，两侧终端材料幅度及去标幅有严格下界；同物的连续厚度尚欠。
 
