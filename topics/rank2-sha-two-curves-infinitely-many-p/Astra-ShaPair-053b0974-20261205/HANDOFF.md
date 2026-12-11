@@ -44,6 +44,10 @@ R527–529 全塔剩余系统等于经典 Heegner 导数。任一非零则上述
 
 [全证](results/R57-534.md)。若经典剩余导数全零，局部迹消失阶的下界再提高两次。首项为五次且原 Ш[q] 非零时，必有三或四素因子的经典导数非零，原有理下降维数恰为四。
 
+## R535 — 原始层全部二项式矩的精确约化检出率
+
+[全证](results/R57-535.md)。在固定研究素数 q 和层 j 上，取次数 q^(j−1)+t 的轨道二项式矩。辅助素数 r≡−1 mod 4q 上至少一处约化检出的相对密度恰为 1−q^(−max(0,t+1−kⱼ))，一次检出即证 kⱼ≤t。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -52,6 +56,6 @@ R527–529 全塔剩余系统等于经典 Heegner 导数。任一非零则上述
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：寻找不受第一层局部首项局限的全局可除指数检验。
+下一步：把高精度经典导数也化为同一类约化读数，避免把下界局限于模 q。
 
-最近读点：cf7567586afcfcfd9c14bb2868d0885992bc1bb0
+最近读点：25341e06d52cd4eb14b8749f5c9f57041ddab438

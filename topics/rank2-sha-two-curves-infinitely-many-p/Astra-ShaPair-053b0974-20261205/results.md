@@ -329,3 +329,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.533.** [Dihedral action on the integral disk and the exact forced trace factor](results/R57-533.md). 存在整参数 w 使反射为取负，所有 qʳ 次循环位移恰为前 r+1 层极小多项式之积乘单位。旧平凡迹有形式 w(w²+q)L(w²)，且规范余切和等于 −2qL(−q)dw/(q+1)。
 
 - **R57.534.** [Order of the trace germ forced by the original Selmer dimensions](results/R57-534.md). 若经典剩余导数全零，局部迹消失阶的下界再提高两次。首项为五次且原 Ш[q] 非零时，必有三或四素因子的经典导数非零，原有理下降维数恰为四。
+
+- **R57.535.** [Exact detection law for every binomial moment on a primitive layer](results/R57-535.md). 在固定研究素数 q 和层 j 上，取次数 q^(j−1)+t 的轨道二项式矩。辅助素数 r≡−1 mod 4q 上至少一处约化检出的相对密度恰为 1−q^(−max(0,t+1−kⱼ))，一次检出即证 kⱼ≤t。
