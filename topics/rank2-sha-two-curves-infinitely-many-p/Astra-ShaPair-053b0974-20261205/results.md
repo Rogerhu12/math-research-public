@@ -423,3 +423,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.580.** [The ordinary tower of the Gaussian integer array detects the usual primary at the tower prime](results/R57-580.md). 用共轭 Fourier 变换和偶数导子指数的有限阶 Katz 插值，证明两个整测度的阶都等于 R398 的原消失半阶。原 p 主部有限等价于某层模 p^(k−1) 的主单位一次矩非零，两个位置同精度；有限时其阶沿塔无界。
 
 - **R57.581.** [The support of a single family of products over arbitrary Gaussian moduli](results/R57-581.md). 实部和虚部分别作整数指数，在任意相容高斯模数的单位群中作乘积。大 q 出现在某个乘积的阶中、阶中 q 的指数无界、原 q 主部有限三者等价。远离 q 的最小亏量等于原主部半长。全部复合投影由显式二阶递推给出。
+
+- **R57.582.** [Projective change of denominator and small representatives for almost all indices in a disk](results/R57-582.md). 固定 a 为 (1+i)³ 的倍数，若两分母的行列式被 8dN(a) 整除，系数严格相等。范数 X 的分母上，半径 X^α、α<1/2 的下标中除幂次节省的例外外，每项均能换到与原范数互素、长度至多 X^(α+δ) 的分母。
