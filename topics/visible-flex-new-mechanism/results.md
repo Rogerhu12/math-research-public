@@ -387,3 +387,5 @@
 - R940 已证明 [转角盘整时三接触](results/R940-three-directional-contacts-and-a-sharp-time-enclosure-for-rotating-material-disks.md) 径向共同g逐纬精确消去时间，至多三接触，固定方向内时只需投影。二次混合Gram检验有至多三倍的尖锐保守量，任意升阶有显式余量。
 
 - [全域正则的两个真实球图及有向面积协方差](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#whole-sphere-positive-angular-charts-and-a-separated-physical-covariance)。真实42段末物与起点球图全域Jac>.4309/.2840，归一面积协方差最大特征值分别>.52173及<.454；这两个球图的面积旋转轨道W₁>.06773。任意注册的共同度量另需两图完整失真预算。
+
+- [真42步闭球任配准误差严格大于0.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)。不钉任何标，整域面积协方差轨道W₁>.07128279；即使任取共同g及反向/保向登记，.0037也迫W₁<.0652100。原整族双积分、全管和双宏仍真；继续改实体，不单调旧材钟。
