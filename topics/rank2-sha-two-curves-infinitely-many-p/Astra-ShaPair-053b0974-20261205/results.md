@@ -341,3 +341,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.539.** [A second integral tensor when the one-prime tensor vanishes](results/R57-539.md). 若所有单素数导数均零，双素数导数均落在负号可除部分。只有两符号余秩为二和三才可能非零；这时所有读数由一个二次和三次外幂的张量给出。
 
 - **R57.540.** [A single integer for each auxiliary conductor over a fixed common field](results/R57-540.md). 改取 K=Q(√−119)。对一次辅助导子 ℓ 可先定义与研究素数无关、整除 ℓ+1 的整数 I_d(ℓ)。每个充分大的素因子 q 都给原通常主部有限，不限 q 的分裂型。排去任意有限素数集后只需在给定级数找到任一行 I_d(ℓ)>4。
+
+- **R57.541.** [Both complementary twists for the common auxiliary field have analytic rank one](results/R57-541.md). 对 E16303 和 E26061 的中心导数分别给出严格正区间与整数复算代码。K=Q(√−119) 的两个负号部分均秩一、整个通常 Ш 有限，充分大研究素数的全部负号方向都来自固定点。
