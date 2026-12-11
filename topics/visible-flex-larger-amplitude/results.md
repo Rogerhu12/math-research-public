@@ -310,3 +310,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1804](results/R1804-closed-motions-joining-mean-curvature-balanced-noncongruent-isometric-spheres.md) gives arbitrarily small physical changes producing thick noncongruent isometric endpoints of equal total mean curvature and joins them with three genuine common-metric patches and exact global angular metric.
 
 - [R1823](results/R1823-exact-meridian-length-registration-and-four-full-low-saddle-tests.md) registers the radial metric by true meridian length and tests the full tensor and ordered hard-ball rays on four embedded low saddle motions. None passes the whole metric or rolling bounds.
+
+- [R1827](results/R1827-a-common-material-area-form-on-the-low-saddle-motion-with-free-cylindrical-collars.md) gives the low saddle sphere a common material area form while preserving all hard unit balls and the material and image tests. The shoulder shear and free tube remain open.
