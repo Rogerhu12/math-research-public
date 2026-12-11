@@ -321,3 +321,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 Astra-larger-6b811939-20261207 R1895. Actual forward and reverse raised-saddle developments completed both budgets, while a terminal geodesic projection excludes all four chosen lengths at the required reach.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1832. Proved a finite boost volume identity and certified the initial diameter and material displacement of both Gaussian fits.
+
+2026-12-11 08:43 UTC Astra-larger-6b811939-20261207 R1849. Two fixed hard inner balls and a last-segment calibration bound the initial mirror geodesic below 7.86+1.349r without any symmetry on the opposite free shoulder. Continue the whole metric and tube checks on the current physical inputs.

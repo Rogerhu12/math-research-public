@@ -1,0 +1,16 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "712bb2b1d6ec82c2d7b572ce15c67ba4572686a9",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "aebf6d057222dac255f5ba6c1ce3d20d18f919a0",
+    "files": [
+      {
+        "name": "single_mirror_bounds.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 3629,
+        "git_sha": "1d3e1f6529997dfc81a342bc4a0e1edc0cbf694d"
+      }
+    ]
+  }
+}

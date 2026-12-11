@@ -89,3 +89,5 @@
 - [R1895](results/R1895-two-actual-geodesic-fronts-and-a-terminal-length-gate-on-the-aligned-raised-saddle.md) gives two physical geodesic developments and their common oblique disk incidence. Four full closed blends failed, with all final lengths below a proved terminal curvature-and-heading lower bound.
 
 - [R1832](results/R1832-the-exact-volume-coefficient-and-macroscopic-labels-of-two-fitted-spheres.md) The nine-parameter volume difference is a single cofactor coefficient. Both fitted Gaussian endpoints have strict signed-volume change and four-label displacement above one fifth of their actual initial diameter.
+
+- [R1849](results/R1849-the-initial-mirror-bound-needs-no-symmetry-of-the-opposite-shoulder.md) removes opposite-shoulder symmetry from R1845 using two actual off-arc hard interior balls, then proves the sharper initial mirror-geodesic bound L below 7.86+1.349r. The exact native rational certificate gives both centre-separation squares above 64.179.
