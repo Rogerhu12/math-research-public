@@ -153,3 +153,5 @@
 - [R1902](results/R1902-integrated-closure-and-time-resolution-for-the-coupled-physical-disks.md) lifts the 22-step joint state with integrated closure control. The five-term time law reaches sampled shoulder errors .00317 and .00561 at one eighth, .00224 and .00243 halfway. One independent high-space run stalls at 21 steps. Both miss the metric.
 
 - [R1906](results/R1906-the-inversion-compatible-free-waist-and-independent-physical-shoulders.md) constructs the free waist with exact second-order inversion matching. Four independent phases return, with half-time shoulder errors .000828 and .002088 at higher order. Early near-endpoint fits do not establish a stroke.
+
+- [R1856](results/R1856-a-same-boundary-test-for-the-mixed-derivative-of-the-physical-cap.md) reduces the full second form of the R1878 rim to two scalar comparison tests and develops the same fixed boundary heights with independently measured periods and metric errors.
