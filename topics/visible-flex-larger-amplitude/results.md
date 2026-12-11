@@ -308,3 +308,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1815](results/R1815-finite-metric-tests-on-explicitly-embedded-high-and-low-saddle-shoulders.md) tests three constrained physical fields on four embedded radial-graph motions, with a closed-form positive slope density and complete independent metric and rolling failures.
 
 - [R1804](results/R1804-closed-motions-joining-mean-curvature-balanced-noncongruent-isometric-spheres.md) gives arbitrarily small physical changes producing thick noncongruent isometric endpoints of equal total mean curvature and joins them with three genuine common-metric patches and exact global angular metric.
+
+- [R1823](results/R1823-exact-meridian-length-registration-and-four-full-low-saddle-tests.md) registers the radial metric by true meridian length and tests the full tensor and ordered hard-ball rays on four embedded low saddle motions. None passes the whole metric or rolling bounds.

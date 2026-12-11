@@ -535,3 +535,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1815. Four radial-graph fits retained global embeddedness and the initial diameter ceiling while their interior metric and rolling errors remained large.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1804. Balanced noncongruent marked spheres now belong to a single closed movie with three shared physical metric patches, and the full Cartesian fits reduce all three Gram errors.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1823. Four complete low saddle words used both boundary jets, a meridional length clock and ordered hard-ball rays. The measured meridian lengths and full metrics remained incompatible.

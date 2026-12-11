@@ -1,0 +1,76 @@
+{
+  "run": 48725277969,
+  "parameters": {
+    "python": "3.12",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "jax": "0.4.38 x64 CPU",
+    "inputs": [
+      "scripts/r1789/four_turn_rim.py",
+      "scripts/r1815/star_port_geometry.py",
+      "scripts/r1815/star_port_fit.py",
+      "scripts/r1823/meridian_star.py"
+    ],
+    "run": "MERIDIAN_STAR=<word> python -u meridian_star.py",
+    "fit": "17x24x5 first 40 iterations and 25x40x7 next 62, both with two extra radial sample pairs",
+    "check": "33x48x9 and 49x80x13 with three extra radial sample pairs"
+  },
+  "words": [
+    {
+      "word": "soft_shape",
+      "job": 149781166824,
+      "files": {
+        "meridian_star.json": {
+          "bytes": 16468,
+          "sha256": "d3e5cb040840c0696fd7335effdf8a3985852a313b2b74cf2b6493d159ddb58d"
+        },
+        "meridian_star.npz": {
+          "bytes": 3475,
+          "sha256": "124fadcf5dcc06c3b51d186674e8c6fb0affd7a80aea7d1d5e5f8148a3911b04"
+        }
+      }
+    },
+    {
+      "word": "short",
+      "job": 149781166917,
+      "files": {
+        "meridian_star.json": {
+          "bytes": 16527,
+          "sha256": "f85ad91a2a069e50a93a523c4f6eaddb3272a2f7637ccb01766ecd4bd8fb055f"
+        },
+        "meridian_star.npz": {
+          "bytes": 3477,
+          "sha256": "34e55e94071ccb6eabb452ed789a6c55988aa561b863b126746157e959aa4d38"
+        }
+      }
+    },
+    {
+      "word": "rolling",
+      "job": 149781167123,
+      "files": {
+        "meridian_star.json": {
+          "bytes": 16386,
+          "sha256": "4ee21b6df6bc6915bdd9972fbfedb5a8a17f05ce5fdb0dbb0eda72aba81afe9b"
+        },
+        "meridian_star.npz": {
+          "bytes": 3477,
+          "sha256": "2971e941999b1d4ae68dd79578a5a6e262f510bf32a575685cf261cb2c3df1b1"
+        }
+      }
+    },
+    {
+      "word": "middle",
+      "job": 149781167247,
+      "files": {
+        "meridian_star.json": {
+          "bytes": 16939,
+          "sha256": "cfc32490a01680ca3e1dd9b9ed3a6316e98e7602ed1ea7173e559b3a8b7e783e"
+        },
+        "meridian_star.npz": {
+          "bytes": 3476,
+          "sha256": "a0ed6ec2b627302e39997e90ad886f5fea263e15fb346f5d503167a00dc67882"
+        }
+      }
+    }
+  ]
+}
