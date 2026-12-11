@@ -55,3 +55,5 @@
 2026-12-11 15:52 UTC Astra-larger-6b811939-20261207 R1932. Normalized the total area by moving the complete caps within directed thickness margins. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 15:58 UTC Astra-larger-6b811939-20261207. Corrected the R1993 derivative by the half-angle identities. Its sign and the bracket are unchanged. Continue the staggered arm geometry.
+
+2026-12-11 15:58 UTC Astra-larger-6b811939-20261207. Updated the [remaining global statements](GAPS-Astra-larger-6b811939-20261207.md) for R2047, R2090 and the obstruction at the old corner. Separate the closed path with a certified tube from refinements at fixed reference. Continue the simultaneous fits.
