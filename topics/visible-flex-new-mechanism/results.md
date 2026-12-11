@@ -506,3 +506,5 @@
 - R940 已证明 [二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。
 
 - [Three physical coordinate profiles on the quarter torus](<results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md>) lower the maximum against the earlier frozen tensor to 0.320744048. The two accepted physical fields have distinct induced initial metrics and directed endpoint bounds.
+
+- [真正质量根全时两个Steiner矩的可逆性](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#both-steiner-moments-admit-a-single-real-inverse-on-the-entire-proved-gauss-mass-curve)。90372箱全有E>77.15391983与U>.10493120；平行面粗正则判据余1540箱。实际Gauss切边插值误差.06110大于错分面积误差3.513e−6。
