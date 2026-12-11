@@ -1,0 +1,227 @@
+name: Transport the exact material spin through both physical ellipse crowns
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-killing-transport-elliptical-shoulders.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Transport the exact material spin through both physical ellipse crowns ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["mirror","free"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      ELLIPSE_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - name: Restore the completed original shape without repeating its optimizer
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48784240651
+          github-token: ${{ github.token }}
+          name: true-ellipse-shoulder-${{ matrix.word }}-48784240651
+          path: ${{ runner.temp }}/original
+      - name: Restore the complete preceding embedding and its field producer
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48786303607
+          github-token: ${{ github.token }}
+          name: ellipse-killing-${{ matrix.word }}-48786303607
+          path: ${{ runner.temp }}/last
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fit and independently integrate the two physical spin-transport words
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cp "$RUNNER_TEMP/original/ellipse_shoulder.py" ellipse_shoulder.py
+          cp "$RUNNER_TEMP/last/ellipse_killing.py" ellipse_killing.py
+          cat > transport_ellipse.py <<'TRUE_ELLIPSE_TRANSPORT'
+          """Propagate the true material rotation and its derivative through both actual elliptical shoulders."""
+          from pathlib import Path
+          import os, hashlib, json
+          from types import SimpleNamespace
+          import numpy as np
+          from scipy.interpolate import RectBivariateSpline
+          from scipy.optimize import minimize
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          import ellipse_shoulder as old
+          import ellipse_killing as prior
+          
+          word=old.word
+          n=18 if word=='mirror' else 20
+          mirror=word=='mirror'
+          expected={'mirror':'26d6ee226e366778a1d9359148e404bfab70666fd265e606d30d1d6fb894f0a4','free':'4024a87bcbd8bfa1cff3e069d9107b453dd4ef7c175f51069b7a2647250addb6'}
+          warmfile=Path(os.environ['RUNNER_TEMP'])/'last'/'ellipse-killing.npz'
+          assert hashlib.sha256(warmfile.read_bytes()).hexdigest()==expected[word]
+          nodes,weights=np.polynomial.legendre.leggauss(96)
+          ang=(nodes+1)*np.pi/4
+          rho=float(weights@np.hypot(old.aa*np.sin(ang),old.bb*np.cos(ang))/2)
+          def dot(a,b):return j.sum(a*b,-1)
+          
+          class Transport:
+              def __init__(self,nq,ns):
+                  knots=np.linspace(.015,old.end-.015,n-4)
+                  B=old.straight+np.array([0,old.edge,old.turn-old.edge,old.turn,old.turn+.84*old.flat])
+                  self.s=np.unique(np.r_[np.linspace(0,old.end,ns),B,knots,old.end-.012,old.end-.006])
+                  self.s=self.s[np.r_[True,np.diff(self.s)>1e-10]]
+                  s=np.sort(np.r_[self.s,(self.s[:-1]+self.s[1:])/2]);self.q=np.arange(nq)*old.TAU/nq
+                  H=SimpleNamespace()
+                  H.s=s;H.q=self.q;H.S=j.asarray(old.base(s,n));H.A=j.asarray(old.angles(self.q,5,not mirror))
+                  H.sh=H.S.shape[-1],H.A.shape[-1],2
+                  H.nodes=j.asarray(np.stack((np.cos(self.q),np.sin(self.q),0*self.q),-1))
+                  H.tan=j.asarray(np.stack((-np.sin(self.q),np.cos(self.q),0*self.q),-1));H.up=j.array([0.,0.,1.])
+                  x=s-old.straight;th,k=old.bangle(x);off,up=old.displacement(x)
+                  anchor=old.cap+old.displacement(np.array([old.turn]))[0][0]+old.flat
+                  f,df,ddf=old.step((x-old.turn)/(.84*old.flat));df/=.84*old.flat;ddf/=(.84*old.flat)**2
+                  h=old.ellipse(self.q)
+                  h0=np.asarray([[(1-f)[:,None]*v for v in h],[-df[:,None]*v for v in h],[-ddf[:,None]*v for v in h]])
+                  h0[0,0]+=(-off+anchor*f)[:,None];h0[1,0]+=(-np.sin(th)+anchor*df)[:,None];h0[2,0]+=(-k*np.cos(th)+anchor*ddf)[:,None]
+                  z0=np.zeros_like(h0);z0[0,0]=(old.hardheight+old.straight+up)[:,None];z0[1,0]=np.cos(th)[:,None];z0[2,0]=(-k*np.sin(th))[:,None]
+                  H.h0=j.asarray(h0);H.z0=j.asarray(z0);self.ref=H
+                  self.freq=j.asarray(np.fft.fftfreq(nq,1/nq)).at[nq//2].set(0)
+                  self.xnorm=j.asarray(np.gradient(self.s)/np.mean(np.gradient(self.s)))[:,None]
+                  self.grad=jax.jit(jax.value_and_grad(self.objective));self.read=jax.jit(self.fields)
+              def dq(self,v):
+                  return j.fft.ifft(1j*self.freq*j.fft.fft(v,axis=1),axis=1).real
+              def fields(self,p):
+                  g,gs,gq,area,curv,support,radius,D,z,P,U,Q,UU,UQ,QQ=prior.Eliminate.frame(self,p)
+                  e=j.sqrt(j.maximum(g[...,0],1e-12));ell=area/e;w=g[...,1]/e
+                  e1=U/e[...,None];e2=(Q-w[...,None]*e1)/ell[...,None]
+                  N=j.cross(Q,U)/area[...,None]
+                  K=(dot(UU,N)*dot(QQ,N)-dot(UQ,N)**2)/area**2
+                  gamma=dot(UU,e2)/e;gq=dot(UQ,e2)/e
+                  co=j.stack((e,gamma,K),-1)
+                  def op(v,M):
+                      v1,v2,b=j.moveaxis(v,-1,0);a,gam,k=j.moveaxis(M,-1,0)
+                      return j.stack((gam*v2,-gam*v1+a*b,-k*a*v2),-1)
+                  def advance(v,args):
+                      dt,left,mid,right=args
+                      k1=op(v,left);k2=op(v+dt*k1/2,mid);k3=op(v+dt*k2/2,mid);k4=op(v+dt*k3,right)
+                      u=v+dt*(k1+2*k2+2*k3+k4)/6
+                      return u,u
+                  zero=j.zeros_like(self.freq);ini=j.stack((zero,zero+rho,zero),-1)
+                  _,rows=jax.lax.scan(advance,ini,(j.asarray(np.diff(self.s)),co[:-2:2],co[1::2],co[2::2]))
+                  v1,v2,b=j.moveaxis(j.concatenate((ini[None],rows)),2,0)
+                  base=lambda arr:arr[::2]
+                  e,ell,w,K,ga=[base(x) for x in (e,ell,w,K,gq)]
+                  A=(self.dq(v1)-ga*v2+b*ell)/ell
+                  B=(self.dq(v2)+ga*v1-b*w)/ell
+                  Wk=(self.dq(b)-K*(v1*ell-v2*w))/ell
+                  vq=v2/ell;vs=(v1-w*vq)/e
+                  # Independent scalar V(K) read uses q spectral differentiation and the physical irregular s grid.
+                  Ks=j.gradient(K,j.asarray(self.s),axis=0)
+                  source=vs*Ks+vq*self.dq(K)
+                  return A,B,Wk,vs,vq,b,source,base(curv),base(support),base(radius),base(D),base(area),base(z)
+              def objective(self,p,price):
+                  A,B,Wk,vs,vq,b,source,k,h,r,D,ar,z=self.fields(p)
+                  soft=lambda x:j.sqrt(1+x*x)-1
+                  def agg(v):return j.mean(soft(v)*self.xnorm)+.06*j.max(soft(v))
+                  # The zero of A,B makes the propagated field a Killing field, including the remaining connection row by integrability.
+                  # A,B are the two actual strains; Wk and the least-residual plane clock regularize the physical shooting.
+                  score=agg(A)+agg(2*B)+.005*agg(Wk)+.02*j.mean(soft(vs[-1])+soft(vq[-1]-1))
+                  shape=agg(j.maximum(k-old.curvlim,0))+agg(3*j.maximum(.557-h,0))+agg(4*j.maximum(r-2.76,0))
+                  return score+price*shape+agg(9*j.maximum(.015-D,0))+agg(8*j.maximum(.015-ar,0))+agg(3*j.maximum(.10-z,0))+1e-5*j.sum(p*p)
+              def report(self,p,flow):
+                  D=tuple(map(np.asarray,self.read(j.asarray(p))))
+                  A,B,Wk,vs,vq,b,source,k,sup,r,Rad,area,z=D
+                  op=abs(B)+np.hypot(A,B);index=np.unravel_index(np.argmax(op),op.shape)
+                  F=dict(strain=float(op.max()),mix=float(np.max(abs(A))),angular=float(np.max(abs(2*B))),
+                      WK=float(np.max(abs(Wk))),VK=float(np.max(abs(source))),at=[float(self.s[index[0]]),float(self.q[index[1]])],
+                      port_axial=float(np.max(abs(vs[-1]))),port_angular=[float(vq[-1].min()),float(vq[-1].max())],
+                      port_spin=[float(b[-1].min()),float(b[-1].max())],maxcurv=float(k.max()),min_support=float(sup.min()),
+                      radius=float(r.max()),min_area=float(area.min()),min_horizontal_curvature_radius=float(Rad.min()),min_height=float(z.min()))
+                  if flow:F['actual_flow']=self.flow(p,vs,vq)
+                  return F
+              def flow(self,p,vs,vq):
+                  # Only the evaluated comparison field is cut to the exact unit clock on the final flat collar.
+                  t=old.step((self.s-(old.end-.012))/.006)[0][:,None];vs=vs*(1-t);vq=(1-t)*vq+t
+                  tail=5;qq=np.r_[self.q[-tail:]-old.TAU,self.q,self.q[:tail]+old.TAU]
+                  def sp(v):return RectBivariateSpline(self.s,qq,np.concatenate((v[:,-tail:],v,v[:,:tail]),axis=1),kx=3,ky=3,s=0)
+                  S,T=sp(vs),sp(vq)
+                  s,q=np.meshgrid(np.linspace(0,old.end,25),old.TAU*np.arange(48)/48,indexing='ij');s=s.ravel();q=q.ravel()
+                  initial=s.copy()
+                  J=np.tile(np.eye(2),(len(s),1,1));Y=np.column_stack((s,q,J.reshape(-1,4)))
+                  def rhs(y):
+                      a=np.clip(y[:,0],0,old.end);th=y[:,1]%old.TAU
+                      d=np.stack((np.stack((S.ev(a,th,dx=1),S.ev(a,th,dy=1)),-1),np.stack((T.ev(a,th,dx=1),T.ev(a,th,dy=1)),-1)),axis=1)
+                      return np.column_stack((S.ev(a,th),T.ev(a,th),(d@y[:,2:].reshape(-1,2,2)).reshape(-1,4)))
+                  _,U,V=prior.Eliminate.labels(self,s,q,p);f=np.stack((U,V),-1)
+                  Li=np.linalg.inv(np.linalg.cholesky(np.swapaxes(f,1,2)@f))
+                  out=[];count=96
+                  for i in range(count):
+                      dt=np.pi/(2*count);d1=rhs(Y);d2=rhs(Y+dt*d1/2);d3=rhs(Y+dt*d2/2);d4=rhs(Y+dt*d3)
+                      Y+=dt*(d1+2*d2+2*d3+d4)/6
+                      if (i+1)%(count//4)==0:
+                          _,U,V=prior.Eliminate.labels(self,np.clip(Y[:,0],0,old.end),Y[:,1],p)
+                          jac=Y[:,2:].reshape(-1,2,2);f=np.stack((U,V),-1)@jac
+                          err=Li@(np.swapaxes(f,1,2)@f)@np.swapaxes(Li,1,2)-np.eye(2)
+                          out.append(dict(phase=(i+1)/count,three=[float(np.max(abs(err[:,a,b]))) for a,b in ((0,0),(0,1),(1,1))],
+                            escaped=float(max(0,-np.min(Y[:,0]),np.max(Y[:,0])-old.end)),minjac=float(np.linalg.det(jac).min())))
+                  return out
+          def main():
+              p0=np.load(warmfile)['coeff'];low=Transport(48,63);fine=Transport(100,173)
+              data=dict(word=word,starting={},stages=[])
+              for a in (0.,.3,1.):
+                  data['starting'][str(a)]=fine.report(a*p0,False)
+              print('INITIAL_KILLING_TRANSPORT',json.dumps(data['starting'],allow_nan=False),flush=True)
+              a=min((0.,.3,1.),key=lambda a:data['starting'][str(a)]['strain']+2*max(0,data['starting'][str(a)]['maxcurv']-old.curvlim));p=a*p0
+              for limit,price in ((55,.18),(70,.48)):
+                  def fun(v):
+                      l,d=low.grad(j.asarray(v),price)
+                      if not np.isfinite(float(l)) or not np.isfinite(np.asarray(d)).all():return 1e28,2e4*(v-p)
+                      return float(l),np.asarray(d)
+                  R=minimize(fun,p,jac=True,method='L-BFGS-B',bounds=[(-.52,.52)]*len(p),options=dict(maxiter=limit,maxls=25,ftol=1e-13,maxcor=14))
+                  p=R.x;state=dict(iterations=int(R.nit),reason=str(R.message),coarse=low.report(p,False),fine=fine.report(p,True))
+                  data['stages'].append(state);print('SHOULDER_TRANSPORT_RETURN',json.dumps(state,allow_nan=False),flush=True)
+                  Path('transport-ellipse.json').write_text(json.dumps(data,allow_nan=False)+'\n')
+                  np.savez_compressed('transport-ellipse.npz',coeff=p)
+          if __name__=='__main__':main()
+          TRUE_ELLIPSE_TRANSPORT
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u transport_ellipse.py
+          wc -c transport-ellipse.json transport-ellipse.npz
+          sha256sum transport-ellipse.json transport-ellipse.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: transported-ellipse-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/transport-ellipse.json
+            ${{ runner.temp }}/transport-ellipse.npz
+            ${{ runner.temp }}/transport_ellipse.py
+          retention-days: 90
