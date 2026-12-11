@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-same-residual-classes-lift-to-arbitrarily-high-selmer-levels-after-restriction**](results/R2119-the-same-residual-classes-lift-to-arbitrarily-high-selmer-levels-after-restriction.md) 已证明。在好约化至二次扭曲情形，原塔同一个剩余 Selmer 子空间限制到 j≥2m+2l+6 后能对任意 l 提升到 p^{l+1}。其加性部分维数 ≥(p−3)[K_m:K₁]−h₀(m)−O_t(p^{2m−2})，h₀ 为 p 位分裂类秩。证明以局部范数和有限模 Cassels–Tate 配对投影合并各高度。
+
+还需控制分裂类秩、这些限制后的实际提升和其他约化。
+
 [**R2119-a-polynomial-upper-bound-for-all-seven-original-pell-neighbourhoods-by-mixed-siegel-units**](results/R2119-a-polynomial-upper-bound-for-all-seven-original-pell-neighbourhoods-by-mixed-siegel-units.md) 已证明。在七行 Pell 邻域用实际三、四挠标记和 p 层的混合 Siegel 单位，取得实二次调节子与 Pell 单位的非零二对数式。全部七行均得 1+|n|≍1+H≪p R_{cp} log p≪p^{3/2} log²p，有效且 c 有界。
 
 还需要把随 p 增长的 Pell 指数范围压到绝对有界，或另外排除这些实际参数。
