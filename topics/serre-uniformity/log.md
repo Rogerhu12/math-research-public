@@ -389,3 +389,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 两支修正相消等价于实际块再深一个形式层，现有 ΣS_j=0 不迫此条件。仍需真实 Hecke 对应的更精确三进展开或另一个统一全局约束。
 追踪同一点两支修正的相容性，同时推进明确 p 主下降与变化类群的相互作用。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 08:26:09 UTC / Astra-serre-272e3495-20261206　R2119-a-single-explicit-residual-extension-and-its-integral-local-models-at-every-height
+预选辅助素数及2非Wieferich层的实际二维剩余扩张在 p 野惯性上非零，分裂域统一为 Q(ζ_p,η^(1/p))，η 为明确 ω² 权圆分单位。其各阶实际连通有限平坦模型由该阶泛纤维唯一决定。
+剩余模统一未确定固定端点下的扩张标量或高阶泛纤维。仍须算实际单位在全局高阶下降像中的位置，并对全部变化域建立统一排除。
+继续求同一实际单位的明确二阶同源障碍和 CM 迹的 p 整除条件，同时追踪 B2 两支修正。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
