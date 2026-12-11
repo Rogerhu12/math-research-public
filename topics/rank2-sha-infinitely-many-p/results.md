@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2091（The first ordinary logarithmic coefficient and nonvanishing after every finite difference）**。首壳 $721$ 的 $(a,b)=(12,23+4\sqrt{-3})$ 或 $(4\sqrt{-3},25+4\sqrt{-3})$ 必有非零权，故所有大射线素的 $H_p$ 在 721 首次非零。对任意 $p,k$，每个 $U_p^k(U_p^2-1)H_p$ 都有无穷多个有理线性无关系数，可全选在极限形式的零系数上。经典调和幂的同一有限运算也最终在 721 非零。[完整证明](results/R2091-the-first-ordinary-logarithmic-coefficient-and-nonvanishing-after-every-finite-difference.md)。
+
 - **R2090（The entire ordinary denominator sequence and its analytic factorial blocks）**。同一复系数趋零的有理级数及倒数在强射线每个有限通常主部处，首分母位置 $N=p^{2+t_p}$ 后，每个长 $N$ 的块经 $m!/\lambda^m$ 归一都在 $m$ 上超收敛，整块模 $p$ 重复原块。前缀公分母的该处指数恰为 $m+v_p(m!)$。强射线新增分母素数个数的生成函数有单位圆自然边界当且仅当此射线上有无穷多处有限。[完整证明](results/R2090-the-entire-ordinary-denominator-sequence-and-its-analytic-factorial-blocks.md)。
 
 - **R2089（Two angular characters of the entire ordinary table and its exact possible valuation strata）**。对 R2080 的实际双槽表，非零必 $5\nmid ab$ 且恰一坐标的 $\sqrt{-3}$ 赋值为一或二。先用共同二倍拉回降至度 90，按三处有限 Heisenberg 空间分解中心评价，得每一方向至多两个独立角角色，赋值二的支只剩二次角色。[完整证明](results/R2089-two-angular-characters-of-the-entire-ordinary-table-and-its-exact-possible-valuation-strata.md)。
