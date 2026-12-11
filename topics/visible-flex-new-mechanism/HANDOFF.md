@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：aa83fc666578619b3eaa2b1930773d6167f10cbc。
+最近已读公开根与本题 README 的提交：d3d1b5774525ef17e864a23bc4ec10da53ff9a70。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。
 
-[真端物再100步](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#refined-parity-and-four-inserted-knots-on-the-paired-equations) 插四结、提高双奇偶频后极喷K=.926249，独网6.781/6.581ppm，焦.963286，端差.90189488。
+[第二对闭球全域7.5ppm](results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) 同材两真实端物，268710叶无余，D₀<2.989、两端reach≥.299、材签>.901894879、异像，同g误<7.5e−6。仍欠全程、1ppm及固定数据精化。
 
 [镜缝、极和实焦峰](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#real-boundary-values-four-further-supports-and-independent-focal-sites) 38步后放四个腰型再52步，腰移.094196仍保材签，细网谱.048441、焦1.089594，未过；转同材实盘。
 

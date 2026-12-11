@@ -514,3 +514,5 @@
 - 2026-12-11 17:57:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。
 
 - [释放新双积分球两端的全部对应，六真标两号位移>2.261873/2.381020，六个纬向扭转全局插值](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#six-freely-matched-material-points-have-an-explicit-positive-global-spherical-interpolation-on-the-two-invariant-physical-spheres)
+
+- 2026-12-11 18:05:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [第二对闭球全域7.5ppm](results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) 同材两真实端物，268710叶无余，D₀<2.989、两端reach≥.299、材签>.901894879、异像，同g误<7.5e−6。仍欠全程、1ppm及固定数据精化。

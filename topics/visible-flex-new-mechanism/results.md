@@ -514,3 +514,5 @@
 - [第276站起的42次真实改形：全时精确保面积和总均曲率、reach≥.80762>D₀/10、双宏>.30011D₀、去标>.1536；原两标仍严排1ppm](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-exact-two-integral-continuation-has-a-complete-normal-tube-at-the-actual-required-radius)
 
 - [释放新双积分球两端的全部对应，六真标两号位移>2.261873/2.381020，六个纬向扭转全局插值](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#six-freely-matched-material-points-have-an-explicit-positive-global-spherical-interpolation-on-the-two-invariant-physical-spheres)
+
+- R940 已证明 [第二对闭球全域7.5ppm](results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) 同材两真实端物，268710叶无余，D₀<2.989、两端reach≥.299、材签>.901894879、异像，同g误<7.5e−6。仍欠全程、1ppm及固定数据精化。
