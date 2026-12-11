@@ -272,3 +272,5 @@
 - [R1799](results/R1799-two-wide-isometric-saddle-disks-on-a-closed-four-turn-sphere.md) retains two radius-6/5 isometric saddle disks and the full four-turn belt on a closed sphere with initial diameter at most 9.962 and terminal whole-image gap at least .139.
 
 - [R1793](results/R1793-a-local-curvature-test-makes-large-closed-material-motion-change-the-whole-image.md) proves that the exact R1785 metric has a finite isometry group on every connected closed C1 completion. A low-regularity argument then forces some high-material-displacement time to have a genuinely changed whole image. It applies at strong spatial C2 regularity and requires no terminal width bound.
+
+- [R1822](results/R1822-continuous-whole-movie-with-a-jointly-designed-metric.md) completes all four jointly coupled whole-movie budgets with continuous cubic time, exact central two-jets, free pole translations and a shared metric design. Full 49-time actual-initial-metric checks are retained. The finer fits still have large Gram errors, and the original unscaled step cap is diagnosed by R1826.
