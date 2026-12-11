@@ -97,6 +97,15 @@ def polynomial_moments(controls,nonconstant):
             second=sum(i*i*(i*i-1)*abs(row[i])/3 for i in range(2,N))
             window.append(value+arb(0,1)*(err0+rad*abs(slope)+rad*rad*second/2))
         return window
+    # First-kind interpolation aliases T_k to zero or +/-T_i with i<N.
+    # In x=2t-1, both of their second derivatives are bounded by k^4/3.
+    from math import comb
+    q=(-eta).exp()
+    sums=[1/(1-q),q/(1-q)**2,q*(1+q)/(1-q)**3,
+          q*(1+4*q+q*q)/(1-q)**4,q*(1+11*q+11*q*q+q**3)/(1-q)**5]
+    tail4=q**N*sum(comb(4,j)*N**(4-j)*sums[j] for j in range(5))
+    eval_window.second_bounds=[
+        4*sum(abs(row[k])*k*k*(k*k-1)/3 for k in range(2,N))+16*B*tail4/3 for row in co]
     return eval_window,[N,h,str(tail)]
 
 
