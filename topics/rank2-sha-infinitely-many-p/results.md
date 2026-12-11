@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1829（The nonsplit quotient of the finite Weil weights and the identically zero split summand）**。分裂壳的全和抵消，非分裂简单商为奇一元 Weil 表示。每个非分裂壳能保留非零的单点权。[完整证明](results/R1829-the-nonsplit-quotient-of-the-finite-weil-weights-and-the-identically-zero-split-summand.md)。
+
 - **R1828（An intrinsic inert logarithm and the whole harmonic theta series for the original primary）**。惰性辅助素数的权与起点无关。所有嵌入壳给完整环类导数，正号剩余维数至少三迫使整张权二分之七的调和 theta 消失。[完整证明](results/R1828-an-intrinsic-inert-logarithm-and-the-whole-harmonic-theta-series-for-the-original-primary.md)。
 
 - **R1827（Two vanishing moments for every ring class character of order p without tame acyclicity）**。对任意类数和所有与原水平互素的导子，正号剩余维数至少三迫使全部 p 阶环类角色的两枚原矩消失，去掉驯局部无同调限制。[完整证明](results/R1827-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)。

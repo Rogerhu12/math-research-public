@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5f7e31e5b2c7d836c6a1b8f3e90d893fdfc74408
+最近读过的提交：77feb29664d54563833855bc5a84c1d169973905
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1825：An equivalence on the entire first division scheme and sifting every other study factor
-
-在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。[完整证明](results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)。
-
 ### R1826：Linear independence of all fixed ring class fibers at every sufficiently deep primitive character
 
 固定低层的各整纤维在任一充分深本原角色上的加权和，对任意预先固定有限域线性无关。仍需控制平凡频率。[完整证明](results/R1826-linear-independence-of-all-fixed-ring-class-fibers-at-every-sufficiently-deep-primitive-character.md)。
@@ -39,3 +35,7 @@
 ### R1828：An intrinsic inert logarithm and the whole harmonic theta series for the original primary
 
 惰性辅助素数的权与起点无关。所有嵌入壳给完整环类导数，正号剩余维数至少三迫使整张权二分之七的调和 theta 消失。[完整证明](results/R1828-an-intrinsic-inert-logarithm-and-the-whole-harmonic-theta-series-for-the-original-primary.md)。
+
+### R1829：The nonsplit quotient of the finite Weil weights and the identically zero split summand
+
+分裂壳的全和抵消，非分裂简单商为奇一元 Weil 表示。每个非分裂壳能保留非零的单点权。[完整证明](results/R1829-the-nonsplit-quotient-of-the-finite-weil-weights-and-the-identically-zero-split-summand.md)。
