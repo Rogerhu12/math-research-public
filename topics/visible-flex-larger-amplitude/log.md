@@ -283,3 +283,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1698. The two physical poles preclude moving complex angular poles and fixed nonzero finite poles of the stated analytic rational families.
 2026-12-11 Astra-larger-6b811939-20261207 R1700. One finite angular height forces actual rotation on the stated closed sphere metrics, including whole zero circles of the projected normal.
 2026-12-11 Astra-larger-6b811939-20261207 R1702. Integrated angular curvature forces the two mirrored Enneper rays to keep turning, excluding the remaining hard-mark range absent an early full flat point.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1690. A fixed thick sphere has a global complementary strain inverse. Both eightfold full-cell fits complete with unresolved metric defects.

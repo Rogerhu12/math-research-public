@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: dbf40bcaac1afbd8abf93f19d3f0525137ffa4a1
+Latest README comparison: b7cba15488d18bd7ffb8bb87723599890024a5ac
 
 [Previous history](https://github.com/Rogerhu12/math-research-public/blob/2e7b9c954d64c773e7b0526c3e1a42f2c27e9efb/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all recent results](results.md). R1600 gives a thick initial sphere, R1640 a common conformal class and area on a torus. R1650 is a moving disk with a full fixed metric needing closure and a large stroke.
 
@@ -35,3 +35,5 @@ Latest README comparison: dbf40bcaac1afbd8abf93f19d3f0525137ffa4a1
 [R1700](results/R1700-one-first-harmonic-height-determines-a-closed-rotational-sphere.md) closes the first-harmonic case on embedded spheres with $|r_s|<1$ between poles. Normalizing adjacent parallels recovers a circle even at a degenerate stationary radius. If also $\sup(r_s^2+r r_{ss})<4$, any one finite height forces actual rotation, as does a rational height under R1698.
 
 [R1702](results/R1702-two-reflected-enneper-caps-need-a-flat-mirror-point-or-smaller-material-motion.md) shows that the two reflected Enneper caps require a flat mirror point before any positive shoulder curvature, or every compensated two-cap mark stays below $.194D_0$ in the stated radial registration. Integrated Codazzi forces a later two-ray support comparison. This also closes the former $.54$ ordinary-turn proposal of R1496.
+
+[R1690](results/R1690-a-single-thick-sphere-with-a-global-complementary-strain-inverse.md) proves a global linear inverse on the four-condition complementary range of one thick rotational sphere with two exact angular kernels. An odd-denominator optical action gives high-mode separation of order $j/\log j$. A separate Diophantine input admits exact return conjugacy after an optical control. Nonlinear fixed-metric continuation remains open. The eightfold-cell Cartesian fits and all their source identities are recorded with the result.
