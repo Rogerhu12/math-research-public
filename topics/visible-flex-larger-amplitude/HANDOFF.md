@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 581d17a13c2d9b4baa5503adf1ce493e7ede8ae0
+Latest README comparison: 5c4ac46ae1c83703f40f65c7b1c79878768a9241
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -53,3 +53,5 @@ Latest README comparison: 581d17a13c2d9b4baa5503adf1ce493e7ede8ae0
 [R1931](results/R1931-a-fixed-four-turn-belt-with-a-macroscopic-quarter-material-slide.md) freezes a new four-turn belt. Its quarter slide and fixed polar marks give material discrepancy above 2.07, reach above .998 and initial diameter below 9.84 on a closed geometric movie with genuine image change. A single static shoulder with angle-independent metric remains to be built.
 
 [R1922](results/R1922-reconstructed-principal-curvatures-and-off-grid-material-defects.md) differentiates the integrated angular correction in both the actual curvature and its fit derivative. Four continued states improve both physical Gram rows but three violate 3.014 on independent grids. The low half-phase curvature peak is on the omitted mirror.
+
+[R1930](results/R1930-propagation-of-the-highest-angular-harmonic-on-a-clock-band.md) shows constancy of the highest second-form harmonic on each strictly monotone or constant-radius interval, assuming only pointwise finite degree. With locally bounded degree, axial equivariance continues from a circular port even through arbitrary critical sets of the warping function.

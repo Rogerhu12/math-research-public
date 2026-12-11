@@ -173,3 +173,5 @@
 - [R1931](results/R1931-a-fixed-four-turn-belt-with-a-macroscopic-quarter-material-slide.md) freezes a new four-turn belt. Its quarter slide and fixed polar marks give material discrepancy above 2.07, reach above .998 and initial diameter below 9.84 on a closed geometric movie with genuine image change. A single static shoulder with angle-independent metric remains to be built.
 
 - [R1922](results/R1922-reconstructed-principal-curvatures-and-off-grid-material-defects.md) differentiates the integrated angular correction in both the actual curvature and its fit derivative. Four continued states improve both physical Gram rows but three violate 3.014 on independent grids. The low half-phase curvature peak is on the omitted mirror.
+
+- [R1930](results/R1930-propagation-of-the-highest-angular-harmonic-on-a-clock-band.md) shows constancy of the highest second-form harmonic on each strictly monotone or constant-radius interval, assuming only pointwise finite degree. With locally bounded degree, axial equivariance continues from a circular port even through arbitrary critical sets of the warping function.
