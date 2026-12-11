@@ -244,3 +244,5 @@
 - [R1779](results/R1779-normalized-material-arclength-and-latitude-poses-on-the-balanced-sphere.md) gives an exact two-equation arclength and pose reduction. Four physical polar-to-waist fits reached an independently measured angular error of roughly 1–11 ppm, with substantial radial and mixed errors.
 
 - [R1781](results/R1781-smooth-geometric-caps-and-two-rigid-curved-polar-disks-on-the-four-turn-belt.md) closes R1777 to smooth embedded spheres with diameter below 9.97 initially, all-time reach above .998, material discrepancy above 2.04 and image discrepancy above .24. Both curved polar disks and the four-turn belt have exact first forms. Metrics on two intervening annuli remain open.
+
+- [R1776](results/R1776-a-spatial-geodesic-waist-on-the-thick-endpoint-spheres.md) constructs two nonplanar waist motions for each certified sphere, with exact metric, curvature below 2.40 and positive weighted support on a fixed-width ribbon. Four full annular fits retain the hard waist but miss the meridional metric.
