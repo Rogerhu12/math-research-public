@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=d6452dd171ff0d4a370cdda92f1be81ffdcfd437
+          baseline=607ea7ef8230d698439f957ebe51047502875292
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,152 +26,161 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Test two-sided passages across the three platform parameters
+      - name: Certify the whole three-parameter platform region by two pairs of exits
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Two independent paths to an intermediate point followed by two rays.
+          // A closed parameter cover for a simultaneous platform mark on each arm.
           #include <bits/stdc++.h>
           using namespace std;
-          constexpr double Pi=3.14159265358979323846;
-          double tau,B,R,arm;
-          struct V{
-           double x=0,y=0,z=0;
-           V operator+(V a)const{return {x+a.x,y+a.y,z+a.z};}
-           V operator-(V a)const{return {x-a.x,y-a.y,z-a.z};}
-           V operator*(double k)const{return {x*k,y*k,z*k};}
-           double dot(V a)const{return x*a.x+y*a.y+z*a.z;}
-           double sq()const{return dot(*this);}
-           double norm()const{return sqrt(sq());}
-           V rot(double a)const{return {x*cos(a)-y*sin(a),x*sin(a)+y*cos(a),z};}
-          };
-          struct Mark{V p,n;};
-          double cap(double a){if(a<=0)return 0;if(a>=1)return 1;double p=exp(-1/a);return p/(p+exp(-1/(1-a)));}
-          constexpr double eps=.001,kappa=3.45,W=Pi/kappa+eps;
-          double d0=0,h0=0;
-          void ramp(){
-           int N=1000;
-           double b=0;
-           for(int i=0;i<N;i++){
-            double db=kappa*cap((i+.5)/N)*eps/N;
-            d0+=cos(b+db/2)*eps/N;h0+=sin(b+db/2)*eps/N;b+=db;
-           }
-           d0-=sin(b)/kappa;h0-=(1-cos(b))/kappa;
+          using D=long double;
+          static_assert(numeric_limits<D>::digits>=64);
+          constexpr D Pi=3.141592653589793238462643383279502884L;
+          
+          
+          constexpr D eps=.000001L,T=.78L,kappa=3.45L,A=2.001L+Pi/kappa,Z=2/kappa;
+          D sq(D t){return t*t;}
+          D sn(D x){
+           assert(abs(x)<1.6L); D v=x,y=x;
+           for(int n=2;n<=24;n+=2){y*=(-x*x)/(n*(n+1));v+=y;}return v;
           }
-          Mark cylinder(double x,double y){
-           if((x>.99999999&&x<1.00100001)||(x>1+W-.00100001&&x<1+W+.00000001))return {{},{}};
-           if(x<=1)return {{x,y,0},{0,0,1}};
-           if(x>=1+W)return {{2+W-x,y,2*(h0+1/kappa)},{0,0,-1}};
-           double a=clamp(kappa*(x-1-eps/2),0.,Pi),s=sin(a),c=cos(a);
-           return {{1+d0+s/kappa,y,h0+(1-c)/kappa},{-s,0,c}};
+          D cs(D x){
+           assert(abs(x)<1.6L); D v=1,y=1;
+           for(int n=1;n<=23;n+=2){y*=(-x*x)/(n*(n+1));v+=y;}return v;
+          }
+          D arc(D t){
+           if(t<0||t>.99999999L)return 20;
+           D g=asin(t)+.000001L;
+           return g>=0&&g<1.57079632L&&sn(g)>t+1.e-12L?g:20;
+          }
+          D rt(D x){
+           D t=sqrt(max(x,0.L));assert(t>=0&&abs(t*t-max(x,0.L))<1.e-13L);return t;
           }
           
-          constexpr double A=2+W,T=.78;
-          double Z=2/kappa;
-          double upper(V d,V n){
-           d=d*(1/R);
-           double q=d.sq(),z=abs(d.dot(n)),a=q+2*z;
-           if(a>=7.999999)return 30.;
-           if(q<2*z)return 2*asin(.5*sqrt(q));
-           return atan2(sqrt(max(0.,q-z*z)),1+z)-acos((4+a)/(4*sqrt(1+a)))+2*asin(sqrt(a/8));
+          struct V{
+           D x=0,y=0,z=0;
+           V operator+(V a)const{return {x+a.x,y+a.y,z+a.z};}
+           V operator-(V a)const{return {x-a.x,y-a.y,z-a.z};}
+           V operator*(D k)const{return {x*k,y*k,z*k};}
+           D dot(V a)const{return x*a.x+y*a.y+z*a.z;}
+           D norm()const{return rt(dot(*this));}
+           V turn(int s)const{
+             constexpr D b=.86602540378443864676L;return {-.5L*x-s*b*y,s*b*x-.5L*y,z};
+           }
+          };
+          struct Mark{V p,n;};
+          Mark cyl(D x,D y,int sign){
+           D a=3.45L*(x-1.0005L);assert(a>0&&a<Pi);
+           D s=a>Pi/2?sn(Pi-a):sn(a),c=a>Pi/2?-cs(Pi-a):cs(a);
+           return {V{1.0005L+s/kappa,y,(1-c)/kappa}.turn(sign),V{-s,0,c}.turn(sign)};
           }
-          struct Point {V p;double q,a;};
-          struct Probe{
-           V Q,N,P,Q1;
-           double target;
-           vector<V> centers;
-           vector<Point> tail,core,mid;
-           long long tested=0;
-           Probe(double x,double y){
-            auto mark=[](double x0,double y0,double t){
-              auto v=V{x0,y0}.rot(t);auto s=cylinder(v.x,v.y);
-              return Mark{s.p.rot(-2*Pi/3),s.n.rot(-2*Pi/3)};
-            };
-            P={x,-y,Z};
-            auto q=mark(1.745,.288,0.);
-            Q=q.p;N=q.n;Q1=mark(1.745,.288,T).p;
-            V p1=V{A,0,Z}-V{A-x,y}.rot(-T);
-            target=(p1-Q1).norm()/R/1.0000011-.001;
-            for(int i=0;i<3;i++){
-              double f=2*Pi*i/3;
-              centers.push_back(V{x,-y,Z-R}.rot(f));
-              for(double t:{1.45,1.6,1.745})for(double h:{-1.,1.}){
-                auto a=cylinder(t,h*t*tan(.166));
-                centers.push_back((a.p+a.n*R).rot(f));
-              }
-            }
-           }
-           Point pt(V a){return {a,upper(a-Q,N),upper(a-P,{0,0,1})};}
-           bool arc(Point x,Point y){
-             double c=(x.p-y.p).sq()/(4*R*R);
-             return c<1&&x.q+y.a+2*asin(sqrt(c))<target;
-           }
-           using Edge=pair<Point,Point>;
-           vector<Edge> pairs(vector<Point>&v){
-             vector<Edge> r;
-             for(auto &x:v)if(x.q<10)for(auto &y:v)if(y.a<10&&arc(x,y))r.push_back({x,y});
-             return r;
-           }
-           bool matches(vector<Edge>&E,Point m){
-             for(auto &[x,y]:E)if(arc(x,m)&&arc(m,y))return true;
+          const Mark Q=cyl(1.745L,.293L,-1);
+          const Mark Q1=cyl(1.745L*cs(T)-.293L*sn(T),1.745L*sn(T)+.293L*cs(T),-1);
+          const Mark opposite=cyl(1.761L,-.296L,1);
+          const Mark side=cyl(1.745L,.293L,1);
+          D upper(D h,D z){
+           D r=h*h+sq(1+z);if(r>8.999999L)return 20;
+           D g=atan2(h,1+z)-acos(clamp((r+3)/(4*sqrt(r)),0.L,1.L));
+           if(!(g>0&&g<h-eps&&g<1.57L))g=0;
+           D t=rt(sq(h-sn(g))+sq(z+1-cs(g)))+.00004L;
+           return g+2*arc(.5L*t);
+          }
+          struct Point{V p;D q,a;};
+          D maxabs(D x,D y){return max(abs(x),abs(y));}
+          struct Box{
+           D x,X,y,Y,R,H,target=0;
+           bool empty(){
+             if(sq(A-X)+y*y>sq(A-2.30939L*R)+1.e-8L)return true;
+             if((A-x)*cs(T)+Y*sn(T)<A-1-.0000001L)return true;
+             V c=side.p+side.n*H;
+             if(sq(x-c.x)+sq(y+c.y)>sq(8*H+.00002L))return true;
+             D vx=A-(A-x)*cs(T)-Y*sn(T)-Q1.p.x;
+             D vy=(A-X)*sn(T)-Y*cs(T)-Q1.p.y;
+             target=(rt(sq(max(0.L,vx))+sq(vy)+sq(Z-Q1.p.z))-.00004L)/R/1.0000011L;
+             assert(vy>1);
              return false;
            }
-           int run(){
-             for(V c:centers)for(V d:centers)if((c-d).norm()>8*R+.0001)return 0;
-             for(double z:{.55,Z,.61,.65,.70})for(int j=0;j<=35;j++){
-                double x=.18+j*.02,y=2.7;
-                for(auto c:centers){
-                  double t=81*R*R-(c.x-x)*(c.x-x)-(c.z-z)*(c.z-z);
-                  if(t>0)y=min(y,sqrt(t)-c.y+.0001);
-                }
-                auto a=pt({x,-y,z});
-                if(min(a.q,a.a)<10)tail.push_back(a);
+           Point pt(V a){
+             V d=(a-Q.p)*(1/R); D u=d.dot(Q.n);
+             D h=rt(sq(maxabs(x-a.x,X-a.x))+sq(maxabs(y+a.y,Y+a.y)))/R;
+             return {a,upper((d-Q.n*u).norm(),abs(u)),upper(h,abs(a.z-Z)/R)};
+           }
+           bool test(Point a,Point b){
+             if(a.q+b.a>=target)return false;
+             D t=(a.p-b.p).norm()/(2*R)+eps;
+             return t<1&&a.q+b.a+2*arc(t)<target-eps;
+           }
+           V outside(D s,D z){
+             V c=opposite.p+opposite.n*H;
+             D d=rt(sq(9*H+.00003L)-sq(c.x-s)-sq(c.z-z))-c.y;
+             constexpr D k=.86602540378443864676L;
+             D low=-.5L*X+k*y,high=-.5L*x+k*Y,hy=k*x+.5L*y;
+             D e=max({0.L,s-high,low-s});
+             D q=rt(sq(9*H+.00003L)-sq(e)-sq(Z-H-z))-hy;
+             d=min(d,q);
+             assert(max(sq(c.x-s)+sq(c.y+d)+sq(c.z-z),sq(e)+sq(hy+d)+sq(Z-H-z))>sq(9*H+.00002L));
+             return {s,-d,z};
+           }
+           vector<Point> core,tail;
+           template<class T>bool match(const T& edges,Point m){
+             for(auto &[p,q]:edges)if(test(p,m)&&test(m,q))return true;return false;
+           }
+           using Edges=vector<pair<Point,Point>>;
+           Edges pairs(vector<Point>&set){
+             Edges ans;
+             for(auto &p:set)if(p.q<10)for(auto&q:set)if(q.a<10&&test(p,q))ans.push_back({p,q});
+             return ans;
+           }
+           int run(int fine){
+             for(D z:{Z,.55L,.61L,.66L,.70L})for(int j=0;j<=35*fine;j++){
+               auto p=pt(outside(.18L+j*.02L/fine,z));
+               if(min(p.a,p.q)<10)tail.push_back(p);
              }
-             auto finishes=pairs(tail);
-             if(finishes.empty())return 1;
-             for(double z:{.33,.38,.42,.45,.48,.50,.53}){
-               if(z>2*R)continue;
-               double l=.60+sqrt(R*R-(z-R)*(z-R))-.0002;
+             auto finish=pairs(tail);if(finish.empty())return 1;
+             for(D z:{.33L,.38L,.42L,.45L,.48L,.50L,.53L}){
+               if(z>2*R-.0001L)continue;
+               D l=.60L+rt(R*R-sq(z-R))-.0002L;
                for(int j=-3;j<=17;j++){
-                 double x=.03*j;
-                 auto a=pt({x,-sqrt(l*l-x*x),z});
-                 if(min(a.q,a.a)<10)core.push_back(a);
+                 D t=.03L*j; V v{t,-rt(l*l-t*t),z};
+                 assert(sq(rt(v.x*v.x+v.y*v.y)-.60L)+sq(v.z-R)<sq(R-eps));
+                 auto a=pt(v);if(min(a.a,a.q)<10)core.push_back(a);
                }
              }
-             auto starts=pairs(core);
-             if(starts.empty())return 2;
-             bool first=false,last=false;
-             for(double z:{Z,.54,.62,.50,.46,.42,.40})for(double y:{1.1,1.2,1.0,.9,.8,1.15,1.25,1.05,.95,.85})for(int j=0;j<=10;j++){
-               auto m=pt({.13+.03*j,-y,z});
-               if(!arc(m,m))continue;
-               bool a=matches(starts,m),b=matches(finishes,m);
-               if(a&&b)return 0;
-               first|=a;last|=b;
+             auto start=pairs(core);if(start.empty())return 2;
+             for(D z:{Z,.54L,.62L,.50L,.46L,.42L,.40L})for(D y0:{1.1L,1.2L,1.0L,.9L,.8L,1.15L,1.25L,1.05L,.95L,.85L})for(int j=0;j<=10;j++){
+               auto m=pt({.13L+.03L*j,-y0,z});
+               if(test(m,m)&&match(start,m)&&match(finish,m))return 0;
              }
-             if(!first)return 3;
-             return last?5:4;
+             return 3;
            }
           };
-          struct Table{
-           int n=0;
-           double xl=9,xh=0,yl=9,yh=0;
-           void add(double x,double y){
-             n++;xl=min(xl,x);xh=max(xh,x);yl=min(yl,y);yh=max(yh,y);
+          long long counts[11][5]{};
+          void cover(D x,D X,D y,D Y,D r,D H,int d){
+           Box b{x,X,y,Y,r,H};
+           if(b.empty()){counts[d][0]++;return;}
+           int status=b.run(d>=5?2:1);
+           if(!status){counts[d][1]++;return;}
+           counts[d][status+1]++;
+           if(d==7){
+             if(counts[d][status+1]<=6)cout<<setprecision(10)<<"candidate "<<status<<" "<<x<<" "<<X<<" "<<y<<" "<<Y<<" "<<r<<" "<<H<<endl;
+             return;
            }
-          };
+           D xm=(x+X)/2,ym=(y+Y)/2,rm=(r+H)/2;
+           for(int a:{0,1})for(int c:{0,1})for(int j:{0,1})
+            cover(a?xm:x,a?X:xm,c?ym:y,c?Y:ym,j?rm:r,j?H:rm,d+1);
+          }
           int main(){
-           d0=.0005;
-           for(int k=0;k<=18;k++){
-             R=.254+.002*k;Table v[6];
-             for(int i=0;i<=84;i++)for(int j=0;j<=180;j++){
-               double x=.58+.005*i,y=.3+.005*j;
-               if(hypot(A-x,y)>A-3.97*R/sqrt(3.)||(A-x)*cos(T)+y*sin(T)<1+W)continue;
-               if(hypot(x+.749,y+.722)>8*R)continue;
-               int status=Probe(x,y).run();v[status].add(x,y);
+           for(int k=0;k<12;k++){
+             for(int i=0;i<14;i++)for(int j=0;j<30;j++){
+                D x=.58L+.03L*i,y=.30L+.03L*j,r=.254L+.003L*k;
+                cover(x-eps,x+.03L+eps,y-eps,y+.03L+eps,r-eps,min(r+.003L+eps,.289856L),0);
              }
-             for(int j=0;j<6;j++)if(v[j].n)cout<<"bounds "<<R<<" "<<j<<" "<<v[j].n<<" "<<v[j].xl<<" "<<v[j].xh<<" "<<v[j].yl<<" "<<v[j].yh<<endl;
+             cout<<"control "<<k<<" "<<counts[0][1]<<endl;
+           }
+           for(int d=0;d<=7;d++){
+              cout<<"bounds "<<d;for(auto v:counts[d])cout<<" "<<v;cout<<endl;
            }
           }
           ASTRA_LITERAL
@@ -180,7 +189,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-platform-pairs
+          name: spatial-platform-cover
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
