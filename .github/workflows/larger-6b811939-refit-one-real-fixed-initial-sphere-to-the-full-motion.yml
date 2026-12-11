@@ -1,0 +1,215 @@
+name: Select one common material displacement on the complete closed movie
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-refit-one-real-fixed-initial-sphere-to-the-full-motion.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    strategy:
+      fail-fast: false
+      matrix:
+        level: [0, 1]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LEVEL: ${{ matrix.level }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48839765030
+          name: r2091-simultaneous-span-0-48839765030
+          path: ${{ runner.temp }}/r2087/old
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          cp "$(find old -name phase-span.npz -print -quit)" phase-span.npz
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3
+      - name: Fit exactly the common displacement and measure the new first form
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > common.py <<'GLOBAL_COMMON'
+          """One physical common displacement changes the initial metric of the best full path."""
+          import hashlib,json,os,gc
+          from pathlib import Path
+          import numpy as np
+          import scipy.sparse as sp
+          from scipy.sparse.linalg import splu
+          import angular_panels as ap
+          import seam_sweep
+          import physical_jets as phys
+          
+          level=int(os.environ["LEVEL"])
+          shape=[(54,34,27),(92,60,45)][level]
+          assert hashlib.sha256(Path("phase-span.npz").read_bytes()).hexdigest()=="65ab160af23204dce93ef93a44ed52a1086a1d1d8655448bf585180f6076ac27"
+          with np.load("phase-span.npz",allow_pickle=False) as f:
+              old=tuple(f["shape"]);knots=f["knots"];cs=f["coefficients"];bz=f["basis"]
+          def weights(t):
+              j=min(len(knots)-2,int(np.searchsorted(knots,t,side='right')-1))
+              a=(t-knots[j])/(knots[j+1]-knots[j])
+              return (1-a)*cs[j]+a*cs[j+1]
+          def tr(A):return A.transpose(0,2,1)
+          def op(E):return abs((E[:,0,0]+E[:,1,1])*.5)+np.hypot((E[:,0,0]-E[:,1,1])*.5,E[:,0,1])
+          def compress(E):return np.stack([E[:,0,0],np.sqrt(2.)*E[:,0,1],E[:,1,1]],axis=-1)
+          def whiten(E,W):return W@E@tr(W)
+          def prepare(atlas,times):
+              x,y,q=atlas.coords;W,p,H=atlas.W
+              k=0;pieces=[]
+              for h in range(3):
+                  _,r,v=ap.design(*old,h,x,y,q)
+                  z=bz[:,k:k+r.shape[1]].T;k+=r.shape[1]
+                  R=r@z;V=v@z
+                  pieces.append(np.stack([W[:,None]*R,H[:,None]*(V-p[:,None]*R)],axis=1))
+              assert k==bz.shape[1]
+              dic=np.stack(pieces,axis=2).transpose(3,0,1,2).copy()
+              F0=atlas.original(0.);states=[]
+              for t in times:
+                  F=atlas.original(float(t))+(weights(t)@dic.reshape(len(bz),-1)).reshape(F0.shape)
+                  states.append((F-F0,F@tr(F)-F0@tr(F0)))
+              return F0,states
+          def real(states,F0,dU,details=False):
+              base=F0+dU;W=np.linalg.inv(np.linalg.cholesky(base@tr(base)))
+              peak=0.;rms=[];rows=[]
+              for dF,E in states:
+                  B=dF@tr(dU)
+                  delta=whiten(E+B+tr(B),W)
+                  e=1e6*op(delta)
+                  peak=max(peak,float(e.max()));rms.append(float(np.sqrt(np.mean(e*e))))
+                  if details:rows.append([float(e.max()),int(e.argmax()),rms[-1]])
+              return peak,max(rms),rows
+          times=np.unique(np.r_[knots,np.linspace(0.,1.,49+32*level)])
+          atlas=ap.Atlas(shape,2,.413)
+          F0,states=prepare(atlas,times);z=np.zeros(atlas.n);hist=[];report={"level":level,"shape":shape,"fits":hist}
+          def output():
+              Path("common.json").write_text(json.dumps(report,allow_nan=False))
+          def bank(dU,power):
+              n=len(F0);K=np.zeros((n,6,6));load=np.zeros((n,6))
+              ref=F0+dU;W=np.linalg.inv(np.linalg.cholesky(ref@tr(ref)))
+              peak=real(states,F0,dU)[0]*1e-6
+              for dF,E in states:
+                  B=dF@tr(dU);current=E+B+tr(B)
+                  e=op(whiten(current,W))
+                  wt=np.maximum(.02,(e/max(peak,1e-20))**(.5*power-1))**2/len(states)
+                  M=np.zeros((n,3,6))
+                  M[:,0,:3]=2*dF[:,0];M[:,2,3:]=2*dF[:,1]
+                  M[:,1,:3]=np.sqrt(2.)*dF[:,1];M[:,1,3:]=np.sqrt(2.)*dF[:,0]
+                  K+=np.einsum("nki,nkj,n->nij",M,M,wt,optimize=True)
+                  load+=np.einsum("nki,nk,n->ni",M,compress(E),wt,optimize=True)
+              return K,load
+          def take_step(K,load,reg):
+              D=[*atlas.dr,*atlas.dq];blocks=[[None]*3 for _ in range(3)]
+              for h in range(3):
+                  for j in range(h,3):
+                      B=0
+                      for a in (h,h+3):
+                          for b in (j,j+3):
+                              w=K[:,a,b]+(reg if a==b else 0.)
+                              B=B+D[a].T@D[b].multiply(w[:,None])
+                      blocks[h][j]=B.tocsr();blocks[j][h]=blocks[h][j].T
+              N=sp.bmat(blocks,format="csc")
+              rhs=np.concatenate([D[h].T@load[:,h]+D[h+3].T@load[:,h+3] for h in range(3)])
+              S=1./np.sqrt(np.maximum(N.diagonal(),N.diagonal().mean()*1e-12));P=sp.diags(S)
+              fac=splu((P@N@P+1e-10*sp.eye(len(S))).tocsc(),permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=.001)
+              return -S*fac.solve(S*rhs)
+          for i,(power,reg) in enumerate([(2,3e-5),(4,1e-5),(8,3e-6),(12,1e-6),(16,5e-7),(24,2e-7)]):
+              dU=atlas.transform(z)
+              K,load=bank(dU,power);trial=take_step(K,load,reg);del K,load
+              dz=trial-z;dZ=atlas.transform(dz);candidates=[]
+              for a in (0.,.03125,.0625,.125,.25,.5,.75,1.):
+                  V=dU+a*dZ;u=z+a*dz
+                  size=float(np.linalg.norm(V,axis=(1,2)).max())
+                  dc=float(np.sqrt(np.sum(np.stack([P@u[c] for P,c in zip(atlas.P,atlas.cols)])**2,axis=0).max()))
+                  if size>.002 or dc>.00004:continue
+                  peak,rms,_=real(states,F0,V);candidates.append([peak,rms,a,dc,size])
+              best=min(candidates);z=z+best[2]*dz
+              hist.append([i,power,reg,best]);print("TRUE_COMMON_INPUT",hist[-1],flush=True)
+              np.savez_compressed("frozen-common.npz",correction=z,shape=shape,oldshape=old,knots=knots,
+                                  coefficients=cs,basis=bz)
+              output()
+          del atlas,states,F0
+          gc.collect()
+          audit=ap.Atlas(shape,3,.217)
+          tests=np.unique(np.r_[knots,np.linspace(0.,1.,97)])
+          F0,states=prepare(audit,tests);dU=audit.transform(z)
+          report["original"]=real(states,F0,np.zeros_like(F0))[:2]
+          peak,rms,rows=real(states,F0,dU,True)
+          report["new"]=[peak,rms];report["times"]=list(tests);report["nodes"]=rows
+          for j in sorted(range(len(rows)),key=lambda k:-rows[k][0])[:5]:
+              print("FIXED_NEW_METRIC",tests[j],rows[j],flush=True)
+          del F0,states
+          gc.collect()
+          coords=audit.coords
+          zero=np.zeros_like(z)
+          common=phys.fjet(shape,coords,0.,z)-phys.fjet(shape,coords,0.,zero)
+          report["true_geometry"]=[]
+          for t in np.unique(np.r_[knots,np.linspace(0.,1.,17)]):
+              J=phys.fjet(old,coords,float(t),weights(t)@bz)+common
+              report["true_geometry"].append([float(t),phys.facts(coords,J)])
+          report["sha256"]=hashlib.sha256(Path("frozen-common.npz").read_bytes()).hexdigest()
+          report["status"]="complete";output()
+          print("ONE_NEW_INPUT",report["original"],report["new"],report["sha256"],flush=True)
+          GLOBAL_COMMON
+          python -u common.py
+          sha256sum common.json frozen-common.npz common.py
+      - name: Save the exact common position coefficients
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2099-fixed-common-displacement-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/frozen-common.npz
+            ${{ runner.temp }}/r2087/common.json
+            ${{ runner.temp }}/r2087/common.py
+          retention-days: 90
+          if-no-files-found: warn
