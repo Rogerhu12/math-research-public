@@ -1,0 +1,209 @@
+name: Larger whole movies with free intermediate diameter and labelled chords
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-free-intermediate-film.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        input: ["0","1","2","3"]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HIGHER_POWER: ${{ matrix.input }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-full-spectrum-tilted-polar-disks-0-48709739059
+          github-token: ${{ github.token }}
+          run-id: 48709739059
+          path: ${{ runner.temp }}/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-world-tilted-polar-disks-0-48711041092
+          github-token: ${{ github.token }}
+          run-id: 48711041092
+          path: ${{ runner.temp }}/outer
+      - uses: actions/download-artifact@v4
+        with:
+          name: larger-joint-whole-film-metric-0-48714264961
+          github-token: ${{ github.token }}
+          run-id: 48714264961
+          path: ${{ runner.temp }}/joint
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ (matrix.input == '0' || matrix.input == '1') && 'larger-actual-common-metric-film' || 'larger-rank-one-moving-poles' }}-${{ (matrix.input == '0' || matrix.input == '2') && '0' || '1' }}-${{ (matrix.input == '0' || matrix.input == '1') && '48717772488' || '48715948750' }}
+          github-token: ${{ github.token }}
+          run-id: ${{ (matrix.input == '0' || matrix.input == '1') && '48717772488' || '48715948750' }}
+          path: ${{ runner.temp }}/continued
+      - name: Verify and run the frozen literal source
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/outputs"
+          cd "$RUNNER_TEMP/outputs"
+          cat > source.py <<'LITERAL_PYTHON'
+          """Joint continuous movie with the actual common metric in its objective.
+          Both coarse physical-step states are continued. The Cholesky normalization
+          is differentiated fully, including all cross-time derivatives of the mean.
+          """
+          from pathlib import Path
+          import os,hashlib
+          trial_word=int(os.environ["HIGHER_POWER"])
+          raw=(Path("../joint")/"source.py").read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=="796cb7cba7b2e1731357730159270f86d38c5cd3cecd5c82d1b144cfffbc3bb8"
+          src=raw.decode().split("\ntest_derivative()\n")[0]
+          src=src.replace("self.kscale=.035 if letter<2 else .070","self.kscale=.10")
+          old="""            H0=J0.transpose(0,2,1)@J0
+                      Kbar+=(J0[...,None]*W[ti]).reshape(Kbar.shape)/len(clock)
+                      for at in range(nt):
+                          for bt in range(nt):Hloc[:,:,at,:,bt]+=H0*(W[ti,at]*W[ti,bt])
+          """
+          assert src.count(old)==1
+          src=src.replace(old,"            Kbar+=(J0[...,None]*W[ti]).reshape(Kbar.shape)/len(clock)\n")
+          start=src.index("        fields=np.array(fields)\n")
+          stop=src.index("\ndef actual",start)
+          src=src[:start]+"        nx=len(E)\n        actuals=np.array(fields).reshape(len(clock),nx,self.nq,3)\n        actuals+=np.stack([np.ones_like(E),F/np.sqrt(E*G),np.ones_like(G)],-1)\n        avg=actuals.mean(0)\n        a,b0,c=avg.transpose(2,0,1)\n        b=b0/a\n        d=c-b0*b0/a\n        if not (np.all(a>0) and np.all(d>0)):\n            if jac:raise ValueError(\"nonpositive actual mean metric\")\n            return np.inf\n        s=np.sqrt(a*d)\n        X,Y,Z=actuals.transpose(3,0,1,2)\n        r1=X/a-1.\n        r2=(Y-b*X)/s\n        r3=(Z-2*b*Y+b*b*X)/d-1.\n        residual=np.stack([r1,np.sqrt(2.)*r2,r3],-1)\n        res=np.concatenate([residual.ravel(),*penalties])\n        if not jac:return res@res\n        A=np.zeros((nx,self.nq,3,3))\n        A[:,:,0,0]=1./a\n        A[:,:,1,0]=-np.sqrt(2.)*b/s\n        A[:,:,1,1]=np.sqrt(2.)/s\n        A[:,:,2,0]=b*b/d\n        A[:,:,2,1]=-2*b/d\n        A[:,:,2,2]=1./d\n        da=np.zeros((nx,self.nq,3));da[:,:,0]=1.\n        db=np.stack([-b/a,1./a,np.zeros_like(a)],-1)\n        dd=np.stack([b*b,-2*b,np.ones_like(a)],-1)\n        B=np.zeros((len(clock),nx,self.nq,3,3))\n        B[:,:,:,0,:]=-X[...,None]/a[None,...,None]**2*da\n        B[:,:,:,1,:]=np.sqrt(2.)*(-X[...,None]*db/s[None,...,None]\n            -.5*r2[...,None]*(da/a[...,None]+dd/d[...,None]))\n        B[:,:,:,2,:]=(-2*Y+2*b*X)[...,None]*db/d[None,...,None] \\\n            -(r3+1)[...,None]*dd/d[None,...,None]\n        z=2*P*nt\n        K=Kbar.reshape(nx,self.nq,3,z)\n        KC=np.zeros_like(K)\n        HB=np.zeros((nx,self.nq,3,3))\n        grad=np.zeros((nx,2*P,nt))\n        gb=np.zeros((nx,self.nq,3))\n        for ti in range(len(clock)):\n            J=Jlocal[ti].reshape(nx,self.nq,3,2*P)\n            AJ=np.einsum(\"yqij,yqjk->yqik\",A,J,optimize=True)\n            JJ=AJ.reshape(nx,3*self.nq,2*P)\n            H0=JJ.transpose(0,2,1)@JJ\n            for at in range(nt):\n                for bt in range(nt):Hloc[:,:,at,:,bt]+=H0*(W[ti,at]*W[ti,bt])\n            C=np.einsum(\"yqji,yqjk->yqik\",B[ti],AJ,optimize=True)\n            KC+=(C[...,None]*W[ti]).reshape(KC.shape)\n            HB+=np.einsum(\"yqji,yqjk->yqik\",B[ti],B[ti],optimize=True)\n            g0=np.einsum(\"yqij,yqi->yj\",AJ,residual[ti],optimize=True)\n            grad+=g0[...,None]*W[ti]\n            gb+=np.einsum(\"yqji,yqj->yqi\",B[ti],residual[ti],optimize=True)\n        Hloc=Hloc.reshape(nx,z,z)\n        KC=KC.reshape(nx,3*self.nq,z)\n        cross=Kbar.transpose(0,2,1)@KC\n        Hloc+=cross+cross.transpose(0,2,1)\n        BK=np.einsum(\"yqij,yqjk->yqik\",HB,K,optimize=True).reshape(nx,3*self.nq,z)\n        Hloc+=Kbar.transpose(0,2,1)@BK\n        grad=grad.reshape(nx,z)+(Kbar.transpose(0,2,1)@gb.reshape(nx,-1,1))[...,0]\n        L2=kron(R.maps(np.arange(nx),2),eye(nt),format=\"csr\")\n        HM=bsr_matrix((Hloc,np.arange(nx),np.arange(nx+1)),shape=(nx*z,nx*z))\n        hs+=L2.T@HM@L2\n        rhs+=L2.T@grad.ravel()\n        return res@res,rhs,hs.tocsc()\n"+src[stop:]
+          src=src.replace("self.kscale=.10","self.kscale=.16")
+          src=src.replace("self.sscale=.15","self.sscale=.25")
+          src=src.replace("self.rscale=.5","self.rscale=2.")
+          needle="""            chord,Jc=R.length(a)
+                      penalties.append(np.array([chord]))"""
+          assert src.count(needle)==1
+          src=src.replace(needle,"""            chord,Jc=R.length(a)
+                      if ti in (0,len(clock)-1):
+                          chord*=5.;Jc*=5.
+                      else:
+                          chord=0.;Jc*=0.
+                      penalties.append(np.array([chord]))""")
+          src=src.replace("ar=rad>self.radius","ar=(rad>self.radius)&(ti==0)")
+          src=src.replace("self.rscale*np.maximum(rad-self.radius,0)","self.rscale*np.maximum(rad-self.radius,0)*(ti==0)")
+          if trial_word<2:
+              os.environ["HIGHER_POWER"]=str(trial_word)
+              exec(compile(src,"unrestricted-intermediate-definitions.py","exec"))
+              p=Path("../continued/actual-common-metric-film.npz")
+              expected=["4757402f661856d2ad4641ebd41bf46a5f98af8edc3e91d318ed3be5227c0173",
+                        "73559d2a02b14dae9916866ebb033f2cd7df5c286100e0d84a33521c7ab99088"][trial_word]
+          else:
+              polar=Path("../continued/source.py").read_bytes()
+              assert hashlib.sha256(polar).hexdigest()=="16247c71a99ed36c87290b6a7778132aa6b8e49069945bb21a56ba70722ffc4a"
+              os.environ["HIGHER_POWER"]=str(trial_word-2)
+              exec(polar.decode().split("\nfit=Coupled")[0])
+              begin=src.index("class Coupled:")
+              end0=src.index("\ndef actual",begin)
+              exec(compile(src[begin:end0],"unrestricted-polar-metric-objective.py","exec"))
+              p=Path("../continued/rank-one-polar-film.npz")
+              expected=["b06f7348d8d1f5b33975686ebc8bd39122e5748a1976bba2b4729877d8c0dbf2",
+                        "d9cece39fa39c548d39b55337198e896a4e44cfaf15ab884b08b344fad0377df"][trial_word-2]
+          assert hashlib.sha256(p.read_bytes()).hexdigest()==expected
+          seed=np.load(p)
+          assert np.max(abs(seed["knots"]-knots))<1.e-13
+          assert np.max(abs(seed["tknots"]-tkn))<1.e-13
+          v=seed["controls"].copy()
+          check=Coupled(np.array([0.,.11,.28,.63,1.17,1.8,2.3,3.5,5.2]),32)
+          gen=np.random.default_rng(1838)
+          u=gen.normal(size=v.shape);u/=np.linalg.norm(u)
+          loss,grad,H=check.evaluate(v,True)
+          eps0=2.e-6
+          observed=(check.evaluate(v+eps0*u)-check.evaluate(v-eps0*u))/(2*eps0)
+          predicted=2*u.ravel()@grad
+          print("SEED_DERIVATIVE",trial_word,observed,predicted,abs(observed-predicted),flush=True)
+          assert abs(observed-predicted)<3.e-5*max(1.,abs(predicted))
+          fit=Coupled(rows(3),48)
+          def physical_step(dv):
+              R=fit.R;dv=dv.reshape(v.shape);point=tangent=0.
+              for k,t in enumerate(clock):
+                  R.set(t)
+                  Z=R.xyz((dv@W[k]).reshape(M,3,dof))-R.ref
+                  point=max(point,np.sqrt(dot(Z[0],Z[0])).max())
+                  a,b=Z[1:3]
+                  tr=(R.g3*dot(a,a)+R.g1*dot(b,b)-2*R.g2*dot(a,b))/R.det
+                  tangent=max(tangent,np.sqrt(np.maximum(tr,0)).max())
+              return point,tangent
+          history=[]
+          lam=.02
+          for step in range(64):
+              loss,grad,H=fit.evaluate(v,True)
+              a=positive_band(H)
+              diag=np.maximum(a[0],1.e-13);initial=a[0].copy()
+              for trial in range(18):
+                  a[0]=initial+lam*diag
+                  try:dv=solveh_banded(a,-grad,lower=True,check_finite=False)
+                  except np.linalg.LinAlgError:lam*=5;continue
+                  rawmax=abs(dv).max()
+                  pos,der=physical_step(dv)
+                  fraction=max(1.,pos/.15,der/.25)
+                  dv/=fraction
+                  vn=v+dv.reshape(v.shape)
+                  new=fit.evaluate(vn)
+                  rate=(loss-new)/max(1.e-30,-2*grad@dv-dv@(H@dv))
+                  if np.isfinite(new) and rate>1.e-4:
+                      row=[step,trial,loss,new,lam,rawmax,pos,der,fraction]
+                      history.append(row);v=vn
+                      print("STEP",trial_word,*row,flush=True)
+                      lam=max(2.e-12,lam*(.28 if rate>.72 else 2.3 if rate<.27 else .98))
+                      break
+                  lam*=4
+              else:
+                  print("STALLED",trial_word,step,loss,lam,flush=True);break
+              if loss-new<max(1.e-25,loss*1.e-11):break
+          testy=np.r_[rows(7),np.linspace(8.54,14.98,44)]
+          times=(1-np.cos(np.arange(49)*np.pi/48))/2
+          grid=actual(v,testy,160,times)
+          for row in grid:print("FILM",trial_word,*row,flush=True)
+          file="free-intermediate-film.npz"
+          np.savez_compressed(file,case=trial_word,knots=knots,tknots=tkn,controls=v,history=history,readings=grid,y=testy,times=times)
+          raw=open(file,"rb").read()
+          print("DIGEST",len(raw),hashlib.sha256(raw).hexdigest(),flush=True)
+          LITERAL_PYTHON
+          python - <<'CHECK'
+          import pathlib,hashlib
+          raw=pathlib.Path('source.py').read_bytes();compile(raw.decode(),'source.py','exec')
+          print('ORIGINAL_SOURCE_SHA256',hashlib.sha256(raw).hexdigest())
+          CHECK
+          python -m pip -q install --only-binary=:all: python-flint==0.8.0 numpy==2.2.6 scipy==1.15.3
+
+
+          test "$(git -C "$RUNNER_TEMP/readout-repo" rev-parse origin/main:topics/visible-flex-larger-amplitude/scripts/r1739/deformed_two_eight_geometry.py)" = a66dba68079642fb23714e393a607973ec2f4ad4
+          git -C "$RUNNER_TEMP/readout-repo" show origin/main:topics/visible-flex-larger-amplitude/scripts/r1739/deformed_two_eight_geometry.py > deformed_two_eight_geometry.py
+          test "$(git -C "$RUNNER_TEMP/readout-repo" rev-parse origin/main:topics/visible-flex-larger-amplitude/scripts/r1763/balanced_nonplanar_waist.py)" = 6ba380b5e80f67154e21104a4390bcf21754b536
+          git -C "$RUNNER_TEMP/readout-repo" show origin/main:topics/visible-flex-larger-amplitude/scripts/r1763/balanced_nonplanar_waist.py > balanced_nonplanar_waist.py
+          test "$(git -C "$RUNNER_TEMP/readout-repo" rev-parse origin/main:topics/visible-flex-larger-amplitude/scripts/r1810-world-polar.py)" = bf798d6b4fa1195433c13437a90da0d5b45c5532
+          git -C "$RUNNER_TEMP/readout-repo" show origin/main:topics/visible-flex-larger-amplitude/scripts/r1810-world-polar.py > r1810-world-polar.py
+          test "$(git -C "$RUNNER_TEMP/readout-repo" rev-parse origin/main:topics/visible-flex-larger-amplitude/scripts/r1814-whole-sphere.py)" = 1dc6a4dab620b41ebd270b9c7f67278d91ef6133
+          git -C "$RUNNER_TEMP/readout-repo" show origin/main:topics/visible-flex-larger-amplitude/scripts/r1814-whole-sphere.py > r1814-whole-sphere.py
+          python -u source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-free-intermediate-film-${{ matrix.input }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/outputs
+          if-no-files-found: warn
+          retention-days: 90
