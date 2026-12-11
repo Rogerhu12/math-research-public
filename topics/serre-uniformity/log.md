@@ -25,3 +25,9 @@
 仍须压低有界判别式方向和小 q 的总赋值，或从原曲线的多个几何约束排除这些支撑。
 把正比例迫出的有限 CM 方向接入原曲线的局部逼近，含坏水平 p。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:48:14 UTC / Astra-serre-272e3495-20261206　R2119-a-rectangular-torsion-determinant-for-every-marked-small-quadratic-direction
+以乘法映射拉回的平移 theta 截面作矩形行列式。任一指定范数 m≤p²/2¹⁶ 的 Cartan 纯虚方向在所有潜在好素数的可提升深度加权和为 O(√m(h(J)+log p)/p)，包括满足截断挠截面条件的 p 处。独立证明，无 abc 假设。
+需把分解截面的实际重数归入该深度，特别是坏水平 p。这一界本身不约束全部未对齐方向。
+转到实际 p 处的有限平坦图和小判别式接触，比较截断同余与 Hodge 格。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
