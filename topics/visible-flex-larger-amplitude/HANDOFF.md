@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f7fcf72d0a7405f4cfcb67815754dd417c2ac83d
+Latest README comparison: 47c298de1bacf137d9348222910f05ff8b9cc371
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -29,3 +29,5 @@ Latest README comparison: f7fcf72d0a7405f4cfcb67815754dd417c2ac83d
 [R1889](results/R1889-two-sided-rolling-inequalities-for-the-entire-reversing-belt-and-both-polar-crosses.md) On the entire R1885 assembly, the exterior and interior tangent balls on opposite sides are separated at every ordered pair through any chosen radius below one, including across the two polar crosses. The eight missing faces still need their own bounds.
 
 Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full shoulders, all-time metric, and global quantitative reach on one family are open. Treat the fixed four-turn static surface R1931 and the moving R1885 hard cross as independent routes. Use [open](open.md), [the gap list](GAPS-Astra-larger-6b811939-20261207.md), and [the current input and continuation notes](notes/active-session-mathematics.md).
+
+[R1938](results/R1938-cartesian-positions-with-a-prescribed-dirichlet-rim-and-inversion.md) prescribes the developed R1878 numerical rim in Cartesian positions and imposes waist inversion through both derivatives. All four returns miss the metric and tube targets. At half phase a small numerical angular period defect is amplified in the second derivative.

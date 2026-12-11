@@ -187,3 +187,5 @@
 - [R1934](results/R1934-off-grid-curvature-and-integrated-gram-at-the-true-mirrors.md) resolves both mirrors. Independent sampled shoulder curvature is below 3.014 in all four intermediate returns, with Gram maxima still above 300 ppm and a disk defect up to .29132. The next comparison is with the actual Dirichlet disk and frame.
 
 - [R1889](results/R1889-two-sided-rolling-inequalities-for-the-entire-reversing-belt-and-both-polar-crosses.md) On the entire R1885 assembly, the exterior and interior tangent balls on opposite sides are separated at every ordered pair through any chosen radius below one, including across the two polar crosses. The eight missing faces still need their own bounds.
+
+- [R1938](results/R1938-cartesian-positions-with-a-prescribed-dirichlet-rim-and-inversion.md) prescribes the developed R1878 numerical rim in Cartesian positions and imposes waist inversion through both derivatives. All four returns miss the metric and tube targets. At half phase a small numerical angular period defect is amplified in the second derivative.
