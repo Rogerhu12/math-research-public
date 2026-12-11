@@ -130,7 +130,7 @@
   ],
   "schedule": [
     {
-      "steps": 15,
+      "steps": 23,
       "angles": 65,
       "shift": 0.451,
       "times": [
@@ -146,19 +146,23 @@
         0.743,
         0.928
       ],
-      "bend": 52,
-      "price": 98,
-      "focus": 0.97,
-      "stay": 0.153,
+      "bend": 67,
+      "price": 150,
+      "focus": 0.967,
+      "stay": 0.125,
       "slabs": 16,
-      "mu": 0.00048,
-      "energy_price": 490,
+      "mu": 0.00047,
+      "energy_price": 95,
       "energy_goal": 1.0000003,
-      "traces": 6,
-      "angular_quadrature": 23
+      "traces": 4,
+      "angular_quadrature": 20,
+      "degree": 8,
+      "radial_price": 420,
+      "moment_price": 360,
+      "radial_quadrature": 6
     },
     {
-      "steps": 27,
+      "steps": 35,
       "angles": 89,
       "shift": 0.216,
       "times": [
@@ -178,24 +182,28 @@
         0.869,
         0.979
       ],
-      "bend": 82,
+      "bend": 89,
       "price": 180,
-      "focus": 0.976,
-      "stay": 0.086,
+      "focus": 0.974,
+      "stay": 0.059,
       "slabs": 32,
-      "mu": 0.00072,
-      "energy_price": 880,
+      "mu": 0.00025,
+      "energy_price": 175,
       "energy_goal": 1.0000003,
-      "traces": 8,
-      "angular_quadrature": 30
+      "traces": 6,
+      "angular_quadrature": 29,
+      "degree": 10,
+      "radial_price": 1100,
+      "moment_price": 950,
+      "radial_quadrature": 7
     }
   ],
   "sources": [
     {
-      "id": 16510287724,
-      "zip": "ad7f9ad4d095c735e5a1b6f19c6b643e7be759f1cf0917787d6ade889b47db35",
-      "sha": "a8466d34f2bd0f51465d4f2cfa63c87f6ccd16bd63e36932894dd8dfbc6b7c3a",
-      "input": "annulus/energy-support-1.npz"
+      "id": 16511561271,
+      "zip": "84aba2922232d9d1659dc6234b5c056426c917853c936d9e8540c3fd7f60190b",
+      "sha": "cb181fdbc256684d95324a20c2e9984d65e8ba83592267f595ae0db048af2dd8",
+      "input": "annulus/energy-support-0.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -241,7 +249,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Start from energy-support-1 after the smooth-angle harmonic solves. Compute the entire normalized Ritz matrix in a new conforming tensor-product spline extension space in normal angle, with regular radial lifts. Test all pairs of actual disks and marked rotations by the largest singular value of the symplectic boundary form. Move the real supports under all four integral constraints and reprice on a larger space.",
+  "continuation": "Evaluate area moments in the actual interior harmonic coordinates. Use the zero-trace adjoints for all disk polynomials, including the differentiated map and area. Jointly vary the three physical supports through all four corrected integrals. Check the Re z^2 flux test on two integration rules and report the separate common-marked and radial-component results. Quadrature estimates are not certificates.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -290,8 +298,11 @@
   "angular_order": 64,
   "angular_quadrature": 23,
   "radial_quadrature": 7,
-  "test_traces": 8,
+  "test_traces": 7,
   "shoulder": 8,
-  "fine_order": 10,
-  "fine_panels": 44
+  "fine_order": 8,
+  "fine_panels": 39,
+  "repeat_order": 11,
+  "repeat_panels": 51,
+  "test_degree": 12
 }
