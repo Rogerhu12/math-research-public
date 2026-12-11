@@ -353,7 +353,7 @@ def main():
             row=o.observe(t,h,o.blocks(t,cfg["test_traces"]),cfg["test_degree"],info=True)
             rows.append(row)
             if t in (0.,.5,1.):dual.append(flux_report(o,t,h,m))
-        log("MOMENT_FLUX",tag=tag,panels=n,order=m,dual=dual,
+        log("MOMENT_FLUX",sample=tag,panels=n,order=m,dual=dual,
             pairs=[flux_pair(u,v) for u in dual for v in dual if u["time"]!=v["time"]])
         idx=rows[0]["indices"]
         Z=np.array([r["obs"] for r in rows])
@@ -363,7 +363,7 @@ def main():
         loc=np.unravel_index(np.argmax(abs(diff)),diff.shape)
         k=idx.index([2,2]);m2=Z[:,k]/np.sqrt(6)*np.exp(-1j*np.pi*np.array(times))
         diameter=np.max(abs(m2[:,None]-m2[None,:]))
-        log("HARMONIC_AREA_CHECK",tag=tag,order=m,panels=n,
+        log("HARMONIC_AREA_CHECK",sample=tag,order=m,panels=n,
             max_angular=float(np.max(abs(diff[:,radial:]))),max_radial=float(np.max(abs(diff[:,:radial]))),
             peak=[float(times[loc[0]]),idx[loc[1]]],marked_second_diameter=float(diameter),rows=rows)
         return rows
