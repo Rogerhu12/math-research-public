@@ -52,7 +52,13 @@
 
 [双全局隐式物理续算](notes/R940-two-global-physical-integrals-are-matched-by-an-actual-implicit-support-correction.md) 真数组两控解面积/总H，9时根雅可比最小奇异值>.9246，粗细积分差<1.34e−15；已承接1279维末解成1280维非线性物理时间，仍欠全g。
 
-固定同一材料钟 t∈[0,1]，腰标角移 πt/2。现有同物已满足两种振幅和管。须求新的真实水平支撑、极点二次型、正向反坐标和共同 B 或更一般同一张量，使三分量误差同时达标，随即冻结 g 与解支做全域加密。允许同改腰形和角向加速，保持 K<0 的镜腰、腰标轴差和正向 chart。旧三相非径均张量解不作全时解用。完整旧 cubic 张量已被整极盘面积证排除1ppm，须改变极点二阶数据。新分支显式改共同极点 K 到−.2且物理 Hessian 行列式全时相同，同时继续修正极点三阶势和整角腰部三阶势的真实帽。每一项均从已保存末数组接续，新的几何与 g 需重新全域验证。水平支撑的有限多项式物理时间已受总H严格凸式限制，当前已改用面积/总H两系数的隐式非线性物理时间，所有局部共同g方程仍须实解。
+[实盖经度消元](notes/R940-the-attained-physical-cap-after-eliminating-each-material-longitude.md) 真空间三段继续后共同Gram仍.047463、焦值1.04641；保留末形，不重复冻结实物的同一次求解。
+
+[整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
+
+[真Cartesian两积分根](notes/R940-the-actual-cartesian-global-invariants-and-the-resolved-curvature-direction-test.md) 九相真空间分布场配齐A,S，σmin>.9656；积分加密仍有1.45e−4差，完整PDE在其实际末形上继续。
+
+固定同一材料钟 t∈[0,1]，腰标角移 πt/2。现有同物已满足两种振幅和管。须求新的真实水平支撑、极点二次型、正向反坐标和共同 B 或更一般同一张量，使三分量误差同时达标，随即冻结 g 与解支做全域加密。允许同改腰形和角向加速，保持 K<0 的镜腰、腰标轴差和正向 chart。旧三相非径均张量解不作全时解用。完整旧 cubic 张量已被整极盘面积证排除1ppm，须改变极点二阶数据。新分支显式改共同极点 K 到−.2且物理 Hessian 行列式全时相同，同时继续修正极点三阶势和整角腰部三阶势的真实帽。每一项均从已保存末数组接续，新的几何与 g 需重新全域验证。水平支撑的有限多项式物理时间已受总H严格凸式限制，当前已改用面积/总H两系数的隐式非线性物理时间，所有局部共同g方程仍须实解。自由Cartesian帽也已以分布内部场在九相配齐有限求积A,S，独立加密总H尚差1.45e−4。局部Hess导数已分块核，有限差分异常集中于曲率过渡。完整Cartesian共同势已从其实际末数组继续；尚无新全时管证明。
 
 [此前真卷十六补片、等轴空间腰、解析鞍腰等证据](https://github.com/Rogerhu12/math-research-public/blob/4b1025c4c4d0dca365963ab116e1f6a44d2f940c/topics/visible-flex-new-mechanism/open.md)。
 
