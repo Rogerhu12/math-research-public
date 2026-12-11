@@ -1,0 +1,69 @@
+name: Enclose the matched marked rays and physical contacts of the six further Hersch changes
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261211-enclose-the-true-matched-inverse-rays-and-physical-contact-of-six-recentered-spherical-changes.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-true-inverse-physical-mark-and-whole-tube-of-the-connected-area-sections.yaml
+            /topics/visible-flex-new-mechanism/computations/20261211-enclose-the-true-matched-inverse-rays-and-physical-contact-of-six-recentered-spherical-changes.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of_the_joined_five_hersch_spheres.py
+      - name: Restore the recorded scientific dependency paths
+        shell: bash
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest = '.github/workflows/r940-true-inverse-physical-mark-and-whole-tube-of-the-connected-area-sections.yaml'
+          paths = {line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(["/.github/workflows/r940-true-inverse-physical-mark-and-whole-tube-of-the-connected-area-sections.yaml","/topics/visible-flex-new-mechanism/computations/20261211-enclose-the-true-matched-inverse-rays-and-physical-contact-of-six-recentered-spherical-changes.json","/topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of_the_joined_five_hersch_spheres.py"])
+          for path in sorted(paths):
+              print(path)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scientific and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
+      - name: Restore the three fixed physical inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            target="$3"
+            temp="$(mktemp)"
+            mkdir -p "$target"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$target"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/raw
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          restore 16578452178 8aaac031446376c3cd8f1314e8e98710eb15d4647236ee3e2870b9ad3919e1b7 parent/new-hersch-world
+      - name: Evaluate the new physical family
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of_the_joined_five_hersch_spheres.py topics/visible-flex-new-mechanism/computations/20261211-enclose-the-true-matched-inverse-rays-and-physical-contact-of-six-recentered-spherical-changes.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directed-matched-material-marks-and-physical-contact-of-the-six-further-hersch-changes
+          path: report/
