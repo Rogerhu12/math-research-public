@@ -72,15 +72,21 @@ def analyze(cfg,seed,local,t,angles,subdiv):
         ta=d["wa"].reshape(n,m)+delta
         tu=d["wu"].reshape(n,m).copy()
         raw,raw_jac=metric(d,ta.ravel(),tu.ravel())
-        r=np.sqrt(2*d["delta"]).reshape(n,m)
+        physical=cfg.get("cutoff_coordinate","area_radius")=="physical_radius"
+        r=np.repeat((1-y[:-1])[:,None],m,axis=1) if physical else np.sqrt(2*d["delta"]).reshape(n,m)
         width=cfg["polar_cutoff"]/2
         z=np.clip((r-width)/width,0.,1.)
         tau=1-z*z*z*(10-15*z+6*z*z)
         tau_r=-30*z*z*(1-z)*(1-z)/width
-        ra=-d["zx"].reshape(n,m)/r
-        ru=-d["zy"].reshape(n,m)/r
-        ta-=tau*d0p[None,:]+tau_r*ra*d0[None,:]
-        tu-=tau_r*ru*d0[None,:]
+        if physical:
+            backward=integrate(1-y[::-1],curl[::-1])[::-1]
+            ta=d["wa"].reshape(n,m)+(1-tau)*delta-tau*backward[:-1]
+            tu+=tau_r*d0[None,:]
+        else:
+            ra=-d["zx"].reshape(n,m)/r
+            ru=-d["zy"].reshape(n,m)/r
+            ta-=tau*d0p[None,:]+tau_r*ra*d0[None,:]
+            tu-=tau_r*ru*d0[None,:]
         corrected,jac=metric(d,ta.ravel(),tu.ravel())
         def worst(values):
             i=int(np.argmax(values))
@@ -171,7 +177,7 @@ def main():
         file=out/f"actual-angle-{i}.npz"
         np.savez_compressed(file,local=local,X=x,seed=seed,B=integrals.B,axes=np.array(integrals.axes),
             y=levels[-1][1],angles=angles,primitive=levels[-1][2],pole=levels[-1][3],time=t,
-            cutoff=cfg["polar_cutoff"])
+            cutoff=cfg["polar_cutoff"],cutoff_coordinate=cfg.get("cutoff_coordinate","area_radius"))
         row=dict(time=float(t),levels=[q[0] for q in levels],primitive_refinement=comparison,
             root=lam.tolist(),root_residual=err.tolist(),
             root_singular=float(np.linalg.svd(M,compute_uv=False)[-1]),
