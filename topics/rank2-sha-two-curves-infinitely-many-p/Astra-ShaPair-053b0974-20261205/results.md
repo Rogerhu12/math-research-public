@@ -131,3 +131,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.662.** [Fixed meromorphic Hecke kernels with strictly descending inert denominators and arbitrarily small common exponential rate](results/R57-662.md). 同一权负一形式读两行完整惰性角表。除固定素数外，分母仅有更小惰性q，指数超过(s−1)e必有q^s M²≤4p。选取多个惰性标记素数使整个p≤X共同分母的对数上率任意小，固定坏处仅付O(log X)。
 
 - **R57.663.** [A single inert norm circle and a finite Gaussian table on all primitive norm-square quaternion neighbors](results/R57-663.md). 原截面在研究p扭点单个范数圆之和的最小赋值精确检出原首位。两行各有一张跨p固定的有限高斯系数表，覆盖所有范数p²本原四元数邻点，原检验是表在阶p方向的完整一次矩。
+
+- **R57.664.** [Exact signs, the three-valued inert 137 table and its derivative on norm-prime points](results/R57-664.md). 原137检验用固定模548的0、±1表。每条提升纤维正负等量，全表每种符号出现14p(p+1)/69+O(p)次。完整一次矩是范数p的四平方点上有限着色插值的加权导数，无须模p²提升。
