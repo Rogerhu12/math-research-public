@@ -62,52 +62,52 @@ The split subspace and the quotient $\mathcal M/\mathcal M_{\rm sp}$ each have d
 ## 3. Identification of the quotient as the odd one-variable Weil space
 
 We give the exact remaining Fourier matrix. Fix a nonsquare $\Delta$ and write $W_s$ in this section for the basis vector previously denoted by $W_{s\sqrt\Delta}$, so $W_{-s}=-W_s$. Use one representative per pair $\{s,-s\}$ in matrix sums. Modulo $\mathcal M_{\rm sp}$ one has
-$
+$$
        \boxed{\quad
           \mathcal F W_s
              =-q\sum_{t\in\mathbf F_q^\times/\{\pm1\}}
                   \big(\psi(2\Delta st)-\psi(-2\Delta st)\big)\,W_t .
          \quad}                                                       \tag{3}
-$
+$$
 Together with multiplication by $\psi(a\Delta s^2)$ this is the odd one-variable Fourier and quadratic phase action for the nonsquare form, with the scalar of the three-dimensional normalization. We prove it in characteristic $p$.
 
 By scaling the original matrix variable the Fourier entry from $s$ to $t$ depends only on $st$. Denote it by $F(st)$, an odd function with $F(0)=0$. Write $\eta$ for the quadratic character of $\mathbf F_q^\times$ and $G_\psi=\sum_z\psi(z^2)$. Completing the square on the ternary space gives for $a\ne0$
-$
+$$
  \begin{split}
  \sum_{z\bmod\pm 1} F(sz)F(zt)\psi(a\Delta z^2)
         &=-q\eta(a)G_\psi F(st/a)
                       \psi\big(-\Delta(s^2+t^2)/a\big) .             \tag{4}
  \end{split}
-$
+$$
 Indeed $\operatorname{tr}(AY)$ polarizes $d(A)$ and the Gaussian sum of $a d$ is $q\eta(a)G_\psi$, using $d=x^2+yz$. The completed phase is $-d(A+Y)/a$, and the minus sign in (4) uses oddness of $F$. Passage through the quotient is valid by invariance of the split part. At $a=0$ the left side is zero when $s\ne\pm t$, by the square of the Fourier operator.
 
 Fix $s\ne\pm t$ nonzero and write $h=s/t+t/s$. For any nonsquare $\lambda$, multiply the left side of (4) by $\psi(-a\Delta\lambda)$ and sum over all $a$. The result is zero by orthogonality. Substituting $x=st/a$ on the right yields
-$
+$$
               \sum_{x\ne0}\eta(x) F(x)
                      \psi\big(-\Delta(hx+\lambda st/x)\big)=0 .
-$
+$$
 Expand $F(x)=\sum_y c_y\psi(\Delta yx)$, with $c_{-y}=-c_y$. We use the elementary Salié identity for $B\ne0$
-$
+$$
         \sum_{x\ne0}\eta(x)\psi(Ax+B/x)
                        =\eta(B)G_\psi\sum_{z^2=4AB}\psi(z).
-$
+$$
 Indeed the additive transforms in $A$ at $u\ne0$ of both sides are $q\eta(u)\psi(B/u)$ by completing the square and $G_\psi^2=\eta(-1)q$. At zero both vanish. These manipulations are valid over $k$ since $q$ is a unit. Thus the preceding relation becomes
-$
+$$
                  \sum_{z\in\mathbf F_q}
                         c_{h-z^2/(4\Delta^2\lambda st)}\psi(z)=0 .
-$
+$$
 Vary $\lambda$ over all nonsquares by multiplying it by every nonzero square. After a change of $z$, all nontrivial additive Fourier coefficients of the function indexed by $z$ vanish. Hence its entries are constant. Since $\eta(st)=\eta(h+2)$ we have proved
-$
+$$
       c_y=c_h\quad\text{for } y\in
                   \{h\}\cup\{y:\eta(h-y)=-\eta(h+2)\} .             \tag{5}
-$
+$$
 Here $h$ ranges over the values with $h^2-4$ a nonzero square. Each displayed set has $(q+1)/2$ elements, so any two intersect. Their common value is zero by replacing $h$ by $-h$ and using oddness. They cover all $y\ne\pm2$. Indeed choose $u\in\mathbf F_q^\times$ different from $\pm1$ with $u^2-yu+1$ a nonsquare. There are such $u$ since for $y^2\ne4$ the sum of the quadratic character of this polynomial is $-1$, by completing the square and counting a hyperbola. Take $h=u+u^{-1}$ in (5). Thus only $c_2,c_{-2}$ can survive.
 
 It follows that $F(x)=C(\psi(2\Delta x)-\psi(-2\Delta x))$ with $C\ne0$ by invertibility on the quotient. Substitute in (4). The left side, after summing over all $z$ and dividing by two, is
-$
+$$
  C^2\eta(a\Delta)G_\psi
    \big(\psi(-\Delta(s+t)^2/a)-\psi(-\Delta(s-t)^2/a)\big).
-$
+$$
 Comparison with the right side gives $C\eta(\Delta)=q$, proving (3).
 
 ## 4. Global contraction of the split part
