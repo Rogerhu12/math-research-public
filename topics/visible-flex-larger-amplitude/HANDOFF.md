@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3d5447f744d30506fd8afec19490a5ca6bb321aa
+Latest README comparison: 97d82a1e82ecfe00c8c5856abc2a4e586ff2d548
 
 ### 当前真实闭族与缺口
 
@@ -40,3 +40,5 @@ Latest README comparison: 3d5447f744d30506fd8afec19490a5ca6bb321aa
 [R1957](results/R1957-the-balanced-diagonal-sphere-still-fails-a-thirty-part-per-million-test.md) A signed-distance Hessian mixture bound and a terminal Jacobi angular average exclude every 1.00003-bilipschitz map for the particular balanced R1953 filling, regardless of registration.
 
 [R1998](results/R1998-a-common-positive-rational-denominator-on-the-complete-movie.md) 一条全曲面有理时间律及三组八次分子的完整求解。较大空间三项最大实测 141.58 ppm，峰值已在极盘内。
+
+[R2018](results/R2018-free-opposite-chords-with-the-true-initial-form-on-a-rational-sphere.md) 只约束相对两点半弦的端点差，保留真实初始度量的全部导数。首组闭族三项实测最大 96.18 ppm，仍在早时肩带。
