@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-at-most-four-as-the-exponent-of-an-integral-binary-unit-at-large-height**](results/R2119-at-most-four-as-the-exponent-of-an-integral-binary-unit-at-large-height.md) 已证明。复三次二分点域只有一个二进位时，除绝对有限多个整 J，原二挠单位只能是正基本单位的一、二、三或四次幂。给出所有非本原行的显式参数。二惰性时仅余一次或 J=−256b³ 的三次行。
+
+大高度下的短列表使用 Siegel 定理，有限例外未有效算出。基本单位及三次域仍可变化，须排除列表中各行的实际非分裂正规化子标记。 继续比较三次行对应的固定三分点域，及整单位与实际 CM 点的二进方向。
+
 [**R2119-even-annulus-slopes-and-a-residual-dihedral-exception-at-the-distinguished-binary-marking**](results/R2119-even-annulus-slopes-and-a-residual-dihedral-exception-at-the-distinguished-binary-marking.md) 已证明。基本型分裂商的指定环域斜率若不被 2 整除，模二表示必从 Q(√−2) 的导子 p 射线特征诱导。p≡11,17 模 24 时斜率必偶。斜率为单位还强制范数三的剩余特征非平凡。
 
 模二二面体同余是必要条件，仍需控制非单位斜率时的首个正 Laurent 系数和指定 CM 方向。 比较实际整单位和同一商的 CM 对数方向，继续检验不依赖斜率的原点限制。
