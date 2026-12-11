@@ -321,3 +321,5 @@
 - [R2092](results/R2092-optimizing-signed-annulus-capacity-on-the-two-exact-repaired-cap-rims.md) finds two material fields whose independent signed load/capacity ratios are 1.87790 and 1.78228 for the R2052 caps and R2016 incoming data. Both stay above 1.74 after the sampled conormal allowance. This is numerical evidence against this particular bounded-curvature connector.
 
 - [R2186](results/R2186-fitting-common-initial-directions-by-their-normal-content.md) With 289 to 506 shape directions and 8 to 18 clocks, the six independent peak readings are .411 to .598 ppb and all occur at the final time. The 18-clock design misses the original curvature budget.
+
+- [R2305](results/R2305-signed-metric-tests-for-the-full-twelve-direction-sphere.md) The fixed-metric one-ppm bound holds at every time and material for three full spectral vertices and nine 1/16-scale spline vertices, and at full scale on 13,604 native roots.

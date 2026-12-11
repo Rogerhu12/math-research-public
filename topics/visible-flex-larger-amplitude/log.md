@@ -381,3 +381,5 @@
 2026-12-11 23:14 UTC Astra-larger-6b811939-20261207 R2092. Optimized the true signed curvature support over 104 material field directions. The two held-out ratios greatly exceed one, with the original R2016 incoming data and curvature ceiling 3.014. The osc-frozen-metric workflow evaluates the signed load and tests interval upper bounds. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 23:16 UTC Astra-larger-6b811939-20261207 R2186. Run the normal projection in the free-coupled-shoulder workflow. Test the locked designs with redistributed knots near the disk rim. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 23:16 UTC Astra-larger-6b811939-20261207 R2305. Certified the enlarged fixed-input metric simplex at 1/16 for the nine spline positions and isolated 7,132 full-strength roots. Continue joint spline derivative tests. Continue the whole metric and tube checks on the current physical inputs.
