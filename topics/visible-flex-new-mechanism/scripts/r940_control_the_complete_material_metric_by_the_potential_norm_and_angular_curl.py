@@ -107,8 +107,8 @@ def fields(self,x):
     wu=(F*zy-G*zx)/(W0*area)
     return locals()
 
-def evaluate(self,x,jac=False,info=False):
-    d=fields(self,x)
+def evaluate(self,x,jac=False,info=False,data=None):
+    d=fields(self,x) if data is None else data
     cfg=self.cfg;n=self.n;k=self.k
     B=d["B"];h=d["h"];A=d["A"];v=d["v"]
     if A<=0:raise ValueError("positive cap area")
