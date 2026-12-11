@@ -490,3 +490,5 @@
 - R940 已证明 [隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
 
 - R940 已证明 [腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。
+
+- [全结点改形闭环面的连续法管](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)。新初径<2.588685457042，332段全部通过，双签>.30750805/.57579168D₀、像差>.18847785；五截面严迫任同伦共度量误差>.05091732706。
