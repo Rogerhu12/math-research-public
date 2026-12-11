@@ -1,0 +1,315 @@
+name: Export five verified meshes of the exact seam-repaired fine sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-export-five-fine-physical-material-meshes.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  create:
+    name: Generate five labeled meshes and verify every polyhedron
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the exact generator and the independent CGAL verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir -p fine-delivery
+          cd fine-delivery
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/87fe77557164989a363bba4d7a6d9357823918f4 --jq .content | base64 -d > mesh.py
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/b3cd10cf0fa914f49104f860835e52d3abc029f5 --jq .content | base64 -d > check_ply.cpp
+          test "$(git hash-object mesh.py)" = 87fe77557164989a363bba4d7a6d9357823918f4
+          test "$(git hash-object check_ply.cpp)" = b3cd10cf0fa914f49104f860835e52d3abc029f5
+          python -m py_compile mesh.py
+          mkdir empty-sources
+          test -s /etc/apt/sources.list.d/ubuntu.sources
+          apt_args=(-o Acquire::Retries=3 -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o "Dir::Etc::sourceparts=$PWD/empty-sources")
+          sudo apt-get "${apt_args[@]}" update -qq
+          sudo apt-get "${apt_args[@]}" install -y -qq libcgal-dev
+          g++ -std=c++17 -O1 -g0 -frounding-math check_ply.cpp -o check_ply -lgmp -lmpfr
+          python -m pip install --quiet 'numpy==2.2.6' 'python-flint==0.8.0'
+      - name: Evaluate the exact fine correction and verify the five actual binary meshes
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/fine-delivery"
+          sed -i 's/comment R2118 fixed material ordering/comment R2138 fine sphere, R2118 material ordering/' mesh.py
+          cat > fine_mesh.py <<'FINE_MESH_SCRIPT'
+          """Export five checked binary PLYs of the exactly repaired, fixed R2151 fine physical movie."""
+          import csv
+          import hashlib
+          import io
+          import json
+          import subprocess
+          import zipfile
+          from fractions import Fraction
+          from functools import lru_cache
+          from pathlib import Path
+          
+          import numpy as np
+          from flint import arb, arb_mat, ctx
+          import mesh as original
+          
+          
+          SHA = lambda data: hashlib.sha256(data).hexdigest()
+          SOURCES = {
+              "original-meshes.zip": (16549887307, "8f31e4cda0f40f19ab510ce74d7556537b33de446b4d81d4d57e77597c4c5624", "r2118-five-material-meshes.zip", "647f77b5abf062452dad3ccf241273f0006f95e9e4d50794b83a72660dd37888"),
+              "design.npz": (16564940522, "ab395f43f0c05a1210978cef80a6fe489c8d6cc6222e0410332debf0d23b5023", "coupled-state.npz", "3481625ace55e283319d6ddd88aa5f737786778534b96a25651c35ea9533b9b1"),
+              "fine.npz": (16564689306, "a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a", "coupled-state.npz", "49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4"),
+              "geometry-spaces.npz": (16567381659, "7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865", "geometry-spaces.npz", "244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668"),
+          }
+          ROOT = Path(".") if Path("original-meshes.zip").is_file() else Path("mesh-input")
+          OUT = Path("mesh-output")
+          BASE_STATE = "99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6"
+          
+          
+          def artifact(number, sha):
+              data = subprocess.check_output(["gh", "api", f"repos/Rogerhu12/math-research-public/actions/artifacts/{number}/zip"])
+              assert SHA(data) == sha
+              return zipfile.ZipFile(io.BytesIO(data))
+          
+          
+          def inputs():
+              ROOT.mkdir(exist_ok=True)
+              for name, (number, sha, member, inner) in SOURCES.items():
+                  p = ROOT/name
+                  if not p.exists():
+                      with artifact(number, sha) as archive:
+                          p.write_bytes(archive.read(member))
+                  assert SHA(p.read_bytes()) == inner
+              p = ROOT/"chart-constants.json"
+              if not p.exists():
+                  with artifact(16543322183, "ebbae2b69afa2132ad617b2dc6773b6df560281108322727570ef6e013d74f60") as z:
+                      data = z.read("coupled-state.npz")
+                  assert SHA(data) == BASE_STATE
+                  with np.load(io.BytesIO(data), allow_pickle=False) as z:
+                      values = [z["x"][-1], z["y"][-1], *z["seam"]]
+                  p.write_text(json.dumps([float(v).hex() for v in values])+"\n")
+              return [dyadic(float.fromhex(v)) for v in json.loads(p.read_text())]
+          
+          
+          def dyadic(value):
+              num,den=float(value).as_integer_ratio()
+              return arb(num)/den
+          
+          
+          @lru_cache(None)
+          def trig(m,j,sine):
+              return original.trig(m,j,sine)
+          
+          
+          def time_row(nodes, t):
+              q = [Fraction.from_float(float(x)) for x in nodes]
+              if t in q:
+                  return [arb(int(t == u)) for u in q]
+              raw = [Fraction((-1)**i, 2 if i in (0, len(q)-1) else 1)/(t-u) for i,u in enumerate(q)]
+              total = sum(raw)
+              return [original.aq(v/total) for v in raw]
+          
+          
+          def path_coefficients(times):
+              with np.load(ROOT/"design.npz", allow_pickle=False) as z:
+                  d,m,k,D,M,K = map(int, z["cfg"][:6])
+                  w = [time_row(z["t"],t) for t in times]
+                  groups = [(d,m,k,z["z0"].reshape(1,-1),[row[:1] for row in w]),
+                            (D,M,K,z["z"].copy(),[row[1:] for row in w])]
+              with np.load(ROOT/"fine.npz", allow_pickle=False) as z:
+                  D,M,K = map(int, z["cfg"][:3])
+                  groups.append((D,M,K,z["U"].copy(),[time_row(z["t"],t) for t in times]))
+              output = [[{} for h in range(3)] for t in times]
+              with np.load(ROOT/"geometry-spaces.npz", allow_pickle=False) as src:
+                  for g,(D,M,K,z,rows) in enumerate(groups):
+                      W = arb_mat(rows)
+                      start = 0
+                      bases = [src[f"g{g}_m{j}"] for j in range(M+1)]
+                      for h in range(3):
+                          for m in range(int(h!=2),M+1,2):
+                              A = bases[m]
+                              assert A.shape[0] == D+1+K
+                              n = A.shape[1]
+                              block = z[:,start:start+n]
+                              assert block.shape == (len(rows[0]),n)
+                              Z = arb_mat([[dyadic(v) for v in r] for r in block])
+                              L = arb_mat([[dyadic(v) for v in r] for r in A])
+                              B = (W*Z)*L.transpose()
+                              for it in range(len(times)):
+                                  sh,dk = output[it][h].setdefault(m,([],[]))
+                                  if len(sh)<D+1: sh.extend([arb(0)]*(D+1-len(sh)))
+                                  if len(dk)<K: dk.extend([arb(0)]*(K-len(dk)))
+                                  for j in range(D+1): sh[j]+=B[it,j]
+                                  for j in range(K): dk[j]+=B[it,D+1+j]
+                              start += n
+                      assert start == z.shape[1]
+              return output
+          
+          
+          def jacobi(count, m, x):
+              p = [arb(1)]
+              if count == 1: return p
+              p.append((-m+(m+2)*x)/2)
+              for k in range(2,count):
+                  b=(2*k+m-1)*((2*k+m)*(2*k+m-2)*x-m*m)
+                  c=2*(k-1)*(k+m-1)*(2*k+m)
+                  a=2*k*(k+m)*(2*k+m-2)
+                  p.append((b*p[-1]-c*p[-2])/a)
+              return p
+          
+          
+          def term_repair(sh,dk,m,X,R,rx,rxx):
+              zero=arb(0)
+              disk=[sum(dk),sum(v*(m+2*j*(j+m+1))/R for j,v in enumerate(dk)),
+                    sum(v*(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j,v in enumerate(dk))]
+              jets=[]
+              for side in (-1,1):
+                  for order in range(3):
+                      if side==-1 and ((m%2==0 and order==1) or (m%2==1 and order!=1)):
+                          jets.append(zero)
+                          continue
+                      factors=([side**l for l in range(len(sh))] if order==0 else
+                               [2*(side**(l+1))*l*l/X for l in range(len(sh))] if order==1 else
+                               [4*(side**l)*l*l*(l*l-1)/(3*X*X) for l in range(len(sh))])
+                      target=zero if side==-1 else (disk[0],rx*disk[1],rx*rx*disk[2]+rxx*disk[1])[order]
+                      jets.append(sum(v*c for v,c in zip(sh,factors))-target)
+              p,v,a,q,w,b=jets
+              return [p,p+X*v/5,p+2*X*v/5+X*X*a/20,q-2*X*w/5+X*X*b/20,q-X*w/5,q]
+          
+          
+          def binary_vertices(data):
+              off=data.index(b"end_header\n")+11
+              return np.frombuffer(data,dtype="<f8",count=18306*3,offset=off).reshape(-1,3)
+          
+          
+          def frame(coeff, rows, old, face, chart, it):
+              X,R,rx,rxx=chart
+              repaired=[{m:(sh,dk,term_repair(sh,dk,m,X,R,rx,rxx)) for m,(sh,dk) in elem.items()} for elem in coeff]
+              @lru_cache(None)
+              def ring(which, numerator, denominator):
+                  s=original.aq(Fraction(numerator,denominator))
+                  y=s/R if which=="disk_radius" else s/X
+                  u=2*y-1
+                  modes=[]
+                  for h in range(3):
+                      mode={}
+                      for m,(sh,dk,ctl) in repaired[h].items():
+                          if which=="disk_radius":
+                              mode[m]=y**m*sum(v*p for v,p in zip(dk,jacobi(len(dk),m,2*y*y-1)))
+                          else:
+                              b1=b2=arb(0)
+                              for c in reversed(sh[1:]):
+                                  b1,b2=c+2*u*b1-b2,b1
+                              val=sh[0]+u*b1-b2
+                              controls=ctl[:]
+                              for l in range(5): controls=[(1-y)*a+y*b for a,b in zip(controls,controls[1:])]
+                              mode[m]=val-controls[0]
+                      modes.append(mode)
+                  quad=np.array([[original.quant(sum((v*trig(m,j,k==1) for m,v in modes[k].items()),arb(0))) for k in range(3)] for j in range(33)],dtype=np.int64)
+                  words=[]
+                  for j in range(128):
+                      b=min(j,128-j); a=min(b,64-b)
+                      words.append(quad[a]*np.array([1 if b<=32 else -1,1 if j<=64 else -1,1],dtype=np.int64))
+                  return np.array(words)
+              old_words=np.rint(old*original.SCALE).astype(np.int64)
+              assert np.array_equal(old,old_words/original.SCALE)
+              diff=np.empty_like(old_words)
+              pole=ring("disk_radius",0,1)
+              assert np.all(pole==pole[:1])
+              diff[0]=pole[0];diff[-1]=pole[0]*[1,1,-1]
+              for row in rows:
+                  i=int(row["first_vertex_zero_based"])
+                  step=Fraction(row["exact_material_coordinate"])
+                  d=ring(row["chart"],step.numerator,step.denominator)
+                  if row["hemisphere"]=="S": d=d*[1,1,-1]
+                  if row["hemisphere"]=="W": assert np.all(d[:,2]==0)
+                  diff[i:i+128]=d
+              p=(old_words+diff)/original.SCALE
+              name=f"fine-sphere-t-{it:02d}-of-04.ply"
+              fn=OUT/name
+              P,F=original.write_ply(fn,p,face)
+              edge=original.topology(P,F)
+              report=json.loads(subprocess.check_output(["./check_ply",str(fn)],text=True))
+              assert report==dict(closed=True,triangular=True,outward=True,self_intersection=False)
+              assert fn.stat().st_size<5_000_000
+              result=dict(time=str(Fraction(it,4)),file=name,bytes=fn.stat().st_size,sha256=SHA(fn.read_bytes()),
+                          vertices=len(P),faces=len(F),edges=edge,cgal=report)
+              print("FINE_MESH",json.dumps(result,sort_keys=True),flush=True)
+              return result
+          
+          
+          def main():
+              ctx.prec=384
+              chart=inputs()
+              times=[Fraction(j,4) for j in range(5)]
+              coeff=path_coefficients(times)
+              OUT.mkdir(exist_ok=True)
+              with zipfile.ZipFile(ROOT/"original-meshes.zip") as z:
+                  manifest=json.loads(z.read("manifest.json"))
+                  labels=z.read("material-rings.csv")
+                  assert SHA(labels)==manifest["material_ring_table_sha256"]
+                  (OUT/"material-rings.csv").write_bytes(labels)
+                  rows=list(csv.DictReader(io.StringIO(labels.decode())))
+                  assert len(rows)==143 and [int(r["first_vertex_zero_based"]) for r in rows]==list(range(1,1+128*143,128))
+                  faces=original.mesh_faces(len(rows))
+                  assert SHA(faces.tobytes())=="f092af91b14a91e3864ccdbb31b0a5cf5a1937fbc5c8f34c3b8583fc7d09a069"
+                  entries=[]
+                  for i,info in enumerate(manifest["frames"]):
+                      data=z.read(info["file"])
+                      assert SHA(data)==info["sha256"] and Fraction(info["time"])==times[i]
+                      entries.append(frame(coeff[i],rows,binary_vertices(data),faces,chart,i))
+                  assert len(entries)==5
+              summary=dict(physical_surface="R2151 exact seam-repaired fine R2138",frames=entries,
+                           old_vertex_coordinate_error="at most (1/2+2^-30)2^-44, by R2083",
+                           correction_rounding="at most (1/2+2^-30)2^-44 per coordinate, certified using Arb",
+                           vertex_position_euclidean_error_upper=1.0e-13,
+                           face_sha256=SHA(faces.tobytes()),chart_constants_hex=[float(a).hex() for a in chart],
+                           material_labels_sha256=SHA(labels))
+              (OUT/"validation.json").write_text(json.dumps(summary,indent=2,sort_keys=True)+"\n")
+              (OUT/"README.txt").write_text("Five material meshes of the locked fine physical R2138 sphere. The five binary PLYs share outward triangle faces and the same vertex IDs. The integer longitude index j runs from 0 to 127 and denotes 2*pi*j/128. IDs 0 and 18305 are the poles. material-rings.csv gives exact ring labels and starting IDs. The closed polyhedra passed independent CGAL intersection and orientation checks. validation.json records checksums, source-coordinate errors and counts. The continuum reach and metric questions refer to the underlying smooth surface.\n")
+              dest=OUT/"r2138-five-fine-material-meshes.zip"
+              original.deterministic_zip(dest,list(OUT.glob("*.ply"))+[OUT/"material-rings.csv",OUT/"validation.json",OUT/"README.txt"])
+              print("FINE_BUNDLE",dest.stat().st_size,SHA(dest.read_bytes()),flush=True)
+          
+          
+          if __name__=="__main__":
+              main()
+          FINE_MESH_SCRIPT
+          python -u fine_mesh.py
+          cp -a fine_mesh.py mesh.py check_ply.cpp mesh-input/
+          cd mesh-input
+          sha256sum chart-constants.json *.npz original-meshes.zip > SHA256SUMS
+          cat SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-fine-sphere-five-material-meshes
+          path: ${{ runner.temp }}/fine-delivery/mesh-output/r2138-five-fine-material-meshes.zip
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-fine-sphere-offline-mesh-input-and-source
+          path: ${{ runner.temp }}/fine-delivery/mesh-input
+          compression-level: 0
+          retention-days: 90
+          if-no-files-found: error
