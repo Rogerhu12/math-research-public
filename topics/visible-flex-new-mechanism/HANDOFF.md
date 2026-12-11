@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ee41f1317d2ae2ffff0303b08382b20e85ab0c05。
+最近已读公开根与本题 README 的提交：cf3b33192b1366beade0a1ffefe220ac0d4ab7e5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [斜镜无迹极喷](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-return-with-off-node-prices-and-the-two-traceless-polar-entries) 5227元85步，65钟共中心.011059、逐点最优.008778、焦1.00384。中心一谐波回近零，未过。
 
-[增频实端](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#enlarging-both-angular-parities-after-the-first-tail-solve) 保腰极19440位置元5840步，独网双端.72440/.73293ppm。另验整盘.81ppm、整时法管和全时内盘。
+[增频双端整域0.81ppm](results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md) 671083叶无余，D₀<2.98、两端reach≥.299，双号材差>.89981294492且异像。尚缺同一g贯穿中时和冻结加密。
 
 [固定中心37控](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#thirty-seven-actual-controls-at-a-single-frozen-central-metric) 同一g两层145钟从.006421降至.006172；焦1.02663未过。已保全领与极喷插入九个内结点联解。
 
