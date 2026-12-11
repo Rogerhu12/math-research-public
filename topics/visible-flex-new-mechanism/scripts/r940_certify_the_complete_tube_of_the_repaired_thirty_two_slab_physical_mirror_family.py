@@ -1,4 +1,4 @@
-"""Whole-time tube of the 33 actual support arrays, with 32 piecewise affine slabs.
+"""Whole-time tube of the actual support arrays with piecewise affine time slabs.
 Exact rational change of basis, followed by convex subdivision with a
 uniform rounding budget and interval operations on the resulting hulls.
 """
@@ -50,14 +50,14 @@ def exact(V,kn,pi):
     T=cheb(1);U=np.vstack([unit(12)*0,cheb(2)[:-1]])
     A=tobez(11,Q(-1),Q(2))
     k=16
-    assert V.shape==(33,192)
+    assert V.shape==(len(V),192)
     mats=np.array([[Q(float(f)) for f in row] for row in V],dtype=object)
     def product(v,w):return np.outer(v,w)
     for m,(a,b) in enumerate(zip(kn,kn[1:])):
         Z=tobez(5,1-a,a-b)
         N=basis(m,kn)
         for index,fields in enumerate(mats):
-            t=Q(index,32)
+            t=Q(index,len(V)-1)
             rho=np.array([C]+[Q(2*(-1)**i*comb(20,10+i),4**10)*M for i in range(1,11)]+[Q(0)],dtype=object)
             rho[[2,4,6]]+=np.array([25,-168,143],dtype=object)*Q(".0168")*t/336
             h0=rho/(1-j*j)
@@ -90,12 +90,13 @@ def main():
     assert hashlib.sha256(f.read_bytes()).hexdigest()==cfg['sources'][0]['sha']
     v=np.load(f,allow_pickle=False)
     kn=[Q(str(a)) for a in cfg['knots']]
-    assert np.all(v["times"]==np.arange(33)/32) and cfg["modes"]==11
+    n=cfg.get("slabs",32)
+    assert n in (32,256) and np.all(v["times"]==np.arange(n+1)/n) and cfg["modes"]==11
     with open('coeff.bin','wb') as g:
         np.array([int(t*1000) for t in kn],dtype='<i4').tofile(g)
         assert all((t*1000).denominator==1 for t in kn) and len(kn)==18
         for row in controls(v['restored'],kn):row.tofile(g)
-    Path("hull.cpp").write_text(CPP)
+    Path("hull.cpp").write_text(CPP.replace("@SLABS@",str(n)))
     subprocess.run(["g++","-std=c++17","-O3","-fno-fast-math","-ffp-contract=off","hull.cpp","-o","hull"],check=True)
     print("CONTROLS_READY",hashlib.sha256(Path('coeff.bin').read_bytes()).hexdigest(),flush=True)
     for check in cfg['checks']:
@@ -242,10 +243,10 @@ int main(int argc,char**argv){
  assert(argc==2 && string(argv[1])=="tube");
  ifstream in("coeff.bin",ios::binary);
  in.read((char*)kn,sizeof kn);
- static double coeff[17][33][F][M][N];
+ static double coeff[17][@SLABS@+1][F][M][N];
  in.read((char*)coeff,sizeof coeff);
  assert(in&&in.peek()==EOF);
- for(slab=0;slab<32;slab++){
+ for(slab=0;slab<@SLABS@;slab++){
   for(seg=0;seg<17;seg++){
    Box box;
    for(int k=0;k<F;k++)for(int j=0;j<2;j++)memcpy(box.a[k][j],coeff[seg][slab+j][k],sizeof box.a[k][j]);
@@ -253,7 +254,7 @@ int main(int argc,char**argv){
   }
   cerr<<"slab "<<slab<<" leaves "<<leaves<<" depth "<<deep<<endl;
  }
- cout<<setprecision(17)<<"ALL_BOXES {\"leaves\":"<<leaves<<",\"deep\":"<<deep<<",\"margin\":"<<minmargin<<",\"radius\":"<<maxrad<<",\"rho\":"<<minrho<<",\"slabs\":32"<<"}"<<endl;
+ cout<<setprecision(17)<<"ALL_BOXES {\"leaves\":"<<leaves<<",\"deep\":"<<deep<<",\"margin\":"<<minmargin<<",\"radius\":"<<maxrad<<",\"rho\":"<<minrho<<",\"slabs\":@SLABS@"<<"}"<<endl;
 }
 '''
 if __name__=="__main__":main()
