@@ -159,3 +159,5 @@
 - [R1877](results/R1877-every-longitudinal-belt-registration-fails-against-the-raised-pole-of-the-common-area-sphere.md) rules out every longitudinal clock of the true four-turn belt for the R1865 initial sphere with a terminal axial horizontal pole at height at least 3.67. The short half forces the shift within .90 of the high panel centre, leaving an impossible angular loss on the other full geodesic.
 
 - [R1910](results/R1910-physical-gram-errors-at-nontrivial-intermediate-waist-chords.md) tests actual material progress in four restored independent shapes. The early small errors came with almost no half-chord change. Prescribing the intermediate chords restores large errors, and formal curvature misses a real violation of the working ceiling.
+
+- [R1914](results/R1914-the-whole-tube-localizes-to-the-nonpositive-curvature-set.md) proves a whole-surface tube criterion localized to K≤0 for the exact inverted family, with ordinary support on K=0. The actual initial orientation on K>0 is certified. Principal bounds are still required globally.
