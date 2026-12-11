@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：57fcd53c6d91e6798a0ea2517a6b3bdf0c01a40d
+最近读过的提交：1f00cb70026ccdacb8e286cddd711851ae3dcdca
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 
 ## 新增数学结论
 
-### R2089：Two angular characters of the entire ordinary table and its exact possible valuation strata
-
-对 R2080 的实际双槽表，非零必 $5\nmid ab$ 且恰一坐标的 $\sqrt{-3}$ 赋值为一或二。先用共同二倍拉回降至度 90，按三处有限 Heisenberg 空间分解中心评价，得每一方向至多两个独立角角色，赋值二的支只剩二次角色。[完整证明](results/R2089-two-angular-characters-of-the-entire-ordinary-table-and-its-exact-possible-valuation-strata.md)。
-
 ### R2090：The entire ordinary denominator sequence and its analytic factorial blocks
 
 同一复系数趋零的有理级数及倒数在强射线每个有限通常主部处，首分母位置 $N=p^{2+t_p}$ 后，每个长 $N$ 的块经 $m!/\lambda^m$ 归一都在 $m$ 上超收敛，整块模 $p$ 重复原块。前缀公分母的该处指数恰为 $m+v_p(m!)$。强射线新增分母素数个数的生成函数有单位圆自然边界当且仅当此射线上有无穷多处有限。[完整证明](results/R2090-the-entire-ordinary-denominator-sequence-and-its-analytic-factorial-blocks.md)。
@@ -44,3 +40,7 @@
 ### R2094：The exact conductor of every primitive logarithmic character of the ratio of two rank-two ordinary measures
 
 两条实际秩二曲线在同一普通标记上的质量商，其物理对数在每个本原射线字符的非零性等价于八个固定 CM 元的字符和不为零。给出每一驯部的精确导子判据、全字符一致显式界和不依层的平凡字符非零值，并将两原加权首矩的有限层精度提高至 $p^{2k}$。 固定驯权六的乘子模 $p$ 为 $1501500$，故此权下首野层及全部深层的每个本原野字符在所有足够大的研究素数上均非零。[完整证明](results/R2094-the-exact-conductor-of-every-primitive-logarithmic-character-of-the-ratio-of-two-rank-two-ordinary-measures.md)。
+
+### R2095：The nonzero ordinary first derivative of the oriented elliptic unit of two rank-two curves
+
+两条实际秩二曲线的原质量比经物理对数后按旧标记得到普通有界测度。以固定除法函数的精确范数标定，求得其平凡驯部的底层首导严格为 $-\ell_V(-32\sqrt{-3}/27)\log_{\mathfrak p} V\ne0$，逐层保持原 sigma 单位的定向。[完整证明](results/R2095-the-nonzero-ordinary-first-derivative-of-the-oriented-elliptic-unit-of-two-rank-two-curves.md)。
