@@ -162,7 +162,10 @@ jobs:
           allowed={'topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angles.json':'angles','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-height.json':'height','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-horizontal-fibers.json':'fibers','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-directed-star.json':'star','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-angular-radial-ball.json':'radial','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-finite-squared-radius.json':'square','topics/visible-flex-new-mechanism/computations/2026-12-10-fifth-sphere-attained-profile-reversible-horizontal-circles.json':'circles','topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json':'free_axes'}
           pinned=os.environ.get('RECOVERED_PARENT_RUN','')
           if pinned:
-              if pinned!='48656416407':raise ValueError('unexpected height and fiber parent')
+              stages={'48656416407':('radial',[{"id":16437530701,"sha256":"2b5c56b93c35e2d4aaad1505678c98dcddf033b51b2cee6bf6c633d4b001c8a4"},{"id":16452712590,"sha256":"22f5823a60a3a6dbd28667178e6c22f4f1bc735d9076015c8e273f2e130c10bc"},{"id":16460275607,"sha256":"6422d4181b9eeb8708e80997b077486bbd03d084ff9fcf72238b6199c4dfa44e"},{"id":16456320264,"sha256":"ac7ff92503c6e5697a6eeae4502e0156f659964f0a078ef08c01dc4704e45fad"}]),
+                      '48705953456':('free_axes',[{"id":16437530701,"sha256":"2b5c56b93c35e2d4aaad1505678c98dcddf033b51b2cee6bf6c633d4b001c8a4"},{"id":16452712590,"sha256":"22f5823a60a3a6dbd28667178e6c22f4f1bc735d9076015c8e273f2e130c10bc"},{"id":16460275607,"sha256":"6422d4181b9eeb8708e80997b077486bbd03d084ff9fcf72238b6199c4dfa44e"},{"id":16456320264,"sha256":"ac7ff92503c6e5697a6eeae4502e0156f659964f0a078ef08c01dc4704e45fad"},{"id":16483526245,"sha256":"b15853dcee62a1a152f7dd57b9a266b51e8e4d40b411d3da51f78411c85ecdf3"}])}
+              if pinned not in stages:raise ValueError('an actual attained sphere with its recoverable coefficients is required')
+              stage,inputs=stages[pinned]
               repo=os.environ['GITHUB_REPOSITORY']
               def actions(path):
                   return json.loads(subprocess.check_output(['gh','api','repos/'+repo+'/actions/'+path],text=True))
@@ -170,8 +173,9 @@ jobs:
               rows=actions('runs/'+pinned+'/artifacts?per_page=10')['artifacts']
               rows=[a for a in rows if not a['expired'] and a['name']=='attained-whole-cap-profile-and-actual-coefficients-'+pinned]
               if len(rows)!=1 or not rows[0].get('digest','').startswith('sha256:'):raise ValueError('missing unique completed physical archive and digest')
-              incoming=rows[0];cfg={'stage':'radial','additional_physical_archives':[{"id":16437530701,"sha256":"2b5c56b93c35e2d4aaad1505678c98dcddf033b51b2cee6bf6c633d4b001c8a4"},{"id":16452712590,"sha256":"22f5823a60a3a6dbd28667178e6c22f4f1bc735d9076015c8e273f2e130c10bc"},{"id":16460275607,"sha256":"6422d4181b9eeb8708e80997b077486bbd03d084ff9fcf72238b6199c4dfa44e"},{"id":16456320264,"sha256":"ac7ff92503c6e5697a6eeae4502e0156f659964f0a078ef08c01dc4704e45fad"}]+[{'id':incoming['id'],'sha256':incoming['digest'][7:]}]}
-              out=Path('responses');out.mkdir(exist_ok=True);(out/'radial-input-parameters.json').write_text(json.dumps(cfg))
+              incoming=rows[0]
+              cfg={'stage':stage,'additional_physical_archives':inputs+[{'id':incoming['id'],'sha256':incoming['digest'][7:]}]}
+              out=Path('responses');out.mkdir(exist_ok=True);(out/(stage+'-input-parameters.json')).write_text(json.dumps(cfg))
           else:
               changed=subprocess.check_output(['git','diff','--name-only','HEAD^','HEAD'],text=True).splitlines()
               inputs=[p for p in changed if p in allowed]
