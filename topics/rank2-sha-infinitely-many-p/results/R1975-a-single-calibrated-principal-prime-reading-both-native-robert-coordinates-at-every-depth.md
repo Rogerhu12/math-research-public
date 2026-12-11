@@ -55,7 +55,7 @@ $$
 $$
 Indeed $Y_0\cup_e x e_1$ uses the negative of the second coordinate of $Y_0$ first, and replacing $e_1$ by $\delta e_1$ gives twice the first minus the second. The sum at $w$ is the negative of the sum at the calibration prime. This proves (7) directly on the original unprojected units. Its determinant is a unit at all study primes under discussion. The ray for (7) uses $x$, whereas (6) uses $V$.
 
-A quantitative common-prime statement for (7) requires only the two indicated radical fields. For a finite collection $\mathcal P$ with precisions $n_p$, let $B$ be the compositum of the $L_{n_p}$ and set
+A quantitative common-prime statement for (7) requires only the two indicated radical fields. For a nonempty finite collection $\mathcal P$ with precisions $n_p$, let $B$ be the compositum of the $L_{n_p}$ and set
 $$
  J=B\big(U_{i,p}^{1/p^{n_p}}:\ p\in\mathcal P,\ i=1,2\big).
 $$
