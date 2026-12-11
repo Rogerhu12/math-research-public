@@ -485,3 +485,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.611.** [A complete composite-norm reduction law at every relative size](results/R57-611.md). 对旧137标记满足π/barπ∈μ4的任一分裂素数p及互素平方自由m，完整乘积严格满足Θ_pm≡Θ_p^M(m)Θ_m² modπ。证明计入全部有理p公因子取向及每个边界，适用于p与m任意大小；两侧剩余不能单独消去原对角缺口。
 
 - **R57.612.** [A fixed rational sigma-Hurwitz sequence detects each ordinary study primary](results/R57-612.md). 两原始截面的固定有理Hurwitz序列，在所有大分裂研究素数p上，其指标(p−1)p^j的赋值渐近斜率等于原Mellin消失阶。通常Ш[p∞]有限等价于该斜率为1，亦等价于某深度赋值小于2(j+1)；p恰整除T_(p−1)是充分条件。全证保留有限平坦核刚化及旧拉回因子。
+
+- **R57.613.** [A direct primitive-polynomial certificate and the first Hurwitz test at 9397](results/R57-613.md). 由两个原迹算子的201条方程直接恢复P137模9397²，单位秩137且全部回代通过。新留数换元公式仅用可逆分母算得T137,9396≡9397·4967 mod9397²；独立z坐标递推在27个小分裂素数处核对公式。理论比较仍按R580的固定例外范围使用，未据有限证书声称无限素数结论。
