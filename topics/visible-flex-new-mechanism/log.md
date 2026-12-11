@@ -145,3 +145,5 @@
 - A [不依赖度量的异像](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) 中心反演与水平镜下，严格负K的凸腰唯一。任两时闭补即使非径、近似也不全等；双签.895仅用两端腰标。
 
 [真实改变自由壳且精确保面积的卷盘闭球](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md) 的凸支持两模改变了真实端壳；全时管 $>.88412699>D_0/10$，初径 $<8.84001676$，同相双号 $>2.8409948,2.9173711$，像不全等。用两个单调面积积分在固定星形滚盘外配整面积；完整固定三 Gram 及冻结精化仍欠。
+
+- A 在 .github/workflows/ 增加 analytic-oval-with-convex-horizontal-sections.yml，用于给同一卵圆改用水平凸截面、物理曲率和两内在坐标。
