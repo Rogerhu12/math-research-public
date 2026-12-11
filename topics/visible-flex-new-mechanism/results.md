@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三层实体横剪](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)把同一固定g两侧降至.31552376/.31588796，两签>.30643877/.57551414D₀，去标差>.18986703；新整管待证。
 - [四步改形后的全域材料同伦和两号材幅](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)。新物严证双号>2.43744939/2.96168994、像差>.13080；原42步球任何1ppm解须至少一端未标记改形>.000993。进一步32步独网对数谱2.08755→.86840，已另验实际焦足。
 
 - [闭合双模球的外圆标记与全径长](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：短参考材幅比<0.179；大坡参考有两个严格全局无穷小弯曲，但1ppm时同外壳的任两张帽材幅≤0.783223，任意外壳重登记也不足0.30D。
