@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c802c0853427f10f3449a6bb81bcb77308f6d010。
+最近已读公开根与本题 README 的提交：c5e7956d9cd949cb219009d3ed68797d52b894c1。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [第三对闭球全域3.25ppm](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md) 356172叶无余，D₀<2.989、两端管≥.299、两号材签>.89992111275、去标异像。已接整时管增厚及实际面积修正。
 
-[逐段加时和非对称支](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#material-time-subdivision-and-an-independent-asymmetric-crossing) 19实控独验73钟价.01842014、焦1.14324。破中心四转九盘独49钟价.03199059。正把所有真中时和新焦点并入相邻消元。
+[斜腰中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-center-with-a-genuinely-nonzero-first-arclength-harmonic) 中心斜谐波.115728，9盘价.006567、33钟.033351，焦1.15351。已改用无迹极喷联解真中时。
 
 其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流后恢复。
 

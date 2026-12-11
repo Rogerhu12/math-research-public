@@ -534,3 +534,5 @@
 - 2026-12-11 20:07:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [对角反射半路径](results/R940-an-oblique-reflection-half-path-retains-anisotropy-and-can-exchange-extreme-waist-radii.md) 镜向可交换任意两腰标，中心可留斜一谐波和非脐极。任一末段腰谐波在变时，两个明定内时至少一个兼得两项位移。 直接盘工作流接入已知十九盘的对角反射支。
 
 - 2026-12-11 20:14:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [第三对闭球全域3.25ppm](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md) 356172叶无余，D₀<2.989、两端管≥.299、两号材签>.89992111275、去标异像。已接整时管增厚及实际面积修正。 直接盘工作流接更厚的全时管和竖向面积响应。
+
+- 2026-12-11 20:26:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[斜腰中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-center-with-a-genuinely-nonzero-first-arclength-harmonic) 中心斜谐波.115728，9盘价.006567、33钟.033351，焦1.15351。已改用无迹极喷联解真中时。 直接盘工作流接极无迹分量、轴伸和面积角钟。
