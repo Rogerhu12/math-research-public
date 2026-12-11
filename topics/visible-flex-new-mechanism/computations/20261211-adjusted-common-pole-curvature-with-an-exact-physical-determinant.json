@@ -75,10 +75,10 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16540068682,
-      "zip": "a8568297d0c771eb86662211e190018725f8dc01cff9ec5cf510a786c7df20b6",
-      "input": "annulus/normal-1.npz",
-      "sha": "bf80162ab84cad342a9c6a037bdf24c49f57031c1d6dfba48d9aff1d4080916c"
+      "id": 16538853419,
+      "zip": "45223b41e321b1086ca559a0cd550e6e21bc8811d34d78dfdd84c807dcd8f4b1",
+      "sha": "37c7143f9dce7b0e251342946780d3372a37261bd45e3cae5c3ae043ebb4a86b",
+      "input": "annulus/frozen-log-metric.npz"
     }
   ],
   "deps": [
@@ -268,7 +268,7 @@
   "pole_curvature": -0.43962029769903116,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Use the actual second stage of the physical normal field. Correct the Gaussian measure by the Cartesian polar frame connection in two-jet gluing charts and compare all its moments through degree eight with the logarithmic area directly. Fit and freeze one nonradial scalar metric with an enlarged angular basis. Check the two relative eigenvalues throughout shifted grids and price the same rotation across all modes.",
+  "continuation": "Freeze the physical motion, comparison metric and actual two-jet canonical chart coefficients before changing any quadrature. Separate the two physical frame contributions, their boundary-cancelled form and a second Green identity using only the differentiated area scale. Change split points and angular aliases independently after solving each chart only once.",
   "source_modes": 9,
   "source_radial": [
     0,
@@ -421,5 +421,59 @@
     "order": 6,
     "degree": 8,
     "phase": 14
-  }
+  },
+  "diagnostic_times": [
+    0,
+    0.25,
+    1
+  ],
+  "diagnostic_levels": [
+    {
+      "angular": 68,
+      "panels": 512,
+      "degree": 8,
+      "order": 9,
+      "phase": 1
+    },
+    {
+      "angular": 68,
+      "panels": 512,
+      "order": 9,
+      "phase": 1,
+      "degree": 8,
+      "breaks": true
+    },
+    {
+      "angular": 68,
+      "panels": 512,
+      "order": 13,
+      "phase": 2.125,
+      "degree": 8,
+      "breaks": true
+    },
+    {
+      "angular": 68,
+      "panels": 1024,
+      "order": 8,
+      "phase": 0.791,
+      "degree": 8,
+      "breaks": true
+    },
+    {
+      "angular": 68,
+      "panels": 1024,
+      "order": 10,
+      "phase": 1.779,
+      "degree": 8,
+      "breaks": true
+    },
+    {
+      "angular": 68,
+      "panels": 1024,
+      "order": 12,
+      "phase": 2.671,
+      "degree": 8,
+      "breaks": true
+    }
+  ]
 }
