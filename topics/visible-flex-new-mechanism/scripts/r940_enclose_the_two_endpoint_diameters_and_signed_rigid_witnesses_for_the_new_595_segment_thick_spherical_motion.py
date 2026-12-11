@@ -14,7 +14,7 @@ def local_hessian(G,M,n):
         for j in range(2*n):
             _,box,_,_=mass.cell(G,i,j,M,h,False)
             lo=box[0,0];hi=box[0,1];assert lo>.1
-            vals=np.maximum(abs(box[:,0]),abs(box[:,1]))
+            vals=np.maximum(np.abs(box[:,0]),np.abs(box[:,1]))
             g=np.hypot(vals[1],vals[2]);A=max(vals[3],vals[5])+vals[4]
             v=1/lo+(2*g+A+hi)/(lo*lo)+2*g*g/(lo**3)
             result=max(result,v)
