@@ -163,3 +163,5 @@
 - [R2135](results/R2135-all-time-bounds-for-the-three-exact-length-corrections.md) The complete three-length correction has log scales bounded by 9.15e-8, and differs from an explicit rational proxy by at most 6.45e-13 in log scale. The uniform Gram estimate is 1.184 ppm.
 
 - [R2193](results/R2193-native-time-numerator-fits.md) Native degree-5/9/13 time numerators on 3/6/12 slabs at fixed angular order 25. All 45 trials exceed 1 ppm; best 8.084969732 ppm at one eighth. The shared terminal field registers 25.1012437875 ppm at full damping.
+
+- [R2197](results/R2197-local-angular-half-angle-transfer.md) Local angular half-angle Hermite transfer gives 0.612361371 ppm on the finest level, 64 time intervals, one-quarter damping. The original angular spline gives 0.612353188 on the same 513-phase grid against 0.802689366 ppm baseline.
