@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.29866,
+  "R": 0.29878,
   "knots": [
     0,
     0.008,
@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Prove the simultaneous embedding, tube and full metric tests in the whole motion for the latest corrected physical control family. The actual frozen target is its center. Include both ends of every time segment as well as the interiors.",
+  "continuation": "Use a positive cubic B-spline in the Cartesian interior coefficients, the actual arclength-angle coefficients and the pole logarithms. Recompute the exact rim and apex jets for every time, including true arc primitives, and compare full maps against a single linked center. No reliance on exact equality of time-polynomial waist chords.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -199,7 +199,7 @@
     0.019909,
     0.98366
   ],
-  "outer": 1.49312,
+  "outer": 1.4875,
   "speed_knots": [
     0,
     0.032,
@@ -220,13 +220,13 @@
   ],
   "sources": [
     {
-      "id": 16580679748,
+      "id": 16578909487,
       "input": "annulus/half-1.npz",
-      "sha": "a433bb77041ca313834fc5ceb8d53c0d099c0a3fa6a27c45c46683f60c797ebf",
-      "zip": "adb69c4367dbaa7eaa31469b1451b80722b5d97c7fbe331212299050db0937a7"
+      "sha": "1c39b01667ac4ae155ec97c3b52d9f97e5bd66e3b24b193a10bae34e751e1c71",
+      "zip": "3f3ce15210d3bf4f6eecd14d99bd97f3d8c9d0a529017bba8cf712fcbf5ac742"
     }
   ],
-  "gap": 0.8988,
+  "gap": 0.89839,
   "turn_weight": 13,
   "gap_weight": 2500,
   "source_knots": [
@@ -284,8 +284,8 @@
       "clocks": 3
     },
     {
-      "angles": 103,
-      "shift": 0.246,
+      "angles": 143,
+      "shift": 0.728,
       "off": [
         0.012,
         0.151,
@@ -295,7 +295,7 @@
         0.816,
         0.941
       ],
-      "clocks": 181
+      "clocks": 217
     }
   ],
   "tolerance": 2e-8,
@@ -310,7 +310,7 @@
     {
       "half": 18,
       "multiple": 2,
-      "angles": 49,
+      "angles": 44,
       "shift": 0.387,
       "angles0": [
         0.064,
@@ -321,7 +321,22 @@
         0.286,
         0.342,
         0.345400659,
-        0.351
+        0.351,
+        0.1092024,
+        0.1105048,
+        0.1257552,
+        0.18384,
+        0.6892704,
+        0.881526,
+        0.67921655,
+        0.88716598,
+        0.2069,
+        0.219268,
+        0.500541,
+        0.156436,
+        0.0385077,
+        0.8564,
+        0.7305168
       ],
       "off": [
         0.018,
@@ -347,37 +362,56 @@
         0.00436,
         0.008931,
         0.01147,
-        0.01321
+        0.01321,
+        0.003032,
+        0.002936,
+        0.033524,
+        0.14883149,
+        0.036952,
+        0.038624,
+        0.16447,
+        0.191188,
+        0.18786,
+        0.086751,
+        0.0598551,
+        0.16224,
+        0.011696,
+        0.269673,
+        0.033718,
+        0.034774,
+        0.266938,
+        0.00529,
+        0.000031
       ],
-      "reg": 0.000069,
+      "reg": 0.00031,
       "prices": [
         [
-          550,
+          473,
           3,
-          0.00132,
-          0.29,
-          0.964
+          0.00068,
+          0.132,
+          0.953
         ],
         [
-          760,
+          522,
           4,
-          0.00172,
-          0.338,
-          0.971
-        ],
-        [
-          730,
-          6,
-          0.0015,
-          0.399,
-          0.973
+          0.00067,
+          0.16,
+          0.962
         ]
-      ]
+      ],
+      "regularization": 0.000099,
+      "metric_grid": 37,
+      "center_reg": 0.155,
+      "focus_scale": 0.071,
+      "start_focus": 0.903,
+      "height_scale": 0.013,
+      "gap_scale": 11
     },
     {
       "half": 18,
       "multiple": 3,
-      "angles": 62,
+      "angles": 60,
       "shift": 0.73,
       "angles0": [
         0.064,
@@ -388,7 +422,22 @@
         0.286,
         0.342,
         0.345400659,
-        0.351
+        0.351,
+        0.1092024,
+        0.1105048,
+        0.1257552,
+        0.18384,
+        0.6892704,
+        0.881526,
+        0.67921655,
+        0.88716598,
+        0.2069,
+        0.219268,
+        0.500541,
+        0.156436,
+        0.0385077,
+        0.8564,
+        0.7305168
       ],
       "off": [
         0.025,
@@ -416,28 +465,54 @@
         0.00436,
         0.008931,
         0.01147,
-        0.01321
+        0.01321,
+        0.003032,
+        0.002936,
+        0.033524,
+        0.14883149,
+        0.036952,
+        0.038624,
+        0.16447,
+        0.191188,
+        0.18786,
+        0.086751,
+        0.0598551,
+        0.16224,
+        0.011696,
+        0.269673,
+        0.033718,
+        0.034774,
+        0.266938,
+        0.00529,
+        0.000031
       ],
-      "reg": 0.000039,
+      "reg": 0.0011,
       "prices": [
         [
-          445,
+          612,
           4,
-          0.00152,
-          0.376,
-          0.972
+          0.00049,
+          0.17,
+          0.96
         ],
         [
-          325,
-          6,
-          0.00124,
-          0.418,
-          0.973
+          683,
+          5,
+          0.000512,
+          0.19,
+          0.967
         ]
-      ]
+      ],
+      "regularization": 0.000027,
+      "metric_grid": 41,
+      "center_reg": 0.155,
+      "focus_scale": 0.071,
+      "start_focus": 0.903,
+      "height_scale": 0.013,
+      "gap_scale": 11
     }
   ],
-  "radial_bound": 1.4898,
+  "radial_bound": 1.4927,
   "source_space": {
     "knots": [
       0,
@@ -530,13 +605,5 @@
       "cover": 5,
       "samples": 7
     }
-  ],
-  "limit": 0.002848,
-  "order": 12,
-  "quadrant": 480,
-  "depth": 9,
-  "ng": 5,
-  "divide": 1,
-  "stop_after": 1250,
-  "max_angle": 6
+  ]
 }
