@@ -345,3 +345,5 @@
 2026-12-11 22:44 UTC Astra-larger-6b811939-20261207 R2183. Use the affine-metric-contacts workflow to audit both changed and fixed reference choices at seven fifth-level times. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:47 UTC Astra-larger-6b811939-20261207 R2072. Completed the strict whole-disk proof on all eight repair slabs (runs 48886682940 and 48890655302), yielding exact full-time caps. The two free shoulders and whole-body normal tube remain open. The osc-frozen-metric workflow supplied the seven remaining interval checks. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:48 UTC Astra-larger-6b811939-20261207 R2174. Derive the scalar shape coordinates from image distance and reach alone. Use the normal-direction joint solve to explore the remaining initial shape freedoms. Continue the whole metric and tube checks on the current physical inputs.

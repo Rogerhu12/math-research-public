@@ -285,3 +285,5 @@
 - [R2183](results/R2183-affine-initial-forms-on-seven-fifth-level-material-sections.md) The held seven-section fifth-level peak changes from 1.570326 to 1.568879 ppb with a fitted common affine initial form. Exact rational lower bounds here apply to the binary tangent readings.
 
 - [R2072](results/R2072-the-complete-prescribed-repaired-cap-movie-on-the-balanced-initial-metric.md) proves an exact embedded cap on the full balanced disk throughout the complete physical time interval, including all seven repaired Dirichlet heights and the times between them. Both original endpoints and the original fixed metric are retained.
+
+- [R2174](results/R2174-one-scalar-initial-field-for-every-thick-surface-in-the-fine-sphere-window.md) Every thick initial image within Hausdorff distance .008 of R2151 has a unique C² transverse graph over the same sphere. One simultaneous re-registration suffices for all times.

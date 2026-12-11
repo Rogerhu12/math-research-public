@@ -22,7 +22,11 @@ R2179 在 $t=5/256$ 的三个固定材料切向给整个旧凸包的误差下界
 
 R2154 同样保持此初面和 $g_*$，加入径向分带的五次样条与角谐波，在早峰 $t=.015225383132953851$ 的四层独立材料网格上把残差依次降到 $.934235,.537720,.425157,.404471$（单位 $10^{-9}$）。另一时刻 $t=.51953125$ 的四值为 $.550939,.514083,.546031,.553609$，在两个最细层出现回升。这些是两个独立时间截面。若共享初值求解改动初始物面，先把选定初面的全部系数及基矩阵冻结，再用其实际诱导度量重验整段加密。新初面的数据不能计作旧 $g_*$ 的下一层。[径向分带两相审计](results/R2154-a-radially-banded-physical-fit-on-the-same-initial-sphere.md)
 
+R2174 证明，若新初始像和 R2151 的 Hausdorff 距离不超过 .008 且本身达到法管要求，一次对全时段相同的材料重标就能把它写成固定横截方向上的单一标量图。R2166 已用完整接缝带宽同时设计六张不同初面，四至十四个正时间截面的独立格峰在 .43574 至 1.15676 ppb，须各自冻结再测新时刻。R2170 在原度量四时两格放开腰标，仅使独立谱峰变动不到 $4.2\cdot10^{-14}$，故继续保留腰标。[横截图](results/R2174-one-scalar-initial-field-for-every-thick-surface-in-the-fine-sphere-window.md) · [共用初面](results/R2166-joint-initial-designs-with-the-full-rim-product.md) · [腰标对照](results/R2170-an-unconstrained-waist-marker-on-the-same-four-physical-sections.md)
+
 R2158 证明原径向法矩阵漏了接缝约束引起的第八条块对角带。R2162 在完整带结构中用独立材料网格测得：早钟 $t=.015225383132953851$ 的四个空间层依次为 $.903434,.376920,.363101,.343477$ ppb，中钟 $t=.51953125$ 依次为 $.547412,.432396,.387375,.384073$ ppb。中钟最坏点移至真极盘。R2265 在同一初面上，从 R2167 的连续四层选择开始，允许九个独立样条位置路径和两次保曲率的连续权重更新；519 个公共独立时刻的峰由 $1.679155$ 经 $1.608150$ 降至 $1.560152$ ppb。这个改善并未给新增样条库全时全点的法管或 $10^{-11}=.01$ ppb 的整个运动；两个单钟的改进也不能代替整段。决定性缺口仍是一项：对同一初面、同一完整度量和全部时段，构造可重复加密到求解容差的真实整身运动并保全已付几何余量。[完整带宽](results/R2158-rim-support-in-the-radial-normal-operator.md) · [两个物理截面](results/R2162-two-physical-sections-with-all-rim-couplings.md) · [519 钟的连续混合](results/R2265-two-guarded-material-mixes-improve-the-fifth-level-held-metric.md)
+
+R2191 已把旧凸包的排除扩到初面及中间切片各自任意全局仿射变化：在 $t=5/256$ 仍对改变后的真实初始度量严格 $>.446658$ ppb；即使自由选择一个公共正定度量，两个已仿射改变的切片也需 $>.223328$ ppb。这个区间证明覆盖所有凸权，因而全局仿射换初面不足以完成第 5 条。R2183 在另一组 R2265 第五层真实样条切片上同调初面，于七个独立时刻的另一材料格仅将 $1.57032622$ 降至 $1.56887942$ ppb；该数属于浮点评价。任意重标及真正随材料点变化的位置校正仍开放。[两个全仿射像的严格下界](results/R2191-affine-changes-of-both-images-cannot-repair-the-fourth-level-convex-hull.md) · [第五层的七时刻](results/R2183-affine-initial-forms-on-seven-fifth-level-material-sections.md)
 
 固定这一初面继续求解时，对新增的真实空间位置场 $V$ 若整段 $|V|\le .001$、两正则材料帧下 $\|DV\|_{\rm op}\le .008$ 且 $V_0=0$，则后续电影自动保留全时嵌入、两项宏观位移，以及上述将整管归约为双主曲率的恒等式。每次精化仍须在同一物面上同时核其真实曲率与三项度量误差。若要进一步断言存在一张恰好等距的 $C^2$ 时间族，还须统一的空间二阶及时间紧性，或另一严格存在证明。[固定初面时的校正余量](results/R2159-chartwise-coercivity-and-an-embedding-budget-for-refinements-of-the-fixed-fine-sphere.md)
 
