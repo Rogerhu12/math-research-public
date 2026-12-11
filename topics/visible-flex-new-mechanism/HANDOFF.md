@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：34005d6eb1cfe5486cba2e319aee71bd9aa9a6ba。
+最近已读公开根与本题 README 的提交：ad6c58e23b6583359d9766054941cc74b9032949。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [对角反射半路径](results/R940-an-oblique-reflection-half-path-retains-anisotropy-and-can-exchange-extreme-waist-radii.md) 镜向可交换任意两腰标，中心可留斜一谐波和非脐极。任一末段腰谐波在变时，两个明定内时至少一个兼得两项位移。
 
-[两向实谱与双角时插值](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#direct-metric-solve-in-the-mixed-coordinates-and-a-pair-of-traveling-cubics) 固定初面积六张真盘独价≤.16524，单样条33钟.43001、双角49钟.32115，必须改物。
+[第四对端物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#fourth-pair-after-resolving-the-old-waist-collar) 9850元75步，独立两网1.02429/1.08025ppm、焦.981906、腰差.89981294。两号均仍逾线，已从真末形改内纬与双侧尾谱。
 
 [斜腰中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-center-with-a-genuinely-nonzero-first-arclength-harmonic) 中心斜谐波.115728，9盘价.006567、33钟.033351，焦1.15351。已改用无迹极喷联解真中时。
 
