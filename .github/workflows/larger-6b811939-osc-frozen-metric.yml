@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: [0]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -711,6 +711,7 @@ jobs:
                   rows.append({'index':node,'time':float(times[node]).hex(),'controls':[float(v).hex() for v in knotset[node]]})
               Path('barrier-candidate.json').write_text(json.dumps(dict(degree=deg,modes=mo,rows=rows),allow_nan=False))
               Path('barrier-tests.json').write_text(json.dumps(records,allow_nan=False))
+              print('EXACT_HEX_CAP',Path('barrier-candidate.json').read_text(),flush=True)
           if __name__=='__main__':run()
           MOVIE
           python -m py_compile *.py
@@ -775,9 +776,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: balanced-smooth-physical-cap-${{ matrix.part }}
+          name: balanced-strict-cap-barrier-${{ matrix.part }}
           path: |
-            smooth-cap-report.json
-            smooth-cap-knots.npz
+            barrier-candidate.json
+            barrier-tests.json
           retention-days: 30
 
