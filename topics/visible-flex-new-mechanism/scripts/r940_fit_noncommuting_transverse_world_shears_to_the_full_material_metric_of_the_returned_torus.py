@@ -9,6 +9,7 @@ import actual_transverse_world_shear as single
 import true_two_component_transverse_shear as sh
 import full_shear_jet_adjoint as chain
 import signed_terminal_dilation_windows as dilation
+from signed_directed_quaternion_support import quadratic as signed_quadratic
 from selected_actual_single_shear_for_a_composed_world import SOURCE_RUN, SOURCE_ZIP
 
 OUT = "noncommuting_transverse_world_fields_on_the_returned_torus.json"
@@ -60,7 +61,7 @@ def solve(data):
         D=lam[0]*(raw_cap+extra_diameter(C[0]));signed=[];terms=[]
         for row,sg in zip(d.ep['signed'],(1,-1)):
             ids=[d.labels.index(i) for i in row['labels']]
-            A,B,T=d.area.epcheck.quadratic(marks[0][ids].tolist(),marks[1][ids].tolist(),
+            A,B,T=signed_quadratic(marks[0][ids].tolist(),marks[1][ids].tolist(),
                                          dict(labels=list(range(len(ids))),weights=row['weights'],sign=sg))
             terms.append([str(v/D**2) for v in (A,B,T)])
             x=T/B

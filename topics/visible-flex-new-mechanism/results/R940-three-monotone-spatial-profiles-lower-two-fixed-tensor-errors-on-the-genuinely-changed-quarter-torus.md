@@ -21,3 +21,15 @@ T^\top O^\top {\rm diag}(1+f_i) O T
 T^\top O^\top {\rm diag}\!\left(\frac{N_i f_i'}{2(1+f_i)}\right) O T\right].
 $$
 The formula follows by applying the inverse-transpose normal to each coordinate Hessian. For two-point tests $\phi_i$ is strictly increasing. Midpoint quadrature with a directed second-derivative error for $\sqrt{1+f_i}-1$ encloses its primitive at the two endpoints of every requested spatial interval. The materially registered time knots of the coordinate fields need not match the raw movie knots. Bounding each coefficient at both ends and every internal profile knot covers each complete original time slab. The test uses the changed initial diameter upper bound and the old physical normalization actually present in this new movie.
+
+### Full-time double normals of the smaller three-coordinate deformation
+
+For the three-coordinate change with fractional coefficient $1/16$, the remote chord and both normality tests exhaust the entire time interval. Across the 332 slabs the ten groups have respectively $0,0,0,0,0,0,0,0,0,0$ unresolved remote cells. The bound uses the changed initial diameter and the monotone primitives of the three physical profiles. The two marked motion bounds and positive image displacement above apply to this same deformation.
+
+The signed curvature matrices remain undecided on 172405 cells in slabs $[0,36)$, 392 in $[180,216)$ and 653 in $[324,332)$. The other seven groups meet both signed curvature tests. These 173450 saved addresses are the remaining inputs needed to finish a continuous reach bound. The sampled generalized-metric error for the frozen tensor is $0.32074404790$. The archive of the unresolved addresses has SHA-256 `7312410dfa08b2f535ef8aeeb60e5126474113a67b0c9746ee8593095d6bebf2`.
+
+### A second physical frame
+
+Applying a second set of three profiles in the frame with numerator $((1,-8,4),(8,-1,-4),(4,4,7))$ and denominator nine changes the actual surface. Ten distinct rational frames from the proposed list were ranked by their measured marked responses. On the same 1144 times and 6484 material points, a further $1/16$ step changed the frozen lower/upper deviations from $(0.32014504,0.32074405)$ to $(0.32069434,0.31877709)$, and the maximum error against its own initial section from $0.87936270$ to $0.87409531$. Its initial diameter is at most $2.589591468$, its signed material bounds exceed $0.30682097$ and $0.57499682$ times that cap, and its image displacement exceeds $0.18493894$. Its dense focal and two contact ratios are $0.99532622,0.96562152,0.99002680$.
+
+The independently chosen larger step in this frame gave an initial-metric peak of $0.86362755$, a frozen peak of $0.34066949$, and a sampled initial period ratio of $1.10456586$. These are two different movies. Both changed frames have finite geometry evaluations. Their coefficients are recoverable from artifact SHA-256 `6c9ef07a176e1f39133cb5b34a2e6dfe4db7a3ac79639ecee4dc33ae52478662` (48778617005).

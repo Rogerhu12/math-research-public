@@ -518,3 +518,5 @@
 - R940 已证明 [边界量的真形导数](results/R940-a-positive-conjugate-boundary-area-has-a-nonzero-holomorphic-shape-stress-and-can-be-decreased-in-every-free-patch.md) 应力范数平方积分至少2I，保角坐标下给全纯二次微分。若I>0，任一自由开片均能严格降I；仍需同时满足面积。
 
 - [真实球面的正质量端点与双曲率可达路径](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#boundary-integration-at-the-actual-implicit-endpoints-and-a-new-connected-path-test)。192步物272个质量窗各宽<.000070235。另一119边真实连通球在596时两侧焦价>.83301>.82450，两签2.47653/3.31783过宏，43时全谱[.19393,5.07689]。
+
+- [双框架空间型面和真实闭环](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 第一框架332段远足全清，第二框架同靶峰.32069434；[十三向势场](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md) 的完整张量和两个标记周期跨度同降。

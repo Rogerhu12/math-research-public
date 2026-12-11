@@ -8,6 +8,7 @@ from scipy.sparse import csr_matrix,vstack
 
 import nonorthogonal_spatial_worlds_after_the_certified_affine_torus as prior
 import true_two_component_transverse_shear as sh
+from signed_directed_quaternion_support import quadratic as signed_quadratic
 from selected_actual_potential_ridge_parent_for_the_volume_preserving_shear import ID,ZIP
 
 area=prior.area;parent=prior.parent;reg=prior.reg;fit=prior.fit
@@ -59,7 +60,7 @@ def main(joint=None):
         D=Draw+osc;sb=[]
         for row,sg in zip(ep['signed'],(1,-1)):
             ids=[labels.index(j) for j in row['labels']]
-            A,B,T=area.epcheck.quadratic(x[0][ids].tolist(),x[1][ids].tolist(),dict(labels=list(range(len(ids))),weights=row['weights'],sign=sg))
+            A,B,T=signed_quadratic(x[0][ids].tolist(),x[1][ids].tolist(),dict(labels=list(range(len(ids))),weights=row['weights'],sign=sg))
             t=T/B;V=A+B*sl**2-2*T*sl if t<sl else (A+B*su**2-2*T*su if t>su else A-T*T/B)
             sb.append((V.sqrt()/D).lower() if V>0 else arb(0))
         yy=np.array([sh.directed_xyz(z,C[-1],DEN,frame) for z in ends],object);d=yy[1]-yy[0]
