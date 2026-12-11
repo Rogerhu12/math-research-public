@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1923（The relative Kato class at four fixed Mordell–Weil marks and the original secondary cup in a finite norm-one torus）**。在两固定椭圆扭曲的四个 Mordell–Weil 标记上，将原 Kato 类升入三维广义 Jacobian；反射位两个半阿贝尔点的交叉差在同一范一环面商内，对所有严格有理点方向给原二次杯的准确读数；同一粗数水平集合可标出增长的惯性研究素因子。[完整证明](results/R1923-the-relative-kato-symbol-at-four-fixed-mordell-weil-marks-and-the-secondary-cup-in-a-finite-norm-one-torus.md)。
+
 - **R1922（Ordinary sign rigidity and the single missing digit at an anomalous reference prime）**。分裂处两个水平因子的积严格匹配，整辅助群共用一个开根符号。参考坐标是单位时恢复全深度，即使参考异常也至多在满奇深度损失一位。[完整证明](results/R1922-ordinary-sign-rigidity-and-the-single-missing-digit-at-an-anomalous-reference-prime.md)。
 
 - **R1921（A common integral factor of the Robert and Brandt arrays and one complete cyclotomic trace）**。在参考混合坐标为单位的双惯辅助对上，除去两条轴后真实 Robert 阵是同一整因子的平方乘单位，对角表是它与反演的积乘单位。任一本原双非平值及一条完整圆分迹分别给出剩余与任意精度检验。[完整证明](results/R1921-a-common-integral-factor-of-the-robert-and-brandt-arrays-and-one-complete-cyclotomic-trace.md)。

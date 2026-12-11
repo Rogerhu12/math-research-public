@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0381ba1e1babb00f82b00caad4bfa106190bd03e
+最近读过的提交：9c404998edd1754ee21568d0a291b904d6f20708
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1918：Prescribed complete positive moments along an isolated horizontal path
-
-对所有充分大 p，在无穷多 w 上可同时任意指定判别式 −w 真实水平路径两侧及任意有限多维理想类盒中除中心外各源的完整正号一阶对数矩阵，已与指定 Y 配对。证明用两种互补旧标记、带标同源图、Q(i) 惯性及 Kummer。每个读数的每条边均在全体源中孤立，未控制其余源总和。[完整证明](results/R1918-prescribed-complete-positive-moments-along-an-isolated-horizontal-path.md)。
-
 ### R1919：One sign on the whole inert auxiliary product and the full-depth diagonal comparison
 
 两张真实对角表的混合矩在偶层归一后皆有非零剩余级数。全辅助群上的开根符号因此统一。研究素数惯性且参考混合坐标为单位时，原通常主部无限迫对角坐标在实际深度整层消失。[完整证明](results/R1919-one-sign-on-the-whole-inert-auxiliary-product-and-the-full-depth-diagonal-comparison.md)。
@@ -38,3 +34,7 @@
 ### R1922：Ordinary sign rigidity and the single missing digit at an anomalous reference prime
 
 分裂处两个水平因子的积严格匹配，整辅助群共用一个开根符号。参考坐标是单位时恢复全深度，即使参考异常也至多在满奇深度损失一位。[完整证明](results/R1922-ordinary-sign-rigidity-and-the-single-missing-digit-at-an-anomalous-reference-prime.md)。
+
+### R1923：The relative Kato class at four fixed Mordell–Weil marks and the original secondary cup in a finite norm-one torus
+
+在两固定椭圆扭曲的四个 Mordell–Weil 标记上，将原 Kato 类升入三维广义 Jacobian；反射位两个半阿贝尔点的交叉差在同一范一环面商内，对所有严格有理点方向给原二次杯的准确读数；同一粗数水平集合可标出增长的惯性研究素因子。[完整证明](results/R1923-the-relative-kato-symbol-at-four-fixed-mordell-weil-marks-and-the-secondary-cup-in-a-finite-norm-one-torus.md)。
