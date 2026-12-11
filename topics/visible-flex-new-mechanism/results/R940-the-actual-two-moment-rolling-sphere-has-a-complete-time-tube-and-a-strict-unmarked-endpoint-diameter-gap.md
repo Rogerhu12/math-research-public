@@ -261,3 +261,27 @@ Combining the directed two-ray inequality with the new initial radius bound and 
 where \(d_\pm\) are the worst marked motions after alignment of each determinant sign. This time the inequalities apply to the spectrally updated endpoints themselves. The full upper and lower focal bounds of the altered shell and the common metric over time remain independent conditions.
 
 [Full-sphere positivity, evaluated true width rays and both hard signed bounds](https://github.com/Rogerhu12/math-research-public/actions/runs/48740991649/artifacts/16498079278), archive SHA-256 40c5827d96bfd84e8b436d65a4b9ee4941aa95938cf2ddccda319e4f2f013dc7.
+
+## Additional true smooth normal addresses
+
+On the same three physical sections, the saved entropy kernel, exact parallel offset and every accepted radial field were evaluated at an independent set of normal addresses. At a raw physical point the kernel shape operator is transformed under scaling and the parallel offset by `k -> k/(s+Rk)`. Its spherical radius gradient and Hessian are recovered before differentiating the added physical fields. Each section uses 326 prescribed normals and 642 additional near-uniform intended directions. The directions with the largest displacement from these targets and the largest signed focal ratios were also inverted on the actual surfaces. All 70, 71 and 72 difficult addresses respectively returned a physical point.
+
+| Time | True smooth addresses | Maximum of .969861 times absolute principal curvature | Addresses over 1 | Minimum measured support |
+|---|---:|---:|---:|---:|
+| 0 | 1038 | 1.442662 | 14 | 1.301807 |
+| 1/2 | 1039 | 1.454125 | 23 | 1.258444 |
+| 1 | 1040 | 1.155651 | 10 | 1.437707 |
+
+The maximum addresses are respectively ((.606825,.237086,.758652)), ((.500060,.308827,.809053)) and ((.783452,.346153,.516122)) in the original spherical ray coordinates. These new physical evaluations invalidate using the earlier smaller sampled focal maximum to certify these nonconvex shapes. The true analytic endpoint diameter and marked-displacement inequalities retain their original scope. The normal evaluations use floating point root solves. Their largest reported position residual was below (1.43\,10^{-8}).
+
+[Three true spherical-jet banks with both signed principal curvatures](https://github.com/Rogerhu12/math-research-public/actions/runs/48741330541/artifacts/16499494603). The ZIP SHA-256 is `0a5cc3713a84006e3b02539f82faad2e9d865ba6b6f156ce7756a1e5354ea4ff`.
+
+## Free area-centered registrations of these same three physical spheres
+
+On each triangulated world, one cotangent stiffness factorization gives eight real Green dipole fields. They use four separated faces and the two directions in each face. Each complex field is normalized by three common anchor values. The four spherical images are blended with weights proportional to the cubed distance in dot product from the respective pole direction. A conformal automorphism then centers the physical area barycenter. This procedure supplies trial registrations of the three worlds with all ten original material correspondences released.
+
+Three refinements gave 1,300, 5,140 and 20,500 faces per sphere. Each of the nine charts had positive numerical orientation on every face and total signed solid angle (4\pi) to floating point. On the finest mesh the 99th percentile of the variance between independently normalized charts was below .000551 at all three times. For each trial rotation the positions and their two material derivatives were recovered in the actual containing triangles by homogeneous barycentric inversion. Both signs of orthogonal alignment were tested using separately optimized nonnegative measures.
+
+At the finest resolution the identity rotation gave maximum absolute log relative eigenvalue .616218 at the half phase and .609736 at the terminal phase. The two terminal material-fit lower bounds were .482798 and 2.81313. A second rotation gave terminal displacement bounds 3.60590 and 4.50917, with maximum absolute logarithmic metric error 2.62513. Thus the rotation giving the smaller measured distortion fails the requested pair of material displacements, whereas the alternative still needs a substantial physical or material correction. These are tests on the triangulated approximations. They do not transfer the earlier ten-label displacement proof to new correspondences.
+
+[The nine sphere charts and paired physical positions with the actual witness weights](https://github.com/Rogerhu12/math-research-public/actions/runs/48744703378/artifacts/16500322327). ZIP SHA-256 `128abf8c8e08140801d5d2a604da9588a2fe9d34ce44d1775dd5e2f791cad1be`.

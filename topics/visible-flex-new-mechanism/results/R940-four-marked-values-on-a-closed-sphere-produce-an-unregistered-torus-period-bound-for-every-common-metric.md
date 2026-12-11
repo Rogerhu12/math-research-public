@@ -109,3 +109,17 @@ For the four ordered material indices ((2,4,7,9)), the two endpoint meshes each 
 At the terminal physical surface the shape derivative of the normalized lattice gap in the selected compact radial direction was −0.00488243975644. A centered finite difference gave −0.00488243972474. Radial steps 0.015 and 0.03 reduced the tabulated gap from 0.360392800503 to 0.360319186461 and 0.360244855023. The direction vanishes on all ten marked rays, the two width rays and the common saddle site. These finite steps have their own surfaces and do not inherit a certified tube from the preceding bodies.
 
 [Both endpoint period pairs and the finite physical response](https://github.com/Rogerhu12/math-research-public/actions/runs/48743556347/artifacts/16499487718). The downloadable ZIP has SHA-256 `9dd97b486ee796e34250b45a89562a3a23d4ee993b7d4627c52c4c195c38d38f`.
+
+## A strict error floor on the two literal triangular spheres
+
+For the initial and terminal polyhedral datasets used above, every registration preserving the selected four labels has relative error strictly greater than **379/2379** against any common positive metric. This holds for the continuum of the two piecewise Euclidean surfaces, including registrations that move every other vertex away from mesh vertices. It has not been transferred to the physical smooth surfaces from which the meshes were sampled.
+
+Each sphere has 10,252 vertices. Rebuild the covering along two disjoint simple paths joining the four prescribed branch vertices. On each of the two 41,000-face covers, the deposited integer local primitives have identical edge differences under the actual opposite-side identifications. The integrated wedge of their differentials is respectively +1 and −1, so these are unimodular integral cohomology pairs. The saved dyadic vertex potentials change each form by an exact differential. For edge vectors of a triangle with Gram entries ((E,F,G)) and the differences ((v_1,v_2)), ((w_1,w_2)) of two local potentials, the triangle contribution is
+\[
+\frac{Gv_1w_1-F(v_1w_2+v_2w_1)+Ev_2w_2}{2\sqrt{EG-F^2}} .
+\]
+Rational recovery of the input coordinates and 192-bit directed evaluation gave upper trial matrices with entries ((.815396797300,.128145468759,1.285927653290)) and ((.612396171127,.282727179931,1.840312429479)), shown here rounded. The torus determinant identity holds also for its piecewise flat conical metric: near a vertex of angle (2\pi a>0), the power coordinate of exponent (1/a) removes the cone conformal factor from the Dirichlet integral. The same dual lower bound by (U/\det U) applies.
+
+For (c=1379/1000), the column estimate and (\lambda_{\min}(U_1)\ge \det(U_1)/\operatorname{tr}(U_1)) discard any integer matrix with an entry of absolute value at least 21. Each of the remaining 8,168 unimodular matrices has a negative principal diagonal or a negative determinant in (c\det(U_1)U_0-M^\top U_1M). Thus (c) is excluded, giving the error threshold stated above.
+
+[Directed integrals, exact intersection checks and exhaustive lattice comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48745115001/artifacts/16499309548). [Source](../scripts/r940_enclose_the_two_admissible_period_forms_on_the_literal_marked_polyhedral_spheres.py).

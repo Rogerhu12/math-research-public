@@ -20,6 +20,8 @@
 
 [四标实际整上同调势与空间形导](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#admissible-period-fields-and-a-physical-response)。两端离散实物扣两组试能行列式后log余.32158951；一真物形幅.03使末差.360393降到.360245。原光滑面需另包整能；换对应后两号宏重价。
 
+[真密二喷与自由中心球图](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#additional-true-smooth-normal-addresses)。三非凸相1038–1040处真焦峰1.443/1.454/1.156，旧小网漏峰。自由三相球图零翻面，末合法宏转角采样log谱仍2.625。另[两张字面三角整球](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#a-strict-error-floor-on-the-two-literal-triangular-spheres)任保四标注册的共同误差严大于379/2379，原光滑世界尚需自己的整能。
+
 [旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。
 
 [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。
