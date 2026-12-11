@@ -507,3 +507,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 12:12 UTC Astra-larger-6b811939-20261207 R1966. Released intermediate material displacements and lifted the actual final R1962 field on three larger spatial spaces. Run 48774191636 accepted 96,78,70,64 updates. Applied the full degree twelve time check and the two-time diagonal comparison, locating all four peaks at early times on the shoulder. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 12:13 UTC Astra-larger-6b811939-20261207 R1933. An exposed saddle ball in the counterturn filling excludes every 1.001-bilipschitz registration to its weakly convex middle. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 12:14 UTC Astra-larger-6b811939-20261207. Updated the closed resonant sphere with strict image change, the full-time metric returns, the radial controls and the remaining annuli. The native GitHub workflows keep the physical searches running during terminal interruptions.

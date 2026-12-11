@@ -4,23 +4,16 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 924e87de9b46c480d90e7005be8d3a9111fbecf7
+Latest README comparison: 6809ed88be08edce3aed6b1855ba5d72f716a8ce
 
-[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e5df1be5c0fb411f462ace23a41a2cebf1ac5ffa/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
+### 当前真实闭族与缺口
 
-[R1982](results/R1982-signed-frame-and-position-return-through-the-positive-collar.md) A single development from the actual waist has a signed six-component test for the full disk pose and exact first- and second-jet error formulas. The R1970 collar gives a uniform right inverse for small pose corrections, even on planar mirror meridians. The two remaining rows need quantitative control.
+- R1994 给可重建的 R1365 原完整闭球一个固定的两点标记，保留全域全时 1 ppm、reach ≥ .2735、材料比例 > .13209929 并且严格排除整像全等。其一致上界 .155239 也保留，故该物本身不能完成。新球面若有类似的两反射、极点高度和严格带余量的管与误差，可以同样标记。高度过渡有自身的度量成本，不能以每一层缩小半径代替固定输入精化。
+- R1966 四条整面多项式时间族均完整返回，最佳实测 292.60 ppm。改变共同参考不能补足已测的两时对角差。继续在 R1966 的实际返回上对时间分母、真实空间系数及边界位置联合设计，并独立从 R1365 和 R1736 的实际几何重新做整体径向度量与空间形状。
+- R1808 的真闭端、R1958 真极帽与腰带的厚度、R1970 两端延出及 R1982 的有符号匹配均保留。R1986 放开整镜面而 R1990 改由帽端向腰圈发展，实际肩的共同度量仍失败。R1990 证明法加速度单零点处的连续分支选择。须继续解决完整混合带的真实位置、度量与法管。R1880 的原母变分必须实际匹配四个出口及总平均曲率。
+- R1925、R1929 的反转八扇形运动已具全体厚度，R1933 在这次平滑上排除任意小失真重标。另一路 R1963 双角重标失败，R1967 给偏移中心的同截支撑相容；应解有负曲率余量的真实中心与两口和共同度量。
 
-[R1876](results/R1876-a-fixed-embedded-moving-disk-with-three-uniform-sub-ppm-metric-errors.md) verifies a single explicit strongly spatially twice-differentiable cap over its complete material and time domain. The three uniform Gram errors stay below 0.02904, 0.4862 and 0.2274 ppm, and a horizontal monotonicity constant above 0.370 gives an embedding at each time.
-
-[R1921](results/R1921-two-coordinate-signs-force-embedding-and-make-reach-equal-to-the-focal-radius.md) Every compact connected closed oriented immersion with x n_x and y n_y nonnegative is an embedded sphere. Its normal components satisfy |n_i| ≤ K |x_i| in those axes, so reach equals the reciprocal maximum absolute principal curvature. No mirrors or radial support assumptions are needed.
-
-[R1978](results/R1978-the-real-cartesian-cap-joined-to-a-free-intermediate-waist.md) All four R1872 Cartesian disk joins have sampled two-jet mismatch below 1.14e-9. The remaining metric errors .00234 to .00543 peak well inside the shoulder, including with no intermediate amplitude penalty. Both half-time inputs change sign in angular curvature.
-
-[R1959](results/R1959-a-two-port-transverse-material-clock-on-the-raised-folded-shoulder.md) transports the material angle on the raised shoulder, matches the complete disk clock, bounds the three Gram defects by its signed transverse accumulation, and records two complete physical failures.
-
-[R1986](results/R1986-a-full-nonmirror-cartesian-polar-and-shoulder-solve.md) Released all complementary mirror harmonics with four genuine asymmetric whole-sphere inputs. The two oblique diameters nearly re-equalize in the solves, leaving over .00148 in the shoulder Gram.
-
-[R1880](results/R1880-local-physical-shoulder-changes-preserving-the-complete-waist-and-cap-germs.md) changes the physical meridian inside the shoulder while preserving its marked waist and cap on entire neighborhoods. Four potential controls, or two controls after a meridian coordinate deformation, restore the exact transfer. The full isometric end pair and a rebalanced total mean curvature persist for small changes.
+[此前详细索引](https://github.com/Rogerhu12/math-research-public/blob/6809ed88be08edce3aed6b1855ba5d72f716a8ce/topics/visible-flex-larger-amplitude/HANDOFF.md) · [所有结论](results.md)
 
 [R1990](results/R1990-the-two-physical-metric-rows-and-the-branch-at-a-simple-normal-zero.md) 两行度量与角误差在子午法加速度单零点的严格分支选择。四个真帽向腰圈发展的径向行实测小于 5e−11，另两行和腰圈仍失败。
 
