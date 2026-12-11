@@ -33,7 +33,7 @@ def apply(z,eta,pivot,delta,rot):
        w[3]+eta[1]*np.cross(rot,w[1]),w[4]))
 
 
-def main(args):
+def main(args,experiment=None):
     velocity,*args=args
     Actual=old.module(Path(velocity),'actual_ring_velocity').Actual
     fs,ps,cs,bs,ds,ms,chsrc,medsrc,tws,pls,init,actual,radial,out=map(Path,args)
@@ -85,6 +85,47 @@ def main(args):
         return np.minimum(one(x),one(x*[1,1,-1]))-b*b
     rims=np.c_[1.06*np.cos(np.arange(97)*2*np.pi/97),1.06*np.sin(np.arange(97)*2*np.pi/97),np.full(97,H)]
     fixed=np.vstack((rims,rims*[1,1,-1]));stats=dict(all_offsets=0,macro_and_depth=0,anchored_paths=0,elliptic_and_normal=0,all_sampled_feet=0)
+    def price(rows,initial,t,ctrl,nu,field=None):
+        cand,lo,hi,rot=ctrl['candidate'],ctrl['left'],ctrl['right'],np.asarray(ctrl['axis_angle'])
+        rr=float(cand['r']);j=cand['j']*(nu//16)
+        pivot=rows[rr][-1][0,j];delta=np.asarray(cand['translation']);sc=t*t*(3-2*t)
+        xy=[];nn=[];pos=[];ni=[];nt=[];kk=[];tt=[]
+        gram=focus=radial_change=0.;normal_fit=None;installed=None
+        for dep,(z,clock,H0,wref,ang,std) in rows.items():
+            eta=sc*old.cutoff(dep,lo,hi)
+            Y=apply(z,eta,pivot,delta,rot) if field is None else field(dep,z,sc,pivot,delta,rot)
+            S,w=Med.quantities(Y,clock);d=w-wref;a=(S+d*d)/H0
+            gram=max(gram,float(np.max((abs(a-1)+np.sqrt((a-1)**2+4*d*d/H0))/2)))
+            fc,n=old.curvature(Y,tube);focus=max(focus,fc)
+            if not np.isfinite(fc):raise ArithmeticError('singular tested ring')
+            xy.append(Y[0]);nn.append(flag*n)
+            Z=np.stack([Med.at_angle(v,ang) for v in Y[:3]])
+            Z0=initial[dep][-1];ori=flag*unit(np.cross(Z0[1],Z0[2]));current=flag*unit(np.cross(Z[1],Z[2]))
+            ni.extend(ori);nt.extend(current);pos.extend(Z[0]-Z0[0])
+            radial_change=max(radial_change,float(abs(np.linalg.norm(Z[0],axis=1)-np.linalg.norm(Z0[0],axis=1)).max()))
+            b1=(ori*Z0[3]).sum(1);b2=(ori*Z0[4]).sum(1);b3=(ori*Z0[5]).sum(1)
+            jac2=(np.cross(Z0[1],Z0[2])**2).sum(1)
+            kk.extend((b1*b3-b2*b2)/jac2);tt.extend((float(dep),k) for k in range(nu))
+            if dep==rr:
+                installed=Z[0,j].tolist()
+                normal_fit=float(current[j]@np.asarray(cand['target_normal']))
+        xy=np.vstack(xy);nn=np.vstack(nn);pos=np.asarray(pos);ni=np.asarray(ni);nt=np.asarray(nt);kk=np.asarray(kk)
+        q=int(np.argmax(np.linalg.norm(pos,axis=1)));dist=float(np.linalg.norm(pos[q]));e=unit(pos[q])
+        tree=cKDTree(xy);steps=max(1,len(xy)//4200);sel=xy[::steps];ns=nn[::steps]
+        pair,idx=tree.query(-xy,k=10);v=xy[:,None,:]+xy[idx];s2=(v*v).sum(2)
+        cross=float(np.max(2*tube*abs((v*nn[:,None,:]).sum(2))/np.maximum(1e-22,s2)))
+        _,idx=tree.query(sel,k=12);v=xy[idx]-sel[:,None,:];s2=(v*v).sum(2)
+        near=float(np.max(np.divide(2*tube*abs((v*ns[:,None,:]).sum(2)),s2,out=np.zeros_like(s2),where=s2>1e-13)))
+        _,idx=tree.query(fixed,k=13);v=xy[idx]-fixed[:,None,:];s2=(v*v).sum(2)
+        hard=float(np.max(np.divide(2*tube*abs((v*nn[idx]).sum(2)),s2,out=np.zeros_like(s2),where=s2>1e-13)))
+        return dict(gram=gram,focus=focus,opposite=cross,same_cap=near,fixed_rims=hard,closest_antipodal=float(pair.min()),
+            minz=float(xy[:,2].min()),minimum_world_radius=float(np.linalg.norm(xy,axis=1).min()),
+            minimum_outward_center_radius=float(np.linalg.norm(xy+tube*nn,axis=1).min()),maximum_radial_change=radial_change,low_cap_oriented_rolling_load=float((.27*(1.-nn[xy[:,2]<=.315,2])-(xy[xy[:,2]<=.315,2]-.02932)).max(initial=0.)),maximum_radius_at_or_above_rim=float(np.linalg.norm(xy[xy[:,2]>=.315,:2],axis=1).max(initial=0.)),maximum_material_displacement=dist,its_site=tt[q],its_initial_K=float(kk[q]),
+            its_old_normal_projection=float(ni[q]@e),its_new_normal_projection=float(nt[q]@e),
+            peak_normal_sum_projection=float((ni[q]+nt[q])@e),installed_mark=installed,installed_normal_dot_target=normal_fit)
+    def merit(v):
+        return max(v['gram'],v['focus']-1,v['opposite']-1,v['same_cap']-1,v['fixed_rims']-1,(2*tube-v['closest_antipodal'])/tube)
+    if experiment is not None:return experiment(locals())
     candidates=[]
     for r in rs:
         for j in range(16):
@@ -136,43 +177,6 @@ def main(args):
             if sum(v['elliptic_peak']==branch for v in pool)>=3:break
     report.update(stationary_direction_counts=stats,peak_controls=pool);save()
     print('ACTUAL INITIAL NORMAL AND COMMON FIXED RIM POSITION CONSTRAINTS',stats,[(v['r'],v['j'],v['elliptic_peak'],v['path_excess'],v['ray_excess'],v['macro']) for v in pool],flush=True)
-    def price(rows,initial,t,ctrl,nu):
-        cand,lo,hi,rot=ctrl['candidate'],ctrl['left'],ctrl['right'],np.asarray(ctrl['axis_angle'])
-        rr=float(cand['r']);j=cand['j']*(nu//16)
-        pivot=rows[rr][-1][0,j];delta=np.asarray(cand['translation']);sc=t*t*(3-2*t)
-        xy=[];nn=[];pos=[];ni=[];nt=[];kk=[];tt=[]
-        gram=focus=0.;normal_fit=None;installed=None
-        for dep,(z,clock,H0,wref,ang,std) in rows.items():
-            eta=sc*old.cutoff(dep,lo,hi);Y=apply(z,eta,pivot,delta,rot)
-            S,w=Med.quantities(Y,clock);d=w-wref;a=(S+d*d)/H0
-            gram=max(gram,float(np.max((abs(a-1)+np.sqrt((a-1)**2+4*d*d/H0))/2)))
-            fc,n=old.curvature(Y,tube);focus=max(focus,fc)
-            if not np.isfinite(fc):raise ArithmeticError('singular tested ring')
-            xy.append(Y[0]);nn.append(flag*n)
-            Z=np.stack([Med.at_angle(v,ang) for v in Y[:3]])
-            Z0=initial[dep][-1];ori=flag*unit(np.cross(Z0[1],Z0[2]));current=flag*unit(np.cross(Z[1],Z[2]))
-            ni.extend(ori);nt.extend(current);pos.extend(Z[0]-Z0[0])
-            b1=(ori*Z0[3]).sum(1);b2=(ori*Z0[4]).sum(1);b3=(ori*Z0[5]).sum(1)
-            jac2=(np.cross(Z0[1],Z0[2])**2).sum(1)
-            kk.extend((b1*b3-b2*b2)/jac2);tt.extend((float(dep),k) for k in range(nu))
-            if dep==rr:
-                installed=Z[0,j].tolist()
-                normal_fit=float(current[j]@np.asarray(cand['target_normal']))
-        xy=np.vstack(xy);nn=np.vstack(nn);pos=np.asarray(pos);ni=np.asarray(ni);nt=np.asarray(nt);kk=np.asarray(kk)
-        q=int(np.argmax(np.linalg.norm(pos,axis=1)));dist=float(np.linalg.norm(pos[q]));e=unit(pos[q])
-        tree=cKDTree(xy);steps=max(1,len(xy)//4200);sel=xy[::steps];ns=nn[::steps]
-        pair,idx=tree.query(-xy,k=10);v=xy[:,None,:]+xy[idx];s2=(v*v).sum(2)
-        cross=float(np.max(2*tube*abs((v*nn[:,None,:]).sum(2))/np.maximum(1e-22,s2)))
-        _,idx=tree.query(sel,k=12);v=xy[idx]-sel[:,None,:];s2=(v*v).sum(2)
-        near=float(np.max(np.divide(2*tube*abs((v*ns[:,None,:]).sum(2)),s2,out=np.zeros_like(s2),where=s2>1e-13)))
-        _,idx=tree.query(fixed,k=13);v=xy[idx]-fixed[:,None,:];s2=(v*v).sum(2)
-        hard=float(np.max(np.divide(2*tube*abs((v*nn[idx]).sum(2)),s2,out=np.zeros_like(s2),where=s2>1e-13)))
-        return dict(gram=gram,focus=focus,opposite=cross,same_cap=near,fixed_rims=hard,closest_antipodal=float(pair.min()),
-            minz=float(xy[:,2].min()),low_cap_oriented_rolling_load=float((.27*(1.-nn[xy[:,2]<=.315,2])-(xy[xy[:,2]<=.315,2]-.02932)).max(initial=0.)),maximum_radius_at_or_above_rim=float(np.linalg.norm(xy[xy[:,2]>=.315,:2],axis=1).max(initial=0.)),maximum_material_displacement=dist,its_site=tt[q],its_initial_K=float(kk[q]),
-            its_old_normal_projection=float(ni[q]@e),its_new_normal_projection=float(nt[q]@e),
-            peak_normal_sum_projection=float((ni[q]+nt[q])@e),installed_mark=installed,installed_normal_dot_target=normal_fit)
-    def merit(v):
-        return max(v['gram'],v['focus']-1,v['opposite']-1,v['same_cap']-1,v['fixed_rims']-1,(2*tube-v['closest_antipodal'])/tube)
     radii=np.unique(np.r_[rs,np.linspace(.0016,1.059,41),rad.breaks,.02,.4,.60,1.02,1.045])
     begin=build(model,metric,0.,radii,32);end=build(model,metric,1.,radii,32);items=[]
     for q in pool:
