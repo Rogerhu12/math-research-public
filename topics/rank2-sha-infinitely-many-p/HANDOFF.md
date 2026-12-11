@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d3f5b897260c3c3e23e5162f46b3d2fd5a480da9
+最近读过的提交：ae4a87c9b290d4b73e709651aa7d1132d3ad14a5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2065：Simultaneous Hasse ideals and a nonzero discriminant determinant of the original harmonic rows
-
-原整谐多项式在每个普通与惯性素位都满足 (p,T_p) 的全阶理想整除，并有显式 Smith 坐标。取 R=ℓ+4（ℓ 分裂）可限制全部特征零根的重数，构造同一非零 Sylvester 判别式系数，含外分母的归一对数范数介于 R²logR/12−O(R²) 与 R²logR/6+O(R²)。[完整证明](results/R2065-simultaneous-hasse-ideals-and-a-nonzero-discriminant-determinant-of-the-original-harmonic-rows.md)。
 
 ### R2066：The complete order distribution of the starred residue and a single progression criterion
 
@@ -50,3 +46,7 @@
 ### R2072：Aggregate moments and power saving overlap at every odd wild index from three
 
 任意充分大惯素的奇层 $n\ge3$，原三曲线的两两 Hellinger 重叠至多 $(\log\log p)^{-1/4+o(1)}$。直接对增长次数的全部外素检验合并误差，利用两互逆偶截断指数的乘积下界。对 $n\ge10000\log\log p$ 同法给 $(\log p)^{-1/8+o(1)}$。[完整证明](results/R2072-aggregate-moments-and-power-saving-overlap-at-every-odd-wild-index-from-three.md)。
+
+### R2073：The repeated prime shell at its own study prime and the integral ordinary point quotient
+
+同一整数表在分裂素 $p$ 自身的全部重复壳上给 $u_B^{-k}l_p(Z_{p^k})=\Lambda_p^*\bmod p^{k-1}$，其中 $u_B$ 是 $B$ 的普通单位根。用普通稳定型两套实际点的商、原始角色的 YZZ 和 Yang 局部因子及额外惰素导数的平坦局部控制，证明 $v_p\Lambda_p^*\ge v_pc(p)$。有限素支撑将迫某个可逆分裂等差类所有大素 $p$ 在全部高度均有 $Z_{p^k}^{M'_p}=1\bmod p^k$。[完整证明](results/R2073-the-repeated-prime-shell-at-its-own-study-prime-and-the-integral-ordinary-point-quotient.md)。
