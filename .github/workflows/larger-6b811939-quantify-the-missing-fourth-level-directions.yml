@@ -1,0 +1,254 @@
+name: Bracket the attainable strain within the three fixed fourth-level directions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-quantify-the-missing-fourth-level-directions.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Resolve global convex time choices and certify contacts by exact position evaluation
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api repos/Rogerhu12/math-research-public/git/blobs/45e38883f7fb66f37eae1d80cc621f5d0ad2637d --jq .content | base64 -d > higher-source.json
+          test "$(git hash-object higher-source.json)" = 45e38883f7fb66f37eae1d80cc621f5d0ad2637d
+          gh api repos/Rogerhu12/math-research-public/git/blobs/7165ba888d2a165c5b578aca876b66edc6bed484 --jq .content | base64 -d > selector-workflow.yml
+          test "$(git hash-object selector-workflow.yml)" = 7165ba888d2a165c5b578aca876b66edc6bed484
+          python - <<'SOURCE'
+          import json,pathlib,textwrap
+          p=pathlib.Path
+          p('coupled.py').write_text(json.loads(p('higher-source.json').read_text())['coupled.py'])
+          s=p('selector-workflow.yml').read_text().split("<<'SELECTION'\n")[1].split("\n          SELECTION")[0]
+          p('selection.py').write_text(textwrap.dedent(s)+'\n')
+          SOURCE
+          cat > find_contacts.py <<'EXACT_CONTACT'
+          """Finite-time global minimax brackets and exact dual witnesses for the R2167 fourth-level convex hull."""
+          import hashlib,io,json,math
+          from fractions import Fraction
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,arb_mat,ctx
+          from scipy.optimize import linprog
+          import coupled as src
+          import selection as selector
+          
+          def ex(x):
+              p,q=float(x).as_integer_ratio()
+              return arb(p)/q
+          
+          def exq(x):return arb(x.numerator)/x.denominator
+          def amat(a):return arb_mat([[ex(x) for x in r] for r in a])
+          def dot(a,b):return sum((x*y for x,y in zip(a,b)),arb(0))
+          
+          def repaired(L,D,K,m):
+              X,R=ex(src.X),ex(src.geom.R)
+              rx,rxx=[ex(s) for s in src.seam]
+              def ch(l,s,d):
+                  if d==0:return arb(s**l)
+                  if d==1:return 2*s**(l+1)*l*l/X
+                  return 4*s**l*l*l*(l*l-1)/(3*X*X)
+              J=arb_mat([[ch(l,s,d) for l in range(6)] for s in (-1,1) for d in range(3)]).inv()
+              d1=[(m+2*j*(j+m+1))/R for j in range(K)]
+              d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]
+              G=[]
+              for side in (-1,1):
+                  for d in range(3):
+                      active=side==1 or (m%2==0 and d in (0,2)) or (m%2==1 and d==1)
+                      target=([arb(1)]*K,[rx*v for v in d1],[rx*rx*e+rxx*v for e,v in zip(d2,d1)])[d] if side==1 else [arb(0)]*K
+                      G.append([ch(l,side,d) if active else arb(0) for l in range(D+1)]+[-v for v in target])
+              T=amat(L);H=J*(arb_mat(G)*T)
+              for i in range(6):
+                  for j in range(T.ncols()):T[i,j]-=H[i,j]
+              return arb_mat([[T[i,j] for j in range(T.ncols())] for i in range(D+1)])
+          
+          def loaded():
+              def unpack(n,sha,mem):
+                  p=src.get_file(n,sha).read(mem)
+                  with np.load(io.BytesIO(p),allow_pickle=False) as z:return {k:z[k] for k in z.files}
+              cs=unpack(16567381659,"7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865","geometry-spaces.npz")
+              fine=unpack(16564689306,"a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a","coupled-state.npz")
+              z4=unpack(16570721446,"3068c08f7e38208002a497cf79bac9869ad1e88ad915b6ed3819877a1cd1bbc6","fourth-basis.npz")
+              cfg=[(src.d,src.m,src.k),(src.Do,src.Mo,src.Ko),(59,57,32),(74,71,40)]
+              bases=[[cs[f"g{i}_m{m}"] for m in range(M+1)] if i<3 else [z4[f"m{m}"] for m in range(M+1)] for i,(D,M,K) in enumerate(cfg)]
+              approx=[selector.corrected(L,D,K) for L,(D,M,K) in zip(bases,cfg)]
+              src.L0,src.Lo,src.Lprev=approx[:3]
+              zs=[(src.zinit.reshape(1,-1),src.told,"first"),(src.zold,src.told,"later"),(fine["U"],fine["t"],"all")]
+              for n,sha in [(16568089257,"9efdf2b1bc85fc829a203cb1e6e23ef35b774dccafa088555629d9603a8db84a"),(16568123695,"6abf32192a823b1ec028849dc83c3313bd2e1ccb48f231fd86544cc597054979"),(16568049043,"85663dce89796f1f20f41a91eaa790ac95e95b6d0580c0bc6ec81459774402e3")]:
+                  z=unpack(n,sha,"coupled-state.npz");zs.append((z["U"],z["t"],"all"))
+              return cfg,bases,approx[-1],zs
+          
+          def times(x,t):
+              q=[Fraction.from_float(float(v)) for v in x];z=Fraction.from_float(float(t))
+              if z in q:return [arb(int(v==z)) for v in q]
+              w=[Fraction((-1)**i,2 if i in (0,len(x)-1) else 1)/(z-v) for i,v in enumerate(q)];a=sum(w)
+              return [exq(v/a) for v in w]
+          
+          def exact_coefficients(ts,cfg,bases,zs):
+              store=[[[{} for h in range(3)] for j in range(6)] for t in ts]
+              for ig,(L,(D,M,K)) in enumerate(zip(bases,cfg)):
+                  gr=[ig] if ig<3 else [3,4,5]
+                  reduced=[repaired(l,D,K,m) for m,l in enumerate(L)]
+                  for j in gr:
+                      U,x,mode=zs[j]
+                      weight=[times(x,t) for t in ts]
+                      if mode=="first":weight=[v[:1] for v in weight]
+                      if mode=="later":weight=[v[1:] for v in weight]
+                      W=arb_mat(weight)
+                      off=0
+                      for h in range(3):
+                          for m in range(int(h!=2),M+1,2):
+                              nr=reduced[m].ncols()
+                              A=(W*amat(U[:,off:off+nr]))*reduced[m].transpose()
+                              off+=nr
+                              for it in range(len(ts)):
+                                  store[it][j][h][m]=[A[it,k] for k in range(A.ncols())]
+                      assert off==U.shape[1]
+              return store
+          
+          def jet_old(t,x,q,u,v):
+              X=src.xk
+              j=np.clip(np.searchsorted(X,x,side="right")-1,0,len(X)-2)
+              h=ex(X[j+1])-ex(X[j]);s=(ex(x)-ex(X[j]))/h
+              bounds=(0,.25,.75,1);slab=0 if t<=.25 else (1 if t<=.75 else 2)
+              w=(ex(t)-ex(bounds[slab]))/(ex(bounds[slab+1])-ex(bounds[slab]))
+              ws=[ex(z)*math.comb(25,k)*w**k*(1-w)**(25-k) for k,z in enumerate(src.wt[slab])]
+              a=sum(ws);ws=[z/a for z in ws]
+              def value(k,l,n,axis):
+                  if k==len(X)-1:
+                      b,e=[ex(z) for z in src.seam]
+                      vals=[dot(ws,[ex(z) for z in src.V0[slab,:,-1,i,l,axis]]) for i in range(3)]
+                      return (vals[0],b*vals[1],b*b*vals[2]+e*vals[1])[n]
+                  return dot(ws,[ex(z) for z in src.U0[slab,:,k,n,l,axis]])
+              result=[]
+              for ax in range(3):
+                  total=arb(0)
+                  for m in range(int(ax!=2),26,2):
+                      a,ad,add=[value(j,m,b,ax) for b in range(3)]
+                      z,zd,zdd=[value(j+1,m,b,ax) for b in range(3)]
+                      y=h*ad;e=h*h*add/2;i=z-a-y-e;k=h*zd-y-2*e;l=h*h*zdd/2-e
+                      co=(a,y,e,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l)
+                      p=sum(c*s**j for j,c in enumerate(co))
+                      d=sum(j*c*s**(j-1) for j,c in enumerate(co) if j)/h
+                      arg=ex(q)*m;ang=arg.sin() if ax==1 else arg.cos();der=m*(arg.cos() if ax==1 else -arg.sin())
+                      total+=ex(u)*d*ang+ex(v)*p*der
+                  result.append(total)
+              return result
+          
+          def jet_series(raw,x,q,u,v):
+              X=ex(src.X);r=2*ex(x)/X-1
+              T=[arb(1),r];D=[arb(0),arb(1)]
+              for k in range(2,75):
+                  T.append(2*r*T[-1]-T[-2]);D.append(2*T[-2]+2*r*D[-1]-D[-2])
+              ans=[]
+              for h,modes in enumerate(raw):
+                  y=arb(0)
+                  for m,c in modes.items():
+                      w=ex(q)*m;a=w.sin() if h==1 else w.cos();b=m*(w.cos() if h==1 else -w.sin())
+                      y+=ex(u)*(2/X)*dot(c,D)*a+ex(v)*dot(c,T)*b
+                  ans.append(y)
+              return ans
+          
+          def vertex_values(t,contact,reference,moving):
+              x,q,u,v,sign=contact
+              def jets(z,t):
+                  old=jet_old(t,x,q,u,v)
+                  coeff=[jet_series(a,x,q,u,v) for a in z]
+                  return [sum(w) for w in zip(old,*coeff[:3])],coeff[3:]
+              initial,_=jets(reference,0.)
+              base,dirs=jets(moving,t)
+              area=dot(initial,initial)
+              assert area>0
+              r=dot(base,base)/area-1
+              if sign==1:return [r]+[r+2*dot(base,b)/area for b in dirs]
+              return [-r]+[-r-(2*dot(base,b)+dot(b,b))/area for b in dirs]
+          
+          def contact_search(t,O,paths):
+              B=O.baseline(t);H=[O.real(p(t)) for p in paths]
+              n=len(O.grid[0])
+              u=selector.white(O,B).reshape(*B.shape[:2],2,3)[:n]
+              v=[selector.white(O,h).reshape(*B.shape[:2],2,3)[:n] for h in H]
+              V=[];labels=[]
+              for a in range(32):
+                  e=np.array([np.cos(a*np.pi/32),np.sin(a*np.pi/32)])
+                  j=np.einsum("a,ijak->ijk",e,u)
+                  r=np.sum(j*j,axis=2)-1
+                  d=[np.einsum("a,ijak->ijk",e,h) for h in v]
+                  l=np.stack([2*np.sum(j*b,axis=2) for b in d],axis=-1)
+                  q2=np.stack([np.sum(b*b,axis=2) for b in d],axis=-1)
+                  for sign in (1,-1):
+                      group=np.concatenate([r[:,:,None],r[:,:,None]+l+(0 if sign==1 else q2)],axis=2)*sign*1e9
+                      flat=group.reshape(-1,4)
+                      # Each retained row is a valid constraint. Extra rows cannot weaken its dual certificate.
+                      ids=set()
+                      for col in range(4):ids.update(np.argpartition(flat[:,col],-36)[-36:].tolist())
+                      for vec in ([.25,.25,.25,.25],[.4,.2,.25,.15],[0,1/3,1/3,1/3]):
+                          yy=flat@vec;ids.update(np.argpartition(yy,-36)[-36:].tolist())
+                      for idx in sorted(ids):
+                          i,h=divmod(idx,r.shape[1]);du=O.a[i,h]*e[0]-O.c[i,h]*O.d[i,h]*e[1];dv=O.d[i,h]*e[1]
+                          labels.append([float(O.grid[0][i]),float(O.grid[2][h]),float(du),float(dv),sign]);V.append(flat[idx])
+              V=np.array(V)
+              lp=linprog([0,0,0,0,1],A_ub=np.c_[V,-np.ones(len(V))],b_ub=np.zeros(len(V)),
+                         A_eq=[[1,1,1,1,0]],b_eq=[1],bounds=[(0,1)]*4+[(None,None)],method="highs")
+              assert lp.success
+              raw=-lp.ineqlin.marginals
+              keep=np.flatnonzero(raw>1.e-10)
+              assert len(keep)>0
+              coeff=[Fraction.from_float(float(raw[i])) for i in keep];a=sum(coeff);coeff=[s/a for s in coeff]
+              trial=B+sum(c*y for c,y in zip(lp.x[1:4],H))
+              return [labels[i] for i in keep],coeff,dict(trial_weights=lp.x[:4].tolist(),trial=O.inspect(trial,B),grid_lb_ppb=float(lp.fun))
+          
+          def main():
+              ctx.prec=320
+              cfg,L,L4,states=loaded()
+              ts=[0.,5/256,.015225383132953851,1.]
+              xyz=exact_coefficients(ts,cfg,L,states)
+              O=src.higher(selector.grids(157,9,131,.397),L4,74,40)
+              paths=[src.interp(t,U) for U,t,_ in states[3:]]
+              out=[]
+              for i,t in enumerate(ts[1:],1):
+                  contacts,weights,tr=contact_search(t,O,paths)
+                  total=[arb(0)]*4
+                  for p,w in zip(contacts,weights):
+                      row=vertex_values(t,p,xyz[0],xyz[i])
+                      total=[a+exq(w)*b for a,b in zip(total,row)]
+                  lo=min(float(v.lower()) for v in total)-1.e-20
+                  assert all(v>ex(lo) for v in total)
+                  row=dict(time=t,certificate=lo,vertex_intervals=list(map(str,total)),contacts=contacts,
+                           exact_weights=[str(w) for w in weights],search=tr)
+                  out.append(row);print("ACTUAL_DUAL",t,lo,tr["grid_lb_ppb"],tr["trial_weights"],len(contacts),flush=True)
+              Path("convex-hull-witness.json").write_text(json.dumps(out,indent=2)+"\n")
+              print("REPORT",hashlib.sha256(Path("convex-hull-witness.json").read_bytes()).hexdigest(),flush=True)
+          
+          if __name__=="__main__":main()
+          EXACT_CONTACT
+          python -u find_contacts.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine-sphere-three-direction-global-contacts
+          path: ${{ runner.temp }}/convex-hull-witness.json
+          if-no-files-found: error
