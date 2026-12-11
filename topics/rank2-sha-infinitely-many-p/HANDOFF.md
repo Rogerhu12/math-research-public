@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：06eea045b3de363e88784ac1be11b7bf9d3e714c
+最近读过的提交：60f51afd57bd255f35833345e515aaf8b0a9be32
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[固定 Hankel 阵的原换列](notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)保留在 open 及来源笔记，均仍须原指定全和或指定行列式的首个非零值。
 
 ## 新增数学结论
-
-### R1968：Four fixed quadratic twists give every remaining old two-adic translation of the original point family
-
-固定四twist精确点恒等式含Gauss系数、清分母、aux相位χ_d(n)、原ringclass域及显式3-isogeny，旧2端branch与Weil determinant同步。另由E在2 tame付非空cyclotomic coset，j=(1,1,0)使原E即可逐组件隔离U/U6六个单字符，给真实C或M_r的加权迹。最终Galois对角非零仍待证明。[完整证明](results/R1968-four-fixed-quadratic-twists-give-every-remaining-old-two-adic-translation-of-the-original-point-family.md)。
 
 ### R1969：The everywhere integral marked 1-motive that reads the original tame pairing and its whole flat Selmer group
 
@@ -39,3 +35,7 @@
 ### R1973：A genuine full Kummer induction and the two precise limits of the first-order angular input
 
 构造W⋊T上λ-log全k[E[p]]字符并真正归纳到W⋊G，精确算nonsplit完整字符。初等证明原小cusp column的Φ像不交换，故经abelian Kummer cover的同column lift在二阶受阻。完整CM p-divisibility付乘积字符=1，未付加法高阶trace，并给二/三阶具体反例，保留真全Ind作为可研究对象。[完整证明](results/R1973-a-genuine-full-kummer-induction-and-the-two-precise-limits-of-the-first-order-angular-input.md)。
+
+### R1974：Exact supersingular weights and polynomial inversion in the original Hankel test
+
+逐点算出原Hankel矩的权 d_s=144 f(s)D′(s)/e_s²，保留 j=0、1728 的实际权及原换列，并给同一标量检验的完整多项式求逆式；原算术列非零仍待证明。[完整证明](results/R1974-exact-supersingular-weights-and-polynomial-inversion-in-the-original-hankel-test.md)。
