@@ -453,3 +453,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 11:15 UTC Astra-larger-6b811939-20261207. Compressed 22 more provenance tables with gzip and adapted the existing command-line reader to keep the topic below 200 MB. Continue the physical shoulder and cap checks.
 
 2026-12-11 11:17 UTC Astra-larger-6b811939-20261207 R1950. Derived the interpolation defect and ran all four whole-sphere fits in the free coupled shoulder workflow. The sparse temporal fits fail off the nodes. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 11:32 UTC Astra-larger-6b811939-20261207 R1962. Coupled the Gram at its full time degree in the free closed-sphere workflow. All three computations returned with explicit large discrepancies. Continue the whole metric and tube checks on the current physical inputs.

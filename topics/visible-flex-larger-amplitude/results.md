@@ -215,3 +215,5 @@
 - [R1947](results/R1947-a-folded-euclidean-disk-of-radius-two-point-three-in-the-thick-stationary-shell.md) constructs both genuinely nonaxisymmetric folded Euclidean disks through radius 2.30 inside the actual thick stationary shell. At the low height a marked short chord blocks completing the metric once radius 1.25 is protected.
 
 - [R1950](results/R1950-one-free-initial-metric-and-the-time-interpolation-defect.md) Joint free initial metric on a single Cartesian sphere film. Even the best three-node error .00025146 coexists with an off-node angular error .11960. The five-node film supplies a full polynomial seed for the doubled time degree.
+
+- [R1962](results/R1962-double-degree-gram-coupling-of-a-single-closed-film.md) Exact temporal reconstruction and error extension for each Gram entry. All 36, 40, 36 joint updates on genuine position films return. Radial errors still exceed .00046. The third returned film initializes a free interior clock.
