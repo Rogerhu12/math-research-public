@@ -81,10 +81,14 @@
     {
       "id": 16563012278,
       "sha256": "b5be6d91fe75e548f96d28d9201ec6a72a8313011bd0b9b6c1db9876fd5f2162"
+    },
+    {
+      "id": 16564868834,
+      "sha256": "fa9b2eafe56fc6097780dc161cf9c41e69f209693c321515178007fd85beeb5a"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "c4a1649fa849b18ea553286fc5a47f07affc459d",
+  "physical_repair_source": "18705df10deed380a87aa59c88bc0d35f49af851",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -129,8 +133,12 @@
     {
       "id": 16563012278,
       "sha256": "b5be6d91fe75e548f96d28d9201ec6a72a8313011bd0b9b6c1db9876fd5f2162"
+    },
+    {
+      "id": 16564868834,
+      "sha256": "fa9b2eafe56fc6097780dc161cf9c41e69f209693c321515178007fd85beeb5a"
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "Restore all genuine finite-contact knot coefficients. Select a single continuous physical movie on nine real gain edges per time slab, check the full spatial Bishop conormal, and fit all covariant second jets using the fixed initial metric, curvature and both focal signs."
+  "full_latitude_model": "Restore the attained Bishop two-jet fit and the actual selected time-edge gains. Reconstruct a pair of joint horizontal and vertical Gram matrices for positions, normals and material coframes at exposed feet, enforce every mirrored chord, recover true XYZ, and reprice the full cap movie."
 }
