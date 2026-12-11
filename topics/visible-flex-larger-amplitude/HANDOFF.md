@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 38f754810409fd11c8e8b549fe38cc5a4c54070d
+Latest README comparison: 6e9f8d817556c9ec8d5e0ab2461a63b09c6c7143
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -55,3 +55,5 @@ Latest README comparison: 38f754810409fd11c8e8b549fe38cc5a4c54070d
 [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) The same closed sphere has all-time relative Gram error below one ppm, reach at least .3308, initial diameter below 3.3068 and material and image changes above .6649 and .0666. Fixed-metric convergence remains open.
 
 [R2089](results/R2089-separating-positive-and-negative-bends-through-an-actual-thick-exchange.md) A thick closed motion has initial diameter below 9.94 and full quotient above 2.07. Fixed material intervals separate the bending signs through every phase. A new transverse cut changes the spherical approach.
+
+[R2093](results/R2093-broad-exact-shoulders-with-two-curvature-signs-across-all-the-staggered-turns.md) One common metric on the actual broad shoulders adds over 43 units of nonzero Gaussian-curvature area. A fourth power in Fermi coordinates permits Cauchy continuation through every sign cut and any finite number of bands. The eight remaining sectors are open.

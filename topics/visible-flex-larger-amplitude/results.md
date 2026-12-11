@@ -49,3 +49,5 @@
 - [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) The same closed sphere has all-time relative Gram error below one ppm, reach at least .3308, initial diameter below 3.3068 and material and image changes above .6649 and .0666. Fixed-metric convergence remains open.
 
 - [R2089](results/R2089-separating-positive-and-negative-bends-through-an-actual-thick-exchange.md) A thick closed motion has initial diameter below 9.94 and full quotient above 2.07. Fixed material intervals separate the bending signs through every phase. A new transverse cut changes the spherical approach.
+
+- [R2093](results/R2093-broad-exact-shoulders-with-two-curvature-signs-across-all-the-staggered-turns.md) One common metric on the actual broad shoulders adds over 43 units of nonzero Gaussian-curvature area. A fourth power in Fermi coordinates permits Cauchy continuation through every sign cut and any finite number of bands. The eight remaining sectors are open.
