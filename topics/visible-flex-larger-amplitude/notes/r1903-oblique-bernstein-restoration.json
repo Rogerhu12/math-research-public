@@ -1,0 +1,241 @@
+{
+  "source": {
+    "revision": "b99b682cfd6a9694e161e3dd316b06dc6a0b9430",
+    "workflow": ".github/workflows/larger-6b811939-raise605-oblique-bernstein-saddle.yml",
+    "files": [
+      {
+        "name": "volterra.py",
+        "terminator": "VOLTER_WORD",
+        "bytes": 16783,
+        "sha256": "283700beb037453607ea1866948775d0ce8721b7969c67c9af19e5fa11f66d4d"
+      }
+    ]
+  },
+  "restoration": "Use scripts/r1839/restore_workflow_sources.py for this literal. Restore four_turn_rim, star_port_geometry, raised_chamber and two_fronts as in the R1887 and R1895 manifests. Inputs are the named R1887 and R1895 final native arrays, each verified before executing.",
+  "input_runs": [
+    48740765595,
+    48744551866
+  ],
+  "inputs": [
+    {
+      "word": "arc",
+      "cartesian": "7bf3e37e9ed448a29fc94f5604232fc1f50af001d0334a67d8557c46209c041c",
+      "front": "ff372f1cedfd80eb9f68b22d53e94d23d33c5b9b2af87dcfdfcf875f7daff45d  two_fronts.npz"
+    },
+    {
+      "word": "long",
+      "cartesian": "903b57ebc9424a5b01d6a3ae3bd1aaacc50d2790e0013943adf99d29f9471f7d",
+      "front": "c92b7bb88393ee22ce4599673164d810d6eefd20fd813eaa198b1b739bed8072  two_fronts.npz"
+    }
+  ],
+  "run": 48748194223,
+  "settings": "Two fit levels with nt,nq,n=4,16,16 then 5,24,24. Two LM passes 12/16 steps at each level. CG 18 iterations max; actual-residual line search. Final independent nt,nq,n=9,48,48. Original rho=.997 for ordered global normal-chord diagnostic.",
+  "words": [
+    {
+      "word": "arc",
+      "job": 149857044626,
+      "files": [
+        " 8709 volterra.json",
+        "18733 volterra.npz",
+        "e79e4431a404400d33adda0911aed087c3881d7701b77ffc9e8eb5e57351a387  volterra.json",
+        "42e255e0daa6d79538ab0b35cf18982addb5f29f9d380bb28c00b3c4e81d61c1  volterra.npz",
+        "SHA256 digest of uploaded artifact zip is fb138b2733780ed4e5b1a9984e6b55735d7b218f4d780de890de68e01972477f",
+        "Artifact raised-both-ports-bernstein-arc-48748194223 has been successfully uploaded! Final size is 14487 bytes. Artifact ID is 16502910218"
+      ],
+      "fit": [
+        [
+          {
+            "steps": 12,
+            "first": [
+              0,
+              1,
+              14.683389391102924,
+              0.04
+            ],
+            "last": [
+              11,
+              0.125,
+              3.5943717196987013,
+              0.005
+            ]
+          },
+          {
+            "steps": 12,
+            "first": [
+              0,
+              1,
+              3.5799057934819807,
+              0.04
+            ],
+            "last": [
+              11,
+              0,
+              3.5315419192775424,
+              62.5
+            ]
+          }
+        ],
+        [
+          {
+            "steps": 16,
+            "first": [
+              0,
+              1,
+              81254524.77093713,
+              0.08
+            ],
+            "last": [
+              15,
+              0.25,
+              18262.455939124025,
+              0.0225
+            ]
+          },
+          {
+            "steps": 16,
+            "first": [
+              0,
+              0.25,
+              18157.381909305965,
+              0.24
+            ],
+            "last": [
+              15,
+              0.0625,
+              17373.193480691425,
+              202.50000000000003
+            ]
+          }
+        ]
+      ],
+      "final_initial": {
+        "yaw": 0.08,
+        "gram": [
+          22.73357318720056,
+          59.69521648675026,
+          589.2022991013826
+        ],
+        "radius": 7.652772104174005,
+        "curvature": 27757.25997897517,
+        "min_support": -6.1124806446681585,
+        "ordered_ratio": 167.5515464872484
+      },
+      "width": {
+        "actual_total_area": 345.9328429924011,
+        "max_abs_intrinsic_K": 0.4845651232554798,
+        "width": 1.2,
+        "rim_errors": [
+          0,
+          3.937822290467352e-16,
+          7.105427357601002e-14,
+          0,
+          4.440892098500626e-16,
+          7.7021722333370235e-16
+        ]
+      }
+    },
+    {
+      "word": "long",
+      "job": 149857044902,
+      "files": [
+        " 8640 volterra.json",
+        "18723 volterra.npz",
+        "3fe7ad1d887037d410d938412379872fb6a81e05c8a5a9c0762937b38625e1c0  volterra.json",
+        "2a4a5fc51d7146dff2e76fac35944354e857ad5a419b519b1c481a22d1e7546e  volterra.npz",
+        "SHA256 digest of uploaded artifact zip is 41761ba8415a3c3e76172de63402743cb1213c3832c7ec8e2c8ca9813c64db52",
+        "Artifact raised-both-ports-bernstein-long-48748194223 has been successfully uploaded! Final size is 14487 bytes. Artifact ID is 16502835254"
+      ],
+      "fit": [
+        [
+          {
+            "steps": 12,
+            "first": [
+              0,
+              1,
+              13.93857705995532,
+              0.04
+            ],
+            "last": [
+              11,
+              0.5,
+              3.6257587720415625,
+              0.045
+            ]
+          },
+          {
+            "steps": 12,
+            "first": [
+              0,
+              0.5,
+              3.633276835243026,
+              0.08
+            ],
+            "last": [
+              11,
+              0.0625,
+              3.599696799091173,
+              2.16
+            ]
+          }
+        ],
+        [
+          {
+            "steps": 16,
+            "first": [
+              0,
+              1,
+              54109139.56545564,
+              0.08
+            ],
+            "last": [
+              15,
+              0.25,
+              18428.574770690113,
+              0.0225
+            ]
+          },
+          {
+            "steps": 16,
+            "first": [
+              0,
+              0.25,
+              18130.313490821653,
+              0.08
+            ],
+            "last": [
+              15,
+              0.0625,
+              16525.463380138142,
+              19.44
+            ]
+          }
+        ]
+      ],
+      "final_initial": {
+        "yaw": -0.13,
+        "gram": [
+          23.43488268762192,
+          66.46865545632771,
+          834.8343147335443
+        ],
+        "radius": 7.588367466722896,
+        "curvature": 13696.528669894675,
+        "min_support": -7.301044983109653,
+        "ordered_ratio": 157.49645399352238
+      },
+      "width": {
+        "actual_total_area": 345.91322396070706,
+        "max_abs_intrinsic_K": 0.4845106757726077,
+        "width": 1.2,
+        "rim_errors": [
+          0,
+          4.718447854656915e-16,
+          7.105427357601002e-14,
+          0,
+          4.440892098500626e-16,
+          7.979727989493313e-16
+        ]
+      }
+    }
+  ]
+}
