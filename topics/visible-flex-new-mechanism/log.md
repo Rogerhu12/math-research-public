@@ -278,3 +278,5 @@
 - [新.985滚球的连续全管、两签及像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-opened-sphere-passes-the-continuous-tube-image-and-both-marked-tests)。190全时胞零余，D₀≤9.64、reach>.965001495、D₁>9.9243、δE>.14215，十同标两号>3.11370855439/2.99303868907，面积与总平均曲率严格不变。凸端仅凭重标不能有精确共同g。
 
 - [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。
+
+- A [极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
