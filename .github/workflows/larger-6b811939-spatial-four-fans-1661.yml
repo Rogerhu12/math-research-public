@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=55deeac4383c580a1c1e40e62cead0c1d49b9b23
+          baseline=5d68e1a300685881e5f007ff6d1a7aa96199e21b
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,91 +29,52 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Certify the raised single-mirror diameter bounds with exact rationals
+      - name: Certify the lower aligned height with exact directional ball bounds
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Certify the diameter calibration using only the actual initial mirror plane.
+          // Certify the sharper aligned hard-ball cone order at height 5.10.
           #include <fstream>
           #include <cstdlib>
           int main(){
-          std::ofstream("single_mirror_bounds.py") << R"ASTRA_PY("""R1849 exact rational checks for the single initial mirror meridian."""
+          std::ofstream("raised_bounds.py") << R"ASTRA_PY("""Exact rational comparisons for the 5.10 aligned raised hard input."""
           from fractions import Fraction as F
-          from math import factorial
-          
-          def q(x):
-              return F(str(x))
-          def sin_bounds(t):
-              lo=sum((-1)**k*t**(2*k+1)/factorial(2*k+1) for k in range(6))
-              return lo,lo+t**13/factorial(13)
-          def cos_bounds(t):
-              hi=sum((-1)**k*t**(2*k)/factorial(2*k) for k in range(7))
-              return hi-t**14/factorial(14),hi
-          def check(condition,label):
-              if not condition:raise AssertionError(label)
-              print("SINGLE_MIRROR_ASSERT",label,flush=True)
-          def show(name,value):
-              print("SINGLE_MIRROR_BOUND",name,value,float(value),flush=True)
-          h0,h1=q(".71414"),q(".71415")
-          c0,c1=q(".81923"),q(".81924")
-          B0,B1=q("1.041"),q("1.042")
-          S0,S1=B0+q(".0001"),B1+q(".0001")
-          check(h0*h0<q(".51")<h1*h1,"h")
-          check(c0*c0*q("1.49")<1<c1*c1*q("1.49"),"c")
-          check(cos_bounds(B0)[0]**2>q(".255")>cos_bounds(B1)[1]**2,"B")
-          check(2*c1*c1*q(".0001")**2<q(".00012")**2,"g")
-          g0,g1=F(1),q("1.00012")
-          X0=q("2.542")-q(".51")*c1*S1+h0
-          X1=q("2.542")-q(".51")*c0*S0+h1*g1
-          Z0=q(".7")*(g0-c1*h1*S1)+q("1.04")*h0
-          Z1=q(".7")*(g1-c0*h0*S0)+q("1.04")*h1
-          for name,value in (("X0",X0),("X1",X1),("Z0",Z0),("Z1",Z1)):show(name,value)
-          x0,x1,z0,z1=map(q,("2.8206","2.8214","1.0158","1.0167"))
-          check(x0<X0<X1<x1,"initial belt x")
-          check(z0<Z0<Z1<z1,"initial belt z")
-          check(x1*x1+z1*z1<q("3.001")**2,"initial belt radius")
-          check(q(".7")*x0-h1*z1>q(".415")*q("3.001"),"initial belt radial derivative")
-          check(z0*cos_bounds(q(".345"))[0]>x1*sin_bounds(q(".345"))[1],"initial angle lower")
-          check(q("4.44")*cos_bounds(q("1.31"))[1]<q("1.187")*sin_bounds(q("1.31"))[0],"initial angle upper")
-          check(q("1.187")**2+q("4.44")**2>q("4.595")**2,"disk radius lower")
-          check(q(".989")**2>F(250,256) and q(".154")**2>F(6,256),"initial disk tangent")
-          check(q(".989")*q("1.2")+q(".154")*q("4.44")<q(".408")*q("4.595"),"disk radial derivative")
-          check(q("2.542")-S1/c0>q("1.26"),"opposite plate point")
-          check(x0+q("1.456")-h1>q("3.56"),"plate inner centre x")
-          check(q("2.08")*h0-z1+q(".7")>q("1.167"),"plate inner centre z")
-          check(q(".943")**2>F(8,9)>q(".942")**2,"terminal primitive radical")
-          check(q("1.2")-F(25,324)*q("1.2")**3/(3*(1+q(".942")))>q("1.177"),"other disk primitive lower")
-          check(q("1.2")-F(25,324)*q("1.2")**3/6<q("1.178"),"terminal primitive upper")
-          check(q(".273")**2>F(2,27) and q(".963")**2>F(25,27),"other disk normal")
-          check(q("1.177")-q(".273")>=q(".904"),"other disk centre x")
-          check(q("4.19")-q(".963")>=q("3.227"),"other disk centre z")
-          u=q("4.72")
-          for a,b,w,start,end,label in (("3.56","1.167","1.26",".345","1.05","plate"),(".904","3.227","0","1.05","1.31","disk")):
-              a,b,w,start,end=map(q,(a,b,w,start,end))
-              projection=min(a*cos_bounds(x)[0]+b*sin_bounds(x)[0] for x in (start,end))
-              lower=u*u+a*a+b*b+w*w+2*u*projection
-              show(label+"_squared_distance_lower",lower)
-              check(lower>64,label+" centre separation")
-          check(q("4.61")<q("5.72")*q(".903"),"endpoint radii")
-          a=q("4.74");M=q("5.72")
-          check(M*(M-a)<a*a/4,"radial bracket")
-          check(a+a*a/4==q("10.3569"),"calibration constant")
-          check((a-q("4.595"))*q(".408")<q(".06"),"end correction")
-          slope=q("10.3569")*q(".965")-q(".415")*a
-          constant=q(".06")+q(".415")*q("3.001")
-          show("length_slope",slope);show("length_constant",constant)
-          check((q("4.31")-q("1.178"))**2+q("7.2099")**2>q("7.86")**2,"terminal chord")
-          check(F(2,27)>q(".27")**2,"terminal end tilt")
-          check(q("7.2101")<q(".92")*q("7.86"),"first terminal sine")
-          check(slope>q("1.49"),"worst radius endpoint")
-          gap=q("7.86")+q("1.49")-slope-constant
-          show("strict_length_gap",gap)
-          check(gap>q(".017"),"strict length gap")
-          print("SINGLE_MIRROR_COMPLETE",flush=True)
+          def q(x):return F(x)
+          def check(v,name):
+              if not v:raise AssertionError(name)
+              print("RAISED_ASSERT",name,flush=True)
+          def quadratic(name,a,b,c,d):
+              a,b,c,d=map(q,(a,b,c,d))
+              aa=b*b+d*d-1;bb=a*b+c*d+1;cc=a*a+c*c-1
+              gap=aa*cc-bb*bb
+              check(aa>0 and gap>0,name+" quadratic")
+              print("RAISED_QUADRATIC",name,"A",aa,"B",bb,"C",cc,"AC_MINUS_B2",gap,"MIN",gap/aa,float(gap/aa),flush=True)
+          check(q("1.4142")**2<2<q("1.4143")**2,"root two")
+          check(q("1.5708")/q("1.4142")+q(".0001")<q("1.112"),"cS")
+          check(q("6.54")/q("1.4143")-q("1.4143")*q("1.112")>q("3.05"),"turn")
+          check(q("2")-q(".715")*q("1.112")>q("1.20"),"plate height compensation")
+          check(-q("1.4")+q(".715")*(q("1.04")+q("1.112"))<q(".14"),"low plate vertical")
+          check(q(".96")**2*(1+F(2,25))<1,"normal vertical")
+          check(F(1,36)+F(1,64)==F(25,576),"primitive coefficient")
+          check(q(".88")*q("1.2")-F(25,3456)*q("1.2")**3<q("1.044"),"disk y inner centre")
+          check(F(1,36)*F(7,72)/F(25,144)**2<q(".09"),"disk b slope")
+          check(1+q("1.4")/q("3.142")>q("1.44"),"h time slope")
+          check(q(".72")*q(".09")/q("1.44")<=q(".045"),"disk height correction")
+          check(q("3.51")-q("1.473")>2,"early phase")
+          check(q("2.23")-q("1.044")*q(".6")>q("1.6"),"high plate short lambda")
+          check((q("4.01")-q(".045")*q(".715"))*q(".6")>q("2.0001"),"high plate positive vertical")
+          check(q("1.20")*(q("2.23")-q("1.044"))>q(".045")*q("4.01"),"high plate monotone h")
+          quadratic("high_plate","2.23","1.044","2.0001","4.01")
+          check(q("2.23")-q("1.473")*q(".49")>q("1.49"),"low plate short lambda")
+          check(q("3.94")*q(".49")-q(".14")>q("1.49"),"low plate long lambda")
+          check(q("3.05")-q("1.473")*q(".6")>q("1.6"),"turn short lambda")
+          check(q("3.94")*q(".6")>q("2.0001"),"turn positive vertical")
+          quadratic("turn","3.05","1.473","2.0001","3.94")
+          print("RAISED_COMPLETE",flush=True)
           )ASTRA_PY";
-          return std::system("python3 -u single_mirror_bounds.py")?1:0;
+          return std::system("python3 -u raised_bounds.py")?1:0;
           }
           ASTRA_LITERAL
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
@@ -124,7 +85,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-one-mirror-106
+          name: spatial-raised-cones-107
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
