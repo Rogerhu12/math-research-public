@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c27618c9f13e44bbd1a57f5ac5a6049f3674e2d6
+最近读过的提交：bedf91d8da03b3b66d18caaec3fb64ff2b7050c4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -35,3 +35,7 @@
 ### R2153：Finite recovery of the original ordinary derivative from one fixed quadratic logarithmic reading
 
 固定惯性二次标记 √m，以同一真实读数的 O(p²h) 个 Frobenius 共轭有限重构普通一导模 p^h，给出有理分母、截断、差商与输入精度损失。[完整证明](results/R2153-finite-recovery-of-the-original-ordinary-derivative-from-one-fixed-quadratic-logarithmic-reading.md)。
+
+### R2154：Frozen tame character and the finite unramified part of its cyclotomic reflection
+
+冻结 Teichmüller 角色的圆分反射只用一个固定域。未分歧部分每层为有限 W[p^m] 的对偶，W 到原类群有循环核和循环余核，核阶由两处单位对数的指标决定。最后分歧度逐层乘 p。[完整证明](results/R2154-frozen-tame-character-and-the-finite-unramified-part-of-its-cyclotomic-reflection.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2154（Frozen tame character and the finite unramified part of its cyclotomic reflection）**。冻结 Teichmüller 角色的圆分反射只用一个固定域。未分歧部分每层为有限 W[p^m] 的对偶，W 到原类群有循环核和循环余核，核阶由两处单位对数的指标决定。最后分歧度逐层乘 p。[完整证明](results/R2154-frozen-tame-character-and-the-finite-unramified-part-of-its-cyclotomic-reflection.md)。
+
 - **R2153（Finite recovery of the original ordinary derivative from one fixed quadratic logarithmic reading）**。固定惯性二次标记 √m，以同一真实读数的 O(p²h) 个 Frobenius 共轭有限重构普通一导模 p^h，给出有理分母、截断、差商与输入精度损失。[完整证明](results/R2153-finite-recovery-of-the-original-ordinary-derivative-from-one-fixed-quadratic-logarithmic-reading.md)。
 
 - **R2151（Two rank-two quadratic twists and a rational norm obstruction independent of the full cyclotomic pro-p tower）**。秩二二次扭 E65 与 E8125 同时正余秩使单 CM 分槽的 dψ 至少为六，在有理数上给出指数大的 Hasse 范数缺陷，与整个圆分 pro-p 塔（含 Ihara 作用）条件独立。只有一条正时有较弱指数。[完整证明](results/R2151-two-rank-two-quadratic-twists-and-a-rational-norm-obstruction-independent-of-the-full-cyclotomic-pro-p-tower.md)。
