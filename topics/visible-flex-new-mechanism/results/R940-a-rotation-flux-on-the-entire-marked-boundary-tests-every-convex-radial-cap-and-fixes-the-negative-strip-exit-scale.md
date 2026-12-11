@@ -343,3 +343,13 @@ at every nonsymmetric shift, with limiting values at the symmetric shifts. For a
 On a positive-curvature circle with the same support bounds one can subtract at most
 \(JP^2 h_{\max}(K\int p_s^2ds+\int q_s^2ds)/(4\pi^2p_{\min}^2)\)
 from the normalized flux per unit depth. These estimates involve the actual second form of the continued belt and permit a uniform depth integral when its data are enclosed.
+
+
+Two analytic profiles on this same waist can be compared without changing their common initial value \(K_0\). Suppose \(K_1(v)-K_2(v)=b v^j+O(v^{j+1})\), \(j\ge1\). The radial Jacobi equation gives \(J_1-J_2=O(v^{j+2})\) and \(J'_1-J'_2=O(v^{j+1})\). The normal evolution equations for \(k,m\) contain \(K\) through \(n=(K+m^2)/k\) and its angular derivative, with no radial derivative of \(K\). Differentiating their analytic Cauchy equations through order \(j-1\) shows that \(k_1-k_2,m_1-m_2=O(v^{j+1})\), also after the required angular derivatives. The meridian frame equations then give the same bound for the difference in the normals and supports. Thus the sole order-\(j\) change in the integrand of the depth derivative is the direct change of \(K\). With the bounded centers as above,
+\[
+ {\cal F}_{1,\alpha}(v,a)-{\cal F}_{2,\alpha}(v,a)=
+ -\frac{b\,v^{j+1}}{j+1}
+ \int_0^P h_a(0,s)\frac{(\kappa-\kappa_\alpha)^2}{\kappa\kappa_\alpha}\,ds
+ +O\!\left(v^{j+2}\sin^2(2\pi\alpha/P)\right).
+\]
+Indeed each shifted difference in the determinant factors by \(\sin(2\pi\alpha/P)\) on the common analytic half-periodic strip, including the shifted differences of the two profiles' remainders. This gives the displayed uniform remainder. For even reflected profiles, changing the quadratic coefficient of \(K\) changes the cubic flux coefficient with this explicit strict sign at every nonsymmetric phase while keeping the waist curvature and low-order incoming data. The formula is local in depth.
