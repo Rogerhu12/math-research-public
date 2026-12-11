@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib,sys,json
 import numpy as np
 from scipy import sparse as sp
-from scipy.interpolate import CubicSpline
+from scipy.interpolate import CubicSpline,BSpline
 from scipy.linalg import cho_factor,cho_solve
 import r940_correct_the_focal_extrema_of_the_returned_four_integral_caps_and_preserve_both_true_mirror_lengths as shape
 log=shape.log
@@ -18,22 +18,24 @@ def quadrature(kn,m):
     r=np.diff(kn)*.5
     return (np.array(kn[:-1])[:,None]+np.outer(r,1+u)).ravel(),np.outer(r,w).ravel()
 
-def radial(u,n):
-    x=2*u-1
-    Z=np.polynomial.chebyshev.chebvander(x,n-1)
-    T=np.polynomial.chebyshev.chebder(np.eye(n))
-    D=2*Z[:,:-1]@T
-    return (u*(1-u))[:,None]*Z,(1-2*u)[:,None]*Z+(u*(1-u))[:,None]*D
-
-class Trial:
+class Form:
+    """Conforming zero-trace tensor product splines in physical normal angle."""
     def __init__(self,cfg,m,n):
-        u,w=quadrature(cfg["knots"],m)
-        a,v=quadrature([0.,np.pi/2],n)
-        self.weights=4*np.outer(w,v).ravel()
-        self.grid=shape.Grid(cfg,u,a)
-        self.u=u;self.a=a;self.radial=radial(u,cfg["radial_degree"])
-        self.freq=2*np.arange(cfg["odd_modes"])+1
         self.cfg=cfg
+        self.radial_knots=np.array(cfg["knots"])
+        self.angular_knots=np.linspace(0.,np.pi/2,n+1)
+        self.u,w=quadrature(self.radial_knots,m)
+        self.a,v=quadrature(self.angular_knots,m)
+        self.weights=4*np.outer(w,v).ravel()
+        self.grid=shape.Grid(cfg,self.u,self.a)
+        def pair(kn,u,sl):
+            T=BSpline(np.r_[[kn[0]]*5,kn,[kn[-1]]*5],np.eye(len(kn)+4)[:,sl],5)
+            return [sp.csr_matrix(T(u,j)) for j in (0,1)]
+        R,Ru=pair(self.radial_knots,self.u,slice(1,-1))
+        self.homogeneous=[]
+        for sl in [slice(1,None),slice(None,-1)]:
+            V,D=pair(self.angular_knots,self.a,sl)
+            self.homogeneous.append((sp.kron(R,D,format="csr"),sp.kron(Ru,V,format="csr")))
     def geometry(self,t,h):
         g=self.grid;g.object(t)
         H,U,A,B,C,AA=g.base+np.stack([q@h for q in g.ops])
@@ -43,76 +45,36 @@ class Trial:
         self.M=self.weights*self.w/self.rho
         self.L=self.weights*self.rho/self.w
         self.shift=C/self.rho
-    def test(self,t,h,mode,coeff=None):
-        self.geometry(t,h)
-        u=self.u;a=self.a;freq=self.freq
-        K,S,_,jets=shape.a.s.oval(self.cfg,t,a)
-        f=lambda beta:np.sin(beta+mode*np.pi/2)
-        df=lambda beta:np.cos(beta+mode*np.pi/2)
-        R,Ru=self.radial
-        values=f(np.outer(a,freq))
-        deriv=df(np.outer(a,freq))*freq
-        initial_a=np.outer(1-u,df(S)*jets[0]/K).ravel()
-        initial_u=-np.tile(f(S),len(u))
-        Va=np.column_stack([initial_a,np.kron(R,deriv)])
-        Vu=np.column_stack([initial_u,np.kron(Ru,values)])
-        Vd=Vu-self.shift[:,None]*Va
-        if coeff is None:
-            mat=Va.T@(self.M[:,None]*Va)+Vd.T@(self.L[:,None]*Vd)
-            coeff=np.r_[1.,np.linalg.solve(mat[1:,1:],-mat[1:,0])]
-        fa=Va@coeff;fd=Vd@coeff
-        pm=self.M*fa*fa;pl=self.L*fd*fd
-        E=np.sum(pm+pl)
-        dr=(pl-pm+2*self.L*fd*fa*self.shift)/self.rho
-        dc=-2*self.L*fd*fa/self.rho
-        du=(pm-pl)*self.U/self.w**2
-        ops=self.grid.ops
-        J=(ops[0].T@dr+ops[5].T@dr+ops[1].T@du+ops[4].T@dc)
-        return float(E),np.asarray(J).ravel(),coeff
-
-class Form(Trial):
-    """Minimized matrix on the first normalized odd traces, one parity at a time."""
     def prepare(self,t,mode,k):
         K,S,_,jets=shape.a.s.oval(self.cfg,t,self.a)
-        f=lambda x:np.sin(x+mode*np.pi/2)
-        df=lambda x:np.cos(x+mode*np.pi/2)
         freq=2*np.arange(k)+1
         scale=np.sqrt(freq*np.pi)
-        # A regular angle at the tip and an arclength angle at the boundary
-        u=self.u
-        h=(1-u)**self.cfg["transition"]
-        hp=-self.cfg["transition"]*(1-u)**(self.cfg["transition"]-1)
-        beta=self.a[None,:]+np.outer(h,S-self.a)
-        bu=np.outer(hp,S-self.a)
-        ba=1+np.outer(h,jets[0]/K-1)
-        z=(1-u)/(1+(self.cfg["radial_decay"]-1)*u)
-        dz=-self.cfg["radial_decay"]/(1+(self.cfg["radial_decay"]-1)*u)**2
-        base=z[:,None]**freq/scale
-        dbase=dz[:,None]*freq*z[:,None]**(freq-1)/scale
-        arg=beta[:,:,None]*freq
-        bda=df(arg)*freq
-        b1=base[:,None,:]*bda*ba[:,:,None]
-        b0=base[:,None,:]*bda*bu[:,:,None]+dbase[:,None,:]*f(arg)
-        R,Ru=self.radial
-        arg=beta[:,:,None]*self.freq
-        V=f(arg)
-        D=df(arg)*self.freq
-        def tensor(r,q):
-            return (r[:,None,:,None]*q[:,:,None,:]).reshape(beta.size,-1)
-        A=np.hstack([b1.reshape(-1,k),tensor(R,D*ba[:,:,None])])
-        U=np.hstack([b0.reshape(-1,k),tensor(Ru,V)+tensor(R,D*bu[:,:,None])])
-        return A,U,k
-    def form(self,t,h,block,grad=False):
+        b0=np.sin(np.outer(S,freq)+mode*np.pi/2)/scale
+        b1=np.cos(np.outer(S,freq)+mode*np.pi/2)*freq/scale*jets[0][:,None]/K
+        u=self.u;lam=self.cfg["height"]*np.pi/(2*K)
+        z=(1-u)/(1+(lam-1)*u)
+        dz=-lam/(1+(lam-1)*u)**2
+        base=z[:,None]**freq
+        dbase=dz[:,None]*freq*z[:,None]**(freq-1)
+        A=(base[:,None,:]*b1[None,:,:]).reshape(-1,k)
+        U=(dbase[:,None,:]*b0[None,:,:]).reshape(-1,k)
+        return A,U,mode
+    def form(self,t,h,block,grad=False,matrix=False):
         self.geometry(t,h)
-        Va,Vu,k=block
-        Vd=Vu-self.shift[:,None]*Va
-        mat=Va.T@(self.M[:,None]*Va)+Vd.T@(self.L[:,None]*Vd)
-        X=np.vstack([np.eye(k),cho_solve(cho_factor(mat[k:,k:],lower=True),-mat[k:,:k])])
-        E=mat[:k]@X
-        spec,P=np.linalg.eigh((E+E.T)/2)
+        va,vu,mode=block
+        vd=vu-self.shift[:,None]*va
+        A,U=self.homogeneous[mode]
+        D=U-A.multiply(self.shift[:,None])
+        M=A.T@A.multiply(self.M[:,None])+D.T@D.multiply(self.L[:,None])
+        rhs=A.T@(self.M[:,None]*va)+D.T@(self.L[:,None]*vd)
+        Z=sp.linalg.splu(M.tocsc(),permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=0.).solve(-rhs)
+        fa=va+A@Z;fd=vd+D@Z
+        E=fa.T@(self.M[:,None]*fa)+fd.T@(self.L[:,None]*fd)
+        E=(E+E.T)/2
+        if matrix:return E
+        spec,P=np.linalg.eigh(E)
         if not grad:return spec
-        F=X@P
-        fa=Va@F;fd=Vd@F
+        fa=fa@P;fd=fd@P
         pm=self.M[:,None]*fa**2;pl=self.L[:,None]*fd**2
         dr=(pl-pm+2*(self.L*self.shift)[:,None]*fd*fa)/self.rho[:,None]
         dc=-2*(self.L/self.rho)[:,None]*fd*fa
@@ -120,6 +82,29 @@ class Form(Trial):
         O=self.grid.ops
         J=(O[0].T@dr+O[5].T@dr+O[1].T@du+O[4].T@dc)
         return spec,np.asarray(J).T
+
+def stokes_window(forms,times):
+    # Coefficients are ordered by physical sine and then physical cosine.
+    k=len(forms[0][0])
+    J=np.block([[np.zeros((k,k)),-np.eye(k)],[np.eye(k),np.zeros((k,k))]])
+    C=[]
+    for pair,t in zip(forms,times):
+        phi=(2*np.arange(k)+1)*(np.pi/2*t)
+        c=np.diag(np.cos(phi));s=np.diag(np.sin(phi))
+        R=np.block([[c,-s],[s,c]])
+        # Physical coefficients y have marked coefficients R y.
+        E=R@sp.block_diag(pair).toarray()@R.T
+        C.append(np.linalg.cholesky(E))
+    out=[]
+    for i,t in enumerate(times):
+        for j,u in enumerate(times):
+            W=np.linalg.solve(C[i],J)@np.linalg.inv(C[j].T)
+            P,d,Q=np.linalg.svd(W)
+            value=d[0]**2
+            out.append(dict(times=[float(t),float(u)],error=float((value-1)/(value+1)),
+                sigma=float(d[0]),left=np.linalg.solve(C[i].T,P[:,0]).tolist(),
+                right=np.linalg.solve(C[j].T,Q[0]).tolist()))
+    return max(out,key=lambda z:z["error"])
 
 class Family:
     def __init__(self,cfg,grid,times,abscissas,integral,B,target,raw):
@@ -213,12 +198,14 @@ def main():
         temp.replace(file)
         return hashlib.sha256(file.read_bytes()).hexdigest()
     def boundary_test(x,times):
-        o=Form(cfg,19,131)
+        o=Form(cfg,cfg["fine_order"],cfg["fine_panels"])
         values=CubicSpline(abscissas,x.reshape(n,p),axis=0)(times)
-        rows=[]
+        rows=[];mat=[]
         for t,v in zip(times,values):
             h=fine.correct(v,t,target,B)[0]
-            rows.append(dict(time=float(t),values=[o.form(t,h,o.prepare(t,m,cfg["test_traces"])).tolist() for m in [0,1]]))
+            mat.append([o.form(t,h,o.prepare(t,m,cfg["test_traces"]),matrix=True) for m in [0,1]])
+            rows.append(dict(time=float(t),values=[np.linalg.eigvalsh(E).tolist() for E in mat[-1]]))
+        log("TWO_CLOCK_STOKES",**stokes_window(mat,times))
         return rows
     log("INITIAL_BOUNDARY_MATRIX",rows=boundary_test(x,np.arange(5)/4))
     for j,stage in enumerate(cfg["schedule"]):
