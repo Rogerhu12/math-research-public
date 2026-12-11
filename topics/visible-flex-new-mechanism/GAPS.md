@@ -1,5 +1,13 @@
 # 离完成还缺什么
 
+### 半转卷盘的单盘闭合命题
+
+[偶曲率卷盘与半转四式](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md)将两张自由补盘减为一张。具体待证命题如下。先在同一抽象环带 $B$ 上取得覆盖整个时段的正则回程，四个中点位置/法向条件处处成立，回程与原卷盘接缝在公共材料坐标下有相同空间二喷，且空间二喷随时间连续。材料对合 $J$ 和一个固定空间半转 $A$ 交换两个边圈并满足 $F_B\circ J=A F_B$。有限相位的闭合根只给这一命题的起点。
+
+给定该带，求一张固定圆盘 $D$、其上的一个固定度量 $h$，以及 $C^2$ 连续的嵌入 $U_t:D\to\mathbb R^3$。在一侧整个边界须按同一材料钟和共同法领匹配 $F_B$ 的位置及全部二喷；在整个盘与整个时段上须对同一 $h$ 达到相对误差要求，并在冻结参数、时段和 $h$ 后精化。另一盘由 $A U_t J^{-1}$ 定义，其材料度量取 $J$ 推前的 $h$。盘心只对应一个材料点，需有一个真正的笛卡尔二喷。[固定双缘与极喷](results/R940-a-fixed-smooth-graph-for-both-full-boundaries-and-the-two-polar-jets-on-the-even-roll.md)给出了可用于这一检查的材料图。
+
+在同一全闭物上还须证全时嵌入和双侧法管。半转使两个盘内的双足检验等价，但保留带内、单盘内、盘对带及一盘对其半转盘四类实足。后两类还要排除非缝自交，焦界自身不能代替。只用该物初径 $D_0$ 定量；保留的两号卷盘标给 $\delta_{\rm mat}>2.7729$，故 $D_0<9.243$ 足以支付比例。两刚窗的体矩混合差分可在有严格几何余量时加入足够小的真图，保各窗全相同度量并取得 $\delta_E>0$。这条减盘命题缩小了未知区域，尚待同一物的整时环带、完整 $U_t$、交叉法管与冻结精化同时成立。
+
 [裁口整卷盘](results/R940-a-new-cropped-nonround-rolled-disk-has-a-whole-tube-and-passes-the-primary-four-ball-bisector-test-at-every-radius-and-phase.md)与[双刚口闭球](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)分别具有全时法管 $.873,.862$、初径至多 $8.72,8.60$，保留同相两号材料位移和非恒像。后一真物的两负脐分别唯一，去标后两脐间距仍增 $>.0298$；双岸边链分别刚动，四法球和垂分面初筛全半径均过。需改两岸间余盘的真实位置和标记以实现一个固定度量。
 
 [十五边域、异号曲率活动片与闭法管](results/R940-a-nonround-material-domain-has-a-common-planar-port-and-a-helicoidal-port-with-a-genuinely-moving-curved-extension.md)。同一真实闭族具有 $D_0\le8.72$、$\mathrm{reach}\ge.873$、终相两号下界 $2.94394851,2.92781467$ 与去刚动后正像距。已按真实物理两喷接入一片 $K$ 在 $.075$ 变号的非刚外片，固定度量在整个非圆多边域及这片上成立。[四法球及垂分面](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)将此固定运动在任何闭补面上的共同相对误差下界推至 $.22$ 以上。中相两个纵向材料足附近的投影路给出内距小于 $3.27$，初相同标弦大于 $4.11$。现改材料域两顶点，并另改直母线的两段平面弧。第2和12边的另外四个区间各有外深 $.15$ 的真实几何邻域。原平凹片若靠刚动而疗平后仍固定整凸初形，会由闭凸刚性排除。
