@@ -185,3 +185,5 @@
 2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 Identify the R2091 retrieval ambiguity, preserve the independently verified R2118 input and update the fixed-metric and geometric requirements. The new Actions test global constraints, mirror registration, an affine shoulder and the all-time embedding budgets.
 
 2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 R2181. Enclose every spline position and tangent row at the original metric throughout space and time, preserving global embedding and both displacements at the two finer levels. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:35 UTC Astra-larger-6b811939-20261207 R2115. Check both integrated responses and the physical registered metric on the same sphere. Continue the whole metric and tube checks on the current physical inputs.
