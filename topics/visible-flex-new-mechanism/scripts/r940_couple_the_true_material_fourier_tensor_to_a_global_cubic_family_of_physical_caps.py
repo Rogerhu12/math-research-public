@@ -128,33 +128,48 @@ class Block:
 
 def solve(o,x):
     cfg=o.cfg;mu=cfg["mu"];start=time.monotonic()
-    for j in range(cfg['steps']):
+    for j in range(cfg["steps"]):
         c,w,g,H=o.evaluate(x,True)
-        diag=np.maximum(H.diagonal(),o.N*1.e-6);ix=np.diag_indices_from(H)
+        diag=np.maximum(np.diag(H),o.N*1.e-6)
+        scaling=np.sqrt(diag)
+        matrix=(H/scaling[:,None])/scaling[None,:]
+        matrix=.5*(matrix+matrix.T)
+        rhs=-g/scaling
+        ix=np.diag_indices_from(matrix)
         if j==0:
-            v=np.random.default_rng(8).normal(size=len(x))
-            v/=np.linalg.norm(v);h=1.e-7
+            v=np.random.default_rng(8).normal(size=len(x));v/=np.linalg.norm(v);h=1.e-6
             fd=(o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h)
-            log('CUBIC_START',cost=c,peak=w,fd=fd,computed=float(2*g@v),n=o.N,d=len(x))
+            log("CUBIC_START",cost=c,peak=w,fd=fd,computed=float(2*g@v),n=o.N,d=len(x))
         ok=False
-        for trial in range(5):
-            H[ix]+=mu*diag
-            d=cho_solve(cho_factor(H,lower=True,check_finite=False),-g,check_finite=False)
-            H[ix]-=mu*diag
+        for trial in range(14):
+            damped=matrix.copy();damped[ix]+=mu
+            try:
+                z=cho_solve(cho_factor(damped,lower=True,check_finite=False),rhs,check_finite=False)
+            except np.linalg.LinAlgError:
+                log("NORMAL_DAMPING",iteration=j,trial=trial,mu=float(mu))
+                mu=max(8*mu,1.e-8)
+                continue
+            d=z/scaling
             pred=d@(mu*diag*d-g)
-            for i in range(9):
-                h=.5**i;t=x+h*d
-                try:cost,peak=o.evaluate(t)
-                except ValueError:continue
-                if cost<c:
+            for i in range(12):
+                step=.5**i
+                try:cost,peak=o.evaluate(x+step*d)
+                except (ValueError,FloatingPointError,np.linalg.LinAlgError):continue
+                if np.isfinite(cost) and cost<c:
                     rel=(c-cost)/max(pred,1.e-20)
-                    mu=np.clip(mu*(.47 if rel>.7 else 1.2 if rel>.23 else 3.7),1.e-9,100.)
-                    x=t;ok=True;break
+                    mu=np.clip(mu*(.47 if rel>.7 else 1.2 if rel>.23 else 3.7),1.e-9,1.e8)
+                    x=x+step*d;ok=True
+                    if hasattr(o,"checkpoint"):o.checkpoint(x,j+1,float(cost),float(mu))
+                    break
             if ok:break
             mu*=8
-        if not ok:break
-        if j%5==0 or j==cfg['steps']-1:log("CUBIC_STEP",j=j,cost=cost,peak=peak,mu=float(mu),seconds=time.monotonic()-start)
+        if not ok:
+            log("NORMAL_STATIONARY",iteration=j,cost=float(c),peak=float(w),mu=float(mu))
+            break
+        if j%5==0 or j==cfg["steps"]-1:
+            log("CUBIC_STEP",j=j,cost=cost,peak=peak,mu=float(mu),seconds=time.monotonic()-start)
     return x
+
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());dest=Path(sys.argv[2]);dest.mkdir(exist_ok=True)
