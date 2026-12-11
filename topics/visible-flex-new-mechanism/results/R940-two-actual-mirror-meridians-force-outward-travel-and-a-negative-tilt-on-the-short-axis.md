@@ -76,3 +76,36 @@ Here $a_i=0,\pi/2$. The variable $r$ removes the simple-zero singularity at the 
  dL_*=\frac{L_*}{A}dA-A\int_0^1\frac{r\,d\widehat W(r)}{\widehat W(r)^{3/2}}\,dr.
 \]
 Because $\widehat W=2Ar^2+O(r^4)$ and $d\widehat W=2r^2dA+O(r^4)$, the second integrand remains bounded. Equality of the three lengths can therefore be enforced by adding the two physical lengths and the duplicated common target to the existing global area and mean-curvature equations. At nonzero strain the exact equalities are a search choice. The two length inequalities above are necessary.
+
+## Numerical evidence on the saved stable physical cap
+
+Run 48746717326 evaluated the saved cap from artifact 16498534617 and computed $L_*=2.2563297991715188$ using the endpoint-regular common integral. The order-16 and order-32 profile calculations agree at printed precision. A directional derivative is $-0.20806383717468224$, with absolute centered difference discrepancy below $2.91\cdot10^{-11}$ at step $10^{-5}$.
+
+For any positive common length the two length inequalities imply
+\[
+ \epsilon\ge \frac{|L_p^2-L_q^2|}{L_p^2+L_q^2}.
+\]
+For the retained profile the further bound is $\epsilon\ge\max_i|(L_i/L_*)^2-1|$. The measured values before any new correction are
+
+| Clock | Long-axis length | Short-axis length | Short-axis outward variation | Free common length bound | Retained profile bound |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 2.2849629339 | 2.2486268046 | 0.4678502561 | 0.0160287090 | 0.0255413140 |
+| 1/2 | 2.2853125345 | 2.2484770186 | 0.4677793467 | 0.0162482551 | 0.0258551547 |
+| 1 | 2.2856661038 | 2.2483223935 | 0.4677030000 | 0.0164716682 | 0.0261726071 |
+
+The table uses numerical quadrature without directed remainders. Its last columns evaluate rigorous formulas on numerical estimates of lengths. They are not interval-certified bounds for this particular saved input.
+
+The four-target correction then actually changed the physical support at all 17 dyadic sixteenths. It retained the same area, total mean curvature and common profile, and imposed both physical meridian lengths equal to $L_*$. With the physical gradient $J$ of the four integrals at the initial cap, the two-root subspace was replaced by the four columns of
+\[
+ B_4=\Lambda J^T(J\Lambda J^T)^{-1},\qquad
+ \Lambda_{ii}=(1+(\nu_i/5)^4)^{-1}
+\]
+where $\nu_i$ is the angular frequency of each support coefficient. The same columns were used at all times.
+
+The largest absolute residual was $2.221\cdot10^{-13}$ on the order-32 radial and order-96 angular rule, and below $2.225\cdot10^{-13}$ on the independent order-16 and order-64 rule. The minimum sampled singular value of the four-dimensional implicit matrix was 0.7525783170861634. This gives new real physical arrays to use in the full registered metric equations. Neither the old focal bounds nor an intervening-time root certificate is assigned to these new arrays.
+
+The [executed source](https://github.com/Rogerhu12/math-research-public/blob/7d3b88fc2cc7cdd79dad300439681d75ae597d35/topics/visible-flex-new-mechanism/scripts/r940_price_both_actual_mirror_lengths_against_the_same_common_profile_and_build_physical_corrections.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7d3b88fc2cc7cdd79dad300439681d75ae597d35/topics/visible-flex-new-mechanism/computations/20261211-two-actual-axes-and-the-common-profile-length.json) produce artifact 16502170053 with archive SHA-256
+
+`eb3275ecf6b3bd0355ec8ad9ffe61755bbab67bb36c4d687224d2b4bd7afd4dd`.
+
+The file `actual-mirror-profile.npz` has SHA-256 `9f1e2c5844eaa87e01a8698030dc6cf008087c8a535fc8d4f5a7abe7b8bbc045`. It contains both the true earlier physical arrays and the newly corrected ones, together with all four correction fields, all 17 root vectors, the complete earlier coefficient vector and both sets of temporal abscissas.
