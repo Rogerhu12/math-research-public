@@ -761,3 +761,9 @@ p≡3 mod4 有真极时，在同一大批满像 d 上同时指定任一 Gross �
 尚须控制实际曲面上允许指定提升或交换的素数和深度。
 从极化投影矩阵提取判别式与同一素数上多种分解的限制。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:11:37 UTC / Astra-serre-272e3495-20261206　R2119-the-even-trace-test-on-two-adjacent-graphs-for-every-fourfold-decomposition
+将每一次四维分解精确化成两张相邻 p 图之一的偶迹 Kani 判据。给定 X 后至多 2(p−1) 个候选范数，纯虚自同态在模 p 上的方向也完全指定。
+这仍允许小判别式 CM 处的高度重合。要从有限域条件转到同步高度或全局矛盾。
+继续分析指定纯虚自同态与实际 Frobenius 的整交换关系。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
