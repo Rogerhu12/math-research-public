@@ -10,23 +10,37 @@
     0,
     0.008,
     0.019,
+    0.029,
     0.041,
     0.054727,
+    0.063,
     0.078,
+    0.095,
     0.121,
+    0.13492,
+    0.149,
     0.175,
+    0.206,
     0.242,
     0.254166,
+    0.271,
     0.319,
     0.331482,
+    0.366,
     0.398,
+    0.437,
     0.479,
+    0.505,
     0.565,
+    0.594,
     0.652,
+    0.691,
     0.743,
     0.83,
+    0.873,
     0.896,
     0.948,
+    0.962,
     0.98,
     1
   ],
@@ -55,46 +69,47 @@
   ],
   "schedule": [
     {
-      "steps": 34,
-      "angles": 46,
+      "steps": 32,
+      "angles": 101,
       "off": [
-        0.053,
-        0.321,
-        0.648,
-        0.885
+        0.047,
+        0.326,
+        0.613,
+        0.909
       ],
       "shift": 0.257,
-      "spec": 2.3,
-      "threshold": 0.009,
+      "spec": 1.95,
+      "threshold": 0.0000018,
       "hinge": 0.005,
       "price": 26,
       "orient": 2.8,
-      "mu": 0.00012,
+      "mu": 6e-10,
       "bend": 3.5,
-      "focus": 0.964
+      "focus": 0.974
     },
     {
-      "steps": 64,
-      "angles": 69,
+      "steps": 61,
+      "angles": 131,
       "off": [
         0.012,
-        0.215,
-        0.492,
-        0.732,
-        0.951
+        0.147,
+        0.31,
+        0.59,
+        0.763,
+        0.948
       ],
       "shift": 0.724,
-      "spec": 3.4,
-      "threshold": 0.005,
+      "spec": 2.7,
+      "threshold": 4.5e-7,
       "hinge": 0.003,
       "price": 30,
       "orient": 3,
-      "mu": 0.000009,
+      "mu": 3.1e-11,
       "bend": 4.2,
       "focus": 0.974
     }
   ],
-  "continuation": "Interpret the 98-step endpoint fields exactly using decimal geometric constants and knots and binary64 output controls. Use ball arithmetic to cover the two entire material disks including pole and seam, simultaneous physical tests and their sharp tensor price. No time interval between these two maps is asserted.",
+  "continuation": "Transport the second complete paired solve exactly, including the 20+9 angular expansion, and refine both real end fields. Add physically active knots at the remaining high spectral and focal sites and through the broad outer spans. The free common tensor is still eliminated without approximating any of its entries.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -108,7 +123,7 @@
   ],
   "first_motion": 0.004,
   "start_eta": 0,
-  "modes": 13,
+  "modes": 29,
   "xs": [
     0.455941323,
     0.35688209,
@@ -127,7 +142,11 @@
     2.7397174,
     0.00495,
     2.85272,
-    2.87533
+    2.87533,
+    0.04631351431,
+    2.19991413,
+    3.0929461514,
+    3.08799686
   ],
   "ys": [
     0.069749,
@@ -154,9 +173,14 @@
     0.199857,
     0.012081,
     0.078731,
-    0.093953
+    0.093953,
+    0.13491953846,
+    0.5077835,
+    0.14349712,
+    0.14216831,
+    0.115546
   ],
-  "outer": 1.4945,
+  "outer": 1.4875,
   "speed_knots": [
     0,
     0.032,
@@ -177,10 +201,10 @@
   ],
   "sources": [
     {
-      "id": 16550765289,
-      "zip": "b353fe7d21aed09ab6571e821f97233611a05c7d25b39fa485ea7768b7dc535d",
       "input": "annulus/pair-1.npz",
-      "sha": "c30e907b5c63c16cc2d5fe877a22bb253c3b41c03dcea3772c02194f05e876f4"
+      "sha": "bb83622c6c4da25f8b43f4084983b01cb5c1fa36fb1ded679b4c5f9674c45dd7",
+      "id": 16554000457,
+      "zip": "ef8d6e1cbb6f8d371f8b03587f112f7229304c1b840d94e747c4de518089376f"
     }
   ],
   "gap": 0.8988,
@@ -223,20 +247,38 @@
     0.972,
     1
   ],
-  "odd_terms": 5,
+  "odd_terms": 12,
   "chunk": 380,
-  "limit": 0.000135,
-  "passes": [
-    {
-      "panels": 512,
-      "order": 13,
-      "depth": 7
-    },
-    {
-      "panels": 2048,
-      "order": 12,
-      "depth": 8
-    }
-  ],
-  "arithmetic": "Use multiplication by the enclosed scalar inverse when rescaling a polynomial."
+  "source_space": {
+    "knots": [
+      0,
+      0.008,
+      0.019,
+      0.041,
+      0.054727,
+      0.063,
+      0.078,
+      0.121,
+      0.13492,
+      0.175,
+      0.206,
+      0.242,
+      0.254166,
+      0.319,
+      0.331482,
+      0.398,
+      0.479,
+      0.505,
+      0.565,
+      0.652,
+      0.743,
+      0.83,
+      0.896,
+      0.948,
+      0.98,
+      1
+    ],
+    "modes": 20,
+    "odd_terms": 9
+  }
 }
