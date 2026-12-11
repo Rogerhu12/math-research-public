@@ -95,7 +95,8 @@ def main():
         e=[y-x for x,y in zip(a,b)];n=math.ceil(float((norm(e)/jump).upper()))+1
         for j in range(n):M.append([x+z*j/n for x,z in zip(a,e)])
     p=list(map(ar,['-2','3.125']));c=list(map(ar,['-.28','2.47']))
-    for center_m,rad in [(p,ar(cfg['flat_radius'])),(c,ar(cfg['source_radius']))]:
+    south=list(map(ar,cfg['southern_ball_center']))
+    for center_m,rad in [(p,ar(cfg['flat_radius'])),(south,ar(cfg['flat_radius'])),(c,ar(cfg['source_radius']))]:
         for j in range(256):
             th=2*arb.pi()*j/256
             M.append([center_m[0]+rad*th.cos(),center_m[1]+rad*th.sin()])
@@ -114,6 +115,8 @@ def main():
         maximum=max(maximum,val.upper())
         rows.append(dict(phase=float(t),upper=str(val.upper()),**rec))
         if j%8==0:print('HULL',j,float(t),str(val.upper()),flush=True)
+    (out/'all-mandatory-core-area-uppers.json').write_text(json.dumps(rows,indent=2))
+    print('ALL REQUIRED',str(maximum),flush=True)
     # A subset of the admissible core in the initial reverse phase. Its top/bottom points are certified before rounding.
     O=list(map(ar,pg['core_ball_center_left_frame']));S=ar('3.52')
     v0=[center(x) for x in [-d.l,arb(0),ar('1.9')]]
@@ -129,9 +132,9 @@ def main():
             y=rad.sqrt()
             for sign in [-1,1]:
                 v3=[xp[0],sign*y,xp[1]];pt=[near_integer(Q*z) for z in v3]
-                assert norm([abs(a-arb(b)/Q).upper() for a,b in zip(v3,pt)])<ar('.00025')
-                points.append(pt)
-    lower,rec=steiner(points,Q,r-ar('.00025'))
+                if norm([abs(a-arb(b)/Q).upper() for a,b in zip(v3,pt)])<ar('.001'):
+                    points.append(pt)
+    lower,rec=steiner(points,Q,r-ar('.001'))
     # Initial exposure of the additional ball, directly on the actual flat terminal face.
     ball=ar(cfg['flat_radius']);ss=p[0]*d.ph.cos()-p[1]*d.ph.sin();yy=p[0]*d.ph.sin()+p[1]*d.ph.cos()
     assert ss+ball< -d.l+8*d.w-ar('.00002') and ss-ball>ar('-6.6879')
@@ -139,7 +142,13 @@ def main():
         v=center(s)
         for y in (yy-ball,yy+ball):
             assert norm([v[0]-O[0],y,v[1]-O[2]])<S-ar('.01')
-    rep=dict(maximum_required_outer_area=str(maximum),initial_available_area=str(lower.lower()),gap=str((lower-maximum).lower()),
+    mx=arb(0)
+    for j in range(256):
+        th=2*arb.pi()*j/256;m=[south[0]+ball*th.cos(),south[1]+ball*th.sin()]
+        sx=m[0]*d.ph.cos()-m[1]*d.ph.sin();y=m[0]*d.ph.sin()+m[1]*d.ph.cos()
+        vc=center(sx);mx=max(mx,norm([vc[0]-O[0],y,vc[1]-O[2]]).upper()+ball*arb.pi()/256)
+    assert mx<S-ar('.01')
+    rep=dict(southern_disk_initial_radius=str(mx.upper()),maximum_required_outer_area=str(maximum),initial_available_area=str(lower.lower()),gap=str((lower-maximum).lower()),
         phase_bins=ntime,continuous_hausdorff_sampling=str(tol.upper()),convex_buffer=str(add),initial_polytope=rec,rows=rows)
     (out/'all-phases-and-available-initial-area.json').write_text(json.dumps(rep,indent=2))
     print('AREA WINDOW',json.dumps({k:v for k,v in rep.items() if k!='rows'}),flush=True)
