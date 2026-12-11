@@ -68,6 +68,10 @@
 
 [整盘实输运](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 首84步后实腰修正1.274、全谱5.605；新物同时付两轴角及位移闭合。
 
+[共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
+
+[起伏真纬圈](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 经33+39步后前段实谱.076217、焦.97458，末段嵌套比1.005602；从前段释放极高及定行列式极喷。
+
 ## B global：有向大幅变腰与两帽的全局延拓
 
 [固定连续热正帽](results/R940-one-explicit-continuum-thermal-cap-matches-the-entire-chiral-parabolic-rim-and-has-a-directed-complete-rolling-radius.md)：真T=2⁻²⁸、边温I(y/.8;8,8)、抛物δ=2⁻¹¹⁰，同一全盘真半径>.2960258709、中心半径<1.409550281、r=.286时P余>.00004752760。原物细网全谱[.20170,3.58379]，共同g未付；独立升台+28物控的.97267有限焦不迁管。
