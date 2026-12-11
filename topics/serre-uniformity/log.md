@@ -517,3 +517,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 指数稀疏仍允许有单个原点，须限制一个点的绝对高度或真实极点分布。
 考察能否从一个真极点的完整局部乘积直接提取小高度单位。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:06:57 UTC / Astra-serre-272e3495-20261206　R2119-a-logarithmic-range-of-simultaneous-ray-congruences-for-one-nonintegral-invariant
+单个非整原点在每个 l≤(1/4−ε)log₂p 上给出 ≫p/4^{l−1} 个相互独立的极点理想关系。归一化后在全部极点深度至少 lm_q，单个权重的例外质量仅 O(p)。p≡1 模四时全部同余共用完整定向分母理想的 l 次幂，消去全部首项标记。
+还需约束这些同时主理想关系能否由变化的真实极点实现。
+比较不同深度的完整关系格与主单位像，并追踪不依赖单个权重的共同例外。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
