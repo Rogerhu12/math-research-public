@@ -116,3 +116,40 @@ Average over longitude by the \(n\)-point positive trapezoid rule. The resulting
 Parametrize each temporal half by \(\tau=(1+\cos\xi)/2\). On \(|\Im \xi|\le.18\) the separate real and imaginary changes of \(V\) satisfy the same bounds above with \(6\rho\) replaced by .18, since each endpoint has norm below .752. This gives a uniform complex bound for both integrated moments. Cosine interpolation at 160 Chebyshev roots gives the full-time absolute tail \(4(4\pi M)e^{-160(.18)}/(1-e^{-.18})\). The cosine coefficients and retained-tail norm are recomputed in ball arithmetic. Finally the scale and offset interpolants are checked by substituting them into the two scalar identities \(s^2(M^2-4\pi A)=E_0\) and \(4\pi d+sM=M_0\); product-to-sum and the coefficient \(l^1\) bound control both residuals. Here \(d\) excludes the common additive \(\delta\). A positive lower bound for the excess and scale turns those two residuals into uniform errors in the physical controls.
 
 For every orientation-preserving regular parallel and positive scale the Gauss map is unchanged, so the positive Gaussian mass can be tested on the original fields directly. Its density relative to unit sphere area is \(U(\det A)_+/w^3\). The angular calculation encloses that integral at each of the three original sections. On a latitude-longitude cell, bound the second pure coordinate derivatives of \(F=U\det A/w^3\), giving a bilinear interpolation error \(e\). Write \(I\) for its four-corner interpolant and \(I_+\) for the interpolant of the four positive parts. Jensen's inequality and the bilinear error give the cell bounds \((\int I-e|\text{cell}|)_+\le\int F_+\le\int I_++e|\text{cell}|\). Exact sine-weighted angular weights integrate each linear latitude factor. This tests exact equality or a refinement under appropriate curvature compactness; a single finite strain floor does not follow from a pointwise curvature difference.
+
+## A smooth closed saddle movie with two exact integrals, a uniform tube, and a strict intrinsic obstruction
+
+Fix the common offset at the exact decimal \(-.133\) on the original degree-six family. The continuous moment calculation proves \(M_t^2-4\pi A_t>116.5542\) on the first temporal half and \(>154.0195\) on the second. The stored cosine series approximate the exact scale and offset with respective errors less than .000311 and .001117 at every time. The underlying scaled, signed parallels consequently have exactly constant area and total mean curvature when evaluated with the exact controls.
+
+For \(p=q/U\), write \(B_0=I+pp^\top\). At radius \(r=.773\) the two curvature tests are positivity of
+\[
+ B_0-\frac{r-d}{s\sqrt{1+|p|^2}}A,\qquad
+ B_0+\frac{r+d}{s\sqrt{1+|p|^2}}A.
+\]
+The support test is \(s/w+d>r\). In each longitude, latitude and time cell the six physical field components lie between their corner values plus or minus the bilinear interpolation remainder. For angular widths \(h_1,h_2\) this remainder is at most \(36(h_1^2+h_2^2)/8\) since the real component norms are at most one. The underlying field is affine in the physical time fraction. In a box \(|p-p_0|\le e\), use \(\|pp^\top-p_0p_0^\top\|\le e(2|p_0|+e)\); the spectral uncertainty in \(A\) is bounded by the maximum absolute row sum of its interval radii. Concavity of the least eigenvalue reduces each remaining scalar coefficient interval to its two endpoints. Complete adaptive subdivision left zero unresolved cells, at angular resolution 128 and temporal resolution 256 on the first half, and 512 and 1,024 on the second. These inequalities hold also along the path from zero offset to either outer test offset. Each such surface is an immersion with positive radial support and hence a single radial graph. The radial speed of a parallel along each fixed ray is positive. This certifies **embedding at every time and reach at least .773**. The material saddle remains negative because its normal map and the sign of its Gaussian curvature are preserved.
+
+A complete integer box tree computes the largest chord between angular net points, including the one-unit rounding error at both ends. At a true diameter pair both directional height derivatives vanish. Along a unit spherical great circle,
+\[
+ |(n/U)''|\le(2W+a)/l^2+2W^2/l^3,\qquad
+ l\le U,\quad w\le W,\quad \|A\|\le a .
+\]
+Taylor's theorem at the two maximizing feet adds at most this bound times the squared angular covering radius. The raw initial diameter lies in \((7.8771929,7.8876615)\), and the raw terminal diameter lies in \((10.2521528,10.2707562)\). The oriented parallel diameter formula, the exact-scale enclosures and the true marked jets give
+\[
+ D_0<7.621662,\qquad \delta_E>.06290998,\qquad
+ m_+>2.67118426,\quad m_->2.52817923,\quad .3D_0<2.28649845.
+\]
+All these are simultaneous statements about the same closed movie.
+
+There are two different intrinsic obstructions. For this fixed physical path the positive Gaussian masses are rigorously enclosed by
+\[
+ [13.87365,14.09691],\quad [15.26647,15.51594],\quad [14.04784,14.37922]
+\]
+at the initial, middle and terminal sections. These enclosures rule out exact isometry under **any** material registration between the initial and middle sections. The separate finite metric lower bound uses the actual prescribed trajectories of just two marks. At \(t=13/16\), the spatial chord and its two end tangent-angle losses give intrinsic distance greater than 6.47542554 for zero-based labels 2 and 1. On the initial section the saved chain of fifteen true chords, each shorter than twice the relevant reach, gives intrinsic distance less than 2.91172032 by the reach arc bound. For any common comparison tensor and any maps preserving those two correspondences, the squared distance ratio is at most \((1+\epsilon)/(1-\epsilon)\). Hence **\(\epsilon>.66362860\)**. The positive-mass test and this two-label test have different registration and approximation hypotheses.
+
+As an independent physical change, 25 reciprocal-radius coefficients and 84 positive spherical clock directions were released at both the middle and terminal sections, retaining both integral formulas. Finite differentiation of actual changed shapes and clocks agreed with the full spectral derivatives to \(9\,10^{-10}\). Both sections accepted 32 physical/material steps. On 2,573 independent directions at 17 times the changed terminal range was [.02954,34.06767] and the least sampled radius across the whole trajectory was .80277. The preceding strict geometry belongs to the pre-update body. A subsequent construction must release the two conflicting marked trajectories and correct the middle positive Gaussian mass.
+
+[Continuous moment and positive Gaussian mass enclosures](https://github.com/Rogerhu12/math-research-public/actions/runs/48756754535/artifacts/16507281500). Archive SHA-256 40a2f75b8e7f8eacd049c92b0e0f1104b525a2c35c2be4cc6a82625ee9e514a4.
+
+[Complete tube, signed alignments, diameter tree and finite marked chains](https://github.com/Rogerhu12/math-research-public/actions/runs/48756754535/artifacts/16507202358). Archive SHA-256 f8ad767fe8779a4572ebc6fb0c4613f86fc81a4bce8f21d4727f83434b3dea90.
+
+[Changed physical arrays and the independently registered new path](https://github.com/Rogerhu12/math-research-public/actions/runs/48756754535/artifacts/16507871465). Archive SHA-256 01b7a432b1ae84636724163d286bfff596bede9b0b54a1b578be8da0c346ff30.
