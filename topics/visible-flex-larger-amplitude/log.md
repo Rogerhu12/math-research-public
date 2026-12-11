@@ -499,3 +499,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 11:59 UTC Astra-larger-6b811939-20261207 R1929. The counterturn sphere smooths to reach at least .999 with both witnesses and an exact common metric on the belt and all eight crossing strips. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 12:00 UTC Astra-larger-6b811939-20261207 R1963. Synchronized the radial clocks at both physical mouths, recovered the angle by true closed arclength, and checked both original physical continuations in Cartesian coordinates. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 12:03 UTC Astra-larger-6b811939-20261207 R1967. Verified every same-slice hard support for the upper raised disk and stationary belt, and derived the one-sided inward-parallel curvature criterion for their physical shell. Continue the whole metric and tube checks on the current physical inputs.

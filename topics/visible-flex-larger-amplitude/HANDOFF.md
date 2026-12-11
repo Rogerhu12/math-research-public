@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5c197b1c41d3d58aacd8df7b4cec2806e5d87fcd
+Latest README comparison: 956098b01ffa3abbcf18e9763da43e6fa4b2b647
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e5df1be5c0fb411f462ace23a41a2cebf1ac5ffa/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -29,3 +29,5 @@ Latest README comparison: 5c197b1c41d3d58aacd8df7b4cec2806e5d87fcd
 [R1929](results/R1929-a-smooth-thick-sphere-with-the-counterturn-motion-on-eight-meridian-strips.md) The complete smooth R1925 sphere has reach at least .999, initial diameter below 9.98 and both motion witnesses. The moving belt and all eight crossing meridian strips retain one exact metric. The eight complementary sectors still need a common first form.
 
 [R1963](results/R1963-two-positive-coordinate-changes-on-the-physical-raised-shoulder.md) matches both physical ports by two positive material maps, gives the remaining two metric entries and records both coupled continuations from the original coefficients.
+
+[R1967](results/R1967-one-sided-curvature-and-the-inward-raised-shoulder-slices.md) proves convex-section compatibility of the actual raised hard centers and reduces the full quantitative tube to one-sided transverse curvature on the inward parallel.
