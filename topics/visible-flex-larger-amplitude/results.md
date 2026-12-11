@@ -201,3 +201,5 @@
 - [R2209](results/R2209-numerical-whole-time-principal-curvature-envelopes-on-the-pinned-redesign.md) The pinned R2142 movie has whole-time curvature estimates 3.0086700, 2.9001095, 3.0101458 on one fixed 25,956-label spatial grid. The analytic time interpolation includes the two true binary-node barycentric denominators.
 
 - [R2213](results/R2213-exact-whole-time-principal-curvatures-at-the-poles-and-four-waist-marks.md) On the byte-pinned redesigned physical sphere, both principal curvatures are strictly below 3 at all six reflected pole and waist-axis labels throughout every physical time. The proof uses exact rational polynomial coefficients.
+
+- [R2146](results/R2146-a-time-interpolation-loss-after-a-fourth-spatial-refinement.md) A fourth spatial fit reaches .00111425 ppm on the training nodes. Its independent moving error rises to .01104 ppm between nodes, so the three-level decrease does not extend by this interpolation.
