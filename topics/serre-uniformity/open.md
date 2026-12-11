@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-simultaneous-rank-72-ordinary-quotient-through-every-original-division-layer-and-all-fixed-target-depths**](results/R2119-a-simultaneous-rank-72-ordinary-quotient-through-every-original-division-layer-and-all-fixed-target-depths.md) 已证明。固定 17 与 19 两条非复乘辅助曲线，预选同一组局部生成元后，不论原标记是否可除，普通类群按范数的逆极限都有指定的秩 72 商。任意加入原曲线的分点层及去掉 p 与全部真极均保留，有限层的损失由两个实际可除指数精确截断于所构造的商。
+
+预置点的无限分点塔本身仍在变化，缺少排除这些指定表示的上界。 在更多固定辅助层同时保留独立的幂零惯性和标记平移，检查能否把指定秩推至任意固定下界。
+
 [**R2119-a-sharp-local-multiplicative-cutoff-for-high-full-differences**](results/R2119-a-sharp-local-multiplicative-cutoff-for-high-full-differences.md) 已证明。非循环第三层起末轴八次差分使任意完整类在 pD 以上无分歧。对满足此界且乘法有限的类，完整 Kummer 条件等价于乘法单位深度严格超过 (p+2)D。未达新门槛时精确算出加性误差的最后跳。
 
 这个判据直接作用于指定完整提升。任意附加的非标记加性全局类仍可能抵消相应误差。 计算新阈值下保留的精确行数，结合所有标记内的加性修正给出外部 Selmer 类的必要下界。
