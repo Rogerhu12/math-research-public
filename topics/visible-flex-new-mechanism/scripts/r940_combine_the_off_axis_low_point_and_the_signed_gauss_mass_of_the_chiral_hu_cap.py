@@ -29,3 +29,28 @@ if __name__=='__main__':
                                   ('.080','.525','.00016473'),('.100','.614','.00009117')):
         assert square_gap(F(height),F(cutoff)**2)>F(excess)
     print('The minimum is above .062332. The four strict radial cutoffs passed.')
+
+
+def rolling_circle_lower(z,b,n):
+    """Downward ray support of the whole exterior ball, in integer area ticks."""
+    from math import isqrt
+    unit=10**9;S=10**18
+    he,rb,rad=315000000,1060000000,270000000
+    assert b*b<=4*rad*rad-(rad+z)**2
+    total=0
+    for i in range(1,n+1):
+        u=n*n+i*i;v=n*n-i*i
+        for sign in (-1,1):
+            d=rb*u+sign*b*v;a=(rad-he+z)*u;rr=rad*u;A=d*d+a*a
+            root=isqrt(A-rr*rr)
+            root+=root*root<A-rr*rr
+            lower=A-rr*a-d*root
+            assert lower>0
+            total+=4*n*lower*S//(u*A)
+    return F(total,S)
+
+
+if __name__=='__main__':
+    lower=rolling_circle_lower(73845000,416377970,16384)
+    assert lower==F(216465771446372794,10**18) and lower>mass
+    print('The complete exterior ball forces the actual minimum above .073845.')
