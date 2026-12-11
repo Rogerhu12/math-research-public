@@ -1,4 +1,4 @@
-name: Refine a frozen reprojected initial sphere on three distinct radial grids
+name: Fit common normal controls on nested quintic grids at up to 24 positive times
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+        part: [0,1,2,3,4,5]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: a6b5ddc7a850fd4ff20375c880da4a06f61c7fdf
+      NEW_SOURCE: 1c749a4a8055fde19c2747f1b55e75264e4f434d
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-warmer-${{ matrix.part }}
+          name: coupled-complete-cap-tile-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
