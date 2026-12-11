@@ -294,3 +294,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1805](results/R1805-the-low-aligned-saddle-disks-clear-every-opposite-side-unit-ball-of-the-moving-belt.md) proves full-domain, continuous-time inside/outside unit-ball compatibility for the aligned large saddle disks at the low height H=1.22+h(S/sqrt(2)+1.044)+m0. It treats both panel types, all turn interiors and every polar pairing, supporting the low R1811 ports while leaving the actual shoulder metric and its own balls open. An additional physical yaw of at most .01 radians is also allowed.
 
 - [R1811](results/R1811-a-positive-radial-graph-on-the-entire-registered-low-saddle-shoulder.md) gives an explicit embedded radial graph with both complete hard boundary jets and initial diameter at most 9.96. A finite disk-center test gives genuine image change without a high terminal placement.
+
+- [R1819](results/R1819-a-closed-low-saddle-sphere-avoiding-every-hard-unit-normal-ball.md) completes the low moving hard pieces to a closed registered sphere avoiding every hard open unit normal ball. A full reach test then needs only pairs with both points free.

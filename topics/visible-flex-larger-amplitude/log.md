@@ -521,3 +521,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1805. proves that the low fixed-axis large saddle disks with terminal height near 1.22 clear every opposite-side unit ball of the full moving belt throughout the continuous motion.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1811. Positive slope density with a one-dimensional normalizer makes the entire low saddle shoulder a genuine radial graph, while the moving curvature norm of its isolated saddle center detects noncongruent images.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1819. Ordered radial ball intervals admit a smooth closed low-saddle completion, giving every hard-based unit rolling inequality against the whole surface and reducing the remaining reach test to free pairs.
