@@ -287,3 +287,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.512.** [The cubic trace-zero point is an exact marked Hecke specialization](results/R57-512.md). 在同一有理标记，四个相邻点分成有理点 N₀ 和三次域点 N₁ 的三个共轭。精确证明 3N₁+N₀=4T，T 是第一条共轭直线的差扭转。超奇异处两个水平方向正是 N₀、N₁ 的约化。
 
 - **R57.513.** [Two global differences generate the full local Kummer condition at every depth](results/R57-513.md). 消掉一阶项后精确得到二阶单位，故两个点差在每个 qⁿ 深度给出局部基。它们向有理数域的迹又给原秩二点阵的 q 进基。但迹在所有素位求和，不能只用标记处。
+
+- **R57.514.** [All primes over the ramified study prime and the exact rational localization index](results/R57-514.md). 整个 Heegner 轨道的 r² 值两两不同。按常数扭的两种符号配对，行列式差的最小赋值恰是 E219 有理点在 Q_q 的局部化指数长度，至多一对不取等。任意两对可整恢复原两点对数。
