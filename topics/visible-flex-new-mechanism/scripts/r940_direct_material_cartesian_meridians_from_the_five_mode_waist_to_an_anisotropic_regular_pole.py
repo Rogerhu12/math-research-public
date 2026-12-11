@@ -121,6 +121,10 @@ class Surface:
         self.q=Profile(cfg,v)
         P=np.polynomial.Polynomial
         e=P([1,0,0,-10,15,-6]);f=P([0,1,0,-6,8,-3]);g=P([0,0,.5,-1.5,1.5,-.5])
+        spl_t=np.r_[[0.]*5,cfg["knots"],[1.]*5]
+        bs=BSpline(spl_t,np.eye(len(spl_t)-6)[:,[2,-3]],5)
+        def short_left(i):return (bs(v,i)[:,0]/L**i)*(cfg["knots"][1]*cfg["knots"][2]/20)
+        def short_right(i):return (bs(v,i)[:,1]/L**i)*((1.-cfg["knots"][-2])*(1.-cfg["knots"][-3])/20)
         self.sigma=np.sqrt(cfg["pole_curvature"])
         spl=spline(cfg,"knots",3,3)
         n=cfg["modes"];self.d=spl.c.shape[1]*(n+1)
@@ -149,7 +153,7 @@ class Surface:
                 M=np.cos(np.outer(phi,w)+(j-int(axis==1))*np.pi/2)*w**j
                 op=sp.kron(sp.csr_matrix(spl(v,i)/L**i),sp.csr_matrix(M),format="csr")
                 if axis<2:
-                    E=tensor(left(e),O[j][axis])-K*L*L*tensor(left(g),jet[j][axis])
+                    E=tensor(left(e),O[j][axis])-K*L*L*tensor(short_left(i),jet[j][axis])
                     E+=L*tensor(right(f),np.cos(phi+(j-axis)*np.pi/2))
                 else:
                     E=L*tensor(left(f),np.full(len(phi),float(j==0)))
@@ -159,7 +163,7 @@ class Surface:
             C2=2**j*np.cos(2*phi+j*np.pi/2)
             unit=np.full(len(phi),float(j==0))
             self.pole.append(np.stack([scale*tensor(right(e),unit),
-                -scale*L**2*tensor(right(g),unit),-scale*L**2*tensor(right(g),C2)]))
+                -scale*L**2*tensor(short_right(i),unit),-scale*L**2*tensor(short_right(i),C2)]))
         self.pole=np.stack(self.pole)
         self.bases=np.stack(self.bases)
         self.orig=waist_angles(cfg,t,phi,np.zeros(len(cfg["arclength_modes"])))
@@ -169,7 +173,7 @@ class Surface:
             # Quintic Hermite data at the waist. Use powers of the distance
             # to the pole and scale angular derivatives before contraction.
             d=(C*(1-v))**(-j)*(-1.)**i/L**i
-            self.active.append(np.stack([r.deriv(i)(1-v)*d,-K*L*L*g.deriv(i)(v)*d*(-1.)**i]))
+            self.active.append(np.stack([r.deriv(i)(1-v)*d,-K*L*L*short_left(i)*(C*(1-v))**(-j)]))
         # Add the missing parity of the three Cartesian coordinates.
         # These are physical fields in the moving longitude. The comparison
         # tensor, in contrast, is stationary in material longitude.
@@ -191,7 +195,7 @@ class Surface:
                 b=np.cos(np.outer(phi,freq)+(j-int(col!=1))*np.pi/2)*freq**j
                 extra=sp.kron(sp.csr_matrix(spl(v,i)/L**i),sp.csr_matrix(b),format="csr")
                 self.operators[r][col]=sp.hstack([self.operators[r][col],weight(extra,scale)],format="csr")
-            h=(-1)**i*g.deriv(i)(1-v)/L**i
+            h=short_right(i)
             self.mixed.append(-scale*L**2*np.outer(h,2**j*np.sin(2*phi+j*np.pi/2)).ravel())
         self.mixed=np.stack(self.mixed)
     def correction(self,w,jac):
@@ -554,6 +558,46 @@ def material_series(rows):
         return (a/a.sum())@rows
     return f
 
+
+def localized(cfg,rows,K):
+    # Move all interior control coefficients of the nonlinear
+    # boundary accelerations into the existing free radial fields.
+    # The waist's omitted Fourier tail is measured separately.
+    from itertools import combinations
+    t=np.r_[[0.]*5,cfg["knots"],[1.]*5]
+    m=len(cfg["knots"])-2
+    def blossom(v):
+        return sum(np.prod(np.where(np.isin(np.arange(5),a),v,1.-v))
+            for a in combinations(range(5),2))/20
+    u=np.array([blossom(t[j+1:j+6]) for j in range(m+6)])
+    d=np.array([blossom(1.-t[j+1:j+6]) for j in range(m+6)])
+    assert abs(u[2]-t[6]*t[7]/20)<1.e-14
+    assert abs(d[-3]-(1.-t[-7])*(1.-t[-8])/20)<1.e-14
+    x=np.linspace(0,1,1001)
+    B=BSpline(t,np.eye(m+6),5)(x)
+    assert max(abs(B@u-x*x*(1-x)**3/2))<5.e-16
+    assert max(abs(B@d-(1-x)**2*x**3/2))<5.e-16
+    phi=np.pi*np.arange(1024)/1024
+    nf=cfg["modes"]+1
+    P=np.outer(phi,2*np.arange(nf)+1)
+    h=len(cfg["arclength_modes"])
+    L=cfg["length"];k0=cfg["start_K"]
+    output=rows.copy()
+    for j,line in enumerate(output):
+        c=dict(cfg,arclength_modes=line[:h])
+        a,rho,_,_=waist(c,0.,phi)
+        O=np.stack([np.cos(a),np.sin(a)])*rho
+        coeff=np.stack([np.cos(P).T@O[0],np.sin(P).T@O[1]])*(2./len(phi))
+        tail=max(abs(np.cos(P)@coeff[0]-O[0]).max(),abs(np.sin(P)@coeff[1]-O[1]).max())
+        if j<=len(rows)//2:
+            log("PHYSICAL_TAIL",node=j,angular=float(tail),position=float(tail*abs(k0)*L**2*.01728))
+        z=line[h+3:].reshape(3,-1)[:,:m*nf].reshape(3,m,nf)
+        z[:2]-=k0*L**2*u[None,3:-3,None]*coeff[:,None,:]
+        l=np.exp(line[h+1])
+        assert line[h+2]==0.
+        z[2,:,:2]-=L**2*d[3:-3,None]*np.r_[(l+K/l)/2,(l-K/l)/2][None,:]
+    return output
+
 class Ladder:
     def __init__(self,cfg,y,phi):
         self.cfg=cfg
@@ -589,7 +633,7 @@ class Ladder:
             W=np.stack([w,w.copy(),w*(-1.)**np.arange(1,h+1)])
             W[1,::2]=0.
             W[1,1::2]+=x[2*h:3*h-1:2]
-            f=material_series(np.column_stack([W,Y]))
+            f=material_series(localized(self.cfg,np.column_stack([W,Y]),K))
         ctr=f(0.)
         base=np.array(self.cfg["arclength_modes"])
         norm=np.asarray(q.C.power(2).sum(axis=0)).ravel()
@@ -762,7 +806,7 @@ def main():
         def save(z,path):
             tmp=out/"temp"
             with tmp.open("wb") as h:
-                np.savez_compressed(h,K=np.exp(z[0]),ladder=True,raw=z,rows=o.fields(z),stage=j)
+                np.savez_compressed(h,K=np.exp(z[0]),ladder=True,short=True,raw=z,rows=o.fields(z),stage=j)
             tmp.replace(out/path)
             return hashlib.sha256((out/path).read_bytes()).hexdigest()
         def checkpoint(z,it):
