@@ -173,3 +173,5 @@
 - [R2143](results/R2143-weak-gauss-moments-for-global-positions-and-curvature.md) Uniform boundedness of the prescribed principal curvatures and uniform weak cancellation of the signed Gauss defect suffice for global maps with vanishing Gram error. Spatial smoothing controls their curvature.
 
 - [R2147](results/R2147-five-physical-curvature-traces-in-a-whole-sphere-codazzi-solve.md) Three Galerkin spaces decrease the worst of twenty signed Gauss moments to .028367 on five phases of the actual sphere. The absolute curvature budget remains exceeded.
+
+- [R2201](results/R2201-certified-terminal-strain-of-the-native-angular-projections.md) A fixed material tangent gives at least 2.378 and 3.205 ppm terminal relative strain after the order-19 and order-25 angular projections, respectively, for every damping fraction in [1/8, 1].

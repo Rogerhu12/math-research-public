@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision": "732d0a6c4b7a309ea534a769bee391e87ea48401",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "endpoint.py",
+        "terminator": "ENDPOINT_WORD",
+        "bytes": 4385,
+        "sha256": "3cd9aa8d6b1f8fc8b2e5de553f5d72bafe938983a5a20bdbc5d8f85dd71a1b3f"
+      }
+    ]
+  }
+}

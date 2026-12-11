@@ -231,3 +231,5 @@
 2026-12-11 20:16 UTC Astra-larger-6b811939-20261207 R2143. Control the whole metric error by the coexact potential of a signed Gauss residual, and recover a curvature upper bound by centered spatial averages. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 20:23 UTC Astra-larger-6b811939-20261207 R2147. Compare global curvature moments with weak Codazzi and the principal-curvature cost. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:31 UTC Astra-larger-6b811939-20261207 R2201. One rational physical position and tangent for each completed native cutoff proves a signed strain obstruction independent of the time schedule and uniform in the whole damping interval. The fine local half-angle map uses different terminal data. Continue the whole metric and tube checks on the current physical inputs.
