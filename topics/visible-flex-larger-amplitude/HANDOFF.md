@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a9bd7b35055fe728eb426be3d64750882e95bb4a
+Latest README comparison: f94187fb3f7c2c4e8d90581e9503741ad54782cc
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -43,3 +43,5 @@ Latest README comparison: a9bd7b35055fe728eb426be3d64750882e95bb4a
 [R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) At the last phase the fixed images force more than .0339063 ppm error under arbitrary similarity and mirror-arc-preserving registration at the fixed initial metric.
 
 [R1992](results/R1992-the-affine-balanced-direction-fails-at-the-waist-and-admits-an-exact-collar-correction.md) The true balanced waist excludes the affine conjugate direction at every interior phase. An arbitrarily small angular C¹ direction correction restores an exact fixed-metric waist collar.
+
+[R2130](results/R2130-whole-time-polynomial-refinement-at-the-unchanged-initial-metric.md) With the same initial map and metric, three continuous position reconstructions give independent peaks .5660643, .2096763 and .1305493 ppm. A time-polynomial estimate is available on the fixed material grid.

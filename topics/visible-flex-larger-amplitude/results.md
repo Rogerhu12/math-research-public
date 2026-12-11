@@ -145,3 +145,5 @@
 - [R2127](results/R2127-two-mirror-arc-lengths-obstruct-refinement-of-the-unchanged-images.md) At the last phase the fixed images force more than .0339063 ppm error under arbitrary similarity and mirror-arc-preserving registration at the fixed initial metric.
 
 - [R1992](results/R1992-the-affine-balanced-direction-fails-at-the-waist-and-admits-an-exact-collar-correction.md) The true balanced waist excludes the affine conjugate direction at every interior phase. An arbitrarily small angular C¹ direction correction restores an exact fixed-metric waist collar.
+
+- [R2130](results/R2130-whole-time-polynomial-refinement-at-the-unchanged-initial-metric.md) With the same initial map and metric, three continuous position reconstructions give independent peaks .5660643, .2096763 and .1305493 ppm. A time-polynomial estimate is available on the fixed material grid.
