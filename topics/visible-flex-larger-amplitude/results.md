@@ -205,3 +205,5 @@
 - [R1954](results/R1954-first-contact-on-the-balanced-disk-with-a-shallow-rim-slope.md) uses the full off-diagonal Codazzi term at first contact. A barrier from 3.000 at the rim to 3.014 on the whole disk has inward derivative ratio .56. Only a rim first contact remains possible.
 
 - [R1868](results/R1868-the-physical-polar-rim-excludes-first-contact-with-the-3-000-curvature-wall.md) excludes boundary first contact at curvature $3.000$ for the wall slope $.56$ and encloses both Codazzi signs at seven levels.
+
+- [R1943](results/R1943-harmonic-measure-and-a-registered-single-scalar-on-the-static-shoulder.md) characterizes the required circle action by a single harmonic-measure density, with both true material clocks automatic in the exact case. Both full numerical registrations lost orientation and failed the three metric and tube checks.

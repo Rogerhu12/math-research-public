@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 526223c4fc3a79869bec3dd8f813a9ed982799cb
+Latest README comparison: e976d47eec48fbdec01dfb59a59e5ab3c78a71f1
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -47,3 +47,5 @@ Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full 
 [R1954](results/R1954-first-contact-on-the-balanced-disk-with-a-shallow-rim-slope.md) uses the full off-diagonal Codazzi term at first contact. A barrier from 3.000 at the rim to 3.014 on the whole disk has inward derivative ratio .56. Only a rim first contact remains possible.
 
 [R1868](results/R1868-the-physical-polar-rim-excludes-first-contact-with-the-3-000-curvature-wall.md) excludes boundary first contact at curvature $3.000$ for the wall slope $.56$ and encloses both Codazzi signs at seven levels.
+
+[R1943](results/R1943-harmonic-measure-and-a-registered-single-scalar-on-the-static-shoulder.md) characterizes the required circle action by a single harmonic-measure density, with both true material clocks automatic in the exact case. Both full numerical registrations lost orientation and failed the three metric and tube checks.
