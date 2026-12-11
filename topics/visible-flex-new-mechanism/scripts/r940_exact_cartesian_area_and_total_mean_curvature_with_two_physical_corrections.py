@@ -69,8 +69,14 @@ class Integrals:
         d=np.linalg.det(J[:,[i,j]])
         if abs(d)<1.e-8:raise ValueError("global physical correction has deficient rank")
         B=np.eye(len(h))[:,[i,j]]
-        self.B=B@np.linalg.inv(J@B);self.axes=[int(i),int(j)]
-        p.log("GLOBAL_CARTESIAN_RANK",axes=self.axes,determinant=float(d),values=val.tolist())
+        self.axes=[int(i),int(j)]
+        if self.cfg.get("correction_basis")=="distributed":
+            Q=J[:,3:]
+            self.B=np.vstack([np.zeros((3,2)),Q.T@np.linalg.inv(Q@Q.T)])
+        else:self.B=B@np.linalg.inv(J@B)
+        p.log("GLOBAL_CARTESIAN_RANK",axes=self.axes,determinant=float(d),values=val.tolist(),
+            singular=np.linalg.svd(J[:,3:],compute_uv=False).tolist(),
+            basis_norm=np.linalg.norm(self.B,axis=0).tolist(),basis=self.cfg.get("correction_basis","two coefficients"))
         return self.B
     def correct(self,h,t,target,start=None,tol=3.e-13):
         B=self.B;q=np.zeros(2) if start is None else start.copy()
@@ -118,22 +124,38 @@ def main():
     cfg.update(cfg["schedule"][-1])
     f=regular.joined.Joined(cfg,[0.,1.],seed);x=f.pack(X);Y=f.expanded(x)
     report={}
-    for i in [0,1]:
+    for i in ([] if cfg.get("skip_block_audit") else [0,1]):
         local=f.maps[i]@Y
         audit=block_audit(f.obj[i],local)
         p.log("CARTESIAN_BLOCK_DERIVATIVE",t=float(i),audit=audit)
         report["derivative_"+str(i)]=audit
+        (out/"block-derivatives.json").write_text(json.dumps(report))
     o=Integrals(cfg,seed);k=f.k;d=f.d;np_=f.obj[0].p
     h=np.stack([Y[k:k+np_],Y[k+d:k+d+np_]])
     o.prepare(h[0]);values=np.stack([o.value(v,t) for t,v in zip([0.,1.],h)])
     target=values.mean(axis=0)
+    p.log("CARTESIAN_GLOBAL_TARGET",target=target.tolist(),old_values=values.tolist())
+    np.savez_compressed(out/"cartesian-global-start.npz",X=X,seed=seed,B=o.B,axes=np.array(o.axes),target=target)
     fine=Integrals(cfg,seed,24,128)
     rng=np.random.default_rng(9);dh=rng.normal(size=np_);dh[:3]=0;dh/=np.linalg.norm(dh)
     dv=np.array([.11,-.08])
     rows=[];actual=[]
     for t in np.arange(9)/8:
         raw=(1-t)*h[0]+t*h[1]
-        z,q,J,M,r=o.correct(raw,t,target)
+        v0,J0=o.value(raw,t,True);ad=J0@dh;baseline_fd=[]
+        for e in [1.e-4,1.e-5,1.e-6]:
+            diff=(o.value(raw+e*dh,t)-o.value(raw-e*dh,t))/(2*e)
+            baseline_fd.append(float(np.linalg.norm(diff-ad)/np.linalg.norm(ad)))
+        p.log("CARTESIAN_INTEGRAL_DERIVATIVE",t=float(t),relative=baseline_fd)
+        q=None
+        try:
+            for fraction in np.linspace(0,1,13)[1:]:
+                z,q,J,M,r=o.correct(raw,t,v0+fraction*(target-v0),q)
+        except ValueError as e:
+            p.log("CARTESIAN_ROOT_FAILURE",t=float(t),error=str(e),fraction=float(fraction),
+                previous=q.tolist() if q is not None else None)
+            rows.append(dict(t=float(t),failure=str(e),fraction=float(fraction)))
+            continue
         dz=dh+o.B@np.linalg.solve(M,dv-J@dh)
         fd=[]
         for e in [1.e-4,3.e-5,1.e-5]:
@@ -151,9 +173,10 @@ def main():
             integral_derivative=fixed,variation_quadrature_coarse=np.max(abs(J0[:,3:]-V0[:,3:]),axis=1).tolist(),
             variation_quadrature_fine=np.max(abs(Jf[:,3:]-Vf[:,3:]),axis=1).tolist())
         rows.append(row);actual.append(z);p.log("CARTESIAN_GLOBAL_PHASE",**row)
+        (out/"cartesian-phases.json").write_text(json.dumps(rows))
     file=out/"cartesian-global-fields.npz"
     np.savez_compressed(file,X=X,seed=seed,B=o.B,axes=np.array(o.axes),target=target,
-        physical=np.stack(actual),times=np.arange(9)/8)
+        physical=np.stack(actual) if actual else np.empty((0,np_)),times=np.array([row["t"] for row in rows if "failure" not in row]))
     report.update(target=target.tolist(),old_values=values.tolist(),axes=o.axes,rows=rows,
         sha=hashlib.sha256(file.read_bytes()).hexdigest())
     (out/"cartesian-global.json").write_text(json.dumps(report))
