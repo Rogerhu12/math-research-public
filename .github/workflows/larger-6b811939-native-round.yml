@@ -1,0 +1,195 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-404]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-404
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-free-coupled-shoulder.yml","50986cc389fe25fcab268ed006097e5678e6bb7c","f1ae0c0be079ad6add4d6c6793d6ace725ef429d","Enclose the full relative operator on the degree twelve normal tube state"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","7700b1230452bd2f13913385a4c4e20f37756ef8","8532249b8935b65775f7d53e3f68f28f91af94a6","Test divergence-free calibrations across the full unconstrained filling domain"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          git('fetch','--depth=1','--quiet','--filter=blob:none','origin','refs/heads/larger-6b811939-native-404')
+          local_path=topic+'scripts/current-tt-launch.yml'
+          local_data[git('rev-parse','FETCH_HEAD:'+local_path)]=git('show','FETCH_HEAD:'+local_path)+'\n'
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1985,"message":"Bound the whole area by simultaneous position and normal fluxes","entry":"[R1985](results/R1985-a-simultaneous-boundary-flux-bound-using-the-positions-and-normals-at-all-phases.md) A skew matrix built from commonly labelled boundaries at any number of times bounds the area by a nuclear norm. The four numerical tests reach 41 times and compare to the single-offset test.","log":"Commonly labelled positions and normals yield a simultaneous Stokes inequality on arbitrary fillings and a measured 41-time test on the eight openings.","files":[{"path":"results/R1985-a-simultaneous-boundary-flux-bound-using-the-positions-and-normals-at-all-phases.md","body":"# R1985 A simultaneous boundary flux bound using the positions and normals at all phases\n\nLet one material face with common metric have realizations $F_i$ at any finite number of times. Write $N_i$ for outer normals, $A$ for its area, $H_i$ for the integrals of the curvature sum on it and r for a common lower bound on reach. Form the column $X$ by stacking $F_i,rN_i$ and use only the oriented material boundary to compute\n$$\n B=\\oint X\\,dX^\\top .\n$$\nThe matrix is skew. Choose arbitrary two-column matrices $U_i$ with rows $(a_{ij},b_{ij})$, put $U=\\operatorname{diag}(U_i\\otimes I_3)$ and normalize $\\sum_{ij}(a_{ij}^2+b_{ij}^2)=1$. Then\n$$\n A\\ge\\tfrac12\\|UBU^\\top\\|_*\n       -r\\sum_{i,j}a_{ij}b_{ij}H_i,                                      \\tag{1}\n$$\nwhere the norm sums all singular values. The position-only case needs no reach assumption or integrated curvature input.\n\nIndeed use $Y=UX$ and an oriented orthonormal frame of the same material metric for every realization. With $J$ the standard skew matrix having $J_{12}=1$, Stokes gives $UBU^\\top=\\int DY\\,J\\,DY^\\top$. The sum of singular values of the integrand is twice the parallelogram area of the two columns of $DY$, bounded by their sum of squares. In a block with coefficients a,b half this sum is\n$$\n a^2+abr(\\kappa_1+\\kappa_2)+\\tfrac12b^2r^2(\\kappa_1^2+\\kappa_2^2)\n \\le a^2+b^2+abr(\\kappa_1+\\kappa_2).\n$$\nThis proves (1). In particular the off-diagonal entries use common **labels** on the edge curves. The free faces need no preassigned interior positions.\n\nFor one phase a separate test uses $Y=F+tN$, $|t|\\le r$. Integrate the actual Jacobian to obtain\n$$\n A\\ge\\tfrac12\\left\\|\\oint Y\\,dY^\\top\\right\\|_*\n            -tH-t^2\\int K_G .\n$$\nOn the eight openings of R1925 the belt is flat and Gauss-Bonnet gives the average curvature integral $\\pi/2$ by summing over the whole sphere. No symmetry of the filled sectors is needed. Their oriented boundary data are related by fixed rigid motions with a possible common sign on the contour. Thus both tests work with averaged A and averaged H. To convert to whole-sphere quantities use\n$$\n \\mathcal A=8A+8dw,\\qquad H_i=(\\mathcal H_i-16wS_i/c_i)/8 ,\n$$\nby the four unit cylinders of the ideal belt, $S_i=\\arccos(-k_i^2)/2$ and $c_i=(1+k_i^2)^{-1/2}$.\n\n## Ideal boundary measurements\n\nRun 48791115528, job 150004123163, used the whole outer belt arc $X=0$ to d at $Y_{\\rm belt}=w$ and the two length-6.14 arm arcs between its ends and the pole. The data are the ideal R1925 profiles. At zero we also tried the rounded R1961 centre parameter as an input. Set $r=.996$ and provisionally $\\mathcal H_i=114.20490$. The resulting whole-area lower tests are numerical measurements.\n\n| Central flat | Phases | Positions | Positions and normals | Best individual offset |\n| ---: | ---: | ---: | ---: | ---: |\n| .42 | 3 | 192.2554 | 193.5026 | 198.1680 |\n| .3011946267 | 3 | 191.8396 | 193.1421 | 196.6967 |\n| .3011946267 | 11 | 194.5038 | 195.2288 | 202.2999 |\n| .3011946267 | 41 | 194.5576 | 195.2349 | 202.2999 |\n\nThe three phases are $0,\\pm .67$. The eleven add both signs of $.31,.47,.61,.645$. For 41 use both signs of $.03,.06,.09,.12,.16,.21,.26,.31,.36,.41,.46,.51,.56,.61,.626,.635,.645,.655,.665,.67$ and zero. Each quadrature splits at the union of true turn endpoints. Orders 10 and 18 differed by less than $4\\cdot10^{-14}$ entrywise in B. The two searches in (1) used one position coefficient per time or a full two-by-two matrix, with up to 300 L-BFGS iterations. They took 4, 4, 24, 98 steps and 23, 20, 113, 300 steps respectively. The last reached its cap. The individual offset uses 81 equally spaced t values. The best for the larger grids occurred at $|k|=.31,t=-.996$. These are tested bounds, with no claim of optimality or verified rounding. All stay below $204.93092$, allowing further changes to the end interiors under this test.\n\nArtifact 16526105511 contains `flux.json` with SHA256 `db52e14cc4a08fa47c9f41847d66e8f4ace5dbca62eddaf7de6392e4b51f63cc` and all four numerical B matrices. The [manifest](../notes/r1985-133.json) restores the sources with the R1839 loader.\n"},{"path":"notes/r1985-133.json","body":"{\n  \"source\": {\n    \"revision\": \"8867d45042a83608c80fa3ebee1a397344cd73e7\",\n    \"workflow\": \".github/workflows/larger-6b811939-spatial-four-fans-1661.yml\",\n    \"files\": [\n      {\n        \"name\": \"double_turn.py\",\n        \"terminator\": \"DOUBLE_TURN\",\n        \"bytes\": 8264,\n        \"sha256\": \"b7f437b1411169ef793235e8af00e19c57325a45939af7642ea7a391ff7c43a0\"\n      },\n      {\n        \"name\": \"prescribed.py\",\n        \"terminator\": \"PRESCRIBED\",\n        \"bytes\": 4785,\n        \"sha256\": \"e8c5c5861f872e8c41e35f6aa655c061e6222d00a7cc164933fe96b7bdeb08e4\"\n      },\n      {\n        \"name\": \"flux.py\",\n        \"terminator\": \"FLUX\",\n        \"bytes\": 4596,\n        \"sha256\": \"ef86cf39ba5a714999dd3f3d62faebfea28b39e7b437651533c6da454c389be7\"\n      }\n    ]\n  }\n}\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
