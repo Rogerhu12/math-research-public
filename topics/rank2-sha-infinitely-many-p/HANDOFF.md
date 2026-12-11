@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ee4ac3f7379306a12cdb92b42eaec57b59e25838
+最近读过的提交：398d86537dd9c8e95fbaa656390ca1b17f00bc9d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2043：The physical mixed theta is entirely dihedral cuspidal and its first norm shell gives the horizontal exponent
-
-完整旧环面在九十维真一元空间中无重数，物理 S 与 C 角色正交。原 mixed theta 完全落于二面体尖点分量，水平系数的精确衰减指数等于真实首非零范壳除以270。[完整证明](results/R2043-the-physical-mixed-theta-is-entirely-dihedral-cuspidal-and-its-first-norm-shell-gives-the-horizontal-exponent.md)。
 
 ### R2044：Transcendence of the original wild companion quotient over all group elements and the energy of its integral differences
 
@@ -53,3 +49,7 @@
 ### R2051：The directed norm-one product and independence from any fixed list of algebraic units
 
 用同一整数旧表构造 $Q_s=\prod_{Na+Nb=s,ab\ne0} b^{w(a,b;\pi)}$，有 $NQ_s=1$ 且 $Q_s^2=Z_s^{12}$ 于所选剩余域，列出各分裂素位的实际模形式系数。固定任意有限非扭代数数表，借紧 Poincaré 提升的满 Heisenberg 交换子与常数 Kummer 独立性，可迫 $Z_s,Z_s^*$ 都为 $p$ 次幂而候选及所有共轭无一为之。反向可迫常数全是 $p^h$ 次幂、真实 $H_s$ 为单位，若该主部有限则真表读数的阶有无界 $p$ 部分。[完整证明](results/R2051-the-directed-norm-one-product-and-independence-from-any-fixed-list-of-algebraic-units.md)。
+
+### R2052：An integral Rankin–Cohen form returning the original divided digit at the supersingular CM point
+
+构造真正整的权 7p+2 Rankin–Cohen 模形式，全部 Fourier 展开仅用固定权七 CM 形式、Euler 差及五个 p-单位原函数。除六次 Hasse 后在原超奇异 CM 整局部环正则，取值估值精确等于 v_p(u_(p+1)(C))−1；其未除 Hasse 的截面在完整超奇异除子上另有无条件非零点。[完整证明](results/R2052-an-integral-rankin-cohen-form-returning-the-original-divided-digit-at-the-supersingular-cm-point.md)。
