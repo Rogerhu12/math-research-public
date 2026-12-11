@@ -429,3 +429,5 @@
 - [R2061](results/R2061-chains-of-independently-bending-cells-attached-to-all-eight-openings.md) Independent rectangular cells of both curvature signs connect in series to the true network via full negative collars and common positive-width plate strips. Quadratic turn onset keeps both derivatives continuous.
 
 - [R2090](results/R2090-joint-initial-form-elimination-and-the-signed-time-defect.md) Joint fits at 15, 22 and 16 time nodes attain sampled end errors of 4.334, 3.054 and 1.065 ppm or less. Between nodes the first film peaks at 69.08 ppm.
+
+- [R2065](results/R2065-two-active-faces-at-every-high-corner-with-a-negative-connection.md) A uniform spherical sector survives at each of eight moving high vertices. Two actuated faces with common first form retain all but an arbitrarily small part of its curvature integral and connect by true negative collars and a common strip.

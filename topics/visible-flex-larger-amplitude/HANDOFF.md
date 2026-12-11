@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e7cddd9995fba3ddbdb0754e9592b5654e09ecd7
+Latest README comparison: 76e07a632aaac6ddef65f4c878476b3a5674733b
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -51,3 +51,5 @@ Latest README comparison: e7cddd9995fba3ddbdb0754e9592b5654e09ecd7
 [R2061](results/R2061-chains-of-independently-bending-cells-attached-to-all-eight-openings.md) Independent rectangular cells of both curvature signs connect in series to the true network via full negative collars and common positive-width plate strips. Quadratic turn onset keeps both derivatives continuous.
 
 [R2090](results/R2090-joint-initial-form-elimination-and-the-signed-time-defect.md) Joint fits at 15, 22 and 16 time nodes attain sampled end errors of 4.334, 3.054 and 1.065 ppm or less. Between nodes the first film peaks at 69.08 ppm.
+
+[R2065](results/R2065-two-active-faces-at-every-high-corner-with-a-negative-connection.md) A uniform spherical sector survives at each of eight moving high vertices. Two actuated faces with common first form retain all but an arbitrarily small part of its curvature integral and connect by true negative collars and a common strip.
