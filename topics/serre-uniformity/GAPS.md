@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-divided-powers-beyond-the-coefficient-prime-and-the-endpoint-dispersion-of-true-poles**](results/R2119-divided-powers-beyond-the-coefficient-prime-and-the-endpoint-dispersion-of-true-poles.md) 已证明。双零分支在真极点用阶乘归一化与同色多项式插值，把泰勒秩推进到可比 p² 的阶。每个射影向量的总权重 ≪ H/min(p²,(pH/log p)^{2/5})，给出无指数损失的 H≫p^{7/3}log p。H≥p⁴log p 时所需向量占整个射影平面的正比例。
+
+向量族可能覆盖整个射影平面。单向量界尚未排除全部真极点。
+
 [**R2119-disjoint-rational-supports-of-dyadic-class-characters-with-a-growing-splitting-range**](results/R2119-disjoint-rational-supports-of-dyadic-class-characters-with-a-growing-splitting-range.md) 已证明。对每个 h≥6 得次数 ≤6·4^h 的可解闭包基域，原 K 给非平凡普通二次类域。不同 h 能探测到各自类特征的有理素数集合逐对不交，非极点必有 v₂(a_q)=h 和 q≥4^{h−1}p²，真极点必有 v₂(q+1)=h。全部层可用同一二次改基删任意有限素集。
 
 扩大分裂范围时基域也变大，尚需与这些域的类群生成上界比较。

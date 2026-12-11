@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-divided-powers-beyond-the-coefficient-prime-and-the-endpoint-dispersion-of-true-poles**](results/R2119-divided-powers-beyond-the-coefficient-prime-and-the-endpoint-dispersion-of-true-poles.md) 已证明。双零分支在真极点用阶乘归一化与同色多项式插值，把泰勒秩推进到可比 p² 的阶。每个射影向量的总权重 ≪ H/min(p²,(pH/log p)^{2/5})，给出无指数损失的 H≫p^{7/3}log p。H≥p⁴log p 时所需向量占整个射影平面的正比例。
+
 - [**R2119-disjoint-rational-supports-of-dyadic-class-characters-with-a-growing-splitting-range**](results/R2119-disjoint-rational-supports-of-dyadic-class-characters-with-a-growing-splitting-range.md) 已证明。对每个 h≥6 得次数 ≤6·4^h 的可解闭包基域，原 K 给非平凡普通二次类域。不同 h 能探测到各自类特征的有理素数集合逐对不交，非极点必有 v₂(a_q)=h 和 q≥4^{h−1}p²，真极点必有 v₂(q+1)=h。全部层可用同一二次改基删任意有限素集。
 
 - [**R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings**](results/R2119-five-residue-classes-in-the-pell-sequence-for-the-aligned-integral-three-and-four-markings.md) 已证明。整 J、三个符号 K=D=K₃ 且模四在非分裂正规化子内时，Pell 指数模 26165522663340060 只余 0、1、−1、−2、−3，各行又强制 p 惰于相应的五个 CM 域之一。故 p≥167 在五域全分裂时排除此支，三不分歧只需后四域。
