@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：c7483455d7e40d7d65127af29c1b687af78313a7。
+最近读规：085a0f8b2ff90bd42793af20ed8843b9cfa00777。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -50,3 +50,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 真实径向度量变化对整条空间圈的稠密性](results/R634-density-of-physical-radial-controls-on-a-whole-spatial-circle.md)，末圈一条显式平面曲线满足横截和分离条件时，全部光滑保速空间变化均能在微分层面由径向控制逼近。
 
 - **已证明** [R634 同一对真实正肩的全部空间圈与接盘余量同时稠密](results/R634-one-pair-of-real-radial-controls-with-dense-spatial-and-angular-differentials.md)，原双根度量及两终端球冠固定，一个真实基点的径向控制微分既能逼近全部光滑保速空间变化，也能同时逼近两端的完整高度与完整转角失配变化。
+
+- **已证明** [R634 光滑正肩的全角微分稠密性](results/R634-smooth-positive-collars-with-the-same-full-differential-density.md)，在原正领与终端球冠两端逐阶接度量，保持全部空间圈和两接缝的光滑稠密性。可在任意短的终端开段内只调单个径向函数。
