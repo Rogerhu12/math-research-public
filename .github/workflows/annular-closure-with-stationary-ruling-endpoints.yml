@@ -1,0 +1,37 @@
+name: Close the rolling annulus with all nine generators fixed throughout time
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-continuous-return-at-material-stationary-ends-of-the-turns.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_nine_frozen_ruling_directions_and_stationary_endpoints_of_the_actual_rolling_return.cjs
+            /topics/visible-flex-new-mechanism/computations/20261211-continuous-return-at-material-stationary-ends-of-the-turns.json
+            /topics/visible-flex-new-mechanism/scripts/r940_four_midpoint_conditions_and_the_whole_moving_jet_of_the_one_free_lid.cjs
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_actual_flat_material_strip_around_the_scaled_moving_roll_by_changing_rulings.cjs
+      - name: Interval correction on nine curvature amplitudes alone
+        run: node 'topics/visible-flex-new-mechanism/scripts/r940_nine_frozen_ruling_directions_and_stationary_endpoints_of_the_actual_rolling_return.cjs' 'topics/visible-flex-new-mechanism/computations/20261211-continuous-return-at-material-stationary-ends-of-the-turns.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: all-time-fixed-return-knots-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
