@@ -147,3 +147,5 @@
 - [R1923](results/R1923-three-two-jet-developments-on-the-long-crossing-saddle-sphere.md) Three complete physical words checked the yawed hard ports and both free shoulders. All failed the complete metric or initial curvature and tube requirements.
 
 - [R1873](results/R1873-the-common-area-tower-has-an-intrinsic-length-distortion-above-fifteen-percent.md) bounds an actual marked path in the R1865 common-area sphere by 7.67 against the terminal chord 8.885, forcing a length ratio above 1.15 under every free registration. A separate short-interval estimate excludes ratios through 1.001 on a larger class of initial geodesics.
+
+- [R1898](results/R1898-a-variable-interior-curvature-bound-for-the-whole-balanced-disk.md) proves on the whole balanced polar metric that a true rim curvature bound 2.914 gives a whole-disk bound 3.014 and graph reach above .33134. The variable ceiling was certified in two charts through the pole. The rim hypothesis remains open.
