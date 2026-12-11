@@ -30,9 +30,9 @@
 
 ## C exact jet extension
 
-[第五球真实末场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球新帽的两条宽带比较)保初径<2.065，材幅余>.00252292，去标见证>.30944491。第一关联盘步独网谱差.616681717、焦1.05265747、普通足1.05193811，精查柱圈暴露足超额≤.000006400。两条宽带的线性提议均为零；[保初凸包的二坐标整帽带](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#从镜像弦保留的切向量到有两个材料坐标的卷曲带)改变高度叶横向切长。
+[第五球真实末场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球新帽的两条宽带比较)保初径<2.065，材幅余>.00252292，去标见证>.30944491。第一关联盘步独网谱差.616681717、焦1.05265747、普通足1.05193811，精查柱圈暴露足超额≤.000006400。两宽带的线性提议为零。[两坐标全帽改形](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一完整第五球上母线方向可变的二坐标改形)保硬腰及初凸包。
 
-[双坡Hu的全部支撑法向](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-common-lower-support-surface-for-the-initial-positive-definite-material)来自初正定材区或真腰。精确共g且管≥.27时，正帽最低高>.073845；腰投影内外滚心横径≥.7时心高>.4156。[九足实际补帽](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#material-patches-with-prescribed-central-metric-and-principal-curvatures)独网谱差2.73951→2.48736，焦比4.07881→4.21751，末两签.757411/1.060408。上一完整物的最高正签.762098；仍须.810777和全帽同g、整管。
+[双坡Hu的真支持通量](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-fixed-distribution-of-positive-gaussian-curvature-gives-a-support-flux-test)约束初正定材料，闭帽最低高>.073845。5386395胞证K≥4的正定Gauss量<.003607446；强迫法面.14时支持曲率迹≥.17763601371342。[整帽竖剪](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-complete-vertical-shear-and-the-material-curvature-horizontal-correction)第三真步正/反签.763192/1.062268，谱差2.69067、焦3.73080、最低.070602；第一步最低.081360。所需正签.810777及全帽同g、整管待补。
 
 ## D cap　Bour 环面的共同度量
 
