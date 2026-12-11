@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=e833bced25589536e8c982048e9b77e48b8418b6
+          baseline=2d92eade87c434039947d23e301a40ac92336dea
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Measure simultaneous Stokes flux on the unfilled sectors
+      - name: Calibrate free faces by divergence-free fields at four parallel radii
         shell: bash
         run: |
           set -euo pipefail
@@ -480,21 +480,86 @@ jobs:
                   zs.append(d)
                   json.dump(zs,open('flux.json','w'))
           FLUX
+          cat > slices.py <<'SLICES'
+          """One-variable divergence-free fluxes and endpoint offsets."""
+          import numpy as np,json
+          from scipy.optimize import minimize
+          from flux import datum,knots,points,Q,R,D,L,w,TARGET_A,TARGET_H
+          from numpy import pi,cos,sin,sqrt
+          def boundary(k,m,n):
+              d=datum(k,m)
+              XY=[]
+              for j,t in enumerate([D,L,L]):
+                  a=np.unique(np.clip([0.,t]+knots(k,d,j),0.,t))
+                  a=a[np.r_[True,np.diff(a)>1e-12]]
+                  s=np.concatenate([np.linspace(u,v,2 if j==0 and (u==0 or v==t) else n+1)[:-1] for u,v in zip(a,a[1:])]+[a[-1:]])
+                  B=points(k,d,j,s)[0]
+                  XY.append(B[::-1] if j==1 else B)
+              return np.vstack([a[:-1] for a in XY])
+          def axis(z):
+              a,b=z
+              return np.array([cos(a)*cos(b),sin(a)*cos(b),sin(b)])
+          def gate(P):
+              Q=np.roll(P,-1,axis=0)
+              V=Q-P
+              F=.5*np.cross(P,Q).sum(0)
+              def score(z):
+                  n=axis(z)
+                  x=P@n;y=np.roll(x,-1)
+                  l=np.minimum(x,y);r=np.maximum(x,y)
+                  a=np.argsort(l);b=np.argsort(r)
+                  # Treat extremely short projection spans by a single jump.
+                  ok=r-l>1e-8
+                  db=V[ok]/(r-l)[ok,None]
+                  s=np.r_[l[ok],r[ok],l[~ok]]
+                  j=np.argsort(s)
+                  h=np.diff(s[j])
+                  Z=V[~ok]
+                  D=np.cumsum(np.vstack((db,-db,0*Z))[j],axis=0)[:-1]
+                  step=np.cumsum(np.vstack((0*db,0*db,Z))[j],axis=0)[:-1]
+                  jump=D*h[:,None]
+                  M=np.cumsum(jump,axis=0)-.5*jump+step
+                  U=M-(M@n)[:,None]*n
+                  G=h@np.linalg.norm(U,axis=1)
+                  return -np.hypot(n@F,G)
+              return score,np.linalg.norm(F)
+          def main():
+              z=np.linspace(0,1,289,endpoint=False)
+              trial=np.stack([z*289*pi*(3-sqrt(5)),np.arcsin(z)],axis=1)
+              out=[]
+              for k in [0.,.09,.12,.15,.18,.21,.24,.27,.29,.30,.31,.32,.33,.34,.35,.36,.37,.38,.39,.40,.41,.43,.45,.47,.49,.51,.54,.57,.60,.62,.64,.655,.67]:
+                  H=TARGET_H/8-2*w*.5*np.arccos(-k*k)*sqrt(1+k*k)
+                  def full(v,r):return 8*(v+D*w-r*H-pi*.5*r*r)
+                  a=boundary(k,.42,14)
+                  final=[]
+                  for r in [-R,-.74,-.37,0.]:
+                      f,base=gate(a[:,:3]+r/R*a[:,3:])
+                      cand=trial[np.argsort([f(q) for q in trial])[:4]]
+                      opt=min([minimize(f,q,method='Nelder-Mead',options=dict(maxiter=100,xatol=2e-7,fatol=2e-9)) for q in cand],key=lambda o:o.fun)
+                      if r==-R:angles=opt.x
+                      final.append(dict(r=r,n=axis(opt.x).tolist(),simple=full(base,r),gate=full(-opt.fun,r)))
+                  fine=[]
+                  for n in [40,128,512]:
+                      b=boundary(k,.42,n)
+                      f,base=gate(b[:,:3]-b[:,3:])
+                      fine.append([n,full(base,-R),full(-f(angles),-R)])
+                  out.append(dict(k=k,terms=final,fine=fine))
+                  print('SLICE',k,fine[-1],final[0]['n'],'other',*[q['gate'] for q in final[1:]],flush=True)
+                  json.dump(out,open('slices.json','w'))
+          if __name__=='__main__':main()
+          SLICES
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u flux.py | tee flux_trace.txt
-          sha256sum double_turn.py prescribed.py flux.py flux_trace.txt flux.json flux_0.npy flux_1.npy flux_2.npy flux_3.npy
+          python -u slices.py | tee slices_trace.txt
+          sha256sum double_turn.py prescribed.py flux.py slices.py slices_trace.txt slices.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-133
+          name: spatial-meridians-134
           path: |
             ${{ runner.temp }}/double_turn.py
             ${{ runner.temp }}/prescribed.py
             ${{ runner.temp }}/flux.py
-            ${{ runner.temp }}/flux_trace.txt
-            ${{ runner.temp }}/flux.json
-            ${{ runner.temp }}/flux_0.npy
-            ${{ runner.temp }}/flux_1.npy
-            ${{ runner.temp }}/flux_2.npy
-            ${{ runner.temp }}/flux_3.npy
+            ${{ runner.temp }}/slices.py
+            ${{ runner.temp }}/slices_trace.txt
+            ${{ runner.temp }}/slices.json
