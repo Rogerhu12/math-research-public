@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1841（One rational Hurwitz series whose complex primitive residues read the usual primary groups at split and inert primes）**。同一条有理 Hurwitz 级数在两型素数的复本原径向留数极限读出原通常主部有限性。原双倍指标比同时消去插值的指数因子。[完整证明](results/R1841-one-rational-hurwitz-series-whose-complex-primitive-residues-read-the-usual-primary-groups-at-split-and-inert-primes.md)。
+
 - **R1840（The inert Euler ratio of the original Hermite integers and its primitive radial residues）**。真实惯性 Euler 比值在原 Fock 级数上的本原素数幂径向留数严格为负，给出主项和其他素数的统一误差。[完整证明](results/R1840-the-inert-euler-ratio-of-the-original-hermite-integers-and-its-primitive-radial-residues.md)。
 
 - **R1839（The common Gauss factor and the even time projection in the full inert heat return）**。同一固定标记的有限域 Gauss 和及全部提升给出原热核各角的精确特征值。取偶部同时分出平凡角的全部 Taylor 阶。[完整证明](results/R1839-the-common-gauss-factor-and-the-even-time-projection-in-the-full-inert-heat-return.md)。

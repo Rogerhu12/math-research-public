@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e6bd916c26bacd436d069e3dfbf7a7ca7159dafb
+最近读过的提交：36af3e5f13ff1eb0d382e08b8681c6ae19662e34
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1837：Actual inert auxiliary primes realizing the wild difference operators at two marked study places
-
-惰性辅助素数同时指定两标记处的相反 Frobenius 和原下层 Artin。真实 Euler 因子在整条野行实现所需差分幂。[完整证明](results/R1837-actual-inert-auxiliary-primes-realizing-the-wild-difference-operators-at-two-marked-study-places.md)。
-
 ### R1838：The global inert Frobenius primitive in the original factorial content lattice
 
 全惯性 Euler 积分回到原阶乘整格，平方返回原四次积分时无额外二项式整除损失，并有严格较大的误差半径。[完整证明](results/R1838-the-global-inert-frobenius-primitive-in-the-original-factorial-content-lattice.md)。
@@ -39,3 +35,7 @@
 ### R1840：The inert Euler ratio of the original Hermite integers and its primitive radial residues
 
 真实惯性 Euler 比值在原 Fock 级数上的本原素数幂径向留数严格为负，给出主项和其他素数的统一误差。[完整证明](results/R1840-the-inert-euler-ratio-of-the-original-hermite-integers-and-its-primitive-radial-residues.md)。
+
+### R1841：One rational Hurwitz series whose complex primitive residues read the usual primary groups at split and inert primes
+
+同一条有理 Hurwitz 级数在两型素数的复本原径向留数极限读出原通常主部有限性。原双倍指标比同时消去插值的指数因子。[完整证明](results/R1841-one-rational-hurwitz-series-whose-complex-primitive-residues-read-the-usual-primary-groups-at-split-and-inert-primes.md)。
