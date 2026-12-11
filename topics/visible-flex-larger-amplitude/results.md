@@ -325,3 +325,5 @@
 - [R1973](results/R1973-a-single-arm-label-separates-the-two-congruent-terminal-metrics.md) A spherical corner disk versus a flat straight wall excludes even 1.0026-bilipschitz identification of the congruent terminal spheres when just one actual arm label is kept. The obstruction survives smoothing and arbitrary intermediate phases.
 
 - [R1991](results/R1991-a-scalar-curvature-test-by-material-spin-transport-on-the-elliptical-shoulder.md) reduces the true elliptical shoulder to one transported curvature equation and records both physical tests.
+
+- [R1977](results/R1977-one-developed-end-already-prevents-every-thick-completion-of-the-exchanged-arms.md) One flat end rectangle and two exchanged arm arcs rule out every uniformly thick second filling even in the limit of vanishing intrinsic distortion. A null-slice proof derives the crossing straight lines directly at limiting regularity.
