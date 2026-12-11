@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1883（The primitive character determinant of the marked inverse at both study places and every fixed external place）**。原标记函数及三阶逆的最高层特征行列式满足固定比值 q³。两个研究素位的赋值由连通高斯和与各驯角色的两项 Mellin 首次数精确给出，每个固定外素位在充分高层对每一个本原特征均只保留已知的垂直因子。[完整证明](results/R1883-the-primitive-character-determinant-of-the-marked-inverse-at-both-study-places-and-every-fixed-external-place.md)。
+
 - **R1882（Independent pullbacks of every contraction and two lower bounds for its denominator）**。同一固定乘子在全部深度和任意多个互素拉回下给代数独立的原逆差分。单个逆差分的加权分母除以截断对数，上极限至少二分之一，下极限至少四分之一，固定坏位均可删去。[完整证明](results/R1882-independent-pullbacks-of-every-contraction-and-two-lower-bounds-for-its-denominator.md)。
 
 - **R1881（All starting classes and all ideal summands with two observed residual directions）**。各起点格及全部右理想（含非主和一切终点类）都按真实质量合并，只记录固定两条模 r 方向的像。借 Spin 双陪集统一终点和短射影提升，Norm 𝔡≤r^(31/8) 内的列在最终格向量求和后仍有 ≫r^(1/2−ε) 秩。[完整证明](results/R1881-all-starting-classes-and-all-ideal-summands-with-two-observed-residual-directions.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f3ac85c1d72e3f0db8671fa6860dfb0bbf49dcf7
+最近读过的提交：abd11c6880901e410e72ac9b73ba2ccd7b4047b3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1876：A single moving conductor and the exact jump in divisibility of actual Heegner points
-
-固定两枚辅助素数后只变动一个导子，直接在原环类点群比较两层整除密度。最高层条件概率恰为一除以研究素数与原交替标量在该精度非零等价，失败时差额恰由全部三重类的阶给出。[完整证明](results/R1876-a-single-moving-conductor-and-the-exact-jump-in-divisibility-of-actual-heegner-points.md)。
 
 ### R1877：Exact contents of the marked division norm and discriminant with a common archimedean generator
 
@@ -47,3 +43,7 @@
 ### R1882：Independent pullbacks of every contraction and two lower bounds for its denominator
 
 同一固定乘子在全部深度和任意多个互素拉回下给代数独立的原逆差分。单个逆差分的加权分母除以截断对数，上极限至少二分之一，下极限至少四分之一，固定坏位均可删去。[完整证明](results/R1882-independent-pullbacks-of-every-contraction-and-two-lower-bounds-for-its-denominator.md)。
+
+### R1883：The primitive character determinant of the marked inverse at both study places and every fixed external place
+
+原标记函数及三阶逆的最高层特征行列式满足固定比值 q³。两个研究素位的赋值由连通高斯和与各驯角色的两项 Mellin 首次数精确给出，每个固定外素位在充分高层对每一个本原特征均只保留已知的垂直因子。[完整证明](results/R1883-the-primitive-character-determinant-of-the-marked-inverse-at-both-study-places-and-every-fixed-external-place.md)。
