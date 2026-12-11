@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-strict-half-power-probe-at-seven-modulo-twelve-for-any-rational-cubic-radical**](results/R2119-a-strict-half-power-probe-at-seven-modulo-twelve-for-any-rational-cubic-radical.md) 已证明。任意非立方有理数的三次分歧支撑为 R（略去 2、3）。证明存在 q≡7 mod12，q∤6R，使该数在 q 处不是立方，且 q≪(20+R)^(1/2−c)，c>0 绝对有效。用六阶扭曲的非负有理系数，在指定剩余类中保留严格指数。
+
+还要证明这个探测素数必在实际同余的 Hasse 界之外，尤其要处理 q 整除 j 但不在所选支撑的情形。 把两条二挠根式以判别式指定的符号相乘，比较四挠 Frobenius 与在 j=0 处约化的两条曲线。
+
 [**R2119-twice-the-induction-precision-for-split-traces-and-the-dyadic-tate-period**](results/R2119-twice-the-induction-precision-for-split-traces-and-the-dyadic-tate-period.md) 已证明。在 Q(√−2) 诱导深度为 s 的二处分裂基本型商上，Tate 周期的 log₂(q)/(4ord₂(q)) 与 2 同余至深度 2s。每个好素数 ℓ≡1 mod8 的迹也确定至 2s，符号由固定二次剩余符号给出。只用 2p² 层的局部型，无需 Eisenstein 同余。
 
 这些周期和迹条件来自提升本身，尚须与实际点的环域对数同时比较。另需在整与非整分支控制可变支撑。 核对整 B2 分支能否把稀疏探针素数的迹匹配集中到一个定向三次支撑上。
