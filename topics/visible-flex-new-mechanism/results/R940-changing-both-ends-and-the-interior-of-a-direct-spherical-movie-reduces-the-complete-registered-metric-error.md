@@ -33,3 +33,21 @@ The final five working peaks in chronological order are \(0,.57374022,.58744895,
 ## Reproduction
 
 Use [the direct physical and material solver](../scripts/r940_change_both_physical_spheres_and_the_interior_of_their_direct_two_integral_movie_against_one_fixed_reference.py) and its saved input. The [twelve-step run](https://github.com/Rogerhu12/math-research-public/actions/runs/48867164560) produced `changed-both-ends-and-the-actual-direct-spherical-movie`, artifact `16565748615`, ZIP SHA-256 `56dee4afb420daf6e654301e2c2fd7a67c112d205fef16a7eb128edd8cb1d9e6`. Its member `both-physical-ends-interior-and-the-complete-material-path.npz` contains all thirteen states, both angular corrections, the rotation, the true initial, terminal and middle raw vectors, and the independent prices. The old thirty-two-step endpoint and its different focal obstruction are recorded [separately](R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md).
+
+## Directed endpoint geometry, marked motion and distinct images
+
+The exact-integral realizations of the two twelve-step endpoints have reach at least **0.75221436**. Their outward reciprocal-radius stars pass both signed principal-curvature pencils and the support inequality for every angular point. The last surviving angular cells were checked on levels 384 and 768 respectively, with zero residual cells. For parallel distances throughout the open tube the two focal inequalities make the offset regular. Its support is positive, so radial projection of that offset is a degree-one local diffeomorphism. The embedded offsets are strictly ordered along each ray. This gives the complete normal tube for each endpoint.
+
+The upper bound on the actual initial diameter is \(7.52214062\). The closed enclosures for the two diameters also lie respectively in \([7.51785,7.52215]\) and \([7.38505,7.39495]\). Thus every rigid registration of the endpoint images has Hausdorff error at least \((7.51785-7.39495)/2=.06145\). The two signed volumes independently lie in \([73.275511,73.276489]\) and \([72.96521,72.97479]\). The volume is obtained by integrating \(u^{-3}/3\) on the raw radial graph and applying the parallel-volume polynomial to \(s,d,A,M\).
+
+Freeze the literal degree-eight terminal harmonic coefficients and normalize to a unit vector pointwise. Its linear part has positive determinant \(>.15864571\) in the stated basis. Joining it to the full terminal coefficients has angular determinant numerator \(>.28713713\) over all times and all angles. A path in \(GL^+(3)\) first joins the identity to the linear part. Together these maps define a smooth material isotopy with the same actual endpoint correspondence. The interior angular map fitted in the seventeen-clock comparison has its own time law. The isotopy certificate here concerns the indicated linear-part continuation.
+
+At the same endpoint the two separately optimized positive weighted point witnesses give
+\[
+ \delta_+>2.26795014,\qquad \delta_->2.72105271,\qquad .3D_0<2.25664219 .
+\]
+The 360 or fewer retained rays were normalized using directed arithmetic and evaluated in the complete physical and material fields. For each signed weighted rigid fit, interval covariance and a positive-definite quaternion bound give the displayed lower bound on the supremum over materials after the optimal rigid alignment. The estimates use the same initial diameter as the tube threshold.
+
+The first 128-window interior pass produced 44 nonfinite Steiner windows and 38 further finite windows with unresolved angular cells. Its workflow completion status does not establish an all-time tube. The endpoint proofs above use direct spatial moments and do not use the failing interior evaluation. The continuation interpolates the discriminant \(M^2-4\pi A\) directly, retains the moment coefficient uncertainties with \(|T_k|\le1\), and explicitly rejects every nonfinite time or angular bound.
+
+The [directed endpoint run](https://github.com/Rogerhu12/math-research-public/actions/runs/48871045551) saved `physical-endpoints-marks-and-volumes.json` and `literal-physical-movie-and-its-registered-ends.npz` in artifact `16567038412`, ZIP SHA-256 `4894c3ddf03c3c46cb3bbb26d810b0fe777f4e9e0349b2f4d4c5764cf4787e2c`.
