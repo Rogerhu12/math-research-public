@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：4f4d7732e691c8b63faf2539e30de62601725930。
+最近读规：8624b7d498773e8cd170251337e43ef0e07a8186。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -62,3 +62,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 半球正平行口的角周期强制完整全迹](results/R634-the-angular-period-forces-the-full-trace-on-a-hemispherical-parallel.md)，投影凸高度方程只需边界外梯度单侧界，角周期即强制全梯度吻合，连续选根与全盘半径界自动成立。
 
 - **已证明** [R634 全角接合的单侧弱不等式判别](results/R634-a-one-sided-viscosity-test-for-the-entire-projected-cap.md)，只需 Lipschitz 凸上测试行列式下界及径向单侧迹，即得真实整盘且试函数本身被迫光滑精确。
+
+- **已证明** [R634 两实际接收盘的整圈有界逆及唯一极点条件](results/R634-a-whole-angle-inverse-with-one-pole-condition-at-both-actual-height-disks.md)，自由副法向变形对整圈导数余量恰有一维核与总转角余维一，固定极高得到同构。运输切向变化后在未配合的真实口也有整圈非线性局部逆。

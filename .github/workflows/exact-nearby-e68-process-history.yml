@@ -63,4 +63,6 @@ jobs:
           print('inside topic',len(links),'digest checks',len(proven),'remainder',len(links-proven))
           for f in sorted(links-proven):print('additional',f,hashlib.sha256(f.read_bytes()).hexdigest())
           assert len(proven)>=39
+          folder=root/'notes/2026-12-06-e68bc6c3-matching-full-sides'
+          print('vertical runs retained',sum(1 for line in (folder/'vertical-runs.md').read_text().splitlines() if line.startswith('- ')))
           PY
