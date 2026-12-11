@@ -277,3 +277,5 @@
 - [R1941](results/R1941-one-transport-angle-for-the-moving-frames-of-the-counterturn.md) Matrix and quaternion bounds transfer a single short chord into constraints on a common material parallel angle. Later frame data alone exclude upright flats through .06. The R1925 arms survive the finite test.
 
 - [R1945](results/R1945-sixteen-circular-saddle-strips-in-the-thick-counterturn-and-two-free-variations.md) A two-parameter diagonal cut preserves the R1929 motion and full thickness. Near upright, sixteen genuine saddle patches have fixed metrics, area and integrated mean curvature are constant, and the full area form is registered. Eight patches recur at both terminal configurations.
+
+- [R2014](results/R2014-a-height-changing-quarter-turn-with-exchanged-hemispheres.md) 以带高差的腰圈交换两半球，给完整笛卡尔拼接与六点检验。四组最终谱误差均超过 .025。
