@@ -293,3 +293,5 @@
 - [R1971](results/R1971-two-full-developments-from-the-inward-raised-folded-shoulder.md) Developed the inward center in both coefficient words, checked both true hard mouths, and measured orientation reversal and full metric failure.
 
 - [R1975](results/R1975-the-translated-convex-dual-envelope-of-the-raised-hard-rims.md) Derived the translated one-sided convex support extension and audited both ordered cross-piece inequalities on two full sampled grids.
+
+- [R1957](results/R1957-the-balanced-diagonal-sphere-still-fails-a-thirty-part-per-million-test.md) A signed-distance Hessian mixture bound and a terminal Jacobi angular average exclude every 1.00003-bilipschitz map for the particular balanced R1953 filling, regardless of registration.

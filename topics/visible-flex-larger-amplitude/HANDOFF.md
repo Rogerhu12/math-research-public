@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f08e8591583f11c82a01b8a0389104f911d2509b
+Latest README comparison: f3cd8dad1f3e10c404ec32ad9368885b141b5447
 
 ### 当前真实闭族与缺口
 
@@ -36,3 +36,5 @@ Latest README comparison: f08e8591583f11c82a01b8a0389104f911d2509b
 [R1971](results/R1971-two-full-developments-from-the-inward-raised-folded-shoulder.md) Developed the inward center in both coefficient words, checked both true hard mouths, and measured orientation reversal and full metric failure.
 
 [R1975](results/R1975-the-translated-convex-dual-envelope-of-the-raised-hard-rims.md) Derived the translated one-sided convex support extension and audited both ordered cross-piece inequalities on two full sampled grids.
+
+[R1957](results/R1957-the-balanced-diagonal-sphere-still-fails-a-thirty-part-per-million-test.md) A signed-distance Hessian mixture bound and a terminal Jacobi angular average exclude every 1.00003-bilipschitz map for the particular balanced R1953 filling, regardless of registration.
