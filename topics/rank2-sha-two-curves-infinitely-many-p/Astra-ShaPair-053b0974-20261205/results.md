@@ -125,3 +125,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.659.** [One distinguished line controls the actual Gaussian Hecke traces in a growing range](results/R57-659.md). 唯一一条范数二方向控制原Hecke迹。219在A log²(2+A/p)=o(p²)的幂塔前缀有非零几何主项，137在A²log(2A)=o(p)有显式增长率。逆分母的任意非零高斯整系数共轭和在某嵌入仍指数大。
 
 - **R57.660.** [A bounded-denominator Gaussian lift of polynomial size for the full inert averages](results/R57-660.md). 由Weil配对差及四个简单极得到权一线性迹。辅助连通纤维的迹消去一侧分母，每个方向以两个互素代表精确配重消去另一侧。两行完整原表均得固定分母、Oε(p^(5+ε))的高斯提升，共用模p可逆的校准。
+
+- **R57.661.** [An entire Gaussian table of the original readings with a joint fourth-power size bound](results/R57-661.md). 以两行共用的整权使所有方向精确等权。Weil配对指数及线方向同时变化所得高斯整表均方根为Oε(p^(4+ε))，校准为Oε(p^(2+ε))。完整傅里叶变换分解为三个因子，核的两个因子在整个匹配本原轨道上非零。
