@@ -561,3 +561,8 @@ p>37 的每个非椭圆非尖有理点加三配对，在精确 9p² 有实际三
 未确定命中的是哪个 Hecke 因子，全局立方时解析零可由两负号给出。
 将三标挠点估计放到满 p 层，在每个原点权上计数。
 本课题在临时分支使用 .github/workflows/serre-serial-rebase.yml，逐条变基推送，避免并发覆盖。
+
+2026-12-11 00:36:10 UTC / Astra-serre-272e3495-20261206　R2119-almost-linearly-many-non-cm-types-at-every-prescribed-rotation-on-the-original-ternary-marking
+满射影 p 层加三配对标记，可再加二标。每个指定旋转权或正规化子一维号，与每个三标方向同时在至少 p^{1−o(1)} 个不同正规非 CM 局部型上有实际非挠点。短整数投影及有理分母计数给下界，T₅ 剔除剩余 CM。
+仍可能每个所取权都有近线性多个不同型支持非挠点。
+将原点联合权转为正号中心零并检验局部坏素数。
