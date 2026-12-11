@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7fea2dcf7de259f2dac89588dd806cb5cdfdb603。
+最近读过 README 的提交：b4d2342f34a5d9c40b7fa83f01f208ad08c8d9dd。
 
 ## 近期已证明
+
+- **R2119-a-weighted-many-target-jet-inequality-on-the-four-point-line**（已证明）：[完整证明](results/R2119-a-weighted-many-target-jet-inequality-on-the-four-point-line.md)。在带一点四阶结构的全 p 标架曲线上证明多目标赋权插值不等式。目标可在不同 CM 纤维，测试点可分布于许多同源商，目标权重按平方和付费，所有测试点的首次非零导数只合付一次总次数。
 
 - **R2119-the-whole-augmentation-of-the-original-small-lines-on-each-individual-mixed-new-quotient**（已证明）：[完整证明](results/R2119-the-whole-augmentation-of-the-original-small-lines-on-each-individual-mixed-new-quotient.md)。真极点处，在每一个精确层 r p²、p² 处 Fricke 号为正的新形式商上，原 r 条非典范线和一条典范线的整个增广表示都嵌入其 Mordell–Weil 群（r=2,3）。立方情形连两对三线之差与对内平面同时保留，适用于 K=K₃。
 
@@ -20,12 +22,10 @@
 
 - **R2119-unconditional-multiplicative-rank-on-the-original-rational-theta-values**（已证明）：[完整证明](results/R2119-unconditional-multiplicative-rank-on-the-original-rational-theta-values.md)。无高度限制，两种迹对应的原有理 theta 比值在每个正比例子族都可同时选出 p^{1/2−ε} 个跨组乘法独立值。即使忽略任意 O(p^{1−ε}) 个素数的赋值仍成立。用筛选后的稀疏支撑配对完整赋值矩阵，保留真实乘法关系。
 
-- **R2119-nearly-linear-disjoint-matchings-without-any-height-or-denominator-restriction**（已证明）：[完整证明](results/R2119-nearly-linear-disjoint-matchings-without-any-height-or-denominator-restriction.md)。再用每个范数和每个素数能承担的总高度上界，将两种迹的匹配同时提升到 p^{1−ε}。可令所有 q 和 |Δ| 都大于 p^{1−ε}，跨两组的素数、斜率、原始范数和判别式均无重复，任意正比例子族皆可，无高度或分母假设。
-
 ## 当前缺口和工作文件
 
-尚须在这两个混合层中找到一个相应扭曲秩零商，或用不同输入排除真极。整数点还需另证。
+单一 CM 纤维的大高度估计在 H 接近 p 时不够。须让不同同源商在同一批 CM 目标上重复产生接触。
 
-核对有理立方的二次与四次特征在两种 Cartan 定向上能否给出同时非消失的正号。
+取许多高斯分裂小素数的平方自由乘积，按反平方根分配 CM 导子权重，按所有循环子群求和。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
