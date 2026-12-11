@@ -368,3 +368,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1883](results/R1883-one-full-meridian-metric-coefficient-on-the-raised-saddle-sphere.md) constructs one raised embedded movie with the full longitudinal Gram coefficient on every shoulder meridian, two genuine isometric strips, the hard rolling inequalities and both displacements. The other two Gram fields and free curvature are open.
 
 - [R1821](results/R1821-world-two-jets-of-the-actual-whitney-shoulder-and-a-local-curvature-formulation.md) completes the same-source analytic world two-jet audit of both saved broad Whitney states, with true hard jets and independent position checks, and records the pointwise radial-graph curvature inequalities.
+
+- [R1828](results/R1828-an-exact-clamped-meridian-filling-of-the-balanced-endpoint-pair.md) certifies a uniform .3523467 reserve between each true half-meridian length and its moving pole chord, and constructs a clamped full longitudinal metric movie relative to the three true hard patches.
