@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-global-power-equation-and-a-small-polynomial-test-at-the-split-exceptional-prime-for-every-rational-division-step**](results/R2119-a-global-power-equation-and-a-small-polynomial-test-at-the-split-exceptional-prime-for-every-rational-division-step.md) 已证明。分裂异常素数的每个原 Mordell 除点满足显式 Eisenstein 域 p 次幂方程，整链只需同一组二三进修正指数。由真实极点符号另得模 p² 的范数限制。对固定修正数据，每个除点的立方横坐标模 p 都落在同一 (p−1)/6 次非零多项式的根中。
+
 - [**R2119-ordinary-class-quotients-of-dimensions-34-and-38-over-a-preselected-extension-when-fixed-non-cm-division-fails**](results/R2119-ordinary-class-quotients-of-dimensions-34-and-38-over-a-preselected-extension-when-fixed-non-cm-division-fails.md) 已证明。固定 17 或 19 的椭圆商标记不可被 p 除时，预先只依 r,p 选定一个次数为 p 的多项式量级上界的域，与原 r 射影域合成后，普通类群即便去掉 p 和所有真极仍有维数 34 或 38 的指定模 p 商。不需 p 处接触假设。
 
 - [**R2119-uniform-complete-splitting-from-division-on-the-two-fixed-non-cm-elliptic-modular-curves**](results/R2119-uniform-complete-splitting-from-division-on-the-two-fixed-non-cm-elliptic-modular-curves.md) 已证明。固定取 17、19 的 X₀(r) 非复乘椭圆曲线。若原来的增强标记在自身射影分点域上可被 p 除，除去 o(H) 的真极质量，原 r 射影域与固定曲线的 p 分点域同时完全分裂。两商都可除时这些极中 q<p⁴/16 还强迫两条曲线迹相同。
