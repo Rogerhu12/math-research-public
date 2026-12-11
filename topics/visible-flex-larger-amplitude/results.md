@@ -81,3 +81,5 @@
 - [R1837](results/R1837-the-moving-periodic-latitude-clock-has-a-complete-analytic-two-jet-on-the-same-reference-surface.md) differentiates the moving periodic inverse clock through order two, including its cyclic spline systems and moving knot origins, then verifies the exact same finite lift and material derivatives on twelve actual four-turn belt rows.
 
 - [R1854](results/R1854-continued-angular-inverse-gauss-newton-on-two-actual-spheres.md) completes 24 additional accepted steps on each of the two separate R1824 Gaussian spheres. Word 2 resumed the 17-step checkpoint. The independent E and mixed maxima remain .00687/.00897 and .01378/.01346. Control derivatives passed, while the central intermediate spatial base still uses differences.
+
+- [R1858](results/R1858-signed-endpoint-integrals-and-spatial-derivatives-of-the-actual-positions.md) independently differentiates the R1824 positions at three increments. The normalized E discrepancy against the old jet computation is near 2e-8 but the target errors remain at the scale of .005 to .008. Signed endpoint quadrature resolves both volume changes. Exact mean-curvature balance remains separate.
