@@ -1,0 +1,287 @@
+name: Enclose all three physical length corrections throughout the R2118 motion
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whole-time-three-length-calibration.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  all-time:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - name: Read the governing changes before the length proof
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/scripts/r2083
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 python-flint==0.8.0
+      - name: Enclose the time polynomials and the exact normalization
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: topics/visible-flex-larger-amplitude
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/three_lengths.py" <<'GLOBAL_LENGTH_MOMENTS'
+          """Enclose all times of the physical diagonal length normalization of R2131."""
+          import argparse
+          import hashlib
+          import importlib.util
+          import json
+          import math
+          from pathlib import Path
+          from types import SimpleNamespace
+
+          import numpy as np
+          from flint import acb, arb, arb_mat, ctx
+
+
+          def load_reader(path):
+              spec = importlib.util.spec_from_file_location("sphere_reader", path)
+              reader = importlib.util.module_from_spec(spec)
+              spec.loader.exec_module(reader)
+              return reader
+
+
+          def exact(value):
+              n, d = float(value).as_integer_ratio()
+              return arb(n) / d
+
+
+          def hull(values):
+              values = iter(values)
+              result = next(values)
+              for v in values:
+                  result = result.union(v)
+              return result
+
+
+          def poly(coeff, z):
+              v = acb(coeff[-1])
+              for c in reversed(coeff[:-1]):
+                  v = v*z+c
+              return v
+
+
+          def integral(f, a, b):
+              v = acb.integral(f, a, b, abs_tol=arb("1e-26"), rel_tol=arb("1e-23"))
+              if not v.is_finite():
+                  raise ArithmeticError("nonfinite moment integral")
+              return v.real
+
+
+          def hermite_derivative(left, right, width):
+              p, f, h = left
+              q, j, k = right
+              a1, a2 = width*f, width**2*h/2
+              delta = q-p-a1-a2
+              vel = width*j-a1-2*a2
+              acc = width**2*k-2*a2
+              return [a1, 2*a2, 3*(10*delta-4*vel+acc/2),
+                      4*(-15*delta+7*vel-acc), 5*(6*delta-3*vel+acc/2)]
+
+
+          def mirror_pairs(data, mark, weights):
+              x, y, U, V, _, seam = data
+              rx, rxx = map(exact, seam)
+              axes = (mark, 2)
+              signed = []
+              for axis in axes:
+                  pattern = (0,1,0,-1) if axis == 1 else (1,0,-1,0)
+                  signed.append([(m, pattern[m*mark%4]) for m in range(26) if pattern[m*mark%4]])
+
+              def knot(body, k):
+                  return [[[[sum((sign*exact(body[s,i,k,j,m,axis]) for m, sign in modes),
+                                  arb(0)) for j in range(3)] for axis, modes in zip(axes,signed)]
+                           for i in range(26)] for s in range(3)]
+
+              matrices = [[arb_mat(26,26),arb_mat(26,26)] for _ in range(3)]
+              for chart, (grid,body) in enumerate(((x,U),(y,V))):
+                  knots = list(map(exact,grid))
+                  left = knot(body,0)
+                  for h in range(1,len(knots)):
+                      if chart == 0 and h == len(knots)-1:
+                          right = knot(V,-1)
+                          for slab in right:
+                              for entry in slab:
+                                  for v in entry:
+                                      v[1],v[2] = rx*v[1],rx**2*v[2]+rxx*v[1]
+                      else:
+                          right = knot(body,h)
+                      width = knots[h]-knots[h-1]
+                      coef = [[ [hermite_derivative(L,R,width) for L,R in zip(a,b)]
+                                for a,b in zip(sl,sr)] for sl,sr in zip(left,right)]
+                      reference = coef[0][0]
+                      def moment(j):
+                          def integrand(z, analytic):
+                              speed2 = sum(poly(col,z)**2 for col in reference)
+                              return z**j / speed2.sqrt(analytic=analytic)
+                          return integral(integrand, 0, 1)
+                      values = [moment(j) for j in range(9)]
+                      H = arb_mat([[values[j+k] for k in range(5)] for j in range(5)])
+                      for s in range(3):
+                          for axis in range(2):
+                              F = arb_mat([[v*weights[s][i] for v in coef[s][i][axis]]
+                                           for i in range(26)])
+                              matrices[s][axis] += F*H*F.transpose()
+                      left = right
+                      if h % 128 == 0:
+                          print("MERIDIAN",mark,chart,h,flush=True)
+              return matrices
+
+
+          def waist_pairs(U,weights):
+              if np.any(U[:,:,0,0,:,2]) or np.any(U[:,:,0,0,::2,:2]):
+                  raise ValueError("unexpected normal or even waist coefficients")
+              ms = list(range(1,26,2))
+              ref = [[exact(U[0,0,0,0,m,k])*m for m in ms] for k in (0,1)]
+              quarter = arb.pi()/2
+              moments = {}
+              for n in range(0,51,2):
+                  def integrand(z, analytic):
+                      x = sum(c*(m*z).sin() for m,c in zip(ms,ref[0]))
+                      y = sum(c*(m*z).cos() for m,c in zip(ms,ref[1]))
+                      return (n*z).cos() / (x*x+y*y).sqrt(analytic=analytic)
+                  moments[n] = 4*sum(integral(integrand,quarter*j/32,quarter*(j+1)/32)
+                                     for j in range(32))
+              out = []
+              for s in range(3):
+                  row = []
+                  for axis, sign in ((0,-1),(1,1)):
+                      H = arb_mat([[(moments[abs(m-n)]+sign*moments[m+n])/2 for n in ms]
+                                   for m in ms])
+                      F = arb_mat([[weights[s][i]*m*exact(U[s,i,0,0,m,axis]) for m in ms]
+                                   for i in range(26)])
+                      row.append(F*H*F.transpose())
+                  out.append(row)
+              return out
+
+
+          def bernstein(M,k):
+              return sum(math.comb(25,i)*math.comb(25,k-i)*M[i,k-i]
+                         for i in range(max(0,k-25),min(25,k)+1)) / math.comb(50,k)
+
+
+          def split(rows):
+              left,right = [rows[0]],[rows[-1]]
+              while len(rows)>1:
+                  rows = [[(a+b)/2 for a,b in zip(u,v)] for u,v in zip(rows,rows[1:])]
+                  left.append(rows[0])
+                  right.append(rows[-1])
+              return left,right[::-1]
+
+
+          def fields(rows):
+              d = [r[0] for r in rows]
+              if not all(x>0 for x in d):
+                  raise ArithmeticError("nonpositive squared time control")
+              cols = [hull(r[j]/den for r,den in zip(rows,d)) for j in range(1,10)]
+              a,zx,b,zy,c,yl,ex,ey,el = cols
+              determinant = a*zy*yl+zx*b*c
+              if not determinant>0:
+                  raise ArithmeticError("matrix enclosure lost nonsingularity")
+              # T delta = -(T 1 - 1). Cramer expansion uses signs before taking hulls.
+              u,v,w = -ex,-ey,-el
+              displacement = [(zy*yl*u-zx*yl*v+zx*b*w)/determinant,
+                              (-zy*c*u+zx*c*v+a*zy*w)/determinant,
+                              (b*c*u+a*yl*v-a*b*w)/determinant]
+              if not all(1+j>0 for j in displacement):
+                  raise ArithmeticError("positive scale not enclosed")
+              proxy = [(1+j).log()/2 for j in displacement]
+              eta = arb(99999)/10**11
+              box = arb(8)/100000
+              qerr = abs(hull(displacement))
+              r = eta+(1+eta)*qerr
+              if not r<1:
+                  raise ArithmeticError("squared stretch remainder lost")
+              tail = r*r / (8*(1-r)*(1-r).sqrt())
+              if not tail<1:
+                  raise ArithmeticError("log length remainder lost")
+              # For all |z|_infty<=box each J_ij(z)/T_ij is in [low,high].
+              low = (-4*box).exp()/(1+eta)
+              high = (4*box).exp()/(1-eta)
+              adj = hull([zy*yl+zx*yl+zx*b,zy*c+zx*c+a*zy,b*c+a*yl+a*b])
+              inv = adj*high**2/(determinant*low**3)
+              rad = inv*tail/(1-tail)
+              symmetric = rad.union(-rad)
+              root = [p+symmetric for p in proxy]
+              if not all(abs(j)<box for j in root):
+                  raise ArithmeticError("no continuation margin in the R2131 box")
+              oldtail = eta*eta / (8*(1-eta)*(1-eta).sqrt())
+              lengths = [v/2+(-oldtail).union(arb(0)) for v in (ex,ey,el)]
+              return root+lengths+[inv,rad]
+
+
+          def main():
+              parser=argparse.ArgumentParser(description=__doc__)
+              parser.add_argument("--reader",required=True,type=Path)
+              parser.add_argument("--state",type=Path)
+              parser.add_argument("--depth",type=int,default=7)
+              parser.add_argument("--report",type=Path,required=True)
+              args=parser.parse_args()
+              reader=load_reader(args.reader)
+              ctx.prec=184
+              data=reader.input_state(SimpleNamespace(state=args.state,archive=None))
+              weights=[[exact(v) for v in layer] for layer in data[4]]
+              curves=[mirror_pairs(data,m,weights) for m in (0,1)]
+              curves.append(waist_pairs(data[2],weights))
+              lengths0=[sum(k[0,0] for k in curve[0])/weights[0][0]**2 for curve in curves]
+              if not all(v>0 for v in lengths0):
+                  raise ArithmeticError("initial length is not positive")
+              envelopes=None
+              rows_out=[]
+              for s in range(3):
+                  W=arb_mat([[a*b for b in weights[s]] for a in weights[s]])
+                  rows=[]
+                  for k in range(51):
+                      den=bernstein(W,k)
+                      n=[bernstein(matrix,k)/l0 for l0,C in zip(lengths0,curves)
+                         for matrix in C[s]]
+                      err=[n[j]+n[j+1]-den for j in (0,2,4)]
+                      rows.append([den,*n,*err])
+                  stack=[(rows,0,0)]
+                  while stack:
+                      part,level,i=stack.pop()
+                      if level<args.depth:
+                          a,b=split(part)
+                          stack.extend([(b,level+1,2*i+1),(a,level+1,2*i)])
+                          continue
+                      try:
+                          values=fields(part)
+                      except ArithmeticError:
+                          if level>=15: raise
+                          a,b=split(part)
+                          stack.extend([(b,level+1,2*i+1),(a,level+1,2*i)])
+                          continue
+                      envelopes=values[:] if envelopes is None else [a.union(b) for a,b in zip(envelopes,values)]
+                      rows_out.append([s,level,i,*map(str,values)])
+              output={"state":reader.STATE_SHA,"initial_x_y_waist":list(map(str,lengths0)),
+                      "fields":["log_x","log_y","log_z","X/X0-1","Y/Y0-1","L/L0-1","inverse_bound","exact_log_vs_proxy_bound"],
+                      "all_time":list(map(str,envelopes)),"cells":rows_out}
+              args.report.write_text(json.dumps(output,separators=(",",":"))+"\n")
+              print("ALL_TIME",list(zip(output["fields"],output["all_time"])),flush=True)
+              print("CELLS",len(rows_out),"JSON_SHA256",hashlib.sha256(args.report.read_bytes()).hexdigest(),flush=True)
+
+
+          if __name__=="__main__":
+              main()
+          GLOBAL_LENGTH_MOMENTS
+          python -u "$RUNNER_TEMP/three_lengths.py" --reader scripts/r2083/mesh.py --depth 7 --report "$RUNNER_TEMP/three-lengths.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2118-all-time-three-lengths
+          path: ${{ runner.temp }}/three-lengths.json
