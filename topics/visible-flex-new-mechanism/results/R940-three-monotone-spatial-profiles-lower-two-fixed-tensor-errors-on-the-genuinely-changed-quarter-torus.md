@@ -11,3 +11,13 @@ The reference input has a proved complete normal tube throughout 332 time slabs.
 Both accepted steps used stored direction 6 and evaluated the two endpoint signs on their own moved landmarks. For the larger step, 475 times and 6,126 geometry points gave focal and two signed contact ratios $0.996138161$, $0.971268870$ and $0.991348062$. The smaller step gave $0.995443308$, $0.962949267$ and $0.990247697$. Two other fractional proposals exceeded the focal bound at $1.000683579$ and $1.002311476$. The globally proved tube belongs to the original quarter. The changed movies have the finite geometry checks above. The actual cubic profile coefficients and their input data are in run 48765249067, artifact SHA-256 `2c5dcee58e41d69765ebb856dfb22ee4f4e12e77bdedc278d00cb266bf1107ce`.
 
 On the separate, continuously thick early-and-late window torus, four proposed positive clocks were evaluated on 1,747 to 1,767 times and 6,484 material points. The unchanged world on the first comparison grid had frozen peak $0.322121835$. The new material and physical clocks gave $0.341044858$ and $0.351585065$, and the other two proposals gave $0.388814833$. All four were rejected; the original two-window movie remains defined by its original clock.
+
+## Signed focal forms of the actual new coordinate maps
+
+Write $D\Phi=O/w$ for the old conformal world map, $n$ for the raw surface unit normal and $N=On$. The new physical coordinates satisfy $\phi_i'=\sqrt{1+f_i}$ with cubic splines $f_i$. Write $\eta^2=1-\sum N_i^2 f_i/(1+f_i)$, $T$ for the raw tangent pair and $h=2n\cdot(|b|^2x-b)$. Before the old uniform physical scale, the signed focal matrices at radius $r$, multiplied by $w^2$, are
+$$
+T^\top O^\top {\rm diag}(1+f_i) O T
+\ \pm\ \frac{r}{\eta}\left[w\,{\rm II}_{\rm raw}+h T^\top T+
+T^\top O^\top {\rm diag}\!\left(\frac{N_i f_i'}{2(1+f_i)}\right) O T\right].
+$$
+The formula follows by applying the inverse-transpose normal to each coordinate Hessian. For two-point tests $\phi_i$ is strictly increasing. Midpoint quadrature with a directed second-derivative error for $\sqrt{1+f_i}-1$ encloses its primitive at the two endpoints of every requested spatial interval. The materially registered time knots of the coordinate fields need not match the raw movie knots. Bounding each coefficient at both ends and every internal profile knot covers each complete original time slab. The test uses the changed initial diameter upper bound and the old physical normalization actually present in this new movie.

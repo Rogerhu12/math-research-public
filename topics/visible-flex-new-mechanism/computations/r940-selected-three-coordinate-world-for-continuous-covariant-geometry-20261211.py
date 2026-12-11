@@ -1,0 +1,4 @@
+ID=48765249067
+ZIP='2c5dcee58e41d69765ebb856dfb22ee4f4e12e77bdedc278d00cb266bf1107ce'
+CHOICE='selected_frozen'
+COEFFICIENTS='dyadic_positive_physical_axis_profiles_of_the_jointly_selected_initial_and_later_tori.npz'
