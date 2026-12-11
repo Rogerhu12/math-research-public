@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-both-signs-of-the-rational-trace-force-large-adjacent-even-contact-supports",
+  "summary": "同一有理分数 w 的分母及两个互差两倍分母的分子，对数大小都为 (1/2+o(1))H。每种符号强迫相邻图的偶迹接触至少承担 (1/12−o(1))H 的深度。对原来三类分解又得两个符号可分的限制。",
+  "gap": "同一分母下两类符号各自可有许多大素数；还须控制符号的几何来源及与原素数 p 的联动。",
+  "more": "将符号通过四挠投影矩阵识别，检验可否继续分离局部赋值和共同平方类。",
+  "msg": "force both signs on adjacent even contacts through two rational integers with a common denominator"
+ }
+]
