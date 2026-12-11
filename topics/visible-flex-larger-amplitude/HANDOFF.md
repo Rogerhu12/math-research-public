@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 2c4132e05b6918daf2fa8f21d732e0efbbf5c41a
+Latest README comparison: f7f9a7213773e43f2436a2cb756b56df89392eb6
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/60d4c879ba8e352ae72a49f79104f267e71b56bc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 

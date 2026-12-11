@@ -1,14 +1,18 @@
+// Byte-exact historical CommonJS source, reconstructed from readable line edits.
 'use strict';
-const {point}=require('./explicit_flexible_cap'),G=require('./weak_variable_chart'),W=require('./weak_variable_cold_world'),R=require('./local_cartesian_rows'),M=require('./weak_variable_joint');
-function diagonal(rows,tau){const c=rows.map(({X,Y})=>Y.map((v,k)=>v*(X[k]-tau*v)));let w,lo=-.2,hi=.3;for(let i=0;i<48;i++){const t=(lo+hi)/2;let P=[[1e-6,1e-6],[1-2e-6,1e-6],[1e-6,1-2e-6]];
- for(const k of c){const v=(p)=>k[2]-t+(k[0]-k[2])*p[0]+(k[1]-k[2])*p[1],T=[];for(let j=0;j<P.length;j++){const a=P[j],b=P[(j+1)%P.length],u=v(a),s=v(b);if(u>=0)T.push(a);if((s<0)!==(u<0))T.push(a.map((x,i)=>x+u/(u-s)*(b[i]-x)));}P=T;if(!P.length)break;}if(P.length){lo=t;w=P[0];}else hi=t;}return{margin:lo,weights:w&&w.concat(1-w[0]-w[1])};}
-function audit(prior,now,o={}){const pencil=o.pencil??.65,nr=o.nr??16,na=o.na??12,{z,g}=G.recover({input:{pencil}},prior),model=now.metricX?{at(s){return M.metric(g.at(s),M.knobs(z,nr,s),now.metricX)}}:g,x=now.shape??now.x??prior.x,Q=o.Q??160,N=o.N??143,rows=[],full=[];
- function push(X,Y,t,q,seg){rows.push({X,Y,t,q,seg});}
- const k=z.o,hard=z.p.w.samples,nh=z.p.w.field.n.length;
- for(let i=0;i<hard.length;i++){const row=hard[i].field.V;for(let j=0;j<=nh/4;j+=Math.max(1,Math.floor(nh/Q))){const h=j*12;push(Array.from(row.slice(h,h+3)),Array.from(row.slice(h+9,h+12)).map(x=>-x),i/(hard.length-1)*z.lo,2*Math.PI*j/nh,0);}}
- for(let i=0;i<=(o.ncap??33);i++){const r=k.y*i/(o.ncap??33);for(let j=0;j<=(r?Q/4:0);j++){const q=j*2*Math.PI/Q,v=point(k.a,r*Math.cos(q),r*Math.sin(q),k.Kp);v.F[2]+=k.Z;push(v.F,v.N,r,q,2);}}
- let C=z.hardC;W.mesh(z,model,{N,Q,nr,na,write(pt){const a=pt.a.map(w=>w.slice());for(const s of pt.sup){const h=x[s.id];if(h)for(let i=0;i<6;i++)for(let j=0;j<3;j++)a[i][j]+=h*s.jets[i][j];}const v=R.invariants(a,pt.g),co=Math.cos(pt.q),si=Math.sin(pt.q),global=w=>[co*w[0]-si*w[1],si*w[0]+co*w[1],w[2]];C=Math.max(C,v.C);push(global(a[0]),global(v.N).map(x=>-x),pt.t,pt.q,1);}});
- const L=2*(k.Z/5),hash=new Map(),bin=a=>a.map(x=>Math.floor(x/L)),key=(a,b,c)=>a+','+b+','+c;let D=0,minSupport=Infinity;const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);for(const p of rows){D=Math.max(D,2*Math.hypot(...p.X));minSupport=Math.min(minSupport,dot(p.X,p.Y));for(const i of [-1,1])for(const j of [-1,1])for(const k of [-1,1]){const S=[i,j,k],x=p.X.map((v,l)=>v*S[l]),n=p.Y.map((v,l)=>v*S[l]),c=bin(x),id=key(...c);if(!hash.has(id))hash.set(id,[]);hash.get(id).push({x,n,t:p.t,q:p.q,seg:p.seg});}}
- let U=1/C,pair=['focal'],checks=0;const tau=D/10;for(const p of rows){const c=bin(p.X),span=Math.ceil(2*U/L);for(let i=-span;i<=span;i++)for(let j=-span;j<=span;j++)for(let k=-span;k<=span;k++)for(const v of hash.get(key(c[0]+i,c[1]+j,c[2]+k))||[]){const d=[v.x[0]-p.X[0],v.x[1]-p.X[1],v.x[2]-p.X[2]],e=dot(d,d);if(e<1e-15||e>4*U*U)continue;checks++;const h=e/(2*Math.max(Math.abs(dot(d,v.n)),Math.abs(dot(d,p.Y))));if(h<U){U=h;pair=[[p.seg,p.t,p.q],[v.seg,v.t,v.q],Math.sqrt(e),U];}}}
- return{diagonal:diagonal(rows,tau),sampleDbar:D,sampleCurv:C,focalUpper:1/C,sampleFedererUpper:U,required:tau,pair,points:rows.length,checks,minSampleSupport:minSupport};}
-module.exports={audit};
+{
+  const path = require('node:path');
+  let root = path.dirname(__filename);
+  while (path.basename(root) !== 'visible-flex-larger-amplitude') {
+    const parent = path.dirname(root);
+    if (parent === root) throw new Error('Topic root absent');
+    root = parent;
+  }
+  const restore = require(path.join(root, 'scripts/restore_legacy_commonjs_sources.js')).restore;
+  const source = restore(__filename, ...["computations/reverse_6b811939/circle_front/weak_variable_normal_balls.js","6dc8665d3c804336311425fe44c6a7492314db808a4f1f3903870d05853b45a4","c8c58e3140508ad1b2af91d555b48c5a8dccbcbc64e835c6cc57768ec019b8d8",[[2,2,["function diagonal(rows,tau){const c=rows.map(({X,Y})=>Y.map((v,k)=>v*(X[k]-tau*v)));let w,lo=-.2,hi=.3;for(let i=0;i<48;i++){const t=(lo+hi)/2;let P=[[1e-6,1e-6],[1-2e-6,1e-6],[1e-6,1-2e-6]];\n"," for(const k of c){const v=(p)=>k[2]-t+(k[0]-k[2])*p[0]+(k[1]-k[2])*p[1],T=[];for(let j=0;j<P.length;j++){const a=P[j],b=P[(j+1)%P.length],u=v(a),s=v(b);if(u>=0)T.push(a);if((s<0)!==(u<0))T.push(a.map((x,i)=>x+u/(u-s)*(b[i]-x)));}P=T;if(!P.length)break;}if(P.length){lo=t;w=P[0];}else hi=t;}return{margin:lo,weights:w&&w.concat(1-w[0]-w[1])};}\n"]],[10,11,[" return{diagonal:diagonal(rows,tau),sampleDbar:D,sampleCurv:C,focalUpper:1/C,sampleFedererUpper:U,required:tau,pair,points:rows.length,checks,minSampleSupport:minSupport};}\n"]]]]);
+  if (require.main === module && process.argv.slice(2).join('\0') === '--restore-original-source') {
+    process.stdout.write(source);
+  } else {
+    module._compile(source, __filename);
+  }
+}

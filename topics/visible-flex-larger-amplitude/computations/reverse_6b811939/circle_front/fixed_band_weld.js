@@ -1,19 +1,18 @@
+// Byte-exact historical CommonJS source, reconstructed from readable line edits.
 'use strict';
-function prepare(req,d,x,m,waist,{width=.66,R=23,J=9,Qfront=1024,steps=950,knownFront=null,keepFront=false,bands=null,fixedLow=null,completeRest=false,cutAt=null,end=2.0587115585231923}={}){
- const Solver=req('./joint_world'), old=req('./three_gram_shape'),FFT=req('../r389_receiver_core').FFT,Q=d.Q,fft=new FFT(Q),frames=new Map();old.evalWorld(d,x,false,{observe(s,r,rows){frames.set(s,rows.map(z=>z.a));}});
- const first=m.optical(.88*waist.low).first,seam=d.gs.filter(z=>z.s<(cutAt??first-.0015)).at(-1),s0=seam.s,front=knownFront||req('./hard_circle_sixjet').check(m,waist,req('./hard_prefix').develop,FFT,req('./circle_order').gates,Qfront,steps,.52,s0,true),state=front.field,step=Qfront/Q,dr=m.at(s0),ds=1e-6,dh=dr.dhLog!==undefined?dr.h*dr.dhLog:(m.at(s0+ds).h-m.at(s0-ds).h)/(2*ds);
- function unrotate(v,q){return [Math.cos(q)*v[0]-Math.sin(q)*v[1],Math.sin(q)*v[0]+Math.cos(q)*v[1],v[2]];}
- function cylindrical(v,q){return [Math.cos(q)*v[0]+Math.sin(q)*v[1],-Math.sin(q)*v[0]+Math.cos(q)*v[1],v[2]];}
- const dif=[[],[],[]],gap=[0,0,0],row0=frames.get(s0);for(let i=0;i<Q;i++){let k=i,a=1,b=1;if(k>Q/2){k=Q-k;b=-1;}if(k>Q/4){k=Q/2-k;a=-1;}const q=2*Math.PI*k/Q,K=i*step,V=state.V,arr=(j)=>Array.from(V.slice(12*K+j,12*K+j+3)),U=arr(3),N=arr(9),ell=(dr.K+state.m[K]**2)/state.n[K],z=[arr(0),U.map(v=>dr.h*v),N.map((v,j)=>dr.h**2*ell*v+dh*U[j])];
- for(let j=0;j<3;j++){const old=unrotate(row0[k][[0,1,3][j]],q);old[0]*=a;old[1]*=b;const v=z[j].map((w,l)=>w-old[l]);dif[j].push(v);gap[j]=Math.max(gap[j],Math.hypot(...v));}}
- const delta=dif.map(rows=>[rows,...[1,2].map(k=>{const cols=[0,1,2].map(j=>k===1?fft.op(rows.map(v=>v[j]),1):fft.op(fft.op(rows.map(v=>v[j]),1),1));return rows.map((_,i)=>cols.map(v=>v[i]));})]);
- const spectra=[],low=[];
- if(bands){for(let b=0;b<bands.length;b++){const [lower,top,span]=bands[b],upper=Math.min(top,Q/2);let group;
- if(completeRest&&b===bands.length-1){group=delta.map((jet,o)=>jet.map((D,k)=>D.slice(0,Q/4+1).map((v,i)=>v.map((x,c)=>spectra.reduce((a,prev)=>a-prev[1][o][k][i][c],x)))));}
- else{const table=fixedLow?.[b]??dif.map(rows=>Array.from({length:upper-lower+1},(_,n)=>{const j=lower+n,f=(j===0||j===Q/2?1:2)/Q,real=[0,0,0],imag=[0,0,0];for(let i=0;i<Q;i++){const a=2*Math.PI*j*i/Q;for(let k=0;k<3;k++){real[k]+=rows[i][k]*Math.cos(a)*f;imag[k]+=rows[i][k]*Math.sin(a)*f;}}return [real,imag];}));low.push(table);
- group=table.map(jet=>[0,1,2].map(der=>Array.from({length:Q/4+1},(_,i)=>{const out=[0,0,0];for(let n=0;n<jet.length;n++){const j=lower+n,a=2*Math.PI*j*i/Q+der*Math.PI/2;for(let c=0;c<3;c++)out[c]+=j**der*(jet[n][0][c]*Math.cos(a)+jet[n][1][c]*Math.sin(a));}return out;})));}
- spectra.push([span,group]);}}else spectra.push([width,delta]);
- const pol=[[1,0,0,-10,15,-6],[0,1,0,-6,8,-3],[0,0,.5,-1.5,1.5,-.5]],jet=(s,o,k,width)=>{const t=(s-s0)/width;return t>=1?0:width**(o-k)*pol[o].reduce((v,c,i)=>i<k?v:v+c*(k?i:1)*(k===2?i-1:1)*t**(i-k),0);},sd=[0,1,0,2,1,0],qd=[0,0,1,0,1,2];
- const gs=d.gs.filter(w=>w.s>=s0).map(w=>({...w,rs:Solver.radial(w.s,s0,end,R),pts:frames.get(w.s).map((p,i)=>{const q=2*Math.PI*i/Q,A=p.map((v,k)=>{let a=v.slice();for(const [w0,delta0] of spectra)for(let j=0;j<3;j++){const e=jet(w.s,j,sd[k],Array.isArray(w0)?w0[j]:w0)/w.r**qd[k],b=cylindrical(delta0[j][qd[k]][i],q);for(let l=0;l<3;l++)a[l]+=e*b[l];}return a;});return{base:A,basis:Solver.angular(q,J),w:i===0||i===Q/4?.5:1};})}));
- const data={...d,gs,ff:3*J+2,rad:R,nb:R*(3*J+2),J,release:s0,base:{...d.base,hardD:front.hardD,hardS:front.minS,world:{...d.base.world,Gpre:front.allG,Cpre:front.C}}};if(!keepFront){const {field,...report}=front;return {data,front:report,gap,low};}return {data,front,gap,low};}
-module.exports={prepare};
+{
+  const path = require('node:path');
+  let root = path.dirname(__filename);
+  while (path.basename(root) !== 'visible-flex-larger-amplitude') {
+    const parent = path.dirname(root);
+    if (parent === root) throw new Error('Topic root absent');
+    root = parent;
+  }
+  const restore = require(path.join(root, 'scripts/restore_legacy_commonjs_sources.js')).restore;
+  const source = restore(__filename, ...["computations/reverse_6b811939/circle_front/hard_cartesian_weld.js","912304325dad11105dec43054b8f055e61872f8bff513659cc8ffffca8f85770","b068b80ce9cbff98ada8b6f31ed94beb9a88e52dcde98828fb89a2f3e35509e5",[[1,2,["function prepare(req,d,x,m,waist,{width=.66,R=23,J=9,Qfront=1024,steps=950,knownFront=null,keepFront=false,bands=null,fixedLow=null,completeRest=false,cutAt=null,end=2.0587115585231923}={}){\n"]],[9,10,[" const spectra=[],low=[];\n"," if(bands){for(let b=0;b<bands.length;b++){const [lower,top,span]=bands[b],upper=Math.min(top,Q/2);let group;\n"," if(completeRest&&b===bands.length-1){group=delta.map((jet,o)=>jet.map((D,k)=>D.slice(0,Q/4+1).map((v,i)=>v.map((x,c)=>spectra.reduce((a,prev)=>a-prev[1][o][k][i][c],x)))));}\n"," else{const table=fixedLow?.[b]??dif.map(rows=>Array.from({length:upper-lower+1},(_,n)=>{const j=lower+n,f=(j===0||j===Q/2?1:2)/Q,real=[0,0,0],imag=[0,0,0];for(let i=0;i<Q;i++){const a=2*Math.PI*j*i/Q;for(let k=0;k<3;k++){real[k]+=rows[i][k]*Math.cos(a)*f;imag[k]+=rows[i][k]*Math.sin(a)*f;}}return [real,imag];}));low.push(table);\n"," group=table.map(jet=>[0,1,2].map(der=>Array.from({length:Q/4+1},(_,i)=>{const out=[0,0,0];for(let n=0;n<jet.length;n++){const j=lower+n,a=2*Math.PI*j*i/Q+der*Math.PI/2;for(let c=0;c<3;c++)out[c]+=j**der*(jet[n][0][c]*Math.cos(a)+jet[n][1][c]*Math.sin(a));}return out;})));}\n"," spectra.push([span,group]);}}else spectra.push([width,delta]);\n"]],[12,13,[" const data={...d,gs,ff:3*J+2,rad:R,nb:R*(3*J+2),J,release:s0,base:{...d.base,hardD:front.hardD,hardS:front.minS,world:{...d.base.world,Gpre:front.allG,Cpre:front.C}}};if(!keepFront){const {field,...report}=front;return {data,front:report,gap,low};}return {data,front,gap,low};}\n"]]]]);
+  if (require.main === module && process.argv.slice(2).join('\0') === '--restore-original-source') {
+    process.stdout.write(source);
+  } else {
+    module._compile(source, __filename);
+  }
+}
