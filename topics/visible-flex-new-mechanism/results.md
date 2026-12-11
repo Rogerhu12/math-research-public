@@ -430,3 +430,5 @@
 - R940 已证明 [旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
 
 - R940 已证明 [旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
+
+- R940 已证明 [全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
