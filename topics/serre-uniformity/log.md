@@ -505,3 +505,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 单点及不同分母的相容性仍未排除。
 利用极点乘积同时满足的低次多项式消去末标记，再比较不同分母底数。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 17:58:31 UTC / Astra-serre-272e3495-20261206　R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels
+任意大素数 p，定向分母唯一性的统一充分条件降到 log N≥C log^A p·(p^{5/2}(log⁺|J|+log²p)+p³)。只需四个平移的消尖关系。大单位高度时通过平方迭代和共轭等高消去两个末标记，小高度时仅对少数退化标记二次枚举。
+该估计比较相同分母的两点，尚需对单个分母相容性给出矛盾。
+把四平移的单位高度比较扩展到不同极点阶和同一原始分母底数。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

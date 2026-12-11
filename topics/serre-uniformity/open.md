@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels**](results/R2119-four-translated-order-relations-and-simultaneous-elimination-of-both-finite-labels.md) 已证明。任意大素数 p，定向分母唯一性的统一充分条件降到 log N≥C log^A p·(p^{5/2}(log⁺|J|+log²p)+p³)。只需四个平移的消尖关系。大单位高度时通过平方迭代和共轭等高消去两个末标记，小高度时仅对少数退化标记二次枚举。
+
+该估计比较相同分母的两点，尚需对单个分母相容性给出矛盾。 把四平移的单位高度比较扩展到不同极点阶和同一原始分母底数。
+
 [**R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime**](results/R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime.md) 已证明。全体大异常素数 p，固定分母 N 和极点第一标记组时至多一个实际 J。记 B=log⁺|J|+log²p，充分条件在 p≡1 模四时为 log N≥C(p^{5/2}B+p³log p)，在 p≡3 模四时为 log N≥Cp^{9/2}B。用两种不同的伽罗瓦作用和微分系数的有理秩区分末标记。
 
 单点及不同分母的相容性仍未排除。 利用极点乘积同时满足的低次多项式消去末标记，再比较不同分母底数。
