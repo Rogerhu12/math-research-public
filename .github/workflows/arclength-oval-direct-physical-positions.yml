@@ -35,11 +35,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16513599906/zip" > parent.zip
-          echo 'd8e5c2a3f7cb32d7d754b769c4ab82e8258eb258282b7763d1894b7013d47f3f  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16521145242/zip" > parent.zip
+          echo 'ab216bbd035677aa52a918b17a540bee53233b5d911c6260aa267fb5cd168725  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'direct-1.npz' > 'annulus/direct-1.npz'
-          echo 'e6dad061fd2183c51d583f1d2414eebf8a5e897e0d7a84e2c0afb265914ed338  annulus/direct-1.npz' | sha256sum -c -
+          echo 'bb8e3d3e2bb0192f3ed9bb24cbf4b86ead1ee9eacded64a0eeb2716b0ca20ca2  annulus/direct-1.npz' | sha256sum -c -
       - name: Solve the physical map and common metric on both caps
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
