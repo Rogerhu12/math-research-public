@@ -238,3 +238,5 @@
 - [R1810](results/R1810-actual-position-fits-of-the-rotating-polar-disks.md) fits all three Cartesian coordinates on the actual tilted polar disks. Case 1 reaches a maximum sampled entry of 1.01524 ppm or less over nine frames, with large curvature excursions. Complete physical two-jets at the common cut are available. Solve both sides together with the true poles, then check full time, tube and refinement.
 
 - [R1777](results/R1777-four-alternating-cylindrical-turns-give-an-exact-closed-flat-belt-with-a-large-change-of-radius.md) closes the flat metric and frames around four alternating oblique turns with material discrepancy above 2.04. The enlarged belt has a signed tube up to radius one, and all inward unit centres satisfy the simultaneous supporting half-space inequalities needed for convex caps.
+
+- [R1775](results/R1775-a-physical-annulus-joining-a-polar-two-jet-and-the-moving-waist.md) joins the actual developed polar boundary jet and material waist in one Cartesian strip. Four searches reached both boundaries. The best middle stage attained .04041 whole-strip error.

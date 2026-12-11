@@ -465,3 +465,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1810. Refined all three coordinates on both tilted inputs and retained true second derivatives at the cut.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1777. builds the smooth periodic four-turn belt with exact flat metric, large material discrepancy and simultaneous support of all inward unit centres.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1775. The original angular polar traces were recovered from saved states and joined through second order to the real waist with free rigid pose. Four complete Cartesian searches missed the interior metric target.
