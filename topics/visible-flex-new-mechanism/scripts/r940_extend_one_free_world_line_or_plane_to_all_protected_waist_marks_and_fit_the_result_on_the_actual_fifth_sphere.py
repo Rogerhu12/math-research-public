@@ -993,7 +993,7 @@ def free_projected_height(initial, final):
 
 def continue_released_initial_and_moving_axes(root, auxiliary, output):
     """Restore a real whole-cap candidate and release its induced initial metric."""
-    import json
+    import hashlib,json,os
     from pathlib import Path
     from copy import copy
     from r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist import (
@@ -1011,6 +1011,8 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     h=read('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json',True)
     f=read('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json',True)
     rec=read('angular_radial_actual_fifth_waist_world_and_its_induced_initial_metric.json')
+    if rec.get('parent')!=f['independent']:
+        raise ValueError('the attained radius was evaluated against a different fiber world')
     w,rim,_,tab,_=restore(root,auxiliary)
     ext=make_fields(w,rim,np.asarray(h['angular_controls']),h['waist_extension_order'])[0]
     base=DiskWorld(w,np.asarray(h['world_coefficients']),ext,h['waist_extension_sigma'])
@@ -1025,7 +1027,10 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     field.angular_rate=tuple(rec['angular_rates']);field.e=np.asarray(rec['angular_directions'])
     bank.RNEW=max(bank.RNEW,np.nextafter(float(field.cap/10),np.inf))
     output.mkdir(exist_ok=True);path=output/'literal_free_axis_cap_worlds_with_their_own_changed_initial_metric.json'
-    report=dict(upper_diameter=str(field.cap),candidates=[],small_initial_support=field.L[0])
+    axis_section=os.environ.get('FIFTH_CAP_AXES_SECTION','all')
+    if axis_section not in ('all','fit','verify'):raise ValueError('unknown section of the spatial cap fit')
+    identity=hashlib.sha256(json.dumps([h['coef'],h['world_coefficients'],h['angular_controls'],f['coef'],f['anchor_points'],f['collar_height'],rec['coef'],rec['proof'],rec.get('full_horizontal_world_elimination_from_thirteen_heights',{}).get('free_world_axes',{}).get('literal_line_and_plane_worlds',{})],separators=(',',':'),sort_keys=True).encode()).hexdigest()
+    report=dict(upper_diameter=str(field.cap),candidates=[],small_initial_support=field.L[0],world_input_fingerprint=identity)
     def save():
         tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(report));tmp.replace(path)
     class RealAxisWorld:
@@ -1083,6 +1088,56 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     k=np.asarray(TIMES);times=np.unique(np.r_[k,(k[:-1]+k[1:])/2])
     y,v=np.meshgrid(np.unique(np.r_[.001,.008,.029,.102,.26,.55,.75,.97,.997,(np.arange(9)+.419)/9]),(np.arange(21)+.229)/21,indexing='ij')
     xy=np.c_[y.ravel(),v.ravel()]
+    def verify_saved_world(body,pole,info,typ,name,factor):
+        new,final_pole=view(body,pole,info,info[name],typ,factor)
+        data=np.load(next(auxiliary.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
+        audit=FullAudit(new,55,171,.437);audit.pole=final_pole
+        route=FixedRoutes(new,ZeroField(),data,18);graph=route.graph(new,data);energy=bank.MatrixEnergy(new,25,63)
+        keep={}
+        for t,a,b in rec['kept']:
+            if a<1:keep.setdefault(float(t),set()).add((a,b))
+        attained_trial=next(q for q in info[name]['trials'] if q['factor']==factor)
+        for t,a,b in attained_trial.get('true_material_hotspots',[]):
+            if a<1:
+                # The exchange table uses registered material coordinates. The inherited
+                # audit uses the chart before the time-dependent material map.
+                y0,v0=bank.inverse(np.array([a]),np.array([b]),at(float(t),new.F.mc))
+                keep.setdefault(float(t),set()).add((float(y0[0]),float(v0[0])))
+        times2=np.unique(np.r_[np.linspace(0,1,33),TIMES,tab['time'],list(keep)])
+        measured=audit.aggregate(np.zeros_like(np.asarray(h['world_coefficients'])),times2,graph,energy,keep,True,19)
+        yv,uv=np.meshgrid(np.unique(np.r_[.00045,.006,.018,.055,.13,.177,.33,.695,.89,.979,.997,(np.arange(55)+.387)/55]),
+                          (np.arange(171)+.267)/171,indexing='ij')
+        grid=np.c_[yv.ravel(),uv.ravel()];peak=-np.inf;worst=None
+        for t in times2:
+            t=float(t);extra=np.array(sorted(keep.get(t,[]))).reshape(-1,2)
+            xy1=np.vstack((grid,extra[extra[:,0]<1.]));q=new.any(t,xy1).z
+            S=WaistContacts(new,t,[],new.sigma,343,tensor,bank.RNEW)
+            p,l,*_=S.price(q,np.zeros((*q.shape,0)));ix=np.unravel_index(np.argmax(p),p.shape)
+            if p[ix]>peak:peak=float(p[ix]);worst=[t,(-1,1)[ix[0]],xy1[ix[1]].tolist(),peak,float(l[ix])]
+            for i in np.argsort(p.max(axis=0))[-3:]:keep.setdefault(t,set()).add(tuple(xy1[i]))
+            new.cache.clear();body.cache.clear();fibers.cache.clear()
+        old=measured['contact'];measured['contact']=max(old,peak)
+        measured['score']+=1.5*(measured['contact']-old);measured['all_cylinder']=worst
+        ReturnedPaths(new,ZeroField(),auxiliary).record(measured,np.zeros(1))
+        report.update(independent_new_world=measured,waist_paths=boundary_path_envelope(graph,rim,new),
+                      material_hotspots=[[t,*p] for t,rows in keep.items() for p in sorted(rows)]);save()
+        print('NEW FREE INITIAL BALL AND ACTUAL SPATIAL AXIS CAP',name,factor,measured['gram'],measured['focus'],measured['contact'],measured['network_peak'],measured['energy_peak'],flush=True)
+
+
+    if axis_section=='verify':
+        prior=json.loads(path.read_text())
+        if prior.get('world_input_fingerprint')!=identity or not prior.get('completed_spatial_fit'):
+            raise ValueError('the stored spatial fit belongs to a different physical input or is incomplete')
+        report.clear();report.update(prior)
+        if 'selected_new_world' not in report:return
+        found=[q for q in candidates if q[0]==report['parent'] and np.array_equal(q[3],report['selected_radial_coefficients'])]
+        if len(found)!=1:raise ValueError('missing attained parent of the spatial cap')
+        label,body,pole,raw0=found[0]
+        info=report['new_free_initial_worlds'];name=report['selected_new_world']
+        typ=('line','plane','space').index(name);factor=report['accepted_factor']
+        if info[name].get('accepted_real_factor')!=factor:raise ValueError('different saved physical step')
+        verify_saved_world(body,pole,info,typ,name,factor)
+        return
     def evaluate_parent(body,pole):
         z0=np.concatenate((common(body,0.,*xy.T)[0],pole.pole_jet(0.)[None]));T0=z0[:,1:3]
         iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)));peak=np.zeros(3)
@@ -1155,7 +1210,6 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     axes.append(np.repeat([[0.,0.,1.]],len(times),axis=0))
     info=complete_axis_worlds(body,field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True,auxiliary)
     report['new_free_initial_worlds']=info;save()
-    data=np.load(next(auxiliary.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
     eligible=[]
     for typ,name in enumerate(('line','plane','space')):
         row=info.get(name,{})
@@ -1164,41 +1218,11 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         scores=rpt['independent_gram_focus_cap_chords']
         eligible.append((scores[0]+1.4*max(0.,scores[1]-1.)+max(0.,scores[2]-1.)+1.5*max(0.,rpt['new_cylinder']),typ,name,factor))
     if not eligible:
-        report['conclusion']='the new finite field did not pass the independent material and signed-geometry comparison';save();return
+        report.update(conclusion='no changed spatial cap passed the independent construction comparison',completed_spatial_fit=True);save();return
     _,typ,name,factor=min(eligible)
-    new,final_pole=view(body,pole,info,info[name],typ,factor)
-    report.update(selected_new_world=name,accepted_factor=factor);save()
-    audit=FullAudit(new,55,171,.437);audit.pole=final_pole
-    route=FixedRoutes(new,ZeroField(),data,18);graph=route.graph(new,data);energy=bank.MatrixEnergy(new,25,63)
-    keep={}
-    for t,a,b in rec['kept']:
-        if a<1:keep.setdefault(float(t),set()).add((a,b))
-    attained_trial=next(q for q in info[name]['trials'] if q['factor']==factor)
-    for t,a,b in attained_trial.get('true_material_hotspots',[]):
-        if a<1:
-            # The exchange table uses registered material coordinates. The inherited
-            # audit uses the chart before the time-dependent material map.
-            y0,v0=bank.inverse(np.array([a]),np.array([b]),at(float(t),new.F.mc))
-            keep.setdefault(float(t),set()).add((float(y0[0]),float(v0[0])))
-    times2=np.unique(np.r_[np.linspace(0,1,33),TIMES,tab['time'],list(keep)])
-    measured=audit.aggregate(np.zeros_like(np.asarray(h['world_coefficients'])),times2,graph,energy,keep,True,19)
-    yv,uv=np.meshgrid(np.unique(np.r_[.00045,.006,.018,.055,.13,.177,.33,.695,.89,.979,.997,(np.arange(55)+.387)/55]),
-                      (np.arange(171)+.267)/171,indexing='ij')
-    grid=np.c_[yv.ravel(),uv.ravel()];peak=-np.inf;worst=None
-    for t in times2:
-        t=float(t);extra=np.array(sorted(keep.get(t,[]))).reshape(-1,2)
-        xy1=np.vstack((grid,extra[extra[:,0]<1.]));q=new.any(t,xy1).z
-        S=WaistContacts(new,t,[],new.sigma,343,tensor,bank.RNEW)
-        p,l,*_=S.price(q,np.zeros((*q.shape,0)));ix=np.unravel_index(np.argmax(p),p.shape)
-        if p[ix]>peak:peak=float(p[ix]);worst=[t,(-1,1)[ix[0]],xy1[ix[1]].tolist(),peak,float(l[ix])]
-        for i in np.argsort(p.max(axis=0))[-3:]:keep.setdefault(t,set()).add(tuple(xy1[i]))
-        new.cache.clear();body.cache.clear();fibers.cache.clear()
-    old=measured['contact'];measured['contact']=max(old,peak)
-    measured['score']+=1.5*(measured['contact']-old);measured['all_cylinder']=worst
-    ReturnedPaths(new,ZeroField(),auxiliary).record(measured,np.zeros(1))
-    report.update(independent_new_world=measured,waist_paths=boundary_path_envelope(graph,rim,new),
-                  material_hotspots=[[t,*p] for t,rows in keep.items() for p in sorted(rows)]);save()
-    print('NEW FREE INITIAL BALL AND ACTUAL SPATIAL AXIS CAP',name,factor,measured['gram'],measured['focus'],measured['contact'],measured['network_peak'],measured['energy_peak'],flush=True)
+    report.update(selected_new_world=name,accepted_factor=factor,completed_spatial_fit=True);save()
+    if axis_section!='fit':
+        verify_saved_world(body,pole,info,typ,name,factor)
 
 
 if __name__=='__main__':
