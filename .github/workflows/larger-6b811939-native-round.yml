@@ -1,0 +1,193 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-373]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-373
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","86ede37a4905c8e02f1f8f8929212edd7a919a2b","62f131f43f456cea86c988652ea88155ad3e447d","Solve a full reciprocal-normal-curvature waist tied to the phased polar disk"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          local_data['62f131f43f456cea86c988652ea88155ad3e447d']=base64.b64decode('bmFtZTogRml0IGFuIGFjdHVhbCByZWNpcHJvY2FsLW5vcm1hbC1jdXJ2YXR1cmUgd2Fpc3QgdG8gdGhlIGNvbXBsZXRlIHBoYXNlZCBwb2xhciBkaXNrCm9uOgogIHB1c2g6CiAgICBicmFuY2hlczogW2xhcmdlci02YjgxMTkzOS1vc2MtZnJvemVuLXdvcmQwLW1ldHJpY10KICAgIHBhdGhzOiBbJy5naXRodWIvd29ya2Zsb3dzL2xhcmdlci02YjgxMTkzOS1vc2MtZnJvemVuLW1ldHJpYy55bWwnXQpwZXJtaXNzaW9uczoKICBjb250ZW50czogcmVhZAogIGFjdGlvbnM6IHJlYWQKam9iczoKICBzcGhlcmljYWw6CiAgICBzdHJhdGVneToKICAgICAgZmFpbC1mYXN0OiBmYWxzZQogICAgICBtYXRyaXg6CiAgICAgICAgcGFydDogWzBdCiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDI0MAogICAgZW52OgogICAgICBHSF9UT0tFTjogJHt7IHNlY3JldHMuR0lUSFVCX1RPS0VOIH19CiAgICAgIFdPUkQ6ICcwJwogICAgICBTRUNUSU9OOiAke3sgbWF0cml4LnBhcnQgfX0KICAgICAgUEFSVDogd2Fpc3QKICAgICAgT1JJR0lOQUxfU1BIRVJFX1NPVVJDRTogZjUxMmQzMmEyMDJmNmY0YzljN2NjOTQwMmZlMjJjYmU0OGJlYmYyMQogICAgICBORVdfU09VUkNFOiAzZGVjNWNjMDU0MzAzNTAzMjAxNzMyZjNjZGE5NzA0YzRlZDE0MjBlCiAgICAgIExBU1RfUkVBRDogMmRlNzFlM2JmMWFhYTYwMDYwY2JhZGQzMTUwYTY1MjQ1ZTg2MmNiYgogICAgICBPUEVOQkxBU19OVU1fVEhSRUFEUzogJzEnCiAgICAgIE9NUF9OVU1fVEhSRUFEUzogJzEnCiAgICAgIE1LTF9OVU1fVEhSRUFEUzogJzEnCiAgICBzdGVwczoKICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVwLXB5dGhvbkB2NQogICAgICAgIHdpdGg6CiAgICAgICAgICBweXRob24tdmVyc2lvbjogJzMuMTInCiAgICAgIC0gbmFtZTogUGFydGlhbCBwdWxsLCBjb21wYXJlIGFsbCB0aHJlZSBydWxlcywgYW5kIHJlc3RvcmUgZXhhY3Qgc291cmNlCiAgICAgICAgc2hlbGw6IGJhc2gKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICBleHBvcnQgR0lUX0NPTkZJR19DT1VOVD0xIEdJVF9DT05GSUdfS0VZXzA9aHR0cC5odHRwczovL2dpdGh1Yi5jb20vLmV4dHJhaGVhZGVyCiAgICAgICAgICBHSVRfQ09ORklHX1ZBTFVFXzA9IkFVVEhPUklaQVRJT046IGJhc2ljICQocHJpbnRmICclcycgIngtYWNjZXNzLXRva2VuOiRHSF9UT0tFTiIgfCBiYXNlNjQgLXcwKSIKICAgICAgICAgIGV4cG9ydCBHSVRfQ09ORklHX1ZBTFVFXzAKICAgICAgICAgIGdpdCBjbG9uZSAtLXF1aWV0IC0tZGVwdGg9MzIgLS1maWx0ZXI9YmxvYjpub25lIC0tc3BhcnNlIC0tbm8tY2hlY2tvdXQgImh0dHBzOi8vZ2l0aHViLmNvbS8kR0lUSFVCX1JFUE9TSVRPUlkuZ2l0IiBzb3VyY2UKICAgICAgICAgIHB5dGhvbiAtIDw8J1BZJwogICAgICAgICAgaW1wb3J0IGhhc2hsaWIsanNvbixvcyxwYXRobGliLHN1YnByb2Nlc3MKICAgICAgICAgIGZyb20gYmFzZTY0IGltcG9ydCBiNjRkZWNvZGUKICAgICAgICAgIGZyb20gdXJsbGliLnJlcXVlc3QgaW1wb3J0IFJlcXVlc3QsdXJsb3BlbgogICAgICAgICAgZGVmIGZldGNoKG9pZCk6CiAgICAgICAgICAgICAgcmVxPVJlcXVlc3QoImh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvIitvcy5lbnZpcm9uWyJHSVRIVUJfUkVQT1NJVE9SWSJdKyIvZ2l0L2Jsb2JzLyIrb2lkLAogICAgICAgICAgICAgICAgICAgICAgICAgIGhlYWRlcnM9eyJBdXRob3JpemF0aW9uIjoiQmVhcmVyICIrb3MuZW52aXJvblsiR0hfVE9LRU4iXSwiQWNjZXB0IjoiYXBwbGljYXRpb24vdm5kLmdpdGh1Yitqc29uIn0pCiAgICAgICAgICAgICAgd2l0aCB1cmxvcGVuKHJlcSx0aW1lb3V0PTYwKSBhcyBmOiBvYmo9anNvbi5sb2FkKGYpCiAgICAgICAgICAgICAgYXNzZXJ0IDA8b2JqWyJzaXplIl08MTAwMDAwLChvaWQsb2JqWyJzaXplIl0pCiAgICAgICAgICAgICAgcmF3PWI2NGRlY29kZShvYmpbImNvbnRlbnQiXSkKICAgICAgICAgICAgICBhc3NlcnQgaGFzaGxpYi5zaGExKGIiYmxvYiAiK3N0cihsZW4ocmF3KSkuZW5jb2RlKCkrYiJcMCIrcmF3KS5oZXhkaWdlc3QoKT09b2lkCiAgICAgICAgICAgICAgcmV0dXJuIHJhdwogICAgICAgICAgcnVsZXM9eyJSRUFETUUubWQiOiI2Y2E4NzQxNTkzNjY0N2E4OTNlNmVhODU3MzVmOTY0OTgwNzdlMjdmIiwidG9waWNzL3Zpc2libGUtZmxleC1sYXJnZXItYW1wbGl0dWRlL1JFQURNRS5tZCI6IjFjNThkNmVmYWUyYzEzNTEyNWE5NWE2ZGMwMjg2NTYyN2EyYjA4MjIiLCJ0b3BpY3MvdmlzaWJsZS1mbGV4aWJsZS1jbG9zZWQtc3VyZmFjZS9SRUFETUUubWQiOiIwZmNkMDk1OGI0YzExZDMxMDYwMWE4YWRkMDgzMDg3ZDZjMDM4YjkwIn0KICAgICAgICAgIHJ1bGVzWyJSRUFETUUubWQiXT0iYTc4OWJiODEiCiAgICAgICAgICBwYXRobGliLlBhdGgoInJ1bGVzLmpzb24iKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocnVsZXMpKQogICAgICAgICAgcGF0aGxpYi5QYXRoKCJvbGQtcmVhZCIpLndyaXRlX3RleHQob3MuZW52aXJvblsiTEFTVF9SRUFEIl0rIlxuIikKICAgICAgICAgIHBhY2thZ2U9anNvbi5sb2FkcyhmZXRjaChvcy5lbnZpcm9uWyJORVdfU09VUkNFIl0pKQogICAgICAgICAgZm9yIHBhdGgsY29kZSBpbiBwYWNrYWdlLml0ZW1zKCk6CiAgICAgICAgICAgICAgYXNzZXJ0IHBhdGggPT0gImpvaW50X2NvbXBlbnNhdGVkX3Nob3VsZGVyLnB5IgogICAgICAgICAgICAgIHBhdGhsaWIuUGF0aChwYXRoKS53cml0ZV90ZXh0KGNvZGUpCiAgICAgICAgICBmb3Iga2V5LG5hbWUgaW4gWygiYWNiOTg3NDQ1OGZkZWU5ZDJlNzk2MDVjMzQ5MGQ4ZTQ1NDI4OGIyZCIsInNwaGVyaWNhbF9jYXJ0YW5fc2hvdWxkZXIucHkiKSwoIjg5ZDIxOTNmMmFlYWU4MDU4NjJjYTU0NDI0ZWRiMWYyNGQ0ZWFkM2IiLCJjb21wZW5zYXRlZF9tZXJpZGlhbi5weSIpLCgiNGRjNWY5MmM5NThiMjljMWZhZGUzMTdkOGZlYzE4ZTAxMWM2ZGVkYiIsImJyb2FkX3BoeXNpY2FsX3BvdGVudGlhbC5weSIpXToKICAgICAgICAgICAgICBwYXRobGliLlBhdGgobmFtZSkud3JpdGVfdGV4dChqc29uLmxvYWRzKGZldGNoKGtleSkpW25hbWVdKQogICAgICAgICAgcHJpb3I9anNvbi5sb2FkcyhmZXRjaCgiNTJhZjM3ZDIzNjRiYmI1NDNhYTZjNjJlNGQwMWIwNGUwMmUwOThjZCIpKQogICAgICAgICAgcGF0aGxpYi5QYXRoKCJmaXhlZF9kaXJpY2hsZXRfY2FwLnB5Iikud3JpdGVfdGV4dChwcmlvclsiZml4ZWRfZGlyaWNobGV0X2NhcC5weSJdKQogICAgICAgICAgUFkKICAgICAgICAgIHB5dGhvbiAtIDw8J1BZJyB8IGdpdCAtQyBzb3VyY2Ugc3BhcnNlLWNoZWNrb3V0IHNldCAtLW5vLWNvbmUgLS1zdGRpbgogICAgICAgICAgaW1wb3J0IGpzb24KICAgICAgICAgIGZvciBwYXRoIGluIGpzb24ubG9hZChvcGVuKCJydWxlcy5qc29uIikpOiBwcmludCgiLyIrcGF0aCkKICAgICAgICAgIFBZCiAgICAgICAgICBnaXQgLUMgc291cmNlIGNoZWNrb3V0IC0tcXVpZXQgbWFpbgogICAgICAgICAgZ2l0IC1DIHNvdXJjZSBmZXRjaCAtLXF1aWV0IC0tZGVwdGg9MSAtLWZpbHRlcj1ibG9iOm5vbmUgb3JpZ2luICIkKGNhdCBvbGQtcmVhZCkiCiAgICAgICAgICBjYXQgPiByZWFkX3J1bGVzLnB5IDw8J1BZJwogICAgICAgICAgaW1wb3J0IGRhdGV0aW1lLGpzb24scGF0aGxpYixzdWJwcm9jZXNzCiAgICAgICAgICBkZWYgZ2l0KCphKTogcmV0dXJuIHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsiZ2l0IiwiLUMiLCJzb3VyY2UiLCphXSx0ZXh0PVRydWUpLnN0cmlwKCkKICAgICAgICAgIG9sZD1wYXRobGliLlBhdGgoIm9sZC1yZWFkIikucmVhZF90ZXh0KCkuc3RyaXAoKQogICAgICAgICAgZ2l0KCJwdWxsIiwiLS1xdWlldCIsIi0tcmViYXNlIiwib3JpZ2luIiwibWFpbiIpCiAgICAgICAgICBuZXc9Z2l0KCJyZXYtcGFyc2UiLCJIRUFEIikKICAgICAgICAgIHJ1bGVzPWpzb24ubG9hZChvcGVuKCJydWxlcy5qc29uIikpCiAgICAgICAgICBmb3IgcGF0aCxleHBlY3RlZCBpbiBydWxlcy5pdGVtcygpOgogICAgICAgICAgICAgIGFjdHVhbD1naXQoInJldi1wYXJzZSIsbmV3KyI6IitwYXRoKQogICAgICAgICAgICAgIGRpZmY9Z2l0KCJkaWZmIixvbGQsbmV3LCItLSIscGF0aCkKICAgICAgICAgICAgICBpZiBkaWZmOiBwcmludChkaWZmLGZsdXNoPVRydWUpCiAgICAgICAgICAgICAgYXNzZXJ0IGFjdHVhbD09Z2l0KCJyZXYtcGFyc2UiLG9sZCsiOiIrcGF0aCkgYW5kIGFjdHVhbC5zdGFydHN3aXRoKGV4cGVjdGVkKSwocGF0aCxhY3R1YWwsZXhwZWN0ZWQpCiAgICAgICAgICBwcmludCgibmF0aXZlLXJlYWQiLGRhdGV0aW1lLmRhdGV0aW1lLm5vdyhkYXRldGltZS5VVEMpLmlzb2Zvcm1hdCgpLG5ldywidGhyZWUtcnVsZS1jb21wYXJpc29uIixmbHVzaD1UcnVlKQogICAgICAgICAgcGF0aGxpYi5QYXRoKCJvbGQtcmVhZCIpLndyaXRlX3RleHQobmV3KyJcbiIpCiAgICAgICAgICBQWQogICAgICAgICAgcHl0aG9uIHJlYWRfcnVsZXMucHkKICAgICAgICAgIGdpdCAtQyBzb3VyY2UgZmV0Y2ggLS1xdWlldCAtLWRlcHRoPTEgLS1maWx0ZXI9YmxvYjpub25lIG9yaWdpbiBhMWM0ZjI3MDg5NGExMDRlODdjMTkzNzlmMzBiZGRjYWM4YmIzNzVmCiAgICAgICAgICBnaXQgLUMgc291cmNlIHNob3cgYTFjNGYyNzA4OTRhMTA0ZTg3YzE5Mzc5ZjMwYmRkY2FjOGJiMzc1Zjp0b3BpY3MvdmlzaWJsZS1mbGV4LWxhcmdlci1hbXBsaXR1ZGUvc2NyaXB0cy9yMTYwMC9kaXJlY3RlZF9nZW9tZXRyeS5weSA+IGRpcmVjdGVkX2dlb21ldHJ5LnB5CiAgICAgICAgICB0ZXN0ICIkKGdpdCBoYXNoLW9iamVjdCBkaXJlY3RlZF9nZW9tZXRyeS5weSkiID0gIjU5OTg4M2VlNDQ3YWQ1Y2MxODc1Njc0ZDJlZTcxMmIzMmJjOTgzOTYiCiAgICAgICAgICBnaXQgLUMgc291cmNlIGZldGNoIC0tcXVpZXQgLS1kZXB0aD0xIC0tZmlsdGVyPWJsb2I6bm9uZSBvcmlnaW4gNTM1ZTViZWZkZTk5NTFiNTE2YWVjNWFhOGQwYWFhMjc3YmIyZmU4YwogICAgICAgICAgZ2l0IC1DIHNvdXJjZSBzaG93IDUzNWU1YmVmZGU5OTUxYjUxNmFlYzVhYThkMGFhYTI3N2JiMmZlOGM6dG9waWNzL3Zpc2libGUtZmxleC1sYXJnZXItYW1wbGl0dWRlL3NjcmlwdHMvcjE3MzYvc2VsZWN0ZWQtZW5kcG9pbnQtY2VydGlmaWNhdGUuanNvbiA+IHNlbGVjdGVkLmpzb24KICAgICAgICAgIHRlc3QgIiQoZ2l0IGhhc2gtb2JqZWN0IHNlbGVjdGVkLmpzb24pIiA9ICI5NTUwNjhiMmZlYWFlOGM1MDBlMWNiMzc1ZDkwMGYwYzBmZGFkYjhkIgogICAgICAgICAgcHl0aG9uIC0gPDwnUFknCiAgICAgICAgICBpbXBvcnQgcGF0aGxpYixqc29uCiAgICAgICAgICBwYXRobGliLlBhdGgoImFjdHVhbF9lbmRwb2ludHMucHkiKS53cml0ZV90ZXh0KGpzb24ubG9hZHMocGF0aGxpYi5QYXRoKCJzZWxlY3RlZC5qc29uIikucmVhZF90ZXh0KCkpWyJhY3R1YWxfZW5kcG9pbnRzLnB5Il0pCiAgICAgICAgICBQWQogICAgICAgICAgZ2l0IC1DIHNvdXJjZSBmZXRjaCAtLXF1aWV0IC0tZGVwdGg9MSAtLWZpbHRlcj1ibG9iOm5vbmUgb3JpZ2luIDMwZTViZjg5NjdjNmRlZThkN2E3ZDk5Mjg3MmQwNWQ4M2RiYWU1NmQKICAgICAgICAgIGdpdCAtQyBzb3VyY2Ugc2hvdyAzMGU1YmY4OTY3YzZkZWU4ZDdhN2Q5OTI4NzJkMDVkODNkYmFlNTZkOi5naXRodWIvd29ya2Zsb3dzL2xhcmdlci02YjgxMTkzOS1vc2MtZnJvemVuLW1ldHJpYy55bWwgPiBtb2JpbGUtcGFyZW50LnltbAogICAgICAgICAgcHl0aG9uIC0gPDwnUFlfUkVTVE9SRScKICAgICAgICAgIGZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAogICAgICAgICAgaW1wb3J0IGpzb24sdGV4dHdyYXAKICAgICAgICAgIHJhdz1QYXRoKCdtb2JpbGUtcGFyZW50LnltbCcpLnJlYWRfdGV4dCgpCiAgICAgICAgICBhPSIgICAgICAgICAgY2F0ID4gbW9iaWxlX3JpbV9zaG91bGRlcnMucHkgPDwnUFlfTU9CSUxFJ1xuIgogICAgICAgICAgYj0iXG4gICAgICAgICAgUFlfTU9CSUxFXG4iCiAgICAgICAgICBhc3NlcnQgcmF3LmNvdW50KGEpPT0xCiAgICAgICAgICBzcmM9dGV4dHdyYXAuZGVkZW50KHJhdy5zcGxpdChhKVsxXS5zcGxpdChiKVswXSkrJ1xuJwogICAgICAgICAgcGF0Y2hlcz1qc29uLmxvYWRzKCJbW1wiY2xhc3MgTW9kZWw6XCIsXCJkZWYgbm9ybWFsaXplZF9yZWNpcHJvY2FsKGEsYix0LHYpOlxcbiAgICAjIERpdmlkZSB0aGUgdHVybiBlcXVhdGlvbiBieSB0KDEtdCkgYW5hbHl0aWNhbGx5LCBpbmNsdWRpbmcgYm90aCBlbmRzLlxcbiAgICBkZWx0YT1iLWE7bG9ncz1qLmxvZyhiL2EpXFxuICAgIGRlZiBSKHgpOlxcbiAgICAgICAgej12K3hbOixOb25lXSpkZWx0YS1sb2dzO209ai5tYXhpbXVtKHosMC4pXFxuICAgICAgICB1PWouZXhwKHotbSk7dz1qLmV4cCgtbSk7ZGVuPSgxLXRbOixOb25lXSkqdyt0WzosTm9uZV0qdVxcbiAgICAgICAgcmV0dXJuIGoubWVhbihkZWx0YSoodS13KS9kZW4sYXhpcz0xKVxcbiAgICBkZWYgcm9vdChmdW4sZ3Vlc3MpOlxcbiAgICAgICAgZGVmIHN0ZXAoXyxscik6XFxuICAgICAgICAgICAgbG8saGk9bHI7bWlkPShsbytoaSkqLjU7ej1mdW4obWlkKVxcbiAgICAgICAgICAgIHJldHVybiBqLndoZXJlKHo8MCxtaWQsbG8pLGoud2hlcmUoejwwLGhpLG1pZClcXG4gICAgICAgIGxvLGhpPWpheC5sYXguZm9yaV9sb29wKDAsNTUsc3RlcCwoai5mdWxsX2xpa2UoZ3Vlc3MsLTQwLiksai5mdWxsX2xpa2UoZ3Vlc3MsNDAuKSkpXFxuICAgICAgICByZXR1cm4gKGxvK2hpKSouNVxcbiAgICBkZWYgdGFuZyhmdW4seSk6cmV0dXJuIHkvZnVuKGoub25lc19saWtlKHkpKVxcbiAgICBsYW09amF4LmxheC5jdXN0b21fcm9vdChSLGouemVyb3NfbGlrZSh0KSxyb290LHRhbmcpXFxuICAgIHo9ditsYW1bOixOb25lXSpkZWx0YTttPWoubWF4aW11bSh6LDAuKTtwPWouZXhwKHotbSk7dz1qLmV4cCgtbSlcXG4gICAgdT10WzosTm9uZV0qcC8oKDEtdFs6LE5vbmVdKSp3K3RbOixOb25lXSpwKVxcbiAgICBzcGVlZD1hKmIvKCgxLXUpKmIrdSphKVxcbiAgICByZXR1cm4gc3BlZWQsdSxsYW0sUihsYW0pXFxuXFxuZGVmIGNvbnZlcnNpb24oc2VlZCxvcmRlcnMseCxxLHQpOlxcbiAgICBuLG0saz1tYXAoaW50LG9yZGVycyk7VD1zcGgudGltZWJhc2UodCxrKTtzeD1zcGguc3BhY2UoeCxuKTtzcT1zcGguYW5nbGUocSxtKVxcbiAgICBDPW5wLmVpbnN1bSgndGksaWprLT50amsnLFQsc2VlZC5yZXNoYXBlKGssbixtKzEpKTttYT1ucC5laW5zdW0oJ2R4aix0amstPmR0eGsnLHN4LEMpXFxuICAgIHVzZT1ucC5laW5zdW0oJ2R0eGsscWstPmR0eHEnLG1hLHNxWzBdKTt2cT1ucC5laW5zdW0oJ3R4ayxxay0+dHhxJyxtYVswXSxzcVsxXSlcXG4gICAgcmV0dXJuIG5wLnN0YWNrKCh1c2VbMF0sdXNlWzFdLHZxLHVzZVsyXSkpXFxuXFxuY2xhc3MgTW9kZWw6XCJdLFtcInNlbGYud2RhdGE9ZGlyZWN0aW9uX2RhdGEoMjU2LG5xKVwiLFwic2VsZi53ZGF0YT1kaXJlY3Rpb25fZGF0YSg1MTIsbnEpXFxuICAgICAgICBxaD1saW5zcGFjZXEoNTEyKTtlbmRzPXNwaC5waHlzaWNhbChucC5hcnJheShbMC5dKSxxaCk7YmI9W107cmF0ZXM9W11cXG4gICAgICAgIGZvciBwIGluIGVuZHM6XFxuICAgICAgICAgICAgcHA9cFs6LDBdO1QwPXNwaC51bml0KHBwWzJdKTtub3JtYWw9c3BoLnVuaXQobnAuY3Jvc3MoVDAscHBbMV0pKTtiYi5hcHBlbmQoc3BoLmRvdChub3JtYWwscHBbM10pKVxcbiAgICAgICAgICAgIFYsUVE9cHBbMl0scHBbNV07cmF0ZXMuYXBwZW5kKChWWzosMF0qUVFbOiwxXS1WWzosMV0qUVFbOiwwXSkvKFZbOiwwXSoqMitWWzosMV0qKjIpKVxcbiAgICAgICAgc2VsZi5ib3RoPWouYXNhcnJheShiYik7c2VsZi5yYXRlcz1qLmFzYXJyYXkocmF0ZXMpXCJdLFtcIiAgICAgICAgc2VsZi5zdHJvbmdCYXNlPShHLHJhZClcIixcIiAgICAgICAgc2VsZi5zdHJvbmdCYXNlPShHLHJhZCk7c2VsZi54eD14eFwiXSxbXCIgICAgZGVmIGJ1aWxkKHNlbGYsYyk6XCIsXCIgICAgZGVmIHB1dF9zZWVkKHNlbGYsc2VlZCxvcmRlcnMpOlxcbiAgICAgICAgc2VsZi5maWVsZC5yYWQ9ai5hc2FycmF5KHNlbGYuc3Ryb25nQmFzZVsxXStjb252ZXJzaW9uKHNlZWQsb3JkZXJzLHNlbGYueHgsbGluc3BhY2VxKHNlbGYubnEpLHNlbGYudGltZXMpKVxcbiAgICBkZWYgYnVpbGQoc2VsZixjKTpcIl0sW1wiICAgICAgICBhbmc9YVtOb25lXSt0WzosTm9uZV0qZCt0aGV0YUBzbi5UXFxuICAgICAgICB0dXJuPWFwW05vbmVdK3RbOixOb25lXSpkcCt0aGV0YUAoZnJlcSpjbykuVFwiLFwiICAgICAgICBhcixicj1zZWxmLnJhdGVzXFxuICAgICAgICAjIFRoZSBsb3ctZnJlcXVlbmN5IGJvdW5kZWQgb2RkcyBhbmQgZm91ciBtYXRlcmlhbCBjb250cm9scyBoYXZlIG5vXFxuICAgICAgICAjIHBvbGVzIGF0IHRoZSB2ZXJ5IGZsYXQgZW5kIG9mIGVpdGhlciBhY3R1YWwgd2Fpc3QgdHVybi5cXG4gICAgICAgIG9kZHM9ai5sb2coKGJyKy4yMikvKGFyKy4yMikpW05vbmVdKzMuNSpqLnRhbmgoKHRoZXRhQGNvLlQpLzMuNSlcXG4gICAgICAgIHR1cm4sd2VpZ2h0LGxhbSxwZXJpb2Q9bm9ybWFsaXplZF9yZWNpcHJvY2FsKGFyLGJyLHQsb2RkcylcXG4gICAgICAgIHBoaT1mZnRfcHJpbWl0aXZlKCh0dXJuLTEpWy4uLixOb25lXSlbLi4uLDBdXFxuICAgICAgICBhbmc9cVtOb25lXStwaGktcGhpWzosOjFdK2FbMF0rdFs6LE5vbmVdKmRbMF1cIl0sW1wiICAgICAgICBYWD1neFtOb25lLDosTm9uZV0qVStncVtOb25lLDosTm9uZV0qVisoSypEL0cvc2FmZSlbLi4uLE5vbmVdKk5cIixcIiAgICAgICAgYnh4PSgxLXdlaWdodCkqc2VsZi5ib3RoWzBdK3dlaWdodCpzZWxmLmJvdGhbMV1cXG4gICAgICAgIFhYPWd4W05vbmUsOixOb25lXSpVK2dxW05vbmUsOixOb25lXSpWK2J4eFsuLi4sTm9uZV0qTlwiXSxbXCIgICAgICAgIHJldHVybiBmLGtuLHR1cm4sY2xvY2tcIixcIiAgICAgICAgcmV0dXJuIGYsa24sdHVybixjbG9jayxsYW0scGVyaW9kXCJdLFtcImYsa24sdHVybixjbG9jaz1zZWxmLmJ1aWxkKGMpXCIsXCJmLGtuLHR1cm4sY2xvY2ssbGFtLHBlcmlvZD1zZWxmLmJ1aWxkKGMpXCJdLFtcIiAgICBkZWYgY2FsaWIoc2VsZixjKTpcIixcIiAgICBkZWYgcGVyaW9kKHNlbGYsYyk6XFxuICAgICAgICB2YWxzPXNlbGYuYnVpbGQoYyk7cmV0dXJuIGoubWF4KGFicyh2YWxzWy0yXSkpLGoubWF4KGFicyh2YWxzWy0xXSkpXFxuICAgIGRlZiBjYWxpYihzZWxmLGMpOlwiXSxbXCIgICAgbnMsbnEsbnQsbW9kZXMsb3JkZXIsc3RlcHM9KCgzMCw0Nyw5LDcsMywyNCksKDM4LDU5LDExLDksMywzMCkpW3dvcmRdXFxuICAgIHR0PSgxLW5wLmNvcyhucC5waSpucC5hcmFuZ2UobnQpLyhudC0xKSkpLzJcIixcIiAgICBpZiB3b3JkIT0wOnJhaXNlIFZhbHVlRXJyb3IoJ25ldyByZWNpcHJvY2FsLXR1cm4gcGh5c2ljYWwgbW90aGVyJylcXG4gICAgbnMsbnEsbnQsbW9kZXMsb3JkZXIsc3RlcHM9NDAsNzUsMTMsOSw0LDM2XFxuICAgIHR0PW5wLnNvcnQobnAucl9bKDEtbnAuY29zKG5wLnBpKm5wLmFyYW5nZShudCkvKG50LTEpKSkvMiwuMDA2LC4wMjgsLjk3NCwuOTk0XSlcIl0sW1wiICAgIG9sZD1zcGguRmllbGQoMTIsMjMsbnAuYXJyYXkoWzAuLC41LDEuXSksKDYsNCwyKSxGYWxzZSlcXG4gICAgYz1ucC56ZXJvcyhhLm52YXIpO2NbOmEubmZpZWxkXT1wcm9sb25nKHNlZWQsb2xkLGEuZmllbGQpXCIsXCIgICAgZGF0PW5wLmxvYWQoJ3dvcmQtemVyby9tb2JpbGUtcGh5c2ljYWwtcmltcy5ucHonKVxcbiAgICBpZiBub3QgbnAuYXJyYXlfZXF1YWwoZGF0Wydtb3RoZXInXSxiYXNlKTpyYWlzZSBWYWx1ZUVycm9yKCdpbmNvcnJlY3QgcGh5c2ljYWwgbWVyaWRpYW4nKVxcbiAgICBpbk9yZGVycz1kYXRbJ29yZGVycyddO24wPWluT3JkZXJzWzBdKihpbk9yZGVyc1sxXSsxKSppbk9yZGVyc1syXTtwcmlvcj1kYXRbJ2NvbnRyb2xzJ107c2VlZD1wcmlvcls6bjBdXFxuICAgIGEucHV0X3NlZWQoc2VlZCxpbk9yZGVycyk7cHJvYmUucHV0X3NlZWQoc2VlZCxpbk9yZGVycylcXG4gICAgYz1ucC56ZXJvcyhhLm52YXIpO2V4dHJhPWNbYS5uZmllbGQ6XS5yZXNoYXBlKG9yZGVyLDgpXFxuICAgICMgVGhlIGNhcCByZXRhaW5zIHRoZSBtZWFzdXJlZCBwaGFzZS9wb3NlLiBUaGUgb2RkcyBkZXNjcmliZSBhIGdlbnVpbmVseVxcbiAgICAjIG5ldyBhbmd1bGFyIHBhdGggYmV0d2VlbiB0aGUgZXhhY3Qgc2FtZSB3YWlzdCBlbmRwb2ludHMuXFxuICAgIGV4dHJhWzppbk9yZGVyc1syXSw0Ol09cHJpb3JbbjA6XS5yZXNoYXBlKC0xLDgpWzosNDpdXCJdLFtcIiAgICBpZiBtaW4oYXVkaXRbOjVdKTw9MCBvciBub3QgbnAuaXNmaW5pdGUoYXVkaXQpLmFsbCgpOnJhaXNlIFZhbHVlRXJyb3IoKCdpbnZhbGlkIHByaW1hcnkgc2VlZCcsYXVkaXQpKVwiLFwiICAgIGlmIG1pbihhdWRpdFs6NV0pPD0wIG9yIG5vdCBucC5pc2Zpbml0ZShhdWRpdCkuYWxsKCk6XFxuICAgICAgICBmcm9tIHNjaXB5Lm9wdGltaXplIGltcG9ydCBtaW5pbWl6ZVxcbiAgICAgICAgZml4ZWQ9ai5hc2FycmF5KGNbYS5uZmllbGQ6XSlcXG4gICAgICAgIGRlZiBsb3NzKHopOlxcbiAgICAgICAgICAgIGNjPWouY29uY2F0ZW5hdGUoKHosZml4ZWQpKTtvPVtdXFxuICAgICAgICAgICAgZm9yIG9iaiBpbiAoYSxwcm9iZSk6XFxuICAgICAgICAgICAgICAgIGZmLCpfPW9iai5idWlsZChjYyk7XyxfLF8sXyxfLGdhcCxheCx5LCpfPWZmLnJ1bihjY1s6YS5uZmllbGRdKVxcbiAgICAgICAgICAgICAgICBvKz1bai5tZWFuKGoubWluaW11bSgwLixnYXAtLjAzNCkqKjIpLGoubWVhbihqLm1pbmltdW0oMC4sYXgtLjAzNCkqKjIpXVxcbiAgICAgICAgICAgIHJldHVybiBzdW0obykrMWUtMTEqai5zdW0oeip6KVxcbiAgICAgICAgZmc9amF4LmppdChqYXgudmFsdWVfYW5kX2dyYWQobG9zcykpXFxuICAgICAgICBkZWYgZngoeik6XFxuICAgICAgICAgICAgdixkPWZnKHopO3JldHVybiBmbG9hdCh2KSxucC5hc2FycmF5KGQpXFxuICAgICAgICByZXN1bHQ9bWluaW1pemUoZngsY1s6YS5uZmllbGRdLG1ldGhvZD0nTC1CRkdTLUInLGphYz1UcnVlLG9wdGlvbnM9ZGljdChtYXhpdGVyPTE0MCxmdG9sPTFlLTE3LGd0b2w9MWUtMTIpKVxcbiAgICAgICAgY1s6YS5uZmllbGRdPXJlc3VsdC54O2F1ZGl0PW5wLmFzYXJyYXkoc3QoYykpXFxuICAgICAgICBwcmludCgnUkVDSVBST0NBTF9SQURJVVNfUkVQQUlSJyxyZXN1bHQubml0LGF1ZGl0LnRvbGlzdCgpLGZsdXNoPVRydWUpXFxuICAgICAgICBpZiBtaW4oYXVkaXRbOjVdKTw9MCBvciBub3QgbnAuaXNmaW5pdGUoYXVkaXQpLmFsbCgpOnJhaXNlIFZhbHVlRXJyb3IoKCdpbnZhbGlkIGNvcnJlY3RlZCBzZWVkJyxhdWRpdCkpXFxuICAgIHBwPWEucGVyaW9kKGMpXFxuICAgIGlmIHBwWzBdPj0zOS45OSBvciBwcFsxXT4yZS0xMTpyYWlzZSBWYWx1ZUVycm9yKCgnYWN0dWFsIHR1cm4gbm9ybWFsaXphdGlvbicscHApKVwiXSxbXCIgICAgRj1Nb2RlbCg5Mis4KndvcmQsMTIzKzEyKndvcmQsbnAuc29ydChucC5yX1tucC5saW5zcGFjZSgwLiwxLiwyMSksLjAxNzMsLjA4MzEsLjE5NzcsLjM0NzUxLC42MjEwOSwuODY3MTcsLjk1NDIxXSksYmFzZSxtb2RlcyxvcmRlcilcXG4gICAgb2JzPW5wLmFzYXJyYXkoamF4LmppdChGLnN0YXQpKGMpKTtmdWxsPUYuY2FsaWIoYylcIixcIiAgICB0cz1ucC5zb3J0KG5wLnJfW25wLmxpbnNwYWNlKDAuLDEuLDI1KSwuMDAxMywuMDA0NywuMDA5MSwuMDE3MywuMDI4NywuMDgxMywuMzQxMywuNjIyMSwuOTYzMywuOTgzNywuOTkzMSwuOTk4M10pXFxuICAgIEY9TW9kZWwoMTA5LDE4OSx0cyxiYXNlLG1vZGVzLG9yZGVyKTtGLnB1dF9zZWVkKHNlZWQsaW5PcmRlcnMpXFxuICAgIG9icz1ucC5hc2FycmF5KGpheC5qaXQoRi5zdGF0KShjKSk7ZnVsbD1GLmNhbGliKGMpXFxuICAgIHBlcj1bZmxvYXQocCkgZm9yIHAgaW4gRi5wZXJpb2QoYyldXFxuICAgIGlmIHBlclswXT49MzkuOTkgb3IgcGVyWzFdPjJlLTExOnJhaXNlIFZhbHVlRXJyb3IoKCdpbmRlcGVuZGVudCB0dXJuIG5vcm1hbGl6YXRpb24nLHBlcikpXFxuICAgIEZGLCpfPUYuYnVpbGQoYyk7WCxVLFY9W25wLmFzYXJyYXkoeikgZm9yIHogaW4gamF4LmppdChGRi5ydW4pKGNbOkZGLm5maWVsZF0pWy00Oi0xXV1cXG4gICAgWFg9bnAuZ3JhZGllbnQoVSxGLmZpZWxkLmgsYXhpcz0xLGVkZ2Vfb3JkZXI9MilcXG4gICAgWFhbOiwyOi0yXT0oVVs6LDotNF0tOCpVWzosMTotM10rOCpVWzosMzotMV0tVVs6LDQ6XSkvKDEyKkYuZmllbGQuaClcXG4gICAgUVE9c3BoLmRxKFYsMik7WFE9c3BoLmRxKFUsMik7Tj1zcGgudW5pdChucC5jcm9zcyhWLFUpKTtnPXNwaC5kb3RcXG4gICAgRT1nKFUsVSk7Zj1nKFUsVik7Rz1nKFYsVik7RD1FKkctZipmXFxuICAgIEE9ZyhOLFhYKTtCPWcoTixYUSk7Qz1nKE4sUVEpO0g9KEcqQS0yKmYqQitFKkMpLygyKkQpO0s9KEEqQy1CKkIpL0RcXG4gICAgY3VyPW5wLmFicyhIKStucC5zcXJ0KG5wLm1heGltdW0oMCxIKkgtSykpO2dnPW5wLmFzYXJyYXkoZnVsbFsnZ3JhbUJ5VGltZSddKVxcbiAgICBmdWxsLnVwZGF0ZSh0aW1lPXRzLnRvbGlzdCgpLHBlcmlvZD1wZXIsZmluaXRlU2hhcGVCeVRpbWU9Y3VyLm1heChheGlzPSgxLDIpKS50b2xpc3QoKSxcXG4gICAgICAgICAgICAgICAgd29yc3RHcmFtVGltZT10c1tucC5hcmdtYXgoZ2csYXhpcz0wKV0udG9saXN0KCkpXFxuICAgIHByaW50KCdSRUNJUFJPQ0FMX1RJTUVfTUFYJyxmdWxsWyd3b3JzdEdyYW1UaW1lJ10scGVyLG5wLm1heChjdXIpLGZsdXNoPVRydWUpXCJdLFtcIm5wLnNhdmV6X2NvbXByZXNzZWQoJ21vYmlsZS1waHlzaWNhbC1yaW1zLm5weicsY29udHJvbHM9Yyxtb3RoZXI9YmFzZSxvcmRlcnM9W21vZGVzLDYsb3JkZXJdKVwiLFwibnAuc2F2ZXpfY29tcHJlc3NlZCgnbW9iaWxlLXBoeXNpY2FsLXJpbXMubnB6Jyxjb250cm9scz1jLGZpeGVkU2VlZD1zZWVkLGZpeGVkT3JkZXJzPWluT3JkZXJzLG1vdGhlcj1iYXNlLG9yZGVycz1bbW9kZXMsNixvcmRlcl0pXCJdLFtcIiAgICBzZWVkPW5wLmxvYWQoJ2pvaW50LXByaW9yL2pvaW50LW1lcmlkaWFuLXNob3VsZGVyLm5weicpWydjb250cm9sJ11cIixcIiAgICAjIFRoZSBwcmlvciBhY2NlcHRlZCBmaW5lLWNvbnRyb2wgYXJjaGl2ZSBpcyB0aGUgY29tcGxldGUgbmV3IHNlZWQuXCJdLFtcIiAgICAgICAgcmV0dXJuIGouc3RhY2soW21pKGdhcCksbWkoYXgpLG1pKHkpLG1pKGFicyhrbikpLG1pKHR1cm4pLG1hKGFicyhncmFtWy4uLiwwXSkpLG1hKGFicyhncmFtWy4uLiwxXSkpLFxcbiAgICAgICAgICAgICAgICAgICAgICAgIG1hKGFicyhncmFtWy4uLiwyXSkpLGRpc3QoeCksZGlzdCh1KSxkaXN0KHYpLGRpc3QodXgpLG1pKGNsb2NrKSxtYShjbG9jayldKVwiLFwiICAgICAgICBkbCxwZT1zZWxmLnBlcmlvZChjKVxcbiAgICAgICAgcmV0dXJuIGouc3RhY2soW21pKGdhcCksbWkoYXgpLG1pKHkpLG1pKGFicyhrbikpLG1pKHR1cm4pLG1hKGFicyhncmFtWy4uLiwwXSkpLG1hKGFicyhncmFtWy4uLiwxXSkpLFxcbiAgICAgICAgICAgICAgICAgICAgICAgIG1hKGFicyhncmFtWy4uLiwyXSkpLGRpc3QoeCksZGlzdCh1KSxkaXN0KHYpLGRpc3QodXgpLG1pKGNsb2NrKSxtYShjbG9jayksZGwscGVdKVwiXSxbXCJpZiBub3QgbnAuaXNmaW5pdGUoc3MpLmFsbCgpIG9yIG1pbihzc1s6NV0pPD0wIG9yIHNzWzBdPC4wMDggb3Igc3NbM108a21pbiBvciBzc1s0XTx0bWluIG9yIG5vdCBjb3N0PG9iaiooMS0xZS0xMCk6XCIsXCJpZiBub3QgbnAuaXNmaW5pdGUoc3MpLmFsbCgpIG9yIG1pbihzc1s6NV0pPD0wIG9yIHNzWzBdPC4wMDggb3Igc3NbM108a21pbiBvciBzc1s0XTx0bWluIG9yIHNzWzE0XT49MzkuOTkgb3Igc3NbMTVdPjJlLTEwIG9yIG5vdCBjb3N0PG9iaiooMS0xZS0xMCk6XCJdXSIpCiAgICAgICAgICBmb3Igb3JpZ2luYWwscmV2aXNlZCBpbiBwYXRjaGVzOgogICAgICAgICAgICAgIGFzc2VydCBzcmMuY291bnQob3JpZ2luYWwpPT0oMiBpZiBvcmlnaW5hbD09J2Ysa24sdHVybixjbG9jaz1zZWxmLmJ1aWxkKGMpJyBlbHNlIDEpCiAgICAgICAgICAgICAgc3JjPXNyYy5yZXBsYWNlKG9yaWdpbmFsLHJldmlzZWQpCiAgICAgICAgICBQYXRoKCdtb2JpbGVfcmltX3Nob3VsZGVycy5weScpLndyaXRlX3RleHQoc3JjKQogICAgICAgICAgUFlfUkVTVE9SRQogICAgICAgICAgcHl0aG9uIC1tIHB5X2NvbXBpbGUgZGlyZWN0ZWRfZ2VvbWV0cnkucHkgYWN0dWFsX2VuZHBvaW50cy5weSBmaXhlZF9kaXJpY2hsZXRfY2FwLnB5IGpvaW50X2NvbXBlbnNhdGVkX3Nob3VsZGVyLnB5IG1vYmlsZV9yaW1fc2hvdWxkZXJzLnB5CiAgICAgICAgICBwaXAgLS1kaXNhYmxlLXBpcC12ZXJzaW9uLWNoZWNrIC0tcXVpZXQgaW5zdGFsbCBweXRob24tZmxpbnQ9PTAuOC4wIHN5bXB5PT0xLjE0LjAgbnVtcHk9PTIuMi42IHNjaXB5PT0xLjE1LjMgImpheFtjcHVdPT0wLjQuMzgiCiAgICAgIC0gbmFtZTogUmVzdG9yZSB0aGUgaW5kZXBlbmRlbnRseSBlbmNsb3NlZCBDYXJ0ZXNpYW4gcG9sYXIgZGlzayBhdCBpdHMgb3JpZ2luYWwgcmVwcmVzZW50YXRpdmUKICAgICAgICBydW46IHwKICAgICAgICAgIHB5dGhvbiAtIDw8J1BZJwogICAgICAgICAgaW1wb3J0IG9zLGhhc2hsaWIsemlwZmlsZSxwYXRobGliLHN1YnByb2Nlc3MKICAgICAgICAgIGl0ZW1zPVtbMTY1MTcxNTEzODMsMTQ5NzE3NjMsImVkYWI4NmQyMjk4MGI1YTkwM2IxZjY5MzA5MzM4ODFjNjdiMDc4MDFhM2RiOGIzZjFlM2FjODYyZGE1ZTcwZmYiLCJzb3VyY2UtZGF0YSIsIndob2xlLXJhZGlhbC1jYXJ0ZXNpYW4tY2FwIl1dCiAgICAgICAgICBpbXBvcnQgb3MKICAgICAgICAgIHdvcmQ9aW50KG9zLmVudmlyb25bIlNFQ1RJT04iXSkKICAgICAgICAgIGl0ZW1zLmFwcGVuZChbMTY1MjIxMTg5OTAsODc2MiwiMjhjMWRkMmZlZDhmMWIxMTViNTIxOWU3NGY4NjYxMjIwMjY2ZDVhMGFkNjg0YjdlOGQ3ODhhMmRjNTlhMjA0MyIsIndvcmQtemVybyIsIm1vYmlsZS1waHlzaWNhbC1yaW1zIl0pCiAgICAgICAgICBpdGVtcy5hcHBlbmQoW1sxNjUxODU3NDM1NSwzNDExLCIxNzlkNTJiNjhjNzk3MjU5NWQ1NTQ2OWZkNGRkNmY0ZmVkOGY3ZWE4ZTJkZDc0ZmM1YmExOGZiZGVlZjk4ZTI2IiwibW90aGVyLWRhdGEiLCJicm9hZC1wb3RlbnRpYWwiXSxbMTY1MTgxNDk1MjksMzQzOSwiZjQ0ZTBhNzkwZmI5YmFhMWFiOWIxYjc0NmRiYTc2NWI4OWYxMWQwNTIzNTQ1MWJkNTZiZWZhNTM2ZGYzZWYwNyIsIm1vdGhlci1kYXRhIiwiYnJvYWQtcG90ZW50aWFsIl1dW3dvcmRdKQogICAgICAgICAgZm9yIGl0ZW0sc2l6ZSxzaGEsZCxwcmUgaW4gaXRlbXM6CiAgICAgICAgICAgICAgdXJsPSJodHRwczovL2FwaS5naXRodWIuY29tL3JlcG9zLyIrb3MuZW52aXJvblsiR0lUSFVCX1JFUE9TSVRPUlkiXSsiL2FjdGlvbnMvYXJ0aWZhY3RzLyIrc3RyKGl0ZW0pKyIvemlwIgogICAgICAgICAgICAgIHo9cGF0aGxpYi5QYXRoKHN0cihpdGVtKSsiLnppcCIpCiAgICAgICAgICAgICAgc3VicHJvY2Vzcy5ydW4oWyJjdXJsIiwiLWZzU0wiLCItLXJldHJ5IiwiMyIsIi1IIiwiQXV0aG9yaXphdGlvbjogQmVhcmVyICIrb3MuZW52aXJvblsiR0hfVE9LRU4iXSx1cmwsIi0tb3V0cHV0IixzdHIoeildLGNoZWNrPVRydWUpCiAgICAgICAgICAgICAgYXNzZXJ0IHouc3RhdCgpLnN0X3NpemU9PXNpemUgYW5kIGhhc2hsaWIuc2hhMjU2KHoucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKT09c2hhCiAgICAgICAgICAgICAgb3V0PXBhdGhsaWIuUGF0aChkKTtvdXQubWtkaXIoKQogICAgICAgICAgICAgIHdpdGggemlwZmlsZS5aaXBGaWxlKHopIGFzIGY6CiAgICAgICAgICAgICAgICAgIGFzc2VydCBzb3J0ZWQoZi5uYW1lbGlzdCgpKT09W3ByZSsiLmpzb24iLHByZSsiLm5weiJdCiAgICAgICAgICAgICAgICAgIGZvciBwIGluIGYubmFtZWxpc3QoKToob3V0L3ApLndyaXRlX2J5dGVzKGYucmVhZChwKSkKICAgICAgICAgIFBZCiAgICAgIC0gbmFtZTogVHJhbnNwb3J0IHRoZSBhY3R1YWwgd2Fpc3QgZnJhbWUgYW5kIGZpdCB0aGUgZnVsbCBzcGhlcmljYWwgYW5udWx1cyB0byB0aGUgZml4ZWQgY2FwIHJpbQogICAgICAgIHJ1bjogfAogICAgICAgICAgcHl0aG9uIC0gPDwnUFknCiAgICAgICAgICBpbXBvcnQgc3VicHJvY2VzcwogICAgICAgICAgcD1zdWJwcm9jZXNzLlBvcGVuKFsicHl0aG9uIiwibW9iaWxlX3JpbV9zaG91bGRlcnMucHkiXSkKICAgICAgICAgIHdoaWxlIFRydWU6CiAgICAgICAgICAgICAgdHJ5OiByYz1wLndhaXQodGltZW91dD0zMDAwKTticmVhawogICAgICAgICAgICAgIGV4Y2VwdCBzdWJwcm9jZXNzLlRpbWVvdXRFeHBpcmVkOiBzdWJwcm9jZXNzLnJ1bihbInB5dGhvbiIsInJlYWRfcnVsZXMucHkiXSxjaGVjaz1UcnVlKQogICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChyYykKICAgICAgICAgIFBZCiAgICAgIC0gdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICBpZjogYWx3YXlzKCkKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogcmVjaXByb2NhbC1ub3JtYWwtY3VydmF0dXJlLXNob3VsZGVyLSR7eyBtYXRyaXgucGFydCB9fQogICAgICAgICAgcGF0aDogfAogICAgICAgICAgICBtb2JpbGUtcGh5c2ljYWwtcmltcy5qc29uCiAgICAgICAgICAgIG1vYmlsZS1waHlzaWNhbC1yaW1zLm5wegogICAgICAgICAgcmV0ZW50aW9uLWRheXM6IDMwCg==').decode()
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
