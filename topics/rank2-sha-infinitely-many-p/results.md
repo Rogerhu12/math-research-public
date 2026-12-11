@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1934（The full primary profile on one block and the exact point determinant at every pair）**。原矩在每个参考可逆的惯性对上，截断赋值等于整个通常主部阶的赋值加两倍有理点约化行列式的赋值。一组辅助素数的嵌套子集同时达到各偶数阶的最小赋值，随深度恢复全部有限因子和可除余秩。[完整证明](results/R1934-the-full-primary-profile-on-one-block-and-the-exact-point-determinant-at-every-pair.md)。
+
 - **R1933（An integral convolution unit and the translated Bianchi cocycle for the entire marked central column）**。用原曲线四挠点构造增广为 (π−1)/6 的整群环单位，使同一 K 有理相关和保留各辅助 q 幂角色的整个真实中心列。完整旧标记的相关和由固定 180 层 Sczech 余循环给出，共有固定外分母，整列欧氏字长为 O(ℓ log ℓ)。[完整证明](results/R1933-an-integral-convolution-unit-and-the-translated-bianchi-cocycle-for-the-entire-marked-central-column.md)。
 
 - **R1932（Full relative Kato lifts for every strict torsor with auxiliary ramification only at transposition reflection primes）**。每个真实严格类的已归一 Kato 双列均可升入整条带标记曲线的相对 étale 二阶上同调。Lefschetz 铅笔确保惯性固定标，额外允许分歧均可限制到旧射线上的单对换反射素位，各处实际惯性行只在两标间取相反值。[完整证明](results/R1932-full-relative-kato-lifts-for-every-strict-torsor-with-auxiliary-ramification-only-at-a-single-transposition.md)。

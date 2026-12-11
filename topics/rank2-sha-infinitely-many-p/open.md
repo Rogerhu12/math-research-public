@@ -8,6 +8,10 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 全部偶数阶混合矩的最小赋值
+
+[精确公式](notes/2026-12-11-the-full-primary-profile-on-one-block-and-the-exact-point-determinant-at-every-pair.md)中，最小有界赋值对应的字母数就是通常余秩。须证明在无穷多个惯性研究素数上该数为二。已知所有偶数辅助集在野塔中给非零剩余级数，待证两字母在零点的取值至少有一次不被相应深度整除。
+
 ## 两个指定对数在同一整壳上的完整收缩
 
 取 $K=\mathbf Q(\sqrt{-3})$，$q,r$ 是不同惯性素数，$\gcd(q+1,r+1)=24n$，$n$ 平方自由且最小素因子趋于无穷。[两型比较](notes/2026-12-11-both-study-prime-types-on-one-bounded-integer-brandt-table-and-the-absolute-factor-twenty-four.md)给充分命题。对无穷多个这样的 $n$，证明在 $C_q\otimes C_r$ 中
