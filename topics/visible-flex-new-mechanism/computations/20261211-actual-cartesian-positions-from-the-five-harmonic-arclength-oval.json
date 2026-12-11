@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.299,
+  "R": 0.2982,
   "knots": [
     0,
     0.008,
@@ -55,46 +55,74 @@
   ],
   "schedule": [
     {
-      "steps": 34,
-      "angles": 46,
+      "steps": 16,
+      "angles": 51,
+      "shift": 0.089,
       "off": [
-        0.053,
-        0.321,
-        0.648,
-        0.885
+        0.049,
+        0.329,
+        0.669,
+        0.912
       ],
-      "shift": 0.257,
-      "spec": 2.3,
-      "threshold": 0.009,
-      "hinge": 0.005,
-      "price": 26,
-      "orient": 2.8,
-      "mu": 0.00012,
-      "bend": 3.5,
-      "focus": 0.964
+      "times": [
+        0,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75,
+        0.875,
+        1
+      ],
+      "focus": 0.965,
+      "bend": 4.8,
+      "orient": 2,
+      "hinge": 0.0045,
+      "spec": 3.6,
+      "threshold": 0.015,
+      "price": 24,
+      "mu": 0.0014,
+      "slabs": 32
     },
     {
-      "steps": 64,
-      "angles": 69,
+      "steps": 26,
+      "angles": 63,
+      "shift": 0.511,
       "off": [
-        0.012,
-        0.215,
-        0.492,
-        0.732,
-        0.951
+        0.022,
+        0.154,
+        0.429,
+        0.694,
+        0.955
       ],
-      "shift": 0.724,
-      "spec": 3.4,
-      "threshold": 0.005,
-      "hinge": 0.003,
-      "price": 30,
-      "orient": 3,
-      "mu": 0.000009,
-      "bend": 4.2,
-      "focus": 0.974
+      "times": [
+        0,
+        0.075,
+        0.159,
+        0.25,
+        0.33333,
+        0.375,
+        0.45,
+        0.565,
+        0.643,
+        0.75,
+        0.849,
+        0.933,
+        1
+      ],
+      "focus": 0.972,
+      "bend": 5.3,
+      "orient": 2.2,
+      "hinge": 0.0032,
+      "spec": 4.4,
+      "threshold": 0.012,
+      "price": 26,
+      "mu": 0.00054,
+      "slabs": 36
     }
   ],
-  "continuation": "Continue the last 42-step physical fields at both ends. Free the shared Gaussian pole determinant. Keep the full arclength marking and both witnesses. Eliminate every component of the common material tensor exactly by the arithmetic mean of the real endpoint first forms. Differentiate both sides, including the comparison, while imposing the actual curvature and cylindrical tests at R=.299. This run tests the end pair only.",
+  "continuation": "On the full fixed 42-step physical motion eliminate all three components of the material tensor pointwise by direction exchange and two-sided Loewner constraints. Check the four-contact sharp example and compare with endpoint, all-pair and explicit candidate prices.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -124,10 +152,7 @@
     0.24367155,
     3.010934041140854,
     2.8979271113514886,
-    2.7397174,
-    0.00495,
-    2.85272,
-    2.87533
+    2.7397174
   ],
   "ys": [
     0.069749,
@@ -151,12 +176,9 @@
     0.00782,
     0.0093,
     0.17025,
-    0.199857,
-    0.012081,
-    0.078731,
-    0.093953
+    0.199857
   ],
-  "outer": 1.4875,
+  "outer": 1.487,
   "speed_knots": [
     0,
     0.032,
@@ -184,8 +206,8 @@
     }
   ],
   "gap": 0.8988,
-  "turn_weight": 13,
-  "gap_weight": 2500,
+  "turn_weight": 15,
+  "gap_weight": 1480,
   "source_knots": [
     0,
     0.008,
@@ -224,5 +246,38 @@
     1
   ],
   "odd_terms": 5,
-  "chunk": 380
+  "chunk": 480,
+  "tolerance": 1.2e-8,
+  "checks": [
+    {
+      "angles": 139,
+      "shift": 0.219,
+      "off": [
+        0.017,
+        0.158,
+        0.371,
+        0.563,
+        0.777,
+        0.912,
+        0.994
+      ],
+      "clocks": 37
+    },
+    {
+      "angles": 211,
+      "shift": 0.673,
+      "off": [
+        0.011,
+        0.107,
+        0.295,
+        0.383,
+        0.5,
+        0.686,
+        0.789,
+        0.899,
+        0.979
+      ],
+      "clocks": 53
+    }
+  ]
 }
