@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2186（Generating the second jet lattice by small prime rotations with subexponential loss）**。只用 $\ell\le(\log N)^A$ 的分裂素方向，$A>5$，第一格的整旋转差像之和已含第二格的 $b_N$ 倍，$\log b_N\ll N/(\log N)^{A-5-\epsilon}$。用小素因子及二维大筛同时控制所有外素数、驯缺口及主单位。原向量在该商的阶的对数除以 $N$ 有极限，恰为保留的有限通常主部的显式正权和。[完整证明](results/R2186-generating-the-second-jet-lattice-by-small-prime-rotations-with-subexponential-loss.md)。
+
 - **R2185（Full local logarithms on each capitulating trace lattice and one tame prime detecting them integrally）**。真 trace 点的 $p$ 对数在所有 primitive 阶数均非零。各轴完整整格的 $p$ 对数指标由原 Selmer 残余定位控制，非零时整阶同构，零时每阶至少贡献一个 $p$。无需任何研究 $p$ 的假设，一个预选的其他惰性素数可同时检测所有真实轴的完整模 $P_i$ 点格，并令两个旧 MW 生成元在共同最高精度均为零。[完整证明](results/R2185-full-local-logarithms-on-each-capitulating-trace-lattice-and-one-tame-prime-detecting-them-integrally.md)。
 
 - **R2184（A single adelic path field, unrestricted ray towers and mixed torsion-puncture covers）**。一个固定域包含 $B^{ab}$、全素数无限标点群胚、适格残余域上的任意分歧最大 pro-$\ell$ 塔，以及 $E_{225}$ 在 $2\nmid N$ 或 $5\nmid N$ 的全部混合穿孔覆盖，共同核像含 $\gamma_3(H)$。固定 $N$ 给出扭域判据。全 profinite 外作用忠实，仍缺有限检测给的上界。[完整证明](results/R2184-a-single-adelic-path-field-unrestricted-ray-towers-and-mixed-torsion-puncture-covers.md)。

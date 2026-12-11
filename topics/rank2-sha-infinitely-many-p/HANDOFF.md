@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4ddb88c207230ac912705b3c498ebe11578674ef
+最近读过的提交：917cfc09c8892048315bba9188ca9ac7ba0f6bf9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,3 +27,7 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
+
+### R2186：Generating the second jet lattice by small prime rotations with subexponential loss
+
+只用 $\ell\le(\log N)^A$ 的分裂素方向，$A>5$，第一格的整旋转差像之和已含第二格的 $b_N$ 倍，$\log b_N\ll N/(\log N)^{A-5-\epsilon}$。用小素因子及二维大筛同时控制所有外素数、驯缺口及主单位。原向量在该商的阶的对数除以 $N$ 有极限，恰为保留的有限通常主部的显式正权和。[完整证明](results/R2186-generating-the-second-jet-lattice-by-small-prime-rotations-with-subexponential-loss.md)。
