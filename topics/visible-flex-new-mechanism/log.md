@@ -184,3 +184,12 @@
 - [同一完整等面积闭球的二维鞍源](results/R940-a-finite-two-dimensional-saddle-graft-on-the-complete-rolling-sphere-preserves-area-and-both-displacements-with-a-global-two-distance-tube.md)已同时满足全时 reach $>.88431302354>D_0/10$、初径 $<8.84001255107$、同末双号 $>2.8409948,2.9173711$ 及去标幅正；相同硬材料和运动开口的完整共同谱误 $<.586071$ ppm。另在[同g同幅开口](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)上做三层真实Cartesian精化，独立相中点在内达 $4.37\,10^{-13}$。全闭共同度量仍须将非零母线出口引到真实弯曲补域，在同一闭物上复核冻结精化。
 
 - A 在 .github/workflows/ 增加 analytic-oval-cubic-family-with-common-pole-curvature.yml，用于约束完整极点二次型的行列式，继续前次实际空间和材料张量。
+
+- A [五相实网格](notes/R940-five-materially-corresponding-meshes-for-the-closed-horizontal-sphere.md) 各 32618 点、65232 面、1239609 字节，固定标号双极到双极；尚非同g。
+- A [消去全经度](results/R940-eliminate-the-longitude-by-a-single-primitive-for-the-entire-nonradial-material-metric.md) 给定实体与材料纬圈，用弧长和平均切向速度恢复唯一零均剪切注册；共同g等价周长、横速、余剪切同时相同。镜圈连续移钟则迫径向。
+- A [释极与腰谱](notes/R940-a-shared-elliptic-pole-and-free-gap-preserving-curvature-spectrum-in-the-horizontal-sphere.md) 实形峰 .027772 后约停滞，下一改全局小块求导，整管须重新付。
+- A [共同面积势](results/R940-a-shared-area-potential-gives-the-common-metric-and-a-direct-cartesian-hessian-solver-on-the-entire-cap.md) 一张W(f)、每物一个f和真实XYZ代替双坐标；极点及圈周期、真实Jac和有限缺陷传播均有明式。
+- A [整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md) 同一已证实闭面 ε在(.042285,.06)，含双极和全部时刻。初径进一步<2.958990144。须改实际解，不能只加密。
+- A [解析全局导](notes/R940-analytic-global-jet-derivatives-on-the-released-pole-do-not-remove-the-whole-cap-residual.md) 五相最大谱 .031213，初半径1.482715，尚未改善共同g。
+- A [零可行罚](notes/R940-an-exactly-inactive-geometric-penalty-on-the-real-pole-and-waist-family.md) 全物仍 .042169，局部焦1.002534/嵌套1.001622。未把改变目标当完成。
+- A [三次全时实体](notes/R940-one-cubic-time-physical-path-and-a-full-material-fourier-tensor-at-seventeen-clocks.md) 十七相谱 .028065，焦1.180514，初半径1.479464。下一在实物极点守共同Gauss喷。
