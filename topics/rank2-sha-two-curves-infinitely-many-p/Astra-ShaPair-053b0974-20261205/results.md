@@ -311,3 +311,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.524.** [Exact equality of the two Kummer structures on the entire common kernel](results/R57-524.md). 相隔两层的范数核在交核 J=Aⱼ[q] 上各处 Kummer 像相等，比较精度为 φ(qʲ) 次素元。分歧处用未平均的 Heegner 点给出共同原始向量，再由反射对称型排除另一条零线。
 
 - **R57.525.** [Uniform vertical Sha bound with a loss of just one uniformizer](results/R57-525.md). 对每个 Zⱼ 非零的层，范数核通常 Ш 的 q 部长度至多 2(kⱼ+1)。两奇偶的上界最终均与层数无关。任一层 kⱼ≤1 即推出该原曲线的通常 Ш[q∞]=0。
+
+- **R57.526.** [Stabilization of the entire signed primary module at the first crossing](results/R57-526.md). 每个奇偶在首次 kⱼ<eⱼ 时起，所有后层范数核的整个通常 Ш[q∞] 带循环和反射作用同构，且被 π^(kⱼ+1) 消去。较低各层的 q 下降也由该有限模的截断加一条自由链准确给出。
