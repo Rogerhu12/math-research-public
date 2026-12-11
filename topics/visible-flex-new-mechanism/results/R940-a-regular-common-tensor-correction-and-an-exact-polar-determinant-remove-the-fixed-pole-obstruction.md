@@ -77,3 +77,11 @@ This normalization issue does not alter the fixed comparison metric, its exact p
 
 The direct Cartesian audit completed successfully in run 48722842270. Across all seventeen clocks, the largest discrepancy between the recovered physical Hessian entries and the intended entries was $2.775557561563\,10^{-16}$. The largest actual determinant discrepancy from $\kappa=-0.2$ was $3.053113317720\,10^{-16}$. The calculation used the original saved physical fields, the corrected mixed factor, and the full pole evaluator. It verifies the implemented pole normalization and projection. It supplies no complete-cap metric or reach certificate.
 
+## Intrinsic curvature of the complete corrected comparison tensor
+
+An independent calculation evaluates the full common tensor with the new polar correction, including every saved diagonal and mixed angular coefficient. It uses the actual metric derivatives through second order in both coordinates. The [script](../scripts/r940_compute_and_differentiate_the_actual_common_tensor_gaussian_curvature.py) and [parameters](../computations/20261211-curvature-of-the-complete-common-tensor-with-a-compatible-pole.json) for run 48725603405 reads the same saved \`pole-cubic-1.npz\` and applies the specified $\kappa=-0.2$ correction.
+
+At 7,581 independently selected positions, covering all radial knot intervals and a full angular period, the computed Gaussian curvature ranged from $-4.92699895414$ to $3.54071217649$. The largest sampled $R^2|K|$ was $0.431683940366$ for $R=0.296$. These values are compatible with the necessary curvature bound on this finite test. They do not constitute a whole-domain enclosure or an isometric-embedding certificate.
+
+The derivative with respect to all common-tensor coefficients is obtained from the twelve actual metric two-jet entries and their linear spline maps. A centered directional difference at step $10^{-5}$ agreed with relative discrepancy $1.55\,10^{-8}$. Smaller steps increased the discrepancy, consistent with cancellation in the polar curvature formula. The report \`comparison-gaussian.json\` has SHA-256 \`538425877762c15b730e8c3ae02aee7a4cffbdf549ee2682275a2121d3984b4f\`. No additional curvature penalty was imposed on the physical continuation on the basis of this already feasible sampled check.
+
