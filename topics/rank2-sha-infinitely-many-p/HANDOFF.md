@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：952b4071baa0b4df570dd06f9fa1e1041ad5416c
+最近读过的提交：985bd5a7071546d3ca8431bc9d56a330126e7ffd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -48,3 +48,7 @@
 ### R2023：The full binomial divisor of the marked Gram at all angular residues
 
 全部权 $n=b+(p+1)d$ 的真实四元范数中，无须假定 $d+pd$ 无进位，即可在一列明示的窄同余类之外除去整个 $\binom{n+1}d$，余商模 $p^{1+v_p(d)}$ 等于 $\mathcal G_b/b!$。一固定正移位 $b$ 满足对所有充分大惯素及一切 $j\ge1$，$p^{2j}X_{(b+1)p^{2j}-1}\equiv X_b\in\mathcal O_p^\times\bmod p$。[完整证明](results/R2023-the-full-binomial-divisor-of-the-marked-gram-at-all-angular-residues.md)。
+
+### R2024：Recovering every finite level of the original Tate–Shafarevich group from joint primitive trace kernels of Mordell–Weil rank one over their order
+
+对任意 r 个充分高的真秩一层，构造定义于 Q 的联合迹核 U_D，证明 #Sha(U_D)[p∞]=p^{2rλ_H}·#M_fin^Q[p^r]^2，同时 # (Sha(U_D)[p∞]/Z)=p^{2i_r}·#Sha(C)[p^r]。i_r 是原点处通常 Selmer 局部像的余指标且对 r 有界；给出原通常群每个 p^r 层的准确秩一合包读数。[完整证明](results/R2024-recovering-every-finite-level-of-the-original-tate-shafarevich-group-from-joint-primitive-trace-kernels-over-the-reflection-fields.md)。

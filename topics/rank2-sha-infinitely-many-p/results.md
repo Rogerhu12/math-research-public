@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2024（Recovering every finite level of the original Tate–Shafarevich group from joint primitive trace kernels of Mordell–Weil rank one over their order）**。对任意 r 个充分高的真秩一层，构造定义于 Q 的联合迹核 U_D，证明 #Sha(U_D)[p∞]=p^{2rλ_H}·#M_fin^Q[p^r]^2，同时 # (Sha(U_D)[p∞]/Z)=p^{2i_r}·#Sha(C)[p^r]。i_r 是原点处通常 Selmer 局部像的余指标且对 r 有界；给出原通常群每个 p^r 层的准确秩一合包读数。[完整证明](results/R2024-recovering-every-finite-level-of-the-original-tate-shafarevich-group-from-joint-primitive-trace-kernels-over-the-reflection-fields.md)。
+
 - **R2023（The full binomial divisor of the marked Gram at all angular residues）**。全部权 $n=b+(p+1)d$ 的真实四元范数中，无须假定 $d+pd$ 无进位，即可在一列明示的窄同余类之外除去整个 $\binom{n+1}d$，余商模 $p^{1+v_p(d)}$ 等于 $\mathcal G_b/b!$。一固定正移位 $b$ 满足对所有充分大惯素及一切 $j\ge1$，$p^{2j}X_{(b+1)p^{2j}-1}\equiv X_b\in\mathcal O_p^\times\bmod p$。[完整证明](results/R2023-the-full-binomial-divisor-of-the-marked-gram-at-all-angular-residues.md)。
 
 - **R2022（Simultaneous two-row split primes and the entire usual primary in the cubic point derivatives）**。在每个分裂辅助同时指定两行通常 Selmer 值，并使不同字母的四个交叉 Frobenius 全平凡。两共轭素内部无需平凡。原 $B$ 点完整 $k$ 重混合导数的系数范数估值下界是通常 Selmer 最小 $d-2k$ 个长度之和截于 $h$，另选一个有序素数块可在全部前缀同时取等。最小非零模 $p$ 重数为 $d/2$，全深度给出整个通常主部。[完整证明](results/R2022-simultaneous-two-row-split-primes-and-the-entire-usual-primary-in-the-cubic-point-derivatives.md)。
