@@ -294,3 +294,32 @@ There is an independent endpoint compatibility for a \(C^3\) normal support char
 at each endpoint. Thus a choice imposing zero slope on both longitudinal radii also imposes two potentially different values of \(K_s(L)\). The two initial radius slopes can instead be retained as physical unknowns. The argument concerns a regular normal chart and the stated differentiability; the earlier axial curvature bound only needed the weaker convexity hypotheses.
 
 Computations 48511192181 / 149029594483 / 16385851148 (ZIP e654dd25c4b0c8a9be0e6bc6a0283f74940e143867e67b3e012e955d324d3d1a) differentiated an angular interpolation of the two new axis traces. Even its unloaded best sampled radius was negative. Full transverse interpolation amplified large boundary coefficients. The positive sheet formula was subsequently evaluated on the same meridian member 0eb4179d at 10,404 generators in 48512219666. Four widths/temperatures changed the actual support field. At width .03 and temperature .00001 the finer independent mesh gave minimum radius .133434, support .364466, point diameter 2.939894 and seam tensor discrepancy below 5e-10; it misses the thickness target. The common normal turn improved to .597861 in 128 shared arclength cells. Its two actual Jacobi endpoints were (1.056087,-.308314) and (-.433607,-1.238056). These values resolve the first pairwise obstruction but do not give the common positive metric off the axes. The older independent warm multivariate inversion 48501484531 / 148996593356 / 16384664719 (ZIP acdbac1c9fe9ec2c47cf065de2084993985d6b05c10bdd25121906bf43c31f2f) had 5/22 and 5/13 missed feet on its two grids for its two shapes; none of those meshes furnishes a harmonic certificate. The successful nested scalar inversion above was on the separately specified sixth cap.
+
+## All phase shifts on a short saddle born at an elliptic waist
+
+Let the initial plane geodesic be a noncircular ellipse \(\Gamma(s)\) in arclength of period \(P\), centered at the origin. Take the transverse unit vector constant and perpendicular to its plane. Let \(g=dv^2+J(v)^2ds^2\) be analytic near the waist, with \(J(0)=1,\ J'(0)=0\) and \(K(0)=K_0<0\). Measure the boundary flux \({\cal F}_\alpha(v,a)\) of the circle at \(v\) using the conormal towards smaller \(v\). Here \(\alpha\) denotes a shift in arclength at the waist. For any fixed compact set of centers \(a\), there are \(c>0\) and \(\delta>0\) such that
+\[
+ {\cal F}_\alpha(v,a)\ \ge\ c\,v\sin^2(2\pi\alpha/P),\qquad 0\le v\le\delta ,
+\]
+simultaneously for every phase and every center in that set. This includes the convex hulls of the nearby rims. The half-period and the identity have zero flux. The result controls the flux at the start of the negative-curvature shoulder. A prescribed positive disk still has its own complete boundary conditions.
+
+Write \(k,m,n\) in the orthonormal angular and meridian frame and take \(S=dN\) with outward normal. The waist data are \(k=\kappa(s)>0,\ m=0,\ n=K_0/\kappa(s)\). As in the short analytic saddle above, \(n=(K+m^2)/k\) gives a noncharacteristic analytic Codazzi evolution. Local uniqueness and compactness give one periodic strip and preserve the half-period ambient half-turn there. On a complete subannulus the integral of the trace difference for \(S\) and \(S_\alpha=\Phi_\alpha^*S\) vanishes by a change of angle. With the opposite conormals at its two ends, the flux identity gives
+\[
+ {\cal F}_\alpha(v,a)-{\cal F}_\alpha(0,a)
+ =\int_0^v\int_0^P (X-a)\cdot N\ \det(S-S_\alpha)\,J(w)\,ds\,dw .
+\]
+The flux at zero vanishes because the conormal is constant and \(m=0\). At the waist,
+\[
+ \det(S-S_\alpha)=-K_0\,\frac{(\kappa-\kappa_\alpha)^2}{\kappa\kappa_\alpha}.
+\]
+This last factor is invariant under a half-period, whereas \(N(s+P/2)=-N(s)\). The derivative of the flux in depth at zero is therefore independent of \(a\).
+
+Put \(h_*=\min_s\Gamma(s)\cdot N(s)>0\) and
+\(\widehat\kappa_2=P^{-1}\int_0^P\kappa(s)e^{-4\pi i s/P}\,ds\). Starting at a major-axis vertex, \(\kappa\) is strictly decreasing on the first quarter. Reflection and an integration by parts against \(\cos(4\pi s/P)\) on that quarter give \(\widehat\kappa_2>0\). Keeping the two Fourier coefficients with indices \(2,-2\) in the squared norm of the shifted difference gives
+\[
+ \partial_v{\cal F}_\alpha(0,a)
+ \ \ge\ \frac{8P(-K_0)h_*|\widehat\kappa_2|^2}{\max_s\kappa(s)^2}
+             \sin^2(2\pi\alpha/P).
+\]
+The half-period symmetry on the entire local strip makes
+\((S-S_\alpha)/\sin(2\pi\alpha/P)\) continuous after taking its derivative limits at the two symmetric phases. The depth derivative of the flux divided by \(\sin^2(2\pi\alpha/P)\) consequently has a continuous extension, uniformly on the compact sets of phases and centers. It retains at least half of the displayed positive coefficient on a common short strip. Integration in depth proves the assertion. In particular \(K_0=-1/4\) starts with the required flux sign for every nonsymmetric phase. The estimate supplies no specified lower bound on how far that sign persists after the saddle.
