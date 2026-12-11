@@ -71,18 +71,27 @@ def main():
     def section(coeff,shift=True):
         off=float(bal["offset"])+(float(repaired["offset"]) if shift and repaired is not None else 0.)
         return free.prev.Section(m,coeff,off,mt,ws,don,[M,M*M-4*np.pi*A])
-    def blend(t):return np.array([1-t,t,4*t*(1-t)])
+    shape_count=len(c['shape_columns']);map_count=shape_count-1
+    def blend(t):
+        if shape_count==3:return np.array([1-t,t,4*t*(1-t)])
+        return balanced.physical_time_weights(t,shape_count)
     contact_times=[]
     if repaired is not None:
         for sgn in (0,1,2):
             a=repaired['contacts'][repaired['contacts'][:,0]==sgn]
             contact_times.extend(a[np.argsort(a[:,-1])[:2],1])
     times=np.unique(np.r_[c['times'],contact_times]);at=np.linspace(0.,1.,c['audit_times'])
-    ref_times=np.array(c['tensor_sections']);rc=[clock(t) for t in ref_times];rs=[section(blend(t)@physical0,False) for t in ref_times]
+    ref_times=np.array(c['tensor_sections']);rc=[clock(t) for t in ref_times];rs=[section(np.array([1-t,t,4*t*(1-t)])@physical0,False) for t in ref_times]
     target=np.zeros((len(ref_times)+1,(c['degree']+1)**2));target[-2,0]=.5
     if repaired is not None:target=parent_result["target"].copy()
     nm=(c['angle_degree']+1)**2;angles=parent_result["material"].copy() if repaired is not None else np.zeros((2,nm,3))
-    ns=np.array(c['shape_columns']);total=np.cumsum([0,*ns,3*nm,3*nm,target.size]);N=int(total[-1])
+    if shape_count==5:
+        saved=get("further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz")
+        assert np.array_equal(saved["seed"],physical0) and float(saved["offset"])==float(repaired["offset"])
+        physical=np.zeros((shape_count,physical.shape[1]));physical[:3]=saved['physical']
+        angles=np.zeros((map_count,nm,3));angles[:2]=saved['material']
+        target=saved['target'].copy()
+    ns=np.array(c['shape_columns']);total=np.cumsum([0,*ns,*([3*nm]*map_count),target.size]);N=int(total[-1])
     sl=[slice(int(i),int(j)) for i,j in zip(total[:-1],total[1:])]
     I=np.eye(49)[1:1+max(ns)];dh=2e-6
     def grid(level,rot):
@@ -95,7 +104,7 @@ def main():
     D=movie.Diameter(m,joint.sphere(3)[0])
     # Physically preserve the signed macro budget on the same literal rays used by the directed witness.
     def coeff(t,ang):
-        z=clock(t);z[:nm]+=t*ang[0]+4*t*(1-t)*ang[1];return z
+        z=clock(t);z[:nm]+=np.einsum('i,iaj->aj',blend(t)[1:],ang);return z
     def endpoint_motion(P,ang):
         w0=section(P[0]);w1=section(P[1]);mark.x=core.physical(w0,nmark)[1]
         u=core.normalize(mark.H@coeff(1.,ang));y=core.physical(w1,u)[1]
@@ -138,6 +147,7 @@ def main():
         states.append(np.r_[physical.ravel(),angles.ravel(),target.ravel()])
         print('TRUE COMPLETE POSITIVE TENSOR AND PHYSICAL MOVIE',row,'all independent times',ev,flush=True)
         state_name='further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz' if repaired is not None else 'global-spherical-tensor-and-real-joint-physical-movie.npz'
+        if shape_count==5:state_name='physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz'
         np.savez_compressed(out/state_name,physical=physical,material=angles,target=target,seed=physical0,field=field,tensor_times=ref_times,
                          times=times,audit_times=at,accepted=states,history=hist,tries=tries,axes=axes,work=e,independent=ev,macro=amp,diameter=diam,offset=0. if repaired is None else repaired["offset"])
         if step==c['steps']:break
@@ -163,15 +173,14 @@ def main():
         add(DD,diam-D.values(sec[0]),None)
         for i,(t,sc) in enumerate(zip(times,sec)):
             co=coeff(t,angles);curve=blend(t);v=train.evaluate(co,sc)
-            # Shape columns outside this time slice are supplied by the three affine raw blend factors.
+            # Tangent columns at this section are multiplied by their physical time functions.
             dummy=[np.ones(len(train.n))]*2
             deriv,_,_=train.design(co,sc,pm[i],dummy,with_map=t>0)
             SS=np.zeros((*v[0].shape,nd))
-            for j in range(3):SS[:,:,sl[j]]=curve[j]*deriv[:,:,:ns[j]]
+            for j,wt in enumerate(curve):SS[:,:,sl[j]]=wt*deriv[:,:,:ns[j]]
             if t>0:
-                SS[:,:,sl[3]]=t*deriv[:,:,len(I):len(I)+3*nm]
-                SS[:,:,sl[4]]=curve[2]*deriv[:,:,len(I):len(I)+3*nm]
-            SS[:,:,sl[5]]=train.target_derivative(v[3][4])
+                for j,wt in enumerate(curve[1:]):SS[:,:,sl[shape_count+j]]=wt*deriv[:,:,len(I):len(I)+3*nm]
+            SS[:,:,sl[-1]]=train.target_derivative(v[3][4])
             keep=min(len(train.n),c['active'])
             for sign in (-1,1):
                 for eig in range(2):
@@ -187,16 +196,16 @@ def main():
                 print('TRUE PHYSICAL ANGULAR AND TENSOR FRECHET DERIVATIVE',t,err,flush=True);assert err<.003
             need=.1*diam+c['radius_slack'];G=guards[i];ff=G.fields(G.small.B,sc,need);GG=np.zeros((*ff.shape,nd))
             dg=np.stack([(G.fields(G.small.B,y,need)-G.fields(G.small.B,x,need))/(2*z) for x,y,z in pm[i]],axis=2)
-            for j in range(3):GG[:,:,sl[j]]=curve[j]*dg[:,:,:ns[j]]
+            for j,wt in enumerate(curve):GG[:,:,sl[j]]=wt*dg[:,:,:ns[j]]
             GG[:,:,N]=.1*(G.fields(G.small.B,sc,need+.001)-ff)/.001
             add(-GG.reshape(-1,nd),ff.ravel(),1)
         amp,yy=endpoint_motion(physical,angles);dx=np.stack([(core.physical(y,nmark)[1]-core.physical(x,nmark)[1])/(2*z) for x,y,z in pm[0][:ns[0]]],axis=2)
         _,mder,_=mark.design(coeff(1.,angles),sec[-1],pm[-1],weight)
         for j,(k,wt) in enumerate(zip((1,-1),weight)):
             gx=core.smooth_motion(yy,mark.x,wt,k)[1];gm=np.zeros(nd)
-            gm[sl[0]]=np.einsum('ni,nik->k',gx,dx);gm[sl[1]]=mder[j,:ns[1]];gm[sl[3]]=mder[j,len(I):len(I)+3*nm];gm[N]=-.3
+            gm[sl[0]]=np.einsum('ni,nik->k',gx,dx);gm[sl[1]]=mder[j,:ns[1]];gm[sl[shape_count]]=mder[j,len(I):len(I)+3*nm];gm[N]=-.3
             add(-gm[None],np.array([amp[j]-.3*diam-c['macro_slack']]),2)
-        bounds=[(-c['physical_step'],c['physical_step'])]*int(ns.sum())+[(-c['angle_step'],c['angle_step'])]*(6*nm)+[(-c['tensor_step'],c['tensor_step'])]*target.size+[(None,None)]+[(0,None)]*(3+int(repaired is not None))
+        bounds=[(-c['physical_step'],c['physical_step'])]*int(ns.sum())+[(-c['angle_step'],c['angle_step'])]*(3*nm*map_count)+[(-c['tensor_step'],c['tensor_step'])]*target.size+[(None,None)]+[(0,None)]*(3+int(repaired is not None))
         sol=linprog(np.r_[np.zeros(nd),1.,c['wg'],c['wm'],[c['balanced_weight']] if repaired is not None else []],A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
         if not sol.success:print('PHYSICAL TENSOR PROGRAM',sol.message,flush=True);break
         accept=False
@@ -216,9 +225,9 @@ def main():
 
 def perturb(P,angles,target,z,sl,ns,nm):
     P=P.copy();angles=angles.copy()
-    for j in range(3):P[j,1:ns[j]+1]+=z[sl[j]]
-    for j in range(2):angles[j]+=z[sl[3+j]].reshape(nm,3)
-    return P,angles,target+z[sl[5]].reshape(target.shape)
+    for j in range(len(ns)):P[j,1:ns[j]+1]+=z[sl[j]]
+    for j in range(len(angles)):angles[j]+=z[sl[len(ns)+j]].reshape(nm,3)
+    return P,angles,target+z[sl[-1]].reshape(target.shape)
 
 
 if __name__=='__main__':main()
