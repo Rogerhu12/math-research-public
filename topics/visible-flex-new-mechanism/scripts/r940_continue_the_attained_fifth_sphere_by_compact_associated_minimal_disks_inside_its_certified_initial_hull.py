@@ -88,7 +88,7 @@ def broad_strip(F,angle,rho,height):
     return primitive(z,S*frame,sig)
 
 
-def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=None,mirror=None,ruled=None):
+def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=None,mirror=None,ruled=None,conical=False):
     out=Path(out);out.mkdir(parents=True,exist_ok=True);rad=np.linalg.eigvalsh(C)[0]
     if not rad>0:raise ArithmeticError('the initial certified ellipsoid must have positive axes')
     basetimes=np.asarray(win['times']);peaks=np.asarray(win['rows']);food=np.asarray(win['feet'])
@@ -133,7 +133,10 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
         if wide is not None or mirror is not None:raise ValueError('choose one auxiliary surface')
         from r940_bend_two_complete_material_coordinates_of_the_actual_cap_in_a_protected_cylindrical_strip import PhysicalStrip
         from weakref import ref
-        ruled_field=PhysicalStrip(world,grid,times,hot,ruled,rho,hh)
+        if conical:
+            from r940_turn_nonparallel_material_rulings_of_the_actual_fifth_cap_through_a_regular_developed_cone import ConicalStrip
+            ruled_field=ConicalStrip(world,grid,times,hot,ruled,rho,hh)
+        else:ruled_field=PhysicalStrip(world,grid,times,hot,ruled,rho,hh)
         ruled_cache={}
     n=len(centers);nv=3*n
     if n==0:raise ArithmeticError('no exposed foot lies inside the protected part of the soft cap')
@@ -218,12 +221,12 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
     zero=np.zeros(nv);c=zero.copy();record=[];tested=[];independent=[];probes=[]
     def save():
         path=out/'actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz';temp=path.with_suffix('.partial.npz')
-        np.savez_compressed(temp,ruled_azimuth=np.array([] if ruled is None else [ruled]),mirror_azimuth=np.array([] if mirror is None else [mirror]),mirror_edges=np.array([]) if mirror is None else edges,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None or ruled is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
+        np.savez_compressed(temp,conical=np.array(conical),ruled_azimuth=np.array([] if ruled is None else [ruled]),mirror_azimuth=np.array([] if mirror is None else [mirror]),mirror_edges=np.array([]) if mirror is None else edges,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None or ruled is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
             material_sites=np.asarray(marked),initial_hull_origin=O,initial_hull_matrix=C,knots=times,phases=angles,
             tests=np.asarray(tested).reshape(-1,nv),probes=np.asarray(probes).reshape(-1,nv))
         temp.replace(path)
         path=out/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json';temp=path.with_suffix('.partial')
-        temp.write_text(json.dumps(dict(ruled_azimuth=ruled,mirror_azimuth=mirror,immutable_levels=fiber_report if mirror is not None else None,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
+        temp.write_text(json.dumps(dict(conical=conical,ruled_azimuth=ruled,mirror_azimuth=mirror,immutable_levels=fiber_report if mirror is not None else None,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
     mw,fw=test(work,c);ma,fa=test(audit,c)
     if not fw or not fa:raise ArithmeticError('singular restored world on disk controls')
     peak=np.maximum(mw,ma);save()
