@@ -115,7 +115,24 @@ def main():
         if proposals:np.savez_compressed(o/'all_actual_tested_shear_coefficients.npz',fields=np.array(proposals),denominator=DEN,knots=knots,frames=np.array([z['frame'] for z in S['trials'] if 'coefficients' in z]))
     save()
     if not S['baseline_marks']['valid']:raise ArithmeticError('lost certified endpoint witness')
-    for frame in [3,0,4,2,5,1]:
+    def invariant_floor(frame,jj,ii):
+        num,den=sh.FRAMES[frame];a=num[0]/den
+        floor=0.;where=None;small=0
+        for j in jj:
+            T=np.asarray(tang[j])[ii];z=T@a;zz=np.einsum('ni,ni->n',z,z);ok=zz>1.e-24
+            small+=int(np.sum(~ok));v=z[:,0,None]*T[:,1]-z[:,1,None]*T[:,0]
+            ell=np.ones(len(ii));np.divide(np.einsum('ni,ni->n',v,v),zz,where=ok,out=ell)
+            # Discard the potentially inaccurate invariant-line evaluation near a zero height gradient.
+            x=np.maximum(abs(ell-1),np.maximum(0.,zz-1));k=int(np.argmax(x))
+            if x[k]>floor:floor=float(x[k]);where=[float(times[j]),*q[ii[k]]]
+        return dict(frame=frame,floor=floor,site=where,omitted_line_count=small)
+    jt=np.unique(np.r_[alld[::13],[z[1] for z in cuts]]);iq=np.unique(np.r_[allq[::11],[z[2] for z in cuts]])
+    rough_axes=sorted((invariant_floor(i,jt,iq) for i in range(len(sh.FRAMES))),key=lambda x:x['floor'])
+    full_axes=sorted((invariant_floor(x['frame'],alld,allq) for x in rough_axes[:8]),key=lambda x:x['floor'])
+    S.update(rough_axis_invariants=rough_axes,full_axis_invariants=full_axes);save()
+    for item in full_axes:
+        frame=item['frame']
+        if item['floor']>=best-1.e-7:continue
         num,dd=sh.FRAMES[frame];a=num[0]/dd;axes=num[1:]/dd;hd=[]
         for T,x,H in hdata:
             av=T@a;bv=T@axes.T;bb=sh.basis(x@a,1)

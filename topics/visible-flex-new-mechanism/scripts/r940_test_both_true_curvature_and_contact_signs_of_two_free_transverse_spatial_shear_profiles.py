@@ -12,6 +12,27 @@ FRAMES=[(np.array([[1,0,0],[0,1,0],[0,0,1]]),1),
         (np.array([[3,4,0],[-4,3,0],[0,0,5]]),5),
         (np.array([[0,3,4],[0,-4,3],[5,0,0]]),5),
         (np.array([[4,0,3],[-3,0,4],[0,-5,0]]),5)]
+# Pythagorean attitude matrices extend the initial coordinate frames while leaving
+# every endpoint evaluation rational. Opposite input axes generate the same class.
+def axis_key(v,d):
+    import math
+    j=next(k for k in v if k)
+    g=math.gcd(int(d),math.gcd(*(int(abs(k)) for k in v)))
+    return tuple((1 if j>0 else -1)*int(k)//g for k in v)+(int(d)//g,)
+
+seen={axis_key(m[0],d) for m,d in FRAMES}
+for w in (1,2):
+    for x in range(3):
+        for y in range(-2,3):
+            for z in range(-2,3):
+                den=w*w+x*x+y*y+z*z
+                if den>10:continue
+                R=np.array([[w*w+x*x-y*y-z*z,2*(x*y-z*w),2*(x*z+y*w)],
+                            [2*(x*y+z*w),w*w-x*x+y*y-z*z,2*(y*z-x*w)],
+                            [2*(x*z-y*w),2*(y*z+x*w),w*w-x*x-y*y+z*z]])
+                key=axis_key(R[0],den)
+                if key not in seen:FRAMES.append((R,den));seen.add(key)
+
 for numer,den in FRAMES:
     if not np.array_equal(numer@numer.T,den**2*np.eye(3,dtype=int)):raise ArithmeticError('nonorthogonal axis frame')
 
