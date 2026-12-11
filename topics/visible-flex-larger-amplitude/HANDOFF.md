@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: acea14d88e339500cd382ba60d6019dfeb5d3e61
+Latest README comparison: 2e51773726b355af92127eec9bb2a9f25027e68c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1068e427ed5d66d1b2013d3a3aaea6f9534e6f08/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -52,3 +52,5 @@ Latest README comparison: acea14d88e339500cd382ba60d6019dfeb5d3e61
 <!--run139-original-rule-reads--> Run139 48703053235/1 双README实读 2026-12-11T03:05:12Z@9047c8197075105ca2596db20120c7b9d29c501e 2026-12-11T03:05:37Z@9f7fa96e3777a30d8e099499b4b23fb641c5bcc6 README差异待根处理，原计算已停止。
 
 [R1774](results/R1774-arbitrary-pointwise-rotation-speeds-on-the-dihedral-sphere.md) For the actual R1600 pair only the endpoints up to translation have commuting relative frames, even with arbitrary spatial clocks. A path of pointwise commuting frames from any positive-support closed immersion is rigid.
+
+[R1748](results/R1748-two-admissible-waist-clocks-and-the-unit-clock-focal-obstruction.md) Both smaller nonsymmetric clocks retain waist curvature below two throughout on the four realized metrics. The unit clock violates their target reach at one explicit midpoint. The full angular transfer record identifies a separate world-axis initialization defect.

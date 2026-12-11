@@ -316,3 +316,5 @@
 - [R1766](results/R1766-the-true-ring-energy-determines-the-pole-determinant.md) The full longitudinal ring integral forces the true polar determinant for the R1762 negative fourth harmonic. Six full movies retain the forced fourth waist vector and both end maps, with ring discrepancies below 5e-16 but pointwise maxima ≥.03379.
 
 - [R1774](results/R1774-arbitrary-pointwise-rotation-speeds-on-the-dihedral-sphere.md) For the actual R1600 pair only the endpoints up to translation have commuting relative frames, even with arbitrary spatial clocks. A path of pointwise commuting frames from any positive-support closed immersion is rigid.
+
+- [R1748](results/R1748-two-admissible-waist-clocks-and-the-unit-clock-focal-obstruction.md) Both smaller nonsymmetric clocks retain waist curvature below two throughout on the four realized metrics. The unit clock violates their target reach at one explicit midpoint. The full angular transfer record identifies a separate world-axis initialization defect.

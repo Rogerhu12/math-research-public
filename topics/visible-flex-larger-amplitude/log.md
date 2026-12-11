@@ -399,3 +399,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1766. A full meridian-square integral gives the physical pole determinant but leaves pointwise shear and curvature failures.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1774. An explicit local determinant rules out all commuting third frames of the dihedral endpoints. A signed integral gives the arbitrary-clock closed path obstruction.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1748. Certified the full moving waist curvature for two rotating boundary clocks, excluded the unit clock by a physical focal bound, and audited all full-angular transfer words with their original axis initialization.
