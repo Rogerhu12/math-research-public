@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-three-separate-projector-types-their-individual-masses-and-the-forced-binary-line",
+  "summary": "把偶迹分成模二为零和非零幂零。三类分别承担 H/12、H/4、H/2 的渐近深度，并同时给 p^{1−ε} 个互不重合的素数与 CM 判别式。幂零类迫使整个局部分解群固定非零二挠点且最优序判别式偶。",
+  "gap": "三类的高度比例与母曲线在二挠上的约束仍需放入同一有理等式，特别要处理共同的惯性例外和实际二次域。",
+  "more": "研究六个非对角特征的有向三元组及其与相邻曲面的恒等式。",
+  "msg": "separate the zero nilpotent and idempotent binary projectors and force all three height shares"
+ }
+]
