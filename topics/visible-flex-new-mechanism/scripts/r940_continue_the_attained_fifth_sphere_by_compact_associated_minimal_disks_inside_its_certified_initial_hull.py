@@ -88,7 +88,7 @@ def broad_strip(F,angle,rho,height):
     return primitive(z,S*frame,sig)
 
 
-def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=None):
+def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=None,mirror=None):
     out=Path(out);out.mkdir(parents=True,exist_ok=True);rad=np.linalg.eigvalsh(C)[0]
     if not rad>0:raise ArithmeticError('the initial certified ellipsoid must have positive axes')
     basetimes=np.asarray(win['times']);peaks=np.asarray(win['rows']);food=np.asarray(win['feet'])
@@ -122,9 +122,16 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
         if np.min(edge[:,0]*np.roll(edge[:,1],-1)-edge[:,1]*np.roll(edge[:,0],-1))<=0:
             raise ArithmeticError('strict convexity of the inscribed waist polygon')
         centers=np.zeros((1,3));axes=np.zeros((1,3,2));frames=np.zeros((1,3,3));sigs=np.array([min(1/32,hh/(12*2.065),rho/(120*2.065))])
+    if mirror is not None:
+        if wide is not None:raise ValueError('select a single field family')
+        import r940_move_the_entire_fifth_cap_along_shared_material_height_bands_using_its_actual_initial_mirror_chords as mirror_fields
+        edges=mirror_fields.choose_edges(world,hh,mirror,grid(24,53,.419,hot))
+        count=len(edges)-1
+        centers=np.zeros((count,3));axes=np.zeros((count,3,2));frames=np.zeros((count,3,3));sigs=np.zeros(count)
     n=len(centers);nv=3*n
     if n==0:raise ArithmeticError('no exposed foot lies inside the protected part of the soft cap')
     def complex_basis(z):
+        if mirror is not None:return mirror_fields.reference_basis(z,hh,mirror,edges)
         if wide is not None:return broad_strip(z,wide,rho,hh)
         return np.concatenate([disk_jets(z,c,a,b,R,s) for c,a,b,s in zip(centers,axes,frames,sigs)],axis=-1)
     def training_angles():
@@ -159,8 +166,9 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
             for i in range(len(times)-1,0,-1):
                 target[i,k]=ph[ip];ip=routes[i-1][ip]
         return np.unwrap(target,axis=0)
-    angles=training_angles()
+    angles=training_angles() if mirror is None else mirror_fields.train(world,grid,times,hot,hh,mirror,edges)
     def fields(z0,t,base):
+        if mirror is not None:return mirror_fields.fields(t,base,times,angles)
         tt=np.array([np.interp(t,times,v) for v in angles.T])
         return (base*np.exp(1j*np.repeat(tt,3))).real
     def evaluation(q,tt):
@@ -192,12 +200,12 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
     zero=np.zeros(nv);c=zero.copy();record=[];tested=[];independent=[]
     def save():
         path=out/'actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz';temp=path.with_suffix('.partial.npz')
-        np.savez_compressed(temp,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
+        np.savez_compressed(temp,mirror_azimuth=np.array([] if mirror is None else [mirror]),mirror_edges=np.array([]) if mirror is None else edges,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
             material_sites=np.asarray(marked),initial_hull_origin=O,initial_hull_matrix=C,knots=times,phases=angles,
             tests=np.asarray(tested).reshape(-1,nv))
         temp.replace(path)
         path=out/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json';temp=path.with_suffix('.partial')
-        temp.write_text(json.dumps(dict(wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
+        temp.write_text(json.dumps(dict(mirror_azimuth=mirror,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
     mw,fw=test(work,c);ma,fa=test(audit,c)
     if not fw or not fa:raise ArithmeticError('singular restored world on disk controls')
     peak=np.maximum(mw,ma);save()
@@ -243,12 +251,13 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
                     dx=np.zeros_like(one);dx[0,k,l]=1e-6*(1+np.linalg.norm(one[0,k]))
                     J[k,l]=(price_cyl(one+dx)-price_cyl(one-dx))/(2*dx[0,k,l])
             g=np.einsum('ab,abc->c',J,D[i,:3]);cut(g,3,-price_cyl(one)+g@c)
+        budget=.8 if mirror is not None else .02
         for k in range(n):
-            vv=np.zeros(nv+nsl);vv[k*3:k*3+3]=1;rows.append(vv);rhs.append(.02)
+            vv=np.zeros(nv+nsl);vv[k*3:k*3+3]=1;rows.append(vv);rhs.append(budget)
         ans=linprog(np.r_[np.full(nv,2e-5),1.,1.6,1.4,3.],A_ub=np.asarray(rows),b_ub=rhs,
-                    bounds=[(0.,.02)]*nv+[(0.,None)]*4,method='highs')
+                    bounds=[(0.,budget)]*nv+[(0.,None)]*4,method='highs')
         if not ans.success:raise ArithmeticError(ans.message)
-        return np.clip(ans.x[:nv],0,.02)
+        return np.clip(ans.x[:nv],0,budget)
     for it in range(3):
         prop=fit(work,c,peak);p2=fit(audit,c,peak)
         trials=[]
@@ -301,3 +310,35 @@ def reconstruct_saved_local(world,archive):
         angle=np.array([np.interp(t,knots,v) for v in phases.T])
         return (base if t==0 else world(t,q))+(B*np.exp(1j*np.repeat(angle,3))).real@controls
     return combined,name
+
+
+def restore_complete_strip(world, files, score):
+    trials=[]
+    for path in files:
+        with np.load(path) as data:
+            if not len(data['wide_azimuth']):continue
+            if 'mirror_azimuth' in data and len(data['mirror_azimuth']):continue
+            report=json.loads((path.parent/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json').read_text())
+            for row in report['independent']:
+                name=row['model']
+                if name=='accepted':c=data['controls']
+                elif name.startswith('tested-'):c=data['tests'][int(name.split('-')[1])]
+                elif name=='parent':c=np.zeros_like(data['controls'])
+                else:raise ValueError(name)
+                if abs(np.linalg.norm(c)-row['norm'])>2e-14:raise ArithmeticError('strip coefficients differ')
+                trials.append((score(np.asarray(row['peak'])),row['norm'],str(path),name,row['peak'],c.copy()))
+    if len(set(v[2] for v in trials))!=2:raise ValueError('both independently evaluated wide strips are required')
+    _,norm,source,label,peak,coef=min(trials,key=lambda v:(v[0],v[1]))
+    path=Path(source)
+    entry=dict(family=path.parent.name,model=label,norm=norm,peak=peak)
+    print('PHYSICAL PARENT FROM BOTH COMPLETED STRIPS',entry,flush=True)
+    if norm==0:return world,entry
+    with np.load(path) as data:
+        az=float(data['wide_azimuth'][0]);rho=float(data['waist_inradius']);hh=float(data['waist_top'])
+        knots=data['knots'].copy();phases=data['phases'][:,0].copy()
+    def combined(t,q):
+        first=world(0.,q)
+        field=broad_strip(first,az,rho,hh)
+        phase=np.interp(t,knots,phases)
+        return (first if t==0. else world(t,q))+(field*np.exp(1j*phase)).real@coef
+    return combined,entry
