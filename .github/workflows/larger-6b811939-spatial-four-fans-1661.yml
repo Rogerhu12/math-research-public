@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=7945d1c314e69dea412ba3aa4053d99054d71907
+          baseline=154eba1ec42400262e5bf19b64db37e3130a098f
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -26,7 +26,7 @@ jobs:
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - name: Enforce straight ruling contact along each shoulder
+      - name: Vary the tube with whole diameter and propagate reachable normal intervals
         shell: bash
         run: |
           set -euo pipefail
@@ -35,7 +35,8 @@ jobs:
           // Coupled opposite-ball constraints on the level graph of the moving arms.
           #include <bits/stdc++.h>
           using namespace std;
-          const double pi=3.14159265358979323846,R=.285,Z=.5,d=Z-R,NEG=-1.e8;
+          const double pi=3.14159265358979323846,Z=.5,NEG=-1.e8;
+          double R,d;
           double sq(double a){return a*a;}
           double cosine(double x){
            double t=1.;
@@ -66,7 +67,7 @@ jobs:
            }
            vector<Cell> cells(int i){
             double a=disk(i),b=disk(i+n*3/2),lim=D-2*R;
-            double L=a+.18706,H=D-R-b+.00001;
+            double L=a+sqrt(2*R*Z-Z*Z)-.00003,H=D-R-b+.00001;
             if(i==0||i==n){L=1.197;H=1.203;}
             if(i==1||i==n-1){L=1.197/cs;H=1.203/cs;}
             if(n>=30&&(i==2||i==n-2)){L=1.197/c2;H=1.203/c2;}
@@ -92,7 +93,7 @@ jobs:
             return sqrt(b)+1.e-10;
            }
            double length(double chord){
-             if(chord>.331){throw runtime_error("chord too long");}
+             if(chord>.46){throw runtime_error("chord too long");}
              double v=sq(chord/(2*R)),a=1.,t=1.;
              for(int j=1;j<=16;j++){
               t*=v*sq(2*j-1)/(2*j*(2*j+1));
@@ -108,6 +109,7 @@ jobs:
             double q,g,m,M;
             array<double,5> val;
             int pred=-1;
+            double reachlo=2,reachhi=-1;
            };
            using Row=vector<vector<State>>;
            vector<vector<State>> states(int i,double step){
@@ -115,6 +117,7 @@ jobs:
             double lim=D-2*R;
             for(auto &v:c[i]){
              double l=v.lo,u=v.hi;
+             if(v.mn<.075)throw runtime_error("lower endpoint");
              int k=int(ceil(1/(v.mn*step)))+1;
              if(i==1||i==n-1){
               double q=i==1?-sn/cs:sn/cs;
@@ -172,28 +175,38 @@ jobs:
              for(double radius:{a.lo,a.hi})for(double x:{1.152,1.155})delta=max(delta,sqrt(sq(radius*c2-x)+sq(radius*sine(2*dh)-.154)+sq(.038)));
              return length(delta+1.e-9);
            }
-           // Test two touching-ball normals at once. Maximize x at the first one.
-           double pairmax(const State&p,const State&q,double alo,double ahi,double blo,double bhi,double d2,double M,double L){
-              double a=p.m,b=q.m;
+           // Propagate a containing interval for each reachable normal component.
+           bool together(const State&p,const State&q,double alo,double ahi,double blo,double bhi,double d2,double& m,double&M,double& l,double&L){
               double A=1+sq(p.q),B=1+sq(q.q),C=cs*(1+p.q*q.q)+sn*(p.q-q.q);
-              double w=.80*sq(R);
-              double slack=d2+4*sq(R*(p.g+q.g))+1.e-8;
-              for(int j=0;j<3;j++){
-               double u=j==0?0:j==1?R*alo:-R*ahi,v=j==0?0:j==1?R*blo:-R*bhi;
-               for(int k=0;k<2;k++){
-                double t=k==0?M:a,s=clamp((w*C*t-v)/(w*B),b,L);
-                double f=w*(A*t*t+B*s*s-2*C*t*s)+2*(u*t+v*s)-slack;
-                if(f<=0)continue;
-                double df=2*(w*(A*t-C*s)+u);
-                if(f+df*((df>=0?a:M)-t)>1.e-9)return -1.;
-                if(k==0&&df>1.e-8)M=min(M,t-(f-1.e-9)/df+1.e-8);
-                if(M<a)return -1.;
+              // Vertical projections eliminated by weighted arithmetic-geometric mean.
+              for(double scale:{1.,.5,2.,.21,4.76}){
+               double w=.88*sq(R),aA=w*A*scale,bB=w*B/scale,cC=w*C;
+               double slack=d2+sq(R)*(scale+1/scale-2+(1/.12-1)*sq(p.g*sqrt(scale)+q.g/sqrt(scale)))+1.e-8;
+               for(int j=0;j<3;j++){
+                double u=j==0?0:j==1?R*alo:-R*ahi,v=j==0?0:j==1?R*blo:-R*bhi;
+                auto cut=[&](double t,double s){
+                 double f=aA*t*t+bB*s*s-2*cC*t*s+2*(u*t+v*s)-slack;
+                 if(f<=0)return true;
+                 double da=2*(aA*t-cC*s+u),db=2*(bB*s-cC*t+v);
+                 double e=f+da*((da>0?m:M)-t)+db*((db>0?l:L)-s)-1.e-9;
+                 if(e>0)return false;
+                 if(da>1.e-8)M=min(M,m-e/da+1.e-8);
+                 if(da< -1.e-8)m=max(m,M-e/da-1.e-8);
+                 if(db>1.e-8)L=min(L,l-e/db+1.e-8);
+                 if(db< -1.e-8)l=max(l,L-e/db-1.e-8);
+                 return m<=M&&l<=L;
+                };
+                if(!cut(M,clamp((cC*M-v)/bB,l,L)))return false;
+                if(!cut(m,clamp((cC*m-v)/bB,l,L)))return false;
+                if(!cut(clamp((cC*L-u)/aA,m,M),L))return false;
+                if(!cut(clamp((cC*l-u)/aA,m,M),l))return false;
                }
               }
-              return M;
+              return true;
            }
            void run(double step,bool detail){
-            const double la[5]={.4,.85,1.25,1.65,2.05};
+            const double la[5]={0.,.2,.4,.65,.9};
+            double maxlen=0;
             vector<Row> nodes(n+1);
             for(int i=1;i<n;i++)nodes[i]=states(i,step);
             for(auto &v:nodes[1])for(auto&p:v)for(int k=0;k<5;k++)p.val[k]=.15401-la[k]*dh*(1.197-R*.70);
@@ -224,8 +237,10 @@ jobs:
                if(M<p.m)continue;
                for(auto&e:B){
                 auto&q=*e.v;
-                double x=pairmax(p,q,lo,hi,e.lo,e.hi,d2,M,e.M);
-                if(x<0)continue;
+                double m=p.m,x=M,l=q.m,L=e.M;
+                if(!together(p,q,lo,hi,e.lo,e.hi,d2,m,x,l,L))continue;
+                maxlen=max(maxlen,len);
+                q.reachlo=min(q.reachlo,l);q.reachhi=max(q.reachhi,L);
                 double weight=dh*(r.lo-R*x);
                 for(int k=0;k<5;k++){
                  double t=p.val[k]+len-la[k]*weight;
@@ -234,6 +249,7 @@ jobs:
                }
               }
              }
+             for(auto &v:T)for(auto&q:v)if(q.val[0]>NEG/2){q.m=q.reachlo;q.M=q.reachhi;}
             }
             for(int k=0;k<5;k++){
              double z=NEG;int t=-1;
@@ -245,7 +261,7 @@ jobs:
                  ++j;
                }
              }
-             cout<<setprecision(14)<<"bounds "<<n<<" "<<h<<" "<<step<<" "<<D<<" "<<la[k]<<" "<<z<<endl;
+             cout<<setprecision(14)<<"bounds "<<n<<" "<<h<<" "<<step<<" "<<D<<" "<<R<<" "<<la[k]<<" "<<z<<" "<<maxlen<<endl;
              if(detail&&k==2&&z>0){
               cout<<"control "<<D;
               for(int i=n-1;i>=1;--i){
@@ -260,11 +276,9 @@ jobs:
            }
           };
           int main(){
-           for(int n:{22,24,26,28,30,32,34}){
-             Grid g(n,.002,2.85);g.run(.036,n==26||n==30);
-           }
-           for(int n:{24,26,28,30}){
-             Grid g(n,.0010,2.85);g.run(.023,true);
+           for(auto [r,D]:vector<pair<double,double>>{{.2893,2.89856},{.2883,2.893},{.2870,2.883},{.2856,2.87},{.2830,2.856},{.2796,2.830},{.27499,2.796}}){
+             R=r;d=Z-R;
+             Grid g(24,.0015,D);g.run(.03,D>2.89);
            }
           }
           ASTRA_LITERAL
@@ -273,7 +287,7 @@ jobs:
           sha256sum four.cpp four.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: spatial-straight-shoulder-contacts
+          name: spatial-proportional-shoulder-intervals
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
