@@ -10,9 +10,9 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 195
+    timeout-minutes: 315
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -35,11 +35,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16524868976/zip" > parent.zip
-          echo '89fa916bf21b9dd7711bce29b0a3c813d72b74475e85e58bf05b722133973048  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16542143545/zip" > parent.zip
+          echo '287d27f60de5d8dda0fe26a2b70575fabfbb3561291f6748a590f30447cf288d  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'direct-1.npz' > 'annulus/direct-1.npz'
-          echo '896600f02443445e3dfe0d88c507cfd1485552557b7cc7c6eb651102c2aeb8ab  annulus/direct-1.npz' | sha256sum -c -
+          echo 'd546590128e0fd594bfba50915ee5702288e295f36c99a0ec29f2bc65c5e9a2d  annulus/direct-1.npz' | sha256sum -c -
       - name: Solve the physical map and common metric on both caps
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
