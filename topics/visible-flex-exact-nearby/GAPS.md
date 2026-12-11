@@ -322,3 +322,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [正规北盘的全赤道支撑精确调平](results/R634-an-exact-complete-equatorial-support-trace-from-a-regular-northern-isometric-disk.md)须在原经长允许的有限高度达到全空间实接。
 
 [紧厚双频闭球的真实法向距离参数](results/R634-one-prescribed-normal-distance-on-the-compact-thick-r940-bending.md)需在同一许可分支保持经长和曲率预算并达到法向距离 .122R。
+
+[真固定开握和指定转折圈全部直母线的横截变化](results/R634-an-open-stationary-grip-and-transverse-rulings-on-a-true-root.md)两端指定的横截尚需在同一运动态实现。还须接共同双盘并达到整像及法管门。

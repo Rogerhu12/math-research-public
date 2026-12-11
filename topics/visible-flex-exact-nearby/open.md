@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[真固定开握和指定转折圈全部直母线的横截变化](results/R634-an-open-stationary-grip-and-transverse-rulings-on-a-true-root.md)两端指定的横截尚需在同一运动态实现。还须接共同双盘并达到整像及法管门。
+
 [固定有限高度越过北最大周长圈的真等距盘](results/R634-a-fixed-measured-northern-isometric-disk-beyond-the-maximum-at-finite-height.md)给出的摆位超过剩余经长，仍须求同一物质角可接的高度并消去肩内完整误差。
 
 [此前各条未闭缺口、假设及替代路线](https://github.com/Rogerhu12/math-research-public/blob/36b530358003df077898eee57712a90046b9734a/topics/visible-flex-exact-nearby/open.md)完整保留。
