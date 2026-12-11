@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=818092c0c25a472e6b85cba6d2bce004582ae429
+          baseline=2f9cdfb12c1e041bba52a61150e11ab23d3ded04
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Fit entire positive caps and all eight physical openings with three Gram entries
+      - name: Fit the complete sphere using relative Gram and curvature eigensystems
         shell: bash
         run: |
           set -euo pipefail
@@ -389,16 +389,199 @@ jobs:
                   print('HOLD',n,info['holdout'],flush=True)
                   save(st,states)
           TRANSMIT
+          cat > spectral.py <<'SPECTRAL'
+          """A relative-spectrum fit on the R2001 physical sphere, with pair widths."""
+          import transmit as T
+          from transmit import D,L,w,S0,T0,W,xyz,big,dot,right,sw,kin,mean,scale,save,transfer,test,reflect,np,norm,minimize
+          from scipy.interpolate import BSpline
+          from scipy.spatial import ConvexHull,distance
+          class Port(T.Hardware):
+              def surface(self,v,t):
+                  v,t=np.broadcast_arrays(v,t)
+                  s=v+(T.start(t)-S0)*(1-sw((v-S0)/1.5))
+                  tau=L-s
+                  vel=self.px+big(sw((t-.12)/(W-.24)))*(self.py-self.px)
+                  X=D-T.Y0*t
+                  tr=(self.belt(X,w+.247)[0]-self.belt(X,w)[0])/.247
+                  return super().surface(v,t)+big(sw(1-tau/1.44)*(tau-.25*np.tanh(tau/.25)))*(tr-vel)
+          def localbasis(s,n,a,b):
+              knots=np.r_[np.full(3,a),np.linspace(a,b,n+4),np.full(3,b)]
+              A=BSpline(knots,np.eye(n+6)[:,3:-3],3)
+              return [A(s,nu=k) for k in range(3)]
+          T.basis=localbasis
+          
+          # The lower triangular whitening acts on tensors by congruence.
+          def triangle(G):
+              a,b,c=np.moveaxis(G,-1,0);i=1/np.sqrt(np.maximum(a,1.e-13))
+              k=1/np.sqrt(np.maximum(c-(b*i)**2,1.e-13))
+              return i,-b*i*i*k,k
+          def apply(S,P):
+              i,j,k=S;x,y,z=np.moveaxis(P,-1,0)
+              return xyz(i*i*x,i*(j*x+k*y),j*j*x+2*j*k*y+k*k*z)
+          def pull(S,P):
+              i,j,k=S;x,y,z=np.moveaxis(P,-1,0)
+              return xyz(i*i*x+2*i*j*y+j*j*z,k*(i*y+j*z),k*k*z)
+          def eigen(G,P,curvature,quartic=0):
+              S=triangle(G);A=apply(S,P)
+              x,y,z=np.moveaxis(A,-1,0)
+              m=.5*(x+z);d=.5*(x-z);v=np.hypot(d,y)
+              def loss(t):
+                  if curvature:
+                      q=np.sign(t)*np.maximum(np.abs(t)-1/.999,0.)
+                      h=np.sqrt(1.+(q/.7)**2)
+                      return .98*(h-1),q/h
+                  r=t-1
+                  return r*r*(1.+quartic*r*r),r*(1.+2*quartic*r*r)
+              a,p=loss(m+v);b,q=loss(m-v)
+              def grad(f,g):
+                  t=.5*(f-g)/np.maximum(v,1.e-17);s=.5*(f+g)
+                  return pull(S,xyz(s+t*d,t*y,s-t*d))
+              return (a+b).sum(),grad(p,q),grad(-(m+v)*p,-(m-v)*q)
+          def signs(P,n=233):
+              u=(np.arange(n)+.5)/n
+              phi=np.mod(np.arange(n)*.61803398875,1)*W
+              c=np.sqrt(1-u*u)
+              D=xyz(c*np.cos(phi),c*np.sin(phi),u)
+              A=np.vstack([D,D*[1.,1.,-1.]])
+              B=right(A)*[1.,1.,-1.]
+              return np.vstack([A,B]),P
+          def width(P,N,D,rest):
+              x=np.copy(P).reshape(-1,3);x[:,:2]=np.abs(x[:,:2])
+              W=x@D.T
+              i=np.argmax(W,axis=0);z=W[i,np.arange(len(i))]
+              y=np.maximum(rest,z)
+              A,B,C,E=y.reshape(4,-1)
+              gap=np.maximum(0,np.maximum(A,C)+np.maximum(B,E)-9.978)
+              w=np.concatenate([gap*(A>=C),gap*(B>=E),gap*(A<C),gap*(B<E)])
+              g=np.zeros_like(x)
+              for k in range(3):g[:,k]=np.bincount(i,w*(z>rest)*D[:,k],minlength=len(g))
+              g=g.reshape(P.shape)
+              g[...,:2]*=np.sign(P[...,:2])
+              return np.dot(gap,gap),g
+          class Solve(T.Grid):
+              def __init__(self,*args,**kwargs):
+                  super().__init__(*args,**kwargs)
+                  self.directions,P=signs(self.contacts[-1].P)
+                  self.rest=np.max(P@self.directions.T,axis=0)
+              def obj(self,v,quartic,curv,ball):
+                  self.calls+=1
+                  V=self.control(v);Z=self.jet(V)
+                  X,N,G,K,h=kin(Z)
+                  A,B,C,F,E=Z[1:]
+                  km,pg,hg=eigen(mean(G),G,False,quartic)
+                  Wg=pg+mean(hg)
+                  kc,Wk,dc=eigen(G,K,True)
+                  Wg+=curv*dc;Wk*=curv
+                  Wa=np.minimum(h-.40,0.)
+                  lt=2.*np.sum(Wa**2);Wa*=2.
+                  H=T.neg(G-[.21,0.,.21])
+                  rg=G-[1.,0.,1.]
+                  lt+=np.sum((1.5*H**2+.001*rg**2)*[1,2,1])
+                  Wg+=1.5*H+.001*rg
+                  Wg[...,1]*=2;Wk[...,1]*=2
+                  a,b,c=np.moveaxis(Wg,-1,0)
+                  x,y,t=np.moveaxis(Wk,-1,0)
+                  WN=big(x)*C+big(y)*F+big(t)*E
+                  W=np.minimum(0.,N[...,:2])
+                  lt+=.65*np.sum(W**2);WN[...,:2]+=.65*W
+                  WX=2.*np.minimum(0.,X)
+                  lt+=.5*np.sum(WX**2)
+                  ld,wd=width(X[-1],N[-1],self.directions,self.rest)
+                  swt=2.*h.size/233
+                  lt+=swt*ld;WX[-1]+=swt*wd
+                  lb=0.
+                  if ball>0:
+                      for i,J in enumerate(self.contacts):
+                          ell,dX,dN=J.loss(X[i],N[i]);lb+=ball*ell
+                          WX[i]+=ball*dX;WN[i]+=ball*dN
+                  U=(WN-N*big(dot(WN,N)))/big(h)+big(Wa)*N
+                  dy=np.asarray([WX,big(2*a)*A+big(b)*B+np.cross(B,U),big(b)*A+big(2*c)*B+np.cross(U,A),
+                                 big(x)*N,big(y)*N,big(t)*N])
+                  grad=(self.A.T@dy.transpose(0,2,3,1,4).reshape(len(self.A),-1)).reshape(self.n**2,-1,3).transpose(1,0,2)
+                  grad=self.R.T@reflect(grad,self.n)
+                  self.parts=[float(x/h.size) for x in [km,curv*kc,lt,lb]]
+                  return .5*sum(self.parts),grad.ravel()/h.size
+          def audits(grid,V,skip):
+              R=test(grid,V,True)
+              Z=grid.jet(V)
+              X,N,G,K,h=kin(Z)
+              M=mean(G[::skip])
+              I,J=T.eigvals(M,G)
+              R['fixed']=[float(I.min()),float(J.max()),float(np.sqrt(np.mean((G-M)**2)))]
+              P=np.concatenate([T.copies(X[-1].reshape(-1,3)),grid.contacts[-1].P])
+              P=P[ConvexHull(P).vertices]
+              R['diameter']=float(max(distance.cdist(U,P).max() for U in np.array_split(P,32) if len(U)))
+              # Integrate the previously missing cap and both narrow strips as well.
+              tt=(.5+np.arange(160))*W/160.
+              rr=((.5+np.arange(40))[:,None]/40)*T.start(tt)
+              def f(x):return np.sin((T.ramp(x-T.m)-T.ramp(x-T.U))/T.Rc)
+              cap=W*np.mean(T.start(tt)*rr*np.sqrt(1.-(T.g*f(rr*np.cos(tt))*f(rr*np.sin(tt)))**2))
+              arms=0.
+              for angle in [T0*.5,W-T0*.5]:
+                  S,theta=np.meshgrid(np.linspace(S0,L,201),[angle],indexing='ij')
+                  # One sided inner/outer quadrature is avoided.
+                  S=.5*(S[1:]+S[:-1]);theta=theta[:-1]
+                  A,B=T.basejets(grid.hw[0],S,theta)[1:3]
+                  arms+=T0*(L-S0)*np.mean(norm(np.cross(A,B),axis=-1))
+              R['area']=(np.asarray(R['area'])+8*(cap+arms)).tolist()
+              R['extra']=[float(cap),float(arms)]
+              R['Gauss_free']=(8*(L-S0)*(W-2*T0)*np.mean((K[...,0]*K[...,2]-K[...,1]**2)/h*scale(grid.S),axis=(1,2))).tolist()
+              return R
+          def timeint(V,nt):
+              t=np.linspace(0,len(V)-1,nt)
+              i=np.minimum(len(V)-2,t.astype(int))
+              a=(t-i)[:,None,None]
+              return (1.-a)*V[i]+a*V[i+1]
+          if __name__=='__main__':
+              hw=[Port(u) for u in np.linspace(0,1,17)]
+              st=dict(fit=[])
+              states={}
+              V=None
+              for n,ns,nq,nt,limit,q,beta,balls in [(6,24,20,5,100,1.,.016,.3),(10,34,30,5,180,4.,.021,.6),(13,46,40,9,260,8.,.027,.9)]:
+                  grid=Solve(hw[::16//(nt-1)],n,ns,nq)
+                  V=np.zeros((nt,n*n,3)) if V is None else transfer(timeint(V,nt),n)
+                  states['start%d'%n]=V.copy()
+                  info=dict(n=n,ns=ns,nq=nq,limit=limit,nt=nt,steps=0,start=audits(grid,V,1))
+                  st['fit'].append(info);save(st,states)
+                  print('START',n,info['start'],flush=True)
+                  v=np.linalg.solve(grid.R,V).ravel()
+                  direct=lambda v:grid.obj(v,q,beta,balls)
+                  rng=np.random.default_rng(2005+n)
+                  a=rng.normal(size=v.shape);a/=norm(a);z=v+.0002*a
+                  grid.calls=0
+                  fd=(direct(z+1.e-7*a)[0]-direct(z-1.e-7*a)[0])/2.e-7
+                  der=direct(z)[1]@a
+                  info['gradient']=[float(der),float(fd)]
+                  print('GRAD',n,info['gradient'],flush=True)
+                  def cb(z):
+                      info['steps']+=1
+                      if info['steps']%20==0:
+                          states['current%d'%n]=grid.control(z);save(st,states)
+                          print('FIT',n,info['steps'],grid.parts,flush=True)
+                  grid.calls=0
+                  sol=minimize(direct,v,method='L-BFGS-B',jac=True,callback=cb,
+                      options=dict(maxiter=limit,maxls=46,maxcor=30,ftol=0.,gtol=1.e-15))
+                  V=grid.control(sol.x)
+                  states['f%d'%n]=V.copy()
+                  info.update(calls=grid.calls,reason=str(sol.message),end=audits(grid,V,1))
+                  print('END',n,info['steps'],info['calls'],info['reason'],info['end'],flush=True)
+                  save(st,states)
+                  a1=Solve(hw,n,ns+13,nq+15,.45)
+                  info.update(holdout=audits(a1,timeint(V,17),16//(nt-1)))
+                  print('HOLD',n,info['holdout'],flush=True)
+                  save(st,states)
+          SPECTRAL
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u transmit.py | tee trace.txt
-          sha256sum transmit.py trace.txt output.json states.npz
+          python -u spectral.py | tee spectral_trace.txt
+          sha256sum transmit.py spectral.py spectral_trace.txt output.json states.npz
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-142
+          name: spatial-meridians-143
           path: |
             ${{ runner.temp }}/transmit.py
-            ${{ runner.temp }}/trace.txt
+            ${{ runner.temp }}/spectral.py
+            ${{ runner.temp }}/spectral_trace.txt
             ${{ runner.temp }}/output.json
             ${{ runner.temp }}/states.npz
