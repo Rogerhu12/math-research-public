@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-and-the-same-pointed-modular-unit-for-every-cyclic-derivative**](results/R2119-one-and-the-same-pointed-modular-unit-for-every-cyclic-derivative.md) 已证明。对每条初始 p 线和每个深度，所有延长顶点的末次平移差分求和给出完全相同的下降类。它是指定坐标差模单位的菱形投影乘一个与层数无关的标量，存在实际异常对时该标量非零。
+
+跨层恒等式控制模 p 约化，不能把特征零的实际点直接等同。仍需分析其局部独立性与层间整格的亏损。 用同一模单位在形式群的展开，检验全部 p+1 条初始线在潜在良约化时的独立性。
+
 [**R2119-a-one-dimensional-rational-unit-test-on-the-pointed-auxiliary-curve**](results/R2119-a-one-dimensional-rational-unit-test-on-the-pointed-auxiliary-curve.md) 已证明。在 X₁(p) 与 X₀(r) 的归一化积上，菱形推前为 ω⁻² 的有理 p 挠为零。相应开曲线中只在分量群非零的 p 尖点有留数、且对 r 取迹为零的有理 μ_p 类恰一维。给出由坐标差乘积形成的显式生成元。
 
 这确定了一个开曲线的上同调分量。还须把实际 p 塔每一层的循环差分放入同一分量，并控制特化后的独立性。 比较逐层循环下降类的尖点留数及其在超奇异形式群上的取值。
