@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a0c7ce141e0fc537f812c3a20a81764aadbcc81f。
+最近读过 README 的提交：f09ae5ac2361ce0446c42a7535c52c63989e9f63。
 
 ## 近期已证明
+
+- [**R2119-one-cubic-ratio-across-different-denominator-exponents-and-a-count-independent-of-their-number**](results/R2119-one-cubic-ratio-across-different-denominator-exponents-and-a-count-independent-of-their-number.md) 已证明。固定 p≡1 模三及分母底数 B，对所有 1≤d≤D 的分母 B^{pd} 同时计数。实高度 T≥Cp(1+R)log(2pD log(2B)) 以上的实际 J 至多为 3^{ω(B)}((p−1)/2+O(p² log p/T))，无 D 乘因子。同一理想取向内所有 d 的单位乘积经 d 次根归一后绝对值相同，并有指数差总和界。
 
 - [**R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal**](results/R2119-a-linear-bound-in-the-primitive-logarithmic-denominator-from-one-cubic-fractional-ideal.md) 已证明。非整 J 且 p≡1 模三时，写分母为 B^{pd}，pd 为所有极点阶的最大公约数。三次域的消尖乘积产生一个类阶 b 的分式理想，实高度 ≪p² log²p log(pd) log B·b/h，h 为三次域类数。若 |J|≥分母，则 d≪p log³p。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-square-root-lower-bound-for-the-binary-sign-discriminant-at-every-integral-four-marking**](results/R2119-a-square-root-lower-bound-for-the-binary-sign-discriminant-at-every-integral-four-marking.md) 已证明。对所有具有模四非分裂 Cartan 正规化子标记的整 J，二挠符号域为虚二次域，判别式绝对值 ≫√p/log⁶p。p≡3 模四时，由互补分歧与 4p 层单位把对数幂次改为五，且在 d<p 时 R_d√d≫√p/log⁴p。
 
-- [**R2119-the-split-class-group-controls-nondivisibility-under-restriction-through-the-entire-projective-tower**](results/R2119-the-split-class-group-controls-nondivisibility-under-restriction-through-the-entire-projective-tower.md) 已证明。原射影塔中 p 位分裂类秩有整数主系数 f₀。对相对密度一的固定接收素数，限制到无穷塔后仍不可除的分裂类像维数为 f₀[K_m:K₁]+O_t(p^{2m−2})，其直接极限满射到 f₀ 份连续函数正则模。若 f₀=0，则任意高度提升的秩与 Sha 重数下界无条件成立。
-
 ## 当前缺口和工作文件
 
-需覆盖实高度小、有限极点占主导的分支，并排除单个异常素数。
+仍需允许分母底数本身任意变化，并处理相对实高度较小的点。
 
-研究分式理想的定向、类阶与极点局部单位对同一乘积的限制。
+研究同一固定 p 的理想取向所受的实际局部限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
