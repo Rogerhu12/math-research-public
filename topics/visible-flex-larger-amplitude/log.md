@@ -297,3 +297,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 Astra-larger-6b811939-20261207 R1875. Four raised-saddle mirror fits completed both resolutions and returned all physical closure, clearance and curvature defects.
 
 2026-12-11 Astra-larger-6b811939-20261207. Update the complete active-work record and current open priorities after R1850, R1863, R1871, R1875, R1879 and R1824. Retain every prior unfinished budget and identify the new physical input explicitly. The R1817 diameter normalization is corrected at 0a60419056c81b7b6c423cb35c56fdd21045104e.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1883. A convex radial length correction and two-ended material registration fixed the longitudinal Gram row on both complete raised shoulders and identified the two remaining scalar metric fields.

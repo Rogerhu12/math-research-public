@@ -364,3 +364,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1824](results/R1824-intrinsic-support-preserving-codazzi-corrections-on-the-fixed-balanced-sphere.md) The actual fixed balanced sphere has directed independent intrinsic curvature gradients and exact differential stress corrections on every compact free annulus, including finite independent local Gauss patches.
 
 - [R1875](results/R1875-common-length-geodesics-on-the-raised-four-turn-saddle-placements.md) tests four complete two-mirror fits, with true terminal tangents, initial radii, curvature and hard-ball checks. All eight refined returns left geometric defects.
+
+- [R1883](results/R1883-one-full-meridian-metric-coefficient-on-the-raised-saddle-sphere.md) constructs one raised embedded movie with the full longitudinal Gram coefficient on every shoulder meridian, two genuine isometric strips, the hard rolling inequalities and both displacements. The other two Gram fields and free curvature are open.
