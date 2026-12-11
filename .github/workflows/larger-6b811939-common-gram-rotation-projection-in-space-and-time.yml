@@ -1,0 +1,296 @@
+name: Joint space and time development of the four original resonant sections
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-common-gram-rotation-projection-in-space-and-time.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Whole-sphere physical projection at level ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/weave
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48810991611
+          github-token: ${{ github.token }}
+          name: woven-higher-sections-17-48810991611
+          path: ${{ runner.temp }}/weave
+      - name: Jointly project the entire fixed-metric sphere in space and time
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/weave"
+          echo '1cd974d381457b3e3cc707c3801faa972acf8e5d4a9290826ac0368fa8a1cae9  weave.py' | sha256sum -c -
+          echo '12fd68ce3020335036b757eed8ab35c9df784f43e08f5e3f7392f487ac80ec4d  weave-state.npz' | sha256sum -c -
+          echo '6d02ab321be7fad0bce8980fba97b180e7e042b74b2b3c9850c30d458666ba5a  intrinsic_clock.py' | sha256sum -c -
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > projection.py <<'PROJECTION_SOURCE'
+          """Simultaneously project true tangent frames onto the target Gram and onto globally integrable physical positions."""
+          from pathlib import Path
+          import io,os,json
+          import numpy as np
+          from scipy.interpolate import BSpline,CubicSpline
+          from numpy.polynomial.legendre import leggauss
+          import coupled as c
+          import intrinsic_clock as k
+          import weave as w
+          
+          def out(stage,**row):
+              rows.append(dict(stage=stage,**row))
+              Path('projection.json').write_text(json.dumps(rows,indent=2,allow_nan=False))
+              print('PROJECTION',json.dumps(rows[-1],allow_nan=False),flush=True)
+          
+          def setup():
+              c.npar=6;w.axis=k.axis=k.Coordinates()
+              def data(a,h,name):
+                  z=c.get_file(a,h)
+                  return np.load(io.BytesIO(z.read(name)),allow_pickle=False)
+              low=data(16522564566,'e572ac868fe406e6b76b36a62458e3f48b496d7c6a77046eefe04f2f3783e916','coupled-state.npz')
+              assert low['paid']==118 and low['npar']==6
+              w.low=c.position_space(21,19,10);w.clock=c.interpolation(low['ts'],low['controls'])
+              w.high=c.position_space(49,49,25);w.times=np.linspace(0,1,5)
+              w.words=[]
+              for t,(aid,h) in zip(w.times[1:],parents):
+                  d=data(aid,h,'coupled-state.npz')
+                  assert float(d['t'])==t and int(d['D'])==int(d['M'])==49 and int(d['K'])==25
+                  w.words.append(d['z'])
+              state=np.load('weave-state.npz',allow_pickle=False)
+              controls=state['controls'].copy()
+              assert controls.shape==(17,172)
+              controls[::4]=0. # restore the four original high-order sections exactly
+              return CubicSpline(state['knots'],controls,axis=0,bc_type='natural')
+          
+          class Seed(w.Grid):
+              def __init__(self,theta,q):
+                  self.th=theta;self.q=q;self.fix=[]
+                  for t,z in zip(w.times[1:],w.words):
+                      def correction(x,y,q):
+                          return c.fulljet(x,y,q,w.high,z,t,49,25)[0]-c.raw_fields(x,y,q,t)[0]
+                      J=w.conv(theta,q,correction)
+                      mark=w.conv(np.array([np.pi/2]),np.array([0.]),correction)[0,0,0,0]
+                      st=np.sin(theta)[:,None];ct=np.cos(theta)[:,None];cq=np.cos(q);sq=np.sin(q)
+                      x=st*cq
+                      J[...,0]-=mark*np.stack((x,ct*cq,-st*sq,-x,-ct*sq,-x),-1)
+                      self.fix.append(J)
+                  self.win=w.windows(theta,q)
+                  # Every training/check grid may omit the actual waist mark.
+                  self.anchors=np.array([v[0,0,0] for v in w.windows(np.array([np.pi/2]),np.array([0.]))])
+                  self.size=172
+              def get(self,t):
+                  Y=self.frame(t);z=seedclock(t)
+                  A=Y.copy();n=len(self.win)
+                  for i,J in enumerate(self.fix):
+                      p=i*(n+1);h=sum(c*W for c,W in zip(z[p+1:p+1+n],self.win))
+                      h[...,0]+=z[p];A+=w.product(h,J)
+                  for j in range(3):
+                      q=4*(n+1)+j*n;coef=z[q:q+n]
+                      h=sum(c*W for c,W in zip(coef,self.win))
+                      if j==0:h[...,0]-=coef@self.anchors
+                      A[...,j]+=w.product(h,Y)[...,j]
+                  return A
+          
+          def polar(A,S):
+              # Rows of A are the two actual world derivatives on a unit sphere frame.
+              C=S@A
+              a,b=np.moveaxis(C,-2,0);e,f,g=k.dot(a,a),k.dot(a,b),k.dot(b,b)
+              r=np.sqrt(np.maximum(e*g-f*f,1.e-48))
+              d=r*np.sqrt(e+g+2*r)
+              H=np.stack((g+r,-f,-f,e+r),-1).reshape(*e.shape,2,2)/d[...,None,None]
+              return S@(H@C)
+          
+          def root_gram(G):
+              e,f,g=np.moveaxis(G,-1,0);r=np.sqrt(e*g-f*f)
+              return np.stack((e+r,f,f,g+r),-1).reshape(*e.shape,2,2)/np.sqrt(e+g+2*r)[...,None,None]
+          
+          def radii(theta,j,m,knots):
+              s=np.sin(theta);z=np.cos(theta);u=z*z
+              p=min(m,3 if m%2 else 4)
+              h=s**p;dh=np.zeros_like(s);ddh=np.zeros_like(s)
+              if p:dh=p*s**(p-1)*z;ddh=-p*h
+              if p>=2:ddh+=p*(p-1)*s**(p-2)*z*z
+              if j==2:h,dh,ddh=z*h,z*dh-s*h,z*ddh-2*s*dh-z*h
+              b=BSpline(knots,np.eye(len(knots)-4),3)
+              B,B1,B2=b(u),b(u,1),b(u,2)
+              up=-2*z*s;upp=2*(s*s-z*z)
+              f=h[:,None]*B
+              d=dh[:,None]*B+(h*up)[:,None]*B1
+              dd=ddh[:,None]*B+(2*dh*up+h*upp)[:,None]*B1+(h*up**2)[:,None]*B2
+              return f,d,dd
+          
+          class Correction:
+              def __init__(self,theta,nq,phase,knots,radial,M,weights=None):
+                  self.theta=theta;self.s=np.sin(theta);self.nq=nq
+                  self.phase=phase;self.T=w.timespline(phase,knots)[:,1:]
+                  self.mode=[];self.info=[];self.gram=[]
+                  J=np.cos(w.axis.join)**2
+                  ends=np.r_[np.linspace(0,J,radial+1),np.linspace(J,1,radial+1)[1:]]
+                  rk=np.r_[[0.]*3,ends,[1.]*3]
+                  self.rad=rk
+                  for j in range(3):
+                      for m in range(0 if j==2 else 1,M+1,2):
+                          f,d,dd=radii(theta,j,m,rk)
+                          h=f/self.s[:,None]
+                          self.mode.append((j,m));self.info.append((f,d,dd,h))
+                          if weights is not None:
+                              a=(.5 if m else 1.)
+                              G=a*(d.T@(weights[:,None]*d)+m*m*h.T@(weights[:,None]*h))
+                              norm=np.sqrt(np.maximum(1.e-70,np.diag(G)))
+                              inv=np.linalg.pinv(G/norm[:,None]/norm[None,:],rcond=8e-14,hermitian=True)
+                              self.gram.append(inv/norm[:,None]/norm[None,:])
+                  self.nb=len(rk)-4
+                  if weights is not None:
+                      self.weights=weights;self.timeinv=np.linalg.pinv(self.T)
+                      self.anchor_denom=sum(H[0,0] for H,(j,m) in zip(self.gram,self.mode) if j==0)
+              def integrable(self,target):
+                  # Fourier-Galerkin projection in the fixed sphere Dirichlet norm.
+                  coeff=np.fft.rfft(target,axis=2)/self.nq
+                  B=[]
+                  for (j,m),(_,d,_,h),inv in zip(self.mode,self.info,self.gram):
+                      a=coeff[:,:,m,0,j];b=coeff[:,:,m,1,j]
+                      theta=-a.imag if j==1 else a.real
+                      angle=m*(b.real if j==1 else b.imag)
+                      rhs=(theta*self.weights)@d+(angle*self.weights)@h
+                      B.append(self.timeinv@rhs@inv)
+                  deficit=sum(x[:,0] for x,(j,m) in zip(B,self.mode) if j==0)/self.anchor_denom
+                  for i,((j,m),H) in enumerate(zip(self.mode,self.gram)):
+                      if j==0:B[i]-=deficit[:,None]*H[None,:,0]
+                  return np.stack(B,axis=1)
+              def field(self,coeff,full=False,one=None):
+                  T=self.T if one is None else self.T[one:one+1]
+                  shape=(len(T),len(self.theta),self.nq//2+1,6 if full else 2,3)
+                  spec=np.zeros(shape,dtype=complex)
+                  for i,((j,m),(f,d,dd,h)) in enumerate(zip(self.mode,self.info)):
+                      val=T@coeff[:,i,:]
+                      trig=1. if m==0 else (-.5j if j==1 else .5)
+                      def add(basis,slot,factor=1):
+                          spec[:,:,m,slot,j]=trig*factor*(val@basis.T)
+                      if full:
+                          add(f,0);add(d,1);add(f,2,1j*m);add(dd,3);add(d,4,1j*m);add(f,5,-m*m)
+                      else:add(d,0);add(h,1,1j*m)
+                  return self.nq*np.fft.irfft(spec,n=self.nq,axis=2)
+          
+          def gauss(n):
+              ts=[];ws=[];z0=np.cos(w.axis.join)
+              g,v=leggauss(n)
+              for a,b in [(1,z0),(z0,0)]:
+                  z=(a+b)/2+(a-b)*g[::-1]/2
+                  ts.extend(np.arccos(z));ws.extend(v[::-1]*(a-b)/2)
+              return np.array(ts),np.array(ws)
+          
+          def tangents(seed,t):
+              x=seed.get(t)[...,1:3,:].copy()
+              x[...,1,:]/=np.sin(seed.th)[:,None,None]
+              return x
+          
+          def solve(count,radial,M,steps):
+              t=np.linspace(0,1,2*count+1);knots=np.linspace(0,1,count)
+              th,weights=gauss(radial+15);nq=120
+              seed=Seed(th,2*np.pi*np.arange(nq)/nq)
+              grid=Correction(th,nq,t,knots,radial,M,weights)
+              A=np.stack([tangents(seed,v) for v in t])
+              G=k.metric(*np.moveaxis(A[0],-2,0));S=root_gram(G)
+              def energy(arr):
+                  return float(np.einsum('trqic,r,trqic->',arr,weights,arr,optimize=True)/(len(t)*nq))
+              z=np.zeros((count-1,len(grid.mode),grid.nb))
+              prev=None
+              for it in range(steps):
+                  dif=polar(A,S)-A;E=energy(dif)
+                  r=grid.integrable(dif);v=grid.field(r)
+                  vr=energy(v);beta=0.
+                  if it==0:
+                      cross=float(np.einsum('trqic,r,trqic->',v,weights,dif-v,optimize=True)/(len(t)*nq))
+                      anchor=float(max(abs(sum(r[:,i,0] for i,k0 in enumerate(grid.mode) if k0[0]==0))))
+                      out('projection-check',energy=E,tangent_energy=vr,orthogonality=cross,
+                          orthogonality_ratio=abs(cross)/max(vr,1e-50),max_anchor=anchor)
+                  if prev is not None:
+                      beta=max(0.,(vr+energy(v-prev)-energy(prev))/(2*max(last,1.e-50)))
+                  p=r if prev is None else r+min(5.,beta)*p
+                  d=grid.field(p)
+                  dot=.5*(energy(d)+E-energy(d-dif))
+                  if dot<=.05*vr:p=r;d=v;dot=vr
+                  alpha=dot/max(energy(d),1.e-50)
+                  best=E;rate=0.
+                  for fac in (.5,1.,2.,4.,8.,16.):
+                      an=A+(alpha*fac)*d
+                      value=energy(polar(an,S)-an)
+                      if value<best:best=value;rate=alpha*fac
+                  A+=rate*d;z+=rate*p
+                  vals=w.whiten_jac(k.metric(*np.moveaxis(A,-2,0))-G,G)
+                  out('joint-projection',iteration=it+1,before=E,after=best,projected_energy=vr,rate=rate,
+                      maxppm=float(k.spectrum(vals).max()*1e6))
+                  prev=v;last=vr
+                  np.savez_compressed('integrated.npz',coeff=z,times=knots,rad=radial,m=M,iterations=it+1)
+              for nr,nx,nq,nt in [(46,74,160,2*count+1),(70,111,220,4*count+1)]:
+                  th,_=k.grids(nr,nx,nq);tt=np.linspace(0,1,nt)
+                  seed=Seed(th,2*np.pi*np.arange(nq)/nq)
+                  grid=Correction(th,nq,tt,knots,radial,M)
+                  J0=seed.get(0)
+                  G=k.metric(*np.moveaxis(J0[...,1:3,:],-2,0))
+                  for i,t in enumerate(tt):
+                      b=seed.get(t);a=b+grid.field(z,full=True,one=i)[0]
+                      r,cur,N,II=w.phys(a,G);P=a[...,0,:]
+                      raw=w.whiten_jac(k.metric(*np.moveaxis(b[...,1:3,:],-2,0))-G,G)
+                      out('readback',t=float(t),grid=[nr,nx,nq,nt],baseppm=float(1.e6*k.spectrum(raw).max()),
+                          trueppm=float(1.e6*k.spectrum(r).max()),maxcurv=float(cur.max()),radius=float(k.norm(P).max()),
+                          support=float(k.dot((P-.33055*N)*np.array([1.,1.,.12]),N).min()),mark=P[-1,0].tolist())
+          
+          if __name__=='__main__':
+              parents=[[16528661007,"5ee1399478ecc0c46de4f8015d30be17c42d5b2e3c0578e37a88478a78430efa"],[16528416648,"eb50233ea36aa09f90ca2f561bf2f144c597ad9cd6902c77555887e6162df25e"],[16527098218,"72bdd9ea656c554620934673138f01f3dea1e117760568c34deb1fef768a9850"],[16528385831,"f4741ab6ae56329f3b7f59c745db587d44edaa69dfa73ee7ccb68c7bd0a9cba2"]]
+              rows=[];seedclock=setup()
+              word=int(os.environ['LEVEL'])
+              solve(*[(9,7,19,20),(17,11,31,30)][word])
+          PROJECTION_SOURCE
+          python -u projection.py
+          wc -c projection.py integrated.npz projection.json
+          sha256sum projection.py integrated.npz projection.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: joint-resonant-projection-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/weave/projection.py
+            ${{ runner.temp }}/weave/integrated.npz
+            ${{ runner.temp }}/weave/projection.json
