@@ -92,7 +92,8 @@ def cap_lip(rows):
     return sum(2*norm(a['shift'])/q(a['radius'])+3*norm(a['linear'])+
                2*q(a['radius'])*norm(a['quadratic'])*norm(a['normal']) for a in rows)
 
-def main(registered,cylinder,times,r,field,output):
+def main(registered,cylinder,times,r,field,output,retained=None):
+    if retained is not None:return exchange(registered,cylinder,times,r,field,output,retained)
     times=np.asarray(times);audit=np.unique(np.r_[times,(times[:-1]+times[1:])/2])
     def mesh(n,m,offset):
         yy,vv=np.meshgrid(np.unique(np.r_[.001,.012,.065,.125,.42,.715,.954,.988,.9974,
@@ -157,3 +158,128 @@ def main(registered,cylinder,times,r,field,output):
         f.write_text(json.dumps({'times':unseen.tolist(),'sites':hold.tolist(),'physical_maxima':result.tolist(),
                     'complete_sample_peak':result.max(0).tolist(),'accepted_layers':len(prefix)}))
         print('INDEPENDENT COMPLETE FIFTH AMBIENT WORLD',len(prefix),result.max(0),flush=True)
+
+def interpolate_layer(z,t,ts,layer):
+    tr=np.asarray(layer.get('times',ts));j=max(0,min(len(tr)-2,np.searchsorted(tr,t,side='right')-1))
+    w=(t-tr[j])/(tr[j+1]-tr[j]);a=displacement(z,layer['knots'][j])
+    if w:a=(1-w)*a+w*displacement(z,layer['knots'][j+1])
+    return z+layer['gain']*a
+
+def active_signature(z,z0,A,idx,end,sgn,cy,ci,r):
+    T=z[idx,1:3];T0=z0[idx,1:3]
+    n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
+    g=T@T.swapaxes(1,2);g0=T0@T0.swapaxes(1,2)
+    b=np.einsum('nki,ni->nk',z[idx,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
+    h=np.linalg.inv(np.linalg.cholesky(g));q=np.linalg.inv(np.linalg.cholesky(g0))
+    gr=np.linalg.eigvalsh(q@g@q.swapaxes(1,2))-1.;k=r*np.linalg.eigvalsh(h@b@h.swapaxes(1,2))
+    d=np.vstack([z[:,0],z[:,0]*SIG])[end]-z[idx,0]
+    f=sgn*2*r*(n*d).sum(1)/(d*d).sum(1)
+    return np.r_[-gr[:,0],gr[:,1],-k[:,0],k[:,1],f,cy(np.vstack((z[ci],z[ci]*SIG)))[0]]
+
+def scale_rows(rows,factor):
+    return [dict(v,**{k:(np.asarray(v[k])*factor).tolist() for k in ('linear','quadratic','shift')}) for v in rows]
+
+def exchange(registered,cylinder,times,r,field,output,physical_archive):
+    from scipy.optimize import linprog
+    old=json.loads(physical_archive.read_text());previous=old['accepted_world_layers']
+    if len(previous)!=4 or old['source_input']!='16511835721':raise ValueError('wrong four-layer physical parent')
+    indep=json.loads((physical_archive.parent/'independent-spacetime-sites-after-broad-fifth-sphere-world-repairs.json').read_text())
+    p=np.asarray(indep['physical_maxima']);orig=np.array(old['times'])
+    chosen=np.unique(np.argsort(p,axis=0)[-2:].ravel());extra=np.asarray(indep['times'])[chosen]
+    ts=np.unique(np.r_[orig,extra]);coords=[np.asarray(old['material']),np.asarray(indep['sites'])]
+    # The same geometric pole occurs in each grid. Only its true material label is merged.
+    sites=np.unique(np.vstack(coords),axis=0);path=Path(output)/'coupled-focal-chord-cylinder-and-metric-corrections-on-the-four-returned-fifth-sphere-layers.json'
+    def restore(t,q):
+        z=registered(float(t),q)
+        for layer in previous:z=interpolate_layer(z,float(t),orig,layer)
+        return z
+    Z=[restore(t,sites) for t in ts];cys=[cylinder(float(t),sites) for t in ts]
+    prefix=[];rec=[];all_peaks=[]
+    def geom(Z,full=False):
+        rows=[measures(z,Z[0],r,cy,True) for z,cy in zip(Z,cys)]
+        return np.stack([v[0] for v in rows]),[v[1] for v in rows]
+    peaks,pinfo=geom(Z);peak=peaks.max(axis=0)
+    def save():
+        f=path.with_suffix('.tmp');f.write_text(json.dumps(dict(parent='16512573704',times=ts.tolist(),
+          retained_physical_layers=len(previous),accepted_world_layers=prefix,actual_peak=peak.tolist(),
+          actual_phase_peaks=peaks.tolist(),phase_times=ts.tolist(),rejected_hotspots=all_peaks,
+          trials=rec),separators=(',',':')));f.replace(path)
+    save();print('FOUR FULL FIFTH LAYERS ON UNION OF BOTH RETURNED CONTACT NETS',peak.tolist(),flush=True)
+    def cost(v):return float(v@[1.,1.8,1.3,1.6]) # comparison constants at the active parent cancel
+    hot=[set() for _ in ts]
+    for epoch in range(5):
+        packs=[];dims=[];sig=[]
+        for j,(t,z,A) in enumerate(zip(ts,Z,pinfo)):
+            ci=int(np.argmin(np.abs(sites-np.asarray(A['where']['material'])).sum(1)))
+            ids={ci}
+            for scores in (A['focal'],A['dscore'],A['gram_error']):
+                ids.update(np.argsort(scores)[-10:].tolist())
+            ids.update(hot[j]);idx=np.asarray(sorted(ids),int)
+            end=A['endpoint'][idx];dd=A['space'][end]-z[idx,0];sgn=np.sign((A['N'][idx]*dd).sum(1))
+            cy=cylinder(float(t),sites[[ci]])
+            arg=(A,idx,end,sgn,cy,[ci],r)
+            v=active_signature(z,Z[0],*arg)
+            tags=np.r_[np.zeros(2*len(idx),int),np.ones(2*len(idx),int),np.full(len(idx),2),3].astype(int)
+            dirs=[]
+            for width in (.65,1.5):
+                candidates=make_rows(z,A,field,r,j==0,width)
+                x=z[ci,0];rad=min(width*r,.8*(x[2]-field.H))
+                if j==0:rad=min(rad,.8*(field.L[0]-np.linalg.norm(x)))
+                if rad>.035*r:
+                    for shift in (-1,1):
+                        candidates.append(dict(kind='cylinder'+str(shift),center=x.tolist(),radius=float(rad),
+                          normal=A['N'][ci].tolist(),linear=np.zeros((3,3)).tolist(),quadratic=np.zeros((3,3)).tolist(),
+                          shift=[0.,0.,shift*.025*rad],site=ci,raw_peak=float(peaks[j,3])))
+                for kind in ('focal','chord','gram','cylinder-1','cylinder1'):
+                    uu=[s for s in candidates if s['kind']==kind];factor=1
+                    if not uu:continue
+                    while cap_lip(uu)/factor>=Fraction(1,2):factor*=2
+                    uu=scale_rows(uu,1./factor);dirs.append((uu,displacement(z,uu)))
+            sig.append((arg,v,tags));packs.append(dirs);dims.append(len(dirs))
+        starts=np.r_[0,np.cumsum(dims)];nv=int(starts[-1]);cons=[];rhs=[];step=2e-5
+        for j,((arg,v,tags),z) in enumerate(zip(sig,Z)):
+            M=np.zeros((len(v),nv+4));M[np.arange(len(v)),nv+tags]=-1.
+            for col,(_,d) in enumerate(packs[j]):
+                M[:,starts[j]+col]=(active_signature(z+step*d,Z[0],*arg)-active_signature(z-step*d,Z[0],*arg))/(2*step)
+            for col,(_,d0) in enumerate(packs[0]):
+                M[:,col]+=(active_signature(z,Z[0]+step*d0,*arg)-active_signature(z,Z[0]-step*d0,*arg))/(2*step)
+            cons.extend(M);rhs.extend(-v)
+            m=np.zeros(nv+4);m[starts[j]:starts[j+1]]=1
+            cons.append(m);rhs.append(1.)
+        lp=linprog(np.r_[np.full(nv,1e-7),1.,1.8,1.3,1.6],A_ub=np.asarray(cons),b_ub=rhs,
+                   bounds=[(0,1)]*nv+[(0,None),(1,None),(1,None),(0,None)],method='highs')
+        if not lp.success:rec.append(dict(status=lp.message));save();break
+        bank=[]
+        for j,pak in enumerate(packs):
+            combined=[]
+            for w,(rows,d) in zip(lp.x[starts[j]:starts[j+1]],pak):
+                if w>1e-10:combined+=scale_rows(rows,min(1.,max(0.,w)))
+            bank.append(combined)
+        if max(map(cap_lip,bank),default=Fraction())>=Fraction(3,4):raise ArithmeticError('ambient map slope')
+        moves=[displacement(z,rr) for z,rr in zip(Z,bank)];ok=False
+        for k in range(7):
+            gain=2.**-k;trial=[z+gain*d for z,d in zip(Z,moves)];pp,info=geom(trial);val=pp.max(0)
+            rec.append(dict(epoch=epoch,gain=gain,actual=val.tolist()))
+            for j,I in enumerate(info):
+                for key in ('gram_error','dscore','focal'):
+                    ids=np.argsort(I[key])[-2:];hot[j].update(ids.tolist())
+                    if key=='dscore':hot[j].update((I['endpoint'][ids]%len(sites)).tolist())
+                hot[j].add(int(np.argmin(np.abs(sites-np.asarray(I['where']['material'])).sum(1))))
+            if cost(val)<cost(peak)-1.e-7:
+                prefix.append(dict(times=ts.tolist(),gain=gain,knots=bank));Z=trial;peaks=pp;pinfo=info;peak=val;ok=True
+                print('ATTAINED COUPLED FIFTH CONTACT CORRECTION',len(prefix),peak.tolist(),flush=True)
+                break
+        all_peaks.append([[float(ts[j]),sites[sorted(v)].tolist()] for j,v in enumerate(hot)])
+        save()
+        if not ok and epoch>1:break
+    if not prefix:return
+    y,v=np.meshgrid(np.unique(np.r_[.0008,.027,.118,.549,.843,.974,.9991,(np.arange(25)+.271)/25]),(np.arange(57)+.615)/57,indexing='ij')
+    q=np.vstack((np.c_[y.ravel(),v.ravel()],[1.,0.]));zz=None;test=[]
+    for t in np.unique(np.r_[0.,1.,(ts[:-1]+ts[1:])/2,np.linspace(0.,1.,27)]):
+        z=restore(t,q)
+        for layer in prefix:z=interpolate_layer(z,t,ts,layer)
+        if zz is None:zz=z
+        v=measures(z,zz,r,cylinder(float(t),q));test.append([float(t),*v.tolist()])
+    pp=path.with_name('independent-new-spacetime-fifth-cap-geometric-exchange.json')
+    pp.write_text(json.dumps(dict(sections=test,sites=q.tolist())))
+    print('OTHER TIME AND MATERIAL GRID AFTER COUPLED FIFTH CONTACTS',np.max(np.asarray(test)[:,1:],axis=0).tolist(),flush=True)
