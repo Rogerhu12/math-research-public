@@ -755,3 +755,9 @@ p≡3 mod4 有真极时，在同一大批满像 d 上同时指定任一 Gross �
 排除光滑 Jacobian 不会直接排除四维簇。须利用同一有理四维簇上的多组相关非零限制。
 比较各极化的约化分解、Schottky 除子与非零判据，并向更高维推广。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:08:34 UTC / Astra-serre-272e3495-20261206　R2119-absolute-exclusion-of-smooth-jacobians-and-the-precise-binary-lift-for-a-paired-decomposition
+四维簇的交替 Weil 配对排除一切奇特征光滑 Jacobian，不要求 Frobenius 条件。所有几何分解必为同一极化曲面的平方。显式还原为二维图曲面的二挠粘合，并给出指定对合提升的充要判据。
+尚须控制实际曲面上允许指定提升或交换的素数和深度。
+从极化投影矩阵提取判别式与同一素数上多种分解的限制。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
