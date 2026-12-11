@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-ternary-cross-ratios-detect-every-integral-original-point",
+  "summary": "原始四条三挠直线的尖点交比在所有充分大异常素数的整 j 情形给出非零 Eisenstein Kummer 检测，满 S₄ 时强制 3p² 基本局部型商出现不来自任何 CM 标记点的标准三维非挠分量",
+  "gap": "所得新分量仍可能有标准重数一或二，变化四次域的类群和指定尖点处的对数横截性尚未给出绝对界",
+  "more": "继续处理零三挠 Kummer 类的非整 j 极点质量，并寻找约束实际变化类群的输入",
+  "msg": "Detect integral original points through ternary cross-ratios"
+ }
+]
