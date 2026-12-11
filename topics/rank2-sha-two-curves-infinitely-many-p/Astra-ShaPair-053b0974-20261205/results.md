@@ -541,3 +541,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.639.** [A common ramification law for three degrees of the original moment table and the first missing unit](results/R57-639.md). 原有理正交多项式表的三个次数在每个大惰性p均有唯一超过半次的全分歧局部因子。三者剩余次数完全相同，等于0恰当原首位非零；若为正，用原椭圆截面的对数二阶导数严格限制其上界。另有两行同域的无条件Eisenstein层。
 
 - **R57.640.** [Exact simultaneous ordinary packing at all depths and the two conductor primes](results/R57-640.md). 两行在X以内除O(√X)个分裂素数q外，所有k的(q^k−1)/4阶行列式同时达到普通离散最小赋值。证明用对侧扭点及Frobenius小阶例外计数。分裂导子ℓ处测度只支撑单位，全局下常数再增4logℓ/(ℓ−1)²。
+
+- **R57.641.** [Common unramified root fields and algebraic quadrature for the original derivative](results/R57-641.md). 在R640全部共同阶，原有理正交多项式的两个分裂域在q处相同，次数为E₁单位根四次方模q^k的阶。各根和各权都有明确剩余类，权均为单位。代数加权对数逼近原导数，精度至少q^(k−1)−k+1。
