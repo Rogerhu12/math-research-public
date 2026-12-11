@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1919（One sign on the whole inert auxiliary product and the full-depth diagonal comparison）**。两张真实对角表的混合矩在偶层归一后皆有非零剩余级数。全辅助群上的开根符号因此统一。研究素数惯性且参考混合坐标为单位时，原通常主部无限迫对角坐标在实际深度整层消失。[完整证明](results/R1919-one-sign-on-the-whole-inert-auxiliary-product-and-the-full-depth-diagonal-comparison.md)。
+
 - **R1918（Prescribed complete positive moments along an isolated horizontal path）**。对所有充分大 p，在无穷多 w 上可同时任意指定判别式 −w 真实水平路径两侧及任意有限多维理想类盒中除中心外各源的完整正号一阶对数矩阵，已与指定 Y 配对。证明用两种互补旧标记、带标同源图、Q(i) 惯性及 Kummer。每个读数的每条边均在全体源中孤立，未控制其余源总和。[完整证明](results/R1918-prescribed-complete-positive-moments-along-an-isolated-horizontal-path.md)。
 
 - **R1917（One motivic symbol at composite level and its two finite-field points for the full horizontal modulus）**。在同一全复合层的一枚 Siegel 单位 K₂ 符号上同时恢复两条原 Kato 列的全部研究素幂分量。粗数筛使一切交叉 Euler 因子为单位，有限域的两个真点经 −W 倍直接给原 Frobenius 读数。[完整证明](results/R1917-one-motivic-symbol-at-composite-level-and-its-two-finite-field-points-for-the-full-horizontal-modulus.md)。

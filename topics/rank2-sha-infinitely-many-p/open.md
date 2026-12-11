@@ -8,6 +8,14 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 两个指定对数在同一整壳上的完整收缩
+
+取 $K=\mathbf Q(\sqrt{-3})$，$q,r$ 是不同惯性素数，$\gcd(q+1,r+1)=24n$，$n$ 平方自由且最小素因子趋于无穷。[两型比较](notes/2026-12-11-both-study-prime-types-on-one-bounded-integer-brandt-table-and-the-absolute-factor-twenty-four.md)给充分命题。对无穷多个这样的 $n$，证明在 $C_q\otimes C_r$ 中
+$$
+    \sum_{N(a)+N(b)=qr}\Phi_{EE}(a,b)[ab]_q\otimes[ab]_r\ne0 .
+$$
+这里 $a,b\in\mathbf Z[\omega]$，$C_t=\mathbf F_{t^2}^{\times}/\mathbf F_t^\times$。[固定有界整权及十二个提升](notes/2026-12-11-one-eisenstein-norm-sum-with-twelve-lifts-per-pair-and-a-positive-proportion-in-every-row.md)给该和恰为 $48W_{EE}$。允许取 $r>q^{27}$。[同一第二对数值下的整组消去](notes/2026-12-11-all-prescribed-second-logarithms-and-disjoint-complete-residue-systems-inside-the-actual-columns.md)把模 $n$ 的混合矩缩到式 (2) 的余列，完整余列仍须一起相加。若改取同阶素数，另可证明[标记 Frobenius 对的原张量](notes/2026-12-11-the-integral-tensor-of-frobenius-pairs-its-full-prime-power-bound-and-an-absolute-twelve.md)在无穷多个这样的 $n$ 上乘十二后非零。
+
 ## 完整素数指标的一条向量与全部方向
 
 令 $N=24300,D=4N,a=7D$。取不同素数 $p,q\equiv-1\bmod120$，二者均 $1\bmod7$，$q\equiv-1\bmod p$。取
