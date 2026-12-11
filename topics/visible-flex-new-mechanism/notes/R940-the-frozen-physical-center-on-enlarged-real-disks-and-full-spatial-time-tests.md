@@ -471,3 +471,31 @@ The other three tests in order are the divided vertical derivative, the divided 
 Sampled minima -0.0045133352, 0.079143667, 0.13178275, 0.0038589955. Lower estimates including time interiors -0.0045222029, 0.079096950, 0.13178275, 0.0038589953.
 
 At trial radius .29882 the dense focal ratio is above one, though the corresponding work peak is only .97334. The next solve keeps this particular physical center and includes both the near-third-time shoulder and the waist contacts.
+
+## Large-amplitude continuation with the first harmonic prescribed
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/50da51501c74dd492962ed903e2cafac953e4aa3/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/50da51501c74dd492962ed903e2cafac953e4aa3/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48897194901. Input annulus/branch.npz SHA-256 b1201ffe11979378529809d125410e8484451ca29c31be2a62f7c5c05d4e6569 in archive 16580243396 SHA-256 3381c2e6c90b72d1b6356a66d1ecc67f53f8566da2dcff67b75c614d246add86. The center from the second-order fit remains untouched. Keep all twelve saved states including the zero slice. The following seventeen states are new. Output branch.npz SHA-256 f09eff82895520bb803742750dd730ed74eeec13bd493fc09d9988d23aaef8b0 in archive 16583550194 SHA-256 b145c6759e57db13bb962fe0d2666bd2005e73e59a1901ce4d2f482b4604ec3c.
+
+For each target $s$, preserve the true first harmonic $a=1.2616107488277093s$. Let $P$ denote the extrapolated vector of angular coefficients after imposing $a$, and $W$ the five-mode reference scaled by $a/1.2862$. The turning rate of the latter is bounded below by $.184$ by the [Bernstein calculation](../results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md). Intersect the segment $W+f(P-W)$ with all 301 angular lower constraints .109, retaining the largest possible $f$ as the predictor. Only this initialization is constrained by that segment. The subsequent nonlinear correction with up to 14 steps uses the actual signed first harmonic, physical guards at radius .29913, an initial radius penalty tightening to 1.4938, and a signed gap penalty tightening to .8994. Compare against the original central tensor. The initial relative centered difference of the scalar derivative reaches $3.77\cdot10^{-12}$ and the physical variation comparison reaches $2.05\cdot10^{-14}$.
+
+|$s$|$f$|predicted peak|training peak|independent peak|radius|focal ratio|waist difference|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|0.20700000|0.87425359|0.024372483|0.0011014509|0.0011403125|1.5537842|0.99291927|0.15088981
+|0.23600000|0.87501054|0.026812760|0.0014077651|0.0013672807|1.5531382|0.99538340|0.17300516
+|0.26800000|0.98163704|0.0076249113|0.0015590427|0.0015500065|1.5523452|0.98575060|0.19798075
+|0.30500000|0.99013631|0.0056403069|0.0022050210|0.0022214189|1.5513053|0.97668262|0.22691859
+|0.34600000|0.98379104|0.012560237|0.0027393878|0.0027215818|1.5499973|0.97782209|0.25901993
+|0.39000000|0.95051479|0.012114503|0.0028895877|0.0030961574|1.5484039|0.97493633|0.29366488
+|0.43900000|0.92063372|0.019841154|0.0036283165|0.0036860807|1.5462878|0.99569058|0.33455418
+|0.49500000|0.98490108|0.011918098|0.0039362563|0.0044448884|1.5435215|0.99006762|0.38227217
+|0.55400000|0.96118049|0.011870948|0.0043589765|0.0043267741|1.5403700|0.99111422|0.43420144
+|0.61700000|0.87523528|0.027333814|0.0046022453|0.0045700798|1.5364481|1.0043313|0.49200344
+|0.68300000|0.94352180|0.040839530|0.0053550230|0.0053208019|1.5315578|0.99625666|0.55706374
+|0.75000000|0.97076916|0.020099914|0.0059556352|0.0059443054|1.5266725|0.99713375|0.62576685
+|0.81900000|0.36204706|0.10106861|0.0065801284|0.0066193166|1.5199539|1.0197587|0.70116023
+|0.88700000|0.54621245|0.12610941|0.0076420799|0.0077849732|1.5130986|1.0000033|0.76816346
+|0.94200000|0.79082580|0.042352135|0.010823350|0.010830555|1.5067150|0.99986832|0.82336881
+|0.97800000|0.90918458|0.024354518|0.013472957|0.013483464|1.5018591|1.0066823|0.86567608
+|1.0000000|0.73377528|0.029708860|0.014965260|0.014950665|1.4984426|1.0513446|0.89530976
+
+The old failure of the turning guard is removed, including through $s=1$. The final independent peak occurs at $(v,\phi)=(.287491,.217472)$, while the highest sampled curvature occurs near $(.0032,.421804)$. Even the sampled initial radius 1.49844 would require a half-chord difference exceeding .89906 for this particular witness. Its .89531 is insufficient and the sample focal value already exceeds one at the smaller trial radius. The corrected slices give neither a continuous-time estimate nor the desired endpoint. The next coupled design lets the central form move, with the nonlinear jets enforced throughout each cubic time span.
