@@ -740,3 +740,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [十六块真补域](results/R940-sixteen-independently-signed-nonflat-additions-to-the-fixed-junction-roll-have-whole-time-normal-balls.md) 每块独立选正或负K，全时同g，最大新增深.66，12070时胞整域双球.907；仍余两条整边。
 
 - A 在 .github/workflows/ 增加 actual-inward-centers-on-the-fixed-roll.yml，用于说明固定接缝的整盘联合变形计算。
+
+- A 在 .github/workflows/ 增加 analytic-geodesic-with-a-signed-quarter-turn.yml，用于在正曲率空间测地腰上联解两极及反射支撑。
