@@ -153,3 +153,5 @@
 - [R2131](results/R2131-exact-whole-time-matching-of-both-mirror-arcs-and-the-waist.md) A unique diagonal map varying continuously in time preserves the initial sphere and fixes three actual lengths. All-time reach exceeds .33072 and both displacement bounds survive.
 
 - [R2134](results/R2134-joint-physical-refitting-with-a-single-initial-position-at-every-node.md) Eliminating the individual maps gives a small joint solve for the initial sphere. The best spatial-grid peak is .01877 ppm at sixteen positive phases, with curvature up to 3.727.
+
+- [R2000](results/R2000-the-entire-balanced-waist-is-strictly-hyperbolic-for-the-two-codazzi-equations.md) Exact waist coefficients give strict negative Gaussian curvature around the whole circle and a full nonlinear smooth Cauchy evolution on the actual fixed metric.
