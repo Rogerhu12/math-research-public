@@ -14,6 +14,7 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_validate_both_steiner_moments_over_the_continuous_positive_mass_root_of_the_192_step_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_price_the_changing_curvature_sign_region_to_bound_true_mass_roots_between_the_measured_stations.py
             /topics/visible-flex-new-mechanism/scripts/r940_complete_the_signed_parallel_regularity_on_every_box_of_the_continuous_three_integral_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_only_the_actual_cut_edges_to_high_order_on_the_proved_positive_mass_sphere.py
