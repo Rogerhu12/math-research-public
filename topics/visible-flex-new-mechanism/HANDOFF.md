@@ -8,11 +8,11 @@
 
 ## A root　运动鞍腰与水平整盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/f4ec5ab7ba85db355da8dacbaab68d1278ef1d30/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
-
-[实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角加密后总H差1.626e−7；只限初径的定义已贯穿后继，仍需完整共同g与全时管。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/5125105438db95c3b04e85ea82288158e0dba3fc/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
 
 [两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
+
+[真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 原型真谱.03537、焦1.039未达标，实际混合系数差因子2已更正；保留全部内场并投影真实Hessian后续算。
 
 ## B global　卷盘与完整外壳
 
