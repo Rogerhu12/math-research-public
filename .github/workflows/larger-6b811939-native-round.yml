@@ -1,0 +1,195 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-380]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-380
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-free-coupled-shoulder.yml","4be1d001572e4ab40444e71691f56a4cef3e1d2e","ce8899540a1cbd1455e4c588af02760416f75e55","Minimize the full strain in its own moving initial orthonormal frame"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          git('fetch','--depth=1','--quiet','--filter=blob:none','origin','refs/heads/larger-6b811939-native-380')
+          local_path=topic+'scripts/current-spec-launch.yml'
+          local_data[git('rev-parse','FETCH_HEAD:'+local_path)]=git('show','FETCH_HEAD:'+local_path)+'\n'
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1983,"message":"Audit both full ellipse shoulder fits and restore their actual mouth height","entry":"[R1983](results/R1983-plane-support-coordinates-and-the-actual-height-of-the-elliptical-shoulder.md) retains both full ellipse-shoulder budgets, their three physical metric residuals, and the exact height correction.","log":"Audited both complete plane-support fits, located the constant height defect, and identified the unchanged intrinsic and curvature failures on the corrected controls.","files":[{"path":"results/R1983-plane-support-coordinates-and-the-actual-height-of-the-elliptical-shoulder.md","body":"# Plane-support coordinates for the ellipse crown and an audit of the restored physical height\n\n**Status.** The two original full-shoulder words completed and both fail the intrinsic metric and curvature tests. Their source placed the upper mouth $.90$ below its specified height. The source outputs and their score are retained below. A constant translation restores the entire upper chart without changing its local true metric or curvature; its support, bounding radius and relation to the lower hemisphere require evaluation on the restored geometry.\n\nUse the waist ellipse from R1979, semiaxes $a=2.5$, $b=1.35$, and normal-angle coordinate $\\theta$. Let $n=(\\cos\\theta,\\sin\\theta,0)$, $t=(-\\sin\\theta,\\cos\\theta,0)$, and $e_z$ vertical. The initial hard cylinder has\n$$\nh_0(\\theta)=\\sqrt{a^2\\cos^2\\theta+b^2\\sin^2\\theta},\\qquad\nX=h_0n+h_0't+z e_z .\n$$\nThe corresponding true circumferential speed is $h_0+h_0''$. A general crown with strictly convex horizontal projections of its latitudes can be parametrized by\n$$\nF(s,\\theta)=h n+h_\\theta t+z e_z,\\quad\nF_s=h_s n+h_{s\\theta}t+z_s e_z,\\quad\nF_\\theta=(h+h_{\\theta\\theta})t+z_\\theta e_z .\n$$\nThe projected curves are allowed to change shape, and $z$ is an independent field, so the spatial latitudes need not be planar. The intended hard outer collar is the actual cylinder above $z=.12$; the inner collar is a horizontal round annulus around radius $.24$. The zero shape changes its meridian tangent from vertical to horizontal over arclength $1.03$ after a $.90$ vertical continuation; the rate uses two $.05$ endpoint transitions. On the planar part a smooth interpolation sends the remaining signed support to a circle. Both shape fields have splined radial coefficients vanishing to second order on the open hard collars and periodic angular harmonics. The mirror word uses cosine directions, the free word releases the sine phases. Both retain half-turn symmetry.\n\nLet $v=|F_\\theta|$, $r=\\int v\\,d\\theta/(2\\pi)$ and $Q=r^{-1}\\int_0^\\theta v\\,d\\theta$. Differentiating this arc register uses $v_s=F_\\theta\\cdot F_{s\\theta}/v$. The true mixed velocity after registration is $m=F_s\\cdot F_\\theta/v-r Q_s$. Write $A=|F_s|^2-(F_s\\cdot F_\\theta/v)^2$, $M=\\langle m\\rangle_Q$ and $B=\\langle A+(m-M)^2\\rangle_Q$. Then $g_{QQ}=r^2$ exactly and the other two normalized errors are $(A+(m-M)^2)/B-1$ and $(m-M)/\\sqrt B$. In the ideal rotational metric, the distance from a point of latitude $s$ to the pole is at most $.24+\\int_s^{s_{\\rm in}}\\sqrt B\\,ds$ by following the meridian with $Q'=-M/r$. Thus every half-turn physical horizontal radius must be at most this quantity. The program included its excess as a shape-fitting penalty; it is a necessary test under exact angular invariance, rather than a claim about the intrinsic distance of the returned noninvariant metric.\n\nBoth budgets used the actual Cartesian position, full two-jet, curvatures and an independent inverse arc register on a refined grid. The last differentiated-position errors are listed in meridian, mixed and angular order. The allowed maximum iterations were $75+75$ and $85+85$; each stage ran to its recorded optimizer termination.\n\n| Word | Iterations taken | Refined three metric errors | Largest refined absolute curvature | Worst radius minus target distance to pole |\n|---|---:|---|---:|---:|\n| mirror | 57 + 53 | 1.42355, .87116, .04562 | 24.98603 | .48405 |\n| free | 22 + 1 | 1.71085, .97030, .05569 | 5.31891 | .54770 |\n\nThe upper-chart height in the literal producer was $z=.12+\\mathrm{up}(s-.90)$, where $\\mathrm{up}(x)=x$ at $x\\le0$. Thus its first rim is at $-.78$ and the corrected height is $z+.90$. All functions of $F_s,F_\\theta,F_{ss},F_{s\\theta},F_{\\theta\\theta}$ and the angular re-registration are exactly preserved by this translation. In particular both curvature failures and all three local metric failures also apply to the intended corrected placements of the same controls. The original support, radius and height terms in the fitting objective used the displaced geometry. Their numbers cannot be credited to the intended whole shell, and the minimizers remain those of the recorded objective. The corrected input reuses the exact returned coefficient arrays.\n\nRun 48784240651 completed mirror job 149980321657 and free job 149980322170. At its recorded head, `.github/workflows/larger-6b811939-long-ellipse-complete-shoulder.yml` contains the entire `ELLIPSE_GENUINE` source, the version pins and the two parameter words.\n\n| Word | Output | Bytes | SHA-256 |\n|---|---|---:|---|\n| mirror | ellipse-shoulder.json | 2923 | 25d6530340cc35f305aa65636581d605c51f137e7ee81a303f673a7046dec9e8 |\n| mirror | ellipse-shoulder.npz | 1374 | d4fcd5ef304553d9ff244b0fbea535865d18ab52d35d7827f0333dff48b31494 |\n| free | ellipse-shoulder.json | 2925 | 3120901cf8edee4c0410cbbbfddedbe602623ca42486124c8ec6ebe13e055493 |\n| free | ellipse-shoulder.npz | 2676 | ecc78c3aebfb1950e834907b520c904efc480f1b2ef29b9e3980605934044d84 |\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
