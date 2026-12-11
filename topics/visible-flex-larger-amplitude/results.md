@@ -235,3 +235,5 @@
 - [R2249](results/R2249-a-uniform-spatial-C2-neighborhood-with-the-full-fine-sphere-tube.md) gives explicit uniform spatial derivative budgets preserving the fine sphere's .3308 normal tube throughout any such perturbation.
 
 - [R2048](results/R2048-the-physical-clamped-annulus-localizes-strain-and-curvature-next-to-the-inner-collar.md) Cartesian annuli clamped to both physical second jets match the seams closely. Their seven interior Gram peaks of 5.72–6.27% and curvature peaks of 23.1–26.8 localize at x=1.72351.
+
+- [R2175](results/R2175-all-material-first-and-second-derivatives-of-the-fourth-level-convex-corrections.md) Whole-time fourth-level displacements have norm below .00032 and differential norm below $4\cdot10^{-5}$. Every continuous convex selection remains embedded with both macroscopic displacements.
