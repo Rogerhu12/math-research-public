@@ -1,4 +1,4 @@
-name: Identify the fixed whole shoulder and measure its true polar boundary two-jet by integer transforms
+name: Compare the actual original shared-metric waist to the same fully enclosed shoulder
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -657,7 +657,99 @@ jobs:
               print('TRUE_CAP_ALL_SEAM_DIFFERENCES',json.dumps(rep),flush=True)
           if __name__=='__main__':main()
           POLAR_SEAM
-          python -m py_compile true_boundary.py dyadic_shoulder.py short_shape.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin d83609125f4b526bbc8e148a1a96908921fe013d
+          python - <<'PY_RING_SOURCE'
+          from pathlib import Path
+          import subprocess
+          commit='d83609125f4b526bbc8e148a1a96908921fe013d'
+          entries=subprocess.check_output(['git','-C','source','ls-tree','-r',commit,'--','topics/visible-flex-larger-amplitude/scripts/r1836'],text=True).splitlines()
+          matches=[r.split('\t',1)[1] for r in entries if r.split('\t',1)[0].split()[-1]=='f878c3826981e0648a2284cc72efe46b6e441d82']
+          assert len(matches)==1,matches
+          Path('ring-source.json').write_bytes(subprocess.check_output(['git','-C','source','show',commit+':'+matches[0]]))
+          PY_RING_SOURCE
+          test "$(git hash-object ring-source.json)" = "f878c3826981e0648a2284cc72efe46b6e441d82"
+          python -c "import json,pathlib; pathlib.Path('directed_interior_ring.py').write_text(json.loads(pathlib.Path('ring-source.json').read_text())['directed_interior_ring.py'])"
+          cat > waist_seam.py <<'WAIST_SEAM'
+          """Uniform true original centered waist position, tangent and transverse-jet differences from the fixed dyadic shoulder."""
+          import json,os,hashlib
+          from pathlib import Path
+          import numpy as np
+          import directed_interior_ring as r
+          from dyadic_shoulder import basis
+          A=r.A;g=r.g
+          def main():
+              c=np.load('frozen/dyadic-shoulder.npz')['jets']
+              assert hashlib.sha256(c.astype('<i8').tobytes()).hexdigest()==os.environ['PHYSICAL_SHA']
+              r.delta=A(2.9430145053315812e-6);r.cx=(1+g.square(r.shear)+g.square(r.delta)).sqrt()
+              base=r.field_at((A(1),A(0),A(0)),A(0));K=2048;T=256
+              vals=[]
+              for i in range(K):
+                  q=2*A.pi()*i/K;h=r.harmonics(q);p,m=r.point(base,h,0,1);p1,m1=r.point(base,h,0,2)
+                  u,um=r.point(base,h,1,0)
+                  row=[p,m,p1,m1,u]
+                  f=np.array([[float(v.mid()) for v in x] for x in row])
+                  if max(g.hi(abs(row[a][b]-A(f[a,b]))) for a in range(5) for b in range(3))>g.ar('3e-14'):raise ArithmeticError('waist enclosure')
+                  vals.append(f)
+              p,m,p1,m1,u=np.transpose(np.array(vals),(1,0,2))
+              aq=lambda z:z[:,0]*z[:,0]+z[:,1]*z[:,1]
+              cr=lambda a,b:a[...,0]*b[...,1]-a[...,1]*b[...,0]
+              a=aq(p);ap=2*np.sum(p[:,:2]*p1[:,:2],axis=-1)
+              a0=cr(p,p1);a1=cr(m,m1)
+              ct=basis(25,range(T+1),T,False);cq=basis(97,range(K),K,True)
+              t=(1-ct[:,1])/2
+              B=c[0].astype(float)*2**-48
+              def dq(z):
+                  w=np.zeros_like(z);k=np.arange(1,49);w[...,1::2]=z[...,2::2]*k;w[...,2::2]=-z[...,1::2]*k
+                  return w
+              def ev(z):
+                  return np.einsum('tq,itc,kc->qki',ct.T,z,cq,optimize=True)
+              # Fix exact parity in the auxiliary horizontal polynomial: x tangent odd
+              # in q, y tangent even; both reverse under q -> q+pi.
+              raw=dq(B[0]);wb=raw.copy();freq=(np.arange(97)+1)//2
+              wb[:,:,freq%2==0]=0;wb[0,:,1::2]=0;wb[1,:,2::2]=0
+              w=ev(wb);w1=ev(dq(wb));v=ev(raw);v1=ev(dq(raw));ur=ev(B[1])
+              d=np.sum(w[...,:2]**2,axis=-1);dp=2*np.sum(w[...,:2]*w1[...,:2],axis=-1)
+              H=cr(w,w1);target=(1-t[:,None])*a0+t[:,None]*a1
+              diff=a[None]-d;diff1=ap[None]-dp;turn=a[None]*H-d*target
+              # Every residual appearing below has time cosine degree <=49 and angular
+              # degree <=102. A product using this uniform larger pair is conservative.
+              fac=1/((1-np.pi**2*55**2/(8*T*T))*(1-np.pi**2*108**2/(2*K*K)))
+              if not fac<1.09:raise ArithmeticError('Bernstein factors')
+              # All scalar absolute centers are bounded; each contraction factors into
+              # two matrix products of lengths <=97, with certified trigonometric factors.
+              sums=np.array([np.sum(abs(z),axis=(1,2)) for z in (raw,dq(raw),wb,dq(wb),B[1],dq(B[1]),dq(dq(B[1])))])
+              if sums.max()>24 or max(abs(w).max(),abs(w1).max(),abs(p).max(),abs(p1).max(),abs(m).max(),abs(m1).max())>6:raise ArithmeticError('arithmetic magnitude')
+              er=3e-10
+              def up(x):return float((abs(x).max()+er)*fac+1e-12)
+              def low(x,deg):
+                  f=1/(1-np.pi**2*deg**2/(2*K*K));mid=(x.min()+x.max())/2
+                  return float(mid-f*(np.max(abs(x-mid))+er)-er)
+              amin=low(a,6);em=up(diff);emin=amin-em
+              if min(amin,emin)<.5 or w[:,0,1].min()<.5:raise ArithmeticError('positive horizontal speed or anchor')
+              # The angle at q=0 stays pi/2 on the entire time interval because d>0,
+              # its initial y is positive, and the x component is identically zero there.
+              hs=np.sqrt(amin);hw=np.sqrt(emin)
+              da=em/(hs+hw);dab=up(diff1)/(2*hs)+up(dp)*da/(2*hs*hw)
+              omega=up(turn)/(amin*emin);S=np.sqrt(up(a));O=up(target)/amin;Sp=up(ap)/(2*hs)
+              angle=np.pi*omega
+              ex=da+S*angle
+              ed=dab+Sp*angle+S*O*angle+da*(O+omega)+S*omega
+              odd=np.array([up(v[...,i]-w[...,i]) for i in range(2)])
+              oddq=np.array([up(v1[...,i]-w1[...,i]) for i in range(2)])
+              dv=np.linalg.norm([ex+np.linalg.norm(odd),up(v[...,2]-p[:,2])])
+              dvq=np.linalg.norm([ed+np.linalg.norm(oddq),up(v1[...,2]-p1[:,2])])
+              mean=float(np.linalg.norm(np.sum(abs(B[0,:,:,0]),axis=1))+2e-12)
+              pos=mean+np.pi*dv
+              ue=[np.linalg.norm([up(z[...,j]-(u[:,j] if k==0 else 0.)) for j in range(3)]) for k,z in enumerate((ur,ev(dq(B[1])),ev(dq(dq(B[1])))))]
+              rep=dict(dyadicSource=os.environ['PHYSICAL_SHA'],squaredSpeedResidual=em,turnResidual=up(turn),actualHeadingError=angle,
+                       velocity=float(dv),angularSecond=float(dvq),position=float(pos),transverse=ue,minSquaredHorizontal=amin,
+                       actualEndTurnLower=[low(a0,6),low(a1,6)],fac=fac)
+              if not np.isfinite([pos,dv,dvq,*ue]).all():raise ArithmeticError('nonfinite')
+              Path('true-waist-seam.json').write_text(json.dumps(rep,allow_nan=False))
+              print('TRUE_ORIGINAL_WAIST_SEAM',json.dumps(rep),flush=True)
+          if __name__=='__main__':main()
+          WAIST_SEAM
+          python -m py_compile waist_seam.py true_boundary.py dyadic_shoulder.py short_shape.py projected_meridian.py directed_geometry.py actual_endpoints.py fixed_dirichlet_cap.py joint_compensated_shoulder.py mobile_rim_shoulders.py clamped_spin_radius.py middle_physical_latitude.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 "jax[cpu]==0.4.38"
       - name: Restore the independently enclosed Cartesian polar disk at its original representative
         run: |
@@ -679,7 +771,7 @@ jobs:
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","true_boundary.py"])
+          p=subprocess.Popen(["python","waist_seam.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -688,7 +780,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-outer-shoulder-seam-${{ matrix.part }}
+          name: true-waist-shoulder-seam-${{ matrix.part }}
           path: |
-            true-cap-seam.json
+            true-waist-seam.json
           retention-days: 30
