@@ -743,6 +743,31 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
         if not (np.array_equal(saved['times'],times) and np.max(abs(O-saved['origin']))<1e-13 and np.max(abs(C-saved['matrix']))<1e-13):
             raise ValueError('the attained early controls must act on the same initial ellipsoid')
         report=json.loads((early.parent/'actual-initial-hull-ellipsoid-and-early-world-continuation-on-the-fifth-sphere.json').read_text())
+        directory=Path(environ['GITHUB_WORKSPACE'])/'auxiliary'
+        geometry=list(directory.rglob('the-true-fifth-sphere-cylinder-with-inner-and-outer-planar-polygons.json'))
+        if len(geometry)>1:raise ValueError('ambiguous cured cylinder archive')
+        if geometry:
+            if 'associated_disk_loads_on_the_attained_fifth_sphere' not in json.loads((Path(environ['GITHUB_WORKSPACE'])/'topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json').read_text()):
+                raise ValueError('missing definition of the next physical deformation')
+            bounds=json.loads(geometry[0].read_text())
+            prior=json.loads((geometry[0].parent/'independent-recovered-early-initial-hull-and-its-unchanged-late-sections.json').read_text())
+            win=min(prior['fresh'],key=lambda v:merit(v['peak']))
+            end=win['end'];norm=float(win['norm'])
+            if norm==0:coeff=np.zeros(nc)
+            else:
+                ix=np.flatnonzero(np.isclose(saved['durations'],end,rtol=0,atol=1e-12))
+                if len(ix)!=1:raise ValueError('missing time window of the recovered initial hull')
+                coeff=saved['controls'][ix[0]]
+            if abs(np.linalg.norm(coeff)-norm)>1e-11 or abs(norm-bounds['early_control_norm'])>1e-12 or end!=bounds['early_duration']:
+                raise ValueError('the physical hull coefficients and the actual cylinder field differ')
+            def current_world(t,q):
+                base=restore(t,q)
+                if norm==0:return base
+                _,d=load(q)
+                return base+sclock(t,end)*np.einsum('nibc,c->nib',d,coeff)
+            from r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull import run as apply_disks
+            return apply_disks(current_world,grid,cylinder,contact,r,out,merit,times,O,C,win,bounds)
+
         main=np.unique(np.r_[times,qt,(times[1:]+times[:-1])/2])
         other=np.unique(np.r_[qt,times,.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1]])
         checks=np.unique(np.r_[main,other,(main[1:]+main[:-1])/2])
