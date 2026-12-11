@@ -211,3 +211,10 @@
 改变真分歧判别式也不能增加未解释的二次符号。复乘测试的剩余作用必须超出这些已恒等的范数。
 转向原实际二次域的四次下降和低次数单位方程中的孤立点。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 05:03:44 UTC / Astra-serre-272e3495-20261206　R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four
+完整处理 p≡1 mod4、p 在 F 裂时所有基本 CM 域的 KF 范数，含高斯例外。三处由 Legendre 深度恰三及奇次下降消去，二处用互反律，另证明高斯中心值平方类为 −p。
+这些二次范数在全部实际有理点上恒成立，不能单独排除原点。函数域 Brauer 类是否恒零仍另需证明。
+继续实际 B1 的确定 Rédei 分解及其四次覆盖，不把局部评价零误写为函数域恒零。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+同时在上一条的符号例子中明确保留大素数条件 p∤D_K；全部范数恒等式本身不变。

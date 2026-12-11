@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d12dbe6d8ee1b5a89529103517ff9b714792c363。
+最近读过 README 的提交：47d1ef3df285de6eeddc35a8390715f191226faa。
 
 ## 近期已证明
+
+- **R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four**（已证明）：[完整证明](results/R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four.md)。完整处理 p≡1 mod4、p 在 F 裂时所有基本 CM 域的 KF 范数，含高斯例外。三处由 Legendre 深度恰三及奇次下降消去，二处用互反律，另证明高斯中心值平方类为 −p。
 
 - **R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol**（已证明）：[完整证明](results/R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol.md)。用任意循环复合度的对角线和二分点定向，一次给出 p≡3 mod4 时全部 p|Δ 的类多项式范数符号。除 Δ=−p^(2a+1) 外 KF 符号全零，该例精确等于 (−1,−pD_K)，清分母时另保留 h(Δ)(B,D_KD_F)。
 
@@ -20,12 +22,10 @@
 
 - **R2119-every-fixed-cm-class-polynomial-forces-many-primes-and-distinct-torsion-positions**（已证明）：[完整证明](results/R2119-every-fixed-cm-class-polynomial-forces-many-primes-and-distinct-torsion-positions.md)。对任一固定虚二次序 Δ，B^h H_Δ(J) 的对数大小为 hH+O_Δ(ηH)。每个素数及每个指定的实际 G 共轭类至多贡献 O_Δ(ηH)，即使没有惯性限制。可同时选出 ≫_Δ1/η 个素数和互异的模 p 复乘标架位置。含 2、p 及无穷处。
 
-- **R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests**（已证明）：[完整证明](results/R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests.md)。将多目标高度不等式推广到二进、层素数和无穷处。在 2 用五阶点正规式，在 p 缩放局部参数并兼容同源运输，在复处沿固定周期圆盘同时控制所有测试商的导数。
-
 ## 当前缺口和工作文件
 
-改变真分歧判别式也不能增加未解释的二次符号。复乘测试的剩余作用必须超出这些已恒等的范数。
+这些二次范数在全部实际有理点上恒成立，不能单独排除原点。函数域 Brauer 类是否恒零仍另需证明。
 
-转向原实际二次域的四次下降和低次数单位方程中的孤立点。
+继续实际 B1 的确定 Rédei 分解及其四次覆盖，不把局部评价零误写为函数域恒零。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。

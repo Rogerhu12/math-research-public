@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four**（已证明）：[完整证明](results/R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four.md)。完整处理 p≡1 mod4、p 在 F 裂时所有基本 CM 域的 KF 范数，含高斯例外。三处由 Legendre 深度恰三及奇次下降消去，二处用互反律，另证明高斯中心值平方类为 −p。
+
+这些二次范数在全部实际有理点上恒成立，不能单独排除原点。函数域 Brauer 类是否恒零仍另需证明。 继续实际 B1 的确定 Rédei 分解及其四次覆盖，不把局部评价零误写为函数域恒零。
+
 **R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol**（已证明）：[完整证明](results/R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol.md)。用任意循环复合度的对角线和二分点定向，一次给出 p≡3 mod4 时全部 p|Δ 的类多项式范数符号。除 Δ=−p^(2a+1) 外 KF 符号全零，该例精确等于 (−1,−pD_K)，清分母时另保留 h(Δ)(B,D_KD_F)。
 
 改变真分歧判别式也不能增加未解释的二次符号。复乘测试的剩余作用必须超出这些已恒等的范数。 转向原实际二次域的四次下降和低次数单位方程中的孤立点。

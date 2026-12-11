@@ -32,7 +32,7 @@ $$
  (D_KD_F,B^hH_\Delta(J))_v
    =(-pD_K,\epsilon_\Delta)_v\,(D_KD_F,B)_v^h.                    \tag{3}
 $$
-There is no blanket removal of the last factor when $h$ is odd. For example, the sign for $\Delta=-p^{2a+1}$ is genuinely nontrivial at $p$, since $p\nmid D_K$ and $(-1/p)=-1$.
+There is no blanket removal of the last factor when $h$ is odd. Under the established large-$p$ condition $p\nmid D_K$, the sign for $\Delta=-p^{2a+1}$ is genuinely nontrivial at $p$, since $(-1/p)=-1$.
 
 This completes the conductor and true-ramification cases in one statement. It does not assert an upper bound for $p$.
 
