@@ -457,3 +457,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.597.** [Correction of the primitive parameter and preservation through the old pullback](results/R57-597.md). Finis导子公式给原始参数d、次数4d，R561的2d错误。次数8d改取明确旧拉回w=[1+i]*v，全部奇导子群环元只重编号，完整一次矩精确不变；R576用低层参数和2n指标修复。原先关于8d原始性及负T0本征值的论证撤回。
 
 - **R57.598.** [Exact conductor-kernel zeros on both corrected primitive lines](results/R57-598.md). 用完整4d次单位不变空间内两个小范数同源迹算子作有限域线性代数，证明两原始行在四个二挠点恰四阶、其余四个导子点恰一阶。得P137二阶导数于1为2^134、P219为−2^216；旧8d拉回在八点都恰四阶，R596正则性以此修复。
+
+- **R57.599.** [An exact nonzero linear family of original theta trace coefficients](results/R57-599.md). 正确低层简单零给固定非零C_d，分母nγ=1+i(1−Nγ)时W_v(γ/nγ)=(γ−1)C_d。同一分母可同时计算任意预定有限表，奇下标a给C_d(γ−1)/(bar a ε(a))，偶下标为零。原完整一次矩仍需控制表外的和。
