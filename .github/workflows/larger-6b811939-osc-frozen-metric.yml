@@ -1,4 +1,4 @@
-name: Test signed capacity from the exact original waist through the complete mixed shoulder
+name: Estimate the minimum curvature ceiling required by the two signed shoulder witnesses
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,7 +12,6 @@ jobs:
       fail-fast: false
       matrix:
         part: [30, 32]
-        family: [both, polar-zero]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +19,6 @@ jobs:
       PHYSICAL_SHA: 7c1a6e89ea71e968785f77f6037b421e261f02ac978c691e7471488c80d1e390
       WORD: '0'
       SECTION: ${{ matrix.part }}
-      FAMILY: ${{ matrix.family }}
       PART: waist
       LAST_READ: 25312e49c69b02c046c18b6d880963ce55140d6f
       OPENBLAS_NUM_THREADS: '1'
@@ -308,8 +306,7 @@ jobs:
           from pathlib import Path
 
           class Flux:
-              def __init__(self,P,nx,nq,c=3.014,interval=(1.6875,3.2)):
-                  INNER,OUTER=interval
+              def __init__(self,P,nx,nq,c=3.014):
                   x0,wt=np.polynomial.legendre.leggauss(nx)
                   z=np.r_[-1.,x0,1.];x=(OUTER+INNER+(OUTER-INNER)*z)/2
                   self.q=q=np.arange(nq)*(2*np.pi/nq)
@@ -681,113 +678,47 @@ jobs:
               read=float(np.sum((A/np.cos(eta)+B*np.tan(eta)+wt_s*eta)*speed*step))
               direct=float(np.sum(W*edges[1]))
               return [ratio,float(np.max(abs(db))),float(error/capacity),float(abs(read-direct)),float(capacity),float(signed_load),float(np.min(db))]
-          def optimize(flux,edges,initial):
-              from scipy.linalg import null_space
-              from scipy.optimize import minimize
-              vals,Z=np.linalg.eigh(flux.gram)
-              keep=vals>vals.max()*1.e-12
-              basis=Z[:,keep]/np.sqrt(vals[keep])[None,:]
-              E=flux.E.reshape(len(flux.E),-1)
-              load=np.einsum('jeiq,eiq->j',flux.edge,edges)-flux.l0
-              a=basis.T@load;xp=a/(a@a);Q=null_space(a[None,:]);off=basis@xp;L=basis@Q
-              if initial is None:y0=np.zeros(Q.shape[1])
-              else:
-                  v=initial/max(1.e-20,abs(load@initial))*np.sign(load@initial)
-                  y0=Q.T@(np.linalg.lstsq(basis,v,rcond=None)[0]-xp)
-              k=flux.k;cap=flux.c;root=np.sqrt(np.maximum(k,0.))
-              def f(y):
-                  v=off+L@y
-                  A,B,C=(v@E).reshape((3,)+k.shape);half=(A-C)/2.;eig=np.hypot(half,B)
-                  alpha=(A+C)/2.+eig;beta=(A+C)/2.-eig
-                  # Two endpoint spectra for each curvature sign.
-                  u=np.where(k>0.,-root,cap);w=np.where(k>0.,-root,k/cap)
-                  u2=np.where(k>0.,-k/cap,abs(k)/cap);w2=-cap
-                  pick=alpha*u2+beta*w2>alpha*u+beta*w
-                  u=np.where(pick,u2,u);w=np.where(pick,w2,w)
-                  ystar=np.sqrt(np.maximum(0.,np.divide(alpha*np.maximum(k,0.),beta,out=np.zeros_like(k),where=beta>0)))
-                  ok=(k>0)&(beta>0)&(ystar>=root)&(ystar<=cap)&(ystar>0)
-                  ui=np.divide(-k,ystar,out=np.zeros_like(k),where=ok)
-                  ok&=alpha*ui-beta*ystar>alpha*u+beta*w
-                  u=np.where(ok,ui,u);w=np.where(ok,-ystar,w)
-                  val=float(np.sum(flux.area*((u-flux.p0)*alpha+(w-flux.p0)*beta)))
-                  trace=(u+w)/2.-flux.p0
-                  stretch=np.divide((u-w)/2.,eig,out=np.zeros_like(eig),where=eig>1e-20)
-                  g=np.stack((trace+stretch*half,2*stretch*B,trace-stretch*half))*flux.area
-                  d=L.T@(E@g.ravel())
-                  return val,d
-              rng=np.random.default_rng(810);direction=rng.normal(size=len(y0));direction/=np.linalg.norm(direction)
-              aa=f(y0);step=1.e-6
-              fd=(f(y0+step*direction)[0]-f(y0-step*direction)[0])/(2*step)
-              discrepancy=float(abs(fd-aa[1]@direction))
-              opt=minimize(f,y0,jac=True,method='L-BFGS-B',options={'maxiter':160,'maxls':32,'ftol':1e-12,'gtol':2e-7,'maxcor':15})
-              v=off+L@opt.x
-              direct=flux.test(edges,v)[0]
-              assert abs((load@v)-1.)<1e-7 and abs(1/direct[0]-f(opt.x)[0])<1.e-7
-              return v/np.linalg.norm(v),[int(opt.nit),int(opt.nfev),float(1/aa[0]),float(direct[0]),discrepancy,str(opt.message)]
-          class Entire:
-              test=Flux.test
-              def __init__(self,P,nx,nq,mode):
-                  self.left=l=Flux(P,nx,nq,interval=(0.,1.6875));self.right=r=Flux(P,nx,nq)
-                  L=np.zeros((104,182));R=np.zeros_like(L);L[:,:104]=np.eye(104)
-                  for k in range(4):R[:26,26*k:26*(k+1)]=np.eye(26)
-                  for k in range(1,4):
-                      R[:26,104+26*(k-1):104+26*k]=-(-1.)**k*np.eye(26)
-                      R[26*k:26*(k+1),104+26*(k-1):104+26*k]=np.eye(26)
-                  if mode=='polar-zero':
-                      C=np.zeros((182,156));C[26:,:]=np.eye(156)
-                      C[:26,:]=-R.reshape(4,26,182).sum(axis=0)[:,26:]
-                      L=L@C;R=R@C
-                  self.rightmap=R;self.leftmap=L;self.q=r.q;self.c=r.c;self.M=l.M+r.M
-                  self.gram=L.T@l.gram@L+R.T@r.gram@R;self.l0=L.T@l.l0+R.T@r.l0
-                  def combine(c,a):return (c.T@a.reshape(len(a),-1)).reshape((c.shape[1],)+a.shape[1:])
-                  self.E=np.concatenate((combine(L,l.E),combine(R,r.E)),axis=2)
-                  self.edge=np.stack((combine(L,l.edge[:,0]),combine(R,r.edge[:,1])),axis=1)
-                  self.k=np.concatenate((l.k,r.k));self.area=np.concatenate((l.area,r.area));self.p0=np.concatenate((l.p0,r.p0))
-                  del l.E,r.E
-          def physical(P,M,whole,t,d,m,c):
-              q=whole.q
-              def trace(map):
-                  a=map(0.,q);normal=np.cross(a[2],a[1]);normal/=np.sqrt(dot(normal,normal))[:,None]
-                  return np.stack((dot(normal,a[5]),dot(normal,a[4])))
-              rim=Polar(np.array([1.]),q,d,m);problem=CapFit.__new__(CapFit)
-              problem.rim=rim;problem.rim0=base(rim,t);problem.inner=(1-t)*trace(P)+t*trace(M)
-              edges=problem.edge(c)[0]
-              return edges,rim
-          def envelope(P,whole,rim,t,c,v,delta,trial):
-              r=whole.right;q=r.q;step=2*np.pi/len(q)
-              z=rim.state(base(rim,t),c);w=rim.state(np.zeros_like(z),v)
-              phi,b0=rim.rim(z).T;db=delta*rim.rim(w)[:,1]
-              _,U,V,_,_,QQ=P(OUTER,q);G=dot(V,V);speed=np.sqrt(G);F=dot(U,V);D=dot(U,U)*G-F*F
-              T=V/speed[:,None];n=U-T*dot(U,T)[:,None];n/=np.linalg.norm(n,axis=1)[:,None]
-              k=dot(QQ,n)/G;a=dq(phi)/speed;zz=dq(a)/speed;Q=1-a*a
-              lo=b0-abs(db);hi=b0+abs(db);eta=np.arcsin(b0/np.sqrt(Q))
-              el=np.arcsin(lo/np.sqrt(Q));eh=np.arcsin(hi/np.sqrt(Q))
-              W=np.einsum('j,jiq->iq',whole.rightmap@trial,r.edge[:,1])
-              wt=-W[1]*np.sqrt(D)/(speed*step);wn=G*W[0]/(speed*step)-F*wt/np.sqrt(D)
-              AC=(wn*zz-wt*k*a)/np.sqrt(Q);BC=-wn*k+wt*a*zz/Q;ws=dq(wt)/speed
-              E=np.maximum(abs(el),abs(eh));sec=1/np.cos(E)
-              bound=(abs(AC)*sec*np.tan(E)+abs(BC)*sec**2+abs(ws))*np.maximum(eh-eta,eta-el)
-              return float(np.sum(bound*speed*step))
+          def capacity(k,area,p0,alpha,beta,c):
+              kh=np.maximum(k,0.);root=np.sqrt(kh)
+              negative=np.maximum(alpha*c+beta*k/c,alpha*abs(k)/c-beta*c)
+              positive=np.maximum(-(alpha+beta)*root,-alpha*k/c-beta*c)
+              y=np.sqrt(np.maximum(np.divide(alpha*kh,beta,out=np.zeros_like(k),where=beta>0),0.))
+              mask=(beta>0)&(y>=root)&(y<=c)&(y>0)
+              crit=-np.divide(alpha*kh,y,out=np.zeros_like(k),where=y>0)-beta*y
+              positive=np.where(mask,np.maximum(positive,crit),positive)
+              return float(np.sum(area*(np.where(k>0,positive,negative)-p0*(alpha+beta))))
           def run():
-              index=int(os.environ['SECTION']);mode=os.environ['FAMILY']
-              dstar=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
+              from scipy.optimize import brentq
+              index=int(os.environ['SECTION']);dstar=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
               os.environ['BALANCED_D']=str(dstar);P,M=Actual(dstar,0),Actual(dstar,1)
-              rr=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
-              t=float.fromhex(rr['time']);d=rr['degree'];m=rr['modes'];delta=float.fromhex(rr['delta'])
-              c=np.array([float.fromhex(x) for x in rr['centre']]);v=np.array([float.fromhex(x) for x in rr['response']])
-              best=None;records=[]
-              for nx,nq in ((27,144),(49,288)):
-                  whole=Entire(P,nx,nq,mode);edges,_=physical(P,M,whole,t,d,m,c)
-                  best,info=optimize(whole,edges,best);del whole
-                  held=Entire(P,65,512,mode);edges,rim=physical(P,M,held,t,d,m,c)
-                  (ratio,quad,load,cap0),_=held.test(edges,best)
-                  e=envelope(P,held,rim,t,c,v,delta,best)
-                  rec=dict(index=index,mode=mode,training=[nx,nq],held=[65,512],ratio=ratio,
-                           signed_load=load,support=cap0,cap_uncertainty=e,solver=info,time=t.hex(),
-                           coeff=[float(x).hex() for x in best])
-                  print('FULL_TRUE_WAIST_SIGNED_TEST',json.dumps({k:v for k,v in rec.items() if k!='coeff'}),flush=True)
-                  records.append(rec);Path('true-waist-cap-test.json').write_text(json.dumps(records))
-                  del held
+              src=np.load('spectral-1/physical-768-1.6875.npz');phase=index-16
+              row=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
+              t=float.fromhex(row['time']);c=np.array([float.fromhex(x) for x in row['centre']]);v=np.array([float.fromhex(x) for x in row['response']])
+              d=row['degree'];m=row['modes'];delta=float.fromhex(row['delta'])
+              rr=next(r for r in json.loads(Path('signed-descent-fields.json').read_text()) if r['index']==index and r['training']==[49,288])
+              mixed=np.array(list(map(float.fromhex,rr['coeff'])))
+              ss=next(r for r in json.loads(Path('one-rim-fields.json').read_text()) if r['index']==index and r['cut']==1 and r['training']==[49,288])
+              free=np.array(list(map(float.fromhex,ss['free']))).reshape(3,26);isolated=np.r_[-np.sum(free,axis=0),free.ravel()]
+              records=[]
+              for nx,nq in ((49,288),(65,512),(89,768)):
+                  f=Flux(P,nx,nq)
+                  prob=CapFit(P,M,src,phase,np.zeros((37,23)),f,2,d,m);edges,_=prob.edge(c)
+                  for name,W in (('mixed',mixed),('zero-polar',isolated)):
+                      XX,XY,YY=np.einsum('j,jkxy->kxy',W,f.E);mu=(XX+YY)/2;rad=np.hypot((XX-YY)/2,XY)
+                      alpha,beta=mu+rad,mu-rad
+                      L=float(W@(np.einsum('jeiq,eiq->j',f.edge,edges)-f.l0))
+                      series=flux_check(P,M,src,phase,t,c,v,delta,d,m,chosen=W,grid=(nx,nq))
+                      err=series[2]*series[4] if name=='mixed' else 0.
+                      def cap0(C):return capacity(f.k,f.area,f.p0,alpha,beta,C)
+                      right=6.
+                      while cap0(right)<L+err and right<96.:right*=2
+                      low=brentq(lambda cc:cap0(cc)-L+err,3.014,right)
+                      high=brentq(lambda cc:cap0(cc)-L-err,3.014,right)
+                      gap=[(C,L-err-cap0(C)) for C in (3.014,3.04,3.06,3.08,3.1,3.15,3.2,3.25,3.5)]
+                      rec=dict(index=index,field=name,grid=[nx,nq],corner_low=low,corner_high=high,
+                               centered_load=L,cap_error=err,margin_above_named_caps=gap)
+                      records.append(rec);Path('shoulder-curvature-threshold.json').write_text(json.dumps(records))
+                      print('MATERIAL_CURVATURE_THRESHOLD',json.dumps(rec),flush=True)
           if __name__=='__main__':run()
           MOVIE
           python -m py_compile *.py
@@ -796,7 +727,7 @@ jobs:
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess,json
-          items=[[16550786233,18054,"7f8e1d2bebecca89d0063c9da94b5c9327449c84e3dab1b9d7809a0454b89ca3","previous-1","coupled-cap-shoulder"]]
+          items=[[16550786233,18054,"7f8e1d2bebecca89d0063c9da94b5c9327449c84e3dab1b9d7809a0454b89ca3","previous-1","coupled-cap-shoulder"],[16568459585,48988,"3ab3d48eaf91fc3c09931956c96b4b9fcddb088085a1280380bcb683faddac1c","changed-1","changed-cap-8-0"],[16566560870,3163808,"9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde","spectral-1","physical-768-1.6875"]]
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -844,6 +775,14 @@ jobs:
           gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > physical-brackets.zip
           echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  physical-brackets.zip' | sha256sum -c -
           unzip -p physical-brackets.zip flux-coefficients.json > flux-coefficients.json
+      - name: Restore the published fixed material test fields
+        run: |
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16578589303/zip > both.zip
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16581375347/zip > one.zip
+          echo '6f085b434e59a2717ae0b96e3d9208b1a3ad11ccce60444ca836ab2e3f7944e7  both.zip' | sha256sum -c -
+          echo '76dee3f0d7d131b97c4b9cc3629974fbc85351b3cfb47e509b17fdf0f7d5d957  one.zip' | sha256sum -c -
+          unzip -p both.zip signed-descent-fields.json > signed-descent-fields.json
+          unzip -p one.zip one-rim-fields.json > one-rim-fields.json
       - name: Optimize the signed pointwise capacity and test an independent grid
         run: |
           python - <<'PY'
@@ -857,7 +796,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: full-true-waist-witnesses-${{ matrix.part }}-${{ matrix.family }}
-          path: true-waist-cap-test.json
+          name: curvature-ceiling-estimates-${{ matrix.part }}
+          path: shoulder-curvature-threshold.json
           retention-days: 30
 
