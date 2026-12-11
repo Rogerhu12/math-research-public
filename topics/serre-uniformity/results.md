@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-fixed-sextic-unit-and-cancellation-of-the-cm-contribution-on-the-odd-pure-cubic-unit-line**](results/R2119-a-fixed-sextic-unit-and-cancellation-of-the-cm-contribution-on-the-odd-pure-cubic-unit-line.md) 已证明。整 B2 奇纯三次单位线且 3 恰除 p+1 时，在固定域 Q(ω,∛2) 以显式单位作三次互反。3 整除 c 时 p 和反向支撑 L 的剩余符号乘积必须为 ω²。c≡1 时用中心 CM 点自身作同一互反计算，精确消去 p 项，L 的乘积必须为一。
+
 - [**R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character**](results/R2119-exact-analytic-and-arithmetic-ranks-on-both-sides-of-a-binary-genus-character.md) 已证明。实际属特征 CM 轨道的实投影在基本分裂商上非挠、两扭曲域在 p 不分歧且至少一者在二处惰性时，每个系数嵌入的实扭曲中心有单零，虚扭曲中心值非零。对应算术秩为一和零，两侧完整 Sha 有限。涵盖共同 Eisenstein 商和无类数假设的二进无平方因子积构造。
 
 - [**R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower**](results/R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower.md) 已证明。非循环第二层以上，任意 m≥3 的局部有限加法类都属于 ΔB_m，Δ=τ^(p^(m−2))−1。模 Δ² 后按初始线求和再乘相应轴平移量，这些行和必须全部相同。故这些类在所有素数处均满足全局 Selmer 条件，其 Weil–Châtelet 像来自前一层的限制。
