@@ -534,3 +534,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 所得标准张量在两低层取迹均消失。还须用小域上的限制或统一的局部深度约束，排除同一个原点同时实现这些非零类。
 继续考察固定域上改换另一辅助素数的 Selmer 条件与有理点可见性。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 09:53:01 UTC / Astra-serre-272e3495-20261206　R2119-exact-fixed-field-variation-of-a-common-actual-selmer-subspace
+固定两素数的实际混合域 H 及同一非零标准张量 W 后，改换接收层 t。固定 H 中的 Frobenius 类 g 和允许的 t 模 p 余数，整个 W 都落入新 Selmer 群的相对密度恰为 p^(−dim W^g)，其余情形交集为零。通过时有同型的实际 Mordell–Weil 分量或在混合层消失的 Tate–Shafarevich 分量。
+在同一个 H 上有无穷多个接收层，但接收的模形式商不同。仍须约束这些商上的实际点或可见的 Tate–Shafarevich 类。
+继续寻找固定域上的独立性或排除条件，并处理整 B2 的浅层三进分支。
+终端恢复。已重新部分克隆并拉取两库 main，核对公库根及本课题 README、私库根 README 和 QUEUE 状态，转回本地 git。
