@@ -148,6 +148,8 @@ class Family(driver.Family):
             h,g=driver.clock.transport_normal(local_h,local_g,E)
             H+=h;gradient+=g
         if info:return rows
+        if hasattr(self,"time_penalty"):
+            total=time_regularizer(self,x,H if jac else None,gradient if jac else None,total)
         if jac:return total,worst,gradient,H
         return total,worst
 
@@ -218,6 +220,138 @@ def checks(cfg,x,seed,integral):
             row[z]=min(r[z] for r in values)
         rows.append(row)
     return rows
+def trace_physical_roots(cfg,x,B,integral,control=None,logging=False):
+    # A component of raw h in range(B) has no geometric meaning after correction.
+    # Track the four actual nonlinear roots from the previous whole physical cap.
+    target=integral.target.all(x)[0]
+    n=len(cfg["physical_times"]);p=B.shape[0];k=integral.target.k
+    raw=x[k+1:k+1+n*p].reshape(n,p)
+    nc=cfg.get('root_slabs',16)
+    clocks=np.arange(nc+1)/nc
+    T=CubicSpline(cfg["physical_times"],np.eye(n),axis=0)(clocks)
+    values=T@raw
+    roots=[];sigma=[];failures=[]
+    for j,(t,h) in enumerate(zip(clocks,values)):
+        try:
+            v,lam,J,M,err=integral.correct(h,t,target,B,None if control is None else control[j])
+            roots.append(lam)
+            sigma.append(float(np.linalg.svd(M,compute_uv=False)[-1]))
+        except (ValueError, FloatingPointError,np.linalg.LinAlgError) as ex:
+            failures.append([float(t),str(ex)])
+            if not logging:break
+    if logging:
+        log("PHYSICAL_ROOT_TEST",failures=failures,correct=len(roots),singular=min(sigma or [0.]))
+    if failures:return None
+    return np.stack(roots),min(sigma),T
+
+def lift_whole_clock(cfg,data,integral,out):
+    other=cfg["physical_predecessor"]
+    path=Path(other["input"])
+    assert hashlib.sha256(path.read_bytes()).hexdigest()==other["sha"]
+    with np.load(path,allow_pickle=False) as base:
+        a=base["X"].copy()
+        assert np.array_equal(base["B4"],data["B4"])
+    b=data["X"];B=data["B4"];assert a.shape==b.shape
+    trial=trace_physical_roots(cfg,b,B,integral,logging=True)
+    base=trace_physical_roots(cfg,a,B,integral,logging=True)
+    if base is None:
+        cfg["root_slabs"]=8
+        base=trace_physical_roots(cfg,a,B,integral,logging=True)
+        assert base is not None
+        full=CubicSpline(np.arange(9)/8,base[0],axis=0)(np.arange(17)/16)
+        cfg["root_slabs"]=16
+        fitted=trace_physical_roots(cfg,a,B,integral,full,True)
+        if fitted is None:cfg["root_slabs"]=8
+        else:base=fitted
+    roots,sigma,T=base
+    alpha=0.;step=.125;path=[]
+    while alpha<1.:
+        t=min(1.,alpha+step)
+        last=trace_physical_roots(cfg,a+(b-a)*t,B,integral,roots)
+        if last is None:
+            if step<.00012:break
+            step*=.5;continue
+        roots,s,T=last;alpha=t;step=min(.25,1.5*step)
+        sigma=min(sigma,s);path.append([t,s])
+    x=a+(b-a)*alpha
+    k=integral.target.k;n=len(cfg["physical_times"]);p=B.shape[0]
+    pick=np.rint(np.array(cfg["physical_times"])*(len(roots)-1)).astype(int)
+    assert np.max(abs(T[pick]-np.eye(n)))<1.e-12
+    gauge=roots[pick]
+    xp=x.copy()
+    xp[k+1:k+1+n*p]+=(gauge@B.T).ravel()
+    adj=roots-T@gauge
+    recentered=trace_physical_roots(cfg,xp,B,integral,logging=True)
+    if recentered is None:
+        # Move the representative in the null directions by fitting all clocks.
+        gauge=np.linalg.lstsq(T,roots,rcond=None)[0]
+        xp=x.copy();xp[k+1:k+1+n*p]+=(gauge@B.T).ravel()
+        adj=roots-T@gauge
+        recentered=trace_physical_roots(cfg,xp,B,integral,logging=True)
+    verified=trace_physical_roots(cfg,xp,B,integral,adj)
+    assert verified is not None
+    log("TRAJECTORY_RECENTERED",fraction=float(alpha),path=path,minimum_singular=sigma,
+        raw_max=float(abs(roots).max()),center_max=float(abs(adj).max()),
+        correction_error=float(abs(verified[0]-adj).max()),
+        cold_error=None if recentered is None else float(abs(recentered[0]-adj).max()))
+    if recentered is None or np.max(abs(recentered[0]-adj))>1.e-7:
+        raise ValueError("corrected clocks require explicit warm starts")
+    return xp
+
+def blend_times(cfg,x,integral,tau,mid):
+    # Retain the smooth common part and the true endpoint motion.
+    # Remove a prescribed fraction of the second difference of each control.
+    y=x.copy()
+    k=integral.target.k;p=integral.p
+    assert cfg["physical_times"]==[0.,.5,1.] and cfg["scalar_times"]==[0.,.5,1.]
+    for a in [y[k+1:k+1+3*p].reshape(3,-1),y[k+1+3*p:].reshape(3,-1)]:
+        center=(a[0]+a[2])*.5
+        d=a[1]-center
+        a[1]-=tau*(1.-mid)*d
+        a[0]+=tau*mid*d;a[2]+=tau*mid*d
+    return y
+
+def retake(cfg,x,seed,integral):
+    # Rank the literal curves using independent time samples. Keep the original.
+    trial=[]
+    for tau,mid in [(0.,0.),(.32,.58),(.67,.58),(1.,.58),(1.,.15)]:
+        try:
+            y=blend_times(cfg,x,integral,tau,mid)
+            check=checks(cfg,y,seed,integral)
+            error=max(r["registered"] for r in check)
+            focus=max(r["focus"][0] for r in check)
+            nest=max(r["nest"][0] for r in check)
+            radius=check[0]["radius"][0]
+            cost=error+max(focus-.98,nest-.98,0.)+.9*max(radius-cfg["outer"],0.)
+            trial.append((cost,y,check,tau,mid))
+            log("CONTROL_TRIAL",tau=tau,mid=mid,cost=cost,error=error,focus=focus,nest=nest,radius=radius)
+        except (ValueError,np.linalg.LinAlgError,FloatingPointError) as ex:
+            log("CONTROL_TRIAL_REJECT",tau=tau,mid=mid,reason=str(ex))
+    if not trial:raise ValueError("failed independent actual clocks after root continuation")
+    winner=min(trial,key=lambda q:q[0])
+    log("ACTUAL_TIME_MIX",tau=winner[3],mid=winner[4],checks=winner[2])
+    for r in winner[2]:
+        for u,a in [r["registered_at"],r["focus"][1:3],r["nest"][1:3]]:
+            if not np.any(np.isclose(cfg["ys"],u,atol=.0003)):cfg["ys"].append(u)
+            if not np.any(np.isclose(cfg["xs"],a,atol=.001)):cfg["xs"].append(a)
+    return winner[1]
+
+def time_regularizer(o,x,H,gradient,cost):
+    # Control the time difference of the actual support and registration fields,
+    # using only the nonuniform part of the clock controls.
+    w=o.time_penalty
+    for I in o.control_slices:
+        z=x[I].reshape(3,-1)
+        d=(z[0]-2*z[1]+z[2])
+        cost+=w*w*float(d@d)
+        if H is None:continue
+        idx=np.arange(I.start,I.stop).reshape(3,-1)
+        for i,a in enumerate([1,-2,1]):
+            gradient[idx[i]]+=a*w*w*d
+            for j,b in enumerate([1,-2,1]):
+                H[idx[i],idx[j]]+=a*b*w*w
+    return cost
+
 def main():
     free.install_geometry();w.Patch=free.Patch;w.Family=free.Family
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
@@ -233,7 +367,8 @@ def main():
     if cfg.get("shoulder"):free.PhysicalGeometry=InwardGeometry
     integral=axes.Four(cfg,cfg["radial_order"],cfg["angular_order"])
     integral.B=data["B4"]
-    x=None;rows=[]
+    x=lift_whole_clock(cfg,data,integral,out);rows=[]
+    cfg.update(cfg["schedule"][0])
     def save(path,z,**kw):
         temp=out/"four-current.tmp"
         with temp.open("wb") as handle:
@@ -243,10 +378,13 @@ def main():
                 angle_modes=cfg["angle_modes"],**kw)
         temp.replace(path)
         return hashlib.sha256(path.read_bytes()).hexdigest()
+    log("HOMOTOPY_RETURN",sha=save(out/"continued.npz",x))
+    x=retake(cfg,x,seed,integral)
     for j,stage in enumerate(cfg["schedule"]):
         cfg.update(stage);o=Family(cfg,cfg["times"],seed,integral)
-        if x is None:
-            x=initialize(data,o,integral,cfg)
+        o.time_penalty=cfg["time_penalty"]
+        o.control_slices=[slice(o.k+1,o.k+1+3*o.p),slice(o.k+1+3*o.p,len(x))]
+        if j==0:
             assert len(x)==o.total
             if cfg.get("chart_steps"):
                 x=restore_charts(o,x)
