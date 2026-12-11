@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5e8e64bb18fcb313b25b68e29b1d931a836fa987
+最近读过的提交：403a8098340ef48fa241b1eb78f8c66609c390a2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -27,3 +27,7 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
+
+### R2176：Arbitrary-depth simultaneous capitulation of prescribed original classes in two-generator tame fields
+
+固定 E225 大分裂 p，任意精度 P 的整个通常 Sha[P] 在次数 P² 的反射域主化，所有混合短 Smith 原类在全深循环单轴得到确切 WC 根，全部真 MW 整格直和、迹与截断可核查。两种精度时降低次数到前两大阶之积。[完整证明](results/R2176-arbitrary-depth-simultaneous-capitulation-of-prescribed-original-classes-in-two-generator-tame-fields.md)。
