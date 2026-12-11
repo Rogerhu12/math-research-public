@@ -263,3 +263,5 @@
 - [R2052](results/R2052-a-smooth-physical-cap-height-through-the-seven-repaired-cauchy-times.md) joins the seven repaired cap heights in a smooth time family. At all 65 incoming Cauchy clocks the measured signed flux ratio is at most .978210. Independent intermediate times expose a Darboux residual of .0003553.
 
 - [R2187](results/R2187-five-material-tangent-directions-control-every-two-dimensional-position-space.md) At most five genuine tangents detect all exact metrics in a fixed two-direction position family. For the balanced endpoints two waist tests force error greater than 3/28 unless their angular derivatives can vary.
+
+- [R2056](results/R2056-the-curvature-penalty-on-the-physical-two-jet-annulus.md) reduces the seven measured clamped shoulder curvature peaks to 3.120–3.148 on a refined grid. The complete relative Gram peaks rise to 13.86–16.65%, and each candidate still exceeds its curvature budget.
