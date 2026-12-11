@@ -541,3 +541,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1827. The positive radial collar variation and relative area registration give one exact area form on the complete low shoulder movie.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1831. Segments of inner rolling centers and a spherical Lipschitz extension gave the complete low saddle motion strong positive support while preserving every hard unit ball. The free curvature and common metric remain open.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1842. Both exact prolongations completed 48 accepted steps, with full 65-time validation and native checkpoints. The best half-time operator discrepancy is .00389916 and the tube conditions still fail.

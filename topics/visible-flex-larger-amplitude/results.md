@@ -314,3 +314,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1827](results/R1827-a-common-material-area-form-on-the-low-saddle-motion-with-free-cylindrical-collars.md) gives the low saddle sphere a common material area form while preserving all hard unit balls and the material and image tests. The shoulder shear and free tube remain open.
 
 - [R1831](results/R1831-the-low-saddle-sphere-admits-global-positive-support-up-to-unit-radius.md) constructs a single low saddle motion with all hard unit balls, the initial diameter and both displacements, and outward support above any fixed radius below one. Only local free principal-curvature bounds remain for the whole quantitative reach test.
+
+- [R1842](results/R1842-exact-space-time-prolongation-of-complete-closed-movies.md) completes both new 48-step exact spline prolongations of R1838. All six transferred jets agree below 5.69e-14. The better half-time full-metric operator discrepancy is .00389916. Curvature, support and the one-frozen-metric completion requirements remain open. All original states and checkpoints are retained.
