@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[Hu 真圆盘直接安装的有限振幅充分判据](results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md)还未给出同一许可参数满足五项。
+
 [从两端实缘控制整张闭面的正常管](results/R634-a-whole-closed-normal-tube-from-the-two-physical-rims.md)需在接合的同一闭面上验证支撑和全局曲率。
 
 [Hu 闭球族的整像一阶系数与直径握持](results/R634-the-whole-image-first-variation-on-the-hu-r520-sphere.md)此支还须在许可的同一参数达到整像 .05D，不能以小振幅代替。
