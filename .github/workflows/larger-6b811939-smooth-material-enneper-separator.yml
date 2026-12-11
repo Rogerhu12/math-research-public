@@ -1,0 +1,261 @@
+name: Smooth and develop the whole Enneper separator in a registered disk chart
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-smooth-material-enneper-separator.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Smooth and develop the whole Enneper separator in a registered disk chart ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["short","wide"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      CROWN_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: signed-separator-${{ matrix.word }}-48797323628
+          run-id: 48797323628
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/prior
+      - name: Fit one fixed smooth disk chart with the complete crowned boundary
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cp prior/crown_core.py ./crown_core.py
+          cat > smooth.py <<'SMOOTH_SEP'
+          """Smooth one physical separator disk in a global material chart, then jointly correct its three rows and shape."""
+          import os,json
+          from pathlib import Path
+          import numpy as np
+          from scipy.sparse import coo_matrix
+          from scipy.sparse.linalg import splu
+          from scipy.spatial import cKDTree
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import minimize
+          from scipy.special import comb
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          from crown_core import Rim,radial,cg,R,WIDTH,CQ,W,smooth
+          
+          WORD=os.environ['CROWN_WORD'];FINE=WORD=='wide';TAU=.4799
+          raw=np.load('prior/separator.npz');record=[]
+          def emit(msg):
+              record.append(msg);Path('smooth.json').write_text(json.dumps(record,allow_nan=False)+'\n')
+              print('SMOOTH',json.dumps(msg,allow_nan=False),flush=True)
+          def wheel():
+              f=raw['faces'];x=raw['reference'];rim=raw['pin'][-len(raw['q']):];q=raw['q'];n=len(x)
+              dq=np.angle(np.exp(1j*(np.roll(q,-1)-q)));sg=np.sign(dq.sum())
+              positive=np.maximum(sg*dq,1e-7);th=q[0]+sg*2*np.pi*np.r_[0.,np.cumsum(positive[:-1])]/sum(positive)
+              ed=np.unique(np.sort(np.concatenate([f[:,[0,1]],f[:,[1,2]],f[:,[2,0]]]),axis=1),axis=0)
+              i,k=ed.T;wt=1/np.maximum(np.linalg.norm(x[i]-x[k],axis=1),.002)
+              L=coo_matrix((np.r_[wt,wt,-wt,-wt],(np.r_[i,k,i,k],np.r_[i,k,k,i])),shape=(n,n)).tocsc()
+              free=np.setdiff1d(np.arange(n),rim);uv=np.zeros((n,2));uv[rim]=np.array([np.cos(th),np.sin(th)]).T
+              uv[free]=splu(L[free][:,free].tocsc()).solve(-L[free][:,rim]@uv[rim])
+              t1=uv[f[:,1]]-uv[f[:,0]];t2=uv[f[:,2]]-uv[f[:,0]]
+              det=t1[:,0]*t2[:,1]-t1[:,1]*t2[:,0]
+              emit(dict(stage='chart',input_vertices=n,largest_clock_discrepancy=float(max(abs(np.angle(np.exp(1j*(th-q)))))),
+                        opposite_uv_area=float(min(np.maximum(det,0).sum(),np.maximum(-det,0).sum())),min_abs_area=float(min(abs(det)))))
+              return uv
+          def temporal(t):
+              t=np.asarray(t);return np.stack([comb(4,k)*t**k*(1-t)**(4-k) for k in range(5)],-1)
+          def controls():
+              k=5 if FINE else 4
+              g=np.arange(-k,k+1)/k
+              xy=np.stack(np.meshgrid(g,g),-1).reshape(-1,2)
+              return xy[np.linalg.norm(xy,axis=1)<1.11]
+          centers=controls();h=.26 if FINE else .31
+          def polar(v,q):
+              return np.stack((v*np.cos(q),v*np.sin(q)),-1)
+          def jets(v,q):
+              v,q=np.broadcast_arrays(v,q)
+              xy=polar(v,q);er=polar(np.ones_like(v),q);et=polar(np.ones_like(v),q+np.pi/2)
+              d=xy[...,None,:]-centers
+              ar=-np.sum(d*er[...,None,:],-1)/h**2
+              aq=-v[...,None]*np.sum(d*et[...,None,:],-1)/h**2
+              arr=-1/h**2;arq=-np.sum(d*et[...,None,:],-1)/h**2
+              aqq=(-v[...,None]**2+v[...,None]*np.sum(d*er[...,None,:],-1))/h**2
+              g=np.exp(-np.sum(d*d,-1)/(2*h*h))
+              return [g,g*ar,g*aq,g*(arr+ar*ar),g*(arq+ar*aq),g*(aqq+aq*aq)]
+          def clamp(v):
+              start=.57;w=np.clip((v-start)/(1-start),0,1)
+              return (w**3*(10-15*w+6*w*w),30*w*w*(1-w)**2/(1-start),60*w*(1-w)*(1-2*w)/(1-start)**2)
+          def kernel(v,q):
+              X,U,Q,UU,UQ,QQ=jets(v,q);B,Bu,Buu=[z[...,None] for z in clamp(v)]
+              return np.stack(((1-B)*X,(1-B)*U-Bu*X,(1-B)*Q,(1-B)*UU-2*Bu*U-Buu*X,
+                               (1-B)*UQ-Bu*Q,(1-B)*QQ))
+          class Hard:
+              def __init__(self,t):
+                  self.t=t;self.r=Rim(t,249 if FINE else 169);self.L=2.7 if FINE else 2.3
+              def end(self,q):
+                  # Preserve the spline's computed data over its active aperture, smoothly switch off its numerical extension at the guards.
+                  q=np.asarray(q);P,E,N=self.r.full(q);from crown_core import realr
+                  p,e,_,n,_,_,l,_,_=radial(realr(WIDTH),q,self.t);ss=l[:,None]*n
+                  z=np.abs((q-CQ+np.pi)%(2*np.pi)-np.pi);c=smooth((W-z)/(.12*W))[:,None]
+                  a=np.stack((p+c*(P-p),e+c*(E-e),ss+c*(N-ss)))
+                  h=(a[...,0]+1j*a[...,1])*np.exp(-1j*self.t*np.pi/4)
+                  return np.stack((h.real,h.imag,a[...,2]),-1)
+              def val(self,v,q):
+                  P,E,SS=self.end(q);s=self.L*(1-v)[:,None];B=clamp(v)[0][:,None]
+                  return B*(P+s*E+.5*s*s*SS)
+              def all(self,v,q):
+                  h0=2e-5
+                  A=self.end(q);Am=self.end(q-h0);Ap=self.end(q+h0)
+                  J=[A,(Ap-Am)/(2*h0),(Ap-2*A+Am)/h0**2]
+                  d=self.L*(1-v)[:,None];B,Bu,Buu=[e[:,None] for e in clamp(v)]
+                  values=[P+d*E+d*d*SS/2 for P,E,SS in J];U=[-self.L*(E+d*SS) for _,E,SS in J]
+                  return np.stack((B*values[0],Bu*values[0]+B*U[0],B*values[1],
+                                   Buu*values[0]+2*Bu*U[0]+B*self.L**2*A[2],Bu*values[1]+B*U[1],B*values[2]))
+              def inside(self,u,q):
+                  p,e,_,nn,_,_,l,_,_=radial(R,q,self.t)
+                  rot=np.exp(-1j*self.t*np.pi/4)
+                  left=np.stack((p,e,l[:,None]*nn));hor=(left[...,0]+1j*left[...,1])*rot
+                  left=np.stack((hor.real,hor.imag,left[...,2]),-1)
+                  P0,E0,A0=left;P1,E1,A1=self.end(q)
+                  from numpy.polynomial import Polynomial as Pol
+                  c=Pol([1,0,0,-10,15,-6]);b=Pol([0,1,0,-6,8,-3]);a=Pol([0,0,.5,-1.5,1.5,-.5]);v=Pol([1,-1])
+                  funcs=[c,b,a,c(v),-b(v),a(v)]
+                  end=np.stack((P0,WIDTH*E0,WIDTH**2*A0,P1,WIDTH*E1,WIDTH**2*A1))
+                  return np.stack([np.einsum('in,ind->nd',np.stack([f.deriv(i)(u) for f in funcs]),end)/WIDTH**i for i in range(3)])
+          def recover():
+              uv=wheel();v=np.linalg.norm(uv,axis=1);q=np.arctan2(uv[:,1],uv[:,0]);F=raw['frames']
+              # The initial separator supplies the spatial surface; reduce the weight of its narrow, very badly distorted discrete circumferential triangles.
+              ig=np.arange(0,len(v),max(1,len(v)//9000));v=v[ig];q=q[ig]
+              B=kernel(v,q)[0];coef=[]
+              mat=B.T@B+.0001*np.eye(B.shape[1])
+              for i,flat in enumerate(F):
+                  H=Hard(i/(len(F)-1));y=flat[ig]-H.val(v,q)
+                  coef.append(np.linalg.solve(mat,B.T@y))
+              T=temporal(np.linspace(0,1,len(F)));coef=np.array(coef)
+              return np.linalg.lstsq(T,coef.reshape(len(F),-1),rcond=None)[0].reshape(5,len(centers),3)
+          class Case:
+              def __init__(self,nt,nv,nq):
+                  self.ts=np.linspace(0,1,nt);self.hs=[Hard(t) for t in self.ts]
+                  q0=2*np.pi*(np.arange(nq)+.37)/nq
+                  q=np.unique(np.r_[q0,(CQ+np.linspace(-W,W,nq//2))%(2*np.pi)])
+                  v=np.unique(np.r_[np.linspace(.012,1,nv),.569,.571,.985])
+                  self.v,self.q=[b.ravel() for b in np.meshgrid(v,q,indexing='ij')]
+                  self.B=j.asarray(kernel(self.v,self.q))
+                  self.P=j.asarray(np.moveaxis(np.array([a.all(self.v,self.q) for a in self.hs]),0,1))
+                  self.T=j.asarray(temporal(self.ts));self.geo=jax.jit(self.geom);self.opt=jax.jit(jax.value_and_grad(self.loss))
+                  qh=2*np.pi*np.arange(101)/101;rh=np.linspace(0,R,18);z=(rh[:,None]*np.exp(1j*qh)).ravel()
+                  caps=cg(z.conj()-z**3/3,(z*z).real);cn=cg(2*z,abs(z)**2-1)/(1+abs(z)**2)[:,None]
+                  u,qq=[v.ravel() for v in np.meshgrid(np.linspace(0,1,7 if nt<10 else 15),q,indexing='ij')]
+                  hp=[];hn=[];cglist=[];ck=[];hq=2e-5
+                  for hd in self.hs:
+                      P,E,A=hd.inside(u,qq);zp=hd.inside(u,qq+hq);zm=hd.inside(u,qq-hq)
+                      Q=(zp[0]-zm[0])/(2*hq);EQ=(zp[1]-zm[1])/(2*hq);QQ=(zp[0]+zm[0]-2*P)/hq**2
+                      V=np.cross(E,Q);area=np.linalg.norm(V,axis=1);N=V/area[:,None];dot=lambda a,b:np.sum(a*b,axis=1)
+                      e,f,g=dot(E,E),dot(E,Q),dot(Q,Q);a,b,c=dot(A,N),dot(EQ,N),dot(QQ,N)
+                      H=(a*g-2*b*f+c*e)/(2*area**2);K=(a*c-b*b)/area**2;ck.append(np.max(abs(H)+np.sqrt(np.maximum(H*H-K,0))))
+                      cglist.append(np.stack((e,f,f,g),axis=-1).reshape(-1,2,2));hp.append(np.vstack((caps,P)));hn.append(np.vstack((cn,N)))
+                  cglist=np.stack(cglist);gm=np.mean(cglist,axis=0);li=np.linalg.inv(np.linalg.cholesky(gm))
+                  self.crown=float(np.max(abs(li@(cglist-gm)@np.swapaxes(li,-2,-1))));self.ck=float(max(ck))
+                  self.hard=j.asarray(np.stack(hp));self.hn=j.asarray(np.stack(hn))
+              def geom(self,p):
+                  AJ=self.P+j.einsum('vnm,ta,amk->vtnk',self.B,self.T,p.reshape((5,-1,3)));P,U,Q,UU,UQ,QQ=AJ
+                  dot=lambda a,b:j.sum(a*b,-1);E=dot(U,U);F=dot(U,Q);G=dot(Q,Q)
+                  V=j.cross(U,Q);area=j.sqrt(j.maximum(dot(V,V),1e-15));N=V/area[...,None]
+                  a=dot(N,UU);b=dot(N,UQ);c=dot(N,QQ);H=(a*G-2*b*F+c*E)/(2*area**2);K=(a*c-b*b)/area**2
+                  k=abs(H)+j.sqrt(j.maximum(H*H-K,1e-14))
+                  allp=j.concatenate((P,self.hard),1)
+                  alln=j.concatenate((N,self.hn),1)
+                  g=j.stack((E,F,G));m=j.mean(g,axis=1);de,df,dg=g-m[:,None,:];e,f,gg=m
+                  A=j.sqrt(j.maximum(e*gg-f*f,1e-14));Y=j.stack((gg*(de-2*f/gg*df+(f/gg)**2*dg)/A**2,(df-f/gg*dg)/A,dg/gg))
+                  return Y,k,area/j.asarray(self.v),allp,alln
+              def ids(self,p):
+                  _,_,_,P,N=map(np.asarray,self.geo(p));ans=[]
+                  for X,V in zip(P,N):
+                      tree=cKDTree(X);ans.append(np.stack([tree.query(X+s*TAU*V)[1] for s in (-1,1)]))
+                  return np.array(ans)
+              def loss(self,p,idx,geo):
+                  y,k,a,P,N=self.geom(p);A=P[j.arange(len(self.ts))[:,None,None],idx]
+                  ctr=P[:,None]+j.array([-TAU,TAU])[None,:,None,None]*N[:,None]
+                  dist=j.sqrt(j.maximum(j.sum((ctr-A)**2,-1),1e-16))
+                  def mix(z):return j.mean(j.sqrt(1+z*z)-1)+.04*j.max(j.sqrt(1+z*z)-1)
+                  return mix(3*y)+geo*(mix(j.maximum(k-1/TAU,0))+mix(10*j.maximum(TAU-dist,0))
+                          +mix(6*j.maximum(j.linalg.norm(P[0],axis=-1)-2.399,0)))+mix(3*j.maximum(.08-a,0))+1e-8*j.sum(p*p)
+              def report(self,p):
+                  y,k,a,P,N=map(np.asarray,self.geo(p));ids=self.ids(p)
+                  ctr=P[:,None]+np.array([-TAU,TAU])[None,:,None,None]*N[:,None];A=P[np.arange(len(self.ts))[:,None,None],ids]
+                  return dict(crown_relative_gram=self.crown,crown_curvature=self.ck,gram=np.max(abs(y),axis=(1,2)).tolist(),worst_curv=float(k.max()),area_floor=float(a.min()),
+                              radius=float(np.linalg.norm(P[0],axis=-1).max()),ball_penetration=float(TAU-np.linalg.norm(ctr-A,axis=-1).min()))
+              def fdaudit(self,p):
+                  out=[]
+                  for h0 in (1.6e-4,8.e-5):
+                      q=np.array([0.,CQ+.013,1.2,4.7]);v=np.array([.15,.44,.76,.905])
+                      def pos(hard,T,x,y):
+                          co=np.einsum('a,ajd->jd',T,p.reshape(5,-1,3))
+                          return hard.val(x,y)+kernel(x,y)[0]@co
+                      gs=[]
+                      for H,T in zip(self.hs,temporal(self.ts)):
+                          u=(pos(H,T,v+h0,q)-pos(H,T,v-h0,q))/(2*h0);w=(pos(H,T,v,q+h0)-pos(H,T,v,q-h0))/(2*h0)
+                          A=np.stack((u,w),-1);gs.append(np.swapaxes(A,-1,-2)@A)
+                      gs=np.array(gs);m=np.mean(gs,axis=0);li=np.linalg.inv(np.linalg.cholesky(m));d=li@(gs-m)@np.swapaxes(li,-1,-2)
+                      out.append(np.max(abs(d),axis=(0,1)).tolist())
+                  return out
+          def main():
+              p=recover().ravel();coarse=Case(7,13,26);fine=Case(13,28,65)
+              emit(dict(stage='seed',coarse=coarse.report(p),fine=fine.report(p)))
+              for budget,geo in ((36,.025),(54,.11)):
+                  def fg(v):
+                      ids=coarse.ids(v);L,G=coarse.opt(v,j.asarray(ids),geo);return float(L),np.asarray(G)
+                  ans=minimize(fg,p,jac=True,method='L-BFGS-B',options=dict(maxiter=budget,maxls=24,maxcor=14,ftol=1e-13))
+                  p=ans.x;np.savez_compressed('smooth.npz',coeff=p,centers=centers)
+                  emit(dict(stage='joint-shape',iterations=int(ans.nit),reason=str(ans.message),coarse=coarse.report(p),fine=fine.report(p),independent=fine.fdaudit(p)))
+          if __name__=='__main__':main()
+          SMOOTH_SEP
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -m py_compile smooth.py
+          set +e
+          python -u smooth.py
+          status=$?
+          set -e
+          for file in smooth.py smooth.json smooth.npz; do if test -f "$file"; then wc -c "$file"; sha256sum "$file"; fi; done
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smooth-signed-separator-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/smooth.py
+            ${{ runner.temp }}/smooth.json
+            ${{ runner.temp }}/smooth.npz
+          retention-days: 90
