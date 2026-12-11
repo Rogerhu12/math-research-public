@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8088b5be243a578ce20fd94621c9f6a4eaad5a91
+最近读过的提交：707534e3495296484862bd91ae10eef76ea2ab89
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1867：The fixed strict Selmer dual detected by differences of the two cubic Robert cups
-
-在固定三次域把两个相反角色的 Robert 类与单素射线角色配对，得到原 Tate 系数的两枚杯；局部主项相消后的差由真正的 Heisenberg 交换子调节。变动辅助素数可给出同一固定受限严格 Selmer 对偶中的任意泛函。[完整证明](results/R1867-the-fixed-strict-selmer-dual-detected-by-differences-of-the-two-cubic-robert-cups.md)。
 
 ### R1868：Two skew matrices give all the actual inert derivatives up to one scalar
 
@@ -47,3 +43,7 @@
 ### R1873：The one-sided vanishing density of the two cubic Robert cups and the usual primary corank
 
 在不预设通常 Selmer 局部化的单侧标记素数中，计算两枚原三次 Robert 杯积之差消失的精确相对密度及全深极限；指数为通常主部余秩，有限时首常数还读出局部 Mordell–Weil 指数与通常主部阶。[完整证明](results/R1873-the-one-sided-vanishing-density-of-the-two-fixed-cubic-robert-cups-and-the-usual-primary-corank.md)。
+
+### R1874：The exact law of the reciprocal Heegner matrix and four primes suffice
+
+同一张导子与读值素数表已够检验导子389的原通常主部。有限时得到真实矩阵的精确逐次分布、最小行列式赋值和达到比例。四枚变动素数在充分高精度的成功率至少为一减常数除以研究素数。[完整证明](results/R1874-the-exact-law-of-the-reciprocal-heegner-matrix-and-four-primes-suffice.md)。

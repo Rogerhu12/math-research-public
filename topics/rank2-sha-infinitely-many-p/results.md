@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1874（The exact law of the reciprocal Heegner matrix and four primes suffice）**。同一张导子与读值素数表已够检验导子389的原通常主部。有限时得到真实矩阵的精确逐次分布、最小行列式赋值和达到比例。四枚变动素数在充分高精度的成功率至少为一减常数除以研究素数。[完整证明](results/R1874-the-exact-law-of-the-reciprocal-heegner-matrix-and-four-primes-suffice.md)。
+
 - **R1873（The one-sided vanishing density of the two cubic Robert cups and the usual primary corank）**。在不预设通常 Selmer 局部化的单侧标记素数中，计算两枚原三次 Robert 杯积之差消失的精确相对密度及全深极限；指数为通常主部余秩，有限时首常数还读出局部 Mordell–Weil 指数与通常主部阶。[完整证明](results/R1873-the-one-sided-vanishing-density-of-the-two-fixed-cubic-robert-cups-and-the-usual-primary-corank.md)。
 
 - **R1872（The Smith factors of actual three-prime Heegner matrices and the entire usual primary）**。导子389固定两枚辅助素数后，全部三素数原导数在新素数处的读值矩阵有非零三阶子式与整个通常主部有限等价。有限时实现全部 Smith 因子，无限时每一精度同时经秩二自由模分解。[完整证明](results/R1872-the-smith-factors-of-actual-three-prime-heegner-matrices-and-the-entire-usual-primary.md)。
