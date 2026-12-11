@@ -476,3 +476,5 @@
 - [三真实积分等值上的物形与材钟联合步](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#changing-the-physical-shapes-and-the-positive-coordinate-maps-on-the-same-three-integral-level)。12+10实步保两签，17时独立谱降至[.131419,7.362244]，中间法管充分半径仅.72660，后继需全段真焦/支撑。
 
 - R940 已证明 [共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
+
+- R940 已证明 [调和坐标的面积矩](results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md) 两坐标总能量与全体实盘矩等价刻画同一径向保角盘（需正则坐标），同材腰钟下任意共同g给跨时矩差界。[双通量误差](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 真物上用显式载荷原函数，误差只付伴随与原解的残差乘积及二次项。
