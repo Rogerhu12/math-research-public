@@ -217,3 +217,5 @@
 - [R1950](results/R1950-one-free-initial-metric-and-the-time-interpolation-defect.md) Joint free initial metric on a single Cartesian sphere film. Even the best three-node error .00025146 coexists with an off-node angular error .11960. The five-node film supplies a full polynomial seed for the doubled time degree.
 
 - [R1962](results/R1962-double-degree-gram-coupling-of-a-single-closed-film.md) Exact temporal reconstruction and error extension for each Gram entry. All 36, 40, 36 joint updates on genuine position films return. Radial errors still exceed .00046. The third returned film initializes a free interior clock.
+
+- [R1970](results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md) Continue the very same R1878 disks isometrically by a uniform positive width past 3.2, retaining the R1958 tube and a free ball of analytic height traces. An angular shift supported away from the pole supplies analytic conormals. No effective width is claimed.
