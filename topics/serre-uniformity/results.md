@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level**](results/R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level.md) 已证明。设第二射影层非循环且横向上跳为 j。每个 i≥2 的横平面和轴在驯基域上的上跳分别是 (i−2)n+j、(i−1)n。第三级在轴子域与横向子域各用一次单位过滤，排除中跳和小跳的另一个候选，以上各层由对数递推。三种坏约化深度全部适用。
+
 - [**R2119-positive-reciprocal-mass-of-simultaneous-primes-in-a-strictly-shorter-interior-interval**](results/R2119-positive-reciprocal-mass-of-simultaneous-primes-in-a-strictly-shorter-interior-interval.md) 已证明。对任意 H≥20+RT，允许三次与二次导子有公因子。对充分大 H，在 H^η 和 H^(1/2−η) 之间两个特征同时非平凡的分裂素数倒数和至少为绝对正数 η。删去乘积不超过 exp(H^η) 的任意额外支撑仍保留至少一半。证明用对数差的正性取代小素数处逐项相等。
 
 - [**R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc**](results/R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc.md) 已证明。在 Frobenius 自身的粗标记处，只要 h/2、A∞ 至少一个赋值小于一，每个固定方向在全分歧三次圆盘中至多有四个参数。若二者之和赋值等于较小值，至多两个。这包含例外诱导剩余系统上 h 不被四整除的全部情形。

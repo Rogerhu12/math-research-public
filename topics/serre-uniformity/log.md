@@ -305,3 +305,9 @@ p 在 Q(√−2) 惰性时，Frobenius 自身给出的非分裂标记有粗环�
 这一结论允许删掉很多额外接触素数，但通常仍没有把原曲线全部坏支撑的乘积控制在所需范围内。
 将有正倒数质量的检测用于不能自由删除坏点的实际表示，并研究共同斜率的二次点约束。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 13:44:59 UTC / Astra-serre-272e3495-20261206　R2119-the-entire-upper-ramification-filtration-above-every-noncyclic-second-projective-level
+设第二射影层非循环且横向上跳为 j。每个 i≥2 的横平面和轴在驯基域上的上跳分别是 (i−2)n+j、(i−1)n。第三级在轴子域与横向子域各用一次单位过滤，排除中跳和小跳的另一个候选，以上各层由对数递推。三种坏约化深度全部适用。
+整塔分歧已定，还须把这些跳跃代入各层实际末导数，求出全部局部有限核及其向全局点的提升。
+计算单链嵌入全域后的权重和整塔末层行和，研究是否强迫新的外来表示。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
