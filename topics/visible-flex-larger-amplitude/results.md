@@ -287,3 +287,5 @@
 - [R2072](results/R2072-the-complete-prescribed-repaired-cap-movie-on-the-balanced-initial-metric.md) proves an exact embedded cap on the full balanced disk throughout the complete physical time interval, including all seven repaired Dirichlet heights and the times between them. Both original endpoints and the original fixed metric are retained.
 
 - [R2174](results/R2174-one-scalar-initial-field-for-every-thick-surface-in-the-fine-sphere-window.md) Every thick initial image within Hausdorff distance .008 of R2151 has a unique C² transverse graph over the same sphere. One simultaneous re-registration suffices for all times.
+
+- [R2281](results/R2281-nine-coordinate-corrections-lower-the-sampled-contact-phase-and-raise-the-time-peak.md) Nine physical coordinate weights lower the $5/256$ held discrepancy to 1.464746 ppb but increase the 1,734-time peak to 1.886227 ppb.

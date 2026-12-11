@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 73277ee99bd98780d1cabb2921ccf25ad0bc5d4f
+Latest README comparison: c8f1f83c964efaba4c2c6dad417d86c38a049b9e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/372a05776ffe94e453597af3a6ead6a88f93a844/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -37,3 +37,5 @@ Latest README comparison: 73277ee99bd98780d1cabb2921ccf25ad0bc5d4f
 [R2072](results/R2072-the-complete-prescribed-repaired-cap-movie-on-the-balanced-initial-metric.md) proves an exact embedded cap on the full balanced disk throughout the complete physical time interval, including all seven repaired Dirichlet heights and the times between them. Both original endpoints and the original fixed metric are retained.
 
 [R2174](results/R2174-one-scalar-initial-field-for-every-thick-surface-in-the-fine-sphere-window.md) Every thick initial image within Hausdorff distance .008 of R2151 has a unique C² transverse graph over the same sphere. One simultaneous re-registration suffices for all times.
+
+[R2281](results/R2281-nine-coordinate-corrections-lower-the-sampled-contact-phase-and-raise-the-time-peak.md) Nine physical coordinate weights lower the $5/256$ held discrepancy to 1.464746 ppb but increase the 1,734-time peak to 1.886227 ppb.
