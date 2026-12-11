@@ -177,3 +177,5 @@
 - [R1930](results/R1930-propagation-of-the-highest-angular-harmonic-on-a-clock-band.md) shows constancy of the highest second-form harmonic on each strictly monotone or constant-radius interval, assuming only pointwise finite degree. With locally bounded degree, axial equivariance continues from a circular port even through arbitrary critical sets of the warping function.
 
 - [R1926](results/R1926-rigidity-of-planar-orbits-even-in-moving-planes.md) removes the circular boundary hypothesis of R1057 and classifies planar clock bands. For a single noncircular geodesic oval with nonzero Gaussian curvature it gives the strictly positive cubic coefficient of the best-plane error of nearby orbits at C² regularity.
+
+- [R1885](results/R1885-four-wide-meridian-strips-meet-at-each-pole-and-reach-the-reversing-four-turn-belt.md) A shorter belt reversing through equal inclinations carries four exact positive-width isometric bridges at each end. Their common half-length is 6.10 and the initial assembled diameter is below 9.93. Eight intervening faces need filling and the whole normal tube remains to be checked.

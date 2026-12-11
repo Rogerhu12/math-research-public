@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 9760c46c2561948ccf2a6c800d33e595d9080cbc
+Latest README comparison: 1f3b1d1768782992ba499613d3ea0eed4338c627
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -57,3 +57,5 @@ Latest README comparison: 9760c46c2561948ccf2a6c800d33e595d9080cbc
 [R1930](results/R1930-propagation-of-the-highest-angular-harmonic-on-a-clock-band.md) shows constancy of the highest second-form harmonic on each strictly monotone or constant-radius interval, assuming only pointwise finite degree. With locally bounded degree, axial equivariance continues from a circular port even through arbitrary critical sets of the warping function.
 
 [R1926](results/R1926-rigidity-of-planar-orbits-even-in-moving-planes.md) removes the circular boundary hypothesis of R1057 and classifies planar clock bands. For a single noncircular geodesic oval with nonzero Gaussian curvature it gives the strictly positive cubic coefficient of the best-plane error of nearby orbits at C² regularity.
+
+[R1885](results/R1885-four-wide-meridian-strips-meet-at-each-pole-and-reach-the-reversing-four-turn-belt.md) A shorter belt reversing through equal inclinations carries four exact positive-width isometric bridges at each end. Their common half-length is 6.10 and the initial assembled diameter is below 9.93. Eight intervening faces need filling and the whole normal tube remains to be checked.
