@@ -102,7 +102,10 @@
     0.63709,
     0.959,
     0.841,
-    0.982
+    0.982,
+    0.464125,
+    0.069903,
+    0.411524
   ],
   "xs": [
     0,
@@ -136,12 +139,14 @@
     1.1685164277651916,
     1.2517374252112787,
     1.49833,
-    0.011533
+    0.011533,
+    0.69193158196,
+    0.2719325641
   ],
   "schedule": [
     {
-      "steps": 24,
-      "angles": 61,
+      "steps": 46,
+      "angles": 65,
       "shift": 0.451,
       "times": [
         0,
@@ -158,26 +163,39 @@
         0.743,
         0.928
       ],
-      "bend": 88,
+      "bend": 176,
       "price": 235,
-      "focus": 0.964,
-      "stay": 0.096,
+      "focus": 0.953,
+      "stay": 0.042,
       "slabs": 16,
-      "mu": 0.000125,
-      "energy_price": 180,
+      "mu": 0.0003,
+      "energy_price": 349,
       "energy_goal": 1.0000003,
       "traces": 5,
-      "angular_quadrature": 21,
-      "degree": 8,
+      "angular_quadrature": 22,
+      "degree": 10,
       "radial_price": 235,
-      "moment_price": 196,
+      "moment_price": 257,
       "radial_quadrature": 6,
-      "time_price": 2.3,
-      "refine": 1
+      "time_price": 2.7,
+      "refine": 2,
+      "low_price": {
+        "2,2": 4.6,
+        "2,4": 2.7,
+        "4,4": 2.4,
+        "2,6": 1.4
+      },
+      "principal_price": 3.2,
+      "coupled_price": 1.5,
+      "scalar_price": [
+        3.3,
+        4.3,
+        4.8
+      ]
     },
     {
-      "steps": 37,
-      "angles": 79,
+      "steps": 55,
+      "angles": 85,
       "shift": 0.216,
       "times": [
         0,
@@ -200,30 +218,45 @@
         0.869,
         0.979
       ],
-      "bend": 125,
+      "bend": 215,
       "price": 235,
-      "focus": 0.964,
-      "stay": 0.061,
+      "focus": 0.956,
+      "stay": 0.035,
       "slabs": 32,
-      "mu": 0.000125,
-      "energy_price": 390,
+      "mu": 0.00021,
+      "energy_price": 412,
       "energy_goal": 1.0000003,
       "traces": 7,
-      "angular_quadrature": 23,
-      "degree": 10,
+      "angular_quadrature": 25,
+      "degree": 12,
       "radial_price": 420,
-      "moment_price": 310,
+      "moment_price": 243,
       "radial_quadrature": 6,
-      "time_price": 2.7,
-      "refine": 2
+      "time_price": 3.2,
+      "refine": 2,
+      "low_price": {
+        "2,2": 10,
+        "2,4": 4,
+        "4,4": 3.8,
+        "2,6": 2.1,
+        "4,6": 1.9,
+        "6,6": 1.8
+      },
+      "principal_price": 7.7,
+      "coupled_price": 2.3,
+      "scalar_price": [
+        2.3,
+        3.3,
+        3.1
+      ]
     }
   ],
   "sources": [
     {
-      "id": 16512592330,
-      "zip": "65635198bd9f87bb32b3b83f753d5a8fba2eb9d42b1e773df78795195b906723",
-      "sha": "6dc24d245aa282062f3f2c1caf43944ebbaa8b57975bbcbdd531eb4841ecd61d",
-      "input": "annulus/moment-support-1.npz"
+      "id": 16513058468,
+      "zip": "85d3c4b67d1e3c735908abcccdfc9aa797d8fc7468b917bb8f8f852b7c9dbf00",
+      "input": "annulus/moment-support-1.npz",
+      "sha": "6fb76b1c5be252b5429fcd14152e288735b58ff9ed1405100161636f94b96fe4"
     }
   ],
   "scale": 2.2368139693559326,
@@ -269,7 +302,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Continue the physical support after 58 accepted moment steps. Refine the radial extension cells independently of the physical support. Penalize the variance of the three actual corrected shapes, including the full implicit correction derivative, and reprice both principal curvatures at the missed time nodes. Increase the energy price relative to area moments.",
+  "continuation": "Move the actual physical shape together with three new common variables for area, total mean curvature and the shared length of the two mirrors. Differentiate their effect through the four implicit corrections and through harmonic extension. Prioritize the marked second moment and the first sine and cosine traces. Use the actual stored target field in the output archive, with first_target and three specifying the changes to the input common scalars.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
