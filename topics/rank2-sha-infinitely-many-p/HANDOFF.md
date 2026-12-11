@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：da778aab6f922fbb4c4096037f3ad8cecc34f77c
+最近读过的提交：90a6f4c920461e6c7a9e4b32237b849ba68a84e3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1896：A linear lower bound on the Teichmüller congruence of every exterior prime of the actual marked determinant
-
-对原有号行列式的每个移动外素数 ℓ 证明 n≤(r+1)v_q(ℓ^{q−1}−1)+O_q(1)，其中 r=φ(q−1)/2。通过真正 Teichmüller 轴理想的平衡复乘同源，在各外部剩余特征中用整加法陪集的点重数控制零除子。平凡驯角的每个外素幂因子均至少为 q^{n−1}−1。[完整证明](results/R1896-a-linear-lower-bound-on-the-teichmuller-congruence-of-every-exterior-prime-of-the-actual-marked-determinant.md)。
 
 ### R1897：Full difference rank on the prime logarithm fibers and the one missing total
 
@@ -43,3 +39,7 @@
 ### R1901：Simultaneous blocks in the size of the original signed integers and Frobenius restrictions on a mixed marked ray
 
 在任一固定起点进度上，原平凡驯角整数于 X^{1−o(1)} 个连续块逐层为单位，或超过 q^{n−1}·log X/(loglog X)^2 的常数倍。对同一真实多研究素数射线的原始 Fourier 和，证明每个移动外素需同时满足各研究位的定量 Frobenius 收缩，每个外素幂在全部野导子模数上有同一符号。[完整证明](results/R1901-simultaneous-blocks-in-the-size-of-the-original-signed-integers-and-frobenius-restrictions-on-a-mixed-marked-ray.md)。
+
+### R1902：Depth-independent short reflection tuples for both native Robert columns at a finite set of study primes
+
+对任意固定有限研究素集，以同一组与深度无关的有限斜率同时指定两枚原 Robert 列的非阿贝尔反射读数。所有深度均有真实素数组及两枚在全部研究素处都分裂的射线角色，其两杯在同一标记辅助素数的共同局部值阶数恰为研究模数。[完整证明](results/R1902-depth-independent-short-reflection-tuples-for-both-native-robert-columns-at-a-finite-set-of-study-primes.md)。

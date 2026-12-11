@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1902（Depth-independent short reflection tuples for both native Robert columns at a finite set of study primes）**。对任意固定有限研究素集，以同一组与深度无关的有限斜率同时指定两枚原 Robert 列的非阿贝尔反射读数。所有深度均有真实素数组及两枚在全部研究素处都分裂的射线角色，其两杯在同一标记辅助素数的共同局部值阶数恰为研究模数。[完整证明](results/R1902-depth-independent-short-reflection-tuples-for-both-native-robert-columns-at-a-finite-set-of-study-primes.md)。
+
 - **R1901（Simultaneous blocks in the size of the original signed integers and Frobenius restrictions on a mixed marked ray）**。在任一固定起点进度上，原平凡驯角整数于 X^{1−o(1)} 个连续块逐层为单位，或超过 q^{n−1}·log X/(loglog X)^2 的常数倍。对同一真实多研究素数射线的原始 Fourier 和，证明每个移动外素需同时满足各研究位的定量 Frobenius 收缩，每个外素幂在全部野导子模数上有同一符号。[完整证明](results/R1901-simultaneous-blocks-in-the-size-of-the-original-signed-integers-and-frobenius-restrictions-on-a-mixed-marked-ray.md)。
 
 - **R1900（Square-root support from inert two-step paths and simultaneous mixing on the actual ramified orbit）**。固定复乘阶出发，分裂素数走一步、惰性素数走两步。所有不同导子的约化在平方根范围无碰撞，加权欧拉乘积保住完整 √w 下界。指定 −w 轨道内几乎每个源在每个 p∣n 上同时远离常值，删去少量真实 Frobenius 对后差仍生成整个 n 阶群。[完整证明](results/R1900-square-root-support-from-inert-two-step-paths-and-simultaneous-mixing-on-the-actual-ramified-orbit.md)。
