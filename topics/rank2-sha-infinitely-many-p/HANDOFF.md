@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7f364814de8953bab44e10671a4ac12a817762a4
+最近读过的提交：a9f64ea9990da6b6a4c07d38fb74029657f038d0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2181：The full inert derivative on the reciprocal tame orbits and the exact signed involution on each slope
-
-在原 90 次图的每个 Teich 斜率上直接证明缺失的偶野层与逐斜率整除。签名商乘 $\tau^{-p/(2(p+1))}$ 后系数共轭恰为 $\tau\mapsto\tau^{-1}$。第一矩在深度 $h$ 以 $p^h$ 精度给一枚固定反射测度，质量恰为原一导 $-2\delta F'(0)$，支点上界固定为 $L=\lceil(p+1)/12\rceil$。$m>2L$ 时特征零的普通秩即区别整个通常主部有限与无限。[完整证明](results/R2181-the-full-inert-derivative-on-the-reciprocal-tame-orbits-and-the-exact-signed-involution-on-each-slope.md)。
-
 ### R2182：Two rational rotations for the whole factorial defect and the exact second inverse on the ordinary disk
 
 每个窗口只用两枚有理范一旋转，一次逆差分在第一格内的公分母最大公因数同时给两型原一导的精确阶乘缺陷。普通处二次逆差分直接在系数格内给指数 $(\max_{1\le j\le m}(j+v_p(j))-t_p)_+$，逐临界次数无相消。仍须证明公共支撑无穷。[完整证明](results/R2182-two-rational-rotations-for-the-whole-factorial-defect-and-the-exact-second-inverse-on-the-ordinary-disk.md)。
+
+### R2183：Every nontrivial tame moment of the full inert derivative as one complementary central determinant
+
+物理图的正规化迹来自核多项式导数 $p^b$ 乘单位的完美整对偶，每个非平 tame 基配对有恰一个野零、首导是单位。原完整第 $i$ 矩等于该单位乘 $C,B$ 的两个真实 signed 中心座标之楔，Newton 参数恰 $-6i/(p+1)$ 与 $6i/(p+1)-1$。同一正整数总重的有理系数阵列可同时恢复各楔至 $p^{k+1}$。[完整证明](results/R2183-every-nontrivial-tame-moment-of-the-full-inert-derivative-as-one-complementary-central-determinant.md)。
