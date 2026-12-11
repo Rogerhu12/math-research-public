@@ -1,0 +1,16 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "88df7c09d82e3ac900cba7fda2598001b1125c7e",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "fd3ebfeacb5b4c0f009e2aae4ab8ab57db2a7387",
+    "files": [
+      {
+        "name": "tower_certificate.cpp",
+        "terminator": "ASTRA_PY",
+        "bytes": 12034,
+        "git_sha": "5377b160e6f4e1bb822751ed1ec92eca51bdc453"
+      }
+    ]
+  }
+}
