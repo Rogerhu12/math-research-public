@@ -164,3 +164,22 @@ The smooth convex core has height .05. If its maximum radius is \(s\), its horiz
 The earlier numerical tests used the larger proven diameter ceiling. The severe focal and antipodal failures of both tested crossings persist for every required radius at least .27.
 
 The equatorial radius of the rounded hard side can exceed 1.35. Its lower bound suffices for the rotation-angle estimate. The 80 equatorial stations in the earlier first-crossing halfspace calculations were treated as true points of radius exactly 1.35, with a coordinate allowance \(2.1\times10^{-6}\). The whole-side construction alone does not justify that accuracy. The anchored upper-path test with a .270 slab floor uses genuine rim material and remains valid. The two fixed-lower-sheet bounds above are being checked with just the true rim vertices and the true fixed lower-sheet vertices; no radius-1.35 complementary ball is included. [Material-feet calculation](../scripts/r940_use_only_true_rim_feet_and_test_the_radius_window_on_both_moving_hu_caps.py).
+
+
+### Certified positive-definite Gaussian area on the chiral initial disk
+
+Let \(V=X_r\times X_u\), \(J=|V|\), and \((b_{11},b_{12},b_{22})=V\cdot(X_{rr},X_{ru},X_{uu})\). The density restricted to the upward-oriented positive-definite part is
+\[
+ {\bf1}_{b_{11}>0,\ b_{22}>0}
+ \frac{\max(0,b_{11}b_{22}-b_{12}^2)}{J^3}.
+\]
+The orientation here agrees with the ordered \(r,u\) coordinates continued from the fixed planar rim. Both signs of \(II\) need to be distinguished. Outside the deformed two-lobe interval the old circular profile and its rigid core have nonpositive oriented angular curvature, so they contribute zero.
+
+The whole interval estimate uses the saved quintic Cartesian controls, their de Boor derivatives and the analytic-germ radial core. On each radial band the derivative-control polygon of the next degree bounds radial spline variation from the midpoint. The trigonometric coefficients include both the turning frame and the two ordinary angular derivatives. The cross product and the quadratic numerator are enclosed on each full angular arc. An undecided sign contributes the positive upper bound. The two covers were:
+
+| Continuous material cells | Upper bound on \(P\) | Lower bound on \(J^2\) in the nonradial interval |
+| ---: | ---: | ---: |
+| 258,494 | .370834699 | .00282758 |
+| 1,385,456 | .216462564 | .00297070 |
+
+In the finer cover the squared horizontal radius of the initial nonradial part is at most 1.093119. An exactly isometric continuous motion keeps \(P\) fixed. If an upper cap with this initial metric satisfies the rim-plane projection conditions above, the lower bound for a depth \(\Delta=.315-.02932\) is strictly larger than .216462564. Consequently its minimum height is greater than .02932 at every such time. In particular the cap cannot reach the zero plane under these conditions. The claim concerns exact isometry; a single relative Gram error tolerance gives no pointwise second-jet identity. [Positive-definite Gauss-area enclosure](../scripts/r940_certify_the_total_gauss_area_of_the_upward_definite_part_of_the_actual_chiral_hu_initial_disk.py) · [Actual enclosure](https://github.com/Rogerhu12/math-research-public/actions/runs/48878285657), ZIP SHA256 3b421f10252491a313bf097d98172aa36444cba9af4bc5c8d514fd6448fa0fc4.
