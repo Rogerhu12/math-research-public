@@ -18,3 +18,12 @@ $$
 \mathop{\rm sym}(C(c)P)\succeq\sqrt{1-\varepsilon}\,m_+w(c)I
 $$
 are convex in the common world coefficients. The second bounds each $\|C(c)^Tz\|$ from below by testing with $Pz$ for unit $z$. Conformality gives the true final tensor as $C C^T/[w^2(A/A_*)]$ in the whitened frame; its spectrum therefore lies in $[1-\varepsilon,1+\varepsilon]$. This argument permits nonuniform displacements coupled through the same area scale. The finite-grid implementation uses the actual integer second-torus modes, global mass rule and original physical pole at each terminal phase. Continuous certification additionally requires enclosing the integrals and point inequalities over their domains.
+
+## A simultaneous change of the conformal pole
+
+The pole can also move affinely in the same controls as the raw world. For two three-vectors let their quaternion product be $b x=(-b\cdot x,b\times x)$ and define $h=1+bx$, so the true positive denominator is $w=|h|^2$. With increments $B,X$, let $h_1=h_0+b_0 X+B x_0$. For any fixed $\eta>0$ set $z=(\eta |B|^2+|X|^2/\eta)/2$. The remainder satisfies $|BX|\le z$. Consequently
+$$
+v=2\langle h_0,h_1\rangle-|h_0|^2-2|h_0|z
+\ \le\ w\ \le\ (|h_1|+z)^2=W.
+$$
+Here $v$ is concave, $W$ is convex, and both have the true value and derivative at zero increment. On $v>0$ the preceding lower area bound applies with $W$ in place of $w$, and the upper bound applies with $v$. The quadratic-over-linear upper is still convex because the positive denominator $v$ is concave. The lower spectral constraint uses $W$ on its right, the upper spectral constraint uses $v$. Thus the raw-torus modes and three new world-pole coordinates can enter the same finite convex choice. A changed raw face is still necessary to change its marked Dirichlet class. A nonzero pole correction changes the physical family and requires verification of its own reach and terminal motion.
