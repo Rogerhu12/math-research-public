@@ -83,16 +83,38 @@ def extremes(T):
     return np.array([np.max(1.-mid+rad),np.max(mid+rad-1.)])
 
 
-def entire(A,B,sub):
-    # For a grid interval of size h the quadratic Gram is the linear endpoint
-    # interpolation minus t(1-t) h^2 (B-A)(B-A)^T.
-    diff=B-A
-    C=diff@diff.swapaxes(-1,-2)
+def entire(A,B,sub,beta=0.):
+    diff=B-A;C=diff@diff.swapaxes(-1,-2)
     rel=(C[:,0,0]+C[:,1,1])*.5+np.hypot((C[:,0,0]-C[:,1,1])*.5,C[:,0,1])
-    upper=max(extremes(A)[1],extremes(B)[1])
-    lo=max(extremes(A+x*diff)[0] for x in np.linspace(0.,1.,sub+1))
+    if not -4<beta<=0:raise ArithmeticError('invalid physical edge scale')
+    vals=[extremes((A+x*diff)/np.sqrt(1+beta*x*(1-x))) for x in np.linspace(0.,1.,sub+1)]
+    lo,upper=np.max(vals,axis=0);qmin=1.+beta/4
+    low_slip=max(0.,float(rel.max())+(1.-lo)*beta)
+    up_slip=max(0.,-(1.+upper)*beta)
     err=max(lo,upper)
-    return float(err),float(max(lo+rel.max()/(4*sub*sub),upper)),[float(lo),float(upper)]
+    return float(err),float(max(lo+low_slip/(4*sub*sub*qmin),upper+up_slip/(4*sub*sub*qmin))),[float(lo),float(upper)]
+
+
+def choose_scales(A,B):
+    angles=np.arange(14)*np.pi/14
+    v=np.stack((np.cos(angles),np.sin(angles)),axis=1)
+    a=v@A;b=v@B
+    d=np.sum((a-b)**2,axis=2);x=np.sum(a*a,axis=2);y=np.sum(b*b,axis=2)
+    def span(e):
+        if min(x.min(),y.min())<1-e or max(x.max(),y.max())>1+e:return 1.,-1.
+        lower=np.max((-d-(np.sqrt(np.maximum(0.,1+e-x))+np.sqrt(np.maximum(0.,1+e-y)))**2)/(1+e))
+        upper=np.min(((np.sqrt(np.maximum(0.,x-1+e))+np.sqrt(np.maximum(0.,y-1+e)))**2-d)/(1-e))
+        return max(-3.75,float(lower)),min(0.,float(upper))
+    l=0.;h=.998
+    if span(h)[0]>span(h)[1]:return [0]
+    for j in range(12):
+        mid=(l+h)/2
+        low,high=span(mid)
+        if low<=high:h=mid
+        else:l=mid
+    low,high=span(h)
+    vals=(0.,(low+high)/2)
+    return list(dict.fromkeys(int(np.rint(w*2**20)) for w in vals))
 
 
 def geometry(F,r,fun):
@@ -150,7 +172,7 @@ def finite_edge_floor(initial,g,endpoint,edges):
     n=1
     while arb(3*n*n)*length**2/999999 < motion**2:n+=1
     a=6*edges**2*length**2
-    free_scale_floor=(2*motion**2/(a+(a*a+4*motion**4).sqrt())).lower()
+    free_scale_floor=min((arb(1)/3).lower(),(2*motion**2/(a+(a*a+4*motion**4).sqrt())).lower())
     e=arb(1)/1000000;m=1
     while 6*m*m*length**2*e<motion**2*(1-e*e):m+=1
     return dict(free_continuous_scale_relative_lower=str(free_scale_floor),
@@ -272,9 +294,10 @@ def main():
         a=white[i][sample];b=white[j][sample]
         X=jets[i][qi[sample],0];Y=jets[j][qi[sample],0]
         for ticks,R in rotations(a,b,X,Y):
-            lo,_,_=entire(a,b@R,4)
-            e=dict(i=i,j=j,q=ticks.tolist(),cost=lo,lower=lo,full=False,geometry=None)
-            incoming[j].append((len(edges),e));edges.append(e)
+            for bt in choose_scales(a,b@R):
+                lo,_,_=entire(a,b@R,4,bt/2**20)
+                e=dict(i=i,j=j,q=ticks.tolist(),beta_ticks=bt,cost=lo,lower=lo,full=False,geometry=None)
+                incoming[j].append((len(edges),e));edges.append(e)
     S['edges']=len(edges);S['endpoint_sampled_sides']={str(j):extremes(white[j]).tolist() for j in groups[0]+groups[-1]};save()
     enriched=set()
     def enrich(k,threshold,scale):
@@ -286,14 +309,15 @@ def main():
         X,Y=jets[i][qi[sample],0],jets[j][qi[sample],0]
         a,b=white[i][sample],white[j][sample]
         seed=[R for _,R in rotations(a,b,X,Y)]
-        proposed,count=options(a,b,F,G,radius*scale,g['fun'],threshold,seed)
-        existing={tuple(v['q']) for _,v in incoming[j] if v['i']==i}
+        proposed,count=options(a,b,F,G,radius*scale,g['fun'],threshold,seed,joint_scale=True)
+        existing={(*v['q'],v['beta_ticks']) for _,v in incoming[j] if v['i']==i}
         added=0
-        for qhat in proposed:
-            if tuple(qhat.tolist()) in existing:continue
+        for state in proposed:
+            if tuple(state.tolist()) in existing:continue
+            qhat=state[:4];bt=int(state[4])
             R=Rotation.from_quat(qhat).as_matrix()
-            lo,_,_=entire(a,b@R,4)
-            v=dict(i=i,j=j,q=qhat.tolist(),cost=lo,lower=lo,full=False,geometry=None,pressure_rows=count)
+            lo,_,_=entire(a,b@R,4,bt/2**20)
+            v=dict(i=i,j=j,q=qhat.tolist(),beta_ticks=bt,cost=lo,lower=lo,full=False,geometry=None,pressure_rows=count)
             incoming[j].append((len(edges),v));edges.append(v);added+=1
         S.setdefault('aligned_contact_choices',[]).append([i,j,count,added])
         return added
@@ -317,7 +341,7 @@ def main():
             e=edges[k]
             if e['full']:continue
             i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
-            low,upper,side=entire(white[i],white[j]@R,48)
+            low,upper,side=entire(white[i],white[j]@R,48,e['beta_ticks']/2**20)
             e.update(cost=low,lower=low,upper=upper,full=True,sides=side)
         bound=max(edges[k]['upper'] for k in path)
         if bound>=best_seen-1e-7:
@@ -326,7 +350,7 @@ def main():
                 e=edges[k]
                 if e['upper']<best_seen-1e-7 or e['lower']>=best_seen-1e-7:continue
                 i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
-                lo,hi,side=entire(white[i],white[j]@R,192)
+                lo,hi,side=entire(white[i],white[j]@R,192,e['beta_ticks']/2**20)
                 e.update(cost=lo,lower=lo,upper=hi,sides=side)
             bound=max(edges[k]['upper'] for k in path)
             if bound>=best_seen-1e-7:
@@ -345,7 +369,8 @@ def main():
             geom=np.zeros(3)
             for u in clock:
                 v=u**3*(10.-15.*u+6.*u*u)
-                geom=np.maximum(geom,geometry((1-v)*f+v*h,radius,g['fun']))
+                denom=1+(e['beta_ticks']/2**20)*v*(1-v)
+                geom=np.maximum(geom,geometry((1-v)*f+v*h,radius*np.sqrt(denom),g['fun']))
                 if not np.all(np.isfinite(geom)):break
             e['geometry']=float(max(geom));e['geometric_sides']=geom.tolist()
             # The radius factor depends on the chosen endpoints, so this edge can remain admissible elsewhere.
@@ -361,7 +386,7 @@ def main():
             box=e.setdefault('all_time_binary_jets',{})
             if key not in box or box[key]['epsilon']>best_seen-1e-7:
                 box[key]=verify(jets[i][gi],jets[j][gi],white[i],white[j],
-                                np.asarray(e['q']),radius*scale,best_seen-1e-7,g['fun'])
+                                np.asarray(e['q']),radius*scale,best_seen-1e-7,g['fun'],e['beta_ticks']/2**20)
                 box[key]['epsilon']=best_seen-1e-7
             proof=box[key]
             if any(w['negative'] for w in proof['metric']):
@@ -381,6 +406,8 @@ def main():
         S.update(selected=True,peak_interval=[max(edges[k]['lower'] for k in path),bound],
                  geometry_peak=scale*max(edges[k]['geometry'] for k in path),pose_edges=rows,
                  endpoint=proofs[first,last],selected_endpoint_modes=[vertices[first][1],vertices[last][1]])
+        S['scale_denominator_ticks']=[edges[k]['beta_ticks'] for k in path]
+        raw_save['scale_denominator_ticks']=np.array(S['scale_denominator_ticks'],dtype=np.int64)
         S['pose_vertex_modes']=[[vertices[edges[k]['i']][1],vertices[edges[k]['j']][1]] for k in path]
         raw_save.update(pose_edges=np.array(rows,dtype=np.int64),endpoint_modes=np.array(S['selected_endpoint_modes']),
                         pose_vertex_modes=np.array(S['pose_vertex_modes'],dtype=int));save()
@@ -389,7 +416,7 @@ def main():
             e=edges[k];i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
             f,h=jets[i][hi,1:3],jets[j][hi,1:3]@R
             for u in (0.,.25,.5,.75,1.):
-                T=(1.-u)*f+u*h
+                T=((1.-u)*f+u*h)/np.sqrt(1+(e['beta_ticks']/2**20)*u*(1.-u))
                 H=Periods(T.reshape(*hshape,2,3))
                 hmax=max(hmax,float(fit.distances(H.H[None],Hstar)[0]))
                 area.append(float(H.density.mean()))
@@ -398,7 +425,10 @@ def main():
         if bound-lower<1e-6:break
     if S['selected']:
         m=S['selected_endpoint_modes'][0]
-        S['polygonal_metric_floor']=finite_edge_floor(endpoint_nets[m][0][0],g,S['endpoint'],len(S['pose_edges']))
+        limits=finite_edge_floor(endpoint_nets[m][0][0],g,S['endpoint'],len(S['pose_edges']))
+        if any(S['scale_denominator_ticks']):
+            limits.pop('common_epsilon_lower');limits.pop('necessary_edges_for_one_ppm')
+        S['polygonal_metric_floor']=limits
         save()
     if S['selected'] and any(S['selected_endpoint_modes']):
         from directed_energy_pairs import integrate,distance

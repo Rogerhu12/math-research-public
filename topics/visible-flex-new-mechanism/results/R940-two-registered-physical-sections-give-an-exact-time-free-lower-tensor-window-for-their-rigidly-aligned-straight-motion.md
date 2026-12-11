@@ -89,3 +89,16 @@ $$
  W^2\ \le\ {6 m^2 U^2\epsilon\over1-\epsilon^2}.
 $$
 In detail, the material difference map after the accumulated proper pose has differential norm at most $4m\sqrt{\epsilon/(1+\epsilon)}$ in $g$. Its diameter is therefore at most this number times $U/\sqrt{1-\epsilon}$. Its centered weighted variance is at most $3/8$ of the squared diameter. This concerns the number of actual straight world edges, not the number of time samples. The implementation applies this additional bound with the same directed intrinsic diameter and marked displacement as the unscaled estimate.
+
+## A positive world scale as an edge control
+
+For the actual straight interpolation fraction $u$, let $q(u)=1+\beta u(1-u)$ and scale the entire section by $q(u)^{-1/2}$. The endpoint surfaces and their signed and unmarked motion bounds are unchanged. The search uses dyadic $\beta\in[-3.75,0]$. Every intermediate shape is a spatial similarity of the unscaled chord at the same fraction, so its reach is the original reach divided by $\sqrt{q(u)}$ and its marked Dirichlet matrix is unchanged. The material Gram changes by the factor $1/q(u)$.
+
+Fix a $g$-unit material vector, let $x,y$ be its two endpoint image tangents, and put $D_R=|x-Ry|^2$. Let $a_i$ be the two squared endpoint lengths minus $1-\epsilon$ and $b_i$ be $1+\epsilon$ minus those endpoint lengths. Nonnegative endpoint margins are necessary. The full upper and lower conditions for this vector and all interpolation times are equivalent to
+$$
+ D_R+(1-\epsilon)\beta\le(\sqrt{a_0}+\sqrt{a_1})^2,\qquad
+ -D_R-(1+\epsilon)\beta\le(\sqrt{b_0}+\sqrt{b_1})^2.
+$$
+Each is affine in the entries of the same relative rotation and in the same physical scale parameter. The scalar endpoint formula follows by dividing out $u(1-u)$ and minimizing $a_0/u+a_1/(1-u)$, including zero endpoint margins by limits. Positive $\beta$ cannot improve the full metric peak over $\beta=0$: the unscaled upper spectral peak is attained at an endpoint, and the unscaled lower spectral error is no larger than for positive $\beta$. The same comparison favors $\beta=0$ for thickness. Negative values can genuinely repair compression inside the segment.
+
+At a material station, use $T-2\ell q$ and $D-\ell qT+\ell^2q^2$ for each threshold $\ell$. The trace has the opposite sign for the upper threshold. The greatest degree is still four. In the focal and ordered-pair expressions replace $r^2$ by $r^2q(u)$; the highest degrees remain 16 and eight respectively. The Bernstein tests enclose all times for the supplied binary jets and integer rotations/scales. A second set of spatial enclosures would be needed to turn these station checks into a continuous surface certificate.

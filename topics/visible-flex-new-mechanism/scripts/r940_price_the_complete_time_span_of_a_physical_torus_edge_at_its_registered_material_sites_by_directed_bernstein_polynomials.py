@@ -147,23 +147,25 @@ def tangent(left,right,R):
     return a,b
 
 
-def metric(left,right,R,epsilon,depth=16):
+def metric(left,right,R,epsilon,depth=16,beta=0.):
     a,b=tangent(left,right,R)
     N=cross(a,b);D=norm2(N);T=add(norm2(a),norm2(b))
-    bounds=[]
+    bounds=[];q=[I(1.),I(1.)+I(beta).ratio(1,2),I(1.)]
     for side in (-1,1):
         e=I(1.)+side*I(epsilon)
-        tr=add(T,[2*e],-1)
-        det=add(add(D,factor(T,e),-1),[e*e])
+        tr=add(T,factor(q,2*e),-1)
+        det=add(add(D,factor(times(T,q),e),-1),factor(times(q,q),e*e))
         if side==-1:
             bounds.extend((signed_interval(tr,depth),signed_interval(det,depth)))
+        elif beta!=0.:
+            bounds.extend((signed_interval([-x for x in tr],depth),signed_interval(det,depth)))
         else:
             for k in (0,-1):
                 bounds.extend((signed_interval([-tr[k]],0),signed_interval([det[k]],0)))
     return bounds
 
 
-def focal(left,right,R,r,depth=16):
+def focal(left,right,R,r,depth=16,beta=0.):
     a,b=tangent(left[:,1:3],right[:,1:3],R)
     g00=norm2(a);g01=dot(a,b);g11=norm2(b)
     N=cross(a,b);D=norm2(N)
@@ -171,21 +173,23 @@ def focal(left,right,R,r,depth=16):
     det_h=add(times(h[0],h[2]),times(h[1],h[1]),-1)
     r2=I(r)*I(r)
     tr=add(add(times(g11,h[0]),times(g00,h[2])),factor(times(g01,h[1]),2),-1)
-    t=add(times(D,D),factor(det_h,r2))
+    q=[I(1.),I(1.)+I(beta).ratio(1,2),I(1.)]
+    t=add(times(D,D),factor(times(q,det_h),r2))
     # Both traces >=0 and both determinants >=0 for I +/- r S.
-    tm=add(factor(times(times(D,D),D),4),factor(times(tr,tr),r2),-1)
-    dm=add(times(t,t),factor(times(D,times(tr,tr)),r2),-1)
+    tm=add(factor(times(times(D,D),D),4),factor(times(q,times(tr,tr)),r2),-1)
+    dm=add(times(t,t),factor(times(q,times(D,times(tr,tr))),r2),-1)
     return [signed_interval(D,depth,strict=True)]+[signed_interval(z,depth) for z in (tm,t,dm)]
 
 
-def two_feet(left,right,R,r,base,other,depth=16):
+def two_feet(left,right,R,r,base,other,depth=16,beta=0.):
     a,b=tangent(left[base,1:3],right[base,1:3],R)
     N=cross(a,b)
     u=I(left[other,0])-I(left[base,0])
     v=I(right[other,0])-I(right[base,0])
     d=factors(u,rotate(v,R))
     D=norm2(N);l=norm2(d);c=dot(N,d)
-    return [signed_interval(l,depth,strict=True),signed_interval(add(times(D,times(l,l)),factor(times(c,c),4*I(r)*I(r)),-1),depth)]
+    q=[I(1.),I(1.)+I(beta).ratio(1,2),I(1.)]
+    return [signed_interval(l,depth,strict=True),signed_interval(add(times(D,times(l,l)),factor(times(q,times(c,c)),4*I(r)*I(r)),-1),depth)]
 
 
 def active_pairs(F,G,ticks,fun):
@@ -208,12 +212,13 @@ def active_pairs(F,G,ticks,fun):
     return np.unique(np.asarray(pairs,dtype=int),axis=0)
 
 
-def verify(F,G,white_a,white_b,ticks,r,eps,fun):
+def verify(F,G,white_a,white_b,ticks,r,eps,fun,beta=0.):
+    if beta<=-4.:raise ValueError("nonpositive interior scale denominator")
     R=pose(ticks)
-    m=metric(white_a,white_b,R,eps)
-    k=focal(F,G,R,r)
+    m=metric(white_a,white_b,R,eps,beta=beta)
+    k=focal(F,G,R,r,beta=beta)
     pairs=active_pairs(F,G,ticks,fun)
-    p=two_feet(F,G,R,r,pairs[:,0],pairs[:,1])
+    p=two_feet(F,G,R,r,pairs[:,0],pairs[:,1],beta=beta)
     for row in p:
         if row['witness'] is not None:
             i,a,b=row['witness'];row['pair']=pairs[i].tolist()
