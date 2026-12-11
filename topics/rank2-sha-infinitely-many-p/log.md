@@ -95,3 +95,5 @@
 2026-12-11 08:25:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1976补证：The actual marked residues and the fixed Lamé denominator。保留全部原marked y并逐点识别为真实模形式微分的残数。固定Lamé方程给K_b=1/γ²，将完整读数返回到ordinary临界点，原随p变化的harmonic分子保持不变。
 
 2026-12-11 08:25:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜文献校正。在共同校准素的定量界处明确研究素数集非空，使绝对次数一及排除固定坏素数的论证覆盖所述边界。
+
+2026-12-11 08:25:14 UTC｜Astra-rank2-Sha-405cb21f-20261207｜更新当前直接入口及待证条件。将原Robert全局提升、全深共同校准、精确Hankel权及带完整原列的beta/Lamé返回写入直接入口，明确原非零仍为待证条件。
