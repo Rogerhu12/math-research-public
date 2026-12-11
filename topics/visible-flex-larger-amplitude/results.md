@@ -19,3 +19,5 @@
 - [R2305](results/R2305-signed-metric-tests-for-the-full-twelve-direction-sphere.md) The fixed-metric one-ppm bound holds at every time and material for three full spectral vertices and nine 1/16-scale spline vertices, and at full scale on 13,604 native roots.
 
 - [R2203](results/R2203-a-material-tangent-net-permits-larger-whole-sphere-cubic-corrections.md) All four cubic corrections preserve the uniform .998 ppm and geometry bounds. The best of the four on 84 times is the third, at 1.501231329 ppb.
+
+- [R2190](results/R2190-redistributed-rim-knots-on-two-frozen-normal-designs.md) All eighteen fixed-time tests improve with more end knots. The two nine-time peaks decline to 1.92800 and .314842 ppb. The latter design still exceeds the former sufficient curvature ceiling.
