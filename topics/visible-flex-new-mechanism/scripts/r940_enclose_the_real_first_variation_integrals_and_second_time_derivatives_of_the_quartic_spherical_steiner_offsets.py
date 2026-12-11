@@ -40,7 +40,7 @@ def hull(grid,der,n,scale,lo,hi):
     step=np.pi/n
     for i in range(n):
         for j in range(2*n):
-            _,vals,_,_=mass.cell(grid,i,j,der,step,False)
+            _,vals,_,_=mass.cell(grid,i,j,der,step,True)
             for k in range(6):
                 lo[i,j,k]=min(lo[i,j,k],scale*(vals[k,0]-2e-8))
                 hi[i,j,k]=max(hi[i,j,k],scale*(vals[k,1]+2e-8))
@@ -65,6 +65,17 @@ def real_bounds(fields,l,h,n):
             grid=mass.grid(nodes,rule)
             hull(grid,mass.bounds(grid,n),n,scale,low,high)
         groups.append((low,high))
+    umin=float(groups[0][0][:,:,0].min())
+    if not umin>0:
+        if n<384:
+            print('REFINE THE REAL POSITIVE RECIPROCAL-RADIUS CELLS',n,umin,flush=True)
+            return real_bounds(fields,l,h,2*n)
+        raise ArithmeticError(('unresolved positive reciprocal radius',n,l,h,umin))
+    def sqr(v):
+        a=v.lower();b=v.upper()
+        lo=a if a>0 else (-b if b<0 else arb(0))
+        hi=max(abs(a).upper(),abs(b).upper())
+        return (lo*lo).union(hi*hi)
     M=arb(0);Mp=arb(0);Mpp=arb(0);App=arb(0)
     lo,hi=groups[0];ld,hd=groups[1];ldd,hdd=groups[2]
     for i in range(n):
@@ -75,16 +86,19 @@ def real_bounds(fields,l,h,n):
             u,g,hv,a,b,c=[interval(v,w) for v,w in zip(lo[i,j],hi[i,j])]
             up,gp,hp,ap,bp,cp=[interval(v,w) for v,w in zip(ld[i,j],hd[i,j])]
             upp=interval(ldd[i,j,0],hdd[i,j,0])
-            sq=u**2+g**2+hv**2;assert sq>0 and u>0
+            sq=sqr(u)+sqr(g)+sqr(hv);assert sq>0 and u>0,(i,j,str(u),str(g),str(hv),str(sq))
+            sq2=sqr(sq)
+            u2=sqr(u);u3=(u.lower()**3).union(u.upper()**3)
+            assert sq2>0 and u3>0
             ds=2*(u*up+g*gp+hv*hp)
-            det=a*c-b**2;ddet=ap*c+a*cp-2*b*bp
+            det=a*c-sqr(b);ddet=ap*c+a*cp-2*b*bp
             v1=a*g+b*hv;v2=b*g+c*hv
             q=g*v1+hv*v2
-            dq=2*(gp*v1+hp*v2)+ap*g**2+2*bp*g*hv+cp*hv**2
+            dq=2*(gp*v1+hp*v2)+ap*sqr(g)+2*bp*g*hv+cp*sqr(hv)
             T=a+c-q/sq;Tp=ap+cp-(dq-q*ds/sq)/sq
-            M+=measure*T/(2*u**2)
-            Mp-=measure*up*det/sq**2
-            Mpp-=measure*(upp*det+up*ddet-2*up*det*ds/sq)/sq**2
-            App-=measure*(upp*T+up*Tp-up*T*(3*up/u+ds/(2*sq)))/(u**3*sq.sqrt())
-    Epp=2*Mp**2+2*M*Mpp-4*arb.pi()*App
+            M+=measure*T/(2*u2)
+            Mp-=measure*up*det/sq2
+            Mpp-=measure*(upp*det+up*ddet-2*up*det*ds/sq)/sq2
+            App-=measure*(upp*T+up*Tp-up*T*(3*up/u+ds/(2*sq)))/(u3*sq.sqrt())
+    Epp=2*sqr(Mp)+2*M*Mpp-4*arb.pi()*App
     return [abs(Mpp).upper(),abs(Epp).upper()],[str(v) for v in (M,Mp,Mpp,App,Epp)]
