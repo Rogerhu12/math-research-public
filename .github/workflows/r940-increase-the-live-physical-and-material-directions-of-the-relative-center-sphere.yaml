@@ -1,0 +1,70 @@
+name: Move the eight-step sphere in its added physical and material directions
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261211-release-the-fifth-and-sixth-material-harmonics-and-the-available-physical-sphere-coefficients-after-eight-power-steps.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-five-physical-and-four-material-time-sections-of-the-balanced-spherical-movie.yaml
+            /topics/visible-flex-new-mechanism/computations/20261211-release-the-fifth-and-sixth-material-harmonics-and-the-available-physical-sphere-coefficients-after-eight-power-steps.json
+            /topics/visible-flex-new-mechanism/scripts/r940_change_a_thick_spherical_movie_and_one_global_positive_tensor_built_from_its_actual_pullback_metrics.py
+      - name: Restore the recorded scientific dependency paths
+        shell: bash
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest = '.github/workflows/r940-five-physical-and-four-material-time-sections-of-the-balanced-spherical-movie.yaml'
+          paths = {line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(["/.github/workflows/r940-five-physical-and-four-material-time-sections-of-the-balanced-spherical-movie.yaml","/topics/visible-flex-new-mechanism/computations/20261211-release-the-fifth-and-sixth-material-harmonics-and-the-available-physical-sphere-coefficients-after-eight-power-steps.json","/topics/visible-flex-new-mechanism/scripts/r940_change_a_thick_spherical_movie_and_one_global_positive_tensor_built_from_its_actual_pullback_metrics.py","/topics/visible-flex-new-mechanism/scripts/r940_solve_the_covariant_relative_power_center_and_its_actual_material_metric_loads_on_the_sphere.py"])
+          for path in sorted(paths):
+              print(path)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scientific and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
+      - name: Restore the four fixed physical inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            target="$3"
+            temp="$(mktemp)"
+            mkdir -p "$target"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$target"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/raw
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          restore 16570061301 f22a1a9e1d4adfaa94e8d5ad342054cdd64472a833e7bb28a63c2d1821335154 parent/physical-offset
+          restore 16579270717 b20afd201e81f4717fbd4141ddcdaa65796ba8568f62485c9c97b26abe70445e parent/eight-steps
+      - name: Evaluate the new physical family
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_a_thick_spherical_movie_and_one_global_positive_tensor_built_from_its_actual_pullback_metrics.py topics/visible-flex-new-mechanism/computations/20261211-release-the-fifth-and-sixth-material-harmonics-and-the-available-physical-sphere-coefficients-after-eight-power-steps.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: higher-order-physical-and-material-updates-from-the-relative-center-sphere
+          path: report/
