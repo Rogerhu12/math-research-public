@@ -171,3 +171,5 @@
 - [R1927](results/R1927-ordered-rolling-balls-in-the-inverse-radius-of-the-long-crossing-sphere.md) gives the exact ordered and differential rolling inequalities for the inverse radial function and both original seven-step checks on the thick-core candidate. Independent grids exceed the curvature and chord budgets.
 
 - [R1931](results/R1931-a-fixed-four-turn-belt-with-a-macroscopic-quarter-material-slide.md) freezes a new four-turn belt. Its quarter slide and fixed polar marks give material discrepancy above 2.07, reach above .998 and initial diameter below 9.84 on a closed geometric movie with genuine image change. A single static shoulder with angle-independent metric remains to be built.
+
+- [R1922](results/R1922-reconstructed-principal-curvatures-and-off-grid-material-defects.md) differentiates the integrated angular correction in both the actual curvature and its fit derivative. Four continued states improve both physical Gram rows but three violate 3.014 on independent grids. The low half-phase curvature peak is on the omitted mirror.
