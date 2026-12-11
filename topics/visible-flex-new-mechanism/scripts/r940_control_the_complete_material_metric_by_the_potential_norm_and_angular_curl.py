@@ -7,12 +7,82 @@ mul=p.mul
 proj=p.proj
 old_evaluate=None
 
+
+def stabilize_potential(self):
+    if hasattr(self,"unit_delta"):return
+    from scipy.interpolate import BSpline
+    cfg=self.cfg;y=self.g.y;a=self.g.ix
+    r=1-y;mask=np.repeat(y>.5,len(a))
+    C=self.z
+    horizontal=not hasattr(self,"rim")
+    D=cfg["height"]*np.pi/2 if horizontal else cfg["scale"]
+    P=cfg["pole"]*np.pi/2 if horizontal else cfg["scale"]
+    cd=C*D
+    up=np.array([1.,0.,0.,0.,-15.,24.,-10.,0.,0.])
+    bp=np.array([0.,0.,-.5*P*P,0.,5*cd+3*P*P,-9*cd-4*P*P,4*cd+1.5*P*P,0.,0.])
+    poly=np.array([0.,0.,0.,0.,0.,1/6,-.5,.5,-1/6])
+    offset=[np.zeros(len(a)) for _ in range(3)]
+    if horizontal:
+        import r940_horizontally_convex_sections_with_the_exact_same_moving_oval_waist_and_one_intrinsic_chart as support
+        _,_,_,rho=support.oval(cfg,self.domain.body.time,a)
+        K=cfg["start_K"];l=np.pi/2
+        offset=[C*D**3*(K*K*rho[0]**2-K)-C*D*l*l+60*cd+12*P*P,
+            2*C*D**3*K*K*rho[0]*rho[1],
+            2*C*D**3*K*K*(rho[1]**2+rho[0]*rho[2])]
+        up-=120*poly
+    before_base=self.base.copy();before_unit=self.unit.copy()
+    for pos,(i,j) in enumerate([(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]):
+        sign=(-1.)**j
+        bv=np.repeat(sign*np.polynomial.polynomial.polyval(r,np.polynomial.polynomial.polyder(bp,j)),len(a))*(i==0)
+        bv+=np.outer(sign*np.polynomial.polynomial.polyval(r,np.polynomial.polynomial.polyder(poly,j)),offset[i]).ravel()
+        uv=np.repeat(sign*np.polynomial.polynomial.polyval(r,np.polynomial.polynomial.polyder(up,j)),len(a))*(i==0)
+        self.base[pos,mask]=bv[mask];self.unit[pos,mask]=uv[mask]
+    self.unit_delta=self.unit[0]-1
+    up[0]=0.
+    ud=np.repeat(np.polynomial.polynomial.polyval(r,up),len(a))
+    self.unit_delta[mask]=ud[mask]
+    self.pole_mask=mask
+    self.polar_base_difference=float(np.max(abs(self.base-before_base)))
+    self.polar_unit_difference=float(np.max(abs(self.unit-before_unit)))
+    b=self.spline
+    self.reverse_spline=BSpline(1-b.t[::-1],b.c[::-1],b.k)
+
+def stable_profile(self,A,coeff,delta):
+    r=delta/A;C=self.z;K=self.cfg["start_K"]
+    pole=self.K if hasattr(self,"K") else 0.
+    P=[10*C*C-K*A*A-12*A+3*pole*A*A,
+        -15*C*C+2*K*A*A+16*A-3*pole*A*A,
+        6*C*C-K*A*A-6*A+pole*A*A]
+    PA=[-2*K*A-12+6*pole*A,4*K*A+16-6*pole*A,-2*K*A-6+2*pole*A]
+    Z0=self.reverse_spline(r);Zr=self.reverse_spline(r,1);Zrr=self.reverse_spline(r,2)
+    s0=Z0@coeff;s1=Zr@coeff;s2=Zrr@coeff
+    W0=2*delta-pole*delta*delta+s0
+    W1=-2+2*pole*delta-s1/A
+    W2=-2*pole+s2/(A*A)
+    A0=-r*s1/A
+    A1=(s1+r*s2)/(A*A)
+    for j,p0,pa in zip([3,4,5],P,PA):
+        W0+=p0*r**j
+        W1-=j*p0/A*r**(j-1)
+        W2+=j*(j-1)*p0/(A*A)*r**(j-2)
+        A0+=(pa-j*p0/A)*r**j
+        A1-=(j*pa/A-j*j*p0/(A*A))*r**(j-1)
+    total0=A0+W1*self.unit_delta
+    total1=A1+W2*self.unit_delta
+    return W0,W1,W2,total0,total1,Z0,-Zr/A
+
 def fields(self,x):
+    stabilize_potential(self)
     cfg=self.cfg
     B,h,b=self.split(x)
     A=B[0]
-    jet=np.stack([O@b for O in self.ops])+self.base+A*self.unit
+    free_jet=np.stack([O@b for O in self.ops])
+    jet=free_jet+self.base+A*self.unit
     z,zx,zy,zxx,zxy,zyy=jet
+    delta=A-z
+    mask=self.pole_mask
+    delta[mask]=-(free_jet[0]+self.base[0]+A*self.unit_delta)[mask]
+    z[mask]=A-delta[mask]
     v=z/A
     X,U,V,Uu,Uv,Vv=self.g.jets(h)[0]
     E=proj(U,U);F=proj(U,V);G=proj(V,V)
@@ -24,9 +94,7 @@ def fields(self,x):
     D1=mul(ia,U)+mul(ib,V);D2=mul(ib,U)+mul(ic,V)
     q1=ia*zx+ib*zy;q2=ib*zx+ic*zy
     grad=mul(q1,U)+mul(q2,V);Q=proj(grad,grad)
-    W0=self.profile(A,B[1:],v)
-    W1=self.profile(A,B[1:],v,1)/A
-    W2=self.profile(A,B[1:],v,2)/(A*A)
+    W0,W1,W2,total0,total1,Z0,Z1=stable_profile(self,A,B[1:],delta)
     if np.min(W0)<=0:raise ValueError("profile")
     L=mul(ia,Uu)+mul(2*ib,Uv)+mul(ic,Vv)
     H11=zxx-proj(grad,Uu);H12=zxy-proj(grad,Uv);H22=zyy-proj(grad,Vv)
@@ -44,7 +112,7 @@ def evaluate(self,x,jac=False,info=False):
     cfg=self.cfg;n=self.n;k=self.k
     B=d["B"];h=d["h"];A=d["A"];v=d["v"]
     if A<=0:raise ValueError("positive cap area")
-    if not 0<v.min() or not v.max()<1 or not d["zy"].min()>0:
+    if not d["z"].min()>0 or not d["delta"].min()>0 or not d["zy"].min()>0:
         raise ValueError("potential coordinate")
     if info:
         raw=old_evaluate(self,x,info=True)
@@ -69,14 +137,8 @@ def evaluate(self,x,jac=False,info=False):
     rate=cfg["curl"]
     values.append(-rate*scale*R)
     if jac:
-        if hasattr(self,"profile_A"):
-            dW0=self.profile_A(A,v,0)-v*W1
-            dW1=self.profile_A(A,v,1)/A-W1/A-v*W2
-        else:
-            dW0=-4*cfg["start_K"]*A*p.cap.parent.piece(v,2)+2*p.cap.parent.piece(1-v,1)-v*W1
-            dW1=(-4*cfg["start_K"]*A*p.cap.parent.piece(v,2,1)-2*p.cap.parent.piece(1-v,1,1))/A-W1/A-v*W2
+        total0=d["total0"];total1=d["total1"]
         beta_f=(W2*W0-W1*W1)/(W0*W0)
-        beta_A=(dW1*W0-W1*dW0)/(W0*W0)
         raised11=ia*ia*d["H11"]+2*ia*ib*d["H12"]+ib*ib*d["H22"]
         raised12=ia*ib*d["H11"]+(ia*ic+ib*ib)*d["H12"]+ib*ic*d["H22"]
         raised22=ib*ib*d["H11"]+2*ib*ic*d["H12"]+ic*ic*d["H22"]
@@ -90,10 +152,11 @@ def evaluate(self,x,jac=False,info=False):
         coeff2=-dot2-2*beta*q2
         scalar=p.weighted(self.ops[0],coeff0)+p.weighted(self.ops[1],coeff1)+p.weighted(self.ops[2],coeff2)
         scalar+=p.weighted(self.ops[3],ia)+p.weighted(self.ops[4],2*ib)+p.weighted(self.ops[5],ic)
-        first=coeff0*self.unit[0]+coeff1*self.unit[1]+coeff2*self.unit[2]
-        first+=ia*self.unit[3]+2*ib*self.unit[4]+ic*self.unit[5]-Q*beta_A-R*dW0/W0
-        common=-(Q/W0)[:,None]*(self.spline(v,1)/A-beta[:,None]*self.spline(v))
-        common-=(R/W0)[:,None]*self.spline(v)
+        Qunit=2*q1*self.unit[1]+2*q2*self.unit[2]
+        Lapunit=ia*self.unit[3]+2*ib*self.unit[4]+ic*self.unit[5]-dot1*self.unit[1]-dot2*self.unit[2]
+        first=Lapunit-beta*Qunit-Q*(total1-beta*total0)/W0-R*total0/W0
+        common=-(Q/W0)[:,None]*(d["Z1"]-beta[:,None]*d["Z0"])
+        common-=(R/W0)[:,None]*d["Z0"]
         C=sp.hstack([sp.csr_matrix(first[:,None]),sp.csr_matrix(common),M,scalar],format="csr")
         matrices.append(p.weighted(C,-rate*scale))
     rate=cfg["norm"]
@@ -102,8 +165,8 @@ def evaluate(self,x,jac=False,info=False):
         M=self.g.assemble({1:mul(-2*q1/W0,grad),2:mul(-2*q2/W0,grad)},None,None)[:,self.ids]
         scalar=p.weighted(self.ops[1],2*q1/W0)+p.weighted(self.ops[2],2*q2/W0)
         scalar-=p.weighted(self.ops[0],Q*W1/(W0*W0))
-        first=(2*q1*self.unit[1]+2*q2*self.unit[2])/W0-Q*(dW0+W1*self.unit[0])/(W0*W0)
-        common=-(Q/(W0*W0))[:,None]*self.spline(v)
+        first=(2*q1*self.unit[1]+2*q2*self.unit[2])/W0-Q*total0/(W0*W0)
+        common=-(Q/(W0*W0))[:,None]*d["Z0"]
         matrices.append(rate*sp.hstack([sp.csr_matrix(first[:,None]),sp.csr_matrix(common),M,scalar],format="csr"))
         J=sp.vstack(matrices,format="csr");J.eliminate_zeros()
         return np.concatenate(values),J
@@ -120,7 +183,7 @@ def derivative_audit(o,x):
                 relative_norm=float(np.linalg.norm((fd-dv)[base+n:])/np.linalg.norm(dv[base+n:])),
                 full=float(np.linalg.norm(fd-dv)/np.linalg.norm(dv))))
         except ValueError as e:rows.append(dict(h=h,error=str(e)))
-    p.log("CURL_NORM_DERIVATIVE",rows=rows)
+    p.log("CURL_NORM_DERIVATIVE",rows=rows,polar_base_difference=o.polar_base_difference,polar_unit_difference=o.polar_unit_difference)
     good=[r for r in rows if "curl" in r]
     if not good or min(r["curl"] for r in good)>2.e-5 or min(r["relative_norm"] for r in good)>2.e-5:
         raise ValueError("actual curl derivative audit failed")
