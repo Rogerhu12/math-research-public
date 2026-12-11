@@ -409,3 +409,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.573.** [A one-branch Hecke transform and near-bounded mean square of the integral array](results/R57-573.md). 简单极点权的乘法 Fourier 变换恰为单支 Gaussian Hecke 中心值乘显式因子。用反圆分二次矩和单支四次矩的格点计数，得到全部高斯整数系数的平方和为 O(l^(1+ε))。
 
 - **R57.574.** [Size of the unique inverse differences at infinity](results/R57-574.md). 以全部复嵌入取均方，再对生成元平均，得到 l^(1+o(1))。用固定至多四重的 Heisenberg 商和 Green–Tao 单参数定理，对任意 ε>0，除 O(l^ε) 个生成元，两行原像的无穷处对数高度均与 log l 同阶。
+
+- **R57.575.** [No bounded-degree algebraic description, including for exceptional generators](results/R57-575.md). 任意生成元的迹零差分解，即使允许随 l 改变系数，也不能在有界次数数域上同相应扭点满足次数一致有界的代数关系。用两平移的消元和度量范数的复化排除，含所有例外生成元。
