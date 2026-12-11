@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-linear-height-over-conductor-gain-from-binary-vanishing-alone**](results/R2119-a-linear-height-over-conductor-gain-from-binary-vanishing-alone.md) 已证明。只要两条 Legendre 类全零，原曲线适当二次扭与 Cartan 扭的对数导子、Cartan 判别式对数都为 O(H/p)。任意 m 的两扭分点合成域的对数根判别式为 O(H/p+log(2m))。两类椭圆接触中非整除部分的全深度也受 H/p 控制。
+
 - [**R2119-an-integral-multiplicity-bound-at-the-two-prime-companion-weight**](results/R2119-an-integral-multiplicity-bound-at-the-two-prime-companion-weight.md) 已证明。两枚非 Wieferich 辅助素数均非 ±1 模 p 时，权 p−1、剩余迹 1+ℓ⁻¹ 的两素数层尖点代数若非零就是全分歧离散赋值环。由此任一特征零重数一的稳定整格都只有一维同时剩余特征空间。权二对应的 1+ℓ 尖点系统不存在。
 
 - [**R2119-a-dual-rational-cusp-pair-on-the-strictly-new-quotient-at-every-split-pole**](results/R2119-a-dual-rational-cusp-pair-on-the-strictly-new-quotient-at-every-split-pole.md) 已证明。每个正号分母素数 q 的额外尖点层在去旧商及其对偶上给两个确切有理 p 阶点。两者配对为 [q] 的非零倍，原点上的整个检测也由同一对偶点给出。高阶自配对在 p 处恰有 p² 阶。
