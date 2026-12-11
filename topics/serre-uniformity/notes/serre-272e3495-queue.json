@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-exact-rational-thirds-of-the-two-actual-cubic-hecke-traces",
+  "summary": "B2 且 3∥p+1 时，两条真实三次特征迹在指定有理 Mordell 曲线上均为 6 倍点。各自唯一的三进形式群三分之一点为有理偶点，并精确相加等于原细块。这给同一个原轨道实现的两条对角三次及确定的下降类乘积。",
+  "gap": "尚须用全局条件排除这两条三次覆盖的同时实际有理点。局部可解、辅助正秩及各自下降非零均不足以排除原 B2 曲线，高三幂与其他全局分支也仍在。",
+  "more": "继续分析两条实际三分之一点的三下降饱和性和全局配对，同时推进共同新形式商上的整点限制。",
+  "msg": "prove exact rational thirds and simultaneous cubic covers of the actual B2 Hecke traces"
+ }
+]
