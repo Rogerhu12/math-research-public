@@ -109,6 +109,7 @@ def loss(U,cfg,grid,level,Jac=None):
             if i!=j:diag[g,h]+=B.T
     return float(power),diag,rhs
 
+disk.node=disk.node.replace("data.push(...Y)","for(let y of Y)data.push(y)")
 disk.loss=loss
 disk.free_functions=free_functions
 if __name__=='__main__':disk.main()
