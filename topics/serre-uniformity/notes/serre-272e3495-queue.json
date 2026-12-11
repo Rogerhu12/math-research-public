@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-exact-rank-and-saturation-for-all-exceptional-prime-vertices-at-a-fixed-distance",
+  "summary": "在 p 处二次扭后良好时，所有实际 p^m 同源顶点、全部 p 标记和 r^(l−1)≥p^10 的末边空间同时达到特征零秩上界。固定 m 的整个生成格 p 饱和，每个 W_l 重数恰为 (p+1)φ(p^m)。不同 m 的有理秩可相加。",
+  "gap": "这说明原点确能在增长的域上产生所有预期分量。末层零迹仍妨碍回到原始层。尚须处理 p 处真正加性约化及从这些格导出全局矛盾。",
+  "more": "检验各层最高次差分能否在固定底域同时下降，结合此前射线类群限制研究层间的必然关系。",
+  "msg": "attain the full marking rank with saturated points at each exceptional prime distance"
+ }
+]
