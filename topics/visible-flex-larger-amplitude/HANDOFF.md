@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: bb3e50453a2dc5555a8b9c73908538bb276492ef
+Latest README comparison: 0a299a1c286ce1ce9e0295538f32ad30f30034bb
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -47,3 +47,5 @@ Latest README comparison: bb3e50453a2dc5555a8b9c73908538bb276492ef
 [R2155](results/R2155-the-full-time-tangent-rank-and-focal-test-on-the-fine-physical-sphere.md) The entire fine movie is embedded. Its reach truncated at .3308 equals its truncated focal radius, with no separate critical pair to test.
 
 [R2159](results/R2159-chartwise-coercivity-and-an-embedding-budget-for-refinements-of-the-fixed-fine-sphere.md) All-time singular values exceed .22777 on the shoulder and .86250 on the disk, and a further C1 perturbation within explicit bounds retains embedding and the focal test.
+
+[R2209](results/R2209-numerical-whole-time-principal-curvature-envelopes-on-the-pinned-redesign.md) The pinned R2142 movie has whole-time curvature estimates 3.0086700, 2.9001095, 3.0101458 on one fixed 25,956-label spatial grid. The analytic time interpolation includes the two true binary-node barycentric denominators.

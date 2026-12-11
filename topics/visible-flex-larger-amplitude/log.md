@@ -257,3 +257,5 @@
 2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2155. Use the fixed R2151 bases to enclose the tangent perturbation on both charts. The support and immersion margins hold continuously. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2159. Separate the shoulder and disk coercivity bounds and derive the remaining embedding margin for more physical corrections. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:57 UTC Astra-larger-6b811939-20261207 R2209. The fixed R2138 initial form and 97-node refined physical movie admit a simple rational whole-time curvature bound at each material label. Apply it numerically across three full time slabs, using the same fixed spectral matrices in all jobs. Continue the whole metric and tube checks on the current physical inputs.

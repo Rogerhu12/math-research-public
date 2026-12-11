@@ -1,0 +1,17 @@
+# R2209. Whole-time curvature estimates at fixed material labels of the pinned redesign
+
+On the reconstructed R2142 motion, a rational-in-time curvature estimate gives the following numerical upper values on the common spatial grid of 151 shoulder radii, 101 disk radii and 103 quadrant angles. The table covers the full time continuum in its analytic interpolation formula. The bulk geometry and cosine transforms in its numerical evaluation use binary64. A verified continuous-space bound requires additional work.
+
+| Time slab | Relative metric envelope | Absolute curvature envelope | Label realizing the latter |
+|---|---:|---:|---|
+| $[0,1/4]$ | $2.614809\times10^{-9}$ | 3.008669994 | shoulder $x=.8000000000$, $q=\pi/2$ |
+| $[1/4,3/4]$ | $1.430689\times10^{-9}$ | 2.900109461 | disk normalized radius $.9801468428$, $q=1.0933974432$ |
+| $[3/4,1]$ | $1.103453\times10^{-9}$ | 3.010145752 | shoulder $x=.8885837133$, $q=0$ |
+
+The displayed per-slab maxima of the metric and curvature may occur at different labels. All jobs use the archived initial, old moving and fine spectral matrices of the exact R2151 interpretation. Reconstruct the shoulder coefficient correction by high-precision arithmetic on the six endpoint jets and convert the resulting low Chebyshev terms for evaluation. The initial form is consequently reconstructed before whitening any later position.
+
+At one label, let $W$ whiten its actual initial tangent rows, let $T=W\,dF_t$, and let $B_{ij}$ be the flat-chart Hessian in the same whitened tangent coordinates. The disk uses the regular flat polar frame and its pole limits. Form $J_{ij}=(T_1\times T_2)\cdot B_{ij}$ and $E=TT^T-I$. If $\|E\|\le\varepsilon<1$, then $|T_1\times T_2|\ge 1-\varepsilon$ and the squared length of every initially unit direction is at least $1-\varepsilon$. The curvature bound is therefore $\|J\|/(1-\varepsilon)^2$.
+
+Use the true two barycentric denominators for the recorded binary nodes and endpoint-halved weights, normalized to one at zero. Their product with the original degree-25 Bernstein denominator has degree at most 137; denote it by $d(t)$. The homogeneous matrices $d^2E$ and $d^3J$ have degrees at most 274 and 411, respectively. Reconstruct the homogeneous matrices and their positive denominator powers in the cosine variable of each original time slab. For a matrix cosine series $P(\theta)=\sum A_k\cos(k\theta)$, linear interpolation on intervals of width $h$ incurs spectral error at most $h^2\sum k^2\|A_k\|/8$. The scalar denominator has the same estimate with absolute values. The ratio is bounded by the largest nodal ratio with the numerator remainder added and the denominator remainder subtracted. Use degree 411 and 1,644 oversampling intervals for both matrix fields. This supplies the continuum time inequality before the binary64 evaluation. The separate rational axis certificate in R2213 and the full waist certificate in R2217 use directed or exact arithmetic.
+
+[Run 48873029161](https://github.com/Rogerhu12/math-research-public/actions/runs/48873029161). Restore [both source fragments](../notes/r2209-184.json). The ordered basis digest is `3d4125773d6d8ce92c58809c041351878c0237f6e37af302093acb9c85d4a616`. The fine position input is `49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4`. Jobs 150294296941, 150294296734 and 150294296310 produced artifacts 16567468266, 16569345154 and 16569020370 in slab order. The three basis-hash JSON files have identical SHA-256 `318c60f5e95ab751ab32063f44ed7f11da316e021e480513dac798be7ba8c8a1`.
