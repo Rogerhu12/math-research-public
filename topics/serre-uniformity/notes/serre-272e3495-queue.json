@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances",
+  "summary": "固定一个非裂正规化子素数，所有非纯量范数 −1 粘合在 K 上是同一个无极化曲面。几何主极化恰 (p−(−1/p))/4 类，粗模点全有理而无一能在实数上实现。显式构造 (p−1)/2 个不同有理形式并算出它们之间的全部有理同源及有理极化度。",
+  "gap": "几何主极化个数无界并不违背已知无条件结果。缺少适用于同一无极化曲面所有这些极化的一致性约束。",
+  "more": "研究这些曲面的 Humbert 交数、最小判别式和实际约化。",
+  "msg": "classify every principal polarization on one gluing surface and its rational isogeny distances"
+ }
+]
