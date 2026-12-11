@@ -206,3 +206,26 @@ At fixed core resolution, the 2,562-vertex values of \(\lambda_2 A\) were 28.924
 The full shape derivatives of the stiffness, mass and area matrices, and the signed polyhedral Schläfli derivative for total mean curvature, gave radial directions supported away from all ten protected directions and the saddle center. Two linear equality rows preserve the individual area and mean curvature to first order in the shape step. Actual recomputation reduced the six-mode peak logarithmic discrepancies from .04873106 to .04757927 at the half phase and from .09386740 to .09370806 at the terminal phase. The derivative errors in the two independent central differences were below \(1.26\,10^{-11}\). The actual finite changes in area at the full steps were .0018001 and .0021846. Neither the first-order moment equations nor these discrete spectra establish a common metric.
 
 [Four refinements and both accepted spatial shape directions](https://github.com/Rogerhu12/math-research-public/actions/runs/48738659243/artifacts/16497704809), archive SHA-256 00bd97495bbf614581a8ced57cc4bf08c4a29b608a9da53432bf39e21041175a.
+
+
+### Directed marked and unmarked bounds for the literal finite nonconvex endpoints
+
+Use the binary coefficients from the three-section saddle construction, including the actual stored center of each radial chart. At the initial endpoint that center is approximately \((.9745644302,0,1.2068070141)\), which differs from the center \((.67,0,.91)\) of the containing ball. The terminal physical controls are \(s=.77247111214034958\ldots\) and \(R=1.33422546976180500\ldots\). This endpoint calculation uses those controls themselves.
+
+For each compact perturbation cap \(c,d\) and each true marked unit ray \(v\), an interval evaluation of \(\cos d-c\cdot v\) gives lower bounds .02204078 and .02932335 at the two endpoints. The positive-part tapers therefore vanish in a neighborhood of every marked ray. The cloud and sphere inequalities for all actual marked positions were verified independently at both ends. For the quadratic coefficient, project its symmetric part onto \(\hat c^\perp\) and bound the two eigenvalues by its trace and squared trace. A literal stored center need not have norm exactly one. With \(\eta=|\|c\|-1|/(1-\cos d)\), the taper is at most \([1+\eta-x]_+^4\), \(x=(1-p\cdot\hat c)/(1-\cos d)\). Thus the tangential quadratic contribution is at most
+\[
+ \frac{256}{3125}(1-\cos d)(1+\eta)^5
+ \,\|\Pi A\Pi\|,\qquad \Pi=I-\hat c\hat c^\top .
+\]
+The omitted normal terms contribute at most \(2\|A\hat c\|(1+\eta)^4\). The full radial displacement bounds are .029301299160 and .107677261940. Every resulting endpoint is still a positive-radius embedded closed sphere: the centered ball of radius \(R\) belongs to its convex parallel parent, and both displacement bounds are strictly smaller than their respective \(R\).
+
+The same raw axial witnesses separated by 9.441 give two points in the terminal parent solid at separation at least \(9.441s+2R\). Changing its radial function by at most \(a_1\) changes every supporting width by at most \(2a_1\). With \(a_0\) the corresponding initial cost, directed arithmetic gives
+\[
+ D_0<9.698602599,\qquad D_1>9.745996185,\qquad
+ \delta_E>.02369679352 .
+\]
+The two endpoint weighted Procrustes evaluations at the true hard marks give bounds \(3.14266184648\) and \(3.02231964484\), both greater than \(.3D_0\). These inequalities are independent of the positive-flow numerical angle interpolation on the free shell. They apply to the two specified perturbed endpoints. The common metric and the continuous tube through a connecting family are still to be supplied.
+
+For future finite changes it suffices to protect the *two physical radial directions* through the known points of the terminal solid. Their outward extreme points along those rays have opposite signed axial components. An inward cost \(a\) already paid for each such extremum remains valid under any subsequent radial perturbation which vanishes on the two rays. In particular a large inward move elsewhere need not consume additional terminal axial-width budget.
+
+[Directed endpoint position, angular clearance and all displacement bounds](https://github.com/Rogerhu12/math-research-public/actions/runs/48739622621/artifacts/16497958070), archive SHA-256 fc4ceb72d49b1912c629441e915ed48edad6b59096b07b66b6505d0d51093582.

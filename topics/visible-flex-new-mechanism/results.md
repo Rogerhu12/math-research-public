@@ -476,3 +476,5 @@
 - [正向的全局材图和同材点上的有限物理鞍](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#an-orientation-preserving-clock-and-a-common-physical-saddle)。三相十标实导相合，独立58方向的材Jac均正。实改三张世界使同址K=−.023，九步后有限谱15.07629；174个独守卫焦过。新物的连续法管和全局共同g仍待证。
 
 - [新非凸球的无标整闭谱与空间修正](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#closed-surface-eigenvalues-of-the-finite-physical-deformations)。10,242点离散全闭面上第二特征值乘面积初28.8972、末31.7411。两真物步保两积分一阶，六模峰.0938674→.0937081；连续谱及全局同g仍缺。
+
+- [字面非凸初末物的两签与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#directed-marked-and-unmarked-bounds-for-the-literal-finite-nonconvex-endpoints)。重新做端点全角区间：D₀<9.698602599、D₁>9.745996185、δE>.02369679352，两号>3.14266184648/3.02231964484。末端仅两真射线即可保护宽度，后续补域另价全时管与度量。
