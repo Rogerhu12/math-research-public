@@ -118,7 +118,7 @@ jobs:
                       Kbar=np.zeros((len(self.y),3*self.nq,2*P*nt))
                       Hloc=np.zeros((len(self.y),2*P,nt,2*P,nt))
                       Jlocal=[]
-                  def add(J,res):
+                  def accumulate(J,res):
                       nonlocal hs,rhs
                       hs+=J.T@J;rhs+=J.T@res
                   E,F,G=R.g1,R.g2,R.g3
@@ -140,7 +140,7 @@ jobs:
                       fields.append(residual)
                       chord,Jc=R.length(a)
                       penalties.append(np.array([chord]))
-                      if jac:add(lift(csr_matrix(Jc[None]),W[ti]),np.array([chord]))
+                      if jac:accumulate(lift(csr_matrix(Jc[None]),W[ti]),np.array([chord]))
                       ac=curv>3.08;asp=support<.003;ar=rad>self.radius
                       pm=np.stack([self.kscale*np.maximum(curv-3.08,0),
                                    self.sscale*np.minimum(support-.003,0),
@@ -204,7 +204,7 @@ jobs:
                       ix=add!=0
                       JP+=csr_matrix((add[ix],(rr[ix],cc[ix])),shape=JP.shape)
                       active=np.flatnonzero(pm)
-                      if len(active):add(lift(JP[active],W[ti]),pm[active])
+                      if len(active):accumulate(lift(JP[active],W[ti]),pm[active])
                   fields=np.array(fields)
                   mean=fields.mean(0)
                   eq=(fields-mean).ravel()
