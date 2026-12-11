@@ -75,3 +75,5 @@
 - [R1887](results/R1887-both-genuine-ports-and-all-three-gram-rows-on-the-full-raised-saddle-shoulder.md) fits all three Gram rows, both real ports and the complete ordered normal-chord cloud on the raised $6.05$ movie. All four original two-level words returned with substantial metric and geometry defects.
 
 - [R1891](results/R1891-the-complete-four-turn-belt-including-its-rim-normal-cones-has-reach-at-least-one.md) proves closed-set reach at least one for the full moving flat belt, including rim conormals, and for the complete raised hard union. All material hard-pair short-chord tests hold through time.
+
+- [R1841](results/R1841-the-raised-six-point-zero-five-saddle-input-requires-support-below-point-nine-about-every-centre.md) proves that the R1879 raised input at height 6.05 forces support below .9 about every centre whenever the normalized reach requirement is met, by simultaneously testing four actual hard-ball pairs at segment fraction .45.
