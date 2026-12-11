@@ -74,11 +74,12 @@ def post_bounds(coefficients):
 class Material:
     inverse = base.Coordinates.inverse
 
-    def __init__(self, raw, coefficients):
+    def __init__(self, raw, coefficients, method=postmap):
         self.raw, self.coefficients, self.anchor = raw, coefficients, raw.anchor
+        self.method = method
 
     def jets(self, n):
-        return postmap(*self.raw.jets(n), self.coefficients)
+        return self.method(*self.raw.jets(n), self.coefficients)
 
 
 def main():
@@ -91,10 +92,22 @@ def main():
     bal = read('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
     arc = read('all-time-parametrizations-and-new-physical-mark-witnesses.npz')
     tensor = read('global-spin-two-tensor-and-its-complete-independent-clock-prices.npz')
+    global_update=cfg.get('start_from_actual_postmap',False)
+    if global_update:
+        import r940_compose_an_exact_projective_boost_and_five_area_preserving_latitude_twists_for_the_spherical_material_graph as global_layer
+        print('EXACT SPHERICAL LAYER DIFFERENCE AND INVERSE',global_layer.check(),flush=True)
+        before=read('new-quartic-world-and-positive-postmap-on-the-joined-hersch-sphere.npz')
+        historical=before['layers'] if 'layers' in before else before['material'][None]
+        kinds=before['layer_kinds'] if 'layer_kinds' in before else np.array([0])
+        assert np.array_equal(arc['axes'],before['axes']) and np.array_equal(arc['raw'],before['raw'])
+        new_method=global_layer.flow
+    else:
+        historical=np.zeros((0,4,16));kinds=np.zeros(0,dtype=int);new_method=postmap
     axes = arc['axes']
     P = np.zeros((5,49)); P[:3] = arc['physical']
     C = np.zeros((4,16))
     beta = tensor['beta'].copy(); anis = tensor['anisotropy'].copy()
+    if global_update:P=before['physical'].copy();beta=before['beta'].copy();anis=before['anisotropy'].copy()
     raw, boost = arc['raw'], arc['boost']
     rot = Rotation.from_quat(arc['quaternions'])
     level = int(np.sqrt(len(raw[0])))-1
@@ -106,6 +119,8 @@ def main():
         ch.L, ch.anchor = level, anchors
         ch.c=(1-s)*raw[j]+s*raw[j+1]; ch.a=(1-s)*boost[j]+s*boost[j+1]
         ch.phase=(rot[j]*Rotation.from_rotvec(s*(rot[j].inv()*rot[j+1]).as_rotvec())).as_matrix()
+        for old_kind,old_coeff in zip(kinds,historical):
+            ch=Material(ch,clock(t)[1:]@old_coeff,postmap if old_kind==0 else global_layer.flow)
         return ch
     model=joint.Model(6)
     model.centers=list(np.split(axes,np.cumsum([2*l+1 for l in range(6)])))
@@ -115,18 +130,36 @@ def main():
     def section(c):
         return free.prev.Section(model,c,float(bal['offset']),tab,qw,donor,[mr,mr*mr-4*np.pi*ar])
     times=np.linspace(0,1,cfg['times'])
-    mat=np.array([clock(t) for t in times]); charts=[basechart(t) for t in times]
     rays=joint.sphere(cfg['work'])[0]@Rotation.from_rotvec([-.067,.034,.027]).as_matrix()
+    if cfg.get('exchange_clocks',0):
+        scan=joint.sphere(4)[0]@Rotation.from_rotvec([.023,.079,-.045]).as_matrix()
+        extra=[]; worst=[]
+        for t in np.linspace(0,1,65):
+            data=spin.section_data(section(clock(t)@P),basechart(t),scan,density)
+            val=spin.section_prices(data,beta,anis)
+            worst.append((np.max(abs(val)),t))
+            for j in range(2):
+                extra.extend([np.argmin(val[:,j]),np.argmax(val[:,j])])
+        selected=[]
+        for _,t in sorted(worst,reverse=True):
+            if min(abs(t-z) for z in list(times)+selected) >= 1/64-1e-10:
+                selected.append(t)
+            if len(selected)>=cfg['exchange_clocks']:break
+        times=np.unique(np.r_[times,selected])
+        rays=np.vstack((rays,scan[np.unique(extra)]))
+        print('ADDED REAL WORST CLOCKS AND ANGULAR ADDRESSES',selected,len(np.unique(extra)),flush=True)
+    mat=np.array([clock(t) for t in times]); charts=[basechart(t) for t in times]
     geomr=joint.sphere(4)[0]@Rotation.from_rotvec([.031,-.027,.049]).as_matrix()
     rawgeom=free.first.last.RawGeometry(axes,geomr)
     frame=core.frames(rays); coords=[ch.jets(rays) for ch in charts]
-    marks=arc['rays']; terminal=arc['terminal'].copy(); weights=arc['weights']
+    initial_state=before if global_update else arc
+    marks=initial_state['rays']; terminal=initial_state['terminal'].copy(); weights=initial_state['weights']
     target=charts[0].jets(marks)[0]; D=joined.parent.prev.movie.Diameter(model,joint.sphere(3)[0])
     guards=[core.ContactBank(axes) for _ in times]
     def local(world,sites,fr):
         return fr.transpose(0,2,1)@core.physical(world,sites)[0]@fr
     def metric(world,c,bs,an,source,sites,fr,deriv=False):
-        n,J,*loads=postmap(*source,c,derivatives=deriv)
+        n,J,*loads=new_method(*source,c,derivatives=deriv)
         H,hp,hq=smooth.basis(n,density)
         G=local(world,sites,fr)
         E,pack=spin.spectrum(n,J,G,H@bs,an)
@@ -150,7 +183,7 @@ def main():
         nonlocal terminal
         if separate:D.exchange(ws[0])
         diam=float(np.max(D.values(ws[0])))
-        ch=Material(charts[-1],C[0])
+        ch=Material(charts[-1],C[0],new_method)
         dest,err=ch.inverse(target,terminal)
         if not np.isfinite(err) or err>2e-8:raise ArithmeticError('terminal inverse '+str(err))
         X=core.physical(ws[0],marks)[1];Y=core.physical(ws[-1],dest)[1]
@@ -166,7 +199,7 @@ def main():
         return np.asarray(rows)
     counts=cfg['shape_columns']; cuts=np.cumsum([0,*counts])
     nP=cuts[-1];nC=nP+64;nRef=nC+len(beta)+10
-    nD=nRef; slack=nD+1; nx=slack+1
+    nD=nRef; slack=nD+1; geomslack=slack+1; nx=geomslack+1 if global_update else slack+1
     states=[];tries=[];h=3e-6
     def local_shapes(c):
         result=[]
@@ -195,7 +228,7 @@ def main():
     for step in range(cfg['steps']+1):
         price,peak,viol,diam,amp,dest,ws,E=scores(P,C,beta,anis,True)
         terminal=dest.copy()
-        a,b=post_bounds(C)
+        a,b=(global_layer.bounds(C) if global_update else post_bounds(C))
         independent=audit(P,C,beta,anis) if step==0 or step==cfg['steps'] else None
         if independent is not None:old_audit=independent
         row=[step,price,peak,viol,diam,*amp,a,b]
@@ -204,7 +237,8 @@ def main():
         if independent is not None:print('INDEPENDENT CLOCK AND MATERIAL SPECTRAL EXTREMA',independent[:,1].min(),independent[:,2].max(),flush=True)
         def save(audit_rows):
             np.savez_compressed(out/'new-quartic-world-and-positive-postmap-on-the-joined-hersch-sphere.npz',
-                                physical=P,material=C,beta=beta,anisotropy=anis,raw=raw,boost=boost,
+                                physical=P,material=C,layers=np.concatenate((historical,C[None])),
+                                layer_kinds=np.r_[kinds,int(global_update)],beta=beta,anisotropy=anis,raw=raw,boost=boost,
                                 quaternions=arc['quaternions'],axes=axes,rays=marks,terminal=terminal,
                                 weights=weights,history=states,tries=tries,metrics=E,audit=audit_rows,
                                 derivative_check=fdcheck)
@@ -250,7 +284,10 @@ def main():
                 fj=shape_columns(probe,lambda obj:g.fields(bank,obj,need))
                 A=assembly(w,fj,None,None)
                 A[:,:,nD]=.1*(g.fields(bank,sc,need+.00005)-f0)/.00005
-                add(-A.reshape(-1,nx),f0.ravel()+viol)
+                if global_update:
+                    G=-A.reshape(-1,nx);G[:,geomslack]=-1
+                    add(G,f0.ravel())
+                else:add(-A.reshape(-1,nx),f0.ravel()+viol)
         oldD=D.values(ws[0])
         dD=shape_columns(changes[0][:counts[0]],D.values)
         A=np.zeros((len(oldD),nx));A[:,:counts[0]]=dD;A[:,nD]=-1
@@ -259,7 +296,7 @@ def main():
         dX=shape_columns(changes[0][:counts[0]],lambda x:core.physical(x,marks)[1])
         dY=shape_columns(changes[1][:counts[1]],lambda x:core.physical(x,terminal)[1])
         fr=core.frames(terminal)
-        y,J,dz,_=postmap(*charts[-1].jets(terminal),C[0],derivatives=True)
+        y,J,dz,_=new_method(*charts[-1].jets(terminal),C[0],derivatives=True)
         dSpace=np.stack([(core.physical(ws[-1],core.normalize(terminal+h*fr[:,:,k]))[1]
                           -core.physical(ws[-1],core.normalize(terminal-h*fr[:,:,k]))[1])/(2*h)
                          for k in (0,1)],axis=-1)
@@ -278,6 +315,8 @@ def main():
                 +[(-cfg['chart_step'],cfg['chart_step'])]*64
                 +[(-.1,.1)]*(len(beta)+10)+[(None,None),(0,None)])
         objective=np.zeros(nx);objective[slack]=1
+        if global_update:
+            objective[geomslack]=cfg['geometry_weight'];bounds.append((0,None))
         res=linprog(objective,A_ub=csr_matrix(np.vstack(rows)),b_ub=rhs,bounds=bounds,method='highs')
         if not res.success:
             print('FINITE MODEL STATUS',res.status,res.message,flush=True)
@@ -288,8 +327,8 @@ def main():
             for j,k in enumerate(counts):
                 newP[j,1:1+k]+=move[cuts[j]:cuts[j+1]]
             newC=C+move[nP:nC].reshape(4,16)
-            av,bv=post_bounds(newC)
-            if bv*np.sqrt(1+av*av)>.92:continue
+            av,bv=(global_layer.bounds(newC) if global_update else post_bounds(newC))
+            if not global_update and bv*np.sqrt(1+av*av)>.92:continue
             newB=beta+move[nC:nRef-10];newQ=anis+move[nRef-10:nRef]
             try:trial=scores(newP,newC,newB,newQ,False)
             except (ArithmeticError,np.linalg.LinAlgError):continue
@@ -304,6 +343,12 @@ def main():
             break
     final=audit(P,C,beta,anis)
     print('FINAL INDEPENDENT LOG STRAIN',final[:,1].min(),final[:,2].max(),flush=True)
+    rf=free.first.last.RawGeometry(axes,geomr)
+    radius=[]
+    for t in np.linspace(0,1,cfg['audit_times']):
+        radius.append([t,float(np.min(rf.budget(section(clock(t)@P))))])
+    print('ACTUAL NORMAL RADIUS ON THE INDEPENDENT SPACETIME GRID',min(radius,key=lambda row:row[1]),flush=True)
+    np.savez_compressed(out/'independent-normal-radius-by-clock.npz',table=radius)
     save(final)
 
 
