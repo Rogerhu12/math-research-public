@@ -96,7 +96,6 @@ class Grid:
         return np.log(np.maximum(1e-30,eig)),jac,r,(u,x,G,T,V,a,b,ua,ub)
 
     def design(self,c,sc,shapes,weights,with_map=True):
-        if warm:gb.separate(sc,r0)
         spec,det,r,pack=self.evaluate(c,sc);u,x,G,T,V,a,b,ua,ub=pack
         n=len(u);k=len(c);K=len(shapes);N=K+(3*k if with_map else 0)
         eig=np.exp(spec);S=np.zeros((n,2,N));Y=np.zeros((n,3,N));uv=T@V
@@ -161,6 +160,7 @@ def main():
     history=[];physical_rows=[];maps=[];tries=[];audit=[];checked=False
     score=lambda peak,mg,rad:peak+14*max(0,limit-min(mg))+65*max(0,r0-min(rad))
     for it in range(cfg['steps']+1):
+        if warm:gb.separate(sc,r0)
         spec,det,r,pack=wsgrid.evaluate(c,sc);weights=[free.weights(wsgrid.x,pack[1],s,90) for s in (1,-1)]
         mags=[smooth_motion(wsgrid.x,pack[1],wt,s)[0] for wt,s in zip(weights,(1,-1))];rb=gb.budget(sc)
         E,df,rf,post=fine.evaluate(c,sc);wf=[free.weights(fine.x,post[1],s,70) for s in (1,-1)]
