@@ -224,7 +224,9 @@ jobs:
                       r.append(base[-1]+B.lin(ww,uu)+F.packed(uu)/1.e9)
                   audited=[F.all_size(r[2])];alpha_list=[];limits=[];coarse_list=[];angle_list=[]
                   check=[max(F.all_size(r[0]),F.all_size(r[1]))];shapes=[np.zeros_like(W[2])]
-                  E=frame(W[1]);Tproj=fproject(x[1],E,c);third=fthird(c)
+                  unit_frame=frame(W[1]);Tproj=fproject(x[1],unit_frame,c);third=fthird(c)
+                  certified_base=380.+489.*min(1.,max(0.,float(np.sum(four))))
+                  capacity=(997.9-certified_base)/(1.+certified_base/1.e9)
                   for h,fraction in LEVELS:
                       n,A=B.operators(x[0],W[0],h)
                       m,V=B.operators(x[1],W[1],h);assert m==n
@@ -245,14 +247,14 @@ jobs:
                       deriv=2*3.023*(2*dp+dp*dp/1.e9)+2*(1.+dp/1.e9)*hp
                       local=relative_net(W[1],fourier[1]+delta[1])
                       coarse=local+ell*deriv
-                      Tproj+=cubproject(x[1],E,coef,n,h);third+=cubthird(coef,n,h)
+                      Tproj+=cubproject(x[1],unit_frame,coef,n,h);third+=cubthird(coef,n,h)
                       theta=tangential_norm(Tproj)
                       angle=local+ell*(2*3.023*(2*dp+dp*dp/1.e9)+2*(theta+dp*hp/1.e9))
                       angle+=ell**2*(third+3*3.023*hp)
                       g1=min(coarse,angle)
                       coarse_list.append(coarse);angle_list.append(angle)
                       mix=(spent[1]-start[1])**2/1.e9
-                      alpha=(128.-g0)/max(128.-g0,g1+mix-g0)
+                      alpha=(capacity-g0)/max(capacity-g0,g1+mix-g0)
                       assert 0.<alpha<=1.+1.e-12
                       true=fourier[2]+alpha*delta[2]
                       score=F.all_size(base[2]+B.lin(W[2],true)+F.packed(true)/1.e9)
