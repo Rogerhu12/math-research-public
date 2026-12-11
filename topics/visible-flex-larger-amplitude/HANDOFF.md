@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: cc1d4ab7354af780297616c4cde6a86473343975
+Latest README comparison: abd25e3c80d62f2be356f2621f1bb3045539e5ea
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a4d80203203398f46efcb09462c927fcf72924cb/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -23,3 +23,5 @@ Latest README comparison: cc1d4ab7354af780297616c4cde6a86473343975
 [R1991](results/R1991-a-scalar-curvature-test-by-material-spin-transport-on-the-elliptical-shoulder.md) reduces the true elliptical shoulder to one transported curvature equation and records both physical tests.
 
 [R1977](results/R1977-one-developed-end-already-prevents-every-thick-completion-of-the-exchanged-arms.md) One flat end rectangle and two exchanged arm arcs rule out every uniformly thick second filling even in the limit of vanishing intrinsic distortion. A null-slice proof derives the crossing straight lines directly at limiting regularity.
+
+[R2050](results/R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md) Full operator error at most 260 ppm everywhere on the thick large-motion R2046 sphere. The same motion excludes one ppm for every fixed metric.

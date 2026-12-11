@@ -327,3 +327,5 @@
 - [R1991](results/R1991-a-scalar-curvature-test-by-material-spin-transport-on-the-elliptical-shoulder.md) reduces the true elliptical shoulder to one transported curvature equation and records both physical tests.
 
 - [R1977](results/R1977-one-developed-end-already-prevents-every-thick-completion-of-the-exchanged-arms.md) One flat end rectangle and two exchanged arm arcs rule out every uniformly thick second filling even in the limit of vanishing intrinsic distortion. A null-slice proof derives the crossing straight lines directly at limiting regularity.
+
+- [R2050](results/R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md) Full operator error at most 260 ppm everywhere on the thick large-motion R2046 sphere. The same motion excludes one ppm for every fixed metric.
