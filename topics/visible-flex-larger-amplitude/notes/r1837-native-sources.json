@@ -1,0 +1,28 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "543bb5e3959df8649f0d356f699404d63cac7799",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "220f9c52d95f701ad6c98914af173ea41ac18560",
+    "files": [
+      {
+        "name": "restore_clock_inputs.py",
+        "terminator": "ASTRA_RESTORE",
+        "bytes": 1217,
+        "git_sha": "bdea2ae4ee2bfa4d127d537413267f32be5a9f0a"
+      },
+      {
+        "name": "latitude_clock_jets.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 5154,
+        "git_sha": "5641ebb9e60a4871bedf698e7e0c4676a8ff110c"
+      },
+      {
+        "name": "clock_native.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 3205,
+        "git_sha": "506dcefc627346d56a5c545c4fcc8714ada69712"
+      }
+    ]
+  }
+}

@@ -77,3 +77,5 @@
 - [R1891](results/R1891-the-complete-four-turn-belt-including-its-rim-normal-cones-has-reach-at-least-one.md) proves closed-set reach at least one for the full moving flat belt, including rim conormals, and for the complete raised hard union. All material hard-pair short-chord tests hold through time.
 
 - [R1841](results/R1841-the-raised-six-point-zero-five-saddle-input-requires-support-below-point-nine-about-every-centre.md) proves that the R1879 raised input at height 6.05 forces support below .9 about every centre whenever the normalized reach requirement is met, by simultaneously testing four actual hard-ball pairs at segment fraction .45.
+
+- [R1837](results/R1837-the-moving-periodic-latitude-clock-has-a-complete-analytic-two-jet-on-the-same-reference-surface.md) differentiates the moving periodic inverse clock through order two, including its cyclic spline systems and moving knot origins, then verifies the exact same finite lift and material derivatives on twelve actual four-turn belt rows.

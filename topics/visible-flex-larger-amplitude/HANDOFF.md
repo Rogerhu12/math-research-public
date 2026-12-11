@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: df17c3ab6e6b64077ab2b1a934d2dc3e5abab5ad
+Latest README comparison: dbff907e783a2e788c69b03270db58e72e3f15be
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/70be8fd2d88825077efc41df896367d5c9a9f544/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -31,3 +31,5 @@ Latest README comparison: df17c3ab6e6b64077ab2b1a934d2dc3e5abab5ad
 [R1891](results/R1891-the-complete-four-turn-belt-including-its-rim-normal-cones-has-reach-at-least-one.md) proves closed-set reach at least one for the full moving flat belt, including rim conormals, and for the complete raised hard union. All material hard-pair short-chord tests hold through time.
 
 [R1841](results/R1841-the-raised-six-point-zero-five-saddle-input-requires-support-below-point-nine-about-every-centre.md) proves that the R1879 raised input at height 6.05 forces support below .9 about every centre whenever the normalized reach requirement is met, by simultaneously testing four actual hard-ball pairs at segment fraction .45.
+
+[R1837](results/R1837-the-moving-periodic-latitude-clock-has-a-complete-analytic-two-jet-on-the-same-reference-surface.md) differentiates the moving periodic inverse clock through order two, including its cyclic spline systems and moving knot origins, then verifies the exact same finite lift and material derivatives on twelve actual four-turn belt rows.
