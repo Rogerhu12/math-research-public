@@ -1,0 +1,452 @@
+name: Certify the tangent change and rank of the fine fixed physical sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-fine-sphere-immersion.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Restore the locked complete fine-movie reader and enclose the two differences
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python - <<'COUPLED_SOURCE'
+          import base64,hashlib,json,os,pathlib,urllib.request
+          ref="b3f7e33f7d847e368f2ddce800345800c01e0f98"
+          url="https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/"+ref
+          req=urllib.request.Request(url,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+          doc=json.load(urllib.request.urlopen(req,timeout=60))
+          raw=base64.b64decode(doc["content"])
+          assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==ref
+          pathlib.Path("coupled.py").write_text(json.loads(raw)["coupled.py"])
+          COUPLED_SOURCE
+          cat > geometry_transfer.py <<'GEOMETRY_TRANSFER'
+          """Uniform positional comparison for the fixed fine R2138 movie with its R2118 reference."""
+          import hashlib,io,json,math,os,sys
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+
+          import coupled as src
+
+
+          def exact(x):
+              a,b=float(x).as_integer_ratio()
+              return arb(a)/b
+
+
+          def rounded(v):
+              x=float(v)
+              if not abs(v-exact(x))<arb(2)/10**15:
+                  raise ArithmeticError("tabulation radius exceeds two femto-units: "+str(v))
+              return x
+
+
+          def sha(a):
+              return hashlib.sha256(np.ascontiguousarray(a).tobytes()).hexdigest()
+
+
+          def chebnode(j,n):
+              if j==0: return arb(0)
+              if j==n: return arb(1)
+              if 2*j==n: return arb(1)/2
+              return (1-(arb.pi()*j/n).cos())/2
+
+
+          def weights(nodes,count):
+              nodes=list(map(exact,nodes))
+              n=len(nodes)-1
+              w=[arb((-1)**i)/(2 if i in (0,n) else 1) for i in range(n+1)]
+              base=w[0]
+              for v in nodes[1:]:base*=nodes[0]-v
+              out=[]
+              lam=arb(0)
+              maxerr=arb(0)
+              for j in range(count+1):
+                  t=chebnode(j,count)
+                  eq=[i for i,x in enumerate(nodes) if t==x]
+                  if eq:
+                      i=eq[0]
+                      ww=[arb(int(k==i)) for k in range(n+1)]
+                      prod=w[i]
+                      for k,x in enumerate(nodes):
+                          if k!=i:prod*=t-x
+                      den=prod/base
+                  else:
+                      part=[a/(t-x) for a,x in zip(w,nodes)]
+                      total=sum(part)
+                      prod=arb(1)
+                      for x in nodes:prod*=t-x
+                      den=prod*total/base
+                      ww=[a/total for a in part]
+                  err=abs(den-1)
+                  if err>maxerr: maxerr=err
+                  else: maxerr=maxerr.union(err)
+                  lam=lam.union(sum(abs(a) for a in ww))
+                  out.append([rounded(a) for a in ww])
+              sec=1/(n*arb.pi()/(2*count)).cos()
+              denerr=maxerr*sec
+              full_lam=sec*(1+denerr)/(1-denerr)*lam
+              assert denerr<arb(1)/10**8 and full_lam<10
+              return np.array(out),str(denerr),str(full_lam)
+
+
+          def tables(M,K,D,Nr,Nq):
+              # Both radial charts use exact uniformly spaced cosine angles as the norming set.
+              theta=[arb.pi()*j/Nr for j in range(Nr+1)]
+              shoulder=np.array([[rounded((l*v).cos()) for l in range(D+1)] for v in theta])
+              angle=[]
+              for sine in (False,True):
+                  angle.append(np.array([[rounded((arb.pi()*j*m/(2*Nq)).sin() if sine else
+                                                (arb.pi()*j*m/(2*Nq)).cos()) for j in range(Nq+1)] for m in range(M+1)]))
+              disk=[]
+              for m in range(M+1):
+                  allr=[]
+                  for j in range(Nr+1):
+                      y=chebnode(j,Nr)
+                      X=2*y*y-1
+                      vals=[arb(1)]
+                      if K>1: vals.append(((-m)+(m+2)*X)/2)
+                      for v in range(2,K):
+                          # Jacobi P_v^(0,m) three-term recurrence, from the exact rational formula.
+                          A=2*v*(v+m)*(2*v+m-2)
+                          B=(2*v+m-1)*((2*v+m)*(2*v+m-2)*X-m*m)
+                          C=2*(v-1)*(v+m-1)*(2*v+m)
+                          vals.append((B*vals[-1]-C*vals[-2])/A)
+                      allr.append([rounded(y**m*v) for v in vals])
+                  disk.append(np.array(allr))
+              return shoulder,disk,angle
+
+
+          def nodal_raw(L,z):
+              # One word per node, including only the supplied coordinates in this source-space basis.
+              out=[]
+              bound=np.zeros((len(z),3))
+              for h,sl in enumerate(src.sep(L)):
+                  modes=list(src.modes(L,h))
+                  zv=z[:,sl].reshape(len(z),len(modes),-1)
+                  col={}
+                  for j,m in enumerate(modes):
+                      col[m]=zv[:,j]@L[m].T
+                      bound[:,h]+=np.sum(np.abs(zv[:,j])@np.abs(L[m]).T,axis=1)
+                  out.append(col)
+              return out,float(bound.max())*1.00000000001+1e-250
+
+
+
+          def repair_bounds(parts):
+              from flint import arb_mat
+              X,R=exact(src.X),exact(src.geom.R)
+              rx,rxx=map(exact,src.seam)
+              answer=[]
+              for basis,z,tw,D,K in parts:
+                  total=np.zeros((3,6,len(z)))
+                  for h,sl in enumerate(src.sep(basis)):
+                      modes=list(src.modes(basis,h))
+                      blocks=z[:,sl].reshape(len(z),len(modes),-1)
+                      for pos,m in enumerate(modes):
+                          d0=[arb(1) for j in range(K)]
+                          d1=[(m+2*j*(j+m+1))/R for j in range(K)]
+                          d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]
+                          zero=[arb(0)]*K
+                          rows=[]
+                          for side in (-1,1):
+                              for deriv in range(3):
+                                  active=side==1 or (m%2==0 and deriv in (0,2)) or (m%2==1 and deriv==1)
+                                  def sh(l):
+                                      if not active:return arb(0)
+                                      if deriv==0:return arb(side**l)
+                                      if deriv==1:return 2*(side**(l+1))*l*l/X
+                                      return 4*(side**l)*l*l*(l*l-1)/(3*X*X)
+                                  rhs=zero if side==-1 else [d0,[rx*v for v in d1],[rx*rx*a+rxx*b for a,b in zip(d2,d1)]][deriv]
+                                  rows.append([sh(l) for l in range(D+1)]+[-v for v in rhs])
+                          G=arb_mat(rows)*arb_mat([[exact(v) for v in row] for row in basis[m]])
+                          E=G*arb_mat([[exact(v) for v in row] for row in blocks[:,pos].T])
+                          for j in range(len(z)):
+                              p0,v0,h0,p1,v1,h1=[E[k,j] for k in range(6)]
+                              controls=[p0,p0+X*v0/5,p0+2*X*v0/5+X*X*h0/20,
+                                        p1-2*X*v1/5+X*X*h1/20,p1-X*v1/5,p1]
+                              first=[5*(v-u)/X for u,v in zip(controls,controls[1:])]
+                              twice=[4*(v-u)/X for u,v in zip(first,first[1:])]
+                              def upper(vs):
+                                  return max(float(abs(v).upper()) for v in vs)*1.0000000001+1e-70
+                              c0,cx,cxx=map(upper,(controls,first,twice))
+                              total[h,:,j]+=np.array([c0,cx,m*c0,cxx,m*cx,m*m*c0])
+                  answer.append(total.max(axis=-1)*1.000000001+1e-60)
+              return answer
+
+          def original_radius():
+              mx=0.
+              for chart,(knots,F) in enumerate(((src.xk,src.U0),(src.yk,src.V0))):
+                  assert np.max(np.abs(F))<1e9 and np.max(np.abs(knots))<20
+                  for i in range(len(knots)-1):
+                      width=float(knots[i+1]-knots[i])
+                      for j in (i,i+1):
+                          J=np.abs(F[:,:,j]).sum(axis=-2)
+                          val=J[:,:,0]+(2*width/5)*J[:,:,1]+(width*width/20)*J[:,:,2]
+                          val[:,:,2]*=.12
+                          mx=max(mx,float(np.max(np.linalg.norm(val,axis=-1))))
+              # All terms are nonnegative. Restore a separately bounded absolute allowance for the
+              # sole copied binary64 shoulder seam chain rule and the norm/weight arithmetic.
+              S=src.V0[:,:,-1]
+              sa,sb=np.abs(src.seam)
+              rmax=max(1.,float(np.max(np.abs(S))))
+              wmax=float(np.diff(src.xk).max())
+              seam_budget=1e-12*(1+wmax+wmax*wmax)*(1+sa+sa*sa+sb)*rmax
+              return mx*1.00000000001+100*seam_budget+1e-10
+
+
+          def main():
+              ctx.prec=320
+              doc=src.get_file(16564689306,"a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a")
+              d=doc.read("coupled-state.npz")
+              assert hashlib.sha256(d).hexdigest()=="49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4"
+              with np.load(io.BytesIO(d),allow_pickle=False) as f:
+                  D,M,K,nx,ny,nq,nn=map(int,f["cfg"]);fine=f["U"].copy();tt=f["t"].copy()
+              L=src.position_space(D,M,K)
+              oldM=src.Mo
+              m=max(M,oldM,src.m)
+              dr=max(D,src.d,src.Do,m+2*(max(K,src.Ko,src.k)-1))
+              nt=3*(len(tt)+len(src.told)-2)
+              nr=3*dr
+              na=max(3*m//2+1,12)
+              W,werr,wlam=weights(src.told,nt)
+              V,verr,vlam=weights(tt,nt)
+              print("TIME",nt,nr,na,werr,verr,wlam,vlam,flush=True)
+              raw=[]
+              z0=np.array(src.zinit)[None,:]
+              parts=[(src.L0,z0,W[:,0:1],src.d,src.k),
+                     (src.Lo,src.zold,W[:,1:],src.Do,src.Ko),(L,fine,V,D,K)]
+              for basis,z,tw,dg,kg in parts:
+                  R,mass=nodal_raw(basis,z)
+                  raw.append((R,tw,dg,kg,mass))
+              masses=[p[4] for p in raw]
+              rep=repair_bounds(parts)
+              all_seam=10*sum(rep);initial_seam=rep[0]
+              print("EXACT_SEAM_COORDINATE_JETS",all_seam.tolist(),initial_seam.tolist(),flush=True)
+              assert max(D,K,m,dr,len(tt),max(len(a[0]) for a in L))<256
+              sh,dk,ang=tables(m,max(K,src.Ko,src.k),max(D,src.Do,src.d),nr,na)
+              # Unit Chebyshev/Fourier bounds and unit disk Zernike amplitudes, also checked on the grid.
+              assert max(float(np.abs(s).max()) for s in dk)<1.00000000001
+              assert max(abs(sh).max(),max(abs(a).max() for a in ang))<1.00000000001
+              bounds=[]
+              for isdisk in (False,True):
+                  maxima=np.zeros(nt+1)
+                  components=np.zeros((nt+1,3))
+                  for start in range(0,nt+1,12):
+                      end=min(start+12,nt+1)
+                      squared=0.
+                      for h in range(3):
+                          val=np.zeros((end-start,nr+1,m+1))
+                          for R,tw,dg,kg,mass in raw:
+                              for order,c in R[h].items():
+                                  coeff=tw[start:end]@c
+                                  b=dk[order][:,:kg] if isdisk else sh[:,:dg+1]
+                                  csel=coeff[:,dg+1:] if isdisk else coeff[:,:dg+1]
+                                  val[:,:,order]+=csel@b.T
+                          xyz=val@ang[int(h==1)]
+                          squared+=xyz*xyz
+                          components[start:end,h]=np.max(abs(xyz),axis=(1,2))
+                      maxima[start:end]=np.sqrt(squared.max(axis=(1,2)))
+                  bounds.append([float(maxima.max()),float(maxima[0]),components.max(axis=0).tolist(),components[0].tolist()])
+                  print("GRID",isdisk,bounds[-1],flush=True)
+              # Per-component absolute forward error, in units of the signed-source absolute sum.
+              # Each factor table was enclosed to 2e-15. At most 256 terms per contraction.
+              # Nodal raw→time→radial→angle has <1100 elementary operations per summation path,
+              # and row 1-norm <10 for each barycentric table. The following conservatively
+              # covers all contractions, the three source groups and the norm evaluations.
+              err=1e-10*(1+sum(masses))
+              tr=1/(arb.pi()*(len(tt)+len(src.told)-2)/(2*nt)).cos()
+              sr=1/(arb.pi()*dr/(2*nr)).cos()
+              ar=1/(arb.pi()*m/(4*na)).cos()
+              ratio=(1+arb(1)/10**8)**2/(1-arb(1)/10**8)**2
+              c0=(max(x[1] for x in bounds)+err)*sr*ar
+              allc=(max(x[0] for x in bounds)+err)*tr*sr*ar*ratio
+              digits=[[sha(a) for a in v] for v in (src.L0,src.Lo,L)]
+              matrix_aggregate=hashlib.sha256(",".join(item for group in digits for item in group).encode("ascii")).hexdigest()
+              np.savez_compressed("geometry-spaces.npz",**{f"g{ig}_m{im}":v for ig,grp in enumerate((src.L0,src.Lo,L)) for im,v in enumerate(grp)})
+              raw_basis_sha=hashlib.sha256(Path("geometry-spaces.npz").read_bytes()).hexdigest()
+              raw_b=[str((max(x[2][h] for x in bounds)+err)*tr*sr*ar*ratio) for h in range(3)]
+              raw_b0=[str((max(x[3][h] for x in bounds)+err)*sr*ar) for h in range(3)]
+              out=dict(state=hashlib.sha256(d).hexdigest(),baseline="99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6",
+                       config=[D,M,K,nx,ny,nq,nn],seam_initial_C0=float(np.linalg.norm(initial_seam[:,0]))*1.000000001,seam_all_C0=float(np.linalg.norm(all_seam[:,0]))*1.000000001,seam_all_jet=float(np.linalg.norm(all_seam,axis=0).max())*1.000000001,seam_initial_coord_jets=initial_seam.tolist(),seam_all_coord_jets=all_seam.tolist(),raw_all_coord=raw_b,raw_initial_coord=raw_b0,radius_weighted=original_radius(),grid=bounds,
+                       initial=str(c0),all_time=str(allc),nodal_absolute_bound=masses,
+                       whole_grid_allowance=err,time_den_deviations=[werr,verr],time_weight_l1=[wlam,vlam],
+                       basis_digests=digits,basis_sha256_comma_ascii=matrix_aggregate,basis_npz_sha256=raw_basis_sha)
+              Path("geometry-transfer.json").write_text(json.dumps(out,separators=(",",":"))+"\n")
+              print("TRANSFER",json.dumps({k:v for k,v in out.items() if k!="basis_digests"}),flush=True)
+              print("JSON_SHA256",hashlib.sha256(Path("geometry-transfer.json").read_bytes()).hexdigest(),flush=True)
+
+
+          if __name__=="__main__":
+              main()
+          GEOMETRY_TRANSFER
+          cat > immersion_check.py <<'TANGENT_MEASURE'
+          """Uniform first derivative of the exact fine-sphere correction in its regular material frames."""
+          import hashlib,io,json
+          from pathlib import Path
+
+          import numpy as np
+          from flint import arb,ctx
+          import coupled as src
+          import geometry_transfer as tr
+
+
+          def exact_float(v):
+              a=float(v)
+              if not abs(v-tr.exact(a))<arb(1)/10**13*(1+abs(v)):
+                  raise ArithmeticError("unresolved table entry")
+              return a
+
+
+          def jac(n,alpha,beta,x):
+              if n<=0:return []
+              v=[arb(1)]
+              if n==1:return v
+              v.append((alpha-beta+(alpha+beta+2)*x)/2)
+              for j in range(2,n):
+                  s=alpha+beta
+                  a=2*j*(j+s)*(2*j+s-2)
+                  b=(2*j+s-1)*((2*j+s)*(2*j+s-2)*x+alpha*alpha-beta*beta)
+                  c=2*(j+alpha-1)*(j+beta-1)*(2*j+s)
+                  v.append((b*v[-1]-c*v[-2])/a)
+              return v
+
+
+          def table(D,M,K,nr,nq):
+              X,R=tr.exact(src.X),tr.exact(src.geom.R)
+              sh,sx=[],[]
+              for j in range(nr+1):
+                  z=arb.pi()*j/nr
+                  a=[];b=[]
+                  for i in range(D+1):
+                      a.append(exact_float((i*z).cos()))
+                      if not i: w=arb(0)
+                      elif j==0: w=arb(i*i)
+                      elif j==nr: w=arb((-1)**(i-1)*i*i)
+                      else:w=i*(i*z).sin()/z.sin()
+                      b.append(exact_float(2*w/X))
+                  sh.append(a);sx.append(b)
+              disk=[]
+              for m in range(M+1):
+                  xx=[];qq=[]
+                  for j in range(nr+1):
+                      y=tr.chebnode(j,nr);t=2*y*y-1
+                      z=jac(K,0,m,t);p=jac(K-1,1,m+1,t)
+                      first=[];angle=[]
+                      for k in range(K):
+                          v=arb(0) if m==0 else m*y**(m-1)*z[k]/R
+                          angle.append(exact_float(v))
+                          u=v if k==0 else v+2*y**(m+1)*(k+m+1)*p[k-1]/R
+                          first.append(exact_float(u))
+                      xx.append(first);qq.append(angle)
+                  disk.append((np.array(xx),np.array(qq)))
+              ang=[np.array([[tr.rounded((arb.pi()*j*m/(2*nq)).sin() if sine else
+                              (arb.pi()*j*m/(2*nq)).cos()) for j in range(nq+1)] for m in range(M+1)]) for sine in (False,True)]
+              return np.array(sh),np.array(sx),disk,ang
+
+
+          def main():
+              ctx.prec=320
+              mats=src.get_file(16567381659,"7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865")
+              rr=json.loads(mats.read("geometry-transfer.json"))
+              b=mats.read("geometry-spaces.npz");assert hashlib.sha256(b).hexdigest()=="244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668"
+              with np.load(io.BytesIO(b),allow_pickle=False) as f:
+                  spaces=[[f[f"g{j}_m{i}"].copy() for i in range(len(dig))] for j,dig in enumerate(rr["basis_digests"])]
+              assert all(tr.sha(a)==v for g,hs in zip(spaces,rr["basis_digests"]) for a,v in zip(g,hs))
+              doc=src.get_file(16564689306,"a47856ee74ce7b3d821fb64fd51acd26f9f6844bb4baee0ed6b137afd264fd9a")
+              raw=doc.read("coupled-state.npz");assert hashlib.sha256(raw).hexdigest()==rr["state"]
+              with np.load(io.BytesIO(raw),allow_pickle=False) as f:
+                  D,M,K,nx,ny,nq,nn=map(int,f["cfg"]);fine=f["U"].copy();tt=f["t"].copy()
+              m=max(M,src.Mo,src.m);dr=max(D,src.Do,src.d,m+2*(max(K,src.Ko,src.k)-1))
+              nt=5*(len(tt)+len(src.told)-2);nr=5*dr;na=3*m
+              W,_,_=tr.weights(src.told,nt);V,_,_=tr.weights(tt,nt)
+              parts=[(spaces[0],np.array(src.zinit)[None,:],W[:,0:1],src.d,src.k),
+                     (spaces[1],src.zold,W[:,1:],src.Do,src.Ko),(spaces[2],fine,V,D,K)]
+              packets=[]
+              for basis,z,tw,dg,kg in parts:
+                  raw,mass=tr.nodal_raw(basis,z)
+                  packets.append((raw,tw,dg,kg,mass))
+              sh,sx,dk,ang=table(max(D,src.Do,src.d),m,max(K,src.Ko,src.k),nr,na)
+              spatial=max(float(abs(v).max()) for vs in dk for v in vs)
+              spatial=max(spatial,float(abs(sx).max()),m*float(abs(sh).max()))*1.000000000001+1.
+              masses=sum(v[-1] for v in packets)
+              # <256 terms per contraction, bounded time row 1-norm 10; radial table errors
+              # <1e-13(1+entry modulus), angular scalar <2e-15. This joint allowance covers six
+              # Cartesian entries and the final 2x3 spectral norm, including all contractions.
+              err=1e-10*(1+spatial)*(1+masses)
+              ptime=1/(arb.pi()*(len(tt)+len(src.told)-2)/(2*nt)).cos()
+              prad=1/(arb.pi()*dr/(2*nr)).cos();pang=1/(arb.pi()*m/(4*na)).cos()
+              ratio=(1+arb(1)/10**8)**2/(1-arb(1)/10**8)**2
+              report=[]
+              for disk in (False,True):
+                  peak=0.;rawparts=np.zeros((2,3));radial_peaks=np.zeros(nr+1)
+                  for start in range(0,nt+1,5):
+                      end=min(start+5,nt+1);xx=0.;yy=0.;xy=0.
+                      for h in range(3):
+                          v=np.zeros((2,end-start,nr+1,m+1))
+                          for raw,tw,dg,kg,mass in packets:
+                              for j,c in raw[h].items():
+                                  coef=tw[start:end]@c
+                                  if disk:
+                                      u=coef[:,dg+1:];a=dk[j][0][:,:kg];b=dk[j][1][:,:kg]
+                                  else:
+                                      u=coef[:,:dg+1];a=sx[:,:dg+1];b=j*sh[:,:dg+1]
+                                  v[0,:,:,j]+=u@a.T
+                                  v[1,:,:,j]+=u@b.T
+                          x=v[0]@ang[int(h==1)];y=(1 if h==1 else -1)*(v[1]@ang[int(h!=1)])
+                          xx+=x*x;yy+=y*y;xy+=x*y
+                          rawparts[0,h]=max(rawparts[0,h],float(abs(x).max()))
+                          rawparts[1,h]=max(rawparts[1,h],float(abs(y).max()))
+                      mag=np.sqrt(.5*(xx+yy+np.sqrt((xx-yy)**2+4*xy**2)))
+                      peak=max(peak,float(mag.max()))
+                      radial_peaks=np.maximum(radial_peaks,mag.max(axis=(0,2)))
+                  seam=0.
+                  if not disk:
+                      a=np.array(rr["seam_all_coord_jets"])
+                      seam=float(np.linalg.norm(a[:,1:3]))*1.000000001
+                  upper=(peak+err)*ptime*prad*pang*ratio+seam
+                  cc=[[str((v+err)*ptime*prad*pang*ratio+seam) for v in row] for row in rawparts]
+                  report.append(dict(disk=disk,grid=peak,upper=str(upper),component_upper=cc,
+                                     radial_grid_upper=radial_peaks.tolist()))
+                  print("TANGENT",disk,peak,str(upper),cc,flush=True)
+              out=dict(matrices=rr["basis_sha256_comma_ascii"],shape=[nt,nr,na],maximum_basis=spatial,rounding=err,
+                       charts=report)
+              dest=Path("immersion-response.json")
+              dest.write_text(json.dumps(out,separators=(",",":"))+"\n")
+              print("JSON_SHA256",hashlib.sha256(dest.read_bytes()).hexdigest(),flush=True)
+
+
+          if __name__=="__main__":main()
+          TANGENT_MEASURE
+          python -u immersion_check.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine-sphere-immersion
+          path: ${{ runner.temp }}/immersion-response.json
