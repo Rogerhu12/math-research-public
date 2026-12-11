@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-large-common-division-of-the-ternary-augmentation-forces-complete-splitting-on-the-pole-mass**](results/R2119-a-large-common-division-of-the-ternary-augmentation-forces-complete-splitting-on-the-pole-mass.md) 已证明。对任一 3p² 混合真新商，三条独立标记的交替配对同时检测惯性和 Frobenius。公共饱和范数充分大时除去任意小高度比例的极质量，原射影三分点域完全分裂，且商上近乎全部饱和理想的挠点也分裂。
+
 - [**R2119-full-lifts-finite-away-from-the-exceptional-prime-at-all-sufficiently-high-depths**](results/R2119-full-lifts-finite-away-from-the-exceptional-prime-at-all-sufficiently-high-depths.md) 已证明。非循环第二层时，除去真极首个非零惯性层和辅助素数首个非零 Frobenius 层，乘法有限类在原层有同一完整提升满足 p 外所有局部条件，在后一层满足全部条件。例外层数对固定曲线与辅助素数有限。
 
 - [**R2119-all-short-additive-tests-of-the-two-binary-residue-rows**](results/R2119-all-short-additive-tests-of-the-two-binary-residue-rows.md) 已证明。两行二挠标记在任意饱和因子上的配对给出加性特征。任意随点变化的大阶类，其配对在承载固定高度比例的极上几乎处处保留近全阶。包括剩余次数大于一时的单个加性方向。

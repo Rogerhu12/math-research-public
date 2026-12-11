@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a0ce730d405a17fbb973011a7b58c2b291eeee0e。
+最近读过 README 的提交：78098cf1339d100d058d9a20ac00db2e8aaedfb7。
 
 ## 近期已证明
+
+- [**R2119-a-large-common-division-of-the-ternary-augmentation-forces-complete-splitting-on-the-pole-mass**](results/R2119-a-large-common-division-of-the-ternary-augmentation-forces-complete-splitting-on-the-pole-mass.md) 已证明。对任一 3p² 混合真新商，三条独立标记的交替配对同时检测惯性和 Frobenius。公共饱和范数充分大时除去任意小高度比例的极质量，原射影三分点域完全分裂，且商上近乎全部饱和理想的挠点也分裂。
 
 - [**R2119-full-lifts-finite-away-from-the-exceptional-prime-at-all-sufficiently-high-depths**](results/R2119-full-lifts-finite-away-from-the-exceptional-prime-at-all-sufficiently-high-depths.md) 已证明。非循环第二层时，除去真极首个非零惯性层和辅助素数首个非零 Frobenius 层，乘法有限类在原层有同一完整提升满足 p 外所有局部条件，在后一层满足全部条件。例外层数对固定曲线与辅助素数有限。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing**](results/R2119-small-division-points-and-the-total-pole-mass-with-trivial-poincare-pairing.md) 已证明。用 Poincaré 线丛比较两个小除点，在排除高重根后合计同一理想上所有亏秩方向的极质量，去掉分裂二挠极点的熵项。对固定几何数据及大饱和范数，承载固定高度比例的分裂真极几乎全在近乎整个饱和理想上有恒等 Frobenius。
 
-- [**R2119-all-elementary-divisors-of-the-actual-undivided-translation-image**](results/R2119-all-elementary-divisors-of-the-actual-undivided-translation-image.md) 已证明。对原始未饱和整球标记，完整计算联合平移像的全部初等因子与任意 p^a 深度的精确次数。关键是可除 p^i 后仍缺失的乘法投影恰等于半径 M−2i 与前一球饱和商之差。
-
 ## 当前缺口和工作文件
 
-仍要控制原层 p 处的完整局部条件，包括所有共轭位置的同时提升。
+饱和门槛依赖固定商，且实际曲线的这项饱和可能很小。
 
-在末层群作用下比较完整提升的局部化与较低域的有限像，分离尚未来自标记的部分。
+改用固定辅助模曲线以取得与原异常素数无关的几何常数，考察原标记的可除与不可除两支。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
