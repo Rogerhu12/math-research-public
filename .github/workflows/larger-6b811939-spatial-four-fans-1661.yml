@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=03a72455309870dca8262f5bc631d8e054b1b82f
+          baseline=18c61ee02ead27550bd9ebd5f3fcb3d31332d81b
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,7 +29,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Trace the total area and total mean curvature locus with two physical controls
+      - name: Test a common intrinsic transport angle by position and moving tangent frame constraints
         shell: bash
         run: |
           set -euo pipefail
@@ -245,172 +245,144 @@ jobs:
               json.dump(dict(raw=raw,trials=trials),open('double_turn.json','w'),separators=(',',':'))
           if __name__=="__main__":main()
           DOUBLE_BENDS
-          cat > shape_locus.py <<'SHAPE_LOCUS'
-          """Parallel body volume, area and mean curvature of a clipped counterturn whole sphere."""
+          cat > frame_gate.py <<'FRAME_GATE'
+          """Test one intrinsic parallel transport angle against the full hard data."""
+          import numpy as np, math,json
+          from scipy.spatial import cKDTree
           import double_turn as src
-          import numpy as np, json
-          from numpy import sqrt,sin,cos,tan,arccos,arctan,minimum,maximum,where,abs,pi
+          from numpy import arccos,cos,sin,sqrt,pi,minimum,maximum
           src.configure([5.09,.67,6.14,.006,.42,.72,2])
-          def unit(a,b):return sqrt(a*a+b*b)
-          def acos(x):return arccos(np.clip(x,-1.,1.))
-          def root(a):return sqrt(maximum(0.,a))
-          def measure(q,re,order,m,delta):
-              D,w,L=src.D,src.w,src.L
-              frame=src.arms(q,m,delta)
-              if frame is None:return
-              hh,ss=frame
-              H,m,tl,bl,al,_=hh
-              H,M,T,b,a,e=ss
-              v=min(a,T)-delta
-              h=sqrt(1-q*q);c=1/sqrt(1+q*q)
-              S=.5*acos(-q*q)
-              Cs=h*(w-q*c*S)
-              C=h*(w+q*c*S)
-              a0=D/2-c*S
-              p=a0+q*Cs/h;Y=a0-q*Cs/h
-              B=a0-q*C/h;A=a0+q*C/h
-              Z=Cs+2*q;O=Y+2*h
-              V=Z+2*cos(v);X=O-2*sin(v)
-              ell=(A-m)/(H-C)
-              R=min(re,(p-.02)/(1/c-q));xs=p-(1/c-q)*R
-              # Check necessary shoulder and axis ranges for the exploratory input.
-              if M<.005 or min(V-C,1.)<-1e-8 and T>a+1e-8:return
-              if T-v>=.5*pi or a-v>pi or v<=.1:return
-              widthY=max(X,Y,M)
-              if min(O-widthY,p-.02,m)<=0:return
-              def xmax(z):return minimum(a0+q*z/h,A-ell*(z-C))
-              def axis(z):
-                  return where(z<V,O-root(4-(z-Z)**2),X+(z-V)/tan(T))
-              def width(u,d):
-                  return where(R-u>q*c*(R-d),xs+root((R-d)**2-(R-u)**2),p+q*u-d/c)
-              def sheet(x,z):
-                  y=axis(z)
-                  u=h*(z-Cs)-q*(y-Y)
-                  r=q*(z-Cs)+h*(y-Y)
-                  d=root(r*(4-r))
-                  xt=where((r<=1e-14)|(r>=2)|(u<0)|(d>R),1e6,width(u,d))
-                  xm=xmax(z)
-                  xp=width((z-Cs)/h,0.)
-                  # First branch or final linear wall.
-                  sa=where(z<V,root(1-.25*(z-Z)**2),sin(T))
-                  ca=where(z<V,.5*(z-Z),cos(T))
-                  out=[y,0.*y,sa,-ca,where(z<V,-.5,0.)]
-                  # Contact with the old high exterior plane, or a point inside the positive rounding.
-                  active=x>xt+1e-11
-                  line=active&(x>=xp-1e-10)
-                  for i,f in enumerate((Y-q*(z-Cs)/h,0.,h,q,0.)):out[i]=where(line,f,out[i])
-                  mask=active&~line
-                  if np.any(mask):
-                      l=y[mask]*0
-                      j=minimum(2.,r[mask]);zf=z[mask];xf=x[mask]
-                      for _ in range(44):
-                          av=.5*(l+j)
-                          u=(zf-Cs-q*av)/h
-                          good=xf<=width(u,root(av*(4-av)))
-                          l=where(good,av,l);j=where(good,j,av)
-                      r=.5*(l+j)
-                      yy=Y+(r-q*(zf-Cs))/h
-                      u=(zf-Cs-q*r)/h
-                      d=root(r*(4-r))
-                      bc=maximum(q*c,minimum(1.,(R-u)/maximum(1e-12,R-d)))
-                      bs=root(1-bc*bc)
-                      ki=where(bc>q*c+1e-10,d/(2*maximum(1e-12,R-d)),0.)
-                      for i,f in enumerate([yy,.5*d*bs,.5*(h*(2-r)+q*d*bc),.5*(q*(2-r)-h*d*bc),-.5+ki]):
-                          out[i][mask]=f
-                  return out
-              # Edges and faces of K above z=0 in one horizontal quadrant.
-              ga,gw=np.polynomial.legendre.leggauss(order)
-              ga=.5+.5*ga;gw=.5*gw
-              # Height partition; square-map both ends for integrable square-root singularities.
-              rV=h*(X-Y)+q*(V-Cs)
-              zc=V+rV*sin(T)/sin(T-a) if T>a+1e-9 else H+1.
-              cuts=sorted(set([Cs,H,C,V,max(Cs,min(H,zc)),max(Cs,min(H,C+(A-xs)/ell)),max(Cs,min(H,Cs+h*R*(1-q*c)))]))
-              ranges=[]
-              for lo,hi in zip(cuts,cuts[1:]):
-                  if hi-lo<1e-10:continue
-                  n=max(1,int((hi-lo)*2+.5))
-                  for j in range(n):ranges.append((lo+(hi-lo)*j/n,(hi-lo)/n))
-              l,r=np.asarray(ranges).T
-              z=(l[:,None]+r[:,None]*sin(.5*pi*ga)**2).ravel()
-              wz=(r[:,None]*.5*pi*sin(pi*ga)*gw).ravel()
-              xm=xmax(z)
-              xprime=where(z<C,q/h,-ell)
-              y=axis(z);u=h*(z-Cs)-q*(y-Y);r=q*(z-Cs)+h*(y-Y);d=root(r*(4-r))
-              xt=where((r<=1e-14)|(r>=2)|(u<0)|(d>R),1e6,width(u,d))
-              xp=width((z-Cs)/h,0.)
-              # Width where interior circular arc reaches the terminal supporting line.
-              lo=r*0;hi=r*0+2
-              for _ in range(44):
-                  mid=.5*(lo+hi)
-                  ub=(z-Cs-q*mid)/h
-                  left=R-ub<q*c*(R-root(mid*(4-mid)))
-                  lo=where(left,mid,lo);hi=where(left,hi,mid)
-              xb=width((z-Cs-q*lo)/h,root(lo*(4-lo)))
-              cuts=np.sort(np.minimum(xm,np.maximum(0,np.vstack([0*z,xm,xt,xp,xb,0*z+xs]))),axis=0)
-              xgrid=cuts[:-1,:,None]+np.diff(cuts,axis=0)[:,:,None]*ga
-              wx=np.diff(cuts,axis=0)[:,:,None]*gw
-              ysh,nx,ny,nz,kk=sheet(xgrid,np.broadcast_to(z[None,:,None],xgrid.shape))
-              yclip,cx,cy,cz,_=sheet(xm,z)
-              def integ(f):return float(wz@f)
-              def areal(f):return integ(np.sum(wx*f,axis=(0,2)))
-              Kvol=a0*a0*Cs-(q/h)**2*Cs**3/3+areal(ysh)
-              Karea=2*a0*Cs/h+integ(yclip*np.sqrt(1+xprime**2))+areal(1/ny)+m*M
-              Kfaces=areal(kk/ny)
-              edges={}
-              edges["slab"]=Cs/(h*c)*acos(-q*q)
-              edges["clipKink"]=B*(arctan(q/h)+arctan(ell))
-              edges["top"]=M*arctan(1/ell)+m*(pi-T)
-              slope=-(cx*xprime+cz)/cy
-              along=unit(unit(xprime,1.),slope)
-              edges["corner"]=integ(along*acos((cx-xprime*cz)/unit(xprime,1.)))
-              edges["joint"]=max(0,min(xmax(V),xs))*(T-v)
-              # Moving boundary between y=axis(z) on the straight and the rounded branch.
-              use=(z>V)&(xt<xm)&(xt>0)&(r>1e-9)&(r<2)
-              bc=maximum(q*c,minimum(1.,(R-u)/maximum(1e-12,R-d)))
-              bs=root(1-bc*bc)
-              px=.5*d*bs;py=.5*(h*(2-r)+q*d*bc);pz=.5*(q*(2-r)-h*d*bc)
-              beta=acos(py*sin(T)-pz*cos(T))
-              speed=unit(1/sin(T),(py/tan(T)+pz)/maximum(1e-15,px))
-              edges['junction']=integ(where(use,beta*speed,0.))
-              if T>a+1e-9 and Cs-1e-9<=zc<H:edges["flat"]=max(0.,xmax(zc)-width((zc-Cs)/h,0.))*(T-a)
-              KH=Kfaces+sum(edges.values())
-              return dict(q=q,R=R,order=order,m=m,delta=delta,T=T,V=V,C=C,H=H,M=M,Kvol=8*Kvol,Karea=8*Karea,Kfaces=8*Kfaces,KH=8*KH,edges=edges,
-                     volume=8*(Kvol+Karea+.5*KH)+4*pi/3,area=8*(Karea+KH)+4*pi,mean=8*KH+8*pi,
-                     xcheck=float(np.max(np.abs(cy**2+cx**2+cz**2-1))),min_y=float(ny.min()))
-          
-          def run():
-              rows=[]
-              for i,q in enumerate(np.linspace(0,.67,18)):
-                  choices=[]
-                  vals=[0,.8*q,.88*q,1.04*q,.24,.40,.57,.73,.92,1.13,1.28]
-                  for m in [.004,.04,.09,.15,.22,.30,.39,.49,.60,.73,.89,1.08,1.24,1.40,1.55,1.70]:
-                      for delta in vals if i else [0]:
-                          if i and delta==0. and q<.1:continue
-                          r=measure(q,2.01,9,m,delta)
-                          if r is None:continue
-                          if not np.isfinite(r['area']) or r['xcheck']>.01 or r['min_y']<=.02:continue
-                          rows.append(r);choices.append(r)
-                  if choices:
-                      lo=min(choices,key=lambda v:v['area'])
-                      hi=max(choices,key=lambda v:v['area'])
-                      best=min(choices,key=lambda v:(v['area']-205)**2+3*(v['mean']-114.2)**2)
-                      key=lambda v:[round(float(v[j]),5) for j in ('m','delta','area','mean','volume','H','M')]
-                      print('SCAN',i,round(float(q),6),len(choices),key(lo),key(hi),key(best),flush=True)
-                  else:print('EMPTY',i,flush=True)
-              print('COUNT',len(rows))
-              json.dump(rows,open('shape_locus.json','w'),separators=(',',':'))
-          if __name__=='__main__':run()
-          SHAPE_LOCUS
+          L,D,w,Q=src.L,src.D,src.w,src.Q
+          def xyz(a,b,c):return np.stack(np.broadcast_arrays(a,b,c),axis=-1)
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def clamp(x):return np.clip(x,-1,1)
+          def belt(k,X,Y):
+              p,n=src.belt(k,X,Y)
+              h=sqrt(1-k*k);c=1/sqrt(1+k*k);S=.5*arccos(-k*k);s=k*c
+              u=c*(X-D/2)-s*Y
+              a=np.clip(u,-S,S)
+              t=xyz(c*h/sqrt(2),c*h/sqrt(2),-sqrt(2)*s)
+              r=xyz(s,s,c*h)
+              g=xyz(1.,-1.,0)/sqrt(2)
+              e=c*(cos(a)[:,None]*t-sin(a)[:,None]*g)+s*r
+              return np.stack([p,n,e,np.cross(n,e)],axis=1)
+          def arm(data,s,x):
+              p,n=src.meridian(data,s,x)
+              if x:e=xyz(n[:,2],0.,-n[:,0])
+              else:e=xyz(0.,-n[:,2],n[:,1])
+              return np.stack([p,n,e,np.cross(n,e)],axis=1)
+          def rotate(a,m):
+              b=a.copy()
+              b[:,:,0]=m[0]*a[:,:,0];b[:,:,1]=m[1]*a[:,:,1]
+              b[:,3]*=m[0]*m[1]
+              return b
+          def arms(k,j):
+              q=abs(k)
+              delta=.72*sin(pi*q/Q)**2
+              m=.006+.414*(1-(q/Q)**2)
+              if q<=.12:delta=max(q,delta)
+              if j==1:
+                  m=.006
+                  delta=.84*q if q<=.25 else .84*.25*max(0,(.4-q)/.15)
+              elif j==2:
+                  m=.04*(1-q/Q)+.006
+                  delta=0.
+              data=src.arms(q,m,delta)
+              if data is None:raise ValueError((k,j,m,delta))
+              return data if k>=0 else data[::-1]
+          def test(P,Z,L0,U0,t,r):
+              pair=None
+              for a,b in zip(P,Z):
+                  h=cKDTree(a[:,0]).sparse_distance_matrix(cKDTree(b[:,0]),2*r-1e-6,output_type='coo_matrix')
+                  ii=h.row*len(b)+h.col
+                  pair=ii if pair is None else np.union1d(pair,ii)
+              z=len(Z[0])
+              if not len(pair):return dict(empty=True)
+              i=pair//z;j=pair%z
+              d2=np.stack([dot(a[i,0]-b[j,0],a[i,0]-b[j,0]) for a,b in zip(P,Z)])
+              sel=(d2.min(0)>.13**2)
+              i=i[sel];j=j[sel];d2=d2[:,sel]
+              if not len(i):return dict(empty=True)
+              U=2*r*np.arcsin(minimum(1.,sqrt(d2.min(0))/(2*r)))
+              scale=minimum(1.,U)**2
+              tau=U/r
+              out=dict(pairs=len(i))
+              def save(name,val,data=None):
+                  k=val.argmin()
+                  out[name]=[float(val[k]),int((val<-1e-8).sum()),L0[i[k]].tolist(),U0[j[k]].tolist(),float(U[k]),float(t[d2[:,k].argmin()]),[] if data is None else [float(a[k]) for a in data]]
+              save("chord",(U-sqrt(d2.max(0)))/scale,[t[d2.argmax(0)]])
+              allS=[];allA=[];allH=[];allB=[]
+              for d,a,b in zip(d2,P,Z):
+                  W=b[j,0]-a[i,0]
+                  E,F=a[i,2],a[i,3]
+                  G,H=b[j,2],b[j,3]
+                  sigma=maximum(0.,U**2-d)
+                  p,q=dot(E,W),dot(F,W)
+                  x,y=dot(G,W),dot(H,W)
+                  u0=dot(E,G)+dot(F,H)
+                  v0=dot(E,H)-dot(F,G)
+                  u=sigma*u0+p*x+q*y
+                  v=sigma*v0+p*y-q*x
+                  c=.5*((4.-tau**2)*sigma+p*p+q*q+x*x+y*y)
+                  allS.append(np.arctan2(v,u))
+                  allA.append(arccos(clamp(c/maximum(1e-30,np.hypot(u,v))))+minimum(0.,(np.hypot(u,v)-c)/d))
+                  cs=sqrt(maximum(1e-15,.5*(1+dot(a[i,1],b[j,1]))))
+                  B=np.full_like(U,pi)
+                  for e in [0.,.1,.25,.4,.55,.7,.85,1.,1.15,1.30,1.45,pi/2]:
+                      z0=cos(sqrt(.25*tau*tau+e*e))/cs
+                      B=minimum(B,2*(arccos(clamp(z0))-e))
+                  allH.append(np.arctan2(v0,u0));allB.append(B)
+              phase=np.arange(len(t))[:,None]
+              # Pairwise intersection, not a sufficiency claim for circular arcs.
+              for name,A,B,C,E in [('schur',allS,allA,allS,allA),('spin',allH,allB,allH,allB),('both',allS,allA,allH,allB)]:
+                  y=np.full(len(i),200.)
+                  whom=[np.zeros(len(i)) for _ in range(6)]
+                  for u,(w,d) in enumerate(zip(A,B)):
+                      for v,(h,f) in enumerate(zip(C,E)):
+                          if name!='both' and v<u:continue
+                          r0=np.abs(np.remainder(w-h+pi,2*pi)-pi)
+                          err=(d+f-r0)/scale
+                          sel=err<y
+                          y[sel]=err[sel]
+                          for a,b in zip(whom,[t[u],t[v],w,d,h,f]):
+                              if np.ndim(b)==0:a[sel]=b
+                              else:a[sel]=b[sel]
+                  save(name,y,whom)
+              return out
+          def run(j):
+              n=251
+              s=np.linspace(.0,L,n)
+              X,Y=np.meshgrid(np.linspace(0.,D,241),w-np.linspace(0.,1.96,10))
+              X=X.ravel();Y=Y.ravel()
+              t=np.linspace(-Q,Q,23)
+              P=[];R=[];Z=[]
+              for k in t:
+                  x,y=arms(k,j)
+                  P.append(arm(x,s,True));R.append(arm(y,s,False))
+                  Z.append(belt(k,X,Y))
+              s=np.array(s)[:,None];coord=np.stack((X,Y),axis=1)
+              gate=.996
+              out={}
+              for name,a,b,m,n in [('rim',P,Z,s,coord),('corner',P,R,s,s),('opposite',P,[rotate(u,(-1.,1.)) for u in P],s,s)]:
+                  data=test(a,b,m,n,t,gate);out[name]=data
+                  print('GATE',j,name,json.dumps(data),flush=True)
+              return out
+          if __name__=='__main__':
+              ans={}
+              for i in [0,1,2]:
+                  ans[str(i)]=run(i)
+                  json.dump(ans,open('angles.json','w'),separators=(',',':'))
+          FRAME_GATE
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u shape_locus.py | tee locus_trace.txt
-          sha256sum double_turn.py shape_locus.py locus_trace.txt shape_locus.json
+          python -u frame_gate.py | tee frame_trace.txt
+          sha256sum double_turn.py frame_gate.py frame_trace.txt angles.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-123
+          name: spatial-meridians-124
           path: |
             ${{ runner.temp }}/double_turn.py
-            ${{ runner.temp }}/shape_locus.py
-            ${{ runner.temp }}/locus_trace.txt
-            ${{ runner.temp }}/shape_locus.json
+            ${{ runner.temp }}/frame_gate.py
+            ${{ runner.temp }}/frame_trace.txt
+            ${{ runner.temp }}/angles.json
