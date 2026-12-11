@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b28041b996e682408b92f96bf5cebc490059cfe7
+Latest README comparison: d4195f5d5185c914302c1d3a408cdf7fd3e389d6
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -41,3 +41,5 @@ Latest README comparison: b28041b996e682408b92f96bf5cebc490059cfe7
 [R1944](results/R1944-independent-adjustment-of-the-physical-waist-to-cap-distances.md) Independently control finite hard-to-hard distances and total area by actual free-shoulder displacements.
 
 [R2055](results/R2055-global-angular-uniformization-and-physical-radius-on-the-higher-order-resonant-sphere.md) Global angular reconstruction on the fixed initial sphere gives 23.3122 and 28.3653 ppm on the two denser readbacks.
+
+[R2059](results/R2059-the-total-solid-angle-and-a-marked-direction-transport-on-the-resonant-sphere.md) A necessary solid-angle bracket and a conditional exact marked transport. Two true-sphere budgets returned 230.084 and 41.238 ppm.

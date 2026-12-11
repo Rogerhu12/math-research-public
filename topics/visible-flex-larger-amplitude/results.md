@@ -467,3 +467,5 @@
 - [R1944](results/R1944-independent-adjustment-of-the-physical-waist-to-cap-distances.md) Independently control finite hard-to-hard distances and total area by actual free-shoulder displacements.
 
 - [R2055](results/R2055-global-angular-uniformization-and-physical-radius-on-the-higher-order-resonant-sphere.md) Global angular reconstruction on the fixed initial sphere gives 23.3122 and 28.3653 ppm on the two denser readbacks.
+
+- [R2059](results/R2059-the-total-solid-angle-and-a-marked-direction-transport-on-the-resonant-sphere.md) A necessary solid-angle bracket and a conditional exact marked transport. Two true-sphere budgets returned 230.084 and 41.238 ppm.
