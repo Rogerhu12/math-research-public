@@ -6,6 +6,8 @@
 
 ## 近期已证明
 
+- **R2119-four-actual-fixed-fields-for-either-full-auxiliary-quartic-type**（已证明）：[完整证明](results/R2119-four-actual-fixed-fields-for-either-full-auxiliary-quartic-type.md)。两类满像辅助四次型均为同一标记四个实际固定域的置换表示之有符号和，每项系数绝对值一。得到秩、Selmer 与局部因子的四域比较。
+
 - **R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime**（已证明）：[完整证明](results/R2119-the-scalar-original-angle-detects-projective-wild-inertia-at-the-full-nonsplit-auxiliary-prime.md)。p≡1、满像 d≡3 mod4 时，CM 形式与原一维权、辅助四次型的根号为正当且仅当 d 处射影野惯性平凡。逐个约化型化为原 J 判据。
 
 - **R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking**（已证明）：[完整证明](results/R2119-even-central-zeros-selected-by-the-two-actual-quadratic-characters-on-the-binary-marking.md)。二标 δ 及其乘 Cartan 号 χ 的两个扭，每个匹配的高阶正则主系列都有中心零。根号只看 δ 的实号和所取扭的二部分歧。若两者恰一个在 2 歧，必有一整类逐型正号零。
@@ -20,12 +22,10 @@
 
 - **R2119-almost-linearly-many-non-cm-types-at-every-prescribed-rotation-on-the-original-ternary-marking**（已证明）：[完整证明](results/R2119-almost-linearly-many-non-cm-types-at-every-prescribed-rotation-on-the-original-ternary-marking.md)。满射影 p 层加三配对标记，可再加二标。每个指定旋转权或正规化子一维号，与每个三标方向同时在至少 p^{1−o(1)} 个不同正规非 CM 局部型上有实际非挠点。短整数投影及有理分母计数给下界，T₅ 剔除剩余 CM。
 
-- **R2119-a-fixed-cubic-decoration-forces-a-rankin-zero-at-every-rational-point-of-the-nonsplit-normalizer-curve**（已证明）：[完整证明](results/R2119-a-fixed-cubic-decoration-forces-a-rankin-zero-at-every-rational-point-of-the-nonsplit-normalizer-curve.md)。p>37 的每个非椭圆非尖有理点加三配对，在精确 9p² 有实际三次特征的非挠分量和中心零。3 处挠阶整除 18；正号恰为 J 在 3 处立方。
-
 ## 当前缺口和工作文件
 
-野惯性判据尚须转成对同一原曲线可同时满足的限制。
+四个固定域的秩还没有独立的足够小上界。
 
-比较标量与二维权同型的实际秩及四个固定域。
+转到单素判别式和可沿辅助塔连续比较的表示。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端仍离线，限流解除后使用远端稀疏检出恢复推送。
