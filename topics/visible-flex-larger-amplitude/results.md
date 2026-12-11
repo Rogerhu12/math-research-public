@@ -245,3 +245,5 @@
 - [R2253](results/R2253-rootwise-curvature-transfer-to-the-full-fourth-level-convex-family.md) controls every fourth-level convex selection at full amplitude on 17,006 space–time roots and at common amplitude .004386 over the whole fixed sphere.
 
 - [R2261](results/R2261-independent-spline-position-fields-lower-the-fourth-level-three-contact-price.md) certifies physical spline directions below the old fourth-level three-contact price, reaching 1.344852 parts per billion against the original bound above 1.4720634.
+
+- [R2098](results/R2098-varying-the-positive-time-denominator-under-a-shared-gram-fit.md) Joint changes of the positive Bernstein weights and position controls leave sampled spectral errors above 1.89 ppm on each of three designs.
