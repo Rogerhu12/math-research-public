@@ -1281,7 +1281,7 @@ def sphere_angle_integrals(world,nr=17,nu=59):
                 angular_initial_radius=[m,M],initial_radial_slope_scale=D,initial_rho_squared_mean=A,
                 initial_angular_dirichlet_energy=E0,initial_absolute_radial_laplacian_mean=V,times=rows)
 
-def main(root,aux,out):
+def main(root,aux,out,identity_schema=False):
     initial,rim,_,tab,_=restore(root,aux)
     def read(name):
         paths=sorted(aux.rglob(name));items=[json.loads(p.read_text()) for p in paths]
@@ -1301,6 +1301,7 @@ def main(root,aux,out):
                 raise ValueError('the saved audit belongs to a different fiber')
             f=just
     if 'independent' not in f:
+        if identity_schema:raise ValueError('the unchanged fiber world has not been independently checked')
         from r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers import main as finish_fiber
         f=finish_fiber(root,aux,out,recovered=f,completed_height=h)
     if __import__('os').environ.get('FIFTH_CAP_PHASE_BLOCK') is not None:return
@@ -1338,7 +1339,9 @@ def main(root,aux,out):
     def save():
         record['kept']=[[t,*q] for t,v in kept.items() for q in sorted(v)];temp=path.with_suffix('.tmp');temp.write_text(json.dumps(record));temp.replace(path)
     if not field.proof(c)['admissible']:raise ArithmeticError('origin violates the radial window')
+    if identity_schema:record['zero_layer_on_the_independently_attained_fiber']=True
     save()
+    if identity_schema:return record
     def test_rays(V,guide_field):
         try:return angular_check(V,kept,guide_field)
         except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exc:
