@@ -245,7 +245,7 @@ def field_lipschitz(field,C):
     return total
 
 
-def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint):
+def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False):
     """Solve directly in finite translations on the moving spatial line and plane.
 
     This produces two explicit world movies. The entire initial movie section
@@ -257,8 +257,14 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
     times=np.asarray(times);knots=times[::2]
     if len(times)!=2*len(knots)-1:
         raise ValueError('complete axis clocks require midpoint knots')
-    m=field.n;report=dict(radial_parent_coefficients=radial_coeff.tolist(),times=times.tolist(),
-                           upper_cap_basis='RadialFields.scalar_columns',initial_coefficients_zero=True)
+    m=field.n;first=0 if move_initial else 1
+    report=dict(radial_parent_coefficients=radial_coeff.tolist(),times=times.tolist(),
+                upper_cap_basis='RadialFields.scalar_columns',initial_coefficients_fixed_zero=not move_initial)
+    if move_initial:
+        L=Fraction.from_float(float(field.L[0]));outer=max(field.outer,L)
+        if 2*L>field.cap or L+outer>field.cap:raise ValueError('the free initial ball does not preserve the diameter bound')
+        report['initial_ball']=dict(radius=str(L),outer_bound=str(outer),diameter_upper=str(field.cap),
+                                    metric='pullback of the changed initial position')
     def samples(t,xy):
         return np.concatenate([common(parent,float(t),a[:,0],a[:,1])[0] for a in np.array_split(xy,max(1,int(np.ceil(len(xy)/280))))])
     data=[samples(t,material) for t in times]
@@ -279,7 +285,8 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             far=max(far,float(price.max()))
         return np.array([gram,focal,far])
     def fit(plane,axes):
-        normals=np.vstack((axes[0],axes)).copy()
+        normals=np.array(axes if len(axes)==len(times) else np.vstack((axes[0],axes)),float,copy=True)
+        if normals.shape!=(len(times),3):raise ValueError('an actual set of free world axes is missing')
         for j in range(1,len(normals)):
             if normals[j]@normals[j-1]<0:normals[j]*=-1
         # Validate each literal pair before normalizing its entire interpolating segment.
@@ -288,7 +295,9 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             if min(sum(exact(v)**2 for v in row) for row in (a,b))<Fraction(3,4) or sum(exact(v)*exact(w) for v,w in zip(a,b)) < Fraction(-1,4):
                 raise ArithmeticError('an interpolated literal free axis may vanish')
         rows=[[],[]];vals=[[],[]]
-        for j,z in enumerate(data[1:],1):
+        scal0=field.scalar_columns(init)
+        proj0=np.eye(3)-np.outer(normals[0],normals[0]) if plane else np.outer(normals[0],normals[0])
+        for j,z in enumerate(data[first:],first):
             t=times[j];kk=min(j//2,len(knots)-2)
             w=np.zeros(len(knots));a=(t-knots[kk])/(knots[kk+1]-knots[kk]);w[kk]=1-a;w[kk+1]=a
             P=np.eye(3)-np.outer(normals[j],normals[j]) if plane else np.outer(normals[j],normals[j])
@@ -297,6 +306,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             ii=np.einsum('nji,ni->nj',z[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
             scal=field.scalar_columns(z)
             for typ,h,G in ((0,iv0,g),(1,iv,ii)):
+                if typ==0 and j==0:continue
                 lam,E=np.linalg.eigh(h@G@h.swapaxes(1,2));E=h.swapaxes(1,2)@E
                 for v,value in zip(E.transpose(2,0,1),lam.T):
                     tangent=np.einsum('ni,nij->nj',v,T)
@@ -312,19 +322,28 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                         price=r*value;jac=r*(D2[:,:,None]*(n@P)[:,None]-value[:,None,None]*DG)
                     for sign in (-1.,1.):
                         ii0=np.argsort(sign*price)[-16:];unweighted=csr_matrix(sign*jac[ii0].reshape(len(ii0),-1))
-                        rows[typ].append(hstack([u*unweighted for u in w[1:]],format='csr'))
+                        blocks=[u*unweighted for u in w[first:]]
+                        if typ==0 and move_initial:
+                            base_tangent=np.einsum('ni,nij->nj',v[ii0],T0[ii0])@proj0
+                            base_gradient=np.einsum('ni,nij->nj',v[ii0],scal0[ii0,1:3])
+                            initial_derivative=-2*sign*value[ii0,None,None]*base_gradient[:,:,None]*base_tangent[:,None,:]
+                            blocks[0]=blocks[0]+csr_matrix(initial_derivative.reshape(len(ii0),-1))
+                        rows[typ].append(hstack(blocks,format='csr'))
                         vals[typ].extend(sign*price[ii0])
-        total=(len(knots)-1)*3*m;constraints=[];rhs=[]
+        total=(len(knots)-first)*3*m;constraints=[];rhs=[]
         for typ,group in enumerate(rows):
             mat=vstack(group,format='csr');slack=np.zeros((mat.shape[0],2));slack[:,typ]=-1.
             constraints.append(hstack((mat,csr_matrix(mat.shape),csr_matrix(slack))))
             rhs.extend((float(typ)-np.asarray(vals[typ])).tolist())
         I=speye(total);Z=csr_matrix((total,2))
         constraints.extend((hstack((I,-I,Z)),hstack((-I,-I,Z))));rhs.extend([0.]*(2*total))
+        bounds=[(-.03,.03)]*total
+        if move_initial:bounds[3*field.m:3*m]=[(0.,0.)]*(3*(m-field.m))
         sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),1.,1.4],A_ub=vstack(constraints).tocsr(),
-                    b_ub=rhs,bounds=[(-.03,.03)]*total+[(0.,.03)]*total+[(0.,None),(0.,None)],method='highs')
+                    b_ub=rhs,bounds=bounds+[(0.,.03)]*total+[(0.,None),(0.,None)],method='highs')
         if not sol.success:return normals,None,dict(unresolved=sol.message)
-        C=np.zeros((len(knots),m,3));C[1:]=sol.x[:total].reshape(len(knots)-1,m,3)
+        C=np.zeros((len(knots),m,3));C[first:]=sol.x[:total].reshape(len(knots)-first,m,3)
+        if move_initial and np.any(C[0,field.m:]):raise ArithmeticError('an initial displacement exceeds the protected ball')
         bound=field_lipschitz(field,C)
         factor=min(1.,float(Fraction(3,4)/bound)) if bound else 1.
         C*=factor
@@ -354,6 +373,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             row['new_nonzero_world']=False
             checkpoint(report);continue
         row['new_nonzero_world']=True
+        row['initial_field_actually_changes']=bool(np.any(C[0]))
         row['signed_hemisphere_axis_table']=normals.tolist();row['actual_knot_coefficients']=C.tolist();row['trials']=[]
         test_j=int(np.argmax(np.max(abs(C),axis=(1,2))));test_t=knots[test_j];z=data[2*test_j][::9]
         c_test=axis_controls(times,C,normals,test_t,plane);D=field.scalar_columns(z)@c_test
@@ -372,10 +392,11 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         checkpoint(report)
         for scale in (1.,.5,.25,.125):
             prices=[];cylinder=-np.inf
+            z0,b0,_=saved[0];initial_actual=z0+b0@axis_controls(times,scale*C,normals,0.,plane)
             for t,(z,basis,S) in zip(times2,saved):
                 c=axis_controls(times,scale*C,normals,t,plane)
                 updated=z+basis@c
-                prices.append(clearance(updated,saved[0][0]))
+                prices.append(clearance(updated,initial_actual))
                 # The ambient correction vanishes on the entire cylinder, so the old
                 # waist object supplies exactly the cylinder of the updated world.
                 direct=S.price(updated[inside],np.zeros((*updated[inside].shape,0)))[0]
@@ -389,3 +410,175 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                 break
         checkpoint(report)
     return report
+
+def continue_released_initial_and_moving_axes(root, auxiliary, output):
+    """Restore a real whole-cap candidate and release its induced initial metric."""
+    import json
+    from pathlib import Path
+    from copy import copy
+    from r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist import (
+        restore, make_fields, DiskWorld, DiskAudit, RadialAudit, PhysicalHeight, HeightProfile,
+        AnchorField, RadialFields, FiberWorld, bank, TIMES, TAU, Points, at, tensor,
+        common, WaistContacts, boundary_path_envelope)
+    from r940_correct_the_attained_radial_world_by_both_finite_squared_radius_metric_blocks_and_test_the_real_closed_cap import FixedRoutes, ZeroField
+    from r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers import ReturnedPaths
+    def read(name,prefer_complete=False):
+        all_values=[json.loads(p.read_text()) for p in auxiliary.rglob(name)]
+        if prefer_complete:all_values=[v for v in all_values if 'independent' in v]
+        if not all_values or any(x!=all_values[0] for x in all_values[1:]):
+            raise ValueError(('missing or ambiguous attained world',name))
+        return all_values[0]
+    h=read('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json',True)
+    f=read('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json',True)
+    rec=read('angular_radial_actual_fifth_waist_world_and_its_induced_initial_metric.json')
+    w,rim,_,tab,_=restore(root,auxiliary)
+    ext=make_fields(w,rim,np.asarray(h['angular_controls']),h['waist_extension_order'])[0]
+    base=DiskWorld(w,np.asarray(h['world_coefficients']),ext,h['waist_extension_sigma'])
+    physical=PhysicalHeight(base,HeightProfile(np.asarray(h['height_breaks']),h['degree']),np.asarray(h['coef']))
+    anchors=AnchorField(lambda q:physical.any(0.,q).z,f['collar_height'],np.asarray(f['anchor_material']))
+    fc=np.asarray(f['coef'])
+    if not anchors.proof(fc)['admissible'] or np.max(abs(anchors.points-f['anchor_points']))>1.e-9:raise ArithmeticError('different attained fibers')
+    fibers=FiberWorld(physical,anchors,fc)
+    low,hi=rec['physical_height_windows'][-1];pr=rec['proof']
+    field=RadialFields(rec['support_radii'][0],rec['protected_height'],Fraction(pr['initial_radius_upper']),Fraction(pr['diameter_upper']),(low,hi-low,rec['near_waist_focal_witness']))
+    field.windows=tuple(tuple(a) for a in rec['physical_height_windows']);field.amplitude=tuple(rec['amplitudes'])
+    field.angular_rate=tuple(rec['angular_rates']);field.e=np.asarray(rec['angular_directions'])
+    bank.RNEW=max(bank.RNEW,np.nextafter(float(field.cap/10),np.inf))
+    output.mkdir(exist_ok=True);path=output/'literal_free_axis_cap_worlds_with_their_own_changed_initial_metric.json'
+    report=dict(upper_diameter=str(field.cap),candidates=[],small_initial_support=field.L[0])
+    def save():
+        tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(report));tmp.replace(path)
+    class RealAxisWorld:
+        def __init__(self,mother,clock,controls,normals,plane):
+            self.parent=mother;self.F=mother.F;self.s=mother.s;self.c=mother.c;self.base=mother.base
+            self.ext=mother.ext;self.sigma=mother.sigma;self.cache={};self.clock=np.asarray(clock)
+            self.coef=np.asarray(controls);self.normals=np.asarray(normals);self.plane=plane
+            self.changes_initial=bool(np.any(self.coef[0]))
+        def change(self,z,t):
+            return z+field.scalar_columns(z)@axis_controls(self.clock,self.coef,self.normals,t,self.plane)
+        def point(self,t,y,v,parent=None):
+            q=copy(self.parent.point(float(t),y,v));q.z=self.change(q.z,float(t))
+            if self.changes_initial:
+                Y,V,J,_=bank.map2(y,v,at(t,self.F.mc))
+                orig=self.parent.any(0.,np.c_[Y,V]).z
+                a=Points(self.F.W.p,Y,TAU*V).w;b=Points(self.F.W.p,y,TAU*v).w
+                tr=J.swapaxes(-1,-2)*np.stack((a[0],TAU*a[1]),axis=1)[:,None,:]/np.stack((b[0],TAU*b[1]),axis=1)[:,:,None]
+                T=tr@self.change(orig,0.)[:,1:3];q.inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(-1,-2)))
+            return q
+        def any(self,t,xy):
+            xy=np.asarray(xy);key=float(t),xy.tobytes()
+            if key not in self.cache:
+                if len(self.cache)>36:self.cache.clear()
+                self.cache[key]=self.point(t,xy[:,0],xy[:,1])
+            return self.cache[key]
+    class TruePole:
+        def __init__(self,S,underlying):self.world=S;self.underlying=underlying
+        def pole_jet(self,t):return self.world.change(self.underlying.pole_jet(t)[None],float(t))[0]
+    class FullAudit(DiskAudit):
+        def polar(self,t):
+            z=self.pole.pole_jet(t);z0=self.pole.pole_jet(0.);q=np.linalg.solve(np.linalg.cholesky(z0[1:3]@z0[1:3].T),z[1:3])
+            return float(np.max(abs(np.linalg.eigvalsh(q@q.T)-1))),float(bank.RNEW*abs(tensor(z[None])[3]).max())
+    def raw_world(raw):
+        if not field.proof(raw)['admissible']:raise ArithmeticError('invalid restored radial coefficient')
+        model=FiberWorld(fibers,field,raw)
+        return model,RadialAudit(model,9,23,.441)
+    def view(parent,pole,model,row,plane,scale):
+        C=np.asarray(row['actual_knot_coefficients'])*scale
+        if field_lipschitz(field,C)>=1:raise ArithmeticError('the recovered spatial correction has no uniform positive derivative margin')
+        if np.any(C[0,field.m:]):raise ArithmeticError('a recovered initial field changes points outside the protected ball')
+        body=RealAxisWorld(parent,model['times'],C,row['signed_hemisphere_axis_table'],plane)
+        return body,TruePole(body,pole)
+    raw=np.asarray(rec['coef'])
+    if rec.get('steps') and not np.array_equal(raw,rec['steps'][-1]['coef']):raise ValueError('unidentified retained radial state')
+    if not rec.get('independent') and not rec.get('steps') and np.any(raw):raise ValueError('no identified accepted radial coefficient')
+    candidates=[('saved radial',*raw_world(raw),raw)]
+    modes=rec.get('full_horizontal_world_elimination_from_thirteen_heights',{}).get('free_world_axes',{}).get('literal_line_and_plane_worlds',{})
+    if modes:
+        origin=np.asarray(modes['radial_parent_coefficients']);radial,pole=raw_world(origin)
+        for typ,name in enumerate(('line','plane')):
+            row=modes.get(name,{})
+            if 'accepted_real_factor' in row:
+                model,pole1=view(radial,pole,modes,row,typ,row['accepted_real_factor'])
+                candidates.append((name,model,pole1,origin))
+    k=np.asarray(TIMES);times=np.unique(np.r_[k,(k[:-1]+k[1:])/2])
+    y,v=np.meshgrid(np.unique(np.r_[.001,.008,.029,.102,.26,.55,.75,.97,.997,(np.arange(9)+.419)/9]),(np.arange(21)+.229)/21,indexing='ij')
+    xy=np.c_[y.ravel(),v.ravel()]
+    def evaluate_parent(body,pole):
+        z0=np.concatenate((common(body,0.,*xy.T)[0],pole.pole_jet(0.)[None]));T0=z0[:,1:3]
+        iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)));peak=np.zeros(3)
+        for t in times:
+            z=np.concatenate((common(body,float(t),*xy.T)[0],pole.pole_jet(t)[None]));u=iv@z[:,1:3]
+            C=WaistContacts(body,float(t),[],body.sigma,83,tensor,bank.RNEW)
+            contacts=C.price(z,np.zeros((*z.shape,0)))[0]
+            peak=np.maximum(peak,[abs(np.linalg.eigvalsh(u@u.swapaxes(1,2))-1).max(),bank.RNEW*np.abs(tensor(z)[3]).max(),contacts.max()])
+            body.cache.clear()
+        return peak
+    costs=[]
+    for label,body,pole,raw0 in candidates:
+        p=evaluate_parent(body,pole)
+        costs.append(p[0]+1.4*max(p[1]-1.,0.)+1.5*max(p[2],0.))
+        report['candidates'].append(dict(name=label,complete_registered_grid_gram_focal_cylinder=p.tolist()))
+        save()
+    chosen=int(np.argmin(costs));label,body,pole,raw0=candidates[chosen]
+    report.update(parent=label,selected_radial_coefficients=raw0.tolist(),
+                  parent_axis_definition=modes.get(label) if label in ('line','plane') else None)
+    save()
+    z0=common(body,0.,*xy.T)[0];T0=z0[:,1:3];iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
+    seq=(np.arange(91)+.5)/91
+    trial=np.vstack((np.eye(3),np.c_[np.sqrt(1-seq**2)*np.cos(2.399963*np.arange(91)),np.sqrt(1-seq**2)*np.sin(2.399963*np.arange(91)),seq]))
+    axes=[[],[]]
+    for t in times[1:]:
+        z=common(body,float(t),*xy.T)[0];B=iv@z[:,1:3];g=B@B.swapaxes(1,2)
+        line=[];plane=[]
+        for e in trial:
+            d=B@e
+            line.append(abs(np.linalg.eigvalsh(g-d[:,:,None]*d[:,None,:])[:,-1]-1).max())
+            plane.append(np.sum(d*d,axis=1).max())
+        axes[0].append(trial[np.argmin(line)]);axes[1].append(trial[np.argmin(plane)])
+    def checkpoint(info):
+        report['new_free_initial_worlds']=info;save()
+    info=complete_axis_worlds(body,field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True)
+    report['new_free_initial_worlds']=info;save()
+    data=np.load(next(auxiliary.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
+    eligible=[]
+    for typ,name in enumerate(('line','plane')):
+        row=info.get(name,{})
+        if 'accepted_real_factor' not in row:continue
+        factor=row['accepted_real_factor'];rpt=next(a for a in row['trials'] if a['factor']==factor)
+        scores=rpt['independent_gram_focus_cap_chords']
+        eligible.append((scores[0]+1.4*max(0.,scores[1]-1.)+max(0.,scores[2]-1.)+1.5*max(0.,rpt['new_cylinder']),typ,name,factor))
+    if not eligible:
+        report['conclusion']='the new finite field did not pass the independent material and signed-geometry comparison';save();return
+    _,typ,name,factor=min(eligible)
+    new,final_pole=view(body,pole,info,info[name],typ,factor)
+    report.update(selected_new_world=name,accepted_factor=factor);save()
+    audit=FullAudit(new,55,171,.437);audit.pole=final_pole
+    route=FixedRoutes(new,ZeroField(),data,18);graph=route.graph(new,data);energy=bank.MatrixEnergy(new,25,63)
+    keep={}
+    for t,a,b in rec['kept']:
+        if a<1:keep.setdefault(float(t),set()).add((a,b))
+    times2=np.unique(np.r_[np.linspace(0,1,33),TIMES,tab['time']])
+    measured=audit.aggregate(np.zeros_like(np.asarray(h['world_coefficients'])),times2,graph,energy,keep,True,19)
+    yv,uv=np.meshgrid(np.unique(np.r_[.00045,.006,.018,.055,.13,.177,.33,.695,.89,.979,.997,(np.arange(55)+.387)/55]),
+                      (np.arange(171)+.267)/171,indexing='ij')
+    grid=np.c_[yv.ravel(),uv.ravel()];peak=-np.inf;worst=None
+    for t in times2:
+        t=float(t);extra=np.array(sorted(keep.get(t,[]))).reshape(-1,2)
+        xy1=np.vstack((grid,extra[extra[:,0]<1.]));q=new.any(t,xy1).z
+        S=WaistContacts(new,t,[],new.sigma,343,tensor,bank.RNEW)
+        p,l,*_=S.price(q,np.zeros((*q.shape,0)));ix=np.unravel_index(np.argmax(p),p.shape)
+        if p[ix]>peak:peak=float(p[ix]);worst=[t,(-1,1)[ix[0]],xy1[ix[1]].tolist(),peak,float(l[ix])]
+        for i in np.argsort(p.max(axis=0))[-3:]:keep.setdefault(t,set()).add(tuple(xy1[i]))
+        new.cache.clear();body.cache.clear();fibers.cache.clear()
+    old=measured['contact'];measured['contact']=max(old,peak)
+    measured['score']+=1.5*(measured['contact']-old);measured['all_cylinder']=worst
+    ReturnedPaths(new,ZeroField(),auxiliary).record(measured,np.zeros(1))
+    report.update(independent_new_world=measured,waist_paths=boundary_path_envelope(graph,rim,new),
+                  material_hotspots=[[t,*p] for t,rows in keep.items() for p in sorted(rows)]);save()
+    print('NEW FREE INITIAL BALL AND ACTUAL SPATIAL AXIS CAP',name,factor,measured['gram'],measured['focus'],measured['contact'],measured['network_peak'],measured['energy_peak'],flush=True)
+
+
+if __name__=='__main__':
+    import sys
+    from pathlib import Path
+    continue_released_initial_and_moving_axes(*(Path(arg) for arg in sys.argv[1:4]))
