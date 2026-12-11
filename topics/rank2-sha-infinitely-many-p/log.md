@@ -111,3 +111,5 @@
 2026-12-11 08:44:57 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1981。在原两条 Robert 的标记覆盖上计算庞加莱线丛真正的 Brauer 下降障碍，用同一个 Rankin–Eisenstein 单位给出所有幂的精确指数。确定固定域、低层及两原曲线的 Picard 零分量修正对该阶的影响。
 
 2026-12-11 08:46:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1982。在真行列式陪集上由末端新性与共轭提取2、3、5处主同余特征迹，并投单个旧局部简单型中的一条线。进一步以实际稳定子插入完全分离5端简单型，3端最多留6种、2端最多2种，故每个细化迹至多涉及12种旧表示类型。未界定全局Galois重数或证明对角非零。
+
+2026-12-11 08:49:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1980补证：Complementary Jacobi quadrature and a linear window of complete marked residue moments。两类真实临界结点给互补 Jacobi 求积；原标记原函数在全部 p 个结点的前 m 个留数矩为固定 E₂ 系列乘同一原系数。
