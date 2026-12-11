@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8863ff319f70d4ae40d06e460faf5e317bdfe36b
+最近读过的提交：8f3622058800519e23eac201b8a2d7442e84d4ae
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[原 Hankel 换列的固定 beta 积分](notes/2026-12-11-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)及[真实标记的 Lamé 残数](notes/2026-12-11-the-actual-marked-residues-on-the-commutator-elliptic-curve-and-their-return-at-the-ordinary-critical-points-of-a-fixed-lame-equation.md)保留完整原列、椭圆端点及除 $p$ 分子。分母方程固定，原随 $p$ 变化的完整分子仍须非零。
 
 ## 新增数学结论
-
-### R1975：A single calibrated principal prime reading both native Robert coordinates at every depth
-
-一个标定的主素位在任意深度同时读取原 Robert 二阶导数的两条 Tate 边界；多个研究素数可共用同一有理素数。另给无需主性时由全局单位根式场判别式推出的显式素数界。[完整证明](results/R1975-a-single-calibrated-principal-prime-reading-both-native-robert-coordinates-at-every-depth.md)。
 
 ### R1976：Fixed beta quadrature and the least polar degree of a primitive for the original supersingular Hankel column
 
@@ -35,3 +31,7 @@
 ### R1978：Weil component multipliers and the exact cubic self-twist of the inertia operator on the original finite level
 
 区分全Weil组件自然Hecke与补行列式Hecke。已付逐组件测试仅可能读平凡权及χ−3，后者在原层经3端明确投影后由有理九次同源把迹精确化成原无权迹的线性组合，所见跨χ−3块非零等价于同投影上的自然Hecke对角非零。未证明该对角非零。[完整证明](results/R1978-weil-component-multipliers-and-the-exact-cubic-self-twist-of-the-inertia-operator-on-the-original-finite-level.md)。
+
+### R1979：The two divided unary returns and the fixed Lamé primitive next to the original inert harmonic
+
+原权 p+2 调和分子逐矩形格作精确二重整除。每个超奇异点只需两个定 Lamé 方程的半长 Taylor 系数取第二位，其余全用剩余域。相邻次数的双线性原函数等于一个固定有理级数剔除同时整除项，尚须原全和非零。[完整证明](results/R1979-the-two-divided-unary-returns-and-the-fixed-lame-primitive-next-to-the-original-inert-harmonic.md)。
