@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1817（Four small CM multipliers and one bounded generator with all study factors admissible）**。每个大倍增区间有下界为 X/log²X 量级的分裂导子，所有研究因子均大且合用，四个固定小次数复乘同时生成完整单侧轨道。[完整证明](results/R1817-four-small-cm-multipliers-and-one-bounded-generator-with-all-study-factors-admissible.md)。
+
 - **R1816（One rational Euler primitive on all inert critical disks without a tame projector）**。按素数依次施加两步 Frobenius，得到一条不筛角的固定有理级数。在各惯性临界圆盘上，显式统一整化后的极点无界恰检测原通常有限。[完整证明](results/R1816-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)。
 
 - **R1815（One compatible quadratic on all tame directions in the ramified test and two coordinates sufficient after any prescribed tail）**。全部驯斜率的两枚野局部检验可归一为同一个二次式和一个仿射式。若有失败，固定至多两个素数即可在任意指定其他斜率后仍使大部分取值失败。[完整证明](results/R1815-one-compatible-quadratic-on-all-tame-directions-in-the-ramified-test-and-two-coordinates-sufficient-after-any-prescribed-tail.md)。

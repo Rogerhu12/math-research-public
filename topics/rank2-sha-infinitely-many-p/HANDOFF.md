@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6a9345877e1eacfb34e7466a2240b9d9791bb794
+最近读过的提交：58754bb05f0d7a363064d96175856f6f400701c7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -25,10 +25,6 @@
 
 ## 新增数学结论
 
-### R1812：A single rational heat germ with disjoint native and nonnative inert Frobenius spectra
-
-同一个有理热核的平凡角及其余角在惯性处有互不相交的有号 Frobenius 谱。两个固定次数的因子在全角去除背景，临界分母仅检测原通常主部。[完整证明](results/R1812-a-single-rational-heat-germ-with-disjoint-native-and-nonnative-inert-frobenius-spectra.md)。
-
 ### R1813：Primitive slopes at many one-sided primes for one study prime
 
 同一研究素数下任意多至幂次个单侧导子的完整乘积，在超过八分之五的本原斜率上得到同一有界阶且可指定非平凡 Frobenius 值。两个原值的相对迹另有精确秩。[完整证明](results/R1813-primitive-slopes-at-many-one-sided-primes-for-one-study-prime.md)。
@@ -44,3 +40,7 @@
 ### R1816：One rational Euler primitive on all inert critical disks without a tame projector
 
 按素数依次施加两步 Frobenius，得到一条不筛角的固定有理级数。在各惯性临界圆盘上，显式统一整化后的极点无界恰检测原通常有限。[完整证明](results/R1816-one-rational-euler-primitive-on-all-inert-critical-disks-without-a-tame-projector.md)。
+
+### R1817：Four small CM multipliers and one bounded generator with all study factors admissible
+
+每个大倍增区间有下界为 X/log²X 量级的分裂导子，所有研究因子均大且合用，四个固定小次数复乘同时生成完整单侧轨道。[完整证明](results/R1817-four-small-cm-multipliers-and-one-bounded-generator-with-all-study-factors-admissible.md)。
