@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-an-independent-dyadic-endomorphism-test-for-both-actual-descent-classes**](results/R2119-an-independent-dyadic-endomorphism-test-for-both-actual-descent-classes.md) 已证明。整 B2 且 3 恰整除 p+1 时，二处的两个下降指数可独立从固定特征二超奇异曲线的度 p 自同源及三挠标记计算。给出一条必须与奇素数乘积在三进单位线中吻合的显式等式。
+
+等式仍允许 Cartan 在二处的不同位置及不同亏损素数分布。应同时利用同一标记的局部幂剩余和实际有理点提升障碍。 继续检验 9 整除 p+1 时按三个较大轨道求和的下降，及辅助层标量 Frobenius 的下一位。
+
 [**R2119-both-individual-descent-classes-from-the-ordered-binary-cover-of-the-actual-b2-blocks**](results/R2119-both-individual-descent-classes-from-the-ordered-binary-cover-of-the-actual-b2-blocks.md) 已证明。整 B2 且 3 恰整除 p+1 时，给每个真实同源邻点加上二挠全序，显式提升到 1−ω 覆盖。实际两条有理三分之一点的下降类分别由 p 处的原点约化及各亏损素数的符号唯一确定，三进两种情形全含。此前至多三组的歧义消除。
 
 这些确定的类仍须由同一对实际有理点实现。尚需排除其全局实现及更深三次层中的实际细块。 在三进接触深度为三的倍数时另以 CM 特殊纤维上的二挠置换确定符号。下一步独立计算二处的约化并比较。
