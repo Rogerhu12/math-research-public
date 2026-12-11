@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1891（The integral Dwork annulus readings of the original signed determinant and its old vertical parameters）**。平凡驯角的相邻有号整数之比由原 Mellin 单位所定义的一枚整 Dwork 测度的环带质量和有限个多项式根精确读取。逐个校正规范后的旧竖赋值可确定单层符号，并得 A_n≡±1 mod q^{n−1}，每次激活的真实外理想范数至少为 (q^{n−1}−1)²。[完整证明](results/R1891-the-integral-dwork-annulus-readings-of-the-original-signed-determinant-and-its-old-vertical-parameters.md)。
+
 - **R1890（Balanced sources and isolated actual directions with the common modulus and positive Frobenius projection）**。共同平方自由模 n 下，借 F_w 有理标记点和 q 图混合，≍w 个均衡源有某 p∣n 的正 Frobenius 投影非恒定。选大固定 d_q 后单圆 Weil 界压过所有短同余碰撞，逆取 a=wqu−D 得真实线性权 m=±1 的单方向非零项。完整同构类先合并，其他类同时撞入该方向的比例趋零。[完整证明](results/R1890-balanced-sources-and-isolated-actual-directions-with-the-common-modulus-and-positive-frobenius-projection.md)。
 
 - **R1889（The common squarefree modulus on a fixed genus and the rational Frobenius projection）**。在共同平方自由 n 上直接用 E(F_w) 的 n 阶点及 Frobenius 加号投影取代形变对数。含判别式被 w² 整除的全部项，转移到 a s²+7x²+7y²+c²=wq² 一条整壳。全和非零给 usual 主部为零的因子。[完整证明](results/R1889-the-common-squarefree-modulus-on-a-fixed-genus-and-the-rational-frobenius-projection.md)。
