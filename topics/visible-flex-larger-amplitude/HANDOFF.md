@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 6fb3acdc7d61cb67b8e39f2fb46fba8d20180318
+Latest README comparison: d977e10c65fac83fe743ac91e029a767391631ab
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/70be8fd2d88825077efc41df896367d5c9a9f544/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -39,3 +39,5 @@ Latest README comparison: 6fb3acdc7d61cb67b8e39f2fb46fba8d20180318
 [R1858](results/R1858-signed-endpoint-integrals-and-spatial-derivatives-of-the-actual-positions.md) independently differentiates the R1824 positions at three increments. The normalized E discrepancy against the old jet computation is near 2e-8 but the target errors remain at the scale of .005 to .008. Signed endpoint quadrature resolves both volume changes. Exact mean-curvature balance remains separate.
 
 [R1845](results/R1845-an-initial-mirror-meridian-of-the-raised-saddle-body-is-too-short-for-any-isometric-terminal-image.md) rules out every exact common-metric completion of the R1879 raised input having the initial positive-x mirror geodesic, positive radial ordering and the J images of its interior balls. The initial length is below 7.933r+1.252 while the same geodesic in any terminal placement exceeds 7.85+1.41r for r=D0/10, without terminal symmetry.
+
+[R1895](results/R1895-two-actual-geodesic-fronts-and-a-terminal-length-gate-on-the-aligned-raised-saddle.md) gives two physical geodesic developments and their common oblique disk incidence. Four full closed blends failed, with all final lengths below a proved terminal curvature-and-heading lower bound.

@@ -1,0 +1,164 @@
+{
+  "source": {
+    "revision": "63ef384803b07e07be73be1da63dffcc848b3844",
+    "workflow": ".github/workflows/larger-6b811939-raise605-two-geodesic-fronts.yml",
+    "files": [
+      {
+        "name": "two_fronts.py",
+        "terminator": "TWO_FRONTS_WORD",
+        "bytes": 10941,
+        "sha256": "d03d7fb6d599c298385d7945a7811ce4231aee5234bff40201bbfd648a870cc6"
+      }
+    ]
+  },
+  "original_helpers": "Use the R1887 source manifest and extractor; the workflow verifies the original four_turn_rim.py, star_port_geometry.py and raised_chamber.py identities.",
+  "run": 48744551866,
+  "input_run": 48740765595,
+  "settings": "same R1879 disk yaw zero, H=4.35+1.7*S(2t). 5x24x24 and 7x32x32 time/angle/step; twice as many angle/steps and 2nt-1 times at each independent audit. Two optimization passes per level, maxiter=26,32. Four original terminal controls read without refitting.",
+  "words": [
+    {
+      "word": "fair",
+      "job": 149844798587,
+      "original": "287ce89a02854d431147a047640d9d7f71a6567b171e044255d0bac8f9cd73fa",
+      "artifact": "raised-two-fronts-fair-48744551866",
+      "output": [
+        " 9600 two_fronts.json",
+        " 5040 two_fronts.npz",
+        "98085700101140c6c4b21f5329bc23f650e520495b93fbb04caaeb473d543594  two_fronts.json",
+        "85d8062e13f73d691411413bd6b2d9293cd4fd38df3f6e475417da275562761b  two_fronts.npz",
+        "SHA256 digest of uploaded artifact zip is d5b026a511ef7ac5c4b3a2948ce6dbe1288b28dd987fdc582d22e6ef2e38959e",
+        "Artifact raised-two-fronts-fair-48744551866 has been successfully uploaded! Final size is 9500 bytes. Artifact ID is 16500697813"
+      ],
+      "iterations": [
+        [
+          [
+            26,
+            90
+          ],
+          [
+            26,
+            94
+          ]
+        ],
+        [
+          [
+            29,
+            125
+          ],
+          [
+            32,
+            104
+          ]
+        ]
+      ]
+    },
+    {
+      "word": "arc",
+      "job": 149844799016,
+      "original": "7bf3e37e9ed448a29fc94f5604232fc1f50af001d0334a67d8557c46209c041c",
+      "artifact": "raised-two-fronts-arc-48744551866",
+      "output": [
+        " 9528 two_fronts.json",
+        " 5081 two_fronts.npz",
+        "93a0d53d663f0a5f351213920e285193cdf1185cf2741549756e7a5fa1659f76  two_fronts.json",
+        "ff372f1cedfd80eb9f68b22d53e94d23d33c5b9b2af87dcfdfcf875f7daff45d  two_fronts.npz",
+        "SHA256 digest of uploaded artifact zip is acea9b5ef6025f65e64b9fd3cfdab6d7bd1d195e9b485bdb885f33c5fdcd0d9b",
+        "Artifact raised-two-fronts-arc-48744551866 has been successfully uploaded! Final size is 9470 bytes. Artifact ID is 16501140210"
+      ],
+      "iterations": [
+        [
+          [
+            26,
+            58
+          ],
+          [
+            26,
+            71
+          ]
+        ],
+        [
+          [
+            32,
+            58
+          ],
+          [
+            32,
+            168
+          ]
+        ]
+      ]
+    },
+    {
+      "word": "long",
+      "job": 149844799042,
+      "original": "903b57ebc9424a5b01d6a3ae3bd1aaacc50d2790e0013943adf99d29f9471f7d",
+      "artifact": "raised-two-fronts-long-48744551866",
+      "output": [
+        " 9471 two_fronts.json",
+        " 5104 two_fronts.npz",
+        "2d404be88ed48edd8f40f8826af5e7e811328c51f16eaf5fe2e787da9ba40c42  two_fronts.json",
+        "c92b7bb88393ee22ce4599673164d810d6eefd20fd813eaa198b1b739bed8072  two_fronts.npz",
+        "SHA256 digest of uploaded artifact zip is a663ca9fd4fda39e963960283258f18687bce8199c0a6f0e6c549f0bed557fbe",
+        "Artifact raised-two-fronts-long-48744551866 has been successfully uploaded! Final size is 9446 bytes. Artifact ID is 16499848629"
+      ],
+      "iterations": [
+        [
+          [
+            26,
+            76
+          ],
+          [
+            26,
+            147
+          ]
+        ],
+        [
+          [
+            32,
+            95
+          ],
+          [
+            32,
+            87
+          ]
+        ]
+      ]
+    },
+    {
+      "word": "dense",
+      "job": 149844799102,
+      "original": "011c7a73ca01485decaab95be2059143bcc1f43983c439beb4c487a9c287d1cf",
+      "artifact": "raised-two-fronts-dense-48744551866",
+      "output": [
+        " 9574 two_fronts.json",
+        " 5113 two_fronts.npz",
+        "107f7def932c6246d99ad369272ba5844261078d0586f44266e8479bac31f6d3  two_fronts.json",
+        "3b4c19b4d1317653198deb674cd5a8e57c97f0d9086b86837ad1906abe71e733  two_fronts.npz",
+        "SHA256 digest of uploaded artifact zip is 6297ff268ca8607ddcbf7f4e840a97ccd657d9f0a1bad8d787a920ea3c0854cd",
+        "Artifact raised-two-fronts-dense-48744551866 has been successfully uploaded! Final size is 9539 bytes. Artifact ID is 16500322484"
+      ],
+      "iterations": [
+        [
+          [
+            26,
+            121
+          ],
+          [
+            26,
+            208
+          ]
+        ],
+        [
+          [
+            25,
+            153
+          ],
+          [
+            32,
+            146
+          ]
+        ]
+      ]
+    }
+  ]
+}
