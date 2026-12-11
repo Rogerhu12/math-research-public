@@ -33,9 +33,69 @@ def angle_basis(cfg,t,y,a):
         base.append(q.ravel())
     return np.stack(base),ops
 
+class PhysicalGeometry:
+    """Use only the true physical graph. No obsolete auxiliary meridian chart or its guards."""
+    def __init__(self,grid,cfg,t):
+        self.grid=grid;self.cfg=cfg;self.time=t;self.body=self
+        self.y=grid.y;self.ix=grid.ix
+        self.n=grid.n;self.p=grid.ops[0].shape[1];self.k=0
+    def evaluate(self,h,jac=False,info=False):
+        o=self.grid;cfg=self.cfg
+        H,U,A,B,C,AA=np.stack([O@h for O in o.ops[:6]])+o.base[:6]
+        Z=o.vertical[0];V=o.vertical[2];T=o.vertical[5]
+        rho=H+AA
+        if np.min(rho)<=0:raise ValueError("horizontal convex section")
+        speed=np.hypot(V,U)
+        c=V/(rho*speed);b=C/speed;tau=(U*T-B*V)/speed**3
+        s12=-c*b;s22=tau+c*b*b
+        middle=.5*(c+s22);gap=np.hypot(.5*(c-s22),s12)
+        radius=np.sqrt(H*H+A*A+Z*Z);R=cfg["R"]
+        if info:
+            def peak(x):
+                j=int(np.argmax(x));iy,ia=divmod(j,len(self.ix))
+                return [float(x[j]),float(self.y[iy]),float(self.ix[ia])]
+            return dict(focal=peak(R*(abs(middle)+gap)),nest=peak(R*abs(tau)),radius=peak(radius),
+                horizontal=float(np.min(rho/np.repeat(np.cos(np.pi*self.y/2),len(self.ix)))),
+                pole=[cfg["height"],cfg["height"]/cfg["pole"]**2])
+        vals=[];rows=[]
+        def push(excess,weight,sharp,coeff):
+            u=np.maximum(excess,0.)
+            vals.append(weight*np.where(u<sharp,u*u/(2*sharp),u-sharp/2))
+            if jac:
+                gain=weight*np.minimum(u/sharp,1.)
+                rows.append(sum(weighted(o.ops[i],gain*x) for i,x in coeff.items()))
+        def form(dc,db,dt):
+            dr=-dc*c/rho
+            return {0:dr,5:dr,1:-(dc*c+db*b+3*dt*tau)*U/speed**2+dt*T/speed**3,
+                3:-dt*V/speed**3,4:db/speed}
+        angle=.5*np.arctan2(2*s12,c-s22)
+        zero=np.zeros(self.n)
+        for sign in [1,-1]:
+            m,n=np.cos(angle),np.sin(angle)
+            if sign<0:m,n=-n,m
+            e=m-b*n
+            push(sign*R*(middle+sign*gap)-cfg["focus"],cfg["bend"],cfg["hinge"],
+                form(sign*R*e*e,-2*sign*R*c*e*n,sign*R*n*n))
+            push(sign*R*tau-cfg["focus"],cfg["bend"],cfg["hinge"],
+                form(zero,zero,sign*R+zero))
+        if self.time==0:
+            push(radius-cfg["outer"],cfg["price"],cfg["radial_soft"],{0:H/radius,2:A/radius})
+        if not jac:return np.concatenate(vals)
+        M=sp.vstack(rows,format="csr");M.eliminate_zeros()
+        return np.concatenate(vals),M
+
+def install_geometry():
+    # Grid.scales were used by legacy Hessian prices. They play no role in the registered loss.
+    class Geometry:
+        def __init__(self,cfg,t,y,a,seed):
+            self.k=0;self.p=(len(cfg["knots"])-2)*(cfg["modes"]+1)
+    w.a.Geometry=Geometry
+
 class Patch(reg.BasePatch):
     def __init__(self,cfg,t,y,a,seed):
-        super().__init__(cfg,t,y,a,seed)
+        p=(len(cfg["knots"])-2)*(cfg["modes"]+1)
+        super().__init__(cfg,t,y,a,np.zeros(p))
+        self.domain=PhysicalGeometry(self.g,cfg,t)
         self.angle_base,self.angle_ops=angle_basis(cfg,t,y,a)
         self.nphi=self.q;self.nangle=self.angle_ops[0].shape[1]
         self.q+=self.nangle
@@ -127,7 +187,9 @@ def fit_angle(cfg,t,seed,local):
         np.concatenate([np.linspace(a,b,subdiv+1)[1:] for a,b in zip(knots[1:-1],knots[2:])])]
     y=full[1:-1]
     angles=np.linspace(0.,np.pi/2,81)
-    o=reg.BasePatch(cfg,t,y,angles,(1-t)*seed[0]+t*seed[1])
+    p=(len(cfg["knots"])-2)*(cfg["modes"]+1)
+    o=reg.BasePatch(cfg,t,y,angles,np.zeros(p))
+    o.domain=PhysicalGeometry(o.g,cfg,t)
     d=gn.fields(o,local);n=len(y);m=len(angles)
     C,S,_,rho=w.a.s.oval(cfg,t,angles)
     edge=np.zeros((1,m))
@@ -154,6 +216,43 @@ def fit_angle(cfg,t,seed,local):
     fit=[float(np.max(abs(A@coeff-v))) for A,v in zip(ops,rhs)]
     log("FREE_ANGLE_INITIAL_PROJECTION",time=t,angle_and_first_errors=fit,coefficients=len(coeff))
     return coeff
+
+def refine_space(data,cfg):
+    if "source_basis" not in cfg:return data
+    old=cfg["source_basis"]
+    if "angle_modes" not in data:raise ValueError("the free angle field is required for nested refinement")
+    rows=[]
+    def transform(name,width,old_modes,modes):
+        knots=old[name];fine=cfg[name]
+        left,right=width
+        assert set(knots)<=set(fine) and modes>=old_modes
+        base=BSpline(np.r_[[0.]*5,knots,[1.]*5],np.eye(len(knots)+4)[:,left:-right],5)
+        refined=base
+        for u in sorted(set(fine)-set(knots)):refined=refined.insert_knot(u)
+        assert len(refined.c)==len(fine)+4
+        assert np.max(abs(refined.c[:left]))<1.e-14 and np.max(abs(refined.c[-right:]))<1.e-14
+        T=refined.c[left:-right]
+        test=np.unique(np.r_[fine,np.linspace(0.,1.,511)])
+        after=BSpline(np.r_[[0.]*5,fine,[1.]*5],np.eye(len(fine)+4)[:,left:-right],5)
+        errors=[float(np.max(abs(after(test,j)@T-base(test,j)))/max(1.,np.max(abs(base(test,j))))) for j in range(3)]
+        if max(errors)>2.e-12:raise ValueError("spatial spline inclusion")
+        rows.append(dict(name=name,from_modes=old_modes,to_modes=modes,jet_errors=errors))
+        return sp.kron(sp.csr_matrix(T),sp.eye(modes,old_modes,format="csr"),format="csr")
+    H=transform("knots",(3,3),old["modes"]+1,cfg["modes"]+1)
+    F=transform("potential_knots",(4,4),old["potential_modes"]+1,cfg["potential_modes"]+1)
+    T=transform("angle_knots",(3,2),old["angle_modes"],cfg["angle_modes"])
+    P=transform("profile_knots",(3,3),1,1)
+    U=sp.block_diag([F,T],format="csr")
+    x=data["X"];nh=len(data["physical_times"]);nf=len(data["scalar_times"])
+    k=1+P.shape[1];p=H.shape[1]
+    physical=x[k+1:k+1+nh*p].reshape(nh,p)
+    scalar=x[k+1+nh*p:].reshape(nf,U.shape[1])
+    z=np.r_[x[0],P@x[1:k],x[k],(H@physical.T).T.ravel(),(U@scalar.T).T.ravel()]
+    B=H@data["B"]
+    log("EXACT_SPATIAL_INCLUSION",basis=rows,unknowns_before=len(x),unknowns_after=len(z),
+        correction_columns=B.shape[1],correction_rank=int(np.linalg.matrix_rank(B)))
+    return dict(X=z,B=B,axes=data["axes"],seed=data["seed"],physical_times=data["physical_times"],
+                scalar_times=data["scalar_times"],angle_modes=cfg["angle_modes"])
 
 def initialize(data,o,integral,cfg):
     X=data["X"];k=o.k;p=o.p;q0=o.f.obj[0].nphi
@@ -215,18 +314,19 @@ def audit(o,x):
     assert min(r["gram"] for r in rows if "gram" in r)<2.e-5
 
 def main():
-    w.a.install();w.a.install_patch();w.Patch=Patch;w.Family=Family
+    install_geometry();w.Patch=Patch;w.Family=Family
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     file=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
-    data=np.load(file,allow_pickle=False);seed=data["seed"]
-    integral=driver.g.Integrals(cfg);integral.B=data["B"];integral.axes=data["axes"].tolist()
+    data=refine_space(np.load(file,allow_pickle=False),cfg);seed=data["seed"]
+    integral=driver.g.Integrals(cfg,cfg.get("radial_order",16),cfg.get("angular_order",64))
+    integral.B=data["B"];integral.axes=data["axes"].tolist()
     x=None;rows=[]
     def save(path,z,**kw):
         temp=out/"angle-current.tmp"
         with temp.open("wb") as handle:
             np.savez_compressed(handle,X=z,seed=seed,B=integral.B,axes=np.array(integral.axes),
-                implicit=True,quad=np.array([16,64]),physical_times=np.array(cfg["physical_times"]),
+                implicit=True,quad=np.array([cfg.get("radial_order",16),cfg.get("angular_order",64)]),physical_times=np.array(cfg["physical_times"]),
                 scalar_times=np.array(cfg["scalar_times"]),angle_modes=cfg["angle_modes"],**kw)
         temp.replace(path)
         return hashlib.sha256(path.read_bytes()).hexdigest()
