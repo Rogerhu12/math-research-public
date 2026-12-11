@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-outside-inertia-at-every-ramified-prime-via-two-distinct-tori",
+  "summary": "把 R1851 的真实外型阶四分歧总权重改进到 W_out≪H/p+√(p(H+1)log p)+p log p，故 H/(p log p)→∞ 时 log|Disc K|=o(H)。在实际 Cartan 和外元中心化子产生的每个标架逐素证明权重，不引入额外共轭损失。",
+  "gap": "小判别式的对数与高度之比尚不能排除实际 Cartan 域。还需处理 H=O(p log p)，并从强根基上界得到无条件矛盾。",
+  "more": "将线性型惯性也纳入并与 J、J−1728 的完幂分解结合，分析强 abc 型例外序列必须满足的附加限制。",
+  "msg": "sharpen the full outside inertia and Cartan discriminant bound down to the p log p height scale"
+ }
+]
