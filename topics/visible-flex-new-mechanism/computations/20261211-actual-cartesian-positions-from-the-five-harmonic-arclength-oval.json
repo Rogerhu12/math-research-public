@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.2982,
+  "R": 0.299,
   "knots": [
     0,
     0.008,
@@ -50,79 +50,74 @@
   ],
   "time_controls": [
     0,
+    0.25,
     0.5,
+    0.75,
     1
   ],
   "schedule": [
     {
       "steps": 16,
-      "angles": 51,
-      "shift": 0.089,
+      "angles": 43,
       "off": [
-        0.049,
-        0.329,
-        0.669,
-        0.912
+        0.07,
+        0.461,
+        0.824
       ],
+      "shift": 0.257,
+      "spec": 2.6,
+      "threshold": 0.012,
+      "hinge": 0.005,
+      "price": 20,
+      "orient": 2.8,
+      "mu": 0.00033,
+      "bend": 3.5,
+      "focus": 0.964,
       "times": [
         0,
-        0.125,
-        0.25,
-        0.375,
+        0.119,
+        0.19230769230769232,
+        0.346,
         0.5,
-        0.625,
-        0.75,
-        0.875,
+        0.714,
+        0.866,
         1
-      ],
-      "focus": 0.965,
-      "bend": 4.8,
-      "orient": 2,
-      "hinge": 0.0045,
-      "spec": 3.6,
-      "threshold": 0.015,
-      "price": 24,
-      "mu": 0.0014,
-      "slabs": 32
+      ]
     },
     {
-      "steps": 26,
-      "angles": 63,
-      "shift": 0.511,
+      "steps": 23,
+      "angles": 56,
       "off": [
-        0.022,
-        0.154,
-        0.429,
-        0.694,
-        0.955
+        0.043,
+        0.325,
+        0.651,
+        0.914
       ],
+      "shift": 0.724,
+      "spec": 3.7,
+      "threshold": 0.008,
+      "hinge": 0.003,
+      "price": 20,
+      "orient": 3,
+      "mu": 0.000066,
+      "bend": 4.2,
+      "focus": 0.974,
       "times": [
         0,
-        0.075,
-        0.159,
-        0.25,
-        0.33333,
-        0.375,
-        0.45,
-        0.565,
-        0.643,
-        0.75,
-        0.849,
-        0.933,
+        0.068,
+        0.152,
+        0.19230769230769232,
+        0.278,
+        0.396,
+        0.513,
+        0.649,
+        0.793,
+        0.922,
         1
-      ],
-      "focus": 0.972,
-      "bend": 5.3,
-      "orient": 2.2,
-      "hinge": 0.0032,
-      "spec": 4.4,
-      "threshold": 0.012,
-      "price": 26,
-      "mu": 0.00054,
-      "slabs": 36
+      ]
     }
   ],
-  "continuation": "On the full fixed 42-step physical motion eliminate all three components of the material tensor pointwise by direction exchange and two-sided Loewner constraints. Check the four-contact sharp example and compare with endpoint, all-pair and explicit candidate prices.",
+  "continuation": "Return to the continuous 42-step marked family. Free two additional physical time controls and the common pole determinant. Use the actual Gram matrices against the time-zero map and the active clock pair from the fixed-motion metric elimination. For independent meshes compare all clocks, evaluate both a single mean reference and the price optimized over all static tensors. Keep exactly the physical arclength waist, full 14 time directions and hinge tests at R=.299.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -152,7 +147,13 @@
     0.24367155,
     3.010934041140854,
     2.8979271113514886,
-    2.7397174
+    2.7397174,
+    0.00495,
+    2.85272,
+    2.87533,
+    0.0103,
+    0.0361,
+    3.118
   ],
   "ys": [
     0.069749,
@@ -176,9 +177,15 @@
     0.00782,
     0.0093,
     0.17025,
-    0.199857
+    0.199857,
+    0.012081,
+    0.078731,
+    0.093953,
+    0.082601,
+    0.0853,
+    0.0887
   ],
-  "outer": 1.487,
+  "outer": 1.4875,
   "speed_knots": [
     0,
     0.032,
@@ -206,8 +213,8 @@
     }
   ],
   "gap": 0.8988,
-  "turn_weight": 15,
-  "gap_weight": 1480,
+  "turn_weight": 13,
+  "gap_weight": 2500,
   "source_knots": [
     0,
     0.008,
@@ -246,8 +253,7 @@
     1
   ],
   "odd_terms": 5,
-  "chunk": 480,
-  "tolerance": 1.2e-8,
+  "chunk": 380,
   "checks": [
     {
       "angles": 139,
@@ -280,5 +286,7 @@
       "clocks": 53
     }
   ],
-  "aggregate": "Reuse the radial panel marks explicitly and compute the two independent full windows."
+  "tolerance": 2e-8,
+  "center": 0,
+  "links": []
 }
