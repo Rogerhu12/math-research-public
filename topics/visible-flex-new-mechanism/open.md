@@ -76,7 +76,7 @@
 
 
 
-[全时任意共同g的腰部判据](results/R940-a-waist-variation-detects-one-common-unrestricted-metric-on-the-entire-moving-closed-sphere.md) 固定真实初盘，用带标调和坐标的面积与三能量测度，零值等价全时同度量。允许腰旁内侧半转局部时空变分时，任何C²局部极小都是零值；双盘重标沿镜腰C²匹配。仍须取得这种极小或构造零值及全管。
+[加权内法偏移](results/R940-positive-weighted-support-of-the-inner-offset-gives-a-full-tube-even-with-saddle-poles.md) 主率受1/R控制且存在共同对称正定A使内偏移的NᵀA(X−b−RN)非负，则整管成立，允许极鞍。竖权可用一维精确窗。
 
 [统一纬圈权](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 90步后谱.069299、焦.97048、嵌套1.009563、初半径1.489215。自由极高与定行列式同付。九频负极喷续47步实谱.031753、焦1.097574。
 
@@ -86,7 +86,7 @@
 
 [改三项共同积分的实物](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#free-common-integrals-and-a-targeted-change-of-the-second-moment) 又101步实物，33时焦.964622、嵌套.952182，二次矩差.05361→.01153，双通量估误底.00012147，但(2,8)矩峰.009006→.013652。接56步物形与调和密度联改，九时谱.08112、焦1.03772。[四测度真实改形](notes/R940-actual-half-turn-physical-disks-changed-by-the-four-marked-harmonic-measures-and-the-full-registered-spectrum.md) 50步面积矩差.00564→.003095，九时三能量矩峰.002178，17时整谱.034141、焦1.07104，接共轭边界载荷。
 
-[柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 仅两轴极点、极高差≥2R、主率绝对值≤1/R且水平X·N≥R|N|²，给完整闭面嵌入和管；不要求水平截面凸或K/c受控。[八个自由腰系数](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#eight-active-arclength-curvature-coefficients) 85步17时谱.045757、焦.989265、嵌套1.1951、初半径1.48917、轴差.898853，旧水平充分条件未过。
+[柱坐标整管](results/R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) 仅两轴极点、极高差≥2R、主率绝对值≤1/R且水平X·N≥R|N|²，给完整闭面嵌入和管；不要求水平截面凸或K/c受控。[放宽水平管的实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#physical-return-under-the-cylindrical-tube-criterion) 插三结点再75步，25时谱.047148、焦.998524、柱支撑余.236289、初半径1.48899、轴差.898853；纬圈独立比较仍需.037029。释放横截面对称和g角依赖。
 
 [同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。 保角三轮改形物93步九时谱.049946，焦1.041725，同半径下限.043810。
 
