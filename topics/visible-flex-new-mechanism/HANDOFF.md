@@ -14,11 +14,11 @@
 
 [全时任意共同g的腰部判据](results/R940-a-waist-variation-detects-one-common-unrestricted-metric-on-the-entire-moving-closed-sphere.md) 固定真实初盘，用带标调和坐标的面积与三能量测度，零值等价全时同度量。允许腰旁内侧半转局部时空变分时，任何C²局部极小都是零值；双盘重标沿镜腰C²匹配。仍须取得这种极小或构造零值及全管。
 
-[单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。给出相对容差锐二次界、试函数版与充分一致上界。
+[单个边界量与面积](results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) 对任意带标盘，两个调和共轭之差边界负有向面积I正是全部无迹失真的积分。I=0和带标调和面积测度一致等价同g。[边界量的真形导数](results/R940-a-positive-conjugate-boundary-area-has-a-nonzero-holomorphic-shape-stress-and-can-be-decreased-in-every-free-patch.md) 应力范数平方积分至少2I，保角坐标下给全纯二次微分。若I>0，任一自由开片均能严格降I；仍需同时满足面积。
 
 [改三项共同积分的实物](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#free-common-integrals-and-a-targeted-change-of-the-second-moment) 又101步实物，33时焦.964622、嵌套.952182，二次矩差.05361→.01153，双通量估误底.00012147，但(2,8)矩峰.009006→.013652。接调和注册全谱。
 
-[五频腰真坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 自由径速87步，17时谱.044271，逐纬消元仍.040848，焦1.02631、嵌套1.78241、初半径1.51608。接弧长曲率改形。[积分实钟](notes/R940-the-accepted-complete-integrated-longitude-chart-and-the-independent-physical-spectral-checks.md) 谱.084711、焦1.02189。
+八腰自由度已以真参数差分重算，直接坐标、积分实钟及旧误差见[问题清单](open.md)。
 
 [四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[共享有符号极曲率](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步到K=−.114077，17时谱.028123、焦1.023513。实腰附近与末端焦峰插结点，保留全部旧物理二喷。
 
