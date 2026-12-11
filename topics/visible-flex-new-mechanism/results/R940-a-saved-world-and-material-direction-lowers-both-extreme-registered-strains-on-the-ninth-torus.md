@@ -50,3 +50,17 @@ The residual calculation reconstructed the selected integer field one saved incr
 Together with the first pass on the other $329$ slabs, these tests establish embedding and two-sided reach at least $D_0/10$ throughout this one movie. Its two signed terminal material displacement bounds exceed $0.30746890D_0$ and $0.57582506D_0$, and the unmarked image displacement exceeds $0.18886569$ in physical length. Its finite-grid error against the frozen reference is $0.32240836049$. The directed marked energy obstruction above applies to this very same geometry and requires error greater than $0.05102507690574$ even after any isotopic material registration and choice of common tensor.
 
 The [residual calculation and exact world archive](https://github.com/Rogerhu12/math-research-public/actions/runs/48718435231) retain the integer world, time clock, rational pole data and final enclosures as artifact `16489955306`, ZIP SHA-256 `34dc7f965c6ecf3e167aa192212e70f954d07438fa09beeb496a2cf6970c1c7e`.
+
+
+## Integrable world fields with the actual initial tensor fixed
+
+On the second certified world let $g_0=F_0^*e$. In the registered material $q$ we change the entire physical surface by
+$$Y_t(q)=F_t(q)+\sum_k a_k(t)\phi_k(q),\qquad
+\phi_k(q)=\frac{\cos(2\pi k\cdot q)\ \text{or}\ \sin(2\pi k\cdot q)}{4\pi^2|k|^2}.$$
+There are twelve frequencies modulo sign with $0<|k|_1\le3$, giving 72 independent real world coefficients at a time node. The first coefficients vanish identically. Interpolating the integer nodal coefficients by $3u^2-2u^3$ gives a single continuous movie with the same initial image, initial diameter and initial three-component tensor. The terminal coefficients are free. Their displacement is at most $\sum_k|a_k(1)|/(4\pi^2|k|^2)$. Subtracting this absolute bound from the original weighted motion of either orientation and from the unmarked Hausdorff witness gives end tests on the changed world. A lower bound on its initial diameter comes directly from the two rounded vertices attaining the stored diameter, after deducting the two outward rounding errors and applying the lower true initial area scale.
+
+For a unit principal material direction $v$, write $T=dF$, $a=G^{-1}T F_{vv}$ and $\kappa=N\cdot F_{vv}$. A world load $V$ gives
+$$\delta\kappa=N\cdot(V_{vv}-dV(a))-2\kappa\,dF(v)\cdot dV(v).$$
+For an ordered chord $d=F(q)-F(p)$ put $c=2N_p\cdot d/|d|^2$. Its corresponding row is
+$$\delta c=\frac{2}{|d|^2}\left[N_p\cdot\left(V(q)-V(p)-dV_p(G_p^{-1}T_p d)\right)-c\,d\cdot(V(q)-V(p))\right].$$
+The two marked Dirichlet rows use the variational derivative of the minimized energies in this same registered chart. Thus the fields can change the strictly separated marked classes as well as both ends of the relative Gram spectrum. The numerical comparator independently evaluates the two spectra against $g_0$ and the previous spatial target, the signed focal and chord values, both marked energies and the actual endpoint bounds. The earlier all-time tube certificate belongs to the zero field.

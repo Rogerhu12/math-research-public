@@ -9,6 +9,7 @@ from scipy.spatial.transform import Rotation
 
 import actual_complete_physical_section_graph as sections
 import quadratic_section_tensor_window as gram
+import physical_fourier_bend_fields as physical
 from affine_conformal_rows import Periods
 from selected_complete_physical_section_graph import ID,ZIP
 
@@ -142,7 +143,9 @@ def edge_choices(vertices,groups,white,jets,i,j,ix,sample,ts):
 
 def curve_for(choice,data):
     i,m,j=choice['rows'];mr=Rotation.from_quat(choice['inner']).as_matrix();jr=Rotation.from_quat(choice['outer']).as_matrix()
-    return gram.Curve(data[i],data[m]@mr,data[j]@jr,choice['gain'])
+    curve=gram.Curve(data[i],data[m]@mr,data[j]@jr,choice['gain'])
+    if 'world_ticks' in choice:curve.bend=curve.bend+4*data.correction(choice['world_ticks'])
+    return curve
 
 
 def assemble(seq,data,div):
@@ -201,7 +204,7 @@ def main():
         sections.fit.report(out,OUT,S)
         np.savez_compressed(out/PAR,**saved)
     save()
-    cache={};final=[];times=np.asarray([ts[vertices[a[0]][0]] for a in groups])
+    cache={};final=[];missed=[];times=np.asarray([ts[vertices[a[0]][0]] for a in groups])
     for endfloor,first,last,ep in endpoints[:9]:
         if endfloor>=baseline-1.e-8:continue
         terminal,window=late[first,last]
@@ -217,13 +220,48 @@ def main():
                 A,B=assemble(seq,sparse,2)
                 test=gram.reach_scales(A,None,baseline-1.e-8,terminal=window)
                 S['screened']+=1
-                if test is None:continue
+                if test is None:
+                    m,M=B.T
+                    floor=2. if m.min()<=0 else max(0.,float(np.max((M-m)/(M+m))))
+                    missed.append((floor+1.e-5,count,seq,ep))
+                    continue
                 est=gram.optimize(A,B,baseline,terminal=window)
                 key=est.get('all_time_site_upper',baseline)
                 final.append((key,len(final),seq,ep))
     S['screen_feasible']=len(final);save()
-    final.sort(key=lambda x:x[:2])
-    for _,idx,seq,ep in final[:5]:
+    final.sort(key=lambda x:x[:2]);missed.sort(key=lambda x:x[:2])
+    candidates=[(cost,k,seq,ep) for k,(cost,_,seq,ep) in enumerate(final[:4])]
+    sources=final[:2] if final else missed[:2]
+    work=physical.Field([w[sample] for w in white],q[sample],'white',L[sample])
+    white=physical.Field(white,q,'white',L)
+    geometry=physical.Field(geometry,qg,'geometry')
+    harmonic=physical.Field(harmonic,qh,'tangent')
+    geo_rows=np.arange(0,len(qg),max(1,len(qg)//701))
+    train_geo=physical.Field([g[geo_rows] for g in geometry.rows],qg[geo_rows],'geometry')
+    Hstar=ref.period(hshape)
+    S['physical_proposals']=[]
+    for sid,(_,_,seq,ep) in enumerate(sources):
+        r=float(np.nextafter(float((arb(ep['diameter'])/10).upper()),np.inf))
+        priorities=[(skey(curve_for(c,work),(.25,.5,.75)),k) for k,c in enumerate(seq)]
+        hot=[k for _,k in sorted(priorities,reverse=True)[:4]]
+        moves={};trace={}
+        for k in hot:
+            c=seq[k]
+            result=physical.propose(curve_for(c,work),curve_for(c,train_geo),curve_for(c,harmonic),
+                work,train_geo,harmonic,hshape,Hstar,r,g['fun'],.20)
+            if result is not None:moves[k],trace[str(k)]=result
+        S['physical_proposals'].append(dict(seed=sid,arcs=seq,loaded=trace));save()
+        for scale_index,damping in enumerate((1.,.375,.125)):
+            if not moves:break
+            row=[dict(c) for c in seq]
+            for k,V in moves.items():row[k]['world_ticks']=np.rint(damping*V).astype(np.int64).tolist()
+            A,B=assemble(row,work,4)
+            lo,hi=B.T
+            score=2. if lo.min()<=0 else float(np.max((hi-lo)/(hi+lo)))
+            candidates.append((score,100+3*sid+scale_index,row,ep))
+    direct=sorted((v for v in candidates if v[1]<100),key=lambda x:x[:2])[:3]
+    changed=sorted((v for v in candidates if v[1]>=100),key=lambda x:x[:2])[:4]
+    for _,idx,seq,ep in direct+changed:
         terminal,window=late[seq[0]['rows'][0],seq[-1]['rows'][-1]]
         r=float(np.nextafter(float((arb(ep['diameter'])/10).upper()),np.inf))
         div=8;A,B=assemble(seq,white,div)
@@ -265,7 +303,8 @@ def main():
         saved.update(rows=np.asarray([c['rows'] for c in seq],int),outer=np.asarray([c['outer'] for c in seq],np.int64),
             inner=np.asarray([c['inner'] for c in seq],np.int64),gain=np.asarray([c['gain'] for c in seq]),
             q_ticks=np.asarray(trace['q_ticks'],np.int64),divisions=div,denominator=trace['denominator'],
-            source=source,target=target)
+            world_ticks=np.asarray([c.get('world_ticks',np.zeros((len(physical.WAVES)*2,3),np.int64)) for c in seq],np.int64),
+            wave_numbers=physical.WAVES,physical_denominator=physical.CDEN,source=source,target=target)
         save()
     S['finished']=True;save()
     print('joint curved physical sections with common node scales',
