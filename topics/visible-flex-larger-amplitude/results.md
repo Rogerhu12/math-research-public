@@ -212,3 +212,5 @@
 - [R1709](results/R1709-three-moving-arms-of-a-polar-disk-with-a-common-metric-and-a-full-signed-tube.md) gives three moving arms on the true polar disk with initial diameter below 2.75, full registered motion above .645, image change above .16, signed tube through .285 and one exact metric for the whole clock. The slant cuts carry explicit two-jets.
 
 - [R1686](results/R1686-shorter-phase-intervals-and-two-label-support.md) treats clocks shorter than a quarter turn with a four-mark displacement witness and an obstruction from two marked geodesics and a full interval of available phases. See [measurements](notes/2026-12-11-r1686-short-clocks-and-pair-coverage.md).
+
+- [R1689](results/R1689-local-degree-at-a-flat-circular-end-and-the-curvature-cost-of-skew-axes.md) counts the sheets of the Gauss map at a planar circular end without a leading Taylor coefficient. A strictly negative transmission annulus must be one-sided at each end. With varying curvature, overlapping caps of skew axes add a quantitative positive-curvature cost.
