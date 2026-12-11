@@ -1,4 +1,4 @@
-name: One realized mother geometry with jointly profiled even and odd full-frame curvature
+name: Directed closed geometry for the selected nonzero-waist physical inputs
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,14 +12,16 @@ jobs:
       fail-fast: false
       matrix:
         word: [0, 1, 2, 3]
+        part: [waist, outer, infinity]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
+      PART: ${{ matrix.part }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 7e3518536224cf51690224e802509ef02025b58e
-      LAST_READ: 58b3aebdd699662cff6e80755ff8c14f109ae102
+      NEW_SOURCE: 955068b2feaae8c500e1cb375d900f0c0fdadb8d
+      LAST_READ: 7825ad190ead210cfb361560e6b3207d8f7f0a3e
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +55,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "actual_mother.py"
+              assert path == "actual_endpoints.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -78,33 +80,16 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 069dad6f71022e154bc474848ec05d7ccb2aa761
-          git -C source show 069dad6f71022e154bc474848ec05d7ccb2aa761:topics/visible-flex-larger-amplitude/scripts/r1680/coupled_physical.py > two_modes.py
-          test "$(git hash-object two_modes.py)" = "$ORIGINAL_SPHERE_SOURCE"
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 496aaaf50df28caa340c9871367bc73118581327
-          git -C source show 496aaaf50df28caa340c9871367bc73118581327:topics/visible-flex-larger-amplitude/scripts/r1720/mixed-polar-and-frozen-derivative-source.json > mixed-source.json
-          test "$(git hash-object mixed-source.json)" = "6cd475e12bc23951172cd9d32ab785ff6544677f"
-          python - <<'PY'
-          import json,pathlib
-          pathlib.Path("mixed_cap.py").write_text(json.loads(pathlib.Path("mixed-source.json").read_text())["mixed_cap.py"])
-          PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 707534e3495296484862bd91ae10eef76ea2ab89
-          git -C source show 707534e3495296484862bd91ae10eef76ea2ab89:topics/visible-flex-larger-amplitude/scripts/r1724/closed-trace-and-focal-source.json > closed-source.json
-          test "$(git hash-object closed-source.json)" = "60db52b693bb8f29db11461164d7dc706bcb8c5f"
-          python - <<'PY'
-          import json,pathlib
-          pathlib.Path("trace_global.py").write_text(json.loads(pathlib.Path("closed-source.json").read_text())["trace_global.py"])
-          PY
-          python -m py_compile mixed_cap.py two_modes.py trace_global.py actual_mother.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Select an actual opposite-pair reference and develop the three material phases
-        shell: bash
-        run: python actual_mother.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          python -m py_compile directed_geometry.py actual_endpoints.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0
+      - name: Prove the physical endpoint metric, support and curvature on its own mother
+        run: python actual_endpoints.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: one-realized-mother-joint-${{ matrix.word }}
-          path: |
-            actual-profile-results.json
-            actual-profile-physical-fields.npz
+          name: realized-geometry-${{ matrix.word }}-${{ matrix.part }}
+          path: actual-endpoint-geometry.json
           retention-days: 30
