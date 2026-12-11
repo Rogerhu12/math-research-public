@@ -3,6 +3,7 @@ import json
 import os
 import tempfile
 import cover_released_conformal as tube
+import conformal_weighted_area as conformal
 from pathlib import Path
 
 import numpy as np
@@ -97,7 +98,7 @@ def main():
     if not initial_cap<=arb(ep['raw_diameter']):raise ArithmeticError('initial diameter upper')
     upper=max(graph['material_sides']);ranked=sorted(candidates,key=lambda a:
         (max(a[1][:2])>upper,max(a[1][4:])>=1.,max(a[1][4:]),max(a[1][:2]),-a[0]))
-    root=Path.cwd();original_report=tube.report
+    root=Path.cwd();original_report=tube.report;original_area_cpp=conformal.area.CPP
     for c,s in ranked:
         Z=Y.copy();Z[first:c+1]=P[:c-first+1]
         if not np.array_equal(Z[315],pure[315]) or not np.array_equal(Z[[0,-1]],old[[0,-1]]):
@@ -112,6 +113,7 @@ def main():
             try:
                 os.chdir(temp)
                 tube.actual=lambda:(Z[c:c+2],ts[c:c+2],mp,dict(ep,raw_diameter=str(initial_cap)))
+                conformal.area.CPP=original_area_cpp
                 tube.report=report
                 tube.main()
                 dest=root/o/f'bridge-{c}';dest.mkdir(exist_ok=True)
