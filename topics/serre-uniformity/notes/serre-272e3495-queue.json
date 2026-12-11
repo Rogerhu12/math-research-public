@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-one-index-controls-the-total-small-order-contact-with-a-fixed-cm-marking",
+  "summary": "对 p≡1 mod 4 的整点，与任意有理 CM 标记相交的所有 ℓ≥5、ℓ≠p 共同满足 dℓ|M，M 为唯一指数差，dℓ 为基本单位平方的剩余阶。超出首层的接触总量 ≤log M，阶 ≤L 的全部接触 ≪RLτ(M)+log M。p≡5 mod 12 时直接控制 3 不整除 vℓ(J) 的全部实际赋值。除 Oη(H^{1−η/2}) 外各素数落在 H^{o(1)} 个大模数的指定剩余类中。",
+  "gap": "尚无界控制这些剩余类中的大素数总质量，另须处理落到不同标记的三倍阶接触和非整点。",
+  "more": "研究指数同余的多个 CM 来源以及许多大阶因子的共同约束，并检验 Kummer 覆盖能否分裂尖点。",
+  "msg": "control the total small-order contact by one shared Pell index and detect the zero fiber"
+ }
+]
