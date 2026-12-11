@@ -337,3 +337,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1713. rules out closing the original R1709 arms with D0 at most 2.85 and a .285 tube. Test the proportional tube threshold and the deeper gaps.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1730. Proved propagation of straight generators along a whole interval of moving inflections without a time derivative or analytic continuation.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1726. Integrated exact circumferential speed through both pole returns and tested all five whole movies against the true initial metrics.
