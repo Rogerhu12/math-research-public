@@ -208,3 +208,5 @@
 - [R1705](results/R1705-finite-angular-curvature-on-every-twisted-torus-and-between-two-registered-circles.md) forces rotation from finite angular mixed and circumferential curvature on any twisted rotational torus and between two registered end circles. At the lower surviving frequency a geodesic change of variables contradicts the twisted period.
 
 - [R1707](results/R1707-a-nonrotational-polar-disk-entering-a-full-cone-with-independently-bendable-windows.md) constructs a regular nonrotational polar disk, a full flat cone and arbitrarily prescribed cylindrical bends in all its tangent windows. For three windows the cone width can approach .8 of the developed inner radius.
+
+- [R1709](results/R1709-three-moving-arms-of-a-polar-disk-with-a-common-metric-and-a-full-signed-tube.md) gives three moving arms on the true polar disk with initial diameter below 2.75, full registered motion above .645, image change above .16, signed tube through .285 and one exact metric for the whole clock. The slant cuts carry explicit two-jets.

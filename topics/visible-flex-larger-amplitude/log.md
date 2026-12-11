@@ -291,3 +291,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1705. excludes finite angular shape on the torus and between two registered circles. A different-axis transmission must use unbounded frequencies or a different metric.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1707. constructs the first attachment at every angle through the glancing lines of a new cone. Test the marked motion and a second attachment.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1709. gives an exact motion on the three-arm polar disk through the complete .94 sweep. Seek a closed return of the slant cuts and the rest of the perimeter.
