@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-one-dimensional-rational-unit-test-on-the-pointed-auxiliary-curve",
+  "summary": "在 X₁(p) 与 X₀(r) 的归一化积上，菱形推前为 ω⁻² 的有理 p 挠为零。相应开曲线中只在分量群非零的 p 尖点有留数、且对 r 取迹为零的有理 μ_p 类恰一维。给出由坐标差乘积形成的显式生成元。",
+  "gap": "这确定了一个开曲线的上同调分量。还须把实际 p 塔每一层的循环差分放入同一分量，并控制特化后的独立性。",
+  "more": "比较逐层循环下降类的尖点留数及其在超奇异形式群上的取值。",
+  "msg": "determine the rational quadratic diamond unit line on the pointed auxiliary curve"
+ }
+]
