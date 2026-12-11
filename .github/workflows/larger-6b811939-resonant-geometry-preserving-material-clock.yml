@@ -1,0 +1,429 @@
+name: Re-register the saved resonant sphere while preserving every physical image
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-resonant-geometry-preserving-material-clock.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Global material clock at ${{ matrix.phase }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        phase: ["0.25","0.50","0.75","1.00"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      PHASE: ${{ matrix.phase }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fit global material clocks to the actual fixed initial first form
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/physical-reference"
+          git fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          mkdir -p "$RUNNER_TEMP/resonant-scalar"
+          git show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > "$RUNNER_TEMP/resonant-scalar/directed_geometry.py"
+          git show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > "$RUNNER_TEMP/resonant-scalar/selected.json"
+          cd "$RUNNER_TEMP/resonant-scalar"
+          python - <<'INPUTS'
+          import os, base64, hashlib, json, urllib.request
+          from pathlib import Path
+          u='https://api.github.com/repos/Rogerhu12/math-research-public/git/blobs/276a448199ee4e1795de1a1479f50b31f5fa1a24'
+          req=urllib.request.Request(u,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+          with urllib.request.urlopen(req,timeout=90) as response:
+              data=base64.b64decode(json.load(response)['content'])
+          assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()=='276a448199ee4e1795de1a1479f50b31f5fa1a24'
+          for k,v in json.loads(data).items():
+              assert k in ('coupled.py','fixed_dirichlet_cap.py','cap_rim.py')
+              Path(k).write_text(v)
+          Path('actual_endpoints.py').write_text(json.loads(Path('selected.json').read_text())['actual_endpoints.py'])
+          INPUTS
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > intrinsic_clock.py <<'CLOCK_SOURCE'
+          """Re-register the unchanged R2042 physical images by globally smooth sphere maps and test the exact pullback."""
+          import io, os, json
+          from pathlib import Path
+          import numpy as np
+          from scipy.special import eval_jacobi,gammaln
+          import coupled as c
+          
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          
+          def norm(a):return np.sqrt(dot(a,a))
+          
+          def log(stage,**data):
+              record.append(dict(stage=stage,**data))
+              Path('clock-report.json').write_text(json.dumps(record,allow_nan=False,indent=2))
+              print('CLOCK',json.dumps(record[-1],allow_nan=False),flush=True)
+          
+          class Coordinates:
+              def __init__(self):
+                  zz=c.jet(np.array([c.X]))
+                  self.R=c.geom.R
+                  self.A=-float(zz[1][0].item())
+                  self.B=float(zz[2][0].item())
+                  assert self.A>0 and abs(zz[0][0].item()-self.R)<1.e-9
+                  self.width=min(.3,self.A/(2*(abs(self.B)+1.e-10)))
+                  self.k=(np.pi/2)/self.at(c.X)[0]
+                  self.join=self.k*self.R
+          
+              def at(self,d):
+                  z=np.minimum(d/self.width,1.)
+                  integral=self.width**2*(z*z/2-z**3+3*z**4/4-z**5/5)
+                  return (self.R+self.A*d+self.B*integral,
+                          self.A+self.B*d*(1-z)**3,self.B*(1-z)**2*(1-4*z))
+          
+              def points(self,theta):
+                  p=theta<=self.join
+                  u=theta/self.k
+                  d=np.maximum(0.,(u[~p]-self.R)/self.A)
+                  for unused in range(6):
+                      a,b,_=self.at(d)
+                      d-= (a-u[~p])/b
+                  d=np.clip(d,0,c.X)
+                  _,b,bb=self.at(d)
+                  return p,u[p],c.X-d,-1/(self.k*b),bb/(self.k**2*b**3)
+          
+          def products(theta,q,t):
+              """Raw position and partial theta, q, theta-theta, theta-q, q-q in a single material chart."""
+              cap,r,x,xt,xtt=axis.points(theta)
+              Lx=len(x)
+              J=c.fulljet(np.r_[x,1.],np.r_[r/c.geom.R,.5],q,space,clock(t),t,21,10)[0]
+              disk=J[Lx+1:Lx+1+len(r)]
+              band=J[:Lx]
+              Z=np.empty((len(theta),len(q),6,3))
+              R=r[:,None,None]
+              Jx=xt[:,None,None]
+              def fill(mask,P,A,B,C,D,E):
+                  Z[mask]=np.stack((P,A,B,C,D,E),axis=-2)
+              f,u,v,b,d,g=np.moveaxis(disk,-2,0)
+              fill(cap,f,u/axis.k,R*v,b/axis.k**2,(v+R*d)/axis.k,R*R*g-R*u)
+              f,u,v,b,d,g=np.moveaxis(band,-2,0)
+              fill(~cap,f,u*Jx,v,b*Jx**2+u*xtt[:,None,None],d*Jx,g)
+              return Z
+          
+          def radial(l,m,theta):
+              c0=np.cos(theta);s=np.sin(theta);n=l-m
+              f=eval_jacobi(n,m,m,c0)
+              g=.5*(n+2*m+1)*eval_jacobi(n-1,m+1,m+1,c0) if n>0 else 0.
+              h=.25*(n+2*m+1)*(n+2*m+2)*eval_jacobi(n-2,m+2,m+2,c0) if n>1 else 0.
+              factor=np.exp(.5*(np.log((2*l+1)/(4*np.pi))+gammaln(l-m+1)-gammaln(l+m+1))
+                            +gammaln(l+m+1)-m*np.log(2)-gammaln(l+1))
+              factor*=np.sqrt(2. if m else 1.)/np.sqrt(l*(l+1))
+              v=s**m*f
+              vp=-s**(m+1)*g
+              if m:vp+=m*s**(m-1)*c0*f
+              vpp=-m*v-(2*m+1)*s**m*c0*g+s**(m+2)*h
+              if m>=2:vpp+=m*(m-1)*s**(m-2)*c0**2*f
+              return factor*v,factor*vp,factor*vpp
+          
+          def basis_mode(theta,q,l,m,rot):
+              r,d,h=radial(l,m,theta[:,None])
+              s=np.sin(theta)[:,None];c0=np.cos(theta)[:,None]
+              z=np.sin(m*q) if rot else np.cos(m*q)
+              z1=m*np.cos(m*q) if rot else -m*np.sin(m*q)
+              u=d*z;v=r*z1/s
+              ut=h*z;vt=d*z1/s-v*c0/s
+              uq=d*z1;vq=-m*m*r*z/s
+              if rot:return np.stack((-v,u,-vt,ut,-vq,uq),-1)
+              return np.stack((u,v,ut,vt,uq,vq),-1)
+          
+          def modes(degree):
+              return [(l,m,int((l-m)%2)) for l in range(1,degree+1) for m in range(0,min(l,20)+1,2)
+                      if m or not l%2]
+          
+          def material(theta,q,V):
+              """Full Jacobian of the spherical normalization, with unit angular input/output entries."""
+              u,v,ut,vt,uq,vq=np.moveaxis(V,-1,0)
+              s=np.sin(theta)[:,None];z=np.cos(theta)[:,None]
+              qc=np.cos(q);qs=np.sin(q)
+              n=np.stack(np.broadcast_arrays(s*qc,s*qs,z),-1)
+              T=np.stack(np.broadcast_arrays(z*qc,z*qs,-s),-1)
+              B=np.stack(np.broadcast_arrays(-qs+0*s,qc+0*s,0*s+0*qs),-1)
+              p=n+u[...,None]*T+v[...,None]*B
+              a=norm(p)
+              nnew=p/a[...,None]
+              H=(1+ut)[...,None]*T+vt[...,None]*B-u[...,None]*n
+              J=((uq-v*z)/s)[...,None]*T+(1+(vq+u*z)/s)[...,None]*B-v[...,None]*n
+              hz=np.hypot(nnew[...,0],nnew[...,1])
+              newtheta=np.arctan2(hz,nnew[...,2]);newq=np.arctan2(nnew[...,1],nnew[...,0])
+              ss=np.sin(newq);cc=np.cos(newq)
+              E=np.stack((nnew[...,2]*cc,nnew[...,2]*ss,-hz),-1)
+              G=np.stack((-ss,cc,0.*ss),-1)
+              return newtheta,newq,np.stack((dot(E,H)/a,dot(G,H)/a,dot(E,J)/a,dot(G,J)/a),-1)
+          
+          def scatter(theta,q,t):
+              # Every distinct requested latitude is evaluated by the original analytic producer.
+              # At a fixed latitude, position and the first jets are finite trigonometric polynomials.
+              dims=theta.shape
+              ts=theta.ravel();qs=q.ravel()
+              out=np.empty((len(ts),3,3))
+              angles=2*np.pi*np.arange(48)/48
+              wave=np.fft.fftfreq(48)*48
+              for j in range(0,len(ts),240):
+                  sl=slice(j,j+240)
+                  row=products(ts[sl],angles,t)[...,:3,:]
+                  co=np.fft.fft(row,axis=1)/48
+                  E=np.exp(1j*qs[sl,None]*wave[None,:])
+                  out[sl]=np.einsum('bq,bqij->bij',E,co).real
+              out=out.reshape((*dims,3,3))
+              out[...,2,:]/=np.sin(theta)[...,None]
+              return out
+          
+          def metric(A,B):return np.stack((dot(A,A),dot(A,B),dot(B,B)),-1)
+          
+          def whiten(m,g):
+              e,f,gg=np.moveaxis(g,-1,0)
+              a,b,d=np.moveaxis(m,-1,0)
+              w=f/e;h=gg-f*w
+              return np.stack((a/e,np.sqrt(2.)*(b-w*a)/np.sqrt(e*h),(d-2*w*b+w*w*a)/h),-1)
+          
+          def spectrum(M):
+              a,b,d=np.moveaxis(M,-1,0)
+              return abs(a+d)/2+np.hypot((a-d)/2,b/np.sqrt(2.))
+          
+          def exact(theta,q,t,base,coef,ms):
+              V=np.zeros((len(theta),len(q),6))
+              for z,info in zip(coef,ms):V+=z*basis_mode(theta,q,*info)
+              T,Q,J=material(theta,q,V)
+              P,U,W=np.moveaxis(scatter(T,Q,t),-2,0)
+              a,b,c0,d=np.moveaxis(J,-1,0)
+              M=metric(a[...,None]*U+b[...,None]*W,c0[...,None]*U+d[...,None]*W)
+              residual=whiten(M-base,base)
+              z=spectrum(residual)
+              return dict(max_spectral_ppm=float(1e6*z.max()),rms_ppm=float(1e6*np.sqrt(np.mean(residual**2))),
+                          max_entry_ppm=(1e6*np.max(abs(residual),axis=(0,1))).tolist(),lower_Jacobian=float(np.min(a*d-b*c0)),
+                          max_spherical_move=float(np.arctan(np.max(np.hypot(V[...,0],V[...,1])))),
+                          residual=residual)
+          
+          def grids(n1,n2,nq):
+              # Include finite points next to the true pole without division by zero.
+              t=np.r_[.00015,np.linspace(.006,axis.join,n1),np.linspace(axis.join,np.pi/2,n2+1)[1:]]
+              q=2*np.pi*(np.arange(nq)+.31)/nq
+              return t,q
+          
+          def tensors(Z,t):
+              P,U,Q,UU,UQ,QQ=np.moveaxis(Z,-2,0)
+              s=np.sin(t)[:,None,None];c0=np.cos(t)[:,None,None]
+              W=Q/s
+              Wt=(UQ-W*c0)/s
+              N=np.cross(U,W);N/=norm(N)[...,None]
+              II=np.stack((dot(N,UU),dot(N,UQ)/s[...,0],dot(N,QQ)/s[...,0]**2),-1)
+              return (U,W,UU,Wt,UQ/s,QQ/(s*s)),II
+          
+          def design(theta,q,t,ms):
+              W0=tensors(products(theta,q,0),theta)[0]
+              base=metric(*W0[:2])
+              A,II=tensors(products(theta,q,t),theta)
+              U,W,Ut,Wt,Uq,Wq=A
+              orig=whiten(metric(U,W)-base,base)
+              columns=[]
+              s=np.sin(theta)[:,None,None]
+              for mode in ms:
+                  B=basis_mode(theta,q,*mode)
+                  u,v,ut,vt,uq,vq=[B[...,i,None] for i in range(6)]
+                  dU=ut*U+vt*W+u*Ut+v*Wt
+                  dW=(uq*U+vq*W)/s+u*Uq+v*Wq
+                  M=np.stack((2*dot(U,dU),dot(W,dU)+dot(U,dW),2*dot(W,dW)),-1)
+                  columns.append(whiten(M,base))
+              return base,orig,np.stack(columns,axis=-1),whiten(II,base)
+          
+          def solve(B,F,weight,ms,formal=None):
+              if formal is not None:
+                  C=formal
+                  z=np.maximum(dot(C,C),1.e-20)
+                  F=F-C*(dot(C,F)/z)[...,None]
+                  proj=np.einsum('...v,...vk->...k',C,B)/z[...,None]
+                  B=B-C[...,None]*proj[...,None,:]
+              A=(B*weight[...,None,None]).reshape(-1,len(ms))
+              y=(F*weight[...,None]).ravel()
+              scale=np.sqrt(np.mean(A*A,axis=0))
+              scale=np.maximum(scale,1.e-7)
+              a=A/scale
+              H=a.T@a
+              H.flat[::len(ms)+1]+=len(y)*1.e-9
+              return np.linalg.solve(H,-a.T@y)/scale
+          
+          def clean(a):return {k:v for k,v in a.items() if k!='residual'}
+          
+          if __name__=='__main__':
+              t=float(os.environ['PHASE'])
+              c.npar=6
+              ar=c.get_file(16522564566,'e572ac868fe406e6b76b36a62458e3f48b496d7c6a77046eefe04f2f3783e916')
+              data=np.load(io.BytesIO(ar.read('coupled-state.npz')),allow_pickle=False)
+              assert data['paid']==118 and data['npar']==6 and tuple(data['config'][:3])==(21,19,10)
+              space=c.position_space(21,19,10)
+              clock=c.interpolation(data['ts'],data['controls'])
+              axis=Coordinates();record=[]
+              for level,(degree,n1,n2,nq) in enumerate(((18,26,40,56),(30,43,66,84))):
+                  theta,q=grids(n1,n2,nq);ms=modes(degree)
+                  G,R,J,II=design(theta,q,t,ms)
+                  w=np.ones(R.shape[:2])
+                  direct=exact(theta,q,t,G,np.zeros(len(ms)),ms)
+                  check=np.max(abs(direct['residual']-R))
+                  log('original',level=level,phase=t,fields=len(ms),direct_interpolation_disagreement=float(check),data=clean(direct))
+                  if check>1.e-8:raise RuntimeError('scattered direct first jets disagree with original tensor grid')
+                  best=None;bestscore=float('inf')
+                  for itr in range(4):
+                      z=solve(J,R,w,ms)
+                      pred=R+np.einsum('...ik,k->...i',J,z)
+                      err=spectrum(pred)
+                      val=float(err.max())
+                      if val<bestscore:best=z;bestscore=val
+                      w=.35+np.minimum(6.,err/max(np.percentile(err,80),1.e-12))**1.5
+                  l=np.array([a[0] for a in ms])
+                  limit=np.sqrt((2*l+1)/(4*np.pi))
+                  L1=float(abs(best)@(limit*np.sqrt(l*(l+1)-1)))
+                  if L1>.94:
+                      best=best*(.94/L1)
+                      L1=float(abs(best)@(limit*np.sqrt(l*(l+1)-1)))
+                      bestscore=float(spectrum(R+np.einsum('...ik,k->...i',J,best)).max())
+                  actual=exact(theta,q,t,G,best,ms)
+                  fieldL1=float(abs(best)@limit)
+                  log('true-pullback',level=level,analytic_derivative_bound=L1,analytic_sphere_displacement_bound=fieldL1,
+                      linear_prediction_ppm=1e6*bestscore,data=clean(actual))
+                  zf=solve(J,R,w,ms,formal=II)
+                  f=R+np.einsum('...ik,k->...i',J,zf)
+                  h=.5*dot(II,f)/np.maximum(dot(II,II),1.e-20)
+                  aux=f-2*h[...,None]*II
+                  log('formal-normal-elimination',level=level,max_height=float(np.max(abs(h))),
+                      remaining_linear_ppm=float(1e6*spectrum(aux).max()))
+                  np.savez_compressed('clock-controls.npz',t=t,clock=best,modes=ms,formal=zf)
+              for nn in [(63,96,110),(94,143,149)]:
+                  theta,q=grids(*nn)
+                  G=metric(*tensors(products(theta,q,0),theta)[0][:2])
+                  ar=exact(theta,q,t,G,best,ms)
+                  log('independent',grid=list(nn),data=clean(ar))
+          CLOCK_SOURCE
+          python -u intrinsic_clock.py
+          wc -c clock-report.json clock-controls.npz
+          sha256sum intrinsic_clock.py clock-report.json clock-controls.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: clock-resonant-${{ matrix.phase }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/resonant-scalar/*.py
+            ${{ runner.temp }}/resonant-scalar/clock-report.json
+            ${{ runner.temp }}/resonant-scalar/clock-controls.npz
+  movie:
+    needs: develop
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: clock-resonant-*
+          path: ${{ runner.temp }}/returned
+      - name: Assemble a single smooth material motion and check intermediate phases
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir -p clock-movie
+          cd clock-movie
+          cp ../returned/clock-resonant-0.25-"$GITHUB_RUN_ID"/*.py .
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > timeline.py <<'CLOCK_MOVIE'
+          """Assemble the four clocks on one true time-continuous material sphere."""
+          import io
+          from pathlib import Path
+          import numpy as np
+          import intrinsic_clock as k
+          
+          k.c.npar=6
+          ar=k.c.get_file(16522564566,'e572ac868fe406e6b76b36a62458e3f48b496d7c6a77046eefe04f2f3783e916')
+          d=np.load(io.BytesIO(ar.read('coupled-state.npz')),allow_pickle=False)
+          assert int(d['paid'])==118
+          k.space=k.c.position_space(21,19,10)
+          k.clock=k.c.interpolation(d['ts'],d['controls'])
+          k.axis=k.Coordinates();k.record=[]
+          controls=[]
+          ms=k.modes(30)
+          for t in (.25,.50,.75,1.):
+              name=next(p for p in Path('../returned').glob('clock-resonant-*') if p.name.startswith('clock-resonant-%.2f-'%t))
+              z=np.load(name/'clock-controls.npz',allow_pickle=False)
+              assert list(map(tuple,z['modes']))==ms and float(z['t'])==t
+              controls.append(z['clock'])
+          controls=np.vstack([np.zeros_like(controls[0])]+controls)
+          l=np.array([a[0] for a in ms])
+          scale=np.sqrt((2*l+1)*(l*(l+1)-1)/(4*np.pi))
+          upper=float(np.max(abs(controls)@scale))
+          assert upper<.95
+          np.savez_compressed('common-clock.npz',controls=controls,times=np.linspace(0,1,5),modes=ms)
+          for grid,nph in [( (34,58,78),9),((53,84,113),17)]:
+              th,q=k.grids(*grid)
+              G=k.metric(*k.tensors(k.products(th,q,0),th)[0][:2])
+              for t in np.linspace(0,1,nph):
+                  i=min(int(4*t),3);w=4*t-i;w=w**3*(10-15*w+6*w*w)
+                  v=controls[i]*(1-w)+controls[i+1]*w
+                  act=k.exact(th,q,t,G,v,ms)
+                  k.log('assembled-film',phase=float(t),grid=list(grid),global_derivative_bound=upper,data=k.clean(act))
+          CLOCK_MOVIE
+          python -u timeline.py
+          wc -c clock-report.json common-clock.npz
+          sha256sum timeline.py clock-report.json common-clock.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: assembled-clock-resonant-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/clock-movie/timeline.py
+            ${{ runner.temp }}/clock-movie/clock-report.json
+            ${{ runner.temp }}/clock-movie/common-clock.npz
