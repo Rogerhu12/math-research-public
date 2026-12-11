@@ -397,3 +397,5 @@
 - [R1908](results/R1908-an-exact-meridian-row-and-an-arbitrarily-accurate-angular-row-on-the-balanced-sphere.md) One material movie on the actual balanced sphere has an exact whole meridian row and any prescribed whole angular tolerance, while preserving both complete caps, the waist, every image and both endpoint displacements.
 
 - [R1912](results/R1912-an-embedded-original-speed-annulus-between-the-waist-and-translated-explicit-caps.md) Translating each full cap inward by .025 gives a certified short embedded annulus that can realize the original meridional speed while preserving the macroscopic motion.
+
+- [R1916](results/R1916-whole-reach-excludes-the-second-nearly-circular-physical-receiver.md) The original marked near-circle at the second cut requires more than twelve percent longitudinal stretch if the full prescribed reach is maintained.
