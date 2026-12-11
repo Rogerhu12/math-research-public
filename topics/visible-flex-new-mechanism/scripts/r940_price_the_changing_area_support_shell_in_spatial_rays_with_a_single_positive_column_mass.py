@@ -2,7 +2,7 @@
 from pathlib import Path
 import json,sys
 import numpy as np
-from scipy.interpolate import CubicSpline,RegularGridInterpolator,PchipInterpolator
+from scipy.interpolate import make_interp_spline,RegularGridInterpolator,PchipInterpolator
 from scipy.integrate import cumulative_trapezoid
 from r940_price_the_global_periodic_rolling_clock_by_two_monotone_angular_and_latitude_area_integrals import Sphere,step,TWOPI,coordinate,rotating,load_single
 from r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets import frames
@@ -83,7 +83,7 @@ class Columns:
         gain=(self.frozen-.5*np.mean(self.h**2))/U[-1].mean();self.gain=float(gain)
         M=.5*self.h**2+gain*U[-1];self.mean=M.mean()
         frac=U/U[-1];self.F=RegularGridInterpolator((self.z,self.uplus),np.column_stack([frac,frac[:,0]]))
-        self.M1=CubicSpline(self.uplus,np.r_[M,M[0]],bc_type='periodic')
+        self.M1=make_interp_spline(self.uplus,np.r_[M,M[0]],k=1)
         dense=np.linspace(0,TWOPI,len(self.u)*16+1);self.floorcol=float(self.M1(dense).min())
         self.hu=lambda theta:np.interp(theta%TWOPI,self.uplus,np.r_[self.h,self.h[0]])
         self.rstar=4.325
@@ -98,8 +98,8 @@ class Columns:
         if self.L<=0:raise ValueError('no free angular column')
         soft=.5*(self.mean+M-np.sqrt((self.mean-M)**2+self.L**2))
         bv=soft-1.6*self.L
-        self.b=CubicSpline(self.uplus,np.r_[bv,bv[0]],bc_type='periodic')
-        self.E=[CubicSpline(self.uplus,np.r_[k,k[0]],bc_type='periodic') for k in [self.mean-bv-self.L,M-bv-self.L]]
+        self.b=make_interp_spline(self.uplus,np.r_[bv,bv[0]],k=1)
+        self.E=[make_interp_spline(self.uplus,np.r_[k,k[0]],k=1) for k in [self.mean-bv-self.L,M-bv-self.L]]
         self.C=[z.antiderivative() for z in self.E]
         if min(np.min(z(dense)) for z in self.E)<=0:raise ValueError('nonpositive angular speed term')
     def move(self,t,u):
@@ -139,6 +139,7 @@ def main():
                  (world.scale*np.tan(t/2))[:,None]*np.column_stack([-np.sin(u),np.cos(u)])],axis=2)
     for nz,nu in cfg['meshes']:
         c=Columns(world,nz,nu,cfg['block']);old=None;H=cfg['difference']
+        np.savez_compressed(folder/('physical-spatial-column-jets-%d.npz'%nz),jets=c.D,hard_radius=c.h,z=c.z,u=c.u)
         for ph in cfg['angles']:
             c.phase(ph)
             t1,v=c.move(t,u+ph);XY,G,ok=world.coefficients(t1,v)
