@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: fcc50c1d2fdb7fdbc0b74a307df4a3c2ff168200
+Latest README comparison: 203944879b863651cbef65e6b6ff64a0b4c9ab40
 
 ### 已付厚度的区域和实际剩余条件
 
@@ -42,3 +42,5 @@ Latest README comparison: fcc50c1d2fdb7fdbc0b74a307df4a3c2ff168200
 [R1951](results/R1951-raised-folded-euclidean-disks-and-an-exact-closed-latitude-clock.md) raises two intrinsically Euclidean disks of radius two above the stationary belt, derives both remaining equations in closed-curve arclength, and records both complete physical readbacks.
 
 [R1955](results/R1955-a-unit-ball-in-the-star-kernel-of-a-shell-through-the-raised-folded-disks.md) checks every scaled interior unit center against every hard exterior sphere and obtains a closed shell with support arbitrarily close to one and the original diameter margin.
+
+[R1982](results/R1982-signed-frame-and-position-return-through-the-positive-collar.md) A single development from the actual waist has a signed six-component test for the full disk pose and exact first- and second-jet error formulas. The R1970 collar gives a uniform right inverse for small pose corrections, even on planar mirror meridians. The two remaining rows need quantitative control.
