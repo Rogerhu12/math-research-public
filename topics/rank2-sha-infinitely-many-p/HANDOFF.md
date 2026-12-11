@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：88c9b09341dec41f626a6b4e552666c6d81772dd
+最近读过的提交：b95c1be9aec27a8caf19e0b392e30c040c7671a5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2076：The shifted ordinary quotient as Abel logarithms of one actual family of CM divisors on a fixed Jacobian
-
-原完整普通盘作固定权平移后，每个有限角色均由同一固定 Jacobian 的真正 CM 除子，分别配两固定正则微分的 Abel 对数给出。平凡野角为实际导子 p 的 Teichmüller 槽，参考对数估值恰 1/(p−1)，原对数估值恰 1+1/(p−1) 等价原导数为单位；Cartier 特征式还把真整数权缩至 [0,p)。[完整证明](results/R2076-the-shifted-ordinary-quotient-as-abel-logarithms-of-one-actual-family-of-cm-divisors-on-a-fixed-jacobian.md)。
 
 ### R2077：The global circular unit on the starred shell and its ordinary Coleman derivative
 
@@ -43,3 +39,7 @@
 ### R2081：Simultaneous nonvanishing of the original Teichmüller component at every finite wild character on a sifted set of ordinary primes
 
 在每个充分大区间 [x,2x] 内至少常数倍 x/(log x)² 个原强分裂普通素数上，指定 Teichmüller 权一的原分子在全部有限野特征（含平凡）同时非零。证明保留所有固定 CM 系数，利用不分歧性把重标限于互素因子，有限支撑差分、六支真实同源的七阶首项及模曲线与固定椭圆曲线乘积的 André–Oort 定理排除实际扭点关系。[完整证明](results/R2081-simultaneous-nonvanishing-of-the-original-teichmuller-component-at-every-finite-wild-character-on-a-sifted-set-of-ordinary-primes.md)。
+
+### R2082：The ordinary physical first derivative detects finiteness in both directions and its mixed point height fixes the scale
+
+每一充分大的普通分裂素数，原重复素壳、度九十物理截面和点商首导非零均等价于通常整个 p 主部有限。用两条原始 Katz 分支的圆分特化核实充要，并由严格 Mordell–Weil 方向和惯性辅助有限奇异配对给出带两枚 ordinary Euler 因子的定向 Bockstein 系数。[完整证明](results/R2082-the-ordinary-physical-first-derivative-detects-finiteness-in-both-directions-and-its-mixed-point-height-fixes-the-scale.md)。
