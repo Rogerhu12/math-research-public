@@ -1,8 +1,6 @@
-"""Ball enclosures on every angle and radius of two actual material disks.
-Use exact binary64 geometry controls. The profile constants and knots are
-the decimals in the input. Angle handled by Taylor with last derivative
-over the entire interval. Quintic radial splines in Bernstein form.
-"""
+"""Enclose the loss of area on the whole physical bridge after
+factoring t(1-t) exactly. Enclose the vertical area derivative
+and both signed margins for one fixed bracket of physical stretches."""
 from flint import arb as A,arb_mat as Matrix,arb_poly as Poly,ctx
 from pathlib import Path
 from math import comb
@@ -184,49 +182,46 @@ def bounds(T):
 def cross(x,y):
     return [x[i-2]*y[i-1]-x[i-1]*y[i-2] for i in range(3)]
 def dot(x,y):return sum(a*b for a,b in zip(x,y))
-def pos(a,b,c):return a>0 and c>0 and a*c>b*b
-def tube(cfg,L,a,b,last,first):
-    X,U,V,P,Q,D=[L[i:i+3] for i in range(0,18,3)]
-    R=cfg["R1"]
-    if first and not dot(X,X)<cfg["radius"]**2:return "radius"
-    aa=dot(U,U);bb=dot(U,V);cc=dot(V,V)
-    T=cross(V,U);Z=dot(T,T)
-    if not Z>0:return "area"
-    A0=Z.sqrt()
-    if last:
-        Xh=L[18:20];uz,vz=L[20:]
-        Nh=[V[1]*uz-vz*U[1],vz*U[0]-V[0]*uz]
-    else:
-        Xh=X[:2];Nh=T[:2];uz=U[2]
-        Q=[q/b.union(a) for q in Q]
-    if not uz>0:return "height"
-    if not A0*dot(Nh,Xh)>R*dot(Nh,Nh):return "cylinder"
-    h,k,l=[dot(T,z)*R for z in [P,Q,D]]
-    for s in [-1,1]:
-        if not pos(A0*aa+s*h,A0*bb+s*k,A0*cc+s*l):return "focal"
-    return "pass"
-def prove(cfg,geo,a,b,last,depth,counter,why,s=0.,t=1.):
-    box=[x.union(y) for x,y in zip(*map(bounds,geo))]
-    state=tube(cfg,box,a,b,last,False)
-    if state=="pass":
-        counter["ok"]+=1
-        counter["depth"]=max(counter["depth"],depth)
+
+def enclose(H,st):
+    x,y,u,v=[H[j:j+3] for j in range(0,12,3)]
+    # x=U0, y=V0, u=delta U, v=delta V.
+    T=cross(y,x)
+    D=cross(v,u)
+    W=zipadd(zipadd(cross(y,u),cross(v,x)),D)
+    a=dot(T,T)
+    if not a>0:return
+    b=a+2*dot(T,W)+dot(W,W)
+    if not b>0:return
+    m=a.sqrt();n=b.sqrt()
+    diff=dot(zipadd(T,zipadd(T,W)),W)/(m+n)
+    spread=dot(W,W)-diff*diff
+    r=zero.union(one/4)
+    z=zero.union(one)
+    d2=dot(D,D)
+    # J-|T(t)| = t(1-t) times the quotient f.
+    S=[w+z*y-r*d for w,y,d in zip(T,W,D)]
+    sq=dot(S,S)
+    if not sq>0:return
+    norm=sq.sqrt()
+    e=spread+2*(dot(T,D)+z*dot(W,D))-r*d2
+    f=e/(m.union(n)+norm)
+    # B and area at any time, and the two endpoint areas.
+    B=dot(S[:2],S[:2])/norm
+    return f,B,norm,m,n
+
+def integrate(fields,a,b,d,st):
+    t=enclose(bounds(fields),st)
+    if d<=0 and t is not None:
+        weight=(a-b)*(a+b)/2
+        for j,v in enumerate(t):st[j]+=weight*v
+        st[5]+=1
         return
-    if depth>=cfg["depth"]:
-        counter[state]+=1
-        if not why:why.extend([float(a),float(b),s,t,state])
-        return
-    if depth>=2 and depth%2==0:
-        c=(s+t)/2
-        u,v=geo
-        mid=[[(x+y)/2 for x,y in zip(xr,yr)] for xr,yr in zip(u,v)]
-        prove(cfg,[u,mid],a,b,last,depth+1,counter,why,s,c)
-        prove(cfg,[mid,v],a,b,last,depth+1,counter,why,c,t)
-    else:
-        mid=(a+b)/2
-        arrays=[list(zip(*(split(q) for q in row))) for row in geo]
-        for i,(v,w) in enumerate([(a,mid),(mid,b)]):
-            prove(cfg,[z[i] for z in arrays],v,w,last,depth+1,counter,why,s,t)
+    if d< -10:raise ValueError("uncertified frame")
+    ll,rr=zip(*(split(r) for r in fields))
+    mid=(a+b)/2
+    integrate(ll,a,mid,d-1,st)
+    integrate(rr,mid,b,d-1,st)
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
@@ -259,22 +254,33 @@ def main():
         ntheta=trial["panels"]
         cfg["h"]=pi/(2*ntheta);cfg["depth"]=trial["depth"]
         models=[angles(zero,w[t],cfg["top"],ntheta,trial["order"],C) for t in range(2)]
-        counter=Counter();first=[];examples=[]
+        st=[zero]*5+[0]
         for j in range(ntheta):
             mats=[(coeff[i]*models[i][1][j]).tolist() for i in range(2)]
             for k in range(len(cfg["mesh"])-1):
                 last=k+2==len(cfg["mesh"])
-                (X,g),(Y,h)=[make_field(M,k,cfg,last) for M in mats]
-                why=[]
-                prove(cfg,[project(X),project(Y)],1-cfg["mesh"][k],1-cfg["mesh"][k+1],last,0,counter,why)
-                if why and len(examples)<9:examples.append([j,k]+why)
-            if sum(v for key,v in counter.items() if key not in ("ok","depth"))>3000:break
-            if j in (0,16,128) or (j+1)%256==0:
-                log("SPAN_SCAN",angle=j,counts=dict(counter),seconds=time.monotonic()-begin)
-        result=dict(counts=dict(counter),bad=examples,panels=ntheta,degree=trial["order"])
-        dest=out/("tube-"+str(ntheta)+".json")
+                (X,_),(Y,_)=[make_field(M,k,cfg,last) for M in mats]
+                P=X[3:9];Q=Y[3:9]
+                # Subtract in the common angular power basis before
+                # taking either a radial or an angular hull.
+                fields=project(P+[zipsub(y,x) for x,y in zip(P,Q)])
+                integrate(fields,1-cfg["mesh"][k],1-cfg["mesh"][k+1],trial["depth"],st)
+            if (j+1)%128==0:log("AREA_SCAN",angle=j,count=st[-1],seconds=time.monotonic()-begin)
+        F,B,V,A0,A1=[q*(4*pi/ntheta)*C*L for q in st[:5]]
+        theta=sum(abs(v-u)/(2*i) for i,(u,v) in enumerate(zip(*w),1))
+        cap2=one/(1-theta*theta/4)
+        lo=A("0.992");hi=A("1.018")
+        lower=(1-lo*lo)*B/2-(cap2-1)*V+F*zero.union(one/4)
+        upper=(hi-1)*B-F*zero.union(one/4)
+        reserve=A(".3045")
+        ok=lower>0 and upper>0 and reserve*lo*lo>cfg["radius"]*A(".2")*cap2.sqrt() and reserve>cfg["radius"]*A(".2")*hi
+        def bar(q):return [str(q.lower()),str(q.upper())]
+        result=dict(ok=bool(ok),defect=bar(F),vertical=bar(B),raw=bar(V),end0=bar(A0),end1=bar(A1),
+            max_angle=bar(theta),scale=bar(cap2.sqrt()),left=bar(lower),right=bar(upper),
+            panels=ntheta,depth=trial["depth"],leaves=st[5])
+        dest=out/("area-"+str(ntheta)+".json")
         dest.write_text(json.dumps(result))
-        log("WHOLE_BRIDGE",**result,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+        log("FULL_AREA",**result,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
         del models
-        if not examples:break
+        if ok:break
 if __name__=="__main__":main()
