@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：771afd3d5ad63c265bd8993466afa60566c25f42
+最近读过的提交：8dc1f5e328cd56510c33a81196d76c494a2ca371
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -26,10 +26,10 @@
 
 ## 新增数学结论
 
-### R2143：A primitive relative class-number bound for the entire original primary corank
-
-对固定秩二 E225 的每个充分大普通素数 p，设 n=p−1、t=φ(n)。单边普通分点域的强模糊类群 Möbius 积是正整数，其 p 赋值为全部忠实特征的 p 类群长度之和，以下界 1+dim Sha(E/Q)[p]+d_1 控制包括不可除类的完整一层，其上界为 t/2+t·Σ_{q|n}log(q)/(q−1)/(2log p)+O(t/log p) 。强模糊公式的范数单位指标与子域调节子严格化为一个本原对数格余体积，每个旧处的分歧积均不超过一。实际 CM Artin 值的短理想重数和 Hecke L 值二阶矩抵消本原格的维数损失。故全体普通素数上 r_p≤(1/6+o(1))p，并对每个 ε>0 在正密度普通素数上 r_p≤εp。未证明有无穷多个 r_p=0。[完整证明](results/R2143-a-primitive-relative-class-number-bound-for-the-entire-original-primary-corank.md)。
-
 ### R2144：Exponential Hasse norm defects over the fixed CM field at inert study primes
 
 原通常 Sha[p] 非零时，惯性首除点域的整个循环 Cartan 不变 Schur 乘子仍有指数级 p 秩，给固定 K=Q(√−3) 上真实 Galois 范数缺陷 ≥c(25/6)^{2(p−1)}−O(p²)；普通处满标量不变部分给次数 p−1 底域上的相应一次指数。两者同样实现为纯 p 幂次数非正规扩张的通常 Hasse 范数缺陷。惯性时任一缺陷类可由指定 Cartan 生成元角内单个实际 CM Hecke 素数值表示。[完整证明](results/R2144-exponential-hasse-norm-defects-over-the-fixed-cm-field-at-inert-study-primes.md)。
+
+### R2145：The original ordinary logarithm from one algebraic differential equation on the universal vector extension
+
+在固定 E₁ 的普遍向量扩张上，以 h=Dlog C 的代数纤维坐标和 g=D²log C 构造独立于 p 的一阶线性方程 (D+g∂h+h)L=1。其规范纤维原函数在任意单层原始反向挠点的加权迹精确等于整个通常主部的一导，第一层已足够。原圆柱的每阶矩都在同一反向除点域；真实均值由唯一挠提升给出，仅取全局挠坐标的对数已准确到 p^{2s}。证明全普遍扩张上的 CM 迹分布关系，去掉可除角后给同一固定旧零点的延拓差值。[完整证明](results/R2145-the-original-ordinary-logarithm-from-one-algebraic-differential-equation-on-the-universal-vector-extension.md)。
