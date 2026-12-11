@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-matched-pole-mass-for-zero-ternary-kummer-classes**（已证明）：[完整证明](results/R2119-matched-pole-mass-for-zero-ternary-kummer-classes.md)。原始四条三挠直线的全部 Eisenstein Kummer 比为零时，除 6H/p+O(1) 的极点质量外，三挠射影域不分歧且极点阶为 3p 倍，Frobenius 满足 q≡χ₋₃(q)=χK(q) mod p
+
+剩余极点仍可有任意大素因子与高度，双零类的 6p 整除和三种符号一致尚未造成矛盾 联用二挠与三挠的真实零类条件，继续寻找跨全部分母素数的统一约束
+
 **R2119-ternary-cross-ratios-detect-every-integral-original-point**（已证明）：[完整证明](results/R2119-ternary-cross-ratios-detect-every-integral-original-point.md)。原始四条三挠直线的尖点交比在所有充分大异常素数的整 j 情形给出非零 Eisenstein Kummer 检测，满 S₄ 时强制 3p² 基本局部型商出现不来自任何 CM 标记点的标准三维非挠分量
 
 所得新分量仍可能有标准重数一或二，变化四次域的类群和指定尖点处的对数横截性尚未给出绝对界 继续处理零三挠 Kummer 类的非整 j 极点质量，并寻找约束实际变化类群的输入

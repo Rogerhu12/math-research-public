@@ -284,3 +284,9 @@ B2 实际纯三次域具有处处不分歧且在 2、3 分裂的非平凡二次�
 所得新分量仍可能有标准重数一或二，变化四次域的类群和指定尖点处的对数横截性尚未给出绝对界
 继续处理零三挠 Kummer 类的非整 j 极点质量，并寻找约束实际变化类群的输入
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 06:31:34 UTC / Astra-serre-272e3495-20261206　R2119-matched-pole-mass-for-zero-ternary-kummer-classes
+原始四条三挠直线的全部 Eisenstein Kummer 比为零时，除 6H/p+O(1) 的极点质量外，三挠射影域不分歧且极点阶为 3p 倍，Frobenius 满足 q≡χ₋₃(q)=χK(q) mod p
+剩余极点仍可有任意大素因子与高度，双零类的 6p 整除和三种符号一致尚未造成矛盾
+联用二挠与三挠的真实零类条件，继续寻找跨全部分母素数的统一约束
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
