@@ -1,5 +1,9 @@
 # 离完成还缺什么
 
+[同一7.5ppm两端已接成全时厚球](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md)。D₀<2.989、reach≥.299、末两号>.901894879且δE>0；两端全盘对同一g误差<7.5ppm，腰与两极在全时精确。修复后的25/49钟[实际面积积分](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-repaired-tensor-all-latitudes-and-intrinsic-area-of-the-tube-path)范围25.04754754389至25.22040969698，表明任重登记估计误差至少.00343881396，尚待有向积分；该路径内盘尚无全时1ppm界。
+
+[真实两端的光滑球图与十八步物形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#smooth-centered-charts-on-the-certified-family-and-a-separate-physical-continuation)。42段全管球两端的独网协方差谱差.07322578，1ppm旋转必要预算同网.03965816；此无标信号需整域包围。另18步真实物改独网全谱.09851至10.42549，两号材幅2.44240/2.91773，不能继承父证。
+
 [势范数与有符号旋度积分直接控制完整重配Gram](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)：给定实际Φ、W及腰钟，沿径积分一形式并保真实边界余，固定靶谱为显式2×2矩阵的倒数。含正Jac、全盘单叶、极点修正及其双分量导数；现有离散物仍需逐物定价。
 
 [同一双矩滚球的真绕回捷径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-shortcut-on-this-very-same-closed-sphere-excludes-one-ppm)：初两硬标真路<7.332616307、末弦>7.479967877，固定两标任g误>.01989348896。1ppm需压末弦/增长初物路共>.14734。原整管双宏、δE、活动等距鞍局部均有效；小手术不能补。
@@ -38,7 +42,7 @@
 
 [同面积同总平均曲率的平行球实物与连续积分证法](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-balanced-signed-parallel-has-positive-finite-tube-and-marked-margins)。97时采样新r/D₀=.104988、初末径差.142058、双号2.67296/2.52980；原材图全谱.02270..45.66214。全时有向证与共同g分别推进。 [独立闭T²最近全管与登记下界](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)属另一物。
 
-另，行134的正矩阵记为P，实际世界线性变换是Cholesky(P)。此前把P直接施于世界位置所得两个积分下界属于另一张度量；行134的无标记与同伦登记下界须用实际变换重算。
+另，行134的世界线性变换为Cholesky(P)。[真变换的有向两端面积积分](results/R940-the-affinity-of-intrinsic-and-canonical-flat-area-is-an-unmarked-quantitative-obstruction-for-every-torus-movie.md)迫任配准误差>.00313799610、同伦误差>.05161976814。把P直接施于世界所得数值另属辅助度量。
 
 [全时双积分＋法管＋双宏、两标与无标内禀障碍](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-smooth-closed-saddle-movie-with-two-exact-integrals-a-uniform-tube-and-a-strict-intrinsic-obstruction)。新闭球全时reach≥.773、D₀<7.621662、δE>.06290998、同末两号>2.67118426/2.52817923；两标跨时距严格迫误>.66362860，任重标初半正K总量亦严格分离。更改物理U及真实标径。
 
