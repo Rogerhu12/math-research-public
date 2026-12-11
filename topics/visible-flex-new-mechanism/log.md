@@ -666,3 +666,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [二时模整物](notes/2026-12-10-the-actual-double-lid-fit-with-free-second-time-modes-and-a-moving-nonradial-tensor.md) 两时模真动双盘独谱.11861/.06738，南焦工作.99155独网1.05359，固定空间足时管不足。
 
 - B [裁口整卷盘](results/R940-a-new-cropped-nonround-rolled-disk-has-a-whole-tube-and-passes-the-primary-four-ball-bisector-test-at-every-radius-and-phase.md)与[双刚口闭球](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)分别具有全时法管 $.873,.862$、初径至多 $8.72,8.60$，保留同相两号材料位移和非恒像。后一真物的两负脐分别唯一，去标后两脐间距仍增 $>.0298$；双岸边链分别刚动，四法球和垂分面初筛全半径均过。需改两岸间余盘的真实位置和标记以实现一个固定度量。
+
+- A 在 .github/workflows/ 增加 transverse-interval-return-on-the-even-roll.yml，用于对真实回带逐时间片围住四闭合式的连续解。
