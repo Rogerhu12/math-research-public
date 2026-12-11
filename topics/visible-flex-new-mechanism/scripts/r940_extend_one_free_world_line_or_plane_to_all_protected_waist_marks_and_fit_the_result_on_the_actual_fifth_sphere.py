@@ -287,15 +287,11 @@ def field_lipschitz(field,C):
     axes=[[q(x) for x in e] for e in field.e]
     axis_diameter=root(max(sum((x-y)**2 for x,y in zip(a,b)) for i,a in enumerate(axes) for b in axes[i:]))
     axis_norm=max(Fraction(1),root(max(sum(x*x for x in e) for e in axes)))
-    simple=Fraction();sharp=Fraction()
+    simple=[Fraction() for _ in C];sharp=[Fraction() for _ in C]
     for j,(size,(low,high),rate,amp) in enumerate(zip(field.L,field.windows,field.angular_rate,field.amplitude)):
         L,a,b,k=q(size),q(low),q(high),q(rate)
         rows=[[[q(x) for x in v] for v in knot] for knot in C[:,j*field.m:(j+1)*field.m]]
-        l1=max(sum(map(abs,v)) for knot in rows for v in knot)
-        simple+=q(amp)*l1*(6/L+15*b/(4*(b*b-a*a))+15*k*axis_norm/(4*b))
         if a>=L:continue
-        M=root(max(sum(x*x for x in v) for knot in rows for v in knot))
-        diameter=root(max(sum((x-y)**2 for x,y in zip(v,w)) for knot in rows for i,v in enumerate(knot) for w in knot[i:]))
         # Where the height window is active, this also bounds the radial cutoff.
         g=(1-a*a/(L*L))**3
         radial=Fraction(96,125)*root(Fraction(5))/L
@@ -305,8 +301,15 @@ def field_lipschitz(field,C):
         cutoff=root(radial*radial+vertical*vertical)
         # max_{0<t<=1} smootherstep(t^2)/t occurs at t^2=5/6.
         angular=g*Fraction(625,648)*root(Fraction(6,5))*k*axis_diameter/(4*b)
-        sharp+=q(amp)*(M*cutoff+diameter*angular)
-    return min(simple,sharp)
+        for i,knot in enumerate(rows):
+            M=root(max(sum(x*x for x in v) for v in knot))
+            diameter=root(max(sum((x-y)**2 for x,y in zip(v,w)) for j,v in enumerate(knot) for w in knot[j:]))
+            l1=max(sum(map(abs,v)) for v in knot)
+            simple[i]+=q(amp)*l1*(6/L+15*b/(4*(b*b-a*a))+15*k*axis_norm/(4*b))
+            sharp[i]+=q(amp)*(M*cutoff+diameter*angular)
+    # Each sum is convex on every linear coefficient-time segment, even when
+    # the material-independent projection varies within that segment.
+    return min(max(simple),max(sharp))
 
 class ProjectedMaterialPaths:
     """Keep the same physical projection axis along an entire protected-rim path."""
