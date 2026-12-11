@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2138（One integral Frobenius difference on the projective line and all principal parts of the original ordinary logarithm）**。用 E1 的普通单位根把固定级数 Euler 差作一次 Frobenius 差，所得单值整刚性函数在无穷点的值等于原通常对数矩乘固定归一化单位。求出模 p 的全部主部，指出每个次高项由真圆柱质量决定、全部最高项之和才给出原标量。任意精度下以固定级数 O(p²h) 个系数和一式统一恢复整个普通仿射开。另由 Frobenius 作用给出原物理二次对数矩的超越性等价式。[完整证明](results/R2138-one-integral-frobenius-difference-on-the-projective-line-and-all-principal-parts-of-the-original-ordinary-logarithm.md)。
+
 - **R2137（An infinite completely split class tower already over the first division field at every large exceptional primary）**。对每个充分大的分裂或惯性 p，原通常 Sha[p] 只要非零，首个除点域 K(E[p]) 的处处非分歧且旧坏处和 p 全裂的最大 pro-p 塔就必无限。共轭两角色同步加权，所有较高特征的未知生成元数与关系上界抵消。普通剩余单位根异常也能全部保留。[完整证明](results/R2137-an-infinite-completely-split-class-tower-already-over-the-first-division-field-at-every-large-exceptional-primary.md)。
 
 - **R2136（The original ordinary logarithm as a connection constant of one fixed series and its transcendental boundary）**。对原 E225 物理截面的固定 Néron 矩构造一个不依赖研究素数的形式级数。其 Euler 差在零与无穷两端的 Coleman 原函数常数差恰为原通常对数；固定级数导数的延拓在普通周期乘单位方向的每层圆环上有实际圆柱质量作留数，不能满足任何有限阶线性微分方程。给出 Frobenius 非代数证明、模 p 精确分母、不可约因子次数的跨素数下界，以及从固定级数两种半径读出原标量的误差。原常数在无限多个素数非零仍待证明。[完整证明](results/R2136-the-original-ordinary-logarithm-as-a-connection-constant-of-one-fixed-series-and-its-transcendental-boundary.md)。
