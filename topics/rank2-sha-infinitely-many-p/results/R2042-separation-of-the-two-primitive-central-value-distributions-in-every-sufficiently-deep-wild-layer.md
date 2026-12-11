@@ -65,7 +65,7 @@ Indeed the full $p$-group quotient at modulus $p^j$ has order $p^{j-1}$: scalar 
 In the sum over nonzero $z\in\mathcal O_K$, divide by the six units to count ideals, and write $z=m z_0$, $m\ge1$ rational and $z_0$ a primitive lattice vector. Exclude $z_0$ meeting any of $2,3,5,p$; then the allowed $m$ are exactly those prime to $30p$. The condition $I_j$ is unchanged along each such rational ray. The sum along it is
 $$
  {\psi_D((z_0))\over |z_0|^2}
- \sum_{\substack{m\ge1\$m,30p)=1}}
+ \sum_{\substack{m\ge1,\ (m,30p)=1}}
        {\chi_{-3}(m)\over m}
        \exp(-c_D m^2|z_0|^2/p^k),\qquad c_D=2\pi/b_D .             \tag{6}
 $$
