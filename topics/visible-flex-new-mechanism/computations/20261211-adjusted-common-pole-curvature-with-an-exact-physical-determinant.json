@@ -36,26 +36,30 @@
     1.4
   ],
   "ys": [
-    0.00015,
-    0.0037,
-    0.022,
-    0.097,
-    0.177,
-    0.4,
-    0.987,
-    0.998,
-    0.40564999999999996,
-    0.41,
-    0.203269
+    0.00008,
+    0.002,
+    0.01,
+    0.087,
+    0.159,
+    0.238,
+    0.3028,
+    0.917,
+    0.977,
+    0.989,
+    0.997,
+    0.987445,
+    0.896176,
+    0.0083575,
+    0.938893,
+    0.003930599999999999
   ],
   "xs": [
-    0.759765625,
-    0.642578125,
-    3.98828125,
-    3.859375,
-    3.7421875,
-    3.61328125,
-    0.109375
+    0.2705078125,
+    1.6708984375,
+    2.62890625,
+    2.5,
+    0.783203125,
+    3.51953125
   ],
   "focus": 0.957,
   "radius": 1.49,
@@ -71,10 +75,10 @@
   "motion": 0.0168,
   "sources": [
     {
+      "id": 16527104316,
+      "zip": "fb7847eed5ee9952b5dca491a7513d5579fda92a7d2bed3e0adbc022e09ca725",
       "input": "annulus/compatible-pole-1.npz",
-      "id": 16529095488,
-      "zip": "b4cb994ee84d2cb7bb3e13380d08599182081b86420fbd426d3f329c14c3ee08",
-      "sha": "d87eaa6c6b8718541cbb0fbcd8ff226079a03bb7b358b09fc2abdfda9486ab6b"
+      "sha": "af01f1dca3526d17cfa41bc3266910977f4181431f6f0ff662e49fdd52950a7e"
     }
   ],
   "deps": [
@@ -93,15 +97,16 @@
   "anchors": [],
   "schedule": [
     {
-      "angles": 53,
+      "angles": 51,
       "off": [
-        0.113,
-        0.414,
-        0.8
+        0.029,
+        0.288,
+        0.595,
+        0.817
       ],
-      "offset": 0.274,
-      "steps": 20,
-      "mu": 0.000031,
+      "offset": 0.469,
+      "steps": 17,
+      "mu": 0.000043,
       "metric": 1,
       "excess": 0,
       "price": 3.5,
@@ -125,10 +130,10 @@
         0.938,
         1
       ],
-      "wall": 0.0014,
-      "wall_start": 0.976,
-      "wall_gap": 0.0056,
-      "focal_move": 0.17,
+      "wall": 0.00145,
+      "wall_start": 0.971,
+      "wall_gap": 0.0054,
+      "focal_move": 0.13,
       "time_controls": [
         0,
         0.193,
@@ -137,7 +142,7 @@
         0.838,
         1
       ],
-      "gauge": 0.6,
+      "gauge": 0.537,
       "chart_clocks": [
         0,
         0.125,
@@ -149,27 +154,26 @@
         0.875,
         1
       ],
-      "weight": 470,
+      "weight": 690,
       "active_chart": {
         "order": 5,
         "panels": 64,
-        "angular": 20,
+        "angular": 22,
         "degree": 6,
-        "phase": 14
+        "phase": 17
       }
     },
     {
-      "angles": 72,
+      "angles": 69,
       "off": [
-        0.014,
-        0.247,
-        0.531,
-        0.759,
-        0.944
+        0.099,
+        0.363,
+        0.607,
+        0.967
       ],
-      "offset": 0.817,
-      "steps": 34,
-      "mu": 0.00002,
+      "offset": 0.714,
+      "steps": 29,
+      "mu": 0.000014,
       "metric": 1,
       "excess": 0,
       "price": 4,
@@ -196,10 +200,10 @@
         0.958,
         1
       ],
-      "wall": 0.0014,
-      "wall_start": 0.978,
-      "wall_gap": 0.0044,
-      "focal_move": 0.11,
+      "wall": 0.00155,
+      "wall_start": 0.966,
+      "wall_gap": 0.0048,
+      "focal_move": 0.094,
       "time_controls": [
         0,
         0.193,
@@ -208,7 +212,7 @@
         0.838,
         1
       ],
-      "gauge": 0.39,
+      "gauge": 0.29,
       "chart_clocks": [
         0,
         0.07,
@@ -222,19 +226,21 @@
         0.937,
         1
       ],
-      "weight": 1020,
+      "weight": 980,
       "active_chart": {
         "order": 6,
         "panels": 128,
-        "angular": 26,
+        "angular": 28,
         "degree": 8,
-        "phase": 4
+        "phase": 7
       }
     }
   ],
   "full": 22,
   "radial": [
     0,
+    0.0051,
+    0.022,
     0.045,
     0.117,
     0.2,
@@ -244,6 +250,7 @@
     0.653,
     0.77,
     0.886,
+    0.915,
     0.96,
     1
   ],
@@ -260,14 +267,16 @@
   ],
   "height": 16,
   "offset": 0.18,
-  "modes": 9,
-  "pole_curvature": -0.18593366258072866,
+  "modes": 11,
+  "pole_curvature": -0.15133487429771347,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "The 54-step physical field is changed in the three independent polar controls, shared determinant and true input normals at each free Cartesian Greville site. Time dependence is released at two new knots. Compare the canonical conformal log scales directly after the singularity-subtracted pair of elliptic solves. Check agreement with the independent signed Gaussian moment formula on the output fields. The old common metric tensor is not used to define the physical update.",
-  "source_modes": 9,
+  "continuation": "Continue the true final signed polar input on the original material chart. Release nine independent even-frequency support-function coefficients per knot with unchanged waist length, endpoint chords, saddle determinant and protected image separation. Push their exact physical first and second derivatives through the complete collar and both canonical chart adjoints. Compare direct and Gaussian moments, actual support, shape and focal extrema on independent grids after each stage.",
+  "source_modes": 11,
   "source_radial": [
     0,
+    0.0051,
+    0.022,
     0.045,
     0.117,
     0.2,
@@ -277,6 +286,7 @@
     0.653,
     0.77,
     0.886,
+    0.915,
     0.96,
     1
   ],
@@ -348,5 +358,44 @@
     "degree": 8,
     "phase": 1
   },
-  "margin": 0.028
+  "margin": 0.028,
+  "waist_terms": [
+    [
+      2,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      12,
+      1
+    ]
+  ],
+  "collar": 0.303
 }
