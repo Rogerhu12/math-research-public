@@ -291,3 +291,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.514.** [All primes over the ramified study prime and the exact rational localization index](results/R57-514.md). 整个 Heegner 轨道的 r² 值两两不同。按常数扭的两种符号配对，行列式差的最小赋值恰是 E219 有理点在 Q_q 的局部化指数长度，至多一对不取等。任意两对可整恢复原两点对数。
 
 - **R57.515.** [The entire usual primary group vanishes on the detected class characters](results/R57-515.md). 核对 Nekovář 欧拉系统显式上界的七个常数，研究素数本身分歧时也均无损失。所有检出的分量在每层通常 Selmer 秩一，Ш[q∞] 为零。移到 E219 后它们属于常数扭扩张的负号部分。
+
+- **R57.516.** [Simultaneous primary vanishing for the original curves on large sets of Hilbert class characters](results/R57-516.md). 直接在两条原曲线各自的新层上取定向 Heegner 轨道。对同一无穷素数列，每条曲线都有生成对偶类群有界指数子群的特征集，其通常 Ш[q∞] 全为零，逆特征对有显式秩二整基。未控制平凡分量。
