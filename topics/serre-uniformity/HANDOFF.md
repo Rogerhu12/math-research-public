@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ad44e300a9a301e373a12fa472dbcbb7573374c7。
+最近读过 README 的提交：1bdbf83d8c0fbe676b3c9062e09795825cb8d689。
 
 ## 近期已证明
+
+- [**R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower**](results/R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower.md) 已证明。在主同余塔上把两个接收层的实际二次提升配对之差延拓到不加 p 处条件的加性空间，证明与限制及核转移相容。在任一指定层，通过交换子同时实现任意交替型的全群迹。
 
 - [**R2119-inertia-residue-degree-and-the-change-of-elementary-divisors-at-an-anomalous-ordinary-target**](results/R2119-inertia-residue-degree-and-the-change-of-elementary-divisors-at-an-anomalous-ordinary-target.md) 已证明。普通异常剩余 a_p(A)=±1 时，全部原始标记除点扩张的分歧次数与其他情形相同，剩余次数恰为 p。用上三角核深度 c 决定循环因子，在 0<c<n 时一条 n 阶指数分成 n−1 与 1。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-local-inertia-and-fewer-global-division-inputs-at-a-supersingular-fixed-target**](results/R2119-exact-local-inertia-and-fewer-global-division-inputs-at-a-supersingular-fixed-target.md) 已证明。辅助椭圆曲线 A 在 p 也超奇异时，所有高层原标记在局部挠点域上产生的 Kummer 群全部来自惯性，初层次数 p²，全塔初等指数为 0 与各 ⌊iδ⌋。利用局部二次整数环，仅需 e+⌊log_{p²}(D_b/(2e(1−p^{−2})))⌋ 个全局组合。
 
-- [**R2119-a-small-subset-of-one-original-layer-gives-a-base-of-controlled-degree-and-full-depth-on-every-remaining-direction**](results/R2119-a-small-subset-of-one-original-layer-gives-a-base-of-controlled-degree-and-full-depth-on-every-remaining-direction.md) 已证明。任一充分高的 b 层只取至多 7+⌊log_p D_b⌋ 个整数组合，就在所有 p 位置和每个深度同时生成所需局部群。所添除点的相对次数精确为 p^{2nd}，普通类群商中同层未选的全部方向也保留完整深度。
-
 ## 当前缺口和工作文件
 
-局部扩张的三个约化情形均已计算。仍须把原始全局类群商同这些深度同时比较。
+延拓的是接收层之差，单层提升仍受 p 处条件约束。需控制全群迹的秩及向上转移。
 
-单个位的最小次数不足以独立限制全局类数。
+仅有非零提升障碍并不排除原曲线。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
