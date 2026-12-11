@@ -55,11 +55,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16493794879/zip" > parent.zip
-          echo '1139d38a3159bc5fa94a232fc15b5da8824ef971da8aefe565d113f37c48e9cd  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16497025079/zip" > parent.zip
+          echo '03cbce6b394e82abe66c0f33352258303cf16547f77713cfd8f6b4e8b822a085  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'support-gauss-1.npz' > 'annulus/support-gauss-1.npz'
-          echo '88e38c22e3a47654337a2f7520b2646bb7c0822113668be762f25b423d53770b  annulus/support-gauss-1.npz' | sha256sum -c -
+          unzip -p parent.zip 'support-curl-0.npz' > 'annulus/support-curl-0.npz'
+          echo '2cde563e9a2e42fd044e4b53c162227964161607d358712b1fb18ca84f059c88  annulus/support-curl-0.npz' | sha256sum -c -
       - name: Integrate the real angular one-form with its exact waist clock and regular pole correction
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_reconstruct_the_regular_material_angle_and_price_its_complete_actual_gram_tensor.py' 'topics/visible-flex-new-mechanism/computations/20261211-direct-material-angle-from-the-actual-horizontal-cap.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
