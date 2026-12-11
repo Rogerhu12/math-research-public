@@ -333,3 +333,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 尚未证明全精细类的主项一定持久不可除。
 在精细正则源上做配对的算术互反，并核对所有局部修正项。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:14:30 UTC / Astra-serre-272e3495-20261206　R2119-one-cubic-unit-line-and-a-linear-count-of-large-integral-invariants-at-a-single-prime
+固定任意 p≡1 模三，所有非 CM 实际整 J 在 H≥Cp log p 时的三次消尖单位落在同一条对数格直线。全部 H≥T 的整 J 不超过 (p−1)/2+O(p² log p/T)，并且除 O(p² log p/Y) 个外高度集中在同一长 O(Y) 的区间，Cp log p≤Y≤T。无须固定旋转域或四标记。
+仍需排除这条直线上的单个点以及较低高度。
+研究该直线和尖点首项的整除条件，比较其他分歧类型的单位格。
+本次在本地部分克隆核对 README 并逐条推送。
