@@ -503,6 +503,17 @@ def audit(cfg,A,test,zpath):
         dH=tangent(H0)
         Btheta=tangent(D)
         ftheta=tangent(f0)
+        # Integrate the angular derivative from the nearest boundary
+        # before division by the vanishing polar area. The zero-order
+        # radial inverse can still use monotone forward masses.
+        def dtail(f):
+            c0=legint(f*np.diff(edge)[None,:,None]/2,lbnd=1.,axis=0)
+            total=legval(-1.,c0)
+            c0[0]+=np.vstack([np.cumsum(total[:0:-1],axis=0)[::-1],np.zeros((1,N))])
+            return tangent(c0)
+        Bt_top=dtail(f0)
+        Et_top=dtail(coeff((1.-y[:,None])*E))
+        top_theta=np.einsum("jk,kim->ijm",VV,Et_top).reshape(-1,N)
         div=2/np.diff(edge)[None,:,None]
         from numpy.polynomial.legendre import legder
         zcoeff=[coeff(F) for F in Gb]
@@ -537,7 +548,7 @@ def audit(cfg,A,test,zpath):
             Q=grid_at(init_grid,phi)
             r,B,ev=inverse_r(H0+l)
             rv=u*U/B
-            rp=(dH+m0-ev(Btheta))/B
+            rp=(np.where(y[:,None]<.63,dH-ev(Btheta),top_theta-ev(Bt_top))+m0)/B
             G=np.stack([ev(F) for F in zcoeff])
             p=metric(y[:,None],r,rv,rp,phiv,phit,G,Q[:3],U)
             if not jac:return p,float(U.min()),[phi,r,rv,rp,phiv,phit,G,Q[:3],U]
@@ -674,12 +685,35 @@ def main():
         t=np.array(cfg["sample_times"])
         a=np.argsort(t)
         p=np.vstack([np.zeros_like(w[0]),w[a],np.zeros_like(w[0])])
-        interp=CubicSpline(np.r_[0.,t[a],1.],p,bc_type="natural")
+        tt=np.r_[0.,t[a],1.]
+        act=test['active']
+        wp=p.reshape(len(p),-1,1+2*act)
+        cc=wp[:,:,1:1+act]-1j*wp[:,:,1+act:]
+        phase=np.pi*np.arange(1,act+1)
+        # Decompose the stream into stationary and material-rotating
+        # pieces with the least integrated squared second time derivative.
+        P=CubicSpline(tt,np.eye(len(tt)),bc_type="natural")
+        ends=P(tt,2)
+        h=np.diff(tt)
+        E=ends[:-1];F=ends[1:]
+        Q=(E.T@(h[:,None]*(2*E+F))+F.T@(h[:,None]*(2*F+E)))/6
+        Q+=test["ridge"]*np.eye(len(tt))
+        split=np.zeros_like(cc)
+        for j,m in enumerate(phase):
+            d=np.exp(-1j*m*tt)
+            # station(t_i) + d_i*rotating(t_i) == coeff(t_i)
+            split[:,:,j]=np.linalg.solve(Q+d.conj()[:,None]*Q*d[None,:],d.conj()[:,None]*(Q@cc[:,:,j]))
+        stat=CubicSpline(tt,cc-np.exp(-1j*tt[:,None]*phase)[:,None,:]*split,bc_type="natural")
+        move=CubicSpline(tt,split,bc_type="natural")
+        mean=CubicSpline(tt,wp[:,:,:1],bc_type="natural")
+        def interp(r):
+            z=stat(r)+np.exp(-1j*phase*r)*move(r)
+            return np.concatenate([mean(r),z.real,-z.imag],axis=1).ravel()
         r=audit(cfg,body,test,interp)
         a=out/f"mass-{j}.npz"
         np.savez_compressed(a,coeff=r.pop("coeff"))
         r["solution_hash"]=hashlib.sha256(a.read_bytes()).hexdigest()
         p=out/f"equal-{j}.json";p.write_text(json.dumps(r))
         del r["values"]
-        log("MASS_CHECK",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
+        log("SPLIT_TIME",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
 if __name__=="__main__":main()
