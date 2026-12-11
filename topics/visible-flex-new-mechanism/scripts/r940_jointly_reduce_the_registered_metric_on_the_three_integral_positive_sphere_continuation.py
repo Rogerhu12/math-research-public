@@ -64,7 +64,10 @@ def correct_section(cfg,m,parent,i,tab,wt,base,n,centers,guard,d0,output):
         return Section(m,cc,delta,tab,wt,v,base.reference)
     cur=sec(parent['coeff'][i]);starts=cur.c.copy();p,J=base_map(parent,n,t)
     g0,x0,_=base.metric(n);L=np.linalg.inv(np.linalg.cholesky(g0));ww,_=measures(x0,cur.metric(p)[1],cfg['weight_iterations'])
-    states=[];hist=[];k=len(v)-1;nc=k+2*len(centers);end=i==len(parent['phase'])-1
+    end=i==len(parent['phase'])-1
+    # A maximizing signed measure may have several minimizing rigid maps. A small uniform part selects a differentiable physical witness.
+    ww=[((1-cfg['witness_regularization'])*w+cfg['witness_regularization']/len(w)) if end else np.ones(len(w))/len(w) for w in ww]
+    states=[];hist=[];k=len(v)-1;nc=k+2*len(centers)
     def diagnostics(ss,p,J,der):return joint.evaluate(ss,p,J,L,x0,ww,centers,der)
     rr=diagnostics(cur,p,J,False);threshold=.3*d0+cfg['mark_slack'] if end else 0.
     if end and min(rr['mag'])<=threshold:raise ValueError(('actual initial signed witnesses',rr['mag'],threshold))
@@ -82,8 +85,12 @@ def correct_section(cfg,m,parent,i,tab,wt,base,n,centers,guard,d0,output):
                 tmp.append(np.r_[a['res'][:2*len(n)],a['mag']])
             pred=np.r_[rr['J'][:2*len(n)]@dr,rr['mJ']@dr]
             gap=np.abs(rr['res'][:len(n)]-rr['res'][len(n):2*len(n)])>1e-3
-            err=np.abs((tmp[1]-tmp[0])/(6e-6)-pred)[np.r_[gap,gap,[True,True]]].max()
-            print('CONSTRAINED PHYSICAL AND MAP DERIVATIVE',i,err,flush=True)
+            errors=np.abs((tmp[1]-tmp[0])/(6e-6)-pred)
+            ge=errors[:2*len(n)][np.r_[gap,gap]].max();me=errors[-2:].max();err=max(ge,me)
+            print('CONSTRAINED PHYSICAL AND MAP DERIVATIVE',i,'metric',ge,'two marks',errors[-2:].tolist(),flush=True)
+            # Independent component comparison exposes the source of any failure at this actual field.
+            tm,_,_=trial(dr,-3e-6);tp,_,_=trial(dr,3e-6);dc=cur.tangent@dr[:k]
+            print('IMPLICIT TANGENTS',i,'shape',float(np.max(abs((tp.c-tm.c)/6e-6-dc))),'scale',float((tp.s-tm.s)/6e-6-cur.ds@dc),'offset',float((tp.d-tm.d)/6e-6-cur.dd@dc),flush=True)
             if err>8e-4:raise ValueError('unverified total derivative')
         mat=csr_matrix(rr['J']);N=len(rr['res']);mark=csr_matrix(rr['mJ'])
         # The objective is the actual largest absolute logarithmic generalized eigenvalue.
