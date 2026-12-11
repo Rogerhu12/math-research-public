@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1947（The full inertia extension and a diagonal operator for the remaining arithmetic trace）**。把 R1943 的盘公式接到真正 H_c¹，奇中心 cuspidal 投影严格杀去 Igusa 与图项，得到按全部超奇异旧标架点的 A 系数基变换直和。局部一次上同调为惯性群环奇部的秩一模、A 上秩二，故任何非零 c_x 都令实际算术自扩张非零。若原迹全部消失，则向量对角算子 C=diag(c_x) 必与每个允许旧算子乘 Galois 像都迹正交；该最终正交条件仍待排除。[完整证明](results/R1947-the-full-inertia-extension-and-a-diagonal-operator-for-the-remaining-arithmetic-trace.md)。
+
 - **R1946（The actual Artin–Schreier coordinate on the full prime-to-p quotient of an auxiliary division orbit）**。对每个惯研究素数构造必分裂的辅助因子，其中至少一因子有单重 p 部分。全余因子迹上的二阶增广系数由一个典范的 Artin–Schreier 坐标和原旧极点的有限和精确读取。原 90 射线上另有真实非异常因子，两存在结论分别成立；逐 Frobenius 轨的异常率为 O(p⁻⁴)。[完整证明](results/R1946-the-actual-artin-schreier-coordinate-on-the-full-prime-to-p-quotient-of-an-auxiliary-division-orbit.md)。
 
 - **R1945（Exact conductor costs and finite reduced Tate–Shafarevich groups in the study-prime anticyclotomic reflection tower）**。固定秩零扭曲的研究素数反圆周塔中，每一反射层的真实对应 2−σ−σ⁻¹ 之核恰给原完整通常 Selmer 群。普通非异常素处的整点范数与 Cornut–Vatsal、Nekovář 的高导子消失使有限约化 Sha[p^n] 含原 p^j Sel_{p^n} 为子商，给出 2+s 条独立的增长方向。[完整证明](results/R1945-exact-conductor-rank-costs-and-finite-reduced-sha-in-the-study-prime-anticyclotomic-reflection-tower.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d34eb92cfaddf61c37bdacd3cd4bfb14b04b1182
+最近读过的提交：c0cf34e913607cb3f6f4581fde0941ad94238a92
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 
 ## 新增数学结论
 
-### R1943：The exact center derivation on each supersingular disc at the auxiliary prime
-
-在辅助 q 的每个超奇异正式盘上，角 Kummer 变形恰是中心 A 的基变换 a↦a−∂a⊗[(q+1)/p]Y(x^(q))。给出不除 p 的除点归一化证明。系数非零时它在 A 上、乃至每个局部残余表示上均非平凡，却在遗忘 A 后由 −∂ 显式分裂。说明普通 k 值三重积 AJ 不能替代原 A 值算术迹。[完整证明](results/R1943-the-exact-center-derivation-on-each-supersingular-disc-at-the-auxiliary-prime.md)。
-
-### R1944：One rational three-torsion reference and the exact usual ideal at both types of study prime
-
-用已有秩零参考 y²=x³+5625 和真实 C9＋三次环类角色交叉表，去掉普通研究素数的局部异常。所有充分大研究素数、任意偶数惯辅集上，参考可逆即原矩生成通常 modified Selmer 的第零 Fitting 理想；全精度点行、全部因子与跨研究素数的同选亦成立。[完整证明](results/R1944-one-rational-three-torsion-reference-and-the-exact-usual-ideal-at-both-types-of-study-prime.md)。
-
 ### R1945：Exact conductor costs and finite reduced Tate–Shafarevich groups in the study-prime anticyclotomic reflection tower
 
 固定秩零扭曲的研究素数反圆周塔中，每一反射层的真实对应 2−σ−σ⁻¹ 之核恰给原完整通常 Selmer 群。普通非异常素处的整点范数与 Cornut–Vatsal、Nekovář 的高导子消失使有限约化 Sha[p^n] 含原 p^j Sel_{p^n} 为子商，给出 2+s 条独立的增长方向。[完整证明](results/R1945-exact-conductor-rank-costs-and-finite-reduced-sha-in-the-study-prime-anticyclotomic-reflection-tower.md)。
@@ -34,3 +26,7 @@
 ### R1946：The actual Artin–Schreier coordinate on the full prime-to-p quotient of an auxiliary division orbit
 
 对每个惯研究素数构造必分裂的辅助因子，其中至少一因子有单重 p 部分。全余因子迹上的二阶增广系数由一个典范的 Artin–Schreier 坐标和原旧极点的有限和精确读取。原 90 射线上另有真实非异常因子，两存在结论分别成立；逐 Frobenius 轨的异常率为 O(p⁻⁴)。[完整证明](results/R1946-the-actual-artin-schreier-coordinate-on-the-full-prime-to-p-quotient-of-an-auxiliary-division-orbit.md)。
+
+### R1947：The full inertia extension and a diagonal operator for the remaining arithmetic trace
+
+把 R1943 的盘公式接到真正 H_c¹，奇中心 cuspidal 投影严格杀去 Igusa 与图项，得到按全部超奇异旧标架点的 A 系数基变换直和。局部一次上同调为惯性群环奇部的秩一模、A 上秩二，故任何非零 c_x 都令实际算术自扩张非零。若原迹全部消失，则向量对角算子 C=diag(c_x) 必与每个允许旧算子乘 Galois 像都迹正交；该最终正交条件仍待排除。[完整证明](results/R1947-the-full-inertia-extension-and-a-diagonal-operator-for-the-remaining-arithmetic-trace.md)。
