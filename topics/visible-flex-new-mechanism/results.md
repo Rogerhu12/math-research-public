@@ -436,3 +436,5 @@
 - R940 已证明 [全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
 
 - R940 已证明 [共同与物理极点相容修正](results/R940-a-regular-common-tensor-correction-and-an-exact-polar-determinant-remove-the-fixed-pole-obstruction.md) 新共同 aa 添−(κ−κold)L²r²y³e^(−48r)/3取κ=−.2，物理极 H 由sinh/cosh全时detκ，完整M与三次XYZ仍自由，实续48721737757。
+
+- R940 已证明 [水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
