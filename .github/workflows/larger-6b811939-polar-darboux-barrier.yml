@@ -1,4 +1,4 @@
-name: Test the intrinsic Hessian criterion on the actual fourth order polar data
+name: Check full fourth Cartesian jets against the independent radial second forms
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: cd5b82c3b94f5daf0ca6dab3d525a727f67657a2
+      NEW_SOURCE: e1a813605578f7df8a09858ef413767e7eb0b16b
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -104,6 +104,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: polar-height-hesspilot-${{ matrix.part }}
+          name: polar-height-hess2-${{ matrix.part }}
           path: polar.json
           retention-days: 30
