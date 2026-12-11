@@ -221,9 +221,8 @@ jobs:
               _interval=min(_left,_right)-_tol<=_pred<=max(_left,_right)+_tol
               print("ACTIVE_DIRECTION_CHECK",_balance_case,_h,_left,_right,_finite,_pred,
                     abs(_finite-_pred),_interval,flush=True)
-              if abs(_finite-_pred)<_tol or _interval:
-                  _valid=True
-                  if _h<=1.e-7:break
+              _valid=abs(_finite-_pred)<_tol or _interval
+              if _valid and _h<=1.e-7:break
           assert _valid, "active curvature subgradient failed both finite directional bounds"
           del _H,_J
           def physical_step(dv):
