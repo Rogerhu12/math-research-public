@@ -215,12 +215,12 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
     work=evaluation(points(17,37,.306,[]),selected)
     other=np.unique(np.r_[times,basetimes[np.argmax(peaks,axis=0)],.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1]])
     audit=evaluation(points(21,45,.803,[]),other)
-    zero=np.zeros(nv);c=zero.copy();record=[];tested=[];independent=[]
+    zero=np.zeros(nv);c=zero.copy();record=[];tested=[];independent=[];probes=[]
     def save():
         path=out/'actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz';temp=path.with_suffix('.partial.npz')
         np.savez_compressed(temp,ruled_azimuth=np.array([] if ruled is None else [ruled]),mirror_azimuth=np.array([] if mirror is None else [mirror]),mirror_edges=np.array([]) if mirror is None else edges,wide_azimuth=np.array([wide] if wide is not None else []),waist_inradius=rho if wide is not None or ruled is not None else -1.,waist_top=hh,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
             material_sites=np.asarray(marked),initial_hull_origin=O,initial_hull_matrix=C,knots=times,phases=angles,
-            tests=np.asarray(tested).reshape(-1,nv))
+            tests=np.asarray(tested).reshape(-1,nv),probes=np.asarray(probes).reshape(-1,nv))
         temp.replace(path)
         path=out/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json';temp=path.with_suffix('.partial')
         temp.write_text(json.dumps(dict(ruled_azimuth=ruled,mirror_azimuth=mirror,immutable_levels=fiber_report if mirror is not None else None,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
@@ -276,18 +276,40 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
                     bounds=[(0.,budget)]*nv+[(0.,None)]*4,method='highs')
         if not ans.success:raise ArithmeticError(ans.message)
         return np.clip(ans.x[:nv],0,budget)
+    full_band=mirror is not None or ruled is not None
+    if full_band:
+        smalltimes=np.unique(np.r_[times[0],times[len(times)//2],times[-1],basetimes[np.argmax(peaks[:,0])],basetimes[np.argmax(peaks[:,1:3].max(1))]])
+        small=evaluation(grid(9,19,.573,hot[:45]),smalltimes)
     for it in range(3):
         prop=fit(work,c,peak);p2=fit(audit,c,peak)
+        directions=[prop,p2,(prop+p2)/2]
+        if full_band:
+            # A zero linear proposal does not test the physical family. Screen actual nonzero
+            # coefficients on exposed phases, then put the two lowest through both complete banks.
+            choices=[]
+            for j in range(3):
+                pattern=np.zeros((n,3));pattern[:,j]=1.
+                for amp in (.0015,.012,.075,.25):
+                    u=.5*c+amp*pattern.ravel()
+                    pk,feet=test(small,u)
+                    if feet:choices.append((score(pk),j,amp,u))
+            for _,j,amp,u in sorted(choices,key=lambda item:item[0])[:2]:
+                directions.append(u)
+                if len(probes)<4:probes.append(u.copy())
+            save()
         trials=[]
-        for label,u in enumerate((prop,p2,(prop+p2)/2)):
+        for label,u in enumerate(directions):
             for gain in (1.,.25,.0625,.015625):
                 v=c+gain*(u-c)
                 if not np.all(v>=0) or np.any(v.reshape(-1,3).sum(1)>1):raise ArithmeticError('hull weights')
                 p,feet=test(work,v)
                 if feet:trials.append((score(p),label,gain,v))
         if not trials:break
-        survivors=[]
-        for _,label,gain,v in sorted(trials,key=lambda w:w[0])[:4]:
+        survivors=[];distinct=[]
+        for cand in sorted(trials,key=lambda w:w[0]):
+            if all(np.linalg.norm(cand[3]-w[3])>1e-12 for w in distinct):distinct.append(cand)
+            if len(distinct)==4:break
+        for _,label,gain,v in distinct:
             a,ff=test(audit,v);b,gg=test(work,v);pk=np.maximum(a,b)
             if ff and gg:survivors.append((score(pk),label,gain,v,pk,ff+gg))
         if not survivors:break
@@ -299,7 +321,7 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
         more=[p for ff in where for p in ff]
         work=evaluation(points(17,37,.306,more),selected)
     fine=evaluation(points(27,55,.590,[]),np.unique(np.r_[selected,other]))
-    for label,co in [('parent',zero),('accepted',c)]+[(f'tested-{i}',u) for i,u in enumerate(tested)]:
+    for label,co in [('parent',zero),('accepted',c)]+[(f'tested-{i}',u) for i,u in enumerate(tested)]+[(f'probe-{i}',u) for i,u in enumerate(probes)]:
         pk,where=test(fine,co)
         if where:independent.append(dict(model=label,norm=float(np.linalg.norm(co)),peak=pk.tolist(),feet=where))
         save()
@@ -374,6 +396,7 @@ def restore_mirror_bands(world,folder,score):
         if name=='parent':coeff=np.zeros_like(data['controls'])
         elif name=='accepted':coeff=data['controls'].copy()
         elif name.startswith('tested-'):coeff=data['tests'][int(name.split('-')[1])].copy()
+        elif name.startswith('probe-'):coeff=data['probes'][int(name.split('-')[1])].copy()
         else:raise ValueError(name)
     if abs(np.linalg.norm(coeff)-row['norm'])>2e-14:raise ArithmeticError('mirror-band coefficients differ')
     print('PHYSICAL PARENT AFTER THE FULL MIRROR BANDS',name,row['peak'],row['norm'],flush=True)
