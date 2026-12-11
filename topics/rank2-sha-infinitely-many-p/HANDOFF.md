@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0c94cf3ba8e2f36c63c0dad0e06f3d4978ec67e9
+最近读过的提交：6696621b04a0fb339e0ebaedc5bce36e5f0c9baf
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2160：Bounded exponent and nilpotence class for the rational norm obstruction at the critical three-generator boundary
-
-对 E225 每个原余秩正的充分大普通 p，在有理数上得到正规闭包于 CM 除点域上处处非分歧、指数 p、幂零类至多 p−2 的扩张，普通 Hasse 范数缺陷的 p 秩达到 2^p/(p−1) 主阶。E65 和 E8125 同时正余秩时正负两部都得到更大的指数下界。[完整证明](results/R2160-bounded-exponent-and-nilpotence-class-for-the-rational-norm-obstruction-at-the-critical-three-generator-boundary.md)。
-
 ### R2162：The directed CM rotation potential, its ordinary weight constant and transcendence over the universal vector tower
 
 四个独立旋转给单一差分势函数，同一 Abel 族在复紧集和复均值 Hilbert 空间收敛，后者精确阈值为四。原普通一导由平凡权常数给出。该整函数除以 sigma^90 后超越于所有共格普遍向量扩张函数域。[完整证明](results/R2162-the-directed-cm-rotation-potential-its-ordinary-weight-constant-and-transcendence-over-the-universal-vector-tower.md)。
+
+### R2163：Heights of principalizing units and the strict Mordell–Weil shift
+
+对任意趋大的指定驯主化辅助位，非主根的全部单位代表有线性高度下界。减去严格 Mordell–Weil 平移，低高度子群精确为原点格加虚单位映射的核。其商长度有界或共尾次线性均等价于原通常群有限。[完整证明](results/R2163-heights-of-principalizing-units-and-the-strict-mordell-weil-shift.md)。
