@@ -304,5 +304,6 @@
   "fine_panels": 39,
   "repeat_order": 11,
   "repeat_panels": 51,
-  "test_degree": 12
+  "test_degree": 12,
+  "reporting": "The input and output checks use the sample key to distinguish the integration rules from the log event name."
 }
