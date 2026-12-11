@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b4ac6a60a554f24f999b12ef2dc08c59532c3b8a
+最近读过的提交：7657439ee43adbfb6009546f79a742659e7c9c24
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -53,3 +53,7 @@
 ### R2059：An integral square at eighty-nine and unbounded orders modulo every fixed finitely generated group
 
 在固定 $89$ 用两个任意深分裂导子的同一行列式和紧 Poincaré 提升，得到 $[T_s^2]\mathcal L_s=u_{89}\#A(\mathbf F_s)H_s^2/s$，其中 $u_{89}\in\mathbf Z_{89}^\times$ 同时适用所有深度。深的中心换位固定每个常数的根式，使三表除去任意固定有限生成乘法群（可取全部共轭、全部幂）后仍有无界 $89$ 阶。未由此排除固定有限素支撑。[完整证明](results/R2059-an-integral-square-at-eighty-nine-and-unbounded-orders-modulo-every-fixed-finitely-generated-group.md)。
+
+### R2060：The complete Cartier return and Hecke–Faber moments of the original supersingular tangent
+
+原双极标记函数可取三阶稳定子等变，完整加权迹经 U_p 等于原超奇异一导首位乘固定对数微分。降到 j 直线给所有循环 Hecke–Faber 系数的整同余；附以取原函数作标记的方法，将费马商微分移到固定 cusp 函数。[完整证明](results/R2060-the-complete-cartier-return-and-hecke-faber-moments-of-the-original-supersingular-tangent.md)。

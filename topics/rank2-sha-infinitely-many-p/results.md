@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2060（The complete Cartier return and Hecke–Faber moments of the original supersingular tangent）**。原双极标记函数可取三阶稳定子等变，完整加权迹经 U_p 等于原超奇异一导首位乘固定对数微分。降到 j 直线给所有循环 Hecke–Faber 系数的整同余；附以取原函数作标记的方法，将费马商微分移到固定 cusp 函数。[完整证明](results/R2060-the-complete-cartier-return-and-hecke-faber-moments-of-the-original-supersingular-tangent.md)。
+
 - **R2059（An integral square at eighty-nine and unbounded orders modulo every fixed finitely generated group）**。在固定 $89$ 用两个任意深分裂导子的同一行列式和紧 Poincaré 提升，得到 $[T_s^2]\mathcal L_s=u_{89}\#A(\mathbf F_s)H_s^2/s$，其中 $u_{89}\in\mathbf Z_{89}^\times$ 同时适用所有深度。深的中心换位固定每个常数的根式，使三表除去任意固定有限生成乘法群（可取全部共轭、全部幂）后仍有无界 $89$ 阶。未由此排除固定有限素支撑。[完整证明](results/R2059-an-integral-square-at-eighty-nine-and-unbounded-orders-modulo-every-fixed-finitely-generated-group.md)。
 
 - **R2058（A single cusp coefficient on a fixed elliptic modular curve returning the original supersingular tangent）**。把原指定超奇异切向量准确化为固定椭圆模曲线 Y²=X³−1728 的唯一 cusp 在指数 p 的有标记 Fourier 系数。固定双极选择函数及 η⁻⁴ 消掉其余留数；另证未加权 T_p 返回为固定权四 Serre 导数，并指出承载指定切向的 exact 项需要加权。[完整证明](results/R2058-a-single-cusp-coefficient-on-a-fixed-elliptic-modular-curve-returning-the-original-supersingular-tangent.md)。
