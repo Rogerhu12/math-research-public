@@ -109,7 +109,7 @@
       "focus": 0.974
     }
   ],
-  "continuation": "Bracket the axial stretch giving precisely the linear interpolation of physical areas, keeping perimeter restored by horizontal scaling. Bound physical area loss by subtracting full body derivatives before hulling. A single all-time bracket is used at both boundaries.",
+  "continuation": "Physically correct the total area to the chord of endpoint areas. Recover the longitudinal and radial maps by cumulative area, keeping the terminal quarter mark exact. Evaluate both eigenvalues with the full derivatives and compare the determinant independently.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -284,19 +284,25 @@
   "limit": 0.00000325,
   "passes": [
     {
-      "panels": 384,
-      "order": 14,
-      "depth": 2
-    },
-    {
-      "panels": 1088,
-      "order": 13,
-      "depth": 4
-    },
-    {
-      "panels": 2304,
+      "panels": 2560,
       "order": 12,
-      "depth": 5
+      "depth": 10
+    }
+  ],
+  "checks": [
+    {
+      "body": 352,
+      "angles": 143,
+      "gauss": 7,
+      "shift": 0.157,
+      "clocks": 25
+    },
+    {
+      "body": 640,
+      "angles": 239,
+      "gauss": 12,
+      "shift": 0.614,
+      "clocks": 49
     }
   ]
 }
