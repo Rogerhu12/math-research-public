@@ -426,3 +426,5 @@
 - R940 已证明 [消去全经度](results/R940-eliminate-the-longitude-by-a-single-primitive-for-the-entire-nonradial-material-metric.md) 给定实体与材料纬圈，用弧长和平均切向速度恢复唯一零均剪切注册；共同g等价周长、横速、余剪切同时相同。镜圈连续移钟则迫径向。
 - R940 已证明 [共同面积势](results/R940-a-shared-area-potential-gives-the-common-metric-and-a-direct-cartesian-hessian-solver-on-the-entire-cap.md) 一张W(f)、每物一个f和真实XYZ代替双坐标；极点及圈周期、真实Jac和有限缺陷传播均有明式。
 - R940 已证明 [整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md) 同一已证实闭面 ε在(.042285,.06)，含双极和全部时刻。初径进一步<2.958990144。须改实际解，不能只加密。
+
+- R940 已证明 [旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
