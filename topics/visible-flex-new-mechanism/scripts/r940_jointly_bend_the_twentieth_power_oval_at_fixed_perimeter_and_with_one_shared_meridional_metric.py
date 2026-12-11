@@ -1,0 +1,280 @@
+"""One physical family of analytic ovals with fixed perimeter, axis marks and a shared radial tensor across all times."""
+from math import comb
+from scipy.sparse.linalg import splu
+import numpy as np
+from scipy import sparse as sp
+from scipy.integrate import cumulative_simpson
+from scipy.spatial.distance import cdist
+from scipy.spatial import cKDTree
+from pathlib import Path
+import sys,json,hashlib
+from r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring import Grid,solve,hits,check,log,norm,parent
+from r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports import Supports,directions
+W=np.pi/4
+
+def mul(x,Y):return x[:,None]*Y
+def flip(Y):return Y*[1,1,-1]
+class Rim(parent.Rim):
+    def __init__(self,cfg,time):
+        n=self.n=cfg['nodes'];self.cfg=cfg;self.q=0.
+        r=cfg["base"];b=cfg["gap"];p=cfg["power"]
+        I=np.prod([2*i/(2*i+1) for i in range(1,p+1)])
+        M=b/(I-1/(2*p+1))
+        coeff={2*i:M*(-1.)**i*comb(2*p,p+i)/4**p for i in range(-p,p+1)}
+        coeff[0]+=r
+        for j,y in zip([4,8,12],[25,-168,143]):
+            for g in [-j,j]:coeff[g]+=cfg["motion"]*time*y/672
+        C=self.C=coeff[0];J=W*C
+        u=np.arange(n)*(2*np.pi/n)
+        a=u.copy()
+        def at(a):
+            rho=r+M*np.sin(a)**(2*p)
+            for j,y in zip([4,8,12],[25,-168,143]):
+                rho+=cfg["motion"]*time*y*np.cos(j*a)/336
+            S=C*a
+            for j,v in coeff.items():
+                if j>0:S+=2*v*np.sin(j*a)/j
+            return rho,S
+        lo=np.zeros_like(a);hi=np.full_like(a,2*np.pi)
+        for _ in range(56):
+            a=.5*(lo+hi);rho,S=at(a)
+            lo=np.where(S<C*u,a,lo);hi=np.where(S<C*u,hi,a)
+        rho,S=at(a)
+        assert np.max(abs(S-C*u))<2.e-13
+        z=sum(v*np.exp(1j*(j+1)*a)/(j+1) for j,v in coeff.items())
+        z1=sum(v*j*1j*np.exp(1j*j*a) for j,v in coeff.items()).real
+        z2=sum(-v*j*j*np.exp(1j*j*a) for j,v in coeff.items()).real
+        X=np.c_[z.real,z.imag,0*a]
+        T=np.c_[-np.sin(a),np.cos(a),0*a]
+        N=np.c_[np.cos(a),np.sin(a),0*a]
+        V=np.cross(N,T)
+        K=cfg["start_K"];l=K*rho
+        ap=J/rho;app=-ap**2*z1/rho
+        lx=K*z1*ap;lxx=K*(z2*ap**2+z1*app)
+        Nx=mul(ap,T);Nxx=mul(app,T)-mul(ap**2,N)
+        self.Z=np.stack([[X,V,-mul(l,N)],
+                 [J*T,0*N,-mul(lx,N)-mul(l,Nx)],
+                 [-mul(J*ap,N),0*N,-mul(lxx,N)-2*mul(lx,Nx)-mul(l,Nxx)]])
+        self.X=X[:n//4+1];self.N=N[:n//4+1]
+        self.k=(np.fft.rfftfreq(n)*n*W)[:,None]
+        self.f=f=np.fft.rfft(self.Z[0],axis=1)
+        self.s=(cfg['filter']*self.k)**2
+        self.f[2]+=self.s*f[0]
+        assert abs(X[0,0]-X[n//4,1]-b)<5.e-13
+        log("ANALYTIC_OVAL",time=float(time),clock=float(C),low=float(min(rho)),high=float(max(rho)),
+            axes=[float(X[0,0]),float(X[n//4,1])],tail=np.max(abs(self.tail(np.arange(0,n//4+1,5))),axis=(2,3)).tolist())
+    def physical(self,ix):return self.Z[:,:,ix].copy()
+
+class Contact:
+    def __init__(self,rim,cfg,y,ix):
+        self.rim=rim
+        self.grid=Grid(rim,cfg,y,ix,True)
+        self.cfg=cfg
+    def value(self,x,jac,sites):
+        o=self.grid
+        cfg=self.cfg
+        X,E,F=o.jets(x)[0][:3]
+        V=np.cross(E,F);n2=(V*V).sum(axis=1)
+        N=V/np.sqrt(n2[:,None])
+        if jac:
+            dx=np.cross(F,V)/n2[:,None];dy=np.cross(V,E)/n2[:,None]
+        R=cfg["R"]
+        weight=cfg["contact"]*np.sqrt(sites/len(X))
+        f=np.zeros(2*len(X));J=[];which_rows=[]
+        for sign,h in enumerate((R,-R)):
+            P=X+h*N;Q=X-h*N
+            tree=cKDTree(Q)
+            choices=[]
+            for s in [[1,1,1],[-1,1,1],[1,-1,1],[-1,-1,1]]:
+                for rotor in [False]:
+                    Z=flip(P*s) if rotor else P*s
+                    d,i=tree.query(Z)
+                    choices.append((d,i,s,rotor))
+            which=np.argmin([a[0] for a in choices],axis=0)
+            index=np.arange(len(P))
+            for p,(d,i,s,rotor) in enumerate(choices):
+                mask=(which==p)&(d<2*R-1.e-10)
+                if not mask.any():continue
+                I=index[mask];B=i[mask]
+                L=P[I]-(flip(Q[B]) if rotor else Q[B])*s
+                frame=I+sign*len(X);f[frame]=(R-(L*L).sum(axis=1)/(4*R))*weight
+                which_rows.append(frame)
+                if not jac:continue
+                def at(I,g,r):
+                    # Allow repeated indices at the other foot.
+                    a=-r*(g*dx[I]).sum(axis=1);b=-r*(g*dy[I]).sum(axis=1)
+                    coeff=(g,mul(a,N[I]),mul(b,N[I]))
+                    C=sum(np.einsum('ni,nip->np',u,o.P[j,I]) for j,u in enumerate(coeff))
+                    rows=[sp.csr_matrix(C),sp.csr_matrix((len(I),o.nu-3))]
+                    for ell in range(3):
+                        rows.append(sum(o.ops[ell][j][I].multiply(u[:,ell,None]) for j,u in enumerate(coeff)))
+                    return sp.hstack(rows,format="csr")
+                A=at(I,L,h)-at(B,flip(L*s) if rotor else L*s,-h)
+                J.append(A*(-weight/(2*R)))
+        if not jac:return f
+        if not J:return f,sp.csr_matrix((len(f),len(x)))
+        rows=np.concatenate(which_rows)
+        S=sp.csr_matrix((np.ones(len(rows)),(rows,np.arange(len(rows)))),shape=(len(f),len(rows)))
+        return f,S@sp.vstack(J,format="csr")
+
+class Domain:
+    def __init__(self,rim,cfg,y,ix):
+        self.obj=Grid(rim,cfg,y,ix,True)
+        self.support=Supports(rim,cfg,np.unique(np.r_[.0025,y[::2],.996]),np.unique(np.r_[ix[::2],rim.n//4]))
+        self.n=self.obj.n
+        self.touch=Contact(rim,cfg,np.unique(np.r_[.00011,y[::2],.998]),np.unique(np.r_[ix[::2],rim.n//4]))
+        D=directions()
+        d=np.vstack([D,D*[1,1,-1]])
+        self.u=np.vstack([d,flip(d)]);self.cfg=cfg
+    def evaluate(self,x,jac=False,info=False):
+        raw=self.obj.evaluate(x,jac,info)
+        if info:return raw
+        X,E,F=self.obj.jets(x)[0][:3]
+        V=np.cross(E,F);n2=(V*V).sum(axis=1)
+        N=V/np.sqrt(n2[:,None]);R=self.cfg["R"]
+        if jac:
+            dx=np.cross(F,V)/n2[:,None];dy=np.cross(V,E)/n2[:,None]
+        def support(L,r,bound,price):
+            nonlocal raw
+            # Normal projection and enclosing sphere of inward centers.
+            P=X+r*N
+            val=(L*P).sum(axis=1)-bound
+            mask=val>0
+            y=np.maximum(val,0.)*price
+            if not jac:raw=np.r_[raw,y];return
+            a=-r*(L*dx).sum(axis=1);b=-r*(L*dy).sum(axis=1)
+            J=self.obj.assemble({0:L,1:mul(a,N),2:mul(b,N)},None,None)
+            raw=(np.r_[raw[0],y],sp.vstack([raw[1],J.multiply((price*mask)[:,None])],format="csr"))
+        for s in (R,-R):
+            support(np.tile([0.,0.,-1.],(len(X),1)),s,0.,self.cfg["opposite"])
+        if self.cfg["initial"]:
+            P=X-R*N
+            support(P/norm(P)[:,None],-R,self.cfg["cap_diam"]/2-R,self.cfg["center"])
+        contact=self.touch.value(x,jac,self.n)
+        if contact is not None:
+            if jac:raw=(np.r_[raw[0],contact[0]],sp.vstack([raw[1],contact[1]],format="csr"))
+            else:raw=np.r_[raw,contact]
+        if not self.cfg["initial"]:return raw
+        h,G=self.support.trace(x,self.u,jac)
+        a,b=np.split(h,2);m=len(a)//2
+        w=np.maximum(a,b)
+        z=(w[:m]+w[m:]-self.cfg["cap_diam"])/.004
+        rate=self.cfg["span_price"]*np.sqrt(self.n/m)
+        r=.004*rate*np.logaddexp(z,0.)
+        if not jac:return np.r_[raw,r]
+        i=np.arange(2*m)+2*m*(a<b)
+        A=G[i[:m]]+G[i[m:]]
+        return np.r_[raw[0],r],sp.vstack([raw[1],A.multiply((rate*np.exp(-np.logaddexp(-z,0.)))[:,None])],format="csr")
+
+def across(rim,cfg,x):
+    y=np.unique(np.r_[np.linspace(.00021,.9999,65),.00001,.002,.006,.015,.023,.041])
+    g=Grid(rim,cfg,y,np.linspace(0,rim.n//4,75).astype(int),False)
+    X,N=g.evaluate(x,points=True)
+    X=np.vstack([X,rim.X[::7],[[0.,0.,x[0]]]])
+    N=np.vstack([N,rim.N[::7],[[0.,0.,1.]]])
+    diameter=0.;ratio=0.;witness=[]
+    for z in ([1,1,1],[-1,1,1],[1,-1,1],[-1,-1,1]):
+        Y=flip(X)*z
+        for i in range(0,len(X),256):
+            T=X[i:i+256];U=N[i:i+256]
+            d=cdist(T,Y,'sqeuclidean')
+            diameter=max(float(np.sqrt(np.max(d))),diameter)
+            
+            Q=2*cfg["R"]*abs(U@Y.T-np.sum(T*U,axis=1)[:,None])/np.maximum(d,1.e-18)
+            Q[d<1.e-13]=0
+            a,b=np.unravel_index(int(np.argmax(Q)),Q.shape)
+            if Q[a,b]>ratio:
+                ratio=float(Q[a,b]);witness=[T[a].tolist(),Y[b].tolist()]
+    return dict(cross_diameter=diameter,cross_ratio=ratio,feet=witness)
+
+class Family:
+    def __init__(self,cfg,phases):
+        self.dom=[]
+        n=cfg["nodes"]
+        y=hits(np.array(cfg['knots']),cfg['off'])
+        y=np.unique(np.r_[y,cfg['ys']])
+        ix=np.unique(np.r_[np.rint(np.linspace(0,n//4,cfg['angles']+1)),np.rint(np.array(cfg['xs'])*n/8),
+                 np.arange(0,n//100,n//2048),n//4-np.arange(0,n//100,n//2048)]).astype(int)
+        for t in phases:
+            q=dict(cfg,initial=t==0.)
+            rim=Rim(q,t)
+            self.dom.append(Domain(rim,q,y,ix))
+        self.n=sum(o.n for o in self.dom)
+        o=self.dom[0].obj
+        self.k=o.nu-3;self.d=o.total-self.k
+        self.maps=[]
+        nvar=self.k+self.d*len(self.dom)
+        for j in range(len(self.dom)):
+            cut=self.k+j*self.d
+            indices=np.r_[cut:cut+3,0:self.k,cut+3:cut+self.d]
+            self.maps.append(sp.csr_matrix((np.ones(o.total),(np.arange(o.total),indices)),shape=(o.total,nvar)))
+    def pack(self,X):
+        return np.r_[X[0,3:3+self.k],np.column_stack((X[:,:3],X[:,3+self.k:])).ravel()]
+    def fields(self,x):return np.stack([M@x for M in self.maps])
+    def evaluate(self,x,jac=False,info=False):
+        data=[]
+        for d,M in zip(self.dom,self.maps):
+            t=d.evaluate(M@x,jac,info)
+            if jac:t=(t[0],t[1]@M)
+            data.append(t)
+        if info:return [[q["spec"][0],q["focal"][0],q["area"],q["pole"][0]] for q in data]
+        if jac:return np.concatenate([t[0] for t in data]),sp.vstack([t[1] for t in data],format="csr")
+        return np.concatenate(data)
+
+def review(cfg,time,x):
+    rim=Rim(cfg,time)
+    result=check(rim,cfg,x)
+    result.update(across(rim,cfg,x))
+    y=np.linspace(.00012,.9998,95)
+    g=Grid(rim,cfg,y,np.linspace(0,rim.n//4,103).astype(int),False)
+    X,N=g.evaluate(x,points=True)
+    ratio=cfg["R"]*abs(N[:,2])/np.maximum(1.e-25,X[:,2])
+    result.update(vertical_ratio=float(ratio.max()),height=float(X[:,2].min()),
+        inward=float(norm(X-cfg['R']*N).max()+cfg['R']),half_diameter=float(norm(X).max()))
+    return result
+
+def main():
+    cfg=json.loads(Path(sys.argv[1]).read_text())
+    dest=Path(sys.argv[2]);dest.mkdir(exist_ok=True)
+    f=Path(cfg['sources'][0]['input']);assert hashlib.sha256(f.read_bytes()).hexdigest()==cfg['sources'][0]['sha']
+    V=np.load(f,allow_pickle=False)
+    seed=np.split(V['x'],2)[0].copy()
+    assert int(V['na'])==cfg['na'] and np.all(V['knots']==cfg['knots'])
+    X=seed[None,:];phases=[0.]
+    out=[]
+    for stage,level in enumerate(cfg['schedule']):
+        cfg.update(level)
+        times=cfg["phases"]
+        if len(times)!=len(phases):
+            assert len(phases)==1
+            X=np.repeat(X,len(times),axis=0)
+        phases=times
+        F=Family(cfg,phases)
+        a=F.pack(X)
+        log("OVAL_INITIAL",stage=stage,sites=F.n,before=F.evaluate(a,info=True))
+        a=solve(F,a,cfg);X=F.fields(a)
+        k=F.k
+        del F
+        assert np.max(abs(X[:,3:3+k]-X[0,3:3+k]))==0
+        f=dest/f'common-oval-{stage}.npz'
+        np.savez_compressed(f,X=X,times=times,knots=cfg['knots'],na=cfg['na'],k=k)
+        sha=hashlib.sha256(f.read_bytes()).hexdigest()
+        row=[]
+        for t,x in zip(times,X):
+            rep=review(cfg,t,x)
+            row.append(rep)
+            log("OVAL_FIT",stage=stage,sha=sha,t=t,result=rep)
+            for key in ["spec","focal"]:
+                _,v,p,_=rep[key]
+                cfg["ys"].append(v);cfg["xs"].append(p)
+        if len(times)==3:
+            from scipy.interpolate import CubicSpline
+            interp=CubicSpline(times,X,axis=0)
+            for t in (.25,.75):
+                y=interp(t);y[3:3+k]=X[0,3:3+k]
+                rep=review(cfg,t,y)
+                log("OVAL_MIDDLE",stage=stage,t=t,result=rep)
+                row.append(rep)
+        out.append(row)
+        (dest/'ovals.json').write_text(json.dumps(out))
+if __name__=='__main__':main()
