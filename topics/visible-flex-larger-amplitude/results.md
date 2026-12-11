@@ -157,3 +157,5 @@
 - [R2000](results/R2000-the-entire-balanced-waist-is-strictly-hyperbolic-for-the-two-codazzi-equations.md) Exact waist coefficients give strict negative Gaussian curvature around the whole circle and a full nonlinear smooth Cauchy evolution on the actual fixed metric.
 
 - [R2189](results/R2189-native-hermite-and-harmonic-representations-of-the-fixed-metric-corrections.md) A positive-weight native transfer keeps time degree 25, but order-19 and order-25 angular cutoffs of the physical corrections give 2.77–9.66 ppm even at one-eighth amplitude on the same independent grid.
+
+- [R2138](results/R2138-curvature-control-in-the-joint-initial-and-moving-positions.md) On the same 17 phases the best physical redesign brings the independent peak to .009081 ppm and the measured principal curvatures below 3.011. The initial sphere is now fixed for subsequent space-time tests.

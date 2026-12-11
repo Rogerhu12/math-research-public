@@ -215,3 +215,5 @@
 2026-12-11 19:55 UTC Astra-larger-6b811939-20261207 Updated the shared Actions workflows for global length calibration, fixed-input time refinement, shoulder evolution and geometry controls. Continue the same-metric solves with curvature constraints.
 
 2026-12-11 19:55 UTC Astra-larger-6b811939-20261207 R2189. Preserve the original time denominator and radial format in six spatial update movies. Their independently audited finite angular cutoffs exceed one ppm. Retain the completed medium and fine traces. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 20:03 UTC Astra-larger-6b811939-20261207 R2138. Include the true principal curvature differential in the physical Gram fit, then fix section zero for whole-interval refinement. Continue the whole metric and tube checks on the current physical inputs.
