@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1899（The exact row module for the common squarefree logarithm in both traversal directions）**。共同平方自由模 n 的所有真实对数纤维同时保留，允许不同 p 在不同非有理标记顶点活跃。一条固定闭环用正反向对偶同源遍历，两向相邻差在 Z/n 上张成全增广。原行模精确为总和属于 S₀·(Z/n) 的向量，任意分块并和仍成立。[完整证明](results/R1899-the-exact-row-module-for-the-common-squarefree-logarithm-in-both-traversal-directions.md)。
+
 - **R1898（A fixed CM list with simultaneous full order in every rational projection of the cluster）**。预先固定同一复乘阶上有限个标记点。沿相近素数组可选任意固定多个点，使所有非零小系数组合在各 w 的有理投影均恰 n 阶，所有 p∣n 同时有效。全图上任意接近一的比例的源可同时见到这样的多个靶。[完整证明](results/R1898-a-fixed-cm-list-with-simultaneous-full-order-in-every-rational-projection-of-the-cluster.md)。
 
 - **R1897（Full difference rank on the prime logarithm fibers and the one missing total）**。固定旧素数 11 取充分深偶次 CM 导子，闭环所有实际源和完整 p 对数纤维合并。用加法特征、非分裂环面生成元迹及增广对偶排除劈裂，证明固定日志相邻起点差秩恰 p−1，整矩阵满秩 p 当且仅当原 −w 总和非零。另核导子下降和中心化角色混合矩的反射消去。[完整证明](results/R1897-full-difference-rank-on-the-prime-logarithm-fibers-and-the-one-missing-total.md)。
