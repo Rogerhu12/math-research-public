@@ -191,6 +191,12 @@ jobs:
           run-id: 48863228131
           github-token: ${{ github.token }}
           path: parent/object
+      - uses: actions/download-artifact@v4
+        with:
+          name: changed-both-ends-and-the-actual-direct-spherical-movie
+          run-id: 48866780463
+          github-token: ${{ github.token }}
+          path: parent/chosen
       - name: Fit the complete registered metric at the physical contacts
         run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_change_both_physical_spheres_and_the_interior_of_their_direct_two_integral_movie_against_one_fixed_reference.py topics/visible-flex-new-mechanism/computations/20261211-physical-and-material-changes-on-the-entire-direct-movie-between-two-free-spherical-endpoints.json parent report
       - uses: actions/upload-artifact@v4
