@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-quadratic-class-extension-with-every-small-nonpole-split-for-arbitrary-rotation-field",
+  "summary": "任意旋转域、整与非整原点均可用 19 或 23 挠直线域作有界次扩张，得到次数至多 96 的基域，其与实际旋转域的合成给出非平凡普通二次类域，全部 q<p²/4 的非极点上方素理想全分裂。",
+  "gap": "非整原点的负号极点只知 q≡−1 mod p。要同时删除这些位置并限制基域判别式。",
+  "more": "低次数本身仍容许大类数，需要对原域的指定分裂条件作统一排除。",
+  "msg": "force an unramified quadratic class split at all small nonpoles for arbitrary rotation field"
+ }
+]
