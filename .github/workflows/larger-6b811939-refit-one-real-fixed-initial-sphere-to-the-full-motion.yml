@@ -92,9 +92,18 @@ jobs:
           
           level=int(os.environ["LEVEL"])
           shape=[(54,34,27),(92,60,45)][level]
-          assert hashlib.sha256(Path("phase-span.npz").read_bytes()).hexdigest()=="65ab160af23204dce93ef93a44ed52a1086a1d1d8655448bf585180f6076ac27"
+          inner=Path("phase-span.npz").read_bytes()
+          print("INPUT_BYTE_ID",len(inner),hashlib.sha256(inner).hexdigest(),flush=True)
+          assert len(inner)==508301 and hashlib.sha256(inner).hexdigest()=="0d28d61605e783a665c5b26c3101f1c067a27578458f3efdc8d40c4047ca6dfa"
           with np.load("phase-span.npz",allow_pickle=False) as f:
               old=tuple(f["shape"]);knots=f["knots"];cs=f["coefficients"];bz=f["basis"]
+          assert old==(60,38,27) and cs.shape==(21,8) and bz.shape==(8,8259)
+          for key,arr,expected in [("knots",knots,"1376dc522a2314d5d86e8ab83b3119fa91a6b0f9e5ddb364c23ad44c8070bca9"),("coefficients",cs,"c86bb18abda8bf07b0fcebbedfb354c83094dd36c0378c80233ae894dad4dd06"),("basis",bz,"818246bc8cb1dd98b1169233d135593f432c823ac074dce2060e394a408d8ec0")]:
+              digest=hashlib.sha256(np.ascontiguousarray(arr).tobytes()).hexdigest()
+              print("INPUT_FIELD",key,arr.shape,digest,flush=True);assert digest==expected
+          fingerprint=ap.Atlas(old,4,.217).report(1.,cs[-1]@bz)
+          print("INPUT_PHYSICAL_ENDPOINT",fingerprint,flush=True)
+          assert abs(fingerprint["last"]["peak"]-.7412068852172781)<1e-7
           def weights(t):
               j=min(len(knots)-2,int(np.searchsorted(knots,t,side='right')-1))
               a=(t-knots[j])/(knots[j+1]-knots[j])
@@ -197,6 +206,9 @@ jobs:
               J=phys.fjet(old,coords,float(t),weights(t)@bz)+common
               report["true_geometry"].append([float(t),phys.facts(coords,J)])
           report["sha256"]=hashlib.sha256(Path("frozen-common.npz").read_bytes()).hexdigest()
+          with np.load("frozen-common.npz",allow_pickle=False) as frozen:
+              report["array_hashes"]={key:hashlib.sha256(np.ascontiguousarray(frozen[key]).tobytes()).hexdigest() for key in frozen.files}
+          print("FROZEN_ARRAYS",report["array_hashes"],flush=True)
           report["status"]="complete";output()
           print("ONE_NEW_INPUT",report["original"],report["new"],report["sha256"],flush=True)
           GLOBAL_COMMON
