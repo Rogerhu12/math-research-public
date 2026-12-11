@@ -323,3 +323,5 @@
 - [R2046](results/R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md) 同一强 C² 闭球全时嵌入，严证 D0<3.314、材料位移>.6649、像差>.1457、全时 reach≥.33185，补环也已检查。这个对象未过 1 ppm。
 
 - [R1973](results/R1973-a-single-arm-label-separates-the-two-congruent-terminal-metrics.md) A spherical corner disk versus a flat straight wall excludes even 1.0026-bilipschitz identification of the congruent terminal spheres when just one actual arm label is kept. The obstruction survives smoothing and arbitrary intermediate phases.
+
+- [R1991](results/R1991-a-scalar-curvature-test-by-material-spin-transport-on-the-elliptical-shoulder.md) reduces the true elliptical shoulder to one transported curvature equation and records both physical tests.

@@ -571,3 +571,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 13:15 UTC Astra-larger-6b811939-20261207 R2046. Certified the complete signed tube of one rational sphere using workflow 48788532311. Tested the whole-group chord and diameter witnesses on the identical state in workflow 48789516020. The terminal disconnected between the runs and the native job continued from its archived state. Continue with the full induced metric and the higher-order movie. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 13:15 UTC Astra-larger-6b811939-20261207 R1973. The two congruent end spheres fail a 1.0026-bilipschitz test at a single prescribed material label independently of all middle configurations. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 13:19 UTC Astra-larger-6b811939-20261207 R1991. The physical ellipse admits a scalar material-spin test through planar collars. Both recovered finite shape fits had large rim and strain errors. Continue the whole metric and tube checks on the current physical inputs.
