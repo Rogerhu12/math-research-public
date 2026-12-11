@@ -10,7 +10,6 @@ import r940_certify_the_total_gauss_area_of_the_upward_definite_part_of_the_actu
 
 LEVELS=np.array([.5,.5625,.625,.6875,.75,.8125,.875,1.,1.125,1.25,1.5,1.75,2.,2.5,3.,4.,6.,8.,12.])
 THRESHOLDS=np.array([.25,.5,1.,1.5,2.,3.,4.,5.,6.,8.,10.,12.,13.,14.])
-R=.27
 
 
 def sum_upper(arr):
@@ -58,9 +57,11 @@ def main(iv,folder,out):
         rows.append(row);tmp=file.with_suffix('.partial');tmp.write_text(json.dumps(rows,separators=(',',':')));tmp.replace(file)
         print('DIRECTED CURVATURE QUANTILES OF THE INITIAL POSITIVE-DEFINITE MATERIAL',json.dumps(row,separators=(',',':')),flush=True)
         if not row['positive_K_upper']>0:raise ArithmeticError('the real positive material has positive Gaussian mass')
-    for mass in (.005,.01,.02,.04,.08,.14,.20):
-        lower=max([2*R*mass]+[float(src.dn(src.dn(mass*t)-f)) for row in rows for t,f in zip(LEVELS,row['dual_deficits'])])
-        print('TRACE LOWER FOR THE INVERSE GAUSS SHAPE OVER A NORMAL DISK',mass,lower,flush=True)
+    for tag in ('.005','.01','.02','.04','.08','.14','.20'):
+        mass=F(tag)
+        lower=max([2*F('.27')*mass]+[mass*F.from_float(float(t))-F.from_float(f) for row in rows for t,f in zip(LEVELS,row['dual_deficits'])])
+        printed=(10**14*lower.numerator)//lower.denominator
+        print('TRACE LOWER FOR THE INVERSE GAUSS SHAPE OVER A NORMAL DISK',tag,printed,'units 1e-14',flush=True)
 
 
 if __name__=='__main__':main(*sys.argv[1:])
