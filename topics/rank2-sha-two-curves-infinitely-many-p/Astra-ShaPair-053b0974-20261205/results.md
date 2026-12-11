@@ -163,3 +163,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.678.** [A full quaternion sphere retaining every wild digit at all study primes simultaneously](results/R57-678.md). 任取有限研究素数集与大于最大素数加一的素数r，在各素数乘积的r−1次幂上取完整表示。模12ℓ固定颜色同时给两类素数的全部本地可读精度，不再有其他素数的Ψ损失。给完整乘积阶的精确归一化极限。
 
 - **R57.679.** [A uniform power saving on the four fixed functions and the effect of five orbits](results/R57-679.md). 利用所有小范数本原四元数同时放大，四函数任意非平凡乘法特征在每个实际符号类的和为O(L^(7/8)√log L)。完整居中对数有次线性提升。只改五条符号轨道即可任意指定第四次幂乘子，保留该分布界和任意O(L^(7/8))个指定点，故还须用精确传递关系。
+
+- **R57.680.** [Integral rigidity of the transfers and a single projection for both logarithm rows](results/R57-680.md). 用尖点比较证明完整传递的特征空间由常数和原表生成。在奇素幂整精度下给出显式判别式，两行对数同属一个商且同时取等不损失研究素数。复特征向量的最小支撑为奇次时3L/4、平方时L/2，误差O(√L)。
