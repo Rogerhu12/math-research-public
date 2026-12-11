@@ -99,10 +99,44 @@ def patch_sites(disks):
     return np.asarray(points).reshape(-1,2)
 
 
-def affine_jets(z0,zt,centers0,centerst,weights):
+def template_balls(center_jets,limit,r,sigma):
+    from fractions import Fraction
+    from math import isqrt
+    exact=lambda v:Fraction.from_float(float(v))
+    result=[]
+    for z in center_jets:
+        p=z[0];squared=sum(exact(x)**2 for x in p);den=1<<65
+        root=isqrt((squared.numerator*den*den)//squared.denominator)
+        rad_upper=Fraction(root+int(root*root*squared.denominator<squared.numerator*den*den),den)
+        budget=exact(limit)-rad_upper
+        radius=float(min(exact(r)*Fraction(3,5),budget/2)) if budget>0 else 0.
+        if radius<.02*r:
+            result.append(None);continue
+        n=np.cross(z[1],z[2]);n/=np.linalg.norm(n)
+        if rad_upper+exact(radius)>exact(limit) or not 0.<exact(sigma)*sum(exact(x)**2 for x in n)<2:
+            raise ArithmeticError('the literal initial flattening does not preserve its spatial ball')
+        result.append(dict(center=p.tolist(),radius=radius,normal=n.tolist(),sigma=sigma))
+    return result
+
+
+def template_increment(z,ball):
+    if ball is None:return np.zeros_like(z)
+    d=z.copy();d[:,0]-=np.asarray(ball['center']);n=np.asarray(ball['normal'])
+    rr=ball['radius']**2;s=np.sum(d[:,0]**2,axis=1)/rr
+    ds=2*np.einsum('na,nia->ni',d[:,0],d[:,1:3])/rr
+    d2=2*(np.einsum('na,nia->ni',d[:,0],d[:,3:])+np.sum(d[:,[1,1,2]]*d[:,[1,2,2]],axis=2))/rr
+    t=np.clip((s-.25)/.75,0.,1.);first=-30*t*t*(1-t)**2/.75
+    second=-60*t*(1-t)*(1-2*t)/.75**2
+    eta=np.c_[1-t**3*(10-15*t+6*t*t),first[:,None]*ds,
+              first[:,None]*d2+second[:,None]*ds[:,[0,0,1]]*ds[:,[0,1,1]]]
+    return -ball['sigma']*scalar_product_jet(eta,(d@n)[:,:,None]*n)
+
+
+def affine_jets(z0,zt,centers0,centerst,weights,templates=None):
     a=zt.copy();b=np.zeros_like(a)
     for i,w in enumerate(weights):
         old=z0.copy();old[:,0]-=centers0[i]
+        if templates is not None:old+=template_increment(z0,templates[i])
         current=zt.copy();current[:,0]-=centerst[i]
         a-=scalar_product_jet(w,current);b+=scalar_product_jet(w,old)
     return np.concatenate((a,a*MIRROR)),np.concatenate((b,b*MIRROR))
@@ -144,7 +178,7 @@ def commuting_rotation(K,index):
     q=np.zeros(4);q[i]=np.cos(best/2);q[j]=np.sin(best/2)
     return q,upper
 
-def fit_quaternion(a,b,z0,zt,r,anchor):
+def fit_quaternion(a,b,z0,zt,r,anchor,previous=None):
     T0=z0[:,1:3];T=zt[:,1:3]
     inv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
     inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
@@ -194,7 +228,9 @@ def fit_quaternion(a,b,z0,zt,r,anchor):
     z_axis,z_score=commuting_rotation(K,(0,3))
     halfturn,h_score=commuting_rotation(K,(1,2))
     choices=[(z_score,z_axis),(h_score,halfturn)]
-    for start in ([1.,0.,0.,0.],anchor,z_axis,halfturn):
+    starts=[[1.,0.,0.,0.],anchor,z_axis,halfturn]
+    if previous is not None:starts.append(previous)
+    for start in starts:
         sol=minimize(objective,start,jac=True,method='L-BFGS-B',options={'maxiter':55,'ftol':1.e-12})
         if np.all(np.isfinite(sol.x)) and np.linalg.norm(sol.x)>.1:
             q=sol.x/np.linalg.norm(sol.x);choices.append((float(np.max((K@q)@q)),q))
@@ -230,30 +266,46 @@ def quantities(z0,z,r,cylinder):
     return np.array([float(g),float(focal),far,cylinder(z)])
 
 
-def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previous=None):
+def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previous=None,held_parent=None,initial_radius=None,sigma=0.):
     times=np.asarray(times);discovery_y=np.r_[.001,.007,.025,.07,.15,.65,.93,.985,.998,(np.arange(10)+.374)/10]
     Y,U=np.meshgrid(discovery_y,(np.arange(29)+.237)/29,indexing='ij')
     sites=np.vstack((np.c_[Y.ravel(),U.ravel()],[1.,0.],np.asarray(extra).reshape(-1,2)))
     sites=np.unique(sites,axis=0)
-    if previous and previous.get('material_disks') is not None:
-        disks=previous['material_disks'];peaks=previous['actual_foot_selection']
+    retained=previous if previous and previous.get('material_disks') is not None else held_parent
+    if retained and retained.get('material_disks') is not None:
+        disks=retained['material_disks'];peaks=retained['actual_foot_selection']
     else:
         z0=sample(0.,sites)
         sections=[(float(t),sample(float(t),sites)) for t in times[1:]]
         disks,peaks=choose_disks(sites,z0,sections,r)
     report=dict(material_disks=disks,actual_foot_selection=peaks,
                 controls='one proper rotation per retained time, normalized quaternion interpolation; the same rotation is applied in world coordinates on both hemispheres',
-                initial_and_protected_waist_fixed=True,phase_fits=[],trials=[])
+                initial_and_protected_waist_fixed=not bool(sigma),protected_waist_fixed=True,
+                initial_template_compression=sigma,phase_fits=[],trials=[])
     if previous:report.update(previous)
     if report.get('completed'):return report
     write(report)
     if not disks:
         report.update(completed=True);write(report);return report
-    center=np.asarray([d[:2] for d in disks]);centers0=sample(0.,center)[:,0]
+    center=np.asarray([d[:2] for d in disks]);centerjets=sample(0.,center);centers0=centerjets[:,0]
+    templates=report.get('initial_template_balls')
+    if sigma and templates is None:templates=template_balls(centerjets,initial_radius,r,sigma)
+    if sigma:
+        report['initial_template_balls']=templates
+        if not any(templates):
+            report.update(completed=True,unresolved='none of the attained patch centers lies in the protected initial ball')
+            write(report);return report
+    old_gain=float(held_parent.get('attained_gain',0.)) if held_parent else 0.
+    old_quat=np.asarray(held_parent['quaternions_scalar_first']) if old_gain else None
+    if held_parent:
+        report['retained_baseline_gain']=old_gain
+        report['retained_baseline_quaternions_scalar_first']=old_quat.tolist() if old_gain else []
     padding=patch_sites(disks)
     sites=np.unique(np.vstack((sites,padding)),axis=0)
     w=[material_cutoff(sites,d) for d in disks]
     z0=sample(0.,sites);init=np.concatenate((z0,z0*MIRROR))
+    if sigma:
+        ia,ib=affine_jets(z0,z0,centers0,centers0,w,templates);init=ia+ib
     quat=[np.array([1.,0.,0.,0.])]
     phase_fit={float(q['time']):q for q in report['phase_fits']}
     for t in times[1:]:
@@ -262,9 +314,9 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
             if abs(q@q-1.)>1.e-12 or q@quat[-1]<-1.e-14:raise ArithmeticError('changed saved unit quaternion')
             quat.append(q);continue
         zt=sample(float(t),sites);all_t=np.concatenate((zt,zt*MIRROR))
-        a,b=affine_jets(z0,zt,centers0,sample(float(t),center)[:,0],w)
+        a,b=affine_jets(z0,zt,centers0,sample(float(t),center)[:,0],w,templates)
         core=np.tile(sum(g[:,0] for g in w)>.6,2)
-        q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core))
+        q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core),old_quat[len(quat)] if old_gain else None)
         if q@quat[-1]<0.:q=-q
         quat.append(q);report['phase_fits'].append(dict(time=float(t),quaternion=q.tolist(),**diag));write(report)
     from fractions import Fraction
@@ -276,9 +328,9 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         raise ArithmeticError('two adjacent stored quaternion lifts have no certified interpolation')
     report.update(clock=times.tolist(),quaternions_scalar_first=quat.tolist(),
                   squared_interpolant_norm_lower=str((low-Fraction(1,32))/2));write(report)
-    def rotate(t):
+    def rotate(t,table):
         j=min(len(times)-2,max(0,np.searchsorted(times,t,side='right')-1))
-        s=(t-times[j])/(times[j+1]-times[j]);q=(1-s)*quat[j]+s*quat[j+1]
+        s=(t-times[j])/(times[j+1]-times[j]);q=(1-s)*table[j]+s*table[j+1]
         if np.linalg.norm(q)<.68:raise ArithmeticError('the time lift of a patch rotation vanishes')
         return matrix(q)
     Y,U=np.meshgrid(np.r_[0.,.0008,.009,.037,.11,.79,.947,.993,.999,(np.arange(13)+.713)/13],
@@ -293,6 +345,9 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
     z0=sample(0.,sites);init=np.concatenate((z0,z0*MIRROR))
     weights=[material_cutoff(sites,d) for d in disks]
     gains=np.asarray([0.,1.,.5,.25,.125,.0625])
+    ia,ib=affine_jets(z0,z0,centers0,centers0,weights,templates)
+    full_initial=ia+ib if sigma else init
+    initial_at_gain=[init if g==0. else init+g*(full_initial-init) for g in gains]
     history=list(report.get('held_phases',[]))
     observed={float(z['t']) for z in history}
     peak=np.max([z['prices'] for z in history],axis=0) if history else np.full((len(gains),4),-np.inf)
@@ -300,18 +355,23 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
     for t in np.unique(np.r_[times,(times[:-1]+times[1:])/2]):
         if float(t) in observed:continue
         t=float(t);zt=sample(t,sites);base=np.concatenate((zt,zt*MIRROR))
-        a,b=affine_jets(z0,zt,centers0,sample(t,center)[:,0],weights)
-        fully=a+b@rotate(t).T if t else base
+        centerst=sample(t,center)[:,0]
+        a,b=affine_jets(z0,zt,centers0,centerst,weights,templates)
+        fully=a+b@rotate(t,quat).T if t or sigma else base
+        previous_body=base
+        if old_gain and t:
+            old_a,old_b=affine_jets(z0,zt,centers0,centerst,weights)
+            previous_body=base+old_gain*(old_a+old_b@rotate(t,old_quat).T-base)
         core=np.tile(sum(g[:,0] for g in weights)==1.,2)
         if np.any(core):
-            T=fully[core,1:3];S=init[core,1:3]
+            T=fully[core,1:3];S=full_initial[core,1:3]
             E=np.linalg.solve(np.linalg.cholesky(S@S.swapaxes(1,2)),T)
             full_core_error=max(full_core_error,float(abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max()))
         cylinder=cylinder_factory(t,sites)
         values=[]
-        for gain in gains:
-            z=base+gain*(fully-base) if gain else base
-            values.append(quantities(init,z,r,cylinder))
+        for gidx,gain in enumerate(gains):
+            z=base+gain*(fully-base) if gain else previous_body
+            values.append(quantities(initial_at_gain[gidx],z,r,cylinder))
         peak=np.maximum(peak,values);history.append(dict(t=t,prices=np.asarray(values).tolist()))
         report.update(held_site_count_per_hemisphere=len(sites),held_full_core_relative_gram_roundoff=full_core_error,
                       gains=gains.tolist(),held_phases=history,peak=peak.tolist());write(report)
