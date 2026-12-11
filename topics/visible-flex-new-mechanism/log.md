@@ -124,3 +124,5 @@
 - A [等轴反射整极](notes/2026-12-11-both-opposing-feet-on-the-entire-rotary-reflection-geodesic-cap.md) 全盘峰.42201、焦1.15436、跨盘弦2.16237。固定每物点与每号的接触残差行再变腰。
 
 - A [保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
+
+- A 在 .github/workflows/ 增加 actual-unreserved-oval-and-whole-bodies.yml，用于在全角域释放旧圆座两组空间模并同时解两盖。
