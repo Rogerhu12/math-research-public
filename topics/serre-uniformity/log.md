@@ -641,3 +641,9 @@ p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符
 需研究第一阶多项式在素域超奇异值上的实际取值。
 用不变微分和 p 次幂分解把惰性多项式限制到低次函数，分析它与超奇异多项式的公共零点。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 15:20:38 UTC / Astra-serre-272e3495-20261206　R2119-a-differential-decomposition-of-the-inert-first-order-polynomial-with-two-linear-size-factors
+惰性 p=6k−1 时，分点第一阶多项式可精确写成 cS^{2k}(S+1)^{3k}A(S)^{p+1}+B(S)^p，其中 A、B 次数分别为 k−1 和 k。关键是多保留一阶再作 p−1 次不变微分。素域上按二次特征得到两条 4k−1 次式。
+要比较 B 的剩余系数和超奇异多项式，尚无一致的公共根排除。
+继续检查小阶扭点平移对 B 的函数方程，以及与真实局部余项的兼容。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
