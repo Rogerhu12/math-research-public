@@ -77,3 +77,23 @@ The first update moved the largest discrepancy into the real frequency-eight tes
 The change in the measured moments is physical, with a deterioration of the focal ratio. The scale components through degree eight do not control the unmeasured components at this accuracy. The output needs both a complete spectral price and physical correction.
 
 Archive 16540068682 SHA-256 a8568297d0c771eb86662211e190018725f8dc01cff9ec5cf510a786c7df20b6. `normal-0.npz` SHA-256 483cd7a745449b799561379eb3938c63f298f23e0bc9c33c74206559b0b4f684, `normal-1.npz` SHA-256 bf80162ab84cad342a9c6a037bdf24c49f57031c1d6dfba48d9aff1d4080916c, `normal-0-ref.json` SHA-256 bb7f277c5fb351411acbbaf084a983cd06ca8a55772bdfecae21028bdf87454c, `normal-0-tight.json` SHA-256 867ab919f4947c371bc49a876a8945a4a686cc0dfa51b3b441703693df794b35, `normal-1-ref.json` SHA-256 b30350f7080b239bf687e98803659d061eb994bf50eb9be92eb9d40dd080ccee, `normal-1-tight.json` SHA-256 e2ebe2e23a9cce7b2d21bce0fb1691b52024cabdc2c84eb73e4fd3b2593ce4c8.
+
+## The high-frequency cost of the 54 normal steps
+
+The [frozen physical retest](https://github.com/Rogerhu12/math-research-public/blob/1c214520c1a37155e7fc8f92d57bd495d41c4187/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1c214520c1a37155e7fc8f92d57bd495d41c4187/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48819293397 use the actual 1339-variable normal continuation output. This time the target has 439 coefficients and 14 even angular mode pairs. Its normal matrix before regularization has sampled eigenvalue extrema .00106441 and .898005. The input is the six-control family with determinant −.43962030. This is a different physical family from the 349-coefficient comparison.
+
+| angular controls | clocks | peak relative Gram error | terminal peak | peak log singular ratio | peak focal |
+|---|---:|---:|---:|---:|---:|
+| 32 | 9 | .39677042 | .21571132 | .02269333 | 1.132258 |
+| 48 | 17 | .39616068 | .21212944 | .01023532 | 1.138271 |
+| 68 | 11 | .39695110 | .21219364 | .00350864 | 1.149679 |
+
+The tight peak occurs on the initial image at registered $(|z|,\arg z)=(.4142614,1.5758026)$. The scale exponent is .33346356 there and the log singular ratio only .00082851. The relative error is large despite the lower moments through degree eight being much closer. The method has shifted a large discrepancy outside the priced degrees. A simultaneous pointwise comparison in the physical updates is required. At the same time the low-mode discrepancy still gives a numerical necessary error about .00000374 by the free-phase test on the tight grid.
+
+The test also evaluates the [two-jet connection](../results/R940-a-two-jet-correction-to-the-signed-gaussian-measure-for-actual-nonconformal-registrations.md). In the frame from the first unit physical tangent take the triangular physical coframe $(H,T;0,B)$. Write $s=\log|z|$, $p=\arg z$. Relative to that frame the canonical orthonormal frame rotates by
+$$
+ \arg\big(Hp_y-Tp_x+Bs_x+i(-Bp_x+Hs_y-Ts_x)\big)-p .
+$$
+This is the polar factor of the physical coframe times the inverse of the Cartesian disk differential. The code differentiates it and the area quotient using the physical and chart second derivatives, then integrates the signed correction against both monomial derivatives. The sampled maximum norm of the connection remainder drops from 1.62126 to .93562 and .18097. However on the tight grid the corrected moment disagreement reaches .0000054681 versus .0000001184 before correction. A quadrature or implementation discrepancy remains to be isolated. The direct relative eigenvalues above are computed separately from first derivatives.
+
+Archive 16538853419 SHA-256 45223b41e321b1086ca559a0cd550e6e21bc8811d34d78dfdd84c807dcd8f4b1. `frozen-log-metric.npz` SHA-256 37c7143f9dce7b0e251342946780d3372a37261bd45e3cae5c3ae043ebb4a86b, `fitted.json` SHA-256 a7ebb91a686f2e7308efefdc2ca2cafa831cb1e714f2a42d33825b3e2708dd7c, `new.json` SHA-256 e104d02e7befb408e37deedac0979332a4d6558b9306e2298122000664bced31, `tight.json` SHA-256 007b410d3b925612f6f95b450b860d8c38ca771fd9c86c2599977e945491e855.
