@@ -1,0 +1,214 @@
+name: Compare registered mirror lengths on the fixed R2118 sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-larger-amplitude/scripts/registered_geometry/fixed_mirror_lengths.py
+      - .github/workflows/larger-6b811939-registered-mirror-lengths.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            topics/visible-flex-larger-amplitude/scripts/r2083
+            topics/visible-flex-larger-amplitude/scripts/registered_geometry
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=5ce73dc421164969411c7d2392fa3d1cd22f344f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 python-flint==0.8.0
+      - name: Enclose the waist and two mirror arc lengths
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: topics/visible-flex-larger-amplitude
+        run: |
+          cat > fixed_mirror_lengths.py <<'PY'
+          """Certify registration and scale tests on the original R2118 mirror arcs.
+          
+          Run in the public repository's Actions with the R2083 mesh reader and state.
+          Only the full result of a separated interval test excludes the stated class.
+          """
+          import argparse
+          import importlib.util
+          import json
+          from fractions import Fraction
+          from pathlib import Path
+          from types import SimpleNamespace
+          
+          from flint import acb, arb, ctx
+          
+          
+          def load_reader(path):
+              spec = importlib.util.spec_from_file_location("r2083_reader", path)
+              reader = importlib.util.module_from_spec(spec)
+              spec.loader.exec_module(reader)
+              return reader
+          
+          
+          def integrate_speed(squared_speed, start, end):
+              def speed(z, analytic):
+                  return squared_speed(z).sqrt(analytic=analytic)
+          
+              value = acb.integral(speed, start, end, abs_tol=arb("1e-26"),
+                                   rel_tol=arb("1e-23")).real
+              if not value.is_finite() or not value > 0:
+                  raise ArithmeticError("no positive integral enclosure")
+              return value
+          
+          
+          def derivative_coefficients(a, b, width):
+              p, dq0, ddq0 = a
+              q, dq1, ddq1 = b
+              a1 = width * dq0
+              a2 = width**2 * ddq0 / 2
+              pos = q - p - a1 - a2
+              vel = width * dq1 - a1 - 2 * a2
+              acc = width**2 * ddq1 - 2 * a2
+              return [a1, 2 * a2, 3 * (10 * pos - 4 * vel + acc / 2),
+                      4 * (-15 * pos + 7 * vel - acc), 5 * (6 * pos - 3 * vel + acc / 2)]
+          
+          
+          def polynomial_value(coefficients, z):
+              v = acb(coefficients[-1])
+              for c in reversed(coefficients[:-1]):
+                  v = v * z + c
+              return v
+          
+          
+          def piece_length(left, right, width):
+              derivatives = [derivative_coefficients(a, b, width) for a, b in zip(left, right)]
+              return integrate_speed(lambda z: sum(polynomial_value(c, z)**2 for c in derivatives),
+                                     0, 1)
+          
+          
+          def phase_lengths(reader, data, time):
+              x, y, shoulder, disk, time_weights, seam = data
+              slab, _, weights = reader.weights(time_weights, time)
+              charts = (shoulder, disk)
+              grids = [[reader.aq(v) for v in grid] for grid in (x, y)]
+              seam_first, seam_second = map(reader.aq, seam)
+          
+              def coefficient(chart, knot, jet, mode, axis):
+                  return sum(w * reader.aq(charts[chart][slab, row, knot, jet, mode, axis])
+                             for row, w in weights)
+          
+              def mirror_jet(chart, knot, axis_mark):
+                  columns = []
+                  for axis in range(3):
+                      signs = (0, 1, 0, -1) if axis == 1 else (1, 0, -1, 0)
+                      signed_modes = [(m, signs[(m * axis_mark) % 4]) for m in range(26)
+                                      if signs[(m * axis_mark) % 4]]
+                      jets = [sum((v * coefficient(chart, knot, j, m, axis)
+                                   for m, v in signed_modes), arb(0)) for j in range(3)]
+                      columns.append(jets)
+                  return columns
+          
+              lengths = []
+              for axis_mark in (0, 1):
+                  total = arb(0)
+                  for chart in (0, 1):
+                      knots = grids[chart]
+                      left = mirror_jet(chart, 0, axis_mark)
+                      for k in range(1, len(knots)):
+                          if chart == 0 and k == len(knots) - 1:
+                              right = [[j[0], seam_first * j[1], seam_first**2 * j[2] + seam_second * j[1]]
+                                       for j in mirror_jet(1, -1, axis_mark)]
+                          else:
+                              right = mirror_jet(chart, k, axis_mark)
+                          total += piece_length(left, right, knots[k] - knots[k - 1])
+                          left = right
+                  lengths.append(total)
+          
+              # The actual upper ring at the first shoulder knot, not a control polygon.
+              amplitudes = [[(m, m * coefficient(0, 0, 0, m, axis)) for m in range(1, 26)]
+                            for axis in range(3)]
+              def waist_speed_squared(q):
+                  result = acb(0)
+                  for axis, modes in enumerate(amplitudes):
+                      if axis == 1:
+                          speed = sum(a * (q * m).cos() for m, a in modes)
+                      else:
+                          speed = -sum(a * (q * m).sin() for m, a in modes)
+                      result += speed**2
+                  return result
+          
+              quarter = arb.pi() / 2
+              # Short arcs reduce complex overestimation from trigonometric extension.
+              waist = 4 * sum(integrate_speed(waist_speed_squared, quarter * j / 32,
+                                              quarter * (j + 1) / 32) for j in range(32))
+              return lengths[0], lengths[1], waist
+          
+          
+          def describe(value):
+              return str(value)
+          
+          
+          def main():
+              parser = argparse.ArgumentParser(description=__doc__)
+              parser.add_argument("--reader", type=Path, required=True)
+              files = parser.add_mutually_exclusive_group()
+              files.add_argument("--archive", type=Path)
+              files.add_argument("--state", type=Path)
+              parser.add_argument("--times", nargs="+", default=["1/4", "3/4", "1"])
+              parser.add_argument("--report", type=Path, required=True)
+              args = parser.parse_args()
+              reader = load_reader(args.reader)
+              ctx.prec = 184
+              data = reader.input_state(SimpleNamespace(state=args.state, archive=args.archive))
+              base = phase_lengths(reader, data, Fraction(0))
+              report = {"state_sha256": reader.STATE_SHA, "initial_x_y_waist": list(map(describe, base)), "phases": []}
+              target = arb(1) / 10**11
+              for argument in args.times:
+                  time = Fraction(argument)
+                  if not 0 <= time <= 1:
+                      raise ValueError("time must lie in [0, 1]")
+                  lx, ly, waist = phase_lengths(reader, data, time)
+                  sx = (lx * base[2] / (base[0] * waist))**2
+                  sy = (ly * base[2] / (base[1] * waist))**2
+                  ratio = (lx * base[1] / (base[0] * ly))**2
+                  common_scale_floor = abs(ratio - 1) / (ratio + 1)
+                  report["phases"].append({
+                      "time": argument, "x_y_waist": list(map(describe, [lx, ly, waist])),
+                      "fixed_waist_x_signed_defect": describe(sx - 1),
+                      "fixed_waist_y_signed_defect": describe(sy - 1),
+                      "fixed_waist_excluded_at_1e-11": bool(abs(sx-1) > target or abs(sy-1) > target),
+                      "arbitrary_scale_lower_bound_from_two_arcs": describe(common_scale_floor),
+                      "arbitrary_scale_excluded_at_1e-11": bool(common_scale_floor > target)})
+                  print(json.dumps(report["phases"][-1]), flush=True)
+              args.report.write_text(json.dumps(report, indent=2) + "\n")
+          
+          
+          if __name__ == "__main__":
+              main()
+          
+          PY
+          python fixed_mirror_lengths.py \
+            --reader scripts/r2083/mesh.py --times 1/4 3/4 1 13/32 \
+            --report "$RUNNER_TEMP/mirror-lengths.json"
+          sha256sum "$RUNNER_TEMP/mirror-lengths.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2118-fixed-mirror-arc-lengths
+          path: ${{ runner.temp }}/mirror-lengths.json
