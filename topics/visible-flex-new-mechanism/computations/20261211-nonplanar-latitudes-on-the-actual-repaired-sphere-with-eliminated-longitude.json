@@ -33,15 +33,15 @@
   "outer": 1.4838,
   "sources": [
     {
-      "id": 16507246606,
-      "zip": "4a73a8680f338e056341da84a09f888fb597b47565a9a9efde22f38940935101",
-      "sha": "ed5afa3459bfac95157329eae51d0cc879f1000658370ee218cfa625bdb20383",
-      "input": "annulus/latitude-live.npz"
+      "id": 16509361634,
+      "zip": "f5a03157a8e97c8026626387542eb74d4b32f6f4b71a59238702ce0870931efd",
+      "sha": "9093d842a92d7f66f198906d1e4331142805016f80336735a5d6f180e8a865cc",
+      "input": "annulus/latitude-0.npz"
     }
   ],
   "hinge": 0.0005,
   "radial_soft": 0.00015,
-  "continuation": "Continue the actual accepted 31st iterate. The independent grid hit a horizontal positivity failure. Record the signed margins on this input and apply the homogeneous polynomial shape guard plus soft positive lower bounds on both projections, horizontal curvature and vertical velocity. Always report the true ratio separately.",
+  "continuation": "From the better actual stage of 48757311950 use trapezoidal speed weights throughout the eliminated metric and normal equations. Remove the damped quadratic radial term at the pole. Solve also for height and anisotropic Hessian with fixed Gaussian curvature at each physical pole. Keep R and check both the horizontal and spatial curvature ratios.",
   "polar_cutoff": 0.09,
   "physical_times": [
     0,
@@ -66,7 +66,12 @@
     0.86,
     0.949,
     0.994,
-    0.9998
+    0.9998,
+    0.24207499999999998,
+    0.032206,
+    0.10052,
+    0.02867,
+    0.057915
   ],
   "schedule": [
     {
@@ -77,7 +82,7 @@
         0.75,
         1
       ],
-      "angles": 73,
+      "angles": 68,
       "off": [
         0.04,
         0.255,
@@ -85,18 +90,18 @@
         0.743,
         0.95
       ],
-      "steps": 33,
-      "mu": 0.0001,
-      "speed": 28,
-      "shear": 24,
-      "circumference": 28,
-      "bend": 440,
-      "price": 465,
-      "focus": 0.974,
-      "hinge": 0.005,
-      "radial_soft": 0.001,
+      "steps": 44,
+      "mu": 0.000075,
+      "speed": 45,
+      "shear": 37,
+      "circumference": 44,
+      "bend": 69,
+      "price": 250,
+      "focus": 0.965,
+      "hinge": 0.0025,
+      "radial_soft": 0.00031,
       "shift": 0.221,
-      "orient": 360
+      "orient": 155
     },
     {
       "times": [
@@ -106,7 +111,7 @@
         0.75,
         1
       ],
-      "angles": 91,
+      "angles": 88,
       "off": [
         0.018,
         0.14,
@@ -116,18 +121,18 @@
         0.849,
         0.978
       ],
-      "steps": 39,
-      "mu": 0.0001,
-      "speed": 29,
-      "shear": 23,
-      "circumference": 27,
-      "bend": 720,
-      "price": 780,
-      "focus": 0.977,
-      "hinge": 0.005,
-      "radial_soft": 0.001,
+      "steps": 46,
+      "mu": 0.000023,
+      "speed": 45,
+      "shear": 37,
+      "circumference": 44,
+      "bend": 120,
+      "price": 250,
+      "focus": 0.965,
+      "hinge": 0.0025,
+      "radial_soft": 0.00031,
       "shift": 0.221,
-      "orient": 690
+      "orient": 250
     }
   ],
   "derivative_steps": [
