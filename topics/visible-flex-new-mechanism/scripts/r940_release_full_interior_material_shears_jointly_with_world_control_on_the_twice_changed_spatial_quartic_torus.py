@@ -51,7 +51,7 @@ class Body:
         F,J,_=self.old.registered(q);J=J if J0 is None else J0@J
         f=volume.Trace(F).add(F,self.c);return np.concatenate((f[:,:1],J@f[:,1:3]),axis=1)
 
-def simultaneous(A,q,L,t,smooth,pen,which):
+def simultaneous(A,q,L,t,smooth,pen,which,audit=None):
     n=1+2*order;N=volume.N
     X=A.physical(q);T=np.linalg.solve(L,X[:,1:3]);eig,vec=np.linalg.eigh(T@T.swapaxes(1,2))
     e=np.max(abs(eig-1),axis=1);ww=np.sqrt((.015+(e/max(.001,e.max()))**7)/len(q))
@@ -64,6 +64,18 @@ def simultaneous(A,q,L,t,smooth,pen,which):
         copies.append(np.einsum('pij,pjak->piak',np.linalg.inv(L),Q))
     Q=np.concatenate(copies,axis=-1)
     ops=[];rhs=[];qmode=which!=0 and t not in (0.,1.);xmode=which!=1 and t!=0.
+    if audit is not None and qmode:
+        z=.003*np.cos(.613*np.arange(2*n)).reshape(2,n)
+        ii=np.arange(0,len(q),max(1,len(q)//41));h=2**-15
+        pred=np.einsum('piak,k->pia',Q[ii],z.ravel())
+        trial=[]
+        for sign in (-1,1):
+            xy,J=matwarp(q[ii],sign*h*z)
+            trial.append(np.linalg.solve(L[ii],J@A.physical(xy)[:,1:3]))
+        fd=(trial[1]-trial[0])/(2*h)
+        err=float(np.max(np.abs(fd-pred)/(1+np.abs(fd))))
+        audit.append([float(t),err])
+        if err>2e-4:raise ArithmeticError(('registered material derivative of the second cubic world',err))
     if not (qmode or xmode):return np.zeros((N,N,N,3),np.int64),np.zeros((2,n),np.int64)
     for v in (vec[:,:,0],vec[:,:,1],vec.sum(axis=-1)/np.sqrt(2)):
         u=np.einsum('pi,pia->pa',v,T);chunks=[]
@@ -97,12 +109,13 @@ def run():
     T,C,controls,fam,*_=v[0];nodes=np.unique(np.r_[T,kn,ct]);q=np.vstack((grid(35,39,.207).reshape(-1,2),
         grid(27,31,.779).reshape(-1,2),mk.q))
     wc=[[] for _ in range(3)];mc=[[] for _ in wc];ref=None;pen=volume.penalties()
-    for s,b in parent.old.frames(fam,controls,T,C,nodes,(37,43)):
+    audit=[]
+    for node,(s,b) in enumerate(parent.old.frames(fam,controls,T,C,nodes,(37,43))):
         body=Body(s,b,args,ref,(37,43))
         if ref is None:
             ref=body.base.refx;Z=body.physical(q)[:,1:3];L=np.linalg.cholesky(Z@Z.swapaxes(1,2))
         for k in range(3):
-            w,m=simultaneous(body,q,L,s.t,.00024,pen,k);wc[k].append(w);mc[k].append(m)
+            w,m=simultaneous(body,q,L,s.t,.00024,pen,k,audit if k==2 and node in (1,len(nodes)//2,len(nodes)-2) else None);wc[k].append(w);mc[k].append(m)
     wc=np.asarray(wc);mc=np.asarray(mc)
     if np.any(wc[:,0]) or np.any(mc[:,[0,-1]]):raise ArithmeticError('initial reference or endpoint material identities lost')
     choices=[(-1,0)]+[(k,n) for k in range(3) for n in (16,8,4,2,1)]
@@ -111,7 +124,7 @@ def run():
     proof=[volume.bound(c,ep) for c in cp];valid=[i for i,r in enumerate(proof) if r is not None and r['valid']]
     np.savez_compressed(o/PAR,world=wc,materials=mc,knots=nodes,denominator=DEN,source=ID)
     S=dict(finished=False,source=ID,source_zip=ZIP,parent_choice=16,fixed_initial=True,material_endpoint_identity=True,
-           programs=['physical','material','joint'],choices=choices,proof=proof,selected=None)
+           programs=['physical','material','joint'],directional_checks=audit,choices=choices,proof=proof,selected=None)
     save=lambda:(o/OUT).write_text(json.dumps(S));save()
     dims=(53,59);qv=np.vstack((grid(65,71,.415).reshape(-1,2),grid(33,37,.197).reshape(-1,2),
            grid(27,31,.783).reshape(-1,2),mk.q,grid(31,37,.517).reshape(-1,2)))
