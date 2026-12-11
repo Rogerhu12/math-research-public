@@ -149,7 +149,14 @@ def local_program(info,trust,weight,conic):
             slope=np.einsum('i,kij,j->k',v,grad,v)-2*(K@c)@K
             add(-slope,float(ev[0]-slope@c));bad+=1
         if not bad:break
-    return (np.tensordot(res.x[:k],D,axes=1) if res.success else np.zeros_like(D[0])),bool(res.success)
+    okay=bool(res.success)
+    margin=None
+    if okay and windows:
+        margin=float(min(np.linalg.eigvalsh(rows.price_matrix_window(w,res.x[:k]))[0] for w in windows))
+        okay=margin>=-2e-9
+    meta.setdefault('proposal_checks',[]).append(dict(conic=conic,complete_spectral_directions=len(windows),
+        effective_trust=float(trust),linear_iterations=iteration+1,minimum_inner_margin=margin,usable=okay))
+    return (np.tensordot(res.x[:k],D,axes=1) if okay else np.zeros_like(D[0])),okay
 
 def run():
     ctx.prec=150;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
