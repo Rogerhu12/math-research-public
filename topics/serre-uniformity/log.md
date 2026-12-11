@@ -127,3 +127,9 @@
 同一分母下两类符号各自可有许多大素数；还须控制符号的几何来源及与原素数 p 的联动。
 将符号通过四挠投影矩阵识别，检验可否继续分离局部赋值和共同平方类。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:49:52 UTC / Astra-serre-272e3495-20261206　R2119-the-four-torsion-sign-for-both-sources-of-the-adjacent-trace
+确定 wα 的正负号。无论来自本图零型还是相邻图偶迹，在好模型特殊纤维上均等于 (−1)^(Tr F/2)。所以两种 Tr F 模四的偶迹投影各得至少 (1/12−o(1))H 的深度和近线性匹配。
+两半迹奇偶类的局部限制不同，尚须用它们或额外全局输入消去原点。
+研究除以二后的投影和局部四挠表示，检验更深同余能否排除一类。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
