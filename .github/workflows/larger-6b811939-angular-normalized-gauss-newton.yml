@@ -11,14 +11,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        word: [0, 2]
+        word: [2]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 180755fe2ccb2c082622c6d600557548f07b030b
+      NEW_SOURCE: 4f9aa9475d2fcf045bf5abb9886f249b67386d84
       LAST_READ: 04f2dc6d770e014fda81b093cf12ae66634c81a6
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -63,7 +63,7 @@ jobs:
           pathlib.Path("tuned_balanced_film.py").write_text(mp["tuned_balanced_film.py"])
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path in ("material_arc_metric.py","arc_gauss_newton.py")
+              assert path in ("material_arc_metric.py","arc_gauss_newton.py","gn-original-independent-start.json")
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -179,6 +179,16 @@ jobs:
               assert sorted(zz.namelist())==["material-arc-metric.json","material-arc-metric.npz"],zz.namelist()
               for name in zz.namelist():(d/name).write_bytes(zz.read(name))
           print("COMPLETED_ANGULAR_NORMALIZATION_INPUT",item,sha,flush=True)
+          item=16499287491;sha="62aa48c6d6ade25c77dfc93e040b47d207c9fd0c6c91ccecd1df8be05b6ca35e"
+          url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+          subprocess.run(["curl","--retry","5","--retry-all-errors","--silent","--show-error","--fail","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","gnaccepted.zip"],check=True)
+          archive=pathlib.Path("gnaccepted.zip")
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()==sha
+          d=pathlib.Path("gnaccepted");d.mkdir()
+          with zipfile.ZipFile(archive) as zz:
+              assert sorted(zz.namelist())==["arc-gn-checkpoint.npz","arc-gn-progress.json","arc_gauss_newton.py"],zz.namelist()
+              for name in ["arc-gn-checkpoint.npz","arc-gn-progress.json"]:(d/name).write_bytes(zz.read(name))
+          print("ACTUAL_17_STEP_RECOVERY",item,sha,flush=True)
           PY
           git -C source fetch --quiet --depth=1 --filter=blob:none origin 60d46e2005b093aa596630a194b43ee4f7167a85
           git -C source show 60d46e2005b093aa596630a194b43ee4f7167a85:topics/visible-flex-larger-amplitude/scripts/r1752/direct-world-physical-source.json > world-source.json
