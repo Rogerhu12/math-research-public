@@ -1,0 +1,59 @@
+name: Vary the entire spatial seam including its horizontal silhouette
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-true-horizontal-waist-and-both-signed-radial-disks-with-physical-turns.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_change_the_full_horizontal_waist_outline_with_both_spatial_lids.py
+            /topics/visible-flex-new-mechanism/computations/20261211-true-horizontal-waist-and-both-signed-radial-disks-with-physical-turns.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py
+            /topics/visible-flex-new-mechanism/scripts/r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring.py
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py
+            /topics/visible-flex-new-mechanism/scripts/r940_vary_the_common_spatial_tilt_and_both_signed_disk_positions_with_direct_frame_reconstruction.py
+            /topics/visible-flex-new-mechanism/scripts/r940_put_an_open_circular_sweep_in_the_actual_tilted_two_lid_seam_with_analytic_spatial_second_derivatives.py
+            /topics/visible-flex-new-mechanism/scripts/r940_impose_meridian_parallel_transport_and_angular_rotation_of_the_darboux_frame_on_the_lid_with_an_open_swept_sector.py
+            /topics/visible-flex-new-mechanism/scripts/r940_free_the_spatial_slope_of_the_swept_waist_and_its_gauss_curvature_between_two_true_lids.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Recover the half-turn parent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16476738631/zip" > parent.zip
+          echo 'cb94f3a2d00c50e9e2d07cfd9f734d3ae896bab6506710edd3ad1e8e2cc06887  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'wave-2.npz' > 'annulus/wave-2.npz'
+          echo '60a6b2da67bc005ae4c7cca3ec94863ebac96b7cc7bccc4f4541530e17d4a650  annulus/wave-2.npz' | sha256sum -c -
+      - name: Solve the projected curvature profile with the actual tilts and surfaces
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_jointly_change_the_full_horizontal_waist_outline_with_both_spatial_lids.py' 'topics/visible-flex-new-mechanism/computations/20261211-true-horizontal-waist-and-both-signed-radial-disks-with-physical-turns.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: changing-horizontal-curvature-of-the-signed-lids-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
