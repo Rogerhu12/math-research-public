@@ -257,3 +257,5 @@
 - [R2158](results/R2158-rim-support-in-the-radial-normal-operator.md) R2154 used a truncated symmetric matrix. Enforcing the three seam jets couples radial controls seven indices apart. The full lower band requires eight block diagonals.
 
 - [R2265](results/R2265-two-guarded-material-mixes-improve-the-fifth-level-held-metric.md) reaches 1.560152 parts per billion on a common independent material and time audit after two continuous position updates from the fourth-level selector.
+
+- [R2162](results/R2162-two-physical-sections-with-all-rim-couplings.md) With all rim entries, the early held peak decreases through .9034, .3769, .3631, .3435 ppb and the middle peak through .5474, .4324, .3874, .3841 ppb. The middle maximum moves from the waist onto the physical disk.
