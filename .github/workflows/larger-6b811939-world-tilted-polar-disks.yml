@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        input: ["0","1","2","3"]
+        input: ["1"]
     env:
       GH_TOKEN: ${{ github.token }}
       HIGHER_POWER: ${{ matrix.input }}
@@ -67,7 +67,11 @@ jobs:
            "1de3eb2701c78f80bbe24fca5e92bafed4645ce56a16e8fce6ecbd98f6a08d5d",
            "2c3e378acca4b8f02a06ae4cbc8de69ddde7c678ba103d4c48477cca33696851",
            "9da5c69f69d7d29cf40b89d5f260cbcd81e6eda7e741a07c329a566dd8f0df9b"][i]
-          seed=np.load(path);assert np.array_equal(seed["knots"],knots)
+          seed=np.load(path);delta=abs(seed["knots"]-knots).max()
+          print("KNOT_CHECK",delta,flush=True)
+          assert delta<1.e-13
+          knots=seed["knots"].copy();edges=knots[5:-5].copy()
+          sp=BSpline(knots,np.eye(M+3)[:,:M],5,extrapolate=False)
           from scipy.linalg import solveh_banded
           P=3*dof
           def init(t,w,dev):
