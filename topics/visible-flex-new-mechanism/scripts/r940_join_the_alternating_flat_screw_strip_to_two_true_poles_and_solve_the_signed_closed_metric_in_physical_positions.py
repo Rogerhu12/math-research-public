@@ -12,10 +12,17 @@ def log(tag,**kv):
 def hits(r,g):
     return np.unique(np.r_[r[1:-1],(r[:-1,None]+np.diff(r)[:,None]*np.array(g)).ravel()])
 def piece(z,q,order=0):
-    # Basis with Taylor data at zero and a triple zero at one. Order 0,1,2.
-    t=1.-z
-    p=[np.array([0.,0.,0.,10.,-15.,6.]),np.array([0.,0.,0.,4.,-7.,3.]),np.array([0.,0.,0.,.5,-1.,.5])][q]
-    return (-1.)**order*np.polynomial.polynomial.polyval(t,np.polynomial.polynomial.polyder(p,order))
+    z=np.asarray(z)
+    direct=[np.array([1.,0.,0.,-10.,15.,-6.]),
+        np.array([0.,1.,0.,-6.,8.,-3.]),
+        np.array([0.,0.,.5,-1.5,1.5,-.5])][q]
+    reflected=[np.array([0.,0.,0.,10.,-15.,6.]),
+        np.array([0.,0.,0.,4.,-7.,3.]),
+        np.array([0.,0.,0.,.5,-1.,.5])][q]
+    left=np.polynomial.polynomial.polyval(z,np.polynomial.polynomial.polyder(direct,order))
+    right=(-1.)**order*np.polynomial.polynomial.polyval(1-z,np.polynomial.polynomial.polyder(reflected,order))
+    return np.where(z<=.5,left,right)
+
 
 class Rim:
     def __init__(self,cfg,w,eps):
