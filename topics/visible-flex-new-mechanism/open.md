@@ -8,35 +8,23 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root　真动解析卵圆与上盖
+## A root　已有闭球面的全时几何，仍缺同一 g
 
-[真动解析卵圆带](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 同一负K度量双侧.42光滑续解，.16双球，.13全时达reach .296含边界。轴距差.895、D₀<2.86且异像。反射单盘只余盘内球和高度≥.296|N高|，仍须闭盘共同g。
+[实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 19326 盒覆整域；C²、初径<2.96、厚度≥.296、双签材幅≥.895、真异像同物成立。仍缺同g和加密。
 
-[三相共靶解析卵圆](notes/2026-12-11-three-actual-moving-analytic-ovals-with-one-polar-tensor-and-two-independent-times.md) 同44个径向自由系数，终五相峰.052802、焦1.116723、跨镜比.945071；初样本半径1.478399。焦峰在未训.75近极。
+[水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
 
-固定同一物理时间t∈[0,1]，材料角另移πt/2。以解析腰上沿的实位置和两喷接到单个正高极点，可留全段.13，也可只留初喷。首径≤2.96、共同径度量、全域三Gram、各时盘内双向法球及高度≥.296|N_z|同时成立才得闭面。腰的材幅和异像是精确共同径向闭补的推论；有限误差下异像需另证。共享钟和经速，冻结后须加密至解容差。
+[水平截面实算](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md) 五相相对误差 .042298、焦率 .966004、嵌套 .964027，初半径 1.477602，待全域包围。
 
-### 另两类实际补域
+[仿射物理场](notes/R940-affine-time-physical-fields-and-two-spectral-hinges-on-the-whole-oval-cap.md) 九相 .029690、焦率 .983693、初半径 1.475536，均为采样。
 
-[保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
+[非径向六盘](notes/R940-the-full-material-mean-of-three-clocks-with-six-new-physical-solves-in-moving-knots.md) 原三相 .02174，增解六相 .108373，另八时刻 .268533。
 
-[等轴高差测地腰](results/R940-a-sinusoidal-closed-geodesic-with-a-thick-analytic-belt-carries-the-full-amplitude-by-height-alone.md) 横轴等长，四阶转反射互换两盖，正K解析开带reach≥.215。极距≥.80时双号材幅≥.65，可容D₀≤2.15，尚需整单盖与异像。
+[完整肩带后整盖](notes/R940-propagating-the-moving-hyperbolic-shoulder-to-the-actual-exit-before-the-polar-solve.md) 九相传播复核混合二喷差 <2.19e-9，新盘谱误差 .047283、焦率 1.005070。
 
-[等轴反射整极](notes/2026-12-11-both-opposing-feet-on-the-entire-rotary-reflection-geodesic-cap.md) 全盘峰.42201、焦1.15436、跨盘弦2.16237。固定每物点与每号的接触残差行再变腰。
+固定同一材料钟 t∈[0,1]，腰标角移 πt/2。现有同物已满足两种振幅和管。须求新的真实水平支撑、极点二次型、正向反坐标和共同 B 或更一般同一张量，使三分量误差同时达标，随即冻结 g 与解支做全域加密。允许同改腰形和角向加速，保持 K<0 的镜腰、腰标轴差和正向 chart。旧三相非径均张量解不作全时解用。
 
-[变两高喷整极](notes/2026-12-11-two-height-jets-and-variable-gaussian-curvature-in-the-rotary-reflection-lid.md) 真实19个腰形步使整盘峰.39950、焦1.15252，口焦.96538、异侧球比1.03189，最大应变仍在内域。
-
-[全释圆座双盖](notes/2026-12-11-horizontal-and-vertical-waist-waves-through-the-former-sweep-in-the-physical-disk-pair.md) 北南谱.05234/.04858，主焦1.02155/1.02201；二点样本半径.29934仍漏局部过焦。
-
-[固定九折整盘](notes/2026-12-11-actual-farthest-inward-centers-in-the-polar-completion-of-the-stationary-roll.md) 五相独网峰.92838、焦2.92587，初弦9.07180，另四相峰.78653。混合二阶导对口网仍敏感。
-
-[固定接点闭带](results/R940-a-continuous-return-with-every-ruling-direction-and-material-junction-fixed-on-the-whole-time-interval.md) 新21.5周期固定斜率与两口全部接点，2048盒闭合，曲率<1.070。5–8段全时严格正，材料幅>2.7729。
-
-[固定口全时法球](results/R940-the-annulus-with-all-junctions-fixed-has-global-balls-on-the-entire-time-interval.md) 全时嵌入与双向.914球已证，保带的达标闭补须D₀>8.9058；先保D₀<9.14。
-
-[十六块真补域](results/R940-sixteen-independently-signed-nonflat-additions-to-the-fixed-junction-roll-have-whole-time-normal-balls.md) 每块独立选正或负K，全时同g，最大新增深.66，12070时胞整域双球.907；仍余两条整边。
-
-[此前完整分支与引用](https://github.com/Rogerhu12/math-research-public/blob/432a26aec95222fca7dd8a7878d053d6169d60ba/topics/visible-flex-new-mechanism/open.md)。双盖旧带可保扫角，真卷单盘可用混合体矩的偏凹口。保十六块新增片先取D₀<9.07。各分支仍缺延到极点的全时同g闭补。
+[此前真卷十六补片、等轴空间腰、解析鞍腰等证据](https://github.com/Rogerhu12/math-research-public/blob/4b1025c4c4d0dca365963ab116e1f6a44d2f940c/topics/visible-flex-new-mechanism/open.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
