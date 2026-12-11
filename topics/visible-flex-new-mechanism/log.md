@@ -679,3 +679,8 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [回程角点](results/R940-four-corner-enclosures-for-the-complete-annular-ball-test-including-the-oblique-gaps.md) 平带精确双线性，弯带有位置和法向余项；16个角点对保留经差下限，两端翼面对半平面取支撑。
 
 - A 在 .github/workflows/ 增加 both-ordered-normal-balls-across-the-rolling-annulus.yml，用于从四维闭合盒导出全时段中面球检验。
+
+- A [全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md) 1672区间全过，收缩总价<.899834，曲率<1.059，固定g连续C²嵌入，仍为双边界环带。
+- A [全时.92法球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md) 同1672区间双向球全过，半径.92，翼面和回带最小支撑余量分别>.00002249、.00007476（舍入扣量前）。尚缺盖相关的点对。
+- A [实双盖联络](notes/2026-12-11-intrinsic-transport-on-the-entire-pair-of-signed-lids-with-a-literal-sweep.md) 独网谱.057875/.056467，焦.999864/.997721，北流仍负；相对共同度量不达标。
+- A [真盘面积塌缩](notes/2026-12-11-area-collapse-of-a-free-full-disk-on-the-twenty-one-unit-roll-despite-a-small-absolute-mean-square.md) 五相整盘绝对RMS降至.02737，独网谱3.514、焦>16万；必须控制小特征值并改变物理延拓。
