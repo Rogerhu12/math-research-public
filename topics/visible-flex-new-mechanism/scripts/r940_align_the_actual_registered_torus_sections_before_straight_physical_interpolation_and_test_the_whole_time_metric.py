@@ -1,0 +1,225 @@
+"""Connect actual registered torus sections in Euclidean space and price one frozen tensor."""
+import inspect
+import json
+from pathlib import Path
+
+import numpy as np
+from flint import ctx
+
+import physical_chord_path as raw
+import selected_embedded_reference as reg
+from selected_physical_section_graph_input import ID,ZIP
+
+fit=raw.fit
+OUT='a_complete_piecewise_physical_torus_movie_with_rigidly_aligned_sections_and_a_fixed_tensor.json'
+PAR='actual_clock_sections_integer_quaternion_edges_and_the_white_torus_tensor_comparison.npz'
+QDEN=2**24
+
+
+def restore(p):
+    # Recover the world before the latest nonadjacent raw replacements, then restore those replacements.
+    code=inspect.getsource(raw.recover)
+    code=code.replace("env=dict(parent.__dict__)",
+                      "env={**parent.__dict__,'ID':ID,'ZIP':ZIP}")
+    env={**raw.__dict__,'ID':ID,'ZIP':ZIP}
+    exec(compile(code,'restore-the-whole-material-chord-parent','exec'),env)
+    K,ts,g,old,ref,proof,spots=env['recover']()
+    rec=json.loads((p/raw.OUT).read_text())
+    if rec['source']!=fit.digest(K) or rec['target']!=ref.sha or not rec['finished']:
+        raise ArithmeticError('inconsistent nonadjacent physical parent')
+    if rec['selected']:
+        with np.load(p/raw.PAR) as saved:
+            arcs=saved['selected_arcs']
+            if not np.array_equal(arcs,rec['selected_arcs']):raise ArithmeticError('different accepted raw chords')
+            Y=K.copy();M=[z.copy() for z in old]
+            for a in arcs:
+                raw.replace(Y,K,ts,a)
+                if a[3]&1:
+                    for u,v in zip(M,old):raw.replace(u,v,ts,a)
+            if fit.digest(Y)!=rec['world_sha'] or not np.array_equal(saved['material_digests'],[fit.digest(v) for v in M]):
+                raise ArithmeticError('raw world or anchored material state failed restoration')
+            K,old=Y,M
+    return K,ts,g,old,ref,proof,spots,rec
+
+
+def section(K,k,ts,g,layers,A,q):
+    t=float(ts[k]);c=fit.context_at(g,ts,t,layers)
+    code=inspect.getsource(reg.material)
+    old="return (z+mix(g['f']['shift_time'],t,g['f']['registered_shift']))%1.,J"
+    if code.count(old)!=1:raise ArithmeticError('background registration changed')
+    code=code.replace(old,old+',U')
+    env=reg.__dict__.copy();exec(compile(code,'preserve-the-full-spatial-material-two-jet','exec'),env)
+    z,J,U=env['material'](q,t,c)
+    origin=g['maps'];j,a=reg.time_row(origin['knots'],t)
+    b=a@(origin['centers'][j:j+2]/int(origin['denominator']))
+    P=K[k]/reg.DEN
+    orig=reg.rational_jets(A.jets(P),b)
+    scale=np.sqrt(g['astar']/np.linalg.norm(np.cross(orig[:,1],orig[:,2]),axis=1).mean())
+    jet=scale*reg.rational_jets(reg.Basis(z,*reg.SH,2).jets(P),b)
+    T=J@jet[:,1:3]
+    H=np.einsum('pia,pabk,pjb->pijk',J,jet[:,[3,4,4,5]].reshape(-1,2,2,3),J)
+    H+=np.einsum('pija,pak->pijk',U,jet[:,1:3])
+    return np.concatenate([jet[:,:1],T,H[:,[0,0,1],[0,1,1]]],axis=1)
+
+
+def rotations(A,B,X,Y):
+    from scipy.spatial.transform import Rotation
+    covariance=[np.eye(3),B.reshape(-1,3).T@A.reshape(-1,3),(Y-Y.mean(0)).T@(X-X.mean(0))]
+    result=[]
+    for m in covariance:
+        u,_,v=np.linalg.svd(m)
+        u[:,-1]*=np.linalg.det(u@v)
+        quat=Rotation.from_matrix(u@v).as_quat()
+        if quat[np.argmax(abs(quat))]<0:quat=-quat
+        ticks=np.rint(QDEN*quat).astype(np.int64)
+        if not any(np.array_equal(ticks,p[0]) for p in result):result.append((ticks,Rotation.from_quat(ticks).as_matrix()))
+    return result
+
+
+def extremes(T):
+    G=T@T.swapaxes(-1,-2)
+    mid=(G[...,0,0]+G[...,1,1])*.5
+    rad=np.hypot((G[...,0,0]-G[...,1,1])*.5,G[...,0,1])
+    return np.array([np.max(1.-mid+rad),np.max(mid+rad-1.)])
+
+
+def entire(A,B,sub):
+    # For a grid interval of size h the quadratic Gram is the linear endpoint
+    # interpolation minus t(1-t) h^2 (B-A)(B-A)^T.
+    diff=B-A
+    C=diff@diff.swapaxes(-1,-2)
+    rel=(C[:,0,0]+C[:,1,1])*.5+np.hypot((C[:,0,0]-C[:,1,1])*.5,C[:,0,1])
+    upper=max(extremes(A)[1],extremes(B)[1])
+    lo=max(extremes(A+x*diff)[0] for x in np.linspace(0.,1.,sub+1))
+    err=max(lo,upper)
+    return float(err),float(max(lo+rel.max()/(4*sub*sub),upper)),[float(lo),float(upper)]
+
+
+def geometry(F,r,fun):
+    X=F[:,0];T=F[:,1:3];N=np.cross(T[:,0],T[:,1]);area=np.linalg.norm(N,axis=1)
+    if np.min(area)<=1e-10:return float('inf')
+    N=N/area[:,None];G=T@T.swapaxes(1,2);L=np.linalg.inv(np.linalg.cholesky(G))
+    b=np.einsum('pik,pk->pi',F[:,[3,4,4,5]],N).reshape(-1,2,2)
+    k=float(np.max(np.abs(np.linalg.eigvalsh(L@b@L.swapaxes(1,2)))))
+    best=np.empty((len(X),2));idx=np.empty((len(X),2),dtype=np.int32)
+    fun(len(X),np.ascontiguousarray(X),np.ascontiguousarray(N),best,idx)
+    D=X[idx]-X[:,None];square=np.einsum('pib,pib->pi',D,D)
+    if np.min(square)<=0:return float('inf')
+    chord=np.max(abs(2*np.einsum('pb,pib->pi',N,D)/square))
+    return float(r*max(k,chord))
+
+
+def best(incoming,n):
+    costs=np.full(n,np.inf);count=np.full(n,2**30,int);prev=np.full(n,-1,int)
+    costs[0]=0.;count[0]=0
+    for j in range(1,n):
+        for k,e in incoming[j]:
+            i=e['i']
+            v=max(costs[i],e['cost'])
+            if (v,count[i]+1)<(costs[j],count[j]):
+                costs[j],count[j],prev[j]=v,count[i]+1,k
+    if not np.isfinite(costs[-1]):return np.inf,[]
+    path=[];j=n-1
+    while j:
+        k=prev[j];path.append(k)
+        j=next(e['i'] for m,e in incoming[j] if m==k)
+    return float(costs[-1]),path[::-1]
+
+
+def main():
+    from scipy.spatial.transform import Rotation
+    from flint import arb
+    ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
+    K,ts,g,layers,ref,ep,spots,old=restore(p)
+    with np.load(p/'true_controls_and_directions_after_the_accepted_ninth_torus_mixture.npz') as a:
+        q=a['held_material'].copy();held=a['held_time'].copy();gt=a['geometry_time'].copy()
+    A=fit.Basis(fit.points((97,109),.437),*fit.SH,1)
+    qg=fit.unique_rows(np.vstack((g['BG'].x,fit.points((45,53),.591),spots[:,1:3],fit.points((61,67),.749))))
+    pool=np.vstack((q,qg))
+    qi=np.arange(len(q));gi=len(q)+np.arange(len(qg))
+    L=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
+    cand=np.unique(np.r_[np.linspace(0,len(ts)-1,49).astype(int),[np.argmin(abs(ts-t)) for t in np.linspace(0,1,33)],
+                         0,1,2,3,4,7,12,23,32,64,140,164,168,192,193,194,292,len(ts)-1])
+    tt=ts[cand];n=len(cand)
+    jets=[section(K,int(k),ts,g,layers,A,pool) for k in cand]
+    white=[L@x[qi,1:3] for x in jets]
+    sample=np.unique(np.r_[np.arange(0,len(q),max(1,len(q)//245)),
+       [np.argmax(np.linalg.eigvalsh(h@h.swapaxes(-1,-2))[:,1]) for h in white],
+       [np.argmin(np.linalg.eigvalsh(h@h.swapaxes(-1,-2))[:,0]) for h in white]])
+    radius=float(arb(ep['initial_physical_diameter']).upper())/10
+    gates=ep['signed']
+    if min(float(arb(v['lower']).lower()) for v in gates)<=.3 or not arb(ep['image_motion'])>0:
+        raise ArithmeticError('endpoint motion gates do not hold')
+    base=old.get('peak',old['baseline'])
+    S=dict(source=fit.digest(K),target=ref.sha,baseline=base,endpoint=ep,
+           material_sites=len(q),geometric_sites=len(qg),times=tt.tolist(),selected=False,rounds=[])
+    incoming=[[] for _ in tt];edges=[];raw_save=dict(knot_index=cand,material=q,geometry=qg)
+    def save():
+        fit.report(o,OUT,S);np.savez_compressed(o/PAR,**raw_save)
+    save()
+    for i in range(n-1):
+        js=sorted(set(j for j in (i+1,i+2,i+4,i+7,i+12,i+21,i+35,n-1) if i<j<n))
+        for j in js:
+            a=white[i][sample];b=white[j][sample]
+            X=jets[i][qi[sample],0];Y=jets[j][qi[sample],0]
+            for ticks,R in rotations(a,b,X,Y):
+                lo,_,_=entire(a,b@R,4)
+                e=dict(i=i,j=j,q=ticks.tolist(),cost=lo,lower=lo,full=False,geometry=None)
+                incoming[j].append((len(edges),e));edges.append(e)
+    S['edges']=len(edges);save()
+    best_seen=base
+    for epoch in range(50):
+        lower,path=best(incoming,n)
+        if not path:break
+        if lower>=best_seen-1e-7:break
+        r=dict(round=epoch,path=path,lower=lower);S['rounds'].append(r)
+        for k in path:
+            e=edges[k]
+            if e['full']:continue
+            i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
+            low,upper,side=entire(white[i],white[j]@R,48)
+            e.update(cost=low,lower=low,upper=upper,full=True,sides=side)
+        bound=max(edges[k]['upper'] for k in path)
+        if bound>=best_seen-1e-7:
+            # Refine the one-dimensional bound when its width changes the decision.
+            for k in path:
+                e=edges[k]
+                if e['upper']<best_seen-1e-7 or e['lower']>=best_seen-1e-7:continue
+                i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
+                lo,hi,side=entire(white[i],white[j]@R,192)
+                e.update(cost=lo,lower=lo,upper=hi,sides=side)
+            bound=max(edges[k]['upper'] for k in path)
+            if bound>=best_seen-1e-7:
+                if max(edges[k]['lower'] for k in path)<best_seen-1e-7:
+                    r['unresolved_time_margin']=bound;save();break
+                r['full_tensor_lower']=max(edges[k]['lower'] for k in path);save();continue
+        for k in path:
+            e=edges[k]
+            if e['geometry'] is not None:continue
+            i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
+            f,h=jets[i][gi],jets[j][gi]@R
+            # The physical chords use this C2 temporal reparameterization at every junction.
+            clock=np.unique(np.r_[np.linspace(0.,1.,11),(gt[(gt>=tt[i])&(gt<=tt[j])]-tt[i])/(tt[j]-tt[i])])
+            geom=0.
+            for u in clock:
+                v=u**3*(10.-15.*u+6.*u*u)
+                geom=max(geom,geometry((1-v)*f+v*h,radius,g['fun']))
+                if geom>=1.:break
+            e['geometry']=geom
+            if geom>=1.:e['cost']=np.inf
+        if any(edges[k]['geometry']>=1 for k in path):
+            r['geometric_exclusions']=[k for k in path if edges[k]['geometry']>=1];save();continue
+        r['physical_upper']=bound
+        best_seen=bound
+        rows=[[int(cand[edges[k]['i']]),int(cand[edges[k]['j']]),*edges[k]['q']] for k in path]
+        S.update(selected=True,peak_interval=[max(edges[k]['lower'] for k in path),bound],
+                 geometry_peak=max(edges[k]['geometry'] for k in path),pose_edges=rows)
+        raw_save.update(pose_edges=np.array(rows,dtype=np.int64));save()
+        if bound-lower<1e-6:break
+    S['finished']=True;save()
+    print('whole straight physical sections in proper relative poses', {k:S.get(k) for k in
+        ('source','baseline','selected','peak_interval','geometry_peak','pose_edges')},flush=True)
+
+
+if __name__=='__main__':
+    main()
