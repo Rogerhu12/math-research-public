@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ffafb9b70046342b7d52488726c91a04d271e872
+最近读过的提交：e3a411461fcab5b87f0c8eda0e5b038ebec86173
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1840：The inert Euler ratio of the original Hermite integers and its primitive radial residues
-
-真实惯性 Euler 比值在原 Fock 级数上的本原素数幂径向留数严格为负，给出主项和其他素数的统一误差。[完整证明](results/R1840-the-inert-euler-ratio-of-the-original-hermite-integers-and-its-primitive-radial-residues.md)。
 
 ### R1841：One rational Hurwitz series whose complex primitive residues read the usual primary groups at split and inert primes
 
@@ -51,3 +47,7 @@
 ### R1847：The complete prime coefficient at one explicit quaternary lattice and one vector
 
 取辅助数为层的二十八倍，唯一格上的唯一向量给完整素数指标，三元正交补缩放后判别式十四。垂直方向全和消去。[完整证明](results/R1847-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md)。
+
+### R1848：One integral quaternary shell at p times q squared and the exact number at every direction
+
+单个整四元式表示研究素数乘辅助素数平方即参数化所有方向的原项，各方向都有同一线性计数主项且零根至多去掉十二个带符号向量。[完整证明](results/R1848-one-integral-quaternary-shell-at-p-times-q-squared-and-the-exact-number-at-every-direction.md)。
