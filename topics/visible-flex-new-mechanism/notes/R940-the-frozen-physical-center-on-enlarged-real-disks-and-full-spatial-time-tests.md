@@ -261,3 +261,29 @@ The first state at $s=.005$ has a sampled price $7.78904\cdot10^{-7}$ but the am
 |0.0555555556|0.00108988430|1.01647873|
 
 In particular, at $s=.012$ the nonlinear peak falls from .000203518 on the actual first-order trial to .0000105755, while increasing the amplitude to $1/18$ still fails the focal test. The local quadratic has not supplied a finite marked motion. The follow-up keeps the same central metric, uses the actual odd and even coefficients for the first predictions, fixes the first harmonic along a sequence of larger amplitudes, and corrects the remaining physical map at each.
+
+## Enforcing the affine normal-angle prescription
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/2e7484a8aa8688a254af727af7ad59eeb59f7363/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/2e7484a8aa8688a254af727af7ad59eeb59f7363/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48891789996. Use the same input as the unconstrained degree-twelve calculation. At positive signed nodes $s_j$ enforce the odd-indexed arclength coefficients to equal $s_j$ times the first pose coefficients, and the even-indexed ones to equal those of the first pose. This imposes 44 independent nonlinear-disk boundary conditions which are linear on the signed controls. In the coordinates of the linked elastic factors $w$, write the constraint as $Aw+b=0$. Use the minimum-norm feasible shift and project each subsequent step and the dual gradient by $I-A^T(AA^T)^{-1}A$. When that initial shift gives a poor turning rate, also pin the initial waist for that single shift. In stored rows use the defining product for every coefficient.
+
+Input annulus/half-1.npz SHA-256 948b227edd4d499f06328608a8f7dfef15378b783dbf426a8cf35b977634a749 from archive 16575715758 SHA-256 00d88a03c861b107dfcc8088794417e22ca0db66ae84c04c8d26d23fdf4742c5. archive 16579729187 SHA-256 8539c765533c12f597eee839a11d4bd590b70541abe6a7f455a7f4cabd577ff2. half-0.npz SHA-256 6608dd13b89923788a40b086f98a49596337f9e0664eaebfc2177c0576bc786c, half-1.npz SHA-256 8150901868511e1c6ac038ec30e29701b353a7d1d29ef31def1635ec705f5612. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|444|0.0246719295|1.13893537|0.178385606|1.50458534|
+|2|654|0.0205963167|1.04816702|0.177554036|1.50186816|
+|3|665|0.0165919392|1.01833249|0.128599565|1.50042145|
+|4|655|0.0128965732|1.00842817|0.122636914|1.49714808|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|217|0.0211564601|0.00000000, 0.277960078, 0.998482251|2.06669803|1.50195792|0.891915544|0.886091067|
+|1|217|0.0129834886|0.00000000, 0.164472400, 0.553217150|1.14298354|1.49709813|0.896198337|0.890390301|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0000310000000, 0.00000000, 1.00000000)$. The minimum divided vertical speed is 0.0750805425, the minimum divided area is 0.386970799 and the minimum sampled cylinder margin is 0.111209096. 
+   
+On a separate spatial grid of 24057 sites the uniform-time conversion of [the polynomial criterion](../results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) with degree 12 uses 577 times. The finite spatial-site peak 0.012998101653606597 gives the estimated full-time price 0.013025991300875053. At each sampled spatial site take the lower and upper extreme eigenvalues of the squared focal matrix relative to the central form over all sampled times. Use the same norm conversion for this degree-$10d$ matrix and for the three scalar tests. Minimum resulting lower estimates are -9.015001303695303 for the squared focal form, 0.0621013850184424 for divided height velocity, 0.23005755394398825 for the horizontal dot product and -78.79099559586167 for the squared cylinder test. A nonpositive lower estimate cannot certify that test. This uses floating-point evaluation, with no claim about the space between the sampled sites.
+
+The maximum over the local best relative directional differences is 5.64186e-8. The last finite free-comparison window is 0.0119291985 to 0.0119292185, with active pair sampled at 0.000000 and 1.000000. This degree-twelve law has a very accurate waist, but its interior error is substantially higher than for the free angles. In addition to the focal excess the final gap falls short of .6 times the sampled initial radius. This gives no obstruction to other disks with the same waist prescription.

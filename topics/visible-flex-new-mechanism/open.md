@@ -16,7 +16,7 @@
 
 [0.81ppm双端接全时面积](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md) 原标端物不改，D₀<2.98、全时管≥.298、双号材差>.89981294492且异像。同g逐点面积误与两端全谱均严小于.81ppm；内时剪切待解。
 
-[腰线最优分段与整时多项式](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 37控原末姿框，1ppm需等速结点原靶≥496段，任靶自由中速≥351段。匀角9控整时腰线<4.897e−9，15控<4.983e−18；内盘仍待解。
+[腰线最优分段与整时多项式](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 37控原末姿框，1ppm需等速结点原靶≥496段，任靶自由中速≥351段。匀角9控整时腰线<4.897e−9，15控<4.983e−18；内盘仍待解。 [匀角分段界](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 腰线本身十三控可<7e−15；[强制匀角十二次](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#enforcing-the-affine-normal-angle-prescription) 十三盘硬限腰谐，独网.01298、焦1.14298，弱于自由腰谐。
 
 [十三盘一次整时十二次式](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#one-degree-twelve-polynomial-with-both-parity-equations) 217钟独网固定末中心价.00340090，另24057材点时界估.00337855；整时焦、柱尚未封。 [37盘联解中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-coupled-center-and-the-36-physical-chords) 最后中心181钟谱.0026011，t=2/3焦1.01065。固定此新中心修复真实管。
 

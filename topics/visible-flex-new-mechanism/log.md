@@ -351,3 +351,5 @@
 - 2026-12-11 23:09:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[37盘联解中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-coupled-center-and-the-36-physical-chords) 最后中心181钟谱.0026011，t=2/3焦1.01065。固定此新中心修复真实管。 在 notes 保留本线十三控前的问题索引。
 
 - 2026-12-11 23:10:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新中盘联解奇偶](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#keeping-the-moved-center-and-solving-both-coefficients) 固定新g，实幅.012谱.0002035→.000010576，1/18仍焦1.01648；已按真腰谐继续放大。 工作流切到二阶实末件作非零幅续解。
+
+- 2026-12-11 23:13:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[匀角分段界](results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) 腰线本身十三控可<7e−15；[强制匀角十二次](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#enforcing-the-affine-normal-angle-prescription) 十三盘硬限腰谐，独网.01298、焦1.14298，弱于自由腰谐。
