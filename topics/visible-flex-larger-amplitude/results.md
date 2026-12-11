@@ -352,3 +352,5 @@
 - [R1761](results/R1761-independent-radii-and-phases-cannot-give-one-permanent-upper-mark-on-every-arm.md) rules out three independently registered upper marks on the R1717–R1725 arms. One such mark already needs a larger material radius, and each consecutive pair forces a strict ordering of its phases.
 
 - [R1759](results/R1759-an-affine-balanced-thick-pair-and-its-exact-moving-equatorial-belt.md) balances total signed mean curvature on a certified noncongruent macro endpoint pair and develops a true common-metric moving belt between its nonplanar waists.
+
+- [R1794](results/R1794-eight-polar-limits-under-a-one-term-logarithmic-estimate.md) For R1751 and every tilted R1759 input, a single uniform inverse-logarithm second-form term with remainder little-o of log(ky)/(ky)^2 permits at most eight polar limits. None can connect the actual ends continuously. No second coefficient, differentiated remainder or angular cutoff is needed.

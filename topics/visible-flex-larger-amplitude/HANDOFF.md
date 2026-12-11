@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 848ca8afe12af5bac2de27e769b6addfbb017299
+Latest README comparison: 3dea0a9f4d47493c14dd7320b61fea06ddda4591
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/febca7ef6a44d6f430d9642cbbbe6a7eda8fae51/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -51,3 +51,5 @@ Latest README comparison: 848ca8afe12af5bac2de27e769b6addfbb017299
 [R1761](results/R1761-independent-radii-and-phases-cannot-give-one-permanent-upper-mark-on-every-arm.md) rules out three independently registered upper marks on the R1717–R1725 arms. One such mark already needs a larger material radius, and each consecutive pair forces a strict ordering of its phases.
 
 [R1759](results/R1759-an-affine-balanced-thick-pair-and-its-exact-moving-equatorial-belt.md) balances total signed mean curvature on a certified noncongruent macro endpoint pair and develops a true common-metric moving belt between its nonplanar waists.
+
+[R1794](results/R1794-eight-polar-limits-under-a-one-term-logarithmic-estimate.md) For R1751 and every tilted R1759 input, a single uniform inverse-logarithm second-form term with remainder little-o of log(ky)/(ky)^2 permits at most eight polar limits. None can connect the actual ends continuously. No second coefficient, differentiated remainder or angular cutoff is needed.

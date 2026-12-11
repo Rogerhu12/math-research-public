@@ -435,3 +435,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1761. excludes three independently registered permanent upper marks by a one-mark lower bound and a directed phase inequality. Vary the arm shape and clock next.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1759. An explicitly distorted parameter interval yields a thick noncongruent pair with equal total mean curvature and an exact isometric equatorial movie of positive width.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1794. A characteristic compatibility identity leaves only eight possible leading polar tensors and obstructs regular inverse-logarithmic paths even at the balanced root.
