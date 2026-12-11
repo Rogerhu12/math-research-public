@@ -36,9 +36,9 @@ $$
 If one normalized point has depth $2/3$, the other has depth at least one, since one twist has valuation divisible by three. Then $S_0=Q_++Q_-$ has depth exactly $2/3$. This is impossible: the comparison difference has depth greater than $s\ge2/3$, whereas the CM sum has parameter valuation in $\tfrac12\mathbf Z$ or is the origin. This proves the stricter bound for both points. In particular all finite $Z_i$ have valuation at most $-3$.
 
 There is an additional depth gain for $3\nmid t$. Label the twist with valuation congruent to $t$ by $j$, and the other by $i$. For $t\ge2$, the local formulas in Section 2 below give $[\xi_i]_3=[2]_3$. Consequently $Q_i$ on $A_1$ transforms by the same $[\omega]$ as $S_0^0$ under the automorphism multiplying $\sqrt[3]2$ by $\omega$ over $K$: its abscissa is the rational abscissa divided by $(\sqrt[3]{\xi_i})^2$ and its ordinate is rational. Thus $S_0^0-Q_i$ has parameter valuation in $\tfrac12\mathbf Z$ or is the origin. Since $Q_j=S_0-Q_i$ has parameter valuation in $\mathbf Z+t/3$ when nonzero, the estimate for $S_0-S_0^0$ gives $vT(Q_j)>t/3$. Hence
-$
+$$
                  vZ_j\le -t-3\qquad(Q_j\ne O,\ 3\nmid t).
-$
+$$
 For $t=1$ this follows directly from the CM comparison. For $t\ge2$ this gives complete splitting at three over $F_j$ by the deep case in the explicit central calculation cited below.
 
 ## 2. Unramifiedness and primitivity
