@@ -1,0 +1,232 @@
+"""Real two-jet cap corrections with the same quadratic first form at every time."""
+import json
+from pathlib import Path
+
+import numpy as np
+from scipy.linalg import eigh
+from scipy.optimize import linprog
+
+
+def orthogonal_frame(a):
+    a=a/np.linalg.norm(a)
+    ref=np.eye(3)[np.argmin(abs(a))]
+    b=ref-(a@ref)*a
+    b/=np.linalg.norm(b)
+    return np.column_stack((a,b,np.cross(a,b)))
+
+
+def disk_jets(F,center,axes,frame,radius,sig):
+    """The complex analytic primitive and both actual material derivatives."""
+    V=F.copy();V[:,0]-=center
+    w=V[:,0]/radius
+    h=(w*w).sum(1);active=h<1
+    data=np.zeros((len(F),6,3,3),complex)
+    if not np.any(active):return data
+    V=V[active]/radius;w=V[:,0];p=1-h[active]
+    chi=p**4
+    h1=2*np.einsum('ni,nai->na',w,V[:,1:3])
+    zeta=V@(axes[:,0]+1j*axes[:,1])
+    z=np.empty((len(V),6),complex)
+    z[:,0]=chi*(1+sig*zeta[:,0])
+    dc=-4*p[:,None]**3*h1
+    z[:,1:3]=dc*(1+sig*zeta[:,:1])+chi[:,None]*sig*zeta[:,1:3]
+    for k,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
+        h2=2*((V[:,i]*V[:,j]).sum(1)+(w*V[:,k]).sum(1))
+        cc=12*p**2*h1[:,i-1]*h1[:,j-1]-4*p**3*h2
+        z[:,k]=cc*(1+sig*zeta[:,0])+sig*(dc[:,i-1]*zeta[:,j]+dc[:,j-1]*zeta[:,i]+chi*zeta[:,k])
+    x=z[:,0];g=sig*x
+    null=np.stack((1-g*g,1j*(1+g*g),2*g),axis=1)
+    null1=sig*np.stack((-2*g,2j*g,2*np.ones_like(g)),axis=1)
+    for k,eta in enumerate((0.,sig,1j*sig)):
+        a=1+eta*x
+        prim=np.stack((x-sig**2*x**3/3+eta*(x*x/2-sig**2*x**4/4),
+                      1j*(x+sig**2*x**3/3+eta*(x*x/2+sig**2*x**4/4)),
+                      sig*x*x+2*sig*eta*x**3/3),axis=1)
+        D=a[:,None]*null;D2=eta*null+a[:,None]*null1
+        if np.max(abs((D*D).sum(1)))>2e-12:raise ArithmeticError('lost the complex null identity')
+        row=np.empty((len(x),6,3),complex)
+        row[:,0]=prim;row[:,1:3]=z[:,1:3,None]*D[:,None,:]
+        for m,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
+            row[:,m]=D*z[:,m,None]+D2*(z[:,i]*z[:,j])[:,None]
+        data[active,:,:,k]=row@frame.T
+    return data
+
+
+def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report):
+    out=Path(out);rad=np.linalg.eigvalsh(C)[0]
+    if not rad>0:raise ArithmeticError('the initial certified ellipsoid must have positive axes')
+    basetimes=np.asarray(win['times']);peaks=np.asarray(win['rows']);food=np.asarray(win['feet'])
+    hot=[];priority=[]
+    for row in np.argsort(-np.max(peaks[:,1:3]-1.,axis=1)):
+        hot.extend(food[row]);priority.extend(food[row,:4])
+    for row in np.argsort(-peaks[:,0]):priority.append(food[row,0])
+    for row in cyl_report['rows']:
+        hot.extend([row['fine']['upper']['foot'],row['local4096']['witness']['foot']])
+    priority=np.unique(np.round(priority,13),axis=0,return_index=True)
+    candidates=priority[0][np.argsort(priority[1])]
+    fc=world(0.,candidates);hh=float(world(0.,np.array([[0.,0.]]))[0,0,2])
+    R=.47*rad;centers=[];frames=[];axes=[];sigs=[];marked=[]
+    for i,z in enumerate(fc):
+        c=z[0];d=np.linalg.norm(O-c)
+        if c[2]<hh+1.05*R or d<1e-8 or any(np.linalg.norm(c-u)<2.01*R for u in centers):continue
+        b=z[1]/np.linalg.norm(z[1]);e=z[2]-(z[2]@b)*b
+        if np.linalg.norm(e)<1e-8:continue
+        e/=np.linalg.norm(e)
+        centers.append(c.copy());frames.append(d*orthogonal_frame(O-c));axes.append(np.column_stack((b,e)))
+        sigs.append(min(1/32,(rad-R)/(24*d)));marked.append(candidates[i])
+        if len(centers)>=12:break
+    centers=np.asarray(centers);axes=np.asarray(axes);frames=np.asarray(frames);sigs=np.asarray(sigs)
+    n=len(centers);nv=3*n
+    if n==0:raise ArithmeticError('no exposed foot lies inside the protected part of the soft cap')
+    def complex_basis(z):
+        return np.concatenate([disk_jets(z,c,a,b,R,s) for c,a,b,s in zip(centers,axes,frames,sigs)],axis=-1)
+    def training_angles():
+        ntheta=17;ph=np.linspace(-np.pi,np.pi,ntheta,endpoint=False);ph=np.r_[0.,ph]
+        dd=np.angle(np.exp(1j*(ph[:,None]-ph[None,:])))**2
+        around=[]
+        for m in marked:
+            around.extend([tuple(m),(min(.997,m[0]+.00065),m[1]),(m[0],(m[1]+.00045)%1)])
+        q=grid(14,29,.716,list(hot)+around)
+        z0=world(0.,q);j=complex_basis(z0);P=np.zeros((len(times),n,len(ph)))
+        for i,t in enumerate(times):
+            z=world(t,q);g=z[:,1:3]@z[:,1:3].swapaxes(1,2)
+            g0=z0[:,1:3]@z0[:,1:3].swapaxes(1,2);b=np.linalg.inv(np.linalg.cholesky(g0))
+            aa=b@z[:,1:3];a0=b@z0[:,1:3]
+            diff=b@(g-g0)@b.swapaxes(1,2)
+            for k in range(n):
+                v=np.einsum('nij,njv->niv',b,j[:,1:3,:,3*k])
+                hit=np.linalg.norm(v.real,axis=(1,2))+np.linalg.norm(v.imag,axis=(1,2))>1e-10
+                if not np.any(hit):continue
+                cross=np.einsum('nij,nkj->nik',aa[hit],v[hit]);base=np.einsum('nij,nkj->nik',a0[hit],v[hit].real)
+                for ip,theta in enumerate(ph):
+                    lin=(np.exp(1j*theta)*cross).real-base
+                    # Give each real material support the same scale in the knot-to-knot angle fit.
+                    delta=.00075*(lin+lin.swapaxes(1,2))
+                    P[i,k,ip]=np.mean(np.sum((diff[hit]+delta)**2-diff[hit]**2,axis=(1,2)))
+        target=np.zeros((len(times),n))
+        for k in range(n):
+            scale=max(np.max(np.ptp(P[:,k],axis=1)),1e-9);prior=np.full(len(ph),np.inf);prior[0]=0;routes=[]
+            for i in range(1,len(times)):
+                cost=prior[:,None]+.018*scale*dd;inds=np.argmin(cost,axis=0);routes.append(inds);prior=cost[inds,np.arange(len(ph))]+P[i,k]
+            ip=int(np.argmin(prior))
+            for i in range(len(times)-1,0,-1):
+                target[i,k]=ph[ip];ip=routes[i-1][ip]
+        return np.unwrap(target,axis=0)
+    angles=training_angles()
+    def fields(z0,t,base):
+        tt=np.array([np.interp(t,times,v) for v in angles.T])
+        return (base*np.exp(1j*np.repeat(tt,3))).real
+    def evaluation(q,tt):
+        z0=world(0.,q);B=complex_basis(z0)
+        return q,tt,z0,B,[world(t,q) if t else z0 for t in tt],[cylinder(float(t),q) for t in tt]
+    def test(bank,c):
+        q,tt,z0,B,Z,CY=bank;d0=B.real@c;F0=z0+d0;records=[];feet=[]
+        for i,(t,z,cy) in enumerate(zip(tt,Z,CY)):
+            D=fields(z0,t,B);v=D@c
+            grad=v[:,1:3]@v[:,1:3].swapaxes(1,2)
+            if np.max(abs(grad-d0[:,1:3]@d0[:,1:3].swapaxes(1,2)))>3e-10*max(1.,np.max(abs(grad))):raise ArithmeticError('common nonlinear Gram failed')
+            try:w,rr=contact(z+v,F0,r,cy)
+            except (ValueError,ArithmeticError,np.linalg.LinAlgError):return np.full(4,np.inf),[]
+            if not np.all(np.isfinite(w)):return np.full(4,np.inf),[]
+            records.append(w)
+            ii=np.argmax(rr['dscore']);jj=int(rr['endpoint'][ii])%len(q)
+            feet.append([q[np.argmax(rr['gram_error'])].tolist(),q[np.argmax(rr['focal'])].tolist(),q[ii].tolist(),q[jj].tolist(),np.asarray(rr['where']['material']).tolist()])
+        return np.max(records,axis=0),feet
+    selected=np.unique(np.r_[times,basetimes[np.argmax(peaks,axis=0)],(times[1:]+times[:-1])/2])
+    def points(ny,nu,frac,extra):
+        pads=[]
+        for p in marked:
+            for a,b in ((-.002,0),(.002,0),(0,-.001),(0,.001)):
+                pads.append([np.clip(p[0]+a,.0002,.997),(p[1]+b)%1])
+        return grid(ny,nu,frac,list(hot)+pads+list(extra))
+    work=evaluation(points(17,37,.306,[]),selected)
+    other=np.unique(np.r_[times,basetimes[np.argmax(peaks,axis=0)],.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1]])
+    audit=evaluation(points(21,45,.803,[]),other)
+    zero=np.zeros(nv);c=zero.copy();record=[];tested=[];independent=[]
+    def save():
+        path=out/'actual-associated-minimal-disks-in-the-fifth-sphere-initial-hull.npz';temp=path.with_suffix('.partial.npz')
+        np.savez_compressed(temp,controls=c,centers=centers,axes=axes,frames=frames,sigma=sigs,radius=R,
+            material_sites=np.asarray(marked),initial_hull_origin=O,initial_hull_matrix=C,knots=times,phases=angles,
+            tests=np.asarray(tested).reshape(-1,nv))
+        temp.replace(path)
+        path=out/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json';temp=path.with_suffix('.partial')
+        temp.write_text(json.dumps(dict(sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
+    mw,fw=test(work,c);ma,fa=test(audit,c)
+    if not fw or not fa:raise ArithmeticError('singular restored world on disk controls')
+    peak=np.maximum(mw,ma);save()
+    def fit(bank,c,peak):
+        q,tt,z0,B,Z,CY=bank;d0=B.real@c;A0=z0+d0
+        nsl=4;rows=[];rhs=[];I=np.eye(nv+nsl);target=max(.01,.97*peak[0])
+        def cut(v,slack,value):
+            row=I[nv+slack].copy();row[:nv]=-v;rows.append(-row);rhs.append(float(value))
+        for t,z,cy in zip(tt,Z,CY):
+            D=fields(z0,t,B);d=D@c;w=z+d;_,rr=contact(w,A0,r,cy)
+            for i in np.argsort(-rr['gram_error'])[:12]:
+                a=w[i,1:3];a0=A0[i,1:3];ta=z[i,1:3];t0=z0[i,1:3];_,vv=eigh(a@a.T,a0@a0.T)
+                for v in vv.T:
+                    v=v/np.linalg.norm(v@t0)
+                    wt=np.einsum('i,ibk->bk',v,D[i,1:3]);w0=np.einsum('i,ibk->bk',v,B[i,1:3].real)
+                    for sign in (-1,1):
+                        ell=sign+target
+                        # Drop only the nonnegative remainder target*|w0@(c_new-c)|^2.
+                        g=2*(sign*(v@ta)@wt-ell*(v@t0)@w0-target*(w0@c)@w0)
+                        val=ell*np.dot(v@t0,v@t0)-sign*np.dot(v@ta,v@ta)-target*np.dot(w0@c,w0@c)
+                        cut(g,0,val)
+            for i in np.argsort(-rr['focal'])[:8]:
+                a=w[i,1:3];n0=rr['N'][i];bb=(w[i,3:]@n0)[[0,1,1,2]].reshape(2,2)
+                vals,dirs=eigh(bb,a@a.T);dn=-a.T@np.linalg.solve(a@a.T,np.einsum('ibk,b->ik',D[i,1:3],n0))
+                for ev,v in zip(vals,dirs.T):
+                    sign=np.sign(ev);v=v/np.linalg.norm(v@a);coeff=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])
+                    dd=coeff@w[i,3:];dv=np.einsum('i,ibk->bk',v,D[i,1:3]);db=np.einsum('i,ibk->bk',coeff,D[i,3:])
+                    g=sign*r*(n0@db+dd@dn-2*ev*(v@a)@dv)
+                    cut(g,1,1.-abs(r*ev)+g@c)
+            for i in np.argsort(-rr['dscore'])[:10]:
+                j=int(rr['endpoint'][i]);mirror=np.array([1.,1.,-1. if j>=len(q) else 1.]);j%=len(q)
+                dx=w[j,0]*mirror-w[i,0];d2=dx@dx
+                if d2<1e-18:continue
+                a=w[i,1:3];n0=rr['N'][i];dn=-a.T@np.linalg.solve(a@a.T,np.einsum('ibk,b->ik',D[i,1:3],n0))
+                der=mirror[:,None]*D[j,0]-D[i,0];val=2*r*(n0@dx)/d2
+                g=np.sign(val)*(2*r*(n0@der+dx@dn)-2*val*(dx@der))/d2;cut(g,2,1.-abs(val)+g@c)
+            nearest=np.asarray(rr['where']['material']);i=np.argmin(np.sum((q-nearest)**2,1))
+            cyone=cylinder(float(t),q[i:i+1]);one=w[i:i+1];mirror=np.array([1.,1.,-1.])
+            def price_cyl(x):return cyone(np.concatenate((x,x*mirror)))[0]
+            J=np.zeros((3,3))
+            for k in range(3):
+                for l in range(3):
+                    dx=np.zeros_like(one);dx[0,k,l]=1e-6*(1+np.linalg.norm(one[0,k]))
+                    J[k,l]=(price_cyl(one+dx)-price_cyl(one-dx))/(2*dx[0,k,l])
+            g=np.einsum('ab,abc->c',J,D[i,:3]);cut(g,3,-price_cyl(one)+g@c)
+        for k in range(n):
+            vv=np.zeros(nv+nsl);vv[k*3:k*3+3]=1;rows.append(vv);rhs.append(.02)
+        ans=linprog(np.r_[np.full(nv,2e-5),1.,1.6,1.4,3.],A_ub=np.asarray(rows),b_ub=rhs,
+                    bounds=[(0.,.02)]*nv+[(0.,None)]*4,method='highs')
+        if not ans.success:raise ArithmeticError(ans.message)
+        return np.clip(ans.x[:nv],0,.02)
+    for it in range(3):
+        prop=fit(work,c,peak);p2=fit(audit,c,peak)
+        trials=[]
+        for label,u in enumerate((prop,p2,(prop+p2)/2)):
+            for gain in (1.,.25,.0625,.015625):
+                v=c+gain*(u-c)
+                if not np.all(v>=0) or np.any(v.reshape(-1,3).sum(1)>1):raise ArithmeticError('hull weights')
+                p,feet=test(work,v)
+                if feet:trials.append((score(p),label,gain,v))
+        if not trials:break
+        survivors=[]
+        for _,label,gain,v in sorted(trials,key=lambda w:w[0])[:4]:
+            a,ff=test(audit,v);b,gg=test(work,v);pk=np.maximum(a,b)
+            if ff and gg:survivors.append((score(pk),label,gain,v,pk,ff+gg))
+        if not survivors:break
+        sc,label,gain,v,pk,where=min(survivors,key=lambda p:p[0]);ok=bool(sc<score(peak)-1e-8)
+        tested.append(v.copy());record.append(dict(step=it,accepted=ok,model=label,gain=gain,peak=pk.tolist(),norm=float(np.linalg.norm(v))))
+        if ok:c=v.copy();peak=pk
+        save()
+        if not ok:break
+        more=[p for ff in where for p in ff]
+        work=evaluation(points(17,37,.306,more),selected)
+    fine=evaluation(points(27,55,.590,[]),np.unique(np.r_[selected,other]))
+    for label,co in [('parent',zero),('accepted',c)]+[(f'tested-{i}',u) for i,u in enumerate(tested)]:
+        pk,where=test(fine,co)
+        if where:independent.append(dict(model=label,norm=float(np.linalg.norm(co)),peak=pk.tolist(),feet=where))
+        save()
+    print('ACTUAL ASSOCIATED MINIMAL DISKS ON THE FIFTH SPHERE',record,[(v['model'],v['norm'],v['peak']) for v in independent],flush=True)
