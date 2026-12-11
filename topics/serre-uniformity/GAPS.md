@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents**](results/R2119-effective-individual-pole-depths-and-total-height-from-a-lattice-of-pole-exponents.md) 已证明。任意非整单点、任意 d≥3 整除 (p−1)/2，用包含全部极点指数向量的任意有理子空间，同时上界每个极点深度及完整高度，只付一次类群指数。p≡1 模三，分母 B^{pD}，最小极点 q 时有 D≪p q log B·log(2p q log B)，与极点个数无关。n 个独立极点、最大 Q 时 H≤(Cn)^{Cn}p²Q(log Q)^{n+2}。
+
+上界仍含极点的大小及指数子空间的代价，尚不能处理任意高的素数而指数很浅的原点。
+
 [**R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows**](results/R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows.md) 已证明。全部十三行都有 log gcd(R,m)≪H/p，R 为相应 Pell 元模 p 的阶，m 为指数差。若 H≤cp log R，则 m=BL，B≤R^{1/4} 为含固定模数的偶数，L>1 的每个素因子 ≡±1 模 R/gcd(R,2)。因此在 p 处原 J 等于指数 n₀±B 的序列值模 p。
 
 仍须排除该短指数给出原点许可的模 p 值。
