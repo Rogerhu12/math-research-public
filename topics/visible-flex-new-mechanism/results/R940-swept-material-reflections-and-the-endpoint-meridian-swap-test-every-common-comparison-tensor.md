@@ -52,3 +52,34 @@ In the actual quarter-turn construction, the material arc $\phi=0$ runs along th
 This paired test only requires these endpoint images of the fixed material arcs, even when the intermediate clocks break both reflection symmetries. In particular an arbitrary choice of common tensor and longitudinal speed cannot remove a mismatch of the paired lengths.
 
 The [physical length formulas and their four-variable correction](./R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) give the measured integrals and new coefficients. The older coefficients and the corrected coefficients define distinct physical inputs and must be tested separately.
+
+## Directed endpoint exclusion and 34 newly corrected actual meridians
+
+**Proved for the literal stored fields.** Run 48747650639 used the complete arrays in the [four-integral calculation](./R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md). Each stored floating-point support coefficient is taken as its exact binary rational. The stated decimal spline knots and prescribed decimal geometric constants are taken as exact rationals. The trigonometric axis values are exact. The prescribed waist variation leaves both the support and curvature radius unchanged on these axes.
+
+On each radial knot span the clamped quintic splines were converted by the exact rational recurrence to polynomials in $1-u$ and then to the local span variable. The derivative of the support consists of a polynomial and an exponential times a polynomial. Its first four further derivatives are evaluated on each subinterval with directed real balls at 192 bits. The same procedure uses analytic derivatives of $z'$.
+
+To specify the integration error, put $V=(h_u,z')$ and $w=|V|$ on a mirror. Let subscripts denote divided derivatives. At any point of a complete subinterval,
+\[
+ w_0=\sqrt{V_0\cdot V_0},\qquad
+ w_j=\frac{\sum_{i=0}^j V_i\cdot V_{j-i}-
+                  \sum_{i=1}^{j-1}w_iw_{j-i}}{2w_0}.
+\]
+The computation requires a strictly positive speed interval before using the recurrence. With physical parameter interval width $d$, the Simpson panel error is at most $d^5\sup|w_4|/120$, since $w^{(4)}=24w_4$. Each knot is a panel boundary, so the one-sided derivatives suffice. The complete calculation used 82,688 panels with no unexamined part.
+
+The two older physical endpoint fields have the following intervals. The numbers after the plus-minus signs are outward error bounds.
+
+| Time | Long axis | Short axis |
+| --- | --- | --- |
+| 0 | $2.28496293391\pm6.75\cdot10^{-12}$ | $2.24862680456\pm3.98\cdot10^{-12}$ |
+| 1 | $2.28566610376\pm7.18\cdot10^{-12}$ | $2.24832239352\pm7.45\cdot10^{-12}$ |
+
+The paired endpoint ratios are respectively $0.01616405951\pm5.64\cdot10^{-12}$ and $0.01633631906\pm7.21\cdot10^{-12}$. Therefore **every common comparison tensor with these two actual endpoint images of the material meridians requires $\epsilon>0.01633631905$**. The conclusion allows arbitrary longitudinal reparametrization on the swapped arcs. It does not apply when their endpoint images change.
+
+For the new four-integral fields the same program encloses both actual mirror lengths at each of the 17 dyadic sixteenths. Every one of the 34 lengths lies within $6.064\cdot10^{-12}$ of the initial corrected long meridian. The two lengths at any single retained clock differ by less than $6.058\cdot10^{-12}$. This eliminates the old paired-length discrepancy on these inputs. It does not certify the full metric.
+
+The [directed source](https://github.com/Rogerhu12/math-research-public/blob/cdcc96f0157c7e1e7f7916f9c78847a7c9d31b7c/topics/visible-flex-new-mechanism/scripts/r940_enclose_complete_mirror_lengths_of_the_literal_cap_fields_and_test_every_common_tensor.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/cdcc96f0157c7e1e7f7916f9c78847a7c9d31b7c/topics/visible-flex-new-mechanism/computations/20261211-directed-mirror-lengths-of-the-real-endpoint-fields.json) produce artifact 16500774385 with archive SHA-256
+
+`227dc7a97279ae222866d5a52d3290d1be1dda2db1556a480c4737decfa8a58e`.
+
+Its complete directed output `directed-mirrors.json` has SHA-256 `851fbca4928fc3ba1eacb0b690629fd8cce4dfc88503f94518b810aa2e17b9c5`.
