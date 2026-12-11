@@ -380,3 +380,6 @@
 - R940 已证明 [有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
 
 - [双鞍长返回闭球的法管、两签与固定材标距离障碍](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)。全时法管半径至少 .881，固定水平回带对应的共同度量误差超过 .7511。
+
+- R940 已证明 [全时异侧球心](results/R940-both-translated-sheets-of-the-exact-moving-annulus-are-separated-and-bound-the-initial-diameter.md) 全环正负.92球心距≥1.84；任何保初环达管闭补D₀>8.726，原始环带自身初径<8.26。
+- R940 已证明 [三相实负窗](results/R940-any-exact-extension-of-the-twenty-one-unit-roll-needs-negative-curvature-within-point-zero-zero-two-two-five-of-each-rim.md) 任精确共用补面在两口各距.00225内要有负K，中相闭球的平领不能沿用。
