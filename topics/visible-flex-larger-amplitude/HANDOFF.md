@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 30f240955f19a0a2261ff695096b44cd2c151629
+Latest README comparison: 506a4535dd09ffdb3f0c73d25d6347c5f3728ee9
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/016172dd693ae2685bb00cf6ee519ff50b02d037/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -45,3 +45,5 @@ Latest README comparison: 30f240955f19a0a2261ff695096b44cd2c151629
 [R1704](results/R1704-two-axially-moving-saddle-caps-and-a-free-cartesian-return.md) lets two saddle centers separate and removes the radial and mirror conditions from the full bridge. The four films miss the metric and focal targets. Opposite center velocities and the R1706 result give two different fixed-space obstructions.
 
 [R1708](results/R1708-two-controllable-exit-functions-on-the-moving-polar-windows.md) continues the R1709 arms isometrically through mixed curvature and back to cylindrical windows. The true axial and angular shifts have jointly dense linear response to one common profile per strip and exact local control of any finite independent observations. Strict concavity prevents zero slide at three phases. The disk keeps $D_0<2.78$, material $>.645$ and signed tube $.28$.
+
+[R1710](results/R1710-oblique-welds-cannot-change-the-screw-axis-of-a-moving-window.md) proves that a turning circular window cannot reach another axis or a rigid backing through any finite network of registered screw surfaces, even with arbitrary $C^2$ oblique welds. Independent orbit directions force a flat weld. The product of radius and ruling speed is conserved between cylinders.
