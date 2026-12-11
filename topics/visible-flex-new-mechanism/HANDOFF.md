@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：102323363acfb57fe703410a1d986307369008ec。
+最近已读公开根与本题 README 的提交：53071b58a075caee7842d1a77b37203397ee6136。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[37盘联解中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-coupled-center-and-the-36-physical-chords) 最后中心181钟谱.0026011，t=2/3焦1.01065。固定此新中心修复真实管。
+[联解后冻结三十七盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#refitting-the-physical-chords-while-preserving-the-linked-center) 145钟独谱.00272357、焦.99131、初半径1.492824，现检查试管.29866和全时谱.002848。
 
 [保首谐的整幅延拓](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#large-amplitude-continuation-with-the-first-harmonic-prescribed) 从.18续至1，独网谱.01495、焦1.05134、腰差.89531。改为联动中盘并逐时重算腰极。
 

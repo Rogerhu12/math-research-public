@@ -373,3 +373,5 @@
 - 2026-12-11 23:39:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[自由腰十八次整时实插值](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-degree-eighteen-physical-path-with-no-prescribed-angle-law) 289时独谱.00234578，649时焦1.00827。固定末中心，把真极值附近的九个内时纳入优化。 工作流已改用真末中心，加价九个独立时间与离轴肩部。
 
 - 2026-12-11 23:43:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[保首谐的整幅延拓](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#large-amplitude-continuation-with-the-first-harmonic-prescribed) 从.18续至1，独网谱.01495、焦1.05134、腰差.89531。改为联动中盘并逐时重算腰极。 已接三次正样条的逐时重算。
+
+- 2026-12-11 23:43:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联解后冻结三十七盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#refitting-the-physical-chords-while-preserving-the-linked-center) 145钟独谱.00272357、焦.99131、初半径1.492824，现检查试管.29866和全时谱.002848。 按新中心切换工作流与真实物；同时已在新时间形态计算精确腰极。

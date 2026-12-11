@@ -499,3 +499,27 @@ For each target $s$, preserve the true first harmonic $a=1.2616107488277093s$. L
 |1.0000000|0.73377528|0.029708860|0.014965260|0.014950665|1.4984426|1.0513446|0.89530976
 
 The old failure of the turning guard is removed, including through $s=1$. The final independent peak occurs at $(v,\phi)=(.287491,.217472)$, while the highest sampled curvature occurs near $(.0032,.421804)$. Even the sampled initial radius 1.49844 would require a half-chord difference exceeding .89906 for this particular witness. Its .89531 is insufficient and the sample focal value already exceeds one at the smaller trial radius. The corrected slices give neither a continuous-time estimate nor the desired endpoint. The next coupled design lets the central form move, with the nonlinear jets enforced throughout each cubic time span.
+
+## Refitting the physical chords while preserving the linked center
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/4e714ad4387e0303159c2b9c5fa0ffae6caf433e/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4e714ad4387e0303159c2b9c5fa0ffae6caf433e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48895796870. Keep the symmetric middle map designed by the linked 37-position solve, including every one of its Cartesian entries and its pole determinant. Include the one-third shoulder, the near-axis contacts, and the off-axis initial-radius maximizers in the two new optimization grids. The independent checks here use .29861.
+
+Input annulus/half-1.npz SHA-256 1c39b01667ac4ae155ec97c3b52d9f97e5bd66e3b24b193a10bae34e751e1c71 from archive 16578909487 SHA-256 3f3ce15210d3bf4f6eecd14d99bd97f3d8c9d0a529017bba8cf712fcbf5ac742. archive 16580679748 SHA-256 adb69c4367dbaa7eaa31469b1451b80722b5d97c7fbe331212299050db0937a7. half-0.npz SHA-256 5fa9af66e7d8706d6efe029618934da25b274a38af2d3e7e08dc595af3e39ada, half-1.npz SHA-256 a433bb77041ca313834fc5ceb8d53c0d099c0a3fa6a27c45c46683f60c797ebf. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|421|0.00401443521|0.977601114|0.153288867|1.49283718|
+|2|438|0.00307581445|0.973714222|0.149796064|1.49273157|
+|3|421|0.00322996385|0.972992821|0.147242917|1.49278658|
+|4|471|0.00270233631|0.974727581|0.146741874|1.49279346|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|145|0.00310388023|0.00000000, 0.238022433, 1.52956018|1.01222113|1.49287189|0.898097617|0.891610411|
+|1|145|0.00272357228|1.00000000, 0.269673114, 1.36479133|0.991311045|1.49282342|0.898165011|0.891788518|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.00264072727, 0.727685129, 0.861111111)$. The minimum divided vertical speed is 0.0847272116, the minimum divided area is 0.657425839 and the minimum sampled cylinder margin is 0.146648618. 
+The maximum over the local best relative directional differences is 7.27080e-9. The last finite free-comparison window is 0.00262811156 to 0.00262813156, with active pair sampled at 0.000000 and 1.000000. 
+A 145-clock check now gives a smaller focal ratio than one. The tube check still has to exclude the entire continuous-time and spatial complement of this calculation. A separate interval calculation uses the saved second stage alone with a larger test radius and the full Cartesian maps.
