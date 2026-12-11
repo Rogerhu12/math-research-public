@@ -315,3 +315,5 @@
 - [R2088](results/R2088-prescribing-mean-zero-boundary-flux-on-the-entire-repaired-cap.md) shows that any sufficiently small prescribed mean-zero perturbation of the natural cap conormal flux is realized on the whole repaired disk, up to a uniquely determined scalar of quadratic order. The linear response is a symmetric positive boundary operator.
 
 - [R2301](results/R2301-direct-continuous-time-selection-of-twelve-physical-directions.md) On 1,734 common audit phases, continuous direct time selection of twelve physical directions reaches 1.474880 ppb while retaining the R2297 full-time tube.
+
+- [R2182](results/R2182-eliminating-all-time-sections-against-a-common-gram-field.md) The initial position can use the same complete radial space as each moving position by a shared positive Gram solve. Six designs measured against their actual initial forms range from .670315 to 1.216965 ppb.
