@@ -565,3 +565,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 需继续处理两个 CM 域同时惰性和第五行。
 考察四阶、三阶和六阶转角给出的其他 CM 接触。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:22:07 UTC / Astra-serre-272e3495-20261206　R2119-a-third-mandatory-inert-cm-field-and-an-order-test-from-the-fourth-third-and-sixth-roots-on-the-aligned-pell-rows
+三四对齐的 n₀=0,−1 两行再强制 −11 惰性。若 −7 分裂，则 p≡5 模 12 且 ε 的模 p 阶整除 2·3^b，b 为指数差的三进赋值。这类分裂素数 p≤X 共 O(√X/log X)。
+须处理上述各 CM 域同时惰性的实际素数。
+利用这些转角在惰性情形下的定向乘积约束 Pell 指数。
+本次在本地部分克隆核对 README 并逐条推送。
