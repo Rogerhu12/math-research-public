@@ -93,3 +93,5 @@
 - [R1849](results/R1849-the-initial-mirror-bound-needs-no-symmetry-of-the-opposite-shoulder.md) removes opposite-shoulder symmetry from R1845 using two actual off-arc hard interior balls, then proves the sharper initial mirror-geodesic bound L below 7.86+1.349r. The exact native rational certificate gives both centre-separation squares above 64.179.
 
 - [R1862](results/R1862-short-geodesic-energy-excludes-near-isometry-on-the-aligned-raised-shoulder.md) rules out terminal-to-initial directional length ratios within a factor 1.000003 for the aligned raised input with a single positively ordered initial mirror geodesic. The necessary length exceeds 7.86+1.37r, contradicting R1849 even without opposite-shoulder or terminal symmetry.
+
+- [R1833](results/R1833-a-fixed-high-saddle-input-with-complete-latitude-stages-and-direct-normal-ball-tests.md) completes the carried 45 and 65 iterations on the fixed R1879 height-6.05 input, with complete material Gram rows, actual hard-port jets, initial diameter and direct full-body normal-ball tests. The two nine-phase fine validations retain the hard registration but fail in the free shoulders.

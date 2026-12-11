@@ -1,0 +1,28 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "509802a12ff12533b6c9fcd1a489fe26ca806ea3",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "78035007fe993575b2b461241b06f9df4d500b9e",
+    "files": [
+      {
+        "name": "restore_high_inputs.py",
+        "terminator": "ASTRA_RESTORE",
+        "bytes": 2344,
+        "git_sha": "8231cb2a588c13934e3aa83d3f73328eeeb8ba9b"
+      },
+      {
+        "name": "high_ray_reference.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 7187,
+        "git_sha": "d9fe88b82eb8045686bad704b32fc2e7e5b24e8b"
+      },
+      {
+        "name": "high_latitude_cap.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 13680,
+        "git_sha": "48080412f5f6f4fc2e6d2cef9327d47f8496d7b1"
+      }
+    ]
+  }
+}
