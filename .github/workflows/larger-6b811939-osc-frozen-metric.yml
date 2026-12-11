@@ -1,4 +1,4 @@
-name: Fit unrestricted closed material latitudes by their spherical tangent median
+name: Develop a genuinely nonplanar metric waist and join both physical outer annuli
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -18,8 +18,8 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 7f134a55432eaf54cb3dca5c91c5f25c84d6509b
-      LAST_READ: 8ce016e53c5da919ed58b6e3e57946607bbaaa0f
+      NEW_SOURCE: 3517fb22e8170ddd1663b7f72799acfaf40a4ee7
+      LAST_READ: 14a32cf99eae9676421cdb56ba92f847f57a54ad
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "median_motion.py"
+              assert path == "nonplanar_belt.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -115,7 +115,7 @@ jobs:
           python - <<'PY'
           import hashlib,json,os,pathlib,subprocess,zipfile
           pathlib.Path("open_angular.py").write_text(json.loads(pathlib.Path("open-source.json").read_text())["open_angular.py"])
-          table={"0":[16484768049,"d549ab174049a613d13068eff4a483d2020838c93b5232d371bf64cdef57d04b"],"1":[16485565630,"2f88778ebd426fc3789de855b8fb4c01be3ad7d72687cc0093046e3f464be195"],"2":[16485163770,"f86d46389ce03f1f1e6a04b7cd8a5f7c723e84d7eb5f1ce4915c3adaf2e0369d"],"3":[16485086756,"bdd36bd050b943a2fb983e36d32c995c851880c6fb5aeca361485b4c485a5613"]}
+          table={"0":[16486305741,"fe5ba92315887ab92de0627c763fce02bd101620983d76e7fd92ebf3197ee438"],"1":[16486190841,"09c2c33ecb10d4ca607f884968025d8465ef6cd1ddec7190b05163b138f4efd1"],"2":[16485885724,"e5b477a23413fa8bc1c0bf48bec18d83eda68d878a49b7c6893f5f7de9600eb9"],"3":[16486650144,"8a6c29e300ea9ebe98172b84452a35a982f74249490396f30fb8609eb16ba044"]}
           artifact,digest=table[os.environ["WORD"]]
           url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(artifact)+"/zip"
           subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","original.zip"],check=True)
@@ -123,7 +123,7 @@ jobs:
           folder=pathlib.Path("frozen");folder.mkdir()
           with zipfile.ZipFile(orig) as z:
               files=z.namelist()
-              assert sorted(files)==["codesigned-latitudes.json","codesigned-latitudes.npz"],files
+              assert sorted(files)==["median-movie-controls.npz","median-movie.json"],files
               for name in files:(folder/name).write_bytes(z.read(name))
           print("FROZEN_INPUT",artifact,digest,flush=True)
           PY
@@ -157,16 +157,23 @@ jobs:
               assert path in ("physical_latitudes.py","radial_gate.py")
               pathlib.Path(path).write_text(code)
           PY
-          python -m py_compile median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin b8d24c05fcf3cd040c1385b15209216c2e7eb573
+          git -C source show b8d24c05fcf3cd040c1385b15209216c2e7eb573:topics/visible-flex-larger-amplitude/scripts/r1772/weighted-tangent-median-source.json > median-source.json
+          test "$(git hash-object median-source.json)" = "7f134a55432eaf54cb3dca5c91c5f25c84d6509b"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
+          PY
+          python -m py_compile nonplanar_belt.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Fit asymmetric signed material latitudes at eleven times with median and pose sensitivities
+      - name: Continue the nonplanar physical Cauchy data and fit complete position maps outside its fixed material belt
         shell: bash
-        run: python median_motion.py
+        run: python nonplanar_belt.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: median-closed-latitudes-${{ matrix.word }}
+          name: nonplanar-binormal-belt-${{ matrix.word }}
           path: |
-            median-movie.json
-            median-movie-controls.npz
+            hard-space-waist.json
+            hard-space-waist-controls.npz
           retention-days: 30
