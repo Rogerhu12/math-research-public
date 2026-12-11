@@ -187,3 +187,5 @@
 - [R2020](results/R2020-a-two-sided-trace-problem-for-the-balanced-outer-shoulder.md) The actual inner Cauchy and outer polar cap tensors give two material boundary rows for the mixed annulus. Their discrepancies bound physical seam frame and position mismatch without an exponential factor.
 
 - [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) The exact R2142 fine movie has initial diameter below 3.30795 and both macro witnesses. All original normal cones retain positive support. Its tube follows if the actual regularity and principal-curvature test pass.
+
+- [R2024](results/R2024-a-fully-clamped-two-boundary-shoot-across-the-balanced-outer-shoulder.md) The retained inner Cauchy frame and the polar cap feed both ends of an actual outer development. Two independent half-time Gram maxima remain near .402.

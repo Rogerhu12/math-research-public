@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2e89c3d3c74cb27eb967758492a061b69950a0f8
+Latest README comparison: 6a608938e01448e7033b7c60cc5e4cf8c7152ac1
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -37,3 +37,5 @@ Latest README comparison: 2e89c3d3c74cb27eb967758492a061b69950a0f8
 [R2020](results/R2020-a-two-sided-trace-problem-for-the-balanced-outer-shoulder.md) The actual inner Cauchy and outer polar cap tensors give two material boundary rows for the mixed annulus. Their discrepancies bound physical seam frame and position mismatch without an exponential factor.
 
 [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) The exact R2142 fine movie has initial diameter below 3.30795 and both macro witnesses. All original normal cones retain positive support. Its tube follows if the actual regularity and principal-curvature test pass.
+
+[R2024](results/R2024-a-fully-clamped-two-boundary-shoot-across-the-balanced-outer-shoulder.md) The retained inner Cauchy frame and the polar cap feed both ends of an actual outer development. Two independent half-time Gram maxima remain near .402.
