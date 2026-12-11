@@ -288,7 +288,150 @@ def field_lipschitz(field,C):
     return total
 
 
-def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False):
+class ProjectedMaterialPaths:
+    """Keep the same physical projection axis along an entire protected-rim path."""
+    def __init__(self, auxiliary, samples, polar, field, times, radius):
+        import json
+        data=json.loads(next(auxiliary.rglob('proved_all_waist_distance_star_of_the_actual_initial_world_and_true_terminal_chord.json')).read_text())
+        nodes={};chains=set()
+        for stage in data['stages']:
+            for path in stage.get('supporting_paths',[]):
+                seq=[]
+                for y,v in path['material_points']:
+                    p=(float(y),float(Fraction(v))%1. if float(y)<1. else 0.)
+                    i=nodes.setdefault(p,len(nodes))
+                    if not seq or seq[-1]!=i:seq.append(i)
+                if len(seq)>=2:chains.add(min(tuple(seq),tuple(reversed(seq))))
+        if not chains:raise ValueError('the archived protected-rim routes are empty')
+        self.xy=np.asarray(list(nodes));self.chains=[np.array(route) for route in sorted(chains)]
+        self.x=[];self.b=[];self.r=radius;self.k2=1000001/999999
+        u=self.xy[:,0]<1.
+        for t in times:
+            z=np.empty((len(nodes),6,3))
+            if np.any(u):z[u]=samples(t,self.xy[u])
+            if np.any(~u):z[~u]=polar.pole_jet(t)
+            self.x.append(z[:,0].copy());self.b.append(field.scalar_columns(z)[:,0].copy())
+        self.witnesses=[];self.phases=[]
+
+    def calculate(self, start, end):
+        """Return scalar route prices at fixed genuine endpoints and fixed rays.
+        
+        For a fixed unit e all admissible increments transverse to e are disks.
+        A positive weighted quadratic tests their exact Minkowski sum. Values are
+        normalized by a fixed length scale before being differentiated.
+        """
+        from numpy.linalg import eigh
+        out=[];skipped=0
+        for index,ids in enumerate(self.chains):
+            d0=np.diff(start[ids],axis=0);d=np.diff(end[ids],axis=0)
+            initial_length=np.linalg.norm(d0,axis=1)
+            if np.min(initial_length)<1.e-12 or np.max(initial_length)>=2*self.r*(1.-1.e-9):
+                skipped+=1;continue
+            length=2*self.r*np.arcsin(initial_length/(2*self.r))
+            sk=self.k2*length**2;w=d.sum(axis=0);D2=sk.sum() if len(d)==1 else self.k2*length.sum()**2
+            # The largest unrestricted scalar projection on one edge is its full chord.
+            k=int(np.argmax(np.sum(d*d,axis=1)/sk))
+            edge=d[k];ne=np.linalg.norm(edge)
+            if ne>0:out.append((float(ne**2/sk[k]-1.),index,k,edge/ne,None,float(sk[k])))
+            def matrix(u):
+                centered=d-u[:,None]*w
+                return (w@w-sk@(1./u))*np.eye(3)+(centered.T/u)@centered
+            def keep(e,u):
+                M=matrix(u)
+                out.append((float(e@M@e/D2),index,-1,e.copy(),u.copy(),float(D2)))
+            # Each saved ray and positive weight is an admissible finite witness,
+            # irrespective of convergence of the search for additional witnesses.
+            guesses=list(np.eye(3))
+            if np.linalg.norm(w)>1.e-14:guesses.append(w/np.linalg.norm(w))
+            for e in guesses:
+                for _ in range(6):
+                    remain=(sk-(d@e)**2)/sk
+                    weights=np.sqrt(sk*np.maximum(remain,1.e-5));weights/=weights.sum()
+                    eigen,rays=eigh(matrix(weights))
+                    new=rays[:,-1];new=new if new@e>=0 else -new
+                    if np.linalg.norm(new-e)<2.e-8:break
+                    e=new
+                keep(new,weights)
+        out.sort(key=lambda row:-row[0])
+        return out,skipped
+
+    def prepare(self,j):
+        if len(self.witnesses)!=j:raise RuntimeError('path phases must be installed in real time order')
+        out,bad=self.calculate(self.x[0],self.x[j])
+        # Preserve distinct node sequences and distinct single-edge or whole-path rows.
+        selected=[];seen=set()
+        for row in out:
+            key=(row[1],row[2])
+            if key in seen:continue
+            selected.append(row);seen.add(key)
+            if len(selected)>=12:break
+        self.witnesses.append(selected)
+        summary=dict(missing_long_or_zero_edge_chains=bad,valid_route_witnesses=len(out))
+        if selected:
+            p,i,k,e,weights,size=selected[0]
+            summary.update(max_normalized_squared_excess=float(p),material_route=self.xy[self.chains[i]].tolist(),
+                           edge=k,axis=e.tolist(),edge_weights=None if weights is None else weights.tolist())
+        if j==1 and selected:
+            m=self.b[0].shape[1]
+            d0=.1*np.sin(np.arange(3*m).reshape(m,3)+.21)
+            dt=.1*np.cos(np.arange(3*m).reshape(m,3)+.31)
+            _,g0,gt=self.values(j)
+            exact=np.asarray(g0)@d0.ravel()+np.asarray(gt)@dt.ravel()
+            error=np.inf
+            for h in (2.e-7,1.e-7,5.e-8,2.e-8):
+                vp,_,_=self.values(j,h*d0,h*dt);vm,_,_=self.values(j,-h*d0,-h*dt)
+                if len(vp)!=len(exact) or len(vm)!=len(exact):continue
+                fd=(np.asarray(vp)-np.asarray(vm))/(2*h)
+                error=min(error,float(np.max(abs(fd-exact)/(1+abs(exact)))))
+            summary['independent_finite_difference_error']=error
+            if not np.isfinite(error) or error>2.e-4:
+                raise ArithmeticError(('moving two-end route derivative',error))
+        self.phases.append(summary)
+
+    def plane_cost(self,j,rays):
+        """Eliminate all free transverse vertex coordinates for each actual route."""
+        result=np.full(len(rays),-np.inf)
+        for ids in self.chains:
+            d0=np.diff(self.x[0][ids],axis=0);d=np.diff(self.x[j][ids],axis=0)
+            a=np.linalg.norm(d0,axis=1)/(2*self.r)
+            if np.min(a)<=1.e-10 or np.max(a)>=1.-1.e-9:continue
+            budget=self.k2*(2*self.r*np.arcsin(a))**2
+            fixed=d@rays.T
+            edge=np.max(fixed**2/budget[:,None]-1.,axis=0)
+            w=d.sum(axis=0);rad=np.sqrt(np.maximum(0.,budget[:,None]-fixed**2)).sum(axis=0)
+            close=(w@w-(rays@w)**2-rad**2)/np.sqrt(budget).sum()**2
+            result=np.maximum(result,np.where(edge>0,edge,np.maximum(edge,close)))
+        return result
+
+    def values(self,j,c0=None,ct=None):
+        points0=self.x[0] if c0 is None else self.x[0]+self.b[0]@c0
+        pointst=self.x[j] if ct is None else self.x[j]+self.b[j]@ct
+        values=[];g0=[];gt=[]
+        for old,i,k,e,weight,size in self.witnesses[j]:
+            ids=self.chains[i]
+            if k>=0:ids=ids[k:k+2]
+            d0=np.diff(points0[ids],axis=0);d=np.diff(pointst[ids],axis=0)
+            a=np.linalg.norm(d0,axis=1)/(2*self.r)
+            if np.max(a)>=1. or np.min(a)<=0.:
+                if c0 is not None:continue
+                raise ValueError('short-chord margin lost at its stored base')
+            length=2*self.r*np.arcsin(a)
+            inv=np.ones(1) if k>=0 else 1./weight
+            p=d@e
+            penalty=float((p*p-self.k2*length**2)@inv)
+            late=2*inv[:,None]*p[:,None]*e
+            if k<0:
+                w=d.sum(axis=0);transverse=w-(w@e)*e
+                penalty+=transverse@transverse;late=late+2*transverse
+            initial=(-2*self.k2*length*inv/(2*self.r*a*np.sqrt(1.-a*a)))[:,None]*d0
+            values.append(penalty/size)
+            if c0 is None:
+                g0.append((np.diff(self.b[0][ids],axis=0).T@initial/size).reshape(-1))
+                gt.append((np.diff(self.b[j][ids],axis=0).T@late/size).reshape(-1))
+        return values,g0,gt
+
+
+def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False,route_source=None):
     """Solve in finite translations on the selected physical spatial subspaces.
 
     Both protected waist collars stay fixed. When the initial ball is released,
@@ -310,8 +453,32 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                                     metric='pullback of the changed initial position')
     def samples(t,xy):
         return np.concatenate([common(parent,float(t),a[:,0],a[:,1])[0] for a in np.array_split(xy,max(1,int(np.ceil(len(xy)/280))))])
+    paths=None
+    if route_source is not None:
+        paths=ProjectedMaterialPaths(route_source,samples,polar,field,times,r)
+        for j in range(len(times)):paths.prepare(j)
+        report['registered_short_chord_paths_conditional_on_initial_reach']={'target_radius':float(r),'phases':paths.phases}
+        checkpoint(report)
     data=[samples(t,material) for t in times]
     init=data[0];T0=init[:,1:3];iv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
+    if paths is not None and len(selected)>1:
+        oldaxes=np.asarray(selected[1]);oldaxes=oldaxes if len(oldaxes)==len(times) else np.vstack((oldaxes[0],oldaxes))
+        h=(np.arange(94)+.5)/94;az=2.399963229728653*np.arange(94)
+        grid=np.vstack((np.eye(3),np.c_[np.sqrt(1-h*h)*np.cos(az),np.sqrt(1-h*h)*np.sin(az),h]))
+        selected=list(selected);newaxes=[oldaxes[0]];axis_info=[]
+        for j in range(1,len(times)):
+            rays=np.vstack((oldaxes[j],grid))
+            E=iv0@data[j][:,1:3]
+            g=np.max(np.sum((E@rays.T)**2,axis=1),axis=0)-1.-1.e-6
+            p=paths.plane_cost(j,rays)
+            score=np.maximum(g,p)
+            a=int(np.argmin(score));newaxes.append(rays[a])
+            axis_info.append(dict(time=float(times[j]),axis=rays[a].tolist(),projection_gram_excess=float(g[a]),
+                                  protected_route_excess=float(p[a]) if np.isfinite(p[a]) else None,
+                                  original_cost=float(score[0]),selected_cost=float(score[a])))
+        selected[1]=newaxes
+        report['plane_axis_selected_against_true_chains_and_pointwise_unchanged_height']=axis_info
+        checkpoint(report)
     def clearance(z,z0):
         T=z[:,1:3];T0=z0[:,1:3];iv=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)));u=iv@T
         gram=float(abs(np.linalg.eigvalsh(u@u.swapaxes(1,2))-1.).max())
@@ -337,7 +504,8 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         for a,b in zip(normals,normals[1:]):
             if min(sum(exact(v)**2 for v in row) for row in (a,b))<Fraction(3,4) or sum(exact(v)*exact(w) for v,w in zip(a,b)) < Fraction(-1,4):
                 raise ArithmeticError('an interpolated literal free axis may vanish')
-        groups=3 if plane==2 else 2
+        use_paths=bool(plane==2 and paths is not None and any(paths.witnesses[1:]))
+        groups=4 if use_paths else 3 if plane==2 else 2
         rows=[[] for _ in range(groups)];vals=[[] for _ in range(groups)]
         scal0=field.scalar_columns(init)
         proj0=spatial_projection(normals[0],plane)
@@ -379,16 +547,22 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                 loss,loads=physical_contact_rows(z,scal,P,hull,r)
                 rows[2].append(hstack([u*loads for u in w[first:]],format='csr'))
                 vals[2].extend(loss)
+            if use_paths and j>0:
+                score,early,late=paths.values(j)
+                if score:
+                    local=csr_matrix(late);blocks=[u*local for u in w[first:]]
+                    if move_initial:blocks[0]=blocks[0]+csr_matrix(early)
+                    rows[3].append(hstack(blocks,format='csr'));vals[3].extend(score)
         total=(len(knots)-first)*3*m;constraints=[];rhs=[]
         for typ,group in enumerate(rows):
             mat=vstack(group,format='csr');slack=np.zeros((mat.shape[0],groups));slack[:,typ]=-1.
             constraints.append(hstack((mat,csr_matrix(mat.shape),csr_matrix(slack))))
-            rhs.extend((float(typ!=0)-np.asarray(vals[typ])).tolist())
+            rhs.extend((float(typ in (1,2))-np.asarray(vals[typ])).tolist())
         I=speye(total);Z=csr_matrix((total,groups))
         constraints.extend((hstack((I,-I,Z)),hstack((-I,-I,Z))));rhs.extend([0.]*(2*total))
         bounds=[(-.03,.03)]*total
         if move_initial:bounds[3*field.m:3*m]=[(0.,0.)]*(3*(m-field.m))
-        sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),[1.,1.4,1.5][:groups]],A_ub=vstack(constraints).tocsr(),
+        sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),[1.,1.4,1.5,.4][:groups]],A_ub=vstack(constraints).tocsr(),
                     b_ub=rhs,bounds=bounds+[(0.,.03)]*total+[(0.,None)]*groups,method='highs')
         if not sol.success:return normals,None,dict(unresolved=sol.message)
         C=np.zeros((len(knots),m,3));C[first:]=sol.x[:total].reshape(len(knots)-first,m,3)
@@ -455,6 +629,18 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             peak=np.max(prices,axis=0);old=baseline.max(axis=0)
             row['trials'].append(dict(factor=scale,independent_gram_focus_cap_chords=peak.tolist(),
                                       new_cylinder= cylinder,parent_cylinder=parent_cylinder))
+            path_ok=True
+            if plane==2 and paths is not None:
+                fresh=[];parent_peak=[]
+                c0=axis_controls(times,scale*C,normals,0.,plane)
+                for j,tcheck in enumerate(times[1:],1):
+                    ct=axis_controls(times,scale*C,normals,tcheck,plane)
+                    val,_,_=paths.values(j,c0,ct);fresh.extend(val)
+                    parent_peak.extend(q[0] for q in paths.witnesses[j])
+                if fresh:
+                    path_ok=max(fresh)<=max(0.,max(parent_peak))+1.e-6
+                    row['trials'][-1]['selected_actual_path_excess']=[float(max(fresh)),float(max(parent_peak))]
+                    row['trials'][-1]['path_improved_or_equal_to_tolerance']=bool(path_ok)
             if peak[0]<old[0]-1.e-7 and peak[1]<=old[1]+1.e-5 and peak[2]<=old[2]+1.e-5 and cylinder<=parent_cylinder+1.e-5:
                 row['accepted_real_factor']=scale
                 row['new_world_requires_continuous_spatial_and_temporal_geometry']=True
@@ -750,7 +936,7 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         report['new_free_initial_worlds']=info;save()
     # The third physical update allows both complementary subspaces at once.
     axes.append(np.repeat([[0.,0.,1.]],len(times),axis=0))
-    info=complete_axis_worlds(body,field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True)
+    info=complete_axis_worlds(body,field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True,auxiliary)
     report['new_free_initial_worlds']=info;save()
     data=np.load(next(auxiliary.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
     eligible=[]
