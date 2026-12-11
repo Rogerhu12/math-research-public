@@ -94,7 +94,15 @@
     0.003771,
     0.014028,
     0.790587,
-    0.289845
+    0.289845,
+    0.873854,
+    0.899,
+    0.939185,
+    0.005571,
+    0.63709,
+    0.959,
+    0.841,
+    0.982
   ],
   "xs": [
     0,
@@ -126,16 +134,20 @@
     1.4909977928687799,
     0.20107233245442754,
     1.1685164277651916,
-    1.2517374252112787
+    1.2517374252112787,
+    1.49833,
+    0.011533
   ],
   "schedule": [
     {
-      "steps": 23,
-      "angles": 65,
+      "steps": 24,
+      "angles": 61,
       "shift": 0.451,
       "times": [
         0,
+        0.25,
         0.5,
+        0.75,
         1
       ],
       "off": [
@@ -146,30 +158,36 @@
         0.743,
         0.928
       ],
-      "bend": 67,
-      "price": 150,
-      "focus": 0.967,
-      "stay": 0.125,
+      "bend": 88,
+      "price": 235,
+      "focus": 0.964,
+      "stay": 0.096,
       "slabs": 16,
-      "mu": 0.00047,
-      "energy_price": 95,
+      "mu": 0.000125,
+      "energy_price": 180,
       "energy_goal": 1.0000003,
-      "traces": 4,
-      "angular_quadrature": 20,
+      "traces": 5,
+      "angular_quadrature": 21,
       "degree": 8,
-      "radial_price": 420,
-      "moment_price": 360,
-      "radial_quadrature": 6
+      "radial_price": 235,
+      "moment_price": 196,
+      "radial_quadrature": 6,
+      "time_price": 2.3,
+      "refine": 1
     },
     {
-      "steps": 35,
-      "angles": 89,
+      "steps": 37,
+      "angles": 79,
       "shift": 0.216,
       "times": [
         0,
+        0.125,
         0.25,
+        0.375,
         0.5,
+        0.625,
         0.75,
+        0.875,
         1
       ],
       "off": [
@@ -182,28 +200,30 @@
         0.869,
         0.979
       ],
-      "bend": 89,
-      "price": 180,
-      "focus": 0.974,
-      "stay": 0.059,
+      "bend": 125,
+      "price": 235,
+      "focus": 0.964,
+      "stay": 0.061,
       "slabs": 32,
-      "mu": 0.00025,
-      "energy_price": 175,
+      "mu": 0.000125,
+      "energy_price": 390,
       "energy_goal": 1.0000003,
-      "traces": 6,
-      "angular_quadrature": 29,
+      "traces": 7,
+      "angular_quadrature": 23,
       "degree": 10,
-      "radial_price": 1100,
-      "moment_price": 950,
-      "radial_quadrature": 7
+      "radial_price": 420,
+      "moment_price": 310,
+      "radial_quadrature": 6,
+      "time_price": 2.7,
+      "refine": 2
     }
   ],
   "sources": [
     {
-      "id": 16511561271,
-      "zip": "84aba2922232d9d1659dc6234b5c056426c917853c936d9e8540c3fd7f60190b",
-      "sha": "cb181fdbc256684d95324a20c2e9984d65e8ba83592267f595ae0db048af2dd8",
-      "input": "annulus/energy-support-0.npz"
+      "id": 16512592330,
+      "zip": "65635198bd9f87bb32b3b83f753d5a8fba2eb9d42b1e773df78795195b906723",
+      "sha": "6dc24d245aa282062f3f2c1caf43944ebbaa8b57975bbcbdd531eb4841ecd61d",
+      "input": "annulus/moment-support-1.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -249,7 +269,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Evaluate area moments in the actual interior harmonic coordinates. Use the zero-trace adjoints for all disk polynomials, including the differentiated map and area. Jointly vary the three physical supports through all four corrected integrals. Check the Re z^2 flux test on two integration rules and report the separate common-marked and radial-component results. Quadrature estimates are not certificates.",
+  "continuation": "Continue the physical support after 58 accepted moment steps. Refine the radial extension cells independently of the physical support. Penalize the variance of the three actual corrected shapes, including the full implicit correction derivative, and reprice both principal curvatures at the missed time nodes. Increase the energy price relative to area moments.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -301,9 +321,10 @@
   "test_traces": 7,
   "shoulder": 8,
   "fine_order": 8,
-  "fine_panels": 39,
-  "repeat_order": 11,
-  "repeat_panels": 51,
+  "fine_panels": 34,
+  "repeat_order": 9,
+  "repeat_panels": 39,
   "test_degree": 12,
-  "reporting": "The input and output checks use the sample key to distinguish the integration rules from the log event name."
+  "reporting": "The input and output checks use the sample key to distinguish the integration rules from the log event name.",
+  "repeat_refine": 3
 }
