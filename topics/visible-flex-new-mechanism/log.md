@@ -684,3 +684,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A [全时.92法球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md) 同1672区间双向球全过，半径.92，翼面和回带最小支撑余量分别>.00002249、.00007476（舍入扣量前）。尚缺盖相关的点对。
 - A [实双盖联络](notes/2026-12-11-intrinsic-transport-on-the-entire-pair-of-signed-lids-with-a-literal-sweep.md) 独网谱.057875/.056467，焦.999864/.997721，北流仍负；相对共同度量不达标。
 - A [真盘面积塌缩](notes/2026-12-11-area-collapse-of-a-free-full-disk-on-the-twenty-one-unit-roll-despite-a-small-absolute-mean-square.md) 五相整盘绝对RMS降至.02737，独网谱3.514、焦>16万；必须控制小特征值并改变物理延拓。
+
+- A 在 .github/workflows/ 增加 principal-stretches-of-the-whole-opposite-disk.yml，用于在五相盖上以谱对数与两个主曲率变化控制局部塌缩。
