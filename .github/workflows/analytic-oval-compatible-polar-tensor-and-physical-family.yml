@@ -45,11 +45,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16529095488/zip" > parent.zip
-          echo 'b4cb994ee84d2cb7bb3e13380d08599182081b86420fbd426d3f329c14c3ee08  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16538900846/zip" > parent.zip
+          echo 'd5d5fc3b8d2a2450b55821f9d74cc62d07f5176d7da97b5eb5af6fc0be731619  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'compatible-pole-1.npz' > 'annulus/compatible-pole-1.npz'
-          echo 'd87eaa6c6b8718541cbb0fbcd8ff226079a03bb7b358b09fc2abdfda9486ab6b  annulus/compatible-pole-1.npz' | sha256sum -c -
+          unzip -p parent.zip 'frozen-log-metric.npz' > 'annulus/frozen-log-metric.npz'
+          echo 'fb1f84412d268e195fbb7889ef9cfa751b602123860b6f422f86a2b17d3c72f3  annulus/frozen-log-metric.npz' | sha256sum -c -
       - name: Change the comparison pole jet and solve the real cubic physical fields with its exact determinant
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py' 'topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
