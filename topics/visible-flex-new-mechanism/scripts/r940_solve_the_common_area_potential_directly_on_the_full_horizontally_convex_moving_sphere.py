@@ -3,7 +3,7 @@ from pathlib import Path
 import numpy as np
 from scipy import sparse as sp
 from scipy.integrate import simpson,cumulative_simpson
-import sys,json,hashlib,inspect,textwrap
+import sys,json,hashlib,inspect,textwrap,re
 from math import comb
 import r940_horizontally_convex_sections_with_the_exact_same_moving_oval_waist_and_one_intrinsic_chart as s
 import r940_an_area_potential_and_one_common_profile_solve_the_full_closed_physical_oval_without_longitude_unknowns as p
@@ -110,9 +110,8 @@ class Patch(p.Patch):
 def install_patch():
     z=textwrap.dedent(inspect.getsource(p.Patch.evaluate))
     z=z.replace('if not 0.25<F<3.4:','if not 0.2<F<5.:')
-    old='dW1=(-4*cfg["start_K"]*F*cap.parent.piece(v,2,1)\n                  -2*cap.parent.piece(1-v,1,1))/F-W1/F-W2*v'
-    assert old in z
-    z=z.replace(old,"dW1=self.profile_A(F,v,1)/F-W1/F-W2*v")
+    z,n=re.subn(r'dW1=\(-4\*cfg\["start_K"\]\*F\*cap\.parent\.piece\(v,2,1\)\s*-2\*cap\.parent\.piece\(1-v,1,1\)\)/F-W1/F-W2\*v',"dW1=self.profile_A(F,v,1)/F-W1/F-W2*v",z)
+    assert n==1
     old='dW0=-4*cfg["start_K"]*F*cap.parent.piece(v,2)+2*cap.parent.piece(1-v,1)-W1*v'
     assert old in z
     z=z.replace(old,"dW0=self.profile_A(F,v,0)-W1*v")
