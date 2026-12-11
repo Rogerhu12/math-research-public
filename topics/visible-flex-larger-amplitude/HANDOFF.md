@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 4563cdb2afbc49cc8c8675cfea280157fcb5de46
+Latest README comparison: 8384c3f4d31f057f7b9e7732d38e69045a3d7579
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c9f249d7af4b5cdd2e26f0c5fb1b0ff10b18ce3f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: 4563cdb2afbc49cc8c8675cfea280157fcb5de46
 [R1802](results/R1802-two-radial-integrals-from-the-pole-to-the-material-rim.md) A double radial integral turns a height determinant residual into a full metric error bound on a graph cap. At y=2 the two numerical balance angles give sampled half-time maxima 13.1–23.4 ppm after reconstructing positions. The true end Gram checks are below 1.7e-12.
 
 [R1767](results/R1767-two-ended-collocation-through-the-balanced-elliptic-annulus.md) collocates Gauss-constrained tensors through the elliptic annulus to the physical cut at $y=2$ and records the complete independent Cartesian errors and outer frames.
+
+[R1769](results/R1769-two-rigid-annuli-force-incompatible-lengths-through-any-exterior-passage.md) excludes any exact or metric-tolerant closure with the two rigid annuli of R1765 in their stated radius range. Five initial chords force a path below 2.314 whose final length exceeds 2.315 by projection and winding.

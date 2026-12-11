@@ -366,3 +366,5 @@
 - [R1802](results/R1802-two-radial-integrals-from-the-pole-to-the-material-rim.md) A double radial integral turns a height determinant residual into a full metric error bound on a graph cap. At y=2 the two numerical balance angles give sampled half-time maxima 13.1–23.4 ppm after reconstructing positions. The true end Gram checks are below 1.7e-12.
 
 - [R1767](results/R1767-two-ended-collocation-through-the-balanced-elliptic-annulus.md) collocates Gauss-constrained tensors through the elliptic annulus to the physical cut at $y=2$ and records the complete independent Cartesian errors and outer frames.
+
+- [R1769](results/R1769-two-rigid-annuli-force-incompatible-lengths-through-any-exterior-passage.md) excludes any exact or metric-tolerant closure with the two rigid annuli of R1765 in their stated radius range. Five initial chords force a path below 2.314 whose final length exceeds 2.315 by projection and winding.
