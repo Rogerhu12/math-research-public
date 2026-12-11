@@ -133,3 +133,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.663.** [A single inert norm circle and a finite Gaussian table on all primitive norm-square quaternion neighbors](results/R57-663.md). 原截面在研究p扭点单个范数圆之和的最小赋值精确检出原首位。两行各有一张跨p固定的有限高斯系数表，覆盖所有范数p²本原四元数邻点，原检验是表在阶p方向的完整一次矩。
 
 - **R57.664.** [Exact signs, the three-valued inert 137 table and its derivative on norm-prime points](results/R57-664.md). 原137检验用固定模548的0、±1表。每条提升纤维正负等量，全表每种符号出现14p(p+1)/69+O(p)次。完整一次矩是范数p的四平方点上有限着色插值的加权导数，无须模p²提升。
+
+- **R57.665.** [Sublinear rational lifts on both original rows and a Frobenius set of nonzero lifts for 137](results/R57-665.md). 原137及219在范数p的四平方点上都有固定同余着色。用球谐模形式及逐行消去，完整原检验的有理提升为O(p^(1−δ))。存在正密度惰性素数集使137提升在2的赋值恒为2。反设将强制这些非零提升的既约分母至少为常数乘p^δ。
