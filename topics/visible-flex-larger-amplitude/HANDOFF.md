@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f6d2eb1c1f722872de3e2c55d5b272b0eb7dd85f
+Latest README comparison: aea7fac64bf14a91e96dfc50451c2afbb315f186
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -55,3 +55,5 @@ Latest README comparison: f6d2eb1c1f722872de3e2c55d5b272b0eb7dd85f
 [R2065](results/R2065-two-active-faces-at-every-high-corner-with-a-negative-connection.md) A uniform spherical sector survives at each of eight moving high vertices. Two actuated faces with common first form retain all but an arbitrarily small part of its curvature integral and connect by true negative collars and a common strip.
 
 [R2069](results/R2069-a-spherical-edge-prevents-reversal-of-the-neighboring-cylinder-even-in-the-limit.md) The long end's cylinder and its adjoining spherical edge prevent the opposite marked arm even at distortion tending to one. A normal-area estimate on one small square handles arbitrary intermediate times and every other terminal filling.
+
+[R1920](results/R1920-a-complete-position-shoulder-with-certified-curvature-and-inward-normal-support.md) bounds curvature by 2.720 over the entire explicit shoulder and proves positive weighted support on its .331 inward offset and both complete polar disks.
