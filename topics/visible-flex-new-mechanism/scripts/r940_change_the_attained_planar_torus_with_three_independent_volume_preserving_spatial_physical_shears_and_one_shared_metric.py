@@ -154,11 +154,12 @@ def solve(d,continuation=None):
     for k in range(1,len(cf)):S['trials'][keys[k]].update(sides=scores[k].tolist(),all_spectral_sites=k in live)
     save()
     gt=np.unique(np.r_[d.geoT,(np.arange(151)+.375)/151]);gc=np.zeros((len(cf),3))
+    contact_price=getattr(three,'finite_contact_price',d.area.contact_price)
     for j,t in enumerate(gt):
         F,s=jet(t,d.gb)
         for k in list(live):
             Y=F if k==0 else three.jets(F,axes,ico(t,cf[k],kn))
-            gc[k]=np.maximum(gc[k],d.area.contact_price(s*Y,rr[k]))
+            gc[k]=np.maximum(gc[k],contact_price(s*Y,rr[k]))
             if k and max(gc[k])>=1:live.remove(k)
     S['independent_geometry']=[len(gt),len(d.gb.x),gc[0].tolist()];save()
     for k in range(1,len(cf)):S['trials'][keys[k]].update(geometry=gc[k].tolist(),all_geometry=k in live)

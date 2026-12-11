@@ -161,3 +161,47 @@ def geometry(F,scale,rad,axes):
 def frames(frame):
     nums,den=frame
     return [(np.roll(nums,-i,axis=0),den) for i in range(3)]
+
+def signed_contact_peak(X,n,r,tree,gap,sign):
+    """Maximize the ordered finite chord quotient by moving its tangent-ball centers."""
+    who=np.arange(len(X))
+    def evaluate(alpha):
+        idx=tree.query(X+(sign*r/alpha)*n,k=2)[1]
+        other=np.where(idx[:,0]!=who,idx[:,0],idx[:,1])
+        d=X[other]-X
+        den=np.einsum('pi,pi->p',d,d);nom=sign*2*r*np.einsum('pi,pi->p',d,n)
+        ratio=nom/den;j=int(np.argmax(ratio))
+        roof=alpha+np.maximum(nom-alpha*den,0)/gap
+        return float(ratio[j]),float(roof.max()),(j,int(other[j]))
+    low,_,pair=evaluate(1.)
+    if low>0:
+        for _ in range(24):
+            value,upper,exposed=evaluate(low)
+            nex=max(value,low)
+            if value>low:pair=exposed
+            if upper-nex<=2e-11*max(1.,abs(nex)):
+                return nex,max(nex,upper),pair
+            if nex==low:break
+            low=nex
+    # This also covers a sign with no positive initial chord or a numerical tie.
+    low=-np.inf
+    for start in range(0,len(X),96):
+        ids=who[start:start+96];d=X[None]-X[ids,None]
+        den=np.einsum('pqj,pqj->pq',d,d);den[np.arange(len(ids)),ids]=1
+        a=sign*2*r*np.einsum('pj,pqj->pq',n[ids],d)/den
+        a[np.arange(len(ids)),ids]=-np.inf
+        i,j=np.unravel_index(np.argmax(a),a.shape)
+        if a[i,j]>low:low=float(a[i,j]);pair=int(ids[i]),int(j)
+    return low,low,pair
+
+def finite_contact_price(F,r):
+    from scipy.spatial import cKDTree
+    X=F[:,0];T=F[:,1:3];N=np.cross(T[:,0],T[:,1])
+    N/=np.linalg.norm(N,axis=1)[:,None];tree=cKDTree(X)
+    gap=tree.query(X,k=2)[0][:,1]**2
+    if np.any(gap==0):return np.full(3,np.inf)
+    W=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+    B=(F[:,[3,4,4,5]]@N[:,:,None])[...,0].reshape(-1,2,2)
+    k=r*np.linalg.eigvalsh(W@B@W.swapaxes(1,2))
+    signed=[signed_contact_peak(X,N,r,tree,gap,sg)[1] for sg in (-1,1)]
+    return np.r_[np.max(abs(k)),signed]
