@@ -66,6 +66,17 @@ def main():
                     x[0]=X[0];o.warm=[None]*len(o.times);o.evaluate(x)
             local=o.physical(x,0)[0];gn.derivative_audit(o.f.obj[0],local)
         p.log("CARTESIAN_CURL_START",stage=j,actual=o.evaluate(x,info=True),unknowns=len(x),sites=o.N)
+        def checkpoint(z,iteration,cost,mu):
+            target=out/"cartesian-curl-live.npz";temp=out/"cartesian-curl-live.tmp"
+            with temp.open("wb") as handle:
+                np.savez_compressed(handle,X=z,seed=seed,B=integral.B,axes=np.array(integral.axes),
+                    cartesian_implicit=True,quad=np.array([12,16]),nodes=cfg["nodes"],
+                    stage=j,iteration=iteration,cost=cost,mu=mu)
+            temp.replace(target)
+            p.log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,
+                sha=hashlib.sha256(target.read_bytes()).hexdigest())
+        o.checkpoint=checkpoint
+        checkpoint(x,0,float(o.evaluate(x)[0]),cfg["mu"])
         x=c.clock.solve(o,x)
         file=out/f"cartesian-curl-{j}.npz"
         np.savez_compressed(file,X=x,seed=seed,B=integral.B,axes=np.array(integral.axes),
