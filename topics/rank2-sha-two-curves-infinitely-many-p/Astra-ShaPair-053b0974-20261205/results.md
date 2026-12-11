@@ -493,3 +493,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.615.** [A divided trace on all compatible CM kernels and individual propagation at norm five](results/R57-615.md). 对每个大惰性p，原首位T(d,p+1)/p延拓到所有相容分母，迹的额外项精确为反圆分费马商乘原值和固定单位。所有本原整轨和有乘积式。两条范数五核的八个非零点逐点保留两类素数全部中心深度的赋值。
 
 - **R57.616.** [Simultaneous zero avoidance and exact averaging over the original rational reductions](results/R57-616.md). 在9619的二次域解两条原迹方程，证明两截面在全部有理点上只在二挠处为零，且在正密度惰性素数的全部有理约化点上同时如此。固定双变量核把原T/p写成这些非零纤维上的整和，同一固定大小的任一合格乘法陪集也保留原读数。
+
+- **R57.617.** [Complete prime-field readings on arbitrarily disjoint sets of simple poles](results/R57-617.md). 137行取三个高斯整数，范数差等于p。每个指定斜率都可按整矩阵同余构造，完整两核留数和只依赖斜率四次方。平均恰等于原T/p，所有可能贡献的挠点可同时避开任意指定有限组奇素因子，可反复选取两两不交的支撑。
