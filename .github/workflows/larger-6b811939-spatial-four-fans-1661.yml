@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=d58b89d66421a9cd2fcc4838a51937b2974ab166
+          baseline=9966035cf82efb52e7edc30d0eab50cf94b6590d
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,206 +29,381 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Evaluate the actual area and curvature reserve for a variable central closure
+      - name: Verify the full changing-radius tower by integer interval enclosures
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Widened central tower sizing, phase area and local normal form diagnostics.
+          // Native fixed-point whole-geometry interval verification.
           #include <fstream>
           #include <cstdlib>
           int main(){
-          std::ofstream("tower_probe.py") << R"ASTRA_PY("""Dimension and curvature reconnaissance for a widened central rounded tower."""
-          import json
-          from pathlib import Path
-          import numpy as np
-          from scipy.optimize import brentq
+          std::ofstream("tower_certificate.cpp") << R"ASTRA_PY(// Whole-phase interval proof for a radius-changing shoulder and central tower.
+          #include <algorithm>
+          #include <array>
+          #include <cassert>
+          #include <cmath>
+          #include <cstdint>
+          #include <cstdlib>
+          #include <fstream>
+          #include <iostream>
+          #include <iomanip>
+          #include <limits>
+          #include <map>
+          #include <stdexcept>
+          #include <string>
+          #include <vector>
           
-          def data(q,d=6.855,w=1.015,ext=.003):
-              h=np.sqrt(1-q*q);c=1/np.sqrt(1+q*q)
-              S=.5*np.arccos(-q*q)+.0001
-              E=q*c*S+w+ext;t=h/(1+q)
-              a=d/2-c*S
-              A=a+q*E;B=a-q*E
-              C=h*E;V=E/c
-              area=8*A*B+16*a*E+8*(A*np.arccos(q)+B*(np.pi-np.arccos(q))+(2*S-.0002)*V)+4*np.pi
-              D0=2+max(2*np.sqrt(A*A+B*B),np.sqrt(2*(A+B)**2+4*C*C))
-              volume=8*C*(a*a-q*q*E*E/3)+8*A*B+16*a*E+4*(A*np.arccos(q)+B*(np.pi-np.arccos(q))+(2*S-.0002)*V)+4*np.pi/3
-              return dict(q=q,t=t,A=A,B=B,C=C,E=E,area=area,volume=volume,D=D0,
-                          shift=2*q*q*c*S,Yr=B+h+2*q*q*c*S,Xr=B+2*q*(w+ext))
-          
-          def height_area(r1,r2,l,theta):
-              zeta=np.sin(theta)
-              width=l+(r1+r2)*zeta
-              return 4*np.pi*((l*r1+width*r2)*(theta-zeta)+(r1*r1-r2*r2)*(.5*(1-np.cos(theta))**2))
-          def radius(r1,r2,l,cost):
-              if cost<=0:return [l,0.]
-              maxarea=height_area(r1,r2,l,np.pi/2)
-              if cost>=maxarea:return [l+r1+r2,(cost-maxarea)/(4*np.pi*(l+r1))]
-              angle=brentq(lambda u:height_area(r1,r2,l,u)-cost,0,np.pi/2)
-              return [l+(r1+r2)*np.sin(angle),0.]
-          
-          def trial(k,U,goal,pars):
-              q,t,A,B,C=k["q"],k["t"],k["A"],k["B"],k["C"]
-              xmax=A-.003
-              x0=xmax-2.25*t*U
-              x1=x0+.50*t*U
-              # x in x0+xlen*p, u/U=1-p^2/8 in [0,1], then linearly to zero
-              i1=.5*t*U*(1.-1/12+1/320)
-              i2=2*t*U*(7./8)**3/3
-              dint=2*(x0+i1+i2)*U*U
-              decrease=4*dint*(2*t-np.arccos(q))
-              # Extra surface area from slopes in x by sqrt(1+r^2)<=1+r^2/2.
-              Dmax=np.sqrt(1+t*t)-1
-              if U>0 and t>0:
-                  x,w=np.polynomial.legendre.leggauss(16);x=.5+.5*x;w=.5*w
-                  ang=x*np.arccos(q)
-                  d2=np.dot(w,(t*np.sin(ang)+np.cos(ang)-1)**2)*np.arccos(q)
-                  u1=U*(1-x*x/8);u2=U*7/8*(1-x)
-                  J=2*(.5*t*U*np.dot(w,(1+u1*u1)*(u1*x/t)**2)+
-                       1.75*t*U*np.dot(w,(1+u2*u2)*(u2/t)**2))
-                  extra=2*J*d2
-              else:extra=0.
-              support=(1+q)*k["E"]- (A*U-t*U*U)/(1+np.sqrt(1+t*t)) -t*U*U/(2*(1+np.sqrt(1+t*t))**2)
-              need=goal-k["area"]+decrease
-              r,l=radius(*pars,need)
-              return dict(rho=1+U*U,start_y=B-t*U*U,panel_remaining=k["shift"]-U*U*q*t,
-                          xmin=x0,area_dec=decrease,area_plus=extra,base_hi=k["area"]-decrease+extra,
-                          support=support,req_r=r,req_l=l,margin=(x0 if U else B)-r,angle_x=x1)
-          
-          def check_shape(r1,r2,l,rho):
-              # Outward radial slope p and independently signed positive y slope b.
-              # Maximal upper and lower simple-form defects at inner/outer arcs.
-              ang=np.linspace(0,np.pi/2,201)[:,None];s=np.sin(ang);c=np.cos(ang)
-              u=np.linspace(0,1,141)[None,:]
-              out={}
-              for name,r0,R,sgn in [('inner',l,r1,1),('outer',l+r1+r2,r2,-1)]:
-                  r=r0+sgn*R*s
-                  m=np.maximum(0,r*u/rho)
-                  v=np.sqrt(1-u*u)
-                  b=m/np.sqrt(1-m*m)
-                  w=np.sqrt(1+2*s*c*u*b+(b*c)**2)
-                  # use normalizing matrix diag(c,1) on the forms, then divide by w.
-                  g11=1+2*s*c*u*b+c*c*b*b*u*u
-                  g12=(s+c*b*u)*b*v
-                  g22=1+(b*v)**2
-                  d=c*(1+b*b)**1.5/rho
-                  ii11=(-sgn/R-d*c*c*u*u)/w
-                  ii12=-d*c*u*v/w
-                  ii22=(-s/r-d*v*v)/w
-                  gg=g11*g22-g12*g12
-                  ga=(ii11*ii22-ii12*ii12)/gg
-                  me=(ii11*g22+ii22*g11-2*ii12*g12)/(2*gg)
-                  root=np.sqrt(np.maximum(0,me*me-ga))
-                  out[name]=[float(np.min(me-root)),float(np.max(me+root))]
-              return out
-          
-          
-          def shape_true(k,U,r1,r2,l,sw):
-              t=k['t'];b0=k['B']-U*U*t
-              rho=1+U*U
-              h=np.sqrt(1-k['q']**2)
-              vals=[]
-              for region in [1,-1]:
-                  s=np.linspace(0,1,71)[:,None]*sw
-                  c=np.sqrt(np.maximum(0,1-s*s))
-                  u=np.linspace(0,1,71)[None,:]
-                  v=np.sqrt(np.maximum(0,1-u*u))
-                  r=l+r1*s if region==1 else l+(r1+r2)*sw-r2*s
-                  R=r1 if region==1 else r2
-                  m=(r*u-b0)/rho
-                  active=(m>=0)&(m<=h)
-                  m=np.minimum(h,np.maximum(m,0))
-                  p=m/np.sqrt(1-m*m)
-                  w=np.sqrt(1+2*s*c*u*p+(p*c)**2)
-                  g11=1+2*s*c*u*p+c*c*p*p*u*u
-                  g12=(s+c*p*u)*p*v
-                  g22=1+(p*v)**2
-                  d=c*(1+p*p)**1.5/rho*active
-                  ii11=(-region/R-d*c*c*u*u)/w
-                  ii12=-d*c*u*v/w
-                  ii22=(-s/r-d*v*v)/w
-                  gg=g11*g22-g12*g12
-                  ga=(ii11*ii22-ii12*ii12)/gg
-                  me=(ii11*g22+ii22*g11-2*ii12*g12)/(2*gg)
-                  root=np.sqrt(np.maximum(0,me*me-ga))
-                  vals.extend((float(np.min(me-root)),float(np.max(me+root))))
-              return vals
-          
-          def planned(grid):
-              l=.004
-              out=[]
-              for qa,qb in [(.58,.62),(.61,.64),(.64,.67),(.66,.69),(.675,.70)]:
-                  stages=[]
-                  for k in grid:
-                      q=k["q"];t=k['t']
-                      f=min(1.,max(0.,(q-qa)/(qb-qa)))
-                      if t>0:U=np.sqrt(min(3.2,max(0.,k["shift"]/max(1.e-8,q*t)-.022)))*f
-                      else:U=np.sqrt(3.2)
-                      r1=1.005+.36*min(1.,max(0.,(q-qa+.065)/.065))
-                      r2=1.005+.029*min(1.,max(0.,(q-qa+.065)/.065))
-                      x=trial(k,U,0,(r1,r2,l))
-                      stages.append(dict(U=U,r1=r1,r2=r2,k=k,x=x))
-                  goal=max(st["x"]["base_hi"] for st in stages)+.12
-                  for st in stages:
-                      U,r1,r2,k=st["U"],st["r1"],st["r2"],st["k"]
-                      x=trial(k,U,goal,(r1,r2,l))
-                      sw=min(1.,(x['req_r']-l)/(r1+r2))
-                      curv=shape_true(k,U,r1,r2,l,sw)
-                      st.update(goal=goal,x=x,curv=curv,excess=max(abs(a) for a in curv))
-                  def worst(f):return min(stages,key=f)
-                  def pr(st):
-                      x,k=st["x"],st["k"]
-                      return [round(v,6) for v in [k["q"],st["U"],x["req_r"],x["req_l"],
-                             x["margin"],x["start_y"],x["panel_remaining"],x["support"],st["excess"]]]
-                  print("CENTRAL_RAMP",qa,qb,goal,"foot",pr(worst(lambda v:v["x"]["margin"])),
-                        "curv",pr(worst(lambda v:-v['excess'])),
-                        "support",pr(worst(lambda v:v["x"]["support"])),
-                        "init",pr(stages[280]),"end",pr(stages[-1]),flush=True)
-                  if qa==.64:
-                      for i in range(248,313,2):
-                          print("CENTRAL_PASS",*pr(stages[i]),flush=True)
-                  out.append(stages)
-              return out
-          
-          def main():
-              r1,r2,l=1.34,1.055,.009
-              grid=[data(q) for q in np.linspace(0,1,401)]
-              print("CENTRAL_BRACKET",json.dumps([grid[0],max(grid,key=lambda v:v["area"]),grid[280],grid[-1]]),flush=True)
-              goal=max(x["area"] for x in grid)+.15
-              ramps=planned(grid)
-              raw=[]
-              for i,k in enumerate(grid):
-                  n1=trial(k,0.,goal,(1.005,1.005,l))
-                  n2=trial(k,np.sqrt(3.2),goal,(r1,r2,l))
-                  raw.append(dict(phase=k,flat=n1,wide=n2))
-                  if i%20==0 or 260<=i<=320 and i%4==0:
-                      print("CENTRAL_TEST",*(round(z,5) for z in [
-                          k['q'],k['area'],n1['margin'],n2['margin'],n2['req_r'],n2['req_l'],n2['start_y'],
-                          n2['panel_remaining'],n2['support'],n2['area_dec'],n2["area_plus"]]),flush=True)
-              probes=[]
-              for R in [3.4,3.7,3.9,4.0,4.1,4.2]:
-                  for r in [1.32,1.34,1.36,1.37]:
-                      p=check_shape(r,2.395-r,.009,R)
-                      print("CENTRAL_CURV",R,r,*(round(x,7) for x in p['inner']+p['outer']),flush=True)
-                      probes.append(dict(R=R,r=r,extrema=p))
-              Path("tower_probe.json").write_text(json.dumps(dict(goal=goal,rows=raw,curv=probes,ramps=ramps),allow_nan=False)+"\n")
-          if __name__=="__main__":main()
+          using i64=long long;
+          using i128=__int128_t;
+          constexpr i64 scale=100000000000LL;
+          i64 chk(i128 x) {
+           if(x<-(i128(1)<<60)||x>(i128(1)<<60))throw std::overflow_error("bound");
+           return static_cast<i64>(x);
+          }
+          i64 dlo(i128 x,i64 y) {
+           if(y<=0)throw std::runtime_error("division");
+           return chk(x/y-(x%y<0));
+          }
+          i64 dhi(i128 x,i64 y){return -dlo(-x,y);}
+          i64 rootfloor(i128 x) {
+           if(x<0)throw std::runtime_error("square root");
+           i64 r=static_cast<i64>(std::sqrt(static_cast<long double>(x)));
+           while(i128(r)*r>x)--r;
+           while(i128(r+1)*(r+1)<=x)++r;
+           return r;
+          }
+          struct I {
+           i64 l,h;
+           I():l(0),h(0){}
+           I(int k):l(chk(i128(k)*scale)),h(l){}
+           static I raw(i64 l,i64 h) {
+            if(l>h)throw std::runtime_error("empty");
+            I a;a.l=chk(l);a.h=chk(h);return a;
+           }
+          };
+          I f(i64 n,i64 d=1000){return I::raw(dlo(i128(n)*scale,d),dhi(i128(n)*scale,d));}
+          I point(i64 h){return I::raw(h,h);}
+          I lo(I x){return point(x.l);}
+          I hi(I x){return point(x.h);}
+          I rng(I a,I b){return I::raw(a.l,b.h);}
+          I operator+(I a,I b){return I::raw(a.l+b.l,a.h+b.h);}
+          I operator-(I a){return I::raw(-a.h,-a.l);}
+          I operator-(I a,I b){return a+(-b);}
+          I operator*(I a,I b){
+           i128 w[]={i128(a.l)*b.l,i128(a.h)*b.l,i128(a.l)*b.h,i128(a.h)*b.h};
+           return I::raw(dlo(*std::min_element(w,w+4),scale),dhi(*std::max_element(w,w+4),scale));
+          }
+          I operator/(I a,I b){
+           if(b.l<=0)throw std::runtime_error("denominator");
+           return I::raw(dlo(i128(a.l)*scale,a.l<0?b.l:b.h),dhi(i128(a.h)*scale,a.h<0?b.h:b.l));
+          }
+          I sq(I a){
+           i128 x=i128(a.l)*a.l,y=i128(a.h)*a.h;
+           return I::raw(a.l<=0&&a.h>=0?0:dlo(std::min(x,y),scale),dhi(std::max(x,y),scale));
+          }
+          I powi(I a,int k){
+           if(k==0)return I(1);
+           return (k&1)?a*powi(a,k-1):sq(powi(a,k/2));
+          }
+          I mx(I a,I b){return I::raw(std::max(a.l,b.l),std::max(a.h,b.h));}
+          I mn(I a,I b){return I::raw(std::min(a.l,b.l),std::min(a.h,b.h));}
+          I unit(I a){return mx(0,mn(1,a));}
+          I root(I a){return I::raw(rootfloor(i128(scale)*a.l),rootfloor(i128(scale)*a.h)+1);}
+          std::ostream& operator<<(std::ostream& o,I a){return o<<"["<<a.l<<","<<a.h<<"]";}
+          const I pi=I::raw(314159265358LL,314159265359LL);
+          I cosine(I a) {
+           // Alternating Taylor through degree 22 with next term.
+           I t=1,v=1,z=sq(a);
+           for(int j=1;j<=11;++j){t=-t*z/((2*j)*(2*j-1));v=v+t;}
+           return v+rng(0,(-t*z)/(24*23));
+          }
+          std::map<i64,I> cmemo;
+          I cp(i64 p){
+           if(p<0||p>scale)throw std::runtime_error("angle domain");
+           if(p==scale)return I(0);
+           if(p==0)return pi/2;
+           auto it=cmemo.find(p);
+           if(it!=cmemo.end())return it->second;
+           i64 a=0,b=160000000000LL;
+           for(int i=0;i<38&&b-a>1;++i){
+            i64 m=(a+b)/2;
+            I v=cosine(point(m));
+            if(v.l>p)a=m;
+            else if(v.h<p)b=m;
+            else{
+             i64 n=100000;if(m<n+1)break;
+             if(cosine(point(m-n)).l>p&&cosine(point(m+n)).h<p){a=m-n;b=m+n;}
+             break;
+            }
+           }
+           return cmemo[p]=I::raw(a,b);
+          }
+          I ac(I x){return rng(cp(x.h),cp(x.l));}
+          I asinpos(I x){return pi/2-ac(unit(x));}
+          I sqr1(I x){return root(unit(1-sq(x)));}
+          I domain(i64 i,i64 n){return rng(f(i,n),f(i+1,n));}
+          std::string tostr(i64 x){return std::to_string(x);}
+          i64 midpoint(I x){return (x.l+x.h)/2;}
+          std::array<I,2> split(I x){i64 p=midpoint(x);return {I::raw(x.l,p),I::raw(p,x.h)};}
+          struct Rule {
+           I d=f(6855),w=f(1015),ext=f(3),p=f(4),inner=f(1365),outer=f(1034);
+           I qa=f(640),qb=f(670),qc=f(575),xgap=f(3),tg=f(206400),maxU2=f(3200);
+           I rhoedge=f(22);
+          };
+          Rule rule;
+          constexpr int NBOX=2048;
+          struct Body {
+           I q,h,t,c,theta,S,a,E,A,B,C,V,U,rho,y0,x0,ri,ro,plate,D,area,vol,mean,area_lo,area_hi;
+          };
+          Body geometry(I q) {
+           Body g;
+           I h=sqr1(q),c=1/root(1+sq(q)),theta=ac(q),S=(pi-ac(sq(q)))/2+f(1,10000),t=h/(1+q);
+           I a=rule.d/2-c*S,E=q*c*S+rule.w+rule.ext;
+           I A=a+q*E,B=a-q*E,C=h*E,V=E/c;
+           I area0=8*A*B+16*a*E,M=4*(A*theta+B*(pi-theta)+2*(S-f(1,10000))*V);
+           I vol0=8*C*(sq(a)-sq(q*E)/3);
+           I area=area0+2*M+4*pi,vol=vol0+area0+M+4*pi/3;
+           I D=2+mx(2*root(sq(A)+sq(B)),root(2*sq(A+B)+4*sq(C)));
+           I f0=unit((q-rule.qa)/(rule.qb-rule.qa)),U2(0);
+           if(f0.h>0){
+             I umax;
+             if(t.l==0){umax=rule.maxU2;if((2*q*c*S-t*(umax+rule.rhoedge)).l<0)throw std::runtime_error("end");}
+             else umax=mn(rule.maxU2,mx(0,2*q*c*S/t-rule.rhoedge));
+             U2=umax*sq(f0);
+           }
+           I U=U2.h==0?I(0):root(U2),rho=1+U2;
+           I y0=B-t*U2,x0=A-rule.xgap-f(2250)*t*U;
+           I p0=unit((q-rule.qc)/(rule.qa-rule.qc));
+           I ri=f(1005)+(rule.inner-f(1005))*p0,ro=f(1005)+(rule.outer-f(1005))*p0;
+           I plate=2*sq(q)*c*S-q*t*U2;
+           // Area of the convex body before the controlled corner rounding.
+           I e=f(4,10000);
+           I areaBounds=area0+2*M*rng(1-e,1+e)+4*pi*sq(rng(1-e,1+e));
+           // Integrated radii loss and a quadratic upper and lower bound on the transverse area.
+           I Iu=2*U2*(x0+t*U*((1-f(1,12)+f(1,320))/2+2*powi(f(7,8),3)/3));
+           I baseDrop=4*Iu*mx(0,2*t-theta);
+           // Store the product t times the derivative integral to stay regular at the end.
+           I I2=f(1,3)-f(1,20)+f(1,448);
+           I I4=f(1,3)-f(1,10)+f(3,224)-f(1,1152)+f(1,45056);
+           I Jt=2*powi(U,3)*((I2+U2*I4)/2+2*(powi(f(7,8),3)/3+U2*powi(f(7,8),5)/5));
+           I J;
+           if(t.l>f(70).l)J=mx(0,((3+sq(t))*theta/2-3*t)/t);
+           else J=rng(0,powi(t,4)/2);
+           I slope=2*Jt*J;
+           I slopeLo=2*slope/(1+root(1+U2*sq(t)/4));
+           I low=areaBounds-baseDrop+slopeLo,up=areaBounds-baseDrop+slope;
+           g={q,h,t,c,theta,S,a,E,A,B,C,V,U,rho,y0,x0,ri,ro,plate,D,area,vol,M,lo(low),hi(up)};
+           return g;
+          }
+          I extra(I ri,I ro,I s){
+           I rad=rule.p+(ri+ro)*s,theta=asinpos(s);
+           return 4*pi*((rule.p*ri+rad*ro)*(theta-s)+(sq(ri)-sq(ro))*sq(1-sqr1(s))/2);
+          }
+          struct Window {
+           Body g;
+           I smax,R,shaft,H,demand,support,maxRadius;
+          };
+          Window possible(Body g) {
+           I need=mx(0,rule.tg+f(10)-g.area_lo);
+           I ri=g.ri,ro=g.ro,full=extra(ri,ro,1);
+           i64 l=0,r=scale;
+           I shaft=mx(0,need-full)/(4*pi*(rule.p+ri));
+           if(full.l>=need.h)for(int j=0;j<20;++j){
+              i64 m=(l+r)/2;
+              if(extra(ri,ro,point(m)).l>=need.h)r=m;else l=m;
+           }
+           I smax=point(r),R=rule.p+(ri+ro)*smax;
+           I H=(ri+ro)*(1-sqr1(smax))+shaft;
+           I maxRad=root(sq(R)+sq(g.C+f(1001)+H));
+           I L=1/(1+root(1+sq(g.t)));
+           I support=(1+g.q)*g.E-L*(g.U*(g.A-g.t*g.U)-g.B+g.C*g.t)-sq(L*g.U)*g.t/2;
+           return {g,smax,R,shaft,H,need,support,maxRad};
+          }
+          struct Summary {
+           std::map<std::string,i64> minima;
+           std::map<std::string,I> places;
+           i64 boxes=0,shapes=0;
+           int dumped=0;
+           void check(std::string tag,I value,I q){
+               auto it=minima.find(tag);
+               if(it==minima.end()||it->second>value.l){minima[tag]=value.l;places[tag]=q;}
+           }
+           void publish(){
+             std::cout<<"BOUND_COUNTS "<<boxes<<" "<<shapes<<"\n";
+             for(auto kv:minima)std::cout<<"BOUND "<<kv.first<<" "<<kv.second<<" "<<places[kv.first]<<"\n";
+           }
+          };
+          std::map<std::string,I> checks(const Window& w){
+           auto b=w.g;I q=b.q;
+           std::map<std::string,I> z;
+           z["area"]=rule.tg-b.area_hi-f(5);
+           z["radius_x"]=b.x0-w.R-f(1);
+           z["clearance"]=b.y0-rule.p-f(2);
+           z["cap_length"]=b.B+b.h+2*sq(q)*b.c*b.S-w.R-f(1);
+           z["anchor"]=b.B-b.C*b.t;
+           z["box"]=b.A-rule.xgap-f(2440);
+           if(b.U.h>0){
+            z["support"]=w.support;
+            z["angular_gain"]=b.y0+b.rho-w.R;
+            z["base_age"]=b.A-2*b.t*b.U;
+            z["bolt"]=b.q-f(500);
+            z["plate"]=b.plate-f(1,10000);
+            z["ramp"]=mx(q*b.E-1,b.rho*b.C/root(1+sq(b.C))-w.R+b.y0);
+           }else{
+            z["radius_y"]=b.B-w.R-f(4);
+           }
+           // Independent full-volume enclosure at every candidate.
+           I V0=b.vol,del=f(1,1000)*b.area;
+           I decrease=4*mx(0,b.t-b.theta/2)*(sq(b.rho)-1)*2*b.A;
+           I s=w.smax,c=sqr1(s),theta=asinpos(s),ri=b.ri,ro=b.ro,p=rule.p,R=w.R;
+           I gain=2*pi*((ri*sq(p)+ro*sq(R))*(1-c)+(sq(ri)*p-sq(ro)*R)*(theta-s*c)+
+                       (powi(ri,3)+powi(ro,3))*(f(2,3)-c+powi(c,3)/3)+sq(p+ri)*w.shaft);
+           z["volume"]=V0-del-decrease;
+           z["volume_upper"]=300-(V0+del+gain);
+           z["area_gate"]=I(250)-rule.tg;
+           z["peak"]=f(4500)-w.H;
+           if(q.l<=f(700).l&&q.h>=f(700).h){
+            z["init_peak"]=I(2)-w.H;
+            z["init_D"]=f(9970)-b.D;
+            z["init_cap"]=f(4760)-w.maxRadius;
+            z["init_pair"]=f(9960)-w.maxRadius-root(sq(b.A)+sq(b.B)+sq(b.C))-f(1002);
+           }
+           return z;
+          }
+          bool good(std::map<std::string,I> z){
+           for(auto v:z)if(v.second.l<=0)return false;
+           return true;
+          }
+          std::vector<Window> windows;
+          void geometryCheck(I q,int depth,Summary& stats){
+           Window w=possible(geometry(q));
+           auto z=checks(w);
+           if(!good(z)&&depth>0){
+            for(I x:split(q))geometryCheck(x,depth-1,stats);
+            return;
+           }
+           stats.boxes++;
+           for(auto v:z)stats.check(v.first,v.second,q);
+           windows.push_back(w);
+          }
+          const I curvature=f(1002);
+          struct Shape {
+           I ri,ro,rho,y0,h,sw;
+          };
+          struct Scell {I s,u,r;};
+          I determinantBound(const Shape& b,const Scell& p,bool crown) {
+           I s=mn(b.sw,p.s),c=sqr1(s);
+           I u=p.u,v2=unit(1-sq(u));
+           I rr=rule.p+b.ri*s;
+           if(!crown)rr=rr+(b.ri+b.ro)*mx(0,b.sw-s)*p.r;
+           I m0=(rr*u-b.y0)/b.rho;
+           if(m0.h<0)return I(1);
+           I m=mx(0,mn(m0,b.h));
+           I sigma=m/sqr1(m);
+           I W=root(1+2*s*c*u*sigma+sq(c*sigma));
+           I T=curvature*W,Y=T*s*sigma;
+           I Ccoef=m0.l>b.h.h?I(0):c*powi(root(1+sq(sigma)),3)/b.rho;
+           I J=unit(1-sq(s*u)),cU=c*u;
+           if(crown){
+            I a=1/b.ri,B=T-a,X=T*sq(sigma)-Ccoef;
+            I det=sq(B)+B*(2*Y*cU+X*J)-sq(Y)*v2;
+            // The direction orthogonal to (c*u,v) has value B>0.
+            return det;
+           }
+           I a=1/b.ro;
+           I L=mn(1/b.ri,s/rr);
+           // Upper bound using the positive radial part alone and the angular subtraction.
+           I bp=T-a,dp=T+lo(L);
+           // Use zero as the lower bound for s/r on arbitrary boxes.
+           dp=T;
+           I Xp=T*sq(sigma);
+           I positive=bp*dp+dp*(2*Y*cU+Xp*sq(cU))+bp*Xp*v2-sq(Y)*v2;
+           // Lower signed bound with angular contribution.
+           I bn=T+a,dn=T-L,Xn=T*sq(sigma)-Ccoef;
+           I negative=bn*dn+dn*(2*Y*cU+Xn*sq(cU))+bn*Xn*v2-sq(Y)*v2;
+           return mn(positive,negative);
+          }
+          Shape bundle(const Window& w){
+           auto a=w.g;
+           return {a.ri,a.ro,a.rho,a.y0+rng(0,f(3,10000)),a.h,w.smax};
+          }
+          Shape merge(Shape a,Shape b){
+           auto h=[](I x,I y){return rng(mn(x,y),mx(x,y));};
+           return {h(a.ri,b.ri),h(a.ro,b.ro),h(a.rho,b.rho),h(a.y0,b.y0),h(a.h,b.h),h(a.sw,b.sw)};
+          }
+          void proveShape(int i,int j,const Scell& p,bool crown,int depth,Summary& stats){
+           if(stats.dumped>=25)return;
+           stats.shapes++;
+           Shape b=bundle(windows[i]);
+           for(int k=i+1;k<j;++k)b=merge(b,bundle(windows[k]));
+           if(p.s.l>b.sw.h)return;
+           I d=determinantBound(b,p,crown);
+           if(d.l>0||depth==0){
+              I q=rng(windows[i].g.q,windows[j-1].g.q);
+              stats.check(crown?"crown":"foot",d,q);
+              if(d.l<=0&&stats.dumped++<20)std::cout<<"BOUND_UNRESOLVED "<<crown<<" "<<q<<" "<<p.s<<" "<<p.u<<" "<<p.r<<" "<<d<<"\n";
+              return;
+           }
+           std::array<i64,4> lengths={{p.s.h-p.s.l,p.u.h-p.u.l,crown?0:(p.r.h-p.r.l)/2,
+                          j==i+1?0:std::max({(b.rho.h-b.rho.l)/3,b.y0.h-b.y0.l,b.sw.h-b.sw.l})}};
+           int z=std::max_element(lengths.begin(),lengths.end())-lengths.begin();
+           if(z==3){
+             proveShape(i,(i+j)/2,p,crown,depth-1,stats);proveShape((i+j)/2,j,p,crown,depth-1,stats);
+           }else{
+             for(I x:split(z==0?p.s:(z==1?p.u:p.r))){
+              Scell next=p;
+              if(z==0)next.s=x;if(z==1)next.u=x;if(z==2)next.r=x;
+              proveShape(i,j,next,crown,depth-1,stats);
+             }
+           }
+          }
+          int main(){
+           std::cout.setf(std::ios::unitbuf);
+           Summary proof;
+           std::cout<<"BOUND_INTEGER_SCALE "<<scale<<"\n";
+           for(int i=0;i<NBOX;++i)geometryCheck(domain(i,NBOX),5,proof);
+           proof.publish();
+           for(I q:{I(0),f(700),I(1)}){
+             Body g=geometry(q);auto w=possible(g);
+             std::cout<<"BOUND_POINT "<<q<<" "<<g.D<<" "<<g.area<<" "<<g.vol<<" "<<g.mean<<" "<<g.area_lo<<" "<<g.area_hi<<" "<<w.R<<" "<<w.shaft<<" "<<w.maxRadius<<"\n";
+           }
+           int n=int(windows.size());
+           for(int i=0;i<n;){
+             if(windows[i].g.U.h<=0){++i;continue;}
+             int j=std::min(n,i+8);
+             for(bool crown:{false,true}){
+              Scell cell={rng(0,1),rng(0,1),rng(0,1)};
+              proveShape(i,j,cell,crown,28,proof);
+             }
+             i=j;
+           }
+           proof.publish();
+           std::ofstream of("tower_certificate.json");
+           of<<"{\"denominator\":"<<scale<<",\"windows\":"<<proof.boxes<<",\"boxes\":"<<proof.shapes<<",\"bounds\":{";
+           bool first=true;bool all=true;
+           for(auto kv:proof.minima){
+            if(!first)of<<",";first=false;
+            of<<"\""<<kv.first<<"\":["<<kv.second<<","<<proof.places[kv.first]<<"]";
+            if(kv.second<=0)all=false;
+           }
+           of<<"},\"verified\":"<<(all?"true":"false")<<"}\n";
+           std::cout<<"BOUND_OK "<<all<<"\n";
+          }
           )ASTRA_PY";
-          return std::system("python3 -u tower_probe.py")?1:0;
+          return std::system("g++ -std=c++17 -O3 -Wall -Wextra -o proof tower_certificate.cpp && ./proof")?1:0;
           }
           ASTRA_LITERAL
-          python3 -m pip install --disable-pip-version-check --quiet numpy==1.26.4 scipy==1.14.1
           g++ -std=c++17 -O3 -o four four.cpp
           ./four | tee four.txt
-          sha256sum four.cpp four.txt
+          sha256sum four.cpp four.txt tower_certificate.cpp tower_certificate.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-tower-probe-110
+          name: spatial-tower-intervals-111
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
-            ${{ runner.temp }}/*.py
-            ${{ runner.temp }}/tower_probe.json
+            ${{ runner.temp }}/tower_certificate.cpp
+            ${{ runner.temp }}/tower_certificate.json
