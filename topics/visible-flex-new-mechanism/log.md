@@ -266,3 +266,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-horizontal-curl-and-relative-norm.yml、analytic-oval-cartesian-curl-and-panel-integrals.yml，用于从各自保存的实际末形改解势范数与角可积性，并保留全几何检查。
 
 - A [真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 原型真谱.03537、焦1.039未达标，实际混合系数差因子2已更正；保留全部内场并投影真实Hessian后续算。
+
+- A [两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) Hess支.2778及范数.0374、Gauss支Hess103，焦均未达；从Hess真实末场改解curl及相对范数，积分改分区精算。
