@@ -173,3 +173,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.683.** [The four divisors survive independently under all the rational transfers](results/R57-683.md). 在高斯有理轴的轨道上用各处分枝函数构造全部传递的特征函数，配对给两行对角元及四个独立除子。任意复支撑也不能给出固定传递恒等式，并控制了有限轨道段上的分母。
 
 - **R57.684.** [Moving rational functions in the full finite transfer problem](results/R57-684.md). 若原对数行由完整传递的像相加得到，即使再允许L/4处任意误差，输入零极点数按各指标的因数和加权仍至少为常数乘log L。加计高斯有理提升高度后，除相对上密度O(δ)外至少达到L^δ。
+
+- **R57.685.** [Unconditional power lower bound with moving support, without a height restriction](results/R57-685.md). 在所有局部树上构造稀疏的整特征函数，沿对角稳定群求和保持全部传递和原除子配对。控制不同提升的碰撞，去掉R684的高度条件。任意移动输入零极点按因数和加权至少为常数乘L^(1/8)，固定指标时为L^(1/6)。
