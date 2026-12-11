@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2026（Simultaneous Gram comparison at factorial weights and the original inert derivatives）**。取同一权 n=J!，付清原 Gram 在全部充分大惯素数 p≤J−1 的共同高阶整除及任意中间进位。真投影 (n+1)X_n/n 在每个固定惯位收敛至该处已校准的原有号导数，在复位趋零；若原坏素数余有限，则同一非零系数的惯素数分子对数至少为 (1+o(1))log(J!)。[完整证明](results/R2026-simultaneous-integral-gram-comparison-at-factorial-weights-and-all-original-inert-derivatives.md)。
+
 - **R2025（The original Selmer group at every finite exponent inside the complete primary group of rank-zero reflection trace kernels）**。在相反的充分高秩零层，联合迹核的整个通常主部对偶严格等于同一个有限自由 Zp 格 Y_− 模 p^r；固定算子 Z 的核就是原曲线真正的 Sel_{p^r}。两端都用原本地有限线，故无局部标尺损失，并可由 Z 的 Smith 型逐次恢复原 Sha 的全部有限初等因子和可除余秩。[完整证明](results/R2025-the-original-selmer-group-at-every-finite-exponent-inside-the-complete-primary-group-of-rank-zero-reflection-trace-kernels.md)。
 
 - **R2024（Recovering every finite level of the original Tate–Shafarevich group from joint primitive trace kernels of Mordell–Weil rank one over their order）**。对任意 r 个充分高的真秩一层，构造定义于 Q 的联合迹核 U_D，证明 #Sha(U_D)[p∞]=p^{2rλ_H}·#M_fin^Q[p^r]^2，同时 # (Sha(U_D)[p∞]/Z)=p^{2i_r}·#Sha(C)[p^r]。i_r 是原点处通常 Selmer 局部像的余指标且对 r 有界；给出原通常群每个 p^r 层的准确秩一合包读数。[完整证明](results/R2024-recovering-every-finite-level-of-the-original-tate-shafarevich-group-from-joint-primitive-trace-kernels-over-the-reflection-fields.md)。
