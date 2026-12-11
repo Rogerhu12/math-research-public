@@ -281,3 +281,5 @@
 - [R2191](results/R2191-affine-changes-of-both-images-cannot-repair-the-fourth-level-convex-hull.md) At 5/256 every fixed-label fourth-level convex choice has error greater than .446658 ppb after arbitrary independent affine changes of both images. A free common metric still leaves more than .223328 ppb.
 
 - [R2170](results/R2170-an-unconstrained-waist-marker-on-the-same-four-physical-sections.md) Releasing the waist coordinate changes the held spectral maxima by less than 4.2e-14 in all eight fits at four clocks and two resolutions.
+
+- [R2183](results/R2183-affine-initial-forms-on-seven-fifth-level-material-sections.md) The held seven-section fifth-level peak changes from 1.570326 to 1.568879 ppb with a fitted common affine initial form. Exact rational lower bounds here apply to the binary tangent readings.
