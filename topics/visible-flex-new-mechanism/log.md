@@ -420,3 +420,5 @@
 - 2026-12-11 11:33:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。 已在原直接坐标workflow接八腰系数重新求解，另接自由共同面积、总H和镜长。
 
 - 2026-12-11 11:49:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[共享有符号极曲率](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步到K=−.114077，17时谱.028123、焦1.023513。实腰附近与末端焦峰插结点，保留全部旧物理二喷。 原极喷计算流程载入实物末件，八系数腰线去掉错误的单次反号并加物参差分。
+
+- [真正质量根全时两个Steiner矩的可逆性](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#both-steiner-moments-admit-a-single-real-inverse-on-the-entire-proved-gauss-mass-curve)。90372箱全有E>77.15391983与U>.10493120；平行面粗正则判据余1540箱。实际Gauss切边插值误差.06110大于错分面积误差3.513e−6。
