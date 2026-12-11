@@ -1,0 +1,62 @@
+name: Release the true position of the attained Hu polar plate under the whole-sphere diameter budget
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-free-inclination-and-position-of-attained-two-lobe-hu-plate.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_phases:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 7cb21ddade72afcdf54029cd0e3ec37f095636f5
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_open_the_actual_tilt_and_center_of_the_attained_nested_hu_plates_with_a_certified_whole_cap_diameter_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_entire_outward_hu_caps_and_their_registered_phase_motion_by_radial_and_angular_cells.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_attained_arclength_hu_world_in_a_nested_radial_and_angular_space_with_physical_curvature_and_signed_mark_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_two_lobe_hu_world_after_exact_circumference_registration_of_every_material_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the two actual physical archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p data/parent data/radial results
+          gh api repos/${{ github.repository }}/actions/artifacts/16518336447/zip > states.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16505992803/zip > radial.zip
+          echo 'baf3b1fb1134665ee759aa11f2cfe7b7f28ce3aaed6ae2db269273e7ff116ebe  states.zip' | sha256sum -c -
+          echo '05532c5bcd5525a120a2d8a2706f442ea36fc6d664f0569af299a9716af9f924  radial.zip' | sha256sum -c -
+          python -m zipfile -e states.zip data/parent
+          python -m zipfile -e radial.zip data/radial
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 clarabel==0.11.1
+      - name: Change both signed material witnesses with the actual moving plate
+        run: |
+          cd topics/visible-flex-new-mechanism/scripts
+          python r940_open_the_actual_tilt_and_center_of_the_attained_nested_hu_plates_with_a_certified_whole_cap_diameter_budget.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_change_the_actual_two_lobe_hu_world_after_exact_circumference_registration_of_every_material_circle.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_continue_the_attained_arclength_hu_world_in_a_nested_radial_and_angular_space_with_physical_curvature_and_signed_mark_loads.py r940_bound_the_actual_entire_outward_hu_caps_and_their_registered_phase_motion_by_radial_and_angular_cells.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: complete-hu-cap-and-free-moving-polar-plate-${{ github.run_id }}
+          path: results
+          if-no-files-found: error
+          retention-days: 30
