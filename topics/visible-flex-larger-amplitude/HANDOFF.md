@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 0f7d1929fcec1b8e2a6a35c983faf5d4a99ce4ce
+Latest README comparison: 0d6a2d28a6956c5c02ec39d92bf5b54561b4db53
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: 0f7d1929fcec1b8e2a6a35c983faf5d4a99ce4ce
 [R1894](results/R1894-joint-frame-and-free-height-solve-with-physical-position-readback.md) couples the full shoulder frames to a free polar height. Both original jobs stalled after 14 and 22 accepted steps. Returns from the two saved states give actual finer shoulder mixed and angular errors .01032 and .03046 at time 1/8, versus .00558 and .00687 at half time.
 
 [R1923](results/R1923-three-two-jet-developments-on-the-long-crossing-saddle-sphere.md) Three complete physical words checked the yawed hard ports and both free shoulders. All failed the complete metric or initial curvature and tube requirements.
+
+[R1873](results/R1873-the-common-area-tower-has-an-intrinsic-length-distortion-above-fifteen-percent.md) bounds an actual marked path in the R1865 common-area sphere by 7.67 against the terminal chord 8.885, forcing a length ratio above 1.15 under every free registration. A separate short-interval estimate excludes ratios through 1.001 on a larger class of initial geodesics.
