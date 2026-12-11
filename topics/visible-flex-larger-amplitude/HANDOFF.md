@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 544792042f57410f41d7a238869c8b1820d4def8
+Latest README comparison: 0af26bc7c46fcfef5d0c1a5acbb9994559536ac6
 
 ### 当前真实闭族与缺口
 
@@ -59,3 +59,5 @@ Latest README comparison: 544792042f57410f41d7a238869c8b1820d4def8
 [R1904](results/R1904-opposite-marked-chord-changes-throughout-the-inner-shoulder.md) Opposite marked chords force distortion greater than 1.65 throughout the original inner shoulder, and exclude either endpoint placement of the nearest planar receiver at one ppm.
 
 [R2025](results/R2025-two-entire-negatively-curved-collars-across-the-moving-flat-and-turning-intervals.md) A two-sided characteristic problem with different corner values bridges both moving boundaries of each flat panel. Both true rims have complete C² fixed-metric collars on thick closed shapes, or retain the arms by cutting windows strictly in the permanently planar intervals.
+
+[R2029](results/R2029-reconnecting-all-eight-meridian-strips-through-the-two-complete-moving-collars.md) A symmetric hyperbolic continuation followed by a tangent ruled junction reconnects all eight true arm strips through the full negative-curvature collars while retaining both product caps, thickness and motion tests.
