@@ -30,9 +30,9 @@
 
 ## C exact jet extension
 
-[第五球全时真场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一初度量下的双网复价与真实柱圈)：初径<2.065，材幅余>.00252292，去标见证>.30944491。20,592个系数的半倍率场在两张独网取峰，完整谱差.616681717、焦1.053686973、普通足1.045500800。两次初龄改形未改善最大误差。真柱圈在暴露点4096边的碰撞超额夹在0与.000006400之间；接续使用同一半倍率场及守初凸包的关联极小盘。
+[第五球的三个真实关联盘物步](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一关联盘在第五球上的三个真实位置更新)：初径<2.065，材幅余>.00252292，去标见证>.30944491。独网选出的第一步与同网原场谱差同为.616681717，焦1.05699421→1.05265747，普通足1.05570190→1.05193811。全空间后继只在这件非零场上加整带；[真柱圈](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一初度量下的双网复价与真实柱圈)有接缝关联窗。
 
-[双坡Hu的双真圈全盖](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-two-genuine-rim-circles-and-a-necessary-radial-change)：2.70≤初径<2.702590。固定任一已验下帽、上帽自由时，全材幅<.810。双帽同时活动而外段固定时，实现所需材幅必须有材料点在某时的到原点距离改变>1/8。全初帽正定Gauss质量<.216462564；投影留在真边圈、精确共g时上帽z>.02932。[解析椭圆位移峰](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-required-change-in-normal-at-a-nontranslated-elliptic-peak)的末法投影须变号；此条件给实际双帽相对转动方向。
+[双坡Hu的两真圈](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-two-genuine-rim-circles-and-a-necessary-radial-change)：固定任一已验下帽时全材幅<.810，双帽同动需某点径变>1/8。初正定Gauss质量<.216462564，在真边圈投影条件下精确共g迫z>.02932。[近中心对称与真内球](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-centered-interior-ball-and-its-outward-rolling-centers)排除36姿态最佳标半径.234835；换宏标的624624个试位移仅19过真路，已试法向无同时通过。整片新形释放独立软帽抬升、水平盘图和竖尺度。
 
 ## D cap　Bour 环面的共同度量
 
