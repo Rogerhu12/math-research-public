@@ -326,3 +326,5 @@
 - [R1752](results/R1752-physical-gram-variation-and-a-corrected-two-ended-world-audit.md) A meridional rotation integral gives the actual position, Gram, curvature and two-end pose derivatives. Correct physical axial speed restores the frozen nonrigid calibration. Four direct world searches quantify the remaining metric error.
 
 - [R1753](results/R1753-two-exits-from-one-interior-point-exclude-any-closure-of-the-three-shortened-returns.md) excludes every closed extension of R1745 using two boundary crossings from a common interior point and a convex length test over the full radius interval. A [tangent search](notes/2026-12-11-r1753-tangent-directions.md) records the earlier fixed and moving probes.
+
+- [R1739](results/R1739-preserving-two-low-modes-while-changing-the-closed-reference.md) preserves both low modes under an even radial perturbation and selects four actual endpoint pairs passing the sampled material, curvature and elliptic-sign tests.

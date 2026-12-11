@@ -409,3 +409,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1752. Corrected the full physical waist-axis initialization on the original frozen fields and used actual world-frame variations to optimize the two-ended metric, curvature and pose.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1753. rules out every closure of R1745 using two paths to the exterior and convex bounds in the physical radius. Change the registration of the windows next.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1739. An exact two-mode potential transformation produces four sampled curvature-compatible macro endpoint pairs for the free rotation-field reconstruction.
