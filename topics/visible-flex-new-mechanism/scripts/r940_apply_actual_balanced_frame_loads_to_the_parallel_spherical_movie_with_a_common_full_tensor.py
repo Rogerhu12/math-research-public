@@ -5,6 +5,13 @@ import r940_price_an_arbitrary_static_tensor_on_the_registered_direct_spherical_
 core=four.core
 
 
+def physical_time_weights(t,count):
+    middle=4*t*(1-t)
+    if count==3:return np.array([1-t,t,middle])
+    if count!=5:raise ValueError('Expected three or five physical anchors')
+    return np.array([1-t,t,middle,middle*(2*t-1),middle*middle])
+
+
 def matrix(x):
     return np.array([[x[0],x[1]],[x[1],x[2]]])
 
@@ -83,11 +90,11 @@ class BalancedFrameLoads:
                 U[i,k//2]+=w0*x[i]+w1*(m[i]-(x[i]+y[i])/2)+w2*y[i]
                 if pm is None:continue
                 ds=w0*dd[i,0]+w1*dc[i]+w2*dd[i,1]
-                for h,wt in enumerate((1-t,t,4*t*(1-t))):G[i,k//2,sl[h]]+=wt*ds[:ns[h]]
+                blend=physical_time_weights(t,len(ns))
+                for h,wt in enumerate(blend):G[i,k//2,sl[h]]+=wt*ds[:ns[h]]
                 if t>0:
                     dm=ds[len(pm[it]):len(pm[it])+3*nm]
-                    G[i,k//2,sl[3]]+=t*dm
-                    G[i,k//2,sl[4]]+=4*t*(1-t)*dm
+                    for h,wt in enumerate(blend[1:]):G[i,k//2,sl[len(ns)+h]]+=wt*dm
         price=.5*np.log(U[:,0]/U[:,1])
         if pm is None:return price
         derivative=.5*(G[:,0]/U[:,0,None]-G[:,1]/U[:,1,None])
