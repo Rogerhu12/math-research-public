@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f65e434385a75d6dacc89f898b96035a8d18738e
+最近读过的提交：5f7e31e5b2c7d836c6a1b8f3e90d893fdfc74408
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1824：The entire finite flat division algebra and the exact two-variable order without a character projection
-
-普通素数幂的完整有限平坦除点代数无须预选角色，增广理想幂的余类阶恰由原二变量级数的有限窗口给出，含所有非本原层。[完整证明](results/R1824-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)。
-
 ### R1825：An equivalence on the entire first division scheme and sifting every other study factor
 
 在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。[完整证明](results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)。
@@ -39,3 +35,7 @@
 ### R1827：Two vanishing moments for every ring class character of order p without tame acyclicity
 
 对任意类数和所有与原水平互素的导子，正号剩余维数至少三迫使全部 p 阶环类角色的两枚原矩消失，去掉驯局部无同调限制。[完整证明](results/R1827-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)。
+
+### R1828：An intrinsic inert logarithm and the whole harmonic theta series for the original primary
+
+惰性辅助素数的权与起点无关。所有嵌入壳给完整环类导数，正号剩余维数至少三迫使整张权二分之七的调和 theta 消失。[完整证明](results/R1828-an-intrinsic-inert-logarithm-and-the-whole-harmonic-theta-series-for-the-original-primary.md)。
