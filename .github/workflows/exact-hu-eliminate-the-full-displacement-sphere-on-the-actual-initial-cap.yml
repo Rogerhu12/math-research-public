@@ -1,0 +1,49 @@
+name: Eliminate the full displacement sphere against all saved Hu rim distances
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-hu-eliminate-the-full-displacement-sphere-on-the-actual-initial-cap.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_phases:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 200
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: 15a92d86e7137dc19ea54129e8886b5e5939de75
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_full_sphere_of_terminal_displacement_directions_for_every_attained_initial_hu_cap_station.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the saved material stations and their paths to the exact fixed rim
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p data results
+          gh api repos/${{ github.repository }}/actions/artifacts/16539257359/zip > initial.zip
+          echo 'ba19cf4b0777a4ddc741632971bf0319fe29931f86041bff26dabe6b13f3b5b0  initial.zip' | sha256sum -c -
+          python -m zipfile -e initial.zip data
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6
+      - name: Test the complete displacement sphere with integer dyadic boxes
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_full_sphere_of_terminal_displacement_directions_for_every_attained_initial_hu_cap_station.py data results
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: dyadic-displacement-sphere-of-the-actual-hu-cap-${{ github.run_id }}
+          path: results
+          if-no-files-found: error
+          retention-days: 30
