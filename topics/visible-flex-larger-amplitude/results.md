@@ -53,3 +53,5 @@
 - [R2093](results/R2093-broad-exact-shoulders-with-two-curvature-signs-across-all-the-staggered-turns.md) One common metric on the actual broad shoulders adds over 43 units of nonzero Gaussian-curvature area. A fourth power in Fermi coordinates permits Cauchy continuation through every sign cut and any finite number of bands. The eight remaining sectors are open.
 
 - [R2097](results/R2097-signed-shoulders-with-two-simultaneous-moving-polar-caps.md) Six of eight simultaneous product-cap scans retain the signed arm windows at all 18001 sampled inclinations. Two rigorous boxes independently check the final R2089 interval.
+
+- [R2101](results/R2101-periodic-angular-splines-on-the-finite-closed-sphere.md) With the actual finite initial metric frozen, three terminal Cartesian spline spaces lower the test RMS to .07700 ppm while the peak stays near the seam at .82 ppm.

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3e4f81d8195875ef9fe0f6238e0b2dc003204fcf
+Latest README comparison: 59d62f9fa9e36a71f6bc6c1f6bbfab93c906f231
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -59,3 +59,5 @@ Latest README comparison: 3e4f81d8195875ef9fe0f6238e0b2dc003204fcf
 [R2093](results/R2093-broad-exact-shoulders-with-two-curvature-signs-across-all-the-staggered-turns.md) One common metric on the actual broad shoulders adds over 43 units of nonzero Gaussian-curvature area. A fourth power in Fermi coordinates permits Cauchy continuation through every sign cut and any finite number of bands. The eight remaining sectors are open.
 
 [R2097](results/R2097-signed-shoulders-with-two-simultaneous-moving-polar-caps.md) Six of eight simultaneous product-cap scans retain the signed arm windows at all 18001 sampled inclinations. Two rigorous boxes independently check the final R2089 interval.
+
+[R2101](results/R2101-periodic-angular-splines-on-the-finite-closed-sphere.md) With the actual finite initial metric frozen, three terminal Cartesian spline spaces lower the test RMS to .07700 ppm while the peak stays near the seam at .82 ppm.
