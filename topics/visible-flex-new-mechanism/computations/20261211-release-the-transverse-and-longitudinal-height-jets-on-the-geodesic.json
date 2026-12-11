@@ -1,0 +1,129 @@
+{
+  "deps": [
+    "topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_construct_a_spatial_tilted_single_waist_with_constant_geodesic_curvature_and_one_pole_passing_three_boundary_degrees.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_lift_the_two_positive_winding_mouth_and_its_reverse_side_to_separate_signed_physical_disks_with_a_common_first_ring.py",
+    "topics/visible-flex-new-mechanism/scripts/r940_jointly_move_both_poles_and_all_physical_caps_of_the_space_waist_using_cross_diameter_supports.py"
+  ],
+  "b": 0.65,
+  "start_K": 0.25,
+  "nodes": 8192,
+  "na": 19,
+  "scale": 1.42,
+  "knots": [
+    0,
+    0.009,
+    0.022,
+    0.04,
+    0.072,
+    0.117,
+    0.173,
+    0.245,
+    0.33,
+    0.426,
+    0.518,
+    0.606,
+    0.71,
+    0.805,
+    0.88,
+    0.94,
+    0.976,
+    1
+  ],
+  "pole": [
+    0.805,
+    1.05,
+    0.88
+  ],
+  "filter": 0.6,
+  "literal": 0.015,
+  "R": 0.215,
+  "cap_diam": 2.133,
+  "anchors": [],
+  "radius": 1.063,
+  "min_height": 0.427,
+  "flow": 0.022,
+  "side": 1,
+  "ys": [
+    0.0002,
+    0.0009,
+    0.9992,
+    0.32830000000000004,
+    0.42408
+  ],
+  "xs": [
+    0.125,
+    0.485,
+    0.902,
+    1.012,
+    1.997,
+    0.783203125,
+    1.4111328125
+  ],
+  "schedule": [
+    {
+      "angles": 48,
+      "off": [
+        0.138,
+        0.657
+      ],
+      "steps": 9,
+      "mu": 0.00031,
+      "metric": 1,
+      "excess": 1.9,
+      "limit": 0.091,
+      "bend": 1.2,
+      "outer": 4.3,
+      "star": 0.86,
+      "area": 1.9,
+      "focus": 0.968,
+      "min_area": 0.72,
+      "span_price": 7,
+      "contact": 26,
+      "waves": 9
+    },
+    {
+      "angles": 65,
+      "off": [
+        0.137,
+        0.392,
+        0.806
+      ],
+      "steps": 21,
+      "mu": 0.000066,
+      "metric": 1,
+      "excess": 3.8,
+      "limit": 0.044,
+      "bend": 2.15,
+      "outer": 6,
+      "star": 1.1,
+      "area": 1.92,
+      "focus": 0.971,
+      "min_area": 0.796,
+      "span_price": 9,
+      "contact": 48,
+      "waves": 10
+    }
+  ],
+  "sources": [
+    {
+      "id": 16482390190,
+      "zip": "1f46eccca9aecef0bc7f3bb64d2715188ec83ea6c5c7de264cea1c11325539af",
+      "sha": "b09e8c2a59895fca4ae53a0f5ad8191e3a299d4b5e7878ca3e4d06664c4259e2",
+      "input": "annulus/geodesic-lid-2.npz"
+    }
+  ],
+  "bounds": [
+    0.235,
+    0.53,
+    0.37,
+    3.8
+  ],
+  "rates": [
+    0.061,
+    0.081,
+    0.041,
+    0.61
+  ]
+}
