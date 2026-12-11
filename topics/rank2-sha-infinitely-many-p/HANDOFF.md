@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8828be348103c04a0b6c7c4439adeaf478bc82ef
+最近读过的提交：05c1d336dce29c0a9d6d845c1bf5975b0866a228
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2166：Actual torsor capitulation requires a full augmentation representation in Mordell–Weil
-
-若有一处良约化位全分歧，循环 p^m 域每主化 s 个独立满阶的局部可解挠子，就需 s 份完整的 Mordell–Weil 增广表示。任意非正规域也有到本域自由点格迹零商的单射，每个非零通常类有实际可建的对称群型分裂域。[完整证明](results/R2166-actual-torsor-capitulation-requires-a-full-augmentation-representation-in-mordell-weil.md)。
-
 ### R2165：Rational norm obstructions beyond an arbitrarily prescribed derived length over the full division field
 
 E225 三生成元的独立普通分槽，以 Kreknin 和二重过滤证明循环不动 Lie 部分保存指数增长。固定坏 p 构造任意大普通有理范数 knot，与全除点域上任意预给导出深度的辅助扩张独立。密度一的素数另保留指数 p、类至多 p−2 的近全中央量，同时独立于指定 Lie 型截断和有限导出深度。[完整证明](results/R2165-rational-norm-obstructions-beyond-an-arbitrarily-prescribed-derived-length-over-the-full-division-field.md)。
+
+### R2168：Two prescribed Tate–Shafarevich classes in a single degree-square reflection field
+
+系数 225 曲线每个充分大分裂 p 上，任意两条独立原 Sha[p] 类在一个由两条惯性环类素导子生成的 p² 次反射域中恰给整个 WC 限制核。两条纯子域核各一条，混合子域全单。每纯轴恰一份新忠实 MW，混合轴零，完整 p 进点格直和，每条边范数恰 p 倍。[完整证明](results/R2168-two-prescribed-tate-shafarevich-classes-in-a-single-degree-square-reflection-field.md)。

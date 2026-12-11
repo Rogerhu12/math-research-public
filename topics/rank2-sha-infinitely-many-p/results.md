@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2168（Two prescribed Tate–Shafarevich classes in a single degree-square reflection field）**。系数 225 曲线每个充分大分裂 p 上，任意两条独立原 Sha[p] 类在一个由两条惯性环类素导子生成的 p² 次反射域中恰给整个 WC 限制核。两条纯子域核各一条，混合子域全单。每纯轴恰一份新忠实 MW，混合轴零，完整 p 进点格直和，每条边范数恰 p 倍。[完整证明](results/R2168-two-prescribed-tate-shafarevich-classes-in-a-single-degree-square-reflection-field.md)。
+
 - **R2165（Rational norm obstructions beyond an arbitrarily prescribed derived length over the full division field）**。E225 三生成元的独立普通分槽，以 Kreknin 和二重过滤证明循环不动 Lie 部分保存指数增长。固定坏 p 构造任意大普通有理范数 knot，与全除点域上任意预给导出深度的辅助扩张独立。密度一的素数另保留指数 p、类至多 p−2 的近全中央量，同时独立于指定 Lie 型截断和有限导出深度。[完整证明](results/R2165-rational-norm-obstructions-beyond-an-arbitrarily-prescribed-derived-length-over-the-full-division-field.md)。
 
 - **R2166（Actual torsor capitulation requires a full augmentation representation in Mordell–Weil）**。若有一处良约化位全分歧，循环 p^m 域每主化 s 个独立满阶的局部可解挠子，就需 s 份完整的 Mordell–Weil 增广表示。任意非正规域也有到本域自由点格迹零商的单射，每个非零通常类有实际可建的对称群型分裂域。[完整证明](results/R2166-actual-torsor-capitulation-requires-a-full-augmentation-representation-in-mordell-weil.md)。
