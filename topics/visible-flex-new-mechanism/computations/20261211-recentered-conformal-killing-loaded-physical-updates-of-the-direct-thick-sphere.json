@@ -1,0 +1,1 @@
+{"degree":14,"response_degree":10,"columns":[20,28,20],"steps":5,"refine":4,"refine_trial":2,"check_iterations":4,"linear":100,"radius_slack":0.0007,"mark_slack":0.0015,"wg":7,"wm":7,"physical_step":0.0012,"minimum":0.000003,"changed_world":false}
