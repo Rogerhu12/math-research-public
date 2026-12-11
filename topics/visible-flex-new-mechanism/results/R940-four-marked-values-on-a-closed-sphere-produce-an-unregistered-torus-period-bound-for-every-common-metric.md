@@ -76,3 +76,28 @@ The computation first uses outer-core polyhedra and true hard-mark
 positions of the nonconvex rolling endpoints. These discrete period
 matrices are numerical measurements. A bound for the smooth spheres must
 add the continuous energy enclosures described above.
+
+
+## Ten physical labels on the deformed rolling sphere
+
+All 210 quadruples were compared on the first mesh. Six selected quadruples
+were recomputed on three successively finer whole spheres. With indices
+starting at zero in the stored ten-label list, the separated case at every
+level was \((2,4,7,9)\). Its initial-to-terminal logarithmic minimum over
+the full integer lattice group was .3811044, .3742898, .3638951 and
+.3603928, using determinant-normalized finite-element period forms.
+The half-phase comparison on the finest mesh was .2481033. The endpoint
+determinants of the unnormalized trial matrices were 1.0321201 and
+1.0470657. Faces were glued by their oriented base edges and sheet:
+two covers of an edge between branch vertices can have identical endpoint
+pairs and must remain distinct edges.
+
+These data point to a four-label incompatibility not detected by optimizing
+only the first six unmarked eigenvalues. If two true trial upper matrices
+are \(U_j\), the preceding two-dimensional dual bound gives a lower bound
+on \(\log c\) equal to the determinant-normalized lattice minimum minus
+\(\tfrac12\log(\det U_0\det U_1)\). Here the arrays were computed on
+outer-polytope triangular approximations. They are not certified upper
+energies on the smooth physical surface.
+
+[All quadruples and four successive mesh levels](https://github.com/Rogerhu12/math-research-public/actions/runs/48742940169/artifacts/16500052749).

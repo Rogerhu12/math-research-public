@@ -134,5 +134,6 @@
     ]
   ],
   "keep": 5,
-  "glue": "lift each oriented base edge with its sheet, including edges with two branch ends"
+  "glue": "lift each oriented base edge with its sheet, including edges with two branch ends",
+  "resume": "complete 210-case and four-level output; recover two admissible cohomology pairs and their physical derivative only"
 }

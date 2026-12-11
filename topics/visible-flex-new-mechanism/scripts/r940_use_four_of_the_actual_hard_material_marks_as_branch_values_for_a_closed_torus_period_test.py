@@ -70,7 +70,7 @@ class SphereMesh:
         return f,copy,(lo,hi)
 
 
-def closed_periods(x,f,copy,pair,need_jac=False):
+def closed_periods(x,f,copy,pair,need_jac=False,save=None):
     n=len(x);F=len(f);ee,left,right,rank,ed=edges(f,pair);E=len(ed);assert n-E+F==0
     primal=sym_graph(ed,np.ones(E,np.int8),n)
     order,parent=breadth_first_order(primal,0,directed=False,return_predecessors=True);assert len(order)==n
@@ -99,6 +99,11 @@ def closed_periods(x,f,copy,pair,need_jac=False):
     K=sparse(rows,cols,kt.ravel(),n);rhs=np.zeros((n,2))
     np.add.at(rhs,f.ravel(),-(kt@loc).reshape(-1,2));Y=np.zeros_like(rhs)
     Y[1:]=splu(K[1:,1:].tocsc()).solve(rhs[1:]);v=np.einsum('fij,fik->fjk',loc+Y[f],grad)
+    if save is not None:
+        dest,mesh,marks=save
+        np.savez_compressed(dest,spherical_vertices=mesh.u,sphere_faces=mesh.f,sphere_positions=mesh.x,
+                            covered_faces=f,covered_to_sphere_vertices=copy,integer_face_primitive=loc.astype(np.int16),
+                            dyadic_vertex_potential=Y,ordered_mark_vertices=mesh.marks[list(marks)])
     mat=np.einsum('f,fak,fbk->ab',A,v,v)
     if not need_jac:return mat,None
     out=np.zeros((2,2,max(copy)+1,3))
@@ -161,8 +166,13 @@ def main():
     curve=q['curve'];orig=np.array(Boundary(ws[pg['waist']],pg).waist['k']);pg['zero_based_curvature_changes']={str(i):float(v*curve[0]) for i,v in enumerate(orig)}
     pg.update(r=.955,rolling_background=dict(left=[curve[1]]*2,right=[curve[2]]*2,corner=[.00008,.00008]));B=ClosedCarrier(ws[pg['waist']],pg,0.);q['poly']=bank_material(geo)[0]
     picks=list(itertools.combinations(range(10),4));allrows=[]
+    resume=next(Path(sys.argv[9]).rglob('three-phase-four-point-branched-energies.json')) if len(sys.argv)>9 else None
+    if resume:
+        allrows=json.loads(resume.read_text());assert len(allrows)==len(q['cover_meshes']);rows=allrows[-1]
     for stage,(nd,lev) in enumerate(q['cover_meshes']):
+        if resume and stage!=len(q['cover_meshes'])-1:continue
         mesh=[make_mesh(B,q,np.load(rr[j]),pa,np.load(sc[j-1]) if j else None,np.load(st[j-1]) if j else None,j,nd,lev) for j in range(3)]
+        if resume:break
         rows=[]
         for idx in picks:
             mats=[]
@@ -173,7 +183,11 @@ def main():
         allrows.append(rows);(out/'three-phase-four-point-branched-energies.json').write_text(json.dumps(allrows))
         if stage==0:
             picks=list(dict.fromkeys([v['marks'] for v in ranked[:q['keep']]]+[max(rows,key=lambda v:v['logK'][j])['marks'] for j in (0,1)]))
-    w=max(rows,key=lambda v:v['logK'][1]);idx=w['marks'];v=mesh[2];f,cp,pair=v.cover(idx);H,J=closed_periods(v.x[cp],f,cp,pair,True);Ht=np.array(w['H'][0]);_,M=gap(Ht,H)
+    w=max(rows,key=lambda v:v['logK'][1]);idx=w['marks'];v=mesh[2];f,cp,pair=v.cover(idx)
+    H,J=closed_periods(v.x[cp],f,cp,pair,True,(out/'terminal-integral-period-pair-and-dyadic-potentials.npz',v,idx))
+    v0=mesh[0];f0,cp0,p0=v0.cover(idx);Ht,_=closed_periods(v0.x[cp0],f0,cp0,p0,False,(out/'initial-integral-period-pair-and-dyadic-potentials.npz',v0,idx))
+    assert np.max(abs(Ht-np.array(w['H'][0])))<1e-8;ld,M=gap(Ht,H)
+    print('BOTH PRIMAL PERIOD BUDGETS',idx,'log ratio',ld,'potential margin after both trial determinants',ld-np.log(np.linalg.det(Ht)*np.linalg.det(H))/2,flush=True)
     k,wvec=eigh(M.T@H@M,Ht);z=M@wvec[:,-1];jac=np.einsum('a,abij,b->ij',z,J,z)/(z@H@z)-.5*np.einsum('ab,abij->ij',np.linalg.inv(H),J)
     # A true finite physical direction away from all ten protected positions.
     g=np.einsum('ij,ij->i',v.u,jac);protect=v.u[v.marks];s0=np.load(st[-1]);protect=np.vstack((protect,s0['width_dirs'],np.load(pa[-1])['center']))
@@ -182,7 +196,7 @@ def main():
         r=min(.8,.78*np.arccos(np.clip(protect@c,-1,1)).min())
         if r<.25:continue
         b=bump(v.u,c,r);d.append(g@b);cap.append((c,r,b))
-    n=np.argmax(abs(d));c,r,b=cap[n];b=-np.sign(d[n])*b;pred=-abs(d[n]);hist=[]
+    n=int(np.argmax(np.abs(d)));c,r,b=cap[n];b=-np.sign(d[n])*b;pred=-abs(d[n]);hist=[]
     for a in (-.0001,.0001,.015,.03):
         h,_=closed_periods((v.x+a*b[:,None]*v.u)[cp],f,cp,pair);val=gap(Ht,h)[0];hist.append((a,val))
     print('WHOLE BRANCHED SHAPE DERIVATIVE',idx,'prediction',pred,'centered',(hist[1][1]-hist[0][1])/.0002,'actual trials',hist,flush=True)

@@ -77,8 +77,14 @@ jobs:
           github-token: ${{ github.token }}
           run-id: 48740043053
           path: updated
-      - name: Compare all four-mark double covers, recompute the strongest cases and differentiate the physical world
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_use_four_of_the_actual_hard_material_marks_as_branch_values_for_a_closed_torus_period_test.py topics/visible-flex-new-mechanism/computations/20261211-four-hard-values-and-a-branched-torus-period-test-on-the-physical-nonconvex-sphere.json topics/visible-flex-new-mechanism/computations/20261211-a-reverse-time-convex-core-family-with-one-complete-flat-marked-ball.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report physical_parent spectral_parent updated
+      - uses: actions/download-artifact@v4
+        with:
+          name: four-hard-branch-values-and-physical-period-form-directions
+          github-token: ${{ github.token }}
+          run-id: 48742940169
+          path: completed_lattice_table
+      - name: Resume only the worst registered period fields and Cartesian variation
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_use_four_of_the_actual_hard_material_marks_as_branch_values_for_a_closed_torus_period_test.py topics/visible-flex-new-mechanism/computations/20261211-four-hard-values-and-a-branched-torus-period-test-on-the-physical-nonconvex-sphere.json topics/visible-flex-new-mechanism/computations/20261211-a-reverse-time-convex-core-family-with-one-complete-flat-marked-ball.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report physical_parent spectral_parent updated completed_lattice_table
       - uses: actions/upload-artifact@v4
         if: always()
         with:
