@@ -766,7 +766,25 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                 _,d=load(q)
                 return base+sclock(t,end)*np.einsum('nibc,c->nib',d,coeff)
             from r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull import run as apply_disks
-            return apply_disks(current_world,grid,cylinder,contact,r,out,merit,times,O,C,win,bounds)
+            pts=np.asarray(win['feet']);qtest=pts[:,:4].reshape(-1,2);xyz=current_world(0.,qtest)[:,0]
+            rim=current_world(0.,np.c_[np.zeros(128),np.arange(128)/128])[:,0,:2]
+            edges=np.roll(rim,-1,axis=0)-rim
+            rin=np.min((rim[:,0]*edges[:,1]-rim[:,1]*edges[:,0])/np.linalg.norm(edges,axis=1))
+            if rin<=0:raise ArithmeticError('the origin must be inside the actual waist polygon')
+            scores=np.asarray(win['rows']);ww=np.tile((1.+np.maximum(0.,12*(scores[:,1:3].max(1)-1)))[:,None],(1,4)).ravel()
+            def cover(a):
+                d=xyz[:,0]*np.sin(a)-xyz[:,1]*np.cos(a)
+                return np.sum(ww*np.maximum(.81-(d/rin)**2,0.)**2)
+            az=max(np.arange(32)*np.pi/32,key=cover)
+            options=[('local-balls',None),('whole-polygon-strip',az),('transverse-polygon-strip',az+np.pi/2)]
+            records={}
+            for name,angle in options:
+                rec=apply_disks(current_world,grid,cylinder,contact,r,out/name,merit,times,O,C,win,bounds,angle)
+                records[name]=[(v['model'],v['norm'],v['peak']) for v in rec['independent']]
+                path=out/'actual-associated-cap-fields-and-the-independent-wide-strip-comparison.json';temp=path.with_suffix('.partial')
+                temp.write_text(json.dumps(records,separators=(',',':')));temp.replace(path)
+            print('COMPLETE LOCAL AND GLOBAL STRIP JOINT INITIAL WORLDS',records,flush=True)
+            return
 
         main=np.unique(np.r_[times,qt,(times[1:]+times[:-1])/2])
         other=np.unique(np.r_[qt,times,.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1]])
