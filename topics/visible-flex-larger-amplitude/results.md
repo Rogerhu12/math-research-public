@@ -331,3 +331,5 @@
 - [R2050](results/R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md) Full operator error at most 260 ppm everywhere on the thick large-motion R2046 sphere. The same motion excludes one ppm for every fixed metric.
 
 - [R1995](results/R1995-a-single-thick-enneper-disk-and-a-full-nonanalytic-collar-with-genuine-isometric-image-motion.md) constructs a genuinely image-changing common-metric disk movie with all-time reach .48, single-cap material discrepancy 1.152, and a full nonanalytic collar.
+
+- [R1981](results/R1981-exact-height-control-and-its-cost-for-counterturns-in-both-arms.md) An extra reverse arc lowers the long-arm height but increases the opposite polar flat. The exact split formula and a fifteen-inclination rectangular-wall screen quantify this trade.
