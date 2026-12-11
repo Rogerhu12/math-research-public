@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 010a1ef5e738c66ab426d7301e5febbfd595e513
+Latest README comparison: 02dda43dddea952a5797e820ff76d3f6759377bd
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -21,3 +21,5 @@ Latest README comparison: 010a1ef5e738c66ab426d7301e5febbfd595e513
 [R2169](results/R2169-four-unchanged-angular-coefficients-control-every-finite-additive-spline-correction.md) Four protected angular coefficients exclude any positive-area generalized-eigenvalue level at every positive time of the R2118 movie after finite piecewise angular-polynomial corrections.
 
 [R2173](results/R2173-strict-descent-after-arbitrary-finite-material-spline-corrections.md) After any finite additive material spline correction with auxiliary angular harmonics through order 18, the active eigenvalue labels still form a finite graph. A same-class additive direction strictly lowers the complete fixed-metric maximum.
+
+[R1980](results/R1980-a-curvature-interval-along-each-conjugate-ray-of-the-balanced-shoulder.md) Exactly transports a prescribed principal-curvature interval to the waist; the affine angular-row direction passes its sampled test with the actual waist at 49 phases.

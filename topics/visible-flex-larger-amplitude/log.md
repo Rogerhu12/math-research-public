@@ -175,3 +175,5 @@
 2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2169. At all 1,728 meridian-cell and time-slab pairs, four angular equations exclude a spatially constant eigenvalue on the fixed R2118 metric after additive corrections. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R2173. Preserve the four highest frequency equations under finite additive material spline steps and prove the required graph and approximation properties across seam, poles and time transitions. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 19:30 UTC Astra-larger-6b811939-20261207 R1980. Four Eulerian direction fields on two grids give complete sampled radial curvature intervals. Only the affine angular-row direction keeps the prescribed waist inside at every sampled point. The remaining Codazzi equation and the cap are open. Continue the whole metric and tube checks on the current physical inputs.
