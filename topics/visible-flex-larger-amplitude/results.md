@@ -97,3 +97,5 @@
 - [R2141](results/R2141-signed-second-variations-on-the-fixed-spherical-metric.md) Eight 30-dimensional Ritz computations at two phases and two levels find a negative stress contribution but no negative full second variation in the selected directions. The endpoint peak changes by only about .0000012 ppm.
 
 - [R2122](results/R2122-separated-spatial-refinement-at-the-unchanged-initial-form.md) On six sections of R2118 the relative operator peaks fall on three nested spaces to .0194–.1032 ppm. The peaks move into the disk.
+
+- [R1972](results/R1972-both-balanced-shoulders-have-one-strict-latitude-second-form-chart.md) proves one strict angular second-form sign over both full balanced endpoint shoulders and interpolates Gauss with the actual waist data.
