@@ -189,5 +189,6 @@
     0.989,
     1
   ],
-  "potential_modes": 7
+  "potential_modes": 7,
+  "initialization": "one-angle array with exact polar density endpoint"
 }
