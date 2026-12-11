@@ -279,3 +279,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.508.** [Exact ranks over the marked cubic and its Galois closure](results/R57-508.md). 用显式主理想及两个局部条件完成二下降，得 E₁ 在三次域秩二且 Ш[2] 消失。E219 在三次域秩四，在正规闭包秩六，平凡、符号和标准分量的重数全部确定。
 
 - **R57.509.** [Entire usual Sha finite for the complementary cubic factor and its normal-closure packet](results/R57-509.md). 把正中心值分量在实二次域上写成平行权二形式，验证二进超尖点条件后应用 Nekovář 定理 B(b)，得 E₃ 与 E₇₃ 在标记正规闭包 H 上秩零且整个 Ш 有限。再添 √73 后原 E219 在 H 上的通常 Selmer 群对几乎所有 p 各深度不变。
+
+- **R57.510.** [The prescribed mark occurs exactly once in an oriented fundamental Heegner orbit](results/R57-510.md). 在 R505 所得 q 处，用有理二扭把 Frobenius 扩为极大序，保留两处水平方向，得到判别式 −q 的 96 级点。全部类群共轭有理约化，其中只有一个的比值是 4/9。
