@@ -51,3 +51,25 @@ The [script](../scripts/r940_continue_the_entire_horizontal_metric_with_two_impl
 The derivative of the physical correction is composed with the full spatial Jacobian. Its added term has rank at most two. The normal equations are accumulated from that low-rank identity without creating a dense Jacobian for all spatial sites. The resulting search has 1,280 variables, and its unknown physical path is nonlinear in time even though its provisional coefficients and scalar controls have simple interpolation formulas.
 
 The shared local profile, all three Hessian components, norm equation, pole and waist jets, focal constraints, normal-height condition and diameter target remain active. The two global scalar equalities are necessary physical conditions. They do not replace the complete common-metric equations or their eventual fixed-input and all-time verification.
+
+## Returned implicit horizontal fields and the next equation system
+
+**Numerical evidence.** Run 48724727010 completed both stages on the actual nonlinear physical branch. The nine-time independent checks give
+
+| Stage | Hessian residual | Norm residual | Focal maximum | Normal-height maximum | Initial radius |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 0.3442577501 | 0.0724448792 | 1.0186357427 | 0.9937163309 | 1.4915440306 |
+| 1 | 0.3532327620 | 0.0758435000 | 1.0028518791 | 0.9913757958 | 1.4928104654 |
+
+The final shared values are $A=1.8677479089906235$ and $S=2.8503672848007904$. The smallest tested singular value of the implicit root derivative is 0.8105724022943543. Independent global quadrature differs by at most $2.67\cdot10^{-15}$ on these support fields. This numerical agreement concerns the integrals. The local metric equations and the chosen geometric targets remain unmet.
+
+The output archive is artifact 16493734021 with SHA-256
+`0a302e7a18f1e9afd55fe2b5d5a89bb576843eccb01799bab7e8f5b7f8cf9dbe`.
+The two `implicit-metric-j.npz` hashes are
+
+- `1a845809a24cb47ced5cf39f6aeb9d537cc4465d9dd55ac47dd9ec1d76d8d5a2`
+- `a7b82fa67cacdc9c1603ddee0bb28d893f69dcc7ea5425790a611e87b232f6d5`
+
+The final field has improved curvature feasibility and is retained as the physical input to the [Gauss and norm solve](../scripts/r940_solve_gauss_and_norm_on_the_actual_nonlinear_horizontal_sphere.py), with [its parameters](../computations/20261211-two-scalar-metric-equations-on-the-actual-horizontal-implicit-sphere.json). This changes the fitted equations using [the exact geodesic-waist theorem](../results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md). The actual support fields, implicit global correction, common profile and all geometric constraints are retained.
+
+The derivative of the target Gaussian curvature includes both the fixed waist curvature and the fixed positive pole curvature through the full derivative of the shared profile with respect to $A$. Finite residuals will be checked through a [regular material chart and its complete Gram tensor](../results/R940-a-fixed-regular-polar-material-correction-and-its-exact-relative-gram-tensor.md).
