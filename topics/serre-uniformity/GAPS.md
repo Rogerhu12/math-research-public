@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-two-tests-over-the-prime-field-and-a-single-orbit-test-for-the-split-rational-division-chain**](results/R2119-two-tests-over-the-prime-field-and-a-single-orbit-test-for-the-split-rational-division-chain.md) 已证明。用不变微分恒等式把分裂异常素数下的除点幂次检验化为素域上两式。第一式的系数由一阶递推给出，第二式抽取普通 p 分点多项式的稀疏系数。整条链必须留在同一组公共根内，末步落到原超奇异值。
+
+尚需排除随 p 变化的公共根和可行末边。即使无末边，也只推出原标记在 p 处本原。
+
 [**R2119-a-simultaneous-rank-72-ordinary-quotient-through-every-original-division-layer-and-all-fixed-target-depths**](results/R2119-a-simultaneous-rank-72-ordinary-quotient-through-every-original-division-layer-and-all-fixed-target-depths.md) 已证明。固定 17 与 19 两条非复乘辅助曲线，预选同一组局部生成元后，不论原标记是否可除，普通类群按范数的逆极限都有指定的秩 72 商。任意加入原曲线的分点层及去掉 p 与全部真极均保留，有限层的损失由两个实际可除指数精确截断于所构造的商。
 
 预置点的无限分点塔本身仍在变化，缺少排除这些指定表示的上界。
