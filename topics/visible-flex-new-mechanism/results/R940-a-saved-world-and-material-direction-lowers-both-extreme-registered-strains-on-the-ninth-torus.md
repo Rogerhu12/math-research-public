@@ -145,3 +145,18 @@ A second physical family uses the same 180 independent three-dimensional spatial
 
 The marked energy of each raw spline net equals that of its registered physical image because the subsequent ambient map on each image is conformal, the area normalization is a uniform similarity, and the material chart preserves the marking. The two convex marked-energy bounds therefore apply directly to these affine raw-control variations. For the registered three-Gram and geometric proposals the code differentiates the actual rational ambient transformation, real area scale and complete material two-jet before solving; the rounded nonzero integer candidates are then evaluated through the original nonlinear physical construction. If a candidate is selected, its knot $315$ needs only one new directed period integral. The stored original knot $0$ matrix gives its rigorous comparison with the same unchanged initial metric.
 
+
+
+### Changing the terminal marked class while preserving both signed motion bounds
+
+Keep the initial face, all material clocks, the terminal pole $b$, and the raw knots through index 327 fixed. Write $M_b(x)=(x-|x|^2 b)/(1-2b\cdot x+|b|^2|x|^2)$. For $\|x\|\le R$, $\|x'-x\|\le D$ and $|b|(R+D)<1$, the conformal chord identity gives
+$$
+|M_b(x')-M_b(x)|\le\frac{D}{(1-|b|R)(1-|b|(R+D))},\qquad
+|M_b(x)|\le\frac{R}{1-|b|R}.
+$$
+The tensor spline basis is nonnegative and sums to one. The Euclidean norm of the three coordinatewise largest control displacements therefore bounds $D$ on the whole material torus. Let $\lambda$ and $\lambda'$ be the old and new terminal area scales relative to the same initial scale $s_0$. Outward bounds on the three actual endpoint areas bound both relative scales. In units of $s_0$, a bound on the terminal displacement is
+$$
+L=\lambda'_{\max}\frac{D}{(1-|b|R)(1-|b|(R+D))}
+    +\sup|\lambda'-\lambda|\frac{R}{1-|b|R}.
+$$
+Subtracting $L/d_{\min}$ from each old signed motion ratio preserves a lower bound for the same material landmarks, where $d_{\min}$ is a certified lower bound on the unscaled initial diameter. Subtracting $s_{0,\max} L$ from the old absolute Hausdorff lower bound gives a new absolute lower bound. Each changed terminal spline is screened against both motion thresholds before its marked matrix is enclosed. Interior modifications with fixed interfaces at 302 and 327 do not enter this estimate. Their continuous tube proof and the terminal tube proof can be restricted to their respective time slabs because area normalization is performed at each time separately.
