@@ -241,3 +241,5 @@
 - [R1921](results/R1921-two-coordinate-signs-force-embedding-and-make-reach-equal-to-the-focal-radius.md) Every compact connected closed oriented immersion with x n_x and y n_y nonnegative is an embedded sphere. Its normal components satisfy |n_i| ≤ K |x_i| in those axes, so reach equals the reciprocal maximum absolute principal curvature. No mirrors or radial support assumptions are needed.
 
 - [R1978](results/R1978-the-real-cartesian-cap-joined-to-a-free-intermediate-waist.md) All four R1872 Cartesian disk joins have sampled two-jet mismatch below 1.14e-9. The remaining metric errors .00234 to .00543 peak well inside the shoulder, including with no intermediate amplitude penalty. Both half-time inputs change sign in angular curvature.
+
+- [R1959](results/R1959-a-two-port-transverse-material-clock-on-the-raised-folded-shoulder.md) transports the material angle on the raised shoulder, matches the complete disk clock, bounds the three Gram defects by its signed transverse accumulation, and records two complete physical failures.
