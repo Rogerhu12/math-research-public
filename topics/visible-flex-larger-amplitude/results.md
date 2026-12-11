@@ -105,3 +105,5 @@
 - [R2091](results/R2091-one-piecewise-linear-time-field-selected-by-simultaneous-gram-constraints.md) Joint time coefficients lower the actual registered whole-motion spatial-grid peaks to .7141 and .7580 ppm on the same fixed initial metric. Spatial enclosure and convergence remain open.
 
 - [R1976](results/R1976-a-scalar-conjugate-map-for-the-complete-balanced-shoulders.md) develops both actual endpoints and their neighborhoods from a scalar conjugate map with Gauss and one Codazzi equation exact.
+
+- [R2095](results/R2095-a-whole-sphere-gradient-projection-with-exact-time-degree.md) Two rational full-time gradient corrections on the same true initial metric improve sampled RMS, with separate 150-degree Gram time audits.
