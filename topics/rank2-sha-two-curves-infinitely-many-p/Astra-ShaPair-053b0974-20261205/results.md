@@ -539,3 +539,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.638.** [A strict archimedean improvement for the original 219 Hankel determinants](results/R57-638.md). 由原219半周期变号，实直线算子的奇数维纤维行列式恒零。构造高斯衰减的核向量并投回原来模4的Hermite块，得正比例奇异值指数小。于是R634实处上界再减固定ηN²，未证常数足够。
 
 - **R57.639.** [A common ramification law for three degrees of the original moment table and the first missing unit](results/R57-639.md). 原有理正交多项式表的三个次数在每个大惰性p均有唯一超过半次的全分歧局部因子。三者剩余次数完全相同，等于0恰当原首位非零；若为正，用原椭圆截面的对数二阶导数严格限制其上界。另有两行同域的无条件Eisenstein层。
+
+- **R57.640.** [Exact simultaneous ordinary packing at all depths and the two conductor primes](results/R57-640.md). 两行在X以内除O(√X)个分裂素数q外，所有k的(q^k−1)/4阶行列式同时达到普通离散最小赋值。证明用对侧扭点及Frobenius小阶例外计数。分裂导子ℓ处测度只支撑单位，全局下常数再增4logℓ/(ℓ−1)²。
