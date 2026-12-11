@@ -258,3 +258,5 @@
 - [R1726](results/R1726-integrating-the-angular-tangent-on-complete-threefold-films.md) An exact angular primitive removes the finite Cartesian obstruction. Five closed polar tests have roundoff G, maximum E errors ≥.12512 and focal ratios <.075. R1730 applies to all five smooth returns.
 
 - [R1719](results/R1719-inward-balls-of-two-aligned-saddle-caps-force-a-larger-diameter.md) proves that two aligned saddle caps of radius 0.60 require total diameter above 1.80 if reach is at least one tenth of the diameter. Their eight-point witness is 0.36. The quarter-staggered placement has a separate positive cross-disk estimate.
+
+- [R1720](notes/R1720-full-waist-and-mixed-polar-boundary.md) supplements R1712 with the actual macroscopic waist and cap solves, the material turning-angle curvature interpolation and frozen-state differential audits.

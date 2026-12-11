@@ -341,3 +341,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1726. Integrated exact circumferential speed through both pole returns and tested all five whole movies against the true initial metrics.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1719. The inward rolling balls exclude the eight-mark certificate of every aligned mirror height. All three aligned whole-shoulder fits miss the target. Quarter staggering changes the hard-disk separation.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1720. Tested both true waist developments and four global mixed-sign cap designs against independent physical Gram rows and a known nonrigid endpoint.
