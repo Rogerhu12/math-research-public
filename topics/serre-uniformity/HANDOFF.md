@@ -2,11 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9e13b1c4f8873152c0aed0415540298ec1bcef79。
+最近读过 README 的提交：4e3936cde9a8b7bc0067a7cf627600c9bcefcd57。
 
 ## 近期已证明
 
-- **R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances**（已证明）：[完整证明](results/R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances.md)。固定一个非裂正规化子素数，所有非纯量范数 −1 粘合在 K 上是同一个无极化曲面。几何主极化恰 (p−(−1/p))/4 类，粗模点全有理而无一能在实数上实现。显式构造 (p−1)/2 个不同有理形式并算出它们之间的全部有理同源及有理极化度。
+- **R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances**（已证明）：[完整证明](results/R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances.md)。将 R1863 的对角族补为全部在实际 K 上同构的有理形式，共 p−1 个。另一半来自交换两因子的整对合。算出其有理极化的奇偶限制、跨族同态与两个模型族间的四次同源。
 
 - **R2119-non-cm-spectra-in-the-single-quartic-type-without-a-pole-by-the-two-unipotent-classes**（已证明）：[完整证明](results/R2119-non-cm-spectra-in-the-single-quartic-type-without-a-pole-by-the-two-unipotent-classes.md)。任意非 CM 原点、无极点假设，p≡3 mod 4 时用两个幺幂类之差单独选出四次离散型。取本原旋转角的并集可强迫 ≥p^{1/2−o(1)} 个不同非 CM 复本征系统；固定一个本原角也有对数下界。p≡1 的四次主系列同样成立。
 
@@ -24,8 +24,8 @@
 
 ## 当前缺口和工作文件
 
-几何主极化个数无界并不违背已知无条件结果。缺少适用于同一无极化曲面所有这些极化的一致性约束。
+同一 K 上的有理形式分类还没有给出其数量的绝对上界。R1884 的更大分裂域形式未计入这个集合。
 
-研究这些曲面的 Humbert 交数、最小判别式和实际约化。
+研究跨族最小有理同源次数的分布和同一主极化族的深约化。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
