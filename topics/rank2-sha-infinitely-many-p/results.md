@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2054（A weight-two theta series and the original tangent on its fixed zero divisor）**。用显式奇截面及共轭晶格变换，将原惯素数除 p 首位精确化为权 p+1 伴随模形式在固定权二尖点形式零除子上的一阶微分。完整 Fourier 公式含原双数 Hecke 角色、非单位 V_(p²) 项与 Hasse 修正，U_p 的一次、二次返回均为精确等式。[完整证明](results/R2054-a-weight-two-theta-series-and-the-original-tangent-on-its-fixed-zero-divisor.md)。
+
 - **R2053（A positive circular unit giving the exact anticyclotomic descent of the three primitive CM central values）**。对每个惯 p 以正圆单位逐层给出原反圆分域的精确 Kummer 生成元，付清惯性变号、首层本原性及全层互反定向。三条原 CM 中央值除以同一单位根后进入实圆分域，有限除子整降并成为主理想。[完整证明](results/R2053-a-positive-circular-unit-giving-the-exact-anticyclotomic-descent-of-the-three-primitive-cm-central-values.md)。
 
 - **R2052（An integral Rankin–Cohen form returning the original divided digit at the supersingular CM point）**。构造真正整的权 7p+2 Rankin–Cohen 模形式，全部 Fourier 展开仅用固定权七 CM 形式、Euler 差及五个 p-单位原函数。除六次 Hasse 后在原超奇异 CM 整局部环正则，取值估值精确等于 v_p(u_(p+1)(C))−1；其未除 Hasse 的截面在完整超奇异除子上另有无条件非零点。[完整证明](results/R2052-an-integral-rankin-cohen-form-returning-the-original-divided-digit-at-the-supersingular-cm-point.md)。

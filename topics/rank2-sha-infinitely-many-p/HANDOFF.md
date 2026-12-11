@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e8333b500a6e0d41974f738b94869acdcd5044d8
+最近读过的提交：31be4baee23dbbf536fd6ee40c5d38a9700143ae
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -17,10 +17,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2045：A single Poincaré fiber at every split auxiliary including partially anomalous places
-
-对所有 $m=p^h\mid s-1$ 的分裂辅助，定义 $L(X,Y)$ 使 $\operatorname{coeff}_\lambda(\beta L)$ 为 $((\alpha-1)\beta X,Y)$ 处固定 Poincaré 紧提升的剩余对数，$\alpha$ 为所选 CM Frobenius。$N=L(P_1,P_2)-L(P_2,P_1)$ 统一原非异常点配对与异常行列式。逐惯性代表核混合 Shapiro 类和 Kummer 提升在局部不唯一时的原相对位置，得 $D_sW_{B,s}=\bar\xi c(p)(\bar\delta-\delta\bar\alpha)NQ$，无异常排除。若固定惯标记非平凡，单射线式以完整 $M'$ 清分母成立。[完整证明](results/R2045-a-single-poincare-fiber-at-every-split-auxiliary-including-partially-anomalous-places.md)。
 
 ### R2046：A single linear elliptic ray test with no auxiliary exclusion at either CM type
 
@@ -53,3 +49,7 @@
 ### R2053：A positive circular unit giving the exact anticyclotomic descent of the three primitive CM central values
 
 对每个惯 p 以正圆单位逐层给出原反圆分域的精确 Kummer 生成元，付清惯性变号、首层本原性及全层互反定向。三条原 CM 中央值除以同一单位根后进入实圆分域，有限除子整降并成为主理想。[完整证明](results/R2053-a-positive-circular-unit-giving-the-exact-anticyclotomic-descent-of-the-three-primitive-cm-central-values.md)。
+
+### R2054：A weight-two theta series and the original tangent on its fixed zero divisor
+
+用显式奇截面及共轭晶格变换，将原惯素数除 p 首位精确化为权 p+1 伴随模形式在固定权二尖点形式零除子上的一阶微分。完整 Fourier 公式含原双数 Hecke 角色、非单位 V_(p²) 项与 Hasse 修正，U_p 的一次、二次返回均为精确等式。[完整证明](results/R2054-a-weight-two-theta-series-and-the-original-tangent-on-its-fixed-zero-divisor.md)。
