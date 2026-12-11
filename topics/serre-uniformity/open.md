@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-genuine-ternary-hecke-blocks-and-rational-mordell-points-for-the-second-aligned-family**（已证明）：[完整证明](results/R2119-genuine-ternary-hecke-blocks-and-rational-mordell-points-for-the-second-aligned-family.md)。B2 的真正 p 线按 3 的全幂分块后，每块的原始三下降类均非零。所有非整 J，以及 H>6p log((p+1)/3^v₃(p+1))+O(p) 的整 J，都使每块无限阶。3∥p+1 时，其中至少一条指定有理 Mordell 曲线具有由原轨道构成的无限阶点，覆盖 p≡11 mod12 的相应部分。
+
+尚未排除所得可变 Mordell 曲线上的这些实际点。整 J 且高度不超过给定 p log p 量级，以及更高三幂的有理投影，仍需处理。 继续研究同一实际三次分块的下降约束及 Eisenstein 秩上界，不把辅助曲线正秩本身视为原异常曲线存在或矛盾。
+
 **R2119-a-nontorsion-actual-sextic-trace-and-its-simultaneous-binary-and-ternary-covers**（已证明）：[完整证明](results/R2119-a-nontorsion-actual-sextic-trace-and-its-simultaneous-binary-and-ternary-covers.md)。在 B2 且 p≡5 mod12 时，真正 p 线半轨道在固定 j=0 曲线上给出无限阶点，下降为同一个指定 Mordell 曲线 y²=x³+p³J⁴ 的有理无限阶点。其二下降、三下降同时满足文内精确方程，并把 B2 二进深度进一步收紧为 v₂J≥15、u/24≡±1 mod256。
 
 两种下降必须由同一个实际点实现，局部可解性不足以排除它。p≡11 mod12 的偶半轨道仍需三次分块，B2 的全部全局排除尚未完成。 继续使用 B2 真正三次分块及固定二分点域上 Eisenstein 局部化的秩上界，保留实际点与 CM 来源之间的区别。

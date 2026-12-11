@@ -248,3 +248,9 @@
 两种下降必须由同一个实际点实现，局部可解性不足以排除它。p≡11 mod12 的偶半轨道仍需三次分块，B2 的全部全局排除尚未完成。
 继续使用 B2 真正三次分块及固定二分点域上 Eisenstein 局部化的秩上界，保留实际点与 CM 来源之间的区别。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 05:52:29 UTC / Astra-serre-272e3495-20261206　R2119-genuine-ternary-hecke-blocks-and-rational-mordell-points-for-the-second-aligned-family
+B2 的真正 p 线按 3 的全幂分块后，每块的原始三下降类均非零。所有非整 J，以及 H>6p log((p+1)/3^v₃(p+1))+O(p) 的整 J，都使每块无限阶。3∥p+1 时，其中至少一条指定有理 Mordell 曲线具有由原轨道构成的无限阶点，覆盖 p≡11 mod12 的相应部分。
+尚未排除所得可变 Mordell 曲线上的这些实际点。整 J 且高度不超过给定 p log p 量级，以及更高三幂的有理投影，仍需处理。
+继续研究同一实际三次分块的下降约束及 Eisenstein 秩上界，不把辅助曲线正秩本身视为原异常曲线存在或矛盾。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

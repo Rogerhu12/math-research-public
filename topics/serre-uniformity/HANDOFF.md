@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b6d0e153494d4fb1d29a90e4c06e54bcffbe2201。
+最近读过 README 的提交：f1c996c5b7ec61b532340b3378ea4ce520695d19。
 
 ## 近期已证明
+
+- **R2119-genuine-ternary-hecke-blocks-and-rational-mordell-points-for-the-second-aligned-family**（已证明）：[完整证明](results/R2119-genuine-ternary-hecke-blocks-and-rational-mordell-points-for-the-second-aligned-family.md)。B2 的真正 p 线按 3 的全幂分块后，每块的原始三下降类均非零。所有非整 J，以及 H>6p log((p+1)/3^v₃(p+1))+O(p) 的整 J，都使每块无限阶。3∥p+1 时，其中至少一条指定有理 Mordell 曲线具有由原轨道构成的无限阶点，覆盖 p≡11 mod12 的相应部分。
 
 - **R2119-a-nontorsion-actual-sextic-trace-and-its-simultaneous-binary-and-ternary-covers**（已证明）：[完整证明](results/R2119-a-nontorsion-actual-sextic-trace-and-its-simultaneous-binary-and-ternary-covers.md)。在 B2 且 p≡5 mod12 时，真正 p 线半轨道在固定 j=0 曲线上给出无限阶点，下降为同一个指定 Mordell 曲线 y²=x³+p³J⁴ 的有理无限阶点。其二下降、三下降同时满足文内精确方程，并把 B2 二进深度进一步收紧为 v₂J≥15、u/24≡±1 mod256。
 
@@ -20,12 +22,10 @@
 
 - **R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol**（已证明）：[完整证明](results/R2119-all-p-divisible-cm-discriminants-and-their-exact-constant-norm-symbol.md)。用任意循环复合度的对角线和二分点定向，一次给出 p≡3 mod4 时全部 p|Δ 的类多项式范数符号。除 Δ=−p^(2a+1) 外 KF 符号全零，该例精确等于 (−1,−pD_K)，清分母时另保留 h(Δ)(B,D_KD_F)。
 
-- **R2119-binary-orientations-remove-the-gaussian-exception-and-every-higher-p-conductor**（已证明）：[完整证明](results/R2119-binary-orientations-remove-the-gaussian-exception-and-every-higher-p-conductor.md)。以 γ₃ 的奇度同源运输证明高斯例外也为实际 p 线二次域的范数。于是 p≡3 mod4 时每一虚二次序的全部 p 次导子层都不产生独立 KF 二次障碍，p 裂和惰皆包含。又分别证明 −H_{−p}(J)、H_{−4p}(J) 的精确范数。
-
 ## 当前缺口和工作文件
 
-两种下降必须由同一个实际点实现，局部可解性不足以排除它。p≡11 mod12 的偶半轨道仍需三次分块，B2 的全部全局排除尚未完成。
+尚未排除所得可变 Mordell 曲线上的这些实际点。整 J 且高度不超过给定 p log p 量级，以及更高三幂的有理投影，仍需处理。
 
-继续使用 B2 真正三次分块及固定二分点域上 Eisenstein 局部化的秩上界，保留实际点与 CM 来源之间的区别。
+继续研究同一实际三次分块的下降约束及 Eisenstein 秩上界，不把辅助曲线正秩本身视为原异常曲线存在或矛盾。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
