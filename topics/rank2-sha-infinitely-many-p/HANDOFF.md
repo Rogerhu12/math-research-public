@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e30036cd1c03104c79fe30cd7c72146b03b92b7d
+最近读过的提交：f3ac85c1d72e3f0db8671fa6860dfb0bbf49dcf7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,3 +43,7 @@
 ### R1881：All starting classes and all ideal summands with two observed residual directions
 
 各起点格及全部右理想（含非主和一切终点类）都按真实质量合并，只记录固定两条模 r 方向的像。借 Spin 双陪集统一终点和短射影提升，Norm 𝔡≤r^(31/8) 内的列在最终格向量求和后仍有 ≫r^(1/2−ε) 秩。[完整证明](results/R1881-all-starting-classes-and-all-ideal-summands-with-two-observed-residual-directions.md)。
+
+### R1882：Independent pullbacks of every contraction and two lower bounds for its denominator
+
+同一固定乘子在全部深度和任意多个互素拉回下给代数独立的原逆差分。单个逆差分的加权分母除以截断对数，上极限至少二分之一，下极限至少四分之一，固定坏位均可删去。[完整证明](results/R1882-independent-pullbacks-of-every-contraction-and-two-lower-bounds-for-its-denominator.md)。

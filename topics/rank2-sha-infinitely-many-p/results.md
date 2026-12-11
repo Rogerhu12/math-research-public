@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1882（Independent pullbacks of every contraction and two lower bounds for its denominator）**。同一固定乘子在全部深度和任意多个互素拉回下给代数独立的原逆差分。单个逆差分的加权分母除以截断对数，上极限至少二分之一，下极限至少四分之一，固定坏位均可删去。[完整证明](results/R1882-independent-pullbacks-of-every-contraction-and-two-lower-bounds-for-its-denominator.md)。
+
 - **R1881（All starting classes and all ideal summands with two observed residual directions）**。各起点格及全部右理想（含非主和一切终点类）都按真实质量合并，只记录固定两条模 r 方向的像。借 Spin 双陪集统一终点和短射影提升，Norm 𝔡≤r^(31/8) 内的列在最终格向量求和后仍有 ≫r^(1/2−ε) 秩。[完整证明](results/R1881-all-starting-classes-and-all-ideal-summands-with-two-observed-residual-directions.md)。
 
 - **R1880（The four original differences over algebraic germs and an adelic radius bound）**。原四映射的共同留数障碍延伸到一切分歧代数芽。任一同一复参数上的二阶亚纯解族至少一项的加权分母以对数增长，上极限常数至少四分之一。[完整证明](results/R1880-the-four-original-differences-over-algebraic-germs-and-an-adelic-radius-bound.md)。
