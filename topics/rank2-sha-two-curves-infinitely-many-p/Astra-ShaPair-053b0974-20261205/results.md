@@ -299,3 +299,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.518.** [A ramified dihedral congruence in the trivial old class component](results/R57-518.md). 导子 q 的二面体域上，范数核的 λ 下降在每处与原通常 q 下降相同。新分量的 q 幂 Selmer 重数为奇正数，两原曲线在该域的余秩均至少 q+2。
 
 - **R57.519.** [At every primitive anticyclotomic level the residual local conditions are the original ones](results/R57-519.md). 用 Heegner 迹关系给出每层局部范数中的原始方向，再用二面体奇偶性排除另一个方向损失。各层范数核的素元下降取正号都等于原曲线通常 q 下降。
+
+- **R57.520.** [A rational exact sequence and global norm failures for the actual rank-two points](results/R57-520.md). 深层有理范数核及其扭曲的整个 Ш 有限。任意两个固定独立原有理点都处处为局部范数，至少一个不是整体范数。给出其障碍群与原 Ш[q] 的正合列，误差维数合计至多一。
