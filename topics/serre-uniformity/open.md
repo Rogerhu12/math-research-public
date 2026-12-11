@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-real-cyclic-quartic-class-extension-over-the-five-torsion-pair-field**](results/R2119-a-real-cyclic-quartic-class-extension-over-the-five-torsion-pair-field.md) 已证明。整 B2 的 v₅J≥3 支上，五挠正负对域、直线域、射影域各有明确处处不分歧扩张，所有 q<p²/16 的上方素理想全分裂。射影像有三阶元且不含于非分裂正规化子时，次数分别为四、二、二。
+
+仍需把小素数全分裂同实际五分点域的判别式及分歧支撑统一比较，并处理 v₅J 较小的情形。 固定次数的变化域仍可有大判别式，单一类群商未排除该分支。
+
 [**R2119-one-complete-auxiliary-line-layer-already-at-degree-cubic-in-the-original-exceptional-prime**](results/R2119-one-complete-auxiliary-line-layer-already-at-degree-cubic-in-the-original-exceptional-prime.md) 已证明。去掉一条线后的微分差映射在两个分支各自双有理且像不同。只记一个 Hodge 提升，用相邻长度相消及到达碰撞，把单层精确生成降至 1+上取整(log_r p+6)，域次数 O_r(p³)，全深度最多十个原组合，超奇异目标最多四个。
 
 层数下降控制了基域次数，尚无统一排除该类群商的上界。 继续压低高度和判别式代价，并比较不同素数的同点限制。
