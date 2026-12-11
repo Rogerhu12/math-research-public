@@ -1,0 +1,185 @@
+name: Three fixed-metric movies under physical clock refinement
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-nested-physical-time-refinement.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          net_commit=76d78e14b1ba2f3b7e634f3fc36f0eda2cf719e8
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$net_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$net_commit:.github/workflows/larger-6b811939-tangent-net-and-guarded-cubic-fields.yml" > r2203.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2203.yml').read_text().split("<<'NET'\n",1)[1].split("\n          NET",1)[0]
+          Path('tangent_net.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2207-exchange-*
+          run-id: 48897401363
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/exchange
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > time_exchange.py <<'TIMEX'
+          """Three nested true time interpolants of the fixed spatial exchange words."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          import tangent_net as N
+          B,F,J,C,S=N.B,N.F,N.J,N.C,N.S
+          HW=((.26,9.),(.14,4.),(.085,2.))
+          def interpolate(nodes,words,t):
+              j=int(np.clip(np.searchsorted(nodes,t,side='right')-1,0,len(nodes)-2))
+              s=(t-nodes[j])/(nodes[j+1]-nodes[j])
+              return (1.-s)*words[j]+s*words[j+1]
+          def split(word):
+              j=0;out=[]
+              for h,ratio in HW:
+                  n=int(np.ceil(1.8/h))+3;k=3*n**3
+                  out.append(ratio*word[j:j+k].reshape(3,-1));j+=k
+              assert j==len(word)
+              return out
+          def main(part):
+              Fourier={};archive={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as a:
+                      Fourier.update({float(t):c[0] for t,c in zip(a['t'],a['weights'])})
+              for name in sorted(glob.glob('exchange/world-exchange-*.npz')):
+                  with np.load(name,allow_pickle=False) as a:
+                      archive.update({float(t):w for t,w in zip(a['t'],a['word'])})
+              nodes=[np.linspace(0.,1.,9),np.linspace(0.,1.,17),np.array(sorted(archive))]
+              assert len(nodes[-1])==34 and not np.any(archive[0.])
+              banks=[np.array([archive[float(t)] for t in ns]) for ns in nodes]
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              old=N.sample_grid((93,69,83,.317),L,Q,curve)
+              grids=[N.sample_grid(d,L,Q,curve) for d in [(127,97,111,.317),(173,131,151,.419),(241,171,173,.683)]]
+              ts=np.unique(np.r_[F.TS,np.arange(48)/1024,np.arange(145,193)/8192,.0199404296875])
+              rows=[]
+              for it,t in enumerate(ts):
+                  if it%12!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  if float(t) in Fourier:c=Fourier[float(t)]
+                  else:
+                      G,op,dp,ref,_=old;xo,wo=F.state(t,G,op,dp,z,v,four)
+                      r=F.residual(wo,ref);basis=F.features(xo,wo)
+                      c=F.select(t,r,wo,basis,F.raw_fit(r,wo,basis),55.);del basis
+                  start=F.bounds(c);g0=2*start[1]+start[1]**2/1.e9
+                  baseline=380.+489.*min(1.,max(0.,float(np.sum(four))))
+                  cap=(997.9-baseline)/(1.+baseline/1.e9)
+                  x=[];W=[];U=[];r=[]
+                  for G,op,dp,ref,_ in grids:
+                      xx,ww=F.state(t,G,op,dp,z,v,four);uu=B.ftangent(xx,ww,c)
+                      x.append(xx);W.append(ww);U.append(uu)
+                      r.append(F.residual(ww,ref)+B.lin(ww,uu)+F.packed(uu)/1.e9)
+                  shape=[split(interpolate(ns,bank,t)) for ns,bank in zip(nodes,banks)]
+                  bounds=[];costs=[]
+                  for cc in shape:
+                      cost=sum(B.budget(cw,int(np.ceil(1.8/h))+3,h) for cw,(h,_) in zip(cc,HW))
+                      clip=min(1.,1024.*t,float(np.min(np.maximum(0.,N.BUDGET-start)/(cost+1.e-30))))
+                      for cw in cc:cw*=clip
+                      costs.append(cost*clip);bounds.append(start+costs[-1])
+                  deltas=[[np.zeros_like(w) for w in W] for _ in shape]
+                  for p,(xx,ww) in enumerate(zip(x,W)):
+                      for j,(h,_) in enumerate(HW):
+                          for l in range(0,len(xx),4096):
+                              sl=slice(l,l+4096);n,A=B.operators(xx[sl],ww[sl],h)
+                              for k,parts in enumerate(shape):deltas[k][p][sl]+=B.spline_change(A,parts[j])
+                  pre=max(F.all_size(a) for a in r[:2]);audit=[F.all_size(r[2])];amplitudes=[]
+                  for upd,spent,cost in zip(deltas,bounds,costs):
+                      d,h=spent[1:];ell=grids[1][4]
+                      g=min(2*d+d*d/1.e9,N.relative_net(W[1],U[1]+upd[1])+ell*(
+                            2*3.023*(2*d+d*d/1.e9)+2*(1.+d/1.e9)*h))
+                      alpha=(cap-g0)/max(cap-g0,g+cost[1]**2/1.e9-g0)
+                      linear=[B.lin(w+u/1.e9,dx) for w,u,dx in zip(W,U,upd)]
+                      quad=[F.packed(dx)/1.e9 for dx in upd];gains=[];steps=(.25,.5,.75,1.)
+                      for step in steps:
+                          s=alpha*step
+                          quality=max(max(F.signed(r[j]+s*linear[j]+s*s*quad[j]),F.signed(r[j]+s*linear[j],-1))
+                                      for j in (0,1))
+                          gains.append(max(0.,(pre-quality)/(pre+.02))**4)
+                      gain=alpha*float(np.dot(steps,gains)/(sum(gains)+1.e-16))
+                      audit.append(F.all_size(r[2]+gain*linear[2]+gain**2*quad[2]))
+                      amplitudes.append(gain)
+                  rows.append(dict(t=float(t),held=audit,amplitudes=amplitudes))
+                  print('TIME_EXCHANGE',float(t),audit,amplitudes,flush=True)
+              out=Path('exchange-time-%d.json'%part)
+              out.write_text(json.dumps(dict(rows=rows,levels=[len(n) for n in nodes]),separators=(',',':'))+'\n')
+              print('TIME_OUT',part,len(rows),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          TIMEX
+          python -u time_exchange.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2223-exchange-time-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/exchange-time-${{ matrix.part }}.json
