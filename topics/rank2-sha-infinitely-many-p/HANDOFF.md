@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b5a6602bb5f73320e34fe205d1dcfdaea1231033
+最近读过的提交：cecc429a63feb9013a7c00f2a0e63efff29d54a7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1827：Two vanishing moments for every ring class character of order p without tame acyclicity
-
-对任意类数和所有与原水平互素的导子，正号剩余维数至少三迫使全部 p 阶环类角色的两枚原矩消失，去掉驯局部无同调限制。[完整证明](results/R1827-two-vanishing-moments-for-every-ring-class-character-of-order-p-without-tame-acyclicity.md)。
-
 ### R1828：An intrinsic inert logarithm and the whole harmonic theta series for the original primary
 
 惰性辅助素数的权与起点无关。所有嵌入壳给完整环类导数，正号剩余维数至少三迫使整张权二分之七的调和 theta 消失。[完整证明](results/R1828-an-intrinsic-inert-logarithm-and-the-whole-harmonic-theta-series-for-the-original-primary.md)。
@@ -39,3 +35,7 @@
 ### R1830：The companion inert lattice and the integral of the whole weighted theta series
 
 两张互补格的 U_p 互换各带一个 p，原正号剩余维数至少三时每个系数的赋值至少为指标的赋值加一。[完整证明](results/R1830-the-companion-inert-lattice-and-the-integral-of-the-whole-weighted-theta-series.md)。
+
+### R1831：A weight-five contraction with an index bound independent of the inert conductor
+
+将惰性辅助方向与奇一元 theta 配对。权五的原配对是否非零可用与辅助导子无关的线性指标界检验。[完整证明](results/R1831-a-weight-five-contraction-with-an-index-bound-independent-of-the-inert-conductor.md)。
