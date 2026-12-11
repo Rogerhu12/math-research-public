@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：da881816f045b8c8730d1f0a77174bd354b4cd5a
+最近读过的提交：697d03ba4bb8fcc0040d12cbe334ad4df2a7b5cd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -20,10 +20,6 @@
 
 ## 新增数学结论
 
-### R2014：The absolute lattice indices of the single theta class and the original elliptic units in the high anticyclotomic Mordell–Weil lines
-
-在原惯性反分圆塔的高秩一层，原椭圆单位与整除所得单 theta 点在饱和 Mordell–Weil 格内的绝对指数分别为 λ_B+t 与 λ_H+t，且严格对偶的有限 p 挠恰为 κ[[T]]/(T^t)。[完整证明](results/R2014-the-absolute-lattice-indices-of-the-single-theta-class-and-the-original-elliptic-units-in-the-high-anticyclotomic-mordell-weil-lines.md)。
-
 ### R2015：The actual theta coordinate over a rational deformation and the integral trace kernels over the reflection fields
 
 原物理商 F=D_C/D_B 在真有理参数 Z 上整降，局部化为 F 的全局类可在 Q 上取整。高阶专化落入反射固定域迹核阿贝尔簇的整有理点格，这些簇在 K 上单且维数随层增大。[完整证明](results/R2015-the-actual-theta-coordinate-over-a-rational-deformation-and-the-integral-trace-kernels-over-the-reflection-fields.md)。
@@ -31,3 +27,7 @@
 ### R2016：The split ring class system of companion quotients and its exact central value ratio
 
 任意多个合格分裂辅助的同伴曲线点群在整群环上由交换源自由生成。两个源的商满足逐个忘去辅助的分布式。对每个满支撑特征，Yuan–Zhang–Zhang 公式把商的绝对值平方精确化为 $A/C$ 的原始 CM 中心值比乘固定常数，分母和公共 $B$ 导数均非零。各分裂处的归一局部积分同为 $s/(s-1)^2$。[完整证明](results/R2016-the-split-ring-class-system-of-companion-quotients-and-its-exact-central-value-ratio.md)。
+
+### R2017：The exact usual primary in the first split coefficient of the actual companion quotient
+
+对任一足够大 $p$ 和任意 $h$，选 $\mathrm{Fr}_{\mathfrak s}|A[p^h]=1$、三次标记和点行列式非零的分裂辅助。原商一阶 $a$ 满足 $(a\bar a)=\mathrm{Fitt}_0(\Sha(A/\mathbf Q)[p^h])$。单导测试行的消失消掉了跨 Frobenius 修正和两条纯二次轴。特别地 R2002 的 $c_p\ne0$ 当且仅当 $\Sha(A/\mathbf Q)[p]=0$。[完整证明](results/R2017-the-exact-usual-primary-in-the-first-split-coefficient-of-the-actual-companion-quotient.md)。
