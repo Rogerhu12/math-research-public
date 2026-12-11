@@ -67,3 +67,7 @@ R1870 excludes a fixed pole for the R1836 half-time rim. R1878 instead solves th
 R1894, commit a972fae58e7b6e3c7d80da6ea1d399ef2cc97f27, retains original accepted states at 14 and 22 steps of 20 and 28. Both stalled on the next step with 18 rejected trials. Their independent physical returns ran without a further optimizer step. For the new joint solve restore only the 22-step state, lift its coefficients with no change to the field and add integrated exterior derivative control. Keep the early phases on independent grids.
 
 R1865 and R1873 concern the 206.400 area form and moving saddle disks. The closed thick movie has a fixed area form everywhere. The actual shortest-path upper bound forces a material ratio above 1.15. R1907 and R1915 solve global Codazzi on other fixed metrics but do not solve Gauss on the free annuli. R1919 lengthens an actual crossing in a new initial metric. All three finite R1923 words returned under run 48756442242 and none passed the geometric conditions. Keep initial thickness and actual path length on the same body in subsequent designs.
+
+## Older provenance notes
+
+Eight archival provenance tables in computations with no named consumer in the current scripts use their original name plus .gz. Run `python scripts/restore_provenance_notes.py /tmp/larger-originals` from the topic to expose those JSON files under their original relative names, or supply the topic as the destination for a historical reader using in-place paths. This is a lossless packaging change only.

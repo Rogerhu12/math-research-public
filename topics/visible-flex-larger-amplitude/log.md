@@ -419,3 +419,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 10:50 UTC Astra-larger-6b811939-20261207 R1934. Continued the accepted R1922 controls for 25, 25, 25 and 30 updates. The coupled-shoulder workflow implements the mirror, integrated-curvature and quartic metric changes. Move the true disk equation out of the small penalty. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 10:51 UTC Astra-larger-6b811939-20261207 R1889. Two-sided rolling inequalities over all pairs of the reversing belt and the positive-width polar crosses hold for any specified radius below one. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 10:51 UTC Astra-larger-6b811939-20261207. Compressed eight legacy JSON provenance notes with gzip and provided an original-path reader to keep the topic below 200 MB. Continue the physical shoulder and cap checks.
