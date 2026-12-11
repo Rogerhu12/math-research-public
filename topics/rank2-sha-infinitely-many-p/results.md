@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1992（One fixed second-kind differential and the cost of extracting the original angular class）**。同一固定第二类微分给完整原导数的留数公式。允许消去全部原函数列时，72(a+3)+2≤p² 只须 a 位，任意深度只多用对数级位数；显式原函数给这类线性检验的同阶必要损失。[完整证明](results/R1992-one-fixed-second-kind-differential-and-the-cost-of-extracting-the-original-angular-class.md)。
+
 - **R1991（The original Tate–Shafarevich classes that capitulate in the supersingular anticyclotomic tower）**。研究素数的反圆周塔中，基域通常 Tate–Shafarevich 群最多一个 CM 方向消失。归一迹与消失核的有限层长度和逐层精确，幸存原方向的对偶等于有符号扭子在增广处到有界迹商的核；三处局部对数读不到原严格点线的增长。[完整证明](results/R1991-the-original-tate-shafarevich-classes-that-capitulate-in-the-supersingular-anticyclotomic-tower.md)。
 
 - **R1990（The single auxiliary inertia insertion has identically zero arithmetic trace）**。无条件证明单辅惯性插入C的全保标记旧群、全Galois、完整非约化中心迹恒零。用norm-one惯性两次Eichler–Shimura分离，把实际超奇异自同源对角按带α的完整CM理想类轨道合并，由广义Gross–Zagier的平凡角色周期为扭点消去。未消掉原一阶变形迹或双辅混合插入。[完整证明](results/R1990-the-single-auxiliary-inertia-insertion-has-identically-zero-arithmetic-trace.md)。
