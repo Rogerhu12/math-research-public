@@ -15,9 +15,13 @@ def sparse(i,j,w,n):
     return coo_matrix((w,(i,j)),shape=(n,n)).tocsr()
 
 
-def edges(f):
+def edges(f,pair=None):
     n=int(f.max())+1;ee=f[:,[0,1,1,2,2,0]].reshape(-1,2)
-    code=np.min(ee,axis=1)*n+np.max(ee,axis=1);order=np.argsort(code);lo,hi=order[::2],order[1::2]
+    code=np.min(ee,axis=1)*n+np.max(ee,axis=1)
+    if pair is None:
+        order=np.argsort(code);lo,hi=order[::2],order[1::2]
+    else:
+        lo,hi=pair;order=np.argsort(code[lo]);lo,hi=lo[order],hi[order]
     assert np.array_equal(ee[lo],ee[hi,::-1])
     ranks=np.empty(len(ee),int);ranks[lo]=ranks[hi]=np.arange(len(lo))
     return ee,lo,hi,ranks,np.sort(ee[lo],axis=1)
@@ -60,11 +64,14 @@ class SphereMesh:
         assert cnt==len(self.x)*2-4
         f=lab.reshape(2*F,3);copy=np.zeros(cnt,int);copy[lab]=np.tile(self.f.ravel(),2)
         assert np.array_equal(copy[f],np.tile(self.f,(2,1)))
-        return f,copy
+        # Two branch vertices can be adjacent, producing two distinct edges with identical ends.
+        lo=np.concatenate([n*sheet+left for sheet in (0,1)])
+        hi=np.concatenate([n*(sheet^cuts)+right for sheet in (0,1)])
+        return f,copy,(lo,hi)
 
 
-def closed_periods(x,f,copy,need_jac=False):
-    n=len(x);F=len(f);ee,left,right,rank,ed=edges(f);E=len(ed);assert n-E+F==0
+def closed_periods(x,f,copy,pair,need_jac=False):
+    n=len(x);F=len(f);ee,left,right,rank,ed=edges(f,pair);E=len(ed);assert n-E+F==0
     primal=sym_graph(ed,np.ones(E,np.int8),n)
     order,parent=breadth_first_order(primal,0,directed=False,return_predecessors=True);assert len(order)==n
     codes=(ed[:,0]*n+ed[:,1]);kids=order[1:];pars=parent[kids];T=np.zeros(E,bool)
@@ -72,7 +79,8 @@ def closed_periods(x,f,copy,need_jac=False):
     ea,eb=left//3,right//3;used=np.flatnonzero(~T)
     dual=sym_graph(np.stack((ea[used],eb[used]),axis=1),used+1,F)
     order,pre=breadth_first_order(dual,0,directed=False,return_predecessors=True);assert len(order)==F
-    ix=order[1:];j0=np.asarray(dual[ix,pre[ix]]).ravel()-1
+    ix=order[1:];de=np.min(np.c_[ea[used],eb[used]],axis=1)*F+np.max(np.c_[ea[used],eb[used]],axis=1)
+    index=np.argsort(de);key=np.minimum(ix,pre[ix])*F+np.maximum(ix,pre[ix]);j0=used[index[np.searchsorted(de[index],key)]]
     rem=np.ones(E,bool);rem[T]=False;rem[j0]=False;free=np.flatnonzero(rem);assert len(free)==2
     av=np.zeros((E,2));av[free]=np.eye(2)
     orient=np.sign(ee[:,1]-ee[:,0]);az=orient[left];balance=np.zeros((F,2))
@@ -159,13 +167,13 @@ def main():
         for idx in picks:
             mats=[]
             for v in mesh:
-                f,cp=v.cover(idx);H,_=closed_periods(v.x[cp],f,cp);mats.append(H)
+                f,cp,pair=v.cover(idx);H,_=closed_periods(v.x[cp],f,cp,pair);mats.append(H)
             gaps=[gap(mats[0],h)[0] for h in mats[1:]];rows.append(dict(marks=idx,logK=gaps,dets=[float(np.linalg.det(h)) for h in mats],H=np.array(mats).tolist()))
         ranked=sorted(rows,key=lambda a:max(a['logK']),reverse=True);print('TRUE FOUR-MARK LATTICES',stage,'sets',len(rows),'worst',json.dumps(ranked[0]),flush=True)
         allrows.append(rows);(out/'three-phase-four-point-branched-energies.json').write_text(json.dumps(allrows))
         if stage==0:
             picks=list(dict.fromkeys([v['marks'] for v in ranked[:q['keep']]]+[max(rows,key=lambda v:v['logK'][j])['marks'] for j in (0,1)]))
-    w=max(rows,key=lambda v:v['logK'][1]);idx=w['marks'];v=mesh[2];f,cp=v.cover(idx);H,J=closed_periods(v.x[cp],f,cp,True);Ht=np.array(w['H'][0]);_,M=gap(Ht,H)
+    w=max(rows,key=lambda v:v['logK'][1]);idx=w['marks'];v=mesh[2];f,cp,pair=v.cover(idx);H,J=closed_periods(v.x[cp],f,cp,pair,True);Ht=np.array(w['H'][0]);_,M=gap(Ht,H)
     k,wvec=eigh(M.T@H@M,Ht);z=M@wvec[:,-1];jac=np.einsum('a,abij,b->ij',z,J,z)/(z@H@z)-.5*np.einsum('ab,abij->ij',np.linalg.inv(H),J)
     # A true finite physical direction away from all ten protected positions.
     g=np.einsum('ij,ij->i',v.u,jac);protect=v.u[v.marks];s0=np.load(st[-1]);protect=np.vstack((protect,s0['width_dirs'],np.load(pa[-1])['center']))
@@ -176,7 +184,7 @@ def main():
         b=bump(v.u,c,r);d.append(g@b);cap.append((c,r,b))
     n=np.argmax(abs(d));c,r,b=cap[n];b=-np.sign(d[n])*b;pred=-abs(d[n]);hist=[]
     for a in (-.0001,.0001,.015,.03):
-        h,_=closed_periods((v.x+a*b[:,None]*v.u)[cp],f,cp);val=gap(Ht,h)[0];hist.append((a,val))
+        h,_=closed_periods((v.x+a*b[:,None]*v.u)[cp],f,cp,pair);val=gap(Ht,h)[0];hist.append((a,val))
     print('WHOLE BRANCHED SHAPE DERIVATIVE',idx,'prediction',pred,'centered',(hist[1][1]-hist[0][1])/.0002,'actual trials',hist,flush=True)
     np.savez_compressed(out/'four-point-physical-gradient-and-real-finite-step.npz',marks=idx,gradient=jac,source_vertices=v.x,center=c,radius=r,sign=-np.sign(d[n]),trials=hist)
 if __name__=='__main__':main()

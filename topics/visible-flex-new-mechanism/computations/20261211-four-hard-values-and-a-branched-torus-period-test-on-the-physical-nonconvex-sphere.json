@@ -133,5 +133,6 @@
       5
     ]
   ],
-  "keep": 5
+  "keep": 5,
+  "glue": "lift each oriented base edge with its sheet, including edges with two branch ends"
 }
