@@ -23,3 +23,5 @@
 2026-12-11 23:23 UTC Astra-larger-6b811939-20261207 R2100. Separately removed each physical rim from the signed shoulder test. Two waist-only witnesses exceed one under independent quadrature; the other two selected directions remain below .72. The osc-frozen-metric workflow checks both one-sided loads. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 23:37 UTC Astra-larger-6b811939-20261207 R2194. Use short geodesics and the old chord projection to remove the tangent-rotation hypothesis. Compare the new physical fields with this test. Update open.md and the global gaps with the new shape, spline and exact cap checks. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 23:40 UTC Astra-larger-6b811939-20261207 R2309. Reduced the full-strength Gram cover to 333 open roots and certified the complete quarter-strength enlarged simplex. Refine the remaining joint Bernstein regions. The spatial four-fans workflow refines the 333 remaining metric cells without repeating the resolved ones. Continue the whole metric and tube checks on the current physical inputs.

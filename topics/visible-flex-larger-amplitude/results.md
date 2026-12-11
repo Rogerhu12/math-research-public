@@ -27,3 +27,5 @@
 - [R2100](results/R2100-outer-rim-zero-tests-isolate-the-physical-waist-load.md) isolates two waist-only signed tests whose independent ratios are 1.099918 and 1.099658. Their fields vanish identically on the polar rim, so their exact weak condition is independent of every possible polar trace.
 
 - [R2194](results/R2194-reach-transfer-from-length-distortion-and-a-short-chord-test.md) On R2151 a position change up to 4e-6 with the one-ppm metric and curvature at most 3.0229 preserves reach .330796. No separate bound on tangent rotation is needed. A continuous scalar selector enforces the tests. A separate design window permits a changed initial shape within .00008 and curvature up to 3.0234 under the stated length test.
+
+- [R2309](results/R2309-joint-time-and-material-derivatives-close-most-full-strength-metric-roots.md) Common time controls and material Hessian bounds close 20,403 of 20,736 full-strength Gram roots and certify the entire quarter-strength spline simplex.
