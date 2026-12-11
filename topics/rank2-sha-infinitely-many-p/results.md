@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1905（The study-prime tower, prescribed full moments and exact ordinary and signed orders）**。将辅助塔改用研究素数 p 本身，核清 p 整除旧类数时的实际自由商层。真扭群一阶矩在任意前缀正比例取遍 Fp。普通与超奇异两类相容约化幂级数均有 μ=0，给出有限层精确阶数和偶性，任一 λ=0 等价于原 −w 总和非零。[完整证明](results/R1905-the-study-prime-tower-prescribed-full-moments-and-exact-ordinary-and-signed-orders.md)。
+
 - **R1904（Both study-prime types on one bounded integer Brandt table and the absolute factor twenty-four）**。将双惰辅助素数的固定整数 Brandt 表推广到所有充分大的研究素数，按通常主部指数控制混合坐标。相反角色的交叉比较相乘去掉参考曲线异常条件。同一批素数对的完整 EE、ER 张量若目标失败最终均被 24 杀掉。[完整证明](results/R1904-both-study-prime-types-on-one-bounded-integer-brandt-table-and-the-absolute-factor-twenty-four.md)。
 
 - **R1903（Prescribed full torsion traces at fixed Artin origins in every vertical prefix）**。一次固定 q-Artin 原点。取 l 惰、l≡1 mod n 且足够大，用 Cornut–Vatsal 的同时约化和唯一的 w-Frobenius 二元关系，证明每个 Γ 前缀中深层正比例的单个竖直坐标可同时实现任意预设的全部旧类扭群纤维迹。全 D 和所有 q 线的一阶矩可同取 1 mod n，只余 Γ 方向的总和。[完整证明](results/R1903-prescribed-full-torsion-traces-at-fixed-artin-origins-in-every-vertical-prefix.md)。
