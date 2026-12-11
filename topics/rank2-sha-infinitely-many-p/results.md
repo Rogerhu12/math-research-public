@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1872（The Smith factors of actual three-prime Heegner matrices and the entire usual primary）**。导子389固定两枚辅助素数后，全部三素数原导数在新素数处的读值矩阵有非零三阶子式与整个通常主部有限等价。有限时实现全部 Smith 因子，无限时每一精度同时经秩二自由模分解。[完整证明](results/R1872-the-smith-factors-of-actual-three-prime-heegner-matrices-and-the-entire-usual-primary.md)。
+
 - **R1871（The moving discriminant of the single marked coordinate and its cost for the actual inverse）**。用原非扭零点的 CM 原始分母理想给出每个固定方向差值范数的准确极限，证明单一标记坐标的外判别式对轨长超线性，并量化以它插值真实第三逆所需的外分母。[完整证明](results/R1871-the-moving-discriminant-of-the-single-marked-coordinate-and-its-cost-for-the-actual-inverse.md)。
 
 - **R1870（Large rank after the final lattice sum on equal-length paths with one actual initial edge）**。固定格与一条实际首边不变，保留同一充分大偶长度的各返回路径。经过完整 Λ 范数求和后，分列矩阵仍有至少 r 的 1/2−ε 次幂的常数倍秩；全体指定素指标可由线性组合独立读出。仍须控制原来的同长列和。[完整证明](results/R1870-large-rank-after-the-final-lattice-sum-on-equal-length-paths-with-one-actual-initial-edge.md)。
