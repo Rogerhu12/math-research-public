@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2084（A growing independent set in the local Kummer group of the original ordinary CM orbit）**。在全部充分大强分裂普通 p，原 C 微分的 conductor-p CM 真轨在指定有限局部域内模连接 CM 同源具有至少 exp((log 2−o(1))log p/loglog p) 维的显式独立集。同一旧模曲线的 cyclic L 退化映射给出实际正指数单位矩的满列秩矩阵；有限傅里叶反演逐项支付 p 分母。[完整证明](results/R2084-a-growing-independent-set-in-the-local-kummer-group-of-the-original-ordinary-cm-orbit.md)。
+
 - **R2083（Small CM derivatives and near-uniform nonvanishing of the original shifted Abel quotient）**。每个区间 $[x,2x]$ 中除至多 $O(\log\log x)$ 个分裂素数外，原固定微分的指定 Teichmüller 角在所有有限野角色同时非零。用低阶 CM 导数的算术高度找整盘单位角，再以椭圆对数独立性共轭回指定角。除相对密度零外，实际导子 $p$ 轨道在整个 $F^{\rm ab}$ 上给 $\gg p/(\log p(\log\log p)^3)$ 个不同驯方向的模 $\pi$ 独立类。[完整证明](results/R2083-small-cm-derivatives-and-near-uniform-nonvanishing-of-the-original-shifted-abel-quotient.md)。
 
 - **R2082（The ordinary physical first derivative detects finiteness in both directions and its mixed point height fixes the scale）**。每一充分大的普通分裂素数，原重复素壳、度九十物理截面和点商首导非零均等价于通常整个 p 主部有限。用两条原始 Katz 分支的圆分特化核实充要，并由严格 Mordell–Weil 方向和惯性辅助有限奇异配对给出带两枚 ordinary Euler 因子的定向 Bockstein 系数。[完整证明](results/R2082-the-ordinary-physical-first-derivative-detects-finiteness-in-both-directions-and-its-mixed-point-height-fixes-the-scale.md)。

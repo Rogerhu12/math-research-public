@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：656017b51c1ad2dd8cac18288d8550fab62fb784
+最近读过的提交：d3c817e048f455cac715158ab87dd0c75be97cfd
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2078：Full Kummer rank of the individual quasi-canonical CM points in one fixed elliptic power
-
-两原权二微分经固定 CM Jacobian 商分解到 E₁^d；真正导子 N 的单一准规范点在此幂的 2d 个有理坐标具有一致正定高度 Gram。以 Baker–Silverman 和 Minkowski 证明对 q≫(log N)^d 即使在固定域的最大阿贝尔扩张上模 q 仍全独立，于两分裂方向分别得到完整 Kummer 扩张。[完整证明](results/R2078-full-kummer-rank-of-the-individual-quasi-canonical-cm-points-in-one-fixed-elliptic-power.md)。
 
 ### R2079：The ordinary Brandt measure of the repeated shell and the physical norm logarithm of the marked weight-two form
 
@@ -43,3 +39,7 @@
 ### R2083：Small CM derivatives and near-uniform nonvanishing of the original shifted Abel quotient
 
 每个区间 $[x,2x]$ 中除至多 $O(\log\log x)$ 个分裂素数外，原固定微分的指定 Teichmüller 角在所有有限野角色同时非零。用低阶 CM 导数的算术高度找整盘单位角，再以椭圆对数独立性共轭回指定角。除相对密度零外，实际导子 $p$ 轨道在整个 $F^{\rm ab}$ 上给 $\gg p/(\log p(\log\log p)^3)$ 个不同驯方向的模 $\pi$ 独立类。[完整证明](results/R2083-small-cm-derivatives-and-near-uniform-nonvanishing-of-the-original-shifted-abel-quotient.md)。
+
+### R2084：A growing independent set in the local Kummer group of the original ordinary CM orbit
+
+在全部充分大强分裂普通 p，原 C 微分的 conductor-p CM 真轨在指定有限局部域内模连接 CM 同源具有至少 exp((log 2−o(1))log p/loglog p) 维的显式独立集。同一旧模曲线的 cyclic L 退化映射给出实际正指数单位矩的满列秩矩阵；有限傅里叶反演逐项支付 p 分母。[完整证明](results/R2084-a-growing-independent-set-in-the-local-kummer-group-of-the-original-ordinary-cm-orbit.md)。
