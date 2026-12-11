@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1d8f860f324e5d0786926a97b855ce1678281b45
+最近读过的提交：4303d535efbfae0953c538d0b40a76b1747225d6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[原 Hankel 换列的固定 beta 积分](notes/2026-12-11-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)及[真实标记的 Lamé 残数](notes/2026-12-11-the-actual-marked-residues-on-the-commutator-elliptic-curve-and-their-return-at-the-ordinary-critical-points-of-a-fixed-lame-equation.md)保留完整原列、椭圆端点及除 $p$ 分子。分母方程固定，原随 $p$ 变化的完整分子仍须非零。
 
 ## 新增数学结论
-
-### R1982：A single line in every visible old simple type at two, three and five
-
-在真行列式陪集上由末端新性与共轭提取2、3、5处主同余特征迹，并投单个旧局部简单型中的一条线。进一步以实际稳定子插入完全分离5端简单型，3端最多留6种、2端最多2种，故每个细化迹至多涉及12种旧表示类型。未界定全局Galois重数或证明对角非零。[完整证明](results/R1982-a-single-line-in-every-visible-old-simple-type-at-two-three-and-five.md)。
 
 ### R1980补证：Complementary Jacobi quadrature and a linear window of complete marked residue moments
 
@@ -35,3 +31,7 @@
 ### R1985：The exact period loss of the raw Robert coverings and the Mordell–Weil representative of the marked second column
 
 原两条 Robert 覆盖沿反圆分塔每遇一个秩一奇偶层其真实 period 和 index 精确降一次 p，并显式构造原二次权的 Mordell–Weil 代表。所有连续权给整点，固定三次域的一个无限层素位上两曲线的整 Kummer 像合计满射。[完整证明](results/R1985-the-exact-period-loss-of-the-raw-robert-coverings-and-the-mordell-weil-representative-of-the-marked-second-column.md)。
+
+### R1986：Quaternionic amplification of the complex size of the same integral marked CM projection
+
+用保留旧标记的四元数算子，对实际整 CM 投影的固定傅里叶坐标给出全惯素数 p^(−4/3+ε) 的复界及相对密度一的 p^(−3/2+ε) 界。如原判据消失而经典投影非零，固定有限坐标中有一个外分母至少为 p^(5/2−ε) 量级（密度一）。[完整证明](results/R1986-quaternionic-amplification-of-the-complex-size-of-the-same-integral-marked-cm-projection.md)。
