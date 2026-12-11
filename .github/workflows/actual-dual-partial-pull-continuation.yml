@@ -19,8 +19,8 @@ jobs:
           import datetime,json,os,re,signal,subprocess,time
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
-          EXPECTED={'README.md':'1fff1350e3f34c921da767202ecfc0d36fcd8776',TOPIC+'/README.md':'aeb3e498c9d8ae4bd7da8367ee214a3831c67de8'}
-          PRIVATE='039afd6917d8ada54cc3431f0e51b9f15558b817'
+          EXPECTED={'README.md':'1e181a8a138367316f92707e3a5cd37fff8ce84c',TOPIC+'/README.md':'aeb3e498c9d8ae4bd7da8367ee214a3831c67de8'}
+          PRIVATE='7f2a97ac64011e118d634c1278c0d2535865dfc7'
           def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
           base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
           stage=os.environ['STAGED_BRANCH']
@@ -74,6 +74,9 @@ jobs:
             if run(public,'diff','--cached','--quiet',check=False).returncode:
              if int(git(public,'rev-list','--count','FETCH_HEAD..HEAD')):git(public,'commit','--amend','--no-edit')
              else:git(public,'commit','-m','更新唯一的规则阅读位置')
+            changed=git(public,'diff','--name-only','FETCH_HEAD...HEAD').splitlines()
+            if any(f!=handoff for f in changed):raise ValueError("unexpected path")
+            print(git(public,'diff','--stat','FETCH_HEAD...HEAD'),flush=True)
             if not run(public,'push','origin','HEAD:main',check=False).returncode:break
             if update(public,EXPECTED):raise RuntimeError('retry with the new main after rebase')
            print('BOTH_MAINS_CURRENT',flush=True)
