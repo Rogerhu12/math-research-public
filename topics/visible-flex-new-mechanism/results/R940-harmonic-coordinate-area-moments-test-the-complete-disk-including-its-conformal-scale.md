@@ -1,6 +1,6 @@
-# Dirichlet coordinates and the missing interior density of a marked disk
+# A mixed energy bound for moments of two moving disks and an explicit ray constant
 
-**Proved.** The [two-disk Dirichlet tests](./R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) cannot detect an interior conformal rescaling. The area distribution in two harmonic coordinates restores this missing information for the radial disk problem. It also gives quantitative tests for any common comparison metric, without requiring the registration of the interiors as input. Both statements concern the same material disk with prescribed boundary marking.
+**Proved.** This specializes the [registered harmonic disk criterion](./R940-two-harmonic-disks-and-their-area-moments-characterize-a-whole-sphere-with-the-registered-circle-action.md) and [physical moment adjoints](./R940-two-global-adjoint-potentials-give-the-full-physical-shape-pressure-and-a-zero-defect-stationarity-criterion.md) to comparisons of different, generally nonconformal harmonic maps on the moving oval. The bound below uses the two physical energy norms separately, needs no first Dirichlet eigenvalue for this chart and allows nonzero residuals in either solve. Both disks use the same material boundary marking.
 
 ## A necessary condition independent of interior registration
 
@@ -36,16 +36,9 @@ Integrate $f_u$ from the waist, using $|f_u|\le\sqrt D|\nabla f|$ and Cauchy–S
 
 For an approximate extension $Y_i$ with exact trace suppose $|E_i(Y_i,v)|\le r_i\sqrt{E_i(v)}$ for zero-boundary tests. Subtraction gives $\sqrt{E_i(Y_i-Z_i)}\le r_i$. Use $E_t(Y_t)$ in (1) and add $\operatorname{Lip}(P)\sum_i\sqrt{A_i}C_i r_i$ if the left hand side uses $Y_i$ projected to the closed unit disk. Projection cannot increase distance to $Z_i$. In an oriented chart each component flux $D_i dY_i^k$ can be compared to a rotated gradient $(b_a,-b_u)$ of a regular single-valued scalar. The rotated gradient pairs to zero with zero-boundary differentials by integration by parts. Thus one may take $r_i^2$ equal to the sum over components of squared $D_i^{-1}$ norms of the differences, integrated in coordinate measure. Minimizing only on a finite test subspace does not by itself give this estimate.
 
-## Exact radial criterion
+## Choice of moments in the solver
 
-Suppose each harmonic pair is a regular orientation-preserving diffeomorphism onto the unit disk with the prescribed trace. For construction assume the inverses have the requisite spatial regularity and continuous time dependence. Then the following are equivalent.
-
-1. The inverse harmonic maps give the same radial conformal metric $\Lambda(|z|)^2|dz|^2$ in the marked disk at every clock.
-2. At each clock $E_i(Z_i)=2\pi$. All moments $\int Z_i^j\bar Z_i^k\,d\mu_i$ for nonnegative integers $j\ne k$ vanish and for $j=k$ are independent of the clock, including the total area at $j=k=0$.
-
-A conformal metric has Euclidean Dirichlet form in this chart, proving necessity. Conversely in an oriented orthonormal frame the squared Hilbert–Schmidt norm of $dZ$ minus twice its oriented Jacobian is the sum of the two squared Cauchy–Riemann errors. The integrated Jacobian is $\pi$ by change of variables. Thus energy equality implies conformality everywhere by continuity. In the marked disk the physical area measure is now exactly the conformal factor squared times Euclidean area. The mixed moments are rotation invariant and common across clocks. Polynomials in $z,\bar z$ are dense in continuous functions on the closed disk, for example by extending to a square by projection and using tensor Bernstein polynomials there. Hence the measures agree and are rotation invariant. Their continuous densities agree pointwise and are radial.
-
-For already conformal diffeomorphisms equality of all moments across clocks suffices for a common possibly nonradial metric. A radial conformal disk regular at center and boundary recovers the prescribed harmonic coordinates uniquely by the zero-trace energy identity. Doubling still requires the spatial jets at the waist and center, embedding, thickness, both displacements and refinement. Finite collections of moments give objectives and tests.
+We use the [established characterization](./R940-two-harmonic-disks-and-their-area-moments-characterize-a-whole-sphere-with-the-registered-circle-action.md#comparing-genuinely-different-physical-disks-at-two-or-more-times) in the following normalization. In the radial conformal case the total energy of the cosine and sine pair is $2\pi$ here, twice the half-energy used there. Off-diagonal moments must vanish, and diagonal moments must agree between clocks, including total mass. The real disk polynomials in the present calculation are finite linear combinations of those moments. For nonconformal charts the full exact characterization there also uses the three energy measures. Inequality (1) applies to the mass test without assuming conformality on either side.
 
 ## Physical adjoints
 
