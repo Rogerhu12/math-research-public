@@ -14,7 +14,7 @@
 
 [腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。 [联合实解](computations/20261211-free-regular-waist-angle-and-implicit-physical-cap.json) 从真实末形16498534617恢复。
 
-[实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 只由两极给R≥.2848，1ppm共同径g迫短轴全长>2.0481597、累计外行>.11598、最大外坡>.1953；接真实双轴长度及面积总H。
+[实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 1ppm迫短轴长>2.0481597、累计外行>.11598。旧实两轴长差.0373，17个新实支撑已同长且同面积总H，独网四量残差<2.23e−13；仍须同物全谱全管。 [四根全导实算](computations/20261211-actual-registered-gram-on-the-four-integral-physical-branch.json)。
 
 [全部当前证明、输出与计算入口](open.md)。新物须独自证全时管、双幅和同一固定g，再冻结全部输入精化。旧几何证不迁移给新数组。
 
