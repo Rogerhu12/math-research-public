@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2170（The whole original residual Tate–Shafarevich group in one degree-square reflection field with the smallest possible rank gain）**。E225 每充分大分裂 p 和指定原 Sha[p] 偶维 s 子空间（含全群）在一个 p² 次反射域内恰为完整 WC 限制核。s 条孤立方向各一份真点，其余零。对任意容许的非交换 p 群扩张也有 $(p-1)\log_p|\mathrm{cap}|\le\operatorname{rank} E(B)-2$，构造达到等号。[完整证明](results/R2170-the-whole-original-residual-tate-shafarevich-group-in-one-degree-square-reflection-field-with-the-smallest-possible-rank-gain.md)。
+
 - **R2169（The true inert weight reflection and the carry-free transport of the complete mixed angular table）**。对原 E225 混合表取有理迹得到完整反射矩 $M_{-i}=M_i=M_i^p$，零矩读原惯性首位。用纠正 sigma 的 Newton 族将互补楔积搬到固定权、所有块与任意进位，共振差商在 $p^k\mid d,a$ 时以 $p^{k+1}$ 精度恢复完整原导。删对角的同一有理 Gram 矩阵在所选 $p+1\mid r$ 的坏首位秩至多 $\lceil(p+1)/12\rceil$。[完整证明](results/R2169-the-true-inert-weight-reflection-and-the-carry-free-transport-of-the-complete-mixed-angular-table.md)。
 
 - **R2167（The sharp global test lattice and the linear threshold for successive denominator jumps）**。用原度九十截面的有理导数构造同时检验全部普通素数的整值多项式格。最优对数逼近给精确循环商及每个前缀的实际分母。相邻公分母之比除以次数无界，当且仅当无穷多个分裂处的整个通常主部有限，任意稀薄支撑亦适用。[完整证明](results/R2167-the-sharp-global-test-lattice-and-the-linear-threshold-for-successive-denominator-jumps.md)。
