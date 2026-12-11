@@ -465,3 +465,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.601.** [Exact elimination of the connection term using two short Shintani jets](results/R57-601.md). H乘任意同源拉回均全纯。真实trace求一阶jet得nJ(a)=bar n C(a)+aB(a)，C、B仅依模n类；两同类代表的截距精确给C。每个非零素数剩余类可取两个范数小于l的代表，整个二次矩因而是线性次数全纯jet的完整和，无未知连接项。
 
 - **R57.602.** [Holomorphic probes give a finite set of coefficients for every complete row](results/R57-602.md). 将两个全纯截面放入E1平方，完整斜率迹下降到固定极化次数的高斯CM曲面；有限Hermitian类、酉正交及全处整性给全行统一有界的高斯整数有限值集。选秩零E1探针，完整矩仅乘(π−1)固定单位；全矩等于固定项数的各类全邻居乘积对数。
+
+- **R57.603.** [Integral isometries on complete theta spaces and conjugate coefficient classes](results/R57-603.md). 归一同源在固定整格上是双向等距，所有允许路径的完整线性传递只有有限种。同一完整theta标记的两传递只差μ4；原整行颜色精确满足共轭反演与全类乘积等式。
