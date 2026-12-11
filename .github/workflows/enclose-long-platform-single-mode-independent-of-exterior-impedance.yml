@@ -1,8 +1,8 @@
-name: Complete rolling complement and physical Dirichlet variation
+name: Actual curvature mass and a material ball on the rolling sphere
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261211-full-complement-traces-and-southern-shape-step-on-the-through-going-roll.json
+      - topics/visible-flex-new-mechanism/computations/20261211-one-mark-positive-cap-versus-planar-terminal-ball.json
 permissions:
   contents: read
   actions: read
@@ -14,8 +14,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_curved_complement_of_the_rolling_saddle_by_twelve_dirichlet_traces_and_true_southern_support_variations.py
-            /topics/visible-flex-new-mechanism/computations/20261211-full-complement-traces-and-southern-shape-step-on-the-through-going-roll.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_positive_curvature_mass_in_one_marked_ball_of_the_full_rolling_sphere.py
+            /topics/visible-flex-new-mechanism/computations/20261211-one-mark-positive-cap-versus-planar-terminal-ball.json
             /topics/visible-flex-new-mechanism/scripts/r940_follow_a_nonreturning_material_saddle_all_the_way_through_the_true_positive_rolling_sphere_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_carry_a_two_dimensional_compact_curvature_source_through_a_real_cylindrical_rolling_port_with_nonzero_outgoing_height_and_slope.py
             /topics/visible-flex-new-mechanism/computations/20261211-a-broader-open-saddle-reaching-the-positive-cap-without-a-cylindrical-return.json
@@ -45,11 +45,11 @@ jobs:
           python-version: '3.12'
       - name: Install directed arithmetic
         run: |
-          python -m pip install --only-binary=:all: numpy python-flint scipy triangle
-      - name: Solve the registered exterior disk and change its physical support
-        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_curved_complement_of_the_rolling_saddle_by_twelve_dirichlet_traces_and_true_southern_support_variations.py topics/visible-flex-new-mechanism/computations/20261211-full-complement-traces-and-southern-shape-step-on-the-through-going-roll.json topics/visible-flex-new-mechanism/computations/20261211-a-broader-open-saddle-reaching-the-positive-cap-without-a-cylindrical-return.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
+          python -m pip install --only-binary=:all: numpy python-flint scipy
+      - name: Enclose the two entire marked metric balls
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_positive_curvature_mass_in_one_marked_ball_of_the_full_rolling_sphere.py topics/visible-flex-new-mechanism/computations/20261211-one-mark-positive-cap-versus-planar-terminal-ball.json topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json report
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: full-complement-rolling-sphere-energy-and-physical-correction
+          name: directed-one-mark-ball-and-positive-cap-curvature-mass
           path: report/
