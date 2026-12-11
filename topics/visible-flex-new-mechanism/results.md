@@ -516,3 +516,5 @@
 - R940 已证明 [四时刻与两组平衡切架](results/R940-four-times-and-two-balanced-frames-eliminate-the-full-static-material-tensor-on-a-moving-surface.md) 固定任意实际材料图，全时最优静态二阶张量的相对谱误等于两对时刻在一迹一半正定矩阵上的显式极值；四时刻确有必要。给出实际物形导数和严格余量下光滑恢复。
 
 - [整角焦点加入真实约束后又22物形步，末42物独立链7.42316，继承钟全谱仍宽](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#reinserting-the-angular-focal-contacts-permits-twenty-two-more-physical-steps)
+
+- [释放162组材标与完整Möbius规范后七个真物形步，末独网双签2.58573/2.84176，全谱.07047至16.56934仍宽](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-free-multipoint-correspondence-and-seven-coupled-physical-and-conformal-steps-on-the-changed-endpoint)
