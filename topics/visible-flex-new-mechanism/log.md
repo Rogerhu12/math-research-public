@@ -719,3 +719,5 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 
 - A [三时窗真补片](results/R940-a-true-common-negative-metric-goes-past-the-crossing-height-with-global-balls-in-three-time-windows.md) 共同负K真补到.002230，越过实相交点；三正长时窗整带与两片双序法球.8979，仍须越过扫端。
 - A [坡波真双盘](notes/2026-12-11-new-spatial-waist-harmonics-and-the-shape-of-both-physical-disks-at-fixed-horizontal-projection.md) 双盖独谱.057160/.055648，主焦1.025723/1.008826，北焦峰已到极区；仍保扫迹和腰标。
+
+- A 在 .github/workflows/ 增加 angular-quarter-shift-of-two-lids-with-a-free-axis-difference.yml，用于把保护材料标移进实盘，并在整腰轮廓可变时同时对价两盖。
