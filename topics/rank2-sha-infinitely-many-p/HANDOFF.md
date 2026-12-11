@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：04b5403a222fa756e4b960375f185f959742e1b0
+最近读过的提交：6d35d406bc381bb69eadc1a7e85f00a3db89acf8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[固定 Hankel 阵的原换列](notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)保留在 open 及来源笔记，均仍须原指定全和或指定行列式的首个非零值。
 
 ## 新增数学结论
-
-### R1967：The fixed semiabelian lift of the six branch divisors and its symmetric Kummer pairing for the original tame coefficient
-
-六个原分支点的固定半阿贝尔提升给出真实十维整商及各层对称 Kummer 矩阵。复乘投影把原 tame 系数精确分成固定乘法数与两原点的一项半阿贝尔配对。[完整证明](results/R1967-the-fixed-semiabelian-lift-of-the-six-branch-divisors-and-its-symmetric-kummer-pairing-for-the-original-tame-coefficient.md)。
 
 ### R1968：Four fixed quadratic twists give every remaining old two-adic translation of the original point family
 
@@ -39,3 +35,7 @@
 ### R1972：One auxiliary prime simultaneously realizing the ordinary local logarithms of the integral marked pairing
 
 在所有 p^k 层严格校准原六标记 Lang 迹与整模型的非对角项，并将普通分裂研究位的实际局部单位对数同时回收到同一个真辅助素数。保留全部旧标、正 Kummer 符号与两支的整性。[完整证明](results/R1972-one-auxiliary-prime-simultaneously-realizing-the-ordinary-local-logarithms-of-the-integral-marked-pairing.md)。
+
+### R1973：A genuine full Kummer induction and the two precise limits of the first-order angular input
+
+构造W⋊T上λ-log全k[E[p]]字符并真正归纳到W⋊G，精确算nonsplit完整字符。初等证明原小cusp column的Φ像不交换，故经abelian Kummer cover的同column lift在二阶受阻。完整CM p-divisibility付乘积字符=1，未付加法高阶trace，并给二/三阶具体反例，保留真全Ind作为可研究对象。[完整证明](results/R1973-a-genuine-full-kummer-induction-and-the-two-precise-limits-of-the-first-order-angular-input.md)。
