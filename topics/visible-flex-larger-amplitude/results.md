@@ -133,3 +133,5 @@
 - [R1869](results/R1869-the-cost-of-an-initial-path-with-small-intrinsic-turning-between-opposite-four-turn-mouths.md) gives a necessary length and intrinsic turning inequality for any initial path between the two opposite hard mouths, including arbitrary endpoint directions. The fixed tangents contribute a full two pi times the required reach, with no initial or terminal symmetry needed.
 
 - [R1911](results/R1911-bounded-moving-shape-operators-and-free-disk-poses-on-the-raised-saddle.md) Bounded formal shape tensors and the exact pose reduction were checked on two complete developments. Both failed the physical Gram and tube tests.
+
+- [R1915](results/R1915-an-initially-realized-common-metric-with-moving-saddle-collars-and-exact-codazzi-and-integral-balances.md) One thick geometric sphere realizes the common initial metric, moving saddle disks, full Codazzi, the mean integral and two shoulder determinant integrals. A measured initial shortcut excludes its full isometric continuation.

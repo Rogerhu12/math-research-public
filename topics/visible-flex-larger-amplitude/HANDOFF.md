@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d5bfa8cf1e207a22c2c2ccb4e98eeae33522aee2
+Latest README comparison: 0e3b7ed16c8eef8c922acd23a2f5b66d57bda288
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -51,3 +51,5 @@ Latest README comparison: d5bfa8cf1e207a22c2c2ccb4e98eeae33522aee2
 [R1869](results/R1869-the-cost-of-an-initial-path-with-small-intrinsic-turning-between-opposite-four-turn-mouths.md) gives a necessary length and intrinsic turning inequality for any initial path between the two opposite hard mouths, including arbitrary endpoint directions. The fixed tangents contribute a full two pi times the required reach, with no initial or terminal symmetry needed.
 
 [R1911](results/R1911-bounded-moving-shape-operators-and-free-disk-poses-on-the-raised-saddle.md) Bounded formal shape tensors and the exact pose reduction were checked on two complete developments. Both failed the physical Gram and tube tests.
+
+[R1915](results/R1915-an-initially-realized-common-metric-with-moving-saddle-collars-and-exact-codazzi-and-integral-balances.md) One thick geometric sphere realizes the common initial metric, moving saddle disks, full Codazzi, the mean integral and two shoulder determinant integrals. A measured initial shortcut excludes its full isometric continuation.
