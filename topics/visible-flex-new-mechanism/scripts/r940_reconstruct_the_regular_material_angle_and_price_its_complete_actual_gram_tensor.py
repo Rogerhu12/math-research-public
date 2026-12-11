@@ -162,6 +162,11 @@ def main():
     analytic_audit()
     cfg.update(cfg["schedule"][-1])
     integrals=driver.g.Integrals(cfg);integrals.B=v["B"];integrals.axes=v["axes"].tolist()
+    if "physical_times" in v or "physical_times" in cfg:
+        import r940_fit_all_three_registered_gram_components_with_the_integrated_actual_angle_jacobian as reg
+        cfg["physical_times"]=v["physical_times"].tolist() if "physical_times" in v else cfg.get("physical_times",[0.,1.])
+        cfg["scalar_times"]=v["scalar_times"].tolist() if "scalar_times" in v else cfg.get("scalar_times",[0.,.5,1.])
+        w.Family=reg.LocalFamily
     times=np.array(cfg["inspect_times"]);family=driver.Family(cfg,times,seed,integrals)
     angles=np.unique(np.r_[0.,np.pi/2,(np.arange(cfg["inspect_angles"])+.379)/cfg["inspect_angles"]*np.pi/2])
     rows=[]
