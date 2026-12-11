@@ -106,3 +106,22 @@ At a material station, use $T-2\ell q$ and $D-\ell qT+\ell^2q^2$ for each thresh
 For an independent whole-world scale on a selected physical edge, write $N(v)=a(v)\times b(v)$. It is a quadratic Bernstein polynomial with vector coefficients $N_0,N_1,N_2$. On any restricted subinterval the norm is bounded above by the quadratic Bernstein combination of the three control norms. A lower bound is $\big((1-v)n_0+vn_2\big)\cdot N(v)$ in the local subinterval coordinate, where $n_i=N_i/|N_i|$ at the endpoints. This cubic lower bound agrees with the true area density at both endpoints. Integration with any common positive measure preserves both bounds. Thus the true area scale can be addressed with directed spatial enclosures of finitely many coefficients.
 
 The [quadrature implementation](../scripts/r940_enclose_the_time_dependent_area_scale_of_a_real_physical_torus_chord_from_its_three_normal_vector_controls.py) defines a separate explicit movie with denominator $q_h(v)=A_h(v)/[(1-v)A_h(0)+vA_h(1)]$ on the fixed $31\times35$ grid. The sampled area of the changed shape is exactly the linear interpolation of the two endpoint sampled areas. Both endpoint maps are preserved. The reported time estimates for this alternative use floating-point jets; they do not assert that finite quadrature is the true surface area. On all original measured curvature and ordered-pair stations a bound on $\sup \sqrt{q_h/q_\beta}$ transfers the corresponding geometric estimate from the selected physical edge. The harmonic matrix of each individual section is invariant under either spatial similarity.
+
+
+## Eliminating the continuous world scale on a posed edge
+
+Let $Z(u)$ be the unscaled straight interpolation in a single relative pose. Fix the target $g$, the required radius $r$, and both endpoint scales equal to one. Assume that the unscaled sections are closed $C^2$ embeddings varying continuously in spatial $C^2$, and that both endpoints have reach at least $r$. Let $m(u),M(u)$ be the extrema over the entire $g$-unit tangent bundle of the squared tangent length of $Z(u)$. Write $k(u)=1/\operatorname{reach}(Z(u))$. For a positive denominator $q$, the new map $Z(u)/\sqrt{q(u)}$ is feasible exactly when
+$$
+ {M(u)\over1+\epsilon}\le q(u)\le\min\!\left({m(u)\over1-\epsilon},{1\over r^2k(u)^2}\right).
+$$
+This combines the fixed-target version of the general scale elimination with the covariance of the normal tube under positive similarities. If the resulting optimum is below one, it is
+$$
+\max\left(\max_{i=0,1}\{1-m(i),M(i)-1\},\;\sup_u{M(u)-m(u)\over M(u)+m(u)},\;\sup_u\{r^2 M(u)k(u)^2-1\}\right).
+$$
+All interval endpoints are continuous. For $k$, the ordered Federer ratio extends to the compact space formed by keeping the limiting tangent direction at coincident material feet, where the limit is the absolute normal curvature. A local Taylor expansion with the uniform spatial $C^2$ modulus gives joint continuity there. Projecting the constant one onto the displayed interval at each time gives a continuous denominator and preserves both endpoint positions. A section with an exact self-intersection cannot be repaired by a positive world scale.
+
+For a constructive time bound at a given set of material sites, $M(u)$ is convex: it is a supremum of squared norms of affine vectors. On a mesh of size $h$, choose one positive dyadic denominator at each node and interpolate the denominators linearly. The maximum upper spectral ratio is attained at a mesh node. Write $S=\sup_{|v|_g=1}|(dZ(1)-dZ(0))v|^2$. On a cell with endpoint tangent Grams $G_i,G_j$, the matrix lost by linear interpolation is at most $h^2Sg/4$. The lower spectral ratio on that cell is therefore at least
+$$
+ \min_{a=i,j}\;{m(a)-h^2S/4\over q_a}.
+$$
+These bounds apply over every material point if the extrema used are global. The [registered torus implementation](../scripts/r940_eliminate_continuous_world_scale_at_every_knot_of_the_actual_registered_torus_section_graph.py) takes its extrema over the actual supplied stations, uses a separate geometric diameter for every pair of endpoint modes, and stores the integer denominator at every node. Its spatial and geometric sampling remains finite. An unresolved visibility or curvature margin on that mesh only skips the corresponding proposed path. A selected path defines a single movie in the original material coordinates; its denominator depends on time alone.

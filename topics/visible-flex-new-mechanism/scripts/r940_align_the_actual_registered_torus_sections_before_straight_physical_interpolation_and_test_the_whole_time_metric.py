@@ -479,6 +479,36 @@ def main():
         lo,up=distance(*H)
         S['directed_endpoint_H']=dict(matrices=[list(map(str,V)) for V in H],
             generalized_range=[str(lo),str(up)],common_lower=str(((lo-1)/(lo+1)).lower()))
+    # The free denominator also searches rotations whose one-parameter scale missed the window.
+    from continuous_scales_on_the_section_graph import search as free_scale_search
+    def save_free(data):
+        S['free_world_scale_graph']=data
+        save()
+    free=free_scale_search(white,jets,gi,sample,edges,proofs,geometry,g['fun'],best_seen,save_free)
+    if free['selected']:
+        left,right=free['endpoint_vertices']
+        cp=proofs[left,right]
+        free['endpoint']=cp
+        free['endpoint_modes']=[vertices[left][1],vertices[right][1]]
+        free['motion_edge_lower_bound']=finite_edge_floor(
+            endpoint_nets[vertices[left][1]][0][0],g,cp,len(free['relative_poses_and_clock_denominators']))
+        free['motion_edge_lower_bound'].pop('common_epsilon_lower')
+        free['motion_edge_lower_bound'].pop('necessary_edges_for_one_ppm')
+        Hstar=ref.period(hshape)
+        hmax=0.;area=[]
+        for edge in free['relative_poses_and_clock_denominators']:
+            i,j=edge['source_vertex'],edge['target_vertex'];R=Rotation.from_quat(edge['relative_quaternion']).as_matrix()
+            A0=jets[i][hi,1:3];A1=jets[j][hi,1:3]@R
+            den=np.asarray(edge['q_ticks'])/free['denominator']
+            for pos in (0.,.25,.5,.75,1.):
+                qval=np.interp(pos,np.linspace(0.,1.,len(den)),den)
+                T=((1.-pos)*A0+pos*A1)/np.sqrt(qval)
+                H=Periods(T.reshape(*hshape,2,3))
+                hmax=max(hmax,float(fit.distances(H.H[None],Hstar)[0]))
+                area.append(float(H.density.mean()))
+        free['finite_marked_H_peak']=hmax
+        free['area_relative_to_initial']=[min(area)/area[0],max(area)/area[0]]
+        save_free(free)
     S['finished']=True;save()
     print('whole straight physical sections in proper relative poses', {k:S.get(k) for k in
         ('source','baseline','selected','peak_interval','geometry_peak','pose_edges')},flush=True)
