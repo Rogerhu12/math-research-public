@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d2090aade98a483ba695d04464f84bc814aeb5fa。
+最近读过 README 的提交：60d46e2005b093aa596630a194b43ee4f7167a85。
 
 ## 近期已证明
+
+- **R2119-two-disjoint-nearly-square-root-matchings-for-every-original-exceptional-point**（已证明）：[完整证明](results/R2119-two-disjoint-nearly-square-root-matchings-for-every-original-exceptional-point.md)。完全去掉高度及分母限制。任意 ε>0，两种迹分别同时强迫至少 p^{1/2−ε} 个接触，跨两组的素数、原图标签、原始范数和 CM 判别式各自无重复，且 |Δ|>p^{1−ε}。对每个正比例子族亦成立。
 
 - **R2119-the-two-separate-arithmetic-height-identities-on-the-original-graph-surfaces**（已证明）：[完整证明](results/R2119-the-two-separate-arithmetic-height-identities-on-the-original-graph-surfaces.md)。将两种 theta 乘积的有限赋值精确到截断分解深度，原素数 p 的微分格补项也计入。除次线性多个斜率外，两类分解分别须承担 (1/3+o(1))H 和 (1/2+o(1))H 的高度，二处只计总量。
 
@@ -20,12 +22,10 @@
 
 - **R2119-small-auxiliary-sections-tested-on-a-two-torus-orbit**（已证明）：[完整证明](results/R2119-small-auxiliary-sections-tested-on-a-two-torus-orbit.md)。在带全 p 标架的参数曲线上，用一个小高度截面及其低阶导数控制 p² 个互异标架中至少一个的 CM 接触和，界为 H/p²+εH/p+ε⁻¹log p。通过剩余零数控制实际导数阶，避免整组截面系数的损失。
 
-- **R2119-uniform-divided-derivatives-at-full-level-on-a-weierstrass-parameter-line**（已证明）：[完整证明](results/R2119-uniform-divided-derivatives-at-full-level-on-a-weierstrass-parameter-line.md)。改用 c₄=1 的单参数 Weierstrass 族，在每个有限素数的 Gauss 赋值处都好约化。任意整阶除幂导数在全 p 标架上的值高度为 O((L+r)(h(u)+log p)) 加系数高度，无覆盖次数损失。还得到同一阶所有单项式组成行的射影高度界。
-
 ## 当前缺口和工作文件
 
-尚须从每个标签的高度分配同时抽取不同素数和不同判别式，并处理二处及全部深接触。
+许多大判别式的接触仍可能彼此兼容。必须利用这些阶在相同原曲线上的额外算术关系，或把总量进一步限制到与两种高度恒等式冲突。
 
-合并小范数总深度、同素数深接触共线及三元格计数，去除全部高度限制。
+研究哪些素数和方向能承担正比例高度，特别是普通与超奇方向、真正极处的相互约束。
 
 类数 2、3、4 已排除，类数一和至少五未全清。尚须排除任意单层非分裂正规化子。见 [open.md](open.md)、[GAPS.md](GAPS.md) 和 [results.md](results.md)。终端离线，以远端 git 稀疏检出逐条推送。
