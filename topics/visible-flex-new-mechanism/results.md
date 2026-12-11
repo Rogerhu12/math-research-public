@@ -339,49 +339,17 @@
 
 - [滚盘上的法高与三分量共架偏移](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)分类了连续相角的局部精确共度量。一般逐相法高在采到非零曲率处只能产生平度量；固定共架偏移在非零法高处分支要求 $\kappa(s)=K/(1+\gamma^2s^2)$。允许真正时变的切向与法向分量仍可改变补域。
 
-- R940 已证明 [等轴高差测地腰](results/R940-a-sinusoidal-closed-geodesic-with-a-thick-analytic-belt-carries-the-full-amplitude-by-height-alone.md) 横轴等长，四阶转反射互换两盖，正K解析开带reach≥.215。极距≥.80时双号材幅≥.65，可容D₀≤2.15，尚需整单盖与异像。
+- [R940 实物卵圆腰与完整补盘的36条已证结论](results/archive-20261211-oval-disks/INDEX.md) 从轴喷、闭球全时管、共同张量、四积分修正到整盘能量及极点变分。
 
 - R940 [四个真实关联盘的闭环改形](results/R940-real-spatial-mixtures-of-associated-phases-and-rotations-give-one-physical-torus-with-affine-finite-tensor-and-all-direction-curvature-cones.md)在584时把自身初g上峰从 .88371663 降至 .88371473，保原两材料标和正像差，独网三项几何比值均小于1。[整数全截面路径](results/R940-an-exact-bottleneck-recursion-selects-a-single-continuous-world-and-material-torus-from-the-actual-integer-time-knots.md)与[实际物理截面对齐后的全时间谱窗](results/R940-two-registered-physical-sections-give-an-exact-time-free-lower-tensor-window-for-their-rigidly-aligned-straight-motion.md)分别给出可直接重建的连续物形。
 
 - [四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。
 
-- R940 已证明 [保轴两喷真变形](results/R940-two-scalar-controls-preserve-the-axis-jets-and-force-distinct-images-of-every-radial-completion.md) 两标量守转角、轴距，可改实腰且共同g全正宽，四轴标两喷全固定。任同径向球闭补保腰，曲率频率迫异像，双签.65仍保。
-
-- R940 已证明 [真动解析卵圆带](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 同一负K度量双侧.42光滑续解，.16双球，.13全时达reach .296含边界。轴距差.895、D₀<2.86且异像。反射单盘只余盘内球和高度≥.296|N高|，仍须闭盘共同g。
-
-- R940 已证明 [不依赖度量的异像](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) 中心反演与水平镜下，严格负K的凸腰唯一。任两时闭补即使非径、近似也不全等；双签.895仅用两端腰标。
-
-- R940 已证明 [水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
-
-- R940 已证明 [实闭球全时几何](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 19326 盒覆整域；C²、初径<2.96、厚度≥.296、双签材幅≥.895、真异像同物成立。仍缺同g和加密。
-
-- R940 已证明 [消去全经度](results/R940-eliminate-the-longitude-by-a-single-primitive-for-the-entire-nonradial-material-metric.md) 给定实体与材料纬圈，用弧长和平均切向速度恢复唯一零均剪切注册；共同g等价周长、横速、余剪切同时相同。镜圈连续移钟则迫径向。
-- R940 已证明 [共同面积势](results/R940-a-shared-area-potential-gives-the-common-metric-and-a-direct-cartesian-hessian-solver-on-the-entire-cap.md) 一张W(f)、每物一个f和真实XYZ代替双坐标；极点及圈周期、真实Jac和有限缺陷传播均有明式。
-- R940 已证明 [整球谱严界](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md) 同一已证实闭面 ε在(.042285,.06)，含双极和全部时刻。初径进一步<2.958990144。须改实际解，不能只加密。
-
-- R940 已证明 [旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
-
-- R940 已证明 [旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
-
-- R940 已证明 [全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
-
-- R940 已证明 [共同与物理极点相容修正](results/R940-a-regular-common-tensor-correction-and-an-exact-polar-determinant-remove-the-fixed-pole-obstruction.md) 新共同 aa 添−(κ−κold)L²r²y³e^(−48r)/3取κ=−.2，物理极 H 由sinh/cosh全时detκ，完整M与三次XYZ仍自由，实续48721737757。
-
-- R940 已证明 [水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
-
 - [正帽上真负鞍与双矩闭合](results/R940-a-saddle-on-the-axial-support-of-the-rolling-core-joins-two-pi-of-positive-curvature-and-admits-a-two-moment-closure.md) 以连续幅值精确固定其负Gauss质量，合法平行/缩放同时保此质量、面积、总H。17相真实回钟有限模型两号3.52419/3.46763，整时真实参数与共同g仍欠。
-
-- R940 已证明 [整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
-
-- R940 已证明 [归面积实物凸窗](results/R940-finite-world-changes-of-the-torus-admit-convex-Gram-and-area-constraints-through-its-actual-conformal-map-and-final-normalization.md)。原闭环面整数控制的有限幅改形经 Möbius 变换及全局面积归一后，全部切向度量可由同一组世界系数的凸窗约束；分别给出正权求积与连续积分的结论。
 
 - [同面积同总H滚动闭球全时管与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：103个有向时胞给\(R>1.00362481,D_0≤9.93,D_1>9.98190389\)，故\(δ_E>.02595194\)。两号硬标及非凸整g仍欠。
 
-- R940 已证明 [Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
-
 - [活动Bonnet鞍盘的完整非凸滚球](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md) 严证同A、总H、两号Gauss质量，\(D_0<9.932\)、全时reach>.997、\(δ_E>.0239\)。一固定负K材盘真同g且端像局部非全等，余补域同g及双号宏幅仍欠。
-
-- R940 已证明 [正规极材料图](results/R940-a-fixed-regular-polar-material-correction-and-its-exact-relative-gram-tensor.md) 只减梯度角极限的非刚部分，保O(r²)真尾；固定截断在精确解上消失。给全部径向、混合、角向相对Gram公式供新实解复价。
 
 - [双矩滚球全部材料标真暴露](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#two-registered-terminal-motions-on-the-true-exposed-surface)：103时胞全清，双号>3.00446155/3.10399021，门2.979；全时管、δE与[活动等距Bonnet鞍](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md)可同物严格兼得。余全补面共同g及冻结精化，微手术凸极限不能补。
 
@@ -399,8 +367,6 @@
 
 - [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。
 
-- R940 已证明 [极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
-
 - [正向的全局材图和同材点上的有限物理鞍](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#an-orientation-preserving-clock-and-a-common-physical-saddle)。三相十标实导相合，独立58方向的材Jac均正。实改三张世界使同址K=−.023，九步后有限谱15.07629；174个独守卫焦过。新物的连续法管和全局共同g仍待证。
 
 - [新非凸球的无标整闭谱与空间修正](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#closed-surface-eigenvalues-of-the-finite-physical-deformations)。10,242点离散全闭面上第二特征值乘面积初28.8972、末31.7411。两真物步保两积分一阶，六模峰.0938674→.0937081；连续谱及全局同g仍缺。
@@ -415,21 +381,13 @@
 
 - [四标实际整上同调势与空间形导](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#admissible-period-fields-and-a-physical-response)。两端离散实物扣两组试能行列式后log余.32158951；一真物形幅.03使末差.360393降到.360245。原光滑面需另包整能；换对应后两号宏重价。
 
-- R940 已证明 [隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
-
-- R940 已证明 [腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。
-
 - [全结点改形闭环面的连续法管](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)。新初径<2.588685457042，332段全部通过，双签>.30750805/.57579168D₀、像差>.18847785；五截面严迫任同伦共度量误差>.05091732706。
 
 - [真密二喷与自由中心球图](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#additional-true-smooth-normal-addresses)。三非凸相1038–1040处真焦峰1.443/1.454/1.156，旧小网漏峰。自由三相球图零翻面，末合法宏转角采样log谱仍2.625。另[两张字面三角整球](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#a-strict-error-floor-on-the-two-literal-triangular-spheres)任保四标注册的共同误差严大于379/2379，原光滑世界尚需自己的整能。
 
 - [原1038个以上平滑地址上的新物理二喷修形](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#physical-repair-at-the-independently-recovered-addresses)。初/半/末3/1/1实步在1270–1272点把.969861焦峰降至.999745/1.208132/.996682，半相仍19个超。改初形须按新初径付管。
 
-- R940 已证明 [实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 只由两极给R≥.2848，1ppm共同径g迫短轴全长>2.0481597、累计外行>.11598、最大外坡>.1953；接真实双轴长度及面积总H。
-
 - [更大半径下三相实改](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-larger-physical-test-radius-after-changing-the-initial-sphere)。从前次系数续1/2/1步，r=.988重价1270/1271/1272真足全0超，采样峰.9961383/.9960001/.9960474；完整角域与全时仍欠。
-
-- R940 已证明 [全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
 
 - [从第二截面开始的整闭宏观路径](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#the-shortened-closed-movie-has-the-required-reach-at-its-own-initial-diameter)。其初截面真焦比有点>.99990196，2277祖盒全清；缩放后全时管、两号材幅>.30169068/.56997977D₀及去标幅>.16771585已证。面积与标记周期仍分别强迫共同度量误差>.01750717和>.03578187。
 
@@ -439,25 +397,11 @@
 
 - [实际自由标记光滑非凸闭球的严证](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-newly-registered-marked-motions-on-the-actual-smooth-endpoints)。12新材射线由真内球/外支撑逐足定界，D₀<9.823889821、δE>.0687427397，双号>3.7558596555/4.5054843771；实r=.985高于新D₀/10。
 
-- R940 已证明 [新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
-
 - [倒径函数的全时凸法管门](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。正U给(X−C)·N=1/w，r‖Hess U+Uσ‖与r√(U²+|∇U|²)同时≤1足保整双侧reach；两门在U的凸插值下保真。球多项式可用二阶Bernstein由有限角网严证全域，固定鞍点两号亦可保。
 
 - [六次解析闭球的全时严格法管与双宏](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#an-explicit-analytic-sphere-movie-with-a-material-saddle-and-strict-global-geometry)。D₀<8.687957971、全时reach≥.987、δE>.6366963694、同末两号>3.1426915711/3.0224700196；10活动标+静鞍的全时球角距>.0130012。固定g与精化待付。
 
-- R940 已证明 [四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一256段D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。
-
 - [六次解析球真实全钟与两积分改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-actual-full-material-flow-and-a-common-area-and-mean-curvature-correction)。原初末面积85.42471/125.98297，17真时的末谱.04399..66.88024。缩放＋有符号平行可精确配面积/总平均曲率，先价新实体全程两号曲率及真实直径。
-
-- R940 已证明 [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 严证同一四根修管球规定腰钟及上盘下，任意内标和共同g必误>.00575079880。须真改端点。
-
-- R940 已证明 [整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md) 固定实物使保角二式线性，完整相对谱由面积对数与奇异值比精确给出，极腰正则。
-
-- R940 已证明 [共同密度完整消元](results/R940-eliminating-the-whole-common-density-with-sharp-area-and-length-windows.md) 同材半径两谱包络给尖锐最小误；加精确面积和长度只需截断倒径与阈值两窗，严格可行时保极腰喷。
-
-- R940 已证明 [起伏实纬圈整管与双消元](results/R940-the-actual-horizontal-normal-curvature-on-nonplanar-material-latitudes-and-two-eliminated-scales.md) 同一纬圈高度可变，改以真水平切向c及K/c验整管；纬圈弧钟及两尺度消元后仍直接查全谱。
-
-- R940 已证明 [极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md) 两个形场与一共同J即可精确拼腰极，Gauss与Codazzi残差两次积分给整球谱上界，不损导数。
 
 - [全332段法管可继承的仿射实物](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#a-continuously-thick-affine-movie-with-a-lower-fixed-target-peak) 初径≤2.582792535、双签>.30239833/.57068196D₀，1416时同靶全谱峰.32192911→.31877619；正锥内仍有>.03471230的内蕴误差下界。
 
@@ -471,29 +415,17 @@
 
 - [新三积分九条闭球真延拓](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#nine-positive-gauss-mass-continuations-with-freely-chosen-mark-trajectories)。同改真实曲面与标径，17时同正曲率质量、面积、总均曲率的三个整球采样法管与两材签皆过；第一物全三Gram谱.0720至12.2165，需续改物。
 
-- R940 已证明 [五频弧长新腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 全时平面管>.32059，保腰钟的任意整补两号>.90403715；若有中央反演、水平镜且腰处严格鞍，另全相异像。
-
 - [三真实积分等值上的物形与材钟联合步](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#changing-the-physical-shapes-and-the-positive-coordinate-maps-on-the-same-three-integral-level)。12+10实步保两签，17时独立谱降至[.131419,7.362244]，中间法管充分半径仅.72660，后继需全段真焦/支撑。
-
-- R940 已证明 [共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
-
-- R940 已证明 [调和坐标的面积矩](results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md) 两坐标总能量与全体实盘矩等价刻画同一径向保角盘（需正则坐标），同材腰钟下任意共同g给跨时矩差界。[双通量误差](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 真物上用显式载荷原函数，误差只付伴随与原解的残差乘积及二次项。
 
 - [三积分球各时按真实有号焦与支撑改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-section-changes-at-its-own-signed-focal-and-support-contacts)。192步后33时两签过、谱[.17378,5.62483]，凸焦预算.77948仍少.01947。
 
 - [Two-world quarter torus, five marked energies and the continuous normal tests](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#full-period-and-continuous-geometry-checks-on-the-combined-quarter-step).
 
-- R940 已证明 [单点二喷极小应力](results/R940-a-strict-pointwise-second-jet-suffices-for-the-stress-test-even-with-dense-active-curvature-constraints.md) 图Hessian受界的C¹,¹极小，即使周围稠密触界，在梯度可微且二喷严格的单点仍有S半正定。圆环上这些点稠密即得零缺陷，正缺陷迫某开集几乎处处触界。另缺排触界、正则提升及真管。
-
 - [非量化正高斯质量总有真实物形横向](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-nonquantized-positive-gauss-mass-has-a-physical-transverse-variation)。非4π整倍强迫一条换号抛物弧的Gauss像非恒，局部法速严格降低正质量；配缩放与平行即三积分局部满秩。前一固定供体粗格仍64胞未封。
 
 - [三积分实球平衡正负真焦并恢复两材签](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#balanced-focal-radii-and-an-independent-low-spectrum-on-the-same-closed-spheres)。65时10242几何足r>.84611>.1D₀，两签过，独立谱[.17915,4.77452]；3/4相第二无标Laplace值从.35499至.25078，接真物形导。
 
-- R940 已证明 [单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。
-
 - [Complete 332-interval reach of the two-world quarter torus and its independent fixed-tensor comparison](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#the-complete-normal-tube-of-the-two-world-quarter-step).
-
-- R940 已证明 [同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。
 
 - [闭球初末及3/4相按真无标本征量改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-low-unmarked-spectrum-responds-to-changes-of-the-initial-terminal-and-three-quarter-spheres)。8+10实步把3/4相第二本征量.25078改至.34176，初.34813，末.34085；中相残差及中途法管.63157要求继续换物。192步母已有83整区间正质量根，47待封。
 
