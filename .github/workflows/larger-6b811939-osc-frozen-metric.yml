@@ -1,4 +1,4 @@
-name: Test common noncharacteristic directions for both analytic balanced endpoint shapes
+name: Certify the complete latitude second forms by their exact polynomial in cosine
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -175,110 +175,93 @@ jobs:
                   return [int(self.ok.sum()),self.first,float(self.floor),float(self.slope),self.xdone]
           REFERENCE
           cat > balanced_geodesics.py <<'BALANCED'
-          """Directed original equal-endpoint metric on x in [0,16/5] and the full balanced parameter bracket."""
-          import os,json
+          """Whole analytic balanced endpoints. Sign of the actual latitude second forms by a single polynomial in cos(q)."""
+          import os,json,math
           from pathlib import Path
-          import numpy as np
           import actual_endpoints
           import directed_geometry as g
           from flint import arb,ctx
-          from directed_fermi import table,Sweep
-          ctx.prec=150
-          def scalar(a):
-              if not a.is_finite():raise ArithmeticError('non-finite interval')
-              l=float(a.lower());h=float(a.upper());e=4.e-15*(1+max(abs(l),abs(h)))
-              return np.array([l-e,h+e])
-          def scale(a,v):
-              # Before Cartesian assembly all factors are bounded; add an independent
-              # scale-aware outward allowance after every scalar product.
-              l=np.minimum(a[0]*v[0],a[0]*v[1]);h=np.maximum(a[1]*v[0],a[1]*v[1])
-              lo=np.minimum(l,np.minimum(a[1]*v[0],a[1]*v[1]));hi=np.maximum(h,np.maximum(a[0]*v[0],a[0]*v[1]))
-              ep=4.e-14*(1+np.maximum(abs(lo),abs(hi)));return np.stack((lo-ep,hi+ep))
-          def add(a,b):
-              c=a+b;ep=4.e-14*(1+abs(c));return np.stack((c[0]-ep[0],c[1]+ep[1]))
-          def minus(a,b):return add(a,-b[::-1])
-          def dval(x):return scalar(g.ar(x))
-          N=1024;NP=256;nx=2048;h=arb(16)/(5*nx)
-          def trig():
-              out={}
-              for j in (1,2,3):
-                  for d in range(3):
-                      angles=[j*g.hull(2*arb.pi()*i/N,2*arb.pi()*(i+1)/N)+d*arb.pi()/2 for i in range(N)]
-                      for k in (0,1):
-                          out[j,d,k]=np.stack([scalar((a.cos() if k==0 else a.sin())*j**d) for a in angles],axis=1)
-              return out
-          def field(data,tab,d,end):
-              bs=g.ar('.004');sigma=(1+g.square(bs)).sqrt();c=(1+g.square(bs)+g.square(d)).sqrt()
-              r,dr,ddr,a,da,dda,v,dv,ddv,z,dz,ddz=data
-              coeff=[(r,a,v,z),(dr,da,dv,dz),(ddr,dda,ddv,ddz)]
-              out=[]
-              for ix,iq in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
-                  r,a,v,z=coeff[ix];a*=g.e;v*=g.e
-                  def sc(w,b):return scale(scalar(w)[:,None],b)
-                  co,si,ce,ct,st=[tab[j,iq,t] for j,t in ((1,0),(1,1),(2,0),(3,0),(3,1))]
-                  # P_y and P_x use exact Fourier before interval arithmetic, so cancellation of
-                  # the common z in the aligned horizontal boost is already exact.
-                  c1=(c+d)*r;ac=(c-d)*a
-                  xx=add(add(sc(c1/sigma,co),sc(ac/sigma,add(sc(g.ar('.75'),co),sc(g.ar('.25'),ct)))),sc(-2*bs*v/sigma,ce))
-                  yy=add(sc(r,si),sc(a,add(sc(g.ar('-.75'),si),sc(g.ar('.25'),st))))
-                  zz=add(add(sc(bs*c1/sigma,co),sc(bs*ac/sigma,add(sc(g.ar('.75'),co),sc(g.ar('.25'),ct)))),sc((1-bs*bs)*v/sigma,ce))
-                  if end:
-                      xx=minus(sc(c1/sigma,co),sc(ac/sigma,add(sc(g.ar('.75'),co),sc(g.ar('.25'),ct))))
-                      yy=minus(sc(r,si),sc(a,add(sc(g.ar('-.75'),si),sc(g.ar('.25'),st))))
-                      zz=minus(add(sc(bs*c1/sigma,co),sc(bs*ac/sigma,add(sc(g.ar('.75'),co),sc(g.ar('.25'),ct)))),sc(sigma*v,ce))
-                  if iq==0:zz=add(zz,scalar(sigma*z)[:,None])
-                  out.append(np.stack((xx,yy,zz),axis=-1))
-              raw=np.array(out);M=(raw[:,0]+raw[:,1])/2
-              E=np.sqrt(np.sum(((raw[:,1]-raw[:,0])/2+4e-13)**2,axis=-1))+4e-13
-              return M,E
-          from directed_fermi import norm,ratio,dotbox,product
-          # Each field consists of ball-enclosed Cartesian derivatives. Division is only
-          # by certified positive physical speed or normal length below.
-          def tensors(F,E):
-              X,U,V,H,M,Q=F
-              _,e,f,eh,em,eq=E
-              C=np.cross(V,U);ce=norm(V)*e+norm(U)*f+e*f+4e-10
-              bounds=np.stack((norm(C)-ce-2e-9,norm(C)+ce+2e-9))
-              if bounds[0].min()<=.05:raise ArithmeticError('coordinate area')
-              h,m,n=[ratio(dotbox(C,ce,v,ev),bounds) for v,ev in [(H,eh),(M,em),(Q,eq)]]
-              return (h,m,n),U,V,e,f
-          def curvature(S,a,b):
-              (h,m,n),U,V,e,f=S
-              # The coefficients a,b are signed dyadic rationals in [-1,1].
-              K=a*a*h+b*b*n+(2*a*b)*(m if a*b>=0 else m[::-1])
-              kmin=norm(a*U+b*V)-(abs(a)*e+abs(b)*f)-1e-8
-              kmax=norm(a*U+b*V)+(abs(a)*e+abs(b)*f)+1e-8
-              if kmin.min()<=.02:raise ArithmeticError('direction length')
-              B=ratio(K+np.array([[-1e-8],[1e-8]]),np.stack((kmin**2-2e-9,kmax**2+2e-9)))
-              if not np.isfinite(B).all() or np.any(B[0]>B[1]):raise ArithmeticError("nonfinite curvature field")
-              return B
+          ctx.prec=170
+          
+          # Interval polynomials in the local unit coordinate. rebuild on every leaf.
+          class P:
+              def __init__(self,a):
+                  self.a=a if isinstance(a,list) else [a if isinstance(a,arb) else arb(a)]
+              def __add__(self,b):
+                  B=b if isinstance(b,P) else P(b)
+                  return P([(self.a[j] if j<len(self.a) else 0)+(B.a[j] if j<len(B.a) else 0) for j in range(max(len(self.a),len(B.a)))])
+              __radd__=__add__
+              def __neg__(self):return P([-a for a in self.a])
+              def __sub__(self,b):return self+(-(b if isinstance(b,P) else P(b)))
+              def __rsub__(self,b):return (-self)+b
+              def __mul__(self,b):
+                  if not isinstance(b,P):return P([a*b for a in self.a])
+                  vv=[arb(0) for j in range(len(self.a)+len(b.a)-1)]
+                  for j,a in enumerate(self.a):
+                      for k,c in enumerate(b.a):vv[j+k]+=a*c
+                  return P(vv)
+              __rmul__=__mul__
+          
+          def enclosure(data,d,sign,lo,hi):
+              r,rx,_,a,ax,_,v,vx,_,z,zx,_=data
+              b=g.ar('.004');c=(1+b*b+d*d).sqrt()
+              a*=g.e;ax*=g.e;v*=g.e;vx*=g.e
+              u=P([lo,hi-lo]);u2=u*u;u3=u2*u;w=(1-u)*(1+u);p2=2*u2-1
+              cp=(c+d)*r;cm=(c-d)*a;cx=(c+d)*rx;mx=(c-d)*ax
+              # The same unit-determinant ambient map (X,Y,Z) -> (sigma X,Y,(Z-bX)/sigma).
+              x2=-2*b*v if sign==1 else arb(0);x2x=-2*b*vx if sign==1 else arb(0)
+              z3=arb(0) if sign==1 else 2*b*cm/(1+b*b);z3x=arb(0) if sign==1 else 2*b*mx/(1+b*b)
+              x_u=P(cp)+u2*(3*sign*cm)+u*(4*x2);z_u=u2*(3*z3)+u*(4*sign*v)
+              Ex=-u*x_u+w*(u*(6*sign*cm)+4*x2)
+              Ez=-u*z_u+w*(u*(6*z3)+4*sign*v)
+              Xx=u*cx+u3*(sign*mx)+p2*x2x
+              Zx=u3*z3x+p2*(sign*vx)+zx
+              Bx=P(rx)-w*(sign*ax)
+              D=u*(P(r)-w*(3*sign*a));Du=P(r)-(1-3*u2)*(3*sign*a)
+              f=Xx*(w*Du*z_u-Ez*D)+w*Bx*(Ex*z_u-Ez*x_u)+Zx*(Ex*D-w*Du*x_u)
+              K=len(f.a)-1;aa=[]
+              for j in range(K+1):aa.append(sum((f.a[k]*math.comb(j,k))/math.comb(K,k) for k in range(j+1)))
+              if not all(v.is_finite() for v in aa):raise ArithmeticError('nonfinite Bernstein shape')
+              return min(float(x.lower()) for x in aa)-1e-12,max(float(x.upper()) for x in aa)+1e-12
+          
           def run():
-              part=int(os.environ['SECTION']);lo=g.ar('.00000176');hi=g.ar('.00000668');D=g.hull(lo+part*(hi-lo)/4,lo+(part+1)*(hi-lo)/4);qs=trig()
-              state=(arb(1),arb(0),arb(0));dirs=[(0,1),(1,0)]+[(j/8,1) for j in range(-8,9) if j]+[(1,j/8) for j in range(-7,8) if j]
-              floors=np.full(4,np.inf);counts=np.zeros(4,dtype=np.int64);first=[None]*4;minwhere=[None]*4
-              for ix in range(nx):
-                  state,ci=g.march(*state,ix*h,h);df,_=g.cap_fields(ci)
-                  S=[tensors(*field(df,qs,D,i)) for i in (0,1)]
-                  best=np.full(N,-np.inf);bestneg=best.copy()
-                  for it,(a,b) in enumerate(dirs):
-                      B=[curvature(F,a,b) for F in S];negative=np.minimum(-B[0][1],-B[1][1]);positive=np.minimum(B[0][0],B[1][0])
-                      if it==0:qneg=negative.copy();qnon=np.minimum(np.maximum(B[0][0],-B[0][1]),np.maximum(B[1][0],-B[1][1]))
-                      best=np.maximum(best,np.maximum(negative,positive));bestneg=np.maximum(bestneg,negative)
-                  for j,arr in enumerate((qneg,qnon,bestneg,best)):
-                      k=int(np.argmin(arr));v=float(arr[k])
-                      if v<floors[j]:floors[j]=v;minwhere[j]=[ix,k]
-                      bad=np.where(arr<=0)[0];counts[j]+=len(bad)
-                      if len(bad) and first[j] is None:first[j]=[ix,int(bad[0])]
-                  if not np.isfinite(floors).all():raise ArithmeticError('nonfinite interval')
-                  if (ix+1)%512==0:print('TRUE_TWO_SHAPE_DIRECTIONS',part,ix+1,floors.tolist(),counts.tolist(),flush=True)
-              out=dict(part=part,lower=floors.tolist(),unresolved=counts.tolist(),first=first,minimum_cells=minwhere,directions=dirs)
-              print('ALL_SHOULDER_SHAPE_CHARTS',out,flush=True)
-              Path('true-two-shape-directions.json').write_text(json.dumps(out,allow_nan=False))
+              part=int(os.environ['SECTION']);div=4;N=2048;h=arb(16)/(5*N);t0=part*N//div;t1=(part+1)*N//div
+              D=g.hull(g.ar('.00000176'),g.ar('.00000668'));stats=dict(verified=0,uncertain=0,positive=0,largest=-1e4,max_xdepth=0,max_udepth=0,worst=None,first=None,first_positive=None)
+              state=(arb(1),arb(0),arb(0))
+              def check(A,X,H,depth,sign,lo,hi,j0=0):
+                  B,ci=g.march(*A,X,H);data,_=g.cap_fields(ci)
+                  def angle(a,b,j):
+                      stats["max_udepth"]=max(stats["max_udepth"],j)
+                      l,u=enclosure(data,D,sign,a,b)
+                      if u< -1e-9:
+                          stats['verified']+=1
+                          if u>stats['largest']:stats['largest']=u;stats['worst']=[float(X),float(H),sign,float(a),float(b)]
+                          return
+                      if l>1e-9:
+                          stats['positive']+=1
+                          if stats['first_positive'] is None:stats['first_positive']=[float(X),float(H),sign,float(a),float(b),l,u]
+                          return
+                      if j<min(7,4+depth):
+                          c=(a+b)/2;angle(a,c,j+1);angle(c,b,j+1);return
+                      if depth<5:
+                          mid,_=g.march(*A,X,H/2);check(A,X,H/2,depth+1,sign,a,b,j);check(mid,X+H/2,H/2,depth+1,sign,a,b,j);return
+                      stats['uncertain']+=1
+                      if stats['first'] is None:stats['first']=[float(X),float(H),sign,float(a),float(b),l,u]
+                  stats['max_xdepth']=max(stats['max_xdepth'],depth)
+                  angle(lo,hi,j0)
+                  return B
+              for i in range(t1):
+                  A=state;X=i*h;state,ci=g.march(*state,X,h)
+                  if i<t0:continue
+                  for sg in (1,-1):check(A,X,h,0,sg,arb(-1),arb(1))
+                  if (i+1-t0)%64==0:print('DIRECT_QQ_PROGRESS',part,i+1,stats,flush=True)
+              print('DIRECT_LATITUDE_SECOND_FORMS',part,stats,flush=True)
+              Path('latitude-second-forms.json').write_text(json.dumps(dict(part=part,statistics=stats),allow_nan=False))
           if __name__=='__main__':run()
           BALANCED
           python -m py_compile directed_fermi.py balanced_geodesics.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 python-flint==0.8.0
-      - name: Bound the two true normal curvatures in common material directions
+      - name: Restrict the two true latitude determinants to closed adaptive cosine intervals
         run: |
           python - <<'PY'
           import subprocess
@@ -291,7 +274,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-two-shape-directions-${{ matrix.part }}
+          name: balanced-true-latitude-second-forms-${{ matrix.part }}
           path: |
-            true-two-shape-directions.json
+            latitude-second-forms.json
           retention-days: 30
