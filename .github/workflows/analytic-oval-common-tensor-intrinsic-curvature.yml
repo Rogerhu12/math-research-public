@@ -1,0 +1,53 @@
+name: Intrinsic curvature of the complete common tensor
+on:
+  push:
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261211-curvature-of-the-complete-common-tensor-with-a-compatible-pole.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rolling_disk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 195
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_compute_and_differentiate_the_actual_common_tensor_gaussian_curvature.py
+            /topics/visible-flex-new-mechanism/computations/20261211-curvature-of-the-complete-common-tensor-with-a-compatible-pole.json
+            /topics/visible-flex-new-mechanism/scripts/r940_build_the_exactly_closed_smooth_alternating_space_helix_and_sample_the_actual_two_sided_flat_strip.py
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_alternating_flat_screw_strip_to_two_true_poles_and_solve_the_signed_closed_metric_in_physical_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_fixed_polar_metric_curvature_and_compare_it_with_the_required_reach.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Recover the two physical oval controls
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16489147353/zip" > parent.zip
+          echo '993ef4dc3829fb95a715a911c46aa212a6cf9bb1a55381f17ce594ba6b671743  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'pole-cubic-1.npz' > 'annulus/pole-cubic-1.npz'
+          echo 'ec4356de7255cebd02248440468f33a022a3ca6e68440693f8aed8bcb8b29628  annulus/pole-cubic-1.npz' | sha256sum -c -
+      - name: Differentiate the full common tensor and inspect its necessary curvature bounds
+        run: python 'topics/visible-flex-new-mechanism/scripts/r940_compute_and_differentiate_the_actual_common_tensor_gaussian_curvature.py' 'topics/visible-flex-new-mechanism/computations/20261211-curvature-of-the-complete-common-tensor-with-a-compatible-pole.json' reports
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: common-tensor-curvature-${{ github.run_id }}
+          path: reports/
+          retention-days: 30
