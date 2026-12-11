@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6d605a1ffc06614eeef3a24e7291a1854b3b776d
+Latest README comparison: 4d2a2ef1c677ecc61ca35cf3e3b75c7ec505c02e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/6d605a1ffc06614eeef3a24e7291a1854b3b776d/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -21,3 +21,5 @@ Latest README comparison: 6d605a1ffc06614eeef3a24e7291a1854b3b776d
 [R1962](results/R1962-double-degree-gram-coupling-of-a-single-closed-film.md) Exact temporal reconstruction and error extension for each Gram entry. All 36, 40, 36 joint updates on genuine position films return. Radial errors still exceed .00046. The third returned film initializes a free interior clock.
 
 [R1970](results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md) Continue the very same R1878 disks isometrically by a uniform positive width past 3.2, retaining the R1958 tube and a free ball of analytic height traces. An angular shift supported away from the pole supplies analytic conormals. No effective width is claimed.
+
+[R1974](results/R1974-three-missing-moments-of-the-waist-shape-return.md) On a developed northern hemisphere the two half-turn shape residuals suffice for central closure in the initial component. Exact nonlinear period identities remove three scalar directions, one with the physical mirror, with a local conditioning estimate.

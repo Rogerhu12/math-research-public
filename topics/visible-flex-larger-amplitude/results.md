@@ -219,3 +219,5 @@
 - [R1962](results/R1962-double-degree-gram-coupling-of-a-single-closed-film.md) Exact temporal reconstruction and error extension for each Gram entry. All 36, 40, 36 joint updates on genuine position films return. Radial errors still exceed .00046. The third returned film initializes a free interior clock.
 
 - [R1970](results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md) Continue the very same R1878 disks isometrically by a uniform positive width past 3.2, retaining the R1958 tube and a free ball of analytic height traces. An angular shift supported away from the pole supplies analytic conormals. No effective width is claimed.
+
+- [R1974](results/R1974-three-missing-moments-of-the-waist-shape-return.md) On a developed northern hemisphere the two half-turn shape residuals suffice for central closure in the initial component. Exact nonlinear period identities remove three scalar directions, one with the physical mirror, with a local conditioning estimate.
