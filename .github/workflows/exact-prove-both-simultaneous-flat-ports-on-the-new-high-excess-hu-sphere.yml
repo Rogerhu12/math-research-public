@@ -35,7 +35,7 @@ jobs:
           echo "7b787aab10d929f51d8270db7714573526b31166ebc1fbaebed42f9adde4ccec  originals.zip" | sha256sum -c -
           python -m zipfile -e originals.zip original
           python -m pip install --disable-pip-version-check --only-binary=:all: python-flint==0.8.0
-      - name: Continue the three certified strong segments across the graded weak ramp and enclose the roots
+      - name: Retain the enclosed inner strong lines and evaluate monotone true-tail endpoints
         run: |
           mkdir -p responses
           python topics/visible-flex-new-mechanism/scripts/r940_prove_the_two_true_flat_mode_matches_at_each_end_of_the_new_large_excess_hu_reference.py original responses
