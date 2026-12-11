@@ -1,18 +1,18 @@
 # Joint physical repair with four frozen targets and a complete normal tube
 
 **Proved for the piecewise affine family of 32 slabs.** There is one closed embedded sphere movie with
-\[
+$$
  D_0<2.974,\qquad {\rm reach}\ge .2975,\qquad
  \delta_{\rm mat}\ge .895>.30D_0,\qquad \delta_{\rm E}>0 .
-\]
+$$
 Both ambient signs are allowed. On all 33 clock faces, both full mirror arclengths differ from the initial long arclength by less than $2.072\cdot10^{-12}$. This simultaneous statement uses new physical sections. In particular it would be false to infer the focal bound from the earlier length fit.
 
 ## Data and regeneration
 
 Start from the [four-target continuation](../notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md), stage 1. Its [successor](https://github.com/Rogerhu12/math-research-public/blob/9f563dc76b924d8e7b5cec6b8d1563352a6c85a5/topics/visible-flex-new-mechanism/scripts/r940_correct_the_focal_extrema_of_the_returned_four_integral_caps_and_preserve_both_true_mirror_lengths.py) changes the raw support coefficients of the physical family. It freezes the comparison profile, the angle and potential controls, and uses the four numerical targets
-\[
+$$
  (1.8254453253356426,\,2.794558288979596,\,2.2641327607232182,\,2.2641327607232182).
-\]
+$$
 The targets are the area in the solver normalization, total mean curvature in its normalization, and two actual meridian lengths. On each trial, with $I$ the four functionals, correct the evaluated raw vector $v$ by $h=v+B\lambda$ solving $I(h)=T$. For $J=DI(h)$, the derivative in the physical residual rows is $I_{\rm id}-B(JB)^{-1}J$. This same map is composed with the quadratic time interpolation. Price violations of the two signed principal curvature bounds, the normal-height bound and initial radius together with the cost of changing the raw coefficients.
 
 The [script](https://github.com/Rogerhu12/math-research-public/blob/9f563dc76b924d8e7b5cec6b8d1563352a6c85a5/topics/visible-flex-new-mechanism/scripts/r940_correct_the_focal_extrema_of_the_returned_four_integral_caps_and_preserve_both_true_mirror_lengths.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/9f563dc76b924d8e7b5cec6b8d1563352a6c85a5/topics/visible-flex-new-mechanism/computations/20261211-physical-focal-correction-with-four-frozen-integrals.json) in run 48749445299 returned 14 and 23 accepted steps. The final dense check gave sampled maximum focal ratio below .964968 at test radius .2981, minimum singular value of $JB$ above .90154 and quadrature root residual below $3.56\cdot10^{-15}$. These are reproduction diagnostics. Archive 16503360048 has SHA-256 d7c241166f0884d09bcf64ef2593d8007a17589ca9c371b99811d14970bae23b. Use file `four-geometry-1.npz` with SHA-256 0f78229c1fdc0d1eca613a95a952d71a42bf3892b3cb64a92c5a925cf4b06173. Its **restored** field has 33 rows of 192 exact binary64 controls. Define the movie by straight interpolation of these rows on $[i/32,(i+1)/32]$ with the prescribed time-affine waist, never by interpolating the root multipliers separately. All geometric decimals and knots in the [support definition](./R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) are exact rationals. Only the physical support, height, and waist prescriptions are used from that definition.
@@ -22,10 +22,10 @@ The [script](https://github.com/Rogerhu12/math-research-public/blob/9f563dc76b92
 The [tube verifier](https://github.com/Rogerhu12/math-research-public/blob/57a35d8c55659a75f68fda93ed7d33781554c55d/topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_tube_of_the_repaired_thirty_two_slab_physical_mirror_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/57a35d8c55659a75f68fda93ed7d33781554c55d/topics/visible-flex-new-mechanism/computations/20261211-whole-tube-of-the-thirty-two-slab-repaired-physical-family.json) in run 48750014105 convert each of the two endpoint fields of every slab to Bernstein controls. These are the six physical quantities $h,h_u,h_a,h_{uu},h_{au},\rho=h+h_{aa}$ split into ordinary and exponential parts, with $\sin 2a$ taken out of odd derivatives and $1-u$ taken out of $\rho$ on the polar span. The angular variable is $\cos 2a$. Each control stays affine in local time. This permits endpoint hulls on every subdivided time interval. The rational transformations, $\pi$ enclosure, absolute $10^{-10}$ control conversion check, $2\cdot10^{-8}$ final hull allowance, outward arithmetic and trigonometric and exponential budgets are as in the [earlier box proof](./R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md). The same bounds apply with 32 independent slabs as each node inherits controls from just one root span and two adjacent times. The initial-radius check covers all children meeting $t=0$.
 
 For $R=.2975$ write $w^2=z_u^2+h_u^2$, $c=Rz_u/(\rho w)$, $d=h_{au}/w$, $e=R(h_u z_{uu}-h_{uu}z_u)/w^3$. All 489757 leaves (maximum depth 16) pass $w>0$, $\rho/(1-u)>.29344$,
-\[
+$$
  |e|<1,\quad |c|<1,\quad
  (1-c)(1-e)-cd^2>0,\quad (1+c)(1+e)+cd^2>0 .
-\]
+$$
 The minimum tested minor or scalar margin exceeds $3.28\cdot10^{-8}$. The initial radius upper bound is below 1.486923. The control stream has SHA-256 e4c70079f0454389089c7bd9fd8ccc05185d4e39a6c06cf54840a401d5aa4604 and the tube report has SHA-256 478df8afd17fdcabd8a215e5c42680feade14c524629cc972d418156307c5861.
 
 The [parallel sections theorem](./R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) proves the full tube, including remote contacts. The waist curvature remains $-1/4$ and the waist harmonic perturbation remains nonzero, so the [saddle mirror argument](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) gives the strict unmarked displacement. Use the [global mirror registration](./R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) with its length $L$ replaced by the initial long arclength of this movie. The same pole and waist expansions hold because all free quintic support terms vanish to order three there, uniformly with their first two spatial derivatives in the corresponding differentiated orders. Affine interpolation across the finite partition gives continuity into $C^2$. The fixed quarter-period terminal shift supplies the stated marked bound from the two opposite pairs.
