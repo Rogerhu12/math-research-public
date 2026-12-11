@@ -258,3 +258,5 @@
 - A [实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角加密后总H差1.626e−7；只限初径的定义已贯穿后继，仍需完整共同g与全时管。
 
 - [势范数与有符号旋度积分直接控制完整重配Gram](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md)：给定实际Φ、W及腰钟，沿径积分一形式并保真实边界余，固定靶谱为显式2×2矩阵的倒数。含正Jac、全盘单叶、极点修正及其双分量导数；现有离散物仍需逐物定价。
+
+- A [两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
