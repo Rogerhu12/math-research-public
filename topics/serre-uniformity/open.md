@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-at-most-three-high-rational-invariants-per-oriented-denominator-and-an-exponential-separation-otherwise**](results/R2119-at-most-three-high-rational-invariants-per-oriented-denominator-and-an-exponential-separation-otherwise.md) 已证明。固定 p≡1 模三及分母底数 B，在 |J|≥分母、H≥Cp(1+R)log p 且 H/d≥Cp² log p 时，全部分母 B^{pd} 的不同 J 至多 3^{ω(B)+1} 个。每组定向与同一实尖点三次类至多一个，去掉实高度主导假设仍有指数间隔。
+
+单独一个候选和有限极点主导的低实高度仍未排除。 研究有限位的展开能否与同组尖点的唯一性共同给出矛盾。
+
 [**R2119-the-iwasawa-rank-the-entire-torsion-killed-by-powers-of-the-coefficient-prime-and-weak-leopoldt**](results/R2119-the-iwasawa-rank-the-entire-torsion-killed-by-powers-of-the-coefficient-prime-and-weak-leopoldt.md) 已证明。对相对密度一的固定接收素数，射影塔上的通常 Selmer 对偶模 X 在 Λ 上秩为 2(p+1)，X/pX 在模 p 群代数上秩为 2(p+1)+r。全部 p 主扭结已被 p 杀死，等于剩余核限制逆极限。二阶上同调沿系数包含映射为零，得弱 Leopoldt。
 
 还需控制其他 Λ 扭结及原塔实际产生的精细主秩。 研究原塔与接收塔的局部交及能否对不同接收素数同时独立。

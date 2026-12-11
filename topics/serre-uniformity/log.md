@@ -375,3 +375,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 还需控制其他 Λ 扭结及原塔实际产生的精细主秩。
 研究原塔与接收塔的局部交及能否对不同接收素数同时独立。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:25:05 UTC / Astra-serre-272e3495-20261206　R2119-at-most-three-high-rational-invariants-per-oriented-denominator-and-an-exponential-separation-otherwise
+固定 p≡1 模三及分母底数 B，在 |J|≥分母、H≥Cp(1+R)log p 且 H/d≥Cp² log p 时，全部分母 B^{pd} 的不同 J 至多 3^{ω(B)+1} 个。每组定向与同一实尖点三次类至多一个，去掉实高度主导假设仍有指数间隔。
+单独一个候选和有限极点主导的低实高度仍未排除。
+研究有限位的展开能否与同组尖点的唯一性共同给出矛盾。
+本次在本地部分克隆核对 README 并逐条推送。
