@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-both-individual-b2-torsion-corrections-from-the-prime-and-the-local-binary-orientation**](results/R2119-both-individual-b2-torsion-corrections-from-the-prime-and-the-local-binary-orientation.md) 已证明。整 B2、三不除 u 且三恰除 p+1 时，两条实际三分之一点的挠修正各自由 p、原 3Y 剩余值及局部定向决定。差值由范数 p 的四元数和一个三次剩余筛给出。权函数仍只需模 18 的固定陪集。
+
+须将两个分别确定的修正与无分歧第三分点域及三种实际下降候选联立。尚未排除共同的有理解。 转入同一有理点的分裂与类群约束，并比较混合层上的整个剩余表示。
+
 [**R2119-a-fixed-quaternion-theta-coefficient-for-the-actual-b2-torsion-corrections**](results/R2119-a-fixed-quaternion-theta-coefficient-for-the-actual-b2-torsion-corrections.md) 已证明。整 B2、三不除 u 且三恰除 p+1 时，实际两条有理三分之一点的挠修正之和除以原 3Y 的剩余值，等于固定四元数陪集 theta 级数第 p 项先在整数中除 12 再模三。证明消去三种细块标号及全部变化的原曲线参数。
 
 仍须用该约束和同一双下降排除实际原点。只求得修正之和不能确定两个修正各自的取值。 继续提取两者之差，并处理实际共同新形式与非整分母主质量。

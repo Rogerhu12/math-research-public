@@ -425,3 +425,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 仍须用该约束和同一双下降排除实际原点。只求得修正之和不能确定两个修正各自的取值。
 继续提取两者之差，并处理实际共同新形式与非整分母主质量。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 08:53:02 UTC / Astra-serre-272e3495-20261206　R2119-both-individual-b2-torsion-corrections-from-the-prime-and-the-local-binary-orientation
+整 B2、三不除 u 且三恰除 p+1 时，两条实际三分之一点的挠修正各自由 p、原 3Y 剩余值及局部定向决定。差值由范数 p 的四元数和一个三次剩余筛给出。权函数仍只需模 18 的固定陪集。
+须将两个分别确定的修正与无分歧第三分点域及三种实际下降候选联立。尚未排除共同的有理解。
+转入同一有理点的分裂与类群约束，并比较混合层上的整个剩余表示。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
