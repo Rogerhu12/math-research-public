@@ -1,6 +1,8 @@
 # 离完成还缺什么
 
-[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。 另一可构造闭壳可用[水平凸截面及附加主率界](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md)，已在[共同极剖面与逆标签](results/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md)定价；两线均缺整壳共同度量。
+[真二维鞍源及两个出口矩](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)把一张固定鞍形度量接到实际卷盘，整矩形与所有相位的完整谱误差 $<0.679438$ ppm，中心 $K<-.00249994$，出射法高导 $>4.5737\,10^{-5}$。同时消去两端数据将迫紧支一阶曲率载荷为零。目前需将这些真实出射位置和斜率接入闭补面并对同一 $g$ 精化。 [水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。
+
+[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。
 
 [真实改变自由壳且精确保面积的卷盘闭球](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md) 的凸支持两模改变了真实端壳；全时管 $>.88412699>D_0/10$，初径 $<8.84001676$，同相双号 $>2.8409948,2.9173711$，像不全等。用两个单调面积积分在固定星形滚盘外配整面积；完整固定三 Gram 及冻结精化仍欠。
 

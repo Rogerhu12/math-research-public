@@ -24,7 +24,7 @@
 
 ## B global　卷盘与完整外壳
 
-[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。 [两个真实支持模与面积注册](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md)保留相应二维外壳变化。[全闭水平支持条件](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md)与[反标记全壳拟合](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md)可用于另接外侧。下一步允许二维鞍源沿母线输出真实位置与法向导数据。[旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/98ef8ae14a66e03822bf57f5c813f9b627b98836/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[真二维鞍源及两个出口矩](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)把一张固定鞍形度量接到实际卷盘，整矩形与所有相位的完整谱误差 $<0.679438$ ppm，中心 $K<-.00249994$，出射法高导 $>4.5737\,10^{-5}$。同时消去两端数据将迫紧支一阶曲率载荷为零。目前需将这些真实出射位置和斜率接入闭补面并对同一 $g$ 精化。 [移动首非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md)保住全时管 $>.8848482082>D_0/10$、两号宏位移和共同面积；真实局部鞍源与该闭壳需重新物理接合。[水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。 [旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/56ea7517deb2fcca528f2c8255d0e500c825f747/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
