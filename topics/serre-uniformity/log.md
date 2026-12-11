@@ -218,3 +218,9 @@
 继续实际 B1 的确定 Rédei 分解及其四次覆盖，不把局部评价零误写为函数域恒零。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
 同时在上一条的符号例子中明确保留大素数条件 p∤D_K；全部范数恒等式本身不变。
+
+2026-12-11 05:12:19 UTC / Astra-serre-272e3495-20261206　R2119-an-actual-half-hecke-trace-forces-a-specified-eisenstein-quartic
+对实际 B1 且 p≡5 mod12，从定向 level-six 曲线的 T_p=0 和真正的半个 p 线轨道，构造 C_{dp}(Q) 上第一二下降类恰为 d 的点，因而指定四次方程有有理点。保留同一个原 d 和完整 Galois 下降。
+这比另找一个正秩扭曲强，但指定覆盖的有理点尚不产生全局矛盾。
+利用该真实迹点的完整二下降确定原 K 的 Rédei 分解。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
