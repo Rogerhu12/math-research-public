@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9d5e13f248e5d029cbec003197a05840e83b7432。
+最近已读公开根与本题 README 的提交：167b9c90b20dc197068deb8ffa750352a2c1738e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [37盘联解中心](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-coupled-center-and-the-36-physical-chords) 最后中心181钟谱.0026011，t=2/3焦1.01065。固定此新中心修复真实管。
 
-[新中盘联解奇偶](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#keeping-the-moved-center-and-solving-both-coefficients) 固定新g，实幅.012谱.0002035→.000010576，1/18仍焦1.01648；已按真腰谐继续放大。
+[固定中盘的非线性延拓](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#real-nonlinear-correction-away-from-the-odd-tangent) 真幅.012独网谱.9304ppm，.02为5.422ppm，.18为.001535。按自身初径曲率超标，.247外推腰转角越界，改用保首谐的正转角引导。
 
 [0.81ppm双端接全时面积](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md) 原标端物不改，D₀<2.98、全时管≥.298、双号材差>.89981294492且异像。同g逐点面积误与两端全谱均严小于.81ppm；内时剪切待解。
 
