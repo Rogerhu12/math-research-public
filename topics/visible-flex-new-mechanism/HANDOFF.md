@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c1e19b3fc6ea877e495e17a8e2d361e5226b1b70。
+最近已读公开根与本题 README 的提交：10eb407729b276cf66af43a6e45363a7b631d584。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [全时固定初面积闭球](results/R940-one-initial-area-form-through-a-complete-thick-motion-of-the-third-pair-of-mirrored-spheres.md) D₀<2.989，整程reach≥.29897，同末两号材差>.89992111275、像差正；逐点同初面积、整腰两极同张量且整纬平均联络同。另一版本保两3.25ppm端物。仍欠内盘两向。
 
-[真位置直弦](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#straight-interpolation-of-actual-positions-at-a-single-frozen-central-metric) 固定原中心g，37姿态时下控亏.010062、焦(.298)比.98791，已接全时整域有向验证。
+[37姿态真实直弦](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#physical-chords-of-the-larger-37-control-family) 原g加空间后d=1,2,3峰约.00586，均在初盘轴向v≈.033，整时下控亏<.00532。已接全域验证。
 
 [固定中心增频37控](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-same-fixed-center-with-nine-inserted-radial-knots-and-32886-cartesian-variables) 原g不动32886元，181钟价.005831、焦.994996；179/180材差.89508765。继续压同物全谱与查整时。
 

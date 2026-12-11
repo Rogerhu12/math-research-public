@@ -568,3 +568,5 @@
 - 2026-12-11 21:59:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真位置直弦](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#straight-interpolation-of-actual-positions-at-a-single-frozen-central-metric) 固定原中心g，37姿态时下控亏.010062、焦(.298)比.98791，已接全时整域有向验证。 取件限流时退避恢复。
 
 - 2026-12-11 22:02:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定中心增频37控](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-same-fixed-center-with-nine-inserted-radial-knots-and-32886-cartesian-variables) 原g不动32886元，181钟价.005831、焦.994996；179/180材差.89508765。继续压同物全谱与查整时。
+
+- 2026-12-11 22:04:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[37姿态真实直弦](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#physical-chords-of-the-larger-37-control-family) 原g加空间后d=1,2,3峰约.00586，均在初盘轴向v≈.033，整时下控亏<.00532。已接全域验证。
