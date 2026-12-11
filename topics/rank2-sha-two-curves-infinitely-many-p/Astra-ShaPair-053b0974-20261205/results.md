@@ -295,3 +295,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.516.** [Simultaneous primary vanishing for the original curves on large sets of Hilbert class characters](results/R57-516.md). 直接在两条原曲线各自的新层上取定向 Heegner 轨道。对同一无穷素数列，每条曲线都有生成对偶类群有界指数子群的特征集，其通常 Ш[q∞] 全为零，逆特征对有显式秩二整基。未控制平凡分量。
 
 - **R57.517.** [Exact usual control through the wild conductor layer and free Selmer blocks](results/R57-517.md). 导子 q 的局部不同指数为 2(q−1)，高度二形式对数仍等距，故点范数满射。包括平凡特征在内的各层通常 Selmer 都精确下降。已检出的非平凡分量在上层为秩一自由群环模，整个 q 主部也消失。
+
+- **R57.518.** [A ramified dihedral congruence in the trivial old class component](results/R57-518.md). 导子 q 的二面体域上，范数核的 λ 下降在每处与原通常 q 下降相同。新分量的 q 幂 Selmer 重数为奇正数，两原曲线在该域的余秩均至少 q+2。

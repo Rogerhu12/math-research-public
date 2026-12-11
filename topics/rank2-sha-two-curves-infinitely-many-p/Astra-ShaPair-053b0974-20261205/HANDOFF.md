@@ -68,6 +68,10 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 [全证](results/R57-517.md)。导子 q 的局部不同指数为 2(q−1)，高度二形式对数仍等距，故点范数满射。包括平凡特征在内的各层通常 Selmer 都精确下降。已检出的非平凡分量在上层为秩一自由群环模，整个 q 主部也消失。
 
+## R518 — 在旧平凡分量上得到分歧二面体同余和奇数正重数
+
+[全证](results/R57-518.md)。导子 q 的二面体域上，范数核的 λ 下降在每处与原通常 q 下降相同。新分量的 q 幂 Selmer 重数为奇正数，两原曲线在该域的余秩均至少 q+2。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -76,6 +80,6 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：计算平凡特征上迹零 Heegner 点的首次导数在哪一符号，以及其能否提供额外独立消去关系。
+下一步：把新分量的 λ 挠元送回有理正号，计算迹零点的一阶导数和非消失条件。
 
-最近读点：127bc239adf0a9655cdf47be917b83eeb674e15a
+最近读点：43911566a2a45dca99ca4b53da5b475d1288d415

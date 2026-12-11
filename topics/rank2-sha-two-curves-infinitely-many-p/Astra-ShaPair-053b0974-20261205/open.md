@@ -1,10 +1,10 @@
 # 原问题仍开放
 
-## 全局缺口（R517，global_review 与本会话）
+## 全局缺口（R518，global_review 与本会话）
 
 令 $S_d(p)=\mathrm{Sha}(E_d/\mathbf Q)[p^\infty]$，$c_d(p)$ 为其余秩，$s_d(p)$ 为通常 $\operatorname{Sel}_p$ 维数。
 
-当前检验：R517 导子 q 的局部不同指数为 2(q−1)，高度二形式对数仍等距，故点范数满射。包括平凡特征在内的各层通常 Selmer 都精确下降。已检出的非平凡分量在上层为秩一自由群环模，整个 q 主部也消失。计算平凡特征上迹零 Heegner 点的首次导数在哪一符号，以及其能否提供额外独立消去关系。
+当前检验：R518 导子 q 的二面体域上，范数核的 λ 下降在每处与原通常 q 下降相同。新分量的 q 幂 Selmer 重数为奇正数，两原曲线在该域的余秩均至少 q+2。把新分量的 λ 挠元送回有理正号，计算迹零点的一阶导数和非消失条件。
 
 1. G1 等价于：对每个有限素数集 $\Sigma$，存在 $p\notin\Sigma$、$d\in\{137,219\}$，使 $\dim_{\mathbf Q_p}\operatorname{Sel}(\mathbf Q,V_p E_d)=2$，即 $c_d(p)=0$。再用抽屉原理固定一条。
 2. G2 要求同一个 $d$ 和有限 $\Sigma_d$，使集外一律 $s_d(p)=2$，并对集内每个 $p$ 证明 $c_d(p)=0$。秩二 Kummer 列给 $s_d(p)=2+\dim\mathrm{Sha}[p]$；原主部有限准许非零。
@@ -28,131 +28,7 @@ R510–515 在无穷多个 q 得到带标记的基本判别式轨道。Heegner �
 
 [至 R438 的各项缺口](https://github.com/Rogerhu12/math-research-public/blob/4fd90b661ceaa56773ab9e6baf7c04e0df4fc565/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-053b0974-20261205/open.md) 保留此前各项与归档。
 
-### R439 — 只动第二个角权时四个解析函数仍独立
-固定第一权，利用第二权的反射，比较四个真中心值行的额外整除。 [R439](results/R57-four-hundred-thirty-ninth-supplement-a-conductor-25-certificate-for-the-transverse-variable-alone.md).
-
-### R440 — 固定第一权的四行矩阵与十二阶、十四阶整除
-把第二角权在研究素数处降到导子 p² 的实际环类二次矩，消去共同局部因子。 [R440](results/R57-four-hundred-fortieth-supplement-a-fixed-first-weight-and-the-transverse-orders-twelve-and-fourteen.md).
-
-### R441 — 同一个环类二次矩同时检测两条原曲线
-把环类和写成固定四元数单位球壳上的求和，分开已知的零次迹和真正的二次项。 [R441](results/R57-four-hundred-forty-first-supplement-one-ring-class-quadratic-moment-for-both-original-residual-groups.md).
-
-### R442 — 四个一次邻点多项式算出全部二次矩
-识别这些多项式的 Hecke 作用及其与同余权的关系。 [R442](results/R57-four-hundred-forty-second-supplement-four-first-sphere-polynomials-for-the-whole-ring-class-moment.md).
-
-### R443 — 一次邻点多项式就是 p+1 权 CM 向量的原始约化
-核对由一次邻点向固定 CM 点回推时缺少的矩阵系数，研究能否通过另一权读出。 [R443](results/R57-four-hundred-forty-third-supplement-the-first-neighbor-polynomial-is-the-weight-p-plus-one-cm-vector.md).
-
-### R444 — 固定四十个极大环类上的三个系数取回原二次矩
-处理 F 惰性处非分裂坐标的标量，并认出三个系数对应的真实环类周期。 [R444](results/R57-four-hundred-forty-fourth-supplement-three-coefficients-on-forty-maximal-classes-recover-the-quadratic-test.md).
-
-### R445 — 第二域惰性时的四十个极大环类公式
-把三处读数化为同一定标的环类周期，并处理两端与中央的符号和欧拉修正。 [R445](results/R57-four-hundred-forty-fifth-supplement-forty-maximal-classes-for-the-nonsplit-second-field.md).
-
-### R446 — 两个带号周期比的差与原二次矩
-在任意高的匹配权消去二项式损失，并比较全部低阶矩。 [R446](results/R57-four-hundred-forty-sixth-supplement-a-difference-of-two-signed-period-ratios-to-third-precision.md).
-
-### R447 — 任意匹配权的整除幂与首个非零矩
-把高权在权二处的极限精确识别为权二树测度的积分，控制精度。 [R447](results/R57-four-hundred-forty-seventh-supplement-ordinary-divided-powers-and-the-first-nonzero-moment-at-all-matching-weights.md).
-
-### R448 — 带号周期比到权二树积分的逐层精确同余
-把一阶以上的剩余秩障碍从有限深度提升到带号权二积分的精确阶。 [R448](results/R57-four-hundred-forty-eighth-supplement-effective-convergence-of-signed-period-ratios-to-weight-two-tree-integrals.md).
-
-### R449 — 权二树测度的精确对数平方积分判据
-研究把精确消失变成涉及不同素数的同一个算术约束。 [R449](results/R57-four-hundred-forty-ninth-supplement-an-exact-logarithmic-square-test-on-the-weight-two-tree.md).
-
-### R450 — 高斯椭圆单位的整增广理想幂
-用局部对数导数把真实椭圆单位送到同一个辅助导子整系数对象。 [R450](results/R57-four-hundred-fiftieth-supplement-full-tame-augmentation-powers-for-the-localized-gaussian-elliptic-unit.md).
-
-### R451 — 整系数局部导数与射线类群环
-把扭点和写成有理模符号乘积，消去研究素数的选择。 [R451](results/R57-451.md).
-
-### R452 — 一个模符号乘积同时检测所有普通素因子
-用移位二次型筛把所有未知普通素数的约束同时施于同一族 q。 [R452](results/R57-452.md).
-
-### R453 — 移位二次型筛给出的共同恒等式
-去掉分裂限制，先证惰性研究素数处的二变量原始性。 [R453](results/R57-453.md).
-
-### R454 — 惰性处旧椭圆单位的二变量原始性
-结合逐特征主猜想，消去带 p 扭群环的整系数拼接障碍。 [R454](results/R57-454.md).
-
-### R455 — 惰性研究素数的整系数拼接
-把拼接投到通常模符号乘积，检验所有充分大的素因子。 [R455](results/R57-455.md).
-
-### R456 — 阶的全部大素因子都检测原主部
-把素导子扩至任意无平方因子导子，同时保留各增广方向。 [R456](results/R57-456.md).
-
-### R457 — 所有无平方因子辅助导子的同步增广界
-计算非本原特征的准确导子因子及转移。 [R457](results/R57-457.md).
-
-### R458 — 非本原特征的导子单位与完整传递式
-把惰性位的局部导数核精确识别为通常 Kummer 格，补回最后一行。 [R458](results/R57-458.md).
-
-### R459 — 通常 Kummer 格与全部有限初等因子
-在有限原主部时精确计算二次首项，检验阶的上界能否达到。 [R459](results/R57-459.md).
-
-### R460 — 两点杯积障碍精确读阶的亏量
-用 Kummer 像和交换子同时控制两条曲线及多个研究素数。 [R460](results/R57-460.md).
-
-### R461 — 两条曲线和有限组素数的同时取等
-保留全部高阶数字，并计算联合分布。 [R461](results/R57-461.md).
-
-### R462 — 旧素数分裂族中任意有限深度的联合分布
-去掉旧素数的幂剩余条件，处理局部行的一阶变化。 [R462](results/R57-462.md).
-
-### R463 — 固定素数的修正为有理线性映射
-在全部辅助惰素数上给出两曲线联合阶分布。 [R463](results/R57-463.md).
-
-### R464 — 去掉旧素数限制的完整联合阶分布
-让 q−1 的赋值随区间增大，计算截断均值的实际增长。 [R464](results/R57-464.md).
-
-### R465 — 无穷多原主部有限等价于截断均值超越任意对数幂
-研究可交换所有研究素数求和与极限的有界统计量及非消失问题。 [R465](results/R57-465.md).
-
-### R466 — 在全部研究素数同时取极限的有界阶统计量
-改用 E[p] 完全分裂的辅助素数，计算有理点约化满射时二次读数的准确赋值。 [R466](results/R57-466.md).
-
-### R467 — 完全分解处由有理点约化强迫上界取等
-利用范数核把地面有理点消去，在任意深度直接保留原 Ш 的全部扭元。 [R467](results/R57-467.md).
-
-### R468 — 同一循环域上范数核的同源 Selmer 群
-在另一类完全分解素数处改变辅助域，算清新增局部类如何与原主部区别。 [R468](results/R57-468.md).
-
-### R469 — 全部完全分解辅助素数共用一个精确标量
-把全部模数的配对平方拼成一个剩余类，研究此标量有无共同的有理提升。 [R469](results/R57-469.md).
-
-### R470 — 所有好辅助素数共用一个四阶 Frobenius 行列式
-把各深度取为同一个有限扩张塔中的 Frobenius 迹，研究跨 p 的整性。 [R470](results/R57-470.md).
-
-### R471 — 一个固定有理 1-动机给出全部普通素数的局部行列式
-在同一有理对象上检验解析侧标量能否由固定的整数态射给出。 [R471](results/R57-471.md).
-
-### R472 — 惰性处任意未分歧扩张上的局部导数核
-用乘法群扩张上整点的范数提升消去惰性处的旧修正。 [R472](results/R57-472.md).
-
-### R473 — 两类研究素数的共同有理实现
-在辅助惰素数处把整个公式写成仅含有限域有理点和乘法的等式。 [R473](results/R57-473.md).
-
-### R474 — 同一有限域上两种乘积的全模数等式
-检验何种有理提升能强迫该剩余类不能仅在有限多个素数处非零。 [R474](results/R57-474.md).
-
-### R475 — 在固定模曲线上用 Hecke 对应给出四个有理提升
-在同一复曲线上比较第三类微分的路径积分与加权模符号，寻找控制公共倍数的跨素数关系。 [R475](results/R57-475.md).
-
-### R476 — 同一对称整方程上的两种读数
-在不假定跨素数标量有理的前提下，检验非加权方程对加权绕数能施加什么约束。 [R476](results/R57-476.md).
-
-### R477 — 固定一条尖点路径的轨道生成完整增广格
-分离指定路径与其他平移，研究平移引入的附加项能否精确消掉。 [R477](results/R57-477.md).
-
-### R478 — 所有平移读数是同一个加性卷积算子的平方
-把卷积权放回全标架的真实态射，检验其次数和同调像是否迫使指定绕数出现。 [R478](results/R57-478.md).
-
-### R479 — 全部分支的整同调满射与加权态射精确次数
-计算固定 Hecke 算子在几何有理提升上的交换关系，并和指定路径的变换对照。 [R479](results/R57-479.md).
-
-### R480 — 几何有理提升和原模符号的双素数关系
-检查能否在除子层面消除固定 Hecke 算子的核，并定量区分除子与点类。 [R480](results/R57-480.md).
+R439–480 的详细分项和问题推进请对照 [索引](results.md) 及各条证明，未解主项见上。
 
 ### R481 — 两个 Hecke 差在非尖点除子上的整系数正合性
 把整系数下降用于有理函数族，识别其算术参数和模幂版本。 [R481](results/R57-481.md).
@@ -264,3 +140,6 @@ R510–515 在无穷多个 q 得到带标记的基本判别式轨道。Heegner �
 
 ### R517 — 在分歧次数恰为 q 的环类层上通常条件精确控制
 计算平凡特征上迹零 Heegner 点的首次导数在哪一符号，以及其能否提供额外独立消去关系。 [R517](results/R57-517.md).
+
+### R518 — 在旧平凡分量上得到分歧二面体同余和奇数正重数
+把新分量的 λ 挠元送回有理正号，计算迹零点的一阶导数和非消失条件。 [R518](results/R57-518.md).
