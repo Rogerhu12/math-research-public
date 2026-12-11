@@ -76,30 +76,39 @@ def run(actual,grid,cylinder,r,output,previous,parent,times,cubic,cutoff,pullbac
     theta=np.arange(nu)/nu
     y0,v0=np.meshgrid(ys,theta,indexing='ij');fit=np.c_[y0.ravel(),v0.ravel()]
     levels=(.10,.55);bank=[[] for p in levels];diagnostics=[[] for p in levels]
-    for t in times:
-        raw=actual(float(t),fit).reshape(ny+1,nu,6,3);rows=[normalized(z) for z in raw]
-        if t==0:reference=rows
-        for k,penalty in enumerate(levels):
-            coefficients,diag=make_connection(rows,reference,ys,penalty)
-            # Fixed open collars give the same Cartesian two-jet at both polar representations.
-            coefficients[-3:,1:11]=coefficients[-3,1:11]
-            coefficients[:3,4:8]=[0.,0.,0.,1.];coefficients[:3,8:11]=0.
-            if t==0:
-                coefficients[:,0]=0.;coefficients[:,4:8]=[0.,0.,0.,1.];coefficients[:,8:]=0.
-            bank[k].append(coefficients);diagnostics[k].append(diag)
-    bank=np.asarray(bank)
+    import os
+    further=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('six-physical-latitude-velocities-and-one-complete-arclength-phase-on-the-fifth-sphere.json'))
+    if len(further)>1:raise ValueError('ambiguous true six-velocity field')
+    if further:
+        measured=json.loads(further[0].read_text())
+        saved=np.load(further[0].parent/'true-radial-connection-poses-angle-lifts-and-circle-lengths.npz')
+        if not np.array_equal(saved['times'],times) or not np.array_equal(saved['levels'],levels):raise ValueError('wrong six-velocity knot grid')
+        bank=saved['controls'];diagnostics=measured['connection_diagnostics']
+    else:
+        for t in times:
+            raw=actual(float(t),fit).reshape(ny+1,nu,6,3);rows=[normalized(z) for z in raw]
+            if t==0:reference=rows
+            for k,penalty in enumerate(levels):
+                coefficients,diag=make_connection(rows,reference,ys,penalty)
+                # Fixed open collars give the same Cartesian two-jet at both polar representations.
+                coefficients[-3:,1:11]=coefficients[-3,1:11]
+                coefficients[:3,4:8]=[0.,0.,0.,1.];coefficients[:3,8:11]=0.
+                if t==0:
+                    coefficients[:,0]=0.;coefficients[:,4:8]=[0.,0.,0.,1.];coefficients[:,8:]=0.
+                bank[k].append(coefficients);diagnostics[k].append(diag)
+        bank=np.asarray(bank)
     # All interpolation of angle is a convex combination of degree-one increasing lifts.
     lifts=bank[:,:,:,11:]+theta
     lower=float(nu*np.min(np.diff(np.concatenate((lifts,lifts[:,:,:,:1]+1.),axis=3),axis=3)))
     minq=float(bank[:,:,:,7].min())
     if lower<=0 or minq<=.1:raise ArithmeticError(('positive latitude pose/angle charts',lower,minq))
     output=Path(output);coeffile=output/'true-radial-connection-poses-angle-lifts-and-circle-lengths.npz'
-    np.savez_compressed(coeffile,times=times,levels=levels,controls=bank)
+    if not further:np.savez_compressed(coeffile,times=times,levels=levels,controls=bank)
     dest=output/'six-physical-latitude-velocities-and-one-complete-arclength-phase-on-the-fifth-sphere.json'
     rec=dict(actual_parent=parent,angular_derivative_lower=lower,quaternion_component_lower=minq,work=[],fresh=[])
     def save():
         tmp=dest.with_suffix('.partial');tmp.write_text(json.dumps(rec,separators=(',',':')));tmp.replace(dest)
-    save()
+    if not further:save()
     def chart(t,q,level,gain,physical):
         i=int(np.clip(np.searchsorted(times,t,'right')-1,0,len(times)-2));v=(t-times[i])/(times[i+1]-times[i])
         control=(1-v)*bank[level,i]+v*bank[level,i+1]
@@ -141,6 +150,13 @@ def run(actual,grid,cylinder,r,output,previous,parent,times,cubic,cutoff,pullbac
         if g==0 or t==0:return actual(float(t),q)
         d,terms=chart(t,q,k,g,physical)
         return apply(actual(float(t),d[:,0]),d,terms)
+    if further:
+        from r940_change_the_nonrigid_spatial_latitudes_by_matching_the_actual_initial_radial_velocities_and_the_entire_first_form import run as solve_nonrigid
+        def old_merit(row):
+            g,f,b,c=row['peak'];return g+1.5*max(f-1.,0.)+1.2*max(b-1.,0.)+2*max(c,0.)
+        prior=min(measured['fresh'],key=old_merit)['model']
+        def physical(t,q):return position(float(t),q,prior)
+        return solve_nonrigid(physical,grid,cylinder,r,output,measured,dict(circumference=parent,pose=prior),times,fast_contact)
     test=np.array([[.2313,.36617],[.51923,.16913],[.82113,.57271]])
     vec=np.array([.36,-.248]);t=.731;model=(0,.68);z=position(t,test,model);errs=[]
     for eps in (4e-5,1e-5):
