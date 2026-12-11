@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-both-signs-of-the-rational-trace-force-large-adjacent-even-contact-supports**（已证明）：[完整证明](results/R2119-both-signs-of-the-rational-trace-force-large-adjacent-even-contact-supports.md)。同一有理分数 w 的分母及两个互差两倍分母的分子，对数大小都为 (1/2+o(1))H。每种符号强迫相邻图的偶迹接触至少承担 (1/12−o(1))H 的深度。对原来三类分解又得两个符号可分的限制。
+
+同一分母下两类符号各自可有许多大素数；还须控制符号的几何来源及与原素数 p 的联动。 将符号通过四挠投影矩阵识别，检验可否继续分离局部赋值和共同平方类。
+
 **R2119-a-common-quadratic-torus-for-the-unsquared-oriented-theta-quotients**（已证明）：[完整证明](results/R2119-a-common-quadratic-torus-for-the-unsquared-oriented-theta-quotients.md)。在原四挠相容标架中消去 theta 乘子的最后符号。有向三项商 s 由原 Cartan 号与二挠置换号的乘积决定是否取逆。所有 w=(s+s⁻¹)/2 都有理，w²−1 具有相同的指定平方类，且其四次方等于 2^8 S₀,α² Fβ/Tα。
 
 还须从同一二次环面上的众多有理解提取跨斜率的算术限制，逐项解二次方程并不充分。 逐处判定 w±1 的支撑及深度，处理相邻曲面彼此交换的符号和真实分母。

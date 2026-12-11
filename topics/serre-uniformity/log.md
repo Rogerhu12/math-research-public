@@ -121,3 +121,9 @@
 还须从同一二次环面上的众多有理解提取跨斜率的算术限制，逐项解二次方程并不充分。
 逐处判定 w±1 的支撑及深度，处理相邻曲面彼此交换的符号和真实分母。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:45:07 UTC / Astra-serre-272e3495-20261206　R2119-both-signs-of-the-rational-trace-force-large-adjacent-even-contact-supports
+同一有理分数 w 的分母及两个互差两倍分母的分子，对数大小都为 (1/2+o(1))H。每种符号强迫相邻图的偶迹接触至少承担 (1/12−o(1))H 的深度。对原来三类分解又得两个符号可分的限制。
+同一分母下两类符号各自可有许多大素数；还须控制符号的几何来源及与原素数 p 的联动。
+将符号通过四挠投影矩阵识别，检验可否继续分离局部赋值和共同平方类。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
