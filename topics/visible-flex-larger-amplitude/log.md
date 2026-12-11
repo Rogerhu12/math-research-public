@@ -279,3 +279,4 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1688. The positive part and a saturated mean height inequality determine both parts of a closed rotational torus at spatial C2, including degenerate seam transitions.
 2026-12-11 Astra-larger-6b811939-20261207 R1694. Two registered rings and two upper speed bounds force a strict displacement gap at finite metric accuracy on the stated annuli of revolution.
 2026-12-11 Astra-larger-6b811939-20261207 R1696. The two Codazzi equations give one-sign rigidity at a planar circular start, even for singular inverse coordinates and an arbitrarily flat onset.
+2026-12-11 Astra-larger-6b811939-20261207 R1697. A two-point maximum forces complete rotational registration through a negative annulus joining planar circles with arbitrary initial relative pose.
