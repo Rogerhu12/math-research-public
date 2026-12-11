@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e7d9f45901f57c890605cf007ad51404a3d5aef7
+Latest README comparison: 55a2c46ac45c6ba8a1c6fa792ca831d5f246397d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -21,3 +21,5 @@ Latest README comparison: e7d9f45901f57c890605cf007ad51404a3d5aef7
 [R1912](results/R1912-an-embedded-original-speed-annulus-between-the-waist-and-translated-explicit-caps.md) Translating each full cap inward by .025 gives a certified short embedded annulus that can realize the original meridional speed while preserving the macroscopic motion.
 
 [R1916](results/R1916-whole-reach-excludes-the-second-nearly-circular-physical-receiver.md) The original marked near-circle at the second cut requires more than twelve percent longitudinal stretch if the full prescribed reach is maintained.
+
+[R2031](results/R2031-developing-the-whole-resonant-hemisphere-from-its-actual-pole-with-a-material-scalar.md) develops all four saved resonant phases in their true cap and shoulder charts and records the transverse errors against one fixed initial metric.
