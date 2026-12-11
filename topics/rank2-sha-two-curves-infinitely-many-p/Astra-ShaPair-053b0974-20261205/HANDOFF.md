@@ -44,6 +44,10 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 [全证](results/R57-522.md)。旧平凡迹经同奇偶圆分因子作用给出范数核点 Zⱼ。其素元可除指数 kⱼ 满足 min(kⱼ₊₂,eⱼ)=min(kⱼ,eⱼ)。一旦低于阈值，原通常下降中的直线也永久固定，符号为 (−1)^k。
 
+## R523 — 两个奇偶序列的旧平凡 Heegner 迹最终都不可被 q 整除
+
+[全证](results/R57-523.md)。用 Kummer 选取一个辅助惰性素数，再用 Cornut–Vatsal 同时约化，把整条类群迹检出在同一个有限群中。两奇偶的 kⱼ 均最终成为有限常数，尚无跨 q 的小上界。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -52,6 +56,6 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：证明旧平凡迹在足够高层不被 q 整除，从而排除永远不越过阈值。
+下一步：检查相隔两层共同核上完整的局部 Kummer 条件。
 
-最近读点：dc9b944628153bda6f3369398ec130a94b4094fb
+最近读点：b1df88eaf84935541ae8f402fdecee63c1045933
