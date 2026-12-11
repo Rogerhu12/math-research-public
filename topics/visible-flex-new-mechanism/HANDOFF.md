@@ -8,15 +8,9 @@
 
 ## A root　半转回带与单盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/1b1b4d7c30e6110f9b4e9bb298d22efb9c80db64/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新[偶卷盘](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md)四中点式保材料幅>2.7729，初径须<9.243。[337相实解](notes/2026-12-10-the-four-midpoint-closing-equations-on-a-real-rolling-annulus-and-the-two-complete-moving-rims.md)闭合误差<1.89e−12，仍需固定g全盘及整管。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/ba30fd89e760628a55722335ea8d96f92409f4fa/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
 
-[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md) 1672区间全过，收缩总价<.899834，曲率<1.059，固定g连续C²嵌入，仍为双边界环带。
-
-[全时.92法球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md) 同1672区间双向球全过，半径.92，翼面和回带最小支撑余量分别>.00002249、.00007476（舍入扣量前）。尚缺盖相关的点对。
-
-[实双盖联络](notes/2026-12-11-intrinsic-transport-on-the-entire-pair-of-signed-lids-with-a-literal-sweep.md) 独网谱.057875/.056467，焦.999864/.997721，北流仍负；相对共同度量不达标。
-
-[真盘面积塌缩](notes/2026-12-11-area-collapse-of-a-free-full-disk-on-the-twenty-one-unit-roll-despite-a-small-absolute-mean-square.md) 五相整盘绝对RMS降至.02737，独网谱3.514、焦>16万；必须控制小特征值并改变物理延拓。
+[有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
 
 ## B global：卷盘、真实平口与自由补域
 
