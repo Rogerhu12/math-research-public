@@ -1,0 +1,50 @@
+name: Enclose the positive-definite Gauss area of the chiral Hu input
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-hu-enclose-the-oriented-definite-gaussian-area-on-both-strong-lobes.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_phases:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 200
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: f058c67212492a558c94276775c24ed67f8865dc
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_total_gauss_area_of_the_upward_definite_part_of_the_actual_chiral_hu_initial_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_hu_initial_cap_coordinates_at_every_vertex_of_the_whole_material_displacement_test.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the actual nonradial Cartesian coefficient array
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p data states radial results
+          gh api repos/${{ github.repository }}/actions/artifacts/16524078017/zip > chiral.zip
+          echo '8b80f1138ef737d91a3ac915fe6d0dee2468ea5b307e041d6fae04fc4de1f60f  chiral.zip' | sha256sum -c -
+          python -m zipfile -e chiral.zip states
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Integrate the upper envelope of the signed Gaussian density on every cell
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_total_gauss_area_of_the_upward_definite_part_of_the_actual_chiral_hu_initial_disk.py topics/visible-flex-new-mechanism/scripts/r940_enclose_the_true_hu_initial_cap_coordinates_at_every_vertex_of_the_whole_material_displacement_test.py states results
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: directed-positive-definite-part-of-the-chiral-initial-cap-${{ github.run_id }}
+          path: results
+          if-no-files-found: error
+          retention-days: 30
