@@ -2,25 +2,18 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2160,
-      "source": "notes/2026-12-11-bounded-exponent-and-nilpotence-class-for-the-rational-norm-obstruction-at-the-critical-three-generator-boundary.md",
-      "result": "results/R2160-bounded-exponent-and-nilpotence-class-for-the-rational-norm-obstruction-at-the-critical-three-generator-boundary.md",
-      "title": "Bounded exponent and nilpotence class for the rational norm obstruction at the critical three-generator boundary",
-      "summary": "对 E225 每个原余秩正的充分大普通 p，在有理数上得到正规闭包于 CM 除点域上处处非分歧、指数 p、幂零类至多 p−2 的扩张，普通 Hasse 范数缺陷的 p 秩达到 2^p/(p−1) 主阶。E65 和 E8125 同时正余秩时正负两部都得到更大的指数下界。"
+      "number": 2164,
+      "source": "notes/2026-12-11-no-finite-rank-elliptic-differential-system-for-the-directed-ordinary-rotation-potential.md",
+      "result": "results/R2164-no-finite-rank-elliptic-differential-system-for-the-directed-ordinary-rotation-potential.md",
+      "title": "No finite-rank elliptic differential system for the directed ordinary rotation potential",
+      "summary": "用有限周期平移、有限阶特征投影与最高幺幂系数，排除有向势除以 sigma^90 后在所有有限层椭圆函数域及其有限代数扩张上的有限秩线性微分系统，未归一化势也非复有理函数域上的 D-finite 函数。"
     },
     {
-      "number": 2162,
-      "source": "notes/2026-12-11-the-directed-cm-rotation-potential-its-ordinary-weight-constant-and-transcendence-over-the-universal-vector-tower.md",
-      "result": "results/R2162-the-directed-cm-rotation-potential-its-ordinary-weight-constant-and-transcendence-over-the-universal-vector-tower.md",
-      "title": "The directed CM rotation potential, its ordinary weight constant and transcendence over the universal vector tower",
-      "summary": "四个独立旋转给单一差分势函数，同一 Abel 族在复紧集和复均值 Hilbert 空间收敛，后者精确阈值为四。原普通一导由平凡权常数给出。该整函数除以 sigma^90 后超越于所有共格普遍向量扩张函数域。"
-    },
-    {
-      "number": 2163,
-      "source": "notes/2026-12-11-heights-of-principalizing-units-and-the-strict-mordell-weil-shift.md",
-      "result": "results/R2163-heights-of-principalizing-units-and-the-strict-mordell-weil-shift.md",
-      "title": "Heights of principalizing units and the strict Mordell–Weil shift",
-      "summary": "对任意趋大的指定驯主化辅助位，非主根的全部单位代表有线性高度下界。减去严格 Mordell–Weil 平移，低高度子群精确为原点格加虚单位映射的核。其商长度有界或共尾次线性均等价于原通常群有限。"
+      "number": 2166,
+      "source": "notes/2026-12-11-actual-torsor-capitulation-requires-a-full-augmentation-representation-in-mordell-weil.md",
+      "result": "results/R2166-actual-torsor-capitulation-requires-a-full-augmentation-representation-in-mordell-weil.md",
+      "title": "Actual torsor capitulation requires a full augmentation representation in Mordell–Weil",
+      "summary": "若有一处良约化位全分歧，循环 p^m 域每主化 s 个独立满阶的局部可解挠子，就需 s 份完整的 Mordell–Weil 增广表示。任意非正规域也有到本域自由点格迹零商的单射，每个非零通常类有实际可建的对称群型分裂域。"
     }
   ],
   "read_results": []
