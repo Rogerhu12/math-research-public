@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c7d7a6c6a084f26d99ca4737cdce86a59dd238ec。
+最近读过 README 的提交：bbd988b3c00a2b5dafada7786aa7da7c8129a738。
 
 ## 近期已证明
+
+- [**R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count**](results/R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count.md) 已证明。全体充分大 p 的模符号范数纤维在指数 12 已有无额外相位的等变乘积。以稳定群的唯一不动根统一全部对角标架，包含 −1 非平方情形。固定分母计数的充分条件降低为 log N≥Cp^{7/2}(log⁺|J|+log²p)。
 
 - [**R2119-a-finite-pole-count-for-every-large-coefficient-prime-over-the-common-real-cyclotomic-field**](results/R2119-a-finite-pole-count-for-every-large-coefficient-prime-over-the-common-real-cyclotomic-field.md) 已证明。任意充分大异常素数 p，无同余或实际旋转域限制。固定分母 N，若 log N≥Cp^{9/2}(log⁺|J|+log²p)，实际不同 J 至多 (p−2)((p−1)/2)^{ω(N)−1}。用同一实圆分域、至多八项的尖阶关系和同一个非零首系数的共轭范数控制全部极点。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight**](results/R2119-two-simultaneous-unit-tests-and-a-power-saving-for-integral-nonsplit-markings-at-eight.md) 已证明。整模八非分裂标记给出两个同步单位式。p≡1 模四时不限制旋转域，高度 ≪p^{3/2}log²p，H≥Cp log p 时指数唯一。p≡3 模四有含域差异 w 的对应式。当 w≤p^{1/25} 时两类合计在 [P,2P) 内的实际 (J,p) 对数 ≪P^{99/100}log⁴P。
 
-- [**R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate**](results/R2119-a-uniform-count-at-a-fixed-denominator-when-the-finite-poles-dominate.md) 已证明。对 p≡1 模三和任意固定分母 N>1，若 log N≥Cp⁵(log⁺|J|+p log p)，则所有实际 J 至多 3^{ω(N)} 个。无需实高度下界。按极点阶数的循环移位取单位比，用两次有限位比较和首系数差的共轭范数排除同组第四点。
-
 ## 当前缺口和工作文件
 
-极点比较未处理单独候选。还需在任意 p 时把短关系用于单点的理想和实嵌入。
+还需排除一般单点。全体范数纤维的理想阶矩阵可同时用于同一点的全部极点。
 
-研究同一尖阶向量的独立短关系及其在所有极点的同时同余。
+提取实圆分域中所有分母共轭理想比的射线类群关系。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
