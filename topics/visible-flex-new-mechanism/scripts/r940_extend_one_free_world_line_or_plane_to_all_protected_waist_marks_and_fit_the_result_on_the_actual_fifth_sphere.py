@@ -591,6 +591,62 @@ class SharedPathNetwork:
         loads=(span[:,:,None]*unit[:,None,:]/length[ids,None,None]).reshape(len(ids),-1)
         return reduction[ids]/length[ids],csr_matrix(loads)
 
+def finite_geometric_supports(z, basis, transform, projection, radius, focal_slack, contact_slack):
+    """Finite-step supports at deformed principal directions and deformed contact pairs."""
+    T=z[:,1:3];P=projection
+    A=basis@transform;new=z+A;Tn=new[:,1:3]
+    g=T@T.swapaxes(1,2);gn=Tn@Tn.swapaxes(1,2)
+    normal=np.cross(Tn[:,0],Tn[:,1]);normal/=np.maximum(np.linalg.norm(normal,axis=1),1.e-20)[:,None]
+    ii=np.einsum('nik,nk->ni',new[:,3:],normal)[:,[0,1,1,2]].reshape(-1,2,2)
+    # A tiny old metric stabilizes the test-direction selection even when a
+    # proposed immersion is nearly singular. Each selected direction is valid.
+    hi=np.linalg.inv(np.linalg.cholesky(gn+1.e-8*g))
+    _,vec=np.linalg.eigh(hi@ii@hi.swapaxes(1,2));vec=hi.swapaxes(1,2)@vec
+    out=[]
+    for v in vec.transpose(2,0,1):
+        tangent=np.einsum('ni,nia->na',v,T);sq=np.sum(tangent*tangent,axis=1)
+        v=v/np.sqrt(sq[:,None]);tangent=tangent/np.sqrt(sq[:,None])
+        vv=np.c_[v[:,0]**2,2*v[:,0]*v[:,1],v[:,1]**2]
+        acceleration=np.einsum('ni,nia->na',vv,z[:,3:])
+        beta=np.linalg.solve(g,(T@acceleration[:,:,None]))[:,:,0]
+        H=acceleration-np.einsum('ni,nia->na',beta,T)
+        Hcols=np.einsum('ni,nim->nm',vv,basis[:,3:])-np.einsum('ni,nim->nm',beta,basis[:,1:3])
+        H=H+Hcols@transform
+        d1=np.einsum('ni,nim->nm',v,basis[:,1:3])
+        norm=np.linalg.norm(H,axis=1);grad_dir=H/np.maximum(norm,1.e-24)[:,None]
+        val=radius*norm-1.-2*np.einsum('na,na->n',tangent,d1@transform)
+        choose=np.flatnonzero(val>focal_slack+2.e-7);choose=choose[np.argsort(val[choose])[-5:]]
+        if len(choose):
+            jac=radius*Hcols[choose,:,None]*(grad_dir[choose]@P)[:,None,:]-2*d1[choose,:,None]*(tangent[choose]@P)[:,None,:]
+            out.append((1,val[choose],csr_matrix(jac.reshape(len(choose),-1))))
+    if contact_slack is None:return out
+    for reflected in (False,True):
+        R=np.array([1.,1.,-1. if reflected else 1.]);X=new[:,0]
+        d=X[None]*R-X[:,None]
+        ss=np.einsum('ija,ija->ij',d,d);dot=np.einsum('ia,ija->ij',normal,d)
+        ray=np.divide(2*radius*dot,ss,out=np.zeros_like(ss),where=ss>1.e-12)
+        for sign in (-1.,1.):
+            a,b=np.unravel_index(np.argsort(sign*ray,axis=None)[-5:],ray.shape)
+            base=z[b,0]*R-z[a,0];den=np.sum(base*base,axis=1)
+            ok=den>1.e-10
+            if not np.any(ok):continue
+            a,b,base,den=a[ok],b[ok],base[ok],den[ok]
+            chord=d[a,b]
+            beta=np.einsum('nij,nj->ni',np.linalg.pinv(Tn[a].swapaxes(1,2)),chord)
+            rem=chord-np.einsum('ni,nia->na',beta,Tn[a])
+            nrm=np.linalg.norm(rem,axis=1);u=rem/np.maximum(nrm,1.e-24)[:,None]
+            lin=den+2*np.einsum('ni,ni->n',base,chord-base)
+            val=(2*radius*nrm-lin)/den
+            keep=val>contact_slack+2.e-7
+            if not np.any(keep):continue
+            direction=2*radius*u-2*base;fold=np.einsum('ni,nim->nm',beta,basis[a,1:3])
+            jac=(basis[b,0,:,None]*((direction*R)@P)[:,None,:]-
+                 basis[a,0,:,None]*(direction@P)[:,None,:]-
+                 2*radius*fold[:,:,None]*(u@P)[:,None,:])/den[:,None,None]
+            out.append((2,val[keep],csr_matrix(jac[keep].reshape(sum(keep),-1))))
+    return out
+
+
 def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False,route_source=None):
     """Solve in finite translations on the selected physical spatial subspaces.
 
@@ -706,8 +762,8 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
             ii=np.einsum('nji,ni->nj',z[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
             scal=field.scalar_columns(z)
-            if j>0 and route_source is not None and move_initial:
-                finite_gram_data.append((w[first:].copy(),P.copy(),T,scal[:,1:3].copy()))
+            if route_source is not None and move_initial:
+                finite_gram_data.append((j,w[first:].copy(),P.copy(),z,scal))
             for typ,h,G in ((0,iv0,g),(1,iv,ii)):
                 if typ==0 and j==0:continue
                 lam,E=np.linalg.eigh(h@G@h.swapaxes(1,2));E=h.swapaxes(1,2)@E
@@ -771,15 +827,16 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             sol=solve()
             if not sol.success:return normals,None,dict(unresolved=sol.message,finite_gram_cuts=cut_history)
             if not finite_gram_data:break
-            x=sol.x[:total];cc=x.reshape(len(knots)-first,m,3);peak=0.;added=0
+            x=sol.x[:total];cc=x.reshape(len(knots)-first,m,3);peak=0.;added=0;geometric_added=0
             d0=scal0[:,1:3]@(cc[0]@proj0);z0=T0+d0
             initial_linear=z0@T0.swapaxes(1,2)+T0@d0.swapaxes(1,2)
             initial_square=z0@z0.swapaxes(1,2);slack=float(sol.x[2*total])
-            for w,P,T,base in finite_gram_data:
-                dt=base@(np.einsum('i,ima->ma',w,cc)@P);zt=T+dt
+            for j,w,P,z,basis in finite_gram_data:
+                T=z[:,1:3];base=basis[:,1:3];transform=np.einsum('i,ima->ma',w,cc)@P
+                dt=base@transform;zt=T+dt
                 late_linear=zt@T.swapaxes(1,2)+T@dt.swapaxes(1,2)
                 pairs=((zt@zt.swapaxes(1,2)-(1.+eps)*initial_linear,zt,T0,1.,-(1.+eps)),
-                       ((1.-eps)*initial_square-late_linear,T,z0,-1.,1.-eps))
+                       ((1.-eps)*initial_square-late_linear,T,z0,-1.,1.-eps)) if j else ()
                 for major,late_tangent,early_tangent,ls,es in pairs:
                     eig,rays=np.linalg.eigh(iv0@major@iv0.swapaxes(1,2))
                     residual=eig[:,-1]+eps-slack
@@ -799,7 +856,16 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                     if exchange<9:
                         constraints.append(hstack((jac,csr_matrix(jac.shape),csr_matrix(ep))))
                         rhs.extend((jac@x-eig[ids,-1]-eps).tolist());added+=len(ids)
-            cut_history.append(dict(max_positive_inner_window_violation=peak,added=added))
+                geometric=finite_geometric_supports(z,basis,transform,P,r,float(sol.x[2*total+1]),
+                                                   float(sol.x[2*total+2]) if plane==2 else None)
+                for group,val,local in geometric:
+                    peak=max(peak,float(max(val-sol.x[2*total+group])))
+                    if exchange==9:continue
+                    jac=hstack([a*local for a in w],format='csr')
+                    ep=np.zeros((jac.shape[0],groups));ep[:,group]=-1.
+                    constraints.append(hstack((jac,csr_matrix(jac.shape),csr_matrix(ep))))
+                    rhs.extend((jac@x-val).tolist());added+=len(val);geometric_added+=len(val)
+            cut_history.append(dict(max_positive_inner_window_violation=peak,added=added,geometric_supports=geometric_added))
             if not added:break
         C=np.zeros((len(knots),m,3));C[first:]=sol.x[:total].reshape(len(knots)-first,m,3)
         if move_initial and np.any(C[0,field.m:]):raise ArithmeticError('an initial displacement exceeds the protected ball')
