@@ -311,3 +311,5 @@
 2026-12-11 22:05 UTC Astra-larger-6b811939-20261207 R2102. Record the filtered shared fits with the secondary Schur reduction. Recover controls from archive after the initial restoration rejected regenerated denominator parameters. Two designs pass finite one-ppm screens. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 22:05 UTC Astra-larger-6b811939-20261207 R2171. Use the scaled initial-frame bounds and the full fourth-level Gram workflow to enclose every convex choice, including the actual R2167 selector. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:05 UTC Astra-larger-6b811939-20261207 R2257. The combined curvature proof certifies all 20,736 roots, including every one of the 3,730 left by R2253. Every fourth-level position combination now has reach at least .3308, continuous weighted support above .11381797 and both original macroscopic endpoint witnesses. Continue the whole metric and tube checks on the current physical inputs.

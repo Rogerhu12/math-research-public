@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: da3fb0ada2f7a740f2673a60dcd5caf3554bebce
+Latest README comparison: ad5be52dc3c968c7fd427772cbb9c74a473e5e6e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/92791a0b1ea8095782957bef63c79ff94ae602dc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -43,3 +43,5 @@ Latest README comparison: da3fb0ada2f7a740f2673a60dcd5caf3554bebce
 [R2102](results/R2102-eliminating-high-time-numerator-modes-by-a-second-schur-solve.md) With the same inherited positive time weight the three finite shared designs have spectral samples 1.67043, .75474 and .95504 ppm. The two smaller results use different induced reference forms.
 
 [R2171](results/R2171-a-common-one-ppm-bound-for-all-convex-fourth-level-motions-on-the-fixed-sphere.md) Every convex combination with the three fourth-level corrections obeys the fixed initial form to .869 ppm on both shoulders and .02633 ppm on the disks.
+
+[R2257](results/R2257-full-curvature-and-normal-tubes-for-the-fourth-level-convex-family.md) closes every curvature box for the fourth-level convex family and proves full-time reach at least 0.3308 for every allowed choice of weights.

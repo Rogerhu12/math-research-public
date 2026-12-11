@@ -1,0 +1,20 @@
+{
+  "source": {
+    "revision": "063e199b762425761acfa72fd0edafa6bf1c8ae4",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "joint4.cpp",
+        "terminator": "FOURTH_JOINT_KERNEL",
+        "bytes": 8684,
+        "sha256": "d594f48422a85836c541155f943f9c8588fe2ec16d443104b3dbe8107bc0a710"
+      },
+      {
+        "name": "refine4.py",
+        "terminator": "FOURTH_JOINT_GRID",
+        "bytes": 5473,
+        "sha256": "ad7fb37477ecd5cd874d0becb32dff5ff5b55c8c2831d66e401b16cabdb7ef5a"
+      }
+    ]
+  }
+}

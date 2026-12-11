@@ -251,3 +251,5 @@
 - [R2102](results/R2102-eliminating-high-time-numerator-modes-by-a-second-schur-solve.md) With the same inherited positive time weight the three finite shared designs have spectral samples 1.67043, .75474 and .95504 ppm. The two smaller results use different induced reference forms.
 
 - [R2171](results/R2171-a-common-one-ppm-bound-for-all-convex-fourth-level-motions-on-the-fixed-sphere.md) Every convex combination with the three fourth-level corrections obeys the fixed initial form to .869 ppm on both shoulders and .02633 ppm on the disks.
+
+- [R2257](results/R2257-full-curvature-and-normal-tubes-for-the-fourth-level-convex-family.md) closes every curvature box for the fourth-level convex family and proves full-time reach at least 0.3308 for every allowed choice of weights.
