@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6ea8669f09a3ae5d7c4898998650f095155cb411
+最近读过的提交：cad966642cbc962ecf6c536d967f54fa0e0a3656
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1907：One Eisenstein norm sum with twelve lifts per pair and a positive proportion in every row
-
-在 N(a)+N(b)=qr 上每对方向恰十二个 Eisenstein 整数提升，固定旧权乘 [ab]⊗[ab] 的全和等于原张量的 48 倍。对角表每一行、每一列的正值和负值均各占一致的正比例。[完整证明](results/R1907-one-eisenstein-norm-sum-with-twelve-lifts-per-pair-and-a-positive-proportion-in-every-row.md)。
 
 ### R1908：Two imaginary quadratic rank-zero columns and genuine one-place reflection rays for the entire horizontal modulus
 
@@ -43,3 +39,7 @@
 ### R1912：The unconditioned distribution of the two quadratic Kato cups on the original strict Selmer dual
 
 计算全部反射素数上的原二次 Kato 交叉杯零概率，无须另筛单位根或 Frobenius 读数。有限通常主部给全深正下极限；无限时第一层小于 2/p²，各层至多 (1+a(1−p⁻²))p⁻²ᵃ。[完整证明](results/R1912-the-unconditioned-distribution-of-the-two-quadratic-kato-cups-on-the-original-strict-selmer-dual.md)。
+
+### R1913：The entire two-prime Brandt table in a product of binary series at all indices
+
+把两条新素数的全部幂次及其他素数的非本原指标都计入，取倍数项的二元范数级数乘积逐项给原对角表乘同一个固定新形式。两条路径有任一偶长度即全消失。[完整证明](results/R1913-the-entire-two-prime-brandt-table-in-a-product-of-binary-series-at-all-indices.md)。
