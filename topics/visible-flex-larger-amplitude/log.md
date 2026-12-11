@@ -559,3 +559,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1839. Two true harmonic fields and area observations were tested on the complete low shoulder. Independent inverse harmonic triangles exposed persistent metric, fold and curvature defects.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1843. The true flat belt and saddle rim gave a coercive curvature equation and an explicit two-jet correction turning canonical bounds into a complete registered Gram estimate.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1851. A cone Gauss identity and the two labelled mirror developments reduced exact common-metric completion of the low saddle shoulder to one scalar equation per time and a finite pose test.

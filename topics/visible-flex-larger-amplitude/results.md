@@ -332,3 +332,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1839](results/R1839-harmonic-area-coordinates-and-full-metric-tests-on-the-actual-mirror-shoulder.md) reduces the full mirror shoulder to its capacity and canonical area density, including both hard material rim clocks and two-jets. All four finite coupled shapes failed the independent full tensor and rolling tests.
 
 - [R1843](results/R1843-the-positive-saddle-rim-determines-the-complete-metric-from-canonical-curvature-measure.md) gives curvature-measure uniqueness and a quantitative full metric estimate on the actual mirror shoulder, with a positive saddle-rim Robin condition and explicit material two-jet registration.
+
+- [R1851](results/R1851-a-common-scalar-metric-and-complete-spherical-return-for-the-moving-saddle-shoulder.md) gives an exact square boundary problem for the actual mirrored shoulder, including both complete material two-jets, a single discrete return test, and the global spherical covering needed for embedding.
