@@ -1,0 +1,70 @@
+name: Change four interior physical Bernstein profiles and reprice true diameter, focal and material contacts on every sphere trial
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261211-price-each-actual-five-profile-sphere-trial-on-its-own-diameter-focal-and-signed-material-contacts.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-complete-marked-spherical-movie-joining-the-five-area-response-sections.yaml
+            /topics/visible-flex-new-mechanism/computations/20261211-price-each-actual-five-profile-sphere-trial-on-its-own-diameter-focal-and-signed-material-contacts.json
+            /topics/visible-flex-new-mechanism/scripts/r940_join_the_five_physical_spherical_area_charts_with_certified_positive_material_maps_and_price_the_complete_movie.py
+      - name: Restore the recorded scientific dependency paths
+        shell: bash
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest = '.github/workflows/r940-complete-marked-spherical-movie-joining-the-five-area-response-sections.yaml'
+          paths = {line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(["/topics/visible-flex-new-mechanism/scripts/r940_compose_an_exact_projective_boost_and_five_area_preserving_latitude_twists_for_the_spherical_material_graph.py","/topics/visible-flex-new-mechanism/scripts/r940_move_the_full_hersch_spherical_world_and_a_positive_angular_flow_against_one_smooth_anisotropic_metric.py","/.github/workflows/r940-complete-marked-spherical-movie-joining-the-five-area-response-sections.yaml","/topics/visible-flex-new-mechanism/computations/20261211-price-each-actual-five-profile-sphere-trial-on-its-own-diameter-focal-and-signed-material-contacts.json","/topics/visible-flex-new-mechanism/scripts/r940_join_the_five_physical_spherical_area_charts_with_certified_positive_material_maps_and_price_the_complete_movie.py","/topics/visible-flex-new-mechanism/scripts/r940_build_a_positive_det_one_spin_two_reference_on_the_centered_physical_spherical_movie.py"])
+          for path in sorted(paths):
+              print(path)
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install scientific and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
+      - name: Restore the three fixed physical inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            target="$3"
+            temp="$(mktemp)"
+            mkdir -p "$target"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$target"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/raw
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          restore 16578452178 8aaac031446376c3cd8f1314e8e98710eb15d4647236ee3e2870b9ad3919e1b7 parent/joined-world
+          restore 16580925918 09dcf344db6ad54e52421b3851bf95a1f02bab0db6ccd5a4a8b231b5164a1577 parent/accepted-postmap
+      - name: Evaluate the new physical family
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_move_the_full_hersch_spherical_world_and_a_positive_angular_flow_against_one_smooth_anisotropic_metric.py topics/visible-flex-new-mechanism/computations/20261211-price-each-actual-five-profile-sphere-trial-on-its-own-diameter-focal-and-signed-material-contacts.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-quartic-hersch-states-with-candidate-specific-focal-diameter-and-material-witnesses
+          path: report/
