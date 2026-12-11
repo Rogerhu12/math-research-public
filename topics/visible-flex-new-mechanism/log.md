@@ -238,3 +238,5 @@
 - A [真Cartesian两积分根](notes/R940-the-actual-cartesian-global-invariants-and-the-resolved-curvature-direction-test.md) 九相真空间分布场配齐A,S，σmin>.9656；积分加密仍有1.45e−4差，完整PDE在其实际末形上继续。
 
 - A 在 .github/workflows/ 增加 analytic-oval-cartesian-global-integrals.yml、analytic-oval-cartesian-implicit-common-metric.yml，用于自由Cartesian整盖完整局部导数、两个真全局积分及完整共同面积势实算。
+
+- A [Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
