@@ -298,3 +298,5 @@
 - [整壳实改后的两真轴宽射线与完整球径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#two-actual-solid-rays-certify-the-complete-terminal-width-after-the-spectral-steps)。618有向盒全部终径>.1004；D₁>9.9613753、δE>.13138640，两个签和自己的初径仍严格。新全球焦与连续共同g另欠。
 
 - [四个硬标在任意闭球上给出的分歧环面周期门](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md)。保标的任一配准提升到属一双覆；完整周期矩阵按GL₂ℤ比，真H的det=1把试形式上界翻成下界。用于有十硬标的新非凸闭球，不以其原球角钟代最优注册。
+
+- A [首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 稳定curl已降.328但相对范数.095、焦率1.053，保存真实两阶段并直接优化三Gram及核隐式全导。
