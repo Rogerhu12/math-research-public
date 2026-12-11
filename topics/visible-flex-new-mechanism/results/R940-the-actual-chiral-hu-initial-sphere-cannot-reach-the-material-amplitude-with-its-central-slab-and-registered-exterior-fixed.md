@@ -163,7 +163,7 @@ The smooth convex core has height .05. If its maximum radius is \(s\), its horiz
 \]
 The earlier numerical tests used the larger proven diameter ceiling. The severe focal and antipodal failures of both tested crossings persist for every required radius at least .27.
 
-The equatorial radius of the rounded hard side can exceed 1.35. Its lower bound suffices for the rotation-angle estimate. The 80 equatorial stations in the earlier first-crossing halfspace calculations were treated as true points of radius exactly 1.35, with a coordinate allowance \(2.1\times10^{-6}\). The whole-side construction alone does not justify that accuracy. The anchored upper-path test with a .270 slab floor uses genuine rim material and remains valid. The two fixed-lower-sheet bounds above are being checked with just the true rim vertices and the true fixed lower-sheet vertices; no radius-1.35 complementary ball is included. [Material-feet calculation](../scripts/r940_use_only_true_rim_feet_and_test_the_radius_window_on_both_moving_hu_caps.py).
+The equatorial radius of the rounded hard side can exceed 1.35. Its lower bound suffices for the rotation-angle estimate. The 80 equatorial stations in the earlier first-crossing halfspace calculations were treated as true points of radius exactly 1.35, with a coordinate allowance \(2.1\times10^{-6}\). The whole-side construction alone does not justify that accuracy. The anchored upper-path test with a .270 slab floor uses genuine rim material and remains valid. The seven full covers below use just the two true rims and, when the lower sheet stays fixed, true lower-sheet vertices. [Material-feet calculation](../scripts/r940_use_only_true_rim_feet_and_test_the_radius_window_on_both_moving_hu_caps.py).
 
 
 ### Certified positive-definite Gaussian area on the chiral initial disk
@@ -266,3 +266,23 @@ All downward directions give a sharper geometric inequality. If \(w_z<0\) and \(
 Above \(H\) the upward ray in direction \(-w\) instead gives \(z_{\max}-z(p)\ge r(1-n_z(p))\). Either one-sided bound holds on the other part of the cap whenever the ray meets the rim plane inside the disk and hence misses the added exterior. These comparisons concern the true support balls of the original embedded cap.
 
 For the certified Hu mass, every actual upper point below height .270 in an exact motion satisfying the projection hypothesis must therefore have \(n_z>1-(.270-.02932)/.27>.10859\). At a nontranslated analytic elliptic peak with vertical upward initial normal one obtains \(z(p)-.02932\ge .54 e_z^2\) for \(z(p)\le H\). More generally replace \(n_z\) by the largest value compatible with \(e\cdot N_Y=-e\cdot N_X\), as calculated above. The physical-pose search takes its initial normal and Gaussian curvature from the registered Cartesian two-jet at each proposed material mark and evaluates the low cap aperture and both signs of each contact on every newly constructed frame.
+
+### The two genuine rim circles and a necessary radial change
+
+Use only the registered circles of radius 1.06 at heights \(\pm .315\) for the hard-rim vertices. In the fixed-lower cases one can additionally use the true lower-cap material vertices. All cap coordinates, intrinsic paths, normal-ball inequalities, and source triangles have the same enclosures as in the all-material displacement proof above. The lower bound \(R_e\ge1.35\) for the outer side suffices for \(D_0\ge2.70\). The following independent covering uses no equatorial comparison balls at nominal radius 1.35.
+
+| Upper and lower cap conditions | Vertical translation in the rigid comparison | Angular boxes | Unresolved source triangles |
+| --- | ---: | ---: | ---: |
+| Arbitrary upper cap, fixed mirrored lower cap | −.625 | 1,005,476 | 0 |
+| Arbitrary upper cap, fixed centrally inverted lower cap | −.5 | 3,740,960 | 0 |
+| Upper cap in \(z\ge .225\), fixed mirrored lower cap | −.046875 | 2,450,017 | 0 |
+| Upper cap in \(z\ge .225\), fixed centrally inverted lower cap | −.046875 | 2,450,017 | 0 |
+| Both caps free, registered material radii preserved | 0 | 398,017 | 0 |
+| Both caps free, registered material radii vary by at most \(1/32\) | 0 | 423,913 | 0 |
+| Both caps free, registered material radii vary by at most \(1/8\) | 0 | 542,161 | 0 |
+
+Each row covers all 15,841 initial vertices and transfers the strict displacement bound to all source triangles. In the last three rows the only barrier feet are on the two true rims. The first-crossing argument applies independently to both caps and uses the same identity rigid motion in their material comparison. Thus, if the hard exterior stays registered, the permitted common-metric error and reach hold along the motion, and the required material amplitude is attained, some time and some registered material point satisfy
+\[
+ \bigl||F_t(p)|-|F_0(p)|\bigr|>1/8 .
+\]
+The norm uses the center of the fixed circular ports. In the two fixed-lower cases the rigid comparison instead gives uniform material displacement less than \(.810\le .30 D_0\) even with no height restriction on the upper cap. The more restrictive height rows allow the smaller comparison translation shown. The certified full-cover output is available from [the actual two-rim run](https://github.com/Rogerhu12/math-research-public/actions/runs/48877927153), ZIP SHA256 fcdb3c13dc0875923d1f09c5e91ea3cc177dc8d41df141cd82a380ca828a8b1f.
