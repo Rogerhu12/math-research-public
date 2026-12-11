@@ -15,7 +15,7 @@ joint=core.joint
 free=core.free
 
 
-def rigid_seed(axes, terminal, material, model, trials):
+def rigid_seed(axes, terminal, material, model, trials, saved_matrix=None):
     """Rigidly orient the same last world. Every orientation has the same two endpoint material tensors."""
     linear=np.sqrt(3)*np.stack((-material[2],-material[3],material[1]),axis=1)
     left,sv,right=np.linalg.svd(linear); orient=left@right
@@ -24,7 +24,7 @@ def rigid_seed(axes, terminal, material, model, trials):
     linear_coeff=np.zeros_like(material); linear_coeff[1:4]=material[1:4]
     test=joint.sphere(3)[0]; B=model.tab(test)[0]
     for v in trials:
-        Q=orient@Rotation.from_rotvec(v).as_matrix()
+        Q=orient@Rotation.from_rotvec(v).as_matrix() if saved_matrix is None else saved_matrix
         # Re-expand each rotated single-degree polynomial in the same basis of zonal Legendre polynomials.
         orig=model.tab(test@Q.T)[0]; coeff=np.empty_like(terminal)
         for j in range(7):
@@ -97,7 +97,12 @@ def main():
         for a in np.eye(3):
             rotations.extend([angle*a,-angle*a])
     seedRows=[];best=None;seedtimes=np.linspace(0,1,9)[1:]
-    for i,(cw,clock,Q) in enumerate(rigid_seed(axes,cend,cmap,m,rotations)):
+    saved=next((root/'chosen').rglob('rigidly-aligned-direct-physical-sphere-seeds.npz'),None)
+    warm=np.load(saved) if saved else None
+    for i,(cw,clock,Q) in enumerate(rigid_seed(axes,cend,cmap,m,rotations if warm is None else [np.zeros(3)], None if warm is None else warm['rotation'])):
+        if warm is not None:
+            assert np.max(abs(cw-warm['raw_end']))<2e-12 and np.array_equal(cstart,warm['raw_start'])
+            best=0.,int(warm['choice']),warm['raw_end'].copy(),clock,Q.copy();seedRows=warm['prices'].tolist();break
         sp=[];rr=[];ja=[]
         try:
             for t in seedtimes:
@@ -178,7 +183,7 @@ def main():
             if t==0:continue
             co=material(t,matend,matmid);spec,_,_,pack=g0.evaluate(co,sc);ww=v[4]
             S,J,mag=g0.design(co,sc,pm,ww);SS=np.zeros((*spec.shape,N));km=len(pm)
-            Y=whit@pack[5]
+            Y=whit@pack[4]
             dref=np.einsum('nai,nabk,nbi->nik',Y,dg,Y,optimize=True)
             for s,z,n in zip(sl[:3],(1-t,t,f),(na,nb,nc)):SS[:,:,s]=z*S[:,:,:n]
             SS[:,:,sl[0]]-=dref;SS[:,:,sl[3]]=t*S[:,:,km:];SS[:,:,sl[4]]=f*S[:,:,km:km+nm]
