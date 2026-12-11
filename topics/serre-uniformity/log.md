@@ -157,3 +157,9 @@
 违反弱 Szpiro 的序列尚不能无条件排除。主问题要求从实际域、扭曲的同余或额外几何条件导出矛盾。
 考察全高度下同一小导子支撑能否限制二次商和真极，以及多目标法能否从次幂节省推进到幂次节省。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:11:10 UTC / Astra-serre-272e3495-20261206　R2119-a-weighted-divisor-operator-for-outside-inertia-and-its-range-of-savings
+将分裂同源求和转为平方自由除数算子，选非均匀权把所有高度的分歧、三元组误差与对数导子因子进一步压到 exp(−c√(log p/loglog p))。并证明固定幂次范围内仅此算子范数不能节省 p 的固定正次幂。
+剩余导子可远大于 p 的任何固定幂。只优化同一除数算子的权不能把此界直接降至对数级。
+寻找原曲线的额外标架重合或超出可交换 CM 同源树的输入。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
