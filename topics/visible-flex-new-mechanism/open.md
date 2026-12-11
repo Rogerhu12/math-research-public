@@ -16,12 +16,6 @@
 
 [五相实网格](notes/R940-five-materially-corresponding-meshes-for-the-closed-horizontal-sphere.md) 各 32618 点、65232 面、1239609 字节，固定标号双极到双极；尚非同g。
 
-[共同面积势](results/R940-a-shared-area-potential-gives-the-common-metric-and-a-direct-cartesian-hessian-solver-on-the-entire-cap.md) 一张W(f)、每物一个f和真实XYZ代替双坐标；极点及圈周期、真实Jac和有限缺陷传播均有明式。
-
-[Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
-
-[正规极材料图](results/R940-a-fixed-regular-polar-material-correction-and-its-exact-relative-gram-tensor.md) 只减梯度角极限的非刚部分，保O(r²)真尾；固定截断在精确解上消失。给全部径向、混合、角向相对Gram公式供新实解复价。
-
 [旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
 
 [水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
@@ -30,19 +24,7 @@
 
 [真实极点原型](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 原型真谱.03537、焦1.039未达标，实际混合系数差因子2已更正；保留全部内场并投影真实Hessian后续算。
 
-[整盖两全局积分](results/R940-exact-cartesian-two-jet-derivatives-of-area-and-total-mean-curvature.md) 真两喷给面积与总平均曲率离散精确Jac；两内部XYZ场隐式配齐A,S，保腰极二喷，用于已保存整盖的完整共同度量继续。
-
-[实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角分离加密，总H末差1.984e−9且面积差1.225e−11；只限初径的定义贯穿后继，仍需共同g与全时管。
-
-[两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
-
 [两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) Hess支.2778及范数.0374、Gauss支Hess103，焦均未达；从Hess真实末场改解curl及相对范数，积分改分区精算。
-
-[实际角图独验](notes/R940-the-actual-angular-primitive-exposes-the-failed-registration-of-the-gauss-cap.md) 真弧钟与极修正后原Gauss候选Jac最低−62.28，相对范数3.875；两级角积分差小，已改直接实解curl与相对范数。
-
-[极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
-
-[首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 稳定curl已降.328但相对范数.095、焦率1.053，保存真实两阶段并直接优化三Gram及核隐式全导。
 
 [隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
 
@@ -56,13 +38,23 @@
 
 [五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 完整相对谱九时峰.050355，焦.997751、初包球1.480286，尚无整域证。实末场嵌套扩充，另一物保同长四根。
 
-[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
+[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一256段D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。
 
 [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 整上盘任意内标下，腰弧同余弦两端能量积必≥π²(1−ε)/(1+ε)。有限真试函数即能判，梯度直接改物。
 
+[整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md) 固定实物使保角二式线性，完整相对谱由面积对数与奇异值比精确给出，极腰正则。
+
+[共同密度完整消元](results/R940-eliminating-the-whole-common-density-with-sharp-area-and-length-windows.md) 同材半径两谱包络给尖锐最小误；加精确面积和长度只需截断倒径与阈值两窗，严格可行时保极腰喷。
+
+[起伏实纬圈整管与双消元](results/R940-the-actual-horizontal-normal-curvature-on-nonplanar-material-latitudes-and-two-eliminated-scales.md) 同一纬圈高度可变，改以真水平切向c及K/c验整管；纬圈弧钟及两尺度消元后仍直接查全谱。
+
+[极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md) 两个形场与一共同J即可精确拼腰极，Gauss与Codazzi残差两次积分给整球谱上界，不损导数。
+
+[整盘能量实物定价](notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md) 旧标末谱.88534。余弦能量乘积.98855π²指向约.0057581的全内标下界，须真改物。
+
 [材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。现有支撑与Cartesian的真实自由角全谱路线。四根物理修正已经把管和宏观运动装回同一物理闭球。固定旧材料位在新物理上九时刻全谱峰.88534，必须联解实际物理与注册。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
 
-固定材料钟 t∈[0,1]，腰标角移 πt/2。既有闭球宏观几何已证，其共同度量只达到百分数级。旧完整极张量已被极盘面积证排除1ppm，后继改变了共同极点曲率并更正实际混合系数。当前的自由完整张量与径向共同势为两条真实输入路线。水平支撑已用面积和总平均曲率的两系数隐式根允许非线性物理时间。全部后继只限制初形直径，保留全时管约束。须继续求出同一个真实闭面上的全时共同g、两种振幅和管，再冻结g与全部参数作同一问题的加密。有限采样、两标量小残差以及积分收敛均未代替这项完成条件。
+固定材料钟 t∈[0,1]，腰标角移 πt/2。既有闭球宏观几何已证，其共同度量只达到百分数级。旧完整极张量已被极盘面积证排除1ppm，后继改变了共同极点曲率并更正实际混合系数。现已直接变动形体及其共形坐标、物理纬圈高度；从极点输运的两标量法独立。全部后继只限制初形直径，保留全时管约束。须继续求出同一个真实闭面上的全时共同g、两种振幅和管，再冻结g与全部参数作同一问题的加密。有限采样、两标量小残差以及积分收敛均未代替这项完成条件。
 
 [此前运动鞍腰、全域几何与连续物理帽记录](https://github.com/Rogerhu12/math-research-public/blob/71cb6ad846e851501cebf12f5116842a064b5541/topics/visible-flex-new-mechanism/open.md)。
 
