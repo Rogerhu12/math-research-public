@@ -270,3 +270,5 @@
 - [R1725](results/R1725-three-moving-upper-disks-on-the-true-polar-arms.md) turns back the three real moving arms to rigid upper disks of radius .294. One exact metric, a signed tube through .285, initial diameter below 2.85, material displacement above .73 and optional curved decorations hold on the extended open surface.
 
 - [R1724](results/R1724-one-mean-curvature-and-a-directed-focal-exclusion.md) eliminates the full closed-sphere Codazzi system, measures its nonrigid response on the physical metric and excludes the frozen order-38 input by an actual directed focal witness.
+
+- [R1738](results/R1738-independence-of-every-spatial-waist-longitude-jet.md) For each R1734 spatial waist all positive transverse orders of the angular tangent longitude, at arbitrarily many nearby labels, are independent modulo entire functions of time. The flat development gives the exact leading complex singularities for any common metric. A finite clamp followed by finite separated yaw cannot be exact.

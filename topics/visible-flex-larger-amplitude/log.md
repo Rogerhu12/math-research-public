@@ -353,3 +353,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1725. realizes full returns to rigid upper disks of radius .294 on the open moving surface. The narrow upper gaps still need a closed-surface test.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1724. Reduced the whole symmetric sphere to one scalar Gauss equation, calibrated its physical trace response, and proved a focal obstruction for the frozen two-mode initial geometry.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1738. Proved all-order independence of spatial waist longitude derivatives for arbitrary common metrics and transverse charts.
