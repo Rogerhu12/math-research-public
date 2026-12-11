@@ -1,0 +1,187 @@
+name: A material tangent net for four local cubic fields on the fixed sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-tangent-net-and-guarded-cubic-fields.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > tangent_net.py <<'NET'
+          """Select cubic ambient fields against two material grids and certify using a tangent net."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          import spatial_cubic as B
+          F,J,C,S=B.F,B.J,B.C,B.S
+          LEVELS=((.32,.32),(.19,.40),(.12,.55),(.075,1.))
+          BUDGET=np.array([1000.,900.,20000.])
+          def sample_grid(dims,L,words,curve):
+              coords=J.coords(*dims)
+              meta,op,delta=J.grid(coords,L,words)
+              initial=C.tangent(meta,op.baseline(0.)+op.real(curve(0.)))
+              x,y,q=coords
+              span=np.max(np.diff(q))
+              radius=.5*max(1.56*np.hypot(np.max(np.diff(x)),span),
+                            3.09*S.geom.R*np.hypot(np.max(np.diff(y)),span))
+              return meta,op,delta,initial,radius
+          def relative_net(W,change):
+              # Both matrices use identical material frames, with packed sqrt(2) mixed entry.
+              a,b,c=F.packed(W).T
+              lower=.5*(a+c-np.hypot(a-c,F.SQ*b))
+              assert np.min(lower)>.85
+              return float(np.max(F.sizes(B.lin(W,change)+F.packed(change)/1.e9)/lower))
+          def candidates(t,h,fraction,used,fit,guard):
+              A,W,r=fit;V,T,q=guard
+              fits=B.fitting(A,W,r)
+              words=[];scores=[]
+              base=np.array([F.all_size(r),F.all_size(q)])
+              rem=fraction*np.maximum(0.,BUDGET-used)
+              n=round(fits[0].shape[1]**(1./3.))
+              for c in fits:
+                  cost=B.budget(c,n,h)
+                  length=min(1.,1024.*t,float(np.min(rem/(cost+1.e-30))))
+                  U=B.spline_change(A,c);D=B.spline_change(V,c)
+                  L=B.lin(W,U);Q=F.packed(U)/1.e9
+                  Lg=B.lin(T,D);Qg=F.packed(D)/1.e9
+                  for f in (.25,.50,.75,1.):
+                      s=length*f
+                      score=np.array([max(F.signed(r+s*L+s*s*Q),F.signed(r+s*L,-1)),
+                                      max(F.signed(q+s*Lg+s*s*Qg),F.signed(q+s*Lg,-1))])
+                      # Require a positive gain on both independent design grids.
+                      scores.append(float(np.maximum(0.,np.min((base-score)/(base+.02)))**4))
+                      words.append(s*c)
+              w=np.array(scores)
+              return np.einsum('i,ijk->jk',w,np.array(words))/(w.sum()+1.e-16)
+          def main(part):
+              tables={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      tables.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              assert len(tables)==len(F.TS)
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              grids=[sample_grid(d,L,Q,curve) for d in [(151,109,127,.353),(189,139,157,.197),(241,171,173,.683)]]
+              ts=np.unique(np.r_[np.linspace(0.,1.,65),F.TS[:17],.015225383132953851,
+                                 .2730435313490123,.51953125,.7566990905482439,.5429907,.5915059,.4692779])
+              rows=[]
+              for it,t in enumerate(ts):
+                  if it%8!=part:continue
+                  z=curve(t);v=[p(t) for p in paths]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  c=tables[float(t)];start=F.bounds(c);spent=start.copy()
+                  x=[];W=[];base=[];fourier=[];delta=[];r=[]
+                  for G,op,dp,ref,ell in grids:
+                      xx,ww=F.state(t,G,op,dp,z,v,four);uu=B.ftangent(xx,ww,c)
+                      x.append(xx);W.append(ww);base.append(F.residual(ww,ref));fourier.append(uu)
+                      delta.append(np.zeros_like(uu))
+                      r.append(base[-1]+B.lin(ww,uu)+F.packed(uu)/1.e9)
+                  audited=[F.all_size(r[2])];alpha_list=[];limits=[]
+                  for h,fraction in LEVELS:
+                      n,A=B.operators(x[0],W[0],h)
+                      m,V=B.operators(x[1],W[1],h);assert m==n
+                      wt=[W[k]+(fourier[k]+delta[k])/1.e9 for k in (0,1)]
+                      coef=candidates(t,h,fraction,spent,(A,wt[0],r[0]),(V,wt[1],r[1]))
+                      spent+=B.budget(coef,n,h)
+                      assert np.max(spent/BUDGET)<1.+1.e-11
+                      for k,grid in enumerate((A,V)):
+                          add=B.spline_change(grid,coef)
+                          delta[k]+=add;r[k]=base[k]+B.lin(W[k],fourier[k]+delta[k])+F.packed(fourier[k]+delta[k])/1.e9
+                      del A,V,grid
+                      for l in range(0,len(x[2]),3072):
+                          sl=slice(l,l+3072)
+                          n2,E=B.operators(x[2][sl],W[2][sl],h);assert n2==n
+                          delta[2][sl]+=B.spline_change(E,coef)
+                      dp,hp=spent[1:];ell=grids[1][4]
+                      g0=2*start[1]+start[1]**2/1.e9
+                      deriv=2*3.023*(2*dp+dp*dp/1.e9)+2*(1.+dp/1.e9)*hp
+                      g1=relative_net(W[1],fourier[1]+delta[1])+ell*deriv
+                      mix=(spent[1]-start[1])**2/1.e9
+                      alpha=(128.-g0)/max(128.-g0,g1+mix-g0)
+                      assert 0.<alpha<=1.+1.e-12
+                      true=fourier[2]+alpha*delta[2]
+                      score=F.all_size(base[2]+B.lin(W[2],true)+F.packed(true)/1.e9)
+                      audited.append(score);alpha_list.append(alpha);limits.append(g1)
+                  rows.append(dict(t=float(t),independent=audited,alpha=alpha_list,guard_ppb=limits,spent=spent.tolist()))
+                  print('NET_SLICE',float(t),audited,alpha_list,limits,spent.tolist(),flush=True)
+              out=Path('tangent-net-%d.json'%part)
+              out.write_text(json.dumps(dict(rows=rows,levels=LEVELS),separators=(',',':'))+'\n')
+              print('NET_OUT',part,len(rows),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          NET
+          python -u tangent_net.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2203-tangent-net-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/tangent-net-${{ matrix.part }}.json
