@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e165ab7bbfb4d6994af61983ca6711ff2a5c4896
+Latest README comparison: 5ca58732447b35b77329ed3ec331d4078dadf3f7
 
 ### 当前真实闭族与缺口
 
@@ -29,3 +29,5 @@ Latest README comparison: e165ab7bbfb4d6994af61983ca6711ff2a5c4896
 [R2078](results/R2078-the-nonlinear-angular-correction-on-the-verified-symmetric-motion.md) The symmetric R2074 input admits the exact nonlinear angular correction, with both global displacements and a thick isometric waist belt of width .2. The other two shoulder entries remain.
 
 [R2011](results/R2011-a-closed-separator-for-the-moving-enneper-crown-and-all-its-hard-balls.md) gives a closed all-phase embedded continuation with $D_0<4.7988$, material discrepancy $1.152$, distinct images, and both $.4799$-balls from every hard point excluding the whole surface. Free-region metric and reach remain open.
+
+[R1997](results/R1997-two-moving-positive-curvature-caps-in-a-closed-thick-counterturn-sphere.md) A smooth closed counterturn family meets the diameter, reach and both motion tests with one metric on the belt, all eight arms and both new positive-curvature caps of half-width .39. The remaining sectors still require full metric matching.
