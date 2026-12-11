@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。 另一可构造闭壳可用[水平凸截面及附加主率界](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md)，已在[共同极剖面与逆标签](results/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md)定价；两线均缺整壳共同度量。
+
 [真实改变自由壳且精确保面积的卷盘闭球](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md) 的凸支持两模改变了真实端壳；全时管 $>.88412699>D_0/10$，初径 $<8.84001676$，同相双号 $>2.8409948,2.9173711$，像不全等。用两个单调面积积分在固定星形滚盘外配整面积；完整固定三 Gram 及冻结精化仍欠。
 
 [四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。 新的一个全局周期面积钟可从完整扫盘向两维面积球延拓，补域的无迹应变仍须实际修正。

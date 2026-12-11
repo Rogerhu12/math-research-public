@@ -158,3 +158,5 @@
 - A [水平截面实算](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md) 五相相对误差 .042298、焦率 .966004、嵌套 .964027，初半径 1.477602，待全域包围。
 
 - A 在 .github/workflows/ 增加 analytic-oval-all-times-closed-tube.yml，用于用有理基变换与递归区间细分覆盖双极、整腰和全部中间时空。
+
+[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。

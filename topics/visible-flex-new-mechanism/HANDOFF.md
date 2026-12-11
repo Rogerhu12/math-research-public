@@ -36,7 +36,7 @@
 
 ## B global　卷盘与完整外壳
 
-[真实改变自由壳且精确保面积的卷盘闭球](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md) 的凸支持两模改变了真实端壳；全时管 $>.88412699>D_0/10$，初径 $<8.84001676$，同相双号 $>2.8409948,2.9173711$，像不全等。用两个单调面积积分在固定星形滚盘外配整面积；完整固定三 Gram 及冻结精化仍欠。 [恒定裸壳与原四步物](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物任重标误差至少1.87218696 ppm。恒定裸壳有全周期面积钟，但有限内核射线积分出现秩亏；当前转向真实外壳与正累计面积。[此前记录](https://github.com/Rogerhu12/math-research-public/blob/e22b02e83a2554443fba0ad298f993eb727ea2c2/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。 [两个真实支持模与面积注册](results/R940-a-circle-of-physical-normal-supports-gives-a-changing-rolling-sphere-with-exact-common-total-and-registered-area.md)保留相应二维外壳变化。[全闭水平支持条件](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md)与[反标记全壳拟合](results/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md)可用于另接外侧。下一步允许二维鞍源沿母线输出真实位置与法向导数据。[旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/98ef8ae14a66e03822bf57f5c813f9b627b98836/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
