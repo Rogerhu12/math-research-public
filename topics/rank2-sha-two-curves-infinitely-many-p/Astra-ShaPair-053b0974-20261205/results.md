@@ -521,3 +521,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.629.** [One nonzero algebraic sum for a full dyadic interval and a sharp constraint on the weights](results/R57-629.md). 除R628例外，两行各有一个非零代数数同时给整个二倍区间所有惰性p的原T/p，有限处分母对数仅O(log X log log X)。若用整数权使所有角质量同时均匀，权重和为1时对数代价首项恰为区间素数对数和，任意非零权重和也至少需X/log log X的量级。
 
 - **R57.630.** [Growing simultaneous sets of distinct inert places inside the actual small-window fields](results/R57-630.md). 同一小分母上增设J=⌊log X/(8log log X)⌋个分裂因子，删去至多X^(3/16+o(1))个惰性p，区间共同代数数在3^J个共轭下同时给原读数。单独插入一个塔项，证明这些素位在原和实际生成域中仍不同。
+
+- **R57.631.** [The two actual rows remain independent of a growing list of angular moments](results/R57-631.md). 旧单位平均后，219的四阶极点贡献精确赋值−3k+1/φ(l^k)，与137严格分离。任意c<log2，几乎所有区间惰性p上，两实际行和前exp(c log X/log log X)个角矩满秩。能同时保持真实目标并使这些角矩在特征零全为1，故R629的通用权下界不能直接套用。
