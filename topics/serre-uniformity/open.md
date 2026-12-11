@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-cm-calibration-and-the-exact-vanishing-of-one-actual-b2-correction**](results/R2119-cm-calibration-and-the-exact-vanishing-of-one-actual-b2-correction.md) 已证明。证明 G(p)=m+α、D(p)=−mG(p)²，等价于在固定曲线 y²=x³+9 上计算 m(3,−6) 的三挠坐标。每个适用的整 B2 原点至少有一条未平移的三分之一点在三处的第三分点域完全分裂。两条都分裂当且仅当 G=0。
+
+仍须排除这一精确局部行为与同一原点的两个全局下降并存。三个 G 值在任一允许的固定算术级数内都可出现，禁止只凭素数同余推广。 继续将固定 Frobenius 值与实际二进、三进、p 进局部类的全局相容性联立，并处理非整分支。
+
 [**R2119-a-reciprocity-law-for-the-formal-thirds-on-the-two-variable-cubic-twists-of-nine**](results/R2119-a-reciprocity-law-for-the-formal-thirds-on-the-two-variable-cubic-twists-of-nine.md) 已证明。在 ξ=9p 或 9/p 的两族上，每个三进形式有理点的挠修正精确等于 x(−1+σm+mα)。这里 x 为其二进下降指数，α 来自固定曲线 y²=x³+9 的点 (−2,1) 在 p 处的约化。证明用交替中心坐标和两次全局 Weil 配对，保留了自配对修正。
 
 还需在判别式 −27 的同一标记上确定实际两个 x，才能把此互反律送回任意 B2 原点。一般原点的两条扭曲还含移动的三次缺陷。 接着证明固定曲线的校准恒等式及任一整 B2 原点上两条修正的统一限制。
