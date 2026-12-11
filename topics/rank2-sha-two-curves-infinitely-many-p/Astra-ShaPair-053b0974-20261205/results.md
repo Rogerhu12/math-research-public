@@ -317,3 +317,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.527.** [All primitive levels reduce to the same classical Heegner derivatives](results/R57-527.md). 原始塔的下降系统在每个辅助导子上模素元后都等于同一套经典 Heegner 导数，仅差全局符号。一次或二次经典导数中任一非零就足以消去原 Ш[q]。
 
 - **R57.528.** [A single higher-precision derivative can certify finiteness even with zero reduction](results/R57-528.md). 选一个或两个 ℓ≡−1 mod 4q^(2a−1) 的辅助素数。只要其经典导数点在环类域内不可被 qᵃ 整除，原曲线的通常 Ш[q∞] 即有限，若该类阶为 qˢ>1，原 Ш[qᵃ] 长度至多 2(a−s)。
+
+- **R57.529.** [The exact loss in the tower bound and a minimum number of classical derivatives](results/R57-529.md). 若任一经典剩余导数非零，所有非零层的长度均恰为 2(kⱼ+1)，最少辅助素数个数等于两符号维数较大者减一。若全零，则长度上界改进为 2kⱼ，任一层 kⱼ≤2 即可消去原 Ш[q]。
