@@ -1,0 +1,201 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-513]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-513
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","5c4a7dd99727908f4ac574764008f8afb42cfb73","55954fedc2661b2cf5788112be9eacfc1f323f81","Recover the sixteen unstarted fourth curvature sections with common inputs"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","225c11ce96e1c54a4c902d0590f61af9f4e38af4","d77d00f77a0d784198ce8c13a5bbe4f2e2036bc1","Include physical principal curvature in the whole annulus to cap pose solve"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2179,"message":"Prove a fixed-time lower bound on every convex mixture of the three fourth-layer corrections","entry":"[R2179](results/R2179-three-certified-material-contacts-bound-every-convex-fourth-level-correction-from-below.md) At $t=5/256$ any convex mixing of the three R2146 fields and zero has true relative error above $1.4720634\\cdot10^{-9}$. Additional independent position directions or a different family are needed.","log":"Apply the missing-direction workflow with directed arithmetic to the entire fourth-level convex family. Extract the dual material contacts for finer fits.","files":[{"path":"results/R2179-three-certified-material-contacts-bound-every-convex-fourth-level-correction-from-below.md","body":"# R2179. Three certified material contacts bound every convex fourth-level correction from below\n\n**Computer-assisted proof.** At the exact physical time $t=5/256$ every convex combination of the locked fine movie $F$ and its three saved fourth-level candidates $F+V_1,F+V_2,F+V_3$ has relative Gram operator error greater than $1.4720634\\cdot10^{-9}$ at some material point. The same four vertices have lower bounds $1.0431597\\cdot10^{-9}$ at the exact binary64 time represented by .015225383132953851, and $5.0323928\\cdot10^{-10}$ at the terminal time. These are lower bounds for the true finite positions on the fixed R2151 initial metric. The weights may be chosen independently at each physical time. In particular no positive time-selection rule inside this specific four-vertex convex hull can achieve $10^{-11}$. [R2167](R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) · [Download the exact witness data](https://github.com/Rogerhu12/math-research-public/actions/runs/48881650974/artifacts/16571119148)\n\n## A lower bound valid for every choice of weights\n\nFor a fixed material point $p$, true tangent vector $u$, and fixed time, write $A=D F_t(p)u,\\ B_i=D V_{i,t}(p)u,\\ h=|D F_0(p)u|^2>0$. Set $r=|A|^2/h-1,\\ l_i=2A\\cdot B_i/h,\\ q_i=|B_i|^2/h$, with $l_0=q_0=0$. For nonnegative $w_0,\\ldots,w_3$ of sum one the exact relative directional strain is\n$$\n r(w)=r+\\sum_iw_i l_i+\\frac{|\\sum_iw_iB_i|^2}{h}.\n$$\nConsequently its positive and negative signs each have an affine lower bound:\n$$\n r(w)\\ge\\sum_iw_i(r+l_i),\\qquad\n -r(w)\\ge\\sum_iw_i(-r-l_i-q_i).\n$$\nFor each contact choose one of these signs. Let $H_{ki}$ be its indicated affine lower value at vertex $i$, and let $\\mu_k$ be any nonnegative weights with sum one. The whole-slice relative operator error of *every* convex choice is then at least\n$$\n \\min_{0\\le i\\le3}\\sum_k\\mu_kH_{ki}.\n$$\nThis uses only signed directional evaluations; no optimality of a numerical solver is assumed.\n\n## Contact selection and independent exact evaluation\n\nOn a search grid within the shoulder, try 32 directions in the whitened tangent plane, both signs, and a selection of high-value contacts for the simplex vertices and several of its interior points. Solve a linear program to propose weights and active contacts. Convert each retained nonnegative dual multiplier directly from its binary64 value to a rational and normalize their sum exactly. Fix the actual shoulder coordinate, longitude and two components of the material tangent as the exact dyadics represented in the output.\n\nIndependently reconstruct the original material tangent from the original rational Bernstein clock and the true Hermite shoulder positions, using the disk data for the original terminal shoulder jet. For the three design and refinement groups of R2151 and the three candidate displacements, multiply the archived dyadic matrices and state arrays in Arb at 320 bits. Use the full six exact shoulder constraints, exact rational time weights at the stored binary nodes, and the analytic derivative of the Chebyshev series with the physical shoulder scale. The trigonometric material longitude values are enclosed in Arb. The complete initial tangent is evaluated by the same procedure at time zero. Form and enclose all four rationally weighted contact sums and check each directed lower endpoint above the reported threshold. The JSON contains the contacts and rational multipliers, the four enclosed vertex sums and the numerical search diagnostics.\n\n| Fixed time | Retained signed contacts | Certified common lower bound |\n|---:|---:|---:|\n| $5/256$ | 3 | $1.4720634\\cdot10^{-9}$ |\n| .015225383132953851 (stored binary64) | 2 | $1.0431597\\cdot10^{-9}$ |\n| $1$ | 1 | $5.0323928\\cdot10^{-10}$ |\n\nAt $5/256$ the proposed contact-search weights on the reference and steps 1, 2 and 4 were about $(.18547,.19623,0,.61830)$. The lower bound applies to the *whole* simplex. For comparison the best independent R2167 time audit measured a maximum $1.681570657\\cdot10^{-9}$ at that same time. A new candidate vertex can be screened at the three published contacts: if its weighted affine value also exceeds the existing threshold, adding it as a convex option preserves that threshold for the expanded hull. A successful refinement to the target tolerance must leave the current convex hull. Signed extrapolation and genuinely additional physical directions require their own geometric and metric checks.\n\n## Reproduction\n\n[Public run 48881650974](https://github.com/Rogerhu12/math-research-public/actions/runs/48881650974) · [pinned search and directed certificate](https://github.com/Rogerhu12/math-research-public/blob/e5f009d29335fbfcc968844494708589b2a86acd/.github/workflows/larger-6b811939-quantify-the-missing-fourth-level-directions.yml). The artifact ID is 16571119148, archive SHA-256 f1fa86a661b0670d54d1d260be5174878c15ddc4a0de0ba521d74a5cf37db87c. Its text file `convex-hull-witness.json` has SHA-256 1eff74d4032a5a4ff01607ac57fc690a09096da64dedd9fc5f7a37e6ffc54ba6.\n"}]},{"num":2253,"message":"Transfer local curvature margins to every fourth-level convex choice","entry":"[R2253](results/R2253-rootwise-curvature-transfer-to-the-full-fourth-level-convex-family.md) controls every fourth-level convex selection at full amplitude on 17,006 space–time roots and at common amplitude .004386 over the whole fixed sphere.","log":"The common fourth-level convex hull satisfies full-time reach at least .3308 at amplitude .004386. The undamped geometry passes 17,006 complete space–time roots directly, with 3,730 roots retained for joint signed verification.","files":[{"path":"notes/r2253-195.json","body":"{\n  \"source\": {\n    \"revision\": \"d62ec87671d5e28f8ca2ff486ef489a536ea0c03\",\n    \"workflow\": \".github/workflows/larger-6b811939-spatial-four-fans-1661.yml\",\n    \"files\": [\n      {\n        \"name\": \"transfer.py\",\n        \"terminator\": \"TRANSFER_FOURTH\",\n        \"bytes\": 5403,\n        \"sha256\": \"cb099605ef76156c56571587ebb18b3936c3f1d19139f3faa811fb1cccfb1ddb\"\n      }\n    ]\n  }\n}\n"},{"path":"results/R2253-rootwise-curvature-transfer-to-the-full-fourth-level-convex-family.md","body":"# R2253. Rootwise curvature transfer to the full fourth-level convex family\n\nAt every time let $G=F+\\sum_{i=1}^3 b_i V_i$, where $F$ is the locked R2142 physical movie and the three $V_i$ are the exact corrected fourth-level R2167 position words. The coefficients are nonnegative and their sum is at most one. The curvature conclusions below hold simultaneously for every such choice; spatially constant coefficients can vary with time. This includes the actual R2167 selector and every attenuated ray used in it. Each $V_i$ vanishes at the initial time. The same initial metric and diameter therefore apply.\n\nOn 17,006 of the 20,736 complete native space–time roots, every member of this convex family has both absolute principal curvatures strictly below 3.0229 at full amplitude. The remaining 3,730 roots are enumerated in the reports. At the smaller common amplitude .004386, the entire domain passes the same curvature bound. The corresponding embeddings, displacements and tube are justified below. The universal partial-amplitude statement does not require the time-dependent weights to be optimized.\n\n**Local third-level margin.** At an original root the R2241/R2245 ledger retains a positive lower eigenvalue margin $m$ on every leaf for $K(n_0\\cdot z)g\\pm H$, with $K=3.0228$. Thus $K |z|g\\pm H\\succeq mI$ throughout this whole root, using the minimum of leaf margins. If $S$ bounds the tangent operator norm of $F$ on the root, then $|z|\\le S^2$, and an $a$-unit vector of chart coefficients, $a=F_t^*e$, has Euclidean coordinate norm at least $1/S$. It follows that the reference principal curvatures there are bounded in modulus by $K-m/S^4$. The caps in the program use additional outward scalar reserves.\n\nFor each root tighten the global R2159 tangent singular-value bounds with the R2118 joint vertices and that root's R2237 first-derivative intervals. For the lower bound use $TT^T\\succeq TC^T+CT^T-CC^T$ with a fixed center $C$, testing all old joint vertices and paying the remaining coordinate intervals. For the upper bound use convexity of the tangent operator norm. The flat Hessian bound $B_F$ follows from the vector rows of the same enclosed joint Hessians, counting mixed derivatives twice in the squared Frobenius norm. The Levi-Civita connection difference acting on two flat unit vectors is bounded by $B_F/s$, with $s$ the local lower tangent singular value. A sharper bound uses $\\Gamma=(TT^T)^{-1}T H_{\\rm flat}$. Expand the six tangent–Hessian dot products about their midpoints, keep the signed linear part on the common old vertices, and pay the separate coefficient radii only in the linear uncertainty and quadratic remainder. The minimum of the two connection estimates is used.\n\n**Fourth-level perturbations.** The six signed interval tensors from public run 48880293674 cover the three additional position words on both regular charts, with every native radial cell, half-angle sector and quarter of a time slab. These are the frozen common fourth-level binary basis and the individual R2146 steps 1, 2 and 4 to which R2167 applies its convex selector. They use the actual 129 stored cosine-clock entries, exact basis times coefficient products and the prescribed degree-five shoulder repair. For each word and time subinterval let $A_i,B_i$ bound the Euclidean flat differential and directional Hessian norms from its signed component table. With local reference connection bound $C$ take $d_i=A_i/s$ and $h_i=(B_i+CA_i)/s^2$. Each is an upper bound for the corresponding current intrinsic norm. Both seminorms of a convex combination are bounded by the convex combinations of these bounds.\n\nWith $k_0$ the local reference curvature cap and $\\widehat K=3.0229$, it suffices to verify at every candidate and quarter of the slab that $d_i<1$ and $k_0+h_i+2\\widehat Kd_i<\\widehat K$. Indeed $1-2d\\le(1-d)^2$ and the normal projection formula of R2249 applies to the actual perturbation. Alternatively take the larger separate bounds $d,h$ for the entire convex set and test $(k_0+h)/(1-d)^2<\\widehat K$. Both tests retain explicit positive rounding reserves. The reported common attenuation follows by scaling $A_i,B_i$ and applying the first inequality at every root simultaneously.\n\n**Global geometry.** Independently, the six signed reports give $\\|dV_i\\|_{\\rm flat,op}<4\\cdot10^{-5}$ on both charts. At the waist every correction has vertical component zero, and the horizontal coordinates have odd angular modes. Thus $V_i(q+\\pi)=-V_i(q)$ there. Integrating around that half waist gives $|V_i|\\le(\\pi/2)\\sup|\\partial_qV_i|$ on the waist. Integrating along the shoulder of length parameter below 4 and then the disk radial interval of length below 2 bounds the entire position change by $8(4\\cdot10^{-5})=.00032$. Convexity preserves both estimates. By R2159 the intrinsic differential difference is below $.00018$ and the oriented normal moves less than $.00036$. The R2155 positive support surplus at radius $.3308$ remains greater than $.11476-.00032-(1.989+.6616)\\,.00036>.11$. The positive-flow projection therefore gives embedding for every convex member, and whenever its curvature passes the test on all roots, gives reach at least $.3308>.1D'_0$. Its terminal material and Euclidean quotient displacements exceed $.6633345$ and $.0650345$. A more immediate sufficient attenuation of $1/20000$ follows already from R2249, the above gradient bound and the componentwise second derivative maximum .001525. The rootwise result uses the actual certified margins and substantially improves that plain bound.\n\n**Reproduction.** Restore [the transfer program](../notes/r2253-195.json), the previous two fine-sphere curvature ledgers and the six signed fourth-level tables, using the frozen workflow. Run transfer.py on sections 0 through 23. Public run 48881638158 stores one full root report in each artifact named spatial-fourth-195-0 through spatial-fourth-195-23. Report rows include the actual local curvature cap, both tangent bounds, the flat Hessian and connection bound, both sufficient fourth-level tests and the decision. The fixed source digests of all six additional exact position-jet files are recorded per section.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
