@@ -430,3 +430,5 @@
 - [第五球真实柱圈与两张独网](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一初度量下的双网复价与真实柱圈)将4096边暴露点的柱足超额上界降到.000006400，半倍率场仍有实际焦比1.053687和两帽普通足比1.045501。[双坡Hu的两真边圈](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-two-genuine-rim-circles-and-a-necessary-radial-change)给出七个完整覆盖。若硬外段固定、两帽都自由，达到材幅仍要求某真材点的到心距离改变超过1/8。
 
 - R940 已证明 [整时固定全张量直弦球](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md) 2135269叶无余，D₀<2.9838、全程reach≥.2984，临末同刻双号材差>.3D₀且异像；单g全M×t谱<.00627。尚需1ppm与冻结后加密。
+
+- R940 已证明 [0.81ppm双端接全时面积](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md) 原标端物不改，D₀<2.98、全时管≥.298、双号材差>.89981294492且异像。同g逐点面积误与两端全谱均严小于.81ppm；内时剪切待解。

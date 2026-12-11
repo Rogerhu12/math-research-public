@@ -572,3 +572,5 @@
 - 2026-12-11 22:04:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[37姿态真实直弦](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#physical-chords-of-the-larger-37-control-family) 原g加空间后d=1,2,3峰约.00586，均在初盘轴向v≈.033，整时下控亏<.00532。已接全域验证。
 
 - 2026-12-11 22:43:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时固定全张量直弦球](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md) 2135269叶无余，D₀<2.9838、全程reach≥.2984，临末同刻双号材差>.3D₀且异像；单g全M×t谱<.00627。尚需1ppm与冻结后加密。
+
+- 2026-12-11 22:44:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [0.81ppm双端接全时面积](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md) 原标端物不改，D₀<2.98、全时管≥.298、双号材差>.89981294492且异像。同g逐点面积误与两端全谱均严小于.81ppm；内时剪切待解。
