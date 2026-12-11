@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1839（The common Gauss factor and the even time projection in the full inert heat return）**。同一固定标记的有限域 Gauss 和及全部提升给出原热核各角的精确特征值。取偶部同时分出平凡角的全部 Taylor 阶。[完整证明](results/R1839-the-common-gauss-factor-and-the-even-time-projection-in-the-full-inert-heat-return.md)。
+
 - **R1838（The global inert Frobenius primitive in the original factorial content lattice）**。全惯性 Euler 积分回到原阶乘整格，平方返回原四次积分时无额外二项式整除损失，并有严格较大的误差半径。[完整证明](results/R1838-the-global-inert-frobenius-primitive-in-the-original-factorial-content-lattice.md)。
 
 - **R1837（Actual inert auxiliary primes realizing the wild difference operators at two marked study places）**。惰性辅助素数同时指定两标记处的相反 Frobenius 和原下层 Artin。真实 Euler 因子在整条野行实现所需差分幂。[完整证明](results/R1837-actual-inert-auxiliary-primes-realizing-the-wild-difference-operators-at-two-marked-study-places.md)。
