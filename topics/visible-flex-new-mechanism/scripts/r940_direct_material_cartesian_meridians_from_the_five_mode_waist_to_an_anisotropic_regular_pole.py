@@ -398,7 +398,7 @@ def inverse(data,x):
     return z,J
 
 
-def audit(cfg,A,test):
+def audit(cfg,A,test,zpath):
     from scipy.optimize import brentq
     from numpy.polynomial.legendre import leggauss,legvander,legint,legval
     n=test["gauss"]
@@ -564,7 +564,7 @@ def audit(cfg,A,test):
         def large(p):
             d=np.linalg.norm(p,axis=0)
             return d*(np.hypot(2.,d)+d)*.5
-        z=start.copy();mu=.0001
+        z=zpath(t);mu=.0001;initial=-1.
         tracks=[]
         for it in range(test["steps"]):
             p,G=eval_at(z,True)
@@ -668,11 +668,18 @@ def main():
     raw=np.load(src,allow_pickle=False)
     for j,test in enumerate(cfg["checks"]):
         body=Body(cfg,raw,test["body"])
-        r=audit(cfg,body,test)
+        archive=Path(cfg["other"]["input"])
+        assert hashlib.sha256(archive.read_bytes()).hexdigest()==cfg["other"]["sha"]
+        w=np.load(archive,allow_pickle=False)["coeff"]
+        t=np.array(cfg["sample_times"])
+        a=np.argsort(t)
+        p=np.vstack([np.zeros_like(w[0]),w[a],np.zeros_like(w[0])])
+        interp=CubicSpline(np.r_[0.,t[a],1.],p,bc_type="natural")
+        r=audit(cfg,body,test,interp)
         a=out/f"mass-{j}.npz"
         np.savez_compressed(a,coeff=r.pop("coeff"))
         r["solution_hash"]=hashlib.sha256(a.read_bytes()).hexdigest()
         p=out/f"equal-{j}.json";p.write_text(json.dumps(r))
         del r["values"]
-        log("MASS_FIT",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
+        log("MASS_CHECK",**r,sha=hashlib.sha256(p.read_bytes()).hexdigest())
 if __name__=="__main__":main()
