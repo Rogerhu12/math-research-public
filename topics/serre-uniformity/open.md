@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-entire-extra-cuspidal-layer-at-each-split-denominator-prime**](results/R2119-the-entire-extra-cuspidal-layer-at-each-split-denominator-prime.md) 已证明。对每个 q≡1 模 p 的实际分母素数，q 层的原点差在 p^{1+v_p(q−1)} 阶尖点配对中给出完整的秩 q 增广模。去掉经典 X₀(q) 旧部后仍有模 p 注入，并有真正精确层 q p² 的非挠标准分量，a_q=1。允许 p 整除辅助伽罗瓦群阶。
+
+这利用每个真极点自身的素数，仍需把不同 q 层的原始配对同原低度域联系。混合差的 q 处首项可能抵消。 继续处理跨层同一剩余表示的交集和原始类的整格传递，并检查特殊 p 进圆盘中的局部排除。
+
 [**R2119-one-preselected-quotient-for-all-maximal-exceptional-pairs-without-integrality**](results/R2119-one-preselected-quotient-for-all-maximal-exceptional-pairs-without-integrality.md) 已证明。无界性问题可等价限制到每条非 CM 曲线的最大异常素数 p。对这种全部原点，区间 [p⁸,2p⁸] 内除零比例外的每个预选辅助素数 r 都给同一个事先确定的基本型新形式商上的实际、p 饱和且在 p 处可检测的标准分量。无整性、高度、分母或类群限制。
 
 此结果在最大异常素数上消除了统一第一层辅助商的选择与检测缺口。仍须给这些精确商上实际可实现的点统一上界，或从同时出现的许多商得到全局矛盾。 继续比较同一原点在预选商之间的实际提升，尤其是交换同源方格上的剩余表示及高阶约束。
