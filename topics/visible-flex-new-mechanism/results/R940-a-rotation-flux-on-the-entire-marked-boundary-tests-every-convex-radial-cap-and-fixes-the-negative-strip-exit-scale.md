@@ -323,3 +323,23 @@ Put \(h_*=\min_s\Gamma(s)\cdot N(s)>0\) and
 \]
 The half-period symmetry on the entire local strip makes
 \((S-S_\alpha)/\sin(2\pi\alpha/P)\) continuous after taking its derivative limits at the two symmetric phases. The depth derivative of the flux divided by \(\sin^2(2\pi\alpha/P)\) consequently has a continuous extension, uniformly on the compact sets of phases and centers. It retains at least half of the displayed positive coefficient on a common short strip. Integration in depth proves the assertion. In particular \(K_0=-1/4\) starts with the required flux sign for every nonsymmetric phase. The estimate supplies no specified lower bound on how far that sign persists after the saddle.
+
+
+For an attained finite shoulder the same flux has a one-dimensional sufficient lower estimate at once for all shifts. Where \(k>0\), put \(p=1/k\), \(q=m/k\), and \(\Delta u=u-u_\alpha\). Substituting \(n=Kp+q^2/p\) gives the exact identity
+\[
+ \det(S-S_\alpha)=\frac{-K(\Delta p)^2-(\Delta q)^2}{p\,p_\alpha}.
+\]
+On any half-periodic waist family, Parseval and \(|\sin(jx)|\le |j\sin x|\) give
+\[
+ 8P|\widehat u_2|^2\ \le\
+ \frac{\int_0^P(\Delta u)^2ds}{\sin^2(2\pi\alpha/P)}
+ \ \le\ \frac{P^2}{4\pi^2}\int_0^P u_s^2ds
+\]
+at every nonsymmetric shift, with limiting values at the symmetric shifts. For an actual negative-curvature circle on which \(0<h_{\min}\le (X-a)\cdot N\le h_{\max}\), a lower bound for \(\partial_v{\cal F}_\alpha/\sin^2(2\pi\alpha/P)\) is therefore
+\[
+ J\left[\frac{8P(-K)h_{\min}|\widehat p_2|^2}{p_{\max}^2}
+       -\frac{P^2 h_{\max}\int q_s^2ds}{4\pi^2p_{\min}^2}\right].
+\]
+On a positive-curvature circle with the same support bounds one can subtract at most
+\(JP^2 h_{\max}(K\int p_s^2ds+\int q_s^2ds)/(4\pi^2p_{\min}^2)\)
+from the normalized flux per unit depth. These estimates involve the actual second form of the continued belt and permit a uniform depth integral when its data are enclosed.
