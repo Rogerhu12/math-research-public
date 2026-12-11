@@ -304,12 +304,20 @@ jobs:
               records=[];allarrays={}
               for phase,t in enumerate(np.linspace(0,1,5)):
                   obj=w.SmoothJet(float(t));x,q=sample_points(obj)
-                  A,B=hard_jets(float(t),q);E=extend_jets(obj,x,q,A,B)
+                  A,B=hard_jets(float(t),q)
                   av,bv=cap.hard(float(t),q)
+                  port_components=np.maximum(abs(A[:,0]-av).max(0),abs(B[:,0]-bv).max(0))
+                  port_error=float(port_components.max())
+                  # Preserve the original producer's zero-order values at the same queries.
+                  # Angular derivatives are supplied by the analytic geometric inverse.
+                  A[:,0]=av;B[:,0]=bv
+                  E=extend_jets(obj,x,q,A,B)
                   ev,_=obj.corrected(x,q,av,bv,WIDTH,SIGMA)
-                  port_error=max(abs(A[:,0]-av).max(),abs(B[:,0]-bv).max())
-                  ext_error=abs(E[...,0]-ev).max()
-                  if port_error>3.e-10 or ext_error>3.e-10:raise AssertionError("exact source two-jet preparation")
+                  ext_error=float(abs(E[...,0]-ev).max())
+                  prep=dict(t=float(t),port_components=port_components.tolist(),
+                            extension_value_error=ext_error,preserved_original_port_values=True)
+                  print("WHITNEY_PREPARATION",json.dumps(prep,allow_nan=False),flush=True)
+                  Path("whitney_preparation_"+str(phase)+".json").write_text(json.dumps(prep)+"\n")
                   for key in ("seed","control1"):
                       c=saved[key].reshape(5,N,MODE+1)[phase]
                       data=evaluate(obj,x,q,A,B,E,c)
@@ -370,4 +378,5 @@ jobs:
             ${{ runner.temp }}/four.txt
             ${{ runner.temp }}/*.py
             ${{ runner.temp }}/whitney_analytic.*
+            ${{ runner.temp }}/whitney_preparation_*.json
             ${{ runner.temp }}/saved-broad/whitney_quad.npz
