@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 070a9b6bd699adcce78395df8fbce66b01873089
+Latest README comparison: 658015b8e9917da94ccc1c7c1414ddb5c0b8f900
 
 ### 当前真实闭族与缺口
 
@@ -39,3 +39,5 @@ Latest README comparison: 070a9b6bd699adcce78395df8fbce66b01873089
 [R2022](results/R2022-two-independent-hemispheres-in-the-quarter-turn-metric-problem.md) Four asymmetric closed-body solves have large measured quarter-turn witnesses. The two independent Gram fields and the actual principal curvatures fail.
 
 [R1993](results/R1993-positive-curvature-at-the-crossing-and-exact-transmission-to-both-arms.md) A shared product metric replaces the developed crossing with positive curvature. The cap has global two-point normal inequalities of radius 1.0002 and the two arms close by an explicit scalar shot. Three finite screens select broad parameter ranges.
+
+[R1896](results/R1896-clamping-a-full-meridian-frame-by-radius-and-turning.md) Two scalar controls preserving meridian speed can set the full outer frame on both actual waist collars, with no angular derivative loss and a finite realization test. The two remaining metric equations in the joining annuli are open.
