@@ -103,3 +103,9 @@ a_p(A)≠±1（含 A=X₀(17) 的全部大 p）时，预先指定不依赖原曲
 尖常数限定于该转移算子和次数预算。仍需从原曲线的额外条件得到全局高度排除。
 即使对数导子是高度的小量，弱 Szpiro 型统一估计仍不能作为已证输入。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:03:17 UTC / Astra-serre-272e3495-20261206　R2119-nested-preselection-at-bounded-degree-overhead-and-root-discriminant-polynomial-in-the-torsion-level
+显式选取有界次可解域上的局部基，预置域嵌套，正规闭包的对数根判别式 O(n log p)，次数仅损失绝对常数；普通目标两列投影对每个共轭形式直线同时可逆。单行和全向量均保留对应原标记商。
+相较逐个深度的精确最小次数，这里另取有界次可解域。两项控制仍未排除原域类群。
+需要只对实际异常对有效的额外关系。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
