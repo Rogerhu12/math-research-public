@@ -68,3 +68,28 @@ For the last inequality use \(\sin(1.22)<0.94,\ \sin(0.246)>q>0.2425\), for exam
  D\le0.58+\sqrt{(2.122)^2+0.42^2}<2.744.
 \]
 This specifies a new intrinsic radial metric. Its opposite-radius upper bound is above \(1.20\). The prior small-inner-port upper bound is above \(1.03\), both above \(0.30(2.744)\); here one substitutes the *lower* excess \(0.16\) into the increasing right sides of those upper-bound formulas solely to test the formulas. The rotational embedding itself gives zero motion. The central transfer data are unchanged, but crossing this large inner lobe changes the two natural lines. A finite-amplitude branch requires its own matching, physical embedding, tube and attained displacement. Old nonlinear coefficients do not apply to this reference.
+
+
+## Explicit accumulating ports for the two selected modes
+
+The following choice supplies computable boundary lines from both sides of the new inner excursion. Use \(y=\log r,\ m=j^2,\ \Lambda=m(m-1)\), \(j=2,3\). From a cut on either side move towards its flat end with orientation \(\sigma=\pm1\). Block \(n=0,1,\dots\) has two successive constant-slope plateaus of log-width \(h=2^{-12-n}\), with graph slopes \(H=h^{16}\exp(-n^2/10)\) and \(L=Hh^5\). After each plateau insert a log-width \(h^{13}\) transition to the following plateau. Interpolate the two values of the graph slope with the normalized primitive of \(\exp[-1/(u(1-u))]\) on \(0<u<1\). This positive smooth interpolation has derivative bounded by 5 since its normalizing integral is at least \(\exp(-9/2)/3\). All derivatives vanish at the accumulation radius, because the factor \(\exp(-n^2/10)\) dominates every fixed power of \(1/h\). In particular throughout a transition \(|w_y|\le5h^3\). Dilation places the accumulation radius at either prescribed nonzero flat-port radius. The log-width of the whole port is less than \(0.000977\).
+
+Set \(g=w(f_y-mf)\). The continuous state \((f,g)\) has generator
+\(\bigl(\begin{smallmatrix}m&1/w\\-\Lambda w&1-m\end{smallmatrix}\bigr)\). At a constant slope the exact matrix for a signed log-width \(\sigma h\) is
+\[
+ M(w,t)=\begin{pmatrix}1+mt&t/w\\-\Lambda tw&1-(m-1)t\end{pmatrix},
+ \qquad t=\exp(\sigma h)-1 .
+\]
+This calculation uses the true radial equation \((wf_r)'=j^2w'f/r\). For block \(n\) represent the matrices in the state \((f,g/H)\), and write \(B\) for its complete transfer including the two smooth transitions. Put \(a=h^5\), \(J=1-(m-1)t+a(1+mt)\). Without the transitions the four entries in row order are
+\[
+ (1+mt)^2-\Lambda t^2/a,\quad tJ/a,\quad
+ -\Lambda tJ,\quad [1-(m-1)t]^2-\Lambda a t^2.
+\]
+The true entries differ from these by at most \(20h^4\). Indeed each transition generator has infinity norm at most \(h^{-5}+81\) throughout, since the next high slope is between the present low and high. Each transition thus differs from the identity by at most \(2h^8\), the high plateau matrix has norm below \(1.03\), and the low plateau matrix has norm below \(2h^{-4}\). The determinant of the full transfer is \(\exp[\sigma(2h+2h^{13})]\).
+
+Write \(k_n=g/(Ht f)\) at the entrance. For a candidate next value in \([\Lambda/2,2\Lambda]\), put \(z=(H_{n+1}/H)t_{n+1} k_{n+1}\) and \(V=tz/a\). Then
+\[
+ D=B_{22}-B_{12}z,\qquad k_n=(B_{11}z-B_{21})/(tD),\qquad
+ f_{n+1}/f_n=\det B/D.
+\]
+All signs in this recurrence apply at either end. Since \(H_{n+1}/H=2^{-16}e^{-(2n+1)/10}\ge2^{-17}(2^{-n})^{1/3}\) and \(0.999h<|t|<1.001h\), we have \(V>10^6\,2^{8n/3}\). The entry bounds give \(|D+JV|<2\), \(|(B_{11}z-B_{21})/t+\Lambda V|<3\Lambda\), and \(0.997<J<1.003\). Consequently \(0.99\Lambda<k_n<1.01\Lambda\). Differentiation gives the Lipschitz bound \(2/V^2\) for this backward map and \(|f_{n+1}/f_n|<2/V\). The nested projective intervals therefore determine a single line. Along that line the nodal heights decrease at least as \(C^n2^{-4n(n-1)/3}\). Inside a block the state in its own scaled coordinates and each fixed derivative are bounded by the nodal height times a fixed power of \(1/h\): apply the plateau matrices, the short-transition norm bound, and then differentiate the scaled ODE. Thus \(f\) and its world-field components extend smoothly by zero. An independent solution cannot also be flat: the Wronskian of two physical states is a nonzero constant times \(e^y\), whereas their \(f,g\) would both tend to zero. This establishes actual inner and outer natural lines, without imposing an artificial zero at any finite cut. The argument applies separately to the two chosen harmonics. It supplies their boundary data; the physical middle still has to join both pairs and higher frequencies require separate estimates.
