@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2191（One thin sequence of split primes generating the full second lattice at every precision）**。取任意 $\alpha>1/(2\sqrt e)$，有单个固定的分裂素数列，在 $x$ 以内只含 $O(\log x)$ 项。它在 $N^\alpha$ 内的整旋转差作用于第一格，像之和精确等于第二格，连同外素数无误差。两种剩余代数的短特征和与筛法保证在固定幂区间总有足够多见证素数。[完整证明](results/R2191-one-thin-sequence-of-split-primes-generating-the-full-second-lattice-at-every-precision.md)。
+
 - **R2188（A skew matrix of reductions of true trace points recovers every ordinary truncation using only residual Selmer input）**。只需原 $\mathrm{Sel}_p$ 基与两个旧点的 $P$-Kummer 即可造全深平面。交叉导子上真 trace 点的约化组成交替矩阵 $M_m$，核同构整个通常 $\Sha[P]$。非零 $2k$ 阶主 Pfaffian 给 $r\le n-2k$，全 Pfaffian 非零即证有限且群阶为 $p^{2v(\mathrm{Pf})}$，有限时终会非零。$n=2$ 仅需一处交叉约化非零。[完整证明](results/R2188-a-skew-matrix-of-reductions-of-true-trace-points-recovers-every-ordinary-truncation-using-only-residual-selmer-input.md)。
 
 - **R2189（An integral first-character bound in every bounded mixed unipotent path level）**。遍历全部素于 $p$ 的级和真有理标点，固定权上限 $k$ 时，精确 CM 非 MW 角色没有有理商，模 $p^n$ 指数至多 $p^{M+v_p(M!)}$，$M=\lfloor(k-1)/(p-1)\rfloor$。真几何 $p$ 群幂零类至多 $c$ 可取 $k=2c$。原坏余秩的归一化类在精度 $n$ 必需 $k\ge1+(p-1)^2n/p$。[完整证明](results/R2189-an-integral-first-character-bound-in-every-bounded-mixed-unipotent-path-level.md)。
