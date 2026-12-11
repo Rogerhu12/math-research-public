@@ -219,7 +219,13 @@ jobs:
               control=j.stack([j.einsum('ir,qm,rm->iq',bu[a],bq[b],p) for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
               import orthogonal_transport as o
               ell=z[...,0];margin=(-ell).at[0].add(np.log(3.934))
-              reciprocal=o.jetfun(margin,lambda a:1/a,lambda a:-1/a**2,lambda a:2/a**3)
+              # A saturated tanh can round the base radius exactly onto its cap.
+              # Keep the height multiplier (and the complete zero-control seed) exact.
+              # The smooth positive denominator regularizes only the coefficient clock.
+              epsilon=1e-9
+              reciprocal=o.jetfun(margin,lambda a:1/j.hypot(a,epsilon),
+                       lambda a:-a/j.hypot(a,epsilon)**3,
+                       lambda a:(2*a*a-epsilon**2)/j.hypot(a,epsilon)**5)
               ell=ell+o.jetmul(margin,o.squash(o.jetmul(control,reciprocal)))
               return j.stack((ell,z[...,1],z[...,2]),axis=-1)
           
@@ -278,6 +284,9 @@ jobs:
                          .1*j.mean(soft(j.maximum(.12-jac,0)))+.00005*j.sum(p*p))
               def audit(self,p):
                   F,N,km,kp,jac,C,e,arc,r,M,D,z=map(np.asarray,self.geo(j.asarray(p)))
+                  for name,arr in (('base',self.z),('controlled scalar jets',z),('C',C),('N',N),('F',F),('hard positions',self.hp),('hard normals',self.hn),('offset factors',jac)):
+                      bad=~np.isfinite(np.asarray(arr))
+                      if np.any(bad):raise ValueError((name,int(np.sum(bad)),np.argwhere(bad)[0].tolist()))
                   fs=F.reshape(-1,3);ns=N.reshape(-1,3)
                   P=np.vstack((fs,fs@old.J.T,self.hp));nn=np.vstack((ns,ns@old.J.T,self.hn))
                   _,ratio=c.hard_ratio(P[None],nn[None],rgoal)
@@ -310,6 +319,7 @@ jobs:
           def main():
               n,m,nu,nq,steps,w=(16,4,35,64,55,.24) if word=='semiconvex' else (19,6,43,80,65,.065)
               C=Fit(nu,nq,n,m,False);A=Fit(2*nu-1,2*nq,n,m,True);p=np.zeros(np.prod(C.sh));log=[]
+              print('BASE_CAP_ROUNDOFF', [(np.min(np.log(3.934)-np.asarray(f.z[0,...,0])),int(np.sum(np.log(3.934)-np.asarray(f.z[0,...,0])<=1e-15))) for f in (C,A)],flush=True)
               init=A.audit(p);print('OFFSET_INITIAL',json.dumps(init),flush=True)
               for weight in (w,1.6*w):
                   def fun(x):
@@ -322,7 +332,7 @@ jobs:
                   Path('offset-shoulder.json').write_text(json.dumps(d,allow_nan=False)+'\n');np.savez_compressed('offset-shoulder.npz',coeff=p)
           if __name__=='__main__':main()
           INNER_PARALLEL
-          test "$(git hash-object offset_shoulder.py)" = 22df79ec28961cb5952fa5b02e075aaacdf1dd03
+          test "$(git hash-object offset_shoulder.py)" = e7c751fbd6ea7738cff7053c6b2c957c347b48bd
           python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
           python -u offset_shoulder.py
           wc -c offset-shoulder.json offset-shoulder.npz
