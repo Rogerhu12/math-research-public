@@ -53,3 +53,34 @@ Its saved material-chart files have SHA-256 values
 | `actual-angle-2.npz` | `8b69185393c499899282de878f5cfef5b1c989b51c164c08ca5f3d690184275b` |
 
 The continuing solve includes the observed full-metric extrema. A further direct objective uses all three reconstructed orthonormal Gram components and their integrated physical derivatives. The completion requirement continues to apply to one fixed metric on the entire closed time family.
+
+## Direct full-metric objective on the retained physical cap
+
+Run 48739809508 reads the same saved accepted cap and uses [the complete registered-Gram source](../scripts/r940_fit_all_three_registered_gram_components_with_the_integrated_actual_angle_jacobian.py) with [its parameters](../computations/20261211-full-registered-gram-on-the-actual-implicit-horizontal-cap.json).
+
+The physical pole coordinate is $\rho=1-u$. Its fixed cutoff $\tau(\rho)$ has support in $\rho<0.09$. The literal horizontal-cap two-jets give $\omega_{a,\mathrm{pole}}=1$, and the waist clock gives $\Theta_b'=\omega_a$ at the waist. Thus
+$$
+ d_0=\Theta_b-a+\int_0^1\omega_u\,du,\qquad
+ d_0'=\int_0^1 C\,du .
+$$
+For the corrected clock, the one-form error components are evaluated as
+$$
+ d_a=(1-\tau)\int_0^u C\,dv-\tau\int_u^1 C\,dv,\qquad
+ d_u=\tau_\rho d_0.
+$$
+Both signed integrals are computed in their own direction. This retains the small tail directly near the pole. The Jacobians use the same forward and backward integration matrices.
+
+Writing $q=Q/W$ and $q^1,q^2$ for the contravariant components of $\nabla\Phi$, set
+$$
+ A_1=(q^1d_a+q^2d_u)/\sqrt q,\qquad
+ A_2=(\Phi_u d_a-\Phi_a d_u)/\sqrt{q\det g}.
+$$
+The three residuals now included in the objective are
+$$
+ q-1+A_1^2,\qquad
+ \sqrt2 A_1(\sqrt q+A_2),\qquad
+ q-1+2\sqrt q A_2+A_2^2.
+$$
+They are the complete symmetric tensor components in the actual orthonormal coframe. The positive clock orientation is checked. The physical target spectrum is obtained by taking reciprocals of the two positive eigenvalues after adding the identity.
+
+All derivatives of the physical fields, potential, shared profile and angular primitive are included. The two global physical corrections retain their implicit chain derivative. Independent integration refinement and the all-time conditions remain to be verified on each resulting accepted physical family.
