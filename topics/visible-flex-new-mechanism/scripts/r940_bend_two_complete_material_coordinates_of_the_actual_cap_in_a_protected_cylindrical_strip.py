@@ -18,8 +18,10 @@ def coordinates(first,azimuth,rho,height):
     side=-multiply(transverse,transverse)/(.55*rho*rho);side[:,0]+=.81/.55
     vertical=first[:,:,2].copy()
     high=vertical.copy();high[:,0]-=height+.002;high/=2*height
-    weight=multiply(switch(side),switch(high))
-    return multiply(weight,vertical),-multiply(weight,first@e),e,ep
+    whole=switch(high);weight=multiply(switch(side),whole)
+    # Vertical motion uses each point's own true mirror chord over the entire cap.
+    # Only its second, horizontal coordinate needs the protected waist section.
+    return multiply(whole,vertical),-multiply(weight,first@e),e,ep
 
 
 NODES,WEIGHTS=leggauss(16)
