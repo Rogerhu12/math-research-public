@@ -1373,8 +1373,8 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         def continue_initial(data):
             if sigma or not data.get('completed') or not data.get('peak'):return
             gain=data.get('attained_gain',0.);index=data['gains'].index(gain)
-            g,k,d,c=data['peak'][index]
-            if g>1.e-6 or k>1. or d>1. or c>0.:
+            val=data['peak'][index]
+            if val is None or val[0]>1.e-6 or val[1]>1. or val[2]>1. or val[3]>0.:
                 fit_registered_patches(body,pole,.25,data)
         if prior and prior.get('completed'):
             write(prior);continue_initial(prior);return
