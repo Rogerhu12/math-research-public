@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f4cd5799647d6525d6b91f6f6995f98ed14bd6dc
+最近读过的提交：859e7c43ec9e1e9502b1a34d556ff20a2434fb2f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -36,3 +36,7 @@
 ### R2123：The exact elliptic Weil–Châtelet kernel of each twisted theta cover
 
 对任一深度及扭曲，普通定向覆盖或惯性全覆盖的函数域在椭圆 Weil–Châtelet 群的 p 主部上杀掉的恰为原定向类的 CM 倍数。推广到任意亏格二底曲线与同一算术 deck 模的一切无分歧盖，每条至多主化一个方向；消去高层危险子群所需的最少条数恰为原通常主部的可除余秩。[完整证明](results/R2123-the-exact-elliptic-weil-chatelet-kernel-of-each-twisted-theta-cover.md)。
+
+### R2124：The whole ordinary derivative on any single good disk of the fixed elliptic curve
+
+固定椭圆曲线上任一好盘以无损精度读原普通一导。一般盘心的平移系数模 p^j 在整个曲线上延拓为常数，固定代数参数给原函数各项的精确分母。原 Brandt 表的三次旋转使实际输入落入有理直线上的固定三奇点一阶微分算子。[完整证明](results/R2124-the-whole-ordinary-derivative-on-any-single-good-disk-of-the-fixed-elliptic-curve.md)。
