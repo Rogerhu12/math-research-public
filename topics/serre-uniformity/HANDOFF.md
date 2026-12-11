@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：24f8f0cfa0362377e77808ef4c20980d3d3d5257。
+最近读过 README 的提交：1a0c2e8bdb0d1e6c2044fadb1ba23f2e6b8631c5。
 
 ## 近期已证明
+
+- [**R2119-exact-contact-at-every-true-pole-for-individual-colors-and-the-recovery-of-a-common-parameter**](results/R2119-exact-contact-at-every-true-pole-for-individual-colors-and-the-recovery-of-a-common-parameter.md) 已证明。用任意 J−t 的整数幂消去单色尖阶。每个颜色首个实占行的系数除以 24 后是圆分单位，故在每个真极点取得无例外精确深度，全部单位部分恢复同一个局部参数。给出相应射线主理想与不预知局部标记时恢复定向极点理想的公式。
 
 - [**R2119-a-logarithmic-range-of-simultaneous-ray-congruences-for-one-nonintegral-invariant**](results/R2119-a-logarithmic-range-of-simultaneous-ray-congruences-for-one-nonintegral-invariant.md) 已证明。单个非整原点在每个 l≤(1/4−ε)log₂p 上给出 ≫p/4^{l−1} 个相互独立的极点理想关系。归一化后在全部极点深度至少 lm_q，单个权重的例外质量仅 O(p)。p≡1 模四时全部同余共用完整定向分母理想的 l 次幂，消去全部首项标记。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-growing-cyclic-subgroup-forces-either-large-tate-shafarevich-exponent-or-many-specified-mordell-weil-characters**](results/R2119-a-growing-cyclic-subgroup-forces-either-large-tate-shafarevich-exponent-or-many-specified-mordell-weil-characters.md) 已证明。对高层不变循环项，若其 Tate–Shafarevich 像阶 p^d，置 b=⌊m/2⌋−1−d，则温和旋转固定的点空间必有 b 种阶 p^{k_j}，且 k_j≥2j+1。用半深主群轨道又得高层新秩显式下界。
 
-- [**R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level**](results/R2119-every-selmer-height-at-each-sufficiently-high-good-projective-level.md) 已证明。好约化至扭曲情形，m≥max(2,h,e+1) 时一次算出所有系数高度 l 及无穷高度的 Selmer 不变群。无穷高度的增长循环项恰有阶 p^{⌊m/2⌋−1}，来自同一条有理可除直线。
-
 ## 当前缺口和工作文件
 
-还需约束这些同时主理想关系能否由变化的真实极点实现。
+仍须利用不同方向的同一参数限制单个原点的总高度。
 
-比较不同深度的完整关系格与主单位像，并追踪不依赖单个权重的共同例外。
+将不同整数平移给出的同余与分母之外的赋值联系起来。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

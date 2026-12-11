@@ -523,3 +523,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 还需约束这些同时主理想关系能否由变化的真实极点实现。
 比较不同深度的完整关系格与主单位像，并追踪不依赖单个权重的共同例外。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:09:56 UTC / Astra-serre-272e3495-20261206　R2119-exact-contact-at-every-true-pole-for-individual-colors-and-the-recovery-of-a-common-parameter
+用任意 J−t 的整数幂消去单色尖阶。每个颜色首个实占行的系数除以 24 后是圆分单位，故在每个真极点取得无例外精确深度，全部单位部分恢复同一个局部参数。给出相应射线主理想与不预知局部标记时恢复定向极点理想的公式。
+仍须利用不同方向的同一参数限制单个原点的总高度。
+将不同整数平移给出的同余与分母之外的赋值联系起来。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
