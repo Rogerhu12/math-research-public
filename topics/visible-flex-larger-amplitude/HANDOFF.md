@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 01ed2db2e3c967df17177d413b5cb7c0921ceeb1
+Latest README comparison: 69e7d6471a76742c20b908147f5e4fb4040d8bc7
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -43,3 +43,5 @@ Latest README comparison: 01ed2db2e3c967df17177d413b5cb7c0921ceeb1
 [R1830](results/R1830-rank-one-polar-second-forms-and-four-whole-movie-tests.md) proves a positive-amplitude rank-one polar construction with strong spatial C2 continuity in time and a uniform vanishing tail metric discrepancy. Four complete new whole-movie budgets test polar coefficients .03/.08/.20/.45. Their actual initial-metric, curvature and support gaps remain explicit.
 
 [R1795](results/R1795-saddle-port-annuli-on-the-four-turn-belt-and-a-wider-exact-disk-collar.md) extends the small saddle disks to radius 1/3 with disjoint unit normal products and records four complete fitted shoulders whose interior metric and curvature fail.
+
+[R1796](results/R1796-thick-isometric-endpoints-with-distinct-enclosed-volumes.md) gives a quantitative nine-parameter neighborhood of thick marked isometric endpoint pairs and distinguishes their embedded images by an explicit volume integral.
