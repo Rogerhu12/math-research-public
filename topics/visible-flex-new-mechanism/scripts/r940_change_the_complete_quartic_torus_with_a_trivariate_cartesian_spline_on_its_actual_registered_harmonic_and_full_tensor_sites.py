@@ -23,7 +23,7 @@ def read(p):
     if not r['finished'] or (r['parent'],r['source_zip'],r['old_jet'])!=(sid,sha,selected) or r['choice'] is not None:raise ArithmeticError('different attained harmonic-transfer result')
     with np.load(p/prior.PAR,allow_pickle=False) as z:
         if z['source']!=sid or z['old_jet']!=selected or z['material_den']!=mat.DEN:raise ArithmeticError('wrong positive harmonic charts')
-        mc=z['material_fields'];ct=z['clock'];shape=tuple(z['material_shape']);labels=z['labels']
+        mc=z['material_fields'];ct=z['clock'];shape=tuple(int(v) for v in z['material_shape']);labels=z['labels']
     ok=[i for i,x in enumerate(mc) if np.any(x) and min(r['material_jacobian'][i])>0 and r['proof'][i] and r['proof'][i]['valid']]
     j=min(ok,key=lambda i:max(r['maxima'][i][:2]),default=0)
     return values,kn,bank,c,selected,ep,ct,mc[j],shape,labels,j,r
@@ -43,7 +43,9 @@ def run():
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     values,kn,bank,coeff,selected,ep,ct,clks,shape,labels,chart_id,earlier=read(p)
     T,C,controls,fam,clock,W,M,ci,mk0,_,_,_=values
-    mk=mat.FixedMarks(labels,shape);names=[('historical',False,.00024),('induced',False,.00024),('induced',True,.00016)]
+    mk=mat.FixedMarks(labels,shape);jac=mk.certify(clks)
+    if min(jac)<=0 or not np.allclose(jac,earlier['material_jacobian'][chart_id],rtol=0.,atol=1e-12):raise ArithmeticError('retained chart positivity mismatch')
+    names=[('historical',False,.00024),('induced',False,.00024),('induced',True,.00016)]
     if not np.any(clks):names=names[:2]
     sh=(37,43);q=np.vstack((grid(33,37,.197).reshape(-1,2),grid(27,31,.783).reshape(-1,2),mk.q))
     knots=np.unique(np.r_[T,kn,ct]);reference=None;start=None;penalty=volume.penalties();fields=[[] for _ in names];fits=[[] for _ in names]
@@ -71,11 +73,12 @@ def run():
     cert=[volume.bound(x,ep) for x in cp]
     valid=[i for i,c in enumerate(cert) if c is not None and c['valid']];rad=np.nextafter(ep['D_upper']/10,np.inf)
     if 0 not in valid or np.any(fields[:,0]):raise ArithmeticError('initial world or signed amplitude changed without a record')
-    jac=mk.certify(clks);S=dict(finished=False,parent=ID,zip=ZIP,jet_parent=selected,harmonic_case=chart_id,shape=volume.N,
+    np.savez_compressed(o/PAR,fields=fields,knots=knots,den=volume.DEN,clock=ct,material=clks,harmonic_case=chart_id,old=selected,source=ID)
+    S=dict(finished=False,parent=ID,zip=ZIP,jet_parent=selected,harmonic_case=chart_id,shape=volume.N,
         clock_positive=jac,original_harmonic_programs=earlier['programs'],original_harmonic_peaks=[r[:2] for r in earlier['maxima']],
         fit=names,statistics=np.max(fits,axis=1).tolist(),choices=choices,proof=cert,selected=[None,None])
     save=lambda:(o/OUT).write_text(json.dumps(S))
-    save();np.savez_compressed(o/PAR,fields=fields,knots=knots,den=volume.DEN,clock=ct,material=clks,harmonic_case=chart_id,old=selected,source=ID)
+    save()
     dims=(53,59);qv=np.vstack((grid(65,71,.415).reshape(-1,2),q,grid(31,37,.517).reshape(-1,2)))
     angle=2*np.pi*(np.arange(9)+.133)/9;circle=np.column_stack((np.cos(angle),np.sin(angle)))
     qv=np.vstack((qv,*((p+mk.h*w*circle)%1 for p in mk.q for w in (.22,.45,.68,.91))))
