@@ -461,3 +461,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1772. A weighted tangent median closes fully asymmetric material latitudes with the exact angular metric and exposes flattening of the free numerical waist.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1771. The balanced affine sphere was tested with fully released waist curvature functions, rotation holonomy and the marked chord. Four independent reconstructions reached the outer latitude and all exceeded the metric tolerance.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1810. Refined all three coordinates on both tilted inputs and retained true second derivatives at the cut.

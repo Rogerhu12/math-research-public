@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: b8d24c05fcf3cd040c1385b15209216c2e7eb573
+Latest README comparison: f555b3d408cb4a1c7b311139ebdfb6c2c96a2a03
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c9f249d7af4b5cdd2e26f0c5fb1b0ff10b18ce3f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -37,3 +37,5 @@ Latest README comparison: b8d24c05fcf3cd040c1385b15209216c2e7eb573
 [R1772](results/R1772-closing-arbitrary-latitudes-on-the-actual-sphere-by-their-tangent-median.md) preserves the true angular metric on unrestricted closed space curves, gives a macroscopic endpoint path with a nonplanar equator and tests all signed material latitudes together.
 
 [R1771](results/R1771-free-waist-frame-holonomy-on-the-balanced-physical-band.md) reconstructs centrally symmetric material waists under three frame and one chord constraints on the balanced affine sphere. Four free-waist Gauss–Codazzi transfers reached the outer rim, with reconstructed whole-band Gram errors from .391395 to 3.10766.
+
+[R1810](results/R1810-actual-position-fits-of-the-rotating-polar-disks.md) fits all three Cartesian coordinates on the actual tilted polar disks. Case 1 reaches a maximum sampled entry of 1.01524 ppm or less over nine frames, with large curvature excursions. Complete physical two-jets at the common cut are available. Solve both sides together with the true poles, then check full time, tube and refinement.
