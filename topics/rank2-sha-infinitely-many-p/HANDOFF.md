@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d4887519063cc67b0dae0870c80c3b80ce91c4ec
+最近读过的提交：de7e315071fe497486c1da62a599fec4cbc74772
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[原 Hankel 换列的固定 beta 积分](notes/2026-12-11-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)及[真实标记的 Lamé 残数](notes/2026-12-11-the-actual-marked-residues-on-the-commutator-elliptic-curve-and-their-return-at-the-ordinary-critical-points-of-a-fixed-lame-equation.md)保留完整原列、椭圆端点及除 $p$ 分子。分母方程固定，原随 $p$ 变化的完整分子仍须非零。
 
 ## 新增数学结论
-
-### R1976补证：The actual marked residues and the fixed Lamé denominator
-
-保留全部原marked y并逐点识别为真实模形式微分的残数。固定Lamé方程给K_b=1/γ²，将完整读数返回到ordinary临界点，原随p变化的harmonic分子保持不变。[完整证明](results/R1976-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)。
 
 ### R1977：A nonzero motivic cubic unit and the two global Robert classes on the same pair of curves
 
@@ -35,3 +31,7 @@
 ### R1980：A degree-three Hecke correspondence and a simple-pole return for the original supersingular Hankel functional
 
 在三同源边上极化真实标记分母，得到只用原调和分子数值的完整普通简单极公式。原测试于所有 Cartier 核上消失时，对应 Serre 类落入 Frobenius 像。[完整证明](results/R1980-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md)。
+
+### R1981：The powers of one motivic unit on the two marked Robert coverings
+
+在原两条 Robert 的标记覆盖上计算庞加莱线丛真正的 Brauer 下降障碍，用同一个 Rankin–Eisenstein 单位给出所有幂的精确指数。确定固定域、低层及两原曲线的 Picard 零分量修正对该阶的影响。[完整证明](results/R1981-the-powers-of-one-motivic-unit-on-the-two-marked-robert-coverings.md)。

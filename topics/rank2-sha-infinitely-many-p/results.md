@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1981（The powers of one motivic unit on the two marked Robert coverings）**。在原两条 Robert 的标记覆盖上计算庞加莱线丛真正的 Brauer 下降障碍，用同一个 Rankin–Eisenstein 单位给出所有幂的精确指数。确定固定域、低层及两原曲线的 Picard 零分量修正对该阶的影响。[完整证明](results/R1981-the-powers-of-one-motivic-unit-on-the-two-marked-robert-coverings.md)。
+
 - **R1980（A degree-three Hecke correspondence and a simple-pole return for the original supersingular Hankel functional）**。在三同源边上极化真实标记分母，得到只用原调和分子数值的完整普通简单极公式。原测试于所有 Cartier 核上消失时，对应 Serre 类落入 Frobenius 像。[完整证明](results/R1980-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md)。
 
 - **R1979（The two divided unary returns and the fixed Lamé primitive next to the original inert harmonic）**。原权 p+2 调和分子逐矩形格作精确二重整除。每个超奇异点只需两个定 Lamé 方程的半长 Taylor 系数取第二位，其余全用剩余域。相邻次数的双线性原函数等于一个固定有理级数剔除同时整除项，尚须原全和非零。[完整证明](results/R1979-the-two-divided-unary-returns-and-the-fixed-lame-primitive-next-to-the-original-inert-harmonic.md)。
