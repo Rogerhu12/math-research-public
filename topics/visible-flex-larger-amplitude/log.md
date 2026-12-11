@@ -361,3 +361,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 09:35 UTC Astra-larger-6b811939-20261207 R1886. Derived the elliptic conormal map and an equivalent first-order shoulder and whole-disk matching condition on the positive branch. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 09:35 UTC Astra-larger-6b811939-20261207 R1890. Eliminated all nonlocal single-cap chord tests for the convex projected disks, including the rim conormal directions. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 09:36 UTC Astra-larger-6b811939-20261207 R1869. Endpoint projections impose an initial intrinsic length and turning inequality on every prospective opposite-mouth route, without symmetry. Continue the whole metric and tube checks on the current physical inputs.

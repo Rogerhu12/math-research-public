@@ -129,3 +129,5 @@
 - [R1886](results/R1886-one-scalar-conormal-condition-for-a-complete-elliptic-cap-and-its-shoulder.md) reduces full position, frame and two-jet matching to one scalar conormal condition on an open neighborhood of the complete graph caps. It gives the positive symmetric derivative in flux form and the corresponding first-order exact-metric shoulder system.
 
 - [R1890](results/R1890-the-actual-graph-cap-reach-is-its-minimum-principal-radius.md) proves that the whole developed R1878 cap, with the rim included, has reach exactly the reciprocal of its maximum absolute principal curvature. An intrinsic curvature-Hessian inequality can localize that maximum.
+
+- [R1869](results/R1869-the-cost-of-an-initial-path-with-small-intrinsic-turning-between-opposite-four-turn-mouths.md) gives a necessary length and intrinsic turning inequality for any initial path between the two opposite hard mouths, including arbitrary endpoint directions. The fixed tangents contribute a full two pi times the required reach, with no initial or terminal symmetry needed.

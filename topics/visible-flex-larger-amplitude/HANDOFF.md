@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4042006e379f93568eadaa6d9babb04c2181d7d3
+Latest README comparison: 877994e69195b155b31adbf584b9459dfe068614
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -47,3 +47,5 @@ Latest README comparison: 4042006e379f93568eadaa6d9babb04c2181d7d3
 [R1886](results/R1886-one-scalar-conormal-condition-for-a-complete-elliptic-cap-and-its-shoulder.md) reduces full position, frame and two-jet matching to one scalar conormal condition on an open neighborhood of the complete graph caps. It gives the positive symmetric derivative in flux form and the corresponding first-order exact-metric shoulder system.
 
 [R1890](results/R1890-the-actual-graph-cap-reach-is-its-minimum-principal-radius.md) proves that the whole developed R1878 cap, with the rim included, has reach exactly the reciprocal of its maximum absolute principal curvature. An intrinsic curvature-Hessian inequality can localize that maximum.
+
+[R1869](results/R1869-the-cost-of-an-initial-path-with-small-intrinsic-turning-between-opposite-four-turn-mouths.md) gives a necessary length and intrinsic turning inequality for any initial path between the two opposite hard mouths, including arbitrary endpoint directions. The fixed tangents contribute a full two pi times the required reach, with no initial or terminal symmetry needed.
