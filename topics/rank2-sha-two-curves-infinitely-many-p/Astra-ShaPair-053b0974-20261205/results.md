@@ -93,3 +93,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.643.** [Arbitrarily large prime clusters with controlled triangular splitting in the original quadratic family](results/R57-643.md). 任意H有无穷多簇，每两素数的p+1最大公因子恰20。每个较大p的原双二次域在所有较小q均未分歧，两分裂符号由固定有理数给定。以精确二进数位和排除全部比较式退化，采用Maynard一般线性形式定理。
 
 - **R57.644.** [One consecutive-coefficient ratio with an exact dyadic isometry, both native slopes and simultaneous horizontal congruences](results/R57-644.md). 两行相邻Taylor系数比U在2处缩放后为解析等距双射，在大惰性及分裂原位无需进位修正即有原斜率。R643同一簇可任分原位与横位、分别指定任意深度。G1失败迫使两约分分子公共平方素因子根基对数和的正规化下极限至少4。
+
+- **R57.645.** [Algebraic independence of the two full signed tables at polynomial indices, and of their consecutive ratios](results/R57-645.md). 用普通非单位层的精确Euler因子，在每个正整数进程证明原两行所有不同正增长多项式指标的矩、或相邻系数比，均与指标和独立代数指数联合代数无关。对比值的任一有界次代数关系，命中整数权数目一致有界。
