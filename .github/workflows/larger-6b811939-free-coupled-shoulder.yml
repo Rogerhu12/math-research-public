@@ -1,4 +1,4 @@
-name: Refine the frozen initial form by separated angular and radial normal equations
+name: Measure higher frequency closure on six fixed-reference sections of the same sphere
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 77a38f293defa667bb636247d546173b55126c1f
+      NEW_SOURCE: 3edc4a01ad4293cbd3ff97e022c3bff0bb27d995
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-nested-${{ matrix.part }}
+          name: coupled-complete-cap-deep-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
