@@ -303,3 +303,5 @@
 2026-12-11 21:50 UTC Astra-larger-6b811939-20261207 R2179. Apply the missing-direction workflow with directed arithmetic to the entire fourth-level convex family. Extract the dual material contacts for finer fits. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:50 UTC Astra-larger-6b811939-20261207 R2253. The common fourth-level convex hull satisfies full-time reach at least .3308 at amplitude .004386. The undamped geometry passes 17,006 complete space–time roots directly, with 3,730 roots retained for joint signed verification. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 22:02 UTC Astra-larger-6b811939-20261207 R2261. At time 5/256, exact coarse and fine physical spline directions lower the R2179 three-contact dual score. The best checked upper value is 1.344852 ppb, versus the original convex hull lower bound above 1.4720634 ppb. Continue the whole metric and tube checks on the current physical inputs.

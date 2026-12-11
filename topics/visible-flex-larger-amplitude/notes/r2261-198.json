@@ -1,0 +1,20 @@
+{
+  "source": {
+    "revision": "0e73548f5b84ad27852cb30aba9c541c0dce5ec3",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "contactbase.py",
+        "terminator": "LOCKED_CONTACT",
+        "bytes": 4551,
+        "sha256": "17f5c0c3a2fdf6a9a53c1a90665163c333bdfae6d7a2fa75332e2ae143587ead"
+      },
+      {
+        "name": "price.py",
+        "terminator": "EXACT_SPLINE_PRICE",
+        "bytes": 7390,
+        "sha256": "cc53bce7490bff9425730ba55b2c7f76a44856937a211c9b1ad4b3b6e905ff16"
+      }
+    ]
+  }
+}

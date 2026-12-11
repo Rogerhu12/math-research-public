@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 63742915040e9cee0931d8ce7d9f29973041ed98
+Latest README comparison: 26e36c191f90b3cdd528ce04bda49e572bc20b3b
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/92791a0b1ea8095782957bef63c79ff94ae602dc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. Enclose this selected movie and solve at higher spatial and temporal resolutions to the actual solver tolerance. Use scripts/r2142, scripts/r2146, scripts/r2150 and R2167. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -35,3 +35,5 @@ Latest README comparison: 63742915040e9cee0931d8ce7d9f29973041ed98
 [R2179](results/R2179-three-certified-material-contacts-bound-every-convex-fourth-level-correction-from-below.md) At $t=5/256$ any convex mixing of the three R2146 fields and zero has true relative error above $1.4720634\cdot10^{-9}$. Additional independent position directions or a different family are needed.
 
 [R2253](results/R2253-rootwise-curvature-transfer-to-the-full-fourth-level-convex-family.md) controls every fourth-level convex selection at full amplitude on 17,006 space–time roots and at common amplitude .004386 over the whole fixed sphere.
+
+[R2261](results/R2261-independent-spline-position-fields-lower-the-fourth-level-three-contact-price.md) certifies physical spline directions below the old fourth-level three-contact price, reaching 1.344852 parts per billion against the original bound above 1.4720634.
