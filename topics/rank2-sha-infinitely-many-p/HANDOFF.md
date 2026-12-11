@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b6876cd068c2e42dfdc1e0d551631aabbba45bca
+最近读过的提交：4c87345b0fab6892a11723ccaa0b43ad90174570
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2036：One orientation for all inert primes by interpolating in two different wild towers
-
-将原始 $225$ 与 $25$ 的同一 degree-360 角读数，在已保留另一野素角色后用有理 Weyl 平移重新插值。两座野塔按相反次序取同一非零混合角色，去掉逐素符号。由此 $\Theta_p=2\lambda\bar\xi\,k\,G_p^\iota$，且全部保留惯素数有同一 $k\in\mathbf Q^\times$ 使 $c(p)=k\,s_{\rm nat}(p)$，不假定底层已非零。[完整证明](results/R2036-one-orientation-for-all-inert-primes-by-interpolating-in-two-different-wild-towers.md)。
 
 ### R2037：The Kronecker diagonal and all negative integer terms of the original Gram
 
@@ -56,3 +52,7 @@
 ### R2045：A single Poincaré fiber at every split auxiliary including partially anomalous places
 
 对所有 $m=p^h\mid s-1$ 的分裂辅助，定义 $L(X,Y)$ 使 $\operatorname{coeff}_\lambda(\beta L)$ 为 $((\alpha-1)\beta X,Y)$ 处固定 Poincaré 紧提升的剩余对数，$\alpha$ 为所选 CM Frobenius。$N=L(P_1,P_2)-L(P_2,P_1)$ 统一原非异常点配对与异常行列式。逐惯性代表核混合 Shapiro 类和 Kummer 提升在局部不唯一时的原相对位置，得 $D_sW_{B,s}=\bar\xi c(p)(\bar\delta-\delta\bar\alpha)NQ$，无异常排除。若固定惯标记非平凡，单射线式以完整 $M'$ 清分母成立。[完整证明](results/R2045-a-single-poincare-fiber-at-every-split-auxiliary-including-partially-anomalous-places.md)。
+
+### R2046：A single linear elliptic ray test with no auxiliary exclusion at either CM type
+
+若 $c(p)=0\bmod p^h$，则所有 $s\equiv1\bmod p^h$ 的分裂辅助上，原单射线对数和即使在完全异常处也为零模 $p^h$，中间异常至少模 $p^{\lceil h/3\rceil}$。加入更高阶分裂辅助 $t$，用高阶原始 $t$ 角色锁定混合点与 theta 的同号，再从两次 Shapiro 导数和紧 Poincaré 提升消掉残余 Euler 障碍。因而通常 $p$ 主部有限等价于固定的单射线立方除法序列在 $p$ 处分母无界，只需取所有分裂辅助，无须先筛异常与外标记。[完整证明](results/R2046-a-single-linear-elliptic-ray-test-with-no-auxiliary-exclusion-at-either-cm-type.md)。

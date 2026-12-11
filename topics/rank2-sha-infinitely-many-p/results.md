@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2046（A single linear elliptic ray test with no auxiliary exclusion at either CM type）**。若 $c(p)=0\bmod p^h$，则所有 $s\equiv1\bmod p^h$ 的分裂辅助上，原单射线对数和即使在完全异常处也为零模 $p^h$，中间异常至少模 $p^{\lceil h/3\rceil}$。加入更高阶分裂辅助 $t$，用高阶原始 $t$ 角色锁定混合点与 theta 的同号，再从两次 Shapiro 导数和紧 Poincaré 提升消掉残余 Euler 障碍。因而通常 $p$ 主部有限等价于固定的单射线立方除法序列在 $p$ 处分母无界，只需取所有分裂辅助，无须先筛异常与外标记。[完整证明](results/R2046-a-single-linear-elliptic-ray-test-with-no-auxiliary-exclusion-at-either-cm-type.md)。
+
 - **R2045（A single Poincaré fiber at every split auxiliary including partially anomalous places）**。对所有 $m=p^h\mid s-1$ 的分裂辅助，定义 $L(X,Y)$ 使 $\operatorname{coeff}_\lambda(\beta L)$ 为 $((\alpha-1)\beta X,Y)$ 处固定 Poincaré 紧提升的剩余对数，$\alpha$ 为所选 CM Frobenius。$N=L(P_1,P_2)-L(P_2,P_1)$ 统一原非异常点配对与异常行列式。逐惯性代表核混合 Shapiro 类和 Kummer 提升在局部不唯一时的原相对位置，得 $D_sW_{B,s}=\bar\xi c(p)(\bar\delta-\delta\bar\alpha)NQ$，无异常排除。若固定惯标记非平凡，单射线式以完整 $M'$ 清分母成立。[完整证明](results/R2045-a-single-poincare-fiber-at-every-split-auxiliary-including-partially-anomalous-places.md)。
 
 - **R2044（Transcendence of the original wild companion quotient over all group elements and the energy of its integral differences）**。对每个保留的惯研究素数，真实 Θ、算术标记 F₀ 和 V 各自超越于所有群元素生成的未完备群环分式域，且 1、ΘΘ†、V 在该域上线性独立。原 j 次规范反差分的真实中央值权二次矩发散，在固定分裂 Frobenius 方向有 E^(2j−1) 的一致下界。[完整证明](results/R2044-transcendence-of-the-original-wild-companion-quotient-over-all-group-elements-and-the-energy-of-its-integral-differences.md)。
