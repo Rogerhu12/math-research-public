@@ -38,9 +38,9 @@
 
 ## C exact jet extension
 
-[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 <2.065，末材宏超所需至少 .00252292，去标见证 >.30944491。六次真实改初面后第28层独网谱差 .618047、焦比 1.055264、普通足比 1.039766、柱足超额 .005318。首个有限柱袖工作网普通足比 1.358345，匹配真实出发轴速的肩部重接从同一28层读取。
+[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径 <2.065，末材宏余量 >.00252292，去标见证 >.30944491。第28层独网谱差 .618047、焦比 1.055264、普通足比 1.039766。匹配出发速度的柱袖和120个整纬刚体候选均留下更大的完整谱或焦峰。从第28层物理位置取真纬长与正角钟；跨项的角均值独定相速与空间转速的关系，去均后只余六个速度。
 
-[双坡Hu整帽位移定理](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md)：固定原手性初形、逐标不动的外段、两末帽保持 |z|≥.270；题管与1ppm迫全材位移 <.810≤.30D₀。原初15841点误差 <4.52e−8，31520整片全覆盖。该受限分支须改初形、外段或终帽半空间。25个非刚纬速实步在独网焦比1.086958，实际数组见[完整帽场](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)。
+[双坡Hu整帽位移定理](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md)：固定原手性初形、外段逐标不动、两末帽保持 |z|≥.270，题管与1ppm迫全材位移 <.810≤.30D₀。15841点位置误差 <4.52e−8，31520片全覆盖。若终帽互为赤道镜像，由管条件推出所需高度。精确等距路径上向上定号曲率质量不变；真初帽三网约 .15859，压到 .270 只需 .00565，质量检验未排独立两帽。
 
 ## D cap　Bour 环面的共同度量
 
