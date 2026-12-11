@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：fa9a9e451a56ecd8e71e8865c32aff25051bc53d。
+最近读过 README 的提交：2c77d2546b89601a9e75ef587c7565e1bc1d3ccf。
 
 ## 近期已证明
+
+- [**R2119-the-middle-character-with-all-denominator-corrections-including-negative-one-primes**](results/R2119-the-middle-character-with-all-denominator-corrections-including-negative-one-primes.md) 已证明。p≡3 mod 4 时，中间指标在任意分母的全部小检测素数上满足同一线性方程。每个深度未达二层的极点恰贡献一列，q≡±1 两种符号都有效。给出列满秩的精确密度。若 N 个不超过 √p 的检测素数中至少四分之一在实际二次域非惰性，且此类极点数 t 在 1 到 N/16，则全部 t 元组满足相对密度 ≤p^{−N/17} 的必要条件。
 
 - [**R2119-many-small-primes-detecting-one-and-the-same-middle-character**](results/R2119-many-small-primes-detecting-one-and-the-same-middle-character.md) 已证明。p≡3 mod 4 时，对于 1/4<α≤1/2，至少 p^{α−1/4−ε} 个 ℓ≤p^α 单独检出中间指标 r=(p+1)/2 的圆分单位类。对整点或该指标除子为零模 p 的原点，各自确定同一提升多项式的值。以虚二次域短理想积在类群中的唯一性控制检测失败的分裂素数，再用 Burgess 与 Siegel。阈值无效。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products**](results/R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products.md) 已证明。在原曲线算出全部非平凡偶特征的精确局部对数模 p。整点的每个正则方向由一个提升参数决定下降单位模 p 次幂的类。全部不正则方向给出同一参数的多项式方程，任意分母保留 r>(p+1)/2 及通过极点检验的低指标。整点和一般点的可能失效数分别 ≤v_p(h⁺) 和 2v_p(h⁺)，明确全部首项及退化范围。
 
-- [**R2119-exact-simultaneous-signs-in-the-pole-ray-groups-after-signed-descent**](results/R2119-exact-simultaneous-signs-in-the-pole-ray-groups-after-signed-descent.md) 已证明。在每个真极点的完整射线模数上，用半纤维求出二十四次根的相对符号，只有水平线上的向量贡献。分母共轭理想比生成子群的阶整除 2^r D_p/24^{s−1}，r 为显式二元矩阵的秩。二次符号相同的比还可再除 (p²−1)/24 并缩小矩阵。
-
 ## 当前缺口和工作文件
 
-须排除不同小素数同时给出同一值的实际原点，并去掉中间方向的除子条件。
+需排除稀少但可能实际出现的极点元组，并处理小素数几乎全惰性以及二层以下极点很多的情况。
 
-考察中间特征所见的二次域处全部小理想与实际分母修正的相互作用。
+证明能同时检测并在实际二次域分裂的小素数下界，兼顾变化判别式。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
