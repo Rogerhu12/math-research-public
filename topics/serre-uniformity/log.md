@@ -673,3 +673,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 单个理想类的阶限制尚需结合极点处的首项与实嵌入数据。
 从精确二十四次根提取新的同时局部约束。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 18:59:42 UTC / Astra-serre-272e3495-20261206　R2119-the-exact-common-field-of-two-omitted-directions-and-a-joint-mordell-weil-lattice-obstruction
+非循环原塔 m=b+r，删去横面两方向后的交域，有理范数像恰为无挠补的 p^{b−2+⌈r/2⌉} 倍。横面内一族模 p^s 互异的 N+1 条线若指定 Sha 像阶均 ≤p^D，固定点格之和的饱和商至少含 N 个阶 p^{⌊(r−s+1)/2⌋−D} 的独立因子，取指数为正时。
+仍要控制各域的 Sha 像及整格的共同饱和指数。
+研究来自交域的限制在全部关系中的占比。
+本次在本地部分克隆核对 README 并逐条推送。
