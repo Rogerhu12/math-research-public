@@ -210,3 +210,5 @@
 - A [旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
 
 - A 在 .github/workflows/ 增加 analytic-oval-compatible-polar-tensor-and-physical-family.yml，用于把旧极点的共同曲率改到可行值，以正则二阶张量修正与全时精确 Hessian 行列式承接真实 cubic 数组。
+
+- A 在 .github/workflows/ 增加 analytic-oval-exact-waist-area-jet-and-free-scalar-clocks.yml，用于从真实水平闭球末数组继续，显式加入 rho_t² 所决定的整角腰部三阶势，并给面积势三个独立时间控制。
