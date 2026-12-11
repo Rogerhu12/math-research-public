@@ -403,3 +403,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.570.** [Full-modulus trace tests on positive-density families suffice in both directions](results/R57-570.md). 在 l≡5 mod 8 且避开任意有限旧集的正密度族上，(l−1)/4 全部因子均适用两行同一个简单极点迹检验。每个大 q 的任给深度都有正密度取到半长界。G1 等价于任意旧集外的这类整模数不整除。
 
 - **R57.571.** [Gaussian integral coefficients of size at most a constant times the square root](results/R57-571.md). 除以 π 并清一个固定整数，所得循环数组逐项为高斯整数且一致 O(√l)，保持 q 群环的全部增广信息。短分裂族上两数组均有非零项，且每个非零项模有理整数 q 仍非零。
+
+- **R57.572.** [Fixed indices are exactly periodic in the Gaussian prime](results/R57-572.md). 对每个固定的 (1+i)³ 的非零倍数 a，数组在 a mod π 处的值只依赖 π mod 8dN(a)。两条曲线各有一个固定指标在同一条正密度级数上恒为固定非零高斯整数。另一个级数可以同时消掉任何指定有限个指标。

@@ -70,6 +70,10 @@ R563–565 两个分裂方向的整 theta 平方恒等式、无新增局部不�
 
 [全证](results/R57-571.md)。除以 π 并清一个固定整数，所得循环数组逐项为高斯整数且一致 O(√l)，保持 q 群环的全部增广信息。短分裂族上两数组均有非零项，且每个非零项模有理整数 q 仍非零。
 
+## R572 — 固定指标的高斯整数系数严格随素元同余类周期变化
+
+[全证](results/R57-572.md)。对每个固定的 (1+i)³ 的非零倍数 a，数组在 a mod π 处的值只依赖 π mod 8dN(a)。两条曲线各有一个固定指标在同一条正密度级数上恒为固定非零高斯整数。另一个级数可以同时消掉任何指定有限个指标。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -78,6 +82,6 @@ R563–565 两个分裂方向的整 theta 平方恒等式、无新增局部不�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：辨认固定指标随 π 的精确变化，并检查是否能从许多独立非零项推出第一矩的非零。
+下一步：检查能否用对 a 的同余周期和对 π 的乘法关系还原整条第一矩。
 
-最近读点：c3064cb7ada19baa7bff22a5abc3a22ef6e2691e
+最近读点：5be98d1ec486d551891f130b658195caee214d72
