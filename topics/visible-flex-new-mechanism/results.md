@@ -464,3 +464,5 @@
 - [同一整球全时严格三积分、两号材料大位移与初末异像](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#one-embedded-sphere-motion-preserves-all-three-curvature-and-area-integrals-throughout-its-entire-time-interval)。90372箱全正则、法管>.0000187775；十材标两签>2.46642398/3.40181814>.3D₀，去标差>.13399986。任务厚度与共同度量仍待完成。
 
 - R940 已证明 [加权内法偏移](results/R940-positive-weighted-support-of-the-inner-offset-gives-a-full-tube-even-with-saddle-poles.md) 主率受1/R控制且存在共同对称正定A使内偏移的NᵀA(X−b−RN)非负，则整管成立，允许极鞍。竖权可用一维精确窗。
+
+- [全管三轴实物的标记周期](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md) 新世界的切奇值比与原0/315真能量给同伦配准误差>.00500514；[真实法向二阶矩](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md) 收紧等面积仿射物的焦半径。
