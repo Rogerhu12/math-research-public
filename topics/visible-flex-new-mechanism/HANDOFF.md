@@ -8,9 +8,9 @@
 
 ## A root　半转回带与单盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/ba30fd89e760628a55722335ea8d96f92409f4fa/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/154eba1ec42400262e5bf19b64db37e3130a098f/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
 
-[有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
+[非平口整盘](notes/2026-12-11-coupling-the-helicoidal-front-and-the-opposite-centers-to-the-full-rolling-disk.md) 五相初弦9.2195，独网谱.87922、焦1.4106、另四相谱.71583；固定中心外罩连环材也装不进，改直接优化直径。
 
 ## B global：卷盘、真实平口与自由补域
 
