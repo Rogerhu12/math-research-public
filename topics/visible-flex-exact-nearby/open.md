@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[单一正规非旋北盘跨过实际最大纬圈](results/R634-one-complete-nonrotational-isometric-northern-disk-through-maximum-circumference.md)支撑所用抬高还须满足原经长窗。
+
 [跨越北最大周长圈的非圆平面赤道真环](results/R634-a-noncircular-exact-equatorial-annulus-across-the-northern-maximum-circumference.md)非圆平面赤道与原极点之间尚有间隙。
 
 [南 .435 整盘与北最大周长圈之前的非旋整盘](results/R634-a-southern-isometric-disk-of-radius-435-and-northern-disks-before-maximum-circumference.md)高抬支撑没有支付经长和实接。
