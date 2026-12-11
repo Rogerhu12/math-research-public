@@ -45,11 +45,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16493610570/zip" > parent.zip
-          echo 'c5d5ebe9601a02e6e796e68f284275f798b87e62a394cc7bba30bf507a95eb94  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16494253824/zip" > parent.zip
+          echo '2629372eba0f5f2f8ce022b98a8291af57ad80ca1afe3c0a7d9fb9b1662bf5f6  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'cartesian-global-fields.npz' > 'annulus/cartesian-global-fields.npz'
-          echo 'eda9d1b602513a4863c6c3f1cc6b01da2816c76795f504b5c4e98356154bd33c  annulus/cartesian-global-fields.npz' | sha256sum -c -
+          unzip -p parent.zip 'cartesian-panel-fields.npz' > 'annulus/cartesian-panel-fields.npz'
+          echo '9724b97a0b804346e565375792d8da97e9fbc975a27d30744c10a68122f656af  annulus/cartesian-panel-fields.npz' | sha256sum -c -
       - name: Physical knot panels and Fourier refinement on the attained cap
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_integrate_the_actual_cartesian_curvature_on_each_spline_panel.py' 'topics/visible-flex-new-mechanism/computations/20261211-physical-knot-panel-area-and-mean-curvature-refinement.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
