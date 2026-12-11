@@ -1,34 +1,13 @@
 {
   "session": "Astra-rank2-Sha-405cb21f-20261207",
-  "entries": [],
-  "literal_repairs": [
+  "entries": [
     {
-      "paths": [
-        "notes/2026-12-11-the-sharp-global-test-lattice-and-the-linear-threshold-for-successive-denominator-jumps.md"
-      ],
-      "changes": [
-        {
-          "before": "One of the lattices allows the best polynomial approximation to the logarithm at every ordinary prime simultaneously.",
-          "after": "The [earlier second-difference lattice](2026-12-10-the-exact-second-difference-lattice-and-its-factorial-index-for-the-original-ordinary-jets.md) already computes the local cyclic lengths and their sum. Here the Mahler proof of the local result serves to descend the optimal tests to one nested rational basis, determine its actual simultaneous evaluation denominators, and obtain the adjacent-jump threshold.",
-          "count": 1
-        }
-      ],
-      "summary": "R2167 补明先前局部二阶差分格与本次有理下降及相邻跳跃定理的分界。",
-      "message": "Credit the prior local lattice in the simultaneous denominator proof"
-    },
-    {
-      "paths": [
-        "results/R2167-the-sharp-global-test-lattice-and-the-linear-threshold-for-successive-denominator-jumps.md"
-      ],
-      "changes": [
-        {
-          "before": "One of the lattices allows the best polynomial approximation to the logarithm at every ordinary prime simultaneously.",
-          "after": "The [earlier second-difference lattice](../notes/2026-12-10-the-exact-second-difference-lattice-and-its-factorial-index-for-the-original-ordinary-jets.md) already computes the local cyclic lengths and their sum. Here the Mahler proof of the local result serves to descend the optimal tests to one nested rational basis, determine its actual simultaneous evaluation denominators, and obtain the adjacent-jump threshold.",
-          "count": 1
-        }
-      ],
-      "summary": "R2167 补明先前局部二阶差分格与本次有理下降及相邻跳跃定理的分界。",
-      "message": "Credit the prior local lattice in the simultaneous denominator proof"
+      "number": 2170,
+      "source": "notes/2026-12-11-the-whole-original-residual-tate-shafarevich-group-in-one-degree-square-reflection-field-with-the-smallest-possible-rank-gain.md",
+      "result": "results/R2170-the-whole-original-residual-tate-shafarevich-group-in-one-degree-square-reflection-field-with-the-smallest-possible-rank-gain.md",
+      "title": "The whole original residual Tate–Shafarevich group in one degree-square reflection field with the smallest possible rank gain",
+      "summary": "E225 每充分大分裂 p 和指定原 Sha[p] 偶维 s 子空间（含全群）在一个 p² 次反射域内恰为完整 WC 限制核。s 条孤立方向各一份真点，其余零。对任意容许的非交换 p 群扩张也有 $(p-1)\\log_p|\\mathrm{cap}|\\le\\operatorname{rank} E(B)-2$，构造达到等号。"
     }
-  ]
+  ],
+  "read_results": []
 }
