@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0923c7c8b08f01ff6fec48a69dfabc5cf82c9ea2
+最近读过的提交：6388d714f650aa66a84fba817c1933bcd3324208
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1939：The unique finite dual ray lift and the two study-prime points of every original secondary reading
-
-固定两秩零扭曲的通常 Selmer 消失给每个原严格类唯一的全局 finite 对偶射线升，原二阶杯由研究素处两个真实有限点的椭圆对数准确读取。该升无歧义降至次数 b 的反射固定域，且保留原类整阶；研究素惯时唯一一次位无指标损失。[完整证明](results/R1939-the-unique-finite-dual-ray-lift-and-the-two-study-prime-points-of-every-original-secondary-reading.md)。
-
 ### R1940：Simultaneous full-depth point rows and every even reference moment on one prime sequence
 
 任意有限组惯性研究素数可共用同一无穷惯辅序列，在各素数各步骤指定精确深度及两个有理点的完整 Kummer 行，并使每个偶子集的原参考矩同时可逆。一对辅素在任意给定共同模数上精确读出全部通常主部阶的截断赋值。[完整证明](results/R1940-simultaneous-full-depth-point-rows-and-every-even-reference-moment-on-one-prime-sequence.md)。
@@ -34,3 +30,7 @@
 ### R1942：A power saving for complete small subgroup traces and large minors after the primary projection
 
 对几乎全部分裂辅助素数，在原完整相关列上同时对每个大小不超过 X^(1/3−ε) 的子群真正求和，仍得到均匀谱隙与幂次增长的满秩子式。若 q>X^(2/3+ε) 整除 ℓ−1，该计算已在整个 q 主部商中给出幂次秩下界和原 Fourier 值的赋值上界；全二阶增广是否非零仍未解决。[完整证明](results/R1942-a-power-saving-for-complete-small-subgroup-traces-and-large-minors-after-the-primary-projection.md)。
+
+### R1943：The exact center derivation on each supersingular disc at the auxiliary prime
+
+在辅助 q 的每个超奇异正式盘上，角 Kummer 变形恰是中心 A 的基变换 a↦a−∂a⊗[(q+1)/p]Y(x^(q))。给出不除 p 的除点归一化证明。系数非零时它在 A 上、乃至每个局部残余表示上均非平凡，却在遗忘 A 后由 −∂ 显式分裂。说明普通 k 值三重积 AJ 不能替代原 A 值算术迹。[完整证明](results/R1943-the-exact-center-derivation-on-each-supersingular-disc-at-the-auxiliary-prime.md)。

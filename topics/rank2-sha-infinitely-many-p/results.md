@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1943（The exact center derivation on each supersingular disc at the auxiliary prime）**。在辅助 q 的每个超奇异正式盘上，角 Kummer 变形恰是中心 A 的基变换 a↦a−∂a⊗[(q+1)/p]Y(x^(q))。给出不除 p 的除点归一化证明。系数非零时它在 A 上、乃至每个局部残余表示上均非平凡，却在遗忘 A 后由 −∂ 显式分裂。说明普通 k 值三重积 AJ 不能替代原 A 值算术迹。[完整证明](results/R1943-the-exact-center-derivation-on-each-supersingular-disc-at-the-auxiliary-prime.md)。
+
 - **R1942（A power saving for complete small subgroup traces and large minors after the primary projection）**。对几乎全部分裂辅助素数，在原完整相关列上同时对每个大小不超过 X^(1/3−ε) 的子群真正求和，仍得到均匀谱隙与幂次增长的满秩子式。若 q>X^(2/3+ε) 整除 ℓ−1，该计算已在整个 q 主部商中给出幂次秩下界和原 Fourier 值的赋值上界；全二阶增广是否非零仍未解决。[完整证明](results/R1942-a-power-saving-for-complete-small-subgroup-traces-and-large-minors-after-the-primary-projection.md)。
 
 - **R1941（Degree-p dihedral hyperplanes on the original torsor and the Mordell–Weil test for the finite dual lift）**。原周期 p 覆盖在指定次数 p 的二面体反射域有准确线系的单轨超平面，当且仅当有限对偶射线升的固定仿射直线交该域的 Mordell–Weil 像。圆分格的两个相反共轭特征分别控制原严格类与局部换标方向的点贡献，给该域通常 Sha[p] 的维数下界。[完整证明](results/R1941-degree-p-dihedral-hyperplanes-on-the-native-torsor-and-the-mordell-weil-test-for-the-finite-dual-lift.md)。
