@@ -143,3 +143,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.668.** [Finite Gaussian alphabets through all inert depths and two bounded signed measures](results/R57-668.md). 同一对原始截面在每个pⁿ层给跨p、n的有限高斯表。最后一位求和精确降一层，除去偶号分圆因子得到有界整级数。深度n算出其一次系数模pⁿ。每个本原变换是两圆乘积，约去共同圆后为等范数倍率的平移和之比，且有带平移的精确共轭等式。
 
 - **R57.669.** [The square of the integral inert root is the original Rubin quotient](results/R57-669.md). 全深度圆平移向量是精确导子上的本原Shintani特征向量。整表商乘可逆平移后平方，恰等于原始Rubin商乘跨p固定代数常数。一次系数的赋值为饱和高度赋值加通常主部半长。首个在模p^(2n−1)下非零的表矩深度减一就是此赋值，容许非零有限主部。
+
+- **R57.670.** [One norm-one product at each composite modulus, with exact order and local residues](results/R57-670.md). 两行在任意大惰性素数幂乘积m上都有一个完整范数一乘积，模m²恰为1+imu。其阶由各原通常主部半长、高度赋值和其余素因子的Ψ值精确决定。原137只需固定模548的三值表和整数四平方。给出一列合数上归一化对数阶的精确极限。
