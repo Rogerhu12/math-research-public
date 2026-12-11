@@ -10,7 +10,7 @@
 
 [既有同物整球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md) 已证初径<2.958991、.296整管、双签材幅与异像；[共同g仅6%](results/R940-a-six-percent-uniform-common-metric-bound-and-a-strict-strain-witness-on-the-actual-closed-horizontal-sphere.md)。[旧极张量](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 有3ppm误差底，已改共同极K并修正物理混合项因子2。新完整张量族从实际末数组连续求解。
 
-[真实curl帽及完整重配谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 的已保存首物范数.084，材料图实采Jac为正，但全谱最大4.906；有限数不够达标。当前同时续解稳定curl和直接三Gram，带实际面积/总H隐式根、全曲率与接触约束，仅初形限径。[稳定极点精确式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 的真实Jac已核到1e−9，每个接受步原子保存。
+[真实curl帽及完整重配谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 的首物材料图实采Jac为正，全谱仍4.906。稳定续解已真实返回两阶段，curl降.328却范数升.095，后段焦率1.053、初包球1.494越界，未续相同curl目标。完整三Gram主求解48739809508与全隐式导数及独立材料图核验48743057506在运行。[稳定极点式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 已核真实Jac至1e−9，每个接受步原子保存；后继已备严格包含的时间样条扩展，保存原始物理场后再解。
 
 [全部当前证明、输出与计算入口](open.md)。新物须独自证全时管、双幅和同一固定g，再冻结全部输入精化。旧几何证不迁移给新数组。
 
