@@ -42,7 +42,7 @@ def physical_jet_bounds(grid,der,n):
     for i in range(n):
         for j in range(2*n):
             _,x,_,_=mass.cell(grid,i,j,der,h,False)
-            lo=min(lo,x[0,0]);v=np.maximum(abs(x[:,0]),abs(x[:,1]))
+            lo=min(lo,x[0,0]);v=np.maximum(np.abs(x[:,0]),np.abs(x[:,1]))
             grad=max(grad,np.hypot(v[1],v[2]));tensor=max(tensor,max(v[3],v[5])+v[4])
     return lo-1e-7,grad+1e-7,tensor+1e-7
 
