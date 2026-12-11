@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-second-lift-forces-dyadic-classes-even-at-full-induction-depth**](results/R2119-a-second-lift-forces-dyadic-classes-even-at-full-induction-depth.md) 已证明。当基本型商在模 2 上已完整诱导时，任何另一相同剩余系统、相同 p 型的提升都给出非零 Sha[2]，同号也可以。对原整系数模型及两个负扭曲，若同余深度为 t≤1，则每个相应素位的维数至少为剩余次数乘 ⌈et/2⌉。没有此类只可能在单一分裂提升且局部系数域等于型域时。
+
+完整诱导且只有一个提升时没有可比较的一阶差。这个分支能否共存于许多二进位仍需分析。 研究分歧点差在实际商上的投影与同一剩余系统内的重数，进一步约束二进环域斜率。
+
 [**R2119-opposite-steinberg-signs-and-the-ramification-module-at-two**](results/R2119-opposite-steinberg-signs-and-the-ramification-module-at-two.md) 已证明。在固定基本型和二进剩余系统内，二处分裂新形式数减非分裂数恰为零或一。仅 Q(√−2) 诱导系统多一个，且任意多个好 Hecke 算子的联合特征多项式模 2 只差指定的 CM 一次因子。由此得到全部反号同余深度之和的下界。
 
 反号同余深度的和不能直接当成单个同余的深度。尚未由这个整格比较排除原始有理点。 把反号同余的一阶差构造成二进局部可解类，处理二次型在模 2 上完全不变的分支。
