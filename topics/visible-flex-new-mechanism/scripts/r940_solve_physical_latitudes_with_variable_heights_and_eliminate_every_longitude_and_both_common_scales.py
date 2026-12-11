@@ -187,7 +187,7 @@ def audit(o,x):
     c,w,g,H=o.evaluate(x,True)
     v=np.random.default_rng(7193).normal(size=len(x));v/=np.linalg.norm(v)
     rows=[]
-    for step in [1.e-6,1.e-7,1.e-8]:
+    for step in o.cfg['derivative_steps']:
         try:
             fd=(o.evaluate(x+step*v)[0]-o.evaluate(x-step*v)[0])/(2*step)
             rows.append(dict(step=step,fd=fd,directional=float(2*g@v),
