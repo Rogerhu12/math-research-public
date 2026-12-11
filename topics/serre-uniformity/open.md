@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-single-matrix-of-fractions-for-the-varying-second-lift-differences-on-the-original-fields**](results/R2119-a-single-matrix-of-fractions-for-the-varying-second-lift-differences-on-the-original-fields.md) 已证明。用首层分点域上的相容 Shapiro 上闭链及局部有理修正，将双端分裂域上的二次提升差表示成同一个分式环矩阵的近似截断，误差阶至少 s−w。接收素数变化的极限分布在指定斜矩阵平移下不变。
+
+矩阵只代表双端分裂后的配对之差，不能直接当成单个接收层的绝对提升障碍。 需控制有限局部条件限制后的秩损失及单个素数的统一性。
+
 [**R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target**](results/R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target.md) 已证明。以有理横坐标点的符号和直线截出的三点轨道替代先加可解域，仿射作用零点稳定子给出嵌套且正规闭包根判别式可控的预置域。单行和超奇异全向量直接达到精确相对次数，普通全向量只余至多 16 次多二次域。
 
 普通情形还要兼顾目标各共轭下的形式直线及输入点的符号。高层类群商单独未给出异常排除。 继续利用原曲线的全局 Cartan 符号，在有界次数域中检验这些必要条件。

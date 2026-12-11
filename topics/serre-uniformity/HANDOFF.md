@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：dd9a43f2966c709f37660663d643cf027e441dcc。
+最近读过 README 的提交：9a53e59f0357d0c938d40b818ba6852624b3ba18。
 
 ## 近期已证明
+
+- [**R2119-a-single-matrix-of-fractions-for-the-varying-second-lift-differences-on-the-original-fields**](results/R2119-a-single-matrix-of-fractions-for-the-varying-second-lift-differences-on-the-original-fields.md) 已证明。用首层分点域上的相容 Shapiro 上闭链及局部有理修正，将双端分裂域上的二次提升差表示成同一个分式环矩阵的近似截断，误差阶至少 s−w。接收素数变化的极限分布在指定斜矩阵平移下不变。
 
 - [**R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target**](results/R2119-simultaneously-exact-preselection-degree-and-polynomial-root-discriminant-for-one-row-or-a-supersingular-target.md) 已证明。以有理横坐标点的符号和直线截出的三点轨道替代先加可解域，仿射作用零点稳定子给出嵌套且正规闭包根判别式可控的预置域。单行和超奇异全向量直接达到精确相对次数，普通全向量只余至多 16 次多二次域。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs**](results/R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs.md) 已证明。修正原射影域未扭接收配对的定义域。两端均要求在两个接收素数处分裂，消去局部嵌入和核转移的标量歧义。在共同分裂域内作交换子变化，逐层归一化损失的几何和任意小，原不可除 Sha 下界不变。
 
-- [**R2119-nested-preselection-at-bounded-degree-overhead-and-root-discriminant-polynomial-in-the-torsion-level**](results/R2119-nested-preselection-at-bounded-degree-overhead-and-root-discriminant-polynomial-in-the-torsion-level.md) 已证明。显式选取有界次可解域上的局部基，预置域嵌套，正规闭包的对数根判别式 O(n log p)，次数仅损失绝对常数；普通目标两列投影对每个共轭形式直线同时可逆。单行和全向量均保留对应原标记商。
-
 ## 当前缺口和工作文件
 
-普通情形还要兼顾目标各共轭下的形式直线及输入点的符号。高层类群商单独未给出异常排除。
+矩阵只代表双端分裂后的配对之差，不能直接当成单个接收层的绝对提升障碍。
 
-继续利用原曲线的全局 Cartan 符号，在有界次数域中检验这些必要条件。
+需控制有限局部条件限制后的秩损失及单个素数的统一性。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
