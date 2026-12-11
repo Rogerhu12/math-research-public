@@ -725,3 +725,6 @@ s=(F_{0,z}-H-.002)\bigl(.67+.24\sin(2.7\,e\cdot F_{0,h})\bigr).
  V_t=\sum_k c_k\left(\int_0^s U'_k(v)a_t(v)\,dv+B_k(h)E_t\right)
 \]
 的二次第一形逐材精确为 \((\sum c_k U'_k)^2\,ds^2+(\sum c_k B'_k)^2\,dh^2\)，整族相同。当两种材料微分独立，它能改变前述单标量曲线留下的切长。在硬腰开邻域所有位移均恒零。[实际空间场与所有一二阶导数](../scripts/r940_bend_two_complete_material_coordinates_of_the_actual_cap_in_a_protected_cylindrical_strip.py)将该方向施于已经独立比较过的真实前一件；每个新位置仍须与自己的整个初面完成三Gram、焦与全足的比较。
+
+
+同一实现还在上述横带外保留第一坐标。具体取竖开关 \(\chi_z\)，仅在 \(F_{0,z}>H+.002\) 取正值；横开关 \(\chi_s\) 仅在 \(|F_{0,h}\cdot e^\perp|<.9\rho\) 取正值。使用 \(s=\chi_z F_{0,z},\ h=-\chi_z\chi_s F_{0,h}\cdot e\)。初位移仍有同一凸包证。在 \(\chi_z>0\) 时令 \(z_*=-\delta_k(s)/\chi_z\)，则 \(|z_*|\le H/3<F_{0,z}\)，所以 \((F_{0,h},z_*)\) 在本材点的真镜像弦上。再按权 \(\chi_s\) 和硬柱内点混合，其横坐标取 \((\eta_k(h)/(\chi_z\chi_s),F_{0,h}\cdot e^\perp)\)，竖坐标同为 \(z_*\)，所得正是上式所需的目标位置。若 \(\chi_s=0\) 则只用原弦。当 \(h\) 的导数消失时，弯曲方向和高度导数仍可调。
