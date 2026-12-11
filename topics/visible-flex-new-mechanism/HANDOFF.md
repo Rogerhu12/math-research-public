@@ -8,15 +8,11 @@
 
 ## A root　运动鞍腰与水平整盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/d29fb03d2205ad5ff497df5725252dcfe947adfa/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
-
-[真Cartesian两积分根](notes/R940-the-actual-cartesian-global-invariants-and-the-resolved-curvature-direction-test.md) 九相真空间分布场配齐A,S，σmin>.9656；积分加密仍有1.45e−4差，完整PDE在其实际末形上继续。
-
-[Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
-
-[正规极材料图](results/R940-a-fixed-regular-polar-material-correction-and-its-exact-relative-gram-tensor.md) 只减梯度角极限的非刚部分，保O(r²)真尾；固定截断在精确解上消失。给全部径向、混合、角向相对Gram公式供新实解复价。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/f4ec5ab7ba85db355da8dacbaab68d1278ef1d30/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
 
 [实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角加密后总H差1.626e−7；只限初径的定义已贯穿后继，仍需完整共同g与全时管。
+
+[两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
 
 ## B global　卷盘与完整外壳
 
