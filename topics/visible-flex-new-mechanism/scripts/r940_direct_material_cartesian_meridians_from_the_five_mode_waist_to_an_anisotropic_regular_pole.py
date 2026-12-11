@@ -1,8 +1,6 @@
-"""Ball enclosures on every angle and radius of two actual material disks.
-Use exact binary64 geometry controls. The profile constants and knots are
-the decimals in the input. Angle handled by Taylor with last derivative
-over the entire interval. Quintic radial splines in Bernstein form.
-"""
+"""Enclose the loss of area on the whole physical bridge after
+factoring t(1-t) exactly. Enclose the vertical area derivative
+and both signed margins for one fixed bracket of physical stretches."""
 from flint import arb as A,arb_mat as Matrix,arb_poly as Poly,ctx
 from pathlib import Path
 from math import comb
@@ -93,9 +91,7 @@ def bernstein(cfg,vec,K):
             e=lambda y:1-10*y**3+15*y**4-6*y**5
             a=lambda y:y-6*y**3+8*y**4-3*y**5
             g=lambda y:y*y*(1-y)**3/2
-            first=B.get(2,zero)*knots[1]*knots[2]/20
-            last=B.get(m+3,zero)*(1-knots[-2])*(1-knots[-3])/20
-            body.append([e(v),-k0*L**2*first,L*a(1-v),L*a(v),e(1-v),-L**2*last]+[B.get(j+3,zero) for j in range(m)])
+            body.append([e(v),-k0*L**2*g(v),L*a(1-v),L*a(v),e(1-v),-L**2*g(1-v)]+[B.get(j+3,zero) for j in range(m)])
         return mat*Matrix(body)
     coeff=[]
     for axis in range(3):
@@ -162,7 +158,7 @@ def make_field(M,k,cfg,last):
         out.append([x,[w*(one/L) for w in u],[w*(one/C) for w in v],[w*(one/L**2) for w in p],
                     [w*(one/(L*C)) for w in q],[w*(one/C**2) for w in z]])
     X,U,V,P,Q,D=[list(z) for z in zip(*out)]
-    g=[dots(U,U),dots(U,V),dots(V,V)]
+    g=[]
     all_fields=X+U+V+P+Q+D
     if last:
         all_fields+=[down(t,dv) for t in [X[0],X[1],U[2],V[2]]]
@@ -186,189 +182,117 @@ def bounds(T):
 def cross(x,y):
     return [x[i-2]*y[i-1]-x[i-1]*y[i-2] for i in range(3)]
 def dot(x,y):return sum(a*b for a,b in zip(x,y))
-def pos(a,b,c):return a>0 and c>0 and a*c>b*b
-def hull(row):
-    x=row[0]
-    for r in row[1:]:x=x.union(r)
-    return x
 
-def triangle(a,b):
-    return [x.union(y) for x,y in zip(a,b)]
+def enclose(H,times):
+    x,y,u,v=[H[j:j+3] for j in range(0,12,3)]
+    # x=U0, y=V0, u=delta U, v=delta V.
+    T=cross(y,x)
+    D=cross(v,u)
+    W=zipadd(zipadd(cross(y,u),cross(v,x)),D)
+    a=dot(T,T)
+    if not a>0:return
+    b=a+2*dot(T,W)+dot(W,W)
+    if not b>0:return
+    m=a.sqrt();n=b.sqrt()
+    diff=dot(zipadd(T,zipadd(T,W)),W)/(m+n)
+    spread=dot(W,W)-diff*diff
+    r=zero.union(one/4)
+    d2=dot(D,D)
+    # J-|T(t)| = t(1-t) times the quotient f.
+    items=[]
+    for z in times:
+        S=[w+z*y-r*d for w,y,d in zip(T,W,D)]
+        sq=dot(S,S)
+        if not sq>0:return
+        norm=sq.sqrt()
+        e=spread+2*(dot(T,D)+z*dot(W,D))-r*d2
+        f=e/(m+z*diff+norm)
+        B=dot(S[:2],S[:2])/norm
+        items.append([f,B,norm,m,n])
+    return items
 
-def focal(cfg,u,v,G0,G1,GG,last,edge):
-    # Any x between endpoints has T(x) = V(x) cross U(x) quadratic.
-    # The mixed second derivative has one removable radial factor.
-    R=cfg["R1"]
-    X,U,V,P,Q,D=[u[i:i+3] for i in range(0,18,3)]
-    Y,I,J,Aa,B,C=[v[i:i+3] for i in range(0,18,3)]
-    if last:
-        Xh=triangle(u[18:20],v[18:20])
-        uz,vz=triangle(u[20:],v[20:])
-        s=triangle(U,I);t=triangle(V,J)
-        Nh=[t[1]*uz-vz*s[1],vz*s[0]-t[0]*uz]
-    else:
-        Xh=triangle(X[:2],Y[:2])
-        uz=U[2].union(I[2])
-        Nh=cross(triangle(V,J),triangle(U,I))[:2]
-        Q=[x/edge for x in Q];B=[x/edge for x in B]
-    if not uz>0:return "height"
-    g=[a.union(b).union((a+b-z)/2) for a,b,z in zip(G0,G1,GG)]
-    a,b,c=g
-    det=a*c-b*b
-    if not det>0:return "area"
-    area=det.sqrt()
-    if not area*dot(Nh,Xh)>R*dot(Nh,Nh):return "cylinder"
-    p=cross(V,U);r=cross(J,I)
-    m=zipadd(cross(V,I),cross(J,U))
-    def interval(f,y):
-        d=dot(p,f).union(dot(r,y))
-        d=d.union((dot(p,y)+dot(m,f))/3)
-        d=d.union((dot(r,f)+dot(m,y))/3)
-        return R*d
-    l=interval(P,Aa);k=interval(Q,B);n=interval(D,C)
-    for s in (1,-1):
-        if not pos(area*a+s*l,area*b+s*k,area*c+s*n):return "focal"
-    return "pass"
-
-def admissible(cfg,tensors,ng):
-    # The constant comparison and all correlated differences
-    # have already been formed in the common polynomial basis.
-    W=tensors[:3];x=tensors[3:6];y=tensors[6:9];d=tensors[9:12]
-    pad=[cfg["eps"]*z for z in W]
-    for term in (x,y):
-        for side in [1,-1]:
-            if not pos(*[p+side*q for p,q in zip(pad,term)]):return "node"
-    for h in range(ng):
-        u=A(h)/ng;v=A(h+1)/ng
-        mixed=[p+(one-(u+v)/2)*l+(u+v)*r/2-((u+v)/2-u*v)*a
-            for p,l,r,a in zip(pad,x,y,d)]
-        if not pos(*mixed):return "mixed"
-    return "pass"
-
-def prove(cfg,S,T,H,a,b,last,initial,depth,counter,bad):
-    raw=bounds(H)
-    state=admissible(cfg,raw,cfg["ng"])
-    if state=="pass":
-        u,v=bounds(S),bounds(T)
-        if initial and not dot(u[:3],u[:3])<cfg["radius"]**2:
-            state="radius"
-        else:
-            W=raw[:3]
-            state=focal(cfg,u,v,zipadd(W,raw[3:6]),zipadd(W,raw[6:9]),raw[9:],last,a.union(b))
-    if state=="pass":
-        counter["ok"]+=1
-        counter["depth"]=max(counter["depth"],depth)
-        return
-    if depth>=cfg["depth"]:
-        counter[state]+=1
-        if not bad:bad.extend([float(a),float(b),state])
-        return
+def integrate(fields,a,b,d,st,pole,times):
+    if d<=0:
+        t=enclose(bounds(fields),times)
+        if t is not None:
+            # The angular vector is F_theta/C on every nonterminal
+            # span. Only the last span divides by 1-v.
+            weight=(a-b)*(a+b)/2 if pole else a-b
+            for i,row in enumerate(t):
+                for j,v in enumerate(row):st[i][j]+=weight*v
+            st[-1]+=1
+            return
+    if d< -10:raise ValueError("uncertified frame")
+    ll,rr=zip(*(split(r) for r in fields))
     mid=(a+b)/2
-    L=[list(zip(*(split(row) for row in rows))) for rows in [S,T,H]]
-    for i,(e,f) in enumerate([(a,mid),(mid,b)]):
-        prove(cfg,L[0][i],L[1][i],L[2][i],e,f,last,initial,depth+1,counter,bad)
-def derivative_dist(X,Y):
-    du=[zipsub(a,b) for a,b in zip(X[3:6],Y[3:6])]
-    dv=[zipsub(a,b) for a,b in zip(X[6:9],Y[6:9])]
-    return [dots(du,du),dots(du,dv),dots(dv,dv)]
+    integrate(ll,a,mid,d-1,st,pole,times)
+    integrate(rr,mid,b,d-1,st,pole,times)
 
-def process(section,angles_left,angles_right):
-    # Return interval matrix products for the radial and temporal covers.
-    stats=Counter();fails=[]
-    d=cfg["mesh"];az=cfg["ng"];m=cfg["top"]
-    for j in range(angles_left,angles_right):
-        A0=(coeff[-1]*models[-1][1][j]).tolist()
-        center=[make_field(A0,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-        old=None
-        for p in range(M+1):
-            if p==M:
-                new=center
-            else:
-                mat=(coeff[p]*models[p][1][j]).tolist()
-                new=[make_field(mat,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-            if old is not None:
-                for k,((X,g),(Y,h),(_,W)) in enumerate(zip(old,new,center)):
-                    a=one-d[k];b=one-d[k+1];last=k+2==len(d)
-                    GG=derivative_dist(X,Y)
-                    H=project(W+[zipsub(u,w) for u,w in zip(g,W)]+[zipsub(u,w) for u,w in zip(h,W)]+GG)
-                    why=[]
-                    prove(cfg,project(X),project(Y),H,a,b,last,p==1,0,stats,why)
-                    if why and (not fails or fails[-1][0]!=j):fails.append([j,p-1,k]+why)
-            old=new
-        stats["angles"]+=1
-        if j==angles_left or j%32==31:log("RANGE",lo=angles_left,j=j,counter=stats,seconds=time.monotonic()-begin)
-        if sum(v for key,v in stats.items() if key not in ["ok","depth","angles"])>cfg["stop_after"]:break
-    jobs_out.put((section,stats,fails))
 def main():
-    global cfg,coeff,models,M,jobs_out,begin
-    import multiprocessing as mp
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     raw=np.load(p,allow_pickle=False)
-    K=exact(raw["K"].item())
-    rows=[[exact(x) for x in row] for row in raw["rows"]]
-    n=len(cfg["arclength_modes"]);m=len(rows)//2
-    assert 2*m+1==len(rows) and K>0
+    assert raw["end_pair"]
+    x=[exact(v) for v in raw["X"]]
+    n=len(cfg["arclength_modes"]);K=x[2*n-1]
+    T=x[2*n:]
+    assert len(T)==2*(3+3*(len(cfg["knots"])-2)*(cfg["modes"]+1+cfg["odd_terms"]))
     L=cfg["L"]=A(str(cfg["length"]));C=cfg["C"]=A(str(cfg["perimeter_scale"]))
     cfg["mesh"]=[A(str(z)) for z in cfg["knots"]]
     cfg["k0"]=A(str(cfg["start_K"]))
     cfg["R1"]=A(str(cfg["R"]))
-    cfg["eps"]=A(str(cfg["limit"]))
+    cfg["price"]=A(str(cfg["limit"]))
     cfg["radius"]=A(str(cfg["outer"]))
     cfg["top"]=max(2*cfg["modes"]+1,2*cfg["odd_terms"],2*n)
-    assert cfg["R1"]*5>cfg["radius"] and cfg["k0"]<0
-    # Set the logarithm of the umbilic eigenvalue exactly at the center.
-    # Enforce the symmetry of its coefficients as exact identities.
-    mid=rows[m]
-    mid[n+1]=K.log()/2
-    assert all(v==0 for v in mid[:n:2])
-    nr=cfg["modes"]+1
-    rr=cfg["odd_terms"]
-    count=len(cfg["knots"])-2
-    for row in rows[:m+1]:
-        assert row[n+2]==0 and row[n]>cfg["R1"]
-        for i in range(3):
-            block=row[n+3+i*count*(nr+rr):n+3+(i+1)*count*(nr+rr)]
-            assert all(v==0 for v in block[nr*count:])
-    x,y,z=[mid[n+3+i*count*(nr+rr):n+3+i*count*(nr+rr)+nr*count] for i in range(3)]
-    assert all(a==b*(-1)**(i%nr) and (i%nr%2==0 or c==0) for i,(a,b,c) in enumerate(zip(x,y,z)))
-    d=cfg["divide"];M=d*m
-    assert rows[0][0]!=rows[1][0]
-    def at(i):
-        j,r=divmod(i,d)
-        if r==0:return rows[j]
-        return [a+(b-a)*r/d for a,b in zip(rows[j],rows[j+1])]
+    assert cfg["R1"]*5>cfg["radius"]
+    coeff=[];w=[]
+    for t in range(2):
+        v=T[t*(len(T)//2):(t+1)*(len(T)//2)]
+        assert v[0]>cfg["R1"]
+        coeff.append(bernstein(cfg,v,K))
+        drift0=[A(str(cfg["first_motion"]))]+x[n:2*n-1]
+        w.append([A(str(a))+b+t*c for a,b,c in zip(cfg["arclength_modes"],x[:n],drift0)])
+    assert w[1][0]>w[0][0]>0 and cfg["k0"]<0
     begin=time.monotonic()
-    V=[at(j) for j in range(M+1)]
-    coeff=[bernstein(cfg,v[n:],K) for v in V]
-    nt=cfg["quadrant"];D=cfg["order"]
-    cfg["h"]=pi/(4*nt)
-    models=[angles(zero,v[:n],cfg["top"],2*nt,D,C) for v in V]
-    p=models[0][0][0]
-    # For the reflected terminal material point take F_0 at pi/2.
-    Q=angles(pi/2,V[0][:n],cfg["top"],2*nt,D,C)[0][1]
-    assert p-Q>cfg["radius"]*3/5
-    log("WITNESS",p=str(p),q=str(Q),gap=str(p-Q),seconds=time.monotonic()-begin)
-    assert nt%4==0
-    jobs_out=mp.get_context("fork").Queue()
-    children=[]
-    for k in range(4):
-        z=mp.get_context("fork").Process(target=process,args=(k,k*nt//4,(k+1)*nt//4))
-        z.start();children.append(z)
-    stats=Counter();fails=[];seen=set()
-    for _ in children:
-        k,badges,why=jobs_out.get(timeout=15400)
-        assert k not in seen
-        seen.add(k)
-        dep=badges.pop("depth",0);stats.update(badges)
-        stats["depth"]=max(stats["depth"],dep)
-        fails+=why
-    for p in children:
-        p.join();assert p.exitcode==0
-    assert len(seen)==4
-    result=dict(stats=dict(stats),bad=sorted(fails),segments=M,quadrant=nt,gap=str(models[0][0][0]-Q),limit=cfg["limit"])
-    dest=out/"line.json";dest.write_text(json.dumps(result))
-    result.pop("bad")
-    log("ENTIRE_LINE",**result,examples=sorted(fails)[:10],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+    for trial in cfg["passes"]:
+        ntheta=trial["panels"]
+        cfg["h"]=pi/(2*ntheta);cfg["depth"]=trial["depth"]
+        models=[angles(zero,w[t],cfg["top"],ntheta,trial["order"],C) for t in range(2)]
+        count=trial["slabs"]
+        spans=[(A(i)/count).union(A(i+1)/count) for i in range(count)]
+        st=[[zero]*5 for _ in spans]+[0]
+        for j in range(ntheta):
+            mats=[(coeff[i]*models[i][1][j]).tolist() for i in range(2)]
+            for k in range(len(cfg["mesh"])-1):
+                last=k+2==len(cfg["mesh"])
+                (X,_),(Y,_)=[make_field(M,k,cfg,last) for M in mats]
+                P=X[3:9];Q=Y[3:9]
+                # Subtract in the common angular power basis before
+                # taking either a radial or an angular hull.
+                fields=project(P+[zipsub(y,x) for x,y in zip(P,Q)])
+                integrate(fields,1-cfg["mesh"][k],1-cfg["mesh"][k+1],trial["depth"],st,last,spans)
+            if (j+1)%128==0:log("AREA_SCAN",angle=j,count=st[-1],seconds=time.monotonic()-begin)
+        def hull(seq):
+            a=seq[0]
+            for q in seq[1:]:a=a.union(q)
+            return a
+        F,B,V,A0,A1=[hull(list(z))*(4*pi/ntheta)*C*L for z in zip(*st[:-1])]
+        assert A0>23 and A0<28
+        theta=sum(abs(v-u)/(2*i) for i,(u,v) in enumerate(zip(*w),1))
+        cap2=one/(1-theta*theta/4)
+        lo=A("0.992");hi=A("1.0176")
+        lower=(1-lo*lo)*B/2-(cap2-1)*V+F*zero.union(one/4)
+        upper=(hi-1)*B-F*zero.union(one/4)
+        reserve=A(".30329")
+        ok=lower>A(".00006") and upper>A(".00006") and reserve*lo*lo>cfg["radius"]*A(".2")*cap2.sqrt() and reserve>cfg["radius"]*A(".2")*hi
+        def bar(q):return [str(q.lower()),str(q.upper())]
+        result=dict(ok=bool(ok),defect=bar(F),vertical=bar(B),raw=bar(V),end0=bar(A0),end1=bar(A1),
+            max_angle=bar(theta),scale=bar(cap2.sqrt()),left=bar(lower),right=bar(upper),
+            panels=ntheta,depth=trial["depth"],leaves=st[-1],slabs=count)
+        dest=out/("area-"+str(ntheta)+".json")
+        dest.write_text(json.dumps(result))
+        log("FULL_AREA",**result,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+        del models
+        if ok:break
 if __name__=="__main__":main()
