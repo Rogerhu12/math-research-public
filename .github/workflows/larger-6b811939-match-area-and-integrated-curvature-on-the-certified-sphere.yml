@@ -1,0 +1,185 @@
+name: Match the area and integrated mean curvature of a closed sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-match-area-and-integrated-curvature-on-the-certified-sphere.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  sphere:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 210
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/r2087/state
+      - name: Restore the two material atlases and the true polar jets
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/r2087"
+          cd "$RUNNER_TEMP/physical-reference"
+          src=9489d851212e9073c3d6ef7fdc22506bc136aad5
+          git fetch --quiet --depth=1 --filter=blob:none origin "$src"
+          git show "$src":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > "$base/supplier.yml"
+          test "$(git hash-object "$base/supplier.yml")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cd "$base"
+          cp "$(find state -name coupled-state.npz -print -quit)" coupled-state.npz
+          python - <<'PY'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          PY
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Trace material characteristics and verify the selected signs with Arb
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2087"
+          cat > steiner.py <<'STEINER_DIAGNOSTIC'
+          """Area, integrated half-trace, and a direct ray check on a corrected closed motion."""
+          from math import pi
+          import json,hashlib,os
+          from pathlib import Path
+          import numpy as np
+          from numpy.polynomial.legendre import leggauss
+          import angular_panels as ap
+          from physical_jets import pjets
+          
+          def grid(edges,order):
+              e=np.unique(edges)
+              c=.5*(e[:-1]+e[1:]);d=.5*np.diff(e)
+              x,w=leggauss(order)
+              return (c[:,None]+d[:,None]*x).ravel(),(d[:,None]*w).ravel()
+          
+          def transpose(x):return np.swapaxes(x,-2,-1)
+          def chart(jets):
+              P=jets[...,0,:];D=jets[...,1:3,:]
+              N=np.cross(D[...,0,:],D[...,1,:]);a=np.linalg.norm(N,axis=-1)
+              N=N/a[...,None]
+              g=D@transpose(D);S=np.einsum("...ij,...j->...i",jets[...,3:6,:],N)
+              det=a*a;g00=g[...,0,0];g01=g[...,1,0];g11=g[...,1,1]
+              H=-.5*(S[...,0]*g11-2*S[...,1]*g01+S[...,2]*g00)/det
+              K=(S[...,0]*S[...,2]-S[...,1]**2)/det
+              return a,H,K,np.einsum("...i,...i->...",P,N)
+          def measures(t,n):
+              x,wu=grid(ap.X,n);y,wv=grid(ap.Y,n)
+              q,wq=grid(np.linspace(0,pi/2,13),n)
+              totals=np.zeros((2,4));cap=0.
+              for lo in range(0,max(len(x),len(y)),64):
+                  X=x[lo:lo+64];wx=wu[lo:lo+64]
+                  Y=y[lo:lo+64];wy=wv[lo:lo+64]
+                  if not len(X):X=x[:1];wx=np.zeros(1)
+                  if not len(Y):Y=y[:1];wy=np.zeros(1)
+                  J=pjets(X,Y,q,t)
+                  for i,(j,w) in enumerate([(J[:len(X)],wx),(J[len(X):],wy)]):
+                      a,h,k,pn=chart(j)
+                      cap=max(cap,float((np.abs(h)+np.sqrt(np.maximum(h*h-k,0.))).max()))
+                      W=8*np.outer(w,wq)*a
+                      totals[i]+=[np.sum(W),np.sum(W*h),np.sum(W*k),np.sum(W*pn)/3]
+              sign=np.sign(totals[:,3]);assert np.all(sign!=0.)
+              area=float(totals[:,0].sum());mean=float(totals[:,1]@sign)
+              return [area,mean,float(totals[:,2].sum()),float(totals[:,3]@sign),cap],sign
+          
+          def single(part,coord,t):
+              x,q=coord
+              args=([x],[.5]) if part==0 else ([1.],[x])
+              return pjets(np.array(args[0]),np.array(args[1]),np.array([q]),t)[part,0]
+          def correct_point(part,coord,t,sc,off,osign):
+              J=single(part,coord,t);F0=J[0];w=F0/np.linalg.norm(F0)
+              dw=(J[1:3]-(J[1:3]@w)[:,None]*w)/np.linalg.norm(F0)
+              u=J[1]-w*(J[1]@w);u/=np.linalg.norm(u);E=np.stack([u,np.cross(w,u)])
+              def loc(z):
+                  j=single(part,z,t);D=j[1:3]
+                  n=osign*np.cross(*D);n/=np.linalg.norm(n)
+                  h=j[3:]@n;B=np.array([[h[0],h[1]],[h[1],h[2]]])
+                  dN=-B@np.linalg.solve(D@D.T,D)
+                  p=j[0]+off*n
+                  return p,n,E@(D+off*dN).T
+              z=np.array(coord,dtype=float);ii=0
+              for ii in range(8):
+                  F,N,der=loc(z);err=E@F
+                  if np.linalg.norm(err)<2e-14:break
+                  z-=np.linalg.solve(der,err)
+              err=np.linalg.norm(E@F);assert err<2e-10 and N@w>0 and F@w>0
+              R=sc*(F@w)
+              dF=R*(dw-(dw@N)[:,None]*w/(N@w))
+              return dF@dF.T,R*w,err,int(ii)
+          report={"orders":{},"rays":[]}
+          def save():Path("steiner.json").write_text(json.dumps(report,allow_nan=False))
+          times=np.linspace(0,1,33)
+          params={}
+          for n in [3,5,7]:
+              result=[]
+              for i,t in enumerate(times):
+                  V,sg=measures(float(t),n)
+                  if i==0:base=V;sg0=sg
+                  assert np.array_equal(sg,sg0)
+                  A,M,K,vol,cap=V;A0,M0=base[:2]
+                  disc=M*M-4*pi*A;disc0=M0*M0-4*pi*A0
+                  row={"t":float(t),"A":A,"M":M,"K":K,"volume":vol,"sampled_curv":cap,"discriminant":disc,"orients":sg.tolist()}
+                  if disc*disc0>0:
+                      lam=np.sqrt(disc0/disc);s=(M0/lam-M)/(4*pi);row.update(scale=lam,offset=s)
+                      if n==7:params[i]=[lam,s,sg]
+                  result.append(row)
+                  if i%8==0:print("INTEGRALS",n,row,flush=True)
+              report["orders"][n]=result;save()
+              print("ORDER",n,max(abs(r["K"]-4*pi) for r in result),min(abs(r["discriminant"]) for r in result),flush=True)
+          for i in range(0,33,2):
+              if i not in params:continue
+              lam,s,sg=params[i];t=float(times[i]);oldmax=0.;newmax=0.;worst=0.;dX=0.
+              for part,tr in enumerate([np.linspace(.112,3.03,6),np.linspace(.089,.948,6)]):
+                  for xx in tr:
+                      for q in [.037,.247,.566,.819,1.207,1.518]:
+                          u=(xx,q);J0=single(part,u,0.);J=single(part,u,t)
+                          W=np.linalg.inv(np.linalg.cholesky(J0[1:3]@J0[1:3].T))
+                          old=J[1:3]@J[1:3].T
+                          G,P,er,it=correct_point(part,u,t,lam,s,sg[part])
+                          newmax=max(newmax,float(np.max(np.abs(np.linalg.eigvalsh(W@G@W.T-np.eye(2))))))
+                          oldmax=max(oldmax,float(np.max(np.abs(np.linalg.eigvalsh(W@old@W.T-np.eye(2))))))
+                          dX=max(dX,float(np.linalg.norm(P-J[0])));worst=max(worst,er)
+              row=[t,oldmax*1e6,newmax*1e6,dX,worst]
+              report["rays"].append(row);print("ACTUAL_RAY",row,flush=True);save()
+          print("COMPLETE",hashlib.sha256(Path("steiner.json").read_bytes()).hexdigest(),flush=True)
+          STEINER_DIAGNOSTIC
+          python -u steiner.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r2115-steiner-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/r2087/steiner.json
+            ${{ runner.temp }}/r2087/steiner.py
+          retention-days: 90
+          if-no-files-found: warn
