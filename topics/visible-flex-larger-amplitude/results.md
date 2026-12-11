@@ -321,3 +321,5 @@
 - [R1969](results/R1969-a-physical-inward-offset-rules-out-replacing-the-last-two-walls.md) The inward offset at the actual diameter-forced scale excludes simultaneous area and integrated curvature matching by arbitrary spatial replacements of eight whole straight chambers at three inclinations.
 
 - [R2046](results/R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md) 同一强 C² 闭球全时嵌入，严证 D0<3.314、材料位移>.6649、像差>.1457、全时 reach≥.33185，补环也已检查。这个对象未过 1 ppm。
+
+- [R1973](results/R1973-a-single-arm-label-separates-the-two-congruent-terminal-metrics.md) A spherical corner disk versus a flat straight wall excludes even 1.0026-bilipschitz identification of the congruent terminal spheres when just one actual arm label is kept. The obstruction survives smoothing and arbitrary intermediate phases.
