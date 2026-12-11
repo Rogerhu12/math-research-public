@@ -1,0 +1,201 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-493]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-493
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-fine-physical-sphere-tube-transfer.yml","","4b64fa5100dc3055c5a5400c86663bf286a81c03","Enclose position and seam changes for the fixed refitted sphere"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","de1fd891dd53d00460ed511355157e2f4c322384","2958eb22acc72b00d03a0b463e2ebe6490c72ce0","Minimize the relative operator error on the fixed curvature-controlled sphere"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2201,"message":"Certify the terminal strain of two spatial projections over a continuous damping interval","entry":"[R2201](results/R2201-certified-terminal-strain-of-the-native-angular-projections.md) A fixed material tangent gives at least 2.378 and 3.205 ppm terminal relative strain after the order-19 and order-25 angular projections, respectively, for every damping fraction in [1/8, 1].","log":"One rational physical position and tangent for each completed native cutoff proves a signed strain obstruction independent of the time schedule and uniform in the whole damping interval. The fine local half-angle map uses different terminal data.","files":[{"path":"results/R2201-certified-terminal-strain-of-the-native-angular-projections.md","body":"# R2201. Rigorous terminal metric strains under angular projection\n\nFor the two complete R2189 spatial projections at time 1, the relative metric strain against the original R2118 material metric $g_0$ is at least **2.378 ppm** at order 19 and **3.205 ppm** at order 25 throughout the entire interval $1/8\\le\\gamma\\le1$ of damping fractions. This applies to every temporal representation ending at the indicated projected position field with that damping. In particular it covers the order-25 fixed-endpoint fits of R2193.\n\nUse the terminal additive field $V$ of the archived native projection and let the candidate end at $F_1+\\gamma V$. For the material tangent $v=\\partial_q$ put $a=dF_0(v)$, $b=dF_1(v)$, $c=dV(v)$. The signed relative length-squared deficit in ppm is the quadratic\n\n$$\nh(\\gamma)=10^6\\frac{|a|^2-|b|^2-2\\gamma\\langle b,c\\rangle-\\gamma^2|c|^2}{|a|^2}.\n$$\n\nThe certified witnesses are on the shoulder and have the same angular coordinate $u=\\tan(q/2)=1$. The table gives the physical material coordinate in the radial chart and its zero-based native cell index.\n\n| Cutoff | Radial cell | Exact radial coordinate | Lower bound for $h$ in ppm |\n|---:|---:|---|---:|\n| 19 | 87 | $4519896835999175/9007199254740992$ | 2.378 |\n| 25 | 156 | $5965705651210667/4503599627370496$ | 3.205 |\n\nEvaluate the original and terminal native Hermite quintics from the exact dyadic values of their saved nodal jets. Multiply the archived terminal coefficients by the archived angular projection and radial jets in rational arithmetic, including the separate low polar modes. From rational $u$, the trigonometric recurrence with $\\cos q=(1-u^2)/(1+u^2)$, $\\sin q=2u/(1+u^2)$ is exact at all retained angular orders. Angular differentiation supplies the integer frequency multiplier for each term. These computations give exact rational vectors $a,b,c$. The two witnesses lie strictly inside ordinary shoulder cells, so neither a pole limit nor a physically reconstructed seam appears.\n\nThe program tests both signs of the Gram difference. For each signed quadratic it checks both interval endpoints and any interior stationary minimum. Both witnesses above have positive deficit, and $h$ is concave here. The rational minimum, rounded down to an integer number of thousandths of a ppm, gives the table entries. A directional Rayleigh quotient bounds the whole relative spectral norm from below. Floating-point eigenvectors were used solely to locate possible witnesses before the rational checks. The result concerns the archived R2189 projected terminal fields. The local half-angle terminal data in R2197 are different.\n\n## Reproduction\n\n[Run 48864962649](https://github.com/Rogerhu12/math-research-public/actions/runs/48864962649), job 150265644754, artifact 16565217170, ZIP SHA-256 `45ddfade00f43d8b9fac4e53a6e411ea8d6304254e896dea97930bd116f06839`. The result JSON has SHA-256 `e63b5cd795d6b182a0ac22c2316e361ff2d2b6781c312bd78c1d443fd5233ae2`. The order-19 and order-25 R2189 arrays have respective SHA-256 values `bef0ffada9c723814582ee4725bb2f115508b04dc82a19cebc88e6a10a1eec0e` and `f3e1c8de9ebcbe7981f3695ca58a345ce1d6f7a2e130166ea8911a7deea46032`. Restore the scripts from the [rational witness descriptor](../notes/r2201-179.json) and [native projection descriptor](../notes/r2189-176.json).\n"},{"path":"notes/r2201-179.json","body":"{\n  \"source\": {\n    \"revision\": \"732d0a6c4b7a309ea534a769bee391e87ea48401\",\n    \"workflow\": \".github/workflows/larger-6b811939-spatial-four-fans-1661.yml\",\n    \"files\": [\n      {\n        \"name\": \"endpoint.py\",\n        \"terminator\": \"ENDPOINT_WORD\",\n        \"bytes\": 4385,\n        \"sha256\": \"3cd9aa8d6b1f8fc8b2e5de553f5d72bafe938983a5a20bdbc5d8f85dd71a1b3f\"\n      }\n    ]\n  }\n}\n"}]},{"num":2012,"message":"Enclose the first parabolic latitude of the complete balanced material shoulder","entry":"[R2012](results/R2012-the-first-parabolic-latitude-lies-strictly-between-1p6875-and-1p7.md) The full balanced metric has strictly negative Gaussian curvature through x=1.6875 and strictly positive curvature at marked points by x=1.7 throughout the balancing bracket.","log":"Four complete directed slabs and fifteen positive witness angles enclose the first intrinsic curvature transition on the true balanced shoulder.","files":[{"path":"results/R2012-the-first-parabolic-latitude-lies-strictly-between-1p6875-and-1p7.md","body":"# R2012. The first parabolic latitude lies strictly between 1.6875 and 1.7\n\nOn the R1808 fixed metric, for $b=.004$ and every $d\\in[.00000176,.00000668]$, one has $K(x,q)<0$ at every material point with $0\\le x\\le27/16$. At $x=17/10$ there are points with $K>0$ for the entire same $d$ interval. Thus the first radial level with any zero of the Gaussian curvature lies strictly between these two rational numbers. This is a statement about the actual fixed metric. Existence of the smooth Cauchy development up to that level also requires regularity of its shape field.\n\nUse the positive physical endpoint, whose metric realizes the common intrinsic curvature. Put $D_I=(X_q\\times X_x)\\cdot X_I$ for $I=xx,xq,qq$. The sign of $K$ is the sign of $D_{xx}D_{qq}-D_{xq}^2$, because the denominator is $|X_q\\times X_x|^4>0$. The determinant-one ambient map of R1972 preserves each scalar triple product. In the transformed coordinates write $X=(H,\\sin q\\,Y,Z)$ with $u=\\cos q$, $w=1-u^2$ and $D=uY-wY_u$. The three entries of $X_q\\times X_x$ are\n$$ P=DZ_x+w Z_uY_x,\\quad \\sin q\\,R=\\sin q\\,(H_u Z_x-Z_uH_x),\\quad T=-wH_uY_x-DH_x. $$\nConsequently $D_{xx}=P H_{xx}+wR Y_{xx}+T Z_{xx}$ and $D_{xq}=\\sin q\\,(-P H_{xu}+R D_x-T Z_{xu})$. Multiply the R1972 latitude numerator $D_{qq}$ by $D_{xx}$ and subtract $w$ times the last polynomial's square. This is one polynomial in $u$ with interval coefficients from the original directed meridian.\n\n[Run 48868290090](https://github.com/Rogerhu12/math-research-public/actions/runs/48868290090) used 170-bit ball arithmetic, base radial steps $1/640$, adaptive closed angular subdivisions, and polynomial Bernstein hulls. Its four adjoining radial slabs have 270 base steps each. The entire closed $d$ bracket enters every evaluation. Strictly negative leaf counts were 9332, 3225, 2458 and 2757; all boxes were decided. The largest outward upper bounds on the respective unnormalized numerators were $-3.81089\\,10^{-9}$, $-2.05043\\,10^{-7}$, $-4.51622\\,10^{-7}$ and $-1.26404\\,10^{-6}$. At $x=1.7$ the closed interval of width $1/(640\\cdot32)$ immediately to its right was also evaluated. Among the 129 fixed values $u=j/64$, fifteen had strictly positive lower bounds. In particular at $u=0$ the lower bound exceeded .00046486. Continuity and compactness give the claimed strict radial bracket, independently of angular samples used in the earlier marching experiment.\n\nReproduction uses .github/workflows/larger-6b811939-osc-frozen-metric.yml at 07d22e701cc96823ae0fb53251832691ff5e073e. The four out-of-tree ZIP SHA256 values in radial order are b5606ee34b1ae6874d238066c410c8c89b64b005b82aac3a0612851c37fd2b0c, ba6dd3af069f57b6f1071c029c5f15f8c8c670d5672905a64e5a1bf459ff2db4, fcd3473bbc2ee7f9747ead75bca08d3cb4c8d5ac5b02278d03fb4d7f25c5ee5e, and a89e9fcc1e37197dcc9cfc5a00fef0932cc53720361496294a834250342618b2.\n"}]},{"num":2016,"message":"Refine the balanced physical Cauchy movie on one strictly hyperbolic metric","entry":"[R2016](results/R2016-three-physical-spectral-developments-on-one-strictly-hyperbolic-shoulder.md) Three nested same-metric grids give 328.37, 27.75 and 3.59 ppm Fourier peaks at the final hyperbolic latitude, with all material traces saved.","log":"Three actual balanced developments on one fixed numerical metric reach x=1.6875 with 17, 33 and 65 phases. The independent fourth-order audit still exceeds one ppm. The finest sampled physical curvature over nine latitudes is at most 2.74354.","files":[{"path":"results/R2016-three-physical-spectral-developments-on-one-strictly-hyperbolic-shoulder.md","body":"# R2016. Three physical spectral developments on the same strictly hyperbolic shoulder metric\n\nFix the numerical balancing parameter of R2004 section 1 throughout. On this **one** physical input, [run 48868297246](https://github.com/Rogerhu12/math-research-public/actions/runs/48868297246) integrated both nonlinear Codazzi rows and the Cartesian position and orthonormal frame. All three grids traverse the same interval $0\\le x\\le 27/16$ and the same complete time range; R2012 proves strict negative Gaussian curvature on this whole material domain for the balancing bracket. The negative angular chart remained open in every numerical solve. The runs saved the entire tensor increment, position and frame at both $x=1.6$ and $x=27/16$, with shared material labels.\n\nThe conservative increment derivative uses Fourier modes up to one third of the angular grid size with a smooth twelfth-power high-frequency dissipation. Four overlapping time sections together cover all the stated cosine phases, including both endpoints. The table reports **attained sampled maxima on the last latitude** in ppm of relative Gram operator, computed from derivatives of the developed positions. A centered fourth-order angular derivative gives an independent comparison to the unrestricted Fourier derivative.\n\n| Angular points | Time phases | Fourier, all phases | Fourth order, all phases | Fourier, middle two phase sections |\n|---:|---:|---:|---:|---:|\n| 192 | 17 | 328.368 | 412.899 | 29.370 |\n| 384 | 33 | 27.745 | 113.298 | 1.075 |\n| 768 | 65 | 3.590 | 22.779 | .008551 |\n\nHere the middle two sections cover $t\\in[(1-\\cos(\\pi/4))/2,(1+\\cos(\\pi/4))/2]$. At 768 angular points their largest fourth-order Gram error on the last latitude was 4.198 ppm. Thus the two derivative checks have substantially different finite-grid errors. None of the all-phase levels proves the one-ppm maximum, uniform convergence or existence of a solution on the entire strip. The decreasing sampled maxima apply to this open shoulder with unchanged inputs.\n\nThe physical normal comes from $X_q\\times X_x$ for the actual developed positions. The program differentiates $X_q$ and $X_x$ angularly, differentiates the actual radial velocity using the frame equation, takes the dot products with that normal and computes the principal curvatures with the **physical** Gram tensor. The largest sampled absolute principal curvature on the finest grid over nine audited latitudes and all 65 phases was 2.74354 (rounded up), at $x=.8$, $t=.8865052$. At the last latitude it was below 2.10317. The check neither bounds unsampled points nor rules out nonlocal normal-ball obstructions. Matching the two remaining shoulders to their elliptic caps through the change of type remains necessary.\n\nReproduce with .github/workflows/larger-6b811939-osc-frozen-metric.yml at 10a5f37c2c55c3c77567d26eb5e4859502990e9b. The four out-of-tree ZIP SHA256 values in time-section order are d58f0a57e3b47e5c2252ccf4496aebce5129995cdda01586713d7688c97f7299, 9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde, 7d971b3d080cfabc9f1082f7076ef1cdecef46fb938b7a6bb6e5f0f6ecad80c1, and 51cfe6edaa9b81f3fa0ab6aba6b2577abd7f3836489f776d2c38a4df7b6c0b2d.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
