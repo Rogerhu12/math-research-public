@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ca1aec11b11ccbc49547172559340f89741c9ac5
+最近读过的提交：ac11f9715dae19ff6bdfcc5111d8789914af9d56
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,14 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1857：Algebraic contact and every Cartier component of the original normalized division inverse
-
-全连通核的归一逆差分在每层每个 Cartier 分量超越，并给代数接触阶和筒内真单位的统一深度估计。[完整证明](results/R1857-algebraic-approximation-on-the-full-connected-division-schemes-and-the-cartier-trace-of-the-marked-inverse.md)。
-
-### R1858：Independent singular residues of one derived Robert class with the full usual Selmer group locally zero
-
-真实 Robert 导数在同一辅助素数的全部有向奇异留数恰组成原研究处行生成的群环理想，同时整个通常 Selmer 群在该素数局部化为零。去除全部分解群后仍有幂次多的整独立平移，最后到基域的一次合迹为零。[完整证明](results/R1858-independent-singular-residues-of-one-derived-robert-class-with-the-full-usual-selmer-group-locally-zero.md)。
 
 ### R1859：The logarithmic potential on the quaternary cone and its tangent correction
 
@@ -47,3 +39,7 @@
 ### R1863：One incoming trace of the two-logarithm sum recovers every active line weight
 
 取 a=28N，先固定 p 和充分大的 q，再取充分大的 r。双对数求完整 q 入边和后，保留 r 出边可同步恢复每个有效 q 线权模常数，协向量映射秩至少为 p q³ 的固定正常数倍。任意非零 b 的实际读数在正比例于 r 的方向上非零，仍须控制下一次范数与格求和。[完整证明](results/R1863-one-incoming-trace-of-the-two-logarithm-sum-recovers-every-active-line-weight.md)。
+
+### R1864：The fixed cubic Robert class and primitive two-place cups at all sufficiently large inert study primes
+
+固定 S₃ 域 K(∛10) 上，原 E225 的两非平三次分量由 E22500 和 E144 的非零中央值校准。原 Robert 类与同一系统导数的两地 Weil 杯在所有充分大惯性研究素数、所有精度均本原，新增辅助层仍可在研究处完全分裂。[完整证明](results/R1864-the-fixed-cubic-robert-class-and-primitive-two-place-cups-at-all-sufficiently-large-inert-study-primes.md)。
