@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1852（A weight-three test on one fixed level with all moving primes removed）**。加一维并在研究素数取自对偶格，单个和两个惯性对数同时降到固定权三，固定层不含研究素数和辅助素数。[完整证明](results/R1852-a-weight-three-test-on-one-fixed-level-with-all-moving-primes-removed.md)。
+
 - **R1851（A growing rank after the full genus sum on a common finite quadric）**。按原质量合并全部格的方向标记矩阵有无界秩。两个整数标记在反向格上留下二元范数方程，得到任意小损失的平方根下界。[完整证明](results/R1851-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md)。
 
 - **R1850（Isolating one logarithm after the entire norm and prime shell sums at a fixed direction）**。固定方向后在整个同范数壳和原研究素数壳上，用原整数标记可隔离单个真实对数。在正比于辅助素数多个方向各有正比于研究素数多个非零标记。[完整证明](results/R1850-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md)。
