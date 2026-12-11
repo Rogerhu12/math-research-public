@@ -33,15 +33,15 @@
   "outer": 1.4838,
   "sources": [
     {
-      "id": 16502594251,
-      "zip": "4218c62d952e58cfef8028bb629d4bb1552ffe83e92d8328259cc89fa4b3ea3d",
-      "sha": "3a45db1753a2ac4718478dcae81dc806270679b8cdbf717bba647d20b67c9e9e",
-      "input": "annulus/dense-actual.npz"
+      "id": 16507246606,
+      "zip": "4a73a8680f338e056341da84a09f888fb597b47565a9a9efde22f38940935101",
+      "sha": "ed5afa3459bfac95157329eae51d0cc879f1000658370ee218cfa625bdb20383",
+      "input": "annulus/latitude-live.npz"
     }
   ],
   "hinge": 0.0005,
   "radial_soft": 0.00015,
-  "continuation": "Use the accepted supports at three clocks, then vary both h and the nonplanar height z of each material latitude. Recover the entire physical longitude by arclength, remove both shared log scales analytically, and guard the actual horizontal slice normal curvature and both principal curvatures. Fit one common profile across the selected clocks and recheck it at all seventeen times. Check the full post-centering energy derivative below the 1e-8 scale where the near-active curvature penalties still dominate a centered difference. Keep the original threshold unchanged.",
+  "continuation": "Continue the actual accepted 31st iterate. The independent grid hit a horizontal positivity failure. Record the signed margins on this input and apply the homogeneous polynomial shape guard plus soft positive lower bounds on both projections, horizontal curvature and vertical velocity. Always report the true ratio separately.",
   "polar_cutoff": 0.09,
   "physical_times": [
     0,
@@ -72,10 +72,12 @@
     {
       "times": [
         0,
+        0.25,
         0.5,
+        0.75,
         1
       ],
-      "angles": 56,
+      "angles": 73,
       "off": [
         0.04,
         0.255,
@@ -83,16 +85,18 @@
         0.743,
         0.95
       ],
-      "steps": 31,
-      "mu": 0.000024,
+      "steps": 33,
+      "mu": 0.0001,
       "speed": 28,
       "shear": 24,
       "circumference": 28,
-      "bend": 290,
+      "bend": 440,
       "price": 465,
       "focus": 0.974,
-      "hinge": 0.0035,
-      "radial_soft": 0.001
+      "hinge": 0.005,
+      "radial_soft": 0.001,
+      "shift": 0.221,
+      "orient": 360
     },
     {
       "times": [
@@ -102,7 +106,7 @@
         0.75,
         1
       ],
-      "angles": 76,
+      "angles": 91,
       "off": [
         0.018,
         0.14,
@@ -112,24 +116,26 @@
         0.849,
         0.978
       ],
-      "steps": 42,
-      "mu": 0.000019,
+      "steps": 39,
+      "mu": 0.0001,
       "speed": 29,
       "shear": 23,
       "circumference": 27,
-      "bend": 450,
+      "bend": 720,
       "price": 780,
       "focus": 0.977,
-      "hinge": 0.003,
-      "radial_soft": 0.001
+      "hinge": 0.005,
+      "radial_soft": 0.001,
+      "shift": 0.221,
+      "orient": 690
     }
   ],
   "derivative_steps": [
-    5e-9,
-    2e-9,
+    3e-8,
+    1e-8,
+    4e-9,
     1e-9,
-    6e-10,
-    3e-10,
-    1.5e-10
+    7e-10,
+    5e-10
   ]
 }
