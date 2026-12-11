@@ -1,0 +1,283 @@
+name: Read the fixed-sphere Codazzi response from physical mean curvatures
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whole-sphere-codazzi-moments.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  moments:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    env:
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "2"
+    steps:
+      - name: Read the governing changes before the length proof
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/checkout@v4
+        with:
+          ref: 9489d851212e9073c3d6ef7fdc22506bc136aad5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /.github/workflows/larger-6b811939-spatial-four-fans-1661.yml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48822680241
+          name: coupled-complete-cap-quint-0
+          path: ${{ runner.temp }}/codazzi-state
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Restore the locked physical jets and read the global scalar response
+        run: |
+          set -euo pipefail
+          base="$RUNNER_TEMP/codazzi-sphere"
+          mkdir -p "$base"
+          supplier=".github/workflows/larger-6b811939-spatial-four-fans-1661.yml"
+          test "$(git hash-object "$supplier")" = 853efbd1e0551faf21f959b539e204d34a2bc25d
+          cp "$supplier" "$base/supplier.yml"
+          cp "$(find "$RUNNER_TEMP/codazzi-state" -name coupled-state.npz -print -quit)" "$base/coupled-state.npz"
+          cd "$base"
+          python - <<'RESTORE_JETS'
+          from pathlib import Path
+          src=Path("supplier.yml").read_text().splitlines()
+          for name,tag in [("angular_panels.py","ANGULAR_SOURCE"),("seam_sweep.py","SEAM_SWEEP"),("physical_jets.py","TRUE_JETS")]:
+              start=src.index("          cat > "+name+" <<'"+tag+"'")+1
+              stop=src.index("          "+tag,start)
+              Path(name).write_text("\n".join(line[10:] for line in src[start:stop])+"\n")
+          RESTORE_JETS
+          cat > codazzi_moments.py <<'PHYSICAL_MOMENTS'
+          """Read Galerkin Codazzi responses and weak Gauss moments on the actual fixed R2118 sphere."""
+          import hashlib
+          import json
+          from math import pi
+          from pathlib import Path
+
+          import numpy as np
+          from numpy.polynomial.legendre import leggauss
+
+          import angular_panels as ap
+          from physical_jets import pjets
+
+
+          TIMES = [0, .25, .5, .75, 1]
+          LEVELS = [2, 3, 4]
+          STATE = "99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6"
+
+
+          def grid(edges, order):
+              e = np.unique(edges)
+              x, w = leggauss(order)
+              mid, rad = (e[:-1]+e[1:])/2, np.diff(e)/2
+              return (mid[:, None]+rad[:, None]*x).ravel(), (rad[:, None]*w).ravel()
+
+
+          def triples(d):
+              return [(a, b, d-a-b) for a in range(d+1) for b in range(d-a+1)]
+
+
+          def definitions(level):
+              out = []
+              for d in range(1, level+1):
+                  for e in triples(d):
+                      out.append((d, False, tuple(2*j for j in e)))
+                  for e in triples(d-1):
+                      out.append((d, True, tuple(2*j+1 for j in e)))
+              return out
+
+
+          def norm(v):
+              return np.linalg.norm(v, axis=-1)
+
+
+          def dots(a,b):
+              return (a*b).sum(axis=-1)
+
+
+          def physical_second(j, n, frame_inverse):
+              h = (j[:, 3:6]*n[:, None]).sum(axis=-1)
+              cov = np.stack((h[:, 0], h[:, 1], h[:, 1], h[:, 2]), axis=-1).reshape(-1, 2, 2)
+              return frame_inverse @ cov @ np.swapaxes(frame_inverse, -2, -1)
+
+
+          def charts(order, panels):
+              x, wx = grid(ap.X, order)
+              y, wy = grid(ap.Y, order)
+              q, wq = grid(np.linspace(0, pi/2, panels+1), order)
+              for start in range(0, max(len(x),len(y)), 48):
+                  xx, ww = x[start:start+48], wx[start:start+48]
+                  yy, vv = y[start:start+48], wy[start:start+48]
+                  if not len(xx):
+                      xx, ww = x[:1], np.zeros(1)
+                  if not len(yy):
+                      yy, vv = y[:1], np.zeros(1)
+                  jets = [pjets(xx, yy, q, t) for t in TIMES]
+                  for where, weights, orient in [(slice(None,len(xx)), ww, -1),
+                                                 (slice(len(xx),None), vv, 1)]:
+                      if not np.any(weights):
+                          continue
+                      rows = [v[where].reshape(-1,6,3) for v in jets]
+                      j = rows[0]
+                      derivatives = j[:,1:3]
+                      cross = np.cross(derivatives[:,0], derivatives[:,1])
+                      area = norm(cross)
+                      n = orient*cross/area[:,None]
+                      e = j[:,1]/norm(j[:,1])[:,None]
+                      f = np.cross(n,e)
+                      frame = np.stack((e,f),axis=-1)
+                      inverse = np.linalg.inv(derivatives@frame)
+                      forms = []
+                      for jt in rows:
+                          nn = np.cross(jt[:,1],jt[:,2])
+                          nn *= (orient/norm(nn))[:,None]
+                          forms.append(physical_second(jt, nn, inverse))
+                      yield (j[:,0]/2, e, f, n, np.array(forms), 8*np.outer(weights,wq).ravel()*area)
+
+
+          def features(p,e,f,n,B0,defs):
+              maximum = max(max(d[2]) for d in defs)
+              powers = [[np.ones(len(p))] for _ in range(3)]
+              for axis in range(3):
+                  for _ in range(maximum):
+                      powers[axis].append(powers[axis][-1]*p[:,axis])
+
+              def word(exp):
+                  return powers[0][exp[0]]*powers[1][exp[1]]*powers[2][exp[2]]
+
+              def derivative(exp, axes):
+                  ee = list(exp)
+                  fac = 1.
+                  for axis in axes:
+                      if ee[axis] == 0:
+                          return np.zeros(len(p))
+                      fac *= ee[axis]/2
+                      ee[axis] -= 1
+                  return fac*word(ee)
+
+              A, B, div = [], [], []
+              for _,dual,exp in defs:
+                  gradn = sum(derivative(exp,[a])*n[:,a] for a in range(3))
+                  hh = [gradn*B0[:,0,0],gradn*B0[:,0,1],gradn*B0[:,1,1]]
+                  for i in range(3):
+                      for j in range(i,3):
+                          d = derivative(exp,[i,j])
+                          mult = 1 if i==j else 2
+                          hh[0] += mult*d*e[:,i]*e[:,j]
+                          hh[1] += d*(e[:,i]*f[:,j]+(e[:,j]*f[:,i] if i!=j else 0.))
+                          hh[2] += mult*d*f[:,i]*f[:,j]
+                  a=(hh[0]-hh[2])/2
+                  b=hh[1]
+                  A.append(-b if dual else a)
+                  B.append(a if dual else b)
+                  div.append(np.zeros(len(p)) if dual else hh[0]+hh[2])
+              moments = [word(tuple(2*j for j in exp)) for k in range(4) for exp in triples(k)]
+              return np.array(A).T,np.array(B).T,np.array(div).T,np.array(moments).T
+
+
+          def grams(a,b,w):
+              return 2*(a.T@(w[:,None]*a)+b.T@(w[:,None]*b))
+
+
+          def fit(defs):
+              g=np.zeros((len(defs),len(defs)))
+              rhs=np.zeros((len(defs),len(TIMES)))
+              for p,e,f,n,forms,w in charts(2,18):
+                  a,b,d,_=features(p,e,f,n,forms[0],defs)
+                  g+=grams(a,b,w)
+                  hh=np.trace(forms,axis1=2,axis2=3).T/2
+                  rhs+=d.T@(w[:,None]*(hh-hh[:,0:1]))
+              ans=[]
+              for level in LEVELS:
+                  k=sum(r[0]<=level for r in defs)
+                  scale=np.sqrt(np.diag(g)[:k])
+                  assert scale.min()>0
+                  gn=g[:k,:k]/scale[:,None]/scale[None,:]
+                  lam,v=np.linalg.eigh((gn+gn.T)/2)
+                  keep=lam>lam.max()*1e-11
+                  coeff=(v[:,keep]@((v[:,keep].T@(rhs[:k]/scale[:,None]))/lam[keep,None]))/scale[:,None]
+                  print("FIT",level,k,int(keep.sum()),float(lam[keep].min()),flush=True)
+                  ans.append((k,coeff,int(keep.sum()),float(lam[keep].min())))
+              return ans
+
+
+          def main():
+              assert hashlib.sha256(Path("coupled-state.npz").read_bytes()).hexdigest()==STATE
+              defs=definitions(max(LEVELS))
+              fits=fit(defs)
+              all_defs=definitions(max(LEVELS)+1)
+              nt=len(TIMES)
+              nk=len(all_defs)
+              nm=sum(len(triples(k)) for k in range(4))
+              normalizers=np.zeros(nm)
+              hold_norm=np.zeros(nk)
+              nref=np.zeros((nt,nm))
+              result=[]
+              for k,coeff,rank,low in fits:
+                  result.append(dict(signed=np.zeros((nt,nm)),hold=np.zeros((nt,nk)),
+                                     gauss_peak=np.zeros(nt),kappa=np.zeros(nt),B_peak=np.zeros(nt),
+                                     positive_weight=0.,rank=rank,basis_dimension=k,lowest_kept=low))
+              for p,e,f,n,forms,w in charts(3,21):
+                  a,b,d,mom=features(p,e,f,n,forms[0],all_defs)
+                  normalizers+=mom.T@w
+                  hold_norm+=2*(a*a+b*b).T@w
+                  hh=np.trace(forms,axis1=2,axis2=3)/2
+                  olda=(forms[:,:,0,0]-forms[:,:,1,1])/2
+                  oldb=forms[:,:,0,1]
+                  dH=hh-hh[:1]
+                  K=hh[0]**2-olda[0]**2-oldb[0]**2
+                  raw=K[None,:]-(hh**2-olda**2-oldb**2)
+                  nref+=(raw*w[None,:])@mom
+                  for idx,(k,coef,_,_) in enumerate(fits):
+                      r=result[idx]
+                      da=(a[:,:k]@coef).T
+                      db=(b[:,:k]@coef).T
+                      aa=olda[0]+da
+                      bb=oldb[0]+db
+                      delta=K[None,:]-(hh**2-aa**2-bb**2)
+                      r["signed"]+=(delta*w[None,:])@mom
+                      r["hold"]+=2*((da*w[None,:])@a+(db*w[None,:])@b)-(dH*w[None,:])@d
+                      r["gauss_peak"]=np.maximum(r["gauss_peak"],np.abs(delta).max(axis=1))
+                      r["kappa"]=np.maximum(r["kappa"],(np.abs(hh)+np.hypot(aa,bb)).max(axis=1))
+                      r["B_peak"]=np.maximum(r["B_peak"],np.hypot(aa-olda,bb-oldb).max(axis=1))
+                      r["positive_weight"]+=float(w.sum())
+              assert np.all(normalizers>0) and np.all(hold_norm>0)
+              out={"state":STATE,"times":TIMES,"area":float(normalizers[0]),
+                   "moment_exponents":[[2*j for j in ex] for k in range(4) for ex in triples(k)],
+                   "raw_normalized_moments":(nref/normalizers).tolist(),"levels":[]}
+              for i,r in enumerate(result):
+                  k=r["basis_dimension"]
+                  signed=r.pop("signed")/normalizers
+                  hold=r.pop("hold")/np.sqrt(hold_norm)[None,:]
+                  item={name:(v.tolist() if isinstance(v,np.ndarray) else v) for name,v in r.items()}
+                  item.update(level=LEVELS[i],normalized_moments=signed.tolist(),
+                              included_weak_codazzi_residual=np.abs(hold[:,:k]).max(axis=1).tolist(),
+                              independent_outer_weak_codazzi_residual=np.abs(hold[:,k:]).max(axis=1).tolist())
+                  out["levels"].append(item)
+                  print("PROBE",LEVELS[i],"Gauss",item["gauss_peak"],"moment",np.abs(signed).max(axis=1).tolist(),
+                        "outerCodazzi",item["independent_outer_weak_codazzi_residual"],"curvature",item["kappa"],flush=True)
+              target=Path("codazzi-moments.json")
+              target.write_text(json.dumps(out,separators=(",",":"),allow_nan=False)+"\n")
+              print("JSON_SHA256",hashlib.sha256(target.read_bytes()).hexdigest(),flush=True)
+
+
+          if __name__=="__main__":
+              main()
+          PHYSICAL_MOMENTS
+          python -u codazzi_moments.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-sphere-physical-codazzi-moments
+          path: ${{ runner.temp }}/codazzi-sphere/codazzi-moments.json
