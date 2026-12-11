@@ -145,6 +145,11 @@ def radial_gram_class(z,z0):
 def run(actual,grid,cylinder,r,output,previous,parent,times,contact):
     import os
     root=Path(os.environ.get('GITHUB_WORKSPACE','.'))/'auxiliary'
+    completed=list(root.rglob('five-band-physical-latitude-corrections-with-signed-foot-constraints.npz'))
+    if completed:
+        if len(completed)!=1:raise ValueError('ambiguous attained finite-cone latitude field')
+        from r940_reconstruct_the_complete_covariant_two_jets_of_true_fifth_sphere_latitudes_from_their_bishop_frames import solve
+        return solve(actual,grid,cylinder,r,output,completed[0],times,contact,DiskFields())
     archives=list(root.rglob('clamped-nonrigid-fifth-latitude-world-fields.npz'))
     if archives:
         if len(archives)!=1:raise ValueError('ambiguous recovered spatial velocity field')
