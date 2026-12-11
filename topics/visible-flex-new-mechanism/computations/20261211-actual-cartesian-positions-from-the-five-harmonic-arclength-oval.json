@@ -5,16 +5,11 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.299,
+  "R": 0.30436,
   "knots": [
     0,
-    0.00171,
-    0.00392,
-    0.00615,
     0.008,
-    0.0124,
     0.019,
-    0.02331,
     0.029,
     0.041,
     0.054727,
@@ -74,8 +69,8 @@
   ],
   "schedule": [
     {
-      "steps": 31,
-      "angles": 98,
+      "steps": 32,
+      "angles": 101,
       "off": [
         0.047,
         0.326,
@@ -83,37 +78,38 @@
         0.909
       ],
       "shift": 0.257,
-      "spec": 3.7,
-      "threshold": 6.8e-7,
-      "hinge": 0.0015,
+      "spec": 1.95,
+      "threshold": 0.0000018,
+      "hinge": 0.005,
       "price": 26,
       "orient": 2.8,
-      "mu": 2.3e-8,
+      "mu": 6e-10,
       "bend": 3.5,
-      "focus": 0.979
+      "focus": 0.974
     },
     {
-      "steps": 44,
-      "angles": 119,
+      "steps": 61,
+      "angles": 131,
       "off": [
-        0.031,
-        0.213,
-        0.451,
-        0.658,
-        0.895
+        0.012,
+        0.147,
+        0.31,
+        0.59,
+        0.763,
+        0.948
       ],
       "shift": 0.724,
-      "spec": 5.4,
-      "threshold": 4.8e-7,
-      "hinge": 0.0015,
+      "spec": 2.7,
+      "threshold": 4.5e-7,
+      "hinge": 0.003,
       "price": 30,
       "orient": 3,
-      "mu": 1.3e-8,
+      "mu": 3.1e-11,
       "bend": 4.2,
-      "focus": 0.979
+      "focus": 0.974
     }
   ],
-  "continuation": "Enclose both full marked disks of the final axis-resolved physical pair without further modification. Check positivity at one part per million against their common arithmetic mean. Include both signs of curvature, the entire tube and the actual initial diameter.",
+  "continuation": "Only two groups of 256 angular panels contained depth-17 unresolved focal tests in the 4096-panel run. Cover all radii and all times on those groups on a twice finer angular cover with a .30436 unscaled tube; the other groups already have .3045.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -150,12 +146,7 @@
     0.04631351431,
     2.19991413,
     3.0929461514,
-    3.08799686,
-    3.107134,
-    0.2445941,
-    0.3346111,
-    0.0165,
-    0.0252
+    3.08799686
   ],
   "ys": [
     0.069749,
@@ -187,18 +178,9 @@
     0.5077835,
     0.14349712,
     0.14216831,
-    0.115546,
-    0.000214,
-    0.000715,
-    0.001712,
-    0.00206215385,
-    0.113702,
-    0.309219,
-    0.001361,
-    0.002521,
-    0.37671
+    0.115546
   ],
-  "outer": 1.4905,
+  "outer": 1.4945,
   "speed_knots": [
     0,
     0.032,
@@ -220,9 +202,9 @@
   "sources": [
     {
       "input": "annulus/pair-1.npz",
-      "sha": "ae95cece8742bf096a85db268a7d8393377f03c030d2528aa64cb2408599cede",
-      "id": 16570594273,
-      "zip": "2a03ecb939c1f0e4052e05b905490777f72d8bffe41ebe47a9d43bdf8e62531e"
+      "sha": "03de00cd2c5aed06e6543e6dc45bd4336b0507ef395e44fa61c2e9965a3ad4b0",
+      "id": 16563660775,
+      "zip": "e500413c29082c71a2c2090689841f2eccbd3e8b779f1e346e0e241e3224aa92"
     }
   ],
   "gap": 0.8988,
@@ -268,131 +250,43 @@
   "odd_terms": 12,
   "chunk": 380,
   "source_space": {
-    "modes": 29,
-    "odd_terms": 12,
     "knots": [
       0,
-      0.00171,
-      0.00392,
-      0.00615,
       0.008,
-      0.0124,
       0.019,
-      0.02331,
-      0.029,
       0.041,
       0.054727,
       0.063,
       0.078,
-      0.095,
       0.121,
       0.13492,
-      0.149,
       0.175,
       0.206,
       0.242,
       0.254166,
-      0.271,
       0.319,
       0.331482,
-      0.366,
       0.398,
-      0.437,
       0.479,
       0.505,
       0.565,
-      0.594,
       0.652,
-      0.691,
       0.743,
       0.83,
-      0.873,
       0.896,
       0.948,
-      0.962,
       0.98,
       1
-    ]
+    ],
+    "modes": 20,
+    "odd_terms": 9
   },
-  "polish": [
-    {
-      "angles": 295,
-      "off": [
-        0.007,
-        0.102,
-        0.212,
-        0.322,
-        0.414,
-        0.507,
-        0.593,
-        0.691,
-        0.816,
-        0.908,
-        0.985
-      ],
-      "shift": 0.633,
-      "penalties": [
-        [
-          1100,
-          3,
-          0.55
-        ],
-        [
-          1300,
-          4,
-          0.57
-        ],
-        [
-          750,
-          6,
-          0.61
-        ]
-      ]
-    },
-    {
-      "angles": 382,
-      "off": [
-        0.016214285714285716,
-        0.08764285714285715,
-        0.15907142857142856,
-        0.23049999999999998,
-        0.30192857142857144,
-        0.3733571428571429,
-        0.4447857142857143,
-        0.5162142857142857,
-        0.5876428571428571,
-        0.6590714285714286,
-        0.7305,
-        0.8019285714285714,
-        0.8733571428571428,
-        0.9447857142857143
-      ],
-      "shift": 0.263,
-      "penalties": [
-        [
-          1050,
-          4,
-          0.59
-        ],
-        [
-          840,
-          6,
-          0.62
-        ],
-        [
-          620,
-          9,
-          0.61
-        ]
-      ]
-    }
-  ],
-  "limit": 0.000001,
+  "limit": 0.00000325,
   "passes": [
     {
-      "panels": 3584,
-      "order": 13,
-      "depth": 11
+      "panels": 8192,
+      "order": 12,
+      "depth": 19
     }
   ]
 }
