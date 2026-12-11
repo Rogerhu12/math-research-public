@@ -171,3 +171,5 @@
 - [R2004](results/R2004-full-metric-cauchy-development-reaches-the-first-parabolic-latitude.md) Both full balanced Cauchy evolutions reach the first sampled curvature transition at 1.68984. On the 320-angle, 25-phase section the terminal spectral Gram peak is .0002197.
 
 - [R2143](results/R2143-weak-gauss-moments-for-global-positions-and-curvature.md) Uniform boundedness of the prescribed principal curvatures and uniform weak cancellation of the signed Gauss defect suffice for global maps with vanishing Gram error. Spatial smoothing controls their curvature.
+
+- [R2147](results/R2147-five-physical-curvature-traces-in-a-whole-sphere-codazzi-solve.md) Three Galerkin spaces decrease the worst of twenty signed Gauss moments to .028367 on five phases of the actual sphere. The absolute curvature budget remains exceeded.

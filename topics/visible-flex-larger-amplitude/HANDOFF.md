@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813
+Latest README comparison: 3c34aa076762fee4788ca08c70e93e12b0c788bc
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -21,3 +21,5 @@ Latest README comparison: 07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813
 [R2004](results/R2004-full-metric-cauchy-development-reaches-the-first-parabolic-latitude.md) Both full balanced Cauchy evolutions reach the first sampled curvature transition at 1.68984. On the 320-angle, 25-phase section the terminal spectral Gram peak is .0002197.
 
 [R2143](results/R2143-weak-gauss-moments-for-global-positions-and-curvature.md) Uniform boundedness of the prescribed principal curvatures and uniform weak cancellation of the signed Gauss defect suffice for global maps with vanishing Gram error. Spatial smoothing controls their curvature.
+
+[R2147](results/R2147-five-physical-curvature-traces-in-a-whole-sphere-codazzi-solve.md) Three Galerkin spaces decrease the worst of twenty signed Gauss moments to .028367 on five phases of the actual sphere. The absolute curvature budget remains exceeded.
