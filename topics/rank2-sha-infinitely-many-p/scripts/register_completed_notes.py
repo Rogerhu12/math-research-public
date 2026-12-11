@@ -440,6 +440,33 @@ for item in request.get("entries", []):
     handoff = TOPIC / "HANDOFF.md"
     add = ("\n### R" + str(number) + "：" + item["title"] + "\n\n"
            + item["summary"] + "[完整证明](" + item["result"] + ")。\n")
+    focus = item.get("research_focus")
+    if focus:
+        # Keep the single reviewed line and recent registrations intact.
+        # The optional revision is limited to the existing research overview.
+        overview = handoff.read_text()
+        start = "## 当前直接入口\n"
+        end = "## 新增数学结论\n"
+        if overview.count(start) != 1 or overview.count(end) != 1:
+            raise ValueError("unexpected handoff headings")
+        before, body = overview.split(start)
+        body, after = body.split(end)
+        if focus["previous"].strip() != body.strip():
+            raise ValueError("handoff overview changed; retain the other researcher's text")
+        fresh = before + start + "\n" + focus["overview"].strip() + "\n\n"
+        if len(fresh.encode()) > 8250 or revision_line.search(focus["overview"]):
+            raise ValueError("invalid handoff overview")
+        write_checked(handoff, fresh + end + after)
+        problems = TOPIC / "open.md"
+        old = problems.read_text()
+        first = old.find("\n## ", old.index("\n## ") + 1)
+        if first < 0 or not focus["problem"].startswith("## "):
+            raise ValueError("unexpected open page")
+        revised = old[:first] + "\n" + focus["problem"].strip() + "\n" + old[first:]
+        if len(revised.encode()) >= 30000:
+            raise ValueError("open page too long")
+        write_checked(problems, revised)
+        staged.append(str(problems.relative_to(ROOT)))
     update_handoff(handoff, head, add)
     if len(handoff.read_bytes()) >= 10000:
         raise RuntimeError("HANDOFF exceeds 10 KB")
