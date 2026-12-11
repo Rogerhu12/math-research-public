@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3fe1b387ffcafcc2c100faf61c068f091c5cef57。
+最近读过 README 的提交：3c077dc51fe97032aab6940dcc219992e8895da9。
 
 ## 近期已证明
+
+- [**R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point**](results/R2119-equivariant-cubic-products-at-exponent-twelve-and-a-ray-class-test-for-a-single-original-point.md) 已证明。在指数 12 用相容提升得到实际三次域中的无额外相位乘积。对每个非整点构造包含全部极点的一份理想，得到三个射线类群中同一理想类阶皆整除 c_p≍p⁴ 的约束，且局部同余在一个对数大小 O(p log p) 的固定整数外阶数恰等于极点阶除以 p。有限位计数的充分门槛下降一因子 p。
 
 - [**R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels**](results/R2119-the-full-galois-invariants-of-the-selmer-groups-at-high-projective-levels.md) 已证明。任一有无限阶射影 Frobenius 的接收素数 t，在显式阈值以上，原射影高层 Selmer 的全部 Galois 不变类恰为有理域上允许在 p、t 和真分母素数任意分歧的上同调。剩余维数是 3 加真分母素数个数，再加其中一模 p 且 β 在 Frobenius 上消失的个数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-iwasawa-rank-the-entire-torsion-killed-by-powers-of-the-coefficient-prime-and-weak-leopoldt**](results/R2119-the-iwasawa-rank-the-entire-torsion-killed-by-powers-of-the-coefficient-prime-and-weak-leopoldt.md) 已证明。对相对密度一的固定接收素数，射影塔上的通常 Selmer 对偶模 X 在 Λ 上秩为 2(p+1)，X/pX 在模 p 群代数上秩为 2(p+1)+r。全部 p 主扭结已被 p 杀死，等于剩余核限制逆极限。二阶上同调沿系数包含映射为零，得弱 Leopoldt。
 
-- [**R2119-one-cubic-ratio-across-different-denominator-exponents-and-a-count-independent-of-their-number**](results/R2119-one-cubic-ratio-across-different-denominator-exponents-and-a-count-independent-of-their-number.md) 已证明。固定 p≡1 模三及分母底数 B，对所有 1≤d≤D 的分母 B^{pd} 同时计数。实高度 T≥Cp(1+R)log(2pD log(2B)) 以上的实际 J 至多为 3^{ω(B)}((p−1)/2+O(p² log p/T))，无 D 乘因子。同一理想取向内所有 d 的单位乘积经 d 次根归一后绝对值相同，并有指数差总和界。
-
 ## 当前缺口和工作文件
 
-仍需把这些不变类与实际曲线允许的整体上界比较。
+还须排除实际分母产生的射线类群小阶或给出与原点不相容的局部条件。
 
-计算全部高度的初等因子和松弛处的精确局部贡献。
+比较三次域中的理想关系与不同特征的首系数和主单位深度。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
