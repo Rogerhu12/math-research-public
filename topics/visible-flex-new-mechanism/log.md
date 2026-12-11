@@ -302,3 +302,5 @@
 - A [首个curl真帽与全谱](notes/R940-the-first-accepted-curl-cap-and-its-complete-material-registration.md) 稳定curl已降.328但相对范数.095、焦率1.053，保存真实两阶段并直接优化三Gram及核隐式全导。
 
 - A 在 .github/workflows/ 增加 analytic-oval-full-implicit-derivative.yml，用于独立检验已存真实末场的全族Jac、法矩阵与同一极径材料图，不重跑已受理优化。。
+
+- A [修正极点后的真末场](notes/R940-the-first-physical-pole-family-and-the-corrected-mixed-coefficient.md) 行列式核至2.78e−16，全谱仍.04168、焦量1.0943，已保留完整系数换更大共同张量空间。
