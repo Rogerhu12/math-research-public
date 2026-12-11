@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-simultaneous-archimedean-bounds-for-the-two-separating-products-at-every-height**（已证明）：[完整证明](results/R2119-simultaneous-archimedean-bounds-for-the-two-separating-products-at-every-height.md)。无高度限制，除 Oε(p^{2/3+ε}) 个斜率外，两种分离 theta 乘积在复处的绝对值对数大小同时为 O(p^{2/3}+(H+log p)p^{-2/3})=o(H)。用短周期及唯一极近的带标架 CM 周期分开控制。
+
+复数处损失已可忽略，仍需限制有限处少量素数或小判别式方向吸收全部高度的可能。
+
 **R2119-archimedean-proximity-to-a-marked-cm-graph-in-the-rectangular-determinant**（已证明）：[完整证明](results/R2119-archimedean-proximity-to-a-marked-cm-graph-in-the-rectangular-determinant.md)。将指定范数 m 的可提升深度估计扩展到复周期，允许与所有有限处同时求和。复处只计同一 Cartan 标架对齐的 CM 点，不对其余 CM 点作断言。
 
 还需证明很多退化的图在复处确实靠近同一个对齐 CM 周期，且排除图商在 Siegel 尖点的集中。

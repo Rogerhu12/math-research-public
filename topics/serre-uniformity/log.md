@@ -67,3 +67,9 @@
 还需证明很多退化的图在复处确实靠近同一个对齐 CM 周期，且排除图商在 Siegel 尖点的集中。
 用最短周期和约化后非对角元估计，逐个控制两种 theta 截面的复数绝对值。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 03:11:04 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-archimedean-bounds-for-the-two-separating-products-at-every-height
+无高度限制，除 Oε(p^{2/3+ε}) 个斜率外，两种分离 theta 乘积在复处的绝对值对数大小同时为 O(p^{2/3}+(H+log p)p^{-2/3})=o(H)。用短周期及唯一极近的带标架 CM 周期分开控制。
+复数处损失已可忽略，仍需限制有限处少量素数或小判别式方向吸收全部高度的可能。
+以乘积除子的整系数局部方程提取截断投影，估计可分担深接触的不同方向数。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
