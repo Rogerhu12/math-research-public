@@ -1,0 +1,320 @@
+name: Develop a closed signed-center separator and fit its whole relative moving mesh
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-signed-separator-moving-whole-mesh.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  whole:
+    name: Develop a closed signed-center separator and fit its whole relative moving mesh ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["short","wide"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      CROWN_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Extract the signed separator, register the moving material cuff and fit the whole disk
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > crown_core.py <<'HARD_CROWN'
+          """Develop one complete moving Enneper crown and fit the complementary disk in the same material coordinates."""
+          from pathlib import Path
+          import os, json, hashlib
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from scipy.spatial import cKDTree
+          from scipy.optimize import minimize
+          from numpy.polynomial import Polynomial as Poly
+          
+          WORD=os.environ['CROWN_WORD'];REFINED=WORD=='wide';R=1.2
+          WIDTH=.014 if REFINED else .006
+          TAU=.468;TWOPI=2*np.pi;CQ=-np.pi/8;W=.101
+          def wrap(x):return (x+np.pi)%TWOPI-np.pi
+          def smooth(x):
+              x=np.asarray(x);a=np.exp(-1/np.maximum(x,1e-6));b=np.exp(-1/np.maximum(1-x,1e-6))
+              return np.where(x<=0,0,np.where(x>=1,1,a/(a+b)))
+          def crowncontrol(q):
+              x=wrap(q-CQ)
+              main=np.exp(-(x/.018)**2)*smooth((.061-abs(x))/.020)
+              y=(x-.070)/.009
+              second=np.where(abs(y)<1,np.exp(1-1/np.maximum(1-y*y,1e-7)),0)
+              return main+.17*second
+          def cg(v,z):return np.stack((v.real,v.imag,z),-1)
+          def radial(r,q,t):
+              a=t*np.pi/4;w=q+a;c=np.exp(1j*w);rot=np.exp(1j*a);p=cg(rot*(r/c-r**3*c**3/3),r*r*np.cos(2*w))
+              E=cg(rot*(1/c-r*r*c**3),2*r*np.cos(2*w))/(1+r*r)
+              T=cg(rot*(-1j/c-1j*r*r*c**3),-2*r*np.sin(2*w))/(1+r*r)
+              N=np.cross(E,T);h=r*(1+r*r);hp=(1+3*r*r)/(1+r*r)
+              k=2/(1+r*r)**2;m=k*np.sin(2*w);n=k*np.cos(2*w);l=-n
+              return p,E,T,N,m,n,l,h,hp
+          def realr(s):
+              r=R+s/(1+R*R)
+              for i in range(5):r-=(r+r**3/3-R-R**3/3-s)/(1+r*r)
+              return r
+          def qgrad(x,h):
+              y=np.gradient(x,h,axis=0,edge_order=2)
+              y[2:-2]=(x[:-4]-8*x[1:-3]+8*x[3:-1]-x[4:])/(12*h)
+              return y
+          class Rim:
+              def __init__(self,t,n=169):
+                  q=CQ+np.linspace(-W,W,n);dq=q[1]-q[0];cut=crowncontrol(q);dt=WIDTH/(96 if n<240 else 192)
+                  self.q=q;self.t=t
+                  P,E,T,N,m0,n0,l,h,hp=radial(R,q,t)
+                  def guard(s):
+                      r=realr(s);p,e,b,nn,m,n,l,h,hp=radial(r,q,t)
+                      return np.column_stack((0*q+h,0*q+hp,m,n,p,e,b,nn))
+                  y=guard(0)
+                  def rhs(s,Y):
+                      H,Hp,m,n=Y[:,:4].T
+                      p,e,b,nn=[Y[:,i:i+3] for i in (4,7,10,13)]
+                      r=realr(s);K=-4/(1+r*r)**4+.14*smooth(s/WIDTH/.74)*cut
+                      l=(K+m*m)/n
+                      return np.column_stack((Hp,-K*H,qgrad(l,dq)/H-2*Hp/H*m,qgrad(m,dq)/H+Hp/H*(l-n),
+                                  e,l[:,None]*nn,m[:,None]*nn,-l[:,None]*e-m[:,None]*b))
+                  for i in range(round(WIDTH/dt)):
+                      s=dt*i;k1=rhs(s,y);k2=rhs(s+dt/2,y+dt*k1/2);k3=rhs(s+dt/2,y+dt*k2/2);k4=rhs(s+dt,y+dt*k3)
+                      y+=dt/6*(k1+2*k2+2*k3+k4)
+                      ref=guard(s+dt);y[:3]=ref[:3];y[-3:]=ref[-3:]
+                  ref=guard(WIDTH);self.diff=CubicSpline(q,y-ref,axis=0)
+                  H,Hp,m,n=y[:,:4].T;r=realr(WIDTH);K=-4/(1+r*r)**4+.14*cut
+                  P,E,T,N=[y[:,i:i+3] for i in (4,7,10,13)]
+                  err=qgrad(P,dq)-H[:,None]*T
+                  self.check=dict(fine_q=n.size,maxK=float(K.max()),minK=float(K.min()),min_n=float(n.min()),
+                       max_l=float(np.max(abs((K+m*m)/n))),space_q=float(np.max(np.linalg.norm(err[4:-4],axis=1))),
+                       max_orth=float(np.max(abs(np.sum(E*T,axis=1)))),det=float(np.min(np.sum(np.cross(E,T)*N,axis=1))))
+              def full(self,q):
+                  q=np.asarray(q);r=realr(WIDTH);p,e,b,nn,m,n,l,h,hp=radial(r,q,self.t);K=-4/(1+r*r)**4+.14*crowncontrol(q)
+                  ref=np.column_stack((0*q+h,0*q+hp,m,n,p,e,b,nn));z=CQ+wrap(q-CQ);inside=abs(z-CQ)<=W
+                  ref[inside]+=self.diff(z[inside]);m,n=ref[:,2:4].T
+                  # Away from the solved window the Enneper formula stays regular even when n=0.
+                  l[inside]=(K[inside]+m[inside]**2)/n[inside]
+                  return ref[:,4:7],ref[:,7:10],l[:,None]*ref[:,13:16]
+          HARD_CROWN
+          cat > separator.py <<'SEPARATOR_MESH'
+          """A physical signed-center separator mesh with an exact moving two-jet cuff and finite common-edge-metric correction."""
+          import os, json
+          from pathlib import Path
+          import numpy as np
+          from scipy.spatial import cKDTree
+          from scipy.sparse import coo_matrix, diags
+          from scipy.sparse.csgraph import connected_components
+          from scipy.sparse.linalg import splu
+          from skimage.measure import marching_cubes
+          from crown_core import Rim, WIDTH, realr, radial, cg, R
+          
+          WORD=os.environ['CROWN_WORD']
+          FINE=WORD=='wide'
+          TAU=.4799
+          n=91 if FINE else 75
+          nq=268 if FINE else 196
+          rclip=1.227
+          rsource=1.265
+          step=4.90/(n-1)
+          phases=np.linspace(0,1,9)
+          history=[]
+          def record(data):
+              history.append(data)
+              Path('separator.json').write_text(json.dumps(history,allow_nan=False)+'\n')
+              print('SEPARATOR',json.dumps(data,allow_nan=False),flush=True)
+          def world(z):
+              r2=abs(z)**2
+              return cg(z.conj()-z**3/3,(z*z).real),cg(2*z,r2-1)/(1+r2)[...,None]
+          def polar_nodes(radius):
+              q=2*np.pi*np.arange(nq)/nq
+              r=np.linspace(0,radius,70)
+              return np.unique((r[:,None]*np.exp(1j*q)).ravel())
+          def oriented_mesh(verts,faces):
+              edge=np.sort(np.concatenate([faces[:,[0,1]],faces[:,[1,2]],faces[:,[2,0]]]),axis=1)
+              graph=coo_matrix((np.ones(len(edge)),edge.T),shape=(len(verts),len(verts))).tocsr()
+              nc,lab=connected_components(graph,directed=False)
+              chosen=lab[np.argmin(np.linalg.norm(verts,axis=1))]
+              keep=lab==chosen;idx=np.cumsum(keep)-1
+              return verts[keep],idx[faces[keep[faces[:,0]]]],nc
+          def get_seed():
+              zz=polar_nodes(rsource);P,N=world(zz)
+              inn=cKDTree(P-TAU*N);out=cKDTree(P+TAU*N);tree=cKDTree(P)
+              axis=np.linspace(-2.45,2.45,n)
+              yz=np.stack(np.meshgrid(axis,axis,indexing='ij'),-1)
+              field=[]
+              for x in axis:
+                  X=np.concatenate((np.full((n,n,1),x),yz),-1)
+                  a=inn.query(X)[0];b=np.minimum(out.query(X)[0],np.maximum(2.399+TAU-np.linalg.norm(X,axis=2),0))
+                  field.append(a-b)
+              full,faces,_,_=marching_cubes(np.asarray(field),level=0,spacing=(step,step,step),allow_degenerate=False)
+              full,faces,nc=oriented_mesh(full-2.45,faces)
+              def proj(X):
+                  z=zz[tree.query(X)[1]].copy()
+                  for _ in range(5):
+                      p,_=world(z);d=p-X
+                      dx=cg(1-z*z,2*z.real);dy=cg(-1j*(1+z*z),-2*z.imag)
+                      dz=(np.sum(dx*d,axis=1)+1j*np.sum(dy*d,axis=1))/(1+abs(z)**2)**2
+                      z-=dz/np.maximum(1,abs(dz)/.07)
+                  return z,np.linalg.norm(world(z)[0]-X,axis=1)
+              z,gap=proj(full);phi=np.maximum(abs(z)-rclip,gap-.09)
+              V=list(full);cut=[];cache={}
+              def cross(i,j):
+                  key=tuple(sorted((i,j)))
+                  if key not in cache:
+                      a=phi[i]/(phi[i]-phi[j]);cache[key]=len(V)
+                      V.append(full[i]+a*(full[j]-full[i]))
+                  return cache[key]
+              for f in faces:
+                  poly=[]
+                  for i,j in zip(f,np.roll(f,-1)):
+                      if phi[i]>=0:poly.append(i)
+                      if (phi[i]>=0)!=(phi[j]>=0):poly.append(cross(i,j))
+                  for l in range(1,len(poly)-1):cut.append((poly[0],poly[l],poly[l+1]))
+              V=np.asarray(V);fc=np.asarray(cut,int);used=np.unique(fc)
+              V=V[used];fc=np.searchsorted(used,fc)
+              edges,count=np.unique(np.sort(np.concatenate([fc[:,[0,1]],fc[:,[1,2]],fc[:,[2,0]]]),axis=1),axis=0,return_counts=True)
+              if count.max()>2:raise ValueError('nonmanifold clipped mesh')
+              border=edges[count==1];adj={}
+              for i,j in border:
+                  adj.setdefault(i,[]).append(j);adj.setdefault(j,[]).append(i)
+              if any(len(nb)!=2 for nb in adj.values()):raise ValueError('rim does not have degree two')
+              rim=[next(iter(adj))];prev=-1
+              while True:
+                  cur=rim[-1];nxt=next(j for j in adj[cur] if j!=prev)
+                  if nxt==rim[0]:break
+                  rim.append(nxt);prev=cur
+                  if len(rim)>len(adj):raise ValueError('open rim walk')
+              if len(rim)!=len(adj):raise ValueError('multiple cut circles')
+              rim=np.array(rim);zr,gap=proj(V[rim]);q=np.angle(zr);dq=np.angle(np.exp(1j*(np.roll(q,-1)-q)))
+              if abs(abs(dq.sum())-2*np.pi)>.01:raise ValueError('incorrect degree on selected physical cuff')
+              # Consistent added triangles follow the oriented boundary of the clipped mesh.
+              test=set(map(tuple,np.concatenate([fc[:,[0,1]],fc[:,[1,2]],fc[:,[2,0]]])))
+              if (rim[0],rim[1]) not in test:rim=rim[::-1];q=q[::-1]
+              start=len(V);layers=[rim,start+np.arange(len(rim)),start+len(rim)+np.arange(len(rim))]
+              tris=list(fc)
+              for outer,inner in zip(layers,layers[1:]):
+                  for j,k in zip(range(len(rim)),np.roll(np.arange(len(rim)),-1)):
+                      tris+= [(outer[k],outer[j],inner[j]),(outer[k],inner[j],inner[k])]
+              record(dict(stage='signed-center-cut',components=int(nc),vertices=len(V),faces=len(fc),euler=int(len(V)-len(edges)+len(fc)),
+                          cuff_vertices=len(rim),min_angle_increment=float(np.min(dq*np.sign(dq.sum()))),
+                          max_cuff_projection_error=float(gap.max()),max_initial_raw_radius=float(np.linalg.norm(V,axis=1).max())))
+              return np.concatenate((V,np.zeros((2*len(rim),3)))),np.asarray(tris),np.concatenate(layers),q
+          def pinned(q,t):
+              rr=Rim(t,329 if FINE else 169)
+              P,E,SS=rr.full(q);ds=rclip+rclip**3/3-(R+R**3/3)-WIDTH
+              xyz=np.concatenate([P+s*E+.5*s*s*SS for s in (ds,ds/2,0)])
+              hor=(xyz[:,0]+1j*xyz[:,1])*np.exp(-1j*np.pi*t/4)
+              return cg(hor,xyz[:,2]),rr.check
+          def normals(x,f):
+              e=x[f[:,1]]-x[f[:,0]];h=x[f[:,2]]-x[f[:,0]]
+              nn=np.cross(e,h);area=np.linalg.norm(nn,axis=1);v=np.zeros_like(x)
+              for j in range(3):np.add.at(v,f[:,j],nn)
+              v/=np.maximum(np.linalg.norm(v,axis=1),1e-14)[:,None]
+              return v,area
+          def stats(x,f,reference,pin,t,skel=None):
+              vn,area=normals(x,f);u=x[f[:,1]]-x[f[:,0]];v=x[f[:,2]]-x[f[:,0]]
+              u0=reference[f[:,1]]-reference[f[:,0]];v0=reference[f[:,2]]-reference[f[:,0]]
+              n0=np.linalg.norm(u0,axis=1);proj=np.sum(u0*v0,axis=1)/np.maximum(n0*n0,1e-25)
+              b0=np.linalg.norm(v0-proj[:,None]*u0,axis=1);b=(v-proj[:,None]*u)/np.maximum(b0,1e-13)[:,None];a=u/np.maximum(n0,1e-13)[:,None]
+              gram=np.stack((np.sum(a*a,axis=1)-1,np.sum(a*b,axis=1),np.sum(b*b,axis=1)-1),axis=1)
+              z=polar_nodes(R)*np.exp(1j*t*np.pi/4);P,N=world(z)
+              X=np.vstack((x,P));NN=np.vstack((vn,N));tree=cKDTree(X)
+              pen=max(TAU-tree.query(X+s*TAU*NN)[0].min() for s in (-1,1))
+              dn=vn[f[:,1]]-vn[f[:,0]];dm=vn[f[:,2]]-vn[f[:,0]]
+              shape=np.linalg.norm(dn,axis=1)/np.maximum(n0,1e-13)+np.linalg.norm(dm-proj[:,None]*dn,axis=1)/np.maximum(b0,1e-13)
+              return dict(time=t,triangle_max=np.max(abs(gram),axis=0).tolist(),triangle_q99=np.quantile(abs(gram),.99,axis=0).tolist(),
+                          area2_min=float(area.min()),radius=float(np.linalg.norm(X,axis=1).max()),sampled_ball_penetration=float(pen),
+                          normal_derivative_in_initial_frame_q99=float(np.quantile(shape,.99)),max_pin_error=float(np.max(abs(x[pin]-skel))) if skel is not None else 0.)
+          def main():
+              ref,f,pin,q=get_seed();p0,details=pinned(q,0);ref[pin]=p0
+              if not np.all(np.isfinite(ref)):raise ValueError('invalid separator reference')
+              I=f[:,[0,1,2]];J=f[:,[1,2,0]];D0=ref[J]-ref[I];_,area=normals(ref,f)
+              w=np.maximum(area,1e-11)[:,None]/np.maximum(np.sum(D0**2,axis=2),(.025*step)**2)
+              ii=I.ravel();jj=J.ravel();val=w.ravel()
+              lap=coo_matrix((np.r_[val,val,-val,-val],(np.r_[ii,jj,ii,jj],np.r_[ii,jj,jj,ii])),shape=(len(ref),len(ref))).tocsc()
+              free=np.setdiff1d(np.arange(len(ref)),pin);fac=splu(lap[free][:,free].tocsc());cross=lap[free][:,pin]
+              mass=np.maximum(lap.diagonal(),1e-8)*.65
+              ballfac=splu((lap[free][:,free]+diags(mass[free])).tocsc())
+              hardz=polar_nodes(R);hardP,hardN=world(hardz)
+              current=ref.copy();frames=[ref.copy()]
+              record(dict(stage='initial-physical',data=stats(ref,f,ref,pin,0.,p0),crown=details))
+              for t in phases[1:]:
+                  goal,details=pinned(q,t);current[pin]=goal
+                  change=32 if FINE else 24
+                  for its in range(1,53 if FINE else 37):
+                      d=current[J]-current[I];M=np.einsum('fic,fid,fi->fcd',d,D0,w)
+                      U,_,V=np.linalg.svd(M);Rr=U@V;U[:,:,-1]*=np.where(np.linalg.det(Rr)<0,-1.,1.)[:,None];Rr=U@V
+                      rd=w[:,:,None]*np.einsum('fij,fkj->fki',Rr,D0);rhs=np.zeros_like(ref)
+                      np.add.at(rhs,jj,rd.reshape(-1,3));np.add.at(rhs,ii,-rd.reshape(-1,3))
+                      if its<=change:
+                          current[free]=fac.solve(rhs[free]-cross@goal)
+                      else:
+                          vn,_=normals(current,f)
+                          xx=np.concatenate((current,hardP));nn=np.concatenate((vn,hardN))
+                          tree=cKDTree(xx);move=np.zeros_like(xx);hits=np.zeros(len(xx))
+                          for sig in (-1,1):
+                              ctr=xx+sig*TAU*nn;dist,near=tree.query(ctr)
+                              active=(dist<TAU-.0002)&(dist>1e-10);key=np.where(active)[0]
+                              dv=((ctr[key]-xx[near[key]])/dist[key,None])*np.minimum(TAU-dist[key],.10)[:,None]
+                              np.add.at(move,key,dv);np.add.at(move,near[key],-dv)
+                              np.add.at(hits,key,1);np.add.at(hits,near[key],1)
+                          corr=.45*move[:len(ref)]/np.maximum(hits[:len(ref),None],1)
+                          # The frozen normal-ball correction is capped in physical space and all true creases are reviewed below.
+                          current[free]=ballfac.solve(rhs[free]-cross@goal+mass[free,None]*(current[free]+corr[free]))
+                      current[pin]=goal
+                      if its==change:record(dict(stage='metric-before-balls',iterations=its,data=stats(current,f,ref,pin,float(t),goal)))
+                  frames.append(current.copy());record(dict(stage='continued',iterations=its,data=stats(current,f,ref,pin,float(t),goal),crown=details))
+                  np.savez_compressed('separator.npz',faces=f,reference=ref,frames=np.asarray(frames),pin=pin,q=q)
+          if __name__=='__main__':
+              try:main()
+              except (ValueError,RuntimeError,np.linalg.LinAlgError) as err:
+                  record(dict(stage='stopped',reason=type(err).__name__+': '+str(err)));raise
+          SEPARATOR_MESH
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 scikit-image==0.25.2
+          python -m py_compile crown_core.py separator.py
+          set +e
+          python -u separator.py
+          status=$?
+          set -e
+          for file in crown_core.py separator.py separator.json separator.npz; do if test -f "$file"; then wc -c "$file"; sha256sum "$file"; fi; done
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-separator-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/crown_core.py
+            ${{ runner.temp }}/separator.py
+            ${{ runner.temp }}/separator.json
+            ${{ runner.temp }}/separator.npz
+          retention-days: 90
