@@ -269,3 +269,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.503.** [Independent variation of the fixed trace derivative and both marked readings](results/R57-503.md). 用 3 处惯性及其复乘共轭独立移动迹导数，再用交换子固定迹而移动标记乘积。两者在给定两张原矩阵时仍独立。正上密度的原二次比较不能含这两个新变量。
 
 - **R57.504.** [The actual marked elliptic curves at level six and the CM poles of the normalization](results/R57-504.md). 有理标记在六级对应两条定义在 Q(√73) 的共轭非复乘曲线，二次同源与其共轭的复合为 −2。归一化函数的极点则在原覆盖上给判别式 −384 的复乘点。
+
+- **R57.505.** [Simultaneous supersingularity at the actual mark with unbounded inert study primes](results/R57-505.md). 细化 Elkies 的符号论证，取实循环商并保留奇剩余次数。得到无穷多个 q≡23 mod 24，原两曲线、标记的全部提升和极点均超奇异。q−1 必有奇数次出现的惰性素因子，所有惰性素因子可同时超过任意给定界。
