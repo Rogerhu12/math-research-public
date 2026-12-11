@@ -1,4 +1,4 @@
-"""Marked conformal log-radius, periodic conjugate, physical curvature and projected log scale on the whole mirror sphere."""
+"""Change the physical surface along Greville-point normals by the actual canonical logarithmic metric moments. No common tensor coefficients in the solve."""
 import numpy as np
 from scipy import sparse as sp
 from pathlib import Path
@@ -387,6 +387,7 @@ class Canonical:
             error=(c*u*u-2*b*u*v0+a*v0*v0)/A
             delta=2*np.arcsinh(.5*np.sqrt(np.maximum(0.,error/jac0)))
             zeta=np.unravel_index(np.argmax(delta),(len(self.y),len(self.idx)))
+            ii,jj=divmod(int(np.argmax(foc)),len(self.idx))
             X=Y[0];inner=X-self.cfg["R"]*N
             score=np.sum(inner*N*[1.,1.,self.cfg["vertical_weight"]],axis=1)
             return dict(clock=float(t),direct=v.tolist(),from_K=predicted,keys=keys,
@@ -395,6 +396,7 @@ class Canonical:
                 jac=float(jac0.min()),flat=float(w.sum()),scale=[float(np.min(logu)),float(np.max(logu))],
                 residual=np.sqrt(np.sum(W0*error)),conformal=float(np.max(delta)),
                 point=[float(self.y[zeta[0]]),float(self.idx[zeta[1]]*8/self.cfg["nodes"])],
+                focal_xy=[float(self.y[ii]),float(self.idx[jj]*8/self.cfg['nodes'])],
                 focal=float(foc.max()),radius=float(np.max(np.linalg.norm(X,axis=1))),support=float(score.min()),
                 time_angular=float(np.min(bd)),area=float(area.sum()))
         if not jac:return v
@@ -469,24 +471,287 @@ def polarity(cfg,times,X,method):
     log("SCALE_SHAPE_DIRECTIONS",relative=probe)
     if max(min(row) for row in probe)>.0002:raise ValueError("canonical scale test")
 
+
+def normal_basis(cfg,X,times):
+    # Each free spline coefficient moves along the true normal at its
+    # own Greville point on the continuous input. Transport its sign
+    # through the half-turn of the horizontal coefficient pair.
+    kn=cfg["radial"];m=cfg["full"]
+    t=np.r_[[0.]*5,kn,[1.]*5]
+    rho=np.array([t[j+1:j+6].mean() for j in range(3,len(t)-9)])
+    assert len(rho)==len(kn)-2
+    angle=4*np.arange(m)/m
+    shifts=[]
+    for time,x in zip(times,X):
+        k=angle-2*time
+        idx=(k%4)*cfg["nodes"]/8
+        body=cap.Whole(cfg,float(time),rho,idx,False)
+        Y=body.jets(x)[0]
+        normal=np.cross(Y[1],Y[2])
+        normal/=np.linalg.norm(normal,axis=1)[:,None]
+        normal[:,:2]*=np.tile(np.where(k<0.,-1.,1.),len(rho))[:,None]
+        Z=sp.vstack([sp.diags(v) for v in normal.T],format="csr")
+        Q=sp.block_diag([sp.eye(3),Z],format="csr")
+        assert Q.shape[0]==len(x)-1
+        shifts.append(Q)
+    return shifts
+
+class Support:
+    def __init__(self,cfg,base,times):
+        self.cfg=cfg;self.X=base;self.times=times;self.D=normal_basis(cfg,base,times)
+        self.nvar=1+len(times)*self.D[0].shape[1]
+        self.forms={}
+        self.grids={}
+        self.chart=Canonical(cfg,**cfg["active_chart"])
+        self.n=len(times)
+        def direction(t):
+            b=CubicSpline(times,np.eye(len(times)),axis=0)(t)
+            q=sp.hstack([v*M for v,M in zip(b,self.D)],format="csr")
+            self.forms[t]=sp.bmat([[sp.csr_matrix((q.shape[0],1)),q],
+                [sp.csr_matrix([[1.]]),sp.csr_matrix((1,q.shape[1]))]],format="csr")
+            self.forms[t].eliminate_zeros()
+        knots=np.array(cfg["knots"])
+        y=np.unique(np.r_[hits(knots,cfg["off"]),cfg["ys"]])
+        n=cfg["nodes"]
+        z=n/(2*cfg["angles"])
+        idx=np.unique(np.r_[z*(np.arange(cfg["angles"])+cfg["offset"]),np.array(cfg["xs"])*n/8,0.,n/4])
+        # One common fractional shift is applied by the physical Fourier
+        # extension. Keep the uniform part on an integer lattice as well.
+        idx=np.unique(np.rint(idx).astype(int))%(n//2)
+        idx=np.unique(idx)
+        self.N=len(cfg["clocks"])*len(idx)*len(y)
+        for t in sorted(set(cfg["clocks"]+cfg["chart_clocks"])):
+            direction(t)
+            if t in cfg["clocks"]:
+                self.grids[t]=cap.Whole(cfg,t,y,idx,True)
+        self.base=CubicSpline(times,base,axis=0)
+    def recover(self,p):
+        X=self.X.copy()
+        for i,(q,v) in enumerate(zip(self.D,p[1:].reshape(len(X),-1))):
+            X[i,:-1]+=q@v;X[i,-1]=p[0]
+        return X
+    def evaluate(self,p,jac=False):
+        cfg=self.cfg;n=self.nvar
+        if jac:
+            grad=np.zeros(n);H=np.zeros((n,n))
+        cost=0.;peak=0.
+        def vector(t):
+            return self.base(t)+self.forms[t]@p-np.r_[np.zeros(self.X.shape[1]-1),self.X[0,-1]]
+        for t,G in self.grids.items():
+            r=G.physical(vector(t),jac)
+            if jac:v,A=r
+            else:v=r
+            i=G.n*3
+            # The diagonal material reference is only used for a trust
+            # metric. No discrepancy against the old tensor is priced.
+            f=v[i:]
+            cost+=f@f
+            if jac:
+                T=self.forms[t]
+                B=A[i:]
+                grad+=T.T@(B.T@f)
+                A0=A[:i]
+                C=B.T@B+cfg["gauge"]**2*(A0.T@A0)
+                H+=(T.T@(C@T)).toarray()
+        observations=[];columns=[]
+        for t in cfg["chart_clocks"]:
+            a=self.chart.observe(t,vector(t),jac)
+            if jac:
+                v,J=a
+                columns.append((self.forms[t].T@J.T).T)
+            else:v=a
+            observations.append(v)
+        values=np.stack(observations)
+        target=values.mean(axis=0)
+        peak=float(np.max(abs(values-values[0])))
+        scale=cfg["weight"]
+        err=(values-target)*scale
+        cost+=np.sum(err**2)
+        if not jac:return float(cost),peak
+        A=np.stack(columns)
+        B=((A-A.mean(axis=0))*scale).reshape(-1,n)
+        grad+=B.T@err.ravel()
+        H+=B.T@B
+        return float(cost),peak,grad,H
+
+def controlled(o,x):
+    import time
+    from scipy.linalg import cho_factor,cho_solve
+    cfg=o.cfg;mu=cfg["mu"]
+    start=time.monotonic()
+    for j in range(cfg["steps"]):
+        c,w,g,H=o.evaluate(x,True)
+        diag=np.maximum(np.diag(H),o.N*1.e-6)
+        scale=np.sqrt(diag);ii=np.diag_indices(len(x))
+        if j==0:
+            v=np.random.default_rng(1625).normal(size=len(x))
+            v/=np.linalg.norm(v)
+            f=o.evaluate(x)[0]
+            slopes=[]
+            for h in [5.e-7,1.e-7]:
+                slopes.append((o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h))
+            slope=2*g@v
+            ob=min(abs(z-slope) for z in slopes)/max(abs(slope),1.)
+            log("DIRECTIONAL_TEST",cost=c,plain=f,computed=float(slope),steps=slopes,error=ob,
+                symmetry=float(np.max(abs(H-H.T))/np.max(abs(H))),maximum=w)
+            if ob>.0002 or abs(f-c)>1.e-9*max(f,1.):raise ValueError("directional test failed")
+        A=(H/scale[:,None])/scale[None,:];del H
+        A=(A+A.T)*.5
+        ok=False
+        for trial in range(8):
+            D=A.copy(order="F")
+            D[ii]+=mu
+            try:
+                z=cho_solve(cho_factor(D,lower=True,check_finite=False,overwrite_a=True),
+                    -g/scale,check_finite=False)
+            except np.linalg.LinAlgError:
+                mu=max(6*mu,1.e-6)
+                continue
+            d=z/scale
+            linear=-g@d
+            quadratic=linear-mu*(z@z)
+            assert linear>0 and quadratic>-.000001*linear
+            for i in range(10):
+                step=.5**i
+                try:v,peak=o.evaluate(x+step*d)
+                except (ValueError,FloatingPointError,np.linalg.LinAlgError):continue
+                pred=2*step*linear-step**2*quadratic
+                rel=(c-v)/max(pred,1.e-20)
+                if np.isfinite(v) and rel>.035:
+                    factor=.45 if step==1 and rel>.63 else .75 if step>=.5 and rel>.45 else 1.4 if step>=.25 else 3.
+                    # Keep spatial damping in the differential metrics. Use
+                    # diagonal regularization only as a secondary safeguard.
+                    mu=np.clip(mu*factor,1.e-8,max(.0015,mu))
+                    x=x+step*d;ok=True
+                    o.checkpoint(x,j+1,float(v),float(mu))
+                    log("ACCEPT",iteration=j,peak=peak,cost=v,relative=float(rel),
+                        step=step,attempt=trial,mu=float(mu),seconds=time.monotonic()-start)
+                    break
+            if ok:break
+            mu*=9.
+        if not ok:
+            log("STOP_DIRECTION",cost=c,iteration=j)
+            break
+    return x
+
 def main():
+    global K,KBASE,ORIENT
     source=textwrap.dedent(inspect.getsource(cap.sh.cap.Grid.evaluate))
-    source=source[:source.index("    if cfg['excess']>0:")]+"    return np.concatenate(f),sp.vstack(M,format='csr')\n"
-    scope=cap.sh.cap.__dict__.copy();exec(source,scope);cap.sh.cap.Grid.evaluate=scope["evaluate"]
+    source=source.replace("return weight*s*np.logaddexp(t/s,0.),weight*np.exp(-np.logaddexp(-t/s,0.))",
+        "r=np.hypot(t,s)\n        f=np.where(t>=0,.5*(t+r),.5*s*s/np.maximum(r-t,1.e-36))\n        return weight*f,weight*f/r")
+    first=source.index("    val,fac=soft(cfg['flow']-flow")
+    last=source.index("    val,fac=soft(cfg['min_area']",first)
+    source=source[:first]+"""    weight=np.array([1.,1.,cfg['vertical_weight']])
+    score=proj((X-R*N)*weight,N)
+    test=(X-2*R*N)*weight
+    val,fac=soft(cfg['margin']-score,cfg['star'],.004)
+    push(val,{0:N*weight,1:-proj(test,dx)[:,None]*N,2:-proj(test,dy)[:,None]*N},fac=-fac)
+""" + source[last:]
+    wall0=source.index("    # Curvature differential")
+    wall1=source.index("    val,fac=soft(rad-",wall0)
+    source=source[:wall0] + '''    def wall(z):
+        # Both signed distances of one focal eigenvalue, with a C1
+        # linear continuation of each reciprocal through the last gap.
+        a=cfg["wall"]
+        r=cfg["wall_start"]
+        b=cfg["wall_gap"]
+        def one(d):
+            h=np.maximum(d,b)
+            p=a/h
+            dx=p/h
+            v=p+dx*(h-d)
+            return v,dx
+        h,A=one(r-z);k,B=one(r+z)
+        value2=h*h+k*k
+        force=h*A-k*B
+        # A factor-three majorant for the half Hessian of v^2 in this
+        # eigenvalue, used in the local model only.
+        metric=3*(A*A+B*B)+cfg["focal_move"]**2
+        return value2,force,metric
+    dx=(lx*lx+mx*mx)[:,None]*Xx+(mx*my)[:,None]*Xy
+    dy=(mx*my)[:,None]*Xx+(my*my)[:,None]*Xy
+    if jac:
+        q=.5*np.arctan2(2*v,u-w)
+        p,r=np.cos(q),np.sin(q)
+        a=lx*p+mx*r
+        b=my*r
+        c=-lx*r+mx*p
+        d=my*p
+        def variation(a,b,c,d,ell):
+            U=Xx*a[:,None]+Xy*b[:,None]
+            V=Xx*c[:,None]+Xy*d[:,None]
+            H=H11*(a*c)[:,None]+H12*(a*d+b*c)[:,None]+H22*(b*d)[:,None]
+            return {1:mul(R*proj(H,dx),N)-mul(ell*a,V)-mul(ell*c,U),
+                    2:mul(R*proj(H,dy),N)-mul(ell*b,V)-mul(ell*d,U),
+                    3:-mul(R*a*c,N),4:-mul(R*(a*d+b*c),N),5:-mul(R*b*d,N)}
+    h,p1,m1=wall(lmax);k,p2,m2=wall(lmin)
+    if jac:
+        # Padding rows carry the objective offset only. This preserves
+        # the true value and gradient, not just an active-set model.
+        f1=np.sqrt(m1);f2=np.sqrt(m2)
+        push(p1/f1,variation(a,b,a,b,lmax),fac=f1)
+        push(p2/f2,variation(c,d,c,d,lmin),fac=f2)
+        delta=lmax-lmin
+        dd=(p1-p2)/np.maximum(delta,1.e-10)
+        dd=np.where(delta<1.e-10,.5*(m1+m2),dd+cfg["focal_move"]**2)
+        f3=np.sqrt(2*np.maximum(dd,0.))
+        push(np.zeros(n),variation(a,b,c,d,.5*(lmax+lmin)),fac=f3)
+        f.append(np.sqrt(np.maximum(h+k-p1**2/m1-p2**2/m2,0.)))
+        M.append(sp.csr_matrix((n,self.total)))
+    else:
+        f.append(np.sqrt(h+k))
+''' + source[wall1:]
+    source=source.replace("    if cfg['excess']>0:","    if cfg.get('probe',False) and jac:return np.concatenate(f),sp.vstack(M,format='csr')\n    if cfg['excess']>0:")
+    namespace=cap.sh.cap.__dict__.copy();exec(source,namespace);cap.sh.cap.Grid.evaluate=namespace["evaluate"]
+    raw=textwrap.dedent(inspect.getsource(Base.physical))
+    assert "m=norm(X)-self.cfg['cap_diam']/2" in raw
+    raw=raw.replace("u=super().evaluate(x,jac)","u=Grid.evaluate(self,x,jac)")
+    raw=raw.replace("np.maximum(0.,m)",".5*(m+np.hypot(m,.0012))")
+    raw=raw.replace("(m>0)","(.5+.5*m/np.hypot(m,.0012))")
+    scope=cap.sh.__dict__.copy();exec(raw,scope);Base.physical=scope["physical"]
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    cfg.update(cfg["schedule"][-1])
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     data=np.load(p,allow_pickle=False)
+    cap.sh.seeds=data["seed"]
+    X=data["X"];times=data["times"]
     assert data["free_pole"] and int(data["mixed_factor"])==2
-    cap.sh.seeds=data["seed"];X=data["X"];times=data["times"]
-    assert np.max(abs(X[:,-1]-float(data["K"])))<1.e-11
-    offgrid_derivatives(cfg,np.sqrt(.2),CubicSpline(times,X,axis=0)(np.sqrt(.2)))
-    polarity(cfg,times,X,cfg["response"])
-    clocks=np.array(cfg["chart_times"])
-    base=compare_chart(cfg,times,X,clocks,cfg["initial_chart"],"shifted",out)
-    ref=compare_chart(cfg,times,X,clocks,cfg["second_chart"],"refined",out)
-    compare_levels(base,ref)
-    dense=compare_chart(cfg,times,X,np.array(cfg["tight_times"]),cfg["third_chart"],"tight",out)
-    compare_levels(ref,dense)
+    last=None
+    for j,stage in enumerate(cfg["schedule"]):
+        cfg.update(stage)
+        next_times=np.asarray(cfg["time_controls"])
+        F0=CubicSpline(times,X,axis=0);G0=CubicSpline(next_times,F0(next_times),axis=0)
+        probe=np.arange(151)/150
+        if np.max(abs(F0(probe)-G0(probe)))>1.e-10:raise ValueError("time inclusion")
+        X=F0(next_times);times=next_times
+        o=Support(cfg,X,times)
+        x=np.zeros(o.nvar);x[0]=X[0,-1]
+        log("SHAPE_START",stage=j,controls=len(times),parameters=o.nvar,
+            sites=o.N,cost=o.evaluate(x)[0],K=float(x[0]))
+        def save(z,path,iteration):
+            temp=out/"writing.tmp"
+            with temp.open("wb") as handle:
+                np.savez_compressed(handle,X=o.recover(z),seed=cap.sh.seeds,
+                    times=times,K=z[0],free_pole=True,mixed_factor=2,stage=j,iteration=iteration)
+            temp.replace(path)
+            return hashlib.sha256(path.read_bytes()).hexdigest()
+        def checkpoint(z,iteration,cost,mu):
+            sha=save(z,out/"normal-live.npz",iteration)
+            log("NORMAL_CHECKPOINT",iteration=iteration,stage=j,cost=cost,mu=mu,sha=sha)
+        o.checkpoint=checkpoint
+        z=controlled(o,x)
+        sha=save(z,out/f"normal-{j}.npz",-1)
+        X=o.recover(z);del o
+        log("PHYSICAL_NORMAL",stage=j,sha=sha,curvature=float(z[0]),move=float(np.linalg.norm(z-x)),
+             height=X[:,0].tolist())
+        a=compare_chart(cfg,times,X,np.array(cfg["chart_times"]),cfg["second_chart"],f"normal-{j}-ref",out)
+        b=compare_chart(cfg,times,X,np.array(cfg["tight_times"]),cfg["third_chart"],f"normal-{j}-tight",out)
+        compare_levels(a,b)
+        log("PHYSICAL_RELEASE",stage=j,minimum=min(r["support"] for r in b+a),
+            peak=max(r["focal"] for r in b+a),radius=max(a[0]["radius"],b[0]["radius"]),
+            min_speed=min(r["time_angular"] for r in b+a))
+        for item in sorted(a,key=lambda q:q["focal"],reverse=True)[:4]:
+            rho,lon=item["focal_xy"]
+            cfg["ys"].append(rho)
+            cfg["xs"].append(lon)
 if __name__=="__main__":main()
