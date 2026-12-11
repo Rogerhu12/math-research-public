@@ -271,3 +271,5 @@
 - [R2064](results/R2064-exact-physical-caps-on-the-first-and-last-portions-of-the-prescribed-repair.md) proves that the full changed boundary heights admit exact time-smooth embedded $C^2$ caps on positive time intervals entering both ends of the repair window. The caps approach the old branches with every time derivative. Their conormal changes with both signs at the extrema of the prescribed height correction.
 
 - [R2273](results/R2273-uniform-ambient-strains-preserve-the-fourth-level-tube-and-reduce-to-three-coefficients.md) Continuous ambient squared stretches within 96 ppb preserve all whole-time geometric gates and the sub-ppm Gram bound; the full-domain minimization over affine changes reduces to three linear coefficients.
+
+- [R2277](results/R2277-a-quantitative-reach-budget-for-arbitrary-spatial-perturbations-of-the-fourth-level-sphere.md) The fourth-level sphere admits explicit uniform displacement and first and second covariant derivative budgets preserving whole-time reach and all three metric inequalities for arbitrary material perturbations.
