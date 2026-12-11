@@ -129,3 +129,100 @@ For a finite set of integral waves, choose $w_k>0$ and put $N=2\pi\sqrt{\sum w_k
 ### Independent geometry of the conformal half step
 
 The six-direction affine calculation on the physical half step tested thirteen selections against one fixed tensor. None had both a lower complete metric maximum and safe independent geometry. The reference half step had lower and upper errors $.320061656$ and $.328969340$ on 535 times and 7,140 material sites. At 351 independent geometric times and 6,013 sites its focal ratio reached $1.00081897344$, with signed ball ratios $.98195444,.99381591$. The earlier focal maximum $.999682145$ is specific to the earlier grid. This physical half step still needs curvature restoration. At 121 harmonic times its maximum marked-period discrepancy was $.090507147$, its maximum affinity discrepancy $.013252503$, its complete scalar threshold-law discrepancy $.006188530$, and its balanced-law $W_1$ discrepancy $.018292580$. The local Cartesian solve recovers the actual offending spatial sites and times, includes the whole inherited geometric check in its enlarged independent test, and allows a first geometry-restoration step. [Six-direction calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48830907514).
+
+### A finite physical pole interval for one common affinity
+
+Write $\nu$ for the unit-area flat conformal probability in material coordinates, $m=dA/A$ and $f=\sqrt{dm/d\nu}$, so $B=\int f\,d\nu$. Choose a world origin with $|X|\le R$. A special conformal world change with parameter $b$ has length multiplier $c_b(x)=1/w_b(x)$, where $w_b=1-2b\cdot X+|b|^2|X|^2$. Its normalized half-density relative to the same $\nu$ is exactly
+$$
+ f_b=\frac{f c_b}{\|f c_b\|_{L^2(\nu)}}.
+$$
+A positive similarity restores the physical area. Both marked periods are unchanged. At $b=0$ the three true world derivatives of the unmarked affinity form the vector
+$$
+ G=2\left(\int fX\,d\nu-B\int X\,dm\right).
+$$
+This vector is invariant under a change of world origin.
+
+Here is a uniform, finite radius for using that derivative. Fix $hR=u<1$ and $K=10R^2/(1-u)^2$. For each Euclidean unit direction $e$ and $|s|\le h$, set $a=\partial_s\log c_{se}$ and let expectations be taken under $f_{se}^2\,d\nu$. Factoring $w_b$ as $|X|^2|b-X/|X|^2|^2$ away from $X=0$ gives $|a|\le L=2R/(1-u)$ and $|\partial_sa|\le M=2R^2/(1-u)^2$. At $X=0$ the two derivatives vanish. With $v=\operatorname{Var}(a)$, direct differentiation gives
+$$
+ \partial_s^2f_{se}
+ =f_{se}\left[(a-Ea)^2-2v
+                +\partial_sa-E(\partial_sa)\right].
+$$
+The squared norm under this probability of $(a-Ea)^2-2v$ is $E[(a-Ea)^4]\le4L^2v$. The other centered term has norm at most $M$. Thus $|\partial_s^2 B(se)|\le\|\partial_s^2f_{se}\|_2\le2L^2+M=K$.
+
+If $|G|>Kh$, along $e=G/|G|$ the derivative is strictly positive on $[-h,h]$. Every value in
+$$
+ [B-h|G|+Kh^2/2,\ B+h|G|-Kh^2/2]
+$$
+is attained by a unique pole parameter on this segment. For a continuous compact movie with common $R,h$ and strictly positive uniform derivative margin, any constant in the intersection of these intervals has a continuous choice of physical poles. The same assertion holds using the actual endpoints of the monotone segments. It has no inverse-period or marked-coordinate error.
+
+For an original two-sided reach bound $r_0$, the area-restoring similarity $s_b=(\int w_b^{-2}\,dm)^{-1/2}$ satisfies $s_b\ge(1-u)^2$. At each ordered pair write $k=2N_p\cdot(X_q-X_p)/|X_q-X_p|^2$. Under the physical conformal map its signed value, with the transported normal, becomes $[w_b(X_p)k+2N_p\cdot(|b|^2X_p-b)]/s_b$. This follows by expanding the squared chord under inversion. The same equation holds in each diagonal normal-curvature limit. Therefore a global two-sided lower bound for every such movie section is
+$$
+ r_b\ \ge\ \frac{(1-u)^2}{(1+u)^2/r_0+2h(1+u)} .
+$$
+The actual new initial diameter and both endpoint motions must be charged for this same field. The period-affinity fitting code above uses the physical quarter torus's changing two periods and the unmarked affinity together. Its direct five-variable derivative uses $J(-1)=2+2B$ for the unnormalized hinge-square $J(\tau)=\int(\sqrt m-\tau\sqrt\nu)_+^2$. Its held tensor and its two-sided normal contacts use the very same Cholesky world map.
+
+### The small-affinity branch has vanishing area-normalized reach
+
+For a compact continuous family of embedded $C^2$ tori with common positive reach, choose a continuous material point $a$ and a continuous unit outward normal there. Assume the densities $g=\sqrt{d\nu/dA}$ are jointly continuous and positive. For an inversion pole $p_d=X(a)+dN(a)$ put $D=|X-p_d|^2$, $U(d)=\int g/D\,dA$, and $V(d)=\int D^{-2}\,dA$. Its unmarked affinity is $U/\sqrt V$. Uniformly over the family as $d\downarrow0$,
+$$
+ U/\log(1/d)\to2\pi g(a),\qquad
+ d U'\to-2\pi g(a),\qquad d^2 V\to\pi,\qquad d^3 V'\to-2\pi .
+$$
+Indeed, in a common-size tangent chart $X-X(a)=(y,v(y))$ one has $v=O(|y|^2)$, $\nabla v=O(|y|)$ and $D=|y|^2+(d-v)^2$ comparable to $d^2+|y|^2$. Shrinking the chart gives the logarithmic coefficient by uniform continuity and the planar integral $\int (d^2+|y|^2)^{-1}\,dy$. For $d^2V$ and the leading normal terms in the two derivatives, rescaling $y=d z$ gives the planar integrals of $(1+|z|^2)^{-2}$ and $(1+|z|^2)^{-3}$, which are $\pi$ and $\pi/2$. The terms from $v$ in $dU'$ and $d^3 V'$ are respectively $O(d\log(1/d))$ and $O(d)$. Outside a fixed chart there is uniform separation from the pole by compactness and embedding. In particular,
+$$
+ B(d)\sim 2\sqrt{\pi}\,g(a)d\log(1/d),\qquad
+ B'(d)\sim 2\sqrt{\pi}\,g(a)\log(1/d).
+$$
+On a sufficiently short normal segment the derivative is positive uniformly. Every sufficiently small fixed positive affinity is attained by a continuous field of poles over the whole movie, with its original marked conformal classes.
+
+For fixed common positive physical area $A_*$ the required length scale is $\sqrt{A_*/V(d)}\sim\sqrt{A_*/\pi}\,d$. Each torus has a nonumbilic point away from its chosen $a$, since a connected totally umbilic closed surface in Euclidean three-space is a sphere. For inversion about $p_d$ the difference between the two transported principal curvatures there, before the similarity, has magnitude $D|\kappa_1-\kappa_2|$. This has a positive lower bound on a neighborhood of each selected time. A finite cover of times gives a uniform bound. After the area-restoring similarity the largest absolute principal curvature grows at least as a positive constant divided by $d$. Meanwhile the distance of the image of $a$ from that of any fixed material point separated from $a$ tends to $\sqrt{A_*/\pi}$. Thus these small-affinity solutions lose relative thickness. The finite pole interval and its actual curvature and chord tests are needed to study thick solutions.
+
+### Upper bounds for a single reference tensor from the full harmonic half-density
+
+In marked flat coordinates $z$ of period one let $f_t=\sqrt{dm_t/dz}$, $B_t=\int f_t\,dz$, and $p_t=f_t-B_t$. Align the charts by any *single* specified translation per time, for instance by assigning the same material point the origin. The conformal metric in those coordinates is exactly $A_t f_t^2 H_t^{-1}$. Thus all nonzero modes of $f_t$, its actual area $A_t$, and its marked matrix $H_t$ yield a positive sufficient test on the original torus, provided the registrations and the resulting material motions are also verified.
+
+Here is an explicit finite tail bound. Use the reference unit-area flat metric $H_0^{-1}$. Assume $\operatorname{Lip}(f_i)\le L_i$ in this metric for $i=0,t$. On the circle use
+$$
+ J_m(x)=\frac{|\sum_{j=0}^{m-1}e^{2\pi i jx}|^4}{S_m},
+ \qquad S_m=\frac{m(2m^2+1)}3,\qquad
+ \eta_m=\frac{2m^2-1}{4S_m}.
+$$
+The nonnegative kernel integrates to one. Its Fourier coefficients vanish outside $|k|\le2(m-1)$. On $|x|\le1/2$ the numerator is at most $\min(m^4,(2|x|)^{-4})$. Splitting its absolute first moment at $1/(2m)$ gives $\int |x|J_m(x)\,dx\le\eta_m$. For $J=J_m\otimes J_m$, define $C_0=\sqrt{(H_0^{-1})_{11}}+\sqrt{(H_0^{-1})_{22}}$. Then
+$$
+ \|p_t-p_0\|_\infty
+ \le E:=\|J*(p_t-p_0)\|_\infty+(L_t+L_0) C_0\eta_m .
+$$
+The first summand is one finite two-dimensional trigonometric polynomial in the measured modes and the chosen translation. On an $s$ by $s$ square grid its maximum absolute value is at most the grid maximum plus
+$$
+ \frac{\pi^2}{2s^2}\sum_k (|k_1|+|k_2|)^2 |c_k|,
+$$
+where $c_k$ are its true complex coefficients. At a global signed extremum the first derivative vanishes. Taylor's formula to the nearest grid point bounds the remaining term by this explicit Hessian sum. Enclosures of each coefficient add their error radii by the triangle inequality.
+
+The missing constant costs no inverse power of the affinity. Since the two positive half-densities have unit $L^2$ norm,
+$$
+ (B_t-B_0)\int(f_t+f_0)=-\int(f_t+f_0)(p_t-p_0).
+$$
+Thus $|B_t-B_0|\le E$ and $\|f_t-f_0\|_\infty\le2E$. If the true minimum of $f_0$ is at least $b>2E$ and the eigenvalues of $H_0^{1/2}H_t^{-1}H_0^{1/2}$ belong to $[\ell,u]$, the full registered relative spectrum against the fixed initial metric belongs to
+$$
+ \frac{A_t}{A_0}
+ \left[\ell(1-2E/b)^2,\ u(1+2E/b)^2\right].
+$$
+The chart registration is the harmonic lift at time $t$ inverted after the chosen translation of the initial lift. The macro witnesses for this registration require their own true endpoints. If a true spatial Lipschitz bound or a uniform time enclosure is outstanding, the finite Jackson peak remains a measured component of the test.
+
+The numerical load can use the same material anchor for the entire movie without a fitted phase. For an extremal point $z_*$ the test polynomial is the signed product kernel at $U(q)-U(a)-z_*$ minus its mean. Varying the actual harmonic lift produces in each of its two Poisson adjoints an opposite point mass at $a$ of strength equal to the integrated derivative of that component. The new discrete driver contains checks of both this term and the physical area half-density against central world differences.
+
+### The angular form of the unmarked calibration
+
+The angular distance of unit nonnegative square roots is $\arccos\int\sqrt{\mu\nu}$. Keep the three comparisons used in the affinity proof on the unit Hilbert sphere. Both fixed-multiplier steps have cosine at least $2\sqrt K/(1+K)=\sqrt{1-\varepsilon^2}$. The projection of the harmonic form has cosine at least $2K/(1+K^2)=(1-\varepsilon^2)/(1+\varepsilon^2)$. Replacing two unit vector fields by their pointwise lengths can only increase their inner product. The spherical triangle inequality therefore gives
+$$
+ |\arccos B(g_1)-\arccos B(g_2)|
+ \ \le\ 2\arcsin\varepsilon+2\arctan\varepsilon .
+$$
+This bound applies to arbitrary registrations. In particular it resolves changes of $B$ near one more finely than a uniform bound on $|B(g_1)-B(g_2)|$.
+
+On one measured section let $M$ be the energy matrix of the two projected trial forms and let $L_j$ be the integrated norm of a trial of energy $M_{jj}$. For either trial the true harmonic angle lies within $\arccos(1/\sqrt{\det M})$ of $\arccos(L_j/\sqrt{A M_{jj}})$. Intersecting the two angle intervals, then comparing two sections on the angular scale, only uses their already integrated areas, trial lengths, and energies.
+
+### The complete screening of the four retained mixed proposals
+
+The four saved material and post-affine programs of the physical quarter torus generated 24 dyadic trials. The completed independent screening bound the retained candidates against the same target on a combined set of 2,231 times and 6,484 material points. It stopped rejected trials at an actual violating site. None improved the two-sided maximum while passing the endpoint and geometry tests. The baseline lower and upper errors were 0.3189342039775176 and 0.3189342039776759. The physical input for the next change is still the genuine Cholesky row 134. The archived finite proposals and the screening can be recovered from run 48829433549, job 150139504131, artifact 16555726676, ZIP SHA-256 `6309e53d35babc5702dcac59c017a27b032cfdef68b7f8e202f2aeb2422b94db`.

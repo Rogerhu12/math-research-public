@@ -77,3 +77,61 @@ def contacts(F,c,scale,da,r,count=10):
         vec=d[i,j]/np.sqrt(dd[i,j])[:,None];scores.append(max(0.,float(y.max())))
         cut(y,vec,n)
     return rows,np.array(scores)
+
+def extreme_stretches(P):
+    """Directed physical length maximum and tangent-area range of the full positive world Gram."""
+    from fractions import Fraction
+    from flint import arb
+    eye=np.array([[arb(int(i==j)) for j in range(3)] for i in range(3)],object)
+    def det(B):
+        return B[0,0]*(B[1,1]*B[2,2]-B[1,2]**2)-B[0,1]*(B[0,1]*B[2,2]-B[1,2]*B[0,2])+B[0,2]*(B[0,1]*B[1,2]-B[1,1]*B[0,2])
+    def pd(B):
+        return B[0,0]>0 and B[0,0]*B[1,1]-B[0,1]**2>0 and det(B)>0
+    def exact(z):
+        return arb(z.numerator)/z.denominator
+    cap=Fraction(2)
+    while not pd(eye*exact(cap)-P):cap*=2
+    lower=Fraction(0);hi=cap
+    for _ in range(68):
+        z=(lower+hi)/2
+        if pd(P-eye*exact(z)):lower=z
+        else:hi=z
+    lo=Fraction(0);upper=cap
+    for _ in range(68):
+        z=(lo+upper)/2
+        if pd(eye*exact(z)-P):upper=z
+        else:lo=z
+    if lower<=0:raise ArithmeticError('world Gram is not verified positive')
+    detp=det(P)
+    return (exact(upper).sqrt().upper(),(detp/exact(upper)).sqrt().lower(),(detp/exact(lower)).sqrt().upper())
+
+
+def directed_marks(physical,denominator,old,den,atoms,beta,ep,marks):
+    from flint import arb
+    from directed_equal_area_post_affinities import directed_cholesky
+    from signed_directed_quaternion_support import quadratic
+    labels,X,chord=marks;Ls=[];stretch=[]
+    eye=np.array([[arb(int(i==j)) for j in range(3)] for i in range(3)],object)
+    for t in (0,-1):
+        u=np.einsum('k,kij->ij',old[t],atoms)
+        a=np.einsum('k,kij->ij',physical[t],E.astype(np.int64))
+        P=eye+np.array([arb(int(x))/(16*den) for x in u.flat],object).reshape(3,3)
+        Q=eye+np.array([arb(int(x))/denominator for x in a.flat],object).reshape(3,3)
+        A=directed_cholesky(P)@directed_cholesky(Q)
+        Ls.append(A);stretch.append(extreme_stretches(A@A.T))
+    U0,l0,h0=stretch[0];_,l1,h1=stretch[1];sl,su=map(arb,ep['relative_scales'])
+    low=(sl*(l0/h1).sqrt()).lower();high=(su*(h0/l1).sqrt()).upper()
+    D=arb(ep['raw_diameter'])*U0;signs=[]
+    for row,sg in zip(ep['signed'],(1,-1)):
+        ids=[labels.index(int(k)) for k in row['labels']]
+        A,B,T=quadratic(X[0,ids]@Ls[0],X[1,ids]@Ls[1],dict(labels=list(range(len(ids))),weights=row['weights'],sign=sg))
+        if not B>0:return dict(valid=False)
+        if T/B<low:val=A+B*low**2-2*T*low
+        elif T/B>high:val=A+B*high**2-2*T*high
+        else:val=A-T*T/B
+        signs.append((val.sqrt()/D).lower() if val>0 else arb(0))
+    v=chord@Ls[1];b=arb(beta).sqrt()
+    image=(arb(ep['physical_s0'][0])*b*(sl*(v@v).sqrt()/h1.sqrt()-D/l0.sqrt())/2).lower()
+    diam=(arb(ep['initial_physical_diameter'])*b*U0/l0.sqrt()).upper()
+    return dict(valid=bool(min(signs)>arb(3)/10 and image>0),signed=list(map(str,signs)),image=str(image),
+                initial_diameter_upper=str(diam),physical_length_and_two_area_limits=[list(map(str,x)) for x in stretch])

@@ -68,7 +68,7 @@ class State:
         self.gf=reg.Basis(fit.unique_rows(np.vstack((self.g0.x,fit.points((47,53),.719),fit.points((61,67),.435)))),*reg.SH,2)
 
     def endpoints(self,extra):
-        return op.endpoints_after_both(self.old[:,self.nm:]+extra,parent.DEN,self.base,self.bd,self.atoms,self.beta,self.ep,self.marks)
+        return rows.directed_marks(self.old[:,self.nm:]+extra,parent.DEN,self.base,self.bd,self.atoms,self.beta,self.ep,self.marks)
 
     def at(self,t,need_tensor=True,harmonic=None,geometry=None):
         st=self.M.state(float(t));_,K,b,s=st
@@ -95,6 +95,40 @@ def simple_spectrum(st,s,c):
     return np.array([1-e[:,0].min(),e[:,1].max()-1])
 
 
+def reprice_completed_angular_intervals(folder):
+    from flint import arb
+    from fractions import Fraction
+    def exact(x):
+        q=Fraction(float.fromhex(x));return arb(q.numerator)/q.denominator
+    def clip(x):return max(arb(0),min(arb(1),x))
+    angles=[]
+    for i in range(3):
+        words=(folder/f'previous_physical_134_affinity_cells_{i}.txt').read_text().split()
+        if len(words)!=15:raise ArithmeticError('missing completed interval integral')
+        a=[]
+        for l,h in zip(words[:12:2],words[1:12:2]):
+            lo,hi=exact(l),exact(h);a.append((lo+hi)/2+arb(0,((hi-lo)/2).upper()))
+        area,n1,n2,g11,g12,g22=a
+        upper=max(arb(1),(g11*g22-g12**2).upper())
+        err=clip((1/upper.sqrt()).lower()).acos().upper()
+        lo=arb(0);hi=arb.pi().upper()/2
+        for n,g in [(n1,g11),(n2,g22)]:
+            b=n/(area*g).sqrt()
+            lo=max(lo,(clip(b.upper()).acos()-err).lower())
+            hi=min(hi,(clip(b.lower()).acos()+err).upper())
+        if lo>hi:raise ArithmeticError('inconsistent true half-density angle')
+        angles.append((lo,hi))
+    out=[]
+    for j,i in [(0,1),(0,2),(1,2)]:
+        dis=max(arb(0),angles[i][0]-angles[j][1],angles[j][0]-angles[i][1]).lower()
+        l=arb(0);h=arb(1)/4
+        for _ in range(53):
+            m=(l+h)/2
+            if dis>2*(m.asin()+m.atan()):l=m
+            else:h=m
+        out.append(dict(phases=[[0,315,332][j],[0,315,332][i]],angle_gap=str(dis),epsilon_lower=str(l.lower())))
+    return dict(angles=[[str(l),str(h)] for l,h in angles],comparisons=out)
+
 def main():
     ctx.prec=180;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     W=State(p);ts=W.M.ts;nodes=W.nodes;Z=np.zeros((len(nodes),5),np.int64)
@@ -105,6 +139,8 @@ def main():
     baseline=W.prior['baseline'] if W.prior['selected'] is None else W.prior['trials'][W.prior['selected']]['held_windows'][-1][3]
     S=dict(finished=False,selected=None,source=W.hash,reference=W.view['reference_sha'],parent_selected=W.prior['selected'],
         baseline=baseline,parent_marks=oldmark,derivative_checks=[],proposals=[],trials=[])
+    S["completed_original_134_angular_measurement"]=reprice_completed_angular_intervals(p)
+    print("angular repricing of the recorded physical Cholesky 134",S["completed_original_134_angular_measurement"],flush=True)
     save=lambda:fit.report(o,OUT,S)
     when=np.unique(np.r_[nodes,ts[::4],ts[-1],W.view['price_times'][::8],ts[315]])
     data=[];save()
