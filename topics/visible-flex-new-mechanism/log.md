@@ -254,3 +254,5 @@
 - [同一双矩滚球的真绕回捷径](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-shortcut-on-this-very-same-closed-sphere-excludes-one-ppm)：初两硬标真路<7.332616307、末弦>7.479967877，固定两标任g误>.01989348896。1ppm需压末弦/增长初物路共>.14734。原整管双宏、δE、活动等距鞍局部均有效；小手术不能补，当前已改整弯率与两端长。
 
 - [真实拉长两端的卷盘](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#opening-the-two-physical-returns-and-checking-their-shortcuts)改全36弯率与两端长度，12组物体/钟在25相的绕路筛有余.200至1.017。最佳两签2.88856/2.86651，距D预算的双号门仍差.08249，整壳更短路及共同g未证。
+
+- A [实样条分区积分](notes/R940-physical-spline-panel-quadrature-for-the-actual-cartesian-cap-integrals.md) 同实际场径角加密后总H差1.626e−7；只限初径的定义已贯穿后继，仍需完整共同g与全时管。
