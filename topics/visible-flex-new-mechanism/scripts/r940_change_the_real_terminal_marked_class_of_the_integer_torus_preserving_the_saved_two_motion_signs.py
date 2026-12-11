@@ -40,7 +40,7 @@ def restore():
     return base,aft
 
 
-def end_bounds(old,new,b,g,ep):
+def end_bounds(first,old,new,b,g,ep):
     # The conformal chord identity is exact. All estimates refer to the same
     # terminal registration, and every one of its marked labels is protected.
     if np.max(abs(new))>=2**52:raise ArithmeticError('nonexact binary control ticks')
@@ -59,13 +59,39 @@ def end_bounds(old,new,b,g,ep):
         return sum(arb(int(x))**2 for x in np.max(np.abs(A),axis=(0,1))).sqrt()/reg.DEN
     R=norm_bound(old);D=norm_bound(new-old);B=sum(arb(int(x))**2 for x in b).sqrt()/ends.BDEN
     p=1-B*R;q=1-B*(R+D)
-    if not min(p,q)>0:raise ArithmeticError('terminal support reached pole bound')
-    loss=(snhi*D/(p*q)+diff*R/p).upper()
+    loss=None
+    if min(p,q)>0:loss=(snhi*D/(p*q)+diff*R/p).upper()
     h=ep['diameter_tree'];Dlow=(arb(int(h['sq'])).sqrt()/2**24-2*arb(float(h['rounding']))).lower()
     if Dlow<=0:raise ArithmeticError('unresolved initial diameter lower')
-    sg=[(arb(row['lower'])-loss/Dlow).lower() for row in ep['signed']]
-    im=(arb(ep['image_motion'])-arb(ep['physical_s0'][1])*loss).lower()
-    return dict(valid=bool(min(sg)>arb(3)/10 and im>0),loss=str(loss),signed=list(map(str,sg)),image=str(im),
+    sg=[arb(0),arb(0)];im=arb(0)
+    if loss is not None:
+        sg=[(arb(row['lower'])-loss/Dlow).lower() for row in ep['signed']]
+        im=(arb(ep['image_motion'])-arb(ep['physical_s0'][1])*loss).lower()
+    # All later registered shear layers fix these labels exactly. The older
+    # nontrivial shears are evaluated with directed errors right through the
+    # final conformal transformation and the new terminal area normalization.
+    pole=[[arb(int(z))/ends.BDEN for z in g['maps']['centers'][k]] for k in (0,-1)]
+    c=g['c'];chart=g['chart']
+    mats=[[z[k] for z in chart['layers']]+[c['chart'][g['ix']][k]] for k in (0,-1)]
+    den=[int(chart['denominator'])]*len(chart['layers'])+[int(c['chart_denominator'])]
+    qmat=fit.points((25,29));dcap=arb(ep['raw_diameter']);direct=[]
+    if int(g['maps']['denominator'])!=ends.BDEN:raise ArithmeticError('different rational pole denominator')
+    for j,(sign,row) in enumerate(zip((1,-1),ep['signed'])):
+        ids=row['labels']
+        if not set(ids).issubset(g['locks'].labels):raise ArithmeticError('an additional endpoint layer moves the selected labels')
+        xy=[[ends.transformed(ends.mapped_endpoint(P,qmat[i],mats[e],den,g['f']['registered_shift'][k]),pole[e])
+             for i in ids] for P,e,k in ((first,0,0),(new,1,-1))]
+        A,B,C=ends.quadratic(*xy,dict(labels=list(range(len(ids))),weights=row['weights'],sign=sign))
+        if not B>0:raise ArithmeticError('degenerate terminal marked covariance')
+        value=A+B*snlo**2-2*C*snlo if C/B<snlo else A+B*snhi**2-2*C*snhi if C/B>snhi else A-C*C/B
+        local_bound=(value.sqrt()/dcap).lower() if value>0 else arb(0)
+        direct.append(str(local_bound));sg[j]=max(sg[j],local_bound)
+    pair=[np.array(ends.transformed(ends.at(new,q,reg.DEN),pole[1]),object) for q in ep['terminal_chord_labels']]
+    d=pair[0]-pair[1];chord=(d@d).sqrt().lower()
+    fresh=(arb(ep['physical_s0'][0])*(snlo*chord-dcap)/2).lower()
+    im=max(im,fresh)
+    return dict(valid=bool(min(sg)>arb(3)/10 and im>0),uniform_loss=None if loss is None else str(loss),
+                direct_landmark_signs=direct,signed=list(map(str,sg)),image=str(im),true_new_chord=str(chord),
                 raw_area=list(map(str,[lo,hi])),relative_area_scale=list(map(str,[snlo,snhi])))
 
 
@@ -91,11 +117,11 @@ def main():
     S=dict(parent_world=parent_world,interior_selected=interior['selected'],original=saved.WORLD,
         directed_terminal_before=list(map(str,old_bounds)),unchanged_initial=ep['initial_physical_diameter'],
         unchanged_through_knot=int(ids[0]),selected=-1,working=[],finished=False)
-    extra={}
+    extra={};raw_fields={}
     def save():
         fit.report(out,OUT,S)
         np.savez_compressed(out/PAR,source=parent_world,indices=ids,coefficient_ticks=bank,wave_numbers=local.WAVES,
-                            denominator=local.DEN,selected=S['selected'],**extra)
+                            denominator=local.DEN,selected=S['selected'],**extra,**raw_fields)
     def H0(shape):
         T=reg.Basis(fit.points(shape),*reg.SH,1).jets(K[0]/reg.DEN)[:,1:3]
         return local.Periods(T.reshape(*shape,2,3)).H
@@ -104,6 +130,11 @@ def main():
     gf=fit.unique_rows(np.vstack((fit.points((37,43),.691),g['BG'].x[::4],spots[:,1:3])))
     T=movie.jets(0.,q,initial,1);W=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(-1,-2)))
     save()
+    work_ceiling=0.
+    for k in range(ids[0],ids[-1]+1):
+        st=movie.state(float(ts[k]));V=W@movie.jets(float(ts[k]),q,st,1)
+        ev=np.linalg.eigvalsh(V@V.swapaxes(1,2))
+        work_ceiling=max(work_ceiling,1-ev[:,0].min(),ev[:,1].max()-1)
     for j,k in enumerate(ids[1:],1):
         s=local.Section(movie,float(ts[k]),q,gf,qh,W,modes,True)
         (T,F,TH),(E,B,EHH)=s.linearize()
@@ -113,19 +144,20 @@ def main():
             S['actual_derivative_error']=s.check([E,B,EHH],modes)
             if S['actual_derivative_error']>2e-6:raise ArithmeticError('terminal world derivative')
         for method in range(2):
-            lim=.9999*e0 if method and 0.<e0<1. else None
+            lim=.99995*work_ceiling if method and 0.<work_ceiling<1. else None
             proposals=local.cone.register_at_time(T,E,F,B,TH,EHH,Hshape,target,r,g['fun'],
                 np.full(180,.05),None,lim,method==1,1.65)
+            raw_fields[f'node_{k}_method_{method}']=np.rint(local.DEN*proposals[:,:180]).astype(np.int64).reshape(-1,60,3)
             best=(h0,e0);chosen=np.zeros((60,3),np.int64)
             for a in sorted(set([0,len(proposals)//2,len(proposals)-1])) if len(proposals) else []:
-                for gain in (1.,.5,.25,.125):
+                for gain in (1.,.5,.25,.125,.0625,.03125,.0078125,.001953125):
                     z=np.rint(proposals[a,:180]*gain*local.DEN).astype(np.int64).reshape(60,3)
                     P=K[k]+np.rint((reg.DEN/local.DEN)*(modes@z)).astype(np.int64)
                     V,G,H=s.at(P/reg.DEN)
                     eig=np.linalg.eigvalsh(V@V.swapaxes(1,2));e=float(max(1-eig[:,0].min(),eig[:,1].max()-1))
-                    if e>e0+1e-9 or max(saved.shape_rows(G,r,g['fun']))>=1:continue
+                    if e>work_ceiling+1e-9 or max(saved.shape_rows(G,r,g['fun']))>=1:continue
                     h=local.spectrum(H,(target,Hshape))
-                    if h<h0-1e-9 and h+e*.5<best[0]+best[1]*.5-1e-9:best=(h,e);chosen=z
+                    if h<h0-1e-9 and (h,e)<best:best=(h,e);chosen=z
             bank[method,j]=chosen;S['working'].append([int(k),method,h0,e0,*best])
         save()
     q=fit.unique_rows(np.vstack((q,heldq,fit.points((49,53),.563))))
@@ -133,7 +165,7 @@ def main():
     Hshape=(43,47);qh=fit.points(Hshape);target=H0(Hshape)
     T=movie.jets(0.,q,initial,1);W=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(-1,-2)))
     V0=np.linalg.inv(np.linalg.cholesky(ref.at(q)))@np.linalg.inv(W)
-    variants=[(0,0)]+[(k,a) for k in range(2) for a in (1.,.5,.25,.125)]
+    variants=[(0,0)]+[(k,a) for k in range(2) for a in (1.,.5,.25,.125,.03125)]
     worlds=[new_knots(K,ts,ids,bank[k],modes,a) for k,a in variants]
     times=np.unique(np.r_[held,gt,ts,(ts[:-1]+ts[1:])/2,ts[327]+(1-ts[327])*(np.arange(47)+.363)/47])
     times=times[times>=ts[327]];scores=np.zeros((len(worlds),8));terminal=np.zeros(len(worlds))
@@ -155,7 +187,7 @@ def main():
     for i in order:
         Y=worlds[i];key=fit.digest(Y[-1:])
         if key not in S['terminal_proofs']:
-            S['terminal_proofs'][key]=end_bounds(K[-1],Y[-1],g['maps']['centers'][-1],g,ep)
+            S['terminal_proofs'][key]=end_bounds(K[0],K[-1],Y[-1],g['maps']['centers'][-1],g,ep)
             save()
         p=S['terminal_proofs'][key]
         if not p['valid']:continue
