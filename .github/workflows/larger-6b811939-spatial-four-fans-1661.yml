@@ -49,10 +49,15 @@ jobs:
           import numpy as np
           import whole as H
           def bound(Alo,Ahi,Z,g,scale):
-              sw=np.array([scale,1.])[:,None]
+              sw=np.diag([scale,1.]) if np.isscalar(scale) else scale
               # A in [Alo,Ahi] for the fine base. Z contains the spline differential with both signs.
-              Ac=sw*.5*(Ahi+Alo);Ar=sw*.5*(Ahi-Alo)+1.e-13
-              Bc=sw*.5*(Z[:,1]+Z[:,0]);Br=sw*.5*(Z[:,1]-Z[:,0])+1.e-15
+              Ac=sw@(.5*(Ahi+Alo));Ar=abs(sw)@(.5*(Ahi-Alo))+1.e-10
+              Bc=sw@(.5*(Z[:,1]+Z[:,0]));Br=abs(sw)@(.5*(Z[:,1]-Z[:,0]))+1.e-15
+              if g is None:
+                  G=Ac@Ac.T
+                  eig=.5*(G[0,0]+G[1,1])-np.hypot(.5*(G[0,0]-G[1,1]),G[0,1])-1.e-9
+                  sigma=np.sqrt(max(0.,eig))-np.linalg.norm(Ar)-1.e-10
+                  g=max(1.e-240,sigma**2/(1.+.38e-6)-1.e-10) if sigma>0 else 1.e-240
               AB=Ac@Bc.transpose(0,2,1)
               center=AB+AB.transpose(0,2,1)
               gap=(abs(Ac)@Br.transpose(0,2,1))+Ar@(abs(Bc)+Br).transpose(0,2,1)
@@ -85,7 +90,7 @@ jobs:
                   for p in sources:
                       with np.load(p,allow_pickle=False) as v:fields.append(v['bounds'][:,:,:,:,:2,:].copy())
                   Z=np.stack(fields)
-                  with np.load('correction%d.npz'%side,allow_pickle=False) as v:raw=v['bounds'][:,:,:,:2,:].copy()
+                  with np.load('correction%d.npz'%side,allow_pickle=False) as v:raw=v['bounds'][:,:,:,:,:2,:].copy()
                   for j in range(section,len(r)-1,24):
                       for t in range(3):
                           a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr)
@@ -111,12 +116,18 @@ jobs:
                                   if not side:
                                       ln,qu=bound(l,h,v,.575,4.)
                                       idx=ln+qu<lin+qua;lin=np.where(idx,ln,lin);qua=np.where(idx,qu,qua)
+                                  center=.5*(l+h);gram=center@center.T
+                                  if np.linalg.det(gram)>1.e-9:
+                                      S=np.linalg.inv(np.linalg.cholesky(gram))
+                                      if np.max(abs(S))<50:
+                                          ln,qu=bound(l,h,v,None,S)
+                                          idx=ln+qu<lin+qua;lin=np.where(idx,ln,lin);qua=np.where(idx,qu,qua)
                                   bs.append(np.array([lin,qua]))
                               N=np.array(bs);val=source+1.e6*(N[:,0,:]+N[:,1,:]).max()
                               val=val*(1+2.e-11)+.000001
                               # For a damped added vertex lambda<=1 implies lambda^2<=lambda.
                               allowed=min(1.,(1.-source-.000005)/(val-source))
-                              rows.append([side,j,t,q,float(val),float(allowed)])
+                              rows.append([side,j,t,q,float(val),float(allowed),(source+1.e6*(N[:,0,:]+N[:,1,:])*(1.+2.e-11)+.000002).tolist()])
                   print('GRAM_TWELVE_CHART',section,side,len(rows),flush=True)
               out=Path('gram12-%02d.json'%section);out.write_text(json.dumps(rows,allow_nan=False,separators=(',',':')))
               print('GRAM_TWELVE_DONE',section,len(rows),sum(r[4]<1 for r in rows),min(r[5] for r in rows),max(r[4] for r in rows),flush=True)
@@ -165,6 +176,6 @@ jobs:
           while b>frac:b/=2
           for s in range(2):
               v=[r for r in rows if r[0]==s]
-              print('FULL_CHART',s,len(v),sum(r[4]<1. for r in v),max(v,key=lambda r:r[4]))
+              print('FULL_CHART',s,len(v),sum(r[4]<1. for r in v),max(v,key=lambda r:r[4])[:6])
           print('GRAM_DAMPING',str(b),float(frac),sum(r[4]<1. for r in rows),hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest())
           PY
