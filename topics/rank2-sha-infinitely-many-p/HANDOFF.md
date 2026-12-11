@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c653abf190734f668b77cba9fe5cb273c9de1ff1
+最近读过的提交：36f838d673387faf19f32a3fab9efa03b0a18c9e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -36,3 +36,7 @@
 ### R2020：The eventual order of the whole usual primary group of the primitive trace kernels over the reflection fields
 
 对每个充分大惯性研究素数，所有充分高秩一奇偶层的真反射域迹核 A_n 满足 #Sha(A_n/Q)[p∞]=p^{2(λ_H+t)}，等于原单 theta 类在 Mordell–Weil 格中的指数平方。实变形的整 Poitou–Tate 对偶在专化前识别伴随矩阵两侧格缺陷，逆不同处理实际 Tate 对偶；原曲线无穷素数上的非零仍待证。[完整证明](results/R2020-the-eventual-order-of-the-whole-usual-primary-group-of-the-primitive-trace-kernels-over-the-reflection-fields.md)。
+
+### R2021：One overconvergent kernel and arbitrarily long consecutive carries in the original marked Gram
+
+构造原四变量 Gram 的单一 p 进超收敛核，与角权倍数 d 无关；全部双 Taylor 余类在变量代换后具有同一次幂。由此付清任意连续进位的真实分母：在 d+pd 无进位时可精确容许再加一产生任意长的进位；特别 n=p^{2h}−1 的原首系数具有最高分母幂 p^{2h−1} 恰等价于原除 p 首位为单位。[完整证明](results/R2021-one-overconvergent-kernel-and-arbitrarily-long-consecutive-carries-in-the-original-marked-gram.md)。
