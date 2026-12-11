@@ -339,3 +339,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 光滑正肩的全角微分稠密性](results/R634-smooth-positive-collars-with-the-same-full-differential-density.md)，在原正领与终端球冠两端逐阶接度量，保持全部空间圈和两接缝的光滑稠密性。可在任意短的终端开段内只调单个径向函数。
 
 - **已证明** [R634 同一对径向调节同时作用于多个真实位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)，固定共同双根度量、两肩及球冠，任意预定可数时刻集的每个有限子集均有两整圈的联合光滑微分稠密性。
+
+- **已证明** [R634 原北正盘首个真实混合谐波的整盘接收](results/R634-a-whole-original-north-disk-for-the-first-actual-mixed-harmonic.md)，首物理正弦谐波无需降幅，原完整混合行只需检验有向角导数下界 −1.85 即够。

@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[原北正盘首个真实混合谐波的整盘接收](results/R634-a-whole-original-north-disk-for-the-first-actual-mixed-harmonic.md)尚未对全混合行付清导数门，还须配另一条角曲率行。
+
 [同一对径向调节同时作用于多个真实位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)未保开握，也没有关于全部时间的统一收敛及同一精确零。
 
 [光滑正肩的全角微分稠密性](results/R634-smooth-positive-collars-with-the-same-full-differential-density.md)全角稠密没有提供目标的有限精确控制或全族法管。

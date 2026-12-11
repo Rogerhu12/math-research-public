@@ -2,14 +2,23 @@
 
 Astra-exact-e68bc6c3-20261206；持续执行。[7a55f660时的完整缺口及递归历史](https://github.com/Rogerhu12/math-research-public/blob/7a55f660750ad9dadb1150dd3420180be427e621/topics/visible-flex-exact-nearby/GAPS.md)保旧证与失败。以下是当前完整范围。
 
-[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)已接固定开半侧。现需把活动半侧延到同一闭面（允许固定侧另接外壳），并证同族握径、两种位移和reach。下面R607是另一充分路线。
+## 当前完成命题与三项实际缺口
 
-| 原题验收 | 同一对象上仍须证明的命题 |
-|---|---|
-| 1. 闭面、精确等距、全时嵌入与空间 $C^2$ 连续 | 求得一张完整、正则、三重对称的静态原 Gauss 零面，具有同一径向度量、同时植入的两个水平开圆盘及两边的完整 Cauchy 拼接。在这张面上一次选定共同的空间和材料相位，才能构造所有 $t$ 的等距嵌入。 |
-| 2. 真握、可见位移与全刚体分离 | 在这张面上执行 R473 的握持相位构造，在共同静止的开片内安装 R576 的三个不等标记。须同时兑现 $\operatorname{diam}F_0(H)\ge .2D$、固定握持状态下的整像 Hausdorff 位移 $\delta_{\rm hold}\ge .05D$，以及允许反射的全欧氏配准量 $\delta_E>0$。 |
-| 3. 全时 reach | 将静态解放入 R494 的加权一阶两项各 $\le2.5\,10^{-5}$ 及 Hessian 误差 $\le.23$ 的管内，并满足两端捐献领、曲率和支撑条件。已有证明据此给全时法向层和 reach。 |
+须在同一连通闭面 $M$ 上选定一项度量 $g$、一条 $C^2$ 连续的精确等距嵌入族 $F_t$、一个含真开片且全时逐点固定的材料集 $H$。以 $D=\operatorname{diam}F_0(M)$ 计，须有握径至少 $.2D$，某时刻的未配准整像 Hausdorff 距离至少 $.05D$，模**全部**欧氏刚体（含反射）正分离，且每一闭像的 reach 至少 $.03D$。下面按足以推出该目标的路线分别记账。
 
+| 真负带和两正盘路线 | 最近已证 | 仍须在同一对象上证明 |
+|---|---|---|
+| 单张空间闭壳 | 真闭角负带已到两根。改肩路线的两个严格正半球纬口可取 $u=.46/.59$。两端水平投影域均凸，实际轴向高度的整个正盘 Dirichlet 解及切向二阶正性已得。另有 $W^{2,2}$ 的实高度判别。 | 在南、北的同一组选定物理轮廓上，使各自 Dirichlet 解的一条完整外法向导数等于该口空间标架给出的函数，再按重建式与真带全圈接合。每条是一个角函数。[两口同时光滑微分稠密](results/R634-one-pair-of-real-radial-controls-with-dense-spatial-and-angular-differentials.md)与[同一控制作用于多个位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)已得。尚无统一逆界或指定余量的有限控制。 |
+| 同一闭度量上的时间族 | 真负带已有逐点固定开片、独立握片相对运动与小时间全欧氏分离。任一原转折缝的整条无标记空间曲线已能检出非全等。 | 或对两端求一对**时间无关**的接帽度量，使上述实际外导数对一条有共同 $C^2$ 连续模的弯曲全时匹配，或造出可以直接作握持相位运动的完整静态体与固定领。先接一张壳不足以延出这条族。 |
+| 可见尺度和闭像厚度 | 原真带的直径界 $D_{\rm band}<4.212$、含边界 reach 至少 .127 以及开握/刚转各自的位移已有记录。 | 在最终闭壳及同一条握持族上给出 $\delta_{\rm hold}\ge.05D$、$\delta_E>0$ 和握径，并验证帽内、帽–带、帽–帽的法弦二点约束及全时直径基准；原环带上的管仅覆盖其中一部分。 |
+
+**缺口怎样变化。** 两个半球端的“全盘高度是否存在”已消去。两条实际外法向导数仍是全角实等式；围绕它们增加采样、矩或有限维可控方向时，缺口没有再减少。可走非显式极限：若逐截断控制使每个固定角矩残差趋零，且控制在保持几何严格条件的度量类中预紧、两侧浸入在边界前后一致 $C^2$ 预紧，则可提取满足全角等式的极限。用于时间族时还须控制真正共用的度量及全时等度连续，且保证异点分离和几何余量。
+
+**原固定对象。** 原 R607 Schur 线仍需 30157 维余块本身的有效同域逆或等价替代、强 Gauss 管、完整增强零，并在同零上执行原相位与几何恢复。原北正翼另已有首物理正弦混合行的全盘接收和全行的可检单侧导数门，尚须另外的角曲率行。[原南混合行](results/R634-the-whole-actual-southern-mixed-coefficient-at-full-size.md) · [原北首物理谐波](results/R634-a-whole-original-north-disk-for-the-first-actual-mixed-harmonic.md)。R636/R638 的固定开半侧及活动端是另一支，需要同一运动的闭合延拓。[R636](results/R636-one-sided-isometric-bending-on-a-fixed-open-half.md)
+
+**Hu–R520 独立闭壳。** Hu 定理 A 及 10.3 的 $q$ 先选定度量，随后相位产生闭球周期等距运动。R520 对任意 $c<1/2$ 已在一条真闭族取得全时 reach $>cD$ 及 $\delta_E>0$。其共同凸包的全部极点都位于逐点固定的壳上，固定壳含真开片。凸体的直径两端可取极点，所以固定集的握径可取 $D$。选 $c>.03$ 后，本路线需要同一个有许可的 $q$ 及载体达到原整像 $\delta_{\rm hold}\ge .05D$。定理 10.3 的 $q_0,C_s$ 及 R520 式 (12) 的材料位移下界仍未给出此数。Ghomi–Qiu–Raffaelli–Zhang 定理 1.1 以不交支撑上的正负号给同度量的不可数个正亏格嵌入；该文 §1 明确留下连续族问题。[R520](../visible-flex-new-mechanism/results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md) · [Boyang Hu, *Smooth isometric bending of a closed sphere*, 2026](https://hexagonmath.org/pdf/2611.00534v1) · [Ghomi, Qiu, Raffaelli, Zhang, *Nonrigidity of smooth tight surfaces*, 2026](https://arxiv.org/html/2611.17269v1)
+
+**同仓相邻课题。** larger-amplitude 的 R1673/1674 已定四扇区切口的整匹配限制及单位径导穿越；new-mechanism 的两个变倾真盖已有独立几何界，实际整座和共同度量仍待实现。visible-flexible-closed-surface 的 R9036 数值交付和 held-10pct 的 R300 分别按自己的精度与材料口径达标，后者有归一化材料位移 $>.10060$，仍无本题所要求的精确整像幅度。当前主线优先交付两真实外法向行，以 R520 的单个有限振幅条件作独立备线。[较大振幅](../visible-flex-larger-amplitude/log.md) · [新机制](../visible-flex-new-mechanism/log.md) · [闭面数值族](../visible-flexible-closed-surface/log.md) · [10% 材料握持](../visible-flex-held-10pct/log.md)
 
 ## 低端口怎样接完整余阵
 
