@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1940（Simultaneous full-depth point rows and every even reference moment on one prime sequence）**。任意有限组惯性研究素数可共用同一无穷惯辅序列，在各素数各步骤指定精确深度及两个有理点的完整 Kummer 行，并使每个偶子集的原参考矩同时可逆。一对辅素在任意给定共同模数上精确读出全部通常主部阶的截断赋值。[完整证明](results/R1940-simultaneous-full-depth-point-rows-and-every-even-reference-moment-on-one-prime-sequence.md)。
+
 - **R1939（The unique finite dual ray lift and the two study-prime points of every original secondary reading）**。固定两秩零扭曲的通常 Selmer 消失给每个原严格类唯一的全局 finite 对偶射线升，原二阶杯由研究素处两个真实有限点的椭圆对数准确读取。该升无歧义降至次数 b 的反射固定域，且保留原类整阶；研究素惯时唯一一次位无指标损失。[完整证明](results/R1939-the-unique-finite-dual-ray-lift-and-the-two-study-prime-points-of-every-original-secondary-reading.md)。
 
 - **R1938（A nonzero boundary period and explicit gcd minors of the entire original marked column）**。原90标记与一个固定11挠参考的平凡辅助对角、下幺幂余循环周期都等于显式非零 Hecke 边界值的倍数。CM 商标记给出完整相关列的 gcd 主矩阵，任一定阶子式在所有充分大分裂辅助素数非零，普通研究位在每一旧射线上平均亏秩至多 k/(q−1)；投影到 q 主部仍须控制陪集和。[完整证明](results/R1938-a-nonzero-boundary-period-and-explicit-gcd-minors-of-the-entire-original-marked-column.md)。

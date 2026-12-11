@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5806867bf613e623e91931a88e0d350eca037d47
+最近读过的提交：c5eba42a4aeae2aec62b16cb7f8a92d6672490e8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1936：A single prescribed Kato reflection and the exact local lifting obstruction at every ramification index
-
-任一预定可达的原 Kato 反射类内，只需增加一处单对换素位即能同时升起两列。另在指定原反射位使标记按任意 e|b 全温分歧，完整局部提升的像恰为 eR，交叉障碍严格等于原二阶杯模 e，并可达到非零严格类的整阶数。[完整证明](results/R1936-a-single-prescribed-kato-reflection-and-the-exact-local-lifting-obstruction-at-every-ramification-index.md)。
-
 ### R1937：An explicit triple-curve cycle for the angular deformation and its cuspidal trace
 
 在有限扩张上把角变形写成模 p 真三重积曲线的 Chow 对应，不除 q 标架覆盖的 p 部。通过正则模上的坐标导子给出 B_U，及矩阵系数确定的全部图 (z,zg,Y_U(z))。其 h¹⊗h¹⊗h¹ 分量自动同调零，给出实际自扩张的 mod p étale Abel–Jacobi 类；Y 清尖点保证原迹只读中间上同调。尚未证该特定 AJ 类或重数迹非零。[完整证明](results/R1937-an-explicit-triple-curve-cycle-for-the-angular-deformation-and-its-cuspidal-trace.md)。
@@ -34,3 +30,7 @@
 ### R1939：The unique finite dual ray lift and the two study-prime points of every original secondary reading
 
 固定两秩零扭曲的通常 Selmer 消失给每个原严格类唯一的全局 finite 对偶射线升，原二阶杯由研究素处两个真实有限点的椭圆对数准确读取。该升无歧义降至次数 b 的反射固定域，且保留原类整阶；研究素惯时唯一一次位无指标损失。[完整证明](results/R1939-the-unique-finite-dual-ray-lift-and-the-two-study-prime-points-of-every-original-secondary-reading.md)。
+
+### R1940：Simultaneous full-depth point rows and every even reference moment on one prime sequence
+
+任意有限组惯性研究素数可共用同一无穷惯辅序列，在各素数各步骤指定精确深度及两个有理点的完整 Kummer 行，并使每个偶子集的原参考矩同时可逆。一对辅素在任意给定共同模数上精确读出全部通常主部阶的截断赋值。[完整证明](results/R1940-simultaneous-full-depth-point-rows-and-every-even-reference-moment-on-one-prime-sequence.md)。
