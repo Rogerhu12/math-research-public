@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-sharp-weighted-split-kernel-gain-with-a-total-degree-budget",
+  "summary": "在同源次数总和至多 p 的加权平方自由算子中，增益对数的精确主项常数为 √(2 log 2)。因此全高度外惯性质量及归一化对数导子节省因子 exp(−c√(log p/log log p)) 可取任一 c<√(2 log 2)。条件集中素数经第二次选取全部覆盖。",
+  "gap": "尖常数限定于该转移算子和次数预算。仍需从原曲线的额外条件得到全局高度排除。",
+  "more": "即使对数导子是高度的小量，弱 Szpiro 型统一估计仍不能作为已证输入。",
+  "msg": "optimize the global split-kernel saving with the sharp leading constant for the total degree budget"
+ }
+]
