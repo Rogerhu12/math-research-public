@@ -339,3 +339,5 @@
 - [R2003](results/R2003-a-positive-curvature-window-on-the-moving-enneper-crown-and-four-noncharacteristic-edges.md) passes the actual whole-phase disk into positive Gaussian curvature with the same metric and gives a four-edge noncharacteristic alternative.
 
 - [R2066](results/R2066-bounded-separation-rank-freezes-the-marked-planar-waist.md) A finite-rank family of planar curves with one speed function has only finitely many marked shapes. Under the thickness and chord bounds both angular order and time rank must diverge as strain vanishes.
+
+- [R2070](results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md) An exact angular projection on the closed material domain keeps both displacements, full metric at poles and waist, and a thick exactly isometric belt. The rest of the full immersion and metric remain open.
