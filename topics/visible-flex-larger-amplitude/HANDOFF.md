@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 974670b57ddae87d771f1ea535fde5ca8881a529
+Latest README comparison: 540fe36f7360ec342c9583bb7536897b9de65e0f
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -33,3 +33,5 @@ Latest README comparison: 974670b57ddae87d771f1ea535fde5ca8881a529
 [R2205](results/R2205-three-curvature-guarded-spline-updates-on-the-fixed-redesigned-sphere.md) On the fixed R2138 initial form, local minimax spline corrections reduce the four-phase common-grid maximum from 2.602071 to 2.450430, 2.126454 and 1.777855 parts per billion. Both principal curvatures are checked at every accepted step.
 
 [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) One redesigned initial metric, material sphere and time interval give independent peaks .737379353, .005937812, .002607810 ppm. The three space-time refinements do not yet reach solver tolerance.
+
+[R2020](results/R2020-a-two-sided-trace-problem-for-the-balanced-outer-shoulder.md) The actual inner Cauchy and outer polar cap tensors give two material boundary rows for the mixed annulus. Their discrepancies bound physical seam frame and position mismatch without an exponential factor.
