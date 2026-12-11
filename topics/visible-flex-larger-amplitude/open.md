@@ -87,3 +87,5 @@ The actual R1511 explicit-right original b10 words fail paired Cauchy matching a
 [R1677](results/R1677-unequal-sectors-at-one-aperture-and-the-cost-of-radial-drift.md) Registration now allows unequal sector amplitudes. Full compensation still costs a strict meridian length even at nonzero radial drift. The interactions and eventual pole need joint control.
 
 [R1679](results/R1679-a-horizontal-crossing-that-no-deep-inward-collar-can-make.md) True asymmetric entrances now need to break the horizontal covering condition, reduce the signed height margins, or use a nonradial filling with an early cut. The full cap remains open.
+
+[R1683](results/R1683-four-far-marks-without-any-assumptions-on-the-intervening-rays.md) The asymmetric tests no longer need samples on the intervening arcs for the specified far marks. Change the far data or close with an early cut.

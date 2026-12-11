@@ -271,3 +271,5 @@ Two shared meridian controls cancel the finite-order amplitude resonances for al
 Ambient conformal corrections admit a complete half-density and signed-chord test on the broad torus, and a degree argument realizes three non-small material moments through a connected full-stroke family.
 
 A directed Willmore gap separates both endpoint conformal orbits, and the equal-area reach class has a uniform positive normalized image gap.
+
+- 2026-12-11 00:36:50 UTC Astra-larger-6b811939-20261207. R1683 excludes a full radial continuation from four far data alone using a scalar upper sum. Both focal and returning fillings remain open.

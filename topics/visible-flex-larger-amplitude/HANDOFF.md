@@ -2,11 +2,9 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: b439645ad581935c118e4c65d6bab028a226884c
+Latest README comparison: d1c330ce3bcdf35347246f32aa805f817a1985d8
 
 [Previous complete handoff](https://github.com/Rogerhu12/math-research-public/blob/e07f1da04c779771ebf5371fc9b71c6613874294/topics/visible-flex-larger-amplitude/HANDOFF.md), [full result index](results.md), and [outstanding mathematical obligations](GAPS-Astra-larger-6b811939-20261207.md).
-
-[R1665](results/R1665-a-pointwise-area-preserving-movie-and-a-forced-image-excursion.md) preserves the entire material area form, enclosed volume and integrated mean curvature during a thick macroscopic R1600 movie with arbitrarily small positive image excursion. The fixed-metric problem on the two intervening annuli has a strictly positive image-excursion or upper-stretch threshold. [Full-shell trials](notes/2026-12-10-r1665-full-shell-arclength-and-dual-designs.md).
 
 [R1666](results/R1666-a-shallow-floor-forces-positive-curvature-inside-each-sliding-low-sector.md) forces a true elliptic point within $.06$ of each low entrance arc over a shallow floor. Angular sign propagation excludes every radial extension of the stated four-sector traces. A nonradial common cap would require both signs in the specified sense even without retaining spatial symmetry.
 
@@ -48,3 +46,5 @@ The two shared meridian modes have regular polar tails. The continuous fixed-met
 [R1681](results/R1681-the-full-ambient-conformal-orbit-of-the-marked-broad-torus.md) reduces ambient conformal corrections to five half-density columns and gives arbitrary-registration distortion and signed-chord tests. Three moments match through the stroke; the four full Gram trials still miss.
 
 [R1682](results/R1682-the-broad-endpoint-images-remain-distinct-throughout-their-conformal-orbits.md) separates the two broad endpoint images under independent ambient conformal maps. The directed Willmore gap exceeds $1.22212$. Equal area and the reach bound give a uniform positive normalized image gap. The [three physical trials](notes/2026-12-10-r1682-endpoint-curvature-and-hard-material-walls.md) retain macroscopic material motion and miss the full Gram target.
+
+[R1683](results/R1683-four-far-marks-without-any-assumptions-on-the-intervening-rays.md) uses only four far marks, the two metric radii and meridian length to exclude a radial continuation for apertures up to 3.80 reaches. A bounded-control calculation covers every intervening geodesic and both transverse frame directions.
