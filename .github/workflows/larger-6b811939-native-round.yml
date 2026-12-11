@@ -1,0 +1,214 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-551]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-551
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-accepted-shapes-two-chart-correction.yml","","c24727fdb28f1c85f50a72bdc3cd46baa82c5a0a","Refit on the latest certified physical shape with separate chart budgets"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          head=pull()
+          tr=raw("trees",git("rev-parse","origin/main:"+topic[:-1]))
+          from collections import Counter
+          totals=Counter()
+          for item in tr["tree"]:
+              if item["type"]=="blob":totals[item["path"].split("/")[0]]+=item["size"]
+          print("BUDGET",totals.most_common(35))
+          for item in sorted((r for r in tr["tree"] if r["type"]=="blob" and not r["path"].endswith((".py",".c",".cpp",".h",".jl",".m",".ipynb"))),key=lambda r:-r["size"])[:50]:
+              print("LARGE",item["size"],item["path"])
+          for v in json.loads(r'''[{"num":2112,"message":"Exclude both bounded-curvature annuli between the frozen Fourier waist and the true repaired caps","entry":"[R2112](results/R2112-a-strict-continuum-overload-for-the-frozen-waist-and-the-true-repaired-caps.md) rigorously excludes a $c=3.014$ Codazzi–Gauss shoulder at each of the two critical times for the specified full R2016 Fourier waist trace and the true R2080 cap. The certified absolute load gaps exceed .1136 and .1271.","log":"Combined true polar conormal intervals, a directed enclosure of the complete 768-point waist interpolant and integrated support over every shoulder point. Both specified annuli have strict continuum overload. Added the separate two-chart ambient workflow for R2231 so each level works on its accepted predecessor.","files":[{"path":"results/R2112-a-strict-continuum-overload-for-the-frozen-waist-and-the-true-repaired-caps.md","body":"# R2112. A strict obstruction for the specified continuous waist trace and the true polar caps\n\n**Proved.** At clocks 30 and 32 there is no exact shoulder on $27/16\\le x\\le16/5$ with the original metric, the R2080 true repaired cap traction, the specified R2016 continuous Fourier waist traction, the R2028 elliptic orientation and both principal curvatures bounded by 3.014 in magnitude. The signed boundary load exceeds the entire continuum support by more than .1136 and .1271, respectively. Even a uniform change of .04 in the incoming material unit traction vector would leave a strict excess at both times.\n\nThe waist data here are a precisely defined numerical boundary function. Take the exact dyadic entries of the two R2016 section-1 tensor-increment arrays on 768 angles at clocks 30 and 32. Interpolate each by the real trigonometric polynomial with modes through 384, taking a cosine Nyquist term. Add the exact physical $t$-affine combination of the two endpoint covariant angular and mixed shape components at $x=27/16$. This definition fixes the entire material circle. The trace produced by a hypothetical exact Cauchy evolution from $x=0$ has a separate propagation error question.\n\nUse the R2092 field trained on $49\\times288$ at each clock. For $P=(\\operatorname{tr}B)I-B$ and $E(W)=\\operatorname{sym}\\nabla W$, Codazzi requires the uncentered total boundary load to equal $\\int P:E(W)\\,dA$. The pointwise support $H_c(K,E)$ from R2032 bounds the integrand from above. The identity also holds for a $C^2$ immersion. Its second fundamental form is continuous and Codazzi holds distributionally by differentiating the Gauss formula and commuting the ambient derivatives. Testing against smooth boundary cutoffs and sending the cutoff width to zero yields the two continuous boundary tractions.\n\n| Clock | Incoming load enclosure | True polar load enclosure | Total load lower | Integrated support upper | Strict excess lower |\n| --- | --- | --- | ---: | ---: | ---: |\n| 30 | $[1.8143077,1.8199303]$ | $[-1.529670,-1.5158770]$ | .2846 | .171 | .1136 |\n| 32 | $[2.4769381,2.4826839]$ | $[-2.093766,-2.0816743]$ | .3831 | .256 | .1271 |\n\n**Waist and polar boundary integrations.** Directed arithmetic reconstructs the full real discrete Fourier transform from exact samples and interval sine/cosine values at all grid angles. Keep the first 96 modes explicitly. The sum of the absolute coefficient bounds on higher modes is below $2.05\\cdot10^{-8}$ for each component and both phases. On each of 65,536 closed angle intervals, evaluate the low modes at its midpoint and add the derivative-sum bound times half the interval width, plus the high tail. Enclose the original endpoint shape components and the same test weights on that interval, then sum with its angular measure.\n\nFor the polar bound use the R2096 whole-disk conormal sandwich. With $a=\\phi'$, $q=1-a^2$, $\\eta=\\arcsin(b/\\sqrt q)$, the R2076 weak load density per material arclength is $J(b)=A\\sec\\eta+B\\tan\\eta+w_T'\\eta$. The R2060 turning density $\\omega(b)$ has total integral $2\\pi$ on the exact cap. Thus one may enclose the integral of $J(b)-\\lambda\\omega(b)$ on a conormal interval about $b_0$, then add $2\\pi\\lambda$. The derivative used for its remainder is\n$$\n {A\\sqrt q\\,b+Bq+w_T'(q-b^2)-\\lambda(kb-\\phi'')\\over(q-b^2)^{3/2}} .\n$$\nThe code intersects the enclosures at zero and one fixed binary-rational multiplier, using 65,536 closed angular intervals. The multiplier only selects a valid identity.\n\n**Continuous support bound.** Restore the original ODE for the metric and the exact dyadic material field coefficients. On closed radial–angular boxes form the metric, its first derivatives, the Gaussian curvature from the endpoint immersion, and the two eigenvalues $\\alpha\\ge\\beta$ of $E(W)$ in a material orthonormal frame. For $K<0$ test the two admissible endpoint spectra, and for $K>0$ also include the possible stationary maximum $-2\\sqrt{K\\alpha\\beta}$ when both strain eigenvalues are positive and the critical point can lie in its allowed interval. Boxes meeting zero include both curvature branches. Multiply the signed upper support by the positive area factor, with outward arithmetic also when that upper value is negative. The following bounds cover all four consecutive radial ranges, with dividing indices $1080,1322,1564,1806,2048$ in units of $1/640$.\n\n| Clock | First range | Second range | Third range | Fourth range |\n| --- | ---: | ---: | ---: | ---: |\n| 30 | .031136 | −.106871 | −.011249 | .257015 |\n| 32 | .041210 | −.150971 | .017079 | .348530 |\n\nAt clock 30 all four use 4096 angular intervals and radial width $1/5120$. At clock 32 the first, second and fourth use that same refinement. The already directed $1024$-angle, $1/1280$-radial third-range bound suffices. Adding the four upper bounds proves the first table. The R2108 material weights are below 2.48 for both fields, so changing the waist traction by at most .04 alters either load by less than .10. This supplies the stated robustness. The stronger ceiling required to settle the exact $0.1D_0$ reach scale and certification of the actual Cauchy propagation remain separate.\n\n**Reproduction.** The [waist enclosure](https://github.com/Rogerhu12/math-research-public/actions/runs/48896669266), [true polar integral and first support enclosures](https://github.com/Rogerhu12/math-research-public/actions/runs/48895957561), and [refined support enclosures](https://github.com/Rogerhu12/math-research-public/actions/runs/48897415594) use the same workflow path at commits `e32d3af8e90f89531a14b6fdefa949d3c2a79a33`, `28af97cb2f49c30d561d9eef29dd1b9638802b9f`, and `d4a44258263d0e5ce6462d3bcce75c59822173b6`. The exact test vectors originate in R2092 artifact 16578589303. The waist increments come from R2016 artifact 16566560870. R2096 supplies the certified polar barriers.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
