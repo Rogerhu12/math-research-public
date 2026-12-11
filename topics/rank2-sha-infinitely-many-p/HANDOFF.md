@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6388d714f650aa66a84fba817c1933bcd3324208
+最近读过的提交：afc2a6397ee86b3886ad12d439a150b5f9ce82b4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1940：Simultaneous full-depth point rows and every even reference moment on one prime sequence
-
-任意有限组惯性研究素数可共用同一无穷惯辅序列，在各素数各步骤指定精确深度及两个有理点的完整 Kummer 行，并使每个偶子集的原参考矩同时可逆。一对辅素在任意给定共同模数上精确读出全部通常主部阶的截断赋值。[完整证明](results/R1940-simultaneous-full-depth-point-rows-and-every-even-reference-moment-on-one-prime-sequence.md)。
-
 ### R1941：Degree-p dihedral hyperplanes on the original torsor and the Mordell–Weil test for the finite dual lift
 
 原周期 p 覆盖在指定次数 p 的二面体反射域有准确线系的单轨超平面，当且仅当有限对偶射线升的固定仿射直线交该域的 Mordell–Weil 像。圆分格的两个相反共轭特征分别控制原严格类与局部换标方向的点贡献，给该域通常 Sha[p] 的维数下界。[完整证明](results/R1941-degree-p-dihedral-hyperplanes-on-the-native-torsor-and-the-mordell-weil-test-for-the-finite-dual-lift.md)。
@@ -34,3 +30,7 @@
 ### R1943：The exact center derivation on each supersingular disc at the auxiliary prime
 
 在辅助 q 的每个超奇异正式盘上，角 Kummer 变形恰是中心 A 的基变换 a↦a−∂a⊗[(q+1)/p]Y(x^(q))。给出不除 p 的除点归一化证明。系数非零时它在 A 上、乃至每个局部残余表示上均非平凡，却在遗忘 A 后由 −∂ 显式分裂。说明普通 k 值三重积 AJ 不能替代原 A 值算术迹。[完整证明](results/R1943-the-exact-center-derivation-on-each-supersingular-disc-at-the-auxiliary-prime.md)。
+
+### R1944：One rational three-torsion reference and the exact usual ideal at both types of study prime
+
+用已有秩零参考 y²=x³+5625 和真实 C9＋三次环类角色交叉表，去掉普通研究素数的局部异常。所有充分大研究素数、任意偶数惯辅集上，参考可逆即原矩生成通常 modified Selmer 的第零 Fitting 理想；全精度点行、全部因子与跨研究素数的同选亦成立。[完整证明](results/R1944-one-rational-three-torsion-reference-and-the-exact-usual-ideal-at-both-types-of-study-prime.md)。
