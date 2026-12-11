@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Move the actual fourfold central disk, with all 933 even controls, to approach a nontrivial infinitesimal bending at fixed first harmonic. Solve the differential equation jointly with the odd rate and active physical guards and audit on fresh sites.",
+  "continuation": "Solve the physically separate first, quarter-time and central disks at increased spatial resolution, including their shared positive pole determinant and the complete 933-coordinate center. Use true damped Gauss Newton elimination with independent between-node comparison. These particular node solves address spatial compatibility before time insertion.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -220,10 +220,10 @@
   ],
   "sources": [
     {
+      "id": 16575715758,
       "input": "annulus/half-1.npz",
-      "sha": "df785c2ca8347dd805369d9bdc535fc63919d32936eb0d10131c2c38964468c0",
-      "id": 16573706414,
-      "zip": "fbc39fba492499f8bc633e49913ee0488f942fdebbf482255698902af13a2aa1"
+      "sha": "948b227edd4d499f06328608a8f7dfef15378b783dbf426a8cf35b977634a749",
+      "zip": "00d88a03c861b107dfcc8088794417e22ca0db66ae84c04c8d26d23fdf4742c5"
     }
   ],
   "gap": 0.898845,
@@ -295,7 +295,7 @@
         0.816,
         0.941
       ],
-      "clocks": 145
+      "clocks": 41
     }
   ],
   "tolerance": 2e-8,
@@ -547,12 +547,13 @@
   "branch": [
     {
       "off": [
-        0.033,
-        0.247,
-        0.533,
-        0.836
+        0.018,
+        0.217,
+        0.465,
+        0.691,
+        0.935
       ],
-      "angles": 33,
+      "angles": 36,
       "shift": 0.387,
       "angles0": [
         0.064,
@@ -611,84 +612,11 @@
         0.5,
         1
       ],
-      "steps": 43,
-      "mu": 0.0006,
+      "steps": 57,
+      "mu": 0.00025,
       "pricing": {
-        "jet_weight": 900
-      }
-    },
-    {
-      "off": [
-        0.015,
-        0.193,
-        0.357,
-        0.508,
-        0.739,
-        0.919
-      ],
-      "angles": 46,
-      "shift": 0.784,
-      "angles0": [
-        0.064,
-        0.08029,
-        0.24068884,
-        0.248,
-        0.25750926,
-        0.286,
-        0.342,
-        0.345400659,
-        0.351,
-        0.1092024,
-        0.1105048,
-        0.1257552,
-        0.18384
-      ],
-      "extra": [
-        0.98366,
-        0.98302,
-        0.121648,
-        0.118807,
-        0.12572,
-        0.129154,
-        0.022925,
-        0.023026,
-        0.0032,
-        0.00578,
-        0.009661,
-        0.010013,
-        0.005344,
-        0.00436,
-        0.008931,
-        0.01147,
-        0.01321,
-        0.003032,
-        0.002936,
-        0.033524,
-        0.14883149
-      ],
-      "eye": 0.000001,
-      "soft": 14,
-      "odd_reg": [
-        1e-9,
-        1e-7,
-        0.00001,
-        0.001
-      ],
-      "odd_price": 1e-9,
-      "even_reg": 1e-10,
-      "weights": [
-        0.003,
-        0.01,
-        0.03,
-        0.1,
-        0.2,
-        0.5,
-        1
-      ],
-      "steps": 56,
-      "mu": 0.000042,
-      "pricing": {
-        "jet_weight": 17000
+        "threshold": 0.00065,
+        "spec": 1.75
       }
     },
     {
@@ -701,7 +629,7 @@
         0.892,
         0.987
       ],
-      "angles": 85,
+      "angles": 51,
       "shift": 0.73,
       "angles0": [
         0.064,
@@ -742,20 +670,11 @@
         0.14883149
       ],
       "eye": 0.000001,
-      "steps": 0,
+      "steps": 72,
+      "mu": 0.00001,
       "pricing": {
-        "jet_weight": 17000,
-        "guard": [
-          0,
-          0.0001,
-          0.001,
-          0.003,
-          0.006,
-          0.012,
-          0.02,
-          0.03,
-          0.05555555555555555
-        ]
+        "threshold": 0.00016,
+        "spec": 2.5
       }
     }
   ],
@@ -769,17 +688,20 @@
     0.2,
     0.4
   ],
-  "fold": {
-    "guard": [
+  "spoke": {
+    "picks": [
       0,
-      0.012
+      9
     ],
-    "outer": 1.565,
-    "focus": 0.968,
-    "bend": 0.23,
-    "orient": 0.51,
+    "outer": 1.49155,
+    "smooth": 0.000029,
+    "focus": 0.966,
     "hinge": 0.005,
-    "spec": 2.2,
-    "price": 1.7
+    "orient": 0.84,
+    "bend": 0.87,
+    "price": 11,
+    "anchor_price": 0.59,
+    "gap_weight": 36,
+    "gap": 0.89815
   }
 }
