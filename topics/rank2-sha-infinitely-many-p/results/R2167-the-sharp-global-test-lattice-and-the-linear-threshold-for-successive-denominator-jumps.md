@@ -11,7 +11,7 @@ $$
  h_j=(6j)![z^{6j}]C(z),\qquad
  \mathcal L\Big(\sum_{j=1}^D c_j T^j\Big)=\sum_{j=1}^D c_j h_j .
 $$
-Thus $C(0)=0$ and $h_1=35\cdot6!$. We construct nested full lattices of rational tests of these **unshifted** derivatives. Their definition uses the formal group of $E_1$ and the ordinary Euler factors, independently of the values of the original derivative at the center. One of the lattices allows the best polynomial approximation to the logarithm at every ordinary prime simultaneously. The following denominator statement holds for any triangular integral basis of that lattice.
+Thus $C(0)=0$ and $h_1=35\cdot6!$. We construct nested full lattices of rational tests of these **unshifted** derivatives. Their definition uses the formal group of $E_1$ and the ordinary Euler factors, independently of the values of the original derivative at the center. The [earlier second-difference lattice](../notes/2026-12-10-the-exact-second-difference-lattice-and-its-factorial-index-for-the-original-ordinary-jets.md) already computes the local cyclic lengths and their sum. Here the Mahler proof of the local result serves to descend the optimal tests to one nested rational basis, determine its actual simultaneous evaluation denominators, and obtain the adjacent-jump threshold. The following denominator statement holds for any triangular integral basis of that lattice.
 
 Fix the cofinite subset $\mathcal S$ of split primes of $K=\mathbf Q(\sqrt{-3})$ left after the fixed good-prime exclusions of the [ordinary comparison](../notes/2026-12-11-the-ordinary-physical-first-derivative-detects-finiteness-in-both-directions-and-its-mixed-point-height-fixes-the-scale.md) and of the local constructions below. For $p\in\mathcal S$ put
 $$
