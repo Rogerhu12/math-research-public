@@ -41,189 +41,212 @@ jobs:
           run-id: 48850452868
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Bound every position and tangent row in the three closed materials
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16561582210
+          merge-multiple: true
+          run-id: 48858225778
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16558037094
+          merge-multiple: true
+          run-id: 48850459820
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Bound the complete corrected second jets and retained normal radius
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          sha256sum angular_panels.py seam_sweep.py
-          cat > stack.py <<'STACK_WORD'
-          """Enclose all correction position and tangent rows of the registered local time blend."""
-          from fractions import Fraction
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin cb7ae7ead55d0bc6534eafa8f603c4a928daa832
+          git -C "$RUNNER_TEMP/readout-repo" show cb7ae7ead55d0bc6534eafa8f603c4a928daa832:topics/visible-flex-larger-amplitude/scripts/current-matrix-launch.json > prior.json
+          test "$(git hash-object prior.json)" = b4f0b872a8e986343831d23d7a1704c525d1041e
+          cat > input.sha256 <<'INPUT_SUMS'
+          2471d51647a7db4079087bf70a572db8866ea0f09bccbb3efc7b4833494bae47  stack.py
+          8ec73c752cd71373069ead0176db7833577ac8a3f3a22b544967ef7486d2222e  ordinary.cpp
+          ebfdc6982ea588aada4d89298f1f614838851bc0a9bc49836590d836b93094ad  ordinary.py
+          0b955aa5c2ca589451e3bfff4119a9ac7d79f028d3062a30d2462c38962f0096  stack0.json
+          0b0b1e218cbea300fb3e6d38194dc9bdbf97019134da0992a92a7689e00b8327  stack1.json
+          fa113caa397bda4f483b732f3cd41eb2ff97acbd65a6a926e1bce659de3b4501  stack2.json
+          INPUT_SUMS
+          sha256sum -c input.sha256
+          cat > hessian.py <<'HESSIAN_WORD'
+          """All second material derivatives of the three registered blended corrections."""
+          import json
+          import sys
+          import hashlib
           from pathlib import Path
-          import hashlib, json, sys
           import numpy as np
-          import angular_panels as ap
-          import seam_sweep
+          import stack
           
-          M = Fraction
-          ZERO = M(0)
-          EXPECTED = [
-              "670a146f766e5770172deffb7b0d779395b601861a7fac65e759f4d194818d21",
-              "200b465fa65840d5c9ab056ca30d65d46b02212b7869ca256b92a2398ff32ba4",
-              "8832a7af5d6a8173f57605df3b299852b5e97ab199ab39175a7c099c24ec7c7c",
-          ]
+          def directional_envelope(A,B,eta,chart):
+              modes=np.array(chart['modes'])
+              s=2.*chart['nq']/3.14
+              size=1.+max(float(abs(A).max()),float(abs(B).max()))
+              v=np.max(abs(A),axis=1)+np.sum(abs(B),axis=1)
+              q=np.max(abs(np.diff(A,axis=1)),axis=1)*s+abs(B)@modes
+              qq=np.max(abs(np.diff(A,n=2,axis=1)),axis=1)*s*s+abs(B)@(modes*modes)
+              return (v+5.*eta+1.e-13*size,
+                      q+(2*s+5.)*eta+1.e-13*size*(1.+s),
+                      qq+(4*s*s+9.)*eta+1.e-13*size*(1.+s*s))
           
-          def frac(x):
-              return M.from_float(float(x))
+          def derivative(A,B,eta,d):
+              h=float(max(d))
+              size=max(float(abs(A).max()),float(abs(B).max()))
+              return (d[:,None]*np.diff(A,axis=0),d[:,None]*np.diff(B,axis=0),
+                      2.*h*eta+1.e-13*(1.+2.*h*size))
           
-          def inv(a):
-              a=[list(r)+[M(i==j) for j in range(3)] for i,r in enumerate(a)]
-              for j in range(3):
-                  p=next(i for i in range(j,3) if a[i][j])
-                  a[j],a[p]=a[p],a[j]
-                  den=a[j][j]
-                  a[j]=[v/den for v in a[j]]
-                  for i in range(3):
-                      if i!=j:
-                          f=a[i][j]
-                          a[i]=[u-f*v for u,v in zip(a[i],a[j])]
-              return np.array([r[3:] for r in a],dtype=object)
-          
-          def ends(axis,reverse):
-              knots=[frac(v) for v in axis]
-              if reverse:
-                  knots=[knots[-1]-k for k in reversed(knots)]
-              h1,h2=knots[6],knots[7]
-              d,e,s=5/h1,5/h2,4/h1
-              sign=-1 if reverse else 1
-              return np.array([[M(1),ZERO,ZERO],[-sign*d,sign*d,ZERO],[s*d,-s*(d+e),s*e]],dtype=object)
-          
-          def plan(shape,h):
-              nx,ny,nq=shape
-              tx,ty=ap.knots(nx,ap.X[-1]).t,ap.knots(ny,ap.Y[-1]).t
-              nb,nd=nx+5,ny+5
-              nt=nb+nd
-              Z=np.eye(nt,dtype=int).astype(object)
-              J=ends(tx,False)
-              if h==2:
-                  Z[0]=0
-                  Z[2]=-J[2,1]/J[2,2]*Z[1]
-              else:
-                  Z[1]=Z[0]
-              rx,rxx=map(frac,ap.seam)
-              trans=np.array([[1,0,0],[0,rx,0],[0,rxx,rx*rx]],dtype=object)
-              rim=inv(ends(tx,True)) @ trans @ ends(ty,True)
-              Z[nb-3:nb]=(rim @ Z[-3:][::-1])[::-1]
-              Z[nb:nb+3]=0
-              active=np.array([any(v!=0 for v in Z[:,i]) for i in range(nt)])
-              Z=Z[:,active]
-              modes=[(1,1)] if h<2 else [(0,0),(2,0),(2,2)]
-              R=np.full((nt,len(modes)),ZERO,dtype=object)
-              J=inv(ends(ty,False))
-              for j,(a,m) in enumerate(modes):
-                  R[nb:nb+3,j]=J[:,a]/frac(ap.Y[-1])**a
-              left=-1 if h==1 else 1
-              right=-1 if h==0 else 1
-              P=np.zeros((nq+5,nq+1))
-              for i in range(nq+5):
-                  j=i-2
-                  if j<0:P[i,-j]=left
-                  elif j>nq:P[i,2*nq-j]=right
-                  else:P[i,j]=1.
-              P=P[:,int(left==-1):nq+1-int(right==-1)]
-              assert max(sum(abs(v) for v in row) for row in Z)<50
-              assert max(sum(abs(v) for v in row) for row in R)<50
-              return dict(Z=np.array(Z,float),R=np.array(R,float),P=P,modes=[m for _,m in modes],
-                          tx=tx,ty=ty,nb=nb,nq=nq,size=Z.shape[1]*P.shape[1]+len(modes))
-          
-          def controls(chart,coef,err):
+          def component(chart,coef,err):
               Z,R,P=chart['Z'],chart['R'],chart['P']
-              nq=chart['nq']
               n=R.shape[1]
-              radial=Z @ coef[:-n].reshape(Z.shape[1],P.shape[1])
-              tensor=radial @ P.T
-              polar=R*coef[-n:]
-              # Both transforms use at most 128 summands. Each column of P copies or
-              # changes the sign of a single value. Include the rounded tie coefficients.
-              scale=max(1.,float(abs(coef).max()))
-              eta=51.*err+1.e-12*50.*scale
-              upper=[]
-              for start,end,t in [(0,chart['nb'],chart['tx']),(chart['nb'],len(Z),chart['ty'])]:
-                  A=tensor[start:end];B=polar[start:end]
-                  width=np.diff(t)
-                  assert len(A)+6==len(t) and np.min(width[width>0])>.003
-                  # Radius derivatives: d_i=5(c_{i+1}-c_i)/(t_{i+6}-t_{i+1}).
-                  h=t[6:-1]-t[1:-6]
-                  assert len(h)==len(A)-1 and min(h)>.003
-                  dr=5./h
-                  # The angular knots have spacing pi/(2 nq), use a smaller denominator.
-                  tang=2.*nq/3.14
-                  av=np.max(abs(A),axis=1)+np.sum(abs(B),axis=1)
-                  zq=np.max(abs(np.diff(A,axis=1)),axis=1)*tang+abs(B)@chart['modes']
-                  ar=dr[:,None]*np.diff(A,axis=0)
-                  br=dr[:,None]*np.diff(B,axis=0)
-                  zr=np.max(abs(ar),axis=1)+np.sum(abs(br),axis=1)
-                  zrq=np.max(abs(np.diff(ar,axis=1)),axis=1)*tang+abs(br)@chart['modes']
-                  e0=5.*eta+1.e-13
-                  er=5.*(2.*eta+1.e-14)*max(dr)+1.e-13
-                  eq=(2.*tang+5.)*eta+1.e-13
-                  erq=(2.*tang+5.)*(2.*eta+1.e-14)*max(dr)+1.e-12
-                  av=av+e0;zq=zq+eq;zr=zr+er;zrq=zrq+erq
-                  bycell=[]
-                  max_mixed=0.
-                  # On the jth nondegenerate knot interval, six position coefficients
-                  # and five radius derivative coefficients are active.
-                  for j in range(len(A)-5):
-                      low=t[j+5]
-                      val=np.max(av[j:j+6]);rv=np.max(zr[j:j+5]);qv=np.max(zq[j:j+6])
-                      if start:
-                          max_mixed=max(max_mixed,float(np.max(zrq[j:j+5])))
-                          # At zero all nonconstant angular modes vanish exactly.
-                          # q-derivative divided by r is an integral of the mixed jet.
-                          qv=min(max_mixed,qv/low) if low>0 else max_mixed
-                      bycell.append([val,rv,qv])
-                  upper.extend(bycell)
-              return np.array(upper)
+              A=(Z @ coef[:-n].reshape(Z.shape[1],P.shape[1])) @ P.T
+              B=R*coef[-n:]
+              eta=51.*err+1.e-12*50.*max(1.,float(abs(coef).max()))
+              res=[]
+              for i,k,t in [(0,chart['nb'],chart['tx']),(chart['nb'],len(Z),chart['ty'])]:
+                  a,b=A[i:k],B[i:k]
+                  _,q,qq=directional_envelope(a,b,eta,chart)
+                  d=5./(t[6:-1]-t[1:-6])
+                  a,b,er=derivative(a,b,eta,d)
+                  r,rq,_=directional_envelope(a,b,er,chart)
+                  dd=4./(t[6:-2]-t[2:-6])
+                  a,b,err2=derivative(a,b,er,dd)
+                  rr,rrq,rrqq=directional_envelope(a,b,err2,chart)
+                  high_rr=high_rrq=high_rrqq=0.
+                  for j in range(k-i-5):
+                      L=t[j+5]
+                      u=float(max(rr[j:j+4]))
+                      v=float(max(rq[j:j+5]))
+                      w=float(max(qq[j:j+6]))
+                      if i:
+                          high_rr=max(high_rr,u)
+                          high_rrq=max(high_rrq,float(max(rrq[j:j+4])))
+                          high_rrqq=max(high_rrqq,float(max(rrqq[j:j+4])))
+                          xy=.5*high_rrq
+                          yy=high_rr+.5*high_rrqq
+                          if L>0.:
+                              xy=min(xy,(v+float(max(q[j:j+6]))/L)/L)
+                              yy=min(yy,(float(max(r[j:j+5]))+w/L)/L)
+                          v,w=xy,yy
+                      res.append([u,v,w])
+              return np.array(res)
           
           def run(level):
-              filename=Path('atlas%d.npz'%level)
-              assert hashlib.sha256(filename.read_bytes()).hexdigest()==EXPECTED[level]
-              with np.load(filename,allow_pickle=False) as a:
-                  shape=tuple(int(x) for x in a['shape'])
-                  table=a['table'];n=len(a['phases'])-1
-                  assert n in (24,32,40) and table.shape[:4]==(n+1,2,2,3)
-                  assert np.isfinite(table).all() and abs(table).max()<1.e4
-              charts=[plan(shape,h) for h in range(3)]
+              src=Path('atlas%d.npz'%level)
+              assert hashlib.sha256(src.read_bytes()).hexdigest()==stack.EXPECTED[level]
+              with np.load(src,allow_pickle=False) as a:
+                  table=a['table'];shape=tuple(int(v) for v in a['shape'])
+                  n=len(a['phases'])-1
+              assert np.isfinite(table).all() and abs(table).max()<1.e4
+              charts=[stack.plan(shape,h) for h in range(3)]
               offsets=np.cumsum([0]+[chart['size'] for chart in charts])
               assert offsets[-1]==table.shape[-1]
               rows=[]
               for j in range(n):
-                  peak=[0.,0.]
+                  peak=0.
                   for r,side,direction in ((j,1,1),(j+1,0,-1)):
                       for variant in range(2):
                           a,b,c=table[r,side,variant]
                           b=b*float(direction/n);c=c*float(1/n**2)
                           err=1.e-13*(1.+float(abs(a).max())+float(abs(b).max())+float(abs(c).max()))
-                          # Bernstein coefficients of each Taylor candidate over the
-                          # entire adjacent time interval with its actual side.
-                          for z in (a,a+b*.5,a+b+c):
-                              v=np.stack([controls(p,z[offsets[h]:offsets[h+1]],err) for h,p in enumerate(charts)],axis=1)
-                              bound=float(np.sqrt(np.sum(v*v,axis=(1,2))).max()*(1.+1.e-12)+1.e-12)
-                              pos=float(np.sqrt(np.sum(v[:,:,0]**2,axis=1)).max()*(1.+1.e-12)+1.e-12)
-                              peak=[max(peak[0],bound),max(peak[1],pos)]
+                          for z in (a,a+.5*b,a+b+c):
+                              v=np.stack([component(p,z[offsets[h]:offsets[h+1]],err) for h,p in enumerate(charts)],axis=1)
+                              lim=np.sqrt(np.sum(v[:,:,0]**2+2.*v[:,:,1]**2+v[:,:,2]**2,axis=1))
+                              peak=max(peak,float(lim.max())*(1.+1.e-12)+1.e-12)
                   rows.append(peak)
-              peak=np.max(rows,axis=0).tolist()
-              Path('stack%d.json'%level).write_text(json.dumps(dict(level=level,intervals=rows,peak=peak),allow_nan=False))
-              print('STACK_HULL',level,peak,'FULL_RANK',bool(peak[0]<.0063),flush=True)
+              Path('hessian%d.json'%level).write_text(json.dumps(dict(peak=max(rows),times=rows),allow_nan=False))
+              print('SECOND_ENVELOPE',level,max(rows),flush=True)
           
           if __name__=='__main__':
               run(int(sys.argv[1]))
-          STACK_WORD
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          HESSIAN_WORD
+          cat > tangent.inc <<'TANGENT_WORD'
+          bool verify(const vector<Vertex>& V,Report& x){
+              double c[9]={};
+              for(const auto& v:V)for(int i=3;i<9;i++)c[i]+=v.a[i];
+              for(int i=3;i<9;i++){c[i]/=V.size();if(!(abs(c[i])<10.))return false;}
+              double floor=100.;
+              for(const auto& v:V){
+                  const double *a=v.a;
+                  for(int i=3;i<9;i++)if(!(abs(a[i])<10.))return false;
+                  auto affine=[&](int i,int j){
+                      return dot(a+3*i,c+3*j)+dot(a+3*j,c+3*i)-dot(c+3*i,c+3*j);
+                  };
+                  const double p=affine(1,1),q=affine(1,2),s=affine(2,2);
+                  const double small=.5*(p+s-hypot(p-s,2.*q))-.0001;
+                  if(!(small>.01))return false;
+                  floor=min(floor,small);
+              }
+              x.minor=min(x.minor,floor);
+              return true;
+          }
+          TANGENT_WORD
+          cat > clearance.py <<'CLEARANCE_WORD'
+          import json,math
+          from pathlib import Path
+          pieces=sum([json.loads(Path('piece%d/roots.json'%i).read_text()) for i in range(4)],[])
+          assert len(pieces)==len(set(tuple(g[:4]) for g in pieces))==20736
+          assert all(p[-1][3]==0 for p in pieces)
+          lower=min(p[-1][4] for p in pieces)
+          # Strict downward rational square-root bound at three decimals.
+          s=(int(math.sqrt(lower)*1000)-1)/1000
+          assert s>0 and (s+.00000001)**2<lower
+          print('BASE_TANGENT',lower,s,flush=True)
+          out=[]
+          for i in range(3):
+              A,P=json.loads(Path('stack%d.json'%i).read_text())['peak']
+              H=json.loads(Path('hessian%d.json'%i).read_text())['peak']
+              def bound(v):
+                  d=v*A/s
+                  k=(3.022+v*(H+350*A/s)/s**2)/(1.-d)**2 if d<1 else 100.
+                  gram=.99999e-6+(1.+.99999e-6)*(2.*d+d*d)
+                  return [v*P,d,k,gram]
+              for power in range(100):
+                  u=2.**-power;pos,der,curv,g=bound(u)
+                  if pos<.00008999 and der<.004999 and curv<3.0238999:break
+              else:raise ArithmeticError('tube fraction')
+              for jp in range(power,150):
+                  v=2.**-jp
+                  if bound(v)[3]<.99999999e-6:break
+              else:raise ArithmeticError('metric fraction')
+              record=dict(level=i,hess=H,stack=A,pos=P,reach_fraction=u,reach_bounds=bound(u),
+                          gram_fraction=v,gram_bounds=bound(v))
+              out.append(record);print('CERTIFIED_TUBE',record,flush=True)
+          Path('clearance.json').write_text(json.dumps(dict(tangent_lower=s,levels=out),allow_nan=False))
+          CLEARANCE_WORD
+          python - <<'MAKE_CPP'
+          from pathlib import Path
+          s=Path('ordinary.cpp').read_text()
+          a=s.index('bool verify(');b=s.index('void scan(',a)
+          Path('tangent.cpp').write_text(s[:a]+Path('tangent.inc').read_text()+s[b:])
+          MAKE_CPP
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+          g++ -std=c++17 -O3 -ffp-contract=off -fno-fast-math -march=native -shared -fPIC tangent.cpp -o ordinary.so
           jobs=()
-          for s in 0 1 2; do python -u stack.py "$s" > "stack$s.log" 2>&1 & jobs+=("$!"); done
+          for s in 0 1 2 3; do mkdir "piece$s"; (cd "piece$s"; SECTION="$s" python -u ../ordinary.py) > "tangent$s.log" 2>&1 & jobs+=("$!"); done
           failed=0
           for j in "${jobs[@]}"; do wait "$j" || failed=1; done
-          for s in 0 1 2; do tail -n 10 "stack$s.log"; done
+          for s in 0 1 2 3; do tail -n 4 "tangent$s.log"; done
           test "$failed" = 0
-          sha256sum stack.py stack{0,1,2}.json
+          jobs=()
+          for s in 0 1 2; do python -u hessian.py "$s" > "hessian$s.log" 2>&1 & jobs+=("$!"); done
+          for j in "${jobs[@]}"; do wait "$j" || failed=1; done
+          for s in 0 1 2; do tail -n 5 "hessian$s.log"; done
+          test "$failed" = 0
+          python -u clearance.py
+          sha256sum hessian.py tangent.inc clearance.py hessian{0,1,2}.json clearance.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-174
+          name: spatial-meridians-175
           path: |
-            ${{ runner.temp }}/stack.py
-            ${{ runner.temp }}/stack*.json
-            ${{ runner.temp }}/stack*.log
+            ${{ runner.temp }}/hessian.py
+            ${{ runner.temp }}/tangent.inc
+            ${{ runner.temp }}/clearance.py
+            ${{ runner.temp }}/hessian*.json
+            ${{ runner.temp }}/clearance.json
+            ${{ runner.temp }}/hessian*.log
+            ${{ runner.temp }}/tangent*.log
