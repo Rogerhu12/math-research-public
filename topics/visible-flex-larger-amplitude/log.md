@@ -333,3 +333,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1711. Two genuine angular modes and an algebraic complementary gap coexist on one explicit polar sphere. Distinct isometric images are separated by their fractional polar terms. Four complete physical screens miss the joint geometry threshold.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1715. Four moving zero rays give a finite strong-C² reversal of the leading saddle-pole tensor. An exact negative-curvature material disk admits a separate full clock and an ordered-pair normal bound exceeding .1746.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1713. rules out closing the original R1709 arms with D0 at most 2.85 and a .285 tube. Test the proportional tube threshold and the deeper gaps.

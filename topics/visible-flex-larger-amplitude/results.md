@@ -250,3 +250,5 @@
 - [R1711](results/R1711-explicit-jacobi-spheres-with-two-angular-kernels-and-distinct-isometric-images.md) gives explicit closed C² spheres with two exact angular kernels, noncongruent isometric images and a polynomially separated complementary scalar spectrum on one algebraic shape parameter. Four complete physical screens missed the joint marked-motion and tube targets.
 
 - [R1715](results/R1715-a-finite-reversal-of-the-leading-metric-at-a-fractional-saddle-pole.md) solves the full angular leading pole problem through a finite sign reversal in strong spatial C². An explicit horizontal correction leaves the exact higher-order Gram defect. A separate analytic negative-curvature disk has a true finite fixed-metric clock and robust ordered-pair bounds.
+
+- [R1713](results/R1713-an-upper-shoulder-forced-by-the-three-moving-arms.md) excludes arbitrary closed continuations of the original R1709 disk under its sufficient bounds D0 ≤ 2.85 and reach ≥ .285 by a forced level graph and the separation of opposite tangent balls. The actual proportional tube and the deep gaps of R1717 require further tests.

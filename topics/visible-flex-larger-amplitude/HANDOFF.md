@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: a1bc2c9074633b73bda759066dcf9cbe6059185f
+Latest README comparison: 515247c2d4bb430d0eeb2e9f3a8ff605c188284f
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d5b6034d852ae482a183f6ecc5c6241b00c1925c/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -21,3 +21,5 @@ Latest README comparison: a1bc2c9074633b73bda759066dcf9cbe6059185f
 [R1711](results/R1711-explicit-jacobi-spheres-with-two-angular-kernels-and-distinct-isometric-images.md) gives explicit closed C² spheres with two exact angular kernels, noncongruent isometric images and a polynomially separated complementary scalar spectrum on one algebraic shape parameter. Four complete physical screens missed the joint marked-motion and tube targets.
 
 [R1715](results/R1715-a-finite-reversal-of-the-leading-metric-at-a-fractional-saddle-pole.md) solves the full angular leading pole problem through a finite sign reversal in strong spatial C². An explicit horizontal correction leaves the exact higher-order Gram defect. A separate analytic negative-curvature disk has a true finite fixed-metric clock and robust ordered-pair bounds.
+
+[R1713](results/R1713-an-upper-shoulder-forced-by-the-three-moving-arms.md) excludes arbitrary closed continuations of the original R1709 disk under its sufficient bounds D0 ≤ 2.85 and reach ≥ .285 by a forced level graph and the separation of opposite tangent balls. The actual proportional tube and the deep gaps of R1717 require further tests.
