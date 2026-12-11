@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1926（The center-valued ramified trace and simultaneous nonvanishing on every local residue field）**。在 m 固定时，只变同范数的非劈根 ξ。全部奇中心实际标量试验等价于一个保留幂零元的 A 值迹，A 为非劈 torus 群环中 Frobenius 不变、−1 奇部。借共轭导子与 Brauer 投影求出精确角变化。乘在 Hecke 矩阵前的读数矩阵在 A 每个残余点都至少有活跃旧标架数那么大的秩，最终矩阵迹仍需证非零。[完整证明](results/R1926-the-center-valued-ramified-trace-and-simultaneous-nonvanishing-on-every-local-residue-field.md)。
+
 - **R1925（Simultaneous transcendence under finite translations of all even inert logarithm sets）**。对每个充分大的两型研究素数，任意有限偶数个惯性对数的两条对角剩余级数，连同任意野平移，所有非平凡有限线性组合都超越。包括有理生成元及空集。证明用分裂树的分支和实际系数块的指数增长。[完整证明](results/R1925-simultaneous-transcendence-under-finite-translations-of-all-even-inert-logarithm-sets.md)。
 
 - **R1924（The full-degree ramified trace, its local cocycle and exclusion of every distinct principal series）**。把判别式 −wB 的全部正号一阶试验纳入权二带标 Hecke 全度数迹，规避 q+1 分母。对所有模 p 局部表示给出 Sylow Jordan 块的上同调判据，并证明每个不同诱导角色的主系列在实际完整迹中贡献严格为零。故可以全部删去这些局部块，剩余项仍需非零。[完整证明](results/R1924-the-full-degree-ramified-trace-its-local-cocycle-and-exclusion-of-every-distinct-principal-series.md)。

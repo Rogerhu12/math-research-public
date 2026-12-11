@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6140da978d4f1c2c3353dd606eeed361b624886f
+最近读过的提交：b885292bc0fb8b00a5d43da8459740cf675ea936
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1921：A common integral factor of the Robert and Brandt arrays and one complete cyclotomic trace
-
-在参考混合坐标为单位的双惯辅助对上，除去两条轴后真实 Robert 阵是同一整因子的平方乘单位，对角表是它与反演的积乘单位。任一本原双非平值及一条完整圆分迹分别给出剩余与任意精度检验。[完整证明](results/R1921-a-common-integral-factor-of-the-robert-and-brandt-arrays-and-one-complete-cyclotomic-trace.md)。
-
 ### R1922：Ordinary sign rigidity and the single missing digit at an anomalous reference prime
 
 分裂处两个水平因子的积严格匹配，整辅助群共用一个开根符号。参考坐标是单位时恢复全深度，即使参考异常也至多在满奇深度损失一位。[完整证明](results/R1922-ordinary-sign-rigidity-and-the-single-missing-digit-at-an-anomalous-reference-prime.md)。
@@ -38,3 +34,7 @@
 ### R1925：Simultaneous transcendence under finite translations of all even inert logarithm sets
 
 对每个充分大的两型研究素数，任意有限偶数个惯性对数的两条对角剩余级数，连同任意野平移，所有非平凡有限线性组合都超越。包括有理生成元及空集。证明用分裂树的分支和实际系数块的指数增长。[完整证明](results/R1925-simultaneous-transcendence-under-finite-translations-of-all-even-inert-logarithm-sets.md)。
+
+### R1926：The center-valued ramified trace and simultaneous nonvanishing on every local residue field
+
+在 m 固定时，只变同范数的非劈根 ξ。全部奇中心实际标量试验等价于一个保留幂零元的 A 值迹，A 为非劈 torus 群环中 Frobenius 不变、−1 奇部。借共轭导子与 Brauer 投影求出精确角变化。乘在 Hecke 矩阵前的读数矩阵在 A 每个残余点都至少有活跃旧标架数那么大的秩，最终矩阵迹仍需证非零。[完整证明](results/R1926-the-center-valued-ramified-trace-and-simultaneous-nonvanishing-on-every-local-residue-field.md)。
