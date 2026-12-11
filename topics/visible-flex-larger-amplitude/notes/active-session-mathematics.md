@@ -103,3 +103,7 @@ Joint rational time denominators and a free pair of endpoint chords are active. 
 ## A finite whole film and the next input
 
 R2046 and R2050 refer to precisely the same positive-weight rational trajectory. Use the rounded homogeneous controls as defining values and the disk seam as authoritative. All geometric inequalities pass, but the endpoint obstruction at shoulder knot 43 prevents any one-ppm choice of metric. R2042 section 3 uses a different twelve-degree numerator, half-turn projection and 118 accepted steps. Continue from that saved state. Test the full metric operator on this state and its own normal tube before transporting any geometric claim. Separate design changes from refinement at one fixed initial form.
+
+## A projected certified sphere and fixed-form continuation
+
+The exact binary motion of R2074 has an all-time 22.75 ppm operator bound and all geometric bounds. Its half-turn is enforced exactly. The earlier R2070 application to the R2046 input is withdrawn. A different continuation uses the original analytical base and R2042 section 3 at update 118 without replacing it by quintics. On that fixed initial form and the same marked coordinates keep the four returned corrections of run 48794001692. The first four sections of 48792675490 stopped before any update on a scalar readback indexing error. Only the corrected version has paid steps. Their separate physical slices do not certify a film.

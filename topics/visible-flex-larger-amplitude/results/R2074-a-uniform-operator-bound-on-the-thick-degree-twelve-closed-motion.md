@@ -8,7 +8,9 @@ $$
 for all times on the whole domain. It has $D_0<3.3055$, $\delta_{\rm mat}>.6649$ and $\delta_E>.10725$. The same sphere is embedded at every time with
 $$
           \inf_t\operatorname{reach}(P_t)\ge .33055>.1D_0 .
-$ This specific state fails one ppm even with a new reference.
+$$
+
+This specific state fails one ppm even with a new reference.
 
 ## The precise motion
 
