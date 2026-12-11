@@ -494,3 +494,5 @@
 - [Complete 332-interval reach of the two-world quarter torus and its independent fixed-tensor comparison](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#the-complete-normal-tube-of-the-two-world-quarter-step).
 
 - R940 已证明 [同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。
+
+- [闭球初末及3/4相按真无标本征量改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-low-unmarked-spectrum-responds-to-changes-of-the-initial-terminal-and-three-quarter-spheres)。8+10实步把3/4相第二本征量.25078改至.34176，初.34813，末.34085；中相残差及中途法管.63157要求继续换物。192步母已有83整区间正质量根，47待封。
