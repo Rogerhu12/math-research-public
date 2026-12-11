@@ -166,6 +166,74 @@ def angular_world(cap_eval,radii,angles,gap,which,stationary,phase_center=0.):
         return np.vstack([cap,-cap,stationary])
     return np.vstack([turned(phase_center+gap/2),-turned(phase_center-gap/2),stationary])
 
+def angular_energy_floor(coef,a,b,p,q):
+    """Directed rational fixed-material necessary bound from the entire G_uu polynomial."""
+    from math import factorial,isqrt
+    alpha=coef[-3]
+    if abs(alpha)>4:raise ArithmeticError('trig chart needs enlargement')
+    K=6
+    z=(Q(0),Q(0))
+    def box(x):return (x,x)
+    def add(x,y):return (x[0]+y[0],x[1]+y[1])
+    def scale(x,m):return (min(x[0]*m,x[1]*m),max(x[0]*m,x[1]*m))
+    def mul(x,y):
+        v=[i*j for i in x for j in y];return (min(v),max(v))
+    def loabs(x):return 0 if x[0]<=0<=x[1] else min(abs(v) for v in x)
+    def maxabs(x):return max(abs(v) for v in x)
+    def trig_parity(first):
+        polys=sum((-1)**j*alpha**(2*j+first)/factorial(2*j+first) for j in range(10))
+        e=abs(alpha)**(20+first)/factorial(20+first)
+        return (polys-e,polys+e)
+    co=add(trig_parity(0),box(-1));si=trig_parity(1)
+    # A material profile uses numpy.linspace(0,1,11); preserve every literal binary knot.
+    import numpy as np
+    knots=list(map(rat,np.r_[np.zeros(6),np.linspace(0.,1.,11)[1:-1],np.ones(6)]))
+    def phi(x):
+        v=[Q(int(knots[i]<=x<knots[i+1])) for i in range(len(knots)-1)]
+        for k in range(1,6):
+            v=[(v[i]*(x-knots[i])/(knots[i+k]-knots[i]) if knots[i+k]>knots[i] else 0)
+               +(v[i+1]*(knots[i+k+1]-x)/(knots[i+k+1]-knots[i+1]) if knots[i+k+1]>knots[i+1] else 0)
+               for i in range(len(v)-1)]
+        return v[3:-3]
+    def phase_half(t):return ((1-t*t)/(1+t*t),2*t/(1+t*t))
+    def cmul(x,y):return (x[0]*y[0]-x[1]*y[1],x[0]*y[1]+x[1]*y[0])
+    pp=phase_half(p);qq=phase_half(q)
+    phis=[pp,cmul(pp,(qq[0],-qq[1]))]
+    powtab=[]
+    for ph in phis:
+        v=(1,0);pw=[]
+        for m in range(2*K+3):
+            pw.append(v);v=cmul(v,ph)
+        powtab.append(pw)
+    labels=[(k,typ) for k in range(K+1) for typ in range(3) if (k,typ)!=(0,1)]
+    best=Q(0);where=None
+    for j in range(1,32):
+        x=Q(j,32);r=a+(b-a)*x;s=phi(x)
+        y=min(1,max(0,(r-a)/(rat(float(.69))-a)));chi=1-y**3*(10-15*y+6*y*y)
+        A={1:box(r)};B={}
+        def inc(tab,i,v):tab[i]=add(tab.get(i,z),v)
+        for sign in (-1,1):
+            inc(A,sign,scale(co,chi*r/2));inc(B,sign,scale(si,-chi*r/2))
+        for i,(k,typ) in enumerate(labels):
+            v=sum(u*w for u,w in zip(s,coef[i*9:i*9+9]))/2
+            if typ==2:
+                inc(B,k,box(v));inc(B,-k,box(v))
+            else:
+                inc(A,1+k,box(v));inc(A,1-k,box(v if typ==0 else -v))
+        E=[]
+        for m in range(2*K+3):
+            u=z
+            for tab in (A,B):
+                for l,c in tab.items():
+                    if l-m in tab:u=add(u,scale(mul(c,tab[l-m]),l*(l-m)))
+            E.append(u)
+        for cap,pw in enumerate(powtab):
+            num=2*sum((pw[m][1]*loabs(E[m]))**2 for m in range(1,len(E)))
+            den=maxabs(E[0])**2+2*sum((pw[m][0]*maxabs(E[m]))**2 for m in range(1,len(E)))
+            if den>0 and num>best*den:best=num/den;where=(j,cap)
+    den=10**18
+    return Q(isqrt((best.numerator*den**2)//best.denominator),den),where
+
 def main(paths):
     import json, math, sys
     import numpy as np
@@ -255,13 +323,15 @@ def main(paths):
             # flat plate lies at most 10^-40 in height from that reference.
             alpha,dx,dz=co[-3:];be=abs(alpha)/10**40
             cert={'unmarked_lower':noncentrality(alpha,abs(dx)+be,q,Q(1,25),Q(315,1000),V[0])} if g and g['cap_diameter'] and g['upper_z_lower']>0 else {}
+            floor,address=angular_energy_floor(co,a,b,p,q)
+            cert['any_common_target_registered_floor']=floor
             if cert:cert['marked_lower']=pole_to_side_mark(max(0,abs(dx)-be),p,q,Q(106,100),Q(29,10))
             path='outward-paired-'+str(idx)+'-'+str(exp)+'.npz'
             np.savez_compressed(out/path,coefficient=scaled,initial_marks=base,terminal_marks=dest,
                     positive_weights=rows[1]['weights'],negative_weights=rows[-1]['weights'])
             row={'source':states[idx]['file'],'scale_power_of_two':-exp,'candidate':path,
                  'certified_tags':[k for k,v in choices.items() if v==exp],
-                 'source_working_values':states[idx]['values'],'phase_parameters':[str(p),str(q)],
+                 'source_working_values':states[idx]['values'],'angular_floor_radial_numerator_and_hemisphere':address,'phase_parameters':[str(p),str(q)],
                  'bounds':report_intervals({**(g or {}),**cert}),
                  'signed_sample_rms':{str(k):v['rms_lower'] for k,v in rows.items()},
                  'signed_sample_upper':{str(k):v['sample_upper'] for k,v in rows.items()}}
