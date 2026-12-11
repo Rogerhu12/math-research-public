@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bc80b65442469746150ac310cde1c309436bf702
+最近读过的提交：8863ff319f70d4ae40d06e460faf5e317bdfe36b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[原 Hankel 换列的固定 beta 积分](notes/2026-12-11-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)及[真实标记的 Lamé 残数](notes/2026-12-11-the-actual-marked-residues-on-the-commutator-elliptic-curve-and-their-return-at-the-ordinary-critical-points-of-a-fixed-lame-equation.md)保留完整原列、椭圆端点及除 $p$ 分子。分母方程固定，原随 $p$ 变化的完整分子仍须非零。
 
 ## 新增数学结论
-
-### R1974：Exact supersingular weights and polynomial inversion in the original Hankel test
-
-逐点算出原Hankel矩的权 d_s=144 f(s)D′(s)/e_s²，保留 j=0、1728 的实际权及原换列，并给同一标量检验的完整多项式求逆式；原算术列非零仍待证明。[完整证明](results/R1974-exact-supersingular-weights-and-polynomial-inversion-in-the-original-hankel-test.md)。
 
 ### R1975：A single calibrated principal prime reading both native Robert coordinates at every depth
 
@@ -35,3 +31,7 @@
 ### R1977：A nonzero motivic cubic unit and the two global Robert classes on the same pair of curves
 
 曲线225与784的同构图把真Rankin–Eisenstein类投到固定实三次数域的非挠单位。其反圆周Bockstein给同域Tate类群余不变量的独立上界，原两条Robert类的全局杯在该三次Brauer线上精确读取二阶项。[完整证明](results/R1977-the-motivic-cubic-unit-and-the-two-global-robert-classes-on-the-same-pair-of-curves.md)。
+
+### R1978：Weil component multipliers and the exact cubic self-twist of the inertia operator on the original finite level
+
+区分全Weil组件自然Hecke与补行列式Hecke。已付逐组件测试仅可能读平凡权及χ−3，后者在原层经3端明确投影后由有理九次同源把迹精确化成原无权迹的线性组合，所见跨χ−3块非零等价于同投影上的自然Hecke对角非零。未证明该对角非零。[完整证明](results/R1978-weil-component-multipliers-and-the-exact-cubic-self-twist-of-the-inertia-operator-on-the-original-finite-level.md)。

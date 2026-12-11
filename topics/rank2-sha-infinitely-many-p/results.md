@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1978（Weil component multipliers and the exact cubic self-twist of the inertia operator on the original finite level）**。区分全Weil组件自然Hecke与补行列式Hecke。已付逐组件测试仅可能读平凡权及χ−3，后者在原层经3端明确投影后由有理九次同源把迹精确化成原无权迹的线性组合，所见跨χ−3块非零等价于同投影上的自然Hecke对角非零。未证明该对角非零。[完整证明](results/R1978-weil-component-multipliers-and-the-exact-cubic-self-twist-of-the-inertia-operator-on-the-original-finite-level.md)。
+
 - **R1977（A nonzero motivic cubic unit and the two global Robert classes on the same pair of curves）**。曲线225与784的同构图把真Rankin–Eisenstein类投到固定实三次数域的非挠单位。其反圆周Bockstein给同域Tate类群余不变量的独立上界，原两条Robert类的全局杯在该三次Brauer线上精确读取二阶项。[完整证明](results/R1977-the-motivic-cubic-unit-and-the-two-global-robert-classes-on-the-same-pair-of-curves.md)。
 
 - **R1976（Fixed beta quadrature and the least polar degree of a primitive for the original supersingular Hankel column）**。证明原超奇异 Hankel 全逆的实际权与一枚固定 Beta 矩及椭圆端点修正相合，并将原标记替换列送回固定 E₁ 上的微分。读数为零恰有总极次数小于 p 的有理原函数，非零时最小总极次数严格等于 p。[完整证明](results/R1976-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)。
