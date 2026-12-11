@@ -152,3 +152,7 @@
 
 - A [非径三相整张量](notes/2026-12-11-an-unrestricted-common-full-material-tensor-on-the-analytic-oval-at-three-times.md) 同物标真均值，三相峰.021739，另六相.25768；极二次混项中相退化，需移角结并补中相。
 - A [水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
+
+- A [仿射物理场](notes/R940-affine-time-physical-fields-and-two-spectral-hinges-on-the-whole-oval-cap.md) 九相 .029690、焦率 .983693、初半径 1.475536，均为采样。
+- A [非径向六盘](notes/R940-the-full-material-mean-of-three-clocks-with-six-new-physical-solves-in-moving-knots.md) 原三相 .02174，增解六相 .108373，另八时刻 .268533。
+- A [水平截面实算](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md) 五相相对误差 .042298、焦率 .966004、嵌套 .964027，初半径 1.477602，待全域包围。
