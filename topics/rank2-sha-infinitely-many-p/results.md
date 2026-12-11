@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1975（A single calibrated principal prime reading both native Robert coordinates at every depth）**。一个标定的主素位在任意深度同时读取原 Robert 二阶导数的两条 Tate 边界；多个研究素数可共用同一有理素数。另给无需主性时由全局单位根式场判别式推出的显式素数界。[完整证明](results/R1975-a-single-calibrated-principal-prime-reading-both-native-robert-coordinates-at-every-depth.md)。
+
 - **R1974（Exact supersingular weights and polynomial inversion in the original Hankel test）**。逐点算出原Hankel矩的权 d_s=144 f(s)D′(s)/e_s²，保留 j=0、1728 的实际权及原换列，并给同一标量检验的完整多项式求逆式；原算术列非零仍待证明。[完整证明](results/R1974-exact-supersingular-weights-and-polynomial-inversion-in-the-original-hankel-test.md)。
 
 - **R1973（A genuine full Kummer induction and the two precise limits of the first-order angular input）**。构造W⋊T上λ-log全k[E[p]]字符并真正归纳到W⋊G，精确算nonsplit完整字符。初等证明原小cusp column的Φ像不交换，故经abelian Kummer cover的同column lift在二阶受阻。完整CM p-divisibility付乘积字符=1，未付加法高阶trace，并给二/三阶具体反例，保留真全Ind作为可研究对象。[完整证明](results/R1973-a-genuine-full-kummer-induction-and-the-two-precise-limits-of-the-first-order-angular-input.md)。

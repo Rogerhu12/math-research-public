@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：60f51afd57bd255f35833345e515aaf8b0a9be32
+最近读过的提交：fdd2c31404be1d7503f67605e5b849c37be254c3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[固定 Hankel 阵的原换列](notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)保留在 open 及来源笔记，均仍须原指定全和或指定行列式的首个非零值。
 
 ## 新增数学结论
-
-### R1969：The everywhere integral marked 1-motive that reads the original tame pairing and its whole flat Selmer group
-
-对原六个分支点取唯一处处紧的半阿贝尔提升，逐好素处计算碰合交数并用共轭消去余项，得到原 tame 系数的无误差公式。一个固定整模型在所有充分大研究素数的每个有限平坦层上恰给通常 Tate–Shafarevich 群的对应主部。[完整证明](results/R1969-the-everywhere-integral-marked-one-motive-that-reads-the-original-tame-pairing-and-its-whole-flat-selmer-group.md)。
 
 ### R1970：Two old-mark-preserving isogenies generating both Jacobi directions at every study prime
 
@@ -39,3 +35,7 @@
 ### R1974：Exact supersingular weights and polynomial inversion in the original Hankel test
 
 逐点算出原Hankel矩的权 d_s=144 f(s)D′(s)/e_s²，保留 j=0、1728 的实际权及原换列，并给同一标量检验的完整多项式求逆式；原算术列非零仍待证明。[完整证明](results/R1974-exact-supersingular-weights-and-polynomial-inversion-in-the-original-hankel-test.md)。
+
+### R1975：A single calibrated principal prime reading both native Robert coordinates at every depth
+
+一个标定的主素位在任意深度同时读取原 Robert 二阶导数的两条 Tate 边界；多个研究素数可共用同一有理素数。另给无需主性时由全局单位根式场判别式推出的显式素数界。[完整证明](results/R1975-a-single-calibrated-principal-prime-reading-both-native-robert-coordinates-at-every-depth.md)。
