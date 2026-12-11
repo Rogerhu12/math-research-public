@@ -118,7 +118,9 @@ def contact_price(F,r):
     for s in (-1.,1.):
         idx=tree.query(X+s*r*N,k=2)[1]
         d=X[idx]-X[:,None,:];dd=np.einsum('nsi,nsi->ns',d,d)
-        z=np.divide(2*r*s*np.einsum('nsi,ni->ns',d,N),dd,where=dd>1.e-16,out=np.zeros_like(dd))
+        other=idx!=np.arange(len(X))[:,None]
+        if np.any(other & (dd==0)):return np.full(3,np.inf)
+        z=np.divide(2*r*s*np.einsum('nsi,ni->ns',d,N),dd,where=other & (dd>0),out=np.zeros_like(dd))
         out.append(float(z.max()))
     return np.array([peak,*out])
 
@@ -181,6 +183,12 @@ def main():
     lower=np.array(lower);upper=np.array(upper);hr=np.array(hr);hD=np.array(hD)
     S=dict(world=base['world'],target=view['reference_sha'],times=len(held),sites=len(q),
            contact_stations=len(geo_idx),initial_family=previous['selected'],baseline_endpoint=test,steps=[],selected=None,finished=False)
+    proposal_rows=[]
+    def checkpoint():
+        if proposal_rows:
+            np.savez_compressed(o/'all_area_normalized_affine_proposals_with_their_physical_coefficients.npz',
+                scales=[x[0] for x in proposal_rows],weights=np.array([x[1] for x in proposal_rows]),
+                knots=knots,denominator=DEN,dictionary=DI,world=base['world'])
     save=lambda:fit.report(o,OUT,S)
     save()
     def vals(C,beta,with_directions):
@@ -228,6 +236,7 @@ def main():
             h=np.array([positive.parent.coordinates(aff.Periods(T@positive.root(ms[j])).H) for T,j in zip(Ht,geo_times)])
             rec=dict(beta=beta,want=want,stage=stage,true_sides=ww.tolist(),sites=sites.tolist(),marks=endpoints_true,
                      periods=np.ptp(h,axis=0).tolist(),quality=float(sol.x[-2]),focal_and_balls=None)
+            rec['proposal_index']=len(proposal_rows);proposal_rows.append((beta,ticks.copy()));checkpoint()
             S['steps'].append(rec);save()
             if endpoints_true['valid'] and max(ww)<S['starting_on_fixed_target']-1.e-7:
                 best.append((float(max(ww)),len(S['steps'])-1,ticks,ms,areas,beta))
@@ -243,7 +252,7 @@ def main():
     xyz=fit.unique_rows(np.vstack((view['geometry_material'],fit.points((47,53),.719),fit.points((61,67),.435))))
     qgeo=reg.Basis(xyz,*reg.SH,2);rg=float(arb(base['initial_diameter']))/10
     geometry=np.unique(np.r_[view['geometry_times'],knots,(knots[:-1]+knots[1:])/2])
-    for _,i,ticks,_,_,beta in sorted(choices,key=lambda e:e[0]):
+    def validate(i,ticks,beta):
         check=np.zeros(3);num=0
         for t in geometry:
             st=model.state(float(t));c,P,b,scale=st
@@ -259,7 +268,33 @@ def main():
             S['selected']=i
             np.savez_compressed(o/PAR,source=base['world'],knots=knots,coefficients=ticks,denominator=DEN,
                 atom_deltas_times_sixteen=DI,initial_squared_scale=beta,target=view['reference_sha'])
-            break
+            return True
+        return False
+    unique=[];seen=set()
+    for choice in sorted(choices,key=lambda e:e[0]):
+        stamp=(choice[-1],choice[2].tobytes())
+        if stamp not in seen:unique.append(choice);seen.add(stamp)
+    for _,i,ticks,_,_,beta in unique:
+        if validate(i,ticks,beta):break
+    if S['selected'] is None:
+        for _,source,ticks,_,_,beta in unique[:3]:
+            for den in (2,4,8,16):
+                z=ticks//den;bnew=1+(beta-1)/den
+                vv,sites,_,_,_=vals(z/DEN,bnew,False)
+                mark=motion(z[-1],arb(bnew),proof,marks)
+                rec=dict(source_step=source,divisor=den,beta=bnew,true_sides=vv.tolist(),sites=sites.tolist(),
+                         marks=mark,proposal_index=len(proposal_rows),focal_and_balls=None)
+                proposal_rows.append((bnew,z.copy()));checkpoint();S['steps'].append(rec);save()
+                if mark['valid'] and max(vv)<S['starting_on_fixed_target']-1.e-7 and validate(len(S['steps'])-1,z,bnew):break
+            if S['selected'] is not None:break
+    if S['selected'] is not None:
+        c=S['steps'][S['selected']];beta,ticks=proposal_rows[c['proposal_index']]
+        sh=(39,43);hgrid=reg.Basis(fit.points(sh),*reg.SH,1);spans=[[],[]]
+        for t in ts:
+            _,P,b,scale=model.state(float(t));T=reg.rational_jets(hgrid.jets(P),b)[:,1:3].reshape(*sh,2,3)
+            M=I+np.einsum('a,aij->ij',sum(w*ticks[k]/DEN for k,w in positive.interpolate(float(t),knots)),DELTA)
+            for a,J in enumerate((I,positive.root(M))):spans[a].append(positive.parent.coordinates(aff.Periods(T@J).H))
+        c['independent_all_knot_period_ranges']=[np.ptp(z,axis=0).tolist() for z in spans]
     S['finished']=True;save()
     print('equal-area world affinities with the same actual target and all waist marks',S,flush=True)
 

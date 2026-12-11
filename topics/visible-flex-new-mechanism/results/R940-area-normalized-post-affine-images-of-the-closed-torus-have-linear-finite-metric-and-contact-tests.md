@@ -42,3 +42,18 @@ suffices at a finite step. It is linear in the same coefficients and is exact at
 The three secant fields from the two retained closed worlds and two local spatial fields oriented by the measured extremal strains gave a new accepted quarter step. The physical and registered metric at 698 comparison times now gives $(0.32100628923,0.32165256324)$ against the same static tensor. Its preceding all-knot world gave $(0.32155833692,0.32192910434)$. The new initial diameter is less than $2.588620650831$; the signed motions exceed $0.30756764D_0$ and $0.57587438D_0$, and unmarked motion exceeds $0.18861186$. The largest measured geometry ratio at 450 times is $0.99603751$. The first marked coordinate span grew from approximately $0.10219$ to $0.10460$. Its held complete metric improved, while its marked modulus still requires a physical correction.
 
 The [independent full comparison](../scripts/r940_preserve_and_certify_the_joint_two_world_quarter_step_against_its_actual_initial_diameter_and_the_same_frozen_material_metric.py) reopens the true quarter step with the original material chart, evaluates both registered spectra against its parent on the same new grid, and computes five directed period matrices and a continuous geometric cover. The [equal-area post-affine calculation](../scripts/r940_optimize_equal_area_physical_affinities_on_the_covered_torus_against_one_tensor_and_its_actual_curvature_and_chords.py) takes this accepted quarter step as its physical base. Its normalization is applied after the actual conformal pole map. The retained integer world and material controls for the quarter step reside in artifact 16502885774 with ZIP SHA-256 `bcc53ab880cd584a65b54abcb1a10d85c355dda8f0f3a1d2e9c38eb123e576ee`.
+
+## Recentring the contact tests at a finite affine deformation
+
+A feasible affine deformation can serve as the exact point of tangency for the next inner test. Fix $P_*>0$, let $J_*(n)=\sqrt{\det(P_*)n^\top P_*^{-1}n}$ and set
+$$
+w_n=\frac{P_*^{-1}n}{n^\top P_*^{-1}n},\qquad
+C_n=P_*^{-1}-\frac{P_*^{-1}nn^\top P_*^{-1}}{n^\top P_*^{-1}n}.
+$$
+The concave area multiplier has the linear upper support $M_*(P)=\tfrac12\langle J_*(n)\operatorname{tr}(C_n P)\rangle$. To verify it, take any orthonormal tangent frame $U$ at the point. The derivative of $\sqrt{\det(U^\top P U)}$ at $P_*$ involves $U(U^\top P_*U)^{-1}U^\top=C_n$. Concavity and positive homogeneity then give the stated global linear upper support. The normal factor $h_n(P)=1/(n^\top P^{-1}n)$ has the linear upper support $w_n^\top P w_n$, by minimization over $w\cdot n=1$. Both supports agree with their functions at $P_*$.
+
+With $\tau_n=\sqrt{h_n(P_*)/\theta(P_*)}$, the single linear expression
+$$
+\tfrac12\big[\tau_n M_*(P)+\tau_n^{-1} w_n^\top P w_n\big]
+$$
+majorizes $\sqrt{\theta(P)h_n(P)}$ for all positive $P$ and agrees with it at $P_*$. Multiplying by each true $c$ from the preceding section and comparing with $v^\top P v$ preserves both signs of the contact test. Including $P_*$ itself among the area dictionary vertices also makes the lower area interpolation exact at the chosen phase. These supports permit finite updates about a physically changed world.
