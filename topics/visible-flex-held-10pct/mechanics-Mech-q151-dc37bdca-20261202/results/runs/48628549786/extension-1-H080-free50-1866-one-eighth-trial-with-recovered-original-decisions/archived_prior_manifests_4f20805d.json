@@ -1,0 +1,8 @@
+{
+  "source_commit": "9db65e3b19cfd6f847b3e65ec1f2a3578e9ba8b6",
+  "retained_current_manifest": "results/runs/48628549786/extension-1-H080-free50-1866-one-eighth-trial-with-recovered-original-decisions/run.json",
+  "selected_count": 1,
+  "removed_original_bytes": 3642,
+  "tracked_directory_before_bytes": 199540912,
+  "registry_sha256": "da2b2cffa03c639a322418d9e83057a0a837f0ab5bf50b90a22ea3c61c804085"
+}
