@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2042（Separation of the two primitive central value distributions in every sufficiently deep wild layer）**。原 ψ225、ψ25 在野性精确导子上的中央值权渐近分离，亲和度至多 (log E)^(−1/4+o(1))，E=(n/(p+1)−1)log p。真实伙伴商及其倒数各自的最大值至少 exp(c√E/log E)，从而真整点反差分的参考点表达也有同一量级的系数下界。[完整证明](results/R2042-separation-of-the-two-primitive-central-value-distributions-in-every-sufficiently-deep-wild-layer.md)。
+
 - **R2041（The original divided inert coefficient in a mixed weight-one theta series with a fixed algebraic numerator）**。原 C 与 S 的混合一元 theta 在固定权一形式中精确给出惯性除 p 首位。除去两个 Picard–Fuchs 周期后固定核具有代数分子，每个充分大特征零系数非零，首 Hankel 子式全有限位分母对数为 O(m²)。[完整证明](results/R2041-the-original-divided-inert-coefficient-in-a-mixed-weight-one-theta-series-with-a-fixed-algebraic-numerator.md)。
 
 - **R2040（The split point derivative and the elliptic theta logarithm in the fixed Mordell–Weil pairing）**。在任意 $p^h\mid s-1,\ p\nmid\#A(\mathbf F_s)$ 用真实 $D_r$ 混合类与处处紧的 Poincaré 纤维同提，计算全部局部障碍，得 $D_sW_{B,s}=2(a_s(C)-\delta-\bar\delta)\bar\xi\,c(p)H_sQ$。若 $B,C$ 也非异常，去掉前稿的额外标记及活跃条件，原单射线一阶和精确为 $-(\psi_A(\mathfrak s)-1)c(p)H_s/(\lambda k)$。$2H_s$ 是旧固定标记的实际驯配对，未改变其 Euler 因子或擅取平方根。[完整证明](results/R2040-the-split-point-derivative-and-the-elliptic-theta-logarithm-in-the-fixed-mordell-weil-pairing.md)。

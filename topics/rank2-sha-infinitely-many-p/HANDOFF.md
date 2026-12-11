@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1b11f4da6263839ff09c41dbf690f89bc99f9b7b
+最近读过的提交：5f050262d57a7a8a794bab5bbb53c6ba0cbe7083
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,10 +16,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2032：The physical Hermitian Gram is the CM Taylor expansion of a fixed weight-two Eisenstein series
-
-由完整旧球 Hermitian 密度的 Weyl 变换，把真实 G_n 识别为一固定权二四元 theta 在显式 CM 点的全部 Taylor 系数。旧范一不变性及整范 l 球证明该 theta 全落相等角色 Eisenstein，由此给出含所有旧非单位层与六个主理想生成元的固定 Hecke 临界值有限和，精确确定原投影外部分母的输入。[完整证明](results/R2032-the-physical-hermitian-gram-is-the-cm-taylor-expansion-of-a-fixed-weight-two-eisenstein-series.md)。
 
 ### R2033：The exact adjoint Hecke value in every sixfold physical Hermitian norm
 
@@ -56,3 +52,7 @@
 ### R2041：The original divided inert coefficient in a mixed weight-one theta series with a fixed algebraic numerator
 
 原 C 与 S 的混合一元 theta 在固定权一形式中精确给出惯性除 p 首位。除去两个 Picard–Fuchs 周期后固定核具有代数分子，每个充分大特征零系数非零，首 Hankel 子式全有限位分母对数为 O(m²)。[完整证明](results/R2041-the-original-divided-inert-coefficient-in-a-mixed-weight-one-theta-series-with-a-fixed-algebraic-numerator.md)。
+
+### R2042：Separation of the two primitive central value distributions in every sufficiently deep wild layer
+
+原 ψ225、ψ25 在野性精确导子上的中央值权渐近分离，亲和度至多 (log E)^(−1/4+o(1))，E=(n/(p+1)−1)log p。真实伙伴商及其倒数各自的最大值至少 exp(c√E/log E)，从而真整点反差分的参考点表达也有同一量级的系数下界。[完整证明](results/R2042-separation-of-the-two-primitive-central-value-distributions-in-every-sufficiently-deep-wild-layer.md)。
