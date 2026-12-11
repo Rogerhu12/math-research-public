@@ -407,3 +407,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.572.** [Fixed indices are exactly periodic in the Gaussian prime](results/R57-572.md). 对每个固定的 (1+i)³ 的非零倍数 a，数组在 a mod π 处的值只依赖 π mod 8dN(a)。两条曲线各有一个固定指标在同一条正密度级数上恒为固定非零高斯整数。另一个级数可以同时消掉任何指定有限个指标。
 
 - **R57.573.** [A one-branch Hecke transform and near-bounded mean square of the integral array](results/R57-573.md). 简单极点权的乘法 Fourier 变换恰为单支 Gaussian Hecke 中心值乘显式因子。用反圆分二次矩和单支四次矩的格点计数，得到全部高斯整数系数的平方和为 O(l^(1+ε))。
+
+- **R57.574.** [Size of the unique inverse differences at infinity](results/R57-574.md). 以全部复嵌入取均方，再对生成元平均，得到 l^(1+o(1))。用固定至多四重的 Heisenberg 商和 Green–Tao 单参数定理，对任意 ε>0，除 O(l^ε) 个生成元，两行原像的无穷处对数高度均与 log l 同阶。
