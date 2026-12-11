@@ -149,7 +149,13 @@ def finite_edge_floor(initial,g,endpoint,edges):
     floor=(motion**2/(motion**2+3*edges**2*length**2)).lower()
     n=1
     while arb(3*n*n)*length**2/999999 < motion**2:n+=1
-    return dict(raw_intrinsic_diameter_upper=str(length),raw_centered_motion_lower=str(motion),
+    a=6*edges**2*length**2
+    free_scale_floor=(2*motion**2/(a+(a*a+4*motion**4).sqrt())).lower()
+    e=arb(1)/1000000;m=1
+    while 6*m*m*length**2*e<motion**2*(1-e*e):m+=1
+    return dict(free_continuous_scale_relative_lower=str(free_scale_floor),
+                free_continuous_scale_necessary_edges_for_one_ppm=m,
+                raw_intrinsic_diameter_upper=str(length),raw_centered_motion_lower=str(motion),
                 straight_edges=edges,common_epsilon_lower=str(floor),necessary_edges_for_one_ppm=n)
 
 

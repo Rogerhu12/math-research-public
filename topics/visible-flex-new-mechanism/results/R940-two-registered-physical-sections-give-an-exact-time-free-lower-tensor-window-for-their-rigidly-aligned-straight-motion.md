@@ -67,3 +67,25 @@ $$
 A separate strict lower bound on $|d|^2$ detects the potential coincidence of distinct sample points.
 
 The implementation bounds the polynomials in the Bernstein basis with outward binary64 intervals, including the rotation reconstructed from the integer quaternion. A negative value at a dyadic parameter gives a specific failing time, and budget-limited branches remain unresolved. These checks treat each supplied binary jet as exact. The numerical quadrature, spatial continuum, and ordered pairs outside the selected pressure set require separate enclosures. The endpoint selector also admits independently changed raw spline sections at indices 164 and 315, where a previous directed harmonic calculation found a discrepancy. The retained vertex labels specify which full interior shape entered each edge.
+
+## Arbitrary continuous spatially constant scale along a physical chord
+
+Let $X,Y$ be two $C^1$ immersions of the same compact, connected, oriented surface without boundary into $\mathbb R^3$. Suppose that the three induced metrics of $X,Y$ and $s(X+Y)/2$ lie between $(1-\epsilon)g$ and $(1+\epsilon)g$ for $s>0$ and $0\le\epsilon<1/3$. In a $g$-orthonormal frame write $A=dX^TdX$, $B=dY^TdY$, $C=dX^TdY$, and denote the normalized midpoint metric by $M$. Then
+$$
+\|\operatorname{sym} C-cI\|_{\rm op}\le(c+2)\epsilon,
+\qquad c=2/s^2-1 .
+$$
+The smooth case of Stokes' theorem gives $\int\sum_i dX_i\wedge dY_i=0$; $C^1$ approximation gives the same statement at the regularity assumed here. At some point the integrand vanishes, so $C$ is symmetric there. The two tangent planes in $\mathbb R^3$ intersect in a line. Consequently the largest singular value of the product of their orthonormal frames equals one. Each of the two frame scale factors has smallest singular value at least $\sqrt{1-\epsilon}$, giving $\|C\|_{\rm op}\ge1-\epsilon$. Hence either $c\ge(1-3\epsilon)/(1+\epsilon)$ or $c\le-(1-3\epsilon)/(1-\epsilon)$. On the positive branch,
+$$
+(dY-dX)^T(dY-dX)=2(A+B)-2(c+1)M\ \preceq\
+{16\epsilon\over1+\epsilon} I .
+$$
+On the negative branch $(dY+dX)^T(dY+dX)=2(c+1)M\preceq4\epsilon(1+\epsilon)/(1-\epsilon)\,I$.
+
+For an entire straight world segment multiplied by an arbitrary positive continuous function of time, the branch is positive. Indeed, after absorbing the two endpoint scales into $X$ and $Y$, write the film as $F_u=a(u)X+b(u)Y$. Its coefficient ray $[a(u):b(u)]$ runs continuously and monotonically from $[1:0]$ to $[0:1]$, since the time-dependent common factor cancels in this ratio. For each $u$ the ray $[1+a(u):b(u)]$ is realized between the start and $u$ and yields a continuous positive $s(u)$ for which $s(u)(X+F_u)/2$ is a frame of the same movie. At $u=0$, $s(0)=1$. The two allowed intervals for $c$ are disjoint, so continuity keeps $c$ positive even if the chosen area normalization is large. Translations and consistent proper ambient poses have no effect on the conclusion.
+
+For $m$ such physical edges, choose the endpoint poses consistently along the open time interval. If the intrinsic diameter of the actual initial surface is at most $U$ and its centered marked displacement has proper-orientation lower bound $W$, the derivative estimate along intrinsic paths followed by Jung's three-dimensional radius bound gives
+$$
+ W^2\ \le\ {6 m^2 U^2\epsilon\over1-\epsilon^2}.
+$$
+In detail, the material difference map after the accumulated proper pose has differential norm at most $4m\sqrt{\epsilon/(1+\epsilon)}$ in $g$. Its diameter is therefore at most this number times $U/\sqrt{1-\epsilon}$. Its centered weighted variance is at most $3/8$ of the squared diameter. This concerns the number of actual straight world edges, not the number of time samples. The implementation applies this additional bound with the same directed intrinsic diameter and marked displacement as the unscaled estimate.
