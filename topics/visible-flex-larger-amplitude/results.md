@@ -282,3 +282,5 @@
 - [R1728](results/R1728-one-material-conformal-metric-for-the-quarter-turn-sphere.md) parametrizes the shared symmetric metric up to one material relabeling, separates the exact even and odd Gauss equations, and tests the coupled physical mean-curvature response.
 
 - [R1746](results/R1746-the-forced-leading-direction-beyond-all-transverse-jets.md) Two-variable analytic comparison across a flat cutoff forces the leading departure to be a common tangential field where angular normal curvature magnitudes change. Opposite-time phases and two labels exclude all six R1742 blends at every fixed cutoff, even with arbitrary analytic free layers behind the same edge data.
+
+- [R1737](results/R1737-any-single-generalized-cylinder-of-the-natural-span-fails-to-join-these-moving-platforms.md) excludes a single cylindrical bridge of any profile, time-dependent ruling direction and developed length up to the span of R1733. The proof uses angular occupation, a secant winding and an inward-centre crossing above the retained core.
