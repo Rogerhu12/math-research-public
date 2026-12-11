@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c601379161088a28e40417a3e7a26001b7eabd41
+最近读过的提交：01f3657bb40f407b34fb7415d8f426a593a7f405
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1852：A weight-three test on one fixed level with all moving primes removed
-
-加一维并在研究素数取自对偶格，单个和两个惯性对数同时降到固定权三，固定层不含研究素数和辅助素数。[完整证明](results/R1852-a-weight-three-test-on-one-fixed-level-with-all-moving-primes-removed.md)。
 
 ### R1853：The fixed weight-three form under Hecke trace and square changes of the unary parameter
 
@@ -51,3 +47,7 @@
 ### R1859：The logarithmic potential on the quaternary cone and its tangent correction
 
 固定格的全部圆截面在每个充分大的 q 上有精确核维数，等于退化交点图的边数两倍减顶点数再加连通分支数。固定 p 后，即使附加任意相容的有限阿贝尔 Frobenius 条件，至少 exp(−1) 的相对密度使各格直和映射同时单射，实际换格后的完整配对仍须证非零。[完整证明](results/R1859-the-logarithmic-potential-on-the-quaternary-cone-and-its-tangent-correction.md)。
+
+### R1860：Separating the moving form by odd powers of its own auxiliary prime
+
+在任意给定相容选择内让辅助素数的非复乘特征值平方全部分离，奇次幂检测实际移动形式。一个固定格和一条向量上的有限长度无回退路径给出整个正平方类的非复乘坐标。[完整证明](results/R1860-separating-the-moving-form-by-odd-powers-of-its-own-auxiliary-prime.md)。

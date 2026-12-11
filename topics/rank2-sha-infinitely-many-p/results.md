@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1860（Separating the moving form by odd powers of its own auxiliary prime）**。在任意给定相容选择内让辅助素数的非复乘特征值平方全部分离，奇次幂检测实际移动形式。一个固定格和一条向量上的有限长度无回退路径给出整个正平方类的非复乘坐标。[完整证明](results/R1860-separating-the-moving-form-by-odd-powers-of-its-own-auxiliary-prime.md)。
+
 - **R1859（The logarithmic potential on the quaternary cone and its tangent correction）**。固定格的全部圆截面在每个充分大的 q 上有精确核维数，等于退化交点图的边数两倍减顶点数再加连通分支数。固定 p 后，即使附加任意相容的有限阿贝尔 Frobenius 条件，至少 exp(−1) 的相对密度使各格直和映射同时单射，实际换格后的完整配对仍须证非零。[完整证明](results/R1859-the-logarithmic-potential-on-the-quaternary-cone-and-its-tangent-correction.md)。
 
 - **R1858（Independent singular residues of one derived Robert class with the full usual Selmer group locally zero）**。真实 Robert 导数在同一辅助素数的全部有向奇异留数恰组成原研究处行生成的群环理想，同时整个通常 Selmer 群在该素数局部化为零。去除全部分解群后仍有幂次多的整独立平移，最后到基域的一次合迹为零。[完整证明](results/R1858-independent-singular-residues-of-one-derived-robert-class-with-the-full-usual-selmer-group-locally-zero.md)。
