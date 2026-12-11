@@ -489,3 +489,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.613.** [A direct primitive-polynomial certificate and the first Hurwitz test at 9397](results/R57-613.md). 由两个原迹算子的201条方程直接恢复P137模9397²，单位秩137且全部回代通过。新留数换元公式仅用可逆分母算得T137,9396≡9397·4967 mod9397²；独立z坐标递推在27个小分裂素数处核对公式。理论比较仍按R580的固定例外范围使用，未据有限证书声称无限素数结论。
 
 - **R57.614.** [The exact signed integer identity for the primitive sigma derivatives and an inert coefficient over the prime field](results/R57-614.md). 证明全指标T(d,4j)=24·32^(j−1)Y_d(j)/Y_d(1)。同一序列无正指标零，分母固定，承受两类素数全部进位约束。普通测度每个非单位层有精确Euler推前式；惰性p=4n−1时T(d,p+1)/p模p为固定级数−[W^n]J_d，全部在素域中计算，非零即证原通常主部有限。
+
+- **R57.615.** [A divided trace on all compatible CM kernels and individual propagation at norm five](results/R57-615.md). 对每个大惰性p，原首位T(d,p+1)/p延拓到所有相容分母，迹的额外项精确为反圆分费马商乘原值和固定单位。所有本原整轨和有乘积式。两条范数五核的八个非零点逐点保留两类素数全部中心深度的赋值。
