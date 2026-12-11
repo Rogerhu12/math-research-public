@@ -31,7 +31,18 @@ def graph_bounds(restore,allq,r):
     dist=np.linalg.norm(X[pairs[:,0]]-X[pairs[:,1]],axis=1)
     edges=2*r*np.arcsin(dist/(2*r));graph=csr_matrix((np.r_[edges,edges],(pairs.T.ravel(),pairs[:,::-1].T.ravel())),shape=(len(q),len(q)))
     inds=ids[:len(allq)];upper=dijkstra(graph,indices=inds)[:,inds]
-    if not np.all(np.isfinite(upper)):raise ArithmeticError('disconnected short physical chord network')
+    missing=np.argwhere(np.triu(~np.isfinite(upper),1));bridged=0
+    for i,j in missing:
+        shift=allq[j]-allq[i];shift[1]=(shift[1]+.5)%1.-.5
+        for n in (8,24,72,216):
+            u=np.arange(n+1)/n;points=allq[i]+u[:,None]*shift;points[:,1]%=1.
+            points[0]=allq[i];points[-1]=allq[j]
+            field=restore(0.,points)[:,0];c=np.linalg.norm(np.diff(field,axis=0),axis=1)
+            if np.max(c)<1.85*r:
+                upper[i,j]=upper[j,i]=np.sum(2*r*np.arcsin(c/(2*r)));bridged+=1
+                break
+    # An absent numerical path is not an upper bound and blocks no other constraint.
+    print('ACTUAL MATERIAL-LINE BRIDGES FOR INITIALLY SEPARATE SHORT-CHORD COMPONENTS',len(missing),bridged,flush=True)
     lower=np.linalg.norm(X[inds,None,:]-X[None,inds,:],axis=-1)
     return upper,lower
 
@@ -84,7 +95,8 @@ def lifted(restore,r,t,free,active,anchors):
             if lo[i,j]<5e-8:continue
             vec=X[j]-X[i];distance=form(vec,vec);scale=max(lo[i,j]**2,(.03*r)**2)
             low=2*r*np.sin(min(np.pi/2,np.sqrt(.999999)*lo[i,j]/(2*r)))
-            put(distance,1.000001*up[i,j]**2,-scale);put(-distance,-low**2,-scale)
+            if np.isfinite(up[i,j]):put(distance,1.000001*up[i,j]**2,-scale)
+            put(-distance,-low**2,-scale)
             for norm in (Ns[i],Ns[j]):
                 trow=2*r*form(norm,vec)
                 put(trow-distance,0.,0.,-scale);put(-trow-distance,0.,0.,-scale)
@@ -100,7 +112,8 @@ def lifted(restore,r,t,free,active,anchors):
             dU=np.min(up[i,nf:]+2*abs(waist_height)+up[j,nf:])
             dL=max(d0,abs(zz[i,0,2]-waist_height[0])+2*abs(waist_height[0])+abs(zz[j,0,2]-waist_height[0]))
             low=2*r*np.sin(min(np.pi/2,np.sqrt(.999999)*dL/(2*r)))
-            put(distance,1.000001*dU**2,-scale);put(-distance,-low**2,-scale)
+            if np.isfinite(dU):put(distance,1.000001*dU**2,-scale)
+            put(-distance,-low**2,-scale)
             for v in [form(Ns[i],X[j],-1.)-form(Ns[i],X[i]),form(Ns[j],X[j])-form(Ns[j],X[i],-1.)]:
                 put(2*r*v-distance,0.,0.,-scale);put(-2*r*v-distance,0.,0.,-scale)
             put(-form(Ns[i],Ns[j],-1.),-np.cos(min(np.pi,np.sqrt(1.000001)*dU/r)),0.,-1.)
@@ -155,7 +168,7 @@ def lifted(restore,r,t,free,active,anchors):
         if min(sg)<1e-6:u,sg,vt=svd(np.linalg.solve(np.linalg.cholesky(G0[i]),z[i,1:3]),full_matrices=False)
         tang.append(np.linalg.cholesky(G0[i])@(u@vt))
     return Y,np.array(tang),dict(time=float(t),number_of_anchors=nc-nf,points=nf,unknown_frame_count=na,
-                                 horizontal_vertical_cone_orders=[len(ids) for ids in planes],arcs=len(local[0]) if local else 0,rank_solvers=report)
+                                 horizontal_vertical_cone_orders=[len(ids) for ids in planes],unavailable_upper_distances=int((~np.isfinite(up)).sum()),arcs=len(local[0]) if local else 0,rank_solvers=report)
 
 
 def fit_field(basis,free,z,Y,tangent,reg,r):
