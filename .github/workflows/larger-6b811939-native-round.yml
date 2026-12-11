@@ -1,0 +1,201 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-490]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-490
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-free-coupled-shoulder.yml","107cd1264269a263a45800418faabfffad4d9835","9ab25e1132b571381b619bb7973ffa84ca24c11c","Test exact time degrees on the corrected common metric and independent spatial grids"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2139,"message":"Reconstructing whole-sphere maps from a nonzero scalar Gauss residual on the fixed R2118 metric","entry":"[R2139](results/R2139-reconstructing-whole-sphere-maps-from-one-nonzero-gauss-residual.md) A uniform bound on one scalar Gauss residual yields a global quantitative position and metric estimate on the fixed R2118 sphere. Second forms are controlled under a uniform Sobolev bound.","log":"Develop nearly compatible Codazzi tensors globally and give a sufficient estimate for the prescribed metric error.","files":[{"path":"results/R2139-reconstructing-whole-sphere-maps-from-one-nonzero-gauss-residual.md","body":"# R2139. Reconstructing whole-sphere maps from a nonzero scalar Gauss residual on the fixed R2118 metric\n\n**Proved global error estimate.** Fix the actual initial metric $g=P_0^*e$ of [R2118](R2118-one-ppm-on-a-single-thick-closed-motion.md). A reflection-invariant scalar mean curvature on this metric gives the exact Codazzi tensor of [R1724](R1724-one-mean-curvature-and-a-directed-focal-exclusion.md). Here we develop its approximate data into a single actual spatial $C^2$ map of the entire material sphere, including when the scalar Gauss equation has nonzero residual. The metric error is bounded by a constant times that residual, uniformly over all curvatures fed to the reconstruction. This supplies actual positions at every approximation level. Under a uniform Sobolev bound one also controls their actual second forms and obtains an all-time reach test. A moving scalar branch with decreasing residual and the geometric margins on its reconstructed maps remains to be exhibited.\n\n## One fixed comparison and the inputs\n\nChoose one smooth unit round metric $h$ on the material sphere and constants $0<m\\le M$ with $m h\\le g\\le M h$. The same choices apply at all times and refinement levels. The finite R2118 position is spatially $C^{2,1}$ in a compatible finite atlas. The finitely many quintic pieces have bounded third derivatives off their seams, the second derivatives match at every seam, and in Cartesian coordinates around a pole the terms remaining after the matching quadratic Taylor polynomial have the form $r^j a_j(\\theta)$, $j\\ge3$, with smooth angular factors. Their third derivatives off the origin are bounded. Thus $g$ is $C^{1,1}$, and its actual initial Gauss curvature $K$, calculated from the initial second form, is Lipschitz.\n\nFor definiteness give $H$ in $W^{1,p}$, $p>2$, invariant under the three material reflections. Set $B=Hg+T$, where the trace-free symmetric tensor $T$ solves $\\operatorname{div}_g T=dH$. Here and below all determinants of covariant forms mean determinants after raising one index with $g$. The divergence equation is first-order elliptic on trace-free tensors in dimension two. The homogeneous equation gives real parts of holomorphic quadratic differentials in isothermal coordinates, a zero space on the sphere. The adjoint kernel consists of conformal vector fields. Every invariant conformal vector field vanishes at the six axis marks, since at each such mark the two fixing reflections have different tangent fixed lines. Its holomorphic vector field on the Riemann sphere consequently has more than two zeros and vanishes identically. Averaging the adjoint kernel thus makes every invariant right hand side compatible. To obtain the requisite regularity, solve $\\operatorname{div}_g\\mathcal D V=dH$ on the complement of the conformal kernel, with $\\mathcal D V=\\operatorname{sym}\\nabla^g V-\\tfrac12(\\operatorname{div}_g V)g$ and the vector index lowered. The operator has the rough Laplacian as its strongly elliptic principal part, and a bounded Gauss-curvature potential. The Fredholm alternative and the compact-sphere $W^{2,p}$ elliptic estimate for this fixed $C^{1,1}$ metric give $V\\in W^{2,p}$ and $T=\\mathcal D V\\in W^{1,p}$. In particular $T$ depends continuously on $H$ in $W^{1,p}$. The contracted Codazzi equation $\\operatorname{div} B=d\\operatorname{tr} B$ is equivalent to full Codazzi in dimension two.\n\nOrient the material sphere by the outward physical normal $N_0$ and use the convention $B_0(X,Y)=\\langle D_X dP_0(Y)-dP_0(\\nabla_X^gY),N_0\\rangle$. With this sign an outward round sphere has negative second form. Define the scalar residual\n$$\n D=K-\\det(g^{-1}B)=K-H^2+\\tfrac12|T|_g^2,\\qquad \\delta=\\|D\\|_\\infty .\n$$\nThe argument below applies unchanged to any such regular Codazzi tensor supplied directly, including without reflection symmetry.\n\n## Building one globally defined nearly isometric differential\n\nUse the rank-three Euclidean bundle $E=TM\\oplus\\mathbb R$ with norm $g\\oplus1$, the canonical injection $\\theta(X)=(X,0)$, and the metric connection\n$$\n \\nabla^B_X(Y,s)=(\\nabla^g_X Y-s B^\\sharp X,\\; Xs+B(X,Y)).\n$$\nThe symmetry of $B$ gives $d^{\\nabla^B}\\theta=0$. By Codazzi its curvature vanishes off the tangential rotation block, where its operator norm on any oriented $h$-orthonormal pair is $|D|\\,dA_g/dA_h\\le M\\delta$. This follows by multiplying the displayed connection, and applies in distributions at the stated regularity. Metric parallel transport has operator norm one independently of $B$.\n\nCover the round material sphere by the two polar caps of radius $2\\pi/3$. Orient the bundle so that the physical initial identification preserves orientation. In each cap take an oriented fiber isometry at the center and propagate it by radial parallel transport, obtaining $U_i:E\\longrightarrow\\mathbb R^3$. Here $D_B U_i$ denotes the covariant derivative with the trivial Euclidean target connection and the source connection $\\nabla^B$. Its radial component is zero. In polar coordinates its angular component on the unit round angular tangent has norm at most\n$$\n \\frac{M\\delta}{\\sin r}\\int_0^r\\sin s\\,ds\n       =M\\delta\\tan(r/2)\\le k,\\qquad k=\\sqrt3 M\\delta .\n$$\nIndeed variation across a family of radial paths integrates the curvature on the radial and angular coordinate vectors, conjugated by norm-one transports. This also follows by differentiating the angular connection in radial gauge. For the nonsmooth input use a local $g\\oplus1$-orthonormal frame. The connection matrix and its curvature are Hölder continuous, and $d\\omega=\\mathcal R-\\omega\\wedge\\omega$ is Hölder continuous as a two-form in distributions. Smoothing the skew matrix in a local trivialization gives uniform convergence both of connection and curvature on compact subcharts. Thus the radial formula passes to these inputs. In smooth Cartesian coordinates on each cap its integral form also gives $U_i\\in C^{1,\\beta}$ for $0<\\beta<1-2/p$. One first gets $C^1$ from the continuous curvature formula, and then the Hölder bound from the same formula with uniformly Lipschitz transports along radial subsegments, or by writing those subtransports as products of values of the radial gauge.\n\nRotate one constant target frame so that $U_N=U_S$ at a chosen equatorial base point. On the overlap $Q=U_NU_S^{-1}$ satisfies $\\|dQ\\|_h\\le2k$. Any point of the overlap is joined to the base point by an equatorial arc and a meridian of total length at most $7\\pi/6$. Therefore\n$$\n \\|U_N-U_S\\|\\le q,\\qquad q=(7\\pi/3)k .\n$$\nChoose a fixed round latitude cutoff $0\\le\\chi\\le1$ which is one on the north-only region, zero on the south-only region, and has derivative norm at most $2$. Such a smooth cutoff exists across the overlap of width $\\pi/3$. Define the bundle map $U=\\chi U_N+(1-\\chi)U_S$, using the native gauge outside the overlap. It differs from either available isometry on the overlap by at most $q$, and $\\|D_B U\\|_h\\le k+2q$. Put $\\alpha=U\\theta$, now a single globally defined vector-valued one-form. Its exterior derivative has\n$$\n \\|\\star_h d\\alpha\\|_{\\infty}\\le 2\\sqrt M(k+2q)\n$$\nbecause the torsion term vanishes and each $h$-unit vector has $g$-length at most $\\sqrt M$.\n\n## Recovering positions and their Gram matrix\n\nR2043 already gives a round Hodge recovery estimate when a global formal frame and its curl estimate are supplied. The preceding construction obtains such a globally controlled approximate frame from the single Gauss residual of the fixed material Codazzi tensor. [R2043](R2043-a-simultaneous-position-projection-on-the-whole-resonant-sphere-and-a-uniform-curl-estimate.md)\n\nTake the exact part $dF$ of $\\alpha$ in its round Hodge decomposition, componentwise in $\\mathbb R^3$. Equivalently solve $d_h^*dF=d_h^*\\alpha$ on the closed sphere and fix the three additive constants by one material base point. There are no harmonic one-forms. Consequently the correction $\\alpha-dF$ is, up to a sign, the rotated derivative of the round scalar Green potential of $\\star_h d\\alpha$. For the unit sphere the gradient norm of the scalar Green kernel at distance $r$ is $(4\\pi)^{-1}\\cot(r/2)$. Its integral equals\n$$\n \\tfrac12\\int_0^\\pi \\cot(r/2)\\sin r\\,dr=\\pi/2 .\n$$\nThe same operator estimate holds for vector-valued sources by the triangle inequality. Hence $\\|\\alpha-dF\\|_{h,\\infty}\\le\\pi\\sqrt M(k+2q)$. For every tangent vector $v$ and either available nearby isometric gauge $U_i$,\n$$\n |dF(v)-U_i\\theta(v)|\\le A\\delta\\,|v|_g,\\qquad\n A=\\sqrt3 M\\left[\\frac{7\\pi}{3}\n       +\\pi\\sqrt{M/m}\\left(1+\\frac{14\\pi}{3}\\right)\\right].\n$$\nIn particular, when $A\\delta<1$, the output is an immersion and\n$$\n (1-A\\delta)^2g\\le F^*e\\le(1+A\\delta)^2g.\n$$\nThe bound uses the initial metric, the fixed auxiliary round metric and one uniform scalar residual. It is independent of a discretization, of derivatives of the residual, and of the size of the Codazzi tensor. These last quantities can affect the spatial geometry even when the metric estimate is small. The function $F$ is $C^{2,\\beta}$ by the Schauder estimate for the round scalar Poisson equation since $\\alpha\\in C^{1,\\beta}$.\n\nAnchoring the initial fiber identification by the actual $(dP_0,N_0)$, with the matching sign of second form, gives $F=P_0$ at $H=H_0$. Indeed that fiber identification is parallel for the realized initial data, hence both gauges agree globally and the exact form $dP_0$ passes through the Hodge projection unchanged. If $H_t$ is continuous in $W^{1,p}$, transport, the residual formula for its angular derivatives and the fixed Hodge operator give continuity of $F_t$ in spatial $C^2$ by using the same estimates in a strictly smaller Hölder exponent. Set the target-frame identifications at the poles continuously and choose the base-point translation continuously. These choices only fix the Euclidean freedom at the flat initial data.\n\n## Recovering the actual second form and the full tube\n\nSuppose now that the inputs have a uniform $W^{1,p}$ bound and residuals $\\delta_n\\to0$, uniformly in physical time. Choose $0<\\gamma<\\beta<1-2/p$ and put $\\tau_n=\\delta_n^{1-\\gamma/\\beta}$. The cap gauges in fixed local bundle frames are uniformly $C^{1,\\beta}$ and the connection matrices uniformly $C^{0,\\beta}$ by the radial formula and the Sobolev bounds above. The blended $D_BU$ is $O(\\delta_n)$ in $C^0$ and bounded in $C^{0,\\beta}$. Interpolation gives $\\|D_BU\\|_{C^{0,\\gamma}}=O(\\tau_n)$. The same bound holds for $d\\alpha$. The fixed round Schauder estimate for the mean-zero source $\\star_h d\\alpha$ gives its scalar Green potential in $C^{2,\\gamma}$ with norm $O(\\tau_n)$. Differentiating once yields\n$$\n \\|\\alpha-dF\\|_{C^{1,\\gamma}}=O(\\tau_n).\n$$\n\nTo compare frames at first order, in a fixed source frame with connection one-form $\\omega_B$ write $L=U-U_i$. On the overlap $\\|L\\|=O(\\delta_n)$ and $\\|D_BL\\|=O(\\delta_n)$. Ordinary derivatives satisfy $dL=D_BL+L\\omega_B$ because the target connection is trivial. Thus $\\|L\\|_{C^1}=O(\\delta_n)$ under the stated uniform bound on $\\omega_B$, and $\\|(U-U_i)\\theta\\|_{C^1}=O(\\delta_n)$ since $\\theta$ is fixed. Outside the overlap use the native gauge, which equals $U$.\n\nFor an $\\mathbb R^3$-valued one-form $\\xi$ the notation $(\\nabla^g_X\\xi)(Y)$ means $D_X(\\xi(Y))-\\xi(\\nabla_X^gY)$, with ordinary Euclidean differentiation in the first term. For $\\nu=(0,1)\\in E$ the connection formula gives\n$$\n (\\nabla^g_X(U_i\\theta))(Y)=(D_BU_i)(X)\\theta(Y)+B(X,Y)U_i\\nu.\n$$\nThe oriented normal $N_F$ is the normalized cross product on positive material frames. The estimate $dF-U_i\\theta=O(\\delta_n)$ shows $N_F-U_i\\nu=O(\\delta_n)$ since $U_i$ preserves orientation and $\\theta$ is isometric on $g$-unit tangents. The true second form is $\\mathrm{II}_F(X,Y)=\\langle(\\nabla^g_XdF)(Y),N_F\\rangle$ because any difference of material connections subtracts a vector tangent to $F$. Combining the preceding $C^1$ estimates gives\n$$\n \\|\\mathrm{II}_F-B\\|_\\infty=O(\\tau_n).\n$$\nThe shift of normal multiplies a uniformly bounded $B$. By the Gram comparison the ordered eigenvalues relative to the true $F^*e$ differ by $O(\\tau_n)$ from the ordered eigenvalues of $g^{-1}B$. The constants in this paragraph depend on the common Sobolev bound as well as the fixed geometry.\n\nIn particular, suppose $\\rho>.1D_0$ is fixed, all eigenvalues of $g^{-1}B$ have absolute value $\\le k_*<1/\\rho$, and for one positive definite symmetric Euclidean matrix $W$, the reconstructed positions and available positively oriented cap normals $n_i=U_i\\nu$ satisfy\n$$\n n_i\\cdot WF-\\rho\\,n_i\\cdot Wn_i\\ge c>0\n$$\nuniformly. The positions stay bounded after fixing the base-point translation by the Gram and diameter bounds of the fixed material domain. For sufficiently small $\\delta_n$ the true oriented normals and principal curvatures retain both strict margins. Each offset $F+sN_F$, $|s|\\le\\rho$, is then immersed with positive weighted support. Projection along the linear flow $\\exp(uW)$ to the unit round sphere is a one-sheeted covering, and the offset levels along each orbit are ordered and disjoint. This yields global embedding, fixes the chosen normal as the outward one and proves reach $\\ge\\rho$. The argument requires the uniform Sobolev, curvature and support assumptions in addition to the scalar residual. [R2034](R2034-a-convex-full-jet-test-for-the-moving-normal-tube.md)\n\n## Consequence for refinement\n\nFor actual scalar movies $H^{(n)}_t$ with $H^{(n)}_0=H_0$ on this fixed sphere and fixed full time interval, put $\\delta_n=\\sup_t\\|K-\\det(g^{-1}B(H^{(n)}_t))\\|_\\infty$. Their reconstructed position movies have relative Gram error at most $2A\\delta_n+A^2\\delta_n^2$ as soon as $A\\delta_n<1$. In particular the threshold $\\delta_n\\le (\\sqrt{1+\\varepsilon}-1)/A$ suffices for true-space, all-time tolerance $\\varepsilon$. R1724 requires the scalar residual to vanish before exact development. This estimate gives positions and a fixed comparison for nonzero residuals all the way down to the desired tolerance.\n\nA constant initial scalar movie has zero residual and zero displacement. A successful application must continue a moving scalar branch, reconstruct its actual spatial embedding and verify the prescribed macro witnesses and reach. A verified spatial $C^2$ neighborhood of R2118 is another way to retain them. No such branch or numerical decrease is asserted by this estimate.\n\nThe weak flat compatibility and reconstruction theorem for the exactly vanishing case is also available in [S. Mardare, *On Pfaff systems with $L^p$ coefficients and their applications in differential geometry*](https://www.sciencedirect.com/science/article/pii/S0021782405000814). The explicit nonzero-residual estimate above comes from the two radial gauges and the elementary round Green kernel.\n"}]},{"num":2004,"message":"Develop both balanced Codazzi equations to the first parabolic latitude","entry":"[R2004](results/R2004-full-metric-cauchy-development-reaches-the-first-parabolic-latitude.md) Both full balanced Cauchy evolutions reach the first sampled curvature transition at 1.68984. On the 320-angle, 25-phase section the terminal spectral Gram peak is .0002197.","log":"Four spatial and time resolutions evolved both Codazzi rows and Cartesian positions from the marked balanced waist up to the first sampled zero of intrinsic curvature. Two independent angular derivatives agree at the fine terminal latitude.","files":[{"path":"results/R2004-full-metric-cauchy-development-reaches-the-first-parabolic-latitude.md","body":"# R2004. Full-metric Cauchy development reaches the first sampled parabolic latitude\n\nThe two sections of [run 48862910084](https://github.com/Rogerhu12/math-research-public/actions/runs/48862910084) evolved the R2000 conservative Codazzi equations from the complete actual framed waist on one fixed balanced metric per section. The shape tensor satisfies Gauss algebraically. The physical position and orthonormal frame were advanced along the same meridians. Two independent angular derivatives of the physical positions give the full relative Gram operator.\n\nAll four grids reached $x=1.689837265\\ldots$ before the sampled intrinsic curvature changed sign. At that last accepted latitude the minimum of $-n$ still exceeded .2077 on each of the two finer grids. The reported Gram errors are maxima over each sampled material circle and all its sampled phases **at that latitude**.\n\n| Section | Angles × phases | Accepted steps | Fourier error at $x=.2$ | Fourier error at $x=1.6$ | Fourier error at last latitude | Fourth-order error there |\n|---|---:|---:|---:|---:|---:|---:|\n| 0 | 96 × 9 | 180 | .000002057 | .0141310 | .0143646 | .0096253 |\n| 0 | 192 × 17 | 347 | .000002848 | .0008958 | .0009079 | .0009071 |\n| 1 | 160 × 13 | 296 | .000004590 | .0012750 | .0012816 | .0011303 |\n| 1 | 320 × 25 | 575 | .000000416 | .0002154 | .0002197 | .0002184 |\n\nThe fourth-order derivative on the last grid at $x=.2$ gave .000000515. Both independent derivatives there are below one ppm. Each section has its own numerical balancing parameter, so only its two nested grids share exactly the same input. The maximum at $x=.2$ in section 0 does not decrease. These are finite checks on an open annulus. No uniform strip estimate or closure at $x=3.2$ follows. Near the first sampled change of type the two independent derivatives agree much more closely at the finer resolutions. Strict hyperbolicity limits this outward solve even though the angular Gauss chart remains open.\n\nReproduce with .github/workflows/larger-6b811939-osc-frozen-metric.yml at 687ccd5f883de049277849edf925cb50f585380a. Position and frame use RK4. The conservative increments use a fourth-order periodic derivative and fourth-difference dissipation scaled by each phase's maximum characteristic speed. The radial step has a .35 angular CFL bound and its documented spatial grid cap. The two out-of-tree ZIP SHA256 values are fbc3665103d4e421bdaac715695f531694afe0a27c8b041fc72fb6420dc9d1b8 and ca7692854ed1d9a281f9ff61e554d71a7c0d9d9366d7822716335f3acdca851f.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
