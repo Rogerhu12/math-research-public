@@ -73,6 +73,41 @@ def length_segment(data,n):
         count+=1
     return total+(-error).union(error),count
 
+def square_integral(q,a,b):
+    return sum(x*y*(b**(i+j+1)-a**(i+j+1))/Q(i+j+1)
+        for i,x in enumerate(q) for j,y in enumerate(q))
+
+def continuous_lengths(cfg,a,kn,Ns,out):
+    fields=a["restored"];m=cfg["modes"]
+    values=[];limits=[];signs=[np.array([Q((-1)**(axis*j)) for j in range(m+1)],dtype=object) for axis in range(2)]
+    D0=Q("2.23681")
+    assert ball(D0)<ball(str(cfg["height"]))*arb.pi()/2
+    for it in range(16):
+        delta=np.array([Q(float(y))-Q(float(x)) for x,y in zip(fields[it],fields[it+1])],dtype=object)
+        delta=delta.reshape(-1,m+1)
+        axis_limits=[]
+        for axis in range(2):
+            upper=Q(0)
+            for j,N in enumerate(Ns):
+                du=D(signs[axis]@delta.T@N)
+                low=1-kn[j+1];high=1-kn[j]
+                if low>0:
+                    upper+=square_integral(du,low,high)/low
+                else:
+                    assert du[0]==du[1]==0
+                    upper+=sum(x*y*high**(p+q)/Q(p+q)
+                        for p,x in enumerate(du) for q,y in enumerate(du) if x and y)
+            axis_limits.append(upper/(8*D0))
+        limits.extend(axis_limits)
+        values.append(dict(slab=it,loss_upper=[str(ball(z)) for z in axis_limits]))
+    bound=max(limits)+Q(cfg["directed_endpoint_error"])
+    common_lower=Q("2.25632979916")
+    relative=(1+bound/common_lower)**2-1
+    result=dict(loss_upper=str(ball(max(limits))),all_time_absolute=str(ball(bound)),
+        relative_length_squared=str(ball(relative)),slabs=values)
+    path=out/"continuous-actual-meridians.json";path.write_text(json.dumps(result,indent=2))
+    print("CONTINUOUS_ACTUAL_MERIDIANS",json.dumps(dict(result,sha=hashlib.sha256(path.read_bytes()).hexdigest())),flush=True)
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     ctx.prec=cfg["precision"];source=cfg["sources"][0];file=Path(source["input"])
@@ -80,6 +115,7 @@ def main():
     a=np.load(file,allow_pickle=False)
     kn=list(map(lambda x:Q(str(x)),cfg["knots"]))
     Ns=[basis(i,kn) for i in range(len(kn)-1)]
+    if cfg.get("continuous_only",False):return continuous_lengths(cfg,a,kn,Ns,out)
     result=[];old={};new={};cells=0
     for name in ["physical","restored"]:
         data=a[name]
