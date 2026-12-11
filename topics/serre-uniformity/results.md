@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-full-joint-translations-for-the-actual-line-divisors-over-all-fundamental-coefficient-torsion**](results/R2119-full-joint-translations-for-the-actual-line-divisors-over-all-fundamental-coefficient-torsion.md) 已证明。对任意有限多个满射辅助线层及不同类型的二挠原点和 CM 检测，加入各层全部系数挠点后，实际 Kummer 平移仍同时取满各自的二秩系数格。每层取 d_r 个独立值，模 π_r 的 a_r 次幂之联合相对次数为 p 的 2Σa_r d_r 次幂。
+
 - [**R2119-independent-full-congruence-images-on-every-finite-list-of-fundamental-levels**](results/R2119-independent-full-congruence-images-on-every-finite-list-of-fundamental-levels.md) 已证明。固定 p，任意有限多个不同的基本分裂辅助层同时看，在共同模 π 表示和圆分行列式之外，所有高阶矩阵完全独立。每个 r 处惯性在联合像中正规生成该层整个 SL₂ 第一同余核，每升一级 π 贡献 p³。即使系数位分歧亦然。
 
 - [**R2119-transcendence-of-the-two-cubic-logarithm-directions-at-every-coefficient-embedding**](results/R2119-transcendence-of-the-two-cubic-logarithm-directions-at-every-coefficient-embedding.md) 已证明。分裂 Steinberg 新形式商任意一组在系数域上线性无关的代数点，在每个有限位同一系数嵌入上的对数值均在代数数上线性无关。任一非挠三次标准点仅有一个二进位时，两坐标之比在每个嵌入超越。允许 p 在三次域分歧和内扭。

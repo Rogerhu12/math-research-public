@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9bd795a8959a54a8b3ec041f539a4c7fd4d8e9e5。
+最近读过 README 的提交：6551a4642f4af54fa2f2e5914c25d9235d54e674。
 
 ## 近期已证明
+
+- [**R2119-full-joint-translations-for-the-actual-line-divisors-over-all-fundamental-coefficient-torsion**](results/R2119-full-joint-translations-for-the-actual-line-divisors-over-all-fundamental-coefficient-torsion.md) 已证明。对任意有限多个满射辅助线层及不同类型的二挠原点和 CM 检测，加入各层全部系数挠点后，实际 Kummer 平移仍同时取满各自的二秩系数格。每层取 d_r 个独立值，模 π_r 的 a_r 次幂之联合相对次数为 p 的 2Σa_r d_r 次幂。
 
 - [**R2119-independent-full-congruence-images-on-every-finite-list-of-fundamental-levels**](results/R2119-independent-full-congruence-images-on-every-finite-list-of-fundamental-levels.md) 已证明。固定 p，任意有限多个不同的基本分裂辅助层同时看，在共同模 π 表示和圆分行列式之外，所有高阶矩阵完全独立。每个 r 处惯性在联合像中正规生成该层整个 SL₂ 第一同余核，每升一级 π 贡献 p³。即使系数位分歧亦然。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring**](results/R2119-a-primitive-original-generator-the-residual-cm-ratio-and-finite-sha-over-the-ramified-coefficient-ring.md) 已证明。复三次域仅一个二进位且 p 不分歧时，若实际原单位检测非零且同商有非挠标准 CM 点，则原点生成整个局部化标准格，每条 CM 迹相对原点的比例模 π 正是单位指数比。普通类群的加法特征嵌入有限标准 Sha 的 π 核。p 除类数时所有整 CM 迹必在 π 倍格，均无非 Wieferich 限制。
 
-- [**R2119-the-two-integral-lattices-the-ramification-criterion-and-one-binary-factor-for-all-detections**](results/R2119-the-two-integral-lattices-the-ramification-criterion-and-one-binary-factor-for-all-detections.md) 已证明。基本 Eisenstein 系统恰有两个稳定格位似类，实际二挠格在常值子线方向，另一个方向为 [r]。系数位分歧当且仅当 r 在 p 为 Wieferich。每个 p>67 均有同一个基本商同时承载全部原二挠和相应 CM 非零检测。未扭中心非零，对 p 不分歧且局部化类数与 p 互素的全部虚二次域，扭曲中心阶数等于二处分裂指标，完整 Sha 有限。
-
 ## 当前缺口和工作文件
 
-这些是固定辅助层上的联合 Galois 像，尚需同时控制原点的有理除点域和实际 Kummer 像。
+平移满像给出全部位数上的独立性，仍允许每个固定原点具有这些塔。需从实际约化施加反方向约束。
 
-把完全独立的同余核作用在同一原点的除点塔上，检查平移群能否也同时取满。
+在同一有理素数上用原点的约化和 Frobenius 共轭关系限制这些看似自由的位移。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
