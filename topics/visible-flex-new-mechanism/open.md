@@ -72,7 +72,7 @@
 
 [调和坐标的面积矩](results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md) 两坐标总能量与全体实盘矩等价刻画同一径向保角盘（需正则坐标），同材腰钟下任意共同g给跨时矩差界。[双通量误差](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 真物上用显式载荷原函数，误差只付伴随与原解的残差乘积及二次项。
 
-[四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[同曲率极喷](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步17时谱.028123、焦1.023513。三处插点续84步，K=−.151335，谱.028906、焦1.049072。接真实时间移相及六控制。
+[四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[同曲率极喷](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步17时谱.028123、焦1.023513。三处插点续84步，K=−.151335，谱.028906、焦1.049072。未舍入相位续56步，32钟谱.031289、焦1.163728，普通内支撑−.28132、竖权.24后+.13326。
 
 
 
