@@ -65,10 +65,14 @@
     {
       "id": 16550358460,
       "sha256": "aed944a6c60096122b043355eb837d251585c30ad7f9983c6b1ef92263f8b119"
+    },
+    {
+      "id": 16553747357,
+      "sha256": "77b66a02faed3bd36b7ec791f85fc667e03c446c170815fc90469dedd274bede"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "c7550428aa6c793649c9fe2785df985fb05ae0c8",
+  "physical_repair_source": "5e3c6c215d1ac3fb6097b48455c997945454b735",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -97,8 +101,12 @@
     {
       "id": 16550358460,
       "sha256": "aed944a6c60096122b043355eb837d251585c30ad7f9983c6b1ef92263f8b119"
+    },
+    {
+      "id": 16553747357,
+      "sha256": "77b66a02faed3bd36b7ec791f85fc667e03c446c170815fc90469dedd274bede"
     }
   ],
   "restored_environment_layers": 28,
-  "full_latitude_model": "Restore the measured twenty-eighth world and all true contacts of the rejected six-pose latitude motion. Fit entire actual-circle length ratios and increasing whole-period angle lifts against the same initial body."
+  "full_latitude_model": "Use the actual retained circumference controls and all two-sided contacts; solve the mean phase equation, physical velocities and complete radial metric on each spatial latitude."
 }
