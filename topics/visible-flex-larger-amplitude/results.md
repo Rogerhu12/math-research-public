@@ -451,3 +451,5 @@
 - [R2051](results/R2051-signed-height-recovery-and-physical-rim-drift-on-the-actual-resonant-disk.md) Both signed Darboux fits restore real closed positions. The denser checks give 783.62 and 257690.85 ppm, with largest loss near the cap join.
 
 - [R2094](results/R2094-gaussian-curvature-in-the-shared-initial-form-solve.md) The third solve has measured operator peaks below .737 ppm at half and final time. Interpolation still exceeds 11 ppm.
+
+- [R2077](results/R2077-a-larger-marked-motion-and-staggered-departure-equations.md) Eight true arm labels give material displacement above .257 times the initial diameter on the R1997 movie. The first staggered two-stage endpoint search has no passing rows.

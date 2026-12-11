@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ba631b351ec7e030b299a0e23ae265a1e4efdb18
+Latest README comparison: e1ca9bedec610a960ab6324af3b2e7f25182f2e9
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -25,3 +25,5 @@ Latest README comparison: ba631b351ec7e030b299a0e23ae265a1e4efdb18
 [R2051](results/R2051-signed-height-recovery-and-physical-rim-drift-on-the-actual-resonant-disk.md) Both signed Darboux fits restore real closed positions. The denser checks give 783.62 and 257690.85 ppm, with largest loss near the cap join.
 
 [R2094](results/R2094-gaussian-curvature-in-the-shared-initial-form-solve.md) The third solve has measured operator peaks below .737 ppm at half and final time. Interpolation still exceeds 11 ppm.
+
+[R2077](results/R2077-a-larger-marked-motion-and-staggered-departure-equations.md) Eight true arm labels give material displacement above .257 times the initial diameter on the R1997 movie. The first staggered two-stage endpoint search has no passing rows.

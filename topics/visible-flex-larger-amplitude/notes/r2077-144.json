@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision": "b832e3b04d3a293d6c416650e06da4c97910b88e",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "switch.py",
+        "terminator": "SWITCH_SOURCE",
+        "bytes": 4826,
+        "sha256": "6810ae91fe2e06c63a289768d1fd810235e45ed5f248d4a5f969b8df49d481e4"
+      }
+    ]
+  }
+}

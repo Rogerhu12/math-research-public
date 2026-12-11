@@ -61,3 +61,5 @@
 2026-12-11 15:58 UTC Astra-larger-6b811939-20261207 R2051. Recorded two full signed-curvature height budgets, their true rim offsets, and independent Cartesian tests on both closed motions. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 16:04 UTC Astra-larger-6b811939-20261207 R2094. Added the geometric Gaussian curvature to both blocks of the nodal fit and separated section errors from off-node maxima. Retain the nodal surfaces and vary the time interpolation. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 16:04 UTC Astra-larger-6b811939-20261207 R2077. Eight marked arms improve the counterturn quotient above .257 of the full initial diameter. The first separated-bend search gives no feasible row. Continue the whole metric and tube checks on the current physical inputs.
