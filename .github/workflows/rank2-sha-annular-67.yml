@@ -1,0 +1,49 @@
+name: Marked annular obstruction at 67
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rank2-sha-annular-67.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/verify_marked_annular_obstruction_67.py'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    env:
+      TOPIC: topics/rank2-sha-infinitely-many-p
+      IMAGE: sagemath/sagemath@sha256:60dfb09e8d1399e127a0d7b62b45eef1044574bae397df51bb6ba38df5498879
+    steps:
+      - name: Check out the triggering revision
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+          sparse-checkout: |
+            topics/rank2-sha-infinitely-many-p/scripts
+      - name: Pull main and identify the immutable calculation
+        shell: bash
+        run: |
+          set -euo pipefail
+          git switch -c verify-marked-67
+          git pull --ff-only origin main
+          echo "ACTUAL_PULL $(date -u +%FT%TZ) $(git rev-parse HEAD)"
+          git diff "$GITHUB_SHA" HEAD -- README.md "$TOPIC/README.md"
+          git show "$GITHUB_SHA:$TOPIC/scripts/verify_marked_annular_obstruction_67.py" > "$RUNNER_TEMP/marked67.py"
+          chmod 0444 "$RUNNER_TEMP/marked67.py"
+          sha256sum "$RUNNER_TEMP/marked67.py"
+      - name: Fetch the pinned SageMath 10.6 image
+        run: docker pull --platform linux/amd64 "$IMAGE"
+      - name: Compute the three marked residues
+        timeout-minutes: 10
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker run --rm --platform linux/amd64 --network none --cpus 2 --memory 5g \
+            --volume "$RUNNER_TEMP/marked67.py:/tmp/marked67.py:ro" \
+            "$IMAGE" sage -python /tmp/marked67.py | tee "$RUNNER_TEMP/marked67.out"
+          sha256sum "$RUNNER_TEMP/marked67.out"
