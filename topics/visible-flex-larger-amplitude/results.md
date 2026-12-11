@@ -161,3 +161,5 @@
 - [R1910](results/R1910-physical-gram-errors-at-nontrivial-intermediate-waist-chords.md) tests actual material progress in four restored independent shapes. The early small errors came with almost no half-chord change. Prescribing the intermediate chords restores large errors, and formal curvature misses a real violation of the working ceiling.
 
 - [R1914](results/R1914-the-whole-tube-localizes-to-the-nonpositive-curvature-set.md) proves a whole-surface tube criterion localized to K≤0 for the exact inverted family, with ordinary support on K=0. The actual initial orientation on K>0 is certified. Principal bounds are still required globally.
+
+- [R1918](results/R1918-a-first-contact-test-combining-support-and-offset-curvature.md) gives a first-contact tube test for varying physical metrics. Comparison at one common ball center lets a weighted support deficit be compensated by the adjusted mean curvature H−RK. Exterior ordinary support need only exceed −R.
