@@ -181,3 +181,4 @@
 - A 在 .github/workflows/ 增加 analytic-oval-zero-penalty-when-geometrically-feasible.yml，用于释放允许的初直径余量并去除几何罚项在可行域的偏置。
 
 - A 在 .github/workflows/ 增加 analytic-oval-area-potential-common-metric.yml，用于保真实两极喷，以标量势的整个协变二阶导与同一W求解全物理盘。
+- [同一完整等面积闭球的二维鞍源](results/R940-a-finite-two-dimensional-saddle-graft-on-the-complete-rolling-sphere-preserves-area-and-both-displacements-with-a-global-two-distance-tube.md)已同时满足全时 reach $>.88431302354>D_0/10$、初径 $<8.84001255107$、同末双号 $>2.8409948,2.9173711$ 及去标幅正；相同硬材料和运动开口的完整共同谱误 $<.586071$ ppm。另在[同g同幅开口](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)上做三层真实Cartesian精化，独立相中点在内达 $4.37\,10^{-13}$。全闭共同度量仍须将非零母线出口引到真实弯曲补域，在同一闭物上复核冻结精化。

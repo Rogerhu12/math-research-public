@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[同一完整等面积闭球的二维鞍源](results/R940-a-finite-two-dimensional-saddle-graft-on-the-complete-rolling-sphere-preserves-area-and-both-displacements-with-a-global-two-distance-tube.md)已同时满足全时 reach $>.88431302354>D_0/10$、初径 $<8.84001255107$、同末双号 $>2.8409948,2.9173711$ 及去标幅正；相同硬材料和运动开口的完整共同谱误 $<.586071$ ppm。另在[同g同幅开口](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)上做三层真实Cartesian精化，独立相中点在内达 $4.37\,10^{-13}$。全闭共同度量仍须将非零母线出口引到真实弯曲补域，在同一闭物上复核冻结精化。
+
 [真二维鞍源及两个出口矩](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)把一张固定鞍形度量接到实际卷盘，整矩形与所有相位的完整谱误差 $<0.679438$ ppm，中心 $K<-.00249994$，出射法高导 $>4.5737\,10^{-5}$。同时消去两端数据将迫紧支一阶曲率载荷为零。目前需将这些真实出射位置和斜率接入闭补面并对同一 $g$ 精化。 [水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。
 
 [整周随材移动的首个非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md) 保住两处刚性凹片、同相双号宏、点态面积和全时管 $>.8848482082>D_0/10$，初径 $<8.840002421$。同一旧裁口的竖平射线长3.33691、倾斜射线至4.30仍平，故原裁口的支持形变无法按硬钟精确冻结。新前沿仍欠全外域同一三 Gram。

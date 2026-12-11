@@ -24,7 +24,7 @@
 
 ## B global　卷盘与完整外壳
 
-[真二维鞍源及两个出口矩](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)把一张固定鞍形度量接到实际卷盘，整矩形与所有相位的完整谱误差 $<0.679438$ ppm，中心 $K<-.00249994$，出射法高导 $>4.5737\,10^{-5}$。同时消去两端数据将迫紧支一阶曲率载荷为零。目前需将这些真实出射位置和斜率接入闭补面并对同一 $g$ 精化。 [移动首非平前沿](results/R940-a-real-moving-strictly-convex-material-front-replaces-the-incompatible-first-flat-rays-on-a-complete-equal-area-rolling-sphere.md)保住全时管 $>.8848482082>D_0/10$、两号宏位移和共同面积；真实局部鞍源与该闭壳需重新物理接合。[水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。 [旧全局记录](https://github.com/Rogerhu12/math-research-public/blob/56ea7517deb2fcca528f2c8255d0e500c825f747/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[同一完整等面积闭球的二维鞍源](results/R940-a-finite-two-dimensional-saddle-graft-on-the-complete-rolling-sphere-preserves-area-and-both-displacements-with-a-global-two-distance-tube.md)已同时满足全时 reach $>.88431302354>D_0/10$、初径 $<8.84001255107$、同末双号 $>2.8409948,2.9173711$ 及去标幅正；相同硬材料和运动开口的完整共同谱误 $<.586071$ ppm。另在[同g同幅开口](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)上做三层真实Cartesian精化，独立相中点在内达 $4.37\,10^{-13}$。全闭共同度量仍须将非零母线出口引到真实弯曲补域，在同一闭物上复核冻结精化。 [水平凸截面闭球](results/R940-a-closed-moving-sphere-with-the-required-reach-and-both-displacements-at-all-times-before-metric-matching.md)在同一物体上已证全时几何及双号位移，仍欠共同 $g$（现有谱误差为百分量级）和冻结输入精化。 [先前全局记录](https://github.com/Rogerhu12/math-research-public/blob/118cd2e5e3b2a93a8510fb0a8f01805cbedd5c51/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
