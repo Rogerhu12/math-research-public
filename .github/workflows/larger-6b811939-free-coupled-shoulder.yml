@@ -1,4 +1,4 @@
-name: Retain every curvature-matched node under a full interpolation-kernel correction
+name: Build the closed three-interval rational movie from the degree twenty-five curvature fit
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2]
+        part: [0]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,9 +20,9 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: e81f8cd6c70cb301e2abb49904f371721f4a4f87
+      NEW_SOURCE: 002c42f60fd6be1f930a825e5c7ff22848f6c40b
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
-      OPENBLAS_NUM_THREADS: '3'
+      OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-match-${{ matrix.part }}
+          name: coupled-complete-cap-quint-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
