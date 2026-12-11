@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1c6ff0719934db6d68cd1e49599528b79b0da81e
+Latest README comparison: 91a7ad743d68d853356df315a28c6f4dd5f2b02b
 
 ### 当前真实闭族与缺口
 
@@ -35,3 +35,5 @@ Latest README comparison: 1c6ff0719934db6d68cd1e49599528b79b0da81e
 [R1900](results/R1900-six-nonrigid-interior-collars-in-the-marked-closed-motion.md) Six additional true metric collars retain the closed initial diameter and material witness. The eight connecting annuli remain open.
 
 [R2015](results/R2015-one-area-form-and-three-integral-constraints-on-the-closed-enneper-movie.md) matches the full material area form, volume and total mean curvature on the same closed moving body while exhibiting its remaining meridian shear.
+
+[R2082](results/R2082-four-successive-orders-at-one-initial-metric-and-fixed-marked-coordinates.md) At one fixed initial metric and fixed waist marks, four spatial orders give final sampled operator peaks of 2.893, 2.273, .540 and 1.035 ppm on four individual time sections.
