@@ -175,3 +175,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.684.** [Moving rational functions in the full finite transfer problem](results/R57-684.md). 若原对数行由完整传递的像相加得到，即使再允许L/4处任意误差，输入零极点数按各指标的因数和加权仍至少为常数乘log L。加计高斯有理提升高度后，除相对上密度O(δ)外至少达到L^δ。
 
 - **R57.685.** [Unconditional power lower bound with moving support, without a height restriction](results/R57-685.md). 在所有局部树上构造稀疏的整特征函数，沿对角稳定群求和保持全部传递和原除子配对。控制不同提升的碰撞，去掉R684的高度条件。任意移动输入零极点按因数和加权至少为常数乘L^(1/8)，固定指标时为L^(1/6)。
+
+- **R57.686.** [Integral rotation modules and an exact simultaneous index for the original polynomials](results/R57-686.md). 惰性处证明完整形式截面的驯不变部分为秩一自由岩泽模，整旋转差分模p恰推移p+1次。原多项式在二次差分商上的N阶截断给通常主部半长加高度的精确读数。两种素数在相邻幂格之间合给指数对数4N log N+O(N)。
