@@ -1,0 +1,229 @@
+name: Test the translated polar support envelope of the actual raised shoulder
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-folded-disk-polar-support-envelope.yml]
+permissions:
+  contents: read
+jobs:
+  whole:
+    name: Test the translated polar support envelope of the actual raised shoulder ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["wide","refined"]
+    env:
+      LAT_WORD: broad
+      TRANSPORT_WORD: balanced
+      OFFSET_WORD: metric
+      POLAR_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          upstream=76e1e9218b8d9c4b3bdf2a29357028889ae8a3f3
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$upstream"
+          git -C "$RUNNER_TEMP/physical-reference" show "$upstream":.github/workflows/larger-6b811939-long-crossing-actual-sphere.yml > old.yml
+          python - <<'RESTORE'
+          from pathlib import Path
+          lines=Path('old.yml').read_text().splitlines()
+          for f,tag in [('four_turn_rim.py','TRUE_RIM'),('star_port_geometry.py','TRUE_GEOMETRY'),('crossing.py','CROSSING_SOURCE')]:
+              a=lines.index("          cat > "+f+" <<'"+tag+"'")+1
+              b=lines.index('          '+tag,a)
+              Path(f).write_text('\n'.join(line[10:] for line in lines[a:b])+'\n')
+          RESTORE
+          test "$(git hash-object crossing.py)" = decc3390a1abf1dc67e2ddf8e342b30aa34f69c8
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          python - <<'FROZEN_PARAMS'
+          from pathlib import Path
+          for name in ('four_turn_rim.py','star_port_geometry.py'):
+              p=Path(name);s=p.read_text();assert s.count('6.54')>0;s=s.replace('6.54','6.12')
+              if name=='four_turn_rim.py':
+                  old='gamma=-np.arcsin(.7)+(np.pi/2+np.arcsin(.7))*t';assert s.count(old)==1
+                  s=s.replace(old,'gamma=np.arcsin(15/17)')
+              p.write_text(s)
+          FROZEN_PARAMS
+          prior=581d17a13c2d9b4baa5503adf1ce493e7ede8ae0
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$prior"
+          git -C "$RUNNER_TEMP/physical-reference" show "$prior":.github/workflows/larger-6b811939-frozen-four-turn-static-shoulder.yml > frozen.yml
+          python - <<'CACHE_STATIC'
+          from pathlib import Path
+          lines=Path('frozen.yml').read_text().splitlines();tag='STATIC_WORD_LITERAL'
+          a=lines.index("          cat > static_shoulder.py <<'"+tag+"'")+1
+          b=lines.index('          '+tag,a)
+          Path('static_shoulder.py').write_text('\n'.join(l[10:] for l in lines[a:b])+'\n')
+          CACHE_STATIC
+          test "$(git hash-object static_shoulder.py)" = 664415b623817ef427597036569f61595dce1c04
+          raised=f631c8871a5f427344e2fa49670e143213ecb05f
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$raised"
+          git -C "$RUNNER_TEMP/physical-reference" show "$raised":.github/workflows/larger-6b811939-raised-folded-disk-and-latitude-clock.yml > raised.yml
+          python - <<'PREVIOUS_CLOCK'
+          from pathlib import Path
+          rows=Path('raised.yml').read_text().splitlines()
+          tag='FOLDED_CLOCK'
+          p=rows.index("          cat > raised_clock.py <<'"+tag+"'")+1
+          q=rows.index('          '+tag,p)
+          Path('raised_clock.py').write_text('\n'.join(l[10:] for l in rows[p:q])+'\n')
+          PREVIOUS_CLOCK
+          test "$(git hash-object raised_clock.py)" = 065328768d6b939b4d6ab1503662c798f2d124ac
+          transported=511f09b3eb36aa4aa2f08091fd418fdd677c2353
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$transported"
+          git -C "$RUNNER_TEMP/physical-reference" show "$transported":.github/workflows/larger-6b811939-folded-disk-two-port-orthogonal-flow.yml > transported.yml
+          python - <<'PREVIOUS_FLOW'
+          from pathlib import Path
+          rows=Path('transported.yml').read_text().splitlines()
+          tag='TWO_PORT_TRANSPORT'
+          p=rows.index("          cat > orthogonal_transport.py <<'"+tag+"'")+1
+          q=rows.index('          '+tag,p)
+          Path('orthogonal_transport.py').write_text('\n'.join(l[10:] for l in rows[p:q])+'\n')
+          PREVIOUS_FLOW
+          test "$(git hash-object orthogonal_transport.py)" = 36f58853bea1d867544c0b0cfb068da7f9555057
+          p=6809ed88be08edce3aed6b1855ba5d72f716a8ce
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$p"
+          git -C "$RUNNER_TEMP/physical-reference" show "$p":.github/workflows/larger-6b811939-folded-disk-inward-parallel.yml > inward.yml
+          python - <<'RESTORE_INWARD'
+          from pathlib import Path
+          rows=Path('inward.yml').read_text().splitlines();tag='INNER_PARALLEL'
+          start=rows.index("          cat > offset_shoulder.py <<'"+tag+"'")+1
+          end=rows.index('          '+tag,start)
+          Path('offset_shoulder.py').write_text('\n'.join(row[10:] for row in rows[start:end])+'\n')
+          RESTORE_INWARD
+          test "$(git hash-object offset_shoulder.py)" = e7c751fbd6ea7738cff7053c6b2c957c347b48bd
+          cat > polar_support.py <<'POLAR_SPHERE'
+          """Audit translated polar support envelopes against both real inward-parallel rims."""
+          from pathlib import Path
+          import json, os
+          import numpy as np
+          from scipy.optimize import minimize_scalar
+          import offset_shoulder as pre
+          
+          ref=pre.ref
+          g=pre.g
+          tau=.986
+          beta=1/1.971
+          TAU=2*np.pi
+          word=os.environ['POLAR_WORD']
+          
+          def belt_data(n):
+              row=[]
+              for y in np.linspace(-1.043,1.043,9 if word=='wide' else 17):
+                  q=list(np.arange(n)*TAU/n)
+                  for j in range(4):
+                      k,h,c,s,B,S,u0,b,*_=g.ref.constants(0,j)
+                      for sign in [-1,1]:
+                          for d in (-.0002,-.0001,0.,.0001,.0002):
+                              u=sign*(u0+d)
+                              X=j*6.12+3.06+(u+s*y)/c
+                              if j*6.12<=X<=(j+1)*6.12:q.append(X/g.HC)
+                  q=np.unique(np.mod(q,TAU))
+                  Z=g.belt(0,y,q)
+                  N=np.cross(Z[2],Z[1]);N/=np.linalg.norm(N,axis=-1)[:,None]
+                  row.append((Z[0]-tau*N,N,np.column_stack((np.full(len(q),y),q))))
+              return tuple(np.concatenate(z,axis=0) for z in zip(*row))
+          
+          def cap_data(nr,nq,extr):
+              t=list(np.linspace(-2,2,nr))
+              for x in (ref.A,ref.A+ref.alpha/ref.speed):
+                  for b in (-1,1):t.extend(b*(x+np.array([-ref.D,0.,ref.D])))
+              v=np.unique(t);v=v[abs(v)<=2]
+              # In x the cross-product support test is signed linear plus a convex norm;
+              # resolve the whole chord, not only its endpoints.
+              v,x=np.meshgrid(v,np.linspace(-1,1,nq));x=x*np.sqrt(np.maximum(0,4-v*v))
+              v=v.ravel();x=x.ravel();Y,Z,theta,dr=ref.folded(v)
+              N=np.column_stack((0*x,np.sin(theta),np.cos(theta)))
+              C=np.column_stack((x,Y,extr-Z))-tau*N
+              return C,N,np.column_stack((x,v))
+          
+          def pairs(A,B):
+              p,n,c=A;v,m,d=B
+              # Same-component supports follow from convexity of the hard belt center body
+              # and concavity of the disk profile. Only positive cross supports constrain beta.
+              return p,n,c,v,d
+          
+          def audit(pa,a,chunk=64):
+              p,n,c,v,d=pa;O=np.array([0.,0.,-a]);x=p-O;y=v-O
+              ri=np.linalg.norm(x,axis=1);rj=np.linalg.norm(y,axis=1)
+              h=np.sum(x*n,axis=1)
+              if h.min()<=0:return dict(positive=False,min_input_support=float(h.min()))
+              u=x/ri[:,None];score=-np.inf;index=(0,0)
+              for lo in range(0,len(p),chunk):
+                  sl=slice(lo,lo+chunk)
+                  numerator=n[sl]@v.T-np.sum(n[sl]*p[sl],axis=1)[:,None]
+                  den=h[sl,None]*(rj[None,:]-u[sl]@y.T)
+                  z=np.divide(numerator,den,out=np.full_like(den,-np.inf),where=den>1e-13)
+                  ii,jj=np.unravel_index(np.argmax(z),z.shape)
+                  if z[ii,jj]>score:score=z[ii,jj];index=(lo+ii,jj)
+              i,j=index;e=x[i]/ri[i]
+              num=float(n[i]@(v[j]-p[i]));den=float(h[i]*(rj[j]-e@y[j]))
+              return dict(positive=True,min_input_support=float(h.min()),needed=float(score),witness=[c[i].tolist(),d[j].tolist()],
+                     source=p[i].tolist(),normal=n[i].tolist(),target=v[j].tolist(),numerator=num,denominator=den)
+          
+          def main():
+              n,nr,nq=(92,67,11) if word=='wide' else (163,123,17)
+              B=belt_data(n);D=cap_data(nr,nq,ref.H)
+              bd,db=pairs(B,D),pairs(D,B)
+              def get(a):
+                  v=[audit(t,float(a)) for t in (bd,db)]
+                  return dict(origin_height=-float(a),sides=v,needed=max(x.get('needed',1e8) for x in v))
+              # Use a separate coarse cloud to choose a continuous translated origin.
+              B0=tuple(x[::5] for x in B);D0=tuple(x[::4] for x in D)
+              small=[pairs(B0,D0),pairs(D0,B0)]
+              def obj(a):return max(audit(p,float(a)).get('needed',1e8) for p in small)
+              origins=np.linspace(-.25,1.05,12)
+              scores=[obj(a) for a in origins];i=int(np.argmin(scores))
+              opt=minimize_scalar(obj,bounds=(origins[max(i-1,0)],origins[min(i+1,len(origins)-1)]),
+                                  method='bounded',options={'xatol':.001,'maxiter':30})
+              plan=[0.,.35,.7,1.0,float(opt.x)];results=[get(a) for a in plan]
+              # The following comparison reports its actual sampled directions and origins.
+              best=min(results,key=lambda z:z['needed'])
+              data=dict(word=word,belt_points=len(B[0]),disk_points=len(D[0]),beta=beta,
+                        coarse_origins=origins.tolist(),coarse_scores=list(map(float,scores)),results=results,best=best)
+              f=Path('polar-envelope.json');f.write_text(json.dumps(data,sort_keys=True,allow_nan=False)+'\n')
+              print('POLAR_SUPPORT',json.dumps(dict(word=word,counts=[len(B[0]),len(D[0])],
+                           rows=[[r['origin_height'],r['needed'],[s.get('witness') for s in r['sides']]] for r in results],
+                           best=best),allow_nan=False),flush=True)
+          if __name__=='__main__':main()
+          POLAR_SPHERE
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u polar_support.py
+          wc -c polar-envelope.json
+          sha256sum polar-envelope.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: folded-polar-support-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/polar-envelope.json
+            ${{ runner.temp }}/polar_support.py
+          retention-days: 90
