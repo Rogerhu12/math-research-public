@@ -41,7 +41,7 @@ jobs:
           run-id: 48850452868
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Fit native time numerators on a small set of physical slabs
+      - name: Preserve all angular spline cells in a rational half-angle transfer
         shell: bash
         run: |
           set -euo pipefail
@@ -58,110 +58,143 @@ jobs:
           assert hashlib.sha256(b).hexdigest()=="74cb86f8ae2d1fa151eb869d366091c783048f69b13de93498d45b4ba8c38365"
           pathlib.Path('portable.py').write_bytes(b)
           COPY_PORTABLE
-          cat > common.py <<'COMMON_WORD'
-          """Fit low degree homogeneous time numerators to the actual 257 recorded material fields."""
+          cat > half.py <<'HALF_WORD'
+          """Preserve the local angular resolution using Hermite polynomials in the half angle."""
+          from fractions import Fraction
           import hashlib,json,sys
-          from math import comb
           from pathlib import Path
           import numpy as np
+          from scipy import sparse
           import portable
           import angular_panels as ap
+          import physical_jets as pj
           
-          def data():
-              level=2
-              f=Path('atlas2.npz');tr=Path('trace2.json')
-              assert hashlib.sha256(f.read_bytes()).hexdigest()==portable.ATLAS[level]
-              assert hashlib.sha256(tr.read_bytes()).hexdigest()==portable.TRACE[level]
-              with np.load(f,allow_pickle=False) as a:
-                  table=a['table']
-                  shape=tuple(int(x) for x in a['shape'])
-                  n=len(a['phases'])-1
-              xs=[];ys=[]
-              for obj in json.loads(tr.read_text()):
-                  t=float(obj['t']);j=min(n-1,int(t*n))
-                  fields=[]
+          def fields(level):
+              a=Path('atlas%d.npz'%level);b=Path('trace%d.json'%level)
+              assert hashlib.sha256(a.read_bytes()).hexdigest()==portable.ATLAS[level]
+              assert hashlib.sha256(b.read_bytes()).hexdigest()==portable.TRACE[level]
+              with np.load(a,allow_pickle=False) as f:
+                  shape=tuple(map(int,f['shape']));phase=f['phases'];table=f['table']
+              n=len(phase)-1
+              times=[];data=[];extreme=[0.,0.,0.,0.]
+              for row in json.loads(b.read_text()):
+                  t=float(row['t'])
+                  j=min(n-1,int(np.searchsorted(phase,t,side='right'))-1)
+                  exact=Fraction.from_float(t)*n-j
+                  v=float(min(Fraction(1),max(Fraction(0),exact)))
+                  te=(Fraction(j)+min(Fraction(1),max(Fraction(0),exact)))/n
+                  test=np.r_[np.array(row['tests'])[:,0],row['raw']]
+                  weights=np.r_[1.-v,1.-v,v,v,1.e-5]*np.exp(-np.clip(200.*(test-row['raw']),-500.,500.))
+                  weights/=weights.sum()
+                  old=np.array(row['weights'])
+                  extreme[0]=min(extreme[0],float(old.min()))
+                  extreme[1]=max(extreme[1],float(-np.minimum(old,0.).sum()))
+                  extreme[2]=max(extreme[2],float(abs(weights-old).max()))
+                  extreme[3]=max(extreme[3],abs(float(te)-t))
+                  slots=[]
                   for k,side in ((j,1),(j+1,0)):
-                      dt=t-k/n
-                      z=table[k,side]
-                      fields.extend(z[:,0]+dt*z[:,1]+dt*dt*z[:,2])
-                  w=np.array(obj['weights'])
-                  assert min(w)>=0. and abs(w.sum()-1.)<1.e-13
-                  xs.append(t);ys.append(w[:-1]@fields)
-              xs=np.array(xs);ys=np.array(ys)
-              assert len(xs)==257 and np.min(np.diff(xs))>0. and np.max(abs(ys[0]))<1.e-20
-              ys[0]=0.
-              return shape,xs,ys
+                      dt=float(te-Fraction(k,n))
+                      jets=table[k,side]
+                      slots.extend(jets[:,0]+dt*jets[:,1]+dt*dt*jets[:,2])
+                  times.append(t);data.append(weights[:-1]@np.stack(slots))
+              times=np.array(times);data=np.array(data)
+              assert len(times)==257 and np.max(abs(data[0]))<1.e-20
+              data[0]=0.
+              print('WEIGHT_DIAGNOSTIC',level,extreme,flush=True)
+              return shape,times,data,extreme
           
-          def denominator(ts,slab):
-              a,b=[(0.,.25),(.25,.75),(.75,1.)][slab]
-              v=(np.asarray(ts)-a)/(b-a)
-              return sum(ap.wt[slab,k]*comb(25,k)*v**k*(1.-v)**(25-k) for k in range(26))
+          def half(n,q,h):
+              nodes=np.tan(np.arange(n+1)*np.pi/(4*n))
+              nodes[0]=0.;nodes[-1]=1.
+              theta=2.*np.arctan(nodes)
+              z,d,dd=pj.angular(n,theta,h)
+              for j,sign in [(0,-1 if h==1 else 1),(-1,-1 if h==0 else 1)]:
+                  if sign==-1:z[j]=0.;dd[j]=0.
+                  else:d[j]=0.
+              # Store original angular jets. Positive half-angle denominators give their
+              # exact changes of independent variable in the mathematical definition.
+              source=np.stack([z,d,dd],axis=1)
+              dqdu=2./(1.+nodes*nodes)
+              ddqdu=-4.*nodes/(1.+nodes*nodes)**2
+              J=np.stack([z,d*dqdu[:,None],dd*dqdu[:,None]**2+d*ddqdu[:,None]],axis=1)
+              u=np.tan(q/2);u[0]=0.;u[-1]=1.
+              v,du=portable.audit_radial(nodes,u,J)
+              return v,du*((1.+u*u)/2)[:,None],nodes,source
           
-          def fit(x,y,sub):
-              orig=[0.,.25,.75,1.]
-              edges=np.unique(np.concatenate([np.linspace(a,b,sub+1) for a,b in zip(orig,orig[1:])]))
-              edge_fields=np.stack([y[np.flatnonzero(x==t)[0]] for t in edges])
-              coeff={d:[] for d in (5,9,13)}
-              for j,(a,b) in enumerate(zip(edges,edges[1:])):
-                  which=j//sub
-                  mask=(x>a)&(x<b)
-                  ts=x[mask];v=(ts-a)/(b-a)
-                  rhs=denominator(ts,which)[:,None]*y[mask]-(1.-v[:,None])*denominator(a,which)*edge_fields[j]-v[:,None]*denominator(b,which)*edge_fields[j+1]
-                  for degree,fields in coeff.items():
-                      basis=(v*(1.-v))[:,None]*np.polynomial.chebyshev.chebvander(2*v-1,degree-2)
-                      penalty=np.diag(1.e-6*(1.+np.arange(degree-1))**2)
-                      Z=np.linalg.lstsq(np.vstack([basis,penalty]),np.vstack([rhs,np.zeros((degree-1,y.shape[1]))]),rcond=1.e-13)[0]
-                      fields.append(Z)
-              return edges,edge_fields,{k:np.stack(v) for k,v in coeff.items()}
+          def plans(shape,level):
+              nx,ny,nq=shape
+              x,y,q,W,fourier,header=portable.fine(shape,(13,19,25)[level])
+              plans={'original':[],'half':[]}
+              if level==0:plans['fourier']=fourier
+              off=0;out={}
+              for h in range(3):
+                  raw,p=pj.radial(nx,ny,h,x,y)
+                  Ra=[sparse.csr_matrix(np.hstack([a,b])) for a,b in raw[:2]]
+                  B,D,nr,pol,_,_=portable.tied_knots(shape,h,25)
+                  f=portable.audit_radial(ap.X,x,B);g=portable.audit_radial(ap.Y,y,D)
+                  native=[sparse.csr_matrix(np.vstack([f[k],g[k]])) for k in (0,1)]
+                  F,dF=pj.angular(nq,q,h)[:2]
+                  H,dH,nodes,upper=half(nq,q,h)
+                  out['band%d'%h]=B;out['cap%d'%h]=D;out['angle%d'%h]=upper
+                  out['pol%d'%h]=np.array(pol,dtype=int)
+                  out['angle_nodes']=nodes
+                  pm=np.array([m for _,m in pol])
+                  G=ap.harmonic(q,pm,h,0);dG=ap.harmonic(q,pm,h,1)
+                  sl=slice(off,off+nr*F.shape[1]+len(pol));off=sl.stop
+                  scale=np.r_[np.ones(len(x)),np.where(y==0,1.,y)]
+                  plans['original'].append((Ra,nr,F,dF,G,dG,sl,len(x),scale))
+                  plans['half'].append((native,nr,H,dH,G,dG,sl,len(x),scale))
+              return x,y,q,W,plans,out
           
-          def value(t,j,sub,edges,edge_fields,coeff):
-              a,b=edges[j:j+2];v=(t-a)/(b-a);sl=j//sub
-              ws=np.polynomial.chebyshev.chebvander(np.array([2*v-1]),coeff.shape[1]-1)[0]
-              num=(1.-v)*denominator(a,sl)*edge_fields[j]+v*denominator(b,sl)*edge_fields[j+1]+v*(1.-v)*(ws@coeff[j])
-              return num/denominator(t,sl)
+          def raw(t,x,y,q,W):
+              F=W@ap.frame(t,x,y,q);e=F@np.swapaxes(F,1,2)-np.eye(2)
+              baseline=float(1.e6*(abs((e[:,0,0]+e[:,1,1])/2)+np.hypot((e[:,0,0]-e[:,1,1])/2,e[:,0,1])).max())
+              return F,e,baseline
           
-          def run(sub):
-              shape,source_times,source_fields=data()
-              edges,endz,C=fit(source_times,source_fields,sub)
-              x,y,q,W,plan,header=portable.fine(shape,25)
-              np.savez_compressed('common%d.npz'%sub,**header,edges=edges,endz=endz,shape=shape,
-                                  **{'degree%d'%d:a for d,a in C.items()})
-              times=np.unique(np.r_[np.arange(257)/256,(np.arange(256)+.4381)/256])
+          def run(level):
+              sh,ts,z,weights=fields(level)
+              x,y,q,W,P,header=plans(sh,level)
+              uniform=np.stack([z[np.flatnonzero(ts==j/128)[0]] for j in range(129)])
+              np.savez_compressed('half%d.npz'%level,shape=sh,coefficients=uniform,**header)
+              sampled=[]
+              for idx,t in enumerate(ts):
+                  F,e,b=raw(t,x,y,q,W)
+                  sample={k:portable.score(e,F,W@portable.correction(plan,z[idx])) for k,plan in P.items()}
+                  sampled.append([float(t),b,sample])
+              for k in P:
+                  peak=np.max([r[2][k] for r in sampled],axis=0)[:,0]
+                  print('MEASURED_RECORDED',level,k,peak.tolist(),flush=True)
+              audit=np.unique(np.r_[np.arange(257)/256,(np.arange(256)+.4381)/256])
               rows=[]
-              for i,t in enumerate(times):
-                  j=min(len(edges)-2,int(np.searchsorted(edges,t,side='right'))-1)
-                  F=W@ap.frame(t,x,y,q)
-                  e=F@np.swapaxes(F,1,2)-np.eye(2)
-                  base=float(1.e6*(abs((e[:,0,0]+e[:,1,1])/2)+np.hypot((e[:,0,0]-e[:,1,1])/2,e[:,0,1])).max())
-                  peak=[]
-                  for d,coeff in C.items():
-                      z=value(t,j,sub,edges,endz,coeff)
-                      peak.append(portable.score(e,F,W@portable.correction(plan,z)))
-                  rows.append([float(t),base,peak])
-                  if i%128==0:print('POLY_AUDIT',sub,i,[r[-1][0] for r in peak],flush=True)
-              g=np.asarray([r[2] for r in rows])[:,:,:,0]
-              worst=[[(float(times[col.argmax()]),float(col.max())) for col in block.T] for block in g.transpose(1,0,2)]
-              print('POLY_PEAK',sub,max(r[1] for r in rows),worst,flush=True)
-              Path('common%d.json'%sub).write_text(json.dumps(dict(sub=sub,degrees=list(C),worst=worst,rows=rows),allow_nan=False))
-          
-          if __name__=='__main__':
-              run(int(sys.argv[1]))
-          COMMON_WORD
+              for idx,t in enumerate(audit):
+                  F,e,b=raw(t,x,y,q,W);row={}
+                  for nt in (32,64,128):
+                      i,v=portable.bernstein_clock(t,nt);j=128//nt
+                      field=(1.-v)*uniform[i*j]+v*uniform[(i+1)*j]
+                      row[str(nt)]={k:portable.score(e,F,W@portable.correction(plan,field)) for k,plan in P.items()}
+                  rows.append([float(t),b,row])
+                  if idx%128==0:print('LOCAL_PROGRESS',level,idx,[a[-1][0] for a in row['128'].values()],flush=True)
+              for k in P:
+                  peak=[np.max([row[2][str(nt)][k] for row in rows],axis=0)[:,0].tolist() for nt in (32,64,128)]
+                  print('LOCAL_GRID',level,k,max(row[1] for row in rows),peak,flush=True)
+              Path('half%d.json'%level).write_text(json.dumps(dict(level=level,weight_diagnostics=weights,recorded=sampled,trace=rows),allow_nan=False))
+          if __name__=='__main__':run(int(sys.argv[1]))
+          HALF_WORD
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
           jobs=()
-          for s in 1 2 4; do python -u common.py "$s" > "common$s.log" 2>&1 & jobs+=("$!"); done
+          for s in 0 1 2; do python -u half.py "$s" > "half$s.log" 2>&1 & jobs+=("$!"); done
           failed=0
           for j in "${jobs[@]}"; do wait "$j" || failed=1; done
-          for s in 1 2 4; do tail -n 8 "common$s.log"; done
+          for s in 0 1 2; do tail -n 8 "half$s.log"; done
           test "$failed" = 0
-          sha256sum common.py common{1,2,4}.{npz,json}
+          sha256sum half.py half{0,1,2}.{npz,json}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-177
+          name: spatial-meridians-178
           path: |
-            ${{ runner.temp }}/common.py
-            ${{ runner.temp }}/common*.npz
-            ${{ runner.temp }}/common*.json
-            ${{ runner.temp }}/common*.log
+            ${{ runner.temp }}/half.py
+            ${{ runner.temp }}/half*.npz
+            ${{ runner.temp }}/half*.json
+            ${{ runner.temp }}/half*.log
