@@ -151,8 +151,16 @@ def main():
             slope=max(z[1] for z in vals);tl=min(z[2] for z in vals);tu=max(z[3] for z in vals)
             assert max(abs(z) for row in vals for z in row)<2000
             dist=max(pu-target,target-pl)+tw*max(abs(tl),abs(tu))+1e-7
-            rec=[j,a,b,pl,pu,slope,tl,tu,dist,B*(-slope)-dist,neg,amb]
-            if slope<0 and dist<B*(-slope)-2e-7:result.append(rec)
+            margin=B*(-slope)-dist
+            if q.get('direct_bracket',False):
+                left=xx-B*V;right=xx+B*V
+                # These are two different physical surfaces. Price both true integrals directly.
+                llo,_,_,_=mass_center(left,bounds(left,n),h,wl,wr)
+                _,rhi,_,_=mass_center(right,bounds(right,n),h,wl,wr)
+                terr=tw*max(abs(tl),abs(tu))+2e-7
+                margin=max(margin,min(llo-target,target-rhi)-terr)
+            rec=[j,a,b,pl,pu,slope,tl,tu,dist,margin,neg,amb]
+            if slope<0 and margin>2e-7:result.append(rec)
             elif depth==q['depth']:unpaid.append(rec)
             else:stack.extend([(a,mu,depth+1),(mu,b,depth+1)])
         print('IMPLICIT CERTIFICATE SEGMENT',j,'paid',len(result),'open',len(unpaid),'last', (unpaid or result)[-1][:10],flush=True);X=Y
