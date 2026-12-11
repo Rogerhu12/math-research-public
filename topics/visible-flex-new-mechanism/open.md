@@ -75,19 +75,10 @@
 
 第五球冻结114真初面 $g_*=F_0^*e$、$D_0<2.083491$。同腰可达 $t=.1575$，双宏下界 $.10034990/.0155556$；预定 $t=1$ 为 $.637142/.291349$。48469693882/J148890481403 在原6+10时泡与新12个分段真步上再收12个全时物步，87独立时选第11步，三Gram峰 $.0362741\to.0324271$，端 $.029896$，样本焦 $.993412$。整时空三Gram/管及宏终物待齐。原3eda42另物有全管。 [完整物场和固定初g](results/R940-the-fifth-sphere-has-a-macroscopic-equal-perimeter-waist-with-a-working-normal-tube-and-an-intrinsically-admissible-width.md).[Γ20独立物](results/R940-one-unknown-polar-frame-and-pole-give-a-directed-lower-bound-on-the-common-meridian-length-of-the-gamma20-cap.md)。
 
-## D cap　Bour闭环的全局共同度量
+## D cap　Bour 闭环的全局共同度量
 
-[两个连续受理的物理与材图步](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md)在同一698时网、同一冻结张量上把上侧峰 .32938294 降至 .32441923、.32328407，下侧末峰 .32248731。最新物初径≤2.589380717，双签>.30719535/.57569398D₀，像幅>.18844970，有限几何峰 .99629581。整时厚度与同一张量的百万分之一仍欠。[真实相位与旋转的空间凸组合](results/R940-real-spatial-mixtures-of-associated-phases-and-rotations-give-one-physical-torus-with-affine-finite-tensor-and-all-direction-curvature-cones.md)另外允许在实测峰处保中心两主率并改两主伸长，须在该独立闭环上全域验收。
+[正仿射闭环与等面积改形](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md)中，同一1416时、6484材点、同一固定张量峰已由.32192911降至.31877619，整个法管和两签均通过。该正锥任同伦配准仍需误差>.03471230。另一个由两个实际世界合成的1/4物在698时达到.32165257，正向各时间的完整H与几何须用其自身数据；后继允许等面积的非共形空间改形、初面和全合成三Gram共同变化。参数冻结后的精化仍欠。
 
-已证一族闭环面在整段时间的双侧法管半径达到初径的十分之一，两种正交刚动类的材料位移均过门，像也实际改变。对这族的已定材料同伦类，两个真实时刻的标记调和度量不同，故仅重标达不到百万分之一。保留这族的几何构造，直接改变世界坐标和材料图。
-
-[同一冻结张量的第九个真实物理场](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)取3/64，独网上侧峰 .33064633→.32938294；调和面积模(1,−1)差 .12569177→.12419509，两个七字符谱差也降。结点315与初相的真实能量比>1.10771966，任同伦配准仍要求误差>.05110720。初径<2.592533144，双材幅>.30573416/.57503318D₀，去标幅>.18623062，有限几何峰 .99877382。 另一三步物的纯相似剖面把443时的焦比1.00399213降至.99850038，双材幅>.30347682/.57411367D₀，像差>.17477025。[自由平行距离与尺度](results/R940-freeing-both-parallel-distance-and-scale-lowers-the-fixed-metric-peak-on-five-actual-product-tori-but-exposes-five-focal-violations.md)继续将同一冻结张量峰从 .37717146 降到 .34767979–.35116984，五个新形的有向终端双材幅均过 .3D₀，但独网焦比 1.00974690–1.01185184，均未受理。[第四形增加正世界尺度](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)后，982时的两侧误差 .33286966/.34998135，最坏焦比 .99997033，两个法球比 .99418279/.99865830；双材幅>.30153067/.57164633D₀、去标幅>.16943752。另一792时网查得焦比1.00259920、双法球比1.00232902/1.00237161；三组更紧的联合距离/尺度窗均无新解。完整管未过。
-
-[另一路直接同时改变两个调和峰](results/R940-two-disjoint-time-gains-strictly-lower-both-certified-period-peaks-on-the-same-returned-physical-torus.md)。继续取 3/8、3/64 两步后，同一冻结张量的独立两侧误差 .32967091/.33013284，初径<2.594368118，双材幅>.30584727/.57514696D₀、去标幅>.1880052461。两调和谱比各自严格低于 1.09761787、1.09903601；此末物在任何同伦配准下仍要求共同误差>.04716895。其原加密网焦比1.00399213，后继物理修正与新实体量规见上。
-
-[奇支撑1/8的新初环面](results/R940-the-selected-initial-odd-Gauss-support-has-full-focal-coverage-and-a-position-dependent-conormal-step-changes-its-physical-image.md)现已严证整初相 reach≥D₀/10。[首末正Gauss总质量严差>2.45130691](results/R940-a-periodic-frame-boundary-integral-and-only-the-misclassified-sign-curvature-enclose-the-global-positive-Gauss-mass.md)，有统一支撑Hessian上界与正厚度的保Gauss图子族在任意材料配准下不能误趋零。首两次共法向修正取1/4、1/2，其整时达距>.06337090。[半径与材料同取1/8、再移法向平行层](results/R940-a-registered-radius-eighth-and-a-continuous-parallel-profile-lower-the-metric-error-on-the-same-initially-induced-torus.md)。固定初g在441时的独网上侧误差 .91000600→.88958242；随后同一439时网 .89048951→.88841234，调和误差 .13749799→.13602257，面积对数峰 .00179552→.00086401。末物双材幅>.30087562/.56906821D₀、去标幅>.10882496，几何见证最坏焦比 .99863360。该末物全时法管及同g精化待证。
-
-[奇支撑初g另一真仿射物的紧支后继](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)在493时将同一注册上侧峰 .88618030 降到 .88378634，双材幅>.30000124536/.56807752D₀，去标幅>.10652580。
 
 ## 共同完成门
 

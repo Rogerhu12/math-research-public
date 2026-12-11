@@ -10,7 +10,6 @@ from scipy.spatial import cKDTree
 
 import genuine_all_knot_world_after_a_continuously_certified_affine_change as positive
 import endpoint_conformal_proof as epcheck
-from selected_positive_affinity_parent_for_an_equal_area_torus import ID,ZIP
 
 reg=positive.portable.saved.reg
 fit=positive.fit
@@ -126,14 +125,15 @@ def contact_price(F,r):
 
 
 # Each rank-one projector from positive.atoms has entries in halves.
-# (2 vv^T-I)/8 has dyadic denominator 16 for these 9 directions.
+# Use trace-free increments. Area normalization identifies all positive scalar multiples of P.
 DIRECTIONS=positive.atoms()[:9]-I
-DI=np.rint(16*np.concatenate(((2*DIRECTIONS-I)/8,-(2*DIRECTIONS-I)/8))).astype(np.int64)
+DI=np.rint(16*np.concatenate(((3*DIRECTIONS-I)/8,-(3*DIRECTIONS-I)/8))).astype(np.int64)
 DELTA=DI/16
 COFACTOR=np.linalg.det(I+DELTA)[:,None,None]*np.linalg.inv(I+DELTA)
 
 
 def main():
+    from selected_positive_affinity_parent_for_an_equal_area_torus import ID,ZIP
     ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     read=lambda n:json.loads((p/n).read_text())
     binding=read('bound_complete_physical_parent.json');previous=read(positive.OUT)
@@ -233,7 +233,7 @@ def main():
             if ticks[0].any() or ticks.sum(axis=1).max()>DEN:raise ArithmeticError('dictionary convexity')
             ww,sites,ms,areas,stages=vals(ticks/DEN,beta,True)
             endpoints_true=motion(ticks[-1],arb(beta),proof,marks)
-            h=np.array([positive.parent.coordinates(aff.Periods(T@positive.root(ms[j])).H) for T,j in zip(Ht,geo_times)])
+            h=np.array([positive.parent.coordinates(positive.aff.Periods(T@positive.root(ms[j])).H) for T,j in zip(Ht,geo_times)])
             rec=dict(beta=beta,want=want,stage=stage,true_sides=ww.tolist(),sites=sites.tolist(),marks=endpoints_true,
                      periods=np.ptp(h,axis=0).tolist(),quality=float(sol.x[-2]),focal_and_balls=None)
             rec['proposal_index']=len(proposal_rows);proposal_rows.append((beta,ticks.copy()));checkpoint()
@@ -249,7 +249,7 @@ def main():
         best=fit_once(beta,max(.15,S['starting_on_fixed_target']-.022),dirs)
         choices.extend(best)
     # Actual transformed world six-jets, fresh spatial stations, both signs at every foot.
-    xyz=fit.unique_rows(np.vstack((view['geometry_material'],fit.points((47,53),.719),fit.points((61,67),.435))))
+    xyz=fit.unique_rows(np.vstack((model.g['BG'].x,fit.points((47,53),.719),fit.points((61,67),.435))))
     qgeo=reg.Basis(xyz,*reg.SH,2);rg=float(arb(base['initial_diameter']))/10
     geometry=np.unique(np.r_[view['geometry_times'],knots,(knots[:-1]+knots[1:])/2])
     def validate(i,ticks,beta):
@@ -293,7 +293,7 @@ def main():
         for t in ts:
             _,P,b,scale=model.state(float(t));T=reg.rational_jets(hgrid.jets(P),b)[:,1:3].reshape(*sh,2,3)
             M=I+np.einsum('a,aij->ij',sum(w*ticks[k]/DEN for k,w in positive.interpolate(float(t),knots)),DELTA)
-            for a,J in enumerate((I,positive.root(M))):spans[a].append(positive.parent.coordinates(aff.Periods(T@J).H))
+            for a,J in enumerate((I,positive.root(M))):spans[a].append(positive.parent.coordinates(positive.aff.Periods(T@J).H))
         c['independent_all_knot_period_ranges']=[np.ptp(z,axis=0).tolist() for z in spans]
     S['finished']=True;save()
     print('equal-area world affinities with the same actual target and all waist marks',S,flush=True)

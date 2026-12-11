@@ -57,3 +57,46 @@ $$
 \tfrac12\big[\tau_n M_*(P)+\tau_n^{-1} w_n^\top P w_n\big]
 $$
 majorizes $\sqrt{\theta(P)h_n(P)}$ for all positive $P$ and agrees with it at $P_*$. Multiplying by each true $c$ from the preceding section and comparing with $v^\top P v$ preserves both signs of the contact test. Including $P_*$ itself among the area dictionary vertices also makes the lower area interpolation exact at the chosen phase. These supports permit finite updates about a physically changed world.
+
+
+## A continuously thick affine movie with a lower fixed-target peak
+
+The physical search on the certified all-knot torus accepted a dyadic time-dependent matrix field. Its initial squared scale is $0.9954523518681526$ to the displayed precision. The nonnegative control coefficients give $(b+d_t)I\preceq P_t\preceq(b+2d_t)I$ on every time interval. Hence $\lambda_{\min}(P_t)/\sqrt{\lambda_{\max}(P_t)}\ge\sqrt b$. The affine reach estimate transfers the entire old tube to the required radius of the changed initial section. The new initial diameter is at most $2.582792535$. The two material lower bounds exceed $0.3023983319D_0$ and $0.5706819683D_0$, and the unregistered image displacement exceeds $0.1880487983$ in world length.
+
+On the same 1,416 times and 6,484 material points, the lower and upper relative errors against the same frozen tensor went from $(0.32155833692,0.32192910434)$ to $(0.31877618940,0.31877617802)$. All ten attempted fields were evaluated. The two marked-coordinate ranges changed from $(0.1011928957,0.0249624177)$ to $(0.0983468402,0.0251145122)$. The second range increased. The quantitative energy obstruction above applies to the whole positive cone. These finite spectra and the all-time tube have different quantifiers.
+
+The [saved nonnegative coefficients and exact denominator](https://github.com/Rogerhu12/math-research-public/actions/runs/48747064430/artifacts/16508050412) have archive SHA-256 `6b5907bf04ece40faca8febff8551ab6855def298712acfe4a4484d72be97f3c`. The separate two-world quarter step uses this measured initial scale as one candidate and permits both signs of anisotropy after exact area normalization.
+
+
+## Three coordinate functions and a variable initial section
+
+Let $p_i(x,t)=1+c_i(x,t)$ be three positive squared slopes with $|c_i|\leq\delta<1$. Define $\psi_i(x,t)=\int_0^x\sqrt{p_i(z,t)}\,dz$. The ambient spatial map $\Psi=(\psi_1,\psi_2,\psi_3)$ is a global diffeomorphism when the $c_i$ are compactly supported in their scalar arguments. For the raw world $X$ with positive spatially constant scale $s(t)$, the changed material Gram matrix is exactly $s(t)^2\sum_i p_i(X_i,t)\,dX_i\otimes dX_i$. This expression is affine in all three coefficient fields. In particular the two inequalities against $(1\pm\epsilon)G'_0$ are affine for fixed $\epsilon$, including the variables of the true initial world itself. If $b_0=\max(1,\sup_{x,i}p_i(x,0))$, the changed initial diameter is at most $\sqrt{b_0}D_0$. One search permits $b_0$ to exceed one. All accepted spectra and both signed endpoint tests use the actual new initial fields, and the radius tests use the initial diameter bound of the same candidate.
+
+Here are finite sufficient curvature and chord inequalities used to select genuine world steps. All derivatives and normals in these formulas belong to the unscaled raw world. Write $r$ for the desired radius divided by $s(t)$ and $\eta_i$ for an upper bound on $|p_i'|$. At a material point $x$, let $n$ be its unit normal, put $B=\sum n_i^2c_i(x_i,t)$ and choose an old unit tangent vector $e$. Write $A=\sum e_i^2 c_i(x_i,t)$ and let $k$ be the signed normal curvature in this direction. A sufficient test for both focal signs is
+$$
+r\left|k+\tfrac12\sum_i n_i e_i^2p_i'(x_i,t)\right|
++\frac{r\delta}{2(1-\delta)}\sum_i |n_i|e_i^2\eta_i
+\le 1+A-\tfrac12 B-\tfrac12\delta|A|.
+$$
+Indeed the changed normal is proportional to $(n_i/\sqrt{p_i})_i$. The true signed numerator uses $p_i'/p_i$. Its error from the affine numerator is bounded by the displayed remainder. The positive denominator satisfies $(1+A)\sqrt{\sum n_i^2/p_i}\ge(1+A)(1-B/2)$ by convexity.
+
+For a chord $d=y-x$ with $D=|d|^2>0$ let $\bar c_i=\int_0^1c_i(x_i+u d_i,t)\,du$, $A_d=\sum_i d_i^2\bar c_i$ and
+$$
+E=\frac{\delta}{8(1-\delta)}\sum_i |d_i|^3\eta_i.
+$$
+Writing $a_i=\sqrt{p_i}$, the mean-square identity and the range variance bound give
+$$
+D+A_d-|\Psi(y)-\Psi(x)|^2
+=\sum_i d_i^2\operatorname{Var}(a_i)
+\le\sum_i\frac{d_i^2\operatorname{Var}(p_i)}{4(1-\delta)}
+\le E.
+$$
+Integration along each coordinate line gives a sufficient test for both ordinary normal balls
+$$
+\begin{aligned}
+r\left|2n\cdot d+\sum_i n_i d_i(\bar c_i-c_i(x_i,t))\right|
++\frac{r\delta}{2(1-\delta)}\sum_i |n_i|d_i^2\eta_i
+\ \le\ D+A_d-\tfrac12 DB-\tfrac12\delta|A_d|-(1+\delta/2)E .
+\end{aligned}
+$$
+To see the numerator estimate, the exact correction to $2n\cdot d$ is $\sum n_i d_i^2\int_0^1(1-u)p_i'/\sqrt{p_i(x_i)p_i(x_i+ud_i)}\,du$. Replacing the reciprocal factor by one gives exactly the mean difference in the display. For the actual cubic profiles the direction calculation sharpens these bounds. If $E_i(z)$ is the positive quadratic spline whose coefficients bound the adjacent cubic coefficient differences divided by knot spacing, then $|p_i'(z)|\le E_i(z)$. The focal remainder uses $E_i(x_i)$. The chord normal remainder uses $2\int_0^1(1-u)E_i(x_i+ud_i)\,du$ in place of $\eta_i$. The variance bound uses $\int_0^1 E_i(x_i+ud_i)\,du$, since the range of $p_i$ on that segment is at most $|d_i|$ times this mean. These local bounds allow a steep profile at a distant coordinate value. Both bounds have equality with the old geometric expressions at the zero update. For a cubic cardinal basis the segment means are integrals of cubics obtained by splitting at every true spline break. The finite tests enter a direction computation. Continuous coverage, both actual endpoint signs, image motion and the full material spectra are evaluated on the resulting world.

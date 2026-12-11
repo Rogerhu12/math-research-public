@@ -457,3 +457,5 @@
 - R940 已证明 [起伏实纬圈整管与双消元](results/R940-the-actual-horizontal-normal-curvature-on-nonplanar-material-latitudes-and-two-eliminated-scales.md) 同一纬圈高度可变，改以真水平切向c及K/c验整管；纬圈弧钟及两尺度消元后仍直接查全谱。
 
 - R940 已证明 [极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md) 两个形场与一共同J即可精确拼腰极，Gauss与Codazzi残差两次积分给整球谱上界，不损导数。
+
+- [全332段法管可继承的仿射实物](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md#a-continuously-thick-affine-movie-with-a-lower-fixed-target-peak) 初径≤2.582792535、双签>.30239833/.57068196D₀，1416时同靶全谱峰.32192911→.31877619；正锥内仍有>.03471230的内蕴误差下界。
