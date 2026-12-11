@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ad6b4eaab79840cafbc0e6ab3fd9d6ce7a746127
+最近读过的提交：ca1aec11b11ccbc49547172559340f89741c9ac5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1856：Detecting moving Hecke polynomials on one prescribed solvable Frobenius class
-
-对有界次数的移动 Hecke 多项式，最高匹配的非复乘谱分量在指定可解 Frobenius 类内给正比例素指标命中。[完整证明](results/R1856-detecting-moving-hecke-polynomials-on-one-prescribed-solvable-frobenius-class.md)。
 
 ### R1857：Algebraic contact and every Cartier component of the original normalized division inverse
 
@@ -47,3 +43,7 @@
 ### R1862：Torsion separation and eventual integral power bases for the original marked division values
 
 原有理函数在特征零的扭点上仅有有限个非旋转碰撞。固定筛选导子后，原规范化第三逆在每个整且 étale 的良位最终于整条本原轨道给出整幂基，并有显式层界。[完整证明](results/R1862-torsion-separation-and-eventual-integral-power-bases-for-the-original-marked-division-values.md)。
+
+### R1863：One incoming trace of the two-logarithm sum recovers every active line weight
+
+取 a=28N，先固定 p 和充分大的 q，再取充分大的 r。双对数求完整 q 入边和后，保留 r 出边可同步恢复每个有效 q 线权模常数，协向量映射秩至少为 p q³ 的固定正常数倍。任意非零 b 的实际读数在正比例于 r 的方向上非零，仍须控制下一次范数与格求和。[完整证明](results/R1863-one-incoming-trace-of-the-two-logarithm-sum-recovers-every-active-line-weight.md)。

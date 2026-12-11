@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1863（One incoming trace of the two-logarithm sum recovers every active line weight）**。取 a=28N，先固定 p 和充分大的 q，再取充分大的 r。双对数求完整 q 入边和后，保留 r 出边可同步恢复每个有效 q 线权模常数，协向量映射秩至少为 p q³ 的固定正常数倍。任意非零 b 的实际读数在正比例于 r 的方向上非零，仍须控制下一次范数与格求和。[完整证明](results/R1863-one-incoming-trace-of-the-two-logarithm-sum-recovers-every-active-line-weight.md)。
+
 - **R1862（Torsion separation and eventual integral power bases for the original marked division values）**。原有理函数在特征零的扭点上仅有有限个非旋转碰撞。固定筛选导子后，原规范化第三逆在每个整且 étale 的良位最终于整条本原轨道给出整幂基，并有显式层界。[完整证明](results/R1862-torsion-separation-and-eventual-integral-power-bases-for-the-original-marked-division-values.md)。
 
 - **R1861（A positive Robert trace and a two-place Weil cup of arbitrarily large order at the study prime）**。原 Robert 类和同一系统的单素导数给出基域 Weil 二次杯，只有辅助 λ 和唯一研究 p 两处分歧，不变量恰相反，随精度在两处取得任意大阶。辅助层仍可取在研究处全裂；非零性来自原整行在同一复嵌入下的平方和。[完整证明](results/R1861-a-positive-robert-trace-and-a-two-place-weil-cup-of-arbitrarily-large-order-at-the-study-prime.md)。
