@@ -57,10 +57,14 @@
     {
       "id": 16542827260,
       "sha256": "c096643fce0496e5f67573605a21b76e500676dd1f8dbff2429027a8d3fac531"
+    },
+    {
+      "id": 16547522446,
+      "sha256": "4e247d3736963c8d1e68275e2952b1e688c96be0c8e586e29c4a2323070bb330"
     }
   ],
   "repair_broad_physical_sites": true,
-  "physical_repair_source": "3cb848892000d511c98e85f172447c6d21616aea",
+  "physical_repair_source": "e88e0fb58a02c6985da3c527a2cfc9160983ca17",
   "restore_four_broad_world_layers": true,
   "continue_both_true_feet": true,
   "continue_third_order_waist": true,
@@ -81,8 +85,12 @@
     {
       "id": 16542827260,
       "sha256": "c096643fce0496e5f67573605a21b76e500676dd1f8dbff2429027a8d3fac531"
+    },
+    {
+      "id": 16547522446,
+      "sha256": "4e247d3736963c8d1e68275e2952b1e688c96be0c8e586e29c4a2323070bb330"
     }
   ],
   "restored_environment_layers": 28,
-  "sleeve_midpoint_model": "matched physical height and clamped angular transition on the actual twenty-eighth field"
+  "full_latitude_model": "the measured twenty-eighth body and all true contacts of the rejected axial sleeve"
 }
