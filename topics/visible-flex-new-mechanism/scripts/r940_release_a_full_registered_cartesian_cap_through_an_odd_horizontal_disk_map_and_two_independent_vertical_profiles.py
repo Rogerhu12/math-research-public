@@ -127,7 +127,7 @@ def audit_cartesian_jet(world_data):
     if errors[-1][0]>3e-6 or errors[-1][1]>8e-5:raise ArithmeticError('actual Cartesian jet disagrees with directional differences')
     return errors
 
-def run(c,parent_path):
+def run(c,parent_path,continuation=None):
     last=json.loads(next(parent_path.rglob('distinct-material-macro-and-low-collar-on-the-centrally-opposite-hu-caps.json')).read_text())
     ctrl,field=recover(last,parent_path);report={'physical_parent':'separate macro and collar' if last.get('attained') else 'the selected pose of the 36 normal-directed cap pairs','construction':[],'independent':[]}
     out=c['out']/'triangular-world-map-of-the-actual-centrally-opposite-hu-sphere.json'
@@ -142,7 +142,7 @@ def run(c,parent_path):
             z=c['build'](W,A,t,rr,nu);bt=W.interp(t,1)[2]
             if ctrl is not None:
                 q=ctrl['candidate'];pivot=z[q['r']][-1][0,q['j']*(nu//16)]
-            raw=[];position=[];s=[];w=[];H=[];weight=[];legacy=[];local=[];local_mark=[]
+            raw=[];position=[];rowR=[];rowU=[];s=[];w=[];H=[];weight=[];legacy=[];local=[];local_mark=[]
             for k,(dep,(Z,clock,H0,wref,ang,std)) in enumerate(z.items()):
                 Y=Z if field is None else field(dep,Z,t,pivot)
                 raw.append(Y);position.append(c['Med'].at_angle(Y[0],ang))
@@ -151,6 +151,9 @@ def run(c,parent_path):
                 local.append(np.broadcast_to(two[:,:,None],(2,6,Y.shape[1])))
                 local_mark.append(np.broadcast_to(two[:,:,None],(2,6,len(ang))))
                 Med=c['Med'];Z0=rest0[dep][0];speed,ell,qr=clock;B,B1,_=c['Tw'].frame_basis(c['F'],dep)
+                if continuation is not None:
+                    rowU.append(Med.at_angle(ell*Y[2]/speed[:,None],ang))
+                    rowR.append(Med.at_angle(Y[1]+((qr+ell*(B1@bt))/speed)[:,None]*Y[2],ang))
                 if t==0.:
                     T0r=Z0[1];T0u=Z0[2]
                 else:
@@ -173,7 +176,13 @@ def run(c,parent_path):
             sp=np.asarray(s);wt=np.asarray(w);h=np.asarray(H);weight=np.asarray(weight)
             p=np.zeros((6,len(pts),3));p[0]=pts
             if reference is None:reference=pts
+            if continuation is not None:
+                p[1]=np.vstack(rowR);p[2]=np.vstack(rowU)
             world_data=(Ambient(Y,np.concatenate(local,axis=2)),Ambient(p,np.concatenate(local_mark,axis=2)),sp,wt,h,weight,reference)
+            if continuation is not None:
+                world_data[1].radii=rr;world_data[1].angular=nu
+                if t==0.:initial_registered=p.copy()
+                world_data[1].initial_registered=initial_registered
             upper,lower,*_=geometry(Y,sp,wt,h,c['tube'],c['flag'])
             mismatch=float(abs(np.maximum(upper,lower)-np.asarray(legacy)).max())
             print('OLD ARC CLOCK VERSUS FULL THREE GRAM',n,t,mismatch,flush=True)
@@ -210,6 +219,7 @@ def run(c,parent_path):
             material_index=ix,material_x=initial[ix].tolist(),material_y=y[ix].tolist(),max_displacement=float(d.max()))
         return (upper,lower,focus,opp,ordinary),stat
     rr=np.unique(np.r_[.002,np.linspace(.025,1.058,28),c['rad'].breaks,.06,.32,.63,.83,1.035])
+    if continuation is not None:return continuation(c,parent_path,make,all_values,rr)
     basis=make(59,16,rr,(0.,.5,1.));nco=13
     report['cartesian_jet_errors']=audit_cartesian_jet(basis[1.]);save()
     print('ACTUAL TRIANGULAR CARTESIAN TWO-JET CHECK',report['cartesian_jet_errors'],flush=True)
