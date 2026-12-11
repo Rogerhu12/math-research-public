@@ -52,12 +52,14 @@ def check_patch(m,marked):
 
 
 def pp(x):
+    assert x.is_finite(), ("nonfinite taper",x)
     return max(arb(0),x.lower()).union(max(arb(0),x.upper()))
 
 
 def capval(p,c,r):
     co=dy(r).cos()
-    return pp((dot(p,c)-co)/(1-co))**4
+    x=pp((dot(p,c)-co)/(1-co));a=max(arb(0),x.lower());b=x.upper()
+    return (a*a*a*a).union(b*b*b*b)
 
 
 def positive_radius(c,r,b,safe):
@@ -67,13 +69,16 @@ def positive_radius(c,r,b,safe):
     while todo:
         i,sg,a,d,b0,e,depth=todo.pop();u=[arb(sg),enc(a).union(enc(d)),enc(b0).union(enc(e))]
         # Squaring an interval crossing zero must use a nonnegative lower endpoint.
-        length=sum(abs(x)**2 for x in u)
-        length=max(arb(1),length.lower()).union(length.upper()).sqrt()
+        def square_box(l,h):return (Fraction(0) if l<=0<=h else min(l*l,h*h),max(l*l,h*h))
+        s1,s2=square_box(a,d);t1,t2=square_box(b0,e)
+        length=enc(1+s1+t1).sqrt().union(enc(1+s2+t2).sqrt())
+        assert length.is_finite() and length>0
         pt=[None]*3
         for k in range(3):pt[(i+k)%3]=u[k]/length
         lo=arb(0)
         for ctr,rad,w in zip(c,r,b):
             if w<0:lo+=w*capval(pt,ctr,rad).upper()
+        assert lo.is_finite()
         if lo> -safe:
             leaves+=1;minimum=min(minimum,lo.lower());deep=max(deep,depth);continue
         if depth>=10:raise ArithmeticError(('positivity unresolved',i,depth,lo,safe))
@@ -143,6 +148,7 @@ def main():
                 shift+=sum(b*capval(w,c,r) for b,c,r in zip(bs,cen,rads))
                 ADD.append(shift*w[1])
             plus=ADD[0]-ADD[1]
+            print('GLOBAL NEGATIVE COEFFICIENT BUDGET',sum(abs(w) for w in bs if w<0),'for',len(bs),'directions',flush=True)
             low,ncell,dep=positive_radius(cen,rads,bs,R-cost[1]-ar('.1'))
             print('DIRECTED FULL SPHERE RADIAL POSITIVITY',mark_slack,low,ncell,dep,'axial contribution',plus,flush=True)
         fp=lambda x:float(x.mid())

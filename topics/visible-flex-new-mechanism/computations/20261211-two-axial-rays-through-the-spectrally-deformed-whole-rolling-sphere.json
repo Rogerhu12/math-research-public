@@ -133,4 +133,6 @@
   "max_unsolved": 12
 ,
   "coordinate_origin": "literal_center_in_the_physical_radial_member"
+,
+  "cube_ray_check": "exact_signed_fraction_square_bounds_before_any_normalization"
 }
