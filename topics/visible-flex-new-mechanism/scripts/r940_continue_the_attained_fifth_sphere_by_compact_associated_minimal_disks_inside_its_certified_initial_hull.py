@@ -125,7 +125,7 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
     n=len(centers);nv=3*n
     if n==0:raise ArithmeticError('no exposed foot lies inside the protected part of the soft cap')
     def complex_basis(z):
-        if wide is not None:return broad_strip(z0,wide,rho,hh)
+        if wide is not None:return broad_strip(z,wide,rho,hh)
         return np.concatenate([disk_jets(z,c,a,b,R,s) for c,a,b,s in zip(centers,axes,frames,sigs)],axis=-1)
     def training_angles():
         ntheta=17;ph=np.linspace(-np.pi,np.pi,ntheta,endpoint=False);ph=np.r_[0.,ph]
@@ -279,3 +279,25 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
     print('ACTUAL ASSOCIATED MINIMAL DISKS ON THE FIFTH SPHERE',record,[(v['model'],v['norm'],v['peak']) for v in independent],flush=True)
 
     return dict(accepted=any(v['accepted'] for v in record),independent=independent)
+
+
+def reconstruct_saved_local(world,archive):
+    data=np.load(archive)
+    report=json.loads((archive.parent/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json').read_text())
+    independent=[row for row in report['independent'] if row['model'].startswith('tested-') or row['model']=='accepted']
+    if len(report['steps'])!=3 or not all(row['accepted'] for row in report['steps']) or len(data['wide_azimuth']):
+        raise ValueError('the three actual local-disk steps are required')
+    winner=min(independent,key=lambda row:(max(row['peak'][1:3]),row['peak'][0]))
+    name=winner['model']
+    controls=data['controls'] if name=='accepted' else data['tests'][int(name.split('-')[1])]
+    if np.linalg.norm(controls)<=0 or abs(np.linalg.norm(controls)-winner['norm'])>2e-14:
+        raise ValueError('the independent disk winner and its persisted coefficients differ')
+    centers,axes,frames,sigs,rad=(data[key] for key in ('centers','axes','frames','sigma','radius'))
+    knots,phases=data['knots'],data['phases']
+    print('RESTORED NONZERO DISK FIELD',name,winner['norm'],winner['peak'],flush=True)
+    def combined(t,q):
+        base=world(0.,q)
+        B=np.concatenate([disk_jets(base,c,a,b,rad,s) for c,a,b,s in zip(centers,axes,frames,sigs)],axis=-1)
+        angle=np.array([np.interp(t,knots,v) for v in phases.T])
+        return (base if t==0 else world(t,q))+(B*np.exp(1j*np.repeat(angle,3))).real@controls
+    return combined,name
