@@ -32,7 +32,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install scientific and directed arithmetic
-        run: python -m pip install --only-binary=:all: numpy scipy numba python-flint
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
       - name: Restore the four fixed physical inputs
         env:
           GH_TOKEN: ${{ github.token }}
