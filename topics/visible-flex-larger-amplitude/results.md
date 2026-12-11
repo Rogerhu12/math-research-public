@@ -93,3 +93,5 @@
 - [R2087](results/R2087-temporal-interpolation-of-whole-sphere-corrections-on-one-fixed-metric.md) Independent whole-sphere fits retain sub-ppm sampled errors at their fitted times. Natural cubic interpolation between them reaches 15.79 and 18.26 ppm in two complete time audits.
 
 - [R1968](results/R1968-a-marked-waist-chord-with-free-analytic-heading-controls.md) varies the actual waist heading while preserving a marked chord, and gives the changed Cauchy frame.
+
+- [R2141](results/R2141-signed-second-variations-on-the-fixed-spherical-metric.md) Eight 30-dimensional Ritz computations at two phases and two levels find a negative stress contribution but no negative full second variation in the selected directions. The endpoint peak changes by only about .0000012 ppm.
