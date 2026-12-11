@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-exact-twelfth-power-orbit-products-for-every-odd-coefficient-and-the-stronger-finite-count",
+  "summary": "全体充分大 p 的模符号范数纤维在指数 12 已有无额外相位的等变乘积。以稳定群的唯一不动根统一全部对角标架，包含 −1 非平方情形。固定分母计数的充分条件降低为 log N≥Cp^{7/2}(log⁺|J|+log²p)。",
+  "gap": "还需排除一般单点。全体范数纤维的理想阶矩阵可同时用于同一点的全部极点。",
+  "more": "提取实圆分域中所有分母共轭理想比的射线类群关系。",
+  "msg": "normalize every signed norm product by its unique reflection-fixed root"
+ }
+]
