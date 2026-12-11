@@ -67,6 +67,8 @@ def make_rows(Z,A,field,r,initial,width):
 def displacement(Z,rows):
     X,T=Z[:,0],Z[:,1:3];ans=np.zeros_like(Z)
     for v in rows:
+        if v['kind']=='height-slab':
+            ans+=slab_jet(Z,v);continue
         x,N,L,U,b=[np.asarray(v[k]) for k in ('center','normal','linear','quadratic','shift')]
         R=v['radius'];h=X-x;mask=(h*h).sum(axis=1)<R**2
         if not np.any(mask):continue
@@ -89,8 +91,8 @@ def displacement(Z,rows):
 def cap_lip(rows):
     q=lambda x:Fraction.from_float(float(x))
     norm=lambda x:sum(abs(q(v)) for v in np.ravel(x))
-    return sum(2*norm(a['shift'])/q(a['radius'])+3*norm(a['linear'])+
-               2*q(a['radius'])*norm(a['quadratic'])*norm(a['normal']) for a in rows)
+    return sum((q(v['span_z'])*2*q(2)/q(v['span_xy'])+13)*norm(v['vector']) if v['kind']=='height-slab' else
+        2*norm(v['shift'])/q(v['radius'])+3*norm(v['linear'])+2*q(v['radius'])*norm(v['quadratic'])*norm(v['normal']) for v in rows)
 
 def main(registered,cylinder,times,r,field,output,retained=None):
     if retained is not None:
@@ -101,7 +103,12 @@ def main(registered,cylinder,times,r,field,output,retained=None):
             root=SystemPath(os.environ.get('GITHUB_WORKSPACE','.'))/'auxiliary'
             match=list(root.rglob('coupled-focal-chord-cylinder-and-metric-corrections-on-the-four-returned-fifth-sphere-layers.json'))
         if len(match)>1:raise ValueError('ambiguous coupled physical parent')
-        if match:return continue_nine(registered,cylinder,r,field,output,retained,match[0])
+        if match:
+            import os
+            root=Path(os.environ.get('GITHUB_WORKSPACE','.'))/'auxiliary'
+            additional=list(root.rglob('joint-two-foot-and-focal-world-changes-on-the-nine-restored-fifth-sphere-layers.json'))
+            if len(additional)>1:raise ValueError('ambiguous fifteen-layer physical world')
+            return continue_nine(registered,cylinder,r,field,output,retained,match[0],additional[0] if additional else None)
         return exchange(registered,cylinder,times,r,field,output,retained)
     times=np.asarray(times);audit=np.unique(np.r_[times,(times[:-1]+times[1:])/2])
     def mesh(n,m,offset):
@@ -186,7 +193,11 @@ def active_signature(z,z0,A,idx,end,sgn,cy,ci,r):
     return np.r_[-gr[:,0],gr[:,1],-k[:,0],k[:,1],f,cy(np.vstack((z[ci],z[ci]*SIG)))[0]]
 
 def scale_rows(rows,factor):
-    return [dict(v,**{k:(np.asarray(v[k])*factor).tolist() for k in ('linear','quadratic','shift')}) for v in rows]
+    result=[]
+    for row in rows:
+        keys=('vector',) if row['kind']=='height-slab' else ('linear','quadratic','shift')
+        result.append(dict(row,**{k:(np.asarray(row[k])*factor).tolist() for k in keys}))
+    return result
 
 def exchange(registered,cylinder,times,r,field,output,physical_archive):
     from scipy.optimize import linprog
@@ -340,7 +351,7 @@ def pair_loaded_rows(z,A,field,r,initial):
             out.append(scale_rows(group,1./parts))
     return out,wheres
 
-def continue_nine(registered,cylinder,r,field,output,physical_archive,last):
+def continue_nine(registered,cylinder,r,field,output,physical_archive,last,both=None):
     from scipy.optimize import linprog
     from scipy.sparse import csr_matrix
     main=json.loads(physical_archive.read_text());prefix0=main['accepted_world_layers']
@@ -350,22 +361,32 @@ def continue_nine(registered,cylinder,r,field,output,physical_archive,last):
     mid=json.loads((physical_archive.parent/'independent-spacetime-sites-after-broad-fifth-sphere-world-repairs.json').read_text())
     vv=np.asarray(ed['sections']);times=np.unique(np.r_[old['times'],vv[np.argsort(vv[:,1:],axis=0)[-2:].ravel(),0]])
     sites=np.unique(np.vstack((main['material'],mid['sites'],ed['sites'])),axis=0)
+    prefix2=[]
+    if both:
+        body=json.loads(both.read_text());prefix2=body['accepted_world_layers']
+        if len(prefix2)!=6:raise ValueError('six additional actual two-foot layers required')
+        newer=json.loads((both.parent/'distinct-material-and-time-pairs-on-the-attained-paired-foot-world.json').read_text())
+        price=np.asarray(newer['price'])
+        times=np.unique(np.r_[body['times'],price[np.argsort(price[:,1:],axis=0)[-2:].ravel(),0]])
+        sites=np.unique(np.vstack((sites,newer['sites'])),axis=0)
     def base(t,p):
         z=registered(float(t),p)
         for a in prefix0:z=interpolate_layer(z,t,main['times'],a)
         for a in prefix1:z=interpolate_layer(z,t,old['times'],a)
+        for a in prefix2:z=interpolate_layer(z,t,body['times'],a)
         return z
     Z=[base(t,sites) for t in times];cy=[cylinder(float(t),sites) for t in times]
     def scan(zz):
         g=[measures(q,zz[0],r,c,True) for q,c in zip(zz,cy)];return np.stack([v[0] for v in g]),[v[1] for v in g]
     score,info=scan(Z);peak=score.max(0);initial=peak.copy();layers=[];trials=[];provenance=[];hot=[set() for _ in times]
     path=Path(output)/'joint-two-foot-and-focal-world-changes-on-the-nine-restored-fifth-sphere-layers.json'
+    if both:path=Path(output)/'third-order-waist-and-independent-horizontal-widths-on-the-fifteen-layer-fifth-sphere.json'
     def save():
         f=path.with_suffix('.tmp');f.write_text(json.dumps(dict(times=times.tolist(),actual=peak.tolist(),initial=initial.tolist(),
            accepted_world_layers=layers,checks=trials,contact_pairs=provenance),separators=(',',':')));f.replace(path)
     def merit(v):return max(v[1]-1,v[2]-1,3*v[3])+.26*(max(0,v[1]-1)+max(0,v[2]-1))+ .03*v[0]+.5*max(0,v[3])
-    print('ACTUAL NINE LAYERS ON THREE MEASURED MATERIAL GRIDS',sites.shape,len(times),peak.tolist(),flush=True);save()
-    for epoch in range(6):
+    print('ATTAINED PHYSICAL LAYERS ON MEASURED CONTACT GRIDS',9+len(prefix2),sites.shape,len(times),peak.tolist(),flush=True);save()
+    for epoch in range(6 if not both else 9):
         prepared=[];st=0
         for j,(z,a) in enumerate(zip(Z,info)):
             dirs,loc=pair_loaded_rows(z,a,field,r,j==0)
@@ -375,22 +396,38 @@ def continue_nine(registered,cylinder,r,field,output,physical_archive,last):
                 print('ACTUAL TWO-FOOT LOCATION',float(times[j]),loc[0],flush=True)
             provenance.append(dict(t=float(times[j]),epoch=epoch,pairs=loc))
             ci=int(np.argmin(abs(sites-np.asarray(a['where']['material'])).sum(axis=1)))
+            if both:
+                dirs=slab_family(z,a,field,r,j==0,ci)
+                # Normalize the exact bound before the positive convex mixture at each time.
+                dirs=[scale_rows(d,float(Fraction(1,2)/max(Fraction(1,2),cap_lip(d)))*.999) for d in dirs]
             idx=set(hot[j]);idx.add(ci)
             for s in ('focal','dscore','gram_error'):idx.update(np.argsort(-a[s])[:16].tolist())
             for v in loc:idx.update((v['i'],v['j']))
             ix=np.array(sorted(idx),int);en=a['endpoint'][ix];sg=np.sign(((a['space'][en]-z[ix,0])*a['N'][ix]).sum(1))
             args=(a,ix,en,sg,cylinder(float(times[j]),sites[[ci]]),[ci],r)
             v=active_signature(z,Z[0],*args)
-            deriv=[displacement(z,d) for d in dirs]
+            # Only active sites and the indicated chord endpoints enter each Jacobian.
+            # Rebuild a compact local signature and avoid retaining a full field per column.
+            deriv=[displacement(z,d) for d in dirs] if not both else []
+            if both:
+                sub=np.unique(np.r_[ix,en%len(z),ci]);where=np.searchsorted(sub,ix)
+                e0=np.searchsorted(sub,en%len(z))+len(sub)*(en>=len(z))
+                args=(a,where,e0,sg,cylinder(float(times[j]),sites[[ci]]),[int(np.searchsorted(sub,ci))],r)
+                argshort=(args,sub,ix)
+                deriv=[displacement(z[sub],d) for d in dirs]
+                packed_args=argshort
+            else:packed_args=args
             tag=np.repeat([0,1,2,3],[2*len(ix),2*len(ix),len(ix),1])
-            prepared.append((st,dirs,deriv,args,v,tag));st+=len(dirs)
+            prepared.append((st,dirs,deriv,packed_args,v,tag));st+=len(dirs)
         rr=[];cc=[];dat=[];rhs=[];eps=1e-5;nv=st
         for j,(st,dirs,der,args,v,tag) in enumerate(prepared):
-            offset=len(rhs);z=Z[j]
+            offset=len(rhs);z=Z[j];z0=Z[0]
+            if both:
+                args,sub,_=args;z=z[sub];z0=z0[sub]
             def column(index,values):
                 nz=np.flatnonzero(values);rr.extend(offset+nz);cc.extend([index]*len(nz));dat.extend(values[nz])
             for i,d in enumerate(der):
-                column(st+i,(active_signature(z+eps*d,Z[0],*args)-active_signature(z-eps*d,Z[0],*args))/(2*eps))
+                column(st+i,(active_signature(z+eps*d,z0,*args)-active_signature(z-eps*d,z0,*args))/(2*eps))
             for i,d in enumerate(prepared[0][2]):
                 column(i,(active_signature(z,Z[0]+eps*d,*args)-active_signature(z,Z[0]-eps*d,*args))/(2*eps))
             rr.extend(offset+np.arange(len(v)));cc.extend(nv+tag);dat.extend([-1.]*len(v));rhs.extend(-v)
@@ -413,16 +450,64 @@ def continue_nine(registered,cylinder,r,field,output,physical_archive,last):
                 for name in ('focal','dscore','gram_error'):hot[j].update(np.argsort(-a[name])[:3].tolist())
             if merit(v)<merit(peak)-1e-7 and v[0]<initial[0]+.006:
                 layers.append(dict(times=times.tolist(),gain=gain,knots=bank));Z=trial;score,info,peak=pp,ii,v;yes=True
-                print('ATTAINED PAIRED SHAPE OF THE TWO ACTUAL FEET',len(layers),v.tolist(),flush=True);break
+                print('ATTAINED CYLINDRICAL OR TWO-FOOT WHOLE WORLD',len(layers),v.tolist(),flush=True);break
         save()
         if not yes and epoch>=1:break
     if layers:
-        y,u=np.meshgrid(np.unique(np.r_[.00093,.011,.119,.47,.875,.962,.9987,(np.arange(27)+.339)/27]),(np.arange(59)+.741)/59,indexing='ij')
+        ny,nu,sy,su=(29,63,.811,.385) if both else (27,59,.339,.741)
+        y,u=np.meshgrid(np.unique(np.r_[.00072,.006,.023,.094,.615,.855,.979,.9984,(np.arange(ny)+sy)/ny]),(np.arange(nu)+su)/nu,indexing='ij')
         q=np.vstack([np.c_[y.ravel(),u.ravel()],[1.,0.]]);first=None;vals=[]
         for t in np.unique(np.r_[np.linspace(0.,1.,23),(times[:-1]+times[1:])*.5]):
             z=base(t,q)
             for v in layers:z=interpolate_layer(z,t,times,v)
             if first is None:first=z
             vals.append([float(t),*measures(z,first,r,cylinder(float(t),q)).tolist()])
-        path.with_name('distinct-material-and-time-pairs-on-the-attained-paired-foot-world.json').write_text(json.dumps(dict(sites=q.tolist(),price=vals)))
+        path.with_name('independent-whole-cap-check-with-third-order-waist-slabs.json' if both else 'distinct-material-and-time-pairs-on-the-attained-paired-foot-world.json').write_text(json.dumps(dict(sites=q.tolist(),price=vals)))
         print('DISTINCT TWO-FOOT AND TIME TEST',np.max(np.array(vals)[:,1:],axis=0).tolist(),flush=True)
+
+def slab_jet(z,source):
+    # L f((z-a)/L) times an independent horizontal bump. The complete waist two-jet is zero.
+    root=np.asarray(source['origin']);R=source['span_xy'];L=source['span_z'];a=source['lower_z']
+    vec=np.asarray(source['vector']);xyz=z[:,0];h=xyz[:,:2]-root;u=(xyz[:,2]-a)/L
+    v=1.-np.sum(h*h,axis=1)/R**2;sel=(u>0)&(u<1)&(v>0)
+    out=np.zeros_like(z)
+    if not np.any(sel):return out
+    s=u[sel];p=1-s
+    f=64*s**3*p**4;fp=64*s**2*p**3*(3-7*s)
+    fpp=64*(6*s*p**4-24*s**2*p**3+12*s**3*p**2)
+    w=v[sel];d=h[sel];k=w**4
+    dk=-8*w[:,None]**3*d/R**2
+    ddk=48*w[:,None,None]**2*d[:,:,None]*d[:,None,:]/R**4-8*w[:,None,None]**3*np.eye(2)/R**2
+    grad=np.c_[L*f[:,None]*dk,fp*k]
+    Hess=np.zeros((len(s),3,3));Hess[:,:2,:2]=L*f[:,None,None]*ddk
+    Hess[:,2,:2]=Hess[:,:2,2]=fp[:,None]*dk;Hess[:,2,2]=fpp*k/L
+    zz=z[sel];val=np.empty((len(s),6));val[:,0]=L*f*k
+    val[:,1:]=np.einsum('nki,ni->nk',zz[:,1:],grad)
+    for l,(i,j) in enumerate(combinations_with_replacement(range(2),2),3):
+        val[:,l]+=np.einsum('ni,nij,nj->n',zz[:,1+i],Hess,zz[:,1+j])
+    out[sel]=val[:,:,None]*vec
+    return out
+
+def slab_family(z,A,field,r,initial,cylinder_site):
+    if initial:return []
+    coords=z[:,0];out=[];ids=[cylinder_site]
+    for key in ('dscore','focal','gram_error'):
+        selected=[]
+        for i in np.argsort(-A[key]):
+            if all(np.linalg.norm(coords[i]-coords[j])>.30*r for j in selected):
+                selected.append(int(i))
+            if len(selected)>=3:break
+        ids.extend(selected)
+    for i in sorted(set(ids)):
+        p=coords[i];above=p[2]-field.H
+        if above<=0:continue
+        # The horizontal footprint is independent of the vertical distance to the protected waist.
+        for R,L,fraction in ((1.7*r,min(4*r,max(.26*r,4.4*above)),.23),
+                              (2.3*r,min(3*r,max(.45*r,2.7*above)),.53)):
+            lower=max(field.H,p[2]-fraction*L)
+            for sign in (1.,-1.):
+                for vec in np.eye(3):
+                    row=dict(kind='height-slab',origin=p[:2].tolist(),lower_z=float(lower),
+                        span_z=float(L),span_xy=float(R),vector=(sign*.05*vec).tolist(),site=i)
+                    out.append([row])
+    return out
