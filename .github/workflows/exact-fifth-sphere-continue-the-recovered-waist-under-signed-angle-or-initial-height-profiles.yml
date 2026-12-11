@@ -47,6 +47,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_stream_the_true_fifth_cap_fiber_world_in_independent_phase_blocks.py
             /topics/visible-flex-new-mechanism/scripts/r940_extend_one_free_world_line_or_plane_to_all_protected_waist_marks_and_fit_the_result_on_the_actual_fifth_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_rigid_copies_of_the_true_initial_material_disks_and_one_common_spatial_rotation_on_both_closed_fifth_sphere_hemispheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_actual_cartesian_pole_position_before_composing_and_reflecting_both_fifth_sphere_caps.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_the_attained_radial_world_by_both_finite_squared_radius_metric_blocks_and_test_the_real_closed_cap.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_the_solid_angle_of_the_true_fifth_sphere_by_reversible_horizontal_circle_maps_while_preserving_its_macroscopic_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter.py
@@ -191,6 +192,11 @@ jobs:
               cfg=json.loads(Path(inputs[0]).read_text())
               if cfg['stage']!=allowed[inputs[0]]:raise ValueError('incorrect physical construction stage')
           names={'angles':'r940_release_all_signed_time_knots_of_the_physical_closed_waist_inside_the_true_macro_and_curvature_windows_of_the_attained_cap.py','height':'r940_change_the_initial_induced_metric_and_all_fifth_sphere_caps_with_positive_vertical_profiles_and_an_integrated_global_diameter_constraint.py','fibers':'r940_move_the_shared_initial_metric_and_true_moving_caps_by_horizontal_contractions_toward_multiple_actual_reflected_vertical_fibers.py','star':'r940_enclose_every_initial_waist_pair_through_one_common_actual_cap_point_and_compare_the_true_terminal_diameter.py','radial':'r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist.py','square':'r940_correct_the_attained_radial_world_by_both_finite_squared_radius_metric_blocks_and_test_the_real_closed_cap.py','circles':'r940_change_the_solid_angle_of_the_true_fifth_sphere_by_reversible_horizontal_circle_maps_while_preserving_its_macroscopic_waist.py','free_axes':'r940_extend_one_free_world_line_or_plane_to_all_protected_waist_marks_and_fit_the_result_on_the_actual_fifth_sphere.py'}
+          polar=cfg.get('price_true_physical_poles',False)
+          if polar:
+              if cfg['stage']!='free_axes' or not any(q['id']==16507402490 for q in cfg['additional_physical_archives']):
+                  raise ValueError('expected the actual saved axis and rigid-patch world')
+              with open(os.environ['GITHUB_ENV'],'a') as out:print('FIFTH_CAP_POLAR_REPLAY=1',file=out)
           Path('physical-program').write_text(names[cfg['stage']])
           with open(os.environ['GITHUB_ENV'],'a') as out:print("FIFTH_CAP_MATERIAL_STAGE="+cfg['stage'],file=out)
           programs=['r940_reduce_every_opposite_signed_cap_and_cylinder_contact_of_the_moving_waist_to_two_continuous_planar_distances.py',*names.values()]
@@ -253,7 +259,7 @@ jobs:
           items=[line.split() for line in manifest]
           items+=[(str(z['id']),z['sha256'],'auxiliary') for z in cfg['additional_physical_archives']]
           extra_sections=len(incoming)-1 if pinned and cfg['stage']=='free_axes' else 0
-          if len(items)!=54+{'angles':1,'height':2,'fibers':4,'star':2,'radial':5,'square':6,'circles':7,'free_axes':6}[cfg['stage']]+extra_sections:
+          if len(items)!=54+{'angles':1,'height':2,'fibers':4,'star':2,'radial':5,'square':6,'circles':7,'free_axes':6}[cfg['stage']]+extra_sections+int(polar):
               raise ValueError('unexpected physical coefficient sets')
           for u,dest_hash,dest in items:
               if not u.isdecimal() or len(dest_hash)!=64 or any(x not in '0123456789abcdef' for x in dest_hash):
