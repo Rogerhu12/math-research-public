@@ -87,3 +87,5 @@
 - [R2129](results/R2129-strict-descent-of-the-full-spectral-maximum-on-the-fixed-sphere.md) A finite graph of active labels admits strict descent of the true spectral maximum. Exact coprimality in 13824 tests applies it at all R2118 phases, allowing repeated strict decreases on the unchanged metric and interval.
 
 - [R2133](results/R2133-five-refinements-of-two-physical-slices-on-the-same-initial-metric.md) Two deeper R2113 solves extend both phase sequences to five decreasing independent peaks. At 40721 coefficients the endpoint reaches .02569 ppm and t=.40625 reaches .07009 ppm.
+
+- [R2137](results/R2137-continuous-affine-changes-at-fixed-reference.md) Continuous scalar and diagonal changes preserve the strict geometric margins and lower the measured peak from .802365 to .784138 and .781534 ppm on an independent grid of 257 phases.
