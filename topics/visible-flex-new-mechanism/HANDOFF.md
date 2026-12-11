@@ -8,9 +8,7 @@
 
 ## A root　运动鞍腰与水平整盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/17c3d1fe87747cd4283856e556f35de5263b8b5b/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
-
-[解析全局导](notes/R940-analytic-global-jet-derivatives-on-the-released-pole-do-not-remove-the-whole-cap-residual.md) 五相最大谱 .031213，初半径1.482715，尚未改善共同g。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/24a6454006e0aa04e6d400cb110b4dc5e31d85d2/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
 
 [零可行罚](notes/R940-an-exactly-inactive-geometric-penalty-on-the-real-pole-and-waist-family.md) 全物仍 .042169，局部焦1.002534/嵌套1.001622。未把改变目标当完成。
 
@@ -21,6 +19,8 @@
 [旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
 
 [旧完整极盘误差下界](results/R940-the-complete-fixed-polar-tensor-has-a-rigorous-three-ppm-metric-error-floor.md) 完整保存张量与 mandatory reach 的整盘面积矛盾给 ε>3.0338182492e−6，已严排此固定输入的一次1ppm；需改共同极点数据。
+
+[全角腰部三阶面积势](results/R940-the-horizontal-cap-forces-a-full-angular-third-area-jet-at-the-moving-waist.md) 真帽强制 f_uuu=CD³(K0²rho_t²−K0)−CDℓ²，含40频与二次时间，已显式保留且从757维实回件续到三标量时间控制。
 
 ## B global　卷盘与完整外壳
 
