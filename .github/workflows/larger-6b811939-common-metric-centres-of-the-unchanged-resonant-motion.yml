@@ -1,0 +1,228 @@
+name: Compute common metric centres of the unchanged section-two resonant motion
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-common-metric-centres-of-the-unchanged-resonant-motion.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Whole-motion Loewner centre grid ${{ matrix.level }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0","1"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/frozen-centre
+      - name: Restore the exact original section-two producer and evaluate the unchanged motion
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/frozen-centre"
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/959dde563cc05fc49b942b74e94a800c636497ec --jq .content | base64 -d > original-literal.json
+          test "$(git hash-object original-literal.json)" = 959dde563cc05fc49b942b74e94a800c636497ec
+          python - <<'RESTORE_LITERAL'
+          from pathlib import Path
+          import json
+          obj=json.loads(Path("original-literal.json").read_text())
+          assert set(obj)=={"coupled.py","fixed_dirichlet_cap.py","cap_rim.py"}
+          for name, source in obj.items():Path(name).write_text(source)
+          RESTORE_LITERAL
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > common_centre.py <<'CENTRE_SOURCE'
+          """Compute pointwise common Loewner centres of the unchanged section-two motion."""
+          import io,json,os
+          from pathlib import Path
+          import numpy as np
+          from scipy.fft import dct
+          from scipy.optimize import linprog
+          import coupled as c
+          
+          def log(stage,**data):
+              rows.append(dict(stage=stage,**data))
+              Path('centres.json').write_text(json.dumps(rows,allow_nan=False))
+              print('CENTRE',json.dumps(rows[-1],allow_nan=False),flush=True)
+          
+          def norm(e):
+              a,b,d=np.moveaxis(e,-1,0)
+              return .5*abs(a+d)+np.hypot(.5*(a-d),b)
+          
+          def rel(E,C):
+              a,b,d=np.moveaxis(E-C,-1,0)
+              A,B,D=np.moveaxis(C,-1,0);A=1+1e-6*A;B=1e-6*B;D=1+1e-6*D
+              p=B/A;H=D-B*p
+              return norm(np.stack((a/A,(b-p*a)/np.sqrt(A*H),(d-2*p*b+p*p*a)/H),axis=-1))
+          
+          def dirs(angles):
+              c=np.cos(angles);s=np.sin(angles)
+              return np.stack((c*c,2*c*s,s*s),axis=-1)
+          
+          def fit(E,angles):
+              # X=(1-r^2)C makes the multiplicative minimax conditions affine in X,r.
+              v=dirs(angles);times=np.arange(len(E));tol=3.e-7
+              for it in range(8):
+                  H=E@v.T
+                  lo=H.min(axis=0);hi=H.max(axis=0)
+                  A=np.vstack([np.column_stack((v,-1.-lo*1e-6)),np.column_stack((-v,-1.-hi*1e-6))])
+                  sol=linprog([0.,0.,0.,1.],A_ub=A,b_ub=np.r_[lo,-hi],bounds=[(None,None)]*3+[(0,None)],
+                            method='highs',options={'primal_feasibility_tolerance':1e-9,'dual_feasibility_tolerance':1e-9})
+                  if not sol.success:raise ArithmeticError(sol.message)
+                  d=sol.x[:3];R=sol.x[3]
+                  C=(d+1e-6*R**2*np.array([1.,0.,1.]))/(1-(1e-6*R)**2)
+                  upper=rel(E,C)
+                  if upper.max()<=R+tol:break
+                  # Separate both signed semidefinite constraints at their worst times.
+                  extra=[]
+                  for sign in (1.,-1.):
+                      M=sign*(E-d)-R*1e-6*E
+                      a,b,e=M.T;ev=(a+e)/2+np.hypot((a-e)/2,b)-R
+                      k0=int(np.argmax(ev))
+                      if ev[k0]>1.e-9:
+                          ang=.5*np.arctan2(2*b[k0],a[k0]-e[k0]);extra.append(ang)
+                  if not extra:break
+                  v=np.vstack((v,dirs(np.asarray(extra))))
+              s=(hi-lo)/(2+1e-6*(hi+lo));j=int(np.argmax(s))
+              a=int(np.argmin(H[:,j]));b=int(np.argmax(H[:,j]))
+              return C,float(R),float(np.max(upper)),[float(s[j]),a,b,*v[j].tolist()],it+1
+          
+          def whiten(u,ref):
+              e,f,g=np.moveaxis(ref,-1,0);a,b,d=np.moveaxis(u,-1,0)
+              p=f/e;h=g-f*p
+              return np.stack((a/e,(b-p*a)/np.sqrt(e*h),(d-2*p*b+p*p*a)/h),axis=-1)
+          
+          def coeff(value):
+              n=len(value)-1
+              z=dct(value,type=1,axis=0)/n;z[[0,-1]]*=.5
+              return z
+          
+          def run(level):
+              c.npar=10
+              ar=c.get_file(16539471788,'3b557c5ad81404635f5dda00b078f72cef66bd8ea7a102839497063e0d167053')
+              data=np.load(io.BytesIO(ar.read('coupled-state.npz')),allow_pickle=False)
+              D,M,K=map(int,data['config'][:3]);ts=data['ts'];z=data['controls'];n=len(ts)-1
+              assert (D,M,K,n,int(data['npar']),int(data['paid']))==(28,25,14,21,10,11)
+              L=c.position_space(D,M,K);F=c.interpolation(ts,z);order=2*n
+              nx,ny,nq,nt,ndir=(129,65,73,673,16) if not level else (241,115,125,1345,24)
+              # Both coordinate grids include the true pole, join and mirror axes.
+              x,y,q=c.grids(nx,ny,nq,False)
+              zeta=np.arange(order+1)*np.pi/order;knots=.5*(1-np.cos(zeta))
+              dens,_,positive=c.denominator(knots,z[-10:])
+              den2=dens**2;denc=coeff(den2)
+              angle=np.arange(nt)*np.pi/(nt-1);grid=.5*(1-np.cos(angle))
+              de=c.denominator(grid,z[-10:])[0]**2
+              aidx=np.arange(order+1);Cs=np.cos(angle[:,None]*aidx)
+              boundfac=(np.pi/(nt-1))**2/8
+              dden=float((aidx*aidx)@abs(denc))
+              baseangles=np.arange(ndir)*np.pi/ndir
+              names=('initial','quarter-end','half-end','three-quarter-end','mean','half-mean','mean-end','weighted-half','weighted-threequarters','weighted','best-directional-centre')
+              maxima={name:[-1.,None] for name in names};upper={name:[-1.,None] for name in names}
+              cross=[-1.,None];sdp=[-1.,None];gap=0.;zcent=[];coordinates=[];witness=None;active=0
+              lookup=np.r_[np.arange(0,nx,4),np.arange(nx,nx+ny,4),nx+ny]
+              lookup=np.unique(lookup)
+              for seg,(nodes,where) in enumerate(((x,'shoulder'),(y,'cap'))):
+                  for ii in range(0,len(nodes),4):
+                      sub=nodes[ii:ii+4]
+                      xx,yy=(sub,np.array([.5])) if seg==0 else (np.array([1.]),sub)
+                      ids=slice(0,len(sub)) if seg==0 else slice(1,None)
+                      mat=[];basis=[]
+                      # Only the radial slice now in hand is built. These six-jet
+                      # evaluations are the original analytic reference at each time.
+                      for j,t in enumerate(knots):
+                          J=c.fulljet(xx,yy,q,L,F(t),t,D,K)[0][ids]
+                          G=c.togram(J).reshape(-1,3)
+                          if j==0:ref=G.copy()
+                          mat.append(1e6*den2[j]*whiten(G-ref,ref))
+                      coef=coeff(np.asarray(mat));npnt=coef.shape[1]
+                      samples=(Cs@coef.reshape(order+1,-1)).reshape(nt,npnt,3)/de[:,None,None]
+                      for point in range(npnt):
+                          E=samples[:,point];i,j=divmod(point,len(q));p=[where,float(sub[i]),float(q[j])]
+                          subtime=E[::(nt-1)//84]
+                          mid=subtime.mean(axis=0)
+                          weight=(.01+subtime[:,0]**2+2*subtime[:,1]**2+subtime[:,2]**2)**3
+                          weighted=(weight@subtime)/weight.sum()
+                          # The original reference is already feasible below this simple
+                          # acceptance level. More difficult points use the true SDP.
+                          if norm(E).max()>.40:
+                              best,lo,hi,pair,it=fit(E,baseangles);active+=1
+                          else:
+                              best,lo,hi,pair,it=fit(E[::8] if (nt-1)%8==0 else E,baseangles[::2])
+                              if (nt-1)%8==0:pair[1]*=8;pair[2]*=8
+                          if pair[0]>cross[0]:
+                              cross=[pair[0],p+[float(grid[pair[1]]),float(grid[pair[2]]),*pair[3:]]]
+                          if lo>sdp[0]:sdp=[lo,p]
+                          gap=max(gap,float(rel(E,best).max()-lo))
+                          zcent.append(best);coordinates.append([seg,float(sub[i]),float(q[j])])
+                          options=(np.zeros(3),.25*E[-1],.5*E[-1],.75*E[-1],mid,.5*mid,(mid+E[-1])/2,.5*weighted,.75*weighted,weighted,best)
+                          for name,C0 in zip(names,options):
+                              r=rel(E,C0);k=int(np.argmax(r));v=float(r[k])
+                              if v>maxima[name][0]:maxima[name]=[v,p+[float(grid[k])]]
+                              # At a maximum bound the error from straight interpolation
+                              # of the rational numerator and denominator in cosine angle.
+                              # The normalized reference is I+1e-6*C0.
+                              ch=coef[:,point]-denc[:,None]*C0
+                              eye=np.array([1.,0.,1.])
+                              mineig=1.+1e-6*(.5*(C0[0]+C0[2])-np.hypot(.5*(C0[0]-C0[2]),C0[1]))
+                              edge=np.maximum(r[:-1],r[1:]);lowden=np.maximum(np.min(positive)**2,np.minimum(de[:-1],de[1:])-boundfac*dden)
+                              rem=boundfac*(float((aidx*aidx)@norm(ch))/mineig+edge*dden)/lowden
+                              uk=int(np.argmax(edge+rem));uv=float(edge[uk]+rem[uk])
+                              if uv>upper[name][0]:upper[name]=[uv,p+[float(grid[uk]),float(rem[uk])]]
+                          if witness is None or pair[0]>witness[0]:
+                              witness=[pair[0],p,pair,ref[point].tolist(),E[pair[1]].tolist(),E[pair[2]].tolist(),best.tolist()]
+                      if ii%32==0 or ii+4>=len(nodes):
+                          log('progress',chart=where,through=ii+len(sub),sampled=maxima['best-directional-centre'],
+                              alltime_spatial_nodes=upper['best-directional-centre'],directional_lower=cross,sdp_lower=sdp)
+              np.savez_compressed('physical-centres.npz',points=coordinates,centres=zcent)
+              log('final',grid=[nx,ny,nq,nt],active=active,qmirror=True,common=maxima,time_upper=upper,
+                  pair_lower=cross,sdp_lower=sdp,max_solver_gap=gap,witness=witness)
+          if __name__=='__main__':
+              rows=[]
+              run(int(os.environ['LEVEL']))
+          CENTRE_SOURCE
+          python -u common_centre.py
+          wc -c common_centre.py physical-centres.npz centres.json
+          sha256sum common_centre.py physical-centres.npz centres.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frozen-common-centres-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/frozen-centre/common_centre.py
+            ${{ runner.temp }}/frozen-centre/physical-centres.npz
+            ${{ runner.temp }}/frozen-centre/centres.json
