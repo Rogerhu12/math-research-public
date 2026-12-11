@@ -516,3 +516,5 @@
 - [释放新双积分球两端的全部对应，六真标两号位移>2.261873/2.381020，六个纬向扭转全局插值](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#six-freely-matched-material-points-have-an-explicit-positive-global-spherical-interpolation-on-the-two-invariant-physical-spheres)
 
 - 2026-12-11 18:05:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [第二对闭球全域7.5ppm](results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) 同材两真实端物，268710叶无余，D₀<2.989、两端reach≥.299、材签>.901894879、异像，同g误<7.5e−6。仍欠全程、1ppm及固定数据精化。
+
+- [连续移动两张双积分真球的六对材标并直接缩短真实路：新双签严界>2.30322562/2.41277578，独立路仍发现冲突](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#moving-the-twelve-endpoint-sites-and-shortening-the-physical-paths-changes-the-six-mark-witness)
