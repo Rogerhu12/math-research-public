@@ -14,6 +14,8 @@
 
 [五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 由完整腰二喷价全三Gram，二根支谱.050355焦.997751，末场继续空间扩充48748039367。四根全导支接受48步后谱.0723焦1.00234、初包球1.484853，保留16502447249继续改真实支撑和整域度量。[隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 的校正行再平方已过核。[两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) 末物角curl实返，完整角积分支48739809508仍在跑。
 
+[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
+
 [全部当前证明与实算入口](open.md)。每个改物须独自证全时管、同相双幅、同一固定g与冻结后加密，几何证不迁移。[前输入与接口](https://github.com/Rogerhu12/math-research-public/blob/2d8b4806a911b7c8c8e9276df6927caa107c278b/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## B global　卷盘与完整外壳
