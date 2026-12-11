@@ -69,7 +69,7 @@ def contacts(w,c,rad,count):
     return np.array(rows),np.array(costs)
 
 
-def train_state(s,b,A,Q,K,ci,rad,chart,fs):
+def train_state(s,b,A,*,Q,K,ci,rad,chart,fs):
     root=op.World(s,b,ci,prior.R,s.ref[2],fs,rad)
     out,H,world,local=root.state(A,True,False)
     W=root.changed(A);G=W[:,1:3]@W[:,1:3].swapaxes(1,2)
@@ -148,7 +148,7 @@ def main():
     states=[];checks=[];n=base.shape[1];m=mk.n
     for j,((s,p),t) in enumerate(zip(prior.frames(fam,controls,T,C,fine,fs),fine)):
         current=interp(t,nodes,base/op.DEN)
-        z,ck=train_state(s,p,current,q if j in (2,len(fine)//2,len(fine)-1) else None,B,mk,ci,rad,fs)
+        z,ck=train_state(s,p,current,Q=q if j in (2,len(fine)//2,len(fine)-1) else None,K=B,ci=ci,rad=rad,chart=mk,fs=fs)
         states.append(z)
         if ck is not None:checks.append(ck)
     cases=[(base,np.zeros((len(nodes),2,m),np.int64))];des=['base'];reports=[];end=[bud(base)];jac=[mk.certify(cases[0][1])]
