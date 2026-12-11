@@ -356,3 +356,5 @@
 - A [四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
 
 - [六次解析球真实全钟与两积分改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-actual-full-material-flow-and-a-common-area-and-mean-curvature-correction)。原初末面积85.42471/125.98297，17真时的末谱.04399..66.88024。缩放＋有符号平行可精确配面积/总平均曲率，先价新实体全程两号曲率及真实直径。
+
+- A 在 .github/workflows/ 增加 analytic-oval-physical-disk-capacity.yml，用于检查同一修正球的整盘边迹能量、真形导数、致密分段管与镜长。
