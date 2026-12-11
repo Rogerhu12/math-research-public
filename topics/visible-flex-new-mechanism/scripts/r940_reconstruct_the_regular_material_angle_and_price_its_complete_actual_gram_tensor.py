@@ -27,20 +27,27 @@ def integrate(y,values):
     return out
 
 def metric(d,ta,tu):
-    E=d["E"];F=d["F"];G=d["G"];D=d["det"];W=d["W0"]
-    fa=d["zx"];fu=d["zy"]
-    H11=fa*fa/W+W*ta*ta
-    H12=fa*fu/W+W*ta*tu
-    H22=fu*fu/W+W*tu*tu
-    trace=(G*H11-2*F*H12+E*H22)/D
-    orientation=(fu*ta-fa*tu)/np.sqrt(D)
+    W=d["W0"];Q=d["Q"];q=Q/W;s=np.sqrt(q)
+    da=ta-d["wa"];du=tu-d["wu"]
+    a=np.sqrt(W/Q)*(d["q1"]*da+d["q2"]*du)
+    b=np.sqrt(W/Q)*(d["zy"]*da-d["zx"]*du)/np.sqrt(d["det"])
+    d11=(q-1)+a*a
+    d22=(q-1)+2*s*b+b*b
+    off=a*(s+b)
+    radius=np.hypot(d11-d22,2*off)
+    delta_hi=.5*(d11+d22+radius)
+    delta_lo=.5*(d11+d22-radius)
+    hi=1+delta_hi
+    orientation=s*(s+b)
     product=orientation*orientation
-    disc=np.maximum(trace*trace-4*product,0.)
-    hi=.5*(trace+np.sqrt(disc))
-    lo=np.divide(product,hi,out=np.zeros_like(product),where=hi>0)
+    lo=1+delta_lo
+    unstable=abs(delta_lo)>.5
+    lo[unstable]=np.divide(product[unstable],hi[unstable],
+        out=np.zeros_like(product[unstable]),where=hi[unstable]>0)
+    delta_lo[unstable]=lo[unstable]-1
     error=np.full_like(hi,np.inf)
-    positive=lo>0
-    error[positive]=np.maximum(abs(1/lo[positive]-1),abs(1/hi[positive]-1))
+    positive=(lo>0)&(hi>0)
+    error[positive]=np.maximum(abs(delta_lo[positive]/lo[positive]),abs(delta_hi[positive]/hi[positive]))
     return error,orientation
 
 def analyze(cfg,seed,local,t,angles,subdiv):
@@ -63,7 +70,7 @@ def analyze(cfg,seed,local,t,angles,subdiv):
         d0=theta0-aa
         d0p=int_curl[-1]+waist_error
         ta=d["wa"].reshape(n,m)+delta
-        tu=d["wu"].reshape(n,m)
+        tu=d["wu"].reshape(n,m).copy()
         raw,raw_jac=metric(d,ta.ravel(),tu.ravel())
         r=np.sqrt(2*(d["A"]-d["z"])).reshape(n,m)
         width=cfg["polar_cutoff"]/2
@@ -88,7 +95,8 @@ def analyze(cfg,seed,local,t,angles,subdiv):
         del patch,d
     def peak(key):
         rows=[r[key] for r in data]
-        return next((x for x in rows if x[0] is None),max(rows,key=lambda z:z[0]))
+        bad=[x for x in rows if x[0] is None]
+        return bad[0] if bad else max(rows,key=lambda z:z[0])
     report=dict(subdivisions=subdiv,raw=peak("raw"),corrected=peak("corrected"),
         minimum_jacobian=min(r["minimum_jacobian"] for r in data),
         raw_minimum_jacobian=min(r["raw_minimum_jacobian"] for r in data),
