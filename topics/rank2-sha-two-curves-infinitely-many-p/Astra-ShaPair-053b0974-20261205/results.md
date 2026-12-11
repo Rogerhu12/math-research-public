@@ -355,3 +355,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.546.** [Independence over every bounded top layer of the ordinary local readings](results/R57-546.md). 若 q 在模 121 下为本原根，则对任意固定个辅助素数及固定顶部层数，所有相应一次导数和普通点经旧迹、原始投影后在 q 处的联合读数最终线性独立。
 
 - **R57.547.** [Removing the primitive-root hypothesis and detecting every primitive character](results/R57-547.md). 第 13 个模形式系数是单位，13 又交换模 11 的两个平方类。两个尖点指数已覆盖所有可能频率。对任意充分大的分裂 q，所有足够高层的每个忠实特征上，普通点和任一固定一次导数在 q 处都非零。
+
+- **R57.548.** [The entire usual primary group vanishes in all sufficiently high primitive layers](results/R57-548.md). 对每个充分大且在 K 中分裂的 q，在纯 11 塔的所有足够高原始层，普通 Heegner 迹在每个 qᵃ 精度都生成全部通常下降。相邻层整个通常 Ш[q∞] 限制同构，基域主部仍保留。
