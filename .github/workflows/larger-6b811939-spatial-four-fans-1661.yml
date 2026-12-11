@@ -8,7 +8,7 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 25
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=722a447bb6c99eb9b40b8d76e76ca7da05c1c9cd
+          baseline=7b446ca5fa4efe7d72a670df4c975f952697260b
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,13 +29,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Keep the full registered reference while fitting the two complete latitude caps
+      - name: Locate the latitude preflight discrepancy on the identical world surface
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Whole registered reference preserved under homogeneous latitude perturbations.
+          // Diagnose the same physical shoulder points in stable world angles.
           #include <fstream>
           #include <cstdlib>
           int main(){
@@ -1383,7 +1383,110 @@ jobs:
               print("CORRECTED_COMPLETE",len(out),flush=True)
           if __name__=="__main__":main()
           )ASTRA_PY";
-          return std::system("python3 -m py_compile reference_preserving_latitudes.py && python3 -u reference_preserving_latitudes.py")?1:0;
+          std::ofstream("world_preflight.py") << R"ASTRA_PY("""Locate the failed latitude preflight and test the same physical points in world angles."""
+          import json
+          from pathlib import Path
+          import numpy as np
+          import star_port_geometry as g
+          import meridian_star as m
+          import whole_latitude_cap as old
+          import reference_preserving_latitudes as previous
+          
+          L=5.2
+          TAU=2*np.pi
+          
+          def shape(t,fi,th):
+              fi,th=np.broadcast_arrays(fi,th);fi=fi.ravel();th=th.ravel()
+              a=m.radial_jets(g.inverse(lambda q:g.belt(t,1.04,q),th),t)
+              b=m.radial_jets(g.inverse(lambda q:g.disk(t,0.,q,False),th),t)
+              p=np.tan(fi);u=(p-a[0])/(b[0]-a[0]);v=u-1
+              wgt=u**3*(10-15*u+6*u*u);gap=b[0]-a[0]
+              da,db=gap*a[4],gap*b[4];dda,ddb=gap*gap*a[5],gap*gap*b[5]
+              cap=.65
+              w0=a[3]+cap*np.tanh((da*u+.5*dda*u*u)/cap)
+              w1=b[3]+cap*np.tanh((db*v+.5*ddb*v*v)/cap)
+              w=(1-wgt)*w0+wgt*w1
+              e=max(1-4*t,0.)**4/4.981
+              rho=np.exp(w)/(1+e*np.exp(w))
+              return rho[:,None]*np.column_stack((np.cos(fi)*np.cos(th),np.cos(fi)*np.sin(th),np.sin(fi)))
+          
+          def jets(t,fi,th,h):
+              fun=lambda a,b:shape(t,np.asarray(fi)+a,np.asarray(th)+b)
+              P=fun(0,0)
+              a,b,c,d=fun(h,0),fun(-h,0),fun(2*h,0),fun(-2*h,0)
+              S=(8*(a-b)-c+d)/(12*h);SS=(-c+16*a-30*P+16*b-d)/(12*h*h)
+              a,b,c,d=fun(0,h),fun(0,-h),fun(0,2*h),fun(0,-2*h)
+              T=(8*(a-b)-c+d)/(12*h);TT=(-c+16*a-30*P+16*b-d)/(12*h*h)
+              ST=(fun(h,h)-fun(h,-h)-fun(-h,h)+fun(-h,-h))/(4*h*h)
+              N=np.cross(T,S);area=g.norm(N);N/=area[:,None]
+              E,F,G=g.dot(S,S),g.dot(S,T),g.dot(T,T)
+              ll,mm,nn=g.dot(N,SS),g.dot(N,ST),g.dot(N,TT)
+              H=(G*ll-2*F*mm+E*nn)/(2*area*area)
+              K=(ll*nn-mm*mm)/(area*area)
+              dev=np.sqrt(np.maximum(H*H-K,0))
+              return P,N,np.column_stack((H-dev,H+dev)),area
+          
+          def mouth_coordinate(t,theta):
+              lo=np.floor((theta+np.pi/2)/(np.pi/2))*(np.pi/2)
+              hi=lo+np.pi/2;x=np.clip(theta+np.pi/2,lo,hi)
+              for _ in range(30):
+                  z=g.belt(t,1.04,x)
+                  err=g.lift(z[0],x)-theta
+                  der=g.cross(z[0],z[2])/(z[0,:,:2]**2).sum(axis=1)
+                  lo=np.where(err<0,x,lo);hi=np.where(err>0,x,hi)
+                  prop=x-err/der
+                  x=np.where(abs(err)<3.e-14,x,np.where((prop>=lo)&(prop<=hi),prop,(lo+hi)/2))
+              X=np.mod(x,TAU)*g.HC
+              sector=np.minimum(np.floor(X/6.54).astype(int),3)
+              out=[]
+              for j,xx in zip(sector,X):
+                  k,h,c,s,B,S,u0,*_=g.ref.constants(float(t),int(j))
+                  u=c*(xx-j*6.54-3.27)-s*1.04
+                  out.append(dict(port_q=float(xx/g.HC),sector=int(j),turn_coordinate=float(u),
+                                  transition_position=float((abs(u)-u0)/.0002)))
+              return out
+          
+          def main():
+              g.calibration()
+              nq=65;q=TAU*np.arange(nq)/nq
+              tiny=np.array([.003,.012,.025,.06])
+              y=np.unique(np.r_[np.linspace(0,L,19),tiny,L-tiny])
+              sy=y[None]+np.array([0,1,-1,2,-2])[:,None]*7.e-5
+              records=[]
+              for t in np.linspace(0,1,5):
+                  p,pq,pqq,phi,lower=previous.reference(float(t),sy.ravel(),q,3.e-5)
+                  p=p.reshape(5,len(y),nq,3);pq=pq.reshape(5,len(y),nq,3)
+                  phi=phi.reshape(5,len(y),nq)
+                  P,A,B,C,D=p;S=(8*(A-B)-C+D)/(12*7.e-5)
+                  N=np.cross(pq[0],S);area=g.norm(N);N/=area[...,None]
+                  yy,qq=np.meshgrid(y,q,indexing='ij')
+                  raw=old.raw_jets(float(t),yy,phi[0],h=1.4e-5)
+                  nr=np.cross(raw[2],raw[1]);ar=g.norm(nr);nr/=ar[...,None]
+                  err=g.norm(N-nr);err[[0,-1]]=0.
+                  order=np.argsort(err.ravel())[-6:][::-1]
+                  for ind in order:
+                      iy,iq=np.unravel_index(ind,err.shape)
+                      yy=float(y[iy]);uq=float(phi[0,iy,iq])
+                      ft=m.features(float(t),np.array([yy]),np.array([uq]),L)[0]
+                      theta=float(ft[1]);pp=float(ft[2]+ft[3]*ft[4]);fi=float(np.arctan(pp))
+                      rec=dict(t=float(t),y=yy,grid_q=float(q[iq]),physical_q=uq,world_theta=theta,world_phi=fi,
+                               discrepancy=float(err[iy,iq]),clock_min=lower,
+                               material_area=float(ar[iy,iq]),clock_area=float(area[iy,iq]),
+                               raw_normal=nr[iy,iq].tolist(),clock_normal=N[iy,iq].tolist(),
+                               position=P[iy,iq].tolist(),port=mouth_coordinate(float(t),np.array([theta]))[0])
+                      rec['world_checks']=[]
+                      for h in (8.e-5,2.e-5,5.e-6,1.25e-6):
+                          xp,xn,curv,jac=jets(float(t),np.array([fi]),np.array([theta]),h)
+                          rec['world_checks'].append(dict(h=h,position_error=float(abs(xp[0]-P[iy,iq]).max()),
+                                                         normal=xn[0].tolist(),curvature=curv[0].tolist(),
+                                                         support=float(g.dot(xp,xn)[0]),area=float(jac[0])))
+                      records.append(rec)
+                      print('WORLD_PREFLIGHT',json.dumps(rec,allow_nan=False),flush=True)
+                  Path('world_preflight.json').write_text(json.dumps(records,allow_nan=False)+'\n')
+              print('WORLD_PREFLIGHT_COMPLETE',len(records),flush=True)
+          if __name__=='__main__':main()
+          )ASTRA_PY";
+          return std::system("python3 -m py_compile world_preflight.py && python3 -u world_preflight.py")?1:0;
           }
           ASTRA_LITERAL
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
@@ -1395,10 +1498,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-reference-preserving-caps-99
+          name: spatial-world-angle-preflight-100
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
             ${{ runner.temp }}/*.py
-            ${{ runner.temp }}/corrected_*.json
-            ${{ runner.temp }}/corrected_*.npz
+            ${{ runner.temp }}/world_preflight.json
