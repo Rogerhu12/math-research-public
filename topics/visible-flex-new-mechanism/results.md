@@ -508,3 +508,5 @@
 - [从第二截面开始的整闭宏观路径](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#the-shortened-closed-movie-has-the-required-reach-at-its-own-initial-diameter)。其初截面真焦比有点>.99990196，2277祖盒全清；缩放后全时管、两号材幅>.30169068/.56997977D₀及去标幅>.16771585已证。面积与标记周期仍分别强迫共同度量误差>.01750717和>.03578187。
 
 - [全真形与正材钟联解的两端标记](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#simultaneous-physical-changes-and-positive-material-maps-after-curvature-repair)。终14实步log三Gram峰2.63748→1.30028、独立1.39163，新同钟两号3.75908/4.51915；半相6步独立.36764。
+
+- [实改早晚两窗的全时闭环](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#full-time-tube-for-the-early-and-late-physical-correction) 最后四段焦与跨足全部通过，1025时固定靶峰.32202584。另一个全结点实物的[正仿射整管族与等面积两窗](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md)给出正锥内任同伦共g误>.03471230，及允许收缩方向的有限仿射足约束。
