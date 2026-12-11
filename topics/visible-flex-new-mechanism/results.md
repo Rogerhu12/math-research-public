@@ -474,3 +474,5 @@
 - [同一192步球族的光滑逐材等面积重标保两符号原证，1040站真根窗小于.000067675](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#one-smooth-equiareal-material-correspondence-preserves-both-proved-endpoint-witnesses)
 
 - Four physically different postchanges retain directed marked-energy obstructions; the completely thick coordinate world requires common-tensor error above $0.04590682648$. [Certified pair bounds](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)
+
+- R940 已证明 [全时实物Fourier右逆](results/R940-a-physical-fourier-right-inverse-for-finite-marked-metric-tests-along-the-entire-moving-waist.md) 腰上一标两法率不同，在相邻不交环以完整实图给任意有限组分离同g的测量一个连续右逆，能全时精确付小改量。尺度损失仍待控制。
