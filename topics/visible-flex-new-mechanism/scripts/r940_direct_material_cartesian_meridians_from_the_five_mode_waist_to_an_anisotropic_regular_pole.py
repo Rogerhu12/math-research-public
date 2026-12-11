@@ -594,7 +594,7 @@ def main():
                 last=k+2==len(cfg["mesh"])
                 (X,g),(Y,h)=[make_field(M,k,cfg,last) for M in mats]
                 why=[]
-                prove(cfg,[project(X),project(Y)],1-cfg["mesh"][k+1],last,0,counter,why)
+                prove(cfg,[project(X),project(Y)],1-cfg["mesh"][k],1-cfg["mesh"][k+1],last,0,counter,why)
                 if why and len(examples)<9:examples.append([j,k]+why)
             if sum(v for key,v in counter.items() if key not in ("ok","depth"))>1000:break
             if j in (0,16,128) or (j+1)%256==0:
