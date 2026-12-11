@@ -283,3 +283,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.510.** [The prescribed mark occurs exactly once in an oriented fundamental Heegner orbit](results/R57-510.md). 在 R505 所得 q 处，用有理二扭把 Frobenius 扩为极大序，保留两处水平方向，得到判别式 −q 的 96 级点。全部类群共轭有理约化，其中只有一个的比值是 4/9。
 
 - **R57.511.** [A faithful Fourier support of primitive Heegner logarithms at the ramified prime](results/R57-511.md). 证明每个一阶对数非零，相邻两列之比是覆盖上的 r。指定比值只出现一次，故非零 Fourier 支撑忠实，并给出模 q 原始点。它们在 3 上的特征值的阶无界，但无权迹只有一列。
+
+- **R57.512.** [The cubic trace-zero point is an exact marked Hecke specialization](results/R57-512.md). 在同一有理标记，四个相邻点分成有理点 N₀ 和三次域点 N₁ 的三个共轭。精确证明 3N₁+N₀=4T，T 是第一条共轭直线的差扭转。超奇异处两个水平方向正是 N₀、N₁ 的约化。
