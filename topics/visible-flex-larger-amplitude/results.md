@@ -307,3 +307,5 @@
 - [R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md) extends both complete repaired caps past their physical cuts by a single positive width for the entire movie, realizing the original metric exactly there. The extension retains the marked endpoints and uses the cap's true Cauchy data.
 
 - [R2195](results/R2195-a-continuous-nonlinear-ambient-correction-on-the-fixed-fourth-level-sphere.md) A continuous nonlinear ambient correction keeps full reach above .330796 and the uniform relative metric error below .980 ppm. The measured maximum on 263 times changes from 1.681712395 to 1.635641229 ppb.
+
+- [R2297](results/R2297-full-strength-normal-tubes-for-all-twelve-fifth-level-position-directions.md) All 3,730 remaining curvature roots pass for the full twelve-direction convex hull, proving full-time reach at least .3308 for both actual fifth-level R2265 selections.
