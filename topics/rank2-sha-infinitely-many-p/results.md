@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1907（One Eisenstein norm sum with twelve lifts per pair and a positive proportion in every row）**。在 N(a)+N(b)=qr 上每对方向恰十二个 Eisenstein 整数提升，固定旧权乘 [ab]⊗[ab] 的全和等于原张量的 48 倍。对角表每一行、每一列的正值和负值均各占一致的正比例。[完整证明](results/R1907-one-eisenstein-norm-sum-with-twelve-lifts-per-pair-and-a-positive-proportion-in-every-row.md)。
+
 - **R1906（Global unit roots in every fixed real layer and the two cubic annuli of the original signed determinant）**。若原平凡驯角行列式连续两层均为单位，每个固定实圆分子层的真实相对范数商是指数随层数增长的全局单位幂，其根的绝对对数高度仅为 O(m)。两相反三次 Dwork 环读数以 q^{m−O(1)} 精度来自同一个系数 O(m) 的 Eisenstein 整数，并推出共同有号列关系及 Hankel 行列式估值间隙。[完整证明](results/R1906-global-unit-roots-in-every-fixed-real-layer-and-the-two-cubic-annuli-of-the-original-signed-determinant.md)。
 
 - **R1905（The study-prime tower, prescribed full moments and exact ordinary and signed orders）**。将辅助塔改用研究素数 p 本身，核清 p 整除旧类数时的实际自由商层。真扭群一阶矩在任意前缀正比例取遍 Fp。普通与超奇异两类相容约化幂级数均有 μ=0，给出有限层精确阶数和偶性，任一 λ=0 等价于原 −w 总和非零。[完整证明](results/R1905-the-study-prime-tower-prescribed-full-moments-and-exact-ordinary-and-signed-orders.md)。
