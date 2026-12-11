@@ -52,6 +52,10 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 [全证](results/R57-524.md)。相隔两层的范数核在交核 J=Aⱼ[q] 上各处 Kummer 像相等，比较精度为 φ(qʲ) 次素元。分歧处用未平均的 Heegner 点给出共同原始向量，再由反射对称型排除另一条零线。
 
+## R525 — 原始塔全层 Ш 长度的有界损失上界
+
+[全证](results/R57-525.md)。对每个 Zⱼ 非零的层，范数核通常 Ш 的 q 部长度至多 2(kⱼ+1)。两奇偶的上界最终均与层数无关。任一层 kⱼ≤1 即推出该原曲线的通常 Ш[q∞]=0。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -60,6 +64,6 @@ R510–515：定向 Heegner 轨道恰一次取 4/9，分歧对数的特征支撑
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：在原始圆分格上直接做 Kolyvagin 下降，争取与层数无关的长度上界。
+下一步：合并整段局部比较和有界性，确定稳定的带符号有限障碍及其与旧层导数的联系。
 
-最近读点：5d3417ea15b4c80a7b2b2044e701889105cdd29b
+最近读点：36dd972af4ef28b071c622e6fa81e9c5b18fedb0
