@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: e706dc1bccaa3e0431315a0126facc313a4cafde
+Latest README comparison: 18ff3249161e742adfb9074bfaab8ae3ac88d834
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -57,3 +57,5 @@ Latest README comparison: e706dc1bccaa3e0431315a0126facc313a4cafde
 [R2189](results/R2189-native-hermite-and-harmonic-representations-of-the-fixed-metric-corrections.md) A positive-weight native transfer keeps time degree 25, but order-19 and order-25 angular cutoffs of the physical corrections give 2.77–9.66 ppm even at one-eighth amplitude on the same independent grid.
 
 [R2138](results/R2138-curvature-control-in-the-joint-initial-and-moving-positions.md) On the same 17 phases the best physical redesign brings the independent peak to .009081 ppm and the measured principal curvatures below 3.011. The initial sphere is now fixed for subsequent space-time tests.
+
+[R2135](results/R2135-all-time-bounds-for-the-three-exact-length-corrections.md) The complete three-length correction has log scales bounded by 9.15e-8, and differs from an explicit rational proxy by at most 6.45e-13 in log scale. The uniform Gram estimate is 1.184 ppm.

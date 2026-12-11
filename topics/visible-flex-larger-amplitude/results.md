@@ -159,3 +159,5 @@
 - [R2189](results/R2189-native-hermite-and-harmonic-representations-of-the-fixed-metric-corrections.md) A positive-weight native transfer keeps time degree 25, but order-19 and order-25 angular cutoffs of the physical corrections give 2.77–9.66 ppm even at one-eighth amplitude on the same independent grid.
 
 - [R2138](results/R2138-curvature-control-in-the-joint-initial-and-moving-positions.md) On the same 17 phases the best physical redesign brings the independent peak to .009081 ppm and the measured principal curvatures below 3.011. The initial sphere is now fixed for subsequent space-time tests.
+
+- [R2135](results/R2135-all-time-bounds-for-the-three-exact-length-corrections.md) The complete three-length correction has log scales bounded by 9.15e-8, and differs from an explicit rational proxy by at most 6.45e-13 in log scale. The uniform Gram estimate is 1.184 ppm.
