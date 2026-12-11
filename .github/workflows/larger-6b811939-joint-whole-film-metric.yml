@@ -204,7 +204,7 @@ jobs:
                       ix=add!=0
                       JP+=csr_matrix((add[ix],(rr[ix],cc[ix])),shape=JP.shape)
                       active=np.flatnonzero(pm)
-                      if len(active):accumulate(lift(JP[active],W[ti]),pm[active])
+                      if len(active):accumulate(lift(JP.tocsr()[active],W[ti]),pm[active])
                   fields=np.array(fields)
                   mean=fields.mean(0)
                   eq=(fields-mean).ravel()
