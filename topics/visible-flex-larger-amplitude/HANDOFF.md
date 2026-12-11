@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ea9d8eb2f82ea733f7fc5c37788e255544f3c57c
+Latest README comparison: 584d19e34c8142c7f67362f72781547b3361196c
 
 ### 当前真实闭族与缺口
 
@@ -32,3 +32,5 @@ Latest README comparison: ea9d8eb2f82ea733f7fc5c37788e255544f3c57c
 [R2026](results/R2026-a-rational-phase-grid-for-the-full-space-time-relative-gram-operator.md) 严证共享有理分母的全时谱误差乘性采样界，且以同一格点的初始度量条件数把它延至整片多项式曲面。
 
 [R1953](results/R1953-the-upright-and-terminal-counterturn-windows-share-the-entire-area-form-and-integrated-mean-curvature.md) A certified rectangular degree calculation matches the two terminal invariants to a full-height upright cut. Three true time windows now share the whole area form, integrated mean curvature, and exact metrics on sixteen saddle disks and the meridian network, with the full R1929 motion witnesses.
+
+[R1971](results/R1971-two-full-developments-from-the-inward-raised-folded-shoulder.md) Developed the inward center in both coefficient words, checked both true hard mouths, and measured orientation reversal and full metric failure.
