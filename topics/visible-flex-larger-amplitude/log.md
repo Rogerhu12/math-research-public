@@ -325,3 +325,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1710. A common screw axis propagates from a rotating material ruling through arbitrary seams. A finite network cannot join the distinct circular windows of R1709 or complete the closed motion.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1714. Three nonhelical strips preserve the whole common metric and have opening exit rulings at every phase. The two-variable slope response is dense at the cylinder and arbitrary finite observations are locally controllable near opening inputs.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1718. Inlet jets separate the complete physical height family of the opening strip. A full pointwise span of second forms propagates a ruling indefinitely in any attempted closed two-height extension.
