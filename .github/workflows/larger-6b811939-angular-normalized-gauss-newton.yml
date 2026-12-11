@@ -1,0 +1,233 @@
+name: Continue both complete angular-normalized movies by true Gauss Newton
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-6b811939-angular-normalized-gauss-newton.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        word: [0, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: ${{ matrix.word }}
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      NEW_SOURCE: 138b1f07451ea8297cfe12f3baf0b7785000a20c
+      LAST_READ: 04f2dc6d770e014fda81b093cf12ae66634c81a6
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="a789bb81"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          previous=json.loads(fetch("383eae2316a3fc511cefa2e6932e21c31c4fca9e"))
+          pathlib.Path("full_angular_nullspace.py").write_text(previous["full_angular_nullspace.py"])
+          bos=json.loads(fetch("9855527151b7135a10e5c3fcee406ba74f234c05"))
+          pathlib.Path("boost_and_global_shape.py").write_text(bos["boost_and_global_shape.py"])
+          tensor=json.loads(fetch("848f4ec22feb3db3944ab8fbe21e843a63f01bd8"))
+          pathlib.Path("complete_cartesian.py").write_text(tensor["complete_cartesian.py"])
+          oldbelt=json.loads(fetch("f32f758aca7459c85908931a3f4ffbdcd0baa4f5"))
+          pathlib.Path("balanced_belt_film.py").write_text(oldbelt["balanced_belt_film.py"])
+          mp=json.loads(fetch("5f61c74ec02d3f9748ba30bf969c3f15cd29ed64"))
+          pathlib.Path("tuned_balanced_film.py").write_text(mp["tuned_balanced_film.py"])
+          package=json.loads(fetch(os.environ["NEW_SOURCE"]))
+          for path,code in package.items():
+              assert path in ("material_arc_metric.py","arc_gauss_newton.py")
+              pathlib.Path(path).write_text(code)
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 069dad6f71022e154bc474848ec05d7ccb2aa761
+          git -C source show 069dad6f71022e154bc474848ec05d7ccb2aa761:topics/visible-flex-larger-amplitude/scripts/r1680/coupled_physical.py > two_modes.py
+          test "$(git hash-object two_modes.py)" = "$ORIGINAL_SPHERE_SOURCE"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 496aaaf50df28caa340c9871367bc73118581327
+          git -C source show 496aaaf50df28caa340c9871367bc73118581327:topics/visible-flex-larger-amplitude/scripts/r1720/mixed-polar-and-frozen-derivative-source.json > mixed-source.json
+          test "$(git hash-object mixed-source.json)" = "6cd475e12bc23951172cd9d32ab785ff6544677f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("mixed_cap.py").write_text(json.loads(pathlib.Path("mixed-source.json").read_text())["mixed_cap.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 707534e3495296484862bd91ae10eef76ea2ab89
+          git -C source show 707534e3495296484862bd91ae10eef76ea2ab89:topics/visible-flex-larger-amplitude/scripts/r1724/closed-trace-and-focal-source.json > closed-source.json
+          test "$(git hash-object closed-source.json)" = "60db52b693bb8f29db11461164d7dc706bcb8c5f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("trace_global.py").write_text(json.loads(pathlib.Path("closed-source.json").read_text())["trace_global.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 115ac6f4ef1f20d87b6ede4ca25032aa9f80eeec
+          git -C source show 115ac6f4ef1f20d87b6ede4ca25032aa9f80eeec:topics/visible-flex-larger-amplitude/scripts/r1732/actual-mother-source.json > mother-source.json
+          test "$(git hash-object mother-source.json)" = "7e3518536224cf51690224e802509ef02025b58e"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("actual_mother.py").write_text(json.loads(pathlib.Path("mother-source.json").read_text())["actual_mother.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 46570e7fce19a8c80f1ec67f1c4ec51c3d05772b
+          git -C source show 46570e7fce19a8c80f1ec67f1c4ec51c3d05772b:topics/visible-flex-larger-amplitude/scripts/r1744/relative-annular-transfer-source.json > relative-source.json
+          test "$(git hash-object relative-source.json)" = "2742c32e551599c10e1e027c3692877d224ee06f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("relative_transfer.py").write_text(json.loads(pathlib.Path("relative-source.json").read_text())["relative_transfer.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin da778aab6f922fbb4c4096037f3ad8cecc34f77c
+          git -C source show da778aab6f922fbb4c4096037f3ad8cecc34f77c:topics/visible-flex-larger-amplitude/scripts/r1748/open-angular-physical-source.json > open-source.json
+          test "$(git hash-object open-source.json)" = "c9940f657c538f475c6e6a65d0c7d3a63323b5ec"
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,zipfile
+          pathlib.Path("open_angular.py").write_text(json.loads(pathlib.Path("open-source.json").read_text())["open_angular.py"])
+          table={"0":[16486989372,"b7b0af56b28fb5dba966e4d9e96aaea1943ac910d9557c497be7a7c576932703"],"1":[16486639697,"c6bd27ae1a5fb0640f9c13a17a41eb1e329aee3c2b841ce82962372cee84fe7a"],"2":[16487363211,"4c4d30aa06d8890092377bda6b195534fd0f1da29b3fd91aafeee042f38e5396"],"3":[16488020218,"e51b2e7050c0b61b0f63ac2d6c5139f54d5e5b6f60fa4f54df74f313e94e95e4"]}
+          artifact,digest=table[os.environ["WORD"]]
+          url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(artifact)+"/zip"
+          subprocess.run(["curl","--retry","5","--retry-all-errors","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","original.zip"],check=True)
+          orig=pathlib.Path("original.zip");assert hashlib.sha256(orig.read_bytes()).hexdigest()==digest
+          folder=pathlib.Path("frozen");folder.mkdir()
+          with zipfile.ZipFile(orig) as z:
+              files=z.namelist()
+              assert sorted(files)==["eliminated-center.json","eliminated-center.npz"],files
+              for name in files:(folder/name).write_bytes(z.read(name))
+          print("FROZEN_INPUT",artifact,digest,flush=True)
+          table2={"0":[16488685806,"b6e9131cff925bb249d05300bff7617f7a0d352b374baeae5c2b31ff310901ee"],"1":[16488635855,"64e9566556382c6a31fc2f4fff26a194c675d2c8bfa0f29021bed9909062f399"],"2":[16488660998,"50a5fe6095b4fc9deed93228dfadb7087afb7ef262ca03bedc9f1616e301ffc9"],"3":[16488556437,"faadb3d13736fd2d8768a61b5b2914b7b6d0422dc7f59d57dc76d18bfddb1399"]}
+          item,digest2=table2[os.environ["WORD"]]
+          url2="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+          subprocess.run(["curl","--retry","5","--retry-all-errors","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url2,"--output","previous.zip"],check=True)
+          prev=pathlib.Path("previous.zip");assert hashlib.sha256(prev.read_bytes()).hexdigest()==digest2
+          dst=pathlib.Path("previous");dst.mkdir()
+          with zipfile.ZipFile(prev) as archive:
+              names=archive.namelist()
+              assert sorted(names)==["angular-nullspace.json","angular-nullspace.npz"]
+              for name in names:(dst/name).write_bytes(archive.read(name))
+          print("PREVIOUS_PHYSICAL_INPUT",item,digest2,flush=True)
+          prior={"0":[16489272832,"d21b811f1cae5026c2f2a491ecefaf2ff13da1229babc695ea7ed71462367574"],"1":[16489926278,"5e8a8b1b9d0d297b17e9d1546ee8dead34311a808eec3a4248d8840e482076ab"],"2":[16489386756,"54a930164b41cfce152f8b2fb523aa7f0c0df1107f0d477fa03dfdcbaa7585d4"],"3":[16490295722,"0ef0a4ef58b96b0f8f7c55463eee972f3f8b0d20ca2ee9543e998fd029ecce0f"]}
+          item3,digest3=prior[os.environ["WORD"]]
+          url3="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item3)+"/zip"
+          subprocess.run(["curl","--retry","5","--retry-all-errors","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url3,"--output","boost.zip"],check=True)
+          bb=pathlib.Path("boost.zip");assert hashlib.sha256(bb.read_bytes()).hexdigest()==digest3
+          latest=pathlib.Path("accepted");latest.mkdir()
+          with zipfile.ZipFile(bb) as arc:
+              assert sorted(arc.namelist())==["marked-schur.json","marked-schur.npz"]
+              for name in arc.namelist():(latest/name).write_bytes(arc.read(name))
+          specs=[({"0":[16494419252,"8b3b76d32d6a7ec61493e7ca2bc67f9d3d26d8fa774652c1f4eef6f82aedd383"],"2":[16495375662,"2640bb5725a61de6ec74fa2383a28debf58873c262ec5457257f1ed75a1f9488"]},"refined",["true-metric-objective.json","true-metric-objective.npz"])]
+          for ids,folder,files in specs:
+              item,sha=ids[os.environ["WORD"]]
+              url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+              subprocess.run(["curl","--retry","5","--retry-all-errors","--silent","--show-error","--fail","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output",folder+".zip"],check=True)
+              archive=pathlib.Path(folder+".zip")
+              assert hashlib.sha256(archive.read_bytes()).hexdigest()==sha
+              d=pathlib.Path(folder);d.mkdir()
+              with zipfile.ZipFile(archive) as zz:
+                  assert sorted(zz.namelist())==sorted(files),zz.namelist()
+                  for name in files:(d/name).write_bytes(zz.read(name))
+              print("ORIGINAL_NATIVE_INPUT",folder,item,sha,flush=True)
+          extra={"0":[16496404260,"ff9d8e2dc44e3e7fe52afeea900699a3847a233624e38fb3aa037893754bae70"],"2":[16496762166,"c55796ed3dff24201450b0fbbfb32d303432b14f612d325d284ab93b1ef7a0f5"]}
+          item,sha=extra[os.environ["WORD"]]
+          url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+          subprocess.run(["curl","--retry","5","--retry-all-errors","--silent","--show-error","--fail","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","normalized.zip"],check=True)
+          archive=pathlib.Path("normalized.zip")
+          assert hashlib.sha256(archive.read_bytes()).hexdigest()==sha
+          d=pathlib.Path("normalized");d.mkdir()
+          with zipfile.ZipFile(archive) as zz:
+              assert sorted(zz.namelist())==["material-arc-metric.json","material-arc-metric.npz"],zz.namelist()
+              for name in zz.namelist():(d/name).write_bytes(zz.read(name))
+          print("COMPLETED_ANGULAR_NORMALIZATION_INPUT",item,sha,flush=True)
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 60d46e2005b093aa596630a194b43ee4f7167a85
+          git -C source show 60d46e2005b093aa596630a194b43ee4f7167a85:topics/visible-flex-larger-amplitude/scripts/r1752/direct-world-physical-source.json > world-source.json
+          test "$(git hash-object world-source.json)" = "953dcc442a70d5bc36231bb987a039e7d4ff8f58"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("direct_world.py").write_text(json.loads(pathlib.Path("world-source.json").read_text())["direct_world.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 1db358b898b182c0eb93e718ed4865f8f9a55dd9
+          git -C source show 1db358b898b182c0eb93e718ed4865f8f9a55dd9:topics/visible-flex-larger-amplitude/scripts/r1760/one-closed-position-source.json > physical-source.json
+          test "$(git hash-object physical-source.json)" = "1749040b249b5ccb0d171a65c3ed4d11aeba8c2a"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("closed_position.py").write_text(json.loads(pathlib.Path("physical-source.json").read_text())["closed_position.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin fe9317425b2e7028ff0891c438fb25284b6b876c
+          git -C source show fe9317425b2e7028ff0891c438fb25284b6b876c:topics/visible-flex-larger-amplitude/scripts/r1764/nonrotational-latitude-source.json > latitude-source.json
+          test "$(git hash-object latitude-source.json)" = "6095b621f12527625d128117bb80b89c7750e5ee"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("latitude_movie.py").write_text(json.loads(pathlib.Path("latitude-source.json").read_text())["latitude_movie.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 1eed7f9361e4959e987bb38c091cf01db4b1d4f3
+          git -C source show 1eed7f9361e4959e987bb38c091cf01db4b1d4f3:topics/visible-flex-larger-amplitude/scripts/r1768/physical-profile-and-radial-jets.json > joint-profile.json
+          test "$(git hash-object joint-profile.json)" = "60444edf7bc35267d8f03a03afd3da09d65188cb"
+          python - <<'PY'
+          import json,pathlib
+          for path,code in json.loads(pathlib.Path("joint-profile.json").read_text()).items():
+              assert path in ("physical_latitudes.py","radial_gate.py")
+              pathlib.Path(path).write_text(code)
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin b8d24c05fcf3cd040c1385b15209216c2e7eb573
+          git -C source show b8d24c05fcf3cd040c1385b15209216c2e7eb573:topics/visible-flex-larger-amplitude/scripts/r1772/weighted-tangent-median-source.json > median-source.json
+          test "$(git hash-object median-source.json)" = "7f134a55432eaf54cb3dca5c91c5f25c84d6509b"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
+          PY
+          python -m py_compile arc_gauss_newton.py material_arc_metric.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+      - name: Differentiate the physical angular inverse integral and fit the two remaining Gram rows
+        shell: bash
+        run: python -u arc_gauss_newton.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: angular-normalized-gauss-newton-${{ matrix.word }}
+          path: |
+            arc-gn-*.json
+            arc-gn-*.npz
+            arc_gauss_newton.py
+          retention-days: 30
