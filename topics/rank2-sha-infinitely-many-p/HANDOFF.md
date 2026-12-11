@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：12a2d283e97dcd280e2a7d15b81f2712c90f7656
+最近读过的提交：15185a0d1d661679392c851e39ce06d39f8ff0ce
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,10 +21,6 @@
 
 ## 新增数学结论
 
-### R2083：Small CM derivatives and near-uniform nonvanishing of the original shifted Abel quotient
-
-每个区间 $[x,2x]$ 中除至多 $O(\log\log x)$ 个分裂素数外，原固定微分的指定 Teichmüller 角在所有有限野角色同时非零。用低阶 CM 导数的算术高度找整盘单位角，再以椭圆对数独立性共轭回指定角。除相对密度零外，实际导子 $p$ 轨道在整个 $F^{\rm ab}$ 上给 $\gg p/(\log p(\log\log p)^3)$ 个不同驯方向的模 $\pi$ 独立类。[完整证明](results/R2083-small-cm-derivatives-and-near-uniform-nonvanishing-of-the-original-shifted-abel-quotient.md)。
-
 ### R2084：A growing independent set in the local Kummer group of the original ordinary CM orbit
 
 在全部充分大强分裂普通 p，原 C 微分的 conductor-p CM 真轨在指定有限局部域内模连接 CM 同源具有至少 exp((log 2−o(1))log p/loglog p) 维的显式独立集。同一旧模曲线的 cyclic L 退化映射给出实际正指数单位矩的满列秩矩阵；有限傅里叶反演逐项支付 p 分母。[完整证明](results/R2084-a-growing-independent-set-in-the-local-kummer-group-of-the-original-ordinary-cm-orbit.md)。
@@ -40,3 +36,7 @@
 ### R2087：One fixed marker at eighty-nine and a primitive integer numerator at every depth on a positive-density semigroup
 
 固定真实 89 活标，使指定射线全部光滑指标的原整数非零。用共同 μ₆ 轨及严格范数半壳逐项去重，得原 G_j 的真正十二次根 V_j，准确读 Z_{pʳ}^{b(m)} 无符号或幂损。有限支撑将迫正密度半群所有 n 整除 V_{s₀n} 的小整数，原 G 的实际外分母范数至少 n²⁴/4¹²。 固定 q 的任意相容有理等差类后，真值在标 s₀ 处的 89 部分仍取 89^(e−1) 个值，各有正密度。[完整证明](results/R2087-one-fixed-marker-at-eighty-nine-and-a-primitive-integer-numerator-at-every-depth-on-a-positive-density-semigroup.md)。
+
+### R2088：The original ordinary tangent in the fixed companion Tate line of a global system of quasi-canonical points
+
+保留 Serre–Tate 方向 σρ²ⁿ，原有向 CM 点经单位根稳定后给出真实全局反圆周 Kummer 系统。整局部 Iwasawa 自由秩一且参考为基，故局部商在全 Λ 准确等于原移权 Abel 商；在固定伴随 Tρ 专化，其首除法的局部值严格读原 A_p。所有 p 位的零阶矩阵由固定代数切向量的共轭给出，同时零空间连到真实 strict Selmer 和类群。[完整证明](results/R2088-the-original-ordinary-tangent-in-the-fixed-companion-tate-line-of-a-global-system-of-quasi-canonical-points.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2088（The original ordinary tangent in the fixed companion Tate line of a global system of quasi-canonical points）**。保留 Serre–Tate 方向 σρ²ⁿ，原有向 CM 点经单位根稳定后给出真实全局反圆周 Kummer 系统。整局部 Iwasawa 自由秩一且参考为基，故局部商在全 Λ 准确等于原移权 Abel 商；在固定伴随 Tρ 专化，其首除法的局部值严格读原 A_p。所有 p 位的零阶矩阵由固定代数切向量的共轭给出，同时零空间连到真实 strict Selmer 和类群。[完整证明](results/R2088-the-original-ordinary-tangent-in-the-fixed-companion-tate-line-of-a-global-system-of-quasi-canonical-points.md)。
+
 - **R2087（One fixed marker at eighty-nine and a primitive integer numerator at every depth on a positive-density semigroup）**。固定真实 89 活标，使指定射线全部光滑指标的原整数非零。用共同 μ₆ 轨及严格范数半壳逐项去重，得原 G_j 的真正十二次根 V_j，准确读 Z_{pʳ}^{b(m)} 无符号或幂损。有限支撑将迫正密度半群所有 n 整除 V_{s₀n} 的小整数，原 G 的实际外分母范数至少 n²⁴/4¹²。 固定 q 的任意相容有理等差类后，真值在标 s₀ 处的 89 部分仍取 89^(e−1) 个值，各有正密度。[完整证明](results/R2087-one-fixed-marker-at-eighty-nine-and-a-primitive-integer-numerator-at-every-depth-on-a-positive-density-semigroup.md)。
 
 - **R2086（A fixed rational power series with decaying complex coefficients and the first denominator at each ordinary study prime）**。构造一条固定有理指数级数及其逆，复系数为 O_b(n^{-1+1/(b√3)})；每个充分大的原强分裂研究素 p 进入其分母支撑当且仅当通常 p 主部有限。首失整精确在 p^{2+v_pΛ_p*}、估值为 −1，并标定首位与射线外真实分母成本。[完整证明](results/R2086-a-fixed-rational-power-series-with-decaying-complex-coefficients-and-the-first-denominator-at-each-ordinary-study-prime.md)。
