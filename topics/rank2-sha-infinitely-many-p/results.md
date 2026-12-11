@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2066（The complete order distribution of the starred residue and a single progression criterion）**。在固定三次 Frobenius 及任意预设非空有限 Galois 条件下，对所有其外大素数 $p$ 得星号剩余阶被 $p^j$ 整除的精确独立密度 $p^{-e_p-j} A_{p,\delta}$，正有理因子显式并含所有部分异常处。只有有限多个有限通常主部等价于某一个可逆分裂等差类上星号剩余恒一，亦等价于某一开类上落入一个固定有限生成乘法群的约化。[完整证明](results/R2066-the-complete-order-distribution-of-the-starred-residue-and-a-single-progression-criterion.md)。
+
 - **R2065（Simultaneous Hasse ideals and a nonzero discriminant determinant of the original harmonic rows）**。原整谐多项式在每个普通与惯性素位都满足 (p,T_p) 的全阶理想整除，并有显式 Smith 坐标。取 R=ℓ+4（ℓ 分裂）可限制全部特征零根的重数，构造同一非零 Sylvester 判别式系数，含外分母的归一对数范数介于 R²logR/12−O(R²) 与 R²logR/6+O(R²)。[完整证明](results/R2065-simultaneous-hasse-ideals-and-a-nonzero-discriminant-determinant-of-the-original-harmonic-rows.md)。
 
 - **R2064（A fixed harmonic Jacobi series, two fully divisible rows, and simultaneous prime-power returns of the original tangent）**。在真实固定谐 Jacobi 核取一个同时消去权二原行及其 Serre 导数的双极选点函数，原标记维持不变；行 p 与 2p+1 可不加 Hasse 修正而全部整除 p。全多项式的外分母逐行指数有界，任意权可把所有原生惯素的真实进位、Newton 加深与完整 Fourier–Hecke 列作同时整除。[完整证明](results/R2064-a-fixed-harmonic-jacobi-series-two-fully-divisible-rows-and-simultaneous-prime-power-returns-of-the-original-tangent.md)。

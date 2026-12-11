@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：fc222019cce558419f9f4f057c40beaea58e1afd
+最近读过的提交：4768221dd2853007c3a02836f71859f62817966c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2057：Primitive wild central values at logarithmic depth and separation at every positive power of the study prime
-
-在所有充分大惯 p，奇层 n≥80 log p/loglog p 即三曲线每个真 primitive 中央值皆正且三对 Hellinger 重叠均≪1/√loglogp；n≥p^ε 时原 Heegner 商无需重标也两极分离。真角异常核的秩、支撑及单、双 Fourier 测试均统一控制。[完整证明](results/R2057-primitive-wild-central-values-at-logarithmic-depth-and-separation-at-every-positive-power-of-the-study-prime.md)。
 
 ### R2058：A single cusp coefficient on a fixed elliptic modular curve returning the original supersingular tangent
 
@@ -54,3 +50,7 @@
 ### R2065：Simultaneous Hasse ideals and a nonzero discriminant determinant of the original harmonic rows
 
 原整谐多项式在每个普通与惯性素位都满足 (p,T_p) 的全阶理想整除，并有显式 Smith 坐标。取 R=ℓ+4（ℓ 分裂）可限制全部特征零根的重数，构造同一非零 Sylvester 判别式系数，含外分母的归一对数范数介于 R²logR/12−O(R²) 与 R²logR/6+O(R²)。[完整证明](results/R2065-simultaneous-hasse-ideals-and-a-nonzero-discriminant-determinant-of-the-original-harmonic-rows.md)。
+
+### R2066：The complete order distribution of the starred residue and a single progression criterion
+
+在固定三次 Frobenius 及任意预设非空有限 Galois 条件下，对所有其外大素数 $p$ 得星号剩余阶被 $p^j$ 整除的精确独立密度 $p^{-e_p-j} A_{p,\delta}$，正有理因子显式并含所有部分异常处。只有有限多个有限通常主部等价于某一个可逆分裂等差类上星号剩余恒一，亦等价于某一开类上落入一个固定有限生成乘法群的约化。[完整证明](results/R2066-the-complete-order-distribution-of-the-starred-residue-and-a-single-progression-criterion.md)。
