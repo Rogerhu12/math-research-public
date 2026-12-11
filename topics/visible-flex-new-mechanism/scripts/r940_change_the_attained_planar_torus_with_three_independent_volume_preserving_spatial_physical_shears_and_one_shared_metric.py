@@ -15,32 +15,36 @@ DEN=2**26
 
 
 def program(table,knots,interp,trust,init,weights):
-    nw=3*three.op.DIM;offset=len(knots)*nw;r=[];c=[];v=[];rhs=[]
+    laws=len(weights);nw=3*three.op.DIM;offset=len(knots)*nw;r=[];c=[];v=[];rhs=[]
     def add(t,line,b,slot,center=None):
         nz=np.flatnonzero(line)
         for j,w in interp(t,knots):
             r.extend([len(rhs)]*len(nz));c.extend(j*nw+nz);v.extend(w*line[nz])
         if slot is not None:r.append(len(rhs));c.append(offset+slot);v.append(-1.)
-        if center is not None:r.append(len(rhs));c.append(offset+4+center[0]);v.append(-center[1])
+        if center is not None:r.append(len(rhs));c.append(offset+1+laws+center[0]);v.append(-center[1])
         rhs.append(-float(b))
     for t,gram,law,geom in table:
         for A,b,slot in gram+geom:
             for row,y in zip(A,b):add(t,row,y,slot)
         if law is not None:
             h,J=law
-            for k in range(3):
+            for k in range(laws):
                 for s in (-1.,1.):add(t,s*J[k],s*h[k],1+k,(k,s))
-    n=offset+7;support=[(-init,init)]*nw+[(-trust,trust)]*(offset-nw)
-    opt=linprog(np.r_[np.zeros(offset),1.,weights,np.zeros(3)],
+    n=offset+1+2*laws;support=[(-init,init)]*nw+[(-trust,trust)]*(offset-nw)
+    opt=linprog(np.r_[np.zeros(offset),1.,weights,np.zeros(laws)],
         A_ub=coo_matrix((v,(r,c)),shape=(len(rhs),n)).tocsr(),b_ub=rhs,
-        bounds=support+[(0,None)]*4+[(None,None)]*3,method='highs')
+        bounds=support+[(0,None)]*(1+laws)+[(None,None)]*laws,method='highs')
     info=dict(status=int(opt.status),rows=len(rhs),weights=weights,initial_radius=init,radius=trust,message=opt.message)
     if not opt.success:return None,info
-    info.update(peak=opt.x[offset],intrinsic_ranges=(2*opt.x[offset+1:offset+4]).tolist())
+    info.update(peak=opt.x[offset],intrinsic_ranges=(2*opt.x[offset+1:offset+1+laws]).tolist())
     return np.rint(opt.x[:offset].reshape(len(knots),3,three.op.DIM)*DEN).astype(np.int64),info
 
 
 def solve(d,continuation=None):
+    area_enabled=getattr(three,'INCLUDE_PHYSICAL_AREA',False)
+    def laws_at(X,T,axes,derivative,s):
+        if area_enabled:return three.actual_laws(X,T,axes,derivative,physical_scale=s)
+        return three.actual_laws(X,T,axes,derivative)
     source,archive=(ID,ZIP) if continuation is None else (continuation.ID,continuation.ZIP)
     prev,ico,inherited,oldjets,prior_motion,data,memo,frames,fields,rawclock=physical.reopen(d,source,archive)
     const=d.read(physical.OUT);stopped=d.read(GAIN_REPORT)
@@ -100,19 +104,20 @@ def solve(d,continuation=None):
     for j in sorted(jj):
         t=float(tt[j]);X=d.pos[j];T=d.tang[j];grams,_=three.dual_rows(X,T,axes,15);hh=None;geom=[]
         if t in data2:
-            hx,ht,F,s=data2[t];h,J=three.actual_laws(hx,ht,axes,True);hh=(h,J);geom=three.geometry(F,s,r,axes)
+            hx,ht,F,s=data2[t];h,J=laws_at(hx,ht,axes,True,s);hh=(h,J);geom=three.geometry(F,s,r,axes)
             if t in (min(data2),max(data2),sorted(data2)[len(data2)//2]):
                 probe=.0017*np.cos(np.arange(3*three.op.DIM)*.781).reshape(3,-1);dh=2**-15
                 a=[]
                 for sg in (-1,1):
                     v,z=three.move(hx,ht,axes,sg*dh*probe)
-                    a.append(three.actual_laws(v,z,axes,False))
+                    a.append(laws_at(v,z,axes,False,s))
                 test=(a[1]-a[0])/(2*dh);diff=np.max(abs(test-J@probe.ravel()))
                 if diff>5e-7:raise ArithmeticError(('period or unmarked affinity derivative',t,diff))
                 S['checks'].append([t,float(diff)]);save()
         table.append((t,grams,hh,geom))
     proposals=[]
-    for trust,init,w in ((.003,.00015,[.09,.09,.6]),(.007,.0004,[.2,.12,1.]),(.012,.0008,[.25,.2,1.8])):
+    for trust,init,w in ((.003,.00015,[.09,.09,.6,.13]),(.007,.0004,[.2,.12,1.,.27]),(.012,.0008,[.25,.2,1.8,.5])):
+        if not area_enabled:w=w[:3]
         field,rec=program(table,kn,d.parent.interpolate,trust,init,w);S['programs'].append(rec)
         if field is not None:proposals.append((len(S['programs'])-1,field))
         if proposals:np.savez_compressed(d.output/'computed_three_axis_spatial_world_fields.npz',programs=[j for j,_ in proposals],fields=np.stack([x for _,x in proposals]),knots=kn,denominator=DEN)
@@ -157,7 +162,7 @@ def solve(d,continuation=None):
     for k in sorted(live,key=lambda i:max(scores[i]),reverse=True):
         hh=[]
         for t,(X,T,F,s) in data2.items():
-            x,U=three.move(X,T,axes,ico(t,cf[k],kn));hh.append(three.actual_laws(x,U,axes,False))
+            x,U=three.move(X,T,axes,ico(t,cf[k],kn));hh.append(laws_at(x,U,axes,False,s))
         R=np.ptp(hh,axis=0).tolist()
         if not k:S['baseline_intrinsic_ranges']=R;continue
         S['trials'][keys[k]]['intrinsic_ranges']=R
