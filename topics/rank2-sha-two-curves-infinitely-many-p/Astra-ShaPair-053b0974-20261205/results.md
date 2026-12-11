@@ -113,3 +113,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.653.** [Exact separation of the two genuine logarithmic moments on every ordinary unit ball](results/R57-653.md). 除至X的O(√X)个分裂素数外，所有深度k、每个单位球上，两行对数矩除以各自质量后的差赋值恰为k−1。首阶差由同一固定非零有理椭圆函数给出。若两行原导数均为零，去掉任一四次单位根球轨道后，两行质量与对数矩组成的矩阵均满秩。
 
 - **R57.654.** [Uniform nonconcentration of the actual ordinary logarithmic moments](results/R57-654.md). 对所有大分裂q，分别对每行，除O(q^(4/5))个标签外，原导数的各模q单位球贡献均为单位。两行贡献各除以球质量后，任意非零标量组合和任意D次有理函数只在O(q^(4/5)(D+1)^(1/5))个标签相合。
+
+- **R57.655.** [One transcendental translation for all ordinary unit-ball jets and the first new residue extension](results/R57-655.md). 任意单位球及代数组合的对数矩，在首个非零项之后每项都在Q_q上超越，全部由同一个超越平移生成。达到单位根的首个幂同余深度后，各球归一对数矩的新数位在原Frobenius域上恰有q次。完整单位群的总质量为零，一阶平移完全消去，留下Q_q值。
