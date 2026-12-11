@@ -5,6 +5,7 @@ import json
 import numpy as np
 from flint import arb
 import endpoint_conformal_proof as ep
+from signed_directed_quaternion_support import quadratic
 import joint_symplectic_world_on_the_180_coordinate_torus as sw
 
 def aq(x):
@@ -100,7 +101,7 @@ class Ends:
         marks=[]
         for v,sgn in zip(self.orig['signed'],(1,-1)):
             i=[self.labels.index(j) for j in v['labels']]
-            A,B,T=ep.quadratic(self.z[0][i].tolist(),final[i].tolist(),dict(sign=sgn,weights=v['weights'],labels=list(range(len(i)))))
+            A,B,T=quadratic(self.z[0][i].tolist(),final[i].tolist(),dict(sign=sgn,weights=v['weights'],labels=list(range(len(i)))))
             dis=A+B-2*T;marks.append((dis.sqrt()/self.D).lower() if dis>0 else arb(0))
         c,d=self.chord;v=self.terminalU;bb=b@b
         highs=[(1-2*(x@b)+bb*(x@x)+2*v*(norm(b)+bb*norm(x))+bb*v*v).upper() for x in (c,d)]
