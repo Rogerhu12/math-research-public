@@ -40,7 +40,7 @@ def oval_points(cfg,t,p):
     return np.column_stack([z,np.zeros(len(p))])
 
 
-def fixed_angles(cfg,t,p,w):
+def waist_angles(cfg,t,p,w):
     c=dict(cfg,arclength_modes=drift(cfg,t,w))
     C=C0(cfg)
     a,rho,rp,rpp=waist(c,t,p)
@@ -52,90 +52,33 @@ def fixed_angles(cfg,t,p,w):
 
 def drift(cfg,t,w):
     n=len(cfg["arclength_modes"])
-    base=np.array(cfg["arclength_modes"])+w[:n]
-    if len(w)==n:return base
-    if len(w)==2*n-1:
-        base[1:]+=t*w[n:]
-        return base
-    assert len(w)==3*n-2
-    # Leave the first arclength harmonic affine with fixed positive
-    # slope. Release the other harmonics independently at 1/2 and 1.
-    base[1:]+=t*w[n:2*n-1]+(4*t*(1-t))*w[2*n-1:]
-    return base
+    start=np.array(cfg["arclength_modes"])+w[:n]
+    if len(w)==n:return start
+    # Physical and material longitudes now agree. The opposite
+    # endpoint has been rotated back in space. Its signed body
+    # coefficients carry the exact quarter-period Fourier factors.
+    end=(start+np.r_[cfg["first_motion"],w[n:2*n-1]])*((-1.)**np.arange(1,n+1))
+    mid=w[2*n-1:]
+    out=(1-t)*start+t*end+(4*t*(1-t))*mid
+    out[0]-=t*cfg["first_motion"]
+    return out
 
-def sizes(cfg):
-    s=2*cfg["waist_degree"]+3
-    m=2*(len(cfg["arclength_modes"])-1)
-    p=3+3*(len(cfg["knots"])-2)*(cfg["modes"]+1+cfg["odd_terms"])
-    return s,m,p
-
-def constants(cfg,t,w):
-    s,m,p=sizes(cfg);r=m//2
-    c=np.array(cfg["arclength_modes"])+np.r_[w[0],w[s-1:s-1+r]]
-    d=np.r_[c[0]*0.,(4*t*(1-t))*w[s-1+r:]]
-    return c,d
-
-def extended_turn(cfg,t,phi,w):
-    b,d=constants(cfg,t,w)
-    b[0]+=t*cfg["first_motion"]
-    f=2*np.arange(1,len(b)+1)
-    U=phi[:,None]*f
-    S=np.sin(U);B=np.cos(U)
-    g=1+B@b+S@d
-    alpha=phi+S@(b/f)-B@(d/f)
-    gp=-S@(f*b)+B@(f*d)
-    gpp=-B@(f*f*b)-S@(f*f*d)
-    rho=C0(cfg)/g
-    return alpha,rho,-rho*gp/g,rho*(2*(gp/g)**2-gpp/g)
-
-def primitive(cfg,t,phi,w):
-    # Recover the center-corrected point exactly by half-turn
-    # antisymmetry even after both physical mirrors disappear.
-    if t==0 or t==1:
-        b=constants(cfg,t,w)[0]
-        return oval_points(dict(cfg,arclength_modes=b),t,phi)[:,:2].T
-    C=C0(cfg)
-    q,z=np.polynomial.legendre.leggauss(78)
-    # Two panels of equal length.
-    arg=phi[:,None]+np.pi/4*np.r_[q+1,q+3]
-    f=extended_turn(cfg,t,arg.ravel(),w)[0].reshape(arg.shape)
-    return (C*np.pi/8)*np.stack([np.sin(f)@np.r_[z,z],-np.cos(f)@np.r_[z,z]])
-
-def waist_angles(cfg,t,p,w):
-    n=len(cfg["arclength_modes"])
-    if len(w)==n:return fixed_angles(cfg,t,p,w)
-    C=C0(cfg)
-    a,rho,rp,rpp=extended_turn(cfg,t,p,w)
-    if not np.iscomplexobj(w) and np.min(C/rho)<.032:raise ValueError("turn")
-    N=np.array([np.cos(a),np.sin(a)]);T=np.array([-np.sin(a),np.cos(a)])
-    O=[primitive(cfg,t,p,w),C*T,-C*C*N/rho]
-    jet=[rho*N,rp*N+C*T,(rpp-C*C/rho)*N+C*rp/rho*T]
-    # The negative waist Gaussian curvature is an arbitrary
-    # negative trigonometric exponential in MATERIAL longitude.
-    c=w[1:sizes(cfg)[0]-1]
-    m=cfg["waist_degree"]
-    f=2*np.arange(1,m+1)
-    U=np.outer(p-t*np.pi/2,f)
-    def B(j):
-        return c[0]*(j==0)+np.cos(U+j*np.pi/2)@(f**j*c[1:m+1])+np.sin(U+j*np.pi/2)@(f**j*c[m+1:])
-    b=B(0);s=B(1);q=B(2)
-    if not np.iscomplexobj(w) and np.max(abs(b))>6.:raise ValueError("curvature range")
-    fields=np.exp(b)*np.stack([jet[0],jet[1]+s*jet[0],jet[2]+2*s*jet[1]+(q+s*s)*jet[0]])
-    return np.stack([O,fields])
-
-def penalty(cfg,t,w):
-    s,m,p=sizes(cfg)
-    w0=w[:s-1+m];w1=np.r_[w[:s-1],w[s-1+m:]]
-    phi=np.arange(196)*np.pi/196
-    turns=np.concatenate([C0(cfg)/extended_turn(cfg,a,phi,v)[1] for a,v in [(0.,w0),(t,w1)]])
+def measured(cfg,w,info=False):
+    phi=np.linspace(0,np.pi/2,201)
+    def c(t):return dict(cfg,arclength_modes=drift(cfg,t,w))
+    clocks=np.linspace(0,1,17)
+    turns=np.concatenate([C0(cfg)/waist(c(t),t,phi)[1] for t in clocks])
+    P=oval_points(c(0.),0.,np.array([0.]))[0,0]
+    Q=oval_points(c(1.),1.,np.array([0.]))[0,0]
     high=turns*cfg["R"]/C0(cfg)
+    if info:
+        return dict(p=float(P),q=float(Q),gap=float(P-Q),min_turn=float(turns.min()),
+            max_focus=float(high.max()),maxima=high.reshape(len(clocks),-1).max(axis=1).tolist(),
+            amplitudes=[drift(cfg,t,w).tolist() for t in (0.,.5,1.)])
     def hinge(z,h):return .5*(z+np.sqrt(z*z+(.13*h)**2))
-    val=np.r_[cfg["turn_weight"]*hinge(.115-turns,.003),cfg["turn_weight"]*hinge(high-.973,.002)]
-    if t==1.:
-        P=primitive(cfg,0.,np.array([0.]),w0)[0,0]
-        Q=primitive(cfg,1.,np.array([np.pi/2]),w1)[1,0]
-        val=np.r_[val,cfg["gap_weight"]*hinge(cfg["gap"]-P+Q,.00023)]
-    return val
+    return np.r_[cfg["gap_weight"]*hinge(cfg["gap"]-P+Q,.0002),
+        cfg["turn_weight"]*hinge(.128-turns,.003),
+        cfg["turn_weight"]*hinge(high-.978,.0018)]
 
 def jacobian(fun,w):
     return np.stack([fun(w+1.e-22j*z).imag*1.e22 for z in np.eye(len(w))],axis=-1)
@@ -234,7 +177,7 @@ class Surface:
         rr=cfg["odd_terms"]
         self.d+=spl.c.shape[1]*rr
         self.p=3*self.d+3
-        self.phase=phi-t*np.pi/2
+        self.phase=phi
         self.k=self.q.k+3*self.q.metric_cols
         G=spline(cfg,"tensor_knots",3,3)(v)
         A0=np.outer(self.phase,2*np.arange(1,cfg["tensor_terms"]+1))
@@ -357,24 +300,16 @@ class EndShapes:
     def __init__(self,cfg,y,phi,terms):
         self.cfg=cfg
         self.terms=terms
-        s,m,p=sizes(cfg)
-        self.k=s+m
-        self.p=p
-        self.size=s+2*(m+p)
+        self.k=3*len(cfg["arclength_modes"])
+        self.p=self.terms[0].p
+        self.size=self.k+2*self.p
         self.N=self.terms[0].nodes
         I=sp.eye(self.size,format="csr")
-        self.map=[]
-        for i in range(2):
-            b=s+i*(m+p)
-            self.map.append(I[np.r_[0:s-1,b:b+m,s-1,b+m:b+m+p]])
-        self.prof=np.r_[0:s-1,s:s+m,s+m+p:s+2*m+p]
+        self.map=[I[np.r_[0:self.k,self.k+i*self.p:self.k+(i+1)*self.p]] for i in range(2)]
     def evaluate(self,x,jac=False,info=False):
         cfg=self.cfg;cut=self.k-1
-        w=x[self.prof];t=self.terms[-1].t
-        X=[]
-        for T,o in zip(self.map,self.terms):
-            q=T@x
-            X.append(o.direct(q[cut:],q[:cut],jac))
+        w=x[:cut]
+        X=[o.direct((T@x)[cut:],w,jac) for T,o in zip(self.map,self.terms)]
         H=[gram(z) for z in X]
         M=metric_rows(*H,cfg)
         v0,v1,v2,h,q=mean_eigenvalues(*H)
@@ -391,7 +326,7 @@ class EndShapes:
                 focal=prop("focus"),cylinder=prop("cylindrical"),radius=rows[0]["radius"],
                 minimum_z=min(r["min_z"] for r in rows),area=min(r["area"] for r in rows))
         extra=[g.local(z,unit,unit,zero)[5:] for g,z in zip(self.terms,X)]
-        val=penalty(cfg,t,w)
+        val=measured(cfg,w)
         cost=float(np.sum(M**2)+sum(np.sum(e**2) for e in extra)+val@val)
         if not jac:return cost,peak
         gradient=np.zeros_like(x);Hess=np.zeros((len(x),len(x)))
@@ -434,10 +369,57 @@ class EndShapes:
                     ds[:,j,col]=o.local(trial,unit,unit,zero)[5:].imag/damp
                     trial[j,col]=X[i][j,col]
             for D,f in zip(ds,extra[i]):contract(o.columns(D)@self.map[i],f)
-        B=jacobian(lambda v:penalty(cfg,t,v),w)
-        gradient[self.prof]+=B.T@val
-        Hess[np.ix_(self.prof,self.prof)]+=B.T@B
+        B=jacobian(lambda v:measured(cfg,v),w)
+        gradient[:cut]+=B.T@val
+        Hess[:cut,:cut]+=B.T@B
         return cost,peak,gradient,Hess
+
+def solve(o,x):
+    cfg=o.cfg;mu=cfg["mu"];start=time.monotonic()
+    for j in range(cfg["steps"]):
+        c,w,g,H=o.evaluate(x,True)
+        diag=np.maximum(np.diag(H),o.N*1.e-6)
+        scaling=np.sqrt(diag)
+        matrix=(H/scaling[:,None])/scaling[None,:]
+        matrix=np.tril(matrix)+np.tril(matrix,-1).T
+        rhs=-g/scaling
+        ix=np.diag_indices_from(matrix)
+        if j==0:
+            v=np.random.default_rng(8).normal(size=len(x));v/=np.linalg.norm(v);h=1.e-6
+            fd=(o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h)
+            log("CUBIC_START",cost=c,peak=w,fd=fd,computed=float(2*g@v),n=o.N,d=len(x))
+        ok=False
+        for trial in range(14):
+            damped=matrix.copy();damped[ix]+=mu
+            try:
+                z=cho_solve(cho_factor(damped,lower=True,check_finite=False),rhs,check_finite=False)
+            except np.linalg.LinAlgError:
+                log("NORMAL_DAMPING",iteration=j,trial=trial,mu=float(mu))
+                mu=max(8*mu,1.e-8)
+                continue
+            d=z/scaling
+            pred=d@(mu*diag*d-g)
+            for i in range(12):
+                step=.5**i
+                try:cost,peak=o.evaluate(x+step*d)
+                except (ValueError,FloatingPointError,np.linalg.LinAlgError):continue
+                if np.isfinite(cost) and cost<c:
+                    linear=-g@d
+                    predicted=step*(2*linear+step*(pred-2*linear))
+                    rel=(c-cost)/max(predicted,1.e-20)
+                    mu=np.clip(mu*(.54 if step==1. and rel>.7 else .88 if step>=.5 and rel>.46 else 1.54 if step>=.25 else 2.7),1.e-9,1.e8)
+                    x=x+step*d;ok=True
+                    if hasattr(o,"checkpoint"):o.checkpoint(x,j+1,float(cost),float(mu))
+                    break
+            if ok:break
+            mu*=8
+        if not ok:
+            log("NORMAL_STATIONARY",iteration=j,cost=float(c),peak=float(w),mu=float(mu))
+            break
+        if j%5==0 or j==cfg["steps"]-1:
+            log("CUBIC_STEP",j=j,cost=cost,peak=peak,mu=float(mu),seconds=time.monotonic()-start)
+    return x
+
 
 def marks(cfg,off):
     v=np.array(cfg["knots"])
@@ -534,135 +516,85 @@ def time_price(H,times,y,phi,cfg):
         full=maximum,upper=float(max(sup,maximum["lower"]+cfg["tolerance"])),priced=count,
         size=int(len(pair)),end=float(pairbound(H[0],H[-1]).max()))
 
-class Independent:
+def prepare(cfg,o,data):
+    if "end_pair" in data:
+        x=data["X"];n=len(cfg["arclength_modes"])
+        old=2*n
+        coeff=x[old:].reshape(2,o.p).copy()
+        # In the second disk replace Y(phi+pi/2) by R(-pi/2)Y.
+        # Swap the two positive principal values to keep beta small.
+        if x[old-1]>0:
+            coeff[1,1]=np.log(x[old-1])-coeff[1,1]
+        else:coeff[1,2]-=np.pi/2
+        B=coeff[1,3:].reshape(3,-1)
+        m=len(cfg["knots"])-2;nf=cfg["modes"]+1;ng=cfg["odd_terms"]
+        C=B[[1,0,2]].copy()
+        C[:,:m*nf].reshape(3,m,nf)[:]*=(-1.)**np.arange(nf)
+        C[:,m*nf:].reshape(3,m,ng)[:]*=(-1.)**np.arange(1,ng+1)
+        B[:]=C
+        A=np.asarray(cfg["time_controls"])[:,None]
+        U=coeff[0]*(1-A)+coeff[1]*A
+        return np.r_[x[:old-1],np.zeros(n),x[old-1],U.ravel()]
+
+    # Reuse the actual motion, without any of the old static coefficients.
+    x=data["X"];q=o.links[0].terms[0].q
+    offset=q.k+3*q.metric_cols
+    w=x[q.k1:q.k]
+    old=data["time_controls"]
+    T=x[offset:].reshape(len(old),o.p).copy()
+    T[:,1]+=.5*np.log(cfg["pole_curvature"])
+    S=CubicSpline(old,T,axis=0)
+    B=S(cfg["time_controls"])
+    test=np.arange(61)/60
+    if np.max(abs(CubicSpline(cfg["time_controls"],B,axis=0)(test)-S(test)))>1.e-9:
+        raise ValueError("time inclusion")
+    return np.r_[w,cfg["pole_curvature"],B.ravel()]
+
+class Star:
     def __init__(self,cfg,y,phi):
-        self.cfg=cfg;self.clocks=cfg["time_controls"]
-        self.b,self.m,self.p=sizes(cfg)
-        self.n=self.m+self.p;self.shared=self.b+self.n
-        self.size=self.b+len(self.clocks)*self.n
-        ref=Surface(cfg,y,phi,0.)
-        self.maps=[];self.links=[]
+        self.cfg=cfg
+        self.links=[];self.maps=[]
+        base=cfg["center"]
+        cache={}
+        tc=cfg["time_controls"]
+        P=CubicSpline(tc,np.eye(len(tc)),axis=0)
         self.N=0
-        for i,t in enumerate(self.clocks[1:],1):
-            link=EndShapes(cfg,y,phi,[ref,Surface(cfg,y,phi+t*np.pi/2,t)])
-            self.links.append(link)
-            self.N+=link.N
-            a=self.b+i*self.n
-            self.maps.append(np.r_[0:self.shared,a:a+self.n])
+        for a,b in [[base,t] for t in cfg["times"] if t!=base]+cfg["links"]:
+            for t in [a,b]:
+                if t not in cache:cache[t]=Surface(cfg,y,phi,t)
+            obj=EndShapes(cfg,y,phi,[cache[a],cache[b]])
+            self.links.append(obj)
+            self.p=obj.p;self.k=obj.k
+            self.N+=obj.N
+            R=sp.kron(sp.csr_matrix(P([a,b])),sp.eye(self.p),format="csr")
+            self.maps.append(sp.block_diag([sp.eye(self.k),R],format="csr"))
+        self.size=self.k+len(tc)*self.p
     def evaluate(self,x,jac=False):
         cost=0.;peak=0.
-        if jac:
-            g=np.zeros_like(x);a=self.shared
-            H=np.zeros((a,a));cols=[];diag=np.zeros_like(x)
-        for link,ind in zip(self.links,self.maps):
-            z=link.evaluate(x[ind],jac)
+        if jac:g=np.zeros_like(x);H=np.zeros((len(x),len(x)))
+        for link,T in zip(self.links,self.maps):
+            z=link.evaluate(T@x,jac)
             cost+=z[0];peak=max(peak,z[1])
             if jac:
-                g[ind]+=z[2]
-                H+=z[3][:a,:a]
-                C=z[3][a:,a:].copy()
-                cols.append((z[3][:a,a:].copy(),C))
-                diag[ind[a:]]=np.diag(C)
+                g+=T.T@z[2]
+                H+=T.T@(T.T@z[3]).T
                 del z
-        if not jac:return cost,peak
-        diag[:a]=np.diag(H)
-        return cost,peak,g,(H,cols,np.maximum(diag,self.N*1.e-8))
-    def step(self,state,g,mu):
-        H,cols,diag=state
-        a=self.shared
-        damping=mu*diag
-        A=H.copy();A[np.diag_indices_from(A)]+=damping[:a]
-        r=g[:a].copy();solves=[]
-        for ind,(B,C) in zip(self.maps,cols):
-            ij=ind[a:]
-            D=C.copy(order="F");D[np.diag_indices_from(D)]+=damping[ij]
-            L=cho_factor(D,lower=True,check_finite=False,overwrite_a=True)
-            P=cho_solve(L,B.T,check_finite=False)
-            A-=B@P
-            r-=P.T@g[ij]
-            solves.append(L)
-        z=np.zeros_like(g)
-        z[:a]=cho_solve(cho_factor(.5*(A+A.T),lower=True,check_finite=False),-r,check_finite=False)
-        for ind,(B,C),L in zip(self.maps,cols,solves):
-            ij=ind[a:]
-            z[ij]=cho_solve(L,-g[ij]-B.T@z[:a],check_finite=False)
-        # Check the joint equations in the original variables.
-        residual=g+damping*z
-        residual[:a]+=H@z[:a]
-        for ind,(B,C) in zip(self.maps,cols):
-            ij=ind[a:]
-            residual[:a]+=B@z[ij]
-            residual[ij]+=B.T@z[:a]+C@z[ij]
-        err=np.max(abs(residual))/max(1.,np.max(abs(g)))
-        if err>1.e-5:raise np.linalg.LinAlgError("Schur residual")
-        return z,float(err)
-
-def arrow_run(o,x,checkpoint):
-    cfg=o.cfg;mu=cfg["mu"];start=time.monotonic()
-    for j in range(cfg["steps"]):
-        c,w,g,state=o.evaluate(x,True)
-        if j==0:
-            v=np.random.default_rng(84).normal(size=len(x));v/=np.linalg.norm(v)
-            test=[]
-            for h in [2.e-7,2.e-8,2.e-9]:
-                d=(o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h)
-                test.append(float(abs(d-2*g@v)/max(1.,abs(2*g@v))))
-            log("ARROW_START",price=c,peak=w,dimension=len(x),sites=o.N,errors=test)
-            if min(test)>5.e-5:raise ValueError("arrow differential")
-        ok=False
-        for trial in range(10):
-            try:d,eq=o.step(state,g,mu)
-            except np.linalg.LinAlgError:
-                mu*=8.
-                continue
-            first=-g@d
-            quad=first-mu*(state[2]@(d*d))
-            for i in range(10):
-                step=.5**i
-                try:val,peak=o.evaluate(x+step*d)
-                except (ValueError,FloatingPointError,np.linalg.LinAlgError):continue
-                gain=(c-val)/max(2*first*step-quad*step**2,1.e-30)
-                if np.isfinite(gain) and gain>.04:
-                    x=x+step*d
-                    mu=np.clip(mu*(.38 if step==1 and gain>.72 else .69 if step>=.5 and gain>.39 else 1.32 if step>=.25 else 2.7),1.e-11,1.)
-                    checkpoint(x,j+1)
-                    log("ARROW_STEP",iteration=j,cost=val,peak=peak,eq=eq,mu=float(mu),gain=float(gain),
-                        step=step,seconds=time.monotonic()-start)
-                    ok=True
-                    break
-            if ok:break
-            mu*=8
-        del state
-        if not ok:break
-    return x
-
-def restore(cfg,data,tc):
-    s,m,p=sizes(cfg);n=m//2+1
-    x=data["X"];old=data["time_controls"]
-    if "independent" in data:
-        return np.r_[x[:s],CubicSpline(old,x[s:].reshape(len(old),-1),axis=0)(tc).ravel()]
-    begin=3*n-2
-    w=x[:begin];K=x[begin]
-    F=CubicSpline(old,x[begin+1:].reshape(len(old),p),axis=0)
-    states=[]
-    for t in tc:
-        co=drift(cfg,t,w)-np.asarray(cfg["arclength_modes"])
-        states.append(np.r_[co[1:],np.zeros(n-1),F(t)])
-    return np.r_[w[0],np.zeros(s-2),K,np.concatenate(states)]
+        if jac:return cost,peak,g,H
+        return cost,peak
 
 def audit_star(cfg,x,grid):
     y=np.unique(np.r_[marks(cfg,grid["off"]),.000031,.99995])
     phi=np.unique(np.r_[0.,np.pi/2,(np.arange(grid["angles"])+grid["shift"])*np.pi/grid["angles"]])
     times=np.linspace(0.,1.,grid["clocks"])
-    s,m,p=sizes(cfg);K=x[s-1]
-    U=CubicSpline(cfg["time_controls"],x[s:].reshape(len(cfg["time_controls"]),-1),axis=0)
+    k=3*len(cfg["arclength_modes"])
+    w=x[:k-1];K=x[k-1]
+    U=CubicSpline(cfg["time_controls"],x[k:].reshape(len(cfg["time_controls"]),-1),axis=0)
     H=[];geo=[]
     for t in times:
         blocks=[]
         for v in np.array_split(y,4):
-            o=Surface(cfg,v,phi+t*np.pi/2,t)
-            row=U(t);w=np.r_[x[:s-1],row[:m]]
-            X=o.direct(np.r_[K,row[m:]],w,False)
+            o=Surface(cfg,v,phi,t)
+            X=o.direct(np.r_[K,U(t)],w,False)
             blocks.append(gram(X).T)
             unit=np.ones(o.nodes)
             g=o.local(X,unit,unit,np.zeros((3,o.nodes)),True)
@@ -685,34 +617,41 @@ def audit_star(cfg,x,grid):
     log("CLOCK_PRICE",**time_price(H,times,y,phi,cfg))
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    src=Path(cfg["sources"][0]["input"])
-    assert hashlib.sha256(src.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
-    data=np.load(src,allow_pickle=False)
-    s,m,p=sizes(cfg)
+    x=None
     for j,stage in enumerate(cfg["schedule"]):
-        cfg.update(stage);tc=cfg["time_controls"]
-        x=restore(cfg,data,tc)
+        cfg.update(stage)
         phi=np.unique(np.r_[0.,np.pi/2,(np.arange(cfg["angles"])+cfg["shift"])*np.pi/cfg["angles"],cfg["xs"]])
         y=np.unique(np.r_[marks(cfg,cfg["off"]),cfg["ys"]])
-        o=Independent(cfg,y,phi)
-        if not j:audit_star(cfg,x,cfg["checks"][0])
-        def save(z,v):
-            path=out/v
-            tmp=out/"tmp"
-            with tmp.open("wb") as h:np.savez_compressed(h,X=z,independent=True,stage=j,time_controls=tc)
-            tmp.replace(path);return hashlib.sha256(path.read_bytes()).hexdigest()
-        def checkpoint(z,it):
-            log("ARROW_LIVE",it=it,stage=j,sha=save(z,"clocks-live.npz"))
-        x=arrow_run(o,x,checkpoint)
+        o=Star(cfg,y,phi)
+        nw=o.k-1
+        if x is None:
+            p=Path(cfg["sources"][0]["input"])
+            assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
+            with np.load(p,allow_pickle=False) as data:
+                if "star" in data:x=data["X"]
+                else:x=prepare(cfg,o,data)
+            assert len(x)==o.size
+            audit_star(cfg,x,cfg["checks"][0])
+        def save(z,name):
+            temp=out/"saving.tmp"
+            with temp.open("wb") as h:np.savez_compressed(h,X=z,star=True,signed_waist=True,stage=j,time_controls=cfg["time_controls"])
+            dest=out/(name+".npz");temp.replace(dest)
+            return hashlib.sha256(dest.read_bytes()).hexdigest()
+        def checkpoint(z,iteration,cost,mu):
+            log("STAR_STEP",stage=j,iteration=iteration,cost=cost,mu=mu,sha=save(z,"star-live"))
+        o.checkpoint=checkpoint
+        cost,peak,gradient,B=o.evaluate(x,True)
+        del B
+        v=np.random.default_rng(52).normal(size=len(x));v/=np.linalg.norm(v)
+        s=2*v@gradient
+        diffs=[]
+        for h in [3.e-7,3.e-8,3.e-9]:
+            approx=(o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h)
+            diffs.append(float(abs(approx-s)/max(abs(s),1.)))
+        log("STAR_SLOPE",errors=diffs,variables=len(x),sites=o.N,cost=cost,peak=peak)
+        if min(diffs)>5.e-5:raise ValueError("joint physical response")
+        x=solve(o,x)
         del o
-        vname="clocks-"+str(j)+".npz"
-        sha=save(x,vname)
-        data=np.load(out/vname,allow_pickle=False)
-        def position(i):
-            z=x[s+i*(m+p):s+(i+1)*(m+p)]
-            return primitive(cfg,tc[i],np.array([tc[i]*np.pi/2]),np.r_[x[:s-1],z[:m]])[int(tc[i]),0]
-        log("ARROW_FINAL",stage=j,sha=sha,K=float(x[s-1]),curvature=x[1:s-1].tolist(),
-            gap=float(position(0)-position(len(tc)-1)),clocks=len(tc))
-        audit_star(cfg,x,dict(cfg["checks"][0],clocks=len(tc)))
-        audit_star(cfg,x,cfg["checks"][1])
+        log("STAR_ACTUAL",stage=j,K=float(x[nw]),waist=measured(cfg,x[:nw],True),sha=save(x,f"star-{j}"))
+        for v in cfg["checks"][:j+1]:audit_star(cfg,x,v)
 if __name__=="__main__":main()
