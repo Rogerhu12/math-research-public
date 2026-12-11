@@ -306,3 +306,5 @@ R520 和后续光滑化给同一固定度量下的非平凡周期族；Hu 的 Th
 [全部极圈周长及任意有限组整圈第一形式精确](results/R634-exact-circumference-at-every-polar-latitude-and-complete-metric-interpolation.md)选取的圈间及其余整肩未闭。
 
 [同一真实闭球上的非旋转等距极盘](results/R634-actual-nonrotational-isometric-polar-cores-of-prescribed-meridional-radii.md)独立极盘与外领间仍有自由肩。
+
+[原非线性极盘与独立宏观等距环并存](results/R634-two-original-isometric-pole-disks-and-larger-independent-isometric-annuli.md)两个短间隙与两外肩还需等距。
