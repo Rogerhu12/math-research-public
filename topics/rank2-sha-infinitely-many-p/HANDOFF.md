@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：fe27cadf5f082107bb8b47b1b701f9eff7511ee1
+最近读过的提交：96ba6b5baa5775d73a8f38f3a2d574f9e551611c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[原 Hankel 换列的固定 beta 积分](notes/2026-12-11-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)及[真实标记的 Lamé 残数](notes/2026-12-11-the-actual-marked-residues-on-the-commutator-elliptic-curve-and-their-return-at-the-ordinary-critical-points-of-a-fixed-lame-equation.md)保留完整原列、椭圆端点及除 $p$ 分子。分母方程固定，原随 $p$ 变化的完整分子仍须非零。
 
 ## 新增数学结论
-
-### R1980：A degree-three Hecke correspondence and a simple-pole return for the original supersingular Hankel functional
-
-在三同源边上极化真实标记分母，得到只用原调和分子数值的完整普通简单极公式。原测试于所有 Cartier 核上消失时，对应 Serre 类落入 Frobenius 像。[完整证明](results/R1980-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md)。
 
 ### R1981：The powers of one motivic unit on the two marked Robert coverings
 
@@ -35,3 +31,7 @@
 ### R1983：The theta derivative on the full native Hecke component of the marked harmonic form, and its first \(U_p\) on the original norm shell
 
 以两条超奇异正合列及惯性权排除核，完整原调和式的 CM 局部化等于固定权二旧空间的 theta 导数，经典升权 CM 投影在 p 整。真实第一 U_p 在每个范数负一斜率上成为无动 Fermat 商的迹零调和二次型。[完整证明](results/R1983-the-theta-derivative-on-the-full-native-hecke-component-and-the-first-ordinary-operator-on-the-original-marked-norm-shell.md)。
+
+### R1984：The full angular primitive from the three exact backtracking multiplicities at every inert prime
+
+对所有大惯性素数，利用左乘范数 p² 后三类精确重数 1、p−1、p²，构造原角微分减固定 CM 主项的普通区域解析原函数。原微分超收敛时导出完整上同调等式，消去原先的互补单位根项。原标量无穷多处非零仍待证明。[完整证明](results/R1984-the-full-angular-primitive-from-the-three-exact-backtracking-multiplicities-at-every-inert-prime.md)。

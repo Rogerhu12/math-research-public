@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1984（The full angular primitive from the three exact backtracking multiplicities at every inert prime）**。对所有大惯性素数，利用左乘范数 p² 后三类精确重数 1、p−1、p²，构造原角微分减固定 CM 主项的普通区域解析原函数。原微分超收敛时导出完整上同调等式，消去原先的互补单位根项。原标量无穷多处非零仍待证明。[完整证明](results/R1984-the-full-angular-primitive-from-the-three-exact-backtracking-multiplicities-at-every-inert-prime.md)。
+
 - **R1983（The theta derivative on the full native Hecke component of the marked harmonic form, and its first \(U_p\) on the original norm shell）**。以两条超奇异正合列及惯性权排除核，完整原调和式的 CM 局部化等于固定权二旧空间的 theta 导数，经典升权 CM 投影在 p 整。真实第一 U_p 在每个范数负一斜率上成为无动 Fermat 商的迹零调和二次型。[完整证明](results/R1983-the-theta-derivative-on-the-full-native-hecke-component-and-the-first-ordinary-operator-on-the-original-marked-norm-shell.md)。
 
 - **R1982（A single line in every visible old simple type at two, three and five）**。在真行列式陪集上由末端新性与共轭提取2、3、5处主同余特征迹，并投单个旧局部简单型中的一条线。进一步以实际稳定子插入完全分离5端简单型，3端最多留6种、2端最多2种，故每个细化迹至多涉及12种旧表示类型。未界定全局Galois重数或证明对角非零。[完整证明](results/R1982-a-single-line-in-every-visible-old-simple-type-at-two-three-and-five.md)。

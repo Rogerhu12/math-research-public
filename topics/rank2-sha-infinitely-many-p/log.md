@@ -115,3 +115,5 @@
 2026-12-11 08:49:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1980补证：Complementary Jacobi quadrature and a linear window of complete marked residue moments。两类真实临界结点给互补 Jacobi 求积；原标记原函数在全部 p 个结点的前 m 个留数矩为固定 E₂ 系列乘同一原系数。
 
 2026-12-11 08:49:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1983。以两条超奇异正合列及惯性权排除核，完整原调和式的 CM 局部化等于固定权二旧空间的 theta 导数，经典升权 CM 投影在 p 整。真实第一 U_p 在每个范数负一斜率上成为无动 Fermat 商的迹零调和二次型。
+
+2026-12-11 08:56:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1984。对所有大惯性素数，利用左乘范数 p² 后三类精确重数 1、p−1、p²，构造原角微分减固定 CM 主项的普通区域解析原函数。原微分超收敛时导出完整上同调等式，消去原先的互补单位根项。原标量无穷多处非零仍待证明。
