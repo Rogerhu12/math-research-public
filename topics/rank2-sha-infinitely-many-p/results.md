@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2092（The sextic descent of the marked point tower and its derivative on the strict Mordell–Weil line）**。对原准规范点塔作真六次下降，任一有非挠点的固定扭在中心的两处限制均严格为零。投影首导由固定有理点的 Nekovář–Rubin 局部配对读取；对 E225，其 Mordell–Weil 部分恰落原两点的严格对数线，且在此线非零当且仅当投影首导非零。所有正秩扭同时给一个固定迹配对的真子空间约束。[完整证明](results/R2092-the-sextic-descent-of-the-marked-point-tower-and-its-derivative-on-the-strict-mordell-weil-line.md)。
+
 - **R2091（The first ordinary logarithmic coefficient and nonvanishing after every finite difference）**。首壳 $721$ 的 $(a,b)=(12,23+4\sqrt{-3})$ 或 $(4\sqrt{-3},25+4\sqrt{-3})$ 必有非零权，故所有大射线素的 $H_p$ 在 721 首次非零。对任意 $p,k$，每个 $U_p^k(U_p^2-1)H_p$ 都有无穷多个有理线性无关系数，可全选在极限形式的零系数上。经典调和幂的同一有限运算也最终在 721 非零。[完整证明](results/R2091-the-first-ordinary-logarithmic-coefficient-and-nonvanishing-after-every-finite-difference.md)。
 
 - **R2090（The entire ordinary denominator sequence and its analytic factorial blocks）**。同一复系数趋零的有理级数及倒数在强射线每个有限通常主部处，首分母位置 $N=p^{2+t_p}$ 后，每个长 $N$ 的块经 $m!/\lambda^m$ 归一都在 $m$ 上超收敛，整块模 $p$ 重复原块。前缀公分母的该处指数恰为 $m+v_p(m!)$。强射线新增分母素数个数的生成函数有单位圆自然边界当且仅当此射线上有无穷多处有限。[完整证明](results/R2090-the-entire-ordinary-denominator-sequence-and-its-analytic-factorial-blocks.md)。
