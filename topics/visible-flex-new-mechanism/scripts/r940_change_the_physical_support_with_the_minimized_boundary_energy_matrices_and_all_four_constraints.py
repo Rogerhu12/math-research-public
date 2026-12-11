@@ -22,7 +22,9 @@ class Form:
     """Conforming zero-trace tensor product splines in physical normal angle."""
     def __init__(self,cfg,m,n):
         self.cfg=cfg
-        self.radial_knots=np.array(cfg["knots"])
+        kn=np.array(cfg["knots"])
+        refine=cfg.get("refine",1)
+        self.radial_knots=np.r_[(kn[:-1,None]+np.outer(np.diff(kn),np.arange(refine)/refine)).ravel(),1.]
         self.angular_knots=np.linspace(0.,np.pi/2,n+1)
         self.u,w=quadrature(self.radial_knots,m)
         self.a,v=quadrature(self.angular_knots,m)
@@ -265,12 +267,15 @@ class Family:
         e=self.price*(x-self.raw);cost=float(e@e);peak=0.
         if jac:H=np.diag(self.price*self.price);gradient=self.price*e
         radial=[];radjac=[]
+        physical=[];physjac=[]
+        temporal=self.price[:p]/self.cfg["stay"]*self.cfg["time_price"]
         count=cfg["degree"]//2
         for i,t in enumerate(self.times):
             b=self.P[i]
             v=b@x.reshape(-1,p)
             h,lam,J,M,err=self.integral.correct(v,t,self.target,self.B,self.warm[i])
             self.warm[i]=lam
+            physical.append(temporal*h)
             z=self.grid.object(t)
             val=z.evaluate(h,jac)
             if jac:r,A=val
@@ -283,6 +288,8 @@ class Family:
             if not jac:continue
             A=sp.vstack([A,we*B[2],wa*B[3][count:]],format="csr")
             projection=np.linalg.solve(M,J)
+            C=temporal[:,None]*(np.eye(p)-self.B@projection)
+            physjac.append(np.hstack([q*C for q in b]))
             Y=B[3][:count]
             V=wr*(Y-(Y@self.B)@projection)
             radjac.append(np.hstack([c*V for c in b]))
@@ -299,6 +306,11 @@ class Family:
                 gradient[I]+=c*g
                 for l,d in enumerate(b):
                     if d!=0:H[I,l*p:(l+1)*p]+=c*d*mat
+        rr=(np.stack(physical)-np.mean(physical,axis=0)).ravel()
+        cost+=float(rr@rr);peak=max(peak,float(np.max(abs(rr))))
+        if jac:
+            G=np.vstack(np.stack(physjac)-np.mean(physjac,axis=0))
+            H+=G.T@G;gradient+=G.T@rr
         residual=np.vstack(radial)-np.mean(radial,axis=0)
         cost+=float(np.sum(residual**2));peak=max(peak,float(np.max(abs(residual))))
         if jac:
@@ -345,7 +357,7 @@ def main():
         temp.replace(file)
         return hashlib.sha256(file.read_bytes()).hexdigest()
     def test(x,times,m,n,tag):
-        o=PhysicalMoments(cfg,m,n)
+        o=PhysicalMoments(dict(cfg,refine=cfg["repeat_refine"] if tag.endswith("refined") else 2),m,n)
         controls=CubicSpline(abscissas,x.reshape(len(abscissas),p),axis=0)(times)
         rows=[];dual=[]
         for t,v in zip(times,controls):
