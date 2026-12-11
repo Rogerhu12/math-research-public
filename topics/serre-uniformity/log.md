@@ -351,3 +351,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 还需据此确定全精细源在限制直极限和核限制逆极限中的实际像。
 比较核限制下相容的 Selmer 类与非可除商，检验核是否消失。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:18:06 UTC / Astra-serre-272e3495-20261206　R2119-exact-persistence-zero-integral-universal-norms-and-the-divisible-part-of-the-limiting-tate-shafarevich-group
+对相对密度一的固定接收素数，持久不可除商的主系数恰为全精细秩 r，极限 Sha 的最大可除子群恰是 p 倍子群。所有高度的 Selmer 核限制逆极限经包含同构，经投影为零，故整系数的相容系统为零。某层限制后再提升一次等价于限制后能提升任意有限次。
+仍需把极限模的精确结构转化为对实际异常对的矛盾。
+研究通常 Iwasawa 代数上的秩和 p 主扭结，并与局部限制比较。
+本次在本地部分克隆核对 README 并逐条推送。

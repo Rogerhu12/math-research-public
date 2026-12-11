@@ -1,0 +1,124 @@
+# Exact persistence, zero integral universal norms and the divisible part of the limiting Tate–Shafarevich group
+
+Let $(E,p)$ be a sufficiently large actual non-CM exceptional pair. Keep $W_m,r,R,U,D_R$ of [the full fine source](R2119-a-regular-source-for-the-full-residual-fine-selmer-group-and-a-sharper-bound-for-simultaneous-lifts.md), in particular
+$$
+                  \dim W_m=r a_m+O(s^2),\qquad
+                       s=p^{m-1},\quad a_m=[K_m:K_1].
+$$
+Take the prime set $\mathcal A$ of [the all-receivers theorem](R2119-all-admissible-receivers-in-the-single-factor-estimates.md). For $t\in\mathcal A$ work throughout on the actual fundamental localization at $t$. Denote its height-$l$ Kummer Selmer group over $K_m$ by $S_l(m)$ and write
+$$
+ \begin{split}
+        \widehat S_l&=\varprojlim_{\rm cor} S_l(m),\\
+        A_m&=\Sha(K_m,J_t)[p^\infty]_{\mathfrak m_t},\qquad
+                A_\infty=\varinjlim_{\rm res} A_m,\\
+        D_m&=A_m[p]/pA_m[p^2],\qquad
+                     D_\infty=\varinjlim_{\rm res}D_m.
+ \end{split}
+$$
+Let $F_m$ be the image in $D_m$ of the classes of $W_m$ split at every place over $t$.
+
+**Theorem.** For a relative natural density-one set of fixed receivers $t\in\mathcal A$ we have all the following assertions.
+
+1. Both images in
+$$
+                   F_m\longrightarrow D_m\longrightarrow D_\infty
+$$
+have dimension $r a_m+O_t(s^2)$ when taken in $D_\infty$. The same asymptotic holds for $\dim F_m$. The image of $\varinjlim_{\rm res} F_m$ in $D_\infty$ is all of $D_\infty$.
+
+2. The compact module $\widehat S_1$ is torsion-free of rank $r$ over $R$. The height-one alternating second-lift pairing identifies $D_\infty^\vee$ with $\widehat S_1$, where $\vee$ denotes the Pontryagin dual. In the tower of Selmer coefficients the inclusions give isomorphisms and the projections are zero:
+$$
+               \widehat S_l\xrightarrow{\ \sim\ }\widehat S_{l+1},
+                 \qquad \widehat S_{l+1}\longrightarrow
+                                     \widehat S_l\text{ is zero}.
+                                                                            \tag{1}
+$$
+In particular $\varprojlim_{l,\mathrm{proj}}\widehat S_l=0$. Equivalently a system of integral Selmer classes compatible under corestriction through the projective tower is zero.
+
+3. The maximal divisible subgroup of $A_\infty$ is exactly $p A_\infty$ and
+$$
+                              D_\infty\xrightarrow{\ \sim\ }
+                                     A_\infty/p A_\infty                  \tag{2}
+$$
+via the natural inclusion of representatives. Thus the quotient by the maximal divisible subgroup is killed by $p$. In particular if $r=0$ then $A_\infty$ is divisible and every $\widehat S_l$ is zero.
+
+4. For every $k,l\ge1$, a class of $S_k(m)$ admits a lift to $S_{k+l}(j)$ after restriction to some $K_j$, $j\ge m$, if and only if it admits a lift by **one** height after some such restriction. The field required can depend on $l$.
+
+No finiteness of a Tate–Shafarevich group or class-tower hypothesis is imposed.
+
+## 1. The upper bound and torsion-freeness
+
+Use any fixed $t\in\mathcal A$ with infinite-order projective Frobenius. The image of $\widehat S_1$ in $S_1(m)$ has dimension at most
+$$
+                             r a_m+O_t(s^2).                               \tag{3}
+$$
+Indeed at sufficiently high levels the local corestrictions above $p$ land in the local torsion Kummer images by §2 of [the cyclic-path theorem](R2119-arbitrary-selmer-heights-for-every-exceptional-pair-via-the-different-of-a-single-cyclic-path.md). At the fixed level $m$ the subspace with that condition has dimension at most (3) by §3 of the full fine source, with $l=1$. The same bound holds for the codimension in $S_1(m)$ of a space restricting into the second-lift image at a higher level, by (3) of the full fine source. This proves the required upper bound for $\dim\operatorname{im}(D_m\to D_\infty)$ by the Kummer diagram.
+
+We verify that $\widehat S_1$ is torsion-free over $R$ and has rank at most $r$. Over $K_1$ use Galois cohomology unramified outside a fixed set containing the ramified primes, $p,t$ and infinity. Use coefficients
+$$
+                       R\otimes M,\qquad
+          g(z\otimes v)=z\bar g^{-1}\otimes\rho_M(g)v,
+$$
+and the corresponding finite quotients. By Shapiro the inverse system on first cohomology uses corestriction. Compatible classes can be represented by compatible cocycles by lifting the zero-cochains adjusting the representatives. If every projection is a coboundary the same holds in $R\otimes M$ by compactness. The inverse limit thus embeds in the first cohomology for these compact coefficients. This cohomology is a finitely generated left $R$-module given by a finite system on generator coordinates modulo the image of global coboundaries, by §1 of the full fine source applied over $K_1$ with $t$ added. In particular $\widehat S_1$ is finitely generated by noetherianity.
+
+A cocycle whose class is torsion must be a coboundary of some $v\in D_R\otimes M$ after inverting a nonzero left multiplier. We show that $v$ is integral. The group fixing $K_1(M)$ maps onto an open subgroup of $U$. Take two of the three ordered generators of $U$ and choose a common $p$-power $q$ such that their $q$-th powers lie in this subgroup. Writing $X_1,X_2$ for the generator differences in $R$, the coboundary relation on lifts of the inverse powers gives
+$$
+                              v X_1^q,\quad v X_2^q
+                              \quad\text{integral}.
+$$
+For any nonzero coordinate of $v$ its initial symbol is a homogeneous fraction in the polynomial graded ring of $R$. Multiplication by each of two relatively prime variable powers gives a polynomial, so the symbol itself is a polynomial. Subtract an integral element of this symbol. The same two integrality conditions still hold. Iterating gives an element of $R$ equal to the coordinate by completeness and strictly increasing integer degrees. This proves torsion-freeness.
+
+If there were $r+1$ independent classes in $\widehat S_1$ over $D_R$ after localization, choose such classes from the module and use compatible cocycle rows. Adjoining these rows to the fixed matrix of global coboundaries increases its rank over $D_R$ by $r+1$, since any dependence can be cleared of denominators. The finite matrix estimate in §2 of the full fine source then gives $(r+1)a_m+O(s^2)$ independent dimensions upon projection to finite cohomology, using all regular translates. This contradicts (3). Thus $\operatorname{rank}_R\widehat S_1\le r$.
+
+## 2. An injective test on universal norms
+
+Suppose $r>0$. Work in a finite-$e$ class $\mathcal T'$ and fix $u\in\mathcal T'$ as in [the full fine matrix theorem](R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group.md). Choose $P=b I_r$ with $0\ne b\in R$ split at $u$. The pairing $B_{u,m}$ on the rows $\phi_m(xP)$ is represented via the identity coefficient of $xG_m y^*$ by compatible integral skew matrices $G_m$. Indeed corestriction on the rows is projection, and restriction is the additive transfer on regular coefficients by restriction of corestriction as the norm. The restriction-corestriction identity of §3 of [the arbitrary-height theorem](R2119-the-same-residual-classes-lift-to-arbitrarily-high-selmer-levels-after-restriction.md) applied to a transferred first row gives compatibility of the matrices since pairing with a transferred row projects the second coefficient. Write $G$ for their limit.
+
+For a relative density-one set of fixed $t$ in this class,
+$$
+                                  G+P\Theta_t P^*
+$$
+is invertible over $D_R$. Indeed the translation matrices in (1) of the full fine matrix theorem give perturbations by $(P C_*)Z(P C_*)^*$ with $P C_*$ of full row rank. The radical argument of §3 of [the single-factor theorem](R2119-near-half-the-degree-for-a-single-receiving-factor-uniformly-in-the-prime-count-and-the-tower-height.md) applies over $D_R$ itself to any fixed skew shift. Thus the closed singular locus in the compact parameter set has limiting measure zero by averaging the translations. Weak convergence proves the claim. Passing to all $\mathcal A$ uses the tail estimate of §1 of the all-receivers theorem.
+
+For such a fixed $t$ multiply the rows by a further nonzero $c\in R$ so that $cP$ is split also at $t$, and write $\psi_m(x)=\phi_m(x cP)$. By the matrix theorem the pairing $B_{t,m}$ on these rows is represented by the reductions of
+$$
+                     M_t=c(G+P\Theta_t P^*)c^*\in M_r(R).
+$$
+This fixed matrix is invertible over $D_R$, so the ranks at finite level are $r a_m-O_t(s^2)$. The test rows are compatible under corestriction. Thus a class pairing nontrivially against them continues to do so after restriction to every higher level, using the same test lifted by corestriction. Since $B_{t,m}$ factors through $D_m$ on both sides, this proves the lower bound on $\dim\operatorname{im}(F_m\to D_\infty)$. Also $\dim F_m\le\dim W_m$.
+
+For $z\in\widehat S_1$ its pairings at level $m$ against $\psi_m(y)$ are represented by a row $v_m$ via the identity coefficient of $v_m y^*$. These rows are compatible by the same projection identity, now using a transferred test. This gives a left $R$-linear map
+$$
+                             \widehat S_1\longrightarrow R^r .             \tag{4}
+$$
+On the compatible rows $z=\psi(x)$ for $x\in R^r$ this map is right multiplication by $M_t$. Its image has rank $r$. By §1 the source has exactly rank $r$ and no torsion. Thus (4) is injective. When $r=0$ the same conclusion follows from §1 alone, and all the estimates of assertion 1 follow from the upper bounds.
+
+## 3. Passing to all heights
+
+Each finite-level second-lift pairing induces a perfect pairing on $D_m$: the two kernels in the residual Selmer space are exactly the second-lift image, by finite-module Cassels–Tate duality and the Kummer diagram. It follows that
+$$
+                        D_\infty^\vee\simeq\varprojlim_{\rm cor}D_m .
+$$
+The natural map from $\widehat S_1$ onto this inverse limit is surjective by exactness of inverse limits of systems of finite groups. It is injective since (4) factors through it. Moreover an element of $D_\infty^\vee$ killing all the $F_m$ vanishes by (4). Duality proves surjectivity of $\varinjlim F_m\to D_\infty$.
+
+For every $l\ge1$ the reduction $\widehat S_{l+1}\to\widehat S_1$ is zero since it factors through the second-lift image at every level. The coefficient inclusion $S_l(m)\to S_{l+1}(m)$ has image the kernel of reduction to $S_1(m)$, by exactness on global cohomology and the Kummer pullback condition. Its kernel is the image of the boundary from $H^0(K_m,M)$, which is the rational line by absence of $\mu_p$. This system of kernels has zero inverse limit because corestriction on the rational line multiplies by the intervening degree, divisible by $p$ at successive high levels. Thus the inclusions in (1) are isomorphisms by exactness of inverse limits. Every $\widehat S_l$ is therefore killed by $p$. Projection after inclusion is multiplication by $p$, proving the second assertion in (1).
+
+For positive $k,l$ write
+$$
+                   E_{k,l,m}=A_m[p^k]/p^l A_m[p^{k+l}].
+$$
+Use the exact sequence of the actual coefficients $0\to V_l\to V_{k+l}\to V_k\to0$ with $V_i=T_t/p^i$. The Kummer conditions are exact and self-dual, and the dual sequence uses the same projections and inclusions with $k,l$ interchanged under the compatible Weil forms. As in §3 of the arbitrary-height theorem the finite-module pairing on $S_k(m)\times S_l(m)$ therefore gives a perfect pairing of $E_{k,l,m}$ with $E_{l,k,m}$, compatible with restriction and corestriction. Here the Kummer diagram identifies the quotient of $S_k(m)$ by the image of $S_{k+l}(m)$ with $E_{k,l,m}$, since reduction on Tate–Shafarevich classes is multiplication by $p^l$ and reduction on point quotients is surjective.
+
+Filtered direct limits commute with these kernels and quotients. Consequently
+$$
+   \big(A_\infty[p^k]/p^l A_\infty[p^{k+l}]\big)^\vee
+       \simeq\varprojlim_{\rm cor} E_{l,k,m}
+       \simeq\widehat S_l .
+$$
+The second isomorphism follows by exactness and (1), since the projection of $\widehat S_{k+l}$ is zero. For fixed $k$ the natural surjection from the quotient for $l+1$ to the one for $l$ is dual under these isomorphisms to coefficient inclusion $\widehat S_l\to\widehat S_{l+1}$. This is the naturality of the pairing for the map of exact sequences given by projection on the first and middle terms and identity on the last, as in §3 of the arbitrary-height theorem. By (1) the surjection is an isomorphism. Equivalently,
+$$
+                      p A_\infty[p^{k+1}]
+                                =p^l A_\infty[p^{k+l}]
+                                  \qquad(k,l\ge1).                         \tag{5}
+$$
+An equality in the direct limit holds at a common finite stage. Applying the Kummer diagram there proves assertion 4.
+
+Finally (5) with $l=2$ gives $pA_\infty=p^2 A_\infty$ by union over $k$. Hence $p A_\infty$ is divisible, since the group is $p$-primary, and it contains every divisible subgroup. Every class modulo this subgroup has a representative killed by $p$, by subtracting a $p$-multiple with the same $p$-image. The kernel on $A_\infty[p]$ is exactly $pA_\infty[p^2]$, proving (2). This establishes the theorem.
