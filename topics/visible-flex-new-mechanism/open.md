@@ -111,3 +111,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 [真实时间结点的全谱路径](results/R940-an-exact-bottleneck-recursion-selects-a-single-continuous-world-and-material-torus-from-the-actual-integer-time-knots.md)逐边按原有三次时间钟重建物与材；[刚姿对齐的物理截面](results/R940-two-registered-physical-sections-give-an-exact-time-free-lower-tensor-window-for-their-rigidly-aligned-straight-motion.md)在真实材料坐标内以两截面直线插值，整个时间下谱可消去。两者仍需在选定实际新物上同时支付完整管、两种材幅和一张固定度量。
 
 [初中盘肩部校正](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#pricing-the-missed-shoulder-of-the-first-moving-waist-field) 同一中心，181时独谱.00445612、焦.983682；正查全时全材。
+
+[固定五次插值的中盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-two-physical-quintics-at-their-first-saved-metric) 221时谱.00336736，焦1.006958，内时腰口超限。

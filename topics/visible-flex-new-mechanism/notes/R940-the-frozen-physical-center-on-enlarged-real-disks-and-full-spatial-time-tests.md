@@ -389,3 +389,27 @@ The following are finite samples. Here a block is the work between two penalty c
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0863405027, 0.730516821, 0.138888889)$. The minimum divided vertical speed is 0.0860684860, the minimum divided area is 0.913159963 and the minimum sampled cylinder margin is 0.157283118. 
 The maximum over the local best relative directional differences is 6.27892e-9. The last finite free-comparison window is 0.00408025687 to 0.00408027687, with active pair sampled at 0.7944444 and 1.000000. 
 The previous focal failure at the newly priced shoulder is removed on the last independent lattice. The active full-metric sample is at the end, off-axis. Positivity between all the samples will be checked by the independent ball calculation. Increasing the number of spatial functions in a separate linked-center run, [script](https://github.com/Rogerhu12/math-research-public/blob/67789f7e06f479ac4f2392346bc9fab07c981354/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/67789f7e06f479ac4f2392346bc9fab07c981354/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48897002359, was stopped by the old end-support assertion. The added knot .9364 fell into the last three intervals of the polar end. The new insertion list uses .84815 instead, between .83 and .896. No fit or estimate is taken from that rejected transfer.
+
+## The two physical quintics at their first saved metric
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/55d86ed4f809c42e300d53bdaf449cedae1b37c7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/55d86ed4f809c42e300d53bdaf449cedae1b37c7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48894528057. Freeze the center of the lower-error first stage of the two-quintic solve. Keep the two halves and all their six interpolation sites per half including the shared center. Every residual now compares the actual physical polynomial against that same chosen metric. The radius used here is .29892.
+
+Input annulus/half-0.npz SHA-256 166f90982fa02ca6bc15c14410609c68355d5378d988ea83dade69ca1475f079 from archive 16579716979 SHA-256 b7b3692f07ad6bfc681ba9865d5be80a0dcba8b21fd8850ae27ae4527dc70aa9. archive 16581891478 SHA-256 81799c33459f76c8068f56a7ab758661a12da790e7275c0912635776955d8651. half-0.npz SHA-256 efb8301e816a0a7f35aa83b2406321bf80827e831b3ce543993f010e32d57b87, half-1.npz SHA-256 cf037fe9ed88d259d5b575d4b768a67f1c4503f323b1044ab7f0181cddf26c5b. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|571|0.00455861032|0.976638762|0.219551807|1.49346127|
+|2|592|0.00363334529|0.977028380|0.219464854|1.49332934|
+|3|560|0.00366368281|0.975851215|0.219516633|1.49337629|
+|4|531|0.00325710875|0.974960337|0.219474720|1.49330719|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|221|0.00364880596|1.00000000, 0.269673114, 1.36234551|1.00671029|1.49335072|0.898179984|0.895246887|
+|1|221|0.00336736008|1.00000000, 0.269673114, 1.36234551|1.00695844|1.49333134|0.898255799|0.895431099|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0000310000000, 0.0723619358, 0.963636364)$. The minimum divided vertical speed is 0.114122215, the minimum divided area is 0.641628142 and the minimum sampled cylinder margin is 0.219400194. 
+The maximum over the local best relative directional differences is 2.88576e-8. The last finite free-comparison window is 0.00308894718 to 0.00308896718, with active pair sampled at 0.000000 and 1.000000. 
+The focal maximum moves from the last polar span in the first stage to a site just above the waist in the second stage. Both of the fine focal ratios exceed one. The sampled diameter is already at least twice the reported radius by inversion symmetry. This candidate has no continuous tube claim. The joint full-path approach is being continued with more independent time and angular functions.
