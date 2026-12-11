@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2135（Fixed derived length at the very first division field as the study prime varies）**。对每个固定 h，在所有充分大惯性 p 以及除每倍区间 O_h(√X) 外的普通 p，原通常主部无限迫使首个裸除点域 K(E[p]) 的 Hilbert p-类域塔有导出长度大于 h、指数为 p 的有限商。普通单 CM 槽域亦适用。[完整证明](results/R2135-fixed-derived-length-at-the-very-first-division-field-as-the-study-prime-varies.md)。
+
 - **R2122（All unramified copies of one division extension over the single field of a rational point）**。取一个固定非挠有理点的全部除点域 M。对每个充分大 p，M 上处处非分歧、在有理数上正规、相对模同构于原除点平移模 p 部的扩张，恰由维数为通常主部可除余秩的射影空间参数化；相异者交域有限，可选共同线性无交的基。另一个独立点给一份。局部分解群排除全部额外下降障碍，无须对不同素数间的整除关系作假设。[完整证明](results/R2122-all-unramified-copies-of-one-division-extension-over-the-single-field-of-a-rational-point.md)。
 
 - **R2132（A single fixed-ramification tower in every nilpotence class forced by excess usual Selmer rank）**。由原严格方向构造仅在原集合分歧、在 CM 特征域每处全裂的相容幺幂塔。每权至多一条关系；通常主部无限迫使 Lie 层指数率至少二，且原裸有限除点域的通常 Hilbert p-类域塔导出长度无界。[完整证明](results/R2132-a-single-fixed-ramification-tower-in-every-nilpotence-class-forced-by-excess-usual-selmer-rank.md)。
