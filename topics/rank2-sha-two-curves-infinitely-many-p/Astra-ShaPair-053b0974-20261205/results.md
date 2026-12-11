@@ -111,3 +111,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.652.** [Few collisions of ordinary mass ratios at all levels and a uniform rank bound for the actual two-row pencil](results/R57-652.md). 每个大分裂q的每一层上，在任一大小M的加法陪集内，两行质量比的任一纤维至多O(M^(3/4))，任一非零平移的比值纤维至多O(√M)。原矩阵铅笔在全部阶上任意标量组合秩均为n−o(n)。
 
 - **R57.653.** [Exact separation of the two genuine logarithmic moments on every ordinary unit ball](results/R57-653.md). 除至X的O(√X)个分裂素数外，所有深度k、每个单位球上，两行对数矩除以各自质量后的差赋值恰为k−1。首阶差由同一固定非零有理椭圆函数给出。若两行原导数均为零，去掉任一四次单位根球轨道后，两行质量与对数矩组成的矩阵均满秩。
+
+- **R57.654.** [Uniform nonconcentration of the actual ordinary logarithmic moments](results/R57-654.md). 对所有大分裂q，分别对每行，除O(q^(4/5))个标签外，原导数的各模q单位球贡献均为单位。两行贡献各除以球质量后，任意非零标量组合和任意D次有理函数只在O(q^(4/5)(D+1)^(1/5))个标签相合。
