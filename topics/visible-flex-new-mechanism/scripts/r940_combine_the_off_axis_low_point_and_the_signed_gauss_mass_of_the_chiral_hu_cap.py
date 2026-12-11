@@ -36,7 +36,7 @@ def rolling_circle_lower(z,b,n):
     from math import isqrt
     unit=10**9;S=10**18
     he,rb,rad=315000000,1060000000,270000000
-    assert b*b<=4*rad*rad-(rad+z)**2
+    assert 0<=b<rb-rad
     total=0
     for i in range(1,n+1):
         u=n*n+i*i;v=n*n-i*i
@@ -51,6 +51,14 @@ def rolling_circle_lower(z,b,n):
 
 
 if __name__=='__main__':
+    assert 416377970**2<=4*270000000**2-(270000000+73845000)**2
     lower=rolling_circle_lower(73845000,416377970,16384)
     assert lower==F(216465771446372794,10**18) and lower>mass
     print('The complete exterior ball forces the actual minimum above .073845.')
+
+    for z,b,expected in ((38950000,0,216468954608082664),(71000000,400000000,216583937552698040),
+                         (114400000,600000000,216749401752858353),(145600000,700000000,216777433757476645),
+                         (164500000,750000000,217000554096854396)):
+        area=rolling_circle_lower(z,b,16384)
+        assert area==F(expected,10**18) and area>mass
+    print('The five full exterior-center lower bounds passed.')
