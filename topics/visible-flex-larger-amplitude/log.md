@@ -589,3 +589,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1879. The weaker radial cone inequalities allow new raised saddle placements with strict hard-ball ordering and true open isometric crossings, outside the low-port short-chord obstruction.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1824. An actual intrinsic-coordinate certificate and support-preserving stress operators reduce the fixed balanced shape interpolation to the free-annulus determinant equation.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1817 correction. Normalize the certified reach upper bound by the actual initial hard-band diameter lower bound D0>3.398. The original interval certificate and every budget are unchanged.

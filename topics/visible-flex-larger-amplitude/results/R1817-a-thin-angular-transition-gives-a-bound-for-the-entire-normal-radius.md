@@ -143,6 +143,8 @@ For d=Q-P, the exact computation encloses the ordered normal-chord quotient by
 
 The first decimal is a deliberately lowered endpoint. The fraction is the exact returned upper endpoint. It follows from (2) that every closed completion containing these two actual shoulder patches has reach less than .023381. In particular, the original world-slope shoulder does not meet the near-unit tube target. This is a fixed-input conclusion.
 
+It also excludes the normalized reach requirement for this input. The initial hard belt contains the two opposite points at X=0 and X=2d, Y=0, whose distance is 2A. The exact panel formula gives A=d/2-h^2 c S+sqrt(2)Mch, with d=6.54, h,c at most one, S at most pi/2+.0001 and Mch nonnegative. Hence A>1.699 and D0>3.398. The required .1D0 is therefore greater than .3398, well above (3).
+
 The certificate differentiates the same position function used for the points. It uses a first-order interval chain rule in the free slope fraction and the horizontal coordinate on the flat port. The disk azimuth is determined by a strictly monotone horizontal-angle equation. Interval bisection retains its root, and implicit differentiation gives its transverse derivative. The normal is the normalized cross product of these two actual spatial derivatives.
 
 All arithmetic is outward-rounded onto multiples of 2^-100 using integer operations. Square roots use integer square-root bounds. Trigonometric functions, exponentials and logarithms use finite series with explicit remainder bounds. The disk primitive uses the convergent binomial series for the integral of sqrt(1-d x^2). No floating-point position or normal is an input to the certified inequality. Decimal values printed beside the rational intervals are for inspection.
