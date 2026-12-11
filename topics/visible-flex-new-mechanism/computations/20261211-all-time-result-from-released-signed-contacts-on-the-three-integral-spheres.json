@@ -1,0 +1,1 @@
+{"quadrature":46,"fine":112,"guard_level":4,"work_level":2,"map_level":1,"fine_level":4,"mark_slack":0.01,"r_slack":0.012,"contacts":20,"wreg":0.001,"steps":12,"geom_penalty":55,"trust":0.14,"shape_step":0.004,"map_step":0.025,"witness_iterations":200}
