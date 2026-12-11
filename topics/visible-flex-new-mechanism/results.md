@@ -498,3 +498,5 @@
 - [闭球初末及3/4相按真无标本征量改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-low-unmarked-spectrum-responds-to-changes-of-the-initial-terminal-and-three-quarter-spheres)。8+10实步把3/4相第二本征量.25078改至.34176，初.34813，末.34085；中相残差及中途法管.63157要求继续换物。192步母已有83整区间正质量根，47待封。
 
 - [192步真实球面的全时正高斯质量根](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。旧83与新47整区间覆盖全时；七处重接在两根箱凸包上导数同负，故给唯一连续选根。
+
+- [A physical time-dependent mixture on the second torus](<results/R940-a-continuous-mixture-of-two-spatial-world-fields-improves-the-maximum-metric-error-of-the-second-closed-torus.md>) lowers the actual initial-metric peak to $0.875453$ on 1,525 times; its measured period discrepancy increases.
