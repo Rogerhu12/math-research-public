@@ -187,7 +187,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "Continue the saved actual support and potential coefficients with Q/W-1 and the signed physical angular curl. The complete material metric is priced through the signed radial primitive, including all polar correction derivatives.",
-  "continuation": "Audit the complete implicit physical Jacobian at the actual stable curl endpoint, including all integrated Gram derivatives and correction roots. Independently reconstruct the same physical-radius regular pole chart at two quadrature levels. No optimization or repeated earlier stage.",
+  "continuation": "Rebuild actual implicit normal matrices by cubature of the corrected derivative rows before forming Gram products. Check their spectra, gauge quadratic forms, gradients and actual directional differences. Reuse the saved material reconstructions without repeating chart solves.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
