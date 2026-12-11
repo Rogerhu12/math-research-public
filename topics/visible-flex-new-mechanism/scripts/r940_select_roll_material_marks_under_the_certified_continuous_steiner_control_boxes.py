@@ -81,10 +81,10 @@ def br(lo,hi):return ar(str(lo)).union(ar(str(hi)))
 
 
 def geom_end(d,q,marks,t,clock,s,M,m0):
-    r=ar('.955');R=ar('1.195')+(m0-s*M)/(4*arb.pi()) if t else ar('1.195')
+    r=ar('.955');R0=r+ar(str(q.get('parallel',.24)));R=R0+(m0-s*M)/(4*arb.pi()) if t else R0
     phi=ar(str(clock[0]))*t+ar('.86')*(1-t);bias=ar(str(clock[1]))*t
     def pos(u):
-        lo=ar('-5.9199');hi=ar('5.1799')
+        lo=ar(str(q.get('lo',-5.92)))+ar('.0001');hi=ar(str(q.get('hi',5.18)))-ar('.0001')
         edges=[]
         for sign in [1,-1]:
             a,b=lo,hi
@@ -93,7 +93,7 @@ def geom_end(d,q,marks,t,clock,s,M,m0):
                 direct=s*x+(R-s*r)*angle
                 # At a fixed x the three endpoints of the scalar rectangle are correlated.
                 if t:
-                    k=[c*(x-(r+m/(4*arb.pi()))*angle)+(ar('1.195')+z/(4*arb.pi()))*angle
+                    k=[c*(x-(r+m/(4*arb.pi()))*angle)+(R0+z/(4*arb.pi()))*angle
                        for c in (s.lower(),s.upper()) for m in (M.lower(),M.upper()) for z in (m0.lower(),m0.upper())]
                     direct=brarb(max(direct.lower(),min(v.lower() for v in k)),min(direct.upper(),max(v.upper() for v in k)))
                 if sign==1:

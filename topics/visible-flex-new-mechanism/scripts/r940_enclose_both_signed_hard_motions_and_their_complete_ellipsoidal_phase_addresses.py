@@ -35,7 +35,7 @@ def prepare(d,sites,bounds,knots):
     return f,length
 
 
-def address(d,mark,clock,ab,row,m0):
+def address(d,mark,clock,ab,row,m0,limits=None):
     a,b=ab;t=enc(a).union(enc(b));x,y=map(lambda z:ar(str(z)),mark)
     angle=ar('.86')*(1-t)+ar(str(clock[0]))*t
     xi=x*angle.cos()-y*angle.sin()-ar(str(clock[1]))*t
@@ -43,10 +43,11 @@ def address(d,mark,clock,ab,row,m0):
     angle=ar('.86')+(ar(str(clock[0]))-ar('.86'))*t
     xi=x*angle.cos()-y*angle.sin()-ar(str(clock[1]))*t
     eta=x*angle.sin()+y*angle.cos();sc=br(*row['scale']);R=br(*row['R']);M=br(*row['M']);r=ar('.955')
-    lo=ar('-5.9199');hi=ar('5.1799')
+    lo,hi,delta=(-5.92,5.18,.24) if limits is None else limits
+    lo=ar(str(lo))+ar('.0001');hi=ar(str(hi))-ar('.0001');R0=r+ar(str(delta))
     def clock_at(x):
         _,theta=bounded(d,x);raw=sc*x+(R-sc*r)*theta
-        vals=[c*(x-(r+m/(4*arb.pi()))*theta)+(ar('1.195')+z/(4*arb.pi()))*theta
+        vals=[c*(x-(r+m/(4*arb.pi()))*theta)+(R0+z/(4*arb.pi()))*theta
               for c in [sc.lower(),sc.upper()] for m in [M.lower(),M.upper()] for z in [m0.lower(),m0.upper()]]
         # The independent (s,R) corners give a tighter interval than repeating s in raw.
         independent=[c*(x-r*theta)+k*theta for c in [sc.lower(),sc.upper()] for k in [R.lower(),R.upper()]]
@@ -68,10 +69,10 @@ def address(d,mark,clock,ab,row,m0):
     return z,eta/sc
 
 
-def gate(d,marks,clock,bounds,row,m0,f,length,segments):
+def gate(d,marks,clock,bounds,row,m0,f,length,segments,limits=None):
     floors=[10.,10.]
     for j,m in enumerate(marks):
-        val=address(d,m,clock,bounds,row,m0)
+        val=address(d,m,clock,bounds,row,m0,limits)
         if val is None:return False,('end',j)
         (lo,hi),eta=val
         ymin=math.floor(float(eta.lower())*Q)-1;ymax=math.ceil(float(eta.upper())*Q)+1

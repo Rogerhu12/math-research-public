@@ -16,8 +16,8 @@ def front(d,s):
     return [g[0]-ar('.955')*t.sin(),g[1]+ar('.955')*t.cos()]
 
 
-def transverse(d,segments):
-    lo=ar('-5.92')+ar('.00009');hi=ar('5.18')-ar('.00009')
+def transverse(d,segments,lo='-5.92',hi='5.18'):
+    lo=ar(str(lo))+ar('.00009');hi=ar(str(hi))-ar('.00009')
     grid=np.unique(np.array([rounded(front(d,lo+(hi-lo)*i/segments)) for i in range(segments+1)]),axis=0)
     v=grid[ConvexHull(grid).vertices]
     center=np.rint(v.mean(axis=0)).astype(int)

@@ -270,3 +270,5 @@
 - A [两组Cartesian真解](notes/R940-two-actual-cartesian-implicit-integral-continuations-and-the-material-angle-successor.md) Hess支.2778及范数.0374、Gauss支Hess103，焦均未达；从Hess真实末场改解curl及相对范数，积分改分区精算。
 
 - A 在 .github/workflows/ 增加 analytic-oval-direct-material-angle-and-gram.yml，用于按真实腰弧钟积分角一形式，包含正规极截断的两偏导，独立比较完整相对谱。
+
+- [旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。

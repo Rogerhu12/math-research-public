@@ -6,6 +6,8 @@
 
 [开口卷盘恢复双号材料幅度](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#one-opened-return-recovers-both-material-bounds-on-the-finite-cover)。改36弯率、两端、末云轴和偏移后，25相最佳两签3.14270/3.02236，门2.892，十标绕路余.07429。整三维补面路径、全时暴露与固定g各须在此物上核。
 
+[旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。
+
 [双矩滚球全部材料标真暴露](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#two-registered-terminal-motions-on-the-true-exposed-surface)：103时胞全清，双号>3.00446155/3.10399021，门2.979；全时管、δE与[活动等距Bonnet鞍](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md)可同物严格兼得。余全补面共同g及冻结精化，微手术凸极限不能补。
 
 [活动Bonnet鞍盘的完整非凸滚球](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md) 严证同A、总H、两号Gauss质量，\(D_0<9.932\)、全时reach>.997、\(δ_E>.0239\)。一固定负K材盘真同g且端像局部非全等；任意小手术仍趋向直径不同的凸端点，故全补域精化须有限改形，定量1ppm阈值未知。两号宏幅另价。
