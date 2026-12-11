@@ -501,3 +501,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.619.** [Simultaneous oriented families for both curves and exact trace relations along every good split tower](results/R57-619.md). 为219选取只有三个二阶零的六次参照，两条固定代数数列在同一素位、同一生成元上分别给原T/p。精确剔除旧点后，共轭侧迹从第二层起乘eπ，首层有四项。
 
 - **R57.620.** [The same algebraic entries give inert averages and recover the entire ordinary ground series at the tower prime](results/R57-620.md). 219改用四阶附加极点，原两行惰性平均保持。塔素数处取共轭侧特征和，旧分裂平均消掉旧点，额外二挠项由符号严格消去。非零辅助因子有精确分母，归一特征和唯一恢复R612整个中心级数，故同一批数同时承受两类研究素数的原主部约束。
+
+- **R57.621.** [A common infinite sequence of inert study primes for almost every fixed split tower](results/R57-621.md). 用Bombieri–Vinogradov、线性下筛与四生成元碰撞界证明，每个大二倍区间有至少常数乘X/log²X个惰性p，使范数至X^(1/100)的分裂塔至多十二条不能生成完整周期。可取一列p让至多十二条之外每条固定塔最终同时适用，两行的整列重排相同。
