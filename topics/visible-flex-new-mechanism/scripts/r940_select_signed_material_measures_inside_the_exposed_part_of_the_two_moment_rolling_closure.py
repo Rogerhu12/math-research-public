@@ -1,4 +1,4 @@
-"""Physical hard-foot exposure and optimized signed measures after a common Steiner correction."""
+"""Price genuinely different common signed parallels, including their physical material clocks."""
 import json,sys
 from pathlib import Path
 import numpy as np
@@ -74,28 +74,29 @@ def main():
     m=np.unique(np.round(np.vstack((np.column_stack((x.ravel(),y.ravel())),poly,points[::3],marks)),12),axis=0)
     check=ts[::max(1,(len(ts)-1)//8)];ids=np.array([np.argmin(abs(ts-t)) for t in check])
     best=None;short=[]
-    for th,bias in q['clocks']:
+    physical_cases=q['physical_cases'] if 'physical_cases' in q else [[0.,*c] for c in q['clocks']]
+    for delta,th,bias in physical_cases:
         filter=np.arange(len(m));ends={}
         for j in np.r_[ids[0],ids[-1],ids[1:-1]]:
             sc,R,S,ph,h,yy=D[j]
-            keep,F,_,_,_=footprint(B,points,m[filter],.86*(1-ts[j])+th*ts[j],bias*ts[j],sc,R,ph,h,yy,S)
+            keep,F,_,_,_=footprint(B,points,m[filter],.86*(1-ts[j])+th*ts[j],bias*ts[j],sc,R+delta,ph,h,yy,S)
             filter=filter[keep]
         for j in [0,-1]:
             sc,R,S,ph,h,yy=D[j]
-            keep,F,_,_,_=footprint(B,points,m[filter],.86*(1-ts[j])+th*ts[j],bias*ts[j],sc,R,ph,h,yy,S)
+            keep,F,_,_,_=footprint(B,points,m[filter],.86*(1-ts[j])+th*ts[j],bias*ts[j],sc,R+delta,ph,h,yy,S)
             ends[j]=F
         for j,t in enumerate(ts):
             if j in ids:continue
             sc,R,S,ph,h,yy=D[j]
-            keep,*_=footprint(B,points,m[filter],.86*(1-t)+th*t,bias*t,sc,R,ph,h,yy,S)
+            keep,*_=footprint(B,points,m[filter],.86*(1-t)+th*t,bias*t,sc,R+delta,ph,h,yy,S)
             filter=filter[keep];ends={k:v[keep] for k,v in ends.items()}
         spectra=[];sol=[]
         for sg in [1,-1]:
             w,tr=witnesses(ends[0],ends[-1],sg,q['iterations']);spectra.append(tr[-1]);sel=np.flatnonzero(w>1e-11)
             sol.append(dict(sgn=sg,coordinates=m[filter[sel]].tolist(),weights=w[sel].tolist(),fit=tr))
-        rec=dict(clock=[th,bias],gated=len(filter),spectra=spectra)
+        rec=dict(parallel=delta,threshold=.6*(q['initial_sphere']+rr+delta),clock=[th,bias],gated=len(filter),spectra=spectra)
         short.append(rec);print('CLOCK',json.dumps(rec),flush=True)
-        if best is None or min(s[0] for s in spectra)>best['lower']:
+        if best is None or min(s[0] for s in spectra)-rec['threshold']>best['lower']-best['threshold']:
             best=dict(**rec,lower=min(s[0] for s in spectra),witnesses=sol)
     report=dict(scales=np.array(D).tolist(),best=best,clocks=short,controls=controls.tolist(),target_mean=target)
     (out/'physically-gated-material-measures-and-two-moment-cores.json').write_text(json.dumps(report,indent=2))
