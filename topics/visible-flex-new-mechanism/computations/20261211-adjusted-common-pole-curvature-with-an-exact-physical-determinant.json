@@ -36,30 +36,28 @@
     1.4
   ],
   "ys": [
-    0.00008,
-    0.002,
-    0.01,
-    0.087,
-    0.159,
-    0.238,
-    0.3028,
+    0.00015,
+    0.00152,
+    0.013,
+    0.175,
+    0.222,
+    0.309,
+    0.40565,
+    0.506,
+    0.781,
     0.917,
-    0.977,
-    0.989,
-    0.997,
-    0.987445,
-    0.896176,
-    0.0083575,
-    0.938893,
-    0.003930599999999999
+    0.97,
+    0.9869,
+    0.9935,
+    0.999
   ],
   "xs": [
-    0.2705078125,
-    1.6708984375,
-    2.62890625,
-    2.5,
-    0.783203125,
-    3.51953125
+    0.759765625,
+    0.3408203125,
+    3.87207,
+    2.74023,
+    2.99,
+    0.063
   ],
   "focus": 0.957,
   "radius": 1.49,
@@ -75,10 +73,10 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16529095488,
-      "zip": "b4cb994ee84d2cb7bb3e13380d08599182081b86420fbd426d3f329c14c3ee08",
-      "input": "annulus/compatible-pole-1.npz",
-      "sha": "d87eaa6c6b8718541cbb0fbcd8ff226079a03bb7b358b09fc2abdfda9486ab6b"
+      "input": "annulus/frozen-log-metric.npz",
+      "sha": "fb1f84412d268e195fbb7889ef9cfa751b602123860b6f422f86a2b17d3c72f3",
+      "id": 16538900846,
+      "zip": "d5d5fc3b8d2a2450b55821f9d74cc62d07f5176d7da97b5eb5af6fc0be731619"
     }
   ],
   "deps": [
@@ -99,14 +97,13 @@
     {
       "angles": 51,
       "off": [
-        0.029,
-        0.288,
-        0.595,
-        0.817
+        0.067,
+        0.463,
+        0.805
       ],
-      "offset": 0.469,
-      "steps": 17,
-      "mu": 0.000043,
+      "offset": 0.321,
+      "steps": 15,
+      "mu": 0.000085,
       "metric": 1,
       "excess": 0,
       "price": 3.5,
@@ -130,10 +127,10 @@
         0.938,
         1
       ],
-      "wall": 0.00145,
-      "wall_start": 0.971,
-      "wall_gap": 0.0054,
-      "focal_move": 0.13,
+      "wall": 0.0016,
+      "wall_start": 0.975,
+      "wall_gap": 0.0045,
+      "focal_move": 0.18,
       "time_controls": [
         0,
         0.193,
@@ -142,38 +139,40 @@
         0.838,
         1
       ],
-      "gauge": 0.537,
+      "gauge": 0.43,
       "chart_clocks": [
         0,
-        0.125,
-        0.25,
-        0.375,
+        0.15,
+        0.314,
         0.5,
-        0.625,
-        0.75,
-        0.875,
+        0.685,
+        0.846,
         1
       ],
       "weight": 690,
       "active_chart": {
-        "order": 5,
+        "order": 4,
         "panels": 64,
-        "angular": 22,
+        "angular": 21,
         "degree": 6,
-        "phase": 17
-      }
+        "phase": 13
+      },
+      "base_log": 0.73,
+      "above_log": 2.4,
+      "limit_log": 0.028,
+      "move_log": 0.9
     },
     {
-      "angles": 69,
+      "angles": 67,
       "off": [
-        0.099,
-        0.363,
-        0.607,
-        0.967
+        0.022,
+        0.265,
+        0.533,
+        0.873
       ],
-      "offset": 0.714,
-      "steps": 29,
-      "mu": 0.000014,
+      "offset": 0.842,
+      "steps": 23,
+      "mu": 0.000049,
       "metric": 1,
       "excess": 0,
       "price": 4,
@@ -200,10 +199,10 @@
         0.958,
         1
       ],
-      "wall": 0.00155,
-      "wall_start": 0.966,
+      "wall": 0.0021,
+      "wall_start": 0.976,
       "wall_gap": 0.0048,
-      "focal_move": 0.094,
+      "focal_move": 0.11,
       "time_controls": [
         0,
         0.193,
@@ -212,28 +211,32 @@
         0.838,
         1
       ],
-      "gauge": 0.29,
+      "gauge": 0.243,
       "chart_clocks": [
         0,
-        0.07,
-        0.189,
-        0.25,
-        0.375,
-        0.467,
-        0.591,
-        0.708,
-        0.824,
-        0.937,
+        0.075,
+        0.207,
+        0.303,
+        0.391,
+        0.5,
+        0.606,
+        0.725,
+        0.844,
+        0.93,
         1
       ],
       "weight": 980,
       "active_chart": {
-        "order": 6,
+        "order": 5,
         "panels": 128,
-        "angular": 28,
+        "angular": 32,
         "degree": 8,
-        "phase": 7
-      }
+        "phase": 8
+      },
+      "base_log": 0.79,
+      "above_log": 3.3,
+      "limit_log": 0.019,
+      "move_log": 0.66
     }
   ],
   "full": 22,
@@ -268,7 +271,7 @@
   "pole_curvature": -0.18593366258072866,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Use actual physical coordinates at every selected time. Enforce the conjugate value, first and second boundary and polar jets needed for C2 chart gluing. Fit one scalar comparison metric on the normalized material sphere, preserving the same pole and seam regularity. Freeze that entire metric and compare the full two-sided relative Gram spectrum and two signed Gaussian moment diagnostics under independent changes of space and time resolution. Price arbitrary interior registrations allowing a common rotation on all measured modes.",
+  "continuation": "Unfreeze the preceding scalar comparison and update it together with the actual sphere at all six time controls. Evaluate both relative log eigenvalues at every solving site in the true two-jet Green chart. Differentiate both forced scalar equations by their fluxes, the entire chart and its differential by forward substitution, and the reference metric by angular and radial derivatives in addition to its own coefficients. Preserve the two-jet correction in the collar and the actual polar determinant. At each output freeze everything again and verify the full two-sided relative eigenvalues and geometry.",
   "source_modes": 9,
   "source_radial": [
     0,
