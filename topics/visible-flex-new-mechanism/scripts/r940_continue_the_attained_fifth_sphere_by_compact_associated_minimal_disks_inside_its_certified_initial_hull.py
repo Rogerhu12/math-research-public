@@ -237,15 +237,15 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
                     g=sign*r*(n0@db+dd@dn-2*ev*(v@a)@dv)
                     cut(g,1,1.-abs(r*ev)+g@c)
             for i in np.argsort(-rr['dscore'])[:10]:
-                j=int(rr['endpoint'][i]);mirror=np.array([1.,1.,-1. if j>=len(q) else 1.]);j%=len(q)
-                dx=w[j,0]*mirror-w[i,0];d2=dx@dx
+                j=int(rr['endpoint'][i]);reflection=np.array([1.,1.,-1. if j>=len(q) else 1.]);j%=len(q)
+                dx=w[j,0]*reflection-w[i,0];d2=dx@dx
                 if d2<1e-18:continue
                 a=w[i,1:3];n0=rr['N'][i];dn=-a.T@np.linalg.solve(a@a.T,np.einsum('ibk,b->ik',D[i,1:3],n0))
-                der=mirror[:,None]*D[j,0]-D[i,0];val=2*r*(n0@dx)/d2
+                der=reflection[:,None]*D[j,0]-D[i,0];val=2*r*(n0@dx)/d2
                 g=np.sign(val)*(2*r*(n0@der+dx@dn)-2*val*(dx@der))/d2;cut(g,2,1.-abs(val)+g@c)
             nearest=np.asarray(rr['where']['material']);i=np.argmin(np.sum((q-nearest)**2,1))
-            cyone=cylinder(float(t),q[i:i+1]);one=w[i:i+1];mirror=np.array([1.,1.,-1.])
-            def price_cyl(x):return cyone(np.concatenate((x,x*mirror)))[0]
+            cyone=cylinder(float(t),q[i:i+1]);one=w[i:i+1];reflection=np.array([1.,1.,-1.])
+            def price_cyl(x):return cyone(np.concatenate((x,x*reflection)))[0]
             J=np.zeros((3,3))
             for k in range(3):
                 for l in range(3):
