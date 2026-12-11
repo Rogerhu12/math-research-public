@@ -78,12 +78,29 @@ class Form(Trial):
         df=lambda x:np.cos(x+mode*np.pi/2)
         freq=2*np.arange(k)+1
         scale=np.sqrt(freq*np.pi)
-        b0=f(np.outer(S,freq))/scale
-        b1=df(np.outer(S,freq))*freq/scale*jets[0][:,None]/K
+        # A regular angle at the tip and an arclength angle at the boundary
+        u=self.u
+        h=(1-u)**self.cfg["transition"]
+        hp=-self.cfg["transition"]*(1-u)**(self.cfg["transition"]-1)
+        beta=self.a[None,:]+np.outer(h,S-self.a)
+        bu=np.outer(hp,S-self.a)
+        ba=1+np.outer(h,jets[0]/K-1)
+        z=(1-u)/(1+(self.cfg["radial_decay"]-1)*u)
+        dz=-self.cfg["radial_decay"]/(1+(self.cfg["radial_decay"]-1)*u)**2
+        base=z[:,None]**freq/scale
+        dbase=dz[:,None]*freq*z[:,None]**(freq-1)/scale
+        arg=beta[:,:,None]*freq
+        bda=df(arg)*freq
+        b1=base[:,None,:]*bda*ba[:,:,None]
+        b0=base[:,None,:]*bda*bu[:,:,None]+dbase[:,None,:]*f(arg)
         R,Ru=self.radial
-        V=f(np.outer(self.a,self.freq));D=df(np.outer(self.a,self.freq))*self.freq
-        A=np.hstack([np.kron((1-self.u)[:,None],b1),np.kron(R,D)])
-        U=np.hstack([-np.tile(b0,(len(self.u),1)),np.kron(Ru,V)])
+        arg=beta[:,:,None]*self.freq
+        V=f(arg)
+        D=df(arg)*self.freq
+        def tensor(r,q):
+            return (r[:,None,:,None]*q[:,:,None,:]).reshape(beta.size,-1)
+        A=np.hstack([b1.reshape(-1,k),tensor(R,D*ba[:,:,None])])
+        U=np.hstack([b0.reshape(-1,k),tensor(Ru,V)+tensor(R,D*bu[:,:,None])])
         return A,U,k
     def form(self,t,h,block,grad=False):
         self.geometry(t,h)
