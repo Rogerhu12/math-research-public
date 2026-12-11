@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2159（The degree-ninety CM dilation obstruction and the regularized ordinary logarithm at the reference prime）**。以共同周期和分裂处的 Schrödinger 固定线排除裸次数无分裂因子的有限 CM 缩放边界。构造任意偶次数及在 19 处非单位尺度均适用的正则化全壳对数，排除零质量来源。有非零质量的假设恒等式可推全射线非零，R2161 另证该有限恒等式不存在。[完整证明](results/R2159-the-degree-ninety-cm-dilation-obstruction-and-the-regularized-ordinary-logarithm-at-the-reference-prime.md)。
+
 - **R2157（Any prescribed residual class line is the exact kernel in a cyclic prime-degree constant extension）**。任意指定线在循环 p 次域中是精确的主化核，可指定局部全裂。两个循环 p 次层统一主化原一层。单侧 F_m 的整个驯分量由一层循环 p^{m+O_p(1)} 扩张同时主化，原严格根保持独立且有全局单位代表。给出非零辅助素见证的底层范数下界。[完整证明](results/R2157-any-prescribed-residual-class-line-is-the-exact-kernel-in-a-cyclic-prime-degree-constant-extension.md)。
 
 - **R2156（Pruning single-division characters and disjointness at every proper residual index）**。从群的生成元中按整特征去掉高权，使辅助 p′ 剩余域所需指数降至 O(log p)。用 Robert 单位两旧符号的固定导数、有限 Gras 定理和高度界，证明密度一普通素数上只须指数至少二，且任意多个各自合格的 pro-p 辅助塔可同时条件化。[完整证明](results/R2156-pruning-single-division-characters-and-disjointness-at-every-proper-residual-index.md)。
