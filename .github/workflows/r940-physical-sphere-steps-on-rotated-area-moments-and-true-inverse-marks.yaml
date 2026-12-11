@@ -1,0 +1,237 @@
+name: Move the five real Hersch spheres with the same rotation for their area and their registered marks
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261211-common-rotated-spherical-area-moments-and-the-same-inverse-mark-correspondence.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_five_recentered_spheres_against_their_common_angular_area_moments_and_the_same_inverse_chart_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_thick_spherical_worlds_using_the_recentered_uniformization_response_of_their_area_covariances.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_one_positive_conformal_metric_to_independently_parameterized_spheres_on_the_actual_direct_movie.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_joint_time_and_angle_jacobian_of_the_spherical_movie_with_its_two_certified_marked_ends.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_complete_quadratic_physical_time_path_between_the_two_freely_changed_spherical_endpoints_and_its_signed_material_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_changed_spherical_endpoint_and_interpolate_its_two_steiner_moments_on_a_new_physical_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_material_map_of_the_full_gram_spherical_endpoint_and_its_two_signed_physical_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_both_physical_spheres_and_the_interior_of_their_direct_two_integral_movie_against_one_fixed_reference.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_centered_spherical_endpoint_and_a_smooth_material_map_by_the_two_complete_physical_gram_eigenvalues.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_changed_material_map_of_the_full_gram_spherical_endpoint_and_its_two_signed_physical_displacements.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_full_hersch_centered_charts_and_their_physical_area_on_the_two_integral_spherical_endpoints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_smooth_centered_angular_charts_on_the_two_integral_physical_spheres_and_price_their_rotation_invariant_area_data.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_two_invariant_physical_endpoint_using_centered_conformal_rotations_and_both_marked_intrinsic_route_banks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_both_ends_of_every_physical_material_mark_with_all_retained_intrinsic_routes_and_both_rigid_signs.py
+            /topics/visible-flex-new-mechanism/computations/20261211-common-rotated-spherical-area-moments-and-the-same-inverse-mark-correspondence.json
+            /topics/visible-flex-new-mechanism/scripts/r940_match_free_material_points_on_the_two_integral_spheres_by_intrinsic_windows_and_interpolate_them_by_complete_smooth_twists.py
+            /topics/visible-flex-new-mechanism/computations/20261211-unrestricted-window-compatible-marks-and-exact-twist-interpolation-on-the-two-integral-spheres.json
+            /topics/visible-flex-new-mechanism/scripts/r940_reselect_the_complete_macroscopic_configuration_under_both_intrinsic_distance_windows_before_a_joint_physical_step.py
+            /topics/visible-flex-new-mechanism/computations/20261211-two-sided-marked-distance-windows-on-the-explicit-thick-sphere-and-a-joint-physical-change.json
+            /topics/visible-flex-new-mechanism/scripts/r940_condense_the_spherical_trace_free_korn_response_before_moving_all_true_physical_and_material_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_the_actual_full_spherical_metric_ratio_by_inverting_the_transported_signed_gauss_density.py
+            /topics/visible-flex-new-mechanism/scripts/r940_restore_the_exact_area_and_mean_curvature_through_the_forty_two_physical_sphere_changes.py
+            /topics/visible-flex-new-mechanism/computations/20261211-exact-two-integral-steiner-adjustment-of-the-forty-two-spherical-world-changes.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_two_endpoint_diameters_and_signed_rigid_witnesses_for_the_new_595_segment_thick_spherical_motion.py
+            /topics/visible-flex-new-mechanism/computations/20261211-complete-diameter-and-signed-macro-on-the-second-certified-thick-spherical-motion.json
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_both_signed_normal_radii_on_the_connected_596_station_spheres_with_their_two_exact_steiner_integrals.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recheck_both_second_form_pencils_on_only_the_remaining_angles_of_the_explicit_595_segment_spherical_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_true_gauss_mass_curve_on_recentered_physical_sections_by_only_its_actual_stokes_contours.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_gauss_transgression_over_an_actual_continuous_polygonal_parabolic_cut.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_changing_curvature_sign_region_to_bound_true_mass_roots_between_the_measured_stations.py
+            /topics/visible-flex-new-mechanism/scripts/r940_complete_the_signed_parallel_regularity_on_every_box_of_the_continuous_three_integral_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_only_the_actual_cut_edges_to_high_order_on_the_proved_positive_mass_sphere.py
+            /topics/visible-flex-new-mechanism/computations/20261211-two-signed-pencils-on-the-connected-595-segment-analytic-sphere.json
+            /topics/visible-flex-new-mechanism/scripts/r940_use_the_chebyshev_interpolation_norm_and_sparse_focal_addresses_on_the_genuine_spherical_mass_level.py
+            /topics/visible-flex-new-mechanism/scripts/r940_separate_the_two_principal_curvatures_from_the_star_support_on_the_actual_remaining_mass_addresses.py
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_positive_principal_curvature_window_by_the_two_by_two_original_metric_pencil_on_the_true_spherical_mass_path.py
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_full_physical_focal_radius_by_correlated_steiner_differentials_on_the_recentered_mass_corridor.py
+            /topics/visible-flex-new-mechanism/computations/20261211-true-spherical-mass-radius-by-the-first-and-second-fundamental-form-pencil.json
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_spheres_on_the_connected_path_using_their_hersch_centered_area_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_select_three_actual_spherical_marks_for_an_exactly_conformal_normalization_and_price_the_remaining_scalar_density.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_intrinsic_lengths_of_the_three_conformal_marks_on_the_fully_thick_sphere_and_screen_other_triples.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_true_terminal_sphere_to_lengthen_every_retained_shortcut_between_its_two_actual_macro_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_true_shortest_path_shape_update_on_its_active_marked_chord_and_focal_constraints.py
+            /topics/visible-flex-new-mechanism/scripts/r940_exchange_the_true_angular_focal_contacts_of_the_chord_projected_spherical_endpoint.py
+            /topics/visible-flex-new-mechanism/scripts/r940_release_the_mark_pair_and_jointly_change_the_terminal_sphere_and_its_full_mobius_registration.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_full_tube_of_the_actual_terminal_spherical_shape_changes_over_their_complete_interpolation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_start_the_actual_marked_spherical_continuation_at_a_smaller_initial_diameter_and_reprice_the_remaining_tube.py
+            /topics/visible-flex-new-mechanism/scripts/r940_select_a_specific_true_mass_root_section_and_two_world_diameter_marks_for_the_physical_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_connect_the_actual_spherical_curvature_regions_before_selecting_the_entire_physical_time_path.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_a_continuous_spherical_bridge_by_scaling_each_physical_shape_change_against_in_between_focal_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_initial_terminal_and_three_quarter_spheres_using_their_actual_unmarked_shape_spectra.py
+            /topics/visible-flex-new-mechanism/scripts/r940_balance_both_focal_contacts_and_pay_for_the_offset_with_a_new_full_sphere_material_flow.py
+            /topics/visible-flex-new-mechanism/scripts/r940_update_every_time_section_of_the_three_integral_spheres_at_its_actual_signed_contacts.py
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_reduce_the_registered_metric_on_the_three_integral_positive_sphere_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_measure_the_balanced_signed_parallel_of_the_same_three_analytic_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_gauss_mass_of_the_actual_equal_moment_spheres_and_release_the_mark_trajectories.py
+            /topics/visible-flex-new-mechanism/computations/20261211-explicit-later-initial-section-and-two-mark-coordinates.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_complete_time_tube_and_the_new_material_clock_of_three_analytic_reciprocal_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_both_integrals_and_the_scale_and_offset_over_every_time_of_the_analytic_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_actual_balanced_parallel_normal_tube_and_both_diameters_by_continuous_cell_enclosures.py
+            /topics/visible-flex-new-mechanism/computations/20261211-global-certificate-for-the-balanced-parallel-analytic-sphere-movie.json
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_adjust_the_equal_moment_nonconvex_analytic_spheres_and_their_complete_positive_material_flow.py
+            /topics/visible-flex-new-mechanism/computations/20261211-joint-analytic-sphere-shapes-and-positive-material-clocks-at-two-constant-integrals.json
+            /topics/visible-flex-new-mechanism/scripts/r940_test_the_balanced_signed_parallel_spheres_by_four_mark_periods_and_smooth_normal_projection.py
+            /topics/visible-flex-new-mechanism/computations/20261211-certified-analytic-sphere-geometry-with-four-mark-period-projection.json
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_material_metric_and_steiner_moment_controls_on_the_analytic_reciprocal_sphere_movie.py
+            /topics/visible-flex-new-mechanism/computations/20261211-continuous-moment-integrals-on-the-spherical-sixth-degree-movie.json
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_a_common_radius_budget_on_three_whole_reciprocal_spheres_by_actual_mark_and_signed_curvature_constraints.py
+            /topics/visible-flex-new-mechanism/computations/20261211-three-analytic-reciprocal-spheres-with-a-convex-all-time-tube-budget.json
+            /topics/visible-flex-new-mechanism/scripts/r940_jointly_change_the_three_physical_nonconvex_rolling_spheres_and_their_positive_material_charts.py
+            /topics/visible-flex-new-mechanism/computations/20261211-joint-whole-sphere-physical-and-positive-clock-steps-at-the-repaired-curvatures.json
+            /topics/visible-flex-new-mechanism/scripts/r940_construct_hersch_centered_green_charts_on_the_three_complete_nonconvex_rolling_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_use_four_of_the_actual_hard_material_marks_as_branch_values_for_a_closed_torus_period_test.py
+            /topics/visible-flex-new-mechanism/scripts/r940_repair_the_three_nonconvex_rolling_spheres_at_their_actual_smooth_focal_peaks.py
+            /topics/visible-flex-new-mechanism/computations/20261211-local-true-curvature-repair-at-the-dense-rolling-sphere-addresses.json
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_dense_actual_smooth_normal_and_radial_jets_on_the_spectrally_corrected_nonconvex_rolling_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_adjust_an_entire_nonconvex_rolling_sphere_using_six_spectral_rows_two_moments_and_a_protected_axial_width.py
+            /topics/visible-flex-new-mechanism/scripts/r940_put_one_finite_common_negative_curvature_site_and_genuine_radial_physical_steps_in_the_opened_sphere.py
+            /topics/visible-flex-new-mechanism/computations/20261211-opened-sphere-common-finite-saddle-and-physical-radial-gram-corrections.json
+            /topics/visible-flex-new-mechanism/scripts/r940_carry_the_full_rolling_material_two_frame_and_invert_resistant_rays_by_a_convex_kernel_and_ball_program.py
+            /topics/visible-flex-new-mechanism/scripts/r940_recover_the_actual_anisotropic_entropy_rolling_surface_in_one_physical_ray_and_material_chart.py
+            /topics/visible-flex-new-mechanism/scripts/r940_select_signed_material_measures_inside_the_exposed_part_of_the_two_moment_rolling_closure.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_anisotropic_steiner_controls_on_finite_rolling_phase_intervals.py
+            /topics/visible-flex-new-mechanism/scripts/r940_select_roll_material_marks_under_the_certified_continuous_steiner_control_boxes.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_complete_opened_rolling_sphere_using_its_closed_laplace_spectrum_and_two_physical_moments.py
+            /topics/visible-flex-new-mechanism/scripts/r940_test_a_joint_area_and_mean_curvature_closure_with_the_true_retimed_material_roll.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_literal_entropy_core_area_parameters_and_mean_widths_by_polar_polyhedra.py
+            /topics/visible-flex-new-mechanism/computations/20261211-a-reverse-time-convex-core-family-with-one-complete-flat-marked-ball.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_a_common_area_window_for_moving_convex_rolling_cores_which_expose_an_entire_new_material_ball.py
+            /topics/visible-flex-new-mechanism/computations/20261211-dense-true-smooth-guards-for-the-entire-spectrally-updated-nonconvex-rolling-shell.json
+            /topics/visible-flex-new-mechanism/scripts/r940_follow_a_nonreturning_material_saddle_all_the_way_through_the_true_positive_rolling_sphere_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_carry_a_two_dimensional_compact_curvature_source_through_a_real_cylindrical_rolling_port_with_nonzero_outgoing_height_and_slope.py
+            /topics/visible-flex-new-mechanism/computations/20261211-a-broader-open-saddle-reaching-the-positive-cap-without-a-cylindrical-return.json
+            /topics/visible-flex-new-mechanism/scripts/r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets.py
+            /topics/visible-flex-new-mechanism/computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json
+            /topics/visible-flex-new-mechanism/scripts/r940_carry_the_true_free_exterior_displacements_in_the_two_rolling_material_frames.py
+            /topics/visible-flex-new-mechanism/computations/20261211-the-free-exterior-carried-in-two-rolling-frames-from-four-thick-physical-steps.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_single_rotating_saddle_and_its_gated_connected_material_sector.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_global_positive_material_clock_on_the_gated_rolling_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_actual_world_rays_of_the_gated_roll_with_parallel_surface_continuation.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_free_gated_exterior_by_an_ambient_field_with_a_certified_global_tube_budget.py
+            /topics/visible-flex-new-mechanism/computations/20261211-one-material-saddle-and-a-geometrically-gated-cylinder-with-a-longer-return.json
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_moving_long_return_and_all_cylindrical_winding_chords_of_the_two_ended_roll.py
+            /topics/visible-flex-new-mechanism/computations/20261210-a-phase-dependent-long-initial-return-of-two-rigid-planar-window-chains.json
+            /topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json
+            /topics/visible-flex-new-mechanism/computations/20261210-a-cropped-moving-rim-with-a-new-radial-seat-and-all-four-ball-tests.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_reach_radii_in_the_four_ball_bridge_test_for_the_cropped_roll.py
+            /topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_two_true_moving_planar_rim_arcs_and_a_finite_right_return_dent.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_finite_mixed_bour_finger_on_a_complete_thick_moving_surface.py
+            /topics/visible-flex-new-mechanism/scripts/r940_check_all_directrix_pairs_and_the_common_moving_planar_sector_of_the_short_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_a_genuinely_nonround_moving_material_rim_and_its_common_straight_side.py
+            /topics/visible-flex-new-mechanism/scripts/r940_build_an_asymmetric_flat_u_disk_with_a_true_open_center_and_two_signed_mark_certificates.py
+            /topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_explicit_convex_parallel_body_behind_two_separately_moving_planar_rim_arcs.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_initial_diameter_and_both_registered_signs_at_the_two_exact_gauss_mass_roots.py
+            /topics/visible-flex-new-mechanism/scripts/r940_validate_both_steiner_moments_over_the_continuous_positive_mass_root_of_the_192_step_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_implicit_positive_gauss_mass_parameter_over_the_complete_spherical_movie.py
+            /topics/visible-flex-new-mechanism/computations/20261211-actual-marked-parallels-at-the-two-exact-positive-mass-roots-of-the-sphere.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy python-flint scipy numba
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-time-three-integral-sphere-contact-updates
+          run-id: 48761898094
+          github-token: ${{ github.token }}
+          path: parent/sections
+      - uses: actions/download-artifact@v4
+        with:
+          name: balanced-three-integral-spheres-and-restored-marked-motion
+          run-id: 48765064136
+          github-token: ${{ github.token }}
+          path: parent/balanced
+      - uses: actions/download-artifact@v4
+        with:
+          name: genuine-positive-gauss-roots-on-the-recentered-physical-stokes-contours
+          run-id: 48795010432
+          github-token: ${{ github.token }}
+          path: parent/roots
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-terminal-sphere-with-exchanged-angular-focal-contacts
+          run-id: 48825022818
+          github-token: ${{ github.token }}
+          path: parent/focus
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-time-angle-tube-margins-on-the-terminal-physical-changes
+          run-id: 48829989802
+          github-token: ${{ github.token }}
+          path: parent/saved-physical-tube
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-start-time-and-mark-pair-of-the-forty-two-step-sphere
+          run-id: 48833658732
+          github-token: ${{ github.token }}
+          path: parent/concrete-start
+      - uses: actions/download-artifact@v4
+        with:
+          name: free-mobius-geometry-and-marks-of-the-changed-physical-sphere
+          run-id: 48829394550
+          github-token: ${{ github.token }}
+          path: parent/free-mobius
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-two-integral-steiner-continuation-of-the-physical-sphere
+          run-id: 48836905300
+          github-token: ${{ github.token }}
+          path: parent/two-invariant-endpoint
+      - uses: actions/download-artifact@v4
+        with:
+          name: centered-conformal-rotation-and-literal-physical-sphere-updates
+          run-id: 48849601773
+          github-token: ${{ github.token }}
+          path: parent/changed-endpoint
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-registered-spherical-metric-with-exchanged-physical-contacts
+          run-id: 48863228131
+          github-token: ${{ github.token }}
+          path: parent/object
+      - uses: actions/download-artifact@v4
+        with:
+          name: changed-both-ends-and-the-actual-direct-spherical-movie
+          run-id: 48867164560
+          github-token: ${{ github.token }}
+          path: parent/direct
+      - uses: actions/download-artifact@v4
+        with:
+          name: whole-time-geometric-proof-of-the-new-direct-spherical-movie
+          run-id: 48871045551
+          github-token: ${{ github.token }}
+          path: parent/end-witness
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-joint-time-and-angular-material-volume-map-of-the-direct-sphere
+          run-id: 48872855610
+          github-token: ${{ github.token }}
+          path: parent/all-material-times
+      - uses: actions/download-artifact@v4
+        with:
+          name: five-true-spheres-and-a-common-positive-conformal-metric
+          run-id: 48870537279
+          github-token: ${{ github.token }}
+          path: parent/saved-coordinate-charts
+      - uses: actions/download-artifact@v4
+        with:
+          name: centered-uniformization-covariance-and-joint-physical-sphere-corrections
+          run-id: 48875644306
+          github-token: ${{ github.token }}
+          path: parent/last-five-shapes
+      - name: Fit the spherical moments and the true inverse terminal marks on the new physical movie
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_move_the_five_recentered_spheres_against_their_common_angular_area_moments_and_the_same_inverse_chart_marks.py topics/visible-flex-new-mechanism/computations/20261211-common-rotated-spherical-area-moments-and-the-same-inverse-mark-correspondence.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: real-spherical-area-spatial-moments-and-the-same-registered-motion
+          path: report/
