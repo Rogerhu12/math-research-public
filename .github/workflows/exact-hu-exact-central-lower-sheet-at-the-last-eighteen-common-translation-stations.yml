@@ -1,0 +1,57 @@
+name: Close the eighteen retained Hu stations against all true fixed lower feet
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-hu-exact-central-lower-sheet-at-the-last-eighteen-common-translation-stations.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bounds:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: c363e343ee200f564d681afd57b56c43f12ca497
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_hu_material_amplitude_against_one_common_translation_of_the_entire_fixed_lower_sheet.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_eighteen_remaining_material_stations_for_the_same_half_unit_translation_of_the_hu_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_eliminate_the_full_sphere_of_terminal_displacement_directions_for_every_attained_initial_hu_cap_station.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the measured vertices and certified triangle transfer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p physical cover previous results
+          gh api repos/${{ github.repository }}/actions/artifacts/16539257359/zip > physical.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16542464889/zip > cover.zip
+          echo 'ba19cf4b0777a4ddc741632971bf0319fe29931f86041bff26dabe6b13f3b5b0  physical.zip' | sha256sum -c -
+          echo '2e04204ddb3af24e75ea2cb66cfd5daca04fbbc10c4ed1ad3422483907c8ca33  cover.zip' | sha256sum -c -
+          python -m zipfile -e physical.zip physical
+          python -m zipfile -e cover.zip cover
+          gh api repos/${{ github.repository }}/actions/artifacts/16565218760/zip > previous.zip
+          echo '3ec2fb87457f182c32f053413a932616291179720b9786b80a55f872b738fef8  previous.zip' | sha256sum -c -
+          python -m zipfile -e previous.zip previous
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Apply the path balls and signed forbidden distances at the same first crossing
+        run: |
+          python topics/visible-flex-new-mechanism/scripts/r940_certify_the_eighteen_remaining_material_stations_for_the_same_half_unit_translation_of_the_hu_sphere.py physical cover previous results
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: last-eighteen-physical-hu-stations-${{ github.run_id }}
+          path: results
+          if-no-files-found: error
+          retention-days: 30
