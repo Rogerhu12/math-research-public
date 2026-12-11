@@ -1,6 +1,6 @@
 # R2154. A radially banded physical fit on the same initial sphere
 
-**Elimination formula and numerical evidence.** Hold the metric and material coordinates of [R2150](R2150-uniform-gram-control-on-the-fine-physical-sphere.md) fixed. At two diagnostic times add a new Cartesian position field to its third-level movie. This experiment uses no fourth-level corrections. It tests whether the old angular or radial resolution is responsible for the residual. It gives independent time sections, without a continuous-time claim.
+**Numerical evidence with a rim truncation.** See [R2158](R2158-rim-support-in-the-radial-normal-operator.md) for the correction to the normal operator. Hold the metric and material coordinates of [R2150](R2150-uniform-gram-control-on-the-fine-physical-sphere.md) fixed. At two diagnostic times add a new Cartesian position field to its third-level movie. This experiment uses no fourth-level corrections. It tests whether the old angular or radial resolution is responsible for the residual. It gives independent time sections, without a continuous-time claim.
 
 ## Space and exact endpoint constraints
 
@@ -18,9 +18,9 @@ with $W$ the weighted whitened Gram differential. For the normal entry joining $
 $$
  \sum_q Q_{fu}(i,q)Q_{gv}(j,q)\sum_\alpha W_{\alpha fu}(r,q)W_{\alpha gv}(r,q).
 $$
-This is just expansion of the normal product. Only $0\le s\le5$ is needed below the radial block diagonal. The final control substitution is a congruence. In scattering a single lower triangle, an off-diagonal pair collapsing to a diagonal contributes twice. The six block rows of width $3L$ fit in $18L$ stored lower diagonals including the main one. Fixed empty slots are damped independently. There are $(n_x+n_y+7)3L$ scalar slots in total.
+This is just expansion of the normal product. The program retained $0\le s\le5$ below the radial block diagonal. At the seam this discards terms at distances six and seven, so the solve here is for the truncated matrix. The final control substitution is a congruence. In scattering a single lower triangle, an off-diagonal pair collapsing to a diagonal contributes twice. The six block rows of width $3L$ fit in $18L$ stored lower diagonals including the main one. Fixed empty slots are damped independently. There are $(n_x+n_y+7)3L$ scalar slots in total.
 
-Use the damped normal inverse $H^{-1}$ and project a solution $y$ along $H^{-1}b$ to $b^Ty=0$ for the marked row $b^T$. This solves the constrained equations by substitution. The second right-hand side is the actual quadratic residual left by the first step, using the same weight and normal factor. If the two increments are $y,v$, update by $hy+h^2v$. The residual scale $s$ is the mean of squared whitened Frobenius errors plus $10^{-24}$. Multiply rows by $\min(5000,(1+|r|^2/s)^{p/4-1/2})$. Use diagonal damping $\mu$ times the normal diagonal floored at $10^{-6}$. The six triples $(p,h,10^{12}\mu)$ are
+In this run use the truncated damped normal inverse $H^{-1}$ and project a solution $y$ along $H^{-1}b$ to $b^Ty=0$ for the marked row $b^T$. This solves the constrained equations by substitution. The second right-hand side is the actual quadratic residual left by the first step, using the same weight and normal factor. If the two increments are $y,v$, update by $hy+h^2v$. The residual scale $s$ is the mean of squared whitened Frobenius errors plus $10^{-24}$. Multiply rows by $\min(5000,(1+|r|^2/s)^{p/4-1/2})$. Use diagonal damping $\mu$ times the normal diagonal floored at $10^{-6}$. The six triples $(p,h,10^{12}\mu)$ are
 $$
  (2,1,3),\ (2,1,.3),\ (3,.8,.2),\ (4,.6,.3),\ (6,.4,.7),\ (9,.22,1).
 $$

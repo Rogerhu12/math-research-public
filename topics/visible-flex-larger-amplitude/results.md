@@ -253,3 +253,5 @@
 - [R2171](results/R2171-a-common-one-ppm-bound-for-all-convex-fourth-level-motions-on-the-fixed-sphere.md) Every convex combination with the three fourth-level corrections obeys the fixed initial form to .869 ppm on both shoulders and .02633 ppm on the disks.
 
 - [R2257](results/R2257-full-curvature-and-normal-tubes-for-the-fourth-level-convex-family.md) closes every curvature box for the fourth-level convex family and proves full-time reach at least 0.3308 for every allowed choice of weights.
+
+- [R2158](results/R2158-rim-support-in-the-radial-normal-operator.md) R2154 used a truncated symmetric matrix. Enforcing the three seam jets couples radial controls seven indices apart. The full lower band requires eight block diagonals.
