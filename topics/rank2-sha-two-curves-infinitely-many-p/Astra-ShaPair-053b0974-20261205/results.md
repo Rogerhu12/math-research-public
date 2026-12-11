@@ -505,3 +505,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.621.** [A common infinite sequence of inert study primes for almost every fixed split tower](results/R57-621.md). 用Bombieri–Vinogradov、线性下筛与四生成元碰撞界证明，每个大二倍区间有至少常数乘X/log²X个惰性p，使范数至X^(1/100)的分裂塔至多十二条不能生成完整周期。可取一列p让至多十二条之外每条固定塔最终同时适用，两行的整列重排相同。
 
 - **R57.622.** [A logarithmic archimedean bound for the full algebraic entries on both rows](results/R57-622.md). 两行保留全部角和全部极点，固定次数算子给精确表示。核的共同奇异项由椭圆留数定理消去，分点采样不碰奇点。用酉等距和局部傅里叶估计，原复绝对值从O(√Na)降到O(1+log Na)，故每个固定塔仅线性增长，未推给所有共轭。
+
+- **R57.623.** [Small mean square over all embeddings of the two algebraic families](results/R57-623.md). 对原两行的完整代数数，全部共轭的均方根在任意定向分母为Na的任意小幂以内，单素幂塔上为O((1+log Na)²)。证明含平滑因子的最短向量相关界和极点因子的双坐标短和界。前n层和的无穷处正对数平均仅O(log n)。
