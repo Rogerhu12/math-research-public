@@ -1,8 +1,8 @@
-name: Check the cropped disk and the new carrier with two rigid boundary arcs
+name: Enclose the moving long return and compare its global travel distances
 on:
   push:
     paths:
-      - topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json
+      - topics/visible-flex-new-mechanism/computations/20261210-a-phase-dependent-long-initial-return-of-two-rigid-planar-window-chains.json
 permissions:
   contents: read
 jobs:
@@ -13,6 +13,8 @@ jobs:
         with:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_moving_long_return_and_all_cylindrical_winding_chords_of_the_two_ended_roll.py
+            /topics/visible-flex-new-mechanism/computations/20261210-a-phase-dependent-long-initial-return-of-two-rigid-planar-window-chains.json
             /topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json
             /topics/visible-flex-new-mechanism/computations/20261210-a-cropped-moving-rim-with-a-new-radial-seat-and-all-four-ball-tests.json
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_all_reach_radii_in_the_four_ball_bridge_test_for_the_cropped_roll.py
@@ -28,17 +30,14 @@ jobs:
           python-version: '3.12'
       - name: Install directed arithmetic
         run: |
-          python -m pip install --only-binary=:all: numpy python-flint
-      - name: Check the new closed moving geometry and all conservative radii
-        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_all_reach_radii_in_the_four_ball_bridge_test_for_the_cropped_roll.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-a-cropped-moving-rim-with-a-new-radial-seat-and-all-four-ball-tests.json report/cropped
-      - name: Enclose the new two-arc physical carrier and both saddle graphs
+          python -m pip install --only-binary=:all: numpy python-flint scipy
+      - name: Enclose the winding paths, all radii and the moving physical return
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_moving_long_return_and_all_cylindrical_winding_chords_of_the_two_ended_roll.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-a-phase-dependent-long-initial-return-of-two-rigid-planar-window-chains.json report/long
+      - name: Find actual comparison paths and free exterior point constraints
         if: ${{ !cancelled() }}
-        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_two_true_moving_planar_rim_arcs_and_a_finite_right_return_dent.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json report/two
-      - name: Evaluate the single smooth whole-body reference at independent directions
-        if: ${{ !cancelled() }}
-        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_evaluate_the_explicit_convex_parallel_body_behind_two_separately_moving_planar_rim_arcs.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-two-moving-planar-rim-arcs-and-a-second-signed-exterior-disk.json report/whole
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_moving_long_return_and_all_cylindrical_winding_chords_of_the_two_ended_roll.py topics/visible-flex-new-mechanism/computations/20261210-two-signed-witnesses-and-a-complete-rolling-kernel-for-the-short-flat-disk.json topics/visible-flex-new-mechanism/computations/20261210-a-phase-dependent-long-initial-return-of-two-rigid-planar-window-chains.json report/paths paths
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: cropped-and-two-rigid-arc-worlds-with-actual-curved-rim-jets
+          name: a-moving-long-return-and-the-full-unknown-point-comparisons
           path: report/
