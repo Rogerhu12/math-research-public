@@ -1,5 +1,5 @@
 {
-  "entry": "fit_active_tensor_directions_of_the_returned_trivariate_quartic.py",
+  "entry": "fit_true_interior_volume_preserving_material_and_physical_world_cubic_together.py",
   "programs": {
     "world.py": [
       "scripts/r940_integrate_the_physical_second_jet_across_a_bour_return_and_bound_the_full_six_phase_material_strain.py",
@@ -360,13 +360,21 @@
     "fit_active_tensor_directions_of_the_returned_trivariate_quartic.py": [
       "@/r940_use_the_full_spectral_directions_on_the_already_changed_spatial_cubic_quartic_torus.py",
       "75319c0541d9a117f5d380d8a0cae3d7c35435e3"
+    ],
+    "fit_true_interior_volume_preserving_material_and_physical_world_cubic_together.py": [
+      "@/r940_release_full_interior_material_shears_jointly_with_world_control_on_the_twice_changed_spatial_quartic_torus.py",
+      "b566cef7c08c769f2fd9368e74eb063deebcae56"
+    ],
+    "attained_two_cubic_world_and_harmonic_clock_before_free_interior_registration.py": [
+      "topics/visible-flex-new-mechanism/computations/r940-bind-the-two-attained-cubic-quartic-worlds-before-joint-interior-material-relaxation.py",
+      "910db56d7e110188b7674bc3b58a582171e3af33"
     ]
   },
   "previous": [
     16175694743,
     "afce175d8c1a94c14d61fc80f335dd5956d44b1fda2beae619d4ca0be0240616"
   ],
-  "subject": "Actual selected fifth trivariate field, a second physical cubic with all three registered Gram components and both signed curvature and chord prices",
+  "subject": "Actual second trivariate world choice 16, joint full Cartesian and unrestricted interior area-preserving material shears retaining the signed real endpoint clock",
   "additional_previous": [
     [
       16179384245,
@@ -415,6 +423,10 @@
     [
       16573666973,
       "8f1e2f3ad10939ef9e1eb629604e4f0b7dfc3a33858590a692cce1dc62be93dc"
+    ],
+    [
+      16574894315,
+      "4f2377bc8dbbb183dea03ddb33113f78005a517ce0341c8e949179bcab051d8a"
     ]
   ],
   "restore_members": [
@@ -428,9 +440,9 @@
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts",
   "actual_finished_parent": {
     "workflow_id": 445098604,
-    "run_id": 48886532622,
-    "head_sha": "bdf69e138dfd2928818a7df1bbbd6f4b41ceb00e",
-    "artifact_name": "integrated-physical-torus-48886532622"
+    "run_id": 48891921363,
+    "head_sha": "57531bb61a28658f863a5ff975d956e2c886f113",
+    "artifact_name": "integrated-physical-torus-48891921363"
   },
   "named_previous_members": {
     "16564344864": {
@@ -470,6 +482,10 @@
     "16574894315": {
       "registered_fixed_and_induced_full_tensors_of_new_trivariate_physical_fields_on_the_quartic_torus.json": "registered_fixed_and_induced_full_tensors_of_new_trivariate_physical_fields_on_the_quartic_torus.json",
       "complete_trivariate_cubic_physical_fields_and_true_harmonic_material_clock_on_the_quartic_torus.npz": "complete_trivariate_cubic_physical_fields_and_true_harmonic_material_clock_on_the_quartic_torus.npz"
+    },
+    "16578499182": {
+      "fixed_metric_and_signed_geometry_after_spectral_exchange_on_the_changed_spatial_quartic.json": "fixed_metric_and_signed_geometry_after_spectral_exchange_on_the_changed_spatial_quartic.json",
+      "second_trivariate_quartic_world_fields_from_active_registered_eigenvectors.npz": "second_trivariate_quartic_world_fields_from_active_registered_eigenvectors.npz"
     }
   }
 }
