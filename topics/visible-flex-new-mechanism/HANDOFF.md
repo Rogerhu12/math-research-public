@@ -8,9 +8,7 @@
 
 ## A root　运动鞍腰与水平整盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/252ce38b52c48782d5b5242dc2bfc38fcc8267bd/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
-
-[整盘面积势](notes/R940-the-full-physical-area-potential-solve-and-its-attained-two-jet-residuals.md) 真实Hess峰4.09降到.346686，norm差.032497，仍焦1.177093；现从实末场精确共用极点Gauss喷。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/d2879ab6abc039c4fedf5701be6baefe354cad3b/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。现已证整球初径<2.958991、.296球和双幅。共同g已封6%上界，仍须实解及固定输入加密。
 
 [旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
 
@@ -21,6 +19,8 @@
 [共同与物理极点相容修正](results/R940-a-regular-common-tensor-correction-and-an-exact-polar-determinant-remove-the-fixed-pole-obstruction.md) 新共同 aa 添−(κ−κold)L²r²y³e^(−48r)/3取κ=−.2，物理极 H 由sinh/cosh全时detκ，完整M与三次XYZ仍自由，实续48721737757。
 
 [水平支撑总H的严格凸式](results/R940-total-mean-curvature-is-a-strictly-convex-functional-of-horizontal-support-with-fixed-height.md) 固定z、z_u>0的真镜球 ∫Hmean=2πH+∫h_u atan(h_u/z_u)；非恒affine h与光滑等距总H不变相冲突，改解面积/总H双标量隐式物理修正。
+
+[双全局隐式物理续算](notes/R940-two-global-physical-integrals-are-matched-by-an-actual-implicit-support-correction.md) 真数组两控解面积/总H，9时根雅可比最小奇异值>.9246，粗细积分差<1.34e−15；已承接1279维末解成1280维非线性物理时间，仍欠全g。
 
 ## B global　卷盘与完整外壳
 
