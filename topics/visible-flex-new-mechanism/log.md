@@ -580,3 +580,5 @@
 - 2026-12-11 22:46:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[原中盘奇偶响应](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-two-center-equations-in-actual-disk-coordinates) 904奇933偶，投影邻盘二阶峰.7922→.1332却使邻时焦比>1.70。改联解中盘及各姿态曲率。
 
 - 2026-12-11 22:47:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定中心放开腰极](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#releasing-the-waist-and-pole-variables-at-fixed-center) 33066元，145钟峰.0048484；315角格约.0048734，试管.29865焦1.00066，须重修肩部。
+
+- 2026-12-11 22:52:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 已在[整时验证的先行试算](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#limited-covers-preceding-the-36-chord-certificate)补记两个仅径分裂时未封的覆盖。为复原实际控盘、整域有向检验、中心奇偶试验及真实谱联解，更新 .github/workflows/arclength-oval-direct-physical-positions.yml 的输入选择和相应数值依赖。
