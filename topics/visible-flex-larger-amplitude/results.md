@@ -258,3 +258,5 @@
 - [R1780](results/R1780-a-closed-embedded-motion-with-two-moving-metric-poles-and-a-spatial-waist.md) joins the actual thick endpoints by a closed embedded sphere motion with exact angular metric everywhere, all three entries on the spatial waist and both polar disks, positive full-Euclidean image separation and uniformly positive qualitative reach. The free annuli retain two metric errors.
 
 - [R1784](results/R1784-mean-mixed-strain-on-the-embedded-motion-and-exact-latitude-centers.md) realizes the exact mean mixed metric on each latitude of the embedded three-patch motion. The two remaining normalized strains give an explicit globally minimized quartic in the center speed. Four continuous material fits still miss one ppm.
+
+- [R1787](results/R1787-a-common-metric-in-normalized-arclength-with-fixed-endpoint-chords.md) reduces a time-dependent band with common angular speed to two shared dimensionless fields and one scalar circumference. Four joint fits kept the endpoint half-chord gap .6456773 and the angular metric through 17 checked times, with large radial and mixed discrepancies.

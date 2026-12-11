@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 5efa2aba32bb180aeea9ede53e400a34ae376ef8
+Latest README comparison: 1621e1e87a22df08a864e972d943f977b0e894c9
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/acc6f47187a18ca5c425db2e6b6f1819f37a91a9/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -23,3 +23,5 @@ Latest README comparison: 5efa2aba32bb180aeea9ede53e400a34ae376ef8
 [R1780](results/R1780-a-closed-embedded-motion-with-two-moving-metric-poles-and-a-spatial-waist.md) joins the actual thick endpoints by a closed embedded sphere motion with exact angular metric everywhere, all three entries on the spatial waist and both polar disks, positive full-Euclidean image separation and uniformly positive qualitative reach. The free annuli retain two metric errors.
 
 [R1784](results/R1784-mean-mixed-strain-on-the-embedded-motion-and-exact-latitude-centers.md) realizes the exact mean mixed metric on each latitude of the embedded three-patch motion. The two remaining normalized strains give an explicit globally minimized quartic in the center speed. Four continuous material fits still miss one ppm.
+
+[R1787](results/R1787-a-common-metric-in-normalized-arclength-with-fixed-endpoint-chords.md) reduces a time-dependent band with common angular speed to two shared dimensionless fields and one scalar circumference. Four joint fits kept the endpoint half-chord gap .6456773 and the angular metric through 17 checked times, with large radial and mixed discrepancies.
