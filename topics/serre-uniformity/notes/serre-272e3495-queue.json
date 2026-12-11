@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests",
+  "summary": "将多目标高度不等式推广到二进、层素数和无穷处。在 2 用五阶点正规式，在 p 缩放局部参数并兼容同源运输，在复处沿固定周期圆盘同时控制所有测试商的导数。",
+  "gap": "尚须将这些局部记录和一切非对齐的实际 CM 共轭类结合，不能默认所有 CM 标架都与原 Cartan 对齐。",
+  "more": "对固定 CM 阶的全部接触应用加权除数算子，并检查素因子支撑及 Frobenius 限制。",
+  "msg": "extend the marked jet records to two the level prime and the complex place"
+ }
+]
