@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-power-sized-even-trace-matching-from-the-height-at-all-cusps-and-cyclotomic-logarithms",
+  "summary": "若 h(J)≥p^{2+δ}，不同素数、CM 序与四维极化的偶迹分解匹配至少为 c·p^κ，任意固定 0<κ≤1、κ<2δ。δ>1/2 已达线性。关键是圆分首项对短乘法关系的二范数下界，同时计入所有真极及无穷处。",
+  "gap": "仍没有统一限制匹配长度，且 h(J)≤p^{2+o(1)} 时此幂次提升不适用。",
+  "more": "比较大匹配与纯虚端环判别式的容量，另找小高度情形的独立输入。",
+  "msg": "force a power-sized even-trace matching from the height and cyclotomic Fourier bounds"
+ }
+]
