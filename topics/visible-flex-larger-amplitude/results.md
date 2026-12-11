@@ -225,3 +225,5 @@
 - [R1909](results/R1909-closing-the-moving-counterturn-sectors-with-pointwise-fixed-material-area.md) All eight R1905 faces close by a labelled ambient isotopy, initial hull compression and sector area registration. The complete sphere has initial diameter below 9.99, fixed area form, full metric on the prescribed strips and both motion witnesses. The other two metric equations and quantitative reach remain open.
 
 - [R1913](results/R1913-one-counterturn-sector-with-exact-collars-and-a-five-phase-metric-and-thickness-test.md) An explicit counterturn face chart matches actual smooth collars and permits dense interior perturbations. Both five-phase circular-limit fits finished with shifted metric errors above .57 and positive rolling deficits.
+
+- [R1872](results/R1872-periodic-cartesian-coordinates-and-a-uniform-frame-bound-for-the-moving-polar-cap.md) develops the full moving positive cap from its fixed physical height controls. The true balanced rim has a uniform position error below 0.000214 and a unit-frame error below 0.000108 against the centered comparison. Two finite Cartesian disk realizations retain all six boundary jets for attachment.
