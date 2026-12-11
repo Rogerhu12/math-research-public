@@ -376,3 +376,19 @@ For a new physical crown direction, put \(R=1.055,\ \chi=(1-|x|^2/R^2)_+^3,\ v=z
  (x,z)\longmapsto \left(x+.53R\,\chi\, b/\sqrt{1+|b|^2},z\right)
 \]
 is centrally odd and equals the identity for \(|x|\ge R\). Its horizontal displacement at each fixed height has Lipschitz constant at most \(.53\cdot96/(25\sqrt5)<.911\), so it is a global \(C^2\) diffeomorphism for all coefficient values. The zero-height slice and both true rims are fixed. The full metric, curvature, signed witnesses and both-foot geometry are evaluated on the new position. [Physical crown map and its two-jet](../scripts/r940_displace_the_attained_upper_and_lower_hu_crowns_in_opposite_horizontal_directions_while_fixing_their_true_rim.py)
+
+### Opposite crown translations and the signed terminal witnesses
+
+The release of the horizontal crown translations was evaluated independently at 177 angular samples and 128 material longitudes. On this new grid the previously retained field has Gram error 2.878954, focal ratio 4.358796, ordinary ratio 4.282384, opposite ratio 1.782289, and proper/improper witnesses .762110/1.054031. A horizontal-only step changes them to 2.790779, 4.029994, 3.953056, 1.671036, and .758586/1.060919. Joint variation of all twenty coefficients in the other start reaches 2.687212, 3.623716, 3.582340, 1.515072, and .738797/1.060901. The other joint field has the smallest sampled focal ratio 3.539925. The unchanged rigid rim evaluates to .857963 in all cases. The terminal marks and geometric deficits still require simultaneous improvement. [Complete saved two-crown coefficients](https://github.com/Rogerhu12/math-research-public/actions/runs/48895120465), ZIP SHA256 4aa41014e89bc220c0bd19af1df99616766577b13eebda4c36a6a5c351f46e21.
+
+For the next physical correction, take the two true registered tangent rows \(T\), the initial target \(g_0\), and the current oriented second form \(B\) at a chosen point \(p\). With \(G=TT^\top,\ U=G^{-1/2}T\), the symmetric tangential change
+\[
+ L=U^\top\big[(G^{-1/2}g_0G^{-1/2})^{1/2}-I\big]U
+\]
+fixes the normal and gives \(T(I+L)^2T^\top=g_0\). The finite construction caps \(\|L\|\) at .39 and recalculates \(G'=T(I+L)^2T^\top\). Clamp each eigenvalue of \(G'^{-1/2}BG'^{-1/2}\) to \([-.94/r,.94/r]\), conjugate back by \(G'^{1/2}\) to obtain \(B'\), and put \(C=T^\top G^{-1}(B'-B)G^{-1}T\). In a ball of radius \(R\) around \(p\), with \(d=x-p,\ w=(1-|d|^2/R^2)_+^4\), the literal ambient displacement
+\[
+ w\left(Ld+\tfrac12(d^\top C d)n\right)
+\]
+fixes the center, yields the selected tangent change, and has second form \(B'\) there. The value of the second derivative of the material longitude itself can be omitted when computing \(B\), since it multiplies a tangent vector even after the ambient change.
+
+The global derivative norm of this displacement is bounded by \(\|L\|+.373R\|C\|\). The linear radial derivative has maximum absolute eigenvalue one. The quadratic cutoff is controlled by \(\max_{0\le u\le1}\sqrt u(1-u)^3(1+3u)<.371\). Its displacement norm is at most \(.21R\|L\|+.041R^2\|C\|\). At each time knot use spatially disjoint balls and their antipodes, with radius limited by the distance to the fixed cylinder. Nonnegative interpolation between adjacent time knots preserves the same Lipschitz bound below .84, and the zero initial field fixes the initial metric. A center's prescribed derivatives apply at its own knot and full gain. All transition regions, intermediate times and both types of feet still require their own evaluation. [Physical moving-patch implementation](../scripts/r940_match_the_true_registered_tangent_metric_and_both_principal_curvatures_on_moving_hu_cap_patches.py)
