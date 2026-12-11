@@ -270,7 +270,7 @@ jobs:
           items=[line.split() for line in manifest]
           items+=[(str(z['id']),z['sha256'],'auxiliary') for z in cfg['additional_physical_archives']]
           extra_sections=len(incoming)-1 if pinned and cfg['stage']=='free_axes' else 0
-          if len(items)!=54+{'angles':1,'height':2,'fibers':4,'star':2,'radial':5,'square':6,'circles':7,'free_axes':6}[cfg['stage']]+extra_sections+int(polar)+int(cfg.get('continue_both_true_feet',False))+int(cfg.get('continue_third_order_waist',False)):
+          if len(items)!=54+{'angles':1,'height':2,'fibers':4,'star':2,'radial':5,'square':6,'circles':7,'free_axes':6}[cfg['stage']]+extra_sections+int(polar)+int(cfg.get('continue_both_true_feet',False))+int(cfg.get('continue_third_order_waist',False))+int(cfg.get('include_displaced_contacts_in_every_trial',False)):
               raise ValueError('unexpected physical coefficient sets')
           for u,dest_hash,dest in items:
               if not u.isdecimal() or len(dest_hash)!=64 or any(x not in '0123456789abcdef' for x in dest_hash):
