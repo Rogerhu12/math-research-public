@@ -1,4 +1,4 @@
-"""Repair the actual focal overrun of a retained three-field world and reprice its entire fixed tensor."""
+"""Change the measured tensor peaks and focal sites of the retained harmonic-density world."""
 from pathlib import Path
 import json
 import numpy as np
@@ -86,10 +86,15 @@ def main():
     first=data(q0)
     for ix in branches:
         oldm=proof(ix);r=np.nextafter(float((arb(oldm['D'])/10).upper()),np.inf)
-        path=paths[ix];records=[]
+        path=paths[ix];records=[];spectral=[]
+        qs=fit.unique_rows(np.vstack((qheld[::4],spots[:,1:3],fit.points((43,47),.519))))
+        spack=data(qs);WW0=np.linalg.inv(np.linalg.cholesky(ref.at(qs)))
+        for t in np.unique(np.r_[clock,ts,ht[::6],(np.arange(103)+.581)/103]):
+            f=world(t,spack,path);value,i,v0,n0=patch.spectral_contact(f,WW0)
+            spectral.append((value,float(t),qs[i].copy(),v0,n0))
         for t in np.unique(np.r_[oldt,inherited[:,1],(np.arange(59)+.311)/59]):
             X=world(t,first,path);val,i,vec,n=patch.contact(X,r);records.append((val,float(t),q0[i].copy(),vec,n))
-        config=patch.select(records)
+        config=np.vstack((patch.select(records,9),patch.select(spectral,12,True)))
         if not len(config):raise ArithmeticError('no focal sites')
         branch=dict(path=ix,original=oldm,centers=config.tolist(),strongest=max(z[0] for z in records),programs=[],candidates=[])
         S['branches'].append(branch);save()
@@ -185,7 +190,7 @@ def main():
             np.savez_compressed(o/PAR,config=config,coeff=impulses[k],base_weights=path,clock=clock,source=ID,source_zip=ZIP,denominator=patch.MOTION_DEN,ref=ref.sha)
         save()
     S['geometric_fallback']=geometric_fallback;S['finished']=True;save()
-    print('true focused second torus two-jet repairs',[(b['path'],b['grid'],b['scores'][0],b['valid']) for b in S['branches']],S['selected'],S['geometric_fallback'],flush=True)
+    print('actual compact metric and contact jets on the accepted Jackson torus',[(b['path'],b['grid'],b['scores'][0],b['valid']) for b in S['branches']],S['selected'],S['geometric_fallback'],flush=True)
 
 
 if __name__=='__main__':main()
