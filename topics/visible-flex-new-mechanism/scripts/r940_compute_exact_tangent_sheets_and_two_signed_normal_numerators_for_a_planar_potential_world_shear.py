@@ -164,3 +164,47 @@ def verify_normals(F,axis):
         residual.append(abs(N[p]@(two[j,0]-two[p,0])-nom-dc@c))
     if max(residual)>2.e-9*(1+np.max(abs(F))):raise ArithmeticError(('exact planar shear normals',residual))
     return list(map(float,residual))
+
+
+class ConvexPeriods:
+    """Primal/dual marked energy majorants supported by the actual transformed normal."""
+    def __init__(self,T,X,axis,target,base,Periods):
+        T=np.asarray(T);Y=tangents(X,T,axis,base);p=Periods(Y)
+        D=p.D.reshape(-1,2,2);R=np.array([[0.,-1.],[1.,0.]])
+        C=np.linalg.cholesky(target);pot=R.T@D;f=T.reshape(-1,2,3)
+        self.axis=axis[0]
+        z=basis(X,axis[1:],1)[...,1:3,:].reshape(-1,2,DIM)
+        world=(f@axis[1:].T)@z
+        n=np.cross(f[:,0],f[:,1])
+        updated=Y.reshape(-1,2,3);eta=np.cross(updated[:,0],updated[:,1])
+        eta/=np.linalg.norm(eta,axis=1)[:,None]
+        self.j0=np.einsum('ni,ni->n',n,eta)
+        self.dj=-(n@axis[0])[:,None]*np.einsum('ni,nij->nj',eta@axis[1:].T,z)
+        self.form=[]
+        for Q in (pot@np.linalg.inv(C).T,pot@R.T@C):
+            self.form.append((f.swapaxes(-1,-2)@Q,world.swapaxes(-1,-2)@Q))
+        self.exact=p.H
+
+    def rows(self,c):
+        area=self.j0+self.dj@c
+        if area.min()<=1.e-10:
+            return [(-self.dj[i],float(1.e-10-area[i]),None) for i in np.argsort(area)[:6]]
+        out=[]
+        for F,Z in self.form:
+            Y=F+self.axis[None,:,None]*np.einsum('nid,i->nd',Z,c)[:,None,:]
+            H=np.einsum('nal,nam,n->lm',Y,Y,1/area)/len(Y)
+            values,V=np.linalg.eigh(H)
+            for k in (0,1):
+                v=V[:,k];u=Y@v;w=Z@v
+                grad=np.mean((2*(u@self.axis)/area)[:,None]*w-
+                    (np.sum(u*u,axis=1)/area**2)[:,None]*self.dj,axis=0)
+                out.append((grad,float(values[k]-1),1))
+        return out
+
+    def support_error(self,c,target):
+        C=np.linalg.cholesky(target);L=np.linalg.inv(C)
+        H=self.exact
+        reference=np.r_[np.linalg.eigvalsh(L@H@L.T),np.linalg.eigvalsh(C.T@(np.linalg.det(H)*np.linalg.inv(H))@C)]-1
+        attained=np.array([v for _,v,k in self.rows(c) if k==1])
+        if attained.shape!=(4,):raise ArithmeticError('invalid tangent normal support at its origin')
+        return float(np.max(abs(attained-reference)))

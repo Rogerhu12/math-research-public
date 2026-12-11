@@ -66,6 +66,9 @@ def solve(d):
         data.append((float(t),X,T,d.parent.aff.Periods(T),F if oldframe is None else old.jets(oldframe,F,ico(t,oldC,d.knots)/one.DEN),s))
     hvals=np.array([d.parent.parent.coordinates(z[3].H) for z in data])
     center=(np.max(hvals,axis=0)+np.min(hvals,axis=0))/2
+    h00=np.exp(center[0]);h01=center[1]
+    htarget=np.array([[h00,h01],[h01,(1+h01*h01)/h00]])
+    if not np.allclose(d.parent.parent.coordinates(htarget),center,rtol=0,atol=3.e-12):raise ArithmeticError("period coordinate convention")
     jj=np.unique(np.r_[np.arange(len(d.times))[::11],[np.argmin(abs(d.times-t)) for t in d.ht]])
     ii=np.arange(len(d.q))[::7]
     allj=np.arange(len(d.times));alli=np.arange(len(d.q))
@@ -130,11 +133,14 @@ def solve(d):
                 k=(r/s)*(2 if other is not None else 1)/den
                 for h,z in old.root_lines():
                     for sig in (-1,1):add(sig*k*dc-h*du-z*dv,1+sig*k*base-h-z,origin,None)
-            for k in (0,1):
-                for sg in (-1,1):add(sg*ph[k],sg*dH[k],origin,1)
+            period_cone=op.ConvexPeriods(HT,X,axis,htarget,origin,d.parent.aff.Periods)
+            gap=period_cone.support_error(origin,htarget)
+            if gap>3.e-7:raise ArithmeticError(("primal or dual support at its true origin",gap))
+            S.setdefault("period_support_gap",[]).append([frame,n,gap])
             c=np.zeros(op.DIM);selected=c.copy();bestloc=float(hscore.max()+.12*np.max(abs(dH)))
             active=np.argsort(hscore)[-38:]
             for it in range(3):
+                for grad,val,kind in period_cone.rows(c):add(grad,val,c,kind)
                 for i in active:
                     for grad,val in op.spectral_rows(W[i],T[i],axis,c,goal):add(grad,val,c,0)
                 lim=.004 if n==0 else .032
