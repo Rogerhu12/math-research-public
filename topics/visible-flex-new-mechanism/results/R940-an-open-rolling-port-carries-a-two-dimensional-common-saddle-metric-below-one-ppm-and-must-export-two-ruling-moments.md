@@ -1,0 +1,51 @@
+# A two-dimensional common saddle metric on an actual open rolling port
+
+All material coordinates below are Euclidean developed lengths. The original marked rolling domain, with its two concave grafts, has an exposed cylindrical extension on a particular rectangle. We construct actual positions on this rectangle for every phase, joining the protected surface without changing its jets there. Relative to a single explicitly fixed metric the spectral error is below \(6.794375\,10^{-7}\). At the source center that metric has \(K<-.00249994867\). Its continuation along the rulings has prescribed nonzero outgoing height and slope. A separate first-order compatibility calculation explains the need for those data.
+
+## Compact returns
+
+Let \(e_\phi=(\cos\phi,-\sin\phi)\), \(z_\phi=(\sin\phi,\cos\phi)\), and write \(x=e_\phi\cdot m,\ z=z_\phi\cdot m\). A cylindrical rolling immersion \(F_\phi\) with outward \(dN_\phi(e_\phi)=\kappa_\phi(x)dF_\phi(e_\phi)\) has Euclidean first form. Every displacement splits as \(V_\phi=dF_\phi U_\phi+f_\phi N_\phi\). Its first metric variation is
+\[
+ E_\phi=2\operatorname{sym}DU_\phi+2\kappa_\phi(x)f_\phi e_\phi\otimes e_\phi.
+\]
+In these orthonormal coordinates the operator \(D E=\partial_{zz}E_{xx}-2\partial_{xz}E_{xz}+\partial_{xx}E_{zz}\) is independent of \(\phi\). If \(E_\phi=E\) then \(DE=2\kappa_\phi\partial_{zz}f_\phi\), also distributionally. Thus for a finite full traversal of a ruling
+\[
+ \int DE\,dz=2\kappa_\phi[f_{\phi,z}],\qquad
+ \int z\,DE\,dz=2\kappa_\phi[z f_{\phi,z}-f_\phi].
+\]
+If \(E\) is compactly supported on the plane and all displacements return compactly to zero for an interval of ruling directions, the first identity makes the line integrals of \(DE\) vanish in those directions. The one-dimensional Fourier transform along the transverse line parameter gives \(\widehat{DE}(\sigma e_\phi)=0\). The Fourier transform of a compact distribution is real analytic on the real plane. The open wedge therefore gives \(DE=0\), hence zero first variation of Gaussian curvature there. This argument requires a complete returned ruling through the support for every direction in the interval.
+
+## An open source on the true cylinder
+
+Use \(m=(m_1,m_2)\), \(c=(-.28,2.47)\), \(w=.0225\), and all \(0\leq\phi\leq .86\). Set
+\[
+ P=[-.325,-.235]\times[2.32,2.55],\quad H=(1-|m-c|^2/w^2)_+^4,\quad
+ h_\phi(m)=\int_{-\infty}^{z}(z-v)H(xe_\phi+vz_\phi)\,dv .
+\]
+The source is separated from the protected material polygon and both dent shadows by its upper sloping support line. The lower edge of \(P\) is inside that polygon. For all \(\phi\), the entire rectangle has \(x\) between \(-2.145572\) and \(-.234726\), strictly inside the nine consecutive cells with \(\kappa=.9995\). The same continuous enclosure places every rolling core point within radius \(2.889432\) of the prescribed center, with the sloped exposure gate above \(3.77457\). These checks use rectangle vertices and 512 phase intervals with the rotation Lipschitz remainder. On the source disk the signed distance outside the hard supporting half-plane exceeds .05685119 at its closest point. Both forward ruling directions \(z_0,z_\phi\) point to the exterior side, uniformly throughout the phase interval. In particular all the following fields can vanish identically on the original protected domain.
+
+Let \(E=h_0e_0\otimes e_0\), \(C=E-h_\phi e_\phi\otimes e_\phi\), \(J(a,b)=(-b,a)\), and use
+\[
+ \omega(m)=-\frac12\int_{\xi_1\le m_1,\ e_\phi\cdot\xi\ge e_\phi\cdot m} H(\xi)\,d\xi,\qquad
+ DU_\phi=C/2+\omega J,\quad f_\phi=h_\phi/(2\kappa).
+\]
+At \(\phi=0\) the wedge has zero area. For \(\phi>0\), its two boundary line terms give
+\(\nabla\omega=(e_\phi\partial_{z_\phi}h_\phi-e_0\partial_2h_0)/2\).
+This identity makes both row one-forms of \(DU_\phi\) closed. Take their straight-line primitives from \((c_1,2.32)\). Both forms vanish on the protected half-plane, as does \(f_\phi\). The resulting spatial map is
+\[
+ Y_\phi=F_\phi+\beta V_\phi,\quad V_\phi=dF_\phi U_\phi+f_\phi N_\phi,\qquad
+ \beta=.005 .
+\]
+It joins the unchanged protected material including the two genuine grafts. The signed boundary normal derivative of the normal correction in the ruling direction at \(m=c+.045z_\phi\) is \(\beta w(256/315)/(2\kappa)>.00004573715429\). The value of the normal correction there is exactly .045 times this slope. These points lie past the entirety of the source on that ruling. They specify outgoing data within \(P\); further continuation and gluing to a closed complement are separate requirements.
+
+## A single specified metric and complete error bound
+
+Use \(g=(1+\beta h_0/2)^2dm_1^2+dm_2^2\) on \(P\), and the existing fixed metric on the connected protected material. Direct differentiation gives \(K_g=-\beta H/(2+\beta h_0)\) and \(\int_P K_g\,dA_g=-\beta\pi w^2/10\). The exact spatial Gram on \(P\) is \(I+\beta E+\beta^2 dV_\phi^T dV_\phi\). This also proves immersion once the relative error bound is established.
+
+Every point of \(P\) is within .16 of \(c\). Write \(M=2w(.16+w)\), \(D=M+\pi w^2/10\). Then \(0\le h_\phi\le M,\ \|DU_\phi\|\le D,\ |U_\phi|\le .32D\). For the transverse derivative of \(h_\phi\), integrate the absolute derivative of \(H\) along the full centered slice before multiplying by \(.16+w\). Its maximum is at most \((8/\sqrt8)(7/8)^{7/2}(32/35)\), from maximizing \(|x/w|(1-(x/w)^2)^{7/2}\). The longitudinal derivative is at most \(2w\). In the true rolling frame this gives
+\[
+ \|dV_\phi\|\le D+\kappa|f_\phi|+|\nabla f_\phi|+\kappa |U_\phi|<.16480485 .
+\]
+Since \(g\succeq I\) on \(P\), the relative spectral error is at most \(\beta^2(\|dV_\phi\|^2+M^2/4)<6.794375\,10^{-7}\). The integrated source and linear spin fields have sufficient regularity for \(Y_\phi\) to be \(C^2\); they vanish in an open neighborhood of the hard interface. The fixed metric is exactly preserved on the protected set. The construction prices the union of that set and this rectangle. It supplies no closed global fixed-metric error or frozen refinement theorem.
+
+**Reproduction.** Use [the physical source and directed enclosure](../scripts/r940_carry_a_two_dimensional_compact_curvature_source_through_a_real_cylindrical_rolling_port_with_nonzero_outgoing_height_and_slope.py) with [the fixed input](../computations/20261211-a-two-dimensional-curvature-source-with-real-outgoing-rolling-data.json). [Native data](https://github.com/Rogerhu12/math-research-public/actions/runs/48710464078/artifacts/16484674385) preserve the directed enclosure and true positions and first derivatives at 27 independent quadrature/phase settings, ZIP SHA-256 1348916b49b1bb56afe708e775eb00a980826ce34bca42f0a7191b575aead546. The reported complete estimate comes from interval bounds over the rectangle and full phase range. The 96-node evaluations additionally compare the true position derivative with an independent centered difference and give maximum sampled relative error below \(4.30\,10^{-8}\).
