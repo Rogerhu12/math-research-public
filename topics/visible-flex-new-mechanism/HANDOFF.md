@@ -18,7 +18,9 @@
 
 [起伏真纬圈](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 经33+39步后前段实谱.076217、焦.97458，末段嵌套比1.005602；从前段释放极高及定行列式极喷。
 
-[全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。限流与执行重置后已恢复，期间共形消元及实输运已补。
+[调和坐标的面积矩](results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md) 两坐标总能量与全体实盘矩等价刻画同一径向保角盘（需正则坐标），同材腰钟下任意共同g给跨时矩差界。[双通量误差](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 真物上用显式载荷原函数，误差只付伴随与原解的残差乘积及二次项。
+
+[全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。再次限流与执行重置后已恢复，调和矩和双通量已补。
 
 ## B global　卷盘与完整外壳
 
