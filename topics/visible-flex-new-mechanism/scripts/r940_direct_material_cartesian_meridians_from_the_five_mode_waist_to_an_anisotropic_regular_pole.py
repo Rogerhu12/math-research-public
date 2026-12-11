@@ -41,7 +41,7 @@ def oval_points(cfg,t,p):
 
 
 def waist_angles(cfg,t,p,w):
-    c=dict(cfg,arclength_modes=np.array(cfg["arclength_modes"])+w)
+    c=dict(cfg,arclength_modes=drift(cfg,t,w))
     C=C0(cfg)
     a,rho,rp,rpp=waist(c,t,p)
     if not np.iscomplexobj(w) and np.min(C/rho)<.04:raise ValueError("waist turn")
@@ -50,17 +50,28 @@ def waist_angles(cfg,t,p,w):
     jet=[rho*N,rp*N+C*T,(rpp-C*C/rho)*N+C*rp/rho*T]
     return np.stack([O,jet])
 
+def drift(cfg,t,w):
+    n=len(cfg["arclength_modes"])
+    base=np.array(cfg["arclength_modes"])+w[:n]
+    if len(w)==n:return base
+    assert len(w)==3*n-2
+    # Leave the first arclength harmonic affine with fixed positive
+    # slope. Release the other harmonics independently at 1/2 and 1.
+    base[1:]+=t*w[n:2*n-1]+(4*t*(1-t))*w[2*n-1:]
+    return base
+
 def measured(cfg,w,info=False):
-    c=dict(cfg,arclength_modes=np.array(cfg["arclength_modes"])+w)
     phi=np.linspace(0,np.pi/2,201)
-    turns=np.concatenate([C0(cfg)/waist(c,t,phi)[1] for t in (0.,1.)])
-    P=oval_points(c,0.,np.array([0.]))[0,0]
-    Q=oval_points(c,1.,np.array([np.pi/2]))[0,1]
+    def c(t):return dict(cfg,arclength_modes=drift(cfg,t,w))
+    clocks=np.linspace(0,1,17)
+    turns=np.concatenate([C0(cfg)/waist(c(t),t,phi)[1] for t in clocks])
+    P=oval_points(c(0.),0.,np.array([0.]))[0,0]
+    Q=oval_points(c(1.),1.,np.array([np.pi/2]))[0,1]
     high=turns*cfg["R"]/C0(cfg)
     if info:
         return dict(p=float(P),q=float(Q),gap=float(P-Q),min_turn=float(turns.min()),
-            max_focus=float(high.max()),maxima=high.reshape(2,-1).max(axis=1).tolist(),
-            amplitudes=c["arclength_modes"].tolist())
+            max_focus=float(high.max()),maxima=high.reshape(len(clocks),-1).max(axis=1).tolist(),
+            amplitudes=[drift(cfg,t,w).tolist() for t in (0.,.5,1.)])
     def hinge(z,h):return .5*(z+np.sqrt(z*z+h*h))
     return np.r_[cfg["gap_weight"]*hinge(cfg["gap"]-P+Q,.0002),
         cfg["turn_weight"]*hinge(.128-turns,.003),
@@ -85,7 +96,7 @@ class Profile:
         self.k0=self.D.shape[-1]
         self.speeds=spline(cfg,"speed_knots",3,3)(v)
         self.k1=self.k0+self.speeds.shape[1]
-        self.k=self.k1+len(cfg['arclength_modes'])
+        self.k=self.k1+3*len(cfg["arclength_modes"])-2
         self.metric_cols=2*cfg["tensor_terms"]*(len(cfg["tensor_knots"])-2)
     def fields(self,x):
         J,Jp,Jpp=self.B+self.D@x[:self.k0]
@@ -292,7 +303,15 @@ class Surface:
                 O.append(Q)
             T=sp.hstack(O,format="csr")[keep]
             T.eliminate_zeros()
-            H+=(T.T@T).toarray();gradient+=T.T@f[keep]
+            # The radial functions of one spline element couple to
+            # only six blocks. Contract those active columns locally.
+            gradient+=T.T@f[keep]
+            for lo0 in range(0,len(keep),self.cfg["chunk"]):
+                local=T[lo0:lo0+self.cfg["chunk"]]
+                ids=np.unique(local.indices)
+                if len(ids)==0:continue
+                B0=local[:,ids].toarray()
+                H[np.ix_(ids,ids)]+=B0.T@B0
         return float(v@v),float(np.max(abs(v))),gradient,H
 
 class Family:
@@ -365,8 +384,10 @@ def solve(o,x):
                 try:cost,peak=o.evaluate(x+step*d)
                 except (ValueError,FloatingPointError,np.linalg.LinAlgError):continue
                 if np.isfinite(cost) and cost<c:
-                    rel=(c-cost)/max(pred,1.e-20)
-                    mu=np.clip(mu*(.47 if rel>.7 else 1.2 if rel>.23 else 3.7),1.e-9,1.e8)
+                    linear=-g@d
+                    predicted=step*(2*linear+step*(pred-2*linear))
+                    rel=(c-cost)/max(predicted,1.e-20)
+                    mu=np.clip(mu*(.54 if step==1. and rel>.7 else .88 if step>=.5 and rel>.46 else 1.54 if step>=.25 else 2.7),1.e-9,1.e8)
                     x=x+step*d;ok=True
                     if hasattr(o,"checkpoint"):o.checkpoint(x,j+1,float(cost),float(mu))
                     break
@@ -388,16 +409,11 @@ def expand_direct(cfg,P,p,data):
     x=data["X"]
     old=data["time_controls"]
     assert int(data["modes"])==cfg["modes"]
-    k=P.k
-    profile=np.r_[x[:k],np.zeros(3*P.metric_cols)]
-    z=x[k:].reshape(len(old),-1)
-    q=z[:,2:].reshape(len(old),3,-1)
-    tail=np.zeros((*q.shape[:2],(p-3)//3))
-    tail[:,:,:q.shape[-1]]=q
-    y=np.hstack([z[:,:2],np.zeros((len(old),1)),tail.reshape(len(old),-1)])
-    assert y.shape[1]==p
-    table=CubicSpline(old,y,axis=0)(np.asarray(cfg["time_controls"]))
-    return np.r_[profile,table.ravel()]
+    size=2*len(cfg["arclength_modes"])-2
+    k=P.k-size+3*P.metric_cols
+    z=x[k:].reshape(len(old),p)
+    y=CubicSpline(old,z,axis=0)(np.asarray(cfg["time_controls"]))
+    return np.r_[x[:P.k-size],np.zeros(size),x[P.k-size:k],y.ravel()]
 
 def selected_jet_check(cfg,x):
     rng=np.random.default_rng(27)
@@ -463,6 +479,7 @@ def main():
         row=dict(stage=j,sha=sha,checks=rows,window=window,waist=desc)
         log("DIRECT_ACTUAL",**row);reports.append(row)
         (out/"direct.json").write_text(json.dumps(reports))
+        log("DIGEST_DIRECT",stage=j,sha=hashlib.sha256((out/"direct.json").read_bytes()).hexdigest())
         for r in rows:
             for key in ["relative","focus","cylindrical","radius"]:
                 if key=="radius" and r["time"]>0.:continue
