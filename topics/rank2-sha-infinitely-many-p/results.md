@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2155（Primitive denominator ideals of two fixed points in the entire division tower）**。用两个固定有理点的原始分母素因子，在单槽塔中逐层选出唯一一次素理想并组成范数相容的类。每个充分大分裂 p 至少一个点在所有深层给阶 p^{m−O(1)} 的类，并有相同阶下界的单个原始因子且分母重数的 p 赋值有界。两类生成子群在本征群中的指数对数最终为 bm+d，原通常群可除余秩恰为 2⌈b/2⌉。[完整证明](results/R2155-primitive-denominator-ideals-of-two-fixed-points-in-the-entire-division-tower.md)。
+
 - **R2152（The entire Artin matrix of a single division slot and its higher Jordan layers）**。对分裂素数单个 CM 槽的每个野层，放开对侧局部条件后，虚单位理想满射全部指定本征类，核长恰为 m。逐项算出 Artin 矩阵的单向对数高度与顶位 Bockstein 修正。原严格秩恰为矩形高度的秩加全部角色看不见的本征类的增长率，并给任意高次本征层长度的精确公式。[完整证明](results/R2152-the-entire-artin-matrix-of-a-single-division-slot-and-its-higher-jordan-layers.md)。
 
 - **R2148（The rational norm classes after all Kummer data and growing nilpotent and linear observations）**。在原 Sha[p] 非零时，有理范数缺陷在同时给定所有纯阿贝尔、研究素数外非交换数据及其上全部阿贝尔数据的任意有限 Frobenius 条件下仍精确等分。即使再给增长至 p/log p 量级的幂零层和指数维数以下的线性表示，仍保留指数秩的未测缺陷。给出同一原除点域上明确的深度与维数门槛。[完整证明](results/R2148-the-rational-norm-classes-after-all-kummer-data-and-growing-nilpotent-and-linear-observations.md)。
