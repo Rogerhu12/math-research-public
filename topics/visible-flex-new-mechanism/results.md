@@ -448,3 +448,5 @@
 - R940 已证明 [归面积实物凸窗](results/R940-finite-world-changes-of-the-torus-admit-convex-Gram-and-area-constraints-through-its-actual-conformal-map-and-final-normalization.md)。原闭环面整数控制的有限幅改形经 Möbius 变换及全局面积归一后，全部切向度量可由同一组世界系数的凸窗约束；分别给出正权求积与连续积分的结论。
 
 - [同面积同总H滚动闭球全时管与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：103个有向时胞给\(R>1.00362481,D_0≤9.93,D_1>9.98190389\)，故\(δ_E>.02595194\)。两号硬标及非凸整g仍欠。
+
+- R940 已证明 [Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
