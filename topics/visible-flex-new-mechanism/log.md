@@ -173,3 +173,5 @@
 - [真二维鞍源及两个出口矩](results/R940-an-open-rolling-port-carries-a-two-dimensional-common-saddle-metric-below-one-ppm-and-must-export-two-ruling-moments.md)把一张固定鞍形度量接到实际卷盘，整矩形与所有相位的完整谱误差 $<0.679438$ ppm，中心 $K<-.00249994$，出射法高导 $>4.5737\,10^{-5}$。同时消去两端数据将迫紧支一阶曲率载荷为零。目前需将这些真实出射位置和斜率接入闭补面并对同一 $g$ 精化。
 
 - A 在 .github/workflows/ 增加 analytic-oval-cubic-family-with-material-harmonics.yml，用于在同一四阶材料角谱下同时优化三次时间物理补盘。
+
+- A 在 .github/workflows/ 增加 analytic-oval-eliminate-longitude-from-the-whole-moving-cap.yml，用于归一材料纬圈弧长后联解横速、圈长与余剪切。
