@@ -53,3 +53,14 @@ $$
  (10A-4CL-\tfrac32L^2)y^3(1-y)^3
 $$
 to the fixed potential. This cancels $c_3$ for every $A$. Both prescribed waist and pole two-jets are unchanged. The linear dependence on $A$ is included in the Jacobian by adding $10y^3(1-y)^3$ to its basis column. The actual physical position fields remain available without this artificial area relation. The [corrected implementation](../scripts/r940_cancel_the_artificial_cubic_area_potential_jet_while_leaving_the_whole_physical_cap_free.py) is to be applied to the next returned coupled-pole array, retaining its actual accepted steps. The old runs are kept as the stated physical experiments. This correction does not replace their unmet whole-surface metric and geometry checks.
+
+## Actual continuation with one shared pole determinant
+
+The shared-pole calculation has now completed on the actual previous potential arrays. The [script](../scripts/r940_tie_the_exact_pole_gaussian_jet_to_the_common_area_profile_in_the_actual_full_cap.py) and [parameters](../computations/20261211-area-potential-with-the-same-exact-pole-hessian-at-every-time.json) for run 48717636774 preserved the physical and scalar endpoint fields, tied the two pole curvatures across time, and eliminated one common-profile coefficient to enforce $W''(A)=-2\kappa_1\kappa_2$.
+
+Its last output is \`joined-potential-1.npz\`, SHA-256 \`eb2722b756e106beffcb349852c0087c37345b95005b1e90b5fec3457bd135f8\`. Across nine independently sampled clocks the largest normalized Hessian residual is $0.291059628605$, the norm defect divided by $C^2$ is $0.031379558025$, and the largest focal quantity is $1.023850630423$. The common area parameter is $A=1.937541006753$. Both pole curvatures are shared exactly, with values approximately $-0.596786850456$ and $0.252853769195$. This remains an unsuccessful complete-cap solve.
+
+The first-stage directional derivative check had relative discrepancy $1.45\,10^{-10}$. The second-stage centered finite difference gave $5.97\,10^{-5}$ at its fixed perturbation size, in the presence of many active geometric hinges. That check should be repeated at multiple perturbation sizes before treating it as a verified derivative test for the later state.
+
+The sixth-degree scalar correction described above has been applied to a continuation that reads this exact last array. Its [script](../scripts/r940_cancel_the_artificial_cubic_area_potential_jet_while_leaving_the_whole_physical_cap_free.py) and [parameters](../computations/20261211-regular-polar-area-potential-with-a-free-total-area.json) for run undefined leaves the accumulated physical coefficients available and removes the unintended radial cubic. It changes the scalar trial space while preserving both specified endpoint two-jets. No completion claim follows from launching it.
+
