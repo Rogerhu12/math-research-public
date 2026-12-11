@@ -52,6 +52,8 @@ R2163 已从这张锁定的细层球面导出 $t=0,1/4,1/2,3/4,1$ 的五份真�
 
 另一条 R1808 平衡面路线已严格核对 [R2080](results/R2080-exact-selection-of-the-repeated-repaired-midpoint-and-the-two-adjacent-cap-slabs.md) 的极帽修复输入，两张整盘精确实现并向外延伸统一正宽 [R2084](results/R2084-a-uniform-exact-cauchy-collar-outside-the-prescribed-repaired-cap.md)。[R2096](results/R2096-whole-disk-darboux-sandwiches-and-two-true-polar-load-intervals.md) 在两处时间包住真余法向高度导数。仍须接上完整肩面并全域保厚度。[R2092](results/R2092-optimizing-signed-annulus-capacity-on-the-two-exact-repaired-cap-rims.md) 的细格有向载荷比超过 1，属于给定入射条件和曲率限额下的数值障碍。
 
+[R2112](results/R2112-a-strict-continuum-overload-for-the-frozen-waist-and-the-true-repaired-caps.md) 和 [R2116](results/R2116-a-certified-waist-only-obstruction-independent-of-every-polar-trace.md) 已把两个时刻的指定 R2016 傅里叶内迹在 $3.014$ 下的障碍证到整域，后者甚至允许任意外迹。推广到原始腰圈仍要验证真实传播，推广到题目的厚度尺度须在至少 $3.037901$ 的曲率上限下复核，不能据此否定全部运动。
+
 ## 原 R2118 闭球的连续度量与几何证书
 
 R2118 固定 R2114 第一字生成的一张三段有理时间、分片五次径向的闭球电影，以这张电影自身的初始拉回度量为 $g_0$。整段、整个材料球上的相对谱误差至多 $0.99999$ ppm。对同一实体，$D_0<3.3068$、$\inf_t\operatorname{reach}(F_t)\ge .3308>.1D_0$、$\delta_{\rm mat}>.6649>.2D_0$ 且 $\delta_E>.0666$。三个 Gram 项、全程法管和两种位移在这里已经同时成立。R2083 已从这个有限状态导出五帧同材料三角网，每帧 18306 个顶点、36608 个三角形、915466 字节；五个分发文件的闭合、面朝向和无自交均已直接检验。R2114 第一字原解析场的 $.80218$ ppm 是稠格读数；R2118 的 $0.99999$ ppm 是新有限实物的连续上界。[五帧网格、下载及复算](results/R2083-five-downloadable-material-meshes-of-the-fixed-quintic-sphere.md) · [同一闭面上的全连续证书](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) · [原节点的角径及时间数据](results/R2114-interpolate-the-curvature-constrained-nodes-with-the-same-initial-form.md)

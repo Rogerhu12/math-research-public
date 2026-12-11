@@ -43,3 +43,5 @@
 - [R2108](results/R2108-a-physical-diameter-chord-and-curvature-thresholds-for-the-frozen-waist.md) proves $D_0>3.29174739$, hence the required reach forces both principal curvatures below 3.037901 in magnitude. The waist-only numerical thresholds exceed 3.30 on the finest grid. Four directed weights convert future flux gaps into bounds on required trace changes.
 
 - [R2198](results/R2198-reprojecting-nonlinear-corrections-on-three-physical-predictors.md) checks six new initial designs at 16–22 positive times each. The smallest sampled peak is .308245 ppb. All six curvature maxima occur at the endpoint and exceed the R2194 sufficient bound.
+
+- [R2116](results/R2116-a-certified-waist-only-obstruction-independent-of-every-polar-trace.md) proves a $c=3.014$ obstruction without specifying any polar trace. The incoming loads alone exceed the full material support by more than .05835 and .07518 at clocks 30 and 32.
