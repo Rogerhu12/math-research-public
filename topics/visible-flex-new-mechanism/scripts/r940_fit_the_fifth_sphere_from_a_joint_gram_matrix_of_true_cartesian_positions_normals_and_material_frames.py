@@ -189,6 +189,10 @@ def fit_field(basis,free,z,Y,tangent,reg,r):
 
 def run(actual,grid,cylinder,r,output,archive,times,contact,basis,interpolate):
     import os
+    directory=Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary'
+    hull_files=list(directory.rglob('shared-hull-chords-on-the-initial-and-all-moving-fifth-sphere-caps.npz'))
+    if len(hull_files)>1:raise ValueError('multiple preceding shared-initial physical families')
+    if hull_files:return continue_full_spacetime(actual,grid,cylinder,r,output,hull_files[0],times,contact,basis)
     rank_files=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('joint-lifted-position-and-normal-physical-fifth-sphere-fields.npz'))
     if len(rank_files)>1:raise ValueError('more than one preceding whole rank fit')
     config=Path(os.environ['GITHUB_WORKSPACE'])/'topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json'
@@ -458,3 +462,206 @@ def advance_hull(initial_world,grid,cylinder,r,out,archive,times,contact,basis,i
     for rr in freshrows:rr['peak']=np.max(np.asarray(rr['rows'])[:,1:],axis=0).tolist()
     fresh.extend(freshrows);save()
     print('INDEPENDENT CHANGED INITIAL G AND COMPLETE MIRRORED CAP',[(v['orientation'],v['peak']) for v in fresh],flush=True)
+
+def continue_full_spacetime(initial_world,grid,cylinder,r,output,hfile,times,contact,basis):
+    """Use every spatial coefficient at every moving knot through an exact factorized quadratic representer."""
+    from scipy.linalg import eigh,cho_factor,cho_solve
+    from scipy.spatial.transform import Rotation
+    out=Path(output);a=np.load(hfile);info=json.loads((hfile.parent/'one-hull-preserving-initial-fifth-sphere-and-its-rotated-common-material-loads.json').read_text())
+    def merit(m):return m[0]+1.6*max(m[1]-1.,0.)+1.4*max(m[2]-1.,0.)+3*max(m[3],0.)
+    best=min(info['fresh'],key=lambda v:merit(v['peak']));mode=best['orientation']
+    selected=np.where(a['orientation']==mode)[0];free=mode>=0 and len(selected)==1
+    if mode>=0 and not free:raise ValueError('unknown attained initial cap')
+    c=a['controls'][selected[0]] if free else np.zeros(4*len(a['centers']))
+    if not np.array_equal(a['times'],times) or not np.array_equal(a['knots'],basis.knots):raise ValueError('changed basis')
+    baseco=a['old_coefficients'];allhot=[];essential=[];essential_times=[]
+    def preserve_true_extrema(v,key):
+        rs=np.asarray(v['rows'])
+        for k in range(1,5):
+            j=int(np.argmax(rs[:,k]));essential.extend(v[key][j]);essential_times.append(float(rs[j,0]))
+    for v in info['fresh']:
+        for row in v['sites']:allhot.extend(row)
+        preserve_true_extrema(v,'sites')
+    import os
+    ranks=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('joint-position-normal-and-material-frame-gram-embedding-of-the-fifth-sphere.json'))
+    if len(ranks)!=1:raise ValueError('supply the measured covariant frame and its new extrema')
+    rank=json.loads(ranks[0].read_text())
+    for v in rank['fresh']:
+        for row in v['feet']:allhot.extend(row)
+        preserve_true_extrema(v,'feet')
+    def tm(t):
+        row=np.zeros(len(times));j=np.clip(np.searchsorted(times,t,'right')-1,0,len(times)-2)
+        b=(t-times[j])/(times[j+1]-times[j]);row[j]=1-b;row[j+1]=b
+        return row
+    def evaluate_base(q,tt):
+        initial=initial_world(0.,q);D=np.einsum('nibc,c->nib',hull_chords(initial,q,a['centers'],a['anchors']),c)
+        basis_values=basis.matrix(q);res=[]
+        for t in tt:
+            R=Rotation.from_rotvec(float(t)*a['angles'][mode-1]*a['axes'][mode-1]).as_matrix() if mode>0 else np.eye(3)
+            raw=initial_world(float(t),q) if t else initial
+            coef=np.tensordot(tm(t),baseco,axes=1)
+            raw=raw+np.stack([b@coef for b in basis_values],axis=1)
+            res.append(raw+D@R.T)
+        return np.asarray(res),basis_values
+    maxhot=240
+    def compact(points):
+        raw=np.asarray(points).reshape(-1,2);ids=np.unique(np.round(raw,11),axis=0,return_index=True)[1];unique=raw[ids]
+        if len(unique)<=maxhot:return unique.tolist()
+        return unique[np.linspace(0,len(unique)-1,maxhot,dtype=int)].tolist()
+    main=np.unique(np.r_[times,(times[1:]+times[:-1])/2,essential_times,.131,.284,.598,.848,.92534722222,.976])
+    q=grid(17,37,.419,compact(allhot)+essential);base,B=evaluate_base(q,main);z0=base[0]
+    cys=[cylinder(float(t),q) for t in main];rows_t=np.stack([tm(t)[1:] for t in main]);nb=B[0].shape[1];nt=len(times)-1
+    keep=baseco.shape[1]
+    if nb!=keep:raise ValueError('wrong physical field columns')
+    def actual(coeff,j,field,mats,rows):
+        cm=np.tensordot(rows[j],coeff,axes=1)
+        return field[j]+np.stack([b@cm for b in mats],axis=1)
+    def price(coeff,field,mats,rows,cyl,mater):
+        hist=[];details=[];ext=[]
+        for j in range(len(rows)):
+            z=actual(coeff,j,field,mats,rows)
+            try:
+                metric,rr=contact(z,field[0],r,cyl[j])
+            except (np.linalg.LinAlgError,FloatingPointError):
+                return np.full(4,np.inf),[],[],[]
+            if not np.all(np.isfinite(metric)):return np.full(4,np.inf),[],[],[]
+            i=int(np.argmax(rr['dscore']));ell=int(rr['endpoint'][i])%len(z)
+            hist.append(metric);details.append(rr)
+            ext.append([mater[np.argmax(rr['gram_error'])].tolist(),mater[np.argmax(rr['focal'])].tolist(),mater[i].tolist(),
+                        mater[ell].tolist(),np.asarray(rr['where']['material']).tolist()])
+        return np.max(hist,axis=0),hist,details,ext
+    # The spatial inverse only preconditions the optimization. Physical jets always use the original full matrices.
+    yy,uu=np.meshgrid(np.r_[.004,.011,.022,.036,.052,.074,.094,np.linspace(.105,.992,54)],
+                       np.arange(27)/27,indexing='ij')
+    refq=np.c_[yy.ravel(),uu.ravel()];br=basis.matrix(refq);ng=len(refq)
+    P0=sum(s*s*(m.T@m) for s,m in zip((1.,.18,.035,.010,.003,.0014),br))/ng
+    factor=cho_factor(P0.toarray()+np.eye(nb)*2e-5,check_finite=False)
+    E=np.eye(nt);dif=np.diff(np.vstack((np.zeros((1,nt)),E)),axis=0)
+    Ti=np.linalg.inv(E+.14*(dif.T@dif));coeff=np.zeros((nt,nb,3));records=[];ind=[]
+    probe=np.random.default_rng(3139).standard_normal((nt,nb,3))*.002;audits={}
+    savedir=out/'whole-time-all-spatial-coefficients-moving-fifth-sphere-fields.npz'
+    def save(tag):
+        np.savez_compressed(savedir,coefficients=coeff,times=times,selected_initial_field=mode,knots=basis.knots)
+        js=out/'whole-time-all-spatial-coefficients-and-both-signed-feet-of-the-fifth-sphere.json'
+        tmp=js.with_suffix('.partial');tmp.write_text(json.dumps(dict(initial_orientation=mode,save_reason=tag,work=records,independent=ind,derivative_audits=audits),separators=(',',':')));tmp.replace(js)
+    checktimes=np.unique(np.r_[times,.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1],essential_times]);checkq=grid(21,41,.709,essential)
+    checkbase,checkB=evaluate_base(checkq,checktimes);checkrows=np.stack([tm(t)[1:] for t in checktimes]);checkcy=[cylinder(float(t),checkq) for t in checktimes]
+    previous_conflict=None
+    for iteration in range(8):
+        current,hist,details,foot=price(coeff,base,B,rows_t,cys,q)
+        cv,hv,vdetail,vfoot=price(coeff,checkbase,checkB,checkrows,checkcy,checkq)
+        if not details or not vdetail:raise ArithmeticError('nonimmersed attained parent')
+        union_base=np.maximum(current,cv)
+        allhot.extend(p for v in foot for p in v)
+        dates=[];spatial=[];values=[];types=[]
+        def add(j,row,val,kind):
+            if np.linalg.norm(rows_t[j])==0:return
+            if np.any(~np.isfinite(row)) or not np.isfinite(val):raise FloatingPointError('nonfinite true derivative')
+            dates.append(rows_t[j]);spatial.append(row);values.append(val);types.append(kind)
+        def audit(j,kind,row,fn):
+            if kind in audits:return
+            direction=np.tensordot(rows_t[j],probe,axes=1);dz=np.stack([op@direction for op in B],axis=1)
+            scale=np.max(np.linalg.norm(dz,axis=2)/(1+np.linalg.norm(z,axis=2)));pred=float(np.sum(row*direction))
+            dif=[]
+            for hh in (1e-3,2e-4,4e-5):
+                h=hh/max(1.,scale);fd=(fn(z+h*dz)-fn(z-h*dz))/(2*h);dif.append([hh,float(fd),float(abs(fd-pred)/(1+abs(pred)))])
+            audits[kind]=dict(time=float(main[j]),prediction=pred,checks=dif)
+            if kind!='cylinder' and min(x[2] for x in dif)>2e-5:raise ArithmeticError(('physical derivative',kind,audits[kind]))
+        def lift(v,ds):return ds[:,None]*v[None,:]
+        def top(v,k):return np.argsort(-np.asarray(v))[:k]
+        for j,t in enumerate(main):
+            if not t:continue
+            z=actual(coeff,j,base,B,rows_t);rr=details[j]
+            for i in top(rr['gram_error'],3):
+                T=z[i,1:3];T0=z0[i,1:3];G0=T0@T0.T
+                val,dirs=eigh(T@T.T,G0);bp=[B[s][i].toarray().ravel() for s in (1,2)]
+                for e,v in zip(val,dirs.T):
+                    sign=1 if e>=1 else -1;ds=v[0]*bp[0]+v[1]*bp[1]
+                    row=2*sign*lift(v@T,ds);add(j,row,abs(e-1),0)
+                    audit(j,'three_gram',row,lambda y:sign*(np.sum((v@y[i,1:3])**2)-1))
+            for i in top(rr['focal'],3):
+                T=z[i,1:3];N=rr['N'][i];G=T@T.T;cur=(z[i,3:]@N)[[0,1,1,2]].reshape(2,2)
+                vals,dirs=eigh(cur,G);bp=[None,*[B[s][i].toarray().ravel() for s in range(1,6)]]
+                for value,v in zip(vals,dirs.T):
+                    d2=np.array([v[0]**2,2*v[0]*v[1],v[1]**2]);dir2=d2@z[i,3:];alpha=np.linalg.solve(G,T@dir2)
+                    d=v[0]*bp[1]+v[1]*bp[2];cov=d2[0]*bp[3]+d2[1]*bp[4]+d2[2]*bp[5]-alpha[0]*bp[1]-alpha[1]*bp[2]
+                    row=r*np.sign(value)*(lift(N,cov)-2*value*lift(v@T,d));add(j,row,r*abs(value)-1,1)
+                    audit(j,'focal',row,lambda y:r*np.sign(value)*(normal(y[i:i+1])[0]@(d2@y[i,3:]))/np.sum((v@y[i,1:3])**2)-1)
+            for i in top(rr['dscore'],4):
+                end=int(rr['endpoint'][i]);k=end%len(z);sg=np.array([1.,1.,-1. if end>=len(z) else 1.])
+                delta=sg*z[k,0]-z[i,0];sq=delta@delta
+                if sq<1e-18:continue
+                T=z[i,1:3];N=rr['N'][i];alpha=np.linalg.solve(T@T.T,T@delta);sign=np.sign(N@delta);val=rr['dscore'][i]
+                b0=B[0][i].toarray().ravel();bk=B[0][k].toarray().ravel()
+                dv=bk[:,None]*sg[None,:]-b0[:,None]
+                reg=alpha[0]*B[1][i].toarray().ravel()+alpha[1]*B[2][i].toarray().ravel()
+                g=dv*(2*r*sign*N-2*val*delta)[None,:]-2*r*sign*lift(N,reg)
+                add(j,g/sq,val-1.,2)
+                def ordered(y):
+                    diff=sg*y[k,0]-y[i,0];return 2*r*sign*(normal(y[i:i+1])[0]@diff)/(diff@diff)-1
+                audit(j,'ordered_chord',g/sq,ordered)
+            p=np.asarray(rr['where']['material']);i=int(np.argmin(((q-p)**2).sum(1)));one=z[i:i+1].copy()
+            cy=cylinder(float(t),q[i:i+1]);sg=np.array([1.,1.,-1.])
+            def pscore(w):return float(cy(np.concatenate((w,w*sg)))[0])
+            g=np.zeros((nb,3))
+            for k in range(3):
+                h=1.2e-6*(1+np.linalg.norm(one[0,k]));d=np.zeros(3)
+                for e in range(3):
+                    mm=np.zeros_like(one);mm[0,k,e]=h;d[e]=(pscore(one+mm)-pscore(one-mm))/(2*h)
+                g+=lift(d,B[k][i].toarray().ravel())
+            add(j,g,pscore(one),3)
+            audit(j,'cylinder',g,lambda y:pscore(y[i:i+1]))
+        S=np.asarray(spatial);T=np.asarray(dates);values=np.asarray(values);types=np.asarray(types)
+        # Three coordinates use the same scalar H2 energy. Eliminate all coefficients exactly from this local quadratic model.
+        Z=cho_solve(factor,S.transpose(1,0,2).reshape(nb,-1),check_finite=False).reshape(nb,len(S),3).transpose(1,0,2)
+        Q=(S.reshape(len(S),-1)@Z.reshape(len(S),-1).T)*((T@Ti)@T.T)
+        Q=(Q+Q.T)/2;mult=.07/max(1e-12,np.median(np.diag(Q)[types==0]));Q*=mult
+        buckets=np.stack([types==k for k in range(4)],axis=0).astype(float)
+        A=vstack((-eye(len(S),format='csc'),csc_matrix(buckets)),format='csc')
+        rhs=np.r_[np.zeros(len(S)),[1.,1.6,1.4,3.]]
+        sett=clarabel.DefaultSettings();sett.verbose=False;sett.max_iter=100
+        P=csc_matrix(np.triu(Q+np.eye(len(S))*1e-9))
+        sol=clarabel.DefaultSolver(P,-values,A,rhs,[clarabel.NonnegativeConeT(len(rhs))],sett).solve()
+        if sol.x is None or str(sol.status) not in ('Solved','AlmostSolved'):
+            records.append(dict(iteration=iteration,status=str(sol.status)));save('solver');break
+        lam=np.maximum(0.,sol.x);step=-mult*np.einsum('jt,j,jbc->tbc',T@Ti,lam,Z,optimize=True)
+        gains=[1.,.5,.25,.125,.0625,.03125];trials=[]
+        for s in gains:
+            m,h,detail,newfeet=price(coeff+s*step,base,B,rows_t,cys,q)
+            if detail:trials.append((merit(m),s,m,newfeet))
+        if not trials:save('singular candidates');break
+        ordered=sorted(trials,key=lambda p:p[0]);choices=ordered[:2]
+        if trials[-1][1] not in [v[1] for v in choices]:choices.append(trials[-1])
+        checked=[]
+        for _,g,wm,wf in choices:
+            vm,vh,vdet,vf=price(coeff+g*step,checkbase,checkB,checkrows,checkcy,checkq)
+            if vdet:checked.append((merit(np.maximum(wm,vm)),g,np.maximum(wm,vm),wf,vm,np.asarray(vh),vf))
+        if not checked:save('singular validation');break
+        _,s,m,newfeet,vm,vh,vf=min(checked,key=lambda p:p[0]);allhot.extend(p for v in newfeet for p in v)
+        newtimes=[]
+        for k in range(4):
+            j=int(np.argmax(vh[:,k]));essential.extend(vf[j]);newtimes.append(checktimes[j]);allhot.extend(vf[j])
+        rec=dict(iteration=iteration,directions=len(S),unknowns=3*nt*nb,status=str(sol.status),base=union_base.tolist(),
+                 work_trials=[[g,v.tolist()] for _,g,v,_ in trials],checked=[[v[1],v[2].tolist()] for v in checked],
+                 chosen=float(s),worst=m.tolist(),exposed_times=np.asarray(newtimes).tolist(),exposed_feet=essential[-20:])
+        accepted=merit(m)<merit(union_base)-2e-7
+        if accepted:coeff+=s*step
+        rec['accepted']=bool(accepted);records.append(rec);save('accepted' if accepted else 'measured rejected field')
+        if not accepted:
+            np.savez_compressed(out/('measured-rejected-whole-time-spatial-field-%02d.npz'%iteration),times=times,
+                                coefficients=coeff+s*step,selected_initial_field=mode,knots=basis.knots)
+        print('ACTUAL GLOBAL ALL-KNOT AND ALL-WORLD COEFFICIENT STEP',rec,flush=True)
+        sig=tuple(np.round(np.r_[newtimes,np.asarray(essential[-20:]).ravel()],9))
+        if not accepted and sig==previous_conflict:break
+        previous_conflict=sig
+        if iteration<7:
+            main=np.unique(np.r_[main,newtimes]);q=grid(17,37,.419,compact(allhot)+essential)
+            base,B=evaluate_base(q,main);z0=base[0];rows_t=np.stack([tm(t)[1:] for t in main]);cys=[cylinder(float(t),q) for t in main]
+    # Every candidate is compared on the same denser time and spatial grid against its exact initial map.
+    qq=grid(28,57,.813,compact(allhot)+essential);tt=np.unique(np.r_[main,checktimes,(main[1:]+main[:-1])/2,.936271,.98723])
+    ff,bb=evaluate_base(qq,tt);rr=np.stack([tm(t)[1:] for t in tt]);cc=[cylinder(float(t),qq) for t in tt]
+    for g in (0.,.25,.5,1.):
+        m,h,detail,foot=price(g*coeff,ff,bb,rr,cc,qq)
+        if detail:ind.append(dict(gain=g,peak=m.tolist(),times=tt.tolist(),rows=np.asarray(h).tolist(),feet=foot))
+        save('independent')
+    print('INDEPENDENT ALL MATERIAL COEFFICIENTS ON ALL TEMPORAL EDGES',[(x['gain'],x['peak']) for x in ind],flush=True)
