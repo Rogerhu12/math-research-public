@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-one-index-controls-the-total-small-order-contact-with-a-fixed-cm-marking**](results/R2119-one-index-controls-the-total-small-order-contact-with-a-fixed-cm-marking.md) 已证明。对 p≡1 mod 4 的整点，与任意有理 CM 标记相交的所有 ℓ≥5、ℓ≠p 共同满足 dℓ|M，M 为唯一指数差，dℓ 为基本单位平方的剩余阶。超出首层的接触总量 ≤log M，阶 ≤L 的全部接触 ≪RLτ(M)+log M。p≡5 mod 12 时直接控制 3 不整除 vℓ(J) 的全部实际赋值。除 Oη(H^{1−η/2}) 外各素数落在 H^{o(1)} 个大模数的指定剩余类中。
+
+尚无界控制这些剩余类中的大素数总质量，另须处理落到不同标记的三倍阶接触和非整点。
+
 [**R2119-a-class-number-formula-for-the-exact-line-product-across-every-ideal-class-of-the-actual-field**](results/R2119-a-class-number-formula-for-the-exact-line-product-across-every-ideal-class-of-the-actual-field.md) 已证明。对任意 p 惰性的虚二次基本判别式 D，定向直线乘积在全部理想类的带符号对数和精确等于 −w(D)h(Δ₊)h(Δ₋)R(Δ₊)/4，其中 Δ₊,Δ₋ 来自 p* 与 p*D。类数一时确定单点指数。对实际 Cartan 域，整点指数与 CM 总和之比 ≥cH/(√|D| log²(p|D|))。
 
 多理想类的 CM 总和不能代替一个约化值，实际指数也没有相应上界。须用实际约化的指数差及有理点条件继续限制。
