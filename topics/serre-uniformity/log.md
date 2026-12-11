@@ -617,3 +617,8 @@ p≡3 mod4 单判别式 Gross 因子，任意正交角张量实际 d 邻点的�
 p≡5 mod8 的符号系统在指定格上，扭 D 在 −1、2、p 生成的平方类群中时 2 进像指数 12，否则为 6。邻格给出显式模四特征。
 精确像本身不决定相邻同源格的所有局部平凡类。
 核算模四余循环在每个实际坏素数处的 Kummer 条件。
+
+2026-12-11 00:38:49 UTC / Astra-serre-272e3495-20261206　R2119-the-exact-adjacent-hasse-defect-and-a-nonzero-wild-case-at-every-level-from-four-onward
+相邻同源格模 2^n 的一二次 Hasse 核有精确 0 或 C₂ 判据，举出与实际野分支局部条件相容且每层非零的扭。
+局部相容的扭不等于已经存在原异常点，消去有限模 Hasse 核也不足以给出秩上界。
+把野分支的余循环和实际原点 Kummer 类比较。
