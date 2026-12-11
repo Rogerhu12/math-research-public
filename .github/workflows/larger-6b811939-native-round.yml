@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-284]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-284
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1914,"message":"Reduce the global support test to nonpositive intrinsic curvature on the balanced metric","entry":"[R1914](results/R1914-the-whole-tube-localizes-to-the-nonpositive-curvature-set.md) proves a whole-surface tube criterion localized to K≤0 for the exact inverted family, with ordinary support on K=0. The actual initial orientation on K>0 is certified. Principal bounds are still required globally.","log":"Proved the global chord and radial continuation criterion. The four directed bands of 48761417132 verify the initial curvature orientation. Continue with actual principal and metric constraints on the free shoulder.","files":[{"path":"results/R1914-the-whole-tube-localizes-to-the-nonpositive-curvature-set.md","body":"# R1914. For the balanced sphere only the nonpositive-curvature set needs a quantitative support test\n\n**Proved.** There is a localization of the whole-surface reach test on the actual R1808 metric. The complete positive disk and every other elliptic component drop out of the global two-point test. This uses a sign on the *initial* surface and a second-variation argument. The principal curvature bound still applies everywhere.\n\n## A closed-surface criterion\n\nUse $S=dn$ for the outward unit normal, so a round sphere has positive curvatures. Take a connected compact closed surface immersed by a family $P_t$ continuous in spatial $C^2$, starting at an embedded surface with $P_0\\cdot n_0>0$. Assume the same material metric $g$ throughout. Write $K$ for its Gaussian curvature. Suppose\n\n1. $S_0$ is positive definite wherever $K>0$.\n2. A fixed-point-free material involution $\\iota$ gives $P_t\\circ\\iota=-P_t$.\n3. Everywhere and at all times $\\|S_t\\|\\le 1/R$. On $\\{K=0\\}$ require $P_t\\cdot n_t>0$.\n4. At each time some symmetric positive definite **constant matrix in space** $W$ satisfies\n$$\n       P_t\\cdot W n_t\\ \\ge\\ R\\, n_t\\cdot W n_t\n                  \\qquad\\text{only on }\\{K\\le 0\\}.                  \\tag{1}\n$$\n\nThen every $P_t$ is an embedding with reach at least $R$. The involution is dispensable if one knows instead that the surfaces avoid the origin. No continuity in the choice of $W$ is required.\n\nFirst work at a time of strict ordinary radial support. Radial projection to the unit sphere is a local diffeomorphism, hence a covering by compactness and surjectivity, hence a diffeomorphism. This proves embedding and fixes the normal orientation. Each material point with $K>0$ retains a positive definite shape operator by Gauss and continuity, since neither eigenvalue can cross zero.\n\nFor an intrinsic minimizing curve of length $d\\le\\pi R$, the unit tangent has ambient turning speed at most $1/R$. Project onto the tangent at the midpoint and integrate $\\cos(|s-d/2|/R)$ to obtain chord length at least $2R\\sin(d/(2R))$. Minimizers are geodesics with the required regularity, in particular in the smooth metric used below.\n\nSuppose a pair at distance $d\\ge\\pi R$ has chord below $2R$. Minimize chord length on this compact set of pairs. The minimizing length $\\ell$ is positive and the constraint is inactive by the preceding comparison. The chord is perpendicular to both tangent planes. Its open segment contains no other surface point. Indeed the two shorter chords to such a point would each have intrinsic length below $\\pi R$ by minimality. Their lengths $a,b$ would then give\n$$\n d\\le 2R\\left(\\arcsin(a/(2R))+\\arcsin(b/(2R))\\right)<\\pi R\n$$\nby $a+b=\\ell<2R$ and superadditivity of $\\arcsin$ on this range. Thus at the minimizing pair $P,Q$ the normals are opposite, by separation into the interior and exterior of the embedded surface and transversality at both ends. Positive radial support implies $(P-Q)\\cdot n_P>0$, so $P-Q=\\ell n_P$.\n\nVary the two points independently on geodesics with initial velocities $u,v$ in their common ambient tangent plane. The second derivative of half the squared distance is\n$$\n       |u-v|^2-\\ell\\big(\\langle S_Pu,u\\rangle+\n                                 \\langle S_Qv,v\\rangle\\big)\\ge0 .    \\tag{2}\n$$\nPutting $u=v$ shows $S_P+S_Q\\le0$. If either point had positive Gaussian curvature, its shape operator would be positive definite. The other would be negative definite, giving it positive Gaussian curvature too and contradicting its preserved orientation. Both points therefore have $K\\le0$. Applying (1) at the two ends and adding gives\n$$\n                 \\ell n_P\\cdot W n_P\\ge2R\\, n_P\\cdot W n_P ,\n$$\na contradiction. We have the intrinsic chord inequality for every chord shorter than $2R$, and Theorem 1 of Boissonnat, Lieutier and Wintraecken as used in [R1890](R1890-the-actual-graph-cap-reach-is-its-minimum-principal-radius.md) gives the claimed reach.\n\nTo propagate ordinary radial support, suppose it first vanishes at time $\\tau$. All the preceding chord bounds at earlier times pass to the limit for each fixed material pair. In particular a distinct pair cannot coincide. By inversion the origin is avoided. At a minimum zero of $P_\\tau\\cdot n_\\tau$ its differential is $\\langle P_\\tau,S_\\tau(\\,\\cdot\\,)\\rangle=0$. At a nonparabolic point this makes $P_\\tau$ normal, hence zero by the vanishing support. The alternative $K=0$ violates hypothesis 3. This contradiction finishes the continuation. The argument does not assume that every immersion in the family is already embedded.\n\nThere is a further optional restriction on pairs needing (1). The full quadratic form (2) requires $I-\\ell S_P$ and $I-\\ell S_Q$ positive definite, since a null direction in either diagonal block would contradict the nondegenerate mixed block. Its Schur complement imposes\n$$\n                S_Q\\le -S_P(I-\\ell S_P)^{-1} .\n$$\nIn particular a pair with positive sum of mean curvatures is excluded without a weighted support comparison. The tests on the parabolic locus for continuation still apply.\n\n## Sign of the actual mother\n\nUse WORD=0 and the R1808 interval of shears with $b=.004$, $1.76\\cdot10^{-6}\\le d\\le6.68\\cdot10^{-6}$. On the aligned initial northern shoulder $0\\le x\\le3.2$ put $N=P_q\\times P_x$. The new enclosure proves $P\\cdot N>0$ and $-P_{qq}\\cdot N>0$ on the **entire** shoulder. Consequently at $K>0$ the shape operator with the outward orientation is positive definite. Inversion gives the other half. The complete upper cap is a strictly concave graph over its horizontal projection by [R1878](R1878-true-complete-graph-caps-from-the-balanced-latitude-through-the-pole.md). In the aligned coordinates the initial pole lies on the vertical axis at positive height. Indeed $X$ there has positive third component and vanishing horizontal component, $Y$ vanishes and the linear alignment leaves that horizontal component zero. Every upper tangent plane supports the graph at least as high as this pole in the upward normal direction. Thus ordinary radial support is positive throughout the upper disk. Its outward shape operator is positive by the graph and $K>0$. Inversion yields the lower disk with the same curvature signs.\n\nHere are the directed lower bounds on unnormalized quantities. The meridian index is $640x$.\n\n| Range | Accepted angular boxes | $-P_{qq}\\cdot N$ | $P\\cdot N$ |\n|---|---:|---:|---:|\n| 0–512 | 6681 | $3.44\\cdot10^{-8}$ | .1509 |\n| 512–1024 | 2848 | $7.51\\cdot10^{-6}$ | .0471 |\n| 1024–1536 | 1392 | $2.10\\cdot10^{-5}$ | .0455 |\n| 1536–2048 | 512 | .1842 | .2068 |\n\nRun 48761417132 with [the direct sign test](../scripts/r1914/shoulder.py) uses WORD=0, PART=waist, SECTION=0 through 3 and the pinned R1736 and R1600 dependencies supplied by its workflow. Use the original 128-bit Arb march in the physical coordinate with step $1/640$. The polynomial profile, its perturbation and its height integral are evaluated on every slab. For each physical derivative take the average vector $X$ and difference $Y$ of the R1898 formulas and apply the R1836 linear alignment to $X+Y,X-Y$ in their common moving axes. This is done separately for the position and five derivatives, with no differencing. Split $q\\in[0,\\pi]$ recursively, bisecting a meridian interval if needed. Reflection covers the other half. Every accepted box used the first attempted test, the angular sign. Neither fallback was used. The columns are minima over accepted intervals, including any accepted subintervals of a subsequently refined slab.\n\n## Consequence for the actual joining problem\n\nIn a successful exact isometric continuation preserving inversion, all positive regions retain this sign. Conditions (1) and ordinary support on the parabolic locus concern only the remaining shoulder calculation, since R1878 has $K>.111$ on the two entire disks. For $R=.33134$ one may use the old $W=\\operatorname{diag}(1,1,.12)$ if it passes on the nonpositive part. A rim estimate of 2.914 in [R1898](R1898-a-variable-interior-curvature-bound-for-the-whole-balanced-disk.md) controls the required principal bound on the disks. There is no cap-to-shoulder or cap-to-cap distance grid left under these hypotheses. Their validity on a full motion is not asserted. For an approximate path one would have to establish the signs, curvature, parabolic and support tests on its actual surfaces. A uniform first-form error alone does not preserve the sign of Gaussian curvature.\n\nThe four output archives from the sign test have the following identifiers and SHA256 values in section order.\n\n- 16509672618  c2c1c73870a17242ed2994ac84c5a1dea7512cddf560deca218d69c97abef9cb\n- 16510722371  ed32b1373018eaf1d2d6bc731cd50b86d69f1724c75fd5baedd89a33eb3415f1\n- 16509687673  f99ea36042ab16e59c602c520c351bb3bcd6f6b9b6c58583f95ee28cd3a3b7d4\n- 16510292807  2962e76e7602624c302bfa9e994a71ec6ffdfdb0f61f33a15d94bfb17a601bb5\n"},{"path":"scripts/r1914/shoulder.py","body":"\"\"\"Positive outward principal direction on the actual northern shoulder.\"\"\"\nfrom pathlib import Path\nimport os,json,math\nimport actual_endpoints as p\nimport directed_geometry as g\nA=g.A;one=A(1);zero=A(0);sq=g.square\nb=g.ar('.004');d=g.hull(g.ar('.00000176'),g.ar('.00000668'))\ns=(1+sq(b)).sqrt();c=(1+sq(b)+sq(d)).sqrt()\ndef test(data,q):\n    r,rp,rpp,a,ap,app,z,zp,zpp,h,hp,hpp=data\n    C=q.cos();S=q.sin();co=(2*q).cos();si=(2*q).sin()\n    def vector(u,v,w,x,y,t):\n        R=u+x;T=v+y;Z=w+t;M=w-t\n        px=C*R-S*T;mx=C*(u-x)-S*(v-y)\n        X=c*px+d*mx\n        delta=((c-s)*px+d*mx-2*b*t)/s\n        return R+C*delta,T-S*delta,(b*X+sq(b)*M+Z)/s\n    e=g.e\n    P=vector(r,zero,h,e*a*co,-e*a*si/2,e*z*co)\n    U=vector(rp,zero,hp,e*ap*co,-e*ap*si/2,e*zp*co)\n    V=vector(zero,r,zero,-3*e*a*si/2,zero,-2*e*z*si)\n    UU=vector(rpp,zero,hpp,e*app*co,-e*app*si/2,e*zpp*co)\n    UV=vector(zero,rp,zero,-3*e*ap*si/2,zero,-2*e*zp*si)\n    VV=vector(-r,zero,zero,-3*e*a*co,-3*e*a*si/2,-4*e*z*co)\n    N=g.cross(V,U)\n    a,m,z=[-g.dot(N,X) for X in (UU,UV,VV)]\n    return (a,z,sq(m)-a*z,g.dot(N,P),a*g.norm2(V)+z*g.norm2(U)-2*m*g.dot(U,V))\ndef main():\n    i0=int(os.environ['SECTION'])\n    left=512*i0;right=left+512\n    step=one/640;st=(one,zero,zero)\n    minima=[A(100)]*5\n    counts=[0]*3;bad=[];radial=0\n    def angles(data,l,h,dep):\n        out=test(data,g.hull(l,h))\n        for index in (1,0,2):\n            if out[index]>0:\n                counts[index]+=1\n                minima[index]=min(minima[index],g.lo(out[index]))\n                for j in (3,4):minima[j]=min(minima[j],g.lo(out[j]))\n                return True\n        if dep>=10:return False\n        m=(l+h)/2\n        return angles(data,l,m,dep+1) and angles(data,m,h,dep+1)\n    def cover(st,x,step,dep):\n        nonlocal radial\n        radial+=1\n        nxt,cell=g.march(*st,x,step)\n        data=g.cap_fields(cell)[0]\n        if angles(data,zero,A.pi(),0):return nxt\n        if dep==5:\n            sample=[test(data,j*A.pi()/128) for j in range(129)]\n            j=min(range(129),key=lambda i:max(g.hi(v) for v in sample[i][:3]))\n            bad.append([str(x),j,list(map(str,sample[j]))])\n            print('UNRESOLVED_K',bad[-1],flush=True)\n            return nxt\n        mid=cover(st,x,step/2,dep+1)\n        if bad:return nxt\n        return cover(mid,x+step/2,step/2,dep+1)\n    for i in range(right):\n        if i<left:st=g.march(*st,i*step,step)[0]\n        else:st=cover(st,i*step,step,0)\n        if bad:break\n    report=dict(start=left,last=i+1,passage=not bad,counts=counts,radial=radial,minima=list(map(str,minima)),failures=bad)\n    print('OUTWARD_SIGN',json.dumps(report),flush=True)\n    Path('coupled-report.json').write_text(json.dumps(report)+'\\n')\nif __name__=='__main__':main()\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
