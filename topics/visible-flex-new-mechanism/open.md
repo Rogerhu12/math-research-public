@@ -10,13 +10,15 @@
 
 ## A root　单盖实卷带与全时双盖
 
-### 只余一张自由盘的半转卷带
+### 已闭成连续嵌入环带，仍缺真正单盖
+
+[实双盖联络](notes/2026-12-11-intrinsic-transport-on-the-entire-pair-of-signed-lids-with-a-literal-sweep.md) 独网谱.057875/.056467，焦.999864/.997721，北流仍负；相对共同度量不达标。
 
 [四法球严排](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md) 十五边格2、7实卷盘的四标就迫任一闭补共同相对误差>.22；改出口或实相位。 [实回路捷径](notes/2026-12-10-a-real-flat-return-can-pass-the-local-tube-sample-and-still-force-a-cross-time-shortcut.md) κ×.967首个225相样带闭合误差<2.4e−14，R=.928的异时弦4.908与短路2.640冲突。 [实移回带](notes/2026-12-10-the-physical-return-is-moved-to-avoid-forced-four-ball-shortcuts.md) 24长225相回带另查454点76相的捷径比最高.88237；较强四心分离仍缺.00212。 [双刚口回程](notes/2026-12-10-an-actual-periodic-return-between-two-rigid-openings-and-the-short-path-test.md) 20.5长双平口225相闭合误差<3.15e−14，初相采样内球迫径8.68459，452标四球未见冲突。
 
 [四式单盖](results/R940-an-even-roll-with-far-marks-four-midline-equations-and-only-one-free-disk.md) 新偶κ和中心对称材料域保δmat>2.7729；仅需四标量闭合与一盖，另检显式跨盖球式。 [光滑双缘](results/R940-a-fixed-smooth-graph-for-both-full-boundaries-and-the-two-polar-jets-on-the-even-roll.md) 单盖用固定宽图保留全部材料标与刚窗，极处二次笛卡尔喷与口部两喷可直接同解。 [四式实解](notes/2026-12-10-the-four-midpoint-closing-equations-on-a-real-rolling-annulus-and-the-two-complete-moving-rims.md) 偶卷带337相最大闭合误差1.89e−12，双缘516点法球.96845、初相内球迫径8.74069；补盘未验。
 
-用长度21、半宽.24的同一材料柱，取光滑边界 $v=\pm w(u)$。在全 $t\in[-.43,.43]$ 选连续的九对回带控制满足四中点式，证明所选分支的加密闭合与全域管。在上缘解单盘 $F_t(u,r)$，在外口和极点精确接已给的两喷，材料上共用同一张量。另一盘用固定空间半转。必须同时验证一盘内部、整带、盘对整带和隔轴两盘的有序双球式，要求初径<9.243，全时管严格大于 .1D₀，以便用[双刚口四选一](results/R940-a-mixed-difference-of-body-moments-detects-image-motion-on-two-flat-openings-without-assumptions-on-the-lids.md)得到异像。固定构造、靶度量和全时区间后再作收敛精化。可改真实位置与出口，不沿用未经重价的直径或权值。原非偶的[两块刚口母体](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)另可给闭壳初值。
+用长度21、半宽.24的同一材料柱，取光滑边界 $v=\pm w(u)$。[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md) 1672区间全过，收缩总价<.899834，曲率<1.059，固定g连续C²嵌入，仍为双边界环带。 [全时.92法球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md) 同1672区间双向球全过，半径.92，翼面和回带最小支撑余量分别>.00002249、.00007476（舍入扣量前）。尚缺盖相关的点对。 [真盘面积塌缩](notes/2026-12-11-area-collapse-of-a-free-full-disk-on-the-twenty-one-unit-roll-despite-a-small-absolute-mean-square.md) 五相整盘绝对RMS降至.02737，独网谱3.514、焦>16万；必须控制小特征值并改变物理延拓。 在已有半径.92证书下先要求初径<9.20。在上缘解单盘 $F_t(u,r)$，在外口和极点精确接已给的两喷，材料上共用同一张量。另一盘用固定空间半转。必须同时验证一盘内部、整带、盘对整带和隔轴两盘的有序双球式，要求初径<9.243，全时管严格大于 .1D₀，以便用[双刚口四选一](results/R940-a-mixed-difference-of-body-moments-detects-image-motion-on-two-flat-openings-without-assumptions-on-the-lids.md)得到异像。固定构造、靶度量和全时区间后再作收敛精化。可改真实位置与出口，不沿用未经重价的直径或权值。原非偶的[两块刚口母体](results/R940-two-large-rigidly-moving-rim-arcs-can-carry-distinct-saddled-caps-on-a-single-thick-sphere.md)另可给闭壳初值。
 
 ### 保留整段扫迹的变号双盖
 
