@@ -6,17 +6,9 @@
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
-## A root　高差测地腰、实卷单盘与变号双盖
+## A root　运动鞍腰与水平整盖
 
-[旧带、双盖与单盘](https://github.com/Rogerhu12/math-research-public/blob/5ed05ad9e92878b1109e6202cf9fd34e7616e9eb/topics/visible-flex-new-mechanism/HANDOFF.md)。 以[真实空间腰](open.md)的四阶转反射化为单盘，在同一物同时付两盖的有序接触。既有变水平腰保扫迹双盘独网峰.04934/.05042，主焦超。
-
-[等轴高差测地腰](results/R940-a-sinusoidal-closed-geodesic-with-a-thick-analytic-belt-carries-the-full-amplitude-by-height-alone.md) 横轴等长，四阶转反射互换两盖，正K解析开带reach≥.215。极距≥.80时双号材幅≥.65，可容D₀≤2.15，尚需整单盖与异像。
-
-[固定九折整盘](notes/2026-12-11-actual-farthest-inward-centers-in-the-polar-completion-of-the-stationary-roll.md) 五相独网峰.92838、焦2.92587，初弦9.07180，另四相峰.78653。混合二阶导对口网仍敏感。
-
-[十六块真补域](results/R940-sixteen-independently-signed-nonflat-additions-to-the-fixed-junction-roll-have-whole-time-normal-balls.md) 每块独立选正或负K，全时同g，最大新增深.66，12070时胞整域双球.907；仍余两条整边。
-
-[固定九折](results/R940-a-continuous-return-with-every-ruling-direction-and-material-junction-fixed-on-the-whole-time-interval.md)整时精确等距环带与[.914全时球](results/R940-the-annulus-with-all-junctions-fixed-has-global-balls-on-the-entire-time-interval.md)已证，材幅>2.7729，原带需8.9058<D₀，先保<9.14，接新增补片时先保<9.07。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/1ccaf32981128176dd837439a65d4682d450c246/topics/visible-flex-new-mechanism/HANDOFF.md)。 [解析等周腰](results/R940-an-analytic-moving-oval-with-fixed-perimeter-has-a-uniform-hyperbolic-belt-and-actual-reach-including-the-edges.md) 有两轴半径差 .895，标记四分之一周平移给双签材幅。[鞍号](results/R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md)识别镜面保真异像。[水平凸截面](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 用焦率和法向高度导数保整管。目标初径≤2.96、.296球。仍缺共同g和固定输入加密。
 
 [等轴反射整极](notes/2026-12-11-both-opposing-feet-on-the-entire-rotary-reflection-geodesic-cap.md) 全盘峰.42201、焦1.15436、跨盘弦2.16237。固定每物点与每号的接触残差行再变腰。
 
@@ -35,6 +27,12 @@
 [非径三相整张量](notes/2026-12-11-an-unrestricted-common-full-material-tensor-on-the-analytic-oval-at-three-times.md) 同物标真均值，三相峰.021739，另六相.25768；极二次混项中相退化，需移角结并补中相。
 
 [水平支撑整管](results/R940-horizontal-support-and-one-extra-shape-bound-suffice-for-the-full-closed-normal-tube.md) 凸平截闭面主率与固定水平法角的∂zN_z同受1/R约束即可全局达管。逆图度量须取两谱倒数，极端正则喷已列。
+
+[仿射物理场](notes/R940-affine-time-physical-fields-and-two-spectral-hinges-on-the-whole-oval-cap.md) 九相 .029690、焦率 .983693、初半径 1.475536，均为采样。
+
+[非径向六盘](notes/R940-the-full-material-mean-of-three-clocks-with-six-new-physical-solves-in-moving-knots.md) 原三相 .02174，增解六相 .108373，另八时刻 .268533。
+
+[水平截面实算](notes/R940-a-closed-moving-horizontal-support-fit-with-a-common-polar-profile-and-inverse-labels.md) 五相相对误差 .042298、焦率 .966004、嵌套 .964027，初半径 1.477602，待全域包围。
 
 ## B global　卷盘与完整外壳
 
