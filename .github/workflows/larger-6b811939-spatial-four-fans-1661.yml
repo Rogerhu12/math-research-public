@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=543cc9514ab8a454b37f8d9d20c9af167a6d76b3
+          baseline=42b57f98afd5127ca193060e2a09a59c52dd2e6a
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,20 +29,20 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Test new plateau lengths against intrinsic crossing constraints
+      - name: Search departure counterturns and adjusted plate periods with hard label checks
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > cross_audit.py <<'SPHERE_CROSS'
+          cat > double_turn.py <<'DOUBLE_BENDS'
           #!/usr/bin/env python3
-          """Necessary all-time inequalities for cross-pairs of ideal profiles."""
+          """Counterturns, variable central flats, and multi-label necessary conditions."""
           import math,json
           import numpy as np
           from math import sin,cos,atan2,sqrt,pi,asin,acos,hypot
           from scipy.spatial import cKDTree
           D=4.68;Q=.70;w=1.004/Q;L=6.10;r=.994
-          def arms(k,m):
+          def arms(k,m,e):
               q=abs(k);h=sqrt(1-q*q);c=1/sqrt(1+q*q);S=.5*acos(-q*q)
               A=D/2-h*h*c*S+q*w
               C=h*(w+q*c*S)
@@ -55,6 +55,10 @@ jobs:
               def calc(T):
                   if T<a:X=O-2*sin(T);V=Z+2*cos(T);G=L-a-pi+2*T
                   else:X=O-2*h;V=Z-2*q;G=L-pi+a
+                  v=min(T,a)
+                  G-=2*e
+                  X+=2*(sin(v)-sin(v-e))
+                  V+=2*(cos(v-e)-cos(v))
                   b=(G-X)/(1+cos(T))
                   return V+b*sin(T),b,X+b*cos(T)
               lo=.02;hi=pi-.01
@@ -63,21 +67,22 @@ jobs:
                   if b<0 or HH<H:lo=T
                   else:hi=T
               HH,b,M=calc(hi)
-              if M<.001 or b<.003 or HH-H>1e-8:return
-              long=(H,m,al,bl,pi-a)
-              short=(H,M,hi,b,a)
+              if min(hi,a)<e+.02 or M<.001 or b<.003 or HH-H>1e-8:return
+              long=(H,m,al,bl,pi-a,0)
+              short=(H,M,hi,b,a,e)
               return (long,short) if k>=0 else (short,long)
           def xyz(X,Y,Z):return np.stack(np.broadcast_arrays(X,Y,Z),axis=-1)
           def meridian(data,S,xaxis):
-              H,M,T,b,a=data
+              H,M,T,b,a,e=data
               alpha=pi-T
               v=np.clip(S-M,0,alpha)
               u=np.clip(S-M-alpha,0,b)
               beta=S-M-alpha-b
-              sign=1 if T>a else -1
-              psi=alpha+sign*np.maximum(beta,0)
-              R=np.minimum(S,M)+np.sin(v)+u*cos(alpha)+sign*(np.sin(psi)-sin(alpha))
-              Z=H+np.cos(v)-u*sin(alpha)+sign*(np.cos(psi)-cos(alpha))
+              z0=T-min(T,a)+e
+              pa=alpha+np.clip(beta,0,z0)
+              psi=pa-np.maximum(0,beta-z0)
+              R=np.minimum(S,M)+np.sin(v)+u*cos(alpha)+2*np.sin(pa)-sin(alpha)-np.sin(psi)
+              Z=H+np.cos(v)-u*sin(alpha)+2*np.cos(pa)-cos(alpha)-np.cos(psi)
               th=np.where(beta>0,psi,v)
               nr=np.sin(th);nz=np.cos(th)
               if xaxis:return xyz(R,0,Z),xyz(nr,0,nz)
@@ -98,8 +103,6 @@ jobs:
               nor[j]=np.cos(u[j,None])*diag+np.sin(u[j,None])*trans
               pos[j]=sqrt(2)*(D/2-c*S)*diag+v[j,None]*axis+nor[j]
               return pos,nor
-          def flow(k,m0,power):
-              return arms(k,.02+(m0-.02)*(1-(abs(k)/Q)**2)**power)
           def audit(A,B,phs):
               pairs=set()
               for (P,N),(Q0,M) in zip(A,B):
@@ -127,46 +130,129 @@ jobs:
                   h=np.argmin(norm);t=np.argmax(req[:,h] if n=='angle' else d[:,h])
                   res[n]=[sc[h],norm[h],int(i[h]),int(j[h]),float(phs[d[:,h].argmin()]),float(phs[t]),d[:,h].min(),d[:,h].max(),U[h],req[:,h].max(),int((sc<-1.e-8).sum())]
               return res
+          
+          def configure(row):
+              global D,Q,L,m_end,mc,e0,p,w,r
+              D,Q,L,m_end,mc,e0,p=row
+              w=1.004/Q
+              r=.999
+          def getseq(phs):
+              seq=[]
+              for k in phs:
+                  u=abs(k)/Q
+                  m=m_end+(mc-m_end)*(1-u*u)
+                  e=e0*max(0,sin(pi*u))**p
+                  a=arms(k,m,e)
+                  if a is None:return
+                  seq.append(a)
+              return seq
+          def throat():
+              global D,Q,L,m_end,mc,e0,p,w,r
+              rows=[]
+              for ii in range(63,78,2):
+                  Q=ii/100;w=1.004/Q
+                  for jj in range(469,585,4):
+                      D=jj/100
+                      h=sqrt(1-Q*Q);c=1/sqrt(1+Q*Q);S=.5*acos(-Q*Q)
+                      A=D/2-h*h*c*S+Q*w;B=D/2-S/c-Q*w;C=h*(w+Q*c*S)
+                      if B<.05:continue
+                      for m_end in [.006,.03]:
+                          for kk in range(897,1056):
+                              L=kk/150
+                              z=arms(Q,m_end,0)
+                              if z is None:continue
+                              (H,m,al,bl,alp,_),(_,M,T,bb,a,_)=z
+                              if M<.12 or T>=pi/2 or bb<.055:continue
+                              prev=max(2*hypot(A+.006,B+.006),sqrt(2*(A+B+.012)**2+4*(C+.006)**2))
+                              sz=2+max(prev,sqrt(2*(M+m)**2+4*H*H),sqrt((A+M+.006)**2+(B+m+.006)**2+(C+H+.006)**2))
+                              if sz>9.994:continue
+                              rows.append([D,Q,L,m_end,M,bb,sz,B])
+              return rows
+          def looptest():
+              # Necessary test at a time when both tangents of a planar ray segment coincide.
+              r=.991
+              u=np.arange(.3,2.201,.005)
+              y=np.arange(.2,1.541,.005)
+              a=arms(Q,m_end,0)[0]
+              P,N=meridian(a,L-u,True)
+              W,Z=belt(Q,D-y,np.full_like(y,w))
+              chord=np.linalg.norm(P[:,None]-W[None],axis=2)
+              reach=2*r*np.arcsin(np.minimum(chord/(2*r),1))
+              lower=np.sqrt((4*r*np.sin(u[:,None]/(4*r)))**2+y[None,:]**2)
+              diff=np.where(chord<2*r,lower-reach,-9)
+              i,j=np.unravel_index(diff.argmax(),diff.shape)
+              print("SWITCH",u[i],y[j],chord[i,j],reach[i,j],lower[i,j],diff[i,j])
           def main():
-              S=np.linspace(0,L,245);ph=np.linspace(-Q,Q,29)
-              cut=[]
-              for m in [.02,.24,.36,.48,.60,.72,.84,.96,1.08,1.20,1.32,1.44]:
-                  for power in ([1] if m==.02 else [.5,1,2,4,8]):
-                      looks=[flow(k,m,power) for k in ph]
-                      if None in looks:continue
-                      A=[meridian(x,S,True) for x,y in looks];B=[meridian(y,S,False) for x,y in looks]
-                      cross=audit(A,B,ph)
-                      cut.append(dict(m=m,p=power,cross=cross))
-                      print("CROSS",m,power,*cross["angle"],flush=True)
-              short=sorted(cut,key=lambda a:-a['cross']['angle'][1])
-              print('ALL_TRIALS',len(cut),flush=True)
-              x,y=np.meshgrid(np.linspace(0,D,118),np.linspace(-w,w,49))
-              x=x.ravel();y=y.ravel()
-              hard=[belt(k,x,y) for k in ph]
-              for dic in short[:4]:
-                  m=dic['m'];p=dic['p'];seq=[flow(k,m,p) for k in ph]
-                  a=[meridian(u,S,True) for u,v in seq]; b=[meridian(v,S,False) for u,v in seq]
-                  # Same-plane upper to lower via J images, and the opposite upper ray.
-                  refl=lambda A,W:[(P*W,N*W) for P,N in A]
-                  lower=[(P[:,[1,0,2]]*[-1,1,-1],N[:,[1,0,2]]*[-1,1,-1]) for P,N in b]
-                  dic['opposite']=audit(a,refl(a,[-1,1,1]),ph)
-                  dic['lower']=audit(a,lower,ph)
-                  dic['belts']=audit(a,hard,ph)
-                  print('FULL_TRIAL',json.dumps(dic),flush=True)
-                  d0=dic['belts']['angle']
-                  print('WORST_LABELS',S[d0[2]],x[d0[3]],y[d0[3]])
-              doc=dict(trials=cut,X=x.tolist(),Y=y.tolist(),S=S.tolist(),k=ph.tolist())
-              json.dump(doc,open("cross_audit.json","w"),separators=(",",":"))
+              global D,Q,L,m_end,mc,e0,p,w,r
+              D=4.68;Q=.7;L=6.1;m_end=.02;w=1.004/Q
+              looptest()
+              raw=throat()
+              print("SIZE_PASS",len(raw),flush=True)
+              trials=[]
+              # One formula, two return widths, three turn amplitudes.
+              for d,q,l,m,M,b,size,B in raw:
+                  for mc0 in [.42,.59]:
+                      for e in [.15,.40,.72]:
+                          for k in [2,4]:
+                              par=[d,q,l,m,mc0,e,k]
+                              configure(par)
+                              phs=np.linspace(-q,q,15)
+                              seq=getseq(phs)
+                              if not seq:continue
+                              # Screening pairs on the same label mesh for all phases.
+                              t=np.arange(.2,2.401,.10)
+                              ur=np.arange(.35,2.451,.10)
+                              v=np.arange(.2,1.901,.10)
+                              belt_pairs=[];cross=[]
+                              for t0,(ax,ay) in zip(phs,seq):
+                                  a=meridian(ax,t,True)[0];b0=meridian(ay,t,False)[0]
+                                  c=meridian(ax,l-ur,True)[0];d0=belt(t0,D-v,np.full_like(v,w))[0]
+                                  belt_pairs.append(np.linalg.norm(c[:,None]-d0[None],axis=2))
+                                  cross.append(np.linalg.norm(a[:,None]-b0[None],axis=2))
+                              fail=[]
+                              for d0 in (belt_pairs,cross):
+                                  a=np.minimum.reduce(d0);b=np.maximum.reduce(d0)
+                                  g=2*r*np.arcsin(np.minimum(1,a/(2*r)))-b
+                                  fail.append(float(np.min(np.where(a<2*r,g/np.minimum(1,b)**3,9))))
+                              trials.append(dict(row=par,s=size,B=B,slack=fail))
+              print("TESTED",len(trials),flush=True)
+              top=sorted(trials,key=lambda z:-min(z["slack"]))
+              seen=set()
+              for t in top:
+                  row=t['row']
+                  if tuple(row[:4]) in seen:continue
+                  seen.add(tuple(row[:4]))
+                  t['join']=0
+                  configure(row)
+                  phs=np.linspace(-Q,Q,35)
+                  a=getseq(phs)
+                  if not a:continue
+                  S=np.linspace(0,L,243)
+                  A=[meridian(x,S,True) for x,y in a];B0=[meridian(y,S,False) for x,y in a]
+                  for ax,ay,k0 in zip(A,B0,phs):
+                      z=belt(k0,np.array([D,0]),np.full(2,w))
+                      for n in [0,1]:
+                          t['join']=max(t['join'],float(np.max(np.abs(np.array([ax[n][-1],ay[n][-1]])-z[n]))))
+                  X,Y=np.meshgrid(np.linspace(0,D,135),np.linspace(-w,w,40))
+                  hard=[belt(h,X.ravel(),Y.ravel()) for h in phs]
+                  for key,v in [('cross',B0),('belt',hard)]:
+                      z=audit(A,v,phs)
+                      t[key]=z
+                      u=z['angle']
+                      t[key+'labels']=[S[u[2]],S[u[3]]] if key=='cross' else [S[u[2]],X.ravel()[u[3]],Y.ravel()[u[3]]]
+                  print('CANDIDATE',json.dumps(t),flush=True)
+                  if len(seen)>=8:break
+              json.dump(dict(raw=raw,trials=trials),open('double_turn.json','w'),separators=(',',':'))
           if __name__=="__main__":main()
-          SPHERE_CROSS
+          DOUBLE_BENDS
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
-          python -u cross_audit.py | tee cross_trace.txt
-          sha256sum cross_audit.py cross_trace.txt cross_audit.json
+          python -u double_turn.py | tee double_trace.txt
+          sha256sum double_turn.py double_trace.txt double_turn.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-114
+          name: spatial-meridians-115
           path: |
-            ${{ runner.temp }}/cross_audit.py
-            ${{ runner.temp }}/cross_trace.txt
-            ${{ runner.temp }}/cross_audit.json
+            ${{ runner.temp }}/double_turn.py
+            ${{ runner.temp }}/double_trace.txt
+            ${{ runner.temp }}/double_turn.json
