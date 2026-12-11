@@ -1,0 +1,115 @@
+{
+  "run": 48732973015,
+  "source": {
+    "revision": "f8887ed93ea052ba66db63bb89f5029f00d6cb10",
+    "workflow": ".github/workflows/larger-6b811939-true-common-metric-radial-shoulder-chambers.yml",
+    "files": [
+      {
+        "name": "four_turn_rim.py",
+        "terminator": "TRUE_RIM",
+        "bytes": 2520,
+        "sha256": "1406a439fe03a88d046dd79c4d59cd60734abf3f68ff3dc04a95cb10b7b1cd25"
+      },
+      {
+        "name": "star_port_geometry.py",
+        "terminator": "TRUE_GEOMETRY",
+        "bytes": 7551,
+        "sha256": "7f1926a1b662f3c2bbf05526a77fd260b4298fcc9589894d8206c789d47951f2"
+      },
+      {
+        "name": "radial_chamber.py",
+        "terminator": "RADIAL_CHAMBER_WORD",
+        "bytes": 13314,
+        "sha256": "17bcb1cf89a5108ba2f1b9060f499581b9082b639c586599d3750d65c1249675"
+      }
+    ]
+  },
+  "parameters": {
+    "grid": [
+      [
+        "16x21",
+        5,
+        60
+      ],
+      [
+        "24x33",
+        7,
+        90
+      ]
+    ],
+    "audit": [
+      [
+        "31x41",
+        9
+      ],
+      [
+        "47x65",
+        13
+      ]
+    ],
+    "steps": [
+      0.00008,
+      0.000025
+    ],
+    "command": "RADIAL_CHAMBER=<word> python -u radial_chamber.py",
+    "numeric": "Python 3.12, NumPy 2.2.6, SciPy 1.15.3, JAX 0.4.38 CPU x64"
+  },
+  "words": [
+    {
+      "job": 149806468035,
+      "word": "reverse",
+      "files": {
+        "radial_chamber.json": {
+          "bytes": 6898,
+          "sha256": "5a51f430a804e86b0ae47a0383a5047cb45b0b1b4569d2219675fa6ac287a9be"
+        },
+        "radial_chamber.npz": {
+          "bytes": 5234,
+          "sha256": "3574c29699afc0fdd48af5faefcfdd0570decc40638160432dc2cefd8a31430e"
+        }
+      }
+    },
+    {
+      "job": 149806468101,
+      "word": "spread",
+      "files": {
+        "radial_chamber.json": {
+          "bytes": 9818,
+          "sha256": "78b5320d597b0e602c22cc164a9bfbbaac4defe5fd940e4d254a3c9865cb47b2"
+        },
+        "radial_chamber.npz": {
+          "bytes": 5214,
+          "sha256": "19f5104ba5ab53261048694b99f2488a78bf41bf116072b4026d5f88c75e0371"
+        }
+      }
+    },
+    {
+      "job": 149806468160,
+      "word": "tube",
+      "files": {
+        "radial_chamber.json": {
+          "bytes": 11261,
+          "sha256": "77fd4256d63c0c1f45992688d1c66091ed6a731bc732ccdb472a605e8c697406"
+        },
+        "radial_chamber.npz": {
+          "bytes": 6607,
+          "sha256": "a5dbaa84a33487aa0b5298d7101cac6165fb5ccaf50af12e3265407225836098"
+        }
+      }
+    },
+    {
+      "job": 149806468281,
+      "word": "even",
+      "files": {
+        "radial_chamber.json": {
+          "bytes": 8054,
+          "sha256": "19e8709d688fc410400d7a75ce07d2b06750985e1026f97d944763fc33e24cb2"
+        },
+        "radial_chamber.npz": {
+          "bytes": 4007,
+          "sha256": "abc969cf311b9912aebc65d144f9d6a5126266be618911df2f87369bed42c4ae"
+        }
+      }
+    }
+  ]
+}
