@@ -1,0 +1,103 @@
+{
+ "original_tree_commit": "df1e1640774319b7a400bd73212cddfb4828e991",
+ "reports": {
+  "notes/run102-physical-cartesian-response-tori-46237795502-1.json": {
+   "bytes": 27563,
+   "git": "e021e895e368edfa02987b5e47e0a9d88357450c",
+   "gzip_sha256": "a50d577be574a01247ab4d1e04755043bd737504fdd04912fa1aefd55527ca0e",
+   "sha256": "49ce1ae78c1e88c0cc3dfdf6187ea0bce84db693805586e221285f044005c259",
+   "terminal": "notes/2026-11-29-run102-two-domain-cartesian-response-official-terminal.json"
+  },
+  "notes/run104-real-marked-area-and-shear-46239025509-1.json": {
+   "bytes": 38894,
+   "git": "669fab4c08866ad072061062b6bd563e395dd465",
+   "gzip_sha256": "629ff9402d5b4dde64942443bb295380607a2e54ef9264ae8e5486a78ef77030",
+   "sha256": "a5c64c5a893ceaf65e9f8d59f549a28c46c71b78a3f097c5f5f2bc8b9aba489a",
+   "terminal": "notes/2026-11-29-run104-two-domain-marked-area-and-shear-official-terminal.json"
+  },
+  "notes/run107-calibrated-physical-rolling-46239630510-1.json": {
+   "bytes": 38976,
+   "git": "dc1b0ccd630d95cc5e4042402b0cbc5939bfc8f9",
+   "gzip_sha256": "e9742e195ad5e43cd831de451e6824ac48d593413388916922c45846120372cf",
+   "sha256": "9bbc5a70037636c0bb19aa4ad4a7594a33ec197b14de893f7e5928d1663db64d",
+   "terminal": "notes/2026-11-29-run107-two-domain-calibrated-physical-rolling-official-terminal.json"
+  },
+  "notes/run110-continuous-material-dwell-torus-46241134473-1.json": {
+   "bytes": 58985,
+   "git": "9785c33c1e2ef6ef75c0e9cc9ae1eb16850bb724",
+   "gzip_sha256": "02d1c918cea195da021f365c16f9e2461813f43f6ddcfa975770acc9c68fdfeb",
+   "sha256": "b78ffde08e2c2e678bb7b1d5d48b5e768d2acd0604e5c5a9b6a08148e38de1d0",
+   "terminal": "notes/2026-11-29-run110-continuous-material-dwell-official-terminal.json"
+  },
+  "notes/run120-null-moment-straight-intervals-middle-gc-46272412520-1.json": {
+   "bytes": 38941,
+   "git": "0187eca336e716497bcd0d676da69a6a372e93d9",
+   "gzip_sha256": "3694b01c3b684a190c58d0b0e9f139d75aaecf9aac61f105fa6f652b3b9c74f8",
+   "sha256": "16520cef643ef980b6a29cdf7cc2661864a412b1ad95074f8d890c15cdf447be",
+   "terminal": "notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json"
+  },
+  "notes/run120-null-moment-straight-intervals-short-gc-46272412520-1.json": {
+   "bytes": 43346,
+   "git": "1850e4f10426a6b6b327790c54e87b3daa377cdf",
+   "gzip_sha256": "a6d0b05d61ccd8ab49887c2513fdd7b083ab0177474c1fceac233ab7c8d9cb5b",
+   "sha256": "811ce699497c34136af7bfa8b210e09af0e131d5c9718c5ae6d6fe00d8bfee10",
+   "terminal": "notes/2026-11-29-run120-null-moment-straight-intervals-official-terminal.json"
+  },
+  "notes/run121-compensated-common-rotation-long-gc-46285742402-1.json": {
+   "bytes": 47761,
+   "git": "68df32b8feb9a43245ffc6261bb5afbea2277476",
+   "gzip_sha256": "8f778a5c09809eb0e2f3b5d854369c92d3106d5191a5632a2e466c8007fe52d4",
+   "sha256": "96007308ea74491092bcabe2cc93f10fe9d7ac427e90edb396b98fac49eb040e",
+   "terminal": "notes/2026-11-29-run121-compensated-common-rotation-official-terminal.json"
+  },
+  "notes/run121-compensated-common-rotation-middle-gc-46285742402-1.json": {
+   "bytes": 48274,
+   "git": "43027cc99bbb21508fcbac85675f8df8ba36cb2b",
+   "gzip_sha256": "639d264c5edaa12e2ff5dda37ef9f0e1fba6f277b04cceb1e742c48d2636a12c",
+   "sha256": "edfb83637a01ba6278307df7e3c5ef718b793d74b59fabace6d104a8947c6e05",
+   "terminal": "notes/2026-11-29-run121-compensated-common-rotation-official-terminal.json"
+  },
+  "notes/run121-compensated-common-rotation-short-gc-46285742402-1.json": {
+   "bytes": 47633,
+   "git": "00039a7c44f4b26f2cdc76f332e86d68146f6abb",
+   "gzip_sha256": "573c780494924c846a6db38ed23d78feac10e3be6291b6543645c1421d90fbfd",
+   "sha256": "8431178152e34925b8b446ed64e938cafa9ce0aa9194e1b434423f1c1b112d07",
+   "terminal": "notes/2026-11-29-run121-compensated-common-rotation-official-terminal.json"
+  },
+  "notes/run122-curved-dwell-true-metric-triples-middle-gc-46287467262-1.json": {
+   "bytes": 53766,
+   "git": "8cee8557fe2d1d889d6f45fbaf3173399ada7f94",
+   "gzip_sha256": "eeb7515c7249019d7669fef9df6245b7a355007242085f12c3faa440138f01de",
+   "sha256": "8b734b73f6f914148c0df7abaef1d490453d2507d66e94e91bbe182b3c2eb1c6",
+   "terminal": "notes/2026-11-29-run122-curved-dwell-true-metric-triples-official-terminal.json"
+  },
+  "notes/run95-shared-rotating-meridian-flow-46229569475-1.json": {
+   "bytes": 20032,
+   "git": "36e4b5c3099d966ac40aa352fadd31dd2a6f3de1",
+   "gzip_sha256": "ac5b8f1f85d12e6a727f2970f3a2d105003410b43dfebad7d46c7e6babab0a66",
+   "sha256": "275faa90eb54ade97e53359474f6ded061ddadb32333fa5d80b479135afe941b",
+   "terminal": "notes/2026-11-29-run95-shared-rotating-meridian-flow-official-terminal.json"
+  },
+  "notes/run96-consistent-prefix-rotating-torus-46230089449-1.json": {
+   "bytes": 15547,
+   "git": "2b46ed0dfb030c6313a8bb06fd17ce37fc4f00f3",
+   "gzip_sha256": "021f1449edc39c9911d41dd54cafeac9fcca6ba09ced4736ed28a43743692b78",
+   "sha256": "7a9c0353c2562c7e79c9441f48c51aa3373278c8473ce4f4643e7c5c48f57fb5",
+   "terminal": "notes/2026-11-29-run96-consistent-prefix-rotating-torus-official-terminal.json"
+  },
+  "notes/run97-repaired-mixed-type-whole-width-cauchy-46229612214-1.json": {
+   "bytes": 27872,
+   "git": "e89054b6387ff4721882949f6392d350d0cfea7f",
+   "gzip_sha256": "ec7b4a153318805bdf548c4f4bdaf7906fccff3b6e8ad229596d215bee26a0b5",
+   "sha256": "da089ff47c8c7a5a845edf80e41a82718a9f1cc5b131dd402d5aec5b042b6f7f",
+   "terminal": "notes/2026-11-29-run97-repaired-mixed-type-cauchy-official-terminal.json"
+  },
+  "notes/run98-harmonic-two-rim-registered-torus-46230827947-1.json": {
+   "bytes": 50308,
+   "git": "27353e20f6dad9233a44012aebd01a38785de31c",
+   "gzip_sha256": "774b89cd05487bd132d9c17d526d768a0f20951a03077995069844403fb446b3",
+   "sha256": "24dad28a9d332e02afa0e324594530e74321bd099f476fe7d33182b86adea2b0",
+   "terminal": "notes/2026-11-29-run98-harmonic-two-rim-registered-torus-official-terminal.json"
+  }
+ }
+}
