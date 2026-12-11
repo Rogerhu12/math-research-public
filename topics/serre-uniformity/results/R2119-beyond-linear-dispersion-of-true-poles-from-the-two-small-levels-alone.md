@@ -24,7 +24,7 @@ There is no extra undetected auxiliary level hypothesis. Constants are uniform i
 Use the field $F=\mathbf Q(E[2],\mathbf P E[3])$ of degree at most $144$. Every pole is at $q\equiv\pm1\bmod p$ and has $p\mid n_q$ by the Tate curve argument. By the split pole theorem, their total weight is $(1-o(1))H$ and each has weight $O(Hp^{-2/3})$. Already this gives
 $$
                          H\gg p^{5/3}\log p                      \tag{3}
-$
+$$
 since there are $\gg p^{2/3}$ poles. In particular the branch is nonintegral.
 
 Fix a pole and a place over it. Order the labels to have $\lambda$ near zero on the Legendre line and $X$ near infinity in the Hesse coordinate of [the ternary cross-ratio theorem](R2119-ternary-cross-ratios-detect-every-integral-original-point.md), §§1–2. Write $\omega$ for a primitive cube root of unity. Use the functions
@@ -41,7 +41,7 @@ $$
 We will use an independent height test at places above **all** poles. At each such pole $l$, record the rows $(v(f_i)/n_l)_{i=1}^3$ for the places of $F$ above it, with $v(l)=1$. There is an absolute $c_0>0$ such that for every real vector $v_0$ some row $w$ satisfies
 $$
                          w\cdot v_0\ge c_0\|v_0\|_\infty .        \tag{4}
-$
+$$
 Indeed these rows are a joint Galois orbit of cusp valuation functionals on the binary and ternary augmentation spaces, restricted to the three cusp divisors of the $f_i$, with the fixed widths two and three. At any pole the root coordinate vanishing at the selected cusp has valuation $n_l$ divided by its width, and coordinates of the other cusps are units after taking the appropriate ratios. Both actions are transitive by [the prime-level transitivity theorem](R2119-every-prime-level-isogeny-star-is-transitive-for-an-original-exceptional-curve.md). Hence the projections of the full orbit span the individual dual augmentations, since all centered coordinate rows occur. These rational representations have no common simple constituent: the binary augmentation is irreducible of dimension two for $C_3$ or $S_3$. The ternary action, transitive on four letters and containing a transposition by complex conjugation, is either $S_4$ with irreducible augmentation of dimension three, or a two-group, which cannot realize the binary image. Thus the span upstairs is the direct sum. The three selected divisors are independent there. The row average is zero and there are only finitely many possible orbit patterns. This proves (4) by compactness. In particular a nonconstant exponent vector cannot give an identically trivial value at this original point.
 
 If $\theta_3=0$ or both first entries are zero, a corresponding individual $\delta_i-1$ has valuation at least $n_q/3$ and height $O(H/p)$, giving (1)'s first bound at once. Even their total weight is $O(H/p)$: transport the labels to each place over such a prime and sum the positive valuations of the bounded list of nonzero functions $\delta_i-1$ using the product formula. From now on assume $\theta_3\ne0$ and $(\theta_1,\theta_2)\ne(0,0)$.
