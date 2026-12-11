@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2086（A fixed rational power series with decaying complex coefficients and the first denominator at each ordinary study prime）**。构造一条固定有理指数级数及其逆，复系数为 O_b(n^{-1+1/(b√3)})；每个充分大的原强分裂研究素 p 进入其分母支撑当且仅当通常 p 主部有限。首失整精确在 p^{2+v_pΛ_p*}、估值为 −1，并标定首位与射线外真实分母成本。[完整证明](results/R2086-a-fixed-rational-power-series-with-decaying-complex-coefficients-and-the-first-denominator-at-each-ordinary-study-prime.md)。
+
 - **R2085（A uniform weight-two projection of the entire old logarithmic table and its classical first tests）**。在 $\pi\equiv1\bmod720$ 的分裂素处，固定表的全对数级数满足 $U_p^k(U_p^2-1)H_p\equiv 6u_B^{k+2}\Lambda_p^* F_p\bmod p^{k+1}$，同时在所有系数成立。以固定层权 $(p-1)p^k+2$ 的双二元调和 theta 给出模 $p^{2k+2}$ 的经典检验，区分投影前非零与原检验非零。[完整证明](results/R2085-a-uniform-weight-two-projection-of-the-entire-old-logarithmic-table-and-its-classical-first-tests.md)。
 
 - **R2084（A growing independent set in the local Kummer group of the original ordinary CM orbit）**。在全部充分大强分裂普通 p，原 C 微分的 conductor-p CM 真轨在指定有限局部域内模连接 CM 同源具有至少 exp((log 2−o(1))log p/loglog p) 维的显式独立集。同一旧模曲线的 cyclic L 退化映射给出实际正指数单位矩的满列秩矩阵；有限傅里叶反演逐项支付 p 分母。[完整证明](results/R2084-a-growing-independent-set-in-the-local-kummer-group-of-the-original-ordinary-cm-orbit.md)。

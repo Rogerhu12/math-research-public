@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：06634f29516d83812947b8e677d24fb29ac3b306
+最近读过的提交：b7d1472d9fc6723e73fbc21d2df3b6c85433cf62
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2080：Two multiplicative differences of one global sequence at every index and the complete ordinary symbol
-
-给同一全局范数一序列 $Q_n$ 作两重乘法差分，对每个 $p^r\Vert n$ 的旧射线分裂素得到模 $\pi^r$ 的真值 $Z_{p^r}^{12a^*(n/p^r)}$（差分前取平方），含全部未标记 Hecke 系数及两列非本原项。有限支撑将迫固定乘法 Möbius 变换 $G_n$ 在一组正密度素数处对全部指标同时满足 $G_n^{60}\equiv1\bmod p^r$。[完整证明](results/R2080-two-multiplicative-differences-of-one-global-sequence-at-every-index-and-the-complete-ordinary-symbol.md)。
 
 ### R2081：Simultaneous nonvanishing of the original Teichmüller component at every finite wild character on a sifted set of ordinary primes
 
@@ -43,3 +39,7 @@
 ### R2085：A uniform weight-two projection of the entire old logarithmic table and its classical first tests
 
 在 $\pi\equiv1\bmod720$ 的分裂素处，固定表的全对数级数满足 $U_p^k(U_p^2-1)H_p\equiv 6u_B^{k+2}\Lambda_p^* F_p\bmod p^{k+1}$，同时在所有系数成立。以固定层权 $(p-1)p^k+2$ 的双二元调和 theta 给出模 $p^{2k+2}$ 的经典检验，区分投影前非零与原检验非零。[完整证明](results/R2085-a-uniform-weight-two-projection-of-the-entire-old-logarithmic-table-and-its-classical-first-tests.md)。
+
+### R2086：A fixed rational power series with decaying complex coefficients and the first denominator at each ordinary study prime
+
+构造一条固定有理指数级数及其逆，复系数为 O_b(n^{-1+1/(b√3)})；每个充分大的原强分裂研究素 p 进入其分母支撑当且仅当通常 p 主部有限。首失整精确在 p^{2+v_pΛ_p*}、估值为 −1，并标定首位与射线外真实分母成本。[完整证明](results/R2086-a-fixed-rational-power-series-with-decaying-complex-coefficients-and-the-first-denominator-at-each-ordinary-study-prime.md)。
