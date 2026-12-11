@@ -1,0 +1,56 @@
+name: Serre sparse checkout of both main branches
+on:
+  push:
+    branches: ['serre-272e3495-paired-20261211-1042']
+permissions:
+  contents: read
+jobs:
+  rules:
+    if: github.repository == 'Rogerhu12/math-research-public' && github.ref == 'refs/heads/serre-272e3495-paired-20261211-1042'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Compare current public rules
+        shell: bash
+        env:
+          RESEARCH_TOKEN: ${{ github.token }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0='http.https://github.com/.extraheader'
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$RESEARCH_TOKEN" | base64 -w0)"
+          git clone -q --no-checkout --branch main --filter=blob:none --depth 1 https://github.com/Rogerhu12/math-research-public.git serre
+          cd serre
+          git sparse-checkout set --no-cone /README.md /topics/serre-uniformity/README.md
+          git checkout -q main
+          before=$(git rev-parse HEAD)
+          git pull -q --rebase origin main
+          git diff "$before" origin/main -- README.md topics/serre-uniformity/README.md
+          printf 'PUBLIC_ACTUAL_PULL_HEAD=%s\nPUBLIC_ROOT_BLOB=%s\nSERRE_README_BLOB=%s\n' "$(git rev-parse HEAD)" "$(git rev-parse HEAD:README.md)" "$(git rev-parse HEAD:topics/serre-uniformity/README.md)"
+          date -u '+PUBLIC_PULL_FINISHED_UTC=%Y-%m-%dT%H:%M:%SZ'
+          test "$(git rev-parse HEAD:README.md)" = "a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          test "$(git rev-parse HEAD:topics/serre-uniformity/README.md)" = "df59a6bfadb0ae5dd37f24ad9c26f7cb6f9bdbc3"
+      - name: Compare coordination rules without publishing private contents
+        if: always()
+        shell: bash
+        env:
+          RESEARCH_TOKEN: ${{ secrets.MR_TOKEN }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          test -n "$RESEARCH_TOKEN"
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0='http.https://github.com/.extraheader'
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$RESEARCH_TOKEN" | base64 -w0)"
+          git clone -q --no-checkout --branch main --filter=blob:none --depth 1 https://github.com/Rogerhu12/math-research.git coordination
+          cd coordination
+          git sparse-checkout set --no-cone /README.md /QUEUE.md
+          git checkout -q main
+          before=$(git rev-parse HEAD)
+          git pull -q --rebase origin main
+          printf 'PRIVATE_ACTUAL_PULL_HEAD=%s\nPRIVATE_ROOT_BLOB=%s\n' "$(git rev-parse HEAD)" "$(git rev-parse HEAD:README.md)"
+          date -u '+PRIVATE_PULL_FINISHED_UTC=%Y-%m-%dT%H:%M:%SZ'
+          git diff --quiet "$before" origin/main -- README.md
+          test "$(git rev-parse HEAD:README.md)" = "651c03c984ed8aa5f348cd45ed67fb191c68928c"
+          grep -Fq 'Astra-serre-272e3495-20261206' QUEUE.md
