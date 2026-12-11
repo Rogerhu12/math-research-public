@@ -1,4 +1,4 @@
-name: Refine the four fixed initial form tests through angular order forty nine
+name: Couple all actual marked phases by eliminating the independent spatial corrections
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3]
+        part: [0,1,2]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,9 +20,9 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 4166e831fa19a2c722978dbc7f0a601cfdfdc6a7
+      NEW_SOURCE: 99772f9e8da20065f8a084b751beb61e119589dc
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-oned-${{ matrix.part }}
+          name: coupled-complete-cap-schur-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
