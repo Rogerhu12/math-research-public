@@ -247,3 +247,5 @@
 - [R1986](results/R1986-a-full-nonmirror-cartesian-polar-and-shoulder-solve.md) Released all complementary mirror harmonics with four genuine asymmetric whole-sphere inputs. The two oblique diameters nearly re-equalize in the solves, leaving over .00148 in the shoulder Gram.
 
 - [R1880](results/R1880-local-physical-shoulder-changes-preserving-the-complete-waist-and-cap-germs.md) changes the physical meridian inside the shoulder while preserving its marked waist and cap on entire neighborhoods. Four potential controls, or two controls after a meridian coordinate deformation, restore the exact transfer. The full isometric end pair and a rebalanced total mean curvature persist for small changes.
+
+- [R1990](results/R1990-the-two-physical-metric-rows-and-the-branch-at-a-simple-normal-zero.md) 两行度量与角误差在子午法加速度单零点的严格分支选择。四个真帽向腰圈发展的径向行实测小于 5e−11，另两行和腰圈仍失败。
