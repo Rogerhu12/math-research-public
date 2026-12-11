@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c5422ede45db73b91dad0422c2d643330969c3b3
+Latest README comparison: 652014834ba5d104565c8e1e1ffe8330a133de19
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/d66360e2cc63d172e928a3edd94202f1be088caf/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -43,3 +43,5 @@ Latest README comparison: c5422ede45db73b91dad0422c2d643330969c3b3
 [R1914](results/R1914-the-whole-tube-localizes-to-the-nonpositive-curvature-set.md) proves a whole-surface tube criterion localized to K≤0 for the exact inverted family, with ordinary support on K=0. The actual initial orientation on K>0 is certified. Principal bounds are still required globally.
 
 [R1918](results/R1918-a-first-contact-test-combining-support-and-offset-curvature.md) gives a first-contact tube test for varying physical metrics. Comparison at one common ball center lets a weighted support deficit be compensated by the adjusted mean curvature H−RK. Exterior ordinary support need only exceed −R.
+
+[R1881](results/R1881-all-flat-belt-registrations-fail-without-final-cap-hypotheses.md) For the initial R1865 shape, a pair of shifted paths through the true product region and a tilted crossing of the tower exclude every final belt isometry under a common metric and terminal reach. All final free shapes and pole positions are unrestricted.
