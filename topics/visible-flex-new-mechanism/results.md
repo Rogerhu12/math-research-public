@@ -445,3 +445,5 @@
 - [双坡 Hu 的两个刚体符号与完整材料经度](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#independent-complete-longitude-registration-and-the-two-signed-rigid-poses)使用同一组真实曲面位置，对每个符号在全部标上拟合一次刚体。独网上正签.762098、负签1.060481，所测最大位移.767196；另一物形将焦比降至3.58273。[第五球的第二材料微分](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#从镜像弦保留的切向量到有两个材料坐标的卷曲带)解除一条完整高度叶的固定切长，并保持初凸包及硬腰。
 
 - R940 已证明 [无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。
+
+- [双坡 Hu 全部支撑平面的材料来源与外滚心严格界](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-common-lower-support-surface-for-the-initial-positive-definite-material)将精确共度量正帽最低高度提至 .073845，并逐横径限制每个投影位于真腰内的外法心。独立改形后实际谱差 2.48736，焦比 4.21751。
