@@ -210,3 +210,15 @@ All five new intervals of the simultaneous raw-world and conformal-pole change p
 ### Four properly aligned physical section arcs
 
 On a different retained torus, four straight interpolations of complete registered Euclidean sections join original time indices $0,52,64,193,332$. A proper relative rotation is used on the last arc. The measured fixed-tensor peak of the original movie was $0.32328406870$. On this new four-arc movie the fitted tensor comparison gave $[0.32149432524,0.32149922041]$ and the sampled curvature and contact ratio peaked at $0.998148593$. This changes the full intervening physical images. The directed full-time tube of the earlier integer-spline movie does not cover these straight three-dimensional arcs. Their actual coefficients and time-scale comparison are in run 48718003576, artifact 16494683730, ZIP SHA-256 `2022f03893bd6bf4acf615a1bf0284e8d64ffb6f4f0a0fa819e5a1d57bd1f01f`.
+
+### A compact positive material correction at a full-tensor peak
+
+Let $c$ be a point of the material torus, use Euclidean coordinates $v=q-c$ on a disk of radius $R<1/2$, and put $\chi=(1-|v|^2/R^2)_+^4$. For a symmetric real two-by-two matrix $S$ and $0\le a(t)\le1$, use the map
+$$
+q\longmapsto c+\exp\big(a(t)\chi S/n\big)v.
+$$
+It is the identity outside this disk. Its determinant in the disk equals
+$$
+\det\exp(a\chi S/n)\left(1+\frac{a}{n}r\chi'(r)\,e_r^T S e_r\right).
+$$
+The maximum of $-r\chi'(r)$ is $27/32$. Thus $n>\|S\|_\infty$ gives a positive determinant on the complete torus. The map has degree one and is a diffeomorphism. Its $n$-fold composition has differential $\exp(aS)$ at $c$. Given the current and prescribed positive material Grams $G,H$ at $c$, the matrix $A=G^{-1/2}(G^{1/2}HG^{1/2})^{1/2}G^{-1/2}$ satisfies $A G A^T=H$. Taking $S=\log A$ and $a=1$ therefore corrects the two eigenvalues and their axes at the point. A dyadic approximation to $S$ gives a directly measurable neighboring tensor; its own determinant bound still holds. At the terminal times the chosen disk has strictly positive distance from every certified marked material point, checked by rational squared distances. The image, initial diameter, actual normal tube, terminal signed witnesses and marked harmonic class therefore survive a composition of these material changes. The transition annuli and all time windows must still be evaluated against the same frozen tensor. The [compact chart](../scripts/r940_correct_the_complete_material_tensor_at_a_torus_peak_by_compact_positive_exponential_maps.py) and [full registered comparison](../scripts/r940_lower_the_held_torus_tensor_peak_with_positive_compact_registrations_while_preserving_both_terminal_signs.py) implement this finite correction.
