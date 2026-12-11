@@ -517,3 +517,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1792. The complete physical angular sign and a relative annular inverse provide full mixed matching on positive time intervals at both ends of the same closed motion.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1797. records six failed full-cap fits and a saved-state derivative audit, preserving the paid outputs and distinguishing algebraic rows from the actual reconstructed first forms.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1805. proves that the low fixed-axis large saddle disks with terminal height near 1.22 clear every opposite-side unit ball of the full moving belt throughout the continuous motion.
