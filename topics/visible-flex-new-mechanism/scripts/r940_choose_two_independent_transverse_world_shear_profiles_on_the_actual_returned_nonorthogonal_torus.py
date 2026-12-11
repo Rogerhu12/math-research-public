@@ -16,7 +16,7 @@ OUT='both_transverse_world_shear_components_on_the_returned_registered_torus.jso
 PAR='the_accepted_transverse_shear_fields_and_their_actual_parent_coordinates.npz'
 
 
-def main():
+def main(joint=None):
     ctx.prec=184;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     read=lambda n:json.loads((p/n).read_text())
     bd=read('bound_complete_physical_parent.json');prev=read(prior.OUT);aff=read(parent.OUT);original=read(parent.parent.OUT)
@@ -109,6 +109,11 @@ def main():
         cap_to_chord=str(c),marked_ratio_lower=str(rho),joint_error_lower=str(lower))
     print('existing all-knot initial chord and any number of reach-transferred affine layers',
           S['all_positive_transfer_layers_with_free_initial_affinity'],flush=True)
+    if joint is not None:
+        from types import SimpleNamespace
+        return joint(SimpleNamespace(model=model, view=view, times=times, q=q, pos=pos, tang=tang, knots=knots, ht=ht,
+            hdata=hdata, ge=ge, geoT=geoT, gb=gb, field=field, marks=marks, ends=ends, Draw=Draw, s0=s0, sl=sl, su=su,
+            labels=labels, ep=ep, hg=hg, fit=fit, parent=parent, area=area, read=read, output=o, previous=p))
     proposals=[]
     def save():
         fit.report(o,OUT,S)
