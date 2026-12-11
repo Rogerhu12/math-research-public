@@ -18,6 +18,8 @@
 
 [全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
 
+[新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
+
 [全部当前证明、输出与计算入口](open.md)。新物须独自证全时管、双幅和同一固定g，再冻结全部输入精化。旧几何证不迁移给新数组。
 
 ## B global　卷盘与完整外壳
