@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9e911c973cebd5a9acd9290ab9c0465466bf002e
+最近读过的提交：7cfd65321a58c8f5287ef1a3d8933ba6cef5ea92
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2068：Positive primitive CM central values at a fixed absolute depth in every sufficiently large inert tower
-
-所有充分大惯研究素 p，在固定的奇指标 n=10001和每个更深奇层，三曲线原本原中央值逐角色皆正。正的双向 Möbius 多项式整批消去小于 c(log p)² 的分裂素方向，对剩余粗方向作乘积计数及截断 Euler 倒数，给未加权均值至少 exp(−C log p/loglog p)。[完整证明](results/R2068-positive-primitive-cm-central-values-at-a-fixed-absolute-depth-in-every-sufficiently-large-inert-tower.md)。
 
 ### R2069：The exact projection of the integer table at every squarefree shell and eighty-nine in every progression
 
@@ -50,3 +46,7 @@
 ### R2075：The entire ordinary quotient on the Serre–Tate disk of two fixed weight-two forms and its primitive horizontal CM sums
 
 两个固定权二形式的实际 Serre–Tate 展开分别给有界整测度，5625 参考增广为单位。它们的范数单位推前之商在完整 Iwasawa 盘严格等于原物理商，所有本原有限角色由同一 p^{b+1} 导子准规范 CM 点的整标记加权值给出，公共 Gauss 和及分母精确消去。[完整证明](results/R2075-the-entire-ordinary-quotient-on-the-serre-tate-disk-of-two-fixed-weight-two-forms-and-its-primitive-horizontal-cm-sums.md)。
+
+### R2076：The shifted ordinary quotient as Abel logarithms of one actual family of CM divisors on a fixed Jacobian
+
+原完整普通盘作固定权平移后，每个有限角色均由同一固定 Jacobian 的真正 CM 除子，分别配两固定正则微分的 Abel 对数给出。平凡野角为实际导子 p 的 Teichmüller 槽，参考对数估值恰 1/(p−1)，原对数估值恰 1+1/(p−1) 等价原导数为单位；Cartier 特征式还把真整数权缩至 [0,p)。[完整证明](results/R2076-the-shifted-ordinary-quotient-as-abel-logarithms-of-one-actual-family-of-cm-divisors-on-a-fixed-jacobian.md)。
