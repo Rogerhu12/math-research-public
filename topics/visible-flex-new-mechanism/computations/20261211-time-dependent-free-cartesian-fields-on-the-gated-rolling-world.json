@@ -1,0 +1,17 @@
+{
+  "source_run": 48698275929,
+  "source_zip_sha256": "84dca85eac3357e9229ab339ba05f4ef9d7f9696070e7ef410c65c9d09268967",
+  "tube_radius": 0.88402,
+  "verification": 263,
+  "intermediate": 157,
+  "flow_steps": 80,
+  "steps": 14,
+  "feet": 120,
+  "ridge": 0.015,
+  "trust": 0.18,
+  "contact_weight": 60,
+  "fixed": 48,
+  "additional": 32,
+  "broad": 0.76,
+  "local": 0.43
+}
