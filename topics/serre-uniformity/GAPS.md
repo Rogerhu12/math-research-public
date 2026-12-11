@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order**（已证明）：[完整证明](results/R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order.md)。B2 的每个真实三次细块在所有允许 p、全部高度和两种 v₃u 情况下都位于 A₁ 的无挠三进形式群，并且 Kummer 值非零。因此每块无限阶，3∥p+1 时至少一条指定有理 Mordell 特征迹无限阶，全部旧整高度例外和挠点候选已消去。
+
+尚须排除这些由同一原 E 实现的无限阶点与同时二三下降。B2 原曲线并未因辅助点无限阶而排除，变化 Mordell 系数和实际域仍需统一约束。
+
 **R2119-two-actual-kummer-detections-share-an-eisenstein-newform**（已证明）：[完整证明](results/R2119-two-actual-kummer-detections-share-an-eisenstein-newform.md)。完整二标记 Jacobian 满足 J(Q₂)[m]=F_pD。细三级覆盖的分量群 p 部至多阶 p，主极化及局部 Tate 对偶迫 D 落在每个 Hecke 二分的一侧。因此两组已排挠的非零实际 D 检测共享基本新形式。变量复三次域唯一二进位且 p 不除类数时，整原点与同域 CM 除子现已落在同一标准秩一商。
 
 尚须在共同商上控制饱和系数及原点、CM 点的局部对数。变化 p-类群、其他二进分裂型与不同辅助水平仍须处理，不能由两两相交推出任意多见证共同支撑。
@@ -58,7 +62,7 @@ $$
 $$
 它缩小了小判别式范围，仍允许判别式、三次缺陷与高度共同增长。整 $J$ 必须保留 $p$ 自身的三次缺陷。
 
-B1、B2 的明确 Mordell 点和同时下降必须由同一个原点实现。辅助曲线正秩、局部范数可解或扩域中新标准分量都未排除原点。增加固定辅助素所见的秩增长也可发生在普通非 CM 同源轨道中。
+B1、B2 的明确 Mordell 点和同时下降必须由同一个原点实现。[三进形式群定理](results/R2119-every-genuine-ternary-hecke-block-in-b2-has-infinite-order.md)已在 B2 的全部 p、全部高度和两种三进情形证明每个真实三次细块无限阶，消去了全部旧高度及挠点例外。仍须排除这些实际无限阶点的同时下降。辅助曲线正秩、局部范数可解或扩域中新标准分量都未排除原点。增加固定辅助素所见的秩增长也可发生在普通非 CM 同源轨道中。
 
 当前缺口尚未归结为已知可证明的统一存在性命题。所需结论仍必须覆盖所有允许的实际 Cartan 域与单个任大异常素数。
 
