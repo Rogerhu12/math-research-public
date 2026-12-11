@@ -75,7 +75,7 @@ def measured(cfg,w,info=False):
         return dict(p=float(P),q=float(Q),gap=float(P-Q),min_turn=float(turns.min()),
             max_focus=float(high.max()),maxima=high.reshape(len(clocks),-1).max(axis=1).tolist(),
             amplitudes=[drift(cfg,t,w).tolist() for t in (0.,.5,1.)])
-    def hinge(z,h):return .5*(z+np.sqrt(z*z+(.13*h)**2))
+    def hinge(z,h):return .5*(z+np.sqrt(z*z+(.05*h)**2))
     return np.r_[cfg["gap_weight"]*hinge(cfg["gap"]-P+Q,.0002),
         cfg["turn_weight"]*hinge(.128-turns,.003),
         cfg["turn_weight"]*hinge(high-.978,.0018)]
@@ -266,7 +266,7 @@ class Surface:
                 focus=peak(np.maximum(hi,lo)),nest=peak(abs(R*k)/np.maximum(abs(hor),1.e-16)),
                 cylindrical=peak(-cylinder),min_z=float(np.min(z/q)),min_p=float(np.min(p)),min_h=float(np.min(hor)),area=float(np.min(area)),
                 metric_determinant=float(det0.min()),rms=float(np.sqrt(np.mean(d11*d11+2*d12*d12+d22*d22))))
-        def plus(w,s,f):return .5*s*(w+np.sqrt(w*w+(.19*f)**2))
+        def plus(w,s,f):return .5*s*(w+np.sqrt(w*w+(.084*f)**2))
         rows=[d11,np.sqrt(2)*d12,d22]
         if cfg["spec"]>0:
             for w in [half+gap,gap-half]:rows.append(plus(w-cfg["threshold"],cfg["spec"],.08*cfg["threshold"]))
@@ -550,37 +550,76 @@ def prepare(cfg,o,data):
         raise ValueError("time inclusion")
     return np.r_[w,cfg["pole_curvature"],B.ravel()]
 
-class Star:
+def symmetry(cfg):
+    # Keep the two vertical reflections in a fixed material frame.
+    # Return is minus one spatial quarter-turn after a positive
+    # material quarter-turn. On the mirror-adapted modes it is an
+    # involution: exchange horizontal blocks and multiply by (-1)^j.
+    m=len(cfg["knots"])-2;nf=cfg["modes"]+1;ng=cfg["odd_terms"]
+    r=m*(nf+ng);p=3+3*r
+    active=(np.arange(m)[:,None]*nf+np.arange(nf)[None,:]).ravel()
+    sign=np.tile((-1.)**np.arange(nf),m)
+    one=np.r_[0,1,*[3+i*r+active for i in range(3)]]
+    r0=sp.eye(p,format="csr")[:,one]
+    # At the center equality of the two pole curvatures forces
+    # log lambda=log K / 2. Those entries are handled separately.
+    H=np.flatnonzero(sign>0)
+    size=1+len(active)+len(H)
+    center=sp.lil_matrix((p,size));center[0,0]=1.
+    for i,a in enumerate(active):
+        center[3+a,i+1]=1.
+        center[3+r+a,i+1]=sign[i]
+    for j,i in enumerate(H):
+        center[3+2*r+active[i],1+len(active)+j]=1.
+    return p,r0.tocsr(),center.tocsr()
+
+class Quarter:
     def __init__(self,cfg,y,phi):
         self.cfg=cfg
-        self.links=[];self.maps=[]
-        base=cfg["center"]
-        cache={}
-        tc=cfg["time_controls"]
-        P=CubicSpline(tc,np.eye(len(tc)),axis=0)
-        self.N=0
-        for a,b in [[base,t] for t in cfg["times"] if t!=base]+cfg["links"]:
-            for t in [a,b]:
-                if t not in cache:cache[t]=Surface(cfg,y,phi,t)
-            obj=EndShapes(cfg,y,phi,[cache[a],cache[b]])
-            self.links.append(obj)
-            self.p=obj.p;self.k=obj.k
-            self.N+=obj.N
-            R=sp.kron(sp.csr_matrix(P([a,b])),sp.eye(self.p),format="csr")
-            self.maps.append(sp.block_diag([sp.eye(self.k),R],format="csr"))
-        self.size=self.k+len(tc)*self.p
+        self.mu=cfg["mu"]
+        self.p,E,C=symmetry(cfg)
+        self.k=3*len(cfg["arclength_modes"])
+        self.Q=EndShapes(cfg,y,phi,[Surface(cfg,y,phi,t) for t in [0.,.5]])
+        self.N=self.Q.N
+        self.n=len(cfg["arclength_modes"])
+        idx=np.r_[0:self.n,2*self.n:3*self.n-1:2]
+        P=sp.eye(self.k,format="csr")[:,idx]
+        self.map=sp.block_diag([P,E,C],format="csr")
+        self.size=self.map.shape[1]+1
+        self.ids=idx
+        self.E=E;self.C=C
+        # All geometry variables except the common determinant enter
+        # via a sparse linear lift. Parameter zero is log K.
+        self.der=np.zeros(self.k+2*self.p)
+        self.der[self.k+self.p+1]=.5
+    def initial(self,raw):
+        N=self.n;K=raw[self.k-1]
+        assert K>0
+        # The endpoint axis reflections need not be exact on input.
+        # Least squares orthogonal projection initializes the new space.
+        z=np.r_[raw[:self.k],raw[self.k:self.k+self.p],raw[self.k+self.p:self.k+2*self.p]]
+        c=np.asarray(self.map.power(2).sum(axis=0)).ravel()
+        return np.r_[np.log(K),self.map.T@z/c]
+    def physical(self,x):
+        if abs(x[0])>6:raise ValueError("determinant")
+        z=self.map@x[1:]
+        z[self.k-1]=np.exp(x[0]);z[self.k+self.p+1]=.5*x[0]
+        return z
+    def movie(self,x):
+        z=self.physical(x)
+        w=z[self.k:self.k+self.p]
+        m=len(self.cfg["knots"])-2;nf=self.cfg["modes"]+1
+        J=w[3:].reshape(3,-1)[[1,0,2]].copy()
+        J[:,:m*nf].reshape(3,m,nf)[:]*=(-1.)**np.arange(nf)
+        return np.r_[z,w[0],x[0]-w[1],0.,J.ravel()]
     def evaluate(self,x,jac=False):
-        cost=0.;peak=0.
-        if jac:g=np.zeros_like(x);H=np.zeros((len(x),len(x)))
-        for link,T in zip(self.links,self.maps):
-            z=link.evaluate(T@x,jac)
-            cost+=z[0];peak=max(peak,z[1])
-            if jac:
-                g+=T.T@z[2]
-                H+=T.T@(T.T@z[3]).T
-                del z
-        if jac:return cost,peak,g,H
-        return cost,peak
+        z=self.physical(x)
+        s=self.Q.evaluate(z,jac)
+        if not jac:return s
+        c,peak,g,H=s
+        b=self.der.copy();b[self.k-1]=z[self.k-1]
+        V=sp.hstack([sp.csr_matrix(b[:,None]),self.map],format="csr")
+        return c,peak,V.T@g,V.T@(V.T@H).T
 
 def audit_star(cfg,x,grid):
     y=np.unique(np.r_[marks(cfg,grid["off"]),.000031,.99995])
@@ -602,11 +641,10 @@ def audit_star(cfg,x,grid):
             del X,o
         H.append(np.vstack(blocks))
     H=np.stack(H)
-    reference=np.mean(H,axis=0)
+    reference=H[len(times)//2]
     log("LINK_ERRORS",clocks=len(times),left=float(np.max(pairbound(H[0],H[len(H)//2]))),right=float(np.max(pairbound(H[len(H)//2],H[-1]))),ends=float(np.max(pairbound(H[0],H[-1]))))
     lo,hi=price_field(reference,H)
-    # Both errors for the direct arithmetic mean, without pointwise
-    # rescaling. All fields, not just their spreads, enter this test.
+    # The single center surface defines the comparison at all clocks.
     errors=np.maximum(hi-1,1-lo)
     ti,jj=np.unravel_index(errors.argmax(),errors.shape)
     current=dict(peak=float(errors[ti,jj]),t=float(times[ti]),y=float(y[jj//len(phi)]),x=float(phi[jj%len(phi)]))
@@ -617,41 +655,43 @@ def audit_star(cfg,x,grid):
     log("CLOCK_PRICE",**time_price(H,times,y,phi,cfg))
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
+    assert cfg["first_motion"]==0
     x=None
     for j,stage in enumerate(cfg["schedule"]):
         cfg.update(stage)
-        phi=np.unique(np.r_[0.,np.pi/2,(np.arange(cfg["angles"])+cfg["shift"])*np.pi/cfg["angles"],cfg["xs"]])
+        phi=np.unique(np.r_[0.,np.pi/2,(np.arange(cfg["angles"])+cfg["shift"])*np.pi/2/cfg["angles"],cfg["xs"]])
         y=np.unique(np.r_[marks(cfg,cfg["off"]),cfg["ys"]])
-        o=Star(cfg,y,phi)
-        nw=o.k-1
+        o=Quarter(cfg,y,phi)
         if x is None:
             p=Path(cfg["sources"][0]["input"])
             assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
             with np.load(p,allow_pickle=False) as data:
-                if "star" in data:x=data["X"]
-                else:x=prepare(cfg,o,data)
+                if "quarter" in data:x=data["control"]
+                else:x=o.initial(prepare(cfg,o,data))
             assert len(x)==o.size
-            audit_star(cfg,x,cfg["checks"][0])
+            audit_star(cfg,o.movie(x),cfg["checks"][0])
         def save(z,name):
             temp=out/"saving.tmp"
-            with temp.open("wb") as h:np.savez_compressed(h,X=z,star=True,signed_waist=True,stage=j,time_controls=cfg["time_controls"])
+            with temp.open("wb") as h:
+                np.savez_compressed(h,X=o.movie(z),control=z,star=True,quarter=True,signed_waist=True,stage=j,time_controls=cfg["time_controls"])
             dest=out/(name+".npz");temp.replace(dest)
             return hashlib.sha256(dest.read_bytes()).hexdigest()
         def checkpoint(z,iteration,cost,mu):
-            log("STAR_STEP",stage=j,iteration=iteration,cost=cost,mu=mu,sha=save(z,"star-live"))
+            log("QUARTER_STEP",stage=j,iteration=iteration,cost=cost,mu=mu,sha=save(z,"quarter-live"))
         o.checkpoint=checkpoint
         cost,peak,gradient,B=o.evaluate(x,True)
         del B
-        v=np.random.default_rng(52).normal(size=len(x));v/=np.linalg.norm(v)
+        v=np.random.default_rng(32).normal(size=len(x));v/=np.linalg.norm(v)
         s=2*v@gradient
         diffs=[]
         for h in [3.e-7,3.e-8,3.e-9]:
             approx=(o.evaluate(x+h*v)[0]-o.evaluate(x-h*v)[0])/(2*h)
             diffs.append(float(abs(approx-s)/max(abs(s),1.)))
-        log("STAR_SLOPE",errors=diffs,variables=len(x),sites=o.N,cost=cost,peak=peak)
+        log("QUARTER_SLOPE",errors=diffs,variables=len(x),sites=o.N,cost=cost,peak=peak)
         if min(diffs)>5.e-5:raise ValueError("joint physical response")
         x=solve(o,x)
+        u=o.movie(x)
+        log("QUARTER_ACTUAL",stage=j,K=float(u[o.k-1]),waist=measured(cfg,u[:o.k-1],True),sha=save(x,f"quarter-{j}"))
+        for v in cfg["checks"][:j+1]:audit_star(cfg,u,v)
         del o
-        log("STAR_ACTUAL",stage=j,K=float(x[nw]),waist=measured(cfg,x[:nw],True),sha=save(x,f"star-{j}"))
-        for v in cfg["checks"][:j+1]:audit_star(cfg,x,v)
 if __name__=="__main__":main()
