@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7e10dc70d998cef46e4a5d14d97782e484b48059
+Latest README comparison: 98d316cb751ac627d6c739fa027244f18b4a1df9
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a7fca009da5ad339a2cf096cafe3f98e7048736f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -65,3 +65,5 @@ Latest README comparison: 7e10dc70d998cef46e4a5d14d97782e484b48059
 [R2153](results/R2153-projected-normal-displacement-of-the-fixed-material-movie.md) A normal displacement projected onto the tied splines lowers the 257-phase sampled Gram peak of the saved moving field from .770657 to .750900 ppm.
 
 [R2157](results/R2157-a-globally-controlled-ambient-displacement-of-the-thick-sphere.md) A degree-five ambient field retains all-time reach above .3307 and both displacement thresholds. Its independent fixed-metric audit drops from .803683 to .760792 ppm.
+
+[R2161](results/R2161-a-continuous-blend-of-local-time-expansions-on-the-original-thick-sphere.md) Blending locally expanded position fields yields three continuous coefficient paths on the R2118 target with spatial-grid peaks .806753, .750854 and .736171 ppm.

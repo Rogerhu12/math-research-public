@@ -115,3 +115,5 @@
 - [R2153](results/R2153-projected-normal-displacement-of-the-fixed-material-movie.md) A normal displacement projected onto the tied splines lowers the 257-phase sampled Gram peak of the saved moving field from .770657 to .750900 ppm.
 
 - [R2157](results/R2157-a-globally-controlled-ambient-displacement-of-the-thick-sphere.md) A degree-five ambient field retains all-time reach above .3307 and both displacement thresholds. Its independent fixed-metric audit drops from .803683 to .760792 ppm.
+
+- [R2161](results/R2161-a-continuous-blend-of-local-time-expansions-on-the-original-thick-sphere.md) Blending locally expanded position fields yields three continuous coefficient paths on the R2118 target with spatial-grid peaks .806753, .750854 and .736171 ppm.
