@@ -224,6 +224,12 @@ def main():
     file=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     data=np.load(file,allow_pickle=False);seed=data["seed"]
+    if cfg.get("source_basis"):
+        extended=free.refine_space(dict(X=data["X"],B=data["B4"],axes=np.arange(4),seed=data["seed"],
+            angle_modes=data["angle_modes"],physical_times=data["physical_times"],scalar_times=data["scalar_times"]),cfg)
+        extended["B4"]=extended.pop("B")
+        assert np.linalg.matrix_rank(extended["B4"])==4
+        data=extended
     if cfg.get("shoulder"):free.PhysicalGeometry=InwardGeometry
     integral=axes.Four(cfg,cfg["radial_order"],cfg["angular_order"])
     integral.B=data["B4"]
