@@ -240,3 +240,5 @@
 - [R1777](results/R1777-four-alternating-cylindrical-turns-give-an-exact-closed-flat-belt-with-a-large-change-of-radius.md) closes the flat metric and frames around four alternating oblique turns with material discrepancy above 2.04. The enlarged belt has a signed tube up to radius one, and all inward unit centres satisfy the simultaneous supporting half-space inequalities needed for convex caps.
 
 - [R1775](results/R1775-a-physical-annulus-joining-a-polar-two-jet-and-the-moving-waist.md) joins the actual developed polar boundary jet and material waist in one Cartesian strip. Four searches reached both boundaries. The best middle stage attained .04041 whole-strip error.
+
+- [R1779](results/R1779-normalized-material-arclength-and-latitude-poses-on-the-balanced-sphere.md) gives an exact two-equation arclength and pose reduction. Four physical polar-to-waist fits reached an independently measured angular error of roughly 1–11 ppm, with substantial radial and mixed errors.

@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 28c336533348f64bf5291885d84fbfd37c58d612
+Latest README comparison: edb52aaf500c1ee8374cc9d191ac1cc4e49111bb
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c9f249d7af4b5cdd2e26f0c5fb1b0ff10b18ce3f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -43,3 +43,5 @@ Latest README comparison: 28c336533348f64bf5291885d84fbfd37c58d612
 [R1777](results/R1777-four-alternating-cylindrical-turns-give-an-exact-closed-flat-belt-with-a-large-change-of-radius.md) closes the flat metric and frames around four alternating oblique turns with material discrepancy above 2.04. The enlarged belt has a signed tube up to radius one, and all inward unit centres satisfy the simultaneous supporting half-space inequalities needed for convex caps.
 
 [R1775](results/R1775-a-physical-annulus-joining-a-polar-two-jet-and-the-moving-waist.md) joins the actual developed polar boundary jet and material waist in one Cartesian strip. Four searches reached both boundaries. The best middle stage attained .04041 whole-strip error.
+
+[R1779](results/R1779-normalized-material-arclength-and-latitude-poses-on-the-balanced-sphere.md) gives an exact two-equation arclength and pose reduction. Four physical polar-to-waist fits reached an independently measured angular error of roughly 1–11 ppm, with substantial radial and mixed errors.
