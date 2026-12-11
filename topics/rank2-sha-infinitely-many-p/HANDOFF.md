@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b95c1be9aec27a8caf19e0b392e30c040c7671a5
+最近读过的提交：656017b51c1ad2dd8cac18288d8550fab62fb784
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2077：The global circular unit on the starred shell and its ordinary Coleman derivative
-
-原星号素壳的阶等于全实圆分域范数一单位模整单位差分的精确上同调阶，并保留平方自由导子的六标记整体范数。重复普通素壳在全局圆分单位的 p 完成给相容系统，Coleman 常数的对数及一次增广除法后的底 p 单位赋值都精确读取更正后的原导数。[完整证明](results/R2077-the-global-circular-unit-on-the-starred-shell-and-its-ordinary-coleman-derivative.md)。
 
 ### R2078：Full Kummer rank of the individual quasi-canonical CM points in one fixed elliptic power
 
@@ -43,3 +39,7 @@
 ### R2082：The ordinary physical first derivative detects finiteness in both directions and its mixed point height fixes the scale
 
 每一充分大的普通分裂素数，原重复素壳、度九十物理截面和点商首导非零均等价于通常整个 p 主部有限。用两条原始 Katz 分支的圆分特化核实充要，并由严格 Mordell–Weil 方向和惯性辅助有限奇异配对给出带两枚 ordinary Euler 因子的定向 Bockstein 系数。[完整证明](results/R2082-the-ordinary-physical-first-derivative-detects-finiteness-in-both-directions-and-its-mixed-point-height-fixes-the-scale.md)。
+
+### R2083：Small CM derivatives and near-uniform nonvanishing of the original shifted Abel quotient
+
+每个区间 $[x,2x]$ 中除至多 $O(\log\log x)$ 个分裂素数外，原固定微分的指定 Teichmüller 角在所有有限野角色同时非零。用低阶 CM 导数的算术高度找整盘单位角，再以椭圆对数独立性共轭回指定角。除相对密度零外，实际导子 $p$ 轨道在整个 $F^{\rm ab}$ 上给 $\gg p/(\log p(\log\log p)^3)$ 个不同驯方向的模 $\pi$ 独立类。[完整证明](results/R2083-small-cm-derivatives-and-near-uniform-nonvanishing-of-the-original-shifted-abel-quotient.md)。
