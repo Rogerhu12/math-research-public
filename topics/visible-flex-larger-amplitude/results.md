@@ -313,3 +313,5 @@
 - [R1961](results/R1961-a-circular-ridge-gives-a-large-negative-ball-at-the-matched-upright-phase.md) Splitting each diagonal into two ruled faces preserves the R1953 balances, common saddle patches and full thickness. A genuine upright radius-.16 ball now exceeds 1.00179 times Euclidean area, escaping the uniform upper bound of R1957.
 
 - [R1965](results/R1965-every-oblique-ruled-cut-in-a-straight-chamber-increases-the-curvature-integral.md) Unequal straight walls and any fixed obliquity give a strictly positive curvature cost for every nonzero ruled trim. A vector-area comparison allows arbitrary replacements. Intermediate-angle tests motivate moving the original walls.
+
+- [R1892](results/R1892-a-closed-motion-with-explicit-polar-disks-and-a-reciprocal-curvature-waist.md) One strong $C^2$ closed geometric motion at the finite boost has $D_0<3.294$, marked displacement $.664$, noncongruent images, and both complete explicit disks and a fixed-width exact waist satisfying the three metric tolerances and joint normal-ball test. The two connecting annuli remain open.
