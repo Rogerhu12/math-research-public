@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f317c81567461b2a87b26ced9a4399c145b74f9e
+最近读过的提交：e1832e05172fff20d8fa3a627cb96ae9d7e225b6
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2152：The entire Artin matrix of a single division slot and its higher Jordan layers
-
-对分裂素数单个 CM 槽的每个野层，放开对侧局部条件后，虚单位理想满射全部指定本征类，核长恰为 m。逐项算出 Artin 矩阵的单向对数高度与顶位 Bockstein 修正。原严格秩恰为矩形高度的秩加全部角色看不见的本征类的增长率，并给任意高次本征层长度的精确公式。[完整证明](results/R2152-the-entire-artin-matrix-of-a-single-division-slot-and-its-higher-jordan-layers.md)。
-
 ### R2155：Primitive denominator ideals of two fixed points in the entire division tower
 
 用两个固定有理点的原始分母素因子，在单槽塔中逐层选出唯一一次素理想并组成范数相容的类。每个充分大分裂 p 至少一个点在所有深层给阶 p^{m−O(1)} 的类，并有相同阶下界的单个原始因子且分母重数的 p 赋值有界。两类生成子群在本征群中的指数对数最终为 bm+d，原通常群可除余秩恰为 2⌈b/2⌉。[完整证明](results/R2155-primitive-denominator-ideals-of-two-fixed-points-in-the-entire-division-tower.md)。
+
+### R2158：Every class of the ordinary division component from one point and the exact primitive correction
+
+对固定的一个有理非挠点，全部原始分母乘积取遍普通单槽整个驯分量。逐理想反演后除 Euler 项至多留一枚旧素理想作修正，调节除点域中平移与标量解决了同通常类域的非平凡交域。每个指定类在无穷多列互不相交的分母中逐项重现，迫出相应阶下界的分裂新素因子。[完整证明](results/R2158-every-class-of-the-ordinary-division-component-from-one-point-and-the-exact-primitive-correction.md)。
