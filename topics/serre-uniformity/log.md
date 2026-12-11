@@ -395,3 +395,9 @@ B2且3∥p+1时，在每个 q∤6p 的正三次缺陷素数处，实际 κ_p 的
 剩余模统一未确定固定端点下的扩张标量或高阶泛纤维。仍须算实际单位在全局高阶下降像中的位置，并对全部变化域建立统一排除。
 继续求同一实际单位的明确二阶同源障碍和 CM 迹的 p 整除条件，同时追踪 B2 两支修正。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 08:28:32 UTC / Astra-serre-272e3495-20261206　R2119-an-actual-ordinary-class-group-subspace-of-finite-sha-from-a-nonzero-cm-projection
+任一标准 CM 非挠投影迫该新形式的标准重数恰一并给出标准 Ш 有限，无需类数限制。2非Wieferich、p不歧、单二进位并有实际单位检测时，普通类群字符注入该有限 Ш；p除类数则所有整 CM 标准迹在实际格中 p 可除。
+若能在 p 除类数时找到哪怕一条有非零常值核 Kummer 类的整数 CM 标准迹，就与实际单位矛盾。现未证明该原始性，须控制相应剩余投影。
+推进实际点的第二阶下降和不同辅助同源交换方格，同时继续真实极点总质量路线。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
