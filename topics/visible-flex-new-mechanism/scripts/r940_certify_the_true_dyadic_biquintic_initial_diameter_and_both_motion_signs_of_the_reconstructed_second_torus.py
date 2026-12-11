@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import numpy as np
 from scipy.spatial import ConvexHull,distance
+from scipy.optimize import minimize
 from flint import arb
 import spline,marks
 from geometry import Basis
@@ -64,3 +65,44 @@ def endpoints(K0,K1,q,records,D):
     image=((L-aq(D))/2).lower()
     return dict(valid=bool(min(signs)>arb(3)/10 and image>0),D=str(aq(D)),D_rational=[D.numerator,D.denominator],
                 signed=list(map(str,signs)),image=str(image),terminal_pair=z[[ii,jj]].tolist())
+
+
+def exact_point(K,q,du=0,dv=0):
+    marks.N,marks.M=SH
+    z=[F(float(x)) for x in q]
+    return [u/F(DEN) for u in marks.exact_at(K,z,du,dv)]
+
+
+def diameter_lower(K):
+    # Choose two material positions numerically, then price only these two rational labels exactly.
+    q=np.stack(np.meshgrid((np.arange(109)+.271)/109,(np.arange(113)+.447)/113,indexing='ij'),axis=-1).reshape(-1,2)
+    C=K.astype(float)/DEN;p=Basis(q,*SH,0).jets(C)[:,0];j=ConvexHull(p).vertices
+    dist=distance.cdist(p[j],p[j]);ii,jj=j[list(np.unravel_index(dist.argmax(),dist.shape))]
+    def cost(z):
+        w=Basis(z.reshape(2,2)%1.,*SH,1).jets(C);v=w[0,0]-w[1,0]
+        return -v@v,2*np.r_[-(w[0,1:3]@v),w[1,1:3]@v]
+    z=minimize(cost,q[[ii,jj]].ravel(),jac=True,method='BFGS',options=dict(gtol=1e-11,maxiter=45)).x.reshape(2,2)%1.
+    a,b=[exact_point(K,u) for u in z];v=sum((x-y)**2 for x,y in zip(a,b))
+    from math import isqrt
+    unit=10**11;m=isqrt(v.numerator*unit**2//v.denominator)
+    return F(m,unit),z.tolist()
+
+
+def certify_overload(Ka,Kb,time_fraction,site,vector,radius,other=None,sign=1):
+    # Signed ordinary chord and focal requirements are necessary at every true point.
+    def jet(q,i=0,j=0):
+        a=exact_point(Ka,q,i,j);b=exact_point(Kb,q,i,j)
+        return [(1-time_fraction)*x+time_fraction*y for x,y in zip(a,b)]
+    dot=lambda a,b:sum(x*y for x,y in zip(a,b))
+    T=[jet(site,1,0),jet(site,0,1)]
+    n=[T[0][(i+1)%3]*T[1][(i+2)%3]-T[0][(i+2)%3]*T[1][(i+1)%3] for i in range(3)]
+    if other is None:
+        v=[F(float(x)) for x in vector]
+        b=[jet(site,2,0),jet(site,1,1),jet(site,0,2)]
+        du=[v[0]*x+v[1]*y for x,y in zip(*T)]
+        w=[v[0]**2*x+2*v[0]*v[1]*y+v[1]**2*z for x,y,z in zip(*b)]
+        numerator=radius*abs(dot(n,w));den2=dot(n,n)*dot(du,du)**2
+    else:
+        d=[y-x for x,y in zip(jet(site),jet(other))]
+        numerator=2*radius*sign*dot(n,d);den2=dot(n,n)*dot(d,d)**2
+    return bool(den2>0 and numerator>0 and numerator*numerator>den2)

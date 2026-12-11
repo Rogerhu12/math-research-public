@@ -94,11 +94,13 @@ def main():
     def coef(stage,j):
         a,h=choices[stage];v=16*K[j].astype(np.int64)
         return v if a<0 else v+h*V[a,j].astype(np.int64)
-    cert.prepare();s0={};ends=[];rads=[];usable=[]
+    cert.prepare();s0={};lows={};ends=[];rads=[];usable=[]
     for j,(a,h) in enumerate(choices):
         code=(1,h) if a==1 else (0,0)
-        if code not in s0:s0[code]=cert.diameter(coef(j,0))
+        if code not in s0:
+            init=coef(j,0);s0[code]=cert.diameter(init);lows[code]=cert.diameter_lower(init)
         ep=cert.endpoints(coef(j,0),coef(j,-1),marks,W.raw[5]['signed'],s0[code])
+        dlo,pair=lows[code];ep['D_lower_rational']=[dlo.numerator,dlo.denominator];ep['D_lower_witness']=pair
         ends.append(ep);rads.append(np.nextafter(float(s0[code])/10,np.inf))
         if j==0 or ep['valid']:usable.append(j)
     # Preserve the new exact baseline even if a refined geometry screen finds a violation.
@@ -134,13 +136,33 @@ def main():
             scores[i]=np.maximum(scores[i],[1-e[:,0].min(),e[:,1].max()-1])
         if (j+1)%100==0:S['spectral_progress']=[j+1,scores.tolist()];write()
     better=[i for i in usable if i==0 or max(scores[i])<max(scores[0])-1e-9]
-    live=set(better)
+    live=set(better);overloads={}
     for j,t in enumerate(geo):
         Z,D=bases(float(t),bg)
         for i in list(live):
             a,h=choices[i];X=Z if a<0 else Z+h/16*D[a]
             cur=old.op.geometry_rows(X,None,rads[i],g['fun'],0)[1]
             gs[i]=np.maximum(gs[i],cur)
+            if max(cur)>=1. and str(i) not in overloads:
+                from fractions import Fraction as R
+                node=int(np.clip(np.searchsorted(tk,t,side='right')-1,0,len(tk)-2))
+                tf=(R(float(t))-R(float(tk[node])))/(R(float(tk[node+1]))-R(float(tk[node])))
+                share=(coef(i,node),coef(i,node+1),tf);target=R(*ends[i]['D_rational'])/10
+                required=R(*ends[i]['D_lower_rational'])/10;kind=int(np.argmax(cur))
+                if kind==0:
+                    _,a,vec,_=accepted.patch.contact(X,rads[i])
+                    args=(qg[a],vec.tolist());extra={};witness=dict(kind='focal',q=qg[a].tolist(),direction=vec.tolist())
+                else:
+                    N=np.cross(X[:,1],X[:,2]);N/=np.linalg.norm(N,axis=1,keepdims=True)
+                    hit=np.empty((len(X),2));ixx=np.empty(hit.shape,np.int32)
+                    g['fun'](len(X),np.ascontiguousarray(X[:,0]),np.ascontiguousarray(N),hit,ixx)
+                    delta=X[ixx,0]-X[:,None,0];rr=2*np.einsum('nid,nd->ni',delta,N)/(delta*delta).sum(-1)
+                    sg=(-1 if kind==1 else 1);a,b=np.unravel_index((sg*rr).argmax(),rr.shape)
+                    args=(qg[a],[]);extra=dict(other=qg[ixx[a,b]],sign=sg)
+                    witness=dict(kind='normal chord',q=qg[a].tolist(),other=extra['other'].tolist(),sign=sg)
+                witness.update(time=float(t),knot=node,at_working_cap=cert.certify_overload(*share,*args,target,**extra),
+                               at_true_diameter_lower=cert.certify_overload(*share,*args,required,**extra))
+                overloads[str(i)]=witness
             if i and max(gs[i])>=1:live.remove(i)
         if (j+1)%80==0:S['geometry_progress']=[j+1,sorted(live),gs.tolist()];write()
     wanted=[i for i in live if i and ends[i]['valid']]
@@ -168,6 +190,7 @@ def main():
             lower,upper,_,_=compare.residual(dist,target_mom)
             price=np.r_[abs(old.parent.aff.op.coords(dist.p.H)-base_H),abs(dist.affinity-target.affinity),lower,upper]
             value[:]=np.maximum(value,price)
+    S['rational_overloads']=overloads
     S['harmonic_grid']=[len(law_times),*sf]
     S['fixed_reference_harmonic_affinity_and_registered_jackson']={k:v.tolist() for k,v in laws.items()}
     S.update(finished=True,selected=sel,best_changed=best_changed,spectrum=scores.tolist(),geometry=gs.tolist(),complete_geometry=sorted(live));write()
