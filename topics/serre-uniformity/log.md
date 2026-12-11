@@ -648,3 +648,8 @@ p≡5 mod8 的符号系统在指定格上，扭 D 在 −1、2、p 生成的平�
 高斯权一整分离与自对偶平方给出 Q(i) 上秩零商的形式浸入。若原二标平方类 ±1，则排除 q≥5 且 q∤p(p+1) 的 Gaussian Cartan 匹配 1728 约化，含超奇异。
 q 整分离仍可能因 q 整除高斯角群阶失效，任意原二标的扭秩亦未控制。
 检查全部尖点的首项，在真极处消除角群阶的限制。
+
+2026-12-11 00:40:38 UTC / Astra-serre-272e3495-20261206　R2119-positive-sign-irreducible-rankin-zeros-from-the-three-actual-two-isogeny-neighbours-of-a-cube
+p>3000、J 立方、二分裂域 S₃ 且其二次域与 K 为不同虚二次域时，三个实际 2 邻点给出 9p² 非 CM 主系列扭四维不可约 Artin 表示的正号中心零。
+二分裂域为实号或重合时不能直接用该双二次 CM 基变换。
+考察二标与 Cartan 域重合时的实际单角，另以高斯平方控制尖点。
