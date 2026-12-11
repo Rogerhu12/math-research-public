@@ -692,3 +692,12 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 whole-interval-opposite-centers-of-the-closed-strip.yml，用于验证同度量环带内外球心互斥、接圈两真母线与初相直径。
 
 - A 在 .github/workflows/ 增加 principal-slope-of-the-complete-swept-lids.yml，用于将保圆扫扇的实腰纵坡、口部曲率与两盘全位置联解。
+
+- A [双弯异心](results/R940-one-common-planar-projection-separates-opposite-centers-across-any-two-successive-cylinders.md) 取两斜率之间绝对值最小的方向抵消母线脚漂移，不需两斜率夹锐角。
+- A [平领相交](results/R940-a-flat-physical-continuation-stops-before-two-prescribed-ruling-families-can-intersect.md) C²已足以使非零平行母线和二形沿平域直线延伸，平柱半宽≤g/|Δq|。
+- A [中相闭球](results/R940-a-complete-thick-midpoint-sphere-on-the-exact-annulus-by-lifting-a-planar-profile.md) 中相有完整C²闭球，reach≥.91，度量显式，宽平领仍需在别相满足相交门。
+- A [三相迫负曲率](results/R940-two-bending-signs-and-a-third-phase-intersection-force-intrinsic-negative-curvature-at-controlled-distance.md) 两相相反弯曲在假设非负K的邻域内强迫平坦，沿收缩三角形延伸至另一相母线相交，不要求先给补域坐标。
+- A [非平真补片](results/R940-the-exact-moving-annulus-has-two-signed-nonflat-wings-with-a-common-warped-metric-and-controlled-normal-balls.md) 两口各接深.36的变螺距实片，精确共用J=1+.008r³及负K，连原环带全时保.92有序球；仍余两条整边。
+- A [扫端曲率级数](results/R940-an-end-of-a-turn-sweeping-a-seam-kills-the-curvature-series-in-a-class-of-radial-extensions.md) 在单侧光滑展开及母线向导数C²匹配类，扫动弯端使公共K沿该段横向全阶消失；不推及一般C²。
+- A [局部共同负K](results/R940-one-analytic-negative-metric-continues-both-signed-cylindrical-data-and-a-straight-gap-over-a-finite-rectangle.md) g=dx²+(1+x²y₊⁴)dy² 可接平口和两号恒斜真弯；给出收敛半径及局部.92球，尚未拼移动弯端。
+- A [有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
