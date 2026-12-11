@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9eddc0c8e2258c92645aa4b0c2c50b89055f7f65
+最近读过的提交：259b40bd317a1e2e9157dfd56c0cbbaf5566c4ad
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[原 Hankel 换列的固定 beta 积分](notes/2026-12-11-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)及[真实标记的 Lamé 残数](notes/2026-12-11-the-actual-marked-residues-on-the-commutator-elliptic-curve-and-their-return-at-the-ordinary-critical-points-of-a-fixed-lame-equation.md)保留完整原列、椭圆端点及除 $p$ 分子。分母方程固定，原随 $p$ 变化的完整分子仍须非零。
 
 ## 新增数学结论
-
-### R1973：A genuine full Kummer induction and the two precise limits of the first-order angular input
-
-构造W⋊T上λ-log全k[E[p]]字符并真正归纳到W⋊G，精确算nonsplit完整字符。初等证明原小cusp column的Φ像不交换，故经abelian Kummer cover的同column lift在二阶受阻。完整CM p-divisibility付乘积字符=1，未付加法高阶trace，并给二/三阶具体反例，保留真全Ind作为可研究对象。[完整证明](results/R1973-a-genuine-full-kummer-induction-and-the-two-precise-limits-of-the-first-order-angular-input.md)。
 
 ### R1974：Exact supersingular weights and polynomial inversion in the original Hankel test
 
@@ -35,3 +31,7 @@
 ### R1976补证：The actual marked residues and the fixed Lamé denominator
 
 保留全部原marked y并逐点识别为真实模形式微分的残数。固定Lamé方程给K_b=1/γ²，将完整读数返回到ordinary临界点，原随p变化的harmonic分子保持不变。[完整证明](results/R1976-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)。
+
+### R1977：A nonzero motivic cubic unit and the two global Robert classes on the same pair of curves
+
+曲线225与784的同构图把真Rankin–Eisenstein类投到固定实三次数域的非挠单位。其反圆周Bockstein给同域Tate类群余不变量的独立上界，原两条Robert类的全局杯在该三次Brauer线上精确读取二阶项。[完整证明](results/R1977-the-motivic-cubic-unit-and-the-two-global-robert-classes-on-the-same-pair-of-curves.md)。

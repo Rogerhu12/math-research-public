@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1977（A nonzero motivic cubic unit and the two global Robert classes on the same pair of curves）**。曲线225与784的同构图把真Rankin–Eisenstein类投到固定实三次数域的非挠单位。其反圆周Bockstein给同域Tate类群余不变量的独立上界，原两条Robert类的全局杯在该三次Brauer线上精确读取二阶项。[完整证明](results/R1977-the-motivic-cubic-unit-and-the-two-global-robert-classes-on-the-same-pair-of-curves.md)。
+
 - **R1976（Fixed beta quadrature and the least polar degree of a primitive for the original supersingular Hankel column）**。证明原超奇异 Hankel 全逆的实际权与一枚固定 Beta 矩及椭圆端点修正相合，并将原标记替换列送回固定 E₁ 上的微分。读数为零恰有总极次数小于 p 的有理原函数，非零时最小总极次数严格等于 p。[完整证明](results/R1976-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)。
 
 - **R1975（A single calibrated principal prime reading both native Robert coordinates at every depth）**。一个标定的主素位在任意深度同时读取原 Robert 二阶导数的两条 Tate 边界；多个研究素数可共用同一有理素数。另给无需主性时由全局单位根式场判别式推出的显式素数界。[完整证明](results/R1975-a-single-calibrated-principal-prime-reading-both-native-robert-coordinates-at-every-depth.md)。
