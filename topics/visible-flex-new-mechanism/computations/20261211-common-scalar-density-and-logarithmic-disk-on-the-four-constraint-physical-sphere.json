@@ -119,7 +119,7 @@
   ],
   "schedule": [
     {
-      "angles": 49,
+      "angles": 54,
       "shift": 0.377,
       "off": [
         0.051,
@@ -127,13 +127,13 @@
         0.614,
         0.931
       ],
-      "steps": 25,
-      "mu": 0.00014,
+      "steps": 34,
+      "mu": 0.00049,
       "metric": 0,
       "excess": 0,
-      "bend": 690,
+      "bend": 314,
       "focus": 0.977,
-      "price": 1400,
+      "price": 740,
       "pde": 1,
       "norm": 2,
       "curl": 0.3,
@@ -145,13 +145,13 @@
       "registered": 18,
       "registration_subdivisions": 4,
       "strain_weight": 0,
-      "strain_goal": 0.055,
-      "strain_sharp": 0.002,
-      "conformal": 34,
-      "log_area": 27
+      "strain_goal": 0.018,
+      "strain_sharp": 0.0045,
+      "conformal": 50,
+      "log_area": 25
     },
     {
-      "angles": 61,
+      "angles": 72,
       "shift": 0.318,
       "off": [
         0.047,
@@ -160,13 +160,13 @@
         0.719,
         0.927
       ],
-      "steps": 44,
-      "mu": 0.00005,
+      "steps": 59,
+      "mu": 0.000097,
       "metric": 0,
       "excess": 0,
-      "bend": 960,
+      "bend": 515,
       "focus": 0.978,
-      "price": 1800,
+      "price": 1050,
       "pde": 1,
       "norm": 3,
       "curl": 0.5,
@@ -179,20 +179,20 @@
       ],
       "registered": 13,
       "registration_subdivisions": 4,
-      "strain_weight": 78,
-      "strain_goal": 0.029,
-      "strain_sharp": 0.011,
+      "strain_weight": 63,
+      "strain_goal": 0.018,
+      "strain_sharp": 0.0045,
       "shoulder": 10,
-      "conformal": 30,
-      "log_area": 21
+      "conformal": 44,
+      "log_area": 30
     }
   ],
   "sources": [
     {
-      "id": 16502594251,
-      "zip": "4218c62d952e58cfef8028bb629d4bb1552ffe83e92d8328259cc89fa4b3ea3d",
-      "sha": "3a45db1753a2ac4718478dcae81dc806270679b8cdbf717bba647d20b67c9e9e",
-      "input": "annulus/dense-actual.npz"
+      "id": 16510287724,
+      "zip": "ad7f9ad4d095c735e5a1b6f19c6b643e7be759f1cf0917787d6ade889b47db35",
+      "sha": "a8466d34f2bd0f51465d4f2cfa63c87f6ccd16bd63e36932894dd8dfbc6b7c3a",
+      "input": "annulus/energy-support-1.npz"
     }
   ],
   "scale": 2.2368139693559326,
@@ -238,7 +238,7 @@
   "linearization": "explicit support two-jets and total-area differentiation, independent of source indentation",
   "source_potential_modes": 11,
   "equations": "One W, its own pole-to-waist length, physical area, total mean curvature, two actual axis lengths, the full three registered components and both relative eigenvalue hinges. All physical caps and scalar fields vary.",
-  "continuation": "Solve the linear conformal chart on each of the corrected physical disks coupled through one pole scale. Fit the common scalar conformal density, preserving area and both lengths, then jointly change both disk coordinates and all physical controls with the exact log Jacobian and log singular ratios. Hold the geometry guard and the four physical constraints during the joint iteration.",
+  "continuation": "Use all three new physical controls after the harmonic lifting and the four new targets. Reconstruct the regular chart in a larger angular space, and solve for the actual support, both chart coordinates and one common density with all implicit geometric corrections. The harmonic trace energy and the metric cannot be identified.",
   "registration_pole_cutoff": 0.09,
   "inspect_times": [
     0,
@@ -262,7 +262,7 @@
     0.5,
     1
   ],
-  "angle_modes": 16,
+  "angle_modes": 20,
   "angle_knots": [
     0,
     0.009,
@@ -287,7 +287,7 @@
   "angular_order": 72,
   "shoulder": 16,
   "chart_steps": 5,
-  "conformal_modes": 16,
+  "conformal_modes": 20,
   "conformal_knots": [
     0,
     0.009,
