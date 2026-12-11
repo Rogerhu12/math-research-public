@@ -211,3 +211,5 @@
 - [R2221](results/R2221-positive-volume-curvature-boxes-on-two-native-bands-of-the-fine-sphere.md) encloses positive-volume space–time curvature boxes on one native disk band and one shoulder band of the fine sphere.
 
 - [R2036](results/R2036-free-polar-heights-and-the-complete-fitted-rim-increment.md) Actual free cap heights and outer controls were solved together. Correctly restoring the whole boundary increment gives fourfold half-time Gram errors .43281 and .43790.
+
+- [R2225](results/R2225-three-adaptive-spline-fits-at-twenty-times-of-the-fixed-fine-sphere.md) fits three adaptive spatial refinements at twenty times of the byte-pinned fixed fine sphere; the three held-out peak errors are 2.8810, 1.9700 and 1.8027 parts per billion.

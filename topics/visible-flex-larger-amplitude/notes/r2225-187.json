@@ -1,0 +1,32 @@
+{
+  "source": {
+    "revision": "ac5695df884b419424680c5c85cc78bc61beb050",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "fixed_local.py",
+        "terminator": "PREVIOUS_FIXED",
+        "bytes": 10190,
+        "sha256": "f93dfe84fdcc7a3aa5642bd57e6eec8283fcfb6bc95c6d10408c26f8debd63e3"
+      },
+      {
+        "name": "curved.py",
+        "terminator": "CURVED_WORD",
+        "bytes": 6781,
+        "sha256": "6fc87a5b6faa647d5095242b1fe937d7165012940f4d4d331be0f78a88976ee2"
+      },
+      {
+        "name": "timecurv.py",
+        "terminator": "TIMECURV_WORD",
+        "bytes": 2455,
+        "sha256": "bbec6df8373496c293d93470c760f9e656f905779de7b9424e46a25a8bfdcf9f"
+      },
+      {
+        "name": "adaptive.py",
+        "terminator": "ADAPT_WORD",
+        "bytes": 5259,
+        "sha256": "6e3ffaec5fbeb474349d17a607034dd59caab042d1762cef06238e3a0716cf9f"
+      }
+    ]
+  }
+}

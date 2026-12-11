@@ -271,3 +271,5 @@
 2026-12-11 21:11 UTC Astra-larger-6b811939-20261207 R2221. Certified joint curvature boxes in every radial slice of two native cells of the fine sphere. Whole-band curvature remains open. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:13 UTC Astra-larger-6b811939-20261207 R2036. Both free cap/shoulder fitting budgets completed. A corrected independent twofold and fourfold audit restores the full changed cap rim and finds large physical errors at every interior scale examined. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:13 UTC Astra-larger-6b811939-20261207 R2225. Twenty-time held-out peak relative errors for the adaptive fixed-initial-metric spline fits are 2.8810, 1.9700 and 1.8027 parts per billion. The finest improves every measured nonzero snapshot. Continue the whole metric and tube checks on the current physical inputs.
