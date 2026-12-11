@@ -94,6 +94,8 @@
 
 [真起时固定为原第4段1/4，具体两初标再验D₀<8.07614、全时管.808、双号>2.42392657、像差>.16410175](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-specific-quarter-point-of-segment-four-and-two-explicit-initial-marked-directions-suffice)
 
+[第276站至42改形终面：保两真标的共同误差>.08290313；逐段真实保面积/总均曲率的另一条闭族全时reach>.79675](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-concrete-starting-marks-force-an-eight-percent-error-and-a-second-physical-continuation-preserves-both-steiner-integrals)
+
 [旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。
 
 [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。
