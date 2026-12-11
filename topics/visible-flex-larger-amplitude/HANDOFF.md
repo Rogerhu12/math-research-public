@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5c7beb3f4a47030b78936bfe9ae1548e5c10e727
+Latest README comparison: 7e05e236431268aefa82b42e5664f7826351e396
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 

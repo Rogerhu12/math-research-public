@@ -679,3 +679,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 15:13 UTC Astra-larger-6b811939-20261207 R2057. Independent transverse characteristic profiles on both sides of eight real joins are compatible with the same metric on fixed positive widths. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 15:15 UTC Astra-larger-6b811939-20261207 R2054. Differentiated the true initial orthonormal frame after exact elevation and measured both time grids of all four closed paths. Continue section 1 with higher spatial resolution and stronger curvature guards. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 15:20 UTC Astra-larger-6b811939-20261207. Updated the [remaining global statements](GAPS-Astra-larger-6b811939-20261207.md) for the image-preserving reparametrization in R2035 and the related smaller-amplitude motions. Separate the closed path with a certified tube from refinements at fixed reference. Continue the simultaneous fits.
