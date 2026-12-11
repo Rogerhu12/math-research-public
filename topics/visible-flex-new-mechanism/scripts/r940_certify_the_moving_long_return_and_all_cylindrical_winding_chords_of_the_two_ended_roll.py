@@ -296,10 +296,13 @@ def main():
     ctx.prec=160;wa=json.loads(Path(sys.argv[1]).read_text())['waists'];pg=json.loads(Path(sys.argv[2]).read_text())['polygons']['moving_long']
     w=wa[pg['waist']];c=Boundary(w,pg);d=Directed(c.waist)
     out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
-    report={'old_short_return':short_return(d,pg),'locked_new_back':newly_locked_back(d),'moving_return':moving_return(d,pg)};print(json.dumps(report),flush=True)
-    one=dict(pg);del one['bour_side_index'];report['background']=prove(w,one);ctx.prec=160
-    report['second_graph']=second_graph(d,pg,c.waist)
-    report['all_wraps']=windings(d,pg);print(json.dumps(report['all_wraps']),flush=True)
+    if len(sys.argv)>4 and sys.argv[4]=='finish':
+        report={}
+    else:
+        report={'old_short_return':short_return(d,pg),'locked_new_back':newly_locked_back(d),'moving_return':moving_return(d,pg)};print(json.dumps(report),flush=True)
+        one=dict(pg);del one['bour_side_index'];report['background']=prove(w,one);ctx.prec=160
+        report['second_graph']=second_graph(d,pg,c.waist)
+        report['all_wraps']=windings(d,pg);print(json.dumps(report['all_wraps']),flush=True)
     length,_=exact_rectangle(c.waist,pg);strip=transfer(length,ar('3.5'),'.9','.881','.00025');report['strip']=strip
     lo,hi=convex_shadow(pg);hi=ar('4.05')
     for j in range(512):
