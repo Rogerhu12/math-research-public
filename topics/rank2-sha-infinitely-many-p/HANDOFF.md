@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a791a0eaf512ce67e7dbe4337de1be9fa039dc6a
+最近读过的提交：8b53f172d5f8e8ae5b9d2142fc8394687b1f658b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1883：The primitive character determinant of the marked inverse at both study places and every fixed external place
-
-原标记函数及三阶逆的最高层特征行列式满足固定比值 q³。两个研究素位的赋值由连通高斯和与各驯角色的两项 Mellin 首次数精确给出，每个固定外素位在充分高层对每一个本原特征均只保留已知的垂直因子。[完整证明](results/R1883-the-primitive-character-determinant-of-the-marked-inverse-at-both-study-places-and-every-fixed-external-place.md)。
 
 ### R1884：Reflection primes, a rational descent of the two Robert cups, and a single ideal in a division point field
 
@@ -43,3 +39,7 @@
 ### R1888：The fixed unit obstruction at one short reflection prime and simultaneous ray characters at several such primes
 
 单个短反射素位覆盖模数 m 的必要条件是固定非挠单位的剩余阶整除 (q+1)/m，并有显式固定范数界。多个不同反射素位则精确由四条反实 S 单位行控制，两个 Robert 杯积经交叉相乘可保持各处实际相同的局部值。[完整证明](results/R1888-the-fixed-unit-obstruction-at-one-short-reflection-prime-and-simultaneous-ray-characters-at-several-such-primes.md)。
+
+### R1889：The common squarefree modulus on a fixed genus and the rational Frobenius projection
+
+在共同平方自由 n 上直接用 E(F_w) 的 n 阶点及 Frobenius 加号投影取代形变对数。含判别式被 w² 整除的全部项，转移到 a s²+7x²+7y²+c²=wq² 一条整壳。全和非零给 usual 主部为零的因子。[完整证明](results/R1889-the-common-squarefree-modulus-on-a-fixed-genus-and-the-rational-frobenius-projection.md)。
