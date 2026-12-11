@@ -434,6 +434,328 @@ def full_direction_meridian_cover(Z,y,v):
     return dict(selected=selected,literal_binary_world=True,all_projective_directions_checked_for_selected_rows=True,
                 completely_eliminated_metric=eliminate_independent_azimuths(M,ids,Z,y,v,matrices))
 
+def three_height_feet(parent,current,field,coef,aux):
+    """Three world positions on the actual initial surface and three later scalar heights."""
+    from flint import arb,ctx
+    from r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap import ar,hull
+    name='proved_all_waist_distance_star_of_the_actual_initial_world_and_true_terminal_chord.json'
+    g=json.loads(next(aux.rglob(name)).read_text());R=float(g['required_reach'][0]);eps=1.e-6
+    if not 0<ar(R)<ar(g['initial_diameter_lower'][0])/10:raise ArithmeticError('initial waist lower diameter')
+    ctx.prec=max(ctx.prec,168);K=np.sqrt((1+eps)/(1-eps));nt=len(TIMES)
+    phases=np.unique(np.r_[TIMES,(np.array(TIMES[:-1])+np.array(TIMES[1:]))/2]);weights=np.array([at(t,np.eye(nt)) for t in phases])
+    pts=[];ids={};tri=[]
+    def point(y,v):
+        key=float(y),float(v%1.)
+        if key not in ids:ids[key]=len(pts);pts.append(key)
+        return ids[key]
+    for y in (.025,.055,.11,.20,.34,.54,.79,.945):
+        for v in (np.arange(11)+.296)/11:
+            for h in (.008,.023,.043):
+                for a,b in ((1.,0.),(0.,.55),(1.,.46),(1.,-.46)):
+                    if not 0<y-h*a<=y+h*a<1:continue
+                    tri.append([point(y-h*a,v-h*b),point(y,v),point(y+h*a,v+h*b)])
+    xy=np.asarray(pts);tri=np.asarray(tri);allx=[]
+    for t in phases:
+        p=np.concatenate([common(current,float(t),w[:,0],w[:,1])[0][:,0] for w in np.array_split(xy,int(np.ceil(len(xy)/300)))])
+        allx.append(p);current.cache.clear();parent.cache.clear()
+    allx=np.array(allx)
+    i,m,j=tri.T;X=allx[0];ca=np.linalg.norm(X[i]-X[m],axis=1);cb=np.linalg.norm(X[j]-X[m],axis=1);L=np.linalg.norm(X[i]-X[j],axis=1)
+    good=(np.maximum(ca,cb)<1.85*R)&(np.minimum(ca,cb)>.001*R)
+    u=2*R*np.arcsin(np.minimum(.99999,ca/(2*R)));v=2*R*np.arcsin(np.minimum(.99999,cb/(2*R)))
+    span=np.maximum((u+v)**4/(256*R**2),1.e-12)
+    sag=allx[:,m,2]-(allx[:,i,2]+allx[:,j,2])/2
+    center=R*R*np.sin(np.minimum(np.pi/2,L/(2*K*R)))**2
+    values=(sag*sag+center-K*K*(u*u+v*v)/2)/span;values[:,~good]=-np.inf
+    def rigorous(p,z,ex,epsilon):
+        radius=ar(0) if ex is None else ar(Fraction(1,1<<ex))
+        def box(q):return hull(ar(float(q))-radius,ar(float(q))+radius)
+        P=[list(map(box,a)) for a in p];Z=list(map(box,z));r=ar(R);k=((1+ar(epsilon))/(1-ar(epsilon))).sqrt()
+        def chord(a,b,lower):
+            d=[abs(u-v) for u,v in zip(P[a],P[b])]
+            e=[max(arb(0),u.lower()) if lower else u.upper() for u in d]
+            return sum((x*x for x in e),arb(0)).sqrt()
+        a,b=chord(0,1,False).upper(),chord(2,1,False).upper()
+        if not max(a,b)<2*r:return False
+        d=chord(0,2,True).lower();s=min((arb.pi()/2).lower(),(max(arb(0),d)/(2*k.upper()*r)).lower())
+        # Lower sine is evaluated only on the monotone first quadrant.
+        h=max(arb(0),abs(Z[1]-(Z[0]+Z[2])/2).lower())
+        return bool(h*h+r*r*s.sin()**2 > k*k*((2*r*(a/(2*r)).asin())**2+(2*r*(b/(2*r)).asin())**2)/2)
+    reported=[];active=[];seen=set()
+    for flat in np.argsort(values.ravel())[::-1]:
+        t,k=divmod(int(flat),len(tri))
+        if not np.isfinite(values[t,k]) or len(reported)==6:break
+        if (int(m[k]),t) in seen:continue
+        seen.add((int(m[k]),t));sel=tri[k];p=X[sel];z=allx[t,sel,2];ex=None;lower=None
+        target=Fraction(1,10**6)
+        if rigorous(p,z,None,target):
+            for d in range(4,65):
+                if rigorous(p,z,d,target):ex=d;break
+            lo,hi=0,1<<28
+            for _ in range(28):
+                mid=(lo+hi)//2
+                if rigorous(p,z,None,Fraction(mid,1<<28)):lo=mid
+                else:hi=mid
+            lower=[lo,28]
+        row=dict(material=xy[sel].tolist(),time=float(phases[t]),initial_world=p.tolist(),later_heights=z.tolist(),reach_lower=R,
+                 signed_squared_height_surplus=float(values[t,k]*span[k]),relative_local_load=float(values[t,k]),
+                 literal_C0_common_metric_lower_dyadic=lower,all_true_position_components_tolerance_exponent=ex)
+        reported.append(row)
+        if values[t,k]<-.025:continue
+        coords=xy[sel];C0=field.columns(common(parent,0.,coords[:,0],coords[:,1])[0])[:,0]
+        Ct=field.columns(common(parent,float(phases[t]),coords[:,0],coords[:,1])[0])[:,0,2]
+        dt=Ct[1]-(Ct[0]+Ct[2])/2
+        def distgrad(g,h):
+            d=p[g]-p[h];return d@(C0[g]-C0[h])/np.linalg.norm(d)
+        d0=-K*K*(u[k]*distgrad(0,1)/np.sqrt(1-(ca[k]/(2*R))**2)+v[k]*distgrad(2,1)/np.sqrt(1-(cb[k]/(2*R))**2))
+        a=L[k]/(2*K*R)
+        if a<np.pi/2:d0+=R*np.sin(a)*np.cos(a)/K*distgrad(0,2)
+        gg=weights[t,:,None]*(2*sag[t,k]*dt);gg[0]+=d0;gg/=span[k]
+        def cost(d,p=p,z=z,C0=C0,Ct=Ct,wt=weights[t],s=span[k]):
+            q=p+np.einsum('njm,m->nj',C0,d[0]);w=z+Ct@(wt@d)
+            a,b=(np.linalg.norm(q[j]-q[1])/(2*R) for j in (0,2))
+            if max(a,b)>=1:return 1.e5
+            L=np.linalg.norm(q[0]-q[2]);return ((w[1]-(w[0]+w[2])/2)**2+R**2*np.sin(min(np.pi/2,L/(2*K*R)))**2-2*(K*R)**2*(np.arcsin(a)**2+np.arcsin(b)**2))/s
+        test=np.sin(.31+np.arange(coef.size)).reshape(coef.shape);hfd=1.e-6;fd=(cost(hfd*test)-cost(-hfd*test))/(2*hfd)
+        error=float(abs(fd-np.sum(gg*test))/(1+abs(fd)));row['centered_gradient_error']=error
+        if np.isfinite(error) and error<2e-5:active.append((float(values[t,k]),gg,cost))
+    def planar_window(p,z,epsilon,reported_radius=None):
+        # A closed horizontal triangle requires the three exact interval triangle inequalities.
+        from flint import arb
+        def positive(q):return max(arb(0),q.upper())
+        er=ar(0) if reported_radius is None else ar(Fraction(1,1<<reported_radius))
+        def box(q):return hull(ar(float(q))-er,ar(float(q))+er)
+        P=[list(map(box,a)) for a in p];Z=list(map(box,z));r=ar(R);k=((1+ar(epsilon))/(1-ar(epsilon))).sqrt();a=[];b=[]
+        for i,j in ((0,1),(1,2),(2,0)):
+            diff=[abs(x-y) for x,y in zip(P[i],P[j])]
+            c=sum((max(arb(0),x.lower())**2 for x in diff),arb(0)).sqrt().lower()
+            C=sum((x.upper()**2 for x in diff),arb(0)).sqrt().upper()
+            ang=min((arb.pi()/2).lower(),(c/(2*r*k)).lower())
+            zhi=abs(Z[i]-Z[j]).upper()
+            a.append(((2*r*ang.sin())**2-zhi**2).lower())
+            b.append((k*2*r*(C/(2*r)).asin()).upper() if C<2*r else None)
+        if b[0] is None or b[1] is None:return False
+        b2=b[0]+b[1];b[2]=min(b[2],b2) if b[2] is not None else b2
+        for t,(i,j) in enumerate(((0,1),(1,2),(2,0))):
+            b[t]=(b[t]**2-max(arb(0),abs(Z[i]-Z[j]).lower())**2).upper()
+        if min(b)<0:return True
+        return any(a[t]>(positive(b[(t+1)%3]).sqrt()+positive(b[(t+2)%3]).sqrt())**2 for t in range(3))
+    edges=((0,1),(1,2),(2,0));CC=np.stack([ca,cb,L],axis=-1)
+    initupper=2*R*np.arcsin(np.minimum(.999999999999,CC/(2*R)))
+    initupper[CC>=2*R]=np.inf;initupper[:,2]=np.minimum(initupper[:,2],initupper[:,0]+initupper[:,1])
+    initlower=(2*R*np.sin(np.minimum(np.pi/2,CC/(2*K*R))))**2
+    dz=np.stack([allx[:,tri[:,j],2]-allx[:,tri[:,i],2] for i,j in edges],axis=-1)
+    B=K*K*initupper[None,:,:]**2-dz*dz;A=initlower[None,:,:]-dz*dz
+    Bp=np.sqrt(np.maximum(B,0.));tests=np.concatenate((-B,A-(np.roll(Bp,1,axis=2)+np.roll(Bp,-1,axis=2))**2),axis=2)
+    planar=np.max(tests,axis=2)/span;planar[:,~good]=-np.inf
+    planar_rows=[]
+    for flat in np.argsort(planar.ravel())[::-1][:6]:
+        t,k=divmod(int(flat),len(tri))
+        if not np.isfinite(planar[t,k]):continue
+        p=X[tri[k]];z=allx[t,tri[k],2];target=Fraction(1,10**6);low=None;ex=None
+        if planar_window(p,z,target):
+            for d in range(4,65):
+                if planar_window(p,z,target,d):ex=d;break
+            lo,hi=0,1<<28
+            for _ in range(28):
+                mid=(lo+hi)//2
+                if planar_window(p,z,Fraction(mid,1<<28)):lo=mid
+                else:hi=mid
+            low=[lo,28]
+        h=int(np.argmax(tests[t,k]));sel=tri[k];coords=xy[sel]
+        row=dict(time=float(phases[t]),material=coords.tolist(),initial_world=p.tolist(),later_heights=z.tolist(),test=h,surplus=float(tests[t,k,h]),epsilon_lower=low,true_position_radius_exponent=ex)
+        planar_rows.append(row)
+        if planar[t,k]<-.025:continue
+        C0=field.columns(common(parent,0.,coords[:,0],coords[:,1])[0])[:,0]
+        Ct=field.columns(common(parent,float(phases[t]),coords[:,0],coords[:,1])[0])[:,0,2];wt=weights[t]
+        def f(q,z,h=h,den=span[k]):
+            c=np.array([np.linalg.norm(q[i]-q[j]) for i,j in edges]);dz2=np.array([(z[i]-z[j])**2 for i,j in edges])
+            u=np.full(3,np.inf);ix=c<2*R;u[ix]=2*R*np.arcsin(c[ix]/(2*R));u[2]=min(u[2],u[0]+u[1])
+            if not np.all(np.isfinite(u)):return 1.e8
+            lower=(2*R*np.sin(np.minimum(np.pi/2,c/(2*K*R))))**2-dz2;upper=(K*u)**2-dz2
+            if h<3:return -upper[h]/den
+            j=h-3;return (lower[j]-(np.sqrt(max(0.,upper[(j+1)%3]))+np.sqrt(max(0.,upper[(j+2)%3])))**2)/den
+        def calc(d,p=p,z=z,C0=C0,Ct=Ct,wt=wt,f=f):
+            return f(p+np.einsum('njm,m->nj',C0,d[0]),z+Ct@(wt@d))
+        hfd=3.e-7;gp=np.zeros((3,3));gz=np.zeros(3)
+        for j,e in enumerate(np.eye(9).reshape(9,3,3)):gp.flat[j]=(f(p+hfd*e,z)-f(p-hfd*e,z))/(2*hfd)
+        for j,e in enumerate(np.eye(3)):gz[j]=(f(p,z+hfd*e)-f(p,z-hfd*e))/(2*hfd)
+        grad=wt[:,None]*(gz@Ct)[None,:];grad[0]+=np.einsum('ij,ijk->k',gp,C0)
+        vdir=np.cos(np.arange(coef.size)*.9).reshape(coef.shape);fd=(calc(hfd*vdir)-calc(-hfd*vdir))/(2*hfd)
+        err=abs(fd-np.sum(grad*vdir))/(1+abs(fd));row['finite_position_derivative_error']=float(err)
+        if np.isfinite(err) and err<2.e-5:active.append((float(planar[t,k]),grad,calc))
+    # Four noncollinear material sites constrain one single horizontal plane for all six edges.
+    from itertools import product
+    quad=[]
+    for yy in (.025,.055,.11,.20,.34,.54,.79,.945):
+        for vv in (np.arange(11)+.296)/11:
+            for hh in (.008,.023,.043):
+                if not 0<yy-hh<yy+hh<1:continue
+                quad.append([ids[(float(a),float(b%1.))] for a,b in ((yy-hh,vv),(yy,vv-hh*.55),(yy+hh,vv),(yy,vv+hh*.55))])
+    quad=np.array(quad);E4=((0,1),(0,2),(0,3),(1,2),(1,3),(2,3));bits=np.array(list(product((0,1),repeat=6)),float)
+    def gram(v):
+        G=np.empty(v.shape[:-1]+(3,3))
+        for z in range(3):G[...,z,z]=v[...,z]
+        for i,j,e in ((0,1,3),(0,2,4),(1,2,5)):G[...,i,j]=G[...,j,i]=(v[...,i]+v[...,j]-v[...,e])/2
+        return G
+    def endpoints(q,z):
+        c=np.stack([np.linalg.norm(q[...,i,:]-q[...,j,:],axis=-1) for i,j in E4],axis=-1)
+        dz=np.stack([(z[...,i]-z[...,j])**2 for i,j in E4],axis=-1)
+        return np.maximum(0.,(2*R*np.sin(np.minimum(np.pi/2,c/(2*K*R))))**2-dz),(2*K*R*np.arcsin(np.minimum(.999999999999,c/(2*R))))**2-dz,c
+    q4=X[quad];z4=allx[:,quad,2];l4,u4,c4=endpoints(q4,z4);ok=np.all(c4<1.85*R,axis=-1)&np.all(u4>=l4,axis=-1)
+    vv=l4[:,:,None,:]+(u4-l4)[:,:,None,:]*bits;ww=np.linalg.eigvalsh(gram(vv))[...,0]
+    middle=(l4+u4)/2;directions=np.linalg.eigh(gram(middle))[1][...,0];ns=directions.sum(axis=-1)
+    coef4=np.stack([directions[...,j]*ns for j in range(3)]+[-directions[...,0]*directions[...,1],-directions[...,0]*directions[...,2],-directions[...,1]*directions[...,2]],axis=-1)
+    dualmax=np.maximum(coef4*l4,coef4*u4).sum(axis=-1)
+    scale4=np.maximum(1.e-12,np.max(c4,axis=-1)**4/(256*R**2));qq=np.maximum(ww.min(axis=2),-dualmax)/scale4;qq[~ok]=-np.inf
+    def all_vertices(p,z,ep,ex=None,n=None):
+        e=ar(0) if ex is None else ar(Fraction(1,1<<ex))
+        box=lambda v:hull(ar(float(v))-e,ar(float(v))+e)
+        p=[list(map(box,row)) for row in p];z=list(map(box,z));r=ar(R);k=((1+ar(ep))/(1-ar(ep))).sqrt();ranges=[]
+        for i,j in E4:
+            d=[abs(a-b) for a,b in zip(p[i],p[j])]
+            clo=sum((max(arb(0),a.lower())**2 for a in d),arb(0)).sqrt().lower();chi=sum((a.upper()**2 for a in d),arb(0)).sqrt().upper()
+            if not chi<2*r:return False
+            ang=min((arb.pi()/2).lower(),(clo/(2*r*k)).lower());dl,du=abs(z[i]-z[j]).lower(),abs(z[i]-z[j]).upper()
+            l=max(arb(0),((2*r*ang.sin())**2-du**2).lower());u=((2*k*r*(chi/(2*r)).asin())**2-max(arb(0),dl)**2).upper()
+            if u<l:return True
+            ranges.append((l,u))
+        if n is not None:
+            x,y,w=map(lambda t:ar(float(t)),n);s=x+y+w;c=(x*s,y*s,w*s,-x*y,-x*w,-y*w)
+            maximum=sum((max((a*v).upper(),(b*v).upper()) for (a,b),v in zip(ranges,c)),arb(0))
+            if maximum<0:return True
+        for d in product(*ranges):
+            a,b,c=d[:3];h,i,j=(a+b-d[3])/2,(a+c-d[4])/2,(b+c-d[5])/2
+            if not (a>0 and a*b-h*h>0 and a*b*c+2*h*i*j-a*j*j-b*i*i-c*h*h>0):return False
+        return True
+    quad_rows=[]
+    for ix in np.argsort(qq.ravel())[::-1][:4]:
+        t,k=divmod(int(ix),len(quad))
+        if not np.isfinite(qq[t,k]):continue
+        sel=quad[k];p=q4[k];z=z4[t,k];d=scale4[k];normal=directions[t,k];passed=all_vertices(p,z,Fraction(1,10**6),n=normal);ex=None
+        if passed:
+            ex=next((j for j in range(4,65) if all_vertices(p,z,Fraction(1,10**6),j,normal)),None)
+        row=dict(time=float(phases[t]),material=xy[sel].tolist(),initial_world=p.tolist(),later_heights=z.tolist(),all_64_vertex_least_eigenvalues=ww[t,k].tolist(),upper_rayleigh_bound=float(dualmax[t,k]),dual_vector=normal.tolist(),one_ppm_excluded_for_literal_input=passed,absolute_coordinate_tolerance_exponent=ex)
+        quad_rows.append(row)
+        if qq[t,k]<-.025:continue
+        coords=xy[sel];C0=field.columns(common(parent,0.,coords[:,0],coords[:,1])[0])[:,0];Ct=field.columns(common(parent,float(phases[t]),coords[:,0],coords[:,1])[0])[:,0,2]
+        def f(q,z,d=d,n=coef4[t,k].copy()):
+            l,u,c=endpoints(q,z)
+            if np.max(c)>=2*R:return 1.e7
+            return float(max(np.linalg.eigvalsh(gram(l+(u-l)*bits))[:,0].min(),-np.maximum(n*l,n*u).sum())/d)
+        def cost4(v,p=p,z=z,C0=C0,Ct=Ct,wt=weights[t],f=f):return f(p+np.einsum('ijk,k->ij',C0,v[0]),z+Ct@(wt@v))
+        hfd=3.e-7;gp=np.zeros((4,3));gz=np.zeros(4)
+        for j,e in enumerate(np.eye(12).reshape(12,4,3)):gp.flat[j]=(f(p+hfd*e,z)-f(p-hfd*e,z))/(2*hfd)
+        for j,e in enumerate(np.eye(4)):gz[j]=(f(p,z+hfd*e)-f(p,z-hfd*e))/(2*hfd)
+        gg=weights[t,:,None]*(gz@Ct)[None,:];gg[0]+=np.einsum('ij,ijk->k',gp,C0)
+        vec=np.sin(.13+np.arange(coef.size)).reshape(coef.shape);fd=(cost4(hfd*vec)-cost4(-hfd*vec))/(2*hfd)
+        err=abs(fd-np.sum(gg*vec))/(1+abs(fd));row['finite_shape_derivative_error']=float(err)
+        if np.isfinite(err) and err<2.e-5:active.append((float(qq[t,k]),gg,cost4))
+    return active,dict(four_point_parallel_plane=quad_rows,exact_planar_triangle_windows=planar_rows,true_current_initial_held_during_each_necessary_test=True,actual_initial_coefficient_response_included=True,
+                       tested_triples=int(good.sum()),times=len(phases),selected=reported,analytic_position_enclosures=False)
+
+def separate_registered_heights(parent,current,field,coef,limits,aux,checkpoint=None):
+    """Exact common-metric obstruction for fixed heights, with its true ambient radial response."""
+    from scipy.linalg import qr
+    from scipy.optimize import linprog
+    def table(H):
+        u,v,A,B,C=H.T;return np.column_stack((np.ones(len(H)),u*u,u*v,v*v,u*A,u*B,u*C,v*A,v*B,v*C)),A*C-B*B
+    def exact_witness(H):
+        X=[];errors=[]
+        for row in H:
+            u,v,a,b,c=map(lambda z:Fraction.from_float(float(z)),row)
+            X.append([1,u*u,u*v,v*v,u*a,u*b,u*c,v*a,v*b,v*c,a*c-b*b])
+            errors.append([max(abs(u),abs(v),abs(a),abs(b),abs(c))])
+        M=np.array(X,float);sc=np.exp2(np.floor(np.log2(np.maximum(np.max(abs(M),axis=0),1.e-28))))
+        scales=list(map(lambda z:Fraction.from_float(float(z)),sc))
+        try:D=np.linalg.inv(M/sc)
+        except np.linalg.LinAlgError:return None
+        D=[[Fraction.from_float(float(v)) for v in row] for row in D];U=[[Fraction(q)/s for q,s in zip(row,scales)] for row in X]
+        r=max(sum(abs(Fraction(int(i==j))-sum(D[i][k]*U[k][j] for k in range(11))) for j in range(11)) for i in range(11))
+        if r>=1:return None
+        for ex in range(3,100):
+            e=Fraction(1,1<<ex)
+            # Each nonconstant column is a product of two input entries, except the final difference of two products.
+            loss=[(2*row[0]+e)*e*(sum(1/s for s in scales[1:10])+2/scales[10]) for row in errors]
+            if r+max(sum(abs(v)*l for v,l in zip(row,loss)) for row in D)<1:
+                return dict(jet_component_absolute_radius_exponent=ex,literal_nonsingular=True,max_inverse_residual=float(r))
+        return dict(literal_nonsingular=True,max_inverse_residual=float(r))
+    def deficient_certificate(h):
+        # Only claims an exclusion for these literal heights when rank loss is not structurally enforced.
+        z=[];n=len(h)
+        for i,row in enumerate(h):
+            u,v,a,b,c=map(lambda q:Fraction.from_float(float(q)),row)
+            z.append([Fraction(1),u*u,u*v,v*v,u*a,u*b,u*c,v*a,v*b,v*c,a*c-b*b]+[Fraction(int(j==i)) for j in range(n)])
+        p=0
+        for k in range(10):
+            j=next((j for j in range(p,n) if z[j][k]),None)
+            if j is None:continue
+            z[p],z[j]=z[j],z[p];v=z[p][k];z[p]=[a/v for a in z[p]]
+            for j in range(n):
+                if j!=p and z[j][k]:
+                    v=z[j][k];z[j]=[a-v*b for a,b in zip(z[j],z[p])]
+            p+=1
+        choices=[(abs(row[10])/sum(map(abs,row[11:])),row) for row in z[p:] if row[10]]
+        if not choices:return dict(exact_literal_rank=p,exact_incompatibility=False)
+        q,row=max(choices,key=lambda x:x[0]);den=sum(map(abs,row[11:]));scaled=q*(1<<50)
+        return dict(exact_literal_rank=p,exact_incompatibility=True,
+                    minimum_uniform_equation_residual_lower=[scaled.numerator//scaled.denominator,50],
+                    normalized_signed_witness=[float(t/den) for t in row[11:]],entire_analytic_world_jet_enclosure=False)
+    nt=len(TIMES);mix=np.asarray(sorted(set(float(t) for t in np.r_[TIMES,(np.array(TIMES[:-1])+np.array(TIMES[1:]))/2])))
+    blocks=np.array([at(float(t),np.eye(nt)) for t in mix]);y,v=np.meshgrid(np.linspace(.14,.88,7),(np.arange(13)+.31)/13,indexing='ij')
+    y=y.ravel();v=v.ravel();heights=[];mov=[];reconstruction_error=0.
+    for t,w in zip(mix,blocks):
+        base=common(parent,float(t),y,v)[0];cols=field.columns(base)[:,:,2,:]
+        z=base[:,:,2]+cols@(w@coef);ix=[0,len(y)//2,len(y)-1]
+        saved=common(current,float(t),y[ix],v[ix])[0][:,:,2]
+        reconstruction_error=max(reconstruction_error,float(np.max(abs(saved-z[ix])/(1+abs(saved)))))
+        heights.append(z);mov.append(cols)
+    if not np.isfinite(reconstruction_error) or reconstruction_error>3.e-8:raise ArithmeticError(('actual radial height reconstruction',reconstruction_error))
+    H=np.stack(heights)[:,:,1:6];D=np.stack(mov)[:,:,1:6];ranked=[];kept=[];report=[]
+    def solve(h,den):
+        A,b=table(h);sc=np.maximum(1.e-18,np.max(abs(A),axis=0))
+        x,_,rank,_=np.linalg.lstsq(A/sc,b,rcond=2.e-13);x=x/sc;r=b-A@x
+        return np.linalg.norm(r)/den,r,x,rank
+    for i in range(len(y)):
+        a,b=table(H[:,i]);den=max(1.e-8,float(np.linalg.norm(b)))
+        value,r,x,rank=solve(H[:,i],den)
+        if value>1.e-9:ranked.append((value,i,den,rank))
+    m=coef.shape[1]
+    for value,i,den,nrank in sorted(ranked,reverse=True)[:6]:
+        h=H[:,i];dh=D[:,i];a,b=table(h);sc=np.maximum(1.e-18,np.max(abs(a),axis=0))
+        if nrank>=10:
+            base=list(qr((a/sc).T,pivoting=True,mode='economic')[2][:10]);last=[j for j in range(len(mix)) if j not in base]
+            try:beta=np.linalg.solve(a[base]/sc,b[base])/sc
+            except np.linalg.LinAlgError:continue
+            j=max(last,key=lambda j:abs(b[j]-a[j]@beta));sel=base+[j];cert=exact_witness(h[sel])
+        else:sel=list(range(len(mix)));cert=deficient_certificate(h)
+        value,r,x,rank=solve(h,den);w=r/(den*np.linalg.norm(r));u,vv,A,B,C=h.T;du,dv,dA,dB,dC=dh.transpose(1,0,2)
+        mult=lambda w,v:w[:,None]*v
+        delta=mult(C,dA)+mult(A,dC)-2*mult(B,dB)
+        for z,pa,pb,da,db in ((x[1],u,u,du,du),(x[2],u,vv,du,dv),(x[3],vv,vv,dv,dv),
+                    (x[4],u,A,du,dA),(x[5],u,B,du,dB),(x[6],u,C,du,dC),(x[7],vv,A,dv,dA),(x[8],vv,B,dv,dB),(x[9],vv,C,dv,dC)):
+            delta-=z*(mult(pa,db)+mult(pb,da))
+        grad=blocks.T@mult(w,delta)
+        def price(d,h=h,dh=dh,den=den):return solve(h+np.einsum('tim,tm->ti',dh,blocks@d),den)[0]
+        probe=np.sin(.73+np.arange(nt*m)).reshape(nt,m);hfd=1.e-6;fd=(price(hfd*probe)-price(-hfd*probe))/(2*hfd)
+        err=abs(fd-np.sum(grad*probe))/(1+abs(fd))
+        report.append(dict(material=[float(y[i]),float(v[i])],times=mix[sel].tolist(),literal_height_first_and_second_derivatives=h[sel].tolist(),
+                           rigorous_conditional_nonsingularity=cert,relative_equation_load=float(value),centered_gradient_error=float(err)))
+        if np.isfinite(err) and err<5.e-6:kept.append((value,grad,price))
+    if checkpoint is not None:checkpoint(dict(material_tests=len(y),selected=report,actual_height_reconstruction_error=reconstruction_error))
+    triples,tri_report=three_height_feet(parent,current,field,coef,aux)
+    kept.extend(triples)
+    if not kept:return None,dict(material_tests=len(y),selected=report,three_position_height_windows=tri_report)
+    lb,ub=limits;G=np.array([g.ravel() for _,g,_ in kept]);b=np.array([q for q,_,_ in kept]);n=nt*m
+    res=linprog(np.r_[np.zeros(n),1.],A_ub=np.c_[G,-np.ones(len(G))],b_ub=-b,
+                bounds=list(zip(np.maximum((lb-coef).ravel(),-.065),np.minimum((ub-coef).ravel(),.065)))+[(0.,None)],method='highs')
+    head=dict(material_tests=len(y),selected=report,three_position_height_windows=tri_report,actual_height_reconstruction_error=reconstruction_error,complete_XY_coordinates_free=True,only_exact_metric_exclusion=True)
+    if not res.success:return None,head
+    d=res.x[:-1].reshape(nt,m);tested=[(max(cost(a*d) for _,_,cost in kept),a) for a in (0.,.125,.25,.5,.75,1.)];q,a=min(tested)
+    head.update(before_peak=float(max(b)),all_finite_equation_peaks=tested,selected_fraction=a)
+    candidate=coef+a*d if a>0 and q<max(b)-1.e-9 else None
+    if candidate is not None:head['physical_proposal_coefficients']=candidate.tolist()
+    return candidate,head
+
 def five_phase_meridian_circuits(phase_jets,y,v):
     # One common (unknown) SPD tensor is eliminated, with arbitrary per-phase azimuth derivatives.
     from itertools import combinations,permutations
@@ -651,7 +973,13 @@ def sphere_angle_integrals(world,nr=17,nu=59):
 
 def main(root,aux,out):
     initial,rim,_,tab,_=restore(root,aux)
-    def read(path):return json.loads(next(aux.rglob(path)).read_text())
+    def read(name):
+        paths=sorted(aux.rglob(name));items=[json.loads(p.read_text()) for p in paths]
+        if name.startswith('one_jointly_attained_'):
+            items=[item for item in items if 'independent' in item]
+        if not items:raise ValueError(('missing independently recovered parent',name))
+        if len(items)>1 and any(item!=items[0] for item in items[1:]):raise ValueError(('ambiguous inherited world',name))
+        return items[0]
     h=read('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json')
     f=read('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json')
     if 'independent' not in h or 'independent' not in f:raise ValueError('missing independent inherited body')
@@ -744,6 +1072,13 @@ def main(root,aux,out):
         return False
     if guide is not None:search(guide,'induced metric radius eigenvalue')
     trust=.14;lo=np.full_like(c,-.1);hi=np.full_like(c,1.05);hi[0,field.m:]=0.
+    def save_height_result(result):
+        record['full_horizontal_world_elimination_from_thirteen_heights']=result;save()
+    try:
+        candidate,heights=separate_registered_heights(parent,V,field,c,(lo,hi),aux,save_height_result);record['full_horizontal_world_elimination_from_thirteen_heights']=heights;save()
+        if candidate is not None:search(candidate,'all horizontal coordinates eliminated from the actual registered heights')
+    except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exc:
+        record['full_horizontal_world_elimination_from_thirteen_heights']={'unresolved':str(exc)};save()
     for j in range(5):
         z,model=joint_direction(parent,field,c,route,data,kept,max(.008,.84*cur['gram']),trust,(lo,hi),cur['sampled_support_centers'])
         record['last_model']=model;save()
