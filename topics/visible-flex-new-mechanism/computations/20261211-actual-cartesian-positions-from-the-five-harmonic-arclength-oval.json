@@ -55,13 +55,13 @@
   ],
   "schedule": [
     {
-      "steps": 32,
-      "angles": 46,
-      "shift": 0.166,
+      "steps": 20,
+      "angles": 45,
+      "shift": 0.328,
       "off": [
-        0.127,
-        0.458,
-        0.897
+        0.075,
+        0.448,
+        0.849
       ],
       "times": [
         0,
@@ -71,25 +71,25 @@
         1
       ],
       "focus": 0.956,
-      "bend": 1.24,
+      "bend": 1.2,
       "orient": 1.38,
       "hinge": 0.009,
-      "spec": 2.7,
-      "threshold": 0.022,
-      "price": 20,
-      "mu": 0.0015,
+      "spec": 2.3,
+      "threshold": 0.023,
+      "price": 18,
+      "mu": 0.0022,
       "slabs": 16
     },
     {
-      "steps": 43,
-      "angles": 52,
-      "shift": 0.592,
+      "steps": 33,
+      "angles": 61,
+      "shift": 0.762,
       "off": [
-        0.048,
-        0.254,
-        0.492,
-        0.701,
-        0.921
+        0.053,
+        0.299,
+        0.538,
+        0.773,
+        0.957
       ],
       "times": [
         0,
@@ -99,17 +99,17 @@
         1
       ],
       "focus": 0.972,
-      "bend": 2.2,
+      "bend": 1.8,
       "orient": 2.1,
       "hinge": 0.0049,
-      "spec": 4.1,
-      "threshold": 0.017,
-      "price": 31,
-      "mu": 0.0025,
+      "spec": 3.3,
+      "threshold": 0.016,
+      "price": 23,
+      "mu": 0.00198,
       "slabs": 24
     }
   ],
-  "continuation": "Retain eight active physical arclength curvature coefficients after 85 accepted steps, insert three true physical radial knots, extend angular order and replace both horizontal convexity and the K/c price by the cylindrical support margin at every point. Independently inspect the input and both changed Cartesian families including their actual polar and waist jets.",
+  "continuation": "Use the complete eight-mode moving physical return with true cylindrical supports. Free the missing parity of each Cartesian component and allow the polar Hessian to rotate, preserving its determinant. Add a single material Fourier tensor with three independent entries including shear. Test true generalized eigenvalues at fixed material positions across the entire half-turn, independent of the two physical mirror axes.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -133,7 +133,10 @@
     0.0455530935,
     0.187066276,
     0.6682111,
-    1.4040796464
+    1.4040796464,
+    0.11630968,
+    0.413487368,
+    0.24367155
   ],
   "ys": [
     0.069749,
@@ -145,7 +148,10 @@
     0.270567,
     0.915292,
     0.054727,
-    0.254166
+    0.254166,
+    0.151402,
+    0.007296,
+    0.278219414
   ],
   "outer": 1.487,
   "speed_knots": [
@@ -168,9 +174,9 @@
   ],
   "sources": [
     {
-      "id": 16521145242,
-      "zip": "ab216bbd035677aa52a918b17a540bee53233b5d911c6260aa267fb5cd168725",
-      "sha": "bb8e3d3e2bb0192f3ed9bb24cbf4b86ead1ee9eacded64a0eeb2716b0ca20ca2",
+      "id": 16524868976,
+      "sha": "896600f02443445e3dfe0d88c507cfd1485552557b7cc7c6eb651102c2aeb8ab",
+      "zip": "89fa916bf21b9dd7711bce29b0a3c813d72b74475e85e58bf05b722133973048",
       "input": "annulus/direct-1.npz"
     }
   ],
@@ -197,5 +203,22 @@
     0.948,
     0.98,
     1
-  ]
+  ],
+  "tensor_terms": 4,
+  "tensor_knots": [
+    0,
+    0.029,
+    0.076,
+    0.136,
+    0.225,
+    0.36,
+    0.49,
+    0.63,
+    0.745,
+    0.845,
+    0.92,
+    0.972,
+    1
+  ],
+  "odd_terms": 5
 }
