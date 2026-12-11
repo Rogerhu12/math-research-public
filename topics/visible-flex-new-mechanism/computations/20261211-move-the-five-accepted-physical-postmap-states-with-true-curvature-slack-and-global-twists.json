@@ -1,0 +1,24 @@
+{
+  "quad": 100,
+  "work": 3,
+  "audit": 4,
+  "times": 17,
+  "audit_times": 97,
+  "steps": 7,
+  "shape_columns": [
+    21,
+    23,
+    19,
+    16,
+    14
+  ],
+  "active": 34,
+  "motion_slack": 0.0006,
+  "radius_slack": 0.0008,
+  "motion_weight": 36,
+  "geometry_weight": 40,
+  "shape_step": 0.014,
+  "chart_step": 0.06,
+  "start_from_actual_postmap": true,
+  "exchange_clocks": 4
+}
