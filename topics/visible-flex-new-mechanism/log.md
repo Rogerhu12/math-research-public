@@ -236,3 +236,5 @@
 - [同面积同总H滚动闭球全时管与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：103个有向时胞给\(R>1.00362481,D_0≤9.93,D_1>9.98190389\)，故\(δ_E>.02595194\)。两号硬标及非凸整g仍欠。
 
 - A [真Cartesian两积分根](notes/R940-the-actual-cartesian-global-invariants-and-the-resolved-curvature-direction-test.md) 九相真空间分布场配齐A,S，σmin>.9656；积分加密仍有1.45e−4差，完整PDE在其实际末形上继续。
+
+- A 在 .github/workflows/ 增加 analytic-oval-cartesian-global-integrals.yml、analytic-oval-cartesian-implicit-common-metric.yml，用于自由Cartesian整盖完整局部导数、两个真全局积分及完整共同面积势实算。
