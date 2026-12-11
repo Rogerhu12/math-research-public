@@ -6,7 +6,7 @@ import r940_horizontally_convex_sections_with_the_exact_same_moving_oval_waist_a
 s=textwrap.dedent(inspect.getsource(body.Body.evaluate))
 s=s.replace("return eps*h*np.logaddexp(0.,z/eps),h*np.exp(-np.logaddexp(0.,-z/eps))",
 """u=np.maximum(0.,z)
-            return h*np.where(u<eps,u*u/(2*eps),u-eps/2),h*np.minimum(u/eps,1.)""")
+        return h*np.where(u<eps,u*u/(2*eps),u-eps/2),h*np.minimum(u/eps,1.)""")
 s=s.replace("cfg['bend'],.008","cfg['bend'],cfg['hinge']").replace('cfg["bend"],.008','cfg["bend"],cfg["hinge"]')
 s=s.replace("else .18),.002","else .18),cfg['radial_soft']")
 g=body.__dict__.copy();exec(s,g);body.Body.evaluate=g['evaluate']
