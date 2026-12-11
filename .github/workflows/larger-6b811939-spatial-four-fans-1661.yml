@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=f349d20bc0729c4258043486202ad9195a84a4c7
+          baseline=543cc9514ab8a454b37f8d9d20c9af167a6d76b3
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,156 +29,144 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Certify a continuous pair of equal arclength meridians across both reversed phases
+      - name: Test new plateau lengths against intrinsic crossing constraints
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > bridge_certificate.py <<'MERIDIAN_CERT'
+          cat > cross_audit.py <<'SPHERE_CROSS'
           #!/usr/bin/env python3
-          # Outward enclosures in units of 10^(-13), using only integer arithmetic.
-          from math import isqrt, atan2,cos,sin,pi
-          import json
-          D=10**13
-          def ce(n,d):return -((-n)//d)
-          class E:
-              def __init__(self,a,b=None):
-                  if isinstance(a,E):self.a=a.a;self.b=a.b
-                  else:
-                      assert type(a)==int
-                      self.a=a if b is not None else D*a
-                      self.b=b if b is not None else D*a
-                  assert self.a<=self.b
-              def __neg__(x):return E(-x.b,-x.a)
-              def __add__(x,y):
-                  y=E(y);return E(x.a+y.a,x.b+y.b)
-              __radd__=__add__
-              def __sub__(x,y):return x+(-E(y))
-              def __rsub__(x,y):return E(y)+(-x)
-              def __mul__(x,y):
-                  y=E(y);u=(x.a*y.a,x.a*y.b,x.b*y.a,x.b*y.b)
-                  return E(min(u)//D,ce(max(u),D))
-              __rmul__=__mul__
-              def __truediv__(x,y):
-                  y=E(y);assert y.a>0
-                  return E((x.a*D)//(y.a if x.a<0 else y.b), ce(x.b*D,y.b if x.b<0 else y.a))
-              def __rtruediv__(x,y):return E(y)/x
-              def mid(x):return (x.a+x.b)/(2*D)
-              def __repr__(x):return repr((x.a,x.b))
-          def hull(x,y):return E(min(x.a,y.a),max(x.b,y.b))
-          def sqrt(x):
-              x=E(x);return E(isqrt(x.a*D),isqrt(x.b*D)+1)
-          def cs(x,n):
-              assert x.a>=0 and x.b<=32000000000000
-              t=E(1) if n==0 else x;f=t
-              for k in range(n+2,n+34,2):
-                  t=-(t*x*x)/(k*(k-1));f=f+t
-              return f+E(-1,1)
-          def acpoint(n):
-              from math import acos as guess
-              assert abs(n)*10<9*D
-              k=round(guess(n/D)*D)
-              e=1000
-              assert 0<k-e<k+e<31415926535897
-              assert cs(E(k-e,k-e),0).a>n and cs(E(k+e,k+e),0).b<n
-              return E(k-e,k+e)
-          def acos(x):
-              return E(acpoint(x.b).a,acpoint(x.a).b)
-          def qtr(n,m):return E(n)/m
-          PI=E(31415926535897,31415926535898)
-          def enc(x):return [x.a,x.b]
-          Q=qtr(7,10);d=qtr(468,100);w=qtr(1004,1000)/Q;L=qtr(61,10);m=qtr(2,100)
-          
-          def candidate(q):
-              e=E(0,10**9)
-              h=sqrt(1-q*q)
-              c=1/sqrt(1+q*q)
-              S=acos(-q*q)/2+qtr(1,10000)
-              a=acos(-q)
-              X0=d/2-h*h*c*S+h+sqrt(2)*h*c*e
-              A=X0+q*w-h
-              B=d/2-S/c-q*w
-              C=h*(w+q*c*S)-sqrt(2)*q*c*e
-              O=X0-q*w+h
-              Z=h*(w-q*c*S)+2*q+sqrt(2)*q*c*e
-              bl=L-a-m
-              if (bl-A+m).a<=0:return
-              H=C+sqrt((bl-A+m)*(bl+A-m))
-              def shot(T):
-                  st,ct=cs(T,1),cs(T,0)
-                  ds=[]
-                  if T.a<=a.b:ds.append((L-a-PI+2*T,O-2*st,Z+2*ct))
-                  if T.b>=a.a:ds.append((L-PI+a,O-2*h,Z-2*q))
-                  if len(ds)>1:
-                      G,X,V=[hull(u,v) for u,v in zip(*ds)]
-                  else:
-                      G,X,V=ds[0]
-                  b=(G-X)/(1+ct)
-                  return b,V+b*st-H,X+b*ct
-              lo=.03;hi=3.11
-              aa=a.mid()
-              for j in range(36):
-                  T=(lo+hi)/2
-                  if T<aa:X=O.mid()-2*sin(T);V=Z.mid()+2*cos(T);G=L.mid()-aa-pi+2*T
-                  else:X=O.mid()-2*h.mid();V=Z.mid()-2*q.mid();G=L.mid()-pi+aa
+          """Necessary all-time inequalities for cross-pairs of ideal profiles."""
+          import math,json
+          import numpy as np
+          from math import sin,cos,atan2,sqrt,pi,asin,acos,hypot
+          from scipy.spatial import cKDTree
+          D=4.68;Q=.70;w=1.004/Q;L=6.10;r=.994
+          def arms(k,m):
+              q=abs(k);h=sqrt(1-q*q);c=1/sqrt(1+q*q);S=.5*acos(-q*q)
+              A=D/2-h*h*c*S+q*w
+              C=h*(w+q*c*S)
+              O=A+2*h-2*q*w
+              Z=h*(w-q*c*S)+2*q
+              a=acos(-q);bl=L-a-m
+              if bl<=A-m:return
+              H=C+sqrt(bl*bl-(A-m)**2)
+              al=acos((m-A)/bl)
+              def calc(T):
+                  if T<a:X=O-2*sin(T);V=Z+2*cos(T);G=L-a-pi+2*T
+                  else:X=O-2*h;V=Z-2*q;G=L-pi+a
                   b=(G-X)/(1+cos(T))
-                  if b<0 or V+b*sin(T)<H.mid():lo=T
+                  return V+b*sin(T),b,X+b*cos(T)
+              lo=.02;hi=pi-.01
+              for _ in range(45):
+                  T=(lo+hi)/2;HH,b,M=calc(T)
+                  if b<0 or HH<H:lo=T
                   else:hi=T
-              t0=round(T*D)
-              g=10**9
-              while g<D//3 and t0-g>D//100 and t0+g<313*D//100:
-                  t=E(t0-g,t0-g)
-                  u=E(t0+g,t0+g)
-                  blw,flo,Mlo=shot(t)
-                  bup,fhi,Mhi=shot(u)
-                  if blw.a>0 and flo.b<0 and fhi.a>0 and Mhi.a>10**10:
-                      r=dict(q=q,B=B,A=A,C=C,O=O,Z=Z,H=H,a=a,T=hull(t,u),bl=bl,b=hull(blw,bup),M=hull(Mhi,Mlo),xs=O-h,zs=Z-q,xl=A+h,zl=C-q)
-                      p=B+2*q*w
-                      k=2*q*c*S
-                      r.update(delta=A+2*h-Mlo,edge=p*p+(2-k)*(2-k),zv=2*(Z-q),low=2*h*w,hd=H-C)
-                      if min(B.a-3*10**10,(O-2).a,(C-q).a,(Z-q).a,(A-m).a,(r['delta']-2).a,(r['edge']-4).a,(r['zv']-2).a,(r['low']-2).a,(r['hd']-2).a)>0:return r
-                  g=ce(13*g,10)
-          def certify(i,j,depth):
-              q=E((Q.a*i)//j,ce(Q.b*(i+1),j))
-              r=candidate(q)
-              if r:
-                  record.append([i,j,{k:enc(x) for k,x in r.items()}])
-                  return
-              if depth==0:raise RuntimeError(('missing',i,j,q))
-              certify(2*i,2*j,depth-1);certify(2*i+1,2*j,depth-1)
-          def endpoints():
-              t=candidate(Q)
-              if t is None:raise RuntimeError('endpoint')
-              print('ENDPOINT',t)
-              A=t['A'];B=t['B'];C=t['C'];O=t['O'];H=t['H'];M=t['M'];T=t['T']
-              X0=O-2*sqrt(1-Q*Q)
-              assert X0.a>0 and X0.b<M.a and T.b<PI.a//2 and (t['Z']-2*Q).a>0
-              A=A+qtr(1,1000);B=B+qtr(1,1000);C=C+qtr(1,1000)
-              def sq(x):return x*x
-              q=dict(base1=2*sqrt(sq(A)+sq(B)),base2=sqrt(2*sq(A+B)+4*sq(C)),opposite=sqrt(2*sq(M+m)+4*sq(H)),mixed=sqrt(sq(A+M)+sq(B+m)+sq(H+C)),same=sqrt(4*sq(M)+4*sq(m)+sq(H)))
-              print("CORE",q)
-              assert min((A-B).a,(M-m).a)>0
-              assert all(x.b<8*D for x in q.values())
-              return {k:enc(x) for k,x in q.items()}
-          record=[]
-          if __name__=='__main__':
-              print('PARAMS',d,Q,w,L,m)
-              params=[enc(x) for x in (d,Q,w,L,m)]
-              for i in range(256):
-                  certify(i,256,10)
-              print("INTERVALS",len(record))
-              print("UNION",{k:[min(t[2][k][0] for t in record),max(t[2][k][1] for t in record)] for k in record[0][2]})
-              core=endpoints()
-              json.dump(dict(params=params,intervals=record,core=core),open("bridge_certificate.json","w"),separators=(",",":"))
-              print('CERTIFIED')
-          MERIDIAN_CERT
-          python -u bridge_certificate.py | tee bridge_bounds.txt
-          sha256sum bridge_certificate.py bridge_bounds.txt bridge_certificate.json
+              HH,b,M=calc(hi)
+              if M<.001 or b<.003 or HH-H>1e-8:return
+              long=(H,m,al,bl,pi-a)
+              short=(H,M,hi,b,a)
+              return (long,short) if k>=0 else (short,long)
+          def xyz(X,Y,Z):return np.stack(np.broadcast_arrays(X,Y,Z),axis=-1)
+          def meridian(data,S,xaxis):
+              H,M,T,b,a=data
+              alpha=pi-T
+              v=np.clip(S-M,0,alpha)
+              u=np.clip(S-M-alpha,0,b)
+              beta=S-M-alpha-b
+              sign=1 if T>a else -1
+              psi=alpha+sign*np.maximum(beta,0)
+              R=np.minimum(S,M)+np.sin(v)+u*cos(alpha)+sign*(np.sin(psi)-sin(alpha))
+              Z=H+np.cos(v)-u*sin(alpha)+sign*(np.cos(psi)-cos(alpha))
+              th=np.where(beta>0,psi,v)
+              nr=np.sin(th);nz=np.cos(th)
+              if xaxis:return xyz(R,0,Z),xyz(nr,0,nz)
+              return xyz(0,-R,Z),xyz(0,-nr,nz)
+          def belt(k,X,Y):
+              h=sqrt(1-k*k);c=1/sqrt(1+k*k);S=.5*acos(-k*k);s=k*c
+              b=D/2-S/c
+              R0=D/2-h*h*c*S+h
+              z0=k-h*s*S
+              u=c*(X-D/2)-s*Y;v=s*(X-D/2)+c*Y
+              diag=np.array([1.,-1.,0.])/sqrt(2)
+              trans=np.array([c*h/sqrt(2),c*h/sqrt(2),-sqrt(2)*s])
+              axis=np.array([s,s,c*h])
+              pos=np.empty((len(X),3));nor=pos.copy()
+              a=u<-S;t=u>S;j=~(a|t)
+              pos[a]=xyz(X[a],-R0+k*Y[a],z0+h*Y[a]);nor[a]=[0,-h,k]
+              pos[t]=xyz(R0+k*Y[t],X[t]-D,-z0+h*Y[t]);nor[t]=[h,0,-k]
+              nor[j]=np.cos(u[j,None])*diag+np.sin(u[j,None])*trans
+              pos[j]=sqrt(2)*(D/2-c*S)*diag+v[j,None]*axis+nor[j]
+              return pos,nor
+          def flow(k,m0,power):
+              return arms(k,.02+(m0-.02)*(1-(abs(k)/Q)**2)**power)
+          def audit(A,B,phs):
+              pairs=set()
+              for (P,N),(Q0,M) in zip(A,B):
+                  sp=cKDTree(P).sparse_distance_matrix(cKDTree(Q0),2*r,output_type='coo_matrix')
+                  pairs.update(zip(sp.row.tolist(),sp.col.tolist()))
+              if not pairs:return None
+              i,j=np.asarray(sorted(pairs)).T
+              d=[];w1=[];w2=[]
+              for (P,N),(Q0,M) in zip(A,B):
+                  V=P[i]-Q0[j];dd=np.linalg.norm(V,axis=1)
+                  d.append(dd)
+                  w1.append(abs(np.einsum('ij,ij->i',V,N[i]))/np.maximum(dd,1e-10))
+                  w2.append(abs(np.einsum('ij,ij->i',V,M[j]))/np.maximum(dd,1e-10))
+              d=np.array(d);a=np.arcsin(np.minimum(w1,1));b=np.arcsin(np.minimum(w2,1))
+              keep=d.min(0)>.12
+              if not keep.any():return None
+              i=i[keep];j=j[keep]
+              d=d[:,keep];a=a[:,keep];b=b[:,keep]
+              phi=lambda v:v-np.sin(v)
+              U=2*r*np.arcsin(np.minimum(d.min(0)/(2*r),1))
+              req=d+r*(phi(a)+phi(b)-2*phi(np.maximum((a+b-U/r)/2,0)))
+              res=dict(count=len(i))
+              for n,sc in [('raw',U-d.max(0)),('angle',U-req.max(0))]:
+                  norm=sc/np.minimum(1,d.max(0))**3
+                  h=np.argmin(norm);t=np.argmax(req[:,h] if n=='angle' else d[:,h])
+                  res[n]=[sc[h],norm[h],int(i[h]),int(j[h]),float(phs[d[:,h].argmin()]),float(phs[t]),d[:,h].min(),d[:,h].max(),U[h],req[:,h].max(),int((sc<-1.e-8).sum())]
+              return res
+          def main():
+              S=np.linspace(0,L,245);ph=np.linspace(-Q,Q,29)
+              cut=[]
+              for m in [.02,.24,.36,.48,.60,.72,.84,.96,1.08,1.20,1.32,1.44]:
+                  for power in ([1] if m==.02 else [.5,1,2,4,8]):
+                      looks=[flow(k,m,power) for k in ph]
+                      if None in looks:continue
+                      A=[meridian(x,S,True) for x,y in looks];B=[meridian(y,S,False) for x,y in looks]
+                      cross=audit(A,B,ph)
+                      cut.append(dict(m=m,p=power,cross=cross))
+                      print("CROSS",m,power,*cross["angle"],flush=True)
+              short=sorted(cut,key=lambda a:-a['cross']['angle'][1])
+              print('ALL_TRIALS',len(cut),flush=True)
+              x,y=np.meshgrid(np.linspace(0,D,118),np.linspace(-w,w,49))
+              x=x.ravel();y=y.ravel()
+              hard=[belt(k,x,y) for k in ph]
+              for dic in short[:4]:
+                  m=dic['m'];p=dic['p'];seq=[flow(k,m,p) for k in ph]
+                  a=[meridian(u,S,True) for u,v in seq]; b=[meridian(v,S,False) for u,v in seq]
+                  # Same-plane upper to lower via J images, and the opposite upper ray.
+                  refl=lambda A,W:[(P*W,N*W) for P,N in A]
+                  lower=[(P[:,[1,0,2]]*[-1,1,-1],N[:,[1,0,2]]*[-1,1,-1]) for P,N in b]
+                  dic['opposite']=audit(a,refl(a,[-1,1,1]),ph)
+                  dic['lower']=audit(a,lower,ph)
+                  dic['belts']=audit(a,hard,ph)
+                  print('FULL_TRIAL',json.dumps(dic),flush=True)
+                  d0=dic['belts']['angle']
+                  print('WORST_LABELS',S[d0[2]],x[d0[3]],y[d0[3]])
+              doc=dict(trials=cut,X=x.tolist(),Y=y.tolist(),S=S.tolist(),k=ph.tolist())
+              json.dump(doc,open("cross_audit.json","w"),separators=(",",":"))
+          if __name__=="__main__":main()
+          SPHERE_CROSS
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          python -u cross_audit.py | tee cross_trace.txt
+          sha256sum cross_audit.py cross_trace.txt cross_audit.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-113
+          name: spatial-meridians-114
           path: |
-            ${{ runner.temp }}/bridge_certificate.py
-            ${{ runner.temp }}/bridge_bounds.txt
-            ${{ runner.temp }}/bridge_certificate.json
+            ${{ runner.temp }}/cross_audit.py
+            ${{ runner.temp }}/cross_trace.txt
+            ${{ runner.temp }}/cross_audit.json
