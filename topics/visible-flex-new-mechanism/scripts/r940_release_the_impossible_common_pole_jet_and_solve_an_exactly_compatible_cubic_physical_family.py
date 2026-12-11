@@ -1,4 +1,4 @@
-"""An analytic determinant-preserving polar Hessian throughout the entire physical time interval."""
+"""Four marked harmonic measures of a physical family with a free shared signed Gaussian jet."""
 import numpy as np
 from scipy import sparse as sp
 from pathlib import Path
@@ -191,6 +191,192 @@ def polar_audit(cfg,X,times):
     log("CARTESIAN_POLAR_JET",error=err,determinant_error=det,mixed_basis_factor=2,clocks=len(clocks))
     assert err<1.e-10 and det<1.e-10
 
+
+def polynomials(X,Y,degree):
+    # Real and imaginary Zernike tests on the disk. Include the constant.
+    from scipy.special import eval_jacobi
+    r=X**2+Y**2;z=X+1j*Y
+    V=[];Dx=[];Dy=[];keys=[]
+    for m in range(0,degree+1,2):
+        for j in range((degree-m)//2+1):
+            n=m+2*j
+            scale=np.sqrt((1+(m>0))*(1+n))
+            p=scale*eval_jacobi(j,0,m,2*r-1)
+            dp=scale*(j+m+1)*eval_jacobi(j-1,1,m+1,2*r-1) if j else 0*r
+            mon=z**m;der=m*z**(m-1) if m else 0*z
+            for part,f in enumerate([np.real,np.imag] if m else [np.real]):
+                V.append(p*f(mon))
+                Dx.append(p*f(der)+2*X*dp*f(mon))
+                Dy.append(p*f(1j*der)+2*Y*dp*f(mon))
+                keys.append((m,n,part))
+    return np.array(V).T,np.array(Dx).T,np.array(Dy).T,keys
+
+def tensor(A,B):
+    return sp.kron(A,B,format="csr")
+def mult(A,x):
+    return A.multiply(x[:,None]).tocsr()
+
+class FourMeasures:
+    def __init__(self,cfg,order,panels,angular,degree,phase,split=1):
+        from scipy.interpolate import BSpline
+        self.cfg=cfg;self.degree=degree
+        kn=np.union1d(cfg["knots"],cfg["radial"])
+        kn=np.r_[(kn[:-1,None]+np.outer(np.diff(kn),np.arange(split)/split)).ravel(),1.]
+        nodes=cfg["nodes"];assert nodes%(2*panels)==0
+        self.idx=np.arange(panels)*(nodes//(2*panels))+phase
+        assert self.idx[-1]<nodes//2
+        arg=self.idx*(8./nodes)
+        q,w=np.polynomial.legendre.leggauss(order)
+        y=self.y=(kn[:-1,None]+np.outer(np.diff(kn),.5*(1+q))).ravel()
+        self.W=np.repeat(np.outer(np.diff(kn),.5*w).ravel(),panels)*8/panels
+        B=BSpline(np.r_[[0.]*5,kn,[1.]*5],np.eye(len(kn)+4)[:,1:-1],5)
+        A,Ax,_=cap.sh.basis_at(arg,angular,-1.)
+        R=sp.csr_matrix(B(y))
+        self.H=tensor(R,A);self.Hx=tensor(R,Ax);self.Hy=tensor(sp.csr_matrix(B(y,1)),A)
+        self.H.eliminate_zeros();self.Hx.eliminate_zeros();self.Hy.eliminate_zeros()
+        theta=np.pi/4*arg
+        u=np.stack([np.cos(theta),np.sin(theta)],axis=1)
+        ux=np.pi/4*np.stack([-u[:,1],u[:,0]],axis=1)
+        self.g=np.kron((1-y)[:,None],u)
+        self.gx=np.kron((1-y)[:,None],ux)
+        self.gy=-np.tile(u,(len(y),1))
+    def observe(self,t,x,jac=False,info=False):
+        G=cap.Whole(self.cfg,t,self.y,self.idx,jac)
+        if jac:
+            residual,B=G.evaluate(x,True)
+            GP=B[:3*G.n]
+        Y,J,D=G.jets(x)
+        R=Y[1]/J[:,None];S=Y[2]/D[:,None]
+        a=(R*R).sum(axis=1);b=(R*S).sum(axis=1);c=(S*S).sum(axis=1)
+        det=a*c-b*b
+        if det.min()<.2:raise ValueError("four-measure immersion")
+        W=self.W*J*D;M=W/np.sqrt(det);area=W*np.sqrt(det)
+        A=mult(self.Hx,1/J);L=mult(self.Hy,1/D)
+        ux=self.gx/J[:,None];uy=self.gy/D[:,None]
+        T=mult(A,c*M)-mult(L,b*M)
+        V=mult(L,a*M)-mult(A,b*M)
+        K=(A.T@T+L.T@V).tocsc()
+        K=(K+K.T).tocsc()*.5
+        chol=sp.linalg.splu(K,permc_spec="MMD_AT_PLUS_A",diag_pivot_thresh=0.)
+        rhs=T.T@ux+V.T@uy
+        Z=chol.solve(-rhs)
+        U=self.g+self.H@Z;E=ux+A@Z;F=uy+L@Z
+        values,dx,dy,keys=polynomials(U[:,0],U[:,1],self.degree)
+        H=self.H;outputs=[];gradients=[]
+        null=np.zeros(len(U))
+        fx=M[:,None]*(c[:,None]*E-b[:,None]*F)
+        fy=M[:,None]*(a[:,None]*F-b[:,None]*E)
+        output_density=np.column_stack([area/12.,
+            (fx[:,0]*E[:,0]+fy[:,0]*F[:,0])/np.pi,
+            (fx[:,0]*E[:,1]+fy[:,0]*F[:,1])/np.pi,
+            (fx[:,1]*E[:,1]+fy[:,1]*F[:,1])/np.pi])
+        obs=output_density.T@values
+        if info:
+            ja=(E[:,0]*F[:,1]-E[:,1]*F[:,0])/np.sqrt(det)
+            return dict(time=float(t),values=obs,keys=keys,
+                area=float(area.sum()),min_jac=float(ja.min()),max_r=float(np.linalg.norm(U,axis=1).max()),
+                weak=float(np.max(abs(A.T@fx+L.T@fy))))
+        if not jac:return obs.ravel()
+        h=np.stack([c,-np.sqrt(2)*b,a])/(2*det)
+        def bilinear(i,P,Q):
+            e=E[:,i,None];f=F[:,i,None]
+            cost=fx[:,i,None]*P+fy[:,i,None]*Q
+            v=np.stack([f*Q,-(e*Q+f*P)/np.sqrt(2),e*P])*M[None,:,None]
+            return v-h[:,:,None]*cost[None,:,:]
+        # Direct area and conductivity derivatives. Then solve two adjoints
+        # per observable, including all derivative terms of the energy tests.
+        for l,pair in enumerate([None,(0,0),(0,1),(1,1)]):
+            w=output_density[:,l,None]
+            if pair is None:
+                grad=h[:,:,None]*(w*values)[None,:,:]
+            else:
+                i,j=pair
+                grad=bilinear(i,E[:,j,None],F[:,j,None])*values[None,:,:]/np.pi
+            for index,dq in enumerate([dx,dy]):
+                load=H.T@(w*dq)
+                if pair is not None:
+                    for k,z in [pair,pair[::-1]]:
+                        if index==k:
+                            load+=(A.T@(fx[:,z,None]*values)+L.T@(fy[:,z,None]*values))/np.pi
+                lam=chol.solve(load)
+                grad-=bilinear(index,A@lam,L@lam)
+            gradients.append((GP.T@grad.reshape((3*len(U),-1))).T)
+        return obs.ravel(),np.vstack(gradients)
+
+def clock_measures(x,k,t):
+    X=x[k:].reshape(4,-1)
+    U=CubicSpline(np.linspace(0,1,4),X,axis=0)(t)
+    U[...,-1]=x[0]
+    return U
+
+def compare_measures(cfg,x,k,tag,clocks,refine=False):
+    method=cfg["repeat_measure"] if refine else cfg["first_measure"]
+    form=FourMeasures(cfg,**method)
+    table=[form.observe(t,u,info=True) for t,u in zip(clocks,clock_measures(x,k,clocks))]
+    keys=table[0]["keys"]
+    obs=np.stack([r["values"] for r in table])
+    h=abs(obs-obs[0:1])
+    wh=[np.unravel_index(np.argmax(z),z.shape) for z in h.transpose(1,0,2)]
+    log("MEASURE_CHECK",sample=tag,method=method,times=list(map(float,clocks)),
+        peak=[float(np.max(z)) for z in h.transpose(1,0,2)],
+        at=[[float(clocks[i]),keys[j]] for i,j in wh],
+        min_jac=min(r["min_jac"] for r in table),max_r=max(r["max_r"] for r in table),
+        area=[r["area"] for r in table],weak=max(r["weak"] for r in table),
+        constant=obs[:,1:,0].tolist())
+    return obs
+
+def attach_measures(o,cfg,start):
+    form=FourMeasures(cfg,**cfg["measure"])
+    original=o.evaluate
+    t=np.array(cfg["measure_clocks"])
+    R=CubicSpline(np.linspace(0,1,4),np.eye(4),axis=0)(t)
+    def evaluate(x,jac=False):
+        out=original(x,jac)
+        cost,worst=out[:2]
+        rows=[];pull=[]
+        for v,b,u in zip(t,R,clock_measures(x,o.k,t)):
+            val=form.observe(v,u,jac)
+            if jac:
+                val,m=val
+                full=np.zeros((len(val),len(x)))
+                full[:,0]=m[:,-1]
+                for i,r in enumerate(b):
+                    l=o.k+i*o.d
+                    full[:,l:l+o.d-1]=r*m[:,:-1]
+                pull.append(full)
+            rows.append(val)
+        scale=np.repeat(cfg["measure_price"],len(val)//4)
+        if cfg["move_first"]:
+            residual=(np.stack(rows)-np.mean(rows,axis=0))*scale
+        else:
+            residual=(np.stack(rows)-rows[0])*scale
+        cost+=float(np.sum(residual**2))
+        if not jac:return cost,worst
+        G,H=out[2:]
+        arr=np.stack(pull)
+        J=(arr-(np.mean(arr,axis=0) if cfg["move_first"] else arr[0]))*scale[None,:,None]
+        J=J.reshape(-1,len(x))
+        # Avoid dense normal products on the common tensor columns, which
+        # the physical-disk observables do not use.
+        active=np.r_[0,np.arange(o.k,len(x))]
+        J=J[:,active]
+        G[active]+=J.T@residual.ravel()
+        H[np.ix_(active,active)]+=J.T@J
+        return cost,worst,G,H
+    if start is not None:
+        z=clock_measures(start,o.k,.5)
+        d=np.random.default_rng(197).normal(size=len(z))
+        d/=np.linalg.norm(d)
+        q,m=form.observe(.5,z,True)
+        pred=(m@d).reshape(4,-1)
+        errors=[]
+        for eps in [1.e-5,1.e-6,1.e-7]:
+            fd=((form.observe(.5,z+eps*d)-form.observe(.5,z-eps*d))/(2*eps)).reshape(4,-1)
+            errors.append((np.linalg.norm(fd-pred,axis=1)/np.maximum(np.linalg.norm(pred,axis=1),1.e-8)).tolist())
+        log("MEASURES_PULLBACK",errors=errors)
+        if np.min(np.max(errors,axis=1))>.0001:raise ValueError("physical four-measure adjoint")
+    o.evaluate=evaluate
+
 def main():
     global K,KBASE,ORIENT
     source=textwrap.dedent(inspect.getsource(cap.sh.cap.Grid.evaluate))
@@ -244,10 +430,16 @@ def main():
                 tests.append([eps,float(fd),float(abs(fd-2*g[0])/max(abs(2*g[0]),1.))])
             log("DETERMINANT_COLUMN",derivative=float(2*g[0]),tests=tests)
             assert min(r[2] for r in tests)<.0002
+        if j==0:
+            v=compare_measures(cfg,x,o.k,"input",np.arange(5)/4)
+            w=compare_measures(cfg,x,o.k,"input-refined",np.array([0.,.5,1.]),True)
+            log("MEASURE_REFINEMENT",group="input",error=np.max(abs(v[::2]-w),axis=(0,2)).tolist())
+        attach_measures(o,cfg,x if j==0 else None)
         o.checkpoint=checkpoint
         checkpoint(x,0,float(o.evaluate(x)[0]),cfg["mu"])
         x=cap.solve(o,x)
         K=float(x[0]);X=x[o.k:].reshape(4,-1).copy();X[:,-1]=K;M=x[1:o.k];times=o.times
+        size=o.k
         del o
         polar_audit(cfg,X,times)
         p=out/f"compatible-pole-{j}.npz"
@@ -260,6 +452,9 @@ def main():
         row=dict(stage=j,sha=hashlib.sha256(p.read_bytes()).hexdigest(),checks=V,det=det,K=float(K))
         rows.append(row);log("COMPATIBLE_POLE",**row)
         (out/"compatible.json").write_text(json.dumps(rows))
+        v=compare_measures(cfg,x,size,f"output-{j}",np.arange(9)/8)
+        w=compare_measures(cfg,x,size,f"output-{j}-refined",np.array([0.,.5,1.]),True)
+        log("MEASURE_REFINEMENT",group=f"output-{j}",error=np.max(abs(v[::4]-w),axis=(0,2)).tolist())
         for key in ["spec","focus"]:
             for _,y,p in sorted([q[key] for q in V],reverse=True)[:4]:
                 cfg["ys"].append(y);cfg["xs"].append(p)
