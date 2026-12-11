@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：491ba1d9bf3489af6f5b1ea3e5be5fdb89b87a8c
+最近读过的提交：a791a0eaf512ce67e7dbe4337de1be9fa039dc6a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1882：Independent pullbacks of every contraction and two lower bounds for its denominator
-
-同一固定乘子在全部深度和任意多个互素拉回下给代数独立的原逆差分。单个逆差分的加权分母除以截断对数，上极限至少二分之一，下极限至少四分之一，固定坏位均可删去。[完整证明](results/R1882-independent-pullbacks-of-every-contraction-and-two-lower-bounds-for-its-denominator.md)。
 
 ### R1883：The primitive character determinant of the marked inverse at both study places and every fixed external place
 
@@ -43,3 +39,7 @@
 ### R1887：A signed rational determinant on each tame order and the exact transfer on the original trivial order
 
 保留原90标记和中心功能方程的全部相位，逐个驯角色阶将最高层特征行列式校准为有号有理整数。三阶逆的三个 q 因子完整落在指定平凡驯角，且两研究素位在该角的 Mellin 首次数相等。[完整证明](results/R1887-a-signed-rational-determinant-on-each-tame-order-and-the-exact-transfer-on-the-original-trivial-order.md)。
+
+### R1888：The fixed unit obstruction at one short reflection prime and simultaneous ray characters at several such primes
+
+单个短反射素位覆盖模数 m 的必要条件是固定非挠单位的剩余阶整除 (q+1)/m，并有显式固定范数界。多个不同反射素位则精确由四条反实 S 单位行控制，两个 Robert 杯积经交叉相乘可保持各处实际相同的局部值。[完整证明](results/R1888-the-fixed-unit-obstruction-at-one-short-reflection-prime-and-simultaneous-ray-characters-at-several-such-primes.md)。

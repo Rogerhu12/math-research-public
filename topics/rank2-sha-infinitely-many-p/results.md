@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1888（The fixed unit obstruction at one short reflection prime and simultaneous ray characters at several such primes）**。单个短反射素位覆盖模数 m 的必要条件是固定非挠单位的剩余阶整除 (q+1)/m，并有显式固定范数界。多个不同反射素位则精确由四条反实 S 单位行控制，两个 Robert 杯积经交叉相乘可保持各处实际相同的局部值。[完整证明](results/R1888-the-fixed-unit-obstruction-at-one-short-reflection-prime-and-simultaneous-ray-characters-at-several-such-primes.md)。
+
 - **R1887（A signed rational determinant on each tame order and the exact transfer on the original trivial order）**。保留原90标记和中心功能方程的全部相位，逐个驯角色阶将最高层特征行列式校准为有号有理整数。三阶逆的三个 q 因子完整落在指定平凡驯角，且两研究素位在该角的 Mellin 首次数相等。[完整证明](results/R1887-a-signed-rational-determinant-on-each-tame-order-and-the-exact-transfer-on-the-original-trivial-order.md)。
 
 - **R1886（One actual residual direction after the complete sum over lattice classes）**。取 a=28N·s²，先依 p 固定 s 再取 r。子格带标记的同构和质量逐项核对后每格只剩一个圆。所有格合并仅记录原向量的一条模 r 方向，在 u≪√r 内有 ≫r² 列各含仅一对符号的非零项，秩 ≫r^(1/2−ε)。[完整证明](results/R1886-one-actual-residual-direction-after-the-complete-sum-over-lattice-classes.md)。
