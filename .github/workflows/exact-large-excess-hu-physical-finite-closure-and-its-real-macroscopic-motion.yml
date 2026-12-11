@@ -1,0 +1,44 @@
+name: Continue an actual finite upper disk and evaluate its marked motion on the entire Hu sphere
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-large-excess-hu-physical-finite-closure-and-its-real-macroscopic-motion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite_world:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 75
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: '${{ github.sha }}'
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install numerical dependencies
+        run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3
+      - name: Correct the complete phase orbit using the actual moving positions and intrinsic angular means
+        run: |
+          mkdir -p responses
+          python -m py_compile topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py
+          python topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py responses topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: large-excess-hu-finite-physical-worlds-and-independent-closed-sphere-prices-${{ github.run_id }}
+          path: responses
+          if-no-files-found: warn
+          retention-days: 30
