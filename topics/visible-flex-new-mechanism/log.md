@@ -398,3 +398,5 @@
 - [三积分球各时按真实有号焦与支撑改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-section-changes-at-its-own-signed-focal-and-support-contacts)。192步后33时两签过、谱[.17378,5.62483]，凸焦预算.77948仍少.01947。
 
 - 2026-12-11 10:36:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四根扩频实钟](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 三训练时过.043，间时升.17724，后续根冷起失效，接实物根同伦。[五频腰直接坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 十七时实谱.051665、焦1.01791、截面嵌套2.589。增径速并逐纬消元。[局部样条整盘形变](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 三轮八迹最低重估.993664，再改形至.995870，跨时Stokes估.00304236。接面积矩及伴随。 调和矩首次输出键冲突，已改键续算。
+
+- 2026-12-11 10:42:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单点二喷极小应力](results/R940-a-strict-pointwise-second-jet-suffices-for-the-stress-test-even-with-dense-active-curvature-constraints.md) 图Hessian受界的C¹,¹极小，即使周围稠密触界，在梯度可微且二喷严格的单点仍有S半正定。圆环上这些点稠密即得零缺陷，正缺陷迫某开集几乎处处触界。另缺排触界、正则提升及真管。 起伏实纬圈同权消元谱.069299，九频定负极喷续.031753。改物继续。
