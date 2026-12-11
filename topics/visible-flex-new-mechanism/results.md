@@ -437,3 +437,5 @@
 
 - [全空间三次改形](results/R940-a-trivariate-world-spline-lowers-the-held-full-tensor-peaks-of-the-registered-quartic-torus.md)在两张各自冻结的靶上把上侧峰降至1.91122966/1.88879578；下侧略升，双签、去标及整管显式下界已付。
 - [第五球局部关联极小盘的三个真实物步](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一关联盘在第五球上的三个真实位置更新)将同一独网的两帽普通足比降到1.05193811，完整谱差仍为.61668172。[双坡Hu的中心球与所有外法中心](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-centered-interior-ball-and-its-outward-rolling-centers)给出单张近中心对称球面的厚度条件与低帽离轴下界；[624624个实际位置试算](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#separating-the-material-witness-from-the-low-latitude)保留19个过固定边圈内路的位移，所试法向均未同时过门。
+
+- [等面积世界场的三阶面积窗与完整二侧谱](<results/R940-a-tangential-determinant-and-normal-slope-enclose-the-area-of-the-entire-equiareal-torus-line-search-to-third-order.md>)以切向行列式及法行平方的三个积分包住整段真实面积，再以单站Schur锥同时约束两个材方向。
