@@ -129,3 +129,5 @@
 - [R1984](results/R1984-the-physical-angular-differential-and-two-exact-shoulder-metric-residuals.md) Two physical scalar residuals have exactly the shoulder isometry zero set. Independent 17/25-phase evaluations of the previous full-vector fits reach .75640/.50278 relative Gram error.
 
 - [R1988](results/R1988-an-endpoint-regular-codazzi-test-for-the-affine-balanced-shoulder-direction.md) A linear scalar ray equation and its angular derivative give the whole remaining Codazzi defect on the curvature-compatible affine direction, regular through both phase endpoints.
+
+- [R2181](results/R2181-whole-time-bounds-for-material-spline-positions-and-tangent-rows.md) The full middle and fine R2161 motions are embedded and ordinarily star-shaped throughout all time. Both displacement thresholds persist. The coarse motion is also certified at half step.

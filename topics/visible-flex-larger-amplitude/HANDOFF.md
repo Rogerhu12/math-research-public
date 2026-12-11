@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 242a9287b1e2e0e99073bcd3efd4616253ec71a2
+Latest README comparison: 51768479a189e8f85277743b6a1fec68a8f7f08d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/010a1ef5e738c66ab426d7301e5febbfd595e513/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -27,3 +27,5 @@ Latest README comparison: 242a9287b1e2e0e99073bcd3efd4616253ec71a2
 [R1984](results/R1984-the-physical-angular-differential-and-two-exact-shoulder-metric-residuals.md) Two physical scalar residuals have exactly the shoulder isometry zero set. Independent 17/25-phase evaluations of the previous full-vector fits reach .75640/.50278 relative Gram error.
 
 [R1988](results/R1988-an-endpoint-regular-codazzi-test-for-the-affine-balanced-shoulder-direction.md) A linear scalar ray equation and its angular derivative give the whole remaining Codazzi defect on the curvature-compatible affine direction, regular through both phase endpoints.
+
+[R2181](results/R2181-whole-time-bounds-for-material-spline-positions-and-tangent-rows.md) The full middle and fine R2161 motions are embedded and ordinarily star-shaped throughout all time. Both displacement thresholds persist. The coarse motion is also certified at half step.
