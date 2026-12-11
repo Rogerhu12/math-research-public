@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-ramified-cm-torsion-gives-exact-parity-and-the-1728-square-is-forced**（已证明）：[完整证明](results/R2119-ramified-cm-torsion-gives-exact-parity-and-the-1728-square-is-forced.md)。对导子含 p 的 CM 类多项式，所有好素处 χ_F≠χ_K 的因子必须有偶赋值，类根碰撞不影响此结论。若 p 在 F 分裂，p 处类多项式值为单位。另证明 H_{Dp²}(1728) 总为整数平方，解释在 K 分歧处用 Elkies 负值思路为何不能直接产生矛盾。
+
+两个虚二次字符之积为偶字符，无穷处没有负号障碍；在 J=1728 附近又有强制平方。仍须找到有限坏处的新信息。
+
 **R2119-a-low-degree-unit-equation-hierarchy-with-negligible-field-discriminant**（已证明）：[完整证明](results/R2119-a-low-degree-unit-equation-hierarchy-with-negligible-field-discriminant.md)。任意无界反例列在次数 1、2、3、4、6 的实际小分点域上分别强迫单位方程根基/高度≤5/6、2/3、1/2、1/3、o(1)，各域的归一判别式对数亦为 o(高度)。完整推导两个 X₀ 参数及统一误差，不假设域固定。
 
 次数至多六且判别式对数可忽略的单位方程仍无所需无条件高度上界。密度上界不能排除孤立原点。

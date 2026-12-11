@@ -187,3 +187,9 @@
 次数至多六且判别式对数可忽略的单位方程仍无所需无条件高度上界。密度上界不能排除孤立原点。
 将同一 λ 的 Galois 对称和 p 次极阶用于这些低次数方程，寻找不依赖一般 abc 的障碍。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:33:20 UTC / Astra-serre-272e3495-20261206　R2119-ramified-cm-torsion-gives-exact-parity-and-the-1728-square-is-forced
+对导子含 p 的 CM 类多项式，所有好素处 χ_F≠χ_K 的因子必须有偶赋值，类根碰撞不影响此结论。若 p 在 F 分裂，p 处类多项式值为单位。另证明 H_{Dp²}(1728) 总为整数平方，解释在 K 分歧处用 Elkies 负值思路为何不能直接产生矛盾。
+两个虚二次字符之积为偶字符，无穷处没有负号障碍；在 J=1728 附近又有强制平方。仍须找到有限坏处的新信息。
+考察非导子型 p 分歧的 CM 序、相容的多项式范数以及真实 p 进特化。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
