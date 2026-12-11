@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-auxiliary-logarithmic-moments-and-uniform-detection-in-both-elliptic-residue-discs**](results/R2119-auxiliary-logarithmic-moments-and-uniform-detection-in-both-elliptic-residue-discs.md) 已证明。任意 r≠0,±1 模 p 的辅助层，同源单位对数微分的二次和与三次和精确给出 E4、E6。非椭圆剩余 j 圆盘中全体比为局部 p 次幂至多允许一个模 p² 的提升。在 0、1728 两特殊圆盘中，任何分裂且非 Wieferich 的 r 都必检测到非零实际比，无高度或 r 大小限制。
+
+非椭圆剩余圆盘指 j 不等于 0、1728 的圆盘，也包括一般超奇点。仍要排除不同辅助层可以共享的唯一局部提升。特例的非零单位类只有另有满像时才自动给标准分量。 继续把特殊圆盘的检测与辅助满像筛联立，并在一般超奇圆盘比较多个局部提升。
+
 [**R2119-almost-linear-pole-dispersion-from-an-undetected-full-auxiliary-level**](results/R2119-almost-linear-pole-dispersion-from-an-undetected-full-auxiliary-level.md) 已证明。若满像辅助层 r 的全部实际比为 p 次幂，除 O(r³H/p) 的极点质量外 q≡1 模 pr，且 q 在射影 r 分点域全分裂。每个极点单独至多 O(r⁵(pr)^{1/(r−1)}H/p)。若所有固定辅助层最终均未检测，双零分支必须有至少 p^{1−o(1)} 个不同真极点。
 
 仍然允许每个深极点分担一小部分高度。须在实际分裂域控制总质量，或在许多辅助层上证明检测及其提升不相容。 继续从 p 处的标记同源一阶展开和混合层的剩余表示检验同一批原点。
