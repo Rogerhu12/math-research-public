@@ -1,0 +1,201 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-491]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-491
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-whole-sphere-codazzi-moments.yml","","8bc6cdd27660f13de397aa8ee109bfc47f5500b0","Test the global Codazzi divergence and weak Gauss moments on five physical positions"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","902d511a0282b7c5e260fec1e5a95a0b437cf2dd","de1fd891dd53d00460ed511355157e2f4c322384","Solve both spectral inequalities on the fixed original sphere by alternating projections"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2143,"message":"Transfer weak scalar Gauss moment cancellation to actual fixed-metric convergence","entry":"[R2143](results/R2143-weak-gauss-moments-for-global-positions-and-curvature.md) Uniform boundedness of the prescribed principal curvatures and uniform weak cancellation of the signed Gauss defect suffice for global maps with vanishing Gram error. Spatial smoothing controls their curvature.","log":"Control the whole metric error by the coexact potential of a signed Gauss residual, and recover a curvature upper bound by centered spatial averages.","files":[{"path":"results/R2143-weak-gauss-moments-for-global-positions-and-curvature.md","body":"# R2143. Weak scalar Gauss moments on the fixed sphere suffice for actual metric convergence with a curvature budget\n\n**Proved global reduction.** On the fixed R2118 initial sphere, a bounded sequence of prescribed principal curvatures and uniform-in-time weak cancellation of one signed curvature residual suffice to reconstruct actual global maps with uniformly converging Gram matrices. A subsequent spatial smoothing can retain the same order of metric error and the prescribed principal-curvature upper bound up to a vanishing error. This allows a candidate sequence to use weak curvature moments while keeping the same material domain, metric and full time interval. For the topic thresholds one must still exhibit a nonstationary scalar branch with those moments, support, and macroscopic displacements. [R2139](R2139-reconstructing-whole-sphere-maps-from-one-nonzero-gauss-residual.md)\n\n## Removing the nonconstant scalar curvature from the connection\n\nUse the notation, outward initial orientation and second-form sign of R2139. Fix $mh\\le g\\le Mh$, where $h$ is round of radius one and $g=P_0^*e$. For an invariant $W^{1,p}$ scalar $H$, $p>2$, let $B=B(H)$ be its global Codazzi tensor, $S=g^{-1}B$, $\\kappa=\\||S|_{\\mathrm{op},g}\\|_\\infty$ and\n$$\n \\omega=(K-\\det S)\\,dA_g,\\qquad f=\\omega/dA_h,\\qquad\n \\mu=(4\\pi)^{-1}\\int_{S^2}\\omega .\n$$\nChoose the round coexact one-form $a$ with $da=\\omega-\\mu\\,dA_h$. Equivalently rotate the gradient of the mean-zero Green potential of $f-\\mu$, with its sign chosen to give the stated exterior derivative. Set $u=\\|a\\|_{h,\\infty}$.\n\nLet $J$ rotate the tangent plane by $+\\pi/2$ in its $g$ orientation and set $J\\nu=0$ on the unit normal of $E=TM\\oplus\\mathbb R$. With curvature convention $R(X,Y)=[\\nabla_X,\\nabla_Y]-\\nabla_{[X,Y]}$, the tangential curvature of the connection $\\nabla^B$ in R2139 is $-\\omega J$. For example $R^g(e_1,e_2)e_1=-Ke_2$ in a positive orthonormal basis; the two shape terms add $(\\det S)e_2$. Replace this metric connection by\n$$\n \\widetilde\\nabla=\\nabla^B+aJ .\n$$\nThe quadratic term in $a$ vanishes. At a positive $h$-orthonormal pair $X,Y$ the new curvature equals\n$$\n -\\mu J+a(Y)\\nabla^B_XJ-a(X)\\nabla^B_YJ .\n$$\nHere $(\\nabla^B_XJ)(V,s)=(sJSX,-\\langle JSX,V\\rangle_g)$, so its operator norm is $|SX|_g$. The vector $a(Y)X-a(X)Y$ has $h$-norm at most $u$. Thus the new curvature on such a pair is bounded by $b=|\\mu|+\\sqrt M\\,\\kappa u$. The new torsion $d^{\\widetilde\\nabla}\\theta$ has norm at most $\\sqrt M\\,u$ on the same pair. These estimates require no derivatives of $S$ beyond weak Codazzi.\n\nRepeat the polar gauges, equatorial alignment and latitude blend of R2139 with $\\widetilde\\nabla$. Put\n$$\n k=\\sqrt3\\,b,\\qquad q=(7\\pi/3)k,\\qquad\n s=q+\\pi\\sqrt{M/m}\\,(k+2q+u/2).\n$$\nThe cap gauges have covariant derivative at most $k$. The blend $U$ differs from an available cap isometry $U_i$ by at most $q$, has operator norm at most one by convexity, and $\\|D_{\\widetilde\\nabla}U\\|_h\\le k+2q$. For $\\alpha=U\\theta$ the torsion adds at most $\\sqrt M\\,u$ to the bound $2\\sqrt M(k+2q)$ for $\\|\\star_h d\\alpha\\|_\\infty$. The round Hodge projection $dF$ onto exact forms and the integral $\\pi/2$ of the Green gradient yield\n$$\n |dF(v)-U_i\\theta(v)|\\le s|v|_g,\\qquad\n (1-s)^2g\\le F^*e\\le(1+s)^2g\\quad(s<1).\n$$\nAt the realized initial $H_0$ the residual, $a$ and $\\mu$ vanish; the same base identification and translation as in R2139 recover $P_0$. For each fixed continuous $W^{1,p}$ scalar movie the map is continuous in spatial $C^2$. The finite regularity follows from the elliptic and radial-gauge arguments of R2139 and the round Poisson equation for $a$. The displayed bound is uniform without a common $W^{1,p}$ norm across levels.\n\n## A finite moment bound with an explicit remainder\n\nFor $x,y$ on the embedded auxiliary unit sphere put $c=x\\cdot y$. Up to sign the tangent gradient kernel of the round Green function is $(y-cx)/(4\\pi(1-c))$. Its rotation does not change its norm. The integral of this vector kernel against a constant is zero by rotation symmetry. Define the finite tangent polynomial\n$$\n P_N(x)=\\frac1{8\\pi}\\sum_{j=0}^{N-1}\\int_{S^2}\n             (y-(x\\cdot y)x)\\left(\\frac{1+x\\cdot y}{2}\\right)^j\\,\\omega(dy)\n$$\nusing the signed measure $\\omega=f\\,dA_h$. Only the three-coordinate moments of $\\omega$ through total degree $N$ occur. The error kernel at distance $r$ has norm $(4\\pi)^{-1}\\cot(r/2)\\cos^{2N}(r/2)$. Its exact $L^1$ norm on the round sphere is\n$$\n I_N=2\\int_0^{\\pi/2}\\cos^{2N+2}v\\,dv\n =\\pi\\binom{2N+2}{N+1}4^{-(N+1)}\n \\le\\sqrt{\\pi/(N+1)} .\n$$\nThe inequality follows from $\\cos v\\le e^{-v^2/2}$ on this interval. Hence\n$$\n u\\le\\sup_x |P_N(x)|+I_N\\|f\\|_\\infty .\n$$\nIn particular, $\\kappa\\le\\kappa_*$ on a fixed $g$ implies $\\|f\\|_\\infty\\le M(\\|K\\|_\\infty+\\kappa_*^2)$. If the signed moment of every fixed monomial tends to zero uniformly in time, $\\mu$ tends to zero by the constant moment. For fixed $N$ the polynomial $P_N$ tends to zero uniformly in both variables $x,t$. First choosing $N$ large, then the refinement level large, gives $u\\to0$ and $s\\to0$ throughout the interval. This uses the fixed material coordinates and one fixed initial comparison. The explicit tail can be very coarse near a solver tolerance; a separately enclosed coexact potential can be used directly in the same estimate.\n\n## Bounding actual normal curvature without a common Hölder modulus of the prescribed forms\n\nConsider a sequence as above with uniform $\\kappa\\le\\kappa_*$ and let $s_n$ be the full-time bound. All constants below depend only on fixed choices and $\\kappa_*$. For $s_n>0$ tending to zero use spatial smoothing radius $r_n=\\sqrt{s_n}$ in a fixed finite smooth atlas, independently of $t$. In local fixed source frames the matrices of $\\widetilde\\nabla$ are bounded: the metric and its first derivatives are fixed, $S$ is bounded, and $u=O(s_n)$. The blend $U$ is uniformly Lipschitz, since its covariant derivative is small. Thus $\\alpha=U\\theta$ is uniformly Lipschitz and\n$$\n \\|dF-\\alpha\\|_\\infty=O(s_n),\\qquad\n (\\nabla^g_X\\alpha)(Y)= B(X,Y)\\,U\\nu+O(s_n)|X|_h|Y|_h .\n$$\nIndeed the two error terms in the latter formula are $(D_{\\widetilde\\nabla}U)(X)\\theta(Y)$ and $U a(X)J\\theta(Y)$. The derivative $\\nabla^g$ here differentiates an ordinary Euclidean target and subtracts the fixed source Levi-Civita connection, exactly as in R2139.\n\nFor a global position $V$, define $S_r V$ by taking its componentwise coordinate convolutions with a centered nonnegative smooth mollifier of radius $r$ and summing them with a fixed smooth nonnegative partition of unity evaluated at the output point. Use compactly contained supports and slightly larger coordinate charts. Define\n$$\n \\widehat F=P_0+S_r(F-P_0) .\n$$\nThis keeps the exact initial map at every level, and continuity in spatial $C^2$ at all times. The following estimates explain both the centering and the radius choice.\n\nAt $x$ and a fixed unit tangent vector, the derivative of $S_rF$ is an average of the corresponding coordinate-constant directional derivatives of $F$ at nearby points, apart from cutoff derivative terms. In each chart $dF$ differs by $O(s_n)$ from the uniformly Lipschitz form $\\alpha$, hence its modulus over this neighborhood is at most $C(r+s_n)$. Centering cancels the first Taylor term in the convolution of $F$ itself, so the contribution from derivatives of cutoff functions is $O(r^2+r s_n)$, using $\\sum d\\chi_j=0$. Every averaged derivative has squared length equal to its corresponding $g$-squared length up to $O(s_n)$. The $g$-squared lengths average to $|v|_g^2+O(r^2)$ by the fixed $C^{1,1}$ metric and the centered mollifier, chart by chart. All the vectors being averaged are within $O(r+s_n)$ of $dF_x(v)$, including across charts on an overlap. The identity that the squared length of an average is the average squared length minus the variance therefore gives Gram error $O(s_n+r^2)$. The fixed $C^{2,1}$ initial correction $P_0-S_rP_0$ has $C^1$ norm $O(r^2)$ by centering. Thus the same Gram estimate holds for $\\widehat F$.\n\nFor second derivatives, differentiate the convolution of the first derivative by parts. Replacing $dF$ with $\\alpha$ costs $O(s_n/r)$ because the derivative of the scaled smooth kernel has $L^1$ norm $O(1/r)$. In the ensuing averages of $\\partial\\alpha$ subtract $\\Gamma(g)(x)d\\widehat F$; transporting the coordinate Christoffel matrices from $y$ to $x$ costs $O(r+s_n)$ since they are fixed Lipschitz functions. Derivatives of the chart cutoffs cost $O(r+s_n)$ by the first-derivative oscillation and the partition identities. The fixed initial correction has $C^2$ norm $O(r)$. It follows, for any $g_x$-unit $v$, that $(\\nabla^g d\\widehat F)(v,v)$ differs by $O(r+s_n/r+s_n)$ from a convex average of\n$$\n           B_y(v_j,v_j)\\,U_y\\nu ,\n$$\nwhere $v_j$ is extended with constant coordinate components in each chart. Its squared $g_y$-norm is at most $1+O(r)$. Each of these vectors has Euclidean norm at most $\\kappa_*(1+O(r))$ since $\\|U\\|\\le1$. Contraction with the actual unit normal and division by the actual squared tangent length give\n$$\n \\|\\widehat F^*e-g\\|_{g,\\mathrm{op}}=O(s_n),\\qquad\n  \\max_i|\\kappa_i(\\widehat F)|\\le\\kappa_*+O(\\sqrt{s_n}).\n$$\nHere the first norm denotes the norm of the indicated tensor difference relative to $g$. The estimates do not identify rapidly oscillating prescribed tensors pointwise with the realized tensors. If $s_n=0$ the original flat development already realizes $B$ exactly, and no smoothing is required. Position change in smoothing tends uniformly to zero and the new normals differ uniformly from the native positively oriented $U_i\\nu$ by $O(\\sqrt{s_n})$ by the differential estimate.\n\n## Remaining physical conditions\n\nIf $\\rho>.1D_0$, $\\kappa_*<1/\\rho$, the native positive cap normals and the original reconstructed $F$ satisfy the strict weighted-support margin of R2139 for one fixed positive definite $W$, and there are uniform strict margins in the two macroscopic displacement tests, all these properties persist on the smoothed maps for sufficiently large levels. The weighted-flow argument of R2034 then gives all-time embedding and reach $\\ge\\rho$. These are conditions on an actual scalar branch and its reconstructed positions. The constant branch also has vanishing moments but has no displacement. This result supplies a weaker sufficient equation and a geometric error transfer; it supplies no numerical trajectory satisfying these remaining obligations. [R2034](R2034-a-convex-full-jet-test-for-the-moving-normal-tube.md)\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
