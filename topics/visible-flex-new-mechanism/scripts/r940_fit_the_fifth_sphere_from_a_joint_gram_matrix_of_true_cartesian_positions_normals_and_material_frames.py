@@ -192,6 +192,11 @@ def run(actual,grid,cylinder,r,output,archive,times,contact,basis,interpolate):
     directory=Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary'
     hull_files=list(directory.rglob('shared-hull-chords-on-the-initial-and-all-moving-fifth-sphere-caps.npz'))
     if len(hull_files)>1:raise ValueError('multiple preceding shared-initial physical families')
+    joint_fields=list(directory.rglob('whole-time-all-spatial-coefficients-moving-fifth-sphere-fields.npz'))
+    if len(joint_fields)>1:raise ValueError('multiple physical all-time fields')
+    if joint_fields:
+        if len(hull_files)!=1:raise ValueError('missing initial-field predecessor')
+        return advance_initial_ellipsoid(actual,grid,cylinder,r,output,hull_files[0],joint_fields[0],times,contact,basis)
     if hull_files:return continue_full_spacetime(actual,grid,cylinder,r,output,hull_files[0],times,contact,basis)
     rank_files=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('joint-lifted-position-and-normal-physical-fifth-sphere-fields.npz'))
     if len(rank_files)>1:raise ValueError('more than one preceding whole rank fit')
@@ -671,3 +676,163 @@ def continue_full_spacetime(initial_world,grid,cylinder,r,output,hfile,times,con
         if detail:ind.append(dict(gain=g,peak=m.tolist(),times=tt.tolist(),rows=np.asarray(h).tolist(),feet=foot))
         save('independent')
     print('INDEPENDENT ALL MATERIAL COEFFICIENTS ON ALL TEMPORAL EDGES',[(x['gain'],x['peak']) for x in ind],flush=True)
+
+def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,times,contact,basis):
+    """Release one full initial cap through a true inner ellipsoid and extinguish its field before the terminal time."""
+    from scipy.linalg import eigh
+    from scipy.spatial.transform import Rotation
+    out=Path(output);h=np.load(hpath);g=np.load(gpath)
+    for arch in (h,g):
+        if not np.array_equal(arch['times'],times) or not np.array_equal(arch['knots'],basis.knots):raise ValueError('actual physical bases differ')
+    data=json.loads((gpath.parent/'whole-time-all-spatial-coefficients-and-both-signed-feet-of-the-fifth-sphere.json').read_text())
+    oldh=json.loads((hpath.parent/'one-hull-preserving-initial-fifth-sphere-and-its-rotated-common-material-loads.json').read_text())
+    def merit(v):return v[0]+1.6*max(v[1]-1.,0.)+1.4*max(v[2]-1.,0.)+3*max(v[3],0.)
+    best=min(data['independent'],key=lambda v:merit(v['peak']))
+    hold=int(g['selected_initial_field']);hid=np.where(h['orientation']==hold)[0]
+    c_old=h['controls'][hid[0]] if hold>=0 else np.zeros(4*len(h['centers']))
+    mats_old=h['old_coefficients']+best['gain']*np.concatenate([np.zeros_like(g['coefficients'][:1]),g['coefficients']])
+    def clock(t):
+        i=np.clip(np.searchsorted(times,t,'right')-1,0,len(times)-2);u=(t-times[i])/(times[i+1]-times[i])
+        return (1-u)*mats_old[i]+u*mats_old[i+1]
+    def restore(t,q):
+        F0=initial_world(0.,q);D=np.einsum('nibc,c->nib',hull_chords(F0,q,h['centers'],h['anchors']),c_old)
+        R=Rotation.from_rotvec(float(t)*h['angles'][hold-1]*h['axes'][hold-1]).as_matrix() if hold>0 else np.eye(3)
+        f=initial_world(float(t),q) if t else F0
+        return f+np.stack([m@clock(t) for m in basis.matrix(q)],axis=1)+D@R.T
+    hot=[];qt=[]
+    for v in data['independent']:
+        rs=np.asarray(v['rows'])
+        for k in range(4):
+            for j in np.argsort(-rs[:,k])[:3]:hot.extend(v['feet'][j]);qt.append(v['times'][j])
+    for row in best['feet']:hot.extend(row)
+    for v in oldh['fresh']:
+        rs=np.asarray(v['rows'])
+        for k in range(4):hot.extend(v['sites'][int(np.argmax(rs[:,k+1]))])
+    centers=h['centers'];n=len(centers);nc=4*n;nv=nc+4
+    ay,au=np.meshgrid([.001,.08,.23,.42,.61,.84,.96],np.arange(16)/16,indexing='ij')
+    samples=restore(0.,np.c_[ay.ravel(),au.ravel()])[:,0];samples=np.vstack([samples,samples*[1.,1.,-1.]])
+    O=samples.mean(0);S=samples-O;C=(S.T@S)/(2.125*len(S))
+    if np.max(np.linalg.norm(S,axis=1))>2.065:raise ArithmeticError('initial diameter budget')
+    def load(q):
+        z=restore(0.,q);V=hull_chords(z,q,centers,np.broadcast_to(O,(n,1,3)))
+        p=hull_weights(q,centers);D=np.empty((len(q),6,3,n,4))
+        D[:,:,:,:,0]=V
+        for e in range(3):D[:,:,:,:,e+1]=p[:,:,None,:]*C[:,e][None,None,:,None]
+        return z,D.reshape(len(q),6,3,nc)
+    def sclock(t,end):
+        u=np.clip(t/end,0.,1.);return 1-u**3*(10-15*u+6*u*u)
+    def bank(q,tt):
+        z0,D=load(q);worlds=[restore(t,q) if t else z0 for t in tt]
+        return (q,tt,z0,D,worlds,[cylinder(float(t),q) for t in tt])
+    def price(c,end,bank):
+        q,tt,z0,D,worlds,cy=bank;w=np.einsum('nibc,c->nib',D,c);target=z0+w
+        record=[];info=[];feet=[]
+        for t,z,cp in zip(tt,worlds,cy):
+            try:m,rr=contact(z+sclock(t,end)*w,target,r,cp)
+            except (np.linalg.LinAlgError,ArithmeticError):return np.full(4,np.inf),[],[],[]
+            if not np.all(np.isfinite(m)):return np.full(4,np.inf),[],[],[]
+            i=int(np.argmax(rr['dscore']));j=int(rr['endpoint'][i])%len(q);record.append(m);info.append(rr)
+            feet.append([q[np.argmax(rr['gram_error'])].tolist(),q[np.argmax(rr['focal'])].tolist(),q[i].tolist(),q[j].tolist(),np.asarray(rr['where']['material']).tolist()])
+        return np.max(record,axis=0),record,info,feet
+    main=np.unique(np.r_[times,qt,(times[1:]+times[:-1])/2]);work=bank(grid(17,35,.374,hot),main)
+    other=np.unique(np.r_[qt,times,.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1]])
+    valid=bank(grid(21,43,.816,hot),other);q,tt,z0,D,worlds,cys=work
+    zero=np.zeros(nc);m0,*_=price(zero,.5,work);m1,*_=price(zero,.5,valid);target_eps=max(.01,.90*max(m0[0],m1[0]))
+    records=[];cands=[];fresh=[]
+    def save():
+        path=out/'actual-initial-hull-ellipsoid-and-early-world-continuation-on-the-fifth-sphere.json'
+        tmp=path.with_suffix('.partial');tmp.write_text(json.dumps(dict(parent_gain=best['gain'],origin=O.tolist(),inner_axes=np.linalg.eigvalsh(C).tolist(),
+                 fixed_construction_window=target_eps,records=records,fresh=fresh),separators=(',',':')));tmp.replace(path)
+        path=out/'initial-ellipsoid-continuations-of-the-actual-space-time-fifth-sphere.npz';tmp=path.with_suffix('.partial.npz')
+        np.savez_compressed(tmp,origin=O,matrix=C,initial_material_samples=np.c_[ay.ravel(),au.ravel()],anchor_denominator=2.125,centers=centers,times=times,parent_gain=best['gain'],controls=np.stack([v[1] for v in cands]) if cands else np.empty((0,nc)),durations=np.asarray([v[0] for v in cands]));tmp.replace(path)
+    for end in (.18,.42,.78):
+        c=zero.copy();bestval=np.maximum(m0,m1);entries=[];newhot=[]
+        As=[];bb=[];cones=[]
+        def linear(row,val):
+            As.append(csr_matrix(-np.asarray(row).reshape(1,nv)));bb.append(float(val));cones.append(clarabel.NonnegativeConeT(1))
+        def cone(vec,mat):
+            As.append(csr_matrix(-mat));bb.extend(np.asarray(vec,float).tolist());cones.append(clarabel.SecondOrderConeT(len(vec)))
+        for k in range(n):
+            L=np.zeros((4,nv));L[0,4*k]=1;L[1:,4*k+1:4*k+4]=np.eye(3);cone(np.zeros(4),L)
+            v=np.zeros(nv);v[4*k]=-1;linear(v,1.)
+        for k in range(4):
+            v=np.zeros(nv);v[nc+k]=1;linear(v,0.)
+        for it in range(3):
+            _,_,infos,_=price(c,end,work);w=np.einsum('nibc,c->nib',D,c);y0=z0+w
+            for j,t in enumerate(tt):
+                e=sclock(t,end);z=worlds[j];test=z+e*w;rr=infos[j]
+                for i in np.argsort(-rr['gram_error'])[:6]:
+                    a=test[i,1:3];b=y0[i,1:3];_,dirs=eigh(a@a.T,b@b.T)
+                    for v in dirs.T:
+                        v=v/np.linalg.norm(v@z0[i,1:3]);u0=v@z0[i,1:3];ut=v@z[i,1:3];W=np.einsum('i,ibc->bc',v,D[i,1:3]);dc=W@c
+                        # Two finite inequalities in the same initial coframe, with at most one negative square.
+                        for s in (-1.,1.):
+                            l=target_eps+s
+                            val=l*(u0@u0)-s*(ut@ut);row=np.zeros(nv);row[:nc]=2*(l*u0-s*e*ut)@W;row[nc]=1
+                            alpha=l-s*e*e
+                            if alpha>=0:
+                                row[:nc]+=2*alpha*dc@W;linear(row,val-alpha*(dc@dc))
+                            else:
+                                L=np.zeros((5,nv));L[0]=row;L[1:4,:nc]=2*np.sqrt(-alpha)*W;L[4]=row
+                                cone(np.r_[val+1.,np.zeros(3),val-1.],L)
+                if e==0:continue
+                for i in np.argsort(-rr['focal'])[:4]:
+                    a=z[i,1:3];b=test[i,1:3];N=rr['N'][i];II=(test[i,3:]@N)[[0,1,1,2]].reshape(2,2);_,dirs=eigh(II,b@b.T)
+                    for v in dirs.T:
+                        v=v/np.linalg.norm(v@a);h=np.array([v[0]**2,2*v[0]*v[1],v[1]**2])
+                        d=h@z[i,3:];alpha=np.linalg.solve(a@a.T,a@d);L=np.zeros((4,nv))
+                        L[0,:nc]=2*e*(v@a)@np.einsum('i,ibc->bc',v,D[i,1:3]);L[0,nc+1]=1
+                        L[1:,:nc]=r*e*(np.einsum('i,ibc->bc',h,D[i,3:])-np.einsum('i,ibc->bc',alpha,D[i,1:3]))
+                        cone(np.r_[1.,r*(d-alpha@a)],L)
+                for i in np.argsort(-rr['dscore'])[:5]:
+                    en=int(rr['endpoint'][i]);jj=en%len(q);sg=np.array([1.,1.,-1. if en>=len(q) else 1.])
+                    d=sg*z[jj,0]-z[i,0];dsq=d@d
+                    if dsq<1e-18:continue
+                    a=z[i,1:3];alpha=np.linalg.solve(a@a.T,a@d);der=e*(sg[:,None]*D[jj,0]-D[i,0]);L=np.zeros((4,nv))
+                    L[0,:nc]=2*d@der/dsq;L[0,nc+2]=1;L[1:,:nc]=2*r*(der-e*np.einsum('i,ibc->bc',alpha,D[i,1:3]))/dsq
+                    cone(np.r_[1.,2*r*(d-alpha@a)/dsq],L)
+                p=np.asarray(rr['where']['material']);i=int(np.argmin(np.sum((q-p)**2,axis=1)));one=test[i:i+1];cy=cylinder(float(t),q[i:i+1]);sg=np.array([1.,1.,-1.])
+                def score(y):return float(cy(np.concatenate((y,y*sg)))[0])
+                grad=np.empty((3,3))
+                for k in range(3):
+                    for d in range(3):
+                        hstep=2e-6*(1+np.linalg.norm(one[0,k]));dd=np.zeros_like(one);dd[0,k,d]=hstep;grad[k,d]=(score(one+dd)-score(one-dd))/(2*hstep)
+                row=np.zeros(nv);row[:nc]=-e*np.einsum('ij,ijc->c',grad,D[i,:3]);row[nc+3]=1;linear(row,-score(one)-row[:nc]@c)
+            settings=clarabel.DefaultSettings();settings.verbose=False;settings.max_iter=110
+            sol=clarabel.DefaultSolver(diags(np.r_[np.full(nc,.002),np.zeros(4)],format='csc'),np.r_[np.zeros(nc),1.,1.6,1.4,3.],
+                                      vstack(As,format='csc'),np.asarray(bb),cones,settings).solve()
+            if sol.x is None or str(sol.status) not in ('Solved','AlmostSolved'):
+                entries.append([str(sol.status)]);break
+            v=np.asarray(sol.x[:nc]).reshape(-1,4);v[:,0]=np.clip(v[:,0],0,1);nn=np.maximum(np.linalg.norm(v[:,1:],axis=1),1e-18)
+            v[:,1:] *= ((1.-1e-12)*np.minimum(1.,v[:,0]/nn))[:,None];v=v.ravel();trials=[]
+            for gain in (1.,.5,.25,.125,.0625,.03125):
+                from fractions import Fraction
+                cc=c+gain*(v-c)
+                def group_ok(group):
+                    a0,*b0=map(lambda x:Fraction.from_float(float(x)),group)
+                    return 0<=a0<=1 and sum(bi*bi for bi in b0)<=a0*a0
+                if not all(group_ok(p) for p in cc.reshape(-1,4)):continue
+                m,h0,ii,f=price(cc,end,work)
+                if ii:trials.append((merit(m),gain,cc,m))
+            if not trials:break
+            accepted=[]
+            for _,gain,cc,m in sorted(trials,key=lambda x:x[0])[:3]:
+                mv,hv,ii,f=price(cc,end,valid)
+                if ii:
+                    mx=np.maximum(m,mv);accepted.append((merit(mx),gain,cc,mx));hv=np.asarray(hv)
+                    for k in range(4):newhot.extend(f[int(np.argmax(hv[:,k]))])
+            if not accepted:break
+            _,gain,v,m=min(accepted,key=lambda x:x[0]);ok=merit(m)<merit(bestval)-1e-8
+            entries.append(dict(iteration=it,accepted=bool(ok),gain=gain,peak=m.tolist(),world_norm=float(np.linalg.norm(v))))
+            np.savez_compressed(out/('tested-early-initial-hull-%02d-%d.npz'%(int(end*100),it)),controls=v,duration=end)
+            if not ok:break
+            c=v.copy();bestval=m.copy()
+        records.append(dict(end=end,iterations=entries,peak=bestval.tolist()));cands.append((end,c));save()
+        print('TRUE EARLY INITIAL ELLIPSOID AND ALL UNALTERED LATE CAPS',end,entries,flush=True)
+        hot.extend(newhot)
+    qq=grid(26,53,.621,hot);ttest=np.unique(np.r_[main,other,(main[1:]+main[:-1])/2]);bf=bank(qq,ttest);choices=[(.18,zero),*cands]
+    for end,c in choices:
+        pk,hh,ii,ff=price(c,end,bf)
+        if ii:fresh.append(dict(end=end,norm=np.linalg.norm(c).item(),peak=pk.tolist(),rows=np.asarray(hh).tolist(),times=ttest.tolist(),feet=ff))
+        save()
+    print('INDEPENDENT EARLY SHARED INITIAL HULL AND FIXED LATE PHYSICAL IMAGE',[(v['end'],v['norm'],v['peak']) for v in fresh],flush=True)
