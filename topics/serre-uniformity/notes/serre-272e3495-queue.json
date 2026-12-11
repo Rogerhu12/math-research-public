@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-one-invariant-per-oriented-denominator-at-every-sufficiently-large-coefficient-prime",
+  "summary": "全体大异常素数 p，固定分母 N 和极点第一标记组时至多一个实际 J。记 B=log⁺|J|+log²p，充分条件在 p≡1 模四时为 log N≥C(p^{5/2}B+p³log p)，在 p≡3 模四时为 log N≥Cp^{9/2}B。用两种不同的伽罗瓦作用和微分系数的有理秩区分末标记。",
+  "gap": "单点及不同分母的相容性仍未排除。",
+  "more": "利用极点乘积同时满足的低次多项式消去末标记，再比较不同分母底数。",
+  "msg": "prove uniqueness at each oriented denominator in the finite dominant range"
+ }
+]
