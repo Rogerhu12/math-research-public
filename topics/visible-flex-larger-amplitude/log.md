@@ -539,3 +539,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1823. Four complete low saddle words used both boundary jets, a meridional length clock and ordered hard-ball rays. The measured meridian lengths and full metrics remained incompatible.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1827. The positive radial collar variation and relative area registration give one exact area form on the complete low shoulder movie.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1831. Segments of inner rolling centers and a spherical Lipschitz extension gave the complete low saddle motion strong positive support while preserving every hard unit ball. The free curvature and common metric remain open.

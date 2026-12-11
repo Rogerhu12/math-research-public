@@ -312,3 +312,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1823](results/R1823-exact-meridian-length-registration-and-four-full-low-saddle-tests.md) registers the radial metric by true meridian length and tests the full tensor and ordered hard-ball rays on four embedded low saddle motions. None passes the whole metric or rolling bounds.
 
 - [R1827](results/R1827-a-common-material-area-form-on-the-low-saddle-motion-with-free-cylindrical-collars.md) gives the low saddle sphere a common material area form while preserving all hard unit balls and the material and image tests. The shoulder shear and free tube remain open.
+
+- [R1831](results/R1831-the-low-saddle-sphere-admits-global-positive-support-up-to-unit-radius.md) constructs a single low saddle motion with all hard unit balls, the initial diameter and both displacements, and outward support above any fixed radius below one. Only local free principal-curvature bounds remain for the whole quantitative reach test.

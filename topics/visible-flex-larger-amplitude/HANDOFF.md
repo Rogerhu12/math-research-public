@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 2e8fc4acf3fb8becbd67f37f7994d95ad5683ee6
+Latest README comparison: d5db9a212a7f0381ea74af59293366b5fc6ea477
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/60d4c879ba8e352ae72a49f79104f267e71b56bc/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -41,3 +41,5 @@ Latest README comparison: 2e8fc4acf3fb8becbd67f37f7994d95ad5683ee6
 [R1823](results/R1823-exact-meridian-length-registration-and-four-full-low-saddle-tests.md) registers the radial metric by true meridian length and tests the full tensor and ordered hard-ball rays on four embedded low saddle motions. None passes the whole metric or rolling bounds.
 
 [R1827](results/R1827-a-common-material-area-form-on-the-low-saddle-motion-with-free-cylindrical-collars.md) gives the low saddle sphere a common material area form while preserving all hard unit balls and the material and image tests. The shoulder shear and free tube remain open.
+
+[R1831](results/R1831-the-low-saddle-sphere-admits-global-positive-support-up-to-unit-radius.md) constructs a single low saddle motion with all hard unit balls, the initial diameter and both displacements, and outward support above any fixed radius below one. Only local free principal-curvature bounds remain for the whole quantitative reach test.
