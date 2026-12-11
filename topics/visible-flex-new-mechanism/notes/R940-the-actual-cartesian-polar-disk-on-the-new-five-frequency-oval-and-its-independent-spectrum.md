@@ -71,3 +71,17 @@ At output the minimum sampled scaled height derivative in the script is .116623,
 The returned half-width difference is .898852898 and the initial radius 1.48898852. The joint radial window needs approximately .03702909 at $v=.151402$, with both witnesses at time zero. The off-diagonal error alone is .03399463. The results favor releasing both the radial comparison restriction and the second planar mirror of the interiors. They do not establish a full tube or a common metric.
 
 Archive 16524868976 SHA-256 89fa916bf21b9dd7711bce29b0a3c813d72b74475e85e58bf05b722133973048. `direct-0.npz` and `direct-1.npz` SHA-256 810e5e0065ac872bdff6dd0e68e3c7d2fcec9e29aea16e55ac9705b94f8c6354 and 896600f02443445e3dfe0d88c507cfd1485552557b7cc7c6eb651102c2aeb8ab.
+
+## A common tensor and all Cartesian parities on the physical oval
+
+[Released fields](https://github.com/Rogerhu12/math-research-public/blob/69c113aaeeebb5e6eebf9edaa7d44eda85801120/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/69c113aaeeebb5e6eebf9edaa7d44eda85801120/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48795245898 continue the actual cylinder-test return. I transferred all three old Cartesian coefficient blocks, inserted a vanishing pole rotation and five frequencies of the missing parity in each component, and set the three new tensor blocks to zero. Physical angle is the material angle plus $\pi t/2$. Every added metric block uses the **material** angle and the same time-independent radial basis. These include the off-diagonal entry. The two polar eigenvalues are $\sqrt{K_p}\exp(\pm\eta)$ with movable eigendirections. The directional objective check gave relative discrepancy below $4.1\cdot10^{-8}$ at step $10^{-8}$.
+
+| steps | checked times | peak absolute relative spectral error | peak scaled principal curvature | minimum cylinder test | initial maximum radius | waist gap |
+|---:|---:|---:|---:|---:|---:|---:|
+|0|17|.04712223|.99888427| | | |
+|20|17|.04506519|1.02446214|.23647000|1.48951079|.89904648|
+|53|25|.03268623|1.02126505|.23698630|1.48940514|.89887367|
+
+The last spectral peak is at $t=7/24$, $v=.199857$ and physical angle 3.356076. The focal peak is at $t=3/8$, $v=.007296$ and physical angle 3.599983, in the first waist interval. The gap exceeds .3 times twice the observed initial radius. There is no whole-tube certificate for this return. In particular the positive cylinder test does not compensate for a focal failure. 
+
+Archive 16542143545 SHA-256 287d27f60de5d8dda0fe26a2b70575fabfbb3561291f6748a590f30447cf288d. Input after transfer SHA-256 121740a9adbbd7ba9de0db364ae1e6c2d9f649489b36f54f146108b686ac64d4. Stages 0 and 1 SHA-256 bd7a3d49684c683a7549179a3dd74a0258f7dbd898cb693ee415264f02bea72a and d546590128e0fd594bfba50915ee5702288e295f36c99a0ec29f2bc65c5e9a2d respectively.
