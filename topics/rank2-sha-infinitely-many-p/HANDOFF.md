@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：15185a0d1d661679392c851e39ce06d39f8ff0ce
+最近读过的提交：a0b6a826780002d67493f020f14ce4ccf07e9e92
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -40,3 +40,7 @@
 ### R2088：The original ordinary tangent in the fixed companion Tate line of a global system of quasi-canonical points
 
 保留 Serre–Tate 方向 σρ²ⁿ，原有向 CM 点经单位根稳定后给出真实全局反圆周 Kummer 系统。整局部 Iwasawa 自由秩一且参考为基，故局部商在全 Λ 准确等于原移权 Abel 商；在固定伴随 Tρ 专化，其首除法的局部值严格读原 A_p。所有 p 位的零阶矩阵由固定代数切向量的共轭给出，同时零空间连到真实 strict Selmer 和类群。[完整证明](results/R2088-the-original-ordinary-tangent-in-the-fixed-companion-tate-line-of-a-global-system-of-quasi-canonical-points.md)。
+
+### R2089：Two angular characters of the entire ordinary table and its exact possible valuation strata
+
+对 R2080 的实际双槽表，非零必 $5\nmid ab$ 且恰一坐标的 $\sqrt{-3}$ 赋值为一或二。先用共同二倍拉回降至度 90，按三处有限 Heisenberg 空间分解中心评价，得每一方向至多两个独立角角色，赋值二的支只剩二次角色。[完整证明](results/R2089-two-angular-characters-of-the-entire-ordinary-table-and-its-exact-possible-valuation-strata.md)。
