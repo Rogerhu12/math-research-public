@@ -301,3 +301,5 @@
 - [R2018](results/R2018-free-opposite-chords-with-the-true-initial-form-on-a-rational-sphere.md) 只约束相对两点半弦的端点差，保留真实初始度量的全部导数。首组闭族三项实测最大 96.18 ppm，仍在早时肩带。
 
 - [R1983](results/R1983-plane-support-coordinates-and-the-actual-height-of-the-elliptical-shoulder.md) retains both full ellipse-shoulder budgets, their three physical metric residuals, and the exact height correction.
+
+- [R2030](results/R2030-the-full-operator-on-two-finite-quintic-closed-motions.md) 用两份完整的五次位置拼接实算全时全空间谱误差界，所有单元满足采样条件；实测峰值均超过 247 ppm，在肩带中段。
