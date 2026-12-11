@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：7d53db6bdc95a262bc3c2529cd16b5712f96f1be。
+最近读过 README 的提交：6b9b89ce7e360c24818e8fe7db9c3a5a5d112608。
 
 ## 近期已证明
+
+- [**R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs**](results/R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs.md) 已证明。修正原射影域未扭接收配对的定义域。两端均要求在两个接收素数处分裂，消去局部嵌入和核转移的标量歧义。在共同分裂域内作交换子变化，逐层归一化损失的几何和任意小，原不可除 Sha 下界不变。
 
 - [**R2119-nested-preselection-at-bounded-degree-overhead-and-root-discriminant-polynomial-in-the-torsion-level**](results/R2119-nested-preselection-at-bounded-degree-overhead-and-root-discriminant-polynomial-in-the-torsion-level.md) 已证明。显式选取有界次可解域上的局部基，预置域嵌套，正规闭包的对数根判别式 O(n log p)，次数仅损失绝对常数；普通目标两列投影对每个共轭形式直线同时可逆。单行和全向量均保留对应原标记商。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-large-free-corestriction-module-over-the-original-projective-fields-alone**](results/R2119-a-large-free-corestriction-module-over-the-original-projective-fields-alone.md) 已证明。对全部充分大实际异常对，不加辅助分点域。确定主同余群的加权三层生成结构，在原射影域上给出来自任意高层核转移的加性空间，其余维 O(p^{2m−2})。同时扣除 p 处有限条件的代价至多为域次数的 2/(p+1) 加同阶误差。
 
-- [**R2119-one-preselected-tower-at-the-exact-local-degree-with-every-original-direction-retained**](results/R2119-one-preselected-tower-at-the-exact-local-degree-with-every-original-direction-retained.md) 已证明。a_p(A)≠±1（含 A=X₀(17) 的全部大 p）时，预先指定不依赖原曲线的嵌套数域，保留全部原标记类群商。按局部型次数恰等于局部分点域次数，对所有型首层同一个 p² 次域足够。
-
 ## 当前缺口和工作文件
 
-相较逐个深度的精确最小次数，这里另取有界次可解域。两项控制仍未排除原域类群。
+旧版只要求一个输入分裂的转移公式不再使用，整数主项也只对修正后的双端分裂域陈述。
 
-需要只对实际异常对有效的额外关系。
+非平凡辅助型在接收处有零次和一次上同调消失，无此局部歧义。主问题仍需控制实际原标记的提升。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

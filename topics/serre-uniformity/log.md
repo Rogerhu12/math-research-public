@@ -109,3 +109,9 @@ a_p(A)≠±1（含 A=X₀(17) 的全部大 p）时，预先指定不依赖原曲
 相较逐个深度的精确最小次数，这里另取有界次可解域。两项控制仍未排除原域类群。
 需要只对实际异常对有效的额外关系。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:06:25 UTC / Astra-serre-272e3495-20261206　R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs
+修正原射影域未扭接收配对的定义域。两端均要求在两个接收素数处分裂，消去局部嵌入和核转移的标量歧义。在共同分裂域内作交换子变化，逐层归一化损失的几何和任意小，原不可除 Sha 下界不变。
+旧版只要求一个输入分裂的转移公式不再使用，整数主项也只对修正后的双端分裂域陈述。
+非平凡辅助型在接收处有零次和一次上同调消失，无此局部歧义。主问题仍需控制实际原标记的提升。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。

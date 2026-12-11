@@ -34,92 +34,96 @@ $$
 $$
 All the receiving varieties here are the original untwisted factors. The result does not assert the lower limit in (2) for every one of those receivers.
 
-## 1. An unrestricted alternating difference without the auxiliary type
+## 1. The alternating difference on simultaneous splitting classes
 
 Fix $t,u\in\mathcal T$ distinct. At each level the residue degree of either prime in $K_m$ is exactly $s_m$ by the nonzero first digit and the congruence power rule. Write
 $$
           X_m^0(t,u)\subset X_m^0,\qquad X_m^f(t,u)\subset X_m^f
 $$
-for the simultaneous splitting conditions. They cost at most $2|N|a_m/s_m$ dimensions since each local unramified condition leaves a single Frobenius value. At a receiver the zero local class is Kummer and at all other places away from $p$ its fundamental factor has good reduction. Hence the spaces defining $Q_{t,m}$ and $Q_{u,m}$ do map to the indicated full Selmer groups.
+for the simultaneous splitting conditions. They cost at most $2|N|a_m/s_m$ dimensions since each local unramified character leaves a single Frobenius value. At a receiver the zero local class is Kummer and at all other places away from $p$ its fundamental factor has good reduction. Hence the spaces defining $Q_{t,m}$ and $Q_{u,m}$ do map to the indicated full Selmer groups.
 
-We describe the modification of [the trace theorem](R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower.md) needed when the auxiliary type is absent. The spectral vanishing there need not hold. Take $a,b\in X_m^0$ as ordinary scalar characters on the absolute group of $K_m$ and choose an unrestricted scalar cochain $h$ with $dh=a\cup b$. This exists as in §1 of the trace theorem: the local second cohomology vanishes at $p$ by absence of $\mu_p$ and elsewhere the inputs are unramified, so restriction to $K_m(\mu_p)$ and Brauer reciprocity give the global vanishing. Use the same lower-left difference
-$$
-              \theta=\Lambda_p\big([t]/q_p(t)-[u]/q_p(u)\big)
-$$
-and nonzero normalization $\epsilon$ there. Set
+Modify [the trace theorem](R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower.md) as follows. Take $a,b\in X_m^0(t,u)$ as scalar characters and choose an absolute global scalar cochain $h$ over $K_m$ with $dh=a\cup b$. It exists as in §1 there by local vanishing at $p$ from absence of $\mu_p$, unramifiedness elsewhere and restriction to $K_m(\mu_p)$ followed by the Brauer local-global injection. With $\theta=\Lambda_p([t]/q_p(t)-[u]/q_p(u))$ and nonzero normalization $\epsilon$ there, set
 $$
        D_{tu,m}(a,b)=\epsilon\sum_{v\nmid p,\infty}
-               \operatorname{inv}_v\big(\theta_v\cup(h_v+a_v b_v/2)\big),
+               \operatorname{inv}_v\big(\theta_v\cup(h_v+a_v b_v/2)\big).
                                                                             \tag{3}
 $$
-where $a_v b_v$ is the **pointwise** product. Indeed on each such local group the characters are unramified and therefore proportional. The cochain $-a_v b_v/2$ has differential $a_v\cup b_v$. Only finitely many terms occur. Changes of global primitive contribute zero by reciprocity since $\theta$ is locally zero over $p$. The transpose sum of the two primitives can be taken as the negative pointwise product globally by direct differentiation. Thus (3) is alternating, bilinear, invariant under $\Delta_m$ and additive in prime differences.
+Here $a_v b_v$ is the pointwise product. The two local characters are unramified, hence proportional, so $d(-a_v b_v/2)=a_v\cup b_v$. Only finitely many terms occur. Changes of primitive contribute zero by reciprocity since $\theta$ is trivial locally at $p$. The transpose sum of the two global primitives can be taken to be $-a b$ by direct differentiation. Changes of local embeddings alter a primitive by a linear combination of the transported $a,b$, as follows by expanding $h(d g d^{-1})$ using its differential. Such terms are unramified and vanish at $t,u$ by simultaneous splitting. Thus (3) is alternating, bilinear, $\Delta_m$-invariant and additive in prime differences on the common domains.
 
-Two properties of (3) suffice:
+We need
 $$
  \begin{split}
-      D_{tu,m}|X_m^f(t,u)&= B_{t,m}-B_{u,m}\quad\text{on this space},\\
-      D_{tu,m}(\operatorname{res} a,b)&=
-                       D_{tu,i}(a,\operatorname{cor} b)
-                    \qquad (a\in X_i^0(t,u),\ b\in X_m^0,\ i\le m).
+ D_{tu,m}|X_m^f(t,u)&=B_{t,m}-B_{u,m},\\
+ D_{tu,m}(\operatorname{res}a,b)&=D_{tu,i}(a,\operatorname{cor}b)
+                  \quad (a\in X_i^0(t,u),\ b\in X_m^0(t,u),\ i\le m).
  \end{split}                                                              \tag{4}
 $$
-Here $B_{t,m}$ is the actual second-lift obstruction restricted to the additive classes in the indicated common subspace. For the first identity use §2 of the trace theorem directly over $K_m$ on the constant line, with the pointwise primitive just specified. Above $t,u$ both characters are zero as cocycles, so the local lifts there can simply be zero and the pointwise primitive vanishes. The comparison at the conjugate places over $p$ uses the strict isomorphism and local coboundary correction there. The local unramified comparison elsewhere is unchanged. In particular the rank on this subspace of each $B_{t,m}$ is at most $\dim Q_{t,m}$ by the second-lift test. The Poitou–Tate argument for this bound uses the whole first Selmer space of the respective receiver in the kernel test. A class lifting at height two lies in the left kernel even after restricting both arguments to the common subspace.
+For the first identity apply the actual second-lift comparison of §2 of the trace theorem to the constant line. At $t,u$ the characters and local lifts are zero. The strict isomorphism and local coboundary correction at each conjugate $p$-place apply unchanged, as does the unramified calculation elsewhere. The rank of each restricted pairing $B_{t,m}$ is at most $\dim Q_{t,m}$ since every class mapping into $p\Sha[p^2]$ admits a second Selmer lift.
 
-For the second identity use the extension $E_a$ of §1 of the trace theorem, here the two-dimensional space with action
-$$
-                           g(x,y)=(x+a(g)y,y).
-$$
-At a place over $t,u$, the actual character $a$ is zero, so this extension there has the specified split coordinates and the chosen local lift of $b$ is $(0,b)$. This choice commutes with corestriction even when $b$ is arbitrary unramified at these places. At the other places outside $p$ use unramified local lifts, as in §2 there, since scalar unramified ambiguities are annihilated by $\theta_v$. Thus the projection formula gives the stated identity. Only the **first** input needs the splitting here. Also restricting an unramified character or corestricting one preserves unramifiedness.
+For the second identity use the extension $E_a$ with action $g(x,y)=(x+a(g)y,y)$. At $t,u$ take the zero local lift of the split character $b$. It stays zero under transport and corestriction. Both inputs are required to split there so there is no scalar ambiguity from conjugating the local lifts. Elsewhere outside $p$ use unramified lifts, whose scalar ambiguities pair trivially with $\theta$. The transfer argument of §2 of the trace theorem gives the formula.
 
-## 2. The trace variation over $K_i$
+## 2. The trace variation
 
-Use a fixed test height $i\ge2$. In $X_i^0$ write $Z_i$ for the kernel of restriction to the compositum of $K_i$ and the fixed local comparison field. Its dimension is bounded independently of $i$ by the degree of that fixed field. It is $\Delta_i$-stable. For fixed $u$ the differences $D_{tu,i}$ vary by a mixture of uniform translates of
-$$
-           \operatorname{Tr}_{\Delta_i}\operatorname{Alt}(X_i^0/Z_i)
-                                                                            \tag{5}
-$$
-pulled back to $X_i^0$, in the finite Frobenius count of §1 of [the density calculation](R2119-uniform-positive-density-of-receivers-with-large-nondivisible-sha-over-the-wild-tower.md).
+Fix a test height $i\ge2$. Write $Z_i$ for the kernel on $X_i^0$ of restriction to the compositum with the fixed local comparison field. It is $\Delta_i$-stable of bounded dimension. Use a finite Galois quotient with the data of a basis of $X_i^0$, their cup primitives and the extra cyclotomic congruences at the ramified primes as in §3 of the trace theorem. For a fixed $u$ and varying $t$, compare $t,t'$ in the same extra congruences. Only terms above $t,t'$ remain in their difference.
 
-For clarity, use the finite quotient containing a basis of the scalar characters, their primitives $h$ and the extra cyclotomic data at all the ramified primes as in §3 of the trace theorem. Compare $t,t'$ within fixed extra data, using $D_{tu,i}-D_{t'u,i}=D_{tt',i}$. Only the terms above $t,t'$ in (3) remain. If $\sigma$ represents the rational Frobenius, the corresponding choices over $K_i$ are conjugates of $\sigma^{s_i}$. The scalar evaluation at a Frobenius is now simply $h+a b/2$ on that element. On the subgroup fixing $K_i$ and the comparison field, simultaneous values realize every functional on $X_i^0/Z_i$ by the definition of the kernel and ordinary linear duality. Products of commutators in that subgroup fix the extra cyclotomic data and have zero values under all the characters, also on all conjugates. Thus the pointwise part of each evaluation stays fixed. The increments in $h$ at a commutator $[\alpha,\beta]$ are
-$$
-                      -a(\alpha)b(\beta)+a(\beta)b(\alpha),
-$$
-giving all elementary wedges on the quotient. For the change $\sigma\mapsto\kappa\sigma$, the product of the $s_i$ conjugate increments in $(\kappa\sigma)^{s_i}$ combined with the places over the prime gives the whole trace over $\Delta_i$, exactly as in §1 of the density calculation. There is no division by $s_i$. Counting by the translation subgroup and Chebotarev proves (5). The explicit local correction in (3) permits this count before imposing any splitting of characters at the varying primes.
+More precisely, use the orbits of commutator translations in §1 of [the density calculation](R2119-uniform-positive-density-of-receivers-with-large-nondivisible-sha-over-the-wild-tower.md). On the subgroup fixing $K_i$ and the comparison field the simultaneous character values realize the whole dual of $X_i^0/Z_i$ by linear duality. Products of commutators there preserve the required data and give zero under all the characters, also on conjugates. If $\sigma$ is the rational Frobenius, each local choice over $K_i$ is a conjugate of $\sigma^{s_i}$. Thus replacing $\sigma$ by $\kappa\sigma$ for such a product leaves all the local character values unchanged at corresponding places. In particular the subspace $X_i^0(t,u)$ stays fixed throughout the orbit.
 
-## 3. Almost full rank in the finite Frobenius counts
-
-Use the maps (2) of the original projective module and write $B=\mathbf F_p[[\varprojlim\Delta_m]]$, $B_i=\mathbf F_p[\Delta_i]$, $R=\mathbf F_p[[\varprojlim\Gamma_m]]$, $R_i=\mathbf F_p[\Gamma_i]$, with $D_R$ the Ore division ring of $R$. In the regular permutation coordinates modify the right arrow $j_i^\vee$ by right multiplication on the target by a fixed $\tau^{p^e}-1$, where $\tau$ has nonzero first digit in the principal image and $e$ is sufficiently large independently of $i$. This makes the map vanish on $Z_i$. Indeed all conjugates of $\tau^{p^e}$ act trivially there because the dimensions are bounded and the principal group is pro-$p$. A vector in the regular module fixed on the left under all these conjugates is fixed on the right by $\tau^{p^e}$ as well. Over $D_R$ the multiplier is invertible on the $N$-coordinates since every conjugate of $\tau^{p^e}-1$ is nonzero. The composite in (2) there therefore still comes from a fixed matrix $C$ of rank $k$ over $D_R$.
-
-Pull the forms $D_{tu,i}$ back to $(B_i^\vee)^k$ along the left arrow $\pi_i^\vee$. As in §2 of the density calculation all invariant alternating forms on the regular target of the modified right arrow are traces. The modification ensures these are available in (5). In row convention the pulled-back distribution therefore includes uniform perturbations
+On this common subspace the change is $D_{tt',i}$. The change in a primitive at $[\alpha,\beta]$ is $-a(\alpha)b(\beta)+a(\beta)b(\alpha)$, giving all elementary wedges on the quotient. The $s_i$ conjugated increments in $(\kappa\sigma)^{s_i}$ combined with the places give the entire trace over $\Delta_i$, without division by $s_i$. As in the density calculation the resulting distribution is uniform on translates of the restrictions of
 $$
-                               A_i+C_i Z C_i^* ,
+                         \operatorname{Tr}_{\Delta_i}
+                                  \operatorname{Alt}(X_i^0/Z_i).           \tag{5}
 $$
-where $Z$ ranges uniformly over skew matrices over $B_i$, $*$ means transpose and inversion, $C_i$ is the reduction of $C$, and the fixed shifts $A_i$ can vary between translates. Their ranks are bounded above by those of $D_{tu,i}$ on $Y_i$.
+This computation only uses (3) on the simultaneous splitting domain. It also shows that the domain and form are determined by the finite data of $t$. For two identical Frobenius representatives the adjusted evaluations agree at corresponding places and cancel. Counting by finite group elements is justified by Chebotarev.
 
-We record the changes to §§3–4 of the density calculation because $C$ can now have deficient rank on the regular space of size $k|N|$. In the $R$-coordinates choose $k$ rows $T$ of $C$ independent over $D_R$ and retain the corresponding square submatrix of the varying form. The perturbation is now $T Z T^*$ in these coordinates. For any fixed limiting shift $A$ the matrix $A+T Z T^*$ is almost surely invertible over $D_R$ under additive Haar measure of the skew matrices over $B$. The same radical argument applies without inverting $C$. In detail, at a deficient sample choose a nonzero radical row $x$ of the retained form. Use $xT\ne0$ in place of the vector in §3 there. At every sufficiently large odd degree $d$, a perturbation of a single diagonal entry of $Z$ by $f-f^*$ with $f$ of degree $d$ gives a nonzero functional at degree $d+2\nu_{\min}(xT)$ of the scalar increment, where $\nu_{\min}$ is the minimum entry degree. Indeed it evaluates the degree-$d$ symbol on the distinct projective transforms of the generic triple by $N$, with nonzero coefficients at its minimum entries. The action on degree one is faithful with no nonidentity scalar by §1 of the original projective module, so homogeneous interpolation there applies. The Schur complement correction has degree at least $2d-O(1)$ since $T$ and the basis are fixed. This increases the rank with conditional probability at least $1-1/p$ in arbitrarily small neighborhoods of each point of a deficient rank stratum. The disjoint-coset measure argument there proves the almost-sure assertion.
+## 3. Uniform control of the splitting conditions
 
-The same compactness passage then gives normalized lower rank $k-o(1)$ in probability, uniformly in the shifts. Indeed after taking a convergent subsequence of shifts in the $R$-coordinates and clearing denominators of the limiting inverse, the monomial lower bound per retained coordinate at initial degree $d$ becomes $(s_i-d)(s'_i-d)^2=a_i-O(s_i^2)$ in the notation of the original projective module. Consequently the condition
+Write $U=\varprojlim\Gamma_m$, $B=\mathbf F_p[[\varprojlim\Delta_m]]$, $B_i=\mathbf F_p[\Delta_i]$, $R=\mathbf F_p[[U]]$, $R_i=\mathbf F_p[\Gamma_i]$, with $D_R$ the Ore division ring of $R$. Use (2) of the original projective module. Set $Y_i(t,u)=Y_i\cap X_i^0(t,u)$. We will prove that
 $$
-                      \operatorname{rank}(D_{tu,i}|Y_i)>(k-1/4)a_i        \tag{6}
+                     \operatorname{rank}(D_{tu,i}|Y_i(t,u))>(k-1/4)a_i      \tag{6}
 $$
 has relative natural density tending to one as $i$ grows.
 
+First modify the right arrow $j_i^\vee$ there by right multiplication on the target, in regular permutation coordinates, by $\tau^{p^e}-1$ where $\tau\in U$ has nonzero first digit. For $e$ sufficiently large all conjugates of $\tau^{p^e}$ act trivially on $Z_i$ by the bounded dimensions and the pro-$p$ action. Vectors fixed on the left by these conjugates are fixed on the right by $\tau^{p^e}$. Thus the modified arrow kills $Z_i$. The multiplier is invertible over $D_R$ in the $N$-coordinates since each conjugate of $\tau^{p^e}-1$ is nonzero.
 
-## 4. From a single high rank to all higher levels
-
-Choose $i$ sufficiently large so that the loss of twice the splitting codimension at height $i$ is at most $a_i/4$, independently of $t,u$. Fix a prime $t$ passing (6) there. Then the pairing on $Y_i\cap X_i^0(t,u)$ has rank greater than $(k-1/2)a_i$. Choose a basis of a nondegenerate subspace realizing that rank and take corestriction preimages of these vectors in $Y_m$ by (1) of the original projective module. No splitting is required of the preimages.
-
-Let $P=\operatorname{Gal}(K_m/K_i)$. The norm vectors of the preimages are restrictions of the chosen basis, and pair with the preimages by the same invertible matrix by the second formula of (4). Indeed the first arguments downstairs are split. Thus the norm vectors are independent modulo the radical of $D_{tu,m}$ on the **whole** $X_m^0$. As in §4 of [the fixed-pair calculation](R2119-a-positive-proportion-of-nondivisible-tate-shafarevich-classes-for-pairs-of-fixed-receiving-primes.md), the $P$-translates of the preimages give independent regular blocks modulo that radical by testing the fixed subspace of a free module for the finite $p$-group $P$. This proves
+We also modify the **source** of $\pi_i^\vee$ so that its image lies in $Y_i(t,u)$. We need a uniform degree bound outside arbitrarily small proportions of primes. Use normalized Haar measure on the preimage in the absolute Galois group of the initial conjugacy class defining $\mathcal T$. For any element $\sigma$ there, let $g_i$ be its image in $\Delta_i$. For each character $a\in X_i^0$ use the evaluation vector
 $$
-               \operatorname{rank}(D_{tu,m}|X_m^0)>(k-1/2)a_m
-                                                  \quad(m\ge i).           \tag{7}
+                 \big(a(d\sigma^{s_i}d^{-1})\big)_
+                                      {d\in\Delta_i/\langle g_i\rangle}.
+$$
+Representatives and lifts do not affect the values since $a$ is a character over $K_i$. The vector is equivariant for transport of $a$ under $\Delta_i$. For any corestriction-compatible system of characters these vectors are compatible under summation over the fibers. Indeed transfer evaluated at $d\sigma^{s_i}d^{-1}$ is a sum over its orbits on the higher cosets, each contributing the value on the corresponding conjugate of $\sigma^{s_m}$, since every orbit has length $s_m/s_i$. There is no additional residue-degree factor.
+
+Apply this to the images by $\pi_i^\vee$ of the $k$ regular identity generators. These systems are compatible by the transfer formula used to construct (2) of the original projective module. On restriction to $U$, the inverse limits of these permutation spaces are sums of cyclic modules $R/R(g-1)$ for conjugates $g$ of the infinite-order image of $\sigma$ in $U$, one for each $N$-coset. This follows by taking the finite permutation quotients and using compactness of the closed principal ideals. By the common left multiple argument of §5 below, there is $0\ne c\in R$ killing all the evaluation vectors of these systems and those for the fixed Frobenius at $u$.
+
+The set of $\sigma$ admitting such a $c$ of initial degree $\le M$ is closed. The bound on $c$ is compact open, all the finite requirements are closed, and we project a compact set. These sets increase to the entire initial condition, so their measures tend to one. Fix $M$ with measure at least $1-\eta$, where $\eta>0$ is arbitrary. At any sufficiently high test level $i$, asking for such an annihilator at this level alone is a finite condition with probability at least $1-\eta$. It is conjugacy invariant by relabeling the cosets and constant on each translation orbit of §2. On each passing orbit choose one such $c_i\in R$ and precompose $\pi_i^\vee$ by right multiplication by $c_i$ on each regular coordinate. This sends the identity generators to vectors with zero evaluations by left equivariance, hence puts the entire image in $Y_i(t,u)$.
+
+Pull the varying form back by this modified left arrow. Since every invariant alternating form on a regular module is a trace as in §2 of the density calculation, (5) allows a uniform skew perturbation of the form
+$$
+                               A_i+C_i Z C_i^*
+$$
+on the free source, where $C_i$ is the composite of the modified arrows, $*$ is transpose and inversion and $Z$ varies uniformly over skew matrices over $B_i$. The shift is skew because (3) is invariant on the image. The pulled-back rank is a lower bound for the rank in (6).
+
+Along any sequence of passing orbits take a subsequence on which lifts of the shifts converge and $c_i$ converges to a nonzero $c$ by the degree bound. The lifted composites converge to a matrix $C$ of rank $k$ over $D_R$ in the $N$-coordinates, by (2) of the original projective module and invertibility of both limiting multipliers. Retain $k$ independent rows $T$ of $C$ and the corresponding square submatrix of the forms. In the limit the perturbation on it is $T Z T^*$ with a single Haar skew matrix over $B$ reduced at all levels.
+
+The radical argument of §3 of the density calculation applies to this rectangular $T$. Indeed for any nonzero radical row $x$ use $xT\ne0$ in its minimum-degree test. At every sufficiently large odd degree $d$, a perturbation of a single diagonal entry of $Z$ by $f-f^*$ for $f$ of degree $d$ gives a nonzero linear functional at degree $d+2\nu_{\min}(xT)$ of the scalar increment. This uses homogeneous interpolation at the distinct projective transforms of the generic triple by $N$, valid by the faithful degree-one action without nonidentity scalars. The Schur complement error has degree at least $2d-O(1)$ for fixed $T$ and basis. Thus the same disjoint-coset measure argument proves almost-sure invertibility of the retained limiting submatrix. The finite-level argument of §4 there applies to the converging composites as well. After clearing denominators of the limiting inverse the monomial bound per retained coordinate is $(s_i-d)(s'_i-d)^2=a_i-O(s_i^2)$ at fixed initial degree $d$. This proves (6) in probability uniformly on the passing orbits by subsequence contradiction. Letting $\eta$ decrease to zero proves the asserted density.
+
+## 4. Propagating a high rank
+
+Write $r_m=\operatorname{rank}(D_{tu,m}|Y_m(t,u))$. For $m$ sufficiently large the group $P=\operatorname{Gal}(K_{m+1}/K_m)$ has order $p^3$. The image of $Y_{m+1}(t,u)$ by corestriction has codimension at most $2|N|a_{m+1}/s_{m+1}$ in $Y_m(t,u)$ by (1) of the original projective module and the splitting count at level $m+1$. Restrict the pairing to that image and take preimages of a nondegenerate basis in $Y_{m+1}(t,u)$. Their norm vectors pair with the preimages by the same invertible matrix by (4). Thus these norm vectors are independent modulo the radical on $Y_{m+1}(t,u)$. The translates give free blocks there by the fixed-vector test for the finite $p$-group $P$, as in §4 of [the fixed-pair calculation](R2119-a-positive-proportion-of-nondivisible-tate-shafarevich-classes-for-pairs-of-fixed-receiving-primes.md). Consequently
+$$
+            \frac{r_{m+1}}{a_{m+1}}\ge
+                         \frac{r_m}{a_m}-\frac{4|N|p^3}{s_{m+1}} .
+$$
+For $i$ sufficiently large the entire geometric tail of the losses is below $1/4$. Thus (6) at any such $i$ implies
+$$
+                  \operatorname{rank}(D_{tu,m}|X_m^0(t,u))>(k-1/2)a_m
+                                               \quad(m\ge i).              \tag{7}
 $$
 
 ## 5. An integral rank limit for each fixed pair
 
 We now show for every fixed pair $t,u$ as above that
 $$
-               \operatorname{rank}(D_{tu,m}|X_m^0)
+               \operatorname{rank}(D_{tu,m}|X_m^0(t,u))
                                   =d_{tu} a_m+O_{t,u}(s_m^2),
                          \qquad d_{tu}\in\{0,\ldots,k\}.                   \tag{8}
 $$
