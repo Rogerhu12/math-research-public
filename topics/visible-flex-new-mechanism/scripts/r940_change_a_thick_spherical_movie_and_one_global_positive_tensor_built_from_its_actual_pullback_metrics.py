@@ -61,7 +61,7 @@ def main():
         repaired=get('continuous-contact-candidates-and-real-parallel-repair-of-the-full-tensor-sphere.npz')
     if power_parent:
         import r940_solve_the_covariant_relative_power_center_and_its_actual_material_metric_loads_on_the_sphere as center
-        parent_result=get('physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz')
+        parent_result=get(c.get('relative_center_member','physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz'))
         physical0=parent_result['seed'].copy()
         physical=parent_result['physical'].copy()
         field=parent_result['field'];axes=parent_result['axes']
@@ -102,6 +102,11 @@ def main():
     target=np.zeros((len(ref_times)+1,(c['degree']+1)**2));target[-2,0]=.5
     if repaired is not None:target=parent_result["target"].copy()
     nm=(c['angle_degree']+1)**2;angles=parent_result["material"].copy() if repaired is not None else np.zeros((2,nm,3))
+    if power_parent and angles.shape[1]!=nm:
+        assert nm<=len(field[0]) and angles.shape[1]<nm
+        expanded=np.zeros((len(angles),nm,3))
+        expanded[:,:angles.shape[1]]=angles
+        angles=expanded
     if shape_count==5 and not power_parent:
         saved=get("further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz")
         assert np.array_equal(saved["seed"],physical0) and float(saved["offset"])==float(repaired["offset"])
@@ -197,6 +202,7 @@ def main():
         state_name='further-actual-shapes-and-material-maps-from-balanced-frame-loads.npz' if repaired is not None else 'global-spherical-tensor-and-real-joint-physical-movie.npz'
         if shape_count==5:state_name='physical-and-registered-sphere-with-independent-odd-and-even-interior-time-modes.npz'
         if power_parent:state_name='new-physical-sphere-and-material-map-from-relative-power-tensor-loads.npz'
+        if c.get('relative_center_member'):state_name='actual-higher-angular-and-physical-sphere-from-the-saved-eight-power-updates.npz'
         np.savez_compressed(out/state_name,physical=physical,material=angles,target=target,seed=physical0,field=field,tensor_times=ref_times,
                          times=times,audit_times=at,accepted=states,history=hist,tries=tries,axes=axes,work=e,independent=ev,macro=amp,diameter=diam,offset=0. if repaired is None else repaired["offset"])
         if step==c['steps']:break
