@@ -478,3 +478,5 @@
 - [新非凸球的无标整闭谱与空间修正](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#closed-surface-eigenvalues-of-the-finite-physical-deformations)。10,242点离散全闭面上第二特征值乘面积初28.8972、末31.7411。两真物步保两积分一阶，六模峰.0938674→.0937081；连续谱及全局同g仍缺。
 
 - [字面非凸初末物的两签与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#directed-marked-and-unmarked-bounds-for-the-literal-finite-nonconvex-endpoints)。重新做端点全角区间：D₀<9.698602599、D₁>9.745996185、δE>.02369679352，两号>3.14266184648/3.02231964484。末端仅两真射线即可保护宽度，后续补域另价全时管与度量。
+
+- [保护两道真实轴宽射线后改整球实形](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-physical-changes-with-two-width-directions-protected)。新增122/119个径向物理方向，半相13步独网六谱log峰.04752→.000660103，末相6步.09391→.0434574；工作网八量小误与连续共同g分开。

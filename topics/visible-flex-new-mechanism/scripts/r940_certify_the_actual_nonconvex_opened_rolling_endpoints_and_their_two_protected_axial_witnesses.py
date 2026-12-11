@@ -2,9 +2,10 @@
 import sys,json
 from pathlib import Path
 from fractions import Fraction
+from itertools import product
 import numpy as np
 from flint import arb,ctx
-from r940_enclose_the_actual_anisotropic_steiner_controls_on_finite_rolling_phase_intervals import ar,enc,front,Directed,Boundary,load_single,norm,dot,material_sites
+from r940_enclose_the_actual_anisotropic_steiner_controls_on_finite_rolling_phase_intervals import ar,enc,front,transverse,Q,Directed,Boundary,load_single,norm,dot,material_sites
 from r940_enclose_both_signed_hard_motions_and_their_complete_ellipsoidal_phase_addresses import geom_end,signed_enclosure,prepare,gate
 
 
@@ -49,11 +50,47 @@ def check_patch(m,marked):
     return a.upper(),b.upper(),slack
 
 
+
+def pp(x):
+    return max(arb(0),x.lower()).union(max(arb(0),x.upper()))
+
+
+def capval(p,c,r):
+    co=dy(r).cos()
+    return pp((dot(p,c)-co)/(1-co))**4
+
+
+def positive_radius(c,r,b,safe):
+    # Every direction belongs to a normalized face of the cube.
+    todo=[(i,j,Fraction(-1),Fraction(1),Fraction(-1),Fraction(1),0) for i in range(3) for j in (-1,1)]
+    leaves=0;minimum=arb(100);deep=0
+    while todo:
+        i,sg,a,d,b0,e,depth=todo.pop();u=[arb(sg),enc(a).union(enc(d)),enc(b0).union(enc(e))]
+        # Squaring an interval crossing zero must use a nonnegative lower endpoint.
+        length=sum(abs(x)**2 for x in u)
+        length=max(arb(1),length.lower()).union(length.upper()).sqrt()
+        pt=[None]*3
+        for k in range(3):pt[(i+k)%3]=u[k]/length
+        lo=arb(0)
+        for ctr,rad,w in zip(c,r,b):
+            if w<0:lo+=w*capval(pt,ctr,rad).upper()
+        if lo> -safe:
+            leaves+=1;minimum=min(minimum,lo.lower());deep=max(deep,depth);continue
+        if depth>=10:raise ArithmeticError(('positivity unresolved',i,depth,lo,safe))
+        m=(a+d)/2;n=(b0+e)/2
+        todo.extend((i,sg,x,y,u,v,depth+1) for (x,y),(u,v) in product(((a,m),(m,d)),((b0,n),(n,e))))
+    return minimum,leaves,deep
+
+
+
 def main():
     ctx.prec=224
     cfg=json.loads(Path(sys.argv[1]).read_text());geo=json.loads(Path(sys.argv[2]).read_text())
     ws=json.loads(Path(sys.argv[3]).read_text())['waists'];pg=load_single(sys.argv[4])
     out=Path(sys.argv[5]);out.mkdir(exist_ok=True,parents=True);parent=Path(sys.argv[6])
+    spect=[];new=[]
+    if len(sys.argv)>=9:
+        spect=sorted(Path(sys.argv[7]).rglob('physical-spectral-step-*.npz'));new=sorted(Path(sys.argv[8]).rglob('new-spatial-spectrum-and-curvature-phase-*.npz'));assert len(spect)==len(new)==2
     pts=sorted(parent.rglob('phase-*-complete-material-rays.npz'));patch=sorted(parent.rglob('physical-nonconvex-*.npz'));assert len(pts)==len(patch)==3
     d=Directed(Boundary(ws[pg['waist']],pg).waist);d.k=[k*ar(str(cfg['factor'])) for k in d.k];d.r=ar('.955')
     sites=material_sites(geo);O=[ar('.67'),arb(0),ar('.91')];r0=ar('1.05');base=[np.load(pts[j]) for j in [0,2]]
@@ -78,9 +115,36 @@ def main():
                 for i in range(3):row[i]+=arb(0,ar('1e-24'))
         endpoints.append(P);C=vec(base[0 if j==0 else 1]['center']);um=[unit([x-y for x,y in zip(v,C)]) for v in P]
         saved=base[0 if j==0 else 1]['p'][-len(P):]
-        angle_error=max(norm([x-y for x,y in zip(v,vec(w))]).upper() for v,w in zip(um,saved));print('MARK DIRECTION ENVELOPE',j,angle_error,C,flush=True)
+        angle_error=max(sum(abs(x-y).upper()**2 for x,y in zip(v,vec(w))).sqrt().upper() for v,w in zip(um,saved));print('MARK DIRECTION ENVELOPE',j,angle_error,C,flush=True)
         a,b,sl=check_patch(np.load(patch[2*j]),um);cost.append(a+b);slacks.append(sl)
         f,length=prepare(d,sites,interval,cfg['knots'])
+        rawC=[x/s for x in C];inner=transverse(d,900,cfg['lo'],cfg['hi'])[0]
+        cm0=min((enc(bd)-sum(int(v)*w for v,w in zip(eq,rawC))).lower() for eq,bd in inner)
+        cm1=min((arb(int(k[3]))/Q-sum(int(v)*w for v,w in zip(k[:3],rawC))).lower() for k in f)
+        cm2=ar('3.77')+ar('5.4')*ar('.86')*j-norm([x-y for x,y in zip(rawC,O)])
+        assert min(cm0,cm1,cm2)>0
+        if j==1 and new:
+            first=np.load(spect[1]);cur=np.load(new[1]);cen=[];rads=[];bs=[]
+            for src,weight in [(first,dy(cur['former_fraction'])),(cur,arb(1))]:
+                for ctr,rad,w in zip(src['centers'],src['radii'],src['coeff']):
+                    if float(w)==0:continue
+                    cen.append(vec(ctr));rads.append(float(rad));bs.append(weight*dy(w))
+            mark_slack=min((dy(rr).cos()-dot(v,ctr)).lower() for v in um for ctr,rr in zip(cen,rads))
+            assert mark_slack>0
+            old=np.load(patch[2]);ADD=[]
+            for v,ax,sg in [('-2','4.465',1),('2.05','-4.54',-1)]:
+                x,z=front(d,ar(v));P=[s*x,s*(ar(ax)+sg*ar('.218'))+sg*R,s*z]
+                w=unit([x-y for x,y in zip(P,C)])
+                # The terminal ball point lies inside at the indicated raw front site.
+                assert sg*w[1]>0
+                cold=vec(old['center']);A=[vec(ai) for ai in old['quadratic']]
+                shift=dot(w,[dot(v,w) for v in A])*capval(w,cold,float(old['rad']))/2
+                shift+=sum(dy(b)*capval(w,vec(c),r) for b,c,r in zip(old['coeff'],old['other_centers'],old['other_radii']))
+                shift+=sum(b*capval(w,c,r) for b,c,r in zip(bs,cen,rads))
+                ADD.append(shift*w[1])
+            plus=ADD[0]-ADD[1]
+            low,ncell,dep=positive_radius(cen,rads,bs,R-cost[1]-ar('.1'))
+            print('DIRECTED FULL SPHERE RADIAL POSITIVITY',mark_slack,low,ncell,dep,'axial contribution',plus,flush=True)
         fp=lambda x:float(x.mid())
         def wider(x):return [float(np.nextafter(fp(x),-np.inf)),float(np.nextafter(fp(x),np.inf))]
         row=dict(scale=wider(s),R=wider(R),M=[0,0]);ok,detail=gate(d,marks,c,interval,row,virtual,f,length,12,(cfg['lo'],cfg['hi'],qs['parallel']))
@@ -88,8 +152,8 @@ def main():
         print('PROTECTED ENDPOINT',j, 'scale and radius',s,R,'cap norm',a,'donor norm',b,'dot clearance',sl,'exposure',detail,flush=True)
     D0=2*(ar('3.77')+rho0+cost[0])
     # Preserve both known solid axial witnesses, moved at most cost[1] per endpoint.
-    s,R=controls[1];qdiam=ar('9.441')*s+2*R-2*cost[1]
-    gap=(qdiam-D0)/2;assert gap>ar('.02') and D0<ar('9.7')
+    s,R=controls[1];qdiam=ar('9.441')*s+2*R+(plus if new else -2*cost[1])
+    gap=(qdiam-D0)/2;assert gap>ar('.01' if new else '.02') and D0<ar('9.7')
     signs=[];start=0
     for g in cfg['supports']:
         n=len(g['mat']);bd=signed_enclosure(endpoints[0][start:start+n],endpoints[1][start:start+n],g['weights'],g['sign'])
