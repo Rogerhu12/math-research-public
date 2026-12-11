@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c6e4d83eded9944003598eb7e732feee9c7a610b。
+最近读过 README 的提交：f4959faeb4daaf1c8413d125b43b7e7ff09df208。
 
 ## 近期已证明
+
+- [**R2119-full-local-descent-and-transfer-in-deep-cm-residue-discs**](results/R2119-full-local-descent-and-transfer-in-deep-cm-residue-discs.md) 已证明。好约化及相应深 CM 邻域的第 m 层，两项局部条件都已确定。全部不变标记类中，恰为前 m−1 层的饱和格能在 p 处全部提升为局部点。仅加法导数就给出每份末边空间 2p^(m−1)+1 个一级扩张后消失的 Weil–Châtelet 方向，均在 p 处检出。
 
 - [**R2119-the-forced-ternary-orientation-on-the-odd-pure-cubic-unit-line**](results/R2119-the-forced-ternary-orientation-on-the-odd-pure-cubic-unit-line.md) 已证明。整 B2 且 3∥p+1 时，在 J=6912c³(1−c³)、c 为奇整数的分支证明 k=−m、p∤c、c_m=0 并确定另一投影。反向支撑 L 在三处为立方，L 的每个素因子都使 2 成为局部立方。若 L≠1，其根基至少为常数倍 p^(4+δ)。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-twice-the-induction-precision-for-split-traces-and-the-dyadic-tate-period**](results/R2119-twice-the-induction-precision-for-split-traces-and-the-dyadic-tate-period.md) 已证明。在 Q(√−2) 诱导深度为 s 的二处分裂基本型商上，Tate 周期的 log₂(q)/(4ord₂(q)) 与 2 同余至深度 2s。每个好素数 ℓ≡1 mod8 的迹也确定至 2s，符号由固定二次剩余符号给出。只用 2p² 层的局部型，无需 Eisenstein 同余。
 
-- [**R2119-a-total-slope-bound-for-all-embeddings-over-a-fixed-fundamental-type**](results/R2119-a-total-slope-bound-for-all-embeddings-over-a-fixed-fundamental-type.md) 已证明。固定基本型的一个二进嵌入，对全部分裂 Eisenstein 新形式及其上方嵌入同时求和。各嵌入取所有 Frobenius 固定标记的最小斜率赋值 b 截至一，则 Σ(1−b)≤1。故每个轨道的平均 b 至少为 1−1/[F:E]。任一单位斜率迫使恰一个分裂提升且没有反号提升。
-
 ## 当前缺口和工作文件
 
-L=1 时严格单边支撑估计不适用，L 大时仍需控制全部接触素因子。投影消失不能推出实际点为零。
+深邻域只给出充分条件。若坏约化时第二级射影扩张已经有三维野惯性，循环跳跃的证明不能直接使用。
 
-检查高阶有序除法的局部类，同时把好约化层的乘法判别和加法判别合并。
+分别计算三维野惯性下第二层乘法和加法的实际截断，并与原有上界比较。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
