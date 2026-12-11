@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b08a026567f3f9cc634605f750c5a90d39953be9
+最近读过的提交：832135e313a5d60be49a41451d903619fc7f6fb2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1915：Isolated actual terminal vertices for many complete ramified logarithm sums
-
-在 w 远大于辅助素数的范围，取判别式 −w 上范数 t≡3 mod 4 的素理想源。借 j=1728 处的整四元格，证明当 qrt<√w 时每个 q 邻点在全部源与全部所选辅助素数中只有这一条边。几乎所有给定进度 w 同时有大量这样的 t 和 q。故保留实际终点时，各 q 的完整正号对数和在模掉所有原点误差后仍线性无关，尚需与指定 Y 配对。[完整证明](results/R1915-isolated-actual-terminal-vertices-for-many-complete-ramified-logarithm-sums.md)。
-
 ### R1916：An explicit nonzero annular derivative and infinitely many exterior primes on the marked 67-ray
 
 在研究素数67，原648标记与二层737个本原轨点给首指标2，三种精确运算得到第58对数导数57 mod 67。故所有充分高的原平凡驯角有号整数均含外素因子，单条研究射线产生无穷个不同外素数。[完整证明](results/R1916-an-explicit-nonzero-annular-derivative-and-infinitely-many-exterior-primes-on-the-marked-67-ray.md)。
@@ -38,3 +34,7 @@
 ### R1919：One sign on the whole inert auxiliary product and the full-depth diagonal comparison
 
 两张真实对角表的混合矩在偶层归一后皆有非零剩余级数。全辅助群上的开根符号因此统一。研究素数惯性且参考混合坐标为单位时，原通常主部无限迫对角坐标在实际深度整层消失。[完整证明](results/R1919-one-sign-on-the-whole-inert-auxiliary-product-and-the-full-depth-diagonal-comparison.md)。
+
+### R1920：Infinitely many primitive auxiliary tame rays inherit the nonzero marked 67 obstruction
+
+利用原67射线的57读数、完整辅助核分布和旋分塔内S单位的迹，把无穷外素传播到正密度变化的真实阶67驯角色。给出两向共同核，并证明独立增加辅助素因子时，至少一向能在每个高层检测到外素的比例指数趋一。[完整证明](results/R1920-infinitely-many-primitive-auxiliary-tame-rays-inherit-the-nonzero-marked-67-obstruction.md)。
