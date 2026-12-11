@@ -41,7 +41,7 @@
   ],
   "hinge": 0.0005,
   "radial_soft": 0.00015,
-  "continuation": "Use the accepted supports at three clocks, then vary both h and the nonplanar height z of each material latitude. Recover the entire physical longitude by arclength, remove both shared log scales analytically, and guard the actual horizontal slice normal curvature and both principal curvatures. Fit one common profile across the selected clocks and recheck it at all seventeen times.",
+  "continuation": "Use the accepted supports at three clocks, then vary both h and the nonplanar height z of each material latitude. Recover the entire physical longitude by arclength, remove both shared log scales analytically, and guard the actual horizontal slice normal curvature and both principal curvatures. Fit one common profile across the selected clocks and recheck it at all seventeen times. Check the full post-centering energy derivative below the 1e-8 scale where the near-active curvature penalties still dominate a centered difference. Keep the original threshold unchanged.",
   "polar_cutoff": 0.09,
   "physical_times": [
     0,
@@ -123,5 +123,13 @@
       "hinge": 0.003,
       "radial_soft": 0.001
     }
+  ],
+  "derivative_steps": [
+    5e-9,
+    2e-9,
+    1e-9,
+    6e-10,
+    3e-10,
+    1.5e-10
   ]
 }
