@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c51355f303973eeef356616c9c07d2e3f0df5a6d。
+最近已读公开根与本题 README 的提交：c4f22fd9726f1f6c5dbd5fdb215ef76c6e8dda95。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [同一闭球末初的整域135ppm](results/R940-two-actual-arclength-end-spheres-have-a-complete-tube-and-a-common-full-tensor-below-135-ppm.md) 两张真实物全域共g误<.000135，64316叶无余，D₀<2.989、两端reach≥.299、材签>.90670570、异像。尚缺内时刻、1ppm与固定解精化。
 
-[第二对闭球全域7.5ppm](results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md) 同材两真实端物，268710叶无余，D₀<2.989、两端reach≥.299、材签>.901894879、异像，同g误<7.5e−6。仍欠全程、1ppm及固定数据精化。
+[两实端的全时管及腰极保度量](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md) 同一7.5ppm端物全程嵌入，3073265叶无余，D₀<2.989、全时管≥.299、终材签>.901894879、异像。全腰两极与共同g全时一致，内盘误仍须改。
 
 [中心四分之一转与内时刻双位移](results/R940-an-involutive-half-path-with-one-center-metric-has-a-strict-interior-witness-for-both-required-motions.md) 同一固定材料角内，只解半条路径并对照不变中心g；终像可全等，严格端弦余量与腰谐波给同一内时刻的双签大位移和非全等。
 

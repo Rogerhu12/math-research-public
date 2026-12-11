@@ -526,3 +526,5 @@
 - 2026-12-11 18:41:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同角与转角三盘实算](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#three-real-disks-with-a-free-waist-and-with-signed-material-curvature) 放腰及鞍K后三时.00246914、25时.601629；固定材料角穿零三时.00074688、25时.404868，焦2.14475。须联改内时刻。 直接笛卡尔盘工作流已逐物更换继承输入并接时间区间管检查。
 
 - 2026-12-11 18:59:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[四转中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#a-single-fourfold-center-and-the-actual-quarter-reflected-end) 1276元160步，三钟对同一中心误.007698、25钟.905509，焦1.249846。已分5/9/17钟接连续加密与两端二阶数据局部化。 临时工作状态已从所提交的源和真盘恢复，直接盘工作流接入实际四转中心场并检查独立时钟。
+
+- 2026-12-11 19:04:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两实端的全时管及腰极保度量](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md) 同一7.5ppm端物全程嵌入，3073265叶无余，D₀<2.989、全时管≥.299、终材签>.901894879、异像。全腰两极与共同g全时一致，内盘误仍须改。 首验漏传单元左端已补，真时空叶全闭。
