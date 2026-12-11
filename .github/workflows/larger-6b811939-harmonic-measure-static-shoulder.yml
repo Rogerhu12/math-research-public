@@ -1,0 +1,318 @@
+name: Eliminate the angular clock by harmonic measure on one physical shoulder
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-harmonic-measure-static-shoulder.yml]
+permissions:
+  contents: read
+jobs:
+  whole:
+    name: Eliminate the angular clock by harmonic measure on one physical shoulder ${{ matrix.word }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        word: ["broad","resolved"]
+    env:
+      CAPACITY_WORD: ${{ matrix.word }}
+      STATIC_WORD: metric
+      OPEN_WORD: broad
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      JAX_ENABLE_X64: "true"
+      XLA_FLAGS: "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=fc377a3f3feafafbe79b974fed557bb330f2e546
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run the complete new parameter word
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          upstream=76e1e9218b8d9c4b3bdf2a29357028889ae8a3f3
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$upstream"
+          git -C "$RUNNER_TEMP/physical-reference" show "$upstream":.github/workflows/larger-6b811939-long-crossing-actual-sphere.yml > old.yml
+          python - <<'RESTORE'
+          from pathlib import Path
+          lines=Path('old.yml').read_text().splitlines()
+          for f,tag in [('four_turn_rim.py','TRUE_RIM'),('star_port_geometry.py','TRUE_GEOMETRY'),('crossing.py','CROSSING_SOURCE')]:
+              a=lines.index("          cat > "+f+" <<'"+tag+"'")+1
+              b=lines.index('          '+tag,a)
+              Path(f).write_text('\n'.join(line[10:] for line in lines[a:b])+'\n')
+          RESTORE
+          test "$(git hash-object crossing.py)" = decc3390a1abf1dc67e2ddf8e342b30aa34f69c8
+          test "$(git hash-object four_turn_rim.py)" = a45486b7b97a713bbf9804388d394f834f1d6793
+          test "$(git hash-object star_port_geometry.py)" = ac2782a287bb5d80b99775030240410f7eda7dca
+          python - <<'FROZEN_PARAMS'
+          from pathlib import Path
+          for name in ('four_turn_rim.py','star_port_geometry.py'):
+              p=Path(name);s=p.read_text();assert s.count('6.54')>0;s=s.replace('6.54','6.12')
+              if name=='four_turn_rim.py':
+                  old='gamma=-np.arcsin(.7)+(np.pi/2+np.arcsin(.7))*t';assert s.count(old)==1
+                  s=s.replace(old,'gamma=np.arcsin(15/17)')
+              p.write_text(s)
+          FROZEN_PARAMS
+          prior=581d17a13c2d9b4baa5503adf1ce493e7ede8ae0
+          git -C "$RUNNER_TEMP/physical-reference" fetch --quiet --depth=1 --filter=blob:none origin "$prior"
+          git -C "$RUNNER_TEMP/physical-reference" show "$prior":.github/workflows/larger-6b811939-frozen-four-turn-static-shoulder.yml > frozen.yml
+          python - <<'CACHE_STATIC'
+          from pathlib import Path
+          lines=Path('frozen.yml').read_text().splitlines();tag='STATIC_WORD_LITERAL'
+          a=lines.index("          cat > static_shoulder.py <<'"+tag+"'")+1
+          b=lines.index('          '+tag,a)
+          Path('static_shoulder.py').write_text('\n'.join(l[10:] for l in lines[a:b])+'\n')
+          CACHE_STATIC
+          test "$(git hash-object static_shoulder.py)" = 664415b623817ef427597036569f61595dce1c04
+          cat > capacity_shoulder.py <<'SHAPE_ADJOINT'
+          """Optimize the stationary physical annulus using one normal degree of freedom and harmonic measure."""
+          import json,os
+          from pathlib import Path
+          from math import comb
+          import numpy as np
+          import scipy.sparse as ss
+          from scipy.sparse.linalg import splu
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import minimize
+          import jax
+          jax.config.update('jax_enable_x64',True)
+          import jax.numpy as j
+          import static_shoulder as old
+          
+          TWO=2*np.pi
+          WORD=os.environ['CAPACITY_WORD']
+          smooth=lambda t:np.clip(t,0.,1.)**3*(10-15*np.clip(t,0.,1.)+6*np.clip(t,0.,1.)**2)
+          smooth1=lambda t:30*np.clip(t,0.,1.)**2*(1-np.clip(t,0.,1.))**2*((t>0)&(t<1))
+          
+          
+          def phys(u,q,n,m):
+              z=old.scalar_jets(0,u[:,None],q[:,None])[:,:,0]
+              ell=z[...,0];th,ph=z[...,1],z[...,2];ct=np.cos(th[0]);st=np.sin(th[0]);C=np.cos(ph[0]);S=np.sin(ph[0])
+              w=np.stack((C*ct,C*st,S),-1)
+              et=np.stack((-st,ct,0*st),-1);ep=np.stack((-S*ct,-S*st,C),-1)
+              wi=np.stack([(C*th[i])[:,None]*et+ph[i,:,None]*ep for i in (1,2)],1)
+              W=wi@wi.transpose(0,2,1);si=np.linalg.inv(W)
+              if np.min(np.sum(w*np.cross(wi[:,1],wi[:,0]),-1))<=0:raise ValueError('spherical chart orientation')
+              dw=[]
+              for i,k,h in [(1,1,3),(1,2,4),(2,2,5)]:
+                  a=th[i];b=th[k];v=ph[i];d=ph[k]
+                  dw.append((C*th[h]-S*(a*d+v*b))[:,None]*et+(ph[h]+C*S*a*b)[:,None]*ep
+                            -(v*d+C*C*a*b)[:,None]*w)
+              Gamma=np.einsum('ntc,knc->nkt',si@wi,np.stack(dw))
+              R=old.bs(u,n);A=old.spectral(q,m);basis=[]
+              for i,k in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+                  basis.append(np.einsum('ni,nj->nij',R[i],A[k]).reshape(len(u),-1))
+              return np.stack(basis),ell.T,tuple(map(j.asarray,(w,wi,si,W,Gamma)))
+          
+          
+          def state(z,geo):
+              w,wi,si,S,Gamma=geo
+              r=j.exp(z[:,0]);d=z[:,1:3]
+              dual=j.einsum('nij,nj->ni',si,d)
+              lapse=j.sqrt(1+j.sum(d*dual,-1))
+              normal=(w-j.einsum('ni,nic->nc',dual,wi))/lapse[:,None]
+              base=S+d[:,:,None]*d[:,None,:]
+              G=r[:,None,None]**2*base
+              # 2-dimensional inverse via Sherman--Morrison avoids differentiating an eigensystem.
+              bi=si-dual[:,:,None]*dual[:,None,:]/lapse[:,None,None]**2
+              gi=bi/r[:,None,None]**2
+              h=z[:,3:]-j.einsum('nki,ni->nk',Gamma,d)
+              h=h[:,j.array([0,1,1,2])].reshape(-1,2,2)-d[:,:,None]*d[:,None,:]-S
+              A=j.einsum('nij,njk->nik',bi,h)/(r*lapse)[:,None,None]
+              H=(A[:,0,0]+A[:,1,1])/2;K=A[:,0,0]*A[:,1,1]-A[:,0,1]*A[:,1,0]
+              k=j.abs(H)+j.sqrt(j.maximum(H**2-K,1e-20))
+              area=r*r*lapse*j.sqrt(S[:,0,0]*S[:,1,1]-S[:,0,1]**2)
+              return r[:,None]*w,normal,G,gi,k,area
+          
+          
+          def bern(u,d):
+              return j.stack([comb(d,k)*u**k*(1-u)**(d-k) for k in range(d+1)],-1)
+          
+          
+          class Mesh:
+              def __init__(self,nr,nq,n,m):
+                  self.nq=nq
+                  nodes=np.unique(np.r_[np.linspace(0,1,nr),.0004,.0015,.006,.017,.037,.963,.983,.994,.9985,.9996])
+                  self.nodes=nodes
+                  ids=np.arange(len(nodes)*nq).reshape(-1,nq)
+                  a=ids[:-1];b=ids[1:];v=np.roll(b,-1,axis=1);d=np.roll(a,-1,axis=1)
+                  self.tri=np.concatenate((np.stack((a,b,v),-1).reshape(-1,3),np.stack((a,v,d),-1).reshape(-1,3)))
+                  ix=self.tri; uq=np.arange(nq)*TWO/nq; step=TWO/nq
+                  u=np.tile((nodes[ix//nq]).mean(1),1)
+                  q=np.r_[np.tile(uq+step/3,len(nodes)-1),np.tile(uq+2*step/3,len(nodes)-1)]
+                  du=np.tile(np.repeat(np.diff(nodes),nq),2);self.ar=du*step/2
+                  D=np.zeros((len(ix),2,3));N=len(ix)//2
+                  D[:N,0]=[-1,1,0];D[:N,1]=[0,-1,1];D[N:,0]=[0,1,-1];D[N:,1]=[-1,0,1]
+                  D[:,0]/=du[:,None];D[:,1]/=step
+                  self.D=D;self.A=j.asarray(self.ar);self.jd=j.asarray(D)
+                  self.bas,self.init,self.ge=phys(u,q,n,m);self.nc=self.bas.shape[-1]
+                  self.ix=ids;self.free=np.arange(nq,ids.size-nq)
+                  self.hp,self.hn=map(j.asarray,old.hard(nq));self.J=j.asarray(old.J)
+                  self.radL=np.array([N+i for i in range(nq)]);self.radR=np.arange(N-nq,N)
+                  self.eval=jax.jit(lambda z:state(z,self.ge))
+                  self.obj=jax.jit(jax.value_and_grad(self.loss,argnums=(0,1,2)))
+                  self.act=jax.jit(jax.grad(self.action,argnums=0))
+                  self.rows=np.broadcast_to(ix[:,:,None],(len(ix),3,3)).reshape(-1)
+                  self.cols=np.broadcast_to(ix[:,None,:],(len(ix),3,3)).reshape(-1)
+          
+              def z(self,x):return self.init+np.einsum('kni,i->nk',self.bas,x)
+              def xyz(self,p,N):
+                  return j.concatenate((p,p@self.J.T,self.hp)),j.concatenate((N,N@self.J.T,self.hn))
+              def stiffness(self,W):
+                  k=np.einsum('nia,nij,njb->nab',self.D,W,self.D)*self.ar[:,None,None]
+                  return ss.coo_matrix((k.ravel(),(self.rows,self.cols)),shape=(self.ix.size,)*2).tocsr()
+              def potential(self,p):
+                  z=self.z(p);P,N,G,gi,k,a=self.eval(j.asarray(z))
+                  W=np.array(gi)*np.array(a)[:,None,None]
+                  A=self.stiffness(W);U=np.zeros(self.ix.size);U[self.ix[-1]]=1
+                  lu=splu(A[self.free][:,self.free].tocsc())
+                  U[self.free]=lu.solve(-(A@U)[self.free])
+                  xu=np.einsum('nia,na->ni',self.D,U[self.tri])
+                  C=float(np.sum(self.ar*np.einsum('ni,nij,nj->n',xu,W,xu)))
+                  if not C>0:raise ValueError('nonpositive capacity')
+                  return z,U,C,lu,xu,W,(P,N,G,gi,k,a)
+              def loss(self,z,beta,U,ix,weight):
+                  P,N,G,gi,k,a=state(z,self.ge)
+                  xu=j.einsum('nia,na->ni',self.jd,U);norm=j.einsum('ni,nij,nj->n',xu,gi,xu)
+                  f=-j.log(j.maximum(norm,1e-25));B=bern(j.mean(U,axis=1),len(beta)-1)
+                  residual=f-B@beta
+                  soft=lambda x:j.sqrt(1+x*x)-1
+                  w=self.A*a;w=w/j.sum(w)
+                  flux=a*j.einsum('ni,ni->n',gi[:,0],xu)
+                  clock=0.
+                  for ix0 in (self.radL,self.radR):
+                      val=flux[ix0];clock+=j.mean(soft(2*(val/(j.mean(val)+1e-14)-1)))
+                  p,n=self.xyz(P,N);d=p[ix]-p[:,None];dd=j.sum(d*d,-1)
+                  ratio=j.where(dd>1e-14,1.984*j.abs(j.sum(d*n[:,None],-1))/j.maximum(dd,1e-14),0.)
+                  return (j.sum(w*soft(3*residual))+.02*j.max(soft(3*residual))+.15*clock
+                          +weight*(j.sum(w*soft(j.maximum(k*.992-1,0)))+j.mean(soft(j.maximum(ratio-1,0))))
+                          +2*j.max(j.maximum(j.linalg.norm(p,axis=1)-4.92,0.))**2)
+              def action(self,z,xu,xa):
+                  _,_,_,gi,_,a=state(z,self.ge)
+                  return j.sum(self.A*a*j.einsum('ni,nij,nj->n',xu,gi,xa))
+              def evaluate(self,X,pairs,weight):
+                  p=X[:self.nc];b=X[self.nc:];z,U,C,lu,xu,W,v=self.potential(p)
+                  val,(dz,db,du)=self.obj(j.asarray(z),j.asarray(b),j.asarray(U[self.tri]),j.asarray(pairs),weight)
+                  rhs=np.bincount(self.tri.ravel(),weights=np.array(du).ravel(),minlength=len(U))
+                  adj=np.zeros_like(U);adj[self.free]=lu.solve(rhs[self.free],trans='T')
+                  da=self.act(j.asarray(z),j.asarray(xu),j.asarray(np.einsum('nia,na->ni',self.D,adj[self.tri])))
+                  dp=np.einsum('kni,nk->i',self.bas,np.array(dz-da))
+                  return float(val+1e-5*(p@p)),np.r_[dp+2e-5*p,np.asarray(db)]
+              def initialize(self):
+                  p=np.zeros(self.nc);z,U,C,lu,xu,W,v=self.potential(p)
+                  P,N,G,gi,k,a=v;B=np.array(bern(U[self.tri].mean(1),7))
+                  beta=np.linalg.lstsq(B,-np.log(np.einsum('ni,nij,nj->n',xu,np.asarray(gi),xu)),rcond=1e-12)[0]
+                  return np.r_[p,np.clip(beta,-16,16)]
+              def conjugate(self,xu,W,C):
+                  f=np.einsum('nij,nj->ni',W,xu)*TWO/C
+                  Y=np.stack((-f[:,1],f[:,0]-1),-1)
+                  A=self.stiffness(np.broadcast_to(np.eye(2),(len(Y),2,2)))
+                  rhs=np.bincount(self.tri.ravel(),weights=(np.einsum('nia,ni->na',self.D,Y)*self.ar[:,None]).ravel(),minlength=self.ix.size)
+                  phi=np.zeros(self.ix.size);phi[1:]=splu(A[1:,1:].tocsc()).solve(rhs[1:])
+                  return phi.reshape(self.ix.shape)
+          
+          
+          def circle_spline(nodes,z,u,q):
+              ff=np.fft.rfft(z,axis=1)/z.shape[1]
+              modes=np.arange(ff.shape[1]);fac=np.ones(len(modes))*2;fac[0]=1
+              if z.shape[1]%2==0:fac[-1]=1
+              ee=np.exp(1j*q[:,None]*modes)*fac
+              B=CubicSpline(nodes,ff,axis=0);v=B(u);dv=B(u,1)
+              return np.stack(((v*ee).sum(1).real,(dv*ee).sum(1).real,(v*ee*(1j*modes)).sum(1).real),-1)
+          
+          
+          def register(M,X,n,m,hi):
+              z,U,C,lu,xu,W,v=M.potential(X[:M.nc]);w=M.conjugate(xu,W,C);u0=M.nodes;U=U.reshape(M.ix.shape)
+              aq=M.nq*(2 if hi else 1)
+              q0=np.arange(aq)*TWO/aq;u=np.unique(np.r_[u0,np.linspace(0,1,(2 if hi else 1)*len(u0))])
+              if hi:
+                  centres=[]
+                  for j0 in range(4):
+                      k,h,cc,s,B,S,u_,b,*_=old.g.ref.constants(0,j0)
+                      for x in (j0*6.12+b+k*1.04,(j0+1)*6.12-b+k*1.04):
+                          centres.extend(x/old.g.HC+np.array([-.00009,0,.00009]))
+                  q0=np.unique(np.r_[q0,np.mod(centres,TWO)])
+              uu,qq=np.meshgrid(u,q0,indexing='ij');u=uu.ravel();q=qq.ravel()
+              ba,ell,ge=phys(u,q,n,m);zt=ell+np.einsum('kni,i->nk',ba,X[:M.nc])
+              P,N,G,gi,k,a=state(j.asarray(zt),ge)
+              width=.075
+              gu=(u-.00025)/width;gv=(1-u-.00025)/width
+              cut=smooth(gu)*smooth(gv);dcut=(smooth1(gu)*smooth(gv)-smooth(gu)*smooth1(gv))/width
+              def reg(Z):
+                  T=circle_spline(u0,Z,u,q);s=CubicSpline(u0,Z.mean(1));z=s(u);d=s(u,1)
+                  return np.stack((z+cut*(T[:,0]-z),d+dcut*(T[:,0]-z)+cut*(T[:,1]-d),cut*T[:,2]),-1)
+              ua=reg(U);va=reg(w);va[:,0]+=q;va[:,2]+=1
+              J=np.stack((ua[:,1:],va[:,1:]),1);det=np.linalg.det(J)
+              valid=det>1e-8
+              lift=np.array(bern(ua[:,0],7))@X[M.nc:];eta=np.exp(np.clip(lift,-30,30))
+              G=np.array(G);invg=np.linalg.inv(J[valid])
+              actual=invg.transpose(0,2,1)@G[valid]@invg
+              a0=C/TWO;target=np.array([[1,0],[0,a0*a0]])[None]*eta[valid,None,None]
+              e=(actual-target)/(eta[valid,None,None]*np.array([[1,a0],[a0,a0*a0]])[None])
+              yy,nn=map(np.array,M.xyz(P,N));ix,peak=old.c.hard_ratio(yy[None],nn[None],.992)
+              return dict(capacity=C,positive=int(valid.sum()),nodes=len(det),min_jac=float(det.min()),
+                          registered_gram=abs(e[:,[0,0,1],[0,1,1]]).max(0).tolist() if valid.any() else [],
+                          radius=float(np.linalg.norm(yy,axis=1).max()),curvature=float(k.max()),ordered=peak[0],
+                          physical_support=float(np.sum(yy*nn,axis=1).min())),U,w
+          
+          
+          def main():
+              n,m,it=(15,5,60) if WORD=='broad' else (19,7,75)
+              M=Mesh(29 if WORD=='broad' else 39,40 if WORD=='broad' else 56,n,m)
+              X=M.initialize();logs=[];audits=[];initial=register(M,X,n,m,False)[0]
+              for weight in (.003,.035):
+                  _,_,_,_,_,_,v=M.potential(X[:M.nc]);P,N=map(np.asarray,M.xyz(v[0],v[1]))
+                  ix=old.c.hard_ratio(P[None],N[None],.992)[0][0]
+                  fun=lambda x:M.evaluate(x,ix,weight)
+                  if not logs:
+                      u=np.cos(np.arange(len(X))*.731);u/=np.linalg.norm(u)
+                      f,grad=fun(X);step=2e-6
+                      check=(fun(X+step*u)[0]-fun(X-step*u)[0])/(2*step)
+                      analytic=float(grad@u);rel=abs(analytic-check)/max(1,abs(analytic),abs(check))
+                      print('ADJOINT',analytic,check,rel,flush=True)
+                      if not np.isfinite(rel) or rel>.035:raise ValueError('elliptic shape adjoint mismatch')
+                  bounds=[(-.60,.60)]*M.nc+[(-16.,16.)]*8
+                  r=minimize(fun,X,jac=True,method='L-BFGS-B',bounds=bounds,options=dict(maxiter=it,maxls=30,maxcor=12,ftol=1e-13))
+                  X=r.x;logs.append([int(r.nit),float(r.fun),str(r.message)])
+                  fine=Mesh(2*len(M.nodes)-1,2*M.nq,n,m)
+                  a,U,w=register(fine,X,n,m,True);audits.append(a)
+                  out=dict(word=WORD,adjoint_relative=rel,initial=initial,steps=logs,independent=audits)
+                  Path('capacity-shoulder.json').write_text(json.dumps(out,allow_nan=False)+'\n')
+                  np.savez_compressed('capacity-shoulder.npz',controls=X,potential=U,conjugate_correction=w,nodes=fine.nodes)
+                  print('CAPACITY_FIT',json.dumps(out,allow_nan=False),flush=True)
+          
+          
+          if __name__=='__main__':main()
+          SHAPE_ADJOINT
+          test "$(git hash-object capacity_shoulder.py)" = 351afd7c684820647a89b1456643db5559d6dc2e
+          python -m pip -q install --only-binary=:all: numpy==2.2.6 scipy==1.15.3 'jax[cpu]==0.4.38'
+          python -u capacity_shoulder.py
+          wc -c capacity-shoulder.json capacity-shoulder.npz
+          sha256sum capacity-shoulder.json capacity-shoulder.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: static-capacity-shoulder-${{ matrix.word }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/capacity-shoulder.json
+            ${{ runner.temp }}/capacity-shoulder.npz
+            ${{ runner.temp }}/capacity_shoulder.py
+          retention-days: 90
