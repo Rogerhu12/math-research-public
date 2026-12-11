@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-exactly-one-relation-on-each-higher-sphere-of-multiplicative-projections**](results/R2119-exactly-one-relation-on-each-higher-sphere-of-multiplicative-projections.md) 已证明。在全部实际异常对上，固定距离一的乘法投影独立。距离 m≥2 时唯一关系为全体顶点求和等于零，且原点投影独立于该层。第一同余核一维时，多余关系被精确深度 p²−1 排除，并得到有非零 p 赋值的下降类。
+
+同一球面的乘法投影已确定。相邻层模 p 的交还差一条全和在全 Kummer 上是否属于下一层的检验。 在满射影分点覆盖上修正全和的加法分量，比较下降后的紧曲线类和非分裂剩余表示。
+
 [**R2119-every-marking-difference-moves-to-the-next-sphere-modulo-p**](results/R2119-every-marking-difference-moves-to-the-next-sphere-modulo-p.md) 已证明。把同源树的每条边反向，再用完全相同的下降公式，得到系数为行列式的 p−3 次幂的矩阵。每个顶点全部标记差均模 p 进入下一层的末次差分空间，故相邻层饱和商的维数下界额外乘 p−2。原始顶点的标记差也在内。
 
 还差每个顶点至多一个方向来确定相邻层的全部交。仅有标记差被吸收，不能据此消去原点具有的乘法投影。 计算逐顶点乘法投影的全部关系，考察可除点能否新增有理点约束。
