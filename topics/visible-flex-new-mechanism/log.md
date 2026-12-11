@@ -534,3 +534,5 @@
 - 2026-12-11 19:23:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共中心加时与局部化](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#independent-off-center-disks-and-compact-boundary-accelerations) 九真盘共中心误.004215、焦.978197、共同价.003335。时多项式越过转率保护，已从九盘续分段真加点。 脚本由紧支撑九盘实值恢复，改按真实中时误差逐段插点。
 
 - 2026-12-11 19:29:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[材料角修正与独立转角盘](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#material-angular-correction-versus-independent-moving-longitude-poses) 6938元50步后53钟价.0302773、焦1.01356；独立十七盘加至49钟误.258327。改由非四转穿零三盘接紧支撑多时。 直接盘工作流转接穿零三盘。
+
+- [真实两端的光滑球图与十八步物形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#smooth-centered-charts-on-the-certified-family-and-a-separate-physical-continuation)。42段全管球两端的独网协方差谱差.07322578，1ppm旋转必要预算同网.03965816；此无标信号需整域包围。另18步真实物改独网全谱.09851至10.42549，两号材幅2.44240/2.91773，不能继承父证。
