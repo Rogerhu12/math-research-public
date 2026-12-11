@@ -1034,6 +1034,16 @@ def separate_registered_heights(parent,current,field,coef,limits,aux,checkpoint=
         J=np.stack(actual_jets);D3=np.stack(all_moves)
         active,details,axes=select_directions(mix,np.column_stack((y,v)),J,D3,blocks);kept.extend(active)
         axial["selected"]=details;axial["physical_fit"]=fit_coframes(J,D3,blocks,coef,limits,axes)
+        if checkpoint is not None:checkpoint(dict(material_tests=len(y),selected=report,free_world_axes=axial,actual_height_reconstruction_error=reconstruction_error))
+        from r940_extend_one_free_world_line_or_plane_to_all_protected_waist_marks_and_fit_the_result_on_the_actual_fifth_sphere import evaluate as fit_waist_stars
+        gfile=next(aux.rglob("proved_all_waist_distance_star_of_the_actual_initial_world_and_true_terminal_chord.json"))
+        lower=json.loads(gfile.read_text())
+        from r940_enclose_the_winning_off_axis_waist_pair_and_each_short_initial_world_chord_in_the_actual_fifth_cap import ar
+        radius=float(lower["required_reach"][0])
+        if not 0<ar(radius)<ar(lower["initial_diameter_lower"][0])/10:raise ArithmeticError("protected waist diameter lower bound")
+        stars,suggested=fit_waist_stars(parent,current,field,coef,limits,mix,blocks,axes,radius,common,dual_rows)
+        if suggested is not None:stars["physical_proposal_coefficients"]=suggested.tolist()
+        axial["protected_waist_position_extensions"]=stars
     except (ArithmeticError,ValueError,TypeError,np.linalg.LinAlgError) as exc:axial["unresolved"]=str(exc)
     if checkpoint is not None:checkpoint(dict(material_tests=len(y),selected=report,free_world_axes=axial,actual_height_reconstruction_error=reconstruction_error))
     triples,tri_report=three_height_feet(parent,current,field,coef,aux)
@@ -1377,6 +1387,7 @@ def main(root,aux,out):
             if item.get("conditional_epsilon_lower") is None:continue
             for pair,p0 in zip(item["material"],item["initial"]):
                 picked.append(dict(material=pair,initial_world=p0,absolute_coordinate_tolerance_exponent=item["position_error_exponent"]))
+        picked.extend(heights.get("free_world_axes",{}).get("protected_waist_position_extensions",{}).get("initial_enclosure_requests",[]))
         selected=picked or tests[:1]
         if selected:
             unique={tuple(q):x for row in selected for q,x in zip(row['material'],row['initial_world'])}
@@ -1394,6 +1405,8 @@ def main(root,aux,out):
         if candidate is not None:search(candidate,'all horizontal coordinates eliminated from the actual registered heights')
         fitted=heights.get("free_world_axes",{}).get("physical_fit",{}).get("physical_proposal_coefficients")
         if fitted is not None:search(np.asarray(fitted),"integrable coframe fit in the selected world line or plane")
+        candidate=heights.get("free_world_axes",{}).get("protected_waist_position_extensions",{}).get("physical_proposal_coefficients")
+        if candidate is not None:search(np.asarray(candidate),"full cap fit to the projected ball centers of the fixed protected waist")
     except (ValueError,ArithmeticError,np.linalg.LinAlgError) as exc:
         record['full_horizontal_world_elimination_from_thirteen_heights']={'unresolved':str(exc)};save()
     for j in range(5):
