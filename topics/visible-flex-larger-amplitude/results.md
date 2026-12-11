@@ -370,3 +370,5 @@
 - [R1769](results/R1769-two-rigid-annuli-force-incompatible-lengths-through-any-exterior-passage.md) excludes any exact or metric-tolerant closure with the two rigid annuli of R1765 in their stated radius range. Five initial chords force a path below 2.314 whose final length exceeds 2.315 by projection and winding.
 
 - [R1806](results/R1806-forced-time-exponent-and-full-polar-spectrum.md) A resolved rotating second harmonic with nonzero initial slope forces the scale (ky)² and the arctangent law. On the .001 tilted disk all angular orders through 16 give nine-frame sampled three-entry error below 8.85 ppm to y=2, still above target.
+
+- [R1768](results/R1768-a-growing-polar-solution-for-the-adjustable-physical-mothers.md) proves the growing physical pole for the adjustable endpoint family and tests seven meridian controls shared across all phases of the whole angular-metric construction.

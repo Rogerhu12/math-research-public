@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 4b1025c4c4d0dca365963ab116e1f6a44d2f940c
+Latest README comparison: 2b9deafad02da2b9380fda012353b44c1e31bbcb
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c9f249d7af4b5cdd2e26f0c5fb1b0ff10b18ce3f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -29,3 +29,5 @@ Latest README comparison: 4b1025c4c4d0dca365963ab116e1f6a44d2f940c
 [R1769](results/R1769-two-rigid-annuli-force-incompatible-lengths-through-any-exterior-passage.md) excludes any exact or metric-tolerant closure with the two rigid annuli of R1765 in their stated radius range. Five initial chords force a path below 2.314 whose final length exceeds 2.315 by projection and winding.
 
 [R1806](results/R1806-forced-time-exponent-and-full-polar-spectrum.md) A resolved rotating second harmonic with nonzero initial slope forces the scale (ky)² and the arctangent law. On the .001 tilted disk all angular orders through 16 give nine-frame sampled three-entry error below 8.85 ppm to y=2, still above target.
+
+[R1768](results/R1768-a-growing-polar-solution-for-the-adjustable-physical-mothers.md) proves the growing physical pole for the adjustable endpoint family and tests seven meridian controls shared across all phases of the whole angular-metric construction.
