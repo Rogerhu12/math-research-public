@@ -633,4 +633,10 @@ d\times Rb=pb\bar q+qb\bar p,\qquad |d|^2=4|p|^2 .
 \[
  (1+\eta z)(1-\sigma^2z^2,\ i(1+\sigma^2z^2),\ 2\sigma z)\,dz,\qquad \eta=0,\ \sigma,\ i\sigma .
 \]
-取原函数在零处为零。把三个原函数作非负组合，系数和至多一，在各时刻仅乘该球共同的单位复相位再取实部。空间刚框把首轴指向 \(O-c\)，幅度乘 \(|O-c|\)。在初相位零时，任何单项原函数除以 \(\chi\) 后与单位首轴之差小于 \(8\sigma\)（分别积分三个至多三次的多项式，使用 \(|z|\le(1+\sigma)\chi\)）。因此初形变化是原点与已证凸包内点的凸组合，初径上界保留。所有时刻的位移微分平方完全相同，这是复微分与自身的双线性内积恒为零以及各球互离的直接结果。完整新第一形的时间差因而对全部实空间系数仿射。实际管、末标量以及混合第一形各自仍依赖所取世界系数。[关联盘通式](R940-a-compact-material-pullback-of-an-associated-minimal-disk-changes-the-closed-world-with-an-identical-quadratic-tensor-at-every-time.md)；[本球显式位置、两喷及真足实现](../scripts/r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull.py)。
+取原函数在零处为零。把三个原函数作非负组合，系数和至多一，在各时刻仅乘该球共同的单位复相位再取实部。空间刚框把首轴指向 \(O-c\)，幅度乘 \(|O-c|\)。在初相位零时，任何单项原函数除以 \(\chi\) 后与单位首轴之差小于 \(8\sigma\)（分别积分三个至多三次的多项式，使用 \(|z|\le(1+\sigma)\chi\)）。因此每个新初位置是该材料点的旧位置与已证凸包内点的凸组合，初径上界保留。所有时刻的位移微分平方完全相同，这是复微分与自身的双线性内积恒为零以及各球互离的直接结果。完整新第一形的时间差因而对全部实空间系数仿射。实际管、末标量以及混合第一形各自仍依赖所取世界系数。[关联盘通式](R940-a-compact-material-pullback-of-an-associated-minimal-disk-changes-the-closed-world-with-an-identical-quadratic-tensor-at-every-time.md)；[本球显式位置、两喷及真足实现](../scripts/r940_continue_the_attained_fifth_sphere_by_compact_associated_minimal_disks_inside_its_certified_initial_hull.py)。
+
+同一构造可覆盖整个软帽带。设实际不动柱的水平截面包含圆盘 \(B_\rho(0)\)，半高为 \(H>0\)。固定水平单位向量 \(h\)，以 \(e_z,h,k=e_z\times h\) 为正交框。对共同初面用世界坐标定义
+\[
+ z=\chi\,[-X_0\cdot e_z+iX_0\cdot h]/S,\qquad S\ge\sup|X_0|.
+\]
+取非负五次光滑钟 \(\chi\le1\)，在硬柱上方的一条正宽领恒零，且其非零集包含在 \(|X_0\cdot k|<.9\rho\)。现在复原函数乘实幅 \(S\)。取 \(\sigma\le\min(1/32,H/(12S),\rho/(120S))\)。在 \(\chi\ne0\) 处，初位置加上平盘主项除以 \(\chi\) 正是 \((X_0\cdot k)k\)。对上述三支原函数用 \(|z|\le\chi\) 逐项积分，余项的三分量分别不超过 \(.52\sigma S,.52\sigma S,1.022\sigma S\)，合成长度小于 \(1.27\sigma S\)。因而各初候选的凸组合端都在 \(B_\rho(0)\times[-H,H]\)。初径和硬标由真实圆柱保证。正宽支持可以穿过多个材料环，三个分量随时皆可变化。程序以 128 个实际腰标组成的内接多边形给出保守内径，并用两条相差直角的世界水平轴在同一已存帽上独立计算。
