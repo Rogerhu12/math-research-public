@@ -71,3 +71,20 @@ Four actual fields were integrated through five phases with the spatial tangent 
 Each field was also tested with four nonzero amplitudes of the transported free-exterior displacement. On the fourth field, amplitude \(.09\) reduced the largest sampled relative error to \(36.99542\), while its sampled ordered two-foot ratio at radius \(.88402\) reached \(15.41086\). Even amplitude \(.025\) reached \(2.43055\). These changed shells require their own geometric evaluation. The full sphere still requires joint correction of its physical motion and material map for the common-metric criterion.
 
 Reproduction uses the [sphere flow source](../scripts/r940_move_the_entire_free_material_sphere_by_a_positive_flow_and_carry_the_physical_offsets.py) and [flow and displacement parameters](../computations/20261211-global-material-flow-matching-the-entire-rolling-patch-and-changing-the-free-shell.json). The untracked complete inputs for subsequent physical updates are the twenty position, derivative, and flow arrays from run 48698275929, job 149687221916, artifact 16479863327, ZIP SHA-256 84dca85eac3357e9229ab339ba05f4ef9d7f9696070e7ef410c65c9d09268967.
+
+
+## Actual time-dependent Cartesian fields on the free exterior
+
+Starting from the fourth sphere flow with zero added displacement, set \(X(t,v)=X_{\rm flow}(t,v)+\sum_j b_j(v)c_j(t)\). The material functions are fourth powers of positive quadratic cap bumps on the unit sphere, multiplied by the complement of the protected cutoff. Every vector coefficient has three physical components. The coefficients at the five phases are connected by a quintic step flat to second order at its endpoints. The initial position stays fixed. Each differential is obtained from this position field.
+
+Writing \(D=dX\) in an orthonormal material frame and \(A=DR_0^{-1}\), the two spectral residuals are \(2\log\sigma_i(A)\), with \(R_0^TR_0\) the actual initial Gram. For an ordered pair \(\Delta=X_j-X_i\) the signed two-foot price is \(C=2rN_i\cdot\Delta/|\Delta|^2\). Under a vector coefficient change in material bump \(b\), its row in the derivative is
+\[
+ \frac{2r}{|\Delta|^2}
+ \left[N_i\{b_j-b_i-db_iD_i^+\Delta\}
+ -\frac{C}{r}(b_j-b_i)\Delta\right].
+\]
+Here \(D_i^+\) is the left pseudoinverse and \(N_i\) the unit normal. This includes the change in that normal.
+
+The four noninitial phases accepted 14, 14, 11 and 8 actual physical steps. On the combined previous and fresh directions, the relative upper spectral error at the terminal phase decreased from \(44.68634\) to \(44.33155\); the least eigenvalue there decreased from \(.0186234\) to \(.0079548\). At half phase the independent ordered two-foot test reached \(3.12146\) at \(r=.88402\). At the new phase \(t=.875\) the separate 157-direction audit found a sample eigenvalue \(8.6771\,10^{-5}\) and two-foot price \(2.12232\). These numbers concern the changed Cartesian fields. The previously certified tube was obtained on the zero-addition body.
+
+The [time-dependent physical source](../scripts/r940_change_the_free_gated_sphere_with_transverse_cartesian_fields_and_price_the_true_signed_two_foot_derivatives.py) and [fixed parameters](../computations/20261211-time-dependent-free-cartesian-fields-on-the-gated-rolling-world.json) reconstruct the fields. Their fitted coefficient arrays are in run 48699580444, job 149695483970, artifact 16480084645, ZIP SHA-256 71d9a01161f6d8ed96cd460045889398aee46e74310bd912458c000cb3fef81f.
