@@ -33,7 +33,7 @@ class Latitude:
         knots=np.asarray(cfg["knots"])
         spl=BSpline(np.r_[[0.]*5,knots,[1.]*5],np.eye(len(knots)+4)[:,3:-3],5)
         modes=cfg["modes"]+1
-        self.p=modes*spl.c.shape[1];self.d=2*self.p
+        self.p=modes*spl.c.shape[1];self.d=2*self.p+2
         freq=2*np.arange(modes)
         ops=[]
         self.ij=[(0,0),(1,0),(0,1),(2,0),(1,1),(0,2),(2,1),(1,2),(0,3)]
@@ -50,7 +50,7 @@ class Latitude:
         motion=np.zeros(12);motion[[2,4,6]]=np.array([25,-168,143])*cfg["motion"]/336
         R=np.polynomial.Polynomial
         origin=R([1,0,0,-10,15,-6]);pole=R([0,0,0,4,-7,3])
-        fade=R([0,0,.5,-1,.5]);rate=cfg["fade"]
+        fade=R([0,0,.5,-1,.5])*(1-R([0,1])**8);rate=cfg["fade"]
         radial=R([1,-1])
         # Evaluate the polar endpoint polynomials in 1-v to avoid loss.
         origin=origin(radial);pole=pole(radial);fade=fade(radial)
@@ -70,8 +70,26 @@ class Latitude:
                 z=s*H*L**i*np.cos(L*(1-y)-i*np.pi/2) if j==0 else 0.*y
                 rows.append(np.repeat(z,len(a)))
             self.B.append(np.stack(rows))
+        # Preserve the Hessian determinant and allow both actual pole heights.
+        self.jets0=[]
+        h=R([1,0,0,-10,15,-6])
+        e=R([0,0,.5,-1.5,1.5,-.5])
+        for i,j in self.ij[:6]:
+            a0=(-1)**i*h.deriv(i)(1-y)
+            a1=-H*L*L*(-1)**i*e.deriv(i)(1-y)
+            v0=np.full(len(a),float(j==0))
+            v1=2**j*np.cos(2*a+j*np.pi/2)
+            self.jets0.append(np.stack([np.outer(a0,v0).ravel(),np.outer(a1,v0).ravel(),np.outer(a1,v1).ravel()]))
+        self.jets0=np.stack(self.jets0)
+        self.omega=np.sqrt(len(self.w)*self.w)
     def jets(self,t,x):
-        return self.B[0]+t*self.B[1]+np.stack([O@(x[:self.p] if i<9 else x[self.p:]) for i,O in enumerate(self.O)])
+        eta=x[-1]
+        if abs(eta)>3:raise ValueError("height shear")
+        C=np.cosh(eta);S=np.sinh(eta)
+        X=self.B[0]+t*self.B[1]+np.stack([O@(x[:self.p] if i<9 else x[self.p:-2]) for i,O in enumerate(self.O)])
+        X[9:]+=np.einsum("ijk,j->ik",self.jets0,[x[-2],C-1,S])
+        self.tail=np.stack([self.jets0[:,0],S*self.jets0[:,1]+C*self.jets0[:,2]],axis=-1)
+        return X
     def local(self,x,initial,info=False):
         cfg=self.cfg
         H,U,A,V,B,T,C,D,E,Z,W,Q,Y,J,L=x
@@ -123,7 +141,7 @@ class Latitude:
         if info:
             return u[:,:,0],np.log(f[:,0,0]),S[:,:,0],self.local(X,t==0.,True)
         # Replicate the single log-circumference residual across all longitudes.
-        vals=np.r_[cfg["speed"]*u.ravel(),cfg["circumference"]*np.repeat(np.log(f).ravel(),n),
+        vals=np.r_[cfg["speed"]*(self.omega[None,:,None]*u).ravel(),cfg["circumference"]*np.repeat(np.log(f).ravel(),n),
                    cfg["shear"]*V.ravel(),base[4:].ravel()]
         if not jac:return vals
         derivatives=[]
@@ -135,13 +153,13 @@ class Latitude:
         def linear(j):
             O=self.O
             def weighted(i):return O[i].multiply(derivatives[j,i,:,None])
-            R=sp.hstack([sum(weighted(i) for i in range(9)),sum(weighted(i) for i in range(9,15))],format="csr")
+            R=sp.hstack([sum(weighted(i) for i in range(9)),sum(weighted(i) for i in range(9,15)),sp.csr_matrix(np.einsum("ij,ijk->jk",derivatives[j,9:],self.tail))],format="csr")
             return R
         du,dl,dp,db=[linear(i).toarray().reshape(m,n,self.d) for i in range(4)]
         df=self.mean(dl);dg=self.mean(dp)
         dS=db-self.integrate(dp)+self.integrate(dl)*(g/f)+a*((dg-g/f*df)/f)
         dV=np.exp(-u)*(dS-S*du)
-        matrices=[cfg["speed"]*du.reshape(-1,self.d),
+        matrices=[cfg["speed"]*(self.omega[None,:,None]*du).reshape(-1,self.d),
             cfg["circumference"]*np.repeat((df/f)[:,0,:],n,axis=0),
             cfg["shear"]*dV.reshape(-1,self.d)]
         # Accumulate geometry separately without densifying its derivative.
@@ -151,7 +169,7 @@ class Latitude:
         for i,M in enumerate(matrices):
             H+=M.T@M
             gradient+=M.T@vals[i*self.n:(i+1)*self.n]
-            if i<2:local.append(np.mean(M.reshape(m,n,self.d),axis=1))
+            if i<2:local.append(np.mean(M.reshape(m,n,self.d)*(self.omega[None,:,None] if i==0 else 1.),axis=1))
         return vals,H,gradient,np.vstack(local)
 
 class Family:
@@ -174,12 +192,13 @@ class Family:
             else:f=result
             values.append(f)
         m=len(values)*o.na
-        mean=np.mean([z[:2*n].reshape(2*o.ny,o.na).mean(axis=1) for z in values],axis=0)
+        projector=np.vstack([np.tile(o.omega,(o.ny,1)),np.ones((o.ny,o.na))])
+        mean=np.mean([(z[:2*n].reshape(2*o.ny,o.na)*projector).mean(axis=1) for z in values],axis=0)
         if jac:
             D=np.mean(J,axis=0)
             H-=m*(D.T@D)
             gradient=gradient.ravel()-m*(D.T@mean)
-        residual=np.repeat(mean,o.na)
+        residual=(mean[:,None]*projector).ravel()
         for f in values:f[:2*n]-=residual
         y=np.concatenate(values)
         loss=float(y@y);peak=float(np.max(abs(y)))
@@ -203,7 +222,7 @@ def report(cfg,x,kn,clocks,angular,off,fit_clocks):
     y=marks(cfg,off);o=Latitude(cfg,y,angular)
     interpolator=CubicSpline(kn,x.reshape(-1,o.d),axis=0)
     values={t:o.evaluate(t,interpolator(t),info=True) for t in np.unique(np.r_[clocks,fit_clocks])}
-    L=np.exp(np.mean([values[t][0] for t in fit_clocks],axis=(0,2)))
+    L=np.exp(np.mean([values[t][0]@o.w for t in fit_clocks],axis=0))
     J=np.exp(np.mean([values[t][1] for t in fit_clocks],axis=0))
     rows=[]
     for t in clocks:
@@ -273,10 +292,11 @@ def main():
         assert np.max(abs(data["times"][idx]-kn))<1.e-14
         h=data["restored"][idx]
         x=np.hstack([h,np.zeros_like(h)]).ravel()
+    if "pole_release" not in data:x=np.column_stack([x.reshape(len(kn),-1),np.zeros((len(kn),2))]).ravel()
     def save(file,x,**kw):
         temp=out/"height.tmp"
         with temp.open("wb") as f:
-            np.savez_compressed(f,X=x,physical_times=kn,variable_height=True,
+            np.savez_compressed(f,X=x,physical_times=kn,variable_height=True,pole_release=True,
                 fit_clocks=np.array(cfg["times"]),**kw)
         temp.replace(file);return hashlib.sha256(file.read_bytes()).hexdigest()
     reports=[]
@@ -298,7 +318,7 @@ def main():
         rows,y,L,J=report(cfg,x,kn,clocks,161,alpha,cfg["times"])
         other=report(cfg,x,kn,clocks,241,alpha,cfg["times"])
         z=x.reshape(len(kn),-1)
-        row=dict(stage=j,rows=rows,comparison=other[0],height_change=float(np.max(abs(z[:,z.shape[1]//2:]))),
+        row=dict(stage=j,rows=rows,comparison=other[0],height_change=float(np.max(abs(z[:,(z.shape[1]-2)//2:-2]))),pole=z[:,-2:].tolist(),
             L_diff=float(np.max(abs(other[2]-L))),J_diff=float(np.max(abs(other[3]-J))),
             sha=save(out/f"latitude-{j}.npz",x,profile_sites=y,L=L,J=J))
         reports.append(row);log("VARIABLE_HEIGHT_ACTUAL",**row)
