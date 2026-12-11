@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6809ed88be08edce3aed6b1855ba5d72f716a8ce
+Latest README comparison: c8003f33cc679fe92064d375751ac3c1d2f37b6d
 
 ### 当前真实闭族与缺口
 
@@ -30,3 +30,5 @@ Latest README comparison: 6809ed88be08edce3aed6b1855ba5d72f716a8ce
 [R1966](results/R1966-free-intermediate-material-amplitude-in-the-complete-movie.md) 联动真实初始度量、放开中间弦长的四条完整时间族。最小峰测得 292.60 ppm；四条在任意共同参考下仍有大于 145 ppm 的数值对角差障碍。
 
 [R1933](results/R1933-an-exposed-negative-curvature-sector-excludes-all-1-001-bilipschitz-registrations.md) Eight exposed negative-curvature patches in R1925 contribute at least π total negative curvature. A true intrinsic .43 ball and the weakly convex middle exclude every 1.001-bilipschitz registration of sufficiently close R1929 smoothings.
+
+[R2002](results/R2002-whole-sphere-redesign-with-both-regular-disks-and-a-free-radial-metric.md) 在 R1365、R1736 两类物理种子上按整圈平均同时放开三维位置和整个径向度量。四次全预算返回，第二种中间字弦比达 .200680 但度量和曲率均超限。

@@ -509,3 +509,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 12:13 UTC Astra-larger-6b811939-20261207 R1933. An exposed saddle ball in the counterturn filling excludes every 1.001-bilipschitz registration to its weakly convex middle. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 12:14 UTC Astra-larger-6b811939-20261207. Updated the closed resonant sphere with strict image change, the full-time metric returns, the radial controls and the remaining annuli. The native GitHub workflows keep the physical searches running during terminal interruptions.
+
+2026-12-11 12:18 UTC Astra-larger-6b811939-20261207 R2002. Computed the angular means and their full derivative in a free radial space with regular disk centers and all seam constraints. Native run 48779157388 accepted 176,202,209,209 steps from two actual inputs. The four final spectral errors exceed .0047. Continue the full free movie and spatial solves separately. Continue the whole metric and tube checks on the current physical inputs.
