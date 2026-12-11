@@ -38,9 +38,9 @@
 
 ## C exact jet extension
 
-[第五球全时真场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#全部时间结点的八个实际物理步)：初径<2.065，末材宏余>.00252292，去标见证>.30944491。20,592个位置系数八步均接受；末次独网半倍率的完整谱.61655394、焦1.05326157、普通足1.04147775、柱超额.005374571。后继从该组真实保存系数改共同初形和早期场，一切晚场仍对同一新初g核价。
+[第五球全时真场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#全部时间结点的八个实际物理步)：初径<2.065，末材宏余>.00252292，去标见证>.30944491。20,592个位置系数八步均接受；末次独网半倍率的完整谱.61655394、焦1.05326157、普通足1.04147775、柱足多边形上界.005374571。[共同初形与早期帽](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#初形和早期帽同时变化)已有两件：.42/.78窗各受理1/4，晚场仍对新的同一初g核价，两件正从保存系数复价实际柱足。
 
-[双坡Hu](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-initial-diameter-and-material-points-on-the-rounded-side)：2.70≤初径<2.702590。上下动帽直移与奇环境旋转均过有标宏，跨帽弦仅.001647/.032526，完整谱、管均失败。固定外段的.270高度窗已封；两固定下帽的无高度门原核用了名义半径1.35的硬侧点，正在只用两条真材料边圈及真下帽重验。
+[双坡Hu](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-initial-diameter-and-material-points-on-the-rounded-side)：2.70≤初径<2.702590。上下动帽直移与奇环境旋转均过有标宏，跨帽弦仅.001647/.032526，完整谱、管均失败。全初帽正定Gaussian质量<.216462564，在原腰平面投影条件下精确等距的上帽保持 z>.02932。固定外段的.270高度窗已封；两固定下帽的无高度门原核用了名义半径1.35的硬侧点，正在只用两条真材料边圈及真下帽重验。
 
 ## D cap　Bour 环面的共同度量
 
