@@ -56,6 +56,10 @@ R544–545 纯 11 塔在分裂 q 处的多坐标普通稠密性和典范提升�
 
 [全证](results/R57-551.md)。同一 q 的任意固定个不同合格导子上，中心值或一阶导数的全支撑平均分别为严格正的常数加 o(1) 或其乘对数加有界项。对两原曲线及两伴随扭曲同时适用。
 
+## R552 — 一枚或两枚水平素数处的通常下降维数精确公式
+
+[全证](results/R57-552.md)。设原下降维数 s，在 k 个新素数上的定位秩 r。当 k=1,2 时，迹核的 T 下降维数为 s+k−2r，且各处新条件与特征斜率无关。各新 Tamagawa 因子恰含一个 q，其余均为单位。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -64,6 +68,6 @@ R544–545 纯 11 塔在分裂 q 处的多坐标普通稠密性和典范提升�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：对双导子非零轨道做精确素元下降，比较局部 Tamagawa 因子和原始周期。
+下一步：把新的通常下降同真正非零中心值的轨道乘积比较，除清不随方向变化的周期。
 
-最近读点：509cb44ce532b0530f1365a7e7941aa9aecd42c3
+最近读点：11105acecaf5be9422a867248313bb6ada19e1e7

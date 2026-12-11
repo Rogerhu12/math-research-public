@@ -363,3 +363,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.550.** [Many large coefficient primes with many simultaneous auxiliary places](results/R57-550.md). 保持 ℓ≡−1 mod 476，可同时要求 q∥ℓ+1、q>X^0.67，每个 q 有至少常数倍 X/(q log X) 枚 ℓ，允许预删稀疏集。固定有限表中每个有理非扭点都生成约化的 q 部。
 
 - **R57.551.** [A horizontal first moment for any fixed number of inert conductors of the same large order](results/R57-551.md). 同一 q 的任意固定个不同合格导子上，中心值或一阶导数的全支撑平均分别为严格正的常数加 o(1) 或其乘对数加有界项。对两原曲线及两伴随扭曲同时适用。
+
+- **R57.552.** [The exact change of descent at one or two horizontal primes](results/R57-552.md). 设原下降维数 s，在 k 个新素数上的定位秩 r。当 k=1,2 时，迹核的 T 下降维数为 s+k−2r，且各处新条件与特征斜率无关。各新 Tamagawa 因子恰含一个 q，其余均为单位。
