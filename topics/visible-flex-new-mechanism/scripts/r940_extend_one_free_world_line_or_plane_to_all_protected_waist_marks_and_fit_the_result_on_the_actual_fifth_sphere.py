@@ -696,7 +696,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         use_plane_graph=bool(plane in (0,1) and network is not None and network.targets)
         groups=4 if use_paths else 3 if plane==2 or use_plane_graph else 2
         rows=[[] for _ in range(groups)];vals=[[] for _ in range(groups)]
-        scal0=field.scalar_columns(init)
+        scal0=field.scalar_columns(init);finite_gram_data=[]
         proj0=spatial_projection(normals[0],plane)
         for j,z in enumerate(data[first:],first):
             t=times[j];kk=min(j//2,len(knots)-2)
@@ -706,6 +706,8 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
             ii=np.einsum('nji,ni->nj',z[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
             scal=field.scalar_columns(z)
+            if j>0 and route_source is not None and move_initial:
+                finite_gram_data.append((w[first:].copy(),P.copy(),T,scal[:,1:3].copy()))
             for typ,h,G in ((0,iv0,g),(1,iv,ii)):
                 if typ==0 and j==0:continue
                 lam,E=np.linalg.eigh(h@G@h.swapaxes(1,2));E=h.swapaxes(1,2)@E
@@ -761,9 +763,44 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         bounds=[(-.03,.03)]*total
         if move_initial:bounds[3*field.m:3*m]=[(0.,0.)]*(3*(m-field.m))
         penalties=[1.,1.4,.35] if use_plane_graph else [1.,1.4,1.5,.4][:groups]
-        sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),penalties],A_ub=vstack(constraints).tocsr(),
-                    b_ub=rhs,bounds=bounds+[(0.,.03)]*total+[(0.,None)]*groups,method='highs')
-        if not sol.success:return normals,None,dict(unresolved=sol.message)
+        def solve():
+            return linprog(np.r_[np.zeros(total),np.full(total,.0006),penalties],A_ub=vstack(constraints).tocsr(),
+                           b_ub=rhs,bounds=bounds+[(0.,.03)]*total+[(0.,None)]*groups,method='highs')
+        eps=1.e-6;cut_history=[]
+        for exchange in range(10):
+            sol=solve()
+            if not sol.success:return normals,None,dict(unresolved=sol.message,finite_gram_cuts=cut_history)
+            if not finite_gram_data:break
+            x=sol.x[:total];cc=x.reshape(len(knots)-first,m,3);peak=0.;added=0
+            d0=scal0[:,1:3]@(cc[0]@proj0);z0=T0+d0
+            initial_linear=z0@T0.swapaxes(1,2)+T0@d0.swapaxes(1,2)
+            initial_square=z0@z0.swapaxes(1,2);slack=float(sol.x[2*total])
+            for w,P,T,base in finite_gram_data:
+                dt=base@(np.einsum('i,ima->ma',w,cc)@P);zt=T+dt
+                late_linear=zt@T.swapaxes(1,2)+T@dt.swapaxes(1,2)
+                pairs=((zt@zt.swapaxes(1,2)-(1.+eps)*initial_linear,zt,T0,1.,-(1.+eps)),
+                       ((1.-eps)*initial_square-late_linear,T,z0,-1.,1.-eps))
+                for major,late_tangent,early_tangent,ls,es in pairs:
+                    eig,rays=np.linalg.eigh(iv0@major@iv0.swapaxes(1,2))
+                    residual=eig[:,-1]+eps-slack
+                    peak=max(peak,float(residual.max()));ids=np.flatnonzero(residual>2.e-7)
+                    if not len(ids):continue
+                    ids=ids[np.argsort(residual[ids])[-5:]]
+                    v=(iv0[ids].swapaxes(1,2)@rays[ids,:,-1:])[:,:,0]
+                    b=np.einsum('bi,bim->bm',v,base[ids]);b0=np.einsum('bi,bim->bm',v,scal0[ids,1:3])
+                    U=np.einsum('bi,bia->ba',v,late_tangent[ids])@P
+                    U0=np.einsum('bi,bia->ba',v,early_tangent[ids])@proj0
+                    late=csr_matrix((2*ls*b[:,:,None]*U[:,None,:]).reshape(len(ids),-1))
+                    early=csr_matrix((2*es*b0[:,:,None]*U0[:,None,:]).reshape(len(ids),-1))
+                    blocks=[a*late for a in w];blocks[0]=blocks[0]+early
+                    jac=hstack(blocks,format='csr');ep=np.zeros((len(ids),groups));ep[:,0]=-1.
+                    # Each support at the current trial is valid on the full
+                    # coefficient box by convexity of its positive squared tangent.
+                    if exchange<9:
+                        constraints.append(hstack((jac,csr_matrix(jac.shape),csr_matrix(ep))))
+                        rhs.extend((jac@x-eig[ids,-1]-eps).tolist());added+=len(ids)
+            cut_history.append(dict(max_positive_inner_window_violation=peak,added=added))
+            if not added:break
         C=np.zeros((len(knots),m,3));C[first:]=sol.x[:total].reshape(len(knots)-first,m,3)
         if move_initial and np.any(C[0,field.m:]):raise ArithmeticError('an initial displacement exceeds the protected ball')
         bound=field_lipschitz(field,C)
@@ -771,7 +808,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         C*=factor
         checked=field_lipschitz(field,C)
         if checked>=1:raise ArithmeticError('the attained axis coefficients do not give a global diffeomorphism')
-        return normals,C,dict(full_world_coefficient_count=total,linear_peak_focal_and_contact_excess=sol.x[-groups:].tolist(),
+        return normals,C,dict(full_world_coefficient_count=total,finite_all_direction_moving_initial_gram_exchange=cut_history,linear_peak_focal_and_contact_excess=sol.x[-groups:].tolist(),
                               exact_global_spatial_displacement_lipschitz_upper=str(checked),construction_scale=factor)
     # Use a second temporal grid and a disjoint cap/waist grid for each candidate.
     ny,nu=11,31
