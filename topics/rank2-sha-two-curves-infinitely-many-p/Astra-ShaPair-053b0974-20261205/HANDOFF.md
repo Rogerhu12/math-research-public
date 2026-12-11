@@ -52,6 +52,10 @@ R544–545 纯 11 塔在分裂 q 处的多坐标普通稠密性和典范提升�
 
 [全证](results/R57-550.md)。保持 ℓ≡−1 mod 476，可同时要求 q∥ℓ+1、q>X^0.67，每个 q 有至少常数倍 X/(q log X) 枚 ℓ，允许预删稀疏集。固定有限表中每个有理非扭点都生成约化的 q 部。
 
+## R551 — 任意固定个同阶大素数环类角色的水平一阶矩
+
+[全证](results/R57-551.md)。同一 q 的任意固定个不同合格导子上，中心值或一阶导数的全支撑平均分别为严格正的常数加 o(1) 或其乘对数加有界项。对两原曲线及两伴随扭曲同时适用。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -60,6 +64,6 @@ R544–545 纯 11 塔在分裂 q 处的多坐标普通稠密性和典范提升�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：考察同一 q 的两枚 ℓ 所给高斯环类角色，证明混合中心值非零并定量比较通常下降。
+下一步：对双导子非零轨道做精确素元下降，比较局部 Tamagawa 因子和原始周期。
 
-最近读点：7825ad190ead210cfb361560e6b3207d8f7f0a3e
+最近读点：509cb44ce532b0530f1365a7e7941aa9aecd42c3

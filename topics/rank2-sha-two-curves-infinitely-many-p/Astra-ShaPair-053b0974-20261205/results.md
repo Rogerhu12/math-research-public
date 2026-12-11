@@ -361,3 +361,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.549.** [Auxiliary supersingular witnesses without any splitting requirement on the study prime](results/R57-549.md). 先在另一个使 q 分裂的 CM 域选取两个典范提升标记，再用 Kummer 和同时超奇异约化搬回原塔。对所有充分大的 q，两条曲线的高原始 11 层通常 Ш[q∞] 都为零，逐层原主部限制最终同构。
 
 - **R57.550.** [Many large coefficient primes with many simultaneous auxiliary places](results/R57-550.md). 保持 ℓ≡−1 mod 476，可同时要求 q∥ℓ+1、q>X^0.67，每个 q 有至少常数倍 X/(q log X) 枚 ℓ，允许预删稀疏集。固定有限表中每个有理非扭点都生成约化的 q 部。
+
+- **R57.551.** [A horizontal first moment for any fixed number of inert conductors of the same large order](results/R57-551.md). 同一 q 的任意固定个不同合格导子上，中心值或一阶导数的全支撑平均分别为严格正的常数加 o(1) 或其乘对数加有界项。对两原曲线及两伴随扭曲同时适用。
