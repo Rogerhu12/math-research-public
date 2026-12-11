@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2e3eb166953528841df3c2ced46996d034b09316
+最近读过的提交：bd6f0b8312e061249c085bece11a33e878583c0b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -26,14 +26,10 @@
 
 ## 新增数学结论
 
-### R2137：An infinite completely split class tower already over the first division field at every large exceptional primary
-
-对每个充分大的分裂或惯性 p，原通常 Sha[p] 只要非零，首个除点域 K(E[p]) 的处处非分歧且旧坏处和 p 全裂的最大 pro-p 塔就必无限。共轭两角色同步加权，所有较高特征的未知生成元数与关系上界抵消。普通剩余单位根异常也能全部保留。[完整证明](results/R2137-an-infinite-completely-split-class-tower-already-over-the-first-division-field-at-every-large-exceptional-primary.md)。
-
-### R2138：One integral Frobenius difference on the projective line and all principal parts of the original ordinary logarithm
-
-用 E1 的普通单位根把固定级数 Euler 差作一次 Frobenius 差，所得单值整刚性函数在无穷点的值等于原通常对数矩乘固定归一化单位。求出模 p 的全部主部，指出每个次高项由真圆柱质量决定、全部最高项之和才给出原标量。任意精度下以固定级数 O(p²h) 个系数和一式统一恢复整个普通仿射开。另由 Frobenius 作用给出原物理二次对数矩的超越性等价式。[完整证明](results/R2138-one-integral-frobenius-difference-on-the-projective-line-and-all-principal-parts-of-the-original-ordinary-logarithm.md)。
-
 ### R2139：An infinite Hilbert class field tower over either single ordinary division field
 
 对每个充分大的普通素数与任一 CM 槽，若原通常主部无限，则首层次数 p−1 的单槽裸除点域已有无限通常 Hilbert p-类域塔，包括残余单位根为一的普通处。等变虚单位关系界在平凡角色节省一项，加权 Golod–Shafarevich 在三条严格方向时正好达到有限群所禁止的零值。[完整证明](results/R2139-an-infinite-hilbert-class-field-tower-over-either-single-ordinary-division-field.md)。
+
+### R2140：A fixed meromorphic section measure and the full two-variable Fourier kernel of the original ordinary logarithm
+
+将原常规测度提升为固定曲线上取值于秩 92 的亚纯截面测度，总质量对所有素数恰为 xC。原单位对数矩成为唯一可能的二阶极系数，其截面是否全纯等价于整个通常 Sha[p∞] 是否无限。求出任意加性挠字符的精确几何傅里叶分解，含平移的原 90 次零除子和一个二阶 Kronecker 导数，并证明整条截面 Amice 变换来自同一个与 p 无关的二元 sigma–zeta 核。[完整证明](results/R2140-a-fixed-meromorphic-section-measure-and-the-full-two-variable-fourier-kernel-of-the-original-ordinary-logarithm.md)。
