@@ -121,11 +121,11 @@ def main():
     bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
     orig=np.load(next((root/'object').rglob('actual-material-map-and-surface-on-the-connected-two-integral-sphere.npz')))
     axes=states['axes'];m=joint.Model(6);m.centers=list(np.split(axes,np.cumsum([2*i+1 for i in range(6)])))
-    a,w=joint.quad(112);mt=m.tab(a);B=free.first.last.RawGeometry(axes,a).B;v=old['donor'];z=B@old['coeff'][0]
-    _,_,area,mean,_=free.geo.moments(z,np.zeros_like(z),B@v,w,0.,0.,True);fixed=[mean,mean**2-4*np.pi*area]
+    a,quadrature_weights=joint.quad(112);mt=m.tab(a);B=free.first.last.RawGeometry(axes,a).B;v=old['donor'];z=B@old['coeff'][0]
+    _,_,area,mean,_=free.geo.moments(z,np.zeros_like(z),B@v,quadrature_weights,0.,0.,True);fixed=[mean,mean**2-4*np.pi*area]
     common_offset=0.
     def section(c,extra=0.):
-        return free.prev.Section(m,c,float(bal['offset'])+common_offset+extra,mt,w,v,fixed)
+        return free.prev.Section(m,c,float(bal['offset'])+common_offset+extra,mt,quadrature_weights,v,fixed)
     ca,cb,cm=[states[k].copy() for k in ('initial','terminal','middle')]
     cmap=states['chart'];L0=int(np.sqrt(len(cmap)))-1;Q=states['rotation']
     _,base,_=next(movie.rigid_seed(axes,orig['physical'][-1],cmap,m,[np.zeros(3)],Q))
@@ -136,11 +136,21 @@ def main():
     mesh,faces=joint.sphere(cfg['triangulation'])[:2];marks=joint.sphere(3)[0]@Rotation.from_rotvec([.032,-.05,.11]).as_matrix()
     coords=[];mapped=None
     for i,(t,world) in enumerate(zip(ts,worlds)):
-        chart=Coordinates(world,L0,mesh,np.array(faces),cfg);guess=chartseed(t,marks)
-        if i:
-            chart.phase=chart.phase@proper_match(chart.jets(guess)[0],target)
+        guess=chartseed(t,marks)
+        saved=root/'fitted-charts'/('true-spherical-chart-'+str(i)+'.npz')
+        if saved.exists():
+            with np.load(saved) as item:
+                assert abs(float(item['time'])-t)<1e-15
+                chart=Coordinates.__new__(Coordinates)
+                chart.c=item['harmonic'].copy();chart.a=item['boost'].copy();chart.phase=item['gauge'].copy()
+            chart.L=int(np.sqrt(len(chart.c)))-1
+            chart.anchor=mesh
+            chart.check=['restored',len(chart.c),np.linalg.det(chart.phase)]
         else:
-            target=chart.jets(marks)[0]
+            chart=Coordinates(world,L0,mesh,np.array(faces),cfg)
+            if i:
+                chart.phase=chart.phase@proper_match(chart.jets(guess)[0],target)
+        if i==0:target=chart.jets(marks)[0]
         coords.append(chart)
         print('PHYSICAL SPHERE CHART AND INDEPENDENT DISTORTION',t,chart.check,flush=True)
         np.savez_compressed(out/('true-spherical-chart-'+str(i)+'.npz'),harmonic=chart.c,boost=chart.a,gauge=chart.phase,time=t)
