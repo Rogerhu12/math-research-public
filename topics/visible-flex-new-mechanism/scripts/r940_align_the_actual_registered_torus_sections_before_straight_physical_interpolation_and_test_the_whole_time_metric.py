@@ -130,6 +130,7 @@ def main():
     from scipy.spatial.transform import Rotation
     from flint import arb
     from affine_conformal_rows import Periods
+    from simultaneous_physical_edge_rotations import options
     ctx.prec=185;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     K,ts,g,layers,ref,ep,spots,old=restore(p)
     with np.load(p/'true_controls_and_directions_after_the_accepted_ninth_torus_mixture.npz') as a:
@@ -169,12 +170,36 @@ def main():
                 e=dict(i=i,j=j,q=ticks.tolist(),cost=lo,lower=lo,full=False,geometry=None)
                 incoming[j].append((len(edges),e));edges.append(e)
     S['edges']=len(edges);S['exact_endpoint_sampled_sides']=[extremes(white[0]).tolist(),extremes(white[-1]).tolist()];save()
+    enriched=set()
+    def enrich(k,threshold):
+        e=edges[k];i,j=e['i'],e['j']
+        if (i,j) in enriched or len(enriched)>=26:return 0
+        enriched.add((i,j))
+        geo_sample=np.arange(0,len(qg),max(1,len(qg)//260))
+        F,G=jets[i][gi[geo_sample]],jets[j][gi[geo_sample]]
+        X,Y=jets[i][qi[sample],0],jets[j][qi[sample],0]
+        a,b=white[i][sample],white[j][sample]
+        seed=[R for _,R in rotations(a,b,X,Y)]
+        proposed,count=options(a,b,F,G,radius,g['fun'],threshold,seed)
+        existing={tuple(v['q']) for _,v in incoming[j] if v['i']==i}
+        added=0
+        for qhat in proposed:
+            if tuple(qhat.tolist()) in existing:continue
+            R=Rotation.from_quat(qhat).as_matrix()
+            lo,_,_=entire(a,b@R,4)
+            v=dict(i=i,j=j,q=qhat.tolist(),cost=lo,lower=lo,full=False,geometry=None,pressure_rows=count)
+            incoming[j].append((len(edges),v));edges.append(v);added+=1
+        S.setdefault('aligned_contact_choices',[]).append([i,j,count,added])
+        return added
     best_seen=base
-    for epoch in range(50):
+    for epoch in range(64):
         lower,path=best(incoming,n)
         S['last_finite_graph_lower']=float(lower) if np.isfinite(lower) else None
         if not path:break
-        if lower>=best_seen-1e-7:break
+        if lower>=best_seen-1e-7:
+            useful=sorted(path,key=lambda k:-edges[k]['lower'])[:3]
+            if sum(enrich(k,best_seen) for k in useful)>0:save();continue
+            break
         r=dict(round=epoch,path=path,lower=lower);S['rounds'].append(r)
         for k in path:
             e=edges[k]
@@ -195,7 +220,9 @@ def main():
             if bound>=best_seen-1e-7:
                 if max(edges[k]['lower'] for k in path)<best_seen-1e-7:
                     r['unresolved_time_margin']=bound;save();break
-                r['full_tensor_lower']=max(edges[k]['lower'] for k in path);save();continue
+                r['full_tensor_lower']=max(edges[k]['lower'] for k in path)
+                for k in sorted(path,key=lambda k:-edges[k]['lower'])[:2]:enrich(k,best_seen)
+                save();continue
         for k in path:
             e=edges[k]
             if e['geometry'] is not None:continue
@@ -211,7 +238,9 @@ def main():
             e['geometry']=float(max(geom));e['geometric_sides']=geom.tolist()
             if e['geometry']>=1.:e['cost']=np.inf
         if any(edges[k]['geometry']>=1 for k in path):
-            r['geometric_exclusions']=[k for k in path if edges[k]['geometry']>=1];save();continue
+            r['geometric_exclusions']=[k for k in path if edges[k]['geometry']>=1]
+            for k in r['geometric_exclusions'][:2]:enrich(k,best_seen)
+            save();continue
         r['physical_upper']=bound
         best_seen=bound
         rows=[[int(cand[edges[k]['i']]),int(cand[edges[k]['j']]),*edges[k]['q']] for k in path]
