@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Vary the arclength waist coefficients, height and signed polar anisotropy at all 18 free disks together with the Cartesian fields via a common first-variation elasticity factor. Preserve the entire center in its original coordinates. Interpolate actual positions.",
+  "continuation": "Attempt a whole-motion bound on the same 36-chord physical field, with a correlated initial radius certificate, nested angular restrictions, and exact temporal bisection of the quadratic Gram controls inside tube tests.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -199,7 +199,7 @@
     0.019909,
     0.98366
   ],
-  "outer": 1.4875,
+  "outer": 1.4919,
   "speed_knots": [
     0,
     0.032,
@@ -226,7 +226,7 @@
       "zip": "fbc39fba492499f8bc633e49913ee0488f942fdebbf482255698902af13a2aa1"
     }
   ],
-  "gap": 0.898845,
+  "gap": 0.8988,
   "turn_weight": 13,
   "gap_weight": 2500,
   "source_knots": [
@@ -295,7 +295,7 @@
         0.816,
         0.941
       ],
-      "clocks": 145
+      "clocks": 181
     }
   ],
   "tolerance": 2e-8,
@@ -310,7 +310,7 @@
     {
       "half": 18,
       "multiple": 2,
-      "angles": 45,
+      "angles": 49,
       "shift": 0.387,
       "angles0": [
         0.064,
@@ -321,11 +321,7 @@
         0.286,
         0.342,
         0.345400659,
-        0.351,
-        0.1092024,
-        0.1105048,
-        0.1257552,
-        0.18384
+        0.351
       ],
       "off": [
         0.018,
@@ -351,36 +347,37 @@
         0.00436,
         0.008931,
         0.01147,
-        0.01321,
-        0.003032,
-        0.002936,
-        0.033524,
-        0.14883149
+        0.01321
       ],
-      "reg": 0.00031,
+      "reg": 0.000069,
       "prices": [
         [
-          380,
+          550,
           3,
-          0.00092,
-          0.235,
-          0.961
+          0.00132,
+          0.29,
+          0.964
         ],
         [
-          571,
+          760,
           4,
-          0.00119,
-          0.272,
-          0.97
+          0.00172,
+          0.338,
+          0.971
+        ],
+        [
+          730,
+          6,
+          0.0015,
+          0.399,
+          0.973
         ]
-      ],
-      "regularization": 0.00025,
-      "metric_grid": 37
+      ]
     },
     {
       "half": 18,
-      "multiple": 2,
-      "angles": 54,
+      "multiple": 3,
+      "angles": 62,
       "shift": 0.73,
       "angles0": [
         0.064,
@@ -391,11 +388,7 @@
         0.286,
         0.342,
         0.345400659,
-        0.351,
-        0.1092024,
-        0.1105048,
-        0.1257552,
-        0.18384
+        0.351
       ],
       "off": [
         0.025,
@@ -423,34 +416,28 @@
         0.00436,
         0.008931,
         0.01147,
-        0.01321,
-        0.003032,
-        0.002936,
-        0.033524,
-        0.14883149
+        0.01321
       ],
-      "reg": 0.0011,
+      "reg": 0.000039,
       "prices": [
         [
-          610,
+          445,
           4,
-          0.00108,
-          0.367,
-          0.969
+          0.00152,
+          0.376,
+          0.972
         ],
         [
-          591,
+          325,
           6,
-          0.00112,
-          0.375,
-          0.972
+          0.00124,
+          0.418,
+          0.973
         ]
-      ],
-      "regularization": 0.00012,
-      "metric_grid": 37
+      ]
     }
   ],
-  "radial_bound": 1.49105,
+  "radial_bound": 1.4898,
   "source_space": {
     "knots": [
       0,
@@ -543,5 +530,13 @@
       "cover": 5,
       "samples": 7
     }
-  ]
+  ],
+  "limit": 0.00627,
+  "order": 12,
+  "quadrant": 480,
+  "depth": 9,
+  "ng": 4,
+  "divide": 1,
+  "stop_after": 1250,
+  "max_angle": 6
 }
