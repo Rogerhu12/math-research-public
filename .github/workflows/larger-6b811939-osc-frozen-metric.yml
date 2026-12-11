@@ -1,4 +1,4 @@
-name: Release the physical pose and clock of the exact moving Cauchy ring on the complete inner shoulder
+name: Compare physical cross-angle chords of the two complete rings with actual material path lengths
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -19,7 +19,7 @@ jobs:
       WORD: '0'
       CASE: ${{ matrix.case }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 2fe8e24982b22764f11465e99833168154d3aed2
+      NEW_SOURCE: 613020bd9fe2b46e494b63d33cfdbde92ac2d38e
       LAST_READ: c61a5e79178e2932aa8200e040590e09f5a8be2c
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -68,7 +68,7 @@ jobs:
           pathlib.Path("exact_two_rim_annulus.py").write_text(orig["exact_two_rim_annulus.py"])
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "floating_true_rim.py"
+              assert path == "cross_angle_material.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -144,8 +144,8 @@ jobs:
           table2={"0":[16488685806,"b6e9131cff925bb249d05300bff7617f7a0d352b374baeae5c2b31ff310901ee"],"1":[16488635855,"64e9566556382c6a31fc2f4fff26a194c675d2c8bfa0f29021bed9909062f399"],"2":[16488660998,"50a5fe6095b4fc9deed93228dfadb7087afb7ef262ca03bedc9f1616e301ffc9"],"3":[16488556437,"faadb3d13736fd2d8768a61b5b2914b7b6d0422dc7f59d57dc76d18bfddb1399"]}
           item,digest2=table2[os.environ["WORD"]]
           url2="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
-          subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url2,"--output","physical-two-rim-original.zip"],check=True)
-          prev=pathlib.Path("physical-two-rim-original.zip");assert hashlib.sha256(prev.read_bytes()).hexdigest()==digest2
+          subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url2,"--output","previous.zip"],check=True)
+          prev=pathlib.Path("previous.zip");assert hashlib.sha256(prev.read_bytes()).hexdigest()==digest2
           dst=pathlib.Path("previous");dst.mkdir()
           with zipfile.ZipFile(prev) as archive:
               names=archive.namelist()
@@ -211,30 +211,16 @@ jobs:
           import json,pathlib
           pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
           PY
-          python -m py_compile floating_true_rim.py exact_two_rim_annulus.py physical_ring_network.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          python -m py_compile cross_angle_material.py exact_two_rim_annulus.py physical_ring_network.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Restore the original completed continuous two-rim controls
-        run: |
-          python - <<'PY'
-          import os,sys,subprocess,hashlib,zipfile,pathlib
-          case=int(os.environ["CASE"]);items=[(16502444957,"b2cd1b4dbb30b354b072c3c5fdaaa22cf0a7dd8c9b4b220201ff0909079619df"),(16501869503,"3b45f2e735a61ee13000e951218e9f36f70c8b7dd0367271036e6b9e40e75800")]
-          item,sha=items[case];url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
-          subprocess.run(["curl","-fsSL","--retry","3","-H","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","physical-two-rim-original.zip"],check=True)
-          assert hashlib.sha256(pathlib.Path("physical-two-rim-original.zip").read_bytes()).hexdigest()==sha
-          d=pathlib.Path("previous");d.mkdir(exist_ok=True)
-          assert not (d/"joint-two-rim.npz").exists() and not (d/"joint-two-rim.json").exists()
-          with zipfile.ZipFile("physical-two-rim-original.zip") as f:
-              assert sorted(f.namelist())==["joint-two-rim.json","joint-two-rim.npz"]
-              for n in f.namelist():(d/n).write_bytes(f.read(n))
-          PY
-      - name: Fit true material strain, shape operators and signed support with two genuine boundary frames
+      - name: Optimize actual material paths then resample their lengths and compare the original rim placements and floating poses
         shell: bash
-        run: python floating_true_rim.py
+        run: python cross_angle_material.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: floating-complete-inner-annulus-${{ matrix.case }}
+          name: cross-angle-material-physical-${{ matrix.case }}
           path: |
-            floating-rim.json
-            floating-rim.npz
+            cross-true-rims.json
+            cross-true-rims.npz
           retention-days: 30
