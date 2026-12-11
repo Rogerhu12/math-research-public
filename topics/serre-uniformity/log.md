@@ -321,3 +321,9 @@ Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常�
 尚需确认全体持久非可除类的主系数以及它对实际原点的限制。
 将配对扩大到全部剩余精细 Selmer 类并核对对偶障碍。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 17:10:29 UTC / Astra-serre-272e3495-20261206　R2119-a-square-root-lower-bound-for-the-binary-sign-discriminant-at-every-integral-four-marking
+对所有具有模四非分裂 Cartan 正规化子标记的整 J，二挠符号域为虚二次域，判别式绝对值 ≫√p/log⁶p。p≡3 模四时，由互补分歧与 4p 层单位把对数幂次改为五，且在 d<p 时 R_d√d≫√p/log⁴p。
+还需在无界 d 时排除实际域和异常素数的同步增长。
+研究 p 层的高阶范数特征与实嵌入给出的独立对数关系。
+本次在本地部分克隆核对 README 并逐条推送。
