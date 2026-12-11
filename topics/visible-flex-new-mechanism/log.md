@@ -262,3 +262,5 @@
 - A [两标量真帽实返](notes/R940-the-actual-gauss-and-norm-cap-reveals-the-need-to-control-the-material-angle.md) Gauss标价.1447及范数.0424仍有Hess135，保存末形并改用可积分角curl直接价完整Gram。
 
 - [开口卷盘恢复双号材料幅度](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#one-opened-return-recovers-both-material-bounds-on-the-finite-cover)。改36弯率、两端、末云轴和偏移后，25相最佳两签3.14270/3.02236，门2.892，十标绕路余.07429。整三维补面路径、全时暴露与固定g各须在此物上核。
+
+- A 在 .github/workflows/ 增加 analytic-oval-horizontal-curl-and-relative-norm.yml、analytic-oval-cartesian-curl-and-panel-integrals.yml，用于从各自保存的实际末形改解势范数与角可积性，并保留全几何检查。
