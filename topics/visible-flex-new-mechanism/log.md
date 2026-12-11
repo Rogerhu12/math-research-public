@@ -360,3 +360,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-physical-disk-capacity.yml，用于检查同一修正球的整盘边迹能量、真形导数、致密分段管与镜长。
 
 - A [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 整上盘任意内标下，腰弧同余弦两端能量积必≥π²(1−ε)/(1+ε)。有限真试函数即能判，梯度直接改物。
+
+- A 在 .github/workflows/ 增加 analytic-oval-common-conformal-density.yml、analytic-oval-nonplanar-latitudes.yml、analytic-oval-moving-boundary-form.yml、analytic-oval-physical-dirichlet-proof.yml，用于两盘共形能量、实际谱与整物理联解。
