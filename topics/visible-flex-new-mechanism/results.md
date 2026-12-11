@@ -524,3 +524,5 @@
 - [闭球任配准的Hersch中心面积W₁旋转稳定量：可用任两张已定价QC球图与真面积协方差，无需猜全部材钟](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-quantitative-rotation-test-for-the-centered-area-measures-of-two-approximately-isometric-closed-spheres)
 
 - R940 已证明 [两实端的全时管及腰极保度量](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md) 同一7.5ppm端物全程嵌入，3073265叶无余，D₀<2.989、全时管≥.299、终材签>.901894879、异像。全腰两极与共同g全时一致，内盘误仍须改。
+
+- [真实两端的光滑球图与十八步物形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#smooth-centered-charts-on-the-certified-family-and-a-separate-physical-continuation)。42段全管球两端的独网协方差谱差.07322578，1ppm旋转必要预算同网.03965816；此无标信号需整域包围。另18步真实物改独网全谱.09851至10.42549，两号材幅2.44240/2.91773，不能继承父证。
