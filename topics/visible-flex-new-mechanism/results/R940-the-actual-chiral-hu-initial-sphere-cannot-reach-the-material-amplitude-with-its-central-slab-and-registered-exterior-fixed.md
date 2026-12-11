@@ -307,4 +307,41 @@ Consequently \(d\le\eta/2\) or \(d\ge r-\eta/2\). For a Hausdorff-continuous fam
 \]
 Indeed the open outer rolling ball cannot meet the interior ball. The conclusion is equivariant under translating the chosen center; a continuous moving center is also allowed if the symmetry estimate uses that center throughout.
 
-For a centrally symmetric embedded sphere with \(0\) off the surface, its bounded closed region is a topological ball. Central inversion maps this ball to itself. Its only possible fixed point is \(0\), so Brouwer's theorem puts \(0\) inside. The two antipodal nearest feet then give \(d\ge r\) directly. In a centrally paired material sphere the antipodal labels are distinct, so injectivity excludes \(0\) from the surface. In the 36-configuration test above the selected mark already has radius less than .235, whereas the required rolling radius exceeds .270. This single material point rules out the required tube on that actual configuration independently of the sampled chord search.
+For a centrally symmetric embedded sphere with \(0\) off the surface, its bounded closed region is a topological ball. Central inversion maps this ball to itself. Its only possible fixed point is \(0\), so Brouwer's theorem puts \(0\) inside. The two antipodal nearest feet then give \(d\ge r\) directly. In a centrally paired material sphere the antipodal labels are distinct, so injectivity excludes \(0\) from the surface. In the 36-configuration test above the selected mark already has radius less than .235, whereas the required rolling radius is at least .270. This single material point rules out the required tube on that actual configuration independently of the sampled chord search.
+
+For a single embedded sphere the initial-time assumption can also be removed. With \(\eta=d_H(S,-S)<r\) let \(\pi\) be the nearest point projection onto \(S\), and \(f:S\to S,\ f(p)=\pi(-p)\). Then \(\pi((1-t)p-t f(p))\) deforms the identity to \(f^2\): the segment lies at distance at most \(|p+f(p)|\le\eta\) from \(S\). Hence \(f\) and \(\pi|_{-S}\) have degree of absolute value one. Deform \(-S\) to its projection along the normal fibers. For any point at distance greater than \(\eta\) from \(S\), the winding number is unchanged under this deformation. At an interior such point the result has absolute value one and is therefore one, using the outward orientation of the embedded sphere. At an exterior such point it is zero. Such inner points exist on every normal fiber at inward depth \(a\in(\eta,r)\). Thus both bounded regions have the same membership at all these points.
+
+Suppose \(d\le\eta/2\). Choose a closest \(p\in S\) to 0. The normal line through \(p\) also contains \(-p\), including the case \(p=0\). For the outer normal \(N\) at \(p\), the segment from \(p-aN\) to \(p+aN\) has endpoints respectively inside and outside both surfaces. Its intersection with \(-S\) at \(-p\) has outward normal \(-N\). Any other intersection on that segment is at distance at most \(a+2d\le a+\eta<2r\) from \(-p\) on the same normal line. Either open rolling ball of \(-S\) rules out such a second point. A unique transverse crossing from inside to outside must have positive normal projection on the oriented segment; the actual projection at \(-p\) is negative. This excludes \(d\le\eta/2\), so the dichotomy gives \(d\ge r-\eta/2\).
+
+Moreover \(-\overline\Omega\) lies within distance \(\eta\) of \(\overline\Omega\), since farther exterior points are exterior to both regions. Clamp that neighborhood into \(\overline\Omega\) by the identity inside and the unique nearest boundary projection outside. Compose the clamp with inversion. Brouwer on the bounded closed topological ball gives a fixed point \(x_*\in\overline\Omega\) with \(2|x_*|\le\eta\). Its segment to 0 stays strictly away from \(S\) by the preceding estimate, so 0 is inside. Thus \(B(0,r-\eta/2)\subset\Omega\), and all its outward rolling centers obey the preceding bound, directly from that snapshot. For the reported material point, already using the proven lower radius .270, the measured deficit in \(|y|\) is .03516 and the deficit in \(|y+.270 n|\) is .13029.
+
+There is a direct localization of any sufficiently low part of the upper cap. Let \(h\ge0\) be a valid lower bound for its minimum and assume the proper planar extension used in the downward-ray argument. At a point \(y=(y_h,z)\) with \(h\le z\le H\), that argument gives \(n_z\ge k=1-(z-h)/r\). In the centrally symmetric case the interior-ball test gives \(|y|\ge r\) and \(|y+rn|\ge 2r\). If \(z<(r+h)/2\), then \(k>z/r\ge z/|y|\). Maximizing \(y\cdot n\) over unit normals with \(n_z\ge k\) takes \(n_z=k\), with horizontal part parallel to \(y_h\). Since \(z+rk=r+h\), this implies
+\[
+ |y_h|\ge \sqrt{4r^2-(r+h)^2}-\sqrt{r^2-(r+h-z)^2}.
+\]
+For \((r+h)/2\le z\le r\) the centered inball gives \(|y_h|\ge\sqrt{r^2-z^2}\). At an actual lowest soft point below the rim, the downward-ray bound with the true minimum forces \(n_z=1\). Its horizontal radius is therefore at least \(\sqrt{4r^2-(r+z_{\min})^2}\) whenever \(0\le z_{\min}\le r\). For the true Hu data \(r=.27,h=.02932\), every material point at height .05 has horizontal radius greater than .34582, and every point at .10 has horizontal radius greater than .26732. A true minimum at or below .10 requires horizontal radius greater than .3933. These height bounds use the exact common-metric height floor in the stated proper-extension regime; the centered-ball inequalities themselves use only reach and central symmetry.
+
+### Eliminating a whole ring of fixed rolling centers
+
+For a candidate soft point \(y\), outer normal \(n\), and a fixed opposite center \(o\), the signed test
+\[
+ |y+\sigma r n-o|\ge 2r
+ \quad\Longleftrightarrow\quad
+ \sigma(y-o)\cdot n\ge (3r^2-|y-o|^2)/(2r)
+\]
+holds for either \(\sigma=\pm1\). The centered interior ball in the preceding section supplies another such condition with \(o=0,\sigma=+1\) in the symmetric case. At a true elliptic displacement peak let \(n\cdot e=m\) as above. Every nonnegative set of weights summing to one and all signed rows \(a_i\cdot n\ge b_i\) must satisfy
+\[
+ \sum_i\lambda_i b_i\le m e\cdot A+\sqrt{1-m^2}\,|A-(e\cdot A)e|,\qquad A=\sum_i\lambda_i a_i .
+\]
+Separation of convex sets gives the converse for the closed disk of projected normals; a unit normal additionally has to meet its boundary circle. The resulting two-dimensional infeasibility can be witnessed by at most three convex sets, counting the disk if it participates.
+
+For a true complete horizontal circle of opposite centers with radius \(s\) and axial center \(o_c\), all its tests reduce to one
+\[
+ |y-o_c|^2+s^2-3r^2+2\sigma r (y-o_c)\cdot n
+ \ \ge\ 2s\,|y_h+\sigma r n_h| .
+\]
+Here the horizontal origin is on the circle's axis. The left side must be nonnegative. Parametrize the possible terminal normal by \(n=me+\sqrt{1-m^2}(a\cos\phi+b\sin\phi)\). The sign of the left side and the sign after squaring are trigonometric polynomials of degree at most one and two respectively. Under \(v=\tan(\phi/2)\) their denominators are positive and the two numerators have degrees at most two and four. All hard circles and the inball therefore reduce to one ordinary real sign problem in one variable including the missing point \(\phi=\pi\). The same physical normal must serve every circle and both signs. At \(|m|=1\) it is fixed. The required data are positions and signed normals of genuine hard material, including any axial offset in \(o_c\).
+
+### Separating the material witness from the low latitude
+
+A new finite calculation on the actual registered chiral initial surface allows the macro marker to lie above the rim and assigns the low excursion to an independent latitude. On 176 actual marks it tested 624,624 endpoint offsets. The signed macro, height, projected radius and central-inball point conditions retained 18,092 offsets. The measured initial intrinsic paths to the true anchors reduced these to 19. None of the tested normals at these 19 sites simultaneously met the centered exterior-ball, fixed-rim chord and oblique rolling margins. No new physical cap was selected by this finite direction search. The conclusion is specific to its mark, displacement and normal grids; continuous direction elimination uses the inequalities above. The stored candidate test is available in [the two-site physical run](https://github.com/Rogerhu12/math-research-public/actions/runs/48887296102), ZIP SHA256 dc25e3973ba979926f5e0adaa4faf59045d8aa0b53b9150383c47b4a787198d7.
