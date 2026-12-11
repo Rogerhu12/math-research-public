@@ -168,7 +168,7 @@ def main(args):
         _,idx=tree.query(fixed,k=13);v=xy[idx]-fixed[:,None,:];s2=(v*v).sum(2)
         hard=float(np.max(np.divide(2*tube*abs((v*nn[idx]).sum(2)),s2,out=np.zeros_like(s2),where=s2>1e-13)))
         return dict(gram=gram,focus=focus,opposite=cross,same_cap=near,fixed_rims=hard,closest_antipodal=float(pair.min()),
-            minz=float(xy[:,2].min()),maximum_material_displacement=dist,its_site=tt[q],its_initial_K=float(kk[q]),
+            minz=float(xy[:,2].min()),maximum_radius_at_or_above_rim=float(np.linalg.norm(xy[xy[:,2]>=.315,:2],axis=1).max(initial=0.)),maximum_material_displacement=dist,its_site=tt[q],its_initial_K=float(kk[q]),
             its_old_normal_projection=float(ni[q]@e),its_new_normal_projection=float(nt[q]@e),
             peak_normal_sum_projection=float((ni[q]+nt[q])@e),installed_mark=installed,installed_normal_dot_target=normal_fit)
     def merit(v):
