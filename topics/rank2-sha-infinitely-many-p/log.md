@@ -91,3 +91,5 @@
 2026-12-11 08:06:46 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1975。一个标定的主素位在任意深度同时读取原 Robert 二阶导数的两条 Tate 边界；多个研究素数可共用同一有理素数。另给无需主性时由全局单位根式场判别式推出的显式素数界。
 
 2026-12-11 08:13:32 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1976。证明原超奇异 Hankel 全逆的实际权与一枚固定 Beta 矩及椭圆端点修正相合，并将原标记替换列送回固定 E₁ 上的微分。读数为零恰有总极次数小于 p 的有理原函数，非零时最小总极次数严格等于 p。
+
+2026-12-11 08:25:04 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R1976补证：The actual marked residues and the fixed Lamé denominator。保留全部原marked y并逐点识别为真实模形式微分的残数。固定Lamé方程给K_b=1/γ²，将完整读数返回到ordinary临界点，原随p变化的harmonic分子保持不变。

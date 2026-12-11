@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ccc6cf4a97f4a21459c9536175028e22f9de890e
+最近读过的提交：b6f4633d289443c477e963a94a519594840ff68e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -15,10 +15,6 @@
 - [同阶素数簇的有界阶检验](notes/2026-12-11-bounded-orders-on-simultaneous-prime-tuples-and-exact-differences-in-ring-class-fields.md)仍给另一入口，完整 Heegner 导数点在 $q_i=d_i n-1$ 的约化若有无界阶即可。四元整格的原方向全和、[分歧野层的六维商](notes/2026-12-10-one-de-rham-line-controls-the-entire-ramified-jet-and-all-three-mixed-divisibilities.md)、[固定 Hankel 阵的原换列](notes/2026-12-10-the-marked-column-from-one-fixed-two-variable-array-at-the-actual-prime-index.md)保留在 open 及来源笔记，均仍须原指定全和或指定行列式的首个非零值。
 
 ## 新增数学结论
-
-### R1971：The global semiabelian lift of the original Robert derivative and its local Tate boundary
-
-将原反圆分 Robert 导数提升至固定标记半阿贝尔群，两个真实局部 Tate 边界按原超奇标尺合成原二次系数。并计算圆分塔中各分裂素位的环面项，给出 E225 解析秩恰为二的直接 Mellin 积分证明。[完整证明](results/R1971-the-global-semiabelian-lift-of-the-original-robert-derivative-and-its-local-tate-boundary.md)。
 
 ### R1972：One auxiliary prime simultaneously realizing the ordinary local logarithms of the integral marked pairing
 
@@ -39,3 +35,7 @@
 ### R1976：Fixed beta quadrature and the least polar degree of a primitive for the original supersingular Hankel column
 
 证明原超奇异 Hankel 全逆的实际权与一枚固定 Beta 矩及椭圆端点修正相合，并将原标记替换列送回固定 E₁ 上的微分。读数为零恰有总极次数小于 p 的有理原函数，非零时最小总极次数严格等于 p。[完整证明](results/R1976-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)。
+
+### R1976补证：The actual marked residues and the fixed Lamé denominator
+
+保留全部原marked y并逐点识别为真实模形式微分的残数。固定Lamé方程给K_b=1/γ²，将完整读数返回到ordinary临界点，原随p变化的harmonic分子保持不变。[完整证明](results/R1976-fixed-beta-quadrature-and-the-least-polar-degree-of-a-primitive-for-the-original-supersingular-hankel-column.md)。
