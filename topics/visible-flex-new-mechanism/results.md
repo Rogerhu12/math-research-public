@@ -502,3 +502,5 @@
 - R940 已证明 [实短轴外行及负倾角](results/R940-two-actual-mirror-meridians-force-outward-travel-and-a-negative-tilt-on-the-short-axis.md) 只由两极给R≥.2848，1ppm共同径g迫短轴全长>2.0481597、累计外行>.11598、最大外坡>.1953；接真实双轴长度及面积总H。
 
 - [更大半径下三相实改](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-larger-physical-test-radius-after-changing-the-initial-sphere)。从前次系数续1/2/1步，r=.988重价1270/1271/1272真足全0超，采样峰.9961383/.9960001/.9960474；完整角域与全时仍欠。
+
+- R940 已证明 [全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
