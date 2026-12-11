@@ -94,6 +94,29 @@ class MeridianCircles(Circles):
                     all_times_horizontal_circle_parameter_upper=str(turn),horizontal_radius_derivative_lower=str(1-total),
                     orientation_derivative_lower=str((1-turn)/(1+turn)) if turn<1 else None)
 
+class SecondAzimuthMeridian(MeridianCircles):
+    """An angular Cayley map whose nonzero second harmonic changes circle cross ratios."""
+    def angular_fields(self,Z):
+        x,y=Z[:,:,0],Z[:,:,1];W=self.basis(Z)/(4*np.repeat(self.L,self.m)**3)
+        return Jmul(W,(Jmul(x,x)-Jmul(y,y))[:,:,None]),2*Jmul(W,Jmul(x,y)[:,:,None])
+    def parameters(self,Z,c):
+        U,V=self.angular_fields(Z);k=U@c[::3]+V@c[1::3]
+        r=self.basis(Z)@(np.repeat(self.L,self.m)*c[2::3])
+        return -Jmul(Z[:,:,1],k),Jmul(Z[:,:,0],k),r
+    def columns(self,Z):
+        x,y=Z[:,:,0],Z[:,:,1];ss=Jmul(x,x)+Jmul(y,y);U,V=self.angular_fields(Z)
+        out=np.zeros((*Z.shape,self.n))
+        for sl,B in ((slice(0,None,3),U),(slice(1,None,3),V)):
+            H=2*Jmul(ss[:,:,None],B);out[:,:,0,sl]=-Jmul(y[:,:,None],H);out[:,:,1,sl]=Jmul(x[:,:,None],H)
+        W=self.basis(Z)*np.repeat(self.L,self.m)
+        out[:,:,0,2::3]=Jmul(x[:,:,None],W);out[:,:,1,2::3]=Jmul(y[:,:,None],W)
+        return out
+    def proof(self,c):
+        p=super().proof(c);bound=Fraction(p.pop('all_times_horizontal_circle_parameter_upper'))
+        p['twice_angular_derivative_upper']=str(bound)
+        p['orientation_derivative_lower']=str(1-bound) if bound<1 else None
+        return p
+
 class ClosedCircleAudit(RadialAudit):
     def pole_jet(self,t):return self.W.actual_pole(float(t))
 
@@ -320,6 +343,77 @@ def prepare_circle_sweep(V,F,proposal,kept):
     return float(win),dict(jacobian_identity_error=maxerr,retained_stations=sum(len(q[0]) for q in dishes),
                            literal_station_amplitude_window=exact,alpha_tests=[cache[s] for s in sorted(cache)])
 
+def retained_azimuth_circulations(V,F,records):
+    from itertools import combinations
+    from r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist import common
+    nt=len(TIMES);m=F.n//3;zero=np.zeros((nt,m));found=[];report=[]
+    def terms(pack,c):
+        p,h,r,D,B=pack;p=p+np.einsum('tsim,tm->tsi',D,c);r=r*(1+np.einsum('tsm,tm->ts',B,c))
+        a=p[:,:,0]**2+h[:,:,0]**2;b=p[:,:,0]*p[:,:,1]+h[:,:,0]*h[:,:,1];d=p[:,:,1]**2+h[:,:,1]**2
+        return np.stack((a,2*b,d,(p[:,:,0]*h[:,:,1]-p[:,:,1]*h[:,:,0])**2),axis=-1),r
+    def reconstruct(A,times):
+        Z=A[list(times)].transpose(1,0,2);w=np.max(abs(Z.real),axis=1)
+        if np.min(w)<1.e-12:raise ValueError('rank-deficient four-meridian data')
+        Z=Z/w[:,None,:];U=np.linalg.solve(Z,np.ones((len(Z),4,1)))[:,:,0]/w
+        P=np.empty((len(Z),2,2),dtype=U.dtype);P[:,0,0]=U[:,0];P[:,1,1]=U[:,2];P[:,0,1]=P[:,1,0]=U[:,1]
+        return np.linalg.inv(P),P,Z,w
+    def residual(g,A,t,e):
+        H=g.copy();H[:,0,0]-=A[t,:,0];H[:,0,1]-=A[t,:,1]/2;H[:,1,0]-=A[t,:,1]/2;H[:,1,1]-=A[t,:,2]
+        z=H@e;return z,z@e
+    for record in records[:3]:
+        y0,v0=record['material'];xy=[[y0,v0]];dirs=[[0.,0.]];groups=[]
+        for order in (5,9):
+            xs,ws=np.polynomial.legendre.leggauss(order);at0=len(xy)
+            for A,B in (([-1,-1],[1,-1]),([1,-1],[1,1]),([1,1],[-1,1]),([-1,1],[-1,-1])):
+                a=np.asarray(A);v=np.asarray(B)-a
+                xy.extend([np.array([y0,v0])+.012*(a+(1.+s)*v/2) for s in xs]);dirs.extend(.006*ws[:,None]*v)
+            groups.append(slice(at0,len(xy)))
+        xy=np.asarray(xy);dirs=np.asarray(dirs);pack=[[] for _ in range(5)]
+        for tt in TIMES:
+            Z=common(V,float(tt),xy[:,0],xy[:,1]%1.)[0];X=Z[:,0,:2];T=Z[:,1:3];r=np.linalg.norm(X,axis=1)
+            if r.min()<1.e-5:break
+            p=np.einsum('nbi,ni->nb',T[:,:,:2],X)/r[:,None];B=F.basis(Z)*np.repeat(F.L,F.m)
+            D=p[:,:,None]*B[:,0,None,:]+r[:,None,None]*B[:,1:3,:]
+            for ls,k in zip(pack,(p,T[:,:,2],r,D,B[:,0])):ls.append(k)
+        if len(pack[0])!=nt:continue
+        pack=list(map(np.asarray,pack));A,R=terms(pack,zero);candidates=[]
+        for ts in combinations(range(nt),4):
+            try:g,P,Z,w=reconstruct(A,ts)
+            except (ValueError,np.linalg.LinAlgError):continue
+            pv=np.linalg.eigvalsh(P)[:,0];cond=np.linalg.cond(Z).max()
+            if pv.min()<1.e-6 or cond>2.e6:continue
+            ex=1.e-6*np.sum(abs(np.linalg.inv(Z)/w[:,:,None]),axis=2);dp=np.maximum(ex[:,0]+ex[:,1],ex[:,2]+ex[:,1])
+            if np.any(pv<=dp):continue
+            dg=(dp/pv+1.e-6)/(pv-dp)
+            for t in range(nt):
+                for theta in np.arange(8)*np.pi/8:
+                    e=np.array([np.cos(theta),np.sin(theta)]);z,a=residual(g,A,t,e)
+                    if np.any(a<=dg):continue
+                    root=np.sqrt(a);bot=np.sqrt(a-dg);E=(dg/bot+np.linalg.norm(z,axis=1)*dg/(root*bot*(root+bot)))/R[t]
+                    oz=np.sum(z*dirs,axis=1)/(R[t]*root);low,hi=groups;val=oz[hi].sum();norm=max(.01,np.sum(abs(oz[hi])))
+                    error=np.sum(E[hi]*np.linalg.norm(dirs[hi],axis=1));quad=abs(val-oz[low].sum())
+                    if abs(val)>2*(error+quad)+1.e-7:candidates.append(((abs(val)-error-quad)/norm,ts,t,e,norm,error,quad,cond))
+        if not candidates:continue
+        _,ts,t,e,norm,error,quad,cond=max(candidates,key=lambda v:v[0])
+        def calc(c,pack=pack,ts=ts,t=t,e=e,norm=norm,dirs=dirs,hi=groups[1]):
+            A,R=terms(pack,c);g,P,_,_=reconstruct(A,ts);z,a=residual(g,A,t,e)
+            if np.any(a.real<1.e-10) or np.any(np.linalg.eigvalsh(P.real)[:,0]<1.e-8) or np.min(R[t].real)<=1.e-6:raise ValueError('changed azimuth branch')
+            return np.sum(z[hi]*dirs[hi]/(np.sqrt(a[hi])*R[t,hi])[:,None])/norm
+        val=float(calc(zero));grad=np.zeros_like(zero);trial=zero.astype(complex)
+        for j in set(ts)|{t}:
+            for k in range(m):
+                trial[j,k]=1.e-25j;grad[j,k]=calc(trial).imag/1.e-25;trial[j,k]=0.
+        test=np.sin(.8+np.arange(nt*m)).reshape(nt,m);h=1.e-6
+        try:fd=(calc(h*test)-calc(-h*test))/(2*h)
+        except (ValueError,np.linalg.LinAlgError):continue
+        mis=float(abs(fd-np.sum(grad*test))/(1+abs(fd)))
+        if not np.isfinite(mis) or mis>5.e-6:continue
+        found.append((val,grad,mis,calc))
+        report.append(dict(material_center=[y0,v0],half_width=.012,phases=ts,angle_phase=t,orientation=e.tolist(),normalized_signed_circulation=val,
+                           normalization=norm,sampled_1ppm_error=error,five_versus_nine_quadrature_difference=quad,worst_four_row_condition=cond,
+                           centered_gradient_relative_error=mis,continuous_edge_enclosures=False))
+    return found,report
+
 def project_attained_azimuths(F,proposal,lo,hi,stations):
     """Integrate local optimal angular directions through the actual circle-map columns."""
     from scipy.optimize import lsq_linear
@@ -339,9 +433,10 @@ def project_attained_azimuths(F,proposal,lo,hi,stations):
             else:u=U[:,0]
             if u@current<0:u=-u
             want=u*np.sqrt(max(0.,1.-ev[0]));wants.append(want)
-            W=F.basis(z)[0];der=np.empty((2,len(ang)))
-            der[:,::2]=-2*r*(C@(W[0]*T[:,1,None]+X[1]*W[1:3]))
-            der[:,1::2]=2*r*(C@(W[0]*T[:,0,None]+X[0]*W[1:3]))
+            W=F.basis(z)[0];dZ=F.columns(z)[0][:,:,ang];dX=dZ[0,:2];dT=dZ[1:3,:2]
+            dp=(X[0]*dX[0]+X[1]*dX[1])/r;cross=T[:,1]*X[0]-T[:,0]*X[1]
+            dc=T[:,1,None]*dX[0]+X[0]*dT[:,1]-T[:,0,None]*dX[1]-X[1]*dT[:,0]
+            der=C@(dc/r-cross[:,None]*dp/r**2)
             test=np.sin(.3+np.arange(F.n));test[2::3]=0.;e=2.e-6
             num=(azimuth_vector(F.transform(z,e*test),C)-azimuth_vector(F.transform(z,-e*test),C))/(2*e)
             err=float(np.max(abs(num-der@test[ang])/(1.+abs(num))))
@@ -476,6 +571,9 @@ def circuit_guided_meridian(V,F,proposal,rows,lo,hi):
                 g[j]=2*b*grad[j]/den;g[i]=-2*a*grad[i]/den
                 active.append(((a-b)/(a+b),g.ravel(),err))
         shape_rows.append(site);azimuth_stations.append((S,mats,speeds))
+    suggested=rows.get('all_angle_critical_phase',{}).get('completely_eliminated_metric',[]) or rows.get('selected',[])
+    loops,loop_record=retained_azimuth_circulations(V,F,suggested)
+    for val,d,mis,_ in loops:active.extend([(val,d.ravel(),mis),(-val,-d.ravel(),mis)])
     if not active:return proposal,{'unresolved':'no differentiable and numerically verified retained meridian row'}
     base=proposal[:,2::3];G=np.stack([k[1] for k in active]);b=np.array([k[0] for k in active]);n=nt*m
     # Only the horizontal-radius coordinates move in this secondary guide. The prior orientation response is retained.
@@ -493,16 +591,25 @@ def circuit_guided_meridian(V,F,proposal,rows,lo,hi):
             scores.append(float(np.max((a-a[i])/np.maximum(a+a[i],1.e-25))))
         for site in shape_rows:
             speed=shape_speeds(site,tr);a=speed.max();b=speed.min();scores.append(float((a-b)/(a+b)))
+        for _,_,_,calc in loops:
+            try:scores.append(abs(float(calc(tr))))
+            except (ValueError,np.linalg.LinAlgError):scores.append(1.e6)
         q=(max(scores),mix,tr,scores)
         if best is None or q[0]<best[0]:best=q
     new=proposal.copy();new[:,2::3]=best[2]
     new,angular_guide=project_attained_azimuths(F,new,lo,hi,azimuth_stations)
-    return new,dict(integrable_azimuth_completion=angular_guide,actual_meridian_cofactor_responses=len(data),actual_full_direction_peak_responses=len(directional),free_common_metric_shape_responses=len(shape_rows),maximum_centered_derivative_error=max(v[2] for v in active),
+    return new,dict(local_azimuth_circulations=loop_record,integrable_azimuth_completion=angular_guide,actual_meridian_cofactor_responses=len(data),actual_full_direction_peak_responses=len(directional),free_common_metric_shape_responses=len(shape_rows),maximum_centered_derivative_error=max(v[2] for v in active),
                     before=b.tolist(),predicted_peak=float(P.fun),actual_mixing_fraction=best[1],actual_finite_circuits=best[3])
 
 def main(root,aux,out):
     from r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist import support_center
-    def read(name):return json.loads(next(aux.rglob(name)).read_text())
+    def read(name):
+        paths=sorted(aux.rglob(name));items=[json.loads(p.read_text()) for p in paths]
+        if name.startswith('one_jointly_attained_'):
+            items=[item for item in items if 'independent' in item]
+        if not items:raise ValueError(('missing independently recovered parent',name))
+        if len(items)>1 and any(item!=items[0] for item in items[1:]):raise ValueError(('ambiguous inherited world',name))
+        return items[0]
     initial,rim,_,tab,_=restore(root,aux)
     h=read('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json')
     f=read('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json')
@@ -584,10 +691,12 @@ def main(root,aux,out):
         return max([0.]+coarse+full+solved)
     immediate=literal_guide(decision)>1.e-3
     rec['first_step_changes_horizontal_radius']=immediate;save()
+    previous_improved=True
     for j in range(3):
         changing_meridian=j>0 or immediate
+        nonlinear_angle=j==2 or (j>0 and not previous_improved)
         if changing_meridian:
-            field=MeridianCircles(iniL,rad.L[-1],hidden_h,max(.018,high-low))
+            field=(SecondAzimuthMeridian if nonlinear_angle else MeridianCircles)(iniL,rad.L[-1],hidden_h,max(.018,high-low))
             zero=np.zeros((len(TIMES),field.n));n=field.n
             q0=parent.any(.391,p).z;cc=rng.uniform(-.055,.055,n);cd=field.columns(q0)@cc
             dn=(field.transform(q0,step*cc)-field.transform(q0,-step*cc))/(2*step)
@@ -612,19 +721,21 @@ def main(root,aux,out):
         improved=False
         for label,proposal in choices:
             if np.max(abs(proposal))<=1.e-11:continue
+            rec['current_proposed_world_coefficients']=dict(iteration=j,direction=label,accepted_layers=len(rec['layers']),coef=proposal.tolist());save()
             factor0,sweep=prepare_circle_sweep(parent,field,proposal,kept)
             sweep['direction']=label;rec.setdefault('actual_finite_scalar_searches',[]).append(sweep);save()
             for factor in dict.fromkeys([factor0,1.,.5,.25,.125,.0625]):
                 cnew=factor*proposal;proof=field.proof(cnew)
                 if not proof['admissible']:continue
                 V=attach(parent,field,cnew);q,P=audit(V,31,93,15,10,(16,39),7)
-                row=dict(iteration=j,direction=label,changing_horizontal_radius=changing_meridian,factor=factor,coef=cnew.tolist(),gram=q['gram'],focus=q['focus'],contact=q['contact'],
+                row=dict(iteration=j,direction=label,second_angular_harmonic=nonlinear_angle,changing_horizontal_radius=changing_meridian,factor=factor,coef=cnew.tolist(),gram=q['gram'],focus=q['focus'],contact=q['contact'],
                          network=q['network_peak'],energy=q['energy_peak'],score=q['score'],worst_focal=q['worst_focal'],circle_certificate=proof)
                 rec['trials'].append(row);save()
                 if q['score']<cur['score']-2e-6 and q['gram']<cur['gram']-1e-7 and q['focus']<=cur['focus']+.0003 and q['contact']<=cur['contact']+.0003:
                     cur=q;parent=V;rec['layers'].append(row);rec['current_working_world']=q;save();improved=True;break
             if improved:break
-        if not improved and changing_meridian:break
+        previous_improved=improved
+        if not improved and nonlinear_angle:break
     if not rec['layers']:
         rec['unresolved']='no changed angular world passed the complete operating gates';save();return
     q,P=audit(parent,63,195,35,18,(27,71),21);rec['independent']=q;save()
