@@ -46,6 +46,8 @@
 
 [隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
 
+[腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。
+
 [材料角curl的有符号原函数与完整相对谱](results/R940-an-integrated-angular-curl-and-the-potential-norm-control-the-complete-registered-metric-without-differentiating-the-norm-error.md) 给无需微分范数残差的有限误差公式，含腰通量与极点修正全部导数。当前已从各自真实末数组切换为 Q/W−1 和角curl，并在水平盖上独立积分真实腰弧钟至极点，价重配后的完整三Gram。Cartesian两整体积分使用样条分区12径阶、每角段16子区，另以24径阶32子区复价。
 
 固定材料钟 t∈[0,1]，腰标角移 πt/2。既有闭球宏观几何已证，其共同度量只达到百分数级。旧完整极张量已被极盘面积证排除1ppm，后继改变了共同极点曲率并更正实际混合系数。当前的自由完整张量与径向共同势为两条真实输入路线。水平支撑已用面积和总平均曲率的两系数隐式根允许非线性物理时间。全部后继只限制初形直径，保留全时管约束。须继续求出同一个真实闭面上的全时共同g、两种振幅和管，再冻结g与全部参数作同一问题的加密。有限采样、两标量小残差以及积分收敛均未代替这项完成条件。
