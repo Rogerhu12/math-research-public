@@ -7,6 +7,7 @@ from scipy.optimize import linprog
 import actual_conformal_response_on_the_affinity_torus as mob
 import full_affine_torus_tail_loads as op
 from complete_unmarked_flat_density_thresholds import Distribution,peak
+from balanced_area_transport_on_the_torus import Transport
 from signed_directed_quaternion_support import quadratic
 from directed_motions_after_the_returned_material_fourier_fields import mob as mob_endpoint,norm as norm_endpoint
 from selected_returned_conformal_field_for_complete_density_law import ID,ZIP
@@ -78,20 +79,21 @@ def main():
         T=L@movie(t,q)[:,1:3];F=movie(t,qg);Th=movie(t,qh)[:,1:3].reshape(*sh,2,3)
         stamp=[];rows.append([float(t),stamp])
         for m,(hp,dp,ow) in enumerate(((.55,8.,refd),(1.5,20.,refd),(1.2,15.,first))):
-            ht=op.coords(ow.p.H);c=np.zeros(6);best0,_=op.price(T,Th,F,op.matrix(c),r,g['fun'],ow,ht)
+            method='transport' if m==1 else 'tail'
+            ht=op.coords(ow.p.H);c=np.zeros(6);best0,_=op.price(T,Th,F,op.matrix(c),r,g['fun'],ow,ht,method)
             best=max(best0[:2])+hp*best0[2]+dp*best0[3];stamp.append([m,best0.tolist(),[]])
             if t==0:continue
             for it in range(3):
-                A=op.matrix(c);htail,hr,d,th,sg=op.harmonic_rows(Th,A,ht,ow)
+                A=op.matrix(c);htail,hr,d,th,sg=op.harmonic_rows(Th,A,ht,ow,method)
                 sr=op.tensor_rows(T,A);gr,g0=op.contact_rows(F,A,r,g['fun']);R=[];rhs=[]
-                if m==0 and it==0 and n in (1,len(clock)//2,len(clock)-1):
+                if m in (0,1) and it==0 and n in (1,len(clock)//2,len(clock)-1):
                     h=2**-15;z=np.cos(np.arange(6)*.91+.44);x=[]
                     for v in (-h,h):
                         e=Distribution(Th@op.matrix(c+v*z).T)
-                        x.append(sg*(e.order(th)-ow.order(th))/(1+th)**2)
+                        x.append(th.expectation(e)-th.expectation(ow) if method=='transport' else sg*(e.order(th)-ow.order(th))/(1+th)**2)
                     delta=abs((x[1]-x[0])/(2*h)-float(htail[0][0]@z))
                     if delta>1e-7:raise ArithmeticError(('complete tail physical derivative',t,th,delta))
-                    S.setdefault('physical_finite_differences',[]).append([float(t),th,delta])
+                    S.setdefault('physical_finite_differences',[]).append([float(t),method,None if method=='transport' else th,delta])
                 def add(z,ev,slack):
                     z=np.atleast_2d(z);a=np.zeros((len(z),9));a[:,:6]=z
                     if slack is not None:a[:,6+slack]=-1.
@@ -112,7 +114,7 @@ def main():
                 for a in (1.,.5,.25,.125,.0625):
                     z=np.rint(DEN*(c+a*ans.x[:6])).astype(np.int64);x=z/DEN
                     if t==1 and not endp.price(z,DEN)['valid']:continue
-                    A=op.matrix(x);st,th=op.price(T,Th,F,A,r,g['fun'],ow,ht)
+                    A=op.matrix(x);st,th=op.price(T,Th,F,A,r,g['fun'],ow,ht,method)
                     merit=max(st[:2])+hp*st[2]+dp*st[3]
                     if merit<best-2.e-9 and max(mob.sw.saved.shape_rows(F@A.T,r,g['fun']))<1:
                         c=x;best=merit;stamp[-1][-1].append([it,a,st.tolist(),th]);accepted=True;break
@@ -125,7 +127,7 @@ def main():
     tt=np.unique(np.r_[clock,ts,held[::3],(clock[:-1]+clock[1:])/2]);gg=np.unique(np.r_[clock,geo[::2],(ts[:-1]+ts[1:])[::4]/2]);hh=np.unique(np.r_[clock,ts[::7],np.linspace(0,1,45)])
     tset,gset,hset=set(tt),set(gg),set(hh);dt=np.unique(np.r_[tt,gg,hh])
     choices=[(0,0.)]+[(m,a) for m in range(3) for a in (1.,.5,.25,.125)];proofs=[endp.price(int(8*a)*bank[m,-1],8*DEN) for m,a in choices]
-    score=np.zeros((len(choices),8));witness=np.zeros((len(choices),2));ranges=np.tile([1.,0.],(len(choices),1))
+    score=np.zeros((len(choices),9));witness=np.zeros((len(choices),2));ranges=np.tile([1.,0.],(len(choices),1))
     for j,t in enumerate(dt):
         if t in tset:T=L@movie(t,qf)[:,1:3]
         if t in gset:F=movie(t,gf)
@@ -139,13 +141,14 @@ def main():
             if t in gset:score[i,2:5]=np.maximum(score[i,2:5],mob.sw.saved.shape_rows(F@A.T,r,g['fun']))
             if t in hset:
                 d=Distribution(Th@A.T);e,k,sg=peak(d,reference)
+                score[i,8]=max(score[i,8],Transport(d,reference).value)
                 score[i,5]=max(score[i,5],max(abs(op.coords(d.p.H)-ht)))
                 score[i,6]=max(score[i,6],abs(d.affinity-reference.affinity))
                 if e>score[i,7]:score[i,7]=e;witness[i]=[t,k]
                 ranges[i]=[min(ranges[i,0],d.affinity),max(ranges[i,1],d.affinity)]
         if (j+1)%25==0:S.update(priced=j+1,scores=score.tolist(),tail_peaks=witness.tolist());save()
     valid=[j for j in range(1,len(choices)) if proofs[j]['valid'] and max(score[j,2:5])<1 and max(score[j,:2])<max(score[0,:2])-1.e-8]
-    joint=[j for j in valid if score[j,5]<score[0,5]-1e-8 and score[j,7]<score[0,7]-1e-8]
+    joint=[j for j in valid if score[j,5]<score[0,5]-1e-8 and score[j,7]<score[0,7]-1e-8 and score[j,8]<score[0,8]-1e-8]
     sel=min(joint or valid,key=lambda j:max(score[j,:2])) if valid else -1
     S.update(finished=True,selected=sel,choices=choices,ends=proofs,scores=score.tolist(),tail_peaks=witness.tolist(),affinity_ranges=ranges.tolist(),grids=[len(tt),len(qf),len(gg),len(gf),len(hh)])
     save();print('whole density distribution on the actually affine physical successor',S['grids'],score[0].tolist(),witness[0].tolist(),sel,

@@ -2,6 +2,7 @@
 import numpy as np
 from exact_periods import Periods
 from complete_unmarked_flat_density_thresholds import Distribution,loads,peak
+from balanced_area_transport_on_the_torus import Transport
 
 E=np.zeros((6,3,3))
 for k,(i,j) in enumerate(((0,0),(1,1),(2,2),(0,1),(0,2),(1,2))):
@@ -27,9 +28,12 @@ def tensor_rows(T,A):
     return out
 
 
-def harmonic_rows(T,A,target,other):
-    V=T@A.T;p=Periods(V);d=Distribution(V,p);val,t,sg=peak(d,other)
-    gradient=loads(d,t,sg)
+def harmonic_rows(T,A,target,other,method):
+    V=T@A.T;p=Periods(V);d=Distribution(V,p)
+    if method=='transport':
+        t=Transport(d,other);val=t.dual;sg=1.;gradient=t.gradient(d)
+    else:
+        val,t,sg=peak(d,other);gradient=loads(d,t,sg)
     dV=np.einsum('...ab,kcb->k...ac',T,E)
     a=np.einsum('nmij,knmij->k',gradient,dV)/np.prod(T.shape[:2])
     dG=dV@V.swapaxes(-1,-2)+V@dV.swapaxes(-1,-2)
@@ -63,7 +67,9 @@ def contact_rows(F,A,r,fun):
     return cuts,np.array([abs(kk[:,:2]).max(),-kk[:,2:].min(),kk[:,2:].max()])
 
 
-def price(T,Th,F,A,r,fun,other,target):
+def price(T,Th,F,A,r,fun,other,target,method):
     U=T@A.T;v=np.linalg.eigvalsh(U@U.swapaxes(1,2))
-    d=Distribution(Th@A.T);val,t,_=peak(d,other)
+    d=Distribution(Th@A.T)
+    if method=='transport':val=Transport(d,other).value;t=None
+    else:val,t,_=peak(d,other)
     return np.r_[1-v[:,0].min(),v[:,1].max()-1,max(abs(coords(d.p.H)-target)),val,d.affinity],t
