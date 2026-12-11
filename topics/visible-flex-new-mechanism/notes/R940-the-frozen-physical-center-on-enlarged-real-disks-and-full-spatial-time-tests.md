@@ -30,3 +30,33 @@ All three grids put the largest sampled Gram discrepancy at the initial pose, on
 ## A separate inward knot continuation of the fourth marked pair
 
 For comparison the independent [nonlinear solve with 10,858 variables](https://github.com/Rogerhu12/math-research-public/blob/88313ba16f5182fe23cf1411e51693b24af7b405/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/88313ba16f5182fe23cf1411e51693b24af7b405/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48875717332 inserted four new interior knots in the 75-step fourth physical pair while leaving the waist variables free. Archive 16573556602 SHA-256 a46f63ff5758c15cdc246c3278263920493a7fcbd66afe39d5d44b4b63ad7f1d. pair-0.npz SHA-256 bd0ee19c4c09bc3169cdfa8193af0fa2415234ec0bd17660249ed975bd99158e, pair-1.npz SHA-256 b1351458faefe74381c8f5f594dafa6e4319c7be7a38f3c2b9d941c334cdea8e. At step 21 the 241 and 349 grids returned 1.05487 and 1.07949 ppm, and at step 48 they returned .99657 and 1.02731 ppm. The last fine peak is at $(v,\phi)=(.13854939,3.13413925)$. Its sampled focal ratio is .978457 at .299 and the half-chord difference is .89977614. This particular continuation does not pass the independent fine test. It is distinct from the [enlarged 0.81 ppm pair](../results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md).
+
+## The two center equations in actual disk coordinates
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/e54071e24e312cc3cafeddeb18c3d3b083c3c182/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e54071e24e312cc3cafeddeb18c3d3b083c3c182/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48891704181 returns center-response.npz SHA-256 b9302b7d3054dfc7b2beda6df83562dcc4174d6f8f280817e141a3ca63442550 in archive 16578246314 SHA-256 120f6bb1816c23c9821d45209e8bcb7814c110576928b82a510c3d4602e76d65. Use the exact same input half-1.npz as in [the proved 36-chord motion](../results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md), not the output of a reoptimized center. The independent tests here use the analytic disk formula at varied coefficients, not the chords.
+
+For $P$ the quarter shift with inverse space rotation, split the 1,837 active coefficients at the central disk $c$ into 904 odd and 933 even coordinates. Center the log polar eigenvalue at $\tfrac12\log K$. For a proposed local curve $c+s x+s^2 y$ use odd $x$ and even $y$. At $s=0$ let $D$ denote the physical two-column frame, $L=D'$ its coefficient derivative and $A u=\operatorname{sym}(D^TLu)$ with symmetrization by averaging. The coefficients of orders one and two in the full Gram are
+$$
+ 2Ax,\qquad 2Ay+(Lx)^TLx+\operatorname{sym}\big(D^T D''[x,x]\big).
+$$
+The last term includes the differentiated arclength primitive, normal acceleration and polar Hessian. Free Cartesian columns are linear. For the primitive take the directional complex step on its **first** derivative. Stack symmetric matrices as two diagonal entries and $\sqrt2$ times the off-diagonal entry.
+
+Use 9,747 training sites. With $H=L^TL+10^{-6}nI$ and $n$ the number of sites, minimize $\|Ax\|^2+\lambda x^T H x$ at unit prescribed first-harmonic rate scaled to $1.2616107488277093$. The four values of $\lambda$ range from $10^{-9}$ through $10^{-3}$. Include the actual odd middle difference and the end difference normalized to that same rate, plus 14 low generalized strain modes at zero first harmonic. This gives a 20-dimensional space. Project the polarized quadratic source onto the even columns with $10^{-10}H$ regularization. The remaining nonlinear fit minimizes the sum of squared first-order and weighted squared second-order prices, with the amplitude row fixed. The two actual differences in the first three rows below are also tested before normalizing. For the neighboring pair the actual central first rate is $2.48283181117$. Its even term is the symmetric second difference divided by $2(1/18)^2$.
+
+The independent grid has 23,100 sites. Columns one and two after the label are peak spectral norms of the corresponding **coefficients**, relative to the central metric. The last two columns evaluate the nonlinear disk itself, with tube test radius .2984.
+
+|choice|first|second|true Gram error at $s=1/18$|focal ratio there|
+|---|---:|---:|---:|---:|
+|actual_near|0.080413054|0.79219948|0.0016956258|0.96439336|
+|project_near|0.080413054|0.13315273|0.0045212810|1.7031636|
+|project_end|0.25700376|0.034290849|0.014249377|0.99743762|
+|first|0.042145858|0.17169857|0.0026926017|1.3153856|
+|w0.003|0.042145130|0.17161258|0.0026924291|1.3151981|
+|w0.01|0.042137928|0.17076426|0.0026907209|1.3133310|
+|w0.03|0.042085193|0.16460326|0.0026779842|1.2987509|
+|w0.1|0.042034431|0.13896379|0.0026532248|1.2275968|
+|w0.2|0.043045042|0.11812130|0.0026955708|1.2113958|
+|w0.5|0.047660392|0.084864141|0.0028648728|1.2119617|
+|w1|0.054292291|0.055237670|0.0031387935|1.2092633|
+
+The actual quadratic in the coefficients recovers the neighboring pose at $s=1/18$ but has a focal sample above 1.071 at $s=.02$. This does not contradict the tube for the motion affine in **positions**. Replacing just this even acceleration by its least-squares projection drops the second coefficient from .7922 to .1332 while the focal ratio at the neighboring time goes above 1.70. For weight .1 the first coefficient peaks at $v=.1569208$, and the second also peaks on this latitude. The lower second-order price does not suffice for the physical tube. This motivates the next fits in which the center itself varies with all the controls and the focal derivatives enter their common preconditioner. No infimum over all smooth center deformations is claimed.
