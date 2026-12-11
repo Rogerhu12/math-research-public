@@ -42,13 +42,10 @@ class Family:
             else:f=raw
             cost+=float(f@f);worst=max(worst,float(np.max(abs(f))))
             if not jac:continue
-            G=A@T;L=np.asarray(A[:,self.k:self.k+self.p]@self.integrals.B)
-            R=-np.linalg.solve(M,np.asarray(T[self.k:self.k+self.p].T@J.T).T)
-            R[:,0]+=np.linalg.solve(M,np.array([1.,0.]))
-            R[:,-1]+=np.linalg.solve(M,np.array([0.,1.]))
-            GL=np.asarray(G.T@L);cross=GL@R
-            H+=(G.T@G).toarray()+cross+cross.T+R.T@(L.T@L)@R
-            gradient+=np.asarray(G.T@f).ravel()+R.T@(L.T@f)
+            local_H,local_g=clock.implicit_normal(A,f,J,M,self.integrals.B,self.k)
+            E=clock.augmented_map(T,self.k,len(x)-1)
+            contribution,derivative=clock.transport_normal(local_H,local_g,E)
+            H+=contribution;gradient+=derivative
         if info:return info_rows
         if jac:return cost,worst,gradient,H
         return cost,worst
