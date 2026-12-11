@@ -392,3 +392,23 @@ fixes the normal and gives \(T(I+L)^2T^\top=g_0\). The finite construction caps 
 fixes the center, yields the selected tangent change, and has second form \(B'\) there. The value of the second derivative of the material longitude itself can be omitted when computing \(B\), since it multiplies a tangent vector even after the ambient change.
 
 The global derivative norm of this displacement is bounded by \(\|L\|+.373R\|C\|\). The linear radial derivative has maximum absolute eigenvalue one. The quadratic cutoff is controlled by \(\max_{0\le u\le1}\sqrt u(1-u)^3(1+3u)<.371\). Its displacement norm is at most \(.21R\|L\|+.041R^2\|C\|\). At each time knot use spatially disjoint balls and their antipodes, with radius limited by the distance to the fixed cylinder. Nonnegative interpolation between adjacent time knots preserves the same Lipschitz bound below .84, and the zero initial field fixes the initial metric. A center's prescribed derivatives apply at its own knot and full gain. All transition regions, intermediate times and both types of feet still require their own evaluation. [Physical moving-patch implementation](../scripts/r940_match_the_true_registered_tangent_metric_and_both_principal_curvatures_on_moving_hu_cap_patches.py)
+
+### The off-axis minimum raises the actual height floor to .062332
+
+Retain the preceding exact common-metric motion, centrally opposite embedded caps, \(r=.27\), the proper extension across the level rim \(R=1.06,\ H=.315\), and the proved positive-definite Gauss mass \(P<.216462564\). The two necessary conditions apply to the *same* lowest point \(y\). At height \(z=z_{\min}\) its upward normal gives \(|y_h|^2\ge 4r^2-(r+z)^2\) for \(0<z<r\). The full directional support-plane lower bound for the Gauss mass increases with the horizontal offset in the range needed here. In particular,
+\[
+ \boxed{z_{\min}>.062332.}
+\]
+If this lowest point has height at most .065, it lies in \(.42352<|y_h|<.443\). At height at most .070 the corresponding annulus is \(.41952<|y_h|<.472\). More generally any actual upper point of height at most .080 has horizontal radius below .525, and at height at most .100 it is below .614. These conclusions use the exact mass invariant, just as the earlier .02932 floor does. They also apply to the previously specified exact refinement limit under its compactness, regularity and proper-extension hypotheses.
+
+Here are the bounds including possible overhangs. For any upper point \((y_h,z)\) below the rim, put \(b=|y_h|\), \(\Delta=H-z\). In the slope-plane proof, the mass integrand at angle \(\theta\) is \(j_\Delta(R-b\cos\theta)\), where \(j_\Delta(d)=1-d/\sqrt{d^2+\Delta^2}\) for \(d>0\), and \(j_\Delta(d)=1\) for \(d\le0\). This last case integrates slopes to infinity. Suppose \(b\ge b_0\) and \(\Delta\ge\Delta_0\) in one of the tests below. The integrand increases with \(\Delta\). Pair two opposite cosines and write \(w=b|\cos\theta|\). Until \(w=R\), \(j_{\Delta_0}(R-w)+j_{\Delta_0}(R+w)\) is increasing by convexity. Beyond that value the pair is at least one. Each tested pair at \(b_0<R\) is below one, since \(R-b_0>\Delta_0\) in all tests and \(2(1-1/\sqrt2)<1\). The entire integral is therefore at least the circle integral at \((b_0,\Delta_0)\), even if the actual \(b\) exceeds \(R\).
+
+To exclude \(z\le z_0=.062332\), insert \(\Delta_0=H-z_0,\ b_0^2=4r^2-(r+z_0)^2\); the older strict positive floor ensures the displayed monotonic choice. Put \(D=R^2-b_0^2\), \(C_1=1,\ C_2=R/D\), and
+\[
+ C_{m+1}=\frac{(2m-1)RC_m-(m-1)C_{m-1}}{mD}.
+\]
+Then \(C_m/\sqrt D\) is the circular average of \((R-b_0\cos\theta)^{-m}\): start with \(1/\sqrt D\) and differentiate in \(R\) at fixed \(b_0\), or integrate the derivative of \(\sin\theta/(R-b_0\cos\theta)^m\). The degree-eight Taylor lower bound for \(1-(1+u)^{-1/2}\) is valid for every \(u\ge0\) by its signed remainder. Define
+\[
+ L=\sum_{k=1}^{8}(-1)^{k+1}\binom{2k}{k}4^{-k}\Delta_0^{2k}C_{2k}.
+\]
+The mass is at least \(2\pi L/\sqrt D\). Exact rational arithmetic gives \(L>0\) and \((2\cdot3.14159 L)^2-(.216462564)^2D>.00000028265\), a contradiction. Use the same test with \((z_0,b_0)=(.065,.443),(.070,.472),(.080,.525),(.100,.614)\) to obtain the four upper radial cutoffs. Their squared comparison margins exceed .00010468, .00010709, .00016473 and .00009117. The first two lower radial cutoffs use the outward ball at the true minimum. [Exact rational evaluation](../scripts/r940_combine_the_off_axis_low_point_and_the_signed_gauss_mass_of_the_chiral_hu_cap.py)
