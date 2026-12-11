@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 6f2d732ac4975885eddc0664a97946f3841ad550
+Latest README comparison: 9ed354dae3dcddce54deee70ad883216e1acbf3e
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb82ef06770eb0ab8a725143307e9010f6f07f1f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -41,3 +41,5 @@ Latest README comparison: 6f2d732ac4975885eddc0664a97946f3841ad550
 [R1867](results/R1867-two-positive-width-common-metric-strips-cross-both-complete-moving-saddle-shoulders.md) joins the actual belt to both real saddle disks by exact common-metric open strips across each mirror, with the hard-ball, displacement and whole area conditions on the same closed sphere. Each remaining free component is a disk with a full prescribed collar. The low endpoint placement has a separate cross-time short-chord obstruction.
 
 [R1871](results/R1871-a-cross-time-short-chord-excludes-the-low-aligned-saddle-placement.md) proves that every fixed-metric completion of the actual low saddle motion has terminal reach below .064 of its initial diameter and gives a necessary terminal height for a replacement.
+
+[R1825](results/R1825-elevated-saddle-caps-cannot-retain-a-star-kernel-of-the-required-radius.md) excludes every possible centre of a radius-r ball in the star kernel of the elevated four-turn and saddle-cap completion when all hard radius-r tangent balls are retained. The proof covers terminal heights 4.2 through 5.6 and the full normalized target range r in [.9,1], while leaving ordinary point-star geometry and general reach available.
