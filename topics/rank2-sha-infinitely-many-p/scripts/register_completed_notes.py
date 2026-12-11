@@ -607,6 +607,38 @@ if request.get("locate_precision_bound") is True:
     print("PRECISION_TEST_END", count, flush=True)
     save_latest_revision("precision-bound-reading", head, when)
 
+if request.get("locate_repeated_derivatives") is True:
+    head, when = pull()
+    print("REPEATED_TEST_START", flush=True)
+    pattern = re.compile(
+        r"(?:repeated|higher.order|successive|iterated|second|third|binomial).{0,36}(?:kolyvagin|inert derivative|heegner derivative|auxiliary derivative)"
+        r"|(?:kolyvagin|heegner|auxiliary).{0,36}(?:repeated|higher.order|iterated|binomial derivative|same prime)"
+        r"|repeated (?:auxiliary|prime|support|derivative)|one.prime.{0,16}derivative tower"
+        r"|(?:复用|重复|同一|同一个|单个).{0,7}(?:辅助素|辅助位|辅素|辅助导数|高阶导数|科利瓦金)"
+        r"|(?:高阶|反复).{0,6}(?:Kolyvagin|Heegner|科利瓦金|辅助素|辅助导数|角矩)"
+        r"|(?:primitive|marked|angular|composite).{0,26}(?:composite (?:conductor|shell|product)|simultaneous conic)"
+        r"|(?:conic|primitive).{0,29}(?:many|several|multiple) inert (?:primes|factors)", re.I
+    )
+    count = 0
+    for filename in sorted((TOPIC / "notes").glob("*.md")):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md", filename.name):
+            continue
+        if filename.is_symlink() or not filename.is_file():
+            continue
+        matches = []
+        for number, line in enumerate(filename.read_text().splitlines(), 1):
+            found = pattern.search(line)
+            if found:
+                matches.append((number, line[max(0,found.start()-95):found.end()+150]))
+        if not matches:
+            continue
+        print("REPEATED_TEST_NOTE", filename.name, len(matches))
+        for number, content in matches[:2]:
+            print("REPEATED_TEST_LINE", number, content)
+        count += len(matches)
+    print("REPEATED_TEST_END", count, flush=True)
+    save_latest_revision("repeated-derivative-reading", head, when)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
