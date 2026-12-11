@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d32967dc3d8c086bafe56dfd472f05380ccf7152。
+最近读过 README 的提交：0cb9bad81c2294b6d4b37133691f5df732cfab21。
 
 ## 近期已证明
+
+- [**R2119-fundamental-torsion-and-all-actual-translations-after-adjoining-elliptic-division-towers-and-their-cohomology**](results/R2119-fundamental-torsion-and-all-actual-translations-after-adjoining-elliptic-division-towers-and-their-cohomology.md) 已证明。同时加入全部原曲线和有理 CM 椭圆曲线的挠点、p 惯性指数整除十二的所有正规域的阿贝尔闭包及其椭圆 p 主上同调后，所有基本混合商仍有完整行列式一像。再加入这些混合线性塔，p^a 次根的核恰由各辅助素数的 p^(a−1) 次幂生成。全部非平凡型实际除点平移仍满。
 
 - [**R2119-a-linear-system-on-the-opposite-primes-with-one-variable-per-split-prime**](results/R2119-a-linear-system-on-the-opposite-primes-with-one-variable-per-split-prime.md) 已证明。奇纯三次单位线且 3 恰除 p+1 时，另一三分之一点的范数代表要求反向支撑上每个素数满足一行线性剩余方程，只有分裂素数各一个变根变量。同一组根还须满足六次单位互反和 p 处消去中心后的局部立方条件。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower**](results/R2119-exact-additive-descent-throughout-the-noncyclic-higher-tower.md) 已证明。在第二层非循环的三种横跳上，求得任意 m≥3 的全部加法有限方向。逐个 p 进位去掉末轴差分，精确阈值及两个临界行的矩支撑由 m−2 模六决定。每个兄弟重数的有限维数为 n(pa−a−k−1)+|I|+|S|。同一公式在所有 p 上方同时成立，并保留前层 Weil–Châtelet 限制。
 
-- [**R2119-the-last-coefficient-test-for-the-iterated-additive-descent**](results/R2119-the-last-coefficient-test-for-the-iterated-additive-descent.md) 已证明。三种非循环横跳统一在第二层计算归一不变导数。Weil 特征给出 D^p=D₀^(p−1)D，正阶导数除以配对系数后按 p−1 周期化。商积坐标在三个跳跃都有足够精度，普通下降阶乘消失后的下一项由 Hasse 首项检出。
-
 ## 当前缺口和工作文件
 
-正反两个支撑的方程还须追踪来自同一实际标记和有理点的局部根，单独方程可解仍不足以推出存在性。
+原曲线的全部椭圆除点和辅助混合商的除点可同时独立，不能以同一原点为由强求两塔相含。
 
-在分裂反向素数处也固定正向特征的无分歧值，消去两套方程之间独立变根的自由度。
+将精确交域用于实际极点的剩余阶数及局部惯性，区分全局可指定的 Frobenius 与必须出现在极点支撑中的元素。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
