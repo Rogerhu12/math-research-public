@@ -12,19 +12,15 @@
     0.019,
     0.041,
     0.054727,
-    0.063,
     0.078,
     0.121,
-    0.13492,
     0.175,
-    0.206,
     0.242,
     0.254166,
     0.319,
     0.331482,
     0.398,
     0.479,
-    0.505,
     0.565,
     0.652,
     0.743,
@@ -59,46 +55,56 @@
   ],
   "schedule": [
     {
-      "steps": 38,
-      "angles": 70,
+      "steps": 36,
+      "angles": 51,
       "off": [
-        0.053,
-        0.321,
-        0.648,
-        0.885
+        0.03,
+        0.31,
+        0.61,
+        0.893
       ],
       "shift": 0.257,
-      "spec": 1.91,
-      "threshold": 0.000027,
+      "spec": 1.8,
+      "threshold": 0.005,
       "hinge": 0.005,
-      "price": 26,
+      "price": 20,
       "orient": 2.8,
-      "mu": 4e-8,
+      "mu": 0.000071,
       "bend": 3.5,
-      "focus": 0.964
+      "focus": 0.964,
+      "times": [
+        0,
+        0.5,
+        1
+      ]
     },
     {
-      "steps": 62,
-      "angles": 94,
+      "steps": 64,
+      "angles": 67,
       "off": [
-        0.012,
-        0.215,
-        0.492,
-        0.732,
-        0.951
+        0.022,
+        0.225,
+        0.463,
+        0.731,
+        0.936
       ],
       "shift": 0.724,
-      "spec": 2.7,
-      "threshold": 0.000008,
+      "spec": 2.6,
+      "threshold": 0.0013,
       "hinge": 0.003,
-      "price": 30,
+      "price": 20,
       "orient": 3,
-      "mu": 3.1e-9,
+      "mu": 0.000003,
       "bend": 4.2,
-      "focus": 0.969
+      "focus": 0.974,
+      "times": [
+        0,
+        0.5,
+        1
+      ]
     }
   ],
-  "continuation": "Refine both Fourier parities and the four radial bands at physical endpoint residuals. Preserve both actual endpoints on transfer. Scale down the smoothing widths on the inactive inequalities. Continue solving both true endpoint maps, their waist fields and their common pole determinant with the complete pointwise SPD minimizer. This changes the common data and only tests the end pair.",
+  "continuation": "Start with exactly the two changed 98-step ends, reproduce their fields by a common deterministic load and keep their shared determinant. Insert a physical half-time shape by interpolating the Eulerian controls. Solve all three links and update the initial and terminal shapes, the intermediate surface, the waist and the shared Gaussian determinant. Compare exactly these three clocks first, then the whole continued path on separate radial and angle panels.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -112,7 +118,7 @@
   ],
   "first_motion": 0.004,
   "start_eta": 0,
-  "modes": 20,
+  "modes": 13,
   "xs": [
     0.455941323,
     0.35688209,
@@ -132,8 +138,9 @@
     0.00495,
     2.85272,
     2.87533,
-    0.04631351431,
-    2.19991413
+    0.0103,
+    0.0361,
+    3.118
   ],
   "ys": [
     0.069749,
@@ -161,8 +168,9 @@
     0.012081,
     0.078731,
     0.093953,
-    0.13491953846,
-    0.5077835
+    0.082601,
+    0.0853,
+    0.0887
   ],
   "outer": 1.4875,
   "speed_knots": [
@@ -231,34 +239,46 @@
     0.972,
     1
   ],
-  "odd_terms": 9,
+  "odd_terms": 5,
   "chunk": 380,
-  "source_space": {
-    "knots": [
+  "checks": [
+    {
+      "angles": 145,
+      "shift": 0.377,
+      "off": [
+        0.023,
+        0.167,
+        0.314,
+        0.476,
+        0.547,
+        0.708,
+        0.811,
+        0.962
+      ],
+      "clocks": 3
+    },
+    {
+      "angles": 183,
+      "shift": 0.713,
+      "off": [
+        0.04,
+        0.217,
+        0.328,
+        0.417,
+        0.552,
+        0.674,
+        0.811,
+        0.977
+      ],
+      "clocks": 25
+    }
+  ],
+  "tolerance": 2e-8,
+  "center": 0.5,
+  "links": [
+    [
       0,
-      0.008,
-      0.019,
-      0.041,
-      0.054727,
-      0.078,
-      0.121,
-      0.175,
-      0.242,
-      0.254166,
-      0.319,
-      0.331482,
-      0.398,
-      0.479,
-      0.565,
-      0.652,
-      0.743,
-      0.83,
-      0.896,
-      0.948,
-      0.98,
       1
-    ],
-    "modes": 13,
-    "odd_terms": 5
-  }
+    ]
+  ]
 }
