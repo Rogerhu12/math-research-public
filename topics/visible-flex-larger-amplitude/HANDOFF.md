@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: d9546f0fd45c31ac07ad51fb9520c7b44723261d
+Latest README comparison: d2ce98c83b6654dc626f286922ed90c0d7455368
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb82ef06770eb0ab8a725143307e9010f6f07f1f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -51,3 +51,5 @@ Latest README comparison: d9546f0fd45c31ac07ad51fb9520c7b44723261d
 [R1829](results/R1829-the-entire-moving-belt-has-exterior-unit-ball-centres-below-height-two-point-zero-zero-zero-one.md) proves the uniform exterior unit-ball centre bound |V_z| at most 2-.01h+.0001 for every original belt point and phase, including the true smooth cutoff. The elementary bound supports the elevated weak-star input without imposing a ball star kernel.
 
 [R1879](results/R1879-a-raised-saddle-sphere-with-two-genuine-isometric-strips-and-all-hard-rolling-balls.md) constructs a distinct raised closed sphere with both belt-to-disk isometric strips, one global area form, all hard unit balls and both displacements. All cross-piece physical distances exceed two throughout.
+
+[R1824](results/R1824-intrinsic-support-preserving-codazzi-corrections-on-the-fixed-balanced-sphere.md) The actual fixed balanced sphere has directed independent intrinsic curvature gradients and exact differential stress corrections on every compact free annulus, including finite independent local Gauss patches.

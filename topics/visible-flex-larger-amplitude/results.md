@@ -360,3 +360,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1829](results/R1829-the-entire-moving-belt-has-exterior-unit-ball-centres-below-height-two-point-zero-zero-zero-one.md) proves the uniform exterior unit-ball centre bound |V_z| at most 2-.01h+.0001 for every original belt point and phase, including the true smooth cutoff. The elementary bound supports the elevated weak-star input without imposing a ball star kernel.
 
 - [R1879](results/R1879-a-raised-saddle-sphere-with-two-genuine-isometric-strips-and-all-hard-rolling-balls.md) constructs a distinct raised closed sphere with both belt-to-disk isometric strips, one global area form, all hard unit balls and both displacements. All cross-piece physical distances exceed two throughout.
+
+- [R1824](results/R1824-intrinsic-support-preserving-codazzi-corrections-on-the-fixed-balanced-sphere.md) The actual fixed balanced sphere has directed independent intrinsic curvature gradients and exact differential stress corrections on every compact free annulus, including finite independent local Gauss patches.

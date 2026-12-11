@@ -587,3 +587,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1829. The actual exterior unit-ball centres of the entire moving belt satisfy |V_z| at most 2.0001, enabling sharper elevated hard-ball separation estimates.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1879. The weaker radial cone inequalities allow new raised saddle placements with strict hard-ball ordering and true open isometric crossings, outside the low-port short-chord obstruction.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1824. An actual intrinsic-coordinate certificate and support-preserving stress operators reduce the fixed balanced shape interpolation to the free-annulus determinant equation.
