@@ -17,7 +17,7 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
           cd "$RUNNER_TEMP/readout-repo"
           until git pull --rebase origin main; do sleep 10; done
-          baseline=a51137e0fb90dfb9f5eab7585240d4956eecf527
+          baseline=722a447bb6c99eb9b40b8d76e76ca7da05c1c9cd
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
@@ -29,13 +29,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Fit all material rows of the complete low saddle caps in a direct latitude chart
+      - name: Keep the full registered reference while fitting the two complete latitude caps
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
           cat > four.cpp <<'ASTRA_LITERAL'
-          // Full closed-cap latitude reconstruction with direct material derivatives.
+          // Whole registered reference preserved under homogeneous latitude perturbations.
           #include <fstream>
           #include <cstdlib>
           int main(){
@@ -1137,7 +1137,253 @@ jobs:
               print("LATITUDE_COMPLETE",len(records),flush=True)
           if __name__=="__main__":main()
           )ASTRA_PY";
-          return std::system("python3 -m py_compile whole_latitude_cap.py && python3 -u whole_latitude_cap.py")?1:0;
+          std::ofstream("reference_preserving_latitudes.py") << R"ASTRA_PY("""Reference-preserving latitude perturbations on both actual large-saddle annuli."""
+          import json
+          import math
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from scipy.integrate import cumulative_simpson
+          from scipy.optimize import minimize
+          import jax
+          jax.config.update("jax_enable_x64",True)
+          import jax.numpy as j
+          import whole_latitude_cap as old
+          import star_port_geometry as geo
+          
+          L=old.L
+          RHO=old.RHO
+          TAU=old.TAU
+          dot=old.dot
+          length=old.length
+          NSEED=512
+          
+          def arc_map(t,ys,qs):
+              # Only the material angle changes. The whole physical reference surface is retained.
+              qseed=np.linspace(0,TAU,NSEED+1)
+              yy,qq=np.meshgrid(ys,qseed,indexing="ij")
+              positions=old.raw(float(t),yy,qq).reshape(len(ys),NSEED+1,3)
+              positions[:,-1]=positions[:,0]
+              dense=np.linspace(0,TAU,4*NSEED+1)
+              shape=np.shape(qs);flat=np.asarray(qs).ravel()
+              wrapped=np.mod(flat,TAU)
+              lifted=[]
+              lower=1.
+              for y,p in zip(ys,positions):
+                  if y<=0 or y>=L:
+                      lifted.append(flat.copy())
+                      continue
+                  spline=CubicSpline(qseed,p,axis=0,bc_type="periodic")
+                  speed=old.jnorm(spline(dense,1))
+                  cumulative=cumulative_simpson(speed,x=dense,initial=0)
+                  aq=cumulative/cumulative[-1]*TAU
+                  difference=dense-aq;difference[-1]=difference[0]
+                  inverse=CubicSpline(aq,difference,bc_type="periodic")
+                  # The exact minimum derivative of the piecewise cubic angular lift.
+                  a,b,c=inverse.c[:3]
+                  widths=np.diff(inverse.x)
+                  left=1+c
+                  right=1+3*a*widths**2+2*b*widths+c
+                  v=np.clip(np.divide(-b,3*a,out=np.zeros_like(a),where=abs(a)>1.e-30),0,widths)
+                  middle=1+3*a*v*v+2*b*v+c
+                  dmin=min(left.min(),right.min(),middle.min())
+                  lower=min(lower,float(dmin))
+                  if dmin<=0:
+                      raise ValueError("nonmonotone finite reference arclength lift")
+                  gate=old.smooth_gate(np.array([y]))[0][0]
+                  lifted.append(flat+gate*inverse(wrapped))
+              return np.stack(lifted).reshape((len(ys),)+shape),lower
+          
+          def reference(t,ys,qs,hq):
+              # A C2 periodic angular lift is the same for all position difference queries.
+              q5=np.stack([qs,qs+hq,qs-hq,qs+2*hq,qs-2*hq])
+              lifted,monotone=arc_map(t,ys,q5)
+              yy=np.broadcast_to(np.asarray(ys)[:,None,None],lifted.shape)
+              world=old.raw(float(t),yy,lifted).reshape(lifted.shape+(3,))
+              p,a,b,c,d=np.moveaxis(world,1,0)
+              fq=(8*(a-b)-c+d)/(12*hq)
+              fqq=(-c+16*a-30*p+16*b-d)/(12*hq*hq)
+              return p,fq,fqq,lifted[:,0],monotone
+          
+          def project_tangent(v):
+              eye=j.eye(3)
+              def at(c):
+                  w=v-c[...,None,:]
+                  r=length(w);n=w/r[...,None]
+                  A=(eye-n[..., :,None]*n[...,None,:])/r[...,None,None]
+                  return n,r,j.mean(A,axis=-3)
+              def step(_,c):
+                  n,r,M=at(c)
+                  d=j.linalg.solve(M,j.mean(n,axis=-2)[...,None])[...,0]
+                  scale=j.minimum(1.,.65*j.min(r,axis=-1)/(length(d)+1.e-25))
+                  return c+scale[...,None]*d
+              c=jax.lax.fori_loop(0,40,step,j.mean(v,axis=-2))
+              n,r,M=at(c)
+              return n,j.stack((j.max(abs(j.mean(n,axis=-2))),j.min(r),j.min(j.linalg.eigvalsh(M))))
+          
+          class Grid(old.Grid):
+              def __init__(self,nr,m,nq,ny,nt,micro,fine=False,offset=0.,ys=None,phases=None):
+                  assert nq%2==1
+                  self.nr=nr;self.m=m;self.nq=nq;self.na=2*m+1
+                  self.q=TAU*(np.arange(nq)+offset)/nq
+                  self.y=np.unique(np.r_[np.linspace(0,L,ny),micro,L-np.asarray(micro)]) if ys is None else np.asarray(ys)
+                  self.ts=np.linspace(0,1,nt) if phases is None else np.asarray(phases)
+                  self.ny=len(self.y);self.nt=len(self.ts);self.n=self.ny*nq
+                  self.count=nr*(3*self.na+7)
+                  self.hs=2.5e-5 if fine else 7.e-5
+                  self.hq=1.2e-5 if fine else 3.e-5
+                  # All radial rows and curvatures are differences of these same actual positions.
+                  self.sy=self.y[None]+np.array([0,1,-1,2,-2])[:,None]*self.hs
+                  self.tb=j.asarray(old.time_basis(self.ts))
+                  rad=old.radial_basis(self.sy,nr)
+                  rad*=((self.sy>=0)&(self.sy<=L))[...,None]
+                  self.rad=j.asarray(rad)
+                  self.ang=j.asarray(old.angular(self.q,m))
+                  p=[];pq=[];pqq=[];lift=[];hardp=[];hardn=[];roots=[]
+                  for t in self.ts:
+                      a,b,c,ph,lo=reference(float(t),self.sy.ravel(),self.q,self.hq)
+                      p.append(a.reshape(5,self.ny,nq,3));pq.append(b.reshape(5,self.ny,nq,3))
+                      pqq.append(c.reshape(5,self.ny,nq,3));lift.append(ph.reshape(5,self.ny,nq))
+                      roots.append(lo)
+                      P,N=geo.raw_cloud(float(t),max(96,nq),False)
+                      H=geo.height(float(t),False)
+                      hardp.append(np.vstack((P,[0,0,H],[0,0,-H])))
+                      hardn.append(np.vstack((N,[0,0,1],[0,0,-1])))
+                  self.raw=j.asarray(np.stack(p));self.rawq=j.asarray(np.stack(pq));self.rawqq=j.asarray(np.stack(pqq))
+                  self.lift=np.stack(lift);self.clock_min=min(roots)
+                  modes=np.fft.fftfreq(nq)*nq
+                  self.modes=j.asarray(modes)
+                  self.inv=j.asarray(np.where(np.arange(nq)==0,0.,1/(1j*np.where(np.arange(nq)==0,1,modes))))
+                  self.v=j.fft.ifft(j.fft.fft(self.raw,axis=-2)*(1j*self.modes)[None,None,None,:,None],axis=-2).real
+                  self.h=j.mean(length(self.v),axis=-1)
+                  self.center=j.mean(self.raw,axis=-2)
+                  self.hp=j.asarray(np.stack(hardp));self.hn=j.asarray(np.stack(hardn));self.nh=len(hardp[0]);self.j=j.asarray(old.J)
+                  z=j.zeros(3*self.count)
+                  self.zero=jax.jit(self.reconstruction)(z)[0]
+                  self.world=jax.jit(self.geometry)
+                  self.vg=jax.jit(jax.value_and_grad(self.loss))
+          
+              def reconstruction(self,x):
+                  coeff=(self.tb@x.reshape(3,self.count)).reshape(self.nt,self.nr,3*self.na+7)
+                  sh=coeff[:,:,:3*self.na].reshape(self.nt,self.nr,self.na,3)
+                  po=coeff[:,:,3*self.na:3*self.na+6]
+                  lh=coeff[:,:,-1]
+                  a=j.einsum("syr,trac,qa->tsyqc",self.rad,sh,self.ang)
+                  pose=j.einsum("syr,trc->tsyc",self.rad,po)
+                  logh=j.einsum("syr,tr->tsy",self.rad,lh)
+                  T,roots=project_tangent(self.v+self.h[...,None,None]*a)
+                  Q=j.fft.ifft(j.fft.fft(T,axis=-2)*self.inv[None,None,None,:,None],axis=-2).real
+                  P=self.h[...,None,None]*j.exp(logh)[...,None,None]*Q
+                  om=pose[...,:3]
+                  R=old.rot(om,j.zeros_like(om),j.zeros_like(om))[0]
+                  F=j.einsum("tsyab,tsyqb->tsyqa",R,P)+(self.center+pose[...,3:])[...,None,:]
+                  return F,roots
+          
+              def geometry(self,x):
+                  rec,roots=self.reconstruction(x)
+                  delta=rec-self.zero
+                  F5=self.raw+delta
+                  Dq=j.fft.ifft(j.fft.fft(delta,axis=-2)*(1j*self.modes)[None,None,None,:,None],axis=-2).real
+                  Dqq=j.fft.ifft(j.fft.fft(delta,axis=-2)*(-self.modes**2)[None,None,None,:,None],axis=-2).real
+                  T5=self.rawq+Dq
+                  F,A,B,C,D=j.moveaxis(F5,1,0)
+                  S=(8*(A-B)-C+D)/(12*self.hs)
+                  SS=(-C+16*A-30*F+16*B-D)/(12*self.hs*self.hs)
+                  T,a,b,c,d=j.moveaxis(T5,1,0)
+                  ST=(8*(a-b)-c+d)/(12*self.hs)
+                  TT=(self.rawqq+Dqq)[:,0]
+                  # The physical two-jets at the two true ports are exact inputs.
+                  for iy in (0,self.ny-1):
+                      if abs(self.y[iy])<1.e-13 or abs(self.y[iy]-L)<1.e-13:
+                          zs=np.stack([geo.belt(float(t),1.04,self.q) if abs(self.y[iy])<1.e-13 else geo.disk(float(t),0.,self.q,False) for t in self.ts])
+                          S=S.at[:,iy].set(j.asarray(zs[:,1]));T=T.at[:,iy].set(j.asarray(zs[:,2]))
+                          SS=SS.at[:,iy].set(j.asarray(zs[:,3]));ST=ST.at[:,iy].set(j.asarray(zs[:,4]));TT=TT.at[:,iy].set(j.asarray(zs[:,5]))
+                  E,B,G=dot(S,S),dot(S,T),dot(T,T)
+                  cross=j.cross(T,S);area=length(cross);N=cross/area[...,None]
+                  ell,mid,enn=dot(N,SS),dot(N,ST),dot(N,TT)
+                  mean=(G*ell-2*B*mid+E*enn)/(2*area*area)
+                  gauss=(ell*enn-mid*mid)/(area*area)
+                  dev=j.sqrt(j.maximum(mean*mean-gauss,0)+1.e-24)
+                  curv=j.stack((mean-dev,mean+dev),axis=-1)
+                  ea,bb,gg=j.mean(E,axis=0),j.mean(B,axis=0),j.mean(G,axis=0)
+                  det=j.maximum(ea*gg-bb*bb,1.e-24);aa=1/j.sqrt(ea);cw=j.sqrt(ea/det);bw=-bb*cw/ea
+                  rows=j.stack((aa*aa*E-1,aa*(bw*E+cw*B),bw*bw*E+2*bw*cw*B+cw*cw*G-1),axis=-1)
+                  flat=lambda a:a.reshape(self.nt,self.n,3)
+                  p,n=flat(F),flat(N)
+                  pp=j.concatenate((self.hp,p,p@self.j.T),axis=1)
+                  nn=j.concatenate((self.hn,n,n@self.j.T),axis=1)
+                  return pp,nn,rows,curv,j.stack((E,B,G),axis=-1),area,roots,F,S,T
+          
+              def loss(self,x,kw,gw):
+                  P,N,row,curv,_,area,root,_,_,_=self.geometry(x)
+                  excess=j.maximum(abs(curv)-1/RHO,0.)
+                  support=j.maximum(RHO+.0005-dot(P[:,self.nh:],N[:,self.nh:]),0.)
+                  radius=j.maximum(length(P[0])-4.98,0.)
+                  squared=lambda z:j.mean(z*z)+.15*j.sqrt(j.mean(z**4)+1.e-24)
+                  # These local constraints imply the global tube after uniform certification.
+                  hub=2*(j.sqrt(1+excess*excess)-1)
+                  return (kw*(j.mean(hub)+.15*j.sqrt(j.mean(hub*hub)+1.e-24))
+                          +12*squared(support)+15*squared(radius)+gw*squared(row)
+                          +3*squared(j.maximum(.02-area,0.))+1.e-8*j.mean(x*x)+100*root[0]*root[0])
+          
+              def fit(self,x,nit,kw,gw):
+                  history=[]
+                  def fun(x):
+                      f,v=self.vg(j.asarray(x),kw,gw)
+                      f=float(f);v=np.asarray(v)
+                      if not np.isfinite(f) or not np.isfinite(v).all():
+                          raise FloatingPointError("reference preserving physical loss")
+                      history.append([f,float(np.linalg.norm(v))])
+                      if len(history)%15==0:
+                          print("CORRECTED_STEP",json.dumps(dict(evaluations=len(history),loss=f,gradient=history[-1][1])),flush=True)
+                      return f,v
+                  def saved(x):
+                      np.savez_compressed("corrected_latest.npz",x=x,nr=self.nr,m=self.m,nq=self.nq)
+                      Path("corrected_latest.json").write_text(json.dumps(history,allow_nan=False)+"\n")
+                  a=minimize(fun,x,method="L-BFGS-B",jac=True,bounds=[(-.9,.9)]*len(x),callback=saved,
+                             options=dict(maxiter=nit,maxls=22,maxcor=18,ftol=2.e-12,gtol=1.e-8))
+                  saved(a.x)
+                  return a.x,dict(iterations=int(a.nit),evaluations=int(a.nfev),message=str(a.message),history=history)
+          
+          def baseline_audit(grid):
+              z=grid.world(j.zeros(3*grid.count))
+              F=np.asarray(z[7]);N=np.asarray(z[1])[:,grid.nh:grid.nh+grid.n].reshape(grid.nt,grid.ny,grid.nq,3)
+              err=0.;normal=0.;rawsupport=np.inf
+              for k,t in enumerate(grid.ts):
+                  y,q=np.meshgrid(grid.y,grid.q,indexing="ij")
+                  physical=grid.lift[k,0]
+                  raw=old.raw_jets(float(t),y,physical,h=1.4e-5)
+                  n=np.cross(raw[2],raw[1]);n/=old.jnorm(n)[...,None]
+                  err=max(err,float(abs(F[k]-raw[0]).max()))
+                  normal=max(normal,float(abs(N[k]-n).max()))
+                  rawsupport=min(rawsupport,float((raw[0]*n).sum(axis=-1).min()))
+              d=dict(position_error=err,normal_error=normal,clock_derivative_lower=grid.clock_min,raw_minimum_support=rawsupport)
+              print("CORRECTED_REFERENCE_AUDIT",json.dumps(d,allow_nan=False),flush=True)
+              if err>2.e-11 or normal>3.e-3:
+                  raise AssertionError("physical reference preservation")
+              return d
+          
+          def main():
+              geo.calibration()
+              nr,m=6,3
+              x=np.zeros(3*nr*(3*(2*m+1)+7))
+              G=Grid(nr,m,65,19,5,[.003,.012,.025,.06])
+              baseline_audit(G)
+              print("CORRECTED_REFERENCE",json.dumps(G.check(x),allow_nan=False),flush=True)
+              out=[];states={}
+              for level,(nq,ny,nit,kw,gw) in enumerate(((65,19,45,2.,.06),(97,27,65,1.2,.35))):
+                  if level:G=Grid(nr,m,nq,ny,5,[.003,.012,.025,.06])
+                  x,hist=G.fit(x,nit,kw,gw)
+                  C=Grid(nr,m,2*nq+1,2*ny-1,9,[.0015,.007,.018,.033,.09],fine=True,offset=.37)
+                  ret=C.check(x);ret.update(level=level,clock_derivative_lower=C.clock_min,kw=kw,gw=gw)
+                  print("CORRECTED_RETURN",json.dumps(ret,allow_nan=False),flush=True)
+                  ret["optimization"]=hist;out.append(ret);states["x"+str(level)]=x.copy()
+                  Path("corrected_results.json").write_text(json.dumps(out,allow_nan=False)+"\n")
+                  np.savez_compressed("corrected_states.npz",**states)
+              print("CORRECTED_COMPLETE",len(out),flush=True)
+          if __name__=="__main__":main()
+          )ASTRA_PY";
+          return std::system("python3 -m py_compile reference_preserving_latitudes.py && python3 -u reference_preserving_latitudes.py")?1:0;
           }
           ASTRA_LITERAL
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
@@ -1149,10 +1395,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-whole-latitude-caps-98
+          name: spatial-reference-preserving-caps-99
           path: |
             ${{ runner.temp }}/four.cpp
             ${{ runner.temp }}/four.txt
             ${{ runner.temp }}/*.py
-            ${{ runner.temp }}/latitude_*.json
-            ${{ runner.temp }}/latitude_*.npz
+            ${{ runner.temp }}/corrected_*.json
+            ${{ runner.temp }}/corrected_*.npz
