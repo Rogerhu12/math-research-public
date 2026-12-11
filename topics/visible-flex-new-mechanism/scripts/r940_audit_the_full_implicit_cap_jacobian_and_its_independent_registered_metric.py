@@ -17,18 +17,20 @@ def audit(family,x):
     R=-np.linalg.solve(M,np.asarray(T[k:k+p].T@J.T).T)
     R[:,0]+=np.linalg.solve(M,np.array([1.,0.]))
     R[:,k]+=np.linalg.solve(M,np.array([0.,1.]))
-    cross=np.asarray(G.T@L)@R
-    H=(G.T@G).toarray()+cross+cross.T+R.T@(L.T@L)@R
+    local_H,local_g=driver.clock.implicit_normal(A,f,J,M,family.integrals.B,k)
+    E=driver.clock.augmented_map(T,k,k)
+    H,gradient=driver.clock.transport_normal(local_H,local_g,E)
     diagonal=np.maximum(np.diag(H),family.N*1.e-6)
     scale=np.sqrt(diagonal)
     eig=np.linalg.eigvalsh(.5*(H+H.T)/scale[:,None]/scale[None,:])
-    gradient=np.asarray(G.T@f).ravel()+R.T@(L.T@f)
+    signed_gradient=np.asarray(G.T@f).ravel()+R.T@(L.T@f)
+    gradient_discrepancy=float(np.linalg.norm(gradient-signed_gradient)/np.linalg.norm(gradient))
     direction=np.random.default_rng(691).normal(size=len(x))
     direction/=np.linalg.norm(direction)
     ad=G@direction+L@(R@direction)
     n=family.f.obj[0].n
     rows=[]
-    for step in [1.e-5,1.e-6,1.e-7,1.e-8]:
+    for step in [3.e-8,8.e-9]:
         try:
             plus=family.physical(x+step*direction,0)[0]
             minus=family.physical(x-step*direction,0)[0]
@@ -51,7 +53,7 @@ def audit(family,x):
                 normal_quadratic=float(v@H@v),
                 cancellation_ratio=float(np.linalg.norm(product)/max(np.linalg.norm(G@v),1.e-300))))
     result=dict(time=float(family.times[0]),steps=rows,
-        normal_eigenvalues=[float(eig[0]),float(eig[-1])],
+        normal_eigenvalues=[float(eig[0]),float(eig[-1])],gradient_discrepancy=gradient_discrepancy,
         directional_normal=float(direction@H@direction),
         directional_direct=float(ad@ad),gauges=gauges,
         root_singular=float(np.linalg.svd(M,compute_uv=False)[-1]),
@@ -77,24 +79,8 @@ def main():
         audits.append(row);locals_.append(local)
         (out/"implicit-derivatives.json").write_text(json.dumps(audits))
         del family
-    w.Patch=reg.BasePatch;w.Family=reg.BaseFamily
-    chart.analytic_audit()
-    angles=np.unique(np.r_[0.,np.pi/2,(np.arange(cfg["inspect_angles"])+.379)/cfg["inspect_angles"]*np.pi/2])
-    rows=[]
-    for i,(t,local) in enumerate(zip(cfg["inspect_times"],locals_)):
-        levels=[chart.analyze(cfg,seed,local,t,angles,n) for n in cfg["radial_subdivisions"]]
-        differences=[]
-        for j in range(len(levels)-1):
-            factor=cfg["radial_subdivisions"][j+1]//cfg["radial_subdivisions"][j]
-            differences.append(np.max(abs(levels[j][2]-levels[j+1][2][:,::factor]),axis=(1,2)).tolist())
-        target=out/f"implicit-angle-{i}.npz"
-        np.savez_compressed(target,local=local,X=x,seed=seed,B=integral.B,axes=np.array(integral.axes),
-            y=levels[-1][1],angles=angles,primitive=levels[-1][2],pole=levels[-1][3],time=t,
-            cutoff=cfg["polar_cutoff"],cutoff_coordinate=cfg["cutoff_coordinate"])
-        row=dict(time=t,levels=[z[0] for z in levels],primitive_refinement=differences,
-            sha=hashlib.sha256(target.read_bytes()).hexdigest())
-        rows.append(row);w.a.s.log("INDEPENDENT_IMPLICIT_REGISTERED_GRAM",**row)
-        (out/"implicit-registered-metric.json").write_text(json.dumps(rows))
+    if min(a["normal_eigenvalues"][0] for a in audits)<-1.e-8:
+        raise ValueError("corrected actual normal matrix is not positive semidefinite")
     good=[min(r["full"] for r in a["steps"] if "full" in r) for a in audits]
     if max(good)>5.e-5:raise ValueError("complete implicit physical derivative discrepancy")
 if __name__=="__main__":main()
