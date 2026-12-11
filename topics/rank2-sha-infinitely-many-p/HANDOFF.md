@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：fe9317425b2e7028ff0891c438fb25284b6b876c
+最近读过的提交：0381ba1e1babb00f82b00caad4bfa106190bd03e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1917：One motivic symbol at composite level and its two finite-field points for the full horizontal modulus
-
-在同一全复合层的一枚 Siegel 单位 K₂ 符号上同时恢复两条原 Kato 列的全部研究素幂分量。粗数筛使一切交叉 Euler 因子为单位，有限域的两个真点经 −W 倍直接给原 Frobenius 读数。[完整证明](results/R1917-one-motivic-symbol-at-composite-level-and-its-two-finite-field-points-for-the-full-horizontal-modulus.md)。
-
 ### R1918：Prescribed complete positive moments along an isolated horizontal path
 
 对所有充分大 p，在无穷多 w 上可同时任意指定判别式 −w 真实水平路径两侧及任意有限多维理想类盒中除中心外各源的完整正号一阶对数矩阵，已与指定 Y 配对。证明用两种互补旧标记、带标同源图、Q(i) 惯性及 Kummer。每个读数的每条边均在全体源中孤立，未控制其余源总和。[完整证明](results/R1918-prescribed-complete-positive-moments-along-an-isolated-horizontal-path.md)。
@@ -38,3 +34,7 @@
 ### R1921：A common integral factor of the Robert and Brandt arrays and one complete cyclotomic trace
 
 在参考混合坐标为单位的双惯辅助对上，除去两条轴后真实 Robert 阵是同一整因子的平方乘单位，对角表是它与反演的积乘单位。任一本原双非平值及一条完整圆分迹分别给出剩余与任意精度检验。[完整证明](results/R1921-a-common-integral-factor-of-the-robert-and-brandt-arrays-and-one-complete-cyclotomic-trace.md)。
+
+### R1922：Ordinary sign rigidity and the single missing digit at an anomalous reference prime
+
+分裂处两个水平因子的积严格匹配，整辅助群共用一个开根符号。参考坐标是单位时恢复全深度，即使参考异常也至多在满奇深度损失一位。[完整证明](results/R1922-ordinary-sign-rigidity-and-the-single-missing-digit-at-an-anomalous-reference-prime.md)。
