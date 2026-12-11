@@ -402,3 +402,5 @@
 - R940 已证明 [等轴高差测地腰](results/R940-a-sinusoidal-closed-geodesic-with-a-thick-analytic-belt-carries-the-full-amplitude-by-height-alone.md) 横轴等长，四阶转反射互换两盖，正K解析开带reach≥.215。极距≥.80时双号材幅≥.65，可容D₀≤2.15，尚需整单盖与异像。
 
 - R940 [四个真实关联盘的闭环改形](results/R940-real-spatial-mixtures-of-associated-phases-and-rotations-give-one-physical-torus-with-affine-finite-tensor-and-all-direction-curvature-cones.md)在584时把自身初g上峰从 .88371663 降至 .88371473，保原两材料标和正像差，独网三项几何比值均小于1。[整数全截面路径](results/R940-an-exact-bottleneck-recursion-selects-a-single-continuous-world-and-material-torus-from-the-actual-integer-time-knots.md)与[实际物理截面对齐后的全时间谱窗](results/R940-two-registered-physical-sections-give-an-exact-time-free-lower-tensor-window-for-their-rigidly-aligned-straight-motion.md)分别给出可直接重建的连续物形。
+
+- [四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。

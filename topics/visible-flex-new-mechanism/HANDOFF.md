@@ -20,9 +20,7 @@
 
 ## B global　卷盘与完整外壳
 
-[此前路线与实物](https://github.com/Rogerhu12/math-research-public/blob/2fc890c61903f89e26d13f8f861f3c3e58974ea4/topics/visible-flex-new-mechanism/HANDOFF.md)。[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)已得真实闭球。基物全时管至少 $.885$，回路必经的负曲率母线剪切和四个真实自由补面修正后仍 $>.88402148$、初径 $<8.840020$；同末两材号 $>2.84099,2.91737$，两位置由不同负脐选定，间距变 $>.0298$，故非恒像。共同度量已覆盖滚盘、Bour开指及相连旋转鞍扇。核射线全局钟的任共同误差 $>.99918749$；四步物的第二空间钟也严有 $\varepsilon>.82855210$。[滚盘上的法高与三分量共架偏移](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)在曲段给出平度量或显式第二展开片。自由壳仍须合解随相切、法分量与全盘标记并冻结精化。
-
-[长回程双鞍](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)的水平平移标误 $>.75116$。原十五边闭合已由[四法球](results/R940-four-normal-balls-and-a-projected-bisector-exclude-every-closure-of-the-fifteen-edge-roll.md)排除；半转单盘的整相接缝与交叉法管见[GAPS](GAPS.md)。
+[四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。 当前紧支 Hamilton 钟若做到精确共度量，移除平面植入后将是固定开域的非平凡基壳等距，故需要改变自由壳或其整球坐标。[滚盘上的偏移分类](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)给出正常高度与固定共架偏移的精确局部类。[单鞍球与两种材料钟](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)保留两种旧钟的单独严界与四十七个物理更新。[先前全局记录](https://github.com/Rogerhu12/math-research-public/blob/9834411057bef6aa620b41640706a5668e0db798/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 

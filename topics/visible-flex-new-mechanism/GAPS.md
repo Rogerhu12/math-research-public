@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)已获得同一闭球全时厚度、双材标、非恒像，以及覆盖原盘并穿全部完整柱纬的共同度量子片。再施具有负曲率的整母线剪切会阻断留在原柱域内的任意非零绕数可展环。仍缺一个把该子片接满余球的共同度量和同一物上的冻结精化；固定核射线钟与四步物的空间射线钟各由真实双点距离严排，后者的共同谱误大于 $.82855210$。[滚盘上的法高与三分量共架偏移](results/R940-the-normal-height-over-a-rotating-roll-is-developable-and-a-fixed-transported-offset-forces-a-reciprocal-quadratic-directrix.md)分类了连续相角的局部精确共度量。一般逐相法高在采到非零曲率处只能产生平度量；固定共架偏移在非零法高处分支要求 $\kappa(s)=K/(1+\gamma^2s^2)$。允许真正时变的切向与法向分量仍可改变补域。
+[四步滚壳的面积差及新的全局等面积闭球](results/R940-the-real-expanding-core-forces-an-area-error-under-every-marking-and-a-new-hamiltonian-rolling-sphere-preserves-the-whole-area-form.md)：原四步物两端面积差 $>.00092486036$，任重标的共同度量误差 $>1.87218696$ ppm。新物改为恒定回程、静态横剪与三个刚性平面图，以整个固定基壳的 Hamilton 流携带材料，精确守点态面积；初径 $<8.84000242$，全时 reach $>.88492556$，同末双号 $>2.8409948,2.9173711$，像不全等。仍须全三 Gram 同度量及冻结精化。 新的一个全局周期面积钟可从完整扫盘向两维面积球延拓，补域的无迹应变仍须实际修正。
 
 [运动鞍条的长回程](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)在同一非对称闭球达到整时管和双号宏动，其水平平移鞍标受到跨相距离严格排除。保持主盘时须改变外片的实际运动或释放其材料标签，并共同求解补片度量。
 
