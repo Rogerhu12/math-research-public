@@ -30,7 +30,8 @@ The mirrored disk is covered by the odd extension of $f$ and the even extension 
 
 At the waist the intrinsic curvature is $-W''(0)/2$. For the analytic oval with $K_0<0$, fix $W''(0)=-2K_0$. For physical cap coordinates $(x,y)$ with the waist at $y=0$ and pole at $y=1$, leading polar horizontal position $L(1-y)n(\pi x/4)$ and waist speed $|X_y|=L$, use
 $$
- f=CLp_1(y)+Ap_0(1-y)-L^2p_2(1-y)\n +(10A-4CL-\tfrac32L^2)y^3(1-y)^3+B_f(y,x).
+ f=CLp_1(y)+Ap_0(1-y)-L^2p_2(1-y)
+ +(10A-4CL-\tfrac32L^2)y^3(1-y)^3+B_f(y,x).
 $$
 Here the $p_j$ are the previously used quintic two-jet basis. Take $B_f$ to vanish through order two at the waist and through order three at the pole. This gives the correct waist gradient and the expansion $A-L^2(1-y)^2/2+O((1-y)^4)$ at the pole. The displayed sixth-degree correction is essential when the free scalar vanishes through order three there. Without it the quintic interpolation leaves a radial cubic coefficient $-10A+4CL+3L^2/2$. In the physical tangent coordinates the metric has no first-order term. The covariant Hessian equation would therefore force this cubic coefficient to vanish, imposing an unintended fixed value of $A$. The correction removes that artificial restriction while preserving both prescribed two-jets. An explicit profile basis is
 $$
