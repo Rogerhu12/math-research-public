@@ -451,6 +451,7 @@ class SharedPathNetwork:
         # Fix one gauge point there. Isolated vertices produce zero energy.
         for label in set(range(nc))-{int(labels[i]) for i in fixed}:fixed.add(int(np.flatnonzero(labels==label)[0]))
         marked=sorted({int(i) for route in paths.chains for i in route[[0,-1]]})
+        self.true_anchors=np.asarray(marked,int);self.free_heights=np.asarray(sorted(set(range(n))-set(marked)),int)
         if any(np.max(abs(b[marked]))>1.e-11 for b in paths.b):
             raise ArithmeticError('a protected route endpoint moves under the proposed world field')
         self.free=np.asarray(sorted(set(range(n))-fixed),int)
@@ -532,7 +533,7 @@ class SharedPathNetwork:
         y=self.paths.x[j];old=y@e;d=self.inc@y;vertical=d@e
         transverse=np.sum((d-vertical[:,None]*e)**2,axis=1)
         upper=float(np.max((transverse+vertical**2)/self.budget))*(1.+3.e-12)+1.e-13
-        lower=float(np.max(transverse/self.budget));a=self.anchored
+        lower=float(np.max(transverse/self.budget));a=self.true_anchors
         def radii(p):return np.sqrt(np.maximum(0.,p*self.budget-transverse))
         for _ in range(25):
             mid=(lower+upper)/2;bound=self.scalar_envelope(a,old[a],radii(mid))
@@ -542,7 +543,7 @@ class SharedPathNetwork:
         hi=self.scalar_envelope(a,old[a],cost);lo=-self.scalar_envelope(a,-old[a],cost)
         # Find the closest registered heights to the old world in sup norm.
         radius=max(0.,float(np.max(old-hi)),float(np.max(lo-old)))
-        free=self.free
+        free=self.free_heights
         if len(free):
             own=self.scalar_envelope(free,old[free],cost)
             radius=max(radius,.5*float(np.max(old[free]-own[free])))
