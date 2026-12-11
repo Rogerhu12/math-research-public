@@ -1,0 +1,26 @@
+{
+  "ray": "core",
+  "meshes": [
+    [
+      67,
+      144,
+      0
+    ],
+    [
+      109,
+      260,
+      0
+    ]
+  ],
+  "block": 384,
+  "points": 317,
+  "difference": 0.00001,
+  "angles": [
+    0,
+    0.215,
+    0.43,
+    0.645,
+    0.86
+  ],
+  "numerical_role": "two bracketed cumulative-area changes on the actual static transverse-shear shell"
+}
