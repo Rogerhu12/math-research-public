@@ -518,3 +518,5 @@
 - [倒径函数的全时凸法管门](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。正U给(X−C)·N=1/w，r‖Hess U+Uσ‖与r√(U²+|∇U|²)同时≤1足保整双侧reach；两门在U的凸插值下保真。球多项式可用二阶Bernstein由有限角网严证全域，固定鞍点两号亦可保。
 
 - [六次解析闭球的全时严格法管与双宏](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#an-explicit-analytic-sphere-movie-with-a-material-saddle-and-strict-global-geometry)。D₀<8.687957971、全时reach≥.987、δE>.6366963694、同末两号>3.1426915711/3.0224700196；10活动标+静鞍的全时球角距>.0130012。固定g与精化待付。
+
+- R940 已证明 [四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 32段同一闭球489757叶证D₀<2.974、管≥.2975、两号标移≥.895、像变正，33钟镜长差<2.072e−12。
