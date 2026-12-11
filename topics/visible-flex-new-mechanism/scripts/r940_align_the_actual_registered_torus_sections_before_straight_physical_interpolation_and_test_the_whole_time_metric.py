@@ -109,21 +109,22 @@ def geometry(F,r,fun):
     return r*np.array([k,np.max(-chord),np.max(chord)])
 
 
-def best(incoming,n):
+def best(incoming,n,first,last,scale):
     costs=np.full(n,np.inf);count=np.full(n,2**30,int);prev=np.full(n,-1,int)
-    costs[0]=0.;count[0]=0
+    costs[first]=0.;count[first]=0
     for j in range(1,n):
         for k,e in incoming[j]:
             i=e['i']
+            if e['geometry'] is not None and e['geometry']*scale>=1.:continue
             v=max(costs[i],e['cost'])
             if (v,count[i]+1)<(costs[j],count[j]):
                 costs[j],count[j],prev[j]=v,count[i]+1,k
-    if not np.isfinite(costs[-1]):return np.inf,[]
-    path=[];j=n-1
-    while j:
+    if not np.isfinite(costs[last]):return np.inf,[]
+    path=[];j=last
+    while j!=first:
         k=prev[j];path.append(k)
         j=next(e['i'] for m,e in incoming[j] if m==k)
-    return float(costs[-1]),path[::-1]
+    return float(costs[last]),path[::-1]
 
 
 def main():
@@ -135,6 +136,7 @@ def main():
     K,ts,g,layers,ref,ep,spots,old=restore(p)
     with np.load(p/'true_controls_and_directions_after_the_accepted_ninth_torus_mixture.npz') as a:
         q=a['held_material'].copy();held=a['held_time'].copy();gt=a['geometry_time'].copy()
+        nodes=a['nodes'].copy();dirs=a['complete_directions'].copy()
     A=fit.Basis(fit.points((97,109),.437),*fit.SH,1)
     qg=fit.unique_rows(np.vstack((g['BG'].x,fit.points((45,53),.591),spots[:,1:3],fit.points((61,67),.749))))
     hshape=(31,35);qh=fit.points(hshape)
@@ -143,8 +145,41 @@ def main():
     L=np.linalg.inv(np.linalg.cholesky(ref.at(q)))
     cand=np.unique(np.r_[np.linspace(0,len(ts)-1,49).astype(int),[np.argmin(abs(ts-t)) for t in np.linspace(0,1,33)],
                          0,1,2,3,4,7,12,23,32,64,140,164,168,192,193,194,292,len(ts)-1])
-    tt=ts[cand];n=len(cand)
-    jets=[section(K,int(k),ts,g,layers,A,pool) for k in cand]
+    modes=[(0,0.),(0,.125),(1,.125),(0,-.125)]
+    proj=fit.Projector()
+    endpoint_nets=[]
+    for f,s in modes:
+        C=fit.ticks(ts,nodes,dirs[f][:,:fit.ND],s)
+        M=fit.material_ticks(ts,nodes,dirs[f][:,fit.ND:],s)
+        ends=proj.world(K[[0,-1]],C[[0,-1]])
+        fit.det_margin(M[[0,-1]],g['locks'].radius)
+        endpoint_nets.append((ends,M))
+    vertices=[];jets=[];groups=[]
+    length=len(cand)
+    for z,k in enumerate(cand):
+        ids=[]
+        for mode in (range(len(modes)) if z in (0,length-1) else (0,)):
+            Y=K;ls=layers
+            if mode:
+                Y=K.copy();ends,M=endpoint_nets[mode];Y[k]=ends[0 if z==0 else -1]
+                ls=layers+[M]
+            ids.append(len(vertices));vertices.append((int(k),mode))
+            jets.append(section(Y,int(k),ts,g,ls,A,pool))
+        groups.append(ids)
+    cand=np.asarray([k for k,mode in vertices]);tt=ts[cand];n=len(cand)
+    weights=np.load(p/'feasible_jet_entire_world_step_with_coefficient_supports_outside_the_actual_tight_focal_and_two_foot_neighborhoods.npz')['weights']
+    endpoints={};proofs={}
+    for first in groups[0]:
+        for last in groups[-1]:
+            a,b=vertices[first][1],vertices[last][1]
+            if a or b:
+                Y=K.copy();Y[0]=endpoint_nets[a][0][0];Y[-1]=endpoint_nets[b][0][-1]
+                cp=fit.preserved(Y,g['source'],g['f'],g['c'],g['ix'],g['chart'],g['maps']['centers'][[0,-1]],weights,ep)
+            else:cp=ep
+            valid=all(arb(x['lower'])>arb(3)/10 for x in cp['signed']) and arb(cp['image_motion'])>0
+            endpoints[str((a,b))]=dict(valid=bool(valid),diameter=cp['initial_physical_diameter'],
+                 signed=[v['lower'] for v in cp['signed']],image=cp['image_motion'])
+            if valid:proofs[first,last]=cp
     white=[L@x[qi,1:3] for x in jets]
     sample=np.unique(np.r_[np.arange(0,len(q),max(1,len(q)//245)),
        [np.argmax(np.linalg.eigvalsh(h@h.swapaxes(-1,-2))[:,1]) for h in white],
@@ -155,23 +190,26 @@ def main():
         raise ArithmeticError('endpoint motion gates do not hold')
     base=old.get('peak',old['baseline'])
     S=dict(source=fit.digest(K),target=ref.sha,baseline=base,endpoint=ep,
-           material_sites=len(q),geometric_sites=len(qg),times=tt.tolist(),selected=False,rounds=[])
+           material_sites=len(q),geometric_sites=len(qg),times=tt.tolist(),selected=False,rounds=[],
+           endpoint_modes=modes,endpoint_pairs=endpoints,vertices=vertices)
     incoming=[[] for _ in tt];edges=[];raw_save=dict(knot_index=cand,material=q,geometry=qg)
     def save():
         fit.report(o,OUT,S);np.savez_compressed(o/PAR,**raw_save)
     save()
-    for i in range(n-1):
-        js=sorted(set(j for j in (i+1,i+2,i+4,i+7,i+12,i+21,i+35,n-1) if i<j<n))
-        for j in js:
-            a=white[i][sample];b=white[j][sample]
-            X=jets[i][qi[sample],0];Y=jets[j][qi[sample],0]
-            for ticks,R in rotations(a,b,X,Y):
-                lo,_,_=entire(a,b@R,4)
-                e=dict(i=i,j=j,q=ticks.tolist(),cost=lo,lower=lo,full=False,geometry=None)
-                incoming[j].append((len(edges),e));edges.append(e)
-    S['edges']=len(edges);S['exact_endpoint_sampled_sides']=[extremes(white[0]).tolist(),extremes(white[-1]).tolist()];save()
+    arcs=[]
+    for h in range(length-1):
+        js=sorted(set(j for j in (h+1,h+2,h+4,h+7,h+12,h+21,h+35,length-1) if h<j<length))
+        arcs.extend((i,j) for b in js for i in groups[h] for j in groups[b])
+    for i,j in arcs:
+        a=white[i][sample];b=white[j][sample]
+        X=jets[i][qi[sample],0];Y=jets[j][qi[sample],0]
+        for ticks,R in rotations(a,b,X,Y):
+            lo,_,_=entire(a,b@R,4)
+            e=dict(i=i,j=j,q=ticks.tolist(),cost=lo,lower=lo,full=False,geometry=None)
+            incoming[j].append((len(edges),e));edges.append(e)
+    S['edges']=len(edges);S['endpoint_sampled_sides']={str(j):extremes(white[j]).tolist() for j in groups[0]+groups[-1]};save()
     enriched=set()
-    def enrich(k,threshold):
+    def enrich(k,threshold,scale):
         e=edges[k];i,j=e['i'],e['j']
         if (i,j) in enriched or len(enriched)>=26:return 0
         enriched.add((i,j))
@@ -180,7 +218,7 @@ def main():
         X,Y=jets[i][qi[sample],0],jets[j][qi[sample],0]
         a,b=white[i][sample],white[j][sample]
         seed=[R for _,R in rotations(a,b,X,Y)]
-        proposed,count=options(a,b,F,G,radius,g['fun'],threshold,seed)
+        proposed,count=options(a,b,F,G,radius*scale,g['fun'],threshold,seed)
         existing={tuple(v['q']) for _,v in incoming[j] if v['i']==i}
         added=0
         for qhat in proposed:
@@ -193,14 +231,20 @@ def main():
         return added
     best_seen=base
     for epoch in range(64):
-        lower,path=best(incoming,n)
+        contenders=[]
+        for (first,last),cp in proofs.items():
+            scale=float(arb(cp['initial_physical_diameter']).upper())/(10*radius)
+            bound,path=best(incoming,n,first,last,scale)
+            if path:contenders.append((bound,len(path),first,last,scale,path))
+        if not contenders:break
+        lower,_,first,last,scale,path=min(contenders,key=lambda row:row[:4])
         S['last_finite_graph_lower']=float(lower) if np.isfinite(lower) else None
         if not path:break
         if lower>=best_seen-1e-7:
             useful=sorted(path,key=lambda k:-edges[k]['lower'])[:3]
-            if sum(enrich(k,best_seen) for k in useful)>0:save();continue
+            if sum(enrich(k,best_seen,scale) for k in useful)>0:save();continue
             break
-        r=dict(round=epoch,path=path,lower=lower);S['rounds'].append(r)
+        r=dict(round=epoch,path=path,lower=lower,endpoints=[first,last]);S['rounds'].append(r)
         for k in path:
             e=edges[k]
             if e['full']:continue
@@ -221,7 +265,7 @@ def main():
                 if max(edges[k]['lower'] for k in path)<best_seen-1e-7:
                     r['unresolved_time_margin']=bound;save();break
                 r['full_tensor_lower']=max(edges[k]['lower'] for k in path)
-                for k in sorted(path,key=lambda k:-edges[k]['lower'])[:2]:enrich(k,best_seen)
+                for k in sorted(path,key=lambda k:-edges[k]['lower'])[:2]:enrich(k,best_seen,scale)
                 save();continue
         for k in path:
             e=edges[k]
@@ -234,19 +278,20 @@ def main():
             for u in clock:
                 v=u**3*(10.-15.*u+6.*u*u)
                 geom=np.maximum(geom,geometry((1-v)*f+v*h,radius,g['fun']))
-                if max(geom)>=1.:break
+                if not np.all(np.isfinite(geom)):break
             e['geometry']=float(max(geom));e['geometric_sides']=geom.tolist()
-            if e['geometry']>=1.:e['cost']=np.inf
-        if any(edges[k]['geometry']>=1 for k in path):
-            r['geometric_exclusions']=[k for k in path if edges[k]['geometry']>=1]
-            for k in r['geometric_exclusions'][:2]:enrich(k,best_seen)
+            # The radius factor depends on the chosen endpoints, so this edge can remain admissible elsewhere.
+        if any(edges[k]['geometry']*scale>=1 for k in path):
+            r['geometric_exclusions']=[k for k in path if edges[k]['geometry']*scale>=1]
+            for k in r['geometric_exclusions'][:2]:enrich(k,best_seen,scale)
             save();continue
         r['physical_upper']=bound
         best_seen=bound
         rows=[[int(cand[edges[k]['i']]),int(cand[edges[k]['j']]),*edges[k]['q']] for k in path]
         S.update(selected=True,peak_interval=[max(edges[k]['lower'] for k in path),bound],
-                 geometry_peak=max(edges[k]['geometry'] for k in path),pose_edges=rows)
-        raw_save.update(pose_edges=np.array(rows,dtype=np.int64));save()
+                 geometry_peak=scale*max(edges[k]['geometry'] for k in path),pose_edges=rows,
+                 endpoint=proofs[first,last],selected_endpoint_modes=[vertices[first][1],vertices[last][1]])
+        raw_save.update(pose_edges=np.array(rows,dtype=np.int64),endpoint_modes=np.array(S['selected_endpoint_modes']));save()
         hmax=0.;area=[];Hstar=ref.period(hshape)
         for k in path:
             e=edges[k];i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
@@ -256,9 +301,28 @@ def main():
                 H=Periods(T.reshape(*hshape,2,3))
                 hmax=max(hmax,float(fit.distances(H.H[None],Hstar)[0]))
                 area.append(float(H.density.mean()))
-        S['geometric_sides']=np.max([edges[k]['geometric_sides'] for k in path],axis=0).tolist()
+        S['geometric_sides']=(scale*np.max([edges[k]['geometric_sides'] for k in path],axis=0)).tolist()
         S['marked_H_peak']=hmax;S['area_ratio_window']=[min(area)/area[0],max(area)/area[0]];save()
         if bound-lower<1e-6:break
+    if S['selected'] and any(S['selected_endpoint_modes']):
+        from directed_energy_pairs import integrate,distance
+        a,b=S['selected_endpoint_modes']
+        ends=[endpoint_nets[a][0][0],endpoint_nets[b][0][1]]
+        cache={}
+        known=p/'the_full_registered_metric_and_harmonic_field_after_the_actual_one_thirty_second_torus_step.json'
+        if known.exists():
+            previous=json.loads(known.read_text())
+            if previous['source']==old['source']:
+                prior=previous['current_world_certified_marked_matrices']
+                for k,H in zip(prior['ids'],prior['matrices']):
+                    if k in (0,len(K)-1):cache[fit.digest(K[k])]=list(map(arb,H))
+        missing={fit.digest(C):C for C in ends if fit.digest(C) not in cache}
+        if missing:
+            values,_=integrate(list(missing.values()),o);cache.update(zip(missing,values))
+        H=[cache[fit.digest(C)] for C in ends]
+        lo,up=distance(*H)
+        S['directed_endpoint_H']=dict(matrices=[list(map(str,V)) for V in H],
+            generalized_range=[str(lo),str(up)],common_lower=str(((lo-1)/(lo+1)).lower()))
     S['finished']=True;save()
     print('whole straight physical sections in proper relative poses', {k:S.get(k) for k in
         ('source','baseline','selected','peak_interval','geometry_peak','pose_edges')},flush=True)
