@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2156（Pruning single-division characters and disjointness at every proper residual index）**。从群的生成元中按整特征去掉高权，使辅助 p′ 剩余域所需指数降至 O(log p)。用 Robert 单位两旧符号的固定导数、有限 Gras 定理和高度界，证明密度一普通素数上只须指数至少二，且任意多个各自合格的 pro-p 辅助塔可同时条件化。[完整证明](results/R2156-pruning-single-division-characters-and-disjointness-at-every-proper-residual-index.md)。
+
 - **R2154（Frozen tame character and the finite unramified part of its cyclotomic reflection）**。冻结 Teichmüller 角色的圆分反射只用一个固定域。未分歧部分每层为有限 W[p^m] 的对偶，W 到原类群有循环核和循环余核，核阶由两处单位对数的指标决定。最后分歧度逐层乘 p。[完整证明](results/R2154-frozen-tame-character-and-the-finite-unramified-part-of-its-cyclotomic-reflection.md)。
 
 - **R2153（Finite recovery of the original ordinary derivative from one fixed quadratic logarithmic reading）**。固定惯性二次标记 √m，以同一真实读数的 O(p²h) 个 Frobenius 共轭有限重构普通一导模 p^h，给出有理分母、截断、差商与输入精度损失。[完整证明](results/R2153-finite-recovery-of-the-original-ordinary-derivative-from-one-fixed-quadratic-logarithmic-reading.md)。
