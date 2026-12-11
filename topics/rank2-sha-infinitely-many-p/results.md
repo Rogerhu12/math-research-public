@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1843（Simultaneous full Selmer localization and the two marked Euler operators at an auxiliary prime）**。在两个研究标记与原下层 Euler 算子均指定时，同一辅助素数仍可在原整个有限层 Selmer 群上实现任意局部行。[完整证明](results/R1843-simultaneous-full-selmer-localization-and-the-two-marked-euler-operators-at-an-auxiliary-prime.md)。
+
 - **R1842（Two inert logarithms and one linear harmonic polynomial on both study-prime lattices）**。两个惰性辅助素数的完整混合对数给同一线性调和式，两个互补格的权二分之五的检验逐层互换并保留精确的指标整除。[完整证明](results/R1842-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)。
 
 - **R1841（One rational Hurwitz series whose complex primitive residues read the usual primary groups at split and inert primes）**。同一条有理 Hurwitz 级数在两型素数的复本原径向留数极限读出原通常主部有限性。原双倍指标比同时消去插值的指数因子。[完整证明](results/R1841-one-rational-hurwitz-series-whose-complex-primitive-residues-read-the-usual-primary-groups-at-split-and-inert-primes.md)。

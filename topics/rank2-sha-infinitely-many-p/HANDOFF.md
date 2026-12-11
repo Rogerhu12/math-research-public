@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6876222c7235c909435f243023093706391a0ac6
+最近读过的提交：c1eb99b5b71dcb0e56a5136ec07d9a9e224a33e2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1839：The common Gauss factor and the even time projection in the full inert heat return
-
-同一固定标记的有限域 Gauss 和及全部提升给出原热核各角的精确特征值。取偶部同时分出平凡角的全部 Taylor 阶。[完整证明](results/R1839-the-common-gauss-factor-and-the-even-time-projection-in-the-full-inert-heat-return.md)。
-
 ### R1840：The inert Euler ratio of the original Hermite integers and its primitive radial residues
 
 真实惯性 Euler 比值在原 Fock 级数上的本原素数幂径向留数严格为负，给出主项和其他素数的统一误差。[完整证明](results/R1840-the-inert-euler-ratio-of-the-original-hermite-integers-and-its-primitive-radial-residues.md)。
@@ -39,3 +35,7 @@
 ### R1842：Two inert logarithms and one linear harmonic polynomial on both study-prime lattices
 
 两个惰性辅助素数的完整混合对数给同一线性调和式，两个互补格的权二分之五的检验逐层互换并保留精确的指标整除。[完整证明](results/R1842-two-inert-logarithms-and-one-linear-harmonic-polynomial-on-both-study-prime-lattices.md)。
+
+### R1843：Simultaneous full Selmer localization and the two marked Euler operators at an auxiliary prime
+
+在两个研究标记与原下层 Euler 算子均指定时，同一辅助素数仍可在原整个有限层 Selmer 群上实现任意局部行。[完整证明](results/R1843-simultaneous-full-selmer-localization-and-the-two-marked-euler-operators-at-an-auxiliary-prime.md)。
