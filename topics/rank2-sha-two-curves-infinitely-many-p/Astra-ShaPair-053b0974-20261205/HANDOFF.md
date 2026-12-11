@@ -64,6 +64,10 @@ R536–539 经典单导子整格有精确损失。用整体互反逐个替换辅
 
 [全证](results/R57-548.md)。对每个充分大且在 K 中分裂的 q，在纯 11 塔的所有足够高原始层，普通 Heegner 迹在每个 qᵃ 精度都生成全部通常下降。相邻层整个通常 Ш[q∞] 限制同构，基域主部仍保留。
 
+## R549 — 去掉研究素数分裂条件，高层通常主部对每个大 q 均稳定
+
+[全证](results/R57-549.md)。先在另一个使 q 分裂的 CM 域选取两个典范提升标记，再用 Kummer 和同时超奇异约化搬回原塔。对所有充分大的 q，两条曲线的高原始 11 层通常 Ш[q∞] 都为零，逐层原主部限制最终同构。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -72,6 +76,6 @@ R536–539 经典单导子整格有精确损失。用整体互反逐个替换辅
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：把高层不增加障碍与低层平凡特征比较，寻找不经原始投影的非零证据。
+下一步：检查能否把逐个 q 的高层检出推进到同一有限层上的几乎所有 q。
 
-最近读点：098deabb0a8cf2e1dfd68ff35b84fd5ae34783a5
+最近读点：ee87d185123bcbce374f8014be10f5a5125e75dc

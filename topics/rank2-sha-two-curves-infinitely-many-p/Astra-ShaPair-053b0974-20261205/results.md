@@ -357,3 +357,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.547.** [Removing the primitive-root hypothesis and detecting every primitive character](results/R57-547.md). 第 13 个模形式系数是单位，13 又交换模 11 的两个平方类。两个尖点指数已覆盖所有可能频率。对任意充分大的分裂 q，所有足够高层的每个忠实特征上，普通点和任一固定一次导数在 q 处都非零。
 
 - **R57.548.** [The entire usual primary group vanishes in all sufficiently high primitive layers](results/R57-548.md). 对每个充分大且在 K 中分裂的 q，在纯 11 塔的所有足够高原始层，普通 Heegner 迹在每个 qᵃ 精度都生成全部通常下降。相邻层整个通常 Ш[q∞] 限制同构，基域主部仍保留。
+
+- **R57.549.** [Auxiliary supersingular witnesses without any splitting requirement on the study prime](results/R57-549.md). 先在另一个使 q 分裂的 CM 域选取两个典范提升标记，再用 Kummer 和同时超奇异约化搬回原塔。对所有充分大的 q，两条曲线的高原始 11 层通常 Ш[q∞] 都为零，逐层原主部限制最终同构。
