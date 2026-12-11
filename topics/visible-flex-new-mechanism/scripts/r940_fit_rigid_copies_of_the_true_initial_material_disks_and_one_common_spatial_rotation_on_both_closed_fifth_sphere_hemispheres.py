@@ -251,8 +251,13 @@ def proper_pose(initial,later,selected):
     return np.r_[q[-1],q[:3]]
 
 
-def quantities(z0,z,r,cylinder):
-    T0=z0[:,1:3];T=z[:,1:3];n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
+def quantities(z0,z,r,cylinder,address):
+    T0=z0[:,1:3];T=z[:,1:3];n=np.cross(T[:,0],T[:,1])
+    area=np.linalg.norm(n,axis=1)
+    lengths=np.linalg.norm(T[:,0],axis=1)*np.linalg.norm(T[:,1],axis=1)
+    if np.any(area<=1.e-12*np.maximum(lengths,1.e-30)):
+        raise ArithmeticError('unresolved tangent orientation at held foot '+str(int(np.argmin(area/np.maximum(lengths,1.e-30)))))
+    n/=area[:,None]
     inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
     inv0=np.linalg.inv(np.linalg.cholesky(T0@T0.swapaxes(1,2)))
     E=inv0@T;g=abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max()
@@ -261,9 +266,17 @@ def quantities(z0,z,r,cylinder):
     far=0.
     for i in range(0,len(z),96):
         d=z[None,:,0]-z[i:i+96,None,0];s=np.sum(d*d,axis=2)
+        ii,jj=np.where(s<1.e-11);ii+=i
+        if len(ii):
+            separated=np.linalg.norm(address[ii]-address[jj],axis=1)>.015
+            if np.any(separated):
+                k=int(np.flatnonzero(separated)[0]);p,q=int(ii[k]),int(jj[k])
+                raise ArithmeticError('unresolved near coincidence of separated held feet '+str((p,q,float(np.linalg.norm(z[p,0]-z[q,0])))))
         p=np.divide(2*r*abs(np.einsum('ijk,ik->ij',d,n[i:i+96])),s,out=np.zeros_like(s),where=s>1.e-11)
         far=max(far,float(p.max()))
-    return np.array([float(g),float(focal),far,cylinder(z)])
+    out=np.array([float(g),float(focal),far,cylinder(z)])
+    if not np.all(np.isfinite(out)):raise ArithmeticError('nonfinite held geometric measurement')
+    return out
 
 
 def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previous=None,held_parent=None,initial_radius=None,sigma=0.):
@@ -316,7 +329,11 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         zt=sample(float(t),sites);all_t=np.concatenate((zt,zt*MIRROR))
         a,b=affine_jets(z0,zt,centers0,sample(float(t),center)[:,0],w,templates)
         core=np.tile(sum(g[:,0] for g in w)>.6,2)
-        q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core),old_quat[len(quat)] if old_gain else None)
+        try:
+            q,diag=fit_quaternion(a,b,init,all_t,r,proper_pose(init,all_t,core),old_quat[len(quat)] if old_gain else None)
+        except (ArithmeticError,np.linalg.LinAlgError,ValueError) as exc:
+            report.update(completed=True,unresolved_rotation=dict(time=float(t),reason=str(exc)))
+            write(report);return report
         if q@quat[-1]<0.:q=-q
         quat.append(q);report['phase_fits'].append(dict(time=float(t),quaternion=q.tolist(),**diag));write(report)
     from fractions import Fraction
@@ -350,7 +367,14 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
     initial_at_gain=[init if g==0. else init+g*(full_initial-init) for g in gains]
     history=list(report.get('held_phases',[]))
     observed={float(z['t']) for z in history}
-    peak=np.max([z['prices'] for z in history],axis=0) if history else np.full((len(gains),4),-np.inf)
+    peak=np.full((len(gains),4),-np.inf)
+    invalid={int(i):v for i,v in report.get('unresolved_gains',{}).items()}
+    for state in history:
+        for i,value in enumerate(state['prices']):
+            if value is not None:peak[i]=np.maximum(peak[i],value)
+    radial=np.sqrt(np.maximum(0.,1.-sites[:,0]));angle=2*np.pi*sites[:,1]
+    uv=np.c_[radial*np.cos(angle),radial*np.sin(angle),np.ones(len(sites))]
+    address=np.vstack((uv,uv*np.array([1.,1.,-1.])))
     full_core_error=float(report.get('held_full_core_relative_gram_roundoff',0.))
     for t in np.unique(np.r_[times,(times[:-1]+times[1:])/2]):
         if float(t) in observed:continue
@@ -365,21 +389,33 @@ def evaluate_on_returned_cap(sample,cylinder_factory,times,r,extra,write,previou
         core=np.tile(sum(g[:,0] for g in weights)==1.,2)
         if np.any(core):
             T=fully[core,1:3];S=full_initial[core,1:3]
-            E=np.linalg.solve(np.linalg.cholesky(S@S.swapaxes(1,2)),T)
-            full_core_error=max(full_core_error,float(abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max()))
+            try:
+                E=np.linalg.solve(np.linalg.cholesky(S@S.swapaxes(1,2)),T)
+                full_core_error=max(full_core_error,float(abs(np.linalg.eigvalsh(E@E.swapaxes(1,2))-1.).max()))
+            except np.linalg.LinAlgError:
+                invalid[1]=dict(t=t,reason='singular initial first form in the full-gain core check')
         cylinder=cylinder_factory(t,sites)
         values=[]
         for gidx,gain in enumerate(gains):
             z=base+gain*(fully-base) if gain else previous_body
-            values.append(quantities(initial_at_gain[gidx],z,r,cylinder))
-        peak=np.maximum(peak,values);history.append(dict(t=t,prices=np.asarray(values).tolist()))
+            price=None
+            if gidx not in invalid:
+                try:
+                    price=quantities(initial_at_gain[gidx],z,r,cylinder,address).tolist()
+                    peak[gidx]=np.maximum(peak[gidx],price)
+                except (np.linalg.LinAlgError,ArithmeticError) as exc:
+                    invalid[gidx]=dict(t=t,reason=str(exc))
+            values.append(price)
+        history.append(dict(t=t,prices=values))
         report.update(held_site_count_per_hemisphere=len(sites),held_full_core_relative_gram_roundoff=full_core_error,
-                      gains=gains.tolist(),held_phases=history,peak=peak.tolist());write(report)
-    before=np.r_[peak[0,0],np.maximum(0.,peak[0,1:3]-1.),max(0.,peak[0,3])]
+                      gains=gains.tolist(),held_phases=history,unresolved_gains=invalid,
+                      peak=[None if i in invalid else a.tolist() for i,a in enumerate(peak)]);write(report)
+    before=None if 0 in invalid else np.r_[peak[0,0],np.maximum(0.,peak[0,1:3]-1.),max(0.,peak[0,3])]
     norm=np.array([1.,1.4,1.5,1.5]);accepted=[]
     for i in range(1,len(gains)):
+        if i in invalid:continue
         after=np.r_[peak[i,0],np.maximum(0.,peak[i,1:3]-1.),max(0.,peak[i,3])]
-        if np.all(after[before==0.]<2.e-7) and (after-before)@norm < -1.e-6:
+        if before is None or (np.all(after[before==0.]<2.e-7) and (after-before)@norm < -1.e-6):
             accepted.append((float(after@norm),float(gains[i])))
     if accepted:report['attained_gain']=min(accepted)[1]
     report['completed']=True;write(report)
