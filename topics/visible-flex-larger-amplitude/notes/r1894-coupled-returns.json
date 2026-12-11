@@ -1,0 +1,78 @@
+[
+ {
+  "run": 48755610242,
+  "commit": "0559609dc8cfad240793e73ff34e50bf98e46ca5",
+  "path": ".github/workflows/larger-6b811939-free-coupled-shoulder.yml",
+  "source": "71399546ffd0e3986d80a739fd243dc3bee08e28",
+  "workflow": "7fed72b62212ad39eeb6882d1aeadbb0749ebece",
+  "jobs": [
+   {
+    "job": 149882142628,
+    "status": "failure",
+    "read": "native-read 2026-12-11T09:36:11.856204+00:00 68cf01f706e19e90de58ac5089f417b56b8e4ef8 three-rule-comparison",
+    "identities": [
+     "SHA256 digest of uploaded artifact zip is 7b005aae05b31a8c52f493497ac0f56745ddf0d36e6bae2d7d7d9382e1dd22ce",
+     "Artifact download URL: https://github.com/Rogerhu12/math-research-public/actions/runs/48755610242/artifacts/16506136311"
+    ],
+    "outcome": [
+     "PROFILE_SYSTEM {\"word\": 0, \"config\": [8, 8, 8, 4, 1], \"fit\": [16, 23, 10, 3], \"b\": 0.004, \"d\": 2.94301450533e-06, \"L\": 0.2533449220294208, \"stepsRequested\": 20}",
+     "DIFFERENTIAL [[2e-05, 3.6700527322312376e-14, 6.796804242407482e-13], [2e-06, 1.7288483828936288e-12, 2.2900138421130963e-12], [2e-07, 6.376943678382566e-12, 8.72862790586292e-11]]",
+     "ACCEPT 1 True 0.017660503463972035 0.0026178844202152636 0.8970547686471466 3.5e-05 1 0.605",
+     "ACCEPT 15 False 0.00139943707832627 0.00139943707832627 0.0 1976714206696170.8 18 1.075",
+     "ArithmeticError: ('no decrease', 14, 1976714206696170.8)"
+    ]
+   },
+   {
+    "job": 149882142974,
+    "status": "failure",
+    "read": "native-read 2026-12-11T09:36:12.035210+00:00 68cf01f706e19e90de58ac5089f417b56b8e4ef8 three-rule-comparison",
+    "identities": [
+     "SHA256 digest of uploaded artifact zip is 1da6922d2908f596c01141fec93c0de14b90a748c0b2b4e5f9dfe67633f1dd01",
+     "Artifact download URL: https://github.com/Rogerhu12/math-research-public/actions/runs/48755610242/artifacts/16507200336"
+    ],
+    "outcome": [
+     "PROFILE_SYSTEM {\"word\": 1, \"config\": [12, 11, 10, 5, 3], \"fit\": [23, 35, 13, 6], \"b\": 0.004, \"d\": 2.94301450533e-06, \"L\": 0.2533449220294208, \"stepsRequested\": 28}",
+     "DIFFERENTIAL [[2e-05, 2.0018310172435497e-14, 1.3462506313270024e-14], [2e-06, 2.797407048780507e-13, 3.287998619824938e-12], [2e-07, 1.409889490436041e-12, 3.3650088181742683e-11]]",
+     "ACCEPT 1 True 0.03155052676696089 0.0031584726467744012 0.9023440913316011 3.5e-05 1 0.746",
+     "ACCEPT 23 False 0.0002496003233260347 0.0002496003233260347 0.0 10236827852668.555 18 5.039",
+     "ArithmeticError: ('no decrease', 22, 10236827852668.555)"
+    ]
+   }
+  ]
+ },
+ {
+  "run": 48756423799,
+  "commit": "a445ef51ec48103a5b4d4cdd223a18a4e3483c70",
+  "path": ".github/workflows/larger-6b811939-free-coupled-shoulder.yml",
+  "source": "6e367321493bb727f82b3ea8f7b6f492f0dda73b",
+  "workflow": "f5619b2c1b5de3f2df06f7b67f2406c6aa451181",
+  "jobs": [
+   {
+    "job": 149884931028,
+    "status": "success",
+    "read": "native-read 2026-12-11T09:41:22.411615+00:00 16ca2bbee1efb50032b652bea0bcba5d1dc1c5c0 three-rule-comparison",
+    "identities": [
+     "SHA256 digest of uploaded artifact zip is e737d4caa520e9de488cbaeba9549246375cae5fb441ace64385e4830b83c910",
+     "Artifact download URL: https://github.com/Rogerhu12/math-research-public/actions/runs/48756423799/artifacts/16506651827"
+    ],
+    "outcome": [
+     "PROFILE_SYSTEM {\"word\": 0, \"config\": [8, 8, 8, 4, 1], \"fit\": [16, 23, 10, 3], \"b\": 0.004, \"d\": 2.94301450533e-06, \"L\": 0.2533449220294208, \"stepsRequested\": 20}",
+     "FINISHED_COUPLED 14 31de0ac150bdd5b996bb8bcbfd882e8949c6c5422681b3841dd82089a66b9161"
+    ]
+   },
+   {
+    "job": 149884931410,
+    "status": "success",
+    "read": "native-read 2026-12-11T09:41:23.774608+00:00 16ca2bbee1efb50032b652bea0bcba5d1dc1c5c0 three-rule-comparison",
+    "identities": [
+     "SHA256 digest of uploaded artifact zip is 46c13febcea7b4c5d37fdb483a0fa973128b3f69c776efc275aa79cffc8bcbf9",
+     "Artifact download URL: https://github.com/Rogerhu12/math-research-public/actions/runs/48756423799/artifacts/16507946916"
+    ],
+    "outcome": [
+     "PROFILE_SYSTEM {\"word\": 1, \"config\": [12, 11, 10, 5, 3], \"fit\": [23, 35, 13, 6], \"b\": 0.004, \"d\": 2.94301450533e-06, \"L\": 0.2533449220294208, \"stepsRequested\": 28}",
+     "FINISHED_COUPLED 22 84ed4ebce66b45f777339d935f97317c722a46b22de17058a29b805dee7de009"
+    ]
+   }
+  ]
+ }
+]

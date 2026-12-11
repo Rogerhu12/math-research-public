@@ -141,3 +141,5 @@
 - [R1852](results/R1852-the-full-curvature-admissible-turning-interval-at-the-spatial-waist.md) characterizes every positive horizontal turn rate within the true spectral curvature bound and gives the corresponding exact waist collars, polar translations and complete longitudinal metric.
 
 - [R1865](results/R1865-a-thick-four-turn-sphere-with-a-fixed-area-form-and-two-active-caps.md) builds a full continuous closed sphere family with common area form of mass 206.400, common first form on the four-turn belt and two active saddle disks, whole reach above .995, initial diameter below 9.98 and both discrepancies. Exact interval checks control the tower and shoulder transitions. A remaining intrinsic length test prevents upgrading these particular shapes to one metric.
+
+- [R1894](results/R1894-joint-frame-and-free-height-solve-with-physical-position-readback.md) couples the full shoulder frames to a free polar height. Both original jobs stalled after 14 and 22 accepted steps. Returns from the two saved states give actual finer shoulder mixed and angular errors .01032 and .03046 at time 1/8, versus .00558 and .00687 at half time.
