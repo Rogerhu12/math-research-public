@@ -1,4 +1,4 @@
-name: Release the waist with inversion-compatible jets and solve independent physical phases
+name: Fit the actual Gram and rim derivatives at prescribed true material half chords
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: bbf93063a06e5dbcf667c33fbf8b5b999b3e6e03
+      NEW_SOURCE: 0c95d737735bf7f45901b8686ed8116af904144a
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-phase-${{ matrix.part }}
+          name: coupled-complete-cap-pin-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
