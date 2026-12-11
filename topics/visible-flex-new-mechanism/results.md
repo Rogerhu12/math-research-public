@@ -488,3 +488,5 @@
 - [四标实际整上同调势与空间形导](results/R940-four-marked-values-on-a-closed-sphere-produce-an-unregistered-torus-period-bound-for-every-common-metric.md#admissible-period-fields-and-a-physical-response)。两端离散实物扣两组试能行列式后log余.32158951；一真物形幅.03使末差.360393降到.360245。原光滑面需另包整能；换对应后两号宏重价。
 
 - R940 已证明 [隐式全导与稳定法矩阵](results/R940-corrected-implicit-physical-derivatives-and-normal-matrices-on-the-actual-registered-cap.md) 先合真实修正导再平方，负谱−.00068回至−3.23e−15内，独立三相材料谱仍.474。时间样条可严格包含原场。
+
+- R940 已证明 [腰角二喷与自由材料角](results/R940-the-exact-waist-angle-second-derivative-and-a-free-regular-material-angle-on-the-actual-cap.md) 实腰必有Θuu=−K₀D²ρa/C，原直接钟遗漏。以自由角及势的三个一阶分量直接求相对双谱，保极点与双整体。
