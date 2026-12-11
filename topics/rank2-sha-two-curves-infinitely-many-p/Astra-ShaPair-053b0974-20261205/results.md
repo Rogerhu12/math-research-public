@@ -543,3 +543,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.640.** [Exact simultaneous ordinary packing at all depths and the two conductor primes](results/R57-640.md). 两行在X以内除O(√X)个分裂素数q外，所有k的(q^k−1)/4阶行列式同时达到普通离散最小赋值。证明用对侧扭点及Frobenius小阶例外计数。分裂导子ℓ处测度只支撑单位，全局下常数再增4logℓ/(ℓ−1)²。
 
 - **R57.641.** [Common unramified root fields and algebraic quadrature for the original derivative](results/R57-641.md). 在R640全部共同阶，原有理正交多项式的两个分裂域在q处相同，次数为E₁单位根四次方模q^k的阶。各根和各权都有明确剩余类，权均为单位。代数加权对数逼近原导数，精度至少q^(k−1)−k+1。
+
+- **R57.642.** [Two actual quadratic fields on a positive-density progression of the original inert tests](results/R57-642.md). 取p≡19模185088800，原两行的等步长二次正交多项式恒生成双二次域。两固定普通素位分别见证相反分裂型，文内给有限域全证。各自行列式归一后的多项式判别式在p处恰一次整除，当且仅当该行原首位非零。
