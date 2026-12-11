@@ -67,3 +67,27 @@ The large drop between the old and new input energy estimates measures the earli
 For the ordered endpoint pair $(0,1)$, the estimated difference after the two allowances is .05361035, against .000100121 permitted at one ppm. The largest tolerance estimate over the six ordered pairs fell from .0006536713 to .0005353913 with the repeat rule. The first rule gives .0005352878 at output. Even if all the sampled tube margins extend to the continuum, these estimates strongly disfavor this last physical return for the given marked waist. They are quadrature values without directed bounds. A further change of the physical disks with particular attention to the low moments is needed.
 
 Archive 16513058468 SHA-256 85d3c4b67d1e3c735908abcccdfc9aa797d8fc7468b917bb8f8f852b7c9dbf00. Files `moment-support-0.npz` and `moment-support-1.npz` SHA-256 ce9adfdc279cd707c8daaed4b54db5bcaf2eb45cb8ed0776978dad78af64ffed and 6fb76b1c5be252b5429fcd14152e288735b58ff9ed1405100161636f94b96fe4.
+
+## Free common integrals and a targeted change of the second moment
+
+The [three-scalar continuation](https://github.com/Rogerhu12/math-research-public/blob/fcc50c1d2fdb7fdbc0b74a307df4a3c2ff168200/topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_support_with_the_minimized_boundary_energy_matrices_and_all_four_constraints.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/fcc50c1d2fdb7fdbc0b74a307df4a3c2ff168200/topics/visible-flex-new-mechanism/computations/20261211-moving-the-physical-support-by-the-optimized-odd-traces.json) in run 48774939382 takes the last physical coefficients above. At each evaluation, the common normalized area and total mean curvature targets and the common length of the two physical mirrors can move. If $I(h+Bq)=T_0+Py$ with $Py=(y_1,y_2,y_3,y_3)$, the response to the new variables is $B(DI\,B)^{-1}P$. This enters the geometry, the physical variance, the energy and the area moments. The joint scalar directional derivative of the initial cost was 347393.77927, with a relative difference of $1.98\cdot10^{-7}$ at step $3\cdot10^{-7}$. In the archive use the saved target field, which equals the initial targets plus the three-scalar update with its last entry repeated. The earlier auxiliary profile alone no longer specifies those targets.
+
+The prices of the $(2,2)$ moment relative to untargeted modes were 4.6 and 10. The first sine and cosine diagonal entries of the trace forms were priced 3.2 and 7.7 times the generic matrix price. Other low-mode prices are in the script parameters.
+
+| accepted updates | normalized common targets, last repeated | focal | nesting | initial radius |
+|---|---|---:|---:|---:|
+| 46 | 1.88979934, 2.86772279, 2.29309905 | .964622 | .948855 | 1.483379 |
+| 101 | 1.89392691, 2.87414752, 2.29696916 | .964622 | .952182 | 1.483709 |
+
+In the 33-clock check after 101 updates the minimum sampled correction singular value exceeds .79378 and the residual is below $8.5\cdot10^{-15}$. Both geometric checks used independently computed roots. No continuous enclosure is implied.
+
+| field | clocks | largest angular moment | marked normalized second diameter | peak $E/(2\pi)-1$ | minimum Ritz value |
+|---|---:|---:|---:|---:|---:|
+| input, repeat | 3 | .00900626 | .00451232 | .0000056971 | .99553475 |
+| after 46 | 9 | .01064845 | .00160440 | .0000040623 | .99465565 |
+| after 101 | 9 | .01365102 | .00096854 | .0000028035 | .99573283 |
+| after 101, repeat | 3 | .01365197 | .00096851 | .0000026081 | .99575812 |
+
+The repeat flux calculation at $t=0,1$ gives signed marked moments .005711216 and −.005813977. The respective primal residuals are .000135915 and .000131652 and adjoint residuals .000142032 and .000139594, with quadratic allowances below $9.74\cdot10^{-8}$ and $9.27\cdot10^{-8}$. The pair tolerance estimate is .0001214675, compared with .0001212584 under the first quadrature. This is a substantial change of the low moment under genuine motion of the disks. The largest angular error, still $(2,8)$ at $t=0$, grew. The first trace energies alone give an overly favorable picture. The ordered pair estimates are numerical and do not certify a lower bound.
+
+Archive 16519294518 SHA-256 6b635df34fd2623ed8ce256f2479c98036df9047db990fd27992323d0c3cf900. `moment-support-0.npz` and `moment-support-1.npz` SHA-256 c9934e0c3e7f996c3acc85b1538b44ac781d588236a5637b3bc78e3c6cae1353 and 34e63fa5c218924516254554a851a70f42a8ebeeaf5cbbcfb9226030a084eb89.
