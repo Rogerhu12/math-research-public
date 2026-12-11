@@ -189,5 +189,8 @@
   ],
   "potential_modes": 7,
   "initialization": "one-angle array with exact polar density endpoint",
-  "basis": "cancelled cubic pole scalar with free common area, continuing the last complete joined cap"
+  "basis": "cancelled cubic pole scalar with free common area, continuing the last complete joined cap",
+  "correction_basis": "distributed",
+  "skip_block_audit": true,
+  "stage": "Continue the two global scalar roots using distributed physical directions after the two-coordinate root stopped. Retain the completed local derivative audit."
 }
