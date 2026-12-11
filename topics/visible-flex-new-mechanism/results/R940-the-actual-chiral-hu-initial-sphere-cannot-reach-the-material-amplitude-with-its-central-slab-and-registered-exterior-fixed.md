@@ -1,0 +1,56 @@
+# The attained chiral Hu initial sphere cannot reach the material-amplitude target while both caps retain the central slab
+
+Fix the upper initial cap from the saved complete chiral Cartesian field, and use its isometric reflected or centrally inverted copy for the lower cap. Keep the registered exterior, including the two circles of radius \(1.06\) at height \(\pm0.315\), fixed after rigid compensation. Its outer cylindrical side has radius \(1.35\), so \(D_0\ge2.70\). At the terminal time allow arbitrary embedded cap positions with the upper cap in \(z\ge0.270\) and the lower one in \(z\le-0.270\). Assume both surfaces have reach at least \(D_0/10\), and both first forms lie between \(1-\epsilon\) and \(1+\epsilon\) times one positive material metric, for \(\epsilon=10^{-6}\). Then
+\[
+ \sup_p |F_1(p)-F_0(p)| < 0.810\le 0.30D_0 .
+\]
+Consequently this whole class fails the required material amplitude. Only the endpoint metrics and the two endpoint reaches enter. The time dependence, interior registration and shape of each terminal cap may be arbitrary under these hypotheses.
+
+## Paths from the actual initial surface
+
+Put \(R=0.270\), \(K=\sqrt{(1+\epsilon)/(1-\epsilon)}\). The induced intrinsic distances satisfy \(K^{-1}d_0\le d_1\le Kd_0\). The reach chord–arc estimate gives \(d_0(x,y)\le 2R\arcsin(|x-y|/(2R))\) for \(|x-y|<2R\). It applies to the entire closed surface and does not require the shortest route to stay in one cap.
+
+Take 15,841 actual initial upper points and 40 fixed rim anchors. Cover each stored Cartesian position by a world ball of radius \(\xi=0.000002\). The numerical neighbor selection only chooses edges. For each chosen edge, coordinates are rounded to multiples of \(2^{-25}\) and their squared differences are added as integers. The square-root upper tick plus the two position allowances is rounded up to a \(2^{-18}\) chord length. The interval arc cost is rounded up to units of \(2^{-28}\). All chosen true chords are shorter than \(2R\). The symmetric positive graph has integer path sums that stay below \(2^{50}\). Its distances \(L_{ij}\) yield actual initial path length upper bounds between vertex \(i\) and anchor \(j\). On this graph the largest increase over the preliminary floating-point distance table was below \(0.000675\).
+
+At vertex \(i\) test a proposed displacement size \(b>0\) in one common unit direction \(e\). With exact initial point \(x_i\) and true anchor \(a_j\), the required inequalities are
+\[
+ 2b(x_i-a_j)\cdot e\le K^2L_{ij}^2-b^2-|x_i-a_j|^2,\qquad
+ (x_i+be)_z\ge h.
+\]
+If \(x_i\) lies below a proposed terminal floor, replace \(h\) on the tested segment by \(\min(h,(x_i)_z)\). A putative larger displacement would pass this test at \(b\): the segment begins in all the path balls and ends in all of them. The calculation uses the stored positions, increases \(L_{ij}\) by \(2\xi\) plus a rounding allowance and lowers the tested floor by its coordinate allowance. Each coefficient of \(e\) is rounded down on a \(2^{-25}\) grid; three units added to each upper halfspace constant cover those roundings on \([-1,1]^3\). Integer dyadic boxes are discarded by a lower bound on one linear row or by their exact squared-distance range from the origin. Exhaustion of these boxes excludes every unit direction.
+
+## From the vertices to every material point
+
+On each cap join successive true rings by triangles, closing the first ring to the true pole. Connect the last inscribed regular polygon to its actual rim by the plane ribbon. Complete this closed comparison surface with the same actual exterior. For one triangle with true vertices \(v_i\), longest edge at most \(D\), let \(\mu=D/\sqrt3\). For \(y=\sum_i\lambda_i v_i\) in its convex hull,
+\[
+ \mathcal V=\sum_i\lambda_i|v_i-y|^2
+     =\sum_{i<j}\lambda_i\lambda_j |v_i-v_j|^2\le\mu^2 .
+\]
+Some \(v_i\) is at distance at most \(\mu<R\), so \(p=\pi(y)\) is the unique nearest point on the initial surface. If \(t=|p-y|>0\), its direction is normal. The reach supporting-ball inequality with that normal gives \(2Rt\le t^2+\mathcal V\). Thus \(t\le t_{\max}=R-\sqrt{R^2-\mu^2}\). This formula also covers \(t=0\).
+
+The nearest-point image of the closed comparison surface is the whole actual initial sphere. Indeed \(o=(1.08,0,0)\) is the inward offset by \(R\) of the equatorial hard point \((1.35,0,0)\). Hence \(o\) is interior and has distance \(R\) from the initial surface. The positive horizontal ray from \(o\) meets only the original outward cylindrical side, once transversely. All upper triangle vertices have positive height (their stored minimum is \(0.315\)), and the lower triangles are in the opposite halfspace. The two polygon ribbons also avoid that ray. The closed comparison surface has winding number one, even if some of its cap triangles overlap. The segment from each \(y\) to \(\pi(y)\) avoids \(o\), since \(y\) is in the open \(R\)-tube and the entire segment has distance less than \(R\) from the initial surface. Winding is preserved, so the projection has nonzero degree and is onto. The fixed exterior projects to itself. On the two narrow polygon ribbons, the distance to a fixed rim vertex is at most \(2(1.06)\sin(\pi/320)+2\xi\); the displacement of its projected material point is less than \(0.083350\) by the two endpoint distance inequalities. Here the ribbon can be taken as the union of the circular segments between each chord and its short arc; the nearest of the two arc endpoints is within that bound throughout the segment.
+
+Write \(v_i'=F_1(v_i)\), \(p'=F_1(p)\) using the material identification. Define
+\[
+ c_+=\frac{\arcsin z}{z},\quad z=\frac{D+t_{\max}}{2R},\qquad
+ c_-=\frac{\sin v}{Kv},\quad v=\frac{D}{2RK}.
+\]
+For each vertex \(|p'-v_i'|\le Kc_+|p-v_i|\). Between any two vertices \(|v_i'-v_j'|\ge c_-|v_i-v_j|\). For a terminal chord shorter than \(2R\), the latter follows by applying the arc estimate at the terminal time and the distance comparison. A longer chord already exceeds the asserted lower bound. Consequently
+\[
+\begin{split}
+ |p'-\textstyle\sum_i\lambda_i v_i'|^2
+ &=\sum_i\lambda_i |p'-v_i'|^2-
+      \sum_{i<j}\lambda_i\lambda_j|v_i'-v_j'|^2\\
+ &\le (Kc_+)^2t_{\max}^2+
+        [(Kc_+)^2-c_-^2]\mu^2 .
+\end{split}
+\]
+Adding \(t_{\max}\) and the square root of the last line to \(\max_{i}|v_i'-v_i|\) bounds the displacement at \(p\). The correction is of order \(D^2/R+\sqrt\epsilon D\) on small triangles.
+
+For the actual 31,520 upper triangles the directed longest-edge bound was \(0.043163\); the largest rounded correction was \(0.003167\). At each vertex the tested displacement was \(0.810\) less the largest incident triangle correction, with one further \(10^{-6}\) subtracted. The minimum tested displacement was \(0.806832\). Both \(h=0.278\) and \(h=0.270\) excluded all directions at all vertices and left zero triangles unresolved. Reflection gives the same test below. [Directed paths, integer feasibility and complete spatial cover](https://github.com/Rogerhu12/math-research-public/actions/runs/48825000667). The original Cartesian positions and preliminary path array used as input are available in the [initial cap archive](https://github.com/Rogerhu12/math-research-public/actions/runs/48817973982), ZIP SHA256 ba19cf4b0777a4ddc741632971bf0319fe29931f86041bff26dabe6b13f3b5b0.
+
+## The original Cartesian position allowances
+
+The radial middle solves \(r_{xx}=2ar_x+(x^2-7/5)r\), \(a=\sqrt{18/5}\), with the prescribed right data. A Taylor enclosure of \(r,r_x\) from \(x=1.15\) to \(-1.15\) sets the actual scale \(\lambda\). The forward central pass propagates the same state and integrates \(\lambda e^{-2ax}r_x^2\). Each step uses full-interval Taylor coefficients for its last remainder, with the state enlarged by the exponential row-norm bound on that step. Throughout the retained central piece \(r_x>0\) and \(|dh/dr|<8\). An approximate inverse in \(r\) is used only to select a central point: its enclosed radial mismatch, times eight, encloses its height discrepancy.
+
+Each of the ten strong slope pieces uses composite midpoint integration of \(q/\sqrt{1-q^2}\) with an interval enclosure of its second derivative and the complete factorial remainder. Both weak connectors together contribute below \(10^{-25}\) at the accuracy used here. The heights include the same full radial primitive that defines the spatial field. The 25-control quintic Cartesian splines are evaluated through de Boor values and derivative bounds at uncertain radial arguments. Angular values are evaluated at the actual \(2\pi j/160\) with all eight frequencies, and all three finite rotations of the central plate are included. For every one of the 15,841 true vertices the Euclidean error from the supplied position is at most \(4.519718\,10^{-8}<\xi\). [Directed physical positions](https://github.com/Rogerhu12/math-research-public/actions/runs/48827836103) · [Full position source](../scripts/r940_enclose_the_true_hu_initial_cap_coordinates_at_every_vertex_of_the_whole_material_displacement_test.py) · [Material transfer source](../scripts/r940_transfer_the_hu_material_station_displacement_bounds_through_a_whole_closed_projected_control_mesh.py). The actual chiral initial parameter array and the radial input are the [saved initial chiral field](https://github.com/Rogerhu12/math-research-public/actions/runs/48788746159), ZIP SHA256 8b80f1138ef737d91a3ac915fe6d0dee2468ea5b307e041d6fae04fc4de1f60f, and the [two-lobe radial input](https://github.com/Rogerhu12/math-research-public/actions/runs/48757041447), ZIP SHA256 05532c5bcd5525a120a2d8a2706f442ea36fc6d664f0569af299a9716af9f924.
