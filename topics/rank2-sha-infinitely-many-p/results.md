@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2184（A single adelic path field, unrestricted ray towers and mixed torsion-puncture covers）**。一个固定域包含 $B^{ab}$、全素数无限标点群胚、适格残余域上的任意分歧最大 pro-$\ell$ 塔，以及 $E_{225}$ 在 $2\nmid N$ 或 $5\nmid N$ 的全部混合穿孔覆盖，共同核像含 $\gamma_3(H)$。固定 $N$ 给出扭域判据。全 profinite 外作用忠实，仍缺有限检测给的上界。[完整证明](results/R2184-a-single-adelic-path-field-unrestricted-ray-towers-and-mixed-torsion-puncture-covers.md)。
+
 - **R2183（Every nontrivial tame moment of the full inert derivative as one complementary central determinant）**。物理图的正规化迹来自核多项式导数 $p^b$ 乘单位的完美整对偶，每个非平 tame 基配对有恰一个野零、首导是单位。原完整第 $i$ 矩等于该单位乘 $C,B$ 的两个真实 signed 中心座标之楔，Newton 参数恰 $-6i/(p+1)$ 与 $6i/(p+1)-1$。同一正整数总重的有理系数阵列可同时恢复各楔至 $p^{k+1}$。[完整证明](results/R2183-every-nontrivial-tame-moment-of-the-full-inert-derivative-as-one-complementary-central-determinant.md)。
 
 - **R2182（Two rational rotations for the whole factorial defect and the exact second inverse on the ordinary disk）**。每个窗口只用两枚有理范一旋转，一次逆差分在第一格内的公分母最大公因数同时给两型原一导的精确阶乘缺陷。普通处二次逆差分直接在系数格内给指数 $(\max_{1\le j\le m}(j+v_p(j))-t_p)_+$，逐临界次数无相消。仍须证明公共支撑无穷。[完整证明](results/R2182-two-rational-rotations-for-the-whole-factorial-defect-and-the-exact-second-inverse-on-the-ordinary-disk.md)。
