@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests**（已证明）：[完整证明](results/R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests.md)。将多目标高度不等式推广到二进、层素数和无穷处。在 2 用五阶点正规式，在 p 缩放局部参数并兼容同源运输，在复处沿固定周期圆盘同时控制所有测试商的导数。
+
+尚须将这些局部记录和一切非对齐的实际 CM 共轭类结合，不能默认所有 CM 标架都与原 Cartan 对齐。 对固定 CM 阶的全部接触应用加权除数算子，并检查素因子支撑及 Frobenius 限制。
+
 **R2119-a-weighted-divisor-operator-for-outside-inertia-and-its-range-of-savings**（已证明）：[完整证明](results/R2119-a-weighted-divisor-operator-for-outside-inertia-and-its-range-of-savings.md)。将分裂同源求和转为平方自由除数算子，选非均匀权把所有高度的分歧、三元组误差与对数导子因子进一步压到 exp(−c√(log p/loglog p))。并证明固定幂次范围内仅此算子范数不能节省 p 的固定正次幂。
 
 剩余导子可远大于 p 的任何固定幂。只优化同一除数算子的权不能把此界直接降至对数级。 寻找原曲线的额外标架重合或超出可交换 CM 同源树的输入。

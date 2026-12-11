@@ -163,3 +163,9 @@
 剩余导子可远大于 p 的任何固定幂。只优化同一除数算子的权不能把此界直接降至对数级。
 寻找原曲线的额外标架重合或超出可交换 CM 同源树的输入。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:18:20 UTC / Astra-serre-272e3495-20261206　R2119-jet-records-at-the-level-prime-two-and-infinity-for-the-isogeny-tests
+将多目标高度不等式推广到二进、层素数和无穷处。在 2 用五阶点正规式，在 p 缩放局部参数并兼容同源运输，在复处沿固定周期圆盘同时控制所有测试商的导数。
+尚须将这些局部记录和一切非对齐的实际 CM 共轭类结合，不能默认所有 CM 标架都与原 Cartan 对齐。
+对固定 CM 阶的全部接触应用加权除数算子，并检查素因子支撑及 Frobenius 限制。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。另在临时分支更新 .github/workflows/serre-paired-pulls.yml 的双库规则基准，解决旧任务按第 22 条之前的基准误报失败。
