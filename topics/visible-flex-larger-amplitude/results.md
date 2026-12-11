@@ -316,3 +316,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1831](results/R1831-the-low-saddle-sphere-admits-global-positive-support-up-to-unit-radius.md) constructs a single low saddle motion with all hard unit balls, the initial diameter and both displacements, and outward support above any fixed radius below one. Only local free principal-curvature bounds remain for the whole quantitative reach test.
 
 - [R1842](results/R1842-exact-space-time-prolongation-of-complete-closed-movies.md) completes both new 48-step exact spline prolongations of R1838. All six transferred jets agree below 5.69e-14. The better half-time full-metric operator discrepancy is .00389916. Curvature, support and the one-frozen-metric completion requirements remain open. All original states and checkpoints are retained.
+
+- [R1808](results/R1808-a-prescribed-shear-with-equal-curvature-moment-and-unequal-volumes.md) At the prescribed shear .004 an interval-certified unique positive diagonal gives two thick isometric marked spheres of equal total mean curvature and unequal enclosed volumes. Four whole-film join budgets identify the remaining shoulder error.
