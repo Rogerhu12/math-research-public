@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1953（Exchange symmetry, Fricke parity, and the exact test on isolated residual blocks）**。严格求出角循环的交换符号与Fricke稳定旧层的迹反对称，并证明隔离A-free残余单块上全迹零迫C/M_r对角零。进一步纯局部证明char0 cuspidal ρ|B不可约，故Hom(St,Endρ)=0，原角循环同一辅素type严格消失，双辅须两处均跨type。模p角映射恰由projective Perm的连接同构Hom(Aug,Endρbar)=H¹(G,Endρbar)产生，保留真正整同余/导出数据，未把无equiv lift或generic L非零冒充原迹。[完整证明](results/R1953-exchange-symmetry-fricke-parity-and-the-exact-test-on-isolated-residual-blocks.md)。
+
 - **R1952（The ramified anticyclotomic quadratic moment of the fixed curve of conductor 389）**。对正密度普通研究素数，在随p分歧的虚二次域上把固定389a的真首野二次矩写为固定Brandt行的加法邻坐标二次迹，保留各理想类的真实偏移。用Lei–Neamțu预印本的一向主猜想整除，任一层精度下非零即可证明原曲线整个通常Sha的p主部有限。[完整证明](results/R1952-the-ramified-anticyclotomic-quadratic-moment-of-the-fixed-curve-of-conductor-389.md)。
 
 - **R1951（A common integral marked moment for a power-sized product of study primes at the same split conductor）**。同一完整标记二次矩在正比例分裂导子处同时承受指数为 δ(b−a) 以下的研究素数乘积。另有正比例导子含 p>X^{3/5} 的真 Frobenius 传递一次商；固定参考在两取向和所有研究位均为单位。[完整证明](results/R1951-a-common-integral-marked-moment-for-a-power-sized-product-of-study-primes-at-the-same-split-conductor.md)。
