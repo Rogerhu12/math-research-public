@@ -1,0 +1,93 @@
+[
+ {
+  "slug": "R2119-the-totally-real-cubic-neighbour-and-an-excess-order-alternative-for-positive-rational-cubes",
+  "summary": "正实 J>1728 为有理立方且二标 S₃ 时，用全实三次基变换比较实际秩。新四维正号中心至少二阶零，或老二面中心超出符号的最小阶；3 在 K 未歧时后者至少三阶。",
+  "gap": "秩比较只强迫一支超额零，尚未排除这两种可能。R2065 已排大 p 的二标 ±1，尖点新限制须使用一般 δ 的同因子结论。",
+  "more": "转向一般 δ，比较同一因子上多种二次中心及其共轭轨道。",
+  "msg": "compare ranks in the totally real cubic neighbor field to force an excess central order"
+ },
+ {
+  "slug": "R2119-a-genuine-auxiliary-unipotent-mordell-weil-direction-for-every-newform-at-a-pole",
+  "summary": "真极 q，阶 pM，满像 d 且 1+d<q^M。在 p²d² 的每个因子层的新形式上实际 U_d 非平凡秩至少是 Hecke 域加 ζ_d 的次数。包括单素域上的 d 环类形式。",
+  "gap": "满原标记的非零支未必落在指定的 p 角。",
+  "more": "用双线性配对和同一尖点 Fourier 系数筛原角。",
+  "msg": "force auxiliary unipotent rank for every compatible newform at a pole"
+ },
+ {
+  "slug": "R2119-formal-immersion-and-uniqueness-in-each-matched-eisenstein-sign-disk",
+  "summary": "Eisenstein Cartan 匹配的 j=0 sign 盘，q≥5 且 q∤p(p−(−1/p)) 时高斯平方商形式浸入；每个几何盘至多一个 Q(i) 点。用判别式三四元数序的邻点计数处理三阶稳定子。",
+  "gap": "两枚 CM 标记在 Q(√−3) 而非 Q(i)。R2065 已排充分大 p 的 ±1 二标，仍需一般二标的点。",
+  "more": "将尖点微分的整分离用于一般二标的多中心限制，比较同一新形式因子的实际秩。",
+  "msg": "prove formal immersion at matched Eisenstein sign disks by a first theta derivative"
+ },
+ {
+  "slug": "R2119-the-complete-wild-and-dyadic-corrections-for-every-ternary-rotation-in-the-independent-case",
+  "summary": "K≠M、J 非立方，三标主系列去掉旋转洁净性限制。根号精确等于两项校正之积。3 处两野三次投影同核，2 处三惯且二标未歧。仅 ν 在 T[3] 非平凡时需要校正。",
+  "gap": "仅 3 野校正而无 2 校正时，高三部分旋转在两个层上都负号。正号亦未排除超额零。",
+  "more": "对每个预先指定的 Hecke 系统分别计算在多少旋转上的正号中心零。",
+  "msg": "compute both local corrections for arbitrary rotations in the independent ternary setting"
+ },
+ {
+  "slug": "R2119-excess-analytic-order-at-every-prescribed-regular-principal-form-using-the-actual-binary-neighbours-of-a-pole",
+  "summary": "真极、二标 S₃ 且符号域与 K 不同。每个预先指定的高阶主系列 p² 新形式，至少 ≫√p 对旋转迫超额解析阶。二标虚时逐对四维正号至少二阶零；实号时或此或原负号至少三阶。无 J 立方或分裂域线性无交假设。",
+  "gap": "仍缺这批超额零的独立上界，二标符号域等于 K 时四维诱导可以分解。",
+  "more": "检查符号域重合时三标的互补作用，并争取在无真极时保留逐型结论。",
+  "msg": "force excess analytic order at every high principal form using the binary old space at a pole"
+ },
+ {
+  "slug": "R2119-a-uniform-integral-relation-bound-on-arbitrary-projective-markings-by-two-unramified-hecke-correspondences",
+  "summary": "任意有理非 CM 曲线，满射影标记及其正规商的逐分支零次挠关系，整数系数总长至少为几何指标的常数倍（固定两个层外素数）。依次用两次 Eichler–Shimura 消挠，最高同源次数项保证非零，不限制标记域或惯性。",
+  "gap": "能按有限型选择，但尚不能用同样小的整数算子孤立任意单个 Hecke 包。",
+  "more": "在满二标的旧空间使用此界，将三邻点的超额零推广至整 J。",
+  "msg": "bound integral torsion relations on arbitrary marked curves by two Frobenius corrections"
+ },
+ {
+  "slug": "R2119-prescribed-split-parameters-and-excess-central-order-for-the-actual-binary-neighbours-of-every-original-point",
+  "summary": "不再要求真极。二标 S₃ 且符号域 D≠K 时，每个大阶分裂主系列与每个大阶原旋转组合都有精确 p² 本征形式超额零。D 虚则四维正号零，D 实则新四维正号或老负号超额。使用两个实际二邻点，其形式除子经两次校正保留 70 次项。",
+  "gap": "D=K 时两诱导可能分解；非重合情形仍未控制此二次规模的超额零。",
+  "more": "处理 D=K，研究真实三标与原旋转的不可约四维诱导，并争取同一 Hecke 轨道上同步。",
+  "msg": "force analytic excess on every original binary-neighbor pair of prescribed types without a pole"
+ },
+ {
+  "slug": "R2119-prescribed-positive-central-zeros-from-the-two-opposite-ternary-directions-of-a-rational-cube",
+  "summary": "J=t³，K、M=Q(√−3)、三挠旋转域 K₃ 两两不同时，实际相对两条三同源方向在每个大阶主系列、原旋转组合给出正号四维诱导中心零。不要求有真极、二标独立或两标记场无交。",
+  "gap": "三域重合的分支须另查。非重合时仍需要同一实际域中超额零的上界。",
+  "more": "把二标、三标、两地局部根号结合，压缩尚未被逐型超额零覆盖的曲线族。",
+  "msg": "obtain prescribed positive zeros from opposite three-isogeny directions of a rational cube"
+ },
+ {
+  "slug": "R2119-simultaneous-nonvanishing-for-a-prescribed-quadratic-twist-on-one-auxiliary-isogeny-tree",
+  "summary": "任意实际二标或其乘原 Cartan 号，指定高斯大角和 p 正规化子号。所有外歧素同时压回球面，仅在一个高斯惰性辅助素添层，取得 4ℓ^a p² 上三个指定扭中心非零和原点非零微分。±8 扭迫 a 奇。",
+  "gap": "辅助层上不再能仅从三个非零中心推出标记域秩零，正导子时全迹消失。",
+  "more": "寻找与实际算术方向相容的部分迹或单一原点的三挠条件。",
+  "msg": "produce three nonzero centers for an arbitrary quadratic twist on one auxiliary tree"
+ },
+ {
+  "slug": "R2119-every-ring-class-system-and-every-admissible-rotation-at-the-same-abundant-auxiliary-primes",
+  "summary": "p≡3 mod4 有真极时，在同一大批满像 d 上同时指定任一 Gross 的 d 环类系统与任一允许原旋转，均有真实 U_d 非平凡秩。平方整除、Burgess 短平方与先选逆共轭的局部特征消去阶间互素条件。",
+  "gap": "高维实际非可解方向的零与秩关系仍需另外分析。",
+  "more": "比较所取同一主系统在整段辅助素的各层秩与函数方程符号。",
+  "msg": "prescribe all ring-class systems and all admissible original rotations at common auxiliary primes"
+ },
+ {
+  "slug": "R2119-excess-central-orders-at-all-original-points-outside-two-aligned-quadratic-families",
+  "summary": "所有大 p 原点除两个明确的二次域重合族外，强迫 ≫p² 对不可约 Artin 扭曲与指定主系列在中心的解析阶超出符号最低阶。包括二分歧、三分歧和野惯性可消去的重合情形。",
+  "gap": "超额零本身仍非矛盾。两族是 K=D=K₃ 的有理立方与 K=D=M 的三处不相消非立方。",
+  "more": "在每一指定参数上量化不同的 Hecke 系统，再查剩余两族的算术。",
+  "msg": "separate two aligned quadratic families from the general excess-order obstruction"
+ },
+ {
+  "slug": "R2119-many-distinct-hecke-systems-at-a-fixed-pair-and-power-growth-at-each-fixed-principal-parameter",
+  "summary": "在固定的分裂参数与旋转角上强迫 ≫ log p/log log p 个不同复 Hecke 系统。固定分裂参数而让角在给定本原阶中变化则有 ≥√m p^{−o(1)} 个。适用于无极点的邻点及装饰，包括二次域重合分支的超额零。",
+  "gap": "不同嵌入可属于同一个有理单因子；系统数量还不能迫使一个预先指定的因子。",
+  "more": "继续把多系统投影与单个限制值比较，研究同域两族。",
+  "msg": "force many Hecke systems at fixed angles by short integral cyclotomic lifts"
+ },
+ {
+  "slug": "R2119-dyadic-depth-and-an-explicit-wild-test-for-the-common-eisenstein-field",
+  "summary": "重合 K=D=M 的非立方剩余族在 2 处必须 v₂(u)=3、v₂(J)≥12，且射影惯性平凡；三处 p 野核由 (u−24)/(u+24) 的立方类精确给出，写成有理局部筛。",
+  "gap": "二处的高接触和三处的两条立方线可以同时局部成立，尚缺全局矛盾。",
+  "more": "结合全局 p Cartan 特征和二、三处导子限制，进一步检查剩余分支。",
+  "msg": "bound dyadic depth and identify both cubic wild kernels in the common Eisenstein case"
+ }
+]
