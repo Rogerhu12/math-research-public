@@ -1,5 +1,9 @@
 # Serre 一致性：尚未完成的原问题
 
+**R2119-a-cm-divisor-detected-by-the-fundamental-unit-of-a-variable-cubic-field**（已证明）：[完整证明](results/R2119-a-cm-divisor-detected-by-the-fundamental-unit-of-a-variable-cubic-field.md)。对任意复三次域且仅一二进位，用最小环类导子的 CM 二同源轨道构造原始 D 配对等于基本单位的 ±12 e w_c h_F 次幂，e 与 p 互素，无须环类迹次数与 p 互素
+
+类群项为零时选得一个确有 CM 标准秩一的基本 Eisenstein 商，非整原点在该商非零；整原点仍有同商支撑问题，比较标量和全部极点深度尚无统一上界 继续联用变量 CM 单位与原始整点单位关系，同时处理 B2 扭迹条件和实际 p 类群
+
 **R2119-matched-pole-mass-for-zero-ternary-kummer-classes**（已证明）：[完整证明](results/R2119-matched-pole-mass-for-zero-ternary-kummer-classes.md)。原始四条三挠直线的全部 Eisenstein Kummer 比为零时，除 6H/p+O(1) 的极点质量外，三挠射影域不分歧且极点阶为 3p 倍，Frobenius 满足 q≡χ₋₃(q)=χK(q) mod p
 
 剩余极点仍可有任意大素因子与高度，双零类的 6p 整除和三种符号一致尚未造成矛盾 联用二挠与三挠的真实零类条件，继续寻找跨全部分母素数的统一约束
