@@ -118,3 +118,17 @@ $$
 The difference from $\log(l(x)/p_x)$ is $\frac12\log[Lp_x/(l(x)(-s_y))]$. The mean is formed using $p_x\,dx$. This changes only the constant in the indirect recovery. The direct logarithmic scale integrals, all nonconstant coefficients, the physical steps, and the two relative eigenvalues in the frozen comparison were computed without this substitution. The old indirect differences are diagnostics for the old convention only.
 
 Archive 16542781055 SHA-256 57bb01e3da8128e141448063cde34c07cc3d2c830c5ddd91f49d3e7e8a1d91ad. `equations.json` SHA-256 f1ddf8265656add573db93bfb4998e0c6e81338f31f9dee01d298fa999d7c92e, `charts.npz` SHA-256 c8060ad46af127d8bf589c21cbe0c19dbda101a320ff5401421c4df9866fe95c.
+
+## Exact trial boundary area reinstated on the same fields
+
+The [corrected seam evaluation](https://github.com/Rogerhu12/math-research-public/blob/48aab680deed5b693ecb74999c2d2246fd4d1697/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/48aab680deed5b693ecb74999c2d2246fd4d1697/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48821650867 use both physical and coordinate speeds. The same chart coefficients are held fixed while changing quadrature. Here are the largest absolute moment differences against direct logarithmic area on the shifted 1024-site order-twelve check. All degrees through eight are included.
+
+| time | change of boundary mean | curvature without connection | with connection | differentiated scale alone |
+|---|---:|---:|---:|---:|
+| 0 | .000004463549 | .00000439143 | $2.336\cdot10^{-9}$ | $1.372\cdot10^{-10}$ |
+| 1/4 | .000004792255 | .00000478501 | $2.009\cdot10^{-9}$ | $1.528\cdot10^{-10}$ |
+| 1 | .000005372477 | .00000532875 | $1.643\cdot10^{-9}$ | $1.280\cdot10^{-10}$ |
+
+The previously unexplained discrepancy is removed. In particular ignoring the connection is now detectably inconsistent on these nonconformal charts even when the correct scalar boundary average is used. The terminal log ratio of the two boundary length factors reaches about .00011770 on this quadrature. None of the moment checks is an estimate of pointwise isometry error.
+
+Archive 16543341601 SHA-256 a82b74a32c45c50decef4b2fa98ed4477ddfdebcbd85f0d518e3a4487b43c974. `equations.json` SHA-256 8bddc397e5a388d6b0517d2e563a8bde42456e073a1f6ff04f908b049549291b, `charts.npz` SHA-256 c8060ad46af127d8bf589c21cbe0c19dbda101a320ff5401421c4df9866fe95c.
