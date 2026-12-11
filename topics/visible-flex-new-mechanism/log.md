@@ -418,3 +418,5 @@
 - [217个真实三积分中间截面修正与独立半格价](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-physical-correction-at-all-31-intermediate-sections-restores-part-of-the-two-signed-focal-budgets)。中相第二本征量.26206至.32602，整曲线负焦最弱处15/64，.70635低于.82451。
 
 - 2026-12-11 11:33:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [二次角频率的对数权](results/R940-one-slack-jet-in-one-tangent-graph-suffices-for-a-logarithmically-weighted-harmonic-disk-minimum.md) 改目标后，非零局部极小迫每个极点切图在每个非零梯度可微点触界。一个切图中一个严格点足以迫全盘精确径向。还需排除这种饱和、提升C²并满足整管。 已在原直接坐标workflow接八腰系数重新求解，另接自由共同面积、总H和镜长。
+
+- 2026-12-11 11:49:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四根实钟同伦](notes/R940-registered-angle-refinement-on-the-nested-branch-and-the-full-physical-root-continuation.md) 回到已存物场后改实物47步，九时谱.042280、焦.971494、嵌套.967378、初半径1.483523。[共享有符号极曲率](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 60步到K=−.114077，17时谱.028123、焦1.023513。实腰附近与末端焦峰插结点，保留全部旧物理二喷。 原极喷计算流程载入实物末件，八系数腰线去掉错误的单次反号并加物参差分。
