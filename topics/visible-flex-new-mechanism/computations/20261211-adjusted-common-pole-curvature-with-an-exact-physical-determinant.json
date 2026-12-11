@@ -36,30 +36,28 @@
     1.4
   ],
   "ys": [
-    0.00008,
-    0.002,
-    0.01,
-    0.087,
-    0.159,
-    0.238,
-    0.3028,
+    0.00015,
+    0.00152,
+    0.013,
+    0.175,
+    0.222,
+    0.309,
+    0.40565,
+    0.506,
+    0.781,
     0.917,
-    0.977,
-    0.989,
-    0.997,
-    0.987445,
-    0.896176,
-    0.0083575,
-    0.938893,
-    0.003930599999999999
+    0.97,
+    0.9869,
+    0.9935,
+    0.999
   ],
   "xs": [
-    0.2705078125,
-    1.6708984375,
-    2.62890625,
-    2.5,
-    0.783203125,
-    3.51953125
+    0.759765625,
+    0.3408203125,
+    3.87207,
+    2.74023,
+    2.99,
+    0.063
   ],
   "focus": 0.957,
   "radius": 1.49,
@@ -75,10 +73,10 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16538853419,
-      "zip": "45223b41e321b1086ca559a0cd550e6e21bc8811d34d78dfdd84c807dcd8f4b1",
-      "sha": "37c7143f9dce7b0e251342946780d3372a37261bd45e3cae5c3ae043ebb4a86b",
-      "input": "annulus/frozen-log-metric.npz"
+      "input": "annulus/normal-1.npz",
+      "id": 16541962290,
+      "zip": "e833b2a93d096132bf090022a6258a86908695f5a063f14b7ffd6a470a62feff",
+      "sha": "54b3e45126838f785af8cd33a7da9f70bd0a9c93b705f881cb18b11bdee706fa"
     }
   ],
   "deps": [
@@ -99,14 +97,13 @@
     {
       "angles": 51,
       "off": [
-        0.029,
-        0.288,
-        0.595,
-        0.817
+        0.067,
+        0.463,
+        0.805
       ],
-      "offset": 0.469,
-      "steps": 17,
-      "mu": 0.000043,
+      "offset": 0.321,
+      "steps": 18,
+      "mu": 0.000021,
       "metric": 1,
       "excess": 0,
       "price": 3.5,
@@ -130,10 +127,10 @@
         0.938,
         1
       ],
-      "wall": 0.00145,
-      "wall_start": 0.971,
-      "wall_gap": 0.0054,
-      "focal_move": 0.13,
+      "wall": 0.00125,
+      "wall_start": 0.975,
+      "wall_gap": 0.009,
+      "focal_move": 0.18,
       "time_controls": [
         0,
         0.193,
@@ -142,38 +139,40 @@
         0.838,
         1
       ],
-      "gauge": 0.537,
+      "gauge": 0.27,
       "chart_clocks": [
         0,
-        0.125,
-        0.25,
-        0.375,
+        0.15,
+        0.314,
         0.5,
-        0.625,
-        0.75,
-        0.875,
+        0.685,
+        0.846,
         1
       ],
       "weight": 690,
       "active_chart": {
-        "order": 5,
-        "panels": 64,
-        "angular": 22,
+        "order": 4,
+        "panels": 128,
+        "angular": 25,
         "degree": 6,
-        "phase": 17
-      }
+        "phase": 11
+      },
+      "base_log": 0.69,
+      "above_log": 3.2,
+      "limit_log": 0.02,
+      "move_log": 0.59
     },
     {
-      "angles": 69,
+      "angles": 67,
       "off": [
-        0.099,
-        0.363,
-        0.607,
-        0.967
+        0.022,
+        0.265,
+        0.533,
+        0.873
       ],
-      "offset": 0.714,
-      "steps": 29,
-      "mu": 0.000014,
+      "offset": 0.842,
+      "steps": 34,
+      "mu": 0.000021,
       "metric": 1,
       "excess": 0,
       "price": 4,
@@ -200,10 +199,10 @@
         0.958,
         1
       ],
-      "wall": 0.00155,
-      "wall_start": 0.966,
-      "wall_gap": 0.0048,
-      "focal_move": 0.094,
+      "wall": 0.0015,
+      "wall_start": 0.982,
+      "wall_gap": 0.009,
+      "focal_move": 0.11,
       "time_controls": [
         0,
         0.193,
@@ -212,28 +211,32 @@
         0.838,
         1
       ],
-      "gauge": 0.29,
+      "gauge": 0.15,
       "chart_clocks": [
         0,
-        0.07,
-        0.189,
-        0.25,
-        0.375,
-        0.467,
-        0.591,
-        0.708,
-        0.824,
-        0.937,
+        0.075,
+        0.207,
+        0.303,
+        0.391,
+        0.5,
+        0.606,
+        0.725,
+        0.844,
+        0.93,
         1
       ],
       "weight": 980,
       "active_chart": {
-        "order": 6,
+        "order": 5,
         "panels": 128,
-        "angular": 28,
+        "angular": 32,
         "degree": 8,
-        "phase": 7
-      }
+        "phase": 8
+      },
+      "base_log": 0.69,
+      "above_log": 4.9,
+      "limit_log": 0.014,
+      "move_log": 0.42
     }
   ],
   "full": 22,
@@ -265,10 +268,10 @@
   "height": 16,
   "offset": 0.18,
   "modes": 9,
-  "pole_curvature": -0.43962029769903116,
+  "pole_curvature": -0.18593366258072866,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "The fixed-chart defect in both independent connection reductions occurs in the constant coefficient. Use half of the logarithm of the exact physical area divided by the exact rectangular-to-complex coordinate Jacobian even on the nonconformal boundary. Recheck the same frozen fields against the scale-only integration by parts and the full two-jet physical frame.",
+  "continuation": "Continue the actual 38-step fields by freeing the four support directions compatible with just the two necessary pairs of end marks. Include both true limits at the mirror and the exact limit at the pole in the objective and the independent checks. Exchange physical sites at the actual extrema of both signed principal curvatures. Recompute the log boundary mean from the exact two speeds.",
   "source_modes": 9,
   "source_radial": [
     0,
@@ -307,22 +310,20 @@
     0.1875,
     0.25,
     0.375,
-    0.5,
-    0.625,
-    0.75,
-    0.875,
-    1
-  ],
-  "tight_times": [
-    0,
-    0.125,
-    0.1875,
-    0.25,
-    0.375,
     0.4472135954999579,
     0.5,
     0.625,
     0.75,
+    0.875,
+    0.9375,
+    1
+  ],
+  "tight_times": [
+    0,
+    0.1875,
+    0.375,
+    0.4472135954999579,
+    0.5,
     0.875,
     1
   ],
@@ -391,11 +392,27 @@
     [
       12,
       1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
     ]
   ],
   "collar": 0.303,
   "target": {
-    "number": 14,
+    "number": 11,
     "radii": [
       0,
       0.071,
@@ -422,34 +439,10 @@
     "degree": 8,
     "phase": 14
   },
-  "diagnostic_times": [
-    0,
-    0.25,
-    1
-  ],
-  "diagnostic_levels": [
-    {
-      "angular": 68,
-      "panels": 512,
-      "degree": 8,
-      "order": 9,
-      "phase": 1
-    },
-    {
-      "angular": 68,
-      "panels": 1024,
-      "order": 8,
-      "phase": 0.791,
-      "degree": 8,
-      "breaks": true
-    },
-    {
-      "angular": 68,
-      "panels": 1024,
-      "order": 12,
-      "phase": 2.671,
-      "degree": 8,
-      "breaks": true
-    }
-  ]
+  "hot_y": 17,
+  "hot_x": 17,
+  "focal_search": 256,
+  "exchange": 6,
+  "edge_mass": 4,
+  "pole_mass": 1.25
 }
