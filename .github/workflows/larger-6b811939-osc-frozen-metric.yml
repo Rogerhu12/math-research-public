@@ -1,4 +1,4 @@
-name: Certify the remaining angular-normal cells by their signed cubic triple product
+name: Fit the full physical film subject to its actual marked diameter inequalities
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -17,10 +17,9 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
-      PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: e0ca67295f01380c6de67f6885efdf8555ee1007
-      LAST_READ: 46aca9da2be0d81dd97a0f44450a02b69c02cbad
+      NEW_SOURCE: 5ed9dada084b8e4df46a684a4edfd04ef1339bf6
+      LAST_READ: 2254f05d70bc09fe9a8fcddb25118c40c20293af
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -52,11 +51,13 @@ jobs:
           rules["README.md"]="a789bb81"
           pathlib.Path("rules.json").write_text(json.dumps(rules))
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
-          previous=json.loads(fetch("ff2d395933f6e393e3a0aabf813e9178c72fb1cf"))
-          pathlib.Path("original_angular_orientation.py").write_text(previous["angular_orientation.py"])
+          previous=json.loads(fetch("383eae2316a3fc511cefa2e6932e21c31c4fca9e"))
+          pathlib.Path("full_angular_nullspace.py").write_text(previous["full_angular_nullspace.py"])
+          bos=json.loads(fetch("9855527151b7135a10e5c3fcee406ba74f234c05"))
+          pathlib.Path("boost_and_global_shape.py").write_text(bos["boost_and_global_shape.py"])
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "remaining_angular_cubic.py"
+              assert path == "marked_schur.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -81,23 +82,122 @@ jobs:
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
-          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
-          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
-          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
-          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 069dad6f71022e154bc474848ec05d7ccb2aa761
+          git -C source show 069dad6f71022e154bc474848ec05d7ccb2aa761:topics/visible-flex-larger-amplitude/scripts/r1680/coupled_physical.py > two_modes.py
+          test "$(git hash-object two_modes.py)" = "$ORIGINAL_SPHERE_SOURCE"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 496aaaf50df28caa340c9871367bc73118581327
+          git -C source show 496aaaf50df28caa340c9871367bc73118581327:topics/visible-flex-larger-amplitude/scripts/r1720/mixed-polar-and-frozen-derivative-source.json > mixed-source.json
+          test "$(git hash-object mixed-source.json)" = "6cd475e12bc23951172cd9d32ab785ff6544677f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("mixed_cap.py").write_text(json.loads(pathlib.Path("mixed-source.json").read_text())["mixed_cap.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 707534e3495296484862bd91ae10eef76ea2ab89
+          git -C source show 707534e3495296484862bd91ae10eef76ea2ab89:topics/visible-flex-larger-amplitude/scripts/r1724/closed-trace-and-focal-source.json > closed-source.json
+          test "$(git hash-object closed-source.json)" = "60db52b693bb8f29db11461164d7dc706bcb8c5f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("trace_global.py").write_text(json.loads(pathlib.Path("closed-source.json").read_text())["trace_global.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 115ac6f4ef1f20d87b6ede4ca25032aa9f80eeec
+          git -C source show 115ac6f4ef1f20d87b6ede4ca25032aa9f80eeec:topics/visible-flex-larger-amplitude/scripts/r1732/actual-mother-source.json > mother-source.json
+          test "$(git hash-object mother-source.json)" = "7e3518536224cf51690224e802509ef02025b58e"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("actual_mother.py").write_text(json.loads(pathlib.Path("mother-source.json").read_text())["actual_mother.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 46570e7fce19a8c80f1ec67f1c4ec51c3d05772b
+          git -C source show 46570e7fce19a8c80f1ec67f1c4ec51c3d05772b:topics/visible-flex-larger-amplitude/scripts/r1744/relative-annular-transfer-source.json > relative-source.json
+          test "$(git hash-object relative-source.json)" = "2742c32e551599c10e1e027c3692877d224ee06f"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("relative_transfer.py").write_text(json.loads(pathlib.Path("relative-source.json").read_text())["relative_transfer.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin da778aab6f922fbb4c4096037f3ad8cecc34f77c
+          git -C source show da778aab6f922fbb4c4096037f3ad8cecc34f77c:topics/visible-flex-larger-amplitude/scripts/r1748/open-angular-physical-source.json > open-source.json
+          test "$(git hash-object open-source.json)" = "c9940f657c538f475c6e6a65d0c7d3a63323b5ec"
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess,zipfile
+          pathlib.Path("open_angular.py").write_text(json.loads(pathlib.Path("open-source.json").read_text())["open_angular.py"])
+          table={"0":[16486989372,"b7b0af56b28fb5dba966e4d9e96aaea1943ac910d9557c497be7a7c576932703"],"1":[16486639697,"c6bd27ae1a5fb0640f9c13a17a41eb1e329aee3c2b841ce82962372cee84fe7a"],"2":[16487363211,"4c4d30aa06d8890092377bda6b195534fd0f1da29b3fd91aafeee042f38e5396"],"3":[16488020218,"e51b2e7050c0b61b0f63ac2d6c5139f54d5e5b6f60fa4f54df74f313e94e95e4"]}
+          artifact,digest=table[os.environ["WORD"]]
+          url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(artifact)+"/zip"
+          subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url,"--output","original.zip"],check=True)
+          orig=pathlib.Path("original.zip");assert hashlib.sha256(orig.read_bytes()).hexdigest()==digest
+          folder=pathlib.Path("frozen");folder.mkdir()
+          with zipfile.ZipFile(orig) as z:
+              files=z.namelist()
+              assert sorted(files)==["eliminated-center.json","eliminated-center.npz"],files
+              for name in files:(folder/name).write_bytes(z.read(name))
+          print("FROZEN_INPUT",artifact,digest,flush=True)
+          table2={"0":[16488685806,"b6e9131cff925bb249d05300bff7617f7a0d352b374baeae5c2b31ff310901ee"],"1":[16488635855,"64e9566556382c6a31fc2f4fff26a194c675d2c8bfa0f29021bed9909062f399"],"2":[16488660998,"50a5fe6095b4fc9deed93228dfadb7087afb7ef262ca03bedc9f1616e301ffc9"],"3":[16488556437,"faadb3d13736fd2d8768a61b5b2914b7b6d0422dc7f59d57dc76d18bfddb1399"]}
+          item,digest2=table2[os.environ["WORD"]]
+          url2="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
+          subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url2,"--output","previous.zip"],check=True)
+          prev=pathlib.Path("previous.zip");assert hashlib.sha256(prev.read_bytes()).hexdigest()==digest2
+          dst=pathlib.Path("previous");dst.mkdir()
+          with zipfile.ZipFile(prev) as archive:
+              names=archive.namelist()
+              assert sorted(names)==["angular-nullspace.json","angular-nullspace.npz"]
+              for name in names:(dst/name).write_bytes(archive.read(name))
+          print("PREVIOUS_PHYSICAL_INPUT",item,digest2,flush=True)
+          prior={"0":[16488649409,"983411252a614a614d546aa309e54fd805ff222be22ff1d0d0d9ae4c9cd85381"],"1":[16487794945,"20674937a05fa17e610b0eee91914d0a4f8959df4e525a3df53cd69e1d324fc1"],"2":[16488168030,"fde74cbe8e2a708c95b664fa2b6cdb05c5c2cf49257169e357e6cb316ae5511c"],"3":[16489090226,"1ec208ae08d227031e4ae0b8b3eb8f544dbc60fd5ea470aec413272edb2ec627"]}
+          item3,digest3=prior[os.environ["WORD"]]
+          url3="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item3)+"/zip"
+          subprocess.run(["curl","--fail","--silent","--show-error","--location","--header","Authorization: Bearer "+os.environ["GH_TOKEN"],url3,"--output","boost.zip"],check=True)
+          bb=pathlib.Path("boost.zip");assert hashlib.sha256(bb.read_bytes()).hexdigest()==digest3
+          latest=pathlib.Path("lastboost");latest.mkdir()
+          with zipfile.ZipFile(bb) as arc:
+              assert sorted(arc.namelist())==["boost-and-global-shape.json","boost-and-global-shape.npz"]
+              for name in arc.namelist():(latest/name).write_bytes(arc.read(name))
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 60d46e2005b093aa596630a194b43ee4f7167a85
+          git -C source show 60d46e2005b093aa596630a194b43ee4f7167a85:topics/visible-flex-larger-amplitude/scripts/r1752/direct-world-physical-source.json > world-source.json
+          test "$(git hash-object world-source.json)" = "953dcc442a70d5bc36231bb987a039e7d4ff8f58"
           python - <<'PY'
           import pathlib,json
-          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          pathlib.Path("direct_world.py").write_text(json.loads(pathlib.Path("world-source.json").read_text())["direct_world.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py remaining_angular_cubic.py
-          pip --disable-pip-version-check --quiet install python-flint==0.8.0
-      - name: Bound the angular normal triple product on precisely the retained undecided cells
-        run: python remaining_angular_cubic.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 1db358b898b182c0eb93e718ed4865f8f9a55dd9
+          git -C source show 1db358b898b182c0eb93e718ed4865f8f9a55dd9:topics/visible-flex-larger-amplitude/scripts/r1760/one-closed-position-source.json > physical-source.json
+          test "$(git hash-object physical-source.json)" = "1749040b249b5ccb0d171a65c3ed4d11aeba8c2a"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("closed_position.py").write_text(json.loads(pathlib.Path("physical-source.json").read_text())["closed_position.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin fe9317425b2e7028ff0891c438fb25284b6b876c
+          git -C source show fe9317425b2e7028ff0891c438fb25284b6b876c:topics/visible-flex-larger-amplitude/scripts/r1764/nonrotational-latitude-source.json > latitude-source.json
+          test "$(git hash-object latitude-source.json)" = "6095b621f12527625d128117bb80b89c7750e5ee"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("latitude_movie.py").write_text(json.loads(pathlib.Path("latitude-source.json").read_text())["latitude_movie.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 1eed7f9361e4959e987bb38c091cf01db4b1d4f3
+          git -C source show 1eed7f9361e4959e987bb38c091cf01db4b1d4f3:topics/visible-flex-larger-amplitude/scripts/r1768/physical-profile-and-radial-jets.json > joint-profile.json
+          test "$(git hash-object joint-profile.json)" = "60444edf7bc35267d8f03a03afd3da09d65188cb"
+          python - <<'PY'
+          import json,pathlib
+          for path,code in json.loads(pathlib.Path("joint-profile.json").read_text()).items():
+              assert path in ("physical_latitudes.py","radial_gate.py")
+              pathlib.Path(path).write_text(code)
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin b8d24c05fcf3cd040c1385b15209216c2e7eb573
+          git -C source show b8d24c05fcf3cd040c1385b15209216c2e7eb573:topics/visible-flex-larger-amplitude/scripts/r1772/weighted-tangent-median-source.json > median-source.json
+          test "$(git hash-object median-source.json)" = "7f134a55432eaf54cb3dca5c91c5f25c84d6509b"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
+          PY
+          python -m py_compile marked_schur.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
+      - name: Solve the position Schur complement with both true mark branches and measure the physical movie
+        shell: bash
+        run: python marked_schur.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: remaining-angular-cubic-${{ matrix.word }}
-          path: remaining-angular-cubic.json
+          name: marked-constrained-motion-${{ matrix.word }}
+          path: |
+            marked-schur.json
+            marked-schur.npz
           retention-days: 30
