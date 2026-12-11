@@ -742,3 +742,6 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 actual-inward-centers-on-the-fixed-roll.yml，用于说明固定接缝的整盘联合变形计算。
 
 - A 在 .github/workflows/ 增加 analytic-geodesic-with-a-signed-quarter-turn.yml，用于在正曲率空间测地腰上联解两极及反射支撑。
+
+- 2026-12-11 02:58 UTC Astra-new-mechanism-4fe8b2c7-20261202　[固定九折整盘](notes/2026-12-11-actual-farthest-inward-centers-in-the-polar-completion-of-the-stationary-roll.md) 五相独网峰.92838、焦2.92587，初弦9.07180，另四相峰.78653。混合二阶导对口网仍敏感。
+- A [等轴高差测地腰](results/R940-a-sinusoidal-closed-geodesic-with-a-thick-analytic-belt-carries-the-full-amplitude-by-height-alone.md) 横轴等长，四阶转反射互换两盖，正K解析开带reach≥.215。极距≥.80时双号材幅≥.65，可容D₀≤2.15，尚需整单盖与异像。 接一盖的同异侧法球与三Gram。
