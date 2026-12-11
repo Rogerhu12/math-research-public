@@ -277,16 +277,36 @@ def axis_controls(times, coefficients, normals, t, plane):
 
 
 def field_lipschitz(field,C):
-    """Rational upper bound valid at every real time and everywhere in space."""
+    """Outward rational derivative bound for each literal angular partition layer."""
+    from math import isqrt
     def q(x):return Fraction.from_float(float(x))
-    total=Fraction()
-    for j,(size,(low,high),k,amp) in enumerate(zip(field.L,field.windows,field.angular_rate,field.amplitude)):
-        L,a,b,r=q(size),q(low),q(high),q(k)
-        block=C[:,j*field.m:(j+1)*field.m]
-        limit=max(sum(abs(q(x)) for x in row) for knot in block for row in knot)
-        total+=q(amp)*limit*(6/L+15*b/(4*(b*b-a*a))+15*r/(4*b))
-    return total
-
+    def root(z):
+        if not z:return Fraction()
+        den=1<<70;n=isqrt((z.numerator*den**2)//z.denominator)
+        return Fraction(n+int(n*n*z.denominator<z.numerator*den**2),den)
+    axes=[[q(x) for x in e] for e in field.e]
+    axis_diameter=root(max(sum((x-y)**2 for x,y in zip(a,b)) for i,a in enumerate(axes) for b in axes[i:]))
+    axis_norm=max(Fraction(1),root(max(sum(x*x for x in e) for e in axes)))
+    simple=Fraction();sharp=Fraction()
+    for j,(size,(low,high),rate,amp) in enumerate(zip(field.L,field.windows,field.angular_rate,field.amplitude)):
+        L,a,b,k=q(size),q(low),q(high),q(rate)
+        rows=[[[q(x) for x in v] for v in knot] for knot in C[:,j*field.m:(j+1)*field.m]]
+        l1=max(sum(map(abs,v)) for knot in rows for v in knot)
+        simple+=q(amp)*l1*(6/L+15*b/(4*(b*b-a*a))+15*k*axis_norm/(4*b))
+        if a>=L:continue
+        M=root(max(sum(x*x for x in v) for knot in rows for v in knot))
+        diameter=root(max(sum((x-y)**2 for x,y in zip(v,w)) for knot in rows for i,v in enumerate(knot) for w in knot[i:]))
+        # Where the height window is active, this also bounds the radial cutoff.
+        g=(1-a*a/(L*L))**3
+        radial=Fraction(96,125)*root(Fraction(5))/L
+        vertical=15*b*g/(4*(b*b-a*a))
+        # The radial and vertical cutoff gradients make a non-positive angle
+        # product when their heights increase and their radii decrease.
+        cutoff=root(radial*radial+vertical*vertical)
+        # max_{0<t<=1} smootherstep(t^2)/t occurs at t^2=5/6.
+        angular=g*Fraction(625,648)*root(Fraction(6,5))*k*axis_diameter/(4*b)
+        sharp+=q(amp)*(M*cutoff+diameter*angular)
+    return min(simple,sharp)
 
 class ProjectedMaterialPaths:
     """Keep the same physical projection axis along an entire protected-rim path."""
