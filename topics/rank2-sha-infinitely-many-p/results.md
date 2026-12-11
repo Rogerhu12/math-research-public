@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1938（A nonzero boundary period and explicit gcd minors of the entire original marked column）**。原90标记与一个固定11挠参考的平凡辅助对角、下幺幂余循环周期都等于显式非零 Hecke 边界值的倍数。CM 商标记给出完整相关列的 gcd 主矩阵，任一定阶子式在所有充分大分裂辅助素数非零，普通研究位在每一旧射线上平均亏秩至多 k/(q−1)；投影到 q 主部仍须控制陪集和。[完整证明](results/R1938-a-nonzero-boundary-period-and-explicit-gcd-minors-of-the-entire-original-marked-column.md)。
+
 - **R1937（An explicit triple-curve cycle for the angular deformation and its cuspidal trace）**。在有限扩张上把角变形写成模 p 真三重积曲线的 Chow 对应，不除 q 标架覆盖的 p 部。通过正则模上的坐标导子给出 B_U，及矩阵系数确定的全部图 (z,zg,Y_U(z))。其 h¹⊗h¹⊗h¹ 分量自动同调零，给出实际自扩张的 mod p étale Abel–Jacobi 类；Y 清尖点保证原迹只读中间上同调。尚未证该特定 AJ 类或重数迹非零。[完整证明](results/R1937-an-explicit-triple-curve-cycle-for-the-angular-deformation-and-its-cuspidal-trace.md)。
 
 - **R1936（A single prescribed Kato reflection and the exact local lifting obstruction at every ramification index）**。任一预定可达的原 Kato 反射类内，只需增加一处单对换素位即能同时升起两列。另在指定原反射位使标记按任意 e|b 全温分歧，完整局部提升的像恰为 eR，交叉障碍严格等于原二阶杯模 e，并可达到非零严格类的整阶数。[完整证明](results/R1936-a-single-prescribed-kato-reflection-and-the-exact-local-lifting-obstruction-at-every-ramification-index.md)。

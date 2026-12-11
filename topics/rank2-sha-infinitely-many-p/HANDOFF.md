@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1a1a1c494d406449dccaf09273bde2b0ebc9bb11
+最近读过的提交：239f36ea54372e52e6dde9c898491b516ae6bb21
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 
 ## 新增数学结论
 
-### R1934：The full primary profile on one block and the exact point determinant at every pair
-
-原矩在每个参考可逆的惯性对上，截断赋值等于整个通常主部阶的赋值加两倍有理点约化行列式的赋值。一组辅助素数的嵌套子集同时达到各偶数阶的最小赋值，随深度恢复全部有限因子和可除余秩。[完整证明](results/R1934-the-full-primary-profile-on-one-block-and-the-exact-point-determinant-at-every-pair.md)。
-
 ### R1935：An ordinary-only trace on an open Galois subgroup and the multiplicity trace class
 
 旧全级只需提高到 24N 即可在每个 determinant 选普通点扭，去掉反射限制。若原 Selmer 维至少三，在 G_{Q(E[p],μ_{24N})} 上每个群元素的整个 E[p] 值变形迹均为零，单个 Weil 分量也成立。推出每个孤立半单同型块上的重数加权 Galois 类必须为内导子，对其余块无半单假设。[完整证明](results/R1935-an-ordinary-only-trace-on-an-open-galois-subgroup-and-the-multiplicity-trace-class.md)。
@@ -34,3 +30,7 @@
 ### R1937：An explicit triple-curve cycle for the angular deformation and its cuspidal trace
 
 在有限扩张上把角变形写成模 p 真三重积曲线的 Chow 对应，不除 q 标架覆盖的 p 部。通过正则模上的坐标导子给出 B_U，及矩阵系数确定的全部图 (z,zg,Y_U(z))。其 h¹⊗h¹⊗h¹ 分量自动同调零，给出实际自扩张的 mod p étale Abel–Jacobi 类；Y 清尖点保证原迹只读中间上同调。尚未证该特定 AJ 类或重数迹非零。[完整证明](results/R1937-an-explicit-triple-curve-cycle-for-the-angular-deformation-and-its-cuspidal-trace.md)。
+
+### R1938：A nonzero boundary period and explicit gcd minors of the entire original marked column
+
+原90标记与一个固定11挠参考的平凡辅助对角、下幺幂余循环周期都等于显式非零 Hecke 边界值的倍数。CM 商标记给出完整相关列的 gcd 主矩阵，任一定阶子式在所有充分大分裂辅助素数非零，普通研究位在每一旧射线上平均亏秩至多 k/(q−1)；投影到 q 主部仍须控制陪集和。[完整证明](results/R1938-a-nonzero-boundary-period-and-explicit-gcd-minors-of-the-entire-original-marked-column.md)。
