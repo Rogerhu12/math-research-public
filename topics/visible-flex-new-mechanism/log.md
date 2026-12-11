@@ -462,3 +462,5 @@
 - 2026-12-11 15:29:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保角尺度的自由内标界](results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) 仅要求上盘边界对应保对径，上盘内部任重标。共同误ε迫两标准log尺度差在同一相位下的均方根≤显式O(ε)；适用于真实Zernike矩与高斯双矩。 兼容极喷工作流接九腰实物的全时物步与双势复价。
 
 - 2026-12-11 15:49:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非保角实图的二喷余项](results/R940-a-two-jet-correction-to-the-signed-gaussian-measure-for-actual-nonconformal-registrations.md) 正交框架联络减Jdu在镜圈切向为零，修正两项高斯矩和双对数势得到实际尺度，势余≤4‖E‖∞；实际剪切由共轭残差精确给出。[冻结整盘真实谱](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#one-frozen-scalar-field-with-two-jet-seam-and-pole-conditions) 同一349系数g三网峰.06041/.05990/.05892，17钟位相消去估误底.00001659。实腰、内场和双共轭完整微分后，接两侧对数谱。 兼容极喷工作流接归一盘实物两谱与共同张量形导。
+
+- [第二件595实段闭球全管≥.82483>D₀/10且同物双签>2.47652/3.31783、去标差>.14930，面积与总均曲率恒定](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-second-continuously-thick-movie-closes-all-595-explicit-physical-segments-and-both-endpoint-signs)
