@@ -276,3 +276,5 @@
 - [R1729](results/R1729-width-of-the-three-upper-platforms-and-a-smaller-return-for-joining-them.md) excludes equal upper platforms of radius at least .118 on the planar return branch of R1725 by a two-phase intrinsic distance test. It also realizes smaller platforms with tangential approaches beyond the range of that obstruction.
 
 - [R1733](results/R1733-an-exact-isometric-bridge-between-two-moving-platforms-and-its-two-possible-sides.md) joins two moving platforms on open patches by one exact flat strip over the full clock, with a true curved polar interior. The upward choice violates the inner-ball diameter test and the downward choice meets a forbidden core ball.
+
+- [R1742](results/R1742-a-sliding-space-geodesic-and-the-reversed-time-returns.md) Six explicit spatial annuli invert the full ruling map, with signed product .30, initial diameter <2.62, displacement >.546 and changing images. Reversing auxiliary time joins two free pole returns. Strip errors <9e-14, whole longitudinal ≥.1067. The first three curvature peaks lie inside the transition.
