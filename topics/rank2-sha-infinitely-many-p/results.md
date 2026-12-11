@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2117（The two ordinary weight-one lattices whose twisted special fibers contain the usual Selmer groups of the original two curves）**。在固定反圆角色中对两原 CM 字符之商开平方，得到一个固定权二、权一 Rankin 表示，其两项恰是原椭圆曲线。在全裂研究素处，Betina–Dimitrov 两非半单特化格扭转后分别含原 usual Selmer 群；直接计算非 de Rham 局部有限条件，得通往另一原 strict 群的精确杯积序列与两定向维数差至多一。[完整证明](results/R2117-the-two-ordinary-weight-one-lattices-whose-twisted-special-fibers-contain-the-usual-selmer-groups-of-the-original-two-curves.md)。
+
 - **R2116（The exact two-column Hecke series and many unit pieces of each ordinary carry）**。两列计数给出每个比值类 $U^{k-1}(U+1)K_{k,j}=12(W_k(j)F-W_{k-1}(j)VF)$ 的全系数恒等式。同一整行在任何非零 $b\bmod\pi$ 类的真实首进位上，按比值模 $\pi^2$ 细分后至少 $\gg p^2$ 项非零，逆向配对和精确对应原一导的单位倍。另以单素壳的全局 $Q_p$ 对数和有限插值导数求首位。仍须排除全部配对相消。[完整证明](results/R2116-the-exact-two-column-hecke-series-and-many-unit-pieces-of-each-ordinary-carry.md)。
 
 - **R2115（The fixed modular K3 surface, its degree-eight correspondence, and the original angular Brauer lattice）**。原 E225 与其逆扭曲的反 CM 同余格等于固定乘积 Kummer 曲面的完整超越 Brauer 格。原 Frey–Kani 图的椭圆因子是固定有标记模 K3 的真实纤维，并有次数八的有理映射和降到 K 的代数对应；任一好惯辅助位的新增 Picard 图在所有外 p 和全深度整覆盖原角。[完整证明](results/R2115-the-fixed-modular-k3-surface-its-degree-eight-correspondence-and-the-original-angular-brauer-lattice.md)。
