@@ -23,7 +23,7 @@ def vf(n,J,a,l,t):
     V=d[:,None]*u
     D=dd[:,None,None]*u[:,:,None]*z[:,None,:]-d[:,None,None]*(x[:,None,None]*J+n[:,:,None]*z[:,None,:])
     if t:
-        D=np.stack([np.cross(J[:,:,i],V)+np.cross(n,D[:,:,i]) for i in range(J.shape[2])],axis=2);V=np.cross(n,V)
+        D=np.stack([np.cross(J[:,:,i],V)+np.cross(n,D[:,:,i]) for i in range(J.shape[2])],axis=2);V=-np.cross(n,V);D=-D
     return V,D
 
 def map_one(n,J,a,l,t,coef):
