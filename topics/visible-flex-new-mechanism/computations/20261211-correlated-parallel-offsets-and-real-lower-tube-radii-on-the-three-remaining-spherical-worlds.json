@@ -1,0 +1,27 @@
+{
+  "seven_step": {
+    "previous_angular_refinement": true,
+    "old_remaining": 41748400,
+    "pieces": 8,
+    "time_depth": 1,
+    "levels": 3,
+    "batch": 16000
+  },
+  "five_sections": {
+    "previous_angular_refinement": false,
+    "old_remaining": 1694233,
+    "pieces": 8,
+    "time_depth": 1,
+    "levels": 3,
+    "batch": 16000,
+    "endpoint_transfer_already_enclosed": true
+  },
+  "ten_quartic": {
+    "previous_angular_refinement": false,
+    "old_remaining": 451557,
+    "pieces": 8,
+    "time_depth": 1,
+    "levels": 3,
+    "batch": 16000
+  }
+}
