@@ -191,6 +191,9 @@ def run(actual,grid,cylinder,r,output,archive,times,contact,basis,interpolate):
     import os
     rank_files=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('joint-lifted-position-and-normal-physical-fifth-sphere-fields.npz'))
     if len(rank_files)>1:raise ValueError('more than one preceding whole rank fit')
+    config=Path(os.environ['GITHUB_WORKSPACE'])/'topics/visible-flex-new-mechanism/computations/2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json'
+    if config.is_file() and json.loads(config.read_text()).get('joint_initial_hull_from_actual_bishop_path'):
+        return advance_hull(actual,grid,cylinder,r,output,archive,times,contact,basis,interpolate)
     if rank_files:return advance_hull(actual,grid,cylinder,r,output,rank_files[0],times,contact,basis,interpolate)
     old=np.load(archive);pr=json.loads((archive.parent/'physical-bishop-latitudes-and-simultaneously-fitted-full-covariant-jets.json').read_text())
     root=Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary'
@@ -289,10 +292,20 @@ def advance_hull(initial_world,grid,cylinder,r,out,archive,times,contact,basis,i
     from scipy.sparse import csc_matrix
     out=Path(out);saved=np.load(archive)
     if not np.array_equal(saved['times'],times) or not np.array_equal(saved['knots'],basis.knots):raise ValueError('rank field uses a different domain')
-    source=json.loads((archive.parent/'joint-position-normal-and-material-frame-gram-embedding-of-the-fifth-sphere.json').read_text())
     def merit(v):return v[0]+1.6*max(v[1]-1.,0.)+1.4*max(v[2]-1.,0.)+3*max(v[3],0.)
+    if 'adopted_parent_knot_gains' in saved.files:
+        import os
+        source=json.loads((archive.parent/'physical-bishop-latitudes-and-simultaneously-fitted-full-covariant-jets.json').read_text())
+        parent_files=list((Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('five-band-physical-latitude-corrections-with-signed-foot-constraints.npz'))
+        if len(parent_files)!=1:raise ValueError('expected one actual five-band input')
+        preceding=np.load(parent_files[0])
+        if not np.array_equal(preceding['times'],times) or not np.array_equal(preceding['knots'],basis.knots):raise ValueError('actual knot-gain parents differ')
+        parent_co=preceding['coefficients']*saved['adopted_parent_knot_gains'][:,None,None]
+    else:
+        source=json.loads((archive.parent/'joint-position-normal-and-material-frame-gram-embedding-of-the-fifth-sphere.json').read_text())
+        parent_co=saved['base']
     best=min(source['fresh'],key=lambda a:merit(a['peak']));mode,gain=best['model']
-    co=saved['base']+gain*saved['coefficients'][mode]
+    co=parent_co+gain*saved['coefficients'][mode]
     def base(t,q):
         z=initial_world(float(t),q)
         if t:z=z+np.stack([f@interpolate(times,co,float(t)) for f in basis.matrix(q)],axis=1)
