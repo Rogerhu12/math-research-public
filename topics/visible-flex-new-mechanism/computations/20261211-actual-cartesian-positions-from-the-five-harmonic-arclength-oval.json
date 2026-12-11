@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.29892,
+  "R": 0.29897,
   "knots": [
     0,
     0.008,
@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Retain the lower-price center of the two-piece quintic calculation, not the last higher-price center. Refit the movable disks of that very polynomial after locating the interstitial curvature excess. Check the common tensor, contact and signed amplitudes without changing the center.",
+  "continuation": "Freeze the comparator from the actual polynomial motion, then raise the temporal degree in one symmetric polynomial with the very same reference. The center position and all its coefficients are copied exactly. Audit physical positions on disjoint spatial nodes and a Lobatto time cover.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -220,13 +220,13 @@
   ],
   "sources": [
     {
-      "id": 16579716979,
-      "input": "annulus/half-0.npz",
-      "sha": "166f90982fa02ca6bc15c14410609c68355d5378d988ea83dade69ca1475f079",
-      "zip": "b7b3692f07ad6bfc681ba9865d5be80a0dcba8b21fd8850ae27ae4527dc70aa9"
+      "id": 16579692784,
+      "input": "annulus/half-1.npz",
+      "sha": "3f18383291fb7e2d2080ded82c12b8ac9453a8a4f9415472018aa736a7141f06",
+      "zip": "6f5c03a8fbb44e442ceb0aea3cd1b4bc4fc348eb128af739c589898d017f9967"
     }
   ],
-  "gap": 0.89862,
+  "gap": 0.8985,
   "turn_weight": 13,
   "gap_weight": 2500,
   "source_knots": [
@@ -284,7 +284,7 @@
       "clocks": 3
     },
     {
-      "angles": 179,
+      "angles": 115,
       "shift": 0.246,
       "off": [
         0.05736363636363637,
@@ -299,7 +299,7 @@
         0.8755454545454545,
         0.9664545454545455
       ],
-      "clocks": 221
+      "clocks": 145
     }
   ],
   "tolerance": 2e-8,
@@ -312,9 +312,9 @@
   ],
   "frozen": [
     {
-      "half": 5,
-      "multiple": 6,
-      "angles": 62,
+      "half": 6,
+      "multiple": 4,
+      "angles": 27,
       "shift": 0.52,
       "angles0": [
         0.064,
@@ -339,13 +339,7 @@
         1.30004,
         1.117034,
         0.0952543,
-        0.1321548,
-        0.2811107,
-        0.2773,
-        0.2914,
-        1.122167,
-        1.542695,
-        0.61506
+        0.1321548
       ],
       "off": [
         0.018,
@@ -387,34 +381,26 @@
         0.380314,
         0.38104,
         0.00529,
-        0.0827033,
-        0.036952,
-        0.03539,
-        0.038626,
-        0.30518,
-        0.30707,
-        0.27796,
-        0.99972,
-        0.9983
+        0.0827033
       ],
       "reg": 0.00031,
       "prices": [
         [
-          571,
+          431,
           3,
-          0.00053,
-          0.176,
-          0.957
+          0.00062,
+          0.217,
+          0.96
         ],
         [
-          592,
+          480,
           4,
-          0.00072,
-          0.218,
+          0.00074,
+          0.249,
           0.965
         ]
       ],
-      "regularization": 0.000053,
+      "regularization": 0.000071,
       "metric_grid": 42,
       "start_focus": 0.913,
       "focus_scale": 0.077,
@@ -422,9 +408,9 @@
       "gap_scale": 12
     },
     {
-      "half": 5,
-      "multiple": 8,
-      "angles": 77,
+      "half": 9,
+      "multiple": 4,
+      "angles": 32,
       "shift": 0.829,
       "angles0": [
         0.064,
@@ -449,13 +435,7 @@
         1.30004,
         1.117034,
         0.0952543,
-        0.1321548,
-        0.2811107,
-        0.2773,
-        0.2914,
-        1.122167,
-        1.542695,
-        0.61506
+        0.1321548
       ],
       "off": [
         0.025,
@@ -499,34 +479,26 @@
         0.380314,
         0.38104,
         0.00529,
-        0.0827033,
-        0.036952,
-        0.03539,
-        0.038626,
-        0.30518,
-        0.30707,
-        0.27796,
-        0.99972,
-        0.9983
+        0.0827033
       ],
       "reg": 0.0011,
       "prices": [
         [
-          560,
+          510,
           4,
-          0.00068,
-          0.223,
+          0.00065,
+          0.264,
           0.963
         ],
         [
-          531,
+          613,
           5,
-          0.00078,
-          0.252,
-          0.965
+          0.00074,
+          0.276,
+          0.97
         ]
       ],
-      "regularization": 0.000016,
+      "regularization": 0.000023,
       "metric_grid": 46,
       "start_focus": 0.913,
       "focus_scale": 0.077,
@@ -534,7 +506,7 @@
       "gap_scale": 12
     }
   ],
-  "radial_bound": 1.49277,
+  "radial_bound": 1.49293,
   "source_space": {
     "knots": [
       0,
@@ -627,5 +599,6 @@
       "cover": 5,
       "samples": 7
     }
-  ]
+  ],
+  "dense": 36
 }
