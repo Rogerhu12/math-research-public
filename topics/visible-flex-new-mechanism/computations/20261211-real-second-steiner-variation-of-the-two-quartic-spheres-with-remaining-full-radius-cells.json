@@ -1,0 +1,22 @@
+{
+  "ten_quartic": {
+    "previous_correlated": true,
+    "pieces": 32,
+    "time_depth": 1,
+    "levels": 3,
+    "batch": 16000,
+    "real_moment_grid": 48,
+    "endpoint_transfer_already_enclosed": true,
+    "old_remaining": 5942745
+  },
+  "eight_step": {
+    "previous_correlated": true,
+    "pieces": 32,
+    "time_depth": 1,
+    "levels": 3,
+    "batch": 16000,
+    "real_moment_grid": 48,
+    "endpoint_transfer_already_enclosed": true,
+    "old_remaining": 8223252
+  }
+}
