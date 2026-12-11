@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d626a31691db5902feeeb0b4ecc1da41aef87c72
+Latest README comparison: ecf711297f607910a10f3e150ae0b156a728c3fa
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -63,3 +63,5 @@ Latest README comparison: d626a31691db5902feeeb0b4ecc1da41aef87c72
 [R1924](results/R1924-a-thick-closed-motion-containing-both-complete-polar-disks-and-the-original-metric-waist.md) closes both actual polar disks and the original metric waist with whole reach at least .331, initial diameter below 3.294 and marked displacement at least .664.
 
 [R2073](results/R2073-a-finite-length-ratio-test-from-signed-mean-curvature-on-nearly-spherical-disks.md) Weighted disk area second differences and the first harmonic of the normal give a signed curvature test. It excludes the original high corner at length ratio 1.0000012, allowing .005 errors in terminal arm positions and normals.
+
+[R2047](results/R2047-gaussian-curvature-of-the-actual-initial-disk-on-the-higher-order-resonant-sphere.md) Two independent spatial grids find negative initial polar curvature and upward graph normals on the fixed higher-order sphere. Both elliptic height checks end at their initial guard.

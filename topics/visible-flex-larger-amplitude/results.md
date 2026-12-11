@@ -441,3 +441,5 @@
 - [R1924](results/R1924-a-thick-closed-motion-containing-both-complete-polar-disks-and-the-original-metric-waist.md) closes both actual polar disks and the original metric waist with whole reach at least .331, initial diameter below 3.294 and marked displacement at least .664.
 
 - [R2073](results/R2073-a-finite-length-ratio-test-from-signed-mean-curvature-on-nearly-spherical-disks.md) Weighted disk area second differences and the first harmonic of the normal give a signed curvature test. It excludes the original high corner at length ratio 1.0000012, allowing .005 errors in terminal arm positions and normals.
+
+- [R2047](results/R2047-gaussian-curvature-of-the-actual-initial-disk-on-the-higher-order-resonant-sphere.md) Two independent spatial grids find negative initial polar curvature and upward graph normals on the fixed higher-order sphere. Both elliptic height checks end at their initial guard.
