@@ -1,0 +1,78 @@
+name: Move two opposite Hu caps through the central slab
+on:
+  push:
+    paths:
+      - '.github/workflows/exact-hu-price-the-centrally-opposite-caps-crossing-the-central-slab.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  physical_phases:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 200
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: c440f1609ee5a5e26d1c23373d0ed45fb5c4f075
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_move_both_opposite_hu_caps_across_the_slab_and_test_a_common_rigid_motion_on_the_actual_material_marks.py
+            /topics/visible-flex-new-mechanism/scripts/r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py
+            /topics/visible-flex-new-mechanism/scripts/r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py
+            /topics/visible-flex-new-mechanism/scripts/r940_open_the_actual_tilt_and_center_of_the_attained_nested_hu_plates_with_a_certified_whole_cap_diameter_budget.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_entire_outward_hu_caps_and_their_registered_phase_motion_by_radial_and_angular_cells.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_attained_arclength_hu_world_in_a_nested_radial_and_angular_space_with_physical_curvature_and_signed_mark_loads.py
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_actual_two_lobe_hu_world_after_exact_circumference_registration_of_every_material_circle.py
+            /topics/visible-flex-new-mechanism/scripts/r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py
+            /topics/visible-flex-new-mechanism/scripts/r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py
+            /topics/visible-flex-new-mechanism/scripts/r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Restore the two actual physical archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p data/parent data/physical data/radial results
+          gh api repos/${{ github.repository }}/actions/artifacts/16524078017/zip > states.zip
+          gh api repos/${{ github.repository }}/actions/artifacts/16505992803/zip > radial.zip
+          echo '8b80f1138ef737d91a3ac915fe6d0dee2468ea5b307e041d6fae04fc4de1f60f  states.zip' | sha256sum -c -
+          echo '05532c5bcd5525a120a2d8a2706f442ea36fc6d664f0569af299a9716af9f924  radial.zip' | sha256sum -c -
+          gh api repos/${{ github.repository }}/actions/artifacts/16533159359/zip > physical.zip
+          echo 'ef337a23501403a64f8e8f3779d5175a0253bfb08b3b6eb86c86854ae64c5ed3  physical.zip' | sha256sum -c -
+          gh api repos/${{ github.repository }}/actions/artifacts/16540083615/zip > layers.zip
+          echo '0404461e5e8f1b373bc3145b6e617a02190bd8c417e4be0f4168064d57378526  layers.zip' | sha256sum -c -
+          gh api repos/${{ github.repository }}/actions/artifacts/16539257359/zip > net.zip
+          echo 'ba19cf4b0777a4ddc741632971bf0319fe29931f86041bff26dabe6b13f3b5b0  net.zip' | sha256sum -c -
+          mkdir -p data/saved data/net
+          python -m zipfile -e net.zip data/net
+          python -m zipfile -e layers.zip data/saved
+          python -m zipfile -e physical.zip data/physical
+          python -m zipfile -e states.zip data/parent
+          python -m zipfile -e radial.zip data/radial
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 clarabel==0.11.1
+      - name: Change both signed material witnesses with the actual moving plate
+        run: |
+          cd topics/visible-flex-new-mechanism/scripts
+          python r940_move_both_opposite_hu_caps_across_the_slab_and_test_a_common_rigid_motion_on_the_actual_material_marks.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: centrally-opposite-hu-physical-caps-and-crossings-${{ github.run_id }}
+          path: results
+          if-no-files-found: error
+          retention-days: 30
