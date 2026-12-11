@@ -37,7 +37,7 @@ jobs:
           run-id: 48822680241
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Solve independent variational stress fields on the fixed closed R2118 motion
+      - name: Refine both sides of the actual polar seam with the R2118 metric fixed
         shell: bash
         run: |
           set -euo pipefail
@@ -260,204 +260,80 @@ jobs:
                       np.savez_compressed("angular_panels.npz",**saved)
           if __name__=="__main__":main()
           ANGULAR_SOURCE
-          cat > dual_probe.py <<'DUAL_SOURCE'
-          """Closed pseudovector potentials, no prescribed time derivative."""
+          cat > seam_sweep.py <<'SEAM_SWEEP'
+          """Fixed input, end-biased Cartesian splines and simultaneous seam samples."""
           import angular_panels as ap
           from angular_panels import *
-          # Reverse all three physical mirror parities. The polar jets now have
-          # two horizontal first derivatives and the mixed vertical second derivative.
-          def radial(nx,ny,h,x,y):
-              bx=knots(nx,X[-1]);by=knots(ny,Y[-1])
-              I=np.eye(nx+ny+10);Ax=I[:nx+5];Ay=I[nx+5:]
-              L=jet(bx,0.)[[0,2] if h!=2 else [1]]
-              l=len(L)
-              # Eliminate the independent derivatives at all three physical circles.
-              mid=1 if h==2 else 0
-              if h!=2:
-                  Ax[0]=0
-                  Ax[2]=-L[1,1]*Ax[1]/L[1,2]
-              else:Ax[1]=Ax[0]
-              J=jet(bx,X[-1])
-              D=np.array([[1.,0,0],[0,rx,0],[0,rxx,rx**2]])
-              Ax[-3:]=np.linalg.solve(J[:,-3:],D@jet(by,Y[-1])@Ay)
-              # Independent low harmonics supply the Cartesian two-jet at the pole.
-              S=np.linalg.inv(jet(by,0.)[:,:3]);Ay[:3]=0
-              Z=np.vstack([Ax,Ay])
-              cols=np.flatnonzero(np.max(abs(Z),axis=0)>0)
-              Z=Z[:,cols]
-              pol=[(1,1)] if h<2 else [(2,2)]
-              R=np.zeros((len(Z),len(pol)))
-              for j,(a,m) in enumerate(pol):R[nx+5:nx+8,j]=S[:,a]*Y[-1]**(-a)
-              assert np.max(abs(L@Z[:nx+5]))<1e-8
-              assert np.max(abs(J@Z[:nx+5]-D@jet(by,Y[-1])@Z[nx+5:]))<1e-8
-              ret=[]
-              for d in range(2):
-                  M=sp.block_diag([bx(x,d),by(y,d)],format='csr')
-                  ret.append((M@Z,M@R))
-              return ret,pol
-          def angular(n,q,h):
-              delta=np.pi/(2*n)
-              B=BSpline(np.arange(-5,n+6)*delta,np.eye(n+5),5)
-              left=-1 if h!=1 else 1;right=-1 if h!=0 else 1
-              P=np.zeros((n+5,n+1))
-              for i in range(n+5):
-                  j=i-2
-                  if j<0:P[i,-j]=left
-                  elif j>n:P[i,2*n-j]=right
-                  else:P[i,j]=1
-              P=P[:,int(left==-1):n+1-int(right==-1)]
-              return [B(q,d)@P for d in (0,1)]
-          def design(nx,ny,nq,h,x,y,q):
-              R,pol=radial(nx,ny,h,x,y);A=angular(nq,q,h)
-              ans=[]
-              for d in range(3):
-                  dr=int(d==1);dq=int(d==2)
-                  a,p=R[dr];b=A[dq];e=harmonic(q,np.array([m for j,m in pol]),int(h!=1),dq)
-                  if dq:
-                      a=a.copy();p=p.copy()
-                      if y[0]==0:
-                          a[len(x)]=R[1][0][len(x)]
-                          p[len(x)]=R[1][1][len(x)]
-                      sc=np.where(y==0,1.,y)[:,None]
-                      a[len(x):]/=sc;p[len(x):]/=sc
-                  M=sp.kron(sp.csr_matrix(a),sp.csr_matrix(b),format='csr')
-                  pols=(p[:,None]*e[None]).reshape(M.shape[0],len(pol))
-                  ans.append(sp.hstack([M,sp.csr_matrix(pols)],format='csr'))
-              return ans
-          
-          def nodes(n,r,k):
-              a,w=np.polynomial.legendre.leggauss(k)
-              return (np.arange(n)[:,None]+.5*(a+1.)).ravel()*(r/n),np.tile(w,n)*(.5*r/n)
-          def tr(A):
-              return A.transpose(0,2,1)
-          def sobolev(A,S,b,reg):
-              H=((1.-reg)*A+reg*S).tocsc()
-              d=np.maximum(H.diagonal(),np.mean(H.diagonal())*1e-10)**-.5
-              D=sp.diags(d);P=D@H@D
-              f=splu(P.tocsc(),permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=.0005)
-              z=d*f.solve(d*b)
-              return z/np.sqrt(z@(S@z))
-          class Grid:
-              def __init__(self,shape,k):
-                  a,b,c=shape
-                  x,u=nodes(a,X[-1],k);y,v=nodes(b,Y[-1],k);q,w=nodes(c,np.pi/2,k)
-                  self.coords=x,y,q
-                  self.area=8*np.outer(np.r_[u,y*v],w).ravel()
-                  self.sign=np.repeat(np.r_[-np.ones(len(x)),np.ones(len(y))],len(q))
-                  self.G=[]
-                  for h in range(3):
-                      p,d,e=design(a,b,c,h,x,y,q)
-                      self.G.append((d,e))
-                  offsets=np.cumsum([0]+[d.shape[1] for d,e in self.G])
-                  self.slices=[slice(l,r) for l,r in zip(offsets[:-1],offsets[1:])]
-                  f=frame(0.,x,y,q)
-                  self.A=f@tr(f)
-                  self.L=np.linalg.cholesky(self.A)
-                  self.L[:,:,0]*=self.sign[:,None]
-                  self.a0=self.area*np.sqrt(np.linalg.det(self.A))
-              def transform(self,t):
-                  f=frame(t,*self.coords)
-                  a=f@tr(f);W=np.linalg.inv(np.linalg.cholesky(a))
-                  W[:,0]*=self.sign[:,None];E=W@f
-                  w=self.area*np.sqrt(np.linalg.det(a))
-                  self.E=E
-                  self.N=np.cross(E[:,0],E[:,1])
-                  self.w=w
-                  self.B=W@(self.A-a)@tr(W)
-                  self.C=W@self.L
-                  self.D=[]
-                  for d,e in self.G:
-                      self.D.append((scale(d,W[:,1,0])+scale(e,W[:,1,1]),-scale(d,W[:,0,0])))
-              def fit(self):
-                  q=np.sqrt(self.w)
-                  E=self.E
-                  W=(self.B@E)*self.w[:,None,None]
-                  b=[];s=[]
-                  for h,(D,T) in enumerate(self.D):
-                      b.append(D.T@W[:,0,h]+T.T@W[:,1,h])
-                      s.append(D.T@scale(D,self.w)+T.T@scale(T,self.w))
-                  A=0
-                  for u in range(0,len(q),2500):
-                      I=slice(u,u+2500)
-                      mats=[]
-                      for h,(D,T) in enumerate(self.D):
-                          r=q[I]*self.N[I,h]
-                          c=q[I]/np.sqrt(2.)
-                          m=sp.vstack([scale(D[I],r),scale(T[I],r),
-                               scale(D[I],E[I,1,h]*c)-scale(T[I],E[I,0,h]*c)],format="csr")
-                          mats.append(m)
-                      L=sp.hstack(mats,format='csr')
-                      A=A+L.T@L
-                  S=sp.block_diag(s,format="csr")
-                  return A,S,np.concatenate(b)
-              def evaluate(self,z):
-                  G=np.stack([np.column_stack([D@z[sl],T@z[sl]]) for (D,T),sl in zip(self.D,self.slices)],axis=2)
-                  T=G@tr(self.E);T=.5*(T+tr(T))
-                  R=G-T@self.E
-                  S=tr(self.C)@T@self.C*(self.w/self.a0)[:,None,None]
-                  S=np.column_stack([S[:,0,0],np.sqrt(2.)*S[:,0,1],S[:,1,1]])
-                  w=self.w
-                  norm=w@np.linalg.norm(T,ord=2,axis=(1,2))
-                  r=w@np.linalg.norm(R,axis=(1,2))
-                  r2=np.sqrt(w@np.sum(R*R,axis=(1,2)))
-                  b=w@np.sum(T*self.B,axis=(1,2))
-                  cal=w@np.sum(G*self.E,axis=(1,2))
-                  lower=abs(b)/(np.sqrt(r*r+norm*abs(b))+r)
-                  return S,dict(b=float(b),n=float(norm),r=float(r),r2=float(r2),cal=float(cal),lower=float(lower))
-          
-          def matching(samples,b,area):
-              M=np.array(samples)
-              A=(M*np.sqrt(area)[None,:,None]).reshape(len(M),-1)
-              gram=A@A.T
-              out=[];coeff=[]
-              for cutoff in (1.e-5,1.e-9):
-                  H=-np.linalg.pinv(gram,rcond=cutoff,hermitian=True)@b
-                  b0=b+gram@H
-                  corr=np.einsum('j,jki->ki',H,M)
-                  out.append(dict(cutoff=cutoff,max_b=float(np.max(abs(b0))),max_jet=float(np.linalg.norm(corr,axis=1).max()),
-                      rms=float(np.sqrt((H@gram@H)/area.sum()))))
-                  coeff.append(H)
-              return out,np.array(coeff)
-          def study(shape,tag,saved):
-              print('START',shape,flush=True)
-              train=Grid(shape,3);test=Grid(shape,5)
-              times=[.25,.5,.75,1.]
-              hist=[];zlist=[];rows=[];bb=[]
-              for t in times:
-                  train.transform(t);test.transform(t)
-                  A,S,b=train.fit()
-                  for reg in (1.e-6,1.e-10,1.e-14):
-                      z=sobolev(A,S,b,reg)
-                      p=train.evaluate(z)[1]
-                      s,q=test.evaluate(z)
-                      hist.append(dict(time=t,reg=reg,train=p,valid=q))
-                      zlist.append(z)
-                      rows.append(s);bb.append(q['b'])
-                      print('DUAL',tag,t,reg,p,q,flush=True)
-              out,h=matching(rows,np.array(bb),test.a0)
-              saved['coeff_'+tag]=np.array(zlist)
-              saved['adjust_'+tag]=h
-              print('COMMON',tag,out,flush=True)
-              return dict(shape=shape,history=hist,common=out)
+          import gc
+          def space(u):
+              return u-.55*np.sin(2*np.pi*u)/(2*np.pi)
+          def knots(n,R,d=5):
+              z=space(np.linspace(0.,1.,n+1))*R
+              return BSpline(np.r_[np.zeros(d),z,np.full(d,R)],np.eye(n+d),d)
+          def points(n,r,k,off):
+              v=np.r_[0.,(np.arange(n*k)+off)/(n*k),1.]
+              return v*r if r==np.pi/2 else space(v)*r
+          ap.knots=knots;ap.points=points
+          def cost(R,p):
+              a=1.e6*np.linalg.norm(R,axis=0)
+              return float(np.mean(a**p)**(1./p))
+          def project(A,t):
+              F=A.original(t);n=A.n;z=np.zeros(n);hist=[]
+              for it,(p,reg) in enumerate([(2,1.e-9),(2,1.e-10),(4,1.e-10),(6,3.e-11),(8,1.e-11),(12,1.e-11)]):
+                  G=F+A.transform(z)
+                  R,e=result(G)
+                  mag=np.linalg.norm(R,axis=0)
+                  w=np.maximum(.02,(mag/mag.max())**(.5*p-1))
+                  H,g=A.normal(G,w)
+                  d=np.maximum(H.diagonal(),np.mean(H.diagonal())*1.e-8)**-.5
+                  P=sp.diags(d)
+                  H=(P@H@P+reg*sp.eye(n)).tocsc()
+                  fac=splu(H,permc_spec='MMD_AT_PLUS_A',diag_pivot_thresh=.0005)
+                  dz=-d*fac.solve(g*d);dF=A.transform(dz)
+                  # A second solve with the same factor addresses the quadratic term.
+                  q=dF@dF.transpose(0,2,1)
+                  W=w*w
+                  Y=2*(q@G)*W[:,None,None]
+                  gg=np.concatenate([u.T@Y[:,0,h]+v.T@Y[:,1,h] for h,(u,v) in enumerate(zip(A.dr,A.dq))])
+                  dd=-d*fac.solve(gg*d);d2=A.transform(dd)
+                  choices=[(cost(R,p),0.,0.,float(e.max()*1e6))]
+                  for a in [1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625]:
+                      for beta in (0.,1.):
+                          r,err=result(G+a*dF+beta*a*a*d2)
+                          choices.append((cost(r,p),a,beta,float(err.max()*1e6)))
+                  best,a,beta,peak=min(choices)
+                  rec=dict(it=it,p=p,reg=reg,cost0=choices[0][0],before=choices[0][-1],cost=best,step=a,beta=beta,
+                           peak=peak,du=float(np.linalg.norm(dF,axis=(1,2)).max()),dv=float(np.linalg.norm(d2,axis=(1,2)).max()))
+                  hist.append(rec);print('SWEEP',t,n,rec,flush=True);z+=a*dz+beta*a*a*dd
+                  del fac,H
+              return z,hist
           def main():
               rows=[];saved={}
-              for a,shape in enumerate([(22,14,11),(38,24,17)]):
-                  row=study(shape,str(a),saved)
-                  rows.append(row)
-                  Path('stress_dual.json').write_text(json.dumps(rows,allow_nan=False))
-                  np.savez_compressed('stress_coeff.npz',**saved)
+              for j,shape in enumerate([(36,23,18),(60,38,27),(84,54,37)]):
+                  fit=Atlas(shape,3,.5)
+                  control=Atlas(shape,5,.217)
+                  for k,t in enumerate((1.,.40625)):
+                      z,h=project(fit,t)
+                      valid=control.report(t,z);base=fit.report(t,z)
+                      print('CHECKED',j,t,valid,flush=True)
+                      rows.append(dict(shape=shape,t=t,n=len(z),history=h,train=base,test=valid))
+                      saved['trial_%d_%d'%(j,k)]=z
+                      np.savez_compressed('sweep.npz',**saved)
+                      Path('sweep.json').write_text(json.dumps(rows,allow_nan=False))
+                  del fit,control
+                  gc.collect()
           if __name__=='__main__':main()
-          DUAL_SOURCE
+          SEAM_SWEEP
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
           export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-          python -u dual_probe.py
-          sha256sum angular_panels.py dual_probe.py stress_dual.json stress_coeff.npz
+          python -u seam_sweep.py
+          sha256sum angular_panels.py seam_sweep.py sweep.json sweep.npz
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-meridians-153
+          name: spatial-meridians-154
           path: |
             ${{ runner.temp }}/angular_panels.py
-            ${{ runner.temp }}/dual_probe.py
-            ${{ runner.temp }}/stress_dual.json
-            ${{ runner.temp }}/stress_coeff.npz
+            ${{ runner.temp }}/seam_sweep.py
+            ${{ runner.temp }}/sweep.json
+            ${{ runner.temp }}/sweep.npz
