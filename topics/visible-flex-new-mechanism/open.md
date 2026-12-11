@@ -45,6 +45,8 @@
 
 ## D cap　Bour闭环的全局共同度量
 
+[两个连续受理的物理与材图步](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md)在同一698时网、同一冻结张量上把上侧峰 .32938294 降至 .32441923、.32328407，下侧末峰 .32248731。最新物初径≤2.589380717，双签>.30719535/.57569398D₀，像幅>.18844970，有限几何峰 .99629581。整时厚度与同一张量的百万分之一仍欠。[真实相位与旋转的空间凸组合](results/R940-real-spatial-mixtures-of-associated-phases-and-rotations-give-one-physical-torus-with-affine-finite-tensor-and-all-direction-curvature-cones.md)另外允许在实测峰处保中心两主率并改两主伸长，须在该独立闭环上全域验收。
+
 已证一族闭环面在整段时间的双侧法管半径达到初径的十分之一，两种正交刚动类的材料位移均过门，像也实际改变。对这族的已定材料同伦类，两个真实时刻的标记调和度量不同，故仅重标达不到百万分之一。保留这族的几何构造，直接改变世界坐标和材料图。
 
 [同一冻结张量的第九个真实物理场](results/R940-two-further-physical-steps-reduce-the-same-frozen-tensor-peak-before-a-missed-material-time-pair-reverses-the-next-direction.md)取3/64，独网上侧峰 .33064633→.32938294；调和面积模(1,−1)差 .12569177→.12419509，两个七字符谱差也降。结点315与初相的真实能量比>1.10771966，任同伦配准仍要求误差>.05110720。初径<2.592533144，双材幅>.30573416/.57503318D₀，去标幅>.18623062，有限几何峰 .99877382。 另一三步物的纯相似剖面把443时的焦比1.00399213降至.99850038，双材幅>.30347682/.57411367D₀，像差>.17477025。[自由平行距离与尺度](results/R940-freeing-both-parallel-distance-and-scale-lowers-the-fixed-metric-peak-on-five-actual-product-tori-but-exposes-five-focal-violations.md)继续将同一冻结张量峰从 .37717146 降到 .34767979–.35116984，五个新形的有向终端双材幅均过 .3D₀，但独网焦比 1.00974690–1.01185184，均未受理。[第四形增加正世界尺度](results/R940-a-further-positive-world-scale-restores-the-signed-finite-thickness-tests-of-the-fourth-parallel-torus.md)后，982时的两侧误差 .33286966/.34998135，最坏焦比 .99997033，两个法球比 .99418279/.99865830；双材幅>.30153067/.57164633D₀、去标幅>.16943752。另一792时网查得焦比1.00259920、双法球比1.00232902/1.00237161；三组更紧的联合距离/尺度窗均无新解。完整管未过。
