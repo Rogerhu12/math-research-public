@@ -259,3 +259,5 @@
 - [R2265](results/R2265-two-guarded-material-mixes-improve-the-fifth-level-held-metric.md) reaches 1.560152 parts per billion on a common independent material and time audit after two continuous position updates from the fourth-level selector.
 
 - [R2162](results/R2162-two-physical-sections-with-all-rim-couplings.md) With all rim entries, the early held peak decreases through .9034, .3769, .3631, .3435 ppb and the middle peak through .5474, .4324, .3874, .3841 ppb. The middle maximum moves from the waist onto the physical disk.
+
+- [R2052](results/R2052-a-smooth-physical-cap-height-through-the-seven-repaired-cauchy-times.md) joins the seven repaired cap heights in a smooth time family. At all 65 incoming Cauchy clocks the measured signed flux ratio is at most .978210. Independent intermediate times expose a Darboux residual of .0003553.
