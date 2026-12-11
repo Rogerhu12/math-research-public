@@ -441,7 +441,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         if not np.isfinite(error) or error>2.e-5:
             row['unresolved']='actual directional position, velocity, or acceleration disagrees';checkpoint(report);continue
         checkpoint(report)
-        for scale in (1.,.5,.25,.125):
+        for scale in (1.,.5,.25,.125,.0625,.03125,.015625):
             prices=[];cylinder=-np.inf
             z0,b0,_=saved[0];initial_actual=z0+b0@axis_controls(times,scale*C,normals,0.,plane)
             for t,(z,basis,S) in zip(times2,saved):
@@ -505,6 +505,32 @@ def choose_line_axes_and_one_free_material_metric(T,choices,initial_axes,free):
                                 alternation=history,free_initial_sites=int(free.sum()),fixed_initial_sites=int((~free).sum()),
                                 material_inverse_disk_coordinates=u.tolist(),material_inverse_scale=s.tolist(),
                                 inverse_tensors_are_construction_variables=True)
+
+
+def protected_rim_horizontal_gap(x0, xt):
+    """Certify the minimum centered RMS for all pairs of horizontal covectors."""
+    xy=np.column_stack((x0[:,:2],-xt[:,:2]))
+    n=len(xy)
+    floating=xy-xy.mean(axis=0)
+    matrix=floating.T@floating/n
+    scale=max(1.,np.linalg.norm(matrix,2))
+    smallest=max(0.,float(np.linalg.eigvalsh(matrix)[0])-2.e-13*scale)
+    q=Fraction.from_float(smallest)
+    raw=[[Fraction.from_float(float(z)) for z in row] for row in xy]
+    avg=[sum(row[i] for row in raw)/n for i in range(4)]
+    centered=[[u-v for u,v in zip(row,avg)] for row in raw]
+    exact=[[sum(row[i]*row[j] for row in centered)/n-(q if i==j else 0)
+            for j in range(4)] for i in range(4)]
+    for i in range(4):
+        if exact[i][i]<=0:
+            q=Fraction()
+            break
+        for j in range(i+1,4):
+            for k in range(i+1,4):
+                exact[j][k]-=exact[j][i]*exact[i][k]/exact[i][i]
+    return dict(squared_rms_per_sum_of_horizontal_squared_axis_lengths=[q.numerator,q.denominator],
+                initial_xy=x0[:,:2].tolist(),later_xy=xt[:,:2].tolist(),
+                squared_position_tolerance_rule='subtract 2 times the individual coordinate tolerance from the square root')
 
 
 def free_projected_height(initial, final):
@@ -688,10 +714,16 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         axes[0].append(trial[np.argmin(line)]);axes[1].append(trial[np.argmin(plane)])
     # One set of registered material sites in both actual worlds, spanning cap and rim.
     witness_sites=np.unique(np.linspace(0,len(xy)-1,31,dtype=int))
+    rim_v=(np.arange(43)+.273)/43
+    rim0=common(body,0.,np.zeros_like(rim_v),rim_v)[0][:,0]
+    rim_rows={}
     height_rows={}
     for t in times[1:]:
         points=common(body,float(t),*xy[witness_sites].T)[0][:,0]
         height_rows[str(float(t))]=free_projected_height(z0[witness_sites,0],points)
+        rimt=common(body,float(t),np.zeros_like(rim_v),rim_v)[0][:,0]
+        rim_rows[str(float(t))]=protected_rim_horizontal_gap(rim0,rimt)
+    report['free_horizontal_axes_on_the_protected_equal_speed_waist']={'material':rim_v.tolist(),'phases':rim_rows}
     report['minimum_registered_height_over_both_world_axes']={
         'material':xy[witness_sites].tolist(),'phases':height_rows}
     save()
