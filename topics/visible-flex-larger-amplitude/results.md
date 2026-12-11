@@ -291,3 +291,5 @@
 - [R1953](results/R1953-the-upright-and-terminal-counterturn-windows-share-the-entire-area-form-and-integrated-mean-curvature.md) A certified rectangular degree calculation matches the two terminal invariants to a full-height upright cut. Three true time windows now share the whole area form, integrated mean curvature, and exact metrics on sixteen saddle disks and the meridian network, with the full R1929 motion witnesses.
 
 - [R1971](results/R1971-two-full-developments-from-the-inward-raised-folded-shoulder.md) Developed the inward center in both coefficient words, checked both true hard mouths, and measured orientation reversal and full metric failure.
+
+- [R1975](results/R1975-the-translated-convex-dual-envelope-of-the-raised-hard-rims.md) Derived the translated one-sided convex support extension and audited both ordered cross-piece inequalities on two full sampled grids.
