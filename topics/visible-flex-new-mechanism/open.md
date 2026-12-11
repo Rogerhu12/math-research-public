@@ -44,7 +44,7 @@
 
 [实法向54步的整盘复价](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#the-high-frequency-cost-of-the-54-normal-steps) 六时间控让八次尺度矩峰.005018→.001170，但冻结439系数g的全谱.396951、焦1.149679。须直接付完整谱。
 
-[实际联络复算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#exact-trial-boundary-area-reinstated-on-the-same-fields) 试算图腰均值须按两速算，固定3钟八次双路差<2.34e−9；旧间接常数撤，直接谱无误。[全谱实形38步](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#the-entire-relative-spectrum-in-the-physical-newton-equations) 两侧谱及图响应同解，独网.04891647、焦1.167627；下一版包含缝、极和实际焦峰。
+[镜缝、极和实焦峰](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#real-boundary-values-four-further-supports-and-independent-focal-sites) 38步后放四个腰型再52步，腰移.094196仍保材签，细网谱.048441、焦1.089594，未过；转同材实盘。
 
 [双主率方向模型](notes/R940-actual-half-turn-physical-disks-changed-by-the-four-marked-harmonic-measures-and-the-full-registered-spectrum.md#curvature-margin-and-rotation-of-the-principal-directions-on-the-actual-conjugate-input) 同一共轭物再49步，整谱先.028713后.033124，焦1.07408，17时极点邻域超限。
 

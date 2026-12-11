@@ -496,3 +496,5 @@
 - [真起时固定为原第4段1/4，具体两初标再验D₀<8.07614、全时管.808、双号>2.42392657、像差>.16410175](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-specific-quarter-point-of-segment-four-and-two-explicit-initial-marked-directions-suffice)
 
 - 2026-12-11 17:19:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两端共解98步](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#joint-physical-solution-for-the-two-ends-without-any-comparison-truncation) 实端最优共谱.02175443→.000117036，初半径1.485751、焦(.299) .915283、柱余.22352、材签.9067057。加空间频率并接内时刻，未得同g路径。
+
+- 2026-12-11 17:34:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [镜缝、极和实焦峰](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#real-boundary-values-four-further-supports-and-independent-focal-sites) 38步后放四个腰型再52步，腰移.094196仍保材签，细网谱.048441、焦1.089594，未过；转同材实盘。

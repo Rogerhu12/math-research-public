@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：1014bbbe0452482e7c4d5de631bdfdf4be1be80f。
+最近已读公开根与本题 README 的提交：4b38cc3a356cb0ad033350ea671530bb57dda651。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [两端共解98步](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#joint-physical-solution-for-the-two-ends-without-any-comparison-truncation) 实端最优共谱.02175443→.000117036，初半径1.485751、焦(.299) .915283、柱余.22352、材签.9067057。加空间频率并接内时刻，未得同g路径。
 
-[实际联络复算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#exact-trial-boundary-area-reinstated-on-the-same-fields) 试算图腰均值须按两速算，固定3钟八次双路差<2.34e−9；旧间接常数撤，直接谱无误。[全谱实形38步](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#the-entire-relative-spectrum-in-the-physical-newton-equations) 两侧谱及图响应同解，独网.04891647、焦1.167627；下一版包含缝、极和实际焦峰。
+[镜缝、极和实焦峰](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#real-boundary-values-four-further-supports-and-independent-focal-sites) 38步后放四个腰型再52步，腰移.094196仍保材签，细网谱.048441、焦1.089594，未过；转同材实盘。
 
 [十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。
 

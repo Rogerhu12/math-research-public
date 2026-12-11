@@ -172,3 +172,28 @@ The [actual support and normal calculations](https://github.com/Rogerhu12/math-r
 The maximum in the last seven-time comparison is the real mode $(6,6)$ at $t=.5$. At the end the largest displacement of the planar support field is .00286581, the minimum sampled waist radius of curvature .30903612 and the two witness radii differ by .895. The maximum scaled principal curvature in the last stage occurs at time zero, $y=.2189209041$, $x=2.1650390625$. The time-zero maximum radius on the finer grid is 1.483398. Random-direction relative checks of the two objectives gave discrepancies below $3.63\cdot10^{-9}$. These are individual moment improvements with a failed focal test, not a bound for the relative spectrum. The different chart approximations also still move final direct coefficients by as much as $2.32\cdot10^{-6}$.
 
 Archive 16544907517 SHA-256 72972960cf0d219b105f4b4e5c2ae0adab08067ab0c67870ee8b935863a448bc. `normal-0.npz` SHA-256 980605b99e747704d9ea2e3a858815bdc5c075944ba733c5b7cd01a0e844eeec, `normal-1.npz` SHA-256 cc9e857f4b3455a05eb2012fbf711d2fc0c53e661247812ebae0e6cb72c9e4c5, `normal-0-ref.json` SHA-256 219bbc8360e24968a6badf40ba02797c90df051fe286d45641a145e4f6752df1, `normal-0-tight.json` SHA-256 f4ead05f75ffa086e24d19f3ba2fb015d6e4c9771b81cd91f1743a6358dd6c70, `normal-1-ref.json` SHA-256 c6edab9f421db5b654b9eb6ddc09d917ebb99ed8a2490b9b4c35e7090d0b3b5f, `normal-1-tight.json` SHA-256 e5c5d26da09ee54daa7f552f0a9ae500c8dc7fbfe1c2daaa9fdeb08fcef0d622.
+
+## Real boundary values, four further supports and independent focal sites
+
+The [joint edge and chart calculations](https://github.com/Rogerhu12/math-research-public/blob/cfc1d59ac3533223bf9d72ab3fc28a2ec9e3095b/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/cfc1d59ac3533223bf9d72ab3fc28a2ec9e3095b/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48825519751 continue the actual 38-step fields. The two boundary log eigenvalues are $2(\log(l/p)-m)$ and $2(\log(L/f)-m)$ in the notation of the corrected seam mean, with $f=-s_y$ and $p=\theta_x$. At the pole both limits are $2(\log L-V_{\rm pole}-m(0))$ where $V$ is the radial Green correction. These three limits, including the chart response in $p,f,\theta$, enter the optimization directly. Each six steps an independent physical search adds radial and angular maximizers of the scaled absolute principal curvatures to the training grids.
+
+In addition to the [nine supports](../results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md), use the following functions divided by 17, where $c=\cos\pi t$ and $s=\sin\pi t$:
+$$
+ \cos2\alpha-c\cos4\alpha,\quad
+ \sin2\alpha-\tfrac12 c\sin4\alpha,\quad
+ s\cos4\alpha,\quad s\sin4\alpha.
+$$
+Their values and first angular derivatives vanish at $(t,\alpha)=(0,0),(1,\pi/2)$ and their half-turn translates. Their means are zero and they leave the protected frequencies 12, 18, 20 untouched. Thus the two endpoint marks and the unmarked separation argument are retained even though the other two axis marks are free. Use exactly the same second-order collar extension.
+
+Two objective derivative checks gave discrepancies below $4.21\cdot10^{-8}$ and $2.19\cdot10^{-9}$. The larger set of supports displaces the waist by up to .094196 in the audit, while the minimum sampled radius of curvature is .30868899 and the two end half-chords still differ by .895. The final determinant at the poles is −1.49941174.
+
+| additional steps | angular panels | full peak | two boundary peaks | pole peak | largest scaled curvature |
+|---:|---:|---:|---:|---:|---:|
+|18|256|.05190506|.027671, .024611|.002621|1.139156|
+|18|512|.04987307|.024781, .024485|.002621|1.139214|
+|52|256|.04945099|.024285, .021371|.005440|1.080182|
+|52|512|.04844061|.022877, .021417|.004414|1.089594|
+
+At the last independent 512-panel check the curvature peak has moved to $t=.1875$, $y=.21082560$, $x=1.79003906$. The support margin exceeds .13291 on that sample but the focal test still fails. The present canonical registration and common log scale do not give a competitive route on these shapes.
+
+Archive 16551898038 SHA-256 22a162036492a7305451a0b4f87005f7e26547979ff44fcb8186bf9cb3856f53. `normal-0.npz` SHA-256 ae7e6b731ab69bc99a6067cd5498d2b58767dc124d7e8cee30b341fa58be7557, `normal-1.npz` SHA-256 2e95b6b228b6ab4dce6b313291e91af9e70d3f4c23c249237eb7d8ae73aeee9c, `normal-0-ref.json` SHA-256 e7543f671b0e96ed49e708e648c14d24fb6d26ec6d07be0a08232423d83907ca, `normal-0-tight.json` SHA-256 f376941771f22d204d8613baf0fcb1a2f5d240ffd1cef29114726d60f20e0fa9, `normal-1-ref.json` SHA-256 fb7b421202c5ba302f7092b8d82e15188c611c1578e4a3272d51be2ea6d9df2e, `normal-1-tight.json` SHA-256 b25bf418fc1e9de01473e8d4fcca4508bfd676bbb9275e7f5b0ac5299bbc2a7a.
