@@ -44,7 +44,7 @@ With $V=C_s+2(\cos P-\cos r)$ the last height equation is
 $$
  H=V+Z_1+\cos\eta+t\sin\eta+e\sin j .
 $$
-On both sides of the switch $t'=e\sin j/(\cos\eta-\cos j)$ and the right side has derivative $-e\tan((j-\eta)/2)$ in j. Hence a bracket with $e>0,\eta<j<\pi$ is unambiguous, including at the switch by continuity. Taking $r\ge P+q$ also gives $V\ge C$ when $cS\le1$ since $\sin(P+s)\ge h$ for $0\le s\le q$. This prevents the short straight from beginning inside the upper belt ruling.
+On both sides of the switch $t'=e\sin j/(\cos\eta-\cos j)$ and the right side has derivative $-e\sin((j-\eta)/2)/\sin((j+\eta)/2)$ in j. Hence a bracket with $e>0,\eta<j<\pi$ is unambiguous, including at the switch by continuity. Taking $r\ge P+q$ also gives $V\ge C$ when $cS\le1$ since $\sin(P+s)\ge h$ for $0\le s\le q$. This prevents the short straight from beginning inside the upper belt ruling.
 
 As parametric pieces, the central graph extends in material coordinates to the square of half-width $U+\min(f,t)$, including both plateaus. The arms extend past that square in true transverse Cartesian strips of width less than m. Their registrations agree on the overlaps. This constructs an immersed network whenever the lengths and turn inequalities hold. Further checks are needed for global thickness, filling the openings and smoothing.
 
