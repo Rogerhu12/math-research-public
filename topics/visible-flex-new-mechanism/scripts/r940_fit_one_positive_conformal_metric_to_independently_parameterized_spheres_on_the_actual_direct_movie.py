@@ -15,6 +15,29 @@ smooth=core.smooth
 free=core.free
 
 
+class Contacts(core.ContactBank):
+    def __init__(self,axes,search):
+        self.axes=axes;self.search=search;self.n,self.raw,_,_=search[0];self.points=[]
+
+    def separate(self,sc,r):
+        chosen=[];active=[]
+        from scipy.optimize import minimize
+        for nodes,raw,ii,jj in self.search:
+            val=self.fields(raw.B,sc,r);lowest=np.full_like(val,np.inf)
+            np.minimum.at(lowest,ii,val[jj]);np.minimum.at(lowest,jj,val[ii])
+            active.extend(nodes[np.unique(np.argsort(val,axis=0)[:50].ravel())])
+            for sign in range(3):
+                for k in np.flatnonzero(val[:,sign]<=lowest[:,sign]):
+                    v=nodes[k];frame=core.frames(v[None])[0]
+                    def point(z):
+                        x=v+frame@z;return x/np.linalg.norm(x)
+                    def fun(z):return self.fields(free.first.last.RawGeometry(self.axes,point(z)[None]).B,sc,r)[0,sign]
+                    opt=minimize(fun,np.zeros(2),method='L-BFGS-B',bounds=[(-.09,.09)]*2,options=dict(ftol=2e-14,gtol=8e-9,maxiter=27))
+                    x=point(opt.x)
+                    if all(x@y<1-2e-12 for y in self.points):self.points.append(x)
+        self.small=free.first.last.RawGeometry(self.axes,np.vstack((active,self.points)))
+
+
 class Coordinates:
     def __init__(self,world,L,mesh,faces,cfg):
         finite=free.Chart(world,mesh,faces)
@@ -130,7 +153,12 @@ def main():
     ld=cfg['density_degree'];hist=[];tries=[]
     def build(va,vb,vm):
         return [section((1-t)*va+t*vb+4*t*(1-t)*vm) for t in ts]
-    density=None;D=movie.Diameter(m,joint.sphere(3)[0]);guards=[core.ContactBank(axes) for t in ts]
+    density=None;D=movie.Diameter(m,joint.sphere(3)[0]);search=[]
+    for level,rotation in [(5,[0.,0.,0.]),(4,[.321,-.179,.217])]:
+        nodes,faces=joint.sphere(level)[:2];nodes=nodes@Rotation.from_rotvec(rotation).as_matrix();faces=np.asarray(faces)
+        ii=faces.ravel();jj=faces[:,[1,2,0]].ravel()
+        search.append((nodes,free.first.last.RawGeometry(axes,nodes),ii,jj))
+    guards=[Contacts(axes,search) for t in ts]
     witness=core.normalize(np.array([[.07065244476795243,.9653808713466377,-.2510936185694844]])@Q)[0]
     for guard in guards:guard.points.append(witness.copy())
     def evaluate(va,vb,vm,dens,exchange=False):
