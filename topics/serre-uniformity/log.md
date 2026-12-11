@@ -365,3 +365,9 @@ h 本身仍可能很深，也需要在同一商上约束实际三次域的对照
 这些扭曲只覆盖二处不分裂的二次域。原点的非平凡标准表示仍须另行比较。
 在二处分裂的虚二次域改用未加权的水平轨道，利用二进赋值检验原形式本身的中心值。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 14:09:42 UTC / Astra-serre-272e3495-20261206　R2119-the-untwisted-central-value-and-all-split-imaginary-twists-from-horizontal-binary-traces
+虚二次域 K 在二处分裂、p 不分歧时，水平 CM 轨道之差的二进除子恰为 ±12eh_K 倍两素理想之差。检测非零等价于 p 不除倒置二的类数，允许 p 整除普通类数。故任一非零原标准检测均有共同基本商，其未扭中心值非零、虚扭曲为单零，两侧完整 Sha 有限。K 可固定为 Q(√−7)。
+对每一原点存在有理秩零且中心非零的共同商，尚未排除同一商上三次标准分量的实际非挠点。
+论证能否同时固定所有 Eisenstein 分量，或把原点的标准投影同这些轨道的局部限制直接比较。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
