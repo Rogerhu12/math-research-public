@@ -8,11 +8,7 @@
 
 ## A root　半转回带与单盖
 
-[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/e30036cd1c03104c79fe30cd7c72146b03b92b7d/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
-
-[扫端曲率级数](results/R940-an-end-of-a-turn-sweeping-a-seam-kills-the-curvature-series-in-a-class-of-radial-extensions.md) 在单侧光滑展开及母线向导数C²匹配类，扫动弯端使公共K沿该段横向全阶消失；不推及一般C²。
-
-[局部共同负K](results/R940-one-analytic-negative-metric-continues-both-signed-cylindrical-data-and-a-straight-gap-over-a-finite-rectangle.md) g=dx²+(1+x²y₊⁴)dy² 可接平口和两号恒斜真弯；给出收敛半径及局部.92球，尚未拼移动弯端。
+[此前实物与双盖](https://github.com/Rogerhu12/math-research-public/blob/94e9a7e4552e78c631375439bb468c60e637b161/topics/visible-flex-new-mechanism/HANDOFF.md)。 十五边旧卷盘被四球排除。新偶卷环材幅>2.7729；[全时精确环带](results/R940-the-twenty-one-unit-rolling-annulus-closes-exactly-and-stays-embedded-throughout-the-motion.md)与[全时.92球](results/R940-both-orders-of-the-radius-point-nine-two-normal-ball-hold-on-the-actual-whole-time-rolling-annulus.md)已经证明，仍缺真盖、整管和同一g。初径先取<9.20。
 
 [有限相真负领](results/R940-a-single-analytic-negative-metric-continues-every-open-turn-and-flat-gap-with-matching-third-normal-traces.md) 沿平口切向解解析高斯相容式，在任意有限相的开弯和开隙同一负K延展，切点高度为零；不能外推到扫过区的全时正高度。
 
@@ -37,6 +33,8 @@
 [变水平腰真双盖](notes/2026-12-11-the-actual-horizontal-curvature-of-the-swept-oval-and-the-signed-caps.md) 独谱.049339/.050417，主焦1.05280/1.06014，球样.28596。
 
 [实盖内八标](notes/2026-12-11-an-eight-mark-orbit-inside-the-actual-lid-with-both-projected-radii-free.md) 内纬材料下界.88514，轴差反升至.89203；独谱.05240/.04813，主焦1.02368/1.01508。
+
+[十六块真补域](results/R940-sixteen-independently-signed-nonflat-additions-to-the-fixed-junction-roll-have-whole-time-normal-balls.md) 每块独立选正或负K，全时同g，最大新增深.66，12070时胞整域双球.907；仍余两条整边。
 
 ## B global　卷盘与完整外壳
 
