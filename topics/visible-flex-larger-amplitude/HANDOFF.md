@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4a999b5e321e2b8137bc67f6de2f18896369e86e
+Latest README comparison: 8df650ac0cadcb7255ef1da5990b2a972f293e89
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -31,3 +31,5 @@ Latest README comparison: 4a999b5e321e2b8137bc67f6de2f18896369e86e
 [R2041](results/R2041-spatial-control-over-prescribed-fractions-of-all-the-planar-panels.md) A two-way hyperbolic transfer extends local pose control to any preassigned interior fraction of all panels at a positive fixed height. Active turn interiors on one side are simultaneously available.
 
 [R2035](results/R2035-a-global-material-clock-on-every-unchanged-resonant-image.md) constructs one global spherical clock on the unchanged physical motion, checks both intermediate-time refinements, and records the remaining full metric error.
+
+[R2045](results/R2045-controlling-both-spatial-jets-along-the-actual-moving-joins.md) Ten endpoint controls prescribe the characteristic graph, absolute initial pose and transverse line along each true join. Both spatial jets then match actual two-sided patches with no change of metric or belt.
