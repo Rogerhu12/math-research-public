@@ -681,22 +681,22 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
     """Release one full initial cap through a true inner ellipsoid and extinguish its field before the terminal time."""
     from scipy.linalg import eigh
     from scipy.spatial.transform import Rotation
-    out=Path(output);h=np.load(hpath);g=np.load(gpath)
-    for arch in (h,g):
+    out=Path(output);hull_archive=np.load(hpath);g=np.load(gpath)
+    for arch in (hull_archive,g):
         if not np.array_equal(arch['times'],times) or not np.array_equal(arch['knots'],basis.knots):raise ValueError('actual physical bases differ')
     data=json.loads((gpath.parent/'whole-time-all-spatial-coefficients-and-both-signed-feet-of-the-fifth-sphere.json').read_text())
     oldh=json.loads((hpath.parent/'one-hull-preserving-initial-fifth-sphere-and-its-rotated-common-material-loads.json').read_text())
     def merit(v):return v[0]+1.6*max(v[1]-1.,0.)+1.4*max(v[2]-1.,0.)+3*max(v[3],0.)
     best=min(data['independent'],key=lambda v:merit(v['peak']))
-    hold=int(g['selected_initial_field']);hid=np.where(h['orientation']==hold)[0]
-    c_old=h['controls'][hid[0]] if hold>=0 else np.zeros(4*len(h['centers']))
-    mats_old=h['old_coefficients']+best['gain']*np.concatenate([np.zeros_like(g['coefficients'][:1]),g['coefficients']])
+    hold=int(g['selected_initial_field']);hid=np.where(hull_archive['orientation']==hold)[0]
+    c_old=hull_archive['controls'][hid[0]] if hold>=0 else np.zeros(4*len(hull_archive['centers']))
+    mats_old=hull_archive['old_coefficients']+best['gain']*np.concatenate([np.zeros_like(g['coefficients'][:1]),g['coefficients']])
     def clock(t):
         i=np.clip(np.searchsorted(times,t,'right')-1,0,len(times)-2);u=(t-times[i])/(times[i+1]-times[i])
         return (1-u)*mats_old[i]+u*mats_old[i+1]
     def restore(t,q):
-        F0=initial_world(0.,q);D=np.einsum('nibc,c->nib',hull_chords(F0,q,h['centers'],h['anchors']),c_old)
-        R=Rotation.from_rotvec(float(t)*h['angles'][hold-1]*h['axes'][hold-1]).as_matrix() if hold>0 else np.eye(3)
+        F0=initial_world(0.,q);D=np.einsum('nibc,c->nib',hull_chords(F0,q,hull_archive['centers'],hull_archive['anchors']),c_old)
+        R=Rotation.from_rotvec(float(t)*hull_archive['angles'][hold-1]*hull_archive['axes'][hold-1]).as_matrix() if hold>0 else np.eye(3)
         f=initial_world(float(t),q) if t else F0
         return f+np.stack([m@clock(t) for m in basis.matrix(q)],axis=1)+D@R.T
     hot=[];qt=[]
@@ -708,7 +708,7 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
     for v in oldh['fresh']:
         rs=np.asarray(v['rows'])
         for k in range(4):hot.extend(v['sites'][int(np.argmax(rs[:,k+1]))])
-    centers=h['centers'];n=len(centers);nc=4*n;nv=nc+4
+    centers=hull_archive['centers'];n=len(centers);nc=4*n;nv=nc+4
     ay,au=np.meshgrid([.001,.08,.23,.42,.61,.84,.96],np.arange(16)/16,indexing='ij')
     samples=restore(0.,np.c_[ay.ravel(),au.ravel()])[:,0];samples=np.vstack([samples,samples*[1.,1.,-1.]])
     O=samples.mean(0);S=samples-O;C=(S.T@S)/(2.125*len(S))
@@ -724,8 +724,6 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
     from os import environ
     durations=list((Path(environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('initial-ellipsoid-continuations-of-the-actual-space-time-fifth-sphere.npz'))
     if len(durations)>1:raise ValueError('ambiguous actual initial release')
-    if durations:
-        return enclose_real_cylinder(restore,load,sclock,initial_world,r,out,durations[0],best,merit,times,O,C)
     def bank(q,tt):
         z0,D=load(q);worlds=[restore(t,q) if t else z0 for t in tt]
         return (q,tt,z0,D,worlds,[cylinder(float(t),q) for t in tt])
@@ -739,6 +737,35 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
             i=int(np.argmax(rr['dscore']));j=int(rr['endpoint'][i])%len(q);record.append(m);info.append(rr)
             feet.append([q[np.argmax(rr['gram_error'])].tolist(),q[np.argmax(rr['focal'])].tolist(),q[i].tolist(),q[j].tolist(),np.asarray(rr['where']['material']).tolist()])
         return np.max(record,axis=0),record,info,feet
+    if durations:
+        early=durations[0]
+        saved=np.load(early)
+        if not (np.array_equal(saved['times'],times) and np.max(abs(O-saved['origin']))<1e-13 and np.max(abs(C-saved['matrix']))<1e-13):
+            raise ValueError('the attained early controls must act on the same initial ellipsoid')
+        report=json.loads((early.parent/'actual-initial-hull-ellipsoid-and-early-world-continuation-on-the-fifth-sphere.json').read_text())
+        main=np.unique(np.r_[times,qt,(times[1:]+times[:-1])/2])
+        other=np.unique(np.r_[qt,times,.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1]])
+        checks=np.unique(np.r_[main,other,(main[1:]+main[:-1])/2])
+        fresh=[]
+        choices=[(.18,np.zeros(nc))]+list(zip(saved['durations'],saved['controls']))
+        for shift,ny,nu in ((.621,26,53),(.219,31,59)):
+            probes=bank(grid(ny,nu,shift,hot),checks)
+            rowset=[]
+            for i,(end,c) in enumerate(choices):
+                pk,rows,rr,ff=price(c,end,probes)
+                if not rr:raise ArithmeticError('independent recovered physical world is singular')
+                rowset.append(dict(end=float(end),norm=float(np.linalg.norm(c)),peak=pk.tolist(),rows=np.asarray(rows).tolist(),times=checks.tolist(),feet=ff))
+                for k in range(4):hot.extend(ff[np.argmax(np.asarray(rows)[:,k])])
+            if not fresh:fresh=rowset
+            else:
+                for a,v in zip(fresh,rowset):
+                    a['rows']+=v['rows'];a['times']+=v['times'];a['feet']+=v['feet']
+                    a['peak']=np.maximum(a['peak'],v['peak']).tolist()
+            report['fresh']=fresh
+            dest=out/'independent-recovered-early-initial-hull-and-its-unchanged-late-sections.json'
+            tmp=dest.with_suffix('.partial');tmp.write_text(json.dumps(report,separators=(',',':')));tmp.replace(dest)
+            print('INDEPENDENT REPRICING OF SAVED INITIAL AND EARLY FIELDS',ny,nu,[(x['end'],x['norm'],x['peak']) for x in fresh],flush=True)
+        return enclose_real_cylinder(restore,load,sclock,initial_world,r,out,early,best,merit,times,O,C,report)
     main=np.unique(np.r_[times,qt,(times[1:]+times[:-1])/2]);work=bank(grid(17,35,.374,hot),main)
     other=np.unique(np.r_[qt,times,.25*times[1:]+.75*times[:-1],.75*times[1:]+.25*times[:-1]])
     valid=bank(grid(21,43,.816,hot),other);q,tt,z0,D,worlds,cys=work
@@ -842,12 +869,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
         save()
     print('INDEPENDENT EARLY SHARED INITIAL HULL AND FIXED LATE PHYSICAL IMAGE',[(v['end'],v['norm'],v['peak']) for v in fresh],flush=True)
 
-def enclose_real_cylinder(restore,loads,sclock,initial_world,r,out,early,global_best,merit,times,O,C):
+def enclose_real_cylinder(restore,loads,sclock,initial_world,r,out,early,global_best,merit,times,O,C,info):
     from scipy.spatial import cKDTree
     actual=np.load(early)
     if not (np.array_equal(times,actual['times']) and np.max(abs(O-actual['origin']))<1e-13 and np.max(abs(C-actual['matrix']))<1e-13):
         raise ArithmeticError('common initial ellipsoid differs from the attained archive')
-    info=json.loads((early.parent/'actual-initial-hull-ellipsoid-and-early-world-continuation-on-the-fifth-sphere.json').read_text())
     win=min(info['fresh'],key=lambda x:merit(x['peak']));end=win['end'];nc=4*len(actual['centers'])
     if win['norm']==0:c=np.zeros(nc)
     else:
