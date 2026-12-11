@@ -334,3 +334,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1843](results/R1843-the-positive-saddle-rim-determines-the-complete-metric-from-canonical-curvature-measure.md) gives curvature-measure uniqueness and a quantitative full metric estimate on the actual mirror shoulder, with a positive saddle-rim Robin condition and explicit material two-jet registration.
 
 - [R1851](results/R1851-a-common-scalar-metric-and-complete-spherical-return-for-the-moving-saddle-shoulder.md) gives an exact square boundary problem for the actual mirrored shoulder, including both complete material two-jets, a single discrete return test, and the global spherical covering needed for embedding.
+
+- [R1813](results/R1813-a-physical-reference-survives-the-latitude-clock-while-a-coarse-normal-audit-fails.md) preserves the actual closed reference under the new latitude clock and records the aborted native preflight with no optimization spent. Thirty world-coordinate jet records correct its coarse normal comparison, identify the unresolved thin angular feature, and retain the exact physical source for the full-metric continuation.
