@@ -374,3 +374,5 @@
 - A [整盘能量实物定价](notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md) 旧标末谱.88534。余弦能量乘积.98855π²指向约.0057581的全内标下界，须真改物。
 
 - [同面积同总平均曲率的平行球实物与连续积分证法](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-balanced-signed-parallel-has-positive-finite-tube-and-marked-margins)。97时采样新r/D₀=.104988、初末径差.142058、双号2.67296/2.52980；原材图全谱.02270..45.66214。全时有向证与共同g分别推进。 [独立闭T²最近全管与登记下界](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#complete-normal-tube-for-the-changed-all-knot-world)属另一物。
+
+- A [两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md) 严证同一四根修管球规定腰钟及上盘下，任意内标和共同g必误>.00575079880。须真改端点。 [四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。 [实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 整17时谱.028064、焦1.068，另度量势Cartesian自由角末谱1.00735。 纬圈48756347317全导差分1e−8仍有.0026124，保原阈值缩步检查。
