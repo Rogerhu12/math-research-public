@@ -51,3 +51,35 @@ The 360 or fewer retained rays were normalized using directed arithmetic and eva
 The first 128-window interior pass produced 44 nonfinite Steiner windows and 38 further finite windows with unresolved angular cells. Its workflow completion status does not establish an all-time tube. The endpoint proofs above use direct spatial moments and do not use the failing interior evaluation. The continuation interpolates the discriminant \(M^2-4\pi A\) directly, retains the moment coefficient uncertainties with \(|T_k|\le1\), and explicitly rejects every nonfinite time or angular bound.
 
 The [directed endpoint run](https://github.com/Rogerhu12/math-research-public/actions/runs/48871045551) saved `physical-endpoints-marks-and-volumes.json` and `literal-physical-movie-and-its-registered-ends.npz` in artifact `16567038412`, ZIP SHA-256 `4894c3ddf03c3c46cb3bbb26d810b0fe777f4e9e0349b2f4d4c5764cf4787e2c`.
+
+## Complete tube, positive material map and both macroscopic signs at the same endpoint
+
+For the direct quadratic physical movie defined above there is a smooth material parametrization of the entire spacetime sphere for which
+\[
+ D_0<7.52214062,\quad
+ \operatorname{reach}(X_t(S^2))\ge .75221437>D_0/10\quad(0\le t\le1),
+\]
+\[
+ \delta_{\rm mat}(0,1)>2.26795014>.3D_0,\qquad \delta_E(0,1)\ge .06145 .
+\]
+Area and total mean curvature are constant throughout. The proof of single-valuedness and the signed witnesses use precisely the same frozen material endpoint. The one-ppm common metric and fixed-input refinement remain open for this physical family.
+
+**Physical interval.** On each of the eight equal parent time intervals let \(M(t),A(t)\) denote the raw integrals, and form \(E(t)=M(t)^2-4\pi A(t)\). We interpolate \(M,E\) as two functions. On a complex Bernstein ellipse where both original moments have modulus at most \(B\), the discriminant has modulus at most \(B^2+4\pi B\). The chosen node counts are 33, 30, 29, 29, 30, 31, 32 and 34. At each Chebyshev node the directed raw integrals give a directed value of the discriminant before interpolation. The Chebyshev coefficients have interval uncertainty. On the real interval each coefficient radius contributes at most that radius to the value. The midpoint polynomial is evaluated directly in cosines. Around the center of a window of radius \(d\), the linear variation is at most \(d|p'|\), and the quadratic variation is at most
+\[
+ \frac{d^2}{2}\sum_{j\ge2}|p_j|j^2(j^2-1)/3 .
+\]
+The directed coefficient uncertainties and analytic tail are added to these terms. These bounds avoid propagating a repeated interval coefficient through Clenshaw at both ends of the recurrence.
+
+Each parent interval is divided into 32 closed windows. All 256 enclosures have finite positive discriminant and finite ordered raw normal distances \((d_{\rm par}\pm .75221437)/s\). Within each window the complete literal coefficient path belongs to the convex hull of its three vector Bézier controls. On every angular cell the two signed original-form pencils and positive support give the finite normal-tube conditions for every time in that window. All residual lists are empty, with final angular levels at most 1536. The exterior-radius argument in the preceding section applies at every time. The regular parallels and the positive Steiner discriminant also justify the exact area and total-mean-curvature formulas on the whole interval.
+
+**Material interval.** In the degree-eight spherical harmonic basis write the literal endpoint vector coefficients as \(U_0,U_1\). The former gives exactly the normalized identity, and the latter is the coefficient matrix from the directed signed endpoint witnesses. Define
+\[
+ U(t)=(1-t)U_0+tU_1+t(1-t)\sum_{j=0}^{8} A_jT_j(2t-1).
+\]
+The binary matrices \(A_j\) are saved. They are determined once from the fitted angle law at nine interior nodes. On 513 diagnostic times the maximum coefficient difference from that law was \(1.17\cdot10^{-11}\); the proof concerns the displayed polynomial. Its endpoint coefficients agree by construction. Let \(V(t,n)\) be the vector spherical field and normalize \(V/|V|\). With \(2t-1=\cos s\), the unnormalized oriented numerator
+\[
+ J=\det(V,V_\theta,V_\phi/\sin\theta)
+\]
+is a trigonometric polynomial with frequency bounds 30, 24 and 24 in the three variables. The orthonormal-frame formula extends to the spherical poles by limits. Directed spatial tables and three normalized length-64 Fourier transforms provide each coefficient with absolute error below \(5\cdot10^{-10}\). Bounds for the pure second derivatives in temporal angle, colatitude, and longitude were 14.859, 91.831 and 79.657. Multilinear interpolation bounds the difference from vertex extrema by \(\sum_i h_i^2\|J_{ii}\|_\infty/8\). The grid minimum exceeded .29694988, and the complete interpolation and coefficient allowance was less than .00777696. Hence **\(J>.28917293\)** everywhere. Each normalized field is a positive local diffeomorphism of the sphere, joined continuously to the identity, hence is a degree-one global diffeomorphism. The signed endpoint displacements and distinct-image estimate established above are unchanged by this choice of interior material law.
+
+The [continuous physical proof](https://github.com/Rogerhu12/math-research-public/actions/runs/48872280912) stores the complete time/angular accounting in artifact `16568023825`, ZIP SHA-256 `cfa5b8144eca162cccbfaf41a7cc9cb2aef4900cff1b9d6284ed74b35aad2a13`. The [joint time-and-angle material proof](https://github.com/Rogerhu12/math-research-public/actions/runs/48872855610) stores the literal time coefficients in `all-time-smooth-material-volume-map-with-the-two-strict-endpoints.npz`, artifact `16567233572`, ZIP SHA-256 `d9157862e8c50752ea89332fa8baa65153d7424ffa84ca93177cf7aa68b3b7f0`.
