@@ -14,6 +14,8 @@
 
 ## B global：卷盘、真实平口与自由补域
 
+[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)给出真实新闭球。基物全时管 $.885$，空间剪切后仍 $>.88476$、$D_0<8.840020$，两号 $>2.84099,2.91737$，两唯一负脐间距改变 $>.0298$。初始核射线材钟被 $>.9989$ 的误差下界排除；另一空间射线钟及自由补面实改另价。
+
 [长回程闭球](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)已全时管 $.881$、$D_0\le8.80$、两号 $>2.84099,2.91737$；两个背部鞍片若仅水平平移则任共同误差 $>.75116$。
 
 [双刚口的原初回程](results/R940-the-explicit-initial-return-of-the-two-moving-arcs-forces-a-common-metric-error-above-twenty-two-percent.md)在同物上长不到4.66，末同标弦超过6.315；因此后续任意补面均不能和保留此初路的初物达成1ppm。半转单盘的全部接缝和交叉法管条件已列于[GAPS](GAPS.md)。

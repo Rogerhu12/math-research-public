@@ -1,5 +1,7 @@
 # 离完成还缺什么
 
+[单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)已获得同一闭球全时厚度、双材标、非恒像，以及覆盖原盘并穿全部完整柱纬的共同度量子片。再施具有负曲率的整母线剪切会阻断留在原柱域内的任意非零绕数可展环。仍缺一个把该子片接满余球的共同度量和同一物上的冻结精化；固定核射线钟已由真实双点距离严排，空间射线钟及新的自由外壳各自检验。
+
 [运动鞍条的长回程](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)在同一非对称闭球达到整时管和双号宏动，其水平平移鞍标受到跨相距离严格排除。保持主盘时须改变外片的实际运动或释放其材料标签，并共同求解补片度量。
 
 ### 半转卷盘的单盘闭合命题

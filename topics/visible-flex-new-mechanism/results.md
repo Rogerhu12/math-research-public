@@ -385,3 +385,5 @@
 - R940 已证明 [三相实负窗](results/R940-any-exact-extension-of-the-twenty-one-unit-roll-needs-negative-curvature-within-point-zero-zero-two-two-five-of-each-rim.md) 任精确共用补面在两口各距.00225内要有负K，中相闭球的平领不能沿用。
 
 - [真实相位与旋转的空间凸组合](results/R940-real-spatial-mixtures-of-associated-phases-and-rotations-give-one-physical-torus-with-affine-finite-tensor-and-all-direction-curvature-cones.md)。切向谱校正可保两条中心主曲率，完整物理场用同一初始度量进行检验。
+
+- [单鞍扇与全柱横截剪切](results/R940-one-connected-material-saddle-and-a-transverse-shear-reach-every-cylindrical-winding-of-a-thick-closed-rolling-world.md)。基球全时法管至少 $.885$，真实横截剪切后的法管仍 $>.88476$。核射线材钟的双点障碍给任共同误差 $>.9989$。
