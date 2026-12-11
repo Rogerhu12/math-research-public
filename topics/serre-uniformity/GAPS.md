@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group**](results/R2119-a-matrix-over-the-projective-tower-for-the-second-lift-differences-on-the-full-fine-selmer-group.md) 已证明。在全剩余精细 Selmer 正则源上构造单一分式矩阵。在两接收素位同时分裂的行上，它逐层准确给出二次提升配对之差，极限分布有全秩反对称矩阵给出的平移不变性。证明通过有理域上的诱导系数和 Poitou–Tate 对偶修正局部原函数。
+
+还需据此确定全精细源在限制直极限和核限制逆极限中的实际像。
+
 [**R2119-odd-valuations-at-every-translated-quadratic-throughout-an-interval-at-a-fixed-rotation-field**](results/R2119-odd-valuations-at-every-translated-quadratic-throughout-an-interval-at-a-fixed-rotation-field.md) 已证明。若整 J=P(z) 且旋转域固定，则对固定非零 r 和所有 |t|≤|z|exp(−H/p) 的整中心同时有 (z−t)²−r 的奇赋值素数积 ≫p/log⁸p。允许变化旋转域和有理中心的定量界不损失中心分子高度，固定二挠符号时又给全部小高度 J−a 的奇赋值下界。
 
 需在所有平移同时成立时构造与真实曲线冲突的一个取值。
