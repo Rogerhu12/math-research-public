@@ -282,6 +282,11 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         normals=np.vstack((axes[0],axes)).copy()
         for j in range(1,len(normals)):
             if normals[j]@normals[j-1]<0:normals[j]*=-1
+        # Validate each literal pair before normalizing its entire interpolating segment.
+        exact=lambda u: Fraction.from_float(float(u))
+        for a,b in zip(normals,normals[1:]):
+            if min(sum(exact(v)**2 for v in row) for row in (a,b))<Fraction(3,4) or sum(exact(v)*exact(w) for v,w in zip(a,b)) < Fraction(-1,4):
+                raise ArithmeticError('an interpolated literal free axis may vanish')
         rows=[[],[]];vals=[[],[]]
         for j,z in enumerate(data[1:],1):
             t=times[j];kk=min(j//2,len(knots)-2)
