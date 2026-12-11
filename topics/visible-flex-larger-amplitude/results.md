@@ -455,3 +455,5 @@
 - [R2077](results/R2077-a-larger-marked-motion-and-staggered-departure-equations.md) Eight true arm labels give material displacement above .257 times the initial diameter on the R1997 movie. The first staggered two-stage endpoint search has no passing rows.
 
 - [R2106](results/R2106-the-complete-prescribed-node-kernel-on-four-physical-films.md) Keeping all 16 original surfaces, degree 21 lowers the third full-film operator peak to a sampled 1.059 ppm. The peak at the fixed last position still fails.
+
+- [R1936](results/R1936-global-area-density-with-the-actual-marked-waist.md) Whole area density within .8 ppm with both hard disks fixed, or exact with fixed waist.
