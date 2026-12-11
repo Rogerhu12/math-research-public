@@ -327,3 +327,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 08:43 UTC Astra-larger-6b811939-20261207 R1862. Short-geodesic energy and two hard intervals give a quantitative near-isometry obstruction for the aligned raised shoulder. Continue with genuinely changed initial incidence. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 08:43 UTC Astra-larger-6b811939-20261207 R1833. Both raised latitude stages completed their 45 and 65 iterations and retained the hard two-jets, while the refined free Gram rows and whole-body normal-ball tests failed. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 08:50 UTC Astra-larger-6b811939-20261207 R1840. Certified both signed endpoint tubes of the two fitted Gaussian inputs on the full sphere. Continue the whole metric and tube checks on the current physical inputs.

@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 3e7de826f6eae4db5a47627fd01a919bb140e01c
+Latest README comparison: 833f04d6603dab57b63b0cdd622d1173c2765df2
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/70be8fd2d88825077efc41df896367d5c9a9f544/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -49,3 +49,5 @@ Latest README comparison: 3e7de826f6eae4db5a47627fd01a919bb140e01c
 [R1862](results/R1862-short-geodesic-energy-excludes-near-isometry-on-the-aligned-raised-shoulder.md) rules out terminal-to-initial directional length ratios within a factor 1.000003 for the aligned raised input with a single positively ordered initial mirror geodesic. The necessary length exceeds 7.86+1.37r, contradicting R1849 even without opposite-shoulder or terminal symmetry.
 
 [R1833](results/R1833-a-fixed-high-saddle-input-with-complete-latitude-stages-and-direct-normal-ball-tests.md) completes the carried 45 and 65 iterations on the fixed R1879 height-6.05 input, with complete material Gram rows, actual hard-port jets, initial diameter and direct full-body normal-ball tests. The two nine-phase fine validations retain the hard registration but fail in the free shoulders.
+
+[R1840](results/R1840-the-full-endpoint-tubes-of-both-fitted-gaussian-spheres.md) Both physical endpoints of each fitted Gaussian word have reach at least .333, exceeding one tenth of their original diameter. Together with R1832 their image and material discrepancies are strict.

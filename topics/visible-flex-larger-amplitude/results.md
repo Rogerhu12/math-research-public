@@ -95,3 +95,5 @@
 - [R1862](results/R1862-short-geodesic-energy-excludes-near-isometry-on-the-aligned-raised-shoulder.md) rules out terminal-to-initial directional length ratios within a factor 1.000003 for the aligned raised input with a single positively ordered initial mirror geodesic. The necessary length exceeds 7.86+1.37r, contradicting R1849 even without opposite-shoulder or terminal symmetry.
 
 - [R1833](results/R1833-a-fixed-high-saddle-input-with-complete-latitude-stages-and-direct-normal-ball-tests.md) completes the carried 45 and 65 iterations on the fixed R1879 height-6.05 input, with complete material Gram rows, actual hard-port jets, initial diameter and direct full-body normal-ball tests. The two nine-phase fine validations retain the hard registration but fail in the free shoulders.
+
+- [R1840](results/R1840-the-full-endpoint-tubes-of-both-fitted-gaussian-spheres.md) Both physical endpoints of each fitted Gaussian word have reach at least .333, exceeding one tenth of their original diameter. Together with R1832 their image and material discrepancies are strict.
