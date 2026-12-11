@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c522e76ee66dbbf3ed8c6fb879f051a761524e81
+Latest README comparison: a51130b1a0a6c69b7a4b20370b16b5bd999ff527
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/7ffcb0f016460db3fc5f54d7bb0c49946b4c4152/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -33,3 +33,5 @@ Latest README comparison: c522e76ee66dbbf3ed8c6fb879f051a761524e81
 [R1857](results/R1857-one-initial-mirror-geodesic-rules-out-every-positive-final-height-of-the-aligned-large-saddles.md) bounds an actual initial mirror geodesic by exact tensor Bernstein inequalities, then uses a second pair of hard rolling balls to exclude every positive terminal height of the aligned radius-6/5 saddles. Only the initial upper arc needs monotone polar order. No symmetry of the opposite free shoulder or terminal surface is used.
 
 [R1874](results/R1874-all-positive-terminal-heights-fail-near-isometry-on-the-aligned-large-disk.md) extends the R1857 ordered initial geodesic obstruction to all positive terminal heights under directional length distortion at most 1.000003, including the common 1 ppm operator tolerance. It uses the two hard continuation intervals and requires no terminal symmetry.
+
+[R1870](results/R1870-a-nonlinear-height-barrier-forces-the-pole-to-move-at-half-time.md) proves that the true R1836 half-time latitude forces the northern pole down by more than .0007209 for every exact isometric cap, even with free horizontal boundary coordinates. The fixed-pole joining cannot be exact.

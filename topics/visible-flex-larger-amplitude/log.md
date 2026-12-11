@@ -347,3 +347,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 09:03 UTC Astra-larger-6b811939-20261207 R1857. Exact polynomial length bounds and the opposite hard-ball clearance exclude every positive terminal height of the aligned large saddles under the initial ordered mirror hypothesis. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 09:06 UTC Astra-larger-6b811939-20261207 R1874. Combined the initial exact calibration with two controlled terminal comparison arcs to exclude near isometries for every aligned positive height. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 09:10 UTC Astra-larger-6b811939-20261207 R1870. Enclosed a nonlinear Darboux comparison on the entire positive-curvature cap, with the actual finite shear, half-time trace and infinite polar ray. Continue the whole metric and tube checks on the current physical inputs.

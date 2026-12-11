@@ -115,3 +115,5 @@
 - [R1857](results/R1857-one-initial-mirror-geodesic-rules-out-every-positive-final-height-of-the-aligned-large-saddles.md) bounds an actual initial mirror geodesic by exact tensor Bernstein inequalities, then uses a second pair of hard rolling balls to exclude every positive terminal height of the aligned radius-6/5 saddles. Only the initial upper arc needs monotone polar order. No symmetry of the opposite free shoulder or terminal surface is used.
 
 - [R1874](results/R1874-all-positive-terminal-heights-fail-near-isometry-on-the-aligned-large-disk.md) extends the R1857 ordered initial geodesic obstruction to all positive terminal heights under directional length distortion at most 1.000003, including the common 1 ppm operator tolerance. It uses the two hard continuation intervals and requires no terminal symmetry.
+
+- [R1870](results/R1870-a-nonlinear-height-barrier-forces-the-pole-to-move-at-half-time.md) proves that the true R1836 half-time latitude forces the northern pole down by more than .0007209 for every exact isometric cap, even with free horizontal boundary coordinates. The fixed-pole joining cannot be exact.
