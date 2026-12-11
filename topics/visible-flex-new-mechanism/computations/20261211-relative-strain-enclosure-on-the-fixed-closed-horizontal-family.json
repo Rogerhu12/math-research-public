@@ -38,5 +38,6 @@
   "lower": 0.042,
   "upper": 0.06,
   "x_point": 0.768401110856859,
-  "u_point": 0.191128
+  "u_point": 0.191128,
+  "subdivision": "largest directional variation of the actual Bernstein controls"
 }
