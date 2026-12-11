@@ -1,4 +1,4 @@
-name: Develop the true interior Cauchy loop as one position field towards both physical boundaries
+name: Fit the complete physical annulus between the exact fixed waist and intermediate metric collars
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -12,16 +12,14 @@ jobs:
       fail-fast: false
       matrix:
         case: [0, 1]
-        front: [-1, 1]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: '0'
       CASE: ${{ matrix.case }}
-      FRONT: ${{ matrix.front }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: df9f5dfac8cdc65a3ab190e3e7e8db51bbc22e75
+      NEW_SOURCE: 0dfd277a167e5d9a0e28de10e701a38ec75140e4
       LAST_READ: c61a5e79178e2932aa8200e040590e09f5a8be2c
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -68,7 +66,7 @@ jobs:
           pathlib.Path("physical_ring_network.py").write_text(ring["physical_ring_network.py"])
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "direct_interior_front.py"
+              assert path == "exact_two_rim_annulus.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -211,16 +209,16 @@ jobs:
           import json,pathlib
           pathlib.Path("median_motion.py").write_text(json.loads(pathlib.Path("median-source.json").read_text())["median_motion.py"])
           PY
-          python -m py_compile direct_interior_front.py physical_ring_network.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
+          python -m py_compile exact_two_rim_annulus.py physical_ring_network.py tuned_balanced_film.py balanced_belt_film.py complete_cartesian.py boost_and_global_shape.py full_angular_nullspace.py median_motion.py physical_latitudes.py radial_gate.py latitude_movie.py mixed_cap.py two_modes.py trace_global.py actual_mother.py relative_transfer.py open_angular.py direct_world.py closed_position.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Run seven physical clocks including both true endpoints on the whole position tensor
+      - name: Calibrate physical two-jets at both rims and solve for a single continuous position movie against all three actual Gram entries
         shell: bash
-        run: python direct_interior_front.py
+        run: python exact_two_rim_annulus.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: direct-interior-front-${{ matrix.case }}-${{ matrix.front }}
+          name: joint-exact-two-rim-annulus-${{ matrix.case }}
           path: |
-            direct-interior-front.json
-            direct-interior-front.npz
+            joint-two-rim.json
+            joint-two-rim.npz
           retention-days: 30
