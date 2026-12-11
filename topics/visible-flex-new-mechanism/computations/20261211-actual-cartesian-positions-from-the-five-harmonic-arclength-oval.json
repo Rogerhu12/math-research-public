@@ -10,8 +10,8 @@
     0,
     0.008,
     0.019,
-    0.03317,
     0.041,
+    0.04951,
     0.054727,
     0.0687,
     0.078,
@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Keep the same physical center metric from the original 68-step family on a newly enriched spatial grid. Keep all 37 physical time nodes. Repair focal violations and interior peaks with angular modes through 41 and true interior knot insertions, leaving the localized boundary functions unchanged.",
+  "continuation": "Keep the same physical center metric from the original 68-step family on a newly enriched spatial grid. Keep all 37 physical time nodes. Repair focal violations and interior peaks with angular modes through 41 and true interior knot insertions, leaving the localized boundary functions unchanged. Relocate the first added interior knot beyond the full support of the clamped acceleration.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
