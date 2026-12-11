@@ -39,7 +39,8 @@ def main():
     assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     data=np.load(file,allow_pickle=False);seed=data["seed"];X=data["X"]
     fields=data["physical"];times=data["times"];target=data["target"]
-    levels=[Integrals(cfg,seed,12,4),Integrals(cfg,seed,24,8),Integrals(cfg,seed,32,16)]
+    orders=cfg.get("quadrature_levels",[[12,4],[24,8],[32,16]])
+    levels=[Integrals(cfg,seed,*q) for q in orders]
     o=levels[0];o.B=data["B"];o.axes=data["axes"].tolist()
     report=[];actual=[]
     for t,h in zip(times,fields):
@@ -47,15 +48,14 @@ def main():
         vals=[v.value(z,float(t)) for v in levels]
         row=dict(t=float(t),root=q.tolist(),residual=r.tolist(),
             singular=float(np.linalg.svd(M,compute_uv=False)[-1]),
-            coarse=vals[0].tolist(),fine=vals[1].tolist(),finest=vals[2].tolist(),
-            change_1=(vals[1]-vals[0]).tolist(),change_2=(vals[2]-vals[1]).tolist())
+            values=[v.tolist() for v in vals],changes=[(vals[i+1]-vals[i]).tolist() for i in range(len(vals)-1)])
         if float(t) in [0.,.5,1.]:row["fourier_refinement"]=compare_rim(cfg,seed,z,float(t))
         report.append(row);actual.append(z)
         a.p.log("CARTESIAN_PANEL_INTEGRAL",**row)
         (out/"cartesian-panel.json").write_text(json.dumps(report))
     file=out/"cartesian-panel-fields.npz"
     np.savez_compressed(file,X=X,seed=seed,B=o.B,axes=np.array(o.axes),target=target,
-        physical=np.stack(actual),times=times,quad=np.array([12,4]),nodes=cfg["nodes"])
+        physical=np.stack(actual),times=times,quad=np.array(orders[0]),nodes=cfg["nodes"])
     a.p.log("CARTESIAN_PANEL_FIELDS",sha=hashlib.sha256(file.read_bytes()).hexdigest(),
-        target=target.tolist(),nodes=cfg["nodes"],levels=[[12,4],[24,8],[32,16]])
+        target=target.tolist(),nodes=cfg["nodes"],levels=orders)
 if __name__=="__main__":main()
