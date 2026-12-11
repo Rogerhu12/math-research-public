@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：17fa1c427c29cb1da286a2bce86beb3d448071a0。
+最近读规：85580dce49e930dc419d6453b95f0181ab3aa157。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -44,3 +44,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 跨越北最大周长圈的非圆平面赤道真环](results/R634-a-noncircular-exact-equatorial-annulus-across-the-northern-maximum-circumference.md)，真实原度量可在非圆平面截线两侧得到整角等距环并与原真根体共存。
 
 - **已证明** [R634 单一正规非旋北盘跨过实际最大纬圈](results/R634-one-complete-nonrotational-isometric-northern-disk-through-maximum-circumference.md)，从正规极点出发的完整真实等距盘可跨过最大纬圈一段正宽，保原负带与实领。
+
+- **已证明** [R634 正规北盘的全赤道支撑精确调平](results/R634-an-exact-complete-equatorial-support-trace-from-a-regular-northern-isometric-disk.md)，对充分大的空间抬高，全赤道切平面对真根的最坏归一支撑间距可逐角严格等值。

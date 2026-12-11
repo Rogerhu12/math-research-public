@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[正规北盘的全赤道支撑精确调平](results/R634-an-exact-complete-equatorial-support-trace-from-a-regular-northern-isometric-disk.md)须在原经长允许的有限高度达到全空间实接。
+
 [单一正规非旋北盘跨过实际最大纬圈](results/R634-one-complete-nonrotational-isometric-northern-disk-through-maximum-circumference.md)支撑所用抬高还须满足原经长窗。
 
 [跨越北最大周长圈的非圆平面赤道真环](results/R634-a-noncircular-exact-equatorial-annulus-across-the-northern-maximum-circumference.md)非圆平面赤道与原极点之间尚有间隙。
