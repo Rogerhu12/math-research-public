@@ -222,12 +222,55 @@ def evaluate(parent, current, field, coef, limits, times, clocks, axes, radius, 
     return dict(whole_waist_anchors=count,connected_interior_sites=len(interior),phases=records,
                 initial_enclosure_requests=evidence,full_upper_windows_only=True),proposal
 
+def spatial_projection(normal, mode):
+    if mode == 2:
+        return np.eye(3)
+    along = np.outer(normal,normal)
+    return np.eye(3)-along if mode else along
+
+
+def physical_contact_rows(z, basis, projection, hull, radius):
+    """Differentiate both signed physical cap contacts and the protected cylinder."""
+    m=basis.shape[-1]
+    D=np.einsum('nsm,ab->nsbma',basis,projection).reshape(len(z),6,3,3*m)
+    hull.dvertices=np.zeros((len(hull.vertices),2,3*m))
+    hull.dnormals=np.zeros_like(hull.dvertices)
+    loss,_,d_loss,*_=hull.price(z,D)
+    values=[];loads=[]
+    for signed,grad in zip(loss,d_loss):
+        ids=np.argsort(signed)[-10:]
+        values.extend(1.+signed[ids]);loads.extend(grad[ids])
+    X=z[:,0];T=z[:,1:3]
+    n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
+    inverse=np.linalg.inv(T@T.swapaxes(1,2))
+    for reflected in (False,True):
+        reflect=np.array([1.,1.,-1. if reflected else 1.])
+        d=X[None,:,:]*reflect-X[:,None,:]
+        square=np.einsum('ijk,ijk->ij',d,d)
+        dot=np.einsum('ij,ikj->ik',n,d)
+        valid=square>1.e-12
+        for sign in (-1.,1.):
+            ray=np.full_like(square,-np.inf)
+            np.divide(sign*2*radius*dot,square,where=valid,out=ray)
+            flat=np.argsort(ray,axis=None)[-10:]
+            i,j=np.unravel_index(flat,ray.shape)
+            value=ray[i,j];chord=d[i,j];sq=square[i,j,None]
+            unit_load=sign*2*radius*n[i]/sq-2*value[:,None]*chord/sq
+            beta=(inverse[i]@(T[i]@chord[:,:,None]))[:,:,0]
+            normal_gradient=np.einsum('ni,nim->nm',beta,basis[i,1:3])
+            grad=(basis[j,0,:,None]*((unit_load*reflect)@projection)[:,None,:]-
+                  basis[i,0,:,None]*(unit_load@projection)[:,None,:]-
+                  normal_gradient[:,:,None]*((sign*2*radius/sq)*(n[i]@projection))[:,None,:])
+            values.extend(value);loads.extend(grad.reshape(len(i),3*m))
+    return np.asarray(values),csr_matrix(np.asarray(loads))
+
+
 def axis_controls(times, coefficients, normals, t, plane):
     """Interpolate a real density of translations and a continuous line on the upper cap."""
     j=min(len(times)-2,max(0,int(np.searchsorted(times,t,side='right')-1)))
     s=(t-times[j])/(times[j+1]-times[j])
     n=(1.-s)*normals[j]+s*normals[j+1];n=n/np.linalg.norm(n)
-    P=np.eye(3)-np.outer(n,n) if plane else np.outer(n,n)
+    P=spatial_projection(n,plane)
     k=j//2
     a=(t-times[2*k])/(times[2*k+2]-times[2*k])
     return ((1-a)*coefficients[k]+a*coefficients[k+1])@P
@@ -246,11 +289,11 @@ def field_lipschitz(field,C):
 
 
 def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,common,r,waist,tensor,polar,checkpoint,move_initial=False):
-    """Solve directly in finite translations on the moving spatial line and plane.
+    """Solve in finite translations on the selected physical spatial subspaces.
 
-    This produces two explicit world movies. The entire initial movie section
-    and both protected waist collars are fixed. Spatial complements on the
-    south cap use the reflected upper-cap axis.
+    Both protected waist collars stay fixed. When the initial ball is released,
+    all late phases share its actual new induced metric. The south cap uses the
+    reflected physical correction.
     """
     from scipy.optimize import linprog
     from scipy.sparse import eye as speye
@@ -294,13 +337,14 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         for a,b in zip(normals,normals[1:]):
             if min(sum(exact(v)**2 for v in row) for row in (a,b))<Fraction(3,4) or sum(exact(v)*exact(w) for v,w in zip(a,b)) < Fraction(-1,4):
                 raise ArithmeticError('an interpolated literal free axis may vanish')
-        rows=[[],[]];vals=[[],[]]
+        groups=3 if plane==2 else 2
+        rows=[[] for _ in range(groups)];vals=[[] for _ in range(groups)]
         scal0=field.scalar_columns(init)
-        proj0=np.eye(3)-np.outer(normals[0],normals[0]) if plane else np.outer(normals[0],normals[0])
+        proj0=spatial_projection(normals[0],plane)
         for j,z in enumerate(data[first:],first):
             t=times[j];kk=min(j//2,len(knots)-2)
             w=np.zeros(len(knots));a=(t-knots[kk])/(knots[kk+1]-knots[kk]);w[kk]=1-a;w[kk+1]=a
-            P=np.eye(3)-np.outer(normals[j],normals[j]) if plane else np.outer(normals[j],normals[j])
+            P=spatial_projection(normals[j],plane)
             T=z[:,1:3];g=T@T.swapaxes(1,2);iv=np.linalg.inv(np.linalg.cholesky(g))
             n=np.cross(T[:,0],T[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
             ii=np.einsum('nji,ni->nj',z[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
@@ -330,17 +374,22 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                             blocks[0]=blocks[0]+csr_matrix(initial_derivative.reshape(len(ii0),-1))
                         rows[typ].append(hstack(blocks,format='csr'))
                         vals[typ].extend(sign*price[ii0])
+            if plane==2:
+                hull=waist(parent,float(t),[],parent.sigma,83,tensor,r)
+                loss,loads=physical_contact_rows(z,scal,P,hull,r)
+                rows[2].append(hstack([u*loads for u in w[first:]],format='csr'))
+                vals[2].extend(loss)
         total=(len(knots)-first)*3*m;constraints=[];rhs=[]
         for typ,group in enumerate(rows):
-            mat=vstack(group,format='csr');slack=np.zeros((mat.shape[0],2));slack[:,typ]=-1.
+            mat=vstack(group,format='csr');slack=np.zeros((mat.shape[0],groups));slack[:,typ]=-1.
             constraints.append(hstack((mat,csr_matrix(mat.shape),csr_matrix(slack))))
-            rhs.extend((float(typ)-np.asarray(vals[typ])).tolist())
-        I=speye(total);Z=csr_matrix((total,2))
+            rhs.extend((float(typ!=0)-np.asarray(vals[typ])).tolist())
+        I=speye(total);Z=csr_matrix((total,groups))
         constraints.extend((hstack((I,-I,Z)),hstack((-I,-I,Z))));rhs.extend([0.]*(2*total))
         bounds=[(-.03,.03)]*total
         if move_initial:bounds[3*field.m:3*m]=[(0.,0.)]*(3*(m-field.m))
-        sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),1.,1.4],A_ub=vstack(constraints).tocsr(),
-                    b_ub=rhs,bounds=bounds+[(0.,.03)]*total+[(0.,None),(0.,None)],method='highs')
+        sol=linprog(np.r_[np.zeros(total),np.full(total,.0006),[1.,1.4,1.5][:groups]],A_ub=vstack(constraints).tocsr(),
+                    b_ub=rhs,bounds=bounds+[(0.,.03)]*total+[(0.,None)]*groups,method='highs')
         if not sol.success:return normals,None,dict(unresolved=sol.message)
         C=np.zeros((len(knots),m,3));C[first:]=sol.x[:total].reshape(len(knots)-first,m,3)
         if move_initial and np.any(C[0,field.m:]):raise ArithmeticError('an initial displacement exceeds the protected ball')
@@ -349,7 +398,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         C*=factor
         checked=field_lipschitz(field,C)
         if checked>=1:raise ArithmeticError('the attained axis coefficients do not give a global diffeomorphism')
-        return normals,C,dict(full_world_coefficient_count=total,linear_peak_and_focal_excess=sol.x[-2:].tolist(),
+        return normals,C,dict(full_world_coefficient_count=total,linear_peak_focal_and_contact_excess=sol.x[-groups:].tolist(),
                               exact_global_spatial_displacement_lipschitz_upper=str(checked),construction_scale=factor)
     # Use a second temporal grid and a disjoint cap/waist grid for each candidate.
     ny,nu=11,31
@@ -366,8 +415,10 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         saved.append((z,field.scalar_columns(z),S))
         baseline.append(clearance(z,saved[0][0]))
     baseline=np.array(baseline);report['independent_parent_gram_focus_cap_chords']=baseline.max(axis=0).tolist()
-    for plane,axes in enumerate(selected):
-        key=('line','plane')[plane];normals,C,row=fit(plane,np.asarray(axes))
+    modes=(2,0,1) if len(selected)==3 else range(len(selected))
+    for plane in modes:
+        axes=selected[plane]
+        key=('line','plane','space')[plane];normals,C,row=fit(plane,np.asarray(axes))
         report[key]=row
         if C is None or not np.any(C):
             row['new_nonzero_world']=False
@@ -407,6 +458,7 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             if peak[0]<old[0]-1.e-7 and peak[1]<=old[1]+1.e-5 and peak[2]<=old[2]+1.e-5 and cylinder<=parent_cylinder+1.e-5:
                 row['accepted_real_factor']=scale
                 row['new_world_requires_continuous_spatial_and_temporal_geometry']=True
+                print('ACCEPTED PHYSICAL SPATIAL FIELD',key,scale,peak.tolist(),cylinder,flush=True)
                 break
         checkpoint(report)
     return report
@@ -648,11 +700,13 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     save()
     def checkpoint(info):
         report['new_free_initial_worlds']=info;save()
+    # The third physical update allows both complementary subspaces at once.
+    axes.append(np.repeat([[0.,0.,1.]],len(times),axis=0))
     info=complete_axis_worlds(body,field,raw0,xy,times,axes,common,bank.RNEW,WaistContacts,tensor,pole,checkpoint,True)
     report['new_free_initial_worlds']=info;save()
     data=np.load(next(auxiliary.rglob('genuine-initial-material-paths-common-planar-waist-skeleton-and-integer-vector-flows.npz')))
     eligible=[]
-    for typ,name in enumerate(('line','plane')):
+    for typ,name in enumerate(('line','plane','space')):
         row=info.get(name,{})
         if 'accepted_real_factor' not in row:continue
         factor=row['accepted_real_factor'];rpt=next(a for a in row['trials'] if a['factor']==factor)
