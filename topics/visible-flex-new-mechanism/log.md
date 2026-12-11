@@ -522,3 +522,5 @@
 - 2026-12-11 18:33:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [中心四分之一转与内时刻双位移](results/R940-an-involutive-half-path-with-one-center-metric-has-a-strict-interior-witness-for-both-required-motions.md) 同一固定材料角内，只解半条路径并对照不变中心g；终像可全等，严格端弦余量与腰谐波给同一内时刻的双签大位移和非全等。 双仓部分拉取继续。
 
 - [闭球任配准的Hersch中心面积W₁旋转稳定量：可用任两张已定价QC球图与真面积协方差，无需猜全部材钟](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-quantitative-rotation-test-for-the-centered-area-measures-of-two-approximately-isometric-closed-spheres)
+
+- 2026-12-11 18:41:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同角与转角三盘实算](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#three-real-disks-with-a-free-waist-and-with-signed-material-curvature) 放腰及鞍K后三时.00246914、25时.601629；固定材料角穿零三时.00074688、25时.404868，焦2.14475。须联改内时刻。 直接笛卡尔盘工作流已逐物更换继承输入并接时间区间管检查。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：adfe92ae376e8f735e16e64b629f9530cd10a41a。
+最近已读公开根与本题 README 的提交：9e5194b8c214ac91a50cf1e76f2cbd85441620e3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。
 
-[由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。
+[同角与转角三盘实算](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#three-real-disks-with-a-free-waist-and-with-signed-material-curvature) 放腰及鞍K后三时.00246914、25时.601629；固定材料角穿零三时.00074688、25时.404868，焦2.14475。须联改内时刻。
 
 其余实物见[问题清单](open.md)。全域同g、全时管同物及冻结加密未齐。限流后恢复。
 
