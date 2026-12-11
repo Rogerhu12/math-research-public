@@ -275,3 +275,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.506.** [The marked projective three-division field and two independent points on its cubic branch](results/R57-506.md). 三分点其余三条线按二次同源下降，得到三次域和导子二的环类三次特征。最直接的自张量恰含一份 E219，但另一分量含两个独立点。E219 在三次域秩至少四，两曲线通常 Ш 的迹零部分在所有 p>3 各深度同构。
 
 - **R57.507.** [A marked order-twelve replacement with a rigorously nonzero complementary Rankin factor](results/R57-507.md). 对标记三次特征乘亏格特征后取平方根，自张量中仍有唯一 E219。用 Hecke 函数方程、两条积分和整数包围证明额外中心值在 1.84 与 1.88 之间，符号也由积分确定。
+
+- **R57.508.** [Exact ranks over the marked cubic and its Galois closure](results/R57-508.md). 用显式主理想及两个局部条件完成二下降，得 E₁ 在三次域秩二且 Ш[2] 消失。E219 在三次域秩四，在正规闭包秩六，平凡、符号和标准分量的重数全部确定。
