@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2de71e3bf1aaa60060cbadd3150a65245e862cbb
+Latest README comparison: 40d432945f57f053b84f9c1a0d753683602a3742
 
 ### 当前真实闭族与缺口
 
@@ -36,3 +36,5 @@ Latest README comparison: 2de71e3bf1aaa60060cbadd3150a65245e862cbb
 [R1884](results/R1884-the-explicit-sub-ppm-moving-polar-disk-has-a-quantitative-reach-bound.md) proves whole-disk Euclidean reach greater than .33178 for every time of the explicit R1876 sub-ppm polar cap, including its boundary conormals.
 
 [R1937](results/R1937-whole-surface-area-and-curvature-variations-at-the-upright-counterturn.md) The R1925 upright area derivative exceeds 30. For every interior upright flat, any continuous arm retuning cancelling the leading area change must strictly decrease integrated mean curvature. Includes whole-core quadratures.
+
+[R2006](results/R2006-rotational-images-exclude-large-polar-phases-even-at-ppm-accuracy.md) 厚的旋转整像上任意 2 ppm 极坐标相位的全标记误差 <.05D。无镜面对称也可给有严格余量的大相位解加上整像变化，固定输入精化仍须另证。

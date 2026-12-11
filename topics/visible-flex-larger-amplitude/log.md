@@ -515,3 +515,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 12:20 UTC Astra-larger-6b811939-20261207 R1884. Certified both curvature inequalities and both rim signs on the entire moving explicit polar disk, giving quantitative reach on the same family as the three sub-ppm Gram bounds. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 12:20 UTC Astra-larger-6b811939-20261207 R1937. At the upright counterturn a split corner prevents simultaneous first-order area and integrated mean curvature matching by arm retuning. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 12:33 UTC Astra-larger-6b811939-20261207 R2006. Bounded the true profile length by its planar normal strip and controlled all approximate material phases by an area estimate on neighboring annuli. Thus an axial image cannot carry even .05D of polar displacement. Extended the positive-image construction to nonplanar waists without any mirror hypothesis or weighted support certificate. Continue the whole metric and tube checks on the current physical inputs.
