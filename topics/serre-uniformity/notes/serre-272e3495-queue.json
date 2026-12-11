@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-all-split-conductor-p-cm-values-are-global-norms-for-p-one-mod-four",
+  "summary": "完整处理 p≡1 mod4、p 在 F 裂时所有基本 CM 域的 KF 范数，含高斯例外。三处由 Legendre 深度恰三及奇次下降消去，二处用互反律，另证明高斯中心值平方类为 −p。",
+  "gap": "这些二次范数在全部实际有理点上恒成立，不能单独排除原点。函数域 Brauer 类是否恒零仍另需证明。",
+  "more": "继续实际 B1 的确定 Rédei 分解及其四次覆盖，不把局部评价零误写为函数域恒零。",
+  "msg": "prove the global norm for every split conductor p CM field when p is one modulo four"
+ }
+]
