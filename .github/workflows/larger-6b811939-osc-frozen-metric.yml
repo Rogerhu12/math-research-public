@@ -1,4 +1,4 @@
-name: Certify moving planar Cauchy latitudes of the actual boosted metric inside the two joining annuli
+name: Transport the actual spatial endpoints through a common-metric planar-oval latitude
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2]
+        part: [0, 1, 2, 3, 4, 5]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -97,93 +97,119 @@ jobs:
           PY_RING_SOURCE
           test "$(git hash-object ring-source.json)" = "f878c3826981e0648a2284cc72efe46b6e441d82"
           python -c "import json,pathlib; pathlib.Path('directed_interior_ring.py').write_text(json.loads(pathlib.Path('ring-source.json').read_text())['directed_interior_ring.py'])"
-          cat > planar_cauchy_latitude.py <<'PY_PLANAR'
-          """Enclose centered planar latitudes of the true fixed boosted metric at three material cuts."""
-          import json, os
+          cat > real_to_oval.py <<'PY_REAL_OVAL'
+          """Connect the real endpoint tangent curves to the verified planar oval at each of the three interior cuts."""
+          import json,os
           from pathlib import Path
-          
           import directed_interior_ring as ring
+          g=ring.g;A=g.A;z=A(0);o=A(1)
+          dot=ring.dot;plus=ring.plus;minus=ring.minus;times=ring.times;norm2=ring.norm2
+          def signed(rec,t,be):
+              T,D,v,dd=rec
+              H=plus(T,times(t,D))
+              sq=t*(1-t)*dd
+              n=(1-sq+2*be*H[1]+be*be).sqrt()
+              if not n>g.ar('.2'):raise ValueError('direction')
+              return v*(H[1]*(sq-2*be*H[1]-be*be)/(n*(1+n))+be/n)
           
-          g=ring.g
-          A=g.A
-          one=A(1)
-          zero=A(0)
-          
-          
-          def circular_speed(data,q):
-              V=ring.point(data,ring.harmonics(q),0,1)[0]
-              return ring.length(V)
-          
+          def beta(data,t):
+              B=g.ar('.28')
+              raw=z;low=z;hi=z
+              for T,D,v,dd in data:
+                  H=plus(T,times(t,D));s=t*(1-t)*dd;r=(1-s).sqrt()
+                  if not r>g.ar('.45'):raise ValueError('weak hemisphere')
+                  raw+=v*H[1]*s/(r*(1+r))
+                  den=g.square(H[0])+g.square(H[2])
+                  low+=v*den/(1+B)**3
+                  hi+=v*den/(r-B)**3
+              if not low>0:raise ValueError('closure derivative')
+              b=g.hi(abs(raw))/g.lo(low)
+              if not b<B:raise ValueError('closure bracket: '+str(b))
+              enc=g.hull(-b,b);slope=g.hull(g.lo(low),g.hi(hi))
+              for _ in range(2):
+                  center=(g.lo(enc)+g.hi(enc))/2;M=sum((signed(rec,t,center) for rec in data),z)
+                  nex=center-M/slope
+                  lower=max(g.lo(enc),g.lo(nex));upper=min(g.hi(enc),g.hi(nex))
+                  if lower>upper:raise ValueError("empty root bracket")
+                  enc=g.hull(lower,upper)
+              return enc
           
           def main():
-              part=int(os.environ['SECTION'])
-              letters=(('0.8',512),('1.6',1024),('2.4',1536))
-              label,count=letters[part]
-              h=one/640
-              state=(one,zero,zero)
-              for i in range(count):
-                  state,_=g.march(*state,i*h,h)
-              data=ring.field_at(state,g.ar(label))
-              cells=4096
-              dq=2*A.pi()/cells
-              # The metric of the plus endpoint is the one true common metric at all
-              # d, including its unknown balanced value. Reflection q -> -q is exact.
-              boxes=[g.hull(i*dq,(i+1)*dq) for i in range(cells//2)]
-              v=[circular_speed(data,q) for q in boxes]
-              L=2*dq*sum(v,zero)
-              k0=2*A.pi()/L
-              if not k0>0 or not k0.is_finite():raise ValueError('length')
-              records=[]
-              for a in ('0','.015','.045'):
-                  eps=g.ar(a)
-                  k=k0*(one+g.hull(-eps,eps))
-                  ks=g.hull(-2*eps*k0**2,2*eps*k0**2)
-                  metr=[A(99),zero,zero,A(99)]
-                  unresolved=0;first=[];excluded=None
-                  def inspect(lo,hi,dep):
-                      nonlocal unresolved,excluded
-                      q=g.hull(lo,hi)
-                      _,_,speed,_,kg,kgq,_,_,K=ring.circle(data,q)
-                      rad=g.square(k)-g.square(kg)
-                      if rad>0:
-                          root=rad.sqrt()
-                          kn=-root
-                          mixed=(kg*ks-k*kgq/speed)/(k*root)
-                          ell=(K+g.square(mixed))/kn
-                          peak=g.hi(abs((kn+ell)/2))+(g.hi(abs((kn-ell)/2))**2+g.hi(abs(mixed))**2).sqrt()
-                          if all(y.is_finite() for y in (rad,root,kn,mixed,ell,peak)) and peak<g.ar('3.014'):
-                              metr[0]=min(metr[0],g.lo(rad));metr[1]=max(metr[1],g.hi(peak))
-                              metr[2]=max(metr[2],g.hi(abs(mixed)));metr[3]=min(metr[3],g.lo(one-g.square(kg/k)))
-                              return
-                      if dep<3:
-                          mid=(lo+hi)/2
-                          inspect(lo,mid,dep+1);inspect(mid,hi,dep+1);return
-                      unresolved+=1
-                      if len(first)<5:first.append([str(q),str(rad)])
-                      if excluded is None:
-                          mid=(lo+hi)/2
-                          _,_,_,_,kg0,_,_,_,_=ring.circle(data,mid)
-                          # This is a genuine pointwise obstruction, only if its interval
-                          # is strictly negative for the maximum curvature of the oval.
-                          rr=g.square(g.hi(k))-g.square(kg0)
-                          if rr<0:excluded=[str(mid),str(rr)]
-                  for i in range(cells//2):inspect(i*dq,(i+1)*dq,0)
-                  records.append(dict(eps=a,all=unresolved==0,unresolved=unresolved,first=first,
-                                      strictNegativeWitness=excluded,acceptedBounds=[str(x) for x in metr]))
-              report=dict(x=label,boost=['.00000176','.00000668'],b='.004',mesh=cells,minimalSubmesh=8*cells,
-                          length=str(L),roundCurvature=str(k0),records=records)
-              Path('planar-cauchy-latitude.json').write_text(json.dumps(report,allow_nan=False)+'\n')
-              print('DIRECTED_PLANAR_LATITUDE',json.dumps(report),flush=True)
-          
+              part=int(os.environ['SECTION']);i0=part//2;end=part%2
+              X=('0.8','1.6','2.4')[i0];iters=(512,1024,1536)[i0];h=o/640
+              st=(o,z,z)
+              for i in range(iters):st,_=g.march(*st,i*h,h)
+              data=ring.field_at(st,g.ar(X))
+              nq=1536;nt=64;dq=2*A.pi()/nq
+              prec=[];cum=[z]
+              for i in range(nq//2):
+                  q=g.hull(i*dq,(i+1)*dq);rec=ring.circle(data,q);prec.append(rec);cum.append(cum[-1]+rec[2]*dq)
+              length=2*cum[-1];ki=2*A.pi()/length;eps=g.ar('.045')
+              def assemble(rec,ss):
+                  T0,T1,v,vq,kg,kgq,kn0,kn1,K=rec;T=(T0,T1)[end];true=(kn0,kn1)[end]
+                  u=ki*ss;theta=A.pi()/2+u+eps*(2*u).sin()/2
+                  O=(theta.cos(),theta.sin(),z);P=(-O[1],O[0],z)
+                  k=ki*(1+eps*(2*u).cos());ks=-2*eps*ki**2*(2*u).sin()
+                  a=k*v;ap=ks*v*v+k*vq
+                  Ot=times(a,P);Ott=minus(times(ap,P),times(a*a,O))
+                  rad=g.square(k)-g.square(kg)
+                  if not rad>0:raise ValueError('certified planar branch')
+                  tar=-rad.sqrt()
+                  return (T,(O,Ot,Ott),v,vq,kg,kgq,true,tar,K)
+              qq=[assemble(rec,g.hull(cum[i],cum[i+1])) for i,rec in enumerate(prec)]
+              fast=[(rec[0][0],minus(rec[1][0],rec[0][0]),rec[2],norm2(minus(rec[1][0],rec[0][0]))) for rec in qq]
+              # At a point with opposing strict endpoint normal signs this entire
+              # noncharacteristic continuation to the selected orientation is impossible.
+              badsign=None
+              for i,rec in enumerate(qq):
+                  if rec[6]*rec[7]<0:
+                      badsign=[i,str(rec[6]),str(rec[7])];break
+              stats=[A(100),A(100),z,A(100)];n=0;bad=0;first=[];bb=z
+              def inspect(qi,ql,qh,t0,t1,be,rec,depth):
+                  nonlocal n,bad
+                  try:
+                      out=ring.cell_metrics(rec,g.hull(t0,t1),be)
+                      if out[0]>0 and out[2]<g.ar('3.014'):
+                          for k,v in enumerate(out):stats[k]=(max if k==2 else min)(stats[k],v)
+                          n+=1;return
+                  except (ArithmeticError,ValueError):pass
+                  if depth>=3:
+                      bad+=1
+                      if len(first)<6:first.append([qi,str(t0),str(t1),str(be)])
+                      return
+                  if depth==1:
+                      tm=(t0+t1)/2
+                      for lo,hi in ((t0,tm),(tm,t1)):inspect(qi,ql,qh,lo,hi,be,rec,depth+1)
+                  else:
+                      qm=(ql+qh)/2
+                      for lo,hi in ((ql,qm),(qm,qh)):
+                          arc=cum[qi]+prec[qi][2]*g.hull(lo-qi*dq,hi-qi*dq)
+                          child=assemble(ring.circle(data,g.hull(lo,hi)),arc)
+                          inspect(qi,lo,hi,t0,t1,be,child,depth+1)
+              if badsign is None:
+                  for k in range(nt):
+                      lo=A(k)/nt;hi=A(k+1)/nt
+                      try:be=beta(fast,g.hull(lo,hi))
+                      except (ValueError,ArithmeticError) as exc:
+                          bad+=len(qq)
+                          if len(first)<6:first.append([k,str(exc)])
+                          continue
+                      bb=max(bb,g.hi(abs(be)))
+                      for i,rec in enumerate(qq):inspect(i,i*dq,(i+1)*dq,lo,hi,be,rec,0)
+              rep=dict(x=X,end=end,angular=nq,time=nt,epsilon='.045',sameTrueOrientationWitness=badsign,
+                       complete=badsign is None and bad==0,unresolved=bad,leaves=n,first=first,
+                       maxClosingShift=str(bb),acceptedBounds=[str(v) for v in stats])
+              Path('real-to-oval.json').write_text(json.dumps(rep,allow_nan=False)+'\n')
+              print('DIRECTED_REAL_TO_OVAL',json.dumps(rep),flush=True)
           if __name__=='__main__':main()
-          PY_PLANAR
-          python -m py_compile directed_geometry.py actual_endpoints.py directed_interior_ring.py planar_cauchy_latitude.py
+          PY_REAL_OVAL
+          python -m py_compile directed_geometry.py actual_endpoints.py directed_interior_ring.py real_to_oval.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0
       - name: Verify curvature margins for all angular labels and every admitted balanced boost
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(['python','planar_cauchy_latitude.py'])
+          p=subprocess.Popen(['python','real_to_oval.py'])
           while True:
               try: rc=p.wait(timeout=2800);break
               except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
@@ -192,6 +218,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: planar-physical-latitude-${{ matrix.part }}
-          path: planar-cauchy-latitude.json
+          name: true-endpoint-to-interior-oval-${{ matrix.part }}
+          path: real-to-oval.json
           retention-days: 30
