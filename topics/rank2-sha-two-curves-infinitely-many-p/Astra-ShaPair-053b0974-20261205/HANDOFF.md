@@ -56,6 +56,10 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 [全证](results/R57-514.md)。整个 Heegner 轨道的 r² 值两两不同。按常数扭的两种符号配对，行列式差的最小赋值恰是 E219 有理点在 Q_q 的局部化指数长度，至多一对不取等。任意两对可整恢复原两点对数。
 
+## R515 — 检出的类群特征上整个通常 q 主部为零
+
+[全证](results/R57-515.md)。核对 Nekovář 欧拉系统显式上界的七个常数，研究素数本身分歧时也均无损失。所有检出的分量在每层通常 Selmer 秩一，Ш[q∞] 为零。移到 E219 后它们属于常数扭扩张的负号部分。
+
 ## 文献与同步
 
 [Source92六渠道审计](notes/source92-six-channel-external-audit-and-prime-variable-tests.md)含arXiv、已刊、Hexagon、Zenodo、作者GitHub、openai/math。后续root核JIMJ正负local lines及Cor4.11(i)全证、AHII 3.6/4.2/4.3/5.2/5.3原始控制、ICM1978 §2A Cor2、Bannai–Kobayashi 1.17、Pollack–Weston 4.9/4.10 proof fn1。Jaswal预印本不作未证whole输入。未找到已完成原无限p定理。
@@ -64,6 +68,6 @@ R499–503：在 3 有 Frobenius 边界的闭循环，经 X₀(96) 八重无分�
 
 终端间歇中断，改用可用接口同步小文本。共享限流期间保留全证，恢复后逐条登记。
 
-下一步：研究这组逐素位比较能否作用在原严格 Selmer 的对偶上，排除只有有理点指标的情形。
+下一步：检查能否用同一辅助场的非平凡交叉扭把局部基的比较传入正号部分，后者含原有理曲线。
 
-最近读点：50413457b1df05c279431b809348e31ba37e32b6
+最近读点：052176e3c13d8a82424a8b84be1ff98934c4699e
