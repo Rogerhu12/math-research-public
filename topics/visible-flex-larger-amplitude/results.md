@@ -449,3 +449,5 @@
 - [R1932](results/R1932-exact-total-area-on-the-thick-two-diagonal-motion.md) Constant total area, two ppm diagonals and whole reach on one closed movie.
 
 - [R2051](results/R2051-signed-height-recovery-and-physical-rim-drift-on-the-actual-resonant-disk.md) Both signed Darboux fits restore real closed positions. The denser checks give 783.62 and 257690.85 ppm, with largest loss near the cap join.
+
+- [R2094](results/R2094-gaussian-curvature-in-the-shared-initial-form-solve.md) The third solve has measured operator peaks below .737 ppm at half and final time. Interpolation still exceeds 11 ppm.

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a533aabbdeaf03819421949b0867d67293a693bc
+Latest README comparison: ba631b351ec7e030b299a0e23ae265a1e4efdb18
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ad213e9e57aebe428becf530f48723ed466381ba/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -23,3 +23,5 @@ Latest README comparison: a533aabbdeaf03819421949b0867d67293a693bc
 [R1932](results/R1932-exact-total-area-on-the-thick-two-diagonal-motion.md) Constant total area, two ppm diagonals and whole reach on one closed movie.
 
 [R2051](results/R2051-signed-height-recovery-and-physical-rim-drift-on-the-actual-resonant-disk.md) Both signed Darboux fits restore real closed positions. The denser checks give 783.62 and 257690.85 ppm, with largest loss near the cap join.
+
+[R2094](results/R2094-gaussian-curvature-in-the-shared-initial-form-solve.md) The third solve has measured operator peaks below .737 ppm at half and final time. Interpolation still exceeds 11 ppm.
