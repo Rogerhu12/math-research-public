@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：74c3224ef85d22b48bea10453ac742a7e5888263
+最近读过的提交：74ae9651dc91fb39c6f83d6bbc8736fb08e46cab
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -52,3 +52,7 @@
 ### R2034：The fixed square of the two directed Selmer coefficients and the full wild companion norm
 
 两条原有向 Selmer 行的平方仅差一个固定非零有理数。完整野层点商范数、两秩零 Rubin 行的增广归一及原单 theta 同时给出整条函数等式；利用两研究素数的深原始周期和每个惯素处首个实际非零系数，使标尺下降到有理数。允许底层两行均为零。[完整证明](results/R2034-the-fixed-square-of-the-two-directed-selmer-coefficients-and-the-full-wild-companion-norm.md)。
+
+### R2035：The single companion line on mixed wild layers and its interpolation in each prime
+
+固定任意多个惯素数奇野层，另选第三类素数作两次真实辅助导数，证明交换伴点非零时同角色点空间恰一维、互补投影为零。商的复共轭相位与高度比例常数均固定。再加任一新野素时可用同一组全局 Kummer 评价作分式插值，含旧非平角色的原点和例外专化。[完整证明](results/R2035-the-single-companion-line-on-mixed-wild-layers-and-its-interpolation-in-each-prime.md)。

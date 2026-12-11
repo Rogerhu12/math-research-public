@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2035（The single companion line on mixed wild layers and its interpolation in each prime）**。固定任意多个惯素数奇野层，另选第三类素数作两次真实辅助导数，证明交换伴点非零时同角色点空间恰一维、互补投影为零。商的复共轭相位与高度比例常数均固定。再加任一新野素时可用同一组全局 Kummer 评价作分式插值，含旧非平角色的原点和例外专化。[完整证明](results/R2035-the-single-companion-line-on-mixed-wild-layers-and-its-interpolation-in-each-prime.md)。
+
 - **R2034（The fixed square of the two directed Selmer coefficients and the full wild companion norm）**。两条原有向 Selmer 行的平方仅差一个固定非零有理数。完整野层点商范数、两秩零 Rubin 行的增广归一及原单 theta 同时给出整条函数等式；利用两研究素数的深原始周期和每个惯素处首个实际非零系数，使标尺下降到有理数。允许底层两行均为零。[完整证明](results/R2034-the-fixed-square-of-the-two-directed-selmer-coefficients-and-the-full-wild-companion-norm.md)。
 
 - **R2033（The exact adjoint Hecke value in every sixfold physical Hermitian norm）**。比较同一原 Gram 与 Bannai–Kobayashi 原定理在所有普通分裂旧射线的两个 Euler 因子，将上一稿的有限 Hecke 临界值和逐个 Fourier 分离到唯一 η144^−2 角色。2、3、5 的全部局部项在 6 倍角常定，得到完整 G_n/G_0=(n+1)! c^n L(1,Ad f_n)/L(1,Ad f_0) 及消周期的二倍角比。 全部比例降到正有理数，2、3 亦只有固定分母；以初等格点角估算及 Euler 正性精确给出清分母整数的总对数到 O(log log n)。[完整证明](results/R2033-the-exact-adjoint-hecke-value-in-every-sixfold-physical-hermitian-norm.md)。
