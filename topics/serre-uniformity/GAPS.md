@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+**R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances**（已证明）：[完整证明](results/R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances.md)。固定一个非裂正规化子素数，所有非纯量范数 −1 粘合在 K 上是同一个无极化曲面。几何主极化恰 (p−(−1/p))/4 类，粗模点全有理而无一能在实数上实现。显式构造 (p−1)/2 个不同有理形式并算出它们之间的全部有理同源及有理极化度。
+
+几何主极化个数无界并不违背已知无条件结果。缺少适用于同一无极化曲面所有这些极化的一致性约束。
+
 **R2119-non-cm-spectra-in-the-single-quartic-type-without-a-pole-by-the-two-unipotent-classes**（已证明）：[完整证明](results/R2119-non-cm-spectra-in-the-single-quartic-type-without-a-pole-by-the-two-unipotent-classes.md)。任意非 CM 原点、无极点假设，p≡3 mod 4 时用两个幺幂类之差单独选出四次离散型。取本原旋转角的并集可强迫 ≥p^{1/2−o(1)} 个不同非 CM 复本征系统；固定一个本原角也有对数下界。p≡1 的四次主系列同样成立。
 
 四次型内的系统未必包含指定的 CM 新形式。小阶角和实际极点上的逐形式结论仍须分开。

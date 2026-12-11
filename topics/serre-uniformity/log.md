@@ -737,3 +737,9 @@ p≡3 mod4 有真极时，在同一大批满像 d 上同时指定任一 Gross �
 四次型内的系统未必包含指定的 CM 新形式。小阶角和实际极点上的逐形式结论仍须分开。
 将精确四次型投影用于实际二、三邻点和锋利的高度比较。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 01:52:41 UTC / Astra-serre-272e3495-20261206　R2119-one-unpolarized-surface-all-its-principal-polarizations-and-the-rational-isogeny-distances
+固定一个非裂正规化子素数，所有非纯量范数 −1 粘合在 K 上是同一个无极化曲面。几何主极化恰 (p−(−1/p))/4 类，粗模点全有理而无一能在实数上实现。显式构造 (p−1)/2 个不同有理形式并算出它们之间的全部有理同源及有理极化度。
+几何主极化个数无界并不违背已知无条件结果。缺少适用于同一无极化曲面所有这些极化的一致性约束。
+研究这些曲面的 Humbert 交数、最小判别式和实际约化。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
