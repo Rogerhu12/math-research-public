@@ -1351,15 +1351,17 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     k=np.asarray(TIMES);times=np.unique(np.r_[k,(k[:-1]+k[1:])/2])
     y,v=np.meshgrid(np.unique(np.r_[.001,.008,.029,.102,.26,.55,.75,.97,.997,(np.arange(9)+.419)/9]),(np.arange(21)+.229)/21,indexing='ij')
     xy=np.c_[y.ravel(),v.ravel()]
-    def fit_registered_patches(body,pole):
+    def fit_registered_patches(body,pole,sigma=0.,held=None):
         from r940_fit_rigid_copies_of_the_true_initial_material_disks_and_one_common_spatial_rotation_on_both_closed_fifth_sphere_hemispheres import evaluate_on_returned_cap
         filename='actual_initial_disk_copies_and_their_shared_physical_rotation_over_both_caps.json'
+        if sigma:filename='a_common_flattened_initial_patch_and_its_own_induced_metric_over_the_actual_fifth_sphere.json'
         target=output/filename
         selected=report.get('selected_new_world')
         row=report.get('new_free_initial_worlds',{}).get(selected,{})
         key=hashlib.sha256(json.dumps([identity,report['parent'],report['selected_radial_coefficients'],
             row.get('actual_knot_coefficients'),row.get('signed_hemisphere_axis_table'),row.get('accepted_real_factor'),
-            row.get('accepted_substeps',1),report.get('new_free_initial_worlds',{}).get('local_world_balls')],sort_keys=True,separators=(',',':')).encode()).hexdigest()
+            row.get('accepted_substeps',1),report.get('new_free_initial_worlds',{}).get('local_world_balls'),sigma,
+            [held.get('attained_gain'),held.get('quaternions_scalar_first'),held.get('material_disks')] if held else None],sort_keys=True,separators=(',',':')).encode()).hexdigest()
         stored=[]
         for fpath in ([target] if target.exists() else [])+list(auxiliary.rglob(filename)):
             data=json.loads(fpath.read_text())
@@ -1368,7 +1370,14 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         def write(data):
             data['parent_world_fingerprint']=key
             temp=target.with_suffix('.tmp');temp.write_text(json.dumps(data));temp.replace(target)
-        if prior and prior.get('completed'):write(prior);return
+        def continue_initial(data):
+            if sigma or not data.get('completed') or not data.get('peak'):return
+            gain=data.get('attained_gain',0.);index=data['gains'].index(gain)
+            g,k,d,c=data['peak'][index]
+            if g>1.e-6 or k>1. or d>1. or c>0.:
+                fit_registered_patches(body,pole,.25,data)
+        if prior and prior.get('completed'):
+            write(prior);continue_initial(prior);return
         def registered(t,sites):
             sites=np.asarray(sites);out=np.empty((len(sites),6,3));inside=sites[:,0]<1.
             ids=np.flatnonzero(inside)
@@ -1388,8 +1397,9 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         for a in row.get('trials',[]):
             if a.get('factor')==row.get('accepted_real_factor'):hints=a.get('true_material_hotspots',[]);break
         extra=[q[1:] for q in hints[::max(1,(len(hints)+47)//48)]]
-        result=evaluate_on_returned_cap(registered,cylinder,times,bank.RNEW,extra,write,prior)
-        print('ATTAINED COMPLETE HEMISPHERES AND RIGID MATERIAL PATCHES',result.get('attained_gain'),result.get('peak'),flush=True)
+        result=evaluate_on_returned_cap(registered,cylinder,times,bank.RNEW,extra,write,prior,held,field.L[0],sigma)
+        print('ATTAINED COMPLETE HEMISPHERES AND RIGID MATERIAL PATCHES',sigma,result.get('attained_gain'),result.get('peak'),flush=True)
+        continue_initial(result)
 
     def verify_saved_world(body,pole,info,typ,name,factor):
         new,final_pole=view(body,pole,info,info[name],typ,factor)
