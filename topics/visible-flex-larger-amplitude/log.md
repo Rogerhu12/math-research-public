@@ -477,3 +477,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1783. Four forward and reverse physical continuations preserved the angular metric and centrally joined waist jets on their sampled grids. The reconstructed radial and mixed rows still exceed tolerance.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1785. constructs exact common-metric collars on both four-turn rims with localized negative curvature, preserving the full closed geometric bounds and both curved polar disks.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1814. Tested four complete centrally inverted sphere fits with free poles and a physical intermediate chord schedule.
