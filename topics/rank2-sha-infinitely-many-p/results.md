@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2104（Minimal analytic rank beyond bounded index by an exact squarefree angular inverse）**。在两种研究素数及任意导子 P=p^k 上，补偿 CM 角色只要局部核不超过 P^{1/3−ε}，整条指定轨道上每项均有符号预定的最小解析秩。一个截断于平方自由支撑的有限多项式严格消去短方向，负号一导只多留素数幂项，故无需小素相位的任何假设。[完整证明](results/R2104-minimal-analytic-rank-beyond-bounded-index-by-an-exact-squarefree-angular-inverse.md)。
+
 - **R2103（The complete ordinary linear coefficient as a residue on one fixed elliptic curve）**。固定 $Y:X_1(N)\to E_{2025}$，以整系数原函数 $dZ=x\omega$ 的盘留数给出原普通一导 $\Lambda_p^*$ 的全精度定权等式。规范 Frobenius 的微分迹把留数泛函乘以单位根，精度 $p^{k+1}$ 仅需 $p^k+O(k+1)$ 阶极部。首位化为 $B(\mathbf F_{p^2})$ 的真实超奇异像残数与唯一极阶 $p$ 的显式多项式原函数。尚需在某精度证明该和非零。[完整证明](results/R2103-the-complete-ordinary-linear-coefficient-as-a-residue-on-one-fixed-elliptic-curve.md)。
 
 - **R2102（One residual Selmer space in entire families of finite Tate–Shafarevich groups of analytic ranks zero and one）**。真有限角 ψ_{1/225}η⁻¹ 与原 E225 的残余表示相同。惯性奇层的有限变曲 Sha[𝔓] 正好是原整个 Selₚ，所有负号层只改变一条局部线并除去一个 Mordell–Weil 方向。统一诱导表示的完美双曲局部配对给两条整 Λ 线；饱和点线、每一固定厚度和全部深层 Smith 指数有统一描述。惯性正层有限总长的截距上界原中心 Selmer 秩。[完整证明](results/R2102-one-residual-selmer-space-in-entire-families-of-finite-tate-shafarevich-groups-of-analytic-ranks-zero-and-one.md)。

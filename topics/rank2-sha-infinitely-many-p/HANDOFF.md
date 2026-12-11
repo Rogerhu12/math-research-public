@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ce6ea795582c8b695271a0d8684ccc56e1cbc3a7
+最近读过的提交：7fa2bfafdc33fff5412cc11711e39f9abb4449a9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -22,10 +22,6 @@
 
 ## 新增数学结论
 
-### R2100：The exact local denominator exponent and the zero convergence radius at each visible exterior prime
-
-在每个使某 $v_\beta Q_n\ne0$ 的固定外部分裂素数 $l$ 上，二元 cusp 乘积的层一致估计与整带面积给出 $\max_{n\le x}|v_\beta Q_n|=x^{1/2+o(1)}$。反演两个乘积后严格转到两指数级数，各自的前 $x$ 项总分母在 $l$ 的阶为 $x^{3/2+o(1)}$，收敛半径零。[完整证明](results/R2100-the-exact-local-denominator-exponent-and-the-zero-convergence-radius-at-each-visible-exterior-prime.md)。
-
 ### R2101：Two calibrated wild characters and the global circular unit of the ratio of two rank-two sections
 
 两条真秩二曲线的原质量单位在一侧两种固定校准同时消失，等价于三个明确的 Wieferich 同余。在全分点的范数方向，给出每层正实圆分单位的无分母等式和固定的整群环因子；惯性首除法与分裂二次除法都得到非零的全局 Kum(p)，分裂标尺精确对上原定向单位的一导。[完整证明](results/R2101-two-calibrated-wild-characters-and-the-global-circular-unit-of-the-ratio-of-two-rank-two-sections.md)。
@@ -37,3 +33,7 @@
 ### R2103：The complete ordinary linear coefficient as a residue on one fixed elliptic curve
 
 固定 $Y:X_1(N)\to E_{2025}$，以整系数原函数 $dZ=x\omega$ 的盘留数给出原普通一导 $\Lambda_p^*$ 的全精度定权等式。规范 Frobenius 的微分迹把留数泛函乘以单位根，精度 $p^{k+1}$ 仅需 $p^k+O(k+1)$ 阶极部。首位化为 $B(\mathbf F_{p^2})$ 的真实超奇异像残数与唯一极阶 $p$ 的显式多项式原函数。尚需在某精度证明该和非零。[完整证明](results/R2103-the-complete-ordinary-linear-coefficient-as-a-residue-on-one-fixed-elliptic-curve.md)。
+
+### R2104：Minimal analytic rank beyond bounded index by an exact squarefree angular inverse
+
+在两种研究素数及任意导子 P=p^k 上，补偿 CM 角色只要局部核不超过 P^{1/3−ε}，整条指定轨道上每项均有符号预定的最小解析秩。一个截断于平方自由支撑的有限多项式严格消去短方向，负号一导只多留素数幂项，故无需小素相位的任何假设。[完整证明](results/R2104-minimal-analytic-rank-beyond-bounded-index-by-an-exact-squarefree-angular-inverse.md)。
