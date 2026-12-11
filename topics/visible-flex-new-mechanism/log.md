@@ -202,3 +202,5 @@
 - B [同一硬标的两端整球度量](results/R940-one-marked-ball-excludes-every-registration-of-the-broad-rolling-sphere-fixing-that-mark-at-2500-parts-per-million.md)严排广口卷盘及只改南法支撑的候选：初半径1.30附近真高斯面积亏 $>.07545584$，任固定该标的登记均须 $\epsilon>.0025$。
 
 - A 在 .github/workflows/ 增加 analytic-oval-support-and-common-area-potential.yml，用于在同一水平支撑实物上联解全帽 Hessian 方程、一个共同 profile 和自由总面积，保持极点三阶势正则及高斯二阶相容。
+
+- A [旧固定极点不可达整管](results/R940-the-fixed-polar-jet-of-the-cubic-tensor-family-exceeds-the-reach-curvature-bound.md) 旧张量极点 K∈[-17.644231,-17.644230]，腰直径强制 |K|≤12.585086，故不得冻结此 profile 求精确或趋零精化，已换可调共同极点数据。
