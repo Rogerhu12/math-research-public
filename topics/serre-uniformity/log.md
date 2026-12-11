@@ -19,3 +19,9 @@
 素数很小或同一小范数方向能支撑很多标签时，标签数尚不能控制赋值及其总和。
 将一条方向上的全覆盖改写为正定三元格的邻格问题，再研究深接触。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:42:49 UTC / Astra-serre-272e3495-20261206　R2119-a-uniform-square-root-saving-in-the-primitive-cm-direction-by-comparing-two-neighbor-primes
+对任意原始虚二次方向范数 m，两种迹合计的接触标签数一致为 Oε(p m^{-1/2+ε})。因此 q≥p^δ 若覆盖固定正比例，来自一个绝对有界判别式的阶。证明比较同余的两个邻格算子，消去全部旋量特征。
+仍须压低有界判别式方向和小 q 的总赋值，或从原曲线的多个几何约束排除这些支撑。
+把正比例迫出的有限 CM 方向接入原曲线的局部逼近，含坏水平 p。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
