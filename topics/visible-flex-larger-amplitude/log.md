@@ -405,3 +405,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1735. Three complete low-mode position searches miss the fixed metric, and opposite definiteness at the waist rules out an exact path for all three frozen pairs.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1778. Two finite tangent angles force a rotational shell even with flat intervals. All six full inverse designs miss the curvature and Gram targets.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1752. Corrected the full physical waist-axis initialization on the original frozen fields and used actual world-frame variations to optimize the two-ended metric, curvature and pose.
