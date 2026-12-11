@@ -145,3 +145,9 @@
 单一 CM 纤维的大高度估计在 H 接近 p 时不够。须让不同同源商在同一批 CM 目标上重复产生接触。
 取许多高斯分裂小素数的平方自由乘积，按反平方根分配 CM 导子权重，按所有循环子群求和。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 04:06:36 UTC / Astra-serre-272e3495-20261206　R2119-uniform-saving-for-all-outside-inertia-by-summing-the-split-isogeny-kernels
+用许多互素循环同源商同时逼近多个高斯 CM 目标，证明实际外型阶四分歧的全指数总和 W_out≪H exp(−c√log p/loglog p)。不再要求 H/(p log p) 趋于无穷。每个辅助分裂素数的两条稳定核都回到同一批目标，损失与增益已对实际标架逐项核算。
+统一的次线性分歧界尚不排除违反弱 Szpiro 界的序列。须把同一序列在所有高度上的导子和根基限制转化成无条件矛盾。
+推导无高度假设的三元组和扭曲导子界，检查多导子放大在更一般加权族上的极限与能否控制实际原点。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
