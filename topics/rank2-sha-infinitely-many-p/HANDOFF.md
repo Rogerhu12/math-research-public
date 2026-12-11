@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：707534e3495296484862bd91ae10eef76ea2ab89
+最近读过的提交：ec1a914be6eab97d0f949423e4e401ebd46f0d8f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1868：Two skew matrices give all the actual inert derivatives up to one scalar
-
-两张由原局部化和放宽条件构成的反对称矩阵，用同一个标量给出一切惰性平方自由导数和原对数读值。所有支撑共用两阵，包含深驯惯性，非零三重矩的第二因子也已确定。[完整证明](results/R1868-two-skew-matrices-give-all-the-actual-inert-derivatives-up-to-one-scalar.md)。
 
 ### R1869：Fixed marked generators with no moving index and the discriminant support of the actual inverse
 
@@ -47,3 +43,7 @@
 ### R1874：The exact law of the reciprocal Heegner matrix and four primes suffice
 
 同一张导子与读值素数表已够检验导子389的原通常主部。有限时得到真实矩阵的精确逐次分布、最小行列式赋值和达到比例。四枚变动素数在充分高精度的成功率至少为一减常数除以研究素数。[完整证明](results/R1874-the-exact-law-of-the-reciprocal-heegner-matrix-and-four-primes-suffice.md)。
+
+### R1875：Large final rank with all first edges and actual path multiplicities in one-line transport packets
+
+同一起点的全部首边与 Spin 返回路径以实际整数重数合并。终点仅记录模 r 运输和在一条全局固定线上的模 r² 作用，不再记录 p 运输；无限个共同长度上，完整 Λ 求和后仍保留至少 r 的 1/2−ε 次幂的常数倍秩，且每个非零包的原路径数无界。[完整证明](results/R1875-large-final-rank-with-all-first-edges-and-actual-path-multiplicities-in-one-line-transport-packets.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1875（Large final rank with all first edges and actual path multiplicities in one-line transport packets）**。同一起点的全部首边与 Spin 返回路径以实际整数重数合并。终点仅记录模 r 运输和在一条全局固定线上的模 r² 作用，不再记录 p 运输；无限个共同长度上，完整 Λ 求和后仍保留至少 r 的 1/2−ε 次幂的常数倍秩，且每个非零包的原路径数无界。[完整证明](results/R1875-large-final-rank-with-all-first-edges-and-actual-path-multiplicities-in-one-line-transport-packets.md)。
+
 - **R1874（The exact law of the reciprocal Heegner matrix and four primes suffice）**。同一张导子与读值素数表已够检验导子389的原通常主部。有限时得到真实矩阵的精确逐次分布、最小行列式赋值和达到比例。四枚变动素数在充分高精度的成功率至少为一减常数除以研究素数。[完整证明](results/R1874-the-exact-law-of-the-reciprocal-heegner-matrix-and-four-primes-suffice.md)。
 
 - **R1873（The one-sided vanishing density of the two cubic Robert cups and the usual primary corank）**。在不预设通常 Selmer 局部化的单侧标记素数中，计算两枚原三次 Robert 杯积之差消失的精确相对密度及全深极限；指数为通常主部余秩，有限时首常数还读出局部 Mordell–Weil 指数与通常主部阶。[完整证明](results/R1873-the-one-sided-vanishing-density-of-the-two-fixed-cubic-robert-cups-and-the-usual-primary-corank.md)。
