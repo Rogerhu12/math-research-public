@@ -7,13 +7,107 @@ permissions:
   contents: read
   actions: read
 jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=5ce73dc421164969411c7d2392fa3d1cd22f344f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - name: Respect the recorded GitHub installation reset before fetching shared inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          reset=1797026189
+          now=$(date -u +%s)
+          if (( now < reset + 8 )); then sleep "$((reset + 8 - now))"; fi
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16543322183
+          run-id: 48822680241
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/.
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16564940522
+          run-id: 48861312636
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/mother
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16564689306
+          run-id: 48866342656
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fine
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16567381659
+          run-id: 48870649110
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/spaces
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571105817,16569283810
+          run-id: 48876984192
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/.
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16572830589,16572787483,16572652407,16572602649,16572482685,16572407887,16572313285,16572088175,16572058272,16571922812,16571887775,16571848379,16571648433,16571643450,16571408734,16571164096,16571084169,16571034169,16570939533,16570729607,16570529112,16570429476,16570284860,16570279920
+          run-id: 48881638158
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/prior195
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571807263,16570448853,16570209341,16572181989,16572431245,16572471754
+          run-id: 48880293674
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/.
+      - name: Restore the verified native-material reader once
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin cb7ae7ead55d0bc6534eafa8f603c4a928daa832
+          git -C "$RUNNER_TEMP/readout-repo" show cb7ae7ead55d0bc6534eafa8f603c4a928daa832:topics/visible-flex-larger-amplitude/scripts/current-matrix-launch.json > prior.json
+          test "$(git hash-object prior.json)" = b4f0b872a8e986343831d23d7a1704c525d1041e
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shared-fourth-196-calculation-input
+          path: |
+            ${{ runner.temp }}/coupled-state.npz
+            ${{ runner.temp }}/mother/coupled-state.npz
+            ${{ runner.temp }}/fine/coupled-state.npz
+            ${{ runner.temp }}/spaces/geometry-spaces.npz
+            ${{ runner.temp }}/prior.json
+            ${{ runner.temp }}/prior195/fourthreach*.json
+            ${{ runner.temp }}/correction*.npz
+            ${{ runner.temp }}/fourth-candidate-*-chart-*.npz
   science:
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
-        level: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+        level: [1,2,4,5,6,9,10,11,12,13,14,15,17,18,22,23]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -33,39 +127,8 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          artifact-ids: 16543322183
-          merge-multiple: true
-          run-id: 48822680241
-          github-token: ${{ github.token }}
+          name: shared-fourth-196-calculation-input
           path: ${{ runner.temp }}
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16559207500
-          merge-multiple: true
-          run-id: 48850452868
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16564940522
-          merge-multiple: true
-          run-id: 48861312636
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/mother
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16564689306
-          merge-multiple: true
-          run-id: 48866342656
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/fine
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16567381659
-          merge-multiple: true
-          run-id: 48870649110
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/spaces
       - name: Restore the fixed R2142 basis and all-time curvature data
         shell: bash
         run: |
@@ -616,43 +679,54 @@ jobs:
               print('CORRECTION_SHA256',side,hashlib.sha256(Path(path).read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           CORRECTION_WORD
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: spatial-alljets-190-*
-          run-id: 48876984192
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: spatial-whole-191-*
-          run-id: 48877817806
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/prior191
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: spatial-fourth-195-*
-          run-id: 48881638158
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/prior195
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: fine-sphere-fourth-signed-jets-*
-          run-id: 48880293674
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/.
       - name: Certify the remaining fourth-level roots using the full convex perturbation set
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cp prior191/whole.py .
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin cb7ae7ead55d0bc6534eafa8f603c4a928daa832
-          git -C "$RUNNER_TEMP/readout-repo" show cb7ae7ead55d0bc6534eafa8f603c4a928daa832:topics/visible-flex-larger-amplitude/scripts/current-matrix-launch.json > prior.json
-          test "$(git hash-object prior.json)" = b4f0b872a8e986343831d23d7a1704c525d1041e
+          cat > whole.py <<'REGULAR_ROOT_WORD'
+          """Enclose the redesigned sphere's curvature directly on every original material root."""
+          from pathlib import Path
+          import os,sys,json,ctypes,hashlib
+          import numpy as np
+          s=json.loads(Path("prior.json").read_text())["coupled.py"]
+          s=s[:s.index("import urllib.request")]+s[s.index("def exact("):s.index("def trigs(")]
+          s=s[:s.index("    z=get_file(")]+'    z=Path("coupled-state.npz").read_bytes()\n'+s[s.index("    assert hashlib.sha256(z)"):]
+          exec(s)
+          def run(section):
+              x,y,U,V,wt,seam=loadbody()
+              G=angles(12);wa=np.array([a[0] for a in G]);f,g=[np.vstack([a[1][j] for a in G]) for j in range(2)]
+              lib=ctypes.CDLL("./curv.so");ck=lib.run
+              pt=np.ctypeslib.ndpointer(dtype='float64',flags='C_CONTIGUOUS')
+              ck.argtypes=[pt,pt,pt,pt,ctypes.c_int,pt,pt];ck.restype=None
+              out=[];hashes=[]
+              for side,(r,body) in enumerate(((x,U),(y,V))):
+                  path=Path('correction%d.npz'%side);hashes.append(hashlib.sha256(path.read_bytes()).hexdigest())
+                  with np.load(path,allow_pickle=False) as a:
+                      b=a['bounds'].copy()
+                      assert b.shape==(2,12,len(r)-1,12,5,3) and np.all(b[0]<=b[1]) and np.isfinite(b).all()
+                  for j in range(section,len(r)-1,24):
+                      for t in range(3):
+                          a,wr=finite_radial(r,body[t],j,side,V[t],seam)
+                          nr=len(wr);A=np.empty((12,26,51,nr,5,3))
+                          for h in range(3):
+                              for k in range(5):
+                                  tab=g if (h==1)^(k in (1,3)) else f
+                                  arr=a[:,:,k+1,h]@tab.T
+                                  A[:,:,:,:,k,h]=arr.reshape(26,nr,12,51).transpose(2,0,3,1)
+                          assert np.max(abs(A))<100 and wt[t].min()*wa.min()*wr.min()>1.e-12
+                          for q in range(12):
+                              dc=np.ascontiguousarray(b[:,t*4:t*4+4,j,q].transpose(1,0,2,3))
+                              z=np.zeros(5);ck(A[q],wt[t],wa[q],wr,nr,dc,z)
+                              out.append([side,j,t,q,*z.tolist()])
+                      zz=np.array(out)
+                      print('JOINT_ROOTS',section,side,j,len(zz),int(np.sum(zz[:,6]==0)),int(zz[:,6].sum()),flush=True)
+                      doc=dict(section=section,input_sha256=hashes,columns=['side','radial','slab','q_sector','nodes','accepted_leaves','open_leaves','depth','minimum_pass'],roots=out)
+                      Path('allcurv%02d.json'%section).write_text(json.dumps(doc,allow_nan=False,separators=(',',':')))
+              z=np.array(out)
+              print('CONE_COVER',section,len(z),int(np.sum(z[:,6]==0)),int(z[:,5].sum()),int(z[:,6].sum()),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          REGULAR_ROOT_WORD
           cat > joint4.cpp <<'FOURTH_JOINT_KERNEL'
           #include <array>
           #include <algorithm>
@@ -922,7 +996,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spatial-final-196-${{ matrix.level }}
+          name: spatial-recovered-196-${{ matrix.level }}
           path: |
             ${{ runner.temp }}/refine4.py
             ${{ runner.temp }}/joint4.cpp
