@@ -8,17 +8,15 @@
 
 ## A root　整盘真实共同度量
 
-[四根修正全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一256段D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[两盘能量实物导数](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)对任意共同g和固定上盘与腰钟做能量检验，[整盘能量实物定价](notes/R940-the-actual-dense-caps-and-the-two-disk-energy-price-of-the-physical-repair.md)已严格排ε≤.00575079880，须真改端点。
+[实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
 
-[整盖正则保角坐标](results/R940-a-regular-logarithmic-disk-a-linear-conformal-system-and-an-exact-finite-Gram-test.md)与[共同密度完整消元](results/R940-eliminating-the-whole-common-density-with-sharp-area-and-length-windows.md)把同一半径的全相谱给成标量窗，可兼顾精确面积及镜长。[起伏实纬圈整管与双消元](results/R940-the-actual-horizontal-normal-curvature-on-nonplanar-material-latitudes-and-two-eliminated-scales.md)允许纬圈高度不齐，按实际水平切向验管。[极点输运与实腰修正](results/R940-polar-orthogonal-frame-transport-with-exact-waist-jet-repair-and-a-global-metric-bound.md)从极点重建与修腰，残差积分直接界整球度量。所有近似都要另查实际物。
+[改变两实端](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 九时全谱.044061、焦.967022、初半径1.482532。[实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 谱.028064、焦1.068。[保角密度与改形能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 九时谱.045528；新四根实物八迹三轮最低.99998324，延拓偏差待另算，对第三轮实物重新求整谱。
 
-[四根实端改物](notes/R940-restoring-the-real-angle-and-changing-the-physical-four-target-disk-with-an-interior-shape-price.md) 恢复后在新端点九时整谱.044061、焦.967022、初半径1.482532，正四列同升维。 [实际九频极张量](notes/R940-the-nine-mode-compatible-pole-and-the-actual-period-eight-free-angle-continuation.md) 整17时谱.028064、焦1.068，另度量势Cartesian自由角末谱1.00735。
+[五频弧长真腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 平面管>.32059，任整补按原腰钟两签>.90403715，鞍镜下异像。[两镜标架实重建](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 同轴实谱.271813，异向极.320873。直接解带极点Hessian及腰二喷的三维坐标。
 
-[五频弧长新腰](results/R940-a-five-mode-intrinsic-curvature-oval-for-the-two-mirror-reconstruction-has-both-large-material-signs.md) 全时平面管>.32059，保腰钟的任意整补两号>.90403715；若有中央反演、水平镜且腰处严格鞍，另全相异像。
+[共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。
 
-[同半径密度与整盘能量](notes/R940-the-common-log-density-on-actual-corrected-disks-and-the-first-minimized-boundary-matrix-motion.md) 新共同密度九时谱.045528，消去该密度同半径仍≥.04166。二次改实盘八迹最小能量升至.99894，独网焦.96463。
-
-[整盘实输运](notes/R940-reconstructing-the-whole-physical-sphere-from-the-fitted-shape-fields-with-both-mirror-closures.md) 首84步后实腰修正1.274、全谱5.605；新物同时付两轴角及位移闭合。
+[起伏真纬圈](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 经33+39步后前段实谱.076217、焦.97458，末段嵌套比1.005602；从前段释放极高及定行列式极喷。
 
 [全部当前证明与计算入口](open.md)。全域同一g的1ppm及冻结加密仍欠。限流与执行重置后已恢复，期间共形消元及实输运已补。
 
