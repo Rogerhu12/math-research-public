@@ -268,3 +268,5 @@
 - [R1723](results/R1723-quarter-staggered-saddle-caps-on-closed-embedded-trial-spheres.md) embeds both translating saddle caps in a strong spatial C² movie with exact eight-mark displacement .36. The three full shoulder fits miss the common metric and rolling targets.
 
 - [R1725](results/R1725-three-moving-upper-disks-on-the-true-polar-arms.md) turns back the three real moving arms to rigid upper disks of radius .294. One exact metric, a signed tube through .285, initial diameter below 2.85, material displacement above .73 and optional curved decorations hold on the extended open surface.
+
+- [R1724](results/R1724-one-mean-curvature-and-a-directed-focal-exclusion.md) eliminates the full closed-sphere Codazzi system, measures its nonrigid response on the physical metric and excludes the frozen order-38 input by an actual directed focal witness.
