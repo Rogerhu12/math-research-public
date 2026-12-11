@@ -725,3 +725,9 @@ p≡3 mod4 有真极时，在同一大批满像 d 上同时指定任一 Gross �
 重合 K=D=M 的非立方剩余族在 2 处必须 v₂(u)=3、v₂(J)≥12，且射影惯性平凡；三处 p 野核由 (u−24)/(u+24) 的立方类精确给出，写成有理局部筛。
 二处的高接触和三处的两条立方线可以同时局部成立，尚缺全局矛盾。
 结合全局 p Cartan 特征和二、三处导子限制，进一步检查剩余分支。
+
+2026-12-11 01:40:31 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-scalar-reduction-at-every-ordinary-ramified-prime-of-the-aligned-cube
+重合立方族中，K 的每一个分歧素数 r 都满足 r≡1 mod 3 和 (−p/r)=1。若 r≡1 mod 4，三层同时标量迫使 r=a²+(6pb)²≥36p²+1。分母为 p 次幂且素因子模 3p 只能为 ±1。
+单凭固定有限素数的条件不能排空这个族。需要同时用全部变化的分歧条件。
+研究随域变化的环类限制和未分歧二、三层的传递。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
