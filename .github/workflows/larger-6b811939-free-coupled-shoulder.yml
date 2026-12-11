@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 71399546ffd0e3986d80a739fd243dc3bee08e28
+      NEW_SOURCE: 6e367321493bb727f82b3ea8f7b6f492f0dda73b
       LAST_READ: f2cd63e0a7f8e43268a48aaa05c151c83bbd2889
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-initial-${{ matrix.part }}
+          name: coupled-complete-cap-audit-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
