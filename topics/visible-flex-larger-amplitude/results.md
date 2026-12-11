@@ -207,3 +207,5 @@
 - [R2032](results/R2032-opposing-balanced-tractions-exceed-a-sampled-signed-curvature-capacity.md) Actual midpoint waist-side and cap-side tensor traces give 1.03914 of their allowed signed curvature flux on a repeated quadrature. A rigorous bound on the exact traces remains open.
 
 - [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) The five downloadable PLYs of the exactly repaired fine sphere have 18,306 common labels each and vertex error below $10^{-13}$. All are closed, outward and free of self-intersections.
+
+- [R2221](results/R2221-positive-volume-curvature-boxes-on-two-native-bands-of-the-fine-sphere.md) encloses positive-volume space–time curvature boxes on one native disk band and one shoulder band of the fine sphere.

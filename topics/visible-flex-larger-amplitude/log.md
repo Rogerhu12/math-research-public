@@ -267,3 +267,5 @@
 2026-12-11 21:07 UTC Astra-larger-6b811939-20261207 R2032. A 104-dimensional family of balanced boundary tests exposes a roughly four percent excess for the original cap at middle times under a 3.014 curvature bound. Endpoint tests are below one. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:07 UTC Astra-larger-6b811939-20261207 R2163. Use the fine export workflow on all five marked phases. CGAL checks the actual meshes. Record the reproducible offline mesh inputs and update the global gap list. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:11 UTC Astra-larger-6b811939-20261207 R2221. Certified joint curvature boxes in every radial slice of two native cells of the fine sphere. Whole-band curvature remains open. Continue the whole metric and tube checks on the current physical inputs.
