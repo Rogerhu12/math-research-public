@@ -45,7 +45,13 @@ class AnchorField:
         for k,(i,j) in enumerate(((1,1),(1,2),(2,2)),3):
             out[:,k]=prod(k,0)+prod(i,j)+prod(j,i)+prod(0,k)
         return out.reshape(n,6,3,self.n)
-    def transform(self,z,c):return z+np.einsum('nijk,k->nij',self.columns(z),c)
+    def transform(self,z,c):
+        out=z.copy()
+        if np.any(c):
+            for begin in range(0,len(z),384):
+                section=slice(begin,begin+384)
+                out[section]+=np.einsum('nijk,k->nij',self.columns(z[section]),c)
+        return out
     def proof(self,c):
         from fractions import Fraction
         rows=[[Fraction.from_float(float(x)) for x in a] for a in c]
@@ -74,10 +80,13 @@ class FiberWorld:
         dt=self.field.columns(q.z)
         return copy(q),baseline,d0,dt
     def point(self,t,y,v,parent=None):
-        q,T,d0,dt=self.pair(float(t),y,v)
-        T=T+np.einsum('nijk,k->nij',d0,self.coef[0])
+        q=copy(self.parent.point(float(t),y,v))
+        Y,V,J,_=bank.map2(y,v,at(t,self.F.mc));original=self.parent.any(0.,np.c_[Y,V])
+        a=Points(self.F.W.p,Y,TAU*V).w;b=Points(self.F.W.p,y,TAU*v).w
+        tr=J.swapaxes(-1,-2)*np.stack((a[0],TAU*a[1]),axis=1)[:,None,:]/np.stack((b[0],TAU*b[1]),axis=1)[:,:,None]
+        T=tr@self.field.transform(original.z,self.coef[0])[:,1:3]
         q.inv=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(-1,-2)))
-        q.z=q.z+np.einsum('nijk,k->nij',dt,at(t,self.coef));return q
+        q.z=self.field.transform(q.z,at(t,self.coef));return q
     def any(self,t,xy):
         xy=np.asarray(xy);key=(float(t),xy.tobytes())
         if key not in self.cache:
@@ -368,6 +377,9 @@ def main(root,aux,out,recovered=None,completed_height=None):
         v=val['contact'];val['contact']=max(v,peak);val['score']+=1.5*(val['contact']-v);val['all_cylinder']=w
         if route.returned_paths is not None:route.returned_paths.record(val,c[0])
         return V,P,val
+    if recovered is not None:
+        from r940_stream_the_true_fifth_cap_fiber_world_in_independent_phase_blocks import checkpoint_fiber
+        return checkpoint_fiber(world,field,c,rim,tab,co,kept,rec,aux,out,data,save)
     world.returned_paths=ReturnedPaths(world,field,aux)
     if recovered is None:
         route=FiberRoutes(world,field,data,10)
