@@ -280,3 +280,5 @@
 - [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。
 
 - A [极点精确稳定式](results/R940-stable-evaluation-and-complete-common-area-derivatives-near-the-actual-cap-pole.md) 用δ=A−Φ直接求同一W及完整A导，逐步保留实际场并阻尼恢复分解；不更换物理模型或目标张量。
+
+- [正向的全局材图和同材点上的有限物理鞍](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#an-orientation-preserving-clock-and-a-common-physical-saddle)。三相十标实导相合，独立58方向的材Jac均正。实改三张世界使同址K=−.023，九步后有限谱15.07629；174个独守卫焦过。新物的连续法管和全局共同g仍待证。
