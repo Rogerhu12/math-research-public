@@ -52,7 +52,7 @@ def numerical_mass(B,V,t,st,h,n):
 
 @njit
 def sign_cost(D,det,X,n,h,st):
-    M=(np.max(abs(D))+3e-8)/(1-12*h)+1e-7;UM=(np.max(abs(X[0]))+2e-9)/(1-6*h)+1e-8
+    M=(np.max(np.abs(D))+3e-8)/(1-12*h)+1e-7;UM=(np.max(np.abs(X[0]))+2e-9)/(1-6*h)+1e-8
     miss=0.;polar=0.;local=0;alls=n*2*n
     for i in range(n):
         for j in range(2*n):
@@ -87,11 +87,11 @@ def main():
     certs +=[(int(z[0]),z[1],z[2],z[3],z[4],new['new_halfwidth'],-z[5]) for z in new['proved']]
     inp=cert.build_samples(data['axes'],np.vstack((src['coeff'],src['donor'])));target=float(src['target'])
     n=q['angular'];h=np.pi/n;assert n==512;I=cert.WorldGrid.axes(None,2*n,False,False);V=cert.grid(inp[:,:,-1],I)
-    a=[arb.pi()*i/n for i in range(n+1)];st=np.array([cert.sm(x.sin()) for x in a]);ct=np.array([cert.sm(x.cos()) for x in a]);st[0]=st[-1]=0;ct[0]=1;ct[-1]=-1;nodes,weights=gauss(16)
+    a=[arb.pi()*i/n for i in range(n+1)];st=np.array([cert.sm(x.sin()) for x in a]);ct=np.array([cert.sm(x.cos()) for x in a]);st[0]=st[-1]=0;ct[0]=1;ct[-1]=-1;order=q["gauss_order"];assert order==16;nodes,weights=gauss(order)
     # The old physical cut certificate used these same interpolation, angular-strip and one-form error prices.
     l,W,A=get('global-two-moment-inverse-and-regular-parallel-boxes.npz')['global_fields'];s=6*h*np.sinh(1.2);re=l-W*(np.cosh(s)-1);ww=np.sqrt(re*re-(W*np.sinh(s))**2)
     C=(1+W*np.exp(s)*(1+A*np.exp(s)/ww)/(re+ww))*np.exp(h*np.sinh(1.2))
-    ee=4*C*np.exp(-32*1.2)/(1-np.exp(-1.2))+2e-9*((4+np.sqrt(3)*A/l)/(2*l)+(W+A)*(1+np.sqrt(3))/(4*l*l))+4e-8
+    ee=4*C*np.exp(-2*order*1.2)/(1-np.exp(-1.2))+2e-9*((4+np.sqrt(3)*A/l)/(2*l)+(W+A)*(1+np.sqrt(3))/(4*l*l))+4e-8
     oldpts=get('high-order-gauss-boundary-integrals-and-enclosed-physical-roots.npz')['stations'];rr=[];compare=[]
     def physical(B,b):
         Y=B+b*V;D=Y[3]*Y[5]-Y[4]**2;det=(np.rint(D*2.**32)+.25)/2.**32;P=det>0
