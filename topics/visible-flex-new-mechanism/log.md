@@ -414,3 +414,5 @@
 - 2026-12-11 11:06:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [径向细分的盘内矩与实物变化](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md#refining-the-radial-extension-and-moving-the-actual-shape-again) 另61步非径矩.018401→.009007，33时采样焦.975315、嵌套.961613、初半径1.483393，端点带标二次矩差仍.053611，双通量数值估误差下限.00053539。  [五频腰真坐标](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md) 自由径速87步，17时谱.044271，逐纬消元仍.040848，焦1.02631、嵌套1.78241、初半径1.51608。接弧长曲率改形。[积分实钟](notes/R940-the-accepted-complete-integrated-longitude-chart-and-the-independent-physical-spectral-checks.md) 谱.084711、焦1.02189。 接低阶矩定向调整，弧长腰形自由。
 
 - [192步真实球面的全时正高斯质量根](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md)。旧83与新47整区间覆盖全时；七处重接在两根箱凸包上导数同负，故给唯一连续选根。
+
+- [217个真实三积分中间截面修正与独立半格价](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#a-physical-correction-at-all-31-intermediate-sections-restores-part-of-the-two-signed-focal-budgets)。中相第二本征量.26206至.32602，整曲线负焦最弱处15/64，.70635低于.82451。
