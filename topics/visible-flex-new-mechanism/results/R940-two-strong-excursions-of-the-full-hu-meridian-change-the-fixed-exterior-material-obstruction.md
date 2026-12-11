@@ -178,3 +178,41 @@ The total variation \(T\) of \(N\) on this segment is at most \(44.05k\). Thus \
 For a tilt through spherical angle \(\alpha\), the difference between rotations by \(\phi\) around \(N\) and \(e_z\) has operator norm at most \(2b\alpha\). This follows by pairing the two unit quaternions with identical scalar part. The compensated point displacement is therefore at most \(2b|C_{xy}|+2bR\alpha<.194D_0\) on the outer segment.
 
 On the inner segment \(\alpha(s)\le T+k\int_s^l dv/R(v)\). Fubini and the lower bound \(.435s\le R(s)\) give \(\int_0^l\int_s^l dv\,ds/R(v)\le l/.435\). Hence the additional contribution to \(b|C_{xy}|\) between the join and any inner circle is bounded by \(b(P+T+k/.435)l<.01362D_0\). Since \(R\) increases there, \(R(s)\int_s^l dv/R(v)\le l\), giving \(bR\alpha<.00592D_0\). The corresponding displacement is below \(.171D_0\). The fixed side contributes zero, and the same estimate applies independently to each cap. This proves the claimed bound for the identity rigid comparison. The actual general Fourier disks with noncircular latitudes remain outside this exclusion.
+
+
+### Breaking both material mirror symmetries of the attained cap
+
+The additional sine and cosine sectors, including the constant tangential sector, and all six pose parameters give 975 physical coefficients. The previous fourteen-step world embeds with maximum relative discrepancy \(3.54\,10^{-15}\) across all six position jets. Let \(\ell\) be the normalized circumference, \(S\) the radial Schur complement, and \(W\) the mixed component after normalized arclength reparameterization. Put \(m=\langle sW\rangle/\ell,\ A=\langle s[S+(W-m)^2]\rangle/\ell\). The full radial comparison includes the actual mixed entry \(\ell m\). Independent differences on a non-mirror test field checked its complete metric and signed endpoint derivatives to \(2.04\,10^{-11}\) and \(3.92\,10^{-11}\). One new physical field was accepted. Its independent complete spectrum error is .08822748 and the focal ratio at .2774474 is .99862750. Its two material lower witnesses are .09986197 and 1.00922990. The global perturbed cap radius is below 1.209324. The physical branch still needs a larger marked endpoint and control between measured focal sites.
+
+[Full chiral field and metric derivative](../scripts/r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py) · [Actual coefficients](https://github.com/Rogerhu12/math-research-public/actions/runs/48788746159), ZIP SHA256 8b80f1138ef737d91a3ac915fe6d0dee2468ea5b307e041d6fae04fc4de1f60f.
+
+
+### Noncircular latitudes with the exact angular first form of one initial cap
+
+On a polar annulus let \(X_0(r,u)\) be a saved physical cap with positive speed \(s=|X_{0,u}|\) and \(T_0=X_{0,u}/s\). In particular \(\int_0^{2\pi}sT_0\,du=0\). Choose a smooth periodic three-vector field \(B(r,u,t)\) with \(\|B\|_\infty<1\), and set \(z=(T_0+B)/|T_0+B|\). The fields used here are real analytic in \(u\); their coefficients can change continuously with time. For fixed \(r,t\), minimize \(\int s|z-\eta|\,du\) over \(\eta\in\mathbb R^3\). The minimum has a unique stationary point in the open unit ball. Indeed \(z\) cannot be constant: a constant direction would have strictly positive scalar product with \(T_0\) everywhere, contradicting weighted closure. A nonconstant analytic sphere-valued curve has no atoms and its image cannot lie on a line. Thus the convex distance functional is strictly convex, and its minimizer is in the closed convex hull. At any boundary point of the unit ball the inward radial derivative is strictly negative (the single coincident direction has zero measure). The Hessian at the minimum is positive definite by the same line condition. Consequently \(\eta\) depends smoothly on smooth parameters. On an unmodified polar or boundary neighborhood take \(B=0,\eta=0\).
+
+Set \(T=(z-\eta)/|z-\eta|\), let \(\partial_u^{-1}\) denote the zero-mean periodic primitive, and use
+\[
+ Y=C(r,t)+P,\qquad P=\partial_u^{-1}(sT).
+\]
+Stationarity gives \(\int sT=0\) exactly at every radius and time. At \(t=0\) choose \(B=0\) and \(C=\langle X_0\rangle_u\), so \(Y=X_0\) throughout. Keeping the fields unchanged on neighborhoods of the hard port and regular pole preserves the complete position there. The two disks may now change independently during a continuous movie. Each has \(|Y_u|=s\), hence the same circumference and normalized arclength chart as the initial disk. This is an exact continuous identity of the implicit physical field. Fourier evaluation of its primitives on finite meshes needs an independent accuracy audit.
+
+Write the fixed material target in the raw \(r,u\) chart of the current phase as \(E_*\,dr^2+2F_*\,dr\,du+s^2\,du^2\). Let \(h=F_*/s\), \(H=E_*-h^2>0\). For any continuous unit vector \(e\) perpendicular to \(T\), put \(V=hT+\sqrt H\,e\). The further scalar condition
+\[
+ \sqrt H\,T_u\cdot e=h_u-s_r
+\]
+is necessary for an exactly compatible radial velocity. When \(T_u\ne0\), it leaves at most two choices, which must agree continuously across turning and branching points. At \(T_u=0\) the displayed undivided equation remains valid. In all cases choose the center speed \(C_r=\langle V\rangle_u\). Then the vector field
+\[
+ D=P_r-(V-\langle V\rangle_u)
+\]
+is the difference between the actual radial velocity and \(V\). In the target orthonormal basis \((\partial_r-(h/s)\partial_u)/\sqrt H,\ \partial_u/s\), the physical derivative has columns \(e+D/\sqrt H,T\). Thus \(\|D/\sqrt H\|_\infty\le d\) gives the complete relative Gram error \(2d+d^2\). A prescribed radial change of center speed adds that change inside \(D\). Integrating the mean speed must also give the required positions at any independently fixed ends; this includes clamped neighborhoods when both ends are prescribed. This calculation is an all-annulus residual test, with no continuation of positive-curvature angular Cauchy data.
+
+There is also a necessary integral test stable under finite metric errors. For \(U=Y_r\), \((U\cdot T)_u=s_r+U\cdot T_u\). An \(\epsilon\) relative Loewner window gives \(|U\cdot T-h|\le\epsilon\sqrt H\) and \(|U\cdot T_u|\le\sqrt{(1+\epsilon)H}\,|T_u|\). Hence on every angular interval
+\[
+ \left|h(v)-h(u)-\int_u^v s_r\,da\right|
+ \le \sqrt{1+\epsilon}\int_u^v\sqrt H\,|T_a|\,da
+     +\epsilon(\sqrt{H(u)}+\sqrt{H(v)}).
+\]
+This bound applies across inflections and uses no derivative of the metric error. Reach, the full material witness, and agreement of both caps with the common side remain separate physical conditions.
+
+[Physical tangent reconstruction and the two complete cap fields](../scripts/r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py).
