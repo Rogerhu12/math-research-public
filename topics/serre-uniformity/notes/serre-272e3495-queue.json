@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-an-unramified-heisenberg-extension-forced-by-an-actual-divided-b2-trace",
+  "summary": "整 B2、v₃(u)=0、3∥p+1 时，至少一个实际 primitive 三下降类给 F=M∛(2ξ) 上处处非歧三次扩张，且完全分裂 F/M 的全部歧素。该特定 genus character 提升出 M 上 Heisenberg 阶27非歧层，并强制实际纯三次 U=Q∛(2ξ) 的3类群非零。",
+  "gap": "强制3类群存在与变二标记域的 p 类群并不矛盾。需同一实际点的更高下降或统一类数、单位高度约束，不能据此宣称绝对素数上界。",
+  "more": "继续把实际高阶下降与同源 Selmer 像结合，同时处理共同商的整点比较及真实极点支。",
+  "msg": "force an unramified Heisenberg layer and a pure cubic class from the actual B2 trace"
+ }
+]
