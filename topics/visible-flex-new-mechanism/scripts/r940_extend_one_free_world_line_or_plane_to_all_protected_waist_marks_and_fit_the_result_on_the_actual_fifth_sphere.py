@@ -1269,7 +1269,16 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         return all_values[0]
     h=read('one_jointly_attained_initial_vertical_metric_and_all_true_waist_cap_phases.json',True)
     f=read('initial_convex_fibers_and_true_two_sided_control_of_every_relative_gram.json',True)
-    rec=read('angular_radial_actual_fifth_waist_world_and_its_induced_initial_metric.json')
+    radial_name='angular_radial_actual_fifth_waist_world_and_its_induced_initial_metric.json'
+    if os.environ.get('FIFTH_CAP_IDENTITY_ON_COMPLETE_FIBER')=='true':
+        saved=output/radial_name
+        if saved.exists():rec=json.loads(saved.read_text())
+        else:
+            from r940_change_the_actual_fifth_sphere_by_angular_radial_world_layers_inside_a_fixed_ball_and_protect_its_macroscopic_waist import main as radius_data
+            rec=radius_data(root,auxiliary,output,identity_schema=True)
+        if not rec.get('zero_layer_on_the_independently_attained_fiber') or np.any(np.asarray(rec['coef'])):
+            raise ValueError('the default layer is not the already completed fiber world')
+    else:rec=read(radial_name)
     if rec.get('parent')!=f['independent']:
         raise ValueError('the attained radius was evaluated against a different fiber world')
     w,rim,_,tab,_=restore(root,auxiliary)
