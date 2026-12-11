@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-missing-differential-term-in-the-higher-tame-characters-of-the-exceptional-tower",
+  "summary": "在 p^m 同源层给出其余驯性分量产生满长度野惯性块的深度判据。最低次取差项消失时，显式一致化元的次项恰好补足，得到精确跃点 B_m−j。另处理 m≥2 的临界跃点和取迹核。",
+  "gap": "判据仍要从实际同源路径同时实现各指定单位深度。第一层的平凡驯性特征须另算。",
+  "more": "通过带四元数标记的辅助 r 路径和超奇异变形参数检验各深度是否全都实现。",
+  "msg": "recover the missing wild difference term for every higher tame character"
+ }
+]
