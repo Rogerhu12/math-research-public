@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1982（A single line in every visible old simple type at two, three and five）**。在真行列式陪集上由末端新性与共轭提取2、3、5处主同余特征迹，并投单个旧局部简单型中的一条线。进一步以实际稳定子插入完全分离5端简单型，3端最多留6种、2端最多2种，故每个细化迹至多涉及12种旧表示类型。未界定全局Galois重数或证明对角非零。[完整证明](results/R1982-a-single-line-in-every-visible-old-simple-type-at-two-three-and-five.md)。
+
 - **R1981（The powers of one motivic unit on the two marked Robert coverings）**。在原两条 Robert 的标记覆盖上计算庞加莱线丛真正的 Brauer 下降障碍，用同一个 Rankin–Eisenstein 单位给出所有幂的精确指数。确定固定域、低层及两原曲线的 Picard 零分量修正对该阶的影响。[完整证明](results/R1981-the-powers-of-one-motivic-unit-on-the-two-marked-robert-coverings.md)。
 
 - **R1980（A degree-three Hecke correspondence and a simple-pole return for the original supersingular Hankel functional）**。在三同源边上极化真实标记分母，得到只用原调和分子数值的完整普通简单极公式。原测试于所有 Cartier 核上消失时，对应 Serre 类落入 Frobenius 像。[完整证明](results/R1980-the-degree-three-hecke-correspondence-and-a-simple-pole-return-for-the-original-supersingular-hankel-functional.md)。
