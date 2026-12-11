@@ -371,3 +371,5 @@
 - [R2082](results/R2082-four-successive-orders-at-one-initial-metric-and-fixed-marked-coordinates.md) At one fixed initial metric and fixed waist marks, four spatial orders give final sampled operator peaks of 2.893, 2.273, .540 and 1.035 ppm on four individual time sections.
 
 - [R2001](results/R2001-a-common-material-grid-from-the-two-product-caps-to-the-moving-belt.md) One graded polar chart joins the true moving caps, arms and belt with all three Gram entries fitted across eight openings. The independent nine-phase spectrum and rolling-ball distances still fail.
+
+- [R2005](results/R2005-opposite-meridian-turns-force-a-transverse-normal-to-point-back.md) A potential for two Gauss maps continues a common straight extrusion arbitrarily far if both transverse signs persist. Opposite terminal turns in R1997 therefore force at least one sign reversal in any closed common-metric completion.
