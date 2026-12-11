@@ -247,3 +247,5 @@
 2026-12-11 12:58:10 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2043。完整旧环面在九十维真一元空间中无重数，物理 S 与 C 角色正交。原 mixed theta 完全落于二面体尖点分量，水平系数的精确衰减指数等于真实首非零范壳除以270。
 
 2026-12-11 13:34:45 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2044。对每个保留的惯研究素数，真实 Θ、算术标记 F₀ 和 V 各自超越于所有群元素生成的未完备群环分式域，且 1、ΘΘ†、V 在该域上线性独立。原 j 次规范反差分的真实中央值权二次矩发散，在固定分裂 Frobenius 方向有 E^(2j−1) 的一致下界。
+
+2026-12-11 13:34:50 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2045。对所有 $m=p^h\mid s-1$ 的分裂辅助，定义 $L(X,Y)$ 使 $\operatorname{coeff}_\lambda(\beta L)$ 为 $((\alpha-1)\beta X,Y)$ 处固定 Poincaré 紧提升的剩余对数，$\alpha$ 为所选 CM Frobenius。$N=L(P_1,P_2)-L(P_2,P_1)$ 统一原非异常点配对与异常行列式。逐惯性代表核混合 Shapiro 类和 Kummer 提升在局部不唯一时的原相对位置，得 $D_sW_{B,s}=\bar\xi c(p)(\bar\delta-\delta\bar\alpha)NQ$，无异常排除。若固定惯标记非平凡，单射线式以完整 $M'$ 清分母成立。

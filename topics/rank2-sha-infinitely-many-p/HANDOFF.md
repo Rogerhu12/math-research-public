@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d6dcda766930b77da72893963c45102b3f19bafe
+最近读过的提交：b6876cd068c2e42dfdc1e0d551631aabbba45bca
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -16,14 +16,6 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
-
-### R2034：The fixed square of the two directed Selmer coefficients and the full wild companion norm
-
-两条原有向 Selmer 行的平方仅差一个固定非零有理数。完整野层点商范数、两秩零 Rubin 行的增广归一及原单 theta 同时给出整条函数等式；利用两研究素数的深原始周期和每个惯素处首个实际非零系数，使标尺下降到有理数。允许底层两行均为零。[完整证明](results/R2034-the-fixed-square-of-the-two-directed-selmer-coefficients-and-the-full-wild-companion-norm.md)。
-
-### R2035：The single companion line on mixed wild layers and its interpolation in each prime
-
-固定任意多个惯素数奇野层，另选第三类素数作两次真实辅助导数，证明交换伴点非零时同角色点空间恰一维、互补投影为零。商的复共轭相位与高度比例常数均固定。再加任一新野素时可用同一组全局 Kummer 评价作分式插值，含旧非平角色的原点和例外专化。[完整证明](results/R2035-the-single-companion-line-on-mixed-wild-layers-and-its-interpolation-in-each-prime.md)。
 
 ### R2036：One orientation for all inert primes by interpolating in two different wild towers
 
@@ -60,3 +52,7 @@
 ### R2044：Transcendence of the original wild companion quotient over all group elements and the energy of its integral differences
 
 对每个保留的惯研究素数，真实 Θ、算术标记 F₀ 和 V 各自超越于所有群元素生成的未完备群环分式域，且 1、ΘΘ†、V 在该域上线性独立。原 j 次规范反差分的真实中央值权二次矩发散，在固定分裂 Frobenius 方向有 E^(2j−1) 的一致下界。[完整证明](results/R2044-transcendence-of-the-original-wild-companion-quotient-over-all-group-elements-and-the-energy-of-its-integral-differences.md)。
+
+### R2045：A single Poincaré fiber at every split auxiliary including partially anomalous places
+
+对所有 $m=p^h\mid s-1$ 的分裂辅助，定义 $L(X,Y)$ 使 $\operatorname{coeff}_\lambda(\beta L)$ 为 $((\alpha-1)\beta X,Y)$ 处固定 Poincaré 紧提升的剩余对数，$\alpha$ 为所选 CM Frobenius。$N=L(P_1,P_2)-L(P_2,P_1)$ 统一原非异常点配对与异常行列式。逐惯性代表核混合 Shapiro 类和 Kummer 提升在局部不唯一时的原相对位置，得 $D_sW_{B,s}=\bar\xi c(p)(\bar\delta-\delta\bar\alpha)NQ$，无异常排除。若固定惯标记非平凡，单射线式以完整 $M'$ 清分母成立。[完整证明](results/R2045-a-single-poincare-fiber-at-every-split-auxiliary-including-partially-anomalous-places.md)。
