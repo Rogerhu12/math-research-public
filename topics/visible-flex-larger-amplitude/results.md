@@ -459,3 +459,5 @@
 - [R1936](results/R1936-global-area-density-with-the-actual-marked-waist.md) Whole area density within .8 ppm with both hard disks fixed, or exact with fixed waist.
 
 - [R2081](results/R2081-a-straight-arm-needs-a-long-transverse-distance-to-a-spherical-edge.md) A limiting flat strip of width B between two straight marked sides and a spherical edge of length p must have min(p,πρ)≤(1/ρ−ρ)B/2 under reach ρ≥.70. Only one configuration is used.
+
+- [R1940](results/R1940-a-global-marked-geodesic-chart-on-the-thick-shoulders.md) Normal waist geodesics foliate both shoulders to the complete cap cuts.
