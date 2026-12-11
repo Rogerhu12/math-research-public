@@ -165,3 +165,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.679.** [A uniform power saving on the four fixed functions and the effect of five orbits](results/R57-679.md). 利用所有小范数本原四元数同时放大，四函数任意非平凡乘法特征在每个实际符号类的和为O(L^(7/8)√log L)。完整居中对数有次线性提升。只改五条符号轨道即可任意指定第四次幂乘子，保留该分布界和任意O(L^(7/8))个指定点，故还须用精确传递关系。
 
 - **R57.680.** [Integral rigidity of the transfers and a single projection for both logarithm rows](results/R57-680.md). 用尖点比较证明完整传递的特征空间由常数和原表生成。在奇素幂整精度下给出显式判别式，两行对数同属一个商且同时取等不损失研究素数。复特征向量的最小支撑为奇次时3L/4、平方时L/2，误差O(√L)。
+
+- **R57.681.** [The joint order law at any finite list of study primes, at all depths](results/R57-681.md). 新素数处平移归零，在相同旧处限制间比较整层交替配对，得两行、任意多研究素数的独立标量分布。对(L−1)/4整体无损的正密度射线，检出率是显式因子乘p的负通常半长度次幂，平方与惰性二次乘积检出率成固定比例。
