@@ -150,7 +150,7 @@ def prove(waist,pg):
     w.update({key:pg[key] for key in ('phase','negative','positive') if key in pg})
     if 'rolling_dent' in pg:w['rolling_dent']=pg['rolling_dent']
     if 'right_extension' in pg:w['right_extension']=pg['right_extension']
-    if 'left_prism_extension' in pg:w['left_prism_extension']=pg['left_prism_extension']
+    w.update({key:pg[key] for key in ('left_prism_extension','kernel_left_extension','min_core_cross') if key in pg})
     d=Directed(w);O=list(map(ar,pg['core_ball_center_left_frame']));R=ar(pg['core_ball_radius'])
     extra_margin=ar('.0001') if 'left_prism_extension' in pg else ar(0)
     P=[list(map(ar,p)) for p in pg['material_vertices_ccw']];n=len(P)
