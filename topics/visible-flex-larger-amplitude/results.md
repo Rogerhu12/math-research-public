@@ -425,3 +425,5 @@
 - [R2039](results/R2039-weaving-four-higher-order-resonant-sections-into-continuous-closed-motions.md) reconstructs two continuous movies on the unchanged resonant initial metric and measures the remaining strain between the saved higher-order sections.
 
 - [R2086](results/R2086-a-reused-adjoint-for-true-closed-sphere-corrections.md) Three full paths take 346, 305 and 221 accepted steps. All three peak on the final disk near radius .994, with the best sampled operator error 6.903 ppm.
+
+- [R2061](results/R2061-chains-of-independently-bending-cells-attached-to-all-eight-openings.md) Independent rectangular cells of both curvature signs connect in series to the true network via full negative collars and common positive-width plate strips. Quadratic turn onset keeps both derivatives continuous.

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 51135c932afa19cc6d1c1db0d915f1b9d91ab4a6
+Latest README comparison: cbd8789537cc8639e9618e6af84faae673300348
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/e7d9f45901f57c890605cf007ad51404a3d5aef7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R2074 proves 22.75 ppm with all other bounds. R2082 refines four marked sections of one different fixed metric. Continue the common form and tube. Full convergence remains open.
 
@@ -47,3 +47,5 @@ Latest README comparison: 51135c932afa19cc6d1c1db0d915f1b9d91ab4a6
 [R2039](results/R2039-weaving-four-higher-order-resonant-sections-into-continuous-closed-motions.md) reconstructs two continuous movies on the unchanged resonant initial metric and measures the remaining strain between the saved higher-order sections.
 
 [R2086](results/R2086-a-reused-adjoint-for-true-closed-sphere-corrections.md) Three full paths take 346, 305 and 221 accepted steps. All three peak on the final disk near radius .994, with the best sampled operator error 6.903 ppm.
+
+[R2061](results/R2061-chains-of-independently-bending-cells-attached-to-all-eight-openings.md) Independent rectangular cells of both curvature signs connect in series to the true network via full negative collars and common positive-width plate strips. Quadratic turn onset keeps both derivatives continuous.
