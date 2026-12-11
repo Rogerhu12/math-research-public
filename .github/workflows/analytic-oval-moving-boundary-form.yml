@@ -61,11 +61,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16513058468/zip" > parent.zip
-          echo '85d3c4b67d1e3c735908abcccdfc9aa797d8fc7468b917bb8f8f852b7c9dbf00  parent.zip' | sha256sum -c -
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16519294518/zip" > parent.zip
+          echo '6b635df34fd2623ed8ce256f2479c98036df9047db990fd27992323d0c3cf900  parent.zip' | sha256sum -c -
           mkdir -p annulus
           unzip -p parent.zip 'moment-support-1.npz' > 'annulus/moment-support-1.npz'
-          echo '6fb76b1c5be252b5429fcd14152e288735b58ff9ed1405100161636f94b96fe4  annulus/moment-support-1.npz' | sha256sum -c -
+          echo '34e63fa5c218924516254554a851a70f42a8ebeeaf5cbbcfb9226030a084eb89  annulus/moment-support-1.npz' | sha256sum -c -
       - name: Change the actual physical disks with the full boundary energy prices
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_change_the_physical_support_with_the_minimized_boundary_energy_matrices_and_all_four_constraints.py' 'topics/visible-flex-new-mechanism/computations/20261211-moving-the-physical-support-by-the-optimized-odd-traces.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
