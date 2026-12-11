@@ -508,3 +508,21 @@ For a genuine full horizontal chord let \(U,V\) be the normalized planar coordin
  U\longmapsto U+.54\,(1-U^2-V^2)_+^3\,b(V,z)/\sqrt{1+b(V,z)^2}.
 \]
 Taking \(b\) odd in \((V,z)\) preserves the central pairing. Each step has horizontal derivative at least \(1-.54\cdot96/(25\sqrt5)>0\). Both zeros of the chord as a boundary interval are fixed through two spatial derivatives, and the extension is the identity outside the disk. This permits arbitrary bounded-height coefficients while keeping a global spatial diffeomorphism. Their physical effect at the cap is priced against both signed witnesses, the complete Gram, focal and two-foot ratios and the necessary support-flux functional. [Full-chord source and marked support-foot fits](../scripts/r940_move_the_exposed_hu_support_feet_by_an_invertible_full_chord_and_price_the_initial_material_curvature_budget.py).
+
+### Copying whole terminal support disks into the initial Hu surface
+
+Two horizontal directions and two successive finite corrections of each were tested on the complete vertical-shear parent. At 183 physical angles and 128 registered angles, the restored field had necessary sampled Gauss support .414119, relative Gram error 2.612733, focal ratio 3.819134 and signed material witnesses .758657 and 1.057513. The second step on the first axis reduced the support requirement to .369033, with signed witnesses .762784 and 1.051716, Gram error 2.690740, focal ratio 3.980360 and ordinary ratio 3.886936. The other axis reduced the Gram error to 2.603989, with support requirement .415153. At terminal latitude angle .18 the first axis on the construction mesh had exposed-position flux .033752 and required flux .117105 for the original initial material. These are joint finite candidate tests for the old fixed metric and the radius requirement. [Complete chord fields](https://github.com/Rogerhu12/math-research-public/actions/runs/48900865225), ZIP SHA256 a8f1fe7ef0dbe45deb10741485c3989b261d57b2aef3c1c0f9feed2b8991a2bd.
+
+A construction with a newly induced metric takes actual *registered* terminal neighborhoods centered at supporting material labels \(p_i\). Write \(Z=F_1\). Let \(R_{t,i}\) map the oriented orthonormal tangent frame of \(Z\) at \(p_i\) onto that of \(F_t\) at the same label. On disjoint material supports take
+\[
+ Y_t=F_t+\sum_i\chi_i(p)\{F_t(p_i)+R_{t,i}[Z(p)-Z(p_i)]-F_t(p)\}.
+\]
+The material cutoffs have open cores of weight one. On each core every time has exactly the terminal metric, the terminal signed Gaussian curvature and the same oriented principal curvatures. The initial surface is genuinely changed and defines the new common target \(Y_0^*e\). The cutoff also enforces the true template chord \(|Z(p)-Z(p_i)|<.20\). Every new initial point is therefore a convex combination of points of centered norm at most \(1.106977+.20\), while the old fixed hard body retains its stronger \(1.351295\) bound. Hence the initial diameter is still \(<2.702590\). Both marked rigid signs, all contacts and the new triple Gram are evaluated afresh. The old positive-definite material budget does not bound the newly copied initial material.
+
+In forming the complete two-jets, the old tangential terms omitted from a curvature-only computation have to be restored. For the actual normalized arc coordinate \(A(r,u)\) the new angle \(u(r,\theta)\) solves \(A(r,u)=\theta+\gamma(r)\). In particular
+\[
+ u_{\theta\theta}=-A_{uu}/A_u^3,\quad
+ u_{r\theta}=-(A_{ru}+A_{uu}u_r)/A_u^2,\quad
+ u_{rr}=(\gamma''-A_{rr}-2A_{ru}u_r-A_{uu}u_r^2)/A_u.
+\]
+All three coefficients multiply the true world tangent \(F_u\); mixing two positions needs all of them. The original ring provides the speed and its \(r,rr,u\) derivatives. A subsequent material phase shift contributes its own second radial derivative. [Full registered open-disk construction](../scripts/r940_copy_the_exposed_registered_centers_of_the_returned_hu_cap_into_open_material_disks_of_the_initial_sphere.py).
