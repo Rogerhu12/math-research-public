@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-positive-proportion-of-nondivisible-tate-shafarevich-classes-for-pairs-of-fixed-receiving-primes**](results/R2119-a-positive-proportion-of-nondivisible-tate-shafarevich-classes-for-pairs-of-fixed-receiving-primes.md) 已证明。非循环第二层上取一个固定兄弟型，可选 p 个固定接收素数，任意两者之积的不可除 Sha[p] 重数在每个充分高层均至少占塔次数的正常数比例。逐层至多一项低于一半下界。
+
+单个固定接收素数的例外仍可随层变化，且大量不可除类不排除原点。 须从原标记专属关系推出实际提升或排除所需算术类。
+
 [**R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower**](results/R2119-realizing-full-traces-of-alternating-differences-in-the-wild-projective-tower.md) 已证明。在主同余塔上把两个接收层的实际二次提升配对之差延拓到不加 p 处条件的加性空间，证明与限制及核转移相容。在任一指定层，通过交换子同时实现任意交替型的全群迹。
 
 延拓的是接收层之差，单层提升仍受 p 处条件约束。需控制全群迹的秩及向上转移。 仅有非零提升障碍并不排除原曲线。
