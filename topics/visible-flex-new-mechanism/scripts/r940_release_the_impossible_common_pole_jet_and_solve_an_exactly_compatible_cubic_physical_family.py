@@ -62,16 +62,64 @@ def offset(cfg,y,idx):
     a=np.repeat(a,len(idx));z=0*a
     return np.r_[a,z,z]
 
+def expand_tensor(M,cfg):
+    old=cfg.get("source_modes",cfg["modes"])
+    m=cfg["modes"];assert m>=old
+    if m==old:return M
+    tensor=M.reshape(3,len(cfg["radial"])-2,2*old+1)
+    expanded=np.zeros((3,tensor.shape[1],2*m+1))
+    expanded[:,:,:old+1]=tensor[:,:,:old+1]
+    expanded[:,:,m+1:m+1+old]=tensor[:,:,old+1:]
+    ys=np.linspace(.001,.999,153)
+    idx=np.unique(np.r_[0,cfg["nodes"]//4,5:cfg["nodes"]//2:43]).astype(int)
+    T0=cap.target(dict(cfg,modes=old),ys,idx)
+    T1=cap.target(cfg,ys,idx)
+    diff=T1@expanded.reshape(3,-1).T-T0@tensor.reshape(3,-1).T
+    error=float(np.max(abs(diff)))
+    log("COMMON_TENSOR_PROLONGATION",before=old,after=m,error=error)
+    if error>1.e-13:raise ValueError("common tensor prolongation")
+    return expanded.ravel()
+
+def spectral_gate(self,C,q,b,d,jac):
+    # Two exact generalized eigenvalues of (G-H,H) and their spectral gradients.
+    cfg=self.cfg;n=self.n;k=self.k
+    r,s,t=b.reshape(3,n)
+    a=1+r;h=s/np.sqrt(2);c=1+t
+    root=np.sqrt(a);ell=h/root;other=np.sqrt(c-ell*ell)
+    p,v,z=q.reshape(3,n);v=v/np.sqrt(2)
+    d11=p/a;d12=(v-ell*p/root)/(root*other)
+    d22=(z-2*ell*v/root+ell*ell*d11)/(other*other)
+    angle=.5*np.arctan2(2*d12,d11-d22)
+    vals=[cfg['price']*q]
+    if jac:rows=[cfg['price']*C]
+    peak=0.
+    for sign in [1,-1]:
+        u,w=np.cos(angle),np.sin(angle)
+        if sign<0:u,w=-w,u
+        y=w/other;x=(u-ell*y)/root
+        D=[x*x,np.sqrt(2)*x*y,y*y]
+        eigen=sum(r*s for r,s in zip(q.reshape(3,n),D))
+        e=sign*eigen
+        peak=max(peak,float(np.max(e)))
+        excess=np.maximum(e-cfg['goal'],0.)
+        sharp=cfg['sharp']
+        vals.append(cfg['high']*np.where(excess<sharp,excess*excess/(2*sharp),excess-sharp/2))
+        if jac:
+            weight=sign*cfg['high']*np.minimum(excess/sharp,1.)
+            row=sum(cap.weighted(C[i*n:(i+1)*n],weight*v) for i,v in enumerate(D))
+            target=sum(cap.weighted(self.T[i*n:(i+1)*n],-eigen*weight*v) for i,v in enumerate(D))
+            rows.append(row+sp.hstack([target,sp.csr_matrix((n,d))],format="csr"))
+    return vals,rows if jac else None,peak
+
 def install_target():
     old=cap.Block
     s=textwrap.dedent(inspect.getsource(old.evaluate))
     assert "b=self.T@x[:k];" in s
     s=s.replace("b=self.T@x[:k];","b=self.T@x[:k]+self.offset;")
-    s=s.replace("vals.append(cfg['high']*cfg['sharp']*np.logaddexp(w,0.))",
-        "u=np.maximum(e-cfg['goal'],0.)\n            vals.append(cfg['high']*np.where(u<cfg['sharp'],u*u/(2*cfg['sharp']),u-cfg['sharp']/2))")
-    s=s.replace("c=sign*cfg['high']*np.exp(-np.logaddexp(-w,0.))",
-        "c=sign*cfg['high']*np.minimum(u/cfg['sharp'],1.)")
-    g=cap.__dict__.copy();exec(s,g);old.evaluate=g["evaluate"]
+    s=s[:s.index("    def gate(C,q,b):")]+s[s.index("    for p,o in zip(self.P,self.U):"):]
+    s=s.replace("vals,rows=gate(C,q,b)","vals,rows,gpeak=spectral_gate(self,C,q,b,d,jac)\n        worst=max(worst,gpeak)")
+    g=cap.__dict__.copy();g["spectral_gate"]=spectral_gate
+    exec(s,g);old.evaluate=g["evaluate"]
     class Lifted(old):
         def __init__(self,cfg,y,idx):
             super().__init__(cfg,y,idx)
@@ -135,7 +183,7 @@ def main():
     elif "orientation" in v:ORIENT=float(v["orientation"])
     polar_audit(cfg,Z,np.linspace(0,1,4))
     if cfg.get("audit_only",False):return
-    x=np.r_[v["M"],Z.ravel()];rows=[]
+    x=np.r_[expand_tensor(v["M"],cfg),Z.ravel()];rows=[]
     log("EXACT_GAUSS_START",K=float(K),old_eigenvalues=before,controls=Z[:,:3].tolist())
     for j,stage in enumerate(cfg["schedule"]):
         cfg.update(stage)
@@ -144,12 +192,23 @@ def main():
         idx=np.unique(np.r_[0,n//4,np.rint((n//2*np.arange(cfg["angles"])/cfg["angles"]+s)%(n//2)),
                       np.rint(np.array(cfg["xs"])*n/8)]).astype(int)
         o=cap.Block(cfg,y,idx)
+        def checkpoint(z,iteration,cost,mu):
+            path=out/"compatible-pole-live.npz";temp=out/"compatible-pole-live.tmp"
+            with temp.open("wb") as handle:
+                np.savez_compressed(handle,X=z[o.k:].reshape(4,-1),M=z[:o.k],seed=cap.sh.seeds,
+                    times=o.times,K=K,KBASE=KBASE,mixed_factor=2,orientation=ORIENT,
+                    stage=j,iteration=iteration,cost=cost,mu=mu,modes=cfg["modes"])
+            temp.replace(path)
+            log("PHYSICAL_CHECKPOINT",stage=j,iteration=iteration,cost=cost,mu=mu,
+                sha=hashlib.sha256(path.read_bytes()).hexdigest())
+        o.checkpoint=checkpoint
+        checkpoint(x,0,float(o.evaluate(x)[0]),cfg["mu"])
         x=cap.solve(o,x)
         X=x[o.k:].reshape(4,-1);M=x[:o.k];times=o.times
         del o
         polar_audit(cfg,X,times)
         p=out/f"compatible-pole-{j}.npz"
-        np.savez_compressed(p,X=X,M=M,seed=cap.sh.seeds,times=times,K=K,KBASE=KBASE,mixed_factor=2,orientation=ORIENT)
+        np.savez_compressed(p,X=X,M=M,seed=cap.sh.seeds,times=times,K=K,KBASE=KBASE,mixed_factor=2,orientation=ORIENT,modes=cfg["modes"])
         clocks=np.arange(9)/8;F=CubicSpline(times,X,axis=0)(clocks)
         V,det=cap.inspect(cfg,clocks,F,16,M)
         for r,a in zip(V,CubicSpline(times,X,axis=0)(np.arange(17)/16)):
