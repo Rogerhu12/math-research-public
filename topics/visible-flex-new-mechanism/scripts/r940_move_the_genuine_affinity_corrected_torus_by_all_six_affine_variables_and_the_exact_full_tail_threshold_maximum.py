@@ -74,8 +74,23 @@ def main():
     bank=np.zeros((3,len(clock),6),np.int64);rows=[];S=dict(finished=False,selected=-1,source=ID,parent_selection=old['selected'],fixed_tensor=ref.sha,physical_rows=rows)
     def save():
         fit.report(o,OUT,S);np.savez_compressed(o/PAR,fields=bank,denominator=DEN,clock=clock,selected=S['selected'],source=ID)
-    save()
+    saved=Path('previous')/'partial_six_direction_and_density_law_progress.json'
+    raw=Path('previous')/'partial_six_direction_and_density_law_controls.npz'
+    if saved.exists():
+        R=json.loads(saved.read_text())
+        if R['source']!=ID or R['parent_selection']!=old['selected'] or R['fixed_tensor']!=ref.sha or R['finished']:
+            raise ArithmeticError('unexpected saved affine progress')
+        with np.load(raw) as z:
+            if int(z['source'])!=ID or z['fields'].shape!=bank.shape or not np.array_equal(z['clock'],clock) or int(z['denominator'])!=DEN:
+                raise ArithmeticError('unexpected partial affine controls')
+            bank[:]=z['fields']
+        rows[:]=R['physical_rows']
+        if any(float(v[0])!=float(clock[j]) or len(v[1])!=3 for j,v in enumerate(rows)):raise ArithmeticError('incomplete saved station')
+        S['physical_finite_differences']=R.get('physical_finite_differences',[])
+        S['completed_input_stations']=len(rows)
+    resume=len(rows);save()
     for n,t in enumerate(clock):
+        if n<resume:continue
         T=L@movie(t,q)[:,1:3];F=movie(t,qg);Th=movie(t,qh)[:,1:3].reshape(*sh,2,3)
         stamp=[];rows.append([float(t),stamp])
         for m,(hp,dp,ow) in enumerate(((.55,8.,refd),(1.5,20.,refd),(1.2,15.,first))):
@@ -87,13 +102,18 @@ def main():
                 A=op.matrix(c);htail,hr,d,th,sg=op.harmonic_rows(Th,A,ht,ow,method)
                 sr=op.tensor_rows(T,A);gr,g0=op.contact_rows(F,A,r,g['fun']);R=[];rhs=[]
                 if m in (0,1) and it==0 and n in (1,len(clock)//2,len(clock)-1):
-                    h=2**-15;z=np.cos(np.arange(6)*.91+.44);x=[]
-                    for v in (-h,h):
-                        e=Distribution(Th@op.matrix(c+v*z).T)
-                        x.append(th.expectation(e)-th.expectation(ow) if method=='transport' else sg*(e.order(th)-ow.order(th))/(1+th)**2)
-                    delta=abs((x[1]-x[0])/(2*h)-float(htail[0][0]@z))
-                    if delta>1e-7:raise ArithmeticError(('complete tail physical derivative',t,th,delta))
-                    S.setdefault('physical_finite_differences',[]).append([float(t),method,None if method=='transport' else th,delta])
+                    z=np.cos(np.arange(6)*.91+.44);dv=float(htail[0][0]@z);steps=[]
+                    for power in range(15,25):
+                        h=2.**-power;x=[]
+                        for v in (-h,h):
+                            e=Distribution(Th@op.matrix(c+v*z).T)
+                            x.append(th.expectation(e) if method=='transport' else sg*e.order(th)/(1+th)**2)
+                        fd=(x[1]-x[0])/(2*h);steps.append([power,fd,abs(fd-dv)])
+                        if len(steps)>1 and max(a[2] for a in steps[-2:])<1e-7:break
+                    if max(a[2] for a in steps[-2:])>=1e-7:
+                        print('actual complete-density derivative discrepancy',t,method,dv,steps,flush=True)
+                        raise ArithmeticError('independent physical finite difference has not converged')
+                    S.setdefault('physical_finite_differences',[]).append([float(t),method,None if method=='transport' else th,dv,steps])
                 def add(z,ev,slack):
                     z=np.atleast_2d(z);a=np.zeros((len(z),9));a[:,:6]=z
                     if slack is not None:a[:,6+slack]=-1.
