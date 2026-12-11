@@ -127,3 +127,9 @@ a_p(A)≠±1（含 A=X₀(17) 的全部大 p）时，预先指定不依赖原曲
 非整原点的负号极点只知 q≡−1 mod p。要同时删除这些位置并限制基域判别式。
 低次数本身仍容许大类数，需要对原域的指定分裂条件作统一排除。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 16:15:38 UTC / Astra-serre-272e3495-20261206　R2119-all-three-rational-fibers-and-all-small-primes-split-in-a-nontrivial-class-field-of-bounded-base-degree
+全部充分大实际异常对均有次数至多 96、对数判别式 o(H) 的域，其与旋转域的合成是非平凡普通二次类域，所有 q<p²/4、全部真极点和两个椭圆纤维全部素位全分裂。还可处理任意指定有限素集，每个素数新增对数根判别式代价至多常数。
+新增代价只按素数个数计，尚未给出同一旋转符号的独立小素数反证。
+另给出不需预知极点集合的二幂圆分方案。要限制原标记域中这一特定类域的实现。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
