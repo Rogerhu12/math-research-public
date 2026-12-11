@@ -1,0 +1,73 @@
+name: Export and verify five material meshes of the fixed R2118 sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-export-and-validate-five-material-meshes-of-the-fixed-quintic-sphere.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  create:
+    name: Generate five labeled meshes and verify every polyhedron
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the exact generator and the independent CGAL verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          mkdir -p r2118-delivery
+          cd r2118-delivery
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/87fe77557164989a363bba4d7a6d9357823918f4 --jq .content | base64 -d > mesh.py
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/b3cd10cf0fa914f49104f860835e52d3abc029f5 --jq .content | base64 -d > check_ply.cpp
+          test "$(git hash-object mesh.py)" = 87fe77557164989a363bba4d7a6d9357823918f4
+          test "$(git hash-object check_ply.cpp)" = b3cd10cf0fa914f49104f860835e52d3abc029f5
+          python -m py_compile mesh.py
+          sudo apt-get -o Acquire::Retries=3 update -qq
+          sudo apt-get -o Acquire::Retries=3 install -y -qq libcgal-dev
+          g++ -std=c++17 -O1 -g0 -frounding-math check_ply.cpp -o check_ply -lgmp -lmpfr
+          python -m pip install --quiet 'numpy==2.2.6' 'python-flint==0.8.0'
+      - name: Generate the same material triangulation at the five declared times
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/r2118-delivery"
+          python -u mesh.py --checker check_ply --out mesh-output
+          mkdir downloadable
+          cp mesh-output/r2118-five-material-meshes.zip mesh-output/validation.json downloadable/
+          cd mesh-output
+          wc -c *.ply *.zip manifest.json material-rings.csv validation.json
+          sha256sum *.ply *.zip manifest.json material-rings.csv validation.json
+      - name: Download five mesh frames and their validation
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2118-five-material-meshes-${{ github.run_id }}
+          path: ${{ runner.temp }}/r2118-delivery/downloadable
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: error
