@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-scalar-or-simultaneously-inert-dichotomy-for-the-full-mass-of-each-cm-polynomial",
+  "summary": "除 O_Δ(ηH) 的对数质量外，每个固定 CM 类多项式的素因子只能同时惰于实际 K 与 CM 域，或模 p Frobenius 为标量且 q 由导子乘 p 的主范数型表示。惰性支的标记和 q 另满足同一有限域范数关系。可对任意固定有限批不同 CM 序同时要求素数和相对位置分离。",
+  "gap": "两种 Frobenius 支均仍可能承担大质量。要利用同一原有理数对应不同类多项式时的加法关系或同一分点域的关联。",
+  "more": "检验惰性支能否同时通过方向限制与原二挠字符，及主范数支能否与同一有理分母结合。",
+  "msg": "concentrate the full mass of every fixed CM polynomial on scalar or simultaneously inert Frobenius"
+ }
+]
