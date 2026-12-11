@@ -283,3 +283,5 @@
 - [R1888](results/R1888-five-local-controls-preserve-the-balanced-boost-and-both-physical-cap-germs.md) proves that five local changes on any open shoulder interval preserve all four material exit states and the signed end total-mean-curvature difference at the original balanced boost. The two complete polar caps and waist germ stay fixed while a separate shoulder interval changes.
 
 - [R1979](results/R1979-an-elliptical-cylinder-and-the-quadratic-transfer-of-a-compact-metric-pulse.md) gives a thick closed elliptical reference, exact finite-width periodic Gauss–Codazzi development, and its full quadratic outgoing twist. The crowns still need a common metric.
+
+- [R1949](results/R1949-exact-terminal-targets-for-the-counterturn-and-first-upright-diagonal-fits.md) A direct clipped-wall integration bounds the full terminal area in (204.930858,204.930984) and the integrated curvature sum in (114.204861,114.204943). Six full-height upright searches locate a nearby diagonal fit.

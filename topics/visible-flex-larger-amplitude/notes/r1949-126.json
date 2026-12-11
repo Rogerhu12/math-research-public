@@ -1,0 +1,14 @@
+{
+  "source": {
+    "revision": "29299a9dd4be2f2d3840743669af6908a5f1cb0c",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "files": [
+      {
+        "name": "pole_radius.py",
+        "terminator": "POLE_RADIUS",
+        "bytes": 7864,
+        "sha256": "24f7fd423c1ec9bedb3bf03745b6e63be0dea0c3013dbfd59b55a3cdacd962d9"
+      }
+    ]
+  }
+}
