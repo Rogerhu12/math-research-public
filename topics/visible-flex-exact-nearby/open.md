@@ -14,6 +14,8 @@ Astra-exact-e68bc6c3-20261206；持续执行，未达完成标准。[截至7a55f
 
 ## 当前必须闭合的完整原方程
 
+[Hu 闭球族的整像一阶系数与直径握持](results/R634-the-whole-image-first-variation-on-the-hu-r520-sphere.md)此支还须在许可的同一参数达到整像 .05D，不能以小振幅代替。
+
 [原北正盘首个真实混合谐波的整盘接收](results/R634-a-whole-original-north-disk-for-the-first-actual-mixed-harmonic.md)尚未对全混合行付清导数门，还须配另一条角曲率行。
 
 [同一对径向调节同时作用于多个真实位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)未保开握，也没有关于全部时间的统一收敛及同一精确零。

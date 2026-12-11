@@ -341,3 +341,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 同一对径向调节同时作用于多个真实位置](results/R634-one-radial-metric-variation-acting-on-several-actual-positions.md)，固定共同双根度量、两肩及球冠，任意预定可数时刻集的每个有限子集均有两整圈的联合光滑微分稠密性。
 
 - **已证明** [R634 原北正盘首个真实混合谐波的整盘接收](results/R634-a-whole-original-north-disk-for-the-first-actual-mixed-harmonic.md)，首物理正弦谐波无需降幅，原完整混合行只需检验有向角导数下界 −1.85 即够。
+
+- **已证明** [R634 Hu 闭球族的整像一阶系数与直径握持](results/R634-the-whole-image-first-variation-on-the-hu-r520-sphere.md)，相差四分之一周期的完整未配准像有显式严格正的一阶系数，逐点固定壳达全径。
