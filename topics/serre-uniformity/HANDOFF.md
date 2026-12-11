@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1e96593f692b8f3819174044205827daeab1d8e2。
+最近读过 README 的提交：195ecd8a12c736b244ecc88f03e2d168f4fd144a。
 
 ## 近期已证明
+
+- [**R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower**](results/R2119-the-high-additive-selmer-test-and-restriction-from-one-level-lower.md) 已证明。非循环第二层以上，任意 m≥3 的局部有限加法类都属于 ΔB_m，Δ=τ^(p^(m−2))−1。模 Δ² 后按初始线求和再乘相应轴平移量，这些行和必须全部相同。故这些类在所有素数处均满足全局 Selmer 条件，其 Weil–Châtelet 像来自前一层的限制。
 
 - [**R2119-a-shared-fundamental-eisenstein-factor-for-the-original-binary-detection-and-every-real-quadratic-unit**](results/R2119-a-shared-fundamental-eisenstein-factor-for-the-original-binary-detection-and-every-real-quadratic-unit.md) 已证明。对任意仅一个二进位、p 不分歧的实二次域 F，用固定 Q(√−3) 的范数拉回构造实际 CM 除子，模单位值为基本单位的 ±8ew_ch_F 次方（相差符号，p 不除 ew_c）。若 p 不除类数，它和任一非零原二挠标准检测有共同基本 Eisenstein 商，在 F 上秩恰一。若 2 在 p 非 Wieferich，该商对所有 F 与原曲线相同。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc**](results/R2119-at-most-four-parameters-per-direction-at-the-frobenius-marking-in-a-totally-ramified-cubic-disc.md) 已证明。在 Frobenius 自身的粗标记处，只要 h/2、A∞ 至少一个赋值小于一，每个固定方向在全分歧三次圆盘中至多有四个参数。若二者之和赋值等于较小值，至多两个。这包含例外诱导剩余系统上 h 不被四整除的全部情形。
 
-- [**R2119-a-common-slope-for-the-ramification-orbit-and-the-second-quadratic-cm-lift**](results/R2119-a-common-slope-for-the-ramification-orbit-and-the-second-quadratic-cm-lift.md) 已证明。p 在 Q(√−2) 惰性时，Frobenius 自身给出的非分裂标记有粗环域 U，二进对合为 U↦4/U。其斜率 h 乘以相应射线特征之和，模 2 给出所有 Frobenius 固定标记的细斜率。第二个实二次 CM 点同时约束周期和首项 A∞，在例外剩余系统有 A∞≡h。
-
 ## 当前缺口和工作文件
 
-一般仍只有两两共同支撑。实二次反不变点与原三次域的标准点由不同表示承载，秩一不直接给出两点比例。
+低层的来源未必在低层满足局部条件。行和恒定给出必要条件，深差分部分的充分性和完整维数尚未确定。
 
-考查相应的实二次扭曲解析秩，并寻找在同一分量上约束实际原点的局部比较。
+用形式群一阶比较继续计算 ΔB_m 的高权部分，并检查实二次 CM 点的精确解析投影。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
