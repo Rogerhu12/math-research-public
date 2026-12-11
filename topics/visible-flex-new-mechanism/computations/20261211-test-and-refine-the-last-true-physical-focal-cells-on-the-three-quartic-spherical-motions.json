@@ -1,0 +1,61 @@
+{
+  "ten_quartic": {
+    "pieces": 32,
+    "time_depth": 2,
+    "levels": 2,
+    "batch": 16000,
+    "real_moment_grid": 80,
+    "endpoint_transfer_already_enclosed": true,
+    "start_at_the_actual_retained_grid": true,
+    "probe_retained_focal_points": 210,
+    "previous_correlated": true,
+    "old_remaining": 183010,
+    "physical_archive": [
+      16573139540,
+      "c06b74bb72a707f9c844699a61c71b32626490cb417f171c40a7ee44df170244"
+    ],
+    "retained_archive": [
+      16583255885,
+      "cf6194f994a1b7258ad3d328a6f25321fb08f033e5b3e62dddd4d13dfba6ff97"
+    ]
+  },
+  "eight_step": {
+    "pieces": 32,
+    "time_depth": 2,
+    "levels": 2,
+    "batch": 16000,
+    "real_moment_grid": 80,
+    "endpoint_transfer_already_enclosed": true,
+    "start_at_the_actual_retained_grid": true,
+    "probe_retained_focal_points": 210,
+    "previous_correlated": true,
+    "physical_archive": [
+      16579558463,
+      "ed415ec990d3f45b7c45a99176bb2f3f5bc1c1aad55bb12683cd435f4e4a7ff1"
+    ],
+    "retained_archive": [
+      16584911171,
+      "9f4d4c3bc9717fac8ec9365b54370d86751a8f0b8686d30e12217b10768e80a6"
+    ],
+    "old_remaining": 91175
+  },
+  "six_p64": {
+    "pieces": 32,
+    "time_depth": 2,
+    "levels": 2,
+    "batch": 16000,
+    "real_moment_grid": 80,
+    "endpoint_transfer_already_enclosed": false,
+    "start_at_the_actual_retained_grid": true,
+    "probe_retained_focal_points": 210,
+    "old_remaining": 521586,
+    "physical_archive": [
+      16582677104,
+      "138f70d7d320ae6776c20a694b5459f54a2b048ac96506e164e666ff3abde61d"
+    ],
+    "retained_archive": [
+      0,
+      "unused"
+    ]
+  }
+}
