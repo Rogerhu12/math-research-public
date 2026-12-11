@@ -721,6 +721,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
         return z,D.reshape(len(q),6,3,nc)
     def sclock(t,end):
         u=np.clip(t/end,0.,1.);return 1-u**3*(10-15*u+6*u*u)
+    from os import environ
+    durations=list((Path(environ['GITHUB_WORKSPACE'])/'auxiliary').rglob('initial-ellipsoid-continuations-of-the-actual-space-time-fifth-sphere.npz'))
+    if len(durations)>1:raise ValueError('ambiguous actual initial release')
+    if durations:
+        return enclose_real_cylinder(restore,load,sclock,initial_world,r,out,durations[0],best,merit,times,O,C)
     def bank(q,tt):
         z0,D=load(q);worlds=[restore(t,q) if t else z0 for t in tt]
         return (q,tt,z0,D,worlds,[cylinder(float(t),q) for t in tt])
@@ -836,3 +841,88 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
         if ii:fresh.append(dict(end=end,norm=np.linalg.norm(c).item(),peak=pk.tolist(),rows=np.asarray(hh).tolist(),times=ttest.tolist(),feet=ff))
         save()
     print('INDEPENDENT EARLY SHARED INITIAL HULL AND FIXED LATE PHYSICAL IMAGE',[(v['end'],v['norm'],v['peak']) for v in fresh],flush=True)
+
+def enclose_real_cylinder(restore,loads,sclock,initial_world,r,out,early,global_best,merit,times,O,C):
+    from scipy.spatial import cKDTree
+    actual=np.load(early)
+    if not (np.array_equal(times,actual['times']) and np.max(abs(O-actual['origin']))<1e-13 and np.max(abs(C-actual['matrix']))<1e-13):
+        raise ArithmeticError('common initial ellipsoid differs from the attained archive')
+    info=json.loads((early.parent/'actual-initial-hull-ellipsoid-and-early-world-continuation-on-the-fifth-sphere.json').read_text())
+    win=min(info['fresh'],key=lambda x:merit(x['peak']));end=win['end'];nc=4*len(actual['centers'])
+    if win['norm']==0:c=np.zeros(nc)
+    else:
+        ids=np.where(np.isclose(actual['durations'],end,rtol=0,atol=1e-12))[0]
+        c=actual['controls'][ids[0]]
+        if len(ids)!=1 or abs(np.linalg.norm(c)-win['norm'])>1e-10:raise ValueError('unidentified actual hull state')
+    def world(t,q):
+        before=restore(t,q)
+        if not np.any(c):return before
+        _,d=loads(q);return before+sclock(t,end)*np.einsum('nibc,c->nib',d,c)
+    def waist(t,n):
+        u=np.arange(n)/n;z=initial_world(t,np.c_[0*u,u]);p=z[:,0,:2];v=z[:,2,:2];speed=np.linalg.norm(v,axis=1)
+        norm=v[:,::-1]*np.array([1.,-1.])/speed[:,None]
+        if np.max(abs(z[:,0,2]-z[0,0,2]))>2e-9:raise ArithmeticError('level hard rim lost')
+        sign=np.sign(np.mean((normal(z)[:,:2]*norm).sum(1)))
+        if np.min(sign*(normal(z)[:,:2]*norm).sum(1))<.999999:raise ArithmeticError('orientation on the hard seam')
+        return p,norm,z[0,0,2],sign
+    def prepare(p,norm):
+        nxt=np.roll(p,-1,axis=0);ed=nxt-p;ell=(ed*ed).sum(1);v=np.roll(norm,-1,axis=0)
+        det=norm[:,0]*v[:,1]-norm[:,1]*v[:,0]
+        turn=ed[:,0]*np.roll(ed[:,1],-1)-ed[:,1]*np.roll(ed[:,0],-1)
+        if min(det)<=0 or min(turn)<=0:raise ArithmeticError('sparse rim normals and chord polygon must be strictly cyclic')
+        tangent=norm[:,::-1]*np.array([-1.,1.])
+        # Intersection of the two adjacent true supporting lines lies outside the sampled arc.
+        along=(ed*v).sum(1)/(tangent*v).sum(1)
+        delta=along[:,None]*tangent
+        u=np.clip((delta*ed).sum(1)/ell,0.,1.)
+        gap=float(np.max(np.linalg.norm(delta-u[:,None]*ed,axis=1)))
+        outward=ed[:,::-1]*np.array([1.,-1.])/np.sqrt(ell)[:,None]
+        return ed,ell,outward,gap
+    def inpoly(p,parts,X):
+        ed,ss,nout,gap=parts;vals=[]
+        for i in range(0,len(X),32):
+            d=X[i:i+32,None,:]-p[None,:,:]
+            inside=(np.einsum('ijk,jk->ij',d,nout)<=0).all(1)
+            f=np.clip(np.einsum('ijk,jk->ij',d,ed)/ss,0.,1.)
+            tmp=d-f[:,:,None]*ed[None,:,:];dis=np.sqrt(np.min(np.einsum('ijk,ijk->ij',tmp,tmp),axis=1))
+            vals.extend(np.where(inside,-dis,dis))
+        return np.asarray(vals)
+    def scan(z,q,p,norm,H,sign):
+        phys=sign*normal(z);parts=prepare(p,norm);gap=parts[-1];out=[]
+        for sig in (-1.,1.):
+            y=z[:,0]+sig*r*phys
+            sd=inpoly(p,parts,y[:,:2]);lo=sd-gap+sig*r;hi=sd+sig*r
+            dz=np.maximum(abs(y[:,2])-H,0.)
+            mind=np.maximum.reduce((lo,-hi,np.zeros(len(z))))
+            upper=1-np.hypot(mind,dz)/(2*r)
+            centers=p-sig*r*norm
+            dd,ii=cKDTree(centers).query(y[:,:2],k=1)
+            direct=1-np.hypot(dd,dz)/(2*r)
+            if np.any(direct>upper+4e-10):raise ArithmeticError(('geometric bracket contradicted',np.max(direct-upper)))
+            out.append((upper,direct,ii))
+        maxs=[]
+        for k in range(2):
+            vals=np.stack([v[k] for v in out]);a,b=np.unravel_index(vals.argmax(),vals.shape)
+            maxs.append(dict(value=float(vals[a,b]),sign=2*int(a)-1,foot=q[b].tolist(),hard_material=float(out[a][2][b]/len(p))))
+        return dict(upper=maxs[0],witness=maxs[1],hausdorff=gap)
+    scores=np.asarray(win['rows']);tr=np.asarray(win['times']);base_rows=np.asarray(global_best['rows']);base_times=np.asarray(global_best['times'])
+    chosen=np.unique(np.r_[times,tr[np.argmax(scores,axis=0)],base_times[np.argmax(base_rows,axis=0)],tr[::max(1,len(tr)//11)]])
+    bad=[s[-1] for s in win['feet']]+[s[-1] for s in global_best['feet']]
+    u=np.arange(97)/97;y=np.array([0.,.00033,.001,.0027,.006,.011,.0203333,.039,.069,.093,.14,.28,.56,.84,.972])
+    yy,uu=np.meshgrid(y,u,indexing='ij');q=np.unique(np.round(np.vstack((np.c_[yy.ravel(),uu.ravel()],bad)),14),axis=0)
+    report=[];out=Path(out);out.mkdir(parents=True,exist_ok=True)
+    def save():
+        f=out/'the-true-fifth-sphere-cylinder-with-inner-and-outer-planar-polygons.json';tmp=f.with_suffix('.partial')
+        tmp.write_text(json.dumps(dict(parent_gain=global_best['gain'],early_duration=end,early_control_norm=win['norm'],rows=report),separators=(',',':')));tmp.replace(f)
+    for t in chosen:
+        z=world(float(t),q);P,N,H,sg=waist(float(t),1024)
+        coarse=scan(z,q,P[::16],N[::16],H,sg);middle=scan(z,q,P[::4],N[::4],H,sg);fine=scan(z,q,P,N,H,sg)
+        # On the worst actual feet use another independent fourfold set of supporting lines.
+        loc=np.unique(np.asarray([o[k]['foot'] for o in (coarse,middle,fine) for k in ('upper','witness')]+bad),axis=0)
+        extra=world(float(t),loc);hp,hn,hH,hs=waist(float(t),4096);final=scan(extra,loc,hp,hn,hH,hs)
+        row=dict(t=float(t),samples=len(q),coarse=coarse,middle=middle,fine=fine,local4096=final)
+        report.append(row);save()
+        print('TRUE MATERIAL CYLINDER WITH INTERIOR AND EXTERIOR SUPPORT POLYGONS',t,coarse['upper']['value'],fine['upper']['value'],
+              fine['witness']['value'],final['witness']['value'],final['hausdorff'],flush=True)
+    print('COMPLETE FRESH CAP-TO-CYLINDER WITNESS AND CONTINUOUS-ANGLE ENCLOSURE AT ITS TESTED SITES',
+          {key:[max(q[key][val]['value'] for q in report) for val in ('witness','upper')] for key in ('coarse','middle','fine','local4096')},flush=True)
