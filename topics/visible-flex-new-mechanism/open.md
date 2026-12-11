@@ -49,7 +49,7 @@
 
 [等面积正仿射物](results/R940-area-normalized-post-affine-images-of-the-closed-torus-have-linear-finite-metric-and-contact-tests.md)全时管及双签已证，同伦误差>.03471230。[三轴1/16物](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)332段全管已证，同伦误差>.04590682。行134的[真实Cholesky(P)物](results/R940-the-complete-five-direction-postaffine-correction-of-the-quarter-torus-returns-to-its-physical-Cholesky-parent.md)任配准误差>.01128783、同伦误差>.05161976814。继续改物。
 
-[三层横剪物](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)同一固定g两侧.31552376/.31588796，双签>.30643877/.57551414D₀；整管待证。[第二环实修焦峰](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)在668时同靶峰.335562849。两端均改的75段等周期等面积环面仍有任配准>45.9296 ppm；另件[非共形环面](<results/R940-the-quartic-torus-has-an-exact-two-shear-registration-fixing-every-signed-motion-landmark-during-nonconformal-world-changes.md>)两签>.33281663/.40291786D₀，已证全管半径.24243758，低于所需直径十分之一，需同时改两周期、谐波、全谱及几何。
+[三层横剪物](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)同一固定g两侧.31552376/.31588796，双签>.30643877/.57551414D₀；整管待证。[第二环实修焦峰](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)在668时同靶峰.335562849。两端均改的75段等周期等面积环面仍有任配准>45.9296 ppm；另件[非共形环面](<results/R940-the-quartic-torus-has-an-exact-two-shear-registration-fixing-every-signed-motion-landmark-during-nonconformal-world-changes.md>)七号局部改形两签>.31958552/.38968676D₀，已证管半径.17987525，仍需真实谐图、全谱及整管。
 
 ## 共同完成门
 

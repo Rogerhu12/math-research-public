@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [第七个真实局部一喷物](<results/R940-the-quartic-torus-has-an-exact-two-shear-registration-fixing-every-signed-motion-landmark-during-nonconformal-world-changes.md>)的同靶上侧1.91904351→1.91901702，下侧增加，双签>.31958552/.38968676D₀，已有全域管半径.17987525。
 - [三层实体横剪](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)把同一固定g两侧降至.31552376/.31588796，两签>.30643877/.57551414D₀，去标差>.18986703；新整管待证。
 - [四步改形后的全域材料同伦和两号材幅](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)。新物严证双号>2.43744939/2.96168994、像差>.13080；原42步球任何1ppm解须至少一端未标记改形>.000993。进一步32步独网对数谱2.08755→.86840，已另验实际焦足。
 
