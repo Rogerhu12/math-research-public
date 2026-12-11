@@ -56,3 +56,24 @@ $$
 Here $Z$ is the vertical unit vector, $N_t$ the outward planar normal and $\rho_t=C/\theta'$. Remainders in these lines are a cubed radial variable times functions with bounded joint derivatives through order two in radius and angle, continuous with these derivatives in time. This holds for the endpoint polynomials with clamped spline corrections vanishing to order three and finite Fourier series. At the waist the mirror extension matches the full two-jet. At the pole the quadratic form has coefficients $\sigma e^{\eta_t},\sigma e^{-\eta_t}$ before rotation, so its determinant is exactly $\sigma^2$. In polar Cartesian coordinates each derivative through order two of the remainder is $O(r^{3-j})$ at order $j$ by the radial and $r^{-1}$ angular derivative formula. Hence the completed map is $C^2$, continuously in time, with regular polar differential. Both endpoint normalized Grams are the identity. In particular one may take $x=1$ and $wd=C(1-K_0s^2/2)$ near the waist, $x=1$ and $wd=\sin(\sigma r)/\sigma$ near the pole for $\sigma>0$, with smooth radial metric on both ends. Choose $w$ smooth with these endpoint forms if desired.
 
 This also explains why a common speed estimated by averaging logarithms, or a particular spline $J$, need not measure the optimum for a fixed returned physical field. The test does not imply that any one of the numerical returns passes at one part per million. Angular positivity, the spatial tube and genuine improvement at fixed metric in refinement remain independent tasks.
+
+## Computing the sharp unconstrained window by a single convex minimization
+
+For the same normalized physical matrices at a fixed $s$, write $x^2=d e^{-v}$, $d^2/x^2=d e^v$. Define
+$$
+ A=a e^v,\quad C=c e^{-v},\quad \Delta=ac-b^2,\quad
+ H=\tfrac12[A+C+\sqrt{(A-C)^2+4b^2}],\qquad
+ P(v)=\max_\alpha\log H,\quad Q(v)=\max_\alpha \log(H/\Delta).
+$$
+Before division by $d$ the two relative eigenvalues at an index are $H$ and $\Delta/H$. The best common $d$ at given $v$ is exactly $(e^P+e^{-Q})/2$, by balancing the two extreme deviations. Thus the best possible error on the latitude is
+$$
+ e_*=\tanh\!\left(\tfrac12\min_{v\in\mathbb R}(P(v)+Q(v))\right).
+$$
+Both envelopes are convex. Indeed $\log H$ is a constant plus $\operatorname{arcosh}((A+C)/(2\sqrt\Delta))$. Away from degeneracy its derivative and second derivative are
+$$
+ (A-C)/\sqrt{(A-C)^2+4b^2},\qquad
+ 4b^2(A+C)/((A-C)^2+4b^2)^{3/2}.
+$$
+When $b=0$ we simply have a maximum of two affine functions, with either slope allowed and the entire subgradient interval at the tie. Subtracting $\log\Delta$ has no effect on slopes. Each active pair, one index for $P$ and one for $Q$, gives a subgradient by adding the indicated slopes. Every minimizer is in the closed range hull of the centers $\tfrac12\log(c/a)$ since both envelopes strictly decrease on the left and strictly increase on the right. A negative subgradient discards points to the left, a positive subgradient discards points to the right, and zero proves optimality. The final bracket width is an absolute error bound for $e_*$ when evaluating anywhere in that bracket since the objective before the hyperbolic tangent is 1-Lipschitz. In particular each single matrix already forces $e_*\ge |b|/\sqrt{ac}$, by evaluation at its own center.
+
+For regular endpoint data with normalized Grams equal to the identity at both ends, and endpoint germs matching them there, the supremum of the pointwise minima over $s$ is precisely the infimum among all smooth radial comparison metrics with those germs and no integral constraints. The lower bound is pointwise. For any larger tolerance below one, strict feasibility and the smooth mixing argument above furnish the matching upper bound. This assertion does not equate the infimum with the error for a particular fixed profile. A discretized collection of indices supplies a lower bound at the exact matrices of those indices. To turn a floating point estimate into a certified lower bound requires enclosures for the entries and scalar evaluation as well.
