@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-cyclotomic-norm-ideal-and-the-explicit-second-descent-of-actual-cuspidal-evaluations",
+  "summary": "每个实际尖点检测在固定圆分根扩张上强制一个明确 ω 权范数理想类模 p 为零。它恰刻画坏处以外非歧的 M 提升，涵盖虚单位。若坏处原检测局部 p 可除，剩余 Selmer 障碍精确为同一范数解的有限 Hilbert 配对。",
+  "gap": "仍须对实际变化单位证明这些理想与配对条件的统一冲突，或控制 Selmer 到真实 Mordell–Weil 像的更高层。首个 Hilbert 符号消失本身不能完成排除。",
+  "more": "继续比较混合同源方格的两套真实提升，并研究实际 CM 迹常值核与普通类群字符的独立性。",
+  "msg": "give a canonical cyclotomic norm ideal and exact local equations for second descent"
+ }
+]
