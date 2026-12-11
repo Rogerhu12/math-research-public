@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2100（The exact local denominator exponent and the zero convergence radius at each visible exterior prime）**。在每个使某 $v_\beta Q_n\ne0$ 的固定外部分裂素数 $l$ 上，二元 cusp 乘积的层一致估计与整带面积给出 $\max_{n\le x}|v_\beta Q_n|=x^{1/2+o(1)}$。反演两个乘积后严格转到两指数级数，各自的前 $x$ 项总分母在 $l$ 的阶为 $x^{3/2+o(1)}$，收敛半径零。[完整证明](results/R2100-the-exact-local-denominator-exponent-and-the-zero-convergence-radius-at-each-visible-exterior-prime.md)。
+
 - **R2099（Every finite wild character in the exponent-one ordinary component of the original marked Abel logarithm）**。在原充分大强分裂普通素数上，指定驯权一与每个有限野角色的原 Abel 对数全部非零。十五旧角中选一个真正非零旧向量，以行列式扭合成单一 CM 表示，研究位 toric 因子严格为 vol(1+pⁿ)(1−Φ(2))；两有向因子中，原椭圆坐标由唯一负号因子给出。结论使用满驯角的固定旧补偿非零定理，尚未给出移位中心一导的估值上界。[完整证明](results/R2099-every-finite-wild-character-in-the-exponent-one-ordinary-component-of-the-original-marked-abel-logarithm.md)。
 
 - **R2098（Exact growth of the exterior denominator cost and differential transcendence of the ordinary series）**。两套普通指数级数在射线外的全分母满足 $\log D_{\rm ext}(x)=x^{2+o(1)}$，一条固定进度的 $l\sim x$ 已给下界；研究射线部分仅为 R2090 的精确线性率。外部素数首次分母在 $n=l+A_0$，阶 $72e(n)|w|$，由新分母线性化证两级数均在 $\mathbf C(X)$ 上微分超越。[完整证明](results/R2098-exact-growth-of-the-exterior-denominator-cost-and-differential-transcendence-of-the-ordinary-series.md)。
