@@ -583,3 +583,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1850. Both full 48-step integral-constrained budgets returned. Independent whole-movie Gram, curvature and integral checks fail the target. All preflight failures and exact completed states are retained.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1863. A shared all-node Poisson solve and projected incompatible time sources were tested on all four genuine radial states, retaining the full original budget and geometric failures.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1829. The actual exterior unit-ball centres of the entire moving belt satisfy |V_z| at most 2.0001, enabling sharper elevated hard-ball separation estimates.

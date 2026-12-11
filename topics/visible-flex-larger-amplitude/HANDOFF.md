@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 855fa1bddc6bcdb4deda9dacfe448db05382ca0c
+Latest README comparison: 698153f13da92e2070027d287223bf030db50e33
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb82ef06770eb0ab8a725143307e9010f6f07f1f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -47,3 +47,5 @@ Latest README comparison: 855fa1bddc6bcdb4deda9dacfe448db05382ca0c
 [R1850](results/R1850-complete-area-and-total-mean-curvature-movie-budgets.md) completes both original 48-step whole-movie budgets with actual area and total mean curvature. The half-time full-metric errors remain .00373/.00372 and initial sampled curvature exceeds 3.37. Both preflight failures, full outputs, checkpoints and source identities are retained. Neither movie passes the metric or tube requirements.
 
 [R1863](results/R1863-eliminating-the-full-spatial-conformal-factor-across-the-actual-radial-chambers.md) gives the full-rank-independent elliptic and temporal residual decomposition. All four complete continuations used their genuine earlier radial states and failed the low shoulder tests.
+
+[R1829](results/R1829-the-entire-moving-belt-has-exterior-unit-ball-centres-below-height-two-point-zero-zero-zero-one.md) proves the uniform exterior unit-ball centre bound |V_z| at most 2-.01h+.0001 for every original belt point and phase, including the true smooth cutoff. The elementary bound supports the elevated weak-star input without imposing a ball star kernel.

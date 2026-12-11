@@ -356,3 +356,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1850](results/R1850-complete-area-and-total-mean-curvature-movie-budgets.md) completes both original 48-step whole-movie budgets with actual area and total mean curvature. The half-time full-metric errors remain .00373/.00372 and initial sampled curvature exceeds 3.37. Both preflight failures, full outputs, checkpoints and source identities are retained. Neither movie passes the metric or tube requirements.
 
 - [R1863](results/R1863-eliminating-the-full-spatial-conformal-factor-across-the-actual-radial-chambers.md) gives the full-rank-independent elliptic and temporal residual decomposition. All four complete continuations used their genuine earlier radial states and failed the low shoulder tests.
+
+- [R1829](results/R1829-the-entire-moving-belt-has-exterior-unit-ball-centres-below-height-two-point-zero-zero-zero-one.md) proves the uniform exterior unit-ball centre bound |V_z| at most 2-.01h+.0001 for every original belt point and phase, including the true smooth cutoff. The elementary bound supports the elevated weak-star input without imposing a ball star kernel.
