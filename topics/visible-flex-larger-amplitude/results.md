@@ -328,3 +328,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1816](results/R1816-unequal-volumes-inside-the-balanced-macroscopic-motion-neighborhood.md) The finite prescribed-shear sign selects equal-total-mean-curvature and unequal-volume endpoints inside the actual macroscopic three-patch movie neighborhood. Twelve signed and fitted physical budgets identify the free-shoulder and Cauchy-chart defects.
 
 - [R1835](results/R1835-four-full-spherical-shape-and-metric-tests-from-the-actual-inner-center-capsules.md) tests all three true metric rows and both global support and curvature conditions on four complete low saddle motions seeded by the full radial capsules. All four finite projections failed.
+
+- [R1839](results/R1839-harmonic-area-coordinates-and-full-metric-tests-on-the-actual-mirror-shoulder.md) reduces the full mirror shoulder to its capacity and canonical area density, including both hard material rim clocks and two-jets. All four finite coupled shapes failed the independent full tensor and rolling tests.
