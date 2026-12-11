@@ -422,6 +422,23 @@ if frontier:
     git("commit", "-m", "Update the current exact criterion and open arithmetic test")
     publish_with_rebase("current-criterion", handoff)
 
+
+# Run the independent finite-field check only inside this Actions job.
+if request.get("check_lang_identity") is True:
+    head, when = pull()
+    check_path = TOPIC / "scripts/check_lang_identity.py"
+    tracked = git("cat-file", "-t", "HEAD:" + str(check_path.relative_to(ROOT))).stdout.strip()
+    if tracked != "blob" or check_path.is_symlink():
+        raise ValueError("expected the tracked Lang identity check")
+    checked = subprocess.run(["python3", str(check_path)], cwd=ROOT, text=True,
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             timeout=600)
+    print("LANG_VERIFICATION_BEGIN", flush=True)
+    print(checked.stdout, flush=True)
+    print("LANG_VERIFICATION_END", flush=True)
+    checked.check_returncode()
+    save_latest_revision("lang-identity-check", head, when)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
