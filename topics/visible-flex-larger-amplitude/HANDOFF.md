@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2047a5f17c6a46a716353c4d69c1be9694b72d7b
+Latest README comparison: 7952682a47fafe0a2ce1e9a1b78969aa725aed05
 
 ### 已付厚度的区域和实际剩余条件
 
@@ -40,3 +40,5 @@ Latest README comparison: 2047a5f17c6a46a716353c4d69c1be9694b72d7b
 [R1917](results/R1917-horizontal-contraction-retains-all-prescribed-rolling-balls-on-the-closed-sphere.md) A horizontal compression estimate and a transverse orbit flow close the R1905 sphere with every prescribed tangent ball of radius .999 clear of the full surface, preserving the R1909 area, diameter and displacement conclusions. Free-point normals and the two remaining metric equations are open.
 
 [R1951](results/R1951-raised-folded-euclidean-disks-and-an-exact-closed-latitude-clock.md) raises two intrinsically Euclidean disks of radius two above the stationary belt, derives both remaining equations in closed-curve arclength, and records both complete physical readbacks.
+
+[R1955](results/R1955-a-unit-ball-in-the-star-kernel-of-a-shell-through-the-raised-folded-disks.md) checks every scaled interior unit center against every hard exterior sphere and obtains a closed shell with support arbitrarily close to one and the original diameter margin.
