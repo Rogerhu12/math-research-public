@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：24b55cedb3d75385e0de67ca528d23885af34120
+最近读过的提交：94b838101330938ae508d705af4b36cf62ddc804
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -18,10 +18,6 @@
 
 ## 新增数学结论
 
-### R1997：Exterior integrality and genuine split-prime divisibility of the same marked Petersson projection in varying weight
-
-同一变权经典 CM 投影在明确的惰性 Hasse 窗及分裂普通分支处整。固定旧射线上的分裂外素数给原投影分子真实整除；在一串研究素数上，累积分子因子超过其任意固定幂。[完整证明](results/R1997-simultaneous-exterior-integrality-and-split-prime-divisibility-of-the-same-marked-cm-projection.md)。
-
 ### R1998：A fixed weight-two Euler calculation at split exterior primes for the entire marked projection
 
 分裂外素数的两次真实 Euler 返回，把第一层投影化为固定权二 Petersson 周期及单位 Frobenius 根的显式函数。每个旧射线及单一分量的模素第一位由迹变量的至多一次分子给出。[完整证明](results/R1998-two-fixed-weight-two-euler-returns-at-every-regular-split-exterior-prime-of-the-marked-projection.md)。
@@ -29,3 +25,7 @@
 ### R1999：Arbitrarily many original inert first digits in one classical marked Petersson projection
 
 当 r=d(p+1) 且 d 落在 Hasse 窗内，同一经典 Petersson 投影除 p 的约化精确读出原研究素数的第一位。Maynard 筛给任意多同时可读的惰性研究素数，原坏假设在每处多给一个分子因子。[完整证明](results/R1999-arbitrarily-many-original-inert-first-digits-in-one-classical-marked-petersson-projection.md)。
+
+### R2000：One unpowered conic product at composite conductor and the simultaneous residue of the full angular derivatives
+
+任意合数 s 由大惯性素数组成。原始范数 s² 的标记圆锥乘积本身模 s 为 1，在每个 p|s 处精确给出首项与其他素数 ℓ+1 的损失。至多把范数增至 s⁴ 即得一个有理数在每个 p 同时读足 v_p(s) 位，且这些剩余类相容。[完整证明](results/R2000-one-unpowered-conic-product-at-composite-conductor-and-the-simultaneous-residue-of-the-full-angular-derivatives.md)。
