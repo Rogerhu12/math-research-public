@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cd5e58990884f461516c7d1e39d886b93f6e36ef
+最近读过的提交：dcf76a31bf9686447b97ae1f08de101eb53e5a75
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1821：One trace-normalized third inverse in the full integral tower of every sifted conductor
-
-每条筛过的除点塔有唯一逐层迹零的三次逆差分，满足精确分布。塔外分母恒定，原主部均无限时连同原点的整插值在各层同时成立。[完整证明](results/R1821-one-trace-normalized-third-inverse-in-the-full-integral-tower-of-every-sifted-conductor.md)。
-
 ### R1822：A self-dual integral Fourier law and equal denominators at both primes in the entire CM tower
 
 任意阶归一逆差分在全核上的有限 Fourier 变换交换共轭方向，连通与平展两处的最小系数赋值逐层完全相同。[完整证明](results/R1822-a-self-dual-integral-fourier-law-and-equal-denominators-at-both-primes-in-the-entire-cm-tower.md)。
@@ -39,3 +35,7 @@
 ### R1824：The entire finite flat division algebra and the exact two-variable order without a character projection
 
 普通素数幂的完整有限平坦除点代数无须预选角色，增广理想幂的余类阶恰由原二变量级数的有限窗口给出，含所有非本原层。[完整证明](results/R1824-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)。
+
+### R1825：An equivalence on the entire first division scheme and sifting every other study factor
+
+在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。[完整证明](results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)。

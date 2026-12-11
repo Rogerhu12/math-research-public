@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1825（An equivalence on the entire first division scheme and sifting every other study factor）**。在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。[完整证明](results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)。
+
 - **R1824（The entire finite flat division algebra and the exact two-variable order without a character projection）**。普通素数幂的完整有限平坦除点代数无须预选角色，增广理想幂的余类阶恰由原二变量级数的有限窗口给出，含所有非本原层。[完整证明](results/R1824-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)。
 
 - **R1823（Exact layer growth and the first denominator of every normalized inverse from one étale series）**。每个归一逆差分的首个分母层及此后增长由同一平展级数给出。三次只用原二、三次系数，更高阶有截断对数修正。[完整证明](results/R1823-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md)。
