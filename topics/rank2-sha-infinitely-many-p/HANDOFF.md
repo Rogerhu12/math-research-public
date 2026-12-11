@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e3c120884a1497cb14c9194ff9ab7c14563ad023
+最近读过的提交：6550afeacc84d2e054c697f51abac5eb77d75c2e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -22,10 +22,6 @@
 
 ## 新增数学结论
 
-### R2104：Minimal analytic rank beyond bounded index by an exact squarefree angular inverse
-
-在两种研究素数及任意导子 P=p^k 上，补偿 CM 角色只要局部核不超过 P^{1/3−ε}，整条指定轨道上每项均有符号预定的最小解析秩。一个截断于平方自由支撑的有限多项式严格消去短方向，负号一导只多留素数幂项，故无需小素相位的任何假设。[完整证明](results/R2104-minimal-analytic-rank-beyond-bounded-index-by-an-exact-squarefree-angular-inverse.md)。
-
 ### R2105：The adjoint unit of the two rank-two curves and the weight-zero extension which it determines
 
 原 E225 与 E−200 的 Rankin–Eisenstein 类在 Hom(A,B)(1) 的投影同其真实刚化比值所生成的固定单位严格相差一个非零有理数。每个好分裂 p 上，两处真实对数给权补偿后的唯一全局 η 角色，并给出严格 Selmer 类跨曲线紧支撑提升的精确 PT 判据。 两处对数之比超越，故补偿行的核中没有非零代数斜率。[完整证明](results/R2105-the-adjoint-unit-of-the-two-rank-two-curves-and-the-weight-zero-extension-which-it-determines.md)。
@@ -37,3 +33,7 @@
 ### R2108：Two fixed inert primes detect the off-diagonal Frobenius of the two rank-two curves at every ordinary study prime
 
 两条原秩二 CM 线的同一权零扩张在任意有限列预先选定的惯性辅助素上的 Frobenius 值，其代数线性关系空间至多一维。因此任意两处至少一处 Frobenius 非半单，对每个好普通研究素数同时成立。证明使用原全局单位、算术互反及强六指数定理。[完整证明](results/R2108-two-fixed-inert-primes-detect-the-off-diagonal-frobenius-of-the-two-rank-two-curves-at-every-ordinary-study-prime.md)。
+
+### R2109：The exact lost line and the stable kernel of transfer to the inverse sextic twist
+
+同一严格格到固定逆六次扭全塔的真 Sha 映射，其核由负号插值点的坐标理想求出。充分深层有一条固定直和线损失 k_m−s，余下各方向只损失固定的有限长度。两型极限核均恰含一条可除线，固定补空间每个本原向量在本层有 p^{m−O(1)} 阶。[完整证明](results/R2109-the-exact-lost-line-and-the-stable-kernel-of-transfer-to-the-inverse-sextic-twist.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2109（The exact lost line and the stable kernel of transfer to the inverse sextic twist）**。同一严格格到固定逆六次扭全塔的真 Sha 映射，其核由负号插值点的坐标理想求出。充分深层有一条固定直和线损失 k_m−s，余下各方向只损失固定的有限长度。两型极限核均恰含一条可除线，固定补空间每个本原向量在本层有 p^{m−O(1)} 阶。[完整证明](results/R2109-the-exact-lost-line-and-the-stable-kernel-of-transfer-to-the-inverse-sextic-twist.md)。
+
 - **R2108（Two fixed inert primes detect the off-diagonal Frobenius of the two rank-two curves at every ordinary study prime）**。两条原秩二 CM 线的同一权零扩张在任意有限列预先选定的惯性辅助素上的 Frobenius 值，其代数线性关系空间至多一维。因此任意两处至少一处 Frobenius 非半单，对每个好普通研究素数同时成立。证明使用原全局单位、算术互反及强六指数定理。[完整证明](results/R2108-two-fixed-inert-primes-detect-the-off-diagonal-frobenius-of-the-two-rank-two-curves-at-every-ordinary-study-prime.md)。
 
 - **R2106（The same global classes on one fixed elliptic curve in all angular division fields）**。同一固定曲线 E_{1/225} 和其全部角射线域上，原严格 Selmer 整格的同一批类组成相容的真 Sha 子群。全部方向合计损失精确受真实 Mordell–Weil 格上 det(γ−a) 控制，普通为 m、惯性为 ⌊m/2⌋。原主部若无穷，两类研究素数均给线性增长下界，并有未经系数扩张的固定原子空间每层生存。[完整证明](results/R2106-the-same-global-classes-on-one-fixed-elliptic-curve-in-all-angular-division-fields.md)。
