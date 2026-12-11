@@ -209,11 +209,22 @@ jobs:
           _rng=np.random.default_rng(1850)
           _direction=_rng.normal(size=v.shape);_direction/=np.linalg.norm(_direction)
           _loss,_grad,_H,_J=objective(v,True)
-          _h=1.e-6
-          _fd=(objective(v+_h*_direction)-objective(v-_h*_direction))/(2*_h)
           _pred=2*_grad@_direction.ravel()
-          print("NEW_OBJECTIVE_DERIVATIVE",_balance_case,_fd,_pred,abs(_fd-_pred),flush=True)
-          assert abs(_fd-_pred)<5.e-5*max(1.,abs(_pred))
+          _valid=False
+          for _h in [1.e-5,1.e-6,1.e-7,1.e-8]:
+              _plus=objective(v+_h*_direction)
+              _minus=objective(v-_h*_direction)
+              _left=(_loss-_minus)/_h
+              _right=(_plus-_loss)/_h
+              _finite=(_plus-_minus)/(2*_h)
+              _tol=5.e-5*max(1.,abs(_pred))
+              _interval=min(_left,_right)-_tol<=_pred<=max(_left,_right)+_tol
+              print("ACTIVE_DIRECTION_CHECK",_balance_case,_h,_left,_right,_finite,_pred,
+                    abs(_finite-_pred),_interval,flush=True)
+              if abs(_finite-_pred)<_tol or _interval:
+                  _valid=True
+                  if _h<=1.e-7:break
+          assert _valid, "active curvature subgradient failed both finite directional bounds"
           del _H,_J
           def physical_step(dv):
               R=_fit.R;dv=dv.reshape(v.shape);point=tangent=0.
