@@ -1,0 +1,198 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-326]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-326
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-raised-folded-disk-and-latitude-clock.yml","","6d8133db80358e8238461caca89592ce8bfcf5a6","Test the raised disk on physical latitudes with a positive material speed"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          h=pull()
+          for line in git("ls-tree","-r","HEAD",topic+"results/").splitlines():
+              item=line.split("\t")[-1]
+              if re.search(r'/R(1387|1776|1844)-',item):
+                  for ln in read(item).splitlines():print("OLD_"+P(item).name[:5],ln)
+          print("NAV",len(read(topic+"results.md").encode()),len(read(topic+"log.md").encode()))
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":1962,"message":"Resolve the full time polynomial of the metric on a single closed material film","entry":"[R1962](results/R1962-double-degree-gram-coupling-of-a-single-closed-film.md) Exact temporal reconstruction and error extension for each Gram entry. All 36, 40, 36 joint updates on genuine position films return. Radial errors still exceed .00046. The third returned film initializes a free interior clock.","log":"Coupled the Gram at its full time degree in the free closed-sphere workflow. All three computations returned with explicit large discrepancies.","files":[{"path":"results/R1962-double-degree-gram-coupling-of-a-single-closed-film.md","body":"# R1962. Coupling the Gram at twice the time degree of the entire closed position field\n\n**Exact finite-time reduction for the polynomial residual and numerical failure of three films.** Use [R1950](R1950-one-free-initial-metric-and-the-time-interpolation-defect.md) with $n+1$ positions at the extrema $t_j=(1-\\cos(j\\pi/n))/2$. At every spatial point and in either chart, a normalized first-form discrepancy against a positive time-independent metric is a polynomial in $t$ of degree at most $2n$ when the denominators depend only on that metric. Thus it vanishes identically if and only if it vanishes at the $2n+1$ extrema for degree $2n$. The exact zero case for a real polynomial film forces its derivatives in space to be independent of time by taking the highest even degree in the squared length of each derivative. The purpose at finite order is quantitative approximation over the entire time interval. A nontrivial exact limit would require increasing time degree or a different time representation.\n\nA useful error extension also follows directly. Set $d=2n$, and for $t=(1-\\cos\\theta)/2$ write one normalized discrepancy as $\\sum_{j=0}^{d}a_j\\cos(j\\theta)$. Compute the coefficients by the degree-$d$ cosine interpolant, which is exact in exact arithmetic by the polynomial identity. On any mesh of $M+1$ equally spaced angles including both ends,\n$$\n \\sup_{0\\le t\\le1}|e(t)|\n \\le\\max_{0\\le k\\le M}|e((1-\\cos(k\\pi/M))/2)|\n       +\\frac{\\pi^2}{8M^2}\\sum_{j=1}^d j^2|a_j|.\n$$\nIndeed a maximizing angle can be taken stationary for the signed polynomial, including at the endpoints by the cosine representation. Taylor's inequality to the nearest node gives the displayed bound. This estimate is local in the spatial point. A finite spatial grid is still insufficient to obtain a continuum result in both variables.\n\n## Joint differentiation\n\nLet $C$ be the matrix of position coefficients, one row per time node, and $w$ the weights of interpolation at a residual time. The correction there has coefficients $w^TC$. For a local derivative block $A$ and an initial derivative block $B$ (including its sign) the contribution to the normal matrix in blocks $i,j$ is\n$$\n w_iw_j A^TA+w_i\\delta_{j0} A^TB+\n \\delta_{i0}w_j B^TA+\\delta_{i0}\\delta_{j0} B^TB .\n$$\nApply this per residual group. The initial block is present for the Gram differences. Each other residual requires only the local term. Assemble the small products before summing them into the time blocks. This pays the actual cross terms even outside the position nodes. Every penalty and unit is as in R1950. In particular the half-chord target is still linear in time.\n\n## Complete computations\n\nRun 48770354305, WORD=0, PART=waist, SECTION 0–2. Use `python scripts/r1962/source.py > coupled.py` in the topic with [the edit](../scripts/r1962/source.py) to the R1950 source and the same dependencies. All sections start at its returned section 2 after 72 accepted updates. Interpolate its full position polynomial at the new nodes. For section 2 here, first recover the unconditioned shoulder and disk coefficients by harmonic, pad the two coefficient vectors separately, and solve for the new null-space coordinates. The maximum coefficient reconstruction discrepancy had to be below $5\\cdot10^{-10}$. No previously paid iterations are repeated.\n\n| Section | $D,M_{\\rm angular},k$ | Shoulder, disk, half-circle | $n$ | Unknowns | Accepted steps |\n|---|---|---|---|---|---|\n| 0 | 14,11,5 | 31,17,39 | 6 | 3801 | 36 |\n| 1 | 14,11,5 | 31,17,39 | 9 | 5430 | 40 |\n| 2 | 17,14,6 | 37,19,45 | 6 | 5999 | 36 |\n\nAll three completed the prescribed budgets. The final scaled directional errors at difference step $10^{-8}$ were below $5\\cdot10^{-9}$ for both gradient and quadratic form. Independent validation uses 103 shoulder radii, 56 disk radii and 236 angles on the full circle at $4n+1$ equally spaced times. The entries below are **individual measured errors** in units of the new initial metric. They already witness failure. They need no inference about which point attains the continuous maximum.\n\n| Section | Sampled initial $2\\max\\Vert P\\Vert$ | Time | Radial error there | Last time maximum across Gram entries | Last time curvature sample maximum |\n|---|---|---|---|---|---|\n| 0 | 3.30703 | 11/24 | .00075483 | .00061427 | 2.92056 |\n| 1 | 3.30810 | 4/9 | .00075280 | .00063481 | 2.91546 |\n| 2 | 3.30680 | 15/24 | .00046554 | .00047339 | 3.00183 |\n\nThe last time half-chords are $.66649753,.66650434,.66649739$, respectively. In section 2 the initial value is $1.33349301$. Fitting the entire degree of the time residual removes the old interpolation discrepancy as a separate missing equation. Increasing only the time degree on the lower spatial space still leaves radial errors of order $.00075$. The third section changes the initial metric too. The comparison is not a fixed-metric refinement and does not prove a lower bound for other spaces. The table is sampled and does not use the extension inequality for a certificate.\n\nUncommitted archives by section with SHA256\n\n- 16517345589  8cd080bd988c116826ffd1f061d43f468723e27c1c8559bff70b33718a4fc146\n- 16517516408  ab92348ec9b6ff8a5283caaa07f8acdc0c5cc1b052b2e8e602e857fe4ea5e23d\n- 16516982302  4e70904f057d9b12af4001efb6e7353a60c2277fa7197984f1b381d7bc2cae5e\n"},{"path":"scripts/r1962/source.py","body":"\"\"\"Write the complete continuation to stdout. Run from the checked-out tree.\"\"\"\nfrom pathlib import Path\nimport sys, runpy, io, contextlib\nbase=Path(__file__).resolve().parent.parent/\"r1950/source.py\"\nif base.name==\"material.py\":\n    src=base.read_text()\nelse:\n    out=io.StringIO()\n    with contextlib.redirect_stdout(out):runpy.run_path(str(base))\n    src=out.getvalue()\na=src.split(\"\\n\")\nedit=[\n    [0,486],\n    \"        from scipy.interpolate import BarycentricInterpolator\\n        count=len(self.ts); tfit=.5*(1-np.cos(np.linspace(0,np.pi,2*count-1)))\\n        weights=BarycentricInterpolator(self.ts,np.eye(count),axis=0)(tfit)\\n        mat=z.reshape(count,N)\\n        for a,(t,ww) in enumerate(zip(tfit,weights)):\\n            local=ww@mat\\n            A=self.aa+t*self.ab\\n            for h,B in enumerate(self.col):\\n                A[:,:,h]+=(self.I[h%2]@local[B]).T\",\n    [491,510],\n    \"            gr=.64*(m-target)*dc;Acur=np.outer(dc,dc)\\n            cross=np.zeros((N,N))\",\n    [511,521],\n    \"                    Acur+=G.T@G\\n                    gr+=G.T@(F[ids,3:].ravel()[keep]*cf)\",\n    [523,527],\n    \"                    gr+=GA.T@rhs;grad[:N]+=GB.T@rhs\\n                    Acur+=GA.T@GA;J[:N,:N]+=GB.T@GB\\n                    cross+=GA.T@GB\\n            for i,c0 in enumerate(ww):\\n                if abs(c0)<1e-15:continue\\n                b=slice(i*N,(i+1)*N);grad[b]+=c0*gr\\n                for j0 in range(i+1):\\n                    k=c0*ww[j0]\\n                    if abs(k)>1e-16:J[b,j0*N:(j0+1)*N]+=k*Acur\\n                if a:\\n                    J[b,:N]+=c0*cross\\n                    if not i:J[:N,:N]+=c0*cross.T\\n        if normal:\\n            for i in range(1,count):\\n                J[:i*N,i*N:(i+1)*N]=J[i*N:(i+1)*N,:i*N].T\",\n    [531,534],\n    \"    from scipy.interpolate import BarycentricInterpolator\\n    a,s,paid=[16516035349,\\\"5ef1c60f44d3e478e7f952c6c9ef47d75b07a1a78c9867fa15a2a9ead177bec0\\\",72]\\n    archive=get_file(a,s)\\n    with np.load(io.BytesIO(archive.read('coupled-state.npz')),allow_pickle=False) as data:\\n        assert data['paid']==paid and len(data['ts'])==5\\n        ins=data['ts'];w=data['controls'].reshape(len(ins),-1);d0,m0,k0,*_=data['config']\\n    if (d0,m0,k0)==(D,len(L)-1,K):\\n        return BarycentricInterpolator(ins,w,axis=0)(ts).ravel()\\n    # Transfer each of the actual maps by exact polynomial inclusion.\\n    old=position_space(d0,m0,k0)\\n    out=np.zeros((len(ins),divisions(L)[-1].stop))\\n    for f,(a,b) in enumerate(zip(divisions(old),divisions(L))):\\n        ia=a.start;ib=b.start\\n        for m in range(f%2,len(old)):\\n            R=old[m];S=L[m]\\n            c=R@w[:,ia:ia+R.shape[1]].T\\n            h=np.zeros((D+1+K,len(ins)))\\n            h[:d0+1]=c[:d0+1];h[D+1:D+1+k0]=c[d0+1:]\\n            z=np.linalg.lstsq(S,h,rcond=1.e-12)[0]\\n            assert np.max(abs(S@z-h))<5.e-10\\n            out[:,ib:ib+S.shape[1]]=z.T\\n            ia+=R.shape[1];ib+=S.shape[1]\\n    return BarycentricInterpolator(ins,out,axis=0)(ts).ravel()\",\n    [556,583],\n    \"        (14,11,5,31,17,39,7,36),(14,11,5,31,17,39,10,40),\\n        (17,14,6,37,19,45,7,36)][part]\\n    epsGram=.00085\\n    ts=.5*(1-np.cos(np.linspace(0,np.pi,nt)))\",\n    [587,632]\n]\nsys.stdout.write(\"\\n\".join(x if isinstance(x,str) else \"\\n\".join(a[x[0]:x[1]]) for x in edit))\n"}]},{"num":1970,"message":"Extend the actual thick graph disks across their physical rims","entry":"[R1970](results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md) Continue the very same R1878 disks isometrically by a uniform positive width past 3.2, retaining the R1958 tube and a free ball of analytic height traces. An angular shift supported away from the pole supplies analytic conormals. No effective width is claimed.","log":"Proved a uniform outward isometric continuation of the existing thick disks, with an open analytic height trace and true regularity at the old rim.","files":[{"path":"results/R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md","body":"# R1970. Extending the actual thick disks across their rims with a free analytic trace\n\n**Proved.** There are $\\eta>0,\\rho>0$ and $\\delta>0$ with the following property for the balanced R1808 metric. Prescribe the R1878 negative height trace at $b=16/5$ or add to it any real periodic function holomorphic in $|\\operatorname{Im}q|<\\rho$, of supremum norm less than $\\delta$ there. The **same** developed graph disk with that trace continues isometrically onto\n$$\n                   b-\\eta\\le x\\le b\n$$\nwith full spatial matching, uniformly in time. The enlarged north disk, and its centrally inverted copy, have shape norm below $3.014$ and individual closed-set reach greater than $1/3.014$. This construction does not move the prescribed boundary problem from $b$ to a new boundary. It continues the solved disk with its actual conormal. In particular one can use the new meridian in the R1882 closed angular-metric construction for the unperturbed path, with the three-piece bound of [R1958](R1958-the-complete-thick-caps-and-the-waist-in-one-closed-motion.md).\n\nHere the absolute vertical gauge before R1882 correction is used, and time continuity in the analytic trace norm is understood for a path of perturbations. The statement gives no numerical lower bound for $\\eta$. Extending only a finite number of Fourier modes without controlling their analytic norm would not prove it.\n\n## Angular analyticity despite the finite regularity of the pole\n\nUse the downward height $y$, the true metric $g$ and the curvature $K$ of R1878. In a fixed ordinary collar of $b$, $g$ and $K$ are jointly analytic. Indeed all profile coefficients solve analytic ordinary differential equations there, and the remaining angular dependence before taking inverse matrices is trigonometric polynomial. The metric determinant is strictly positive. At the pole the finite Hölder regularity of R1878 suffices.\n\nFor completeness take a smooth real cutoff $\\chi(x)$ which is one in a neighborhood of $b$ and zero outside a slightly larger regular collar. For a real parameter $a$ use the diffeomorphism\n$$\n             \\Phi_a(x,q)=(x,q+a\\chi(x)).\n$$\nThe transformed coefficients $g_a=\\Phi_a^*g$, $K_a=K\\circ\\Phi_a$ depend real analytically on $a$ in the required Hölder norms. On the varying collar this follows by a uniform complex neighborhood in the angular variable and the explicit triangular Jacobian of $\\Phi_a$. Differentiating a fixed number of times in space only introduces fixed derivatives of $\\chi$ and powers of $a$. Near the pole the coefficients do not vary at all. We do not assume that translations act analytically on arbitrary Hölder functions.\n\nUse the Dirichlet operator consisting of\n$$\n       \\det_{g_a}\\nabla^2_{g_a}u-K_a(1-|du|_{g_a}^2)\n       \\quad\\text{and}\\quad u|_{x=b}-\\varphi(q+a).\n$$\nFor $0<\\beta$ sufficiently small it maps $C^{3,\\beta}$ to $C^{1,\\beta}$ times the $C^{3,\\beta}$ boundary space. The shifted trace is analytic jointly in $a$ and the perturbation in the bounded holomorphic strip space, by Cauchy estimates on a narrower strip. The R1878 traces themselves depend analytically on time on a neighborhood of each real time, including the endpoints. The operator is analytic near the real solutions. Its derivative in $u$ at $a=0$ is the invertible Dirichlet operator of R1886. In particular strict ellipticity, the absence of a zero-order term and the Dirichlet estimate apply also in the interior pole chart.\n\nThe analytic implicit function theorem gives a solution analytic in $a$ into $C^{3,\\beta}$. One can equivalently complexify the spaces near each base solution, compose the equation with the inverse of its derivative there, and iterate the resulting contraction on a small ball. Continuity of the derivative gives a common contraction factor below one on that ball and on a sufficiently small parameter neighborhood. Uniform convergence of these holomorphic iterates gives the analytic dependence. Finitely many such neighborhoods along the compact time interval give uniform parameter radii and bounds for sufficiently small trace perturbations. For real $a$ the solution is $y\\circ\\Phi_a$ by uniqueness and covariance. Evaluation of its traces at any fixed real angle now continues both $y(b,q)$ and $y_x(b,q)$ to a common strip in $q$ with uniform bounds. On overlaps they agree by the identity theorem. This proves the requisite analyticity of the **unknown** normal data without an analytic regularity assumption on the entire disk.\n\n## A noncharacteristic continuation and a single development\n\nWrite $H_{ij}=y_{ij}-\\Gamma^k_{ij}y_k$ in the collar. At the boundary $H_{qq}$ is uniformly positive for the original compact path, and remains so on a smaller perturbation neighborhood by R1886. The actual Darboux equation there is\n$$\n y_{xx}=\\Gamma^k_{xx}y_k+\n \\frac{H_{xq}^2+K\\det(g_{ij})(1-g^{ij}y_i y_j)}{H_{qq}}.           \\tag{1}\n$$\nThere is no $y_{xx}$ on the right. Its coefficients and the Cauchy data are analytic. The Cauchy–Kowalevski theorem applies directly with initial variable $x$ and tangential variable $q$. For the uniformity assertion one may first write a first-order system for $(y,y_q,y_x)$ with respective right sides $(y_x,\\partial_q y_x,\\text{right side of (1)})$. The identity of the middle component with $\\partial_q y$ is propagated. After subtracting the data, all right sides have a common analytic polydisk and bound by the strip bounds on those data and their angular derivatives on a smaller strip, and the uniform separation of the denominator from zero. The power-series majorant in the analytic Cauchy theorem therefore has a common positive convergence radius, also for bounded subsets of this small trace ball. The series and any fixed number of its derivatives converge uniformly on smaller disks and depend continuously on the parameters. For the analytic Cauchy theorem see S. Kowalevsky, [Zur Theorie der partiellen Differentialgleichungen](https://doi.org/10.1515/9783112342428-001), J. reine angew. Math. 80 (1875), 1–32.\n\nUse only the solution on the new exterior side. Uniqueness of the analytic series patches the intervals around the circle and gives exact periodicity. Its Cauchy data and their angular derivatives agree with the original traces. Equation (1) gives the missing second derivative on the old side as well as on the new one. All higher matching derivatives follow recursively from (1) and smooth boundary regularity on this collar. No uniqueness theorem for nonanalytic solutions of an elliptic Cauchy problem is needed. At the two end times with zero perturbation the supplied endpoint heights themselves are analytic in the collar and satisfy the Cauchy data, hence are recovered there.\n\nTake the new strip narrow enough that strict positivity of the Hessian and the slope margin persist. On the simply connected enlarged disk develop the flat metric $g-dy^2$ using the original pole normalization of R1878. Its restriction is exactly the original development, with no new rigid motion or angular period. The projected boundary still has positive turning curvature and winding one. Its intrinsic geodesic curvature towards the disk stays positive. The degree argument of R1878 gives the global graph, and strict concavity of its upward height follows from the definite Hessian. The uniform strict shape gap in R1958 persists by continuity on the old disk and the uniform collar estimates, and R1890 applies to the enlarged disk. These arguments use a smaller $\\delta$ and $\\eta$ if necessary.\n\nThe strict vertical gaps used for (1) of R1958 also persist, including the stated allowance of $.25$ inward translation of each disk and a possibly smaller waist width. For the baseline path, reflection and the sign of the meridian lift at $q=0$ persist. The projection of the new rim is star-shaped about the projected pole and the fixed-azimuth radial derivative is negative there. Apply R1882 with this rim, so the seam and its angular projection are now strictly farther towards the waist. This keeps the true marked endpoints, global angular metric, positive common reach and the R1958 protected inequalities in one movie.\n\nThe result supplies exact initial data on a positive strip for a continuation towards the waist. Uniform continuation across the entire remaining cylinder, matching at the waist, and the quantitative tube there are separate requirements.\n"}]},{"num":1974,"message":"Remove three dependent moments from the physical waist shape return","entry":"[R1974](results/R1974-three-missing-moments-of-the-waist-shape-return.md) On a developed northern hemisphere the two half-turn shape residuals suffice for central closure in the initial component. Exact nonlinear period identities remove three scalar directions, one with the physical mirror, with a local conditioning estimate.","log":"Derived the exact moment identities and the projected shape test at the actual waist for continuation from a single developed north cap.","files":[{"path":"results/R1974-three-missing-moments-of-the-waist-shape-return.md","body":"# R1974. The two waist shape residuals and their three missing scalar moments\n\n**Proved.** Consider one actual northern hemisphere with the balanced R1808 metric continued to the waist, including a single-valued developed disk and the entire intervening annulus. It need only be an immersion. There is a two-function test at the waist which suffices for central closure in the component of the physical initial surface. It involves neither a free endpoint frame nor a separate period correction. Its residual has three exact nonlinear scalar identities. Near any centrally closed waist with strictly positive ordinary support, one can remove three scalar directions from this test without changing its zero set. In the fixed mirror subspace the number of directions removed by these identities is one.\n\n## Half-period data\n\nWrite $P$ for the actual trace and $s$ for its material arclength, with full length $2h$. The shift $J:s\\mapsto s+h$ is exactly $q\\mapsto q+\\pi$ since the material reflection $(x,q)\\mapsto(-x,q+\\pi)$ preserves $g$. Set $T=P_s$, $D$ the unit conormal into the north, $n=T\\times D$ and $S=dn$. Write $k=S(T,T)$, $m=S(T,D)$ and $\\kappa=\\nabla_T T\\cdot D$. The metric gives $\\kappa\\circ J=-\\kappa$. Use the frame equations\n$$\n T_s=\\kappa D-kn,\\qquad D_s=-\\kappa T-mn,\\qquad n_s=kT+mD .\n$$\nThe residual $r$ consists of\n$$\n             r_1=k\\circ J-k,\\qquad r_2=-m\\circ J-m .             \\tag{1}\n$$\nThe first is odd and the second even under $J$. Assume $k$ is nowhere zero on the waist. With $A=[T,D,n]$, put\n$$\n \\widetilde A=[-T\\circ J,D\\circ J,-n\\circ J],\\qquad\n R=\\widetilde A A^T .\n$$\nBoth are positively oriented frames in the definition of $R$. The angular velocity of $A$ in its own frame is $(-m,k,\\kappa)$. That of $\\widetilde A$ in its attached frame is $(m\\circ J,k\\circ J,\\kappa)$. Consequently, writing $[u]_\\times v=u\\times v$,\n$$\n                 R_s=R[r_1D-r_2T]_\\times .                       \\tag{2}\n$$\n\nIf $r=0$ then $R$ is constant. Since $R\\circ J=R^{-1}$, this is a rotation whose square is the identity. Along any continuous family satisfying (1) with zero right sides starting from the actual centered first hemisphere, that constant rotation is the identity throughout. Indeed the trace of an involutive rotation belongs to $\\{3,-1\\}$ and begins at 3. The same conclusion holds for an individual zero close enough to the identity frame relation. Thus $T\\circ J=-T$, $D\\circ J=D$, $n\\circ J=-n$. The point $(P+P\\circ J)/2$ is constant, so translating it to zero makes the positions antipodal.\n\nThe conormal and tangent conditions give the required coordinate derivatives by the metric identity for the reflection. The angular and mixed normal shape entries agree under reflection and ambient inversion by (1). The remaining entry is $(K+m^2)/k$ by Gauss, and every tangential entry of the coordinate second jet is fixed by the Levi-Civita connection. The reflected immersion therefore joins in $C^2$ and depends continuously in spatial $C^2$ on a strongly continuous input. Conversely central closure with this waist identification implies $r=0$. This argument applies at each phase to a solution continued from the actual disk, irrespective of the angular gauge used for development. The condition on the component is essential when using only the shape test.\n\n## An exact identity before imposing closure\n\nLet $P$ in the following formulas have any fixed choice of origin. For every periodic immersed waist as above, including a waist with nonzero (1), integration by parts gives\n$$\n 0=\\int_0^{2h} R T\\,ds=-\\int_0^{2h}R_s P\\,ds\n   =-\\int_0^{2h} B(s)r(s)\\,ds,\\qquad\n B=R[\\,D\\times P,\\ -T\\times P\\,].                             \\tag{3}\n$$\nThe first integral is zero because $RT=-T\\circ J$, and all factors are periodic. No derivative of the second form is used. Put $\\mathcal H=\\{(f_1,f_2)\\in L^2(ds)^2:f_1\\circ J=-f_1,\\ f_2\\circ J=f_2\\}$ and let $\\Pi$ be the orthogonal parity projection onto it. Define $V:\\mathbb R^3\\to\\mathcal H$ by $Vc=\\Pi(B^Tc)$. Then (3) says $V^*r=0$. The operator $V$ is calculated from the current physical trace, so these are nonlinear identities.\n\nAt a centered solution in the identity component the two columns have exactly the indicated parities and $R=I$. Write $V_*$ for this map. If $P\\cdot n\\ge b_0>0$, then with $\\widehat P=P/|P|$,\n$$\n \\|V_*c\\|^2=\\int|\\operatorname{proj}_{n^\\perp}(P\\times c)|^2\\,ds\n \\ \\ge\\ b_0^2 c^T\\left(\\int (I-\\widehat P\\widehat P^T)\\,ds\\right)c.       \\tag{4}\n$$\nIndeed for a vector perpendicular to $P$, its tangent projection has length at least $|\\widehat P\\cdot n|$ times its length. The matrix on the right is positive definite since the closed regular trace cannot be contained in a line through the origin. In particular $V_*^*V_*$ is invertible. R1820 supplies such waists. Their normals are horizontal and their centered strictly convex projections contain the origin in the interior.\n\nFix this reference once, and let $Q$ project orthogonally off $\\operatorname{ran}V_*$. Then\n$$\n     Qr=0\\quad\\Longrightarrow\\quad r=0\n$$\nfor every nearby actual periodic immersion. In fact $V^*V_*$ stays invertible by continuity, and $r=V_*c+Qr$ gives\n$$\n     c=-(V^*V_*)^{-1}V^*Qr,\\qquad\n     \\|r\\|\\le (1+\\|V_*\\|\\|(V^*V_*)^{-1}\\|\\|V\\|)\\|Qr\\|.\n$$\nThis is an exact removal of three scalar equations and a local conditioning estimate. It is valid throughout one uniform neighborhood of a compact reference family with the stated support. The reference and $Q$ can then vary with the phase. One can take the origin at the arclength average of the current trace, which is the symmetry center at a centrally closed waist.\n\n## Mirror subspace and the remainder of the sphere\n\nFor the physical mirror let $L=\\operatorname{diag}(1,-1,1)$ and use $s=0$ at $q=0$. If $P(-s)=LP(s)$ and $D(-s)=LD(s)$, then $T(-s)=-LT(s)$, $n(-s)=Ln(s)$ and $R(-s)=LR(s)L$. The two residuals are respectively even and odd under this reflection. The two columns of $B$ transform by $-L$ and $L$ respectively. Hence their combination $Br$ transforms by $-L$. Only its second component can have a nonzero integral before using (3). In the mirror subspace the range to drop is therefore spanned by $V_*e_2$, which is nonzero by (4). The one-column version of the previous estimate proves the assertion there.\n\nIn applying this result to [R1970](R1970-uniform-analytic-continuation-of-the-actual-thick-disks.md), one can evolve the two coordinate components of the shape at each latitude by Codazzi where the angular entry is nonzero, using Gauss to obtain the third, as in R1820. The true disk provides the initial frame and position and all angular periods. On any continuation solving those equations the radial frame and position equations preserve periodicity by uniqueness, and the angular equations propagate by Gauss–Codazzi. If the continuation reaches the waist at every time with the two projected residuals zero in the above neighborhood, the resulting sphere has the exact full metric. For a path with prescribed physical end hemispheres its endpoints are the balanced pair up to rigid placement. R1958 handles the cap shape bound. The remaining one-point hypotheses of R1914 on the rest of the hemisphere suffice for the global tube. Existence of this continuation and vanishing of the retained functions have not been derived. In particular (3) is not an assertion about residuals computed from arbitrary independent approximate shape coefficients.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
