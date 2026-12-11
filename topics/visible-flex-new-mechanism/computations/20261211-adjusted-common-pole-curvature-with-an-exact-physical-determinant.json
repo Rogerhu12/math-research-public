@@ -73,7 +73,11 @@
     0.907552,
     0.119859,
     0.111357,
-    0.9855849999999999
+    0.9855849999999999,
+    0.95989,
+    0.252346,
+    0.875824,
+    0.985585
   ],
   "xs": [
     0.055,
@@ -86,7 +90,6 @@
     3.72,
     0.2353515625,
     0.4609375,
-    0.765625,
     1.052734375,
     1.181640625,
     3.654296875,
@@ -157,7 +160,13 @@
     1.6767578125,
     0.4580078125,
     1.8203125,
-    0.3291015625
+    0.3291015625,
+    0.0302734375,
+    0.748046875,
+    0.619140625,
+    1.0029296875,
+    0.8740234375,
+    3.4228515625
   ],
   "focus": 0.957,
   "radius": 1.49,
@@ -173,10 +182,10 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16495910041,
-      "zip": "5f2d4b827aa2054a19a81e106c341ba887205f151dfe87126f00ba6d85d71cc8",
-      "sha": "cc547fe38f6fbb90e3fd4f0044980918b042f3e3170c563fddf58ad32b4ecdee",
-      "input": "annulus/compatible-pole-1.npz"
+      "id": 16499442952,
+      "zip": "440ea14aad727794dccc5f839045858e2334432ab12856a1c80f981694dad73a",
+      "input": "annulus/compatible-pole-1.npz",
+      "sha": "f1804e25b6ff3da0c4e648fb49b5f71a99708a2c22074f0a4bdb487ad7e5c519"
     }
   ],
   "deps": [
@@ -195,31 +204,31 @@
   "anchors": [],
   "schedule": [
     {
-      "angles": 83,
+      "angles": 71,
       "off": [
-        0.081,
-        0.331,
-        0.613,
-        0.918
+        0.031,
+        0.237,
+        0.543,
+        0.853
       ],
-      "offset": 0.413,
-      "steps": 23,
-      "mu": 0.0002,
+      "offset": 0.183,
+      "steps": 17,
+      "mu": 0.003,
       "metric": 1,
       "excess": 0,
-      "price": 1,
-      "high": 36,
-      "goal": 0.014,
-      "sharp": 0.0008,
+      "price": 0.84,
+      "high": 37,
+      "goal": 0.023,
+      "sharp": 0.0011,
       "anchor": 0,
-      "bend": 140,
-      "focus": 0.978,
+      "bend": 300,
+      "focus": 0.976,
       "focus_soft": 0.0012,
       "outer": 24,
       "star": 0,
       "area": 0,
       "min_area": 0.76,
-      "span_price": 110,
+      "span_price": 410,
       "pole_weight": 0,
       "clocks": [
         0,
@@ -234,50 +243,41 @@
       ]
     },
     {
-      "angles": 97,
+      "angles": 87,
       "off": [
-        0.037,
-        0.221,
-        0.493,
-        0.753,
-        0.941
+        0.071,
+        0.331,
+        0.637,
+        0.891
       ],
-      "offset": 0.677,
-      "steps": 31,
-      "mu": 0.00005,
+      "offset": 0.439,
+      "steps": 23,
+      "mu": 0.0007,
       "metric": 1,
       "excess": 0,
-      "price": 1.3,
-      "high": 64,
-      "goal": 0.008,
-      "sharp": 0.0005,
+      "price": 0.74,
+      "high": 49,
+      "goal": 0.017,
+      "sharp": 0.0008,
       "anchor": 0,
-      "bend": 190,
-      "focus": 0.982,
+      "bend": 370,
+      "focus": 0.98,
       "focus_soft": 0.001,
       "outer": 28,
       "star": 0,
       "area": 0,
       "min_area": 0.76,
-      "span_price": 150,
+      "span_price": 495,
       "pole_weight": 0,
       "clocks": [
         0,
-        0.0625,
         0.125,
-        0.1875,
         0.25,
-        0.3125,
         0.375,
-        0.4375,
         0.5,
-        0.5625,
         0.625,
-        0.6875,
         0.75,
-        0.8125,
         0.875,
-        0.9375,
         1
       ]
     }
@@ -310,10 +310,10 @@
   ],
   "height": 16,
   "offset": 0.18,
-  "modes": 4,
+  "modes": 9,
   "pole_curvature": -0.2,
   "polar_fade": 48,
   "stability_area_price": 0,
-  "continuation": "Decode the returned prototype with its actual mixed coefficient factor one, then project the real Cartesian Hessian to the chosen determinant. Preserve every accepted interior field and common tensor coefficient. Apply the corrected factor two and direct Cartesian polar audit. The normalizing diameter is imposed only at time zero.",
-  "source_repair": "Fix the generated gate indentation before its first physical continuation step. The failed start evaluated no new iterate."
+  "continuation": "Embed the last actual four-frequency complete tensor exactly in nine frequencies. Retain the real physical cubic, including its determinant-preserving mixed factor two. Charge both exact generalized eigenvalues relative to the common tensor and differentiate the denominator. Reconstruct the normal matrix from its assembled lower triangle, raise the initial radius and curvature prices, and save every accepted step.",
+  "source_modes": 4
 }
