@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：2f498fd3135b9d204bc3868053f34096ffaaa900
+最近读过的提交：062f3f47b0f1f18bbaa4b5e6486070486f73147a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -43,3 +43,7 @@
 ### R1865：All squarefree products of inert logarithms and one common strict Selmer space
 
 任意多个惰性相对对数的全轨道矩受同一有理严格 Selmer 空间控制。原主部若无限，一切非零三重矩必须在同一个有限射影平面给出不共线三点，二次域可逐组三元选取。[完整证明](results/R1865-all-squarefree-products-of-inert-logarithms-and-one-common-strict-selmer-space.md)。
+
+### R1866：Unbounded Hecke degree on the second direction even at one receiving vector
+
+固定 p,q 后，单个接收格与任意非零模 p 向量上的各阶 q 来向场对剩余 r 方向的函数，在线性阶数不超过 (log log r)/(2 log q) 减固定常数时线性无关。最后的 Λ 映射恢复固定层权三递推，前 L 个独立场至少损失 L 减固定层维数维。[完整证明](results/R1866-unbounded-hecke-degree-on-the-second-direction-even-at-one-receiving-vector.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1866（Unbounded Hecke degree on the second direction even at one receiving vector）**。固定 p,q 后，单个接收格与任意非零模 p 向量上的各阶 q 来向场对剩余 r 方向的函数，在线性阶数不超过 (log log r)/(2 log q) 减固定常数时线性无关。最后的 Λ 映射恢复固定层权三递推，前 L 个独立场至少损失 L 减固定层维数维。[完整证明](results/R1866-unbounded-hecke-degree-on-the-second-direction-even-at-one-receiving-vector.md)。
+
 - **R1865（All squarefree products of inert logarithms and one common strict Selmer space）**。任意多个惰性相对对数的全轨道矩受同一有理严格 Selmer 空间控制。原主部若无限，一切非零三重矩必须在同一个有限射影平面给出不共线三点，二次域可逐组三元选取。[完整证明](results/R1865-all-squarefree-products-of-inert-logarithms-and-one-common-strict-selmer-space.md)。
 
 - **R1864（The fixed cubic Robert class and primitive two-place cups at all sufficiently large inert study primes）**。固定 S₃ 域 K(∛10) 上，原 E225 的两非平三次分量由 E22500 和 E144 的非零中央值校准。原 Robert 类与同一系统导数的两地 Weil 杯在所有充分大惯性研究素数、所有精度均本原，新增辅助层仍可在研究处完全分裂。[完整证明](results/R1864-the-fixed-cubic-robert-class-and-primitive-two-place-cups-at-all-sufficiently-large-inert-study-primes.md)。
