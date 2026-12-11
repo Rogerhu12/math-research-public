@@ -426,9 +426,11 @@ class ProjectedMaterialPaths:
             result=np.maximum(result,np.where(edge>0,edge,np.maximum(edge,close)))
         return result
 
-    def values(self,j,c0=None,ct=None):
-        points0=self.x[0] if c0 is None else self.x[0]+self.b[0]@c0
-        pointst=self.x[j] if ct is None else self.x[j]+self.b[j]@ct
+    def values(self,j,c0=None,ct=None,positions=None):
+        if positions is None:
+            points0=self.x[0] if c0 is None else self.x[0]+self.b[0]@c0
+            pointst=self.x[j] if ct is None else self.x[j]+self.b[j]@ct
+        else:points0,pointst=positions
         values=[];g0=[];gt=[]
         for old,i,k,e,weight,size in self.witnesses[j]:
             ids=self.chains[i]
@@ -613,6 +615,15 @@ class SharedPathNetwork:
         unit=aligned[ids]/distance[ids,None];span=(self.inc@self.paths.b[j])[ids]
         loads=(span[:,:,None]*unit[:,None,:]/length[ids,None,None]).reshape(len(ids),-1)
         return reduction[ids]/length[ids],csr_matrix(loads)
+
+def apply_world_correction(field,z,one_step,steps,first_basis=None):
+    """A fixed integer composition of literal C2 near-identity world maps."""
+    out=z
+    for i in range(steps):
+        basis=first_basis if i==0 and first_basis is not None else field.scalar_columns(out)
+        out=out+basis@one_step
+    return out
+
 
 def finite_geometric_supports(z, basis, transform, projection, radius, focal_slack, contact_slack):
     """Finite-step supports at deformed principal directions and deformed contact pairs."""
@@ -894,11 +905,13 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         if move_initial and np.any(C[0,field.m:]):raise ArithmeticError('an initial displacement exceeds the protected ball')
         bound=field_lipschitz(field,C)
         factor=min(1.,float(Fraction(3,4)/bound)) if bound else 1.
-        C*=factor
-        checked=field_lipschitz(field,C)
-        if checked>=1:raise ArithmeticError('the attained axis coefficients do not give a global diffeomorphism')
+        if route_source is None:
+            C*=factor;factor=1.
+        checked=field_lipschitz(field,C*factor)
+        if checked>=1:raise ArithmeticError('the single-step trial has no positive inverse margin')
         return normals,C,dict(full_world_coefficient_count=total,finite_all_direction_moving_initial_gram_exchange=cut_history,linear_peak_focal_and_contact_excess=sol.x[-groups:].tolist(),
-                              exact_global_spatial_displacement_lipschitz_upper=str(checked),construction_scale=factor)
+                              single_step_lipschitz_upper=str(checked),single_step_scale=factor,
+                              unscaled_displacement_lipschitz_upper=str(field_lipschitz(field,C)))
     # Use a second temporal grid and a disjoint cap/waist grid for each candidate.
     ny,nu=11,31
     y,v=np.meshgrid(np.unique(np.r_[0.,.0007,.005,.021,.07,.14,.69,.91,.98,.998,(np.arange(ny)+.348)/ny]),
@@ -926,27 +939,54 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
         row['initial_field_actually_changes']=bool(np.any(C[0]))
         row['signed_hemisphere_axis_table']=normals.tolist();row['actual_knot_coefficients']=C.tolist();row['trials']=[]
         test_j=int(np.argmax(np.max(abs(C),axis=(1,2))));test_t=knots[test_j];z=data[2*test_j][::9]
-        c_test=axis_controls(times,C,normals,test_t,plane);D=field.scalar_columns(z)@c_test
         velocity=np.array([.37,-.81]);vv=np.array([velocity[0]**2,2*np.prod(velocity),velocity[1]**2])
         T=np.einsum('i,nij->nj',velocity,z[:,1:3]);S=np.einsum('i,nij->nj',vv,z[:,3:])
-        def ambient(s):
-            q=np.zeros_like(z);q[:,0]=z[:,0]+s*T+.5*s*s*S;q[:,1]=T+s*S
-            updated=q+field.scalar_columns(q)@c_test
-            return updated[:,0],updated[:,1]
-        h=3.e-7;xp,tp=ambient(h);xm,tm=ambient(-h)
-        v=np.einsum('i,nij->nj',velocity,(z+D)[:,1:3]);b=np.einsum('i,nij->nj',vv,(z+D)[:,3:])
-        error=max(np.max(abs((xp-xm)/(2*h)-v)/(1+abs(v))),np.max(abs((tp-tm)/(2*h)-b)/(1+abs(b))))
+        def jet_error(one_step,parts,z=z,T=T,S=S):
+            checked=apply_world_correction(field,z,one_step,parts)
+            v=np.einsum('i,nij->nj',velocity,checked[:,1:3]);b=np.einsum('i,nij->nj',vv,checked[:,3:])
+            def perturbed(s):
+                q=np.zeros_like(z);q[:,0]=z[:,0]+s*T+.5*s*s*S;q[:,1]=T+s*S
+                actual=apply_world_correction(field,q,one_step,parts)
+                return actual[:,0],actual[:,1]
+            error=np.inf
+            for h in (3.e-7,1.e-7,7.e-7):
+                xp,tp=perturbed(h);xm,tm=perturbed(-h)
+                error=min(error,max(np.max(abs((xp-xm)/(2*h)-v)/(1+abs(v))),np.max(abs((tp-tm)/(2*h)-b)/(1+abs(b)))))
+                if error<2.e-5:break
+            return float(error)
+        c_test=axis_controls(times,C*row['single_step_scale'],normals,test_t,plane)
+        error=jet_error(c_test,1)
         row['actual_world_directional_two_jet_error']=float(error)
         if not np.isfinite(error) or error>2.e-5:
             row['unresolved']='actual directional position, velocity, or acceleration disagrees';checkpoint(report);continue
         checkpoint(report)
         restoration=[]
-        for scale in (1.,.5,.25,.125,.0625,.03125,.015625):
+        single=row['single_step_scale']
+        scales=[(single*s,1) for s in (1.,.5,.25,.125,.0625,.03125,.015625)]
+        if single<1.:
+            for gain in (.5,1.):
+                scale=min(gain,16.*single)
+                if scale<=single or any(q[0]==scale for q in scales):continue
+                lu=field_lipschitz(field,C*scale)*Fraction(4,3)
+                count=max(2,(lu.numerator+lu.denominator-1)//lu.denominator)
+                scales.insert(0,(scale,count))
+        def displaced_points(i,c,steps):
+            xt=paths.x[i];jets=np.zeros((len(xt),6,3));jets[:,0]=xt
+            return apply_world_correction(field,jets,c,steps)[:,0]
+        for scale,steps in scales:
+            Cstep=(scale*C)/steps
+            lip=field_lipschitz(field,Cstep)
+            if lip>=1:raise ArithmeticError('an actual spatial substep has lost its positive global margin')
+            composed_error=jet_error(axis_controls(times,Cstep,normals,test_t,plane),steps) if steps>1 else error
+            if not np.isfinite(composed_error) or composed_error>2.e-5:
+                row['trials'].append(dict(factor=scale,substeps=steps,unresolved_spatial_two_jet=composed_error))
+                continue
             prices=[];cylinder=-np.inf;hotspots=[]
-            z0,b0,_=saved[0];initial_actual=z0+b0@axis_controls(times,scale*C,normals,0.,plane)
+            z0,b0,_=saved[0];c0=axis_controls(times,Cstep,normals,0.,plane)
+            initial_actual=apply_world_correction(field,z0,c0,steps,b0)
             for t,(z,basis,S) in zip(times2,saved):
-                c=axis_controls(times,scale*C,normals,t,plane)
-                updated=z+basis@c
+                c=axis_controls(times,Cstep,normals,t,plane)
+                updated=apply_world_correction(field,z,c,steps,basis)
                 sites=set();prices.append(clearance(updated,initial_actual,sites))
                 # The ambient correction vanishes on the entire cylinder, so the old
                 # waist object supplies exactly the cylinder of the updated world.
@@ -956,16 +996,17 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
                 for signed in direct:sites.update(actual_indices[np.argsort(signed)[-2:]].tolist())
                 hotspots.extend([float(t),*(mesh[i].tolist() if i<len(mesh) else [1.,0.])] for i in sorted(sites))
             peak=np.max(prices,axis=0);old=baseline.max(axis=0)
-            row['trials'].append(dict(factor=scale,independent_gram_focus_cap_chords=peak.tolist(),
+            row['trials'].append(dict(factor=scale,substeps=steps,actual_spatial_two_jet_error=composed_error,each_substep_global_lipschitz_upper=str(lip),independent_gram_focus_cap_chords=peak.tolist(),
                                       new_cylinder=cylinder,parent_cylinder=parent_cylinder,
                                       true_material_hotspots=hotspots))
             path_ok=True
             if plane==2 and paths is not None:
                 fresh=[];parent_peak=[]
-                c0=axis_controls(times,scale*C,normals,0.,plane)
+                initial_points=displaced_points(0,c0,steps) if steps>1 else None
                 for j,tcheck in enumerate(times[1:],1):
-                    ct=axis_controls(times,scale*C,normals,tcheck,plane)
-                    val,_,_=paths.values(j,c0,ct);fresh.extend(val)
+                    ct=axis_controls(times,Cstep,normals,tcheck,plane)
+                    actual=(initial_points,displaced_points(j,ct,steps)) if steps>1 else None
+                    val,_,_=paths.values(j,c0,ct,actual);fresh.extend(val)
                     parent_peak.extend(q[0] for q in paths.witnesses[j])
                 if fresh:
                     path_ok=max(fresh)<=max(0.,max(parent_peak))+1.e-6
@@ -978,15 +1019,15 @@ def complete_axis_worlds(parent,field,radial_coeff,material,times,selected,commo
             # bound while slightly raising another construction residual.
             if (np.any(before[1:]>0.) and np.any(after[1:]<before[1:]-1.e-6) and
                     np.all(after[1:][before[1:]==0.]<=1.e-7) and (after-before)@weights < -1.e-6):
-                restoration.append((float(after@weights),scale))
+                restoration.append((float(after@weights),scale,steps))
             if peak[0]<old[0]-1.e-7 and peak[1]<=old[1]+1.e-5 and peak[2]<=old[2]+1.e-5 and cylinder<=parent_cylinder+1.e-5:
-                row['accepted_real_factor']=scale
+                row['accepted_real_factor']=scale;row['accepted_substeps']=steps
                 row['new_world_requires_continuous_spatial_and_temporal_geometry']=True
                 print('ACCEPTED PHYSICAL SPATIAL FIELD',key,scale,peak.tolist(),cylinder,flush=True)
                 break
         if 'accepted_real_factor' not in row and restoration:
-            merit,scale=min(restoration)
-            row.update(accepted_real_factor=scale,independent_geometric_restoration=True,
+            merit,scale,steps=min(restoration)
+            row.update(accepted_real_factor=scale,accepted_substeps=steps,independent_geometric_restoration=True,
                        independent_combined_measure=merit,new_world_requires_continuous_spatial_and_temporal_geometry=True)
             print('ATTAINED GEOMETRIC RESTORATION IN THE ACTUAL WORLD',key,scale,merit,flush=True)
         checkpoint(report)
@@ -1160,13 +1201,13 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
     def save():
         tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(report));tmp.replace(path)
     class RealAxisWorld:
-        def __init__(self,mother,clock,controls,normals,plane):
+        def __init__(self,mother,clock,controls,normals,plane,steps):
             self.parent=mother;self.F=mother.F;self.s=mother.s;self.c=mother.c;self.base=mother.base
             self.ext=mother.ext;self.sigma=mother.sigma;self.cache={};self.clock=np.asarray(clock)
-            self.coef=np.asarray(controls);self.normals=np.asarray(normals);self.plane=plane
+            self.coef=np.asarray(controls);self.normals=np.asarray(normals);self.plane=plane;self.steps=steps
             self.changes_initial=bool(np.any(self.coef[0]))
         def change(self,z,t):
-            return z+field.scalar_columns(z)@axis_controls(self.clock,self.coef,self.normals,t,self.plane)
+            return apply_world_correction(field,z,axis_controls(self.clock,self.coef,self.normals,t,self.plane),self.steps)
         def point(self,t,y,v,parent=None):
             q=copy(self.parent.point(float(t),y,v));q.z=self.change(q.z,float(t))
             if self.changes_initial:
@@ -1194,10 +1235,12 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
         model=FiberWorld(fibers,field,raw)
         return model,RadialAudit(model,9,23,.441)
     def view(parent,pole,model,row,plane,scale):
-        C=np.asarray(row['actual_knot_coefficients'])*scale
+        steps=int(row.get('accepted_substeps',1))
+        if steps<1:raise ValueError('invalid number of attained ambient maps')
+        C=np.asarray(row['actual_knot_coefficients'])*scale/steps
         if field_lipschitz(field,C)>=1:raise ArithmeticError('the recovered spatial correction has no uniform positive derivative margin')
         if np.any(C[0,field.m:]):raise ArithmeticError('a recovered initial field changes points outside the protected ball')
-        body=RealAxisWorld(parent,model['times'],C,row['signed_hemisphere_axis_table'],plane)
+        body=RealAxisWorld(parent,model['times'],C,row['signed_hemisphere_axis_table'],plane,steps)
         return body,TruePole(body,pole)
     raw=np.asarray(rec['coef'])
     if rec.get('steps') and not np.array_equal(raw,rec['steps'][-1]['coef']):raise ValueError('unidentified retained radial state')
