@@ -127,23 +127,53 @@ def solve(actual,grid,cylinder,r,output,archive,times,contact,basis):
     baseline=np.max([q['base'] for q in previous['fresh']],axis=0)
     selected=np.max([q['candidate'] for q in previous['fresh']],axis=0)
     def merit(m):return m[0]+1.6*max(0.,m[1]-1.)+1.4*max(0.,m[2]-1.)+3.*max(0.,m[3])
-    take=bool(merit(selected)<merit(baseline))
+    hot=[]
+    for row in previous['fresh']:hot.extend(row['material'])
+    probe=grid(13,29,.417,hot);BB=basis.matrix(probe);fixed_probe=actual(0.,probe)
+    co=saved['coefficients'];levels=(0.,.5,1.);edges=[]
+    # The selected knot controls are real Cartesian coefficients.
+    # Price both directions of every edge with the actual interpolated positions and teeth.
+    node=np.zeros((len(times),len(levels)))
+    for j,t in enumerate(times):
+        z=actual(float(t),probe);cy=cylinder(float(t),probe);dz=np.stack([v@co[j] for v in BB],axis=1)
+        for a,gain in enumerate(levels):node[j,a]=merit(contact(z+gain*dz,fixed_probe,r,cy)[0])
+    for j in range(len(times)-1):
+        peak=np.maximum(node[j,:,None],node[j+1,None,:]);avg=(node[j,:,None]+node[j+1,None,:])/2
+        for u in (.25,.5,.75):
+            t=(1-u)*times[j]+u*times[j+1];z=actual(float(t),probe);cy=cylinder(float(t),probe)
+            dd0=np.stack([v@co[j] for v in BB],axis=1);dd1=np.stack([v@co[j+1] for v in BB],axis=1)
+            for a,first in enumerate(levels):
+                for b,last in enumerate(levels):
+                    value=merit(contact(z+(1-u)*first*dd0+u*last*dd1,fixed_probe,r,cy)[0])
+                    peak[a,b]=max(peak[a,b],value);avg[a,b]+=value
+        edges.append((peak,avg*(times[j+1]-times[j])/4))
+    bottleneck=np.array([0.,np.inf,np.inf])
+    for peak,avg in edges:bottleneck=np.min(np.maximum(bottleneck[:,None],peak),axis=0)
+    opt=float(np.min(bottleneck));cost=np.array([0.,np.inf,np.inf]);prev=[]
+    for peak,avg in edges:
+        total=np.where(peak<=np.nextafter(opt,np.inf),cost[:,None]+avg,np.inf)
+        prev.append(total.argmin(axis=0));cost=total.min(axis=0)
+    last=int(np.argmin(cost));chain=[last]
+    if not np.isfinite(cost[last]):raise ArithmeticError('no continuation through the measured bottleneck')
+    for ptr in prev[::-1]:last=int(ptr[last]);chain.append(last)
+    gains=np.asarray(levels)[chain[::-1]];adopted=co*gains[:,None,None]
     def restore(t,q):
         z=actual(float(t),q)
-        if not take or t==0:return z
-        c=interpolate(times,saved['coefficients'],t)
+        if t==0:return z
+        c=interpolate(times,adopted,t)
         return z+np.stack([m@c for m in basis.matrix(q)],axis=1)
+    print('ACTUAL TIME-SLAB PATH OF THE ATTAINED NONRIGID COEFFICIENTS',gains,opt,flush=True)
     y=np.unique(np.r_[.013,.021,.027,.039,.054,.073,.097,.937,.956,.979,(np.arange(34)+.37)/34]);u=(np.arange(107)+.23)/107
     Y,U=np.meshgrid(y,u,indexing='ij');qfit=np.c_[Y.ravel(),U.ravel()]
     B=[basis.product(y,u,d,e) for d,e in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
     z0=restore(0.,qfit).reshape(len(y),len(u),6,3);out=Path(output)
     controls=np.zeros((2,len(times),len(basis.keep),3))
-    rec=dict(parent_candidate_applied=take,parent_base=baseline.tolist(),parent_candidate=selected.tolist(),fits=[],work=[],fresh=[])
+    rec=dict(parent_knot_gains=gains.tolist(),parent_space_time_bottleneck=opt,parent_base=baseline.tolist(),parent_candidate=selected.tolist(),fits=[],work=[],fresh=[])
     target=out/'physical-bishop-latitudes-and-simultaneously-fitted-full-covariant-jets.json'
     def save():
         tmp=target.with_suffix('.partial');tmp.write_text(json.dumps(rec,separators=(',',':')));tmp.replace(target)
         np.savez_compressed(out/'two-global-bishop-covariant-latitude-fields.npz',times=times,coefficients=controls,
-                            adopted_parent=np.array(take),knots=basis.knots)
+                            adopted_parent_knot_gains=gains,knots=basis.knots)
     for j,t in enumerate(times):
         raw=restore(t,qfit).reshape(z0.shape) if t else z0
         if t:
@@ -173,4 +203,4 @@ def solve(actual,grid,cylinder,r,output,archive,times,contact,basis):
         for q in v['feet']:hot.extend(q)
     tt=np.unique(np.r_[tw,(tw[1:]+tw[:-1])/2,.131,.284,.598,.848,.976]);results=scan(grid(29,59,.648,hot),tt,[(0,0.),*best],'fresh')
     ix=min(best,key=lambda item:merit(results[item]['peak']));rec['best_nonzero']=ix;save()
-    print('FRESH FULL COVARIANT LATITUDE TWO-JETS AND TRUE FOCAL AND BOTH MATERIAL FEET',take,ix,results[0,0.]['peak'],results[ix]['peak'],flush=True)
+    print('FRESH FULL COVARIANT LATITUDE TWO-JETS AND TRUE FOCAL AND BOTH MATERIAL FEET',gains,ix,results[0,0.]['peak'],results[ix]['peak'],flush=True)
