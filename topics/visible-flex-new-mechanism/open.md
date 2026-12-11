@@ -12,6 +12,18 @@
 
 ### 已闭成连续嵌入环带，仍缺真正单盖
 
+[固定接点闭带](results/R940-a-continuous-return-with-every-ruling-direction-and-material-junction-fixed-on-the-whole-time-interval.md) 新21.5周期固定斜率与两口全部接点，2048盒闭合，曲率<1.070。5–8段全时严格正，材料幅>2.7729。
+
+[固定口全时法球](results/R940-the-annulus-with-all-junctions-fixed-has-global-balls-on-the-entire-time-interval.md) 全时嵌入与双向.914球已证，保带的达标闭补须D₀>8.9058；先保D₀<9.14。
+
+[全纬材料幅](results/R940-a-single-envelope-over-both-actual-lids-can-determine-the-exact-quarter-period-material-displacement.md) 互补纬八标的双刚姿平方误共用一个倾角变量。可在实盖内选保护标替代固定.8845轴差，给出整载体幅精确判据。
+
+[变水平腰真双盖](notes/2026-12-11-the-actual-horizontal-curvature-of-the-swept-oval-and-the-signed-caps.md) 独谱.049339/.050417，主焦1.05280/1.06014，球样.28596。
+
+[实盖内八标](notes/2026-12-11-an-eight-mark-orbit-inside-the-actual-lid-with-both-projected-radii-free.md) 内纬材料下界.88514，轴差反升至.89203；独谱.05240/.04813，主焦1.02368/1.01508。
+
+主用新带，先取8.9058<D₀<9.14。利用第5–8实弯不经零，试用固定两喷的变号补域；其余段有弯率穿零，不能除以振幅。需整条边的光滑闭盖并给全部异侧法球、初径、共同g、同相异像和冻结精化。
+
 [全时异侧球心](results/R940-both-translated-sheets-of-the-exact-moving-annulus-are-separated-and-bound-the-initial-diameter.md) 全环正负.92球心距≥1.84；任何保初环达管闭补D₀>8.726，原始环带自身初径<8.26。
 
 [三相实负窗](results/R940-any-exact-extension-of-the-twenty-one-unit-roll-needs-negative-curvature-within-point-zero-zero-two-two-five-of-each-rim.md) 任精确共用补面在两口各距.00225内要有负K，中相闭球的平领不能沿用。
@@ -22,7 +34,7 @@
 
 [坡波真双盘](notes/2026-12-11-new-spatial-waist-harmonics-and-the-shape-of-both-physical-disks-at-fixed-horizontal-projection.md) 双盖独谱.057160/.055648，主焦1.025723/1.008826，北焦峰已到极区；仍保扫迹和腰标。
 
-三段正长时窗尚未接成一段。要把相交处两条母线的入点也接进去，并让动端通过同一位置时仍有正高度。另一实双盖应联解水平投影与两盖位置，保同一圈长参数及扫座约束，检验整域刚体去标和连续时刻的直径与法管。
+旧21周期的三段正长时窗尚未接成一段，若保留旧物仍须穿过动端。新物的接点不随时间动。
 
 [实双盖联络](notes/2026-12-11-intrinsic-transport-on-the-entire-pair-of-signed-lids-with-a-literal-sweep.md) 独网谱.057875/.056467，焦.999864/.997721，北流仍负；相对共同度量不达标。
 
