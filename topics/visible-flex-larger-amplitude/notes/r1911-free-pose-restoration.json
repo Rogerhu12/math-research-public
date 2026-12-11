@@ -1,0 +1,262 @@
+{
+  "source": {
+    "revision": "babaa5171e8ffddd6ec5003a26edc8fd1230cab3",
+    "workflow": ".github/workflows/larger-6b811939-raise605-free-pose-bounded-forms.yml",
+    "files": [
+      {
+        "name": "poses.py",
+        "terminator": "POSES_WORD",
+        "bytes": 10460,
+        "sha256": "6896480d1f170420674747457a2b2e6c611ed250605e753b4a04b91c72703f77"
+      }
+    ]
+  },
+  "restoration": "Use scripts/r1839/restore_workflow_sources.py. R1903 supplies volterra.py as an imported helper, and its own manifest links all four upstream modules. This workflow checks the exact original input and script identities.",
+  "input_runs": [
+    48740765595,
+    48744551866,
+    48748194223
+  ],
+  "run": 48750620094,
+  "settings": "True upper and lower poses may change. Formal spectral radius <=1.1. Same intrinsic area-safe metric family. Original nm (nt,nq,n,iterations)=(4,24,24,14),(5,32,32,18); two actual LM passes per level, final independent 9 x 64 x 65. Initial/terminal actual yaw and centers are explicit in the output.",
+  "words": [
+    {
+      "word": "arc",
+      "job": 149865157800,
+      "files": [
+        " 9496 poses.json",
+        "34387 poses.npz",
+        "a942ad9d2ada77e56fe424221eba3b685c09f4f1417e8fa3140c1686f5f03566  poses.json",
+        "1afba975c603b627ae16afd0f97f1f6f94401414573b5dc95d3fdafca1abb1b5  poses.npz",
+        "SHA256 digest of uploaded artifact zip is bc484738a906e40a03b42c2725ba4bea72715d1db2e313aabe6a53bbdf8346d5",
+        "Artifact bounded-free-poses-arc-48750620094 has been successfully uploaded! Final size is 31539 bytes. Artifact ID is 16503216514"
+      ],
+      "fit": [
+        [
+          {
+            "steps": 14,
+            "first": [
+              0,
+              1,
+              13.010126598774745,
+              0.04
+            ],
+            "last": [
+              13,
+              0.5,
+              1.4299844487152185,
+              0.00375
+            ]
+          },
+          {
+            "steps": 14,
+            "first": [
+              0,
+              1,
+              1.4621778981805487,
+              0.04
+            ],
+            "last": [
+              13,
+              0.25,
+              1.346711112263901,
+              0.000078125
+            ]
+          }
+        ],
+        [
+          {
+            "steps": 18,
+            "first": [
+              0,
+              1,
+              1.826286296345286,
+              0.08
+            ],
+            "last": [
+              17,
+              0.25,
+              1.3223676365569235,
+              0.000078125
+            ]
+          },
+          {
+            "steps": 18,
+            "first": [
+              0,
+              0.25,
+              1.3902845040661262,
+              0.08
+            ],
+            "last": [
+              17,
+              0,
+              1.3819741712985258,
+              100000
+            ]
+          }
+        ]
+      ],
+      "width": {
+        "actual_total_area": 345.9334724338135,
+        "max_abs_intrinsic_K": 0.48419437288222883,
+        "width": 1.2,
+        "rim_errors": [
+          0,
+          3.885780586188048e-16,
+          7.105427357601002e-14,
+          0,
+          4.440892098500626e-16,
+          7.91033905045424e-16
+        ]
+      },
+      "heights": [
+        6.238668882914081,
+        7.037125090539884,
+        7.5,
+        7.402680134768586,
+        7.094922596136122,
+        6.562794500887494,
+        5.91177657146417,
+        2.673555118533132,
+        1.6176367147651365
+      ],
+      "yaw": [
+        0.017293614796177914,
+        0.0456289345610308,
+        -0.018576614407288347,
+        -0.031606463429064965,
+        -0.002314449357978088,
+        -0.01260498906626123,
+        -0.02329784961580761,
+        0.015405192157776859,
+        -0.03229355202651535
+      ],
+      "first_gram": [
+        4.542959235281875,
+        9.577888847067738,
+        99.05287053929744
+      ],
+      "correlation": 4.643763240604039
+    },
+    {
+      "word": "long",
+      "job": 149865158317,
+      "files": [
+        " 9456 poses.json",
+        "34403 poses.npz",
+        "d7719ef2fbbf87456a2a1aab5f9cdd13e87ea5f7b7ece5429435fcb1a37841e1  poses.json",
+        "acc4043cf677cba5611a4931be19593ad5a8615b9d710f556c0af844fcbf58cb  poses.npz",
+        "SHA256 digest of uploaded artifact zip is 2e0826e6604242417c756c54e2cc213cdb38f0e3a3c6f1061cdf24b5cd6f1812",
+        "Artifact bounded-free-poses-long-48750620094 has been successfully uploaded! Final size is 31563 bytes. Artifact ID is 16503034580"
+      ],
+      "fit": [
+        [
+          {
+            "steps": 14,
+            "first": [
+              0,
+              1,
+              12.639805365577073,
+              0.04
+            ],
+            "last": [
+              13,
+              1,
+              1.4406599522667494,
+              0.045
+            ]
+          },
+          {
+            "steps": 14,
+            "first": [
+              0,
+              1,
+              1.4361093184861482,
+              0.08
+            ],
+            "last": [
+              13,
+              0.125,
+              1.3715638567719544,
+              0.12
+            ]
+          }
+        ],
+        [
+          {
+            "steps": 18,
+            "first": [
+              0,
+              1,
+              1.6865815125628192,
+              0.04
+            ],
+            "last": [
+              17,
+              0.5,
+              1.2782115129118548,
+              0.000078125
+            ]
+          },
+          {
+            "steps": 18,
+            "first": [
+              0,
+              0.5,
+              1.3423263804645627,
+              0.04
+            ],
+            "last": [
+              17,
+              0,
+              1.3144544555211528,
+              0.1171875
+            ]
+          }
+        ]
+      ],
+      "width": {
+        "actual_total_area": 345.9085393577628,
+        "max_abs_intrinsic_K": 0.4846536823849497,
+        "width": 1.2,
+        "rim_errors": [
+          0,
+          4.440892098500626e-16,
+          7.105427357601002e-14,
+          0,
+          4.440892098500626e-16,
+          7.147060721024445e-16
+        ]
+      },
+      "heights": [
+        6.181151456668453,
+        6.887540454647228,
+        7.5,
+        7.32342200536384,
+        7.1135901059115225,
+        6.570956455781211,
+        5.81749292473391,
+        2.8203785544269735,
+        1.4877668175034224
+      ],
+      "yaw": [
+        -0.041773795738278025,
+        -0.006124335185274982,
+        0.03431294706174423,
+        0.01794353986796872,
+        0.006816444370092933,
+        -0.015801272047233986,
+        -0.0519040022127705,
+        -0.03894431692857797,
+        0.015061578006829224
+      ],
+      "first_gram": [
+        4.474711453685452,
+        9.333020666943986,
+        98.88483235767251
+      ],
+      "correlation": 4.620598956461664
+    }
+  ]
+}
