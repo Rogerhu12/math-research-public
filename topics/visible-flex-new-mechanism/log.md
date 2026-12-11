@@ -408,3 +408,5 @@
 - 2026-12-11 10:48:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单一严格极点迫全盘](results/R940-one-strict-differentiability-point-at-the-pole-forces-an-exact-harmonic-disk-at-a-bounded-Hessian-minimum.md) 用分离角频与重复多项式同时回收保角能和全部矩。C¹,¹图界内极小，只须梯度在半转极点可微且二喷严格、局部替换可行。对数首项由无迹性先消除。仍缺该极点假设及C²提升。[实物盘内矩及双通量](notes/R940-moving-the-four-integral-physical-disks-by-the-interior-harmonic-area-moments-and-comparing-both-fluxes.md) 58步非径矩峰.03052→.01787，但焦1.07218，能量恶化。改径向细分及九钟。
 
 - 2026-12-11 10:50:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同一开扇区的全切图触界](results/R940-all-tangent-graphs-at-the-pole-must-saturate-the-same-open-sector-if-the-physical-disk-defect-is-positive.md) 无需极点二阶可微。在半转极小和许可局部替换下，正缺陷迫所有二次放大极限在同一开扇区几乎处处Hessian满界。排除这种集中及C²提升尚欠。 保角93步全谱.049946，继续真闭面极点与补盘。
+
+- [闭球初末及3/4相按真无标本征量改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-low-unmarked-spectrum-responds-to-changes-of-the-initial-terminal-and-three-quarter-spheres)。8+10实步把3/4相第二本征量.25078改至.34176，初.34813，末.34085；中相残差及中途法管.63157要求继续换物。192步母已有83整区间正质量根，47待封。
