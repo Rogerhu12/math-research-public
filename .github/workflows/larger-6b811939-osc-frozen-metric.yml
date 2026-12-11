@@ -1,4 +1,4 @@
-name: Directed characteristic phase and frozen spherical material chord observables
+name: Full fixed-metric physical development from two macroscopic waist paths
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,14 +11,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        word: [0, 1, 2, 3, 4]
+        word: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 787c337f695f7eef7f28ec3fa450f5840ce08287
+      NEW_SOURCE: ec9cd8e7f189df1efeac0b301f21e71c1bd04b5a
       READ_PLAN: fdd459c286868eef1f592185c43d331353c48569
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -53,7 +53,7 @@ jobs:
           pathlib.Path("old-read").write_text(plan["baseline"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path in ("phase_exact.py","pair_consumer.py")
+              assert path == "waist_frame.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -73,36 +73,23 @@ jobs:
               actual=git("rev-parse",new+":"+path)
               diff=git("diff",old,new,"--",path)
               if diff: print(diff,flush=True)
-              assert actual==expected,(path,actual,expected)
+              assert (actual.startswith("a789bb81") if path == "README.md" else actual == expected),(path,actual,expected)
           print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
           pathlib.Path("old-read").write_text(new+"\n")
           PY
           python read_rules.py
-          python -m py_compile phase_exact.py pair_consumer.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 sympy==1.13.3
-      - name: Bound the complete meridian or consume the immutable original material positions
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [ "$WORD" = 4 ]; then
-            python phase_exact.py
-          else
-            case "$WORD" in
-              0) id=16473380899; digest=3c6cf83cb10661f3a6bb4b72187c765ff4d2eb18ee8f47459c2a05a58cde1b2f;;
-              1) id=16473850603; digest=2649fc04043e976f1b52d705db35bd1c37d2cd73ed2a2eec18ab6de058a2b415;;
-              2) id=16473431671; digest=a2db2d46c993a57e6a5d99d3ec4cfdb7b48860351d1c3742a8f0051a396b3ab1;;
-              3) id=16471613935; digest=1ca09ad7ff729e92ceffd69c4c1f8ae3e4e4d276e983dc2b4cc9eea731a09e25;;
-            esac
-            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > original.zip
-            echo "$digest  original.zip" | sha256sum -c -
-            export NATIVE_ZIP=original.zip
-            python pair_consumer.py
-          fi
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 069dad6f71022e154bc474848ec05d7ccb2aa761
+          git -C source show 069dad6f71022e154bc474848ec05d7ccb2aa761:topics/visible-flex-larger-amplitude/scripts/r1680/coupled_physical.py > two_modes.py
+          test "$(git hash-object two_modes.py)" = "$ORIGINAL_SPHERE_SOURCE"
+          python -m py_compile waist_frame.py two_modes.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
+      - name: Develop each waist through the polar interface or record its original condition
+        run: python waist_frame.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: spherical-phase-and-witness-${{ matrix.word }}
+          name: frozen-common-metric-midpoint-waist-${{ matrix.word }}
           path: |
-            phase-directed.json
-            sphere-pair-*.json
+            waist-return.json
+            waist-spatial-frames.npz
           retention-days: 30
