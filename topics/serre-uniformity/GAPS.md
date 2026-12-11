@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-polynomial-runge-bound-independent-of-the-sizes-of-the-detecting-character-orbits**](results/R2119-a-polynomial-runge-bound-independent-of-the-sizes-of-the-detecting-character-orbits.md) 已证明。对 p≡3 mod 4 的奇整点，若有至少两个检测轨道或单轨迹位为零，则 h(J)≪p⁸ log p，绝对有效，不要求 (p−1)/2 有小因子。只在尖点域取一个分裂二次覆盖，以 j,t,Z 显式构造 Runge 函数，包含辅助函数在原点恰好为零的情形。界不含同时覆盖的指数次数。
+
+高度界仍高于已知线性下界，未覆盖单轨非零迹位、偶整点和任意分母。
+
 [**R2119-splitting-the-cusp-on-simultaneous-lifts-selected-by-the-actual-odd-ordinary-point**](results/R2119-splitting-the-cusp-on-simultaneous-lifts-selected-by-the-actual-odd-ordinary-point.md) 已证明。对 p≡3 mod 4 的奇整点，在符号自相关非零且能检出 7 的特征中任选 l 个 Frobenius 轨道，总大小 f。原点有次数 2^f 的几何连通有理提升，至少有 2^{l−1} 个有理尖点轨道。这样的特征总存在，单轨时给出再分裂的显式迹条件。用实际单位符号与同一尖点的领先系数匹配，其他尖点的阶证明几何独立性。
 
 多尖点轨道还需要随 p 一致的高度界。单轨且迹位非零、偶整点和非整原点仍待处理。
