@@ -1,3 +1,9 @@
+import {gunzipSync} from 'node:zlib';
+function provenanceText(file) {
+    if (!fs.existsSync(file) && fs.existsSync(file+'.gz')) file+='.gz';
+    const bytes=fs.readFileSync(file);
+    return (file.endsWith('.gz') ? gunzipSync(bytes) : bytes).toString('utf8');
+}
 import {restoreWholeFileIdentityProjections} from './restore_reviewed_whole_file_projections.mjs';
 import {restoreRet28Text,restoreRet28Object} from './restore_ret28_file_identities.mjs';
 import fs from 'node:fs';
@@ -42,4 +48,4 @@ function restoreRet80Copies(doc){
 }
 
 export function restoreInlineReview(doc){doc=restoreWholeFileIdentityProjections(doc,unpack,reviewIdentityText);doc=restoreCompletedIdentityRecords(doc,'inline_additional_identity_prefixes');doc=restoreRet28Object(doc);doc=restoreRet80Copies(doc);if(doc.inline_source_identity_pool&&sourceMapLocks[doc.inline_source_identity_pool.path]?.[4]==='before-completed')doc=restorePooledSourceMaps(doc);doc=restoreCompletedIdentityRecords(doc);doc=restorePooledSourceMaps(doc);const tag=doc.inline_historical_identity_table;if(!tag)return doc;const path=tag.path,entry=locked[path];if(!entry||tag.schema!=='offline-historical-identity-columns-v1')throw Error('Unrecognized administrative document');const [size,sha,oid,fields]=entry,old={...doc};delete old.inline_historical_identity_table;for(const field of fields){const chain=Array.isArray(field)?field:[field];let parent=old;for(const name of chain.slice(0,-1)){parent[name]=Array.isArray(parent[name])?[...parent[name]]:{...parent[name]};parent=parent[name];}const name=chain.at(-1);parent[name]=Array.isArray(parent[name])?parent[name]:unpack(parent[name]);}const b=Buffer.from(JSON.stringify(old)+'\n','utf8'),hash=(alg,x)=>crypto.createHash(alg).update(x).digest('hex');if(b.length!==size||hash('sha256',b)!==sha||hash('sha1',Buffer.concat([Buffer.from('blob '+size+'\0'),b]))!==oid)throw Error('Full preceding administrative document differs');return old;}
-if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]){const raw=fs.readFileSync(process.argv[2],'utf8'),doc=JSON.parse(raw);if(doc.ret28_file_identity_sharing)process.stdout.write(restoreRet28Text(raw));else{if(!doc.inline_historical_identity_table&&!doc.inline_source_identity_pool&&!doc.inline_completed_identity_records&&!doc.inline_whole_file_identity_projections)throw Error('Expected an inline administrative identity table');process.stdout.write(reviewIdentityText(restoreInlineReview(doc),doc.inline_whole_file_identity_projections?.path||doc.inline_completed_identity_records?.path));}}
+if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1]){const raw=provenanceText(process.argv[2]),doc=JSON.parse(raw);if(doc.ret28_file_identity_sharing)process.stdout.write(restoreRet28Text(raw));else{if(!doc.inline_historical_identity_table&&!doc.inline_source_identity_pool&&!doc.inline_completed_identity_records&&!doc.inline_whole_file_identity_projections)throw Error('Expected an inline administrative identity table');process.stdout.write(reviewIdentityText(restoreInlineReview(doc),doc.inline_whole_file_identity_projections?.path||doc.inline_completed_identity_records?.path));}}

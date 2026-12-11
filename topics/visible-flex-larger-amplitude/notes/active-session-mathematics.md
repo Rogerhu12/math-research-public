@@ -79,3 +79,7 @@ R1902 used the final R1894 state without restarting its failed parent. R1906 adm
 R1931 has a thick geometric family and a macroscopic four-turn material slide, but the static metric in the remaining shoulder still has angular dependence. R1935 tests two failures. For R1927 the large intrinsic curvature of the actual initial fields in R1939 is already an obstruction at the sampled input. R1926 and R1930 constrain exact classes, without giving numerical lower bounds for arbitrary increasing orders.
 
 For R1885 the opposed hard surfaces use the new synchronized horizontal axis lengths and the narrower turn interval of the moving cross. The eight uncovered parts must support the same metric at every phase and retain the normal inequalities against the hard pieces. In particular a short chord at one phase can limit the allowed length at a second phase via the reach of the entire completion.
+
+## Additional compressed archives
+
+An additional 22 older provenance tables use the same gzip convention. The command line of scripts/restore_inline_review_identity_columns.mjs accepts the former path or its .gz path without an extra extraction step. Other indirect consumers expecting uncompressed files can use the same restoration script. Run `python scripts/restore_provenance_notes.py /tmp/larger-originals` from the topic to expose those JSON files under their original relative names, or supply the topic as the destination for a historical reader using in-place paths. This is a lossless packaging change only.
