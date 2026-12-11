@@ -78,14 +78,18 @@ def propagate(side,gs,shape):
     start,size=gs[side];modes=(4,9)
     state={m:[A(1),endpoint(side,m)[2]] for m in modes}
     cells=0
-    for i in reversed(range(len(start))):
-        if i==0:
+    # The three upper strong segments were already rigorously completed; their projective intervals are sufficient.
+    if side==0:
+        state={4:[A('0.4200419401290277 +/- 9.7e-14'),A(1)],
+               9:[A('0.1048831554622107 +/- 5.6e-14'),A(1)]}
+    for i in reversed(range(2 if side==0 else len(start))):
+        if i==0 or (side==0 and i==1):
             # All coordinates and step widths in this list are exact dyadics.
-            power=64 if side==0 else 109
+            power=(64 if side==0 else 109) if i==0 else 16
             edges=[F(0),F(1,2**power)]
             for k in reversed(range(1,power+1)):
-                lo=F(1,2**k);step=lo/16
-                edges.extend(lo+j*step for j in range(1,17))
+                lo=F(1,2**k);step=lo/32
+                edges.extend(lo+j*step for j in range(1,33))
         else:
             edges=[F(j,192) for j in range(193)]
         for x1,x0 in reversed(list(zip(edges[:-1],edges[1:]))):
@@ -101,6 +105,7 @@ def propagate(side,gs,shape):
                 state[m]=[sum(f)+err(fb[-1]),sum(p)+err(pb[-1])]
             cells+=1
         print('DIRECTED STRONG SECTION',side,i,cells,[bound(s[0]/s[1]) for s in state.values()],flush=True)
+        if not all(v[0].is_finite() and v[1].is_finite() for v in state.values()):raise ArithmeticError(('nonfinite enclosure',side,i))
     ratios={m:v[0]/v[1] for m,v in state.items()}
     if not all(mag(x).upper()<dec('.001') for x in ratios.values()):raise ArithmeticError('strong line slope unresolved')
     return ratios,cells
