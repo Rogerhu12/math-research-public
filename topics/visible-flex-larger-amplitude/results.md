@@ -218,3 +218,5 @@
 - [R1691](results/R1691-quadratic-bounds-for-the-rotation-axes-and-centres-of-a-skew-transmission.md) bounds axis tilt and lateral shift quadratically in the frame and curvature errors, without imposing the relative pose of the two ends. The stated .036 neighbourhood gives full material displacement below .191 of the initial diameter.
 
 - [R1699](results/R1699-entropy-across-overturned-levels-of-a-negative-annulus.md) proves full rotation for a negative annulus with oscillatory curvature scale and the stated growth bounds. A change of primitive controls the angular drift even when the level curves fold back over a meridian.
+
+- [R1701](results/R1701-removing-the-second-form-hypothesis-by-estimating-the-extent-of-each-level.md) removes the second-form growth assumption of R1699 for exponents through $\sqrt5/2$ by estimating how far the early levels of the potential reach and how closely the spherical trajectories follow their chords.

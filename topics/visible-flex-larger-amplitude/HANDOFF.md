@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 5a306544543a5e3993bcfac4492755f8d2574b38
+Latest README comparison: 8a9d6f8e9ceed8929441344622540026b0b1f243
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/016172dd693ae2685bb00cf6ee519ff50b02d037/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -25,3 +25,5 @@ Latest README comparison: 5a306544543a5e3993bcfac4492755f8d2574b38
 [R1691](results/R1691-quadratic-bounds-for-the-rotation-axes-and-centres-of-a-skew-transmission.md) bounds axis tilt and lateral shift quadratically in the frame and curvature errors, without imposing the relative pose of the two ends. The stated .036 neighbourhood gives full material displacement below .191 of the initial diameter.
 
 [R1699](results/R1699-entropy-across-overturned-levels-of-a-negative-annulus.md) proves full rotation for a negative annulus with oscillatory curvature scale and the stated growth bounds. A change of primitive controls the angular drift even when the level curves fold back over a meridian.
+
+[R1701](results/R1701-removing-the-second-form-hypothesis-by-estimating-the-extent-of-each-level.md) removes the second-form growth assumption of R1699 for exponents through $\sqrt5/2$ by estimating how far the early levels of the potential reach and how closely the spherical trajectories follow their chords.
