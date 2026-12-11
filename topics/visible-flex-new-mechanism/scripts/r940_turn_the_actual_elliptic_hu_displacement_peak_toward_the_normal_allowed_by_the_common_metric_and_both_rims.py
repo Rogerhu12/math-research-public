@@ -112,7 +112,7 @@ def main(args):
                     ds=np.vstack((y-fixed,2*y));d2=(ds*ds).sum(1)
                     for sign in signs:
                         m=sign*signed;nn=m*e+np.sqrt(max(0.,1-m*m))*(np.cos(ph)[:,None]*a+np.sin(ph)[:,None]*b)
-                        ray=np.maximum(0.,-.54*nn[:,2]-(y[2]-floor)) if y[2]<=H else np.zeros(len(nn))
+                        ray=np.maximum(0.,.27*(1.-nn[:,2])-(y[2]-floor)) if y[2]<=H else np.zeros(len(nn))
                         footloss=np.max(2*tube*abs(nn@ds.T)-d2,axis=1)
                         cost=3*ray+2*np.maximum(0.,footloss)+.006*(1-nn@old_n)
                         kk=int(np.argmin(cost))
@@ -168,7 +168,7 @@ def main(args):
         _,idx=tree.query(fixed,k=13);v=xy[idx]-fixed[:,None,:];s2=(v*v).sum(2)
         hard=float(np.max(np.divide(2*tube*abs((v*nn[idx]).sum(2)),s2,out=np.zeros_like(s2),where=s2>1e-13)))
         return dict(gram=gram,focus=focus,opposite=cross,same_cap=near,fixed_rims=hard,closest_antipodal=float(pair.min()),
-            minz=float(xy[:,2].min()),maximum_radius_at_or_above_rim=float(np.linalg.norm(xy[xy[:,2]>=.315,:2],axis=1).max(initial=0.)),maximum_material_displacement=dist,its_site=tt[q],its_initial_K=float(kk[q]),
+            minz=float(xy[:,2].min()),low_cap_oriented_rolling_load=float((.27*(1.-nn[xy[:,2]<=.315,2])-(xy[xy[:,2]<=.315,2]-.02932)).max(initial=0.)),maximum_radius_at_or_above_rim=float(np.linalg.norm(xy[xy[:,2]>=.315,:2],axis=1).max(initial=0.)),maximum_material_displacement=dist,its_site=tt[q],its_initial_K=float(kk[q]),
             its_old_normal_projection=float(ni[q]@e),its_new_normal_projection=float(nt[q]@e),
             peak_normal_sum_projection=float((ni[q]+nt[q])@e),installed_mark=installed,installed_normal_dot_target=normal_fit)
     def merit(v):
