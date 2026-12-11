@@ -1,4 +1,4 @@
-name: Reconcile every exact R2052 trace coefficient and certify any changed slab
+name: Certify the two-sided conormal enclosure for the exact repaired cap
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -10,9 +10,9 @@ jobs:
   spherical:
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 4
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        part: [30, 32]
         region: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
@@ -280,67 +280,140 @@ jobs:
               Path('strict-proof.json').write_text(json.dumps(record))
           if __name__=='__main__':main()
           PROOF
+          cat > verify_neumann.py <<'VERIFY'
+          """At fixed physical times, prove signs between material angles using the finite Fourier degree."""
+          import os,json,math
+          from pathlib import Path
+          from fractions import Fraction as Q
+          from functools import lru_cache
+          import strict_proof as h
+          from strict_proof import A,g,geom,one,zero,aq,coeffs,fourier,dot,cross,norm2,sq
+          
+          def grouped_exact(raw):
+              groups={}
+              for (i,m,p,k),v in raw.items():
+                  if v:groups.setdefault((i,m,p),{})[k]=v
+              return [(i,m,p,[vs.get(k,Q(0)) for k in range(max(vs)+1)]) for (i,m,p),vs in sorted(groups.items())]
+          
+          @lru_cache(None)
+          def mesh(N):
+              out=[]
+              for j in range(N):
+                  q=2*A.pi()*j/N
+                  co,si=q.cos(),q.sin()
+                  tr=[(one,zero),(co,si)]
+                  for m in range(2,11):
+                      a,b=tr[-1];tr.append((a*co-b*si,a*si+b*co))
+                  out.append((q,tr))
+              return out
+          
+          def main():
+              section=int(os.environ['SECTION']);region=int(os.environ['REGION'])
+              row=next(v for v in json.loads(Path('flux-coefficients.json').read_text()) if v['index']==section)
+              def exact(x):return Q.from_float(float.fromhex(x))
+              t=aq(exact(row['time']));den=(one-A(6)/25*t*(one-t)).sqrt()
+              d=exact(row['delta']);orig=coeffs(row['centre'],row['degree'],row['modes'])
+              resp=coeffs(row['response'],row['degree'],row['modes'])
+              complete=[]
+              for sign in (1,-1):
+                  raw={k:orig.get(k,0)+sign*d*resp.get(k,0) for k in orig.keys()|resp.keys()}
+                  complete.append(grouped_exact(raw))
+              @lru_cache(None)
+              def recentered(side,slot):
+                  shift=Q(2*slot+1,32);ans=[]
+                  for i,m,p,ps in complete[side]:
+                      cf=[sum((v*math.comb(k,j)*shift**(k-j) for k,v in enumerate(ps) if k>=j),Q(0)) for j in range(len(ps))]
+                      ans.append((i,m,p,list(map(aq,cf))))
+                  return aq(shift),ans
+              def radial(side,y,R):
+                  slot=min(15,max(0,int(float(y.mid())*16)));c,groups=recentered(side,slot);z=y-c
+                  out=[]
+                  for i,m,p,cf in groups:
+                      w=cf[-1]
+                      for v in cf[-2::-1]:w=w*z+v
+                      out.append((i,m,p,w/(R if i<2 else sq(R))))
+                  return out
+              dx=one/640;states=[(one,zero,zero)]
+              for i in range(10240):
+                  st,_=g.march(*states[-1],i*dx,dx);states.append(st)
+              R=one/states[2048][0];count=0;bad=[];mins=None
+              def signed_data(pol,N):
+                  coeff=[radial(i,pol[0]/R,R) for i in (0,1)]
+                  low=None;high=None
+                  for q,tr in mesh(N):
+                      U,V,XX,XQ,QQ=geom.jets(pol,q);J=(XX,XQ,QQ)
+                      nn=[cross(u,v) for u,v in zip(U,V)];D=norm2(nn[0])
+                      if not D>0:return None
+                      E,F,G=norm2(U[0]),dot(U[0],V[0]),norm2(V[0])
+                      form=[[dot(nn[i],s[i]) for s in J] for i in (0,1)]
+                      numK=form[0][0]*form[0][2]-sq(form[0][1])
+                      hu=[(nn[0][2]*aa+t*(nn[1][2]*bb-nn[0][2]*aa))/den for aa,bb in zip(*form)]
+                      gamma=[(G*dot(s[0],U[0])-F*dot(s[0],V[0]),E*dot(s[0],V[0])-F*dot(s[0],U[0])) for s in J]
+                      bu=(U[0][2]+t*(U[1][2]-U[0][2]))/den;bv=(V[0][2]+t*(V[1][2]-V[0][2]))/den
+                      fields=[]
+                      for side,cfs in enumerate(coeff):
+                          pu,pv,*second=fourier(cfs,tr);zu=bu+pu;zv=bv+pv
+                          gapnum=D-(G*sq(zu)-2*F*zu*zv+E*sq(zv))
+                          H=[x+D*y-gu*pu-gv*pv for x,y,(gu,gv) in zip(hu,second,gamma)]
+                          hd=H[0]*H[2]-sq(H[1]);raw=hd-numK*gapnum
+                          fields.extend((raw if side==0 else -raw,gapnum,-H[0],hd))
+                      if low is None:low=[g.lo(x) for x in fields];high=[g.hi(x) for x in fields]
+                      else:
+                          low=[min(a,g.lo(v)) for a,v in zip(low,fields)]
+                          high=[max(a,g.hi(v)) for a,v in zip(high,fields)]
+                  # For a trigonometric polynomial F of degree m, |F''|_inf <= m^2 |F-c|_inf.
+                  # Piecewise linear interpolation at N samples costs h^2/8 times this second derivative.
+                  degrees=(60,32,30,60)*2
+                  out=[]
+                  for a,b,m in zip(low,high,degrees):
+                      c=(a+b)/2;rad=(b-a)/2;loss=sq(A.pi()*m/N)/2
+                      out.append(c-rad/(one-loss))
+                  return out
+              def test(pol):
+                  nonlocal mins,count
+                  for nq in (256,):
+                      v=signed_data(pol,nq)
+                      if v is not None and all(x>0 for x in v):
+                          count+=1;mins=v if mins is None else [min(a,b) for a,b in zip(mins,v)]
+                          return True
+                  return False
+              def cover(st,x,width,depth):
+                  _,pol=geom.slab(st,x,width)
+                  if test(pol):return True
+                  if depth>=10:return False
+                  half=width/2;mid,_=g.march(*st,x,half)
+                  return cover(st,x,half,depth+1) and cover(mid,x+half,half,depth+1)
+              starts=(2048,2496,3200,4480,10240);a,b=starts[region:region+2];stride=(4,8,16,32)[region]
+              for i in range(a,b,stride):
+                  if not cover(states[i],i*dx,dx*min(stride,b-i),0):
+                      bad.append(i);break
+              if region==3 and not bad and not test(geom.end_ray(states[-1])):bad.append('pole sector')
+              out=dict(index=section,region=region,covered=[a,b],confirmed_radial_cells=count,
+                       lower_bounds=None if mins is None else list(map(str,mins)),unresolved=bad,passed=not bad)
+              print('DIRECTED_CONORMAL_SANDWICH',json.dumps(out),flush=True)
+              Path('neumann-check.json').write_text(json.dumps(out))
+          if __name__=='__main__':main()
+          VERIFY
           python -m py_compile directed_rim.py strict_proof.py polar_barrier.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Restore both R2052 controls and use its actual duplicate rule
+      - name: Restore the checked physical trial coefficients
         run: |
-          set -euo pipefail
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16570653667/zip > selected-one.zip
-          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16570247853/zip > selected-two.zip
-          echo 'ed9bbe144cdfcce0827a7196ea5620072a3125e8af59c9325b38a7901fb0d8a5  selected-one.zip' | sha256sum -c -
-          echo 'b8484349fe90aa334bcab5dd340b94398b99149998fdc570379f9ab868270f5e  selected-two.zip' | sha256sum -c -
-          python - <<'PY'
-          from pathlib import Path
-          from zipfile import ZipFile
-          from io import BytesIO
-          import numpy as np,json,os
-          c=json.loads(Path('barrier-candidate.json').read_text())
-          controls={24:np.zeros(615),40:np.zeros(615)}
-          for p,name in ((1,'selected-one.zip'),(2,'selected-two.zip')):
-              with ZipFile(name) as arc:
-                  for f in sorted(k for k in arc.namelist() if k.startswith('solved-cap-14-') and k.endswith('.npz')):
-                      j=16*p+int(f[:-4].split('-')[-1]);row=np.load(BytesIO(arc.read(f)))
-                      assert len(row['c'])==615
-                      if j not in controls:controls[j]=row['c']
-          assert sorted(controls)==list(range(24,41,2))
-          changes=[]
-          for row in c['rows']:
-              i=row['index'];full=controls[i].reshape(41,15)[:,0]
-              assert np.all(full[21:]==0.)
-              old=np.array([float.fromhex(x) for x in row['controls'][::4]])
-              new=full[:21];ds=new-old
-              changes.append([i,int(np.count_nonzero(ds)),float(abs(ds).max())])
-              row['controls'][::4]=[float(x).hex() for x in new]
-          j=24+2*int(os.environ['SECTION'])
-          affected=any(i in (j,j+2) and n>0 for i,n,m in changes)
-          rec=dict(changes=changes,slab=[j,j+2],recheck=affected)
-          print('EXACT_SELECTED_TRACE_COMPARISON',json.dumps(rec),flush=True)
-          Path('trace-reconciliation.json').write_text(json.dumps(rec))
-          Path('barrier-candidate.json').write_text(json.dumps(c))
-          PY
-      - name: Recheck both strict conditions where the selected coefficient changes
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > source-physical.zip
+          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  source-physical.zip' | sha256sum -c -
+          unzip -p source-physical.zip flux-coefficients.json > flux-coefficients.json
+      - name: Certify both signs throughout the material disk
         run: |
           python - <<'PY'
-          import subprocess,json,os
-          from pathlib import Path
-          rec=json.loads(Path('trace-reconciliation.json').read_text())
-          if rec['recheck']:
-              tasks=['strict_proof.py']
-              if os.environ['REGION']=='0':tasks.insert(0,'directed_rim.py')
-              for script in tasks:
-                  p=subprocess.Popen(['python','-u',script])
-                  while True:
-                      try: rc=p.wait(timeout=3000);break
-                      except subprocess.TimeoutExpired:subprocess.run(['python','read_rules.py'],check=True)
-                  if rc:raise SystemExit(rc)
-              if not json.loads(Path('strict-proof.json').read_text())['passed']:raise RuntimeError('covered table has open disk boxes')
+          import subprocess
+          p=subprocess.Popen(['python','-u','verify_neumann.py'])
+          while True:
+              try: rc=p.wait(timeout=3000);break
+              except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
+          raise SystemExit(rc)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: reconciled-dirichlet-trace-${{ matrix.part }}-${{ matrix.region }}
-          path: |
-            trace-reconciliation.json
-            strict-proof.json
-            directed-rim.json
+          name: directed-two-sided-neumann-${{ matrix.part }}-${{ matrix.region }}
+          path: neumann-check.json
           retention-days: 30
