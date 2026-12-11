@@ -1423,7 +1423,12 @@ def continue_released_initial_and_moving_axes(root, auxiliary, output):
             from r940_repair_the_measured_focal_and_ordered_contact_sites_of_the_complete_fifth_sphere_with_broad_temporal_world_jets import main as repair_broad
             if not pole_repair or not report.get('corrected_cartesian_pole'):
                 raise ValueError('the actual pole and its completed full-cap comparison are required')
-            repair_broad(registered,cylinder,times,bank.RNEW,field,output);return
+            retained=None
+            if os.environ.get('FIFTH_CAP_COUPLED_CONTACTS')=='1':
+                found=list(auxiliary.rglob('actual-curvature-and-chord-repairs-at-the-restored-fifth-sphere-pole.json'))
+                if len(found)!=1:raise ValueError('exactly one four-layer physical archive is required')
+                retained=found[0]
+            repair_broad(registered,cylinder,times,bank.RNEW,field,output,retained);return
         if prior and prior.get('completed'):
             write(prior);continue_initial(prior);return
         hints=[]
