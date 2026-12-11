@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1ac59b487a5e43c18cf81d235354df718c1dcf36
+Latest README comparison: 69ba2ec7a392019b2e1bc16ba81ca2714beb52df
 
 ### 当前真实闭族与缺口
 
@@ -42,3 +42,5 @@ Latest README comparison: 1ac59b487a5e43c18cf81d235354df718c1dcf36
 [R2010](results/R2010-three-quarter-orbits-without-an-equatorial-mirror.md) 无赤道镜面的四分相位全欧氏下界。两个二维凸问题各由至多三轨见证，端情形精确，另有任意纬圈与两极的显式筛。
 
 [R1941](results/R1941-one-transport-angle-for-the-moving-frames-of-the-counterturn.md) Matrix and quaternion bounds transfer a single short chord into constraints on a common material parallel angle. Later frame data alone exclude upright flats through .06. The R1925 arms survive the finite test.
+
+[R1945](results/R1945-sixteen-circular-saddle-strips-in-the-thick-counterturn-and-two-free-variations.md) A two-parameter diagonal cut preserves the R1929 motion and full thickness. Near upright, sixteen genuine saddle patches have fixed metrics, area and integrated mean curvature are constant, and the full area form is registered. Eight patches recur at both terminal configurations.
