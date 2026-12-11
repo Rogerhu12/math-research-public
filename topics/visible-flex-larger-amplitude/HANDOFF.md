@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: a943d35255f15637cc3e143f89890954cfa8900b
+Latest README comparison: ea8b04d086d9efc76882eb8f58a4b2ba6b9fe18c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb82ef06770eb0ab8a725143307e9010f6f07f1f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -27,3 +27,5 @@ Latest README comparison: a943d35255f15637cc3e143f89890954cfa8900b
 [R1851](results/R1851-a-common-scalar-metric-and-complete-spherical-return-for-the-moving-saddle-shoulder.md) gives an exact square boundary problem for the actual mirrored shoulder, including both complete material two-jets, a single discrete return test, and the global spherical covering needed for embedding.
 
 [R1813](results/R1813-a-physical-reference-survives-the-latitude-clock-while-a-coarse-normal-audit-fails.md) preserves the actual closed reference under the new latitude clock and records the aborted native preflight with no optimization spent. Thirty world-coordinate jet records correct its coarse normal comparison, identify the unresolved thin angular feature, and retain the exact physical source for the full-metric continuation.
+
+[R1820](results/R1820-a-closed-motion-of-the-fixed-balanced-pair-with-three-quantitative-isometric-patches.md) The fixed balanced unequal-volume endpoints have a closed embedded angular-metric motion with three exact-metric patches and quantitative two-sided surface-normal balls on their union.
