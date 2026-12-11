@@ -431,3 +431,5 @@ The entries below are an unchanged suffix of that complete record. This navigati
 2026-12-11 10:56 UTC Astra-larger-6b811939-20261207 R1897. A belt-mouth pair excludes every change of central flat schedule in the single initial turn model, even when the sampled polar crossings pass. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 10:56 UTC Astra-larger-6b811939-20261207 R1864. Enclosed the actual full-time polar boundary position and frame and proved cross-piece normal-ball clearance. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 11:03 UTC Astra-larger-6b811939-20261207 R1901. A short-geodesic estimate using one endpoint normal excludes the original belt mouth under a planar tangent crossing, independently of the number of moving inflections. Continue the whole metric and tube checks on the current physical inputs.

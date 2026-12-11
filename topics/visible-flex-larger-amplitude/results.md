@@ -195,3 +195,5 @@
 - [R1897](results/R1897-a-belt-mouth-obstruction-survives-arbitrary-changes-of-the-central-flat-schedule.md) A belt label and its neighboring meridian mark require more than one percent length change whenever the departure bend switches sign through a long straight. This includes arbitrary central flat schedules in the R1885 profile class.
 
 - [R1864](results/R1864-a-quantitative-developed-boundary-and-cross-piece-clearance-for-the-true-polar-cap.md) bounds true cap rim position and frame errors by $.00501$ and $.00292$, and proves cap-to-waist clearance $>.916938$.
+
+- [R1901](results/R1901-planar-counterturns-at-the-original-belt-mouth-fail-an-endpoint-normal-test.md) A sharp lower chord estimate for zero net turning and a one-normal bound for short geodesics exclude the original mouth data even with arbitrarily many planar bends up to a signed tangent crossing.

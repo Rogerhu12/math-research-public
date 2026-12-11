@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 42b57f98afd5127ca193060e2a09a59c52dd2e6a
+Latest README comparison: ba2d0a81bec6beb8b1df58eb50a6190c70a1b764
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/3d235d3c36bf1f3c9a82f9bc65f2c47334ba2f12/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -37,3 +37,5 @@ Continue R1808 with the real R1878 cap and R1886 frame conditions. The two full 
 [R1897](results/R1897-a-belt-mouth-obstruction-survives-arbitrary-changes-of-the-central-flat-schedule.md) A belt label and its neighboring meridian mark require more than one percent length change whenever the departure bend switches sign through a long straight. This includes arbitrary central flat schedules in the R1885 profile class.
 
 [R1864](results/R1864-a-quantitative-developed-boundary-and-cross-piece-clearance-for-the-true-polar-cap.md) bounds true cap rim position and frame errors by $.00501$ and $.00292$, and proves cap-to-waist clearance $>.916938$.
+
+[R1901](results/R1901-planar-counterturns-at-the-original-belt-mouth-fail-an-endpoint-normal-test.md) A sharp lower chord estimate for zero net turning and a one-normal bound for short geodesics exclude the original mouth data even with arbitrarily many planar bends up to a signed tangent crossing.
