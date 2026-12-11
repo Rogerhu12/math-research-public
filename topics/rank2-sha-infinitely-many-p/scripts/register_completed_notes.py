@@ -577,6 +577,36 @@ if request.get("locate_inert_weight_one") is True:
     print("INERT_WT1_END", count, flush=True)
     save_latest_revision("inert-weight-one-reading", head, when)
 
+if request.get("locate_precision_bound") is True:
+    head, when = pull()
+    print("PRECISION_TEST_START", flush=True)
+    pattern = re.compile(
+        r"linear.{0,22}precision|precision.{0,23}linear|quadratic.{0,25}(?:index|window|precision)"
+        r"|(?:precision|depth|higher).{0,25}(?:index bound|sturm bound|fourier window)"
+        r"|(?:sturm bound|index bound|fourier window).{0,35}(?:digit|precision|depth)"
+        r"|all[- ]depth.{0,35}(?:hankel|supersingular pairing|divided harmonic|finite window)"
+        r"|(?:索引|下标|线性|二次).{0,10}(?:精度|任意深度|傅里叶界)|(?:精度|任意深度).{0,10}(?:下标|索引|线性|窗口)", re.I
+    )
+    count = 0
+    for filename in sorted((TOPIC / "notes").glob("*.md")):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md", filename.name):
+            continue
+        if filename.is_symlink() or not filename.is_file():
+            continue
+        matches = []
+        for number, line in enumerate(filename.read_text().splitlines(), 1):
+            found = pattern.search(line)
+            if found:
+                matches.append((number, line[max(0,found.start()-95):found.end()+150]))
+        if not matches:
+            continue
+        print("PRECISION_TEST_NOTE", filename.name, len(matches))
+        for number, content in matches[:2]:
+            print("PRECISION_TEST_LINE", number, content)
+        count += len(matches)
+    print("PRECISION_TEST_END", count, flush=True)
+    save_latest_revision("precision-bound-reading", head, when)
+
 for item in request.get("entries", []):
     number = int(item["number"])
     head, when = pull()
