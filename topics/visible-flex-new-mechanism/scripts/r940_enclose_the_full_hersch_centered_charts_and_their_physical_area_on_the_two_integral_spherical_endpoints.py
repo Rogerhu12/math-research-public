@@ -11,9 +11,10 @@ L=18
 PAD=5e-12
 
 
-def table(degree,coeff):
-    a=arb.pi()/32
-    trig=[((a*i).cos(),(a*i).sin()) for i in range(N)]
+def table(degree,coeff,nodes=None):
+    node_count=N if nodes is None else nodes
+    a=2*arb.pi()/node_count
+    trig=[((a*i).cos(),(a*i).sin()) for i in range(node_count)]
     # Exact integer/rational Legendre polynomial coefficients by Bonnet's recurrence.
     pol=[[arb(1)],[arb(0),arb(1)]]
     for j in range(1,degree):
@@ -21,7 +22,7 @@ def table(degree,coeff):
         for i,b in enumerate(pol[j-1]):t[i]-=j*b
         pol.append([b/(j+1) for b in t])
     deriv=lambda a:[i*b for i,b in enumerate(a) if i]
-    cs=[[dy(v) for v in row] for row in coeff];out=np.empty((N,N,9))
+    cs=[[dy(v) for v in row] for row in coeff];out=np.empty((node_count,node_count,9))
     for i,(ct,st) in enumerate(trig):
         rings=[[[arb(0) for b in range(9)] for s in (0,1)] for m in range(degree+1)];idx=0
         for j,P in enumerate(pol):
@@ -38,9 +39,9 @@ def table(degree,coeff):
                         rings[m][1-k][b+6]+=(1 if k else -1)*az*v
                     idx+=1
                 q=qd
-        for j in range(N):
+        for j in range(node_count):
             for b in range(9):
-                val=sum(x[b]*trig[(j*m)%N][0]+y[b]*trig[(j*m)%N][1] for m,(x,y) in enumerate(rings))
+                val=sum(x[b]*trig[(j*m)%node_count][0]+y[b]*trig[(j*m)%node_count][1] for m,(x,y) in enumerate(rings))
                 out[i,j,b]=mass.sm(val)
     return out
 
