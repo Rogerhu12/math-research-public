@@ -38,9 +38,9 @@
 
 ## C exact jet extension
 
-[第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：初径<2.065，末材宏余>.00252292，去标见证>.30944491。14结点真场目前实测三Gram .62363814、焦1.09191086、普通足1.05543840、柱足超.00537457。两块Gram三维回填最佳非零1/32焦1.24799；凸包内初帽全时共荷的12次比较未取代原场。恢复两路全部新热点，用同一初度量联解20592个空间与时间位置系数，每步另网验并回收拒足。
+[第五球全时真场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#全部时间结点的八个实际物理步)：初径<2.065，末材宏余>.00252292，去标见证>.30944491。20,592个位置系数八步均接受；末次独网半倍率的完整谱.61655394、焦1.05326157、普通足1.04147775、柱超额.005374571。后继从该组真实保存系数改共同初形和早期场，一切晚场仍对同一新初g核价。
 
-[双坡Hu真帽全材位移](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#a-single-rigid-comparison-on-the-whole-sphere-when-the-lower-cap-is-fixed)：原手性初物、注册外段固定、题管与全时1ppm下，固定镜像下帽即可取同一竖移−.625，使整个任意上帽运动 δmat<.810≤.30D₀；不需高度窗。15841点、31520面全过。固定中心反演下帽用同一−.5，18个原余点对全部固定下片真足全过，同样无高度窗。两独立动帽若一片下探.225，另一片与它的镜像无标Hausdorff差必≥.09；差≤1e−7仍排宏。双动中央反演实物已越过有标窗：上下帽直移得.83835，跨帽弦仅.00165；奇环境旋转给.95723，焦159.73、谱296.08。两末件几何均失败。
+[双坡Hu](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-initial-diameter-and-material-points-on-the-rounded-side)：2.70≤初径<2.702590。上下动帽直移与奇环境旋转均过有标宏，跨帽弦仅.001647/.032526，完整谱、管均失败。固定外段的.270高度窗已封；两固定下帽的无高度门原核用了名义半径1.35的硬侧点，正在只用两条真材料边圈及真下帽重验。
 
 ## D cap　Bour 环面的共同度量
 
