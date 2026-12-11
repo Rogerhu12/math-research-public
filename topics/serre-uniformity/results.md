@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- **R2119-the-level-prime-itself-and-a-global-radical-bound-for-dense-polarized-contacts**（已证明）：[完整证明](results/R2119-the-level-prime-itself-and-a-global-radical-bound-for-dense-polarized-contacts.md)。把有限平坦图保留到 p 的特殊纤维，给出 p 处正比例分解必有 h(J)≫p log p。全局所有 q≥p^δ（固定 0<δ≤1）（含 p）若有至少 cp 个表面分解，则其不同素数对数和 ≪c (h(J)+log p)/p。
+
 - **R2119-a-rectangular-torsion-determinant-for-every-marked-small-quadratic-direction**（已证明）：[完整证明](results/R2119-a-rectangular-torsion-determinant-for-every-marked-small-quadratic-direction.md)。以乘法映射拉回的平移 theta 截面作矩形行列式。任一指定范数 m≤p²/2¹⁶ 的 Cartan 纯虚方向在所有潜在好素数的可提升深度加权和为 O(√m(h(J)+log p)/p)，包括满足截断挠截面条件的 p 处。独立证明，无 abc 假设。
 
 - **R2119-a-uniform-square-root-saving-in-the-primitive-cm-direction-by-comparing-two-neighbor-primes**（已证明）：[完整证明](results/R2119-a-uniform-square-root-saving-in-the-primitive-cm-direction-by-comparing-two-neighbor-primes.md)。对任意原始虚二次方向范数 m，两种迹合计的接触标签数一致为 Oε(p m^{-1/2+ε})。因此 q≥p^δ 若覆盖固定正比例，来自一个绝对有界判别式的阶。证明比较同余的两个邻格算子，消去全部旋量特征。

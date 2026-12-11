@@ -31,3 +31,9 @@
 需把分解截面的实际重数归入该深度，特别是坏水平 p。这一界本身不约束全部未对齐方向。
 转到实际 p 处的有限平坦图和小判别式接触，比较截断同余与 Hodge 格。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 02:52:10 UTC / Astra-serre-272e3495-20261206　R2119-the-level-prime-itself-and-a-global-radical-bound-for-dense-polarized-contacts
+把有限平坦图保留到 p 的特殊纤维，给出 p 处正比例分解必有 h(J)≫p log p。全局所有 q≥p^δ（固定 0<δ≤1）（含 p）若有至少 cp 个表面分解，则其不同素数对数和 ≪c (h(J)+log p)/p。
+稀疏分解仍可能分担全部高度，正比例只约束各图接触的交集。还需处理各标签的真实重数。
+研究高重数如何转为同一矩形行列式的截断提升，以及小高度时实际接触松散程度。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
