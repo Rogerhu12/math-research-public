@@ -439,3 +439,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.588.** [A second projective period using a new common factor on the two sides of inversion](results/R57-588.md). 记 G(a,j)=W(fa/n)，固定旧射线且 n̄/n≡−j mod a。其值只依赖 j mod a；固定 j 时在互素范围内又只依赖 a 模 4(N(j)−1) 的射影类。通过另选公因子使两个中间分母同时合格，覆盖全部原单位下标。
 
 - **R57.589.** [The smaller determinant modulus with no restriction at odd factors of the discriminant](results/R57-589.md). 两允许分子只须各与 j 在高斯环互素。分子范数可任意碰到 N(j)−1，也可在共轭方向碰到 j。公因子的构造给出精确的行列式模数 (N(j)−1)/(8d)，比前式小 32d 倍。
+
+- **R57.590.** [Exact translation support and the vanishing of the unit inversion parameter](results/R57-590.md). 令 D=8dN(A)，m=D/gcd(D,2Im n)。旧算子在平移基上恰支撑于 E[m] 或其显式半格平移，系数模均为 1/m。故 W(A/n)=O(m)，且 8dA 整除 2Im n 时值为零。倒数参数 j 为单位的四边形全部是零值。
