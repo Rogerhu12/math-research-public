@@ -486,6 +486,24 @@ if request.get("check_lang_identity") is True:
     save_latest_revision("lang-identity-check", head, when)
 
 # Check the complete Jacobi symbols only inside this Actions job.
+if request.get("check_marked_theta_jet_overlap") is True:
+    import hashlib
+    head, when = pull()
+    check_path = TOPIC / "scripts/check_marked_theta_jet_overlap.py"
+    for dependency in (check_path, check_path.with_name("check_original_fixed_prime_euler_budgets.py")):
+        tracked = git("cat-file", "-t", "HEAD:" + str(dependency.relative_to(ROOT))).stdout.strip()
+        if tracked != "blob" or dependency.is_symlink():
+            raise ValueError("expected tracked theta coefficient checks")
+    checked = subprocess.run(["python3", str(check_path)], cwd=ROOT,
+                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                             timeout=600)
+    print("MARKED_THETA_VERIFICATION_BEGIN", flush=True)
+    print(checked.stdout.decode(), flush=True)
+    print("MARKED_THETA_VERIFICATION_SHA256", hashlib.sha256(checked.stdout).hexdigest(), flush=True)
+    print("MARKED_THETA_VERIFICATION_END", flush=True)
+    checked.check_returncode()
+    save_latest_revision("marked-theta-jet-overlap", head, when)
+
 if request.get("check_jacobi_lang") is True:
     head, when = pull()
     check_path = TOPIC / "scripts/check_jacobi_lang.py"
