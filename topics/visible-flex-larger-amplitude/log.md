@@ -281,3 +281,5 @@
 2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2150. Enclose all three components on the R2151 sphere using the free-coupled-shoulder workflow. The whole metric test passes. Continue the curvature enclosure and the fixed-reference solve. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2040. Two real polar cap families repair the measured signed-curvature flux excess on the balanced front, with the same metric and incoming tensor. The independent fine cap has positive graph/convexity margins but nonzero disk residual. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-11 21:24 UTC Astra-larger-6b811939-20261207 R2237. Certified signed first- and second-derivative differences from R2118 on all 576 radial cells, 12 material-angle sectors and 12 physical-time subintervals. The shoulder and disk radial Hessian components stay below .04048 and 1.338. Continue the whole metric and tube checks on the current physical inputs.

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 13eb9e4376b8502eb52078d78bfefc06d188153e
+Latest README comparison: 353d4a167d0bce5b2ed0f625d1e690eaaf9b7ec2
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb684b82f920e96bfe81ecac75c726c0e2ce65b6/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -23,3 +23,5 @@ Latest README comparison: 13eb9e4376b8502eb52078d78bfefc06d188153e
 [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) For the R2151 physical sphere at all times, all material points and all tangent directions the relative Gram error is below .38 ppm on the shoulder and .03 ppm on the disk.
 
 [R2040](results/R2040-changing-the-physical-polar-cap-removes-the-measured-balanced-flux-excess.md) With the same incoming Cauchy data, actual free polar height changes reduce the midpoint signed capacity ratio from 1.03910 to .97484. The disk equation still needs correction.
+
+[R2237](results/R2237-the-full-second-derivative-difference-on-the-fixed-fine-sphere.md) encloses the full difference of spatial first and second derivatives on the fixed fine sphere in every native radial cell, including the regular polar limits.
