@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2171（An exponential gap for all integral jets and the exact real distance of every simultaneous character）**。两型整格在归一化导数范数下有指数间隙。全体整数射流中指数界内只有次数至多十五的多项式，固定有限个普通条件即压成原截面一线。任意实泛函到第一对偶格的距离由这条线上的取值确定到指数小误差。对任意所保留的研究素数集算出全部最短代表分布及覆盖半径。[完整证明](results/R2171-an-exponential-gap-for-all-integral-jets-and-the-exact-real-distance-of-every-simultaneous-character.md)。
+
 - **R2170（The whole original residual Tate–Shafarevich group in one degree-square reflection field with the smallest possible rank gain）**。E225 每充分大分裂 p 和指定原 Sha[p] 偶维 s 子空间（含全群）在一个 p² 次反射域内恰为完整 WC 限制核。s 条孤立方向各一份真点，其余零。对任意容许的非交换 p 群扩张也有 $(p-1)\log_p|\mathrm{cap}|\le\operatorname{rank} E(B)-2$，构造达到等号。[完整证明](results/R2170-the-whole-original-residual-tate-shafarevich-group-in-one-degree-square-reflection-field-with-the-smallest-possible-rank-gain.md)。
 
 - **R2169（The true inert weight reflection and the carry-free transport of the complete mixed angular table）**。对原 E225 混合表取有理迹得到完整反射矩 $M_{-i}=M_i=M_i^p$，零矩读原惯性首位。用纠正 sigma 的 Newton 族将互补楔积搬到固定权、所有块与任意进位，共振差商在 $p^k\mid d,a$ 时以 $p^{k+1}$ 精度恢复完整原导。删对角的同一有理 Gram 矩阵在所选 $p+1\mid r$ 的坏首位秩至多 $\lceil(p+1)/12\rceil$。[完整证明](results/R2169-the-true-inert-weight-reflection-and-the-carry-free-transport-of-the-complete-mixed-angular-table.md)。
