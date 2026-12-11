@@ -448,3 +448,9 @@ p 非立方的分裂反向素数仍有根选择，需同先前固定单位的符
 二惰性 v₂J=8 时原点方向取决于粗斜率和第一正系数，仍须证明它与实际 CM 和的行列式在某一位非零。
 把全部系数嵌入和极点处的深度条件合用，寻找对于同一变化三次域和原始点有效的上界。
 临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
+
+2026-12-11 14:41:20 UTC / Astra-serre-272e3495-20261206　R2119-simultaneous-reconstruction-and-the-total-exceptional-depth-at-every-true-pole-from-one-standard-binary-line
+二挠标准重数一时，真极点处由同一参考点各嵌入对数比恢复 Tate 参数。用有限群角色投影的迹逐嵌入刻画首项分母，无任一嵌入可恢复的极点总质量至多 p(p−1)log(p(p+1)/(p−1))。
+可恢复的素数仍须合计控制。每个局部方向能算出深度并不能限制可能出现的素数。
+用 Eichler–Shimura 关系在各真极把相应比较点送入形式群，以代数点代替对数比值做乘积公式。
+本次在本地部分克隆核对 README 并逐条推送。
