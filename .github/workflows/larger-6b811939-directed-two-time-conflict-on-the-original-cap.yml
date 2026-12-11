@@ -1,0 +1,200 @@
+name: Certify the true two-time metric conflict at one marked cap location
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-directed-two-time-conflict-on-the-original-cap.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  develop:
+    name: Enclose the original two physical tangent lengths
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        level: ["0"]
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      SECTION: "0"
+      WORD: "0"
+      PART: waist
+      LEVEL: ${{ matrix.level }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Pull the actual reference and check all three README blobs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
+          cd "$RUNNER_TEMP/physical-reference"
+          until git pull --rebase origin main; do sleep 12; done
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
+          test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
+          test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48807783067
+          github-token: ${{ github.token }}
+          name: clock-resonant-0.25-48807783067
+          path: ${{ runner.temp }}/frozen-centre
+      - name: Restore the exact original section-two producer and evaluate the unchanged motion
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/frozen-centre"
+          gh api /repos/Rogerhu12/math-research-public/git/blobs/959dde563cc05fc49b942b74e94a800c636497ec --jq .content | base64 -d > original-literal.json
+          test "$(git hash-object original-literal.json)" = 959dde563cc05fc49b942b74e94a800c636497ec
+          python - <<'RESTORE_LITERAL'
+          from pathlib import Path
+          import json
+          obj=json.loads(Path("original-literal.json").read_text())
+          assert set(obj)=={"coupled.py","fixed_dirichlet_cap.py","cap_rim.py"}
+          for name, source in obj.items():Path(name).write_text(source)
+          RESTORE_LITERAL
+          python -m pip install --quiet 'python-flint==0.8.0' 'sympy==1.14.0' 'numpy==2.2.6' 'scipy==1.15.3' 'jax[cpu]==0.4.38'
+          cat > certified_pair.py <<'CERTIFIED_SOURCE'
+          """Directed two-time material witness on the original degree-21 resonant disk."""
+          import io,json,math,os
+          from fractions import Fraction as F
+          from pathlib import Path
+          import numpy as np
+          from flint import arb as A,ctx
+          from scipy.optimize import brentq
+          import coupled as c
+          import actual_endpoints as ep
+          import directed_geometry as g
+          ctx.prec=192
+          def ar(v):
+              if isinstance(v,A):return v
+              q=F(v);return A(q.numerator)/q.denominator
+          def ab(x):
+              if not x.is_finite():raise ArithmeticError('nonfinite interval')
+              return x
+          def bounds(x):
+              x=ab(x);return [math.nextafter(float(x.lower()),-math.inf),math.nextafter(float(x.upper()),math.inf)]
+          def interval(a,b):return ab(a.union(b))
+          def symmetric_disk_pair(rad,q,L,d,base):
+              r,k,u,p,px=base;w=u+p/2;a=1+2*p/u;up=p*p-px/2-u*u
+              j=(2*p*w-(up+px/2))/(L*u);h=r*r*k
+              cq,sq=q.cos(),q.sin();C,S=(2*q).cos(),(2*q).sin()
+              def raw(e):
+                  U=(1+e*h*a*C,-e*h*a*S/2,r*(-L/u+e*k*j*C))
+                  V=(-ar('1.5')*e*h*S,ar(1),-2*e*r*k*w*S/L)
+                  a1,b1,z=[rad*x+y for x,y in zip(U,V)]
+                  return [a1*cq-b1*sq,a1*sq+b1*cq,z]
+              e=interval(ar('.332'),ar(float(.332)))
+              pp=raw(e);mm=raw(-e)
+              b=interval(ar('.004'),ar(float(.004)));s=(1+b*b).sqrt();l=(1+b*b+d*d).sqrt()
+              # The average under material q -> q+pi and ambient (x,y,z)->(-x,-y,z) removes the odd cross terms exactly.
+              return [(l*pp[0]+d*mm[0])/s,pp[1],(b*b*mm[2]+pp[2])/s],[(l*mm[0]+d*pp[0])/s,mm[1],s*mm[2]]
+          
+          def jac(j,a,b,x,y):
+              # x=(T-1)/2, y=(T+1)/2.
+              return sum((math.comb(j+a,i)*math.comb(j+b,j-i)*x**(j-i)*y**i for i in range(j+1)),ar(0))
+          def den(t,p):
+              bb=[ar(1)]+[(3*ar(float(v)).tanh()).exp() for v in p]
+              return sum((v*math.comb(10,i)*t**i*(1-t)**(10-i) for i,v in enumerate(bb)),ar(0))
+          def weights(t,ts,p):
+              for i,z in enumerate(ts):
+                  if t==z:return [ar(int(i==j)) for j in range(len(ts))]
+              d=den(t,p);out=[]
+              for i,v in enumerate(ts):
+                  a=den(v,p)/d
+                  for j,u in enumerate(ts):
+                      if j!=i:a*=((t-u)/(v-u))
+                  out.append(a)
+              return out
+          def walk(state,x,end,n):
+              h=(end-x)/n
+              for i in range(n):
+                  state,_=g.march(*state,x+i*h,h)
+              return state
+          def run():
+              c.npar=10
+              ar0=c.get_file(16539471788,'3b557c5ad81404635f5dda00b078f72cef66bd8ea7a102839497063e0d167053')
+              a=np.load(io.BytesIO(ar0.read('coupled-state.npz')),allow_pickle=False)
+              D,M,K=map(int,a['config'][:3]);assert (D,M,K)==(28,25,14) and int(a['paid'])==11
+              phi=a['controls'][-10:];ts=list(map(lambda x:ar(float(x)),a['ts']))
+              temporal=a['controls'][:-10].reshape(len(ts),-1)
+              phys=c.position_space(D,M,K)
+              # Persist the actual finite basis used by this original numerical object.
+              np.savez_compressed('frozen-position-basis.npz',**{('m%d'%i):v for i,v in enumerate(phys)})
+              rr=ar('.9969653386589747');q=ar('1.292106655911931');rad=ar('.57425')
+              tt=[ar(1),ar('.4058960795336999')]
+              x0=ar('3.2');state=walk((ar(1),ar(0),ar(0)),ar(0),x0,8192)
+              R=1/state[0];target=state[0]/rr
+              xc=brentq(lambda x:c.geom.sol.sol(x)[1]-np.log(float(rr)*c.geom.R),3.2,3.4,xtol=8e-15)
+              mid=ar(float(xc));chosen=None
+              for width in ('2e-13','1e-12','5e-12','3e-11','2e-10','1e-9'):
+                  dx=ar(width);lo=mid-dx;hi=mid+dx
+                  left=walk(state,x0,lo,32);right=walk(state,x0,hi,32)
+                  if not (left[0]<target and right[0]>target):continue
+                  _,box=g.march(*left,lo,hi-lo)
+                  if not box[1]>0:continue
+                  chosen=width;break
+              if chosen is None:raise ArithmeticError('original radius root not isolated')
+              GG,Gp,_,tan,xbox=box;u=Gp/GG;r=R*rr
+              k=ep.h_at(xbox,tan)*g.square(GG);p=g.B*g.phi_val(0,tan);px=g.B*g.phi_val(1,tan)
+              base=(r,k,u,p,px)
+              L=interval(ar(F('.2415')*(1+F.from_float(ep.PARAMETERS[0][3]))),ar(float(c.L)))
+              d=interval(interval(ar('0.00000294301450533'),ar('0.0000029430145053315812')),
+                         interval(ar(float(c.d)),ar(float(2.9430145053315812e-6))))
+              pp,mm=symmetric_disk_pair(rad,q,L,d,base)
+              Rphys=interval(R,ar(float(c.geom.R)));y2=rr*rr;slots=c.sep(phys);rows=[]
+              for t in tt:
+                  W=weights(t,ts,phi)
+                  control=[sum((wi*ar(float(v)) for wi,v in zip(W,col)),ar(0)) for col in temporal.T]
+                  tangent=[x+t*(y-x) for x,y in zip(pp,mm)]
+                  for h,sl in enumerate(slots):
+                      start=sl.start or 0
+                      for m in c.modes(phys,h):
+                          P=phys[m];n=P.shape[1]
+                          f=(m*q).sin() if h%2 else (m*q).cos()
+                          fp=m*(m*q).cos() if h%2 else -m*(m*q).sin()
+                          word=control[start:start+n]
+                          for i in range(K):
+                              z=jac(i,0,m,y2-1,y2)
+                              zp=(i+m+1)*jac(i-1,1,m+1,y2-1,y2) if i else ar(0)
+                              ry1=rr**(m-1) if m else ar(0)
+                              U=(m*ry1*z+2*rr**(m+1)*zp)/Rphys;V=ry1*z/Rphys
+                              amplitude=sum((ar(float(e))*v for e,v in zip(P[D+1+i],word)),ar(0))
+                              tangent[h]+=(rad*U*f+V*fp)*amplitude
+                          start+=n
+                  rows.append(tangent)
+              ga,gb=[sum((x*x for x in row),ar(0)) for row in rows]
+              order=1 if gb>ga else -1 if ga>gb else 0
+              if not order:raise ArithmeticError('directional time order unresolved')
+              witness=order*(gb-ga)/(ga+gb)*1000000
+              out=dict(y='.9969653386589747',q='1.292106655911931',t1='1',t2='.4058960795336999',
+                       regular_frame_tangent=['.57425','1'],root_width=chosen,x=bounds(xbox),R=bounds(R),time_1=bounds(ga),
+                       time_2=bounds(gb),two_time_lower_ppm=bounds(witness),exceeds_one=bool(witness>1),
+                       time_tangent_bounds=[[bounds(v) for v in row] for row in rows])
+              Path('directed-pair.json').write_text(json.dumps(out,allow_nan=False))
+              print('CERTIFIED_PAIR',json.dumps(out,allow_nan=False),flush=True)
+          if __name__=='__main__':run()
+          CERTIFIED_SOURCE
+          python -u certified_pair.py
+          wc -c certified_pair.py frozen-position-basis.npz directed-pair.json
+          sha256sum certified_pair.py frozen-position-basis.npz directed-pair.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: certified-cap-time-pair-${{ matrix.level }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/frozen-centre/certified_pair.py
+            ${{ runner.temp }}/frozen-centre/directed-pair.json
+            ${{ runner.temp }}/frozen-centre/frozen-position-basis.npz
