@@ -213,3 +213,5 @@
 - [R2036](results/R2036-free-polar-heights-and-the-complete-fitted-rim-increment.md) Actual free cap heights and outer controls were solved together. Correctly restoring the whole boundary increment gives fourfold half-time Gram errors .43281 and .43790.
 
 - [R2225](results/R2225-three-adaptive-spline-fits-at-twenty-times-of-the-fixed-fine-sphere.md) fits three adaptive spatial refinements at twenty times of the byte-pinned fixed fine sphere; the three held-out peak errors are 2.8810, 1.9700 and 1.8027 parts per billion.
+
+- [R2229](results/R2229-full-time-curvature-on-three-complete-annuli-of-the-fine-sphere.md) certifies both principal curvatures below 3.0229 throughout three whole native annuli, at every material angle and time of the exact fine sphere.

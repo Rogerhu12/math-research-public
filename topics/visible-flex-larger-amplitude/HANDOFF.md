@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d99d755f336e1b5210ee3a40f271c5f9a3554b57
+Latest README comparison: d4ba65f5bd1cada82be492b95cfa39f31978ba2b
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/07bb7ad8e4d3a3cdeb4caef40f37cad7f2a45813/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2118](results/R2118-one-ppm-on-a-single-thick-closed-motion.md) uses one degree-25 closed sphere. Tube and Gram are checked on the same object. The outstanding condition is continued reduction on the fixed initial metric as the mesh, frequencies and time grid are refined. Use scripts/r2118 and the linked R2114 input. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -63,3 +63,5 @@ Latest README comparison: d99d755f336e1b5210ee3a40f271c5f9a3554b57
 [R2036](results/R2036-free-polar-heights-and-the-complete-fitted-rim-increment.md) Actual free cap heights and outer controls were solved together. Correctly restoring the whole boundary increment gives fourfold half-time Gram errors .43281 and .43790.
 
 [R2225](results/R2225-three-adaptive-spline-fits-at-twenty-times-of-the-fixed-fine-sphere.md) fits three adaptive spatial refinements at twenty times of the byte-pinned fixed fine sphere; the three held-out peak errors are 2.8810, 1.9700 and 1.8027 parts per billion.
+
+[R2229](results/R2229-full-time-curvature-on-three-complete-annuli-of-the-fine-sphere.md) certifies both principal curvatures below 3.0229 throughout three whole native annuli, at every material angle and time of the exact fine sphere.
