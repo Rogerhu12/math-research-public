@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-an-explicit-logarithmic-layer-and-at-most-nineteen-original-combinations-for-every-depth",
+  "summary": "在附三和 p 处标架的四元数图上计非回退路，m≥4log_r p+2log_r(2+log_r p)+8 即可同时恢复完整局部格和异常剩余。取此首个上界层，至多 19 个原标记组合在每个深度都够，辅助曲线超奇异时至多 9 个。",
+  "gap": "类群商的下界仍在随 p 增大的域上，须继续压缩基域和提高检测分歧的效率。",
+  "more": "尝试投影到较小的晶体标记图，利用不同末边导数直接张满剩余域的条件缩短截断长度。",
+  "msg": "Quantify the local span by the framed graph and bound the global inputs by nineteen"
+ }
+]
