@@ -30,11 +30,9 @@
 
 ## C exact jet extension
 
-第五球初帽 $D_0<2.065$，全腰曲率半径 $>.206423$；末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。[整腰与旧114禁标](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。
+第五球真实初径 $D_0<2.065$，全腰曲率半径 $>.206423$。末材宏超 $.3D_0$ 至少 $.00252292$，去标见证 $>.30944491$。[整腰](results/R940-the-signed-changing-waist-of-the-fifth-sphere-has-a-free-registration-path-and-rolling-width-test.md)。[正确极点与现有九层帽](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)的独立新时材网报谱差 .630766、焦比1.073413、普通两足比1.071678。新[物理修正](scripts/r940_repair_the_measured_focal_and_ordered_contact_sites_of_the_complete_fifth_sphere_with_broad_temporal_world_jets.py)同时移动双足和足法架。全时1ppm和整管仍缺。
 
-[第五球真实极点与两帽](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md)：还原初极XYZ与逐时平移后，两极相隔约2.01至2.12，旧重合已撤。现整帽零复制峰为谱差 .619807、焦比1.079361、普通足1.046745，完整三向步降谱至 .604534 时焦升1.216915。新[宽紧支物理修正](scripts/r940_repair_the_measured_focal_and_ordered_contact_sites_of_the_complete_fifth_sphere_with_broad_temporal_world_jets.py)接真实六喷及两端足，全时1ppm和整管仍缺。
-
-[闭合Hu双模球](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)单坡固定外壳的任两帽未达 .30D；[第二外坡](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)已配正则2、3模。两外向活动帽的参考 $D<2.894012$, reach≥.29；各自旋转时同一非零倾平盘用双点消全刚姿可证去标正距，真实有限物的谱和材幅另价。
+[双坡Hu闭球](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md)有端频2、3的匹配。微小闭体实证reach≥.29、谱误≤.592ppm、去标距正，但材幅不足。父第15件全部匀弧相位的材幅≤.133240，所需≥.81。四个真物均有 $D_0<2.774474$。497列八步物在独立网上谱差 .095641，双签较小者 .089283；新整物放开极盘倾角及中心。在既定双坡径规上，任逐纬空间圆实现于1ppm只能给材幅<.029805，须有实质非圆纬线。
 
 ## D cap　Bour 环面的共同度量
 
