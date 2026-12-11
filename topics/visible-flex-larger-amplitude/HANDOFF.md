@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: af01bd166bffd825277f44678ff931f45d063bb3
+Latest README comparison: 070a9b6bd699adcce78395df8fbce66b01873089
 
 ### 当前真实闭族与缺口
 
@@ -37,3 +37,5 @@ Latest README comparison: af01bd166bffd825277f44678ff931f45d063bb3
 [R2070](results/R2070-exact-angular-projection-on-the-whole-domain-with-a-thick-isometric-waist.md) Conditional angular projection with the extra spatial half-turn. The original application to the unprojected R2046 is withdrawn. Verify the geometry on a symmetric input independently.
 
 [R2022](results/R2022-two-independent-hemispheres-in-the-quarter-turn-metric-problem.md) Four asymmetric closed-body solves have large measured quarter-turn witnesses. The two independent Gram fields and the actual principal curvatures fail.
+
+[R1993](results/R1993-positive-curvature-at-the-crossing-and-exact-transmission-to-both-arms.md) A shared product metric replaces the developed crossing with positive curvature. The cap has global two-point normal inequalities of radius 1.0002 and the two arms close by an explicit scalar shot. Three finite screens select broad parameter ranges.
