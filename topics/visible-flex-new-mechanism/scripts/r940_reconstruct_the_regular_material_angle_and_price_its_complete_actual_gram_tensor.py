@@ -72,7 +72,7 @@ def analyze(cfg,seed,local,t,angles,subdiv):
         ta=d["wa"].reshape(n,m)+delta
         tu=d["wu"].reshape(n,m).copy()
         raw,raw_jac=metric(d,ta.ravel(),tu.ravel())
-        r=np.sqrt(2*(d["A"]-d["z"])).reshape(n,m)
+        r=np.sqrt(2*d["delta"]).reshape(n,m)
         width=cfg["polar_cutoff"]/2
         z=np.clip((r-width)/width,0.,1.)
         tau=1-z*z*z*(10-15*z+6*z*z)
