@@ -7,75 +7,6 @@ permissions:
   contents: read
   actions: read
 jobs:
-  read200:
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: simplex-audit-*
-          run-id: 48886670953
-          github-token: ${{ github.token }}
-          merge-multiple: true
-          path: ${{ runner.temp }}/readout
-      - name: Read the completed calculation of audit section eleven
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/readout"
-          gh api repos/Rogerhu12/math-research-public/actions/jobs/150343010696/logs > eleven.log
-          python - <<'PY'
-          import json,re,hashlib
-          from pathlib import Path
-          rows=[]
-          for line in Path('eleven.log').read_text().splitlines():
-              m=re.search(r'\bTHREE_AUDIT ([0-9].*)$',line)
-              if m:
-                  a=m.group(1).split()
-                  rows.append([int(a[0]),*map(float,a[1:])])
-          assert len(rows)==108
-          p=Path('audit-11.json')
-          p.write_text(json.dumps(rows,allow_nan=False))
-          assert hashlib.sha256(p.read_bytes()).hexdigest()=='0d095ca126826f84c3149881d41c92fc4a51fafa4d5bc82c7fa92622a3354d12'
-          PY
-      - name: Measure all spectra and identify the remaining physical contact phases
-        run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/readout"
-          python - <<'PY'
-          from pathlib import Path
-          import json,hashlib
-          paths=sorted(Path('.').glob('audit-*.json'))
-          assert len(paths)==16
-          allrows=sorted([r for p in paths for r in json.loads(p.read_text())])
-          assert all(r[0]==i for i,r in enumerate(allrows))
-          assert all(a[1]<b[1] for a,b in zip(allrows,allrows[1:]))
-          peaks=[]
-          for j in (2,3,4,5):
-              i=max(range(len(allrows)),key=lambda i:allrows[i][j])
-              peaks.append(dict(i=i,time=allrows[i][1],value=allrows[i][j]))
-          exact=[r for r in allrows if r[1]==5/256]
-          digest=hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest()
-          print('ALL_TIME_AUDIT',json.dumps(dict(n=len(allrows),peaks=peaks,three_contact=exact,sha256=digest),separators=(',',':')))
-          for j in (3,4):
-              for lo,hi in [(0,.125),(.125,.25),(.25,.5),(.5,.75),(.75,1.)]:
-                  a=max((r for r in allrows if lo<=r[1]<=hi),key=lambda r:r[j])
-                  print('MAX_ON_WINDOW',j,lo,hi,a[1],a[j])
-          PY
   prepare:
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -106,7 +37,7 @@ jobs:
           github-token: ${{ github.token }}
           merge-multiple: true
           path: ${{ runner.temp }}/data/nodes
-      - name: Define the physical affine extensions and their solver
+      - name: Define the componentwise material position fields and their solver
         run: |
           cd "$RUNNER_TEMP/data"
           cat > affine.py <<'AFFINE'
@@ -200,11 +131,105 @@ jobs:
               print('STRETCH_SECTION',stage,section,len(rec),*[float(a[:,k].max()) for k in [2,3,4]],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]))
           AFFINE
-          python -m py_compile affine.py
-          sha256sum affine.py
+          cat > axial.py <<'AXIAL'
+          """Coordinatewise physical mixtures of three registered fourth-level positions."""
+          import json,hashlib,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.optimize import linprog
+          import joined as J
+          import curved as C
+          import three as T
+          from affine import words
+          
+          def packed_self(a):
+              return T.pack(a@C.transpose(a))
+          
+          def packed_cross(a,b):
+              return T.pack(a@C.transpose(b)+b@C.transpose(a))
+          
+          def candidate(w):
+              # Every column is an exact dyadic point of the corresponding simplex.
+              return np.column_stack([T.vertex(v) for v in w.reshape(3,3).T])
+          
+          def displacement(x,B):
+              return np.einsum('ia,inpa->npa',x,B,optimize=True)
+          
+          def cost(r):
+              return float(max(T.envelope(r).max(),T.envelope(-r).max()))
+          
+          def solve(F,B,start):
+              # Anchor every quadratic step at the registered incumbent. Polarization then avoids
+              # subtracting two independently rounded large whole Gram matrices in a cutting plane.
+              x=candidate(start);den=1.e9
+              preliminary=T.pack(C.residual(F)*1000.)
+              def residual(d):return preliminary+den*(packed_cross(F,d)+packed_self(d))
+              initial=cost(residual(displacement(x,B)));history=[]
+              simplex=np.zeros((3,10))
+              for a in range(3):simplex[a,a:9:3]=1.
+              for it in range(3):
+                  anchor=x.copy();da=displacement(anchor,B);Fa=F+da;r=residual(da)
+                  upper=cost(r);best=x.copy();lower=0.;R=[];rhs=[]
+                  for exchange in range(65):
+                      delta=displacement(x-anchor,B);linear=r+den*packed_cross(Fa,delta)
+                      pos=linear+den*packed_self(delta);neg=-linear
+                      now=float(max(T.envelope(pos).max(),T.envelope(neg).max()))
+                      if now<upper:upper=now;best=x.copy()
+                      if upper-lower<2.e-6:break
+                      for sign,V,base in ((1.,pos,Fa+delta),(-1.,neg,Fa)):
+                          vals=T.envelope(V);ids=np.argpartition(vals,-8)[-8:]
+                          for k in ids:
+                              ph=.5*np.arctan2(2*V[2,k],V[0,k]-V[1,k])
+                              v=np.array([np.cos(ph),np.sin(ph)])
+                              direction=np.array([v[0]**2,v[1]**2,2*v[0]*v[1]])
+                              g=2*sign*den*(v@base[k])[None,:]*np.einsum('p,ipa->ia',v,B[:,k])
+                              R.append([*g.ravel(),-1.])
+                              rhs.append(float(np.sum(g*x)-direction@V[:,k]))
+                      sol=linprog([0.]*9+[1.],A_ub=np.vstack([simplex,R]),b_ub=[1.]*3+rhs,bounds=[(0.,1.)]*9+[(0.,None)],method='highs',options=dict(primal_feasibility_tolerance=1.e-9,dual_feasibility_tolerance=1.e-9))
+                      if not sol.success:break
+                      lower=max(lower,float(sol.fun));x=candidate(sol.x[:9])
+                  x=candidate(best)
+                  if cost(residual(displacement(x,B)))>cost(r):x=anchor
+                  history.append([upper,lower])
+              val=cost(residual(displacement(x,B)))
+              assert val<=initial+1.e-7
+              return x,initial,val,history
+          
+          def run(stage,sec):
+              ts0,ws=words('simplex-*.npz','nodes','x')
+              fit=stage=='fit'
+              if not fit:_,W=words('axial-*.npz','axial','m')
+              ts=ts0 if fit else np.unique(np.r_[ts0,(np.arange(1024)+.419)/1024.,.5*(1.-np.cos(np.pi*np.arange(129)/128))])
+              L,curve,L4,paths=T.geometry()
+              A,O,D=J.grid(J.coords(207,145,157,.341) if fit else J.coords(265,181,191,.707),L,L4)
+              saved=[];times=[];rows=[]
+              for i,t in enumerate(ts):
+                  if i%16!=sec:continue
+                  f=O.baseline(t)+O.real(curve(t));B=np.asarray([D.real(p(t)) for p in paths])
+                  F=C.tangent(A,f);BB=np.array([C.tangent(A,b) for b in B])
+                  old=np.array([np.interp(t,ts0,col) for col in ws.T]);start=np.tile(old[:,None],(1,3))
+                  if fit:
+                      x,before,after,h=solve(F,BB,start) if t else (start,0.,0.,[])
+                      saved.append(x.ravel());times.append(t)
+                  else:
+                      x=np.array([np.interp(t,ts0,k) for k in W.T]).reshape(3,3)
+                      before=1000*C.size(C.residual(F+displacement(start,BB)))
+                      after=1000*C.size(C.residual(F+displacement(x,BB)))
+                      h=[]
+                  now=f+np.einsum('ia,i...a->...a',x,B,optimize=True)
+                  v=1000*C.size(C.residual(C.tangent(A,now)))
+                  assert abs(v-after)<4.e-6 and np.max(x.sum(axis=0))<=1.+5.e-16 and np.min(x)>=0.
+                  rows.append([int(i),float(t),float(before),float(v),float(C.curvature(now)),x.ravel().tolist(),h])
+              file=Path('axial-%s-%02d.json'%(stage,sec));file.write_text(json.dumps(rows,allow_nan=False))
+              if fit:np.savez_compressed('axial-%02d.npz'%sec,t=times,m=saved)
+              print('AXIAL',stage,sec,len(rows),*[max(r[j] for r in rows) for j in (2,3,4)],hashlib.sha256(file.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(sys.argv[1],int(sys.argv[2]))
+          AXIAL
+          python -m py_compile affine.py axial.py
+          sha256sum affine.py axial.py
       - uses: actions/upload-artifact@v4
         with:
-          name: stretch-source
+          name: axial-source
           path: ${{ runner.temp }}/data/
   fit:
     needs: prepare
@@ -233,21 +258,21 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: stretch-source
+          name: axial-source
           path: ${{ runner.temp }}/data
-      - name: Evaluate the same physically stretched orbit
+      - name: Evaluate the coordinate mixtures of the physical directions
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u affine.py fit ${{ matrix.part }}
+          python -u axial.py fit ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: stretch-fit-${{ matrix.part }}
+          name: axial-fit-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/aff-fit-*.json
-            ${{ runner.temp }}/data/aff-*.npz
+            ${{ runner.temp }}/data/axial-fit-*.json
+            ${{ runner.temp }}/data/axial-*.npz
   audit:
     needs: fit
     runs-on: ubuntu-latest
@@ -275,25 +300,25 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: stretch-source
+          name: axial-source
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          pattern: stretch-fit-*
+          pattern: axial-fit-*
           merge-multiple: true
-          path: ${{ runner.temp }}/data/stretch
-      - name: Evaluate the same physically stretched orbit
+          path: ${{ runner.temp }}/data/axial
+      - name: Evaluate the coordinate mixtures of the physical directions
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u affine.py audit ${{ matrix.part }}
+          python -u axial.py audit ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: stretch-audit-${{ matrix.part }}
+          name: axial-audit-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/aff-audit-*.json
+            ${{ runner.temp }}/data/axial-audit-*.json
   summary:
     needs: audit
     runs-on: ubuntu-latest
@@ -313,7 +338,7 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          pattern: stretch-audit-*
+          pattern: axial-audit-*
           merge-multiple: true
           path: ${{ runner.temp }}/data
       - name: Compare both maps on the common independent materials and phases
@@ -322,7 +347,7 @@ jobs:
           python - <<'PY'
           import hashlib,json
           from pathlib import Path
-          paths=sorted(Path('.').glob('aff-audit-*.json'))
+          paths=sorted(Path('.').glob('axial-audit-*.json'))
           assert len(paths)==16
           rows=sorted(r for p in paths for r in json.loads(p.read_text()))
           assert all(i==r[0] for i,r in enumerate(rows))
