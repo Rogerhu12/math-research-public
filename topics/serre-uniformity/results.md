@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-uniform-relative-height-for-divisibility-of-all-local-norms**](results/R2119-a-uniform-relative-height-for-divisibility-of-all-local-norms.md) 已证明。原射影塔任一局部起点 i 上，对每个接收素数 t，统一再升 2l+1 层就使整个局部范数像可被 p^l 整除。第二主层非循环时只需 l+1 层。包含挠点坐标，无需接收 Frobenius 无限阶。
+
 - [**R2119-two-common-auxiliary-colors-and-at-most-one-exceptional-pole-for-all-the-ray-depths**](results/R2119-two-common-auxiliary-colors-and-at-most-one-exceptional-pole-for-all-the-ray-depths.md) 已证明。保持仅涉及真极点的理想，全部 l≤(1/4−ε)log₂p 的关系共用两个辅助颜色。用模 48 的阶奇偶性及混合 Weil 界保证两阶不同。所有关系至多同一真极点例外，且只有 m_q=1 才可能失去精确首项公式。
 
 - [**R2119-exact-contact-at-every-true-pole-for-individual-colors-and-the-recovery-of-a-common-parameter**](results/R2119-exact-contact-at-every-true-pole-for-individual-colors-and-the-recovery-of-a-common-parameter.md) 已证明。用任意 J−t 的整数幂消去单色尖阶。每个颜色首个实占行的系数除以 24 后是圆分单位，故在每个真极点取得无例外精确深度，全部单位部分恢复同一个局部参数。给出相应射线主理想与不预知局部标记时恢复定向极点理想的公式。
