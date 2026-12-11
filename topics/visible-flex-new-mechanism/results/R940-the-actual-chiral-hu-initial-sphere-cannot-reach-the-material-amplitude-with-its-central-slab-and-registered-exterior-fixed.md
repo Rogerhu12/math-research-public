@@ -412,3 +412,25 @@ Then \(C_m/\sqrt D\) is the circular average of \((R-b_0\cos\theta)^{-m}\): star
  L=\sum_{k=1}^{8}(-1)^{k+1}\binom{2k}{k}4^{-k}\Delta_0^{2k}C_{2k}.
 \]
 The mass is at least \(2\pi L/\sqrt D\). Exact rational arithmetic gives \(L>0\) and \((2\cdot3.14159 L)^2-(.216462564)^2D>.00000028265\), a contradiction. Use the same test with \((z_0,b_0)=(.065,.443),(.070,.472),(.080,.525),(.100,.614)\) to obtain the four upper radial cutoffs. Their squared comparison margins exceed .00010468, .00010709, .00016473 and .00009117. The first two lower radial cutoffs use the outward ball at the true minimum. [Exact rational evaluation](../scripts/r940_combine_the_off_axis_low_point_and_the_signed_gauss_mass_of_the_chiral_hu_cap.py)
+
+### The entire exterior rolling ball forces a still higher minimum
+
+Under the same hypotheses,
+\[
+ \boxed{z_{\min}>.073845.}
+\]
+Indeed if \(z_{\min}\le.073845\), the preceding mass test already puts the lowest point's horizontal radius below .525. Its whole exterior ball, centered at \(c=(y_h,z_{\min}+r)\), projects strictly inside the true rim because \(.525+.27<1.06\). It is on the positive side of the proper extended disk. At every horizontal position under its lower hemisphere, a downward ray from the interior must hit the original upper cap. These rays miss the added exterior plane. In particular the infimum of \(z-v\cdot x\) over the cap is at most \(c_z-v\cdot c_h-r\sqrt{1+|v|^2}\). If this is strictly below the minimum of \(H-v\cdot x\) on the rim, the same support-plane proof counts the slope towards \(P\).
+
+For a slope \(v=q w,\ |w|=1\), the new slope interval ends at the unique positive solution of
+\[
+ d q-r(\sqrt{1+q^2}-1)=\Delta,\qquad d=R-w\cdot y_h,\quad \Delta=H-z_{\min}.
+\]
+For the exclusion test put \(z_0=.073845,\ \Delta_0=H-z_0\), and evaluate at that smaller depth. All relevant \(d\ge1.06-.525=.535>r\). At this depth the solution is below \(1/\sqrt2\), by substitution into the increasing left side. Implicit differentiation gives \(q_d=-q/(d-rq/\sqrt{1+q^2})<0\) and \(q_{dd}=(-2q_d+r q_d^2/(1+q^2)^{3/2})/(d-rq/\sqrt{1+q^2})>0\). The integrand \(j(d)=1-(1+q(d)^2)^{-1/2}\) is convex decreasing, since the outer function is increasing and convex for \(0\le q\le1/\sqrt2\). Pairing opposite cosines again allows the smallest horizontal radius. Use \(b=.416377970\), which is below \(\sqrt{4r^2-(r+z_0)^2}\).
+
+Set \(a=r-\Delta_0,\ D=d^2+a^2\). Solving \(d\sin\alpha+a\cos\alpha=r\) gives
+\[
+ j(d)=1-\frac{ra+d\sqrt{D-r^2}}{D}.
+\]
+Apply \(t=\tan(\theta/2)\) on the first quadrant. With \(u(t)=(1-t^2)/(1+t^2)\), the integral becomes \(4\int_0^1 [j(R-bu(t))+j(R+bu(t))]/(1+t^2)\,dt\). The integrand is decreasing by the convex pairing. A right-endpoint sum on 16,384 equal subintervals, rounding every square root upward by integer square root and every area term downward to units of \(10^{-18}\), gives the exact lower bound .216465771446372794. This exceeds .216462564. [Integer calculation and all comparison signs](../scripts/r940_combine_the_off_axis_low_point_and_the_signed_gauss_mass_of_the_chiral_hu_cap.py)
+
+This test also combines different actual soft points. Each exterior center \(c_i=Y_i+rN_i\) with \(|c_{i,h}|+r<R\) yields the above slope set with its own \(a_i=c_{i,z}-H\) and \(d_i=R-c_{i,h}\cdot w\). Only centers with \(a_i<r\) contribute. The pointwise maximum of the positive angular integrands gives the area of their **union**, keeping overlap counted once. Thus the same total positive-curvature budget can be evaluated against all depths and normals on an attained candidate. It remains a necessary test for the stated exact world and refinement regime.
