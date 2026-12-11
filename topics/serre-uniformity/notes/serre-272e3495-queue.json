@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-cm-divisor-detected-by-the-fundamental-unit-of-a-variable-cubic-field",
+  "summary": "对任意复三次域且仅一二进位，用最小环类导子的 CM 二同源轨道构造原始 D 配对等于基本单位的 ±12 e w_c h_F 次幂，e 与 p 互素，无须环类迹次数与 p 互素",
+  "gap": "类群项为零时选得一个确有 CM 标准秩一的基本 Eisenstein 商，非整原点在该商非零；整原点仍有同商支撑问题，比较标量和全部极点深度尚无统一上界",
+  "more": "继续联用变量 CM 单位与原始整点单位关系，同时处理 B2 扭迹条件和实际 p 类群",
+  "msg": "Construct a detected CM divisor uniformly over variable cubic fields"
+ }
+]
