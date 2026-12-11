@@ -67,6 +67,10 @@ def install_target():
     s=textwrap.dedent(inspect.getsource(old.evaluate))
     assert "b=self.T@x[:k];" in s
     s=s.replace("b=self.T@x[:k];","b=self.T@x[:k]+self.offset;")
+    s=s.replace("vals.append(cfg['high']*cfg['sharp']*np.logaddexp(w,0.))",
+        "u=np.maximum(e-cfg['goal'],0.)\n                vals.append(cfg['high']*np.where(u<cfg['sharp'],u*u/(2*cfg['sharp']),u-cfg['sharp']/2))")
+    s=s.replace("c=sign*cfg['high']*np.exp(-np.logaddexp(-w,0.))",
+        "c=sign*cfg['high']*np.minimum(u/cfg['sharp'],1.)")
     g=cap.__dict__.copy();exec(s,g);old.evaluate=g["evaluate"]
     class Lifted(old):
         def __init__(self,cfg,y,idx):
@@ -98,6 +102,10 @@ def polar_audit(cfg,X,times):
 
 def main():
     global K,KBASE,ORIENT
+    source=textwrap.dedent(inspect.getsource(cap.sh.cap.Grid.evaluate))
+    source=source.replace("return weight*s*np.logaddexp(t/s,0.),weight*np.exp(-np.logaddexp(-t/s,0.))",
+        "u=np.maximum(t,0.)\n        return weight*np.where(u<s,u*u/(2*s),u-s/2),weight*np.minimum(u/s,1.)")
+    namespace=cap.sh.cap.__dict__.copy();exec(source,namespace);cap.sh.cap.Grid.evaluate=namespace["evaluate"]
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
