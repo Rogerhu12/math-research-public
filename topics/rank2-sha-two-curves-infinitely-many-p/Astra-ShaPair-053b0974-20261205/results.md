@@ -515,3 +515,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.626.** [The exact ramified degree inside the original windows and their unavoidable finite denominators](results/R57-626.md). 每个大分裂素数塔上，投影后第k项的赋值精确为−k+3/φ(l^k)。任意区间和均非零且生成域含次数φ(l^k)的反圆子域，R624和R625单塔所得素位在实际窗口域仍不同。原窗口的有限处分母高度至少与k log l成线性。
 
 - **R57.627.** [Quantitative denominator persistence under moving combinations of conjugates of the original windows](results/R57-627.md). 对每个固定大分裂塔素数l，若共轭指标的范数和小于c(l)·l^(k/r)，r=φ(l−1)/2，则任意π整的单位顶项权和本原共轭权，投影后最多只能改善不足一位的分母赋值。证明直接在椭圆曲线上检验完整卷积。
+
+- **R57.628.** [Nearly minimal simultaneous denominators for complete averages at almost every inert prime, with a common nonzero reduction](results/R57-628.md). 在(X/2,X]删去至多X^(1/2+o(1))个惰性p，同一平方自由B的定向因子同时覆盖每个p及任意两p的完整角度，log NB为最优阶log X·log log X。对指定一或两p的同一非零代数平均给原T/p，绝对高度同阶以内，还可保留任意固定有限组共轭。
