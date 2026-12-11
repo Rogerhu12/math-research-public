@@ -1,4 +1,4 @@
-name: Integrate both Codazzi equations for one scalar field on the fixed initial shoulder
+name: Couple the balanced original endpoint metric to the complete elliptic cap by its free conormal
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -83,7 +83,20 @@ jobs:
           s=textwrap.dedent(y.split("          cat > common_ray.py <<'RAY'\n",1)[1].split("          RAY\n",1)[0])
           pathlib.Path('common_ray.py').write_text(s)
           PY
-          cat > one_field.py <<'FIELD'
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin dd0ee58149a683c563f405e83ea7c2bdb30b670f
+          python - <<'PY'
+          import pathlib,json,subprocess
+          cs='dd0ee58149a683c563f405e83ea7c2bdb30b670f:topics/visible-flex-larger-amplitude/scripts/'
+          def get(p):return subprocess.check_output(['git','-C','source','show',cs+p])
+          pathlib.Path('directed_geometry.py').write_bytes(get('r1600/directed_geometry.py'))
+          for path in ('r1736/selected-endpoint-certificate.json','r1856/fixed-dirichlet-cap-source.json','r1872/whole-radial-cap-source.json'):
+              for name,body in json.loads(get(path)).items():
+                  if name=='fixed_dirichlet_cap.py':
+                      old='d=2.9430145053315812e-6;';assert body.count(old)==1
+                      body=body.replace(old,'d=float(os.environ.get("BALANCED_D","2.9430145053315812e-6"));')
+                  pathlib.Path(name).write_text(body)
+          PY
+          cat > one_field.py <<'HELPERS'
           """Fixed initial Fermi metric. Integrate both Codazzi equations at every trial before fitting Gauss and the marked cap."""
           import os,json,hashlib
           from pathlib import Path
@@ -120,38 +133,6 @@ jobs:
           def primitive(a,u):
               return cumulative_simpson(a,x=u,axis=0,initial=0)
           class System:
-              def __init__(self,C,t,q,u,ref,nr,mm):
-                  self.q=q;self.u=u;self.nr=nr;self.mm=mm;self.ell,self.Q,self.j,self.js,self.kr,self.mr,self.br=ref
-                  l=self.ell;j=self.j;lp=diff(l);self.lp=lp;body=Real(C,t,0.)
-                  zs=body(0.,q);zr=body(L,self.Q);self.start,_=boundary(zs,q)
-                  self.end,_=boundary(zr,q,1+diff(self.Q-q),lp)
-                  es=project(zs,*np.moveaxis(self.start[:,1:],1,0));er=project(zr,*np.moveaxis(self.end[:,1:],1,0))
-                  self.target=er;self.center=np.mean(self.end[:,0],axis=0)
-                  w=u*u*(3-2*u)
-                  z0=(es[:,0]-self.kr[0])*(1-w[:,None])+(er[:,0]-self.kr[-1])*w[:,None]
-                  freq=np.column_stack([np.cos(k*q+s) for k in mm for s in ((0.,) if k==0 else (0.,-np.pi/2))])
-                  radial=(4*u*(1-u))[:,None]*legvander(2*u-1,nr-1)
-                  dz=np.einsum('ur,qa->uqra',radial,freq).reshape((len(u),len(q),-1))
-                  # All Gauss changes are measured relative to the exact initial shape tensors.
-                  # Only the reference numerical quadrature needs converging as its grid refines.
-                  def linear(z,dm0,db0):
-                      U=u[:,None,None];J=j[:,:,None];Jv=(self.js*l)[:,:,None]
-                      dx=diff(z,axis=1);ell=l[None,:,None];ld=lp[None,:,None]
-                      m=(j[0,:,None]**2*dm0+ell*primitive(J*dx,u)-ld*U*J*z+ld*primitive((J+U*Jv)*z,u))/(J*J)
-                      b=(j[0,:,None]*db0+ell*primitive(diff(m,axis=1),u)-ld*U*m+ld*primitive(m,u)+primitive(Jv*z,u))/J
-                      return m,b
-                  m0,b0=linear(z0[:,:,None],(es[:,1]-self.mr[0])[:,None],(es[:,2]-self.br[0])[:,None])
-                  self.zero=np.stack((self.kr+z0,self.mr+m0[:,:,0],self.br+b0[:,:,0]),axis=-1)
-                  dm,db=linear(dz,0.,0.);self.dk=np.stack((dz,dm,db),axis=-2);self.ng=dz.shape[2]
-              def rigid(self,p):
-                  v=p[-3:];R=Rotation.from_rotvec(v).as_matrix()
-                  a=np.linalg.norm(v);X=np.cross(v[:,None],np.eye(3),axis=0);Id=np.eye(3)
-                  J=Id-(.5 if a<1e-7 else (1-np.cos(a))/a**2)*X+(1/6 if a<1e-6 else (a-np.sin(a))/a**3)*(X@X)
-                  loc=self.end.copy();loc[:,0]-=self.center;P=loc@R.T
-                  P[:,0]+=self.center+p[:3]
-                  D=np.zeros((*P.shape,6));D[:,0,:,:3]=Id
-                  for j in range(3):D[:,:,:,3+j]=np.cross(J[:,j],loc)@R.T
-                  return P,D
               def develop(self,tens,jac=False,history=False):
                   ng=self.ng;q=self.q;l=self.ell[:,None,None];x=self.start.copy()
                   B=np.zeros((*x.shape,ng)) if jac else None
@@ -173,86 +154,243 @@ jobs:
                       if jac:B+=h*(A+2*Bb+2*C+D)/6
                       if history:hist.append(x.copy())
                   return x,B,np.asarray(hist)
-              def evaluate(self,c,der=False,actual=False):
-                  ten=self.zero+np.einsum('uqhi,i->uqh',self.dk,c[:self.ng])
-                  k,m,b=np.moveaxis(ten,2,0);old=self.kr*self.br-self.mr**2
-                  ga=k*b-m*m-old;j=self.j;end,RJ=self.rigid(c[-6:])
-                  x,D,hh=self.develop(ten,der,actual)
-                  weights=np.array([5.,2.,2.,2.])[None,:,None]
-                  edge=(x-end)*weights
-                  rim=ten[-1,:,1:]-self.target[:,1:];pcur=abs(k+b)/2+np.hypot((k-b)/2,m)
-                  # This is the curvature of the proposed tensor. Actual curvature is checked
-                  # separately from the developed position at held-out points.
-                  ar=np.sqrt((len(self.u)-1)/2);pole=np.maximum(0.,pcur-3.020)
-                  v=np.concatenate(((j*ga).ravel(),(ar*edge).ravel(),(ar*.65*rim).ravel(),(.7*pole).ravel()))
-                  jac=None
+          HELPERS
+          cat > coupled.py <<'COUPLE'
+          """One common closed endpoint metric, free true polar height and material-frame shoulder coupling."""
+          import os,json
+          from pathlib import Path
+          import numpy as np
+          from scipy.special import eval_jacobi
+          from scipy.interpolate import BarycentricInterpolator,PchipInterpolator
+          from scipy.optimize import brentq
+          from scipy.linalg import cho_factor,cho_solve
+          from numpy.polynomial.legendre import legvander
+          import fixed_dirichlet_cap as cap
+          from whole_radial_cap import radials
+          from one_field import project,base_grid,primitive,System
+          from common_ray import unit,dot,diff,L
+          D0=2.9430145053315812e-6
+          # The only approximation to d_* is the displayed quadrature. It is used once for
+          # the whole movie at both numerical orders. Mesh refinement does not assign a new g.
+          class Actual:
+              def __init__(self,d,sign):self.d=d;self.sign=sign
+              def __call__(self,x,q):
+                  u,lr,z,lk=cap.sol.sol(x);r=np.exp(lr);hh=np.exp(lk+2*lr);T=np.tanh(x);P=cap.p(T);Px=cap.p1(T)
+                  V=P*P-Px/2;ux=V-u*u;w=u+P/2;wx=P*P-u*u;wxx=2*(P*Px-u*ux)
+                  rx=-u*r;rxx=(u*u-ux)*r;hx=-2*P*hh;hxx=(4*P*P-2*Px)*hh
+                  a=r*hh;ax=rx*hh+r*hx;axx=rxx*hh+2*rx*hx+r*hxx
+                  v=hh*w/cap.L;vx=(hx*w+hh*wx)/cap.L;vxx=(hxx*w+2*hx*wx+hh*wxx)/cap.L
+                  arr=np.array([[r,a,v,z],[rx,ax,vx,cap.L*r*r],[rxx,axx,vxx,2*cap.L*r*rx]])
+                  def raw(e):
+                      out=[]
+                      for ix,iq in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]:
+                          r,a,v,z=arr[ix];a=e*a;v=e*v
+                          co=lambda m:np.cos(m*q+iq*np.pi/2)*m**iq
+                          si=lambda m:np.sin(m*q+iq*np.pi/2)*m**iq
+                          out.append(np.stack((r*co(1)+a*(.75*co(1)+.25*co(3)),
+                                              r*si(1)+a*(-.75*si(1)+.25*si(3)),float(iq==0)*z+v*co(2)),axis=-1))
+                      return np.stack(out)
+                  p=raw(.332);m=raw(-.332);b=.004;d=self.d;ss=np.sqrt(1+b*b);cc=np.sqrt(1+b*b+d*d)
+                  X=cc*p[:,:,0]+d*m[:,:,0]
+                  if self.sign==0:return np.stack(((X+b*(m[:,:,2]-p[:,:,2]))/ss,p[:,:,1],(b*X+b*b*m[:,:,2]+p[:,:,2])/ss),axis=-1)
+                  return np.stack(((cc*m[:,:,0]+d*p[:,:,0])/ss,m[:,:,1],(b*X+ss*ss*m[:,:,2])/ss),axis=-1)
+          def mean_root(n,num):
+              xs,ws=np.polynomial.legendre.leggauss(n);q=2*np.pi*np.arange(num)/num
+              def calc(d):
+                  pp,mm=Actual(d,0),Actual(d,1);val=0.
+                  for l,r in ((0.,3.2),(3.2,8.),(8.,18.),(18.,40.)):
+                      for x,w in zip(l+(xs+1)*(r-l)/2,ws*(r-l)/2):
+                          a=pp(x,q);b=mm(x,q)
+                          _,U,V,H,M,Q=a;f=dot(U,V);e=dot(U,U);g=dot(V,V);cr=np.cross(V,U);ar=np.linalg.norm(cr,axis=1)
+                          normal=cr/ar[:,None];nm=unit(np.cross(b[2],b[1]))
+                          nums=g*(dot(H,normal)-dot(b[3],nm))-2*f*(dot(M,normal)-dot(b[4],nm))+e*(dot(Q,normal)-dot(b[5],nm))
+                          val+=w*np.mean(nums/ar)
+                  return val
+              return brentq(calc,1.76e-6,6.68e-6,xtol=5e-15,rtol=1e-13)
+          def primitiveq(y):
+              n=len(y);m=np.fft.fftfreq(n,1/n);m[0]=1.;a=np.fft.fft(y,axis=0);a[0]=0
+              return np.fft.ifft(a/(1j*m.reshape((n,)+(1,)*(y.ndim-1))),axis=0).real
+          def waist(P,M,q,t):
+              p=P(0.,q);m=M(0.,q);U=p[1];v2=dot(p[2][:,:2],p[2][:,:2])
+              def det(a):return a[2][:,0]*a[5][:,1]-a[2][:,1]*a[5][:,0]
+              rate=((1-t)*det(p)+t*det(m))/v2;aa=primitiveq(rate-1);th=np.pi/2+q+aa-aa[0]
+              A=np.stack((np.cos(th),np.sin(th)),axis=1);B=np.stack((-A[:,1],A[:,0]),axis=1)
+              speed=np.sqrt(v2);vs=dot(p[2][:,:2],p[5][:,:2])/speed
+              Tr=np.column_stack((speed[:,None]*A,p[2][:,2]));qq=np.column_stack((vs[:,None]*A+(rate*speed)[:,None]*B,p[5][:,2]))
+              xy=primitiveq(Tr[:,:2]);X=np.column_stack((xy,p[0][:,2]))
+              N=unit(np.cross(Tr,U));h0=dot(unit(np.cross(p[2],U)),p[3]);b0=dot(unit(np.cross(p[2],U)),p[5]);m0=dot(unit(np.cross(p[2],U)),p[4])
+              bnew=dot(N,qq);mn=dot(N,p[4]);hn=(h0*b0-m0*m0+mn*mn)/bnew
+              e=dot(U,U);f=dot(U,p[2]);g=dot(p[2],p[2]);D=e*g-f*f
+              aa=(g*dot(p[3],U)-f*dot(p[3],p[2]))/D;bb=(e*dot(p[3],p[2])-f*dot(p[3],U))/D
+              hh=aa[:,None]*U+bb[:,None]*Tr+hn[:,None]*N
+              zz=np.stack((X,U,Tr,hh,p[4],qq))
+              T=unit(U-Tr*(dot(U,Tr)/dot(Tr,Tr))[:,None]);W=np.cross(T,N);st=np.stack((X,T,W,N),axis=1)
+              return st,project(zz,T,W,N)
+          class Shoulder(System):
+              def __init__(self,P,M,t,q,u,a,b,nr,modes):
+                  self.q=q;self.u=u;self.ell,self.Q,self.j,self.js,self.kr,self.mr,self.br=a
+                  self.lp=lp=diff(self.ell);self.start,es=waist(P,M,q,t)
+                  T=self.start[:,1];est=np.stack((self.kr[0],self.mr[0],self.br[0]),axis=1)
+                  basis=np.column_stack([fn(k*q) for k in modes for fn in ([np.cos] if k==0 else [np.cos,np.sin])])
+                  # Cap trace and conormal are free, so k may vary at the cap.
+                  rad=u[:,None]*legvander(2*u-1,nr-1);dz=np.einsum('ur,qa->uqra',rad,basis).reshape(len(u),len(q),-1)
+                  z=t*(b[4]-self.kr)+(es[:,0]-((1-t)*self.kr[0]+t*b[4][0]))*(1-u[:,None])**2
+                  def cod(v,m0,b0):
+                      A=u[:,None,None];J=self.j[:,:,None];Jv=(self.js*self.ell)[:,:,None];ell=self.ell[None,:,None];ld=lp[None,:,None]
+                      m=(self.j[0,:,None]**2*m0+ell*primitive(J*diff(v,axis=1),u)-ld*A*J*v+ld*primitive((J+A*Jv)*v,u))/(J*J)
+                      b=(self.j[0,:,None]*b0+ell*primitive(diff(m,axis=1),u)-ld*A*m+ld*primitive(m,u)+primitive(Jv*v,u))/J
+                      return m,b
+                  # Remove the fully known exact endpoint interpolation from the quadrature,
+                  # so both endpoints have exactly their analytic tensors in the limit.
+                  kbase=(1-t)*self.kr+t*b[4];mbase=(1-t)*self.mr+t*b[5];bbase=(1-t)*self.br+t*b[6]
+                  dz0=z+self.kr-kbase;mm,bb=cod(dz0[:,:,None],(es[:,1]-mbase[0])[:,None],(es[:,2]-bbase[0])[:,None])
+                  self.zero=np.stack((kbase+dz0,mbase+mm[:,:,0],bbase+bb[:,:,0]),axis=2);dm,db=cod(dz,0.,0.)
+                  self.dk=np.stack((dz,dm,db),axis=2);self.ng=dz.shape[-1]
+                  ep=P(L,self.Q);speed=np.sqrt(dot(ep[2],ep[2]));qp=1+diff(self.Q-q);w=lp/(qp*speed)
+                  if np.max(abs(w))>=1:raise ValueError('invalid conormal')
+                  self.cm=np.column_stack((np.sqrt(1-w*w),-w))
+          def lowbasis(y,q,j,mmax):
+              out=[];r=y[:,None];R=cap.R;ph=q[None,:];z=2*r*r-1
+              def pw(a,j):return a*r**j if a else np.zeros_like(r)
+              for m in range(mmax+1):
+                  for phase in ([0.] if not m else [0.,-np.pi/2]):
+                      ct=np.cos(m*ph+phase);st=np.sin(m*ph+phase)
+                      for jj in range(-1,j):
+                          if jj<0:f=np.ones_like(r);fp=0.;fpp=0.
+                          else:
+                              a=eval_jacobi(jj,0,m,z);ap=(jj+m+1)*eval_jacobi(jj-1,1,m+1,z) if jj else 0.
+                              app=(jj+m+1)*(jj+m+2)*eval_jacobi(jj-2,2,m+2,z) if jj>1 else 0.
+                              f=(1-r*r)*a;fp=(1-r*r)*ap-a;fpp=(1-r*r)*app-2*ap
+                          val=r**m*f;first=pw(m,m-1)*f+2*r**(m+1)*fp
+                          second=pw(m*(m-1),m-2)*f+(4*m+2)*r**m*fp+4*r**(m+2)*fpp
+                          out.append(np.stack((val*ct,first*ct/R,-pw(m,m-1)*f*st/R,second*ct/R**2,
+                                               -(pw(m*(m-1),m-2)*f+2*m*r**m*fp)*st/R**2,
+                                               (pw(m*(1-m),m-2)*f+2*r**m*fp)*ct/R**2)))
+              return np.moveaxis(np.asarray(out),0,-1)
+          class Polar:
+              def __init__(self,y,q,nj,mmax):
+                  pp,mm=cap.endpoints(y,q);X,U,V,*H=pp;E=dot(U,U);F=dot(U,V);G=dot(V,V);D=E*G-F*F
+                  n=unit(np.cross(U,V));m=unit(np.cross(mm[1],mm[2]))
+                  ch1=[(G*dot(h,U)-F*dot(h,V))/D for h in H];ch2=[(E*dot(h,V)-F*dot(h,U))/D for h in H]
+                  ii=[dot(h,n) for h in H];im=[dot(h,m) for h in mm[3:]];self.KD=ii[0]*ii[2]-ii[1]**2
+                  self.left=np.stack((X[...,2],U[...,2],V[...,2],*[h*n[...,2] for h in ii]));self.right=np.stack((mm[0][...,2],mm[1][...,2],mm[2][...,2],*[h*m[...,2] for h in im]))
+                  self.H=lowbasis(y,q,nj,mmax);self.ch1=ch1;self.ch2=ch2
+                  for i in range(3):self.H[i+3]-=ch1[i][:,:,None]*self.H[1]+ch2[i][:,:,None]*self.H[2]
+                  self.rad=radials(y,23,36);self.a=np.arange(37)[:,None]*q[None,:];self.E,self.F,self.G,self.D=E,F,G,D
+              def origin(self,t,cc):
+                  ru=np.einsum('hymj,mj->hym',self.rad,cc)
+                  row=np.stack([v@(np.sin(self.a) if i in (2,4) else np.cos(self.a)) for i,v in enumerate(ru)])
+                  for i in range(3):row[i+3]-=self.ch1[i]*row[1]+self.ch2[i]*row[2]
+                  return row+((1-t)*self.left+t*self.right)/np.sqrt(1-.24*t*(1-t))
+              def state(self,base,v):
+                  return base+np.einsum('hyqi,i->hyq',self.H,v)
+              def res(self,f,der):
+                  z,U,V,a,b,c=f;E,F,G,D=self.E,self.F,self.G,self.D
+                  hu=(G*U-F*V)/D;hv=(E*V-F*U)/D;gap=1-U*hu-V*hv;hd=a*c-b*b
+                  r=hd/self.KD-gap
+                  J=None
                   if der:
-                      dk,dm,db=np.moveaxis(self.dk,2,0);dg=(b[:,:,None]*dk+k[:,:,None]*db-2*m[:,:,None]*dm)*j[:,:,None]
-                      djcur=.5*np.sign(k+b)[:,:,None]*(dk+db)+( ((k-b)/4)[:,:,None]*(dk-db)+m[:,:,None]*dm)/np.maximum(np.hypot((k-b)/2,m),1e-12)[:,:,None]
-                      djcur*=.7*(pole>0)[:,:,None]
-                      size=len(c);B=np.zeros((len(v),size));at=0
-                      for block in [dg,(ar*weights[:,:,:,None]*D),ar*.65*self.dk[-1,:,1:],djcur]:
-                          rows=block.reshape(-1,self.ng);B[at:at+len(rows),:self.ng]=rows
-                          if at==ga.size:B[at:at+len(rows),-6:]=(-ar*weights[:,:,:,None]*RJ).reshape(-1,6)
-                          at+=len(rows)
-                      jac=B
-                  stat=[float(np.max(abs(ga))),float(np.max(np.linalg.norm((x-end)[:,0],axis=1))),float(np.max(abs((x-end)[:,1:]))),float(np.max(abs(rim))),float(np.max(pcur))]
+                      A=self.H;J=(c[:,:,None]*A[3]-2*b[:,:,None]*A[4]+a[:,:,None]*A[5])/self.KD[:,:,None]+2*(hu[:,:,None]*A[1]+hv[:,:,None]*A[2])
+                  return r,J,[float(np.min(gap)),float(np.min(-a)),float(np.min(hd))]
+              def rim(self,f):
+                  ratio=self.F/self.G;s=np.sqrt(self.E-self.F*ratio);return np.stack((f[0,0],-(f[1]-ratio*f[2])[0]/s[0]),axis=1)
+              def rim_j(self):
+                  ratio=self.F/self.G;s=np.sqrt(self.E-self.F*ratio);return np.stack((self.H[0,0],-(self.H[1]-ratio[:,:,None]*self.H[2])[0]/s[0,:,None]),axis=1)
+          class Joint:
+              def __init__(self,sh,disk,rim,t,hi):
+                  self.s=sh;self.c=disk;self.r=rim;self.cb=disk.origin(t,hi);self.rb=rim.origin(t,hi)
+                  self.ng=sh.ng;self.nb=disk.H.shape[-1];self.n=self.ng+self.nb
+              def evaluate(self,v,der=False,actual=False):
+                  s=self.s;d=self.c;ng=self.ng;v1,v2=v[:ng],v[ng:]
+                  ten=s.zero+np.einsum('uqhi,i->uqh',s.dk,v1);k,m,b=np.moveaxis(ten,2,0)
+                  ga=k*b-m*m-(s.kr*s.br-s.mr**2);field=d.state(self.cb,v2)
+                  capR,capJ,pg=d.res(field,der);x,J,hh=s.develop(ten,der,actual)
+                  cm=s.cm;edge=np.stack((x[:,0,2],cm[:,0]*x[:,1,2]+cm[:,1]*x[:,2,2]),axis=1)
+                  rr=self.r.rim(self.r.state(self.rb,v2));cl=edge-rr
+                  ab=np.hypot((k-b)/2,m);pc=abs(k+b)/2+ab;wall=np.maximum(0.,pc-3.012)
+                  gW=s.j;bw=np.sqrt(len(s.u))*.85;fw=np.sqrt(ga.size/capR.size)*.8
+                  chunks=[gW*ga,bw*cl,fw*capR,.45*wall]
+                  r=np.concatenate([v.ravel() for v in chunks]);mat=None
+                  if der:
+                      dk,dm,db=np.moveaxis(s.dk,2,0);a,b1,c,dw=[x.size for x in chunks];mat=np.zeros((len(r),self.n))
+                      mat[:a,:ng]=(gW[:,:,None]*(b[:,:,None]*dk-2*m[:,:,None]*dm+k[:,:,None]*db)).reshape(a,ng)
+                      Q=np.stack((J[:,0,2],cm[:,0,None]*J[:,1,2]+cm[:,1,None]*J[:,2,2]),axis=1)
+                      mat[a:a+b1,:ng]=bw*Q.reshape(-1,ng);mat[a:a+b1,ng:]=-bw*self.r.rim_j().reshape(-1,self.nb)
+                      mat[a+b1:a+b1+c,ng:]=fw*capJ.reshape(-1,self.nb)
+                      ds=.5*np.sign(k+b)[:,:,None]*(dk+db)+(((k-b)/4)[:,:,None]*(dk-db)+m[:,:,None]*dm)/np.maximum(ab,1.e-13)[:,:,None]
+                      mat[-dw:,:ng]=(.45*(wall>0)[:,:,None]*ds).reshape(dw,ng)
+                  stat=[float(np.max(abs(ga))),float(np.max(abs(cl[:,0]))),float(np.max(abs(cl[:,1]))),float(np.max(abs(capR))),float(pc.max()),pg]
                   if actual:
-                      P,T,V,N=np.moveaxis(hh,2,0);U=self.ell[None,:,None]*T;Pq=diff(P,axis=1)
-                      J=j[::2];w=self.u[::2,None,None]*self.lp[None,:,None];Vg=(Pq-w*T)/J[:,:,None]
-                      dz0=dot(T,Vg);dz1=dot(Vg,Vg)-1.;long=dot(T,T)-1
-                      E=dot(U,U);F=dot(U,Pq);G=dot(Pq,Pq);cross=np.cross(Pq,U);a=np.linalg.norm(cross,axis=-1);normal=cross/a[:,:,None]
-                      l2=self.ell[None,:]**2;h=dot(normal,(l2*k[::2])[:,:,None]*N);mm=dot(normal,diff(U,axis=1));bb=dot(normal,diff(Pq,axis=1))
-                      mean=(G*h-2*F*mm+E*bb)/(2*a*a);K=(h*bb-mm*mm)/(a*a)
-                      curvature=abs(mean)+np.sqrt(np.maximum(0,mean*mean-K))
-                      cdf=primitive(abs(j*ga),self.u)*self.ell
-                      gron=primitive(cdf,self.u)*self.ell/j
-                      stat += [float(np.max(abs(z))) for z in (long,dz0,dz1,curvature)]
-                      stat += [float(np.min(dot((P-.331*normal)*[1.5,1.5,1.],normal))),float(np.min(a)),float(np.max(gron)),c[-6:].tolist()]
-                  return v,jac,stat
+                      P,T,V,N=np.moveaxis(hh,2,0);U=s.ell[None,:,None]*T;Pq=diff(P,axis=1);J0=s.j[::2]
+                      vact=(Pq-s.u[::2,None,None]*s.lp[None,:,None]*T)/J0[:,:,None]
+                      G0=dot(T,T)-1;F=dot(T,vact);G=dot(vact,vact)-1
+                      cross=np.cross(Pq,U);a=np.linalg.norm(cross,axis=-1);normal=cross/a[:,:,None]
+                      A,B,C=dot(U,U),dot(U,Pq),dot(Pq,Pq)
+                      h=dot(normal,(s.ell[None,:]**2*k[::2])[:,:,None]*N)
+                      M=dot(normal,diff(U,axis=1));Q=dot(normal,diff(Pq,axis=1))
+                      mean=(C*h-2*B*M+A*Q)/(2*a*a);K=(h*Q-M*M)/a**2
+                      Fz=x[:,0,2];nz=np.min(x[:,3,2]);slopeD=edge[:,1];tr=self.r.rim(self.rb)[:,0]
+                      stat.append([float(np.max(abs(z))) for z in (G0,F,G,abs(mean)+np.sqrt(np.maximum(0,mean**2-K)))])
+                      stat.append([float(np.min(dot((P-.331*normal)*[1.5,1.5,1.],normal))),float(a.min()),float(nz),float(np.max(abs(Fz-tr))),float(np.max(abs(slopeD)))])
+                  return r,mat,stat
+          def setup(d,phase,nr,nq,intn,ncap,nj,mc,shnr,sm):
+              P,M=Actual(d,0),Actual(d,1);u=np.linspace(0,1,2*nr+1);q=2*np.pi*np.arange(nq)/nq
+              a=base_grid(P,u,q,intn);b=base_grid(M,u,q,intn)
+              met=[float(np.max(abs(a[i]-b[i]))) for i in (0,1,2,3)]
+              if max(met)>1e-6 or a[2].min()<.05:raise ArithmeticError(('original endpoint Fermi common chart',met,float(a[2].min())))
+              gnodes=np.polynomial.legendre.leggauss(ncap)[0];y=(gnodes+1)/2
+              disk=Polar(y,q,nj,mc);rim=Polar(np.array([1.]),a[1],nj,mc)
+              hh=np.load('hi/holonomy-cap.npz');tt=hh['time'];w=(-1.)**np.arange(len(tt));w[[0,-1]]*=.5
+              coeff=BarycentricInterpolator(tt,hh['coeff'].reshape(len(tt),37,23),axis=0,wi=w)
+              def build(t):
+                  sh=Shoulder(P,M,t,q,u,a,b,shnr,sm)
+                  hi=coeff(t)
+                  if t in (0,1):hi=np.zeros_like(hi)
+                  return Joint(sh,disk,rim,t,hi)
+              print('ORIGINAL_END_SAME_GEODESICS',phase,met,float(a[2].min()),float(a[0].min()),float(a[0].max()),flush=True)
+              return build
           def run():
-              word=int(os.environ['SECTION']);nx,nq,nr,nt,steps=(32,43,4,7,10) if not word else (48,57,6,9,12)
-              mm=(0,1,2,4,6) if not word else (0,1,2,3,4,6,8)
-              C=np.load('frozen/dyadic-shoulder.npz')['jets']
-              if hashlib.sha256(C.astype('<i8').tobytes()).hexdigest()!=os.environ['PHYSICAL_SHA']:raise ValueError('actual frozen shape')
-              q=2*np.pi*np.arange(nq)/nq;u=np.linspace(0,1,2*nx+1);ts=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2
-              ref=base_grid(Real(C,0,0),u,q,8*nx);records=[];allc=[]
+              word=int(os.environ['SECTION']);dcoarse=mean_root(28,55);dd=mean_root(54,97)
+              print('ONE_BALANCED_METRIC',word,dcoarse,dd,D0,flush=True)
+              if abs(dd-dcoarse)>2e-9 or not 1.76e-6<dd<6.68e-6:raise ValueError('unresolved balanced metric for original signed endpoints')
+              os.environ['BALANCED_D']=str(dd)
+              n,nq,ny,nj,mc,nr,sm,nt,steps=(32,45,21,4,6,4,[0,1,2,4,6],7,11) if not word else (48,61,29,6,8,6,[0,1,2,3,4,6,8],9,14)
+              build=setup(dd,0,n,nq,8*n,ny,nj,mc,nr,sm);ts=(1-np.cos(np.pi*np.arange(nt)/(nt-1)))/2
+              states=[];records=[]
               for i,t in enumerate(ts):
-                  S=System(C,float(t),q,u,ref,nr,mm);c=np.zeros(S.ng+6)
-                  r,J,raw=S.evaluate(c,True);z=np.random.default_rng(32113+i).normal(size=len(c));z/=np.linalg.norm(z);h=1.e-6
-                  pp=S.evaluate(c+h*z)[0];nn=S.evaluate(c-h*z)[0];cal=float(np.max(abs((pp-nn)/(2*h)-J@z))/(1+np.max(abs(J@z))))
-                  if not np.isfinite(cal) or cal>8e-5:raise ValueError(('two-Codazzi and spatial derivative',cal))
-                  hist=[];lm=.0001
-                  for step in range(steps if i else 0):
-                      if step:r,J,_=S.evaluate(c,True)
-                      A=J.T@J;diag=np.maximum(np.diag(A),1.e-5)
-                      d=np.linalg.solve(A+lm*np.diag(diag),-J.T@r);loss=r@r;f0=0.
-                      for f in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125):
-                          rr,_,ss=S.evaluate(c+f*d)
-                          if np.isfinite(rr).all() and rr@rr<loss:
-                              c+=f*d;loss=rr@rr;f0=f;break
-                      lm=max(1e-7,.65*lm) if f0>=.25 else min(500.,lm*2.3)
-                      hist.append([step,f0,float(np.sqrt(loss/len(r))),lm])
-                  rr,_,end=S.evaluate(c,False,True);allc.append(c);records.append([float(t),cal,raw,hist,end])
-                  print('ONE_CODAZZI_FIELD',word,i,cal,end,flush=True)
-              np.savez_compressed('one-field-controls.npz',t=ts,c=allc,modes=mm,nr=nr)
-              # The full fixed-range movie is the PCHIP curve through physical field coefficients,
-              # evaluated independently by rebuilding the same initial geometry on a finer grid.
-              interp=PchipInterpolator(ts,np.stack(allc),axis=0);u2=np.linspace(0,1,4*nx+1);q2=2*np.pi*np.arange(2*nq+1)/(2*nq+1)
-              ref2=base_grid(Real(C,0,0),u2,q2,16*nx);out=[]
+                  j=build(float(t));v=np.zeros(j.n);r,A,raw=j.evaluate(v,True)
+                  rng=np.random.default_rng(190048+i);z=rng.normal(size=j.n);z/=np.linalg.norm(z);eps=1e-7
+                  row=(j.evaluate(v+eps*z)[0]-j.evaluate(v-eps*z)[0])/(2*eps);pred=A@z
+                  cal=float(np.max(abs(row-pred))/(1+np.max(abs(pred))))
+                  if not np.isfinite(cal) or cal>5e-5:raise ArithmeticError(('full coupled cap and shoulder derivative',cal))
+                  lm=.0003;hist=[]
+                  for it in range(steps if 0<i<len(ts)-1 else 0):
+                      if it:r,A,_=j.evaluate(v,True)
+                      B=A.T@A;hess=B+lm*np.diag(np.maximum(np.diag(B),.001))
+                      dv=cho_solve(cho_factor(hess),-A.T@r);loss=r@r;gain=0.
+                      for f in (1.,.5,.25,.125,.0625,.03125,.015625,.0078125,.00390625):
+                          rr,_,st=j.evaluate(v+f*dv)
+                          if min(st[5])>1.e-5 and np.isfinite(rr).all() and rr@rr<loss:
+                              gain=f;v+=f*dv;loss=rr@rr;break
+                      lm=max(lm*.65,3e-7) if gain>=.25 else min(1000.,lm*2.)
+                      hist.append([it,gain,float(np.sqrt(loss/len(r))),lm])
+                  out=j.evaluate(v,False,True)[2];states.append(v);records.append([float(t),cal,raw,out,hist])
+                  print('FREE_CAP_TRUE_SHOULDER_PHASE',word,i,cal,raw,out,flush=True)
+              np.savez_compressed('coupled-cap-shoulder.npz',coeff=states,t=ts,balanced=dd,shoulder_modes=sm,cap_modes=mc)
+              fine=setup(dd,1,2*n,2*nq+1,16*n,2*ny+1,nj,mc,nr,sm);ip=PchipInterpolator(ts,states,axis=0);evals=[]
               for t in (1-np.cos(np.pi*np.arange(2*nt-1)/(2*nt-2)))/2:
-                  S=System(C,float(t),q2,u2,ref2,nr,mm);vv,_,st=S.evaluate(interp(t),False,True);out.append([float(t),st])
-                  print('INDEPENDENT_ONE_FIELD',word,float(t),st,flush=True)
-              Path('one-field.json').write_text(json.dumps(dict(word=word,all=records,independent=out),allow_nan=False))
+                  jj=fine(float(t));st=jj.evaluate(ip(t),False,True)[2];evals.append([float(t),st])
+                  print('CHECK_FIXED_CLOSED_METRIC',word,float(t),st,flush=True)
+              Path('coupled-cap-shoulder.json').write_text(json.dumps(dict(word=word,rootChecks=[dcoarse,dd],phases=records,independent=evals),allow_nan=False))
           if __name__=='__main__':run()
-          FIELD
-          python -m py_compile geodesic_clocks.py common_ray.py one_field.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Restore the exact fixed shoulder coefficient archive
+          COUPLE
+          python -m py_compile *.py
+          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Restore the original high elliptic-cap starting height
         run: |
           python - <<'PY'
           import os,hashlib,zipfile,pathlib,subprocess
-          items=[[16536991791,2987778,"c639d25a1b698a0d7e42843f194cf2d78ae0a0802e7ef135b34b921db480e286","frozen","dyadic-shoulder"]]
+          items=[[16506048369,1594399,"5063c269ad48b4c10b6e00a8fc867953856c8ae363521baab88d4671a7e96815","hi","holonomy-cap"]]
           for item,size,sha,d,pre in items:
               url="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/artifacts/"+str(item)+"/zip"
               z=pathlib.Path(str(item)+".zip")
@@ -263,11 +401,11 @@ jobs:
                   assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
-      - name: Develop the actual nonlinear field, Gauss equation and floating physical cap boundary
+      - name: Couple the actual initial metric to the nonlinear free cap and develop its common-length shoulder
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(["python","one_field.py"])
+          p=subprocess.Popen(["python","coupled.py"])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(["python","read_rules.py"],check=True)
@@ -276,8 +414,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: common-gauss-physical-field-${{ matrix.part }}
+          name: true-balanced-cap-shoulder-${{ matrix.part }}
           path: |
-            one-field.json
-            one-field-controls.npz
+            coupled-cap-shoulder.json
+            coupled-cap-shoulder.npz
           retention-days: 30
