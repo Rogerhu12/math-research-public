@@ -1,0 +1,205 @@
+name: Test a continuous time selector on the fourth refinement of the fixed fine sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-choose-continuous-fourth-level-corrections.yml]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Read the governing changes on the whole material sphere
+        run: |
+          set -eu
+          git clone --quiet --depth=4 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=97126922dbe4be31db601999db9b5932824da4f1
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          git diff --quiet "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+          echo "READ_HEAD $(git rev-parse origin/main)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Check bounded continuous blends against a separate space-time grid
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          gh api repos/Rogerhu12/math-research-public/git/blobs/45e38883f7fb66f37eae1d80cc621f5d0ad2637d --jq .content | base64 -d > higher-source.json
+          test "$(git hash-object higher-source.json)" = 45e38883f7fb66f37eae1d80cc621f5d0ad2637d
+          python -c "import json,pathlib; pathlib.Path('coupled.py').write_text(json.loads(pathlib.Path('higher-source.json').read_text())['coupled.py'])"
+          cat > continuous_selection.py <<'SELECTION'
+          """Test continuous time-dependent convex selection among four saved fixed-initial paths."""
+          import hashlib
+          import io
+          import json
+          from pathlib import Path
+          
+          import numpy as np
+          from flint import arb, arb_mat, ctx
+          import coupled as src
+          
+          
+          def dyadic(x):
+              p,q=float(x).as_integer_ratio()
+              return arb(p)/q
+          
+          
+          def corrected(basis,D,K):
+              X,R=dyadic(src.X),dyadic(src.geom.R)
+              rx,rxx=map(dyadic,src.seam)
+              def cheb(l,side,d):
+                  if d==0:return arb(side**l)
+                  if d==1:return 2*side**(l+1)*l*l/X
+                  return 4*side**l*l*l*(l*l-1)/(3*X*X)
+              J=arb_mat([[cheb(l,s,h) for l in range(6)] for s in (-1,1) for h in range(3)]).inv()
+              result=[]
+              for m,L in enumerate(basis):
+                  assert L.shape[0]==D+K+1
+                  d1=[(m+2*j*(j+m+1))/R for j in range(K)]
+                  d2=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]
+                  rows=[]
+                  for side in (-1,1):
+                      for d in range(3):
+                          active=side==1 or (m%2==0 and d in (0,2)) or (m%2==1 and d==1)
+                          target=([arb(1)]*K,[rx*v for v in d1],[rx*rx*e+rxx*v for e,v in zip(d2,d1)])[d] if side==1 else [arb(0)]*K
+                          rows.append([cheb(l,side,d) if active else arb(0) for l in range(D+1)]+[-v for v in target])
+                  C=J*(arb_mat(rows)*arb_mat([[dyadic(v) for v in row] for row in L]))
+                  A=L.copy()
+                  for j in range(6):
+                      for k in range(A.shape[1]):
+                          v=dyadic(L[j,k])-C[j,k]
+                          a=float(v)
+                          assert abs(v-dyadic(a))<arb(1)/10**13*(1+abs(v))
+                          A[j,k]=a
+                  result.append(A)
+              return result
+          
+          
+          def load_inputs():
+              frozen=src.get_file(16567381659,"7f31054ada06236aa203c5cd5dbae3db5b5651669caa11344d3593d2e7e98865")
+              raw=frozen.read("geometry-spaces.npz")
+              assert hashlib.sha256(raw).hexdigest()=="244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668"
+              cfgs=[(src.d,src.m,src.k),(src.Do,src.Mo,src.Ko),(59,57,32)]
+              with np.load(io.BytesIO(raw),allow_pickle=False) as f:
+                  src.L0,src.Lo,src.Lprev=[corrected([f[f"g{g}_m{m}"] for m in range(M+1)],D,K) for g,(D,M,K) in enumerate(cfgs)]
+              paths=[]
+              for number,sha in [(16568089257,"9efdf2b1bc85fc829a203cb1e6e23ef35b774dccafa088555629d9603a8db84a"),
+                                 (16568123695,"6abf32192a823b1ec028849dc83c3313bd2e1ccb48f231fd86544cc597054979"),
+                                 (16568049043,"85663dce89796f1f20f41a91eaa790ac95e95b6d0580c0bc6ec81459774402e3")]:
+                  z=src.get_file(number,sha).read("coupled-state.npz")
+                  with np.load(io.BytesIO(z),allow_pickle=False) as f:
+                      data,ts=f["U"].copy(),f["t"].copy()
+                      assert not data[0].any() and len(ts)==129
+                      paths.append(src.interp(ts,data))
+              L=src.position_space(74,71,40)
+              np.savez_compressed("fourth-basis.npz",**{f"m{m}":v for m,v in enumerate(L)})
+              return corrected(L,74,40),paths
+          
+          
+          def white(O,A):
+              u=O.a[:,:,None]*A[:,:,1]
+              v=O.d[:,:,None]*(A[:,:,2]-O.c[:,:,None]*A[:,:,1])
+              return np.stack([u,v],axis=-2).reshape(-1,2,3)
+          
+          
+          def gram(U,V):
+              return U@V.swapaxes(-2,-1)
+          
+          
+          def lam(A):
+              return .5*(A[:,0,0]+A[:,1,1]+np.hypot(A[:,0,0]-A[:,1,1],2*A[:,0,1]))
+          
+          
+          FACTORS=(1/32,1/16,1/8,1/4,1/2,3/4,1.)
+          CANDIDATES=np.vstack([a*np.eye(3)[i] for i in range(3) for a in FACTORS])
+          
+          
+          def coefficients(O,B,diffs):
+              W=white(O,B)
+              R=gram(W,W)-np.eye(2)[None,:,:]
+              base=max(lam(R).max(),lam(-R).max())
+              scores=[]
+              for A in diffs:
+                  H=white(O,A);cross=gram(W,H);linear=cross+cross.swapaxes(-2,-1);quad=gram(H,H)
+                  for a in FACTORS:
+                      lo=R+a*linear
+                      scores.append(max(lam(lo+a*a*quad).max(),lam(-lo).max()))
+              gain=np.maximum(base-np.array(scores),0)/(base+1.e-19)
+              ans=[]
+              for power in (2,6):
+                  wt=gain**power
+                  wt/=1.e-18+wt.sum()
+                  ans.append(wt@CANDIDATES)
+              return ans,float(base),float(min(scores))
+          
+          
+          def grids(n,m,q,shift):
+              def clock(k):
+                  u=np.r_[0,(np.arange(k-2)+shift)/(k-2),1]
+                  return np.sort(u)
+              x=.5*src.X*(1-np.cos(np.pi*clock(n)))
+              y=.5*(1+np.cos(np.pi*clock(m)))
+              a=np.pi*clock(q)/2
+              return x,y,a
+          
+          
+          def audit(O,B,diffs,weights):
+              Fs=[B]+[B+sum(c*A for c,A in zip(w,diffs)) for w in weights]
+              out=[]
+              for A in Fs:
+                  r=O.inspect(A,B)
+                  out.append(dict(peak=r["peak"],K=r["K"],where=r["where"],change=r["change"]))
+              return out
+          
+          
+          def main():
+              ctx.prec=256
+              L,paths=load_inputs()
+              fit=src.higher(grids(99,67,73,.5),L,74,40)
+              test=src.higher(grids(203,141,157,.341),L,74,40)
+              ts=np.unique(np.r_[np.linspace(0.,1.,257),.015225383132953851,.2730435313490123,
+                                  .7566990905482439,.5429907,.5915059,.4692779])
+              rows=[]
+              for i,t in enumerate(ts):
+                  vectors=[p(t) for p in paths]
+                  B=fit.baseline(t)
+                  ws,base,best=coefficients(fit,B,[fit.real(v) for v in vectors])
+                  C=test.baseline(t);diffs=[test.real(v) for v in vectors]
+                  out=audit(test,C,diffs,ws)
+                  rows.append(dict(t=float(t),w=[w.tolist() for w in ws],fit_base=base,fit_best=best,audit=out))
+                  if i%20==0:print("WINDOW",i,[v["peak"] for v in out],flush=True)
+              results=[]
+              for k in range(3):
+                  worst=max(rows,key=lambda p:p["audit"][k]["peak"])
+                  results.append(dict(index=k,peak=worst["audit"][k]["peak"],time=worst["t"],
+                                      material=worst["audit"][k]["where"],curvature=max(p["audit"][k]["K"] for p in rows),
+                                      max_changes=np.max([p["audit"][k]["change"] for p in rows],axis=0).tolist()))
+              d=dict(test_times=len(ts),summary=results,all=rows,
+                     basis=hashlib.sha256(Path("fourth-basis.npz").read_bytes()).hexdigest())
+              Path("selection.json").write_text(json.dumps(d,separators=(",",":"))+"\n")
+              print("CONTINUOUS_SELECTION",json.dumps(results),flush=True)
+              print("BASIS",d["basis"],"REPORT",hashlib.sha256(Path("selection.json").read_bytes()).hexdigest(),flush=True)
+          
+          
+          if __name__=="__main__":
+              main()
+          SELECTION
+          python -u continuous_selection.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fine-sphere-continuous-fourth-level-selection
+          path: |
+            ${{ runner.temp }}/selection.json
+            ${{ runner.temp }}/fourth-basis.npz
+          if-no-files-found: error
