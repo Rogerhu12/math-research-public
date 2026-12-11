@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c4ca7697a68061386a07796b6769e3b105d25fcb。
+最近已读公开根与本题 README 的提交：2a5f0062c0e0bb8449ed5b7a8000bf7234189a0f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [对角反射半路径](results/R940-an-oblique-reflection-half-path-retains-anisotropy-and-can-exchange-extreme-waist-radii.md) 镜向可交换任意两腰标，中心可留斜一谐波和非脐极。任一末段腰谐波在变时，两个明定内时至少一个兼得两项位移。
 
-[第三对闭球全域3.25ppm](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md) 356172叶无余，D₀<2.989、两端管≥.299、两号材签>.89992111275、去标异像。已接整时管增厚及实际面积修正。
+[第三对全域3.25ppm端物](results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md)的[固定初面积配准](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#fixed-initial-density-on-the-third-pair-and-the-cost-of-keeping-latitude-circles) 49钟面积误<1.67e−12、平均联络误<6e−10，完整谱峰4.19645在v=.002529。转向角依赖的径向配准与中时真改物。
 
 [斜腰中心实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#oblique-center-with-a-genuinely-nonzero-first-arclength-harmonic) 中心斜谐波.115728，9盘价.006567、33钟.033351，焦1.15351。已改用无迹极喷联解真中时。
 
