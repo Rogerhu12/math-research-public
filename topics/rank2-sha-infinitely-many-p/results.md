@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1999（Arbitrarily many original inert first digits in one classical marked Petersson projection）**。当 r=d(p+1) 且 d 落在 Hasse 窗内，同一经典 Petersson 投影除 p 的约化精确读出原研究素数的第一位。Maynard 筛给任意多同时可读的惰性研究素数，原坏假设在每处多给一个分子因子。[完整证明](results/R1999-arbitrarily-many-original-inert-first-digits-in-one-classical-marked-petersson-projection.md)。
+
 - **R1998（A fixed weight-two Euler calculation at split exterior primes for the entire marked projection）**。分裂外素数的两次真实 Euler 返回，把第一层投影化为固定权二 Petersson 周期及单位 Frobenius 根的显式函数。每个旧射线及单一分量的模素第一位由迹变量的至多一次分子给出。[完整证明](results/R1998-two-fixed-weight-two-euler-returns-at-every-regular-split-exterior-prime-of-the-marked-projection.md)。
 
 - **R1997（Exterior integrality and genuine split-prime divisibility of the same marked Petersson projection in varying weight）**。同一变权经典 CM 投影在明确的惰性 Hasse 窗及分裂普通分支处整。固定旧射线上的分裂外素数给原投影分子真实整除；在一串研究素数上，累积分子因子超过其任意固定幂。[完整证明](results/R1997-simultaneous-exterior-integrality-and-split-prime-divisibility-of-the-same-marked-cm-projection.md)。
