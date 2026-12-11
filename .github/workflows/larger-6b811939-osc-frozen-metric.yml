@@ -1,4 +1,4 @@
-name: Certify projected turning on every corrected material cap rim
+name: Enclose the repaired Darboux subsolution on the whole physical polar disk
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        part: [3]
+        region: [0, 1, 2, 3]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -19,6 +20,7 @@ jobs:
       PHYSICAL_SHA: 7c1a6e89ea71e968785f77f6037b421e261f02ac978c691e7471488c80d1e390
       WORD: '0'
       SECTION: ${{ matrix.part }}
+      REGION: ${{ matrix.region }}
       PART: waist
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '1'
@@ -279,11 +281,11 @@ jobs:
           PROOF
           python -m py_compile directed_rim.py strict_proof.py polar_barrier.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Enclose all material angles and times of the new rim
+      - name: Enclose the cap including angular gradients and the pole sector
         run: |
           python - <<'PY'
           import subprocess
-          p=subprocess.Popen(['python','-u','directed_rim.py'])
+          p=subprocess.Popen(['python','-u','strict_proof.py'])
           while True:
               try: rc=p.wait(timeout=3000);break
               except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
@@ -292,6 +294,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: directed-corrected-cap-rim-${{ matrix.part }}
-          path: directed-rim.json
+          name: directed-physical-caps-${{ matrix.part }}-${{ matrix.region }}
+          path: strict-proof.json
           retention-days: 30
