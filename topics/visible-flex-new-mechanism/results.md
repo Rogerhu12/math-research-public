@@ -506,3 +506,5 @@
 - R940 已证明 [全周实镜与同材轴互换](results/R940-swept-material-reflections-and-the-endpoint-meridian-swap-test-every-common-comparison-tensor.md) 扫镜迫近径g；旧端同材轴交换严迫任意g误>.01633631905。17个新实物34条整轴距初长均<6.064e−12，双轴外仍须全谱。
 
 - [从第二截面开始的整闭宏观路径](results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md#the-shortened-closed-movie-has-the-required-reach-at-its-own-initial-diameter)。其初截面真焦比有点>.99990196，2277祖盒全清；缩放后全时管、两号材幅>.30169068/.56997977D₀及去标幅>.16771585已证。面积与标记周期仍分别强迫共同度量误差>.01750717和>.03578187。
+
+- [全真形与正材钟联解的两端标记](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#simultaneous-physical-changes-and-positive-material-maps-after-curvature-repair)。终14实步log三Gram峰2.63748→1.30028、独立1.39163，新同钟两号3.75908/4.51915；半相6步独立.36764。

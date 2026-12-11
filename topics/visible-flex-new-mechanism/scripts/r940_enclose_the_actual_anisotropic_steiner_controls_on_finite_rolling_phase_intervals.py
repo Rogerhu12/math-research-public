@@ -44,7 +44,7 @@ def axes(t,knots):
     return [(ar(str(knots[j][i])).log()*(1-s)+ar(str(knots[j+1][i])).log()*s).exp() for i in range(2)]
 
 
-def pieces(d,sites,cy,bank,dom,knots):
+def pieces(d,sites,cy,bank,dom,knots,return_planes=False):
     a,b=map(F,dom);mid=(a+b)/2;ph=enc(F('.86')*(1-mid))
     ts=[a,b]+[F(i,len(knots)-1) for i in range(len(knots)) if a<F(i,len(knots)-1)<b]
     hh=np.array([axes(t,knots) for t in ts],dtype=object)
@@ -75,6 +75,8 @@ def pieces(d,sites,cy,bank,dom,knots):
         upper.append(outer_plane(n,enc(dot(n,O))+enc(smax)*ln))
         ell=(hi[0]**2*(n[0]**2+n[2]**2)+hi[1]**2*n[1]**2).sqrt()
         upper.append(outer_plane(n,arb(dot(n,list(map(int,c))))/Q+err*ln+ell))
+    if return_planes:
+        return lower,upper
     result=[]
     for side,planes in [('lo',lower),('hi',upper)]:
         A,M=dual(planes,side,True,262144,F('.0001'))

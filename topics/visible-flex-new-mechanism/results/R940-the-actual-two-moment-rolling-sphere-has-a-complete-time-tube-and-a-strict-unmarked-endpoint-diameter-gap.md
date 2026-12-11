@@ -317,3 +317,18 @@ Using the larger physical radius **.988**, the initial, midpoint and terminal se
 This step changes the initial world, so earlier strict diameter and marked inequalities must be applied with new directed displacement and support bounds. The new angular registrations in the next calculation use this repaired three-section geometry and measure both marked motions again.
 
 [Complete accumulated physical fields and every retained normal address](https://github.com/Rogerhu12/math-research-public/actions/runs/48746749164/artifacts/16502036046). ZIP SHA-256 `d6697cbe7f7ec3d40b7423657ca9cc4f7e0b3fb7c4e97451399e12545cacbd0c`.
+
+## Simultaneous physical changes and positive material maps after curvature repair
+
+Use the three repaired physical sections with the four-dipole area-centered sphere charts. The initial world stays at the repaired physical shape. For the later sections use new compact radial functions, with disjoint support from all ten old marked rays, the saddle center and the protected terminal width rays. The material registration is now allowed to move the original ten material labels. An angular update on the unit sphere uses a sum of tangent fields with compact scalar factors. Each small projected Euler increment is divided until its derivative norm is below .19. Its value is uniformly less than .19 as well. The straight homotopy before normalization has positive radial Jacobian: the error from the unperturbed oriented area vector is at most twice .19 plus .19 squared, with a further contribution at most .19 times this error from the radial dot product. Each normalized increment is thus a global degree-one diffeomorphism. These positive increments are composed with the initial triangulated charts.
+
+A search through 255 rotations and the identity compared actual material pairs for both determinant signs. At each subsequent step the solver differentiates the physical triangular positions and both material derivatives, the two signed Procrustes costs, and both principal curvatures at the retained smooth physical addresses. In the terminal derivative check the largest error among the two directional eigenvalue derivatives was below 0.00000000471. The errors in the two signed displacement derivatives were below 0.000000000066.
+
+| Time | Accepted physical and material steps | Initial and final working log spectral peaks | Independent log spectral peak | Two independent displacement lower bounds |
+|---|---:|---:|---:|---:|
+| 1/2 | 6 | .616218 to .278380 | .367638 | .354385, 2.65631 |
+| 1 | 14 | 2.637481 to 1.300282 | 1.391631 | 3.759084, 4.519159 |
+
+Here the comparison uses every component of the metric induced by the same repaired initial position. The working and independent material grids contain 642 and 2,562 sites. At the terminal step the retained true smooth curvature test with radius .985 had maximum .993023. The displayed new material displacements are computed in the piecewise planar approximations. A strict corresponding smooth-surface statement requires enclosing the radial positions of the newly chosen marks. The positive chart corrections alone do not make the initial triangulated map a certified smooth registration. The remainders remain far above one part per million.
+
+[The actual physical and angular coefficients, registered pairs and both witness measures](https://github.com/Rogerhu12/math-research-public/actions/runs/48747322897/artifacts/16502600605). ZIP SHA-256 `90de6ee3e8c0419e0693180970cd2bc02a68df6297c31fee027e2abe98ae467c`.

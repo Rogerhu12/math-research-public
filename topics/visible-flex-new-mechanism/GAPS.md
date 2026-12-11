@@ -26,6 +26,8 @@
 
 [更大半径下三相实改](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#a-larger-physical-test-radius-after-changing-the-initial-sphere)。从前次系数续1/2/1步，r=.988重价1270/1271/1272真足全0超，采样峰.9961383/.9960001/.9960474；完整角域与全时仍欠。
 
+[全真形与正材钟联解的两端标记](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#simultaneous-physical-changes-and-positive-material-maps-after-curvature-repair)。终14实步log三Gram峰2.63748→1.30028、独立1.39163，新同钟两号3.75908/4.51915；半相6步独立.36764。
+
 [旧球物理改量与新球的三维截路](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#finite-changes-required-of-the-earlier-obstructed-sphere)。旧球在两硬标不动时初像须改>.0084，容两端重放时至少一端同材需改>.0068。新.985卷球45对×25相×20截面未见正超差，初次真射线中心钟末Gram上偏22.818，余12/58足。
 
 [新卷球全部物理射线与硬标两方向](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md#the-actual-radial-geometry-and-both-developed-tangents)。三相58/58足均取回，十标实际Gram误<1.2e−11；此全域Hermite角钟在末相有负Jac −1.7861，故退该材料图。当前用两个球面流保正向，并物理修有限鞍。
