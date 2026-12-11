@@ -99,10 +99,10 @@
   "motion": 0.0168,
   "sources": [
     {
-      "id": 16493610570,
-      "zip": "c5d5ebe9601a02e6e796e68f284275f798b87e62a394cc7bba30bf507a95eb94",
-      "sha": "eda9d1b602513a4863c6c3f1cc6b01da2816c76795f504b5c4e98356154bd33c",
-      "input": "annulus/cartesian-global-fields.npz"
+      "id": 16494253824,
+      "zip": "2629372eba0f5f2f8ce022b98a8291af57ad80ca1afe3c0a7d9fb9b1662bf5f6",
+      "sha": "9724b97a0b804346e565375792d8da97e9fbc975a27d30744c10a68122f656af",
+      "input": "annulus/cartesian-panel-fields.npz"
     }
   ],
   "deps": [
@@ -194,6 +194,24 @@
   "correction_basis": "distributed",
   "skip_block_audit": true,
   "stage": "Continue the two global scalar roots using distributed physical directions after the two-coordinate root stopped. Retain the completed local derivative audit.",
-  "previous_nodes": 8192,
-  "integration": "Angular Boole panels respect every physical spline knot. Radial Gauss panels include the exact waist cut-off. Compare three successive quadratures and the same field at the shared Fourier-grid points."
+  "previous_nodes": 12288,
+  "integration": "Continue the saved physical knot-panel correction. Separate the remaining radial quadrature error from the angular quadrature error, then refine the angular panels from sixteen to thirty-two intervals. No optimization step is repeated.",
+  "quadrature_levels": [
+    [
+      12,
+      8
+    ],
+    [
+      24,
+      8
+    ],
+    [
+      24,
+      16
+    ],
+    [
+      32,
+      32
+    ]
+  ]
 }
