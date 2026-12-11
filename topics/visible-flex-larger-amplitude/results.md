@@ -91,3 +91,5 @@
 - [R1832](results/R1832-the-exact-volume-coefficient-and-macroscopic-labels-of-two-fitted-spheres.md) The nine-parameter volume difference is a single cofactor coefficient. Both fitted Gaussian endpoints have strict signed-volume change and four-label displacement above one fifth of their actual initial diameter.
 
 - [R1849](results/R1849-the-initial-mirror-bound-needs-no-symmetry-of-the-opposite-shoulder.md) removes opposite-shoulder symmetry from R1845 using two actual off-arc hard interior balls, then proves the sharper initial mirror-geodesic bound L below 7.86+1.349r. The exact native rational certificate gives both centre-separation squares above 64.179.
+
+- [R1862](results/R1862-short-geodesic-energy-excludes-near-isometry-on-the-aligned-raised-shoulder.md) rules out terminal-to-initial directional length ratios within a factor 1.000003 for the aligned raised input with a single positively ordered initial mirror geodesic. The necessary length exceeds 7.86+1.37r, contradicting R1849 even without opposite-shoulder or terminal symmetry.
