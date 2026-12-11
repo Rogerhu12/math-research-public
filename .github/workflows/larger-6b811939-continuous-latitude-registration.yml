@@ -1,0 +1,240 @@
+name: Angular length re-registration of the same true closed material sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-continuous-latitude-registration.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - name: Fit a continuous global spatial update and compare on an offset material grid
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > latitude.py <<'LAT'
+          """C2 angular re-registration after the spatial Fourier update on the same sphere."""
+          from pathlib import Path
+          import glob,hashlib,json,sys
+          import numpy as np
+          from scipy.fft import dct,dst
+          import spatial_cubic as B
+          F,J,C,S=B.F,B.J,B.C,B.S
+          LEVELS=((24,12),(48,24),(96,48))
+          def construct_grid(coords,L,Q,curve):
+              meta,op,ds=J.grid(coords,L,Q)
+              raw=op.baseline(0.)+op.real(curve(0.))
+              return meta,op,ds,raw[:,:,:3].copy()
+          def jets(grid,t,z,paths,four):
+              meta,op,d,init=grid
+              raw=op.baseline(t)+op.real(z)
+              for a,vec in zip(four,paths):raw+=a*d.real(vec)
+              return raw[:,:,:3].copy()
+          def whiten(grid,matvec):
+              w,p,h=grid[0].W
+              X=matvec.reshape(-1,2,3).copy()
+              X[:,1]=h[:,None]*(X[:,1]-p[:,None]*X[:,0])
+              X[:,0]*=w[:,None]
+              return X
+          def angular_target(raw,init,c):
+              shape=raw.shape
+              W=raw[:,:,1:3,:].reshape(-1,2,3)
+              ref=init[:,:,1:3,:].reshape(-1,2,3)
+              delta=B.ftangent(raw[:,:,0,:].reshape(-1,3),W,c)
+              v=W[:,1];u=ref[:,1];p=delta[:,1]
+              v0=np.linalg.norm(u,axis=1);vt=np.linalg.norm(v+p/1.e9,axis=1)
+              sq=F.residual(W,ref)[:,2]+2*(v*p).sum(1)+(p*p).sum(1)/1.e9
+              err=(sq/(vt+v0)).reshape(shape[:2]);v0=v0.reshape(shape[:2]);vt=vt.reshape(shape[:2])
+              N=shape[1]-1
+              def mean(v):return (v[:,1:-1].sum(1)+.5*(v[:,0]+v[:,-1]))/N
+              source=v0*(mean(err)/mean(v0))[:,None]-err
+              coef=dct(source,axis=1,type=1)/N
+              coef[:,[0,-1]]*=.5
+              m=np.arange(1,N+1);q=np.linspace(0.,np.pi/2,N+1)
+              primitive=(coef[:,1:]/(2*m))@np.sin(2*m[:,None]*q)
+              eta=primitive/vt
+              return dst(eta[:,1:-1],axis=1,type=1)/N
+          def section(target,n,m):
+              stride=96//n;coeff=[]
+              for chart in range(2):
+                  a=target[chart*97:(chart+1)*97:stride,:m].copy()
+                  a[n-2:]=0.
+                  if chart:a[:3]=0.
+                  coeff.append(a)
+              return coeff
+          def tables(z,q,c,n,waist):
+              i,w,d=B.card(z,1./n)
+              index=abs(i) if waist else i
+              a=c[np.clip(index,0,n)]*((index>=0)&(index<=n))[:,:,None]
+              b=np.einsum('ri,rim->rm',w,a)
+              gr=np.einsum('ri,rim->rm',d,a)
+              f=2*np.arange(1,c.shape[1]+1)
+              phase=f[:,None]*q
+              return b@np.sin(phase),gr@np.sin(phase),b@(f[:,None]*np.cos(phase))
+          def fitted_map(coords,co,n):
+              x,y,q=coords
+              sh=tables(x/S.X,q,co[0],n,True);dk=tables(y,q,co[1],n,False)
+              return [np.concatenate([sh[j]/(S.X if j==1 else 1.),
+                                      dk[j]/(S.geom.R if j==1 else 1.)]) for j in range(3)]
+          def registration_cost(co,n):
+              limits=[];absolute=[]
+              for chart,c in enumerate(co):
+                  i=np.arange(-2,n+3);ix=abs(i) if chart==0 else i
+                  a=c[np.clip(ix,0,n)]*((ix>=0)&(ix<=n))[:,None]
+                  f=2*np.arange(1,c.shape[1]+1)
+                  mag=np.max(np.sum(abs(a),1))
+                  dq=np.max(np.sum(abs(a)*f,1))
+                  dr=n*np.max(np.sum(abs(np.diff(a,axis=0)),1))/(S.X if chart==0 else 1.)
+                  cost=np.hypot(dq,dr)
+                  ratio=(1.554/.22777)**2 if chart==0 else (3.084/.86250)**2
+                  limits.append(ratio*(142.*mag+2*cost+cost*cost/1.e9))
+                  absolute.append(mag)
+              return max(limits),max(absolute)
+          def prepare(grid,coords,raw,modes,c):
+              x,y,q=coords
+              base=whiten(grid,raw[:,:,1:3,:]);ref=whiten(grid,grid[3][:,:,1:3,:])
+              phys=raw[:,:,0,:].reshape(-1,3)
+              init=F.residual(base,ref);four=B.ftangent(phys,base,c)
+              rs=np.r_[np.ones(len(x)),S.geom.R*y]
+              frequencies=np.arange(1,modes.shape[1])
+              phases=np.exp(1j*q[:,None]*frequencies)
+              return grid,raw,modes,base,init,four,rs,frequencies,phases
+          def readout(data,mapping,weight,c,exact):
+              grid,raw,modes,W,init,four,scale,k,phase=data
+              eta,dr,dq=[u*weight for u in mapping];nr,nq=eta.shape
+              dp=np.empty_like(raw)
+              for l in range(0,nr,10):
+                  sl=slice(l,l+10)
+                  factors=phase[None,:,:]*np.expm1((1j/1.e9)*eta[sl,:,None]*k)
+                  dp[sl]=np.einsum('rqk,rkij->rqij',factors,modes[sl,1:],optimize=True).real
+              qv=raw[:,:,2,:]+dp[:,:,2,:]
+              change=dp[:,:,1:3,:]*1.e9
+              change[:,:,0,:]+=(scale[:,None]*dr)[:,:,None]*qv
+              change[:,:,1,:]+=dq[:,:,None]*qv
+              D=whiten(grid,change)
+              if exact:
+                  x=(raw[:,:,0,:]+dp[:,:,0,:]).reshape(-1,3)
+                  V=B.ftangent(x,W+D/1.e9,c)
+              else:V=four
+              U=D+V
+              return F.all_size(init+B.lin(W,U)+F.packed(U)/1.e9)
+          def main(part):
+              words={}
+              for name in sorted(glob.glob('fourier/nonaffine-*.npz')):
+                  with np.load(name,allow_pickle=False) as f:
+                      words.update({float(t):c[0] for t,c in zip(f['t'],f['weights'])})
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,paths=J.spectral()
+              P,op0,dp0=J.grid(J.coords(99,67,73,.5),L,Q)
+              rad=np.linspace(0.,1.,97);qt=np.linspace(0.,np.pi/2,145)
+              train=construct_grid((S.X*rad,rad,qt),L,Q,curve)
+              coords=[J.coords(143,105,113,.417),J.coords(241,171,173,.683)]
+              grids=[construct_grid(t,L,Q,curve) for t in coords]
+              xj=np.unique(np.r_[coords[0][0],coords[1][0]]);yj=np.unique(np.r_[coords[0][1],coords[1][1]])
+              nfft=161
+              schedule=construct_grid((xj,yj,2*np.pi*np.arange(nfft)/nfft),L,Q,curve)
+              which=[np.r_[np.searchsorted(xj,x),len(xj)+np.searchsorted(yj,y)] for x,y,q in coords]
+              times=np.unique(np.r_[np.linspace(0.,1.,33),np.arange(1,13)/256,
+                                     .015225383132953851,.2730435313490123,.51953125,.7566990905482439])
+              rows=[]
+              for i,t in enumerate(times):
+                  if i%8!=part:continue
+                  z=curve(t);v=[p(t) for p in paths];c=words[float(t)]
+                  four=J.old_weights(P,op0.baseline(t)+op0.real(z),[dp0.real(p) for p in v])
+                  ref=jets(train,t,z,v,four);target=angular_target(ref,train[3],c)
+                  spectrum=np.fft.rfft(jets(schedule,t,z,v,four),axis=1)*(2./nfft)
+                  assert np.max(abs(spectrum[:,72:]))<5.e-11
+                  audit=[prepare(g,co,jets(g,t,z,v,four),spectrum[ix,:72],c) for g,co,ix in zip(grids,coords,which)]
+                  old=[F.all_size(a[4]+B.lin(a[3],a[5])+F.packed(a[5])/1.e9) for a in audit]
+                  d=F.bounds(c)[1];e=380.+489.*min(1.,max(0.,float(np.sum(four))))
+                  e+=(1.+e/1.e9)*(2*d+d*d/1.e9);cap=(997.9-e)/(1.+e/1.e9)
+                  assert cap>10.
+                  held=[old[1]];fit=[];amps=[];costs=[]
+                  for n,m in LEVELS:
+                      co=section(target,n,m);cost,mag=registration_cost(co,n)
+                      guard=min(1.,1024.*t,cap/(cost+1.e-25),50./(mag+1.e-25))
+                      cand=(.25,.5,.75,1.)
+                      design=fitted_map(coords[0],co,n)
+                      sig=[readout(audit[0],design,guard*f,c,False) for f in cand]
+                      w=(np.maximum(0.,old[0]-np.asarray(sig))/(old[0]+.01))**3
+                      amp=float(guard*np.dot(w,cand)/(w.sum()+1.e-18))
+                      amps.append(amp);costs.append(cost);fit.append(sig)
+                      test=fitted_map(coords[1],co,n)
+                      held.append(readout(audit[1],test,amp,c,True))
+                  rows.append(dict(t=float(t),held=held,amplitudes=amps,costs=costs,fit=fit))
+                  print('LATITUDE_READ',float(t),held,amps,costs,flush=True)
+              out=Path('latitude-%d.json'%part)
+              out.write_text(json.dumps(dict(rows=rows,levels=LEVELS),separators=(',',':'))+'\n')
+              print('LATITUDE_OUT',part,len(rows),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          LAT
+          python -u latitude.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2219-latitude-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/latitude-${{ matrix.part }}.json
