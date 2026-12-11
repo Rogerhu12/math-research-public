@@ -38,3 +38,26 @@ For the final field the maximum absolute differences between quadrature rules ov
 The final registered peak occurs at $(t,y,x)=(.1875,.070404,.0126953125)$ and the focal peak at $(.8125,.97972,2.3798828125)$. The best sampled material spectrum of the preceding input was better. The decrease in the low area moments has not paid for the actual spatial and spectral deficits.
 
 Archive 16522244911 SHA-256 e6b9f1181f34be3316336797e66a579e33a86e9d253c0bac68178d3156e0c0e8. `compatible-pole-0.npz` and `compatible-pole-1.npz` SHA-256 f8990799508c4cc36749e02f8e93e7b687996492801bf80343282acd37c70757 and db0b49aae3f77f683d902ad74559e5e9ac50713c276c8c2be1ec11002ac52e52.
+
+## Actual conjugates and the signed boundary test on the changed disks
+
+In [the Neumann continuation](https://github.com/Rogerhu12/math-research-public/blob/3d5447f744d30506fd8afec19490a5ca6bb321aa/topics/visible-flex-new-mechanism/scripts/r940_release_the_impossible_common_pole_jet_and_solve_an_exactly_compatible_cubic_physical_family.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/3d5447f744d30506fd8afec19490a5ca6bb321aa/topics/visible-flex-new-mechanism/computations/20261211-adjusted-common-pole-curvature-with-an-exact-physical-determinant.json) in run 48786327084 the two conjugates $W$ use the free-boundary half-turn-odd space, with the outer load given by the derivative of the prescribed unit circle, and the harmonic pair $Y$ uses its Dirichlet lift plus a zero-trace correction. The anti-periodic sector excludes constants. We vary all positions and the shared polar jet. The new terms in the cost compare the real Fourier coefficients of the conjugate traces, weighted by square root of frequency. They are differentiated by the free-boundary adjoint. A finite-difference test over the complete list of observables at the largest of the three tested increments returned errors $3.06\cdot10^{-8},3.49\cdot10^{-8},2.50\cdot10^{-6}$ or less for the area, energy and boundary blocks. The total derivative in the shared polar curvature agrees to relative error $2.45\cdot10^{-10}$ at step $10^{-6}$.
+
+For verification, the [boundary inequality](../results/R940-two-harmonic-conjugates-give-a-single-sharp-boundary-test-and-a-uniform-reconstruction-bound-for-arbitrary-marked-disk-metrics.md) uses the integrated squared error in $dW-J\sigma dY$ and the negative signed area of the difference of boundary traces. It is tested in both orders over all pairs. The coarse input and output use five and nine clocks respectively. The refined pairs use only the three clocks 0, 1/2 and 1. The following estimates use the larger Galerkin systems (40 angular degrees of freedom for each scalar sector, 256 angular quadrature sites on the half-turn, and order eight radially). The discrepancy in the normalized area moments includes all the tested indices through degree six. In each row the largest implied tolerance occurs for $(0,1/2)$.
+
+| physical steps | area discrepancy | largest conjugacy error norm | signed area at worst pair | estimated tolerance there | estimated tolerance at endpoints |
+|---|---:|---:|---:|---:|---:|
+| input | .00309486 | .00294979 | .00004007056 | .000622385 | .000454416 |
+| 22 | .00438459 | .00303958 | .00004315263 | .000651308 | .000486985 |
+| 54 | .00285176 | .00304381 | .00003608219 | .000498464 | .000361772 |
+
+The final worst pair has $\sqrt{2|\widehat I|}=.008494962$ versus a predicted upper bound of .005999559 at one ppm. On the coarser tests **none** of the final pairs gave a positive implied tolerance, illustrating the need for accurate conjugates. These are numerical quadratures. They give no rigorous exclusion of the actual surfaces without bounding the relevant integrals. The three refined energy discrepancies at output are .00170100, .00168891 and .00168942. The shape change also alters the full registered spectrum.
+
+| updates | shared polar curvature | peak spectrum at 17 times | peak focal at 17 times | initial sampled radius |
+|---|---:|---:|---:|---:|
+| 22 | −.16944391 | .04966669 | 1.136365 | 1.484652 |
+| 54 | −.18593366 | .03214116 | 1.053564 | 1.484991 |
+
+The last spectrum peak is at $(.1875,.302373,3.6279296875)$ and the focal peak at $(0,.40565,.759765625)$. The shared signed determinant remains active but the geometric inequalities fail. In particular it does not suffice to decrease the boundary coefficient discrepancies at fixed quadrature resolution.
+
+Archive 16529095488 SHA-256 b4cb994ee84d2cb7bb3e13380d08599182081b86420fbd426d3f329c14c3ee08. `compatible-pole-0.npz` SHA-256 fa87e96a56a503e2a10667c66703a9613afcfa1347719e27b68c6e610a81b5e6, `compatible-pole-1.npz` SHA-256 d87eaa6c6b8718541cbb0fbcd8ff226079a03bb7b358b09fc2abdfda9486ab6b.
