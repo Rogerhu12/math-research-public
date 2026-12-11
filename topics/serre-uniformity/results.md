@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index**](results/R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index.md) 已证明。三四对齐 n₀=1,−3 若 p≡1 模三，则 H≫p log R，且 v=(n+1)/2 的每个素因子 ≥R/2−1。低高度时在惰性类由短指标的 Eisenstein 整数精确恢复长指标坏部分。
+
 - [**R2119-a-gaussian-factor-at-two-aligned-rows-and-the-full-order-in-the-pell-index**](results/R2119-a-gaussian-factor-at-two-aligned-rows-and-the-full-order-in-the-pell-index.md) 已证明。三四对齐 n₀=1,−2 的两行，若 p≡1 模四则 R|2m/3，H≫p log R。H≤cp log log p 时还把高斯坏因子逐项恢复为短指数的高斯数，并强制短指数与原指数差的 Pell 系数被 p 及短范数的乘积整除。
 
 - [**R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor**](results/R2119-an-exact-quarter-power-for-every-proper-eisenstein-cube-divisor.md) 已证明。整 B2 奇参数线 c−ω=ηξ³ 上，从 c−ω 除去任意非单位立方后，余因子 u+vω 的 min(|v|,|2u−v|)≫|u+vω|^{1/4}。同时允许一族小乘子，以公因子控制范围。指数达到四分之一且无对数损失。

@@ -661,3 +661,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 其余同余类仍需排除短指数回到相同模 p 值的可能。
 继续检验短指数在多个不同 CM 范数上的整除。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:38:26 UTC / Astra-serre-272e3495-20261206　R2119-a-second-eisenstein-factor-and-a-split-test-at-three-on-the-aligned-rows-of-odd-half-index
+三四对齐 n₀=1,−3 若 p≡1 模三，则 H≫p log R，且 v=(n+1)/2 的每个素因子 ≥R/2−1。低高度时在惰性类由短指标的 Eisenstein 整数精确恢复长指标坏部分。
+需要利用惰性分支上实际坏部分在其它接触处的局部行为。
+继续检查短指数各部分与真实原曲线的标记是否相容。
+临时分支的 .github/workflows/serre-serial-rebase.yml 与课题 notes 下的发布脚本和清单用于稀疏检出、核对规则和逐条 git 推送。
