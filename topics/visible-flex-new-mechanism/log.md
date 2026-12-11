@@ -705,3 +705,8 @@ B：48540910302两个真实mirror Fermi末位/法向/滚心独证，端导宽降
 - A 在 .github/workflows/ 增加 negative-curvature-front-and-translated-centers.yml，用于在新开口耦合初径、两侧球心与位置、主曲率和共同张量。
 
 - A 在 .github/workflows/ 增加 center-separation-in-the-whole-rolling-metric.yml，用于用两侧实球心直接检验连续时胞和初径下界。
+
+- A [物理整盘主率](notes/2026-12-11-the-principal-curvatures-and-both-spectral-ends-in-the-complete-free-rolling-disk.md) 五相整盘独网谱.36213、焦1.627，面积不再近零但初相真弦>11.15，另四相谱.65832。
+- A [全时异侧球心](results/R940-both-translated-sheets-of-the-exact-moving-annulus-are-separated-and-bound-the-initial-diameter.md) 全环正负.92球心距≥1.84；任何保初环达管闭补D₀>8.726，原始环带自身初径<8.26。
+- A [三相实负窗](results/R940-any-exact-extension-of-the-twenty-one-unit-roll-needs-negative-curvature-within-point-zero-zero-two-two-five-of-each-rim.md) 任精确共用补面在两口各距.00225内要有负K，中相闭球的平领不能沿用。
+- A [非平口整盘](notes/2026-12-11-coupling-the-helicoidal-front-and-the-opposite-centers-to-the-full-rolling-disk.md) 五相初弦9.2195，独网谱.87922、焦1.4106、另四相谱.71583；固定中心外罩连环材也装不进，改直接优化直径。
