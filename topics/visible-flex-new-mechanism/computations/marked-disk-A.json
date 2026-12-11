@@ -1,29 +1,29 @@
 {
- "title": "由实端插入中盘并解三边，独时复核定位新的中段峰",
+ "title": "五时间控真实族的端价收益和整条运动的中时失配",
  "edits": [
   {
    "path": "notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md",
    "op": "append",
    "old": null,
-   "text": "## Actual middle surface initialized from the two 98-step ends\n\n[The three-surface solve](https://github.com/Rogerhu12/math-research-public/blob/f09ae5ac2361ce0446c42a7535c52c63989e9f63/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f09ae5ac2361ce0446c42a7535c52c63989e9f63/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48835446691 kept the two ends at initialization, interpolated a third field at half-time in the physical longitude frame, then varied all three maps. The 14 time-dependent waist amplitudes, shared Gaussian pole determinant and three actual time controls enter three paired metric objectives, on edges $(0,1/2),(1/2,1),(0,1)$. The simultaneous best full price is evaluated separately by the four-contact program, including the clocks not in the cost. The objective directional tests gave minimum relative discrepancies below $8.72\\cdot10^{-10}$ and $3.27\\cdot10^{-11}$.\n\n| new steps | checked times | left price | right price | end price | unrestricted common price on the grid | maximum scaled curvature |\n|---:|---:|---:|---:|---:|---:|---:|\n|0|3|.27400243|.27399781|.00011392|.27400243|.915278|\n|36|3|.00782550|.00775300|.00718591|.00782550|1.011011|\n|100|3|.00594259|.00597824|.00503344|.00597824|.995614|\n|100|25|.00592950|.00597496|.00503641|.33877195|1.138982|\n\nThe last row uses a different spatial grid. Its worst pair is $t=1/3,5/8$ at $v=.101736$, $\\phi=.30408213$. The full arithmetic-mean price reaches .38519103. Minimum cylinder margin .0372061 and initial radius 1.4887762 do not remove the focal failure. The last gap is .89886994 and $K_p=1.21128739$. A low-order interpolation of the coefficient arrays in the rotating physical chart does not transport their material angular modes. This experiment is a failed continuous extension, despite improvement at exactly the three times used by the solve.\n\nArchive 16552596238 SHA-256 55253ce17df34d5801b4921f9c9c6e67c3726eda816f1280792fbf0918c70ce4. star-0.npz SHA-256 87e8ffc51ab7dac1bc18ac3eea98df195805afec3e60684b175dbf5c7d7cecab, star-1.npz SHA-256 cb4cb4ba32234fdfe5f1d021db31927a38550bf4b0c86c55afc86ee1a07d5a40."
-  },
-  {
-   "path": "HANDOFF.md",
-   "op": "replace",
-   "old": "[实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。",
-   "text": "[由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。"
+   "text": "## Five physical time controls and comparisons against the actual initial form\n\n[The five-control calculation](https://github.com/Rogerhu12/math-research-public/blob/06fc8075af999bf3413b87d6e398b2ccb9d6bbcf/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/06fc8075af999bf3413b87d6e398b2ccb9d6bbcf/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48833755257 uses the actual full 42-step family with 14 waist coefficients varying in time. It inserts two additional physical time controls, frees the common pole determinant and uses the end-pair spectral formula on edges from the actual initial surface to all the other training clocks. The clock $5/26$ detected above enters both solve grids. The 5,738 variables include the initial map. Directional discrepancies in the two tests were below $1.83\\cdot10^{-6}$ and $1.11\\cdot10^{-7}$ at their best step sizes.\n\n| additional steps | verification clocks | endpoint price | unrestricted sampled price | mean Gram error | scaled curvature | minimum cylinder margin |\n|---:|---:|---:|---:|---:|---:|---:|\n|16|37|.01785535|.03898369|.05019628|1.053952|−.183788|\n|39|37|.01495006|.03389995|.04420177|1.160746|.040804|\n|39|53|.01498971|.03416485|.04429146|1.158051|.038154|\n\nOn the last check the worst pair now involves $11/52$ and 1 at $v=.200661$, material angle 3.01761141. The largest focal ratio occurs at $t=45/52$, $v=.004$, physical angle 3.94517151. The initial radius reaches 1.48837881. The gap is .89928497 and $K_p=1.27498411$. The initial-to-terminal comparison improved but the full price exceeds that of the 42-step input. Updating the physical coefficients in a rotating frame at five spline controls has not resolved their variation in material coordinates.\n\nArchive 16554391663 SHA-256 bd0c25c31b8a14a1d7aeb90a28033a3478ce25b18057c1b2cb53b09d0fd6b21e. star-0.npz SHA-256 365a73995070d420e2fdaccb4381d6afa9c1ea95f3c7703d13e3a15cdebf3e39, star-1.npz SHA-256 ecad0d4dcdabd024a54e1860ee3631d25b9e46885a55975cd25b2e5405edf976."
   },
   {
    "path": "open.md",
    "op": "replace",
-   "old": "[实际整张量消元](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#free-material-tensor-on-the-actual-seven-harmonic-motion) 同一42步实腰，53钟40683点端价.02183、全时采样价.03306865，上下夹价同，峰在0与5/26。改五时间控和初形。",
-   "text": "[由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。"
+   "old": "[由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。",
+   "text": "[由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。 [直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。"
+  },
+  {
+   "path": "HANDOFF.md",
+   "op": "replace",
+   "old": "[十一频腰实物](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md#nine-active-supports-and-the-eleven-frequency-signed-input) 46步将独网八次尺度矩峰降至.00061919，但初时焦1.140899(y=.21892)。",
+   "text": "[直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。"
   },
   {
    "path": "log.md",
    "op": "append",
    "old": null,
-   "text": "- 2026-12-11 17:55:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [由98步实端接中面](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-middle-surface-initialized-from-the-two-98-step-ends) 真三盘100步，三时价.00597824；独25钟.338772，峰在1/3与5/8、焦1.138982。须同时处理材料角波和真实时段。"
+   "text": "- 2026-12-11 17:57:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直接五控同材族](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#five-physical-time-controls-and-comparisons-against-the-actual-initial-form) 39步后53钟端价.01499、全价.034165、焦1.158，11/52与1为最坏对。"
   }
  ]
 }
