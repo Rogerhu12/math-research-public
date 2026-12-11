@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cad966642cbc962ecf6c536d967f54fa0e0a3656
+最近读过的提交：947905b5650f499874fbf0020332cdaaf95434fe
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1908：Two imaginary quadratic rank-zero columns and genuine one-place reflection rays for the entire horizontal modulus
-
-选取两条固定虚二次秩零扭曲的原始 Kato 列。正密度反射素数 q=Wn−1 的每个研究因子 p^a∥n 都有两个只在 q 分歧的真射线角色，交叉杯均回到原 E[n]；同一水平整数上的局部阶数由两枚实际 Frobenius 读数决定。[完整证明](results/R1908-two-imaginary-quadratic-rank-zero-columns-and-genuine-one-place-reflection-rays-for-the-entire-horizontal-modulus.md)。
 
 ### R1909：An explicit cyclotomic factor of the annular sum forced by infinitely many unit layers of the original determinant
 
@@ -43,3 +39,7 @@
 ### R1913：The entire two-prime Brandt table in a product of binary series at all indices
 
 把两条新素数的全部幂次及其他素数的非本原指标都计入，取倍数项的二元范数级数乘积逐项给原对角表乘同一个固定新形式。两条路径有任一偶长度即全消失。[完整证明](results/R1913-the-entire-two-prime-brandt-table-in-a-product-of-binary-series-at-all-indices.md)。
+
+### R1914：All prescribed second logarithms and disjoint complete residue systems inside the actual columns
+
+在每个预定的第二对数纤维里，有互不相交的等长原列组使第一矩跑遍整个环，组间之差给全部增广方向。两对数的完整收缩还可精确删去比例趋一的整组，只剩有显式界的余列。[完整证明](results/R1914-all-prescribed-second-logarithms-and-disjoint-complete-residue-systems-inside-the-actual-columns.md)。
