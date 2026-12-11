@@ -1,5 +1,7 @@
 # Research log
 
+[原双刚口初回程](results/R940-the-explicit-initial-return-of-the-two-moving-arcs-forces-a-common-metric-error-above-twenty-two-percent.md)的路径长不超4.654973；[加长回程的闭球](results/R940-two-moving-transverse-saddles-on-a-long-return-have-a-complete-thick-closed-world-and-a-strict-material-distance-obstruction.md)有两条真鞍带，全时管半径.881，水平搬运标距排共同误差≤.75116835747。
+
 [Complete earlier log through the actual collar repair and direct mean-reference calculation](notes/2026-12-10-log-through-the-actual-collar-repair-and-direct-mean-reference.md).
 
 The linked archive preserves every prior entry and its earlier archive links. New entries follow below.
