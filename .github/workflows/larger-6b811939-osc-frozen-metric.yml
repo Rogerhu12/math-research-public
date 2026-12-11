@@ -1,4 +1,4 @@
-name: Resolve the full symmetric Gram kernel of nine actual physical coordinate fields
+name: Balance total mean curvature while keeping the actual volume-distinguishing endpoint parameter
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -19,8 +19,8 @@ jobs:
       WORD: ${{ matrix.word }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: e8be0dfe7c87c808929af9d570e5b799d7016c19
-      LAST_READ: 1b25b1fcbf0f102e0705571e83c97f775ae5da28
+      NEW_SOURCE: f9141f00b0b889abcd3bea6c084165303bbe5bed
+      LAST_READ: 42be843bdac463a5195f58e9c1af39c4344fc49a
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -54,7 +54,7 @@ jobs:
           pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "nine_physical_fields.py"
+              assert path == "physical_h_balance.py"
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -89,13 +89,13 @@ jobs:
           import pathlib,json
           pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
           PY
-          python -m py_compile directed_geometry.py actual_endpoints.py nine_physical_fields.py
+          python -m py_compile directed_geometry.py actual_endpoints.py physical_h_balance.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
-      - name: Match the rational polynomial kernel to a directed minor on each real surface
-        run: python nine_physical_fields.py
+      - name: Fit signed total mean curvature and evaluate physical size, curvature and volume at both true endpoints
+        run: python physical_h_balance.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: nine-physical-coordinate-fields-${{ matrix.word }}
-          path: nine-fields.json
+          name: physical-signed-h-balance-${{ matrix.word }}
+          path: physical-h-balance.json
           retention-days: 30
