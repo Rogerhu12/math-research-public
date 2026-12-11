@@ -440,14 +440,37 @@ def check(cfg,x,angles,off,shift):
     y=np.unique(np.r_[marks(cfg,off),.00001,.99996,cfg["ys"]])
     phi=np.unique(np.r_[0.,np.pi/2,(np.arange(angles)+shift)*np.pi/angles])
     rows=[]
-    for v in np.array_split(y,5):
+    for v in np.array_split(y,12):
         rows.append(EndShapes(cfg,v,phi).evaluate(x,info=True))
     r=max(rows,key=lambda a:a["peak"]).copy()
     for k in ["radius","focal","cylinder"]:r[k]=max((a[k] for a in rows),key=lambda z:z[0])
     for k in ["minimum_z","area"]:r[k]=min(a[k] for a in rows)
     for k in ["positive","negative"]:r[k]=max(a[k] for a in rows)
-    r["rms"]=float(np.sqrt(np.average([a["rms"]**2 for a in rows],weights=[len(v) for v in np.array_split(y,5)])))
+    r["rms"]=float(np.sqrt(np.average([a["rms"]**2 for a in rows],weights=[len(v) for v in np.array_split(y,12)])))
     return r
+
+def spatial_lift(cfg,x,o):
+    # Exact quintic knot insertion in each Cartesian block, followed by
+    # zero extension in both parities. Neither endpoint changes.
+    old=cfg["source_space"]
+    count=len(old["knots"])-2
+    k=2*len(cfg['arclength_modes']);p=3+count*(old["modes"]+1+old["odd_terms"])*3
+    y=x[k:].reshape(2,p)
+    head=y[:,:3]
+    fields=y[:,3:].reshape(2,3,-1)
+    parts=[];start=0
+    for n,m in [(old["modes"]+1,cfg["modes"]+1),(old["odd_terms"],cfg["odd_terms"])]:
+        B=fields[:,:,start:start+count*n].reshape(2,3,count,n).transpose(2,0,1,3)
+        start+=count*n
+        C=np.pad(B,[(3,3),(0,0),(0,0),(0,0)])
+        S=BSpline(np.r_[[0.]*5,old["knots"],[1.]*5],C,5)
+        for r in cfg["knots"]:
+            if r not in old["knots"]:S=S.insert_knot(r)
+        assert np.max(abs(S.t-np.r_[[0.]*5,cfg["knots"],[1.]*5]))<1.e-14
+        D=np.pad(S.c[3:-3],[(0,0),(0,0),(0,0),(0,m-n)])
+        parts.append(D.transpose(1,2,0,3).reshape(2,3,-1))
+    joined=np.concatenate(parts,axis=-1).reshape(2,-1)
+    return np.r_[x[:k],np.column_stack([head,joined]).ravel()]
 
 class Refit:
     def __init__(self,cfg,x,stage):
@@ -552,7 +575,7 @@ def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
-    raw=np.load(p,allow_pickle=False);x=raw["X"]
+    raw=np.load(p,allow_pickle=False);x=spatial_lift(cfg,raw["X"],None)
     cfg.update(cfg["schedule"][-1])
     for j,stage in enumerate(cfg["polish"]):
         obj=Refit(cfg,x,stage)
