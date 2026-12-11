@@ -284,6 +284,12 @@ def main():
            released_interior_knots=released.tolist())
     incoming=[[] for _ in tt];edges=[];raw_save=dict(knot_index=cand,material=q,geometry=qg)
     def save():
+        if edges:
+            raw_save['edge_vertices_quaternions_and_scales']=np.asarray([
+                [e['i'],e['j'],*e['q'],e['beta_ticks']] for e in edges],dtype=np.int64)
+            raw_save['edge_measured_costs']=np.asarray([
+                [e['lower'],e.get('upper',np.nan),np.nan if e['geometry'] is None else e['geometry'],
+                 float(e['full'])] for e in edges],dtype=float)
         fit.report(o,OUT,S);np.savez_compressed(o/PAR,**raw_save)
     save()
     arcs=[]
