@@ -319,3 +319,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1706. Projection extrema on every closed exit extend the moving saddle comparison through all the pieces of a finite assembly and force minimality. This rules out exact fixed finite spline rings with such a moving hard disk.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1704. The free Cartesian connecting film with two independently sliding caps still has a sampled maximum Gram error of at least .188 in all four designs. Fixed temporal and spatial representations have separate obstructions.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1708. Three oblique windows of the moving polar disk enter mixed curvature and return to flat cylinders. A single common smooth metric controls both exit functions locally on arbitrary finite observations. Whole closure remains open.
