@@ -451,3 +451,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1767. Four two-ended annulus solves reach the chosen outer cut, with nonzero Codazzi residuals and large angular Gram discrepancies in the reconstructed positions.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1769. excludes even freely deforming outer connectors of R1765 by transporting a path of five short chords. Change the annular registration or geometry.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1806. The transition exponent is forced for a regular rotating leading term. The .001 disk reaches 4.73 ppm at half time and stays below 8.85 ppm over nine sampled frames.

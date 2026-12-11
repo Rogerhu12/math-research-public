@@ -368,3 +368,5 @@
 - [R1767](results/R1767-two-ended-collocation-through-the-balanced-elliptic-annulus.md) collocates Gauss-constrained tensors through the elliptic annulus to the physical cut at $y=2$ and records the complete independent Cartesian errors and outer frames.
 
 - [R1769](results/R1769-two-rigid-annuli-force-incompatible-lengths-through-any-exterior-passage.md) excludes any exact or metric-tolerant closure with the two rigid annuli of R1765 in their stated radius range. Five initial chords force a path below 2.314 whose final length exceeds 2.315 by projection and winding.
+
+- [R1806](results/R1806-forced-time-exponent-and-full-polar-spectrum.md) A resolved rotating second harmonic with nonzero initial slope forces the scale (ky)² and the arctangent law. On the .001 tilted disk all angular orders through 16 give nine-frame sampled three-entry error below 8.85 ppm to y=2, still above target.
