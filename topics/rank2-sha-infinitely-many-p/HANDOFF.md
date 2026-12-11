@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9a6e607d3c0f6958256438a3238fc65a3778311b
+最近读过的提交：76036612db1749759f60267a6b0dddb6e80caed1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -21,14 +21,6 @@
 
 ## 新增数学结论
 
-### R2093：Many independent finite logarithmic coefficients on the unit support of the ordinary limit form
-
-固定充分大射线素 $p$ 与任意 $k$，每个充分大区间 $[X/2,X]$ 有 $\gg X/\log^2X$ 个平方自由全分裂指标，使 $F_p[m]$ 是单位且 $U_p^k(U_p^2-1)H_p$ 的相应系数有理线性无关。对 $p^{k+2}\le(\log X)^C$ 一致；用半维筛剔惰因子，再在平面格双素上筛抽出坏分裂素的 $1/p$。[完整证明](results/R2093-many-independent-finite-logarithmic-coefficients-on-the-unit-support-of-the-ordinary-limit-form.md)。
-
-### R2094：The exact conductor of every primitive logarithmic character of the ratio of two rank-two ordinary measures
-
-两条实际秩二曲线在同一普通标记上的质量商，其物理对数在每个本原射线字符的非零性等价于八个固定 CM 元的字符和不为零。给出每一驯部的精确导子判据、全字符一致显式界和不依层的平凡字符非零值，并将两原加权首矩的有限层精度提高至 $p^{2k}$。 固定驯权六的乘子模 $p$ 为 $1501500$，故此权下首野层及全部深层的每个本原野字符在所有足够大的研究素数上均非零。[完整证明](results/R2094-the-exact-conductor-of-every-primitive-logarithmic-character-of-the-ratio-of-two-rank-two-ordinary-measures.md)。
-
 ### R2095：The nonzero ordinary first derivative of the oriented elliptic unit of two rank-two curves
 
 两条实际秩二曲线的原质量比经物理对数后按旧标记得到普通有界测度。以固定除法函数的精确范数标定，求得其平凡驯部的底层首导严格为 $-\ell_V(-32\sqrt{-3}/27)\log_{\mathfrak p} V\ne0$，逐层保持原 sigma 单位的定向。[完整证明](results/R2095-the-nonzero-ordinary-first-derivative-of-the-oriented-elliptic-unit-of-two-rank-two-curves.md)。
@@ -44,3 +36,7 @@
 ### R2098：Exact growth of the exterior denominator cost and differential transcendence of the ordinary series
 
 两套普通指数级数在射线外的全分母满足 $\log D_{\rm ext}(x)=x^{2+o(1)}$，一条固定进度的 $l\sim x$ 已给下界；研究射线部分仅为 R2090 的精确线性率。外部素数首次分母在 $n=l+A_0$，阶 $72e(n)|w|$，由新分母线性化证两级数均在 $\mathbf C(X)$ 上微分超越。[完整证明](results/R2098-exact-growth-of-the-exterior-denominator-cost-and-differential-transcendence-of-the-ordinary-series.md)。
+
+### R2099：Every finite wild character in the exponent-one ordinary component of the original marked Abel logarithm
+
+在原充分大强分裂普通素数上，指定驯权一与每个有限野角色的原 Abel 对数全部非零。十五旧角中选一个真正非零旧向量，以行列式扭合成单一 CM 表示，研究位 toric 因子严格为 vol(1+pⁿ)(1−Φ(2))；两有向因子中，原椭圆坐标由唯一负号因子给出。结论使用满驯角的固定旧补偿非零定理，尚未给出移位中心一导的估值上界。[完整证明](results/R2099-every-finite-wild-character-in-the-exponent-one-ordinary-component-of-the-original-marked-abel-logarithm.md)。
