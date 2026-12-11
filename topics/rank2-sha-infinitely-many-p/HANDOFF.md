@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：504055c91564b90f879cbf92f3a8d73e4baa5d10
+最近读过的提交：952b4071baa0b4df570dd06f9fa1e1041ad5416c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -44,3 +44,7 @@
 ### R2022：Simultaneous two-row split primes and the entire usual primary in the cubic point derivatives
 
 在每个分裂辅助同时指定两行通常 Selmer 值，并使不同字母的四个交叉 Frobenius 全平凡。两共轭素内部无需平凡。原 $B$ 点完整 $k$ 重混合导数的系数范数估值下界是通常 Selmer 最小 $d-2k$ 个长度之和截于 $h$，另选一个有序素数块可在全部前缀同时取等。最小非零模 $p$ 重数为 $d/2$，全深度给出整个通常主部。[完整证明](results/R2022-simultaneous-two-row-split-primes-and-the-entire-usual-primary-in-the-cubic-point-derivatives.md)。
+
+### R2023：The full binomial divisor of the marked Gram at all angular residues
+
+全部权 $n=b+(p+1)d$ 的真实四元范数中，无须假定 $d+pd$ 无进位，即可在一列明示的窄同余类之外除去整个 $\binom{n+1}d$，余商模 $p^{1+v_p(d)}$ 等于 $\mathcal G_b/b!$。一固定正移位 $b$ 满足对所有充分大惯素及一切 $j\ge1$，$p^{2j}X_{(b+1)p^{2j}-1}\equiv X_b\in\mathcal O_p^\times\bmod p$。[完整证明](results/R2023-the-full-binomial-divisor-of-the-marked-gram-at-all-angular-residues.md)。
