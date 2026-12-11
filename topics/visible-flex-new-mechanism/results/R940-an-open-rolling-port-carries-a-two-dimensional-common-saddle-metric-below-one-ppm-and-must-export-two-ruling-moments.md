@@ -49,3 +49,29 @@ Every point of \(P\) is within .16 of \(c\). Write \(M=2w(.16+w)\), \(D=M+\pi w^
 Since \(g\succeq I\) on \(P\), the relative spectral error is at most \(\beta^2(\|dV_\phi\|^2+M^2/4)<6.794375\,10^{-7}\). The integrated source and linear spin fields have sufficient regularity for \(Y_\phi\) to be \(C^2\); they vanish in an open neighborhood of the hard interface. The fixed metric is exactly preserved on the protected set. The construction prices the union of that set and this rectangle. It supplies no closed global fixed-metric error or frozen refinement theorem.
 
 **Reproduction.** Use [the physical source and directed enclosure](../scripts/r940_carry_a_two_dimensional_compact_curvature_source_through_a_real_cylindrical_rolling_port_with_nonzero_outgoing_height_and_slope.py) with [the fixed input](../computations/20261211-a-two-dimensional-curvature-source-with-real-outgoing-rolling-data.json). [Native data](https://github.com/Rogerhu12/math-research-public/actions/runs/48710464078/artifacts/16484674385) preserve the directed enclosure and true positions and first derivatives at 27 independent quadrature/phase settings, ZIP SHA-256 1348916b49b1bb56afe708e775eb00a980826ce34bca42f0a7191b575aead546. The reported complete estimate comes from interval bounds over the rectangle and full phase range. The 96-node evaluations additionally compare the true position derivative with an independent centered difference and give maximum sampled relative error below \(4.30\,10^{-8}\).
+
+
+## Refinement of the actual position at the same metric and amplitude
+
+Keep the source, hard interface, amplitude, phase range and target metric above. In the rotating developed coordinates write \(F=F_{\rm cyl}+A T+B E+C N\). Differentiate the true circular frame by \((D_x-\partial_x)(A,B,C)=(\kappa C,0,-\kappa A)\). Let \(n\) denote the unit normal with the chosen frame orientation, \(k=F_{xx}\cdot n,\ m=F_{xz}\cdot n\). Evolve a single position and its velocity from the unperturbed cylinder on \(z=-.030\) by
+\[
+ F_{zz}=\Gamma^x_{zz}(g)F_x+\Gamma^z_{zz}(g)F_z+
+       \frac{K_g\det g+m^2}{k}\,n .
+\]
+This imposes the required tangential acceleration and the Gauss equation. The incoming cylinder has \(k=-.9995\). To price the resulting material metric we reconstruct all three coordinates with quintic splines in both spatial coordinates and a cubic spline across phases. Fixed \(C^2\) cutoffs give literal agreement with the incoming cylinder and protected half-plane. The independent evaluation differentiates this position in both material directions, including the frame derivatives and cutoff derivatives.
+
+| Transverse nodes | Stored ruling levels | RK4 steps | Solved phases | Tested phase–point pairs | Largest relative Gram error | Largest error on solved phases |
+|---:|---:|---:|---:|---:|---:|---:|
+| 240 | 41 | 80 | 9 | 101,598 | \(7.90110\,10^{-7}\) | \(2.00555\,10^{-9}\) |
+| 480 | 81 | 160 | 17 | 179,006 | \(5.11778\,10^{-8}\) | \(8.88523\,10^{-11}\) |
+| 960 | 161 | 320 | 33 | 333,822 | \(3.40945\,10^{-9}\) | \(2.69868\,10^{-12}\) |
+
+Each evaluation includes all phase midpoints, four additional off-grid phases, the complete fixed rectangular test grid, randomized locations and a true outgoing location at every tested phase. On the last run the minimum sampled \(-k\) in the evolution exceeded .92045 and the minimum sampled area exceeded .99999999997. Thus the improvement comes at fixed data and the residual on this test is driven principally by interpolation between solved phases. These are finite checks on the nonlinear continuation. The interval estimate in the preceding section applies to the explicit first correction.
+
+For a smooth solution a geodesic formulation gives direct propagation of the metric constraints. Launch orthogonal unit \(g\)-geodesics from the same incoming line. While regular their target metric is \(J^2 dx^2+d\ell^2\). Prescribe
+\[
+ F_{\ell\ell}=(m^2-JJ_{\ell\ell})n/k,\quad m=n\cdot F_{x\ell},\quad k=n\cdot F_{xx}\ne0 .
+\]
+Normal acceleration preserves \(|F_\ell|=1\); differentiating \(\langle F_x,F_\ell\rangle\) then preserves zero. Hence the actual metric is \(L^2 dx^2+d\ell^2\), \(L=|F_x|>0\). Its Gauss equation gives \(LL_{\ell\ell}=JJ_{\ell\ell}\). Initial \(L=J,\ L_\ell=J_\ell\) and ordinary differential equation uniqueness on \(L>0\) give \(L=J\) at every attained depth. This identity does not establish existence up to the outer boundary or furnish a closed completion.
+
+The [Cartesian continuation](../scripts/r940_continue_one_actual_rolling_saddle_metric_by_the_cartesian_gauss_equation_at_a_fixed_finite_amplitude.py) reads the same physical source and the [three refinement levels](../computations/20261211-fixed-metric-cartesian-continuation-of-the-two-dimensional-open-rolling-source.json). [The preserved field](https://github.com/Rogerhu12/math-research-public/actions/runs/48712141083/artifacts/16486347189) contains all 33 final phase positions in the actual rolling frame and the outgoing positions and full derivatives for all three levels, ZIP SHA-256 baee92bf7f2f4ecf6995f36b37a419f215e997851049a9ee6300a89e76cba84b.
