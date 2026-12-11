@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-complete-linear-image-at-every-fixed-finite-set-of-auxiliary-towers-on-the-integral-three-and-four-marking**](results/R2119-the-complete-linear-image-at-every-fixed-finite-set-of-auxiliary-towers-on-the-integral-three-and-four-marking.md) 已证明。整立方 J 且模四保持非分裂 Cartan 时，任一固定有限组辅助素数的完整线性塔联合像除有限个 j 外达到允许的全像，唯一可能的额外关系是二挠符号与三挠旋转符号之积等于行列式的固定二次特征。对全部二次扭曲同时成立。
+
+Siegel 排除有限例外依赖所选辅助素数集合，不能直接把异常素数本身加入。
+
 [**R2119-every-projective-hyperplane-on-all-three-fibers-and-every-projective-line-at-zero**](results/R2119-every-projective-hyperplane-on-all-three-fibers-and-every-projective-line-at-zero.md) 已证明。双零分支三纤维中任意一个射影超平面的总权重均 ≪H/p，无须线性关系的系数有短提升。零纤维中任意一条射影直线的总权重 ≪ H/min(p²,(p³H/log p)^{3/7}/p)，尤其 ≪H/p^{9/7}。
 
 大量向量仍可处在一般位置，超平面上界没有限制任意多直线的联合质量。
