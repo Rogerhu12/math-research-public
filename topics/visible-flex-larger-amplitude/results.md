@@ -223,3 +223,5 @@
 - [R2040](results/R2040-changing-the-physical-polar-cap-removes-the-measured-balanced-flux-excess.md) With the same incoming Cauchy data, actual free polar height changes reduce the midpoint signed capacity ratio from 1.03910 to .97484. The disk equation still needs correction.
 
 - [R2237](results/R2237-the-full-second-derivative-difference-on-the-fixed-fine-sphere.md) encloses the full difference of spatial first and second derivatives on the fixed fine sphere in every native radial cell, including the regular polar limits.
+
+- [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) On 263 phases the independent fourth-level peak decreases to $1.681571\cdot10^{-9}$. A continuous selection controls every time on its selection grid.
