@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-two-tests-over-the-prime-field-and-a-single-orbit-test-for-the-split-rational-division-chain",
+  "summary": "用不变微分恒等式把分裂异常素数下的除点幂次检验化为素域上两式。第一式的系数由一阶递推给出，第二式抽取普通 p 分点多项式的稀疏系数。整条链必须留在同一组公共根内，末步落到原超奇异值。",
+  "gap": "尚需排除随 p 变化的公共根和可行末边。即使无末边，也只推出原标记在 p 处本原。",
+  "more": "在惰性素数上分别计算全 p 分点多项式的第一阶退化和末步 Frobenius，再比较超奇异条件。",
+  "msg": "Test split rational division by a prime-field recurrence and one terminal orbit"
+ }
+]
