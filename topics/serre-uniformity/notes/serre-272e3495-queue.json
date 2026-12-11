@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-splitting-the-cusp-on-simultaneous-lifts-selected-by-the-actual-odd-ordinary-point",
+  "summary": "对 p≡3 mod 4 的奇整点，在符号自相关非零且能检出 7 的特征中任选 l 个 Frobenius 轨道，总大小 f。原点有次数 2^f 的几何连通有理提升，至少有 2^{l−1} 个有理尖点轨道。这样的特征总存在，单轨时给出再分裂的显式迹条件。用实际单位符号与同一尖点的领先系数匹配，其他尖点的阶证明几何独立性。",
+  "gap": "多尖点轨道还需要随 p 一致的高度界。单轨且迹位非零、偶整点和非整原点仍待处理。",
+  "more": "利用匹配本身选取小次数或稀疏函数，估计 Runge 所需的极点和系数，并研究单轨迹条件。",
+  "msg": "split cusps on simultaneous odd-label lifts carrying the actual integral point"
+ }
+]
