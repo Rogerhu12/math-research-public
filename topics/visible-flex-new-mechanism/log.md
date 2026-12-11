@@ -342,3 +342,5 @@
 - A [新实闭球两轴全Gram](results/R940-a-global-regular-registration-with-full-gram-control-on-the-actual-mirrors-and-waist.md) 首四根修正体全时闭嵌入与异像，固定g使整腰极点零误、双轴全谱<2.036e−7；其焦量实测2.654超限，改物继续。
 
 - A [五十步真实自由角](notes/R940-fifty-accepted-physical-steps-with-a-free-regular-angle-and-the-four-integral-successor.md) 完整相对谱九时峰.050355，焦.997751、初包球1.480286，尚无整域证。实末场嵌套扩充，另一物保同长四根。 四根支另48步到谱.0723、焦1.00234，旧全轴实证物有焦超，未移用。
+
+- A 在 .github/workflows/ 增加 analytic-oval-four-integrals-focal-repair.yml，用于保已受理末场及其同一目标，只释放物理控制修焦，对17和33个钟的实际四积分修正形独验。。
