@@ -10,11 +10,11 @@
 
 [实物四根全管](results/R940-a-complete-tube-and-both-large-motions-after-the-four-integral-physical-mirror-repair.md) 同一闭面全时D₀<2.974、reach≥.2975、δmat≥.895、δE>0且双轴全谱<2.709e−7。[整盘能量](results/R940-the-two-disk-dirichlet-test-and-its-physical-derivative-under-the-quarter-waist-shift.md)严排它保上盘与腰钟的任意共同g误≤.00575079880，已真改物。
 
-[全时实物Fourier右逆](results/R940-a-physical-fourier-right-inverse-for-finite-marked-metric-tests-along-the-entire-moving-waist.md) 腰上一标两法率不同，在相邻不交环以完整实图给任意有限组分离同g的测量一个连续右逆，能全时精确付小改量。尺度损失仍待控制。
+[保角尺度的自由内标界](results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) 仅要求上盘边界对应保对径，上盘内部任重标。共同误ε迫两标准log尺度差在同一相位下的均方根≤显式O(ε)；适用于真实Zernike矩与高斯双矩。
 
 [单一有号曲率测度](results/R940-one-signed-gaussian-measure-gives-uniform-whole-sphere-control-from-weak-moments-under-a-thickness-bound.md) 镜球等腰长，只钉半转极与一腰标。归一保角盘上K dA用双对数势恢复全g；管、面积和三点分离给统一余项，全时弱矩趋同即整球谱一致趋同，有有限多项式上界。[规范保角盘实算](notes/R940-the-normalized-green-pair-and-two-independent-log-scale-moment-systems-on-the-actual-signed-pole-sphere.md) 54步物的六频尺度矩峰.005018，五钟最细两公式差≤6.44e−8，末初矩差.0042834。已接六时间控、真实法向和两级双势改形。
 
-[九个真实腰自由度](results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md) 换支撑函数保总腰长、双端弦差.895和鞍腰K，18与20频固定刚体角，12频余弦区分所有时刻。定宽二喷延拓已给，须和内盘覆盖全管。
+[九个真实腰自由度](results/R940-nine-physical-waist-directions-with-fixed-macroscopic-chords-and-a-protected-image-invariant.md) 换支撑函数保总腰长、双端弦差.895和鞍腰K，18与20频固定刚体角，12频余弦区分所有时刻。已接规范盘形导。
 
 [放宽水平管的实物](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#physical-return-under-the-cylindrical-tube-criterion) 插三结点再75步，25时谱.047148、焦.998524、柱支撑余.236289、初半径1.48899、轴差.898853；纬圈独立比较仍需.037029。释放横截面对称和g角依赖。
 
