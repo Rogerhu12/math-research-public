@@ -175,3 +175,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-cubic-family-with-material-harmonics.yml，用于在同一四阶材料角谱下同时优化三次时间物理补盘。
 
 - A 在 .github/workflows/ 增加 analytic-oval-eliminate-longitude-from-the-whole-moving-cap.yml，用于归一材料纬圈弧长后联解横速、圈长与余剪切。
+
+- A 在 .github/workflows/ 增加 analytic-oval-stable-shape-and-pole-derivatives.yml，用于消除极端处残差差分的抵消，同时继续真实物形下降。
