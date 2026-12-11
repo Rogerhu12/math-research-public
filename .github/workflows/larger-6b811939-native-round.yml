@@ -1,0 +1,192 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-398]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-398
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="f2cd63e0a7f8e43268a48aaa05c151c83bbd2889"
+          root="a789bb81b2df14a80818ecee4a5ff814b0a42d0e"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          local_data={}
+          for v in json.loads(r'''[{"num":2050,"message":"Prove a uniform operator estimate on the large thick sphere and test any reference","entry":"[R2050](results/R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md) Full operator error at most 260 ppm everywhere on the thick large-motion R2046 sphere. The same motion excludes one ppm for every fixed metric.","log":"Used the two native sections of 48789516020 to bound the entire Gram operator by positive radial controls, time subdivision and a sharp angular extension. Both cover all their cells. A rational comparison on the very same state excludes even a changed reference metric at one ppm.","files":[{"path":"results/R2050-an-all-time-relative-operator-bound-on-the-thick-large-motion-sphere.md","body":"# R2050. An all-time relative operator bound on the thick large-motion sphere\n\nOn exactly the [R2046](R2046-the-normal-tube-and-two-displacements-of-a-single-rational-sphere.md) motion let $g$ be its initial induced metric. Then at every point, for the full motion,\n$$\n      (1-.000260)g \\le g_t\\le (1+.000260)g .\n$$\nIn particular this single bound includes the mixed term in an orthonormal frame. It holds simultaneously with the lower bounds $.33185,.6649,.1457$ for reach, material displacement and image displacement of R2046. Conversely this particular motion does **not** admit any fixed reference metric giving relative error $10^{-6}$.\n\n## Positive controls for the two matrix inequalities\n\nUse [gram.py](../scripts/r2046/gram.py) on the exact R2046 data. After the radial conversion there, write $A_{ia}(q)$ for each dehomogenized $3\\times 2$ derivative control at angle $q$. Its indices are time and radius. The columns are the physical first derivatives in the chosen chart, with angular column divided by radius on the disk. Set\n$$\n    t_i=\\binom8i w_i,\\quad r_a=\\binom da y_a ,\n$$\nwhere $y$ is the radial denominator of degree $d=5$ or $7$. All weights are positive. Form the symmetric matrices\n$$\n   G_{kh}=\\frac{\\sum_{i+j=k,\\ a+b=h}t_it_jr_ar_b A_{ia}^{T}A_{jb}}\n   {(\\sum_{i+j=k}t_it_j)(\\sum_{a+b=h}r_ar_b)} .\n$$\nBoth ordered pairs are included. By multiplication of Bernstein polynomials, the Gram matrix has these controls and the squared denominators. Thus for each $h$ one first combines in time with weights $(\\sum_{i+j=k}t_it_j)/\\binom{16}k$ in degree 16, giving $C_h(t,q)$. At time zero write $H_h(q)=G_{0h}(q)$. The final positive radial combination is the same at every time.\n\nPut $\\epsilon=.000260$. Test, for each $h$ separately, both matrices\n$$\n               S^\\pm=\\epsilon H_h\\pm(C_h-H_h).\n$$\nUse the 2048 equally spaced angles starting at zero. Conjugation by $\\operatorname{diag}(1,-1)$ gives the reflected half. Set $T$ equal to the largest computed initial control trace at this $h$ on the grid, plus $10^{-6}$. Subdivide in time at midpoints as needed, retaining the original $H_h$. The test subtracts $(.00093\\epsilon T+3\\cdot10^{-9})I$ from each signed control, then requires both diagonals positive and determinant above $10^{-19}$.\n\nThe arithmetic reserve below gives $S^\\pm>.00093\\epsilon T I$ at the grid angles for all times by convexity. Adding the two signs gives $H_h>0$ there and also $S^\\pm<2\\epsilon T I$. At fixed $t$ and fixed unit vector $v$, the function $v^TS^\\pm v$ is a trigonometric polynomial of degree at most 28. Subtract the midpoint of these last scalar bounds and apply the constant-denominator secant estimate of [R2026](R2026-a-rational-phase-grid-for-the-full-space-time-relative-gram-operator.md). As $\\sec(28\\pi/2048)-1<.00093$, the all-angle lower bound is strictly positive. This holds for every direction. Combining in radius proves the claim, also at the pole by the regular rotating frame. The spatial immersion needed for relative errors follows independently from R2046.\n\n## Rounding bounds\n\nUse the R2046 arithmetic conventions with $u=2^{-53}$. The radial conversion and seam correction are rational. The trigonometric values use Arb at 128 bits, with the absolute errors of their binary64 conversions explicitly checked below $10^{-15}$. Each 15-term evaluation of a derivative component has absolute coefficient sum below 18 by the check on converted values (allow $18.001$ for the exact sum). Even allowing 50 rounding steps per term on its accumulation path gives absolute error below $2\\cdot10^{-13}$. Each computed component has modulus below 12. A scalar product has absolute product sum at most 432 on these data, and error below $2\\cdot10^{-11}$ including input errors.\n\nIn one convolution control there are at most $9\\cdot8$ summands. Binomials are exact integers. The positive scalar sums for each weight normalization have at most nine terms. Allowing 300 rounding steps on each term's path, including divisions and both normalizations, costs at most $432(300u)/(1-300u)$ on the computed products. Hence $4\\cdot10^{-11}$ bounds the entry error and the trace allowance in $T$ suffices. Time weights before subdivision have relative error below $40u$.\n\nAt the observed depth of at most four there are at most 64 pair averages along any path. At stage $l$ the weight error is below $(40+2l)u$ by positive averaging. Perturbations of each normalized pair multiplier including division and the following product and addition cost less than $(90+5l)u$ relative to that multiplier. By convexity the entry error remains below\n$$\n  4\\cdot10^{-11}+433u\\sum_{l=0}^{63}(90+5l)<8.2\\cdot10^{-10}.\n$$\nThis also justifies the modulus bound 433 inductively. Positive weights stay in normal range by the input checks. Subnormal additive errors on coordinates contribute less than $10^{-260}$. Including $H_h$, sign arithmetic, the scalar shifts and twice the entry bound for the operator norm costs below $2\\cdot10^{-9}$. For the computed shifted entries $a,b,c$ passing the test, $a,c>0$ and $b^2\\le(1+8u)ac+10^{-300}$ by the rounded product comparisons. The diagonals are below .01 by the opposite sign checks and the measured trace maxima. This determinant test therefore loses less than $10^{-14}$ in the lower eigenvalue, within the reserved $3\\cdot10^{-9}$.\n\n## Reproduction and obstruction\n\nRun 48789516020 at d7c26e7e4bfd25828578a07f3875143746bb0d35 using the R2046 environment. Read archive 16524547854 with inner SHA256 6cb39d1e94dd2f24dd80c4ebfd13c1e4884abc0fd03c38b6334adf553cac0427. Sections 0 and 1 respectively cover even and odd radial indices on both charts. They each handled 84 cells, visiting 1,922,048 and 1,914,626 time tree nodes including parents. Both returned zero misses, no early exit and maximum depth four. The largest computed trace was below 9.151.\n\nAt the shoulder knot of index 43 and $q=\\pi/2$ let $e,f$ be the squared lengths of the same radial derivative at the two endpoints. The exact rational cardinal-angle test returns $|e-f|/(e+f)>10^{-6}$ (approximately $2.4673251\\cdot10^{-5}$). A common reference value $s>0$ for which both lengths squared lie in $[(1-\\eta)s,(1+\\eta)s]$ requires this ratio at most $\\eta$. This excludes one ppm even allowing a new reference. The upper estimate is for this finite object only.\n\nUncommitted report ZIPs by section with SHA256\n\n- 16524845776  56fc867819c423ca2da1f5c8d3c15ac4700cfb43748d79df1a7bfa80656bcae4\n- 16524761061  737668f455eb6c4f85f42279a213eadd2eb0e5683fed081d2f167a82aa288312\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          NATIVE_WORK
