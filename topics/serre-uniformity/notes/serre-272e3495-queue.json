@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-opposite-central-characters-and-simultaneous-local-triples-in-deep-b2",
+  "summary": "整 B2 且 9 整除 p+1，若 k 为零，则两条真实大块有理点的三分点中心特征精确互为相反数。在 p 与二处两点都局部三整除。两特征在三以外只能分歧于 p 为局部立方的分裂三次亏损素数。",
+  "gap": "仍需排除这对相反特征的实现。即便两条特征均为零，也只给两点同时全局三整除，未排除更深或非零细块。",
+  "more": "用在复共轭下唯一归一的 1−ω 除点，使两点之和等于有序大块。利用二处的消失同时消去可能的导子九特征。",
+  "msg": "force exact opposite central characters and local divisibility of both deep B2 points"
+ }
+]
