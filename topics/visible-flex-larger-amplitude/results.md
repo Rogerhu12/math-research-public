@@ -374,3 +374,5 @@
 - [R1768](results/R1768-a-growing-polar-solution-for-the-adjustable-physical-mothers.md) proves the growing physical pole for the adjustable endpoint family and tests seven meridian controls shared across all phases of the whole angular-metric construction.
 
 - [R1773](results/R1773-a-full-rotating-euclidean-disk-on-a-thick-closed-sphere-and-the-motion-forced-beyond-its-rim.md) realizes a complete material unit disk on a smooth closed sphere with reach above .298, diameter below 2.92, material discrepancy above .699 and a positive image change. A flat annulus still changes metric. Every common-metric extension of the rim must move a whole neighborhood beyond it.
+
+- [R1772](results/R1772-closing-arbitrary-latitudes-on-the-actual-sphere-by-their-tangent-median.md) preserves the true angular metric on unrestricted closed space curves, gives a macroscopic endpoint path with a nonplanar equator and tests all signed material latitudes together.

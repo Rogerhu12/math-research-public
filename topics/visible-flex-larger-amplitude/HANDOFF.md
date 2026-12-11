@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: b45b3ce31f9885bce044f0b10ce7b92211f3e41c
+Latest README comparison: c490e78fd4b41d3a57a42e5d425db53e82a3a2dc
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/c9f249d7af4b5cdd2e26f0c5fb1b0ff10b18ce3f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -33,3 +33,5 @@ Latest README comparison: b45b3ce31f9885bce044f0b10ce7b92211f3e41c
 [R1768](results/R1768-a-growing-polar-solution-for-the-adjustable-physical-mothers.md) proves the growing physical pole for the adjustable endpoint family and tests seven meridian controls shared across all phases of the whole angular-metric construction.
 
 [R1773](results/R1773-a-full-rotating-euclidean-disk-on-a-thick-closed-sphere-and-the-motion-forced-beyond-its-rim.md) realizes a complete material unit disk on a smooth closed sphere with reach above .298, diameter below 2.92, material discrepancy above .699 and a positive image change. A flat annulus still changes metric. Every common-metric extension of the rim must move a whole neighborhood beyond it.
+
+[R1772](results/R1772-closing-arbitrary-latitudes-on-the-actual-sphere-by-their-tangent-median.md) preserves the true angular metric on unrestricted closed space curves, gives a macroscopic endpoint path with a nonplanar equator and tests all signed material latitudes together.
