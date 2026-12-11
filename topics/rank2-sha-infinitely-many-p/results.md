@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2105（The adjoint unit of the two rank-two curves and the weight-zero extension which it determines）**。原 E225 与 E−200 的 Rankin–Eisenstein 类在 Hom(A,B)(1) 的投影同其真实刚化比值所生成的固定单位严格相差一个非零有理数。每个好分裂 p 上，两处真实对数给权补偿后的唯一全局 η 角色，并给出严格 Selmer 类跨曲线紧支撑提升的精确 PT 判据。 两处对数之比超越，故补偿行的核中没有非零代数斜率。[完整证明](results/R2105-the-adjoint-unit-of-the-two-rank-two-curves-and-the-weight-zero-extension-which-it-determines.md)。
+
 - **R2104（Minimal analytic rank beyond bounded index by an exact squarefree angular inverse）**。在两种研究素数及任意导子 P=p^k 上，补偿 CM 角色只要局部核不超过 P^{1/3−ε}，整条指定轨道上每项均有符号预定的最小解析秩。一个截断于平方自由支撑的有限多项式严格消去短方向，负号一导只多留素数幂项，故无需小素相位的任何假设。[完整证明](results/R2104-minimal-analytic-rank-beyond-bounded-index-by-an-exact-squarefree-angular-inverse.md)。
 
 - **R2103（The complete ordinary linear coefficient as a residue on one fixed elliptic curve）**。固定 $Y:X_1(N)\to E_{2025}$，以整系数原函数 $dZ=x\omega$ 的盘留数给出原普通一导 $\Lambda_p^*$ 的全精度定权等式。规范 Frobenius 的微分迹把留数泛函乘以单位根，精度 $p^{k+1}$ 仅需 $p^k+O(k+1)$ 阶极部。首位化为 $B(\mathbf F_{p^2})$ 的真实超奇异像残数与唯一极阶 $p$ 的显式多项式原函数。尚需在某精度证明该和非零。[完整证明](results/R2103-the-complete-ordinary-linear-coefficient-as-a-residue-on-one-fixed-elliptic-curve.md)。
