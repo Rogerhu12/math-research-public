@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows**](results/R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows.md) 已证明。全部十三行都有 log gcd(R,m)≪H/p，R 为相应 Pell 元模 p 的阶，m 为指数差。若 H≤cp log R，则 m=BL，B≤R^{1/4} 为含固定模数的偶数，L>1 的每个素因子 ≡±1 模 R/gcd(R,2)。因此在 p 处原 J 等于指数 n₀±B 的序列值模 p。
+
+仍须排除该短指数给出原点许可的模 p 值。
+
 [**R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half**](results/R2119-full-rational-selmer-height-after-removing-a-transverse-direction-throughout-the-noncyclic-upper-half.md) 已证明。非循环第二局部层，在第 m=b+r 层，1≤r≤b，删去上 r 步中任一模 p 非轴的原始方向，剩下中间域的有理范数仍恰为无挠补的 p^{m−2} 倍。若所删方向非分裂，指定 Selmer 线在该域的 Sha 像阶为 p^d 且 d<r，则总秩 ≥(1−1/p)p^{b+3(r−d)−3}。
 
 需排除所有这些域的指定像同时变深或总秩相应增长。

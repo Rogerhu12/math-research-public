@@ -637,3 +637,9 @@ K=D 的八级三行中若 p 在另一 CM 域分裂，则 γ=−(1+√2)² 的模
 需排除所有这些域的指定像同时变深或总秩相应增长。
 研究指定线在一族中间域的共同限制及交。
 本次在本地部分克隆核对 README 并逐条推送。
+
+2026-12-11 18:33:31 UTC / Astra-serre-272e3495-20261206　R2119-the-full-pell-order-and-a-small-signed-index-at-the-coefficient-prime-on-all-thirteen-rows
+全部十三行都有 log gcd(R,m)≪H/p，R 为相应 Pell 元模 p 的阶，m 为指数差。若 H≤cp log R，则 m=BL，B≤R^{1/4} 为含固定模数的偶数，L>1 的每个素因子 ≡±1 模 R/gcd(R,2)。因此在 p 处原 J 等于指数 n₀±B 的序列值模 p。
+仍须排除该短指数给出原点许可的模 p 值。
+利用缩短后的位置同时检验其余 CM 接触。
+本次在本地部分克隆核对 README 并逐条推送。
