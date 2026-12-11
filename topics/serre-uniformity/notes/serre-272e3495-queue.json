@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-nondivisible-classes-over-the-original-projective-fields-for-all-sufficiently-large-exceptional-pairs",
+  "summary": "修正原射影域未扭接收配对的定义域。两端均要求在两个接收素数处分裂，消去局部嵌入和核转移的标量歧义。在共同分裂域内作交换子变化，逐层归一化损失的几何和任意小，原不可除 Sha 下界不变。",
+  "gap": "旧版只要求一个输入分裂的转移公式不再使用，整数主项也只对修正后的双端分裂域陈述。",
+  "more": "非平凡辅助型在接收处有零次和一次上同调消失，无此局部歧义。主问题仍需控制实际原标记的提升。",
+  "msg": "impose simultaneous splitting on both inputs and sum the transfer losses geometrically"
+ }
+]
