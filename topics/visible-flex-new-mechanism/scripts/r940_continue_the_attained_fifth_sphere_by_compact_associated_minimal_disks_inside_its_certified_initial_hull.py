@@ -125,6 +125,7 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
     if mirror is not None:
         if wide is not None:raise ValueError('select a single field family')
         import r940_move_the_entire_fifth_cap_along_shared_material_height_bands_using_its_actual_initial_mirror_chords as mirror_fields
+        mirror,fiber_report=mirror_fields.fiber_windows(world,grid,times,hot,hh,mirror)
         edges=mirror_fields.choose_edges(world,hh,mirror,grid(24,53,.419,hot))
         count=len(edges)-1
         centers=np.zeros((count,3));axes=np.zeros((count,3,2));frames=np.zeros((count,3,3));sigs=np.zeros(count)
@@ -205,7 +206,7 @@ def run(world,grid,cylinder,contact,r,out,score,times,O,C,win,cyl_report,wide=No
             tests=np.asarray(tested).reshape(-1,nv))
         temp.replace(path)
         path=out/'the-common-quadratic-fields-and-their-actual-three-Grams-on-the-fifth-sphere.json';temp=path.with_suffix('.partial')
-        temp.write_text(json.dumps(dict(mirror_azimuth=mirror,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
+        temp.write_text(json.dumps(dict(mirror_azimuth=mirror,immutable_levels=fiber_report if mirror is not None else None,wide_azimuth=wide,sites=len(centers),radius=R,steps=record,independent=independent),separators=(',',':')));temp.replace(path)
     mw,fw=test(work,c);ma,fa=test(audit,c)
     if not fw or not fa:raise ArithmeticError('singular restored world on disk controls')
     peak=np.maximum(mw,ma);save()
