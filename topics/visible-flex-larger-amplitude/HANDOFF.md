@@ -2,7 +2,7 @@
 
 **未完成；Astra-larger-6b811939-20261207，进行中。** Need one connected closed C² embedded material movie, strong spatial-C² time continuity and one full fixed g; full-E(3) material>=.2D0, genuine image change, alltime reach>=.1D0, and all three Gram errors<=1ppm everywhere/alltime. SAME input/g/time must refine to ~1e-11/solver tolerance; reproducible meshes<5MB and strict-existence gap. D0 is the actual INITIAL WHOLE diameter.
 
-Latest README comparison: 67fc95a8cb1499d73c3abaad46d2491663732dbf
+Latest README comparison: 48af78e0a705f5dc41ac9db7fc8fb593eed4fe91
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/fb82ef06770eb0ab8a725143307e9010f6f07f1f/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). R1600 and R1678 have thick closed inputs. R1650 starts a free polar disk.
 
@@ -35,3 +35,5 @@ Latest README comparison: 67fc95a8cb1499d73c3abaad46d2491663732dbf
 [R1847](results/R1847-tangential-smoothing-of-the-true-moving-rim-jets-and-a-curvature-measure-test.md) bounds transverse extension from the actual rim jets and records all four signed curvature and conformal-moment fits. The complete inverse-chart and curvature audits failed.
 
 [R1855](results/R1855-four-common-conformal-metrics-and-radial-chamber-fits-on-the-actual-saddle-ports.md) records four full radial boundary fits, including one positive sampled development in all 13 phases. Developed positions failed both the saddle return and the full Gram test.
+
+[R1817](results/R1817-a-thin-angular-transition-gives-a-bound-for-the-entire-normal-radius.md) gives a general ordered normal-chord bound for an angular layer and certifies reach below .023381 for the fixed original R1823 shoulder. The witness uses two actual plateau points, analytic normals and exact dyadic interval arithmetic, with both native diagnostic records preserved.

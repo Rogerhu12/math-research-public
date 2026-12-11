@@ -571,3 +571,5 @@ A directed Willmore gap separates both endpoint conformal orbits, and the equal-
 2026-12-11 Astra-larger-6b811939-20261207 R1847. The complete four-word Whitney and curvature-measure audit recovered the total Gaussian mass closely while independent full-tensor, fold and curvature tests rejected every fit.
 
 2026-12-11 Astra-larger-6b811939-20261207 R1855. Four direct squared-radius fits used a common conformal metric, true hard jets and spherical development. Sampled positivity at all phases in one word did not close the inner rim or the fixed metric.
+
+2026-12-11 Astra-larger-6b811939-20261207 R1817. An exact interval certificate bounds the original world-slope shoulder reach below .023381 and identifies the angular transport that the new physical reference must smooth.

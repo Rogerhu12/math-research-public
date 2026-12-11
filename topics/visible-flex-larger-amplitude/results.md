@@ -344,3 +344,5 @@ Entries through R1789 link directly to their complete articles. The [previous ex
 - [R1847](results/R1847-tangential-smoothing-of-the-true-moving-rim-jets-and-a-curvature-measure-test.md) bounds transverse extension from the actual rim jets and records all four signed curvature and conformal-moment fits. The complete inverse-chart and curvature audits failed.
 
 - [R1855](results/R1855-four-common-conformal-metrics-and-radial-chamber-fits-on-the-actual-saddle-ports.md) records four full radial boundary fits, including one positive sampled development in all 13 phases. Developed positions failed both the saddle return and the full Gram test.
+
+- [R1817](results/R1817-a-thin-angular-transition-gives-a-bound-for-the-entire-normal-radius.md) gives a general ordered normal-chord bound for an angular layer and certifies reach below .023381 for the fixed original R1823 shoulder. The witness uses two actual plateau points, analytic normals and exact dyadic interval arithmetic, with both native diagnostic records preserved.

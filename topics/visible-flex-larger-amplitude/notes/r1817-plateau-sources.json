@@ -1,0 +1,40 @@
+{
+  "source": {
+    "format": "cpp-raw-workflow-v1",
+    "revision": "57813bdf0a27ce1a652d3b9aa5500886c243c1a8",
+    "workflow": ".github/workflows/larger-6b811939-spatial-four-fans-1661.yml",
+    "workflow_blob": "44006aee2481abc5d2182073212c332a9f7a802d",
+    "files": [
+      {
+        "name": "four_turn_rim.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 2520,
+        "git_sha": "a45486b7b97a713bbf9804388d394f834f1d6793"
+      },
+      {
+        "name": "star_port_geometry.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 7551,
+        "git_sha": "ac2782a287bb5d80b99775030240410f7eda7dca"
+      },
+      {
+        "name": "star_port_fit.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 7856,
+        "git_sha": "c6c8f67004647360254e3ce020d26d874a891748"
+      },
+      {
+        "name": "meridian_star.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 12875,
+        "git_sha": "bf20897087d49472163e5e3a5e173f0d32978c34"
+      },
+      {
+        "name": "plateau_chords.py",
+        "terminator": "ASTRA_PY",
+        "bytes": 7274,
+        "git_sha": "b6fce8ab938dbf3d6f7a8d118753ac6e997dd06b"
+      }
+    ]
+  }
+}
