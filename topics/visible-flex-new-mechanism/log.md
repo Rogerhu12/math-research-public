@@ -394,3 +394,5 @@
 - 2026-12-11 10:17:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共同径向度量的双坐标凸窗](results/R940-a-convex-two-coordinate-test-for-the-whole-radial-metric-with-both-exact-length-and-area.md) 在固定实材图内，速度与面积密度的联合窗是凸的。空纬圈窗只需三个实物见证。精确面积与镜长可同时用方向支撑检验。[起伏真纬圈](notes/R940-the-first-nonplanar-material-rings-and-the-signed-horizontal-curvature-after-resumption.md) 经33+39步后前段实谱.076217、焦.97458，末段嵌套比1.005602；从前段释放极高及定行列式极喷。 新实物八迹最低.99998324，改局部有限元、双时辛形式及真盘保角密度。
 
 - 2026-12-11 10:33:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [调和坐标的面积矩](results/R940-harmonic-coordinate-area-moments-test-the-complete-disk-including-its-conformal-scale.md) 两坐标总能量与全体实盘矩等价刻画同一径向保角盘（需正则坐标），同材腰钟下任意共同g给跨时矩差界。[双通量误差](results/R940-a-quadratic-harmonic-moment-error-bound-from-two-explicit-flux-residuals-on-the-physical-sphere.md) 真物上用显式载荷原函数，误差只付伴随与原解的残差乘积及二次项。 联解实物支撑和四根投影，另续真自由角间时根。
+
+- [三积分球各时按真实有号焦与支撑改形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-section-changes-at-its-own-signed-focal-and-support-contacts)。192步后33时两签过、谱[.17378,5.62483]，凸焦预算.77948仍少.01947。
