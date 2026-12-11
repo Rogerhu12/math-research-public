@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1908（Two imaginary quadratic rank-zero columns and genuine one-place reflection rays for the entire horizontal modulus）**。选取两条固定虚二次秩零扭曲的原始 Kato 列。正密度反射素数 q=Wn−1 的每个研究因子 p^a∥n 都有两个只在 q 分歧的真射线角色，交叉杯均回到原 E[n]；同一水平整数上的局部阶数由两枚实际 Frobenius 读数决定。[完整证明](results/R1908-two-imaginary-quadratic-rank-zero-columns-and-genuine-one-place-reflection-rays-for-the-entire-horizontal-modulus.md)。
+
 - **R1907（One Eisenstein norm sum with twelve lifts per pair and a positive proportion in every row）**。在 N(a)+N(b)=qr 上每对方向恰十二个 Eisenstein 整数提升，固定旧权乘 [ab]⊗[ab] 的全和等于原张量的 48 倍。对角表每一行、每一列的正值和负值均各占一致的正比例。[完整证明](results/R1907-one-eisenstein-norm-sum-with-twelve-lifts-per-pair-and-a-positive-proportion-in-every-row.md)。
 
 - **R1906（Global unit roots in every fixed real layer and the two cubic annuli of the original signed determinant）**。若原平凡驯角行列式连续两层均为单位，每个固定实圆分子层的真实相对范数商是指数随层数增长的全局单位幂，其根的绝对对数高度仅为 O(m)。两相反三次 Dwork 环读数以 q^{m−O(1)} 精度来自同一个系数 O(m) 的 Eisenstein 整数，并推出共同有号列关系及 Hankel 行列式估值间隙。[完整证明](results/R1906-global-unit-roots-in-every-fixed-real-layer-and-the-two-cubic-annuli-of-the-original-signed-determinant.md)。
