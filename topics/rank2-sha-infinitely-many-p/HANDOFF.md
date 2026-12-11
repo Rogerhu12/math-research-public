@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3c68592218ee76e99b95bb8f52b9ce2afd15102c
+最近读过的提交：9e659033d908826bf918bfd22297f20eaebf073e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -24,10 +24,6 @@
 
 ## 新增数学结论
 
-### R1822：A self-dual integral Fourier law and equal denominators at both primes in the entire CM tower
-
-任意阶归一逆差分在全核上的有限 Fourier 变换交换共轭方向，连通与平展两处的最小系数赋值逐层完全相同。[完整证明](results/R1822-a-self-dual-integral-fourier-law-and-equal-denominators-at-both-primes-in-the-entire-cm-tower.md)。
-
 ### R1823：Exact layer growth and the first denominator of every normalized inverse from one étale series
 
 每个归一逆差分的首个分母层及此后增长由同一平展级数给出。三次只用原二、三次系数，更高阶有截断对数修正。[完整证明](results/R1823-exact-layer-growth-and-the-first-denominator-of-every-normalized-inverse-from-one-etale-series.md)。
@@ -39,3 +35,7 @@
 ### R1825：An equivalence on the entire first division scheme and sifting every other study factor
 
 在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。[完整证明](results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)。
+
+### R1826：Linear independence of all fixed ring class fibers at every sufficiently deep primitive character
+
+固定低层的各整纤维在任一充分深本原角色上的加权和，对任意预先固定有限域线性无关。仍需控制平凡频率。[完整证明](results/R1826-linear-independence-of-all-fixed-ring-class-fibers-at-every-sufficiently-deep-primitive-character.md)。

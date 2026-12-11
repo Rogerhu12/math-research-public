@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1826（Linear independence of all fixed ring class fibers at every sufficiently deep primitive character）**。固定低层的各整纤维在任一充分深本原角色上的加权和，对任意预先固定有限域线性无关。仍需控制平凡频率。[完整证明](results/R1826-linear-independence-of-all-fixed-ring-class-fibers-at-every-sufficiently-deep-primitive-character.md)。
+
 - **R1825（An equivalence on the entire first division scheme and sifting every other study factor）**。在完整第一层除点群概形上，筛去所有其他小因子及异常因子后的三次或四次差分失败与原曲线无穷多通常有限等价。两条单侧也可同时保留。[完整证明](results/R1825-an-equivalence-on-the-entire-first-division-scheme-and-sifting-every-other-study-factor.md)。
 
 - **R1824（The entire finite flat division algebra and the exact two-variable order without a character projection）**。普通素数幂的完整有限平坦除点代数无须预选角色，增广理想幂的余类阶恰由原二变量级数的有限窗口给出，含所有非本原层。[完整证明](results/R1824-the-entire-finite-flat-division-algebra-and-the-exact-two-variable-order-without-a-character-projection.md)。
