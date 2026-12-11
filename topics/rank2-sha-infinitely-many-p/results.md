@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2157（Any prescribed residual class line is the exact kernel in a cyclic prime-degree constant extension）**。任意指定线在循环 p 次域中是精确的主化核，可指定局部全裂。两个循环 p 次层统一主化原一层。单侧 F_m 的整个驯分量由一层循环 p^{m+O_p(1)} 扩张同时主化，原严格根保持独立且有全局单位代表。给出非零辅助素见证的底层范数下界。[完整证明](results/R2157-any-prescribed-residual-class-line-is-the-exact-kernel-in-a-cyclic-prime-degree-constant-extension.md)。
+
 - **R2156（Pruning single-division characters and disjointness at every proper residual index）**。从群的生成元中按整特征去掉高权，使辅助 p′ 剩余域所需指数降至 O(log p)。用 Robert 单位两旧符号的固定导数、有限 Gras 定理和高度界，证明密度一普通素数上只须指数至少二，且任意多个各自合格的 pro-p 辅助塔可同时条件化。[完整证明](results/R2156-pruning-single-division-characters-and-disjointness-at-every-proper-residual-index.md)。
 
 - **R2154（Frozen tame character and the finite unramified part of its cyclotomic reflection）**。冻结 Teichmüller 角色的圆分反射只用一个固定域。未分歧部分每层为有限 W[p^m] 的对偶，W 到原类群有循环核和循环余核，核阶由两处单位对数的指标决定。最后分歧度逐层乘 p。[完整证明](results/R2154-frozen-tame-character-and-the-finite-unramified-part-of-its-cyclotomic-reflection.md)。
