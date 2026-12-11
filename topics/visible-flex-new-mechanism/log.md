@@ -240,3 +240,5 @@
 - A 在 .github/workflows/ 增加 analytic-oval-cartesian-global-integrals.yml、analytic-oval-cartesian-implicit-common-metric.yml，用于自由Cartesian整盖完整局部导数、两个真全局积分及完整共同面积势实算。
 
 - A [Gauss与势范数两标量](results/R940-the-common-cap-metric-follows-from-the-area-potential-norm-and-gaussian-curvature.md) 真腰测地及正向势配准后Jacobi方程唯一给df²/W+Wdθ²，含C²物与正规极；可从实末形改解更小的完整方程组。
+
+- [活动Bonnet鞍盘的完整非凸滚球](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md) 严证同A、总H、两号Gauss质量，\(D_0<9.932\)、全时reach>.997、\(δ_E>.0239\)。一固定负K材盘真同g且端像局部非全等，余补域同g及双号宏幅仍欠。

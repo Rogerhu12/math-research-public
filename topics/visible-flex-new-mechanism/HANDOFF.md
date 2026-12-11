@@ -24,7 +24,7 @@
 
 ## B global　卷盘与完整外壳
 
-[同面积同总H滚动闭球全时管与像差](results/R940-the-actual-two-moment-rolling-sphere-has-a-complete-time-tube-and-a-strict-unmarked-endpoint-diameter-gap.md)：103个有向时胞给\(R>1.00362481,D_0≤9.93,D_1>9.98190389\)，故\(δ_E>.02595194\)。两号硬标及非凸整g仍欠。
+[活动Bonnet鞍盘的完整非凸滚球](results/R940-a-noncongruent-equal-metric-associate-disk-fits-the-thick-two-moment-rolling-sphere-while-preserving-both-signed-Gauss-masses.md) 严证同A、总H、两号Gauss质量，\(D_0<9.932\)、全时reach>.997、\(δ_E>.0239\)。一固定负K材盘真同g且端像局部非全等，余补域同g及双号宏幅仍欠。
 
 [反向闭球全管与双号](results/R940-a-reverse-rolling-sphere-has-two-flat-material-balls-one-changing-negative-plate-and-a-complete-equal-area-tube.md)仍成立。[真实面积根](results/R940-the-true-reverse-roll-area-parameters-separate-total-mean-curvature-and-a-strict-curvature-maximum-rules-out-frozen-refinement.md)上裸凸端面总平均曲率差 >2.06827530。[平领凹岛的内蕴填回](results/R940-any-isometry-of-two-convex-spheres-with-isolated-zero-total-curvature-islands-descends-to-the-true-convex-fillings.md)严排两端任意配准的精确等距及冻结趋零；没有从该门推出一次1 ppm数值。下一实物须把负曲率直接接入正帽，或改变凸填回假设。 [历史及现有开口](https://github.com/Rogerhu12/math-research-public/blob/d4405248f334aeec9b6a5ea80013bd66c8b87720/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
