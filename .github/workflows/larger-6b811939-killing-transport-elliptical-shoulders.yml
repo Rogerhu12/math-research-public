@@ -182,17 +182,30 @@ jobs:
                       return np.column_stack((S.ev(a,th),T.ev(a,th),(d@y[:,2:].reshape(-1,2,2)).reshape(-1,4)))
                   _,U,V=prior.Eliminate.labels(self,s,q,p);f=np.stack((U,V),-1)
                   Li=np.linalg.inv(np.linalg.cholesky(np.swapaxes(f,1,2)@f))
-                  out=[];count=96
+                  out=[];count=512;logscale=np.zeros(len(Y))
                   for i in range(count):
                       dt=np.pi/(2*count);d1=rhs(Y);d2=rhs(Y+dt*d1/2);d3=rhs(Y+dt*d2/2);d4=rhs(Y+dt*d3)
                       Y+=dt*(d1+2*d2+2*d3+d4)/6
+                      scale=np.maximum(np.max(abs(Y[:,2:]),axis=1),1e-250)
+                      logscale+=np.log(scale);Y[:,2:]/=scale[:,None]
+                      if not np.isfinite(Y).all():
+                          return dict(status='nonfinite-position-or-normalized-variation',step=i+1,phases=out)
                       if (i+1)%(count//4)==0:
                           _,U,V=prior.Eliminate.labels(self,np.clip(Y[:,0],0,old.end),Y[:,1],p)
                           jac=Y[:,2:].reshape(-1,2,2);f=np.stack((U,V),-1)@jac
-                          err=Li@(np.swapaxes(f,1,2)@f)@np.swapaxes(Li,1,2)-np.eye(2)
-                          out.append(dict(phase=(i+1)/count,three=[float(np.max(abs(err[:,a,b]))) for a,b in ((0,0),(0,1),(1,1))],
-                            escaped=float(max(0,-np.min(Y[:,0]),np.max(Y[:,0])-old.end)),minjac=float(np.linalg.det(jac).min())))
-                  return out
+                          gram=Li@(np.swapaxes(f,1,2)@f)@np.swapaxes(Li,1,2)
+                          vals=[];logs=[]
+                          for a,b in ((0,0),(0,1),(1,1)):
+                              value=gram[:,a,b];logamp=np.log(np.maximum(abs(value),1e-300))+2*logscale
+                              if a==b:
+                                  small=logamp<30
+                                  erlog=logamp.copy();erlog[small]=np.log(np.maximum(abs(np.expm1(logamp[small])),1e-300))
+                              else:erlog=logamp
+                              peak=float(erlog.max());logs.append(peak)
+                              vals.append(float(np.exp(peak)) if peak<690 else None)
+                          out.append(dict(phase=(i+1)/count,three=vals,log_max_abs_relative_entries=logs,
+                            escaped=float(max(0,-np.min(Y[:,0]),np.max(Y[:,0])-old.end))))
+                  return dict(status='completed-with-renormalized-variations',phases=out)
           def main():
               p0=np.load(warmfile)['coeff'];low=Transport(48,63);fine=Transport(100,173)
               data=dict(word=word,starting={},stages=[])
@@ -200,13 +213,17 @@ jobs:
                   data['starting'][str(a)]=fine.report(a*p0,False)
               print('INITIAL_KILLING_TRANSPORT',json.dumps(data['starting'],allow_nan=False),flush=True)
               a=min((0.,.3,1.),key=lambda a:data['starting'][str(a)]['strain']+2*max(0,data['starting'][str(a)]['maxcurv']-old.curvlim));p=a*p0
-              for limit,price in ((55,.18),(70,.48)):
+              # The original jobs finished their first optimizer call but lost its coefficients before writing an NPZ.
+              # Use the archived initial state for the previously unexecuted 70-step stage.
+              for limit,price in ((70,.48),):
                   def fun(v):
                       l,d=low.grad(j.asarray(v),price)
                       if not np.isfinite(float(l)) or not np.isfinite(np.asarray(d)).all():return 1e28,2e4*(v-p)
                       return float(l),np.asarray(d)
                   R=minimize(fun,p,jac=True,method='L-BFGS-B',bounds=[(-.52,.52)]*len(p),options=dict(maxiter=limit,maxls=25,ftol=1e-13,maxcor=14))
-                  p=R.x;state=dict(iterations=int(R.nit),reason=str(R.message),coarse=low.report(p,False),fine=fine.report(p,True))
+                  p=R.x;np.savez_compressed('transport-ellipse.npz',coeff=p)
+                  print('RECOVERED_OPTIMIZER',int(R.nit),str(R.message),float(R.fun),flush=True)
+                  state=dict(iterations=int(R.nit),reason=str(R.message),coarse=low.report(p,False),fine=fine.report(p,True))
                   data['stages'].append(state);print('SHOULDER_TRANSPORT_RETURN',json.dumps(state,allow_nan=False),flush=True)
                   Path('transport-ellipse.json').write_text(json.dumps(data,allow_nan=False)+'\n')
                   np.savez_compressed('transport-ellipse.npz',coeff=p)
