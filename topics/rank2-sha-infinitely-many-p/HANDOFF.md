@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：9f778c849df55d616c5e6ce9da6d8f01503693ae
+最近读过的提交：d614b2cfd560b879462e3ba3811b3c9071f9652a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -19,10 +19,6 @@
 - [两个共同导子](notes/2026-12-10-two-weights-on-one-pair-of-conductors-extract-the-same-multiple-of-every-supersingular-vertex.md)能在整图商提取任意顶点的同一原标量倍，仍须使标量在无穷多处非零。分裂射线的[同一整同调类](notes/2026-12-10-the-two-marked-moments-as-periods-of-integral-classes-at-one-fixed-bianchi-level.md)可在固定 Bianchi 层读原矩，[两个尖点](notes/2026-12-10-two-explicit-cusp-loops-splitting-the-integral-marked-period-at-all-large-study-primes.md)给真整截面，需证实际同调类在原商有像。
 
 ## 新增数学结论
-
-### R1887：A signed rational determinant on each tame order and the exact transfer on the original trivial order
-
-保留原90标记和中心功能方程的全部相位，逐个驯角色阶将最高层特征行列式校准为有号有理整数。三阶逆的三个 q 因子完整落在指定平凡驯角，且两研究素位在该角的 Mellin 首次数相等。[完整证明](results/R1887-a-signed-rational-determinant-on-each-tame-order-and-the-exact-transfer-on-the-original-trivial-order.md)。
 
 ### R1888：The fixed unit obstruction at one short reflection prime and simultaneous ray characters at several such primes
 
@@ -43,3 +39,7 @@
 ### R1892：Simultaneous large class numbers in an ordered cluster with a common rough divisor
 
 用多对数模进度、短欧拉乘积和 Maynard 正权构造任意固定长度的相近素数 qᵢ=dᵢn−1，n 平方自由且粗。每个小素数在每个较大负判别式域惰性，全部 h(−qᵢ)/√qᵢ 同时趋于无穷。指定 −w 原轨道内几乎每个源见到任意固定多种真实值。[完整证明](results/R1892-simultaneous-large-class-numbers-in-an-ordered-cluster-with-a-common-rough-divisor.md)。
+
+### R1893：The two ordinary Euler factors, rational reflection primes, and the single norm ideal on the conjugate division axis
+
+普通分裂研究素数的两枚中央 Euler 因子乘积恰为相应固定曲线有限群阶除 p，两共轭 CM 轴均有原始整坐标。反射素数的有理杯积由单个次数 2(p−1) 的单侧除点域中一枚理想检测，并保留通常主部的全深密度尺度。[完整证明](results/R1893-the-two-ordinary-euler-factors-and-the-single-reflection-norm-ideal-on-the-conjugate-division-axis.md)。

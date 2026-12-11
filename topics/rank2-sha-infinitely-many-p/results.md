@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R1893（The two ordinary Euler factors, rational reflection primes, and the single norm ideal on the conjugate division axis）**。普通分裂研究素数的两枚中央 Euler 因子乘积恰为相应固定曲线有限群阶除 p，两共轭 CM 轴均有原始整坐标。反射素数的有理杯积由单个次数 2(p−1) 的单侧除点域中一枚理想检测，并保留通常主部的全深密度尺度。[完整证明](results/R1893-the-two-ordinary-euler-factors-and-the-single-reflection-norm-ideal-on-the-conjugate-division-axis.md)。
+
 - **R1892（Simultaneous large class numbers in an ordered cluster with a common rough divisor）**。用多对数模进度、短欧拉乘积和 Maynard 正权构造任意固定长度的相近素数 qᵢ=dᵢn−1，n 平方自由且粗。每个小素数在每个较大负判别式域惰性，全部 h(−qᵢ)/√qᵢ 同时趋于无穷。指定 −w 原轨道内几乎每个源见到任意固定多种真实值。[完整证明](results/R1892-simultaneous-large-class-numbers-in-an-ordered-cluster-with-a-common-rough-divisor.md)。
 
 - **R1891（The integral Dwork annulus readings of the original signed determinant and its old vertical parameters）**。平凡驯角的相邻有号整数之比由原 Mellin 单位所定义的一枚整 Dwork 测度的环带质量和有限个多项式根精确读取。逐个校正规范后的旧竖赋值可确定单层符号，并得 A_n≡±1 mod q^{n−1}，每次激活的真实外理想范数至少为 (q^{n−1}−1)²。[完整证明](results/R1891-the-integral-dwork-annulus-readings-of-the-original-signed-determinant-and-its-old-vertical-parameters.md)。
