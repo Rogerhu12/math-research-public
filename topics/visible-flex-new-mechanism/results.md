@@ -405,3 +405,5 @@
 - [共同初帽的凸包保护和13时刻三维回填](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#一个新的初帽和全部物理时刻共用一组空间位移)。新独网把第五球14结点原场的焦比提高到1.09191086。三维回填的最佳非零增益仍有谱差 .68378613、焦比1.24798920。
 
 - R940 已证明 [两次单调反解](results/R940-one-positive-mixed-density-and-one-phase-describe-area-registrations-that-bend-latitude-circles.md) 守面积且整纬物角递增类由一个零均原函数和一相位穷尽；任两等面积镜盘有正解保腰极喷。全谱余两项，物理纬半径可依角变。
+
+- [双端和内时同时改形的十二步闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。独立17钟对数谱峰1.90453→.75417，初径样本7.52086，独立两号2.25969/2.99610；全时管及完整固定度量尚需另证。
