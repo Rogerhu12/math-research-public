@@ -8,7 +8,7 @@ from flint import arb,ctx
 import directed_equal_area_post_affinities as affine
 import reopen_the_true_two_world_quarter_and_certify_its_five_periods_and_tube as init
 import covariant_focal_and_normal_chords_after_a_positive_world_affinity as kernel
-from selected_actual_equal_area_affine_torus_for_continuous_coverage import ID,ZIP
+import selected_actual_equal_area_affine_torus_for_continuous_coverage as selected
 
 OUT='continuous_curvature_and_normal_chords_of_the_area_normalized_affine_torus.json'
 
@@ -55,12 +55,12 @@ def state(P0,P1):
 def main():
     ctx.prec=190;prev=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     read=lambda name:json.loads((prev/name).read_text())
-    bind=read('bound_complete_physical_parent.json');s=read(affine.OUT);src=read(init.OUT);proof=read(init.REPORT)['endpoint']
-    if bind['run']!=ID or bind['sha256']!=ZIP or not s['finished'] or s['selected'] is None or not src['finished']:
+    bind=read('bound_complete_physical_parent.json');s=read(selected.REPORT);src=read(init.OUT);proof=read(init.REPORT)['endpoint']
+    if bind['run']!=selected.ID or bind['sha256']!=selected.ZIP or not s['finished'] or s['selected'] is None or not src['finished']:
         raise ArithmeticError('an accepted post-affinity and its complete original area table are required')
     model,view=init.portable.load(prev/init.PAR);K,ts=model.K,model.ts
     if init.prior.step.fit.digest(K)!=src['world'] or src['world']!=init.CHANGED:raise ArithmeticError('physical world mismatch')
-    with np.load(prev/affine.PAR) as z:
+    with np.load(prev/selected.COEFFICIENTS) as z:
         ticks=z['coefficients'].copy();times=z['knots'].copy();den=int(z['denominator']);DI=z['atom_deltas_times_sixteen'].copy()
         if str(z['source'])!=src['world'] or str(z['target'])!=view['reference_sha']:raise ArithmeticError('wrong field')
     if ticks[0].any() or not np.all(np.isin(times,ts)) or times[0]!=ts[0] or times[-1]!=ts[-1]:raise ArithmeticError('matrix breaks')
@@ -76,19 +76,25 @@ def main():
     tree=proof['diameter_tree'];raw=arb(proof['raw_diameter'])
     rawlo=(arb(int(tree['sq'])).sqrt()/2**24-2*arb(float(tree['rounding']))).lower()
     if not 0<rawlo<=raw:raise ArithmeticError('true raw initial chord')
-    rec=s['steps'][s['selected']]
-    result=dict(world=src['world'],selected=s['selected'],marks=rec['marks'],comparison=rec['true_sides'],
-                spans=rec.get('independent_all_knot_period_ranges'),groups=[],finished=False)
+    rec=s[selected.ROWS][s['selected']]
+    result=dict(world=src['world'],selected=s['selected'],marks=rec['marks'],comparison={k:rec[k] for k in ('true_sides','error','independent_error') if k in rec},
+                spans=rec.get('independent_all_knot_period_ranges',rec.get('actual_period_ranges')),groups=[],finished=False)
     save=lambda:affine.fit.report(o,OUT,result)
     save();Path('world-affine-cover.cpp').write_text(kernel.source())
     subprocess.run(['g++','-O3','-std=c++17','-fno-fast-math','-ffp-contract=off','world-affine-cover.cpp','-o','world-affine-cover'],check=True)
+    original_closed=read('last_continuous_normal_cells_of_the_two_world_quarter_step_torus.json')
+    if original_closed['world']!=src['world'] or not original_closed['all_332_proved']:raise ArithmeticError('missing complete original tube')
+    scalar=lambda P:all(P[i,j]==(P[0,0] if i==j else 0) for i in range(3) for j in range(3))
     for group in groups:
         a,b=group['first'],group['stop'];prefix='all-knot-%03d-%03d-'%(a,b)
+        use=[k for k in range(b-a) if not (scalar(mm[a+k]) and scalar(mm[a+k+1]))]
+        if not use:
+            result['groups'].append(dict(first=a,stop=b,focal=0,pair=0,identical=b-a));save();continue
         with np.load(prev/(prefix+'slab_input_bounds_for_the_actual_released_physical_eighty_over_256_conformal_world.npz')) as z:
             dn,dd=map(int,z['raw_cap']);low=z['lower'];high=z['upper'];bs=z['b_boxes'];wm=z['wmin']
             if len(low)!=b-a or not arb(dn)/dd>raw:raise ArithmeticError('slab data')
             inputs=[]
-            for k in range(b-a):
+            for k in use:
                 L,D,J,amin,amax,lip=state(mm[a+k],mm[a+k+1]);lower=arb(int(low[k]))/amax.sqrt()
                 tick=int(float(lower.lower()))-2;pathr=rawlo*2**32*amin.sqrt()/(10*int(high[k]))
                 if not 0<arb(tick)<lower or not pathr>0:raise ArithmeticError('area or path radius')
@@ -99,10 +105,10 @@ def main():
         try:subprocess.run(['./world-affine-cover',str(dn),str(dd)],check=True)
         finally:rawfile.unlink(missing_ok=True)
         counts=np.loadtxt(o/'continuous-new-full-step-slab-counts.txt',ndmin=2,dtype=np.int64)
-        if not np.array_equal(counts[:,0],np.arange(b-a)):raise ArithmeticError('incomplete world coverage')
+        if not np.array_equal(counts[:,0],use):raise ArithmeticError('incomplete world coverage')
         for name in ('continuous-new-full-step-slab-counts.txt','remaining-full-step-focal.txt','remaining-full-step-doubly-normal.txt'):
             (o/name).replace(o/(prefix+name))
-        row=dict(first=a,stop=b,counts=counts.sum(axis=0).tolist(),focal=int(counts[:,5].sum()),pair=int(counts[:,-1].sum()))
+        row=dict(first=a,stop=b,identical=b-a-len(use),counts=counts.sum(axis=0).tolist(),focal=int(counts[:,5].sum()),pair=int(counts[:,-1].sum()))
         result['groups'].append(row);save();print('complete area-normalized affine torus interval group',row,flush=True)
     result.update(finished=True,all_332_certified=all(k['focal']==0 and k['pair']==0 for k in result['groups']))
     save();print('complete normal cover of the actually attained area-normalized affine torus',result,flush=True)
