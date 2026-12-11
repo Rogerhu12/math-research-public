@@ -96,15 +96,21 @@ class Movie(base.Movie):
         with np.load(path/IN_COEFF) as z:
             if int(z['selected'])!=int(result['selected']) or int(z['denominator'])!=base.CDEN:
                 raise ArithmeticError('different prior coefficient bank')
-            if not np.array_equal(z['clock'],self.prior.clock) or not np.array_equal(z['physical_alternatives'],self.choices):
-                raise ArithmeticError('different preceding degree of freedom')
+            if not np.array_equal(z['clock'],self.prior.clock):
+                raise ArithmeticError('different preceding time nodes')
+            choices=np.asarray(z['physical_alternatives'],dtype=int)
+            if choices.shape!=(3,) or len(np.unique(choices))!=3 or choices.min()<0 or choices.max()>=len(self.bank):
+                raise ArithmeticError('invalid recorded physical alternatives')
+            self.choices=choices.tolist();self.prior.choices=self.choices
             saved=int(result['selected'])
             self.priorC=z['bank'][saved].copy() if saved>=0 else np.zeros((len(self.prior.clock),base.NC),np.int64)
         if saved>=0:
             best=next(w for w in result['independent'] if w['index']==saved)
             self.hits=np.asarray(best['feet'])
         self.clock=np.unique(np.r_[self.clock,self.hits[:,0]])
-        self.sha=hashlib.sha256(self.sha.encode()+self.priorC.astype('<i8').tobytes()).hexdigest()
+        if np.any(self.priorC):
+            self.sha=hashlib.sha256(self.sha.encode()+self.prior.clock.astype('<f8').tobytes()+
+                     np.asarray(self.choices,dtype='<i8').tobytes()+self.priorC.astype('<i8').tobytes()).hexdigest()
         self.chart=Chart(self.A.protected)
         self.zero=np.zeros(NS)
         # Every new final coefficient stays in the simplex of the actual original

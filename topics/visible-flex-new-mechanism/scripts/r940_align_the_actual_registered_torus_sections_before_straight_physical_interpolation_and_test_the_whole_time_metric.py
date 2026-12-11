@@ -356,8 +356,8 @@ def main():
                 e=edges[k]
                 if e['upper']<best_seen-1e-7 or e['lower']>=best_seen-1e-7:continue
                 i,j=e['i'],e['j'];R=Rotation.from_quat(e['q']).as_matrix()
-                lo,hi,side=entire(white[i],white[j]@R,192,e['beta_ticks']/2**20)
-                e.update(cost=lo,lower=lo,upper=hi,sides=side)
+                lo,refined_upper,side=entire(white[i],white[j]@R,192,e['beta_ticks']/2**20)
+                e.update(cost=lo,lower=lo,upper=refined_upper,sides=side)
             bound=max(edges[k]['upper'] for k in path)
             if bound>=best_seen-1e-7:
                 if max(edges[k]['lower'] for k in path)<best_seen-1e-7:
