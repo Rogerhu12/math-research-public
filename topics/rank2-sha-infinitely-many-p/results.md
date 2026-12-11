@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2110（The exact original primary length in the moving eigencharacter on one fixed curve）**。在固定 C=E_{1/225} 的全部角射线域上，真正 ω、γ=a 特征子群长度精确等于 2m+length Sha(E225)[p^m]−2(b_m−d_m)_+，普通 b_m=m、惯性 b_m=⌊m/2⌋。惯性两条局部线的整交在全群环上给 P、Q 两理想，特化保留两处 p 幂；任一步实际增长减去强制增长即上界原通常可除余秩，深层达到等号。[完整证明](results/R2110-the-exact-original-primary-length-in-the-moving-eigencharacter-on-one-fixed-curve.md)。
+
 - **R2107（Linear shell length at every precision for the original ordinary derivative and one global product）**。将原普通一导模 $p^h$ 压到固定整数表前 $O(ph)$ 个壳的全局范数一积。两端插值使极深只随 $h$ 线性增长，$X_0$ 的有理迹和单尖点微分基给出真实对数系数，乘法 $[\#B(\mathbf F_{p^2})]$ 把全部额外残数移到与原极互斥的扭点纤维。未取模的有理权重和共同分母对数一致为 $O(p^5h)$。[完整证明](results/R2107-linear-shell-length-at-every-precision-for-the-original-ordinary-derivative-and-one-global-product.md)。
 
 - **R2109（The exact lost line and the stable kernel of transfer to the inverse sextic twist）**。同一严格格到固定逆六次扭全塔的真 Sha 映射，其核由负号插值点的坐标理想求出。充分深层有一条固定直和线损失 k_m−s，余下各方向只损失固定的有限长度。两型极限核均恰含一条可除线，固定补空间每个本原向量在本层有 p^{m−O(1)} 阶。[完整证明](results/R2109-the-exact-lost-line-and-the-stable-kernel-of-transfer-to-the-inverse-sextic-twist.md)。
