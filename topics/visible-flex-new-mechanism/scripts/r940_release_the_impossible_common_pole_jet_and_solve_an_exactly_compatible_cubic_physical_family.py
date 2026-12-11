@@ -430,6 +430,7 @@ class Canonical:
         self.Bxy,self.Hxy=blocks(Ry,D)
         self.Byy,self.Hyy=blocks(sp.csr_matrix(all_r(y,2)),A)
         self.dds0=np.repeat((1-y)**3-6*y*(1-y)**2+3*y*y*(1-y),panels)
+        self.outer_green=all_r(0.,1)[1]*A
         self.anchor=np.zeros(self.H.shape[1])
         self.anchor[:angular]=cap.sh.basis_at(np.array([0.]),angular,1.)[0].toarray()[0]
         self.bd=D;self.width=angular
@@ -489,7 +490,10 @@ class Canonical:
             mK=area*curvature
             bd=W+self.bd@P[:self.width]
             if np.min(bd)<=0:raise ValueError("clock on waist")
-            base=np.mean(bd*np.log(waist_speed/bd))/W
+            flux=1.-self.outer_green@V[:self.width]
+            if np.min(flux)<=0:raise ValueError("radial seam orientation")
+            old_base=np.mean(bd*np.log(waist_speed/bd))/W
+            base=.5*np.mean(bd*np.log(waist_speed*self.cfg["scale"]/(bd*flux)))/W
             rawx=sx*J;rawy=sy*D;px=tx*J;py=ty*D
             sxx,pxx=self.Bxx@V,self.Hxx@P
             sxy,pxy=self.Bxy@V,self.Hxy@P
@@ -539,7 +543,7 @@ class Canonical:
                 spin=float(size.max()),spin_rms=float(np.sqrt(w@(size**2))),scalegrad=float(scalegrad.max()),
                 from_scale=interpret(2),omit_spin_derivative=interpret(3),corrected=corrected,corrected_error=float(np.max(abs(v-corrected))),change=float(np.max(np.abs(np.array(predicted)-corrected))),
                 check=float(np.max(np.abs(v-predicted))),total_K=float(np.sum(mK)),
-                mass=float(np.sum(np.abs(mK))),outer_mean=float(base),
+                mass=float(np.sum(np.abs(mK))),boundary_shift=float(base-old_base),seam_distortion=float(np.max(abs(np.log(waist_speed*flux/(bd*self.cfg["scale"]))))),outer_mean=float(base),
                 jac=float(jac0.min()),flat=float(w.sum()),scale=[float(np.min(logu)),float(np.max(logu))],
                 residual=np.sqrt(np.sum(W0*error)),conformal=float(np.max(delta)),
                 point=[float(self.y[zeta[0]]),float(self.idx[zeta[1]]*8/self.cfg["nodes"])],
@@ -658,6 +662,7 @@ def main():
                 return [float(a[k]),keys[k]]
             row=dict(time=clock,index=i,angle=check["panels"],split=check.get("breaks",False),
                  physical=maximum("from_K"),both=maximum("corrected"),scale_only=maximum("from_scale"),
+                 mean_change=r["boundary_shift"],edge=r["seam_distortion"],
                  difference=float(np.max(abs(offset("corrected")-offset("from_scale")))),
                  rotation=float(np.max(abs(offset("corrected")-offset("omit_spin_derivative")))),
                  focal=r["focal"],peak=trial["peak"],norm=r["spin"],quad=r["flat"])
