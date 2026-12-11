@@ -492,3 +492,5 @@
 - [同一闭嵌三积分球全时 reach≥.815286>D₀/10，真双号宏幅、去标差与逐材等面积同时成立；共同g剪切待证](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-complete-marked-equiareal-three-integral-sphere-attains-the-required-normal-radius)
 
 - R940 已证明 [保角尺度的自由内标界](results/R940-the-canonical-log-scale-error-in-any-interior-registration-is-controlled-linearly-by-the-relative-gram-tolerance.md) 仅要求上盘边界对应保对径，上盘内部任重标。共同误ε迫两标准log尺度差在同一相位下的均方根≤显式O(ε)；适用于真实Zernike矩与高斯双矩。
+
+- [同一个第五球初面的径界保护和整时谱荷](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#在初径预算内改同一个全时初面)使原保护小球外的三Gram也能从真实初形一侧调整。[双坡球的54个实步和整纬径速度安装式](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md#installing-a-prescribed-radial-velocity-on-one-complete-latitude)给出独立时网谱差 .125923、焦比 .999276，并把南帽 $r=.442$ 处无法用整圈刚姿消去的混剪转成一个真实的整圈径向位置导数。
