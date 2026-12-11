@@ -1,4 +1,4 @@
-name: Full fixed-metric physical development from two macroscopic waist paths
+name: Mixed-sign whole-hemisphere shape solve and frozen physical differential audit
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,15 +11,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        word: [0, 1, 2, 3]
+        word: [0, 1, 2, 3, 4, 5, 6, 7]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       WORD: ${{ matrix.word }}
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: ec9cd8e7f189df1efeac0b301f21e71c1bd04b5a
-      READ_PLAN: fdd459c286868eef1f592185c43d331353c48569
+      NEW_SOURCE: 6cd475e12bc23951172cd9d32ab785ff6544677f
+      LAST_READ: a9f75f63bfb2a85ad5fc95ab81c1dd9f318dba58
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
@@ -47,13 +47,13 @@ jobs:
               raw=b64decode(obj["content"])
               assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
               return raw
-          plan=json.loads(fetch(os.environ["READ_PLAN"]))
-          assert len(plan["rules"])==3
-          pathlib.Path("rules.json").write_text(json.dumps(plan["rules"]))
-          pathlib.Path("old-read").write_text(plan["baseline"]+"\n")
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="a789bb81"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
           package=json.loads(fetch(os.environ["NEW_SOURCE"]))
           for path,code in package.items():
-              assert path == "waist_frame.py"
+              assert path in ("mixed_cap.py","frozen_derivative.py")
               pathlib.Path(path).write_text(code)
           PY
           python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
@@ -73,7 +73,7 @@ jobs:
               actual=git("rev-parse",new+":"+path)
               diff=git("diff",old,new,"--",path)
               if diff: print(diff,flush=True)
-              assert (actual.startswith("a789bb81") if path == "README.md" else actual == expected),(path,actual,expected)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
           print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
           pathlib.Path("old-read").write_text(new+"\n")
           PY
@@ -81,15 +81,31 @@ jobs:
           git -C source fetch --quiet --depth=1 --filter=blob:none origin 069dad6f71022e154bc474848ec05d7ccb2aa761
           git -C source show 069dad6f71022e154bc474848ec05d7ccb2aa761:topics/visible-flex-larger-amplitude/scripts/r1680/coupled_physical.py > two_modes.py
           test "$(git hash-object two_modes.py)" = "$ORIGINAL_SPHERE_SOURCE"
-          python -m py_compile waist_frame.py two_modes.py
+          python -m py_compile mixed_cap.py frozen_derivative.py two_modes.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3
-      - name: Develop each waist through the polar interface or record its original condition
-        run: python waist_frame.py
+      - name: Solve one mixed-sign physical hemisphere or audit one frozen original
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "$WORD" -lt 4 ]; then
+            python mixed_cap.py
+          else
+            case "$WORD" in
+              4) id=16476014184; digest=dd0e9ab57fbade801b83ccd4de095c2bcf4a53c8b6e301124092151a33514ca1;;
+              5) id=16477536214; digest=46b0abade152d8c9d142612783a5ba5b90fd6cb9a2471e462c408cef62039cd9;;
+              6) id=16476879213; digest=7c4ea44094c3e21cd89327c8a29045f413b0be5542b6a7395bcb1e5fd7d94f50;;
+              7) id=16478011135; digest=3f677a2b85ee3f1c40e0626cba4d186a0f9a361bb2837bacbe105d72fa5b1ad3;;
+            esac
+            gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > original.zip
+            echo "$digest  original.zip" | sha256sum -c -
+            python frozen_derivative.py
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: frozen-common-metric-midpoint-waist-${{ matrix.word }}
+          name: mixed-angular-waist-to-pole-${{ matrix.word }}
           path: |
-            waist-return.json
-            waist-spatial-frames.npz
+            mixed-cap-return.json
+            mixed-cap-physical-frames.npz
+            frozen-derivative.json
           retention-days: 30
