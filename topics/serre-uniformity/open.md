@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-exact-intersection-of-two-actual-degeneracy-images**](results/R2119-exact-intersection-of-two-actual-degeneracy-images.md) 已证明。在两辅助素数的混合层上，两个差退化拉回的基本型 p 主挠群相交恰为整个二维剩余表示。两份实际尖点完全重合，诱导同构的 Weil 乘数为 (s−1)q_p(s)/((r−1)q_p(r))。证明在带完整射影标记的特殊纤维比较两条环面直线。
+
+交集是全局模 p 的精确约束。要排除原点，仍须计算对同一混合除子的两个实际提升是否相容，或由不相容性给出统一高度界。 继续求交集诱导的实际 Kummer 同余与高一层的杯积约束。
+
 [**R2119-a-full-standard-obstruction-to-splitting-actual-points-at-a-denominator-prime**](results/R2119-a-full-standard-obstruction-to-splitting-actual-points-at-a-denominator-prime.md) 已证明。每个正号真极点 q 都强制原点在经典旧部与其正交补的有理点和之外。两部分有理点的和在整个雅可比中所缺的商含完整秩 q 的模 p 标准表示。该障碍可在有序线对的小域上用 q 处赋值直接检出。
 
 这个有理分解障碍在全射影域局部化后可能失去 q 处的最高一层。须把真正的整体障碍与同一原点的其他层联系。 继续处理两辅助层在共用剩余模上的精确交集。
