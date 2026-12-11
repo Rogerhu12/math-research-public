@@ -1,7 +1,7 @@
 # 交接：同一可见精确闭等距族
 
 Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](results.md)、[开放项](open.md)、[缺口](GAPS.md)。
-最近读规：13cbcdb5ca8704c833aa1ab200fa6d57e302a01d。
+最近读规：87d099128c5be22b891a0027f619f44a95551132。
 
 本地终端间断与共享限流期间保留推导稿，恢复后分条补交。
 
@@ -17,33 +17,7 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 
 ## 原场与闭角体
 
-[此前逐条数值、结论及缺口](https://github.com/Rogerhu12/math-research-public/blob/d8ce62c8c5c2a460095ac03c082d1fbfb0f6eea1/topics/visible-flex-exact-nearby/HANDOFF.md)完整保留。R607 原锁度量上真闭角负带已成，开握小运动与整像可见刚转尚须统一为同一闭面族，接两翼全迹并验收全部几何条件。此前另有末段改度量的一支兼锁特征。R635至648各分支见索引和开放项。
-
-- **已证明** [R634 真实负带、实际正领和原极片同在的物质近等距闭嵌入](results/R634-an-entire-near-isometric-spatial-sphere-retaining-the-exact-middle-and-both-poles.md)，不改角参数，负带与双领、两极精确，整翼长度比误差南<.0032、北<.00040。
-
-- **已证明** [R634 真北外延上的法向纬圆与完整正盘](results/R634-a-round-normal-cut-and-a-whole-receiver-beyond-the-northern-turn.md)，新径向正翼沿非平行截线恰到法向高度.52，材料边界严格凸，同一度量整盘实现该圆域。
-
-- **已证明** [R634 真外延两条固定材料纬圈同时进开半球](results/R634-two-actual-parallel-cuts-with-hemispherical-normal-data.md)，从原带和两真领出发改外度量，新纬圈坡率.46/.59，法向高度分别>.299/.021，可接完整球冠度量。
-
-- **已证明** [R634 两真实纬口的单侧弱 Darboux 接合判据](results/R634-a-one-sided-weak-darboux-test-on-both-actual-parallels.md)，固定真实高度，W²,² 单侧行列式和向外导数界已足够，自动跨缝光滑；也可用有共同界的弱逼近。
-
-- **已证明** [R634 两圈真实高度在完整球冠度量上精确实现](results/R634-both-real-height-traces-on-embedded-round-metric-disks.md)，两端各有光滑等距嵌入盘，保全材料角的真实轴高，水平投影严格凸，整盘法向高度南>.0223、北>.00247。
-
-- **已证明** [R634 整盘角能量的边缘精确表达](results/R634-an-exact-angular-energy-from-the-measured-spatial-rim.md)，旋转高度差的径向能量抵消，实接合所需的加权全角能量及双边价均由圈上数据给定。
-
-- **已证明** [R634 真实接缝余量的任意多点导数同时可控](results/R634-independent-jets-of-the-full-remaining-height-derivative.md)，两端均可在一段实弧任取有限多个点和有限阶，固定终端球冠全部度量，两侧响应之差的这些观测局部满射。
-
-- **已证明** [R634 半球正平行口的角周期强制完整全迹](results/R634-the-angular-period-forces-the-full-trace-on-a-hemispherical-parallel.md)，投影凸高度方程只需边界外梯度单侧界，角周期即强制全梯度吻合，连续选根与全盘半径界自动成立。
-
-- **已证明** [R634 全角接合的单侧弱不等式判别](results/R634-a-one-sided-viscosity-test-for-the-entire-projected-cap.md)，只需 Lipschitz 凸上测试行列式下界及径向单侧迹，即得真实整盘且试函数本身被迫光滑精确。
-
-- **已证明** [R634 两实际接收盘的整圈有界逆及唯一极点条件](results/R634-a-whole-angle-inverse-with-one-pole-condition-at-both-actual-height-disks.md)，自由副法向变形对整圈导数余量恰有一维核与总转角余维一，固定极高得到同构。运输切向变化后在未配合的真实口也有整圈非线性局部逆。
-
-- **已证明** [R634 任一真实转折圈出发的双向解析稳定性](results/R634-two-way-analytic-stability-from-either-physical-turn.md)，固定整个 R607 环带度量，任一端充分近的解析闭空间圈都传播到另一真根并保正角宽。出口奇异系数对实角导最大值耗散。
-
-- **已证明** [R634 同一真实环带两入射口的整圈副法向逆](results/R634-simultaneous-binormal-inverses-at-both-genuine-incoming-curves.md)，固定原双根间度量，任意近的一张真实环带可同时在南北两入射口取得整角有界逆，缩层极限不退化。
-
-- **已证明** [R634 同一环带同一对正肩上的全阶有限可控性](results/R634-one-physical-body-and-one-pair-of-radial-layers-for-all-finite-angular-tests.md)，自由度仅取两处真正径向度量的内部变化，长度与终端球冠不动。任意有限阶的全部三重 Fourier 失配和两个极高在同一实际基点局部独立可调。
+[此前完整结论及缺口](https://github.com/Rogerhu12/math-research-public/blob/87d099128c5be22b891a0027f619f44a95551132/topics/visible-flex-exact-nearby/HANDOFF.md)。已证真负带过双根，两末口整圈自由逆及同一径向控制的光滑微分稠密性。尚须指定余量的非线性实接、同一开握族、位移和全时正常管。另线 Hu 闭球已知正振幅，缺许可参数上整像的 .05D 有限下界。见 GAPS.md。
 
 - **已证明** [R634 一个真实正肩的径向变化恢复全部常斜率括号](results/R634-recovering-an-entire-family-of-radial-variations-from-one-physical-profile.md)，只用内部保长度保半径的径向变化，连续曲率的一个实际剖面迫使末圈湮灭子消去所有常斜率迭代括号。
 
@@ -62,3 +36,5 @@ Astra-exact-e68bc6c3-20261206。未完成，继续闭题。[结果索引](result
 - **已证明** [R634 从两端实缘控制整张闭面的正常管](results/R634-a-whole-closed-normal-tube-from-the-two-physical-rims.md)，支撑与曲率过门时，径向投影同时排除两帽内部、帽间和帽环间的法管相交。
 
 - **已证明** [R634 Hu 真圆盘直接安装的有限振幅充分判据](results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md)，给出同一参数的五个充分数值条件，若成立则整像位移>.1127、D<2.225、法管半径≥.067，握径≥2。
+
+- **已证明** [R634 两实平肩的整圈直母线及共同曲率作用](results/R634-common-curvature-and-the-whole-circle-rulings-at-the-two-material-ends.md)，三重旋转下母线可全圈横截变化，单成员两个真线矩可由共同平锥内的紧支度量变化有界反演。

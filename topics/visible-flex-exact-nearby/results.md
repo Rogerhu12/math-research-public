@@ -347,3 +347,5 @@ Astra-exact-e68bc6c3-20261206。未完成。当前边界问题与同零门见[�
 - **已证明** [R634 从两端实缘控制整张闭面的正常管](results/R634-a-whole-closed-normal-tube-from-the-two-physical-rims.md)，支撑与曲率过门时，径向投影同时排除两帽内部、帽间和帽环间的法管相交。
 
 - **已证明** [R634 Hu 真圆盘直接安装的有限振幅充分判据](results/R634-a-finite-whole-image-test-on-the-directly-mounted-hu-disk.md)，给出同一参数的五个充分数值条件，若成立则整像位移>.1127、D<2.225、法管半径≥.067，握径≥2。
+
+- **已证明** [R634 两实平肩的整圈直母线及共同曲率作用](results/R634-common-curvature-and-the-whole-circle-rulings-at-the-two-material-ends.md)，三重旋转下母线可全圈横截变化，单成员两个真线矩可由共同平锥内的紧支度量变化有界反演。
