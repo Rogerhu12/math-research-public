@@ -1,15 +1,15 @@
-name: Compute common metric centres of the unchanged section-two resonant motion
+name: Complete interrupted original common-centre grids after their geometric readbacks
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/larger-6b811939-common-metric-centres-of-the-unchanged-resonant-motion.yml]
+    paths: [.github/workflows/larger-6b811939-complete-the-interrupted-original-centre-grids.yml]
 permissions:
   contents: read
   actions: read
 jobs:
   develop:
-    name: Whole-motion Loewner centre grid ${{ matrix.level }}
+    name: Recover the unrecorded radial suffix on grid ${{ matrix.level }}
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
@@ -32,11 +32,11 @@ jobs:
           git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/physical-reference"
           cd "$RUNNER_TEMP/physical-reference"
           until git pull --rebase origin main; do sleep 12; done
-          baseline=56dce64b7956931aa325ba94ae87171e2454a050
+          baseline=d453520866032d09e2fc5b8ef34eb6db1ee01ffb
           git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
           rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
           git diff "$baseline" origin/main -- "${rules[@]}"
-          test "$(git rev-parse origin/main:README.md)" = a789bb81b2df14a80818ecee4a5ff814b0a42d0e
+          test "$(git rev-parse origin/main:README.md)" = 1e181a8a138367316f92707e3a5cd37fff8ce84c
           test "$(git rev-parse origin/main:topics/visible-flex-larger-amplitude/README.md)" = 1c58d6efae2c135125a95a6dc02865627a2b0822
           test "$(git rev-parse origin/main:topics/visible-flexible-closed-surface/README.md)" = 0fcd0958b4c11d310601a8add083087d6c038b90
           echo "READ_HEAD $(git rev-parse origin/main)"
@@ -51,6 +51,13 @@ jobs:
           github-token: ${{ github.token }}
           name: clock-resonant-0.25-48807783067
           path: ${{ runner.temp }}/frozen-centre
+      - uses: actions/download-artifact@v4
+        with:
+          repository: Rogerhu12/math-research-public
+          run-id: 48821861620
+          github-token: ${{ github.token }}
+          name: frozen-common-centres-${{ matrix.level }}-48821861620
+          path: ${{ runner.temp }}/frozen-centre/original-progress
       - name: Restore the exact original section-two producer and evaluate the unchanged motion
         shell: bash
         run: |
@@ -103,7 +110,17 @@ jobs:
                   A=np.vstack([np.column_stack((v,-1.-lo*1e-6)),np.column_stack((-v,-1.-hi*1e-6))])
                   sol=linprog([0.,0.,0.,1.],A_ub=A,b_ub=np.r_[lo,-hi],bounds=[(None,None)]*3+[(0,None)],
                             method='highs',options={'primal_feasibility_tolerance':1e-9,'dual_feasibility_tolerance':1e-9})
-                  if not sol.success:raise ArithmeticError(sol.message)
+                  if not sol.success:
+                      # Restore strict feasibility on nearly repeated angular cuts without dropping observations.
+                      sol=linprog([0.,0.,0.,1.],A_ub=A,b_ub=np.r_[lo,-hi],bounds=[(None,None)]*3+[(0,None)],
+                                  method='highs-ipm',options={'presolve':False,'dual_feasibility_tolerance':1.e-7,
+                                                             'primal_feasibility_tolerance':1.e-7,'ipm_optimality_tolerance':1.e-9})
+                  if not sol.success:
+                      # Always retain a direct upper from the actual tensor and a direct two-time lower.
+                      pairr=(hi-lo)/(2+1e-6*(hi+lo));ii=int(np.argmax(pairr))
+                      a0=int(np.argmin(H[:,ii]));b0=int(np.argmax(H[:,ii]))
+                      C0=.5*(E[a0]+E[b0])
+                      return C0,float(pairr[ii]),float(rel(E,C0).max()),[float(pairr[ii]),a0,b0,*v[ii].tolist()],it+1
                   d=sol.x[:3];R=sol.x[3]
                   C=(d+1e-6*R**2*np.array([1.,0.,1.]))/(1-(1e-6*R)**2)
                   upper=rel(E,C)
@@ -134,6 +151,13 @@ jobs:
           
           def run(level):
               c.npar=10
+              historic=json.loads(Path('original-progress/centres.json').read_text())
+              if any(rec['stage']=='final' for rec in historic):
+                  log('already-completed',level=level)
+                  np.savez_compressed('physical-centres.npz',points=[],centres=[])
+                  return
+              first={chart:max((rec['through'] for rec in historic if rec.get('chart')==chart),default=0) for chart in ('shoulder','cap')}
+              log('recovered-progress',level=level,skip=first,original_progress=historic)
               ar=c.get_file(16539471788,'3b557c5ad81404635f5dda00b078f72cef66bd8ea7a102839497063e0d167053')
               data=np.load(io.BytesIO(ar.read('coupled-state.npz')),allow_pickle=False)
               D,M,K=map(int,data['config'][:3]);ts=data['ts'];z=data['controls'];n=len(ts)-1
@@ -157,7 +181,7 @@ jobs:
               lookup=np.r_[np.arange(0,nx,4),np.arange(nx,nx+ny,4),nx+ny]
               lookup=np.unique(lookup)
               for seg,(nodes,where) in enumerate(((x,'shoulder'),(y,'cap'))):
-                  for ii in range(0,len(nodes),4):
+                  for ii in range(first[where],len(nodes),4):
                       sub=nodes[ii:ii+4]
                       xx,yy=(sub,np.array([.5])) if seg==0 else (np.array([1.]),sub)
                       ids=slice(0,len(sub)) if seg==0 else slice(1,None)
@@ -208,8 +232,12 @@ jobs:
                       if ii%32==0 or ii+4>=len(nodes):
                           log('progress',chart=where,through=ii+len(sub),sampled=maxima['best-directional-centre'],
                               alltime_spatial_nodes=upper['best-directional-centre'],directional_lower=cross,sdp_lower=sdp)
+              nov=(maxima['best-directional-centre'],upper['best-directional-centre'],cross,sdp)
+              for k,rec in enumerate(('sampled','alltime_spatial_nodes','directional_lower','sdp_lower')):
+                  for row in historic:
+                      if rec in row and row[rec][0]>nov[k][0]:nov[k][:]=row[rec]
               np.savez_compressed('physical-centres.npz',points=coordinates,centres=zcent)
-              log('final',grid=[nx,ny,nq,nt],active=active,qmirror=True,common=maxima,time_upper=upper,
+              log('final',simple_explicit_fields_scope='previously unrecorded radial suffix only',predecessor_skipped=first,grid=[nx,ny,nq,nt],active=active,qmirror=True,common=maxima,time_upper=upper,
                   pair_lower=cross,sdp_lower=sdp,max_solver_gap=gap,witness=witness)
           if __name__=='__main__':
               rows=[]
@@ -221,7 +249,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: frozen-common-centres-${{ matrix.level }}-${{ github.run_id }}
+          name: completed-frozen-common-centres-${{ matrix.level }}-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/frozen-centre/common_centre.py
             ${{ runner.temp }}/frozen-centre/physical-centres.npz
