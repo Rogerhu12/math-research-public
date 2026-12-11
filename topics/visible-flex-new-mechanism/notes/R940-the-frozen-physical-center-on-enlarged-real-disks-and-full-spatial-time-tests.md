@@ -413,3 +413,26 @@ The following are finite samples. Here a block is the work between two penalty c
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0000310000000, 0.0723619358, 0.963636364)$. The minimum divided vertical speed is 0.114122215, the minimum divided area is 0.641628142 and the minimum sampled cylinder margin is 0.219400194. 
 The maximum over the local best relative directional differences is 2.88576e-8. The last finite free-comparison window is 0.00308894718 to 0.00308896718, with active pair sampled at 0.000000 and 1.000000. 
 The focal maximum moves from the last polar span in the first stage to a site just above the waist in the second stage. Both of the fine focal ratios exceed one. The sampled diameter is already at least twice the reported radius by inversion symmetry. This candidate has no continuous tube claim. The joint full-path approach is being continued with more independent time and angular functions.
+
+## Five independent positions with a moving pole product
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/337316e6952ac3fc7321a5f805af95428b69a63a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/337316e6952ac3fc7321a5f805af95428b69a63a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48893233707. Take the first, tenth and middle physical maps from the earlier 37-position solve. Move the center in the full quarter-invariant subspace and also change the common pole determinant. The two maps away from the center have independent physical fields. The other two are the exact reflected mates. Form the damped normal matrices block by block, eliminate both exterior variables, then solve for the common center and the logarithmic pole parameter. Here the work cost includes a stronger divided-vertical-speed guard (.123) than for the preceding chord calculation. The strong damping observed below concerns this particular objective.
+
+Input annulus/half-1.npz SHA-256 948b227edd4d499f06328608a8f7dfef15378b783dbf426a8cf35b977634a749 from archive 16575715758 SHA-256 00d88a03c861b107dfcc8088794417e22ca0db66ae84c04c8d26d23fdf4742c5. archive 16580492331 SHA-256 085aa08ed0e7773080fb9512ba29d4b91b354337e3fcf58a82d208c38495ac3b. half-0.npz SHA-256 2e77ed55567f1a9cce03f36954a34b44954e10379a9d4e3f8cd887fd82e77dac, half-1.npz SHA-256 dda32d01601ddae8f3c89b78836dced12162c042a42acde325d5897707e3d41a. 
+
+The following are finite samples evaluated on the five prescribed times alone.
+
+|stage|peak|focal ratio|initial radius|gap|pole product|
+|---:|---:|---:|---:|---:|---:|
+|0|0.008098322505204814|1.0095973894266252|1.4918911089867775|0.898005597113551|0.1795860923718318|
+|1|0.007164813863865804|1.000155163457768|1.4919833730088368|0.8977376228694202|0.2061489316187771|
+
+The 41-clock test also visits interiors of the actual straight physical chords.
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|41|0.131247020|0.375000000, 0.0000310000000, 0.568018252|1.00855394|1.49192810|0.898005597|0.884535334|
+|1|41|0.128567237|0.625000000, 0.0000310000000, 0.995030846|0.990480404|1.49201644|0.897737623|0.884020105|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0774513000, 1.13228489, 1.00000000)$. The minimum divided vertical speed is 0.204818655, the minimum divided area is 0.871364326 and the minimum sampled cylinder margin is 0.225637118. 
+The best relative centered differences of the objective derivative were .00000113 and below $8\cdot10^{-10}$ respectively. The damping reached 2.85 and then 20.07 at the ends of the two blocks. In particular the penalty descent did not produce an accurate five-map interpolation. The independent 41-clock check misses one focal peak seen on the 81-angle collocation grid. The chordal error is largest at an interstitial time near the waist. Neither the angular check nor the off-time check can be discarded for this design.

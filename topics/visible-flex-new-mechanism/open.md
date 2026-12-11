@@ -113,3 +113,5 @@ B — [新早头](results/R940-a-broad-positive-physical-ridge-releases-the-old-
 [初中盘肩部校正](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#pricing-the-missed-shoulder-of-the-first-moving-waist-field) 同一中心，181时独谱.00445612、焦.983682；正查全时全材。
 
 [固定五次插值的中盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-two-physical-quintics-at-their-first-saved-metric) 221时谱.00336736，焦1.006958，内时腰口超限。
+
+[联解五个姿态与极点行列式](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#five-independent-positions-with-a-moving-pole-product) 五时独网谱.0071648，四段直弦41时.128567，未通过。
