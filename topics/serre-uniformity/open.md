@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator**](results/R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator.md) 已证明。无条件求出任意分母原点至少 p/16+(log 6)p/(8 log p)−O(1) 个特征上的全局 p 次幂类，均为指定圆分单位类。利用低指标的极点消去和高指标配对计数，全部同时向量在共同平移颜色后至多 p(p+2) 种，不依赖极点数、赋值和实圆分域类数。
+
+须排除原点在这些方向同时取到指定的全局单位类。 在同一标记曲线上证明各方向几何独立，并利用同一向量限制不同素数的约化。
+
 [**R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products**](results/R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products.md) 已证明。在原曲线算出全部非平凡偶特征的精确局部对数模 p。整点的每个正则方向由一个提升参数决定下降单位模 p 次幂的类。全部不正则方向给出同一参数的多项式方程，任意分母保留 r>(p+1)/2 及通过极点检验的低指标。整点和一般点的可能失效数分别 ≤v_p(h⁺) 和 2v_p(h⁺)，明确全部首项及退化范围。
 
 正则素数处的全局单位类仍随实际曲线变化，不正则方程可能有共同根。 把正则特征类约束与实嵌入、极点的同一单位比较，检查共同参数能否继续恢复。

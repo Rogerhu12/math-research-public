@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator**](results/R2119-a-positive-proportion-of-the-original-power-classes-for-every-denominator.md) 已证明。无条件求出任意分母原点至少 p/16+(log 6)p/(8 log p)−O(1) 个特征上的全局 p 次幂类，均为指定圆分单位类。利用低指标的极点消去和高指标配对计数，全部同时向量在共同平移颜色后至多 p(p+2) 种，不依赖极点数、赋值和实圆分域类数。
+
 - [**R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products**](results/R2119-one-digit-for-every-irregular-eisenstein-test-on-the-original-color-products.md) 已证明。在原曲线算出全部非平凡偶特征的精确局部对数模 p。整点的每个正则方向由一个提升参数决定下降单位模 p 次幂的类。全部不正则方向给出同一参数的多项式方程，任意分母保留 r>(p+1)/2 及通过极点检验的低指标。整点和一般点的可能失效数分别 ≤v_p(h⁺) 和 2v_p(h⁺)，明确全部首项及退化范围。
 
 - [**R2119-exact-simultaneous-signs-in-the-pole-ray-groups-after-signed-descent**](results/R2119-exact-simultaneous-signs-in-the-pole-ray-groups-after-signed-descent.md) 已证明。在每个真极点的完整射线模数上，用半纤维求出二十四次根的相对符号，只有水平线上的向量贡献。分母共轭理想比生成子群的阶整除 2^r D_p/24^{s−1}，r 为显式二元矩阵的秩。二次符号相同的比还可再除 (p²−1)/24 并缩小矩阵。
