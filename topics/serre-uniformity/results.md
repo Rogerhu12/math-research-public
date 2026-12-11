@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-uniform-complete-splitting-from-division-on-the-two-fixed-non-cm-elliptic-modular-curves**](results/R2119-uniform-complete-splitting-from-division-on-the-two-fixed-non-cm-elliptic-modular-curves.md) 已证明。固定取 17、19 的 X₀(r) 非复乘椭圆曲线。若原来的增强标记在自身射影分点域上可被 p 除，除去 o(H) 的真极质量，原 r 射影域与固定曲线的 p 分点域同时完全分裂。两商都可除时这些极中 q<p⁴/16 还强迫两条曲线迹相同。
+
 - [**R2119-two-prescribed-cubic-nonresidues-on-the-direct-part-of-the-odd-unit-line**](results/R2119-two-prescribed-cubic-nonresidues-on-the-direct-part-of-the-odd-unit-line.md) 已证明。在奇纯三次单位线浅层，直接支撑中整除 c²+c+1 的素数对 2 与 p 的加权立方剩余和精确为 a 与 ma。除 c≡1 模九外二者都在此支撑非立方。全部该类素数对 3 的加权和也有显式公式。
 
 - [**R2119-the-same-main-term-for-each-asymmetric-cm-annihilator-on-all-three-original-fibers**](results/R2119-the-same-main-term-for-each-asymmetric-cm-annihilator-on-all-three-original-fibers.md) 已证明。原点可被分裂异常素数 p 的 t 次幂整除时，对每个 0≤b<a≤t 的非对称复乘零化理想，A、A−1728B、B 三处对应部分的对数均为 12φ(p^a)φ(p^b) 乘除点典范高度，绝对误差 O((a−b+1)log p)。至少强迫 3t(t+1)/2 个相异素数。
