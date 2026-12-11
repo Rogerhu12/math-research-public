@@ -8,6 +8,22 @@
 
 截至本次重排的旧问题页完整保存在 [原页归档](notes/2026-12-10-open-before-original-finite-layer-and-cubic-field.md)。另读 [GAPS](GAPS.md)、[HANDOFF](HANDOFF.md) 和 [结果索引](results.md)。
 
+## 完整素数指标的一条向量与全部方向
+
+令 $N=24300,D=4N,a=7D$。取不同素数 $p,q\equiv-1\bmod120$，二者均 $1\bmod7$，$q\equiv-1\bmod p$。取
+$$
+ L(X,Y,Z)=X^2+Y^2+YZ+2Z^2,\quad M_*=\langle1\rangle\perp DL,\quad b=(1,0,0,0).
+$$
+对 $v\in\mathbf F_q^3$ 且 $D L(v)=-1$，取线 $(1,v)$ 的邻格 $M_v$ 和反向线 $P_v^*$。$\mathcal A$ 取[完整转移](notes/2026-12-11-one-fixed-lattice-map-for-the-full-neighbor-trace-and-its-exact-overlap-at-every-index.md)式 (4) 的原线性式，旧标记按第一坐标运输，格的局部条件改用[一向量公式](notes/2026-12-11-the-complete-prime-coefficient-at-one-explicit-quaternary-lattice-and-one-vector.md)式 (3)。
+
+**充分待证命题。** 无穷多个不同的 $p$ 各存在一个这样的 $q$ 满足
+$$
+                    \sum_{D L(v)=-1}\mathcal A_{M_v}(P_v^*)(b)\ne0 .
+$$
+这是完整权三检验的第 $q$ 项乘已知单位。[单个整壳](notes/2026-12-11-one-integral-quaternary-shell-at-p-times-q-squared-and-the-exact-number-at-every-direction.md)式 (4) 给完全相同的加权和。大 $q$ 下每个方向的研究素数向量数都有同一线性主项。不能只挑方向。
+
+另一充分检验用[共同二次曲面上的矩阵](notes/2026-12-11-a-growing-rank-after-the-full-genus-sum-on-a-common-finite-quadric.md) $H(P,t)$，$u$ 取指定进度中正比于 $p$ 的素数。行指标是方向，列标记为 $n$ 模 $q$ 取到正负号。[逐方向排碰撞](notes/2026-12-11-isolating-one-logarithm-after-the-entire-norm-and-prime-shell-sums-at-a-fixed-direction.md)在整个同范数壳上保留了原对数，矩阵秩 $\gg_{p,u,\varepsilon} q^{1/2-\varepsilon}$。待证无穷多个 $p$ 各有一处 $\sum_P H(P,t)\ne0$。这允许挑列。方向上的常数向量若在左核，高秩本身不能排除原群无限。
+
 ## 全部第一层除点上的整系数差分
 
 取 $E=E_{225}$，$K=\mathbf Q(\omega)$，$f=90$，在其周期格上令
