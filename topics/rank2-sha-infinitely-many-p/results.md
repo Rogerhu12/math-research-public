@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2020（The eventual order of the whole usual primary group of the primitive trace kernels over the reflection fields）**。对每个充分大惯性研究素数，所有充分高秩一奇偶层的真反射域迹核 A_n 满足 #Sha(A_n/Q)[p∞]=p^{2(λ_H+t)}，等于原单 theta 类在 Mordell–Weil 格中的指数平方。实变形的整 Poitou–Tate 对偶在专化前识别伴随矩阵两侧格缺陷，逆不同处理实际 Tate 对偶；原曲线无穷素数上的非零仍待证。[完整证明](results/R2020-the-eventual-order-of-the-whole-usual-primary-group-of-the-primitive-trace-kernels-over-the-reflection-fields.md)。
+
 - **R2019（The exact double carry in the original Gram and a reduced denominator at weight index $p^2-1$）**。对充分大惯素数，首个进位 d=p−1 的原四变量 Gram 整归一恰有二阶 p 因子。故原单 π 在 p²−1 权指数的简约分母含 p 恰等价于 p+1 权的原第一除 p 系数非零，此时 usual 主部有限；证明保留全部旧张量和每一非零 Taylor 余类。[完整证明](results/R2019-the-exact-double-carry-of-the-original-gram-and-the-denominator-at-weight-index-p-squared-minus-one.md)。
 
 - **R2018（Both parities and the complete two-column ideal for physical derivative tests）**。任意精度 $t$、极点预算 $k\ge36(t+3)$，置 $M=\min(t,\lfloor\log_p k\rfloor)$。杀全导数的整行在原 $f^0,V f^0$ 两列的同时取值理想恰为 $p^{\lceil M/2\rceil}R_t\times p^{\lfloor M/2\rfloor}R_t$。两轴独立可达，原 $Y$ 生成的循环子模长度也由此确定。[完整证明](results/R2018-both-parities-and-the-complete-two-column-ideal-for-physical-derivative-tests.md)。
