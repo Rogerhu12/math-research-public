@@ -157,11 +157,11 @@ def audit(o,x):
 def checks(cfg,seed,x,integral):
     times=np.arange(9)/8
     fine=dict(cfg,angles=83,shift=.713,registration_subdivisions=max(8,2*cfg["registration_subdivisions"]))
-    o=driver.Family(fine,times,seed,integral)
     out=[]
-    for i,t in enumerate(times):
-        local,lam,J,M,err=o.physical(x,i)
-        v=o.f.obj[i].evaluate(local,info=True)
+    for t in times:
+        o=driver.Family(fine,[t],seed,integral)
+        local,lam,J,M,err=o.physical(x,0)
+        v=o.f.obj[0].evaluate(local,info=True)
         out.append(dict(t=float(t),registered=v["registered"],registered_at=v["registered_at"],
             jacobian=v["registered_jacobian"],relative_norm=v["relative_norm"],
             curl=v["angle_curl"],hess=v["potential_hessian"],focus=v["focal"],
@@ -198,6 +198,7 @@ def main():
         file=out/f"registered-cap-{j}.npz"
         np.savez_compressed(file,X=x,seed=seed,B=integral.B,axes=np.array(integral.axes),
             implicit=True,quad=np.array([16,64]),scalar_times=np.array([0.,.5,1.]))
+        del o
         result=checks(cfg,seed,x,integral)
         row=dict(stage=j,sha=hashlib.sha256(file.read_bytes()).hexdigest(),checks=result)
         report.append(row);w.a.s.log("ACTUAL_REGISTERED_CAP",**row)
