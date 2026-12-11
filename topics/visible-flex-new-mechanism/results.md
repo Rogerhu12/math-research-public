@@ -482,3 +482,5 @@
 - [保全部十材标轨迹的等面积流、真实强剪切及192步球的全域换平行量判据](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-original-material-area-can-be-transported-while-all-ten-protected-directions-remain-stationary)
 
 - [第22层第五球](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#每个试步上的普通近足和复核网上的新焦峰)在 11,511 站上连续改了五次真位置，独立时材网仍有焦比 1.098929。[双坡球的两个内平盘与整圈刚姿约束](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md#what-radial-rigid-motions-can-change-on-a-noncircular-latitude)给任相位的七列剪切下界及非圆纬的六列正定径速窗；已受理的40个物材步整谱峰 .139278、焦比 1.001509。
+
+- [同标同三积分等面积球的整法管提高到>.09050初径，两真焦足及共同平行量窗](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#two-independently-attained-principal-curvatures-bracket-the-normal-interval-of-the-marked-equiareal-movie)
